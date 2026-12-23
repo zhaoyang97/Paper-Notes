@@ -13,13 +13,17 @@ tags:
   - "数据自增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MirrorPPR: Exemplar-Based Portrait Photo Retouching
 
 **会议**: ECCV2026  
 **arXiv**: [2606.29308](https://arxiv.org/abs/2606.29308)  
 **代码**: 无（项目页 [https://sjtu-deng-lab.github.io/MirrorPPR](https://sjtu-deng-lab.github.io/MirrorPPR) 可能后续放出）  
 **领域**: 图像生成  
-**关键词**: 人像修图, 示例引导编辑, 扩散Transformer, LoRA微调, 数据自增强
+**关键词**: 人像修图, 示例引导编辑, 扩散Transformer, LoRA微调, 数据自增强  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/](https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/)  
 
 ## 一句话总结
 MirrorPPR 提出示例引导的人像结构修图任务，通过专用的编辑操作提取器（MAE + R-Former）+ 连接器 + DiT 双流骨干（Qwen-Image-Edit-2511）+ LoRA 适配管线，配合自增强数据策略生成的 4700 万对数据集，首次实现了精细结构修图操作的精准跨身份迁移。

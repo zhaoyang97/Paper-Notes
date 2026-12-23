@@ -14,6 +14,9 @@ tags:
   - "拓扑熵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent with Large Step Sizes: Chaos and Fractal Convergence Region
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 大学习率, 矩阵分解, 混沌动力学, 分形收敛域, 隐式偏置, 拓扑熵  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/](https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/)  
 
 ## 一句话总结
 本文在矩阵分解问题上严格证明：当梯度下降使用接近临界的大步长时，参数空间会出现分形收敛边界与混沌动力学——最终收敛到哪个极小值（甚至是否收敛）对初始化极度敏感，常被假设的"平坦/最小范数/平衡"等隐式偏置统统失效。

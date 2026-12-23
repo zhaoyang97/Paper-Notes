@@ -13,12 +13,16 @@ tags:
   - "大模型适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrefixMemory-Tuning: Modernizing Prefix-Tuning by Decoupling the Prefix from Attention
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LvUMpZE44r](https://openreview.net/forum?id=LvUMpZE44r)  
 **领域**: LLM效率 / 参数高效微调  
-**关键词**: 前缀微调, PEFT, 线性注意力, 外部记忆, 大模型适配
+**关键词**: 前缀微调, PEFT, 线性注意力, 外部记忆, 大模型适配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/](https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/)  
 
 ## 一句话总结
 本文先实证指出 Prefix-Tuning 在现代大模型上失效的真正原因是「前缀与输入在注意力 softmax 里此消彼长的权重 trade-off」，进而提出 PrefixMemory-Tuning（PMT）：把前缀模块从注意力头里搬出来、用一个可训练记忆矩阵 $M$ 加核特征映射 $\phi(\cdot)$ 近似，使前缀贡献不再被序列长度稀释，在少样本分类、偏好对齐、数学推理上一致超过 Prefix-Tuning 并与 LoRA 持平甚至领先。

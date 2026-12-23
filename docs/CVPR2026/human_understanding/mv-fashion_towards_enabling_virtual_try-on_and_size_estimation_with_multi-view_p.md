@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-Fashion: Towards Enabling Virtual Try-On and Size Estimation with Multi-View Paired Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Laczko_MV-Fashion_Towards_Enabling_Virtual_Try-On_and_Size_Estimation_with_Multi-View_CVPR_2026_paper.html)  
 **代码**: https://hunorlaczko.github.io/MV-Fashion (项目页/数据集主页)  
 **领域**: 数据集 / 虚拟试穿 / 尺码估计  
-**关键词**: 多视角数据集, 虚拟试穿(VTON), 尺码估计, 服装动态, 新视角合成
+**关键词**: 多视角数据集, 虚拟试穿(VTON), 尺码估计, 服装动态, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/](https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/)  
 
 ## 一句话总结
 MV-Fashion 用一套由 60 台树莓派 RGB 相机 + 8 台 RGB-D 相机组成的"经济型"多视角同步采集装置，录下 80 位被试穿着 474 套（754 件）衣服的 3,273 段同步视频（共 72.5M 帧），并为每件衣服配上**平铺商品图（catalogue）↔ 上身穿着图**的配对、像素级分割、SMPL-X、点云、尺码表、面料弹性、穿搭风格等多模态标注，从而第一次把虚拟试穿、尺码估计、新视角合成所需的数据放进同一个数据集里，并给出三类任务的基线。

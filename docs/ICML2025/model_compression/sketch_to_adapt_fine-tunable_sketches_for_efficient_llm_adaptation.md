@@ -13,13 +13,17 @@ tags:
   - "统一压缩适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch to Adapt: Fine-Tunable Sketches for Efficient LLM Adaptation
 
 **会议**: ICML 2025  
 **arXiv**: [2410.06364](https://arxiv.org/abs/2410.06364)  
 **代码**: 无公开代码  
 **领域**: 模型压缩 / LLM高效微调  
-**关键词**: 参数共享, Sketching, 压缩自适应, 查找表微调, 统一压缩适配
+**关键词**: 参数共享, Sketching, 压缩自适应, 查找表微调, 统一压缩适配  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/](https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/)  
 
 ## 一句话总结
 SpaLLM 提出了一种基于 sketching 的参数共享方法来统一 LLM 的压缩和微调过程，将预训练权重压缩为查找表（LUT）后直接在表值上微调，避免了 QLoRA 等双塔架构的低秩假设和实现复杂性，在多项基准上以更少的训练参数取得了优于 QLoRA/LoftQ 的性能。

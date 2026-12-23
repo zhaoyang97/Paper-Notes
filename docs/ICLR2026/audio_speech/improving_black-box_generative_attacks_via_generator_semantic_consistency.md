@@ -13,13 +13,17 @@ tags:
   - "特征蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Black-Box Generative Attacks via Generator Semantic Consistency
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.18248](https://arxiv.org/abs/2506.18248)  
 **代码**: 待发布  
 **领域**: 音频语音  
-**关键词**: 生成式对抗攻击, 黑盒可迁移性, Mean Teacher, 语义一致性, 特征蒸馏
+**关键词**: 生成式对抗攻击, 黑盒可迁移性, Mean Teacher, 语义一致性, 特征蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/](https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/)  
 
 ## 一句话总结
 

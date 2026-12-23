@@ -14,13 +14,17 @@ tags:
   - "协变量选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Shift Happens - Confounding is to Blame
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sFjxg8cyJS](https://openreview.net/forum?id=sFjxg8cyJS)  
 **代码**: https://github.com/gautam0707/Confounding_is_to_Blame  
 **领域**: 学习理论 / OOD 泛化  
-**关键词**: 分布偏移, 隐藏混杂, 因果不变性, 预测信息分解, 协变量选择
+**关键词**: 分布偏移, 隐藏混杂, 因果不变性, 预测信息分解, 协变量选择  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/](https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/)  
 
 ## 一句话总结
 这篇论文从因果与信息论的视角给出理论解释：在「隐藏混杂偏移」下，单纯学习不变表征不够，反而需要学习**环境特定**的关系，这正是为什么朴素的 ERM/XGBoost 常能打平甚至超过专门的 OOD 泛化方法、以及为什么把非因果但有信息量的协变量也加进来能提升泛化——并用 8 个真实表格数据集与合成数据加以验证。

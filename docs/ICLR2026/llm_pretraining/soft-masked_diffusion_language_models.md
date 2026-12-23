@@ -13,13 +13,17 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft-Masked Diffusion Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gba02UMvrG](https://openreview.net/forum?id=Gba02UMvrG)  
 **代码**: https://github.com/IBM/soft-masked-diffusion-language-models  
 **领域**: 扩散模型 / LLM预训练  
-**关键词**: 掩码扩散语言模型, 软掩码, 连续反馈, 自纠错解码, 代码生成
+**关键词**: 掩码扩散语言模型, 软掩码, 连续反馈, 自纠错解码, 代码生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/)  
 
 ## 一句话总结
 针对掩码扩散语言模型（MDLM）解码时"保留 mask 还是替换成预测 token"这种二元决策会丢掉预测信息的问题，本文提出 **soft-masking（SM）**：把保留下来的 `[MASK]` 嵌入与上一步 top-k 预测 token 的嵌入做一个置信度加权的凸组合，让部分信息跨步传播，仅增加 3 个可训练参数，就在小模型从头训练、预训练续训、以及 Dream-7B/Dream-Coder-7B 微调上稳定提升了困惑度、MAUVE 和代码生成准确率，尤其在低算力（少解码步数 / 高吞吐）场景增益显著。

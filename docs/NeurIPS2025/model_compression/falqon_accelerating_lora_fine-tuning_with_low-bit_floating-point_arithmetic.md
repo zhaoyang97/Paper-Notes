@@ -13,13 +13,17 @@ tags:
   - "量化开销"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALQON: Accelerating LoRA Fine-tuning with Low-Bit Floating-Point Arithmetic
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24061](https://arxiv.org/abs/2510.24061)  
 **代码**: [https://github.com/iamkanghyunchoi/falqon](https://github.com/iamkanghyunchoi/falqon)  
 **领域**: 模型压缩  
-**关键词**: LoRA加速, FP8量化, 低精度训练, 大模型微调, 量化开销
+**关键词**: LoRA加速, FP8量化, 低精度训练, 大模型微调, 量化开销  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/](https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/)  
 
 ## 一句话总结
 FALQON 通过将 LoRA 适配器直接融合 (meld) 到 FP8 量化的骨干权重中，消除了单独 LoRA 路径引入的小矩阵量化开销，结合高效梯度计算和行级代理更新机制，实现了相比现有量化 LoRA 方法约 3 倍的训练加速。

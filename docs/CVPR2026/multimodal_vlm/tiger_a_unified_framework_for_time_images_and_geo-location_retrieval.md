@@ -13,13 +13,17 @@ tags:
   - "摄像头数据清洗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIGeR: A Unified Framework for Time, Images and Geo-location Retrieval
 
 **会议**: CVPR2026  
 **arXiv**: [2603.24749](https://arxiv.org/abs/2603.24749)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 地理时间感知检索, 多模态Transformer, 地理定位, 时间预测, 摄像头数据清洗
+**关键词**: 地理时间感知检索, 多模态Transformer, 地理定位, 时间预测, 摄像头数据清洗  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/)  
 
 ## 一句话总结
 提出TIGeR框架，通过多模态Transformer联合学习图像-位置-时间的统一地理时间嵌入空间，实现地理定位、拍摄时间预测和地理时间感知图像检索三个任务的统一，并构建了4.5M规模的高质量基准数据集。

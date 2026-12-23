@@ -12,6 +12,9 @@ tags:
   - "统一模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/alibaba-damo-academy/Lumos](https://github.com/alibaba-damo-academy/Lumos)  
 **领域**: 扩散模型 / 视频生成  
 **关键词**: 自回归, 离散扩散, RoPE, 统一模型, 视频生成  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/](https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/)  
 
 ## 一句话总结
 

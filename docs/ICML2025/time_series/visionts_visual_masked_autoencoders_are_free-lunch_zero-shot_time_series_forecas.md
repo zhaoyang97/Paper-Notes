@@ -13,13 +13,17 @@ tags:
   - "跨模态迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters
 
 **会议**: ICML2025  
 **arXiv**: [2408.17253](https://arxiv.org/abs/2408.17253)  
 **代码**: [Keytoyze/VisionTS](https://github.com/Keytoyze/VisionTS)  
 **领域**: 时序预测 / 跨模态迁移  
-**关键词**: 时间序列预测, 视觉基础模型, Masked Autoencoder, 零样本预测, 跨模态迁移
+**关键词**: 时间序列预测, 视觉基础模型, Masked Autoencoder, 零样本预测, 跨模态迁移  
+**网页版**: [https://papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/](https://papernotes.org/ICML2025/time_series/visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/)  
 
 ## 一句话总结
 

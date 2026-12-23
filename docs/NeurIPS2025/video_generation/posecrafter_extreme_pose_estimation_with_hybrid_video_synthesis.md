@@ -13,13 +13,17 @@ tags:
   - "稀疏重叠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19527](https://arxiv.org/abs/2510.19527)  
 **代码**: [https://github.com/maoqingsunny/PoseCrafter](https://github.com/maoqingsunny/PoseCrafter)  
 **领域**: 视频生成  
-**关键词**: 极端位姿估计, 视频扩散, 混合视频生成, 特征匹配选择, 稀疏重叠
+**关键词**: 极端位姿估计, 视频扩散, 混合视频生成, 特征匹配选择, 稀疏重叠  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/](https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/)  
 
 ## 一句话总结
 提出 PoseCrafter，一种无需训练的极端位姿估计框架：通过混合视频生成（HVG，DynamiCrafter+ViewCrafter双阶段）合成高保真中间帧解决极小/无重叠图像对的位姿估计，配合特征匹配选择器（FMS）高效选取最有用的中间帧，在四个数据集上显著提升极端位姿估计精度。

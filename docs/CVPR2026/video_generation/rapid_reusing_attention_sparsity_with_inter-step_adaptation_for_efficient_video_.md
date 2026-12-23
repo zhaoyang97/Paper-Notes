@@ -13,13 +13,17 @@ tags:
   - "掩码复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPID: Reusing Attention Sparsity with Inter-step Adaptation for Efficient Video Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_RAPID_Reusing_Attention_Sparsity_with_Inter-step_Adaptation_for_Efficient_Video_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型加速  
-**关键词**: 稀疏注意力, 视频扩散, 推理加速, 一次性估计, 掩码复用
+**关键词**: 稀疏注意力, 视频扩散, 推理加速, 一次性估计, 掩码复用  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/](https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/)  
 
 ## 一句话总结
 RAPID 观察到视频扩散里注意力稀疏模式有"时间稳定性"和"密度逐步衰减"两个规律，于是把每步都重算稀疏掩码的开销砍掉——只在去噪早期做一次高保真重要性打分、缓存掩码与分数后全程复用，并用缓存分数在后期重新阈值化做更激进剪枝，在 Wan2.1-14B 上同等密度下 PSNR 反超最强 baseline 达 +3.2，Turbo 模式把加速推到 1.79×（HunyuanVideo 2.01×）。

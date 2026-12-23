@@ -13,13 +13,17 @@ tags:
   - "巩固"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Modular Memory is the Key to Continual Learning Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2603.01761](https://arxiv.org/abs/2603.01761)  
 **代码**: 无（立场/路线图论文）  
 **领域**: 持续学习 Agent / 记忆架构  
-**关键词**: 持续学习, 模块化记忆, 上下文学习, 权重学习, 巩固
+**关键词**: 持续学习, 模块化记忆, 上下文学习, 权重学习, 巩固  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/](https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/)  
 
 ## 一句话总结
 这是一篇出自 Dagstuhl 持续学习研讨会的立场论文，主张：单纯靠改权重（IWL）会灾难性遗忘、单纯靠塞上下文（ICL）会算力爆炸且基座僵化——真正通往"能持续学习的 agent"的缺失拼图，是用**模块化记忆**把 ICL 的快适应和 IWL 的慢巩固结合起来（核心模型 + 工作记忆 + 长期记忆，外加睡眠式离线巩固）。

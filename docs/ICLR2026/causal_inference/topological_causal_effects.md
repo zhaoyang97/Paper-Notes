@@ -13,13 +13,17 @@ tags:
   - "函数型结局"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topological Causal Effects
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dYaos1ITw4](https://openreview.net/forum?id=dYaos1ITw4)  
 **代码**: https://github.com/kwangho-joshua-kim/top-causal-effect (有)  
 **领域**: 因果推断 / 拓扑数据分析  
-**关键词**: 因果推断, 持续同调, 拓扑数据分析, 双稳健估计, 函数型结局
+**关键词**: 因果推断, 持续同调, 拓扑数据分析, 双稳健估计, 函数型结局  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/](https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/)  
 
 ## 一句话总结
 本文把因果处理效应定义在结局的**拓扑结构**上——用持续同调（persistence diagram）的幂加权 silhouette 函数刻画"处理引起的拓扑变化"，提出一个完全非参数、$\sqrt{n}$ 速率的双稳健 AIPW 估计量，并基于函数型弱收敛和 silhouette 稳定性界构造了"是否存在拓扑效应"的形式化假设检验。

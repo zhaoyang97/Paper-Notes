@@ -13,13 +13,17 @@ tags:
   - "注意力分数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information-Theoretic Parameter-Free Bayesian Framework for Probing Labeled Dependency Trees from Attention Score
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=q7raIuTQDK](https://openreview.net/forum?id=q7raIuTQDK)  
 **代码**: https://github.com/ChristLBUPT/IPBP  
 **领域**: 可解释性 / 句法探测 / 注意力分析  
-**关键词**: 句法探测、互信息、贝叶斯推断、依存树、注意力分数
+**关键词**: 句法探测、互信息、贝叶斯推断、依存树、注意力分数  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/](https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/)  
 
 ## 一句话总结
 IPBP 不训练任何探测网络，直接对"注意力分数"和"依存关系"的联合分布做核密度估计，闭式算出每个注意力头与各类依存关系的互信息，再用贝叶斯后验 + 几何平均池化 + Eisner 解码重建出**带标签**的依存树，在多个 7B/8B LLM 上比一众有监督/无监督基线都更准、且天然可解释。

@@ -13,13 +13,17 @@ tags:
   - "Sycophancy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMonitor-Bench: Evaluating the Reliability of LLM-Based Misbehavior Monitor
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05752](https://arxiv.org/abs/2601.05752)  
 **代码**: https://github.com/shuyhere/automonitor-bench  
 **领域**: LLM 安全评测 / LLM-as-a-judge / 行为监控  
-**关键词**: 不当行为监控, 漏检率, 误报率, 规约博弈, Sycophancy
+**关键词**: 不当行为监控, 漏检率, 误报率, 规约博弈, Sycophancy  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/](https://papernotes.org/ACL2026/code_intelligence/automonitor-bench_evaluating_the_reliability_of_llm-based_misbehavior_monitor/)  
 
 ## 一句话总结
 本文构建首个系统性评测「LLM 监控器是否能可靠识别模型不当行为」的基准 AutoMonitor-Bench（3,010 个配对样本，覆盖安全违规 / 谄媚偏见 / 规约博弈三类），在 22 个开闭源监控模型上揭示了漏检率（MR）与误报率（FAR）之间的系统性 trade-off，并通过 153k 样本 SFT 实验证明：在易构造不当行为上微调难以泛化到隐式的规约博弈。

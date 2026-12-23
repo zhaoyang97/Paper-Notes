@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Estimation of the Kullback-Leibler Divergence Between Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10637](https://arxiv.org/abs/2504.10637)  
 **代码**: [https://github.com/rycolab/kl-rb](https://github.com/rycolab/kl-rb)  
 **领域**: 可解释性  
-**关键词**: KL散度估计, Rao-Blackwell化, RLHF, 方差减少, 语言模型
+**关键词**: KL散度估计, Rao-Blackwell化, RLHF, 方差减少, 语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/](https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/)  
 
 ## 一句话总结
 提出 KL 散度的 Rao-Blackwell 化 Monte Carlo 估计器——在每个位置对下一个 token 的分布求精确 KL（而非只用采样的 token），理论证明无偏且方差严格不超过标准 MC 估计器，零额外计算开销，在 RLHF 情感控制任务中使训练更稳定、模型更频繁出现在 Pareto 前沿（78%）。

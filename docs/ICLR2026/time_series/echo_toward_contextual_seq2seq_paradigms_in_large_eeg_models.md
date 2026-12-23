@@ -13,13 +13,17 @@ tags:
   - "多任务泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECHO: Toward Contextual Seq2Seq Paradigms in Large EEG Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ClLQ6cLkoR](https://openreview.net/forum?id=ClLQ6cLkoR)  
 **代码**: 待确认  
 **领域**: 时间序列 / 脑电大模型 / 上下文学习  
-**关键词**: 大型 EEG 模型, decoder-centric, seq2seq, in-context learning, 多任务泛化
+**关键词**: 大型 EEG 模型, decoder-centric, seq2seq, in-context learning, 多任务泛化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/](https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/)  
 
 ## 一句话总结
 ECHO 把脑电（EEG）建模从"编码器学表征 + 轻量分类头打标签"翻转为"以解码器为中心的序列到序列生成"，用一串支持样本充当上下文示例，让一个统一模型在不微调的情况下，自动判别任务类型并预测标签，从而在多任务设定下超过各自专精的单任务大型 EEG 模型。

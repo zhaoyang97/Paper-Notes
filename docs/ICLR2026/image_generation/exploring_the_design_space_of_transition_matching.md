@@ -13,6 +13,9 @@ tags:
   - "随机采样器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Design Space of Transition Matching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 生成模型  
 **关键词**: Transition Matching, 文本到图像生成, 流匹配, backbone-head 架构, 随机采样器  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/](https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/)  
 
 ## 一句话总结
 本文对 Transition Matching（TM）中长期被当作固定附件的"head"模块做了一次大规模系统性消融（56 个 1.7B 文生图模型、549 次评测），并提出一个零额外开销的随机采样器，最终给出最优配方 DTM++（MLP head + 对数正态时间加权 + 高频随机采样），在所有指标聚合排名上达到 SOTA。

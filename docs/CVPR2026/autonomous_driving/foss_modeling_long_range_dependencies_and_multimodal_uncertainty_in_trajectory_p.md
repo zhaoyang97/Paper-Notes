@@ -13,13 +13,17 @@ tags:
   - "多模态预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoSS: Modeling Long-Range Dependencies and Multimodal Uncertainty in Trajectory Prediction via Fourier–State Space Integration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.01284](https://arxiv.org/abs/2603.01284)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 轨迹预测, 傅里叶变换, 状态空间模型, 双分支架构, 多模态预测
+**关键词**: 轨迹预测, 傅里叶变换, 状态空间模型, 双分支架构, 多模态预测  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/](https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/)  
 
 ## 一句话总结
 FoSS 提出一种频域-时域双分支框架，通过渐进螺旋重排序（HelixSort）将傅里叶频谱有序化后输入选择性状态空间模型（SSM），结合时域动态 SSM 和交叉注意力融合，在 Argoverse 1/2 上取得 SOTA 轨迹预测精度，同时参数量减少 40%+、推理延迟降低 22%。

@@ -13,13 +13,17 @@ tags:
   - "推理模式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Probes Detect Task Format, Not Reasoning Mode in Language Model Hidden States
 
 **会议**: ACL 2026  
 **arXiv**: [2606.02907](https://arxiv.org/abs/2606.02907)  
 **代码**: https://github.com/SubramanyamSahoo/Linear-Probes-Detect-Task-Format-Not-Reasoning-Mode  
 **领域**: 可解释性 / 线性探针 / LLM 推理分析  
-**关键词**: 线性探针, 格式混淆, 表征几何, 因果转向, 推理模式
+**关键词**: 线性探针, 格式混淆, 表征几何, 因果转向, 推理模式  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/](https://papernotes.org/ACL2026/interpretability/linear_probes_detect_task_format_not_reasoning_mode_in_language_model_hidden_sta/)  
 
 ## 一句话总结
 这篇论文用 Qwen3-14B 上的探针、残差去混淆、trace-anchor 和 causal steering 实验证明：线性探针看似能 100% 区分演绎、归纳、溯因推理，但实际检测到的是数据源和题目格式，而不是隐藏状态中的推理模式。

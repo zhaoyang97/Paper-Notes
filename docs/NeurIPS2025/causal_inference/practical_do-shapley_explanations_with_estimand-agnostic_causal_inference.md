@@ -13,13 +13,17 @@ tags:
   - "可辨识性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical do-Shapley Explanations with Estimand-Agnostic Causal Inference
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20211](https://arxiv.org/abs/2509.20211)  
 **代码**: 待确认  
 **领域**: 因果推断 / 可解释性  
-**关键词**: Shapley值, 因果推断, do-SHAP, 结构因果模型, 可辨识性
+**关键词**: Shapley值, 因果推断, do-SHAP, 结构因果模型, 可辨识性  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/](https://papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/)  
 
 ## 一句话总结
 提出 Estimand-Agnostic（EA）方法和 Frontier-Reducibility Algorithm（FRA）来高效计算因果 Shapley 值（do-SV），通过训练单个 SCM 学习观测分布即可回答任意可辨识的因果查询，并通过联盟约减将计算量降低约 90%。

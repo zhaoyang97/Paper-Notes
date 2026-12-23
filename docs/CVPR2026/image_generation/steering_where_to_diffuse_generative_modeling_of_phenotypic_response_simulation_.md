@@ -13,13 +13,17 @@ tags:
   - "细胞形态生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Where to Diffuse: Generative Modeling of Phenotypic Response Simulation with Steered Diffusion Bridge
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Steering_Where_to_Diffuse_Generative_Modeling_of_Phenotypic_Response_Simulation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 生成式建模 / 细胞表型仿真  
-**关键词**: 扩散桥, 布朗桥, 随机最优控制, 表型响应仿真, 细胞形态生成
+**关键词**: 扩散桥, 布朗桥, 随机最优控制, 表型响应仿真, 细胞形态生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/](https://papernotes.org/CVPR2026/image_generation/steering_where_to_diffuse_generative_modeling_of_phenotypic_response_simulation_/)  
 
 ## 一句话总结
 SimuSDB 把"给定一张未扰动细胞图、预测它在某种药物/基因扰动下会变成什么形态"这件事建模成一条从源细胞分布到扰动后分布的**随机扩散桥**：用条件布朗桥让轨迹在确定性主干周围发散以覆盖表型多样性，再把"生成结果要符合特定扰动表型"这个约束转写成**随机最优控制问题**来引导漂移项，在 BBBC021、RxRx1、JUMP 等基准上的 FID/KID 全面超过扩散、flow matching 和 GAN 基线。

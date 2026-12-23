@@ -13,12 +13,16 @@ tags:
   - "稀疏注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharper and Faster mean Better: Towards More Efficient Vision-Language Model for Hour-scale Long Video Understanding
 
 **会议**: ACL 2025 (Long Paper)  
 **代码**: [HuggingFace](https://huggingface.co/Tao-tse/Sophia)  
 **领域**: 多模态VLM / 视频理解 / 高效推理  
 **关键词**: 长视频理解, Shot-adaptive Frame Pruning, Hierarchical Attention, 镜头检测, 稀疏注意力  
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/](https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/)  
 
 ## 一句话总结
 提出Sophia模型处理小时级长视频：通过Shot-adaptive Frame Pruning（基于镜头分割的两阶段帧剪枝）精准选择查询相关帧，结合O(N)复杂度的Hierarchical Attention替代全注意力，在8个长视频benchmark中6个SOTA，且注意力FLOPs仅为InternVL2的1/8.5。

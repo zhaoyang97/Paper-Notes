@@ -12,6 +12,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Latent Actions Fail, and How to Prevent It
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=LWmFD8ITV8](https://openreview.net/forum?id=LWmFD8ITV8)  
 **代码**: [https://github.com/jmleeluck/why-latent-actions-fail](https://github.com/jmleeluck/why-latent-actions-fail)  
 **领域**: 机器人  
-**关键词**: 隐动作模型, 外生噪声, 外生分块MDP, 未来信息泄漏, 机器人操作
+**关键词**: 隐动作模型, 外生噪声, 外生分块MDP, 未来信息泄漏, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/](https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/)  
 
 ## 一句话总结
 针对真实视频中背景干扰和视角移动等外生噪声破坏隐动作学习的难题，本文将隐动作模型形式化扩展至外生分块MDP框架，理论揭示了重建目标导致未来帧泄漏与视觉编码器敏感度放大噪声的双重失效机理，并证明了外生置换重建与鲁棒目标监督能促使隐动作在外生状态间保持一致性。

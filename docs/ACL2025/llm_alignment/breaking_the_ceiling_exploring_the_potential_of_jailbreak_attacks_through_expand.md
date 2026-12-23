@@ -14,13 +14,17 @@ tags:
   - "CL-GSO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Ceiling: Exploring the Potential of Jailbreak Attacks through Expanding Strategy Space
 
 **会议**: ACL 2025  
 **arXiv**: [2505.21277](https://arxiv.org/abs/2505.21277)  
 **代码**: [Aries-iai/CL-GSO](https://github.com/Aries-iai/CL-GSO)  
 **领域**: LLM对齐 / AI安全  
-**关键词**: 越狱攻击, 策略空间扩展, 遗传算法, 精细化可能性模型(ELM), 组件级优化, CL-GSO
+**关键词**: 越狱攻击, 策略空间扩展, 遗传算法, 精细化可能性模型(ELM), 组件级优化, CL-GSO  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/](https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Agentic workflow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reward Modeling: Integrating Human Preferences with Verifiable Correctness Signals for Reliable Reward Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19328](https://arxiv.org/abs/2502.19328)  
 **代码**: [https://github.com/THU-KEG/Agentic-Reward-Modeling](https://github.com/THU-KEG/Agentic-Reward-Modeling)  
 **领域**: LLM Agent / 对齐RLHF  
-**关键词**: 奖励模型、可验证信号、事实性验证、指令遵循、Agentic workflow
+**关键词**: 奖励模型、可验证信号、事实性验证、指令遵循、Agentic workflow  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/](https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/)  
 
 ## 一句话总结
 本文提出Agentic Reward Modeling范式和RewardAgent实现，将传统基于人类偏好的奖励模型与来自事实性验证和指令遵循验证的可验证正确性信号进行整合，通过Router-验证Agent-Judger三模块架构显著提升奖励模型的可靠性。

@@ -13,13 +13,17 @@ tags:
   - "语音克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechWeave: Diverse Multilingual Synthetic Text & Audio Data Generation Pipeline for Training Text to Speech Models
 
 **会议**: ACL 2025  
 **arXiv**: [2509.14270](https://arxiv.org/abs/2509.14270)  
 **代码**: 无  
 **领域**: Audio & Speech  
-**关键词**: 文本转语音, 合成数据, 多语言, 文本归一化, 语音克隆
+**关键词**: 文本转语音, 合成数据, 多语言, 文本归一化, 语音克隆  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/](https://papernotes.org/ACL2025/audio_speech/speechweave_diverse_multilingual_synthetic_text_audio_data_generation_pipeline_f/)  
 
 ## 一句话总结
 

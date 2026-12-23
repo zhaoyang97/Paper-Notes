@@ -13,13 +13,17 @@ tags:
   - "注意力汇聚"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Endless World: Real-Time 3D-Aware Long Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Endless_World_Real-Time_3D-Aware_Long_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bwgzk-keke.github.io/EndlessWorld/)（暂未见开源仓库）  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 长视频生成, 自回归扩散, 3D一致性, 流式生成, 注意力汇聚
+**关键词**: 长视频生成, 自回归扩散, 3D一致性, 流式生成, 注意力汇聚  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/](https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/)  
 
 ## 一句话总结
 Endless World 把"条件自回归（截断条件帧梯度）+ 把 VGGT 提取的 3D 特征融进文本嵌入 + 注意力汇聚（attention sink）"三件事组合到一个 1.3B 蒸馏视频扩散模型上，在单张 GPU 上实时（17 FPS）生成可无限延长、几何一致、画质不随时长崩坏的视频，30 秒 VBench 总分 84.54 超过 LongLive 等同规模 SOTA。

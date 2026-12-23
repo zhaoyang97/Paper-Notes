@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NerfBaselines: Consistent and Reproducible Evaluation of Novel View Synthesis Methods
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.17345](https://arxiv.org/abs/2406.17345)  
 **代码**: [https://nerfbaselines.github.io](https://nerfbaselines.github.io)  
 **领域**: 重建与渲染  
-**关键词**: novel view synthesis, 评测框架, NeRF, 3D Gaussian Splatting, benchmark
+**关键词**: novel view synthesis, 评测框架, NeRF, 3D Gaussian Splatting, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/](https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/)  
 
 ## 一句话总结
 提出NerfBaselines评测框架，通过统一的评估协议、环境隔离和原始代码封装，解决了新视角合成领域因评估协议差异导致的不公平比较问题，并通过实验揭示了微小的协议差异（如图像缩放方式、背景颜色）可以显著改变方法排名。

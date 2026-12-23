@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-4B: Incentivizing General-Purpose Auto-Thinking in MLLMs via Bi-Mode Annealing and Reinforce Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_R-4B_Incentivizing_General-Purpose_Auto-Thinking_in_MLLMs_via_Bi-Mode_Annealing_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/yannqi/R-4B  
 **领域**: 多模态VLM  
-**关键词**: 多模态大模型, 自适应推理, auto-thinking, 强化学习, GRPO
+**关键词**: 多模态大模型, 自适应推理, auto-thinking, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/](https://papernotes.org/CVPR2026/vlm_reasoning/r-4b_incentivizing_general-purpose_auto-thinking_in_mllms_via_bi-mode_annealing_/)  
 
 ## 一句话总结
 R-4B 让一个 4B 多模态大模型学会"该思考时才思考"：先用 **bi-mode 退火**把单个 backbone 同时练成"会推理"和"会直答"两种模式，再用 **双模式策略优化（BPO）**——对每条 query 强制同时采样思考/非思考两组回答并联合优化——只靠简单的数学规则奖励，就在 25 个 benchmark 上取得同规模 SOTA，推理任务追平甚至超过更大的模型，同时大幅省下冗余推理的 token。

@@ -13,13 +13,17 @@ tags:
   - "虚假相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiPrompt: Bilateral Prompt Optimization for Visual and Textual Debiasing in Vision-Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.02147](https://arxiv.org/abs/2601.02147)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉-语言模型去偏, 测试时适应, 因果推理, prompt优化, 虚假相关性
+**关键词**: 视觉-语言模型去偏, 测试时适应, 因果推理, prompt优化, 虚假相关性  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/](https://papernotes.org/AAAI2026/multimodal_vlm/biprompt_bilateral_prompt_optimization_for_visual_and_textual_debiasing_in_visio/)  
 
 ## 一句话总结
 

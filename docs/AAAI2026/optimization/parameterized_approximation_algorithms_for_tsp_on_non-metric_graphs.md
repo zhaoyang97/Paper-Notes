@@ -13,13 +13,17 @@ tags:
   - "三角不等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameterized Approximation Algorithms for TSP on Non-Metric Graphs
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.03642](https://arxiv.org/abs/2503.03642)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: 旅行商问题, 参数化近似算法, 非度量图, 固定参数可解, 三角不等式
+**关键词**: 旅行商问题, 参数化近似算法, 非度量图, 固定参数可解, 三角不等式  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/](https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/)  
 
 ## 一句话总结
 

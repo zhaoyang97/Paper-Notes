@@ -13,13 +13,17 @@ tags:
   - "single-layer intervention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.00898](https://arxiv.org/abs/2507.00898)  
 **代码**: [https://github.com/zifuwan/ONLY](https://github.com/zifuwan/ONLY)  
 **领域**: 幻觉检测  
-**关键词**: hallucination mitigation, contrastive decoding, text-to-visual entropy ratio, training-free, single-layer intervention
+**关键词**: hallucination mitigation, contrastive decoding, text-to-visual entropy ratio, training-free, single-layer intervention  
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/](https://papernotes.org/ICCV2025/hallucination/only_onelayer_intervention_sufficiently_mitigates_hallucinat/)  
 
 ## 一句话总结
 提出ONLY，一种training-free的单层干预解码方法——通过Text-to-Visual Entropy Ratio（TVER）选择偏向文本的attention head生成textually-enhanced logits，然后与原始logits做自适应对比/协作解码，仅增加1.07×推理时间就在POPE上比VCD/M3ID高3.14%，在CHAIR上降低CHAIR_S 6.2个点。

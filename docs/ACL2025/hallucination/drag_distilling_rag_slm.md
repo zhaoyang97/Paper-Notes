@@ -13,6 +13,9 @@ tags:
   - "证据提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAG: Distilling RAG for SLMs from LLMs to Transfer Knowledge and Mitigate Hallucination
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/VILA-Lab/DRAG](https://github.com/VILA-Lab/DRAG)  
 **领域**: 幻觉检测  
 **关键词**: RAG蒸馏, 知识图谱, 小语言模型, 幻觉缓解, 证据提取  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/](https://papernotes.org/ACL2025/hallucination/drag_distilling_rag_slm/)  
 
 ## 一句话总结
 DRAG 提出了一种从大模型向小模型蒸馏 RAG 能力的框架：用大模型（如 GPT-4o）为给定问题生成证据和知识图谱三元组，经排序过滤后作为结构化上下文输入给小模型（2B-9B），无需微调即可将小模型在 ARC-C 上提升高达 27.7%，同时显著减少幻觉。

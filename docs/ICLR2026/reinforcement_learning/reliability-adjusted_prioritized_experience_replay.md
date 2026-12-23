@@ -13,13 +13,17 @@ tags:
   - "离策略 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliability-Adjusted Prioritized Experience Replay
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hmQk2Iwdh0](https://openreview.net/forum?id=hmQk2Iwdh0)  
 **代码**: 论文称将开源（补充材料含源码）  
 **领域**: 强化学习 / 经验回放  
-**关键词**: 经验回放, 优先采样, 时序差分误差, 目标可靠性, 离策略 RL
+**关键词**: 经验回放, 优先采样, 时序差分误差, 目标可靠性, 离策略 RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/](https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/)  
 
 ## 一句话总结
 本文指出 PER 用绝对时序差分误差（TDE）做采样权重时，若目标 Q 值本身不准会"误导学习"，于是提出一个基于轨迹内后续 TDE 之和的"可靠性分数"$R_t$，把采样权重改成"可靠性 × 绝对 TDE"，理论上证明收敛误差严格优于 PER，在经典控制和 Atari-10 上一致超过 PER（Atari-10 峰值中位数高 22.97%）。

@@ -12,6 +12,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-Box Domain Adaptation for Object Detection with Retention-Driven Knowledge Compression
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无（论文未提供）  
 **领域**: 目标检测 / 域适应  
 **关键词**: 黑盒域适应, 目标检测, 终身学习, Mean-Teacher, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/](https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/)  
 
 ## 一句话总结
 在只能调用云端黑盒 API、拿不到源数据也拿不到源模型的最严格隐私约束下做跨域目标检测，本文用终身学习中的"主动遗忘 + 选择性稳固"机制设计了 RDKC：Memory Retention 按可靠度把候选框分区并重分配预测分数以抗噪、Scene Compression 用近-远景对比加权引导细粒度定位，在 4 个跨域 benchmark 上全面超过此前 BBDA SOTA（如 Cityscapes→Foggy mAP 比 DINE 提升 +4.2）。

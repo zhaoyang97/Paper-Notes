@@ -13,6 +13,9 @@ tags:
   - "Hindsight Experience Replay"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLFTSim: Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning
 
 **会议**: CVPR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页](https://ehsan-ami.github.io/rlftsim)  
 **领域**: 自动驾驶 / 交通仿真  
 **关键词**: 多智能体交通仿真、强化学习微调、Realism Meta-metric、目标条件控制、Hindsight Experience Replay  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/](https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/)  
 
 ## 一句话总结
 把预训练好的模仿学习交通仿真模型（SMART）放进闭环里用强化学习再微调：以 Waymo 的真实度元指标 RMM 为奖励，但用一种 Leave-One-Out 改造（MLOO）把它变成低方差、稠密的逐 rollout 奖励，从而在 WOMD 上拿到 SOTA 真实度；再借助目标条件化与 HER，把"可控生成指定场景"的能力也蒸馏进来。

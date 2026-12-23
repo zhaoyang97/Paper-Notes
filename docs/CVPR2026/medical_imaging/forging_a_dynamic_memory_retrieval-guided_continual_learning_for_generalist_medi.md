@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Forging_a_Dynamic_Memory_Retrieval-Guided_Continual_Learning_for_Generalist_Medical_CVPR_2026_paper.html)  
 **代码**: 有（论文标注 Code available，仓库地址以原文为准 ⚠️）  
 **领域**: 医学图像 / 持续学习 / 多模态VLM  
-**关键词**: 持续学习, 检索增强(RAG), 知识蒸馏, 医学VLM, 灾难性遗忘
+**关键词**: 持续学习, 检索增强(RAG), 知识蒸馏, 医学VLM, 灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/](https://papernotes.org/CVPR2026/medical_imaging/forging_a_dynamic_memory_retrieval-guided_continual_learning_for_generalist_medi/)  
 
 ## 一句话总结
 PRIMED 把检索增强（RAG）引入医学 VLM 的持续学习，用一个 1800 万规模的多模态医学检索库 + 3000 条问题池作为"动态记忆"，按当前微调任务实时检索图文对当回放数据，再配合对比知识蒸馏与动态 Fisher 权重约束，在自建的 MGTIL 基准上全指标 SOTA。

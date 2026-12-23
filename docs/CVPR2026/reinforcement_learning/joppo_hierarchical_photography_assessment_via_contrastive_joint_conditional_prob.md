@@ -13,13 +13,17 @@ tags:
   - "VLM 裁判"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JoPPO: Hierarchical Photography Assessment via Contrastive Joint Conditional Probabilistic Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_JoPPO_Hierarchical_Photography_Assessment_via_Contrastive_Joint_Conditional_Probabilistic_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/SpatialVision-Research/JoPPO_CVPR2026  
 **领域**: 强化学习 / VLM-as-a-Judge / 图像美学评估  
-**关键词**: 图像美学评估, GRPO, 条件高斯, 成对胜率, VLM 裁判
+**关键词**: 图像美学评估, GRPO, 条件高斯, 成对胜率, VLM 裁判  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/](https://papernotes.org/CVPR2026/reinforcement_learning/joppo_hierarchical_photography_assessment_via_contrastive_joint_conditional_prob/)  
 
 ## 一句话总结
 JoPPO 把"用 VLM 给图打美学分"从回归单一全局分，升级成在一批图里建模"属性分与总分的联合高斯分布、推导出属性条件下的成对胜率"，并把这个胜率作为 GRPO 的奖励来训练裁判，从而让模型既能给出可解释的多属性子分，又能在排序一致性上显著超过 GPT-4o。

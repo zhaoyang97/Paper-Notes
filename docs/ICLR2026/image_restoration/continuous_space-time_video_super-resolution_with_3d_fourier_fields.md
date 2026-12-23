@@ -13,13 +13,17 @@ tags:
   - "时空建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Space-Time Video Super-Resolution with 3D Fourier Fields
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bLmImy7g1w](https://openreview.net/forum?id=bLmImy7g1w)  
 **代码**: 项目页 https://v3vsr.github.io  
 **领域**: 视频复原 / 连续时空超分  
-**关键词**: 视频超分, 连续表示, Fourier 场, 抗混叠, 时空建模
+**关键词**: 视频超分, 连续表示, Fourier 场, 抗混叠, 时空建模  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/](https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/)  
 
 ## 一句话总结
 这篇论文提出 V3，用一个统一的 3D Fourier 场（Video Fourier Field, VFF）把视频直接表示成 $(x,y,t)$ 空间里一组正弦波的和，抛弃了"空间 INR + 光流 warp"那套割裂又脆弱的做法，让任意空间/时间倍率的超分变成一次连续采样，还能闭式地塞进 Gaussian 点扩散函数做抗混叠，在多个基准上把 PSNR 拉高约 1.5–2 dB 的同时跑得更快、更省显存。

@@ -13,13 +13,17 @@ tags:
   - "OOD泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Shortcut to Induction Head: How Data Diversity Shapes Algorithm Selection in Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.18634](https://arxiv.org/abs/2512.18634)  
 **代码**: 无  
 **领域**: LLM效率 / 机制可解释性  
-**关键词**: Induction Head, 位置捷径, 数据多样性, 算法选择, OOD泛化
+**关键词**: Induction Head, 位置捷径, 数据多样性, 算法选择, OOD泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/](https://papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/)  
 
 ## 一句话总结
 通过严格的理论分析证明了预训练数据的多样性（由"max-sum ratio"刻画）决定了单层Transformer学到的是可泛化的induction head还是无法OOD泛化的位置捷径，并给出了使模型学会induction head的最优预训练分布。

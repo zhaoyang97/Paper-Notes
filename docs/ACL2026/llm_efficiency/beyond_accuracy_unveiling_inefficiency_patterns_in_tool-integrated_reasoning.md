@@ -13,13 +13,17 @@ tags:
   - "推理模式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Accuracy: Unveiling Inefficiency Patterns in Tool-Integrated Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05404](https://arxiv.org/abs/2604.05404)  
 **代码**: [https://github.com/sqs-ustc/tool-reasoning-framework-PTE](https://github.com/sqs-ustc/tool-reasoning-framework-PTE)  
 **领域**: 其他  
-**关键词**: 工具集成推理, 效率指标, KV-Cache, 预填充-解码不对称, 推理模式
+**关键词**: 工具集成推理, 效率指标, KV-Cache, 预填充-解码不对称, 推理模式  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/](https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/)  
 
 ## 一句话总结
 提出 PTE（Prefill Token Equivalents），一个基于硬件感知的工具集成推理效率度量指标，统一了内部推理和外部工具使用的成本，并通过大规模实验揭示了四种 TIR 低效模式：确认性工具使用、工具混合、缺乏工具先验和工具格式崩溃。

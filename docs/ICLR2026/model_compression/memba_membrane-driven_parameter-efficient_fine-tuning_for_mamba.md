@@ -13,13 +13,17 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memba: Membrane-driven Parameter-Efficient Fine-Tuning for Mamba
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.18184](https://arxiv.org/abs/2506.18184)  
 **代码**: [GitHub](https://github.com/Intelligent-Computing-Lab-Panda/Memba)  
 **领域**: 模型压缩  
-**关键词**: Mamba, PEFT, 膜电位, 泄漏积分, 状态空间模型
+**关键词**: Mamba, PEFT, 膜电位, 泄漏积分, 状态空间模型  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/](https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/)  
 
 ## 一句话总结
 提出 Memba，一种受生物神经元膜电位启发的参数高效微调方法，通过在 Mamba 门控分支引入泄漏积分膜（LIM）神经元实现时序自适应，结合 LoRA 放置优化和跨层膜传递，以极少参数在语言和视觉任务上超越现有 Mamba PEFT 方法。

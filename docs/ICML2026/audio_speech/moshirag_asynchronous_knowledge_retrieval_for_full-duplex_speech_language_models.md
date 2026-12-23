@@ -14,13 +14,17 @@ tags:
   - "keyword delay"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2604.12928](https://arxiv.org/abs/2604.12928)  
 **代码**: https://github.com/kyutai-labs/moshi-rag (有)  
 **领域**: 对话系统 / 全双工语音 / 检索增强  
-**关键词**: full-duplex、speech LM、RAG、Moshi、异步检索、keyword delay
+**关键词**: full-duplex、speech LM、RAG、Moshi、异步检索、keyword delay  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/](https://papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/)  
 
 ## 一句话总结
 MoshiRAG 在 Moshi 这一全双工语音模型里加入一个特殊的 ⟨ret⟩ 触发 token，让模型边说边异步调用 LLM/搜索后端去取参考文档，利用"开口到关键词出现"的自然 keyword delay 把 2 秒以内的检索延迟完全藏起来，从而在 LlamaQ/WebQ/TriviaQA/HaluEval 上把语音模型的事实性拉到 GPT-4o Audio 量级，同时保留全双工实时性。

@@ -13,13 +13,17 @@ tags:
   - "像素空间变形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inpaint4Drag: Repurposing Inpainting Models for Drag-Based Image Editing via Bidirectional Warping
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.04582](https://arxiv.org/abs/2509.04582)  
 **代码**: [项目主页](https://visual-ai.github.io/inpaint4drag)  
 **领域**: 图像生成 / 图像编辑  
-**关键词**: 拖拽编辑, 图像修复, 双向warp, 实时预览, 像素空间变形
+**关键词**: 拖拽编辑, 图像修复, 双向warp, 实时预览, 像素空间变形  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/](https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/)  
 
 ## 一句话总结
 

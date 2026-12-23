@@ -13,12 +13,16 @@ tags:
   - "元学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Geometry of Deep Networks: Hyperbolic Representations of Training Dynamics for Intrinsic Explainability
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xq64xkQCak](https://openreview.net/forum?id=Xq64xkQCak)  
 **领域**: 可解释性 / 元网络 / 双曲几何  
-**关键词**: 内在可解释性, 训练动力学, 双曲嵌入, 参数图, 元学习
+**关键词**: 内在可解释性, 训练动力学, 双曲嵌入, 参数图, 元学习  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/](https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/)  
 
 ## 一句话总结
 本文把一个 MLP 的整段训练轨迹看成一串"参数图"快照，并用一个保持排列对称性的双曲图注意力元网络（GTH-GMN）把它们嵌入 Poincaré 球，从而在负曲率空间里还原网络在训练过程中的自组织几何，既能在 INR 分类、泛化预测、正弦回归等任务上匹配强基线，又能直接从嵌入的径向/角向结构读出可解释信号。

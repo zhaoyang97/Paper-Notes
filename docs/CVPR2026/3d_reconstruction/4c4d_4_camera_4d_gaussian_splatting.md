@@ -13,13 +13,17 @@ tags:
   - "几何-外观平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4C4D: 4 Camera 4D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.04063](https://arxiv.org/abs/2604.04063)  
 **代码**: [项目页](https://junshengzhou.github.io/4C4D)  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯溅射, 稀疏视角, 动态场景重建, 神经衰减函数, 几何-外观平衡
+**关键词**: 4D高斯溅射, 稀疏视角, 动态场景重建, 神经衰减函数, 几何-外观平衡  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/)  
 
 ## 一句话总结
 提出 4C4D 框架，通过神经衰减函数（Neural Decaying Function）自适应控制高斯不透明度衰减，解决稀疏（仅4个相机）4D高斯溅射中几何与外观学习的不平衡问题，在多个数据集上达到SOTA。

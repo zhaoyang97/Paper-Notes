@@ -13,13 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Adversarial Transferability with Local Perturbation Augmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mi_Improving_Adversarial_Transferability_with_Local_Perturbation_Augmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 对抗迁移性, 局部扰动增强, 子空间采样, 扰动初始化, 黑盒攻击
+**关键词**: 对抗迁移性, 局部扰动增强, 子空间采样, 扰动初始化, 黑盒攻击  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/](https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/)  
 
 ## 一句话总结
 本文指出迭代式对抗攻击会让扰动"过拟合"到代理模型的局部梯度特征、从而难迁移到别的模型，提出 LPAA：在每次迭代里用随机掩码构造多个增强的局部子空间、聚合子空间梯度来把更新推向更泛化的方向，再配一个面向迁移性的扰动初始化策略，在 CNN 与 ViT 上显著超过现有 SOTA 迁移攻击。

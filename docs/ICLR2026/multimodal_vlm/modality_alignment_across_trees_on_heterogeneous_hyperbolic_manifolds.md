@@ -14,6 +14,9 @@ tags:
   - "分类学开集识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://mcislab-manifold-learning.github.io/HypModalAlign/](https://mcislab-manifold-learning.github.io/HypModalAlign/)  
 **领域**: 多模态 / 视觉-语言对齐  
 **关键词**: 模态对齐, 层次特征树, 双曲流形, 不同曲率, 中间流形, 分类学开集识别  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/](https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/)  
 
 ## 一句话总结
 针对"文本是层次特征、图像只有一个特征"造成的不对称对齐问题，本文同时为图文构建**层次特征树**，把两棵树嵌入**曲率不同的双曲流形**，再通过一个用 KL 散度求出的**中间流形**完成异质流形对齐，在分类学开集识别上显著超越强基线。

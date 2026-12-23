@@ -13,13 +13,17 @@ tags:
   - "轻量 planner"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2604.10567](https://arxiv.org/abs/2604.10567)  
 **代码**: 无  
 **领域**: LLM效率 / 扩散语言模型 / 非自回归解码  
-**关键词**: dLLM, 非自回归解码, proximity bias, EOS overflow, 轻量 planner
+**关键词**: dLLM, 非自回归解码, proximity bias, EOS overflow, 轻量 planner  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/](https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/)  
 
 ## 一句话总结
 本文系统刻画了 masked 扩散语言模型 (dLLM) 在**完全非自回归 (NAR) 解码**下的失败机制——proximity bias 导致 confidence-based 采样退化为反向自回归并被 EOS 过早占满，再用一个 5M 参数的轻量 planner + EOS 温度退火**只在第一步**干预 unmasking 位置，就在 GSM8K 等推理任务上将 LLaDA 8B 的 NAR 解码平均提升 2.8–4.3 个点而几乎无额外开销。

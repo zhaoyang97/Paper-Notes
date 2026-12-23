@@ -13,13 +13,17 @@ tags:
   - "扩散补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Guides Images: Consistent Video Amodal Completion with Rectified In-Context Exemplar Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Image_Guides_Images_Consistent_Video_Amodal_Completion_with_Rectified_In-Context_CVPR_2026_paper.html)  
 **代码**: https://github.com/xxyCSCV/IC-Amodal （有）  
 **领域**: 视频理解 / 扩散模型 / 视频补全  
-**关键词**: 视频非模态补全, 训练免微调, 视觉 in-context, 注意力调制, 扩散补全
+**关键词**: 视频非模态补全, 训练免微调, 视觉 in-context, 注意力调制, 扩散补全  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/](https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/)  
 
 ## 一句话总结
 IC-Amodal 提出一个**训练免微调**的视频非模态补全（VAC）框架：直接借用预训练图像 inpainting 模型（Flux.1-Fill），把 VAC 重述成"整流式 in-context 学习"——用双帧协同构造可靠样例解决冷启动，再通过子区域注意力权重调制把模型注意力锚定到样例上，从而在不训练的情况下同时拿到开放世界泛化和帧间一致性，超过需要在合成数据上微调的 SOTA。

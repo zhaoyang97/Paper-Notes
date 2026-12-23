@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLIER: Generative Legal Inference and Evidence Ranking for Legal Case Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23779](https://arxiv.org/abs/2604.23779)  
 **代码**: 待确认  
 **领域**: 信息检索 / 法律 NLP  
-**关键词**: 法律案例检索, 生成式推理, 罪名-要件, 多视图证据融合, 知识蒸馏
+**关键词**: 法律案例检索, 生成式推理, 罪名-要件, 多视图证据融合, 知识蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/](https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/)  
 
 ## 一句话总结
 本文提出 **GLIER**：把法律案例检索（LCR）从"直接文本相似度匹配"重写为"先用 seq2seq 联合生成 *罪名 + 构成要件* 这一隐变量、再用多视图（生成置信 + 结构匹配 + 词项 BM25）MLP 融合"的两阶段框架，在 LeCaRD/LeCaRDv2 上超越 SAILER、KELLER，且只用 10% 数据训练就能击败强基线的全量结果。

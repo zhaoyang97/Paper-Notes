@@ -13,13 +13,17 @@ tags:
   - "实时生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Generation of Streamable Talking Portrait Video with Reference-Guided Deep Compression VAEs
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.01620](https://arxiv.org/abs/2606.01620)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 说话人像视频, 流式生成, 深度压缩VAE, 自回归整流流, 实时生成
+**关键词**: 说话人像视频, 流式生成, 深度压缩VAE, 自回归整流流, 实时生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/](https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/)  
 
 ## 一句话总结
 微软团队提出一个**实时、可流式**的音频驱动说话人像视频生成框架：用「参考图引导 + 因果残差」的深度压缩 VAE 把视频压到 768× 的紧凑 latent，再用分块自回归的整流流 Transformer 逐块生成 latent，做到 42 FPS（比现有扩散方法快 25× 以上），同时画质与大模型持平甚至更好。

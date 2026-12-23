@@ -13,13 +13,17 @@ tags:
   - "损失函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Implicit Biases of Design Choices for Time Series Foundation Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5jkzTzV5Ao](https://openreview.net/forum?id=5jkzTzV5Ao)  
 **代码**: https://github.com/amazon-science/TSFM-Biases (有)  
 **领域**: 时间序列基础模型  
-**关键词**: 时间序列基础模型, 归纳偏置, patch size, 量化嵌入, 损失函数
+**关键词**: 时间序列基础模型, 归纳偏置, patch size, 量化嵌入, 损失函数  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/](https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/)  
 
 ## 一句话总结
 这篇论文不造新模型、不刷榜，而是系统地把时间序列基础模型（TSFM）的三个常见设计旋钮——patch size、嵌入方式（离散量化 vs 连续）、训练损失（CE vs L1/L2）——映射到三类「隐式偏置」（时间偏置、几何偏置、回归到均值偏置），用理论加受控实验说明每个旋钮如何塑造模型的频率/周期偏好、几何结构和不确定性下的预测形态，并以离群点处理为例展示这些偏置如何复杂地相互纠缠。

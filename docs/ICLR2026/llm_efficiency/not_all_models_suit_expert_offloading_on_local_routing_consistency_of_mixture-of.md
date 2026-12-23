@@ -13,13 +13,17 @@ tags:
   - "边端部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Models Suit Expert Offloading: On Local Routing Consistency of Mixture-of-Expert Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2XMAUP74ig](https://openreview.net/forum?id=2XMAUP74ig)  
 **代码**: https://github.com/ljcleo/moe-lrc  
 **领域**: LLM效率  
-**关键词**: 混合专家, 专家卸载, 路由一致性, 缓存命中率, 边端部署
+**关键词**: 混合专家, 专家卸载, 路由一致性, 缓存命中率, 边端部署  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/](https://papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/)  
 
 ## 一句话总结
 本文提出 SRP 和 SCH 两个指标来量化 MoE 模型的「局部路由一致性」（连续 token 是否倾向激活同一批专家），在 20 个真实 MoE LLM + 一系列受控 toy 模型上系统分析，揭示了局部负载均衡 vs 路由一致性的权衡、共享专家会损害一致性、域专精专家最有利于一致性等规律，并给出「缓存大小取激活专家数 2 倍最划算」的部署结论。

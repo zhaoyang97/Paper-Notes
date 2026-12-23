@@ -15,6 +15,9 @@ tags:
   - "ImageNet 重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Variational Autoencoding via Policy Search
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [drolet.io/daps](https://drolet.io/daps)  
 **领域**: 图像生成 / 离散表示学习 / 自编码器  
 **关键词**: 离散 VAE、策略搜索、ELBO、自回归编码器、信任域、有效样本量、ImageNet 重建  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/](https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/)  
 
 ## 一句话总结
 把离散 VAE 编码器的训练重新表述成一个 KL 正则化的策略搜索问题——用非参数目标分布的自然梯度去更新参数化编码器（加权最大似然），从而完全绕开 Gumbel-Softmax、直通估计和反向传播采样路径，让自回归离散编码器在 ImageNet 这种高维数据上也能稳定训练并超过量化类方法。

@@ -13,13 +13,17 @@ tags:
   - "贝叶斯神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeRoute: Adaptive Model Selection for Efficient and Accurate Safety Guardrails in Large Language Models
 
 **会议**: ACL2025  
 **arXiv**: [2502.12464](https://arxiv.org/abs/2502.12464)  
 **代码**: 未公开  
 **领域**: LLM安全  
-**关键词**: LLM安全, 安全护栏, 模型路由, 自适应选择, 效率-精度权衡, 贝叶斯神经网络
+**关键词**: LLM安全, 安全护栏, 模型路由, 自适应选择, 效率-精度权衡, 贝叶斯神经网络  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/](https://papernotes.org/ACL2025/llm_safety/saferoute_adaptive_model_selection_for_efficient_and_accurate_safety_guardrails_/)  
 
 ## 一句话总结
 

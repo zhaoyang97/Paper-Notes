@@ -13,13 +13,17 @@ tags:
   - "模型扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoT: Federated Unlearning via Weight Negation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.05657](https://arxiv.org/abs/2503.05657)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 联邦遗忘, 权重取反, 层间协同适应, 隐私保护, 模型扰动
+**关键词**: 联邦遗忘, 权重取反, 层间协同适应, 隐私保护, 模型扰动  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/](https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/)  
 
 ## 一句话总结
 提出 NoT 算法，通过对全局模型特定层的权重乘以 -1（取反）来破坏层间协同适应从而实现遗忘，再用保留数据微调恢复性能，无需额外存储或访问目标数据，在 CIFAR-10/100、Caltech-101 上以最低通信/计算开销显著优于七种基线方法。

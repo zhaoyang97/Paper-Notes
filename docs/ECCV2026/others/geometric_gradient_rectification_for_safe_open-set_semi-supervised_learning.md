@@ -12,13 +12,17 @@ tags:
   - "非对抗更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Gradient Rectification for Safe Open-Set Semi-Supervised Learning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26973](https://arxiv.org/abs/2606.26973)  
 **代码**: [https://github.com/JiaheChen2002/GGR](https://github.com/JiaheChen2002/GGR) (有)  
 **领域**: 自监督 / 表示学习  
-**关键词**: 开放集半监督学习、梯度校正、优化几何、伪标签噪声、非对抗更新
+**关键词**: 开放集半监督学习、梯度校正、优化几何、伪标签噪声、非对抗更新  
+**网页版**: [https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/](https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/)  
 
 ## 一句话总结
 本文提出 GGR（Geometric Gradient Rectification），一种即插即用的梯度空间校正框架：以有监督梯度为锚点，将与之冲突的无监督辅助梯度投影到安全半空间内，使辅助更新在所选参数块上与有监督方向保持一阶非对抗，从而在不依赖精确 OOD 检测的前提下同时提升闭集泛化与开集鲁棒性。

@@ -13,13 +13,17 @@ tags:
   - "双臂操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalizable Robotic Manipulation in Dynamic Environments
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.15620](https://arxiv.org/abs/2603.15620)  
 **代码**: [https://github.com/H-EmbodVis/DOMINO](https://github.com/H-EmbodVis/DOMINO)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 动态操作、视觉-语言-动作模型、光流、未来预测、双臂操作
+**关键词**: 动态操作、视觉-语言-动作模型、光流、未来预测、双臂操作  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/](https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/)  
 
 ## 一句话总结
 针对现有 VLA 只会抓静止物体、面对运动目标就失灵的痛点，本文构建了含 11.7 万条轨迹、35 个任务的动态操作基准 DOMINO，并提出用「历史光流 + 物体级未来特征预测」武装 VLA 的 PUMA 架构，在动态任务上把成功率绝对提升 6.3%。

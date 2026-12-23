@@ -13,13 +13,17 @@ tags:
   - "偏差检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Human and LLM Judgments: Understanding and Narrowing the Gap
 
 **会议**: NEURIPS2025  
 **arXiv**: [2508.12792](https://arxiv.org/abs/2508.12792)  
 **代码**: [https://github.com/felipemaiapolo/bridge](https://github.com/felipemaiapolo/bridge)  
 **领域**: LLM 其他  
-**关键词**: LLM-as-Judge, 人类-LLM对齐, 统计框架, 校准, 偏差检验
+**关键词**: LLM-as-Judge, 人类-LLM对齐, 统计框架, 校准, 偏差检验  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/](https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/)  
 
 ## 一句话总结
 提出Bridge统计框架，通过序数logistic回归建模人类和LLM评判之间的潜在关系，以少量人类标签改善LLM评判的校准和对齐，同时支持对系统性偏差的正式统计检验。

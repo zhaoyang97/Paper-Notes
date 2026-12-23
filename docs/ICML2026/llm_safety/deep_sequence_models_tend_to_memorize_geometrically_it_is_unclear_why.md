@@ -14,13 +14,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Sequence Models Tend to Memorize Geometrically; It Is Unclear Why
 
 **会议**: ICML 2026  
 **arXiv**: [2510.26745](https://arxiv.org/abs/2510.26745)  
 **代码**: https://github.com/shahriarnz14/geometric_memory  
 **领域**: 安全  
-**关键词**: 几何记忆, 联想记忆, 隐式推理, 谱偏置, Node2Vec, Transformer
+**关键词**: 几何记忆, 联想记忆, 隐式推理, 谱偏置, Node2Vec, Transformer  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/](https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/)  
 
 ## 一句话总结
 本文指出 Transformer / Mamba 在死记硬背图的边时并不会真的退化成查找表（联想记忆），而是会自发把节点嵌入排成一种编码了多跳全局结构的"几何记忆"，并通过 path-star 实验证明这种几何让隐式推理变得反常地容易，但其出现既不能归因于监督、容量也不能归因于优化压力，留下一个新的"记忆之谜"。

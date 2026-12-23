@@ -13,13 +13,17 @@ tags:
   - "去噪训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration
 
 **会议**: ICML 2025  
 **arXiv**: [2410.01723](https://arxiv.org/abs/2410.01723)  
 **代码**: [https://github.com/YSGuoUST/HarmoniCa](https://github.com/YSGuoUST/HarmoniCa)  
 **领域**: 图像复原  
-**关键词**: 扩散 Transformer, 特征缓存, 推理加速, 训练-推理对齐, 去噪训练
+**关键词**: 扩散 Transformer, 特征缓存, 推理加速, 训练-推理对齐, 去噪训练  
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/](https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/)  
 
 ## 一句话总结
 提出 HarmoniCa 框架，通过 Step-Wise Denoising Training (SDT) 和 Image Error Proxy-Guided Objective (IEPO) 两大设计解决现有学习型特征缓存方法中训练与推理不对齐的问题，在 PixArt-α 等 8 种模型上实现超 40% 延迟降低（2.07× 理论加速）且不损失生成质量。

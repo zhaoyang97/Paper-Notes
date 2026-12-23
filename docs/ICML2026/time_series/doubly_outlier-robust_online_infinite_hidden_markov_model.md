@@ -13,13 +13,17 @@ tags:
   - "Posterior Influence Function"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Outlier-Robust Online Infinite Hidden Markov Model
 
 **会议**: ICML 2026  
 **arXiv**: [2604.14322](https://arxiv.org/abs/2604.14322)  
 **代码**: 无  
 **领域**: 时间序列 / 贝叶斯在线学习 / Regime Switching  
-**关键词**: 无限隐马尔可夫模型, 在线推断, 鲁棒贝叶斯, 异常值, Posterior Influence Function
+**关键词**: 无限隐马尔可夫模型, 在线推断, 鲁棒贝叶斯, 异常值, Posterior Influence Function  
+**网页版**: [https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/](https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/)  
 
 ## 一句话总结
 本文提出 BR-iHMM：把"鲁棒观测更新（WoLF）"与"批量化状态推断（degenerate sticky HDP prior）"结合起来，给在线无限隐马模型同时在观测空间和状态空间提供有界的 Posterior Influence Function（PIF），在金融订单簿、电力负荷、合成回归三类含异常值的流式数据上把一步预测 RMSE 最多降低 67%。

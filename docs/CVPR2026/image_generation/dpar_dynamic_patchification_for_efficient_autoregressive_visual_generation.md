@@ -13,6 +13,9 @@ tags:
   - "VQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPAR: Dynamic Patchification for Efficient Autoregressive Visual Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/dsrivastavv/DPAR  
 **领域**: 图像生成  
 **关键词**: 自回归图像生成, 动态切块, 熵引导token合并, 高效Transformer, VQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/](https://papernotes.org/CVPR2026/image_generation/dpar_dynamic_patchification_for_efficient_autoregressive_visual_generation/)  
 
 ## 一句话总结
 DPAR 用一个轻量熵模型算出每个图像 token 的「下一 token 预测熵」，把低信息区域（天空、墙面）的相邻 token 动态合并成变长 patch、高信息区域保留 token 级粒度，让 decoder-only 自回归 Transformer 在「更少的 patch」上做 next-patch 预测，从而在 ImageNet 256/384 上减少 1.81×/2.06× token 数、最高省 40.4% 训练 FLOPs，同时 FID 反而最高提升 29.6%。

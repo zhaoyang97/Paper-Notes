@@ -13,13 +13,17 @@ tags:
   - "偏好混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIL: Self-Amplified Iterative Learning for Diffusion Model Alignment with Minimal Human Feedback
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wKdg1DDOrW](https://openreview.net/forum?id=wKdg1DDOrW)  
 **代码**: 无  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: 扩散模型对齐, 自奖励, 迭代自举, DPO, 偏好混合
+**关键词**: 扩散模型对齐, 自奖励, 迭代自举, DPO, 偏好混合  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/](https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/)  
 
 ## 一句话总结
 SAIL 让扩散模型充当自己的"老师"：从极少量人工标注的偏好种子出发，模型自己生成样本、用从扩散损失推导出的隐式奖励给样本排序、再用这些自标注数据闭环微调自己，仅用约 6% 的偏好数据就在 HPSv2、Pick-a-Pic、PartiPrompts 上超过 DiffusionDPO。

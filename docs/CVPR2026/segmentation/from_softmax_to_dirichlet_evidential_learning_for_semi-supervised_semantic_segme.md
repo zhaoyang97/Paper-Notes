@@ -13,13 +13,17 @@ tags:
   - "教师-学生框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Softmax to Dirichlet: Evidential Learning for Semi-supervised Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_From_Softmax_to_Dirichlet_Evidential_Learning_for_Semi-supervised_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 半监督语义分割  
-**关键词**: 证据学习, Dirichlet分布, 不确定性估计, 伪标签筛选, 教师-学生框架
+**关键词**: 证据学习, Dirichlet分布, 不确定性估计, 伪标签筛选, 教师-学生框架  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/](https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/)  
 
 ## 一句话总结
 针对半监督分割中 softmax 置信度因网络过自信而无法可靠筛选伪标签的问题，本文用证据学习把每像素的类概率建模成 Dirichlet 分布、直接得到原则化的不确定性，并进一步提出 HESS 解耦"排他证据"与"集体证据"，作为即插即用模块接到 UniMatch/UniMatch V2 上，在 Pascal/Cityscapes/COCO 三个基准的低标注设定下稳定涨点（最难的 1/16 划分上最高 +2.3% mIoU）。

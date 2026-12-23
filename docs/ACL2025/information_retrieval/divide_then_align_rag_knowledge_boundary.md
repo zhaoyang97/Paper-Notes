@@ -13,13 +13,17 @@ tags:
   - "RAFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20871](https://arxiv.org/abs/2505.20871)  
 **代码**: [https://github.com/Divide-Then-Align](https://github.com/Divide-Then-Align)  
 **领域**: LLM Agent / RAG / 对齐  
-**关键词**: RAG knowledge boundary, honest alignment, DPO, abstention, RAFT
+**关键词**: RAG knowledge boundary, honest alignment, DPO, abstention, RAFT  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/](https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/)  
 
 ## 一句话总结
 DTA 提出将 RAG 查询按参数知识边界和检索知识边界划分为四个象限，对"两者都不知道"的查询构造偏好数据用 DPO 训练模型回答"我不知道"，解决了 RAFT 模型即使在检索完全噪声时也强行生成答案的问题，在准确率和适当弃权之间实现了有效平衡。

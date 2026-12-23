@@ -13,13 +13,17 @@ tags:
   - "排名反转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFT Overtraining Predicts Rank Inversion via Entropy Collapse Under RLVR
 
 **会议**: ICML2026  
 **arXiv**: [2606.18487](https://arxiv.org/abs/2606.18487)  
 **代码**: https://github.com/siddharthaphale/entropy-collapse-rlvr  
 **领域**: 对齐RLHF / RLVR后训练  
-**关键词**: 熵坍缩, GRPO, RLVR, 检查点选择, 排名反转
+**关键词**: 熵坍缩, GRPO, RLVR, 检查点选择, 排名反转  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/](https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/)  
 
 ## 一句话总结
 作者发现"挑 SFT 阶段 pass@1 最高的检查点去做 GRPO"这条业界默认规则在代码生成上会系统性翻车——SFT 训得越久 pass@1 越高、但 GRPO 后的 pass@10 反而单调下跌（0.806→0.481），根因是过度 SFT 压扁了输出分布、让 GRPO 的组内优势方差归零、梯度消失，作者用一条闭式阈值 $p^*(g)$ 和一套"预训练熵筛查 + 早期熵监控"两阶段诊断把高危检查点提前揪出来。

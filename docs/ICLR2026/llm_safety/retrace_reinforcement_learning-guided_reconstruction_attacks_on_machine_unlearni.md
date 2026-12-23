@@ -13,13 +13,17 @@ tags:
   - "隐私泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTrace: Reinforcement Learning-Guided Reconstruction Attacks on Machine Unlearning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wKi4Jeqqrb](https://openreview.net/forum?id=wKi4Jeqqrb)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 机器遗忘, 重构攻击, 强化学习, 遗忘痕迹, 隐私泄露
+**关键词**: 机器遗忘, 重构攻击, 强化学习, 遗忘痕迹, 隐私泄露  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/](https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/)  
 
 ## 一句话总结
 把"被遗忘数据"的恢复建模成强化学习问题——用遗忘前后两个模型之间残留的差异（trace）当作奖励信号，引导一个生成器在输入空间里搜索高奖励区域，从而在 ResNet 和 DistilBERT 等大模型上重构出本该被删除的样本与类别分布，实例级恢复成功率最高达 73.1%。

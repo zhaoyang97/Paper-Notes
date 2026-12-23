@@ -13,13 +13,17 @@ tags:
   - "特征归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Derivative-Free Diffusion Manifold-Constrained Gradient for Unified XAI
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15265](https://arxiv.org/abs/2411.15265)  
 **代码**: 无  
 **领域**: 可解释AI / XAI  
-**关键词**: 无梯度梯度估计、扩散模型、集成卡尔曼滤波、反事实解释、特征归因
+**关键词**: 无梯度梯度估计、扩散模型、集成卡尔曼滤波、反事实解释、特征归因  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/](https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/)  
 
 ## 一句话总结
 本文提出 FreeMCG，利用扩散模型生成流形上的粒子集合并结合集成卡尔曼滤波近似模型梯度在数据流形上的投影，首次统一了特征归因和反事实解释两大 XAI 任务，且仅需黑盒模型访问。

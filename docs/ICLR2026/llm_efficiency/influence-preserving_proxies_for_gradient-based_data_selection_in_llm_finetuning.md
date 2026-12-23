@@ -15,6 +15,9 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-Tuning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/csr16/IProX](https://github.com/csr16/IProX)  
 **领域**: LLM 高效化 / 数据选择  
 **关键词**: 梯度数据选择, Influence Function, TracIn, 代理模型, 低秩压缩, SVD, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/](https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/)  
 
 ## 一句话总结
 IPROX 不再用现成小模型当代理来做梯度影响力数据选择，而是从目标 LLM 直接"蒸出"一个保留影响力信息的低秩代理——先用影响力加权的 SVD 压缩、再用梯度对齐微调，使得一个更小的代理在选数据时甚至胜过更大的现成代理。

@@ -13,13 +13,17 @@ tags:
   - "早期预警"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phase Transitions in Affective Meaning Divergence: The Hidden Drift Before the Break
 
 **会议**: ACL2026  
 **arXiv**: [2605.09043](https://arxiv.org/abs/2605.09043)  
 **代码**: https://github.com/iamdiluxedbutcooler/phase_transition_amd  
 **领域**: 社交计算 / 对话动力学 / 情感语义建模  
-**关键词**: 情感语义分歧, 临界转变, 对话破裂, 修复协调, 早期预警
+**关键词**: 情感语义分歧, 临界转变, 对话破裂, 修复协调, 早期预警  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/](https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/)  
 
 ## 一句话总结
 这篇论文把对话破裂前的“同词不同情感理解”形式化为 Affective Meaning Divergence，并用熵正则博弈证明修复概率会发生鞍结分岔，再在 Conversations Gone Awry 上观察到方差上升等 critical slowing down 早期预警信号。

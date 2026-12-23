@@ -13,13 +13,17 @@ tags:
   - "NAVSIM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/prioreye_geospatial_visual_priors_for_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/prioreye_geospatial_visual_priors_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorEye: Geospatial Visual Priors for End-to-End Autonomous Driving
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31830](https://arxiv.org/abs/2606.31830)  
 **代码**: 暂无公开代码（项目页：[https://ori-mrg.github.io/PriorEye](https://ori-mrg.github.io/PriorEye)）  
 **领域**: 自动驾驶  
-**关键词**: 端到端自动驾驶、地理空间视觉先验、记忆增强、鲁棒性、NAVSIM
+**关键词**: 端到端自动驾驶、地理空间视觉先验、记忆增强、鲁棒性、NAVSIM  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/prioreye_geospatial_visual_priors_for_end-to-end_autonomous_driving/](https://papernotes.org/ECCV2026/autonomous_driving/prioreye_geospatial_visual_priors_for_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 

@@ -11,13 +11,17 @@ description: '[NeurIPS 2026][LLM Agent][智能体评测] 针对现有智能体�
   提出了首个涵盖技能使用、开放探索、长上下文推理、多模态理解与跨平台协调五大核心能力的动态真实环境基准，通过三角色信息隔离防火墙与细粒度检查点机制实现了高可信的多轮交互式评测。'
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.08768](https://arxiv.org/abs/2607.08768)  
 **代码**: [https://github.com/HKU-MMLab/UniClawBench](https://github.com/HKU-MMLab/UniClawBench)  
 **领域**: 其他  
-**关键词**: 智能体评测, 主动式智能体, 闭环评测, 真实环境基准, 多轮交互
+**关键词**: 智能体评测, 主动式智能体, 闭环评测, 真实环境基准, 多轮交互  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/](https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/)  
 
 ## 一句话总结
 针对现有智能体评测依赖沙盒静态快照、缺乏多轮闭环交互且场景分类模糊的瓶颈，UniClawBench 提出了首个涵盖技能使用、开放探索、长上下文推理、多模态理解与跨平台协调五大核心能力的动态真实环境基准，通过三角色信息隔离防火墙与细粒度检查点机制实现了高可信的多轮交互式评测。

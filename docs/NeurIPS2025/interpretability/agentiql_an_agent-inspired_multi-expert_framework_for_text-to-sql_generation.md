@@ -13,13 +13,17 @@ tags:
   - "Spider benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentiQL: An Agent-Inspired Multi-Expert Framework for Text-to-SQL Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10661](https://arxiv.org/abs/2510.10661)  
 **代码**: 将公开  
 **领域**: 可解释性  
-**关键词**: Text-to-SQL, multi-expert, question decomposition, adaptive routing, Spider benchmark
+**关键词**: Text-to-SQL, multi-expert, question decomposition, adaptive routing, Spider benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/](https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/)  
 
 ## 一句话总结
 提出 AgentiQL，一个多专家 agent 框架用于 Text-to-SQL：reasoning agent 分解问题为子问题，coding agent 生成子查询，refinement 步骤校正列选择，adaptive router 在基线解析器和模块化 pipeline 之间智能路由，使用 14B 开源模型达到 86.07% EX（Spider），接近 GPT-4 SOTA(89.65%)。

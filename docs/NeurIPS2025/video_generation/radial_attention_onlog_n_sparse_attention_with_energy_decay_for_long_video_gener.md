@@ -13,13 +13,17 @@ tags:
   - "LoRA 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.19852](https://arxiv.org/abs/2506.19852)  
 **代码**: [https://github.com/mit-han-lab/radial-attention](https://github.com/mit-han-lab/radial-attention)  
 **领域**: 高效视频生成 / 稀疏注意力  
-**关键词**: 稀疏注意力, 时空能量衰减, O(n log n), 长视频生成, LoRA 微调
+**关键词**: 稀疏注意力, 时空能量衰减, O(n log n), 长视频生成, LoRA 微调  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/](https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/)  
 
 ## 一句话总结
 Radial Attention 发现了视频扩散模型中注意力分数随时空距离指数衰减的"时空能量衰减"现象，据此设计了一种 O(n log n) 复杂度的静态稀疏注意力掩码，在 HunyuanVideo/Wan2.1 等模型上实现最高 3.7× 推理加速，并通过 LoRA 微调支持 4× 更长视频生成。

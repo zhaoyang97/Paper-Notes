@@ -14,6 +14,9 @@ tags:
   - "特征对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying Robust Neural Pathways: Few-Shot Adversarial Mask Tuning for Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/wonjeongchoi/AdvMask](https://github.com/wonjeongchoi/AdvMask)  
 **领域**: 安全  
 **关键词**: CLIP, 对抗鲁棒性, 二值掩码, 少样本, 鲁棒神经通路, 特征对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/](https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/)  
 
 ## 一句话总结
 本文提出 AdvMask：不改动 CLIP 预训练权重，只在视觉编码器上学一组二值掩码、关掉对对抗扰动敏感的参数，从而"挖出"一条天然抗攻击的鲁棒神经通路，并配合逐层自适应特征对齐损失（LAFA）专攻少样本场景下的对抗鲁棒微调。

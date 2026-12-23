@@ -13,13 +13,17 @@ tags:
   - "过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.10520](https://arxiv.org/abs/2602.10520)  
 **代码**: https://github.com/jonwill8/RLTT.git  
 **领域**: LLM 推理 / 强化学习 / 循环 Transformer  
-**关键词**: Looped Language Model, 隐式推理, 轨迹级信用分配, GRPO, 过程奖励
+**关键词**: Looped Language Model, 隐式推理, 轨迹级信用分配, GRPO, 过程奖励  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/](https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/)  
 
 ## 一句话总结
 针对 Looped Language Model（LoopLM）在每个 token 输出前会反复迭代 $T_{\max}$ 次潜在表征的特点，本文提出 RLTT：把 GRPO 中"只奖励最后一圈"的策略梯度改成"按权重 $\omega_t$ 给每一圈的 next-token 分布都打分"，在不引入外部 verifier、计算开销几乎为零的情况下，把 Ouro-2.6B 在 MATH/AIME/BeyondAIME 上的平均准确率提升 +10.9%，并出现训练时间下降 10% + 响应长度自发缩短的副产物。

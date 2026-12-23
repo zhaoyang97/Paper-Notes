@@ -13,6 +13,9 @@ tags:
   - "CLIP/SigLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Aware Batch Sampling Improves Language-Image Pretraining
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://cabs-vlp.github.io  
 **领域**: 多模态VLM  
 **关键词**: 视觉-语言预训练, 数据筛选, 在线批采样, 概念分布, CLIP/SigLIP  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/](https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/)  
 
 ## 一句话总结
 本文把"数据筛选"从离线、样本级、概念无关的过滤，改成在线、批级、概念感知的采样：先给 1.28 亿图文对标注细粒度概念（DATACONCEPT），再用一个可插拔打分函数 CABS 在训练时实时从超批里挑出符合目标概念分布的子批——分类用"多样性最大化"、检索用"频次最大化"，在 28 个 benchmark 上分类涨 7%、检索涨 9.1%。

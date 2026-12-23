@@ -12,13 +12,17 @@ tags:
   - "控制对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLAF-World: Orienting Latent Actions for Video World Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2602.10104](https://arxiv.org/abs/2602.10104)  
 **代码**: 待确认  
 **领域**: 视频生成 / 世界模型 / 自监督学习  
-**关键词**: 隐式动作学习, 视频世界模型, 跨上下文迁移, 控制对齐
+**关键词**: 隐式动作学习, 视频世界模型, 跨上下文迁移, 控制对齐  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/](https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/)  
 
 ## 一句话总结
 OLAF-World 通过**序列级控制-效应对齐**（Seq∆-REPA）学习可迁移的隐式动作——把无标注视频转化为动作可控的视频世界模型，实现跨上下文的零样本动作迁移；用 1 分钟的标注数据即可达到 AdaWorld 2 小时数据下的性能（旋转控制精度 0.4680 vs 0.6420）。

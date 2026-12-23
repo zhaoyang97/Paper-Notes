@@ -15,6 +15,9 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing Generalization Failures from Representational Geometry Markers
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 表征几何 / 泛化分析  
 **关键词**: 表征几何, OOD 泛化, 物体流形, GLUE, 有效维度, 模型选择, 迁移学习  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/](https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/)  
 
 ## 一句话总结
 借鉴医学"生物标志物"的自上而下思路，本文用**只在分布内（ID）数据上测量的物体流形几何量**（有效维度 $D_\text{eff}$ 与利用率 $\Psi_\text{eff}$）作为预后指标，无需任何 OOD 信息就能预测模型在分布外（OOD）的泛化失败，并据此挑选迁移性更好的预训练权重。

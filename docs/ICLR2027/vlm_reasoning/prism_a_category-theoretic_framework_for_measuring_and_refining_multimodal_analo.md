@@ -13,6 +13,9 @@ tags:
   - "迭代优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: A Category-Theoretic Framework for Measuring and Refining Multimodal Analogies
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=yLeGwz8GDb](https://openreview.net/forum?id=yLeGwz8GDb)  
 **论文**: [OpenReview PDF](https://openreview.net/pdf?id=yLeGwz8GDb)  
 **领域**: VLM Reasoning  
-**关键词**: 多模态类比推理, 视觉隐喻生成, 范畴论, Pullback 评分, 迭代优化
+**关键词**: 多模态类比推理, 视觉隐喻生成, 范畴论, Pullback 评分, 迭代优化  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/](https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/)  
 
 ## 一句话总结
 本文提出基于范畴论的多模态类比度量与迭代优化框架 PRISM：通过四阶段 VLM 管线抽取带语义角色与软边着色的源/目标领域图并计算可解释的 Pullback 评分（在 AnaloBench 叙事类比识别上仅靠该分数即达 82.5% 准确率），再将其作为上下文反馈驱动视觉隐喻生成的测试时迭代修订，在 200 条隐喻评测中将整体 VLM 评委分从 6.83 提升至 7.87，并获得 57.65% 的人工两两偏好率。

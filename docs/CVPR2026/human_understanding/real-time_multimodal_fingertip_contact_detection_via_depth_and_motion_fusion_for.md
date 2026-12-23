@@ -13,13 +13,17 @@ tags:
   - "VR文本输入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Multimodal Fingertip Contact Detection via Depth and Motion Fusion for Vision-Based Human-Computer Interaction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Toshpulatov_Real-Time_Multimodal_Fingertip_Contact_Detection_via_Depth_and_Motion_Fusion_CVPR_2026_paper.html)  
 **代码**: https://muxiddin19.github.io/Multimodal-Fingertip-Contact-Detection-via-Depth-and-Motion-Fusion  
 **领域**: 人体理解 / 单目深度估计 / 人机交互  
-**关键词**: 指尖接触检测, 单目深度估计, 领域微调, 深度-运动融合, VR文本输入
+**关键词**: 指尖接触检测, 单目深度估计, 领域微调, 深度-运动融合, VR文本输入  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/](https://papernotes.org/CVPR2026/human_understanding/real-time_multimodal_fingertip_contact_detection_via_depth_and_motion_fusion_for/)  
 
 ## 一句话总结
 这篇论文不发明新网络，而是用一个专门采集的 53,300 对毫米级 RGB-深度数据集，把现成单目深度模型微调到近场指尖场景，再叠加"深度+运动"融合的速度门控状态机判定接触——只用一只普通 RGB 摄像头就把深度误差从 12.3 mm 砍到 3.84 mm（降 68%），接触检测 F1 达 94.4%，让用户在桌面上"盲打"达到 45.6 WPM、字符错误率 3.1%，逼近专用深度硬件与商用 VR 输入。

@@ -13,13 +13,17 @@ tags:
   - "非理想数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IdealTSF: Can Non-Ideal Data Contribute to Enhancing Time Series Forecasting?
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.05442](https://arxiv.org/abs/2512.05442)  
 **代码**: [GitHub](https://github.com/LuckyLJH/IdealTSF)  
 **领域**: 时间序列预测  
-**关键词**: 时序预测, 负样本预训练, 对抗训练, 数据鲁棒性, 非理想数据
+**关键词**: 时序预测, 负样本预训练, 对抗训练, 数据鲁棒性, 非理想数据  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/](https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/)  
 
 ## 一句话总结
 提出 IdealTSF 框架，通过三阶段渐进式设计——负样本预训练模拟非理想数据增强鲁棒性、正样本训练用修复后数据学习趋势、ECOS 优化器引导到平坦极值——在含噪声/缺失的时序数据上 MSE 提升约 10%。

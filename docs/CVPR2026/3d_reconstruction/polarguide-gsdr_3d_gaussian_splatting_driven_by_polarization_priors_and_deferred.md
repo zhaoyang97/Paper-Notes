@@ -13,13 +13,17 @@ tags:
   - "法线估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolarGuide-GSDR: 3D Gaussian Splatting Driven by Polarization Priors and Deferred Reflection for Real-World Reflective Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_PolarGuide-GSDR_3D_Gaussian_Splatting_Driven_by_Polarization_Priors_and_Deferred_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅、偏振成像、镜面反射重建、延迟着色、法线估计
+**关键词**: 3D高斯泼溅、偏振成像、镜面反射重建、延迟着色、法线估计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/](https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/)  
 
 ## 一句话总结
 PolarGuide-GSDR 把偏振成像的物理先验首次嵌入到 3D 高斯泼溅（3DGS）的延迟反射优化中：先用偏振物理模型把镜面/漫反射分离开，再用 3DGS 的几何先验去纠正偏振法线固有的方向歧义，最后用「分离后的镜面图 + 漫反射图 + 去歧义法线 + RGB」多源监督高斯渲染，在真实复杂反射场景下同时拿到更高的重建质量、更准的法线和实时帧率。

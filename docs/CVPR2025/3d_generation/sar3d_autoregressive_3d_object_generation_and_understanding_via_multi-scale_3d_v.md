@@ -13,13 +13,17 @@ tags:
   - "多尺度表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAR3D: Autoregressive 3D Object Generation and Understanding via Multi-scale 3D VQVAE
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16856](https://arxiv.org/abs/2411.16856)  
 **代码**: [https://cyw-3d.github.io/projects/SAR3D/](https://cyw-3d.github.io/projects/SAR3D/)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 自回归模型, VQVAE, 3D理解, 多尺度表示
+**关键词**: 3D生成, 自回归模型, VQVAE, 3D理解, 多尺度表示  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/](https://papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/)  
 
 ## 一句话总结
 

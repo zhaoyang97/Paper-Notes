@@ -12,13 +12,17 @@ tags:
   - "参数曲线拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NURBS Splatting: A Unified Differentiable Rendering Framework for Vector Graphics
 
 **会议**: ECCV2026  
 **arXiv**: [2606.31764](https://arxiv.org/abs/2606.31764)  
 **代码**: [https://github.com/AnicoderAndy/nurbs-splatting](https://github.com/AnicoderAndy/nurbs-splatting)  
 **领域**: others (可微渲染 / 矢量图形)  
-**关键词**: NURBS曲线, 可微渲染, 高斯溅射, 图像矢量化, 参数曲线拟合
+**关键词**: NURBS曲线, 可微渲染, 高斯溅射, 图像矢量化, 参数曲线拟合  
+**网页版**: [https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/](https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/)  
 
 ## 一句话总结
 本文提出NURBS Splatting，通过将NURBS曲线沿弧长自适应采样为各向同性高斯核并使用基于tile的高斯溅射光栅化器进行可微渲染，首次将有理权重和非均匀节点向量纳入2D图像空间端到端优化，在书法重建、分层图像矢量化和单笔画图像抽象等任务上显著超越基于多项式基元的现有方法。

@@ -13,13 +13,17 @@ tags:
   - "自我纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMax: Aggressive Parallel Decoding for dLLMs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.08302](https://arxiv.org/abs/2604.08302)  
 **代码**: [https://github.com/czg1225/DMax](https://github.com/czg1225/DMax)  
 **领域**: LLM 其他  
-**关键词**: 扩散语言模型, 并行解码, 策略内均匀训练, 软并行解码, 自我纠错
+**关键词**: 扩散语言模型, 并行解码, 策略内均匀训练, 软并行解码, 自我纠错  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/](https://papernotes.org/NeurIPS2026/llm_nlp/dmax_aggressive_parallel_decoding_for_dllms/)  
 
 ## 一句话总结
 DMax 针对掩码扩散语言模型在激进并行解码下的级联误差累积瓶颈，提出结合策略内均匀训练与软并行解码的新范式，将离散二值掩码解码重构为嵌入空间的自纠错过程，在 GSM8K 上将每步前向生成 Token 数量（TPF）从 2.04 翻倍跃升至 5.48 且无损精度。

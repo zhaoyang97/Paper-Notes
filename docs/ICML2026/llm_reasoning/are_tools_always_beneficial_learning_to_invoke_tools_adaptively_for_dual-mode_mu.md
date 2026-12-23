@@ -13,6 +13,9 @@ tags:
   - "模式平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Tools Always Beneficial? Learning to Invoke Tools Adaptively for Dual-Mode Multimodal LLM Reasoning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/MQinghe/AutoTool  
 **领域**: 多模态VLM  
 **关键词**: 自适应工具调用, 多模态推理, 强化学习, 视觉定位, 模式平衡  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/](https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/)  
 
 ## 一句话总结
 AutoTool 用强化学习让多模态大模型先判断“这题是否真的需要 zoom-in 工具”，再在工具辅助推理和纯文本推理之间自适应切换，从而在高分辨率感知、定位、幻觉检测和推理任务上同时提升准确率与效率。

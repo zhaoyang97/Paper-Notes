@@ -13,13 +13,17 @@ tags:
   - "立场论文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position on LLM-Assisted Peer Review: Addressing Reviewer Gap through Mentoring and Feedback
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.09182](https://arxiv.org/abs/2601.09182)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: LLM辅助审稿, 同行评审, 导师制, 审稿质量, 立场论文
+**关键词**: LLM辅助审稿, 同行评审, 导师制, 审稿质量, 立场论文  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/](https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/)  
 
 ## 一句话总结
 本文作为立场论文，提出将LLM在同行评审中的角色从"自动生成审稿意见"转向"增强人类审稿能力"——通过LLM驱动的导师系统（三阶段培训+认证）和反馈系统（违规检测+证据反馈+可靠性测试）来缩小审稿质量差距。

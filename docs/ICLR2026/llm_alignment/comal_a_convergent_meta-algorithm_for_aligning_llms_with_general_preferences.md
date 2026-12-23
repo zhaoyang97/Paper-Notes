@@ -13,6 +13,9 @@ tags:
   - "近端算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COMAL: A Convergent Meta-Algorithm for Aligning LLMs with General Preferences
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 对齐RLHF  
 **关键词**: 一般偏好, 纳什均衡, 零和博弈, 末迭代收敛, 近端算子  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/](https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/)  
 
 ## 一句话总结
 COMAL 把"对齐到一般人类偏好"建模成一个原始（无正则）的两人零和博弈，用源自博弈论的 Conceptual Prox 元算法——每轮解一个 KL 正则子博弈、然后把参考策略推进到当前解——首次证明算法能**末迭代收敛到原始博弈的精确纳什均衡**，从而保证对任意对手策略都有 ≥50% 胜率；它能以极小改动套在 DPO/IPO/INPO 等现有方法之上，实测在 Llama-3-8B-Instruct 上对所有对比算法保持 >60.2% 胜率。

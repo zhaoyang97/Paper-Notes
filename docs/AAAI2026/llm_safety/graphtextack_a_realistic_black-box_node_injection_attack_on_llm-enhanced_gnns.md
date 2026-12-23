@@ -15,13 +15,17 @@ tags:
   - "多模态攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphTextack: A Realistic Black-Box Node Injection Attack on LLM-Enhanced GNNs
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12423](https://arxiv.org/abs/2511.12423)  
 **代码**: 待确认  
 **领域**: AI安全/对抗攻击  
-**关键词**: 文本属性图, 对抗攻击, 节点注入, LLM增强GNN, 进化优化, 黑盒攻击, 多模态攻击
+**关键词**: 文本属性图, 对抗攻击, 节点注入, LLM增强GNN, 进化优化, 黑盒攻击, 多模态攻击  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/](https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/)  
 
 ## 一句话总结
 

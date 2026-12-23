@@ -13,13 +13,17 @@ tags:
   - "互蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Structure and Selective Text Jointly Facilitate Image Clustering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3DOgmfZ2k6](https://openreview.net/forum?id=3DOgmfZ2k6)  
 **代码**: https://zizhjiu.github.io/SATC/ (项目页)  
 **领域**: 自监督 / 图像聚类 / 表示学习  
-**关键词**: 图像聚类, CLIP, 图注意力网络, 文本特征选择, 互蒸馏
+**关键词**: 图像聚类, CLIP, 图注意力网络, 文本特征选择, 互蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/](https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/)  
 
 ## 一句话总结
 SATC 用 GAT 给每张图建图、提取 patch 之间的空间结构特征来补 CLIP 缺失的局部结构，再用一个基于"文本紧致度 $\tau$"的选择器自动判断该数据集要不要引入文本特征，最后通过视觉/空间/文本三模态互蒸馏出聚类，在 18 个基准上全面超越 TAC 等 SOTA。

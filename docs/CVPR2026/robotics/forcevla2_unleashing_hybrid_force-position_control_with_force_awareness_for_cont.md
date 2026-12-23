@@ -14,6 +14,9 @@ tags:
   - "力感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForceVLA2: Unleashing Hybrid Force-Position Control with Force Awareness for Contact-Rich Manipulation
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目主页](https://sites.google.com/view/force-vla2/home)  
 **领域**: 机器人操作 / 视觉-语言-动作模型  
 **关键词**: [VLA, 力控制, 混合力-位置控制, MoE, 接触丰富操作, 力感知]  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/](https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/)  
 
 ## 一句话总结
 提出ForceVLA2，首个在VLA框架中统一力感知(force awareness)与混合力-位置控制(hybrid force-position control)的端到端模型：通过Force-based Prompts在VLM中构建跨阶段力感知任务概念，Cross-Scale MoE自适应融合任务语义与实时交互力实现闭环力-位置调节，在5个contact-rich任务上平均成功率66%，超π₀和π₀.5分别48.0%和35.0%。

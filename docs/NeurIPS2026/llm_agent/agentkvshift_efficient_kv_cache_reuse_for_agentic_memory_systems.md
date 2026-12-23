@@ -13,6 +13,9 @@ tags:
   - "上下文漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2607.21604](https://arxiv.org/abs/2607.21604)  
 **代码**: [https://github.com/agiresearch/a-mem](https://github.com/agiresearch/a-mem)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆系统, KV Cache复用, 残差修正, 预填充加速, 上下文漂移
+**关键词**: 智能体记忆系统, KV Cache复用, 残差修正, 预填充加速, 上下文漂移  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/](https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/)  
 
 ## 一句话总结
 针对智能体记忆系统中结构化元数据导致传统KV复用方法失效的难题，提出免训练的探针引导块级残差均值漂移修正（AgentKVShift），仅需刷新10%~30%的Token即可恢复接近全量重计算的推理精度并取得2~3.5倍Prefill加速。

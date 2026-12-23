@@ -13,13 +13,17 @@ tags:
   - "LLM 推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/yggdrasil_bridging_dynamic_speculation_and_static_runtime_for_latency-optimal_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/yggdrasil_bridging_dynamic_speculation_and_static_runtime_for_latency-optimal_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Yggdrasil: Bridging Dynamic Speculation and Static Runtime for Latency-Optimal Tree-Based LLM Decoding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.23858](https://arxiv.org/abs/2512.23858)  
 **代码**: 无  
 **领域**: LLM效率 / 推测解码  
-**关键词**: 推测解码、树结构草稿、编译器优化、延迟优化、LLM 推理加速
+**关键词**: 推测解码、树结构草稿、编译器优化、延迟优化、LLM 推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/yggdrasil_bridging_dynamic_speculation_and_static_runtime_for_latency-optimal_tr/](https://papernotes.org/NeurIPS2025/llm_efficiency/yggdrasil_bridging_dynamic_speculation_and_static_runtime_for_latency-optimal_tr/)  
 
 ## 一句话总结
 

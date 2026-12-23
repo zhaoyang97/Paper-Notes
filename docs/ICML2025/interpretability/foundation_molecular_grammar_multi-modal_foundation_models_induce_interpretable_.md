@@ -12,13 +12,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Grammar
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22948](https://arxiv.org/abs/2505.22948)  
 **代码**: [https://github.com/shiningsunnyday/induction](https://github.com/shiningsunnyday/induction)  
 **领域**: 可解释性  
-**关键词**: 分子语法, 多模态基础模型, 图语法, 可解释性, 分子生成
+**关键词**: 分子语法, 多模态基础模型, 图语法, 可解释性, 分子生成  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/](https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/)  
 
 ## 一句话总结
 FMG 利用多模态基础模型（MMFM）的化学知识，通过将分子渲染为图像并用文本描述，结合 prompt learning 跨模态对齐来归纳出可解释的分子图语法，替代传统依赖专家标注或启发式的语法学习方法。

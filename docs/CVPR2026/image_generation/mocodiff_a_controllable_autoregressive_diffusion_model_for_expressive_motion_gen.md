@@ -13,13 +13,17 @@ tags:
   - "长序列一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCoDiff: A Controllable Autoregressive Diffusion Model for Expressive Motion Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MoCoDiff_A_Controllable_Autoregressive_Diffusion_Model_for_Expressive_Motion_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xuehan0530/MoCoDiff-code  
 **领域**: 图像生成 / 人体动作生成 / 扩散模型  
-**关键词**: 动作生成、风格化、自回归扩散、多条件解耦、长序列一致性
+**关键词**: 动作生成、风格化、自回归扩散、多条件解耦、长序列一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/](https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/)  
 
 ## 一句话总结
 针对扩散式人体动作生成里「语义/风格/历史挤在一条条件通路里相互纠缠、导致长序列漂移和风格失控」的问题，MoCoDiff 用三个轻量的「注入调制控制器（IMC）」把文本、风格、历史分路注入冻结骨干，并用一个把历史当作「随时间步变化的纠偏信号、直接改写扩散转移动力学」的 Temporal IMC 驱动受控自回归扩散，在长序列风格化动作上同时拿到最高风格准确率、最低抖动和约 4.8×–一个数量级的推理加速。

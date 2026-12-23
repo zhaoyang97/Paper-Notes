@@ -12,13 +12,17 @@ tags:
   - "长程操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoWorld 2: Learning Transferable Knowledge from Real-world Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_VideoWorld_2_Learning_Transferable_Knowledge_from_Real-world_Videos_CVPR_2026_paper.html)  
 **代码**: https://VideoWorld2.github.io/ （开源，含数据/模型）  
 **领域**: 世界模型 / 机器人具身 / 从无标注视频学习  
-**关键词**: 世界模型, 潜在动态模型, 视频扩散先验, 外观-动作解耦, 长程操作
+**关键词**: 世界模型, 潜在动态模型, 视频扩散先验, 外观-动作解耦, 长程操作  
+**网页版**: [https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/](https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/)  
 
 ## 一句话总结
 VideoWorld 2 提出"动态增强潜在动态模型 (dLDM)"，用预训练视频扩散模型 (VDM) 接管外观重建、把潜码逼着只编码与任务相关的动作动态，从而第一次从原始真实世界视频里学到可迁移、可执行的长程任务知识，在分钟级手工折纸任务上 7 步连续成功率从 baseline 的 0% 提升到 68.8%，并能把 Open-X 上学到的操作知识迁移到 CALVIN。

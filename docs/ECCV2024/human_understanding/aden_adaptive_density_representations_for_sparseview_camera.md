@@ -13,12 +13,16 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADen: Adaptive Density Representations for Sparse-view Camera Pose Estimation
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.09042](https://arxiv.org/abs/2408.09042)  
 **领域**: 3D视觉 / 相机位姿估计  
 **关键词**: 稀疏视图, 相机位姿, 生成器-判别器, 自适应采样, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Insertion Based Sequence Generation with Learnable Order Dynamics
 
 **会议**: ICML2026  
 **arXiv**: [2602.18695](https://arxiv.org/abs/2602.18695)  
 **代码**: https://github.com/dhruvdcoder/LoFlexMDM  
 **领域**: 计算生物学 / 离散扩散生成  
-**关键词**: 掩码扩散模型, 离散流匹配, 插入式生成, 可学习生成顺序, 分子生成
+**关键词**: 掩码扩散模型, 离散流匹配, 插入式生成, 可学习生成顺序, 分子生成  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/](https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/)  
 
 ## 一句话总结
 本文提出 LoFlexMDM——一个把"插入掩码 + 解掩码"两步插入式掩码扩散模型的**固定生成顺序换成可学习、依样本的顺序动态**的生成模型：通过把离散流匹配推广到变长序列、用 Kumaraswamy CDF 参数化可学习的插入/解掩码时刻，并用 REINFORCE 联合训练生成器与目标顺序网络，在分子和图任务上让模型自己学到接近最优的生成顺序，de novo 分子质量比 FlexMDM 最高提升 17.5 个百分点。

@@ -13,13 +13,17 @@ tags:
   - "visual long-sequence modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Spatial-Temporal Effective Receptive Fields of Spiking Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21403](https://arxiv.org/abs/2510.21403)  
 **代码**: [https://github.com/EricZhang1412/Spatial-temporal-ERF](https://github.com/EricZhang1412/Spatial-temporal-ERF)  
 **领域**: 图像分割  
-**关键词**: spiking neural networks, effective receptive field, Transformer, channel mixer, visual long-sequence modeling
+**关键词**: spiking neural networks, effective receptive field, Transformer, channel mixer, visual long-sequence modeling  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/](https://papernotes.org/NeurIPS2025/segmentation/unveiling_the_spatial-temporal_effective_receptive_fields_of_spiking_neural_netw/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对应位置嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffEye: Diffusion-Based Continuous Eye-Tracking Data Generation Conditioned on Natural Images
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16767](https://arxiv.org/abs/2509.16767)  
 **代码**: 有 ([https://diff-eye.github.io/](https://diff-eye.github.io/))  
 **领域**: 图像生成 / 扩散模型 / 眼动追踪  
-**关键词**: 扩散模型, 眼动轨迹生成, 注视路径预测, 视觉注意力建模, 对应位置嵌入
+**关键词**: 扩散模型, 眼动轨迹生成, 注视路径预测, 视觉注意力建模, 对应位置嵌入  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/](https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/)  
 
 ## 一句话总结
 

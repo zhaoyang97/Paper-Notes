@@ -13,13 +13,17 @@ tags:
   - "全模态识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMGait: Towards Multi-Modal Gait Recognition
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.15979](https://arxiv.org/abs/2604.15979)  
 **代码**: [https://github.com/BNU-IVC/MMGait](https://github.com/BNU-IVC/MMGait)  
 **领域**: 人体理解  
-**关键词**: 步态识别, 多模态基准, 多传感器融合, 跨模态检索, 全模态识别
+**关键词**: 步态识别, 多模态基准, 多传感器融合, 跨模态检索, 全模态识别  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/](https://papernotes.org/CVPR2026/human_understanding/mmgait_multi_modal_gait_recognition/)  
 
 ## 一句话总结
 

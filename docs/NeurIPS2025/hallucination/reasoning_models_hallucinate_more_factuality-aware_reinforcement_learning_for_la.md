@@ -14,13 +14,17 @@ tags:
   - "步级奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Models Hallucinate More: Factuality-Aware Reinforcement Learning for Large Reasoning Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24630](https://arxiv.org/abs/2505.24630)  
 **代码**: [GitHub](https://github.com/nusnlp/FSPO)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉, 推理模型, 强化学习, 事实性验证, GRPO, 步级奖励
+**关键词**: 幻觉, 推理模型, 强化学习, 事实性验证, GRPO, 步级奖励  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/](https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/)  
 
 ## 一句话总结
 揭示了RL训练的推理模型（如DeepSeek-R1）比非推理模型产生更多幻觉，从理论上分析了三个根因（高方差梯度、熵约束、伪局部最优），并提出FSPO算法通过步级事实性验证调整token级advantage，在减少幻觉的同时保持甚至提升推理能力。

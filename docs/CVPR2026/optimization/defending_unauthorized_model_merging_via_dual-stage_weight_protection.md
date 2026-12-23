@@ -13,13 +13,17 @@ tags:
   - "模型安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defending Unauthorized Model Merging via Dual-Stage Weight Protection
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.11851](https://arxiv.org/abs/2511.11851)  
 **代码**: 无（暂未开源）  
 **领域**:优化  
-**关键词**: 模型合并防御, 知识产权保护, 权重保护, 对抗性扰动, 模型安全
+**关键词**: 模型合并防御, 知识产权保护, 权重保护, 对抗性扰动, 模型安全  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/](https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/)  
 
 ## 一句话总结
 提出 MergeGuard，一种主动式双阶段权重保护框架：Stage 1通过L2正则化分散任务关键权重，Stage 2注入结构化扰动破坏合并兼容性，在保持保护模型<1.5%性能损失的同时使合并模型精度下降高达90%。

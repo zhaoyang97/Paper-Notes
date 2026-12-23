@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVEN: Erasing Invisible Watermarks via Novel View Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://github.com/fahadshamshad/raven-watermark-removal  
 **领域**: 安全  
-**关键词**: 不可见水印, 水印去除攻击, 新视角合成, 扩散模型, 零样本
+**关键词**: 不可见水印, 水印去除攻击, 新视角合成, 扩散模型, 零样本  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/](https://papernotes.org/CVPR2026/llm_safety/raven_erasing_invisible_watermarks_via_novel_view_synthesis/)  
 
 ## 一句话总结
 RAVEN 把"擦掉 AI 生成图里的不可见水印"重新表述成"换个视角重看同一场景"——用冻结的图生图扩散模型在隐空间做一个微小的视角平移，配上跨视角对应注意力维持画面一致性，在不接触检测器、不知道水印算法的零样本设定下，对 15 种水印方法做到平均 TPR@1%FPR 仅 0.026，比最强攻击基线再降 60%+，同时画质（FID 40.18）反而最好。

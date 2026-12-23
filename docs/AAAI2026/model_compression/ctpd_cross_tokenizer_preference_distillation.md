@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTPD: Cross Tokenizer Preference Distillation
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.11865](https://arxiv.org/abs/2601.11865)  
 **代码**: [有](https://github.com/dinhtruongng/CTPD)  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, 偏好对齐, 跨分词器, DPO, 语言模型
+**关键词**: 知识蒸馏, 偏好对齐, 跨分词器, DPO, 语言模型  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/](https://papernotes.org/AAAI2026/model_compression/ctpd_cross_tokenizer_preference_distillation/)  
 
 ## 一句话总结
 

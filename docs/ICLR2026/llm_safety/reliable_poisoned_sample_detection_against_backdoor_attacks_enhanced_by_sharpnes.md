@@ -13,13 +13,17 @@ tags:
   - "特征可分性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Poisoned Sample Detection against Backdoor Attacks Enhanced by Sharpness-Aware Minimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q5ePtZc9N7](https://openreview.net/forum?id=q5ePtZc9N7)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 后门攻击, 投毒样本检测, Sharpness-Aware Minimization, 触发激活变化, 特征可分性
+**关键词**: 后门攻击, 投毒样本检测, Sharpness-Aware Minimization, 触发激活变化, 特征可分性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/](https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/)  
 
 ## 一句话总结
 本文发现投毒样本检测（PSD）方法在弱后门攻击下大幅失效的根本原因是"后门效应"太弱，于是提出用 Sharpness-Aware Minimization（SAM）训练特征提取模型来**放大**后门效应，从而即插即用地增强各类已有 PSD 方法，平均真阳率（TPR）提升 +34.3%。

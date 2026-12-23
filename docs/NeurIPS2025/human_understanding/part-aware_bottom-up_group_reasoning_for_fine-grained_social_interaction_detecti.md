@@ -13,13 +13,17 @@ tags:
   - "姿态引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part-Aware Bottom-Up Group Reasoning for Fine-Grained Social Interaction Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03666](https://arxiv.org/abs/2511.03666)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 社交交互检测, 身体部位感知, 自底向上推理, 非语言交互, 姿态引导
+**关键词**: 社交交互检测, 身体部位感知, 自底向上推理, 非语言交互, 姿态引导  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/](https://papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/)  
 
 ## 一句话总结
 

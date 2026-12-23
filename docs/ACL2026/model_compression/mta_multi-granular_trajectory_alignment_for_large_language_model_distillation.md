@@ -13,13 +13,17 @@ tags:
   - "隐藏状态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTA: Multi-Granular Trajectory Alignment for Large Language Model Distillation
 
 **会议**: ACL2026  
 **arXiv**: [2605.01374](https://arxiv.org/abs/2605.01374)  
 **代码**: 无公开代码（论文未给出仓库链接）  
 **领域**: 模型压缩  
-**关键词**: 大语言模型蒸馏、轨迹对齐、层级语义、结构蒸馏、隐藏状态对齐
+**关键词**: 大语言模型蒸馏、轨迹对齐、层级语义、结构蒸馏、隐藏状态对齐  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/](https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/)  
 
 ## 一句话总结
 MTA 将 LLM 蒸馏从“对齐某几个静态层”推进到“按网络深度对齐表示演化轨迹”：低层对齐词级信息，高层对齐短语级关系几何，并作为插件稳定提升 FDD、DistiLLM、DistiLLM-2 在指令跟随任务上的 ROUGE-L 表现。

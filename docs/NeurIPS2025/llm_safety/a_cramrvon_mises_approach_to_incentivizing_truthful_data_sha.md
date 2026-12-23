@@ -13,6 +13,9 @@ tags:
   - "数据造假防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cramér–von Mises Approach to Incentivizing Truthful Data Sharing
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 机制设计 / 数据市场 / 联邦学习 / 博弈论  
 **关键词**: 数据共享激励, Cramér-von Mises 检验, Nash 均衡, 两样本检验, 数据造假防御  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/](https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/)  
 
 ## 一句话总结
 提出一种基于 Cramér-von Mises 两样本检验统计量的激励机制，在贝叶斯和无先验两种设定下均能证明"如实提交数据"构成（近似）Nash 均衡，同时鼓励参与者提交更多真实数据，且不依赖对数据分布的强假设（如高斯、伯努利）。

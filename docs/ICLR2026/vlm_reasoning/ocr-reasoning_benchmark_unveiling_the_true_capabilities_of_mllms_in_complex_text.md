@@ -13,13 +13,17 @@ tags:
   - "基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCR-Reasoning Benchmark: Unveiling the True Capabilities of MLLMs in Complex Text-Rich Image Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aH7eyx64pC](https://openreview.net/forum?id=aH7eyx64pC)  
 **代码**: https://github.com/SCUT-DLVCLab/OCR-Reasoning  
 **领域**: 多模态VLM / LLM推理 / 数据集与基准  
-**关键词**: 富文本图像推理、OCR、慢思考、推理过程评测、基准
+**关键词**: 富文本图像推理、OCR、慢思考、推理过程评测、基准  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/](https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/)  
 
 ## 一句话总结
 作者构建了 OCR-Reasoning——首个系统评测多模态大模型「富文本图像推理」能力的基准，包含 1069 条人工标注样本、覆盖 6 大推理能力 / 18 个实际任务，且同时标注最终答案与逐步推理过程；结果显示即便最强的 MLLM 准确率也不超过 50%，暴露出该方向远未被解决。

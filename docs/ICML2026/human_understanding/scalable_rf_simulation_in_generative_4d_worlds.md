@@ -13,13 +13,17 @@ tags:
   - "人体动作生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaveVerse: Scalable RF Simulation in Generative 4D Worlds
 
 **会议**: ICML 2026  
 **arXiv**: [2508.12176](https://arxiv.org/abs/2508.12176)  
 **代码**: 已开源（论文 webpage 提供）  
 **领域**: 信号与通信 / 射频感知 / 仿真数据生成  
-**关键词**: RF 感知, 毫米波, 相位相干光线追踪, 4D 世界生成, 人体动作生成
+**关键词**: RF 感知, 毫米波, 相位相干光线追踪, 4D 世界生成, 人体动作生成  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/](https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/)  
 
 ## 一句话总结
 WaveVerse 把 LLM 驱动的"4D 室内场景+人体动作"生成与一套保留时空相位相干性的物理光线追踪器拼成一条 prompt 到 RF 信号的流水线，用合成数据显著提升 RF 成像与活动识别下游任务，且性能随仿真量持续上涨而不像已有方法那样饱和。

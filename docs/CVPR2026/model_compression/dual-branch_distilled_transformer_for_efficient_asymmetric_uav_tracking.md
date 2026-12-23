@@ -13,6 +13,9 @@ tags:
   - "实时跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-branch Distilled Transformer for Efficient Asymmetric UAV Tracking
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 模型压缩 / 知识蒸馏 / 视觉跟踪  
 **关键词**: 无人机跟踪, 知识蒸馏, 轻量Transformer, 非对称推理, 实时跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/](https://papernotes.org/CVPR2026/model_compression/dual-branch_distilled_transformer_for_efficient_asymmetric_uav_tracking/)  
 
 ## 一句话总结
 EATrack 用一个全尺 12 层 ViT 教师，通过「特征级 + 预测级」双分支、且只聚焦目标区域的蒸馏，把目标表征和定位能力灌进一个 8 层轻量学生，配合非对称推理与时序自适应，在五个无人机基准上比上一代 SOTA 平均成功率高 1.2%，同时跑到 241.9 FPS。

@@ -13,13 +13,17 @@ tags:
   - "泛化性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Patches Matter, More Patches Better: Enhance AI-Generated Image Detection via Panoptic Patch Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ob7PJs8kPU](https://openreview.net/forum?id=ob7PJs8kPU)  
 **代码**: 待确认  
 **领域**: AIGC 检测 / AI 生成图像鉴别  
-**关键词**: AIGI 检测, Patch 级学习, 对比学习, 扩散重建, 泛化性
+**关键词**: AIGI 检测, Patch 级学习, 对比学习, 扩散重建, 泛化性  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/](https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/)  
 
 ## 一句话总结
 本文提出"所有 patch 都重要、用得越多越好（All Patches Matter, More Patches Better）"的检测原则，发现现有 AI 生成图像（AIGI）检测器存在"少数 patch 偏置（Few-Patch Bias）"——只盯着极少数 patch 做判断；据此设计 Panoptic Patch Learning（PPL）框架，用随机 patch 重建 + patch 级对比学习把判别能力摊平到全图所有 patch，在 GenImage、DRCT-2M、AIGCDetectBenchmark 和真实场景 Chameleon 上都把跨生成器泛化性和鲁棒性显著刷高（CLIP backbone 在 GenImage 上 mAcc 97.2%、std 仅 1.7）。

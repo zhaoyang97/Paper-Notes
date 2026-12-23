@@ -13,6 +13,9 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMPT: Federated Multi-Label Prompt Tuning of Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://xuc865.github.io/fedmpt/index.html （项目页）  
 **领域**: 多模态VLM  
 **关键词**: 联邦学习, 多标签识别, 提示学习, 因果调整, 最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/fedmpt_federated_multi-label_prompt_tuning_of_vision-language_models/)  
 
 ## 一句话总结
 FedMPT 把联邦多标签识别（MLR）建模成一个因果前门调整问题，用 LLM 生成一组通用"条件"（如空间布局、物体姿态）作为中介变量来约束标签共现，再通过条件提示 + 最优传输 + 门控聚合三步把条件对齐到图像区域并自适应加权，从而在客户端数据异构时显著抑制"看到猫就误报椅子"这类伪相关过拟合。

@@ -14,13 +14,17 @@ tags:
   - "imaging systems"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Physics-Informed Blur Learning Framework for Imaging Systems
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.11382](https://arxiv.org/abs/2502.11382)  
 **代码**: 已公开  
 **领域**: 图像复原 / 计算光学  
-**关键词**: PSF estimation, wavefront aberration, curriculum learning, SFR, deblurring, imaging systems
+**关键词**: PSF estimation, wavefront aberration, curriculum learning, SFR, deblurring, imaging systems  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/](https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/)  
 
 ## 一句话总结
 提出基于物理的 PSF 学习框架，设计新型波前基（每个基仅影响单一 SFR 方向）消除梯度冲突，结合课程学习（中心→边缘），无需镜头参数即可精确估计成像系统的空间变化 PSF。

@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/in-context_region-based_drag_drag_any_region_to_any_shape/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/in-context_region-based_drag_drag_any_region_to_any_shape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-context Region-based Drag: Drag Any Region to Any Shape
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25907](https://arxiv.org/abs/2606.25907)  
 **代码**: [https://github.com/bcmi/ICRDrag-Region-Drag-Editing](https://github.com/bcmi/ICRDrag-Region-Drag-Editing)  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 区域拖拽编辑, 上下文学习, 注意力正则化, 扩散Transformer, 课程学习
+**关键词**: 区域拖拽编辑, 上下文学习, 注意力正则化, 扩散Transformer, 课程学习  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/in-context_region-based_drag_drag_any_region_to_any_shape/](https://papernotes.org/ECCV2026/image_generation/in-context_region-based_drag_drag_any_region_to_any_shape/)  
 
 ## 一句话总结
 ICRDrag 将区域拖拽（region-based drag）建模为上下文学习（in-context learning）任务，以源图像、源区域掩码、目标区域掩码作为统一条件输入 DiT，通过图像-掩码注意力一致性（IMAC）和源-目标注意力对应性（STAC）两个新颖的正则化损失引导生成目标图像，并配套构建了 28.7 万样本的 Paired Region Dataset（PRD），在编辑精度、视觉保真度和用户偏好上显著超越已有方法。

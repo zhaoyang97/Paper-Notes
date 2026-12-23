@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMVP: Federated Multimodal Visual Prompt Tuning for Vision-Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.20860](https://arxiv.org/abs/2504.20860)  
 **代码**: [https://github.com/mainaksingha01/FedMVP](https://github.com/mainaksingha01/FedMVP)  
 **领域**: 多模态VLM  
-**关键词**: 联邦学习, CLIP提示学习, 多模态提示, 视觉提示调优, 跨域泛化
+**关键词**: 联邦学习, CLIP提示学习, 多模态提示, 视觉提示调优, 跨域泛化  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/](https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/)  
 
 ## 一句话总结
 提出FedMVP，在联邦学习场景下通过PromptFormer网络融合图像视觉特征和LLM生成的类别属性文本特征，生成动态多模态视觉提示注入CLIP的视觉编码器，在20个数据集、三种泛化设置下显著超越现有联邦提示学习方法1.57%-2.26%。

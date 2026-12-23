@@ -13,13 +13,17 @@ tags:
   - "first name representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Mutual Influence of Gender and Occupation in LLM Representations
 
 **会议**: ACL2025  
 **arXiv**: [2503.06792](https://arxiv.org/abs/2503.06792)  
 **代码**: 无公开代码  
 **领域**: LLM/NLP  
-**关键词**: gender bias, occupation stereotype, LLM embeddings, gender direction, first name representation
+**关键词**: gender bias, occupation stereotype, LLM embeddings, gender direction, first name representation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/](https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/)  
 
 ## 一句话总结
 通过在 LLM 嵌入空间中近似性别方向（gender direction），系统研究了名字的性别表征与职业上下文之间的双向影响：职业上下文会偏移名字的性别表征，而名字的性别表征反过来影响 LLM 在职业预测任务中的偏差行为，但二者的相关性仅为中等强度。

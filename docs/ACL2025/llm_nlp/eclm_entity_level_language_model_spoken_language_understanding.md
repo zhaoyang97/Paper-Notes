@@ -13,12 +13,16 @@ tags:
   - "对话系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECLM: Entity Level Language Model for Spoken Language Understanding with Chain of Intent
 
 **会议**: ACL 2025  
 **arXiv**: [2403.04481](https://arxiv.org/abs/2403.04481)  
 **领域**: LLM / Spoken Language Understanding  
-**关键词**: 多意图口语理解, 实体级槽填充, 意图链, 大语言模型, 对话系统
+**关键词**: 多意图口语理解, 实体级槽填充, 意图链, 大语言模型, 对话系统  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/](https://papernotes.org/ACL2025/llm_nlp/eclm_entity_level_language_model_spoken_language_understanding/)  
 
 ## 一句话总结
 

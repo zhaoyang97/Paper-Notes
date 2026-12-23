@@ -13,13 +13,17 @@ tags:
   - "渐进式掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Membership Inference Attacks Against Fine-tuned Diffusion Language Models (SAMA)
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20125](https://arxiv.org/abs/2601.20125)  
 **代码**: [https://github.com/Stry233/SAMA](https://github.com/Stry233/SAMA)  
 **领域**: AI安全 / 隐私攻击  
-**关键词**: 成员推断攻击, 扩散语言模型, 隐私泄露, 鲁棒子集聚合, 渐进式掩码
+**关键词**: 成员推断攻击, 扩散语言模型, 隐私泄露, 鲁棒子集聚合, 渐进式掩码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/)  
 
 ## 一句话总结
 首次系统研究扩散语言模型(DLM)的成员推断攻击漏洞，提出SAMA方法：利用DLM的双向掩码结构创造指数级探测机会，通过渐进式掩码+符号投票+自适应加权处理稀疏且重尾的成员信号，在9个数据集上AUC达0.81，比最优baseline高30%。

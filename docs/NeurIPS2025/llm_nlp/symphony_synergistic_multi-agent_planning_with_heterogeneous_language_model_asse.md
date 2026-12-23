@@ -13,13 +13,17 @@ tags:
   - "树搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SYMPHONY: Synergistic Multi-agent Planning with Heterogeneous Language Model Assemblies
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.22623](https://arxiv.org/abs/2601.22623)  
 **代码**: [https://github.com/ZHUWEI-hub/SYMPHONY](https://github.com/ZHUWEI-hub/SYMPHONY)  
 **领域**: LLM/NLP  
-**关键词**: 多智能体规划, MCTS, 异构模型, LLM协作, 树搜索
+**关键词**: 多智能体规划, MCTS, 异构模型, LLM协作, 树搜索  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/](https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/)  
 
 ## 一句话总结
 提出 SYMPHONY，一个基于 MCTS 的多智能体规划框架，通过异构 LLM 池的多样性驱动搜索、UCB 自适应调度、熵调制置信度评估和池级记忆共享，显著提升了 LLM 规划的多样性和效率。

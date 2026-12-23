@@ -13,13 +13,17 @@ tags:
   - "自监督预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainFIBRE: A Foundation Model via Information Decomposition for Brain Microstructure
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00573](https://arxiv.org/abs/2607.00573)   
 **代码**: [https://github.com/hzlab/BrainFIBRE](https://github.com/hzlab/BrainFIBRE)  
 **领域**: 医学图像 / 脑成像 / 自监督基础模型  
-**关键词**: 扩散MRI、脑微结构、偏信息分解(PID)、混合专家(MoE)、自监督预训练
+**关键词**: 扩散MRI、脑微结构、偏信息分解(PID)、混合专家(MoE)、自监督预训练  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/](https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/)  
 
 ## 一句话总结
 BrainFIBRE 是首个面向脑组织微结构的基础模型，把 NODDI 派生的三张微结构图（NDI/ODI/FWF）当成三个模态，用「自监督偏信息分解 SPID + 反事实候选构造 CCC」在 UK Biobank 5.5 万人上预训练一个混合专家网络，无标签地把三模态的独有/冗余/协同信息拆开，在跨种族多队列的年龄/性别/脑血管与神经退行标记/认知等下游任务上全面刷到 SOTA，且专家权重可解释。

@@ -12,13 +12,17 @@ tags:
   - "Sinkhorn-Knopp"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSA: Clustering Properties of Self-Supervised Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18452](https://arxiv.org/abs/2501.18452)  
 **代码**: 无  
 **领域**: 自监督学习  
-**关键词**: self-supervised learning, 聚类性质, ReSA, positive feedback, Sinkhorn-Knopp
+**关键词**: self-supervised learning, 聚类性质, ReSA, positive feedback, Sinkhorn-Knopp  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/](https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/)  
 
 ## 一句话总结
 系统分析了 JEA-based SSL 中各组件的聚类性质，发现 encoding 比 embedding 和 projector 隐层具有更优更稳定的聚类能力，据此提出 ReSA（Representation Self-Assignment）利用 encoding 的聚类信息引导 embedding 学习，形成正反馈 SSL 框架，在多个标准基准上大幅超越 SOTA。

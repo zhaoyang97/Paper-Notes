@@ -13,12 +13,16 @@ tags:
   - "心理语言学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Models Inherit Value Biases from Pretraining
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dT399j1Azv](https://openreview.net/forum?id=dT399j1Azv)  
 **领域**: 对齐RLHF  
-**关键词**: 奖励模型, 价值偏见, 预训练, 可解释性, 心理语言学
+**关键词**: 奖励模型, 价值偏见, 预训练, 可解释性, 心理语言学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/](https://papernotes.org/ICLR2026/llm_alignment/reward_models_inherit_value_biases_from_pretraining/)  
 
 ## 一句话总结
 这篇论文用"穷举 token 搜索 + 心理语言学语料"的可解释性方法系统检查了 10 个主流开源奖励模型（RM），发现 RM 在"能动性 vs 共融性"等多个人类价值维度上的偏好高度取决于它的基座 LLM（Llama 系偏好 agency、Gemma 系偏好 communion），并把这种偏见一路溯源到基座模型的对数概率、证明它在偏好微调过程中很难被"洗掉"。

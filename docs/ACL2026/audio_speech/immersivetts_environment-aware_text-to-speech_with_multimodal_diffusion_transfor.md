@@ -13,6 +13,9 @@ tags:
   - "音频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImmersiveTTS: Environment-Aware Text-to-Speech with Multimodal Diffusion Transformer and Domain-Specific Representation Alignment
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://jjunak-yun.github.io/ImmersiveTTS  
 **领域**: 语音合成 / 环境感知 TTS  
 **关键词**: 环境感知语音合成, 多模态扩散 Transformer, flow matching, 表征对齐, 音频生成  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/](https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/)  
 
 ## 一句话总结
 ImmersiveTTS 用双流 MM-DiT 同时建模转写内容和环境描述，并用 WavLM 与 ATST-Frame 的双教师表征对齐稳定训练，从而在带背景声的 TTS 中提升语音自然度、可懂度和 speech-environment 融合质量。

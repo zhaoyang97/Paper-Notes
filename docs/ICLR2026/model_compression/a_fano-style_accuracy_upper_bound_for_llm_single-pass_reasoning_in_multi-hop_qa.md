@@ -13,6 +13,9 @@ tags:
   - "多轮推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Fano-Style Accuracy Upper Bound for LLM Single-Pass Reasoning in Multi-Hop QA
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有 (InfoQA)  
 **领域**: 模型压缩  
 **关键词**: 多跳问答, 信息论, Fano不等式, 准确率上界, 多轮推理  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/](https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/)  
 
 ## 一句话总结
 用信息论推导出 LLM 单次推理在多跳 QA 中的 Fano 式准确率上界，揭示当任务信息需求超过模型输出容量时准确率会"悬崖式"骤降的现象，并据此设计多轮推理框架 InfoQA，通过容量感知分解、依赖显式工作流和迭代查询压缩来突破单次推理瓶颈。

@@ -13,13 +13,17 @@ tags:
   - "Masked Autoencoder"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghost-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Ghost Detection and Removal
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28224](https://arxiv.org/abs/2603.28224)  
 **代码**: [https://keio-csg.github.io/Ghost-FWL/](https://keio-csg.github.io/Ghost-FWL/)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 全波形LiDAR、鬼影检测、数据集、自监督学习、Masked Autoencoder
+**关键词**: 全波形LiDAR、鬼影检测、数据集、自监督学习、Masked Autoencoder  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/](https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/)  
 
 ## 一句话总结
 Ghost-FWL 提出首个大规模移动端全波形 LiDAR 数据集（24K帧、75亿峰值级标注），并设计 FWL-MAE 自监督预训练框架实现鬼影检测与去除，将 SLAM 轨迹误差降低 66% 以上、3D 检测假阳性率减少 50 倍。

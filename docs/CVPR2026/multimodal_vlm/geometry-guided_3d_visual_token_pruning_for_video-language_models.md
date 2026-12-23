@@ -13,13 +13,17 @@ tags:
   - "VideoLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Guided 3D Visual Token Pruning for Video-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.18260](https://arxiv.org/abs/2604.18260)  
 **代码**: https://github.com/homothetic/Geo3DPruner (待开源)  
 **领域**: 多模态VLM  
-**关键词**: 3D场景理解, 视觉token剪枝, 几何引导, 多视角一致性, VideoLM
+**关键词**: 3D场景理解, 视觉token剪枝, 几何引导, 多视角一致性, VideoLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/)  
 
 ## 一句话总结
 把 3D 场景当成"多视角的空间视频"喂给 VideoLM 时会产生上千个冗余 visual token，本文提出 Geo3DPruner，用 VGGT 几何编码器的跨帧全局注意力，分体素内（去多视角重复）和体素间（保空间多样性）两阶段剪枝，剪掉 90% token 还能保住约 92% 的原始性能，显著超过 FastV、VisPruner 等通用剪枝方法。

@@ -13,13 +13,17 @@ tags:
   - "分布近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialMOIF: Multi-Order Intention Fusion for Pedestrian Trajectory Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.15616](https://arxiv.org/abs/2504.15616)  
 **代码**: [https://github.com/XiaodZhao/SocialMOIF](https://github.com/XiaodZhao/SocialMOIF)  
 **领域**: 自动驾驶  
-**关键词**: 行人轨迹预测, 多阶意图交互, 全局轨迹优化, KAN网络, 分布近似
+**关键词**: 行人轨迹预测, 多阶意图交互, 全局轨迹优化, KAN网络, 分布近似  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/](https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/)  
 
 ## 一句话总结
 

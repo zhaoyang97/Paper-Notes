@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tell Model Where to Look: Mitigating Hallucinations in MLLMs by Vision-Guided Attention
 
 **会议**: CVPR2026  
 **arXiv**: [2511.20032](https://arxiv.org/abs/2511.20032)  
 **代码**: [github.com/beta-nlp/VGA](https://github.com/beta-nlp/VGA)  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉, 视觉注意力, 视觉语义置信度, 免训练, FlashAttention兼容
+**关键词**: 多模态幻觉, 视觉注意力, 视觉语义置信度, 免训练, FlashAttention兼容  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/](https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/)  
 
 ## 一句话总结
 提出Vision-Guided Attention (VGA)，一种免训练的方法，通过利用视觉token的语义特征构建精确的视觉定位，引导模型注意力聚焦于相关视觉区域，有效缓解MLLM幻觉，且兼容FlashAttention。

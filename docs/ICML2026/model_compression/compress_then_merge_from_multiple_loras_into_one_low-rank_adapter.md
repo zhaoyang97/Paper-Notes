@@ -13,6 +13,9 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compress then Merge: From Multiple LoRAs into One Low-Rank Adapter
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZhengbaoHe/compress-then-merge  
 **领域**: 模型压缩  
 **关键词**: LoRA合并, 低秩约束, 共享子空间, Tucker分解, 参数高效微调  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/](https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/)  
 
 ## 一句话总结
 提出 Compress-then-Merge (CtM) 管线，在合并多个 LoRA 之前先学习共享 $r$ 维子空间并将各 adapter 投影为 $r \times r$ 坐标矩阵，再在低维空间中执行合并，从而在构造层面保证输出为 rank-$r$ LoRA，避免了传统 Merge-then-Compress 方法的截断 SVD 性能损失。

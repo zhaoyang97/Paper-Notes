@@ -13,6 +13,9 @@ tags:
   - "闭环训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steerable Adversarial Scenario Generation through Test-Time Preference Alignment (SAGE)
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://tongnie.github.io/SAGE/](https://tongnie.github.io/SAGE/)  
 **领域**: 自动驾驶 / AI安全  
 **关键词**: 对抗场景生成, 偏好对齐, 多目标优化, 线性模式连通性, 闭环训练  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/](https://papernotes.org/ICLR2026/autonomous_driving/steerable_adversarial_scenario_generation_through_test-time_preference_alignment/)  
 
 ## 一句话总结
 SAGE 将自动驾驶对抗场景生成重构为多目标偏好对齐问题，通过训练两个偏好专家模型并在推理时通过权重插值实现对抗性与真实性之间的连续可控权衡，无需重新训练即可生成从温和到激进的全谱场景，显著提升闭环训练效果。

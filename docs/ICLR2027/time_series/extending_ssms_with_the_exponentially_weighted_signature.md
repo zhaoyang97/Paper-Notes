@@ -13,6 +13,9 @@ tags:
   - "长序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending SSMs with the Exponentially Weighted Signature
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=8vm8TVPHjv](https://openreview.net/forum?id=8vm8TVPHjv)  
 **代码**: [https://github.com/alexandre-bloch/exponentially-weighted-signature](https://github.com/alexandre-bloch/exponentially-weighted-signature)  
 **领域**: 时间序列  
-**关键词**: 状态空间模型, 路径签名, 指数加权签名, 受控微分方程, 长序列建模
+**关键词**: 状态空间模型, 路径签名, 指数加权签名, 受控微分方程, 长序列建模  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/](https://papernotes.org/ICLR2027/time_series/extending_ssms_with_the_exponentially_weighted_signature/)  
 
 ## 一句话总结
 本文提出指数加权签名（EWS），将连续时间状态空间模型（SSM）与路径签名统一为同一线性受控微分方程框架，在保持群元结构、通用逼近性与并行扫描的同时，通过可学习任意矩阵生成元、因果时钟和高阶截断深度显著扩展了 SSM 的表达能力，并在长时序分类、回归预测和形式语言状态追踪上取得领先表现。

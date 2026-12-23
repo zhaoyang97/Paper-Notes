@@ -14,13 +14,17 @@ tags:
   - "dynamic scenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow3r: Factored Flow Prediction for Scalable Visual Geometry Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2602.20157](https://arxiv.org/abs/2602.20157)  
 **代码**: [flow3r-project.github.io](https://flow3r-project.github.io/)  
 **领域**: 几何匹配与定位  
-**关键词**: visual geometry, factored flow, 3D reconstruction, unlabeled video, correspondence learning, dynamic scenes
+**关键词**: visual geometry, factored flow, 3D reconstruction, unlabeled video, correspondence learning, dynamic scenes  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/](https://papernotes.org/CVPR2026/localization_slam/flow3r_factored_flow_prediction_for_scalable_visual_geometry_learning/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "IoA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FC-Track: Overlap-Aware Post-Association Correction for Online Multi-Object Tracking
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12758](https://arxiv.org/abs/2603.12758)  
 **代码**: 待确认  
 **领域**: 视频理解 / 多目标追踪  
-**关键词**: 多目标追踪, 身份切换修正, 重叠感知, 后关联校正, 在线追踪, IoA
+**关键词**: 多目标追踪, 身份切换修正, 重叠感知, 后关联校正, 在线追踪, IoA  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/](https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/)  
 
 ## 一句话总结
 

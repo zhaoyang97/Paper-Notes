@@ -13,6 +13,9 @@ tags:
 - Sim2Real
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MITO: A Millimeter-Wave Dataset and Simulator for Non-Line-of-Sight Perception
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/signalkinetics/MITO_Codebase](https://github.com/signalkinetics/MITO_Codebase)  
 **领域**: 遥感  
 **关键词**: 毫米波雷达、非视距感知、合成孔径雷达、多频段成像、Sim2Real  
+**网页版**: [https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/](https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/)  
 
 ## 一句话总结
 MITO 构建了首个面向日常物体的毫米波雷达非视距（NLOS）感知基准与开源物理仿真器，采集了覆盖 76 种物体的 2400 万帧雷达信号与 550 张高分辨率 3D SAR 图像，并实现了穿透遮挡物的目标分割与跨材质几何形状分类。

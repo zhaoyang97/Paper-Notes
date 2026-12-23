@@ -14,13 +14,17 @@ tags:
   - "regularization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Retain Set Matters for LLM Unlearning? A Case Study on Entity Unlearning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11441](https://arxiv.org/abs/2502.11441)  
 **代码**: 未公开  
 **领域**: LLM安全  
-**关键词**: machine unlearning, retain set, entity unlearning, syntactic similarity, neighbor set, regularization
+**关键词**: machine unlearning, retain set, entity unlearning, syntactic similarity, neighbor set, regularization  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/](https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/)  
 
 ## 一句话总结
 

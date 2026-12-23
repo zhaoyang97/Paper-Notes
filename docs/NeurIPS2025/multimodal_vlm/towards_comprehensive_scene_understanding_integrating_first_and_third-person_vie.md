@@ -14,6 +14,9 @@ tags:
   - "CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Comprehensive Scene Understanding: Integrating First and Third-Person Views for LVLMs
 
 **会议**: NeurIPS 2025 (Spotlight)  
@@ -21,6 +24,7 @@ tags:
 **代码**: 有 ([https://github.com/Leeinsu1/Towards-Comprehensive-Scene-Understanding](https://github.com/Leeinsu1/Towards-Comprehensive-Scene-Understanding))  
 **领域**: 多模态VLM / 场景理解  
 **关键词**: 多视角理解, 自中心视角, 第三人称视角, 场景图, VQA, CoT  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/)  
 
 ## 一句话总结
 

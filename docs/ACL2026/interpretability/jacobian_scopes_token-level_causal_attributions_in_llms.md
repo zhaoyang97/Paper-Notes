@@ -13,13 +13,17 @@ tags:
   - "token 归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jacobian Scopes: Token-Level Causal Attributions in LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2601.16407](https://arxiv.org/abs/2601.16407)  
 **代码**: https://huggingface.co/spaces/Typony/JacobianScopes (在线 demo)  
 **领域**: 可解释性 / 因果归因 / LLM 内部机制  
-**关键词**: Jacobian、vector-Jacobian product、Fisher 信息、有效温度、token 归因
+**关键词**: Jacobian、vector-Jacobian product、Fisher 信息、有效温度、token 归因  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/](https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/)  
 
 ## 一句话总结
 作者提出 Jacobian Scopes——一套用"输入 token 嵌入到末层 hidden state 的 Jacobian 在某个 vector 上的投影"作为 token 归因强度的统一框架，配套三种 scope（Semantic / Fisher / Temperature）分别解释"某个目标 logit / 整个预测分布 / 模型置信度"如何被各输入 token 驱动，只需 1 次反向传播，AOPC 指标上与 Input×Gradient 持平、显著优于 Integrated Gradients。

@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECS: Decoupling Multimodal Learning via Self-distilled Preference-based Cold Start
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM  
 **关键词**: 多模态推理, 偏好冷启动, 自蒸馏, DPO, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/](https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/)  
 
 ## 一句话总结
 SPECS 重新设计多模态大模型进入 RLVR 之前的冷启动阶段：先用自蒸馏构造只区分输出范式的偏好对，再用 DPO+SFT loss 做格式预对齐，最后交给 GRPO 学深层推理，从而比传统 SFT 冷启动获得更好的泛化、训练稳定性和多模态推理性能。

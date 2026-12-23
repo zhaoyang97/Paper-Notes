@@ -13,13 +13,17 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRO: 多奖励条件预训练同时提升 T2I 质量与效率
 
 **会议**: ICML 2026  
 **arXiv**: [2510.25897](https://arxiv.org/abs/2510.25897)  
 **代码**: 有（论文声明 "Code and weights available here"）  
 **领域**: 扩散模型 / 文生图  
-**关键词**: 多奖励条件、Flow Matching 预训练、Classifier-Free Guidance、奖励引导采样、推理时缩放
+**关键词**: 多奖励条件、Flow Matching 预训练、Classifier-Free Guidance、奖励引导采样、推理时缩放  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/](https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/)  
 
 ## 一句话总结
 MIRO 把"对齐"从 RLHF 后训练阶段直接塞回预训练：给每张训练图打 7 个奖励分（美学、用户偏好、文图对齐、视觉推理、科学正确性等），让 Flow Matching 模型学习 $p(x|c, s)$，推理时通过多奖励 CFG 指向高奖励区域，0.36B 参数即在 GenEval 上超过 12B 的 FLUX-dev，训练算力少 370×，单样本推理质量超过 baseline 跑 128 次。

@@ -13,13 +13,17 @@ tags:
   - "指标组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.07300](https://arxiv.org/abs/2505.07300)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 神经架构搜索, 零样本NAS, Vision Transformer, 代理指标, 指标组合
+**关键词**: 神经架构搜索, 零样本NAS, Vision Transformer, 代理指标, 指标组合  
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/](https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/)  
 
 ## 一句话总结
 本文提出L-SWAG指标，通过分层梯度方差和激活模式基数的乘积来表征CNN和ViT网络的可训练性和表达性，并设计LIBRA-NAS算法组合互补代理指标，在ViT搜索空间和14个任务上实现了SOTA级别的零样本NAS性能。

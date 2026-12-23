@@ -13,13 +13,17 @@ tags:
   - "探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QeRL: Quantization-enhanced Low-rank Reinforcement Learning for LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zw8zxMJJlm](https://openreview.net/forum?id=zw8zxMJJlm)  
 **代码**: https://github.com/NVlabs/QeRL  
 **领域**: 强化学习 / LLM 推理 / 模型压缩  
-**关键词**: 量化, RL, LoRA, NVFP4, 探索
+**关键词**: 量化, RL, LoRA, NVFP4, 探索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/)  
 
 ## 一句话总结
 QeRL 把 NVFP4 量化和 LoRA 结合起来训练 LLM 的推理能力，意外发现量化噪声能抬高策略熵、增强 RL 探索，再配上一个可调度的自适应量化噪声（AQN）机制，让 4-bit 模型在数学推理上既比 16-bit LoRA 快（rollout 提速 1.5×、端到端 1.8×）又更准，还首次在单张 H100 80GB 上跑通 32B 模型的 RL。

@@ -13,13 +13,17 @@ tags:
   - "超线性扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSA: Efficient Inference For Video Generation Models via Distributed Sparse Attention
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1ZmdfDzGE1](https://openreview.net/forum?id=1ZmdfDzGE1)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型推理加速 / 分布式系统  
-**关键词**: 视频扩散 Transformer、稀疏注意力、序列并行、分布式推理、超线性扩展
+**关键词**: 视频扩散 Transformer、稀疏注意力、序列并行、分布式推理、超线性扩展  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/](https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/)  
 
 ## 一句话总结
 DSA 把"稀疏注意力"和"序列并行"两条原本各走各路的加速线拧在一起：针对视频扩散模型里的空间稀疏和时间稀疏两种注意力模式，分别配上 partial-ring 和 Ulysses 两种并行策略，再用动态调度把通信藏进计算里，在 8 卡 H100 上生成 720p / 5 秒视频比单卡密集注意力快 10.79×、比现有分布式方法（USP）再快 1.43×，且画质几乎无损。

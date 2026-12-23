@@ -13,13 +13,17 @@ tags:
   - "自步学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Progress Driven Multi-Agent Curriculum
 
 **会议**: ICML2025  
 **arXiv**: [2205.10016](https://arxiv.org/abs/2205.10016)  
 **代码**: [GitHub](https://github.com/wenshuaizhao/spmarl)  
 **领域**: 多智能体课程学习 / 强化学习  
-**关键词**: 多智能体强化学习, 课程学习, 学习进度, TD误差, 自步学习
+**关键词**: 多智能体强化学习, 课程学习, 学习进度, TD误差, 自步学习  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/](https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/)  
 
 ## 一句话总结
 

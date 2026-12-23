@@ -13,13 +13,17 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiFR-Seg: Anytime High-Frame-Rate Segmentation via Event-Guided Propagation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9oS7DHIg7f](https://openreview.net/forum?id=9oS7DHIg7f)  
 **代码**: 待确认  
 **领域**: 语义分割  
-**关键词**: 事件相机, 任意时刻分割, 高帧率感知, 特征传播, 不确定性建模
+**关键词**: 事件相机, 任意时刻分割, 高帧率感知, 特征传播, 不确定性建模  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/](https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/)  
 
 ## 一句话总结
 LiFR-Seg 把低帧率 RGB 图像中的语义特征，借助事件流估计出的高频运动场传播到任意中间时刻，并用不确定性加权与时间记忆缓解事件稀疏和长间隔退化，从而让低帧率硬件接近甚至在夜间超过高帧率 RGB 分割上界。

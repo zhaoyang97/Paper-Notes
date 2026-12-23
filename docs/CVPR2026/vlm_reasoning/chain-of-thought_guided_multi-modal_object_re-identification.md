@@ -13,6 +13,9 @@ tags:
   - "DINOv3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Thought Guided Multi-Modal Object Re-Identification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态VLM  
 **关键词**: 多模态目标重识别, 思维链CoT, 跨模态一致性, MLLM, DINOv3  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/)  
 
 ## 一句话总结
 CoT-ReID 让多模态大模型对 RGB/近红外/热红外三模态目标"边看边推理"，把推理链文本拆成早期、后期、决策三个层级去引导视觉特征学习，在四个多光谱 ReID 数据集上刷新 SOTA（如 MSVR310 mAP 71.7%）。

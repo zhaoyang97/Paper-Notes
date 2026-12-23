@@ -13,13 +13,17 @@ tags:
   - "点云渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCapture: Generative Video Camera Controls for User-Provided Videos Using Masked Video Fine-Tuning
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.05003](https://arxiv.org/abs/2411.05003)  
 **代码**: [https://generative-video-camera-controls.github.io](https://generative-video-camera-controls.github.io)  
 **领域**: 3D视觉 / 视频生成  
-**关键词**: 视频相机控制, 新视角合成, 扩散模型微调, LoRA, 点云渲染
+**关键词**: 视频相机控制, 新视角合成, 扩散模型微调, LoRA, 点云渲染  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/](https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/)  
 
 ## 一句话总结
 

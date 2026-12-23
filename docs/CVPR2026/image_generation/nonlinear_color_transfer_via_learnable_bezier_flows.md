@@ -13,13 +13,17 @@ tags:
   - "混合专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonlinear Color Transfer via Learnable Bezier Flows
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Nonlinear_Color_Transfer_via_Learnable_Bezier_Flows_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 色彩迁移  
-**关键词**: 色彩迁移, 流匹配, 贝塞尔曲线, 最优传输, 混合专家
+**关键词**: 色彩迁移, 流匹配, 贝塞尔曲线, 最优传输, 混合专家  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/](https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/)  
 
 ## 一句话总结
 NCT 把基于流的色彩迁移中默认的「直线传输路径」换成可学习控制点的二次贝塞尔曲线，让 RGB 空间里源色到目标色的传输沿着平滑非线性轨迹走，再用 MoE 编码器预测这些贝塞尔流参数，在保持内容结构的同时显著降低伪影、提升重建精度（重建误差 71.9→30.6）。

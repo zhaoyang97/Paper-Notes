@@ -13,13 +13,17 @@ tags:
   - "时序融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4Det: 4D Radar-Camera Fusion for High-Performance 3D Object Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.11566](https://arxiv.org/abs/2603.11566)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 4D毫米波雷达, 雷达-相机融合, 3D目标检测, 深度估计, 时序融合
+**关键词**: 4D毫米波雷达, 雷达-相机融合, 3D目标检测, 深度估计, 时序融合  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/)  
 
 ## 一句话总结
 

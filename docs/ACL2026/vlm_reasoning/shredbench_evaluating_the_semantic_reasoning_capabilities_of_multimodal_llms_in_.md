@@ -13,13 +13,17 @@ tags:
   - "OCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShredBench: Evaluating the Semantic Reasoning Capabilities of Multimodal LLMs in Document Reconstruction
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.23813](https://arxiv.org/abs/2604.23813)  
 **代码**: https://github.com/ythere-y/ShredBench  
 **领域**: 多模态VLM / 文档理解 / 多模态推理  
-**关键词**: 文档重建, MLLM评测, 碎片化文档, 语义推理, OCR鲁棒性
+**关键词**: 文档重建, MLLM评测, 碎片化文档, 语义推理, OCR鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/](https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/)  
 
 ## 一句话总结
 ShredBench 构造了一个“把文档撕碎后让多模态大模型复原内容”的评测基准，证明当前 MLLM 即使在常规 OCR 上很强，也普遍缺乏把视觉碎片、阅读顺序和语义上下文合在一起推理的能力。

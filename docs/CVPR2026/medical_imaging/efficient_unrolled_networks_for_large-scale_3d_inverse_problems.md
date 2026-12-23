@@ -13,6 +13,9 @@ tags:
   - "3D重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Unrolled Networks for Large-Scale 3D Inverse Problems
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/romainvo/efficientunrolling  
 **领域**: 图像重建 / 逆问题  
 **关键词**: 展开网络, 逆问题, 域划分, 法算子近似, 3D重建  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/](https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/)  
 
 ## 一句话总结
 针对展开网络（unrolled network）在 3D 逆问题里因为「网络步必须在整卷全分辨率上跑」而显存爆炸的痛点，本文用**域划分**（只重建一个 patch、其余当已知 context）+ **法算子 $A^\top A$ 的对角-循环矩阵近似**两招，让带前向算子的展开网络第一次能在单卡上训练并部署到 $501^3$ 体素的稀疏视角 CBCT 与多线圈加速 MRI，并取得 SOTA。

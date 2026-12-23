@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboGround: Robotic Manipulation with Grounded Vision-Language Priors
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.21530](https://arxiv.org/abs/2504.21530)  
 **代码**: [https://robo-ground.github.io](https://robo-ground.github.io)  
 **领域**: 机器人操作  
-**关键词**: 视觉语言接地, 分割掩码, 机器人操作, Grounded Perceiver, 零样本泛化
+**关键词**: 视觉语言接地, 分割掩码, 机器人操作, Grounded Perceiver, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/](https://papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/)  
 
 ## 一句话总结
 

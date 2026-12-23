@@ -13,13 +13,17 @@ tags:
   - "自动化评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Overton Pluralism in LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.01351](https://arxiv.org/abs/2512.01351)  
 **代码**: [https://github.com/elinorpd/overtonbench](https://github.com/elinorpd/overtonbench)  
 **领域**: 人类理解 / LLM对齐 / 多元化表征  
-**关键词**: Overton多元主义, LLM偏见, benchmark, 观点覆盖, 自动化评估
+**关键词**: Overton多元主义, LLM偏见, benchmark, 观点覆盖, 自动化评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/](https://papernotes.org/ICLR2026/llm_evaluation/benchmarking_overton_pluralism_in_llms/)  
 
 ## 一句话总结
 提出 OvertonBench 框架，通过大规模人类研究（1208名美国代表性参与者、60个主观问题、8个LLM）将 Overton 多元主义形式化为集合覆盖度指标 OvertonScore，发现当前所有模型得分仅 0.35–0.41（理论上限为 1.0），并构建了与人类判断高度相关（ρ=0.88）的自动化评测工具。

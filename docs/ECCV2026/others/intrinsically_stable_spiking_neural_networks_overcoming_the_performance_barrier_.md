@@ -12,13 +12,17 @@ tags:
   - "离线重参数化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsically Stable Spiking Neural Networks: Overcoming the Performance Barrier in the Absence of Batch Normalization
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31695](https://arxiv.org/abs/2606.31695)  
 **代码**: [https://github.com/Ruichen0424/IS-SNN](https://github.com/Ruichen0424/IS-SNN)  
 **领域**: 神经形态计算 / 模型压缩  
-**关键词**: 脉冲神经网络, 无批归一化训练, 权重标准化, 发放率稳定性, 离线重参数化
+**关键词**: 脉冲神经网络, 无批归一化训练, 权重标准化, 发放率稳定性, 离线重参数化  
+**网页版**: [https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/](https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/)  
 
 ## 一句话总结
 IS-SNN 通过拓扑感知的权重标准化和改进的残差连接，在完全移除激活归一化层（Batch Normalization）的情况下，使深度脉冲神经网络的发放率保持稳定，训练完成后将标准化操作折叠进静态权重，推理时零归一化开销，在 ImageNet 上达到 68.05% 精度且 FPGA LUT 资源消耗降低 96.4%。

@@ -13,13 +13,17 @@ tags:
   - "可驱动头像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UIKA: Fast Universal Head Avatar from Pose-Free Images
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.07603](https://arxiv.org/abs/2601.07603)  
 **代码**: https://zijian-wu.github.io/uika-page/ (项目主页)  
 **领域**: 人体理解  
-**关键词**: 3D高斯头部头像、前馈重建、姿态无关、UV注意力、可驱动头像
+**关键词**: 3D高斯头部头像、前馈重建、姿态无关、UV注意力、可驱动头像  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/](https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/)  
 
 ## 一句话总结
 UIKA 提出一个前馈式可驱动 3D 高斯头部头像模型：把任意数量的「无姿态」输入图（单图 / 多视角 / 手机视频均可）通过逐像素人脸 UV 对应关系重投影到共享 UV 空间，再用 UV 注意力分支聚合多视角信息解码出规范空间高斯，单次前向即可重建、并支持 220 FPS 实时驱动，在单目和多视角设定下都超过现有 SOTA。

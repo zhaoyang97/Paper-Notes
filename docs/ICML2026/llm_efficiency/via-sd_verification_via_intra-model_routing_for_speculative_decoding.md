@@ -13,6 +13,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIA-SD: Verification via Intra-Model Routing for Speculative Decoding
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://zju-xyc.github.io/VIA-SD-Project-Page/ (项目页)  
 **领域**: LLM效率 / 投机解码  
 **关键词**: 投机解码, 层级验证, 模型内路由, KL 几何, 推理加速  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/](https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/)  
 
 ## 一句话总结
 针对投机解码"要么接受、要么用大模型重算"的二元决策瓶颈，VIA-SD 从大验证器内部路由出一个轻量的 slim-verifier 来处理那些"中等置信度"的 token，构成 draft → slim-verifier → full-verifier 的多级验证流程，在四类任务、多个模型族上把拒绝率压低 0.10–0.22，相对强投机解码基线再提速 10–20%。

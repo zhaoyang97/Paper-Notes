@@ -13,13 +13,17 @@ tags:
   - "对齐副作用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Teams Hold Experts Back: 自组织 LLM 团队为什么留不住「专家」
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01011](https://arxiv.org/abs/2602.01011)  
 **代码**: https://github.com/apappu97/multi-agent-teams-hold-experts-back  
 **领域**: 多 Agent / LLM 协作 / 组织心理学  
-**关键词**: 多智能体, 自组织团队, 专家利用, 共识倾向, 对齐副作用
+**关键词**: 多智能体, 自组织团队, 专家利用, 共识倾向, 对齐副作用  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/](https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/)  
 
 ## 一句话总结
 本文借组织心理学的「强协同」标准（团队 ≥ 最强个体）系统评估自组织异质 LLM 团队，发现即便明确告知谁是专家，团队在前沿 ML 基准上仍比专家差 6.3%–41.1%，根因不是认不出专家，而是不肯让专家说了算——LLM 倾向「中间立场式整合」而非「认知让渡」，团队规模越大稀释越严重，而这套共识机制反过来让团队对对抗性成员异常稳健。

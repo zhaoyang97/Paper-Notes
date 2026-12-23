@@ -12,13 +12,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLIVIA: Harmonizing Time Series Foundation Models with Power Spectral Density
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17340](https://arxiv.org/abs/2605.17340)  
 **代码**: 待确认  
 **领域**: 时间序列 / 基础模型  
-**关键词**: 功率谱密度, 时间序列基础模型, 域适应, 注意力机制
+**关键词**: 功率谱密度, 时间序列基础模型, 域适应, 注意力机制  
+**网页版**: [https://papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/](https://papernotes.org/ICML2026/time_series/olivia_harmonizing_time_series_foundation_models_with_power_spectral_density/)  
 
 ## 一句话总结
 OLIVIA 通过引入功率谱密度（PSD）驱动的协调机制——Harmonizer（基于 Householder 反射的正交二阶协调）和 HarmonicAttention（共鸣器低维交互）——显著改进了时间序列基础模型在异质数据上的预训练，在 TSLib 零样本 + GIFT-Eval + GluonTS 多基准上实现 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "NSFW内容擦除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erasing Undesirable Influence in Diffusion Models (EraseDiff)
 
 **会议**: CVPR 2025  
 **arXiv**: [2401.05779](https://arxiv.org/abs/2401.05779)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 机器遗忘, 扩散模型, 约束优化, 价值函数, NSFW内容擦除
+**关键词**: 机器遗忘, 扩散模型, 约束优化, 价值函数, NSFW内容擦除  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/)  
 
 ## 一句话总结
 本文提出EraseDiff，将扩散模型的数据遗忘问题形式化为基于价值函数的约束优化问题，通过自然的一阶算法同时优化保留性能和擦除效果，在DDPM/Stable Diffusion上比SA快11倍、比SalUn快2倍，同时在保留-遗忘权衡上取得Pareto最优。

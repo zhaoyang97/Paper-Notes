@@ -14,13 +14,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WISER: Wider Search, Deeper Thinking, and Adaptive Fusion for Training-Free Zero-Shot Composed Image Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23029](https://arxiv.org/abs/2602.23029)  
 **代码**: [https://github.com/Physicsmile/WISER](https://github.com/Physicsmile/WISER)  
 **领域**: 图像生成  
-**关键词**: 组合图像检索, 零样本, T2I+I2I融合, 自反思精化, VLM验证, CLIP
+**关键词**: 组合图像检索, 零样本, T2I+I2I融合, 自反思精化, VLM验证, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/](https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/)  
 
 ## 一句话总结
 

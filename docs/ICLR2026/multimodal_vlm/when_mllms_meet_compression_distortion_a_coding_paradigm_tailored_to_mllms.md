@@ -13,13 +13,17 @@ tags:
   - "跨层级特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When MLLMs Meet Compression Distortion: A Coding Paradigm Tailored to MLLMs
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（ICLR 2026 conference paper）  
 **代码**: https://github.com/jmliu206/CoTAM  
 **领域**: 多模态VLM / 图像编码  
-**关键词**: MLLM图像编码, 压缩失真, 码率分配, CLIP语义先验, 跨层级特征
+**关键词**: MLLM图像编码, 压缩失真, 码率分配, CLIP语义先验, 跨层级特征  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/)  
 
 ## 一句话总结
 作者先系统分析了图像压缩失真对多模态大模型（MLLM）的影响，发现"跨层级特征"最脆弱，进而提出面向 MLLM 的图像编解码器 CoTAM——编码端用 CLIP 浅层注意力做语义码率分配、解码端用重建先验+适配器+多级损失保住多层级信息，在保持下游任务性能不变的前提下省下最多 35.99% 码率。

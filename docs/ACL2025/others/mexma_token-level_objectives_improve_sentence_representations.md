@@ -12,13 +12,17 @@ tags:
   - "掩码语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEXMA: Token-level Objectives Improve Sentence Representations
 
 **会议**: ACL 2025  
 **arXiv**: [2409.12737](https://arxiv.org/abs/2409.12737)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 跨语言句子编码器, token级目标, 句子表示, 多语言对齐, 掩码语言模型
+**关键词**: 跨语言句子编码器, token级目标, 句子表示, 多语言对齐, 掩码语言模型  
+**网页版**: [https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/](https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JTPRO: A Joint Tool-Prompt Reflective Optimization Framework for Language Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19821](https://arxiv.org/abs/2604.19821)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 工具调用优化, 提示词优化, 反思学习, 大工具库, 联合优化
+**关键词**: 工具调用优化, 提示词优化, 反思学习, 大工具库, 联合优化  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/](https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/)  
 
 ## 一句话总结
 JTPRO 提出了一种无需模型微调的联合优化框架，通过反思驱动的迭代编辑同时优化全局指令和逐工具的 schema/参数描述，在大规模工具库场景下显著提升工具选择和参数填充的端到端成功率，相比 GEPA 等基线在 OSR 上提升 5%–20%。

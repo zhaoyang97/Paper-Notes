@@ -13,13 +13,17 @@ tags:
   - "空间控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeMotion: A Unified Framework for Number-free Text-to-Motion Synthesis
 
 **会议**: ECCV 2024  
 **arXiv**: [2405.15763](https://arxiv.org/abs/2405.15763)  
 **代码**: 有 ([https://VankouF.github.io/FreeMotion](https://VankouF.github.io/FreeMotion))  
 **领域**: 人体理解  
-**关键词**: 文本到动作生成, 多人运动合成, 扩散模型, 条件运动建模, 空间控制
+**关键词**: 文本到动作生成, 多人运动合成, 扩散模型, 条件运动建模, 空间控制  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/](https://papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)  
 
 ## 一句话总结
 

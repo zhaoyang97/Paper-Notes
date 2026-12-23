@@ -13,13 +13,17 @@ tags:
   - "CLIP/LLaVA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Guided Multi-Scale Frequency Representation Adaptation
 
 **会议**: ACL2026  
 **arXiv**: [2605.08181](https://arxiv.org/abs/2605.08181)  
 **代码**: https://github.com/Kelvin-ywc/FreqAdapter  
 **领域**: 多模态VLM / 参数高效微调  
-**关键词**: 频域适配、DCT、多尺度特征、文本引导、CLIP/LLaVA
+**关键词**: 频域适配、DCT、多尺度特征、文本引导、CLIP/LLaVA  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/](https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/)  
 
 ## 一句话总结
 这篇论文提出 FreqAdapter：先把 CLIP/LLaVA 的视觉和文本嵌入变换到 DCT 频域，再用文本引导的多尺度全局适配与跨模态调制微调视觉频率表示，以约 0.11% 额外参数在图文检索和 VQA 上稳定优于常见 prompt/adapter 方法。

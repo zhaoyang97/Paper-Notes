@@ -13,6 +13,9 @@ tags:
   - "SRe2L"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard Labels In! Rethinking the Role of Hard Labels in Mitigating Local Semantic Drift
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Jiacheng8/HALD  
 **领域**: 模型压缩 / 数据集蒸馏  
 **关键词**: 数据集蒸馏、软标签压缩、局部语义漂移、硬标签校准、SRe2L  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/](https://papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/)  
 
 ## 一句话总结
 针对大规模数据集蒸馏中"每张图存大量软标签"导致的天价存储成本，本文证明在每图软标签数 $s$ 受限时会发生**局部视图语义漂移 (LVSD)**，并提出 soft→hard→soft 三阶段训练范式 HALD，用平滑后的硬标签作为语义锚把训练拉回正轨——ImageNet-1K 上 285M 软标签存储取得 42.7% 准确率，比 SOTA LPLD 涨 9.0%、软标签存储压缩 100 倍。

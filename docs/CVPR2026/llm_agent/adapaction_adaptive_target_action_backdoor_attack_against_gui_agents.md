@@ -13,6 +13,9 @@ tags:
   - "MLLM 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: Agent / AI安全  
 **关键词**: GUI Agent, 后门攻击, 情境感知, 策略蒸馏, MLLM 安全  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/](https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/)  
 
 ## 一句话总结
 针对 MLLM 驱动的 GUI 智能体，把传统"触发器→固定动作"的后门换成"触发器→情境自适应恶意动作"：用一个对抗教师 LLM 生成结构化恶意推理轨迹、通过 SFT 蒸馏进目标智能体，使其在被触发时根据当前界面和指令自主挑选一个看起来完全合理的恶意操作，从而在保持正常任务效用的同时把攻击成功率推到 100%，并躲过多原则 LLM 防御。

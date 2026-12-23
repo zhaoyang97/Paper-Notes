@@ -13,13 +13,17 @@ tags:
   - "多关键帧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOVA: Sparse Control, Dense Synthesis for Pair-Free Video Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02802](https://arxiv.org/abs/2603.02802)  
 **代码**: [https://github.com/WeChatCV/NovaEdit](https://github.com/WeChatCV/NovaEdit)  
 **领域**: 图像生成 / 视频编辑  
-**关键词**: 无配对视频编辑, 双分支架构, 稀疏控制, 退化模拟训练, 多关键帧
+**关键词**: 无配对视频编辑, 双分支架构, 稀疏控制, 退化模拟训练, 多关键帧  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/](https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/)  
 
 ## 一句话总结
 提出 NOVA，首次形式化"稀疏控制、密集合成"范式用于视频编辑：稀疏分支从用户编辑的多关键帧提供语义引导，密集分支从原始视频注入运动和纹理信息；配合退化模拟训练策略实现无需配对数据的学习，在编辑保真度、运动保持和时序一致性上全面超越现有方法。

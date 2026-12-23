@@ -13,6 +13,9 @@ tags:
   - "前馈 3D 重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=lDfs80UfAL](https://openreview.net/forum?id=lDfs80UfAL)  
 **论文**: [Project Page](https://mjmjeong.github.io/WorldRoPE)  
 **领域**: 重建与渲染  
-**关键词**: 多视角注意力、旋转位置编码、3D 高斯原语、新视角合成、前馈 3D 重建
+**关键词**: 多视角注意力、旋转位置编码、3D 高斯原语、新视角合成、前馈 3D 重建  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/](https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/)  
 
 ## 一句话总结
 本文提出 WorldRoPE，在多视角 Transformer 的每一层将图像 patch token 反投影为共享世界坐标系下的体素化高斯混合原语，并在投影至查询视角后对旋转位置编码求闭式期望，在不做特征光栅化或重采样的前提下，在新视角合成（RE10K 上 PSNR 较最强基线提升 0.49 dB）、立体深度估计和前馈 3D 重建上均取得全面领先。

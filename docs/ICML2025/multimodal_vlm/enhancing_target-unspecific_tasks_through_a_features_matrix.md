@@ -13,13 +13,17 @@ tags:
   - "泛化能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Target-unspecific Tasks through a Features Matrix
 
 **会议**: ICML 2025  
 **arXiv**: [2505.03414](https://arxiv.org/abs/2505.03414)  
 **代码**: 未公开  
 **领域**: 多模态/视觉语言模型 (VLM), Prompt Learning  
-**关键词**: CLIP, Features Matrix, Prompt Learning, Base-to-Novel Generalization, 泛化能力
+**关键词**: CLIP, Features Matrix, Prompt Learning, Base-to-Novel Generalization, 泛化能力  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/)  
 
 ## 一句话总结
 

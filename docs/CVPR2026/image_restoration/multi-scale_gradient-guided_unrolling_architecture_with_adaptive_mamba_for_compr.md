@@ -13,13 +13,17 @@ tags:
   - "近端梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Gradient-Guided Unrolling Architecture with Adaptive Mamba for Compressive Sensing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Multi-Scale_Gradient-Guided_Unrolling_Architecture_with_Adaptive_Mamba_for_Compressive_Sensing_CVPR_2026_paper.html)  
 **代码**: https://github.com/（论文称已开源 MambaCS，具体地址⚠️以原文为准）  
 **领域**: 图像恢复 / 压缩感知重建  
-**关键词**: 压缩感知, 深度展开网络, Mamba, 梯度引导, 近端梯度下降
+**关键词**: 压缩感知, 深度展开网络, Mamba, 梯度引导, 近端梯度下降  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/](https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/)  
 
 ## 一句话总结
 MambaCS 把经典近端梯度下降（PGD）算法在多个特征尺度上展开成一个 U 形深度网络，用定制的自适应状态空间块（A-SSB）替换传统展开网络里的卷积/Transformer 模块，并重新设计梯度注入（HDGF）与近端算子（FAPO），在多个压缩感知重建数据集上以相近参数量取得 SOTA 的 PSNR/SSIM。

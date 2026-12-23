@@ -13,6 +13,9 @@ tags:
   - "指标压力测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stress Testing Factual Consistency Metrics for Long-Document Summarization
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zainmujahid/metricEval-longSum  
 **领域**: 文本生成 / 摘要评测  
 **关键词**: 事实一致性, 长文档摘要, 鲁棒性评测, 检索式评分, 指标压力测试  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/](https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/)  
 
 ## 一句话总结
 这篇论文把六个常用 reference-free factuality metrics 放到长文档摘要中做压力测试，发现它们会被事实保持的改写、检索窗口大小和高信息密度 claim 显著影响，说明短摘要指标不能直接信任地迁移到长文档场景。

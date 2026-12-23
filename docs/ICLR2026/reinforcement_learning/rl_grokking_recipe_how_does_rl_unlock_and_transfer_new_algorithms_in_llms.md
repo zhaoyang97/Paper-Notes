@@ -13,13 +13,17 @@ tags:
   - "受控合成基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Grokking Recipe: How Does RL Unlock and Transfer New Algorithms in LLMs?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CJJ8VxOWbG](https://openreview.net/forum?id=CJJ8VxOWbG)  
 **代码**: https://github.com/sunblaze-ucb/rl-grok-recipe  
 **领域**: 强化学习 / LLM 推理 / 代码生成  
-**关键词**: RLVR, grokking, 学习能力, 泛化, 受控合成基准
+**关键词**: RLVR, grokking, 学习能力, 泛化, 受控合成基准  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/)  
 
 ## 一句话总结
 作者造了一个受控合成编程基准 DELTA，证明在基座模型怎么采样都 pass@K=0 的难题家族上，用"先稠密 per-test 奖励热身、再切二元 full-pass 奖励"的分阶段 RL 配方，能让模型经历一段近零奖励的平台期后突然 grokking 跃升到接近满分，从而获得基座本来不会的全新算法策略，并系统刻画了这种策略沿探索/组合/变换三轴的泛化边界。

@@ -14,6 +14,9 @@ tags:
   - "掩码不变条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling the Density of Pixel-level Self-supervised Embeddings for Unsupervised Pathology Segmentation in Medical CT
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/mishgon/screener](https://github.com/mishgon/screener)  
 **领域**: 医学图像 / 无监督异常分割 / 自监督表示学习  
 **关键词**: UVAS, 密度估计, 稠密自监督, 3D CT, 病理分割, 掩码不变条件  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/](https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/)  
 
 ## 一句话总结
 本文提出 Screener：用稠密自监督学习取代 ImageNet 预训练特征、用"掩码不变"的可学习条件变量取代手工正弦位置编码，把基于密度的无监督视觉异常分割（UVAS）框架做成全自监督，在 3 万例无标注 CT 上训练后于 1820 例多病理测试集上大幅超越现有 UVAS 方法。

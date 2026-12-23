@@ -13,13 +13,17 @@ tags:
   - "无回放缓冲"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning with Preserving for Continual Multitask Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11676](https://arxiv.org/abs/2511.11676)  
 **代码**: [LwP](https://github.com/AICPS-Lab/lwp)  
 **领域**: 持续学习 / 多任务学习  
-**关键词**: 持续多任务学习, 表示空间保持, 距离保持损失, 灾难性遗忘, 无回放缓冲
+**关键词**: 持续多任务学习, 表示空间保持, 距离保持损失, 灾难性遗忘, 无回放缓冲  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/](https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/)  
 
 ## 一句话总结
 

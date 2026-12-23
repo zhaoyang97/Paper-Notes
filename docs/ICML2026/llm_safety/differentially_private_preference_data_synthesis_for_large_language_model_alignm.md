@@ -13,13 +13,17 @@ tags:
   - "DPO/RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Preference Data Synthesis for Large Language Model Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30808](https://arxiv.org/abs/2605.30808)  
 **代码**: https://github.com/gfengyu/Differentially-Private-Preference-Data-Synthesis  
 **领域**: 安全  
-**关键词**: 差分隐私, 偏好数据合成, Bradley-Terry, DP-PCA, DPO/RLHF
+**关键词**: 差分隐私, 偏好数据合成, Bradley-Terry, DP-PCA, DPO/RLHF  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/](https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/)  
 
 ## 一句话总结
 DPPrefSyn 把"在私有偏好数据上做 DP 微调"换成"用 DP 学一个偏好奖励模型分布后再用公开 prompt 合成 DP 偏好数据"，借助 Bradley-Terry 线性奖励的几何结构 + DP-PCA + DP-KMeans 聚类捕捉用户偏好异质性，在 Anthropic-HH 上 $\varepsilon=2$ 拿到 56.5% GPT-4o win-rate，反超无隐私微调（55.95%）和 DP-FT（37.0%）。

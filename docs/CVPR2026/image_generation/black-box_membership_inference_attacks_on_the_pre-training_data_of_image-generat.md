@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.27020](https://arxiv.org/abs/2605.27020)  
 **代码**: https://github.com/wanghl21/SD-MIA (有)  
 **领域**: 扩散模型 / 成员推断 / 数据隐私  
-**关键词**: 成员推断攻击、预训练数据审计、跨模态扰动、黑盒攻击、扩散模型
+**关键词**: 成员推断攻击、预训练数据审计、跨模态扰动、黑盒攻击、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/](https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/)  
 
 ## 一句话总结
 针对闭源文生图扩散模型，本文提出 **SD-MIA**：不再像传统方法那样对图像加噪、看模型去噪能力，而是**扰动文本指令**、看重建图像是否稳定，借此判断某张图是否出现在模型的**预训练数据**里——在纯黑盒（只给文本进、出图）约束下，AUC 比能访问内部特征的灰盒最强基线还高出最多约 10 个点。

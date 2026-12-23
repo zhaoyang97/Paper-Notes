@@ -13,13 +13,17 @@ tags:
   - "知识保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/dk-ddil_adaptive_knowledge_retention_for_dynamic_domain-incremental_learning_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/dk-ddil_adaptive_knowledge_retention_for_dynamic_domain-incremental_learning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DK-DDIL: Adaptive Knowledge Retention for Dynamic Domain-Incremental Learning in Medical Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_DK-DDIL_Adaptive_Knowledge_Retention_for_Dynamic_Domain-Incremental_Learning_in_Medical_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 医学图像 / 持续学习  
-**关键词**: 域增量学习, 持续学习, LoRA, 动态秩, 知识保留
+**关键词**: 域增量学习, 持续学习, LoRA, 动态秩, 知识保留  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/dk-ddil_adaptive_knowledge_retention_for_dynamic_domain-incremental_learning_in_/](https://papernotes.org/CVPR2026/medical_imaging/dk-ddil_adaptive_knowledge_retention_for_dynamic_domain-incremental_learning_in_/)  
 
 ## 一句话总结
 针对真实临床里"成像设备/机构/病种不断变、标签空间也在长大"的动态域增量场景，DK-DDIL 用一个可微分动态秩的 LoRA 适配器（DAM）按域复杂度自动伸缩模型容量，再用一套模型融合 + 原型对比的知识继承机制（KIR）压住灾难性遗忘，全程不回放历史数据，在皮肤病理、3D MRI 和 OfficeHome 三个基准上都超过现有 DIL 方法，且只训练 0.26% 参数。

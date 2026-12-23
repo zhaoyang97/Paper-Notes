@@ -13,13 +13,17 @@ tags:
   - "高斯混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PASTA: Part-Aware Sketch-to-3D Shape Generation with Text-Aligned Prior
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.12834](https://arxiv.org/abs/2503.12834)  
 **代码**: 无  
 **领域**: 3D视觉 / 图学习  
-**关键词**: 草图到3D生成, 零件级编辑, 视觉语言模型, 图卷积网络, 高斯混合模型
+**关键词**: 草图到3D生成, 零件级编辑, 视觉语言模型, 图卷积网络, 高斯混合模型  
+**网页版**: [https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/](https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/)  
 
 ## 一句话总结
 提出PASTA框架，通过集成VLM文本先验补偿草图的语义缺失，并设计ISG-Net（IndivGCN+PartGCN双图卷积）建模零件间结构关系，实现SOTA的草图到3D形状生成和零件级编辑。

@@ -13,13 +13,17 @@ tags:
   - "锐度感知最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reframing Long-Tailed Learning via Loss Landscape Geometry
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21217](https://arxiv.org/abs/2603.21217)  
 **代码**: [https://gkp-gsa.github.io/](https://gkp-gsa.github.io/)  
 **领域**: 自监督  
-**关键词**: 长尾学习、损失景观、尾类退化、持续学习、锐度感知最小化
+**关键词**: 长尾学习、损失景观、尾类退化、持续学习、锐度感知最小化  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/](https://papernotes.org/CVPR2026/self_supervised/reframing_long-tailed_learning_via_loss_landscape_geometry/)  
 
 ## 一句话总结
 从损失景观几何的角度重新审视长尾学习中的head-tail seesaw困境，发现尾类退化的根源是优化收敛到尖锐且远离尾类最优点的区域，提出基于持续学习思想的GKP（分组知识保存）和GSA（分组锐度感知）双模块框架，无需额外数据即在CIFAR-LT/ImageNet-LT/iNat2018四个基准上取得SOTA。

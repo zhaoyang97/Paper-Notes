@@ -13,13 +13,17 @@ tags:
   - "mechanistic interpretability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/saebench_a_comprehensive_benchmark_for_sparse_autoencoders_in_language_model_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/saebench_a_comprehensive_benchmark_for_sparse_autoencoders_in_language_model_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability
 
 **会议**: ICML2025  
 **arXiv**: [2503.09532](https://arxiv.org/abs/2503.09532)  
 **代码**: [github.com/adamkarvonen/SAEBench](https://github.com/adamkarvonen/SAEBench)  
 **领域**: SAE基准 / 可解释性评估  
-**关键词**: Sparse Autoencoder, benchmark, interpretability, Feature Disentanglement, mechanistic interpretability
+**关键词**: Sparse Autoencoder, benchmark, interpretability, Feature Disentanglement, mechanistic interpretability  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/saebench_a_comprehensive_benchmark_for_sparse_autoencoders_in_language_model_int/](https://papernotes.org/ICML2025/llm_safety/saebench_a_comprehensive_benchmark_for_sparse_autoencoders_in_language_model_int/)  
 
 ## 一句话总结
 

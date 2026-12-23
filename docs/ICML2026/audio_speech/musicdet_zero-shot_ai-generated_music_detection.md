@@ -13,13 +13,17 @@ tags:
   - "似然估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MusicDET: Zero-Shot AI-Generated Music Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18072](https://arxiv.org/abs/2605.18072)  
 **代码**: https://github.com/Chaolei98/MusicDET (有)  
 **领域**: AI 安全 / AI 生成内容检测 / 音频伪造  
-**关键词**: AI 生成音乐检测, 零样本检测, 归一化流, 频带分解, 似然估计
+**关键词**: AI 生成音乐检测, 零样本检测, 归一化流, 频带分解, 似然估计  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/](https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/)  
 
 ## 一句话总结
 MusicDET 把"AI 生成音乐检测"重新定义为只用真实音乐训练的零样本问题，用频带分解 + 频带内归一化流 + 全局归一化流学习真实音乐能量谱的概率分布，把似然值当作"真伪分"，在 FakeMusicCaps / SONICS 的跨生成器评测下把平均 EER 从 ~17% 干到 4.51%（零样本）/ 0.89%（带类别条件先验）。

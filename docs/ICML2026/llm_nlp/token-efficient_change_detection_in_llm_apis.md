@@ -13,13 +13,17 @@ tags:
   - "B3IT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Efficient Change Detection in LLM APIs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11083](https://arxiv.org/abs/2602.11083)  
 **代码**: https://github.com/timothee-chauvin/token-efficient-change-detection-llm-apis  
 **领域**: LLM 可信部署 / 模型变更检测  
-**关键词**: 黑盒变更检测, 边界输入 BI, 低温相变, Local Asymptotic Normality, B3IT
+**关键词**: 黑盒变更检测, 边界输入 BI, 低温相变, Local Asymptotic Normality, B3IT  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/](https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/)  
 
 ## 一句话总结
 作者证明在低温采样下，"两个 token logit 几乎打平"的特殊输入（Border Inputs）对参数微扰极度敏感——理论上 SNR 在 $T\to 0$ 时发散，于是只观测输出 token（严格黑盒）就能用极少请求做 LLM API 变更检测；提出的 B3IT 在 TinyChange benchmark 上以 1/30 的成本匹敌灰盒 logprob 方法，并在 93 个商用端点上 23 天连续监控发现 8 次真实模型替换。

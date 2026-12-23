@@ -14,13 +14,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/intlora_integral_low-rank_adaptation_of_quantized_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/intlora_integral_low-rank_adaptation_of_quantized_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntLoRA: Integral Low-rank Adaptation of Quantized Diffusion Models
 
 **会议**: ICML2025  
 **arXiv**: [2410.21759](https://arxiv.org/abs/2410.21759)  
 **代码**: [csguoh/IntLoRA](https://github.com/csguoh/IntLoRA)  
 **领域**: 图像生成  
-**关键词**: LoRA, 网络量化, 扩散模型, 低秩适配, 整数运算, 推理加速
+**关键词**: LoRA, 网络量化, 扩散模型, 低秩适配, 整数运算, 推理加速  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/intlora_integral_low-rank_adaptation_of_quantized_diffusion_models/](https://papernotes.org/ICML2025/image_generation/intlora_integral_low-rank_adaptation_of_quantized_diffusion_models/)  
 
 ## 一句话总结
 

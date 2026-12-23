@@ -13,13 +13,17 @@ tags:
   - "评估基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PULSE: Practical Evaluation Scenarios for Large Multimodal Model Unlearning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01271](https://arxiv.org/abs/2507.01271)  
 **代码**: 无  
 **领域**: AI安全 / 机器遗忘评估  
-**关键词**: 机器遗忘, 大规模多模态模型, 预训练知识, 可持续性, 评估基准
+**关键词**: 机器遗忘, 大规模多模态模型, 预训练知识, 可持续性, 评估基准  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/](https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/)  
 
 ## 一句话总结
 

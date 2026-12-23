@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Imitation to Discrimination: Toward A Generalized Curriculum Advantage Mechanism Enhancing Cross-Domain Reasoning Tasks
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.02580](https://arxiv.org/abs/2512.02580)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: 强化学习, 课程学习, 优势函数, LLM推理, 多模态推理
+**关键词**: 强化学习, 课程学习, 优势函数, LLM推理, 多模态推理  
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/](https://papernotes.org/AAAI2026/social_computing/from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/)  
 
 ## 一句话总结
 

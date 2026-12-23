@@ -13,13 +13,17 @@ tags:
   - "数据选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is On-Policy Data always the Best Choice for Direct Preference Optimization-based LM Alignment?
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.10530](https://arxiv.org/abs/2508.10530)  
 **代码**: 无（见可复现性声明）  
 **领域**: 对齐RLHF / DPO  
-**关键词**: on-policy vs off-policy, 对齐阶段, 偏好注入, 偏好微调, 数据选择
+**关键词**: on-policy vs off-policy, 对齐阶段, 偏好注入, 偏好微调, 数据选择  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/](https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/)  
 
 ## 一句话总结
 挑战"on-policy数据总是更好"的共识：发现对齐过程分为偏好注入（需高多样性off-policy数据）和偏好微调（需高质量on-policy数据）两个阶段，不同模型/阶段对数据类型的最优选择不同。提出仅3.2%计算开销的边界判定算法，在5个模型×55个配置上验证有效。

@@ -13,13 +13,17 @@ tags:
   - "即插即用纠偏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neutral-Reference Prompting for Vision-Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15615](https://arxiv.org/abs/2605.15615)  
 **代码**: https://github.com/Sheldon04/NeRP (有)  
 **领域**: 多模态VLM / Prompt Tuning / 高效迁移  
-**关键词**: Base-Novel权衡, 非对称混淆, 中性参考Prompt, 贝叶斯先验, 即插即用纠偏
+**关键词**: Base-Novel权衡, 非对称混淆, 中性参考Prompt, 贝叶斯先验, 即插即用纠偏  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/)  
 
 ## 一句话总结
 本文将 VLM 高效迁移中的 Base-New Trade-off (BNT) 重新归因为"预训练带来的非对称类别偏好在未见类上未被消除"，提出 NeRP：用一个语义中性的文本 prompt 和"训练图均值"作为参考输入，在已训练好的 VLM 上零参数估计每个类别的先验偏移，再用贝叶斯风格的代理分数在易混淆类对之间做局部翻转，从而在不动模型参数的前提下提升未见类精度并保住基类精度。

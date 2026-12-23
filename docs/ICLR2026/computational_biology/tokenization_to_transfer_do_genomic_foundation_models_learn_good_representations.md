@@ -13,13 +13,17 @@ tags:
   - "变异敏感度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4UY1NHG5Ge](https://openreview.net/forum?id=4UY1NHG5Ge)  
 **代码**: https://github.com/m42-health/gfm-random-eval  
 **领域**: 计算生物学 / 表示学习 / 基础模型评测  
-**关键词**: 基因组基础模型, 无监督预训练, 分词器归纳偏置, 随机初始化基线, 变异敏感度
+**关键词**: 基因组基础模型, 无监督预训练, 分词器归纳偏置, 随机初始化基线, 变异敏感度  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/](https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/)  
 
 ## 一句话总结
 作者把 7 个基因组基础模型（GFM）和它们「权重随机初始化」的同架构对照版本放在 52 个基因组任务上系统对打，发现随机初始化基线强得惊人、预训练的收益被分词器牢牢卡住（字符级几乎不涨、子词级才涨），而且无论是否预训练，这些模型都几乎读不出临床相关的单核苷酸突变——结论是当前照搬 NLP 的预训练范式在基因组上只带来「分词器门控的微弱提升」。

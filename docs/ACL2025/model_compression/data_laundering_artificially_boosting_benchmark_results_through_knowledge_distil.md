@@ -13,13 +13,17 @@ tags:
   - "评估安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Laundering: Artificially Boosting Benchmark Results through Knowledge Distillation
 
 **会议**: ACL 2025  
 **arXiv**: [2412.15255](https://arxiv.org/abs/2412.15255)  
 **代码**: [https://github.com/mbzuai-nlp/data_laundering](https://github.com/mbzuai-nlp/data_laundering)  
 **领域**: 模型压缩  
-**关键词**: 数据洗白, 知识蒸馏, 基准操纵, 数据污染, 评估安全
+**关键词**: 数据洗白, 知识蒸馏, 基准操纵, 数据污染, 评估安全  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/](https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/)  
 
 ## 一句话总结
 本文揭示了知识蒸馏可被滥用来人为提高基准测试分数的漏洞——通过"数据洗白"（Data Laundering）方法，将教师模型在测试集上学到的知识通过看似合法的中间训练步骤隐蔽地传递给学生模型，使一个2层BERT即可在GPQA上达到73.94%（接近OpenAI o1的77.30%），而该模型并未真正学会推理。

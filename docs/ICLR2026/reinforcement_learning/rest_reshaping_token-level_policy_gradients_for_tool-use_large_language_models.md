@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResT: Reshaping Token-Level Policy Gradients for Tool-Use Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gNZlaKRWki](https://openreview.net/forum?id=gNZlaKRWki)  
 **代码**: https://github.com/1229095296/ResT_Tool_use_LLM  
 **领域**: 对齐RLHF / LLM Agent / 强化学习  
-**关键词**: 工具调用, 策略梯度, token级重加权, 熵感知, 课程学习
+**关键词**: 工具调用, 策略梯度, token级重加权, 熵感知, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/)  
 
 ## 一句话总结
 ResT 针对工具调用 LLM 的 RL 训练，先从理论上证明"低熵的结构化 token（工具名、参数、格式标签）才是奖励的主要决定因素，且降低平均熵能减小策略梯度方差"，据此提出按区域平均熵对 token 级策略梯度做反比重加权，并用课程退火让权重从"格式正确"平滑过渡到"语义推理"，在 BFCL / API-Bank 上相比 GRPO 最高提升 8.76%，4B 模型多轮 base 任务超过 GPT-4o 1.50%。

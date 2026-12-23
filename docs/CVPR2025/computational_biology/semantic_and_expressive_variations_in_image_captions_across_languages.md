@@ -13,13 +13,17 @@ tags:
   - "跨文化视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic and Expressive Variation in Image Captions Across Languages
 
 **会议**: CVPR 2025  
 **arXiv**: [2310.14356](https://arxiv.org/abs/2310.14356)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多语言图像描述、语义变异、VLM多语言训练、场景图分析、跨文化视觉感知
+**关键词**: 多语言图像描述、语义变异、VLM多语言训练、场景图分析、跨文化视觉感知  
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/](https://papernotes.org/CVPR2025/computational_biology/semantic_and_expressive_variations_in_image_captions_across_languages/)  
 
 ## 一句话总结
 

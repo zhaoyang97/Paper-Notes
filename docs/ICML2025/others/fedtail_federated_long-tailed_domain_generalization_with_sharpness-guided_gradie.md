@@ -12,13 +12,17 @@ tags:
   - "Gradient Coherence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08518](https://arxiv.org/abs/2506.08518)  
 **代码**: [https://github.com/sunnyinAI/FedTail](https://github.com/sunnyinAI/FedTail)  
 **领域**: LLM评测  
-**关键词**: federated learning, Domain Generalization, Long-Tailed, Sharpness-Aware Minimization, Gradient Coherence
+**关键词**: federated learning, Domain Generalization, Long-Tailed, Sharpness-Aware Minimization, Gradient Coherence  
+**网页版**: [https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/](https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/)  
 
 ## 一句话总结
 FedTAIL 提出了一个联邦域泛化框架，通过梯度一致性正则化、逐类锐度感知最小化和曲率感知动态加权三个模块，同时解决域偏移和长尾类别不平衡的双重挑战，在多个基准上达到 SOTA。

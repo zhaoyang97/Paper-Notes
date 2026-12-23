@@ -14,6 +14,9 @@ tags:
   - "多帧建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mango-GS: Enhancing Spatio-Temporal Consistency in Dynamic Scenes Reconstruction using Multi-Frame Node-Guided 4D Gaussian Splatting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 4D Gaussian Splatting, 动态场景, 时序一致性, 控制节点, Temporal Transformer, 多帧建模  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/](https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/)  
 
 ## 一句话总结
 Mango-GS 用一组「位置 + 隐编码」解耦的稀疏控制节点驱动稠密 4D 高斯，并在节点空间上跑多帧时序 Transformer，把"逐帧记忆瞬态"换成"建模运动趋势"，在动态场景重建上同时拿到 SOTA 画质、最优时序一致性和 149.5 FPS 实时渲染。

@@ -13,13 +13,17 @@ tags:
   - "技能蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LifeMem: Enabling Lifelong Experience Reuse for LLM Agents
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1024/)  
 **代码**: [https://github.com/BITHLP/LifeMem](https://github.com/BITHLP/LifeMem)  
 **领域**: LLM Agent  
-**关键词**: 大模型智能体, 终身学习, 经验复用, 工作流聚类, 技能蒸馏
+**关键词**: 大模型智能体, 终身学习, 经验复用, 工作流聚类, 技能蒸馏  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/](https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents/)  
 
 ## 一句话总结
 LifeMem 提出了一个面向异构环境的 LLM 智能体终身学习框架，通过基于方向统计量自适应划分的工作流聚类与局部技能蒸馏，结合双层检索机制，在保留环境特异性动作范例的同时抽取高层可迁移经验，有效消除了灾难性遗忘并实现了优异的零样本跨任务迁移。

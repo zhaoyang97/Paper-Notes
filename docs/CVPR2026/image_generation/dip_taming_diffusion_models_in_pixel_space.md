@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiP: Taming Diffusion Models in Pixel Space
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18822](https://arxiv.org/abs/2511.18822)  
 **代码**: [GitHub](https://github.com/NJU-PCALab/DiP)  
 **领域**: Image Generation / 像素空间扩散  
-**关键词**: 像素空间扩散, Patch Detailer Head, 全局-局部解耦, 端到端生成, 高效推理
+**关键词**: 像素空间扩散, Patch Detailer Head, 全局-局部解耦, 端到端生成, 高效推理  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/](https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/)  
 
 ## 一句话总结
 提出 DiP，一个高效的像素空间扩散框架，通过将 DiT backbone 在大patch上建模全局结构 + 轻量 Patch Detailer Head 恢复局部细节，实现了与LDM可比的计算效率但无需VAE，在ImageNet 256×256上达到1.79 FID。

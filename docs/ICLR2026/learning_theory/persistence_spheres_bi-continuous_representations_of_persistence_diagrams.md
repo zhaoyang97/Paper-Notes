@@ -14,12 +14,16 @@ tags:
   - "1-Wasserstein 稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persistence Spheres: Bi-Continuous Representations of Persistence Diagrams
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eITU6vjnIa](https://openreview.net/forum?id=eITU6vjnIa)  
 **领域**: 学习理论 / 拓扑数据分析  
-**关键词**: 持续同调, 持续图, 向量化表示, 双连续性, 1-Wasserstein 稳定性
+**关键词**: 持续同调, 持续图, 向量化表示, 双连续性, 1-Wasserstein 稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/](https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/)  
 
 ## 一句话总结
 本文提出 **持续球面 (Persistence Spheres, PS)**：把持续图加权后构造其「升维带状体 (lift zonoid)」并取它在单位球 $S^2$ 上的支撑函数，得到一个对 1-Wasserstein 距离 **Lipschitz 连续、且在像集上还有连续逆** 的函数型表示——这种"正反都连续"的双连续保证在持续图向量化方法里极为罕见，实验上在聚类/回归/分类任务中与 persistence image、landscape、sliced Wasserstein kernel 等基线持平甚至更优。

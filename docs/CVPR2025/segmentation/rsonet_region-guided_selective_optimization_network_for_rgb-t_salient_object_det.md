@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSONet: Region-guided Selective Optimization Network for RGB-T Salient Object Detection
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12685](https://arxiv.org/abs/2603.12685)  
 **代码**: 待确认  
 **领域**: 图像分割  
-**关键词**: RGB-T 显著性目标检测, 区域引导, 选择性优化, 多模态融合, SwinTransformer
+**关键词**: RGB-T 显著性目标检测, 区域引导, 选择性优化, 多模态融合, SwinTransformer  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/](https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/)  
 
 ## 一句话总结
 提出区域引导选择性优化网络 RSONet，通过两阶段（区域引导+显著性生成）解决 RGB 与热红外图像中显著区域不一致问题，利用相似度分数自动选择信息更准确的模态主导后续融合。

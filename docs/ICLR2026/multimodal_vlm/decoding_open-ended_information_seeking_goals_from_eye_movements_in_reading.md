@@ -13,6 +13,9 @@ tags:
   - "认知状态解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Open-Ended Information Seeking Goals from Eye Movements in Reading
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频理解  
 **关键词**: 眼动追踪, 阅读理解, 信息检索目标解码, 多模态LLM, 认知状态解码  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/](https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/)  
 
 ## 一句话总结
 提出从阅读时眼动轨迹解码开放式信息检索目标的新任务，基于 OneStop 眼动数据集（360人、486问题、162段落），开发判别式和生成式多模态模型；RoBERTEye-Fixations 在三选一目标选择上达 49.3%（随机 33%），不同 critical span 达 70.9%；DalEye-Llama/GPT 在目标重建中也显著优于无眼动基线。

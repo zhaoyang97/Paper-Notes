@@ -13,13 +13,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Events to Clarity: The Event-Guided Diffusion Framework for Dehazing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_From_Events_to_Clarity_The_Event-Guided_Diffusion_Framework_for_Dehazing_CVPR_2026_paper.html)  
 **代码**: 待确认（论文承诺开源数据集，未给出仓库链接）  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: 事件相机, 图像去雾, 扩散模型, 高动态范围, 交叉注意力
+**关键词**: 事件相机, 图像去雾, 扩散模型, 高动态范围, 交叉注意力  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/](https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/)  
 
 ## 一句话总结
 EvDehaze 首次把事件相机引入去雾任务，将去雾重新建模成「以事件为条件的图像生成」，在隐空间 DDIM 扩散里通过交叉注意力注入事件的高动态范围边缘/对比度线索，在无需真实成对数据监督的情况下生成更真实清晰的去雾图，并附带首个真实雾天 RGB-事件无人机数据集。

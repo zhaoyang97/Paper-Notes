@@ -7,6 +7,9 @@ tags:
   - "人体理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeHOR: Text-Guided 3D Human and Object Reconstruction with Textures
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [项目主页](https://hygenie1228.github.io/TeHOR/)
 - **领域**: 3D视觉 / 人体-物体重建
 - **关键词**: 3D Human-Object Reconstruction, Text-Guided Optimization, Score Distillation Sampling, 3D Gaussian Splatting, Human-Object Interaction
+- **网页版**: [https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/](https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/)
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Process-Verified Reinforcement Learning for Theorem Proving via Lean
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P00k4DFaXF](https://openreview.net/forum?id=P00k4DFaXF)  
 **领域**: LLM推理  
-**关键词**: 形式化定理证明, Lean, 过程奖励, GRPO, 信用分配
+**关键词**: 形式化定理证明, Lean, 过程奖励, GRPO, 信用分配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/](https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/)  
 
 ## 一句话总结
 本文把 Lean 证明助手本身当作"符号过程预言机"，从它的 elaboration 反馈中同时抽取整证明级（outcome）和逐 tactic 级（process）的可验证奖励，配合 first-error 传播和 first-token 信用分配注入 GRPO，让形式化定理证明的 RL 在 MiniF2F / ProofNet 上比仅用二值结果奖励的基线更稳更高（MiniF2F pass@64 +2.5%p）。

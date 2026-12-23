@@ -13,13 +13,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARROW: Learning Spatial Precision and Temporal Referential Consistency in Pixel-Grounded Video MLLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12382](https://arxiv.org/abs/2603.12382)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视频像素级定位, 参考视频目标分割, 时间一致性, 双提示解码, 多模态大语言模型
+**关键词**: 视频像素级定位, 参考视频目标分割, 时间一致性, 双提示解码, 多模态大语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/](https://papernotes.org/CVPR2026/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/)  
 
 ## 一句话总结
 

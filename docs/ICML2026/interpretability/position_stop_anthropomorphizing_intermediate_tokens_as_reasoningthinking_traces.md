@@ -12,13 +12,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces!
 
 **会议**: ICML2026  
 **arXiv**: [2504.09762](https://arxiv.org/abs/2504.09762)  
 **代码**: 无（立场文，无代码）  
 **领域**: 可解释性（LLM 推理 · 思维链 · AI 安全）  
-**关键词**: 中间 token, 思维链, 拟人化, 可解释性, RLVR
+**关键词**: 中间 token, 思维链, 拟人化, 可解释性, RLVR  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/](https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/)  
 
 ## 一句话总结
 这是 Kambhampati 团队的立场文（position paper），核心主张：把推理模型（如 DeepSeek-R1）在给出答案前吐出的「中间 token」称作 "reasoning trace / thinking trace"（推理痕迹/思考痕迹）是一种**危险的拟人化**——它（1）是一厢情愿、（2）几乎没有实证支持、（3）制造对模型的虚假信任、（4）把社区推向无意义的研究方向；作者用一系列实验证据（A* 迷宫 trace 互换、trace 长度与问题复杂度脱钩、人类信任实验）论证 trace 的语义与最终解答正确性**根本脱钩**，呼吁社区停止赋予中间 token "面向用户的可解释性"，信任应来自对解答本身的验证。

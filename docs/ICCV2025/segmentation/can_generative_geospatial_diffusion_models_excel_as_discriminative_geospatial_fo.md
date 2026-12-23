@@ -13,13 +13,17 @@ tags:
   - "卫星图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Generative Geospatial Diffusion Models Excel as Discriminative Geospatial Foundation Models?
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07890](https://arxiv.org/abs/2503.07890)  
 **代码**: [https://github.com/yurujaja/SatDiFuser](https://github.com/yurujaja/SatDiFuser)  
 **领域**: 语义分割 / 遥感  
-**关键词**: 遥感基础模型, 扩散模型, 特征融合, 自监督学习, 卫星图像
+**关键词**: 遥感基础模型, 扩散模型, 特征融合, 自监督学习, 卫星图像  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/](https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/)  
 
 ## 一句话总结
 

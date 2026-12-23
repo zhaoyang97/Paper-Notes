@@ -13,6 +13,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRAD: Zero-Shot Anomaly Detection with Memory-Driven Retrieval
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CROVO1026/MRAD](https://github.com/CROVO1026/MRAD)  
 **领域**: 目标检测  
 **关键词**: Zero-Shot Anomaly Detection, Memory Bank, Feature Retrieval, CLIP, Prompt Learning  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/](https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/)  
 
 ## 一句话总结
 MRAD 用「特征-标签记忆库的相似度检索」直接替代主流 ZSAD 的参数化拟合 $p(y|x)$，免训练版本就能打过 WinCLIP，再叠两层线性微调与区域先验注入的动态提示，便在 16 个工业/医疗数据集上刷到 SOTA。

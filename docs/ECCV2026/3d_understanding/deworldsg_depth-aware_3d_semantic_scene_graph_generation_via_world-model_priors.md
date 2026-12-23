@@ -13,6 +13,9 @@ tags:
   - "时空关系推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeWorldSG: Depth-Aware 3D Semantic Scene Graph Generation via World-Model Priors
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://deworldsg2026.github.io](https://deworldsg2026.github.io)  
 **代码**: 有（项目页含开源链接）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D语义场景图, 世界模型, 深度感知, 概率高斯表示, 时空关系推理
+**关键词**: 3D语义场景图, 世界模型, 深度感知, 概率高斯表示, 时空关系推理  
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/](https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/)  
 
 ## 一句话总结
 DeWorldSG 提出一种从 RGB-D 序列生成时空鲁棒 3D 语义场景图（SSG）的框架：用 SAM 掩码引导的双域深度过滤为每个物体估计实例级概率 3D 高斯分布，再通过 V-JEPA 2 世界模型积累跨帧关系证据并以不确定性感知融合精炼谓词边，在 3DSSG 上关系召回率提升 77.4%、谓词召回率提升 23.2%。

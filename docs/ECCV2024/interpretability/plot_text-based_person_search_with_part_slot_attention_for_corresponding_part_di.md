@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLOT: Text-based Person Search with Part Slot Attention for Corresponding Part Discovery
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.13475](https://arxiv.org/abs/2409.13475)  
 **代码**: [https://cvlab.postech.ac.kr/research/PLOT](https://cvlab.postech.ac.kr/research/PLOT)  
 **领域**: 跨模态检索 / 行人搜索  
-**关键词**: text-based person search, slot attention, part discovery, cross-modal retrieval, contrastive learning
+**关键词**: text-based person search, slot attention, part discovery, cross-modal retrieval, contrastive learning  
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)  
 
 ## 一句话总结
 提出 PLOT 框架，利用基于 Slot Attention 的 Part Discovery Module 自动发现跨模态（图像-文本）对应的人体部件，结合 Text-based Dynamic Part Attention（TDPA）动态调整各部件重要性，无需部件级标注即可在三个 benchmark 上全面超越 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r0L9GwlnzP](https://openreview.net/forum?id=r0L9GwlnzP)  
 **代码**: https://github.com/SHAO-Jiaqi757/SeekBench  
 **领域**: LLM评测 / 搜索智能体 / Benchmark  
-**关键词**: 搜索智能体、过程级评测、认知能力、证据状态、LLM-as-judge
+**关键词**: 搜索智能体、过程级评测、认知能力、证据状态、LLM-as-judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/](https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/)  
 
 ## 一句话总结
 提出 SeekBench——首个面向 LLM 搜索智能体的**过程级**评测框架，把"会不会用证据"拆成接地（groundedness）、纠错（recovery）、校准（calibration）三种认知能力并设计可量化指标（RQI / ERF / CE），用 190 条专家标注轨迹校准出一套高一致性标注 schema，再借 LLM-as-judge 把评测扩到 28,493 条轨迹，揭示出只看答案准确率根本看不到的行为缺陷。

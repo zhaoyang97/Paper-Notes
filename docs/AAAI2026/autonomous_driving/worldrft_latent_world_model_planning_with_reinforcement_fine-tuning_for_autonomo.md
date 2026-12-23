@@ -14,13 +14,17 @@ tags:
   - "碰撞感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldRFT: Latent World Model Planning with Reinforcement Fine-Tuning for Autonomous Driving
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.19133](https://arxiv.org/abs/2512.19133)  
 **代码**: [pengxuanyang/WorldRFT](https://github.com/pengxuanyang/WorldRFT)  
 **领域**: 自动驾驶 / 端到端规划 / 世界模型  
-**关键词**: 潜在世界模型, 强化学习微调, GRPO, 分层规划, VGGT, 碰撞感知
+**关键词**: 潜在世界模型, 强化学习微调, GRPO, 分层规划, VGGT, 碰撞感知  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/](https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/)  
 
 ## 一句话总结
 提出面向规划的潜在世界模型框架WorldRFT，通过VGGT空间编码、分层规划分解+局部感知迭代精炼、基于GRPO的碰撞感知强化微调，在nuScenes上将碰撞率降低83%（0.30%→0.05%），在NavSim上仅用相机即逼近LiDAR SOTA（87.8 vs 88.1 PDMS）。

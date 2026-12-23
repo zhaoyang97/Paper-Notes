@@ -13,13 +13,17 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Text to Image in Diffusion Models is Easier Than You Think
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.08250](https://arxiv.org/abs/2503.08250)  
 **代码**: [https://softrepa.github.io/](https://softrepa.github.io/) (项目页)  
 **领域**: 扩散模型 / 文本-图像对齐  
-**关键词**: SoftREPA, 对比学习, Soft Token, 文本图像对齐, 互信息
+**关键词**: SoftREPA, 对比学习, Soft Token, 文本图像对齐, 互信息  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/](https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/)  
 
 ## 一句话总结
 提出 SoftREPA——一种轻量级对比微调策略，通过引入可学习 soft text token（不到 1M 参数）在冻结的预训练 T2I 扩散模型上进行对比学习，显式提高文本和图像表征的互信息，在 SD1.5/SDXL/SD3 上显著提升文本-图像对齐质量，且适用于图像生成和图像编辑任务。

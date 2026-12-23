@@ -13,6 +13,9 @@ tags:
   - "CCA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Shared Representations from Unpaired Data
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://shaham-lab.github.io/SUE_page](https://shaham-lab.github.io/SUE_page)  
 **领域**: 多模态VLM / 跨模态表示学习 / 弱配对学习  
 **关键词**: spectral embedding, universal embedding, unpaired multimodal learning, MMD, CCA  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/)  
 
 ## 一句话总结
 提出 SUE (Spectral Universal Embedding)，首次证明几乎完全依赖非配对数据即可学习跨模态共享表示：通过独立的频谱嵌入从各模态随机游走中提取模态不变的"通用"结构，再用极少量配对样本（~100对）做 CCA 线性对齐 + MMD 非线性微调，在检索上超越使用同等配对数的对比学习 250%+。

@@ -13,13 +13,17 @@ tags:
   - "dLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # wd1: Weighted Policy Optimization for Reasoning in Diffusion Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.08838](https://arxiv.org/abs/2507.08838)  
 **代码**: [https://github.com/xiaohangt/wd1](https://github.com/xiaohangt/wd1)  
 **领域**: LLM 安全 / 扩散语言模型  
-**关键词**: 扩散语言模型, 强化学习, 策略优化, 推理能力, dLLM
+**关键词**: 扩散语言模型, 强化学习, 策略优化, 推理能力, dLLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_safety/wd1_weighted_policy_optimization_for_reasoning_in_diffusion_language_models/)  
 
 ## 一句话总结
 提出 wd1，一种无需策略比率（ratio-free）的加权对数似然策略优化方法用于扩散语言模型（dLLM）的 RL 微调，通过正样本加权和负样本惩罚避免了 GRPO 中策略比率估计的偏差和高方差问题，在 LLaDA-8B 上实现了 Sudoku +59%、GSM8K 84.5% 的 SOTA 性能。

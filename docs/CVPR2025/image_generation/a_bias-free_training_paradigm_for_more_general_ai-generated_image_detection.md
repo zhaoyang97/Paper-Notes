@@ -13,13 +13,17 @@ tags:
   - "CLIP微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bias-Free Training Paradigm for More General AI-generated Image Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17671](https://arxiv.org/abs/2412.17671)  
 **代码**: [https://grip-unina.github.io/B-Free/](https://grip-unina.github.io/B-Free/)  
 **领域**: 图像生成  
-**关键词**: AI生成图像检测, 偏差消除, 自条件生成, 内容增强, CLIP微调
+**关键词**: AI生成图像检测, 偏差消除, 自条件生成, 内容增强, CLIP微调  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/](https://papernotes.org/CVPR2025/image_generation/a_bias-free_training_paradigm_for_more_general_ai-generated_image_detection/)  
 
 ## 一句话总结
 

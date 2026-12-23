@@ -13,13 +13,17 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next Visual Granularity Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.12811](https://arxiv.org/abs/2508.12811)  
 **代码**: [项目页面](https://yikai-wang.github.io/nvg)  
 **领域**: 图像生成 / 视觉自回归  
-**关键词**: 视觉粒度, 自回归生成, 结构化序列, 粗到细生成, ImageNet
+**关键词**: 视觉粒度, 自回归生成, 结构化序列, 粗到细生成, ImageNet  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/](https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/)  
 
 ## 一句话总结
 

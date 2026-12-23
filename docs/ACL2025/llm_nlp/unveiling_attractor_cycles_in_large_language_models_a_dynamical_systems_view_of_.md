@@ -13,13 +13,17 @@ tags:
   - "2-周期性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Attractor Cycles in Large Language Models: A Dynamical Systems View of Successive Paraphrasing
 
 **会议**: ACL 2025  
 **arXiv**: [2502.15208](https://arxiv.org/abs/2502.15208)  
 **代码**: 无（论文提到将在匿名期后公开）  
 **领域**: LLM 其他  
-**关键词**: 动力系统、吸引子循环、连续释义、LLM生成多样性、2-周期性
+**关键词**: 动力系统、吸引子循环、连续释义、LLM生成多样性、2-周期性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/](https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/)  
 
 ## 一句话总结
 本文从动力系统理论出发，发现LLM在连续释义（successive paraphrasing）过程中输出会收敛至稳定的2-周期吸引子循环，而非探索广阔的释义空间，揭示了LLM生成能力的固有局限性。

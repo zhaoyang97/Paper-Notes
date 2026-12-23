@@ -13,13 +13,17 @@ tags:
   - "超对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust Functions: Near-Lossless Weak-to-Strong Generalization by Learning When to Trust the Weak Teacher
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01000](https://arxiv.org/abs/2606.01000)  
 **代码**: 论文中提及（Code / Website 链接）  
 **领域**: 对齐RLHF / 弱监督学习 / 数据选择  
-**关键词**: 弱到强泛化, 信任函数, 数据筛选, 教师隐藏状态, 超对齐
+**关键词**: 弱到强泛化, 信任函数, 数据筛选, 教师隐藏状态, 超对齐  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/](https://papernotes.org/ICML2026/llm_pretraining/trust_functions_near-lossless_weak-to-strong_generalization_by_learning_when_to_/)  
 
 ## 一句话总结
 本文把"弱到强泛化（Weak-to-Strong Generalization）"重新框架成一个**数据选择**问题，提出"信任函数（Trust Function）"用一个轻量 MLP 读取教师模型最后一层隐藏状态、预测弱标签是否可靠，然后只挑高信任样本去训练强学生，从而在多任务上实现近无损甚至超越 ground-truth 的监督效果，并可迭代成"弱到强链"放大收益。

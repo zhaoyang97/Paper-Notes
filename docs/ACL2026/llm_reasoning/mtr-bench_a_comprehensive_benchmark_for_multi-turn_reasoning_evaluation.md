@@ -13,6 +13,9 @@ tags:
   - "推理模式分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTR-Bench: A Comprehensive Benchmark for Multi-Turn Reasoning Evaluation
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LittleCirc1e/mtr_bench  
 **领域**: LLM 推理 / 多轮交互评测  
 **关键词**: 多轮推理, 自动评测, 交互环境, 难度分层, 推理模式分析  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/](https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/)  
 
 ## 一句话总结
 MTR-Bench 构建了一个包含 4 类、40 个任务、3600 个实例的自动化多轮推理评测框架，显示当前前沿推理模型在交互式、动态反馈环境中仍远未可靠。

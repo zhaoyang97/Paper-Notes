@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Video Understanding: OVBench and VideoChat-Online
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.00584](https://arxiv.org/abs/2501.00584)  
 **代码**: [https://videochat-online.github.io/](https://videochat-online.github.io/)  
 **领域**: 自动驾驶  
-**关键词**: 在线视频理解, 流式视频, 金字塔记忆库, 时空感知, 基准测试
+**关键词**: 在线视频理解, 流式视频, 金字塔记忆库, 时空感知, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/](https://papernotes.org/CVPR2025/autonomous_driving/online_video_understanding_ovbench_and_videochat-online/)  
 
 ## 一句话总结
 本文从评估基准、模型架构和训练策略三个角度推进在线视频理解：提出 OVBench（包含 6 大任务类型 16 个子任务的在线视频 QA 基准），设计金字塔记忆库（PMB）高效压缩流式视频信息，并通过离线到在线的渐进训练构建 4B 参数的 VideoChat-Online 模型，在 OVBench 上超越 7B 离线模型 4.2%。

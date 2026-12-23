@@ -13,13 +13,17 @@ tags:
   - "AdamW"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing LLM Training via Spectral Clipping
 
 **会议**: ICML 2026  
 **arXiv**: [2603.14315](https://arxiv.org/abs/2603.14315)  
 **代码**: https://github.com/mlolab/llm-spectral-clipping (有)  
 **领域**: LLM效率 / 优化器 / 谱方法  
-**关键词**: 谱裁剪, Frank-Wolfe, Newton-Schulz, LLM 预训练, AdamW
+**关键词**: 谱裁剪, Frank-Wolfe, Newton-Schulz, LLM 预训练, AdamW  
+**网页版**: [https://papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/](https://papernotes.org/ICML2026/optimization/enhancing_llm_training_via_spectral_clipping/)  
 
 ## 一句话总结
 本文提出 SPECTRA：一个 optimizer-agnostic 的包装层，对更新矩阵做**后置谱裁剪**、对原始梯度做可选的**前置谱裁剪**，在理论上等价于带权重正则的复合 Frank-Wolfe 算法，在 124M–1.5B LLM 预训练上把 AdamW / Signum / Mars / AdEMAMix 的验证损失一致地往下压。

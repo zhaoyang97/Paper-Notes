@@ -13,13 +13,17 @@ tags:
   - "语义控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Textual Priors for Diffusion-based Image Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07430](https://arxiv.org/abs/2603.07430)  
 **代码**: [GitHub](https://github.com/JL6666JL/DTPSR)  
 **领域**: 图像超分辨率  
-**关键词**: 扩散模型超分, 文本引导, 解耦先验, 频率感知, 语义控制
+**关键词**: 扩散模型超分, 文本引导, 解耦先验, 频率感知, 语义控制  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/)  
 
 ## 一句话总结
 

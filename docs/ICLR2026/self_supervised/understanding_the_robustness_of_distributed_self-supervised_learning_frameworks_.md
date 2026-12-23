@@ -13,13 +13,17 @@ tags:
   - "联邦学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Robustness of Distributed Self-Supervised Learning Frameworks Against Non-IID Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c3yt5VSZPQ](https://openreview.net/forum?id=c3yt5VSZPQ)  
 **代码**: https://github.com/xuanyuLawrence/FedMAR-DecMAR  
 **领域**: 自监督学习 / 分布式学习  
-**关键词**: 分布式自监督, 非独立同分布, 掩码图像建模, 对比学习, 联邦学习
+**关键词**: 分布式自监督, 非独立同分布, 掩码图像建模, 对比学习, 联邦学习  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/](https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/)  
 
 ## 一句话总结
 本文从理论上严格分析了不同分布式自监督（D-SSL）框架在 non-IID 数据下的鲁棒性，证明了掩码图像建模（MIM）天生比对比学习（CL）更抗异质性、且鲁棒性随网络平均连通度上升（联邦学习不弱于去中心化学习），并据此设计了带局部-全局对齐正则的 MAR loss 作为理论落地的范例。

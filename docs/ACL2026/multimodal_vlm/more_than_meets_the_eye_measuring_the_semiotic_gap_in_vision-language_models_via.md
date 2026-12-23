@@ -13,13 +13,17 @@ tags:
   - "名词复合词"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Meets the Eye: Measuring the Semiotic Gap in Vision-Language Models via Semantic Anchorage
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17354](https://arxiv.org/abs/2604.17354)  
 **代码**: [GitHub](https://github.com/risehnhew/More-than-meets-the-eye)  
 **领域**: 多模态VLM / 符号理解  
-**关键词**: 视觉语言模型, 符号学鸿沟, 字面偏差, 图标化抽象, 名词复合词
+**关键词**: 视觉语言模型, 符号学鸿沟, 字面偏差, 图标化抽象, 名词复合词  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/](https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/)  
 
 ## 一句话总结
 

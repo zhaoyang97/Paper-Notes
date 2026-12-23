@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BUSSARD: Normalizing Flows for Bijective Universal Scene-Specific Anomalous Relationship Detection
 
 **会议**: CVPR2026  
 **arXiv**: [2603.16645](https://arxiv.org/abs/2603.16645)  
 **代码**: [github.com/mschween/BUSSARD](https://github.com/mschween/BUSSARD)  
 **领域**:目标检测  
-**关键词**: 场景图异常检测, 标准化流, 语义嵌入, 关系异常, 多模态
+**关键词**: 场景图异常检测, 标准化流, 语义嵌入, 关系异常, 多模态  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/](https://papernotes.org/CVPR2026/object_detection/bussard_normalizing_flows_for_bijective_universal_scene-specific_anomalous_relat/)  
 
 ## 一句话总结
 提出 BUSSARD，首个基于学习的场景特定异常关系检测方法，利用预训练语言模型嵌入场景图三元组 + 自编码器降维 + 标准化流进行似然估计，在 SARD 数据集上 AUROC 提升约 10%，且对同义词变化鲁棒。

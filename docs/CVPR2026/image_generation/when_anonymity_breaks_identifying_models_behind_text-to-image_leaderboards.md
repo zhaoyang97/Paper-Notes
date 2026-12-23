@@ -13,12 +13,16 @@ tags:
   - "投票评测安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Anonymity Breaks: Identifying Models Behind Text-to-Image Leaderboards
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Naseh_When_Anonymity_Breaks_Identifying_Models_Behind_Text-to-Image_Leaderboards_CVPR_2026_paper.html)  
 **领域**: 图像生成 / AI 安全  
-**关键词**: 文生图、排行榜去匿名、模型指纹、嵌入聚类、投票评测安全
+**关键词**: 文生图、排行榜去匿名、模型指纹、嵌入聚类、投票评测安全  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/](https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/)  
 
 ## 一句话总结
 作者发现不同文生图（T2I）模型对同一 prompt 的生成在图像嵌入空间里会聚成各自紧密、彼此分离的簇，于是用一个**零训练、黑盒、仅靠最近质心分类**的方法，在 22 个模型、280 个 prompt（15 万张图）上把投票排行榜里"匿名"的生成图以 91% 的 top-1 准确率认出来源模型，戳穿了投票式 T2I 排行榜赖以公平的匿名假设。

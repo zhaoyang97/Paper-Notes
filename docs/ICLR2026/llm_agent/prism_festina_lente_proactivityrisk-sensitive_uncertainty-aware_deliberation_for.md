@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Festina Lente Proactivity—Risk-Sensitive, Uncertainty-Aware Deliberation for Proactive Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rH6IsmeJrv](https://openreview.net/forum?id=rH6IsmeJrv)  
 **代码**: https://prism-festinalente.github.io/  
 **领域**: Agent  
-**关键词**: 主动智能体, 代价敏感门控, 选择性慢推理, 校准概率, 知识蒸馏
+**关键词**: 主动智能体, 代价敏感门控, 选择性慢推理, 校准概率, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/](https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/)  
 
 ## 一句话总结
 PRISM 把"主动智能体该不该开口"建模成**代价敏感的选择性干预问题**：先估计"用户是否需要帮助"和"用户是否会接受"两个校准概率，用一个由误报/漏报代价推出的自适应阈值做门控，只在决策边界附近触发一次"慢推理"，并用门控对齐的蒸馏训练学生模型，在 PROACTIVEBENCH 上把误报率降了 22.78%、F1 提升 20.14%。

@@ -13,6 +13,9 @@ tags:
   - "文化偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuron-Level Analysis of Cultural Understanding in Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ynklab/CULNIG](https://github.com/ynklab/CULNIG)  
 **领域**: 机制可解释性 / 神经元分析  
 **关键词**: 文化理解, 神经元归因, 梯度归因, MLP 记忆, 文化偏见  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/](https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/)  
 
 ## 一句话总结
 本文提出 CULNIG——一套基于梯度归因 + 双重对照过滤的神经元识别管线，在 LLM 中精准定位「文化通用神经元」和「文化专属神经元」，发现它们不到全部神经元的 1%、集中在浅到中层 MLP，且抑制它们会让文化基准掉最多 30% 而几乎不伤通用 NLU。

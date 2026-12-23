@@ -13,6 +13,9 @@ tags:
   - "GPCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/generative_modeling_of_full-atom_protein_conformations_using_latent_diffusion_on/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/generative_modeling_of_full-atom_protein_conformations_using_latent_diffusion_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling of Full-Atom Protein Conformations using Latent Diffusion on Graph Embeddings
 
 **会议**: NeurIPS 2025  
@@ -23,6 +26,7 @@ tags:
 **arXiv**: [2506.17064](https://arxiv.org/abs/2506.17064)  
 **代码**: 无  
 **领域**: 医学图像  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/generative_modeling_of_full-atom_protein_conformations_using_latent_diffusion_on/](https://papernotes.org/NeurIPS2025/computational_biology/generative_modeling_of_full-atom_protein_conformations_using_latent_diffusion_on/)  
 
 ## 一句话总结
 

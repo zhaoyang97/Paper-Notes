@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.15809](https://arxiv.org/abs/2604.15809)  
 **代码**: [https://cxliu0.github.io/AIF/](https://cxliu0.github.io/AIF/)  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 信息流调控, token动态, 因果掩码, 免训练
+**关键词**: 视觉语言模型, 信息流调控, token动态, 因果掩码, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/](https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/)  
 
 ## 一句话总结
 

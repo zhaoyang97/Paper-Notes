@@ -13,13 +13,17 @@ tags:
   - "分布方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Based Feature Attribution for Explaining the Predictions of Any Classifier
 
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.09332](https://arxiv.org/abs/2511.09332)  
 **代码**: 无  
 **领域**: 可解释AI / 特征归因  
-**关键词**: 特征归因, 可解释AI, 核密度估计, 模型无关, 分布方法
+**关键词**: 特征归因, 可解释AI, 核密度估计, 模型无关, 分布方法  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/](https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/)  
 
 ## 一句话总结
 

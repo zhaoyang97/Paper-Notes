@@ -13,6 +13,9 @@ tags:
   - "自生成CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACT: Regression-Aware Fine-tuning Meets Chain-of-Thought Reasoning
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/d223302/TRACT](https://github.com/d223302/TRACT)  
 **领域**: LLM推理  
 **关键词**: LLM-as-a-Judge, 回归感知微调, Chain-of-Thought, 数值预测, 自生成CoT  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/](https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "AIGC治理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPYLENS: Towards Copyrighted Characters Infringement Detection via Copyright-Aware Prompt Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_COPYLENS_Towards_Copyrighted_Characters_Infringement_Detection_via_Copyright-Aware_Prompt_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/yaoyujin-qm/copylens  
 **领域**: 安全  
-**关键词**: 版权角色检测, 提示词优化, 视觉语言模型, 闭环反馈, AIGC治理
+**关键词**: 版权角色检测, 提示词优化, 视觉语言模型, 闭环反馈, AIGC治理  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/](https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/)  
 
 ## 一句话总结
 针对"文生图模型会无意复刻迪士尼等版权角色"这一治理难题，COPYLENS 把一个 LVLM 当检测器、一个 LLM 当提示词优化器，用 Cohen's Kappa（与人类标注一致性）作为反馈信号，闭环地把检测提示词自动改写到"最像人类判断"，在新建的 COPYCHARS 数据集上比现有方法的对齐度提升 5%–10%。

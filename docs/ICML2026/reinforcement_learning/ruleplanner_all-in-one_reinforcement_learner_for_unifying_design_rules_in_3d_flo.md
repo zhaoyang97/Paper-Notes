@@ -13,6 +13,9 @@ tags:
   - "Hybrid PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RulePlanner: All-in-One Reinforcement Learner for Unifying Design Rules in 3D Floorplanning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Thinklab-SJTU/EDA-AI  
 **领域**: 强化学习 / 芯片设计 / 组合优化  
 **关键词**: 3D Floorplanning, 设计规则, 动作空间约束, 掩码 RL, Hybrid PPO  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/](https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/)  
 
 ## 一句话总结
 本文把 3D 芯片 floorplanning 中七类工业设计规则统一塞进一个 actor-critic RL 框架：核心是把每条规则编译成一张 $W\times H$ 的"邻接矩阵掩码"，在策略 softmax 之前用大负数把违规位置直接屏蔽掉，再加上离散位置 + 连续长宽比的混合动作空间和 Transformer 编码的网表特征，让单一智能体首次能同时满足边界、分组、跨层对齐、非重叠等七条规则，并对未见电路有零样本迁移能力。

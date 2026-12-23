@@ -14,13 +14,17 @@ tags:
   - "预测视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Elicitation of Latent Information Using Natural Language
 
 **会议**: ICML 2025  
 **arXiv**: [2504.04204](https://arxiv.org/abs/2504.04204)  
 **代码**: [namkoong-lab/adaptive-elicitation](https://github.com/namkoong-lab/adaptive-elicitation)  
 **领域**: 推荐系统 / 信息获取  
-**关键词**: 自适应信息获取, 不确定性量化, 元学习, LLM微调, 主动学习, 预测视角
+**关键词**: 自适应信息获取, 不确定性量化, 元学习, LLM微调, 主动学习, 预测视角  
+**网页版**: [https://papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/](https://papernotes.org/ICML2025/recommender/adaptive_elicitation_of_latent_information_using_natural_language/)  
 
 ## 一句话总结
 

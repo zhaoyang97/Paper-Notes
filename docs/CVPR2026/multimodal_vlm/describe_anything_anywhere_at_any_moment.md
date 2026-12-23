@@ -13,6 +13,9 @@ tags:
   - "实时建图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Describe Anything Anywhere At Any Moment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称将开源数据与实现，未在正文给出链接  
 **领域**: 多模态VLM  
 **关键词**: 时空记忆, 4D场景图, 局部区域描述, 具身问答, 实时建图  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/](https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/)  
 
 ## 一句话总结
 DAAAM 把"实时的几何-语义建图"和"大模型生成的细粒度局部描述"解耦开：用一个优化问题挑选最少的关键帧、再批量喂给 Describe Anything Model（DAM）生成开放词汇描述，从而在 10 Hz 实时下构建带详细文字标注的分层 4D 场景图，作为具身智能体的时空记忆，在大尺度时空问答与序列任务定位上取得 SOTA。

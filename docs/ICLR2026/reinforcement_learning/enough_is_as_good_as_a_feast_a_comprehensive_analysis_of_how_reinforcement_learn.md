@@ -12,13 +12,17 @@ tags:
   - "on-policy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=N4l4Jp50R4](https://openreview.net/forum?id=N4l4Jp50R4)  
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 后训练 / 模型融合  
-**关键词**: 模型融合、任务冲突、强化学习、SFT、on-policy
+**关键词**: 模型融合、任务冲突、强化学习、SFT、on-policy  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/](https://papernotes.org/ICLR2026/reinforcement_learning/enough_is_as_good_as_a_feast_a_comprehensive_analysis_of_how_reinforcement_learn/)  
 
 ## 一句话总结
 这篇论文系统地比较了 SFT 和 RL 两种后训练范式对「模型融合（model merging）」的影响，发现 RL 训练出的模型在被融合后性能掉得远比 SFT 少，并从 on-policy 数据、RL 优化目标的自适应衰减、正负样本联合优化三个角度给出了实证与理论解释。

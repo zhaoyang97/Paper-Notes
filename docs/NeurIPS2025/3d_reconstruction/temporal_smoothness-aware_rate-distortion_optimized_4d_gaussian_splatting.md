@@ -13,13 +13,17 @@ tags:
   - "动态场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Smoothness-Aware Rate-Distortion Optimized 4D Gaussian Splatting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.17336](https://arxiv.org/abs/2507.17336)  
 **代码**: [https://github.com/HyeongminLEE/RD4DGS](https://github.com/HyeongminLEE/RD4DGS)  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 率失真优化, 小波变换, 时序压缩, 动态场景
+**关键词**: 4D高斯泼溅, 率失真优化, 小波变换, 时序压缩, 动态场景  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/)  
 
 ## 一句话总结
 提出首个端到端率失真（RD）优化的 4D 高斯泼溅压缩框架，通过 Haar 小波变换利用动态点轨迹的时序平滑先验，在 Ex4DGS 基础上实现高达 91× 的压缩率（平均模型仅约原始 1.1%），同时保持合理的渲染质量和灵活的率-质量权衡控制。

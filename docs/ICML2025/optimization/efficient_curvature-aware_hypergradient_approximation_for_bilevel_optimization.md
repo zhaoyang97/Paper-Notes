@@ -13,13 +13,17 @@ tags:
   - "meta-learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Curvature-Aware Hypergradient Approximation for Bilevel Optimization
 
 **会议**: ICML2025  
 **arXiv**: [2505.02101](https://arxiv.org/abs/2505.02101)  
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: bilevel optimization, hypergradient, inexact Newton, curvature information, meta-learning
+**关键词**: bilevel optimization, hypergradient, inexact Newton, curvature information, meta-learning  
+**网页版**: [https://papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/](https://papernotes.org/ICML2025/optimization/efficient_curvature-aware_hypergradient_approximation_for_bilevel_optimization/)  
 
 ## 一句话总结
 提出 NBO 框架，利用双层优化中超梯度的内在结构（下层问题求解与 Hessian 逆向量积共享同一 Hessian），通过非精确 Newton 方法高效融合曲率信息来逼近超梯度，在确定性场景下将梯度计算复杂度相比 SOTA 改善了 $\kappa \log \kappa$ 倍。

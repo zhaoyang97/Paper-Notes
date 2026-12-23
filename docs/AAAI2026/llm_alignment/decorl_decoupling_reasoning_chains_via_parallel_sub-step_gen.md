@@ -13,6 +13,9 @@ tags:
   - "模块化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCoRL: Decoupling Reasoning Chains via Parallel Sub-Step Generation and Cascaded Reinforcement for Interpretable and Scalable RLHF
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM推理 / RLHF / 奖励模型  
 **关键词**: 推理链解耦, 并行子步骤生成, 级联DRPO, 可解释奖励, 模块化推理  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/](https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/)  
 
 ## 一句话总结
 DeCoRL 将 CoT 推理从单体顺序处理转变为"交响乐团式"的模块化并行协作——9 个专用子模型（解析/语义/实体/事实核查/风格/质量/计算/验证/整合）并行生成推理子步骤，通过双重奖励归因（本地质量+贡献度）+ 级联 DRPO 优化协调，在 RM-Bench 上达到 80.8%（超越所有基线），同时实现 3.8 倍推理加速和 22.7% 的可解释性提升。

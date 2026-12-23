@@ -13,13 +13,17 @@ tags:
   - "运动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGNER: Temporally Grounded Sign Language Generation via Time-Resolved Conditioning
 
 **会议**: ECCV 2026  
 **arXiv**: [2506.07460](https://arxiv.org/abs/2506.07460)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 手语生成, 时序Gloss条件, 局部时序融合, 离散扩散, 运动生成
+**关键词**: 手语生成, 时序Gloss条件, 局部时序融合, 离散扩散, 运动生成  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/](https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/)  
 
 ## 一句话总结
 SIGNER 提出时序化解码条件（time-resolved conditioning）框架，通过构造时序化 Gloss 条件序列并在扩散去噪中以局部时序融合（LTF）将其注入，显式保留下游手语片段的时序对应关系（temporal grounding），从而解决现有手语生成方法中词序错乱和语义不准的核心问题，在 CSL-Daily 和 Phoenix-2014T 上大幅超越此前 SOTA。

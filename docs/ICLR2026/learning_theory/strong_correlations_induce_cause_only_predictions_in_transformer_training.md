@@ -14,12 +14,16 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strong Correlations Induce Cause Only Predictions in Transformer Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8xjWmyQSZ](https://openreview.net/forum?id=z8xjWmyQSZ)  
 **领域**: 学习理论 / 训练动力学分析  
-**关键词**: 因果学习, 虚假相关, 隐式正则化, 注意力机制, 训练动力学
+**关键词**: 因果学习, 虚假相关, 隐式正则化, 注意力机制, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/](https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/)  
 
 ## 一句话总结
 本文发现并刻画了 Transformer 训练中的一个新现象——相关性挤出（Correlation Crowding-Out, CCO）：当数据里某个因果特征与目标的相关性强到压过所有虚假特征时，梯度下降会在没有任何不变性正则、也不需要多环境标签的情况下，自发把虚假线索过滤掉、收敛到几乎只依赖因果特征的预测器，并给出了「占据—挤出」两阶段机制的理论证明与视觉/语言实验验证。

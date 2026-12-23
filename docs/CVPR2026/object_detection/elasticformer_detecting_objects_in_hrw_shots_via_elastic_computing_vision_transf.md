@@ -13,6 +13,9 @@ tags:
   - "弱监督检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElasticFormer: Detecting Objects in HRW Shots via Elastic Computing Vision Transformer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 目标检测  
 **关键词**: 高分辨率宽视场检测, 稀疏ViT骨干, 自适应稀疏率, 前景比例预测, 弱监督检测  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/](https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/)  
 
 ## 一句话总结
 ElasticFormer 给稀疏 ViT 骨干装上一个轻量模块 ElasticSelector，让它在前向时按图像「前景占比」动态决定每个阶段保留多少窗口做局部注意力，从而在 PANDA 十亿像素检测上把骨干 FLOPs 砍掉 80% 还反而把 AP50 提了上去。

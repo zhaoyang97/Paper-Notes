@@ -13,13 +13,17 @@ tags:
   - "伪标签一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Supervised-Unsupervised Alignment for Generalized Category Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.04725](https://arxiv.org/abs/2507.04725)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: Generalized Category Discovery, Neural Collapse, ETF Prototype, 聚类对齐, 伪标签一致性
+**关键词**: Generalized Category Discovery, Neural Collapse, ETF Prototype, 聚类对齐, 伪标签一致性  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/](https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/)  
 
 ## 一句话总结
 提出 NC-GCD 框架，通过预分配固定的 Equiangular Tight Frame (ETF) 原型为已知类和新类建立统一优化目标，结合语义一致性匹配器 (SCM) 稳定跨迭代伪标签分配，在 6 个 GCD 基准上显著提升新类发现精度。

@@ -13,13 +13,17 @@ tags:
   - "多阶段任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAIR: Addressing Stage Misalignment through Temporal-Aligned Preference Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23802](https://arxiv.org/abs/2509.23802)  
 **代码**: [GitHub](https://github.com/iiiiii11/STAIR)  
 **领域**: 强化学习  
-**关键词**: 偏好强化学习, 阶段对齐, 时间距离, 对比学习, 多阶段任务
+**关键词**: 偏好强化学习, 阶段对齐, 时间距离, 对比学习, 多阶段任务  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/](https://papernotes.org/NeurIPS2025/robotics/stair_addressing_stage_misalignment_through_temporal-aligned_preference_reinforc/)  
 
 ## 一句话总结
 

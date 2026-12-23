@@ -13,13 +13,17 @@ tags:
   - "LogitLens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/how_language_models_process_negation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/how_language_models_process_negation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Language Models Process Negation
 
 **会议**: ICML2026  
 **arXiv**: [2605.03052](https://arxiv.org/abs/2605.03052)  
 **代码**: https://github.com/Ja1Zhou/LM_Negation  
 **领域**: 可解释性  
-**关键词**: 否定理解, 机制可解释性, 注意力捷径, 构造与抑制, LogitLens
+**关键词**: 否定理解, 机制可解释性, 注意力捷径, 构造与抑制, LogitLens  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/how_language_models_process_negation/](https://papernotes.org/ICML2026/interpretability/how_language_models_process_negation/)  
 
 ## 一句话总结
 本文用机制可解释性方法剖析 Llama-3.1-8B / Mistral-7B 处理"X that is not Y is __"类否定句的内部电路，发现模型其实"会"做否定（中层注意力在最后位置直接构造出 $\bar Y$ 表示，例如 "not gas" → solid），但被晚层"捷径"注意力头压住——把这些头按"注意力下沉"方式消融，否定题准确率最高可绝对提升 17%。

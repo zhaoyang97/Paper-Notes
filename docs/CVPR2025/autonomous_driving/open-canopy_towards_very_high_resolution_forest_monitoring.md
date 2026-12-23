@@ -13,13 +13,17 @@ tags:
   - "森林监测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Canopy: Towards Very High Resolution Forest Monitoring
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.09392](https://arxiv.org/abs/2407.09392)  
 **代码**: [https://github.com/fajwel/Open-Canopy](https://github.com/fajwel/Open-Canopy)  
 **领域**: 自动驾驶  
-**关键词**: 树冠高度估计, 超高分辨率遥感, LiDAR, 卫星图像, 森林监测
+**关键词**: 树冠高度估计, 超高分辨率遥感, LiDAR, 卫星图像, 森林监测  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/](https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/)  
 
 ## 一句话总结
 Open-Canopy 提出了首个开放获取的国家级超高分辨率（1.5m）树冠高度估计基准数据集，覆盖法国超过 87,000 km²，结合 SPOT 卫星影像和航空 LiDAR 数据，同时还提出了树冠高度变化检测的基准任务 Open-Canopy-Δ，在系列 SOTA 模型上建立了全面的实验基准。

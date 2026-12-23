@@ -13,13 +13,17 @@ tags:
   - "视频时序定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVISOR: Beyond Textual Reflection, Towards Multimodal Introspective Reasoning in Long-Form Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_REVISOR_Beyond_Textual_Reflection_Towards_Multimodal_Introspective_Reasoning_in_Long-Form_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 长视频理解, 多模态反思, 工具增强推理, 强化学习, 视频时序定位
+**关键词**: 长视频理解, 多模态反思, 工具增强推理, 强化学习, 视频时序定位  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/](https://papernotes.org/CVPR2026/vlm_reasoning/revisor_beyond_textual_reflection_towards_multimodal_introspective_reasoning_in_/)  
 
 ## 一句话总结
 REVISOR 把"文字反思"升级成"视觉反思"——让多模态大模型在初次推理后自己提议一段值得复看的视频区间、调用工具去密集重采样这段画面，再带着新画面二次推理；配合 DADR 双归因解耦奖励逼模型选对片段，在 VideoMME / LongVideoBench / MLVU / LVBench 上把 Qwen2.5-VL-7B 平均提升约 2%。

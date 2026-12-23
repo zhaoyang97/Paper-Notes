@@ -13,13 +13,17 @@ tags:
   - "Rich-Text"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Parts for Expressive Object Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.10197](https://arxiv.org/abs/2406.10197)  
 **代码**: 无（使用标准 SD 1.5/2.1/XL，无需额外代码）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 部件级控制, 无训练生成, 注意力图分割, 区域扩散, Rich-Text
+**关键词**: 部件级控制, 无训练生成, 注意力图分割, 区域扩散, Rich-Text  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/](https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/)  
 
 ## 一句话总结
 提出 PartComposer，一种无需训练的方法，通过并行"部件扩散"从注意力图中定位对象部件，再用区域扩散为每个部件独立生成用户指定的细粒度属性（颜色、风格、描述），实现部件级可控图像合成。

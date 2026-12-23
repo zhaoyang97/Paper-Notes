@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAE as a Crystal Ball: Interpretable Features Predict Cross-domain Transferability of LLMs without Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KQYnfeBNjl](https://openreview.net/forum?id=KQYnfeBNjl)  
 **代码**: https://github.com/PKU-ML/STS  
 **领域**: 可解释性 / 后训练分析  
-**关键词**: 稀疏自编码器, 单义特征, 后训练迁移性, 监督微调, 上下文学习
+**关键词**: 稀疏自编码器, 单义特征, 后训练迁移性, 监督微调, 上下文学习  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/](https://papernotes.org/ICLR2026/interpretability/sae_as_a_crystal_ball_interpretable_features_predict_cross-domain_transferabilit/)  
 
 ## 一句话总结
 这篇论文提出 STS（SAE-based Transferability Score）：先用上下文学习（ICL）在**不微调**的前提下预测出监督微调（SFT）会改动哪些稀疏自编码器（SAE）维度，再衡量这些维度与下游各领域的相关性，从而在训练前就预测出 SFT 会对哪个领域涨/掉多少分，Pearson 相关系数普遍超过 0.7。

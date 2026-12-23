@@ -13,13 +13,17 @@ tags:
   - "简单性偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Spiking Neural Networks are Stable and Spectrally Simple
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ochp5HHp46](https://openreview.net/forum?id=Ochp5HHp46)  
 **代码**: 待确认  
 **领域**: 学习理论 / 脉冲神经网络  
-**关键词**: 脉冲神经网络, LIF 神经元, 布尔函数分析, 噪声稳定性, 简单性偏差
+**关键词**: 脉冲神经网络, LIF 神经元, 布尔函数分析, 噪声稳定性, 简单性偏差  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/](https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/)  
 
 ## 一句话总结
 本文把离散时间 LIF 脉冲神经网络（SNN）分类器看成布尔函数的组合，用布尔函数分析证明了随机初始化的宽 SNN「平均意义下是稳定的」——输入扰动到 $O(\sqrt{n})$ 个坐标时输出大概率不变，并由此提出「谱简单性」概念，证明随机 SNN 偏向傅里叶谱集中在低频的简单函数，实验进一步表明训练会让稳定性更强。

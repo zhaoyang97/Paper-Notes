@@ -13,13 +13,17 @@ tags:
   - "关系注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling and Integrating Relational and Sensory Information in Transformer Architectures
 
 **会议**: ICML 2025  
 **arXiv**: [2405.16727](https://arxiv.org/abs/2405.16727)  
 **代码**: [https://github.com/Awni00/dual-attention](https://github.com/Awni00/dual-attention)  
 **领域**: LLM评测  
-**关键词**: Dual Attention, 关系推理, Transformer架构, 归纳偏置, 关系注意力
+**关键词**: Dual Attention, 关系推理, Transformer架构, 归纳偏置, 关系注意力  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/](https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/)  
 
 ## 一句话总结
 本文提出了 Dual Attention Transformer（DAT），通过在标准注意力机制中引入"关系注意力"头，将感知信息和关系信息解耦后并行处理再整合，在关系推理基准、数学问题求解、图像识别和语言建模等任务上均展现出显著的数据效率和参数效率提升。

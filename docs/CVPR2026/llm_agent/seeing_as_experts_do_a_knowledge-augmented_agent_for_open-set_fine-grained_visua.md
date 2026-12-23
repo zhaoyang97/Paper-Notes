@@ -13,13 +13,17 @@ tags:
   - "FGExpertBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing as Experts Do: A Knowledge-Augmented Agent for Open-Set Fine-Grained Visual Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Seeing_as_Experts_Do_A_Knowledge-Augmented_Agent_for_Open-Set_Fine-Grained_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: Agent / 多模态VLM  
-**关键词**: 细粒度视觉理解, 知识增强Agent, 检索-grounding耦合, 开放集推理, FGExpertBench
+**关键词**: 细粒度视觉理解, 知识增强Agent, 检索-grounding耦合, 开放集推理, FGExpertBench  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/](https://papernotes.org/CVPR2026/llm_agent/seeing_as_experts_do_a_knowledge-augmented_agent_for_open-set_fine-grained_visua/)  
 
 ## 一句话总结
 把细粒度视觉理解从"贴一个标签"重新定义成"像专家一样举证推理"，提出三阶段闭环 Agent KFRA：先检索生成候选假设、再把检索到的文字知识 grounding 到判别性图像区域、最后让大模型基于多模态证据推理并自我纠错；在自建的 FGExpertBench 上相比基座模型最高提升 19%。

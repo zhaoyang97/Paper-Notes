@@ -13,13 +13,17 @@ tags:
   - "蛋白质长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying the Role of OpenFold Components in Protein Structure Prediction
 
 **会议**: NeurIPS 2025 (Workshop)  
 **arXiv**: [2511.14781](https://arxiv.org/abs/2511.14781)  
 **代码**: 无（基于 OpenFold 开源实现）  
 **领域**: 蛋白质结构预测 / 可解释性  
-**关键词**: OpenFold, AlphaFold2, Evoformer, 组件消融, 蛋白质长度
+**关键词**: OpenFold, AlphaFold2, Evoformer, 组件消融, 蛋白质长度  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/](https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/)  
 
 ## 一句话总结
 

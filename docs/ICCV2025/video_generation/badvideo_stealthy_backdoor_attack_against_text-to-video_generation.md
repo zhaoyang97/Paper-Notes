@@ -13,13 +13,17 @@ tags:
   - "内容安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadVideo: Stealthy Backdoor Attack against Text-to-Video Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.16907](https://arxiv.org/abs/2504.16907)  
 **代码**: [https://wrt2000.github.io/BadVideo2025/](https://wrt2000.github.io/BadVideo2025/) （项目主页）  
 **领域**: 图像/视频生成安全  
-**关键词**: 文本到视频生成, backdoor attack, 冗余信息利用, 时空组合, 内容安全
+**关键词**: 文本到视频生成, backdoor attack, 冗余信息利用, 时空组合, 内容安全  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/](https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/)  
 
 ## 一句话总结
 首次提出针对文本到视频（T2V）生成模型的后门攻击框架BadVideo，利用视频中固有的静态和动态冗余信息（如未被文本指定的环境元素、运动轨迹等），通过时空组合和动态元素转换两类策略隐蔽地嵌入恶意内容，在LaVie和Open-Sora上实现高达93.5%的人类评估攻击成功率，同时有效规避现有内容审核系统。

@@ -13,13 +13,17 @@ tags:
   - "机器人操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compose Your Policies! Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.01068](https://arxiv.org/abs/2510.01068)  
 **代码**: [https://sagecao1125.github.io/GPC-Site/](https://sagecao1125.github.io/GPC-Site/)  
 **领域**: 图像生成  
-**关键词**: 策略组合, 扩散策略, 分布级组合, 测试时搜索, 机器人操控
+**关键词**: 策略组合, 扩散策略, 分布级组合, 测试时搜索, 机器人操控  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/](https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/)  
 
 ## 一句话总结
 提出 General Policy Composition (GPC)，在测试时通过凸组合多个预训练扩散/Flow 策略的分布分数（score），无需额外训练即可产生超越任何单一父策略的更强策略，理论证明凸组合可改善单步分数误差且通过 Grönwall 界传播到全程轨迹。

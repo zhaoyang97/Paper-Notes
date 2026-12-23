@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YESciEval: Robust LLM-as-a-Judge for Scientific Question Answering
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sciknoworg/YESciEval](https://github.com/sciknoworg/YESciEval)  
 **领域**: LLM评测  
 **关键词**: LLM-as-a-Judge, 科学问答评估, 乐观偏差, 对抗测试, 强化学习  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/](https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/)  
 
 ## 一句话总结
 提出YESciEval框架，结合九维细粒度评估准则和SFT+RL对齐策略来缓解LLM评估者的乐观偏差(optimism bias)，在科学问答场景下构建鲁棒的开源LLM-as-a-Judge系统，无需人类标注和闭源模型。

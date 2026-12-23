@@ -13,12 +13,16 @@ tags:
   - "即插即用损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACCORD: Alleviating Concept Coupling through Dependence Regularization for Text-to-Image Diffusion Personalization
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/antgroup/ACCORD](https://github.com/antgroup/ACCORD)  
 **领域**: 图像生成 / 扩散模型个性化  
 **关键词**: 概念耦合, 文生图个性化, 依赖正则化, DreamBooth, 即插即用损失  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/](https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/)  
 
 ## 一句话总结
 ACCORD 首次把文生图个性化里的"概念耦合"（主体与上下文被绑死）形式化成一个统计依赖问题，把总依赖偏差拆成"去噪依赖偏差"和"先验依赖偏差"两个可计算的来源，再用两个即插即用的正则化损失（DDLoss + PDLoss）分别消除它们，在主体/风格/人脸个性化上同时提升文本可控性与个性化保真度。

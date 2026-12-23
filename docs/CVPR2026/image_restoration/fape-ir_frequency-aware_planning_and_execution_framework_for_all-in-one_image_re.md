@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAPE-IR: Frequency-Aware Planning and Execution Framework for All-in-One Image Restoration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Programmergg/FAPE-IR  
 **领域**: 图像恢复 / 多合一图像恢复  
 **关键词**: All-in-One 图像恢复, 频率感知, MLLM 规划器, LoRA-MoE, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/](https://papernotes.org/CVPR2026/image_restoration/fape-ir_frequency-aware_planning_and_execution_framework_for_all-in-one_image_re/)  
 
 ## 一句话总结
 FAPE-IR 用一个冻结的多模态大模型（Qwen2.5-VL）当"规划器"读懂退化图像、生成频率感知的恢复计划，再用扩散执行器里的 LoRA-MoE 按计划动态调度高/低频专家来修图，配合对抗训练和频率正则，在七类恢复任务上拿到 SOTA 并对未见的复合退化有强零样本泛化。

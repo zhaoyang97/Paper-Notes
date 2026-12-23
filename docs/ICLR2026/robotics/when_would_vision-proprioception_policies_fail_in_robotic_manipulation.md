@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When would Vision-Proprioception Policies Fail in Robotic Manipulation?
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.12032](https://arxiv.org/abs/2602.12032)  
 **代码**: [Project Page](https://gewu-lab.github.io/GAP/)  
 **领域**: 机器人  
-**关键词**: 视觉-本体感觉策略, 模态时序性, 梯度调整, 运动转换阶段, 机器人操作
+**关键词**: 视觉-本体感觉策略, 模态时序性, 梯度调整, 运动转换阶段, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/)  
 
 ## 一句话总结
 揭示视觉-本体感觉操作策略在运动转换阶段（motion-transition phases）会失效的原因——本体感觉信号在优化中占主导导致视觉学习被抑制，并提出Gradient Adjustment with Phase-guidance (GAP)算法，通过自适应调低本体感觉梯度来恢复视觉模态的学习，在仿真和真实环境中均显著提升策略的泛化性。

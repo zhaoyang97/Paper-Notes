@@ -13,13 +13,17 @@ tags:
   - "无标签数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31324](https://arxiv.org/abs/2605.31324)  
 **代码**: https://github.com/heesung-k/IAM  
 **领域**: 优化与正则化 / 半监督 / 自监督  
-**关键词**: 泛化界, Fisher 信息矩阵, 锐度感知优化, KL 散度正则, 无标签数据
+**关键词**: 泛化界, Fisher 信息矩阵, 锐度感知优化, KL 散度正则, 无标签数据  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/](https://papernotes.org/ICML2026/self_supervised/inconsistency-aware_minimization_improving_generalization_with_unlabeled_data/)  
 
 ## 一句话总结
 本文提出一种只用无标签数据就能计算的"局部不一致性" $S_\rho(\theta)$ —— 即参数球内 KL 散度的最坏值 —— 并把它当作训练正则项，得到 IAM 优化器，在监督任务上和 SAM/ASAM 持平甚至更好，在半监督 (FixMatch) 与自监督 (SimCLR) 场景下因能吃无标签批量数据而带来额外提升。

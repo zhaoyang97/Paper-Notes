@@ -13,13 +13,17 @@ tags:
   - "层间动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06510](https://arxiv.org/abs/2605.06510)  
 **代码**: https://github.com/amirbalef/is_one_layer_enough  
 **领域**: 可解释性 / 表格基础模型 / 模型压缩  
-**关键词**: TabPFN, 表格基础模型, 机理可解释性, 循环 Transformer, 层间动力学
+**关键词**: TabPFN, 表格基础模型, 机理可解释性, 循环 Transformer, 层间动力学  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/](https://papernotes.org/ICML2026/interpretability/is_one_layer_enough_understanding_inference_dynamics_in_tabular_foundation_model/)  
 
 ## 一句话总结
 作者对 6 个主流表格基础模型 (TFM) 做了首个大规模分层机理分析，发现中后层主要在做"迭代精化"且存在大量冗余，并据此设计了一个只用 20% 参数的单层循环 TFM，性能几乎追平六层原版。

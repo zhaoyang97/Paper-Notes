@@ -12,6 +12,9 @@ tags:
   - "切片 Wasserstein"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com (作者主页链接，仓库未直接给出)  
 **领域**: 自监督学习 / JEPA / 稀疏表示  
 **关键词**: JEPA, 稀疏表示, 最大熵分布, Rectified Generalized Gaussian, 切片 Wasserstein  
+**网页版**: [https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/](https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/)  
 
 ## 一句话总结
 作者把 LeJEPA 的"投影后向各向同性高斯对齐"推广为"投影后向 Rectified Generalized Gaussian (RGG) 分布对齐"，通过整流 + 截断广义高斯获得显式可控的期望 $\ell_0$ 稀疏度，在 ImageNet-100 上 ResNet 编码器线性探针达到 $85.08\%$ 同时把 $\ell_0$ 稀疏度维持在 $\sim 73\%$，明显优于 LeJEPA 的全密集表示。

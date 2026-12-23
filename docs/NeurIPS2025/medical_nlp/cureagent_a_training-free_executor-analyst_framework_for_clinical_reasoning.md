@@ -13,13 +13,17 @@ tags:
   - "无训练架构工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CureAgent: A Training-Free Executor-Analyst Framework for Clinical Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05576](https://arxiv.org/abs/2512.05576)  
 **代码**: [https://github.com/June01/CureAgent](https://github.com/June01/CureAgent)  
 **领域**: 临床AI / 多智能体系统  
-**关键词**: 临床推理, 多智能体, Executor-Analyst, 分层集成, 无训练架构工程
+**关键词**: 临床推理, 多智能体, Executor-Analyst, 分层集成, 无训练架构工程  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/](https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/)  
 
 ## 一句话总结
 CureAgent 提出 Executor-Analyst 协作框架，将精确工具调用（TxAgent/Llama-8B 做 Executor）与高层临床推理（Gemini 2.5 做 Analyst）解耦，配合分层集成（Stratified Ensemble）的 Late Fusion 拓扑保留证据多样性，在 CURE-Bench 上达到 83.8% 准确率（无需端到端微调），揭示了上下文-性能悖论和动作空间维度灾难两个关键 scaling 发现。

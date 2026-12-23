@@ -13,13 +13,17 @@ tags:
   - "multi-agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPERA: A Reinforcement Learning--Enhanced Orchestrated Planner-Executor Architecture for Reasoning-Oriented Multi-Hop Retrieval
 
 **会议**: AAAI2026  
 **arXiv**: [2508.16438](https://arxiv.org/abs/2508.16438)  
 **代码**: [Ameame1/OPERA](https://github.com/Ameame1/OPERA)  
 **领域**: 信息检索  
-**关键词**: RAG, multi-hop retrieval, reinforcement-learning, GRPO, multi-agent
+**关键词**: RAG, multi-hop retrieval, reinforcement-learning, GRPO, multi-agent  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/](https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/)  
 
 ## 一句话总结
 提出 OPERA 框架，通过 Goal Planning Module 和 Reason-Execute Module 的分层架构，结合专为多 agent 设计的 MAPGRPO 训练算法，大幅提升 reasoning-oriented multi-hop retrieval 性能。

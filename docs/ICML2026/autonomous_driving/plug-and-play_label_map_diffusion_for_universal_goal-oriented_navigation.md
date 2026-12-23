@@ -14,13 +14,17 @@ tags:
   - "MP3D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Label Map Diffusion for Universal Goal-Oriented Navigation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05960](https://arxiv.org/abs/2605.05960)  
 **代码**: 未公开  
 **领域**: 具身导航 / BEV 地图补全 / 扩散模型  
-**关键词**: 目标导向导航、Label Map、DDPM、SPADE 调制、HM3D、MP3D
+**关键词**: 目标导向导航、Label Map、DDPM、SPADE 调制、HM3D、MP3D  
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/](https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/)  
 
 ## 一句话总结
 本文提出 PLMD：把 BEV 语义图与障碍图合并成 Label Map，用 DDPM 在障碍先验调制下补全未探索区域的语义+障碍标签，作为即插即用模块挂在任意 GON 策略上，在 ON / IIN / MRON 三类任务的 HM3D/MP3D 上一致刷新 SOTA。

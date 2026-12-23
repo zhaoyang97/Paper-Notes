@@ -13,13 +13,17 @@ tags:
   - "混合几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Gramian Volumes for Multimodal Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Na_Hyperbolic_Gramian_Volumes_for_Multimodal_Alignment_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 跨模态对齐 / 双曲几何  
-**关键词**: Gramian 体积, 双曲几何, 视频-文本检索, 对比学习, 混合几何
+**关键词**: Gramian 体积, 双曲几何, 视频-文本检索, 对比学习, 混合几何  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/)  
 
 ## 一句话总结
 针对 Euclidean Gramian 体积在 L2 归一化下"体积坍缩"（det≈1、方差近 0）而无法刻画语义丰富度的问题，本文把 Gramian 体积对齐搬到双曲（Lorentz 模型）空间以保住方差，并用一个可学习标量 $\alpha$ 把欧氏体积与双曲体积凸组合，得到 HyperGRAM，在四个视频-文本检索基准上零样本 T2V Recall@1 较 Euclidean GRAM 提升 +1.8% 至 +2.9%。

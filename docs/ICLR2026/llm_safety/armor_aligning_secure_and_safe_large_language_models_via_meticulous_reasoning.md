@@ -14,6 +14,9 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/SaFo-Lab/armor](https://github.com/SaFo-Lab/armor)  
 **领域**: LLM 安全 / 越狱防御 / 安全对齐  
 **关键词**: 越狱防御, 意图提取, 安全推理, 策略库, 步骤级 DPO, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/](https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/)  
 
 ## 一句话总结
 ARMOR 把"防越狱"重新表述为"提取核心恶意意图"问题，通过「策略分析 → 意图分析 → 策略性安全审查」的三步精细化推理（Meticulous Reasoning），配合可外挂更新的越狱策略库，将先进的优化型越狱攻击成功率从 0.4+ 压到 0.06。

@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [lcy80366872/knowledgeable-R1](https://github.com/lcy80366872/knowledgeable-R1)  
 **领域**: 因果推理  
 **关键词**: RAG, Parametric Knowledge, Reinforcement Learning, Knowledge Conflict, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/](https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/)  
 
 ## 一句话总结
 提出 Knowledgeable-R1，一个基于强化学习的框架，通过联合采样参数知识（PK）和上下文知识（CK）的轨迹，结合局部/全局优势计算和自适应不对称优势变换，使 LLM 在 RAG 场景中能够抵抗误导性检索上下文的干扰，同时保留对可靠上下文的利用能力。

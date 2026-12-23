@@ -13,13 +13,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.12113](https://arxiv.org/abs/2602.12113)  
 **代码**: [https://github.com/ZeweiYu1/ARLCP](https://github.com/ZeweiYu1/ARLCP)  
 **领域**: 强化学习  
-**关键词**: 大推理模型, 过度反思, 自适应惩罚, 高效推理, RLVR
+**关键词**: 大推理模型, 过度反思, 自适应惩罚, 高效推理, RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/](https://papernotes.org/ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "无标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping Video Semantic Segmentation Model via Distillation-assisted Test-Time Adaptation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.10950](https://arxiv.org/abs/2604.10950)  
 **代码**: https://github.com/jihun1998/DiTTA (有)  
 **领域**: 视频理解 / 语义分割 / 测试时自适应  
-**关键词**: 视频语义分割, 测试时自适应, SAM2 蒸馏, 时序一致性, 无标注
+**关键词**: 视频语义分割, 测试时自适应, SAM2 蒸馏, 时序一致性, 无标注  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/](https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/)  
 
 ## 一句话总结
 DiTTA 用一个轻量时序 add-on，把只会逐帧分割的图像分割（ISS）模型在测试视频的前若干帧上、靠蒸馏 SAM2 的时序传播能力做测试时自适应（TTA），把它"自举"成视频专用的 VSS 模型，之后冻结模型对剩余帧高速推理，无需任何视频标注，且在 VSPW 上反超全监督 VSS 方法。

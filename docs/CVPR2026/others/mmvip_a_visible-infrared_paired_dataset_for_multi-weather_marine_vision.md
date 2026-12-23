@@ -12,13 +12,17 @@ tags:
   - "跨模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMVIP: A Visible-infrared Paired Dataset for Multi-weather Marine Vision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_MMVIP_A_Visible-infrared_Paired_Dataset_for_Multi-weather_Marine_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/yyppptjr/MMVIP  
 **领域**: 多模态数据集 / 可见光-红外配准与融合 / 海事视觉感知  
-**关键词**: 可见光-红外配对、海洋视觉、多天候、图像配准、跨模态融合
+**关键词**: 可见光-红外配对、海洋视觉、多天候、图像配准、跨模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/](https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/)  
 
 ## 一句话总结
 MMVIP 是第一个大规模、真实采集的海事可见光-红外配对数据集——用多平台光电吊舱在 7 种恶劣海况下采集 12.8 万张严格时空对齐的图像对和 50 段视频，并配套一条"内外参标定 + 多场景自适应单应标定"的对齐流水线，同时在配准、融合、检测、跨模态生成四个任务上系统评测了 SOTA 方法，揭示现有算法在海面低纹理、强反光、低光照等条件下普遍掉点。

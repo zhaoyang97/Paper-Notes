@@ -13,13 +13,17 @@ tags:
   - "LaMP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaAgent: Bridging Memory and Action for Personalized LLM Agents
 
 **会议**: ACL2026  
 **arXiv**: [2506.06254](https://arxiv.org/abs/2506.06254)  
 **代码**: 论文未明确公开代码  
 **领域**: LLM Agent / 个性化智能体  
-**关键词**: 个性化 Agent、长期记忆、Persona Prompt、测试时对齐、LaMP
+**关键词**: 个性化 Agent、长期记忆、Persona Prompt、测试时对齐、LaMP  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/](https://papernotes.org/ACL2026/llm_agent/personaagent_bridging_memory_and_action_for_personalized_llm_agents/)  
 
 ## 一句话总结
 PersonaAgent 用“个性化记忆 + 个性化动作 + 可测试时优化的 persona prompt”把用户历史和工具行动连接起来，在 LaMP 多个个性化决策任务上明显超过 RAG、PAG、ReAct 和 MemBank 等基线。

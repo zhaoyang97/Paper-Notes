@@ -13,12 +13,16 @@ tags:
   - "蛋白质语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08954](https://arxiv.org/abs/2506.08954)  
 **领域**: 蛋白质建模 / 计算生物学  
-**关键词**: 蛋白质同源搜索, 端到端可微检索, 蛋白质适应性预测, 向量检索, 蛋白质语言模型
+**关键词**: 蛋白质同源搜索, 端到端可微检索, 蛋白质适应性预测, 向量检索, 蛋白质语言模型  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/](https://papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/)  
 
 ## 一句话总结
 

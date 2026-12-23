@@ -13,6 +13,9 @@ tags:
   - "参数归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matryoshka attribution: Learning to attribute language model outputs to representations and weights
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=qJYdZFEdWI](https://openreview.net/forum?id=qJYdZFEdWI)  
 **代码**: [https://github.com/aryamanarora/matryoshka-attribution](https://github.com/aryamanarora/matryoshka-attribution)  
 **领域**: 可解释性  
-**关键词**: 机制可解释性, 归因方法, 电路定位, 掩码学习, 参数归因
+**关键词**: 机制可解释性, 归因方法, 电路定位, 掩码学习, 参数归因  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/](https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/)  
 
 ## 一句话总结
 本文提出套娃归因（MAttr），通过在每步随机采样稀疏度预算 $k$ 并结合可微 Sigmoid Top-$k$ 软交换干预来联合学习内部组件的重要性排序，在机制可解释性基准 MIB 官方排行榜上以 5.6 对比 1.95 登顶第一，并可结合 GRPO 将 Llama 3.1 8B Instruct 的拒答行为精准定位到仅 1% 的微调权重变化。

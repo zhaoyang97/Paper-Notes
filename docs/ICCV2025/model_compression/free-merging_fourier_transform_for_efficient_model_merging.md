@@ -13,13 +13,17 @@ tags:
   - "轻量级专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FREE-Merging: Fourier Transform for Efficient Model Merging
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.16815](https://arxiv.org/abs/2411.16815)  
 **代码**: [GitHub](https://github.com/Zhenghe123/FREE-Merging)  
 **领域**: 多模态VLM  
-**关键词**: 模型合并, 傅里叶变换, 任务干扰, 频域分析, 轻量级专家
+**关键词**: 模型合并, 傅里叶变换, 任务干扰, 频域分析, 轻量级专家  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/](https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/)  
 
 ## 一句话总结
 

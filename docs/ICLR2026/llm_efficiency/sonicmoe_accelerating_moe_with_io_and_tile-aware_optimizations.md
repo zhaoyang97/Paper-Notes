@@ -13,13 +13,17 @@ tags:
   - "tile 量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SonicMoE: Accelerating MoE with IO and Tile-aware Optimizations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KzTJ1raEgB](https://openreview.net/forum?id=KzTJ1raEgB)  
 **代码**: https://github.com/Dao-AILab/sonic-moe  
 **领域**: LLM效率  
-**关键词**: MoE 训练加速、GPU 算子、激活内存、Grouped GEMM、tile 量化
+**关键词**: MoE 训练加速、GPU 算子、激活内存、Grouped GEMM、tile 量化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/](https://papernotes.org/ICLR2026/llm_efficiency/sonicmoe_accelerating_moe_with_io_and_tile-aware_optimizations/)  
 
 ## 一句话总结
 针对"细粒度 + 高稀疏"MoE 在硬件上变得越来越内存受限的问题，SonicMoE 用「重写反向计算图把激活缓存压到最小 + IO 与计算重叠的融合算子 + 把每专家 token 数对齐 tile 的 token rounding 路由」三招，在 Hopper 上把 7B 细粒度 MoE 的算子吞吐相对 ScatterMoE 提升 1.86×、激活内存降 45%，高稀疏下还额外拿到 1.16× 加速。

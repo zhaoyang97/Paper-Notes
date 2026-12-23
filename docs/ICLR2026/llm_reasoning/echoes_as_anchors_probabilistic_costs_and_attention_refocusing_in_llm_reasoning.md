@@ -13,6 +13,9 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echoes as Anchors: Probabilistic Costs and Attention Refocusing in LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/hhh2210/echoes-as-anchors](https://github.com/hhh2210/echoes-as-anchors)  
 **领域**: LLM 推理 / 测试时计算  
 **关键词**: Echo of Prompt, 测试时计算, 注意力重聚焦, 拒绝采样, 思维链  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/)  
 
 ## 一句话总结
 本文把大推理模型在思维链开头"复述题干"的自发现象（Echo of Prompt, EOP）从训练副产物重新解读为一种内在的注意力重聚焦机制，用拒绝采样框架定义"回声似然差 $\Delta L$"量化其概率代价，并据此提出训练版 ED-SFT 与免训练版 Echoic Prompting 两种方法，在多个数学推理基准上稳定提升。

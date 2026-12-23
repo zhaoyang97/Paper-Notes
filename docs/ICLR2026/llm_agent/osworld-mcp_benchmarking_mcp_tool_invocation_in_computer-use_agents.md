@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSWorld-MCP: Benchmarking MCP Tool Invocation in Computer-Use Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rceD6wwt4B](https://openreview.net/forum?id=rceD6wwt4B)  
 **代码**: https://osworld-mcp.github.io  
 **领域**: Agent / 多模态VLM / Benchmark  
-**关键词**: 计算机操作智能体, MCP 工具调用, GUI-工具混合决策, 自动工具生成, 评测基准
+**关键词**: 计算机操作智能体, MCP 工具调用, GUI-工具混合决策, 自动工具生成, 评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/](https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/)  
 
 ## 一句话总结
 OSWorld-MCP 在真实计算机环境 OSWorld 之上注入 158 个高质量 MCP 工具，让多模态智能体在每一步都能自主选择「调工具」还是「点 GUI」，第一次把工具调用、GUI 操作、混合决策三种能力放进同一个公平评测里——结果显示 MCP 工具普遍提升成功率（如 OpenAI o3 在 15 步从 8.3%→17.6%），但最强模型工具调用率也只有 33.3%，说明现有智能体远未学会用工具。

@@ -13,12 +13,16 @@ tags:
   - "前缀重采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing Error Propagation in Reasoning Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1559/)  
 **领域**: LLM推理  
-**关键词**: 推理大语言模型, 错误传播, 隐状态探测, 反事实重采样, 前缀重采样
+**关键词**: 推理大语言模型, 错误传播, 隐状态探测, 反事实重采样, 前缀重采样  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/](https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/)  
 
 ## 一句话总结
 本文首次从潜空间内部表征动力学角度系统剖析推理语言模型（RLM）的长链错误传播机制，揭示了局部错误前兆扩散、可恢复与不可恢复轨迹在末步表征的可分性，以及末步对早期初始持久错误的追溯解码能力，并据此提出了高性价比的探针引导前缀重采样推断策略。

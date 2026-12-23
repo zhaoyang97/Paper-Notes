@@ -13,6 +13,9 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciIR: A Large-scale Training Dataset and Benchmark for Scientific Image Reasoning Generation
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MAIR-Lab-HUST/SciIR](https://github.com/MAIR-Lab-HUST/SciIR) (有)  
 **领域**: 多模态VLM / 图像生成  
 **关键词**: 科学图像生成, 符号学三分法, 推理链, 原子检查表, 基准测试  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/](https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/)  
 
 ## 一句话总结
 本文以皮尔士符号学三分法（Icon/Index/Symbol）为理论框架，构建了 SciIR-82k（80k+ 科学图文对 + 逆向推理链标注）和 SciIR-Bench（原子检查表驱动的细粒度评估基准），并通过微调得到 Qwen-Image-SciIR，将 SciIR-Bench 最终得分从 35% 提升至 43%，系统性地揭示了当前 T2I 模型在科学推理上的严重缺陷。

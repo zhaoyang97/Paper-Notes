@@ -13,13 +13,17 @@ tags:
   - "稀疏 query"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTeD: Unified Temporal Diffusion for Joint Perception and Planning in Autonomous Driving
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25736](https://arxiv.org/abs/2606.25736)  
 **代码**: 无  
 **领域**: 自动驾驶 / 端到端 / 扩散模型  
-**关键词**: 端到端自动驾驶, 统一扩散, 感知规划联合建模, 时序扩散, 稀疏 query
+**关键词**: 端到端自动驾驶, 统一扩散, 感知规划联合建模, 时序扩散, 稀疏 query  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/](https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/)  
 
 ## 一句话总结
 UniTeD 把感知（检测、地图、运动预测）和规划的 anchor query 放进同一个扩散去噪过程里联合建模，用时序过渡模块（TTM）对齐历史帧与当前帧的噪声水平、用 Anchor Refresh 策略缓解稀疏扩散的训练-推理分布偏移，仅用相机就在 NAVSIM、Bench2Drive 上超过判别式与「只对规划做扩散」的方法，拿到 90.2 PDMS / 87.3 DS。

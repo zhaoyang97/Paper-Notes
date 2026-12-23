@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08003](https://arxiv.org/abs/2511.08003)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 视觉Token剪枝, VideoLLM, KV Cache, 自适应剪枝, Flash Attention
+**关键词**: 视觉Token剪枝, VideoLLM, KV Cache, 自适应剪枝, Flash Attention  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/](https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/)  
 
 ## 一句话总结
 SharpV 提出一个两阶段无训练视觉Token剪枝框架，在Pre-LLM阶段基于时空信息自适应调整每帧剪枝比例，在Intra-LLM阶段基于视觉信息退化假说进行KV Cache剪枝，首次实现与Flash Attention完全兼容，在多个视频理解基准上以约12%的Token保留率达到与稠密模型相当甚至更优的性能。

@@ -13,13 +13,17 @@ tags:
   - "asymptotic optimality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/constrained_best_arm_identification_with_tests_for_feasibility/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/constrained_best_arm_identification_with_tests_for_feasibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Best Arm Identification with Tests for Feasibility
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09808](https://arxiv.org/abs/2511.09808)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: Best Arm Identification, feasibility constraints, fixed confidence, sample complexity, asymptotic optimality
+**关键词**: Best Arm Identification, feasibility constraints, fixed confidence, sample complexity, asymptotic optimality  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/constrained_best_arm_identification_with_tests_for_feasibility/](https://papernotes.org/AAAI2026/computational_biology/constrained_best_arm_identification_with_tests_for_feasibility/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "量子点标记"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BehaviorVLM: Unified Finetuning-Free Behavioral Understanding with Vision-Language Reasoning
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12176](https://arxiv.org/abs/2603.12176)  
 **代码**: 待确认  
 **领域**: 视频理解 / 动物行为分析  
-**关键词**: 动物行为理解, 姿态估计, 视觉语言模型, 零样本推理, 多阶段管线, 量子点标记
+**关键词**: 动物行为理解, 姿态估计, 视觉语言模型, 零样本推理, 多阶段管线, 量子点标记  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/](https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "模态间隙"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Minimizers of Sigmoid Contrastive Loss
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18552](https://arxiv.org/abs/2509.18552)  
 **代码**: [RepresentationLearningTheory/SigLIP](https://github.com/RepresentationLearningTheory/SigLIP)  
 **领域**: LLM预训练  
-**关键词**: 对比学习, Sigmoid Loss, SigLIP, 表示同步, 模态间隙
+**关键词**: 对比学习, Sigmoid Loss, SigLIP, 表示同步, 模态间隙  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/](https://papernotes.org/NeurIPS2025/llm_pretraining/global_minimizers_of_sigmoid_contrastive_loss/)  
 
 ## 一句话总结
 首次在实践相关的 N≫d 区间严格刻画了 Sigmoid 对比损失（SigLIP）在可训练温度和偏置下的全局最小值几何结构，提出了 (m, b_rel)-Constellation 这一新型组合对象，并用其解释了 SigLIP 的检索成功、模态间隙现象，以及提出了显式 relative bias 参数化改进训练动态。

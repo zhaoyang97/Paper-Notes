@@ -13,13 +13,17 @@ tags:
   - "基础智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoGLM: Autonomous Foundation Agents for GUIs
 
 **会议**: AAAI 2026  
 **arXiv**: [2411.00820](https://arxiv.org/abs/2411.00820)  
 **代码**: [https://github.com/THUDM/AutoGLM](https://github.com/THUDM/AutoGLM)  
 **领域**: Agent  
-**关键词**: GUI Agent, 强化学习, 中间接口设计, 自进化课程学习, 基础智能体
+**关键词**: GUI Agent, 强化学习, 中间接口设计, 自进化课程学习, 基础智能体  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/](https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/)  
 
 ## 一句话总结
 AutoGLM 基于 ChatGLM 构建了面向 Web 浏览器和 Android 手机的 GUI 基础智能体，通过中间接口设计分离规划与定位行为，并提出自进化在线课程强化学习框架，在 VAB-WebArena-Lite 上达到 55.2% 成功率，大幅超越 GPT-4o 的 18.2%。

@@ -13,13 +13,17 @@ tags:
   - "关键帧动画"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneMI: Motion In-betweening for Modeling Human-Scene Interactions
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.16289](https://arxiv.org/abs/2503.16289)  
 **代码**: [inwoohwang.me/SceneMI](http://inwoohwang.me/SceneMI)  
 **领域**: 人体理解  
-**关键词**: 人体-场景交互, 运动插值, 扩散模型, 场景编码, 关键帧动画
+**关键词**: 人体-场景交互, 运动插值, 扩散模型, 场景编码, 关键帧动画  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/](https://papernotes.org/ICCV2025/human_understanding/scenemi_motion_in-betweening_for_modeling_human-scene_interaction/)  
 
 ## 一句话总结
 

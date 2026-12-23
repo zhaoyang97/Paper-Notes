@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Value Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ulTRUwrzt9](https://openreview.net/forum?id=ulTRUwrzt9)  
 **代码**: [https://github.com/Hauf3n/relative-value-learning](https://github.com/Hauf3n/relative-value-learning)  
 **领域**: 强化学习 / 价值函数 / 策略梯度  
-**关键词**: 相对价值、反对称函数、成对 Bellman 算子、R-GAE、PPO
+**关键词**: 相对价值、反对称函数、成对 Bellman 算子、R-GAE、PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/relative_value_learning/)  
 
 ## 一句话总结
 针对"控制只关心价值之差、绝对价值尺度是冗余自由度"这一观察，本文提出 Relative Value Learning（RV），让 critic 直接学一个反对称函数 $\Delta_\theta(s_i,s_j)=V^\pi(s_i)-V^\pi(s_j)$，配套给出成对 Bellman 算子（证明是 $\gamma$-压缩、唯一不动点等于真实价值差）、良定义的 1-step / n-step / λ-return 目标，以及从成对差重建出的无偏优势估计 R-GAE；接到 PPO 上在 49 个 Atari 游戏上与标准 PPO 持平甚至更好。

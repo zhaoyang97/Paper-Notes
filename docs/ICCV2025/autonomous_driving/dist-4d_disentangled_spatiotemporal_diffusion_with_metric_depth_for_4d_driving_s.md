@@ -12,13 +12,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiST-4D: Disentangled Spatiotemporal Diffusion with Metric Depth for 4D Driving Scene Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.15208](https://arxiv.org/abs/2503.15208)  
 **代码**: [https://royalmelon0505.github.io/DiST-4D](https://royalmelon0505.github.io/DiST-4D)  
 **领域**: Autonomous Driving  
-**关键词**: 4D场景生成, 时空解耦扩散, 度量深度, 新视角合成, 自动驾驶
+**关键词**: 4D场景生成, 时空解耦扩散, 度量深度, 新视角合成, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/](https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/)  
 
 ## 一句话总结
 提出DiST-4D，首个前馈式4D驾驶场景生成框架，通过将时间预测（DiST-T）和空间新视角合成（DiST-S）解耦为两个扩散过程，以度量深度（metric depth）为几何桥梁，在nuScenes上同时实现SOTA的时间视频生成（FVD 22.67）和空间NVS（FID 10.12），无需逐场景优化。

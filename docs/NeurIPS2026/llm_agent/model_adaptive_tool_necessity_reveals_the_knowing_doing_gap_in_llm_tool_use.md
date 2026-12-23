@@ -13,6 +13,9 @@ tags:
   - "机械可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/chengez/Tool-Cognition-Action](https://github.com/chengez/Tool-Cognition-Action)  
 **领域**: LLM Agent  
 **关键词**: 工具调用, 自适应决策, 认知执行脱节, 线性探测, 机械可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/](https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/)  
 
 ## 一句话总结
 本文提出基于模型实际能力边界的“模型自适应工具必要性”定义，通过内部隐藏状态线性探测将工具调用解耦为认知与执行两阶段，揭示出大模型内部虽能识别何时需要工具、但在生成最终调用 token 时方向正交崩塌的“知行脱节”（knowing-doing gap）现象。

@@ -13,13 +13,17 @@ tags:
   - "token update mask"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated Tree Cross-Attention for Checkpoint-Compatible Syntax Injection in Decoder-Only LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2602.15846](https://arxiv.org/abs/2602.15846)  
 **代码**: <https://github.com/Pineandgrass/GatedTreeCrossAttention>  
 **领域**: LLM 架构 / 句法注入 / 检查点兼容  
-**关键词**: GTCA、句法注入、checkpoint-compatible、constituency chunk memory、token update mask
+**关键词**: GTCA、句法注入、checkpoint-compatible、constituency chunk memory、token update mask  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/](https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/)  
 
 ## 一句话总结
 作者给冻结的 decoder-only LLM（Qwen-2.5-7B、Llama-3-8B）外挂一个 Gated Tree Cross-Attention 侧支路 —— 离线 Berkeley parser 预算 constituency 树并按高度索引成 chunk memory，token 隐状态通过 head-wise 门控 cross-attention 读它得到残差更新，再配合 token update mask + 三阶段训练防止干扰；BLiMP 准确率从 78.58/79.95 提升到 83.12/84.61，同时 MCQA、HellaSwag、WinoGrande 完全不退步。

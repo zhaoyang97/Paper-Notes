@@ -13,13 +13,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Surprising Effectiveness of Video Diffusion Models for Hand Motion Reconstruction
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.30308](https://arxiv.org/abs/2606.30308)  
 **OpenReview**: [https://openreview.net/forum?id=rbIH0DXMsW](https://openreview.net/forum?id=rbIH0DXMsW)  
 **领域**: 视频生成  
-**关键词**: 4D手势重建、视频扩散模型、双手姿态估计、手部交互、几何对齐
+**关键词**: 4D手势重建、视频扩散模型、双手姿态估计、手部交互、几何对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/](https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/)  
 
 ## 一句话总结
 ViDiHand 用手部叠加渲染适配预训练视频扩散模型，再从第一人称视频整帧解码度量尺度的双手运动，无需检测器、轨迹补全器或测试时优化。

@@ -12,13 +12,17 @@ tags:
   - "形式语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Counting Power of Transformers
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.11199](https://arxiv.org/abs/2505.11199)  
 **代码**: 无  
 **领域**: Transformer 理论 / 形式语言  
-**关键词**: Transformer 表达力, 计数性质, 半代数性质, 不可判定性, 形式语言
+**关键词**: Transformer 表达力, 计数性质, 半代数性质, 不可判定性, 形式语言  
+**网页版**: [https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/](https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/)  
 
 ## 一句话总结
 

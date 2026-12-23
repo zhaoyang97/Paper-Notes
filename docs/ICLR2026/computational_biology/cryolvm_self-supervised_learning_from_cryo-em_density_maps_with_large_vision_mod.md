@@ -13,13 +13,17 @@ tags:
   - "直方图分布对齐损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoLVM: Self-supervised Learning from Cryo-EM Density Maps with Large Vision Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9xcvEF2BRi](https://openreview.net/forum?id=9xcvEF2BRi)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 自监督学习 / 基础模型 / cryo-EM  
-**关键词**: cryo-EM 密度图, JEPA, SCUNet, 自监督预训练, 直方图分布对齐损失
+**关键词**: cryo-EM 密度图, JEPA, SCUNet, 自监督预训练, 直方图分布对齐损失  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/](https://papernotes.org/ICLR2026/computational_biology/cryolvm_self-supervised_learning_from_cryo-em_density_maps_with_large_vision_mod/)  
 
 ## 一句话总结
 CryoLVM 把联合嵌入预测架构（JEPA）+ SCUNet 主干引入 cryo-EM 三维密度图领域，用 EMDB 上 7,302 张真实实验密度图做表征空间的自监督预训练，再配一个新颖的直方图分布对齐损失做微调，在密度图锐化、超分辨、缺失楔补全三个下游任务上一致超越 DeepEMhancer、EMReady、EM-GAN、IsoNet 等专用方法。

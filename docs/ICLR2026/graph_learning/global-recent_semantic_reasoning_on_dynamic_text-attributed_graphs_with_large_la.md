@@ -14,6 +14,9 @@ tags:
   - "链接预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Nala-YN/DyGRASP](https://github.com/Nala-YN/DyGRASP)  
 **领域**: 图学习 / 动态文本属性图 / LLM × GNN  
 **关键词**: DyTAG, 动态图, 时序GNN, LLM推理, 隐式/显式推理, 链接预测  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/](https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/)  
 
 ## 一句话总结
 DyGRASP 用 LLM 的**隐式推理**抓"近期语义依赖"、用**显式推理**抓"全局语义演化"，再与时序 GNN 融合，在动态文本属性图（DyTAG）上把目的节点检索 Hit@10 最高提升 34%，并将 LLM 推理复杂度从 $O(|E|\cdot d)$ 降到 $O(|E|)$。

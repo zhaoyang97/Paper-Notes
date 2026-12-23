@@ -13,6 +13,9 @@ tags:
   - "因果马尔可夫毯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CGU-Bayes: Causal Graph Uncertainty-Guided Bayesian Inference for Domain Generalization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提供）  
 **领域**: 因果推断 / 领域泛化  
 **关键词**: 因果图, 贝叶斯推断, 领域泛化, 不确定性量化, 因果马尔可夫毯  
+**网页版**: [https://papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/](https://papernotes.org/CVPR2026/causal_inference/cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/)  
 
 ## 一句话总结
 针对"用结构因果模型（SCM）做领域泛化时、因果图在数据稀缺/含噪下估不准"的问题，本文不再点估计单一因果图，而是**对因果图的后验做贝叶斯推断**，从采样出的多张图里各选一套因果马尔可夫毯（CMB）特征训练预测器，再用每张图与测试样本的"对齐不确定性"当权重做加权集成，在 BLT、CMNIST 等强分布偏移数据集上拿到 SOTA。

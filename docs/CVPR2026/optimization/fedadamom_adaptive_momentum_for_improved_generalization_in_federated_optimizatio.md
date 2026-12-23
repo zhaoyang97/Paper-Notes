@@ -12,6 +12,9 @@ tags:
   - "扩散理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedAdamom: Adaptive Momentum for Improved Generalization in Federated Optimization
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/Tenshawn/FedAdamom  
 **领域**: 优化/理论  
 **关键词**: 联邦学习, 自适应优化, 自适应动量, 平坦极小, 扩散理论  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/](https://papernotes.org/CVPR2026/optimization/fedadamom_adaptive_momentum_for_improved_generalization_in_federated_optimizatio/)  
 
 ## 一句话总结
 本文用扩散理论解释了「FedAdam 收敛快但泛化差」的根因——自适应学习率削弱了对平坦极小的偏好——并据此提出 FedAdamom：把自适应机制从学习率挪到**动量系数**上，从而既保住快速逃离鞍点的能力、又恢复对平坦极小的选择，在 CIFAR-10/100、Tiny-ImageNet 与 LEAF 上同时取得更快收敛和更高精度。

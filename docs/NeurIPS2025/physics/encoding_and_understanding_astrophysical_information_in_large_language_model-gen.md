@@ -13,13 +13,17 @@ tags:
   - "物理编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Encoding and Understanding Astrophysical Information in Large Language Model-Generated Summaries
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.14685](https://arxiv.org/abs/2511.14685)  
 **代码**: 无  
 **领域**: 物理 / LLM科学推理  
-**关键词**: LLM嵌入, 天体物理, 稀疏自编码器, X射线天文, 物理编码
+**关键词**: LLM嵌入, 天体物理, 稀疏自编码器, X射线天文, 物理编码  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/](https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/)  
 
 ## 一句话总结
 探究LLM嵌入是否能编码从X射线天文观测导出的物理量（硬度比、幂律指数、变异性），发现结构化prompt设计可将物理属性聚类纯度提升5.9%-57.5%，稀疏自编码器揭示LLM通过识别天体类型来推断未显式给出的物理参数。

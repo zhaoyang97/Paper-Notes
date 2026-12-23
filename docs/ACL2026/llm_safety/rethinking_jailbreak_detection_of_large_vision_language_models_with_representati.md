@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Jailbreak Detection of Large Vision Language Models with Representational Contrastive Scoring
 
 **会议**: ACL 2026  
 **arXiv**: [2512.12069](https://arxiv.org/abs/2512.12069)  
 **代码**: [sarendis56/Jailbreak_Detection_RCS](https://github.com/sarendis56/Jailbreak_Detection_RCS)  
 **领域**: AI安全 / 多模态VLM  
-**关键词**: 越狱检测, 表征对比评分, 大型视觉语言模型, OOD检测, 安全对齐
+**关键词**: 越狱检测, 表征对比评分, 大型视觉语言模型, OOD检测, 安全对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/](https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/)  
 
 ## 一句话总结
 

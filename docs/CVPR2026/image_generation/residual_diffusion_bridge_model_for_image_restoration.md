@@ -13,13 +13,17 @@ tags:
   - "自适应噪声扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Diffusion Bridge Model for Image Restoration
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.23116](https://arxiv.org/abs/2510.23116)  
 **代码**: https://github.com/MiliLab/RDBM (有)  
 **领域**: 扩散模型 / 图像恢复  
-**关键词**: 扩散桥, 残差调制, 通用图像恢复, Doob h-变换, 自适应噪声扰动
+**关键词**: 扩散桥, 残差调制, 通用图像恢复, Doob h-变换, 自适应噪声扰动  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/](https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/)  
 
 ## 一句话总结
 本文把扩散桥重新推导成由「均值回归 OU 过程 + Doob h-变换」统一刻画的随机插值，并用**配对图像的残差 $\boldsymbol{\pi}=\mathbf{x}_0-\boldsymbol{\mu}$ 去调制噪声的注入与去除**，让模型只在退化区域施加扰动、保护干净区域不被反复重建，从而在去雨/低光/去雪/去雾/去模糊五类通用恢复任务上平均涨 1.55 dB PSNR，同时把现有各种桥模型证明为本框架的特例。

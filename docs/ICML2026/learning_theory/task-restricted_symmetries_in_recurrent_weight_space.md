@@ -14,6 +14,9 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Restricted Symmetries in Recurrent Weight Space
 
 **会议**: ICML2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 学习理论 / RNN 权重空间分析  
 **关键词**: 权重空间对称性, 循环网络, Schur 分解, 非正规性, 机制可解释性  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/](https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/)  
 
 ## 一句话总结
 论文用「有序实 Schur 坐标」把训练好的单层 tanh RNN 的循环矩阵拆成谱块与非正规耦合块，通过逐块置零做结构化消融，发现某些非正规耦合可以在几乎不改变任务行为的前提下被删掉（近似函数不变性），而另一些是任务关键方向——而且这种「可删/不可删」的画像随任务和训练解而变，并非循环权重空间的普适对称性。

@@ -13,13 +13,17 @@ tags:
   - "Gauss-Newton"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence Behavior of Preconditioned Gradient Descent Toward the Rich Learning Regime
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CXlsqTAf1E](https://openreview.net/forum?id=CXlsqTAf1E)  
 **代码**: 待开源（作者承诺发布于 https://github.com/sandialabs）  
 **领域**: 优化 / 学习理论  
-**关键词**: 预条件梯度下降, 谱偏置, Grokking, 神经正切核, Gauss-Newton
+**关键词**: 预条件梯度下降, 谱偏置, Grokking, 神经正切核, Gauss-Newton  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/](https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/)  
 
 ## 一句话总结
 本文从神经正切核（NTK）的特征值动力学出发，用理论与实验说明 Gauss-Newton / Levenberg-Marquardt 这类预条件梯度下降（PGD）能把谱偏置导致的"各频率模式收敛速度悬殊"拉平成均匀收敛，从而大幅压缩 grokking 的延迟泛化窗口；但 PGD 会粘在惰性（lazy）NTK 子空间里、最终泛化偏弱，需要在惰性阶段耗尽后切回一阶方法（如 Adam）才能恢复泛化。

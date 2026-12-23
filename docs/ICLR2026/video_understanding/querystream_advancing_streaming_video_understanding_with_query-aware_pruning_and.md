@@ -13,13 +13,17 @@ tags:
   - "视觉 token 压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QueryStream: Advancing Streaming Video Understanding with Query-Aware Pruning and Proactive Response
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=738HjJEbml](https://openreview.net/forum?id=738HjJEbml)  
 **代码**: https://github.com/Zhangkr2003/QueryStream  
 **领域**: 视频理解 / 流式视频理解  
-**关键词**: 流式视频理解, 查询感知剪枝, 主动响应, 视频大模型, 视觉 token 压缩
+**关键词**: 流式视频理解, 查询感知剪枝, 主动响应, 视频大模型, 视觉 token 压缩  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/](https://papernotes.org/ICLR2026/video_understanding/querystream_advancing_streaming_video_understanding_with_query-aware_pruning_and/)  
 
 ## 一句话总结
 QueryStream 把用户 query 直接接入流式视频的 token 剪枝和响应调度，用查询感知差分剪枝 QDP 过滤无关且重复的视觉 token，再用 RTAR 在“相关且有新信息”的时刻主动触发 Video-LLM，从而在保留约 30%-57% token 的情况下达到或超过强 online baseline。

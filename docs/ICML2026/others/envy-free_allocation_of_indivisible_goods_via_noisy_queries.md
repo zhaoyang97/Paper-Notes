@@ -12,13 +12,17 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envy-Free Allocation of Indivisible Goods via Noisy Queries
 
 **会议**: ICML 2026  
 **arXiv**: [2602.06361](https://arxiv.org/abs/2602.06361)  
 **代码**: 无  
 **领域**: 多智能体 / 公平分配 / 算法博弈论  
-**关键词**: 无嫉妒分配, 噪声查询, 高斯噪声, 多臂老虎机, 样本复杂度
+**关键词**: 无嫉妒分配, 噪声查询, 高斯噪声, 多臂老虎机, 样本复杂度  
+**网页版**: [https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/](https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/)  
 
 ## 一句话总结
 本文首次给"用噪声查询估值来寻找无嫉妒分配"这个新问题立了样本复杂度的尺：在两个智能体、加性高斯噪声、$m$ 件物品、最优负嫉妒缺口 $\Delta$ 的设定下，证明所需查询次数的紧界为 $\widetilde{\Theta}(m^{2.5}/\Delta^2)$（当 $\Delta\gg m^{1/4}$），上界由非自适应查询 + 单物品阈值多项式时间算法实现，下界对自适应查询和任意计算时间都成立。

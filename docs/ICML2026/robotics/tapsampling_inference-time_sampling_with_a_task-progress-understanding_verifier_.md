@@ -13,6 +13,9 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TapSampling: Inference-Time Sampling with a Task-Progress-Understanding Verifier for Robotic Manipulation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目主页（论文末尾标注，未在正文给出仓库地址）  
 **领域**: 机器人  
 **关键词**: 推理时采样, Action-VAE, 任务进度验证器, 通用机器人策略, 即插即用  
+**网页版**: [https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/](https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/)  
 
 ## 一句话总结
 TapSampling 提出一个与策略无关、即插即用的推理时采样框架：先用 Action-VAE 从策略生成的少量动作里学一个低维后验、再高效地采出大量候选动作，再用"预测任务进度变化"的语义可解释 verifier 给候选动作打分并加权融合，在 CALVIN/LIBERO 和真机上无需微调原策略就能稳定提升 Diffusion Policy、OpenVLA、VPP、$\pi_0$、$\pi_{0.5}$ 等多种通用机器人策略的成功率。

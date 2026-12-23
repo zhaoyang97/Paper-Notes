@@ -14,13 +14,17 @@ tags:
   - "DACA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Pre-trained LLM is Secretly an Unsupervised Confidence Calibrator
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16690](https://arxiv.org/abs/2505.16690)  
 **代码**: [GitHub](https://github.com/ml-stat-Sustech/Disagreement-Aware-Calibration)  
 **领域**: LLM评测  
-**关键词**: confidence calibration, temperature scaling, pre-trained LM, post-trained LM, unsupervised calibration, DACA
+**关键词**: confidence calibration, temperature scaling, pre-trained LM, post-trained LM, unsupervised calibration, DACA  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/](https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/)  
 
 ## 一句话总结
 

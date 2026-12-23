@@ -13,13 +13,17 @@ tags:
   - "伯努利采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Continual Instruction Tuning with Dynamic Gradient Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Multimodal_Continual_Instruction_Tuning_with_Dynamic_Gradient_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/lisongze/DGG  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 多模态持续指令微调, 灾难性遗忘, 梯度近似, 重放, 伯努利采样
+**关键词**: 多模态持续指令微调, 灾难性遗忘, 梯度近似, 重放, 伯努利采样  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/)  
 
 ## 一句话总结
 把多模态持续指令微调（MCIT）中的灾难性遗忘重新定义为「新任务训练时缺失了旧任务梯度」，DGG 用「当前参数指向旧任务最优参数的方向向量」近似旧任务梯度、与有限重放缓冲的真实梯度相加、再用伯努利采样动态调控更新频率，**不扩展模型**就在 VQAv2 / UCIT 上取得 SOTA。

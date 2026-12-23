@@ -14,6 +14,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnvSocial-Diff: A Diffusion-Based Crowd Simulation Model with Environmental Conditioning and Individual-Group Interaction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 行人轨迹预测 / 人群仿真  
 **关键词**: 人群仿真, 扩散模型, 社会力模型, 环境条件, 行人轨迹预测, 图神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/](https://papernotes.org/ICLR2026/autonomous_driving/envsocial-diff_a_diffusion-based_crowd_simulation_model_with_environmental_condi/)  
 
 ## 一句话总结
 在 SPDiff 的"社会力 + 扩散"框架上，显式把环境拆成障碍物 / 兴趣物体(OOI) / 光照三类结构化条件，并用图网络补上"个体—群体"两级社交建模，让人群轨迹仿真在室外复杂场景上更真实。

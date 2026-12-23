@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLOD-TTA: Test-Time Adaptation of Vision-Language Object Detectors
 
 **会议**: ECCV 2026  
 **arXiv**: [2510.00458](https://arxiv.org/abs/2510.00458)  
 **代码**: [https://github.com/imatif17/VLOD-TTA](https://github.com/imatif17/VLOD-TTA)  
 **领域**: 目标检测  
-**关键词**: 测试时自适应, 视觉语言目标检测, 熵最小化, 提示选择, 分布偏移
+**关键词**: 测试时自适应, 视觉语言目标检测, 熵最小化, 提示选择, 分布偏移  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/](https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/)  
 
 ## 一句话总结
 针对 YOLO-World、Grounding DINO 这类视觉语言目标检测器在测试时遇到分布偏移就掉点的问题，VLOD-TTA 用「IoU 加权熵最小化」把自适应聚焦到空间上密集重叠的候选框簇，再用「图像条件下的提示选择」挑出与当前图片最匹配的文本提示，只更新极少量 adapter 参数，就能在艺术风格、恶劣驾驶、低光、常见退化等多种偏移下稳定超过已有 TTA 基线和上一代专用方法，且开销远低。

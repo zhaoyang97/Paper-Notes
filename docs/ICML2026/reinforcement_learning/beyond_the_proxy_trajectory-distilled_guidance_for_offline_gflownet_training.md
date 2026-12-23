@@ -13,6 +13,9 @@ tags:
   - "无代理奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Proxy: Trajectory-Distilled Guidance for Offline GFlowNet Training
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Chenruishuo/TD-GFN  
 **领域**: 强化学习  
 **关键词**: GFlowNet, 离线训练, 逆强化学习, DAG剪枝, 无代理奖励  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/](https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/)  
 
 ## 一句话总结
 提出 TD-GFN，一种无需代理奖励模型的离线 GFlowNet 训练框架，通过逆强化学习从离线轨迹中提取边级奖励，再经 DAG 剪枝与优先反向采样间接指导策略学习，同时保证梯度更新仅依赖真实终端奖励，在分子设计和序列生成等任务上显著超越现有基线。

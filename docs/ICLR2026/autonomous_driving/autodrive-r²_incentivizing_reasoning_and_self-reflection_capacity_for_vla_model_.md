@@ -13,6 +13,9 @@ tags:
   - "物理约束奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDrive-R²: Incentivizing Reasoning and Self-Reflection Capacity for VLA Model in Autonomous Driving
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / VLA 推理 / 轨迹规划  
 **关键词**: 自动驾驶, VLA, Chain-of-Thought, 自反思, GRPO, 物理约束奖励  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/](https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/)  
 
 ## 一句话总结
 AutoDrive-R² 用四步 CoT + 自反思数据给自动驾驶 VLA 做冷启动，再用带空间、动力学和时序平滑约束的 GRPO 后训练，让模型既能解释自己的驾驶决策，也能输出更符合车辆物理约束的未来轨迹。

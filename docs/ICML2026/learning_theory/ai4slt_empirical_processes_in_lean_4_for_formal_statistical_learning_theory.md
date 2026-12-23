@@ -14,13 +14,17 @@ tags:
   - "人机协作形式化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI4SLT: Empirical Processes in Lean 4 for Formal Statistical Learning Theory
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02285](https://arxiv.org/abs/2602.02285)  
 **代码**: https://github.com/YuanheZ/lean-stat-learning-theory  
 **领域**: 学习理论 / 形式化验证  
-**关键词**: 统计学习理论, Lean 4, 经验过程, 集中不等式, 人机协作形式化
+**关键词**: 统计学习理论, Lean 4, 经验过程, 集中不等式, 人机协作形式化  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/](https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/)  
 
 ## 一句话总结
 这篇工作把"基于经验过程的统计学习理论（SLT）"第一次系统地在 Lean 4 里从零形式化：补齐了 Mathlib 缺失的高斯 Lipschitz 集中、Dudley 熵积分定理、以及最小二乘（含 $\ell_1$ 约束）回归的尖锐速率，约 3 万行 Lean 代码、无 `sorry`/`axiom`，并且全程用"人定证明策略、AI（Claude Code + Opus-4.5）写战术证明"的人机协作完成。

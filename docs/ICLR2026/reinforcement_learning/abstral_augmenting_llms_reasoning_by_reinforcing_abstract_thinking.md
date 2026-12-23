@@ -13,13 +13,17 @@ tags:
   - "distribution shift"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbstRaL: Augmenting LLMs' Reasoning by Reinforcing Abstract Thinking
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.07751](https://arxiv.org/abs/2506.07751)  
 **代码**: 有  
 **领域**: 强化学习  
-**关键词**: abstract reasoning, reinforcement-learning, GSM robustness, symbolic reasoning, distribution shift
+**关键词**: abstract reasoning, reinforcement-learning, GSM robustness, symbolic reasoning, distribution shift  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/](https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/)  
 
 ## 一句话总结
 提出 AbstRaL，通过强化学习教 LLM 学习推理问题的数学抽象（将具体数字/名称替换为符号变量、提取通用公式），然后用符号求解器推导答案，在 GSM 扰动 benchmark 上几乎完全消除了分布偏移导致的性能下降，并在 OOD 数学/通用推理任务上也有隐式提升。

@@ -13,13 +13,17 @@ tags:
   - "检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-driven Embedding Convolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7fdcVi2fTJ](https://openreview.net/forum?id=7fdcVi2fTJ)  
 **代码**: https://github.com/MLAI-Yonsei/UEC  
 **领域**: 信息检索 / 文本嵌入 / 不确定性建模  
-**关键词**: 嵌入集成, 概率嵌入, Laplace 近似, 不确定性感知, 检索
+**关键词**: 嵌入集成, 概率嵌入, Laplace 近似, 不确定性感知, 检索  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/](https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/)  
 
 ## 一句话总结
 UEC 把多个预训练文本嵌入模型 **事后（post-hoc）** 转成高斯概率嵌入，再按每个模型对当前 query 估计出的不确定性自适应加权融合，并用一个内置方差的相似度函数打分，在检索、分类、STS 上稳定超过均匀/加权集成与模型合并等基线。

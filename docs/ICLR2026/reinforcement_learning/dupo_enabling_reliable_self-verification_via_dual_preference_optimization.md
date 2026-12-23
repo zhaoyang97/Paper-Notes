@@ -14,6 +14,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuPO: Enabling Reliable Self-Verification via Dual Preference Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 自监督优化  
 **关键词**: 对偶学习, 偏好优化, 自监督奖励, 无标注 RL, 自验证, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/)  
 
 ## 一句话总结
 DuPO 把传统对偶学习从"严格可逆任务对"放宽为"互补依赖关系"——只让对偶任务从主任务输出里重建输入的某个**未知分量**，用重建一致性当自监督奖励，从而在数学推理、多语翻译等不可逆任务上实现无需任何标注的 RL 优化。

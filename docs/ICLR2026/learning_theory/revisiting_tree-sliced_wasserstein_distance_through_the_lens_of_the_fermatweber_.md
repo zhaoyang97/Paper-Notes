@@ -13,13 +13,17 @@ tags:
   - "采样策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Tree-Sliced Wasserstein Distance through the Lens of the Fermat–Weber Problem
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDqG03v05B](https://openreview.net/forum?id=kDqG03v05B)  
 **代码**: https://github.com/thanhquangtran/FW-TSW  
 **领域**: 学习理论 / 最优传输  
-**关键词**: 最优传输, Tree-Sliced Wasserstein, Fermat–Weber 问题, 几何中位数, 采样策略
+**关键词**: 最优传输, Tree-Sliced Wasserstein, Fermat–Weber 问题, 几何中位数, 采样策略  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/](https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/)  
 
 ## 一句话总结
 本文指出 Tree-Sliced Wasserstein（TSW）相比 Sliced Wasserstein（SW）的真正优势在于它的采样同时编码了"位置"信息，而现有 TSW 变体的采样（高斯中心放在数据均值）并没有用好这一点；作者借助经典的 Fermat–Weber 问题，用**几何中位数**作为树系统交点的采样中心，提出 FW-TSW / FW-TSW\*，在几乎不增加计算开销的前提下提升了梯度流、主题建模与扩散模型训练的效果。

@@ -13,13 +13,17 @@ tags:
   - "无人机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlySearch: Exploring how vision-language models explore
 
 **会议**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2506.02896](https://arxiv.org/abs/2506.02896)  
 **代码**: 有（公开发布环境、场景和代码库）  
 **领域**: 多模态VLM / 具身智能 / 基准测试  
-**关键词**: 视觉语言模型, 目标导航, 探索能力, 3D环境, 无人机
+**关键词**: 视觉语言模型, 目标导航, 探索能力, 3D环境, 无人机  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/](https://papernotes.org/NeurIPS2025/multimodal_vlm/flysearch_exploring_how_vision-language_models_explore/)  
 
 ## 一句话总结
 

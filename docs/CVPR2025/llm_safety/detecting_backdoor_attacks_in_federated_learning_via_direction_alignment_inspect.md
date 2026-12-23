@@ -14,6 +14,9 @@ tags:
   - "anomaly detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Backdoor Attacks in Federated Learning via Direction Alignment Inspection
 
 **会议**: CVPR 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [JiiahaoXU/AlignIns](https://github.com/JiiahaoXU/AlignIns)  
 **机构**: University of Nevada, Reno
 **领域**: 安全  
-**关键词**: federated learning, backdoor attack, defense, direction alignment, sign analysis, anomaly detection
+**关键词**: federated learning, backdoor attack, defense, direction alignment, sign analysis, anomaly detection  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/](https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/)  
 
 ## 一句话总结
 提出 AlignIns 防御方法，通过双粒度方向对齐检测（全局方向 + 细粒度符号分析）识别联邦学习中的恶意模型更新，在 IID 和 non-IID 设置下均优于现有防御方法。

@@ -13,12 +13,16 @@ tags:
   - "consistency bound"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Augmented-Action Surrogates for Multi-Expert Learning-to-Defer
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.09414](https://arxiv.org/abs/2604.09414)  
 **领域**: 学习理论  
-**关键词**: learning-to-defer, multi-expert routing, surrogate loss, optimization geometry, consistency bound
+**关键词**: learning-to-defer, multi-expert routing, surrogate loss, optimization geometry, consistency bound  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/](https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/)  
 
 ## 一句话总结
 针对多专家延迟决策（Multi-Expert L2D）在增广动作空间中面临的目标畸变、梯度放大与专家饥饿等优化病态，本文跳出增广动作框架提出解耦代理损失（Decoupled Surrogate），分别用 Softmax 建模类别后验与独立 Sigmoid 建模各专家效用，实现坐标级解耦更新并建立了与专家数量无关的超额风险一致性界。

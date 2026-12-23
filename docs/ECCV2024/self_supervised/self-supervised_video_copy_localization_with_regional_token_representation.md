@@ -12,12 +12,16 @@ tags:
   - "传递性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Video Copy Localization with Regional Token Representation
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自监督学习  
-**关键词**: 视频拷贝定位, 自监督学习, Regional Token, Vision Transformer, 传递性
+**关键词**: 视频拷贝定位, 自监督学习, Regional Token, Vision Transformer, 传递性  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)  
 
 ## 一句话总结
 提出了一种自监督视频拷贝定位框架，通过在 Vision Transformer 中引入 Regional Token 捕获局部区域信息，并利用传递性（Transitivity Property）自动生成训练数据，在无需人工标注的情况下超越了有监督方法的性能。

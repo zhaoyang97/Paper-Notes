@@ -14,6 +14,9 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NextQuill: Causal Preference Modeling for Enhancing LLM Personalization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/juntaoyou/NextQuill](https://github.com/juntaoyou/NextQuill)  
 **领域**: 因果推断 / LLM 个性化对齐  
 **关键词**: LLM 个性化, 因果偏好建模, 因果效应, do-calculus, 偏好对齐, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/](https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/)  
 
 ## 一句话总结
 NextQuill 把 LLM 个性化重新看作一个因果问题——模型预测和用户真实回复都是「用户历史/特征 × 上下文」共同作用的结果，用因果效应（do-calculus）把其中真正由偏好驱动的部分分离出来，并设计两个对齐损失只学这部分，从而做出比无差别对齐更深的个性化。

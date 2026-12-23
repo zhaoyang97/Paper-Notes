@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Document Tampering Localization with Multi-Level Discrepancy Features and Unified DCT-Quantization Embedding
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22285](https://arxiv.org/abs/2606.22285)  
 **代码**: 有 ([https://github.com/Mohamed-Dhouib/DiffNet](https://github.com/Mohamed-Dhouib/DiffNet))  
 **领域**: AIGC检测  
-**关键词**: 文档篡改定位, RGB-DCT融合, 差异特征, 零和滤波, 跨域泛化
+**关键词**: 文档篡改定位, RGB-DCT融合, 差异特征, 零和滤波, 跨域泛化  
+**网页版**: [https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/](https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/)  
 
 ## 一句话总结
 DiffNet 通过两项互补设计——多层差异变换将特征金字塔从内容信号转为符号不变的差异强度信号，以及统一 DCT-量化联合嵌入用离散 embedding 替代传统高开销频率感知头（FPH）——在跨域和人工篡改文档定位上以更低计算成本取得了约 30% 的 F1 提升，吞吐量最高提升 7 倍。

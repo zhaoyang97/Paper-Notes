@@ -14,13 +14,17 @@ tags:
   - "语义漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FormalScience: Scalable Human-in-the-Loop Autoformalisation of Science with Agentic Code Generation in Lean
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23002](https://arxiv.org/abs/2604.23002)  
 **代码**: https://github.com/jmeadows17/formal-science  
 **领域**: 代码智能 / 形式化 / Lean4 / 自动形式化  
-**关键词**: 自动形式化, Lean4, 物理形式化, Agent, Human-in-the-loop, 语义漂移
+**关键词**: 自动形式化, Lean4, 物理形式化, Agent, Human-in-the-loop, 语义漂移  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/](https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/)  
 
 ## 一句话总结
 FormalScience 提出一个领域无关的人在环 (HITL) Agent 流水线，让单个领域专家在不会 Lean 的情况下，把非正式的科学推理（特别是物理）转写成 100% 编译通过的 Lean4 代码，并构建出首个 200 题大学物理形式化基准 FormalPhysics，系统刻画了「编译通过」但「语义漂移」的现象。

@@ -13,13 +13,17 @@ tags:
   - "动态专家分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbMoE: Differentiable Probabilistic Routing for Mixture-of-Experts
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01509](https://arxiv.org/abs/2606.01509)  
 **代码**: https://github.com/HengHugoZhao/ProbMoE.git (有)  
 **领域**: LLM效率 / MoE路由  
-**关键词**: Mixture-of-Experts, 概率路由, 子集采样, SIMPLE梯度估计, 动态专家分配
+**关键词**: Mixture-of-Experts, 概率路由, 子集采样, SIMPLE梯度估计, 动态专家分配  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/](https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/)  
 
 ## 一句话总结
 ProbMoE 把 MoE 的 top-$k$ 路由重新表述为"基数受限子集分布上的概率推断"，前向用 SIMPLE 估计器从 exact-$k$ 子集分布中采样、反向用可解析计算的专家边缘概率 $m_j=\partial \log Z_k/\partial \log p_j$ 作为离散选择的可微代理，在 OLMoE/Qwen1.5-MoE 上明显提升 GSM/Law/Translation 等任务并显著改善专家利用率，同时自然延伸出 Dynamic-$k$ 变体——按 token 难度自适应激活专家数。

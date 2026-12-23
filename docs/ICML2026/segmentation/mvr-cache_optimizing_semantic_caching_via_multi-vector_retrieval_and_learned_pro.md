@@ -14,13 +14,17 @@ tags:
   - "vCache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24914](https://arxiv.org/abs/2605.24914)  
 **代码**: https://github.com/PKU-SDS-lab/MVR-Cache (有)  
 **领域**: LLM效率 / 语义缓存 / 多向量检索  
-**关键词**: 语义缓存, Multi-Vector Retrieval, MaxSim, 提示分段, 强化学习, vCache
+**关键词**: 语义缓存, Multi-Vector Retrieval, MaxSim, 提示分段, 强化学习, vCache  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/](https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/)  
 
 ## 一句话总结
 MVR-cache 把 LLM 语义缓存的相似度度量从"单向量 cosine"升级为"可学习分段后的多向量 MaxSim"，并用 REINFORCE 训练一个轻量分段模型，在保证错误率上界 $\delta$ 不变的前提下把缓存命中率最多再抬 37%。

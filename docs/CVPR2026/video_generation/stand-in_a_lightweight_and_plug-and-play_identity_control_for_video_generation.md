@@ -12,13 +12,17 @@ tags:
   - "条件位置映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stand-In: A Lightweight and Plug-and-Play Identity Control for Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Stand-In_A_Lightweight_and_Plug-and-Play_Identity_Control_for_Video_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/WeChatCV/Stand-In  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 身份保持、视频生成、即插即用、受限自注意力、条件位置映射
+**关键词**: 身份保持、视频生成、即插即用、受限自注意力、条件位置映射  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/](https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/)  
 
 ## 一句话总结
 Stand-In 给预训练视频 DiT 加一条"条件图像分支"，靠**受限自注意力 + 条件位置映射**把参考人脸的身份注入生成视频，只训练约 1% 额外参数、2000 对训练数据就在人脸相似度上反超一众全参数微调方法，并且不改主干、能即插即用到风格化 / 换脸 / 姿态引导等任务。

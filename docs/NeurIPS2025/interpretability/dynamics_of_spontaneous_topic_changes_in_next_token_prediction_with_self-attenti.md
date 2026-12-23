@@ -13,13 +13,17 @@ tags:
   - "cognitive gap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics of Spontaneous Topic Changes in Next Token Prediction with Self-Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.06382](https://arxiv.org/abs/2501.06382)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: spontaneous thought, topic change, self-attention theory, token priority graph, cognitive gap
+**关键词**: spontaneous thought, topic change, self-attention theory, token priority graph, cognitive gap  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/](https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/)  
 
 ## 一句话总结
 从理论和实验两方面研究自注意力模型中"自发主题切换"的动力学机制，证明在单层 self-attention 模型中：(1) 混合主题训练保持原主题的 token 优先级顺序；(2) 主题切换仅在低优先级 token 数量超过高优先级 token 时发生；(3) 更长输入和更模糊主题不会增加切换概率——与人类认知相反。

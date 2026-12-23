@@ -13,13 +13,17 @@ tags:
   - "二次收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Policy Newton Algorithm in Reproducing Kernel Hilbert Space
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PYnLd91wZY](https://openreview.net/forum?id=PYnLd91wZY)  
 **代码**: 待确认（论文附匿名补充材料，含完整实现）  
 **领域**: 强化学习 / 策略优化理论  
-**关键词**: RKHS、二阶优化、Policy Newton、Representer 定理、二次收敛
+**关键词**: RKHS、二阶优化、Policy Newton、Representer 定理、二次收敛  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/](https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/)  
 
 ## 一句话总结
 本文提出 RKHS 中第一个二阶策略优化方法 Policy Newton in RKHS：通过三次正则化的辅助目标绕开无穷维 Hessian 求逆，再用 Representer 定理把无穷维优化等价转化为维度随轨迹数据量 $NT$ 增长的有限维问题，理论上证明收敛到局部最优且具备局部二次收敛率，实验上比一阶 RKHS 方法和参数化二阶方法收敛更快、回报更高。

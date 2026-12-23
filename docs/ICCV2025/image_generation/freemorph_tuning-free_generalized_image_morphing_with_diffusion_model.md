@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeMorph: Tuning-Free Generalized Image Morphing with Diffusion Model
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://yukangcao.github.io/FreeMorph/)
 - **领域**: 图像生成 / 图像变换
 - **关键词**: Image Morphing, Diffusion Model, Tuning-Free, Self-Attention, 球面插值
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/](https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/)
 
 ## 一句话总结
 

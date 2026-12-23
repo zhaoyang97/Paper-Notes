@@ -13,13 +13,17 @@ tags:
   - "动态拓扑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Individual: Virtualizing Multi-Disciplinary Reasoning for Clinical Intake via Collaborative Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.08927](https://arxiv.org/abs/2604.08927)  
 **代码**: [GitHub](https://github.com/HovChen/Aegle)  
 **领域**: 医疗NLP  
-**关键词**: 多学科会诊, 多智能体, 临床问诊, SOAP笔记, 动态拓扑
+**关键词**: 多学科会诊, 多智能体, 临床问诊, SOAP笔记, 动态拓扑  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/](https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/)  
 
 ## 一句话总结
 提出 Aegle 框架，通过图结构多智能体架构虚拟化多学科会诊（MDT），将解耦并行推理和动态拓扑引入门诊问诊流程，在24个科室53项指标上超越SOTA模型。

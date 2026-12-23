@@ -13,13 +13,17 @@ tags:
   - "脆弱性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM World Models Are Mental: Output Layer Evidence of Brittle World Model Use in LLM Mechanical Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.15521](https://arxiv.org/abs/2507.15521)  
 **代码**: [实验脚本](https://osf.io/mn9hy/) (有，OSF平台)  
 **领域**: 机器人  
-**关键词**: LLM世界模型, 力学推理, 滑轮系统, 心理模型, 脆弱性
+**关键词**: LLM世界模型, 力学推理, 滑轮系统, 心理模型, 脆弱性  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/](https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/)  
 
 ## 一句话总结
 

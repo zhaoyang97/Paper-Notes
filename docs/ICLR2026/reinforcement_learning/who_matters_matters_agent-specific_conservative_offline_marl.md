@@ -13,12 +13,16 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Matters Matters: Agent-Specific Conservative Offline MARL
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oWzLIDYime](https://openreview.net/forum?id=oWzLIDYime)  
 **领域**: 强化学习 / 离线多智能体  
-**关键词**: 离线 MARL, 保守度分配, 价值分解, 异质智能体, 信用分配
+**关键词**: 离线 MARL, 保守度分配, 价值分解, 异质智能体, 信用分配  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/](https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/)  
 
 ## 一句话总结
 针对离线多智能体强化学习里"所有智能体被一刀切地施加相同保守度"的问题，本文提出 OMCDA：先把 Q 函数解耦成"回报"和"策略偏离"两部分，再用每个智能体对系统回报的影响力动态地给它分配保守度，让高影响力智能体敢于偏离行为策略、低影响力智能体保持谨慎，在 MuJoCo 和 SMAC 上一致超过现有离线 MARL 方法。

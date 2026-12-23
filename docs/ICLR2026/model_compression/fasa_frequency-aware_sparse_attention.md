@@ -13,13 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FASA: Frequency-Aware Sparse Attention
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03152](https://arxiv.org/abs/2602.03152)  
 **代码**: [GitHub](https://github.com/AMAP-ML/FASA-ICLR2026)  
 **领域**: 信号通信  
-**关键词**: KV缓存压缩, 稀疏注意力, RoPE频率分析, token剪枝, 长上下文推理
+**关键词**: KV缓存压缩, 稀疏注意力, RoPE频率分析, token剪枝, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/](https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/)  
 
 ## 一句话总结
 本文发现RoPE中频率块（FC）级别的功能稀疏性——少数"主导FC"可有效预测token重要性，据此提出FASA框架，通过主导FC预估token重要性+聚焦注意力计算两阶段实现无训练的KV缓存压缩，在LongBench上仅保留256个token接近100%全KV性能，AIME24上用18.9%缓存实现2.56×加速。

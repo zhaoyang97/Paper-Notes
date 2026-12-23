@@ -14,6 +14,9 @@ tags:
   - "复杂度下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Online-to-Nonconvex Conversion for Smooth Optimization via Double Optimism
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无（理论论文）  
 **领域**: optimization  
 **关键词**: 非凸优化, online-to-nonconvex, 乐观在线学习, 一阶方法, 随机优化, 复杂度下界  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/](https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/)  
 
 ## 一句话总结
 在 Cutkosky 等人的 online-to-nonconvex (O2NC) 框架上，用"双重乐观"的提示函数替换原来复杂的不动点内循环，得到一个统一的一阶算法，复杂度 $O(\varepsilon^{-1.75}+\sigma^2\varepsilon^{-3.5})$，同时拿到确定性的最优速率（去掉了对数因子）和随机情形的最优速率。

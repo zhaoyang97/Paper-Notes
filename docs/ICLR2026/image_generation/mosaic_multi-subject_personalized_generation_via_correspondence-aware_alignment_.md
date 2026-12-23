@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSAIC: Multi-Subject Personalized Generation via Correspondence-Aware Alignment and Disentanglement
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/bytedance-fanqie-ai/MOSAIC](https://github.com/bytedance-fanqie-ai/MOSAIC)  
 **领域**: 图像生成 / 多主体个性化生成  
 **关键词**: 多主体个性化生成、语义点对应、注意力对齐、注意力解耦、扩散 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/](https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/)  
 
 ## 一句话总结
 MOSAIC 把多主体个性化生成重新表述为「表征优化」问题：用一套带稠密语义点对应标注的数据集 SemAlign-MS，配合「对齐损失」逼参考→目标的注意力点对点对准、「解耦损失」把不同主体推进正交的注意力子空间，从而在 4 个以上参考主体时仍保持高保真，避开了既有方法 3 主体后就身份混淆、属性泄漏的崩溃。

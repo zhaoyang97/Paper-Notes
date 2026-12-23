@@ -13,13 +13,17 @@ tags:
   - "概念引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stay in your Lane: Role Specific Queries with Overlap Suppression Loss for Dense Video Captioning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.11439](https://arxiv.org/abs/2603.11439)  
 **代码**: [https://github.com/edwardback/ROS-DVC](https://github.com/edwardback/ROS-DVC)  
 **领域**: 视频理解  
-**关键词**: Dense Video Captioning, 角色特定查询, 重叠抑制损失, 对比对齐, 概念引导
+**关键词**: Dense Video Captioning, 角色特定查询, 重叠抑制损失, 对比对齐, 概念引导  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/](https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/)  
 
 ## 一句话总结
 提出 ROS-DVC，通过将 DETR-based DVC 框架中的共享 query 分离为独立的 localization query 和 caption query，并设计 Overlap Suppression Loss 惩罚 query 间的时序重叠、Cross-Task Contrastive Alignment 保证跨任务语义一致性，在 YouCook2 和 ActivityNet Captions 上实现了 SOTA 的 captioning 和 localization 性能。

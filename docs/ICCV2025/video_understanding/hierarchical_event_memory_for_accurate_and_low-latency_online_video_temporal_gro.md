@@ -13,13 +13,17 @@ tags:
   - "低延迟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Event Memory for Accurate and Low-latency Online Video Temporal Grounding
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.04546](https://arxiv.org/abs/2508.04546)  
 **代码**: [https://github.com/minghangz/OnVTG](https://github.com/minghangz/OnVTG)  
 **领域**: 视频理解  
-**关键词**: 在线视频时序定位, 层级事件记忆, 事件提议, 未来预测, 低延迟
+**关键词**: 在线视频时序定位, 层级事件记忆, 事件提议, 未来预测, 低延迟  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/](https://papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "模块化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenKnowSub: Improving Modularity and Reusability of LLMs through General Knowledge Subtraction
 
 **会议**: ACL 2025  
 **arXiv**: [2505.10939](https://arxiv.org/abs/2505.10939)  
 **代码**: [https://github.com/saharsamr/Modular-LLM](https://github.com/saharsamr/Modular-LLM)  
 **领域**: 模块化 LLM / 参数高效迁移  
-**关键词**: LoRA, 通用知识减法, Arrow路由, 零样本迁移, 模块化
+**关键词**: LoRA, 通用知识减法, Arrow路由, 零样本迁移, 模块化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/](https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/)  
 
 ## 一句话总结
 

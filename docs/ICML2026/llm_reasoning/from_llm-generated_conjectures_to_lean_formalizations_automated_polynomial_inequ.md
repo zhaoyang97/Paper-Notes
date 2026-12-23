@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From LLM-Generated Conjectures to Lean Formalizations: Automated Polynomial Inequality Proving via Sum-of-Squares Certificates
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15445](https://arxiv.org/abs/2605.15445)  
 **代码**: 暂未公开  
 **领域**: LLM 推理 / 神经符号 / 自动定理证明  
-**关键词**: 多项式不等式、SOS 分解、Lean 形式化、神经符号、GRPO
+**关键词**: 多项式不等式、SOS 分解、Lean 形式化、神经符号、GRPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/](https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/)  
 
 ## 一句话总结
 NSPI 让 LLM 提出近似的多项式平方和 (SOS) 结构猜想，再用 Gauss–Newton 迭代和有理恢复把猜想精修成严格的有理系数 SOS 分解，最后用 Lean 的 `linear_combination` + `positivity` 策略自动机器验证，把不等式证明可扩展到最多 10 个变量。

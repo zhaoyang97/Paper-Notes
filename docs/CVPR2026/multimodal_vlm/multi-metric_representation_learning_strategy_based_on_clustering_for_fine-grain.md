@@ -13,13 +13,17 @@ tags:
   - "轻量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Metric Representation Learning Strategy Based on Clustering for Fine-Grained Multimodal Sentiment Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Multi-Metric_Representation_Learning_Strategy_Based_on_Clustering_for_Fine-Grained_Multimodal_CVPR_2026_paper.html)  
 **代码**: https://github.com/hurriedpi/MMRest  
 **领域**: 多模态VLM  
-**关键词**: 多模态情感分析、多度量学习、情感聚类、几何投影、轻量化
+**关键词**: 多模态情感分析、多度量学习、情感聚类、几何投影、轻量化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/)  
 
 ## 一句话总结
 针对多模态情感分析中"不同模态融到同一表征空间后情感类中心相互重叠、细粒度边界模糊"的问题，MMRest 先把三模态表征做 k-means 情感聚类、再用一个全局度量 + 各簇局部度量的多度量学习拉近同情感、推开异情感，最后用投影与决策级融合（PDLF）把度量得到的几何投影偏置与单模态预测分数相加，在 CMU-MOSI/MOSEI 上以约 Transformer 方法 30% 的参数量超过 SOTA。

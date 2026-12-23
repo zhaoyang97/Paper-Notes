@@ -13,13 +13,17 @@ tags:
   - "Plackett-Luce"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Drift into Constraint: Robust Reasoning Alignment in Non-Stationary Multi-Stream Environments
 
 **会议**: ICML 2026  
 **arXiv**: [2510.04142](https://arxiv.org/abs/2510.04142)  
 **代码**: https://github.com/XiaoyuYoung/APO (有)  
 **领域**: 医学图像 / 多模态VLM / 对齐RLHF  
-**关键词**: 多源对齐, 概念漂移, 偏好优化, 胸片诊断, Plackett-Luce
+**关键词**: 多源对齐, 概念漂移, 偏好优化, 胸片诊断, Plackett-Luce  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/](https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/)  
 
 ## 一句话总结
 本文把多个 MLLM 之间的推理"漂移"重新解释成 DPO 中的负样本约束，用 Plackett-Luce 偏好损失同时压制 N 个 source model 的发散轨迹，让 7B 学生模型在不需要 ground-truth 报告的前提下，仅用 10% 的 MIMIC-CXR 就在胸片分类与报告生成任务上超过所有 source teacher。

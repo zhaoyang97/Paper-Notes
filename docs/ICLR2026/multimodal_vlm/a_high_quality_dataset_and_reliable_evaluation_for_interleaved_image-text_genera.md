@@ -13,13 +13,17 @@ tags:
   - "图文协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A High Quality Dataset and Reliable Evaluation for Interleaved Image-Text Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBORZkk28r](https://openreview.net/forum?id=qBORZkk28r)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 交错图文生成 / 数据集与评测  
-**关键词**: 交错图文生成、InterSyn、SEIR、SynJudge、图文协同
+**关键词**: 交错图文生成、InterSyn、SEIR、SynJudge、图文协同  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/](https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/)  
 
 ## 一句话总结
 针对统一多模态大模型（LMM）"图文交错生成"训练数据稀缺、评测不可靠两大痛点，本文造了一个 180 万样本、3500 主题、带自动质检（SEIR 迭代精修）的大规模数据集 InterSyn，并训练了一个与人类打分高度一致（A@1 达 95.4%）、输出四维可解释分数的评判模型 SynJudge，实验证明用 InterSyn 微调只需 25K–50K 样本就能显著提升交错生成能力。

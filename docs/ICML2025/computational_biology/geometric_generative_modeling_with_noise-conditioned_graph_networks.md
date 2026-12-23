@@ -14,13 +14,17 @@ tags:
   - "3D 点云生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Generative Modeling with Noise-Conditioned Graph Networks
 
 **会议**: ICML2025  
 **arXiv**: [2507.09391](https://arxiv.org/abs/2507.09391)  
 **代码**: [GitHub](https://github.com/peterpaohuang/ncgn)  
 **领域**: 计算生物  
-**关键词**: Noise-Conditioned Graph Networks, 扩散模型, Flow Matching, 动态消息传递, 图粗粒化, 3D 点云生成
+**关键词**: Noise-Conditioned Graph Networks, 扩散模型, Flow Matching, 动态消息传递, 图粗粒化, 3D 点云生成  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/](https://papernotes.org/ICML2025/computational_biology/geometric_generative_modeling_with_noise-conditioned_graph_networks/)  
 
 ## 一句话总结
 

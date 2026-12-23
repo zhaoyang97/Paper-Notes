@@ -13,13 +13,17 @@ tags:
   - "伪配对数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unpaired Image Deraining Using Reward-Guided Self-Reinforcement Strategy
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Unpaired_Image_Deraining_Using_Reward-Guided_Self-Reinforcement_Strategy_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 图像去雨  
-**关键词**: 无监督去雨, 自强化, VLM-IQA, 奖励回收, 伪配对数据
+**关键词**: 无监督去雨, 自强化, VLM-IQA, 奖励回收, 伪配对数据  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/](https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/)  
 
 ## 一句话总结
 针对无监督去雨缺乏配对监督、优化空间不受约束的问题，本文提出 RGSUD：在训练中用 VLM 感知质量评分（DACLIP-IQA）把偶尔冒出的高质量去雨结果"回收"成奖励，再用这些奖励同时改进伪配对数据合成、并构造一个充当数据一致性项的自强化损失，从而把优化空间压紧，在合成/真实配对和真实无配对数据上都取得无监督 SOTA。

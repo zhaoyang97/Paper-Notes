@@ -13,6 +13,9 @@ tags:
   - "偏好优化(DPO)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearNAT: Learning NL2SQL with AST-guided Task Decomposition for Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MrBlankness/LearNAT](https://github.com/MrBlankness/LearNAT)  
 **领域**: 代码智能 / NL2SQL / LLM 后训练  
 **关键词**: NL2SQL, 任务分解, 抽象语法树(AST), 蒙特卡洛树搜索(MCTS), 偏好优化(DPO)  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/](https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/)  
 
 ## 一句话总结
 LearNAT 用 AST 引导的 MCTS 搜索自动合成"可验证"的 NL2SQL 任务分解数据，再用感知 margin 的 DPO 做细粒度多步偏好优化，让一个 7B 小模型在 NL2SQL 上达到接近 GPT-4 的水平。

@@ -13,12 +13,16 @@ tags:
   - "rubric 评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebGym: Scaling Training Environments for Long-Horizon Visual Web Agents with Realistic Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_WebGym_Scaling_Training_Environments_for_Long-Horizon_Visual_Web_Agents_with_CVPR_2026_paper.html)  
 **领域**: Agent  
-**关键词**: 视觉网页智能体, 强化学习训练环境, 异步 rollout, 任务分解, rubric 评估
+**关键词**: 视觉网页智能体, 强化学习训练环境, 异步 rollout, 任务分解, rubric 评估  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/](https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/)  
 
 ## 一句话总结
 WebGym 把 10 个现成网页 benchmark 聚合并程序化扩展成近 30 万个带 rubric 评估的真实网页任务，再配一套 4-5× 加速的异步 rollout 系统，用最简单的 REINFORCE 就把开源 Qwen3-VL-8B 在「全是训练时没见过的网站」的 OOD 测试集上从 26.2% 拉到 42.9%，反超 GPT-4o（27.1%）和 GPT-5-Thinking（29.8%）。

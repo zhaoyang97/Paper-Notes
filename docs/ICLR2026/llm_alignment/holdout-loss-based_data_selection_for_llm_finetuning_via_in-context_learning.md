@@ -15,6 +15,9 @@ tags:
   - "SimPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holdout-Loss-Based Data Selection for LLM Finetuning via In-Context Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/microsoft/HeurAgenix/tree/dpo](https://github.com/microsoft/HeurAgenix/tree/dpo)  
 **领域**: LLM 对齐 / 数据选择 / 微调  
 **关键词**: 数据选择, holdout loss, in-context learning, 梯度重加权, SFT, DPO, SimPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/](https://papernotes.org/ICLR2026/llm_alignment/holdout-loss-based_data_selection_for_llm_finetuning_via_in-context_learning/)  
 
 ## 一句话总结
 用上下文学习（把 holdout 集当作 in-context 示例）来近似"某条样本训练后会带来的 holdout 损失"，从而无需参考模型、无需重训就能给每条微调样本打分并动态重加权梯度，让 SFT/DPO/SimPO 的对齐效果稳定提升、额外开销仅约 1.5%。

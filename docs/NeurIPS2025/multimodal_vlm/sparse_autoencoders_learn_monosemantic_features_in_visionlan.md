@@ -13,13 +13,17 @@ tags:
   - "模型引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.02821](https://arxiv.org/abs/2504.02821)  
 **代码**: [https://github.com/ExplainableML/sae-for-vlm](https://github.com/ExplainableML/sae-for-vlm)  
 **领域**: 多模态VLM  
-**关键词**: 稀疏自编码器, 单义性, CLIP, 可解释性, 模型引导
+**关键词**: 稀疏自编码器, 单义性, CLIP, 可解释性, 模型引导  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/](https://papernotes.org/NeurIPS2025/multimodal_vlm/sparse_autoencoders_learn_monosemantic_features_in_visionlan/)  
 
 ## 一句话总结
 

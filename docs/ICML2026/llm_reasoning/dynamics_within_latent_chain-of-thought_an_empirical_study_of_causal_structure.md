@@ -14,13 +14,17 @@ tags:
   - "CODI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics Within Latent Chain-of-Thought: An Empirical Study of Causal Structure
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08783](https://arxiv.org/abs/2602.08783)  
 **代码**: https://github.com/J1mL1/causal-latent-cot  
 **领域**: LLM推理 / 可解释性  
-**关键词**: 隐式思维链, 因果干预, do-intervention, 结构因果模型, Coconut, CODI
+**关键词**: 隐式思维链, 因果干预, do-intervention, 结构因果模型, Coconut, CODI  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/](https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/)  
 
 ## 一句话总结
 作者把 latent CoT 看作一个可干预的结构因果模型（SCM），对每个连续"思考步"做 step-wise `do`-intervention + 早停解码 + teacher-forced 读出，系统量化 Coconut/CODI 在数学和常识推理上的步级必要性、传播结构与轨迹叠加性，发现 latent step 并不是同质化的"加深"，而是高度异质、非局部路由、且输出层早承诺先于表示层承诺的结构化界面。

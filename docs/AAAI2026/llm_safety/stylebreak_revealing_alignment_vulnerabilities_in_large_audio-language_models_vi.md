@@ -13,13 +13,17 @@ tags:
   - "自适应策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleBreak: Revealing Alignment Vulnerabilities in Large Audio-Language Models via Style-Aware Audio Jailbreak
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10692](https://arxiv.org/abs/2511.10692)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: 音频越狱, 大型音频语言模型, 对齐鲁棒性, 语音风格攻击, 自适应策略
+**关键词**: 音频越狱, 大型音频语言模型, 对齐鲁棒性, 语音风格攻击, 自适应策略  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/](https://papernotes.org/AAAI2026/llm_safety/stylebreak_revealing_alignment_vulnerabilities_in_large_audio-language_models_vi/)  
 
 ## 一句话总结
 

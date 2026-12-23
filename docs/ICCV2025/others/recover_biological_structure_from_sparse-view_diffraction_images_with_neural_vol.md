@@ -12,6 +12,9 @@ tags:
   - "荧光衍射断层扫描"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recover Biological Structure from Sparse-View Diffraction Images with Neural Volumetric Prior
 
 **会议**: ICCV 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 其他/计算成像  
 **关键词**: 稀疏视角重建, 神经体积先验, 衍射光学, 折射率重建, 荧光衍射断层扫描  
+**网页版**: [https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/](https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/)  
 
 ## 一句话总结
 提出Neural Volumetric Prior (NVP)，通过融合显式3D特征网格与隐式MLP的混合神经表示，结合基于衍射光学的物理渲染方程，首次实现了从稀疏视角（仅6-7张荧光图像）对半透明生物样本3D折射率的高保真体积重建，所需图像数量减少约50倍、处理时间缩短3倍。

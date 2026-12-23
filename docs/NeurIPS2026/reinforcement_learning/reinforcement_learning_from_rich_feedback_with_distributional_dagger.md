@@ -12,6 +12,9 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning from Rich Feedback with Distributional DAgger
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=6ux7PyTXx9](https://openreview.net/forum?id=6ux7PyTXx9)  
 **代码**: [https://github.com/rishabh-1086/distIL](https://github.com/rishabh-1086/distIL)  
 **领域**: 强化学习  
-**关键词**: 强化学习, 模仿学习, DAgger, 自蒸馏, 信用分配
+**关键词**: 强化学习, 模仿学习, DAgger, 自蒸馏, 信用分配  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/](https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/)  
 
 ## 一句话总结
 针对传统 RLVR 标量奖励信用分配缺失以及已有自蒸馏目标（逆向 KL、JS 散度）缺乏单调提升保证的缺陷，本文提出分布级 DAgger 变体 DistIL，利用前向交叉熵与全局序列级未来信用分配，实现了理论单调策略提升、次线性遗憾界与显著的 Pass@N 收益。

@@ -13,13 +13,17 @@ tags:
   - "生成式压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GauMVC: Generative Decoupled Gaussian Representation for Human-centric Multi-view Video Compression
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_GauMVC_Generative_Decoupled_Gaussian_Representation_for_Human-centric_Multi-view_Video_Compression_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: 多视角视频压缩, 3D 高斯泼溅, SMPL 人体先验, 语义解耦, 生成式压缩
+**关键词**: 多视角视频压缩, 3D 高斯泼溅, SMPL 人体先验, 语义解耦, 生成式压缩  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/](https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/)  
 
 ## 一句话总结
 GauMVC 把"以人为中心的多视角视频"显式拆成静态背景和动态人体两部分——背景用一次性的 3D 高斯场表示，人体只用少量关键视角 + 每帧 SMPL 姿态参数来驱动一个个性化高斯化身，从而把压缩从"去除像素冗余"转成"传语义参数再生成画面"，在极低码率下仍能合成高保真的自由视点视频。

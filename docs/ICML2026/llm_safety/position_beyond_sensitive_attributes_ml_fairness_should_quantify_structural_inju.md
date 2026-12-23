@@ -13,13 +13,17 @@ tags:
   - "因果公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Beyond Sensitive Attributes, ML Fairness Should Quantify Structural Injustice via Social Determinants
 
 **会议**: ICML 2026  
 **arXiv**: [2508.08337](https://arxiv.org/abs/2508.08337)  
 **代码**: 无（立场论文）  
 **领域**: 安全  
-**关键词**: 算法公平、结构性不公、社会决定因素、敏感属性、因果公平
+**关键词**: 算法公平、结构性不公、社会决定因素、敏感属性、因果公平  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/](https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/)  
 
 ## 一句话总结
 这是一篇 ICML 立场论文：作者主张 ML 公平性研究不能只盯着 race/sex 这类"敏感属性"，而必须把"社会决定因素"（neighborhood、ADI、学校经费、医疗可及性等情境变量）也纳入审计，并用大学录取理论模型 + 美国人口普查数据 + 乳腺癌筛查半合成实验，证明只围绕敏感属性的缓解策略反而可能制造新的结构性不公。

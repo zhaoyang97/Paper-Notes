@@ -13,6 +13,9 @@ tags:
   - "运动纠缠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIFT: Self-Imagination Fine-Tuning for Physically Plausible Motion in Video Diffusion Models
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频生成  
 **关键词**: 视频扩散模型, 运动解耦, 自想象微调, 物理合理性, 运动纠缠  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/](https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/)  
 
 ## 一句话总结
 SIFT 提出自想象微调范式，抛弃真实视频输入、从纯高斯噪声出发让扩散模型仅凭 LLM 生成的文本提示"想象"并生成视频，结合双分类器运动感知判别监督和渐进式困难样本回放策略，在不依赖运动解耦标注数据的情况下，显著提升 Wan 和 CogVideoX 两个主干模型生成视频的物理合理性与运动解耦能力，VLM 和人类评估均一致优于 SFT 和 VideoREPA 等基线。

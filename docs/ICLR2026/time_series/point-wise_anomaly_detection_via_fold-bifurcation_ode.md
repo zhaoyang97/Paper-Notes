@@ -13,13 +13,17 @@ tags:
   - "临界转变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-wise Anomaly Detection via Fold-bifurcation ODE
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6dOGGKK0p6](https://openreview.net/forum?id=6dOGGKK0p6)  
 **代码**: 待确认  
 **领域**: 时间序列异常检测 / 动力系统  
-**关键词**: 点级异常检测, 折叠分岔, ODE, 应力信号, 临界转变
+**关键词**: 点级异常检测, 折叠分岔, ODE, 应力信号, 临界转变  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/](https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/)  
 
 ## 一句话总结
 FOLD 把时间序列异常检测重新表述为「追踪系统离临界转变还有多远」，从一个冻结的预测模型里抽取「敏感度+不确定性」应力信号，注入一个受折叠分岔启发的 ODE 演化出风险状态 $z(t)$，当 $z(t)$ 越过仅在正常数据上标定的阈值就判异常，全程无需异常标签、无需训练检测器，在 40 个 benchmark、对比 34 个 SOTA 时于严格的点级评测下取得最优平均排名。

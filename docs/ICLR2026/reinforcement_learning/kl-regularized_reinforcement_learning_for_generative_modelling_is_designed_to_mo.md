@@ -14,6 +14,9 @@ tags:
   - "奖励重标定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KL-Regularized Reinforcement Learning for Generative Modelling is Designed to Mode Collapse
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 生成式后训练  
 **关键词**: KL-regularized RL, 模式崩塌, 多样性, 变分推断, RLHF, 奖励重标定  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/](https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/)  
 
 ## 一句话总结
 本文从变分推断视角证明：KL 正则化 RL 的多样性崩塌不是优化算法的锅，而是目标分布本身被构造成了单峰——在常用超参下，即使完美求解全局最优，策略也注定只覆盖单个高奖励模式；据此提出仅改两行代码的 MARA（模式锚定奖励增广），让目标分布在所有高奖励区域均匀铺开。

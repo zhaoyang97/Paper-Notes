@@ -12,6 +12,9 @@ tags:
   - "人类偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=x1JYbqADOo](https://openreview.net/forum?id=x1JYbqADOo)  
 **代码**: [https://github.com/UniX-AI-Lab/WorldReasonBench/](https://github.com/UniX-AI-Lab/WorldReasonBench/)  
 **领域**: 视频生成  
-**关键词**: 视频生成评测, 世界模型, 状态演化推理, 过程感知验证, 人类偏好对齐
+**关键词**: 视频生成评测, 世界模型, 状态演化推理, 过程感知验证, 人类偏好对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/](https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/)  
 
 ## 一句话总结
 将视频生成评测重新形式化为「给定初始状态与动作的世界状态演化预测」，构建覆盖4大维度22个子类的双语/多模态基准 WorldReasonBench 与约6K专家偏好对的 WorldRewardBench，揭示出现有模型在视觉逼真度与物理/因果真实推理之间的巨大断层。

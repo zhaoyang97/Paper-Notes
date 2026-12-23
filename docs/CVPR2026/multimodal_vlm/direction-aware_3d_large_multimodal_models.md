@@ -13,13 +13,17 @@ tags:
   - "ScanNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direction-aware 3D Large Multimodal Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Direction-aware_3D_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/liuQuan98/PoseAlign3D  
 **领域**: 3D大模型 / 多模态VLM  
-**关键词**: 3D LMM, ego pose, 方向感知, 点云对齐, ScanNet
+**关键词**: 3D LMM, ego pose, 方向感知, 点云对齐, ScanNet  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/](https://papernotes.org/CVPR2026/multimodal_vlm/direction-aware_3d_large_multimodal_models/)  
 
 ## 一句话总结
 针对现有 3D 点云 benchmark「问了左右前后却没给 ego pose」导致方向问题本身无解的痛点，本文用 PoseRecover 从 RGB-D 视频外参里自动找回每个问题对应的相机位姿，再用 PoseAlign 直接把点云旋转平移到该位姿坐标系下喂给现成 3D LMM，只靠指令微调就把 ScanRefer mIoU 相对提升 30%、Scan2Cap 的 LLM-as-judge 准确率提升 11.7%。

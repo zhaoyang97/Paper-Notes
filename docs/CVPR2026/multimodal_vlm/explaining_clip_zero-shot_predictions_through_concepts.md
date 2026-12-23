@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining CLIP Zero-shot Predictions Through Concepts
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28211](https://arxiv.org/abs/2603.28211)  
 **代码**: [https://github.com/oonat/ezpc](https://github.com/oonat/ezpc)  
 **领域**: 信息检索  
-**关键词**: CLIP, 零样本分类, 概念瓶颈模型, 可解释性, 视觉语言模型
+**关键词**: CLIP, 零样本分类, 概念瓶颈模型, 可解释性, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/](https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/)  
 
 ## 一句话总结
 本文提出 EZPC，通过学习一个线性投影矩阵将 CLIP 的图像-文本嵌入映射到可解释的概念空间，在几乎不损失零样本分类精度的前提下（CIFAR-100/CUB/ImageNet-100 上 H-mean 仅差约 1%），为 CLIP 的预测提供基于人类可理解概念的忠实解释，且推理开销仅增加约 0.1ms。

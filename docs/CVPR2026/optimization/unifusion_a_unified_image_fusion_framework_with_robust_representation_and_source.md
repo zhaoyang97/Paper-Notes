@@ -13,13 +13,17 @@ tags:
   - "cross-task generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFusion: A Unified Image Fusion Framework with Robust Representation and Source-Aware Preservation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.14214](https://arxiv.org/abs/2603.14214)  
 **代码**: [dusongcheng/UniFusion](https://github.com/dusongcheng/UniFusion)  
 **领域**: 优化  
-**关键词**: unified image fusion, DINOv3, bilevel optimization, reconstruction alignment, cross-task generalization
+**关键词**: unified image fusion, DINOv3, bilevel optimization, reconstruction alignment, cross-task generalization  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/](https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对抗提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERA: Variational Inference Framework for Jailbreaking Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.22666](https://arxiv.org/abs/2506.22666)  
 **代码**: 无  
 **领域**: AI 安全, LLM 红队测试, 变分推断  
-**关键词**: 越狱攻击, 变分推断, 黑盒攻击, 红队测试, 对抗提示
+**关键词**: 越狱攻击, 变分推断, 黑盒攻击, 红队测试, 对抗提示  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/)  
 
 ## 一句话总结
 将黑盒 LLM 越狱攻击形式化为变分推断问题，训练小型攻击者 LLM 近似目标 LLM 的对抗提示后验分布，一次训练后可高效、多样地生成越狱提示，无需依赖人工模板。

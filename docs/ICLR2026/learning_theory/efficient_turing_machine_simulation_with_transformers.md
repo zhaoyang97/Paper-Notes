@@ -14,6 +14,9 @@ tags:
   - "多队列图灵机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Turing Machine Simulation with Transformers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无（纯理论论文）  
 **领域**: 学习理论 / Transformer 可表达性  
 **关键词**: 图灵完备性, 链式思维, 常数比特 Transformer, 稀疏注意力, 多队列图灵机  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/](https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/)  
 
 ## 一句话总结
 本文证明常数比特 Transformer 能在最优 $O(s(n))$ 上下文窗口下，仅用每步 $O(s(n)^c)$（$c$ 可任意小）的链式思维就模拟任意多带图灵机，把已有构造的 $\Omega(s(n))$ 每步开销几乎抹平，并指出固定几何偏移的稀疏注意力即足以支撑高效通用计算。

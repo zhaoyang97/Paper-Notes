@@ -12,13 +12,17 @@ tags:
   - "通用性类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Universality Classes of Equivariant Networks
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.02293](https://arxiv.org/abs/2506.02293)  
 **代码**: 暂无  
 **领域**: 深度学习理论 / 等变神经网络  
-**关键词**: 等变神经网络, 万有逼近, 分离能力, 对称群, 通用性类
+**关键词**: 等变神经网络, 万有逼近, 分离能力, 对称群, 通用性类  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/](https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightReasoner: Can Small Language Models Teach Large Language Models Reasoning?
 
 **会议**: ACL 2026  
 **arXiv**: [2510.07962](https://arxiv.org/abs/2510.07962)  
 **代码**: https://github.com/HKUDS/LightReasoner  
 **领域**: 模型压缩 / LLM 推理 / 高效微调  
-**关键词**: 小模型教师, 推理蒸馏, KL散度, 选择性微调, LoRA
+**关键词**: 小模型教师, 推理蒸馏, KL散度, 选择性微调, LoRA  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/](https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/)  
 
 ## 一句话总结
 LightReasoner 用较弱的 Amateur 模型和较强的 Expert 模型之间的 token 分布差异来自动找出高价值推理步骤，再只对这些步骤做对比式自蒸馏，使数学推理模型在接近或超过 SFT 的同时显著减少采样、训练时间和调参 token。

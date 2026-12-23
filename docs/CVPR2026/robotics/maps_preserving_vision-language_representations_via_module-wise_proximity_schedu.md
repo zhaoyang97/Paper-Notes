@@ -13,13 +13,17 @@ tags:
   - "逐模块调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better Vision-Language-Action Generalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MAPS_Preserving_Vision-Language_Representations_via_Module-Wise_Proximity_Scheduling_for_Better_CVPR_2026_paper.html)  
 **代码**: https://mapsvla.github.io （项目页）  
 **领域**: 机器人 / VLA 泛化  
-**关键词**: VLA、鲁棒微调、灾难性遗忘、投影正则、逐模块调度
+**关键词**: VLA、鲁棒微调、灾难性遗忘、投影正则、逐模块调度  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/](https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/)  
 
 ## 一句话总结
 针对 VLA 模型从 VLM 初始化后一微调就破坏预训练表示、丢失泛化能力的问题，MAPS 把鲁棒微调里的"全局邻近约束强度"改成一条沿"视觉编码器 → 语言层"线性衰减的逐模块调度——让视觉层牢牢贴住预训练几何先验、让面向动作的语言层自由适配，不加任何参数和数据，就在 SimplerEnv / CALVIN / LIBERO 及真机 Franka 上把 OOD 泛化最多提升 30%。

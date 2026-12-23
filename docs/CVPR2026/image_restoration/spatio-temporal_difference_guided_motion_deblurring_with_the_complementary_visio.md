@@ -13,13 +13,17 @@ tags:
   - "跨模态注意力融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Difference Guided Motion Deblurring with the Complementary Vision Sensor
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_Spatio-Temporal_Difference_Guided_Motion_Deblurring_with_the_Complementary_Vision_Sensor_CVPR_2026_paper.html)  
 **代码**: https://tmcDeblur.github.io/ （项目页）  
 **领域**: 图像恢复 / 运动去模糊  
-**关键词**: 运动去模糊, 互补视觉传感器, 时空差分, 递归精修, 跨模态注意力融合
+**关键词**: 运动去模糊, 互补视觉传感器, 时空差分, 递归精修, 跨模态注意力融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/](https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/)  
 
 ## 一句话总结
 针对 RGB 单帧去模糊本质病态、事件相机又会饱和且边缘/运动纠缠的问题，本文用天眸（Tianmouc）互补视觉传感器在单次 RGB 曝光内同步采到的高帧率空间差分（SD，编码结构边缘）与时间差分（TD，编码运动），设计了递归多分支网络 STGDNet 把 SD/TD 逐时序注入 RGB 特征空间做去模糊，并配套一套 DMD 数据制造管线生成真实对齐训练对，在合成 CVS 数据集和 100+ 真实极端运动场景上都取得 SOTA。

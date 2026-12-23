@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Prototype-based Reasoning with Inter-modal Semantic Mining for Interpretable Image Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_PRISM_Prototype-based_Reasoning_with_Inter-modal_Semantic_Mining_for_Interpretable_Image_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 可解释性 / 原型网络  
-**关键词**: 原型网络, 可解释图像识别, 信息瓶颈, CLIP, 跨模态对齐
+**关键词**: 原型网络, 可解释图像识别, 信息瓶颈, CLIP, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/](https://papernotes.org/CVPR2026/interpretability/prism_prototype-based_reasoning_with_inter-modal_semantic_mining_for_interpretab/)  
 
 ## 一句话总结
 PRISM 给传统纯视觉的原型网络（ProtoPNet 系列）补上一路语言监督：用 CLIP + 信息瓶颈做一张「文本条件下的归因图」当软标签，把视觉原型隐式锚到语义有意义的图像区域上，再加一个基于熵的空间紧凑约束让不同原型各管一块互不重叠，在 CUB / Stanford Dogs 细粒度分类上同时提升了精度和原型可解释性。

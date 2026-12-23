@@ -13,13 +13,17 @@ tags:
   - "超球空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Prototype Diffusion Learning for Open-set Supervised Anomaly Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20981](https://arxiv.org/abs/2502.20981)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 异常检测、开放集、Schrödinger桥、分布原型、超球空间
+**关键词**: 异常检测、开放集、Schrödinger桥、分布原型、超球空间  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/](https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/)  
 
 ## 一句话总结
 提出DPDL方法，通过学习多高斯分布原型并用Schrödinger桥将正常样本扩散映射到原型空间（同时推开异常样本），结合超球空间上的离散特征学习增强泛化性，在9个公开异常检测数据集上取得SOTA（如AITEX上超越AHL 5.0%、ELPV上超越8.7%）。

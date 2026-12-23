@@ -13,13 +13,17 @@ tags:
   - "表示空间分离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Bending for Large Language Model Safety
 
 **会议**: ACL 2025  
 **arXiv**: [2504.01550](https://arxiv.org/abs/2504.01550)  
 **代码**: [https://github.com/AIM-Intelligence/RepBend](https://github.com/AIM-Intelligence/RepBend)  
 **领域**: LLM/NLP  
-**关键词**: 表示工程, 激活转向, LLM安全, 越狱防御, 表示空间分离
+**关键词**: 表示工程, 激活转向, LLM安全, 越狱防御, 表示空间分离  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/](https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/)  
 
 ## 一句话总结
 提出 RepBend，将 activation steering 的核心思想（安全/不安全表示的向量差异）引入 LoRA 微调的损失函数设计，通过"弯曲"模型的表示空间使安全和不安全状态在潜在空间中远离彼此，在多种越狱攻击基准上实现高达 95% 的攻击成功率降低，且对模型通用能力影响极小。

@@ -13,12 +13,16 @@ tags:
   - "平滑奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSSR: Video Self-Supervised Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VideoSSR_Video_Self-Supervised_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/lcqysl/VideoSSR  
-**关键词**: 视频理解, RLVR, GRPO, 自监督, 平滑奖励
+**关键词**: 视频理解, RLVR, GRPO, 自监督, 平滑奖励  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/](https://papernotes.org/CVPR2026/self_supervised/videossr_video_self-supervised_reinforcement_learning/)  
 
 ## 一句话总结
 针对「强模型已被现有视频 RLVR 数据集喂饱、人工标注又太贵」的困境，VideoSSR 用三个可参数化调难度的视频自监督 pretext 任务（异常定位 / 物体计数 / 时序拼图）从原始视频自动造出带可验证答案的训练数据，再配上为每个任务定制的平滑奖励函数做 GRPO 训练，在 17 个 benchmark 上让 Qwen3-VL-8B 平均涨 5% 以上。

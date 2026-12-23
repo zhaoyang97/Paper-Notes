@@ -13,13 +13,17 @@ tags:
   - "基准构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illuminating Visual Identity in Universal Multimodal Embeddings
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Illuminating_Visual_Identity_in_Universal_Multimodal_Embeddings_CVPR_2026_paper.html)  
 **代码**: 论文称将开源 data / models / code（未给出 URL）  
 **领域**: 多模态VLM  
-**关键词**: 通用多模态嵌入, 视觉身份判别, 对比学习, 身份感知采样, 基准构建
+**关键词**: 通用多模态嵌入, 视觉身份判别, 对比学习, 身份感知采样, 基准构建  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/](https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/)  
 
 ## 一句话总结
 针对通用多模态嵌入（UME）一直忽视的"视觉身份判别"能力，本文把它形式化成 4 个元任务、造了一个 522K 样本的 MVEB 基准，再用一套"身份感知采样 + 统一对比损失"的简单框架联合训练，让 7B 模型在身份基准上拿到 78.8 的均分（大幅超越所有现有 UME），同时保持通用检索性能不掉。

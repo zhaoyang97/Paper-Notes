@@ -13,13 +13,17 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.16348](https://arxiv.org/abs/2505.16348)  
 **代码**: [https://github.com/Connoriginal/MEMENTO](https://github.com/Connoriginal/MEMENTO)  
 **领域**: 图学习  
-**关键词**: 个性化具身智能, 记忆利用, 情景记忆, 知识图谱, LLM Agent
+**关键词**: 个性化具身智能, 记忆利用, 情景记忆, 知识图谱, LLM Agent  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/](https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/)  
 
 ## 一句话总结
 本文通过 Memento 框架系统评估了 LLM 驱动具身智能体的记忆利用能力，发现现有 agent 能回忆简单物体语义但无法处理用户行为模式的序列信息，并提出了基于层次知识图谱的用户画像记忆模块来有效提升个性化辅助任务的表现。

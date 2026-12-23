@@ -13,13 +13,17 @@ tags:
   - "扰动筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PETRI: Learning Unified Cell Embeddings from Unpaired Modalities via Early-Fusion Joint Reconstruction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vu8YXDooG5](https://openreview.net/forum?id=Vu8YXDooG5)  
 **代码**: 待确认（作者承诺公开代码与脱敏 HepG2 数据集）  
 **领域**: 计算生物学 / 单细胞多模态表示学习  
-**关键词**: 单细胞、多模态、早融合、掩码联合重建、扰动筛选
+**关键词**: 单细胞、多模态、早融合、掩码联合重建、扰动筛选  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/](https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/)  
 
 ## 一句话总结
 PETRI 把扰动相同的一批细胞当成一篇"多模态文档"，用早融合 Transformer 对掩码后的图像与转录组做联合重建，无需细胞级配对就能学到统一的细胞嵌入，在恢复已知基因关系上显著超过单模态与晚融合基线。

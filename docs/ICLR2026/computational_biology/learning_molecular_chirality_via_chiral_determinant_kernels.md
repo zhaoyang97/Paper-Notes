@@ -13,6 +13,9 @@ tags:
   - "SE(3)不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Molecular Chirality via Chiral Determinant Kernels
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物  
 **关键词**: 分子手性, 手性行列式核, 等变图神经网络, 轴向手性, SE(3)不变性  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/](https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/)  
 
 ## 一句话总结
 提出手性行列式核(ChiDeK)来编码 SE(3) 不变的手性矩阵，首次在 GNN 框架中统一处理中心手性和轴向手性，结合交叉注意力传播立体化学信息，在新构建的轴向手性基准上准确率提升 >7%。

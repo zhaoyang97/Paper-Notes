@@ -14,13 +14,17 @@ tags:
   - "多项式层级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Machine Learning Advantages Beyond Hardness of Evaluation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=on2lie43Kl](https://openreview.net/forum?id=on2lie43Kl)  
 **代码**: 无（纯理论论文）  
 **领域**: 学习理论 / 量子机器学习 / 计算复杂度  
-**关键词**: 量子机器学习, PAC 学习, 学习分离, BQP, 多项式层级
+**关键词**: 量子机器学习, PAC 学习, 学习分离, BQP, 多项式层级  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/](https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/)  
 
 ## 一句话总结
 本文首次证明：对于由量子函数（BQP-complete）标注的数据，即便不要求模型去"评估"新样本、只要求"识别"出标注函数本身，经典算法也做不到——除非 $\mathsf{BQP}$ 落在多项式层级的低层（一个被普遍认为不成立的塌缩），从而把量子机器学习的优势从"评估难"推进到"学习过程本身难"。

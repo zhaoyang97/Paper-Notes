@@ -13,13 +13,17 @@ tags:
   - "高亮检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualGround: Structured Phrase and Sentence-Level Temporal Grounding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20244](https://arxiv.org/abs/2510.20244)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频时间定位, 短语级语义, 双分支架构, 注意力解耦, 高亮检测
+**关键词**: 视频时间定位, 短语级语义, 双分支架构, 注意力解耦, 高亮检测  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/](https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/)  
 
 ## 一句话总结
 本文发现现有视频时间定位模型过度依赖 [EOS] token 的全局句子语义而忽略词级信号，提出 DualGround 双分支架构，通过句子级路径（自适应交叉注意力）和短语级路径（循环短语生成+Slot Attention）显式分离全局和局部语义，在 QVHighlights 和 Charades-STA 上实现 SOTA。

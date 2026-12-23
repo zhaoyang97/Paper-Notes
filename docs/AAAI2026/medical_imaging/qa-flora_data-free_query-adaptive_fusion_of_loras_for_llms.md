@@ -13,13 +13,17 @@ tags:
   - "多领域适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # qa-FLoRA: Data-free Query-Adaptive Fusion of LoRAs for LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11366](https://arxiv.org/abs/2512.11366)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: LoRA融合, 查询自适应, 无需训练, KL散度, 多领域适配
+**关键词**: LoRA融合, 查询自适应, 无需训练, KL散度, 多领域适配  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/](https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/)  
 
 ## 一句话总结
 

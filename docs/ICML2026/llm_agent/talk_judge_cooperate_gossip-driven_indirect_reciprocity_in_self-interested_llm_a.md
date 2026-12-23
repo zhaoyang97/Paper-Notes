@@ -13,13 +13,17 @@ tags:
   - "自利 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested LLM Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07777](https://arxiv.org/abs/2602.07777)  
 **代码**: https://github.com/shuhui-zhu/ALIGN  
 **领域**: 多智能体 / LLM Agent / 合作博弈  
-**关键词**: 间接互惠, 八卦协议, 多智能体合作, 声誉机制, 自利 LLM
+**关键词**: 间接互惠, 八卦协议, 多智能体合作, 声誉机制, 自利 LLM  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/](https://papernotes.org/ICML2026/llm_agent/talk_judge_cooperate_gossip-driven_indirect_reciprocity_in_self-interested_llm_a/)  
 
 ## 一句话总结
 本文提出 ALIGN，让一群完全自利、去中心化的 LLM 智能体通过五档语气的公开"八卦"消息互相评价、形成声誉、惩罚背叛，从而在无中心监管的捐赠博弈、投资博弈和电商市场中稳定地建立间接互惠合作，并发现推理型 LLM 比 chat 型 LLM 更能按博弈论激励"该合作时才合作"。

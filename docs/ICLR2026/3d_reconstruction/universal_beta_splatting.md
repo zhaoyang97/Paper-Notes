@@ -7,6 +7,9 @@ tags:
   - "重建与渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Beta Splatting
 
 - **会议**: ICLR 2026
@@ -14,6 +17,7 @@ tags:
 - **代码**: [项目页面](https://rongliu-leo.github.io/universal-beta-splatting/)
 - **领域**: 3D 视觉 / 神经渲染
 - **关键词**: 3D Gaussian Splatting, Beta Kernel, N-Dimensional, View-Dependent, Dynamic Scene, Real-Time Rendering
+- **网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/universal_beta_splatting/)
 
 ## 一句话总结
 

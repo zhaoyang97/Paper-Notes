@@ -13,12 +13,16 @@ tags:
   - "视觉分词器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Latent Distribution Perspective on Evaluating and Improving Latent Generative Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.24088](https://arxiv.org/abs/2609.24088)  
 **领域**: 图像生成  
-**关键词**: 潜在生成模型, 潜在分布偏移, 生成感知重建, 解码器适配, 视觉分词器
+**关键词**: 潜在生成模型, 潜在分布偏移, 生成感知重建, 解码器适配, 视觉分词器  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/](https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/)  
 
 ## 一句话总结
 本文从“编码器潜变量与生成器潜变量的分布偏移”出发，提出生成感知重建（GAR）轨迹以将诊断指标 GAR-FID 与真实生成质量 gFID 高度对齐（跨 13 种 VAE 与 SiT-B/XL 混合评测 SRCC 达 0.94–0.99），并利用中间噪声阶段的成对监督微调解码器，在零额外推理开销下将 1-NFE iMF-XL/2 的 ImageNet 256×256 gFID 从 1.72 降至 1.50。

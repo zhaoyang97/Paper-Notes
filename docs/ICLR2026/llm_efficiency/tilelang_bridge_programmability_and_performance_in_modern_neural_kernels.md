@@ -13,13 +13,17 @@ tags:
   - "自动调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TileLang：在现代神经网络算子中架起可编程性与性能的桥梁
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jb1WkNSfUB](https://openreview.net/forum?id=Jb1WkNSfUB)  
 **代码**: https://github.com/tile-ai/tilelang (有)  
 **领域**: LLM效率  
-**关键词**: GPU算子, 编译器DSL, Tile抽象, 数据流图, 自动调度
+**关键词**: GPU算子, 编译器DSL, Tile抽象, 数据流图, 自动调度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/](https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/)  
 
 ## 一句话总结
 TileLang 提出一个以「tile」为一等公民的可编程 GPU 算子语言，把内存放置、数据搬运、并行划分等底层旋钮显式暴露给开发者，再用统一的融合 tile 级数据流图（FTG）配合「tile 推荐 + tile 推断」两阶段自动补全，用不到 70 行 Python 写出接近手写 CUDA 性能的算子，相比 Triton 在 H100 上平均加速 3.02×、AMD 上 2.65×。

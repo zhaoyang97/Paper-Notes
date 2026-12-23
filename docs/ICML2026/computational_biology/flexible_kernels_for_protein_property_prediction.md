@@ -13,6 +13,9 @@ tags:
   - "结构条件核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexible Kernels for Protein Property Prediction
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/generatebio/lock_gp  
 **领域**: 计算生物学 / 蛋白质性质预测 / 高斯过程  
 **关键词**: 高斯过程, 序列核, 替换矩阵, 局部线性, 结构条件核  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/](https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/)  
 
 ## 一句话总结
 本文为蛋白质序列设计了一族"灵活核"（LOCK / CLOCK），把进化替换矩阵（BLOSUM）的生物物理先验和"性质对突变近似可加"的局部线性假设直接编进高斯过程核里，在数据稀缺的蛋白质性质预测上常常打败依赖大模型 embedding 的复杂方法，并且能零样本吸收结构基础模型的信息做多任务学习。

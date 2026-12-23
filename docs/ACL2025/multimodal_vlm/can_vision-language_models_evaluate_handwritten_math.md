@@ -13,13 +13,17 @@ tags:
   - "VLM基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Vision-Language Models Evaluate Handwritten Math?
 
 **会议**: ACL 2025  
 **arXiv**: [2501.07244](https://arxiv.org/abs/2501.07244)  
 **代码**: [AI4Bharat/FERMAT](https://github.com/AI4Bharat/FERMAT)  
 **领域**: 多模态VLM  
-**关键词**: 手写数学评估, 错误检测, 错误定位, 错误纠正, VLM基准
+**关键词**: 手写数学评估, 错误检测, 错误定位, 错误纠正, VLM基准  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/](https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/)  
 
 ## 一句话总结
 本文提出FERMAT基准，通过609道人工策划的7-12年级数学题及其2200+份手写错误解答（覆盖计算、概念、符号、格式四类错误），系统评估9个VLM在手写数学内容的错误检测、定位和纠正能力，发现Gemini-1.5-Pro达到最高纠错率77%，但所有模型在处理手写内容时仍面临显著挑战。

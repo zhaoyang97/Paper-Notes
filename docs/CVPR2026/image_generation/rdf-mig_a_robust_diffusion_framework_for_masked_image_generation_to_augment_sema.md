@@ -13,13 +13,17 @@ tags:
   - "变化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDF-MIG: A Robust Diffusion Framework for Masked Image Generation to Augment Semantic Segmentation and Change Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_RDF-MIG_A_Robust_Diffusion_Framework_for_Masked_Image_Generation_to_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / 遥感数据增广  
-**关键词**: 掩码图像生成, 鲁棒扩散损失, 相关熵, 多光谱遥感, 变化检测
+**关键词**: 掩码图像生成, 鲁棒扩散损失, 相关熵, 多光谱遥感, 变化检测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/](https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/)  
 
 ## 一句话总结
 针对遥感里语义分割（SS）与变化检测（CD）标注稀缺、且现有生成方法各管一摊、不支持多光谱、对噪声样本不鲁棒的问题，本文提出 RDF-MIG：用特征压缩融合（FCF）把多光谱图像与掩码塞进一个三通道张量做联合扩散生成，同时用基于相关熵的 MCRD 鲁棒损失加 MSE 一致性校准来抑制重尾噪声，从而一套框架同时为 SS 和 CD 合成对齐的图像-掩码对并提升下游性能。

@@ -13,13 +13,17 @@ tags:
   - "样本可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refining Context-Entangled Content Segmentation via Curriculum Selection and Anti-Curriculum Promotion
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01183](https://arxiv.org/abs/2602.01183)  
 **代码**: https://github.com/ChunmingHe/CurriSeg  
 **领域**: 图像分割 / 伪装目标检测 / 课程学习  
-**关键词**: 伪装目标分割, 课程学习, 反课程学习, 频域微调, 样本可靠性
+**关键词**: 伪装目标分割, 课程学习, 反课程学习, 频域微调, 样本可靠性  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/](https://papernotes.org/ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant/)  
 
 ## 一句话总结
 CurriSeg 不动分割网络结构，只换训练计划：先用"时间损失统计 + 像素熵加权"的稳健课程把模型推到稳态，再用反课程的"频谱失明"微调（砍掉高频迫使模型读结构语义），就让 FEDER / FSEL / RUN 在 CHAMELEON / CAMO / COD10K / NC4K 等伪装/息肉分割基准上稳定涨 2–4%，零额外参数、训练时间还更短。

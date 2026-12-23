@@ -14,6 +14,9 @@ tags:
   - "噪声鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listen Like a Teacher: Mitigating Whisper Hallucinations using Adaptive Layer Attention and Knowledge Distillation
 
 **会议**: AAAI2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 幻觉检测  
 **关键词**: 语音识别, Whisper, 幻觉消除, 自适应层注意力, 知识蒸馏, 噪声鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/](https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/)  
 
 ## 一句话总结
 

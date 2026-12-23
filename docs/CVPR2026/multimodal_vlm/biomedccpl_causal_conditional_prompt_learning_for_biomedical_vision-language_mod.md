@@ -13,6 +13,9 @@ tags:
   - "front-door 调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiomedCCPL: Causal Conditional Prompt Learning for Biomedical Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/burgers0708/BiomedCCPL  
 **领域**: 多模态VLM  
 **关键词**: 提示学习, 因果推理, 生物医学VLM, 未见类泛化, front-door 调整  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/](https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/)  
 
 ## 一句话总结
 针对生物医学 VLM 在「同一数据集内未见类」上泛化差的问题，BiomedCCPL 用 VGAP 模块从多尺度自适应视觉原型动态生成图像条件提示、再用 SCD 模块按 front-door 准则把提示拆成因果/非因果双通路做去混淆，在 11 个数据集 9 种模态上把 Base-to-Novel 的平均 HM 从 73.53% 提到 79.98%（+6.45%）。

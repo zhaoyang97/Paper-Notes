@@ -13,13 +13,17 @@ tags:
   - "SAW"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Data Organization for Enhanced LLM Training
 
 **会议**: ACL2026  
 **arXiv**: [2605.30334](https://arxiv.org/abs/2605.30334)  
 **代码**: 无  
 **领域**: LLM预训练 / 数据组织  
-**关键词**: 数据排序, 课程学习, 预训练效率, STR, SAW
+**关键词**: 数据排序, 课程学习, 预训练效率, STR, SAW  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/](https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/)  
 
 ## 一句话总结
 这篇论文系统研究 LLM 训练中“样本出现顺序”的影响，复用已有样本级质量/难度分数，提出边界强化、循环复习、连续课程和局部多样性四条数据组织原则，并用 STR 与 SAW 在预训练和 SFT 中稳定提升性能。

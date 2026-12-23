@@ -13,6 +13,9 @@ tags:
   - "ReLU网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Recovery Guarantee for Sparse Neural Networks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/voilalab/MLP-IHT](https://github.com/voilalab/MLP-IHT)  
 **领域**: 模型压缩 / 理论  
 **关键词**: 稀疏神经网络, 压缩感知, 迭代硬阈值, 凸重构, ReLU网络  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/](https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/)  
 
 ## 一句话总结
 证明了 ReLU 神经网络的首个稀疏恢复保证：对两层标量输出网络，当训练数据为高斯随机采样时，基于凸重构的迭代硬阈值 (IHT) 算法可精确恢复稀疏网络权重，且内存需求仅与非零权重数线性增长。

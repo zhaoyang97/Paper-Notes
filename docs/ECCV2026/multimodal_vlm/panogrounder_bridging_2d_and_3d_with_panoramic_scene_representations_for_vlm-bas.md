@@ -13,13 +13,17 @@ tags:
   - "跨视聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.20907](https://arxiv.org/abs/2512.20907)  ⚠️ 疑似占位/未来日期（2025-12），以原文为准  
 **项目页**: https://choiseongho-h.github.io/PanoGrounder  
 **领域**: 多模态VLM / 3D视觉grounding  
-**关键词**: 3D视觉grounding, 全景表示, 2D-3D桥接, VLM, 跨视聚合
+**关键词**: 3D视觉grounding, 全景表示, 2D-3D桥接, VLM, 跨视聚合  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/](https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/)  
 
 ## 一句话总结
 用「全景渲染图」当作 2D 和 3D 之间的中间表示，让预训练的 2D VLM（CogVLM-17B）在一张 360° 全景图上直接输出 2D 框，再把多视角预测提升融合成 3D 框，从而把 2D VLM 的强语言推理能力搬到 3D visual grounding 上，在 ScanRefer 和 Nr3D 上取得 SOTA 并对未见场景/改写文本泛化良好。

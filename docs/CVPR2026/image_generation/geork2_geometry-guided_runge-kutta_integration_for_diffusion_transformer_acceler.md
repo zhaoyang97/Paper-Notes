@@ -13,6 +13,9 @@ tags:
   - "免训练采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRK2: Geometry-Guided Runge-Kutta Integration for Diffusion Transformer Acceleration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型  
 **关键词**: 扩散加速, Diffusion Transformer, 黎曼流形, Runge-Kutta积分, 免训练采样  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/](https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/)  
 
 ## 一句话总结
 GeoRK2 把扩散 Transformer 的少步采样重新建模为「在特征协方差诱导的黎曼流形上做二阶 Runge-Kutta 积分」，用免训练、即插即用的「预测-校正」模块替换原采样器的数值更新，在 ImageNet/FLUX/HunyuanVideo 上实现 4–5× 加速且 FID 几乎不掉（ΔFID≈0.81）。

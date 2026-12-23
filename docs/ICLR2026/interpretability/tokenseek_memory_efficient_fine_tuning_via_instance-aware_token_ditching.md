@@ -13,13 +13,17 @@ tags:
   - "PEFT兼容"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19739](https://arxiv.org/abs/2601.19739)  
 **代码**: [https://runjia.tech/iclr_tokenseek（项目主页）](https://runjia.tech/iclr_tokenseek（项目主页）)  
 **领域**: 可解释性  
-**关键词**: 内存高效微调, Token剪枝, 实例感知, 激活内存优化, PEFT兼容
+**关键词**: 内存高效微调, Token剪枝, 实例感知, 激活内存优化, PEFT兼容  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/](https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/)  
 
 ## 一句话总结
 提出 TokenSeek，一个通用的 Transformer 微调内存优化插件，通过结合上下文注意力信息和梯度信息进行实例级 token 重要性评估，仅保留 10% 高价值 token 参与梯度更新，实现最高 65.7% 内存节省且性能持平甚至超越全 token 微调。

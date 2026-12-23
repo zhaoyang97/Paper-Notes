@@ -13,13 +13,17 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAC-Opt: Semantic Anchors for Iterative Correction in Optimization Modeling
 
 **会议**: ICML2026  
 **arXiv**: [2510.05115](https://arxiv.org/abs/2510.05115)  
 **代码**: https://github.com/Forrest-Stone/SAC-Opt  
 **领域**: 代码智能 / LLM 优化建模 / 自一致性修正  
-**关键词**: 优化建模, 语义锚点, 反向修正, Solver 代码生成, LLM Agent
+**关键词**: 优化建模, 语义锚点, 反向修正, Solver 代码生成, LLM Agent  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/](https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/)  
 
 ## 一句话总结
 SAC-Opt 把 LLM 生成的优化求解器代码再"反向翻译"回结构化语义锚点（约束与目标），与原始问题描述的锚点逐条比对，只重写不一致的那条约束/目标并迭代到全部对齐，在 7 个公开数据集上平均提升 7.7%、ComplexLP 上提升 21.9%。

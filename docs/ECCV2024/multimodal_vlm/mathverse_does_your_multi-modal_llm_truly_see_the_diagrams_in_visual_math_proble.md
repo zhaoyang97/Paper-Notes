@@ -13,13 +13,17 @@ tags:
   - "文本冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.14624](https://arxiv.org/abs/2403.14624)  
 **代码**: [Project Page](https://mathverse-cuhk.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 视觉数学推理, 多模态评测基准, 图表理解, CoT评估, 文本冗余
+**关键词**: 视觉数学推理, 多模态评测基准, 图表理解, CoT评估, 文本冗余  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)  
 
 ## 一句话总结
 

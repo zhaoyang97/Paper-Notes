@@ -13,13 +13,17 @@ tags:
   - "风格过拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleStudio: Text-Driven Style Transfer with Selective Control of Style Elements
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.08503](https://arxiv.org/abs/2412.08503)  
 **代码**: [项目页面](https://stylestudio-official.github.io/)  
 **领域**: 图像生成 / 风格迁移  
-**关键词**: 文本驱动风格迁移, AdaIN, 分类器引导, 布局稳定, 风格过拟合
+**关键词**: 文本驱动风格迁移, AdaIN, 分类器引导, 布局稳定, 风格过拟合  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/](https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/)  
 
 ## 一句话总结
 

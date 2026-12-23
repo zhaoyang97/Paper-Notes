@@ -13,13 +13,17 @@ tags:
   - "神经坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Batch Pruning by Activation Stability
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TUADW7db5n](https://openreview.net/forum?id=TUADW7db5n)  
 **代码**: https://github.com/mustakinalam/Batch-Pruning-by-Activation-Stability  
 **领域**: 模型压缩 / 高效训练  
-**关键词**: 数据剪枝, 激活稳定性, 动态批剪枝, 训练加速, 神经坍缩
+**关键词**: 数据剪枝, 激活稳定性, 动态批剪枝, 训练加速, 神经坍缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/](https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/)  
 
 ## 一句话总结
 提出 B-PAS——在训练过程中监控每个 batch 跨 epoch 的 ReLU 激活方差变化，把"激活已经稳定下来、不再贡献有效学习"的整批数据动态丢掉，在 ResNet/CvT/GPT-2 上最多省掉 57% 的训练数据和 61% 的 GPU 节点小时，且精度不降反略升。

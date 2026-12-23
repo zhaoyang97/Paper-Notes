@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Taxonomies: How Property Induction Develops in Language Model Pre-training
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.15836](https://arxiv.org/abs/2610.15836)  
 **OpenReview**: [https://openreview.net/forum?id=m5TLPK0U7O](https://openreview.net/forum?id=m5TLPK0U7O)  
 **领域**: 预训练  
-**关键词**: 属性归纳, 潜在分类体系, 预训练动态, 表征几何, 上下文学习
+**关键词**: 属性归纳, 潜在分类体系, 预训练动态, 表征几何, 上下文学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/](https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/)  
 
 ## 一句话总结
 本文通过将完全可控的伪词分层分类体系注入 Pythia 和 OLMo 2（70M 至 7B）的持续预训练流，证明仅凭下一词元预测目标即可涌现出符合潜在类别结构的属性归纳能力，并揭示了其表征可恢复性、随模型规模增大反而减弱的记忆-压缩权衡，以及权重与上下文分类体系的交互规律。

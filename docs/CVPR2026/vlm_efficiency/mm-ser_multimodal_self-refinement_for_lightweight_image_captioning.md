@@ -13,13 +13,17 @@ tags:
   - "视觉特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-SeR: Multimodal Self-Refinement for Lightweight Image Captioning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MM-SeR_Multimodal_Self-Refinement_for_Lightweight_Image_Captioning_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 图像描述 / 边缘部署  
-**关键词**: 轻量图像描述, 自我精炼, 多模态, 端侧部署, 视觉特征
+**关键词**: 轻量图像描述, 自我精炼, 多模态, 端侧部署, 视觉特征  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/](https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/)  
 
 ## 一句话总结
 作者先发现把 MLLM 里的 7B 语言模型换成 125M 的 OPT 也能在事实性图像描述上逼近大模型，再提出多模态自我精炼框架 MM-SeR——让这个轻量模型先生成粗描述、再用粗描述引导提取更细的视觉特征做二次精炼，在单句/详细描述乃至长视频问答上都拿到接近大模型的效果，同时参数省 93%、推理时间省 97%。

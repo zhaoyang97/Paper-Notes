@@ -12,13 +12,17 @@ tags:
   - "多跳推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LegalAgentBench: Evaluating LLM Agents in Legal Domain
 
 **会议**: ACL2025  
 **arXiv**: [2412.17259](https://arxiv.org/abs/2412.17259)  
 **代码**: [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 法律领域, benchmark, 工具调用, 多跳推理
+**关键词**: LLM Agent, 法律领域, benchmark, 工具调用, 多跳推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/](https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/)  
 
 ## 一句话总结
 提出 LegalAgentBench，一个面向中国法律领域的 LLM Agent 综合评测基准，包含 17 个真实语料库、37 个工具和 300 个覆盖多跳推理与写作的任务，通过关键词匹配和过程进度率实现细粒度评估。

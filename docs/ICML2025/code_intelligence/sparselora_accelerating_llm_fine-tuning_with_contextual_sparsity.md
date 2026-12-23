@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseLoRA: Accelerating LLM Fine-Tuning with Contextual Sparsity
 
 **会议**: ICML2025  
 **arXiv**: [2506.16500](https://arxiv.org/abs/2506.16500)  
 **代码**: [https://z-lab.ai/projects/sparselora](https://z-lab.ai/projects/sparselora)  
 **领域**: 代码智能  
-**关键词**: LoRA, 上下文稀疏性, SVD稀疏估计器, 微调加速, 参数高效微调
+**关键词**: LoRA, 上下文稀疏性, SVD稀疏估计器, 微调加速, 参数高效微调  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/](https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/)  
 
 ## 一句话总结
 

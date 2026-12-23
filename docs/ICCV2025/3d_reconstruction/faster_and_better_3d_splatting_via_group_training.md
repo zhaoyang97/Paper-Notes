@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster and Better 3D Splatting via Group Training
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.07608](https://arxiv.org/abs/2412.07608)  
 **代码**: [项目页面](https://chengbo-wang.github.io/3DGS-with-Group-Training/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 训练加速, Group Training, 基于透明度的采样, 新视角合成
+**关键词**: 3D高斯泼溅, 训练加速, Group Training, 基于透明度的采样, 新视角合成  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/](https://papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/)  
 
 ## 一句话总结
 

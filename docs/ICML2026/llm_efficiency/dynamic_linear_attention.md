@@ -13,13 +13,17 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Linear Attention
 
 **会议**: ICML2026  
 **arXiv**: [2606.10650](https://arxiv.org/abs/2606.10650)  
 **代码**: 待确认  
 **领域**: LLM效率 / 线性注意力 / 长上下文建模  
-**关键词**: 线性注意力, 多状态记忆, 动态状态合并, 容量受限缓存, 长上下文
+**关键词**: 线性注意力, 多状态记忆, 动态状态合并, 容量受限缓存, 长上下文  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/](https://papernotes.org/ICML2026/llm_efficiency/dynamic_linear_attention/)  
 
 ## 一句话总结
 针对现有"多状态线性注意力"用固定规则合并记忆、会把关键 token 过早压进粗摘要并累积误差的问题，DLA 提出一套**信息感知 + 容量受限**的动态记忆框架：用一个轻量的"状态信息分数"按 token 级信息变化自适应地决定何时新建/合并记忆状态，并用固定大小的时序缓存压住状态膨胀，在 16 个数据集上稳定超过 SOTA 的 Log-Linear Attention，且 DLA 版 Mamba-2 能逼平同参数量的全注意力 Transformer。

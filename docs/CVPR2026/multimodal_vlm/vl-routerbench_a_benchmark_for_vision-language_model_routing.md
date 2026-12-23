@@ -13,13 +13,17 @@ tags:
   - "多模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-RouterBench: A Benchmark for Vision-Language Model Routing
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.23562](https://arxiv.org/abs/2512.23562)  
 **代码**: [https://github.com/VL-RouterBench](https://github.com/VL-RouterBench)  
 **领域**: 多模态VLM  
-**关键词**: 模型路由, VLM, benchmark, 效率-质量权衡, 多模型选择
+**关键词**: 模型路由, VLM, benchmark, 效率-质量权衡, 多模型选择  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/](https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/)  
 
 ## 一句话总结
 提出VL-RouterBench，首个面向视觉-语言模型的系统性路由基准，涵盖14个数据集、17个候选模型和519,180个样本-模型对，评估10种路由方法，并发现当前最优路由器与理想Oracle之间仍存在显著差距。

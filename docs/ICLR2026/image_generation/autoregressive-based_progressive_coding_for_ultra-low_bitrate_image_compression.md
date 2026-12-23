@@ -13,13 +13,17 @@ tags:
   - "无损熵编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive-based Progressive Coding for Ultra-Low Bitrate Image Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FXu4G5T5QZ](https://openreview.net/forum?id=FXu4G5T5QZ)  
 **代码**: https://github.com/Joanna-0421/ARPC  
 **领域**: 图像压缩 / 图像恢复 / 视觉自回归  
-**关键词**: 超低比特率压缩, 视觉自回归(VAR), 渐进式编码, 残差量化, 无损熵编码
+**关键词**: 超低比特率压缩, 视觉自回归(VAR), 渐进式编码, 残差量化, 无损熵编码  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/](https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/)  
 
 ## 一句话总结
 ARPC 把视觉自回归模型 VAR 的「下一尺度预测」拿来做超低比特率图像压缩：编码端用多尺度残差量化器把图像拆成 K 套从粗到细的离散 token，只传前 k 套、其余由 VAR 自回归生成补齐，从而单模型就能连续调码率；再用 VAR 当概率估计器做无损算术编码、用分组掩码量化器进一步省比特，在 <0.05 bpp 下感知质量超过 13 个扩散/token 基线，解码还快 2∼6×。

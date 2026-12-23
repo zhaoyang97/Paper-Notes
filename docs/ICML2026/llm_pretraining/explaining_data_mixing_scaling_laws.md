@@ -13,13 +13,17 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Data Mixing Scaling Laws
 
 **会议**: ICML2026  
 **arXiv**: [2606.08167](https://arxiv.org/abs/2606.08167)  
 **代码**: https://github.com/meiqwq/Explaining-Data-Mixing-Scaling-Laws  
 **领域**: LLM预训练 / 数据配比 / 缩放定律  
-**关键词**: 数据混合, 缩放定律, 容量竞争, 量化模型, 双层优化
+**关键词**: 数据混合, 缩放定律, 容量竞争, 量化模型, 双层优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/](https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/)  
 
 ## 一句话总结
 这篇论文给"多领域数据配比缩放定律"补上了一直缺失的理论解释：把单领域缩放定律的两套经典理论（量化模型、投影线性回归模型）扩展到多领域，提出"共享头部、不相交尾部"的分布假设，识别出支配各领域 loss 的两个机制——**容量竞争**（有限模型容量被各领域的专用技能争夺，把所有领域 loss 全局耦合）和**数据量噪声**（越难学的领域 loss 降得越慢，使最优配比向难学领域倾斜），由此得到的模型不仅拟合误差更低、用的参数更少，还能跨尺度外推、用小模型拟合的参数预测大模型上的最优配比。

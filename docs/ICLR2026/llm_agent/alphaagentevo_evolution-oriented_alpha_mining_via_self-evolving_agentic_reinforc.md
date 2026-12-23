@@ -14,6 +14,9 @@ tags:
   - "多轮工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 量化金融 / Agentic RL  
 **关键词**: 量化选股因子挖掘, 自进化智能体, Agentic RL, GRPO, 分层奖励, 多轮工具调用  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/](https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/)  
 
 ## 一句话总结
 把量化"挖因子"从脆弱的"搜索—回测—重启"循环，重写成一条**连续进化轨迹**：用一个 4B 的 LLM 智能体，在多轮工具调用中由分层奖励引导自我探索，学会长程规划和反思，最终用 4B 参数就超过用 GPT-5-mini / DeepSeek-R1 驱动的因子进化方法。

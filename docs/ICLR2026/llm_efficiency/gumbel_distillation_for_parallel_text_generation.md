@@ -13,6 +13,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gumbel Distillation for Parallel Text Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理加速 / 并行解码 / 知识蒸馏  
 **关键词**: 并行解码, 掩码扩散语言模型, 多 token 预测, Gumbel-Max, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/](https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/)  
 
 ## 一句话总结
 用 Gumbel-Max 把自回归教师的"采样随机性"外化成一段确定性的 Gumbel 噪声"蓝图"，让并行学生模型只需学一个有监督的"噪声→文本"映射，从而把难以建模的联合分布问题降维成简单回归，显著缩小并行解码与自回归之间的质量差距。

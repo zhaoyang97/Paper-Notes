@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Video and Body-worn IMU Autoencoder for Egocentric Action Recognition
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.06628](https://arxiv.org/abs/2407.06628)  
 **代码**: 无  
 **领域**: 视频理解 / 动作识别  
-**关键词**: 第一人称动作识别, 惯性测量单元 (IMU), 多模态掩码自编码器, 图神经网络, 自监督学习
+**关键词**: 第一人称动作识别, 惯性测量单元 (IMU), 多模态掩码自编码器, 图神经网络, 自监督学习  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "CUDA内核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: spherelab.ai/poetx （项目主页）  
 **领域**: LLM预训练 / LLM效率  
 **关键词**: 内存高效训练, 正交等价变换, 谱保持, 稀疏训练, CUDA内核  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/](https://papernotes.org/ICML2026/llm_pretraining/poet-x_memory-efficient_llm_training_by_scaling_orthogonal_transformation/)  
 
 ## 一句话总结
 POET-X 把训练稳定但又慢又费显存的 POET（正交等价变换、谱保持优化器）做了一整套系统级提速降存：通过输入中心化重构、置换内核加速、块对角批并行、半存储 CNP 与 Triton 融合，相比原版 POET 实现 3× 显存下降、8× 速度提升，让单张 H100 就能预训练 8B~13B 的 LLM，而 AdamW 在同等设置下直接 OOM。

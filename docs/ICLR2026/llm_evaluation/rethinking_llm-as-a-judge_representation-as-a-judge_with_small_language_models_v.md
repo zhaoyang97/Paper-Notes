@@ -13,13 +13,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAISvCsrvG](https://openreview.net/forum?id=VAISvCsrvG)  
 **代码**: https://github.com/zhuochunli/Representation-as-a-judge  
 **领域**: LLM评估 / 探针 / 数据筛选  
-**关键词**: 无参考评估、表征探针、小模型、语义容量不对称、数据筛选
+**关键词**: 无参考评估、表征探针、小模型、语义容量不对称、数据筛选  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v/)  
 
 ## 一句话总结
 本文提出"表征即裁判"（Representation-as-a-Judge）范式：不让小语言模型生成评分文本，而是冻结它、直接从其隐藏层表征里用轻量探针分类器读出评估分数，在 GSM8K/MATH/GPQA 等推理评估任务上大幅超过同尺寸模型的 prompt 打分，并逼近大模型裁判，还能当数据过滤器提升下游 SFT。

@@ -12,13 +12,17 @@ tags:
   - "suitability signals"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Suitability Filter: A Statistical Framework for Classifier Evaluation in Real-World Settings
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22356](https://arxiv.org/abs/2505.22356)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: classifier evaluation, covariate shift, deployment safety, hypothesis testing, suitability signals
+**关键词**: classifier evaluation, covariate shift, deployment safety, hypothesis testing, suitability signals  
+**网页版**: [https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/](https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/)  
 
 ## 一句话总结
 本文提出 Suitability Filter 框架，利用模型输出的"适用性信号"（suitability signals）在无标签的用户数据上检测分类器性能退化，通过统计假设检验判断准确率是否相比测试集显著下降。

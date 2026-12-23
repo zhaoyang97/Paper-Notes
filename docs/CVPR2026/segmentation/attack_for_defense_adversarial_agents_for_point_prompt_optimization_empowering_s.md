@@ -13,13 +13,17 @@ tags:
   - "DQN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attack for Defense: Adversarial Agents for Point Prompt Optimization Empowering Segment Anything Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Attack_for_Defense_Adversarial_Agents_for_Point_Prompt_Optimization_Empowering_CVPR_2026_paper.html)  
 **代码**: https://github.com/L-AILab/PPD  
 **领域**: 分割 / 强化学习 / 视觉基础模型  
-**关键词**: SAM, 点提示优化, 对抗强化学习, 双空间图, DQN
+**关键词**: SAM, 点提示优化, 对抗强化学习, 双空间图, DQN  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/](https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/)  
 
 ## 一句话总结
 PPD（Point Prompt Defender）把 SAM 的点提示优化建模成一个"攻—防"对抗强化学习游戏：一个攻击智能体专门激活会拖垮分割质量的提示点、一个防御智能体学着把这些坏点关掉以恢复精度，训练完后只部署防御智能体，就能在不重训的情况下即插即用地净化任意粗糙提示集，让 SAM 在自然图像和医学图像上的分割都更准、更鲁棒。

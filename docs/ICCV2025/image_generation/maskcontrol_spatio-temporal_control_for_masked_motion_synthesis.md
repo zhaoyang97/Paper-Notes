@@ -13,13 +13,17 @@ tags:
   - "零样本目标控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskControl: Spatio-Temporal Control for Masked Motion Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.10780](https://arxiv.org/abs/2410.10780)  
 **代码**: [项目主页](https://www.ekkasit.com/ControlMM-page/)  
 **领域**: 运动生成/空间控制  
-**关键词**: Masked Motion Model, 关节控制, Logits优化, 可微期望采样, 零样本目标控制
+**关键词**: Masked Motion Model, 关节控制, Logits优化, 可微期望采样, 零样本目标控制  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/](https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/)  
 
 ## 一句话总结
 MaskControl 首次将空间关节可控性引入生成式掩码运动模型（Masked Motion Model），通过训练时的 Logits Regularizer 隐式对齐运动 token 分布与目标关节位置，以及推理时的 Logits Optimization 显式优化预测 logits 以最小化控制误差，在保持高生成质量（FID 降低77%）的同时实现高精度关节控制（平均误差0.91cm），并支持零样本目标函数控制。

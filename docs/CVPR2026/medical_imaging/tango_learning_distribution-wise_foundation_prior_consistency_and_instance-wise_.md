@@ -13,13 +13,17 @@ tags:
   - "风格校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TANGO: Learning Distribution-wise Foundation Prior Consistency and Instance-wise Style Calibration for Medical Image Generalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TANGO_Learning_Distribution-wise_Foundation_Prior_Consistency_and_Instance-wise_Style_Calibration_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 持续测试时适应, 医学图像分割, 视觉基础模型, 频域先验, 风格校准
+**关键词**: 持续测试时适应, 医学图像分割, 视觉基础模型, 频域先验, 风格校准  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/](https://papernotes.org/CVPR2026/medical_imaging/tango_learning_distribution-wise_foundation_prior_consistency_and_instance-wise_/)  
 
 ## 一句话总结
 TanGo 把视觉基础模型（SAM/DINOv2）的低频泛化先验在**训练阶段**蒸馏进轻量分割源模型、在**测试阶段**用可学习的逐样本"装饰器"把漂移的测试图像拉回增强后的源分布，从而在持续测试时适应（CTTA）的医学图像分割上拿到 SOTA。

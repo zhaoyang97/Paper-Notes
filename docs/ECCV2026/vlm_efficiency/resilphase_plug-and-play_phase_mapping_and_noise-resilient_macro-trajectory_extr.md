@@ -14,13 +14,17 @@ tags:
   - "Runge 现象"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResilPhase: Plug-and-Play Phase Mapping and Noise-Resilient Macro-Trajectory Extrapolation for Diffusion Acceleration
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26769](https://arxiv.org/abs/2606.26769)  
 **代码**: [https://github.com/zqc214/ResilPhase](https://github.com/zqc214/ResilPhase)  
 **领域**: 扩散模型加速  
-**关键词**: 扩散模型加速, DiT, 免训练缓存, Barycentric Lagrange 外推, 相位映射, Runge 现象
+**关键词**: 扩散模型加速, DiT, 免训练缓存, Barycentric Lagrange 外推, 相位映射, Runge 现象  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/](https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/)  
 
 ## 一句话总结
 ResilPhase 将 DiT 免训练加速从逐层导数外推范式重构为 ODE 空间中的宏观轨迹外推：用端到端 Global Drift 消除逐层误差级联，用无导数 Barycentric Lagrange 插值绕过导数混沌噪声，再用 Chebyshev/Balanced 相位映射将离散时间步投影到有界相位空间以抑制 Runge 现象，在 FLUX.1-dev 上以约 5 倍加速仍保持 SOTA 画质。

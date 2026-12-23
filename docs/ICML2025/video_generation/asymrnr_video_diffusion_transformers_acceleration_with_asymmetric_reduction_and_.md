@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration
 
 **会议**: ICML 2025  
 **arXiv**: [2412.11706](https://arxiv.org/abs/2412.11706)  
 **代码**: [https://github.com/wenhao728/AsymRnR](https://github.com/wenhao728/AsymRnR)  
 **领域**: 图像/视频恢复  
-**关键词**: 视频生成加速, 扩散 Transformer, token削减, 非对称策略, training-free
+**关键词**: 视频生成加速, 扩散 Transformer, token削减, 非对称策略, training-free  
+**网页版**: [https://papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/](https://papernotes.org/ICML2025/video_generation/asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/)  
 
 ## 一句话总结
 提出 AsymRnR——一种免训练的视频 DiT 加速方法，基于注意力中不同组件（Q/K/V）、不同层、不同去噪步骤的冗余程度不同的观察，非对称地削减 token 以实现无损加速。

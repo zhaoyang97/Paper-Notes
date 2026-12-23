@@ -13,6 +13,9 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Frame Selection for Long Video Understanding via Reinforcement Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频理解 / 多模态VLM  
 **关键词**: 关键帧选择, 长视频理解, 强化学习, GRPO, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/](https://papernotes.org/CVPR2026/video_understanding/efficient_frame_selection_for_long_video_understanding_via_reinforcement_learnin/)  
 
 ## 一句话总结
 针对长视频理解中"均匀采样漏掉关键帧"的问题，本文训练一个轻量、即插即用的查询自适应帧选择器——先用冻结 CLIP 蒸馏出语义相关性先验，再用改进的 GRPO（带帧级+组合级分层奖励）直接以下游 MLLM 答对率为信号微调，在四个中长视频 benchmark 上平均涨 +3.28%、长视频上更明显。

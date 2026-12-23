@@ -13,13 +13,17 @@ tags:
   - "细粒度错误诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00933](https://arxiv.org/abs/2602.00933)  
 **代码**: [https://github.com/scaleapi/mcp-atlas](https://github.com/scaleapi/mcp-atlas)  
 **领域**: LLM Agent  
-**关键词**: 模型上下文协议, 工具调用评测, 智能体基准测试, 真实服务器沙箱, 细粒度错误诊断
+**关键词**: 模型上下文协议, 工具调用评测, 智能体基准测试, 真实服务器沙箱, 细粒度错误诊断  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/](https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/)  
 
 ## 一句话总结
 针对现有大模型工具调用基准在跨服务编排、真实服务端复杂性和评价客观性上的缺失，本文提出了包含 1,000 个任务、跨 36 个生产级真实 MCP 服务与 220 个工具的大规模基准 MCP-Atlas，采用解耦执行轨迹的原子事实断言评分与 11 类细粒度诊断分类学，揭示了前沿智能体 63.3% 的失败源于认知层而非工具调用层。

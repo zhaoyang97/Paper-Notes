@@ -14,13 +14,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Initial Residual Connections for GNNs with Theoretical Guarantees
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06598](https://arxiv.org/abs/2511.06598)  
 **代码**: [Adaptive-IRC](https://rb.gy/dlgx42)  
 **领域**: 图神经网络  
-**关键词**: 自适应残差连接, 过平滑, Dirichlet 能量, PageRank, 异质图, GNN 深度
+**关键词**: 自适应残差连接, 过平滑, Dirichlet 能量, PageRank, 异质图, GNN 深度  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/](https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/)  
 
 ## 一句话总结
 

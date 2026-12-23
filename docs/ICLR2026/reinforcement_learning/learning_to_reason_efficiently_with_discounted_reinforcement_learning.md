@@ -14,6 +14,9 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason Efficiently with Discounted Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（基于 HuggingFace TRL + vLLM 实现）  
 **领域**: 强化学习 / 高效推理（LLM Reasoning）  
 **关键词**: 折扣强化学习, Blackwell 最优, 随机最短路, GRPO, 高效推理, RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_efficiently_with_discounted_reinforcement_learning/)  
 
 ## 一句话总结
 把 LLM 的可验证奖励推理建模成"有限时域随机最短路 MDP"，仅对推理 token 施加折扣因子 $\gamma<1$，用 Blackwell 最优性证明：只要 $\gamma$ 足够接近 1，折扣最优策略会先最大化正确率、再在所有正确策略里挑最短轨迹——从而"无损精度地缩短思维链"。

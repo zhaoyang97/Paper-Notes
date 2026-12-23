@@ -13,13 +13,17 @@ tags:
   - "3D目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/urbaning-v2x_a_large-scale_multi-vehicle_multi-infrastructure_dataset_across_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/urbaning-v2x_a_large-scale_multi-vehicle_multi-infrastructure_dataset_across_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanIng-V2X: A Large-Scale Multi-Vehicle Multi-Infrastructure Dataset Across Multiple Intersections for Cooperative Perception
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23478](https://arxiv.org/abs/2510.23478)  
 **代码**: [https://github.com/thi-ad/UrbanIng-V2X](https://github.com/thi-ad/UrbanIng-V2X)  
 **领域**: 自动驾驶 / 协同感知  
-**关键词**: 车路协同, V2X数据集, 协同感知, 多交叉路口, 3D目标检测
+**关键词**: 车路协同, V2X数据集, 协同感知, 多交叉路口, 3D目标检测  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/urbaning-v2x_a_large-scale_multi-vehicle_multi-infrastructure_dataset_across_mul/](https://papernotes.org/NeurIPS2025/autonomous_driving/urbaning-v2x_a_large-scale_multi-vehicle_multi-infrastructure_dataset_across_mul/)  
 
 ## 一句话总结
 

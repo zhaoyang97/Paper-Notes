@@ -13,12 +13,16 @@ tags:
   - "风险感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Aware Self-Consistent Imitation Learning for Trajectory Planning in Autonomous Driving
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自动驾驶 / 轨迹规划  
-**关键词**: 模仿学习, 轨迹规划, 碰撞时间TTC, 自一致性, 风险感知
+**关键词**: 模仿学习, 轨迹规划, 碰撞时间TTC, 自一致性, 风险感知  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/](https://papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)  
 
 ## 一句话总结
 

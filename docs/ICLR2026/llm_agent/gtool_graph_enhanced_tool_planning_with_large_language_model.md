@@ -12,6 +12,9 @@ tags:
   - "缺失依赖预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTool: Graph Enhanced Tool Planning with Large Language Model
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 工具规划  
 **关键词**: 工具规划, 工具依赖图, 图神经网络, 缺失依赖预测, LLM Agent  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/](https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/)  
 
 ## 一句话总结
 GTool 把"工具之间的依赖关系"建成一张请求专属的工具图，用 GNN 编码成一个 `<graph token>` 喂给冻结的 LLM，并设计缺失依赖预测任务来对抗不完整依赖，让 7B 小模型的工具规划性能比 SOTA 高出 29.6%。

@@ -13,13 +13,17 @@ tags:
   - "生产部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23585](https://arxiv.org/abs/2604.23585)  
 **代码**: 论文未提供（无）  
 **领域**: 图学习 / RAG / 合规 NLP  
-**关键词**: 监管合规, 知识图谱增强 RAG, 多任务义务抽取, Medusa 推测解码, 生产部署
+**关键词**: 监管合规, 知识图谱增强 RAG, 多任务义务抽取, Medusa 推测解码, 生产部署  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/](https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/)  
 
 ## 一句话总结
 ComplianceNLP 是一个端到端的金融监管合规系统，把 12,847 条 SEC / MiFID II / Basel III 法规构造成知识图谱来增强 RAG 检索，配合 LEGAL-BERT 的多任务义务抽取和门槛打分的差距分析，在 RegObligation / GapBench 上以 87.7 F1 击败 GPT-4o+RAG 3.5 个点，并通过领域知识蒸馏 + Medusa 推测解码实现 $2.8\times$ 推理加速；4 个月并行运行处理了 9,847 条更新，达到 96.0% 召回率和 3.1× 分析师效率提升。

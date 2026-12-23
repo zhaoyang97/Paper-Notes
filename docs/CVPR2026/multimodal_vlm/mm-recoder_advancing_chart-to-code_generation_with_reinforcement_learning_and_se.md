@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.01600](https://arxiv.org/abs/2604.01600)  
 **代码**: [https://zitiantang.github.io/MM-ReCoder](https://zitiantang.github.io/MM-ReCoder)  
 **领域**: 多模态VLM / 代码生成  
-**关键词**: 图表转代码, 强化学习, 自我纠错, 多轮对话, GRPO
+**关键词**: 图表转代码, 强化学习, 自我纠错, 多轮对话, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/](https://papernotes.org/CVPR2026/multimodal_vlm/mm-recoder_advancing_chart-to-code_generation_with_reinforcement_learning_and_se/)  
 
 ## 一句话总结
 

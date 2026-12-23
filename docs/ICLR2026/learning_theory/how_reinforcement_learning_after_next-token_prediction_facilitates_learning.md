@@ -15,6 +15,9 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Reinforcement Learning after Next-Token Prediction Facilitates Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory  
 **关键词**: 强化学习理论, 思维链, 奇偶校验, next-token prediction, GRPO/STaR, 样本复杂度分离, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/](https://papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/)  
 
 ## 一句话总结
 本文用"奇偶校验 + 长短思维链混合分布"这个可证明的玩具模型，第一次从优化理论上严格刻画了「先 next-token 预训练、再 RL 后训练」为何能学会单纯预训练学不会的难任务，并解释了 RL 过程中回答变长的机制。

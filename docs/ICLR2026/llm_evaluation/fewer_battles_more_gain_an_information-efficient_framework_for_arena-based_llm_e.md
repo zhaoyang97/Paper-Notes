@@ -14,6 +14,9 @@ tags:
   - "标注效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fewer Battles, More Gain: An Information-Efficient Framework for Arena-based LLM Evaluation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Liuz-rui/Adaptive-Arena](https://github.com/Liuz-rui/Adaptive-Arena)  
 **领域**: LLM 评测 / Arena 评测  
 **关键词**: Arena 评测, ELO 评分, Fisher 信息, 主动采样, A/D-最优实验设计, 标注效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/](https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/)  
 
 ## 一句话总结
 把 Arena 里"该让哪两个模型对战"建模成一个最优实验设计问题——用 Fisher 信息矩阵的 A-最优/D-最优准则主动挑选信息增益最大的对战，让同样数量的人工标注换来更可靠的排名，从而"少打架、多收益"。

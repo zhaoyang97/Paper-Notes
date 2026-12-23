@@ -12,13 +12,17 @@ tags:
   - "维度剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Rotary Position Embeddings through Frequency Entropy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1JZuEDq62N](https://openreview.net/forum?id=1JZuEDq62N)  
 **代码**: 待确认  
 **领域**: 可解释性 / 位置编码分析  
-**关键词**: RoPE、频率熵、位置编码、可解释性、维度剪枝
+**关键词**: RoPE、频率熵、位置编码、可解释性、维度剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/](https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/)  
 
 ## 一句话总结
 本文提出**频率熵（Frequency Entropy, FE）**这一无需微调的诊断指标，把 RoPE 每个旋转对沿序列的 query 范数信号做傅里叶分析并取 Shannon 熵，分离出"频带结构"与"周期振荡"两类信号，统一解释了以往关于高/低频维度作用的矛盾结论，并发现周期维度大多冗余、可在推理时直接衰减而几乎不掉点。

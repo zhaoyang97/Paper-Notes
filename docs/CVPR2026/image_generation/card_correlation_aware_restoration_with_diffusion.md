@@ -13,13 +13,17 @@ tags:
   - "协方差估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: Correlation Aware Restoration with Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nezakati_CARD_Correlation_Aware_Restoration_with_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开提供，基于公开 DDRM 代码库改造）  
 **领域**: 扩散模型 / 图像恢复  
-**关键词**: 相关噪声, 扩散逆问题, DDRM, 噪声白化, 协方差估计
+**关键词**: 相关噪声, 扩散逆问题, DDRM, 噪声白化, 协方差估计  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/](https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/)  
 
 ## 一句话总结
 CARD 把 DDRM 这套扩散逆问题求解器从「i.i.d. 高斯噪声」假设推广到真实传感器的「空间相关噪声」——先用协方差矩阵的逆平方根 $\Sigma^{-1/2}$ 把观测白化成 i.i.d.，再在白化后的测量空间里跑 DDRM 的闭式更新，全程免训练，在合成相关噪声和作者新采集的真实 rolling-shutter 数据集 CIN-D 上的去噪/去模糊/超分都稳定超过现有方法。

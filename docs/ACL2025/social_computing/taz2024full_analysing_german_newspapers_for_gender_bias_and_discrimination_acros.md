@@ -13,13 +13,17 @@ tags:
   - "NER"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # taz2024full: Analysing German Newspapers for Gender Bias and Discrimination across Decades
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05388](https://arxiv.org/abs/2506.05388)  
 **代码**: [Ognatai/corpus_pipeline](https://github.com/Ognatai/corpus_pipeline)  
 **领域**: 社会计算 / 偏见检测  
-**关键词**: 德语语料库, 性别偏见, 媒体分析, 纵向研究, NER
+**关键词**: 德语语料库, 性别偏见, 媒体分析, 纵向研究, NER  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/](https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "functional MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainRiem: Riemannian Prototype Learning for Source-Free Cross-Site Brain Network Diagnosis
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学图像  
 **关键词**: source-free domain adaptation, Riemannian manifold, prototype learning, brain network, functional MRI  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/](https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/)  
 
 ## 一句话总结
 BrainRiem 提出在黎曼流形上通过双层优化学习紧凑的脑网络原型（prototype），实现无需源数据访问的跨站点脑功能连接诊断，在 ABIDE 和 REST-meta-MDD 多站点基准上大幅超越现有方法，且学得的原型具有生物可解释性。

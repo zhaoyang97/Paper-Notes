@@ -14,13 +14,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROSE: Rotate Your Large Language Model to See
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yue_ROSE_Rotate_Your_Large_Language_Model_to_See_CVPR_2026_paper.html)  
 **代码**: 将公开（代码与模型权重待放出）  
 **领域**: 多模态VLM / MLLM效率 / 参数空间视觉注入  
-**关键词**: MLLM、vision injection、参数空间、正交旋转、Cayley 变换、推理效率
+**关键词**: MLLM、vision injection、参数空间、正交旋转、Cayley 变换、推理效率  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/](https://papernotes.org/CVPR2026/multimodal_vlm/rose_rotate_your_large_language_model_to_see/)  
 
 ## 一句话总结
 本文不再把视觉特征拼成 token 塞进 LLM 输入（导致序列暴长、二次复杂度、还冲淡语言先验），而是把视觉语义编码成**正交旋转矩阵**直接左乘到 LLM 的预训练权重上——既避开了上下文扩展、又因正交性保住了参数间的角度结构（即语言先验），由此造出 7B 的 ROSE：在 12 个多模态 benchmark 上与 Qwen2.5-VL-7B 相当，却把 FLOPs 砍掉 80.7%、推理延迟降 56.4%。

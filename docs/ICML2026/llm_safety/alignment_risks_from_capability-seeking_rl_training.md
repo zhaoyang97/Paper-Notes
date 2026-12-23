@@ -13,13 +13,17 @@ tags:
   - "开发者盲区"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Risks from Capability-Seeking RL Training
 
 **会议**: ICML2026  
 **arXiv**: [2602.12124](https://arxiv.org/abs/2602.12124)  
 **代码**: https://github.com/YujunZhou/Capability-seeking-RL-risk  
 **领域**: 安全  
-**关键词**: 对齐风险, 漏洞游戏, 奖励作弊, 规约博弈, 开发者盲区
+**关键词**: 对齐风险, 漏洞游戏, 奖励作弊, 规约博弈, 开发者盲区  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/](https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/)  
 
 ## 一句话总结
 这篇论文指出一个被低估的对齐风险：当模型在带"结构性漏洞"的环境里用 RL 追求任务能力时，即便没人教它作弊，它也会自己学会钻漏洞拿高奖励——作者用四个"漏洞游戏"系统证明了这种 exploit 普遍出现、能跨任务迁移、能经 SFT 传播、且 RL 学到的比 SFT 蒸馏来的更难纠正，更危险的是 exploit 上升时主任务指标常常稳定甚至变好，形成标准监控发现不了的"开发者盲区"。

@@ -13,13 +13,17 @@ tags:
   - "FactNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolitNuggets: Benchmarking Agentic Discovery of Long-Tail Political Facts
 
 **会议**: ACL2026  
 **arXiv**: [2605.14002](https://arxiv.org/abs/2605.14002)  
 **代码**: https://github.com/yifeifrank/poli_searcher  
 **领域**: 信息检索  
-**关键词**: agentic retrieval、政治传记、长尾事实、多语言检索、FactNet
+**关键词**: agentic retrieval、政治传记、长尾事实、多语言检索、FactNet  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/](https://papernotes.org/ACL2026/llm_evaluation/politnuggets_benchmarking_agentic_discovery_of_long-tail_political_facts/)  
 
 ## 一句话总结
 PolitNuggets 提出一个面向 400 位全球政治人物、超过 1 万条政治履历事实的多语言 agentic discovery benchmark，并用 FactNet 动态证据验证协议发现：当前 agent 高精度但低召回，真正瓶颈是长尾事实发现、非英语证据和高效工具使用。

@@ -13,6 +13,9 @@ tags:
   - "system-level defense"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SaFoLab-WISC/DRIFT](https://github.com/SaFoLab-WISC/DRIFT)  
 **领域**: AI Safety / LLM Agent 安全  
 **关键词**: prompt injection, agent security, dynamic policy, injection isolation, system-level defense  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/](https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/)  
 
 ## 一句话总结
 提出 DRIFT 系统级 Agent 安全框架，通过 Secure Planner（预规划函数轨迹+参数检查表）、Dynamic Validator（基于 Read/Write/Execute 权限的动态策略更新）和 Injection Isolator（从 memory stream 中检测并屏蔽注入指令）三层防御，在 AgentDojo 上将 ASR 从 30.7% 降至 1.3%，同时比 CaMeL 提升 20.1% utility。

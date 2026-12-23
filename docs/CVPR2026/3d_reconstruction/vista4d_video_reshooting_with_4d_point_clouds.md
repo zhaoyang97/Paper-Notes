@@ -13,13 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vista4D: Video Reshooting with 4D Point Clouds
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.21915](https://arxiv.org/abs/2604.21915)  
 **代码**: https://eyeline-labs.github.io/Vista4D (项目主页)  
 **领域**: 重建与渲染  
-**关键词**: 视频重拍, 4D点云, 新视角视频合成, 相机控制, 视频扩散模型
+**关键词**: 视频重拍, 4D点云, 新视角视频合成, 相机控制, 视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/](https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/)  
 
 ## 一句话总结
 Vista4D 把输入视频升维成一个"静态像素时序持久"的 4D 点云，再从用户指定的目标相机渲染点云、与源视频一起塞进微调过的视频扩散模型里，从而在保留原场景动态的前提下"换个机位重新拍一遍"，并通过用带噪多视角数据训练让模型对真实世界 4D 重建瑕疵鲁棒。

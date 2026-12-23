@@ -13,13 +13,17 @@ tags:
   - "在线处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminating Warping Shakes for Unsupervised Online Video Stitching
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.06378](https://arxiv.org/abs/2403.06378)  
 **代码**: 有 ([https://github.com/nie-lang/StabStitch](https://github.com/nie-lang/StabStitch))  
 **领域**: LLM评测  
-**关键词**: 视频拼接, 视频稳定, warping shake, 无监督学习, 在线处理
+**关键词**: 视频拼接, 视频稳定, warping shake, 无监督学习, 在线处理  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/](https://papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)  
 
 ## 一句话总结
 

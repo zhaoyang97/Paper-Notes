@@ -12,13 +12,17 @@ tags:
   - "无训练转换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster and Stronger: When ANN-SNN Conversion Meets Parallel Spiking Calculation
 
 **会议**: ICML2025  
 **arXiv**: [2412.13610](https://arxiv.org/abs/2412.13610)  
 **代码**: [GitHub](https://github.com/hzc1208/Parallel_Conversion)  
 **领域**: SNN (脉冲神经网络)  
-**关键词**: ANN-SNN转换, 并行脉冲计算, 低时延推理, 量化激活函数, 无训练转换
+**关键词**: ANN-SNN转换, 并行脉冲计算, 低时延推理, 量化激活函数, 无训练转换  
+**网页版**: [https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/](https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/)  
 
 ## 一句话总结
 

@@ -13,11 +13,15 @@ tags:
   - "知识定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Mechanistic Interpretability Approaches for Factual Recall
 
 **会议**: ACL 2025  
 **领域**: LLM/NLP（可解释性）  
-**关键词**: 机理可解释性、事实回忆、因果追踪、激活修补、知识定位
+**关键词**: 机理可解释性、事实回忆、因果追踪、激活修补、知识定位  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/](https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/)  
 
 ## 一句话总结
 本文系统性地比较了多种机理可解释性方法（因果追踪、激活修补、探针分析等）在定位和解释LLM事实回忆机制方面的表现，揭示了不同方法的一致性、分歧点和各自的适用场景。

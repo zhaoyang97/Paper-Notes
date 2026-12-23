@@ -12,6 +12,9 @@ tags:
   - "内在动机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Empowered Agents
 
 **会议**: ICLR 2027  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=xfUuHllNd9](https://openreview.net/forum?id=xfUuHllNd9)  
 **代码**: [https://empowerment-geometry.github.io/scaling-empowerment/](https://empowerment-geometry.github.io/scaling-empowerment/)  
 **领域**: 强化学习  
-**关键词**: 赋能最大化, 无监督技能发现, 互信息, 内在动机, 强化学习
+**关键词**: 赋能最大化, 无监督技能发现, 互信息, 内在动机, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/](https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/)  
 
 ## 一句话总结
 本文提出可扩展的在线赋能最大化算法 SEE，通过把基于互信息的无监督技能学习转化为状态级闭环赋能下界估计器，并用双策略切换训练将赋能最大化扩展到高维连续控制与开放式离散环境 Craftax-Classic，无外部奖励即涌现出资源采集、建造房屋、制作工具与避敌求生等行为。

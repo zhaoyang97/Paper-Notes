@@ -13,13 +13,17 @@ tags:
   - "特征级重标定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Driven Subspace Decomposition for Knowledge Sharing and Isolation in LoRA-based Continual Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2603.00191](https://arxiv.org/abs/2603.00191)  
 **代码**: 无  
 **领域**: 模型压缩 / LoRA / 持续学习  
-**关键词**: LoRA、持续学习、子空间分解、投影能量、特征级重标定
+**关键词**: LoRA、持续学习、子空间分解、投影能量、特征级重标定  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/](https://papernotes.org/ICML2026/model_compression/task-driven_subspace_decomposition_for_knowledge_sharing_and_isolation_in_lora-b/)  
 
 ## 一句话总结
 LoDA 把 LoRA 的下投影矩阵按「投影能量」拆成一个跨任务共享的通用子空间和一个真正只激活新任务的隔离子空间，再用梯度对齐训练上投影、并在融合时给通用分支闭式重标定，从而在多个持续学习 benchmark 上稳定刷过现有 LoRA-CL 方法。

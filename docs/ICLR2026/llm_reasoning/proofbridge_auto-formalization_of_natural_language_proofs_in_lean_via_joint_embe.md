@@ -13,13 +13,17 @@ tags:
   - "迭代修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProofBridge: Auto-Formalization of Natural Language Proofs in Lean via Joint Embeddings
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2jxHXuOX9](https://openreview.net/forum?id=U2jxHXuOX9)  
 **代码**: 待确认  
 **领域**: LLM推理 / 自动形式化 / 神经符号  
-**关键词**: 证明自动形式化, Lean 4, 联合嵌入, 跨模态检索, 迭代修复
+**关键词**: 证明自动形式化, Lean 4, 联合嵌入, 跨模态检索, 迭代修复  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/](https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/)  
 
 ## 一句话总结
 ProofBridge 把"自然语言定理+证明 → Lean 4 定理+证明"整条形式化任务统一起来：先训一个把 NL 和 Lean 证明（按 DAG 结构编码）对齐到同一语义空间的联合嵌入模型，用它跨模态检索相似的 Lean 证明作为示范来做检索增强微调与推理，再配一个靠 Lean 类型检查 + 语义等价判定的迭代修复回路，在自建的 MINIF2F-TEST-PF 上比 Kimina-Prover-RL-1.7B 基线高出 +31.14% 语义正确率。

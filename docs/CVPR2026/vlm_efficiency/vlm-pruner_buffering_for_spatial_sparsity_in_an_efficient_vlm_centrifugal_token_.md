@@ -13,13 +13,17 @@ tags:
   - "VLM效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Pruner: Buffering for Spatial Sparsity in an Efficient VLM Centrifugal Token Pruning Paradigm
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.02700](https://arxiv.org/abs/2512.02700)  
 **代码**: [https://github.com/Casey-bit/VLMPruner](https://github.com/Casey-bit/VLMPruner)  
 **领域**: 多模态VLM  
-**关键词**: 视觉token剪枝, 推理加速, 空间稀疏性, 免训练, VLM效率
+**关键词**: 视觉token剪枝, 推理加速, 空间稀疏性, 免训练, VLM效率  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/)  
 
 ## 一句话总结
 提出VLM-Pruner，一种免训练的离心式token剪枝方法，通过空间稀疏缓冲（BSS）准则平衡冗余消除与局部细节完整性，在88.9%剪枝率下跨5个VLM一致超越现有方法，同时实现端到端推理加速。

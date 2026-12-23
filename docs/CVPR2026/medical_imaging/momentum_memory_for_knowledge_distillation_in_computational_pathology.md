@@ -13,13 +13,17 @@ tags:
   - "多实例学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Momentum Memory for Knowledge Distillation in Computational Pathology
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21395](https://arxiv.org/abs/2602.21395)  
 **代码**: [有](https://github.com/CAIR-LAB-WFUSM/MoMKD)  
 **领域**: 医学图像  
-**关键词**: 知识蒸馏, 计算病理学, 动量记忆, 跨模态对齐, 多实例学习
+**关键词**: 知识蒸馏, 计算病理学, 动量记忆, 跨模态对齐, 多实例学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/](https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/)  
 
 ## 一句话总结
 

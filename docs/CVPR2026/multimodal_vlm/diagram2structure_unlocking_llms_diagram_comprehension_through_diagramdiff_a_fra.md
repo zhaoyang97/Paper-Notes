@@ -13,13 +13,17 @@ tags:
   - "LLM图表问答与编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagram2Structure: Unlocking LLMs' Diagram Comprehension through DiagramDiff, a Framework for Structuring Offline Diagrams
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Diagram2Structure_Unlocking_LLMs_Diagram_Comprehension_through_DiagramDiff_a_Framework_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 文档与图表理解  
-**关键词**: 离线图表理解, 笔画重建, 实例级识别, 扩散增强GTN, LLM图表问答与编辑
+**关键词**: 离线图表理解, 笔画重建, 实例级识别, 扩散增强GTN, LLM图表问答与编辑  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/](https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/)  
 
 ## 一句话总结
 针对 LLM 看不懂"图片形式的离线图表（流程图/思维导图/状态机）"这一痛点，本文提出 DiagramDiff：先用一个高精度**笔画重建模型**把离线图像还原成在线笔画序列，再用一个**扩散增强的图 Transformer（GTN）识别模型**做实例级笔画识别，最终把图表转成"节点+边"的标准化数据结构喂给 LLM，从而把 LLM 从只能做简单问答升级为能做语义推理、逻辑校验与图表编辑的智能助手，并在重建/识别任务上取得 SOTA。

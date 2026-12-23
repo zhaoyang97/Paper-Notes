@@ -13,13 +13,17 @@ tags:
   - "无LiDAR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShelfOcc: Native 3D Supervision beyond LiDAR for Vision-Based Occupancy Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Boeder_ShelfOcc_Native_3D_Supervision_beyond_LiDAR_for_Vision-Based_Occupancy_Estimation_CVPR_2026_paper.html)  
 **代码**: https://github.com/boschresearch/ShelfOcc  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 占用估计, 弱监督, 几何基础模型, 伪标签, 无LiDAR
+**关键词**: 占用估计, 弱监督, 几何基础模型, 伪标签, 无LiDAR  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/](https://papernotes.org/CVPR2026/autonomous_driving/shelfocc_native_3d_supervision_beyond_lidar_for_vision-based_occupancy_estimatio/)  
 
 ## 一句话总结
 ShelfOcc 不再用 2D 渲染损失去监督占用网络，而是用几何基础模型（MapAnything）+ 语义分割基础模型（GroundedSAM）从纯多视角视频里生成度量一致的 3D 语义体素伪标签，做「原生 3D 监督」，从而在 Occ3D-nuScenes 上把弱/货架监督占用估计刷出最高 34% 的相对提升，且完全不依赖 LiDAR。

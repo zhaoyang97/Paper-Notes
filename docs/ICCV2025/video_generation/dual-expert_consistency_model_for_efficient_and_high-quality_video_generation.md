@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Expert Consistency Model for Efficient and High-Quality Video Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.03123](https://arxiv.org/abs/2506.03123)  
 **代码**: [GitHub](https://github.com/Vchitect/DCM)  
 **领域**: 视频生成  
-**关键词**: 一致性蒸馏, 视频生成加速, 双专家模型, 时序一致性损失, GAN蒸馏
+**关键词**: 一致性蒸馏, 视频生成加速, 双专家模型, 时序一致性损失, GAN蒸馏  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/](https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/)  
 
 ## 一句话总结
 本文分析一致性模型蒸馏中高/低噪声水平的优化冲突，提出参数高效的双专家一致性模型（DCM），语义专家负责布局和运动、细节专家负责精细细节，配合时序一致性损失和GAN+特征匹配损失，在HunyuanVideo（13B）上实现4步采样接近50步基线质量。

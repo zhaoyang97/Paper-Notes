@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAG-IGBench: Innovative Evaluation for RAG-based Interleaved Generation in Open-domain Question Answering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05119](https://arxiv.org/abs/2512.05119)  
 **代码**: [https://github.com/USTC-StarTeam/RAG-IGBench](https://github.com/USTC-StarTeam/RAG-IGBench)  
 **领域**: 信息检索  
-**关键词**: 交错图文生成, 检索增强生成, 多模态评估, 开放域问答, benchmark
+**关键词**: 交错图文生成, 检索增强生成, 多模态评估, 开放域问答, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/](https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/)  
 
 ## 一句话总结
 提出 RAG-IGBench，一个专门评估基于检索增强生成的交错图文内容质量的 benchmark，设计了覆盖文本质量、图像质量和图文一致性三个维度的创新自动评估指标，并验证了与人类评估的高度相关性。

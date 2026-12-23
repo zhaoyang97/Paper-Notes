@@ -13,13 +13,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric-Mean Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nCEs0tSwc2](https://openreview.net/forum?id=nCEs0tSwc2)  
 **代码**: https://github.com/callsys/GMPO  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: GRPO, 策略优化, 几何平均, 重要性采样, 训练稳定性
+**关键词**: GRPO, 策略优化, 几何平均, 重要性采样, 训练稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/)  
 
 ## 一句话总结
 把 GRPO 优化 token 级奖励"算术平均"换成"几何平均"，靠几何平均对离群值天然不敏感的特性压住极端重要性采样比，从而在不损失探索能力的前提下让策略更新更稳，数学推理上 Pass@1 比 GRPO 最高提升 4.1%。

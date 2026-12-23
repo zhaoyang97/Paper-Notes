@@ -13,13 +13,17 @@ tags:
   - "多模态标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01925](https://arxiv.org/abs/2605.01925)  
 **代码**: https://voyleg.github.io/cadfs (项目页)  
 **领域**: 多模态VLM / 生成式CAD / 数据集  
-**关键词**: 生成式CAD, FeatureScript, 设计历史, VLM代码生成, 多模态标注
+**关键词**: 生成式CAD, FeatureScript, 设计历史, VLM代码生成, 多模态标注  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/](https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/)  
 
 ## 一句话总结
 CADFS 把工程师在 Onshape 平台真实创作的 45 万个 CAD 模型重建成干净可执行的 FeatureScript 代码，配上自动生成的文本与多视图标注，让 VLM 第一次能生成超出"草图+拉伸"的复杂设计历史（fillet、loft、revolve 等 15 种操作），在文本生成与图像重建两个任务上都刷新 SOTA。

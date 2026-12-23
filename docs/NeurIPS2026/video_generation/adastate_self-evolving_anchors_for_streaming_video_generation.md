@@ -13,6 +13,9 @@ tags:
   - "视界加权蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaState: Self-Evolving Anchors for Streaming Video Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=elLf1P8oAQ](https://openreview.net/forum?id=elLf1P8oAQ)  
 **代码**: [https://adastate.github.io](https://adastate.github.io)  
 **领域**: 视频生成  
-**关键词**: 流式视频生成, 自回归扩散模型, 动态状态演化, 注意力汇聚, 视界加权蒸馏
+**关键词**: 流式视频生成, 自回归扩散模型, 动态状态演化, 注意力汇聚, 视界加权蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/)  
 
 ## 一句话总结
 AdaState 针对自回归流式视频生成中静态首帧 Anchor 锁死场景动态的固有缺陷，设计了联合去噪但不解码渲染的自演化隐状态（Adaptive State），将单向去噪过程重构为隐式循环状态转移，彻底打破视频长程生成中的「一致性-动态度」权衡。

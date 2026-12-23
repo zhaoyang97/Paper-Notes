@@ -12,13 +12,17 @@ tags:
   - "无监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDFFDNet: Towards Accurate and Efficient Unsupervised Multi-Grid Image Registration
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.07662](https://arxiv.org/abs/2509.07662)  
 **代码**: 无  
 **领域**: 其他（图像配准）  
-**关键词**: 图像配准, 自由形变, 指数衰减基函数, 稀疏运动聚合, 无监督学习
+**关键词**: 图像配准, 自由形变, 指数衰减基函数, 稀疏运动聚合, 无监督学习  
+**网页版**: [https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/](https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPM: Class-Conditional Prompting Machine for Audio-Visual Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.05358](https://arxiv.org/abs/2407.05358)  
 **代码**: 无  
 **领域**: 音视频分割 / 多模态学习  
-**关键词**: Audio-Visual Segmentation, 类条件提示, 二部图匹配, Mask2Former, 对比学习
+**关键词**: Audio-Visual Segmentation, 类条件提示, 二部图匹配, Mask2Former, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)  
 
 ## 一句话总结
 

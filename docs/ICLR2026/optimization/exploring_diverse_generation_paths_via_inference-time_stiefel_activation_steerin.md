@@ -13,6 +13,9 @@ tags:
   - "inference-time intervention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lythk88/STARS](https://github.com/lythk88/STARS)  
 **领域**: 优化  
 **关键词**: activation steering, Stiefel manifold, Riemannian optimization, diverse generation, inference-time intervention  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/](https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/)  
 
 ## 一句话总结
 提出 STARS（Stiefel-based Activation Steering for Diverse ReaSoning），一种 training-free 的推理时激活转向方法，在每个 token 解码时于 Stiefel 流形上联合优化 N 条并行生成路径的正交 steering 方向，最大化隐状态的几何体积以促进发散的激活轨迹，在测试用例生成（TestEval）和科学发现（LiveIdeaBench）上以极低延迟一致超越温度采样的多样性，且不损失质量。

@@ -13,6 +13,9 @@ tags:
   - "子目标预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models
 
 **会议**: CVPR 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Qingqing Zhao, Yao Lu, Moo Jin Kim, Zipeng Fu, Zhuoyang Zhang, Yecheng Wu, Zhaoshuo Li, Qianli Ma, Song Han, Chelsea Finn, Ankur Handa, Ming-Yu Liu, Donglai Xiang, Gordon Wetzstein, Tsung-Yi Lin  
 **机构**: NVIDIA, Stanford University, MIT  
 **领域**: LLM推理  
-**关键词**: VLA, Chain-of-Thought, 视觉推理, 机器人操作, 子目标预测
+**关键词**: VLA, Chain-of-Thought, 视觉推理, 机器人操作, 子目标预测  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/](https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/)  
 
 ## 一句话总结
 提出 CoT-VLA，将视觉思维链推理引入视觉-语言-动作模型，通过两阶段推理——先预测子目标图像再生成动作序列——结合混合注意力和动作分块策略，在 LIBERO 基准上实现 81.13% 平均成功率，显著超越现有方法。

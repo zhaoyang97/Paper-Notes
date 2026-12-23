@@ -13,13 +13,17 @@ tags:
   - "视觉问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-Symbolic Decoding of Neural Activity
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.03343](https://arxiv.org/abs/2603.03343)  
 **代码**: 无  
 **领域**: 神经科学 / 多模态  
-**关键词**: fMRI解码, 神经符号, 概念基础, 思维语言假说, 视觉问答
+**关键词**: fMRI解码, 神经符号, 概念基础, 思维语言假说, 视觉问答  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/](https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/)  
 
 ## 一句话总结
 提出 NEURONA，一个神经符号框架用于 fMRI 解码和概念基础，通过将视觉场景分解为符号程序（概念的逻辑组合），在 fMRI 问答任务上显著优于端到端神经解码和线性模型。

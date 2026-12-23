@@ -14,6 +14,9 @@ tags:
   - "时序差分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Reinforcement Learning with Action-Conditioned Root Mean Squared Q-Functions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 生物可塑性学习  
 **关键词**: 无反向传播学习, Forward-Forward, 局部强化学习, Q-learning, 动作条件化, 时序差分  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/](https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/)  
 
 ## 一句话总结
 受 Forward-Forward 算法的"goodness 函数"启发，本文提出 **ARQ（动作条件化的均方根 Q 函数）**——把局部 RL 中每个细胞输出的隐向量用"减均值后求均方根（即标准差）"直接读成标量 Q 值，并把动作以 one-hot 拼到模型输入端做条件化，从而摆脱了此前无反向传播方法中"输出维度必须等于动作数"的限制，在 MinAtar 和 DeepMind Control 上既超过 SOTA 局部 RL 方法 AD，又在多数任务上击败了用反向传播训练的 DQN/SAC。

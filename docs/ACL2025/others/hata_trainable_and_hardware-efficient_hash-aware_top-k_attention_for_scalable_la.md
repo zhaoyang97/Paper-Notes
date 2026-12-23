@@ -12,13 +12,17 @@ tags:
   - "Hardware-Efficient"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HATA: Trainable and Hardware-Efficient Hash-Aware Top-k Attention for Scalable Large Model Inference
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02572](https://arxiv.org/abs/2506.02572)  
 **代码**: 有（[https://github.com/gpzlx1/HATA](https://github.com/gpzlx1/HATA)）  
 **领域**: 其他  
-**关键词**: Top-k Attention, Learning-to-Hash, KVCache, LLM Inference, Hardware-Efficient
+**关键词**: Top-k Attention, Learning-to-Hash, KVCache, LLM Inference, Hardware-Efficient  
+**网页版**: [https://papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/](https://papernotes.org/ACL2025/others/hata_trainable_and_hardware-efficient_hash-aware_top-k_attention_for_scalable_la/)  
 
 ## 一句话总结
 

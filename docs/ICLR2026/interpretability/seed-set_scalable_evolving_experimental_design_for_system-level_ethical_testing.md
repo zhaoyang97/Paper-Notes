@@ -7,6 +7,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [项目主页](https://anjaliparashar.github.io/seed-site/)
 - **领域**: AI 安全 / 自主系统评估
 - **关键词**: Ethical Testing, Bayesian Experimental Design, Gaussian Process, LLM Evaluator, Autonomous Systems
+- **网页版**: [https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/](https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/)
 
 ## 一句话总结
 

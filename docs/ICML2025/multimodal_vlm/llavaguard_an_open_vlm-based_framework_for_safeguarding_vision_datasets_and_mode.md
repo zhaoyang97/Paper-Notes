@@ -13,13 +13,17 @@ tags:
   - "图像审核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LlavaGuard: An Open VLM-based Framework for Safeguarding Vision Datasets and Models
 
 **会议**: ICML2025  
 **arXiv**: [2406.05113](https://arxiv.org/abs/2406.05113)  
 **代码**: [GitHub](https://ml-research.github.io/human-centered-genai/projects/llavaguard)  
 **领域**: VLM安全 / 内容审核  
-**关键词**: VLM safeguard, 内容安全, 安全分类体系, 策略自适应, 图像审核
+**关键词**: VLM safeguard, 内容安全, 安全分类体系, 策略自适应, 图像审核  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/](https://papernotes.org/ICML2025/multimodal_vlm/llavaguard_an_open_vlm-based_framework_for_safeguarding_vision_datasets_and_mode/)  
 
 ## 一句话总结
 

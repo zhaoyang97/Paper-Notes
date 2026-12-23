@@ -13,13 +13,17 @@ tags:
   - "3D身体动画"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViBES: A Conversational Agent with Behaviorally-Intelligent 3D Virtual Body
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.14234](https://arxiv.org/abs/2512.14234)  
 **代码**: [ai.stanford.edu/~juze/ViBES/](https://ai.stanford.edu/~juze/ViBES/)  
 **领域**: 人体理解 / 多模态交互  
-**关键词**: 对话式虚拟人, 多模态专家混合, 共语手势生成, 语音-动作同步, 3D身体动画
+**关键词**: 对话式虚拟人, 多模态专家混合, 共语手势生成, 语音-动作同步, 3D身体动画  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/](https://papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "外观生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianGrow: Geometry-aware Gaussian Growing from 3D Point Clouds with Text Guidance
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.05721](https://arxiv.org/abs/2604.05721)  
 **代码**: [https://weiqi-zhang.github.io/GaussianGrow](https://weiqi-zhang.github.io/GaussianGrow)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D高斯溅射, 点云, 文本引导, 多视图扩散, 外观生成
+**关键词**: 3D高斯溅射, 点云, 文本引导, 多视图扩散, 外观生成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/](https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/)  
 
 ## 一句话总结
 提出 GaussianGrow，通过从易获取的 3D 点云"生长"3D 高斯来替代从零预测几何+外观的传统方案，利用多视图扩散模型生成一致的外观监督，并通过重叠区域检测+迭代补全机制解决视图融合伪影和不可见区域问题，在合成和真实扫描点云上大幅超越 SOTA。

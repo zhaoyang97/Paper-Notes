@@ -14,13 +14,17 @@ tags:
   - "VarFormer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating Image Restoration with VAR's Distribution Alignment Prior
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.21063](https://arxiv.org/abs/2412.21063)  
 **代码**: [https://github.com/siywang541/Varformer](https://github.com/siywang541/Varformer)  
 **领域**: 图像生成/图像恢复  
-**关键词**: 图像恢复, VAR, 生成先验, 多尺度分布对齐, 通用退化恢复, VarFormer
+**关键词**: 图像恢复, VAR, 生成先验, 多尺度分布对齐, 通用退化恢复, VarFormer  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/](https://papernotes.org/CVPR2025/image_generation/navigating_image_restoration_with_vars_distribution_alignment_prior/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "加权打散势函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.28579](https://arxiv.org/abs/2611.28579)  
 **OpenReview**: [https://openreview.net/forum?id=UhhpilrXLJ](https://openreview.net/forum?id=UhhpilrXLJ)  
 **领域**: 学习理论  
-**关键词**: 在线学习, 弃权预测, 对抗注入, VC 维, 加权打散势函数
+**关键词**: 在线学习, 弃权预测, 对抗注入, VC 维, 加权打散势函数  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/](https://papernotes.org/ICLR2027/learning_theory/tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in/)  
 
 ## 一句话总结
 本文提出「加权打散势函数」（weighted shattering potential）及其多种变体，在对抗注入下的序贯弃权预测问题中，不仅在已知干净分布时将错误界改进至最优的 $O(d\log T)$，更在未知分布的盲对手场景下完整刻画了错误数与干净弃权数的紧致权衡（平衡速率 $\Theta(\sqrt{dT})$），并将该权衡拓展至删失反馈与自适应对手。

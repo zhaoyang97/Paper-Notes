@@ -13,13 +13,17 @@ tags:
   - "特征净化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeD-UD: An Influence-Driven and Hierarchically-Decoupled Information Bottleneck for Multimodal Intent Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SeD-UD_An_Influence-Driven_and_Hierarchically-Decoupled_Information_Bottleneck_for_Multimodal_Intent_CVPR_2026_paper.html)  
 **代码**: https://github.com/9meiye/SeD-UD  
 **领域**: 多模态VLM  
-**关键词**: 多模态意图识别, 信息瓶颈, 自适应压缩, 去冗余去噪解耦, 特征净化
+**关键词**: 多模态意图识别, 信息瓶颈, 自适应压缩, 去冗余去噪解耦, 特征净化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/](https://papernotes.org/CVPR2026/multimodal_vlm/sed-ud_an_influence-driven_and_hierarchically-decoupled_information_bottleneck_f/)  
 
 ## 一句话总结
 针对多模态意图识别中文本/语音/视觉特征里冗余与噪声并存的问题，SeD-UD 提出一个由「影响因子」驱动、能按样本动态调整瓶颈维度的信息瓶颈模块 IDAB，并把「去冗余」和「去噪」拆成分层解耦的两步——先在各单模态内并行去冗余、融合后再统一去噪，在 MIntRec、MELD-DA、CH-SIMS 上超过现有 SOTA。

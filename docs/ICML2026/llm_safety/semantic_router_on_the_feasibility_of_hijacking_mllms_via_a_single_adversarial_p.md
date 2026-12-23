@@ -13,13 +13,17 @@ tags:
   - "无状态决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Router: On the Feasibility of Hijacking MLLMs via a Single Adversarial Perturbation
 
 **会议**: ICML2026  
 **arXiv**: [2511.20002](https://arxiv.org/abs/2511.20002)  
 **代码**: https://github.com/lcycode/semantic-router  
 **领域**: 安全  
-**关键词**: 图像劫持, 通用对抗扰动, MLLM 安全, 语义路由, 无状态决策
+**关键词**: 图像劫持, 通用对抗扰动, MLLM 安全, 语义路由, 无状态决策  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/](https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/)  
 
 ## 一句话总结
 本文提出一种新的威胁——语义感知劫持：用**单张**通用对抗扰动充当"语义路由器"，根据当前帧的视觉语义把同一个 MLLM 路由到攻击者预设的不同目标输出；通过对潜空间几何性质的理论分析推导出可行性边界，再用 SORT 优化算法把它造出来，在 Qwen 上用一张帧对 5 个目标实现 66% 的攻击成功率。

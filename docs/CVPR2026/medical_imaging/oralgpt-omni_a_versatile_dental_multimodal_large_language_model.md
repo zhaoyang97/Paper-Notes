@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OralGPT-Omni: A Versatile Dental Multimodal Large Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_OralGPT-Omni_A_Versatile_Dental_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称 code/benchmark/models 将公开）  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 牙科 MLLM、临床思维链、四阶段训练、统一基准、GRPO
+**关键词**: 牙科 MLLM、临床思维链、四阶段训练、统一基准、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/](https://papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/)  
 
 ## 一句话总结
 OralGPT-Omni 是首个牙科专用多模态大模型，通过构建模仿放射科医生诊断流程的 TRACE-CoT 思维链数据 + 四阶段渐进训练，在覆盖五模态五任务的统一基准 MMOral-Uni 上拿到 51.84 分，远超 GPT-5 的 15.42。

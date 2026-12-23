@@ -13,13 +13,17 @@ tags:
   - "错位采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASPO: Joint Prompt Optimization for LLM-based Multi-Agent Systems
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06623](https://arxiv.org/abs/2605.06623)  
 **代码**: https://github.com/wangzx1219/MASPO  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 联合提示优化, 信用分配, 进化束搜索, 错位采样
+**关键词**: 多智能体系统, 联合提示优化, 信用分配, 进化束搜索, 错位采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/](https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/)  
 
 ## 一句话总结
 MASPO 通过多粒度联合评价（局部有效性 + 前瞻潜力 + 全局对齐）+ 错位案例驱动的进化束搜索，在不依赖标注的前提下端到端地为整条多智能体链路联合优化角色提示词，6 个任务上平均提升约 2.9 分。

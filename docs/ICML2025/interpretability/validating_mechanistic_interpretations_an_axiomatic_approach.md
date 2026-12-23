@@ -13,13 +13,17 @@ tags:
   - "compositional analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Validating Mechanistic Interpretations: An Axiomatic Approach
 
 **会议**: ICML2025  
 **arXiv**: [2407.13594](https://arxiv.org/abs/2407.13594)  
 **代码**: [GitHub](https://github.com/nilspalumbo/axiomatic-validation)  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: mechanistic interpretability, axiomatic validation, abstract interpretation, 2-SAT, compositional analysis
+**关键词**: mechanistic interpretability, axiomatic validation, abstract interpretation, 2-SAT, compositional analysis  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/](https://papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/)  
 
 ## 一句话总结
 

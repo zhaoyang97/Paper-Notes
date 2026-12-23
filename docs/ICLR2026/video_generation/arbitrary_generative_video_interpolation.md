@@ -13,13 +13,17 @@ tags:
   - "Any-length Generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary Generative Video Interpolation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00578](https://arxiv.org/abs/2510.00578)  
 **代码**: [项目主页](https://mcg-nju.github.io/ArbInterp-Web/)  
 **领域**: 视频理解 / 视频生成  
-**关键词**: Video Frame Interpolation, Generative VFI, RoPE, Temporal Conditioning, Any-length Generation
+**关键词**: Video Frame Interpolation, Generative VFI, RoPE, Temporal Conditioning, Any-length Generation  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/](https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "鲁棒学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neighbor-aware Instance Refining with Noisy Labels for Cross-Modal Retrieval
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.24064](https://arxiv.org/abs/2512.24064)  
 **代码**: [GitHub](https://github.com/perquisite/NIRNL)  
 **领域**: 信息检索  
-**关键词**: 跨模态检索, 噪声标签, 邻域感知, 实例精炼, 鲁棒学习
+**关键词**: 跨模态检索, 噪声标签, 邻域感知, 实例精炼, 鲁棒学习  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/](https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/)  
 
 ## 一句话总结
 

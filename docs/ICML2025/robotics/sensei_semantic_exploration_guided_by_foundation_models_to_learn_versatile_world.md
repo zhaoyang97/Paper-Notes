@@ -14,13 +14,17 @@ tags:
   - "DreamerV3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models
 
 **会议**: ICML2025  
 **arXiv**: [2503.01584](https://arxiv.org/abs/2503.01584)  
 **代码**: [项目主页](https://sites.google.com/view/sensei-paper)  
 **领域**: 世界模型 / 内在探索  
-**关键词**: 世界模型, 内在动机, VLM引导探索, 语义奖励蒸馏, Model-based RL, DreamerV3
+**关键词**: 世界模型, 内在动机, VLM引导探索, 语义奖励蒸馏, Model-based RL, DreamerV3  
+**网页版**: [https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/](https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/)  
 
 ## 一句话总结
 

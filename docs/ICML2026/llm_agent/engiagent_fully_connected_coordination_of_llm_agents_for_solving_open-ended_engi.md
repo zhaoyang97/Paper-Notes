@@ -13,13 +13,17 @@ tags:
   - "反馈路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EngiAgent: Fully Connected Coordination of LLM Agents for Solving Open-ended Engineering Problems with Feasible Solutions
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02289](https://arxiv.org/abs/2605.02289)  
 **代码**: https://github.com/AI4Engi/EngiAgent (有)  
 **领域**: LLM Agent  
-**关键词**: 全连接协调器, 可行性, 工程建模, 多 Agent, 反馈路由
+**关键词**: 全连接协调器, 可行性, 工程建模, 多 Agent, 反馈路由  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/](https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/)  
 
 ## 一句话总结
 EngiAgent 把工程问题求解拆成 Analyzer/Modeler/Verifier/Solver/Evaluator 五个专家 Agent，再用一个**全连接协调器**动态路由反馈（而不是走固定流水线），让 GPT-4o 上工程任务的可行解率从 5.66%（zero-shot）/7.55%（MM-Agent）一跃到 64.15%，平均比此前 SOTA 提升约 7 倍。

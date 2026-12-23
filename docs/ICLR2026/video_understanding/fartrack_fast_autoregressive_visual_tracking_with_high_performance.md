@@ -14,6 +14,9 @@ tags:
   - "ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FARTrack: Fast Autoregressive Visual Tracking with High Performance
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/MIV-XJTU/FARTrack](https://github.com/MIV-XJTU/FARTrack)  
 **领域**: 视觉目标跟踪 / 高效模型  
 **关键词**: 视觉跟踪, 自回归, 自蒸馏, Token稀疏化, 实时跟踪, ViT  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/](https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/)  
 
 ## 一句话总结
 FARTrack 把 ARTrack 系列的自回归生成式跟踪框架做"瘦身"，用**任务特定自蒸馏**逐层压缩模型深度、用**帧间自回归稀疏化**裁掉模板里的背景冗余 token，在 GOT-10k 上 70.6% AO 的同时把速度拉到 GPU 343 FPS / CPU 121 FPS，兼顾了高性能与实时性。

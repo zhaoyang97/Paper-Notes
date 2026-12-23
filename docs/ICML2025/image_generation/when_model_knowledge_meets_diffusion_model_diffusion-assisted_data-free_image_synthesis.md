@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDIS: When Model Knowledge Meets Diffusion Model
 
 **会议**: ICML2025  
 **arXiv**: [2506.15381](https://arxiv.org/abs/2506.15381)  
 **代码**: 无  
 **领域**: 扩散模型 / 无数据学习  
-**关键词**: Data-Free Image Synthesis, Diffusion Model, Domain Alignment, Class Alignment Token, Knowledge Distillation
+**关键词**: Data-Free Image Synthesis, Diffusion Model, Domain Alignment, Class Alignment Token, Knowledge Distillation  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/](https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/)  
 
 ## 一句话总结
 提出DDIS——首个利用T2I扩散模型作为图像先验的无数据图像合成方法，通过Domain Alignment Guidance (DAG)在扩散采样过程中对齐BN层域统计量、Class Alignment Token (CAT)编码类特定属性，在ImageNet-1k和多域PACS上全面超越现有DFIS方法。

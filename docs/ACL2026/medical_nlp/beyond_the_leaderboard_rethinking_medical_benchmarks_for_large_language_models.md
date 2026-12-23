@@ -13,13 +13,17 @@ tags:
   - "数据污染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Leaderboard: Rethinking Medical Benchmarks for Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2508.04325](https://arxiv.org/abs/2508.04325)  
 **代码**: 待确认  
 **领域**: 医学 NLP / LLM 评测 / Benchmark 审计  
-**关键词**: MedCheck, 医学 benchmark, 生命周期评估, 临床效度, 数据污染
+**关键词**: MedCheck, 医学 benchmark, 生命周期评估, 临床效度, 数据污染  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/](https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/)  
 
 ## 一句话总结
 作者提出 MedCheck——首个面向医学 LLM benchmark **生命周期**的评估框架，把 benchmark 构建拆成 5 个阶段共 46 条标准，用它对 56 个医学 benchmark 做审计，发现医学 NLP 评测领域存在 3 个系统性问题：(1) 50% 不对齐任何医学标准（ICD/SNOMED），(2) 88% 不处理数据污染，(3) 89% 不测模型 robustness、91% 不测 uncertainty——结论是当前"排行榜进步"很大程度是幻象。

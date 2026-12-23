@@ -13,13 +13,17 @@ tags:
   - "可解释推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QoQ-Med: Building Multimodal Clinical Foundation Models with Domain-Aware GRPO Training
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.00711](https://arxiv.org/abs/2506.00711)  
 **代码**: 权重和训练管线已发布  
 **领域**: 医学图像  
-**关键词**: 多模态临床, GRPO, 领域感知强化学习, ECG+影像+文本, 可解释推理
+**关键词**: 多模态临床, GRPO, 领域感知强化学习, ECG+影像+文本, 可解释推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/](https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/)  
 
 ## 一句话总结
 QoQ-Med 构建了覆盖 9 个临床模态（1D ECG + 6 类 2D 影像 + 2 类 3D 扫描）的多模态临床基础模型，提出域感知相对策略优化（DRPO）——通过层级温度缩放（域间 × 域内 K-means 聚类）解决模态/难度不平衡问题，在 261 万指令调优对上训练后平均 F1 达 0.295（vs GRPO 0.193，+52.8%），8 个模态中 6 个最优。

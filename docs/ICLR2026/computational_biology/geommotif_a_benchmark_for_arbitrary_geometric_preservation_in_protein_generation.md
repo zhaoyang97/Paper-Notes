@@ -13,6 +13,9 @@ tags:
   - "modality-agnostic benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeomMotif: A Benchmark for Arbitrary Geometric Preservation in Protein Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub + HuggingFace 数据集](https://openreview.net/forum?id=b4C3zAzRgH)（论文提供）  
 **领域**: 计算生物学 / 蛋白质生成 / Benchmark  
 **关键词**: motif scaffolding, 几何保持, 蛋白质生成, SUN score, modality-agnostic benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/](https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/)  
 
 ## 一句话总结
 GeomMotif 把蛋白质 motif scaffolding 任务从"功能位点"中解耦出来，构造了 57 个保证可解、模态无关的"纯几何保持"任务，用统一的 SUN（成功×独特×新颖）指标系统揭示出结构类模型远超序列类模型、以及结构条件反而可能干扰生成等反直觉现象。

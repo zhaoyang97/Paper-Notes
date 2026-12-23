@@ -13,13 +13,17 @@ tags:
   - "grokking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Solve Layerwise Linear Models First to Understand Neural Dynamical Phenomena
 
 **会议**: ICML2025  
 **arXiv**: [2502.21009](https://arxiv.org/abs/2502.21009)  
 **代码**: 无（理论/立场论文）  
 **领域**: 理论（深度学习理论、优化动力学）  
-**关键词**: layerwise linear models, dynamical feedback principle, neural collapse, emergence, lazy/rich regime, grokking
+**关键词**: layerwise linear models, dynamical feedback principle, neural collapse, emergence, lazy/rich regime, grokking  
+**网页版**: [https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/](https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/)  
 
 ## 一句话总结
 

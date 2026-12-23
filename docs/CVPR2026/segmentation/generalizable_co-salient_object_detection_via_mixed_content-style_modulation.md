@@ -13,13 +13,17 @@ tags:
   - "风格增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Co-Salient Object Detection via Mixed Content-Style Modulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Generalizable_Co-Salient_Object_Detection_via_Mixed_Content-Style_Modulation_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 协同显著性检测 / 分割  
-**关键词**: 协同显著目标检测, 域泛化, 内容-风格调制, CLIP语义嵌入, 风格增强
+**关键词**: 协同显著目标检测, 域泛化, 内容-风格调制, CLIP语义嵌入, 风格增强  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/](https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/)  
 
 ## 一句话总结
 本文提出 CoMCS，用「内容调制 + 风格调制」双管齐下提升协同显著目标检测（CoSOD）在未见域上的泛化能力：用 CLIP 语义嵌入注入域不变的场景结构先验（MCM），用特征统计量合成扩展训练域风格（MSM），再用均匀性损失把原型在超球面上推开（SCM），在 CoCA 等四个 benchmark（含自建的未见域数据集 UND）上全面超越 17 个 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Visual Jenga"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physical Object Understanding with a Physically Controllable World Model
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.00439](https://arxiv.org/abs/2606.00439)  
 **代码**: https://neuroailab.github.io/psi-website/blog.html (有)  
 **领域**: 视频生成 / 世界模型 / 物理场景理解  
-**关键词**: 概率世界模型, 自回归序列建模, 光流 token, 可移动物体发现, Visual Jenga
+**关键词**: 概率世界模型, 自回归序列建模, 光流 token, 可移动物体发现, Visual Jenga  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/](https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/)  
 
 ## 一句话总结
 本文把"世界模型"重新表述成一个能查询任意视觉变量条件分布的概率图模型（PGM），并用 GPT 式 next-token 预测高效训练出一个 70 亿参数、以 RGB / 光流 / 相机 token 描述场景的可物理操控世界模型 PSI；训练完成后无需任何专门头部，仅靠"虚拟戳一下看哪些像素一起动"就能零样本做出可移动物体分割（SpelkeBench SOTA）、铰接部件发现、3D 物体操控与 Visual Jenga 等一系列物理理解任务。

@@ -12,13 +12,17 @@ tags:
   - "Decoder-only LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mimir: Improving Video Diffusion Models for Precise Text Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.03085](https://arxiv.org/abs/2412.03085)  
 **代码**: [https://lucaria-academy.github.io/Mimir/](https://lucaria-academy.github.io/Mimir/)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 视频生成, 文本理解, 大语言模型, Token融合, Decoder-only LLM
+**关键词**: 视频生成, 文本理解, 大语言模型, Token融合, Decoder-only LLM  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/](https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/)  
 
 ## 一句话总结
 Mimir 提出一个端到端训练框架，通过精心设计的 Token Fuser 将 decoder-only LLM（Phi-3.5）的强文本理解能力与传统 text encoder（T5）的稳定特征无损融合，显著提升视频扩散模型的文本理解精度，尤其在多物体、空间关系和时序理解上大幅领先现有方法。

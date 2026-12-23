@@ -14,6 +14,9 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Proximal Policy Optimization: Mini-Critics Boost LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / RL4LLM  
 **关键词**: PPO, 非对称 actor-critic, mini-critic 集成, 价值估计, 熵正则, RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/)  
 
 ## 一句话总结
 AsyPPO 用两个轻量 mini-critic（在 prompt 级别不重叠的数据分片上训练）替代与 actor 同等大小的笨重 critic，既恢复了 PPO 价值函数的作用又保持 GRPO 级别的开销，并进一步用两个 critic 的"分歧度"信号去做优势屏蔽和熵过滤，在 Qwen3-4B/8B/14B 上稳定超越 GRPO 和经典 PPO。

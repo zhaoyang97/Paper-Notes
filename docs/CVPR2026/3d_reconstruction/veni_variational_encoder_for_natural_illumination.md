@@ -13,13 +13,17 @@ tags:
   - "Vector Neurons"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VENI: Variational Encoder for Natural Illumination
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Walker_VENI_Variational_Encoder_for_Natural_Illumination_CVPR_2026_paper.html)  
 **项目页**: https://paul-pw.github.io/veni  
 **领域**: 重建与渲染  
-**关键词**: 旋转等变, 变分自编码器, 球面神经场, 环境贴图, Vector Neurons
+**关键词**: 旋转等变, 变分自编码器, 球面神经场, 环境贴图, Vector Neurons  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/](https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/)  
 
 ## 一句话总结
 VENI 用一个 SO(2) 旋转等变的变分自编码器为户外自然光照建立先验：以新的 Vector Neuron Vision Transformer（VN-ViT）作编码器、沿用 RENI++ 的等变神经场作解码器，把球面环境贴图直接编码成结构良好、唯一性强的隐空间，从而比只有解码器的 RENI++ 插值更平滑、可扩展到大数据集，并提升逆渲染等下游任务表现。

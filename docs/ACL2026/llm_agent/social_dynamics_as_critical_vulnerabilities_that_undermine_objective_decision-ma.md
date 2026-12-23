@@ -13,13 +13,17 @@ tags:
   - "决策鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Dynamics as Critical Vulnerabilities that Undermine Objective Decision-Making in LLM Collectives
 
 **会议**: ACL2026  
 **arXiv**: [2604.06091](https://arxiv.org/abs/2604.06091)  
 **代码**: 无公开代码  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 社会从众, 对抗性同伴, 代表智能体, 决策鲁棒性
+**关键词**: 多智能体系统, 社会从众, 对抗性同伴, 代表智能体, 决策鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/](https://papernotes.org/ACL2026/llm_agent/social_dynamics_as_critical_vulnerabilities_that_undermine_objective_decision-ma/)  
 
 ## 一句话总结
 这篇论文证明，LLM 多智能体系统中的代表智能体不仅会受自身推理能力限制，还会被同伴数量、同伴能力、论证长度和修辞风格等“社会动力学”显著影响，从而在有客观答案的任务上做出错误决策。

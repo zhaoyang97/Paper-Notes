@@ -12,13 +12,17 @@ tags:
   - "工业部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACLR: A Scalable and Efficient Retrieval-Based Method for Industrial Product Attribute Value Identification
 
 **会议**: ACL 2025  
 **arXiv**: [2501.03835](https://arxiv.org/abs/2501.03835)  
 **代码**: 有 ([https://github.com/SuYindu/TACLR](https://github.com/SuYindu/TACLR))  
 **领域**: 其他  
-**关键词**: 产品属性值识别, 对比学习, 分类感知负采样, 检索范式, 工业部署
+**关键词**: 产品属性值识别, 对比学习, 分类感知负采样, 检索范式, 工业部署  
+**网页版**: [https://papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/](https://papernotes.org/ACL2025/others/taclr_a_scalable_and_efficient_retrieval-based_method_for_industrial_product_att/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Legal Reasoning Traces with Legal Issue Tree Rubrics
 
 **会议**: ACL 2026  
 **arXiv**: [2512.01020](https://arxiv.org/abs/2512.01020)  
 **代码**: 论文声明全开源（GitHub repo）  
 **领域**: LLM 评测 / 法律 / 推理链评估  
-**关键词**: legal judgment prediction, issue tree, rubric-based judge, RAG, GRPO
+**关键词**: legal judgment prediction, issue tree, rubric-based judge, RAG, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/)  
 
 ## 一句话总结
 LEGIT 把韩国民事/行政判决书自动抽成「层级化的争议点树」当 rubric，让 LLM-as-judge 既能评 "issue coverage" 又能评 "issue correctness"，并据此发现 RAG 与 RL 在法律推理上有互补效应：RAG 全面提升、RL 牺牲覆盖换正确性。

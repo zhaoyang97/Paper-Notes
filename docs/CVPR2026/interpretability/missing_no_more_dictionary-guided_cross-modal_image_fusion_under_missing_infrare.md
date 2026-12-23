@@ -13,13 +13,17 @@ tags:
   - "大语言模型先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.08018](https://arxiv.org/abs/2603.08018)  
 **代码**: [https://github.com/harukiv/DCMIF](https://github.com/harukiv/DCMIF)  
 **领域**: 可解释性  
-**关键词**: 红外-可见光融合, 缺失模态, 卷积字典学习, 系数域推理, 大语言模型先验
+**关键词**: 红外-可见光融合, 缺失模态, 卷积字典学习, 系数域推理, 大语言模型先验  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/](https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/)  
 
 ## 一句话总结
 提出首个在系数域（而非像素域）进行红外缺失条件下跨模态融合的框架：通过共享卷积字典建立 IR-VIS 统一原子空间，在系数域完成 VIS→IR 推理和自适应融合，配合冻结 LLM 提供弱语义先验进行热信息补全，在仅输入可见光图像的条件下达到接近双模态融合方法的性能。

@@ -14,6 +14,9 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-Steer: Disentangled Continuous Style Control without Parallel Corpora
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/APTX574/Causal-Steer](https://github.com/APTX574/Causal-Steer)  
 **领域**: LLM 其他  
 **关键词**: activation steering, style control, LoRA, causal intervention, contrastive learning, PCA denoising  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/](https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/)  
 
 ## 一句话总结
 本文提出 Causal-Steer：把 LoRA 当成一次"因果干预"，在**同一条输入**上对比加/不加 LoRA 扰动的激活差，从而摆脱平行语料、抽出一条干净的风格向量，再经 PCA 去噪 + 几何中位数鲁棒聚合，最终在推理时用一个标量 $\alpha$ 实现连续、双向、可线性插值的 LLM 风格控制。

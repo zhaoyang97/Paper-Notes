@@ -13,13 +13,17 @@ tags:
   - "VA-SafetyBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA: Low-Resource Safety Alignment for Multimodal Large Language Models via Synthetic Embeddings
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12562](https://arxiv.org/abs/2502.12562)  
 **代码**: [https://github.com/ZeroNLP/SEA](https://github.com/ZeroNLP/SEA)  
 **领域**: 对齐RLHF  
-**关键词**: safety alignment, multimodal LLM, synthetic embeddings, low-resource, VA-SafetyBench
+**关键词**: safety alignment, multimodal LLM, synthetic embeddings, low-resource, VA-SafetyBench  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/](https://papernotes.org/ACL2025/llm_alignment/sea_lowresource_safety_alignment_for_multimodal/)  
 
 ## 一句话总结
 提出 SEA 框架，通过梯度优化生成合成模态 embedding（不需要真实图像/视频/音频），仅用文本安全数据就能实现多模态 LLM 的安全对齐，在单张 RTX3090 上 24 秒即可合成高质量 embedding，同时发布了视频和音频安全基准 VA-SafetyBench。

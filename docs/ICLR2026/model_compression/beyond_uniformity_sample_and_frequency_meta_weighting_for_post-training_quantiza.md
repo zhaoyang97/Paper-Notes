@@ -13,6 +13,9 @@ tags:
   - "元学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Uniformity: Sample and Frequency Meta Weighting for Post-Training Quantization of Diffusion Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 模型压缩 / 扩散模型量化  
 **关键词**: 后训练量化、扩散模型、校准样本加权、频率域损失、元学习  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/](https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/)  
 
 ## 一句话总结
 本文提出一种面向扩散模型后训练量化的样本与频率元加权方法，不再把所有校准样本和频率成分一视同仁，而是通过双层优化自动学习哪些样本、哪些时间步频率成分更该影响量化校准，从而在低比特扩散模型上稳定降低 FID。

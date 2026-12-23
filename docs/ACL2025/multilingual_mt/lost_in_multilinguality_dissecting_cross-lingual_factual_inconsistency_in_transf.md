@@ -13,13 +13,17 @@ tags:
   - "multilingual LM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Multilinguality: Dissecting Cross-lingual Factual Inconsistency in Transformer Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2504.04264](https://arxiv.org/abs/2504.04264)  
 **代码**: [https://github.com/boschresearch/KLAR-CLC](https://github.com/boschresearch/KLAR-CLC)  
 **领域**: 多语言翻译  
-**关键词**: cross-lingual consistency, mechanistic interpretability, language transition, factual knowledge, multilingual LM
+**关键词**: cross-lingual consistency, mechanistic interpretability, language transition, factual knowledge, multilingual LM  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/](https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/)  
 
 ## 一句话总结
 用机制可解释性方法解剖多语言 LLM 的跨语言事实不一致问题，发现模型在大多数层中以语言无关的概念空间处理知识，但在最后几层的"语言转换"过程中失败导致不一致，提出线性快捷方法绕过最后层以提升一致性和准确率。

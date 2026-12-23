@@ -13,6 +13,9 @@ tags:
   - "low-NFE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Solver: A Generalized ODE Solver for Diffusion Models with Dual Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 采样加速  
 **关键词**: ODE solver, learnable sampler, prediction interpolation, domain selection, low-NFE  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/](https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/)  
 
 ## 一句话总结
 提出 Dual-Solver，通过三组可学习参数（预测类型插值 $\gamma$、积分域选择 $\tau$、残差调整 $\kappa$）泛化扩散模型多步采样器，用冻结预训练分类器（MobileNet/CLIP）的分类损失学习参数（无需教师轨迹），在 3-9 NFE 低步区间全面优于 DPM-Solver++ 等方法。

@@ -13,13 +13,17 @@ tags:
   - "CroCo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuM: Multi-View Masked Image Modeling for 3D Vision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nordstrom_MuM_Multi-View_Masked_Image_Modeling_for_3D_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/davnords/mum  
 **领域**: 自监督学习  
-**关键词**: 掩码图像建模, 多视图自监督, 3D特征学习, MAE, CroCo
+**关键词**: 掩码图像建模, 多视图自监督, 3D特征学习, MAE, CroCo  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/](https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/)  
 
 ## 一句话总结
 MuM 把 MAE 的「掩码-重建」目标从单图直接推广到同一场景的任意多视图（最多 24 张），用一个轻量的多视图解码器在帧间做交替注意力，预训练出几何感强的特征编码器；在前馈三维重建、稠密匹配、相对位姿等 3D 任务上，用约 1/30 的训练算力超过了 DINOv3 和 CroCo v2。

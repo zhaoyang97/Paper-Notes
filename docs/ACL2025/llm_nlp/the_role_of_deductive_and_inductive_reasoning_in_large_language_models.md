@@ -13,13 +13,17 @@ tags:
   - "认知科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Role of Deductive and Inductive Reasoning in Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.02892](https://arxiv.org/abs/2410.02892)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 演绎推理, 归纳推理, 提示工程, 复杂度评估, 认知科学
+**关键词**: 演绎推理, 归纳推理, 提示工程, 复杂度评估, 认知科学  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/the_role_of_deductive_and_inductive_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 

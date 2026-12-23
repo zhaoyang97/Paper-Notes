@@ -12,6 +12,9 @@ tags:
   - "长视频一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AAD-1: Asymmetric Adversarial Distillation for One-Step Autoregressive Video Generation
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://aad-1.github.io/  
 **领域**: 视频生成  
 **关键词**: 视频生成、自回归扩散、一步蒸馏、对抗蒸馏、长视频一致性  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/](https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/)  
 
 ## 一句话总结
 AAD-1 用“因果生成器 + 双向视频级判别器”的非对称对抗蒸馏和 DMD warmup，把自回归 image-to-video 生成压缩到每个 chunk 只需一步采样，同时缓解 motion collapse 和长程漂移。

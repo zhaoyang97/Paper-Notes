@@ -13,13 +13,17 @@ tags:
   - "时序推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroundVTS: Visual Token Sampling in Multimodal Large Language Models for Video Temporal Grounding
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02093](https://arxiv.org/abs/2604.02093)  
 **代码**: 有（GitHub）  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 视频时序定位、视觉token采样、查询引导、视频大语言模型、时序推理
+**关键词**: 视频时序定位、视觉token采样、查询引导、视频大语言模型、时序推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/](https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/)  
 
 ## 一句话总结
 提出 GroundVTS，一种在视频大语言模型中进行查询引导的细粒度视觉token采样架构，通过在 token 级别自适应保留与查询相关的时空信息，在 Charades-STA 上 mIoU 提升 18.4 点，QVHighlights 上 mAP 提升 20.6 点。

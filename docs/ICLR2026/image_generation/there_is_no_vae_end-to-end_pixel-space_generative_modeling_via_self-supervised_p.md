@@ -13,13 +13,17 @@ tags:
   - "表征一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # There is No VAE: End-to-End Pixel-Space Generative Modeling via Self-Supervised Pre-Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HbUoKPIZmp](https://openreview.net/forum?id=HbUoKPIZmp)  
 **代码**: https://github.com/AMAP-ML/EPG  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 像素空间生成、扩散模型、一致性模型、自监督预训练、表征一致性
+**关键词**: 像素空间生成、扩散模型、一致性模型、自监督预训练、表征一致性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/](https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/)  
 
 ## 一句话总结
 本文提出 EPG（End-to-end Pixel-space Generative model），用「自监督预训练编码器 + 端到端微调解码器」的两阶段框架，**彻底丢掉 VAE**、直接在像素空间训练扩散和一致性模型，在 ImageNet-256 上做到 1.58 FID（75 NFE），用约 30% 的 DiT 训练算力反超 DiT/SiT，并首次在不依赖 VAE/预训练扩散模型的前提下把一致性模型直接训到 8.82 FID（单步）。

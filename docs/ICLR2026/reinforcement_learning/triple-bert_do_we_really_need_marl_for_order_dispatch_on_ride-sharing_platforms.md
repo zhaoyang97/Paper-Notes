@@ -13,13 +13,17 @@ tags:
   - "TD3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triple-BERT：在网约车派单上我们真的需要 MARL 吗？
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=symgW6FhA6](https://openreview.net/forum?id=symgW6FhA6)  
 **代码**: https://github.com/RS2002/Triple-BERT (有)  
 **领域**: 强化学习  
-**关键词**: 网约车派单, 单智能体强化学习, 动作分解, BERT, TD3
+**关键词**: 网约车派单, 单智能体强化学习, 动作分解, BERT, TD3  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/](https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/)  
 
 ## 一句话总结
 针对网约车实时派单这一"本质上是中心化、却长期被当成多智能体问题硬解"的任务，本文用一个中心化的单智能体强化学习框架 Triple-BERT（变体 TD3 + 动作分解 + BERT 网络 + 两阶段训练）取代主流 MARL，在曼哈顿真实打车数据上比当前最优方法整体提升约 11.95%，服务订单数 +4.26%、接驾时间 -22.25%。

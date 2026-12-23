@@ -13,13 +13,17 @@ tags:
   - "TPSS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-AVS: LiDAR-based 3D Auto-Vocabulary Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.09126](https://arxiv.org/abs/2406.09126)  
 **代码**: [https://github.com/ozzyou/3D-AVS](https://github.com/ozzyou/3D-AVS)  
 **领域**: 自动驾驶 / 3D点云分割 / 开放词表  
-**关键词**: Auto-Vocabulary, LiDAR Segmentation, CLIP, open-vocabulary, TPSS
+**关键词**: Auto-Vocabulary, LiDAR Segmentation, CLIP, open-vocabulary, TPSS  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/](https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/)  
 
 ## 一句话总结
 提出3D-AVS，首个针对LiDAR点云的**自动词表分割**方法：无需用户指定目标类别，系统自动从图像和点云中识别场景中存在的语义实体并生成词表，再用开放词表分割器完成逐点语义分割，在nuScenes和ScanNet200上展示了生成精细语义类别的能力。

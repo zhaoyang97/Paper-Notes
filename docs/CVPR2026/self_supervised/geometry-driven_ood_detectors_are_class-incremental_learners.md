@@ -13,6 +13,9 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-driven OOD Detectors Are Class-Incremental Learners
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Wangwang-Jia/GOD  
 **领域**: 持续学习 / 类增量学习  
 **关键词**: 类增量学习, OOD检测, 等角紧框架(ETF), 神经坍缩, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/](https://papernotes.org/CVPR2026/self_supervised/geometry-driven_ood_detectors_are_class-incremental_learners/)  
 
 ## 一句话总结
 GOD 把"每个任务的分类头同时具备 IND 识别 + OOD 拒识能力"作为类增量学习的充分条件，用固定的等角紧框架(ETF)锚点替换可学习分类头，配合 ETF loss(类间分离)与 ArcFace loss(类内紧致)在统一几何空间里把"分类"和"不确定度估计"合二为一，使跨任务路由从脆弱的 Task-ID 预测器变成天然涌现的 OOD 判决，在 4 个 benchmark 上达到 SOTA。

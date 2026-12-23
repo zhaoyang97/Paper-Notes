@@ -13,6 +13,9 @@ tags:
   - "Besiege"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AI4Science-WestlakeU/BuildArena  
 **领域**: LLM评估 / 具身智能 / 工程构建  
 **关键词**: LLM基准, 物理仿真, 3D构建, 智能体工作流, Besiege  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/](https://papernotes.org/ICML2026/llm_evaluation/buildarena_a_physics-aligned_interactive_benchmark_of_llms_for_engineering_const/)  
 
 ## 一句话总结
 BuildArena 把 LLM 丢进物理沙盒游戏 Besiege 里，让它用自然语言一砖一瓦搭桥、造车、造火箭，再用物理引擎跑仿真打分，从而第一次系统评测了 LLM"把语言变成能跑得动的真实结构"的工程构建能力——结果显示只有 GPT-5 在难任务上勉强能打，其余模型在 Hard 级别几乎全军覆没。

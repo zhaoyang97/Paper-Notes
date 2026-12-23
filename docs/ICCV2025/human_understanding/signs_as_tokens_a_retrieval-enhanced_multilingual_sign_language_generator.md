@@ -13,13 +13,17 @@ tags:
   - "动作离散化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/signs_as_tokens_a_retrieval-enhanced_multilingual_sign_language_generator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/signs_as_tokens_a_retrieval-enhanced_multilingual_sign_language_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Signs as Tokens: A Retrieval-Enhanced Multilingual Sign Language Generator
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.17799](https://arxiv.org/abs/2411.17799)  
 **代码**: [项目主页](https://2000zrl.github.io/soke/)  
 **领域**: 人体理解  
-**关键词**: 手语生成, 多语言手语, 自回归语言模型, 检索增强生成, 动作离散化
+**关键词**: 手语生成, 多语言手语, 自回归语言模型, 检索增强生成, 动作离散化  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/signs_as_tokens_a_retrieval-enhanced_multilingual_sign_language_generator/](https://papernotes.org/ICCV2025/human_understanding/signs_as_tokens_a_retrieval-enhanced_multilingual_sign_language_generator/)  
 
 ## 一句话总结
 

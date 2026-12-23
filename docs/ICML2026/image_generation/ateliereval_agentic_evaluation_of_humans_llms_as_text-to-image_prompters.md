@@ -13,6 +13,9 @@ tags:
   - "人机对比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtelierEval: Agentic Evaluation of Humans & LLMs as Text-to-Image Prompters
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文说明已发布工具与数据，但缓存正文未给出仓库 URL  
 **领域**: 图像生成 / T2I 评测  
 **关键词**: 文本到图像, 提示词能力评测, Agent-as-a-Judge, 多模态大模型, 人机对比  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/](https://papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/)  
 
 ## 一句话总结
 AtelierEval 首次把文本到图像流程中的“提示词编写者”作为评测对象，用 360 个专家任务、三类认知任务和 AtelierJudge agentic evaluator 系统量化人类与 MLLM 的提示词能力，并发现图像模仿式 prompting 往往比纯文本规划式 prompting 更可靠。

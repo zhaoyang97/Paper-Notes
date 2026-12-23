@@ -13,13 +13,17 @@ tags:
   - "LoRA微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamRelation: Bridging Customization and Relation Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.23280](https://arxiv.org/abs/2410.23280)  
 **代码**: [https://github.com/shi-qingyu/DreamRelation](https://github.com/shi-qingyu/DreamRelation)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 关系感知定制生成, 多目标定制, 关键点匹配损失, 局部特征注入, LoRA微调
+**关键词**: 关系感知定制生成, 多目标定制, 关键点匹配损失, 局部特征注入, LoRA微调  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/](https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/)  
 
 ## 一句话总结
 DreamRelation 提出了一种关系感知的定制化图像生成框架，通过精心构建的解耦数据引擎、关键点匹配损失（KML）和局部 token 注入三大设计，在保持多目标身份一致性的同时准确生成文本指定的目标间关系（如拥抱、骑行等），在 RelationBench 上全面超越现有方法。

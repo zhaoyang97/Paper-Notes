@@ -13,13 +13,17 @@ tags:
   - "复合损失函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Losses that Cook: Topological Optimal Transport for Structured Recipe Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02531](https://arxiv.org/abs/2601.02531)  
 **代码**: [GitHub](https://github.com/DarthReca/losses-cook)  
 **领域**: LLM 其他  
-**关键词**: 食谱生成, 拓扑损失, 最优传输, 结构化文本生成, 复合损失函数
+**关键词**: 食谱生成, 拓扑损失, 最优传输, 结构化文本生成, 复合损失函数  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/](https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/)  
 
 ## 一句话总结
 提出一种基于 Sinkhorn 散度的拓扑损失函数，将食材列表表示为嵌入空间中的点云，最小化预测与真实食材之间的几何差异，显著提升结构化食谱生成中食材召回率和数量精度，在人类评估中 62% 的情况被偏好。

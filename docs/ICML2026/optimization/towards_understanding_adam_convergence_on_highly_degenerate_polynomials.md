@@ -13,6 +13,9 @@ tags:
   - "自适应步长"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Adam Convergence on Highly Degenerate Polynomials
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未给出公开链接  
 **领域**: 优化  
 **关键词**: Adam, 退化最小, 线性收敛, 相图, 自适应步长  
+**网页版**: [https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/](https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/)  
 
 ## 一句话总结
 本文挑出一类高阶退化多项式 $L(x)=\tfrac{1}{k}x^k$（$k\ge 4$ 偶数）作为最小问题模型，证明在常数学习率下 Adam 通过 $v_t$ 与 $g_t^2$ 的"解耦"机制把有效学习率指数放大，从而实现局部线性收敛，而 GD 与动量在同一问题上只能拿到 $\Theta(t^{-1/(k-2)})$ 的次线性速率，并完整刻画了 Adam 在 $(\beta_1,\beta_2)$ 平面上"稳定收敛 / spike / SignGD 振荡"三个相区。

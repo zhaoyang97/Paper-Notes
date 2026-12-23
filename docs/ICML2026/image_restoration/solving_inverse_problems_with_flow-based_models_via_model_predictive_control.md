@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Inverse Problems with Flow-based Models via Model Predictive Control
 
 **会议**: ICML 2026  
 **arXiv**: [2601.23231](https://arxiv.org/abs/2601.23231)  
 **代码**: https://github.com/alexdenker/MPCFlow  
 **领域**: 扩散模型 / 图像恢复 / 逆问题求解  
-**关键词**: 流匹配, 最优控制, 模型预测控制, 训练无关引导, 逆问题
+**关键词**: 流匹配, 最优控制, 模型预测控制, 训练无关引导, 逆问题  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/](https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/)  
 
 ## 一句话总结
 把"用预训练流模型解逆问题"重新表述为**模型预测控制（MPC）**——不再一次性优化整条采样轨迹，而是在每个时间步只解一个短视野子问题、施加一步控制再重规划，从而在显著降低显存的同时，还能推导出一个**完全不需要对流模型反向传播**的变体，进而把训练无关引导扩展到量化后的 FLUX.2（32B）级别、在 24GB 消费级显卡上跑通。

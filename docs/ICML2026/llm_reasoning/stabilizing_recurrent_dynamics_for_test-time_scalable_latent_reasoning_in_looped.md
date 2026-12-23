@@ -13,13 +13,17 @@ tags:
   - "随机循环采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26733](https://arxiv.org/abs/2605.26733)  
 **代码**: https://github.com/njuyxw/STARS (有)  
 **领域**: LLM 推理 / 潜在推理 / 循环 Transformer  
-**关键词**: Looped LM、Test-time Scaling、Jacobian 谱半径、动力系统稳定性、随机循环采样
+**关键词**: Looped LM、Test-time Scaling、Jacobian 谱半径、动力系统稳定性、随机循环采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/](https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/)  
 
 ## 一句话总结
 本文从动力系统视角诊断 Looped Language Model (LoopLM) 在 test-time 扩展深度时"先涨后崩"的根因——归一化位置导致的"稳定—有效"二元困境，并提出 STARS：用 Jacobian 谱半径正则化 (JSRR) + 随机循环采样把潜在轨迹拉向"渐近稳定的有效不动点"，在 GSM8K 上把 8 步循环的性能跌幅从 20.47% 压到 8.26%，同时峰值提升 4.01%。

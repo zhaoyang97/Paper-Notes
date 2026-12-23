@@ -13,13 +13,17 @@ tags:
   - "组编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curse of High Dimensionality Issue in Transformer for Long-context Modeling
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22107](https://arxiv.org/abs/2505.22107)  
 **代码**: [https://github.com/bolixinyu/DynamicGroupAttention](https://github.com/bolixinyu/DynamicGroupAttention)  
 **领域**: LLM效率  
-**关键词**: 注意力稀疏性, 动态分组注意力, 长上下文建模, 冗余消除, 组编码
+**关键词**: 注意力稀疏性, 动态分组注意力, 长上下文建模, 冗余消除, 组编码  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/](https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/)  
 
 ## 一句话总结
 本文从监督学习视角重新审视序列建模中的注意力冗余问题，提出了 Dynamic Group Attention (DGA) 机制，通过将不重要的 token 动态分组聚合来减少注意力计算中的冗余，在保持竞争性能的同时大幅降低推理延迟（LLaMA2-7B 在 16K 上下文下推理速度提升 2.42 倍）。

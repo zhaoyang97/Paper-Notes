@@ -13,13 +13,17 @@ tags:
   - "双重机器学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Imitation Learning under Expert-Observable and Expert-Unobservable Confounding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WSCN3Jkebv](https://openreview.net/forum?id=WSCN3Jkebv)  
 **代码**: 待确认  
 **领域**: 因果推断 / 模仿学习  
-**关键词**: 模仿学习, 隐混杂, 工具变量, 条件矩约束, 双重机器学习
+**关键词**: 模仿学习, 隐混杂, 工具变量, 条件矩约束, 双重机器学习  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/](https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/)  
 
 ## 一句话总结
 本文提出一个统一的因果模仿学习框架，把"专家能看到但模仿者看不到"和"专家与模仿者都看不到"两类隐混杂同时建模，用 $k$ 步轨迹历史当工具变量把问题改写成条件矩约束（CMR）问题，并给出带模仿差距上界保证的 DML-IL 算法，在含混杂的 MuJoCo 等连续控制任务上超过现有因果 IL 基线。

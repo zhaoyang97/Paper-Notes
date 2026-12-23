@@ -13,13 +13,17 @@ tags:
   - "不确定性感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04463](https://arxiv.org/abs/2412.04463)  
 **代码**: [https://mega-sam.github.io](https://mega-sam.github.io) (项目页)  
 **领域**: 几何匹配与定位  
-**关键词**: 动态视频, 视觉SLAM, 相机追踪, 深度估计, 不确定性感知
+**关键词**: 动态视频, 视觉SLAM, 相机追踪, 深度估计, 不确定性感知  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/](https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/)  
 
 ## 一句话总结
 MegaSaM 通过在深度视觉 SLAM 框架中集成单目深度先验、运动概率图和不确定性感知全局 BA，实现了对日常拍摄的动态视频进行精确、快速且鲁棒的相机参数和深度图估计，在合成和真实数据集上显著优于现有方法。

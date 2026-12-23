@@ -13,13 +13,17 @@ tags:
   - "认知启发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogFlow: Bridging Perception and Reasoning through Knowledge Internalization for Visual Mathematical Problem Solving
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.01874](https://arxiv.org/abs/2601.01874)  
 **代码**: [https://shchen233.github.io/cogflow/](https://shchen233.github.io/cogflow/)  
 **领域**: 优化  
-**关键词**: 视觉数学推理, 知识内化, GRPO, 感知-推理对齐, 认知启发
+**关键词**: 视觉数学推理, 知识内化, GRPO, 感知-推理对齐, 认知启发  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/](https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/)  
 
 ## 一句话总结
 CogFlow 提出认知启发的三阶段视觉数学推理框架（感知→内化→推理），通过 Synergistic Visual Rewards 增强感知、Knowledge Internalization Reward 桥接感知与推理、Visual-Gated Policy Optimization 锚定视觉推理，解决了现有方法中"感知正确但推理漂移"的核心问题。

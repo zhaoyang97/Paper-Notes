@@ -13,6 +13,9 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Calendula597/TBDN  
 **领域**: 图像生成 / 多模态推理 / Text-to-Image In-Context Learning  
 **关键词**: T2I-ICL、提示归纳偏置、查询对比解码、扩散模型、上下文学习  
+**网页版**: [https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/](https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/)  
 
 ## 一句话总结
 这篇论文提出训练无关的 TBDN 框架，用 Hint Instruction 让 LVLM 更关注最终 query，用 Query Contrastive Decoding 抑制先验幻觉，再把更准确的文本描述交给扩散模型，在 CoBSAT 和 T2I Fast Mini-ImageNet 上显著提升文本到图像上下文学习性能。

@@ -14,13 +14,17 @@ tags:
   - "any-process 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Powerful Ways to Generate: Autoregression, Diffusion, and Beyond
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PKidr9Ruli](https://openreview.net/forum?id=PKidr9Ruli)  
 **代码**: 待确认  
 **领域**: 学习理论 / 生成式模型表达力  
-**关键词**: 掩码扩散模型, 自回归, 可计算性, PRAM, any-process 生成
+**关键词**: 掩码扩散模型, 自回归, 可计算性, PRAM, any-process 生成  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/](https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/)  
 
 ## 一句话总结
 本文用可计算性理论严格刻画了"自回归 (ARM) vs 掩码扩散 (MDM)"两种生成方式的能力边界——证明 MDM 的并行性可带来指数级加速、但它的"任意顺序"灵活性并不比 ARM 解决更多问题，进而提出 **any-process 生成**（在 unmask 之外再加 remask / insert / delete 三种操作），用理论与实验证明它能解决 ARM 和普通 MDM 都做不到的更难推理与结构化生成任务。

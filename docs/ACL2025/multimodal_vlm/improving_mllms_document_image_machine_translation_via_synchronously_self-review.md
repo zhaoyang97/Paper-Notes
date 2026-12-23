@@ -13,13 +13,17 @@ tags:
   - "自审查机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving MLLM's Document Image Machine Translation via Synchronously Self-reviewing Its OCR Proficiency
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2507.08309](https://arxiv.org/abs/2507.08309)  
 **代码**: 无  
 **领域**: 多模态VLM / 机器翻译  
-**关键词**: 文档图像翻译, 多模态大模型, OCR, 灾难性遗忘, 自审查机制
+**关键词**: 文档图像翻译, 多模态大模型, OCR, 灾难性遗忘, 自审查机制  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/](https://papernotes.org/ACL2025/multimodal_vlm/improving_mllms_document_image_machine_translation_via_synchronously_self-review/)  
 
 ## 一句话总结
 

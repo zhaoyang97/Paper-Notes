@@ -13,13 +13,17 @@ tags:
   - "重光照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumiMotion: Improving Gaussian Relighting with Scene Dynamics
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.10994](https://arxiv.org/abs/2604.10994)  
 **代码**: [https://joaxkal.github.io/LumiMotion/](https://joaxkal.github.io/LumiMotion/)  
 **领域**: 重建与渲染  
-**关键词**: 逆渲染, 2D高斯溅射, 动态场景, 材质估计, 重光照
+**关键词**: 逆渲染, 2D高斯溅射, 动态场景, 材质估计, 重光照  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/](https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/)  
 
 ## 一句话总结
 LumiMotion 是首个利用场景动态（运动区域）作为监督信号来改善逆渲染的 Gaussian-based 方法，通过动静分离和运动揭示的材质变化来更好地分离光照与材质，albedo 估计 LPIPS 提升 23%，重光照提升 15%。

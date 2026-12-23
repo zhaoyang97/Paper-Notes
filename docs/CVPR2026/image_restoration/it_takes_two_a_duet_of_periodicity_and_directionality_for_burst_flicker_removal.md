@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flickerformer: A Duet of Periodicity and Directionality for Burst Flicker Removal
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22794](https://arxiv.org/abs/2603.22794)  
 **代码**: [GitHub](https://github.com/qulishen/Flickerformer)  
 **领域**: 图像恢复  
-**关键词**: Burst Flicker Removal, Phase Correlation, Autocorrelation, Wavelet Attention, Transformer
+**关键词**: Burst Flicker Removal, Phase Correlation, Autocorrelation, Wavelet Attention, Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/](https://papernotes.org/CVPR2026/image_restoration/it_takes_two_a_duet_of_periodicity_and_directionality_for_burst_flicker_removal/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Visual Diffusion Reasoning with Monte Carlo Tree Search
 
 **会议**: ECCV2026  
 **arXiv**: [2606.27988](https://arxiv.org/abs/2606.27988)  
 **代码**: [https://github.com/XiruiTeng/LVDR_Official.git](https://github.com/XiruiTeng/LVDR_Official.git)  
 **领域**: 视频理解 / 多模态 VLM  
-**关键词**: 动作质量评估, 视觉推理, 扩散模型, MCTS, 可解释性
+**关键词**: 动作质量评估, 视觉推理, 扩散模型, MCTS, 可解释性  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/](https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/)  
 
 ## 一句话总结
 

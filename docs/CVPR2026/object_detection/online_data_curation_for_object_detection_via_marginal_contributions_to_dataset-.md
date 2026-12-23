@@ -12,13 +12,17 @@ tags:
   - "即插即用采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Data Curation for Object Detection via Marginal Contributions to Dataset-level Average Precision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Online_Data_Curation_for_Object_Detection_via_Marginal_Contributions_to_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 目标检测 / 在线数据筛选 / 数据高效学习  
-**关键词**: 在线数据筛选, 目标检测, 边际 mAP 贡献, 师生学习度, 即插即用采样
+**关键词**: 在线数据筛选, 目标检测, 边际 mAP 贡献, 师生学习度, 即插即用采样  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/](https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/)  
 
 ## 一句话总结
 DetGain 是首个对目标检测真正有效的在线数据筛选方法：它不看不稳定的训练 loss，而是估计每张图对「数据集级 mAP」的边际扰动（marginal contribution），用师生（teacher–student）贡献差作为学习度信号在每个迭代里挑选信息量最大的样本，架构无关、即插即用，在 COCO 上为多种检测器带来最高 +2.7 mAP、在低质量数据下最高 +6.9 mAP 的稳定提升。

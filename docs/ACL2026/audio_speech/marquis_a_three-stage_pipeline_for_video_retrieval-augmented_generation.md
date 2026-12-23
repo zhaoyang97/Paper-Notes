@@ -13,13 +13,17 @@ tags:
   - "RLM 控制器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARQUIS: A Three-Stage Pipeline for Video Retrieval-Augmented Generation
 
 **会议**: ACL2026  
 **arXiv**: [2605.17640](https://arxiv.org/abs/2605.17640)  
 **代码**: https://github.com/debashishc/marquis  
 **领域**: 视频 RAG / 多模态检索 / 证据归因生成  
-**关键词**: 视频检索增强生成, 查询分解, 证据抽取, 不确定性校准, RLM 控制器
+**关键词**: 视频检索增强生成, 查询分解, 证据抽取, 不确定性校准, RLM 控制器  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/](https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/)  
 
 ## 一句话总结
 MARQUIS 将多视频检索增强文章生成拆成“查询分解与重排检索-校准式结构化证据抽取-带引用文章生成”三阶段，并可用 RLM 控制器做迭代证据管理，在 MAGMaR2026 上把检索 nDCG@10 从 0.195 提升到 0.759，生成侧 Iter-QA-Base 人类评分达到 3.83。

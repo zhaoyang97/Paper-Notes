@@ -13,12 +13,16 @@ tags:
   - "收敛速率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random-Projection Ensemble Dimension Reduction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Cl84lwpdv](https://openreview.net/forum?id=1Cl84lwpdv)  
 **领域**: 学习理论 / 充分降维  
-**关键词**: 随机投影集成、充分降维、中心均值子空间、SVD 聚合、收敛速率
+**关键词**: 随机投影集成、充分降维、中心均值子空间、SVD 聚合、收敛速率  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/](https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/)  
 
 ## 一句话总结
 本文提出 RPEDR——一种基于随机投影集成的高维回归降维框架：把大量低维随机投影分成若干互不相交的组，每组按经验回归误差留下最好的一个投影，再用 SVD 聚合这些被选中的投影并由奇异值指导维度选择，理论上估计误差随组数 $L$ 以不慢于 $L^{-1/2}$ 的速率下降，实验上在 18 个仿真设置里 15 个夺冠。

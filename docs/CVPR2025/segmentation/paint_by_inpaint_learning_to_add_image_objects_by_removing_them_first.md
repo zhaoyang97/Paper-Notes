@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paint by Inpaint: Learning to Add Image Objects by Removing Them First
 
 **会议**: CVPR 2025  
 **arXiv**: [2404.18212](https://arxiv.org/abs/2404.18212)  
 **代码**: [项目页面](https://rotsteinnoam.github.io/Paint-by-Inpaint/)  
 **领域**: 图像分割  
-**关键词**: 图像编辑, 对象添加, 扩散模型, 图像修复, 数据集构建
+**关键词**: 图像编辑, 对象添加, 扩散模型, 图像修复, 数据集构建  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/](https://papernotes.org/CVPR2025/segmentation/paint_by_inpaint_learning_to_add_image_objects_by_removing_them_first/)  
 
 ## 一句话总结
 

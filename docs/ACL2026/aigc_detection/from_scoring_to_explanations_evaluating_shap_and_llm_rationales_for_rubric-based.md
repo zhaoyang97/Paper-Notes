@@ -13,6 +13,9 @@ tags:
   - "删除检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在 cache 中给出  
 **领域**: 教育NLP / 可解释性 / Rubric自动评分  
 **关键词**: SHAP, LLM解释, 教学质量评估, 句子级归因, 删除检验  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/](https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/)  
 
 ## 一句话总结
 这篇论文提出一个面向 rubric 自动评分的句子级解释评估框架，在课堂教学反馈质量评分任务上比较微调 PLM、prompted LLM、SHAP 归因和 LLM rationale，发现 fine-tuned PLM 更准，而 SHAP 比 LLM 生成的解释更忠实、更可迁移。

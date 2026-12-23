@@ -13,13 +13,17 @@ tags:
   - "patch选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style-Editor: Text-driven Object-Centric Style Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.08461](https://arxiv.org/abs/2408.08461)  
 **代码**: 无  
 **领域**: 图像分割  
-**关键词**: 文本驱动风格编辑, 对象级编辑, CLIP引导, 背景保持, patch选择
+**关键词**: 文本驱动风格编辑, 对象级编辑, CLIP引导, 背景保持, patch选择  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/](https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "计算社会选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Voting and the Splitting of Cycles
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/chasenorman/ssv-sc](https://github.com/chasenorman/ssv-sc)  
 **领域**: LLM推理 / 社会选择理论  
 **关键词**: 投票理论, Condorcet环, Split Cycle, SAT求解, 计算社会选择  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/](https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/)  
 
 ## 一句话总结
 研究Simple Stable Voting (SSV)——已在数百次实际选举中使用的递归投票规则——是否总是精化(refine)Split Cycle (SC)方法的猜想，通过数学证明（≤5候选人）和SAT求解（6-7候选人）确定：猜想在≤6候选人时成立，≥7候选人时被反驳，并通过构造性证明推广到任意多候选人。

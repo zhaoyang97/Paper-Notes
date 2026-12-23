@@ -13,13 +13,17 @@ tags:
   - "失败模式诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORBIT: Benchmarking SfM in the Wild with 360° Video
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sabour_ORBIT_Benchmarking_SfM_in_the_Wild_with_360deg_Video_CVPR_2026_paper.html)  
 **代码**: 无（Google Research / DeepMind）  
 **领域**: 几何匹配与定位  
-**关键词**: SfM基准, 相机位姿估计, 360°全景视频, 真实场景动态, 失败模式诊断
+**关键词**: SfM基准, 相机位姿估计, 360°全景视频, 真实场景动态, 失败模式诊断  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/](https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/)  
 
 ## 一句话总结
 ORBIT 用网上的 360° 全景视频做"可靠真值来源"——因为全景相机看全方向、内参已知、稳定特征藏不住，所以对它跑定制的 rig-based SfM 能得到可信轨迹，再把全景裁剪重投影成"专挑难点"的透视视频，构成 100 段真实野外难例，结果 COLMAP / MegaSaM / VGGT 等 SOTA 在上面无一不大量失败，揭示 SfM 远未解决。

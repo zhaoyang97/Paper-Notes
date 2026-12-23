@@ -13,6 +13,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D部件分割, SAM2, 多视图分割, LoRA, 交互式prompt  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/](https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/)  
 
 ## 一句话总结
 GeoSAM2 把无纹理 3D 模型的部件分割重新表述成"多视图 2D mask 预测"任务：渲染 12 个视角的法线图和点图，让用户在任意一个视角用点击/框选给出 2D prompt，由一个带 LoRA 和几何残差融合的共享 SAM2 backbone 逐帧出 mask，再反投影回 3D 并用可见性投票聚合，在 PartObjaverse-Tiny 和 PartNetE 上以约 30 秒/物体的速度刷到 class-agnostic SOTA。

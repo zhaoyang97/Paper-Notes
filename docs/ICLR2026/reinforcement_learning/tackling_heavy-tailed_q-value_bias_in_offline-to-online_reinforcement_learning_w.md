@@ -13,13 +13,17 @@ tags:
   - "集成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Heavy-Tailed Q-Value Bias in Offline-to-Online Reinforcement Learning with Laplace-Robust Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I7UK5qHNBL](https://openreview.net/forum?id=I7UK5qHNBL)  
 **代码**: https://github.com/USTC-AI4EEE/LAROO  
 **领域**: 强化学习 / 离线到在线RL  
-**关键词**: Offline-to-Online RL, Q值偏差, 重尾分布, Laplace鲁棒建模, 集成模型
+**关键词**: Offline-to-Online RL, Q值偏差, 重尾分布, Laplace鲁棒建模, 集成模型  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/](https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/)  
 
 ## 一句话总结
 本文首次揭示离线到在线强化学习（O2O RL）在线微调阶段的 Q 值偏差服从**重尾分布**，并提出 LAROO：用一个可自适应的 Laplace 噪声把偏差的重尾性"吸收"进噪声、配合鲁棒损失 $D_b(x)$ 降低估计方差，再用保守集成估计把偏差均值拉回零，从而在 D4RL 上以平均 +54.8% 的提升超过此前最优 O2O 方法。

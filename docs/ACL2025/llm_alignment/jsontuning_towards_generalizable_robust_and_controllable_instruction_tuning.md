@@ -13,13 +13,17 @@ tags:
   - "controllability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JsonTuning: Towards Generalizable, Robust, and Controllable Instruction Tuning
 
 **会议**: ACL 2025  
 **arXiv**: [2310.02953](https://arxiv.org/abs/2310.02953)  
 **代码**: [https://github.com/gao-xiao-bai/JsonTuning](https://github.com/gao-xiao-bai/JsonTuning)  
 **领域**: 对齐RLHF / 指令微调  
-**关键词**: instruction tuning, JSON format, structured output, generalization, controllability
+**关键词**: instruction tuning, JSON format, structured output, generalization, controllability  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/](https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/)  
 
 ## 一句话总结
 提出 JsonTuning——将指令微调的输入输出从自然语言文本替换为 JSON 结构化格式，通过显式表示任务元素、关系和输出约束（JSON Schema），在 7 个预训练模型和 6 类任务上一致超越传统 TextTuning，平均性能从 26.78 提升到 30.88，同时显著增强鲁棒性和可控性。

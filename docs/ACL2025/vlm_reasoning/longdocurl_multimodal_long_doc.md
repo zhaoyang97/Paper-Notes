@@ -13,6 +13,9 @@ tags:
   - "文档问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [dengc2023/LongDocURL](https://github.com/dengc2023/LongDocURL)  
 **领域**: 多模态VLM / 文档理解  
 **关键词**: 长文档理解, 多模态基准, LVLM, 跨元素定位, 文档问答  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/](https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/)  
 
 ## 一句话总结
 

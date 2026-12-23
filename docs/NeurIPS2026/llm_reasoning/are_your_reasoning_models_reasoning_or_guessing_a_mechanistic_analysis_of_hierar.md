@@ -13,6 +13,9 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=GL0HgZuYCW](https://openreview.net/forum?id=GL0HgZuYCW)  
 **代码**: [https://github.com/renrua52/hrm-mechanistic-analysis](https://github.com/renrua52/hrm-mechanistic-analysis)  
 **领域**: Reasoning  
-**关键词**: 隐空间推理, 机械可解释性, 不动点假设, 虚假吸引子, 推理时缩放
+**关键词**: 隐空间推理, 机械可解释性, 不动点假设, 虚假吸引子, 推理时缩放  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/](https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/)  
 
 ## 一句话总结
 本文通过对分层推理模型（HRM）的隐空间轨迹进行机械可解释性分析，揭示了其本质上是在“猜测”不动点而非渐进推理的动力学机制，进而提出数据增强、输入扰动和模型自举策略，将极难数独准确率从 55.0% 提升至 96.9%。

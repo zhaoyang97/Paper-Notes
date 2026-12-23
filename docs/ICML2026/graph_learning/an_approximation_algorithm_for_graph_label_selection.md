@@ -13,6 +13,9 @@ tags:
   - "动态规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Approximation Algorithm for Graph Label Selection
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/josia-john/icml2026-graph-label-selection  
 **领域**: 图学习  
 **关键词**: 图标签选择、主动学习、近似算法、树割稀疏化、动态规划  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/](https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/)  
 
 ## 一句话总结
 这篇论文首次在不放宽标注预算的设定下，为 Graph Label Selection 给出 $\tilde{O}(\log^{1.5} n)$ 近似算法，并通过树割稀疏化、流判定和树上动态规划把原本全局耦合的选点问题变成可求解的组合优化流程。

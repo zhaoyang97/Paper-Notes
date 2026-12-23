@@ -13,13 +13,17 @@ tags:
   - "imitation learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22634](https://arxiv.org/abs/2505.22634)  
 **代码**: 有（项目主页）  
 **领域**: 具身AI / 科学实验 / 仿真平台  
-**关键词**: embodied agent, laboratory simulation, chemical reaction, hierarchical benchmark, imitation learning
+**关键词**: embodied agent, laboratory simulation, chemical reaction, hierarchical benchmark, imitation learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/](https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/)  
 
 ## 一句话总结
 提出 LabUtopia——面向科学实验室的高保真仿真与层级基准套件，包含支持化学反应建模的 LabSim 仿真器、可程序化生成实验室场景的 LabScene、以及从原子操作到长程移动操纵的五级 LabBench 基准，揭示现有模仿学习方法在长程实验流程和物体泛化方面的显著瓶颈。

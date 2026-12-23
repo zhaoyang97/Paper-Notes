@@ -14,13 +14,17 @@ tags:
   - "捷径检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BenchMarker: An Education-Inspired Toolkit for Highlighting Flaws in Multiple-Choice Benchmarks
 
 **会议**: ACL 2026  
 **arXiv**: [2602.06221](https://arxiv.org/abs/2602.06221)  
 **代码**: https://github.com/nbalepur/BenchMarker  
 **领域**: LLM 评测 / Benchmark 质检  
-**关键词**: MCQA, benchmark 审计, LLM-as-judge, 写作错误, 数据污染, 捷径检测
+**关键词**: MCQA, benchmark 审计, LLM-as-judge, 写作错误, 数据污染, 捷径检测  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/](https://papernotes.org/ACL2026/llm_evaluation/benchmarker_an_education-inspired_toolkit_for_highlighting_flaws_in_multiple-cho/)  
 
 ## 一句话总结
 本文借鉴教育学界对多选题（MCQ）的成熟质检框架，构造 BenchMarker 工具用 LLM 判官从「污染（contamination）+ 捷径（shortcuts）+ 写作错误（writing errors）」三个维度审计 12 个主流 NLP MCQA benchmark，发现 TruthfulQA 47% 题目能直接在网上搜到、HellaSwag 100% 违反多条写作规则，并实证证明这些缺陷会显著拉高/压低 LLM 准确率甚至改变模型排名。

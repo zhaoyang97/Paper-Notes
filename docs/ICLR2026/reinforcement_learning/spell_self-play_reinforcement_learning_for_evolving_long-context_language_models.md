@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/Tongyi-Zhiwen/Qwen-Doc](https://github.com/Tongyi-Zhiwen/Qwen-Doc)
 - **领域**: 强化学习
 - **关键词**: self-play RL, long-context reasoning, GRPO, LLM, verifiable rewards, curriculum learning
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/)
 
 ## 一句话总结
 提出 SPELL 框架，让一个 LLM 同时扮演出题者、答题者和验证者三个角色进行自我博弈强化学习，无需人类标注即可持续提升长文本推理能力，在 6 个长上下文基准上一致提升性能。

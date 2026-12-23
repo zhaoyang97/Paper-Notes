@@ -13,13 +13,17 @@ tags:
   - "安全性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowGuard: Knowledge-Driven Abstention for Multi-Round Clinical Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gQRefH8upx](https://openreview.net/forum?id=gQRefH8upx)  
 **代码**: https://github.com/IcecreamArtist/KnowGuard  
 **领域**: 医学NLP / LLM Agent / 知识图谱 / 临床推理  
-**关键词**: 弃答(abstention)、多轮临床问诊、医学知识图谱、证据池、安全性
+**关键词**: 弃答(abstention)、多轮临床问诊、医学知识图谱、证据池、安全性  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/](https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/)  
 
 ## 一句话总结
 针对 LLM 在临床多轮问诊中"信息不全也敢下诊断"的过度自信问题，KnowGuard 提出"先调查再弃答"(investigate-before-abstain)范式：把弃答决策从依赖模型自评，改成在一张医学知识图谱上跨轮系统性地探索证据，用一个滚动更新的上下文证据池判断"还缺什么证据"，从而决定该继续追问还是给出诊断；在自建的开放式多轮基准上平均诊断准确率提升 3.93%、平均仅 5.74 轮即收敛。

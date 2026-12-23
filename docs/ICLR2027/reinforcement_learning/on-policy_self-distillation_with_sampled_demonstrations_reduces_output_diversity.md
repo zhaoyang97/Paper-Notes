@@ -13,13 +13,17 @@ tags:
   - "pass@k 扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.26091](https://arxiv.org/abs/2606.26091)  
 **OpenReview**: [https://openreview.net/forum?id=YrFQfNdCBC](https://openreview.net/forum?id=YrFQfNdCBC)  
 **领域**: 强化学习  
-**关键词**: 在线策略自蒸馏, 输出多样性坍缩, 点态条件互信息, GRPO, pass@k 扩展性
+**关键词**: 在线策略自蒸馏, 输出多样性坍缩, 点态条件互信息, GRPO, pass@k 扩展性  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/](https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/)  
 
 ## 一句话总结
 本文从理论与实验两方面揭示了基于采样示范的在线策略自蒸馏（SDSD）虽能取得较高 pass@1 准确率，却因最优策略按期望点态条件互信息（PCMI）而非均匀奖励对基座分布进行锐化，导致功能多样性与语义多样性显著坍缩、pass@k 曲线趋平并在需要多策略的分布外任务上失效。

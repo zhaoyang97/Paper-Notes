@@ -13,13 +13,17 @@ tags:
   - "姿态视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAD: Motion Appearance Decoupling for Efficient Driving World Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rahimi_MAD_Motion_Appearance_Decoupling_for_efficient_Driving_World_Models_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vita-epfl.github.io/MAD-World-Model/  
 **领域**: 自动驾驶  
-**关键词**: 驾驶世界模型, 视频扩散, 运动-外观解耦, LoRA 高效适配, 姿态视频
+**关键词**: 驾驶世界模型, 视频扩散, 运动-外观解耦, LoRA 高效适配, 姿态视频  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/](https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/)  
 
 ## 一句话总结
 MAD 把通用视频扩散模型改造成驾驶世界模型的代价砍到极致：用同一个主干、两个轻量 LoRA，先生成只画骨架的"姿态视频"预测运动、再给骨架"穿上"纹理渲染 RGB，把运动与外观解耦后只用对手 6% 的算力就追平了此前 SOTA。

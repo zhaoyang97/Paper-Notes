@@ -13,13 +13,17 @@ tags:
   - "小模型推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaGDPO: Alleviating Catastrophic Forgetting with Metacognitive Knowledge through Group Direct Preference Optimization
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12113](https://arxiv.org/abs/2511.12113)  
 **代码**: [https://github.com/Qlanxue/MetaGDPO](https://github.com/Qlanxue/MetaGDPO)  
 **领域**: 对齐RLHF  
-**关键词**: 灾难性遗忘, 知识蒸馏, DPO, 元认知知识, 小模型推理
+**关键词**: 灾难性遗忘, 知识蒸馏, DPO, 元认知知识, 小模型推理  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/](https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/)  
 
 ## 一句话总结
 提出MetaGDPO方法，从数据侧（基于元认知知识的5K数据构建MetaKL）和训练侧（GDPO——将GRPO的在线采样替换为大模型离线response group的DPO变体）两方面缓解小模型（<8B）在推理能力蒸馏中的灾难性遗忘问题。

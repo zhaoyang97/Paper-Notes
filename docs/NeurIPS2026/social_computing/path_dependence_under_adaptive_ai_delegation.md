@@ -12,6 +12,9 @@ tags:
   - "人机协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Dependence under Adaptive AI Delegation
 
 **会议**: NeurIPS 2026  
@@ -19,6 +22,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=PkZ0HjhBDH](https://openreview.net/forum?id=PkZ0HjhBDH)  
 **领域**: 社会计算  
 **关键词**: AI委托, 路径依赖, 技能退化, 动态系统, 人机协同  
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/](https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/)  
 
 ## 一句话总结
 本文建立了一个刻画长期人机自适应协同的非线性动力系统模型，证明了性能驱动的自适应AI委托会诱导双稳态与相空间鞍点分界流形，导致轻微的初始技能或依赖差异引发长期能力的路径依赖分化与认知债务。

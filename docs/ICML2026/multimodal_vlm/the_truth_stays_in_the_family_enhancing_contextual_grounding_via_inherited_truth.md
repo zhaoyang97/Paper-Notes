@@ -13,13 +13,17 @@ tags:
   - "语境忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Truth Stays in the Family: Enhancing Contextual Truthfulness via Inherited Heads in Model Lineages
 
 **会议**: ICML2026  
 **arXiv**: [2606.15821](https://arxiv.org/abs/2606.15821)  
 **代码**: https://github.com/miso-choi/TruthProbe  
 **领域**: 多模态VLM  
-**关键词**: 幻觉缓解, 注意力头探针, 模型血统, 软门控, 语境忠实度
+**关键词**: 幻觉缓解, 注意力头探针, 模型血统, 软门控, 语境忠实度  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/](https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/)  
 
 ## 一句话总结
 作者发现「编码语境忠实度的注意力头」在同一基座衍生出来的 LLM/MLLM 之间会被**遗传**下来，于是提出 TruthProbe——一种用头级 Truth Score 做软门控的即插即用机制，从基座 LLM 探出的分数可以直接迁移给它的微调 LLM 和多模态后代，在 HaluEval / POPE / CHAIR 上同时降低幻觉。

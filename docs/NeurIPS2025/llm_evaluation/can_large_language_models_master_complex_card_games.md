@@ -13,13 +13,17 @@ tags:
   - "通用能力保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Master Complex Card Games?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01328](https://arxiv.org/abs/2509.01328)  
 **代码**: [https://github.com/THUDM/LLM4CardGame](https://github.com/THUDM/LLM4CardGame)  
 **领域**: LLM评测  
-**关键词**: LLM游戏能力, 卡牌游戏, 监督微调, 多任务学习, 通用能力保持
+**关键词**: LLM游戏能力, 卡牌游戏, 监督微调, 多任务学习, 通用能力保持  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/](https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/)  
 
 ## 一句话总结
 系统评估LLM在8种复杂卡牌游戏上的学习能力，发现通过高质量游戏数据的SFT，LLM可以接近强游戏AI的水平，并能同时掌握多个游戏，但通用能力会下降（可通过混入通用指令数据缓解）。

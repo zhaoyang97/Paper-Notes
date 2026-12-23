@@ -13,13 +13,17 @@ tags:
   - "分钟级交易"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trade in Minutes! Rationality-driven Agentic System for Quantitative Financial Trading
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ROEwZAxqyS](https://openreview.net/forum?id=ROEwZAxqyS)  
 **代码**: 无  
 **领域**: Agent / 量化金融  
-**关键词**: 多智能体系统, 量化交易, 分析-部署解耦, 数学反思优化, 分钟级交易
+**关键词**: 多智能体系统, 量化交易, 分析-部署解耦, 数学反思优化, 分钟级交易  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/](https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/)  
 
 ## 一句话总结
 TiMi（Trade in Minutes）是一套"理性驱动"的多智能体量化交易系统：用语义分析、代码编程、数学推理三类专长 LLM 在离线把交易策略打磨成一个可独立运行的程序化交易机器人，再把这个机器人部署到分钟级实盘——从而把"重推理"与"快执行"彻底解耦，在 200+ 股指/加密交易对上拿到稳定收益、低延迟和优良的风险控制。

@@ -13,6 +13,9 @@ tags:
   - "自适应去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/codeshop715/EnergyAction  
 **领域**: 机器人 / 具身智能  
 **关键词**: 双臂操作, 能量模型(EBM), 组合式迁移, Flow Matching, 自适应去噪  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/](https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/)  
 
 ## 一句话总结
 把两条预训练的单臂策略当成能量函数、用能量求和直接"拼"成一条双臂策略，再用能量约束保证时空协调、用能量大小自适应决定去噪步数，从而在几乎不需要双臂示范数据的情况下做出协调的双臂操作（RLBench2 上 20 条示范即达 77.3% 成功率，比次优高 32.5%）。

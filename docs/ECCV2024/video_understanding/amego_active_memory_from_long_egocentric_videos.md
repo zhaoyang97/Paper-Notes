@@ -12,13 +12,17 @@ tags:
   - "Structured Representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMEGO: Active Memory from Long EGOcentric Videos
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.10917](https://arxiv.org/abs/2409.10917)  
 **代码**: [https://gabrielegoletto.github.io/AMEGO/](https://gabrielegoletto.github.io/AMEGO/)  
 **领域**: 视频理解 / 第一人称视觉  
-**关键词**: Egocentric Video, Long Video Understanding, Episodic Memory, Hand-Object Interaction, Structured Representation
+**关键词**: Egocentric Video, Long Video Understanding, Episodic Memory, Hand-Object Interaction, Structured Representation  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/](https://papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)  
 
 ## 一句话总结
 提出 AMEGO，一种从长第一人称视频中在线构建结构化"活跃记忆"的方法，通过 HOI tracklet + 位置分段 + 语义无关的视觉查询，在新提出的 AMB benchmark 上超越 Video QA baselines 12.7%。

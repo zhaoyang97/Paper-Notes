@@ -12,13 +12,17 @@ tags:
   - "表面重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HotSpot: Signed Distance Function Optimization with an Asymptotically Sufficient Condition
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14628](https://arxiv.org/abs/2411.14628)  
 **代码**: [https://github.com/zimo-wang/HotSpot](https://github.com/zimo-wang/HotSpot)  
 **领域**: 其他  
-**关键词**: 签名距离函数, 神经隐式表面, 点云重建, 热方程, 表面重建
+**关键词**: 签名距离函数, 神经隐式表面, 点云重建, 热方程, 表面重建  
+**网页版**: [https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/](https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/)  
 
 ## 一句话总结
 本文提出 HotSpot，利用屏蔽泊松方程与距离场的经典关系设计新的 heat loss，为神经签名距离函数优化提供渐近充分条件，保证隐式函数收敛到真实距离场，在复杂拓扑的2D/3D表面重建中显著超越现有方法。

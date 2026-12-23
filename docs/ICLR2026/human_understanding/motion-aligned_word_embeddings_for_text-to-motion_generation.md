@@ -13,6 +13,9 @@ tags:
   - "原型表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion-Aligned Word Embeddings for Text-to-Motion Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ke-han-aca/MATE.git](https://github.com/ke-han-aca/MATE.git)  
 **领域**: 人体理解 / 文本到动作生成  
 **关键词**: 文本到动作生成、词嵌入对齐、运动语义解耦、对比学习、原型表示  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/](https://papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/)  
 
 ## 一句话总结
 MATE 把"运动语义对齐"下沉到 LLM 文本编码器的**词嵌入层**——只微调这一薄层（3.2M 参数），通过运动定位 + 词级解耦把"clockwise"这类动作相关词与人体骨骼运动真正绑定，产出即插即用的运动感知文本编码器，几乎不改架构就让 MoMask/MDM 等主流 T2M 模型全面刷新 SOTA。

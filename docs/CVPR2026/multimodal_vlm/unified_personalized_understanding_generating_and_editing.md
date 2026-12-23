@@ -13,12 +13,16 @@ tags:
   - "个性化图像编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Personalized Understanding, Generating and Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Unified_Personalized_Understanding_Generating_and_Editing_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: 个性化、统一多模态模型、概念token解耦、知识回放、个性化图像编辑
+**关键词**: 个性化、统一多模态模型、概念token解耦、知识回放、个性化图像编辑  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/](https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/)  
 
 ## 一句话总结
 OmniPersona 在一个统一大多模态模型里同时实现"个性化的理解、生成、编辑"：用结构解耦的概念 token 把同一个概念按任务路由到不同专家子空间以减少互相干扰，再用推理时的"显式知识回放"把概念属性先问答出来再喂给生成，从而第一次把个性化图像编辑也纳入统一框架，并配套提出 OmniPBench 评测基准。

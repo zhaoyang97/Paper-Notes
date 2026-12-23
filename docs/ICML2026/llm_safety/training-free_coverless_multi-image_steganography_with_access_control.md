@@ -13,13 +13,17 @@ tags:
   - "Random Basis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Coverless Multi-Image Steganography with Access Control
 
 **会议**: ICML 2026  
 **arXiv**: [2603.09390](https://arxiv.org/abs/2603.09390)  
 **代码**: https://github.com/Minyeol/MIDAS  
 **领域**: 安全  
-**关键词**: 无载体隐写、多图隐写、访问控制、扩散模型、Random Basis
+**关键词**: 无载体隐写、多图隐写、访问控制、扩散模型、Random Basis  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/](https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/)  
 
 ## 一句话总结
 提出 MIDAS，一种基于预训练扩散模型的 training-free 无载体多图隐写框架，用 Random Basis 正交随机基替代传统 Noise Flip 实现按私钥的细粒度访问控制，配合 Latent Vector Fusion 消除拼接边界，在不传输任何与秘密相关的附加信息的前提下实现多图隐藏 + 抗隐写分析。

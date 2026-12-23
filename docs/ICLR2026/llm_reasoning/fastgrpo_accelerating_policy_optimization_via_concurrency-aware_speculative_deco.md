@@ -13,13 +13,17 @@ tags:
   - "强化学习训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastGRPO: Accelerating Policy Optimization via Concurrency-aware Speculative Decoding and Online Draft Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21792](https://arxiv.org/abs/2509.21792)  
 **代码**: [GitHub](https://github.com/yedaotian9/GRPO_speculative)  
 **领域**: LLM推理  
-**关键词**: GRPO加速, 投机解码, 并发感知, 在线Draft学习, 强化学习训练
+**关键词**: GRPO加速, 投机解码, 并发感知, 在线Draft学习, 强化学习训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/](https://papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/)  
 
 ## 一句话总结
 

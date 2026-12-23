@@ -13,13 +13,17 @@ tags:
   - "DP-SGD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA
 
 **会议**: ICML2026 Oral  
 **arXiv**: [2606.00944](https://arxiv.org/abs/2606.00944)  
 **代码**: https://github.com/osu-srml/PRISM-DP-LoRA  
 **领域**: 安全  
-**关键词**: 差分隐私, LoRA, gauge invariance, tangent space, DP-SGD
+**关键词**: 差分隐私, LoRA, gauge invariance, tangent space, DP-SGD  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/](https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/)  
 
 ## 一句话总结
 PRISM 把 DP-SGD 从 LoRA 的 $(A,B)$ 因子空间搬到 rank-$r$ 流形的切空间上做 clip+加噪+retract，从而获得 gauge invariant、无 bilinear 二阶噪声、且有闭式 $\sigma C/b\cdot\sqrt{r(m+n-r)}$ 内禀噪声能量的 DP-LoRA 机制。

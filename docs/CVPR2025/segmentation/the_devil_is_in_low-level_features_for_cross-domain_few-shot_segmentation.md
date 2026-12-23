@@ -13,13 +13,17 @@ tags:
   - "锐度感知最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in Low-Level Features for Cross-Domain Few-Shot Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21150](https://arxiv.org/abs/2503.21150)  
 **代码**: 无  
 **领域**: 分割 / 小样本学习  
-**关键词**: 跨域小样本分割, 低级特征, 损失景观平坦化, 域泛化, 锐度感知最小化
+**关键词**: 跨域小样本分割, 低级特征, 损失景观平坦化, 域泛化, 锐度感知最小化  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "记忆检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.10744](https://arxiv.org/abs/2601.10744)  
 **代码**: [https://wangsen99.github.io/papers/lmee/](https://wangsen99.github.io/papers/lmee/)  
 **领域**: 多模态VLM / 具身智能 / Agent  
-**关键词**: 具身探索, 长期记忆, 多目标导航, 强化学习微调, 记忆检索
+**关键词**: 具身探索, 长期记忆, 多目标导航, 强化学习微调, 记忆检索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/](https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/)  
 
 ## 一句话总结
 本文提出 LMEE 基准和 MemoryExplorer 框架，通过将多目标导航与记忆问答统一评估具身探索的过程与结果，并用强化学习微调 MLLM 使其主动调用记忆检索工具，在 LMEE-Bench 上 SR 达 23.53%（超越 3D-Mem 的 16.91%）、GOAT-Bench 上 SR 达 46.40%。

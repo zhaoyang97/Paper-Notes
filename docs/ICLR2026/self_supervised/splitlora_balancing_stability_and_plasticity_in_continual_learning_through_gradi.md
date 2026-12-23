@@ -13,13 +13,17 @@ tags:
   - "次子空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplitLoRA: Balancing Stability and Plasticity in Continual Learning Through Gradient Space Splitting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zm1hjXxRQV](https://openreview.net/forum?id=Zm1hjXxRQV)  
 **代码**: https://github.com/qhmiao/SplitLoRA  
 **领域**: 持续学习 / 参数高效微调 / 表示学习  
-**关键词**: 持续学习, 梯度投影, LoRA, 稳定性-可塑性, 次子空间
+**关键词**: 持续学习, 梯度投影, LoRA, 稳定性-可塑性, 次子空间  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/](https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/)  
 
 ## 一句话总结
 SplitLoRA 把"次梯度子空间该取多大"这个持续学习里的老大难问题，从拍脑袋的阈值变成一个可解的优化问题：它先理论推出"稳定性损失 + 可塑性损失"随子空间维度 $k$ 变化的上界，再对每个 LoRA 模块单独求最优 $k^*$，最后把 LoRA 的降维矩阵 $A$ 固定到这个次子空间里、只训练 $B$，在 ImageNet-R / CIFAR-100 / DomainNet 上比现有方法高 2%–5%。

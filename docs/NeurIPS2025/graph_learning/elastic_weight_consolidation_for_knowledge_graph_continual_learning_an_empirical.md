@@ -13,13 +13,17 @@ tags:
   - "链接预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation
 
 **会议**: NeurIPS 2025 (NORA Workshop)  
 **arXiv**: [2512.01890](https://arxiv.org/abs/2512.01890)  
 **代码**: 无  
 **领域**: 图学习  
-**关键词**: 持续学习, 知识图谱, 弹性权重固化, 灾难性遗忘, 链接预测
+**关键词**: 持续学习, 知识图谱, 弹性权重固化, 灾难性遗忘, 链接预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/](https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/)  
 
 ## 一句话总结
 本文在 FB15k-237 上系统评估了弹性权重固化（EWC）对 TransE 知识图谱嵌入持续学习的效果，发现 EWC 将灾难性遗忘从 12.62% 降至 6.85%（减少 45.7%），并揭示了任务划分策略（基于关系 vs 随机）对遗忘度量的显著影响（9.8 个百分点差异）。

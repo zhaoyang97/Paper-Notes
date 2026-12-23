@@ -14,6 +14,9 @@ tags:
   - "可持续AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Progress Should Be Measured by Capability-Per-Resource, Not Scale Alone: A Framework for Gradient-Guided Resource Allocation in LLMs
 
 **会议**: NEURIPS2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无（Position Paper）  
 **领域**: LLM预训练  
 **关键词**: capability-per-resource, gradient blueprint, 参数高效微调, 资源效率, scaling law, 可持续AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/](https://papernotes.org/NeurIPS2025/llm_pretraining/ai_progress_should_be_measured_by_capability-per-resource_not_scale_alone_a_fram/)  
 
 ## 一句话总结
 

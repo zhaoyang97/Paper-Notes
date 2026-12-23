@@ -13,13 +13,17 @@ tags:
   - "注意力传输模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Enhancers for GNNs: An Analysis from the Perspective of Causal Mechanism Identification
 
 **会议**: ICML2025  
 **arXiv**: [2505.08265](https://arxiv.org/abs/2505.08265)  
 **代码**: [GitHub](https://github.com/WX4code/LLMEnhCausalMechanism)  
 **领域**: 图学习 / LLM增强GNN  
-**关键词**: GNN, LLM Enhancer, 因果机制识别, 交换干预, 注意力传输模块
+**关键词**: GNN, LLM Enhancer, 因果机制识别, 交换干预, 注意力传输模块  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/](https://papernotes.org/ICML2025/graph_learning/llm_enhancers_for_gnns_an_analysis_from_the_perspective_of_causal_mechanism_iden/)  
 
 ## 一句话总结
 

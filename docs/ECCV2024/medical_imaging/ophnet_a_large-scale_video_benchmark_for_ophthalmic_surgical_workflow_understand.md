@@ -13,13 +13,17 @@ tags:
   - "时序定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OphNet: A Large-Scale Video Benchmark for Ophthalmic Surgical Workflow Understanding
 
 **会议**: ECCV 2024  
 **arXiv**: [2406.07471](https://arxiv.org/abs/2406.07471)  
 **代码**: [https://minghu0830.github.io/OphNet-benchmark/](https://minghu0830.github.io/OphNet-benchmark/)  
 **领域**: 医学图像  
-**关键词**: 手术工作流理解, 眼科手术, 视频基准, 动作识别, 时序定位
+**关键词**: 手术工作流理解, 眼科手术, 视频基准, 动作识别, 时序定位  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)  
 
 ## 一句话总结
 构建了OphNet——目前最大规模的眼科手术视频基准数据集（2278个视频、285小时、66种手术类型、102种手术阶段、150种精细操作），支持手术类型识别、阶段识别、时序定位和阶段预测四大任务，其规模约为现有最大手术工作流分析基准的20倍。

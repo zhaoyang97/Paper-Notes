@@ -13,13 +13,17 @@ tags:
   - "剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CleanSight: Test-Time Attention Purification for Backdoored Large Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12989](https://arxiv.org/abs/2603.12989)  
 **代码**: 待确认  
 **领域**: 多模态VLM / AI安全  
-**关键词**: backdoor attack, LVLM防御, attention mechanism, test-time defense, visual token pruning
+**关键词**: backdoor attack, LVLM防御, attention mechanism, test-time defense, visual token pruning  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/](https://papernotes.org/CVPR2025/llm_safety/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
 
 ## 一句话总结
 CleanSight 发现 LVLM 后门攻击的机制不在像素层面而在注意力层面——触发器通过"注意力窃取"（trigger token 抢夺 text token 的注意力）来激活后门，据此提出了一种免训练、即插即用的 test-time 防御方法：通过检测跨模态注意力比例异常来识别中毒输入，再通过剪枝高注意力视觉 token 来中和后门，ASR 降至接近 0% 且几乎不影响模型性能。

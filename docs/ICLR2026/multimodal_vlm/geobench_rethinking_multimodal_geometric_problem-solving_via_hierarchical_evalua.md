@@ -14,12 +14,16 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/FrontierX-Lab/GeoBench](https://github.com/FrontierX-Lab/GeoBench)  
 **领域**: 多模态 / VLM 几何推理评测  
 **关键词**: 几何问题求解, 层级化评测, 形式化验证, MLLM, 推理诊断, Chain-of-Thought  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/](https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/)  
 
 ## 一句话总结
 GeoBench 用形式化引擎 TrustGeoGen 生成 1021 道可验证的合成几何题，按 van Hiele 认知模型把几何推理拆成「视觉感知→目标规划→定理应用→自反思回溯」四层六任务，从而把 VLM 的几何能力从"只看最终答案"细化到"诊断到底卡在哪一步"。

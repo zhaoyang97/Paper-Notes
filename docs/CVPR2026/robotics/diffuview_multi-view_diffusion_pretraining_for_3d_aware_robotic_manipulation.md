@@ -13,13 +13,17 @@ tags:
   - "扩散策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuView: Multi-View Diffusion Pretraining for 3D-Aware Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DiffuView_Multi-View_Diffusion_Pretraining_for_3D_Aware_Robotic_Manipulation_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 机器人 / 具身智能  
-**关键词**: 多视图扩散预训练, 视觉表征, 模仿学习, 视角鲁棒性, 扩散策略
+**关键词**: 多视图扩散预训练, 视觉表征, 模仿学习, 视角鲁棒性, 扩散策略  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/](https://papernotes.org/CVPR2026/robotics/diffuview_multi-view_diffusion_pretraining_for_3d_aware_robotic_manipulation/)  
 
 ## 一句话总结
 DiffuView 把"多视图扩散生成"当作一种 3D 一致的视觉预训练任务——让网络学会"给定源视角观测和相机位姿、生成目标视角"，从而隐式恢复场景几何；再把预训练好的扩散 UNet 当作视觉骨干接到扩散动作策略上，使机械臂在相机视角变化下仍能稳定操作，在视角偏移场景下成功率比现有方法高近 20%。

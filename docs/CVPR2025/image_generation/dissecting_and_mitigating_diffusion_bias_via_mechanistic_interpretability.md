@@ -13,13 +13,17 @@ tags:
   - "偏见缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting and Mitigating Diffusion Bias via Mechanistic Interpretability
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20483](https://arxiv.org/abs/2503.20483)  
 **代码**: [项目页](https://foundation-model-research.github.io/difflens)  
 **领域**: 图像生成  
-**关键词**: 扩散模型偏见, 机制可解释性, 稀疏自编码器, 偏见特征, 偏见缓解
+**关键词**: 扩散模型偏见, 机制可解释性, 稀疏自编码器, 偏见特征, 偏见缓解  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/](https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/)  
 
 ## 一句话总结
 本文提出DiffLens框架，通过稀疏自编码器（k-SAE）将扩散模型内部神经元解缠为单语义特征空间，再用基于梯度的归因方法定位驱动偏见生成的特定特征，从而实现对性别、种族等社会偏见的精细控制和缓解，同时保持图像质量。

@@ -13,13 +13,17 @@ tags:
   - "波前像差校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coordinate-based Speed of Sound Recovery for Aberration-Corrected Photoacoustic Computed Tomography
 
 **会议**: ICCV 2025  
 **arXiv**: [2409.10876](https://arxiv.org/abs/2409.10876)  
 **代码**: [https://lukeli0425.github.io/Coord-SoS-PACT/](https://lukeli0425.github.io/Coord-SoS-PACT/)  
 **领域**: 医学影像 / 计算成像  
-**关键词**: 光声计算断层成像, 声速恢复, 神经场, 自监督学习, 波前像差校正
+**关键词**: 光声计算断层成像, 声速恢复, 神经场, 自监督学习, 波前像差校正  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/](https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/)  
 
 ## 一句话总结
 

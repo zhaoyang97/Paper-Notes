@@ -13,13 +13,17 @@ tags:
   - "仿真环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrbitZoo: Real Orbital Systems Challenges for Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.04160](https://arxiv.org/abs/2504.04160)  
 **代码**: 开源（未注明具体链接）  
 **领域**: 遥感 / 强化学习  
-**关键词**: 轨道动力学, 多智能体RL, 卫星操控, 碰撞规避, 仿真环境
+**关键词**: 轨道动力学, 多智能体RL, 卫星操控, 碰撞规避, 仿真环境  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/](https://papernotes.org/NeurIPS2025/remote_sensing/orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/)  
 
 ## 一句话总结
 

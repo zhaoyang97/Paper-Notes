@@ -13,6 +13,9 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Language-Guided Bayesian Optimization for Efficient LoRA Hyperparameter Search
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页: https://baekseongeun.github.io/lora-bo/（缓存中未见代码仓库）  
 **领域**: 模型压缩 / LLM效率 / 参数高效微调  
 **关键词**: LoRA调参、贝叶斯优化、LLM嵌入、代理训练、参数高效微调  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/](https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/)  
 
 ## 一句话总结
 本文把 LoRA 超参数配置写成带领域解释的文本，让冻结 LLM、可学习 token 和投影层共同构造 BO 的连续搜索空间，再用 10% 数据代理评估降低每次试验成本，在 30 次左右搜索内显著优于默认 LoRA 配置和常规 HPO 方法。

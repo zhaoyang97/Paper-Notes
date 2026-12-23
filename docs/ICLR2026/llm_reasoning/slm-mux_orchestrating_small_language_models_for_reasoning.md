@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLM-MUX: Orchestrating Small Language Models for Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=317bcKF4zv](https://openreview.net/forum?id=317bcKF4zv)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 小语言模型, 多模型编排, 置信度选择, 模型选择搜索, 测试时扩展
+**关键词**: 小语言模型, 多模型编排, 置信度选择, 模型选择搜索, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/)  
 
 ## 一句话总结
 本文发现「让模型互相讨论纠错」的编排方法在小语言模型（SLM）上不仅无效甚至掉点，转而提出无需训练、无需文本交互的 SLM-MUX——各 SLM 独立采样、按自一致性置信度选最终答案，再配上模型选择搜索与测试时扩展两套优化策略，仅用两个 SLM 就在 GPQA/GSM8K 上超过 Qwen2.5-72B。

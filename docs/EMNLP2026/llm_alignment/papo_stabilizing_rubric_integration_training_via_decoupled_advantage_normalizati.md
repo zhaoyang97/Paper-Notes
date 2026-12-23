@@ -13,12 +13,16 @@ tags:
   - "奖励作弊防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAPO: Stabilizing Rubric Integration Training via Decoupled Advantage Normalization
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.444/)  
 **领域**: LLM 对齐  
-**关键词**: 强化学习对齐, 过程奖励模型, GRPO, 优势解耦归一化, 奖励作弊防御
+**关键词**: 强化学习对齐, 过程奖励模型, GRPO, 优势解耦归一化, 奖励作弊防御  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/](https://papernotes.org/EMNLP2026/llm_alignment/papo_stabilizing_rubric_integration_training_via_decoupled_advantage_normalizati/)  
 
 ## 一句话总结
 针对基于结果奖励（ORM）的 GRPO 训练在推理后期出现的信号耗尽与质量不可分问题，以及直接引入评判标准过程奖励（PRM）带来的严重长度作弊与精度崩溃，本文提出 PAPO，在优势层将全样本二值结果优势与仅在正确子集内归一化的过程优势解耦相加，彻底阻断了错误样本利用评判标准套利的作弊路径，并在全对样本组中持续提供有效梯度，在 5 种模型配置和 6 大基准上均取得显著提升。

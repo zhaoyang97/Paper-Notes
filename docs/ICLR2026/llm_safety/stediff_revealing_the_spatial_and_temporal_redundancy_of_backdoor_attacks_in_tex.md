@@ -13,13 +13,17 @@ tags:
   - "后门检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEDiff：揭示文生图扩散模型后门攻击中的时空冗余
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O02qsgSUtY](https://openreview.net/forum?id=O02qsgSUtY)  
 **代码**: https://github.com/paoche11/STEDiff  
 **领域**: 安全  
-**关键词**: 后门攻击, 扩散模型, 时空冗余, 富集现象, 后门检测
+**关键词**: 后门攻击, 扩散模型, 时空冗余, 富集现象, 后门检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/](https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/)  
 
 ## 一句话总结
 作者首次揭示扩散模型后门攻击中存在大量"时空冗余"——只有少数关键权重（富集现象）和少数关键时间步（边际效应）真正参与后门注入；据此提出统一框架 STEDiff，攻击端 STEBA 把后门注入加速最高 15.07× 并省 82% 显存，防御端 STEDF 利用时空特征实现最高 99.8% 的实时后门检测。

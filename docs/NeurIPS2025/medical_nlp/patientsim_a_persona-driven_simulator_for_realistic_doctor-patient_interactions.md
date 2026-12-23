@@ -13,6 +13,9 @@ tags:
   - "临床教育"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/dek924/PatientSim)  
 **领域**: 医学图像  
 **关键词**: 患者模拟器, LLM角色扮演, 医患对话, 人格建模, 临床教育  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/](https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/)  
 
 ## 一句话总结
 

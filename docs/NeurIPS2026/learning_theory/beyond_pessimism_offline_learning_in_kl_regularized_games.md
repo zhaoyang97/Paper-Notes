@@ -13,13 +13,17 @@ tags:
   - "快速收率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pessimism: Offline Learning in KL-regularized Games
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06738](https://arxiv.org/abs/2604.06738)  
 **论文**: [https://arxiv.org/abs/2604.06738](https://arxiv.org/abs/2604.06738)  
 **领域**: 学习理论  
-**关键词**: 离线博弈学习, KL正则化, 零和博弈, 无悲观算法, 快速收率
+**关键词**: 离线博弈学习, KL正则化, 零和博弈, 无悲观算法, 快速收率  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/](https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/)  
 
 ## 一句话总结
 本文突破离线博弈学习中对悲观值估计的传统依赖，利用KL正则化诱导的最优响应平滑性与零和博弈算子反对称性，提出了首个无需悲观惩罚的离线学习框架，在单侧覆盖条件下将样本复杂度由 $\widetilde{\mathcal{O}}(1/\sqrt{n})$ 大幅提升至 $\widetilde{\mathcal{O}}(1/n)$ 快速率，并给出了具备末轮收敛保证的高效自博弈算法。

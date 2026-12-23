@@ -13,13 +13,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Open-Vocabulary Industrial Defect Understanding with a Large-Scale Multimodal Dataset
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Towards_Open-Vocabulary_Industrial_Defect_Understanding_with_a_Large-Scale_Multimodal_Dataset_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 工业缺陷检测 / 数据集  
-**关键词**: 工业缺陷, 图文对数据集, 扩散基础模型, 开放词表分类, 数据高效
+**关键词**: 工业缺陷, 图文对数据集, 扩散基础模型, 开放词表分类, 数据高效  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_open-vocabulary_industrial_defect_understanding_with_a_large-scale_multi/)  
 
 ## 一句话总结
 本文构建了首个百万级工业缺陷"图像-文本对"数据集 IMDD-1M（124 万张图、63 个制造领域、421 种缺陷类型），并在其上从零训练了一个文本条件扩散基础模型，把分割、检测、分类、生成统一进一套框架；下游任务每类仅用约 200 张样本微调（不到专家模型 5% 的标注量）即可逼近专用模型性能。

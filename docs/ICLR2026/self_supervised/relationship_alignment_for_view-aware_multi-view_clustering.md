@@ -13,13 +13,17 @@ tags:
   - "Wasserstein 距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relationship Alignment for View-aware Multi-view Clustering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uRA9cT4MK6](https://openreview.net/forum?id=uRA9cT4MK6)  
 **代码**: https://github.com/chenzhe207/RAV  
 **领域**: 自监督 / 多视图聚类  
-**关键词**: 多视图聚类, 对比学习, 关系对齐, 视图感知加权, Wasserstein 距离
+**关键词**: 多视图聚类, 对比学习, 关系对齐, 视图感知加权, Wasserstein 距离  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/](https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/)  
 
 ## 一句话总结
 RAV 通过「跨视图样本关系对齐」保住每个视图的邻域结构、并用基于 Wasserstein 距离的「视图感知自适应加权」动态调节簇级标签对比学习的强度，让相似视图强对齐、差异视图弱对齐，从而在十个多视图聚类基准上整体超越现有 SOTA。

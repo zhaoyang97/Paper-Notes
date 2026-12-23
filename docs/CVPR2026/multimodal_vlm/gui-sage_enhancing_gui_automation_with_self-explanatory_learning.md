@@ -13,13 +13,17 @@ tags:
   - "分布兼容性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-SAGE: Enhancing GUI Automation with Self-Explanatory Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_GUI-SAGE_Enhancing_GUI_Automation_with_Self-Explanatory_Learning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / GUI Agent / 强化学习  
-**关键词**: GUI自动化, RLVR, 自解释学习, 熵调制信用分配, 分布兼容性
+**关键词**: GUI自动化, RLVR, 自解释学习, 熵调制信用分配, 分布兼容性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/)  
 
 ## 一句话总结
 针对 GUI 强化学习中"任务太难时所有 rollout 全失败、advantage 全为 0 学不动"的问题，GUI-SAGE 让模型在 ground-truth 动作做提示的条件下"给自己讲清楚这个动作为什么对"，产生分布内（in-distribution）的正样本，再用熵调制信用分配按预测置信度放大/抑制梯度，使 3B 模型在 AndroidControl / GUI-Odyssey 上达到 81.1% 平均成功率，超过更大的 7B baseline。

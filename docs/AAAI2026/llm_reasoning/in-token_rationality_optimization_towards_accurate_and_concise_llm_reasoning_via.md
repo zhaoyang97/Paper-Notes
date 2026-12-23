@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Token Rationality Optimization: Towards Accurate and Concise LLM Reasoning via Self-Feedback
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09865](https://arxiv.org/abs/2511.09865)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: Chain-of-Thought推理, token级探索, 自反馈, KL散度对齐, 数学推理
+**关键词**: Chain-of-Thought推理, token级探索, 自反馈, KL散度对齐, 数学推理  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/](https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "BEV感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniM2AE: Multi-modal Masked Autoencoders with Unified 3D Representation for 3D Perception in Autonomous Driving
 
 **会议**: ECCV 2024  
 **arXiv**: [2308.10421](https://arxiv.org/abs/2308.10421)  
 **代码**: [https://github.com/hollow-503/UniM2AE](https://github.com/hollow-503/UniM2AE)  
 **领域**: 自动驾驶  
-**关键词**: 多模态掩码自编码器, 自监督预训练, 3D体素空间, LiDAR-相机融合, BEV感知
+**关键词**: 多模态掩码自编码器, 自监督预训练, 3D体素空间, LiDAR-相机融合, BEV感知  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)  
 
 ## 一句话总结
 本文提出 UniM2AE，一个多模态自监督预训练框架，通过将图像和 LiDAR 点云特征统一投影到 3D 体素空间（比 BEV 多保留高度维度），并设计 Multi-modal 3D Interactive Module（MMIM）进行高效跨模态交互，实现了比独立预训练和简单拼接的前序方法更强的 3D 检测（+1.2% NDS）和 BEV 分割（+6.5% mIoU）提升。

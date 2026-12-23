@@ -15,13 +15,17 @@ tags:
   - "生成式模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformalized Decision Risk Assessment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xRjOrcj08o](https://openreview.net/forum?id=xRjOrcj08o)  
 **代码**: 补充材料含匿名代码库（正式仓库待确认）  
 **领域**: 学习理论 / 保形预测 / 不确定性量化 / 决策优化  
-**关键词**: 保形预测、逆优化、决策风险、无分布保证、生成式模型
+**关键词**: 保形预测、逆优化、决策风险、无分布保证、生成式模型  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/](https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/)  
 
 ## 一句话总结
 CREDO 把"一个候选决策有多大概率是次优的"这个问题，转化为"真实结果落在该决策的逆可行域之外的概率"，再用生成式保形预测构造逆可行域的内逼近集，给出**无分布、有统计保证**的风险上界，让人类专家可以对任意决策（不论来自算法还是经验直觉）做可审计的风险体检。

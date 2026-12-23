@@ -13,13 +13,17 @@ tags:
   - "2D-3D统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAGLE: Episodic Appearance- and Geometry-Aware Memory for Unified 2D-3D Visual Query Localization
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08007](https://arxiv.org/abs/2511.08007)  
 **代码**: 无  
 **领域**: 分割  
-**关键词**: 第一人称视觉, 视觉查询定位, 情景记忆, 元学习分割, 2D-3D统一
+**关键词**: 第一人称视觉, 视觉查询定位, 情景记忆, 元学习分割, 2D-3D统一  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/](https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/)  
 
 ## 一句话总结
 

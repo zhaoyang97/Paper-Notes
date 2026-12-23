@@ -12,13 +12,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/general_agents_contain_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/general_agents_contain_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General Agents Contain World Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.01622](https://arxiv.org/abs/2506.01622)  
 **代码**: 无公开代码  
 **领域**: 人工智能理论 / 强化学习 / Agent  
-**关键词**: 世界模型, 目标导向智能体, 强化学习理论, Kolmogorov-Arnold 定理, 可解释性
+**关键词**: 世界模型, 目标导向智能体, 强化学习理论, Kolmogorov-Arnold 定理, 可解释性  
+**网页版**: [https://papernotes.org/ICML2025/others/general_agents_contain_world_models/](https://papernotes.org/ICML2025/others/general_agents_contain_world_models/)  
 
 ## 一句话总结
 本文从理论上证明：任何能在多步目标导向任务上泛化的智能体，必然隐式学到了一个其环境的预测模型（世界模型），且该模型可以从智能体的策略中提取出来——智能体越强、目标越复杂，其隐含的世界模型越准确。

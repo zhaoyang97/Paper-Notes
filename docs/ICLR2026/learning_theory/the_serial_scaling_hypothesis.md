@@ -15,6 +15,9 @@ tags:
   - "Scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Serial Scaling Hypothesis
 
 **会议**: ICLR 2026  
@@ -22,7 +25,8 @@ tags:
 **项目页**: [serial-scaling-hypothesis.github.io](https://serial-scaling-hypothesis.github.io)  
 **代码**: 无（理论/立场论文，仅含新定理与证明）  
 **领域**: 学习理论 / 计算复杂度  
-**关键词**: 串行计算, 并行计算, 复杂度理论, 扩散模型, 强化学习, Scaling
+**关键词**: 串行计算, 并行计算, 复杂度理论, 扩散模型, 强化学习, Scaling  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/](https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/)  
 
 ## 一句话总结
 这是一篇立场+理论论文：作者用计算复杂度（TC 电路类）把机器学习问题切成"能高效并行的"与"本质串行的"两类，论证推理、决策、物理模拟等关键任务属于后者，并首次证明扩散模型即便采样上千步、其计算深度仍是常数，从而无法解决本质串行问题——因此只堆并行算力（更宽的网络、更多 GPU）注定到顶，进步必须靠扩展**串行**计算。

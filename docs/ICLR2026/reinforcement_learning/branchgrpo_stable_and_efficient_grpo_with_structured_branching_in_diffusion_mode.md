@@ -13,13 +13,17 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BranchGRPO: Stable and Efficient GRPO with Structured Branching in Diffusion Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=T2nP2IQasd](https://openreview.net/forum?id=T2nP2IQasd)  
 **代码**: 未公开（论文未给出链接）  
 **领域**: 对齐RLHF / 扩散模型  
-**关键词**: GRPO, 扩散模型对齐, 树状 rollout, 稠密奖励, 信用分配
+**关键词**: GRPO, 扩散模型对齐, 树状 rollout, 稠密奖励, 信用分配  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/](https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/)  
 
 ## 一句话总结
 BranchGRPO 把扩散/流模型上 GRPO 的"逐条独立采样"改造成一棵共享前缀的分支树，靠树结构同时解决两件事——分支复用前缀摊薄采样开销、叶子奖励反向融合成按深度归一的稠密步级优势——再叠加宽/深剪枝只对有价值子集回传梯度，在 HPSv2.1 图像对齐上比 DanceGRPO 提升最高 16%、单轮训练时间降近 55%，混合变体可达 4.7× 加速。

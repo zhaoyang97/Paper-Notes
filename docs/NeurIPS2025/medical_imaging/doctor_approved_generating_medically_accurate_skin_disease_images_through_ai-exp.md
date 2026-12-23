@@ -13,13 +13,17 @@ tags:
   - "皮肤病诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doctor Approved: Generating Medically Accurate Skin Disease Images through AI-Expert Feedback
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12323](https://arxiv.org/abs/2506.12323)  
 **代码**: [https://github.com/janet-sw/MAGIC.git](https://github.com/janet-sw/MAGIC.git)  
 **领域**: 医学图像  
-**关键词**: 医学图像生成, 扩散模型, DPO, AI反馈, 皮肤病诊断
+**关键词**: 医学图像生成, 扩散模型, DPO, AI反馈, 皮肤病诊断  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/](https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/)  
 
 ## 一句话总结
 提出 MAGIC 框架，通过将皮肤科专家定义的临床检查清单转化为 MLLM（如 GPT-4o）可执行的评估反馈，利用 DPO 或奖励模型微调扩散模型，生成临床准确的皮肤病图像用于数据增强，在 20 类皮肤病分类任务上提升 +9.02%，少样本场景提升 +13.89%。

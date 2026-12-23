@@ -14,6 +14,9 @@ tags:
   - "conditional VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoldenStart: Q-Guided Priors and Entropy Control for Distilling Flow Policies
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ZhHe11/GSFlow-RL](https://github.com/ZhHe11/GSFlow-RL)  
 **领域**: reinforcement learning  
 **关键词**: flow-matching policy, policy distillation, offline-to-online RL, Q-guided prior, entropy regularization, conditional VAE  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/)  
 
 ## 一句话总结
 GoldenStart（GS-flow）给单步蒸馏的流匹配策略做两件事：用一个 Q 引导的条件 VAE 把生成的"起跑噪声"挪到高价值区域（"黄金起点"），再用熵正则把确定性 actor 改成可控随机分布，从而在保持单步推理速度的同时同时解决"精准利用"和"在线探索"两大难题。

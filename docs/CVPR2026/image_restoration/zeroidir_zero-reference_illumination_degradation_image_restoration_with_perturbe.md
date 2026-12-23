@@ -13,13 +13,17 @@ tags:
   - "Retinex"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroIDIR: Zero-Reference Illumination Degradation Image Restoration with Perturbed Consistency Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.11435](https://arxiv.org/abs/2605.11435)  
 **代码**: https://github.com/JianghaiSCU/ZeroIDIR (有)  
 **领域**: 图像复原 / 低光增强 / 扩散模型  
-**关键词**: 零参考、光照退化复原、自适应Gamma校正、扰动一致性扩散、Retinex
+**关键词**: 零参考、光照退化复原、自适应Gamma校正、扰动一致性扩散、Retinex  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/](https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/)  
 
 ## 一句话总结
 ZeroIDIR 把光照退化图像复原拆成「自适应光照校正 + 扩散重建」两步，**只用低质退化图训练、不需要任何参考图/配对数据**：先用自适应 Gamma 校正模块（AGCM）把曝光修正到自然分布，再把校正结果当作扩散过程的中间噪声态喂给扰动一致性扩散模型（PCDM）补细节去噪，在无监督方法里全面领先、对未见场景的泛化甚至超过有监督方法。

@@ -13,13 +13,17 @@ tags:
   - "FLUX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WithAnyone: Toward Controllable and ID Consistent Image Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xFo13SaHQm](https://openreview.net/forum?id=xFo13SaHQm)  
 **代码**: https://doby-xu.github.io/WithAnyone/ (有)  
 **领域**: 扩散模型 / 身份一致生成  
-**关键词**: 身份定制, copy-paste 伪影, 配对数据集, 对比学习, FLUX
+**关键词**: 身份定制, copy-paste 伪影, 配对数据集, 对比学习, FLUX  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/](https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/)  
 
 ## 一句话总结
 针对身份定制生成里"模型直接把参考脸贴到输出上"的 copy-paste 顽疾，本文构建了 50 万张配对的多人数据集 MultiID-2M、给出能量化 copy-paste 的基准 MultiID-Bench，并用配对训练 + 扩展负样本的 ID 对比损失训出 WithAnyone（基于 FLUX），在保持最高 SimGT 的同时把 copy-paste 打到同档最低，打破了"像得越准、抄得越狠"的固有 trade-off。

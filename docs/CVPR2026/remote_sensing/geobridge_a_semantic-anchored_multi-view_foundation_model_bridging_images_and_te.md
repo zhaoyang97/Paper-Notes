@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/papers/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.pdf)  
 **代码**: https://github.com/MiliLab/GeoBridge (有)  
 **领域**: 遥感 / 跨视角地理定位 / 多模态对齐  
-**关键词**: 跨视角地理定位, 语义锚点, 多视角对齐, 跨模态检索, 对比学习
+**关键词**: 跨视角地理定位, 语义锚点, 多视角对齐, 跨模态检索, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/](https://papernotes.org/CVPR2026/remote_sensing/geobridge_a_semantic-anchored_multi-view_foundation_model_bridging_images_and_te/)  
 
 ## 一句话总结
 GeoBridge 用一段「位置感知的统一文本描述」当语义锚点，把无人机、街景全景、卫星三种视角的图像绑到同一个语义空间里，从而摆脱传统「以卫星为中心」的定位范式，既能做任意视角两两双向匹配，又能用文字检索图像；配套的 GeoLoc 数据集（36 国 5 万+ 三视角对齐三元组）让它在跨视角、跨模态检索上都刷到 SOTA。

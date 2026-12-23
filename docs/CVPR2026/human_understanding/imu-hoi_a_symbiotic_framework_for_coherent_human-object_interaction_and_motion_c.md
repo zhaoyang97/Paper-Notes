@@ -13,13 +13,17 @@ tags:
   - "惯性融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMU-HOI: A Symbiotic Framework for Coherent Human-Object Interaction and Motion Capture via Contact-Conscious Inertial Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_IMU-HOI_A_Symbiotic_Framework_for_Coherent_Human-Object_Interaction_and_Motion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 惯性动作捕捉  
-**关键词**: 稀疏IMU、人物交互、动作捕捉、接触门控、惯性融合
+**关键词**: 稀疏IMU、人物交互、动作捕捉、接触门控、惯性融合  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/](https://papernotes.org/CVPR2026/human_understanding/imu-hoi_a_symbiotic_framework_for_coherent_human-object_interaction_and_motion_c/)  
 
 ## 一句话总结
 IMU-HOI 把"手与物体的接触"当成一等公民的概率信号，从贴在身体（6 个）和物体（1 个）上的稀疏 IMU 出发，用三阶段融合流水线同时恢复全身人体姿态和物体的 6-DoF 轨迹，在三个 HOI 基准上把物体轨迹误差相比强基线降低了 44%~64%。

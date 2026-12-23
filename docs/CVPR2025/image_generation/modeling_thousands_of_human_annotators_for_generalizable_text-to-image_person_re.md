@@ -13,13 +13,17 @@ tags:
   - "大规模数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Thousands of Human Annotators for Generalizable Text-to-Image Person Re-identification
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.09962](https://arxiv.org/abs/2503.09962)  
 **代码**: [https://github.com/sssaury/HAM](https://github.com/sssaury/HAM)  
 **领域**: 自动驾驶 / 行人重识别  
-**关键词**: 文本到图像行人重识别, 人类标注者建模, 描述风格多样性, 提示学习, 大规模数据集构建
+**关键词**: 文本到图像行人重识别, 人类标注者建模, 描述风格多样性, 提示学习, 大规模数据集构建  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/](https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/)  
 
 ## 一句话总结
 提出 Human Annotator Modeling (HAM) 方法，通过对人类标注描述进行风格特征提取和聚类，用可学习提示让 MLLM 模拟数千种人类标注风格，再结合 Uniform Prototype Sampling (UPS) 进一步增加风格多样性，自动构建大规模高质量文本-图像行人 ReID 数据集，在多个基准上大幅提升了 ReID 模型的泛化能力。

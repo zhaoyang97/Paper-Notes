@@ -14,13 +14,17 @@ tags:
   - "数据选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.16499](https://arxiv.org/abs/2509.16499)  
 **代码**: 无  
 **领域**: 扩散模型 / 生成模型理论  
-**关键词**: 模型崩溃, self-consuming loop, 泛化, 记忆, entropy, 数据选择
+**关键词**: 模型崩溃, self-consuming loop, 泛化, 记忆, entropy, 数据选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/](https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/)  
 
 ## 一句话总结
 发现扩散模型在自消耗循环（用生成数据训练下一代模型）中存在从"泛化"到"记忆"的转变过程，揭示训练集熵与模型泛化能力的强线性相关性（Pearson r=0.91），并提出基于熵的数据选择策略（Greedy Selection / Threshold Decay Filter）有效减缓该转变，在 CIFAR-10 accumulate 范式下第 8 轮 FID 从 75.7 降至 44.7。

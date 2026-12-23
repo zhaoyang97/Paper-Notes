@@ -13,13 +13,17 @@ tags:
   - "后验引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Social World Models with Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.11482](https://arxiv.org/abs/2606.11482)  
 **代码**: https://github.com/ulab-uiuc/social-world-model  
 **领域**: 时间序列预测 / LLM / 世界模型 / 社会计算  
-**关键词**: 社会世界模型, 信念动力学, 预测市场, 潜在事件归因, 后验引导
+**关键词**: 社会世界模型, 信念动力学, 预测市场, 潜在事件归因, 后验引导  
+**网页版**: [https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/](https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/)  
 
 ## 一句话总结
 本文提出"社会世界模型"（SWM），把集体信念当作状态、把社会事件当作外生动作，用 LLM 作转移引擎学一个事件条件的状态转移分布 $P_\theta(\mathbf s_{t+1}\mid\mathbf s_t,e_t)$；通过一个冻结的"事后后验归因器"提供伪标签来绕开"事件→信念变化"标注缺失的难题，在用真实预测市场（Kalshi/Polymarket）构建的 SWM-Bench 上显著超过时间序列基础模型与 GPT-5.5 等强基线。

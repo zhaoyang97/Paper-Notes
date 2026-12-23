@@ -12,13 +12,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMOS: Cross-Modality Self-Distillation for Vision Language Pre-training
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01814](https://arxiv.org/abs/2412.01814)  
 **代码**: [https://github.com/ExplainableML/cosmos](https://github.com/ExplainableML/cosmos)  
 **领域**: 图像分割  
-**关键词**: 视觉语言预训练, 自蒸馏, 跨模态学习, 语义分割, 对比学习
+**关键词**: 视觉语言预训练, 自蒸馏, 跨模态学习, 语义分割, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/](https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/)  
 
 ## 一句话总结
 COSMOS 提出了一种跨模态自蒸馏框架，通过文本裁剪策略和交叉注意力模块在学生-教师结构中学习细粒度的跨模态表征，在仅使用 30M 数据预训练的情况下，在零样本检索、分类和语义分割任务上全面超越 CLIP 类基线，甚至超越在数十亿数据上训练的 OpenCLIP。

@@ -13,13 +13,17 @@ tags:
   - "时空预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowCast: Advancing Precipitation Nowcasting with Conditional Flow Matching
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.09731](https://arxiv.org/abs/2511.09731)  
 **代码**: [GitHub](https://github.com/b-rbmp/FlowCast)  
 **领域**: 扩散模型/气象预测  
-**关键词**: Conditional Flow Matching, 降水临近预报, 概率预测, 潜空间生成, 时空预测
+**关键词**: Conditional Flow Matching, 降水临近预报, 概率预测, 潜空间生成, 时空预测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/](https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/)  
 
 ## 一句话总结
 首次将条件流匹配(CFM)作为端到端概率生成模型应用于降水临近预报，在压缩潜空间中学习噪声到数据的直接映射，以更少的采样步数超越扩散模型的预测精度和概率性能。

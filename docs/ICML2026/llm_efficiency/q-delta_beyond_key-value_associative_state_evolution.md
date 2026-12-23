@@ -13,13 +13,17 @@ tags:
   - "长上下文检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Delta: Beyond Key–Value Associative State Evolution
 
 **会议**: ICML2026  
 **arXiv**: [2606.08804](https://arxiv.org/abs/2606.08804)  
 **代码**: https://github.com/psmiz/Q-Delta  
 **领域**: LLM效率 · 线性注意力 / 状态空间模型  
-**关键词**: 线性注意力, delta规则, 查询条件反馈, 状态演化, 长上下文检索
+**关键词**: 线性注意力, delta规则, 查询条件反馈, 状态演化, 长上下文检索  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/](https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/)  
 
 ## 一句话总结
 这篇论文挑战了线性注意力里"query 只负责读出、不参与状态演化"的隐含假设，证明查询读出 $\hat{o}_t=S_{t-1}q_t$ 本身就是一个结构化的值预测（与键检索互补），据此提出 **Q-Delta**——把键、查询的混合预测误差一起注入 delta 规则的状态更新，在保持线性时间与分块并行效率的同时，于语言建模和长上下文检索上稳定超过 DeltaNet、GatedDeltaNet 等强基线（S-NIAH 平均 90.0% vs GatedDeltaNet 83.5%）。

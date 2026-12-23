@@ -13,13 +13,17 @@ tags:
   - "后悔界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variance-Aware Feel-Good Thompson Sampling for Contextual Bandits
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02123](https://arxiv.org/abs/2511.02123)  
 **代码**: 暂无  
 **领域**: 强化学习  
-**关键词**: 上下文赌博机, Thompson采样, 方差感知, feel-good探索, 后悔界
+**关键词**: 上下文赌博机, Thompson采样, 方差感知, feel-good探索, 后悔界  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/](https://papernotes.org/NeurIPS2025/reinforcement_learning/variance-aware_feel-good_thompson_sampling_for_contextual_bandits/)  
 
 ## 一句话总结
 

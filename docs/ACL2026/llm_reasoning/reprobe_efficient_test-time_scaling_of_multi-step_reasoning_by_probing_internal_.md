@@ -13,13 +13,17 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReProbe: Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2511.06209](https://arxiv.org/abs/2511.06209)  
 **代码**: https://reprobe.github.io/  
 **领域**: LLM推理  
-**关键词**: 测试时扩展、过程验证、内部状态探针、PRM、思维链
+**关键词**: 测试时扩展、过程验证、内部状态探针、PRM、思维链  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/](https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/)  
 
 ## 一句话总结
 这篇论文提出 ReProbe，用少于 10M 参数的轻量 transformer probe 读取冻结 LLM 的隐藏状态、注意力和 logits 来判断每一步推理是否可信，在数学、规划和问答任务上接近或超过大 750-810 倍的 PRM，并能作为 Best-of-N 和 beam search 的高效 step verifier。

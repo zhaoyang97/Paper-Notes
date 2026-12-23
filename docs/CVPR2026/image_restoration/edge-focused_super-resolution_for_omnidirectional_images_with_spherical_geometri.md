@@ -13,13 +13,17 @@ tags:
   - "ERP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edge-Focused Super-Resolution for Omnidirectional Images with Spherical Geometric Augmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Edge-Focused_Super-Resolution_for_Omnidirectional_Images_with_Spherical_Geometric_Augmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 全景图像超分辨率  
-**关键词**: 全景图像超分、边缘保持、球面几何增强、多尺度注意力、ERP
+**关键词**: 全景图像超分、边缘保持、球面几何增强、多尺度注意力、ERP  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/](https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/)  
 
 ## 一句话总结
 针对全景图像在 8×/16× 极端放大下「公开数据稀缺 + 边缘塌陷」两大痛点，本文提出一个端到端轻量网络 EAM：用边缘聚焦模块（EFB = 边缘增强 EEB + 边缘精修 ERB）和全局整合模块（GIB）强化边缘的捕获与全局一致性，并配一套基于球面投影的旋转-平移数据增强；在 ODI-SR / SUN360 上以约 2.0M 参数、38G FLOPs 取得超越现有 SOTA 的 WS-PSNR（ODI-SR 上比 FATO 高 1.15dB/1.13dB）。

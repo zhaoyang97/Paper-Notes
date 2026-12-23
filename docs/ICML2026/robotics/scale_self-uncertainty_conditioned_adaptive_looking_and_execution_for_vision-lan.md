@@ -13,13 +13,17 @@ tags:
   - "主动推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04208](https://arxiv.org/abs/2602.04208)  
 **代码**: https://github.com/snumprlab/scale  
 **领域**: 机器人 / 具身智能（VLA）  
-**关键词**: 测试时扩展, 自不确定性, 自适应推理, 视觉注意力调制, 主动推理
+**关键词**: 测试时扩展, 自不确定性, 自适应推理, 视觉注意力调制, 主动推理  
+**网页版**: [https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/](https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/)  
 
 ## 一句话总结
 SCALE 让自回归 VLA 在推理时用一个仅从输出 logits 算出的「自不确定性」分数，同时调制**动作采样温度**和**视觉注意力温度**——不确定就广撒网探索、确定就贪心聚焦，全程零额外训练、无 verifier、单次前向，就把多个 SOTA VLA 的成功率往上抬了一截。

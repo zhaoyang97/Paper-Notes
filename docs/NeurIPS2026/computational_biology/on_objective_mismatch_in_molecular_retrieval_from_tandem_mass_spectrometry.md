@@ -12,13 +12,17 @@ tags:
   - "贝叶斯风险分析与遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Objective Mismatch in Molecular Retrieval from Tandem Mass Spectrometry
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.16507](https://arxiv.org/abs/2602.16507)  
 **代码**: [https://github.com/gdewael/ms-mole](https://github.com/gdewael/ms-mole)  
 **领域**: 计算生物  
-**关键词**: 串联质谱、分子检索、分子指纹、目标不匹配、贝叶斯风险分析与遗憾界
+**关键词**: 串联质谱、分子检索、分子指纹、目标不匹配、贝叶斯风险分析与遗憾界  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/](https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/)  
 
 ## 一句话总结
 本文从统计决策理论视角揭示了串联质谱分子检索中预测分子指纹相似度与候选分子检索（HR@k）之间的目标不匹配现象，推导了由后验不确定度与候选集相似度带控制的紧致遗憾界，并证实二者存在本质的 Pareto 权衡。

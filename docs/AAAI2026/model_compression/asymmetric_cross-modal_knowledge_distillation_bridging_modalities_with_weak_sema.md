@@ -13,13 +13,17 @@ tags:
   - "weak semantic consistency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Cross-Modal Knowledge Distillation: Bridging Modalities with Weak Semantic Consistency
 
 **会议**: AAAI2026  
 **arXiv**: [2511.08901](https://arxiv.org/abs/2511.08901)  
 **代码**: [weirl-922/ACKD](https://github.com/weirl-922/ACKD)  
 **领域**: 遥感  
-**关键词**: cross-modal knowledge distillation, optimal transport, remote sensing, scene classification, weak semantic consistency
+**关键词**: cross-modal knowledge distillation, optimal transport, remote sensing, scene classification, weak semantic consistency  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/](https://papernotes.org/AAAI2026/model_compression/asymmetric_cross-modal_knowledge_distillation_bridging_modalities_with_weak_sema/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "潜在视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERUPT: Efficient Rendering with Unposed Patch Transformer
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.24374](https://arxiv.org/abs/2503.24374)  
 **代码**: 无（提供数据集 MSVS-1M）  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 场景表示, 无位姿渲染, Patch解码器, 潜在视角合成
+**关键词**: 新视角合成, 场景表示, 无位姿渲染, Patch解码器, 潜在视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/](https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/)  
 
 ## 一句话总结
 ERUPT 提出了一种高效的潜在视角合成模型，通过 patch-based 解码器替代像素级解码、可学习的潜在相机位姿以及冻结 DINOv2 特征提取器，在不需要精确相机位姿的情况下仅用 5 张无位姿图像即可实现 600fps 的新视角合成，在 MSN 数据集上达到 SOTA 性能。

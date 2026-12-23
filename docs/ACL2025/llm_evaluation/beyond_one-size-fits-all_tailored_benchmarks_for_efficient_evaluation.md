@@ -14,6 +14,9 @@ tags:
   - "模型排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond One-Size-Fits-All: Tailored Benchmarks for Efficient Evaluation
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Peiwen Yuan, Yueqi Zhang, Shaoxiong Feng, Yiwei Li, Xinglin Wang, Jiayi Shi, Chuyi Tan, Boyuan Pan, Yao Hu, Kan Li  
 **机构**: Beijing Institute of Technology, Xiaohongshu Inc  
 **领域**: 高效评估 / 基准压缩  
-**关键词**: 高效评估, 基准压缩, 核心集选择, 预测一致性, K-Medoids聚类, 模型排序
+**关键词**: 高效评估, 基准压缩, 核心集选择, 预测一致性, K-Medoids聚类, 模型排序  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/](https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/)  
 
 ## 一句话总结
 

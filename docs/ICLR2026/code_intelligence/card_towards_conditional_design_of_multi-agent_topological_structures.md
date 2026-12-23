@@ -13,13 +13,17 @@ tags:
   - "Agent协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: Towards Conditional Design of Multi-agent Topological Structures
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01089](https://arxiv.org/abs/2603.01089)  
 **代码**: [https://github.com/Warma10032/CARD](https://github.com/Warma10032/CARD)  
 **领域**: 代码智能  
-**关键词**: 多Agent通信拓扑, 条件图生成, 图神经网络, 动态环境信号, Agent协作
+**关键词**: 多Agent通信拓扑, 条件图生成, 图神经网络, 动态环境信号, Agent协作  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/](https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/)  
 
 ## 一句话总结
 CARD提出了一种条件图生成框架(Conditional Agentic Graph Designer)，通过条件变分图编码器和环境感知优化，根据模型能力、工具可用性和知识源变化等动态环境信号自适应地设计多Agent通信拓扑结构，在HumanEval、MATH和MMLU上一致超越静态和基于提示的基线方法。

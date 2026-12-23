@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance
 
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2605.01325](https://arxiv.org/abs/2605.01325)  
 **代码**: 无（论文未提供）  
 **领域**: 多模态VLM  
-**关键词**: 视觉编码器选择, Gromov-Wasserstein 距离, 跨模态结构相似性, 免训练评估, 最优传输
+**关键词**: 视觉编码器选择, Gromov-Wasserstein 距离, 跨模态结构相似性, 免训练评估, 最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/)  
 
 ## 一句话总结
 针对「该给 VLM 选哪个视觉编码器」这个老大难问题，本文系统验证了「选最大/zero-shot 精度最高」的传统直觉几乎与最终 VLM 性能不相关，转而提出用 **Gromov-Wasserstein（GW）距离** 度量视觉表征与 LLM 文本表征之间的「结构相似性」，作为一个**免训练、纯推理**的代理指标；理论上证明 GW 距离能 bound 跨模态投影器的 Lipschitz 常数（即可学习性），实验上在 60+ 次完整 VLM 训练中比所有基线指标都更强地相关于最终性能，从而能在完整训练前 1 分钟级别地预测哪个编码器最优。

@@ -13,13 +13,17 @@ tags:
   - "鲁棒性评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAW-Eval: Towards Trustworthy Evaluation of Autonomous Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06132](https://arxiv.org/abs/2604.06132)  
 **代码**: [https://claw-eval.github.io](https://claw-eval.github.io)  
 **领域**: LLM Agent  
-**关键词**: 智能体评测, 全轨迹审计, 多维评分, 错误注入, 鲁棒性评测
+**关键词**: 智能体评测, 全轨迹审计, 多维评分, 错误注入, 鲁棒性评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/](https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/)  
 
 ## 一句话总结
 提出了端到端可审计的自主智能体评测基准 CLAW-Eval，通过执行轨迹、服务审计日志和环境快照三通道证据实现轨迹感知评分，并联合评估任务完成度、安全约束与故障恢复鲁棒性。

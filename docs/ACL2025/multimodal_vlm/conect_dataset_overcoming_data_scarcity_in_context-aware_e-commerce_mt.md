@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConECT Dataset: Overcoming Data Scarcity in Context-Aware E-Commerce MT
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04929](https://arxiv.org/abs/2506.04929)  
 **代码**: [有（数据集）](https://huggingface.co/datasets/allegro/ConECT)  
 **领域**: 其他  
-**关键词**: 多模态机器翻译, 电商翻译, 上下文感知, 低资源语言对, 数据集
+**关键词**: 多模态机器翻译, 电商翻译, 上下文感知, 低资源语言对, 数据集  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/](https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/)  
 
 ## 一句话总结
 

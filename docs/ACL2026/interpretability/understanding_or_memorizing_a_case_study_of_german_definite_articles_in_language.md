@@ -13,13 +13,17 @@ tags:
   - "Gradiend"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding or Memorizing? A Case Study of German Definite Articles in Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2601.09313](https://arxiv.org/abs/2601.09313)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 语法编码, 记忆 vs 泛化, 德语冠词, 梯度可解释性, Gradiend
+**关键词**: 语法编码, 记忆 vs 泛化, 德语冠词, 梯度可解释性, Gradiend  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/](https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/)  
 
 ## 一句话总结
 

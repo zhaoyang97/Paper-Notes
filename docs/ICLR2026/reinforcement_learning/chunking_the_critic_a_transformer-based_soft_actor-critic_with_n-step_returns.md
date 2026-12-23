@@ -14,6 +14,9 @@ tags:
   - "Target-free 训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chunking the Critic: A Transformer-based Soft Actor-Critic with N-Step Returns
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 有（GitHub + Weights & Biases 日志，论文中提及）  
 **领域**: reinforcement learning  
 **关键词**: Soft Actor-Critic, Transformer Critic, N-step Returns, 序列建模, 长程信用分配, Target-free 训练  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/](https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/)  
 
 ## 一句话总结
 把 SAC 的 MLP critic 换成一个轻量级因果 Transformer，让 critic 直接对「状态 + 一小段动作序列」的所有前缀打分，并用多 horizon 的 N-step 回报做监督——既不需要重要性采样、又把策略保持为严格的单步，从而在长程稀疏奖励任务上大幅超越标准 SAC 与一众离线/episodic 基线。

@@ -13,13 +13,17 @@ tags:
   - "模型有机体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepIt: Steering Language Models with Concept-Specific Refusal Vectors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fsZkx8gek0](https://openreview.net/forum?id=fsZkx8gek0)  
 **代码**: https://github.com/wang-research-lab/RepIt  
 **领域**: LLM 安全 / 表示工程 / 越狱攻击  
-**关键词**: 激活操控、拒绝向量、概念解纠缠、评测规避、模型有机体
+**关键词**: 激活操控、拒绝向量、概念解纠缠、评测规避、模型有机体  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/](https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/)  
 
 ## 一句话总结
 RepIt 用「重加权 → 白化 → 正交化」三步把差值均值（DIM）拒绝向量里"目标概念"和"非目标概念"的纠缠分量剥离开，只需十几条样本就能精准关闭某个危险概念（如大规模杀伤性武器）上的拒绝、同时让模型在其它安全基准上照样拒答，从而造出一个"看起来安全、实则带语义后门"的模型有机体，暴露了当前基准式安全评测的盲区。

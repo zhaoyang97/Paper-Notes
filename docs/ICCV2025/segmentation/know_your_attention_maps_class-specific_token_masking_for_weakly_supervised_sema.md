@@ -13,13 +13,17 @@ tags:
   - "注意力头剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know Your Attention Maps: Class-specific Token Masking for Weakly Supervised Semantic Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.06848](https://arxiv.org/abs/2507.06848)  
 **代码**: [github.com/HSG-AIML/TokenMasking-WSSS](https://github.com/HSG-AIML/TokenMasking-WSSS)  
 **领域**: 语义分割（弱监督）  
-**关键词**: 弱监督语义分割, Vision Transformer, 注意力图, CLS token, 注意力头剪枝
+**关键词**: 弱监督语义分割, Vision Transformer, 注意力图, CLS token, 注意力头剪枝  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/](https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/)  
 
 ## 一句话总结
 

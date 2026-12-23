@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Preference Learning from Human Interventions
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.01545](https://arxiv.org/abs/2510.01545)  
 **代码**: [https://metadriverse.github.io/ppl](https://metadriverse.github.io/ppl)  
 **领域**: 自动驾驶 / 模仿学习  
-**关键词**: 交互式模仿学习, 偏好学习, 人类干预, 轨迹预测, DPO
+**关键词**: 交互式模仿学习, 偏好学习, 人类干预, 轨迹预测, DPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/](https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/)  
 
 ## 一句话总结
 PPL通过轨迹预测模型预见智能体未来状态，并将人类单次干预信号"扩展"到预测的未来状态上构建对比偏好数据，结合行为克隆和偏好优化双损失训练策略，大幅减少了人类干预次数和示范数据需求。

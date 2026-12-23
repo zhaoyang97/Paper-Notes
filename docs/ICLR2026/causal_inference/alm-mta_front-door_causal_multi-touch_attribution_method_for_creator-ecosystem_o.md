@@ -13,13 +13,17 @@ tags:
   - "推荐系统去混淆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3r68a6GOpg](https://openreview.net/forum?id=3r68a6GOpg)  
 **代码**: 待确认  
 **领域**: 因果推断 / 多触点归因  
-**关键词**: 多触点归因、前门准则、对抗式中介、对比学习、推荐系统去混淆
+**关键词**: 多触点归因、前门准则、对抗式中介、对比学习、推荐系统去混淆  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/](https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/)  
 
 ## 一句话总结
 针对短视频平台「消费驱动创作」场景中无真值标签、又存在系统级隐混淆的归因难题，本文用**前门准则 + 对抗式学习的代理中介**把每个消费触点对「用户是否上传」的因果 uplift 识别出来，并用对比学习保证大动作空间下的 overlap，在快手 4 亿 DAU 真实系统上把上传 AUC 提到 0.907（相对 SOTA +40%）、单位曝光效率提升 670%。

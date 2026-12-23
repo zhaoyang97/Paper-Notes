@@ -13,6 +13,9 @@ tags:
   - "街景图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarks for Vision-Language Models in Urban Perception Should Be Reliability-Aware and Negotiated
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: VLM评估, 城市感知, 标注者可靠性, 基准协商, 街景图像  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/](https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/)  
 
 ## 一句话总结
 本文提出 VLM 城市感知评估应具备"可靠性感知"和"可协商"两大属性，通过 100 张蒙特利尔街景图像、12 名社区标注者、30 个维度的基准测试，揭示了模型对齐度与标注者一致性正相关，且在主观评价维度上模型与人类存在系统性分布偏差。

@@ -14,13 +14,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPEP: Contrastive Pose-EMG Pre-training Enhances Gesture Generalization on EMG Signals
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.04699](https://arxiv.org/abs/2509.04699)  
 **代码**: 无  
 **领域**: 人体理解 / 手势识别  
-**关键词**: 肌电信号, EMG, 手势识别, 对比学习, 零样本分类, 跨模态对齐
+**关键词**: 肌电信号, EMG, 手势识别, 对比学习, 零样本分类, 跨模态对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/](https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/)  
 
 ## 一句话总结
 提出 CPEP 框架，通过对比学习将低质量 EMG 信号表征与高质量手部姿态表征对齐，使 EMG 编码器获得姿态感知能力，首次实现从 EMG 信号零样本识别未见手势，分布内手势分类提升 21%、未见手势分类提升 72%。

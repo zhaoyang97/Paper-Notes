@@ -14,6 +14,9 @@ tags:
   - "密度采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Train Data-Efficient LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 预训练 / 数据筛选  
 **关键词**: 数据高效预训练, 数据筛选, 质量评分, 覆盖采样, Ask-LLM, 密度采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/](https://papernotes.org/ICLR2026/llm_pretraining/how_to_train_data-efficient_llms/)  
 
 ## 一句话总结
 本文系统对比 22 种数据筛选策略对 LLM 预训练的影响，提出基于指令微调 LLM 直接打质量分的 **Ask-LLM** 和基于核密度估计做覆盖采样的 **Density**，发现质量筛选（Ask-LLM）即便只保留 10% 数据也能超过全量训练并收敛快 70%，而覆盖采样通常只能"追平"全量。

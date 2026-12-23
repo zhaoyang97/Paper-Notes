@@ -13,6 +13,9 @@ tags:
   - "动态Token路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=WY14vlL5DB](https://openreview.net/forum?id=WY14vlL5DB)  
 **代码**: [https://turbovggt.github.io/](https://turbovggt.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 3D重建, 视觉几何Transformer, 自适应稀疏注意力, 前馈几何估计, 动态Token路由
+**关键词**: 3D重建, 视觉几何Transformer, 自适应稀疏注意力, 前馈几何估计, 动态Token路由  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/](https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/)  
 
 ## 一句话总结
 针对前馈视觉几何Transformer在多视角3D重建中全局注意力计算复杂度随Token数二次方爆炸的问题，TurboVGGT提出自适应交替注意力机制，动态按层与按帧分配稀疏度预算，并通过生成压缩代表性Token进行跨视角全局交互，在保持或超越基线重建精度的同时实现高达18×推理加速与更低显存占用。

@@ -13,13 +13,17 @@ tags:
   - "Real-ISR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01273](https://arxiv.org/abs/2602.01273)  
 **代码**: https://github.com/xunzhang1128/Q-DiT4SR (待开源)  
 **领域**: 模型压缩 / 扩散模型量化 / 真实图像超分  
-**关键词**: PTQ, Diffusion Transformer, Hierarchical SVD, 混合精度, Real-ISR
+**关键词**: PTQ, Diffusion Transformer, Hierarchical SVD, 混合精度, Real-ISR  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/](https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/)  
 
 ## 一句话总结
 本文首次为基于 DiT 的真实图像超分（Real-ISR）设计了 PTQ 框架 Q-DiT4SR，通过「全局低秩 + 局部分块 rank-1」的层级 SVD 分解保留高频细节，并基于率失真理论提出无需校准数据的层间权重位宽分配（VaSMP）与基于动态规划的时间步激活位宽调度（VaTMP），在 W4A6 / W4A4 极低位设置下达到 SOTA，并将模型压缩 5.8× / 计算量减少 6.14×。

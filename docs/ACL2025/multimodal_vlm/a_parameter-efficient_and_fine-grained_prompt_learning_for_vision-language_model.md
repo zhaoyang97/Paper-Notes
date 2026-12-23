@@ -13,12 +13,16 @@ tags:
   - "低熵信息集中"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Parameter-Efficient and Fine-Grained Prompt Learning for Vision-Language Models
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多模态VLM / 参数高效微调  
-**关键词**: 视觉语言模型, 提示学习, 参数高效, 细粒度对齐, 低熵信息集中
+**关键词**: 视觉语言模型, 提示学习, 参数高效, 细粒度对齐, 低熵信息集中  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/](https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/)  
 
 ## 一句话总结
 本文提出 DoPL（Detail-oriented Prompt Learning）方法，通过低熵信息集中理论发现文本-视觉兴趣共享 token，并以此构建对齐权重增强文本和视觉提示，仅用 0.25M（0.12%）可训练参数即实现细粒度多模态语义对齐，在六个基准上超越全参数微调方法。

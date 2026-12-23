@@ -14,13 +14,17 @@ tags:
   - "Git Re-Basin"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fOwsr1VTi8](https://openreview.net/forum?id=fOwsr1VTi8)  
 **代码**: https://github.com/NNeuralDynamics/DeepWeightFlow  
 **领域**: 权重生成 / 超网络 / 生成模型  
-**关键词**: 流匹配, 神经网络权重生成, 置换对称性, Git Re-Basin, 超网络
+**关键词**: 流匹配, 神经网络权重生成, 置换对称性, Git Re-Basin, 超网络  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/](https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/)  
 
 ## 一句话总结
 DeepWeightFlow 用一个简单 MLP 的流匹配模型直接在"权重空间"里学一个速度场，把高斯噪声一次性流向训练好的完整网络权重；它先用 Git Re-Basin / TransFusion 把训练集网络规范化（消掉置换对称性），再配合 PCA 把维度压到可训练规模，从而能在几分钟内生成上百个无需微调、即开即用的高精度网络（覆盖 MLP / ResNet / ViT / BERT，最大到 O(100M) 参数），速度远超扩散类方法。

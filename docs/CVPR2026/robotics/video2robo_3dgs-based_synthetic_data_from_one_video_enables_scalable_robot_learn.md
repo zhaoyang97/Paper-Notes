@@ -13,13 +13,17 @@ tags:
   - "Real2Sim2Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video2Robo: 3DGS-based Synthetic Data from One Video Enables Scalable Robot Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Video2Robo_3DGS-based_Synthetic_Data_from_One_Video_Enables_Scalable_Robot_CVPR_2026_paper.html)  
 **代码**: 项目页 Video2Robo（论文未给出明确仓库链接）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 机器人数据生成, 3D高斯泼溅, 单目视频, 模仿学习, Real2Sim2Real
+**关键词**: 机器人数据生成, 3D高斯泼溅, 单目视频, 模仿学习, Real2Sim2Real  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/](https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/)  
 
 ## 一句话总结
 Video2Robo 只用一段手机拍的单目人类演示视频，靠 3DGS 把任务相关物体重建出来、跟踪它们的 6D 运动轨迹、解析出操作技能，再用一只虚拟 Franka 机械臂"接管"这些轨迹并叠加多维度场景增强，批量合成出既照片级真实又运动学合理的机器人训练数据，训练出的策略能零标定迁移到真实机械臂上。

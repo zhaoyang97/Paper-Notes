@@ -13,13 +13,17 @@ tags:
   - "虚拟仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TacSIm: A Dataset and Benchmark for Football Tactical Style Imitation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25199](https://arxiv.org/abs/2603.25199)  
 **代码**: TacSIm（已公开）  
 **领域**: 视频理解  
-**关键词**: 足球战术模仿、多智能体学习、轨迹重建、战术评估、虚拟仿真
+**关键词**: 足球战术模仿、多智能体学习、轨迹重建、战术评估、虚拟仿真  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/](https://papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/)  
 
 ## 一句话总结
 

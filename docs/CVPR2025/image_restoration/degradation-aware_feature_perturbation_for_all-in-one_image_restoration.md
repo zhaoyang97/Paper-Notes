@@ -13,13 +13,17 @@ tags:
   - "退化感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Aware Feature Perturbation for All-in-One Image Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.12630](https://arxiv.org/abs/2505.12630)  
 **代码**: [GitHub](https://github.com/TxpHome/DFPIR)  
 **领域**: 图像恢复  
-**关键词**: 全能图像恢复, 特征扰动, 通道打乱, 注意力选择, 退化感知
+**关键词**: 全能图像恢复, 特征扰动, 通道打乱, 注意力选择, 退化感知  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/](https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/)  
 
 ## 一句话总结
 本文提出DFPIR框架，通过退化类型引导的通道打乱扰动和注意力选择性掩码扰动两种机制，在编解码器之间调整特征空间以适配统一参数空间，在去噪/去雾/去雨/去模糊/低光增强五个任务上取得SOTA。

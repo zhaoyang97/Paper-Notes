@@ -13,6 +13,9 @@ tags:
   - "2D-to-3D lifting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMPose3D: monocular 3D pose estimation via flow matching
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AdaptiveMotorControlLab/FMPose3D  
 **领域**: 人体理解 / 3D视觉  
 **关键词**: 单目3D姿态估计, 流匹配, 多假设生成, 贝叶斯后验聚合, 2D-to-3D lifting  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/](https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/)  
 
 ## 一句话总结
 把单目 2D-to-3D 姿态提升重新表述成"条件分布转运"问题，用 Flow Matching 学一个 ODE 速度场，只需 3 步积分就能把高斯噪声搬运到合理 3D 姿态分布；再用基于重投影误差的后验期望聚合（RPEA）把多个假设融成一个估计，在 Human3.6M / MPI-INF-3DHP 与动物数据集上都超过扩散类方法，且推理快约 5 倍。

@@ -13,6 +13,9 @@ tags:
   - "标签打乱对照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergent Emergence of In-Context Learning Across Modalities
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=o0eustAJW1](https://openreview.net/forum?id=o0eustAJW1)  
 **代码**: [https://github.com/N8python/shared-emergence-icl-modalities](https://github.com/N8python/shared-emergence-icl-modalities)  
 **领域**: 预训练  
-**关键词**: 上下文学习, 跨模态涌现, 自回归预训练, 趋同涌现假说, 标签打乱对照
+**关键词**: 上下文学习, 跨模态涌现, 自回归预训练, 趋同涌现假说, 标签打乱对照  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/](https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/)  
 
 ## 一句话总结
 本文构建了一套跨模态受控评测框架，将同一组 100 个抽象 8 比特变换任务映射到多种数据模态，证明基于配对映射的少样本上下文学习（ICL）可在语言、基因组、整数序列、图像、时间序列与蛋白质六种模态中自发涌现，并在其中五种非图像模态上呈现出显著正相关的任务难度结构。

@@ -13,13 +13,17 @@ tags:
   - "长时预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskGWM: A Generalizable Driving World Model with Video Mask Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.11663](https://arxiv.org/abs/2502.11663)  
 **代码**: [https://github.com/SenseTime-FVG/OpenDWM](https://github.com/SenseTime-FVG/OpenDWM)  
 **领域**: 自动驾驶  
-**关键词**: 世界模型, 扩散Transformer, 掩码重建, 多视角生成, 长时预测
+**关键词**: 世界模型, 扩散Transformer, 掩码重建, 多视角生成, 长时预测  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/](https://papernotes.org/CVPR2025/autonomous_driving/maskgwm_a_generalizable_driving_world_model_with_video_mask_reconstruction/)  
 
 ## 一句话总结
 本文将MAE式掩码重建任务与扩散生成过程相结合，提出MaskGWM驾驶世界模型，通过扩散相关掩码token、行式掩码注意力和行式跨视角模块三项创新设计，在长时序预测和多视角生成两个场景下均显著超越了现有SOTA。

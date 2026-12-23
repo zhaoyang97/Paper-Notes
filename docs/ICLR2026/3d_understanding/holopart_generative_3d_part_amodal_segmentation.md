@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloPart: Generative 3D Part Amodal Segmentation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D part amodal segmentation, shape completion, diffusion model, 3D 生成先验, context-aware attention  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/](https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/)  
 
 ## 一句话总结
 HoloPart 把 2D 的"非模态分割"(amodal segmentation)概念引入 3D，提出"3D 部件非模态分割"新任务——把一个整体网格拆成**几何完整**的语义部件(而非破碎的表面片)，并用一个带局部注意力 + 全局形状上下文注意力的扩散模型做部件形状补全来实现它。

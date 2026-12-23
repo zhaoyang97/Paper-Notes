@@ -13,13 +13,17 @@ tags:
   - "混合稀疏检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00529](https://arxiv.org/abs/2605.00529)  
 **代码**: https://github.com/Newiz430/Psi-RAG (有)  
 **领域**: 信息检索 / 检索增强生成 / 多跳问答  
-**关键词**: Tree-RAG, 跨文档多跳, 层次抽象, 智能体检索, 混合稀疏检索
+**关键词**: Tree-RAG, 跨文档多跳, 层次抽象, 智能体检索, 混合稀疏检索  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/](https://papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/)  
 
 ## 一句话总结
 Ψ-RAG 用"合并—坍缩"式的层次聚类替换 RAPTOR 的 k-means 来构建跨文档抽象树，并配上一个具备多轮重写能力的检索回答 Agent 与稀疏 BM25 混合索引，让 Tree-RAG 第一次能在语料级、跨文档多跳问答上追平甚至超越 Graph-RAG，平均 F1 比 RAPTOR 高 25.9%、比 HippoRAG 2 高 7.4%。

@@ -13,12 +13,16 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Power of Co-Occurrence in CLIP: A DualPrompt-Driven Method for Training-Free Zero-Shot Multi-Label Classification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QGXVZ0OPLy](https://openreview.net/forum?id=QGXVZ0OPLy)  
 **领域**: 多模态VLM  
-**关键词**: CLIP、零样本多标签分类、标签共现、因果推断、Prompt 工程
+**关键词**: CLIP、零样本多标签分类、标签共现、因果推断、Prompt 工程  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/](https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/)  
 
 ## 一句话总结
 本文发现把 CLIP 的判别式 prompt（只含目标标签）改写成含共现标签的"相关式 prompt"，能引入共现信息提升多标签识别，但也会让 CLIP 过拟合共现、产生物体幻觉；于是作者用因果推断把共现建模为中介变量，推导出一个无需训练的校准公式——直接把判别式与相关式两路 prompt 的预测分数相加（DualPrompt），在 MS-COCO 和 VG-256 上超过现有 SOTA。

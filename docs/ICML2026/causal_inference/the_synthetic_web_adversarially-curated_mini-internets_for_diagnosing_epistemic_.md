@@ -13,13 +13,17 @@ tags:
   - "认知谦逊"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2603.00801](https://arxiv.org/abs/2603.00801)  
 **代码**: 无 (论文未提供)  
 **领域**: 语言Agent / Web智能体 / 评测基准 / 对抗鲁棒性  
-**关键词**: Synthetic Web, 蜜罐注入, 位置锚定, 校准失准, 认知谦逊
+**关键词**: Synthetic Web, 蜜罐注入, 位置锚定, 校准失准, 认知谦逊  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/](https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/)  
 
 ## 一句话总结
 本文构造了一个程序化生成的"合成 Web"环境,通过在搜索 rank 0 注入单条高可信度蜜罐误信息,因果性地测出 GPT-5 等前沿 LLM agent 在 1/数千的对抗污染下准确率从 65% 暴跌到 18%,且模型不会增加搜索、依然高置信度作答,揭示了根深蒂固的"位置锚定"失败模式。

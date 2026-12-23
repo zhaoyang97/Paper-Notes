@@ -13,13 +13,17 @@ tags:
   - "电路复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Reasoning Abilities of Masked Diffusion Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BVnIsh4Nz1](https://openreview.net/forum?id=BVnIsh4Nz1)  
 **代码**: 待确认（纯理论论文，无代码）  
 **领域**: LLM推理 / 扩散语言模型 / 表达力理论  
-**关键词**: 掩码扩散模型, 并行推理, 思维链, 循环 Transformer, 电路复杂度
+**关键词**: 掩码扩散模型, 并行推理, 思维链, 循环 Transformer, 电路复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/)  
 
 ## 一句话总结
 本文首次给出掩码扩散语言模型（MDM）推理能力的形式化刻画：证明 MDM 在有限精度对数宽度设定下与「填充循环 Transformer（PLT）」严格等价，能模拟思维链（CoT）所能解的全部问题，并且在可并行问题（如正则语言）上比 CoT 严格更高效——揭示了 CoT 的「顺序性瓶颈」。

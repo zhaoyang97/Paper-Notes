@@ -13,6 +13,9 @@ tags:
   - "Core Space"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate and Efficient Low-Rank Model Merging in Core Space
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/apanariello4/core-space-merging)  
 **领域**: 模型压缩 / LLM效率  
 **关键词**: 模型合并, LoRA, 低秩映射, 参数高效微调, Core Space  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/](https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/)  
 
 ## 一句话总结
 提出 Core Space Merging 框架——通过在低秩 LoRA 矩阵的公共参考基空间中进行模型合并，**无信息损失**地将合并操作从 $m \times n$ 全尺寸空间压缩到 $Tr \times Tr$ 紧凑空间（$T$ 为任务数，$r$ 为 LoRA 秩），在 Llama 3 8B 上达到 SOTA 合并精度同时计算成本降低数个数量级。

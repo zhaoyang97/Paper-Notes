@@ -13,13 +13,17 @@ tags:
   - "bias detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Detection of Visual Attribute Reliance with a Self-Reflective Agent
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21704](https://arxiv.org/abs/2510.21704)  
 **代码**: [https://christykl.github.io/saia-website/](https://christykl.github.io/saia-website/)  
 **领域**: 目标检测  
-**关键词**: visual attribute reliance, self-reflective agent, interpretability, hypothesis testing, bias detection
+**关键词**: visual attribute reliance, self-reflective agent, interpretability, hypothesis testing, bias detection  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/](https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/)  
 
 ## 一句话总结
 提出一个自反思 agent 框架，通过迭代的假设生成-测试-验证-反思循环来自动检测视觉模型中的属性依赖（如 CLIP 识别 teacher 依赖教室背景、YOLOv8 检测行人依赖人行横道），在 130 个注入已知属性依赖的模型 benchmark 上显示自反思显著提升检测准确性。

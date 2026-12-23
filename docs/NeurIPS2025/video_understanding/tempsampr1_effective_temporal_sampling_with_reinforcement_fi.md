@@ -14,13 +14,17 @@ tags:
   - "video LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempSamp-R1: Effective Temporal Sampling with Reinforcement Fine-Tuning for Video LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18056](https://arxiv.org/abs/2509.18056)  
 **代码**: [github.com/HVision-NKU/TempSamp-R1](https://github.com/HVision-NKU/TempSamp-R1)  
 **领域**: 视频时序理解 / 强化微调  
-**关键词**: temporal grounding, GRPO, off-policy, soft advantage, hybrid CoT, video LLM
+**关键词**: temporal grounding, GRPO, off-policy, soft advantage, hybrid CoT, video LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/](https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/)  
 
 ## 一句话总结
 提出TempSamp-R1强化微调框架，针对GRPO在视频时序定位中因搜索空间巨大而on-policy采样低效的问题，通过引入GT作为off-policy监督信号+非线性软优势估计+混合CoT训练范式，在Charades-STA/ActivityNet/QVHighlights三个基准上达到新SOTA。

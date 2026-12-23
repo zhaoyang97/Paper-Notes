@@ -14,13 +14,17 @@ tags:
   - "inference-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13311](https://arxiv.org/abs/2502.13311)  
 **代码**: [iwangjian/Coding-Tutor](https://github.com/iwangjian/Coding-Tutor)  
 **领域**: LLM推理 / 教育对话  
-**关键词**: dialogue tutoring, coding tutor, knowledge tracing, turn-by-turn verifier, reward model, inference-time scaling
+**关键词**: dialogue tutoring, coding tutor, knowledge tracing, turn-by-turn verifier, reward model, inference-time scaling  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/](https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/)  
 
 ## 一句话总结
 

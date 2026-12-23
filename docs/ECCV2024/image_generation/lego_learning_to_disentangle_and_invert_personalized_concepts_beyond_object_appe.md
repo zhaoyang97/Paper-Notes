@@ -13,13 +13,17 @@ tags:
   - "非外观概念"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lego: Learning to Disentangle and Invert Personalized Concepts Beyond Object Appearance in Text-to-Image Diffusion Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.13833](https://arxiv.org/abs/2311.13833)  
 **代码**: 无  
 **领域**: Image Generation  
-**关键词**: 概念解纠缠, 文本反演, 个性化生成, 扩散模型, 非外观概念
+**关键词**: 概念解纠缠, 文本反演, 个性化生成, 扩散模型, 非外观概念  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/](https://papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)  
 
 ## 一句话总结
 

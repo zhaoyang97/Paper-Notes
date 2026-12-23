@@ -13,6 +13,9 @@ tags:
   - "数字人文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critical Confabulation: Can LLMs Hallucinate for Social Good?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（camera-ready 随论文发布，BWTC 数据需 ARTFL 授权）  
 **领域**: 幻觉 / 计算人文 / 叙事理解  
 **关键词**: 批判性虚构, 受控幻觉, 叙事完形填空, 数据污染审计, 数字人文  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/](https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/)  
 
 ## 一句话总结
 本文把"幻觉"重新框定为一种可用资源：提出 **critical confabulation（批判性虚构）**，让 LLM 在证据约束下"填补"历史档案中被结构性抹除的空白，并用一个基于未出版黑人历史语料的"叙事完形填空"任务系统评估了 19 个模型，证明受控、良定义的幻觉可以服务于知识生产而不坍缩成虚假。

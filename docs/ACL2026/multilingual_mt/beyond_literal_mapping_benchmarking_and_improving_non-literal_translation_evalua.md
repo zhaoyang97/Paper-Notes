@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Literal Mapping: Benchmarking and Improving Non-Literal Translation Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.07338](https://arxiv.org/abs/2601.07338)  
 **代码**: [GitHub](https://github.com/BITHLP/RATE)  
 **领域**: Multilingual / MT Evaluation  
-**关键词**: 机器翻译评估, 非字面翻译, 元评估基准, 智能体评估框架, LLM-as-Judge
+**关键词**: 机器翻译评估, 非字面翻译, 元评估基准, 智能体评估框架, LLM-as-Judge  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/](https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/)  
 
 ## 一句话总结
 

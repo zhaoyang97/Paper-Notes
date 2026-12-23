@@ -13,13 +13,17 @@ tags:
   - "long context"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Addressing in Language Models via Contextualized Equivariant Positional Encoding
 
 **会议**: ICML 2025  
 **arXiv**: [2501.00712](https://arxiv.org/abs/2501.00712)  
 **代码**: [github.com/VITA-Group/TAPE](https://github.com/VITA-Group/TAPE)  
 **领域**: Model Compression / LLM Architecture  
-**关键词**: positional encoding, TAPE, context-aware, equivariance, long context
+**关键词**: positional encoding, TAPE, context-aware, equivariance, long context  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/](https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/)  
 
 ## 一句话总结
 本文提出 TAPE（contexTualized equivariAnt Position Encoding），通过在各层动态地根据序列内容更新位置编码来取代传统的固定位置模式，同时强制排列和正交等变性以保证稳定性，在语言建模、算术推理和长上下文检索任务上显著超越现有位置编码方法。

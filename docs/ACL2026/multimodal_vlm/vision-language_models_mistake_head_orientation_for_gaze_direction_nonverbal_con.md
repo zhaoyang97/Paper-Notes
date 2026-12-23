@@ -13,13 +13,17 @@ tags:
   - "受控实验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Mistake Head Orientation for Gaze Direction: Nonverbal Conversation Cues
 
 **会议**: ACL2026  
 **arXiv**: [2506.05412](https://arxiv.org/abs/2506.05412)  
 **代码**: https://zoryzhang.github.io/gaze  
 **领域**: 多模态VLM  
-**关键词**: 视线目标推断, 头部朝向偏差, 非语言线索, VLM行为评估, 受控实验
+**关键词**: 视线目标推断, 头部朝向偏差, 非语言线索, VLM行为评估, 受控实验  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/](https://papernotes.org/ACL2026/multimodal_vlm/vision-language_models_mistake_head_orientation_for_gaze_direction_nonverbal_con/)  
 
 ## 一句话总结
 这篇论文用 1,360 张受控真实照片和预注册统计检验发现，当前 VLM 在判断人看向哪个物体时远弱于人类，主要会把头部朝向误当成视线方向；对专门 gaze 模型微调后可缓解但不能完全消除这种偏差。

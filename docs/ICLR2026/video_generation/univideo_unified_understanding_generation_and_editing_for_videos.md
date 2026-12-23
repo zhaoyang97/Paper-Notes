@@ -12,13 +12,17 @@ tags:
   - "in-context generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVideo: Unified Understanding, Generation, and Editing for Videos
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EDCJTaR9bk](https://openreview.net/forum?id=EDCJTaR9bk)  
 **代码**: https://github.com/KlingTeam/UniVideo  
 **领域**: 视频生成 / 视频编辑 / 多模态理解生成统一模型  
-**关键词**: 统一视频模型, 视频生成, 视频编辑, 多模态指令, in-context generation
+**关键词**: 统一视频模型, 视频生成, 视频编辑, 多模态指令, in-context generation  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/](https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/)  
 
 ## 一句话总结
 UniVideo 用冻结的 MLLM 负责多模态理解与指令解析，用 MMDiT 负责高保真图像/视频生成，把视频理解、文生视频、图生视频、in-context 视频生成和无 mask 视频编辑统一到同一套自然语言指令框架中，并在多项视频生成与编辑任务上达到接近或优于专用模型的效果。

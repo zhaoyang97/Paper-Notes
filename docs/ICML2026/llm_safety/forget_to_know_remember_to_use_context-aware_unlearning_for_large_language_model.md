@@ -13,13 +13,17 @@ tags:
   - "RAG 友好遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget to Know, Remember to Use: Context-Aware Unlearning for Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2510.17620](https://arxiv.org/abs/2510.17620)  
 **代码**: 未公开  
 **领域**: 安全  
-**关键词**: LLM unlearning, contextual utility, KL 正则, TOFU, RAG 友好遗忘
+**关键词**: LLM unlearning, contextual utility, KL 正则, TOFU, RAG 友好遗忘  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/](https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/)  
 
 ## 一句话总结
 本文指出现有 LLM unlearning 方法在"把知识从参数里抹掉"的同时，会把"用户在 prompt 里重新提供该知识时模型能正确利用"的能力（contextual utility）一起抹掉，作者提出在已有 unlearning loss 上加一项 KL 正则——让 unlearn 后的模型在"问题+上下文"输入上的分布对齐原始模型——即可在几乎不损失遗忘效果和保留集效用的前提下，把 Contextual QA 的 LLM-Judge 分数从 0.00–0.84 拉回到 0.95+。

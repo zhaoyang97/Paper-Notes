@@ -13,13 +13,17 @@ tags:
   - "时间因果指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINNfluence: Interpreting PINNs Through Influence Functions
 
 **会议**: ICML 2026  
 **arXiv**: [2409.08958](https://arxiv.org/abs/2409.08958)  
 **代码**: https://github.com/aleks-krasowski/pinnfluence  
 **领域**: 科学计算 / 物理信息神经网络 / 可解释性  
-**关键词**: PINN 诊断, 影响函数, 训练数据归因, 损失分解, 时间因果指标
+**关键词**: PINN 诊断, 影响函数, 训练数据归因, 损失分解, 时间因果指标  
+**网页版**: [https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/](https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/)  
 
 ## 一句话总结
 本文把训练数据归因方法 Influence Functions 推广到物理信息神经网络 (PINN) 上，提出 PINNfluence——通过线性化的留一样本扰动估计，把 PINN 的预测/损失/物理量同时归因到每一个训练点和每一个损失分量上，并基于此构造一套诊断指标（损失分量比例、抵消分数、时间因果指标等），在 5 个时间相关 PDE 上稳定区分"训练良好 vs 训练失败"两类 PINN，给出残差分析看不到的结构性诊断。

@@ -13,12 +13,16 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2604.13425](https://arxiv.org/abs/2604.13425)  
 **领域**: 视频生成  
 **关键词**: 视频编辑、重光照、重着色、自监督学习、流匹配  
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/](https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/)  
 
 本文依据 arXiv v2 正文及补充材料的文本缓存。v2 标题在 “Self-Supervised Learning” 前加入了 “Disentangled”，arXiv 编号不变。[项目页](https://lyf1212.github.io/VibeFlow-webpage)由论文列出。
 

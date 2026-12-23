@@ -13,6 +13,9 @@ tags:
   - "多视角3D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URoPE: Universal Relative Position Embedding across Geometric Spaces
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://urope-pe.github.io/](https://urope-pe.github.io/)  
 **领域**: 其他  
 **关键词**: 位置编码, 跨视图注意力, RoPE, 射影几何, 多视角3D  
+**网页版**: [https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/](https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/)  
 
 ## 一句话总结
 URoPE 将 key 图像块沿相机射线在固定深度锚点处提升为 3D 点、再投影到查询视图图像平面，让标准 2D RoPE 能直接编码跨视图/跨几何空间的相对位置关系，是一种参数无关、内参感知、坐标系统无关且兼容 FlashAttention 的通用位置编码。

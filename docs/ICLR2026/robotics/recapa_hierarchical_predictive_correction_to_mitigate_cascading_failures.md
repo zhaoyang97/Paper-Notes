@@ -13,13 +13,17 @@ tags:
   - "轨迹对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WC6MJ5r5Bj](https://openreview.net/forum?id=WC6MJ5r5Bj)  
 **代码**: 待确认（项目页 https://sunandreas0437-svg.github.io/recapa-project-page/）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 具身智能体, VLA, 级联失败, 跨层预测, 轨迹对齐
+**关键词**: 具身智能体, VLA, 级联失败, 跨层预测, 轨迹对齐  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/](https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/)  
 
 ## 一句话总结
 ReCAPA 把具身智能体的长程轨迹拆成「动作—子目标—轨迹」三层，用低层预测高层语义再回传纠偏信号，配合 Sinkhorn 全局对齐与 Score-field 局部对齐，在训练阶段就把偏差扼杀在萌芽，从而抑制单步小错误滚雪球式累积成级联失败，在 AI2-THOR、MineDojo、VisualAgentBench 上成功率均超过强 LLM/LMM 基线。

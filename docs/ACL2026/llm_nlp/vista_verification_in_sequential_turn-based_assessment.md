@@ -13,13 +13,17 @@ tags:
   - "多轮对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISTA: Verification In Sequential Turn-based Assessment
 
 **会议**: ACL 2026  
 **arXiv**: [2510.27052](https://arxiv.org/abs/2510.27052)  
 **代码**: [https://github.com/ashleylew/VISTA](https://github.com/ashleylew/VISTA)  
 **领域**: 视频理解  
-**关键词**: 幻觉检测, 对话事实性, 声明级验证, 顺序一致性追踪, 多轮对话
+**关键词**: 幻觉检测, 对话事实性, 声明级验证, 顺序一致性追踪, 多轮对话  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/](https://papernotes.org/ACL2026/llm_nlp/vista_verification_in_sequential_turn-based_assessment/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "jury评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts
 
 **会议**: ACL2025  
 **arXiv**: [2503.09347](https://arxiv.org/abs/2503.09347)  
 **代码**: 未开源  
 **领域**: LLM/NLP  
-**关键词**: LLM-as-a-judge, 安全评估, artifact鲁棒性, 偏置分析, jury评估
+**关键词**: LLM-as-a-judge, 安全评估, artifact鲁棒性, 偏置分析, jury评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/](https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/)  
 
 ## 一句话总结
 系统评估了11个LLM裁判在安全领域的鲁棒性，发现道歉前缀等表面文本特征（artifact）可将评估偏好扭曲高达98%，提出基于jury的多模型聚合方案但仍未完全解决该问题。

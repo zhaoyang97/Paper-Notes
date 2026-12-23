@@ -13,13 +13,17 @@ tags:
   - "token efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streamline Without Sacrifice — Squeeze out Computation Redundancy in LMM
 
 **会议**: ICML 2025  
 **arXiv**: [2505.15816](https://arxiv.org/abs/2505.15816)  
 **作者**: Penghao Wu, Lewei Lu, Ziwei Liu  
 **领域**: 多模态大模型 / 视觉 token 计算效率  
-**关键词**: computation redundancy, proxy vision tokens, ProxyV, decoder-only LMM, token efficiency
+**关键词**: computation redundancy, proxy vision tokens, ProxyV, decoder-only LMM, token efficiency  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/](https://papernotes.org/ICML2025/multimodal_vlm/streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm/)  
 
 ## 一句话总结
 提出 ProxyV，通过引入少量代理视觉 token（proxy vision tokens）替代原始视觉 token 参与 LLM 解码层中的重计算操作（自注意力、FFN），在保留全部视觉信息的前提下大幅压缩计算冗余，甚至在部分设定下提升性能。

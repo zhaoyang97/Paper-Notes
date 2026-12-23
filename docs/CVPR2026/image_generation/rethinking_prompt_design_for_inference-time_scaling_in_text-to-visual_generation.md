@@ -13,13 +13,17 @@ tags:
   - "text-to-video"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Prompt Design for Inference-time Scaling in Text-to-Visual Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Rethinking_Prompt_Design_for_Inference-time_Scaling_in_Text-to-Visual_Generation_CVPR_2026_paper.html)  
 **代码**: https://subin-kim-cv.github.io/PRIS （项目页）  
 **领域**: 扩散模型 / 图像生成 / 推理时扩展  
-**关键词**: text-to-visual、inference-time scaling、prompt redesign、MLLM verifier、text-to-video
+**关键词**: text-to-visual、inference-time scaling、prompt redesign、MLLM verifier、text-to-video  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/](https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/)  
 
 ## 一句话总结
 本文提出 PRIS：在文生图/文生视频的推理时扩展里，不再只把算力堆在「多采几张图」，而是用一个细粒度验证器（EFC）找出多张生成图里反复出现的「共性失败元素」，据此改写 prompt 再重生成，让 prompt 和 visual 一起随算力扩展，从而在 GenAI-Bench 上 +7%、VBench 2.0 上 +15%。

@@ -13,13 +13,17 @@ tags:
   - "safety benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDEATOR: Jailbreaking and Benchmarking Large Vision-Language Models Using Themselves
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.00827](https://arxiv.org/abs/2411.00827)  
 **代码**: [https://github.com/roywang021/IDEATOR](https://github.com/roywang021/IDEATOR)  
 **领域**: 多模态VLM / AI安全 / 对抗攻击  
-**关键词**: jailbreak attack, VLM safety, red teaming, multimodal attack, safety benchmark
+**关键词**: jailbreak attack, VLM safety, red teaming, multimodal attack, safety benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/](https://papernotes.org/ICCV2025/multimodal_vlm/ideator_jailbreaking_and_benchmarking_large_visionlanguage_m/)  
 
 ## 一句话总结
 提出IDEATOR，首个用VLM自身做红队攻击VLM的黑盒越狱框架——利用一个弱安全对齐的VLM（MiniGPT-4）作为攻击者，结合Stable Diffusion生成语义丰富的图文越狱对，通过breadth-depth探索策略迭代优化，在MiniGPT-4上达94%攻击成功率（平均5.34次查询），迁移到LLaVA/InstructBLIP/Chameleon达75-88%，并构建VLJailbreakBench（3654样本）揭示11个VLM的安全漏洞。

@@ -13,6 +13,9 @@ tags:
   - "token级优势"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Illuminates LLM Reasoning: The Preplan-and-Anchor Rhythm Enables Fine-Grained Policy Optimization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM推理 / 强化学习  
 **关键词**: RLVR, 信用分配, 注意力分析, GRPO, token级优势  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/](https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/)  
 
 ## 一句话总结
 作者用注意力动力学给推理过程"显影"——发现模型在生成时存在一个"先铺垫(preplan)、后定锚(anchor)"的两拍节奏，并把刻画这个节奏的两个内部指标(WAAD/FAI)直接转成 RL 里的 token 级优势放大系数，让 GRPO 把信用集中打在真正决定下游推理走向的关键 token 上，在 Countdown、QA 和多个数学推理基准上稳定提点。

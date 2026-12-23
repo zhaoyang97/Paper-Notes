@@ -15,13 +15,17 @@ tags:
   - "负标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Proxy Evolving for OOD Detection with Vision-Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.08476](https://arxiv.org/abs/2601.08476)  
 **代码**: 未公开  
 **领域**: 多模态VLM / OOD检测  
-**关键词**: OOD检测, VLM, 跨模态代理演化, 零样本, 测试时自适应, CLIP, 负标签
+**关键词**: OOD检测, VLM, 跨模态代理演化, 零样本, 测试时自适应, CLIP, 负标签  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/](https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/)  
 
 ## 一句话总结
 

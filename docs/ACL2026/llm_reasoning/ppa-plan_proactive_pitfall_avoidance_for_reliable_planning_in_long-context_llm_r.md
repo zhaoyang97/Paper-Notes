@@ -13,13 +13,17 @@ tags:
   - "Plan-and-Execute"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPA-Plan: Proactive Pitfall Avoidance for Reliable Planning in Long-Context LLM Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2601.11908](https://arxiv.org/abs/2601.11908)  
 **代码**: 论文缓存中未给出公开仓库地址  
 **领域**: LLM效率  
-**关键词**: 长上下文推理、计划生成、负约束、主动避错、Plan-and-Execute
+**关键词**: 长上下文推理、计划生成、负约束、主动避错、Plan-and-Execute  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/](https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/)  
 
 ## 一句话总结
 PPA-Plan 在生成长上下文推理计划之前先预测可能的逻辑陷阱，并把这些陷阱转成 negative constraints 约束 planner，从而让 LLM 少走表面关键词匹配和错误假设路径，在多组长文 QA 数据集上提升准确率、NLI 分数并显著降低计划执行失败率。

@@ -13,13 +13,17 @@ tags:
   - "结直肠癌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly Supervised Teacher-Student Framework with Progressive Pseudo-mask Refinement for Gland Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.08605](https://arxiv.org/abs/2603.08605)  
 **代码**: 无  
 **领域**: 医学图像 / 弱监督分割  
-**关键词**: 腺体分割, 弱监督语义分割, 教师-学生框架, 伪掩码精炼, 结直肠癌
+**关键词**: 腺体分割, 弱监督语义分割, 教师-学生框架, 伪掩码精炼, 结直肠癌  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/](https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/)  
 
 ## 一句话总结
 本文提出一种弱监督教师-学生框架，利用稀疏病理学家标注和 EMA 稳定的教师网络生成渐进式精炼的伪掩码，在腺体分割任务上以远少于全监督的标注量达到 mIoU 80.10 和 mDice 89.10 的优异性能。

@@ -13,6 +13,9 @@ tags:
   - "群体交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/proroklab/HMAGAT)  
 **领域**: 图学习  
 **关键词**: MAPF, 超图神经网络, 注意力机制, 模仿学习, 群体交互  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/](https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/)  
 
 ## 一句话总结
 提出 HMAGAT，用有向超图注意力网络替代 GNN 的成对消息传递来建模多智能体路径规划中的群体交互，仅用 1M 参数和 1% 训练数据即超越 85M 参数的 SOTA 模型。

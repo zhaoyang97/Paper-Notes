@@ -13,13 +13,17 @@ tags:
   - "视觉语义对应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/pointing_at_parts_training-free_few-shot_grounding_in_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pointing_at_parts_training-free_few-shot_grounding_in_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pointing at Parts: Training-Free Few-Shot Grounding in Multimodal LLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tsai_Pointing_at_Parts_Training-Free_Few-Shot_Grounding_in_Multimodal_LLMs_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 部件级指点, 免训练, 少样本, 注意力图, 视觉语义对应
+**关键词**: 部件级指点, 免训练, 少样本, 注意力图, 视觉语义对应  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pointing_at_parts_training-free_few-shot_grounding_in_multimodal_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/pointing_at_parts_training-free_few-shot_grounding_in_multimodal_llms/)  
 
 ## 一句话总结
 POP 是一个免训练、即插即用的方法，把 MLLM 的语言引导注意力图（提供语义和指代能力但粗糙）和 DINOv3 自监督特征的双向视觉对应（精确但多目标时分不清）做逐元素相乘融合，让 MLLM 在少样本下实现**部件级**（如「笔记本的键盘」）而非仅实例级的精确指点，1-shot 在三个数据集上平均涨最多 8.9 分、3-shot 涨 16.4 分，连本来不会指点的 MLLM 也能涨最多 30.9 分。

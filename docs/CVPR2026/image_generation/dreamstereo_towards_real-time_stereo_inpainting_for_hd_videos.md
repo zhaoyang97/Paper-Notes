@@ -13,6 +13,9 @@ tags:
   - "实时扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamStereo: Towards Real-Time Stereo Inpainting for HD Videos
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（ByteDance，截至论文未公开）  
 **领域**: 扩散模型 / 视频生成 / 立体视频  
 **关键词**: 单目转立体, 立体修补, 反向 warping, 稀疏 token, 实时扩散  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/](https://papernotes.org/CVPR2026/image_generation/dreamstereo_towards_real-time_stereo_inpainting_for_hd_videos/)  
 
 ## 一句话总结
 DreamStereo 把"单目视频转立体视频"建模成一个**遮挡区域修补**问题，用梯度感知的反向 warping 造出干净的训练数据、再用"只让遮挡区域的 token 参与扩散计算"的稀疏策略，把 768×1280 HD 立体修补做到单卡 A100 上 25 FPS 实时（NFE=1，PSNR 30.5 dB）。

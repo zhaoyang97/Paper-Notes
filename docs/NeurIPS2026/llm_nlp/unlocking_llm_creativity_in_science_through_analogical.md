@@ -13,13 +13,17 @@ tags:
   - "AI for Science"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking LLM Creativity in Science through Analogical Reasoning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11258](https://arxiv.org/abs/2605.11258)  
 **代码**: [https://github.com/andrew7shen/ar_science](https://github.com/andrew7shen/ar_science)  
 **领域**: LLM 与 NLP  
-**关键词**: 类比推理, 模式坍塌, 开放式解法生成, 自主科学发现, 跨领域知识迁移
+**关键词**: 类比推理, 模式坍塌, 开放式解法生成, 自主科学发现, 跨领域知识迁移  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/](https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/)  
 
 ## 一句话总结
 本文针对大语言模型在开放式科学探索中普遍存在的模式坍塌缺陷，基于认知科学结构映射理论提出了类比推理（AR）解法生成框架，通过跨领域实体映射与共享关系迁移异质先验，大幅提升了候选方案的多样性与新颖性，并在扰动预测、细胞通讯、脑区交互及寡核苷酸性质预测四项真实生物医学任务上取得显著增益。

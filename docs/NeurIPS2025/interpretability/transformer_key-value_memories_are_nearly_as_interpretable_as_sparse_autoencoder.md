@@ -12,13 +12,17 @@ tags:
   - "特征发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformer Key-Value Memories Are Nearly as Interpretable as Sparse Autoencoders
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22332](https://arxiv.org/abs/2510.22332)  
 **代码**: [https://muyo8692.com/projects/ff-kv-sae](https://muyo8692.com/projects/ff-kv-sae)  
 **领域**: 模型压缩 / 可解释性  
-**关键词**: 稀疏自编码器, 前馈层, 键值记忆, 可解释性, 特征发现
+**关键词**: 稀疏自编码器, 前馈层, 键值记忆, 可解释性, 特征发现  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/](https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "零样本推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Constrained Flow Matching: Sampling Generative Models with Hard Constraints
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04171](https://arxiv.org/abs/2506.04171)  
 **代码**: [Python](https://github.com/cpfpengfei/PCFM) / [Julia](https://github.com/utkarsh530/PCFM.jl)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 流匹配, 物理约束, 硬约束满足, PDE求解, 零样本推理
+**关键词**: 流匹配, 物理约束, 硬约束满足, PDE求解, 零样本推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/](https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/)  
 
 ## 一句话总结
 提出 Physics-Constrained Flow Matching (PCFM)，一种零样本推理框架，通过在预训练流匹配模型的采样过程中交替执行前向投射、OT 插值反向更新和松弛惩罚校正，实现任意非线性等式约束的精确满足（达到机器精度），在含激波和间断的 PDE 问题上相比基线方法提升高达 99.5%。

@@ -13,13 +13,17 @@ tags:
   - "无分类器引导替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGAudio: Model-Guided Dual-Role Alignment for High-Fidelity Open-Domain Video-to-Audio Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24103](https://arxiv.org/abs/2510.24103)  
 **代码**: [GitHub](https://github.com/pantheon5100/mgaudio)  
 **领域**: 图像生成  
-**关键词**: 视频到音频, 模型引导, 流匹配, 双角色对齐, 无分类器引导替代
+**关键词**: 视频到音频, 模型引导, 流匹配, 双角色对齐, 无分类器引导替代  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/](https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/)  
 
 ## 一句话总结
 

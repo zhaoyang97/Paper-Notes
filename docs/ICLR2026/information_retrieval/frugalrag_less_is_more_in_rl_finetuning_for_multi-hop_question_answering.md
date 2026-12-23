@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrugalRAG: Less is More in RL Finetuning for Multi-hop Question Answering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uQKtwdJN0o](https://openreview.net/forum?id=uQKtwdJN0o)  
 **代码**: 待确认  
 **领域**: 信息检索 / RAG / 多跳问答  
-**关键词**: 检索增强生成、多跳问答、强化学习微调、自适应检索、测试时计算
+**关键词**: 检索增强生成、多跳问答、强化学习微调、自适应检索、测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/](https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/)  
 
 ## 一句话总结
 FrugalRAG 提出一个"先探索、后节俭"的两阶段微调框架：第一阶段用监督微调把小模型训成一个肯多发检索查询、把证据召回拉满的探索型策略，第二阶段用 GRPO 强化学习让它学会"按问题难度决定什么时候停手"，结果在 HotPotQA 等多跳问答上只用 1000 条训练样本就把检索次数砍掉近一半、还保住甚至提升了答案准确率。

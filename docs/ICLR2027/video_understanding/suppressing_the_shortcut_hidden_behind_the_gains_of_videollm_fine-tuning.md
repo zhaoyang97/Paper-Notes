@@ -13,13 +13,17 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.25776](https://arxiv.org/abs/2611.25776)  
 **代码**: [https://github.com/Youngwoo-git/VETO](https://github.com/Youngwoo-git/VETO)  
 **领域**: 视频理解  
-**关键词**: VideoLLM 微调, 文本捷径抑制, 正交投影, LoRA, 分布外泛化
+**关键词**: VideoLLM 微调, 文本捷径抑制, 正交投影, LoRA, 分布外泛化  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/](https://papernotes.org/ICLR2027/video_understanding/suppressing_the_shortcut_hidden_behind_the_gains_of_videollm_fine-tuning/)  
 
 ## 一句话总结
 针对视频大语言模型（VideoLLM）在监督微调（SFT）过程中隐蔽习得文本捷径、导致分布偏移下泛化收益丧失的问题，本文提出正交投影微调方法 VETO，通过校准无视频文本激活子空间并在每步更新中将 LoRA 权重投影至其正交补空间，以几乎零额外开销（1.06× SFT）在保持分布内精度的同时显著抑制文本捷径，并在 6 个分布外视频理解基准上全面超越标准 SFT。

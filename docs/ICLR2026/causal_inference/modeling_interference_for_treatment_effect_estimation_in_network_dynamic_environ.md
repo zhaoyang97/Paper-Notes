@@ -13,6 +13,9 @@ tags:
   - "因果可识别性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Interference for Treatment Effect Estimation in Network Dynamic Environment
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 网络干预效应估计  
 **关键词**: 处理效应估计, 干扰（spillover）, 动态网络, 隐藏混杂, 因果可识别性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/](https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/)  
 
 ## 一句话总结
 本文针对"动态网络 + 邻居干扰"双重挑战，定义了新的可识别估计量 CATE-ID，并提出 DSPNET 框架，用 GCN+RNN 捕获时变隐藏混杂、用数据驱动的干扰表征建模溢出效应、再用梯度反转层平衡混杂表征，从观测性动态网络数据中无偏估计个体处理效应。

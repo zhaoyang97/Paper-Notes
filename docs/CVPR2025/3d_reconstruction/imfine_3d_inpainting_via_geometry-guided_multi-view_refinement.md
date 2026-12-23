@@ -13,13 +13,17 @@ tags:
   - "测试时适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMFine: 3D Inpainting via Geometry-guided Multi-view Refinement
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.04501](https://arxiv.org/abs/2503.04501)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 3D修复, 物体移除, 多视角一致性, 高斯泼溅, 测试时适应
+**关键词**: 3D修复, 物体移除, 多视角一致性, 高斯泼溅, 测试时适应  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/](https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/)  
 
 ## 一句话总结
 本文提出IMFine，一种用于无约束场景（包括360°环绕）的3D修复流水线，通过几何先验引导的warping和基于测试时适应的多视角refinement网络生成多视角一致的修复图像，并提出了一种新的修复mask检测技术来精确区分真正需要修复的遮挡区域，在多样化的benchmark上显著超越现有方法。

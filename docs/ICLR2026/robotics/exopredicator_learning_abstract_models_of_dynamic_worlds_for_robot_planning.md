@@ -14,6 +14,9 @@ tags:
   - "LLM引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExoPredicator: Learning Abstract Models of Dynamic Worlds for Robot Planning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: Robot Planning / World Models  
 **关键词**: 抽象世界模型, 外生因果过程, 时间规划, 谓词发明, 变分推断, LLM引导  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/](https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/)  
 
 ## 一句话总结
 提出 ExoPredicator 框架，联合学习符号化状态抽象和因果过程（含内生动作与外生机制），通过变分贝叶斯推断 + LLM 提议从少量轨迹中学习带随机延迟的因果世界模型，在 5 个桌面机器人环境中实现快速泛化规划。

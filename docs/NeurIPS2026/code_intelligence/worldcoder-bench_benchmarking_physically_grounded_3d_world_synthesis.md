@@ -12,13 +12,17 @@ tags:
   - "隐藏契约评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01869](https://arxiv.org/abs/2606.01869)  
 **代码**: [https://anonymous.4open.science/r/WorldCoder-Bench/](https://anonymous.4open.science/r/WorldCoder-Bench/)  
 **领域**: 代码智能  
-**关键词**: 3D世界合成, 物理规律约束, Three.js代码生成, 执行验证, 隐藏契约评测
+**关键词**: 3D世界合成, 物理规律约束, Three.js代码生成, 执行验证, 隐藏契约评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/](https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/)  
 
 ## 一句话总结
 提出了首个面向可执行且遵循物理规律的浏览器原生 3D 世界合成基准 WorldCoder-Bench，包含 2,026 个专家构建的 Three.js 任务，并通过基于运行时状态断言与变异强化的 StateProbe 协议揭示现有顶尖大模型在物理交互与状态同步上的严峻短板。

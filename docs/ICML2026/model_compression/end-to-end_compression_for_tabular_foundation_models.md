@@ -13,6 +13,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Compression for Tabular Foundation Models
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/machinelearningnuremberg/TACO (有)  
 **领域**: 模型压缩 / 表格基础模型 / In-context Learning  
 **关键词**: 表格基础模型, 上下文压缩, TabPFN, 端到端元学习, 推理加速  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/](https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/)  
 
 ## 一句话总结
 TACO 在 TabPFN 类表格基础模型前面接一个可学习的 transformer 压缩器，把 $N$ 行训练上下文压成 $K\ll N$ 行的潜在表示后再喂给预测器，并与预测器端到端联合元学习，使得 1% 压缩率下推理快 94 倍、显存省 97% 而 ROC-AUC 几乎无损。

@@ -13,12 +13,16 @@ tags:
   - "难度梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIPDO: Closed-Loop Prompt Optimization via Synthetic Data Feedback
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kpT5rbbLdY](https://openreview.net/forum?id=kpT5rbbLdY)  
 **领域**: LLM / NLP（提示优化）  
-**关键词**: 提示优化, 合成数据, 闭环反馈, 课程学习, 难度梯度
+**关键词**: 提示优化, 合成数据, 闭环反馈, 课程学习, 难度梯度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/](https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/)  
 
 ## 一句话总结
 SIPDO 把"造数据"变成提示优化的实时反馈信号：一个数据生成器不断造出难度递增、专戳当前提示弱点的合成样本，一个自动提示优化器据此逐轮诊断错误并改写提示，在不依赖外部标注的情况下让提示在多个推理基准上持续进步并超过主流提示调优方法。

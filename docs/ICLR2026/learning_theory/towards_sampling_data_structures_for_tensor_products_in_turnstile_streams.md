@@ -15,6 +15,9 @@ tags:
   - "sketching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sampling Data Structures for Tensor Products in Turnstile Streams
 
 **会议**: ICLR2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 无  
 **领域**: 学习理论 / 流算法 / 随机化数据结构  
 **关键词**: 注意力采样, turnstile stream, 张量积, $\ell_2$ sampler, sketching  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/](https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/)  
 
 ## 一句话总结
 

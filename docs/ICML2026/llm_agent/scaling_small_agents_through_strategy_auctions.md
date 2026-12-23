@@ -13,13 +13,17 @@ tags:
   - "deep search"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Small Agents Through Strategy Auctions
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02751](https://arxiv.org/abs/2602.02751)  
 **代码**: 待确认  
 **领域**: LLM Agent / 多智能体路由  
-**关键词**: 策略竞拍, 异构智能体路由, 自由职业市场, 测试时自改进, deep search
+**关键词**: 策略竞拍, 异构智能体路由, 自由职业市场, 测试时自改进, deep search  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/](https://papernotes.org/ICML2026/llm_agent/scaling_small_agents_through_strategy_auctions/)  
 
 ## 一句话总结
 论文提出 sale（Strategy Auctions for Workload Efficiency）：让大小不一的 Qwen3 智能体在每个任务上提交"策略短计划"作为竞拍标书，按 cost-minus-value 选出执行者，并用历史竞拍记忆让便宜 agent 持续精炼自己的标书；在 deep search 与 coding 上既超过最大模型的 pass@1，又把对最大 agent 的依赖降低 52%、总开销降低 35%。

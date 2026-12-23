@@ -14,6 +14,9 @@ tags:
   - "概念组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Concept Disentanglement in Transformer-based Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 可解释性 / 机制可解释性  
 **关键词**: in-context learning, 机制可解释性, 隐变量, 任务向量, 激活补丁, 概念组合  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/](https://papernotes.org/ICLR2026/interpretability/latent_concept_disentanglement_in_transformer-based_language_models/)  
 
 ## 一句话总结
 本文用机制可解释性方法证明：transformer 在做 in-context learning 时会显式地把示例里隐含的"概念"解耦出来——离散世界知识任务里由一小簇注意力头先解析出隐藏的"桥实体"再组合出答案，连续数值任务里则把隐参数压缩到一条低维平滑流形上，且这条流形可被线性插值和因果干预。

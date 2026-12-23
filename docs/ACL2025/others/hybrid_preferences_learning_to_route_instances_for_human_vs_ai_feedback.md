@@ -12,13 +12,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Preferences: Learning to Route Instances for Human vs. AI Feedback
 
 **会议**: ACL 2025  
 **arXiv**: [2410.19133](https://arxiv.org/abs/2410.19133)  
 **代码**: 有  
 **领域**: 其他  
-**关键词**: 偏好学习, 人类反馈, AI反馈, 路由策略, 奖励模型
+**关键词**: 偏好学习, 人类反馈, AI反馈, 路由策略, 奖励模型  
+**网页版**: [https://papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/](https://papernotes.org/ACL2025/others/hybrid_preferences_learning_to_route_instances_for_human_vs_ai_feedback/)  
 
 ## 一句话总结
 

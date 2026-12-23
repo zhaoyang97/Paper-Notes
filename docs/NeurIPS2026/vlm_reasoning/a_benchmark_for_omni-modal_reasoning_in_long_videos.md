@@ -13,13 +13,17 @@ tags:
   - "智能体检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Benchmark for Omni-Modal Reasoning in Long Videos
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.16978](https://arxiv.org/abs/2512.16978)  
 **代码**: [https://longshot.cvmbzuai.com/](https://longshot.cvmbzuai.com/)  
 **领域**: VLM推理  
-**关键词**: 长视频理解, 全模态推理, 评测基准, 细粒度评分规则, 智能体检索
+**关键词**: 长视频理解, 全模态推理, 评测基准, 细粒度评分规则, 智能体检索  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/](https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/)  
 
 ## 一句话总结
 提出了包含 274 个超长视频（平均 41 分钟）、3,401 个多轮/单轮意图驱动样本的全模态长视频基准 LongShOTBench 与细粒度量规评分机制，并设计了结合跨模态索引与检索-精炼-验证循环的免训练智能体 LongShOTAgent（取得 66.64% 的 SOTA 表现）。

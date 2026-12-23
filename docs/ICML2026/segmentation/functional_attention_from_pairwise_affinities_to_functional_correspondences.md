@@ -13,13 +13,17 @@ tags:
   - "几何对应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Attention: From Pairwise Affinities to Functional Correspondences
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31559](https://arxiv.org/abs/2605.31559)  
 **代码**: https://github.com/xjffff/FUNCATTN  
 **领域**: 科学计算 / 算子学习 / 注意力机制  
-**关键词**: 算子学习, 函数映射, 谱注意力, PDE 求解, 几何对应
+**关键词**: 算子学习, 函数映射, 谱注意力, PDE 求解, 几何对应  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/](https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/)  
 
 ## 一句话总结
 本文把 Transformer 里的 softmax 注意力重新解释为"两个学得到的函数基之间的最小二乘线性算子"，借用形状匹配里的 functional maps 思想，把 $n\times n$ 的点对亲和矩阵压缩成 $k\times k$ 的紧致谱算子，在 PDE 求解、3D 点云分割和 OOD 推广上同时拿到 SOTA。

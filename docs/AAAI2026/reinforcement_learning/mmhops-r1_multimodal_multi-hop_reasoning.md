@@ -12,6 +12,9 @@ tags:
   - "动态规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMhops-R1: Multimodal Multi-hop Reasoning
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/taoszhang/MMhops-R1](https://github.com/taoszhang/MMhops-R1)  
 **领域**: 强化学习  
 **关键词**: 多模态多跳推理, 强化学习, 检索增强生成, 知识库VQA, 动态规划  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/](https://papernotes.org/AAAI2026/reinforcement_learning/mmhops-r1_multimodal_multi-hop_reasoning/)  
 
 ## 一句话总结
 提出了 MMhops 基准（31K 样本、3-4 跳推理深度）和 MMhops-R1 框架，通过强化学习训练 MLLM 自主规划推理路径、动态调用图像/文本检索器，实现多模态多跳推理，7B 模型超越 72B 基线和现有 mRAG 方法。

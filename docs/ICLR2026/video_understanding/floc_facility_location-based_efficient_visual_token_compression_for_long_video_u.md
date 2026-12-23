@@ -13,13 +13,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.00141](https://arxiv.org/abs/2511.00141)  
 **代码**: 无  
 **领域**: 视频理解 / 视觉 Token 压缩  
-**关键词**: 长视频理解, Token压缩, 设施选址, 子模函数优化, 无训练
+**关键词**: 长视频理解, Token压缩, 设施选址, 子模函数优化, 无训练  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/](https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/)  
 
 ## 一句话总结
 

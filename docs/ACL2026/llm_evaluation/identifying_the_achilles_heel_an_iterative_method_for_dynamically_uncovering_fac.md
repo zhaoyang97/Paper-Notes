@@ -13,13 +13,17 @@ tags:
   - "数据污染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying the Achilles' Heel: An Iterative Method for Dynamically Uncovering Factual Errors in Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2401.00761](https://arxiv.org/abs/2401.00761)  
 **代码**: <https://github.com/Mysterchan/HalluHunter>  
 **领域**: LLM 评测 / 事实性 / 自动测试  
-**关键词**: 知识图谱测试, 事实错误检测, 自适应问题生成, 多跳推理, 数据污染
+**关键词**: 知识图谱测试, 事实错误检测, 自适应问题生成, 多跳推理, 数据污染  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/](https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/)  
 
 ## 一句话总结
 HalluHunter 是一个基于知识图谱的全自动 LLM 事实错误测试框架——用 Wikidata 抽事实三元组、规则化生成 Yes/No、MC、WH 三种问题类型并支持多跳推理，再用"自适应迭代算法"基于上一轮错误回答的实体相似度和关系准确率挑下一批难题，5 轮迭代后能把 9 个主流 LLM 的准确率降低 32-42%，最多触发 55% 题目错误，并显著优于静态 benchmark。

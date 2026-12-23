@@ -13,13 +13,17 @@ tags:
   - "知识迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decompose and Transfer: CoT-Prompting Enhanced Alignment for Open-Vocabulary Temporal Action Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24030](https://arxiv.org/abs/2603.24030)  
 **代码**: 无  
 **领域**: Video Understanding  
-**关键词**: 开放词汇时序动作检测, 链式思维提示, 动作阶段分解, 跨模态对齐, 知识迁移
+**关键词**: 开放词汇时序动作检测, 链式思维提示, 动作阶段分解, 跨模态对齐, 知识迁移  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/](https://papernotes.org/CVPR2026/vlm_reasoning/decompose_and_transfer_cot-prompting_enhanced_alignment_for_open-vocabulary_temp/)  
 
 ## 一句话总结
 提出 Phase-wise Decomposition and Alignment (PDA) 框架，利用 LLM 的 CoT 推理能力将动作标签分解为"开始-中间-结束"三个阶段描述，通过文本引导的前景过滤和自适应阶段对齐实现细粒度动作模式迁移，在 THUMOS14 OV-TAD 上 Avg mAP 达 46.9（超越 SOTA Ti-FAD 的 41.2）。

@@ -13,6 +13,9 @@ tags:
   - "伪标签融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Boundaries: Leveraging Vision Foundation Models for Source-Free Object Detection
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HuizaiVictorYao/VFM_SFOD](https://github.com/HuizaiVictorYao/VFM_SFOD)  
 **领域**: 目标检测  
 **关键词**: 无源域自适应目标检测, 视觉基础模型, DINOv2, Grounding DINO, 伪标签融合  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/](https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/)  
 
 ## 一句话总结
 提出利用VFM（DINOv2+Grounding DINO）增强无源域自适应目标检测（SFOD）的框架，通过全局特征对齐(PGFA)、实例级原型对比学习(PIFA)和双源伪标签融合(DEPF)三个模块，在6个跨域检测基准上取得SOTA，例如Cityscapes→Foggy Cityscapes达47.1% mAP（比DRU高3.5%），Sim10k→Cityscapes达67.4% AP（比DRU高8.7%）。

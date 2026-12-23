@@ -13,13 +13,17 @@ tags:
   - "难度感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label What Matters: Modality-Balanced and Difficulty-Aware Multimodal Active Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Label_What_Matters_Modality-Balanced_and_Difficulty-Aware_Multimodal_Active_Learning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 主动学习  
-**关键词**: 多模态主动学习, 模态平衡, 强化学习采样, 证据融合, 难度感知
+**关键词**: 多模态主动学习, 模态平衡, 强化学习采样, 证据融合, 难度感知  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/](https://papernotes.org/CVPR2026/multimodal_vlm/label_what_matters_modality-balanced_and_difficulty-aware_multimodal_active_lear/)  
 
 ## 一句话总结
 针对多模态主动学习中"选样规则被固定在融合阶段、对模态价值和样本难度随训练动态变化无感知"的问题，本文提出 RL-MBA：把每轮选样建模成马尔可夫决策过程，用强化学习策略自适应地重平衡模态贡献（AMCB）并基于证据不确定性聚焦"有信息量的难样本"（EFDA），在 Food101/KineticsSound/VGGSound 上以更低标注预算同时提升分类精度与模态公平性。

@@ -13,13 +13,17 @@ tags:
   - "长视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZnwBhBZhFb](https://openreview.net/forum?id=ZnwBhBZhFb)  
 **代码**: 无（项目页提供视觉对比）  
 **领域**: 视频生成 / 视频超分 / 扩散模型  
-**关键词**: 级联视频生成, 潜空间超分, 退化建模, Rectified Flow, 长视频
+**关键词**: 级联视频生成, 潜空间超分, 退化建模, Rectified Flow, 长视频  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/](https://papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/)  
 
 ## 一句话总结
 SimpleGVR 把级联文生视频里的超分（VSR）阶段整体搬进潜空间，用一个"潜空间上采样器"消除冗余的解码/重编码，再用两套贴合 AIGC 特性的退化策略 + 三项训练优化，让一个轻量扩散 VSR 在 AIGC100 上全面超越现有方法，并让"512p + 超分"的级联方案在质量和速度上都打过端到端直出 1080p。

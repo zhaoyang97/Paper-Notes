@@ -13,13 +13,17 @@ tags:
   - "视觉规划器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Multi-modal Large Language Models for Autonomous Driving
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.09757](https://arxiv.org/abs/2501.09757)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 多模态大语言模型, 知识蒸馏, 端到端自动驾驶, 长尾场景, 视觉规划器
+**关键词**: 多模态大语言模型, 知识蒸馏, 端到端自动驾驶, 长尾场景, 视觉规划器  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/)  
 
 ## 一句话总结
 本文提出DiMA框架，通过联合训练在多模态大语言模型（MLLM）和视觉端到端规划器之间进行知识蒸馏，设计了遮蔽重建、未来预测和场景编辑三种代理任务来丰富场景表示，推理时可丢弃LLM仅用视觉规划器，在nuScenes上实现L2轨迹误差降低37%、碰撞率降低80%。

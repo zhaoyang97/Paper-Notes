@@ -13,13 +13,17 @@ tags:
   - "功能等价变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disrupting Model Merging: A Parameter-Level Defense Without Sacrificing Accuracy
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07661](https://arxiv.org/abs/2503.07661)  
 **代码**: 无  
 **领域**: 扩散模型/图像生成  
-**关键词**: 模型合并防御, 知识产权保护, 参数重排列, 注意力头缩放, 功能等价变换
+**关键词**: 模型合并防御, 知识产权保护, 参数重排列, 注意力头缩放, 功能等价变换  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/](https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/)  
 
 ## 一句话总结
 

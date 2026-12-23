@@ -13,13 +13,17 @@ tags:
   - "任务路由 MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchAssist: A Practical Assistant for Semantic Edits and Precise Local Redrawing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_SketchAssist_A_Practical_Assistant_for_Semantic_Edits_and_Precise_Local_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 线稿编辑, 指令编辑, 局部重绘, 可控数据合成, 任务路由 MoE
+**关键词**: 线稿编辑, 指令编辑, 局部重绘, 可控数据合成, 任务路由 MoE  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/](https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/)  
 
 ## 一句话总结
 SketchAssist 把"按文字指令改线稿"和"按手绘线条局部重绘"两件事统一进一个 DiT 框架里——靠一条可控数据合成管线造出结构对齐的成对训练样本，再用 3 通道统一输入表示 + 任务路由 MoE（T-MoE）让同一个模型在两种编辑模式间无缝切换，两个任务都拿到 SOTA。

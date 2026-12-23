@@ -13,13 +13,17 @@ tags:
   - "时序基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSAQA: Time Series Analysis Question And Answering Benchmark
 
 **会议**: ACL 2026  
 **arXiv**: [2601.23204](https://arxiv.org/abs/2601.23204)  
 **代码**: https://huggingface.co/datasets/TSAQA/TSAQA-Benchmark （数据集）  
 **领域**: 时间序列 / 时序问答基准 / LLM 评测  
-**关键词**: 时间序列 QA, 统一基准, 分析能力评测, 拼图题, 时序基础模型
+**关键词**: 时间序列 QA, 统一基准, 分析能力评测, 拼图题, 时序基础模型  
+**网页版**: [https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/](https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/)  
 
 ## 一句话总结
 TSAQA 是一个统一的时间序列问答基准：它把 6 类时序分析任务（异常检测、分类、表征、比较、数据变换、时间关系）全部铸造成 3 种封闭式题型（判断题 TF、选择题 MC、以及新提出的拼图题 PZ），跨 13 个领域共 210k 样本，用统一协议零样本评测 LLM 与时序基础模型——结果显示即便最强商用模型 Gemini-2.5-Flash 也只有 65.08 的平均准确率，基准仍有很大挑战空间。

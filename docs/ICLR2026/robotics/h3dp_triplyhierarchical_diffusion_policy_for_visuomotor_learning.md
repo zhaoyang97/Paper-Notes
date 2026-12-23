@@ -14,6 +14,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H$^3$DP: Triply-Hierarchical Diffusion Policy for Visuomotor Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://h3-dp.github.io/](https://h3-dp.github.io/)  
 **领域**: 机器人 / 视觉运动策略 / 扩散策略  
 **关键词**: 扩散策略, 视觉运动学习, 层级建模, 深度分层, 多尺度表征, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/](https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/)  
 
 ## 一句话总结
 H3DP 在视觉运动扩散策略里同时引入「输入分层（按深度切片 RGB-D）+ 表征分层（多尺度视觉特征）+ 动作分层（粗到细的层级条件去噪）」三重层级结构，把视觉感知与动作生成显式耦合起来，在 44 个仿真任务上相对基线平均提升 +27.5%、真实双臂任务提升 +72.4%。

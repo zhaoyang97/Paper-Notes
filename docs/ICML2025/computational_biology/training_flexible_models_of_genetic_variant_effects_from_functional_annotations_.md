@@ -13,13 +13,17 @@ tags:
   - "功能注释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Flexible Models of Genetic Variant Effects from Functional Annotations using Accelerated Linear Algebra
 
 **会议**: ICML2025  
 **arXiv**: [2506.19598](https://arxiv.org/abs/2506.19598)  
 **代码**: [https://github.com/AlanNawzadAmin/DeepWAS](https://github.com/AlanNawzadAmin/DeepWAS)  
 **领域**: 医学图像 / 计算基因组学  
-**关键词**: GWAS, 深度学习, 线性代数加速, 遗传变异效应预测, 功能注释
+**关键词**: GWAS, 深度学习, 线性代数加速, 遗传变异效应预测, 功能注释  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/](https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/)  
 
 ## 一句话总结
 

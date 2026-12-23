@@ -13,13 +13,17 @@ tags:
   - "头选择门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing CLIP for Open-Vocabulary Dense Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Reconstructing_CLIP_for_Open-Vocabulary_Dense_Perception_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态 VLM（开放词汇密集感知 / CLIP 自蒸馏）  
-**关键词**: 开放词汇密集感知、CLIP、自蒸馏、value embedding、头选择门控
+**关键词**: 开放词汇密集感知、CLIP、自蒸馏、value embedding、头选择门控  
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/](https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/)  
 
 ## 一句话总结
 DenseRC 针对"如何为 CLIP 构建好的密集特征"这一被忽视的问题，揭示 cls token 的泛化语义其实来自多层 value embedding、而空间聚合会放大语义错位，于是用多层 value 作基底、配一个轻量的头选择门控（HSG）只在 head 维重加权，造出与全局语义对齐的密集表示，在开放词汇检测和分割多个基准上刷新 SOTA。

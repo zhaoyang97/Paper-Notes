@@ -13,13 +13,17 @@ tags:
   - "工作流编排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agint: Agentic Graph Compilation for Software Engineering Agents
 
 **会议**: NeurIPS 2025 (DL4C Workshop)  
 **arXiv**: [2511.19635](https://arxiv.org/abs/2511.19635)  
 **代码**: 无（商业系统，在线Demo: [https://flow.AgintAI.com](https://flow.AgintAI.com)）  
 **领域**: 图学习  
-**关键词**: agentic graph compiler, DAG编译, 类型系统, 代码生成, 工作流编排
+**关键词**: agentic graph compiler, DAG编译, 类型系统, 代码生成, 工作流编排  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/](https://papernotes.org/NeurIPS2025/graph_learning/agint_agentic_graph_compilation_for_software_engineering_age/)  
 
 ## 一句话总结
 

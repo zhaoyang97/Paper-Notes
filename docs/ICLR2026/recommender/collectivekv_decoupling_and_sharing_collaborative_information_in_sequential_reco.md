@@ -13,13 +13,17 @@ tags:
   - "SVD分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CollectiveKV: Decoupling and Sharing Collaborative Information in Sequential Recommendation
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19178](https://arxiv.org/abs/2601.19178)  
 **代码**: 待确认  
 **领域**: 推荐系统 / 模型压缩  
-**关键词**: KV缓存压缩, 跨用户共享, 协同信号, 序列推荐, SVD分析
+**关键词**: KV缓存压缩, 跨用户共享, 协同信号, 序列推荐, SVD分析  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/](https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/)  
 
 ## 一句话总结
 观察到序列推荐中不同用户的 KV cache 具有显著跨用户相似性（协同信号），提出 CollectiveKV 将 KV 分解为低维用户特有部分和从全局 KV 池检索的高维共享部分，实现 0.8% 的压缩率且性能不降。

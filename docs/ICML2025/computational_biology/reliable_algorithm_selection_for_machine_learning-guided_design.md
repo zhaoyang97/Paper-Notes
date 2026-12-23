@@ -13,13 +13,17 @@ tags:
   - "蛋白质设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Algorithm Selection for Machine Learning-Guided Design
 
 **会议**: ICML 2025  
 **arXiv**: [2503.20767](https://arxiv.org/abs/2503.20767)  
 **代码**: [GitHub](https://github.com/clarafy/design-algorithm-selection)  
 **领域**: 生物序列设计 / 统计推断  
-**关键词**: 算法选择、ML引导设计、预测驱动推断、多重假设检验、蛋白质设计
+**关键词**: 算法选择、ML引导设计、预测驱动推断、多重假设检验、蛋白质设计  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/](https://papernotes.org/ICML2025/computational_biology/reliable_algorithm_selection_for_machine_learning-guided_design/)  
 
 ## 一句话总结
 

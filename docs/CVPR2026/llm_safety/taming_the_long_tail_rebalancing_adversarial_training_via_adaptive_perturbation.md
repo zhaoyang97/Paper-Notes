@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming the Long Tail: Rebalancing Adversarial Training via Adaptive Perturbation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.13395](https://arxiv.org/abs/2605.13395)  
 **代码**: https://github.com/zhang-lilin/RobustLT (有)  
 **领域**: 安全  
-**关键词**: 对抗训练, 长尾分布, 自适应扰动, 类别均衡, 鲁棒性
+**关键词**: 对抗训练, 长尾分布, 自适应扰动, 类别均衡, 鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/](https://papernotes.org/CVPR2026/llm_safety/taming_the_long_tail_rebalancing_adversarial_training_via_adaptive_perturbation/)  
 
 ## 一句话总结
 针对"对抗训练在长尾数据上头部过自信、尾部不鲁棒"的问题，本文从理论上证明**扰动强度本身就能同时修复对抗脆弱性和类别失衡**，进而提出即插即用的 RobustLT——给尾类分配更大、给头类分配更小的扰动预算（CPB），并在训练早期把扰动从 0 渐进升温以稳住对抗分布演化（AIW），可挂在任意对抗训练算法上，尾类鲁棒准确率最高提升 7 个点。

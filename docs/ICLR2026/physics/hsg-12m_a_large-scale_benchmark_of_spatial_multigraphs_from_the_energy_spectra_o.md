@@ -14,6 +14,9 @@ tags:
   - "凝聚态物理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSG-12M: A Large-Scale Benchmark of Spatial Multigraphs from the Energy Spectra of Non-Hermitian Crystals
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [Poly2Graph](https://github.com/sarinstein-yan/Poly2Graph) / [HSG-12M](https://github.com/sarinstein-yan/HSG-12M)  
 **领域**: 科学计算 / 图表示学习 / 数据集与基准  
 **关键词**: spatial multigraph, non-Hermitian physics, Hamiltonian spectral graph, graph benchmark, GNN, 凝聚态物理  
+**网页版**: [https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/](https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/)  
 
 ## 一句话总结
 本文把非厄米晶体的能谱"画"成图——提出自动化流水线 Poly2Graph 把一维晶体哈密顿量映射为复能量平面上的谱图，并据此构建 HSG-12M：首个大规模"空间多重图"基准（1160 万静态 + 510 万动态图，1401 类），暴露出现有 GNN 在保留几何信息的多重边上学习的全新挑战。

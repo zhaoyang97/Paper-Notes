@@ -13,13 +13,17 @@ tags:
   - "记忆回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BriMA: Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment
 
 **会议**: CVPR2026  
 **arXiv**: [2602.19170](https://arxiv.org/abs/2602.19170)  
 **代码**: [github.com/ZhouKanglei/BriMA](https://github.com/ZhouKanglei/BriMA)  
 **领域**: 多模态VLM  
-**关键词**: 动作质量评估, 持续学习, 模态缺失, 多模态融合, 记忆回放
+**关键词**: 动作质量评估, 持续学习, 模态缺失, 多模态融合, 记忆回放  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/](https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/)  
 
 ## 一句话总结
 提出 BriMA，通过记忆引导的桥接补全和模态感知回放机制，解决多模态持续动作质量评估中非平稳模态不平衡问题，在三个基准上平均提升 6-8% 相关系数、降低 12-15% 误差。

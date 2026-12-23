@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PALC: Preference Alignment via Logit Calibration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0cmuYj3WeG](https://openreview.net/forum?id=0cmuYj3WeG)  
 **代码**: https://github.com/s4n9hyun/PALC  
 **领域**: 对齐RLHF / LLM效率 / 测试时对齐  
-**关键词**: 测试时对齐, logit 校准, 表征工程, 瓶颈结构, 偏好优化
+**关键词**: 测试时对齐, logit 校准, 表征工程, 瓶颈结构, 偏好优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/](https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/)  
 
 ## 一句话总结
 PALC 给冻结的大模型外挂一个极小的"校准模块"，把对齐干预从纠缠的隐空间挪到天然解耦的词表 logit 空间——只把隐状态当只读上下文、生成位置相关的 logit 偏移量加到原始 logit 上，仅增加 0.002%–0.13% 参数、几乎不掉推理速度，就能在测试时实现可调强度的偏好对齐。

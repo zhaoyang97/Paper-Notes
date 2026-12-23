@@ -13,13 +13,17 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multi-Agent System Training with Data Influence-Oriented Tree Search
 
 **会议**: ACL 2026  
 **arXiv**: [2502.00955](https://arxiv.org/abs/2502.00955)  
 **代码**: https://github.com/swt-user/DITS  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、影响函数、蒙特卡洛树搜索、DPO、自训练
+**关键词**: 多智能体系统、影响函数、蒙特卡洛树搜索、DPO、自训练  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/](https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/)  
 
 ## 一句话总结
 提出 DITS，把 "训练数据影响分数 (influence score)" 而非传统 Q-value 作为 MCTS 树搜索和偏好数据选择的指挥棒，并为不可微指标推导出一个 "前向推理就能算" 的影响分数估计公式，使 MAS 在 7 个数据集 / 3 个多智能体任务上平均比 Optima-iSFT-DPO 再提升 2.5–2.7%。

@@ -13,13 +13,17 @@ tags:
   - "AR + dLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T3S: 训练轨迹感知的 token 选择，破解推理蒸馏的「Imitation Shock」
 
 **会议**: ICML 2026  
 **arXiv**: [2601.10348](https://arxiv.org/abs/2601.10348)  
 **代码**: 未列  
 **领域**: LLM 蒸馏 / 推理压缩 / 训练动力学  
-**关键词**: 推理蒸馏, Imitation Shock, anchor token, 训练轨迹, AR + dLLM
+**关键词**: 推理蒸馏, Imitation Shock, anchor token, 训练轨迹, AR + dLLM  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/](https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/)  
 
 ## 一句话总结
 论文发现强 student（如 Qwen3-8B）继续从 DeepSeek-R1 蒸馏时存在通用的「Imitation Shock」——loss 单调下降但 acc 先暴跌再恢复，根因是早期「Imitation-Anchor Tokens」梯度统治优化压制了真正负责推理的 token；T3S 用训练轨迹找出 anchor token 并把它们 mask 掉，让 yet-to-learn 推理 token 提前学习，在 AR 和 dLLM 两个 setting 都涨分（Qwen3-8B 反超 DeepSeek-R1，Qwen3-32B 逼近 Qwen3-235B，LLaDA-2.0-Mini 反超 AR baseline 拿到 16B no-think SOTA）。

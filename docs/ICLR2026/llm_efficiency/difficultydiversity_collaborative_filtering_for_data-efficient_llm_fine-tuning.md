@@ -14,6 +14,9 @@ tags:
   - "矩阵分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difficulty–Diversity Collaborative Filtering for Data-Efficient LLM Fine-Tuning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/iNLP-Lab/DDCF](https://github.com/iNLP-Lab/DDCF)  
 **领域**: LLM 数据高效微调 / 数据选择  
 **关键词**: 数据选择, 协同过滤, 难度-多样性权衡, Less-is-More, 监督微调, 矩阵分解  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/](https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/)  
 
 ## 一句话总结
 把"模型-问题"答对与否的交互矩阵当成推荐系统的评分矩阵，用协同过滤学出**为每个目标模型个性化的题目难度**，再与语义多样性联合做组合优化选样，从大规模未标注语料里挑出 1000 条最有学习价值的题，把标注成本降低 100–200 倍而下游性能逼近全量微调。

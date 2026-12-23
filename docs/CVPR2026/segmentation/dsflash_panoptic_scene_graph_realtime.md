@@ -13,6 +13,9 @@ tags:
   - "low-latency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSFlash: Comprehensive Panoptic Scene Graph Generation in Realtime
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（作者声明 acceptance 后公开）  
 **领域**: 场景图生成 / 视觉场景理解  
 **关键词**: panoptic scene graph generation, real-time inference, bidirectional relation prediction, token pruning, low-latency  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/](https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/)  
 
 ## 一句话总结
 DSFlash 通过合并分割与关系预测 backbone、双向关系预测头、动态 patch 剪枝等策略，将全景场景图生成速度提升至 RTX 3090 上 56 FPS，同时在 PSG 数据集上达到 mR@50=30.9 的 SOTA 性能。

@@ -13,6 +13,9 @@ tags:
   - "社会化导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoTraces: Autoregressive Trajectory Forecasting via Multimodal Large Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态VLM  
 **关键词**: 轨迹预测, 多模态LLM, 自回归生成, 轨迹 tokenization, 社会化导航  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/](https://papernotes.org/CVPR2026/multimodal_vlm/autotraces_autoregressive_trajectory_forecasting_via_multimodal_large_language_m/)  
 
 ## 一句话总结
 AutoTraces 给多模态 LLM（LLaVA-Video）扩出一种 `<point>` token + Point Encoder/Head 的轨迹表示，把 2D 路点搬进 LLM 隐空间，让模型用原生的自回归机制逐点预测机器人未来轨迹，再配合自动生成的 CoT 推理与两阶段训练，在 SCAND 上长时段、跨场景、任意长度预测全面超过 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "价值评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIVE: Distributional and Retrieval-Augmented Bidding with Value Evaluation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.14192](https://arxiv.org/abs/2606.14192)  
 **代码**: 未公开  
 **领域**: 强化学习 / 离线RL / 自动竞价  
-**关键词**: 自动竞价, 离线强化学习, Decision Transformer, 检索增强, 价值评估
+**关键词**: 自动竞价, 离线强化学习, Decision Transformer, 检索增强, 价值评估  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/](https://papernotes.org/ICML2026/reinforcement_learning/drive_distributional_and_retrieval-augmented_bidding_with_value_evaluation/)  
 
 ## 一句话总结
 针对广告实时竞价中 Decision Transformer 类方法"把多种有效出价策略平均成一个不上不下的烂动作"和"稀疏长尾流量下乱出价"两大毛病，DRIVE 把**候选动作生成**和**最终决策**解耦：用高斯混合（GMM）头生成多模态候选、再从历史高质量决策里检索候选、最后用 IQL 价值评论家给所有候选打分选最优出价，在 AuctionNet 上平均分从最强基线的 378.4 提到 386.6，并能即插即用地嫁接到多种 DT 类方法上。

@@ -13,13 +13,17 @@ tags:
   - "物理一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FuXi-RTM: A Physics-Guided Prediction Framework with Radiative Transfer Modeling
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.19940](https://arxiv.org/abs/2503.19940)  
 **代码**: 无  
 **领域**: 气象预测 / Weather Forecasting  
-**关键词**: 物理引导深度学习, 辐射传输建模, 天气预报, 时空序列预测, 物理一致性
+**关键词**: 物理引导深度学习, 辐射传输建模, 天气预报, 时空序列预测, 物理一致性  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/](https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "合成异常"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Will It Fail?: Anomaly to Prompt for Forecasting Future Anomalies in Time Series
 
 **会议**: ICML 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Min-Yeong Park, Won-Jeong Lee, Seong Tae Kim, Gyeong-Moon Park (Korea University)
 **代码**: [KU-VGI/AP](https://github.com/KU-VGI/AP)  
 **领域**: 时间序列  
-**关键词**: 异常预测, 时间序列预测, 异常检测, prompt learning, 合成异常
+**关键词**: 异常预测, 时间序列预测, 异常检测, prompt learning, 合成异常  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/](https://papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/)  
 
 ## 一句话总结
 

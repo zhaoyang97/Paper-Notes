@@ -12,13 +12,17 @@ tags:
   - "语言特征工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaC at SemEval-2025 Task 6: A Multi-Architecture Approach for Corporate Environmental Promise Verification
 
 **会议**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2505.23538](https://arxiv.org/abs/2505.23538)  
 **代码**: [https://github.com/CLaC-Lab/SemEval-2025-Task6](https://github.com/CLaC-Lab/SemEval-2025-Task6)  
 **领域**: 其他  
-**关键词**: ESG报告, 承诺验证, 多任务学习, 注意力池化, 语言特征工程
+**关键词**: ESG报告, 承诺验证, 多任务学习, 注意力池化, 语言特征工程  
+**网页版**: [https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/](https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/)  
 
 ## 一句话总结
 

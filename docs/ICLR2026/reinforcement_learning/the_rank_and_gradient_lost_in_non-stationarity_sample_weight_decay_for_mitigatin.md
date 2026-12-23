@@ -13,13 +13,17 @@ tags:
   - "样本加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5DpzzTPnJZ](https://openreview.net/forum?id=5DpzzTPnJZ)  
 **代码**: https://github.com/wzhhasadream/CleanRL-JAX  
 **领域**: 强化学习  
-**关键词**: 可塑性损失、神经正切核、梯度衰减、经验回放、样本加权
+**关键词**: 可塑性损失、神经正切核、梯度衰减、经验回放、样本加权  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/](https://papernotes.org/ICLR2026/reinforcement_learning/the_rank_and_gradient_lost_in_non-stationarity_sample_weight_decay_for_mitigatin/)  
 
 ## 一句话总结
 本文从网络优化的理论角度把深度强化学习的「可塑性损失」拆解为两个机制——NTK Gram 矩阵的秩坍缩与梯度幅度的 $\Theta(1/k)$ 衰减，并针对后者提出极轻量的 Sample Weight Decay（SWD）：让回放采样概率随样本「年龄」线性下降，从而补偿梯度衰减、维持学习能力，在 MuJoCo / ALE / DMC 上稳定提升 TD3、Double DQN、SAC 性能。

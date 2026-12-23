@@ -13,13 +13,17 @@ tags:
   - "reliable@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Reliability of Language Models in Instruction-Following
 
 **会议**: ACL2026  
 **arXiv**: [2512.14754](https://arxiv.org/abs/2512.14754)  
 **代码**: https://github.com/jianshuod/IFEval-pp  
 **领域**: LLM评测  
-**关键词**: 指令遵循、可靠性评测、IFEval++、cousin prompts、reliable@k
+**关键词**: 指令遵循、可靠性评测、IFEval++、cousin prompts、reliable@k  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/](https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/)  
 
 ## 一句话总结
 本文提出 nuance-oriented reliability 和 reliable@k，用 IFEval++ 检验模型能否稳定处理语义相近但细节不同的 cousin prompts，发现即便高分模型在细微提示变化下也会显著掉线。

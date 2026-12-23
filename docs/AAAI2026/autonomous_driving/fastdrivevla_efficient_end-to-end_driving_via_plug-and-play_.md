@@ -12,13 +12,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastDriveVLA: Efficient End-to-End Driving via Plug-and-Play Reconstruction-based Token Pruning
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.23318](https://arxiv.org/abs/2507.23318)  
 **代码**: 未公开  
 **领域**: 多模态 VLM / 自动驾驶  
-**关键词**: VLA 模型加速, 视觉 token 剪枝, 前景重建, 自动驾驶, 即插即用
+**关键词**: VLA 模型加速, 视觉 token 剪枝, 前景重建, 自动驾驶, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/](https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/)  
 
 ## 一句话总结
 

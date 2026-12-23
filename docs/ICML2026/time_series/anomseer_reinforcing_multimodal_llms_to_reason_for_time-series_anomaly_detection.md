@@ -13,6 +13,9 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jrzhang33/AnomSeer  
 **领域**: 时间序列 / 多模态LLM / 异常检测  
 **关键词**: 时间序列异常检测, 多模态大模型, 强化学习, 专家思维链, 最优传输  
+**网页版**: [https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/](https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/)  
 
 ## 一句话总结
 AnomSeer 将经典时间序列异常检测的统计证据写成专家推理轨迹，并用 TimerPO 强化多模态大模型，使其在折线图输入上同时完成异常类型判断、区间定位和细粒度解释。

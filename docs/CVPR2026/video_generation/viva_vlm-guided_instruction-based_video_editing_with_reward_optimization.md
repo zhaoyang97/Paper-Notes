@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIVA: VLM-Guided Instruction-Based Video Editing with Reward Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_VIVA_VLM-Guided_Instruction-Based_Video_Editing_with_Reward_Optimization_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vivapaper.github.io/ （代码待确认）  
 **领域**: 视频生成 / 指令视频编辑 / 扩散模型 / 强化学习  
-**关键词**: 指令视频编辑, VLM 条件编码, GRPO, 奖励优化, 数据合成
+**关键词**: 指令视频编辑, VLM 条件编码, GRPO, 奖励优化, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/](https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/)  
 
 ## 一句话总结
 VIVA 用一个 VLM「指导员」把指令+首帧+可选参考图编码成视觉接地的多模态条件喂给视频 DiT，再用专为编辑设计的 Edit-GRPO 后训练（指令遵循/源保真/人类偏好三路奖励）做对齐，配合自建 150 万对合成数据，在 VIE-Bench 上指令遵循与编辑质量全面超过开源 SOTA、逼近商用 Runway Gen-4 Aleph。

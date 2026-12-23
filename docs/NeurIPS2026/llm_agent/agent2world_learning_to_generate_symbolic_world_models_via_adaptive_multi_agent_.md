@@ -13,6 +13,9 @@ tags:
   - "拒绝采样微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5YAV5SEvXG](https://openreview.net/forum?id=5YAV5SEvXG)  
 **代码**: [https://agent2world.github.io](https://agent2world.github.io)  
 **领域**: LLM Agent  
-**关键词**: 符号世界模型, 多智能体协同, 交互式代码生成, 自适应单元测试, 拒绝采样微调
+**关键词**: 符号世界模型, 多智能体协同, 交互式代码生成, 自适应单元测试, 拒绝采样微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/](https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/)  
 
 ## 一句话总结
 本文提出面向符号世界模型生成的多智能体协同框架 Agent2World，通过深度调研检索补全规范漏洞、沙箱代码迭代开发，以及单元测试与仿真测试双重交互反馈驱动多轮修正，并将可验证轨迹用于 SFT，显著提升了跨 PDDL 与 MuJoCo/TextGame 代码环境的生成质量。

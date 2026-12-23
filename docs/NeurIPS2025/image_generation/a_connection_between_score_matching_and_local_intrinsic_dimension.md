@@ -13,13 +13,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Connection Between Score Matching and Local Intrinsic Dimension
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12975](https://arxiv.org/abs/2510.12975)  
 **代码**: 无  
 **领域**: 扩散模型 / 生成模型理论  
-**关键词**: score matching, local intrinsic dimension, diffusion model, LID estimation, denoising loss
+**关键词**: score matching, local intrinsic dimension, diffusion model, LID estimation, denoising loss  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/](https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/)  
 
 ## 一句话总结
 证明去噪得分匹配损失（denoising score matching loss）的下界恰好是数据流形的局部固有维度（LID），从而将 DSM loss 本身作为一个高效的 LID 估计器——无需梯度计算或多次前向传播，在 Stable Diffusion 3.5 上内存占用仅为 FLIPD 的 60%，且量化后估计更稳定。

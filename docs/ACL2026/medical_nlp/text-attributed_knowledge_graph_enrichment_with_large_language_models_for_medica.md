@@ -13,13 +13,17 @@ tags:
   - "文本属性图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/text-attributed_knowledge_graph_enrichment_with_large_language_models_for_medica/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/text-attributed_knowledge_graph_enrichment_with_large_language_models_for_medica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Attributed Knowledge Graph Enrichment with Large Language Models for Medical Concept Representation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13331](https://arxiv.org/abs/2604.13331)  
 **代码**: 无  
 **领域**: 医疗NLP  
-**关键词**: 医学概念表示, 知识图谱, LLM-GNN联合学习, 电子健康记录, 文本属性图
+**关键词**: 医学概念表示, 知识图谱, LLM-GNN联合学习, 电子健康记录, 文本属性图  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/text-attributed_knowledge_graph_enrichment_with_large_language_models_for_medica/](https://papernotes.org/ACL2026/medical_nlp/text-attributed_knowledge_graph_enrichment_with_large_language_models_for_medica/)  
 
 ## 一句话总结
 

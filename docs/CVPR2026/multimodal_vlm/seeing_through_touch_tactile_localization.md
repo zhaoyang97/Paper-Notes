@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through Touch: Tactile-Driven Visual Localization of Material Regions
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.11579](https://arxiv.org/abs/2604.11579)  
 **代码**: [https://mm.kaist.ac.kr/projects/SeeingThroughTouch/](https://mm.kaist.ac.kr/projects/SeeingThroughTouch/)  
 **领域**: 多模态VLM  
-**关键词**: 触觉定位, 视觉-触觉对齐, 材质分割, 跨模态学习, 数据集
+**关键词**: 触觉定位, 视觉-触觉对齐, 材质分割, 跨模态学习, 数据集  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/](https://papernotes.org/CVPR2026/multimodal_vlm/seeing_through_touch_tactile_localization/)  
 
 ## 一句话总结
 提出触觉定位任务——给定触觉输入识别图像中具有相同材质属性的区域，通过局部视觉-触觉对齐和材质多样性配对策略学习密集跨模态特征，构建两个新的触觉-材质分割数据集。

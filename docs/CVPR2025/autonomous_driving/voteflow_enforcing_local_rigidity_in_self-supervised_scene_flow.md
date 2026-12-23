@@ -13,13 +13,17 @@ tags:
   - "LiDAR点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoteFlow: Enforcing Local Rigidity in Self-Supervised Scene Flow
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.22328](https://arxiv.org/abs/2503.22328)  
 **代码**: [https://github.com/tudelft-iv/VoteFlow](https://github.com/tudelft-iv/VoteFlow)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 场景流估计, 局部刚性, 投票机制, 自监督学习, LiDAR点云
+**关键词**: 场景流估计, 局部刚性, 投票机制, 自监督学习, LiDAR点云  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/](https://papernotes.org/CVPR2025/autonomous_driving/voteflow_enforcing_local_rigidity_in_self-supervised_scene_flow/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "SKIP] token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Slow Thinking Faster: Compressing LLM Chain-of-Thought via Step Entropy
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/staymylove/COT_Compresstion_via_Step_entropy](https://github.com/staymylove/COT_Compresstion_via_Step_entropy)  
 **领域**: LLM 推理 / 高效推理  
 **关键词**: Chain-of-Thought 压缩, 步骤熵, 过度思考, GRPO, [SKIP] token  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/](https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/)  
 
 ## 一句话总结
 本文提出用"步骤熵"（step entropy）量化 CoT 中每一步推理的信息贡献，发现剪掉 80% 最低熵的步骤几乎不损精度，并设计 SFT+GRPO 两阶段训练让模型在推理时自主插入 [SKIP] token，token 量降低 16–57% 而精度持平甚至提升。

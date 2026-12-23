@@ -13,13 +13,17 @@ tags:
   - "Pythia"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Analysis of Shared Syntactic Mechanisms in Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22166](https://arxiv.org/abs/2604.22166)  
 **代码**: https://github.com/ynklab/shared_syntactic_mechanism (有)  
 **领域**: 可解释性 / 语言学 / 因果分析 / Mechanistic Interpretability  
-**关键词**: Activation Patching、DAS、Filler-Gap Dependency、NPI、Pythia
+**关键词**: Activation Patching、DAS、Filler-Gap Dependency、NPI、Pythia  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/](https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/)  
 
 ## 一句话总结
 论文用 activation patching 在 attention head 粒度上证明：Pythia/Gemma 处理英文 filler-gap 依赖（FGD）时七大构式共享同一套早-中层 3 个 attention head 的机制，把这几个 head 的激活×1.5 还能在 BLiMP 上多对一批题；而负极性项（NPI）授权没有这种统一机制，且训练阶段更易学到的"DAS 方向"在 OOD 上完全失效，说明无监督的 patching 比有监督的 DAS 更可信。

@@ -14,13 +14,17 @@ tags:
   - "梯度提升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smooth Calibration Error: Uniform Convergence and Functional Gradient Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qXVmmj8J0T](https://openreview.net/forum?id=qXVmmj8J0T)  
 **代码**: 附录提供实验源代码（理论为主）  
 **领域**: 学习理论 / 概率校准  
-**关键词**: 校准误差, smooth CE, 一致收敛, 泛函梯度, 梯度提升
+**关键词**: 校准误差, smooth CE, 一致收敛, 泛函梯度, 梯度提升  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/](https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/)  
 
 ## 一句话总结
 本文为 smooth calibration error（光滑校准误差）建立了**有限样本**理论：先证明总体 smooth CE 可被「训练集 smooth CE + 泛化间隙」一致收敛地控制，再证明训练 smooth CE 可被损失的**泛函梯度范数**控制，从而首次为梯度提升树、核提升和两层神经网络同时给出了「校准 + 精度」的可证明保证。

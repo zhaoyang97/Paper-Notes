@@ -13,13 +13,17 @@ tags:
   - "复合似然"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Agentic AI Orchestration Should Be Bayes-Consistent
 
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.00742](https://arxiv.org/abs/2605.00742)  
 **代码**: 无  
 **领域**: Agent / 贝叶斯决策理论 / LLM 编排 / 不确定性量化  
-**关键词**: 贝叶斯控制层, 期望效用, value of information, agent 编排, 复合似然
+**关键词**: 贝叶斯控制层, 期望效用, value of information, agent 编排, 复合似然  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/](https://papernotes.org/ICML2026/llm_agent/position_agentic_ai_orchestration_should_be_bayes-consistent/)  
 
 ## 一句话总结
 这篇 position paper 主张：不要再尝试让 LLM 本身 "Bayesian"（那条路在工程上和理论上都跳不过去），而是把贝叶斯结构搬到 agentic AI 的**编排控制层**——让控制器维护一个低维任务级隐变量的信念，按 Bayes 规则在 agent/工具返回的"消息观测"上更新，并用期望效用或 value-of-information 做路由、停止、升级和预算分配。

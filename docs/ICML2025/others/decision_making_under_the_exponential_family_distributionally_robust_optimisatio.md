@@ -12,13 +12,17 @@ tags:
   - "KL divergence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRO-BAS: Decision Making under the Exponential Family DRO with Bayesian Ambiguity Sets
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2411.16829](https://arxiv.org/abs/2411.16829)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: distributionally robust optimization, exponential family, Bayesian ambiguity sets, decision making, KL divergence
+**关键词**: distributionally robust optimization, exponential family, Bayesian ambiguity sets, decision making, KL divergence  
+**网页版**: [https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/](https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/)  
 
 ## 一句话总结
 提出 DRO-BAS 框架，利用贝叶斯后验信念构建两种后验知情的不确定集（BASPP 和 BASPE），在指数族共轭模型下可化为高效单阶段随机规划，在 Newsvendor 和 Portfolio 问题上 Pareto 支配现有 Bayesian DRO 方法。

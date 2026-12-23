@@ -13,13 +13,17 @@ tags:
   - "meta-evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbGen: Evaluating Large Language Models in Ablation Study Design and Evaluation for Scientific Research
 
 **会议**: ACL 2025  
 **arXiv**: [2507.13300](https://arxiv.org/abs/2507.13300)  
 **代码**: [https://github.com/yale-nlp/AbGen](https://github.com/yale-nlp/AbGen)  
 **领域**: LLM评测  
-**关键词**: ablation study design, scientific research, LLM evaluation, experiment design, meta-evaluation
+**关键词**: ablation study design, scientific research, LLM evaluation, experiment design, meta-evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/](https://papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/)  
 
 ## 一句话总结
 提出 AbGen——首个评估 LLM 设计消融实验能力的基准（1500 条专家标注数据来自 807 篇 NLP 论文），发现最强 LLM (DeepSeek-R1) 与人类专家差距 14.4%，且 LLM-as-Judge 评分与人类评估严重不一致。

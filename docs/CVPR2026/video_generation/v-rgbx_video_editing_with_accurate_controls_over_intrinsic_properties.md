@@ -13,13 +13,17 @@ tags:
   - "重光照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-RGBX: Video Editing with Accurate Controls over Intrinsic Properties
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_V-RGBX_Video_Editing_with_Accurate_Controls_over_Intrinsic_Properties_CVPR_2026_paper.html)  
 **代码**: 项目页 https://aleafy.github.io/vrgbx/ （未见开源代码）  
 **领域**: 视频生成 / 视频编辑 / 扩散模型  
-**关键词**: 内在属性编辑, 逆渲染, 视频扩散, 关键帧传播, 重光照
+**关键词**: 内在属性编辑, 逆渲染, 视频扩散, 关键帧传播, 重光照  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/](https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/)  
 
 ## 一句话总结
 V-RGBX 把视频先逆渲染成 albedo / normal / material / irradiance 等内在通道，再用一个交错式条件注入的视频 DiT 把它们重新合成回 RGB，从而让用户只在稀疏关键帧上改某一种内在属性（如换材质、重打光），就能把这个物理一致的编辑稳定传播到整段视频。

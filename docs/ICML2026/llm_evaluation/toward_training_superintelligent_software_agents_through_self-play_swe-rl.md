@@ -13,13 +13,17 @@ tags:
   - "课程演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Training Superintelligent Software Agents through Self-Play SWE-RL
 
 **会议**: ICML 2026  
 **arXiv**: [2512.18552](https://arxiv.org/abs/2512.18552)  
 **代码**: 无  
 **领域**: LLM Agent / 软件工程 Agent / RL  
-**关键词**: 自博弈, SWE-RL, Bug 注入, 一致性校验, 课程演化
+**关键词**: 自博弈, SWE-RL, Bug 注入, 一致性校验, 课程演化  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/](https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/)  
 
 ## 一句话总结
 本文提出 Self-play SWE-RL (SSR)，让同一个 LLM 在沙箱化代码仓里既扮演"造 bug 的 proposer"又扮演"修 bug 的 solver"，仅以 Docker 镜像为输入、用一致性校验和 solve-rate 作奖励做联合 RL，在 SWE-bench Verified 与 SWE-Bench Pro 上分别自我提升 +10.4 / +7.8 分，并稳定优于使用人类标注 issue + 测试套件的"human-data"基线。

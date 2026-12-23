@@ -13,13 +13,17 @@ tags:
   - "瞬时预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Knowledge Distillation-based Human Trajectory Forecasting
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.22201](https://arxiv.org/abs/2503.22201)  
 **代码**: [https://github.com/Jaewoo97/KDTF](https://github.com/Jaewoo97/KDTF)  
 **领域**: 自动驾驶 / 轨迹预测  
-**关键词**: 行人轨迹预测, 多模态知识蒸馏, 人体姿态, 文本描述, 瞬时预测
+**关键词**: 行人轨迹预测, 多模态知识蒸馏, 人体姿态, 文本描述, 瞬时预测  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/](https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/)  
 
 ## 一句话总结
 本文提出首个用于行人轨迹预测的多模态知识蒸馏框架——用轨迹+人体姿态+文本描述训练全模态教师模型，将其知识蒸馏到仅用轨迹或轨迹+姿态的学生模型，在JRDB/SIT/ETH-UCY三个数据集上最高提升约13%预测精度。

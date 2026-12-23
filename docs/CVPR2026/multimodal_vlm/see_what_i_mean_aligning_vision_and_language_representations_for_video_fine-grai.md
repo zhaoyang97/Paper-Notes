@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See What I Mean: Aligning Vision and Language Representations for Video Fine-grained Object Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_See_What_I_Mean_Aligning_Vision_and_Language_Representations_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/HumanMLLM/SWIM  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 视频细粒度理解, 视觉语言对齐, 跨注意力监督, 指代理解, MLLM
+**关键词**: 视频细粒度理解, 视觉语言对齐, 跨注意力监督, 指代理解, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/](https://papernotes.org/CVPR2026/multimodal_vlm/see_what_i_mean_aligning_vision_and_language_representations_for_video_fine-grai/)  
 
 ## 一句话总结
 SWIM 是一种训练策略：只在训练阶段用对象掩码去监督 MLLM 中「对象名词 token → 视觉 token」的跨注意力，让模型学会从纯文本提示里精确定位用户指定物体，推理时不再需要任何点 / 框 / 掩码等视觉提示，在视频细粒度理解 benchmark 上反超依赖视觉提示的专家模型。

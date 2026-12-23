@@ -13,12 +13,16 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing the Rapid Generalization of SFT via the Perspective of Attention Head Activation Patterns
 
 **会议**: ACL 2025  
 **arXiv**: [2409.15820](https://arxiv.org/abs/2409.15820)  
 **领域**: LLM / 微调机制分析  
-**关键词**: 监督微调, 注意力头激活模式, 快速泛化, 复杂任务分解, 参数高效
+**关键词**: 监督微调, 注意力头激活模式, 快速泛化, 复杂任务分解, 参数高效  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/](https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/)  
 
 ## 一句话总结
 本文通过基于梯度的注意力头激活模式分析，揭示了SFT使LLM快速适应下游任务的三个关键机制：选择性激活任务特定的注意力头、复杂任务的激活模式是基础任务的线性组合、少量样本即可显著改变激活模式，并据此提出了利用基础任务数据促进复杂任务学习的实用策略。

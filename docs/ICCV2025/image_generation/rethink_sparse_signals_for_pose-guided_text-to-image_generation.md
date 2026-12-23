@@ -13,13 +13,17 @@ tags:
   - "Spatial Controllable Generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethink Sparse Signals for Pose-guided Text-to-Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.20983](https://arxiv.org/abs/2506.20983)  
 **代码**: [GitHub](https://github.com/) (论文提及 "Codes are available here")  
 **领域**: 图像生成 / 姿态引导生成 / ControlNet  
-**关键词**: Sparse Pose, OpenPose, ControlNet, Keypoint Concept Learning, Spatial Controllable Generation
+**关键词**: Sparse Pose, OpenPose, ControlNet, Keypoint Concept Learning, Spatial Controllable Generation  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/](https://papernotes.org/ICCV2025/image_generation/rethink_sparse_signals_for_pose-guided_text-to-image_generation/)  
 
 ## 一句话总结
 提出 SP-Ctrl（Spatial-Pose ControlNet），通过可学习空间姿态表示（SPR）和关键点概念学习（KCL）两个核心策略，使稀疏信号（OpenPose）在姿态引导文生图任务中达到与稠密信号（深度图、DensePose）相当的姿态对齐精度，同时保留稀疏信号在多样性生成和跨物种泛化上的天然优势。

@@ -13,6 +13,9 @@ tags:
   - "self-tokenization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ByteFlow: Language Modeling through Adaptive Byte Compression without a Tokenizer
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: NLP / tokenizer-free LM（被分到 segmentation 分区）  
 **关键词**: byte-level LM, tokenizer-free, coding rate, hierarchical architecture, self-tokenization  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/](https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/)  
 
 ## 一句话总结
 提出 ByteFlow Net，一种无需分词器的分层字节级语言模型，利用信息论中的编码率(coding rate)自适应地将原始字节流压缩为语义单元，在预训练损失和下游任务上超越 BPE 基线和已有字节级架构。

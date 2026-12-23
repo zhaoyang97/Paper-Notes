@@ -14,6 +14,9 @@ tags:
   - "组件级鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/DeepSota/J-TLAT](https://github.com/DeepSota/J-TLAT)  
 **领域**: 视频理解 / MoE 对抗鲁棒性  
 **关键词**: Video MoE, 对抗攻击, 对抗训练, Lipschitz 约束, 路由器攻击, 组件级鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/](https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/)  
 
 ## 一句话总结
 本文首次系统拆解视频 MoE 的组件级对抗弱点，提出"先把路由器引向最弱专家、再联合扰动路由器与专家"的 J-TLGA 攻击暴露其"阿喀琉斯之踵"，并配套分层对抗训练 J-TLAT 把弱点逐层修补，在保持 60%+ 推理省算量的同时大幅提升鲁棒性。

@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MammAlps: A Multi-view Video Behavior Monitoring Dataset of Wild Mammals in the Swiss Alps
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18223](https://arxiv.org/abs/2503.18223)  
 **代码**: [https://github.com/eceo-epfl/MammAlps](https://github.com/eceo-epfl/MammAlps)  
 **领域**: 图像分割  
-**关键词**: 相机陷阱, 野生动物监测, 多视角视频, 层级行为识别, 多模态
+**关键词**: 相机陷阱, 野生动物监测, 多视角视频, 层级行为识别, 多模态  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/](https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/)  
 
 ## 一句话总结
 本文提出 MammAlps——一个来自瑞士国家公园的多模态多视角野生哺乳动物行为监测数据集（8.5 小时稠密标注，5 个物种，11 种活动 + 19 种动作），以及两个基准任务：多模态物种+层级行为识别（B1）和首个多视角长期事件理解（B2），填补了野生动物视频行为分析在层级行为标注、多模态和多视角方面的空白。

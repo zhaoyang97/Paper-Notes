@@ -13,13 +13,17 @@ tags:
   - "预训练模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Consolidation for Pre-Trained Model-Based Domain-Incremental Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.00911](https://arxiv.org/abs/2410.00911)  
 **代码**: [https://github.com/Estrella-fugaz/CVPR25-Duct](https://github.com/Estrella-fugaz/CVPR25-Duct)  
 **领域**: LLM评测  
-**关键词**: 域增量学习、模型合并、分类器校准、任务向量、预训练模型
+**关键词**: 域增量学习、模型合并、分类器校准、任务向量、预训练模型  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/](https://papernotes.org/CVPR2025/llm_safety/dual_consolidation_for_pre-trained_model-based_domain-incremental_learning/)  
 
 ## 一句话总结
 提出Duct方法，通过表征合并（累加任务向量构建统一嵌入空间）和分类器合并（利用类别语义信息通过最优传输估计旧域分类器权重），在预训练模型基础上实现无样本存储的域增量学习，在四个基准上以1~7%的优势超越SOTA。

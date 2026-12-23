@@ -13,13 +13,17 @@ tags:
   - "社交博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Impasse: Dual-Scale Evolutionary Policy Training for Social Language Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2605.08721](https://arxiv.org/abs/2605.08721)  
 **代码**: 待确认  
 **领域**: 强化学习 / 自博弈 RLVR / 社交语言 agent  
-**关键词**: self-play RLVR、evolution impasse、dual-timescale baseline、asymmetric advantage、社交博弈
+**关键词**: self-play RLVR、evolution impasse、dual-timescale baseline、asymmetric advantage、社交博弈  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/](https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/)  
 
 ## 一句话总结
 针对自博弈 RLVR 在开放式社交语言博弈（谈判 / 不许说 / 两美元分配）中出现的"进化僵局"——agent 行为同质化导致比赛结果分布退化为确定性、梯度信号消失——本文提出 DEPT 用 fast/slow 双时间尺度 EMA baseline 检测 stagnation，再用 asymmetric advantage reshaping 抑制 dominant outcome、放大 rare trajectory，在 Qwen3-4B/8B-Base 上把谈判任务胜率从 16-20% 拉到 32%，并在 OOD 数学/推理 benchmark 上同步受益。

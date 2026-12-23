@@ -13,6 +13,9 @@ tags:
   - "声源定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hear you are: Teaching LLMs Spatial Reasoning with Vision and Spatial Sound
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（作者称将开源数据集与训练代码）  
 **领域**: 多模态VLM  
 **关键词**: 空间推理、双耳空间音频、音视频问答、多模态LLM、声源定位  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/](https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/)  
 
 ## 一句话总结
 论文提出"音视频空间推理"任务，用 SoundSpaces 2.0 仿真合成了含双耳音频 + 360° 全景图的百万级问答数据集 Hear You Are QA，并训练一个把双耳空间音频编码器、全景视觉编码器接到 Qwen2-7B 上的多模态大模型 Hear You Are LLM；在"声音与视觉物体语义不匹配""多个同类物体需靠方位区分"等只能靠空间线索解决的场景上，显著超过只用单声道音频的基线。

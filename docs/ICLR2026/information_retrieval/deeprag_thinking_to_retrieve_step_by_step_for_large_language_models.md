@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepRAG: Thinking to Retrieve Step by Step for Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VI2YaggHIF](https://openreview.net/forum?id=VI2YaggHIF)  
 **代码**: https://github.com/icip-cas/DeepRAG  
 **领域**: 信息检索 / 检索增强生成（RAG） / LLM 推理  
-**关键词**: 自适应检索、检索增强生成、知识边界、马尔可夫决策过程、强化学习
+**关键词**: 自适应检索、检索增强生成、知识边界、马尔可夫决策过程、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/](https://papernotes.org/ICLR2026/information_retrieval/deeprag_thinking_to_retrieve_step_by_step_for_large_language_models/)  
 
 ## 一句话总结
 DeepRAG 把"边推理边检索"建模成一个马尔可夫决策过程（MDP），让 LLM 在逐步拆解问题的同时，对每个子问题自主决定"用自己脑子里的知识答 还是 去外部检索"，通过二叉树搜索合成数据 + 模仿学习 + 校准训练三步走，在五个 QA 数据集上把答案准确率相对提升 25.41%，同时显著降低检索次数。

@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IEBGL:An Interpretability-Enhanced Brain Graph Learning Framework with LLM-Instructed Topology and Literature-Augmented Semantics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_IEBGLAn_Interpretability-Enhanced_Brain_Graph_Learning_Framework_with_LLM-Instructed_Topology_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/CxImgLab/IEBGL  
 **领域**: 医学图像 / 脑网络 / 图神经网络  
-**关键词**: 脑图学习, rs-fMRI, 大语言模型, 文献增强, 可解释性
+**关键词**: 脑图学习, rs-fMRI, 大语言模型, 文献增强, 可解释性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/](https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/)  
 
 ## 一句话总结
 IEBGL 把"大模型推理"和"生物医学文献语义"两路外部知识注入 rs-fMRI 脑图：用 LLM 重构脑区连接拓扑、用文献嵌入增强脑区节点特征，再交给图-双向 Mamba 网络做抑郁症 / 自闭症诊断，在准确率提升的同时还能把异常脑区和相关文献对应起来，给出可解释的诊断依据。

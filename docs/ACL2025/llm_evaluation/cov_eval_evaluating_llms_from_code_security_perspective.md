@@ -13,13 +13,17 @@ tags:
   - "多任务基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoV-Eval: Can You Really Trust Code Copilots? Evaluating Large Language Models from a Code Security Perspective
 
 **会议**: ACL 2025  
 **arXiv**: [2505.10494](https://arxiv.org/abs/2505.10494)  
 **代码**: [https://github.com/MurrayTom/CoV-Eval](https://github.com/MurrayTom/CoV-Eval)  
 **领域**: LLM评测  
-**关键词**: 代码安全, 漏洞评估, LLM代码生成, 自动化评估, 多任务基准
+**关键词**: 代码安全, 漏洞评估, LLM代码生成, 自动化评估, 多任务基准  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/](https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/)  
 
 ## 一句话总结
 

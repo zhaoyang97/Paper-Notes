@@ -12,13 +12,17 @@ tags:
   - "农业保险"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Vision-Guided Crop Yield Estimation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12999](https://arxiv.org/abs/2511.12999)  
 **代码**: [https://github.com/medhanieirgau/scalable-vision-guided-crop-yield-estimation](https://github.com/medhanieirgau/scalable-vision-guided-crop-yield-estimation)  
 **领域**: 农业AI / 计算机视觉应用  
-**关键词**: 作物产量估计, 预测驱动推断, 计算机视觉, 不确定性量化, 农业保险
+**关键词**: 作物产量估计, 预测驱动推断, 计算机视觉, 不确定性量化, 农业保险  
+**网页版**: [https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/](https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/)  
 
 ## 一句话总结
 

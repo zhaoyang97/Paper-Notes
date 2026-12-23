@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Texvent: Asynchronous Event Data Simulation via Text Prompt
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Texvent_Asynchronous_Event_Data_Simulation_via_Text_Prompt_CVPR_2026_paper.html)  
 **代码**: https://github.com/rfww/texvent  
 **领域**: 图像生成 / 事件相机仿真  
-**关键词**: 事件相机, 文本到事件仿真, 免训练, 帧插值, 多模态大模型
+**关键词**: 事件相机, 文本到事件仿真, 免训练, 帧插值, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/](https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/)  
 
 ## 一句话总结
 Texvent 用文本提示直接生成异步事件相机数据——先用多模态大模型（如 Cosmos）把文本渲染成视频，再用一个全新的免训练物理仿真器把视频转成事件流，靠「亮度感知插帧 + 平衡对数强度对比 + 亮度缓存」三招同时拿到比级联式 baseline 高一截的保真度和接近最快的速度。

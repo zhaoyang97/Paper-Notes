@@ -13,13 +13,17 @@ tags:
   - "跨站点泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolySkill: Learning Generalizable Skills through Polymorphic Abstraction for Continual Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KdEsujyiSV](https://openreview.net/forum?id=KdEsujyiSV)  
 **代码**: https://github.com/simonucl/PolySkill  
 **领域**: Agent  
-**关键词**: Web 智能体, 技能归纳, 持续学习, 多态抽象, 跨站点泛化
+**关键词**: Web 智能体, 技能归纳, 持续学习, 多态抽象, 跨站点泛化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/](https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/)  
 
 ## 一句话总结
 PolySkill 把软件工程里的「多态」搬进 Web 智能体的技能学习：用一个抽象领域类定义「该做什么」（如 `search_product`），各网站只填「具体怎么做」的子类实现，从而让学到的技能能跨网站复用——在已见网站上技能复用率提升 1.7 倍，在未见网站上成功率最高提升 13.9%、步数减少 20% 以上，同时缓解持续学习中的灾难性遗忘。

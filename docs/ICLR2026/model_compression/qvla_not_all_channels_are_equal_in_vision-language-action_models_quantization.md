@@ -13,13 +13,17 @@ tags:
   - "贪心降位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TpL2nXanru](https://openreview.net/forum?id=TpL2nXanru)  
 **代码**: https://github.com/AutoLab-SAI-SJTU/QVLA  
 **领域**: 模型压缩 / VLA / 机器人  
-**关键词**: VLA 量化, 通道级混合精度, 动作空间敏感度, 量化+剪枝统一, 贪心降位
+**关键词**: VLA 量化, 通道级混合精度, 动作空间敏感度, 量化+剪枝统一, 贪心降位  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/](https://papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/)  
 
 ## 一句话总结
 QVLA 指出把 LLM 的「统一位宽量化」直接搬到 VLA 模型上会因动作误差累积而崩溃，于是提出以**动作空间敏感度**为指针、给每个权重通道单独分配 $\{0,2,4,8,16\}$ 位（0 位即剪枝）的细粒度量化框架，在 LIBERO 上让 OpenVLA-OFT 只用 29.2% 显存就保住 98.9% 的成功率并提速 1.49×。

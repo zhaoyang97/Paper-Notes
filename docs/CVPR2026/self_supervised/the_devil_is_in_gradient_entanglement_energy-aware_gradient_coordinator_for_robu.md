@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_The_Devil_Is_in_Gradient_Entanglement_Energy-Aware_Gradient_Coordinator_for_CVPR_2026_paper.html)  
 **代码**: https://haiyangzheng.github.io/EAGC  
 **领域**: 广义类别发现 / 自监督表示学习  
-**关键词**: 广义类别发现, 梯度纠缠, 梯度投影, Conceptor 子空间, 即插即用
+**关键词**: 广义类别发现, 梯度纠缠, 梯度投影, Conceptor 子空间, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/](https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/)  
 
 ## 一句话总结
 本文发现广义类别发现（GCD）里监督与无监督目标共享一套参数会产生「梯度纠缠」——无监督梯度污染监督方向、监督梯度又把新类表征拽进旧类子空间，于是提出即插即用的 EAGC：用一个纯监督参考模型把有标签样本的梯度锚住（AGA），同时把无标签梯度按能量自适应地软投影出旧类子空间（EEP），在四个 GCD baseline、五个数据集上平均把 All ACC 提升 3.2%、New ACC 提升 4.3%。

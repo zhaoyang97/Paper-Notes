@@ -13,6 +13,9 @@ tags:
   - "核方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Independence Test for Linear Non-Gaussian Data and Applications in Causal Discovery
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂无公开代码  
 **领域**: 因果推断 / 因果发现  
 **关键词**: 线性非高斯模型, 独立性检验, LiNGAM, 条件矩, 核方法  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/](https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/)  
 
 ## 一句话总结
 本文证明在线性非高斯混合模型中，只要条件均值和条件方差都为常数就足以推出独立性，并据此提出对一阶、二阶条件矩同时敏感的核独立性检验 LiNGIC，在合成数据和 Direct-LiNGAM 因果发现中比通用 HSIC 等检验有更高统计功效。

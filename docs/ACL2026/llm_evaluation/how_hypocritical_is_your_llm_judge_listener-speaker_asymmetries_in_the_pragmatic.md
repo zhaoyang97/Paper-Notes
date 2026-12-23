@@ -13,13 +13,17 @@ tags:
   - "演绎推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Hypocritical Is Your LLM Judge? Listener–Speaker Asymmetries in the Pragmatic Competence of Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.15873](https://arxiv.org/abs/2604.15873)  
 **代码**: 无  
 **领域**: 语音处理 / 语用学评估  
-**关键词**: 语用能力, 听者-说者不对称, LLM评判者, 虚假预设, 演绎推理
+**关键词**: 语用能力, 听者-说者不对称, LLM评判者, 虚假预设, 演绎推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/](https://papernotes.org/ACL2026/llm_evaluation/how_hypocritical_is_your_llm_judge_listener-speaker_asymmetries_in_the_pragmatic/)  
 
 ## 一句话总结
 

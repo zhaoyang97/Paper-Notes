@@ -13,13 +13,17 @@ tags:
   - "视觉反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See Further, Think Deeper: Advancing VLM's Reasoning Ability with Low-level Visual Cues and Reflection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_See_Further_Think_Deeper_Advancing_VLMs_Reasoning_Ability_with_Low-level_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 强化学习, 多模态思维链, 低层视觉工具, 视觉反思
+**关键词**: 视觉语言模型, 强化学习, 多模态思维链, 低层视觉工具, 视觉反思  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/](https://papernotes.org/CVPR2026/vlm_reasoning/see_further_think_deeper_advancing_vlms_reasoning_ability_with_low-level_visual_/)  
 
 ## 一句话总结
 ForeSight 给 VLM 配上一套低层视觉工具（Canny / 缩放 / 调色）和一个基于掩码的视觉反思机制，用 GRPO 强化学习让 7B 模型在推理时自主决定"何时调工具、要不要推翻初稿答案"，在自建的 Odd-One-Out 显著性定位基准 CG-SalBench 上把 IoU 从 32.56% 拉到 62.24%，逼近 72B 模型。

@@ -13,13 +13,17 @@ tags:
   - "实时规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionDrive: Truncated Diffusion Model for End-to-End Autonomous Driving
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15139](https://arxiv.org/abs/2411.15139)  
 **代码**: [hustvl/DiffusionDrive](https://github.com/hustvl/DiffusionDrive)  
 **领域**: 自动驾驶  
-**关键词**: 扩散模型, 端到端自动驾驶, 多模态轨迹规划, 截断扩散策略, 实时规划
+**关键词**: 扩散模型, 端到端自动驾驶, 多模态轨迹规划, 截断扩散策略, 实时规划  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 本文提出DiffusionDrive，通过截断扩散策略（将去噪步骤从20步减少到2步）和级联扩散解码器，首次将扩散模型成功应用于端到端自动驾驶的实时多模态轨迹规划，在NAVSIM数据集上以88.1 PDMS刷新记录，同时保持45 FPS的实时速度。

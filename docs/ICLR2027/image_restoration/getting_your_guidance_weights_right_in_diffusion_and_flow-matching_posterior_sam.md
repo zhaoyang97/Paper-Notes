@@ -13,13 +13,17 @@ tags:
   - "引导权重校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.03503](https://arxiv.org/abs/2610.03503)  
 **OpenReview**: [https://openreview.net/forum?id=eD7cww8QVc](https://openreview.net/forum?id=eD7cww8QVc)  
 **领域**: 图像恢复  
-**关键词**: 扩散模型, 流匹配, 后验采样, 逆问题, 引导权重校准
+**关键词**: 扩散模型, 流匹配, 后验采样, 逆问题, 引导权重校准  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/](https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/)  
 
 ## 一句话总结
 本文提出了一种离线贪心引导权重校准策略 SIMCA，将免训练扩散模型与流匹配逆问题求解中每步的先验与观测引导权重优化归约为 $2\times 2$ 线性最小二乘问题，仅需单个小批量轨迹即可显著超越现有 SOTA 方法，并支持扩散采样步数从 1000 步降至 50 步而不明显掉点。

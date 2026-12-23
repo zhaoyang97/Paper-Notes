@@ -13,6 +13,9 @@ tags:
   - "观测分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery via Quantile Partial Effect
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 因果发现 / 因果推断  
 **关键词**: 分位数偏效应, 双变量因果发现, Fisher 信息, 因果排序, 观测分布  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/)  
 
 ## 一句话总结
 这篇论文把条件分位数回归里的 Quantile Partial Effect（QPE）作为观测分布的形状统计量，用有限基函数张成假设给出双变量因果方向可识别性，并进一步把 QPE 与 score function / Fisher 信息联系起来，得到一个用于多变量因果排序的高效非参数算法 FICO。

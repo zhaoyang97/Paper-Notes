@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing Channel-Patch Dependencies in Time Series Forecasting with Graph Spectral Decomposition
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.13702](https://arxiv.org/abs/2603.13702)  
 **代码**: [GitHub](https://github.com/Clearloveyuan/xCPD)  
 **领域**: 时间序列预测  
-**关键词**: 通道依赖, 图谱分解, 频率感知, MoE路由, 即插即用
+**关键词**: 通道依赖, 图谱分解, 频率感知, MoE路由, 即插即用  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/](https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/)  
 
 ## 一句话总结
 

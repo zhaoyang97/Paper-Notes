@@ -13,13 +13,17 @@ tags:
   - "虚拟 Zoom-in"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ActiveVLA_Injecting_Active_Perception_into_Vision-Language-Action_Models_for_Precise_3D_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ZhenyangLiu.github.io/ActiveVLA)（未见开源仓库）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、主动感知、3D 操作、视角选择、虚拟 Zoom-in
+**关键词**: VLA、主动感知、3D 操作、视角选择、虚拟 Zoom-in  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/](https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/)  
 
 ## 一句话总结
 ActiveVLA 给 3D 视觉-语言-动作（VLA）模型加上「主动感知」：先用多视角正交投影+热图定位 3D 关键区域，再围绕该区域主动挑选最优虚拟相机视角、并对关键区做虚拟 Zoom-in 提分辨率，从而在遮挡和精细操作场景下显著提升成功率（RLBench 平均 91.8%）。

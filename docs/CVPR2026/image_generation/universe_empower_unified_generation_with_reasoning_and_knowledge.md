@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVerse: Empower Unified Generation with Reasoning and Knowledge
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_UniVerse_Empower_Unified_Generation_with_Reasoning_and_Knowledge_CVPR_2026_paper.html)  
 **代码**: https://github.com/KaiyueSun98/UniVerse  
 **领域**: 图像生成  
-**关键词**: 统一多模态模型, 文生图, 推理增强, 思维链, 数据集
+**关键词**: 统一多模态模型, 文生图, 推理增强, 思维链, 数据集  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/](https://papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/)  
 
 ## 一句话总结
 针对统一多模态模型「能看懂复杂提示却画不对」的痛点，本文构造了一个 120k 规模、由「隐式提示→推理链→显式提示」三元组配真值图像组成的数据集 UniVerse，并提出 CoT 注入训练把推理过程显式接进生成链路，让 Bagel 在 WISE / R2I-Bench 上的推理与知识类生成显著且一致地提升。

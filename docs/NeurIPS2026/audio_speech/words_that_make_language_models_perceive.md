@@ -13,6 +13,9 @@ tags:
   - "符号接地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Words That Make Language Models Perceive
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sophicle/sensory](https://github.com/sophicle/sensory)  
 **领域**: 语音与音频处理  
 **关键词**: 感官提示词, 生成式表征, 相互kNN对齐, 跨模态表征几何, 符号接地  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/](https://papernotes.org/NeurIPS2026/audio_speech/words_that_make_language_models_perceive/)  
 
 ## 一句话总结
 通过在提示词中加入轻量级感官引导词（如“see”或“hear”）并提取自回归生成过程的隐藏状态均值，纯文本训练的大语言模型能够在无需任何多模态微调的情况下，将其内部表征几何显著对齐到专用视觉（DINOv2）与音频（BEATs）编码器。

@@ -13,13 +13,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ⊘ Source Models Leak What They Shouldn't ↛: Unlearning Zero-Shot Transfer in Domain Adaptation Through Adversarial Optimization
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08238](https://arxiv.org/abs/2604.08238)  
 **代码**: [https://github.com/D-Arnav/SCADA](https://github.com/D-Arnav/SCADA)  
 **领域**: 机器遗忘 / 域自适应 / 隐私保护  
-**关键词**: 机器遗忘, 源域隐私泄漏, 无源域自适应, 对抗优化, 零样本迁移
+**关键词**: 机器遗忘, 源域隐私泄漏, 无源域自适应, 对抗优化, 零样本迁移  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/](https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/)  
 
 ## 一句话总结
 

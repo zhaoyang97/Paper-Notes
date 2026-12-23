@@ -13,13 +13,17 @@ tags:
   - "推测编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QiMeng-PRepair: Precise Code Repair via Edit-Aware Reward Optimization
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05963](https://arxiv.org/abs/2604.05963)  
 **代码**: [GitHub](https://github.com/...)  
 **领域**: 代码智能 / 程序修复  
-**关键词**: 精确代码修复, 过度编辑, 编辑感知奖励, GRPO, 推测编辑
+**关键词**: 精确代码修复, 过度编辑, 编辑感知奖励, GRPO, 推测编辑  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/](https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/)  
 
 ## 一句话总结
 

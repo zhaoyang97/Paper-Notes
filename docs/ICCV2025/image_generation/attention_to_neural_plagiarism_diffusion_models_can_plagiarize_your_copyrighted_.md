@@ -13,13 +13,17 @@ tags:
   - "注意力扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!
 
 **会议**: ICCV 2025  
 **arXiv**: [2603.00150](https://arxiv.org/abs/2603.00150)  
 **代码**: [https://github.com/zzzucf/Neural-Plagiarism](https://github.com/zzzucf/Neural-Plagiarism)  
 **领域**: 图像生成  
-**关键词**: 神经抄袭, 扩散模型, 版权保护, 水印去除, 注意力扰动
+**关键词**: 神经抄袭, 扩散模型, 版权保护, 水印去除, 注意力扰动  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/](https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/)  
 
 ## 一句话总结
 揭示"神经抄袭"威胁——扩散模型可轻松复制受版权保护的图像（包括受水印保护的图像），提出基于"锚点与垫片"的通用攻击框架，通过在交叉注意力机制中搜索扰动实现从粗到细的语义修改，绕过从可见商标到隐形水印的各类版权保护。

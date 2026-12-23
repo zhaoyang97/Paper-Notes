@@ -13,6 +13,9 @@ tags:
   - "异常感知注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aligned and Anomaly-Aware Reconstruction for 3D Anomaly Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D异常检测, 点云重建, 扩散模型, 几何对齐噪声, 异常感知注意力  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/](https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/)  
 
 ## 一句话总结
 AARD 把扩散式点云异常检测的两处短板（随机噪声破坏几何、统一参考模糊细节）分别用"让噪声对齐顶点法向的几何矫正"和"给异常区配正常参考、给正常区配输入参考的异常感知 Transformer"解决，在 Real3D-AD（O-AUROC 0.82）和 Anomaly-ShapeNet（O-AUROC 0.93）上刷新 SOTA。

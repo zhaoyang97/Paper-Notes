@@ -13,6 +13,9 @@ tags:
   - "GRPO强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveVLN: Towards Mapless Vision-and-Language Navigation in Autonomous Driving
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 自动驾驶 / 视觉语言导航(VLN)  
 **关键词**: 无图驾驶, 视觉语言导航, 闭环仿真, 候选轨迹选择, GRPO强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/)  
 
 ## 一句话总结
 DriveVLN 把"视觉语言导航"搬到自动驾驶里：在没有高精地图、只给一句"去出口/去充电桩"这类目的地级指令的情况下，让车靠视觉线索和历史决策自己找路；作者基于 CARLA 重建 200 个真实场景做闭环 benchmark，并用"规划模块出候选轨迹 + VLM 选轨迹 + 两阶段训练(SFT→GRPO 强化)"搭了个 baseline，Driving Score 0.67 超过 Seed-1.6 和 GPT-5。

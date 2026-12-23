@@ -13,6 +13,9 @@ tags:
   - "tokenization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BuildingGPT: Auto-Regressive Building Wireframe Reconstruction Model with Reinforcement Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/3dv-casia/BuildingGPT/  
 **领域**: 其他  
 **关键词**: 建筑线框重建, 自回归生成, 点云, DPO, tokenization  
+**网页版**: [https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/](https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/)  
 
 ## 一句话总结
 BuildingGPT 把"从点云重建建筑线框"重新表述成一个序列生成问题：先用一套分层 tokenization 把线框按"地基→墙→屋顶"的顺序编码成离散 token，再用点云条件的自回归 Transformer 逐 token 生成，最后用一个基于自定义偏好分数（PSF）的 DPO 后训练对齐人类对几何精度与拓扑正确性的偏好，在大规模 MunichWF 数据集上全面超过检测式和扩散式 SOTA。

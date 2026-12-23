@@ -13,13 +13,17 @@ tags:
   - "绝对可解释指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhanced Generative Model Evaluation with Clipped Density and Coverage
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cwOSdyuNh6](https://openreview.net/forum?id=cwOSdyuNh6)  
 **代码**: https://github.com/nicolassalvy/ClippedDensityCoverage  
 **领域**: 生成模型评估 / 图像生成  
-**关键词**: 生成模型评估、保真度、覆盖度、离群点鲁棒性、绝对可解释指标
+**关键词**: 生成模型评估、保真度、覆盖度、离群点鲁棒性、绝对可解释指标  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/](https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/)  
 
 ## 一句话总结
 本文提出 Clipped Density 和 Clipped Coverage 两个生成模型评估指标，通过截断单样本贡献、限制异常近邻球半径并做线性校准，让 fidelity 与 coverage 分数既抗离群点干扰，又能解释为“等价好样本比例”。

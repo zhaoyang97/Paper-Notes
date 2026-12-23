@@ -13,13 +13,17 @@ tags:
   - "Deepfake Detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeformTrace: A Deformable State Space Model with Relay Tokens for Temporal Forgery Localization
 
 **会议**: AAAI2026  
 **arXiv**: [2603.04882](https://arxiv.org/abs/2603.04882)  
 **代码**: 待确认  
 **领域**: 音频语音  
-**关键词**: Temporal Forgery Localization, State Space Model, Deformable Mechanism, Relay Token, Deepfake Detection
+**关键词**: Temporal Forgery Localization, State Space Model, Deformable Mechanism, Relay Token, Deepfake Detection  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/](https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/)  
 
 ## 一句话总结
 提出 DeformTrace，将可变形动态感受野和中继令牌机制引入状态空间模型，结合 Transformer 的全局建模与 SSM 的高效推理，实现时序伪造定位的 SOTA 精度与显著效率提升。

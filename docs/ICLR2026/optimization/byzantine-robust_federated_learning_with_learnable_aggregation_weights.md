@@ -14,6 +14,9 @@ tags:
   - "数据异质性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Byzantine-Robust Federated Learning with Learnable Aggregation Weights
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 联邦学习, 拜占庭鲁棒, 自适应聚合权重, 交替最小化, 收敛分析, 数据异质性  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/](https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/)  
 
 ## 一句话总结
 把"检测并剔除恶意客户端"这件离散决策改写成对聚合权重 $w$ 的连续优化，并与全局模型 $\theta$ 联合求解，得到一个既能压制拜占庭客户端、又能在数据异质场景下自适应重加权诚实客户端的联邦学习框架 FedLAW，且带有可证明的鲁棒性与收敛保证。

@@ -13,13 +13,17 @@ tags:
   - "特征选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Network Automatic Relevance Determination
 
 **会议**: ICML2025  
 **arXiv**: [2506.12352](https://arxiv.org/abs/2506.12352)  
 **代码**: 未公开  
 **领域**: 稀疏贝叶斯学习 / 特征选择 / 多输出回归  
-**关键词**: ARD, 稀疏贝叶斯, 精度矩阵估计, Graphical Lasso, 多输出回归, 特征选择
+**关键词**: ARD, 稀疏贝叶斯, 精度矩阵估计, Graphical Lasso, 多输出回归, 特征选择  
+**网页版**: [https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/](https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/)  
 
 ## 一句话总结
 将自动相关性确定（ARD）从单输出扩展到多输出回归场景，提出 NARD 框架联合估计稀疏回归系数和输出精度矩阵，并设计 Sequential/Surrogate/Hybrid 三种加速算法将复杂度从 $\mathcal{O}(d^3)$ 降至 $\mathcal{O}(p^2)$。

@@ -14,13 +14,17 @@ tags:
   - "神经坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Conformal Prediction via Class Similarity
 
 **会议**: ICML2026  
 **arXiv**: [2511.19359](https://arxiv.org/abs/2511.19359)  
 **代码**: 论文未给出公开仓库链接  
 **领域**: 学习理论 / 不确定性量化 / 共形预测  
-**关键词**: 共形预测, 预测集大小, 类相似度, 覆盖保证, 神经坍缩
+**关键词**: 共形预测, 预测集大小, 类相似度, 覆盖保证, 神经坍缩  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/](https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/)  
 
 ## 一句话总结
 本文给任意共形预测（CP）打分函数加一个"出组惩罚"项，惩罚那些与 top-1 预测类不同语义组的候选标签；理论证明该惩罚在保持覆盖率的前提下既能减少预测集里的语义组数、又能**意外地缩小平均预测集大小**，并进一步提出一个无需人工语义划分、直接用模型特征构造类相似度矩阵的自适应变体。

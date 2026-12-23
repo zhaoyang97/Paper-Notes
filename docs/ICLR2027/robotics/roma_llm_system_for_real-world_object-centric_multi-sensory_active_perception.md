@@ -13,6 +13,9 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROMA: LLM System for Real-World Object-Centric Multi-Sensory Active Perception
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ha1E1bva10](https://openreview.net/forum?id=ha1E1bva10)  
 **代码**: [https://github.com/GeWu-Lab/ROMA](https://github.com/GeWu-Lab/ROMA)  
 **领域**: 机器人/具身智能  
-**关键词**: 主动感知, 多感官融合, 具身智能, 物理交互, 多模态大语言模型
+**关键词**: 主动感知, 多感官融合, 具身智能, 物理交互, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/](https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/)  
 
 ## 一句话总结
 本文提出面向真实世界物体中心多感官主动感知的 LLM 系统 ROMA，并构建涵盖近 2,000 个物体与 6 种原子交互的数据集 ROMI-2K 和评测基准 ROMA Bench，使 7B 规模的 ROMA-7B 在离线基准达到 72.9%（超过 GPT-6 Astra 的 72.3%）、真机多链任务达到 64.7% 的准确率。

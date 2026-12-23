@@ -13,6 +13,9 @@ tags:
   - "场景表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **作者**: Jianzhe Gao, Rui Liu, Wenguan Wang（浙江大学）  
 **领域**: 机器人  
 **关键词**: 3D Gaussian Splatting, Vision-Language Navigation, 开放词汇语义分组, 多层级动作预测, 场景表示  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/](https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/)  
 
 ## 一句话总结
 

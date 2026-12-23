@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rel-Zero: Harnessing Patch-Pair Invariance for Robust Zero-Watermarking Against AI Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17531](https://arxiv.org/abs/2603.17531)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 零水印, 图像编辑鲁棒性, patch关系不变性, 内容认证, 扩散模型
+**关键词**: 零水印, 图像编辑鲁棒性, patch关系不变性, 内容认证, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/](https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/)  
 
 ## 一句话总结
 本文发现图像patch对之间的关系距离在AI编辑后保持不变，并利用该不变性构建了一种零水印框架Rel-Zero，无需修改原图即可实现对多种生成式编辑的鲁棒内容认证。

@@ -13,6 +13,9 @@ tags:
   - "可扩展对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Large Language Models with Implicit Preferences from User-Generated Content
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://zhaoxuan.info/PUGC.github.io/](https://zhaoxuan.info/PUGC.github.io/)  
 **领域**: LLM/NLP  
 **关键词**: LLM对齐, 隐式偏好, 用户生成内容, DPO, 可扩展对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/](https://papernotes.org/ACL2025/llm_nlp/pugc_align_implicit_pref_ugc/)  
 
 ## 一句话总结
 提出 PUGC 框架，利用非标注用户生成内容（UGC）中的隐式人类偏好来生成偏好数据——将 UGC 转化为查询+参考文本，以此评分模型生成的响应，用 DPO 实现可扩展的领域特定对齐，在 Alpaca Eval 2 上基于 Mistral-7B 达到 35.93% 长度控制胜率 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "Reference-guided Generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageRAG: Dynamic Image Retrieval for Reference-Guided Image Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/主页**: [https://rotem-shalev.github.io/ImageRAG](https://rotem-shalev.github.io/ImageRAG)  
 **领域**: 图像生成 / 检索增强生成 (RAG)  
 **关键词**: Retrieval-Augmented Generation, Rare Concept Generation, Vision-Language Model, Training-free, Reference-guided Generation  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/](https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/)  
 
 ## 一句话总结
 ImageRAG 把 LLM 里的 RAG 思路搬到图像生成：先让 T2I 模型生成初稿，再用 VLM 的引导式思维链找出"画错/画不出"的概念，按需检索参考图喂回模型，全程无需任何额外训练就能显著提升稀有、细粒度概念的生成能力。

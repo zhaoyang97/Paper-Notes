@@ -13,13 +13,17 @@ tags:
   - "IoU 阈值调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLoc-R1: Performance-Aware Curriculum Reward Scheduling for GRPO-Based Medical Visual Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MedLoc-R1_Performance-Aware_Curriculum_Reward_Scheduling_for_GRPO-Based_Medical_Visual_Grounding_CVPR_2026_paper.html)  
 **代码**: https://github.com/MembrAI/MedLoc-R1  
 **领域**: 医学图像 / 强化学习 / 视觉定位  
-**关键词**: 医学视觉定位、GRPO、奖励稀疏、课程学习、IoU 阈值调度
+**关键词**: 医学视觉定位、GRPO、奖励稀疏、课程学习、IoU 阈值调度  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/](https://papernotes.org/CVPR2026/medical_imaging/medloc-r1_performance-aware_curriculum_reward_scheduling_for_grpo-based_medical_/)  
 
 ## 一句话总结
 针对 GRPO 直接用于医学视觉定位时「固定 IoU 阈值奖励 → 早期全 0 奖励 → 梯度消失」的稀疏奖励难题，本文提出 MedLoc-R1，用一个滑动窗口性能追踪器 + 多条件更新准则，让 IoU 奖励阈值随模型能力从宽松（密集奖励）逐步收紧到严格（细粒度对齐），不加任何辅助网络就在三个医学定位基准上稳定提升精度与训练稳定性。

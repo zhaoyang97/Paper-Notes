@@ -13,13 +13,17 @@ tags:
   - "边缘检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Exposure Correction
 
 **会议**: ECCV 2024  
 **arXiv**: [2507.17252](https://arxiv.org/abs/2507.17252)  
 **代码**: [https://github.com/BeyondHeaven/uec_code](https://github.com/BeyondHeaven/uec_code)  
 **领域**: 图像恢复  
-**关键词**: 无监督曝光校正, 辐射测量建模, 像素级色彩变换, 多曝光序列, 边缘检测
+**关键词**: 无监督曝光校正, 辐射测量建模, 像素级色彩变换, 多曝光序列, 边缘检测  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/](https://papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/)  
 
 ## 一句话总结
 

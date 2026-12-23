@@ -14,13 +14,17 @@ tags:
   - "强不变原理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Asymptotic Theory for Q-Learning with LD2Z Learning Rate and Its Generalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WjEAMyLDoh](https://openreview.net/forum?id=WjEAMyLDoh)  
 **代码**: 论文提及有 GitHub 仓库（未给出具体地址）  
 **领域**: 学习理论 / 强化学习理论  
-**关键词**: Q-learning, 学习率调度, LD2Z, 非渐近误差界, 强不变原理
+**关键词**: Q-learning, 学习率调度, LD2Z, 非渐近误差界, 强不变原理  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/](https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/)  
 
 ## 一句话总结
 本文为采用「线性衰减到零」（LD2Z，$\eta_{t,n}=\eta(1-t/n)$）及其幂律推广（PD2Z-$\nu$，$\eta_{t,n}=\eta(1-t/n)^\nu$）学习率的 Q-learning 给出了首套完整渐近理论——包括尖锐的非渐近误差界、尾部 Polyak-Ruppert 平均估计量的中心极限定理、以及偏序和过程的强不变原理（时间一致高斯逼近），从理论上解释了为何这种"两阶段"步长能兼得常数步长的快速忘记初值与多项式步长的渐近收敛保证。

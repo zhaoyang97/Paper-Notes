@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InSight-o3: Empowering Multimodal Foundation Models with Generalized Visual Search
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vlraTIgUD3](https://openreview.net/forum?id=vlraTIgUD3)  
 **代码**: https://github.com/m-Just/InSight-o3  
 **领域**: 多模态VLM  
-**关键词**: 视觉搜索, 多模态推理, 高分辨率图像, 多智能体, 强化学习
+**关键词**: 视觉搜索, 多模态推理, 高分辨率图像, 多智能体, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/](https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/)  
 
 ## 一句话总结
 InSight-o3 提出 O3-BENCH 来评测模型在高信息密度图像中边找细节边推理的能力，并用 vReasoner + vSearcher 的两智能体框架把通用视觉搜索训练成可插拔组件，从而显著增强 GPT-5-mini、Gemini-2.5-Flash 等多模态基础模型。

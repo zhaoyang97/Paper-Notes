@@ -13,13 +13,17 @@ tags:
   - "pessimism"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-Efficient Tabular Self-Play for Offline Robust Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00352](https://arxiv.org/abs/2512.00352)  
 **代码**: 无  
 **领域**: 鲁棒强化学习 / 离线 RL  
-**关键词**: offline RL, robust MDP, zero-sum Markov game, sample complexity, pessimism
+**关键词**: offline RL, robust MDP, zero-sum Markov game, sample complexity, pessimism  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/](https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/)  
 
 ## 一句话总结
 提出 RTZ-VI-LCB 算法用于离线鲁棒两人零和 Markov 博弈（RTZM G），通过乐观鲁棒值迭代 + Bernstein 风格惩罚，实现近最优样本复杂度 $O(C_r^* \cdot H^4 \cdot S \cdot (A+B) / \varepsilon^2)$，较此前最优结果 $O(H^5 \cdot S^2 \cdot AB / \varepsilon^2)$ 在状态空间和动作空间依赖上均有显著改善。

@@ -14,6 +14,9 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Keep the Best, Forget the Rest: Reliable Alignment with Order-Aware Preference Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/pxyWaterMoon/rappo](https://github.com/pxyWaterMoon/rappo)  
 **领域**: LLM 对齐 / 偏好优化  
 **关键词**: DPO, 偏好优化, 参考策略, 样本筛选, 泛化界, RLHF  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/](https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/)  
 
 ## 一句话总结
 RAPPO 在每个 batch 内用参考策略给样本打"可信度"分，把那些参考模型本身就站错队、又最难学的高损失偏好对临时剔除掉，只用几行代码改造 DPO 就能在情感、去毒、摘要、安全对齐上稳定超过 SimPO/DPO 等基线，并配套证明了更紧的泛化界。

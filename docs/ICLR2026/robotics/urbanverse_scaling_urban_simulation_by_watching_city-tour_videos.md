@@ -13,13 +13,17 @@ tags:
   - "导航策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanVerse: Scaling Urban Simulation by Watching City-Tour Videos
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.15018](https://arxiv.org/abs/2510.15018)  
 **代码**: [urbanverseproject.github.io](https://urbanverseproject.github.io/)  
 **领域**: 机器人学 / 仿真  
-**关键词**: 城市仿真, real-to-sim, 具身智能, 3D资产库, 导航策略
+**关键词**: 城市仿真, real-to-sim, 具身智能, 3D资产库, 导航策略  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/](https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/)  
 
 ## 一句话总结
 UrbanVerse是一个数据驱动的real-to-sim系统，将众包城市旅拍视频转化为物理感知的交互式仿真场景，包含10万+标注3D资产和自动场景构建流水线，在IsaacSim中生成160个高质量场景，训练的PPO导航策略在真实世界零样本转移中成功率达89.7%，完成337m长距离任务仅需2次人工干预。

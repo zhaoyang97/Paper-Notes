@@ -13,13 +13,17 @@ tags:
   - "无数据微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out-of-Distribution Graph Models Merging
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=93Y7jSUSpk](https://openreview.net/forum?id=93Y7jSUSpk)  
 **代码**: https://github.com/siriuslay/OGMM  
 **领域**: 图学习 / 模型融合 / 域泛化  
-**关键词**: 图模型融合, 分布外泛化, 混合专家, 图生成, 无数据微调
+**关键词**: 图模型融合, 分布外泛化, 混合专家, 图生成, 无数据微调  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/](https://papernotes.org/ICLR2026/graph_learning/out-of-distribution_graph_models_merging/)  
 
 ## 一句话总结
 本文提出 OGMM，研究"分布外图模型融合"这一新问题：在拿不到任何源/目标域数据、且各 GNN 架构可能异构的前提下，先让每个预训练 GNN 反演生成一小批带标签的合成图，再用带掩码专家的稀疏 MoE 把这些模型微调融合成一个能在未见分布上泛化的统一模型。

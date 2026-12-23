@@ -13,13 +13,17 @@ tags:
   - "linguistic evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Understand Honorific Systems in Javanese?
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20864](https://arxiv.org/abs/2502.20864)  
 **代码**: [https://github.com/JavaneseHonorifics/Unggah-Ungguh](https://github.com/JavaneseHonorifics/Unggah-Ungguh)  
 **领域**: LLM/NLP - 低资源语言评估  
-**关键词**: honorifics, Javanese, low-resource, Unggah-Ungguh, linguistic evaluation
+**关键词**: honorifics, Javanese, low-resource, Unggah-Ungguh, linguistic evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/)  
 
 ## 一句话总结
 构建首个爪哇语敬语语料库 Unggah-Ungguh（4,024 句，覆盖四个敬语层级），通过分类/风格转换/跨语言翻译/对话生成四个任务系统评估 LLM 对爪哇语敬语系统的理解能力，发现即使最强闭源模型（GPT-4o）的零样本分类准确率也仅 53.5%，且普遍偏向特定敬语层级。

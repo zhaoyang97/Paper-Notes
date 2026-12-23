@@ -13,13 +13,17 @@ tags:
   - "图像复原"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Adaptive Diffusion Sampling for Inverse Problems Without Task-Specific Tuning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Yfk4ex3Z1G](https://openreview.net/forum?id=Yfk4ex3Z1G)  
 **代码**: https://github.com/NA-HMC/NA-HMC  
 **领域**: 图像复原  
-**关键词**: 扩散逆问题, 后验采样, Hamiltonian Monte Carlo, 未知噪声, 图像复原
+**关键词**: 扩散逆问题, 后验采样, Hamiltonian Monte Carlo, 未知噪声, 图像复原  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/](https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/)  
 
 ## 一句话总结
 这篇论文把扩散模型逆问题求解从“中间图像状态上加数据一致性梯度”改成“在 DDIM 初始噪声空间做 HMC 后验采样”，并通过边缘化未知测量噪声得到 NA-NHMC，在超分、修复、去模糊、相位恢复和 HDR 等图像逆问题上无需任务级调参就取得更稳健的重建质量。

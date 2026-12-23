@@ -13,6 +13,9 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon in Associative Memory Learning: Training Dynamics and Scaling Laws
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 优化  
 **关键词**: Muon 优化器, 关联记忆, 矩阵符号算子, 缩放律, 训练动力学  
+**网页版**: [https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/](https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/)  
 
 ## 一句话总结
 本文在带 softmax 检索和分层频谱的线性关联记忆模型上，对 Muon 进行收敛速率与缩放律的理论刻画：相对 GD，Muon 在无噪声情形获得指数级加速，在幂律频谱噪声情形将损失收敛律从 $\tilde{\Omega}(T^{-(1-1/\beta)})$ 提升到 $\tilde{\mathcal{O}}(T^{-2})$，并把这一加速归因于矩阵符号算子等价于一个自适应任务对齐的隐式预条件子。

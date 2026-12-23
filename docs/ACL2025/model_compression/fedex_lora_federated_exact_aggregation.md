@@ -13,13 +13,17 @@ tags:
   - "残差修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.09432](https://arxiv.org/abs/2410.09432)  
 **代码**: [https://github.com/RaghavSinghal10/fedex-lora](https://github.com/RaghavSinghal10/fedex-lora)  
 **领域**: 模型压缩  
-**关键词**: LoRA, 联邦学习, 精确聚合, 参数高效微调, 残差修正
+**关键词**: LoRA, 联邦学习, 精确聚合, 参数高效微调, 残差修正  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/](https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/)  
 
 ## 一句话总结
 FedEx-LoRA 发现联邦学习中独立平均 LoRA 的 A 和 B 矩阵会导致不精确的全局更新（"乘积的均值≠均值的乘积"），通过在冻结权重矩阵中加入残差误差项实现精确聚合，在多个推理和 NLU 任务上一致优于 FedIT 和 FFA-LoRA。

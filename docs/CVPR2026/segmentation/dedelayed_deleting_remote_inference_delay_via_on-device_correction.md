@@ -13,13 +13,17 @@ tags:
   - "端云协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeDelayed: Deleting Remote Inference Delay via On-Device Correction
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.13714](https://arxiv.org/abs/2510.13714)  
 **代码**: [github.com/InterDigitalInc/dedelayed](https://github.com/InterDigitalInc/dedelayed)  
 **领域**: 图像分割  
-**关键词**: 协同推理, 实时视频分割, 延迟补偿, 时序预测, 端云协作
+**关键词**: 协同推理, 实时视频分割, 延迟补偿, 时序预测, 端云协作  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/](https://papernotes.org/CVPR2026/segmentation/dedelayed_deleting_remote_inference_delay_via_on-device_correction/)  
 
 ## 一句话总结
 提出 DeDelayed 端云协同推理框架，将轻量本地图像模型与延迟感知的云端时序预测视频模型结合，通过时序预测训练补偿网络延迟，在 100ms 延迟下比纯本地推理提升 6.4 mIoU、比纯远程推理提升 9.8 mIoU。

@@ -12,13 +12,17 @@ tags:
   - "greedy selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Training with Privileged Information and Unlabeled Data
 
 **会议**: ICML2026  
 **arXiv**: [2605.23268](https://arxiv.org/abs/2605.23268)  
 **代码**: 暂未公开  
 **领域**: 半监督学习 / 特权信息 / 统计学习理论  
-**关键词**: privileged information, semi-supervised learning, negative transfer, coupled training, greedy selection
+**关键词**: privileged information, semi-supervised learning, negative transfer, coupled training, greedy selection  
+**网页版**: [https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/](https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/)  
 
 ## 一句话总结
 针对"训练时能用、部署时拿不到"的特权特征 $W$，作者提出一种**部署模型 $f$ 与富视图模型 $g$ 联合训练**的框架，通过显式约束 $g$ 在标注数据上的拟合误差来自适应控制特权信息的影响强度，从而在 $W$ 信号弱或带噪时避免传统两阶段伪标签法的负迁移现象。

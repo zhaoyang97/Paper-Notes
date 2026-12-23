@@ -13,13 +13,17 @@ tags:
   - "LLM 预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaGC: Enhancing LLM Pretraining Stability via Adaptive Gradient Clipping
 
 **会议**: ICML 2026  
 **arXiv**: [2502.11034](https://arxiv.org/abs/2502.11034)  
 **代码**: PaddlePaddle/PaddleFleet（Research/AdaGC）  
 **领域**: LLM效率 / 优化器与训练稳定性  
-**关键词**: 梯度裁剪, loss spike, 逐张量自适应, EMA, LLM 预训练
+**关键词**: 梯度裁剪, loss spike, 逐张量自适应, EMA, LLM 预训练  
+**网页版**: [https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/](https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/)  
 
 ## 一句话总结
 针对大模型预训练里反复出现的 loss spike，AdaGC 把"全局一刀切"的梯度裁剪换成"每个参数张量按自己历史梯度范数的 EMA 自适应裁剪"，在异常梯度污染优化器一阶/二阶动量之前就把它压下去，在 Llama-2 7B / Mixtral 8×1B / ERNIE 10B-A1.4B 上把 spike score 全部压到 0，同时下游精度比全局裁剪（GlobalGC）分别提升 +1.32% / +1.27% / +2.48%。

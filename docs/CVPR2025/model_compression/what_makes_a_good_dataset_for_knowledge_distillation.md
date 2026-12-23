@@ -13,13 +13,17 @@ tags:
   - "数据特性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Good Dataset for Knowledge Distillation?
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.12817](https://arxiv.org/abs/2411.12817)  
 **代码**: [https://github.com/osu-cvl/good-kd-dataset](https://github.com/osu-cvl/good-kd-dataset)  
 **领域**: 模型压缩 / 知识蒸馏  
-**关键词**: 知识蒸馏, 代理数据集, 合成数据, 决策边界, 数据特性分析
+**关键词**: 知识蒸馏, 代理数据集, 合成数据, 决策边界, 数据特性分析  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/](https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/)  
 
 ## 一句话总结
 本文系统探究了知识蒸馏中"什么数据好用"这个基本问题，发现甚至非自然的 OpenGL shader 合成图像也能有效蒸馏，并总结出好的蒸馏数据集需满足：教师预测类别分布均匀、覆盖足够决策空间、数据多样性高、并包含决策边界信息。

@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkelEM: Training-Signal Decoupling of Skeleton and Diffusion for Self-supervised Axial Super-Resolution in Volume Microscopy
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30012](https://arxiv.org/abs/2606.30012)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 轴向超分辨率, 体电子显微学, 训练信号解耦, 截断扩散, 自监督学习
+**关键词**: 轴向超分辨率, 体电子显微学, 训练信号解耦, 截断扩散, 自监督学习  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/](https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/)  
 
 ## 一句话总结
 SkelEM 提出一种自监督轴向超分辨率框架，通过将拓扑骨架网络与扩散精炼器的训练信号完全解耦（无共享梯度），以冻结的确定性骨架锚定结构拓扑、再用截断扩散在不超过 5 步内恢复高频生物纹理，在保真度-感知质量-推理速度的三难困境中取得自监督方法中最优的平衡，并在膜分割下游任务上达到 SOTA。

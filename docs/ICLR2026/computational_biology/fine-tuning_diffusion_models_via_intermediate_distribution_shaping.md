@@ -13,13 +13,17 @@ tags:
   - "逆噪声校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuning Diffusion Models via Intermediate Distribution Shaping
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.02692](https://arxiv.org/abs/2510.02692)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 扩散模型微调, 拒绝采样, KL正则, 中间分布, 逆噪声校正
+**关键词**: 扩散模型微调, 拒绝采样, KL正则, 中间分布, 逆噪声校正  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/](https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/)  
 
 ## 一句话总结
 统一拒绝采样微调方法为GRAFT框架并证明其隐式执行KL正则化奖励最大化，进而提出P-GRAFT在中间去噪步骤做分布整形（偏差-方差权衡更优），以及Inverse Noise Correction无需奖励即可改进流模型质量，在T2I上VQAScore提升8.81%。

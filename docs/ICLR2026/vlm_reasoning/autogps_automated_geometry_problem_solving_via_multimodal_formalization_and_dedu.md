@@ -13,13 +13,17 @@ tags:
   - "神经符号协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoGPS: Automated Geometry Problem Solving via Multimodal Formalization and Deductive Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PVtZnUh04m](https://openreview.net/forum?id=PVtZnUh04m)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 几何推理 / 神经符号  
-**关键词**: 几何问题求解, 多模态形式化, 演绎符号推理, 超图扩展, 神经符号协同
+**关键词**: 几何问题求解, 多模态形式化, 演绎符号推理, 超图扩展, 神经符号协同  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/](https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/)  
 
 ## 一句话总结
 AutoGPS 用一个"多模态形式化器（MPF）+ 演绎符号推理器（DSR）"的神经符号协同框架，把平面几何题先翻译成形式语言、再以超图扩展的方式做严格演绎，最终给出既正确又可逐步追溯的解题过程，在 Geometry3K / PGPS9K 上达到 SOTA，并把人评的逐步逻辑正确率从 MLLM 的 ~71% 提到 99%。

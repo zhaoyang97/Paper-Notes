@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Both Sides: Towards Bidirectional Semantic Alignment for Open-Vocabulary Camouflaged Object Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Seeing_Both_Sides_Towards_Bidirectional_Semantic_Alignment_for_Open-Vocabulary_Camouflaged_CVPR_2026_paper.html)  
 **代码**: https://github.com/okmaybach/BaCLIP-CVPR2026  
 **领域**: 开放词表分割 / 伪装目标分割  
-**关键词**: 伪装目标分割, 开放词表, 双向跨模态对齐, CLIP, SAM
+**关键词**: 伪装目标分割, 开放词表, 双向跨模态对齐, CLIP, SAM  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/](https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/)  
 
 ## 一句话总结
 BaCLIP 用一个双向交叉注意力模块（MREM）让文本和视觉特征互相校准，再把精炼后的文本嵌入改造成 SAM 的语义化提示，从而在开放词表伪装目标分割（OVCOS）的 OVCamo 基准上以更轻量的结构刷到 SOTA，cIoU 比前 SOTA 高出 4.5 个点。

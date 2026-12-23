@@ -13,13 +13,17 @@ tags:
   - "稠密预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/sapiens2/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/sapiens2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sapiens2：面向人体视觉的高分辨率基础模型
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVAlYCqdvW](https://openreview.net/forum?id=IVAlYCqdvW)  
 **代码**: https://github.com/facebookresearch/sapiens2 (有)  
 **领域**: 人体理解 / 自监督表示学习 / 视觉基础模型  
-**关键词**: 人体中心视觉, 掩码重建, 对比学习, 高分辨率, 稠密预测
+**关键词**: 人体中心视觉, 掩码重建, 对比学习, 高分辨率, 稠密预测  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/sapiens2/](https://papernotes.org/ICLR2026/human_understanding/sapiens2/)  
 
 ## 一句话总结
 Sapiens2 用「掩码重建 + 自蒸馏对比」的统一预训练目标，在 10 亿张精选人像上训练 0.4B–5B 的高分辨率 Transformer，并支持 4K 分层骨干，在姿态、人体部件分割、法向、点云、反照率等多项人体稠密任务上全面刷新 SOTA。

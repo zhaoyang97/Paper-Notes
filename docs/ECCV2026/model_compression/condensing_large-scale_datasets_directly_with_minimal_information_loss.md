@@ -13,13 +13,17 @@ tags:
   - "特征匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensing Large-Scale Datasets Directly with Minimal Information Loss
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00916](https://arxiv.org/abs/2607.00916)  ⚠️ 疑似占位/未来日期（2026-07），以原文为准  
 **代码**: [https://github.com/LINs-lab/CIM](https://github.com/LINs-lab/CIM)  
 **领域**: 模型压缩 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 信息损失, 分布对齐, Relabel, 特征匹配
+**关键词**: 数据集蒸馏, 信息损失, 分布对齐, Relabel, 特征匹配  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/](https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/)  
 
 ## 一句话总结
 本文指出主流大规模数据集蒸馏（SRe2L 系）的「数据→模型→图像」双重压缩过程会造成严重信息损失、并使蒸馏图像偏离真实分布从而拖垮 Relabel，提出 CIM：用一个可计算的「有效信息 gap」度量，直接在原图上最小化合成集与真实集的信息差，绕开昂贵的 recover 阶段，在 ImageNet-1K IPC=10 上以单卡 80 分钟拿到 48.7% Top-1（ResNet-18）。

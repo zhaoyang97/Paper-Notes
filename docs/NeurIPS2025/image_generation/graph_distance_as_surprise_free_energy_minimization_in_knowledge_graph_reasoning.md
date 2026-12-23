@@ -13,13 +13,17 @@ tags:
   - "entity grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Distance as Surprise: Free Energy Minimization in Knowledge Graph Reasoning
 
 **会议**: NeurIPS 2025 (NORA Workshop)  
 **arXiv**: [2512.01878](https://arxiv.org/abs/2512.01878)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: Knowledge Graph, Free Energy Principle, graph distance, surprise minimization, entity grounding
+**关键词**: Knowledge Graph, Free Energy Principle, graph distance, surprise minimization, entity grounding  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/](https://papernotes.org/NeurIPS2025/image_generation/graph_distance_as_surprise_free_energy_minimization_in_knowledge_graph_reasoning/)  
 
 ## 一句话总结
 

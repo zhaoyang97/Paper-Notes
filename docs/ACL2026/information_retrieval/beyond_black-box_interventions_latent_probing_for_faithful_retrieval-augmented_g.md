@@ -13,13 +13,17 @@ tags:
   - "上下文剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Black-Box Interventions: Latent Probing for Faithful Retrieval-Augmented Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.12460](https://arxiv.org/abs/2510.12460)  
 **代码**: [GitHub](https://github.com/XMUDeepLIT/ProbeRAG)  
 **领域**: Information Retrieval / RAG  
-**关键词**: RAG忠实性, 知识冲突, 隐空间探测, 注意力引导, 上下文剪枝
+**关键词**: RAG忠实性, 知识冲突, 隐空间探测, 注意力引导, 上下文剪枝  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/](https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/)  
 
 ## 一句话总结
 

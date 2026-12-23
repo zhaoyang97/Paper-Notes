@@ -13,13 +13,17 @@ tags:
   - "渐进式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViRC: Enhancing Visual Interleaved Mathematical CoT with Reason Chunking
 
 **会议**: CVPR 2026 (Main Track)  
 **arXiv**: [2512.14654](https://arxiv.org/abs/2512.14654)  
 **代码**: [https://github.com/Leon-LihongWang/ViRC](https://github.com/Leon-LihongWang/ViRC)  
 **领域**: 多模态VLM / 数学推理  
-**关键词**: 视觉数学推理, Reason Chunking, Critical Reasoning Unit, 多模态CoT, 渐进式训练
+**关键词**: 视觉数学推理, Reason Chunking, Critical Reasoning Unit, 多模态CoT, 渐进式训练  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/](https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/)  
 
 ## 一句话总结
 ViRC 提出 Reason Chunking 机制，将多模态数学 CoT 结构化为连续的"关键推理单元（CRU）"，模拟人类专家反复审视图像并逐步证明中间命题的过程，通过 CRUX 数据集和渐进式训练策略（Instructional SFT → Practice SFT → Strategic RL），实现ViRC-7B 在数学基准上平均提升 18.8%。

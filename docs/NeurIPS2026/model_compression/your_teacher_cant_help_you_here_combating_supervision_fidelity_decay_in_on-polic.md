@@ -13,6 +13,9 @@ tags:
   - "树状注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Teacher Can’t Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=FKhBVYNfpr](https://openreview.net/forum?id=FKhBVYNfpr)  
 **代码**: [https://github.com/zui-jiang/LGR](https://github.com/zui-jiang/LGR)  
 **领域**: 模型压缩  
-**关键词**: 在线蒸馏, 知识蒸馏, 监督保真度衰减, 前瞻置信度奖励, 树状注意力
+**关键词**: 在线蒸馏, 知识蒸馏, 监督保真度衰减, 前瞻置信度奖励, 树状注意力  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/](https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/)  
 
 ## 一句话总结
 针对长思维链在线知识蒸馏中学生漂移导致教师监督信号崩溃的“监督保真度衰减”问题，提出前瞻组奖励（LGR）与熵触发树状注意力机制，显著提升长程推理能力。

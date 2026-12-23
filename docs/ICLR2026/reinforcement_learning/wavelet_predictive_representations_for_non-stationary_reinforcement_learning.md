@@ -13,13 +13,17 @@ tags:
   - "元强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet Predictive Representations for Non-Stationary Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UPEwYJn2mm](https://openreview.net/forum?id=UPEwYJn2mm)  
 **代码**: https://github.com/MinWangcs/WISDOM  
 **领域**: 强化学习  
-**关键词**: 非平稳强化学习, 小波变换, 任务表征, 时序差分, 元强化学习
+**关键词**: 非平稳强化学习, 小波变换, 任务表征, 时序差分, 元强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/wavelet_predictive_representations_for_non-stationary_reinforcement_learning/)  
 
 ## 一句话总结
 WISDOM 把非平稳 RL 中"任务随时间演化"的序列当作一段非平稳信号，用一个可学习的小波表征网络把任务表征序列变换到小波域，再配合小波 TD 更新算子和自回归损失捕捉多尺度演化趋势，从而让策略在带随机周期、突变剧烈的环境里快速适应，样本效率和最终性能都显著超过现有基线。

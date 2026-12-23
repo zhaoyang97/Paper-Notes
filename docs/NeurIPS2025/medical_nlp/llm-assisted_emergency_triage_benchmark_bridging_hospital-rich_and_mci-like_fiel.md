@@ -7,6 +7,9 @@ tags:
   - "医疗NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 暂无
 - **领域**: 医学NLP
 - **关键词**: 急诊分诊, 大语言模型, 基准数据集, 恶化预测, MIMIC-IV
+- **网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/](https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/)
 
 ## 一句话总结
 基于MIMIC-IV-ED构建了一个开放的、LLM辅助策划的急诊分诊基准数据集，定义了医院丰富资源和大规模伤亡事件(MCI)模拟两种场景，提供基线模型和SHAP可解释性分析，推动分诊预测研究的可复现性和普及化。

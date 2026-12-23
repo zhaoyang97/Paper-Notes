@@ -15,6 +15,9 @@ tags:
   - "领域任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-TASK: Revisiting LLM Tasks from Capability, Skill, and Knowledge Perspectives
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Zhihu Wang (Huawei), Shiwan Zhao (Nankai Univ.), Yu Wang (Xi'an Jiaotong Univ.) 等
 **代码**: [GitHub](https://github.com/Uylee/Re-TASK)  
 **领域**: LLM/NLP  
-**关键词**: Chain-of-Thought, 能力分解, 知识注入, 技能适配, Bloom分类学, 知识空间理论, 领域任务
+**关键词**: Chain-of-Thought, 能力分解, 知识注入, 技能适配, Bloom分类学, 知识空间理论, 领域任务  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/](https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/)  
 
 ## 一句话总结
 

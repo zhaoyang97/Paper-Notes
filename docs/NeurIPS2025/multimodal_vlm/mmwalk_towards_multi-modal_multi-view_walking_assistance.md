@@ -13,13 +13,17 @@ tags:
   - "CARLA仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mmWalk: Towards Multi-modal Multi-view Walking Assistance
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11520](https://arxiv.org/abs/2510.11520)  
 **代码**: [https://github.com/KediYing/mmWalk](https://github.com/KediYing/mmWalk)  
 **领域**: 机器人  
-**关键词**: 视障辅助, VQA基准, 多模态, 多视角, CARLA仿真
+**关键词**: 视障辅助, VQA基准, 多模态, 多视角, CARLA仿真  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmwalk_towards_multi-modal_multi-view_walking_assistance/)  
 
 ## 一句话总结
 mmWalk 构建了首个面向视障人群步行辅助的多模态多视角数据集（CARLA 仿真器生成 62K 帧/559K 全景图 + 69K VQA 对），基准测试发现 SOTA VLM 在风险评估和导航地标识别等安全关键任务上表现不足（最优仅 55.21%），微调后在真实数据集上泛化提升 16.7%。

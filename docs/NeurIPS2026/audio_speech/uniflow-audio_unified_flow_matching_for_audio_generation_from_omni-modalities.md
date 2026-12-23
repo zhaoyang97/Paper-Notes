@@ -13,13 +13,17 @@ tags:
   - "双重融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.24391](https://arxiv.org/abs/2509.24391)  
 **代码**: [https://wsntxxn.github.io/uniflow_audio](https://wsntxxn.github.io/uniflow_audio)  
 **领域**: 语音与音频  
-**关键词**: 流匹配、统一音频生成、全模态、非自回归生成、双重融合
+**关键词**: 流匹配、统一音频生成、全模态、非自回归生成、双重融合  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/](https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/)  
 
 ## 一句话总结
 UniFlow-Audio 提出了首个基于流匹配的非自回归统一全模态音频生成框架，通过解耦双重融合机制与逐块注入设计，在单一模型内同时统一时间对齐与非时间对齐等 7 项音频生成任务。

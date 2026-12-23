@@ -14,6 +14,9 @@ tags:
   - "ABC sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Autoencoder Priors for Bayesian Inversion: Learn First Observe Later
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/gduthe/GABI](https://github.com/gduthe/GABI)  
 **领域**: 科学计算 / 贝叶斯反问题 / 不确定性量化 / 图神经网络生成模型  
 **关键词**: Bayesian inversion, geometry-aware prior, graph autoencoder, uncertainty quantification, pushforward prior, ABC sampling  
+**网页版**: [https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/](https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/)  
 
 ## 一句话总结
 GABI 用图自编码器从一大批"几何各异"的物理场数据中蒸馏出一个几何条件化的隐空间先验，做到"先学先验、后看观测"——训练时完全不需要知道 PDE / 边界条件 / 观测过程，推理时把这个先验和任意观测似然组合，借助 ABC 采样高效求解全场重建的贝叶斯反问题并给出标定良好的不确定性。

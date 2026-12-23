@@ -13,6 +13,9 @@ tags:
   - "联想记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency-Driven Calibration and Matching for Few-Shot Class Incremental Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wire-wqz/ConCM](https://github.com/wire-wqz/ConCM)  
 **领域**: 少样本类增量学习 / 持续学习  
 **关键词**: FSCIL, 原型校准, 神经坍缩, 动态结构匹配, 元学习, 联想记忆  
+**网页版**: [https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/](https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/)  
 
 ## 一句话总结
 ConCM 把少样本类增量学习的核心困境重新拆成"特征—结构双重一致性"问题：先用受海马联想记忆启发的记忆感知原型校准修正少样本原型的偏移，再用动态结构匹配在每个增量会话里求解一个同时满足几何最优与最大匹配的可演化嵌入结构，从而在 mini-ImageNet / CIFAR100 / CUB200 上把增量会话的调和均值刷到 SOTA。

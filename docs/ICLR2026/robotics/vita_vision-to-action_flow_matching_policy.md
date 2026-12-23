@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITA: Vision-to-Action Flow Matching Policy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BTe5VLBjPg](https://openreview.net/forum?id=BTe5VLBjPg)  
 **代码**: 项目页 VITA（论文标注，未给出仓库链接）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 流匹配、视觉运动策略、模仿学习、潜在动作、推理效率
+**关键词**: 流匹配、视觉运动策略、模仿学习、潜在动作、推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/](https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/)  
 
 ## 一句话总结
 VITA 把流匹配策略的源分布从高斯噪声换成视觉表征本身，让流"从视觉直接流向动作"，从而彻底去掉每一步去噪都要做的视觉 conditioning，在 ALOHA / Robomimic 等 14 个任务上推理快 1.5×–2×、显存省 18.6%–28.7%，成功率还能持平甚至超过 SOTA。

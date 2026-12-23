@@ -13,13 +13,17 @@ tags:
   - "KV 缓存分页"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.03200](https://arxiv.org/abs/2611.03200)  
 **OpenReview**: [https://openreview.net/forum?id=UpR5uTu7JV](https://openreview.net/forum?id=UpR5uTu7JV)  
 **领域**: LLM 效率  
-**关键词**: 稀疏注意力, 长上下文推理, 分块索引, 查询共享, KV 缓存分页
+**关键词**: 稀疏注意力, 长上下文推理, 分块索引, 查询共享, KV 缓存分页  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/](https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/)  
 
 ## 一句话总结
 CISA 无需任何梯度更新即可将已预训练的稠密注意力大模型改造为分块索引稀疏注意力模型，结合 KV 组局部代表向量、预填充跨位置查询共享 QShare 与 vLLM 分页原位执行，在百万 token 上下文下将 Nemotron 3 Ultra 的端到端服务吞吐量提升 2.29×–2.61×，同时把多项长上下文与推理基准的精度差距控制在 1.5 个百分点以内。

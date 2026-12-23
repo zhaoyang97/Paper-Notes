@@ -13,13 +13,17 @@ tags:
   - "无分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Discrete Actions Make Good Continuous Controllers?
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.20429](https://arxiv.org/abs/2610.20429)  
 **OpenReview**: [https://openreview.net/forum?id=c62T490HwA](https://openreview.net/forum?id=c62T490HwA)  
 **领域**: 机器人  
-**关键词**: 离散动作表示, 视觉-语言-动作模型, 离散流匹配, 因子分解误差, 无分类器引导
+**关键词**: 离散动作表示, 视觉-语言-动作模型, 离散流匹配, 因子分解误差, 无分类器引导  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/](https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/)  
 
 ## 一句话总结
 本文在架构严格对齐的单任务策略与多任务 VLA 模型上系统对比连续与离散动作头，证明最简单的均匀分箱离散动作预测在引入离散流迭代精化或无分类器引导消除因子分解误差后，能够在控制精度与闭环成功率上媲美甚至超越连续流匹配与连续回归策略。

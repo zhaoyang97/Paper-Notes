@@ -13,13 +13,17 @@ tags:
   - "优先队列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Out-of-Distribution Detection via Test-Time Calibration with Dual Dynamic Dictionaries
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13541](https://arxiv.org/abs/2511.13541)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 图OOD检测, 测试时校准, Graphon混合, 双动态字典, 优先队列
+**关键词**: 图OOD检测, 测试时校准, Graphon混合, 双动态字典, 优先队列  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/](https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/)  
 
 ## 一句话总结
 

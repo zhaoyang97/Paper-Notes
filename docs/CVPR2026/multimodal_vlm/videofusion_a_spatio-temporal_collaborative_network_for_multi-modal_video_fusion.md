@@ -13,13 +13,17 @@ tags:
   - "视频数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoFusion: A Spatio-Temporal Collaborative Network for Multi-modal Video Fusion
 
 **会议**: CVPR2026  
 **arXiv**: [2503.23359](https://arxiv.org/abs/2503.23359)  
 **代码**: [https://github.com/Linfeng-Tang/VideoFusion](https://github.com/Linfeng-Tang/VideoFusion)  
 **领域**: 多模态VLM  
-**关键词**: 多模态视频融合, 红外-可见光融合, 时序一致性, 跨模态注意力, 视频数据集
+**关键词**: 多模态视频融合, 红外-可见光融合, 时序一致性, 跨模态注意力, 视频数据集  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/](https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/)  
 
 ## 一句话总结
 

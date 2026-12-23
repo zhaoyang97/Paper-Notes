@@ -13,13 +13,17 @@ tags:
   - "黑盒检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-Image Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04852](https://arxiv.org/abs/2412.04852)  
 **代码**: [https://github.com/taco-group/SleeperMark](https://github.com/taco-group/SleeperMark)  
 **领域**: 图像生成 / AI安全  
-**关键词**: 扩散模型水印, 知识产权保护, 后门攻击, 微调鲁棒性, 黑盒检测
+**关键词**: 扩散模型水印, 知识产权保护, 后门攻击, 微调鲁棒性, 黑盒检测  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/](https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/)  
 
 ## 一句话总结
 

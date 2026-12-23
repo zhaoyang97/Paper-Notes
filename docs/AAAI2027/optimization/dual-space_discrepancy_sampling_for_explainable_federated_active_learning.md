@@ -13,12 +13,16 @@ tags:
   - "标注预算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Space Discrepancy Sampling for Explainable Federated Active Learning
 
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.09536](https://arxiv.org/abs/2612.09536)  
 **领域**: 优化/理论  
 **关键词**: 联邦主动学习、逻辑规则、信息瓶颈、双空间差异、标注预算  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/](https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/)  
 
 ## 一句话总结
 

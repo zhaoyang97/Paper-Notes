@@ -13,13 +13,17 @@ tags:
   - "idea generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoSci: A Bio-Inspired Multi-Agent Framework for the Evolution of Scientific Discovery
 
 **会议**: ACL2026  
 **arXiv**: [2605.24018](https://arxiv.org/abs/2605.24018)  
 **代码**: 未在缓存中看到公开代码链接  
 **领域**: LLM Agent  
-**关键词**: scientific discovery, multi-agent collaboration, bio-inspired evolution, knowledge graph, idea generation
+**关键词**: scientific discovery, multi-agent collaboration, bio-inspired evolution, knowledge graph, idea generation  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/](https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/)  
 
 ## 一句话总结
 本文提出 EvoSci，把科研 idea 生成建模为多智能体协作和生物启发式演化循环，通过问题空间构建、团队式研究执行、评审反馈和实体级交叉/变异/选择，在 10 个科研主题上生成更有新颖性和整体质量的研究想法。

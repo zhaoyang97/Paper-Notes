@@ -13,13 +13,17 @@ tags:
   - "缩放定律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Humanoid Generative Pre-Training for Zero-Shot Motion Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Humanoid_Generative_Pre-Training_for_Zero-Shot_Motion_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: 人形机器人, 全身运动跟踪, 零样本泛化, 专家蒸馏, 缩放定律
+**关键词**: 人形机器人, 全身运动跟踪, 零样本泛化, 专家蒸馏, 缩放定律  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/](https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/)  
 
 ## 一句话总结
 把人形机器人的全身运动跟踪重新定义成「GPT 式因果序列建模」：先在 20 亿帧重定向运动语料上用 RL 训练约 300 个分簇运动专家，再用 DAgger 把它们蒸馏进一个带因果注意力的 Transformer（Humanoid-GPT），靠数据和模型规模同时打破「敏捷性 vs 泛化性」的取舍，在真实 Unitree-G1 上零样本跟踪舞蹈、功夫、跳跃等未见过的高动态动作。

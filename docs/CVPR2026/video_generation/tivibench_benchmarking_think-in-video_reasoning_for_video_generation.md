@@ -13,13 +13,17 @@ tags:
   - "chain-of-frames"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiViBench: Benchmarking Think-in-Video Reasoning for Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_TiViBench_Benchmarking_Think-in-Video_Reasoning_for_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无（论文给出项目主页 TiViBench，未明确开源仓库 ⚠️ 以原文为准）  
 **领域**: 视频生成 / Benchmark / 视觉推理  
-**关键词**: 图生视频, 视觉推理评测, 测试时优化, 偏好优化, chain-of-frames
+**关键词**: 图生视频, 视觉推理评测, 测试时优化, 偏好优化, chain-of-frames  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/](https://papernotes.org/CVPR2026/video_generation/tivibench_benchmarking_think-in-video_reasoning_for_video_generation/)  
 
 ## 一句话总结
 TiViBench 把"图生视频（I2V）模型到底会不会推理"做成一个分四维度、24 个任务、3 个难度、595 个样本的分层基准，发现商用模型（Sora 2、Veo 3.1）明显比开源模型强、但所有模型在需要规则/符号推理的任务上都崩；并配套提出一个**不训练**的测试时方法 VideoTPO，用 VLM 自我比较两条候选视频来迭代改写 prompt，把 Wan2.1 的整体准确率从 8.40% 拉到 18.15%。

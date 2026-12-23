@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRADIEND: Feature Learning within Neural Networks Exemplified through Biases
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.01406](https://arxiv.org/abs/2502.01406)  
 **代码**: [https://github.com/aieng-lab/gradiend](https://github.com/aieng-lab/gradiend)  
 **领域**: 社会计算  
-**关键词**: 单语义特征学习, 性别偏见消除, 梯度编码器-解码器, Transformer去偏, 可解释性
+**关键词**: 单语义特征学习, 性别偏见消除, 梯度编码器-解码器, Transformer去偏, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/](https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/)  
 
 ## 一句话总结
 提出GRADIEND——一个基于梯度的编码器-解码器架构，通过单个瓶颈神经元从模型梯度中学习可解释的单语义特征（以性别为例），不仅可以识别哪些权重编码了特定特征，还能通过解码器直接修改模型权重来消除偏见，与INLP结合在所有基线模型上达到SOTA去偏效果。

@@ -14,6 +14,9 @@ tags:
   - "自洽推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Global Hypothesis Space for Enhancing Synergistic Reasoning Chain
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 推理链结构化  
 **关键词**: Chain-of-Thought, 全局假设图, 拓扑数据分析, 持续同调, 多角色协同, 自洽推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/](https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/)  
 
 ## 一句话总结
 本文提出 GHS-TDA：先把 LLM 采样出的多条推理路径融合成一张「全局假设图」，再用拓扑数据分析（持续同调）从图里抽出稳定的「逻辑骨干」和「自洽闭环」，用结构稳定性而非局部置信度来挑选推理链，从而抑制误差传播、提升准确率与可解释性。

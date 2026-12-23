@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stake the Points: Structure-Faithful Instance Unlearning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.12915](https://arxiv.org/abs/2603.12915)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: machine unlearning, instance-level unlearning, structural preservation, semantic anchors, CLIP
+**关键词**: machine unlearning, instance-level unlearning, structural preservation, semantic anchors, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/](https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/)  
 
 ## 一句话总结
 

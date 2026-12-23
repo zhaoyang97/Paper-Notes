@@ -13,13 +13,17 @@ tags:
   - "BiasBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Model Is Superior LLM-Judge, Yet Suffers from Biases
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03630](https://arxiv.org/abs/2601.03630)  
 **代码**: https://github.com/HuihuiChyan/LRM-Judge  
 **领域**: LLM安全 / LLM评测 / LLM-as-a-Judge  
-**关键词**: 推理模型评审、评测偏差、PlanJudge、RewardBench、BiasBench
+**关键词**: 推理模型评审、评测偏差、PlanJudge、RewardBench、BiasBench  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/](https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/)  
 
 ## 一句话总结
 论文系统比较 reasoning model 与普通 LLM 作为 judge 的表现，发现推理模型在准确率、评测指令遵循和攻击鲁棒性上更强，但仍容易受表层质量偏差影响，并提出 prompt-only 的 PlanJudge 缓解偏差。

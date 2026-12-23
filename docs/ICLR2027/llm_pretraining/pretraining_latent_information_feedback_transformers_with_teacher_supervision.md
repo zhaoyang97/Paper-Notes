@@ -13,6 +13,9 @@ tags:
   - "分布状态传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining Latent Information Feedback Transformers with Teacher Supervision
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gv7mtzOYrY](https://openreview.net/forum?id=gv7mtzOYrY)  
 **代码**: [https://github.com/dortirosh1/LIFT/](https://github.com/dortirosh1/LIFT/)  
 **领域**: 预训练  
-**关键词**: 潜信息反馈、教师强制预训练、Transformer 架构、状态追踪、分布状态传递
+**关键词**: 潜信息反馈、教师强制预训练、Transformer 架构、状态追踪、分布状态传递  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/](https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/)  
 
 ## 一句话总结
 本文提出 LIFT（Latent Information Feedback Transformer），通过将循环状态学习转化为由现成预训练语言模型提供 Top-$k$ 输出分布的教师强制预测问题，在保持预训练完全并行的同时为 Transformer 引入深层到浅层的信息反馈通道，在 135M–1B 规模的语言建模、下游推理与过程性任务上持续超越同词元及同算力基线。

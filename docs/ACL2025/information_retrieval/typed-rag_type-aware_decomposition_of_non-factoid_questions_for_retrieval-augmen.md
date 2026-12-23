@@ -13,13 +13,17 @@ tags:
   - "Wiki-NFQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Typed-RAG: Type-Aware Decomposition of Non-Factoid Questions for Retrieval-Augmented Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2503.15879](https://arxiv.org/abs/2503.15879)  
 **代码**: 有 ([https://github.com/TeamNLP/Typed-RAG](https://github.com/TeamNLP/Typed-RAG))  
 **领域**: NLP / 问答系统 / 检索增强生成  
-**关键词**: Non-Factoid QA, RAG, 问题类型感知, 多方面分解, Wiki-NFQA
+**关键词**: Non-Factoid QA, RAG, 问题类型感知, 多方面分解, Wiki-NFQA  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/](https://papernotes.org/ACL2025/information_retrieval/typed-rag_type-aware_decomposition_of_non-factoid_questions_for_retrieval-augmen/)  
 
 ## 一句话总结
 

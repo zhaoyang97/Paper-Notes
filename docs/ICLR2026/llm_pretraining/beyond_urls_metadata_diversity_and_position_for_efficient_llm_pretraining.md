@@ -13,13 +13,17 @@ tags:
   - "表征探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond URLs: Metadata Diversity and Position for Efficient LLM Pretraining
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fZ64NwiBpt](https://openreview.net/forum?id=fZ64NwiBpt)  
 **代码**: 待确认  
 **领域**: LLM预训练 / 数据工程  
-**关键词**: 元数据条件化, 预训练加速, 细粒度元数据, 辅助预测任务, 表征探针
+**关键词**: 元数据条件化, 预训练加速, 细粒度元数据, 辅助预测任务, 表征探针  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/](https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/)  
 
 ## 一句话总结
 这篇论文系统地拓宽了"元数据条件化加速 LLM 预训练"的设计空间：除了已知有效的 URL 前置，作者发现**细粒度**的质量分数与领域信息同样能加速训练，并提出"后置元数据作为辅助预测任务"和"可学习元 token"两种新机制，再用逐层探针揭示这些信号如何重塑潜在表征。

@@ -13,13 +13,17 @@ tags:
   - "局部异常定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KLIP: localized distribution shift detection via KL-divergence with diffusion priors in Inverse Problems
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.31596](https://arxiv.org/abs/2605.31596)  
 **代码**: https://github.com/voilalab/KLIP (有)  
 **领域**: 医学图像 / 扩散模型 / 反问题 / OOD 检测  
-**关键词**: 分布偏移检测, KL 散度, 扩散先验, 后验采样, 局部异常定位
+**关键词**: 分布偏移检测, KL 散度, 扩散先验, 后验采样, 局部异常定位  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/](https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/)  
 
 ## 一句话总结
 在用扩散先验解反问题（稀疏视角 CT、高斯去模糊）的过程中，用「先验分布 $p(x)$ 与后验分布 $p(x|y)$ 之间的 KL 散度」当作 OOD 信号，并把它限制到空间分块和采样时间窗内，从而无需任何 OOD 标定数据就能检测并**定位**图像里细小、局部、却有诊断意义的分布偏移（如健康肝脏 CT 里的肿瘤）。

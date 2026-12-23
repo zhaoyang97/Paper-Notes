@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Generative Flows for LHC Jets
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01736](https://arxiv.org/abs/2509.01736)  
 **代码**: [有](https://github.com/dfaroughy/Multimodal-flows)  
 **领域**: 生成模型 / 科学AI / 高能物理  
-**关键词**: flow matching, 多模态生成, 粒子物理, 连续时间马尔可夫跳跃, transformer
+**关键词**: flow matching, 多模态生成, 粒子物理, 连续时间马尔可夫跳跃, transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/](https://papernotes.org/NeurIPS2025/object_detection/multimodal_generative_flows_for_lhc_jets/)  
 
 ## 一句话总结
 

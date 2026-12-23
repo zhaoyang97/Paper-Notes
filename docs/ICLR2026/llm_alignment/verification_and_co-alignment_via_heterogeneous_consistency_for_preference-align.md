@@ -13,6 +13,9 @@ tags:
   - "训练无关校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verification and Co-Alignment via Heterogeneous Consistency for Preference-Aligned LLM Annotations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/858006908cc/VERIFICATION-AND-CO-ALIGNMENT-ICLR26  
 **领域**: LLM 对齐 / 偏好标注 / 无参考评估  
 **关键词**: 异构一致性、偏好对齐标注、CAI Ratio、半监督 NLU、训练无关校准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/](https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/)  
 
 ## 一句话总结
 本文提出 Heterogeneous-Consistency Co-Alignment (HCC)，用 LLM 与任务专用 embedding 模型之间的一致/不一致关系，在无 ground truth 的半监督 NLU 标注场景中验证 LLM 标注可靠性，并通过两轮基于近邻投票的协同校准修正偏好不一致样本。

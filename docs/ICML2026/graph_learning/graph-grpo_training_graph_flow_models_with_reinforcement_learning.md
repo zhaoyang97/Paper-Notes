@@ -13,6 +13,9 @@ tags:
   - "可微采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-GRPO: Training Graph Flow Models with Reinforcement Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Zhubaoheng/Graph-GRPO  
 **领域**: 图学习 / 图生成 / 强化学习  
 **关键词**: 图流模型, 离散流匹配, GRPO, 分子优化, 可微采样  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/](https://papernotes.org/ICML2026/graph_learning/graph-grpo_training_graph_flow_models_with_reinforcement_learning/)  
 
 ## 一句话总结
 针对"图流模型（GFM）难以用强化学习对齐复杂目标"的痛点，本文提出 Graph-GRPO：先把 GFM 采样中不可微的蒙特卡洛速率矩阵推导成一个**解析表达式**，让整条去噪轨迹可微、可用 GRPO 训练；再配一个**精炼策略**对高分图反复"局部加噪—再生成"，在 50 步去噪下就在 Planar/Tree 上拿到 95.0%/97.5% 的 V.U.N.，并在分子优化（蛋白对接、PMO）上全面超过此前的图 RL 与遗传算法方法。

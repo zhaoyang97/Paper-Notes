@@ -13,13 +13,17 @@ tags:
   - "信息量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoLaw: Information Scaling Laws for Large Language Models with Quality-Weighted Mixture Data and Repetition
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02364](https://arxiv.org/abs/2605.02364)  
 **代码**: 无  
 **领域**: LLM 预训练 / Scaling Law / 数据配方  
-**关键词**: scaling law, 数据质量, 数据重复, 数据配方, 信息量
+**关键词**: scaling law, 数据质量, 数据重复, 数据配方, 信息量  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/](https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/)  
 
 ## 一句话总结
 作者提出 InfoLaw：把"预训练"重新定义为"按桶累积信息"的过程，每桶信息量等于"质量密度 $f_d$ × 唯一 token 数 $M_d$ × $\log K$"再乘上一个随重复次数 $R_d$ 指数衰减的因子，最终把验证损失写成 $L = \alpha\cdot\text{info}^{-\beta}$，能在 252M-1.2B 拟合后外推到 7B / 425B token，平均误差 0.15%、最大 0.96%，并直接用来搜索最优数据配方。

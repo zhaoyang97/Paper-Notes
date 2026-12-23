@@ -13,13 +13,17 @@ tags:
   - "信息合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing Deep Research: A Benchmark and Formal Definition
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5EmpOCq1Ql](https://openreview.net/forum?id=5EmpOCq1Ql)  
 **代码**: https://github.com/microsoft/LiveDRBench  
 **领域**: LLM 评测 / Deep Research / Agent benchmark  
-**关键词**: 深度研究, 形式化定义, claim 评测, 问题反演, 信息合成
+**关键词**: 深度研究, 形式化定义, claim 评测, 问题反演, 信息合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/](https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/)  
 
 ## 一句话总结
 这篇论文给"深度研究（Deep Research, DR）"这个被各家模型抢着用、却从没被严格定义过的任务下了一个形式化定义——核心不是"输出长报告"而是"搜索过程中对概念的高扇出（high fan-out）"，并据此构造了 100 道开放网络任务的 benchmark LIVEDRBENCH，用基于 claim 的精确率/召回率做客观打分，发现当前最强的 OpenAI DR 也只有 0.55 的平均 F1，系统普遍只覆盖了约一半的必要搜索查询。

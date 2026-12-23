@@ -13,6 +13,9 @@ tags:
   - "LLM推理优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre³: Enabling Deterministic Pushdown Automata for Faster Structured LLM Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ModelTC/lightllm](https://github.com/ModelTC/lightllm)  
 **领域**: LLM/NLP  
 **关键词**: 结构化生成, 约束解码, 确定性下推自动机, JSON生成, LLM推理优化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/](https://papernotes.org/ACL2025/llm_nlp/pre3_deterministic_pda_structured_gen/)  
 
 ## 一句话总结
 提出 Pre³，将 LR(1) 文法转化为确定性下推自动机（DPDA），通过预计算前缀条件边消除运行时非确定性探索，实现结构化 LLM 生成的显著加速——每 token 耗时降低最高 40%，吞吐提升最高 36%。

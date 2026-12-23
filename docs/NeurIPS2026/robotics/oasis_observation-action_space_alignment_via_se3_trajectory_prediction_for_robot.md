@@ -14,6 +14,9 @@ tags:
   - "3D空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=PGq5jFALJa](https://openreview.net/forum?id=PGq5jFALJa)  
 **项目页**: [OASIS](https://npuhandsome.github.io/OASIS_web)  
 **领域**: 机器人  
-**关键词**: 机器人操作, 视觉运动策略, 观测-动作空间对齐, SE(3)轨迹预测, 3D空间推理
+**关键词**: 机器人操作, 视觉运动策略, 观测-动作空间对齐, SE(3)轨迹预测, 3D空间推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/](https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/)  
 
 ## 一句话总结
 OASIS 用相机坐标系下的末端执行器 $SE(3)$ 轨迹监督解码器所用的隐状态，在 LIBERO 四套件和真机三套件上分别取得 97.6% 和 89.2% 的平均成功率。

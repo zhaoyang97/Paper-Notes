@@ -13,13 +13,17 @@ tags:
   - "工业质检"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Prototype Compactness and Boundary-Aware Synthesis for Unsupervised Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Multi-Prototype_Compactness_and_Boundary-Aware_Synthesis_for_Unsupervised_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 目标检测  
-**关键词**: 无监督异常检测、多原型、边界感知合成、特征级伪异常、工业质检
+**关键词**: 无监督异常检测、多原型、边界感知合成、特征级伪异常、工业质检  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/](https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/)  
 
 ## 一句话总结
 针对单原型假设在类内方差大时决策边界过松的问题，本文提出 PGBL 框架：用多原型紧凑约束（MPCC）把正常特征结构化为多个紧凑子簇，再在子簇拓扑边界处合成伪异常（BAAS），最后用判别器（DBR）精修决策面，在 MVTec-AD / VisA / Real-IAD 上的检测与定位均超越此前方法。

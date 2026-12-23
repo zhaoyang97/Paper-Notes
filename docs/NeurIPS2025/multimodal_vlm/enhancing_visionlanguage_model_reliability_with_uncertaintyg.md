@@ -13,13 +13,17 @@ tags:
   - "集成解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Vision-Language Model Reliability with Uncertainty-Guided Dropout Decoding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.06474](https://arxiv.org/abs/2412.06474)  
 **代码**: [https://github.com/kigb/DropoutDecoding](https://github.com/kigb/DropoutDecoding)  
 **领域**: 多模态VLM  
-**关键词**: VLM幻觉, 不确定性量化, 视觉token dropout, 认知不确定性, 集成解码
+**关键词**: VLM幻觉, 不确定性量化, 视觉token dropout, 认知不确定性, 集成解码  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/](https://papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/)  
 
 ## 一句话总结
 提出Dropout Decoding——将视觉token投影到文本空间后量化其认知不确定性，选择性遮掩高不确定性视觉token并通过多组遮掩结果的集成投票增强输出可靠性，无需额外训练即可显著减少LVLM的对象幻觉。

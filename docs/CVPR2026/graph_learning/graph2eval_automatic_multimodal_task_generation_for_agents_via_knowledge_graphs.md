@@ -14,13 +14,17 @@ tags:
   - "benchmark构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph2Eval: Automatic Multimodal Task Generation for Agents via Knowledge Graphs
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.00507](https://arxiv.org/abs/2510.00507)  
 **代码**: [github.com/YurunChen/Graph2Eval](https://github.com/YurunChen/Graph2Eval)  
 **领域**: 人机理解 / Agent 评估  
-**关键词**: 知识图谱, 自动任务生成, agent评估, 文档理解, 网页理解, benchmark构建
+**关键词**: 知识图谱, 自动任务生成, agent评估, 文档理解, 网页理解, benchmark构建  
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/](https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/)  
 
 ## 一句话总结
 提出 Graph2Eval，一个知识图谱驱动的 agent 评估任务自动生成框架——通过从文档/网页构建结构化知识图谱、子图采样、LLM 条件生成和多阶段过滤，自动产出语义一致（+20%）且可解（+17%）的多模态 agent 任务，构建了包含 1319 个任务的 Graph2Eval-Bench。

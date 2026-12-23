@@ -13,13 +13,17 @@ tags:
   - "深度预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncVP: Joint Diffusion for Synchronous Multi-Modal Video Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18933](https://arxiv.org/abs/2503.18933)  
 **代码**: [https://SyncVp.github.io/](https://SyncVp.github.io/)  
 **领域**: 图像生成  
-**关键词**: 多模态视频预测, 联合扩散, 跨模态注意力, 噪声共享, 深度预测
+**关键词**: 多模态视频预测, 联合扩散, 跨模态注意力, 噪声共享, 深度预测  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/](https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/)  
 
 ## 一句话总结
 提出 SyncVP 多模态视频预测框架，使用双分支扩散模型通过高效时空跨模态注意力同步生成 RGB+深度未来帧，创新地使用共享噪声和跨模态引导训练策略，在 Cityscapes 上达到 SOTA 且支持部分模态输入。

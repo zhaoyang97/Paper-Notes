@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSAIC: Learning When to Act or Refuse — Guarding Agentic Reasoning Models for Safe Multi-step Tool Use
 
 **会议**: ICML 2026  
 **arXiv**: [2603.03205](https://arxiv.org/abs/2603.03205)  
 **代码**: 待确认  
 **领域**: LLM安全 / Agent / 工具使用  
-**关键词**: 智能体安全, 工具使用, 显式安全检查, 成对偏好强化学习, GRPO
+**关键词**: 智能体安全, 工具使用, 显式安全检查, 成对偏好强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/](https://papernotes.org/ICML2026/llm_reasoning/learning_when_to_act_or_refuse_guarding_agentic_reasoning_models_for_safe_multi-/)  
 
 ## 一句话总结
 MOSAIC 把"安全决策"从隐式推理副产物变成 plan → check → act/refuse 循环里的显式一等动作（含 `<safety_thoughts>` 和 `refusal_tool`），用 LLM judge 的成对轨迹偏好 + GRPO 训练；在 Qwen2.5-7B / Qwen3-4B-Thinking / Phi-4 上零样本 OOD 减少 50% 有害行为、prompt injection 拒绝率提升 20%、隐私泄漏下降，benign 任务效用不退。

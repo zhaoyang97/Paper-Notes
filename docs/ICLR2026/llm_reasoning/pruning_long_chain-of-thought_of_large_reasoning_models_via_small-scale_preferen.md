@@ -13,13 +13,17 @@ tags:
   - "Bradley-Terry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pruning Long Chain-of-Thought of Large Reasoning Models via Small-Scale Preference Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8xSU8Oscvg](https://openreview.net/forum?id=8xSU8Oscvg)  
 **代码**: 待确认  
 **领域**: LLM推理 / 高效推理  
-**关键词**: 高效推理, CoT剪枝, 偏好优化, 长度控制, Bradley-Terry
+**关键词**: 高效推理, CoT剪枝, 偏好优化, 长度控制, Bradley-Terry  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/](https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/)  
 
 ## 一句话总结
 这篇论文提出 LCPO（Length Controlled Preference Optimization），仅用 0.8k 条偏好样本、50 步训练，靠"挑模型自己已经会做的简单题、把最短回答当 chosen、最长当 rejected"的纯长度偏好做离线对齐，把 DeepSeek-R1-Distill 系列推理模型的平均输出长度砍掉 50%+ 而几乎不掉精度。

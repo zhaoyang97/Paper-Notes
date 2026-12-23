@@ -12,13 +12,17 @@ tags:
   - "语用学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Un-considering Contextual Information: Assessing LLMs' Understanding of Indexical Elements
 
 **会议**: ACL2025  
 **arXiv**: [2506.01089](https://arxiv.org/abs/2506.01089)  
 **代码**: [metehanoguzz/LLMs-Indexicals-English](https://github.com/metehanoguzz/LLMs-Indexicals-English)  
 **领域**: LLM/NLP  
-**关键词**: 指示词理解, 共指消解, LLM语言能力评估, 语用学
+**关键词**: 指示词理解, 共指消解, LLM语言能力评估, 语用学  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/](https://papernotes.org/ACL2025/llm_nlp/un-considering_contextual_information_assessing_llms_understanding_of_indexical_/)  
 
 ## 一句话总结
 

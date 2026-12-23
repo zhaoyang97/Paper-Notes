@@ -13,13 +13,17 @@ tags:
   - "开源模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.19794](https://arxiv.org/abs/2506.19794)  
 **代码**: [github.com/zjunlp/DataMind](https://github.com/zjunlp/DataMind)  
 **领域**: 代码智能  
-**关键词**: 数据分析, LLM Agent, 战略规划, 数据合成, 开源模型
+**关键词**: 数据分析, LLM Agent, 战略规划, 数据合成, 开源模型  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/](https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/)  
 
 ## 一句话总结
 

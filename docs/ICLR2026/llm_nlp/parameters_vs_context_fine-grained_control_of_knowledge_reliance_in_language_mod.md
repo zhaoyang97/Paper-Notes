@@ -13,13 +13,17 @@ tags:
   - "上下文忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TJ3DqFiGau](https://openreview.net/forum?id=TJ3DqFiGau)  
 **代码**: https://github.com/byronBBL/CK-PLUG  
 **领域**: LLM / NLP  
-**关键词**: RAG, 知识冲突, 解码干预, 参数知识, 上下文忠实度
+**关键词**: RAG, 知识冲突, 解码干预, 参数知识, 上下文忠实度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/](https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/)  
 
 ## 一句话总结
 本文提出 CK-PLUG，一个即插即用、无需训练的解码期方法：先用「置信增益（Confidence Gain）」逐 token 检测参数知识与检索上下文的冲突，再对冲突 token 用单一超参 $\alpha$ 加权融合「参数侧」和「上下文侧」两套概率分布，从而在「更信自己」与「更信检索」之间做连续、双向、可控的调节——在 LLaMA3-8B 上能把记忆召回率（MR）在 9.9%–71.9% 区间任意拨动，同时保持生成流畅度。

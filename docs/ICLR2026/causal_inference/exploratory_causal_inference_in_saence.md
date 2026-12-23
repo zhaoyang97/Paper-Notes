@@ -14,6 +14,9 @@ tags:
   - "神经效应搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploratory Causal Inference in SAEnce
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 可解释性  
 **关键词**: 探索性因果推断, 稀疏自编码器, 基础模型, 多重假设检验, 处理效应发现, 神经效应搜索  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/](https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/)  
 
 ## 一句话总结
 本文提出"探索性因果推断"范式：不再让科学家事先假设要测什么效应，而是用基础模型+稀疏自编码器把高维原始观测（如蚂蚁行为视频）映射成可解释的神经通道，再用一个名为 **Neural Effect Search** 的递归分层检验算法，从数据里自动发现随机对照试验中被处理（treatment）真正影响的未知结果变量。

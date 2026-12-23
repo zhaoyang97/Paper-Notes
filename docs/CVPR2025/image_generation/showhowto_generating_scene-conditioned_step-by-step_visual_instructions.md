@@ -13,13 +13,17 @@ tags:
   - "分步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01987](https://arxiv.org/abs/2412.01987)  
 **代码**: [https://soczech.github.io/showhowto/](https://soczech.github.io/showhowto/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 视觉指令生成, 视频扩散模型, 教学视频, 场景一致性, 分步生成
+**关键词**: 视觉指令生成, 视频扩散模型, 教学视频, 场景一致性, 分步生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/](https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/)  
 
 ## 一句话总结
 

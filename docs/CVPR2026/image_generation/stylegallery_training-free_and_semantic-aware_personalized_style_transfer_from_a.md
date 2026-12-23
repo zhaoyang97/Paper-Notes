@@ -13,13 +13,17 @@ tags:
   - "区域匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleGallery_Training-free_and_Semantic-aware_Personalized_Style_Transfer_from_Arbitrary_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/iiiiiiiword/StyleGallery  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 风格迁移, 训练免, 语义感知, 扩散特征聚类, 区域匹配
+**关键词**: 风格迁移, 训练免, 语义感知, 扩散特征聚类, 区域匹配  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/](https://papernotes.org/CVPR2026/image_generation/stylegallery_training-free_and_semantic-aware_personalized_style_transfer_from_a/)  
 
 ## 一句话总结
 StyleGallery 是一个训练免的语义感知风格迁移框架：它先用扩散模型的中间特征对内容图做无监督语义聚类，再用统计/语义/几何三个维度把内容区域与任意张参考风格图中最相关的区域自适应匹配，最后用区域风格损失引导扩散采样，从而在不要外部掩码的前提下实现可解释、可个性化定制的细粒度风格迁移。

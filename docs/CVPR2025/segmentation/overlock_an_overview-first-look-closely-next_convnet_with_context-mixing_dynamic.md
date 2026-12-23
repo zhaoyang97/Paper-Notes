@@ -13,13 +13,17 @@ tags:
   - "骨干网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OverLoCK: An Overview-first-Look-Closely-next ConvNet with Context-Mixing Dynamic Kernels
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20087](https://arxiv.org/abs/2502.20087)  
 **代码**: [https://bit.ly/OverLoCK](https://bit.ly/OverLoCK)  
 **领域**: 分割/视觉骨干网络  
-**关键词**: 卷积神经网络, 自顶向下注意力, 动态卷积, 长程依赖, 骨干网络
+**关键词**: 卷积神经网络, 自顶向下注意力, 动态卷积, 长程依赖, 骨干网络  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/](https://papernotes.org/CVPR2025/segmentation/overlock_an_overview-first-look-closely-next_convnet_with_context-mixing_dynamic/)  
 
 ## 一句话总结
 

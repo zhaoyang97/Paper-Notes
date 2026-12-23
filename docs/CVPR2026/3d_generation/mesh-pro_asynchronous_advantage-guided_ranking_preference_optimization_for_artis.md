@@ -14,13 +14,17 @@ tags:
   - "online RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.00526](https://arxiv.org/abs/2603.00526)  
 **代码**: 待确认  
 **领域**:3D生成与编辑  
-**关键词**: mesh generation, reinforcement-learning, preference optimization, artist-style mesh, quadrilateral mesh, online RL
+**关键词**: mesh generation, reinforcement-learning, preference optimization, artist-style mesh, quadrilateral mesh, online RL  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/](https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/)  
 
 ## 一句话总结
 提出 Mesh-Pro，首个面向3D四边形网格生成的异步在线强化学习框架，核心算法 ARPO（Advantage-guided Ranking Preference Optimization）通过 Plackett-Luce 排名模型与优势函数加权相结合，在效率（较离线 DPO 快 3.75x）和泛化性上同时取得提升，实现 artist-style 和 dense mesh 的 SOTA 生成质量。

@@ -13,13 +13,17 @@ tags:
   - "实时调色"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hist2Style: Histogram-Guided Stylization with Bilateral Grids
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Galor_Hist2Style_Histogram-Guided_Stylization_with_Bilateral_Grids_CVPR_2026_paper.html)  
 **代码**: 项目页 dgalor.github.io/hist2style/（论文未给出明确仓库链接）  
 **领域**: 图像生成 / 写实风格迁移  
-**关键词**: 写实风格迁移、双边网格、直方图条件、模型蒸馏、实时调色
+**关键词**: 写实风格迁移、双边网格、直方图条件、模型蒸馏、实时调色  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/](https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/)  
 
 ## 一句话总结
 Hist2Style 把一个大型图像编辑模型蒸馏进一个仅 1.5M 参数的轻量网络，用「双边网格 + 颜色直方图条件」把风格迁移限制成局部仿射的色调/色彩变换，从而在保住内容结构、杜绝幻觉的同时，做到高分辨率实时、且用户可以直接拖动直方图交互调色。

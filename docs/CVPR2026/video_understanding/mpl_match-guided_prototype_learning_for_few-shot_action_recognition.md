@@ -13,13 +13,17 @@ tags:
   - "关键帧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPL: Match-guided Prototype Learning for Few-shot Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/jayzh-research/MPL-FSAR （有）  
 **领域**: 视频理解  
-**关键词**: 少样本动作识别, 原型学习, 视频匹配, 跨样本注意力, 关键帧
+**关键词**: 少样本动作识别, 原型学习, 视频匹配, 跨样本注意力, 关键帧  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/)  
 
 ## 一句话总结
 针对少样本动作识别里「原型学习」和「视频匹配」各自为政、原型与匹配方法不兼容的问题，MPL 把匹配结果反过来用作原型构造的引导信号——先用样本级 E-Match 借 query 语义增强 support 原型、再用跨样本注意力聚合共享动作模式、最后用帧级 K-Match 做精细化，从粗到细地造出更判别、且天然兼容匹配机制的类原型，在四个数据集上刷到 SOTA。

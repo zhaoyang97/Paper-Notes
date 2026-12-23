@@ -13,13 +13,17 @@ tags:
   - "个性化联邦学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Resource-Constrained and Data-Heterogeneity in Federated Learning with Double-Weight Sparse Pack
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.01840](https://arxiv.org/abs/2601.01840)  
 **代码**: [https://github.com/NigeloYang/FedCSPACK](https://github.com/NigeloYang/FedCSPACK)  
 **领域**: 优化  
-**关键词**: 联邦学习, 数据异质性, 资源受限, 稀疏通信, 个性化联邦学习
+**关键词**: 联邦学习, 数据异质性, 资源受限, 稀疏通信, 个性化联邦学习  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/](https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/)  
 
 ## 一句话总结
 

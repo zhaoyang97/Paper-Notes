@@ -13,13 +13,17 @@ tags:
   - "视频问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReWind: Understanding Long Videos with Instructed Learnable Memory
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15556](https://arxiv.org/abs/2411.15556)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 长视频理解, 可学习记忆, 视觉语言模型, 动态帧选择, 视频问答
+**关键词**: 长视频理解, 可学习记忆, 视觉语言模型, 动态帧选择, 视频问答  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/](https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/)  
 
 ## 一句话总结
 

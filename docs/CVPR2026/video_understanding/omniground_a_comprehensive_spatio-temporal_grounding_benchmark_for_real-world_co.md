@@ -13,13 +13,17 @@ tags:
   - "训练无关基线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniGround: A Comprehensive Spatio-Temporal Grounding Benchmark for Real-World Complex Scenarios
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_OmniGround_A_Comprehensive_Spatio-Temporal_Grounding_Benchmark_for_Real-World_Complex_Scenarios_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 时空视频定位、STVG benchmark、多模态大模型、标注流水线、训练无关基线
+**关键词**: 时空视频定位、STVG benchmark、多模态大模型、标注流水线、训练无关基线  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/](https://papernotes.org/CVPR2026/video_understanding/omniground_a_comprehensive_spatio-temporal_grounding_benchmark_for_real-world_co/)  
 
 ## 一句话总结
 针对时空视频定位（STVG）现有数据集类别单一、场景过简的问题，本文构建了覆盖 81 类、3,475 段真实复杂视频的 OmniGround 基准，配套提出前-后-精修（FBR）标注流水线、四维数据质量评估框架 DeepSTG，并给出一个训练无关的两阶段基线 PG-TAF，在四个基准上把 SOTA 在 OmniGround 上的定位精度拉回 25.6%/35.6%（m_tIoU/m_vIoU 相对提升）。

@@ -13,6 +13,9 @@ tags:
   - "概念聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Low-Rank Traps: Interpretable Visual Concept Learning via Implicit Vector Quantization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Daryl-GSJ/IVQ-CBM](https://github.com/Daryl-GSJ/IVQ-CBM)  
 **领域**: 可解释 AI / 概念瓶颈模型 (interpretability)  
 **关键词**: Concept Bottleneck Model, 表征坍缩, 隐式向量量化, 多对多对齐, 概念聚合  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/](https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/)  
 
 ## 一句话总结
 针对概念瓶颈模型 (CBM) 训练中 patch 特征退化到低秩子空间、破坏视觉-概念多对多对齐的「表征坍缩」问题，本文提出把向量量化目标当成正则项而非硬瓶颈的 **隐式向量量化 (IVQ)**，配合 **Magnet Attention** 把高秩 patch 特征聚合成概念原型，在 8 个医学 + 5 个通用基准上同时拿下 SOTA 精度与更好的可解释一致性。

@@ -13,13 +13,17 @@ tags:
   - "RGB-D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REL-SF4PASS: Panoramic Semantic Segmentation with REL Depth Representation and Spherical Fusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.16788](https://arxiv.org/abs/2601.16788)  
 **代码**: 无  
 **领域**: 语义分割  
-**关键词**: 全景语义分割, 深度表示, 多模态融合, 柱面坐标, RGB-D
+**关键词**: 全景语义分割, 深度表示, 多模态融合, 柱面坐标, RGB-D  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/](https://papernotes.org/CVPR2026/segmentation/rel-sf4pass_panoramic_semantic_segmentation_with_rel_depth_representation_and_sp/)  
 
 ## 一句话总结
 

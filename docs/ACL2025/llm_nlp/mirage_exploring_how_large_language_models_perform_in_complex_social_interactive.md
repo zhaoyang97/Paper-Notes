@@ -13,13 +13,17 @@ tags:
   - "信任与欺骗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRAGE: Exploring How Large Language Models Perform in Complex Social Interactive Environments
 
 **会议**: ACL 2025  
 **arXiv**: [2501.01652](https://arxiv.org/abs/2501.01652)  
 **代码**: [GitHub](https://github.com/)（论文声明数据集和模拟代码已公开）  
 **领域**: LLM/NLP  
-**关键词**: 社会交互评估, 角色扮演, 剧本杀, LLM 评测, 信任与欺骗
+**关键词**: 社会交互评估, 角色扮演, 剧本杀, LLM 评测, 信任与欺骗  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/](https://papernotes.org/ACL2025/llm_nlp/mirage_exploring_how_large_language_models_perform_in_complex_social_interactive/)  
 
 ## 一句话总结
 

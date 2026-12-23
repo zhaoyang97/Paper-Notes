@@ -13,13 +13,17 @@ tags:
   - "optimal transport"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Beyond the Support: Adversarial Training on Unsupervised Jailbroken Activation Simulation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24535](https://arxiv.org/abs/2605.24535)  
 **代码**: 无  
 **领域**: LLM 安全 / 越狱防御 / 激活引导 / 对抗训练  
-**关键词**: safety steering, jailbreak defense, unsupervised latent direction, bi-level adversarial training, optimal transport
+**关键词**: safety steering, jailbreak defense, unsupervised latent direction, bi-level adversarial training, optimal transport  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/](https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/)  
 
 ## 一句话总结
 论文针对监督式 safety steering 在未见越狱攻击上失效的问题，提出用"无监督潜在方向发现 + 双层对抗训练"在激活空间里凭空模拟出新型 jailbroken 状态，并把这些模拟状态当作对抗样本来训练一个 OT 势函数（其梯度构成空间变化的引导场），在三个 LLM × 六类经典越狱上把攻击成功率压到大多数 <5% 且基本不伤害良性效用。

@@ -12,13 +12,17 @@ tags:
   - "少数群体偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Spurious Correlation via Distributionally Robust Learning with Hierarchical Ambiguity Sets
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.02818](https://arxiv.org/abs/2510.02818)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 虚假相关, 分布鲁棒优化, 层次模糊集, Wasserstein距离, 少数群体偏移
+**关键词**: 虚假相关, 分布鲁棒优化, 层次模糊集, Wasserstein距离, 少数群体偏移  
+**网页版**: [https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/](https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/)  
 
 ## 一句话总结
 提出层次化DRO框架，同时捕获组间（group proportion shifts）和组内（intra-group distributional shifts）不确定性。使用W_∞距离在语义空间定义组内模糊集，在标准基准上达SOTA，且在新设计的少数群体分布偏移设置下——其他方法均失败时——仍保持强鲁棒性。

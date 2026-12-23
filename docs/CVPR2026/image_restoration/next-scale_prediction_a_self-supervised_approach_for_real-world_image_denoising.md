@@ -13,13 +13,17 @@ tags:
   - "真实噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Scale Prediction: A Self-Supervised Approach for Real-World Image Denoising
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_Next-Scale_Prediction_A_Self-Supervised_Approach_for_Real-World_Image_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/XLearning-SCU/2026-CVPR-NSP  
 **领域**: 图像恢复 / 自监督去噪  
-**关键词**: 自监督去噪, 盲点网络, 像素重排下采样, 跨尺度训练对, 真实噪声
+**关键词**: 自监督去噪, 盲点网络, 像素重排下采样, 跨尺度训练对, 真实噪声  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/](https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/)  
 
 ## 一句话总结
 NSP 借鉴视觉自回归的「下一尺度预测」，让盲点网络（BSN）以大下采样因子得到的**低分辨率、已解相关**子图为输入、去预测小下采样因子对应的**高分辨率、保细节**目标，从而把「噪声解相关」和「细节保留」这对长期对抗的目标在不同尺度上各自解决，在真实去噪基准上刷到自监督 SOTA，还顺带白送一个噪声图超分能力。

@@ -13,13 +13,17 @@ tags:
   - "教师选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Understanding Adversarial Distillation: Why Robust Teachers Fail
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21999](https://arxiv.org/abs/2605.21999)  
 **代码**: 无  
 **领域**: 模型压缩 / 对抗鲁棒性 / 知识蒸馏  
-**关键词**: 对抗蒸馏, 鲁棒过拟合, 不可学习样本, 特征学习理论, 教师选择
+**关键词**: 对抗蒸馏, 鲁棒过拟合, 不可学习样本, 特征学习理论, 教师选择  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/](https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/)  
 
 ## 一句话总结
 本文识别出对抗训练数据中存在一个跨方法稳定的「鲁棒不可学习集」，并通过两层网络的特征学习理论证明：当强鲁棒教师在这些样本上给出高置信监督时，会迫使学生记忆伪噪声进而触发鲁棒过拟合，反之教师在这些样本上保持高熵即可抑制噪声梯度，由此给出基于不可学习样本预测熵的教师选择准则。

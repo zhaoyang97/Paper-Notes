@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DETACH: Decomposed Spatio-Temporal Alignment for Exocentric Video and Ambient Sensors with Staged Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/JaemoJeong/DETACH  
 **领域**: 视频理解  
 **关键词**: 跨模态对齐, 人体动作识别, 环境传感器, 时空解耦, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/](https://papernotes.org/CVPR2026/video_understanding/detach_decomposed_spatio-temporal_alignment_for_exocentric_video_and_ambient_sen/)  
 
 ## 一句话总结
 针对"固定摄像头视频 + 环境传感器"这一全新的非侵入式动作识别场景，DETACH 把视频和传感器都拆成"空间分量 + 时间分量"，先用在线聚类建立跨模态的空间对应，再用空间引导的加权对比损失做细粒度时间对齐，在 Opportunity++ / HWU-USP 上比改编自第一人称基线的方法 F1 提升最高 30%、mAP 提升最高 50%。

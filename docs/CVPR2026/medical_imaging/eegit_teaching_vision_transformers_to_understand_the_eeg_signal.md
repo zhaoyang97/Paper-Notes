@@ -13,6 +13,9 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEGiT: Teaching Vision Transformers to Understand the EEG signal
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 脑信号解码 / 医学图像  
 **关键词**: EEG 解码, Vision Transformer, 跨模态对齐, 视觉先验迁移, 脑机接口  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/](https://papernotes.org/CVPR2026/medical_imaging/eegit_teaching_vision_transformers_to_understand_the_eeg_signal/)  
 
 ## 一句话总结
 EEGiT 把一维 EEG 时序信号"画"成形如图像 patch 的二维 EEG patch，从而能直接拿在 ImageNet-21K 上预训练好的 ViT 当 EEG 编码器，用图像域的视觉先验缓解 EEG 数据稀缺，在 THINGS-EEG 检索与 EEG-3D 分类上都刷到 SOTA。

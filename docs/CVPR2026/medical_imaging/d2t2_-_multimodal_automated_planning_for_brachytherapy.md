@@ -13,13 +13,17 @@ tags:
   - "可微Gamma损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2T2 - Multimodal Automated Planning for Brachytherapy
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Moore_D2T2_-_Multimodal_Automated_Planning_for_Brachytherapy_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开，数据集为院内私有）  
 **领域**: 医学图像  
-**关键词**: 近距离放疗, 自动放疗计划, 物理约束网络, 概念瓶颈, 可微Gamma损失
+**关键词**: 近距离放疗, 自动放疗计划, 物理约束网络, 概念瓶颈, 可微Gamma损失  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/](https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/)  
 
 ## 一句话总结
 D2T2 用一个「DiT 预测每个驻留位置的驻留时间 → 物理层把驻留时间线性组合成剂量」的两阶段网络，端到端地直接预测可临床交付的近距离放疗机器参数，配合一个把 Gamma 指数变成可微损失的代理网络，单次前向就比现有 SOTA 更准、并把规划耗时从数十分钟压到 0.1 秒。

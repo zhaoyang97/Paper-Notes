@@ -13,13 +13,17 @@ tags:
   - "批量排序奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Perceptual Judgment Bias in Multimodal LLM-as-a-Judge via Perceptual Perturbation and Reward Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02578](https://arxiv.org/abs/2606.02578)  
 **代码**: https://perception-judge.github.io/ (项目页)  
 **领域**: 多模态VLM  
-**关键词**: MLLM 评判, 感知判断偏差, 视觉扰动, GRPO, 批量排序奖励
+**关键词**: MLLM 评判, 感知判断偏差, 视觉扰动, GRPO, 批量排序奖励  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/)  
 
 ## 一句话总结
 本文揭示并形式化 MLLM-as-a-Judge 的"感知判断偏差"——评判模型在视觉证据与文本叙述冲突时倾向于奖励语言上更流畅的回答，并通过构造感知扰动数据集 PPJD 与基于 GRPO 的批量排序奖励训练，仅用 3k 样本就让 7B 评判器在多模态评测一致性、单分预测、批量排序三类协议上同时大幅超越同尺寸基线。

@@ -13,13 +13,17 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUANTIPHY: A Quantitative Benchmark Evaluating Physical Reasoning Abilities of Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Puyin_QUANTIPHY_A_Quantitative_Benchmark_Evaluating_Physical_Reasoning_Abilities_of_Vision-Language_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 物理推理、运动学推断、定量评测、VLM 基准、视频理解
+**关键词**: 物理推理、运动学推断、定量评测、VLM 基准、视频理解  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/](https://papernotes.org/CVPR2026/vlm_reasoning/quantiphy_a_quantitative_benchmark_evaluating_physical_reasoning_abilities_of_vi/)  
 
 ## 一句话总结
 QUANTIPHY 是首个**定量**评测 VLM 物理推理能力的基准：给定一段视频和某个物体的单一物理先验（尺寸 / 速度 / 加速度，真实世界单位），要求模型推断目标物体的运动学量的**数值**，用 3.3K+ 视频-文本实例和数值真值，揭示出当前 VLM「语言上听起来合理、数值上系统性错误」的鸿沟——它们更多依赖预训练世界知识而非忠实使用给定的视觉与文本输入。

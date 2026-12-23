@@ -13,13 +13,17 @@ tags:
   - "几何-外观联合隐空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Gen3R_3D_Scene_Generation_Meets_Feed-Forward_Reconstruction_CVPR_2026_paper.html)（项目页 <https://xdimlab.github.io/Gen3R/>）  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D场景生成, 前馈重建, VGGT, 视频扩散, 几何-外观联合隐空间
+**关键词**: 3D场景生成, 前馈重建, VGGT, 视频扩散, 几何-外观联合隐空间  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/](https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/)  
 
 ## 一句话总结
 Gen3R 把前馈重建模型 VGGT 改造成一个"几何 VAE"，让它产出的几何隐变量和预训练视频扩散模型的外观隐变量对齐到同一个隐空间，然后微调视频扩散模型联合生成 RGB 视频 + 全局一致点云/深度/相机，在单图、双图条件下的 3D 场景生成都拿到 SOTA，还能反过来增强重建的鲁棒性。

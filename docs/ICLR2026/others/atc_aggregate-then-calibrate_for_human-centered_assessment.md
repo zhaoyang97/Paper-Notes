@@ -12,6 +12,9 @@ tags:
   - "单调投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtC: Aggregate-then-Calibrate for Human-centered Assessment
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 人本评估 / 评分聚合与校准  
 **关键词**: 人本评估, 排序聚合, 等渗回归, 标注者异质性, 单调投影  
+**网页版**: [https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/](https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/)  
 
 ## 一句话总结
 AtC 提出"先聚合、再校准"两阶段框架：先用考虑标注者可靠性的异质 Thurstone 模型把人的成对比较聚成一个共识排序，再把任意预测模型的打分通过等渗投影对齐到这个排序上，从而在没有可验证真值时同时拿到"人给的可靠次序"和"模型给的一致量纲"。

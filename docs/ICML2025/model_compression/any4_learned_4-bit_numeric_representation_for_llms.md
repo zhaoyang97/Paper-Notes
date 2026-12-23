@@ -13,13 +13,17 @@ tags:
   - "查找表"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # any4: Learned 4-bit Numeric Representation for LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2507.04610](https://arxiv.org/abs/2507.04610)  
 **代码**: [https://github.com/facebookresearch/any4](https://github.com/facebookresearch/any4)  
 **领域**: 模型压缩  
-**关键词**: 量化, 4-bit, LLM推理, 非均匀量化, 查找表
+**关键词**: 量化, 4-bit, LLM推理, 非均匀量化, 查找表  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/](https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/)  
 
 ## 一句话总结
 提出 any4——一种通过 k-means 聚类学习每行权重矩阵的最优 4-bit 非均匀量化码本的方法，无需权重/激活预处理，在 Llama 2/3、Mistral、Mixtral 上均优于 int4/fp4/nf4，且仅用单个校准样本即可。

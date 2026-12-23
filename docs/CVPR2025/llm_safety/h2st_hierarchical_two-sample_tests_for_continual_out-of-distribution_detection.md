@@ -13,13 +13,17 @@ tags:
   - "无阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H2ST: Hierarchical Two-Sample Tests for Continual Out-of-Distribution Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14832](https://arxiv.org/abs/2503.14832)  
 **代码**: [https://github.com/YuhangLiuu/H2ST](https://github.com/YuhangLiuu/H2ST)  
 **领域**: 安全  
-**关键词**: OOD检测、增量学习、两样本检验、层次化架构、无阈值
+**关键词**: OOD检测、增量学习、两样本检验、层次化架构、无阈值  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/](https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/)  
 
 ## 一句话总结
 提出H2ST方法，用层次化的两样本检验架构实现增量学习中的OOD检测——每个任务对应一个特征级别的源-目标二分类器层，通过Clopper-Pearson置信区间假设检验自动判定ID/OOD（无需手动阈值），同时提供任务ID预测能力，在7个基准上优于MSP/Energy/ODIN且计算效率提升$(T+1)/2$倍。

@@ -13,13 +13,17 @@ tags:
   - "速度场校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Lunch for Stabilizing Rectified Flow Inversion
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11850](https://arxiv.org/abs/2602.11850)  
 **代码**: 无  
 **领域**: 扩散模型/图像编辑  
-**关键词**: Rectified Flow, 反演稳定性, Proximal-Mean Inversion, 图像编辑, 速度场校正
+**关键词**: Rectified Flow, 反演稳定性, Proximal-Mean Inversion, 图像编辑, 速度场校正  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/](https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/)  
 
 ## 一句话总结
 提出PMI（Proximal-Mean Inversion）和mimic-CFG两个无训练方法，通过将速度场向其历史均值做近端梯度校正来稳定Rectified Flow反演，在PIE-Bench上以更少的NFE达到SOTA的重建和编辑质量。

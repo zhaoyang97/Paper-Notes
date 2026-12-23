@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMN: A Compositional Framework for Jailbreaking Multimodal LLMs with Multi-Image Inputs
 
 **会议**: ACL2026  
 **arXiv**: [2605.18915](https://arxiv.org/abs/2605.18915)  
 **代码**: 未在 cache 中报告  
 **领域**: 多模态VLM / AI安全  
-**关键词**: 多图输入, MLLM安全, 越狱评测, 多模态防御, 安全对齐
+**关键词**: 多图输入, MLLM安全, 越狱评测, 多模态防御, 安全对齐  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/](https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/)  
 
 ## 一句话总结
 这篇论文提出 DMN，用分布式指令、多模态证据和数字链辅助任务组合成多图越狱评测框架，证明当前支持多图输入的 MLLM 在跨图安全对齐上存在明显弱点，同时给出一个 multi-image-aware filter 作为初步防御。

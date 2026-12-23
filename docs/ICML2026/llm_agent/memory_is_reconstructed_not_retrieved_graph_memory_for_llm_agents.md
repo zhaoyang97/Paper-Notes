@@ -13,13 +13,17 @@ tags:
   - "Cue-Tag-Content"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents
 
 **会议**: ICML2026  
 **arXiv**: [2606.06036](https://arxiv.org/abs/2606.06036)  
 **代码**: https://github.com/Ji-shuo/MRAgent  
 **领域**: Agent  
-**关键词**: LLM 智能体, 长程记忆, 主动记忆重构, 关联记忆图, Cue-Tag-Content
+**关键词**: LLM 智能体, 长程记忆, 主动记忆重构, 关联记忆图, Cue-Tag-Content  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/](https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/)  
 
 ## 一句话总结
 MRAgent 把"先检索后推理"的静态记忆范式换成"边推理边重构"，用一个 Cue–Tag–Content 关联记忆图加一套主动重构循环，让智能体根据中间证据动态选择遍历方向、剪掉无关分支，在 LoCoMo / LongMemEval 上相对最强基线最高提升 23%，同时把 token 和耗时大幅压低。

@@ -13,13 +13,17 @@ tags:
   - "knowledge conflict"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Context-Faithfulness in Large Language Models: The Roles of Memory Strength and Evidence Style
 
 **会议**: ACL 2025  
 **arXiv**: [2409.10955](https://arxiv.org/abs/2409.10955)  
 **代码**: [https://github.com/liyp0095/ContextFaithful](https://github.com/liyp0095/ContextFaithful)  
 **领域**: LLM/NLP  
-**关键词**: context faithfulness, RAG, memory strength, evidence style, knowledge conflict
+**关键词**: context faithfulness, RAG, memory strength, evidence style, knowledge conflict  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/](https://papernotes.org/ACL2025/llm_nlp/investigating_context-faithfulness_in_large_language_models_the_roles_of_memory_/)  
 
 ## 一句话总结
 通过测量 LLM 对同一问题不同释义的回答一致性来量化"记忆强度"，发现 LLM 对外部证据的接受度与记忆强度高度负相关，且改写式证据比重复或详细证据更有效。

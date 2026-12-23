@@ -13,13 +13,17 @@ tags:
   - "手势表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I See What You Mean: Co-Speech Gestures for Reference Resolution in Multimodal Dialogue
 
 **会议**: ACL 2025  
 **arXiv**: [2503.00071](https://arxiv.org/abs/2503.00071)  
 **代码**: [https://github.com/EsamGhaleb/ReferenceResolution](https://github.com/EsamGhaleb/ReferenceResolution)  
 **领域**: 多模态理解 / 人机交互  
-**关键词**: 表征性手势, 指称消解, 多模态对话, 自监督预训练, 手势表示学习
+**关键词**: 表征性手势, 指称消解, 多模态对话, 自监督预训练, 手势表示学习  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/](https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/)  
 
 ## 一句话总结
 提出自监督预训练方法学习表征性共语手势（co-speech iconic gestures）的嵌入表示，将骨骼动作 grounded 到语言中，在面对面对话的指称消解任务上证明手势与语音的互补性——手势+语音准确率 31% 远超单独语音 24% 或手势 19%。

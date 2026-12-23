@@ -13,13 +13,17 @@ tags:
   - "弃权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is That Your Final Answer? Test-Time Scaling Improves Selective Question Answering
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13962](https://arxiv.org/abs/2502.13962)  
 **代码**: [https://github.com/wjurayj/final_answer](https://github.com/wjurayj/final_answer)  
 **领域**: LLM推理  
-**关键词**: 测试时缩放, selective question answering, 置信度校准, compute budget, 弃权
+**关键词**: 测试时缩放, selective question answering, 置信度校准, compute budget, 弃权  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/](https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/)  
 
 ## 一句话总结
 首次评估 test-time scaling 模型（DeepSeek R1、S1）在选择性问答（允许拒绝回答）场景下的表现，发现增加推理计算不仅提高正确率还提升对正确答案的置信度，提出基于置信度阈值的选择函数和 "Jeopardy Odds" 效用函数来评估非零错误惩罚下的 test-time scaling 性能。

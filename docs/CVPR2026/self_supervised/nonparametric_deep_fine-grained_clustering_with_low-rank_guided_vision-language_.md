@@ -13,13 +13,17 @@ tags:
   - "狄利克雷过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Deep Fine-grained Clustering with Low-Rank Guided Vision-Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Nonparametric_Deep_Fine-grained_Clustering_with_Low-Rank_Guided_Vision-Language_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/HenryWells02/VLMFine-Clustering  
 **领域**: 自监督 / 深度聚类 / 多模态VLM  
-**关键词**: 细粒度聚类, 低秩引导, VLM 教师, 正交约束, 狄利克雷过程
+**关键词**: 细粒度聚类, 低秩引导, VLM 教师, 正交约束, 狄利克雷过程  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/](https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/)  
 
 ## 一句话总结
 用冻结 VLM 当"教师"把无监督细粒度聚类的低秩压缩重写成 top-k 选择，再叠加扰动实例对比 + 簇心正交约束，最后塞进狄利克雷过程变分推断里同时学表征并自动推断簇数，在 CUB/Dogs/Flower/Pet 等细粒度基准上刷出 SOTA。

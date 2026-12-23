@@ -13,13 +13,17 @@ tags:
   - "事实性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArgHiTZ at ArchEHR-QA 2025: A Two-Step Divide and Conquer Approach to Patient Question Answering for Top Factuality
 
 **会议**: ACL 2025  
 **arXiv**: [2506.12886](https://arxiv.org/abs/2506.12886)  
 **代码**: [https://github.com/hitz-zentroa/ArchEHR-ArgHiTZ](https://github.com/hitz-zentroa/ArchEHR-ArgHiTZ)  
 **领域**: 医疗NLP  
-**关键词**: 患者问答, 电子健康记录, 共享任务, 两阶段方法, 事实性
+**关键词**: 患者问答, 电子健康记录, 共享任务, 两阶段方法, 事实性  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/](https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/)  
 
 ## 一句话总结
 在 ArchEHR-QA 2025 共享任务中提出两阶段"分治"方法：先用重排序模型从电子健康记录中提取关键句子，再用小型医学 LLM 生成回复，在不使用外部知识的情况下取得事实性排名第一、总分第 8/30 的成绩。

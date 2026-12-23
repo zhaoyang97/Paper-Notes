@@ -13,13 +13,17 @@ tags:
   - "masked language modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging
 
 **会议**: AAAI2026 Oral  
 **arXiv**: [2511.14806](https://arxiv.org/abs/2511.14806)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: DNA foundation model, token merging, dynamic tokenization, genome modeling, masked language modeling
+**关键词**: DNA foundation model, token merging, dynamic tokenization, genome modeling, masked language modeling  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/](https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/)  
 
 ## 一句话总结
 提出 MergeDNA，通过可微分 Token Merging 实现上下文感知的动态 DNA tokenization，结合层次化 autoencoder 和自适应 masked token modeling 预训练，380M 参数超越 1.3B GENERator。

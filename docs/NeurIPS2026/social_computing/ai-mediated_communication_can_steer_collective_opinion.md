@@ -13,6 +13,9 @@ tags:
   - "collective opinion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI-Mediated Communication Can Steer Collective Opinion
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2jvTv6EcKS](https://openreview.net/forum?id=2jvTv6EcKS)  
 **代码**: [https://github.com/stsirtsis/llm-opinion-formation](https://github.com/stsirtsis/llm-opinion-formation)  
 **领域**: 社会计算  
-**关键词**: AI-mediated communication, opinion dynamics, Friedkin-Johnsen model, algorithmic bias, collective opinion
+**关键词**: AI-mediated communication, opinion dynamics, Friedkin-Johnsen model, algorithmic bias, collective opinion  
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/](https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/)  
 
 ## 一句话总结
 本文揭示了主流大语言模型在润色和撰写有争议议题时普遍存在方向性偏见，并通过拓展经典 Friedkin-Johnsen 观点动力学模型与真实社交网络模拟，证明网络传播机制会放大单次 AI 偏见达 9.2 倍，进而系统性操纵群体长期意见演化。

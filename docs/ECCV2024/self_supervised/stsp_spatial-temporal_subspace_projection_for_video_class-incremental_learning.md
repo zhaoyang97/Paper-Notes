@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STSP: Spatial-Temporal Subspace Projection for Video Class-Incremental Learning
 
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4106_ECCV_2024_paper.php)
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 视频类增量学习, 子空间投影, 正交约束, 梯度投影, 灾难性遗忘
+**关键词**: 视频类增量学习, 子空间投影, 正交约束, 梯度投影, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)  
 
 ## 一句话总结
 提出空间-时间子空间投影（STSP）方法解决视频类增量学习中的灾难性遗忘问题，通过时间子空间分类器（TSC）用正交子空间基表示每个类别，并通过空间梯度投影（SGP）将梯度约束在旧任务特征的零空间中，在HMDB51、UCF101和SSv2上达到SOTA。

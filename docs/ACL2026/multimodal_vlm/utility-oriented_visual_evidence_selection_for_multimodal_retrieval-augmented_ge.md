@@ -13,6 +13,9 @@ tags:
   - "检索重排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Hcnaeg/utility-mrag  
 **领域**: 信息检索  
 **关键词**: 多模态RAG, 视觉证据选择, 信息增益, 轻量代理模型, 检索重排  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/](https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/)  
 
 ## 一句话总结
 本文把多模态 RAG 的图像选择从“语义相似度排序”改成“对最终回答是否有用”的效用估计，并用轻量多模态代理模型高效预测证据 helpfulness，在 MRAG-Bench 和 Visual-RAG 上同时提升回答质量和推理效率。

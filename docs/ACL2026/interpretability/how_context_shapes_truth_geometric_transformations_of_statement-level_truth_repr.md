@@ -13,13 +13,17 @@ tags:
   - "相对幅度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Context Shapes Truth: Geometric Transformations of Statement-level Truth Representations in LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2601.06599](https://arxiv.org/abs/2601.06599)  
 **代码**: 有（论文页脚注提供）  
 **领域**: 可解释性 / 表示几何  
-**关键词**: 真值向量, 残差流, 上下文, 方向变化, 相对幅度
+**关键词**: 真值向量, 残差流, 上下文, 方向变化, 相对幅度  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/](https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/)  
 
 ## 一句话总结
 论文首次刻画"加上下文后 LLM 内部真值表示的几何怎么变"——用真值向量在加/不加上下文两种条件下的**方向夹角 θ** 和**相对幅度** 两个量，在 4 个模型 × 多个数据集上发现：真值方向呈"早层近正交→中层急剧收敛→后层稳定或继续增大"的三阶段模式，加上下文普遍放大真假分离度，且与参数知识冲突的上下文比对齐的上下文引起更大的几何变化。

@@ -13,13 +13,17 @@ tags:
   - "大气监测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Unified Copernicus Foundation Model for Earth Vision
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.11849](https://arxiv.org/abs/2503.11849)  
 **代码**: [GitHub](https://github.com/zhu-xlab/Copernicus-FM)  
 **领域**: Remote Sensing  
-**关键词**: 地球观测基础模型, 多模态预训练, Copernicus Sentinel, 动态超网络, 大气监测
+**关键词**: 地球观测基础模型, 多模态预训练, Copernicus Sentinel, 动态超网络, 大气监测  
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/](https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/)  
 
 ## 一句话总结
 

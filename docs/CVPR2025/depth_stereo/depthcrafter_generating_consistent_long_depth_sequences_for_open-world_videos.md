@@ -13,13 +13,17 @@ tags:
   - "长序列深度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DepthCrafter: Generating Consistent Long Depth Sequences for Open-world Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.02095](https://arxiv.org/abs/2409.02095)  
 **代码**: [https://depthcrafter.github.io](https://depthcrafter.github.io)  
 **领域**: 深度、法线与立体  
-**关键词**: 视频深度估计, 扩散模型, 时间一致性, 开放世界, 长序列深度
+**关键词**: 视频深度估计, 扩散模型, 时间一致性, 开放世界, 长序列深度  
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/](https://papernotes.org/CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos/)  
 
 ## 一句话总结
 

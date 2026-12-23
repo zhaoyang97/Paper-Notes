@@ -13,13 +13,17 @@ tags:
   - "学术论文演示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlideTailor: Personalized Presentation Slide Generation for Scientific Papers
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.20292](https://arxiv.org/abs/2512.20292)  
 **代码**: [SlideTailor](https://github.com/nusnlp/SlideTailor)  
 **领域**: 文档到演示文稿生成  
-**关键词**: 个性化幻灯片生成, 偏好蒸馏, chain-of-speech, Agent框架, 学术论文演示
+**关键词**: 个性化幻灯片生成, 偏好蒸馏, chain-of-speech, Agent框架, 学术论文演示  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/](https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/)  
 
 ## 一句话总结
 

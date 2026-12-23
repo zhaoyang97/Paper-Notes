@@ -15,6 +15,9 @@ tags:
   - "领域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NePTune: A Neuro-Pythonic Framework for Tunable Compositional Reasoning on Vision-Language
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/HLR/NePTune](https://github.com/HLR/NePTune)  
 **领域**: 视觉-语言推理 / 神经符号 (Neuro-Symbolic)  
 **关键词**: 组合推理, VLM, 神经符号, 软逻辑, 程序生成, 视觉提示, 领域适应  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/](https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/)  
 
 ## 一句话总结
 NePTune 让 LLM 把自然语言问题翻译成"混合 Python 程序"——命令式控制流 + 软逻辑算子，并用 VLM 在不确定性下对原子概念打分来执行，实现训练-free 却可微调的组合视觉推理。

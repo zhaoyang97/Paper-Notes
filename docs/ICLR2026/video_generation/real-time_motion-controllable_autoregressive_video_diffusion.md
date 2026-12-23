@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Motion-Controllable Autoregressive Video Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4Q55RwYte9](https://openreview.net/forum?id=4Q55RwYte9)  
 **代码**: 项目页 https://kesenzhao.github.io/AR-Drag.github.io/  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 自回归视频扩散, 运动可控生成, 实时生成, 强化学习, GRPO
+**关键词**: 自回归视频扩散, 运动可控生成, 实时生成, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/](https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/)  
 
 ## 一句话总结
 本文提出 AR-Drag——首个用强化学习增强的少步自回归图生视频（I2V）扩散模型，通过 Self-Rollout 保持马尔可夫性、用选择性随机采样压缩超长决策链，再配上基于轨迹的奖励把 GRPO 引入视频生成，在仅 1.3B 参数下实现了 0.44s 首帧延迟、且画质与运动可控性都超过现有双向运动可控模型。

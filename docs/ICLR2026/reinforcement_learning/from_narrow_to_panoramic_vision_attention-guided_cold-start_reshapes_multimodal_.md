@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Narrow to Panoramic Vision: Attention-Guided Cold-Start Reshapes Multimodal Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.03825](https://arxiv.org/abs/2603.03825)  
 **代码**: [https://github.com/lrlbbzl/Qwen-AVAR](https://github.com/lrlbbzl/Qwen-AVAR)  
 **领域**: 强化学习  
-**关键词**: 视觉注意力, 多模态推理, cold-start, 注意力引导训练, GRPO
+**关键词**: 视觉注意力, 多模态推理, cold-start, 注意力引导训练, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/](https://papernotes.org/ICLR2026/reinforcement_learning/from_narrow_to_panoramic_vision_attention-guided_cold-start_reshapes_multimodal_/)  
 
 ## 一句话总结
 发现多模态 LLM 的推理性能与视觉注意力分数（VAS）高度相关（r=0.96），提出 AVAR 框架通过视觉锚定数据合成、注意力引导训练目标和视觉锚定奖励塑造三个阶段提升 VAS，在 77 个基准上平均提升 7%。

@@ -13,13 +13,17 @@ tags:
   - "群体分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Reliability in LLM-based Human Behavior Simulation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1269/)  
 **代码**: [https://yupei-wang.github.io/understand_reliability/](https://yupei-wang.github.io/understand_reliability/)  
 **领域**: 信息检索  
-**关键词**: 大语言模型, 人类行为模拟, 可靠性审计, 分层生成架构, 群体分布对齐
+**关键词**: 大语言模型, 人类行为模拟, 可靠性审计, 分层生成架构, 群体分布对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/](https://papernotes.org/EMNLP2026/information_retrieval/understanding_reliability_in_llm_based_human_behavior_simulation/)  
 
 ## 一句话总结
 提出了三层生成解耦评估框架 ReliMap，从模型容量、画像完备度与群体覆盖度三维系统审计人类行为模拟，揭示了个体准确率与群体分布对齐解耦以及覆盖度仅降方差不减系统性偏差等关键可靠性规律。

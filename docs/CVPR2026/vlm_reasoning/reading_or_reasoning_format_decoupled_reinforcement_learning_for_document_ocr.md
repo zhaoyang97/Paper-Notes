@@ -13,13 +13,17 @@ tags:
   - "格式解耦奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading or Reasoning? Format Decoupled Reinforcement Learning for Document OCR
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Reading_or_Reasoning_Format_Decoupled_Reinforcement_Learning_for_Document_OCR_CVPR_2026_paper.html)  
 **代码**: https://github.com/DocTron-hub/FD-RL  
 **领域**: 多模态VLM / 文档OCR / 强化学习  
-**关键词**: 文档OCR, 强化学习, GRPO, 熵筛选, 格式解耦奖励
+**关键词**: 文档OCR, 强化学习, GRPO, 熵筛选, 格式解耦奖励  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/](https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/)  
 
 ## 一句话总结
 作者发现 OCR 模型在公式/表格这类「格式化文本」上的输出熵比纯文本高一个数量级，于是提出 Format Decoupled RL（FD-RL）：用熵给样本排序筛出格式密集的难样本，再按文本/公式/表格三类内容各配一套奖励函数做 GRPO 训练，在 OmniDocBench 上拿到端到端模型里很有竞争力的 90.41 分。

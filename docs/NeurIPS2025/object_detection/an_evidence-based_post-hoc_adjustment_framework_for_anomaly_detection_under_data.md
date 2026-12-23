@@ -13,13 +13,17 @@ tags:
   - "post-hoc adjustment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPHAD: An Evidence-Based Post-Hoc Adjustment Framework for Anomaly Detection Under Data Contamination
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21296](https://arxiv.org/abs/2510.21296)  
 **代码**: [GitHub](https://github.com/sukanyapatra1997/EPHAD)  
 **领域**: 其他  
-**关键词**: anomaly detection, data contamination, test-time adaptation, CLIP, post-hoc adjustment
+**关键词**: anomaly detection, data contamination, test-time adaptation, CLIP, post-hoc adjustment  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/](https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/)  
 
 ## 一句话总结
 EPHAD 提出一种测试时后处理框架，通过指数倾斜（exponential tilting）将已被污染数据训练的异常检测模型输出与外部证据（CLIP/LOF等）进行贝叶斯式融合校正，无需接触训练流程，在8个视觉和26个表格AD数据集上一致提升被污染模型的检测性能。

@@ -13,13 +13,17 @@ tags:
   - "AlphaFold3 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pallatom-Ligand: an All-Atom Diffusion Model for Designing Ligand-Binding Proteins
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uMD75SDTTA](https://openreview.net/forum?id=uMD75SDTTA)  
 **代码**: https://github.com/levinthal/Pallatom-Ligand  
 **领域**: 计算生物 / 蛋白质设计 / 扩散模型  
-**关键词**: 配体结合蛋白、全原子扩散、蛋白质从头设计、条件生成、AlphaFold3 评测
+**关键词**: 配体结合蛋白、全原子扩散、蛋白质从头设计、条件生成、AlphaFold3 评测  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/](https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/)  
 
 ## 一句话总结
 Pallatom-Ligand 用一个全原子扩散 transformer 直接学习「蛋白质 + 小分子配体」复合物里所有原子的联合分布，端到端地同时生成蛋白主链、侧链和配体口袋，并支持对蛋白整体折叠（α/β 比例）和配体溶剂可及性的可编程控制，在八个配体的综合 benchmark 上取得了最高的 in silico 成功率。

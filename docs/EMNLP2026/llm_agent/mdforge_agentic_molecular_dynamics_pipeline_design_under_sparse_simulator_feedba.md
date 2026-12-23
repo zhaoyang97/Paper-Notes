@@ -14,13 +14,17 @@ tags:
   - "自由能计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDForge: Agentic Molecular Dynamics Pipeline Design under Sparse Simulator Feedback
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.672/)  
 **代码**: [https://github.com/Zehong-Wang/MDForge](https://github.com/Zehong-Wang/MDForge)  
 **领域**: LLM Agent  
-**关键词**: 分子动力学, 大语言模型智能体, 强化学习, 过程奖励, 自由能计算
+**关键词**: 分子动力学, 大语言模型智能体, 强化学习, 过程奖励, 自由能计算  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/](https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/)  
 
 ## 一句话总结
 MDForge 将分子动力学（MD）管线设计建模为口语化强化学习（Verbal RL）指导的开放式代码生成，通过 PRISM 多物理专家辩论机制将昂贵且稀疏的终末模拟反馈细化为阶段诊断与类型化批判，在 SAMPL 自由能基准上追平人类专家水准并成功湿实测发现皮摩尔级高亲和力结合分子。

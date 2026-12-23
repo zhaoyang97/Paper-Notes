@@ -15,13 +15,17 @@ tags:
   - "文生视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Self-Guidance for Training-Free Enhancement of Diffusion Models
 
 **会议**: ICLR2026  
 **arXiv**: [2508.12880](https://arxiv.org/abs/2508.12880)  
 **代码**: [项目页](https://s2guidance.github.io/)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, Classifier-Free Guidance, 子网络, 随机block-dropping, 自引导, 文生图, 文生视频
+**关键词**: 扩散模型, Classifier-Free Guidance, 子网络, 随机block-dropping, 自引导, 文生图, 文生视频  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "长尾识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Data Augmentation with Multi-armed Bandit: Sample-Efficient Embedding Calibration for Implicit Pattern Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Adaptive_Data_Augmentation_with_Multi-armed_Bandit_Sample-Efficient_Embedding_Calibration_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 少样本学习 / 数据增强 / Embedding 校准  
-**关键词**: 嵌入校准, 多臂老虎机, 自适应数据增强, 少样本, 长尾识别
+**关键词**: 嵌入校准, 多臂老虎机, 自适应数据增强, 少样本, 长尾识别  
+**网页版**: [https://papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/](https://papernotes.org/CVPR2026/others/adaptive_data_augmentation_with_multi-armed_bandit_sample-efficient_embedding_ca/)  
 
 ## 一句话总结
 ADAMAB 在冻结的预训练 embedding 模型之上训练一个轻量"校准器"，并用改造过的 UCB（多臂老虎机）算法**按类**自适应地决定该合成增强哪些数据，从而在每类只有 2–5 个初始样本的少样本长尾识别任务上把准确率提升最多约 40%，且有收敛性的理论保证。

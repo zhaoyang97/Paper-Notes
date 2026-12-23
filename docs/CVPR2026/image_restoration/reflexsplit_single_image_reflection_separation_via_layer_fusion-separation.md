@@ -13,13 +13,17 @@ tags:
   - "双流架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflexSplit: Single Image Reflection Separation via Layer Fusion-Separation
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.17468](https://arxiv.org/abs/2601.17468)  
 **代码**: [https://github.com/wuw2135/ReflexSplit](https://github.com/wuw2135/ReflexSplit)  
 **领域**: 图像修复  
-**关键词**: 单图反射分离, 差分注意力, 跨尺度融合, 课程学习, 双流架构
+**关键词**: 单图反射分离, 差分注意力, 跨尺度融合, 课程学习, 双流架构  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/](https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/)  
 
 ## 一句话总结
 ReflexSplit提出一种显式层融合-分离框架，通过跨尺度门控融合(CrGF)自适应聚合多尺度特征，层融合-分离模块(LFSB)中的差分双维度注意力 $\mathbf{A}^t - \lambda_\ell \mathbf{A}^r$ 进行跨流干扰抑制，配合深度依赖初始化+epoch-wise warmup的课程训练，在合成和真实世界反射分离基准上取得SOTA。

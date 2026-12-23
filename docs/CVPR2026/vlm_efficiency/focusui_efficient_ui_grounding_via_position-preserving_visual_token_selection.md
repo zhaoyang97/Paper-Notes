@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocusUI: Efficient UI Grounding via Position-Preserving Visual Token Selection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://showlab.github.io/FocusUI)  
 **代码**: https://showlab.github.io/FocusUI (项目页)  
 **领域**: 多模态VLM  
-**关键词**: UI grounding, 视觉token选择, 位置保持, 显著性打分, 高效推理
+**关键词**: UI grounding, 视觉token选择, 位置保持, 显著性打分, 高效推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/](https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/)  
 
 ## 一句话总结
 FocusUI 让 UI grounding 的 VLM 只保留与指令相关的少数视觉 token——先用「指令×patch」的显著性监督训一个轻量打分器挑出关键 patch，再用 POSPAD 把被丢弃的连续 token 压成一个保留末位坐标的占位标记，从而在仅留 30% 视觉 token 的情况下精度只掉 3.2%，推理快 1.44×、峰值显存降 17%。

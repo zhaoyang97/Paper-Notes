@@ -13,6 +13,9 @@ tags:
   - "复杂度自适应RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glance-or-Gaze: Incentivizing LMMs to Adaptively Focus Search via Reinforcement Learning
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TOM-ZHOUch/Glance-or-Gaze  
 **领域**: 强化学习 / 多模态检索增强 / 视觉问答  
 **关键词**: 多模态大模型, 视觉搜索, Selective Gaze, GRPO, 复杂度自适应RL  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/](https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/)  
 
 ## 一句话总结
 这篇论文提出 Glance-or-Gaze (GoG)，让多模态大模型在回答知识密集型视觉问题时学会先看全图、再选择高价值区域精查，并通过 SFT + 复杂度自适应 GRPO 在 6 个视觉问答/搜索基准上显著优于直接回答、全量搜索和 MMSearch-R1 等基线。

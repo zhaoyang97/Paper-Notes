@@ -13,13 +13,17 @@ tags:
   - "来源信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposure Bias as Epistemic Underidentification in Recursive Forecasting
 
 **会议**: ICML2026 (EIML@ICML 2026 Workshop)  
 **arXiv**: [2606.12990](https://arxiv.org/abs/2606.12990)  
 **代码**: 待确认  
 **领域**: 时间序列 / 递归预测理论  
-**关键词**: 暴露偏差, 递归预测, 认识不可辨识, 诱导状态, 来源信息
+**关键词**: 暴露偏差, 递归预测, 认识不可辨识, 诱导状态, 来源信息  
+**网页版**: [https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/](https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/)  
 
 ## 一句话总结
 本文从理论上重新解释递归多步预测里的"暴露偏差"：它不只是训练（teacher forcing）与部署（自喂预测）之间的**分布偏移**，在部分可观测或状态截断下，它还是一个**认识论上的不可辨识（epistemic underidentification）**问题——一步监督只能在观测上下文上确定模型行为，无法确定 rollout 在自生成"诱导状态"上该输出什么，作者用"诱导状态 $Z$ + 来源变量 $P$"把这件事形式化，并给出误差分解和实验验证。

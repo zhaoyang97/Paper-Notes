@@ -13,13 +13,17 @@ tags:
   - "Structure-Aware Training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency
 
 **会议**: ACL 2026  
 **arXiv**: [2601.05905](https://arxiv.org/abs/2601.05905)  
 **代码**: https://github.com/zjunlp/belief (有)  
 **领域**: LLM 推理 / 校准 / 可信性  
-**关键词**: 信念鲁棒性、邻域一致性、Self-Consistency、Bayesian 信念、Structure-Aware Training
+**关键词**: 信念鲁棒性、邻域一致性、Self-Consistency、Bayesian 信念、Structure-Aware Training  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/](https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/)  
 
 ## 一句话总结
 本文指出 LLM 的"高 self-consistency 不等于真实信念"——在 995 道全样一致答对的题上加一点点上下文干扰，准确率从 100% 直接掉到 33.8%。作者提出 **Neighbor-Consistency Belief (NCB)**：把目标事实和它的"概念邻居（前提/蕴含/主题）"做联合一致性估计，作为信念鲁棒性的结构化代理；并基于 Asch 从众实验与 Source Credibility 理论设计了 cognitive stress-test 协议，在 4 个 LLM 上证明高 NCB 数据明显更抗干扰；进一步提出 **Structure-Aware Training (SAT)**：用师生 KL 蒸馏强制学生模型在不同邻域上下文下输出一致，让新学知识的鲁棒性比 Ans/Know 增强基线再提升约 30%。

@@ -13,13 +13,17 @@ tags:
   - "门控融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene Reconstruction as Mapping Priors for 3D Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.22997](https://arxiv.org/abs/2605.22997)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 3D检测, 场景重建, 建图先验, 3DGS, 门控融合
+**关键词**: 3D检测, 场景重建, 建图先验, 3DGS, 门控融合  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/](https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/)  
 
 ## 一句话总结
 把自动驾驶里只用于规划的"地图"重新利用到感知上——用可自动批量重建的 surfel / 3DGS 场景重建当作"建图先验"代替昂贵的人工 HD 地图，再用一个门控融合模块把它和 LiDAR/相机自适应融合，在 Waymo Open Dataset 上仅用 4 帧就超过了用 100 帧的时序融合 SOTA。

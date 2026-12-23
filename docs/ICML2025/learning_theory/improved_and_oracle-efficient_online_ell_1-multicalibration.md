@@ -14,13 +14,17 @@ tags:
   - "omniprediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved and Oracle-Efficient Online $\ell_1$-Multicalibration
 
 **会议**: ICML2025  
 **arXiv**: [2505.17365](https://arxiv.org/abs/2505.17365)  
 **代码**: 待确认  
 **领域**: 公平性/在线学习  
-**关键词**: multicalibration, 在线学习, 公平性, oracle-efficient, 校准, omniprediction
+**关键词**: multicalibration, 在线学习, 公平性, oracle-efficient, 校准, omniprediction  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/](https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/)  
 
 ## 一句话总结
 提出将在线 $\ell_1$-multicalibration 归约为新定义的在线线性乘积优化 (OLPO) 问题，分别达到 $\widetilde{O}(T^{-1/3})$（改进速率）和 $\widetilde{O}(T^{-1/4})$（oracle 高效速率）的多校准误差上界。

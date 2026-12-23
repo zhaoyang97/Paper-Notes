@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-subject Open-set Personalization in Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.06187](https://arxiv.org/abs/2501.06187)  
 **代码**: [https://github.com/snap-research/MSRVTT-Personalization](https://github.com/snap-research/MSRVTT-Personalization) (有，benchmark 代码)  
 **领域**: 视频生成  
-**关键词**: 视频个性化生成, 多主体定制, 开放集实体, Diffusion Transformer, 数据增强
+**关键词**: 视频个性化生成, 多主体定制, 开放集实体, Diffusion Transformer, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/](https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/)  
 
 ## 一句话总结
 

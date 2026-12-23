@@ -13,13 +13,17 @@ tags:
   - "诊断基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00622](https://arxiv.org/abs/2606.00622)  
 **代码**: https://frenkie-chiang.github.io/MM-Snowball (项目页)  
 **领域**: 幻觉检测  
-**关键词**: 多轮对话, 幻觉雪球, 视觉淡出, 训练无关纠正, 诊断基准
+**关键词**: 多轮对话, 幻觉雪球, 视觉淡出, 训练无关纠正, 诊断基准  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/](https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/)  
 
 ## 一句话总结
 本文提出 MM-Snowball 基准（4992 条 6 轮对抗对话）系统刻画多模态大模型在长对话中"幻觉滚雪球"现象，并据此设计训练无关的 CAVR 方法，在表征层刷新视觉信号、在 logit 层裁决文本-视觉冲突，从而显著压平后段对话的性能塌陷曲线。

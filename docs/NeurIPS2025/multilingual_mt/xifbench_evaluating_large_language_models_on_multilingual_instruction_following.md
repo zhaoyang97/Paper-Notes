@@ -13,6 +13,9 @@ tags:
   - "细粒度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XIFBench: Evaluating Large Language Models on Multilingual Instruction Following
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [zhenyuli801/XIFBench](https://github.com/zhenyuli801/XIFBench)  
 **领域**: 多语言翻译  
 **关键词**: 多语言指令遵循, 约束评估, LLM基准测试, 跨语言一致性, 细粒度评估  
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/](https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/)  
 
 ## 一句话总结
 

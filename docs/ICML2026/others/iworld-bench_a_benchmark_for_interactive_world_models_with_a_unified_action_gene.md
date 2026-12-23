@@ -12,13 +12,17 @@ tags:
   - "跨模态评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iWorld-Bench: A Benchmark for Interactive World Models with a Unified Action Generation Framework
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03941](https://arxiv.org/abs/2605.03941)  
 **代码**: iWorld-Bench.com（项目主页）  
 **领域**: 交互式世界模型 / Benchmark / 视频生成评测  
-**关键词**: 世界模型, 动作可控视频生成, 相机控制, 记忆能力, 跨模态评测
+**关键词**: 世界模型, 动作可控视频生成, 相机控制, 记忆能力, 跨模态评测  
+**网页版**: [https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/](https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/)  
 
 ## 一句话总结
 iWorld-Bench 是首个专门为"交互式世界模型"设计的统一评测基准，提出一套能把文本 / one-hot / 相机内外参三种动作输入折算到同一指令空间的 Action Generation Framework，并基于 330K 视频精挑 4.9K 任务、9 项指标，对 14 个主流模型做了全维度对比。

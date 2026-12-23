@@ -13,13 +13,17 @@ tags:
   - "LLM公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11559](https://arxiv.org/abs/2502.11559)  
 **代码**: [GitHub](https://github.com/SavannahXu79/FaIRMaker)  
 **领域**: 社会计算  
-**关键词**: 性别偏见缓解, 自动提示搜索, Fairwords, 去偏见, LLM公平性
+**关键词**: 性别偏见缓解, 自动提示搜索, Fairwords, 去偏见, LLM公平性  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/](https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/)  
 
 ## 一句话总结
 提出 FaIRMaker 框架，通过"自动搜索+精化"范式先用梯度优化找到去偏见触发词（Fairwords），再训练 seq2seq 模型将其转化为可读指令，在开源和闭源 LLM 上有效缓解性别偏见同时保持甚至提升任务性能。

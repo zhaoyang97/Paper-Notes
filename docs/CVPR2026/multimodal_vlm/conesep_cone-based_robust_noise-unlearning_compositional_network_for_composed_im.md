@@ -13,13 +13,17 @@ tags:
   - "负锚点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.20358](https://arxiv.org/abs/2604.20358)  
 **代码**: https://github.com/Lee-zixu/ConeSep/ (有)  
 **领域**: 多模态VLM / 图文检索 / 噪声对应学习  
-**关键词**: 组合图像检索, 噪声三元组对应, 机器遗忘, 最优传输, 负锚点
+**关键词**: 组合图像检索, 噪声三元组对应, 机器遗忘, 最优传输, 负锚点  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/](https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/)  
 
 ## 一句话总结
 针对组合图像检索（CIR）中三元组标注噪声里最棘手的「硬噪声」（参考图与目标图高度相似但修改文本错误），本文提出 ConeSep：先用锥形空间几何边界量化每个样本的匹配保真度做噪声分离，再为每个 query 学一个「对角负组合」作为显式语义反锚点，最后把噪声纠偏建模成最优传输问题做定向遗忘，在 FashionIQ / CIRR 上各噪声率下都超过 TME、HABIT、INTENT 等 SOTA。

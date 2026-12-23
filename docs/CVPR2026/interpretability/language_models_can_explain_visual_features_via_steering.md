@@ -13,13 +13,17 @@ tags:
   - "自动可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Can Explain Visual Features via Steering
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22593](https://arxiv.org/abs/2603.22593)  
 **代码**: [GitHub](https://github.com/HPAI-BSC/vision-interp)  
 **领域**: 可解释性  
-**关键词**: 稀疏自编码器, 视觉特征解释, 因果干预, VLM, 自动可解释性
+**关键词**: 稀疏自编码器, 视觉特征解释, 因果干预, VLM, 自动可解释性  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/](https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/)  
 
 ## 一句话总结
 

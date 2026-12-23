@@ -13,13 +13,17 @@ tags:
   - "测试时自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroSiam: An Efficient Asymmetry for Test-Time Entropy Optimization without Collapse
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x6jHZYhnhL](https://openreview.net/forum?id=x6jHZYhnhL)  
 **代码**: https://github.com/Cascol-Chen/ZeroSiam  
 **领域**: 测试时自适应 / 自监督表示学习  
-**关键词**: 测试时熵最小化, 模型坍缩, 非对称 Siamese, stop-gradient, 测试时自适应
+**关键词**: 测试时熵最小化, 模型坍缩, 非对称 Siamese, stop-gradient, 测试时自适应  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/](https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/)  
 
 ## 一句话总结
 针对测试时熵最小化容易坍缩成「所有样本预测同一类」的退化解，本文把负样本自由 SSL 里的「非对称结构」迁移过来，只在分类器前插一个可学习 predictor 加 stop-gradient，就在单次前向里造出 online/target 两条非对称分支，用对齐正则把恒定 one-hot 解排除在最优解之外——几乎零额外开销，却在视觉 TTA 和 LLM 推理两类任务、尤其是易坍缩的小模型上都更稳更强。

@@ -13,13 +13,17 @@ tags:
   - "奖励塑形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity-Enhanced Reasoning for Subjective Questions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Bf0tToGT1](https://openreview.net/forum?id=1Bf0tToGT1)  
 **代码**: https://github.com/yumeng-10/multirole-r1 (有)  
 **领域**: LLM推理  
-**关键词**: 主观推理, 多样性增强, 角色视角, GRPO, 奖励塑形
+**关键词**: 主观推理, 多样性增强, 角色视角, GRPO, 奖励塑形  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/](https://papernotes.org/ICLR2026/llm_reasoning/diversity-enhanced_reasoning_for_subjective_questions/)  
 
 ## 一句话总结
 本文提出 MultiRole-R1，通过"角色视角多样性 + token 级多样性"两条线，把多个真实利益相关者立场的推理链合成进一份长 CoT 做无监督 SFT，再用带多样性奖励塑形的 GRPO 强化，让大推理模型在没有唯一正确答案的主观问题上同时提升准确率和多样性，平均涨 10.6% 准确率，还能泛化到 AIME 2024 等客观数学题。

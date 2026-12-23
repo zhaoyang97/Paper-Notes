@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First Frame Is the Place to Go for Video Content Customization
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.15700](https://arxiv.org/abs/2511.15700)  
 **代码**: [http://firstframego.github.io](http://firstframego.github.io)  
 **领域**: 视频理解 / 视频生成  
-**关键词**: 视频内容定制, 第一帧概念缓冲, 多参考视频生成, LoRA微调, 视觉语言模型
+**关键词**: 视频内容定制, 第一帧概念缓冲, 多参考视频生成, LoRA微调, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/](https://papernotes.org/CVPR2026/video_understanding/first_frame_is_the_place_to_go_for_video_content_customization/)  
 
 ## 一句话总结
 

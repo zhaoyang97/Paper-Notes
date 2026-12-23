@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperLoRA: Parameter-Efficient Adaptive Generation for Portrait Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16944](https://arxiv.org/abs/2503.16944)  
 **代码**: 无  
 **领域**: 模型压缩 / 图像生成  
-**关键词**: 个性化肖像生成, HyperNetwork, LoRA, 零样本ID保持, 参数高效
+**关键词**: 个性化肖像生成, HyperNetwork, LoRA, 零样本ID保持, 参数高效  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/](https://papernotes.org/CVPR2025/model_compression/hyperlora_parameter-efficient_adaptive_generation_for_portrait_synthesis/)  
 
 ## 一句话总结
 

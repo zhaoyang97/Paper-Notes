@@ -13,6 +13,9 @@ tags:
   - "动作感知GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=etFmM8ijdJ](https://openreview.net/forum?id=etFmM8ijdJ)  
 **代码**: [https://embodiedcity.github.io/WorldVLN/](https://embodiedcity.github.io/WorldVLN/)  
 **领域**: 遥感  
-**关键词**: 空中视觉语言导航, 自回归世界动作模型, 无人机具身控制, 强化学习, 动作感知GRPO
+**关键词**: 空中视觉语言导航, 自回归世界动作模型, 无人机具身控制, 强化学习, 动作感知GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/](https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/)  
 
 ## 一句话总结
 针对无人机空中视觉语言导航中视角变化剧烈、累积误差大以及传统 VLA 缺乏动态物理因果建模的难题，WorldVLN 首创潜空间自回归世界动作模型，结合两阶段训练与 Action-aware GRPO，实现闭环航路点动作预测并在真实无人机上实现零样本部署。

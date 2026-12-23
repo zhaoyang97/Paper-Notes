@@ -13,13 +13,17 @@ tags:
   - "层级结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHyCLIP: $\ell_1$-Product of Hyperbolic Factors Unifies Hierarchy and Compositionality in Vision-Language Representation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I3Ct1eDmVI](https://openreview.net/forum?id=I3Ct1eDmVI)  
 **代码**: https://github.com/tksmatsubara/PHyCLIP  
 **领域**: 多模态VLM / 表示学习  
-**关键词**: 视觉语言模型, 双曲几何, 乘积度量空间, 组合性, 层级结构
+**关键词**: 视觉语言模型, 双曲几何, 乘积度量空间, 组合性, 层级结构  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/](https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/)  
 
 ## 一句话总结
 PHyCLIP 把图文嵌入空间从"单个双曲空间"换成"$k$ 个双曲因子的 $\ell_1$-乘积度量空间"，让概念家族内部的 is-a 层级在各个双曲因子里自发涌现，而跨家族的组合（"狗 + 车"）则由 $\ell_1$ 求和的可加几何捕捉，类似布尔代数，从而在零样本分类、检索、层级分类和组合理解四类任务上同时超过 CLIP / MERU / HyCoCLIP。

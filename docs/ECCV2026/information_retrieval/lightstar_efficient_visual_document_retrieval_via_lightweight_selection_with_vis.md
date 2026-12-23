@@ -13,13 +13,17 @@ tags:
   - "高效检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightSTAR: Efficient Visual Document Retrieval via Lightweight Selection with Vision-Adaptive Refinement
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23539](https://arxiv.org/abs/2606.23539)  
 **代码**: [https://github.com/bokufa/LightSTAR](https://github.com/bokufa/LightSTAR)  
 **领域**: 信息检索/RAG  
-**关键词**: 视觉文档检索, 多模态RAG, 候选筛选, 视觉重排序, 高效检索
+**关键词**: 视觉文档检索, 多模态RAG, 候选筛选, 视觉重排序, 高效检索  
+**网页版**: [https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/](https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/)  
 
 ## 一句话总结
 LightSTAR 针对视觉文档检索中 MLLM 全量编码页面太慢的问题，先用 LLM-free 轻量视觉选择模块高召回筛出候选，再只对候选做视觉自适应语义精排，在 ViDoRe 上达到 89.1 NDCG@5，同时把 5000 页端到端延迟降到 123.9s。

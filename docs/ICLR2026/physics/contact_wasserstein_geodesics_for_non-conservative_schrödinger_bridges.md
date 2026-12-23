@@ -13,13 +13,17 @@ tags:
   - "guided generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact Wasserstein Geodesics for Non-Conservative Schrödinger Bridges
 
 **会议**: ICLR2026  
 **arXiv**: [2511.06856](https://arxiv.org/abs/2511.06856)  
 **代码**: [项目主页](https://sites.google.com/view/c-w-g)  
 **领域**: 图像生成  
-**关键词**: Schrödinger bridge, contact Hamiltonian, Wasserstein geodesic, non-conservative dynamics, guided generation
+**关键词**: Schrödinger bridge, contact Hamiltonian, Wasserstein geodesic, non-conservative dynamics, guided generation  
+**网页版**: [https://papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/](https://papernotes.org/ICLR2026/physics/contact_wasserstein_geodesics_for_non-conservative_schrödinger_bridges/)  
 
 ## 一句话总结
 提出非守恒广义 Schrödinger 桥 (NCGSB)——基于接触哈密顿力学允许能量随时间变化，通过 Contact Wasserstein Geodesic (CWG) 将桥问题转化为有限维 Jacobi 度量上的测地线计算，用 ResNet 参数化实现近线性复杂度且支持引导生成，在流形导航、分子动力学、图像生成等任务上大幅超越迭代式 SB 求解器。

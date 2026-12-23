@@ -13,6 +13,9 @@ tags:
   - "粒子采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Multiple Wasserstein Gradient Flows for Multi-objective Distributional Optimization
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码 / 未确认  
 **领域**: 优化  
 **关键词**: Wasserstein梯度流、多目标优化、分布优化、Nesterov加速、粒子采样  
+**网页版**: [https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/](https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/)  
 
 ## 一句话总结
 这篇论文把 Multiple Wasserstein Gradient Descent 推广为连续时间梯度流，并引入 Nesterov 风格的动量加速，得到 A-MWGraD，在理论上把 geodesically convex 场景的收敛率从 $O(1/t)$ 提升到 $O(1/t^2)$，实验上也让多目标采样和贝叶斯多任务学习更快收敛。

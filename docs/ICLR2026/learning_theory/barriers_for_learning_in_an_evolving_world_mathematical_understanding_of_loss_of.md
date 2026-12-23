@@ -15,13 +15,17 @@ tags:
   - "神经坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barriers for Learning in an Evolving World: Mathematical Understanding of Loss of Plasticity
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g6kof5fSba](https://openreview.net/forum?id=g6kof5fSba)  
 **代码**: https://github.com/ajoudaki/loss-of-plasticity  
 **领域**: 学习理论 / 持续学习 / 优化动力学  
-**关键词**: 塑性丧失、不变流形、梯度动力学、有效秩、神经坍缩
+**关键词**: 塑性丧失、不变流形、梯度动力学、有效秩、神经坍缩  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/](https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/)  
 
 ## 一句话总结
 这篇论文用动力系统的视角把"塑性丧失（Loss of Plasticity, LoP）"重新定义为梯度轨迹被困在参数空间的**不变子流形**里，证明了冻结单元和克隆单元会形成这种"陷阱流形"，并指出一个反直觉的结论——正是那些在静态任务上促进泛化的低秩压缩机制，把网络一步步推进了这些丧失塑性的流形。

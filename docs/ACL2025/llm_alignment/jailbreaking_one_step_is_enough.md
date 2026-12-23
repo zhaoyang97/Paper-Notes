@@ -13,13 +13,17 @@ tags:
   - "跨模型攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking? One Step Is Enough!
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12621](https://arxiv.org/abs/2412.12621)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: 越狱攻击、LLM安全、反向嵌入防御、in-context learning、跨模型攻击
+**关键词**: 越狱攻击、LLM安全、反向嵌入防御、in-context learning、跨模型攻击  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/](https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/)  
 
 ## 一句话总结
 本文提出REDA（Reverse Embedded Defense Attack）方法，将攻击意图伪装为"防御"有害内容的任务，通过反转攻击视角+ICL示例引导+请求意图削弱，实现一步生成、跨模型通用的高成功率越狱攻击。

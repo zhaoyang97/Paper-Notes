@@ -12,13 +12,17 @@ tags:
   - "子任务分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Induced Information for Rerooting Levin Tree Search
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30664](https://arxiv.org/abs/2605.30664)  
 **代码**: 暂未公开  
 **领域**: 强化学习 / 学习引导的搜索 / 规划  
-**关键词**: Levin Tree Search、rerooting、Leiden 聚类、启发式、子任务分解
+**关键词**: Levin Tree Search、rerooting、Leiden 聚类、启发式、子任务分解  
+**网页版**: [https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/](https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/)  
 
 ## 一句话总结
 在 $\sqrt{\mathrm{lts}}$ 框架中，作者提出三种"rerooter"——全局 Leiden 聚类、局部启发式 cost-to-go、二者加性混合——把搜索努力自动按状态空间结构和目标距离分配给隐式子任务，避免了 HIPS-$\varepsilon$ / SGPS 那种昂贵的显式子目标生成模型，在 BoulderDash、CraftWorld 等复杂域上的在线训练样本效率和测试展开数都达到 SOTA。

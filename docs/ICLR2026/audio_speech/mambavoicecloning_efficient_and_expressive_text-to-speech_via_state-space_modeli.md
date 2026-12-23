@@ -15,6 +15,9 @@ tags:
   - "长文本鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaVoiceCloning: Efficient and Expressive Text-to-Speech via State-Space Modeling and Diffusion Control
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/sahilkumar15/MVC](https://github.com/sahilkumar15/MVC)  
 **领域**: 语音合成 / 状态空间模型 / 扩散 TTS  
 **关键词**: Mamba, State-Space Model, Text-to-Speech, Diffusion, StyleTTS2, 流式合成, 长文本鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/](https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/)  
 
 ## 一句话总结
 MVC 把扩散 TTS 的整条**条件路径（文本/节奏/韵律）在推理时做成纯 SSM（Mamba）**，去掉所有注意力与显式循环，仅靠训练期一个用完即弃的轻量对齐器，在固定 StyleTTS2 解码器/声码器下取得对 StyleTTS2、VITS、Mamba-注意力混合体的小幅但统计显著的质量提升，同时把编码器压到 21M 参数、吞吐提升 1.6×。

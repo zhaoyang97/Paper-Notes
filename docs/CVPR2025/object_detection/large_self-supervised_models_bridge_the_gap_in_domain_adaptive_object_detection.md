@@ -13,13 +13,17 @@ tags:
   - "特征对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Self-Supervised Models Bridge the Gap in Domain Adaptive Object Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.23220](https://arxiv.org/abs/2503.23220)  
 **代码**: [https://github.com/TRAILab/DINO_Teacher](https://github.com/TRAILab/DINO_Teacher)  
 **领域**: 目标检测 / 域自适应  
-**关键词**: 域自适应目标检测, DINOv2, 视觉基础模型, 伪标签, 特征对齐
+**关键词**: 域自适应目标检测, DINOv2, 视觉基础模型, 伪标签, 特征对齐  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/](https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/)  
 
 ## 一句话总结
 DINO Teacher 提出用冻结的 DINOv2 大模型替代传统 Mean Teacher 框架中的 EMA 教师，一方面作为更准确的伪标签生成器，另一方面作为特征对齐的代理目标，在多个域自适应目标检测基准上取得了 SOTA 性能（BDD100k 上 +7.6%）。

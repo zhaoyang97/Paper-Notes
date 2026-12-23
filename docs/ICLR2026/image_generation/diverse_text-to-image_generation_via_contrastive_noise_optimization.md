@@ -14,13 +14,17 @@ tags:
   - "InfoNCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Text-to-Image Generation via Contrastive Noise Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.03813](https://arxiv.org/abs/2510.03813)  
 **代码**: 有（官方开源）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散模型, 文本到图像生成, 多样性, 对比学习, 噪声优化, InfoNCE
+**关键词**: 扩散模型, 文本到图像生成, 多样性, 对比学习, 噪声优化, InfoNCE  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/](https://papernotes.org/ICLR2026/image_generation/diverse_text-to-image_generation_via_contrastive_noise_optimization/)  
 
 ## 一句话总结
 

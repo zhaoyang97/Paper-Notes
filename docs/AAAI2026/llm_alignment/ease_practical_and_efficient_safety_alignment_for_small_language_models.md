@@ -13,13 +13,17 @@ tags:
   - "越狱防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EASE: Practical and Efficient Safety Alignment for Small Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06512](https://arxiv.org/abs/2511.06512)  
 **代码**: [https://github.com/horanshi/EASE](https://github.com/horanshi/EASE)  
 **领域**: LLM对齐 / SLM安全  
-**关键词**: 小语言模型, 安全对齐, 选择性推理, 知识蒸馏, 越狱防御
+**关键词**: 小语言模型, 安全对齐, 选择性推理, 知识蒸馏, 越狱防御  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/](https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/)  
 
 ## 一句话总结
 提出 EASE——面向边缘部署小语言模型（SLM）的安全对齐框架，通过两阶段设计解决"浅层拒绝不够安全 vs 深度推理太贵"的矛盾：第一阶段从大型推理模型蒸馏安全推理能力到 SLM，第二阶段用选择性推理激活（仅对脆弱语义区域的对抗查询启用推理，良性查询直接响应），越狱攻击成功率降低 17%（vs 浅层对齐）同时推理开销降低 90%（vs 全推理）。

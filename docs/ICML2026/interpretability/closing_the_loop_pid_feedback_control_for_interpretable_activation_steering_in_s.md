@@ -13,13 +13,17 @@ tags:
   - "符号音乐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.18790](https://arxiv.org/abs/2606.18790)  
 **代码**: https://giannisprokopiouorfium.github.io/music-transformer-sae/pid  
 **领域**: 可解释性 / 激活引导 / 稀疏自编码器  
-**关键词**: 激活引导, PID 控制, 稀疏自编码器, 可控生成, 符号音乐
+**关键词**: 激活引导, PID 控制, 稀疏自编码器, 可控生成, 符号音乐  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/](https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/)  
 
 ## 一句话总结
 这篇论文把控制论里的 PID 反馈控制搬进「基于稀疏自编码器（SAE）的激活引导」，用积分项累积误差去突破 SAE 的 Top-K 稀疏阈值——静态引导在做渐变时分数级强度根本进不了 Top-K 导致干预被清零，而 Temporal PID 在每个自回归步动态调 $\lambda(t)$，让符号音乐的音高/时值引导能平滑过渡，干预强度少 62–67%、FMD 退化降 5%。

@@ -13,6 +13,9 @@ tags:
   - "critic refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFT: Critic-Refined Adaptive Key-Frame Targeting for Multimodal Video Question Answering
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/bhosalems/CRAFT  
 **领域**: 视频理解 / 多视频问答  
 **关键词**: 多视频问答, 证据归因, 关键帧选择, ASR, critic refinement  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/](https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/)  
 
 ## 一句话总结
 CRAFT 是一个面向新闻事件多视频问答的 claim-centric pipeline，它结合动态关键帧选择、ASR 转写、UNLI/MNLI/LLM critic 迭代修正和引用合并，在 MAGMaR-Test 上取得 0.739 macro average、0.810 reference recall 和 0.635 citation F1。

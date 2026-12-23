@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoToRec: Sparse-Regularized Multimodal Tokenization for Cold-Start Recommendation
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.11062](https://arxiv.org/abs/2602.11062)  
 **代码**: 无  
 **领域**: 图学习 / 推荐系统  
-**关键词**: 冷启动推荐, 多模态推荐, 离散语义分词, 残差量化VAE, 图神经网络
+**关键词**: 冷启动推荐, 多模态推荐, 离散语义分词, 残差量化VAE, 图神经网络  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/](https://papernotes.org/AAAI2026/graph_learning/motorec_sparse-regularized_multimodal_tokenization_for_cold-start_recommendation/)  
 
 ## 一句话总结
 

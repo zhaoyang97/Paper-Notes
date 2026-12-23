@@ -14,13 +14,17 @@ tags:
   - "谱初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Basins in Single-Index Model Loss Landscapes: Applications to Robust Recovery under Strong Adversarial Corruption
 
 **会议**: ICML2026  
 **arXiv**: [2605.29497](https://arxiv.org/abs/2605.29497)  
 **代码**: 无  
 **领域**: 优化 / 鲁棒统计 / 单指标模型  
-**关键词**: 单指标模型, 鲁棒回归, 重尾噪声, 强对抗污染, 凸盆, 谱初始化
+**关键词**: 单指标模型, 鲁棒回归, 重尾噪声, 强对抗污染, 凸盆, 谱初始化  
+**网页版**: [https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/](https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/)  
 
 ## 一句话总结
 在重尾噪声 + 常数比例强对抗污染下，作者证明了一大类非单调链接函数（GeLU、Swish、Tanh、Probit、Logistic、相位恢复…）的高斯单指标模型平方损失存在一个维度无关、常数半径的凸盆，并据此设计了一个 $\tilde{O}(nd)$ 时间、$\tilde{O}(d)$ 样本的鲁棒恢复算法，最终估计误差为 $O(\sigma\sqrt{\epsilon})$。

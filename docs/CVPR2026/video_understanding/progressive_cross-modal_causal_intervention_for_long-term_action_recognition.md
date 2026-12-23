@@ -13,13 +13,17 @@ tags:
   - "前门/后门调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Cross-Modal Causal Intervention for Long-Term Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Progressive_Cross-Modal_Causal_Intervention_for_Long-Term_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/xushaowu/PCMCI  
 **领域**: 视频理解  
-**关键词**: 长时动作识别、因果干预、视觉语言模型、最优传输、前门/后门调整
+**关键词**: 长时动作识别、因果干预、视觉语言模型、最优传输、前门/后门调整  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/)  
 
 ## 一句话总结
 PCMCI 把长时动作识别中视觉语言模型(VLM)依赖的三种"伪相关"——共现幻觉、共依赖错觉、视觉混淆因子——拆成一条三段式因果干预流水线（OT 增强后门调整 → 关系感知后门调整 → 跨模态前门调整），逐级去混淆得到稳健的文本/视频表征，在 Breakfast / COIN / Charades 上 mAP 大幅刷新 SOTA（Breakfast mAP 76.32→90.51）。

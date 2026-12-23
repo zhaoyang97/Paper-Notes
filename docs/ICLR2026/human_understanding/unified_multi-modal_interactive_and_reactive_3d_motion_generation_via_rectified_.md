@@ -13,6 +13,9 @@ tags:
   - "多模态条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multi-Modal Interactive and Reactive 3D Motion Generation via Rectified Flow
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待开源  
 **领域**: 人体理解 / 3D人体动作生成  
 **关键词**: 双人动作生成, 反应式动作生成, Rectified Flow, 检索增强生成, 多模态条件  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/](https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/)  
 
 ## 一句话总结
 DualFlow 用一个基于 Rectified Flow 的双分支 Transformer 框架，把文本、音乐、演员动作和检索到的双人动作样例统一起来，同时支持双人互动动作生成与 actor-reactor 式反应动作生成，并在 MDD、InterHuman-AS、DD100 上以更少推理步数取得更好的语义对齐、动作质量和双人同步效果。

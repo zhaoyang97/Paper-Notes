@@ -13,13 +13,17 @@ tags:
   - "跨注意力融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolving the Stability-Plasticity Dilemma in Reinforcement Learning via Complementary Continual Critics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Resolving_the_Stability-Plasticity_Dilemma_in_Reinforcement_Learning_via_Complementary_Continual_CVPR_2026_paper.html)  
 **代码**: https://github.com/sunbo5202/CD-CCA  
 **领域**: 强化学习  
-**关键词**: 视觉强化学习、稳定可塑性困境、持续学习、双critic、跨注意力融合
+**关键词**: 视觉强化学习、稳定可塑性困境、持续学习、双critic、跨注意力融合  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/](https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/)  
 
 ## 一句话总结
 针对视觉 RL 中"既要快速适应又要不遗忘"的稳定—可塑性困境，本文提出 CD-CCA：用持续反向传播（CBP）武装一个"塑性 critic"、用弹性权重巩固（EWC）武装一个"稳定 critic"，再用跨注意力机制按观测自适应融合两者的 Q 值，在 DMControl 与 CARLA 上同时提升样本效率和收敛稳定性。

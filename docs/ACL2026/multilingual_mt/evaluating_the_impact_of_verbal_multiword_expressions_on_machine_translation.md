@@ -14,13 +14,17 @@ tags:
   - "MetricX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Impact of Verbal Multiword Expressions on Machine Translation
 
 **会议**: ACL 2026  
 **arXiv**: [2508.17458](https://arxiv.org/abs/2508.17458)  
 **代码**: <https://github.com/cincynlp/vmwe-mt-eval>  
 **领域**: 机器翻译 / 多语言 / 评测  
-**关键词**: VMWE、动词成语、verb-particle、light verb、xCOMET、MetricX
+**关键词**: VMWE、动词成语、verb-particle、light verb、xCOMET、MetricX  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/](https://papernotes.org/ACL2026/multilingual_mt/evaluating_the_impact_of_verbal_multiword_expressions_on_machine_translation/)  
 
 ## 一句话总结
 本文首次系统评测动词类多词表达式（VMWE：动词成语 VID、动词-小品词 VPC、轻动词构式 LVC）对机器翻译质量的影响，在 8 个 MT 系统 × 7 个语言对 × 两类 QE 模型 + 人工 DA 评分上证明：VMWE 普遍掉点，且掉点幅度与"非组合性"严格正相关（VID > VPC > LVC），即使 GPT-4.1/GPT-5.1 也无法消除这一退化。

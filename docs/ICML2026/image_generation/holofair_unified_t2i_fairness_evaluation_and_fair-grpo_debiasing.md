@@ -13,13 +13,17 @@ tags:
   - "多属性奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloFair: Unified T2I Fairness Evaluation and Fair-GRPO Debiasing
 
 **会议**: ICML2026  
 **arXiv**: [2605.24687](https://arxiv.org/abs/2605.24687)  
 **代码**: https://github.com/1059684669/HoloFair (有)  
 **领域**: AI 安全 / 公平性 / 文生图 / 强化学习对齐  
-**关键词**: T2I 公平性, MGBI, SpaFreq 分类器, Fair-GRPO, 多属性奖励
+**关键词**: T2I 公平性, MGBI, SpaFreq 分类器, Fair-GRPO, 多属性奖励  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/](https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/)  
 
 ## 一句话总结
 本文构建了一个面向 T2I 模型的统一公平性基准 HoloFair（含 SpaFreq 双流属性分类器 + MGBI 多属性几何均值指标），并在此基础上提出 Fair-GRPO：通过对数比例的多属性 per-prompt 奖励 + KL 正则化 GRPO，在 SD3.5-Medium 上把 MGBI 从 0.5211 提升到 0.6772（+29.9%），同时图像质量保持甚至略有提升。

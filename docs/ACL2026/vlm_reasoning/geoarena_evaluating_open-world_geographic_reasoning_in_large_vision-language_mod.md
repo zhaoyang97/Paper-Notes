@@ -13,13 +13,17 @@ tags:
   - "开放世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2509.04334](https://arxiv.org/abs/2509.04334)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026_GeoArena  
 **领域**: 多模态 VLM / 地理推理 / 评测基准  
-**关键词**: 地理推理, LVLM 评测, 人类偏好, Bradley-Terry, 开放世界
+**关键词**: 地理推理, LVLM 评测, 人类偏好, Bradley-Terry, 开放世界  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/](https://papernotes.org/ACL2026/vlm_reasoning/geoarena_evaluating_open-world_geographic_reasoning_in_large_vision-language_mod/)  
 
 ## 一句话总结
 本文提出 **GeoArena**，一个面向 LVLM 开放世界地理推理的"动态、无标签、过程导向"评测平台，把 in-the-wild 图像下的地理定位评估改写为成对推理对齐任务，用人类偏好 + Bradley-Terry 评分对 17 个前沿 LVLM 排榜，专家-众包一致率达 78%。

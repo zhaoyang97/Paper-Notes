@@ -14,12 +14,16 @@ tags:
   - "无梯度去偏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers with Endogenous In-Context Learning: Bias Characterization and Mitigation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=guKWBA2HWf](https://openreview.net/forum?id=guKWBA2HWf)  
 **领域**: 学习理论 / In-Context Learning  
-**关键词**: 上下文学习, 隐藏混淆, 内生性, 预测偏差, 无梯度去偏
+**关键词**: 上下文学习, 隐藏混淆, 内生性, 预测偏差, 无梯度去偏  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/](https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/)  
 
 ## 一句话总结
 本文提出"内生上下文学习"(Endogenous ICL, EICL)这一新问题设定——允许标签噪声 $\epsilon$ 与特征 $X$ 相关(隐藏混淆),从理论上证明在这种数据上预训练的 Transformer 会产生与混淆强度成正比的 ICL 预测偏差,并提出无需微调的 Double-Debiasing (DDbias) 方法:用极少量无混淆样本对模型"提示两次"(原标签一次、残差一次)即可纠偏。

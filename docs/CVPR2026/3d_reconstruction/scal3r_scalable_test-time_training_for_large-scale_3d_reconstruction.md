@@ -13,13 +13,17 @@ tags:
   - "VGGT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Scal3R_Scalable_Test-Time_Training_for_Large-Scale_3D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://zju3dv.github.io/scal3r （项目页，含代码）  
 **领域**: 重建与渲染  
-**关键词**: 大规模三维重建, 前馈重建, 测试时训练, 全局上下文记忆, VGGT
+**关键词**: 大规模三维重建, 前馈重建, 测试时训练, 全局上下文记忆, VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/)  
 
 ## 一句话总结
 Scal3R 在前馈重建模型 VGGT 内部插入一组「测试时在线自适应」的轻量记忆子网络（GCM），并用跨 chunk/跨 GPU 的梯度同步（GCS）让分块处理的长序列共享同一份全局上下文，从而在公里级 RGB 序列上同时拿到 SOTA 位姿精度和重建精度，还能保持单卡可跑的效率。

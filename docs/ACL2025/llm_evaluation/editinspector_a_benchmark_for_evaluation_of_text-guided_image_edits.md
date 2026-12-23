@@ -13,13 +13,17 @@ tags:
   - "差异描述生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditInspector: A Benchmark for Evaluation of Text-Guided Image Edits
 
 **会议**: ACL 2025  
 **arXiv**: [2506.09988](https://arxiv.org/abs/2506.09988)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 文本引导图像编辑, 编辑质量评估, 基准测试, 伪影检测, 差异描述生成
+**关键词**: 文本引导图像编辑, 编辑质量评估, 基准测试, 伪影检测, 差异描述生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/](https://papernotes.org/ACL2025/llm_evaluation/editinspector_a_benchmark_for_evaluation_of_text-guided_image_edits/)  
 
 ## 一句话总结
 

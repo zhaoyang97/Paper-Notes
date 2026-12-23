@@ -14,13 +14,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2606.01991](https://arxiv.org/abs/2606.01991)  
 **代码**: https://github.com/wlc2424762917/SafeMCP  
 **领域**: LLM Agent / Agent 安全 / MCP 工具防护  
-**关键词**: MCP, Agent安全, 权力寻求, 工具过滤, 世界模型, RLVR
+**关键词**: MCP, Agent安全, 权力寻求, 工具过滤, 世界模型, RLVR  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/](https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/)  
 
 ## 一句话总结
 SafeMCP 是一个部署在 MCP server 侧的 agent 防御插件，通过环境动力学世界模型做 look-ahead reasoning，先过滤会扩大危险能力边界的工具，再对已发起的危险调用做即时拦截，在 PowerSeeking Bench、ToolEmu 和 AgentHarm 上同时提升安全性并尽量保留任务效用。

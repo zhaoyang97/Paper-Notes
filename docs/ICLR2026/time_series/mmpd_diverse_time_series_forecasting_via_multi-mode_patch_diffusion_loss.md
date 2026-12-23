@@ -14,6 +14,9 @@ tags:
   - "概率预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMPD: Diverse Time Series Forecasting via Multi-Mode Patch Diffusion Loss
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Thinklab-SJTU/MMPD](https://github.com/Thinklab-SJTU/MMPD)  
 **领域**: 时间序列预测 / 扩散模型 / 损失函数设计  
 **关键词**: 时序预测, 扩散损失, 多模态预测, Patch-based Backbone, 变分高斯混合, 概率预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/](https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/)  
 
 ## 一句话总结
 把训练损失从「假设未来服从单峰高斯」的 MSE 升级成一个由扩散过程参数化的 **MMPD 损失**——它即插即用地挂在任意 patch-based 时序骨干网络后面，让同一段历史能预测出多个带概率的、形状各异的未来。

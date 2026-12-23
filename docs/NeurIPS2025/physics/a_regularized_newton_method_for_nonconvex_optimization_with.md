@@ -13,6 +13,9 @@ tags:
   - "自适应算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Regularized Newton Method for Nonconvex Optimization with Global and Local Complexity Guarantees
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码（MATLAB实现，实验基于CUTEst benchmark）  
 **领域**: 科学计算  
 **关键词**: 正则化Newton方法, 非凸优化, 最优全局复杂度, 二次局部收敛, 自适应算法  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/](https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/)  
 
 ## 一句话总结
 提出一类基于当前与历史梯度构造的新型正则化器，结合带负曲率监测的共轭梯度法求解正则化Newton方程，在不需要Hessian Lipschitz常数先验知识的自适应框架下，首次同时实现了$O(\epsilon^{-3/2})$最优全局迭代复杂度和二次局部收敛速率。

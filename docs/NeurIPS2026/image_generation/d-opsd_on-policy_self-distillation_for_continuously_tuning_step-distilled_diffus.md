@@ -12,13 +12,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-OPSD: On-Policy Self-Distillation for Continuously Tuning Step-Distilled Diffusion Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05204](https://arxiv.org/abs/2605.05204)  
 **论文**: [https://openreview.net/forum?id=HM5bMcRfJ3](https://openreview.net/forum?id=HM5bMcRfJ3)  
 **领域**: 图像生成  
-**关键词**: 步数蒸馏扩散模型, 同策自蒸馏, 持续微调, 流匹配, 图像生成
+**关键词**: 步数蒸馏扩散模型, 同策自蒸馏, 持续微调, 流匹配, 图像生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/](https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/)  
 
 ## 一句话总结
 本文发现采用大语言模型或视觉语言模型作为编码器的现代扩散模型天然继承了编码器的上下文学习能力，进而提出同策自蒸馏框架 D-OPSD，让同一模型分别在纯文本条件与图文多模态条件下扮演学生与教师，在学生自身的少步采样轨迹上进行速度场对齐，从而在无需外部奖励模型的前提下实现步数蒸馏扩散模型的高质量概念定制与持续微调。

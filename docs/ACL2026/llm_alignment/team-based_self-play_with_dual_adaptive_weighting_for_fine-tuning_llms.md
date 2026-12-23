@@ -13,13 +13,17 @@ tags:
   - "LLM 对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team-Based Self-Play With Dual Adaptive Weighting for Fine-Tuning LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2605.09922](https://arxiv.org/abs/2605.09922)  
 **代码**: https://github.com/lab-klc/TPAW  
 **领域**: 自监督 / LLM 对齐  
-**关键词**: 自博弈微调、历史 checkpoint、偏好优化、自适应加权、LLM 对齐
+**关键词**: 自博弈微调、历史 checkpoint、偏好优化、自适应加权、LLM 对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/](https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/)  
 
 ## 一句话总结
 TPAW 将 LLM 自训练改造成“当前模型与历史模型组队博弈”的对齐过程，并用目标响应权重与主玩家权重两套自适应机制稳定偏好优化，在不额外引入人工偏好标注的情况下提升 Open LLM Leaderboard 与 GSM8K 表现。

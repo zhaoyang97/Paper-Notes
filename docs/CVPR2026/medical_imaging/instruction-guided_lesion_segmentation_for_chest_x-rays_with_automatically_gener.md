@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-Guided Lesion Segmentation for Chest X-rays with Automatically Generated Large-Scale Dataset
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.15186](https://arxiv.org/abs/2511.15186)  
 **代码**: [GitHub](https://github.com/checkoneee/ROSALIA)  
 **领域**: 医学图像  
-**关键词**: 胸部X光, 病变分割, 指令引导, 自动数据集构建, 视觉语言模型
+**关键词**: 胸部X光, 病变分割, 指令引导, 自动数据集构建, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/](https://papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/)  
 
 ## 一句话总结
 

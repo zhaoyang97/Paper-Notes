@@ -13,13 +13,17 @@ tags:
   - "SWE-bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoostAPR: Boosting Automated Program Repair via Execution-Grounded Reinforcement Learning with Dual Reward Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09134](https://arxiv.org/abs/2605.09134)  
 **代码**: https://github.com/yuanhao2023/BoostAPR  
 **领域**: 代码智能 / 程序自动修复 / 强化学习  
-**关键词**: 自动程序修复, PPO, 双重奖励模型, 行级信用分配, SWE-bench
+**关键词**: 自动程序修复, PPO, 双重奖励模型, 行级信用分配, SWE-bench  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/](https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/)  
 
 ## 一句话总结
 BoostAPR 给"用 RL 训 program-repair 模型"造了一套三阶段流水线——execution-verified SFT → 训序列级 + 行级双重 reward → PPO 时用行级模型把序列奖励重新分配到关键 edit lines；在 Qwen2.5-Coder-32B 上把 SWE-bench Verified 从 17.8% 推到 40.7% (+22.9pp)，跨语言迁移到 Defects4J 取 24.8%。

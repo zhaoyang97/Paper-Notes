@@ -12,13 +12,17 @@ tags:
   - "去偏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-based Causal Intervention for Multi-Label Image Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Prototype-based_Causal_Intervention_for_Multi-Label_Image_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/JustinLiam/ProCI  
 **领域**: 多标签图像分类 / 因果干预  
-**关键词**: 后门调整, 混杂因子, 可学习原型, 多标签分类, 去偏
+**关键词**: 后门调整, 混杂因子, 可学习原型, 多标签分类, 去偏  
+**网页版**: [https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/](https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/)  
 
 ## 一句话总结
 ProCI 把多标签分类里的"混杂上下文"建模成一组**可学习的类别级原型**，用一块动态记忆存它们、再用一个自适应模块在特征空间近似 Pearl 的后门调整，从而**只靠图像级标签**就能掰掉模型对虚假共现的依赖——在重度混杂的工业数据集 Sewer-ML 上把 F2CIW 刷高 +5.44 分。

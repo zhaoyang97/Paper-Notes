@@ -13,13 +13,17 @@ tags:
   - "渐近稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NRGPT: An Energy-based Alternative for GPT
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.16762](https://arxiv.org/abs/2512.16762)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 能量基模型, GPT, 自回归, 梯度下降推理, 渐近稳定性
+**关键词**: 能量基模型, GPT, 自回归, 梯度下降推理, 渐近稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/](https://papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/)  
 
 ## 一句话总结
 

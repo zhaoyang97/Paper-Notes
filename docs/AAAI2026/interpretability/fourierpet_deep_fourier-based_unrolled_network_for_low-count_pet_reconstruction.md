@@ -13,13 +13,17 @@ tags:
   - "低剂量成像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FourierPET: Deep Fourier-based Unrolled Network for Low-count PET Reconstruction
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.11680](https://arxiv.org/abs/2601.11680)  
 **代码**: 暂无  
 **领域**: 可解释性  
-**关键词**: PET重建, 频域分析, ADMM展开网络, 幅度-相位解耦, 低剂量成像
+**关键词**: PET重建, 频域分析, ADMM展开网络, 幅度-相位解耦, 低剂量成像  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/](https://papernotes.org/AAAI2026/interpretability/fourierpet_deep_fourier-based_unrolled_network_for_low-count_pet_reconstruction/)  
 
 ## 一句话总结
 

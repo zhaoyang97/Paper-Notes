@@ -13,13 +13,17 @@ tags:
   - "computational efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaFlow: An Efficient Multi-frame Scene Flow Estimation Method
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2508.17054](https://arxiv.org/abs/2508.17054)  
 **代码**: [https://github.com/Kin-Zhang/DeltaFlow](https://github.com/Kin-Zhang/DeltaFlow)  
 **领域**: 模型压缩  
-**关键词**: scene flow, multi-frame, delta scheme, autonomous driving, computational efficiency
+**关键词**: scene flow, multi-frame, delta scheme, autonomous driving, computational efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/](https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/)  
 
 ## 一句话总结
 提出 DeltaFlow (ΔFlow)，通过体素帧间差分（Δ scheme）提取运动线索，实现特征尺寸不随帧数增长的多帧场景流估计，在 Argoverse 2/Waymo/nuScenes 上达到 SOTA 且比次优多帧方法快 2 倍。

@@ -13,13 +13,17 @@ tags:
   - "参数高效自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LadderEdit: Edit-Level Residual Compression for Memory-Efficient Lifelong Editing of LLMs
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1261/)  
 **代码**: [https://github.com/VisualReasoner/EasyEdit](https://github.com/VisualReasoner/EasyEdit)  
 **领域**: LLM 推理  
-**关键词**: 终身模型编辑, 知识路由与编辑, 残差阶梯压缩, 行为审计, 参数高效自适应
+**关键词**: 终身模型编辑, 知识路由与编辑, 残差阶梯压缩, 行为审计, 参数高效自适应  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/](https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/)  
 
 ## 一句话总结
 本文提出面向大模型终身编辑的编辑级残差压缩控制器 LadderEdit，通过在获取精确 LoRA 后将其解耦为渐进秩阶梯，结合谱尾与行为裕度自适应预测最低安全秩并施加多维行为审计与动态晋升，在保留单编辑独立隔离特性的同时将持久化存储削减 5.2× 至 12×，并在 50,000 步超长编辑流下维持高可靠性与泛化性。

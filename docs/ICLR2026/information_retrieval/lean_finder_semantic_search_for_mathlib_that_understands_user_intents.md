@@ -14,6 +14,9 @@ tags:
   - "代码检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean Finder: Semantic Search for Mathlib That Understands User Intents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/主页**: [https://leanfinder.github.io](https://leanfinder.github.io)  
 **领域**: 信息检索 / 形式化数学 / Lean 定理证明  
 **关键词**: 语义搜索, Lean/mathlib, 用户意图, 对比学习, DPO 偏好对齐, 代码检索  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/](https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/)  
 
 ## 一句话总结
 针对 mathlib4 检索"只对齐机翻 informalization、却对不上真实数学家提问"的痛点，Lean Finder 用"反向合成用户查询 + 多模态对比学习 + 用户偏好 DPO 对齐"训练一个面向用户意图的 Lean 语义检索器，在真实查询上相对现有引擎和 GPT-4o 取得 30%+ 提升。

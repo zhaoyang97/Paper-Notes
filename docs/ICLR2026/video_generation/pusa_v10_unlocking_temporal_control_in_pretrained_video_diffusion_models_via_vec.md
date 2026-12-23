@@ -13,13 +13,17 @@ tags:
   - "LoRA 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pusa V1.0: Unlocking Temporal Control in Pretrained Video Diffusion Models via Vectorized Timestep Adaptation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4adY8FepXg](https://openreview.net/forum?id=4adY8FepXg)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 向量化时间步, 视频扩散, 图生视频, 时间控制, LoRA 微调
+**关键词**: 向量化时间步, 视频扩散, 图生视频, 时间控制, LoRA 微调  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/](https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/)  
 
 ## 一句话总结
 Pusa V1.0 把预训练视频扩散模型中的单一标量 timestep 改成逐帧 timestep 向量，通过非破坏式 Vectorized Timestep Adaptation 和极少量 LoRA 微调，让 Wan-T2V 在保留文生视频能力的同时零样本获得图生视频、首尾帧控制和视频延展能力，并在 VBench-I2V 上达到接近 Wan-I2V 的表现。

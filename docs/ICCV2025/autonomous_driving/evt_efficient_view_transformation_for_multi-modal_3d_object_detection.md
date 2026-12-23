@@ -13,13 +13,17 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVT: Efficient View Transformation for Multi-Modal 3D Object Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.10715](https://arxiv.org/abs/2411.10715)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D目标检测  
-**关键词**: BEV表示, LiDAR-Camera融合, 视图变换, 多模态3D检测, 实时推理
+**关键词**: BEV表示, LiDAR-Camera融合, 视图变换, 多模态3D检测, 实时推理  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/](https://papernotes.org/ICCV2025/autonomous_driving/evt_efficient_view_transformation_for_multi-modal_3d_object_detection/)  
 
 ## 一句话总结
 

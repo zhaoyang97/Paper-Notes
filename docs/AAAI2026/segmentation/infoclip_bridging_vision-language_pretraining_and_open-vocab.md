@@ -13,6 +13,9 @@ tags:
   - "模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoCLIP: Bridging Vision-Language Pretraining and Open-Vocabulary Semantic Segmentation via Information-Theoretic Alignment Transfer
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://muyaoyuan.github.io/InfoCLIP-Page](https://muyaoyuan.github.io/InfoCLIP-Page)  
 **领域**: 语义分割 / 多模态VLM  
 **关键词**: 开放词汇语义分割, CLIP微调, 信息瓶颈, 互信息蒸馏, 模态对齐  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/](https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/)  
 
 ## 一句话总结
 提出InfoCLIP，基于信息论视角设计信息瓶颈压缩和互信息蒸馏两个目标，在CLIP微调过程中去除预训练pixel-text对齐中的噪声并保留语义对齐知识，在6个开放词汇语义分割测试集上全面超越SOTA（A-847: 16.6, A-150: 38.5, PC-59: 63.5 mIoU），且仅增加0.53M参数和极少计算开销。

@@ -13,6 +13,9 @@ tags:
   - "AesRecon"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AesFormer: Transform Everyday Photos into Beautiful Memories
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/PKU-ICST-MIPL/AesFormer_ICML2026  
 **领域**: 图像生成 / 图像编辑  
 **关键词**: 美学照片重建, 图像编辑, 结构重构, GRPO-A, AesRecon  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/](https://papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/)  
 
 ## 一句话总结
 AesFormer 将日常照片美化定义为 Aesthetic Photo Reconstruction，通过先生成摄影动作计划再执行结构编辑的两阶段框架，把构图、视角和姿态等拍摄时错误转化为可执行编辑，并在 AesRecon 上显著优于开源编辑器、接近 Nano Banana Pro。

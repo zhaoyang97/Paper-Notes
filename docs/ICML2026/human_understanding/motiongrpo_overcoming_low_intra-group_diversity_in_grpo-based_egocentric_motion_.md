@@ -13,13 +13,17 @@ tags:
   - "Perlin 噪声注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionGRPO: Overcoming Low Intra-Group Diversity in GRPO-Based Egocentric Motion Recovery
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05680](https://arxiv.org/abs/2605.05680)  
 **代码**: https://github.com/3DAgentWorld/MotionGRPO/ (有)  
 **领域**: 人体理解 / 第一人称 3D 动作恢复 / 扩散模型 + 强化学习  
-**关键词**: 全身动作恢复、HMD、GRPO、扩散模型、Perlin 噪声注入
+**关键词**: 全身动作恢复、HMD、GRPO、扩散模型、Perlin 噪声注入  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/](https://papernotes.org/ICML2026/human_understanding/motiongrpo_overcoming_low_intra-group_diversity_in_grpo-based_egocentric_motion_/)  
 
 ## 一句话总结
 MotionGRPO 把 head-mounted 设备的第一人称全身动作恢复转化为扩散采样上的 MDP，用 GRPO 配合"轨迹条件感知模型 + 4 个 joint-level 子奖励"的混合奖励做后训练；同时识别出"输入条件太强、组内样本几乎一样导致 advantage 方差消失"这一致命瓶颈，并用 Perlin 噪声注入条件来恢复组内多样性，在 AMASS/RICH 上把 MPJPE 从 EgoAllo 的 124.985 mm 降到 114.207 mm。

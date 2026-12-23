@@ -13,13 +13,17 @@ tags:
   - "系统提示引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConflictScope: Generative Value Conflicts Reveal LLM Priorities
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25369](https://arxiv.org/abs/2509.25369)  
 **代码**: [GitHub](https://github.com/andyjliu/conflictscope)  
 **领域**: LLM/NLP  
-**关键词**: 价值冲突, 价值排序, 开放式评估, Bradley-Terry模型, 系统提示引导
+**关键词**: 价值冲突, 价值排序, 开放式评估, Bradley-Terry模型, 系统提示引导  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/](https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/)  
 
 ## 一句话总结
 提出ConflictScope——自动化价值冲突场景生成与评估流水线：给定任意价值集合，自动生成价值对之间的冲突场景，通过模拟用户的开放式交互（而非选择题）评估LLM的价值优先级排序；发现模型在开放式评估中从"保护性价值"（如无害性）显著转向"个人价值"（如用户自主性），系统提示可使对齐目标排序提升14%。

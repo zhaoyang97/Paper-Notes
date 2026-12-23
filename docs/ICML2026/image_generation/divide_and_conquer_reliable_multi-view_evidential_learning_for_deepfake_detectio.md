@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Conquer: Reliable Multi-View Evidential Learning for Deepfake Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01885](https://arxiv.org/abs/2606.01885)  
 **代码**: https://github.com/kxl0825/DiCoME.git (有)  
 **领域**: AI 安全 / Deepfake 检测  
-**关键词**: 深度伪造检测、多视图学习、证据学习、几何正交分解、不确定性量化
+**关键词**: 深度伪造检测、多视图学习、证据学习、几何正交分解、不确定性量化  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/](https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/)  
 
 ## 一句话总结
 本文提出 DiCoME 框架，先用几何正交投影把 CLIP 语义特征和伪造伪迹特征强制解耦成两路互补"专家视图"，再用 Dempster–Shafer 证据融合显式建模两视图间的"认识论冲突"以输出可信的不确定性，在跨数据集和跨伪造方法的 deepfake 检测基准上将平均 AUC 从 0.923 提升到 0.939（cross-dataset）和 0.976（cross-manipulation）。

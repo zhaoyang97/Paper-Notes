@@ -13,6 +13,9 @@ tags:
   - "激活空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Linear Probes: Dynamic Safety Monitoring for Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/james-oldfield/tpc](https://github.com/james-oldfield/tpc)  
 **领域**: 模型安全 / 激活空间监控 / AI安全  
 **关键词**: 截断多项式分类器, 安全监控, 动态推理, 线性探针, 激活空间  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/](https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/)  
 
 ## 一句话总结
 提出截断多项式分类器（TPC），通过对 LLM 激活空间中的多项式逐阶训练和截断评估，实现动态安全监控——在简单输入上用低阶（≈线性探针）快速决策，在困难输入上增加高阶项提供更强防护，在 WildGuardMix 和 BeaverTails 两个数据集上匹敌或超越 MLP 基线且具备内置可解释性。

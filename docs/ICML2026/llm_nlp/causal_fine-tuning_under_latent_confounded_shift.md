@@ -13,13 +13,17 @@ tags:
   - "BERT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Fine-Tuning under Latent Confounded Shift
 
 **会议**: ICML 2026  
 **arXiv**: [2410.14375](https://arxiv.org/abs/2410.14375)  
 **代码**: https://github.com/jialin-yu/CausalFineTuning (有)  
 **领域**: LLM 其他  
-**关键词**: 因果微调、隐变量混杂、front-door 调整、单域泛化、BERT
+**关键词**: 因果微调、隐变量混杂、front-door 调整、单域泛化、BERT  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/](https://papernotes.org/ICML2026/llm_nlp/causal_fine-tuning_under_latent_confounded_shift/)  
 
 ## 一句话总结
 本文提出 Causal Fine-Tuning (CFT)：在标准 BERT 微调里嵌入一个 SCM 启发的"高级稳定特征 $C$ + 低级混杂敏感特征 $\Phi$"分解，并用 front-door 风格的 do-calculus 调整公式做预测，在文本伪相关注入攻击下显著优于 SFT/SWA/WISE 等单域泛化基线。

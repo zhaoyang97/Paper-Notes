@@ -15,6 +15,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA meets Riemannion: Muon Optimizer for Parametrization-independent Low-Rank Adapters
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/Bogachevv/RiemanianFinetune](https://github.com/Bogachevv/RiemanianFinetune)  
 **领域**: 参数高效微调 / 优化方法  
 **关键词**: LoRA, Riemannian optimization, Muon, fixed-rank manifold, transformation invariance, LLM fine-tuning, diffusion model  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/](https://papernotes.org/ICLR2026/optimization/lora_meets_riemannion_muon_optimizer_for_parametrization-independent_low-rank_ad/)  
 
 ## 一句话总结
 把 LoRA 的低秩更新当作"固定秩流形上的一个点"来直接优化，从而把 Muon 优化器搬上黎曼流形（称为 Riemannion），从根上消除 LoRA 因子分解带来的参数化歧义，并配套一套梯度对齐初始化和单次反传实现，在 LLM 与扩散模型微调上同时提升收敛速度和最终精度。

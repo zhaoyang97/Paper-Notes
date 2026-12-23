@@ -12,6 +12,9 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexEvent: Towards Flexible Event-Frame Object Detection at Varying Operational Frequencies
 
 **会议**: NeurIPS 2025  
@@ -19,7 +22,8 @@ tags:
 **作者**: Dongyue Lu, Lingdong Kong, Gim Hee Lee, Camille Simon Chane, Wei Tsang Ooi (NUS, CNRS, CY Cergy Paris University)
 **代码**: [flexevent.github.io](https://flexevent.github.io)  
 **领域**: 目标检测 / 事件相机 / 多模态融合  
-**关键词**: 事件相机, 目标检测, event-frame fusion, frequency adaptation, 自训练
+**关键词**: 事件相机, 目标检测, event-frame fusion, frequency adaptation, 自训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/](https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/)  
 
 ## 一句话总结
 

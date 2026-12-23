@@ -13,13 +13,17 @@ tags:
   - "开放式评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ErnvfmSX0P](https://openreview.net/forum?id=ErnvfmSX0P)  
 **数据**: https://huggingface.co/datasets/ScaleAI/researchrubrics  
 **领域**: LLM 评测 / Deep Research Agent / Benchmark  
-**关键词**: 深度研究智能体, 人工评分细则, LLM-as-Judge, 任务复杂度, 开放式评测
+**关键词**: 深度研究智能体, 人工评分细则, LLM-as-Judge, 任务复杂度, 开放式评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/](https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/)  
 
 ## 一句话总结
 ResearchRubrics 用 2800+ 小时人工，给 101 个真实开放式研究 prompt 配上 2593 条专家手写、带权重的细粒度评分细则（rubric），再用 LLM-as-Judge 按细则逐条打分，评测主流 Deep Research 系统，发现连 Gemini DR、OpenAI DR 这类最强 agent 的平均细则达成率都不到 68%，瓶颈集中在隐含需求推断和多源信息综合。

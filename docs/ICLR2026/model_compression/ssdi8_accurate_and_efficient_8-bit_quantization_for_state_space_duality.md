@@ -13,13 +13,17 @@ tags:
   - "通道量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSDi8: Accurate and Efficient 8-bit Quantization for State Space Duality
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pjMDZJd4rT](https://openreview.net/forum?id=pjMDZJd4rT)  
 **代码**: https://github.com/cau-hai-lab/SSDi8 (有)  
 **领域**: 模型压缩  
-**关键词**: 训练后量化, Mamba-2, 状态空间对偶, INT8, 通道量化
+**关键词**: 训练后量化, Mamba-2, 状态空间对偶, INT8, 通道量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/](https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/)  
 
 ## 一句话总结
 SSDi8 是首个专门针对 Mamba-2 状态空间对偶（SSD）模块的训练后量化框架，通过"稀疏感知重构 + 持久 INT8 状态通路 + 维度分解感知的通道量化 + 均值校正"四件套，在 W8A8 / W4A8 下保持接近 FP16 的精度，同时把 SSD 推理加速最多 1.4×。

@@ -13,13 +13,17 @@ tags:
   - "大模型规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object Navigation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01700](https://arxiv.org/abs/2605.01700)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身导航  
-**关键词**: 零样本物体导航, 检索增强生成, 拓扑-极坐标轨迹, 终身记忆, 大模型规划
+**关键词**: 零样本物体导航, 检索增强生成, 拓扑-极坐标轨迹, 终身记忆, 大模型规划  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/](https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/)  
 
 ## 一句话总结
 TrajRAG 把历史导航轨迹压缩成"拓扑-极坐标"结构存进一个可终身累积的 RAG 知识库，导航时让每个候选前沿生成一条假想轨迹去粗到精地检索相似历史经验，再把检索到的经验喂给 LLM 规划器选下一个 waypoint，在 MP3D / HM3D-v1 / HM3D-v2 三个零样本 ObjectNav 基准上都刷到了新 SOTA。

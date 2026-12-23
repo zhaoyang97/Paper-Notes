@@ -13,6 +13,9 @@ tags:
   - "时空建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMa: Modulating Mamba for Adapting Image Foundation Models to Video Recognition
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **机构**: 上海交通大学
 **代码**: 待确认  
 **领域**: 视频理解  
-**关键词**: Mamba, PEFT, 视频理解, 图像基础模型适配, 状态空间模型, 时空建模
+**关键词**: Mamba, PEFT, 视频理解, 图像基础模型适配, 状态空间模型, 时空建模  
+**网页版**: [https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/](https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/)  
 
 ## 一句话总结
 

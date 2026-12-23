@@ -13,13 +13,17 @@ tags:
   - "条件数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lower Complexity Bounds for Nonconvex-Strongly-Convex Bilevel Optimization with First-Order Oracles
 
 **会议**: ICML2026  
 **arXiv**: [2511.19656](https://arxiv.org/abs/2511.19656)  
 **代码**: 无（纯理论论文）  
 **领域**: 优化理论 / 双层优化 / 复杂度下界  
-**关键词**: 双层优化、一阶 oracle、复杂度下界、zero-chain、条件数
+**关键词**: 双层优化、一阶 oracle、复杂度下界、zero-chain、条件数  
+**网页版**: [https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/](https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/)  
 
 ## 一句话总结
 本文为光滑「非凸-强凸」双层优化在标准（确定性 / 随机）一阶 oracle 下首次给出与条件数 $\kappa$ 强相关的复杂度下界——确定性情形 $\Omega(\kappa^{3/2}\epsilon^{-2})$、随机情形 $\Omega(\kappa^{5/2}\epsilon^{-4})$，证明双层问题在本质上比单层非凸和 min-max 优化更难，并暴露出现有上界与下界之间巨大的 $\kappa$ 幂次缺口。

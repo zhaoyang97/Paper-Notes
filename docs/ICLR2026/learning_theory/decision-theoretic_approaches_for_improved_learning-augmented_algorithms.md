@@ -14,13 +14,17 @@ tags:
   - "在线决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XGEZ9q02Ys](https://openreview.net/forum?id=XGEZ9q02Ys)  
 **代码**: 待确认  
 **领域**: 学习理论 / 学习增强算法 / 在线算法  
-**关键词**: 学习增强算法, 决策论, CVaR, 一致性-鲁棒性权衡, 在线决策
+**关键词**: 学习增强算法, 决策论, CVaR, 一致性-鲁棒性权衡, 在线决策  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/](https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/)  
 
 ## 一句话总结
 这篇论文把决策论里的"距离度量"和"风险度量"引入带预测的在线算法分析中，用一个相对"理想算法"的可量化指标，从一整族原本无法互相比较的 Pareto 最优/平滑算法里挑出"全局最好"的那一个，并在滑雪租赁、单峰搜索、契约调度三个经典问题上给出了可计算的最优阈值。

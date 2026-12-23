@@ -13,13 +13,17 @@ tags:
   - "alpha matte"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyOmnimatte: Taming Pretrained Inpainting Diffusion Models for End-to-End Video Layered Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_EasyOmnimatte_Taming_Pretrained_Inpainting_Diffusion_Models_for_End-to-End_Video_Layered_CVPR_2026_paper.html)  
 **代码**: https://github.com/GVCLab/EasyOmnimatte  
 **领域**: 视频生成 / 视频分层 / 扩散模型  
-**关键词**: 视频 Omnimatte, 视频分层分解, 扩散先验复用, LoRA 专家, alpha matte
+**关键词**: 视频 Omnimatte, 视频分层分解, 扩散先验复用, LoRA 专家, alpha matte  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/](https://papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/)  
 
 ## 一句话总结
 把一个预训练的视频 inpainting 扩散模型「反过来用」——不再去抹掉前景及其阴影/反光，而是微调它去**提取**前景层及其关联效果，并通过「效果专家 + 质量专家」双 LoRA 在扩散高/低噪声阶段分工采样，第一次实现了**端到端、前馈、十秒级**的视频 omnimatte（旧的 Gen-Omnimatte 需要数百秒逐层优化）。

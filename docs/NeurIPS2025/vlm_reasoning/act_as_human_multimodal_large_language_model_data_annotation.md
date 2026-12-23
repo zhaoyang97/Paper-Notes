@@ -13,13 +13,17 @@ tags:
   - "human-in-the-loop"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09833](https://arxiv.org/abs/2511.09833)  
 **代码**: 无  
 **领域**: 数据标注 / MLLM应用  
-**关键词**: data annotation, critical thinking, MLLM, error estimation, human-in-the-loop
+**关键词**: data annotation, critical thinking, MLLM, error estimation, human-in-the-loop  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/](https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/)  
 
 ## 一句话总结
 提出ACT（Annotation with Critical Thinking）数据流水线，MLLM批量标注全部数据后由另一个MLLM作为批评者估计每条标注的错误概率，仅将高可疑样本交给人类审核，配合理论推导的ACT损失函数，在6个跨模态数据集上节省70-90%人工成本且下游性能差距<2%。

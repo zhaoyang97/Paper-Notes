@@ -14,13 +14,17 @@ tags:
   - "提示策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Help Uncover Insights about LLMs? A Large-Scale, Evolving Literature Analysis of Frontier LLMs
 
 **会议**: ACL2025  
 **arXiv**: [2502.18791](https://arxiv.org/abs/2502.18791)  
 **代码**: [JJumSSu/meta-analysis-frontier-LLMs](https://github.com/JJumSSu/meta-analysis-frontier-LLMs)  
 **领域**: LLM/NLP  
-**关键词**: 文献分析, 自动数据抽取, LLM评估, Chain-of-Thought, 上下文学习, 提示策略
+**关键词**: 文献分析, 自动数据抽取, LLM评估, Chain-of-Thought, 上下文学习, 提示策略  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/](https://papernotes.org/ACL2025/llm_nlp/can_llms_help_uncover_insights_about_llms_a_large-scale_evolving_literature_anal/)  
 
 ## 一句话总结
 

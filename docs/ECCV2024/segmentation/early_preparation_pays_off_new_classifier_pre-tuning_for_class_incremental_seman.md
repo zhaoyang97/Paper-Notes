@@ -13,13 +13,17 @@ tags:
   - "知识迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early Preparation Pays Off: New Classifier Pre-tuning for Class Incremental Semantic Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.14142](https://arxiv.org/abs/2407.14142)  
 **代码**: [https://github.com/zhengyuan-xie/ECCV24_NeST](https://github.com/zhengyuan-xie/ECCV24_NeST)  
 **领域**: 图像分割  
-**关键词**: 类增量语义分割, 新分类器预调优, 灾难性遗忘, 稳定性-可塑性权衡, 知识迁移
+**关键词**: 类增量语义分割, 新分类器预调优, 灾难性遗忘, 稳定性-可塑性权衡, 知识迁移  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)  
 
 ## 一句话总结
 提出NeST（New claSsifier pre-Tuning）方法，在正式训练前通过学习从所有旧分类器到新分类器的线性变换来初始化新分类器权重，并设计基于跨任务类别相似性的变换矩阵初始化策略，在Pascal VOC和ADE20K上显著提升多种CISS方法的性能。

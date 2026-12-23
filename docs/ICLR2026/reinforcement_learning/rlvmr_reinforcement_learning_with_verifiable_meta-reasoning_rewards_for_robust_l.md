@@ -13,13 +13,17 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLVMR: Reinforcement Learning with Verifiable Meta-Reasoning Rewards for Robust Long-Horizon Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cTbAevdwBE](https://openreview.net/forum?id=cTbAevdwBE)  
 **代码**: 无  
 **领域**: Agent / 强化学习 / LLM 推理  
-**关键词**: 长程智能体, 过程奖励, 元认知, GRPO, 可验证奖励
+**关键词**: 长程智能体, 过程奖励, 元认知, GRPO, 可验证奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/](https://papernotes.org/ICLR2026/reinforcement_learning/rlvmr_reinforcement_learning_with_verifiable_meta-reasoning_rewards_for_robust_l/)  
 
 ## 一句话总结
 针对"只奖励最终成功"的端到端 RL 会强化冗余、跑偏推理路径的问题，RLVMR 让智能体用 `<planning>/<explore>/<reflection>/<monitor>` 四类标签显式标注自己的认知步骤，并用程序化规则给这些元推理行为发放可验证的稠密奖励，再配合双层优势的 GRPO-MR 一起优化；7B 模型在 ALFWorld 最难的未见任务分割（L2）上把成功率做到 83.6%，同时大幅减少无效与重复动作。

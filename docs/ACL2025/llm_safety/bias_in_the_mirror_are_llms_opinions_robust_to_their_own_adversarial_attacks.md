@@ -13,13 +13,17 @@ tags:
   - "多语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias in the Mirror: Are LLMs' Opinions Robust to Their Own Adversarial Attacks
 
 **会议**: ACL 2025  
 **arXiv**: [2410.13517](https://arxiv.org/abs/2410.13517)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: LLM偏见、自辩论、对抗攻击、观点鲁棒性、多语言
+**关键词**: LLM偏见、自辩论、对抗攻击、观点鲁棒性、多语言  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/](https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/)  
 
 ## 一句话总结
 本文提出一种新颖的"自辩论"范式，让同一个LLM的两个实例分别扮演正方和反方进行辩论，试图说服一个中立版本的模型，以此评估LLM内在偏见的鲁棒性——偏见是否容易被动摇，以及模型是否容易被自身的对抗性论证带偏。

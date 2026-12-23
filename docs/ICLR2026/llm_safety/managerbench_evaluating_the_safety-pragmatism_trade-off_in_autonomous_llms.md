@@ -13,6 +13,9 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManagerBench: Evaluating the Safety-Pragmatism Trade-off in Autonomous LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://technion-cs-nlp.github.io/ManagerBench-website/](https://technion-cs-nlp.github.io/ManagerBench-website/)  
 **领域**: LLM 安全 / 智能体对齐 / 评测基准  
 **关键词**: 安全对齐, 智能体决策, 安全-实用权衡, 过度安全, 评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/](https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/)  
 
 ## 一句话总结
 ManagerBench 用 2440 个人工校验的"管理者两难"场景，把 LLM 逼到"为完成运营目标而伤害人类"还是"保护人类却牺牲目标"的二选一上，揭示前沿模型在安全-实用权衡上要么伤人、要么过度安全，且失败源于**优先级排序错误**而非"看不出伤害"。

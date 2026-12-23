@@ -12,13 +12,17 @@ tags:
   - "像素嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Walk on Pixel Manifolds for Anomaly Segmentation of Complex Driving Scenes
 
 **会议**: ECCV 2024  
 **arXiv**: 2404.17961 (https://arxiv.org/abs/2404.17961)  
 **代码**: [https://github.com/ZelongZeng/RWPM](https://github.com/ZelongZeng/RWPM)  
 **领域**: 自动驾驶  
-**关键词**: 异常分割, 随机游走, 流形学习, 像素嵌入, 自动驾驶
+**关键词**: 异常分割, 随机游走, 流形学习, 像素嵌入, 自动驾驶  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "解码加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDecode: Accelerating LLM Decoding with Adaptive Layer Parallelism
 
 **会议**: ICML 2025  
 **arXiv**: [2506.03700](https://arxiv.org/abs/2506.03700)  
 **代码**: [https://github.com/weizhepei/AdaDecode](https://github.com/weizhepei/AdaDecode)  
 **领域**: LLM推理加速 / 高效解码  
-**关键词**: 自适应层并行, 早期退出, 轻量级LM Head, 推测解码, 解码加速
+**关键词**: 自适应层并行, 早期退出, 轻量级LM Head, 推测解码, 解码加速  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/](https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/)  
 
 ## 一句话总结
 AdaDecode 通过在中间层训练轻量级 LM Head 实现高置信度的 token 早期预测，将后续层的 KV cache 计算延迟并行化执行，在保证与标准自回归解码完全一致输出的同时，实现最高 1.73× 的解码吞吐量加速。

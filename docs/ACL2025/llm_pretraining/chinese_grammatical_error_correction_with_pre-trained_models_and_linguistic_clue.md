@@ -13,11 +13,15 @@ tags:
   - "多粒度特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chinese Grammatical Error Correction With Pre-trained Models and Linguistic Clues
 
 **会议**: ACL 2025  
 **领域**: LLM预训练  
-**关键词**: 中文语法纠错, 预训练模型, 语言学线索, GEC, 多粒度特征
+**关键词**: 中文语法纠错, 预训练模型, 语言学线索, GEC, 多粒度特征  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/](https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/)  
 
 ## 一句话总结
 本文提出一种融合预训练语言模型和多层级语言学线索（拼音、字形、句法依存）的中文语法纠错方法，通过显式注入语言学先验知识提升纠错模型对中文特有错误类型的识别和修正能力。

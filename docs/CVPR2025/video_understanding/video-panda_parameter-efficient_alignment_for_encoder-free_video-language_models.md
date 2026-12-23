@@ -13,13 +13,17 @@ tags:
   - "轻量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Panda: Parameter-efficient Alignment for Encoder-free Video-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.18609](https://arxiv.org/abs/2412.18609)  
 **代码**: [https://jh-yi.github.io/Video-Panda](https://jh-yi.github.io/Video-Panda)  
 **领域**: 视频理解  
-**关键词**: 无编码器视频语言模型, 时空对齐, 参数高效, 视频问答, 轻量化
+**关键词**: 无编码器视频语言模型, 时空对齐, 参数高效, 视频问答, 轻量化  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/](https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/)  
 
 ## 一句话总结
 Video-Panda 提出了首个无编码器（encoder-free）的视频语言模型，通过仅 45M 参数的时空对齐模块（STAB）直接处理视频输入，在开放式视频问答任务上达到与使用 300M-1.4B 参数编码器的方法相当的性能，且推理速度提升 3-4 倍。

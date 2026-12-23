@@ -13,13 +13,17 @@ tags:
   - "时间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond CVaR: Leveraging Static Spectral Risk Measures for Enhanced Decision-Making in Distributional Reinforcement Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2501.02087](https://arxiv.org/abs/2501.02087)  
 **代码**: 无  
 **领域**: 人类理解/决策  
-**关键词**: 分布式强化学习, 风险度量, 谱风险度量, CVaR, 时间一致性
+**关键词**: 分布式强化学习, 风险度量, 谱风险度量, CVaR, 时间一致性  
+**网页版**: [https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/](https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/)  
 
 ## 一句话总结
 提出首个在分布式 RL 框架内优化一般静态谱风险度量（SRM）的算法，超越了仅限于简单 CVaR 的现有方法，通过利用回报分布实现闭式外层优化和中间风险度量的时间分解，在多种风险设置中超越现有风险敏感 DRL 模型。

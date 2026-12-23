@@ -14,13 +14,17 @@ tags:
   - "Riemannian几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Wasserstein Geodesic Principal Component Analysis of probability measures
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OJupg4mDjS](https://openreview.net/forum?id=OJupg4mDjS)  
 **代码**: Gaussian 实验 https://github.com/alebrigant/bures-wasserstein-gpca；一般概率测度实现 https://github.com/nvesseron  
 **领域**: 学习理论 / Wasserstein 几何  
-**关键词**: Wasserstein空间, 测度主成分分析, Geodesic PCA, 最优传输, Riemannian几何
+**关键词**: Wasserstein空间, 测度主成分分析, Geodesic PCA, 最优传输, Riemannian几何  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/](https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/)  
 
 ## 一句话总结
 本文把概率测度集合上的主成分分析从切空间近似推进到真正的 Wasserstein 测地线优化：对高斯测度用 Bures-Wasserstein 几何提升到可逆矩阵空间，对一般绝对连续测度用 Otto 参数化和神经网络学习主测地线，并展示它比 Tangent PCA 更能刻画弯曲空间中的分布变化模式。

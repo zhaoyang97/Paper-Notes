@@ -14,6 +14,9 @@ tags:
   - "拒绝采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pair2Scene: Learning Local Object Relations for Procedural Scene Generation
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无（仅 Project Page）  
 **领域**: 3D 场景生成 / 程序化生成  
 **关键词**: 3D 场景生成, 局部物体关系, 支撑关系, 功能关系, MoL 分布, 拒绝采样  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/](https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/)  
 
 ## 一句话总结
 Pair2Scene 把 3D 室内场景生成从「直接拟合全局联合分布」改成「学习一对一的局部物体关系（支撑 + 功能）然后按场景层级树递归装配」，配合点云几何编码、Mixture-of-Logistics 概率头和碰撞感知拒绝采样，在仅用 3D-Front 数据训练时即可生成对象数从约 4 跃升到约 14 的复杂场景，FID 和用户研究均优于 ATISS、DiffuScene、LayoutVLM 等基线。

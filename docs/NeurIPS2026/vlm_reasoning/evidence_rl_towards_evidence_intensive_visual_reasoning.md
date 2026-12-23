@@ -13,13 +13,17 @@ tags:
   - "幻觉消除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidence-RL: Towards Evidence-Intensive Visual Reasoning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.08021](https://arxiv.org/abs/2608.08021)  
 **代码**: [https://evidencerl.github.io](https://evidencerl.github.io)  
 **领域**: VLM Reasoning  
-**关键词**: 多模态强化学习、视觉证据解耦、反事实干预、GRPO、幻觉消除
+**关键词**: 多模态强化学习、视觉证据解耦、反事实干预、GRPO、幻觉消除  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/)  
 
 ## 一句话总结
 提出了反事实证据解耦诊断机制 CED，通过特征空间邻域均值替换对比目标证据区域与非证据区域的似然降幅，将证据依赖信号与答案正确性联合注入 GRPO 训练，在零推理开销与无题目专属标注下显著消除 VLM 快捷路径与语言先验偏见。

@@ -13,13 +13,17 @@ tags:
   - "熵压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HE-SNR: Uncovering Latent Logic via Entropy for Guiding Mid-Training on SWE-bench
 
 **会议**: ICML 2026  
 **arXiv**: [2601.20255](https://arxiv.org/abs/2601.20255)  
 **代码**: 无 (Meituan LongCat 团队)  
 **领域**: 代码智能 / LLM 评估 / 中训练指标  
-**关键词**: SWE-bench, 中训练评估, Top-k 熵, 高熵决策点, 熵压缩
+**关键词**: SWE-bench, 中训练评估, Top-k 熵, 高熵决策点, 熵压缩  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/](https://papernotes.org/ICML2026/code_intelligence/he-snr_uncovering_latent_logic_via_entropy_for_guiding_mid-training_on_swe-bench/)  
 
 ## 一句话总结
 在 SWE-bench 上传统 PPL 既受"长上下文税"干扰又无法预测 SFT 后的智能体能力，本文提出"熵压缩假说"和 HE-SNR 指标，只在 Top-10 熵大于 $(\ln 3 + \ln 4)/2$ 的"高熵决策点"上算信号噪声比，与下游 SWE-bench 得分的 Pearson 相关达 0.96，Kendall 一致性 0.98。

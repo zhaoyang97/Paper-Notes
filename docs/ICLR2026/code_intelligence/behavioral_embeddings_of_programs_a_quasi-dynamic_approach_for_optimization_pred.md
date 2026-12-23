@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavioral Embeddings of Programs: A Quasi-Dynamic Approach for Optimization Prediction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QDmoLEJifR](https://openreview.net/forum?id=QDmoLEJifR)  
 **代码**: https://github.com/Panhaolin2001/PREP/  
 **领域**: 代码智能 / 程序表示学习 / 编译优化  
-**关键词**: 程序嵌入、编译优化、准动态表示、乘积量化、预训练 Transformer
+**关键词**: 程序嵌入、编译优化、准动态表示、乘积量化、预训练 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/](https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/)  
 
 ## 一句话总结
 针对编译优化里"静态表示太死、动态画像太贵"的两难，本文提出**准动态**程序表示：用一组优化序列去"探针"程序的 LLVM IR，把优化前后静态特征的变化量化成 **Program Behavior Spectrum**，再用乘积量化（PQ）把连续反应向量离散成结构化"子词"、用多任务 Transformer（PQ-BERT）预训练学习其语法，在 Best Pass Prediction 和 -Oz Benefit Prediction 两项任务上大幅超过 inst2vec / IR2Vec 等静态嵌入。

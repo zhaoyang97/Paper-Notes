@@ -13,13 +13,17 @@ tags:
   - "iterative relearning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Collapse Is Not a Bug but a Feature in Machine Unlearning for LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.04219](https://arxiv.org/abs/2507.04219)  
 **代码**: [TUM DAML - Partial Model Collapse](https://www.cs.cit.tum.de/daml/partial-model-collapse/)  
 **领域**: LLM安全  
-**关键词**: machine unlearning, model collapse, partial model collapse, LLM privacy, iterative relearning
+**关键词**: machine unlearning, model collapse, partial model collapse, LLM privacy, iterative relearning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/](https://papernotes.org/ICLR2026/llm_safety/model_collapse_is_not_a_bug_but_a_feature_in_machine_unlearning_for_llms/)  
 
 ## 一句话总结
 

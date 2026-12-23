@@ -13,13 +13,17 @@ tags:
   - "双向评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealUnify: Do Unified Models Truly Benefit from Unification? A Comprehensive Benchmark
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.24897](https://arxiv.org/abs/2509.24897)  
 **代码**: [https://github.com/FrankYang-17/RealUnify](https://github.com/FrankYang-17/RealUnify)  
 **领域**: 图像生成  
-**关键词**: 统一模型, 能力协同, 理解与生成, 基准测试, 双向评估
+**关键词**: 统一模型, 能力协同, 理解与生成, 基准测试, 双向评估  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/](https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/)  
 
 ## 一句话总结
 本文提出 RealUnify，首个专门评估统一模型中理解与生成能力双向协同效果的基准，通过1000个人工标注实例和直接/分步双重评估协议，揭示了当前统一模型虽然具备理解和生成能力，但在端到端场景中仍无法实现真正的能力协同。

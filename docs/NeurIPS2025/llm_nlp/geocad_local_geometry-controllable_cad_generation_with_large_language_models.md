@@ -13,13 +13,17 @@ tags:
   - "互补标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoCAD: Local Geometry-Controllable CAD Generation with Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10337](https://arxiv.org/abs/2506.10337)  
 **代码**: [https://github.com/Zhanwei-Z/GeoCAD](https://github.com/Zhanwei-Z/GeoCAD)  
 **领域**: LLM/NLP  
-**关键词**: CAD生成, 局部几何控制, 大语言模型, 文本到CAD, 互补标注
+**关键词**: CAD生成, 局部几何控制, 大语言模型, 文本到CAD, 互补标注  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/geocad_local_geometry-controllable_cad_generation_with_large_language_models/)  
 
 ## 一句话总结
 提出 GeoCAD，首个实现局部几何可控 CAD 生成的方法，通过互补标注策略为局部零件生成几何指令，并微调 LLM 实现根据用户文本指令精确修改 CAD 模型的局部部分。

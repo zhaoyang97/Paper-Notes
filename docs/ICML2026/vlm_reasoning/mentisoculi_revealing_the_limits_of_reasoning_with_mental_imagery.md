@@ -13,13 +13,17 @@ tags:
   - "生成-解释错误"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MentisOculi: Revealing the Limits of Reasoning with Mental Imagery
 
 **会议**: ICML2026  
 **arXiv**: [2602.02465](https://arxiv.org/abs/2602.02465)  
 **代码**: 有（论文称随文发布生成器代码，⚠️ 具体仓库以原文为准）  
 **领域**: 多模态VLM / 视觉推理 / Benchmark  
-**关键词**: 心理意象、视觉推理、统一多模态模型、过程化基准、生成-解释错误
+**关键词**: 心理意象、视觉推理、统一多模态模型、过程化基准、生成-解释错误  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/](https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/)  
 
 ## 一句话总结
 作者造了一个程序化、分层难度的多步视觉推理基准 MentisOculi（五个"只能靠脑内成像解"的任务），系统检验前沿模型能否像人一样用"心理意象"辅助推理，结论是**目前所有显式视觉策略（潜在 token、生成图像、视频）都无法稳定超越纯文本基线**——更尖锐的是，统一多模态模型（UMM）即使被喂入正确的真值可视化也用不起来，暴露出"生成错误"叠加"解释错误"的双重瓶颈。

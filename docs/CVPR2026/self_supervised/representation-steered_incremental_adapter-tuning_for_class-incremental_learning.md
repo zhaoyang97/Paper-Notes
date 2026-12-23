@@ -13,13 +13,17 @@ tags:
   - "原型漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/zjrzjrz/RSIAT  
 **领域**: 持续学习 / 类增量学习  
-**关键词**: 类增量学习、预训练模型、共享适配器、表示引导、原型漂移
+**关键词**: 类增量学习、预训练模型、共享适配器、表示引导、原型漂移  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/](https://papernotes.org/CVPR2026/self_supervised/representation-steered_incremental_adapter-tuning_for_class-incremental_learning/)  
 
 ## 一句话总结
 RSIAT 在基于预训练模型的类增量学习中只用**一个共享适配器**（参数不随任务增长），靠基座任务的"表示引导损失"先把特征塑造得类内紧致、类间分离，再在增量任务用"残差自编码器投影 + 正交损失"对齐新旧特征空间、压制原型漂移，在六个 CIL 基准上以更少参数刷新了稳定性-可塑性的折中。

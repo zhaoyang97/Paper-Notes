@@ -13,13 +13,17 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2601.15668](https://arxiv.org/abs/2601.15668)  
 **代码**: [有](https://github.com/dingdongwang/EmotionThinker)  
 **领域**: 音频语音  
-**关键词**: 语音情感识别, 可解释推理, 强化学习, 韵律感知, Chain-of-Thought
+**关键词**: 语音情感识别, 可解释推理, 强化学习, 韵律感知, Chain-of-Thought  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/](https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/)  
 
 ## 一句话总结
 首次将语音情感识别（SER）重构为深度推理问题，通过韵律增强基座模型 + GRPO-PTR（渐进式可信推理奖励）强化学习，生成带有声学依据的可解释情感推理。

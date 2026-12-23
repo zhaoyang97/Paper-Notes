@@ -13,13 +13,17 @@ tags:
   - "人物交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-identity Human Image Animation with Structural Video Diffusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.04126](https://arxiv.org/abs/2504.04126)  
 **代码**: [GitHub](https://github.com/AvatarAnything/StructuralVideoDiffusion)  
 **领域**: 视频生成  
-**关键词**: 多身份人体动画, 视频扩散模型, 身份嵌入, 深度法线联合学习, 人物交互
+**关键词**: 多身份人体动画, 视频扩散模型, 身份嵌入, 深度法线联合学习, 人物交互  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/](https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/)  
 
 ## 一句话总结
 本文提出Structural Video Diffusion框架，通过基于掩码引导的身份特定嵌入保持多人外观一致性，联合学习RGB/深度/法线三模态几何结构信息建模人物-物体交互，配合25K多人交互视频数据集Multi-HumanVid，实现多身份人体视频生成。

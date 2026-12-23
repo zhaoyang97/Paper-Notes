@@ -13,6 +13,9 @@ tags:
   - "特征离群点正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Semi-Structured Sparsity for LLMs via Shared and Context-Aware Hypernetwork
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/futuresun912/HyperPrune](https://github.com/futuresun912/HyperPrune)  
 **领域**: 模型压缩 / LLM 剪枝  
 **关键词**: n:m 半结构化稀疏, 超网络, 逐层剪枝, 持续学习, 特征离群点正则  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/](https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/)  
 
 ## 一句话总结
 用一个跨层共享、靠层/组件嵌入做条件的轻量超网络，逐层一次性地为 LLM 直接生成 n:m 半结构化稀疏掩码，把"启发式快但糙"和"优化精但贵"两条路线的优点合到一起——单张 A100 上就能把 LLaMA-2 从 7B 剪到 70B 并拿到最好的精度-稀疏权衡。

@@ -13,13 +13,17 @@ tags:
   - "next-token prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Mid-Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uJUhi3FQNa](https://openreview.net/forum?id=uJUhi3FQNa)  
 **代码**: 待确认  
 **领域**: LLM 强化学习 / 中训练（Mid-Training）  
-**关键词**: 强化中训练, token 预算, 课程采样, GRPO, next-token prediction
+**关键词**: 强化中训练, token 预算, 课程采样, GRPO, next-token prediction  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/)  
 
 ## 一句话总结
 本文把"预训练—后训练"两段式流程补上一个被忽略的中间阶段——强化中训练（Reinforcement Mid-Training），用无标注预训练语料、以 next-token 预测为可验证奖励来做 RL；并提出 RMT 框架，通过动态 token 预算、基于课程的难度采样、以及"选择性 RL + 全量 NTP"双目标，在语言建模上比 SOTA 的 RPT 提升最高 +64.91%，而推理长度只需 21%。

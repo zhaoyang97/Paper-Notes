@@ -13,13 +13,17 @@ tags:
   - "Retrieval-Augmented Translation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Style Alignment in Cross-Cultural Translation
 
 **会议**: ACL 2025  
 **arXiv**: [2507.00216](https://arxiv.org/abs/2507.00216)  
 **代码**: [shreyahavaldar/style_alignment](https://github.com/shreyahavaldar/style_alignment)  
 **领域**: 其他  
-**关键词**: Style Alignment, Cross-Cultural Translation, RASTA, Stylistic Concepts, Retrieval-Augmented Translation
+**关键词**: Style Alignment, Cross-Cultural Translation, RASTA, Stylistic Concepts, Retrieval-Augmented Translation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/](https://papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/)  
 
 ## 一句话总结
 

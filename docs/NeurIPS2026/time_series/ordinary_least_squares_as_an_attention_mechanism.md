@@ -13,12 +13,16 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ordinary Least Squares as an Attention Mechanism
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2504.09663](https://arxiv.org/abs/2504.09663)  
 **领域**: 时间序列 / Time Series  
-**关键词**: 普通最小二乘法 (OLS), 注意力机制 (Attention Mechanism), 样本相似度检索, 回归块 (Regression Block), 表格数据 Transformer
+**关键词**: 普通最小二乘法 (OLS), 注意力机制 (Attention Mechanism), 样本相似度检索, 回归块 (Regression Block), 表格数据 Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/](https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/)  
 
 ## 一句话总结
 论文证明了普通最小二乘法 (OLS) 样本外预测与受限线性注意力机制严格等价，将相关系数估计重塑为正交特征空间中的样本内积检索，并由此提出基于多头非线性注意力回归与基于多项式特征回归的轻量级 Transformer 模块（Regression Block）。

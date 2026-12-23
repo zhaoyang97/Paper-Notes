@@ -13,13 +13,17 @@ tags:
   - "小目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2505.21457](https://arxiv.org/abs/2505.21457)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 主动感知 / 强化学习  
-**关键词**: 主动感知, MLLM, GRPO, 区域选择, 小目标检测
+**关键词**: 主动感知, MLLM, GRPO, 区域选择, 小目标检测  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/](https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/)  
 
 ## 一句话总结
 ACTIVE-o3 把"该往哪看、怎么看"这件事交给一个 MLLM 自己学：用纯强化学习（GRPO）训练它把一张图像并行地圈出最多 3 个最值得放大的子区域，靠"任务奖励 + 启发式奖励"双形态奖励解决纯任务奖励太稀疏的问题，在小/密集目标检测、遥感、自动驾驶、交互式分割上一致超过基线，还顺带提升了 RealWorldQA / MME 等通用理解能力。

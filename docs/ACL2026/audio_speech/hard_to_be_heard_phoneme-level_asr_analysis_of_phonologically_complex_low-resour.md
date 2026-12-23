@@ -16,13 +16,17 @@ tags:
   - "频率效应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard to Be Heard: Phoneme-Level ASR Analysis of Phonologically Complex, Low-Resource Endangered Languages
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18204](https://arxiv.org/abs/2604.18204)  
 **代码**: [GitHub](https://github.com/mahesh-ak/north_caucasian_asr) | [数据](https://huggingface.co/datasets/mahesh27/archi_rutul_asr)  
 **领域**: 语音识别 / 低资源濒危语言  
-**关键词**: ASR, 低资源, 濒危语言, 音素级分析, 东高加索语, wav2vec2, Whisper, 频率效应
+**关键词**: ASR, 低资源, 濒危语言, 音素级分析, 东高加索语, wav2vec2, Whisper, 频率效应  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/](https://papernotes.org/ACL2026/audio_speech/hard_to_be_heard_phoneme-level_asr_analysis_of_phonologically_complex_low-resour/)  
 
 ## 一句话总结
 

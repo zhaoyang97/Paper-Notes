@@ -13,6 +13,9 @@ tags:
   - "表示解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIDE: Gated Uncertainty-Informed Disentangled Experts for Long-tailed Recognition
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 长尾识别 / 多专家表示学习  
 **关键词**: 长尾识别, 多专家模型, 不确定性分解, 元学习, 表示解耦  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/](https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/)  
 
 ## 一句话总结
 GUIDE 把多专家长尾识别中盘根错节的"表示—决策—优化"三层纠缠问题逐层拆开：用竞争式专精迫使专家学到互异特征、用认知/偶然不确定性分解来诊断难样本并定向精炼、用双时间尺度更新隔离主任务与元策略的优化，从而在五个长尾基准上刷新 SOTA。

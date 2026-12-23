@@ -12,13 +12,17 @@ tags:
   - "中间表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Hallucination Detection through Noise Injection
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.03799](https://arxiv.org/abs/2502.03799)  
 **代码**: 未公开  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 噪声注入, 认知不确定性, 贝叶斯近似, 中间表征
+**关键词**: 幻觉检测, 噪声注入, 认知不确定性, 贝叶斯近似, 中间表征  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/](https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/)  
 
 ## 一句话总结
 在 LLM 中间层的 MLP 激活中注入均匀噪声来近似贝叶斯后验，捕获认知不确定性（epistemic uncertainty），与采样温度捕获的偶然不确定性（aleatoric uncertainty）互补，将 GSM8K 上的幻觉检测 AUROC 从 71.56 提升到 76.14。

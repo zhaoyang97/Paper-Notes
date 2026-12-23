@@ -13,13 +13,17 @@ tags:
   - "降阶模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoSolver: A Neural Proper Orthogonal Decomposition Solver For PDEs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9OOmlDrEfn](https://openreview.net/forum?id=9OOmlDrEfn)  
 **代码**: 待确认  
 **领域**: 神经 PDE 求解器 / 降阶建模  
-**关键词**: 本征正交分解, 互信息最大化, 神经算子, 模态崩塌, 降阶模型
+**关键词**: 本征正交分解, 互信息最大化, 神经算子, 模态崩塌, 降阶模型  
+**网页版**: [https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/](https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/)  
 
 ## 一句话总结
 本文从信息论视角重新解读经典的本征正交分解（POD），证明其「能量最大化」准则在线性高斯假设下等价于「互信息最大化」，并据此提出 OrthoSolver——一个用互信息最大化把 POD 推广到非线性域、再配正交正则化防模态崩塌的神经算子框架，在 7 个 PDE benchmark 上全面超过现有 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "检索式评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-term Traffic Simulation via Structured Autoregressive Modeling
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31209](https://arxiv.org/abs/2606.31209)  
 **代码**: [https://sephirex-x.github.io/rosettasim/](https://sephirex-x.github.io/rosettasim/) (有)  
 **领域**: 自动驾驶  
-**关键词**: 交通仿真, 自回归建模, 大语言模型, 长时仿真, 检索式评估
+**关键词**: 交通仿真, 自回归建模, 大语言模型, 长时仿真, 检索式评估  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/](https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/)  
 
 ## 一句话总结
 RosettaSim 将长时多智能体交通仿真建模为结构化自回归序列生成问题，利用冻结/部分冻结的 LLM（Qwen2.5-0.5B）作为结构先验，将场景拓扑、智能体状态和生成意图投影到变长 token 序列中统一处理运动预测与智能体种群动态；同时提出检索式交通评估框架 RTE，用语义相似的真实场景作为参考锚点替代全局分布匹配，在 WOSAC 短时和长时仿真上均达到 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "Tree-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoleyDesigner: Immersive Stereo Foley Generation with Precise Spatio-Temporal Alignment for Film Clips
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_FoleyDesigner_Immersive_Stereo_Foley_Generation_with_Precise_Spatio-Temporal_Alignment_for_CVPR_2026_paper.html)  
 **代码**: https://gekiii996.github.io/FoleyDesigner/ （项目页）  
 **领域**: 音频生成 / 多模态  
-**关键词**: 立体声拟音, 时空对齐, 扩散Transformer, 多智能体, Tree-of-Thought
+**关键词**: 立体声拟音, 时空对齐, 扩散Transformer, 多智能体, Tree-of-Thought  
+**网页版**: [https://papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/](https://papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/)  
 
 ## 一句话总结
 FoleyDesigner 模仿专业拟音师的工作流，把无声电影片段拆成分层声音事件、用从视觉追踪里提取的「深度+方位」时空线索驱动 DiT 扩散生成帧级对齐的立体声、再用多智能体后期混音并升混到 5.1 环绕声，在时空对齐与电影级拟音质量上全面超过现有 baseline。

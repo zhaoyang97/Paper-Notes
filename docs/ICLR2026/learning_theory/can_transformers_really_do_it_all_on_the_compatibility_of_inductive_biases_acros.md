@@ -14,13 +14,17 @@ tags:
   - "跨任务迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Transformers Really Do It All? On the Compatibility of Inductive Biases Across Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B08MW8oDqN](https://openreview.net/forum?id=B08MW8oDqN)  
 **代码**: https://github.com/idiap/lm-afs  
 **领域**: 学习理论 / Transformer 归纳偏置  
-**关键词**: Transformer归纳偏置、架构搜索、可学习激活函数、算法推理、跨任务迁移
+**关键词**: Transformer归纳偏置、架构搜索、可学习激活函数、算法推理、跨任务迁移  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/](https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/)  
 
 ## 一句话总结
 

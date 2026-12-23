@@ -13,13 +13,17 @@ tags:
   - "滑窗推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAR: Single-Pass Any-Resolution ViT for Open-Vocabulary Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02252](https://arxiv.org/abs/2604.02252)  
 **代码**: [https://github.com/naomikombol/SPAR](https://github.com/naomikombol/SPAR)  
 **领域**: 分割 / 开放词汇分割  
-**关键词**: 开放词汇分割, 分辨率无关, 知识蒸馏, Vision Transformer, 滑窗推理
+**关键词**: 开放词汇分割, 分辨率无关, 知识蒸馏, Vision Transformer, 滑窗推理  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/](https://papernotes.org/CVPR2026/segmentation/spar_single-pass_any-resolution_vit_for_open-vocabulary_segmentation/)  
 
 ## 一句话总结
 

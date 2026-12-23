@@ -13,13 +13,17 @@ tags:
   - "privacy-preserving inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InvisibleInk: High-Utility and Low-Cost Text Generation with Differential Privacy
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02974](https://arxiv.org/abs/2507.02974)  
 **代码**: [cerai-iitm/invisibleink](https://github.com/cerai-iitm/invisibleink)  
 **领域**: AI安全  
-**关键词**: differential privacy, text generation, exponential mechanism, LLM decoding, privacy-preserving inference
+**关键词**: differential privacy, text generation, exponential mechanism, LLM decoding, privacy-preserving inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/](https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/)  
 
 ## 一句话总结
 提出 InvisibleInk 框架，通过差分裁剪（DClip）隔离敏感信息和 Top-$k^+$ 截断采样两项创新，将差分隐私长文本生成的计算成本降低 8 倍以上，首次实现不到非隐私生成 4-8 倍开销的高质量隐私文本生成。

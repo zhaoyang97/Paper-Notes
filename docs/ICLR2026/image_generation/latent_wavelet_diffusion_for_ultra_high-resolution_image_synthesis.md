@@ -14,6 +14,9 @@ tags:
   - "VAE 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Wavelet Diffusion for Ultra-High-Resolution Image Synthesis
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/LuigiSigillo/LatentWaveletDiffusion](https://github.com/LuigiSigillo/LatentWaveletDiffusion)  
 **领域**: 图像生成 / 超高分辨率扩散模型  
 **关键词**: 超高分辨率合成, 潜空间扩散, 小波能量图, 频率感知监督, Flow Matching, VAE 微调  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/](https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/)  
 
 ## 一句话总结
 LWD 用小波能量图从潜空间信号中提取"细节富集区"的空间显著性，再用时间相关的二值 mask 把训练损失集中到高频区域，配合一个尺度一致的 VAE 微调，实现了 2K–4K 超高清生成质量提升——不改架构、推理零额外开销。

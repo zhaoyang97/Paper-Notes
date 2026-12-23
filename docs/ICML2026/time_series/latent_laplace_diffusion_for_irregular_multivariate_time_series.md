@@ -13,13 +13,17 @@ tags:
   - "港哈密顿系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Laplace Diffusion for Irregular Multivariate Time Series
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.19805](https://arxiv.org/abs/2605.19805)  
 **代码**: 待确认  
 **领域**: 时间序列 / 生成模型  
-**关键词**: 不规则时间序列, 扩散模型, 隐空间生成, 拉普拉斯域, 港哈密顿系统
+**关键词**: 不规则时间序列, 扩散模型, 隐空间生成, 拉普拉斯域, 港哈密顿系统  
+**网页版**: [https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/](https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/)  
 
 ## 一句话总结
 LLapDiff 是在**隐空间中进行扩散**的生成框架——通过在拉普拉斯域用可学习的复共轭极点参数化**稳定的模态演化**，实现不规则时间序列的长期预测和缺失值补全，**无需逐步的物理时间积分**；7 个数据集上平均排名 2.1±1.7。

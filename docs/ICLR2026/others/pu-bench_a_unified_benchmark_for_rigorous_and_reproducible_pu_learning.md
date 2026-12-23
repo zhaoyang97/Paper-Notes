@@ -12,13 +12,17 @@ tags:
   - "选择偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PU-Bench：面向严谨可复现 PU 学习的统一基准
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tb8DabMbMq](https://openreview.net/forum?id=tb8DabMbMq)  
 **代码**: https://github.com/XiXiphus/PU-Bench  
 **领域**: 表示学习 / 半监督学习 / 基准评测  
-**关键词**: PU 学习, 正例-无标注, 基准, 可复现性, 选择偏差
+**关键词**: PU 学习, 正例-无标注, 基准, 可复现性, 选择偏差  
+**网页版**: [https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/](https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/)  
 
 ## 一句话总结
 PU-Bench 是首个统一的开源 PU（Positive-Unlabeled，正例-无标注）学习基准，用一套可配置的数据生成器 + 统一训练流水线 + 标准化评估套件，把 18 个代表性方法在 8 个数据集、2880 次受控实验下重新跑了一遍，揭示了"没有万能赢家、简单基线 nnPU 仍然能打、效果与效率存在明显 trade-off"等一系列被以往不一致实验设置掩盖的结论。

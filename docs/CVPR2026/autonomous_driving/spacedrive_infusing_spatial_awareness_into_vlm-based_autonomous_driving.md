@@ -13,13 +13,17 @@ tags:
   - "闭环规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceDrive: Infusing Spatial Awareness into VLM-based Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SpaceDrive_Infusing_Spatial_Awareness_into_VLM-based_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhenghao2519/SpaceDrive  
 **领域**: 自动驾驶 / 多模态VLM  
-**关键词**: VLM端到端驾驶, 3D位置编码, 空间感知, 轨迹回归, 闭环规划
+**关键词**: VLM端到端驾驶, 3D位置编码, 空间感知, 轨迹回归, 闭环规划  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/)  
 
 ## 一句话总结
 SpaceDrive 把 VLM 端到端驾驶里"把坐标当文本数字逐位生成"的老做法换成"把坐标当统一的 3D 位置编码（PE）"——同一套正余弦 PE 既叠加到视觉 token 上、又替换文本里的坐标 token、还编码自我状态，最后用一个回归式 PE 解码器直接吐出轨迹坐标，在 nuScenes 开环拿到 VLM 方法里的 SOTA、Bench2Drive 闭环拿到 78.02 的次优分。

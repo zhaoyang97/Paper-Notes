@@ -13,13 +13,17 @@ tags:
   - "sliding-window reranking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieve Only Relevant Tables Whether Few or Many: Adaptive Table Retrieval Method
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.18766](https://arxiv.org/abs/2605.18766)  
 **代码**: 文中称提供代码和数据（cache 未含具体 URL）  
 **领域**: 信息检索 / 表格检索 / Text-to-SQL  
-**关键词**: adaptive retrieval, table retrieval, text-to-SQL, thresholding, sliding-window reranking
+**关键词**: adaptive retrieval, table retrieval, text-to-SQL, thresholding, sliding-window reranking  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/](https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/)  
 
 ## 一句话总结
 这篇论文提出 Adaptive Table Retrieval (ATR)，用查询自适应阈值代替固定 top-k 表格检索，并结合相关性校准、表间语义分组和滑动窗口重排，在 Spider、BIRD、Spider 2.0 上同时提升检索召回、text-to-SQL 执行准确率和推理效率。

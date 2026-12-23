@@ -13,13 +13,17 @@ tags:
   - "敏感度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trapped by simplicity: When Transformers fail to learn from noisy features
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.08695](https://arxiv.org/abs/2602.08695)  
 **代码**: [https://github.com/peterse/noise-robust-boolean-learning/](https://github.com/peterse/noise-robust-boolean-learning/)  
 **领域**: LLM NLP / Transformer理论分析  
-**关键词**: 噪声鲁棒学习, 简单性偏好, 布尔函数, Transformer, 敏感度
+**关键词**: 噪声鲁棒学习, 简单性偏好, 布尔函数, Transformer, 敏感度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/](https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/)  
 
 ## 一句话总结
 研究表明 Transformer 在从含特征噪声的数据中学习布尔函数时会失败——其简单性偏好（倾向学习低敏感度函数）导致模型被困在比目标函数更简单的最优噪声预测器上，无法恢复真实的无噪声目标函数。

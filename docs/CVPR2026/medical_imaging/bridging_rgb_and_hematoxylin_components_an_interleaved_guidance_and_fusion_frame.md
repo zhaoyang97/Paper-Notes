@@ -13,13 +13,17 @@ tags:
   - "病理图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/bridging_rgb_and_hematoxylin_components_an_interleaved_guidance_and_fusion_frame/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/bridging_rgb_and_hematoxylin_components_an_interleaved_guidance_and_fusion_frame/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging RGB and Hematoxylin Components: An Interleaved Guidance and Fusion Framework for Point Supervised Nuclei Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huan_Bridging_RGB_and_Hematoxylin_Components_An_Interleaved_Guidance_and_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/Hhhhzh/Weakly-nuclei-segmentation （论文称将开源）  
 **领域**: 医学图像  
-**关键词**: 弱监督分割, 点监督, 细胞核实例分割, 双表征融合, 病理图像
+**关键词**: 弱监督分割, 点监督, 细胞核实例分割, 双表征融合, 病理图像  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/bridging_rgb_and_hematoxylin_components_an_interleaved_guidance_and_fusion_frame/](https://papernotes.org/CVPR2026/medical_imaging/bridging_rgb_and_hematoxylin_components_an_interleaved_guidance_and_fusion_frame/)  
 
 ## 一句话总结
 DFGNet 把 H&E 病理图的 RGB 图与从中分离出的苏木精（Hematoxylin）分量当成一对互补表征，用跨尺度动态融合（RCDF）、交错式点引导注意力（IGA）和熵置信度聚合（ECAU）三件套联合建模二者，在仅用点标注的弱监督设定下实现了三个公开核分割数据集上的 SOTA。

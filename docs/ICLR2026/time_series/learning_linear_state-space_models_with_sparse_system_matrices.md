@@ -14,6 +14,9 @@ tags:
   - "系统辨识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Linear State-Space Models with Sparse System Matrices
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ArthinYS/Learning-Sparse-LSSM](https://github.com/ArthinYS/Learning-Sparse-LSSM)  
 **领域**: 时间序列 / 动力系统辨识  
 **关键词**: 线性状态空间模型, 稀疏系统矩阵, 稀疏贝叶斯学习, EM 算法, 相似变换, 系统辨识  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/](https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/)  
 
 ## 一句话总结
 本文给线性状态空间模型（LSSM）的系统矩阵 $A,B,C,D$ 加上稀疏诱导先验（Student's t 分布），用 EM + 块坐标下降做 MAP 估计，从而绕开"相似变换"导致的不可辨识，**学到既准确又能保留变量间真实拓扑结构的稀疏系统矩阵**。

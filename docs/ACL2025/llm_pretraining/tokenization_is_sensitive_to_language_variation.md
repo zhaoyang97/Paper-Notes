@@ -15,13 +15,17 @@ tags:
   - "sensitivity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenization is Sensitive to Language Variation
 
 **会议**: ACL2025  
 **arXiv**: [2502.15343](https://arxiv.org/abs/2502.15343)  
 **代码**: [nlpsoc/Tokenization-Language-Variation](https://github.com/nlpsoc/Tokenization-Language-Variation)  
 **领域**: LLM预训练  
-**关键词**: tokenization, BPE, language variation, pre-tokenizer, vocabulary size, robustness, sensitivity
+**关键词**: tokenization, BPE, language variation, pre-tokenizer, vocabulary size, robustness, sensitivity  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/](https://papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/)  
 
 ## 一句话总结
 

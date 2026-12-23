@@ -13,6 +13,9 @@ tags:
   - "multiplicative weights"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Reinforcement Learning for Just AI
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: quantile fairness, policy aggregation, oracle-efficient RL, pluralistic alignment, multiplicative weights  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/](https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/)  
 
 ## 一句话总结
 把"分位数公平"从需要完整 MDP 转移表的表格算法，改造成只调用标准策略优化 oracle（约 $O(n)$ 次）的 oracle-efficient 算法，让"在多个冲突价值观之间做公平聚合"第一次能跑进深度 RL 规模，速度比前作快几个数量级。

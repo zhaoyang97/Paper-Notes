@@ -13,13 +13,17 @@ tags:
   - "高效注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Transformers are Circulant Attention Learners
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.21542](https://arxiv.org/abs/2512.21542)  
 **代码**: 无  
 **领域**: LLM NLP  
-**关键词**: Vision Transformer, 循环注意力, BCCB, FFT, 高效注意力
+**关键词**: Vision Transformer, 循环注意力, BCCB, FFT, 高效注意力  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/](https://papernotes.org/AAAI2026/llm_nlp/vision_transformers_are_circulant_attention_learners/)  
 
 ## 一句话总结
 发现 ViT 的自注意力内禁学习了 BCCB 模式，据此提出 Circulant Attention，通过 2D FFT 实现 $O(N\log N)$ 复杂度，在 ImageNet 分类、COCO 检测、ADE20K 分割上一致提升。

@@ -13,13 +13,17 @@ tags:
   - "前馈生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVCus: Feedforward Subject-driven Video Customization with Multimodal Control Conditions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23361](https://arxiv.org/abs/2506.23361)  
 **代码**: [https://caiyuanhao1998.github.io/project/OmniVCus/](https://caiyuanhao1998.github.io/project/OmniVCus/) (项目页面)  
 **领域**: 扩散模型 / 视频定制生成  
-**关键词**: 主体驱动视频定制, 多模态控制, DiT, 多主体生成, 前馈生成
+**关键词**: 主体驱动视频定制, 多模态控制, DiT, 多主体生成, 前馈生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/](https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/)  
 
 ## 一句话总结
 OmniVCus 提出了一个前馈式 DiT 框架，通过数据构建流水线 VideoCus-Factory 和两种嵌入机制（Lottery Embedding 和 Temporally Aligned Embedding），实现了多主体、多模态控制条件下的视频定制生成，在身份保持和可控性上显著超越 SOTA。

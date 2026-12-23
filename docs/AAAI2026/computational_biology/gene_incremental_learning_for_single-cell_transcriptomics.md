@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gene Incremental Learning for Single-Cell Transcriptomics
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13762](https://arxiv.org/abs/2511.13762)  
 **代码**: [GitHub](https://github.com/simpleshinobu/scbenchmark)  
 **领域**: 生物信息学 / 增量学习  
-**关键词**: 基因增量学习, 单细胞转录组学, 灾难性遗忘, Token增量学习, benchmark
+**关键词**: 基因增量学习, 单细胞转录组学, 灾难性遗忘, Token增量学习, benchmark  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/](https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/)  
 
 ## 一句话总结
 

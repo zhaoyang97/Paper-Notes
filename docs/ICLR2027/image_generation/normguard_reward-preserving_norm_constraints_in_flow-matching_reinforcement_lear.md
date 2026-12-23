@@ -13,13 +13,17 @@ tags:
   - "图像真实感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.27771](https://arxiv.org/abs/2606.27771)  
 **OpenReview**: [https://openreview.net/forum?id=lrpwOygf1b](https://openreview.net/forum?id=lrpwOygf1b)  
 **领域**: 图像生成  
-**关键词**: 流匹配, 强化学习后训练, 奖励过度优化, 速度范数约束, 图像真实感
+**关键词**: 流匹配, 强化学习后训练, 奖励过度优化, 速度范数约束, 图像真实感  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/](https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/)  
 
 ## 一句话总结
 本文发现流匹配生成模型在 RL 后训练中普遍出现 5%–15% 的速度场范数膨胀并引发图像过锐化与色偏，且推理期重归一化无法修复；据此提出单侧合页正则项 NormGuard，在训练期抑制超额范数增长，在基本保持奖励增益的同时跨模型与算法一致提升了视觉质量与真实感。

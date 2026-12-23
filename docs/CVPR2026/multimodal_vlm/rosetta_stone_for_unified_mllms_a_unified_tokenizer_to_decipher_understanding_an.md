@@ -13,13 +13,17 @@ tags:
   - "层级解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rosetta Stone for Unified MLLMs: A Unified Tokenizer to Decipher Understanding and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rosetta_Stone_For_Unified_MLLMs_A_Unified_Tokenizer_to_Decipher_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 统一视觉tokenizer, 理解与生成统一, 离散codebook, 注意力优先映射, 层级解耦
+**关键词**: 统一视觉tokenizer, 理解与生成统一, 离散codebook, 注意力优先映射, 层级解耦  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/](https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/)  
 
 ## 一句话总结
 针对"统一视觉 tokenizer 中重建任务和语义任务相互打架"这个老大难，作者用**单编码器层级解耦**（浅层做像素重建、深层做语义对齐）+ **CLIP/DINOv2/SAM 多基础模型监督** + **注意力优先映射的双 codebook** + **语义收敛后的由粗到细重建**，在 ImageNet 上做到 rFID 0.33、零样本精度 80.9%，并用它驱动的 7B 统一 MLLM 在理解上反超 TokenFlow-13B 3.1%。

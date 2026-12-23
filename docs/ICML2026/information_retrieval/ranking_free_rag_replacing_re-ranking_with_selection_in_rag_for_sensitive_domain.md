@@ -13,13 +13,17 @@ tags:
   - "语料投毒防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranking-Free RAG: Replacing Re-Ranking with Selection in RAG for Sensitive Domains
 
 **会议**: ICML 2026  
 **arXiv**: [2505.16014](https://arxiv.org/abs/2505.16014)  
 **代码**: https://github.com/YashSaxena21/METEORA  
 **领域**: 信息检索 / RAG / 可解释性 / 对抗鲁棒性  
-**关键词**: RAG, 证据选择, DPO, 自适应阈值, 语料投毒防御
+**关键词**: RAG, 证据选择, DPO, 自适应阈值, 语料投毒防御  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/](https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/)  
 
 ## 一句话总结
 本文提出 METEORA，用 DPO 训练的"理由生成器 + 统计肘部检测 + 同框架 Verifier"三件套，把 RAG 中不可解释、依赖 top-$k$ 的 re-ranker 整段替换掉，在 6 个敏感领域数据集上同时拿到更高召回、80% 的证据量削减和 4.4× 的对抗鲁棒性提升。

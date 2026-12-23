@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Audio-Visual Navigation in Continuous Environments
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19660](https://arxiv.org/abs/2603.19660)  
 **代码**: [https://github.com/yichenzeng24/SAVN-CE](https://github.com/yichenzeng24/SAVN-CE)  
 **领域**:机器人  
-**关键词**: 音视觉导航, 连续环境, 记忆增强, 目标推理, 具身智能
+**关键词**: 音视觉导航, 连续环境, 记忆增强, 目标推理, 具身智能  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/](https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/)  
 
 ## 一句话总结
 本文提出 SAVN-CE 任务，将语义音视觉导航扩展到连续3D环境中，并设计 MAGNet（记忆增强目标描述网络），通过融合历史上下文和自运动线索实现在目标声音消失后的稳健目标推理，成功率绝对提升最高达 12.1%。

@@ -13,13 +13,17 @@ tags:
   - "光流重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computational Speckle Pattern Interferometry
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Computational_Speckle_Pattern_Interferometry_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: 散斑干涉, 单帧位移恢复, 矩阵分解标定, 相量, 光流重建
+**关键词**: 散斑干涉, 单帧位移恢复, 矩阵分解标定, 相量, 光流重建  
+**网页版**: [https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/](https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/)  
 
 ## 一句话总结
 把经典电子散斑干涉（ESPI）重写成"散斑外观向量 × 位移相量向量"的内积模型，用一次矩阵分解完成无需精密移相硬件的标定，再用 Horn-Schunck 风格的能量泛函从**单张**散斑图恢复每像素亚微米级位移，同时用相量幅值额外读出曝光期间的运动量。

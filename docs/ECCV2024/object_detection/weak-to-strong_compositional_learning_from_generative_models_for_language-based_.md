@@ -13,13 +13,17 @@ tags:
   - "weak-to-strong"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong Compositional Learning from Generative Models for Language-based Object Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.15296](https://arxiv.org/abs/2407.15296)  
 **代码**: 未提供  
 **领域**: 目标检测 / 视觉-语言  
-**关键词**: compositional understanding, language-based detection, synthetic data generation, contrastive learning, weak-to-strong
+**关键词**: compositional understanding, language-based detection, synthetic data generation, contrastive learning, weak-to-strong  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)  
 
 ## 一句话总结
 提出 WSCL 框架：利用 LLM 生成多样文本描述 + 扩散模型生成对应图像 + 弱检测器分解短语生成伪标框，构建密集合成三元组（image, description, bbox），配合组合对比学习显著提升语言引导目标检测性能，OmniLabel 上 GLIP-T 提升 +5.0AP。

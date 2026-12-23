@@ -13,6 +13,9 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/mspl_multi-step_pseudo-labeling_for_open-vocabulary_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/mspl_multi-step_pseudo-labeling_for_open-vocabulary_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSPL: Multi-Step Pseudo-Labeling for Open-Vocabulary Object Detection
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 目标检测  
 **关键词**: 开放词汇目标检测, 伪标签, 多步推理, 对比学习, MLLM  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/mspl_multi-step_pseudo-labeling_for_open-vocabulary_object_detection/](https://papernotes.org/ECCV2026/object_detection/mspl_multi-step_pseudo-labeling_for_open-vocabulary_object_detection/)  
 
 ## 一句话总结
 

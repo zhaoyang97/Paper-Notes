@@ -13,6 +13,9 @@ tags:
   - "几何一致性剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeroGS: Hierarchical Guidance for Robust 3D Gaussian Splatting under Sparse Views
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 稀疏视角重建, 3D高斯泼溅, 帧插值伪标签, 自适应稠密化, 几何一致性剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/](https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/)  
 
 ## 一句话总结
 HeroGS 把稀疏视角下 3DGS 的过拟合问题拆到图像、特征、参数三个层级逐级约束——图像级用帧插值合成伪稠密监督、特征级按边缘/分块自适应增删高斯、参数级靠多场协同剪枝去掉几何不一致的高斯，在 LLFF 2/3/6 视角上全面超过 FSGS、DropGaussian 等 SOTA。

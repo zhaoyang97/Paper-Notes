@@ -13,13 +13,17 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Depth and Language for Open-Vocabulary Domain-Generalized Semantic Segmentation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09881](https://arxiv.org/abs/2506.09881)  
 **代码**: [GitHub](https://github.com/SY-Ch/Vireo)  
 **领域**: Autonomous Driving / Semantic Segmentation  
-**关键词**: 开放词汇分割, 域泛化, 深度估计, 视觉基础模型, 语义分割
+**关键词**: 开放词汇分割, 域泛化, 深度估计, 视觉基础模型, 语义分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/](https://papernotes.org/NeurIPS2025/autonomous_driving/leveraging_depth_and_language_for_open-vocabulary_domain-generalized_semantic_se/)  
 
 ## 一句话总结
 

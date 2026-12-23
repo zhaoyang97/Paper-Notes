@@ -13,12 +13,16 @@ tags:
   - "高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InPO: Inversion Preference Optimization with Reparametrized DDIM for Efficient Diffusion Model Alignment
 
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 模型对齐 / 扩散模型  
-**关键词**: DDIM反演, 偏好优化, 扩散模型对齐, 重参数化, 高效训练
+**关键词**: DDIM反演, 偏好优化, 扩散模型对齐, 重参数化, 高效训练  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/)  
 
 ## 一句话总结
 提出 InPO（Inversion Preference Optimization），通过 DDIM 反演的重参数化技巧将偏好优化从需要完整去噪链的长马尔可夫过程简化为单步优化，在训练效率和生成质量上同时优于现有 Diffusion-DPO 方法。

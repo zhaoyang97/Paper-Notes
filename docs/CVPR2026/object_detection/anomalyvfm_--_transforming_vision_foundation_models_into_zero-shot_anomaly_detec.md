@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnomalyVFM -- Transforming Vision Foundation Models into Zero-Shot Anomaly Detectors
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.20524](https://arxiv.org/abs/2601.20524)  
 **代码**: [Project Page](https://AnomalyVFM.github.io/)  
 **领域**:目标检测  
-**关键词**: 零样本异常检测, 视觉基础模型, 合成数据, 参数高效微调, LoRA
+**关键词**: 零样本异常检测, 视觉基础模型, 合成数据, 参数高效微调, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/](https://papernotes.org/CVPR2026/object_detection/anomalyvfm_--_transforming_vision_foundation_models_into_zero-shot_anomaly_detec/)  
 
 ## 一句话总结
 AnomalyVFM 提出了一个通用框架，通过三阶段合成数据生成方案和参数高效的 LoRA 适配机制，将任意视觉基础模型（VFM）转化为强零样本异常检测器，以 RADIO 为骨干在 9 个工业数据集上达到 94.1% 图像级 AUROC，超越 SOTA 3.3 个百分点。

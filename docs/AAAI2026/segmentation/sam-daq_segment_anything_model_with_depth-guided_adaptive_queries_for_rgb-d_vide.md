@@ -13,13 +13,17 @@ tags:
   - "查询驱动记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM-DAQ: Segment Anything Model with Depth-guided Adaptive Queries for RGB-D Video Salient Object Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09870](https://arxiv.org/abs/2511.09870)  
 **代码**: [https://github.com/LinJ0866/SAM-DAQ](https://github.com/LinJ0866/SAM-DAQ)  
 **领域**: 分割  
-**关键词**: SAM2, RGB-D显著性检测, 视频理解, 深度引导, 查询驱动记忆
+**关键词**: SAM2, RGB-D显著性检测, 视频理解, 深度引导, 查询驱动记忆  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/](https://papernotes.org/AAAI2026/segmentation/sam-daq_segment_anything_model_with_depth-guided_adaptive_queries_for_rgb-d_vide/)  
 
 ## 一句话总结
 

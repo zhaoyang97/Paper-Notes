@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combinative Matching for Geometric Shape Assembly
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.09780](https://arxiv.org/abs/2508.09780)  
 **代码**: [https://nahyuklee.github.io/cmnet](https://nahyuklee.github.io/cmnet)  
 **领域**: 人体/形状理解  
-**关键词**: 形状组装, 点云匹配, 等变网络, 体积互补, 最优传输
+**关键词**: 形状组装, 点云匹配, 等变网络, 体积互补, 最优传输  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/](https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/)  
 
 ## 一句话总结
 

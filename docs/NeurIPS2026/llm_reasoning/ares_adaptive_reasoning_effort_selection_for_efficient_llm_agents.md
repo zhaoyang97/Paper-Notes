@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VbY7iyZuyN](https://openreview.net/forum?id=VbY7iyZuyN)  
 **论文**: [https://arxiv.org/abs/2603.07915](https://arxiv.org/abs/2603.07915)  
 **领域**: Reasoning  
-**关键词**: 智能体推理, 推理开销优化, 动态计算分配, 路由器微调, 强化学习
+**关键词**: 智能体推理, 推理开销优化, 动态计算分配, 路由器微调, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/](https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/)  
 
 ## 一句话总结
 Ares 针对大语言模型智能体长程多步交互中的高额思考开销问题，设计了一种轻量级路由机制，在每一步动作决策前自适应预测最低且充分的推理努力等级（low/mid/high），在保持甚至提升任务成功率的同时削减多达 52.7% 的推理 token 消耗。

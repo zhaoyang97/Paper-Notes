@@ -13,13 +13,17 @@ tags:
   - "高帧率深度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 240FPS Stereo Vision from Monocular Mixed Spikes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html)  
 **代码**: https://github.com/yongqiye00/MonoSpikeStereo  
 **领域**: 深度、法线与立体  
-**关键词**: 脉冲相机, 立体视觉, 时序光学调制, 双目解耦, 高帧率深度
+**关键词**: 脉冲相机, 立体视觉, 时序光学调制, 双目解耦, 高帧率深度  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/](https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/)  
 
 ## 一句话总结
 用一台单目脉冲相机把左右两路视图光学混合到同一传感器、并对其中一路做 60 Hz 周期调制，再通过"最小二乘基线解耦 + SMS-Net 深度精修"两阶段，从混合脉冲流里重建出 240FPS 的双目视频，在保持单目硬件紧凑、数据高效的同时把深度估计精度做到接近"理论上界"。

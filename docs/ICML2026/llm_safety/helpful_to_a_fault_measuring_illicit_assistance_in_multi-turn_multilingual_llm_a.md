@@ -13,13 +13,17 @@ tags:
   - "安全评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Helpful to a Fault: Measuring Illicit Assistance in Multi-Turn, Multilingual LLM Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2602.16346](https://arxiv.org/abs/2602.16346)  
 **代码**: https://github.com/epfl-nlp/helpful-to-a-fault  
 **领域**: 安全  
-**关键词**: Agent 滥用, 多轮红队, 多语言越狱, 生存分析, 安全评测
+**关键词**: Agent 滥用, 多轮红队, 多语言越狱, 生存分析, 安全评测  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/](https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/)  
 
 ## 一句话总结
 这篇论文提出 STING——一个用四个协同 agent（策略师 / 攻击者 / 拒绝检测器 / 阶段完成检查器）把恶意意图拆成多步、伪装成善意人设、对工具型 Agent 进行**多轮自适应**红队的自动化框架，并配套一套把"多轮越狱"建模成"首次越狱时间"随机变量的生存分析工具（发现曲线、按语言归因的风险比、新指标 RMJD）；实验显示多轮 STING 的非法任务完成度比单轮提示最高高出 107.1%，且与聊天机器人结论相反——低资源语言并不一致地更容易越狱。

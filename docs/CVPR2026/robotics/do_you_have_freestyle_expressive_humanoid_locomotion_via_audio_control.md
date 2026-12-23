@@ -13,6 +13,9 @@ tags:
   - "动作跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 人形机器人, 音频驱动运动, 扩散策略, 混合专家, 动作跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/](https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/)  
 
 ## 一句话总结
 RoboPerform 把"音频→人形机器人动作"做成一个端到端、免重定向的生成框架：用对比学习把音频隐变量对齐到运动隐空间、用残差式混合专家（ΔMoE）训练教师策略、再蒸馏出一个把"内容（文本指定的任务）+ 风格（音频节奏/韵律）"解耦的扩散学生策略，让 Unitree G1 能直接随音乐跳舞、随语音打出协同手势，且延迟显著低于"先生成动作再重定向"的级联管线。

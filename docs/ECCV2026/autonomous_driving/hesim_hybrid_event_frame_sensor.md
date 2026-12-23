@@ -13,13 +13,17 @@ tags:
   - "H-ESIM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/hesim_hybrid_event_frame_sensor/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/hesim_hybrid_event_frame_sensor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 混合事件-帧传感器：统一噪声建模、标定与仿真
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.18037](https://arxiv.org/abs/2511.18037)  
 **代码**: [https://yunfanlu.github.io/HESIM](https://yunfanlu.github.io/HESIM)  
 **领域**: 自动驾驶  
-**关键词**: 混合传感器, 事件相机, 噪声建模, 传感器标定, H-ESIM
+**关键词**: 混合传感器, 事件相机, 噪声建模, 传感器标定, H-ESIM  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/hesim_hybrid_event_frame_sensor/](https://papernotes.org/ECCV2026/autonomous_driving/hesim_hybrid_event_frame_sensor/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "人类判断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Evaluators: Metrics for Compositional Text-to-Image Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21227](https://arxiv.org/abs/2509.21227)  
 **代码**: 无（有 project page）  
 **领域**: 图像生成  
-**关键词**: 评估指标, 组合对齐, 文生图, VQA metrics, 人类判断
+**关键词**: 评估指标, 组合对齐, 文生图, VQA metrics, 人类判断  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/](https://papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/)  
 
 ## 一句话总结
 

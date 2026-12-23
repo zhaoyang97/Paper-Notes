@@ -14,6 +14,9 @@ tags:
   - "Sim2Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能（Humanoid Locomotion）  
 **关键词**: 人形机器人, 全身控制, 鲁棒强化学习, ZMP 约束, 分层策略, Sim2Real  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/](https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/)  
 
 ## 一句话总结
 HWC-Loco 把人形机器人运动控制重写为「鲁棒优化」问题，用一个高层规划器在「目标跟踪」与「安全恢复」两个底层策略之间动态切换，从而在保证 ZMP 稳定性的同时不牺牲任务性能，在多地形、多扰动、多本体的真机与仿真上都拿到 SOTA。

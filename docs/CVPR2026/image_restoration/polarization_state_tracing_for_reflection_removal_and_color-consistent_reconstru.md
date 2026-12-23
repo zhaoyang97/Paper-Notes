@@ -13,13 +13,17 @@ tags:
   - "Stokes-Muller 物理建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polarization State Tracing for Reflection Removal and Color-Consistent Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Polarization_State_Tracing_for_Reflection_Removal_and_Color-Consistent_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 偏振成像 / 反射去除  
-**关键词**: 偏振成像、彩色玻璃、反射去除、颜色一致重建、Stokes-Muller 物理建模
+**关键词**: 偏振成像、彩色玻璃、反射去除、颜色一致重建、Stokes-Muller 物理建模  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/](https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/)  
 
 ## 一句话总结
 针对"透过彩色玻璃拍照会出现重影 + 颜色偏色"这一被忽视的退化问题，本文首次把偏振成像理论引入建模，提出物理成像模型 PSTM（追踪偏振光多路径传播 + 波长选择性吸收）并据此设计带 Channel Ring Attention 的偏振感知网络 PANet，在自建真实数据集 GlassPol 上比现有 SOTA 最高提升约 3dB PSNR，同时恢复出颜色保真的透射场景。

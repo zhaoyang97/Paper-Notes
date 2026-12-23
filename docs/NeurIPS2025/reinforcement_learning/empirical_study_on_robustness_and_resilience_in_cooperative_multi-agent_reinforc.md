@@ -13,13 +13,17 @@ tags:
   - "cooperative MARL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empirical Study on Robustness and Resilience in Cooperative Multi-Agent Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11824](https://arxiv.org/abs/2510.11824)  
 **代码**: [github.com/BUAA-TrustworthyMARL/adv_marl_benchmark](https://github.com/BUAA-TrustworthyMARL/adv_marl_benchmark)  
 **领域**: 强化学习  
-**关键词**: multi-agent RL, robustness, resilience, hyperparameter tuning, cooperative MARL
+**关键词**: multi-agent RL, robustness, resilience, hyperparameter tuning, cooperative MARL  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/](https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/)  
 
 ## 一句话总结
 通过 82,620 次大规模实验系统性研究合作多智能体 RL 中的鲁棒性和弹性，揭示超参数调优比算法选择更重要，并发现参数共享、GAE、PopArt 等常见做法在不确定性下反而有害，提出一套实用的超参数建议。

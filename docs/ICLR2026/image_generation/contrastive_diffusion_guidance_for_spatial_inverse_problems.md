@@ -13,13 +13,17 @@ tags:
   - "室内布局重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Diffusion Guidance for Spatial Inverse Problems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B4BSxOdKYU](https://openreview.net/forum?id=B4BSxOdKYU)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 逆问题求解  
-**关键词**: 逆问题, 扩散后验采样, 对比学习, 似然代理, 室内布局重建
+**关键词**: 逆问题, 扩散后验采样, 对比学习, 似然代理, 室内布局重建  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/](https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/)  
 
 ## 一句话总结
 针对前向算子不可微、不光滑、只部分已知的"空间逆问题"（典型场景：从人走过的轨迹反推房屋户型图），CoGuide 把基于似然的扩散引导从原始像素空间搬到一个用对比学习训出来的光滑嵌入空间里，用嵌入向量的内积充当似然代理来引导去噪，从而稳定地把噪声 steer 向与观测轨迹一致的户型图，在稀疏/中等轨迹下超过 6 个基线。

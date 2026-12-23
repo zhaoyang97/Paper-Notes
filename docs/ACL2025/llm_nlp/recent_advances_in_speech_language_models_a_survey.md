@@ -13,13 +13,17 @@ tags:
   - "survey"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recent Advances in Speech Language Models: A Survey
 
 **会议**: ACL 2025  
 **arXiv**: [2410.03751](https://arxiv.org/abs/2410.03751)  
 **代码**: [GitHub](https://github.com/dreamtheater123/Awesome-SpeechLM-Survey)  
 **领域**: 语音/LLM  
-**关键词**: speech language model, end-to-end speech, speech tokenizer, vocoder, survey
+**关键词**: speech language model, end-to-end speech, speech tokenizer, vocoder, survey  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/](https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/)  
 
 ## 一句话总结
 首篇 Speech Language Models (SpeechLMs) 综合综述，系统梳理从"ASR+LLM+TTS"级联架构到端到端语音语言模型的演进，提出按三大组件（speech tokenizer / language model / vocoder）和训练方案分类的分类体系，覆盖下游能力、评估指标、挑战与未来方向。

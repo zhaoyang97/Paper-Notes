@@ -14,6 +14,9 @@ tags:
   - "orbital dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Interpretability of RNNs Emulating Hidden Markov Models
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Elia Torre, Michele Viscione, Lucas Pompe, Benjamin F. Grewe, Valerio Mante (ETH Zurich / University of Zurich)
 **代码**: [https://github.com/EliaTorre/hmmrnn](https://github.com/EliaTorre/hmmrnn)  
 **领域**: 图像分割  
-**关键词**: RNN, HMM, mechanistic interpretability, stochastic resonance, kick neurons, orbital dynamics
+**关键词**: RNN, HMM, mechanistic interpretability, stochastic resonance, kick neurons, orbital dynamics  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/)  
 
 ## 一句话总结
 

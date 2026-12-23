@@ -13,13 +13,17 @@ tags:
   - "cell complex"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Lifting for Topological Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eC89CbINIw](https://openreview.net/forum?id=eC89CbINIw)  
 **代码**: https://github.com/JorgeLuizFranco/difflifting  
 **领域**: 图学习 / 拓扑深度学习  
-**关键词**: 拓扑神经网络, 可微提升, 高阶结构, 直通估计, cell complex
+**关键词**: 拓扑神经网络, 可微提升, 高阶结构, 直通估计, cell complex  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/)  
 
 ## 一句话总结
 提出 ∂lift（DiffLift）——一个端到端可学习的图"提升"（lifting）框架，用 GNN 节点嵌入参数化"候选高阶 cell 的分布"，再用伯努利采样 + 直通估计器决定哪些 cell 进入拓扑结构，从而把原本靠先验启发式确定的 hypergraph / simplicial / cell complex 结构变成由下游任务监督学出来，在 12 个数据集、4 种 TNN 上较静态提升最高提升约 45%。

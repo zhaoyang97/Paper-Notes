@@ -13,13 +13,17 @@ tags:
   - "domain-specific"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeedBench: A Multi-task Benchmark for Evaluating Large Language Models in Seed Science
 
 **会议**: ACL2025  
 **arXiv**: [2505.13220](https://arxiv.org/abs/2505.13220)  
 **代码**: [open-sciencelab/SeedBench](https://github.com/open-sciencelab/SeedBench)  
 **领域**: LLM评测  
-**关键词**: benchmark, seed science, agriculture, LLM evaluation, domain-specific
+**关键词**: benchmark, seed science, agriculture, LLM evaluation, domain-specific  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/](https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/)  
 
 ## 一句话总结
 

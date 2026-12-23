@@ -13,13 +13,17 @@ tags:
   - "LLM interpretability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-model Transferability among Large Language Models on the Platonic Representations of Concepts
 
 **会议**: ACL 2025  
 **arXiv**: [2501.02009](https://arxiv.org/abs/2501.02009)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: steering vectors, cross-model transfer, representation alignment, linear transformation, LLM interpretability
+**关键词**: steering vectors, cross-model transfer, representation alignment, linear transformation, LLM interpretability  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/](https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/)  
 
 ## 一句话总结
 提出 L-Cross Modulation 方法，通过简单线性变换将一个 LLM 的概念方向向量（steering vectors）迁移到另一个 LLM 中实现行为控制，发现三个关键结论：(1) 跨模型 SV 迁移有效；(2) 不同概念共享同一变换矩阵；(3) 小模型的 SV 可以控制大模型（弱到强迁移）。

@@ -13,13 +13,17 @@ tags:
   - "图像增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight and Fast Real-time Image Enhancement via Decomposition of the Spatial-aware Lookup Tables
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.16121](https://arxiv.org/abs/2508.16121)  
 **代码**: [https://github.com/WontaeaeKim/SVDLUT](https://github.com/WontaeaeKim/SVDLUT)  
 **领域**: 图像修复 / 图像增强  
-**关键词**: 3D LUT, 奇异值分解, 空间感知, 缓存高效, 图像增强
+**关键词**: 3D LUT, 奇异值分解, 空间感知, 缓存高效, 图像增强  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/](https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/)  
 
 ## 一句话总结
 

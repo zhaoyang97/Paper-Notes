@@ -13,13 +13,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAWM-Mamba: A Unified Model for Infrared-Visible Image Fusion and Compound Adverse Weather Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.02560](https://arxiv.org/abs/2603.02560)  
 **代码**: [GitHub](https://github.com/Feecuin/CAWM-Mamba)  
 **领域**: 图像融合 / 恶劣天气恢复  
-**关键词**: 红外-可见光融合, 复合恶劣天气, 小波域状态空间模型, 跨模态交互, Mamba
+**关键词**: 红外-可见光融合, 复合恶劣天气, 小波域状态空间模型, 跨模态交互, Mamba  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/](https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/)  
 
 ## 一句话总结
 CAWM-Mamba 首次提出端到端统一处理红外-可见光图像融合与复合恶劣天气（如雾+雨、雨+雪）场景的框架，通过天气感知预处理、跨模态特征交互和小波域频率-SSM 解耦多频退化，在 AWMM-100K 和标准融合数据集上全面超越 SOTA。

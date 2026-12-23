@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Relational Prompts for Intersectional Fairness in Medical VLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Hyperbolic_Relational_Prompts_for_Intersectional_Fairness_in_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 医学图像 / 多模态VLM / 公平性  
-**关键词**: 医学VLM、交叉公平性、双曲几何、关系图、提示学习
+**关键词**: 医学VLM、交叉公平性、双曲几何、关系图、提示学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/](https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/)  
 
 ## 一句话总结
 FRP 把医学 VLM 的"提示生成"从孤立处理单样本改成**动态关系推理**：用一张样本间关系图捕捉细粒度依赖，再用**双曲图层**显式建模种族×性别等交叉身份的层级结构，从而在缓解"交叉盲区"偏见的同时把诊断 AUC 推到 SOTA（FairVLMed 77.50%、Harvard-GF 85.94%）。

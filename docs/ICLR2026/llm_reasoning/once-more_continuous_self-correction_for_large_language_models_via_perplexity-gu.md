@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Once-More: Continuous Self-Correction for Large Language Models via Perplexity-Guided Intervention
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3CKdjb5SuH](https://openreview.net/forum?id=3CKdjb5SuH)  
 **代码**: 待开源（论文承诺发表后放出 GitHub）  
 **领域**: LLM推理  
-**关键词**: 自我纠错、困惑度、logit 干预、推理时引导、多智能体
+**关键词**: 自我纠错、困惑度、logit 干预、推理时引导、多智能体  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/](https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/)  
 
 ## 一句话总结
 Once-More 是一个免训练、模型无关的推理时自我纠错框架：在生成过程中按"单元"（句子/公式/代码块）实时算困惑度，对高不确定性单元触发 Verifier 检查，被拒绝的单元用"反馈 + 困惑度引导的 logit 重分配"重新生成，从而在错误传播之前就把生成轨迹掰回正轨，在 AIME / GPQA / LiveBench 等多个推理 benchmark 上超过 Self-Refine、CRITIC 等代表性自纠方法。

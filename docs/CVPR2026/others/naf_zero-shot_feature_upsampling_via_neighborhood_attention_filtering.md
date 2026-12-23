@@ -12,13 +12,17 @@ tags:
   - "联合双边滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAF: Zero-Shot Feature Upsampling via Neighborhood Attention Filtering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chambon_NAF_Zero-Shot_Feature_Upsampling_via_Neighborhood_Attention_Filtering_CVPR_2026_paper.html)  
 **代码**: https://github.com/valeoai/NAF  
 **领域**: 通用视觉算子 / 特征上采样  
-**关键词**: 特征上采样, 视觉基础模型, 零样本, 邻域注意力, 联合双边滤波
+**关键词**: 特征上采样, 视觉基础模型, 零样本, 邻域注意力, 联合双边滤波  
+**网页版**: [https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/](https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/)  
 
 ## 一句话总结
 NAF 把"上采样视觉基础模型（VFM）的低分辨率特征"重新表述为一次**只看高分辨率原图、不看 VFM 特征本身**的邻域注意力滤波——训练一次就能零样本套到任意 VFM（包括 7B 大模型）、任意放大倍率上，在语义分割、深度估计、开放词汇分割、视频传播等多个下游任务上同时刷新 SOTA，速度还比同类方法快约 4 倍。

@@ -12,13 +12,17 @@ tags:
   - "KB-VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRe-MMRAG: Cross-Source Knowledge Reconciliation for Multimodal RAG
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02544](https://arxiv.org/abs/2506.02544)  
 **代码**: [https://github.com/TyangJN/CoRe-MMRAG](https://github.com/TyangJN/CoRe-MMRAG)  
 **领域**: LLM Agent / 多模态VLM / RAG  
-**关键词**: multimodal RAG, knowledge inconsistency, visual-textual reconciliation, KB-VQA
+**关键词**: multimodal RAG, knowledge inconsistency, visual-textual reconciliation, KB-VQA  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/](https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/)  
 
 ## 一句话总结
 CoRe-MMRAG 提出了一个端到端多模态 RAG 框架，通过四阶段流水线（参数知识生成→视觉-文本联合重排序→外部知识生成→内外知识整合）解决参数知识-检索知识不一致(PRKI)和视觉-文本知识不一致(VTKI)两个问题，在 InfoSeek 和 Encyclopedic-VQA 上分别提升 5.6% 和 9.3%。

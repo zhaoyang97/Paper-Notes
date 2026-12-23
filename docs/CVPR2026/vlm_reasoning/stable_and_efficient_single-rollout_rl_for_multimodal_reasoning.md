@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable and Efficient Single-Rollout RL for Multimodal Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Stable_and_Efficient_Single-Rollout_RL_for_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://mssr-proj.github.io （项目页）  
 **领域**: 多模态VLM / 对齐RLHF  
-**关键词**: 多模态推理, RLVR, 单rollout, 熵塑形优势, GRPO
+**关键词**: 多模态推理, RLVR, 单rollout, 熵塑形优势, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/stable_and_efficient_single-rollout_rl_for_multimodal_reasoning/)  
 
 ## 一句话总结
 针对多模态 RLVR 中 GRPO 多 rollout 太贵、而单 rollout 又会熵塌缩崩溃的两难，本文提出 MSSR——用 Beta 共轭基线替代分组归一化、再叠加一个"基于熵的优势塑形"机制稳住训练，做到每个样本只采一条轨迹，却能用一半训练步数追平 GRPO，并在 5 个基准上平均超过它 2 个多点。

@@ -13,13 +13,17 @@ tags:
   - "LLM采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOYAGER: A Training Free Approach for Generating Diverse Datasets using LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2512.12072](https://arxiv.org/abs/2512.12072)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 数据多样性, 合成数据生成, DPP, 文本梯度, LLM采样
+**关键词**: 数据多样性, 合成数据生成, DPP, 文本梯度, LLM采样  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/](https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/)  
 
 ## 一句话总结
 Voyager 是一个无需训练的 LLM 数据生成算法，用 DPP 维护多样 anchor 和 explorer，并用 textual gradients 迭代改写提示词，从而在创意写作和推理数据生成中显著提高 Vendi 多样性且基本不牺牲质量。

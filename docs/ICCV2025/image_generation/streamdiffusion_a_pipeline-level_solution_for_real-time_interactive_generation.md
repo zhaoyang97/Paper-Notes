@@ -14,6 +14,9 @@ tags:
   - "流水线优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamDiffusion: A Pipeline-level Solution for Real-time Interactive Generation
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/cumulo-autumn/StreamDiffusion)  
 **领域**: 扩散模型·图像生成  
 **关键词**: 实时生成, 流式扩散, Stream Batch, 残差CFG, 随机相似性过滤, 流水线优化  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/](https://papernotes.org/ICCV2025/image_generation/streamdiffusion_a_pipeline-level_solution_for_real-time_interactive_generation/)  
 
 ## 一句话总结
 

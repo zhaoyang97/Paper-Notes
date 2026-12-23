@@ -14,13 +14,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mr. DETR++: Instructive Multi-Route Training for Detection Transformers with MoE
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.10028](https://arxiv.org/abs/2412.10028)  
 **代码**: [项目主页](https://visual-ai.github.io/mrdetr/)  
 **领域**: 目标检测  
-**关键词**: DETR, multi-route training, instructive self-attention, mixture-of-experts, one-to-many assignment, detection transformer
+**关键词**: DETR, multi-route training, instructive self-attention, mixture-of-experts, one-to-many assignment, detection transformer  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/](https://papernotes.org/CVPR2025/object_detection/mr_detr_instructive_multi-route_training_for_detection_transformers/)  
 
 ## 一句话总结
 

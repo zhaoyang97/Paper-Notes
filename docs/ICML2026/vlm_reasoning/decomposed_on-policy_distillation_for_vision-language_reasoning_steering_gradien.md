@@ -13,6 +13,9 @@ tags:
   - "VLM 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/decomposed_on-policy_distillation_for_vision-language_reasoning_steering_gradien/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/decomposed_on-policy_distillation_for_vision-language_reasoning_steering_gradien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding
 
 **会议**: ICML2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hee-suk-yoon/Decomposed_OPD  
 **领域**: 多模态VLM / LLM推理  
 **关键词**: 在线蒸馏, 视觉接地, 梯度正交, 视觉梯度引导, VLM 推理  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/decomposed_on-policy_distillation_for_vision-language_reasoning_steering_gradien/](https://papernotes.org/ICML2026/vlm_reasoning/decomposed_on-policy_distillation_for_vision-language_reasoning_steering_gradien/)  
 
 ## 一句话总结
 作者把多模态在线蒸馏的 KL 损失沿贝叶斯链拆成"语言先验"和"视觉接地"两个子目标，发现两者梯度近乎正交、标准蒸馏只是被动取平分，提出 Visual Gradient Steering（VGS）主动把更新方向偏向视觉子空间，在 Qwen3-VL 8B→2B/4B 七个多模态推理基准上平均提升 +2.37%/+1.56%。

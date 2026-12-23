@@ -13,12 +13,16 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SigmaDock: Untwisting Molecular Docking with Fragment-Based SE(3) Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vgm77U4ojX](https://openreview.net/forum?id=Vgm77U4ojX)  
 **领域**: 计算生物 / 扩散模型 / 分子对接  
-**关键词**: 分子对接, SE(3) 扩散, 刚体片段, 黎曼扩散, 药物发现
+**关键词**: 分子对接, SE(3) 扩散, 刚体片段, 黎曼扩散, 药物发现  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/](https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/)  
 
 ## 一句话总结
 把配体拆成"刚体片段"、让生成任务从预测扭转角变成为每个片段预测一个 SE(3) 刚体变换，再用 SE(3) 黎曼扩散把片段重新拼回结合口袋——SigmaDock 在 PoseBusters 上 Top-1（RMSD < 2 Å 且 PB-valid）成功率达 79.9%，是首个在公平 train-test split 下超越经典物理对接方法的深度学习对接模型。

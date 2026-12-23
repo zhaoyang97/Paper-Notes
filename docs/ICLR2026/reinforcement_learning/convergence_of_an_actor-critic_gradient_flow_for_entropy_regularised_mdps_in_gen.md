@@ -14,13 +14,17 @@ tags:
   - "收敛性证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of an actor-critic gradient flow for entropy regularised MDPs in general spaces
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KUlPxDQF3T](https://openreview.net/forum?id=KUlPxDQF3T)  
 **代码**: 无（纯理论）  
 **领域**: 强化学习理论  
-**关键词**: actor-critic、熵正则 MDP、策略镜像下降、Fisher–Rao 梯度流、两时间尺度、收敛性证明
+**关键词**: actor-critic、熵正则 MDP、策略镜像下降、Fisher–Rao 梯度流、两时间尺度、收敛性证明  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/](https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/)  
 
 ## 一句话总结
 本文为连续状态/动作空间、熵正则化的无穷时域 MDP，证明了一类"critic 用 TD、actor 用策略镜像下降"的耦合 actor-critic 梯度流的**稳定性与全局收敛性**，核心结论是：只要让 critic 在一个**指数级更快的时间尺度**上更新，整个流就不会有限时间爆炸，并以指数速率收敛到最优正则化价值函数。

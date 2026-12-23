@@ -13,13 +13,17 @@ tags:
   - "Prefix Tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24483](https://arxiv.org/abs/2509.24483)  
 **代码**: [https://github.com/Minhchuyentoancbn/SMoPE](https://github.com/Minhchuyentoancbn/SMoPE)  
 **领域**: LLM效率  
-**关键词**: continual learning, prompt tuning, Mixture of Experts, Sparse MoE, Prefix Tuning
+**关键词**: continual learning, prompt tuning, Mixture of Experts, Sparse MoE, Prefix Tuning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/](https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/)  
 
 ## 一句话总结
 提出 SMoPE 框架，将单个共享 prompt 组织为稀疏 MoE 结构中的多个 prompt expert，通过 prompt-attention score aggregation 实现动态稀疏激活，在保持高参数效率的同时显著缓解知识干扰，在多个持续学习 benchmark 上达到 SOTA。

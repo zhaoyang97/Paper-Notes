@@ -13,13 +13,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyLadder: Better and Faster Pretraining via Context Window Scheduling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.15450](https://arxiv.org/abs/2503.15450)  
 **代码**: [https://github.com/sail-sg/SkyLadder](https://github.com/sail-sg/SkyLadder)  
 **领域**: LLM效率  
-**关键词**: 上下文窗口调度, 预训练效率, 长上下文, 注意力机制, 训练稳定性
+**关键词**: 上下文窗口调度, 预训练效率, 长上下文, 注意力机制, 训练稳定性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/](https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/)  
 
 ## 一句话总结
 通过上下文窗口短到长的渐进式调度策略 SkyLadder，在固定计算量下实现更优的预训练效率（节省 22% 训练时间）和更好的模型性能（+3.7%），反驳了"长上下文=好性能"的业界信念。

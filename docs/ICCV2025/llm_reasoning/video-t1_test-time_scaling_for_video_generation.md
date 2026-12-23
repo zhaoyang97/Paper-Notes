@@ -13,13 +13,17 @@ tags:
   - "自回归视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-T1: Test-Time Scaling for Video Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.18942](https://arxiv.org/abs/2503.18942)  
 **代码**: [liuff19.github.io/Video-T1](https://liuff19.github.io/Video-T1)  
 **领域**: LLM推理  
-**关键词**: 测试时缩放, 视频生成, Tree-of-Frames, 扩散模型, 自回归视频
+**关键词**: 测试时缩放, 视频生成, Tree-of-Frames, 扩散模型, 自回归视频  
+**网页版**: [https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/](https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/)  
 
 ## 一句话总结
 

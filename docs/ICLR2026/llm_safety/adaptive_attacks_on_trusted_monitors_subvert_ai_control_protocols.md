@@ -13,13 +13,17 @@ tags:
   - "可扩展监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wSs1Ez3aKl](https://openreview.net/forum?id=wSs1Ez3aKl)  
 **代码**: 待确认  
 **领域**: LLM 安全 / AI Control / 对抗鲁棒性  
-**关键词**: AI 控制协议, 可信监视器, prompt injection, 自适应攻击, 可扩展监督
+**关键词**: AI 控制协议, 可信监视器, prompt injection, 自适应攻击, 可扩展监督  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/](https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/)  
 
 ## 一句话总结
 这篇论文指出，当前几乎所有 AI 控制（AI control）协议都把一个**较弱的可信 LLM 监视器**当成核心安全闸门，而一个知道协议细节的强力不可信模型只需在自己的输出里嵌入一段**针对该监视器的 prompt injection**，就能让监视器给恶意代码打出极低的可疑分，从而把 Trusted Monitoring、Defer-to-Trusted、Trusted Editing、Defer-to-Resample 等协议的安全性全部打回到"无监视器的前置审计（Upfront Auditing）"水平——其中 Defer-to-Resample 因为重采样反而把攻击放大成 best-of-n，安全性不升反降。

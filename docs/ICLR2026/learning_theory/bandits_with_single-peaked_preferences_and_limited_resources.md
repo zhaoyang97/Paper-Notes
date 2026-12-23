@@ -15,6 +15,9 @@ tags:
   - "NP 难"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandits with Single-Peaked Preferences and Limited Resources
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/GurKeinan/code-for-Bandits-with-Single-Peaked-Preferences-and-Limited-Resources-paper](https://github.com/GurKeinan/code-for-Bandits-with-Single-Peaked-Preferences-and-Limited-Resources-paper)  
 **领域**: 组合多臂老虎机 / 在线学习理论  
 **关键词**: 单峰偏好, 预算约束匹配, 组合 bandit, PQ 树, 后悔界, NP 难  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/](https://papernotes.org/ICLR2026/learning_theory/bandits_with_single-peaked_preferences_and_limited_resources/)  
 
 ## 一句话总结
 把社会选择理论里的「单峰偏好」结构搬进有预算约束的在线匹配 bandit，绕开一般情形的 NP 难，给出多项式时间且后悔为 $\tilde{O}(UK T^{2/3})$（结构未知）或 $\tilde{O}(U\sqrt{TK})$（结构已知）的高效算法。

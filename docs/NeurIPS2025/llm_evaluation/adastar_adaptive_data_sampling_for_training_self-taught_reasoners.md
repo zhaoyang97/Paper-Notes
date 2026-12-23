@@ -13,6 +13,9 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSTaR: Adaptive Data Sampling for Training Self-Taught Reasoners
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/reiss-koh/AdaSTaR)  
 **领域**: LLM评测  
 **关键词**: 自我改进推理, STaR, 自适应采样, 课程学习, 数据效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/](https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/)  
 
 ## 一句话总结
 发现 STaR（自我教学推理器）的随机数据采样导致观测训练频率严重不平衡（简单题过度训练、难题训练不足），提出 AdaSTaR——通过自适应多样性采样（优先欠训练样本）和自适应课程采样（根据模型强度调节难度），在 6 个基准上全部取得最高准确率同时减少 58.6% 训练 FLOPs。

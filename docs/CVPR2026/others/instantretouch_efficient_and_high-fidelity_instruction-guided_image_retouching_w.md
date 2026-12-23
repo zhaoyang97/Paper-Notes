@@ -12,13 +12,17 @@ tags:
   - "内容保真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_InstantRetouch_Efficient_and_High-Fidelity_Instruction-Guided_Image_Retouching_with_Bilateral_Space_CVPR_2026_paper.html)  
 **代码**: https://openimaginglab.github.io/InstantRetouch/ （项目页）  
 **领域**: 图像修复增强 / 指令引导修图 / 扩散蒸馏 / 双边网格  
-**关键词**: 语言引导修图, 双边网格, 一步蒸馏, 变分分数蒸馏, 内容保真
+**关键词**: 语言引导修图, 双边网格, 一步蒸馏, 变分分数蒸馏, 内容保真  
+**网页版**: [https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/](https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/)  
 
 ## 一句话总结
 InstantRetouch 把语言引导的照片修图从"直接编辑像素/latent"换成"在紧凑、内容解耦的双边空间里只预测一套仿射变换网格"，再用变分分数蒸馏把多步扩散教师蒸馏成单步生成器，从而在 4K 上做到 68ms 出图、比扩散基线快 70–900 倍，同时几乎不改动原图内容（无 content drift）。

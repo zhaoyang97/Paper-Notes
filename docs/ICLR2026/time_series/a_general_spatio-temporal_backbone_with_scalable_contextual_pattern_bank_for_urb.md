@@ -14,6 +14,9 @@ tags:
   - "城市交通预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Spatio-Temporal Backbone with Scalable Contextual Pattern Bank for Urban Continual Forecasting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Aoyu-Liu/STBP](https://github.com/Aoyu-Liu/STBP)  
 **领域**: 时空预测 / 持续学习 (Continual Spatio-Temporal Forecasting)  
 **关键词**: 持续学习, 时空图神经网络, 频域分析, 线性注意力, 灾难性遗忘, 城市交通预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/](https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/)  
 
 ## 一句话总结
 STBP 用一个"频域 + 线性图注意力"的通用时空骨干提取稳定可迁移的表征，再外挂一个可增量扩展的"上下文模式库"作为 prompt，骨干冻结、只长模式库，从而在节点持续增长、分布持续漂移的城市流数据上同时做到抗遗忘、强建模和可扩展。

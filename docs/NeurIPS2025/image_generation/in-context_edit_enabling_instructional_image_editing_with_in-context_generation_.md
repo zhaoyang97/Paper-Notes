@@ -13,13 +13,17 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICEdit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer
 
 **会议**: NEURIPS2025  
 **arXiv**: [2504.20690](https://arxiv.org/abs/2504.20690)  
 **代码**: [项目主页](https://river-zhang.github.io/ICEdit-gh-pages)  
 **领域**: 图像生成  
-**关键词**: 指令图像编辑, 扩散 Transformer, 上下文学习, LoRA-MoE, 推理时缩放
+**关键词**: 指令图像编辑, 扩散 Transformer, 上下文学习, LoRA-MoE, 推理时缩放  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/](https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/)  
 
 ## 一句话总结
 

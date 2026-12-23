@@ -13,13 +13,17 @@ tags:
   - "Concept Space"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Reasoning: Flowing Logics in Representation Space
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.09782](https://arxiv.org/abs/2510.09782)  
 **代码**: 有（见论文）  
 **领域**: LLM 可解释性 / 推理机制  
-**关键词**: Reasoning Geometry, Representation Flow, Logical Invariants, LLM Interpretability, Concept Space
+**关键词**: Reasoning Geometry, Representation Flow, Logical Invariants, LLM Interpretability, Concept Space  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/](https://papernotes.org/ICLR2026/interpretability/the_geometry_of_reasoning_flowing_logics_in_representation_space/)  
 
 ## 一句话总结
 

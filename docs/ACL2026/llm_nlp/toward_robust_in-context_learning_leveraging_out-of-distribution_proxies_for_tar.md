@@ -13,13 +13,17 @@ tags:
   - "代理估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 面向稳健上下文学习的 OOD 代理演示检索方案
 
 **会议**: ACL 2026  
 **arXiv**: [2606.00014](https://arxiv.org/abs/2606.00014)  
 **代码**: https://github.com/bort64/ood_code  
 **领域**: LLM / NLP  
-**关键词**: 上下文学习, OOD 鲁棒性, 演示检索, 分布偏移, 代理估计
+**关键词**: 上下文学习, OOD 鲁棒性, 演示检索, 分布偏移, 代理估计  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/](https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/)  
 
 ## 一句话总结
 

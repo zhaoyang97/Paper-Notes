@@ -14,13 +14,17 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think before Recommendation: Autonomous Reasoning-enhanced Recommender
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23077](https://arxiv.org/abs/2510.23077)  
 **代码**: [https://github.com/AkaliKong/RecZero](https://github.com/AkaliKong/RecZero)  
 **领域**: 推荐系统 / LLM推理  
-**关键词**: LLM, Recommender System, Reinforcement Learning, GRPO, Rating Prediction, Chain-of-Thought
+**关键词**: LLM, Recommender System, Reinforcement Learning, GRPO, Rating Prediction, Chain-of-Thought  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/](https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/)  
 
 ## 一句话总结
 提出 RecZero（纯 RL 范式）和 RecOne（SFT+RL 混合范式），抛弃传统的 teacher-student 蒸馏方法，用 GRPO 强化学习直接训练单个 LLM 自主发展推理能力进行评分预测，通过结构化 "Think-before-Recommendation" 模板引导分步推理（分析用户→分析物品→匹配→评分），在 4 个数据集上显著超越现有基线。

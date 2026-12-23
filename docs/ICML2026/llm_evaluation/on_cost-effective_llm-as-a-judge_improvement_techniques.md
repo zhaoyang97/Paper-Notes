@@ -13,6 +13,9 @@ tags:
   - "成本-精度权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Cost-Effective LLM-as-a-Judge Improvement Techniques
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/composo-ai/llm-judge-criteria-ensembling  
 **领域**: LLM评估  
 **关键词**: LLM-as-a-judge, 集成打分, 评分准则, 校准, 成本-精度权衡  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/](https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/)  
 
 ## 一句话总结
 针对 LLM-as-a-judge 评判准确率高度依赖 prompt 与聚合策略、却缺乏"哪些技巧真正划算"的系统证据这一问题，本文在 RewardBench 2 上以"对随机评判器做噪声控制"为统一视角，系统对比了**集成打分、任务专属评分准则、校准上下文、自适应模型升级**四种即插即用技巧，发现"评分准则注入（几乎零成本）+ 集成打分"两招就能拿到最高 85.8% 准确率（较 baseline +13.5pp），并占据成本-精度 Pareto 前沿，而校准与模型升级被它压制。

@@ -14,6 +14,9 @@ tags:
   - "内存高效求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRACLE: Model-free Imitation and Reinforcement Learning for Adaptive Cut-Selection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 组合优化 (MIP 割平面选择)  
 **关键词**: 割平面选择, 混合整数规划, PPO, GAIL, 课程学习, 内存高效求解  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/](https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/)  
 
 ## 一句话总结
 把混合整数规划求解器 SCIP 当作环境、其默认割平面策略当作专家，用 GAIL 学一个稠密奖励再用 PPO 训一个轻量割平面选择策略，在每轮只挑出预算内的少数高价值割，把峰值内存从 GB 级压到几十 MB（最高省 98.5%），同时在 MIPLIB 上拿到 100% 求解成功率和平均 3.78× 加速。

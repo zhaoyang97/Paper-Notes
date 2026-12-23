@@ -13,13 +13,17 @@ tags:
   - "单参考视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoordAR: One-Reference 6D Pose Estimation of Novel Objects via Autoregressive Coordinate Map Generation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12919](https://arxiv.org/abs/2511.12919)  
 **代码**: [项目页面](https://sjtu-visys-team.github.io/CoordAR)  
 **领域**: 人体理解  
-**关键词**: 6D位姿估计, 自回归, 坐标图, VQ-VAE, 单参考视图
+**关键词**: 6D位姿估计, 自回归, 坐标图, VQ-VAE, 单参考视图  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/](https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/)  
 
 ## 一句话总结
 

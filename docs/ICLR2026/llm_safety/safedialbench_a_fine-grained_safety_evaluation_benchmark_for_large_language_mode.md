@@ -13,13 +13,17 @@ tags:
   - "双语基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeDialBench：面向大模型多轮对话与多样越狱攻击的细粒度安全评估基准
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KFjtRqVnKH](https://openreview.net/forum?id=KFjtRqVnKH)  
 **项目页**: https://safedialbench.github.io/  
 **领域**: LLM 安全 / 安全评估基准  
-**关键词**: 多轮对话安全, 越狱攻击, 安全分类体系, 细粒度评估, 双语基准
+**关键词**: 多轮对话安全, 越狱攻击, 安全分类体系, 细粒度评估, 双语基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/](https://papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/)  
 
 ## 一句话总结
 本文提出 SafeDialBench——一个覆盖 6 大安全维度、7 种越狱攻击、22 个对话场景、4053 段中英双语多轮对话的安全评估基准，并配套一个细粒度评估框架，把"安全"拆成识别风险、处理不安全信息、保持一致性三种能力来打分，从而比以往"单轮 + 单一攻击"的基准更精确地刻画 19 个 LLM 的安全短板。

@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REACH: Explicit Recovery Behavior for Diffusion Policies
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ke_REACH_Explicit_Recovery_Behavior_for_Diffusion_Policies_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能 / 扩散策略  
-**关键词**: 扩散策略, 负向提示, OOD检测, 错误恢复, 机器人操作
+**关键词**: 扩散策略, 负向提示, OOD检测, 错误恢复, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/](https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/)  
 
 ## 一句话总结
 REACH 给扩散策略装上"自我纠错"能力：用一个自编码器错误检测器盯住执行过程，一旦发现机器人滑进 OOD（容易失败）的状态，就沿动作缓冲区**回退**到上一个安全状态，再把失败动作当成**负向提示**喂给扩散采样器，逼策略在同一决策点采出一个"明显不同"的更鲁棒动作，从而在仿真和真机操作任务上稳定提升成功率。

@@ -13,13 +13,17 @@ tags:
   - "弱监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSAR: Restricted State Angle Resolver and Rotated SAR Benchmark
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.04440](https://arxiv.org/abs/2501.04440)  
 **代码**: [https://github.com/zhasion/RSAR](https://github.com/zhasion/RSAR)  
 **领域**: 目标检测 / 遥感  
-**关键词**: 旋转目标检测, SAR图像, 角度边界不连续, 单位圆约束, 弱监督
+**关键词**: 旋转目标检测, SAR图像, 角度边界不连续, 单位圆约束, 弱监督  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/](https://papernotes.org/CVPR2025/object_detection/rsar_restricted_state_angle_resolver_and_rotated_sar_benchmark/)  
 
 ## 一句话总结
 本文从维度映射的统一视角重新审视旋转目标检测中的角度解码器，揭示现有方法忽略单位圆约束导致的预测偏差，提出 Unit Cycle Resolver（UCR），并借助 UCR 构建了目前最大的多类别旋转 SAR 目标检测数据集 RSAR。

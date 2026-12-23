@@ -13,13 +13,17 @@ tags:
   - "仇恨俚语"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STATE ToxiCN: A Benchmark for Span-level Target-Aware Toxicity Extraction in Chinese Hate Speech Detection
 
 **会议**: ACL 2025  
 **arXiv**: [2501.15451](https://arxiv.org/abs/2501.15451)  
 **代码**: [有](https://github.com/shenmeyemeifashengguo/STATE-ToxiCN)  
 **领域**: NLP / 仇恨言论检测 / 中文NLP  
-**关键词**: 仇恨言论, 细粒度标注, 中文, 目标-论点提取, 仇恨俚语
+**关键词**: 仇恨言论, 细粒度标注, 中文, 目标-论点提取, 仇恨俚语  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/](https://papernotes.org/ACL2025/social_computing/state_toxicn_a_benchmark_for_span-level_target-aware_toxicity_extraction_in_chin/)  
 
 ## 一句话总结
 

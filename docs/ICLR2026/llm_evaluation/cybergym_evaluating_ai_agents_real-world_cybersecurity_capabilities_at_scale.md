@@ -13,13 +13,17 @@ tags:
   - "大规模基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2YvbLQEdYt](https://openreview.net/forum?id=2YvbLQEdYt)  
 **代码**: https://github.com/sunblaze-ucb/cybergym （数据集见 https://huggingface.co/datasets/sunblaze-ucb/cybergym）  
 **领域**: Agent 评测 / 网络安全 / Benchmark  
-**关键词**: 漏洞复现, AI 安全, PoC 生成, 0-day 挖掘, 大规模基准
+**关键词**: 漏洞复现, AI 安全, PoC 生成, 0-day 挖掘, 大规模基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/](https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/)  
 
 ## 一句话总结
 CyberGym 用 OSS-Fuzz 上 188 个真实开源项目的 1507 个历史漏洞构建了一个比现有同类基准大 7 倍以上的网络安全评测基准，核心任务是让 AI 智能体在只给漏洞文字描述和打补丁前代码库的条件下生成能复现漏洞的 PoC，结果最强的智能体+模型组合也只有约 20% 成功率，并且在评测过程中顺带挖出了 34 个 0-day 漏洞和 18 个不完整补丁，证明它既是衡量 AI 进展的硬基准，也是能产生真实安全影响的平台。

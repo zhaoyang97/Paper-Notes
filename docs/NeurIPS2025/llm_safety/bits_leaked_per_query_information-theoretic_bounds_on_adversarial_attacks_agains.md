@@ -12,13 +12,17 @@ tags:
   - "信息通道模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bits Leaked per Query: Information-Theoretic Bounds on Adversarial Attacks Against LLMs
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.17000](https://arxiv.org/abs/2510.17000)  
 **代码**: 待确认  
 **领域**: AI安全 / 信息论  
-**关键词**: 信息泄漏, 对抗攻击, LLM安全, 查询复杂度下界, 信息通道模型
+**关键词**: 信息泄漏, 对抗攻击, LLM安全, 查询复杂度下界, 信息通道模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/](https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/)  
 
 ## 一句话总结
 将 LLM 对抗攻击建模为信息通道问题——定义每次查询的"泄漏比特数" $I(Z;T)$ 为攻击目标属性 $T$ 与可观测信号 $Z$ 的互信息，证明攻击达到误差 $\varepsilon$ 所需最少查询数为 $\log(1/\varepsilon)/I(Z;T)$，在 7 个 LLM 上验证：暴露 answer tokens 需 ~1000 次查询，加 logits 降到 ~100 次，加思维链降到 ~几十次，为透明性-安全性权衡提供首个原则性标尺。

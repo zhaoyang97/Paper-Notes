@@ -13,13 +13,17 @@ tags:
   - "软件性能需求"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conjecture and Inquiry: Quantifying Software Performance Requirements via Interactive Retrieval-Augmented Preference Elicitation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21380](https://arxiv.org/abs/2604.21380)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: 需求量化, 偏好获取, 检索增强生成, 交互式系统, 软件性能需求
+**关键词**: 需求量化, 偏好获取, 检索增强生成, 交互式系统, 软件性能需求  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/](https://papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/)  
 
 ## 一句话总结
 

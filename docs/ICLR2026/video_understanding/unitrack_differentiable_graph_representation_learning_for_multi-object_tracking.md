@@ -13,13 +13,17 @@ tags:
   - "拉普拉斯自适应加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTrack: Differentiable Graph Representation Learning for Multi-Object Tracking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XpddZpGck9](https://openreview.net/forum?id=XpddZpGck9)  
 **代码**: https://github.com/ostadabbas/UniTrack  
 **领域**: 视频理解 / 多目标跟踪  
-**关键词**: 多目标跟踪, 图表示学习, 可微损失, 流守恒, 拉普拉斯自适应加权
+**关键词**: 多目标跟踪, 图表示学习, 可微损失, 流守恒, 拉普拉斯自适应加权  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/](https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/)  
 
 ## 一句话总结
 UniTrack 把多目标跟踪建模成一个可微的"图流网络"，提出一个即插即用的图论损失函数，把检测精度、身份保持、时空一致性统一进一个端到端可训练目标，不改任何模型结构就能挂到 7 种现有跟踪器上训练，在多个 benchmark 上 ID switch 最多降 53%、IDF1 最多升 12%。

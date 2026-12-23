@@ -13,13 +13,17 @@ tags:
   - "上下文 belief 估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Adaptation of Behavioral Foundation Models to Unseen Dynamics
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dBDBg4WF4F](https://openreview.net/forum?id=dBDBg4WF4F)  
 **代码**: 待确认  
 **领域**: 强化学习 / 行为基础模型 / 零样本适配  
-**关键词**: 行为基础模型、零样本强化学习、Forward-Backward 表征、隐变量动力学、上下文 belief 估计
+**关键词**: 行为基础模型、零样本强化学习、Forward-Backward 表征、隐变量动力学、上下文 belief 估计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/](https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/)  
 
 ## 一句话总结
 

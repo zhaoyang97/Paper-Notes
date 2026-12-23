@@ -13,6 +13,9 @@ tags:
   - "视觉运动指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixelVLA: Advancing Pixel-level Understanding in Vision-Language-Action Model
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://wenqiliang.github.io/PixelVLA/)  
 **代码**: https://wenqiliang.github.io/PixelVLA/ (项目页)  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: 视觉-语言-动作模型, 像素级理解, 视觉提示, 连续动作, 视觉运动指令微调
+**关键词**: 视觉-语言-动作模型, 像素级理解, 视觉提示, 连续动作, 视觉运动指令微调  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/)  
 
 ## 一句话总结
 PixelVLA 是首个同时支持像素级理解与多模态提示（文本 + 点/线/框/掩码）的视觉-语言-动作模型，通过给现有 VLA 插入「多尺度像素感知编码器 + 视觉提示编码器 + 连续动作解码器」三个组件，并用自动标注流水线造出 16 万条带像素标注的 Pixel-160K 数据集做两阶段视觉运动指令微调，只花 OpenVLA 1.5% 的预训练成本就把操作成功率提升了 10.1%∼28.7%。

@@ -12,6 +12,9 @@ tags:
   - "LLM 因果评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Bivariate Causal Statements Based on Mutual Compatibility
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/ejahn17/compatibility-scores  
 **领域**: 因果推断 / 因果发现评估 / LLM 因果推理  
 **关键词**: 二元因果陈述、相容性评分、混淆后门、LLM 因果评估  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/](https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/)  
 
 ## 一句话总结
 本文针对"只有成对(bivariate)因果陈述、没有 ground truth"的场景，提出两个无需 faithfulness 的相容性评分（线性情形的 `comp` + 图结构情形的 `incomp`），通过判断这些两两陈述拼起来的多元模型是否需要"反常的额外混淆"来解释观测协方差，从而识别错误的因果论断，并用它给 LLM 的因果输出打分。

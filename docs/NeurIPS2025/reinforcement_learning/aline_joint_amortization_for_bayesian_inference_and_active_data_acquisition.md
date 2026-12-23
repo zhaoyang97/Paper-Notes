@@ -13,13 +13,17 @@ tags:
   - "信息增益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALINE: Joint Amortization for Bayesian Inference and Active Data Acquisition
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07259](https://arxiv.org/abs/2506.07259)  
 **代码**: 有  
 **领域**: 强化学习 / 贝叶斯推断  
-**关键词**: 分摊推断, 主动学习, 贝叶斯实验设计, Transformer, 信息增益
+**关键词**: 分摊推断, 主动学习, 贝叶斯实验设计, Transformer, 信息增益  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/](https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/)  
 
 ## 一句话总结
 ALINE 提出统一的分摊贝叶斯推断和主动数据获取框架，用 Transformer 架构 + RL 训练，使模型能同时策略性地选择最有信息量的数据点并即时完成后验推断，还支持灵活地针对特定参数子集或预测目标进行数据获取。

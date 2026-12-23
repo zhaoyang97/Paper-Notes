@@ -13,13 +13,17 @@ tags:
   - "显著性过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dude: A Dual-Detection Multi-Agent System for Paper-Code Discrepancy Detection
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1017/)  
 **代码**: [https://github.com/VinnyLiu0817/Dude](https://github.com/VinnyLiu0817/Dude)  
 **领域**: LLM智能体  
-**关键词**: 论文代码不一致检测、多智能体协同、双向检测、粒度对齐协商、显著性过滤
+**关键词**: 论文代码不一致检测、多智能体协同、双向检测、粒度对齐协商、显著性过滤  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/](https://papernotes.org/EMNLP2026/llm_agent/dude_a_dual_detection_multi_agent_system_for_paper_review_generation_an/)  
 
 ## 一句话总结
 Dude 是首个针对论文与开源代码不一致检测的双向多智能体系统，通过将审计任务解耦为论文导向与代码导向双向流水线，并引入清单驱动的跨粒度协商机制与两阶段显著性过滤，彻底消解了跨模态语言粒度不对称引发的“过度解读”与“过度报告”难题，在 SciCoQA 基准上将召回率提升 21.74%、F1 提高 15.03%，同时保持 93.67% 的极高精确率。

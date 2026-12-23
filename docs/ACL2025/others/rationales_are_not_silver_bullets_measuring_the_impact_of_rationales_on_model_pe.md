@@ -12,13 +12,17 @@ tags:
   - "任务难度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rationales Are Not Silver Bullets: Measuring the Impact of Rationales on Model Performance and Reliability
 
 **会议**: ACL 2025 Findings  
 **arXiv**: [2505.24147](https://arxiv.org/abs/2505.24147)  
 **代码**: [https://github.com/Ignoramus0817/rationales](https://github.com/Ignoramus0817/rationales)  
 **领域**: 其他  
-**关键词**: 理由增强, 模型可靠性, 校准, 训练数据质量, 任务难度
+**关键词**: 理由增强, 模型可靠性, 校准, 训练数据质量, 任务难度  
+**网页版**: [https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/](https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/)  
 
 ## 一句话总结
 

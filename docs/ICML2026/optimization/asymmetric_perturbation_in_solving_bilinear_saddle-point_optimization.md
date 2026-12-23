@@ -13,6 +13,9 @@ tags:
   - "NashConv"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Perturbation in Solving Bilinear Saddle-Point Optimization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/CyberAgentAILab/asymmetrically-perturbed-gda  
 **领域**: 优化 / 博弈学习  
 **关键词**: 双线性鞍点优化, 非对称扰动, last-iterate 收敛, 零和博弈, NashConv  
+**网页版**: [https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/](https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/)  
 
 ## 一句话总结
 这篇论文证明只扰动双线性零和博弈中一方的 payoff，就能在足够小扰动下保持原始均衡不变，并据此构造 AsymP-GDA，在理论上获得线性 last-iterate 收敛，在普通型和扩展型博弈实验中比对称扰动更快、更准地逼近原始均衡。

@@ -13,13 +13,17 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Multi-modal Medical Image Registration via Invertible Translation
 
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04467.pdf)
 **代码**: [https://github.com/MeggieGuo/INNReg](https://github.com/MeggieGuo/INNReg)  
 **领域**: 医学图像  
-**关键词**: 多模态配准, 可逆神经网络, 图像翻译, 无监督学习, 互信息
+**关键词**: 多模态配准, 可逆神经网络, 图像翻译, 无监督学习, 互信息  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)  
 
 ## 一句话总结
 

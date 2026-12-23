@@ -13,12 +13,16 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MER-Tracker: Towards High-Speed 3D Point Tracking via Multi-View Event-RGB Hybrid Cameras
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MER-Tracker_Towards_High-Speed_3D_Point_Tracking_via_Multi-View_Event-RGB_Hybrid_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 3D视觉  
-**关键词**: 3D点跟踪, 事件相机, 多视角, 高速运动, 多模态融合
+**关键词**: 3D点跟踪, 事件相机, 多视角, 高速运动, 多模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/](https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/)  
 
 ## 一句话总结
 针对普通 RGB 相机帧率低（约 30fps）、拍高速运动会糊掉且帧间漏掉关键动态的问题，本文用「4 台 RGB + 2 台事件相机」搭了个长方体拍摄装置，并提出 MER-Tracker——把 RGB 的纹理保真和事件流的微秒级时间分辨率融合起来，在 150fps 下输出准确的高速 3D 点轨迹，是首个系统化的高速 3D 点跟踪工作。

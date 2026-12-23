@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought
 
 **会议**: CVPR 2026  
 **arXiv**: [2507.07685](https://arxiv.org/abs/2507.07685)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 思维链推理, 多模态大语言模型, 解码策略, rationale grounding, 即插即用
+**关键词**: 思维链推理, 多模态大语言模型, 解码策略, rationale grounding, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/](https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/)  
 
 ## 一句话总结
 发现现有LVLM在CoT推理时实际上忽略了中间rationale的内容，提出 RED (Rationale-Enhanced Decoding)——将图像条件和rationale条件的next-token分布在logit层面相乘，理论上等价于KL约束奖励最大化的最优解，无需训练即可显著提升多模态推理准确率。

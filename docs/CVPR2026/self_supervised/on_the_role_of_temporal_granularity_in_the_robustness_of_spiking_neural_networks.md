@@ -13,13 +13,17 @@ tags:
   - "Hessian 正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Role of Temporal Granularity in the Robustness of Spiking Neural Networks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_On_the_Role_of_Temporal_Granularity_in_the_Robustness_of_CVPR_2026_paper.html)  
 **代码**: https://github.com/zjubmi-lab/TG-SNN-code  
 **领域**: 脉冲神经网络 / 对抗鲁棒性  
-**关键词**: 脉冲神经网络, 时间粒度, 对抗攻击, 鲁棒性分析, Hessian 正则
+**关键词**: 脉冲神经网络, 时间粒度, 对抗攻击, 鲁棒性分析, Hessian 正则  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/](https://papernotes.org/CVPR2026/self_supervised/on_the_role_of_temporal_granularity_in_the_robustness_of_spiking_neural_networks/)  
 
 ## 一句话总结
 本文从"时间粒度"（单个时间步）而非"时间平均"的视角重新审视脉冲神经网络（SNN）的鲁棒性，提出按时间步逐步构造扰动的 TG-Attack（攻击更强）、用每步输入-输出梯度的 Hessian 定义无需生成对抗样本就能估鲁棒性的 Temporal Sensitivity Value（TSV），并据此设计约束各时间步 TSV 的正则项 TG-Reg，在多数据集多网络上一致超过现有 SOTA 防御。

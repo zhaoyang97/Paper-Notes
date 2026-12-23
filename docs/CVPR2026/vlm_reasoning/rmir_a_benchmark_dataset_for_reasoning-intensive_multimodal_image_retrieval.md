@@ -13,13 +13,17 @@ tags:
   - "生成式 embedding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal Image Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_RMIR_A_Benchmark_Dataset_for_Reasoning-Intensive_Multimodal_Image_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/amazon-science/rmir  
 **领域**: 多模态VLM  
-**关键词**: 多模态检索, 推理检索, benchmark, 自动数据生成, 生成式 embedding
+**关键词**: 多模态检索, 推理检索, benchmark, 自动数据生成, 生成式 embedding  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/](https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/)  
 
 ## 一句话总结
 RMIR 提出一个"看图+读文需要 1-2 步逻辑推理才能找到答案图"的多模态图像检索基准（1,634 条测试查询，覆盖功能/时间/因果三类推理），并配套一条全自动、可扩展的数据生成流水线；评测显示最强模型也只有 46.53% 的 R@20，且带显式推理的生成式 embedding 远胜判别式编码器。

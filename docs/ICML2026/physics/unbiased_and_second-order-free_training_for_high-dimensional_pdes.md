@@ -13,13 +13,17 @@ tags:
   - "二阶导数自由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unbiased and Second-Order-Free Training for High-Dimensional PDEs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14643](https://arxiv.org/abs/2605.14643)  
 **代码**: https://github.com/seojaemin22/Un-EM-BSDE (有)  
 **领域**: 科学计算 / 神经 PDE 求解器  
-**关键词**: BSDE, 高维 PDE, Euler-Maruyama, 无偏估计, 二阶导数自由
+**关键词**: BSDE, 高维 PDE, Euler-Maruyama, 无偏估计, 二阶导数自由  
+**网页版**: [https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/](https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/)  
 
 ## 一句话总结
 本文针对 EM-BSDE 训练 loss 的离散化偏置问题，提出 Un-EM-BSDE：把单步误差用两组独立的 Monte Carlo 子样本平均后做"乘积"形成无偏估计，既消除偏置又不需要 Hessian，在 HJB/BSB/AC 等基准 PDE 上达到 Heun-BSDE / FS-PINNs 的精度但训练时间仅 1.79× EM-BSDE（相比 Heun-BSDE 的 42.91× 与 FS-PINNs 的 32.07×）。

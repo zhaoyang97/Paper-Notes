@@ -13,13 +13,17 @@ tags:
   - "VGGT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.27437](https://arxiv.org/abs/2603.27437)  
 **代码**: [https://spatial-stack.github.io/](https://spatial-stack.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: 3D空间推理, 几何-语言融合, 层级特征融合, VLM, VGGT
+**关键词**: 3D空间推理, 几何-语言融合, 层级特征融合, VLM, VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/)  
 
 ## 一句话总结
 提出SpatialStack框架，将多视图几何编码器（VGGT）的多层级几何特征逐层注入LLM解码器的不同层（而非仅融合最后一层），通过浅层→细粒度空间感知、深层→高层语义推理的层级对齐，在多个3D空间推理基准上达到开源SOTA。

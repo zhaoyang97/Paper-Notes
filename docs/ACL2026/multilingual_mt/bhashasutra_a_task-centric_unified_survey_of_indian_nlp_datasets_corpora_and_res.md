@@ -13,13 +13,17 @@ tags:
   - "文化NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/bhashasutra_a_task-centric_unified_survey_of_indian_nlp_datasets_corpora_and_res/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/bhashasutra_a_task-centric_unified_survey_of_indian_nlp_datasets_corpora_and_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BhashaSutra: A Task-Centric Unified Survey of Indian NLP Datasets, Corpora, and Resources
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18423](https://arxiv.org/abs/2604.18423)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 印度语言NLP, 数据集综述, 多语言资源, 低资源语言, 文化NLP
+**关键词**: 印度语言NLP, 数据集综述, 多语言资源, 低资源语言, 文化NLP  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/bhashasutra_a_task-centric_unified_survey_of_indian_nlp_datasets_corpora_and_res/](https://papernotes.org/ACL2026/multilingual_mt/bhashasutra_a_task-centric_unified_survey_of_indian_nlp_datasets_corpora_and_res/)  
 
 ## 一句话总结
 

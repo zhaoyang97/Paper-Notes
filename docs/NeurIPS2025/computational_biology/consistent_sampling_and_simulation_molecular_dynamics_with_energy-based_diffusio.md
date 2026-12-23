@@ -13,13 +13,17 @@ tags:
   - "粗粒化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Sampling and Simulation: Molecular Dynamics with Energy-Based Diffusion Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17139](https://arxiv.org/abs/2506.17139)  
 **代码**: [https://github.com/noegroup/ScoreMD](https://github.com/noegroup/ScoreMD)  
 **领域**: 分子动力学 / 扩散模型  
-**关键词**: 扩散模型, 分子动力学模拟, Fokker-Planck方程, 能量模型, 粗粒化
+**关键词**: 扩散模型, 分子动力学模拟, Fokker-Planck方程, 能量模型, 粗粒化  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/](https://papernotes.org/NeurIPS2025/computational_biology/consistent_sampling_and_simulation_molecular_dynamics_with_energy-based_diffusio/)  
 
 ## 一句话总结
 

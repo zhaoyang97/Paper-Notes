@@ -13,13 +13,17 @@ tags:
   - "秩预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve-Then-Quantize: Balancing Rank Budgets for Quantization Error Reconstruction in LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02001](https://arxiv.org/abs/2602.02001)  
 **代码**: https://ai-isl.github.io/srr (项目页)  
 **领域**: 模型压缩 / LLM 低比特量化  
-**关键词**: PTQ、量化误差重构、低秩补偿、QPEFT、秩预算分配
+**关键词**: PTQ、量化误差重构、低秩补偿、QPEFT、秩预算分配  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/](https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/)  
 
 ## 一句话总结
 作者提出 SRR（Structured Residual Reconstruction），把 QER（Quantization Error Reconstruction）中固定用于补偿量化残差的低秩预算 $r$ 显式地拆成"先保留 $k$ 个主奇异方向再量化"和"用 $r-k$ 个秩去拟合残差"两部分，并给出一个只需一次随机探针的闭式准则来逐层选 $k^\star$，在 2/3 bit PTQ 和 QPEFT 上一致优于 LQER/QERA。

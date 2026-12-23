@@ -13,13 +13,17 @@ tags:
   - "目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Dynamic Convolution for Dense Image Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18783](https://arxiv.org/abs/2503.18783)  
 **代码**: [https://github.com/Linwei-Chen/FDConv](https://github.com/Linwei-Chen/FDConv)  
 **领域**: 分割  
-**关键词**: 动态卷积, 频率域, 密集预测, 分割, 目标检测
+**关键词**: 动态卷积, 频率域, 密集预测, 分割, 目标检测  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/](https://papernotes.org/CVPR2025/segmentation/frequency_dynamic_convolution_for_dense_image_prediction/)  
 
 ## 一句话总结
 FDConv 从频率域角度重新设计动态卷积，通过傅里叶不相交权重（FDW）在不增加参数的前提下构建频率多样的卷积核，结合核空间调制（KSM）和频带调制（FBM）实现精细的频率自适应，仅增加 3.6M 参数即超越需要 65-90M 额外参数的现有动态卷积方法。

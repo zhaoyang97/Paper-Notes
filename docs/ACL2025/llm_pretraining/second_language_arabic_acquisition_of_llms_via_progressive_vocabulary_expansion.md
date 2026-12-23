@@ -14,13 +14,17 @@ tags:
   - "continual pre-training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Second Language (Arabic) Acquisition of LLMs via Progressive Vocabulary Expansion
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12310](https://arxiv.org/abs/2412.12310)  
 **代码**: [FreedomIntelligence/AraLLaMa](https://github.com/FreedomIntelligence/AraLLaMa)  
 **领域**: LLM预训练  
-**关键词**: Arabic LLM, vocabulary expansion, language adaptation, BPE, tokenization, continual pre-training
+**关键词**: Arabic LLM, vocabulary expansion, language adaptation, BPE, tokenization, continual pre-training  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/](https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/)  
 
 ## 一句话总结
 受人类第二语言习得启发，提出渐进式词表扩展（Progressive Vocabulary Expansion）方法，通过分阶段指数增长地扩展阿拉伯语子词到 LLaMA2 词表中，在保留原模型英语知识的同时高效适配阿拉伯语，构建出 AraLLaMA 7B/13B 模型。

@@ -12,13 +12,17 @@ tags:
   - "inference-time compute"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESS 2: A Large-Scale Generalist Diffusion Language Model
 
 **会议**: ACL2025  
 **arXiv**: [2502.13917](https://arxiv.org/abs/2502.13917)  
 **代码**: [hamishivi/tess-2](https://github.com/hamishivi/tess-2)  
 **领域**: LLM/NLP  
-**关键词**: diffusion language model, simplex diffusion, instruction tuning, reward guidance, inference-time compute
+**关键词**: diffusion language model, simplex diffusion, instruction tuning, reward guidance, inference-time compute  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/](https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/)  
 
 ## 一句话总结
 

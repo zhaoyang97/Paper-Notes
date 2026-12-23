@@ -14,13 +14,17 @@ tags:
   - "调度器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: False-Negative Aware Learning of Contrastive Negatives in Vision-Language Alignment
 
 **会议**: CVPR2026  
 **arXiv**: [2505.11192](https://arxiv.org/abs/2505.11192)  
 **代码**: 待确认  
 **领域**: 目标检测 / 视觉语言预训练  
-**关键词**: 假负样本, 对比学习, 视觉语言预训练, 负样本挖掘, mini-batch构造, 调度器
+**关键词**: 假负样本, 对比学习, 视觉语言预训练, 负样本挖掘, mini-batch构造, 调度器  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/](https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/)  
 
 ## 一句话总结
 

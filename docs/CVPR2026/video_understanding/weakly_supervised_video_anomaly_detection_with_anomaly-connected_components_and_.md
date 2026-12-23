@@ -13,13 +13,17 @@ tags:
   - "多实例学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/weakly_supervised_video_anomaly_detection_with_anomaly-connected_components_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/weakly_supervised_video_anomaly_detection_with_anomaly-connected_components_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly Supervised Video Anomaly Detection with Anomaly-Connected Components and Intention Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00550](https://arxiv.org/abs/2603.00550)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 弱监督视频异常检测, 连通分量, 意图推理, CLIP, 多实例学习
+**关键词**: 弱监督视频异常检测, 连通分量, 意图推理, CLIP, 多实例学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/weakly_supervised_video_anomaly_detection_with_anomaly-connected_components_and_/](https://papernotes.org/CVPR2026/video_understanding/weakly_supervised_video_anomaly_detection_with_anomaly-connected_components_and_/)  
 
 ## 一句话总结
 

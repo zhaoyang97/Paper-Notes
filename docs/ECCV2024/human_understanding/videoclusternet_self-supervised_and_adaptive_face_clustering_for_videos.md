@@ -13,13 +13,17 @@ tags:
   - "无参数聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoClusterNet: Self-Supervised and Adaptive Face Clustering for Videos
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.12214](https://arxiv.org/abs/2407.12214)  
 **代码**: 无  
 **领域**: 人体理解 / 视频人脸聚类  
-**关键词**: 人脸聚类, 自监督学习, 自蒸馏, 视频理解, 无参数聚类
+**关键词**: 人脸聚类, 自监督学习, 自蒸馏, 视频理解, 无参数聚类  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/](https://papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)  
 
 ## 一句话总结
 

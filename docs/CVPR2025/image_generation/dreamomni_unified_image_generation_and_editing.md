@@ -13,13 +13,17 @@ tags:
   - "多任务模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamOmni: Unified Image Generation and Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17098](https://arxiv.org/abs/2412.17098)  
 **代码**: [https://zj-binxia.github.io/DreamOmni-ProjectPage/](https://zj-binxia.github.io/DreamOmni-ProjectPage/)  
 **领域**: 图像生成  
-**关键词**: 统一生成编辑、DIT架构、合成数据、VLM编码器、多任务模型
+**关键词**: 统一生成编辑、DIT架构、合成数据、VLM编码器、多任务模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/](https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/)  
 
 ## 一句话总结
 构建统一文生图+多种编辑任务（指令编辑/修补/拖拽/参考生成）的 2.5B DIT 模型，用 Qwen2-VL 替换文本编码器实现统一视觉-语言 prompt 理解，通过合成贴纸数据管线高效创建编辑训练数据，在生成和编辑上同时达到 SOTA。

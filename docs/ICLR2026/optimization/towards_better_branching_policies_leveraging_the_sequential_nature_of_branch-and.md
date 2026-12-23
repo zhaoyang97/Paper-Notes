@@ -14,6 +14,9 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Branching Policies: Leveraging the Sequential Nature of Branch-and-Bound Tree
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/doctor-watson626/Mamba-Branching/  
 **领域**: 组合优化 / 学习型分支策略  
 **关键词**: 分支定界, MILP, 变量分支, Mamba, 对比学习, 模仿学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/](https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/)  
 
 ## 一句话总结
 本文提出 Mamba-Branching：把分支定界（B&B）求解过程显式地建模成一条"从根节点到最优解节点"的分支路径序列，用线性复杂度的 Mamba 做超长序列建模、再用对比学习预训练候选变量的判别性 embedding，从而在异构 MILP 上超越所有已有神经分支策略，并在困难实例上以更快收敛超过 SCIP 默认的 relpscost 规则。

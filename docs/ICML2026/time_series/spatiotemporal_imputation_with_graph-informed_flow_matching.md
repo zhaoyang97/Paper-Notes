@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal Imputation with Graph-Informed Flow Matching
 
 **会议**: ICML2026  
 **arXiv**: [2606.06682](https://arxiv.org/abs/2606.06682)  
 **代码**: [github.com/zepengzhang/GiFlow](https://github.com/zepengzhang/GiFlow)  
 **领域**: 时间序列 / 时空数据 / 缺失值补全 / 生成模型  
-**关键词**: 时空插补, 流匹配, 图先验, 时空滤波, 图神经网络
+**关键词**: 时空插补, 流匹配, 图先验, 时空滤波, 图神经网络  
+**网页版**: [https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/](https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/)  
 
 ## 一句话总结
 针对时空数据缺失补全中"RNN/GNN 迭代传播误差累积、扩散模型靠问题无关高斯先验且采样慢"的问题，本文提出 GiFlow——用可观测信号的时空滤波构造一个"图先验"替代高斯先验，使流匹配的起点更贴近目标分布、传输路径更短，再配一个融合空间注意力/时间注意力/时空传播的混合向量场，在合成与真实数据集（空气质量、交通）上一致超过 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "光学不变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moiré Video Authentication: A Physical Signature Against AI Video Generation
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://yuanqing-ai.github.io/physical_video_signature/](https://yuanqing-ai.github.io/physical_video_signature/)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 莫尔条纹, 视频认证, AI生成视频检测, 物理签名, 光学不变量
+**关键词**: 莫尔条纹, 视频认证, AI生成视频检测, 物理签名, 光学不变量  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/](https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/)  
 
 ## 一句话总结
 本文提出利用莫尔干涉条纹作为物理签名来认证视频真伪：将紧凑的双层光栅结构放置在拍摄场景中，通过计算条纹相位变化与光栅图像平移位移之间的 Pearson 相关系数区分真实视频与 AI 生成视频——真实视频中两者由光学几何定律严格耦合（相关系数均值 0.87），而当前最强视频生成模型（Veo 3.1、Grok Imagine、LTX-2）在最优配置下也无法精确复现这种耦合（相关系数均值 0.57），Cohen's d 达 1.71，差异高度显著。

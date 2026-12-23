@@ -13,13 +13,17 @@ tags:
   - "语音视觉对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanVBench: Probing Human-Centric Video Understanding in MLLMs with Automatically Synthesized Benchmarks
 
 **会议**: CVPR 2026  
 **arXiv**: [2412.17574](https://arxiv.org/abs/2412.17574)  
 **代码**: [https://github.com/datajuicer/data-juicer/tree/HumanVBench](https://github.com/datajuicer/data-juicer/tree/HumanVBench)  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 视频基准测试, 人体中心视频理解, 多模态大模型, 情感感知, 语音视觉对齐
+**关键词**: 视频基准测试, 人体中心视频理解, 多模态大模型, 情感感知, 语音视觉对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/](https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/)  
 
 ## 一句话总结
 

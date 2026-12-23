@@ -13,13 +13,17 @@ tags:
   - "MTEB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Text Embeddings Should Capture Implicit Semantics, Not Just Surface Meaning
 
 **会议**: ICML 2026  
 **arXiv**: [2506.08354](https://arxiv.org/abs/2506.08354)  
 **代码**: https://github.com/dukesun99/Implicit-Embeddings  
 **领域**: NLP / 文本嵌入  
-**关键词**: 文本嵌入, 隐式语义, 语用学, 立场检测, MTEB
+**关键词**: 文本嵌入, 隐式语义, 语用学, 立场检测, MTEB  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/](https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/)  
 
 ## 一句话总结
 本文是一篇 position paper：作者论证当前文本嵌入研究过度聚焦"表层语义"（词形 / 句法 / 主题相似），系统性忽略了语用、立场、社会语境等"隐式语义"，并通过 7 个隐式语义数据集的实证显示——即便是 SOTA 嵌入相比 Bag-of-Tokens 也只有边际提升，呼吁把隐式语义作为嵌入研究的一等建模目标。

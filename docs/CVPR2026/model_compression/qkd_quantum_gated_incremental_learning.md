@@ -13,13 +13,17 @@ tags:
   - "适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QKD: Quantum-Gated Task-interaction Knowledge Distillation for Class-Incremental Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.11112](https://arxiv.org/abs/2604.11112)  
 **代码**: [https://github.com/Frank-lilinjie/CVPR26-QKD](https://github.com/Frank-lilinjie/CVPR26-QKD)  
 **领域**: 物理学  
-**关键词**: 类增量学习, 量子计算, 知识蒸馏, 预训练模型, 适配器
+**关键词**: 类增量学习, 量子计算, 知识蒸馏, 预训练模型, 适配器  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/](https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/)  
 
 ## 一句话总结
 QKD 将量子门控引入类增量学习，通过参数化量子电路在高维 Hilbert 空间中建模样本-任务相关性，引导跨任务知识蒸馏和推理时适配器融合，在 5 个基准上达到 SOTA。

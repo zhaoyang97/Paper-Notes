@@ -14,6 +14,9 @@ tags:
   - "码本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Outlier Channels but with Outlier Blocks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/maoshanwen/NuBitQ-OCP](https://github.com/maoshanwen/NuBitQ-OCP)  
 **领域**: 模型压缩 / LLM 量化  
 **关键词**: 非均匀量化, 向量量化, 离群值补偿, 任意比特宽度, LLM 压缩, 码本  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/](https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/)  
 
 ## 一句话总结
 本文指出非均匀量化的离群值不再像均匀量化那样集中在"离群通道"上，而是以"离群块（block）"的形式分散出现，并据此提出灵活任意比特宽度的 NuBitQ 量化框架，外挂一个免 Hessian、免微调的 OCP 离群补偿插件，在 4-bit 近无损、2-bit 显著领先现有非均匀量化方法。

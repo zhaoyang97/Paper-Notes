@@ -13,13 +13,17 @@ tags:
   - "可微频谱层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LSCD: Lomb-Scargle Conditioned Diffusion for Time Series Imputation
 
 **会议**: ICML 2025  
 **arXiv**: [2506.17039](https://arxiv.org/abs/2506.17039)  
 **代码**: 无  
 **领域**: 扩散模型 / 时间序列  
-**关键词**: 时间序列填补, Lomb-Scargle周期图, 频域条件生成, 不规则采样, 可微频谱层
+**关键词**: 时间序列填补, Lomb-Scargle周期图, 频域条件生成, 不规则采样, 可微频谱层  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/](https://papernotes.org/ICML2025/image_generation/lscd_lomb-scargle_conditioned_diffusion_for_time_series_imputation/)  
 
 ## 一句话总结
 提出 LSCD，将可微的 Lomb-Scargle 周期图层集成到 score-based 扩散模型中用于时间序列填补，通过频域条件信息和频谱一致性损失，在高缺失率下同时提升时域填补精度和频域恢复一致性。

@@ -13,12 +13,16 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Geometric Perception in VLMs via Translator-Guided Reinforcement Learning
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/Longin-Yu/GeoPerceive  
 **领域**: multimodal_vlm  
-**关键词**: 几何感知、视觉语言模型、领域特定语言、强化学习、DPO
+**关键词**: 几何感知、视觉语言模型、领域特定语言、强化学习、DPO  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_geometric_perception_in_vlms_via_translator-guided_reinforcement_learn/)  
 
 ## 一句话总结
 

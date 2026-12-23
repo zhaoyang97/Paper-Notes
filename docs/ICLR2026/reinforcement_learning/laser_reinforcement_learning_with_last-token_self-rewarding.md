@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaSeR: Reinforcement Learning with Last-Token Self-Rewarding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1OhgEmix20](https://openreview.net/forum?id=1OhgEmix20)  
 **代码**: https://github.com/RUCBM/LaSeR  
 **领域**: 强化学习 / LLM 后训练 / 自奖励  
-**关键词**: [RLVR, 自奖励, 自验证, GRPO, 测试时扩展]
+**关键词**: [RLVR, 自奖励, 自验证, GRPO, 测试时扩展]  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/](https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/)  
 
 ## 一句话总结
 LaSeR 把 LLM 对自己答案的正确性判断压缩到“答案最后一个 token 之后某个特殊 token 的 log-prob”里，用一个 MSE 辅助损失把这个 last-token self-rewarding score 对齐到 verifier 奖励，从而在几乎不增加推理成本的情况下同时提升 RLVR 推理能力和测试时自验证能力。

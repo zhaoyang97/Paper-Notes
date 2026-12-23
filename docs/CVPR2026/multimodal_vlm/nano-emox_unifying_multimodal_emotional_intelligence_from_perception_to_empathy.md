@@ -13,13 +13,17 @@ tags:
   - "共情交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02123](https://arxiv.org/abs/2603.02123)  
 **代码**: [https://github.com/waHAHJIAHAO/Nano-EmoX](https://github.com/waHAHJIAHAO/Nano-EmoX)  
 **领域**: 多模态VLM  
-**关键词**: 情感计算, 多模态语言模型, 认知层次, 情绪识别, 共情交互
+**关键词**: 情感计算, 多模态语言模型, 认知层次, 情绪识别, 共情交互  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/](https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/)  
 
 ## 一句话总结
 Nano-EmoX 提出认知启发的三级情感任务层次（感知→理解→交互），是首个以2.2B紧凑参数统一六项核心情感任务的多模态语言模型，通过P2E渐进式训练框架从基础感知逐步培养到高层共情能力。

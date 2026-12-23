@@ -13,13 +13,17 @@ tags:
   - "robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Caution for the Environment: Multimodal LLM Agents are Susceptible to Environmental Distractions
 
 **会议**: ACL 2025  
 **arXiv**: [2408.02544](https://arxiv.org/abs/2408.02544)  
 **代码**: [https://github.com/xbmxb/EnvDistraction](https://github.com/xbmxb/EnvDistraction)  
 **领域**: LLM Agent / GUI Agent / 安全  
-**关键词**: GUI agent, environmental distraction, faithfulness, multimodal agent, robustness
+**关键词**: GUI agent, environmental distraction, faithfulness, multimodal agent, robustness  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/](https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/)  
 
 ## 一句话总结
 本文首次系统研究了多模态 GUI Agent 对环境干扰（弹窗广告、推荐内容等）的脆弱性，在无恶意攻击的自然场景下，即使最强的 MLLM（包括GPT-4o）也有 20-40% 的概率被环境中的无关内容分散注意力而执行偏离用户目标的操作。

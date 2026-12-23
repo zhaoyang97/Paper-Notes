@@ -13,13 +13,17 @@ tags:
   - "闭环仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/omninwm_omniscient_driving_navigation_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/omninwm_omniscient_driving_navigation_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniNWM: Omniscient Driving Navigation World Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2510.18313](https://arxiv.org/abs/2510.18313)  
 **代码**: [https://github.com/Arlo0o/OmniNWM](https://github.com/Arlo0o/OmniNWM)  
 **领域**: 自动驾驶  
-**关键词**: 驾驶世界模型, 全景多模态生成, 规范化 Plücker 射线图, 内在占据奖励, 闭环仿真
+**关键词**: 驾驶世界模型, 全景多模态生成, 规范化 Plücker 射线图, 内在占据奖励, 闭环仿真  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/omninwm_omniscient_driving_navigation_world_models/](https://papernotes.org/ECCV2026/autonomous_driving/omninwm_omniscient_driving_navigation_world_models/)  
 
 ## 一句话总结
 OmniNWM 用一个统一的概率框架把驾驶世界模型的「状态-动作-奖励」三要素打通：联合生成像素对齐的全景 RGB / 语义 / 深度 / 3D 占据，用规范化全景 Plücker 射线图把运动控制从相机装配几何里解耦出来实现零样本跨相机迁移，再从生成的占据体直接导出稠密奖励，从而在生成的世界里对规划智能体做闭环评估。

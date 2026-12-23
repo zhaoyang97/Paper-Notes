@@ -13,13 +13,17 @@ tags:
   - "neural combinatorial optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Context Learning: Dynamic Constraint Understanding for Multi-Task VRPs
 
 **会议**: ICLR2026  
 **arXiv**: [2603.01667](https://arxiv.org/abs/2603.01667)  
 **代码**: 待确认  
 **领域**: 强化学习  
-**关键词**: vehicle routing problem, multi-task learning, reinforcement-learning, constraint-aware decoding, neural combinatorial optimization
+**关键词**: vehicle routing problem, multi-task learning, reinforcement-learning, constraint-aware decoding, neural combinatorial optimization  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/](https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/)  
 
 ## 一句话总结
 提出 Chain-of-Context Learning (CCL)，通过 Relevance-Guided Context Reformulation（RGCR，自适应聚合约束信息构建上下文）和 Trajectory-Shared Node Re-embedding（TSNR，跨轨迹共享节点更新避免冗余计算）实现逐步动态的约束感知解码，在 48 种 VRP 变体（16 分布内 + 32 分布外）上全面超越现有方法。

@@ -12,13 +12,17 @@ tags:
   - "滚雪球效应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Hallucination Detection via Future Context
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.20546](https://arxiv.org/abs/2507.20546)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 未来上下文, 黑盒生成器, 采样方法, 滚雪球效应
+**关键词**: 幻觉检测, 未来上下文, 黑盒生成器, 采样方法, 滚雪球效应  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/](https://papernotes.org/ACL2026/hallucination/enhancing_hallucination_detection_via_future_context/)  
 
 ## 一句话总结
 

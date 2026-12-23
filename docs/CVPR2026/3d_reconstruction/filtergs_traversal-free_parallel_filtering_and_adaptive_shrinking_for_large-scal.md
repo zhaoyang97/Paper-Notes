@@ -13,6 +13,9 @@ tags:
   - "冗余键值对裁剪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FilterGS: Traversal-Free Parallel Filtering and Adaptive Shrinking for Large-Scale LoD 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/xenon-w/FilterGS  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, Level-of-Detail, 大场景渲染加速, 并行过滤, 冗余键值对裁剪  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/](https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/)  
 
 ## 一句话总结
 FilterGS 把大场景 LoD 3DGS 渲染里两个最拖速度的环节——逐层串行遍历选 Gaussian、以及海量无效的 Gaussian-tile 键值对——分别用「免遍历并行双过滤器」和「按场景拥挤度自适应收缩 Gaussian」干掉，在 6 个大场景上把渲染速度推到接近 300 FPS（比次优快一大截），同时重建质量与 SOTA 持平。

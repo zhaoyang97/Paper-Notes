@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra Flash: Scaling Real-Time Streaming Video Generation to High Resolutions
 
 **会议**: NeurIPS 2026  
@@ -19,6 +22,7 @@ date: 2026-10-30
 **项目主页**: [https://xin1u.github.io/UltraFlash/](https://xin1u.github.io/UltraFlash/)  
 **领域**: 视频生成  
 **关键词**: 实时流式视频生成、级联生成、隐空间上采样器、自强制偏好优化、动态块稀疏注意力  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/](https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/)  
 
 ## 一句话总结
 Ultra Flash 提出了一种级联流式视频生成框架，通过保持架构的生成式超分辨率转换、轻量因果隐空间上采样器与级联流式自强制偏好优化，在单张 GPU 上首次实现了 1K 分辨率约 30 FPS 与 2K 分辨率约 18 FPS 的实时交互式流式视频生成。

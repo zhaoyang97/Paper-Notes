@@ -13,12 +13,16 @@ tags:
   - "系统辨识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuning the burn-in phase in training recurrent neural networks improves their performance
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.10911](https://arxiv.org/abs/2602.10911)  
 **领域**: 时间序列  
-**关键词**: 循环神经网络, 截断反向传播, Burn-in阶段, 时间序列预测, 系统辨识
+**关键词**: 循环神经网络, 截断反向传播, Burn-in阶段, 时间序列预测, 系统辨识  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/](https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/)  
 
 ## 一句话总结
 

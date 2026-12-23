@@ -13,13 +13,17 @@ tags:
   - "仿射近似误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact-GS: Mathematically Rigorous and Accurate 3D Gaussian Splatting for 3D X-ray Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Exact-GS_Mathematically_Rigorous_and_Accurate_3D_Gaussian_Splatting_for_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/brucee1323/Exact-GS  
 **领域**: 医学图像  
-**关键词**: 3D Gaussian Splatting、CBCT 重建、精确泼溅、闭式投影、仿射近似误差
+**关键词**: 3D Gaussian Splatting、CBCT 重建、精确泼溅、闭式投影、仿射近似误差  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/](https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/)  
 
 ## 一句话总结
 Exact-GS 推导出一个**无任何近似的闭式高斯泼溅投影公式**：把每个 3D 高斯按"逐像素的像素平面"做正交投影并解析积分，使泼溅渲染在数学上严格等价于光线追踪积分，从而既消除了传统 3DGS 的局部仿射近似误差（投影 PSNR 比 R2-GS 高约 94 dB），又比光线追踪快约 2×，用于 X 射线 CT 投影合成与体重建。

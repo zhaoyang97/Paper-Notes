@@ -13,13 +13,17 @@ tags:
   - "推理能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differential Fine-Tuning Large Language Models Towards Better Diverse Reasoning Abilities
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aIhn4GhTBW](https://openreview.net/forum?id=aIhn4GhTBW)  
 **代码**: 待确认  
 **领域**: LLM推理 / 监督微调 / 多任务学习  
-**关键词**: 差分微调, 参数敏感度, 多任务冲突, 持续学习, 推理能力
+**关键词**: 差分微调, 参数敏感度, 多任务冲突, 持续学习, 推理能力  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/](https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/)  
 
 ## 一句话总结
 本文发现不同推理能力（数学/代码/逻辑/常识）在 LLM 内部对应着各自"专属"的关键参数，提出 DiFT（Differential SFT）：先用 DSR 分数定位每个任务的关键参数行，再在混合微调时只更新这些关键参数的并集、在持续微调时只更新当前任务独有的关键参数，从而在多推理任务联合训练中既保住各自收益又避免互相破坏。

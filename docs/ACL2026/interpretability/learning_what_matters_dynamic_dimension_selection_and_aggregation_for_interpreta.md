@@ -12,13 +12,17 @@ tags:
   - "DPO 对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Matters: Dynamic Dimension Selection and Aggregation for Interpretable Vision-Language Reward Modeling
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05445](https://arxiv.org/abs/2604.05445)  
 **代码**: 待确认  
 **领域**: 可解释性 / 多模态奖励模型 / RLHF  
-**关键词**: 视觉语言奖励模型、多维度评估、动态门控、DPO 对齐、可解释性
+**关键词**: 视觉语言奖励模型、多维度评估、动态门控、DPO 对齐、可解释性  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/](https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/)  
 
 ## 一句话总结
 VL-MDR 把"单标量黑盒"的判别式视觉语言奖励模型升级成"动态选维度 + 各维度打分 + 自适应加权"的三头架构，配合 321k 条带 21 维细粒度偏好标注的数据集，在 VL-RewardBench 上击败现有开源 RM，并能产出更高质量的 DPO 偏好对来缓解 VLM 幻觉。

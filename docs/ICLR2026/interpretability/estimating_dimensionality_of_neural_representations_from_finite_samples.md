@@ -13,13 +13,17 @@ tags:
   - "表征几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Dimensionality of Neural Representations from Finite Samples
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iM4o9a83F7](https://openreview.net/forum?id=iM4o9a83F7)  
 **代码**: [github.com/badooki/dimensionality](https://github.com/badooki/dimensionality)  
 **领域**: interpretability（神经表征维度估计 / 神经科学 + LLM 可解释性）  
-**关键词**: 维度估计、Participation Ratio、有限样本偏差、神经流形、表征几何
+**关键词**: 维度估计、Participation Ratio、有限样本偏差、神经流形、表征几何  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/](https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/)  
 
 ## 一句话总结
 针对"参与比（Participation Ratio）这一全局维度度量在有限样本下严重有偏"的老问题，本文推导出对**行采样、列采样、噪声**同时去偏的无偏估计量 $\gamma_{\text{both}}$，让维度估计在样本数变化时几乎保持不变，并可扩展到稀疏矩阵与局部维度。

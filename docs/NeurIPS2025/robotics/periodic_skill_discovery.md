@@ -12,13 +12,17 @@ tags:
   - "运动控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Periodic Skill Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03187](https://arxiv.org/abs/2511.03187)  
 **代码**: 有 (jonghaepark.github.io/psd)  
 **领域**: 强化学习 / 技能发现  
-**关键词**: 无监督技能发现, 周期性行为, 圆形潜空间, 运动控制, 机器人
+**关键词**: 无监督技能发现, 周期性行为, 圆形潜空间, 运动控制, 机器人  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/](https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/)  
 
 ## 一句话总结
 

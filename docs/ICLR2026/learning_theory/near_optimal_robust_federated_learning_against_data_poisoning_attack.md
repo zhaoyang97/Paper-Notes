@@ -15,6 +15,9 @@ tags:
   - "VC 维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near Optimal Robust Federated Learning Against Data Poisoning Attack
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 鲁棒联邦学习  
 **关键词**: 数据投毒, 联邦学习, 极小极大下界, 鲁棒性, H-divergence, VC 维  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/](https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/)  
 
 ## 一句话总结
 针对联邦学习中"每个 worker 数据少、worker 数量多"的数据投毒场景，本文先给出攻击损失的极小极大下界，再设计一个"训判别器给 worker 打可信度权重"的两阶段机制，使上界在 $m\to\infty$ 时**渐近匹配下界**，且攻击损失只依赖任务 VC 维 $d$ 而非梯度维度。

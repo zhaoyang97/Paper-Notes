@@ -13,6 +13,9 @@ tags:
   - "Adapter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trans-PEFT: Transferable Parameter-Efficient Fine-Tuning on Evolving Base Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/gccnlp/Trans-PEFT](https://github.com/gccnlp/Trans-PEFT)  
 **领域**: 模型压缩  
 **关键词**: PEFT, LoRA可迁移性, 基座模型更新, FFN知识掩码, Adapter  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/](https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/)  
 
 ## 一句话总结
 Trans-PEFT 发现基座模型更新（如 Qwen2→Qwen2.5）主要改变 FFN 层的任务知识存储而较少影响 Attention 层的任务模式，据此提出层内知识掩码和跨层知识丢弃两种策略，使在旧版本上训练的 PEFT 模块可直接迁移到新版本而不需重新微调，性能提升可达 30%。

@@ -14,13 +14,17 @@ tags:
   - "entropy control"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale-invariant Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17083](https://arxiv.org/abs/2505.17083)  
 **代码**: 无  
 **领域**: LLM效率 / 注意力机制 / 长上下文  
-**关键词**: scale invariance, long context, attention logits, zero-shot length generalization, pp-RoPE, entropy control
+**关键词**: scale invariance, long context, attention logits, zero-shot length generalization, pp-RoPE, entropy control  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/](https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/)  
 
 ## 一句话总结
 借鉴自然图像的尺度不变性，提出对 attention logits 做位置相关的乘性缩放和加性偏移变换，使注意力在不同 token 范围上的总权重和稀疏度满足尺度不变性，从而实现从短序列训练到长序列推理的零样本泛化（4k→64k 仅需一个超参数 $\tau$）。

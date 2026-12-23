@@ -13,13 +13,17 @@ tags:
   - "检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierLoc: Hyperbolic Entity Embeddings for Hierarchical Visual Geolocation
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.23064](https://arxiv.org/abs/2601.23064)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 视觉地理定位, 双曲嵌入, 层次实体, 对比学习, 检索
+**关键词**: 视觉地理定位, 双曲嵌入, 层次实体, 对比学习, 检索  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/](https://papernotes.org/ICLR2026/image_generation/hierloc_hyperbolic_entity_embeddings_for_hierarchical_visual_geolocation/)  
 
 ## 一句话总结
 提出HierLoc，将地理定位重新建模为双曲空间中的图像-实体对齐问题，用24万个地理实体嵌入替代500万+图像嵌入，在OSV5M上降低19.5%平均测地误差并将子区域准确率提升43%。

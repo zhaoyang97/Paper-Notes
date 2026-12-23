@@ -13,13 +13,17 @@ tags:
   - "Galerkin注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Spectral Residuals Informed Diffusion Neural Operator for Pan-sharpening
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Spatial-Spectral_Residuals_Informed_Diffusion_Neural_Operator_for_Pan-sharpening_CVPR_2026_paper.html)  
 **代码**: 有（论文称 code is available，具体仓库待确认）  
 **领域**: 遥感图像融合 / 扩散模型 / 神经算子  
-**关键词**: 全色锐化, 神经算子, 函数空间扩散, 空谱残差, Galerkin注意力
+**关键词**: 全色锐化, 神经算子, 函数空间扩散, 空谱残差, Galerkin注意力  
+**网页版**: [https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/](https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/)  
 
 ## 一句话总结
 SRINO 把全色锐化的扩散去噪骨干从注意力换成 Galerkin 型神经算子（把生成过程搬到连续函数空间、显著省 FLOPs 和显存），再在每一步反向采样里直接把像素级的空间/光谱一致性残差当条件喂进去做闭环引导，在 WV3/GF2/QB 三个数据集上既超过现有 SOTA 又比注意力扩散省好几倍算力。

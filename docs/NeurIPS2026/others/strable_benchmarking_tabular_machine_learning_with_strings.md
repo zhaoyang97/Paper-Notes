@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRABLE: Benchmarking Tabular Machine Learning with Strings
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=RIVxz1UYR5](https://openreview.net/forum?id=RIVxz1UYR5)  
 **代码**: [https://soda-inria.github.io/strable/](https://soda-inria.github.io/strable/)  
 **领域**: 其他  
-**关键词**: 表格学习, 字符串特征, 基准评测, 嵌入后处理, 基础模型
+**关键词**: 表格学习, 字符串特征, 基准评测, 嵌入后处理, 基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/](https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/)  
 
 ## 一句话总结
 针对真实表格中普遍包含字符串而现有基准过度依赖纯数值或人工清洗的盲区，本文构建了涵盖 108 个真实数据集的基准 STRABLE，系统评测 445 种流水线，证明轻量级编码器结合先进表格学习器的模块化方案在 Pareto 前沿全面占优，并揭示了解码器架构 LLM 嵌入在表格降维时的表征几何特性。

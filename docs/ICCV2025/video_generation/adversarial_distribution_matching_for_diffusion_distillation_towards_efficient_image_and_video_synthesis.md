@@ -13,12 +13,16 @@ tags:
   - "score distillation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis
 
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 图像/视频生成 / 扩散模型蒸馏  
-**关键词**: diffusion distillation, adversarial training, distribution matching, one-step generation, score distillation
+**关键词**: diffusion distillation, adversarial training, distribution matching, one-step generation, score distillation  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_image_and_video_synthesis/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Guided Chain-of-Vision for Large Autoregressive Vision Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Diffusion_Guided_Chain-of-Vision_for_Large_Autoregressive_Vision_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/wxy1006/CoV （有，标注 Code will be released）  
 **领域**: 多模态VLM  
-**关键词**: Chain-of-Vision, 视觉上下文学习, 自回归视觉模型, 扩散引导插值, 多步生成
+**关键词**: Chain-of-Vision, 视觉上下文学习, 自回归视觉模型, 扩散引导插值, 多步生成  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/](https://papernotes.org/CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models/)  
 
 ## 一句话总结
 把语言模型里的 Chain-of-Thought 搬进纯视觉的自回归大模型（LVM）：用预训练扩散模型在图像空间生成一串视觉上连贯的中间帧，作为"任务无关的推理过程"插进输入序列，让 LVM 在做分割/深度/位姿等下游任务时从"一步直出标签"变成"多步渐进生成"，七个视觉任务、三种模型规模上均稳定涨点。

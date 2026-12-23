@@ -13,13 +13,17 @@ tags:
   - "物体幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSPO: Object-Centric Self-Improving Preference Optimization for Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oh_OSPO_Object-Centric_Self-Improving_Preference_Optimization_for_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://ku-agi.github.io/OSPO/ （项目页）  
 **领域**: 图像生成 / 扩散模型 / 偏好优化  
-**关键词**: 文生图, 自我改进偏好优化, 物体级对齐, 多模态大模型, 物体幻觉
+**关键词**: 文生图, 自我改进偏好优化, 物体级对齐, 多模态大模型, 物体幻觉  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/](https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/)  
 
 ## 一句话总结
 OSPO 让统一多模态大模型（Unified MLLM）自己造一批"全局语义相同、只在物体细节上有差异"的偏好图像对，再用注意力得到的物体掩码加权 SimPO 损失去训练，在不依赖任何外部数据或模型的前提下显著提升了文生图的细粒度物体级对齐、压住了物体幻觉。

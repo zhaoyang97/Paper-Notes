@@ -13,13 +13,17 @@ tags:
   - "reranking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Factuality through Consensus and Consistency in Summarization Using Minimum Bayes Risk Decoding
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.29336](https://arxiv.org/abs/2605.29336)  
 **代码**: https://github.com/naist-nlp/ConSUM  
 **领域**: 摘要生成 / 事实一致性 / 重排序  
-**关键词**: 摘要事实性, MBR decoding, 伪参考摘要, reference-free metric, reranking
+**关键词**: 摘要事实性, MBR decoding, 伪参考摘要, reference-free metric, reranking  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/](https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/)  
 
 ## 一句话总结
 本文提出 ConSUM，在摘要生成候选中同时考察候选对源文档的事实一致性和候选之间的共识，用 MBR decoding 结合 FENICE/FIZZ 等事实性指标重排序，在 CNN/DailyMail、XSum 和人工评估中提升摘要事实可靠性。

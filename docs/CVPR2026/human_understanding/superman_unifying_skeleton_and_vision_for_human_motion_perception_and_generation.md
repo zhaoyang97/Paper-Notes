@@ -14,13 +14,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Superman: Unifying Skeleton and Vision for Human Motion Perception and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Superman_Unifying_Skeleton_and_Vision_for_Human_Motion_Perception_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/BradleyWang0416/Superman  
 **领域**: 人体理解 / 3D 姿态 / 多模态MLLM  
-**关键词**: 人体运动, 3D 姿态估计, 运动预测, 运动插值, VQ-VAE, MLLM
+**关键词**: 人体运动, 3D 姿态估计, 运动预测, 运动插值, VQ-VAE, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/](https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/)  
 
 ## 一句话总结
 Superman 把"从视频感知 3D 姿态"和"基于骨架生成运动"统一成一个条件序列生成问题：先用一个**视觉引导的运动 tokenizer**（VQ-VAE + 视觉/几何双流 + 混合码本）把连续运动量化成跨模态离散 token，再让单个 MLLM（Qwen2.5-VL-7B）自回归地预测这些 token，从而用一套模型同时做 3D 姿态估计、运动预测、运动插值，在 Human3.6M 上相比专用 SOTA 提升约 11~12%。

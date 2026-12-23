@@ -13,13 +13,17 @@ tags:
   - "长尾鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoCA: Robust Cross-Domain End-to-End Autonomous Driving
 
 **会议**: ICML 2026  
 **arXiv**: [2506.10145](https://arxiv.org/abs/2506.10145)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 端到端规划 / 域泛化  
-**关键词**: 端到端自动驾驶, 高斯过程, 跨域适应, 不确定性, 长尾鲁棒性
+**关键词**: 端到端自动驾驶, 高斯过程, 跨域适应, 不确定性, 长尾鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/](https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 RoCA 给端到端自动驾驶模型挂一个基于高斯过程的即插即用模块——学一组覆盖多样驾驶场景的基础 token 及其对应轨迹，对新场景按相似度概率推断未来轨迹，既在源域训练时用 GP 的不确定性正则化提升泛化，又在新域上用伪标签和主动学习高效适应，无需 LLM、不增加推理开销。

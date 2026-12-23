@@ -13,13 +13,17 @@ tags:
   - "最差组准确率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LVLM-Aided Alignment of Task-Specific Vision Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.21985](https://arxiv.org/abs/2512.21985)  
 **代码**: https://github.com/alexanderkoebler/LVLM-VA (有)  
 **领域**: 多模态VLM / 可解释AI / 模型对齐  
-**关键词**: 虚假相关, shortcut 缓解, LVLM 批判, XAI, 最差组准确率
+**关键词**: 虚假相关, shortcut 缓解, LVLM 批判, XAI, 最差组准确率  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/](https://papernotes.org/CVPR2026/multimodal_vlm/lvlm-aided_alignment_of_task-specific_vision_models/)  
 
 ## 一句话总结
 用一个大视觉语言模型（LVLM）当"翻译官"，把小型专用视觉模型的解释图翻成自然语言、再把人类类别级描述翻成逐样本的纠错掩码，从而在**不需要逐图精细标注**的情况下让小模型摆脱对虚假特征（shortcut）的依赖，在合成与真实医学数据上显著提升最差组准确率。

@@ -13,6 +13,9 @@ tags:
   - "推理时迭代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TheraAgent: Self-Improving Therapeutic Agent for Precise and Comprehensive Treatment Planning
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent / 医疗 AI / 治疗方案生成  
 **关键词**: 自改进 agent、治疗计划、TheraJudge、临床安全、推理时迭代  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/](https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/)  
 
 ## 一句话总结
 TheraAgent 把治疗方案生成从一次性回答改造成 generate-reflect-refine 的自改进 agent 流程，用临床维度化评估器 TheraJudge 和 score-aware memory 不断修正方案，在 HealthBench 治疗规划子集和医生盲评中显著超过强基线。

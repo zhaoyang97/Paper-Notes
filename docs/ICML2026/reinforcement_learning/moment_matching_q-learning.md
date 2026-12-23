@@ -14,13 +14,17 @@ tags:
   - "一致性模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMa QL: 用矩匹配加速扩散/流匹配策略的离线 + 离线-在线 RL
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29033](https://arxiv.org/abs/2605.29033)  
 **代码**: 暂未公开  
 **领域**: 强化学习 / 离线 RL / 扩散策略  
-**关键词**: 离线 RL, 扩散策略, 流匹配, 最大平均差异, 随机插值, 一致性模型
+**关键词**: 离线 RL, 扩散策略, 流匹配, 最大平均差异, 随机插值, 一致性模型  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/](https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/)  
 
 ## 一句话总结
 MoMa QL 用 Maximum Mean Discrepancy 替代标准 BC 损失，把扩散/流匹配策略的多步采样压缩为单步或少步的"边际保持插值"采样器，在 D4RL 上 Gym 平均归一化分 95.5 全面领先 Diffusion-QL（87.9），同时因为采样快得多，offline-to-online 微调时也比一致性 AC、Diffusion-QL 提升更大。

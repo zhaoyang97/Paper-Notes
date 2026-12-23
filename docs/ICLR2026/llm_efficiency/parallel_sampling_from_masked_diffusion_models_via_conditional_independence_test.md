@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Sampling from Masked Diffusion Models via Conditional Independence Testing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XjcHRIu0iF](https://openreview.net/forum?id=XjcHRIu0iF)  
 **代码**: 待确认  
 **领域**: LLM效率 / 离散扩散 / 并行解码  
-**关键词**: 掩码扩散模型, 并行采样, 条件独立性, 训练无关采样器, 推理加速
+**关键词**: 掩码扩散模型, 并行采样, 条件独立性, 训练无关采样器, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/](https://papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/)  
 
 ## 一句话总结
 PUNT 是一个训练无关、模型无关的掩码扩散模型（MDM）采样器：它在每一步用「上下文独立性」检验+分治剪枝，只花 $O(\log |M|)$ 次前向就挑出一批互不干扰、且高置信度的 token 同时解码，在长文本对齐基准上以更少的前向次数取得更高质量（IFEval 上比基线高出多达 16%）。

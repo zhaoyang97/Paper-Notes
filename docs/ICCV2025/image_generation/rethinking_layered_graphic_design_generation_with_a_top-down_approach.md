@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Layered Graphic Design Generation with a Top-Down Approach
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 未开源
 - **领域**: 扩散模型 · 图形设计生成
 - **关键词**: 分层设计, VLM, 自顶向下, 文本渲染, 设计自动化
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/](https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/)
 
 ## 一句话总结
 提出Accordion框架，采用自顶向下策略将AI生成的栅格化设计图转换为可编辑的分层设计（含背景、前景对象、矢量化文本层），由VLM在参考创建、设计规划和层生成三个阶段扮演不同角色。

@@ -13,13 +13,17 @@ tags:
   - "无蒸馏数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Clark_Molmo2_Open_Weights_and_Data_for_Vision-Language_Models_with_Video_CVPR_2026_paper.html)  
 **代码**: https://allenai.org/blog/molmo2  
 **领域**: 多模态VLM  
-**关键词**: 视频语言模型、开放权重与数据、视频 grounding、点定位与跟踪、无蒸馏数据
+**关键词**: 视频语言模型、开放权重与数据、视频 grounding、点定位与跟踪、无蒸馏数据  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/molmo2_open_weights_and_data_for_vision-language_models_with_video_understanding/)  
 
 ## 一句话总结
 Molmo2 是一个**完全开放**（权重、数据、代码、训练配方全开，且数据不从任何闭源 VLM 蒸馏）的视频-语言模型家族，靠自建的 9 个新数据集 + 三阶段训练，把"在视频里用点和轨迹做 grounding"这一连闭源模型都欠缺的能力补齐，8B 模型在视频计数、指点、跟踪上大幅超越同级开源模型，部分任务甚至压过 Gemini 3 Pro。

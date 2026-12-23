@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting
 
 **会议**: ACL 2025  
 **arXiv**: [2505.14059](https://arxiv.org/abs/2505.14059)  
 **代码**: [https://github.com/ByteDance/Dolphin](https://github.com/ByteDance/Dolphin)  
 **领域**: 文档理解 / OCR  
-**关键词**: 文档解析, 布局分析, 多模态VLM, 并行解码, anchor prompting
+**关键词**: 文档解析, 布局分析, 多模态VLM, 并行解码, anchor prompting  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/](https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/)  
 
 ## 一句话总结
 提出 Dolphin，一个轻量级（322M）的文档图像解析模型，采用"先分析后解析"（analyze-then-parse）两阶段范式——先进行页面级布局分析生成阅读顺序的元素序列，再利用异构锚点提示（heterogeneous anchor prompting）并行解析各元素内容，以仅 322M 参数在页面级和元素级解析任务上超越 7B+ 模型和商业系统。

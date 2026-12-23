@@ -13,13 +13,17 @@ tags:
   - "可微渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoSplat: Gaussian Splatting for Cryo-EM Homogeneous Reconstruction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dLaUZKBzta](https://openreview.net/forum?id=dLaUZKBzta)  
 **代码**: https://github.com/Chen-Suyi/cryosplat （待释放）  
 **领域**: 计算生物学 / 冷冻电镜重建 / 高斯泼溅  
-**关键词**: cryo-EM, 高斯混合模型, Gaussian Splatting, 同质重建, 可微渲染
+**关键词**: cryo-EM, 高斯混合模型, Gaussian Splatting, 同质重建, 可微渲染  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/](https://papernotes.org/ICLR2026/computational_biology/cryosplat_gaussian_splatting_for_cryo-em_homogeneous_reconstruction/)  
 
 ## 一句话总结
 CryoSplat 把 3D 高斯泼溅改造成符合冷冻电镜成像物理的可微渲染器，用各向异性高斯混合模型（GMM）从随机初始化、无需任何外部共识图或原子模型，就能直接从原始噪声粒子图稳定地完成 cryo-EM 同质重建，在四个真实数据集上的分辨率全面超越 cryoSPARC 和 cryoDRGN，且内存/速度都更优。

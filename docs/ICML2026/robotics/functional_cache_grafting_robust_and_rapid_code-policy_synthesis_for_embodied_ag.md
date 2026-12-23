@@ -13,13 +13,17 @@ tags:
   - "cache-patching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Cache Grafting: Robust and Rapid Code-Policy Synthesis for Embodied Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2606.13097](https://arxiv.org/abs/2606.13097)  
 **代码**: 待确认  
 **领域**: 机器人/具身智能 / Code-as-Policies / KV缓存  
-**关键词**: 具身 agent、Code-as-Policies、函数级 KV 缓存、cache-stitching、cache-patching
+**关键词**: 具身 agent、Code-as-Policies、函数级 KV 缓存、cache-stitching、cache-patching  
+**网页版**: [https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/](https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/)  
 
 ## 一句话总结
 针对"Code-as-Policies 给每条新指令都从头生成代码、既慢（重复 prefill 长 prompt）又脆（API 不匹配、缺安全检查）"的两大病，FCGraft 维护一个"函数级已验证代码骨架 + 对应 KV 缓存"的库，用 cache-stitching 把缓存函数的 KV 拼成新策略、用 cache-patching 只局部重生成出错片段，在 ALFRED/RLBench 等开放域任务上比 RAGCache 成功率高 18.31%、合成延迟降 2.3×。

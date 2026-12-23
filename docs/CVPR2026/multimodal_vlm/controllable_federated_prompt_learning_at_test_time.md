@@ -13,6 +13,9 @@ tags:
   - "模型-数据对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Federated Prompt Learning at Test Time
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 多模态VLM  
 **关键词**: 联邦提示学习, 测试时自适应, CLIP, 分布偏移, 模型-数据对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/](https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/)  
 
 ## 一句话总结
 针对联邦提示学习模型部署后遇到新域分布偏移就崩的问题，本文首次提出测试时联邦提示学习（TTFPL）设定，并用 COTE 框架在「全局 / 本地 / 原始 CLIP」三套提示之间，靠一个自定义的模型-数据对齐分数 MoDA 在线无标注地动态择优，在五个基准的跨域设置上把平均精度提了 6%+。

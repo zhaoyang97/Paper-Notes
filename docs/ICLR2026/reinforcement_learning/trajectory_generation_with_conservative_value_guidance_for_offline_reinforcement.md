@@ -13,13 +13,17 @@ tags:
   - "动力学模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Generation with Conservative Value Guidance for Offline Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eTThjhjzwZ](https://openreview.net/forum?id=eTThjhjzwZ)  
 **代码**: https://github.com/wangtieru2/TGCVG  
 **领域**: 离线强化学习 / 数据增强 / 轨迹生成  
-**关键词**: 离线RL, 数据增强, 保守Q学习, Transformer策略, 动力学模型
+**关键词**: 离线RL, 数据增强, 保守Q学习, Transformer策略, 动力学模型  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/)  
 
 ## 一句话总结
 用一个 Transformer + 保守 Q 学习（CQL）训练的策略去和预训练动力学模型交互、自回归地"采"出一批合成轨迹，再把它们并进原数据集训练标准离线 RL 算法；保守价值惩罚保证生成样本不跑出数据分布，因此既比基于扩散的数据增强（GTA）更高质量，又把训练和生成时间砍掉一大截。

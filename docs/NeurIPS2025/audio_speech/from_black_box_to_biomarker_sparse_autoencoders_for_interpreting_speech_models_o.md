@@ -15,13 +15,17 @@ tags:
   - "壳核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Black Box to Biomarker: Sparse Autoencoders for Interpreting Speech Models of Parkinson's Disease
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.16836](https://arxiv.org/abs/2507.16836)  
 **代码**: 未提供  
 **领域**: 医学图像  
-**关键词**: 稀疏自编码器, 帕金森病, 语音检测, 机械可解释性, Whisper, 频谱通量, 壳核
+**关键词**: 稀疏自编码器, 帕金森病, 语音检测, 机械可解释性, Whisper, 频谱通量, 壳核  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/](https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/)  
 
 ## 一句话总结
 

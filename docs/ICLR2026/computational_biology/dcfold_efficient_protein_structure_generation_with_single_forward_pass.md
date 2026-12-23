@@ -13,13 +13,17 @@ tags:
   - "扩散蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCFold: Efficient Protein Structure Generation with Single Forward Pass
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LMsdys7t1L](https://openreview.net/forum?id=LMsdys7t1L)  
 **代码**: 待确认  
 **领域**: 计算生物 / 蛋白质结构预测 / 扩散加速  
-**关键词**: 蛋白质折叠, AlphaFold3, 一致性模型, 单步生成, 扩散蒸馏
+**关键词**: 蛋白质折叠, AlphaFold3, 一致性模型, 单步生成, 扩散蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/](https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/)  
 
 ## 一句话总结
 DCFold 把 AlphaFold3 的两大迭代瓶颈（多步扩散 + Pairformer 循环）同时用"双一致性"蒸馏掉，再配一个针对变长蛋白序列设计的 Temporal Geodesic Matching 调度器，做到单次前向就能达到 AlphaFold3 级别的结构预测精度，推理提速约 15×（平均 133s → 9s）。

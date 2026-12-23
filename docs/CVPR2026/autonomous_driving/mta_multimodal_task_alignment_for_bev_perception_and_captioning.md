@@ -13,6 +13,9 @@ tags:
   - "训练时对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTA: Multimodal Task Alignment for BEV Perception and Captioning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提供）  
 **领域**: 自动驾驶 / 多模态VLM / BEV感知  
 **关键词**: BEV 感知, 3D 稠密描述, 多模态对齐, 跨模态 prompting, 训练时对齐  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/](https://papernotes.org/CVPR2026/autonomous_driving/mta_multimodal_task_alignment_for_bev_perception_and_captioning/)  
 
 ## 一句话总结
 MTA 给「BEV 3D 检测 + 3D 稠密描述」这对一向各做各的任务搭了两座对齐桥——BLA 用 GT 描述的文本表示监督 Q-Former 的 BEV 物体查询、DCA 用可学习 prompt 把检测输出和描述输出拉进共享空间做对比对齐——两个模块只在训练时生效、推理零额外开销，却让检测 mAP 涨 4.9%、描述 CIDEr 涨 9.2%。

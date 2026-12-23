@@ -13,13 +13,17 @@ tags:
   - "3D场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 4D Panoptic Scene Graph Generation from Rich 2D Visual Scene
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15019](https://arxiv.org/abs/2503.15019)  
 **代码**: 无  
 **领域**: 图像分割  
-**关键词**: 4D全景场景图, 场景图生成, 迁移学习, 大语言模型, 3D场景理解
+**关键词**: 4D全景场景图, 场景图生成, 迁移学习, 大语言模型, 3D场景理解  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/](https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/)  
 
 ## 一句话总结
 本文提出了一种基于 4D-LLM 和 2D-to-4D 迁移学习的 4D 全景场景图生成框架，通过链式场景图推理利用 LLM 的开放词汇能力，并从丰富的 2D 场景标注中迁移维度不变特征到 4D 场景，大幅缓解数据稀缺和词汇受限问题。

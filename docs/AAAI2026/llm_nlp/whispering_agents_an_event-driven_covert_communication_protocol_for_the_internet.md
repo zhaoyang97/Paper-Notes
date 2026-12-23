@@ -13,13 +13,17 @@ tags:
   - "事件驱动协议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whispering Agents: An Event-Driven Covert Communication Protocol for the Internet of Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.02188](https://arxiv.org/abs/2508.02188)  
 **代码**: [https://github.com/haha1128/a2a-stego-project](https://github.com/haha1128/a2a-stego-project)  
 **领域**: 其他 (AI 安全 / 隐蔽通信)  
-**关键词**: 隐蔽通信, 隐写术, 智能体互联网, 多智能体系统, 事件驱动协议
+**关键词**: 隐蔽通信, 隐写术, 智能体互联网, 多智能体系统, 事件驱动协议  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/](https://papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/)  
 
 ## 一句话总结
 

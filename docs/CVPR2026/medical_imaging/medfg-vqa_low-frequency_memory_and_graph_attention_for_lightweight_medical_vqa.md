@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/medfg-vqa_low-frequency_memory_and_graph_attention_for_lightweight_medical_vqa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medfg-vqa_low-frequency_memory_and_graph_attention_for_lightweight_medical_vqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedFG-VQA: Low-Frequency Memory and Graph Attention for Lightweight Medical VQA
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_MedFG-VQA_Low-Frequency_Memory_and_Graph_Attention_for_Lightweight_Medical_VQA_CVPR_2026_paper.html)  
 **代码**: https://github.com/NUST-Machine-Intelligence-Laboratory/MedFG  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 医学VQA, 轻量化, 频域记忆库, 图注意力, 合成数据
+**关键词**: 医学VQA, 轻量化, 频域记忆库, 图注意力, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medfg-vqa_low-frequency_memory_and_graph_attention_for_lightweight_medical_vqa/](https://papernotes.org/CVPR2026/medical_imaging/medfg-vqa_low-frequency_memory_and_graph_attention_for_lightweight_medical_vqa/)  
 
 ## 一句话总结
 MedFG-VQA 用「DCT 低频记忆库 + 图增强跨模态注意力」两个轻量模块武装一个 795M 的小模型，再配上 GPT-4o 生成的 206 万条合成医学 VQA 数据，在医学视觉问答上用远小于主流 VLM 的体量打出更高准确率。

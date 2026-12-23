@@ -14,13 +14,17 @@ tags:
   - "零样本诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PeGHkAaRxs](https://openreview.net/forum?id=PeGHkAaRxs)  
 **代码**: https://github.com/weixinxu666/BrainGFM  
 **领域**: 医学图像 / 脑影像 / 图基础模型  
-**关键词**: fMRI、脑图基础模型、图预训练、图提示、元学习、零样本诊断
+**关键词**: fMRI、脑图基础模型、图预训练、图提示、元学习、零样本诊断  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/](https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/)  
 
 ## 一句话总结
 BrainGFM 把 fMRI 脑网络当成图来建模，用「图对比 + 图掩码自编码」在 27 个数据集、8 种脑图谱共 40 万张脑图上做大规模预训练，再用元学习优化的图提示做小样本适配、用 BioClinicalBERT 编码的语言提示做零样本迁移，使一个冻结的脑基础模型能跨越各种图谱、脑疾病和任务设置直接诊断。

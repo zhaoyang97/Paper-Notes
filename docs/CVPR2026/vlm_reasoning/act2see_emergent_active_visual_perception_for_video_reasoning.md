@@ -13,13 +13,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Act2See: Emergent Active Visual Perception for Video Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01657](https://arxiv.org/abs/2605.01657)  
 **代码**: https://github.com/martinmamql/act2see (有)  
 **领域**: 多模态VLM / 视频推理 / 因果推理  
-**关键词**: 主动视觉感知、交错式CoT、帧检索、帧生成、监督微调
+**关键词**: 主动视觉感知、交错式CoT、帧检索、帧生成、监督微调  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/act2see_emergent_active_visual_perception_for_video_reasoning/)  
 
 ## 一句话总结
 Act2See 通过监督微调，让视频 VLM 在文本 CoT 推理过程中**自己决定何时插入一帧画面**——要么从原视频里检索一帧真实证据，要么条件式地"想象生成"一帧反事实画面——从而在 VideoEspresso、ViTIB 等 5 个视频推理基准上刷新或超越同尺寸乃至更大的闭源模型。

@@ -13,13 +13,17 @@ tags:
   - "准确率驱动剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Layer Relevance in Large Language Models Beyond Cosine Similarity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRLnS8jQWt](https://openreview.net/forum?id=mRLnS8jQWt)  
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性 / LLM 层重要性 / 结构化剪枝  
-**关键词**: 层重要性、余弦相似度、机制可解释性、雪球效应、准确率驱动剪枝
+**关键词**: 层重要性、余弦相似度、机制可解释性、雪球效应、准确率驱动剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/](https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/)  
 
 ## 一句话总结
 这篇论文从理论和实验两方面证明「余弦相似度」并不是衡量 Transformer 层重要性的可靠代理指标——一个层可以余弦相似度极低却对模型性能至关重要——并主张改用「删掉该层后模型准确率的实际跌幅」作为更忠实的层重要性度量，从而修正了过去基于余弦相似度得出的若干可解释性结论，也带来了更强的结构化剪枝效果。

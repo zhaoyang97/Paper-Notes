@@ -13,13 +13,17 @@ tags:
   - "MaskGIT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text-to-Image: Liberating Generation with a Unified Discrete Diffusion Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pG0WTde3pR](https://openreview.net/forum?id=pG0WTde3pR)  
 **代码**: https://github.com/M-E-AGI-Lab/Muddit （模型权重 https://huggingface.co/MeissonFlow/Muddit）  
 **领域**: 统一生成 / 离散扩散 / 多模态  
-**关键词**: 统一生成模型、离散扩散、视觉先验、并行解码、MaskGIT
+**关键词**: 统一生成模型、离散扩散、视觉先验、并行解码、MaskGIT  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/](https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/)  
 
 ## 一句话总结
 Muddit 把文本和图像放进同一套吸收态（掩码）离散扩散框架里，用一个从文生图模型 Meissonic 初始化的 MM-DiT 当共享生成器，只换条件信号 $c$ 就能并行完成文生图、图生文、VQA 三类任务，用 1B 参数在质量和效率上追平甚至超过大得多的自回归统一模型。

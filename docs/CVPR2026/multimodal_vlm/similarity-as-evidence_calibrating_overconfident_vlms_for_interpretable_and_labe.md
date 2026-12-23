@@ -15,13 +15,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-as-Evidence: Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2602.18867](https://arxiv.org/abs/2602.18867)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 主动学习, 视觉语言模型, 不确定性量化, Dirichlet分布, 证据深度学习, 医学图像分类, 校准
+**关键词**: 主动学习, 视觉语言模型, 不确定性量化, Dirichlet分布, 证据深度学习, 医学图像分类, 校准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/](https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Internal Gap into Self-Improvement: Promoting the Generation-Understanding Unification in MLLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tVnml9Q4XW](https://openreview.net/forum?id=tVnml9Q4XW)  
 **代码**: 暂未公开  
 **领域**: 多模态VLM  
-**关键词**: 统一多模态模型、文生图、理解生成统一、自我改进、课程学习
+**关键词**: 统一多模态模型、文生图、理解生成统一、自我改进、课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/](https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/)  
 
 ## 一句话总结
 这篇论文先用“非统一分数”系统验证统一 MLLM 的生成分支常弱于理解分支，再把这种内部差距转化为无需外部奖励模型的自我改进信号：让理解分支筛选生成候选来构造 SFT/DPO 数据，并用课程回放继续挖掘难样本，从而同时提升生成质量、理解判别能力和生成-理解一致性。

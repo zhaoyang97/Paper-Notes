@@ -14,6 +14,9 @@ tags:
   - "WMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distillation Robustifies Unlearning
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -21,6 +24,7 @@ tags:
 **代码**: 公开（GitHub）  
 **领域**: AI安全 / 模型遗忘 / 知识蒸馏  
 **关键词**: 鲁棒遗忘, 知识蒸馏, UNDO, 能力移除, 重学习攻击, WMDP  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/](https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/)  
 
 ## 一句话总结
 揭示了"蒸馏能使遗忘变得鲁棒"的核心发现——将遗忘后的模型蒸馏到随机初始化的学生网络中能有效丢弃潜在能力，并基于此提出UNDO方法（Unlearn-Noise-Distill-on-Outputs），通过对遗忘模型权重加噪再蒸馏，建立了计算量与鲁棒性之间的可调权衡，在合成任务和WMDP基准上接近从头重训的黄金标准。

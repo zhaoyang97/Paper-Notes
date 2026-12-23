@@ -13,12 +13,16 @@ tags:
   - "闭环优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerpetualWonder: Long-horizon Action-conditioned 4D Scene Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_PerpetualWonder_Long-horizon_Action-conditioned_4D_Scene_Generation_CVPR_2026_paper.html)  
 **领域**: 3D生成与编辑  
-**关键词**: 4D场景生成, 动作条件, 生成式仿真器, 高斯泼溅, 闭环优化
+**关键词**: 4D场景生成, 动作条件, 生成式仿真器, 高斯泼溅, 闭环优化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/](https://papernotes.org/CVPR2026/3d_generation/perpetualwonder_long-horizon_action-conditioned_4d_scene_generation/)  
 
 ## 一句话总结
 PerpetualWonder 提出"视觉-物理对齐粒子"（VPP）这一统一表征，把物理粒子和高斯基元双向绑定，配合多视角渐进优化，第一次让混合生成式仿真器形成真正的闭环——使得视频模型的视觉修正能反向更新物理状态，从而支持从单张图像出发、对长时程连续动作做出物理合理的 4D 场景生成。

@@ -13,13 +13,17 @@ tags:
   - "nuScenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection
 
 **会议**: CVPR2026  
 **arXiv**: [2605.14110](https://arxiv.org/abs/2605.14110)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 多视角3D检测  
-**关键词**: 多视角3D检测, ViT稀疏化, token/query剪枝, 规划相关性, nuScenes
+**关键词**: 多视角3D检测, ViT稀疏化, token/query剪枝, 规划相关性, nuScenes  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/](https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/)  
 
 ## 一句话总结
 SToRe3D 给基于 ViT 的多视角 3D 检测器加上一套「规划对齐」的联合稀疏框架：用轻量相关性头同时给 2D 图像 token 和 3D 物体 query 打分，把低分项不是丢掉而是写进缓存、末层再激活，使推理最高提速 3×、近乎不掉精度，且在「规划关键智能体」上精度几乎无损。

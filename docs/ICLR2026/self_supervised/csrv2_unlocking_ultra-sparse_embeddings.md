@@ -13,13 +13,17 @@ tags:
   - "检索效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSRv2: Unlocking Ultra-Sparse Embeddings
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CTpQW4yMUL](https://openreview.net/forum?id=CTpQW4yMUL)  
 **代码**: https://github.com/Y-Research-SBU/CSRv2  
 **领域**: 自监督 / 表示学习  
-**关键词**: 稀疏嵌入, 超稀疏, k-annealing, 监督对比学习, 检索效率
+**关键词**: 稀疏嵌入, 超稀疏, k-annealing, 监督对比学习, 检索效率  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/](https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/)  
 
 ## 一句话总结
 CSRv2 用「渐进 k 退火 + 稀疏监督对比 + 全骨干微调」三招把对比稀疏表示（CSR）推进到 $k\le 4$ 的超稀疏区间——死神经元从 80% 降到 20%，$k=2$ 时精度涨 14%，让"只激活 2 个维度"的嵌入达到 CSR 在 $k=8$、MRL 在 32 维时的水平，相对稠密嵌入拿到最高 300× 的算力/内存效率。

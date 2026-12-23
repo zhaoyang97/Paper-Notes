@@ -13,13 +13,17 @@ tags:
   - "SFT+RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Settle Too Early: Self-Reflective Remasking for Diffusion Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BsZeTuB5fD](https://openreview.net/forum?id=BsZeTuB5fD)  
 **代码**: https://github.com/maple-research-lab/RemeDi  
 **领域**: 扩散语言模型 / 文本生成 / LLM  
-**关键词**: 扩散语言模型, 重掩码, 自反思, 置信度预测, SFT+RL
+**关键词**: 扩散语言模型, 重掩码, 自反思, 置信度预测, SFT+RL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_nlp/dont_settle_too_early_self-reflective_remasking_for_diffusion_language_models/)  
 
 ## 一句话总结
 针对掩码扩散语言模型「token 一旦解出就钉死、错了也改不了」的硬伤，本文提出 RemeDi：让模型在生成每一步同时预测 token 分布和逐 token 置信度，按置信度决定哪些位置解掩码、哪些已生成 token 要被打回掩码重采样，并配上「Remask SFT + Remask RL」两阶段训练，在开源扩散语言模型里拿到 SOTA（GSM8K 89.1%、HumanEval 73.2%）。

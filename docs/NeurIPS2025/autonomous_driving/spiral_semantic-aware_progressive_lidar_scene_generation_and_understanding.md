@@ -13,13 +13,17 @@ tags:
   - "闭环推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPIRAL: Semantic-Aware Progressive LiDAR Scene Generation and Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22643](https://arxiv.org/abs/2505.22643)  
 **代码**: [GitHub](https://github.com/worldbench/SPIRAL)  
 **领域**: 自动驾驶 / LiDAR生成  
-**关键词**: LiDAR生成, 扩散模型, 语义分割, Range-View, 闭环推理
+**关键词**: LiDAR生成, 扩散模型, 语义分割, Range-View, 闭环推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/](https://papernotes.org/NeurIPS2025/autonomous_driving/spiral_semantic-aware_progressive_lidar_scene_generation_and_understanding/)  
 
 ## 一句话总结
 

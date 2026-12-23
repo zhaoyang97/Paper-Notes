@@ -14,6 +14,9 @@ tags:
   - "医学影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyCAS：用混合卷积与注意力随机性，同时打通认证鲁棒与经验鲁棒
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/misti1203/HyCAS](https://github.com/misti1203/HyCAS)  
 **领域**: 安全  
 **关键词**: 认证鲁棒性, 随机平滑, Lipschitz 约束, 谱归一化, 经验鲁棒性, 医学影像  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/](https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/)  
 
 ## 一句话总结
 HyCAS 把确定性的 1-Lipschitz 谱归一化卷积，和两类架构内部随机性（谱归一化随机投影 + 随机注意力噪声）耦合成一个全局 ≤2-Lipschitz 的随机化网络，从而在同一个模型里同时拿到可证明的 ℓ₂ 认证半径，和对强 ℓ∞ 攻击（APGD/AutoAttack）的经验鲁棒性。

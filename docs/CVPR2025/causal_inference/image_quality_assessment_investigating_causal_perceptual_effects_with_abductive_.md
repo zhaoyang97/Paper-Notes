@@ -12,13 +12,17 @@ tags:
   - "感知质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Quality Assessment: Investigating Causal Perceptual Effects with Abductive Counterfactual Inference
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.16939](https://arxiv.org/abs/2412.16939)  
 **代码**: [https://anonymous.4open.science/r/DeepCausalQuality-25BC](https://anonymous.4open.science/r/DeepCausalQuality-25BC)  
 **领域**: 因果推理  
-**关键词**: 图像质量评估, 因果推理, 反事实推断, 全参考IQA, 感知质量
+**关键词**: 图像质量评估, 因果推理, 反事实推断, 全参考IQA, 感知质量  
+**网页版**: [https://papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/](https://papernotes.org/CVPR2025/causal_inference/image_quality_assessment_investigating_causal_perceptual_effects_with_abductive_/)  
 
 ## 一句话总结
 将全参考图像质量评估（FR-IQA）形式化为反事实推断问题，通过结构因果模型（SCM）区分深度特征中与感知质量因果相关的成分和噪声成分，实现无需训练、可跨骨干网络的鲁棒质量预测，在多个基准数据集上取得竞争性性能。

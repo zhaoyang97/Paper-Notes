@@ -15,13 +15,17 @@ tags:
   - "Top-K协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindCross: Fast New Subject Adaptation with Limited Data for Cross-subject Video Reconstruction from Brain Signals
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14196](https://arxiv.org/abs/2511.14196)  
 **代码**: [GitHub](https://github.com/XuanhaoLiu/MindCross)  
 **领域**: 脑信号解码 / 脑机接口  
-**关键词**: 跨被试脑解码, 视频重建, fMRI, EEG, 快速适应, 共享-特有编码器, Top-K协作
+**关键词**: 跨被试脑解码, 视频重建, fMRI, EEG, 快速适应, 共享-特有编码器, Top-K协作  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/](https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/)  
 
 ## 一句话总结
 提出 MindCross，一个跨被试脑解码框架，通过共享编码器学习被试无关信息 + N个特有编码器学习被试相关信息，配合快速校准阶段和 Top-K 协作解码模块，仅用一个模型在 fMRI/EEG-to-video 基准上实现与被试独立模型可比的性能，且新被试适应仅需极少数据和极短时间（~1秒 vs 基线5-17秒）。

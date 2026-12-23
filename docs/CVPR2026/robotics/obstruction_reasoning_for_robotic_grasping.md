@@ -13,13 +13,17 @@ tags:
   - "目标中心图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obstruction Reasoning for Robotic Grasping
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_Obstruction_Reasoning_for_Robotic_Grasping_CVPR_2026_paper.html)  
 **代码**: https://tev-fbk.github.io/UnoGrasp/ (有，项目主页承诺开放数据/模型/代码)  
 **领域**: 机器人抓取 / 具身空间推理 / 视觉语言模型  
-**关键词**: 遮挡推理, 杂乱抓取, 视觉语言模型, 强化微调, 目标中心图
+**关键词**: 遮挡推理, 杂乱抓取, 视觉语言模型, 强化微调, 目标中心图  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/](https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/)  
 
 ## 一句话总结
 针对杂乱场景中"目标物被挡住、得先搬开遮挡物才能抓"这一被长期忽视的问题，本文提出 UNOGrasp——一个以目标物为中心构建有向遮挡图、再用 SFT+RFT（GRPO + IoU 奖励）训练的视觉语言模型，配套自建的 10 万+遮挡路径基准 UNOBench，在合成与真实场景的遮挡推理与抓取成功率上全面超过 Qwen2.5-VL 与谷歌专有的 Gemini Robotics-ER 1.5。

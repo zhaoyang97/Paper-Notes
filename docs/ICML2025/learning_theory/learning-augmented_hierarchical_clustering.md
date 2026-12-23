@@ -13,13 +13,17 @@ tags:
   - "approximation algorithms"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Hierarchical Clustering
 
 **会议**: ICML 2025  
 **arXiv**: [2506.05495](https://arxiv.org/abs/2506.05495)  
 **代码**: 无  
 **领域**: 算法 / 聚类  
-**关键词**: hierarchical clustering, learning-augmented algorithms, splitting oracle, Dasgupta objective, approximation algorithms
+**关键词**: hierarchical clustering, learning-augmented algorithms, splitting oracle, Dasgupta objective, approximation algorithms  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/](https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/)  
 
 ## 一句话总结
 本文研究借助分裂预言机（splitting oracle）的辅助信息来突破层次聚类的近似硬度障碍，获得 Dasgupta 目标的 $O(1)$ 常数近似和 Moseley-Wang 目标的 $(1-o(1))$ 近似，并推广到流式和并行计算场景。

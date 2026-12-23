@@ -13,13 +13,17 @@ tags:
   - "傅里叶截断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecQuant: Spectral Decomposition and Adaptive Truncation for Ultra-Low-Bit LLMs Quantization
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11663](https://arxiv.org/abs/2511.11663)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 量化, 频域分解, 离群值缓解, 超低比特, 傅里叶截断
+**关键词**: 量化, 频域分解, 离群值缓解, 超低比特, 傅里叶截断  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/](https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/)  
 
 ## 一句话总结
 SpecQuant 提出一种基于自适应傅里叶域分解的两阶段量化框架：先将激活离群值平滑迁移到权重，再通过通道级低频傅里叶截断吸收权重中的高频噪声，在LLaMA-3 8B上实现W4A4量化仅1.5%精度损失，同时获得2×加速和3×内存节省。

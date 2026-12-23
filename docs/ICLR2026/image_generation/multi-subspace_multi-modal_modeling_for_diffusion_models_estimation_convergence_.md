@@ -14,6 +14,9 @@ tags:
   - "收敛性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Subspace Multi-Modal Modeling for Diffusion Models: Estimation, Convergence and Mixture of Experts
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散模型理论 / 生成模型  
 **关键词**: 扩散模型, 估计误差, 维度灾难, 混合专家(MoE), 低秩高斯混合, 收敛性分析  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/](https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/)  
 
 ## 一句话总结
 本文提出"低秩高斯混合的子空间混合"(MoLR-MoG)建模，把真实图像数据刻画为多个低维线性子空间、每个子空间内再放一个高斯混合，由此诱导出天然带 MoE 结构的非线性 score 函数，既在理论上把估计误差降到 $\sqrt{\sum_k n_k}\sqrt{\sum_k n_k d_k}/\sqrt{n}$（摆脱维度灾难）并证明局部强凸的收敛保证，又在实验上用比 U-Net 少 10× 参数的网络生成清晰图像。

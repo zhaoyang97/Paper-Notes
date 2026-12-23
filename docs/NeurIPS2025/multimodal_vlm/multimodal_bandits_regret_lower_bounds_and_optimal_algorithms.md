@@ -13,13 +13,17 @@ tags:
   - "多臂老虎机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Bandits: Regret Lower Bounds and Optimal Algorithms
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25811](https://arxiv.org/abs/2510.25811)  
 **代码**: [GitHub](https://github.com/wilrev/MultimodalBandits)  
 **领域**: 多模态VLM  
-**关键词**: 多模态赌博机, Graves-Lai界, 动态规划, 渐近最优, 多臂老虎机
+**关键词**: 多模态赌博机, Graves-Lai界, 动态规划, 渐近最优, 多臂老虎机  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/)  
 
 ## 一句话总结
 

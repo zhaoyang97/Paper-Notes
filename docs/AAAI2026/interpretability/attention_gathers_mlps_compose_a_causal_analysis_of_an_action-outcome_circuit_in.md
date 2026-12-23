@@ -13,13 +13,17 @@ tags:
   - "Trustworthy AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Gathers, MLPs Compose: A Causal Analysis of an Action-Outcome Circuit in VideoViT
 
 **会议**: AAAI2026  
 **arXiv**: [2603.11142](https://arxiv.org/abs/2603.11142)  
 **代码**: 待确认  
 **领域**: 可解释性  
-**关键词**: mechanistic interpretability, Video Vision Transformer, Activation Patching, Circuit Analysis, Trustworthy AI
+**关键词**: mechanistic interpretability, Video Vision Transformer, Activation Patching, Circuit Analysis, Trustworthy AI  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/](https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/)  
 
 ## 一句话总结
 

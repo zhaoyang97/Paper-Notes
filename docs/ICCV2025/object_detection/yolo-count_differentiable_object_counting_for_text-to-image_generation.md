@@ -13,13 +13,17 @@ tags:
   - "开放词汇"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLO-Count: Differentiable Object Counting for Text-to-Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00728](https://arxiv.org/abs/2508.00728)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 目标计数, 可微分, 文本到图像生成, 基数图, 开放词汇
+**关键词**: 目标计数, 可微分, 文本到图像生成, 基数图, 开放词汇  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/](https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/)  
 
 ## 一句话总结
 

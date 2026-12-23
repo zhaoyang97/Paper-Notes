@@ -12,13 +12,17 @@ tags:
   - "token加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FOnAdLo0tM](https://openreview.net/forum?id=FOnAdLo0tM)  
 **代码**: https://github.com/zhyang2226/AR-Lopti  
 **领域**: 对齐RLHF / LLM推理  
-**关键词**: GRPO, 强化学习, 梯度偏置, 低概率token, token加权
+**关键词**: GRPO, 强化学习, 梯度偏置, 低概率token, token加权  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/)  
 
 ## 一句话总结
 本文指出在 GRPO 等 RL 训练 LLM 时，低概率 token 因梯度幅值过大而主导参数更新、压制了同样重要的高概率 token，并提出两个简单方法——Advantage Reweighting（按概率线性缩小低概率 token 权重）和 Lopti（先更新低概率 token、再更新高概率 token）——在 K&K 逻辑谜题上把 GRPO 提升最高 46.2%。

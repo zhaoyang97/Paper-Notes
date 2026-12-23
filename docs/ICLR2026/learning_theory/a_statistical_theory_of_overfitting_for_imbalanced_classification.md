@@ -13,13 +13,17 @@ tags:
   - "margin rebalancing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Statistical Theory of Overfitting for Imbalanced Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cKthi6QfUr](https://openreview.net/forum?id=cKthi6QfUr)  
 **代码**: https://github.com/jlyu55/Imbalanced_Classification_iclr  
 **领域**: 统计学习理论  
-**关键词**: 不平衡分类, 过拟合, 高维渐近, 截断高斯, margin rebalancing
+**关键词**: 不平衡分类, 过拟合, 高维渐近, 截断高斯, margin rebalancing  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/](https://papernotes.org/ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification/)  
 
 ## 一句话总结
 本文为高维不平衡线性分类建立统计理论：在两类高斯混合模型下，测试集 logit 服从 $N(0,1)$，但训练集 logit 收敛到 $\max\{\kappa, N(0,1)\}$（截断高斯），并用一个变分问题刻画这种"截断"如何随维度发生，进而严格解释了为什么少数类受过拟合伤害更重、为什么 margin rebalancing 有效、以及过拟合如何连带恶化置信度校准。

@@ -15,6 +15,9 @@ tags:
   - "稀疏自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Dictionary Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 表示学习 / 可识别性理论  
 **关键词**: 可识别性, 非线性ICA, 字典学习, 解耦表示, 集合论, 依赖稀疏, 稀疏自编码器  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/](https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/)  
 
 ## 一句话总结
 当观测 $X=g(Z)$ 的生成过程 $g$ 与隐变量 $Z$ 都未知、又不愿引入线性/辅助监督等强假设时，本文证明隐变量"集合"的交、补、对称差以及隐-观依赖结构在最小假设下仍可被识别，并指出实现这一切只需在估计时对 Jacobian 加一个 L1 稀疏正则（"依赖稀疏"）这一通用归纳偏置。

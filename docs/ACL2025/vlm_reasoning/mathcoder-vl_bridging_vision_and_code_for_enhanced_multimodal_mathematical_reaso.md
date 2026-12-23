@@ -13,6 +13,9 @@ tags:
   - "几何问题求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathCoder-VL: Bridging Vision and Code for Enhanced Multimodal Mathematical Reasoning
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Ke Wang, Junting Pan, Linda Wei, Aojun Zhou, Weikang Shi, Zimu Lu, Han Xiao, Yunqiao Yang, Houxing Ren, Mingjie Zhan, Hongsheng Li (MMLab, CUHK)
 **代码**: [https://github.com/mathllm/MathCoder](https://github.com/mathllm/MathCoder)  
 **领域**: 多模态VLM  
-**关键词**: 多模态数学推理, 图像到代码, 跨模态对齐, 数据合成, 几何问题求解
+**关键词**: 多模态数学推理, 图像到代码, 跨模态对齐, 数据合成, 几何问题求解  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/](https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/)  
 
 ## 一句话总结
 

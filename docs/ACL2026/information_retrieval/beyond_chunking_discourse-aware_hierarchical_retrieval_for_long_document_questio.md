@@ -13,13 +13,17 @@ tags:
   - "跨语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering
 
 **会议**: ACL 2026  
 **arXiv**: [2506.06313](https://arxiv.org/abs/2506.06313)  
 **代码**: <https://github.com/DreamH1gh/DISRetrieval>  
 **领域**: 信息检索/RAG  
-**关键词**: 长文档问答、RST、修辞结构理论、层级检索、跨语言
+**关键词**: 长文档问答、RST、修辞结构理论、层级检索、跨语言  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/](https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/)  
 
 ## 一句话总结
 用修辞结构理论（RST）解析长文档的篇章结构，构建一棵句子级层级树并对中间节点做 LLM 摘要增强，最后在树上做结构感知的多粒度检索，使长文档 QA 在 QASPER / QuALITY / NarrativeQA / MultiFieldQA-zh 四个 benchmark 一致超越固定切块和 RAPTOR 语义聚类。

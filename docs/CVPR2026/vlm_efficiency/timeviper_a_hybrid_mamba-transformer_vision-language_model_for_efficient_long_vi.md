@@ -13,13 +13,17 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeViper: A Hybrid Mamba-Transformer Vision-Language Model for Efficient Long Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_TimeViper_A_Hybrid_Mamba-Transformer_Vision-Language_Model_for_Efficient_Long_Video_CVPR_2026_paper.html)  
 **代码**: 项目主页 https://xuboshen.github.io/TimeViper/  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 长视频理解、Mamba-Transformer 混合架构、视觉 token 压缩、视觉→文本信息聚合、状态空间模型
+**关键词**: 长视频理解、Mamba-Transformer 混合架构、视觉 token 压缩、视觉→文本信息聚合、状态空间模型  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/](https://papernotes.org/CVPR2026/vlm_efficiency/timeviper_a_hybrid_mamba-transformer_vision-language_model_for_efficient_long_vi/)  
 
 ## 一句话总结
 TimeViper 用 Mamba-2 与自注意力混合的 9B 大模型当骨干，借助新发现的"视觉信息会逐层汇聚进指令 token"现象，提出在 LLM 内部用门控交叉注意力把冗余视觉 token 转移压缩进指令 token 的 TransV 模块，从而在单张 GPU 上处理上万帧的小时级长视频，且性能与 Transformer 系 MLLM 相当。

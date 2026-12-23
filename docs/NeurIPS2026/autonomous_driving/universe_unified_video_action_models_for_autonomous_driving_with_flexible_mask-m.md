@@ -12,13 +12,17 @@ tags:
   - "可见性掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.05133](https://arxiv.org/abs/2607.05133)  
 **OpenReview**: [https://openreview.net/forum?id=SfVDhDwIKG](https://openreview.net/forum?id=SfVDhDwIKG)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶、世界动作模型、Diffusion Transformer、轨迹生成、可见性掩码
+**关键词**: 自动驾驶、世界动作模型、Diffusion Transformer、轨迹生成、可见性掩码  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/](https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/)  
 
 ## 一句话总结
 UNIVERSE 提出了一个基于单一 Diffusion Transformer 的统一视动模型，通过在共享参数中联合训练未来视频潜变量与自车轨迹 Token，并利用模态解耦可见性掩码杜绝因果泄漏，在大幅提升闭环规划与跨域泛化能力的同时实现了 4.3 倍提速的纯轨迹独立推理。

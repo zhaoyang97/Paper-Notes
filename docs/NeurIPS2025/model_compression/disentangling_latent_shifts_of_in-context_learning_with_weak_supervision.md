@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Latent Shifts of In-Context Learning with Weak Supervision
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.01508](https://arxiv.org/abs/2410.01508)  
 **代码**: [github.com/josipjukic/wilda](https://github.com/josipjukic/wilda)  
 **领域**: 模型压缩 / LLM 效率  
-**关键词**: 上下文学习, 弱监督, 适配器算术, 潜在偏移解耦, LoRA
+**关键词**: 上下文学习, 弱监督, 适配器算术, 潜在偏移解耦, LoRA  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/](https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/)  
 
 ## 一句话总结
 WILDA 将 ICL 视为弱监督信号，用 teacher-student 框架将示例引发的潜在偏移编码进轻量 LoRA 适配器，实现无需重复 prompting 的高效推理，且 student 通过伪标签修正和覆盖扩展超越 teacher（弱到强泛化）。

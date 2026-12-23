@@ -13,13 +13,17 @@ tags:
   - "即插即用分类头"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Interaction Prior for Protein-Protein Interaction Prediction: A Model-Agnostic Approach
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09964](https://arxiv.org/abs/2605.09964)  
 **代码**: 未提及  
 **领域**: 蛋白质相互作用预测 / 图提示学习 / 生物先验  
-**关键词**: PPI 预测, L3 规则, graph prompt learning, 互补性先验, 即插即用分类头
+**关键词**: PPI 预测, L3 规则, graph prompt learning, 互补性先验, 即插即用分类头  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/](https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/)  
 
 ## 一句话总结
 L3-PPI 把生物学里的 "L3 规则"（蛋白质对之间的 length-3 路径越多越可能相互作用）变成可学习的 graph prompt：用预训练 GNN 识别 L3 模式，再用门控网络生成虚拟 L3 路径并按 PPI 标签正则路径数量，做成一个即插即用的分类头，把任意 PPI 表征模型平均涨 2-4 个点。

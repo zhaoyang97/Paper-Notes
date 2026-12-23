@@ -13,13 +13,17 @@ tags:
   - "reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Self-Consistency from Dynamic Distributional Alignment Perspective on Answer Aggregation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19830](https://arxiv.org/abs/2502.19830)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: self-consistency, temperature calibration, distributional alignment, confidence-driven, reasoning
+**关键词**: self-consistency, temperature calibration, distributional alignment, confidence-driven, reasoning  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/](https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/)  
 
 ## 一句话总结
 将 Self-Consistency 重新理解为采样分布与真实答案分布的动态对齐问题，揭示温度不仅控制采样随机性还直接塑造真实答案分布，据此提出置信度驱动的三阶段动态温度调节机制（FSD 阈值理论推导），在 10 个模型 × GSM8K/MATH 上零训练开销同时提升平均和最佳性能。

@@ -13,13 +13,17 @@ tags:
   - "NLI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BTZSC: A Benchmark for Zero-Shot Text Classification Across Cross-Encoders, Embedding Models, Rerankers and LLMs
 
 **会议**: ICLR2026  
 **arXiv**: [2603.11991](https://arxiv.org/abs/2603.11991)  
 **代码**: [GitHub](https://github.com/IliasAarab/btzsc)  
 **领域**: 信息检索  
-**关键词**: zero-shot classification, benchmark, reranker, embedding model, NLI
+**关键词**: zero-shot classification, benchmark, reranker, embedding model, NLI  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/](https://papernotes.org/ICLR2026/information_retrieval/btzsc_a_benchmark_for_zero-shot_text_classification_across_cross-encoders_embedd/)  
 
 ## 一句话总结
 提出 BTZSC 基准（22 个数据集），首次在统一零样本协议下系统比较 NLI 交叉编码器、嵌入模型、Reranker 和指令微调 LLM 四大模型家族（共 38 个模型），发现 Qwen3-Reranker-8B 以 macro F1=0.72 取得新 SOTA，嵌入模型在精度-延迟权衡上最优。

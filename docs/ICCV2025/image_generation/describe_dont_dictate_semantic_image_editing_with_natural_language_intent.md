@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.20505](https://arxiv.org/abs/2508.20505)  
 **代码**: 无  
 **领域**: Image Generation / Image Editing  
-**关键词**: 语义图像编辑, 描述式编辑, Cross-Attentive UNet, LoRA, 扩散模型
+**关键词**: 语义图像编辑, 描述式编辑, Cross-Attentive UNet, LoRA, 扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/](https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/)  
 
 ## 一句话总结
 

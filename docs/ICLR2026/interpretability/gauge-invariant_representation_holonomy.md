@@ -14,6 +14,9 @@ tags:
   - "robustness diagnostic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gauge-invariant Representation Holonomy
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（作者承诺开源 code + seeded configs）  
 **领域**: 表示学习 / 可解释性 / 表示几何诊断  
 **关键词**: representation holonomy, gauge invariance, parallel transport, Procrustes alignment, representation geometry, robustness diagnostic  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/](https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/)  
 
 ## 一句话总结
 把"特征沿输入闭环走一圈后累积的旋转量"定义为 **representation holonomy**——一个规范不变（gauge-invariant）的标量，用来刻画 CKA/SVCCA 等逐点相似度看不见的"路径依赖几何"，并把它和模型的对抗/损坏鲁棒性挂上钩。

@@ -13,13 +13,17 @@ tags:
   - "LaMP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation
 
 **会议**: ACL2026  
 **arXiv**: [2605.18769](https://arxiv.org/abs/2605.18769)  
 **代码**: https://github.com/academicprojects44/anonymous  
 **领域**: 个性化推荐 / Personalized RAG  
-**关键词**: 个性化RAG, 协同过滤, 用户聚类, HDBSCAN, LaMP
+**关键词**: 个性化RAG, 协同过滤, 用户聚类, HDBSCAN, LaMP  
+**网页版**: [https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/](https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/)  
 
 ## 一句话总结
 ClusterRAG 把协同过滤引入个性化 RAG：先用用户历史文档构建用户表示并用 HDBSCAN 聚类，再从目标用户和相似用户中分层检索 profile 文档组成 prompt，在 LaMP 多任务基准上使 hybrid 模式全面优于 vanillaRAG、LaMP-IPA、ROPG 和 CFRAG。

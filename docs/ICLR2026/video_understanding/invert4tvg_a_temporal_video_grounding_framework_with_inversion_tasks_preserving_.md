@@ -13,6 +13,9 @@ tags:
   - "自监督辅助任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invert4TVG: A Temporal Video Grounding Framework with Inversion Tasks Preserving Action Understanding Ability
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 随补充材料附带（待确认开源）  
 **领域**: video_understanding  
 **关键词**: 时序视频定位, 强化学习, GRPO, 动作理解, 自监督辅助任务  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/](https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/)  
 
 ## 一句话总结
 针对时序视频定位（TVG）模型只优化 IoU 导致"动作理解能力退化"的问题，本文把 TVG 任务的输入输出反转，构造三个共享同一份标注的 Invert-TVG 辅助任务（补全动词 / 识别动作 / 描述视频），在 GRPO 强化学习里以低概率交替训练，从而在保住动作语义理解的同时把定位精度推到 SOTA。

@@ -14,6 +14,9 @@ tags:
   - "神经计算假设"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Alternative Solutions Beyond the Simplicity Bias in Recurrent Neural Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 神经科学计算建模  
 **关键词**: RNN, 简单性偏置, 动力学塌缩, 相似度惩罚, 不动点吸引子, 神经计算假设  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/](https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/)  
 
 ## 一句话总结
 针对任务训练 RNN 反复塌缩到同一种"最简单"动力学解的问题，本文提出迭代神经相似度去相关（INSD）：通过在线惩罚后训练 RNN 对已有解的线性可预测性，挖掘出依赖动态演化子空间而非固定点吸引子的全新解类，并在困难/分布外任务条件下有时反超标准解。

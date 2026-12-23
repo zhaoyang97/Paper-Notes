@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/learning_multi-view_spatial_reasoning_from_cross-view_relations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_multi-view_spatial_reasoning_from_cross-view_relations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Multi-View Spatial Reasoning from Cross-View Relations
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27967](https://arxiv.org/abs/2603.27967)  
 **代码**: [https://cross-view-relations.github.io](https://cross-view-relations.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 多视角空间推理, 跨视图关系, 视觉语言模型, 机器人操作, 数据集构建
+**关键词**: 多视角空间推理, 跨视图关系, 视觉语言模型, 机器人操作, 数据集构建  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_multi-view_spatial_reasoning_from_cross-view_relations/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_multi-view_spatial_reasoning_from_cross-view_relations/)  
 
 ## 一句话总结
 

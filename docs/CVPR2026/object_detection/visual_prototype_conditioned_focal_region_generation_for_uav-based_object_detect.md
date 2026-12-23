@@ -13,13 +13,17 @@ tags:
   - "标签精修"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Prototype Conditioned Focal Region Generation for UAV-Based Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Visual_Prototype_Conditioned_Focal_Region_Generation_for_UAV-Based_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/Sirius-Li/UAVGen  
 **领域**: 目标检测 / 无人机视觉 / 扩散模型数据增强  
-**关键词**: UAV目标检测, layout-to-image, 视觉原型, 焦点区域, 标签精修
+**关键词**: UAV目标检测, layout-to-image, 视觉原型, 焦点区域, 标签精修  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/](https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/)  
 
 ## 一句话总结
 UAVGen 用扩散模型为无人机目标检测合成带标注的训练数据：先用「视觉原型」把模糊的小目标布局条件换成高质量参考实例，再只在目标密集的「焦点区域」做生成、并用检测器回过头精修标签，在 VisDrone 上仅靠 738 张合成图就把 mAP 从 24.5 提到 25.9。

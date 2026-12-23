@@ -13,13 +13,17 @@ tags:
   - "自适应奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Interfaces for Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.19227](https://arxiv.org/abs/2508.19227)  
 **代码**: https://github.com/SALT-NLP/GenUI  
 **领域**: LLM 交互 / 人机交互 / UI 生成  
-**关键词**: 生成式界面, 自适应 UI, 有限状态机, 迭代精化, 自适应奖励
+**关键词**: 生成式界面, 自适应 UI, 有限状态机, 迭代精化, 自适应奖励  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/](https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/)  
 
 ## 一句话总结
 本文提出 **Generative Interfaces (GenUI)**，让 LLM 不再用单一聊天框回复用户，而是基于"交互流图 + 有限状态机"的结构化中间表示和"自适应奖励驱动的迭代精化"，在线生成一个为查询量身定制的可交互 Web 界面，在 100 条 UIX prompt 上相比 Claude 3.7 聊天 UI 取得 **84%** 的总体偏好胜率。

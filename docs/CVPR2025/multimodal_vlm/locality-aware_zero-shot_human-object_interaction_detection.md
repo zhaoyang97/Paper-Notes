@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-Aware Zero-Shot Human-Object Interaction Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.19503](https://arxiv.org/abs/2505.19503)  
 **代码**: [http://cvlab.postech.ac.kr/research/LAIN](http://cvlab.postech.ac.kr/research/LAIN)  
 **领域**: 多模态VLM  
-**关键词**: 零样本HOI检测, CLIP适配, 局部感知, 交互推理, 视觉语言模型
+**关键词**: 零样本HOI检测, CLIP适配, 局部感知, 交互推理, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/](https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/)  
 
 ## 一句话总结
 

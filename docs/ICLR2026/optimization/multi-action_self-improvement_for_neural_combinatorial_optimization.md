@@ -15,6 +15,9 @@ tags:
   - "路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Action Self-Improvement for Neural Combinatorial Optimization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/LTluttmann/macsim](https://github.com/LTluttmann/macsim)  
 **领域**: 组合优化 / 神经组合优化 / 多智能体自改进  
 **关键词**: 神经组合优化, 自改进, 多智能体, 集合预测损失, 智能体置换对称性, 调度, 路由  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/](https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/)  
 
 ## 一句话总结
 MACSIM 把神经组合优化的自改进范式从"单步动作"扩展到"多智能体联合动作",通过并行预测全体智能体-任务分配 + 置换不变的集合预测损失,既显式利用智能体置换对称性提升样本效率与协同能力,又大幅压缩自改进循环里的解生成延迟。

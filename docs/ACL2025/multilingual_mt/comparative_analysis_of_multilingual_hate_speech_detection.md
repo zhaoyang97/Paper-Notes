@@ -13,12 +13,16 @@ tags:
   - "社交媒体分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparative Analysis of Multilingual Hate Speech Detection
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 仇恨言论检测, 多语言NLP, 跨语言迁移, 文本分类, 社交媒体分析
+**关键词**: 仇恨言论检测, 多语言NLP, 跨语言迁移, 文本分类, 社交媒体分析  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/](https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/)  
 
 ## 一句话总结
 本文系统比较了多种LLM和预训练语言模型在多语言仇恨言论检测任务上的表现，揭示了跨语言迁移的关键瓶颈，并提出针对低资源语言的增强策略。

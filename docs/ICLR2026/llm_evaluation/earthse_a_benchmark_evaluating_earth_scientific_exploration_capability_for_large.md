@@ -13,13 +13,17 @@ tags:
   - "开放式对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EARTHSE：地球科学知识探索基准
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=jyYE06FL8G)  
 **代码**: https://huggingface.co/ai-earth  
 **领域**: LLM 评估  
-**关键词**: 地球科学基准、LLM 评估、科学探索、多任务、开放式对话
+**关键词**: 地球科学基准、LLM 评估、科学探索、多任务、开放式对话  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/](https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/)  
 
 ## 一句话总结
 

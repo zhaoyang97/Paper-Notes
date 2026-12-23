@@ -13,13 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_DreamingComics_A_Story_Visualization_Pipeline_via_Subject_and_Layout_Customized_CVPR_2026_paper.html)  
 **代码**: 项目页 https://yj7082126.github.io/dreamingcomics/  
 **领域**: 图像生成 / 故事可视化  
-**关键词**: 故事可视化, 漫画生成, 版面控制, 多主体定制, 视频扩散模型
+**关键词**: 故事可视化, 漫画生成, 版面控制, 多主体定制, 视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/](https://papernotes.org/CVPR2026/image_generation/dreamingcomics_a_story_visualization_pipeline_via_subject_and_layout_customized_/)  
 
 ## 一句话总结
 DreamingComics 把一个预训练的**视频 DiT**（HunyuanVideo-I2V + FramePack）改造成单帧图像定制器，用 RegionalRoPE 和 masked condition loss 让多个角色参考图各自落到指定版面框里，再配一个微调过的 VLM 自动从剧本生成漫画版面，从而在保持角色身份和艺术风格一致的前提下做可控的故事/漫画可视化，角色一致性比此前最好方法提升 29.2%、风格相似度提升 36.2%。

@@ -13,13 +13,17 @@ tags:
   - "Token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration
 
 **会议**: ACL 2025  
 **arXiv**: [2503.18891](https://arxiv.org/abs/2503.18891)  
 **代码**: [https://github.com/wangzx1219/AgentDropout](https://github.com/wangzx1219/AgentDropout)  
 **领域**: LLM/NLP  
-**关键词**: 多智能体协作、通信拓扑优化、节点剪枝、边剪枝、Token效率
+**关键词**: 多智能体协作、通信拓扑优化、节点剪枝、边剪枝、Token效率  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/](https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/)  
 
 ## 一句话总结
 本文提出AgentDropout，通过在每轮通信中动态删除冗余Agent节点和通信边来优化多智能体系统的通信拓扑，相比SOTA方法平均减少21.6%的prompt token消耗和18.4%的completion token消耗，同时性能提升1.14分。

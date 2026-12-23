@@ -13,13 +13,17 @@ tags:
   - "折扣调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPRIDE：通过数据集内探索实现高效的离线偏好强化学习
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QLDHukpozh](https://openreview.net/forum?id=QLDHukpozh)  
 **代码**: 无  
 **领域**: 强化学习 / 离线RL / 偏好学习  
-**关键词**: 偏好强化学习, 离线RL, 查询效率, 探索, 折扣调度
+**关键词**: 偏好强化学习, 离线RL, 查询效率, 探索, 折扣调度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/](https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/)  
 
 ## 一句话总结
 OPRIDE 针对离线偏好强化学习（PbRL）"问人太贵"的问题，提出用**价值差之差**来挑选最有信息量的偏好查询、再用**基于方差的折扣调度**抑制学到的奖励被过度优化，在 Meta-World 和 AntMaze 上只用约 10 条偏好就显著超过此前 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "输入相关规则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisjunctiveNet: Neural Symbolic Learning via Differentiable Convexified Optimization Layers
 
 **会议**: ICML2026  
 **arXiv**: [2605.30456](https://arxiv.org/abs/2605.30456)  
 **代码**: https://github.com/li-group/DisjunctiveNet.jl  
 **领域**: 神经符号学习 / 可微优化层  
-**关键词**: 析取约束, 凸包松弛, 可微 LP 层, 硬约束满足, 输入相关规则
+**关键词**: 析取约束, 凸包松弛, 可微 LP 层, 硬约束满足, 输入相关规则  
+**网页版**: [https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/](https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/)  
 
 ## 一句话总结
 把"输入相关的 if-then 逻辑规则"写成多面体并的析取约束，通过基本步序列把 CNF 凸化成 DNF 的凸包，得到一个可微的 LP 投影层，神经网络输出经过这层后能在训练和推理时都精确满足原始 MILP 级别约束。

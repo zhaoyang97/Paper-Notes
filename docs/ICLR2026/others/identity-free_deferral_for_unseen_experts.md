@@ -12,13 +12,17 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identity-Free Deferral For Unseen Experts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4YG9ufFg58](https://openreview.net/forum?id=4YG9ufFg58)  
 **代码**: 无  
 **领域**: 人机协作 / Learning to Defer  
-**关键词**: 学习拒识, 人机协作, 置换不变性, 贝叶斯专家画像, OOD 泛化
+**关键词**: 学习拒识, 人机协作, 置换不变性, 贝叶斯专家画像, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/](https://papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/)  
 
 ## 一句话总结
 本文指出现有「学习拒识」(Learning to Defer) 方法因为在固定坐标里处理按类索引的信号、学到了「认身份」的捷径，从而在面对训练时没见过、且能力分布偏移 (OOD) 的专家时崩掉；作者提出 Identity-Free Deferral (IFD)，用「角色索引」的低维状态从架构上强制置换不变性，再配一个无需查询时专家标注的不确定性感知训练目标，在医学影像与 ImageNet-16H 真人标注上对未见专家、尤其 OOD 专家显著更稳。

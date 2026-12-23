@@ -13,13 +13,17 @@ tags:
   - "物理渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Control for Geometry-Conditioned PBR Image Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2402.05919](https://arxiv.org/abs/2402.05919)  
 **代码**: [https://unity-research.github.io/holo-gen](https://unity-research.github.io/holo-gen) (项目页面)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: PBR材质生成, 多模态扩散, 跨网络控制, 几何条件生成, 物理渲染
+**关键词**: PBR材质生成, 多模态扩散, 跨网络控制, 几何条件生成, 物理渲染  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/](https://papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)  
 
 ## 一句话总结
 

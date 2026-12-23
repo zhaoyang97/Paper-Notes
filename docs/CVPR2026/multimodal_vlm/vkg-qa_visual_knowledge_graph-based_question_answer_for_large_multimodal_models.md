@@ -13,13 +13,17 @@ tags:
   - "图理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VKG-QA: Visual Knowledge Graph-based Question Answer for Large Multimodal Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_VKG-QA_Visual_Knowledge_Graph-based_Question_Answer_for_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/sq413/VKG-QA （有）  
 **领域**: 多模态VLM  
-**关键词**: 视觉知识图谱, 多模态评测基准, 结构化推理, 大多模态模型, 图理解
+**关键词**: 视觉知识图谱, 多模态评测基准, 结构化推理, 大多模态模型, 图理解  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/](https://papernotes.org/CVPR2026/multimodal_vlm/vkg-qa_visual_knowledge_graph-based_question_answer_for_large_multimodal_models/)  
 
 ## 一句话总结
 把知识图谱**画成图片**让大多模态模型（LMM）直接"看图"做问答，作者构建了覆盖 3 大类 14 子任务、3205 道题的 VKG-QA 基准，评测 19 个 LMM 后发现：当前模型在"看懂图结构"上普遍吃力，图结构理解（度数/方向/连通性）是最难的短板，闭源模型大幅领先开源模型。

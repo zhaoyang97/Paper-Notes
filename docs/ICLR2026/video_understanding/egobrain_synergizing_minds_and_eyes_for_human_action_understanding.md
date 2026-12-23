@@ -13,6 +13,9 @@ tags:
   - "Brain-TIM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoBrain: Synergizing Minds and Eyes For Human Action Understanding
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ut-vision/EgoBrain  
 **领域**: 视频理解 / 第一视角动作理解 / 脑视觉多模态  
 **关键词**: 第一视角视频, EEG, 动作识别, 多模态融合, Brain-TIM  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/](https://papernotes.org/ICLR2026/video_understanding/egobrain_synergizing_minds_and_eyes_for_human_action_understanding/)  
 
 ## 一句话总结
 EgoBrain 构建了首个大规模同步第一视角视频与 32 通道 EEG 的日常动作数据集，并提出 Brain-TIM 用时间感知 Transformer 融合视觉和脑信号，在跨主体跨场景 29 类动作识别上把视觉基线从 63.40% 提升到 66.70%。

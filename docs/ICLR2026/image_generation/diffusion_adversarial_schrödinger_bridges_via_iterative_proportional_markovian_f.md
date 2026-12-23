@@ -14,6 +14,9 @@ tags:
   - "扩散桥"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion & Adversarial Schrödinger Bridges via Iterative Proportional Markovian Fitting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/gregkseno/ipmf](https://github.com/gregkseno/ipmf)  
 **领域**: 生成模型 / Schrödinger Bridge / 最优传输  
 **关键词**: Schrödinger Bridge, Iterative Markovian Fitting, Iterative Proportional Fitting, 熵正则最优传输, 无配对图像翻译, 扩散桥  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/](https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/)  
 
 ## 一句话总结
 本文揭示实践中用来稳定 IMF 训练的「前向-后向交替」启发式其实暗含 IPF 迭代，从而把 IMF 与 IPF 统一为 **IPMF（Iterative Proportional Markovian Fitting）**，给出首个对双向 IMF 的收敛性证明，并把「起始耦合」变成可调旋钮，在生成质量与输入输出相似度之间灵活权衡。

@@ -13,13 +13,17 @@ tags:
   - "投机解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Static Inference to Dynamic Interaction: A Survey of Streaming Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.04592](https://arxiv.org/abs/2603.04592)  
 **代码**: [GitHub](https://github.com/EIT-NLP/Awesome-Streaming-LLMs)  
 **领域**: LLM 系统 / 流式推理  
-**关键词**: 流式LLM, 实时交互, 增量编码, 全双工, 投机解码
+**关键词**: 流式LLM, 实时交互, 增量编码, 全双工, 投机解码  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/](https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/)  
 
 ## 一句话总结
 

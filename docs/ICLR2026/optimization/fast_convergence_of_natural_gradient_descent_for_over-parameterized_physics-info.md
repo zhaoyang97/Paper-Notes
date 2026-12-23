@@ -15,6 +15,9 @@ tags:
   - "二阶优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Convergence of Natural Gradient Descent for Over-parameterized Physics-Informed Neural Networks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化理论 / 物理信息神经网络 (PINN)  
 **关键词**: 自然梯度下降, 过参数化, PINN, 收敛分析, NTK, Gram 矩阵, 二阶优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/](https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/)  
 
 ## 一句话总结
 本文为训练两层 PINN 的自然梯度下降 (NGD) 建立了首个收敛性理论，证明其学习率可取 $O(1)$、收敛速率与样本量和 Gram 矩阵最小特征值无关，并在光滑激活下达到二次收敛——比一阶梯度下降快得多。

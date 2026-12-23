@@ -13,13 +13,17 @@ tags:
   - "持续学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IKVUB9Exuc](https://openreview.net/forum?id=IKVUB9Exuc)  
 **代码**: https://github.com/USC-Melady/HILA.git  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、人在回路、元认知策略、GRPO、持续学习
+**关键词**: 多智能体系统、人在回路、元认知策略、GRPO、持续学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/](https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/)  
 
 ## 一句话总结
 提出 HILA 框架，让多智能体 LLM 学会一套"元认知策略"——自己判断什么时候能独立解题、什么时候该把问题交给人类专家；再用 Dual-Loop Policy Optimization 把"何时求助"（内环强化学习）和"如何从求助中长本事"（外环持续学习）分开优化，在数学推理等基准上稳定超过现有自主多智能体系统。

@@ -13,13 +13,17 @@ tags:
   - "Agent Advocates"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Build Agent Advocates, Not Platform Agents
 
 **会议**: ICML 2025  
 **arXiv**: [2505.04345](https://arxiv.org/abs/2505.04345)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: LLM Agent, 平台经济, 用户自主权, 数字权利, Agent Advocates
+**关键词**: LLM Agent, 平台经济, 用户自主权, 数字权利, Agent Advocates  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/](https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/)  
 
 ## 一句话总结
 Position paper，指出LMA（语言模型代理）若被平台公司控制将成为加剧监控、锁定和注意力操控的"platform agents"，提出应发展用户控制的"agent advocates"来保护个人自主权，并给出三大干预措施：开放模型/算力、互操作性标准、市场监管。

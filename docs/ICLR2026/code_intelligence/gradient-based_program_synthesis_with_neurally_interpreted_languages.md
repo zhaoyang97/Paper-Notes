@@ -14,6 +14,9 @@ tags:
   - "组合泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Based Program Synthesis with Neurally Interpreted Languages
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 神经符号 / 程序合成 / 组合泛化  
 **关键词**: 程序归纳, 神经解释器, 离散潜在空间, Gumbel-Softmax, 测试时梯度搜索, 组合泛化  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/](https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/)  
 
 ## 一句话总结
 NLI 让一个编码器-解码器架构端到端地**自己发明一套离散的、类符号的编程语言**，并配一个可微分的循环神经执行器逐 token 解释程序，从而既能像符号方法那样组合泛化，又能用梯度下降在程序空间里搜索，在测试时把归纳器给出的初始程序猜测精修到能解释数据为止。

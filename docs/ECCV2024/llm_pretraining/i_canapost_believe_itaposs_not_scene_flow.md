@@ -13,13 +13,17 @@ tags:
   - "LiDAR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I Can't Believe It's Not Scene Flow!
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.04739](https://arxiv.org/abs/2403.04739)  
 **代码**: [https://github.com/kylevedder/BucketedSceneFlowEval](https://github.com/kylevedder/BucketedSceneFlowEval)  
 **领域**: LLM预训练  
-**关键词**: 场景流估计, 评估协议, 类别感知, 3D目标跟踪, LiDAR
+**关键词**: 场景流估计, 评估协议, 类别感知, 3D目标跟踪, LiDAR  
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)  
 
 ## 一句话总结
 揭示现有场景流方法在行人等小目标上的灾难性失败被现有评估指标所掩盖，提出类别感知且速度归一化的Bucket Normalized EPE评估协议，以及一个简单但SOTA的TrackFlow基线（检测器+跟踪器生成场景流），在行人运动描述上实现1.5倍提升。

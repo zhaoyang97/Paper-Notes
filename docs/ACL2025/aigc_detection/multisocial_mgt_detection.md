@@ -13,13 +13,17 @@ tags:
   - "cross-platform"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiSocial: Multilingual Benchmark of Machine-Generated Text Detection of Social-Media Texts
 
 **会议**: ACL 2025  
 **arXiv**: [2406.12549](https://arxiv.org/abs/2406.12549)  
 **代码**: [https://github.com/kinit-sk/multisocial](https://github.com/kinit-sk/multisocial)  
 **领域**: AIGC检测  
-**关键词**: machine-generated text detection, multilingual, social media, benchmark dataset, cross-platform
+**关键词**: machine-generated text detection, multilingual, social media, benchmark dataset, cross-platform  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/](https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/)  
 
 ## 一句话总结
 构建了首个覆盖 22 种语言、5 个社交媒体平台、7 个 LLM 生成器的大规模机器生成文本检测基准 MultiSocial（47.2 万文本），实验表明 fine-tuned 检测器（Llama-3-8B/Mistral-7B, AUC ROC 0.977）在社交媒体文本上表现优异，且训练平台选择对跨平台泛化影响显著。

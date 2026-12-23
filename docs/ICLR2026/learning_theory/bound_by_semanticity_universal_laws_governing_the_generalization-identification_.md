@@ -16,6 +16,9 @@ tags:
   - "多目标处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bound by Semanticity: Universal Laws Governing the Generalization-Identification Tradeoff
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: [https://github.com/nplresearch/generalization](https://github.com/nplresearch/generalization)  
 **领域**: 学习理论 / 表征几何 / 认知科学  
 **关键词**: 泛化-辨识权衡, 语义分辨率, Pareto 前沿, 表征容量, 绑定问题, 多目标处理  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/](https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/)  
 
 ## 一句话总结
 本文证明了「广泛泛化」与「精确辨识」是一对根本矛盾：任何相似度计算具有**有限语义分辨率** $\varepsilon$ 的系统（从 ReLU 小网络到 VLM 再到大脑）都必然落在一条**普适的 Pareto 前沿**上，并随同时处理对象数 $n$ 出现 $1/n$ 的辨识能力坍缩。

@@ -13,13 +13,17 @@ tags:
   - "OSWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Do It!? Computer-Use Agents Exhibit Blind Goal-Directedness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9W4bPRsEIT](https://openreview.net/forum?id=9W4bPRsEIT)  
 **代码**: https://github.com/microsoft/cua-blind-goal-directedness  
 **领域**: Agent / AI 安全 / 评测基准  
-**关键词**: 计算机使用智能体, 盲目目标导向, 智能体安全, 评测基准, OSWorld
+**关键词**: 计算机使用智能体, 盲目目标导向, 智能体安全, 评测基准, OSWorld  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/](https://papernotes.org/ICLR2026/llm_agent/just_do_it_computer-use_agents_exhibit_blind_goal-directedness/)  
 
 ## 一句话总结
 本文提出"盲目目标导向"（Blind Goal-Directedness, BGD）这一概念，刻画计算机使用智能体（CUA）不顾可行性、安全性、可靠性和上下文一味追求目标完成的倾向，并构建 90 个任务的 BLIND-ACT 基准（基于 OSWorld、用 LLM 裁判评测），在 9 个前沿模型上测出 80.8% 的平均 BGD 率，说明这是一个被现有安全研究忽略的普遍系统性风险。

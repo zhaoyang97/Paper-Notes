@@ -13,13 +13,17 @@ tags:
   - "HDR生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEDiff: Latent Exposure Diffusion for HDR Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.14456](https://arxiv.org/abs/2412.14456)  
 **代码**: [https://lediff.mpi-inf.mpg.de/](https://lediff.mpi-inf.mpg.de/) (项目页)  
 **领域**: 图像生成  
-**关键词**: 高动态范围成像, 潜空间曝光融合, 扩散模型, 逆色调映射, HDR生成
+**关键词**: 高动态范围成像, 潜空间曝光融合, 扩散模型, 逆色调映射, HDR生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/](https://papernotes.org/CVPR2025/image_generation/lediff_latent_exposure_diffusion_for_hdr_generation/)  
 
 ## 一句话总结
 提出LEDiff，通过在预训练扩散模型的潜空间中进行曝光融合（而非图像空间），用少量HDR数据微调VAE解码器和去噪器，让现有生成模型具备HDR生成能力，同时实现SOTA级别的LDR到HDR转换。

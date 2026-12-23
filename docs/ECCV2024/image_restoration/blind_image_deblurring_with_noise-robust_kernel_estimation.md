@@ -13,12 +13,16 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blind Image Deblurring with Noise-Robust Kernel Estimation
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/csleemooo/BD_noise_robust_kernel_estimation](https://github.com/csleemooo/BD_noise_robust_kernel_estimation)  
 **领域**: 图像复原 / 图像去模糊  
-**关键词**: 盲去模糊, 噪声鲁棒, 核估计, 深度图像先验, 逆问题
+**关键词**: 盲去模糊, 噪声鲁棒, 核估计, 深度图像先验, 逆问题  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/](https://papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)  
 
 ## 一句话总结
 

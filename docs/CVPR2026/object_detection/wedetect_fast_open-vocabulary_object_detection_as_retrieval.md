@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeDetect: Fast Open-Vocabulary Object Detection as Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/WeChatCV/WeDetect  
 **领域**: 开放词表目标检测  
-**关键词**: 开放词表检测, 双塔检索, REC, 提议生成, CLIP
+**关键词**: 开放词表检测, 双塔检索, REC, 提议生成, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/](https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/)  
 
 ## 一句话总结
 把开放词表检测彻底当成「区域 × 文本」的检索匹配问题来做：用无跨模态融合的双塔结构 WeDetect 拿到实时 SOTA 检测，再冻结它派生出通用提议生成器 WeDetect-Uni（顺带支持局部物体检索这一新任务），最后用一个把 REC 改造成「LLM 当分类器、一次前向并行打分」的 WeDetect-Ref，在 15 个 benchmark 上同时刷到高精度和高吞吐。

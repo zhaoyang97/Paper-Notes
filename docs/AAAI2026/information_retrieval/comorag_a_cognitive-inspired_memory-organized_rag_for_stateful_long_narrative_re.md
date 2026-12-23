@@ -13,6 +13,9 @@ tags:
   - "Stateful Reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComoRAG: A Cognitive-Inspired Memory-Organized RAG for Stateful Long Narrative Reasoning
 
 **会议**: AAAI2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [EternityJune25/ComoRAG](https://github.com/EternityJune25/ComoRAG)  
 **领域**: 信息检索  
 **关键词**: RAG, Long Narrative Reasoning, Memory-Organized, Metacognitive Regulation, Stateful Reasoning  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/](https://papernotes.org/AAAI2026/information_retrieval/comorag_a_cognitive-inspired_memory-organized_rag_for_stateful_long_narrative_re/)  
 
 ## 一句话总结
 

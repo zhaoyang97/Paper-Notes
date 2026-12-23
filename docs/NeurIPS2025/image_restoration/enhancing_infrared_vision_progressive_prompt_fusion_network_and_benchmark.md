@@ -13,6 +13,9 @@ tags:
   - "TIR Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Infrared Vision: Progressive Prompt Fusion Network and Benchmark
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Zihang-Chen/HM-TIR](https://github.com/Zihang-Chen/HM-TIR)  
 **领域**: 图像复原  
 **关键词**: 热红外图像增强, Prompt学习, All-in-One复原, 渐进式训练, TIR Benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/](https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/)  
 
 ## 一句话总结
 针对热红外(TIR)图像中低对比度、模糊、噪声等多种退化耦合的问题，提出基于双提示融合的渐进式网络PPFN和选择性渐进训练策略SPT，并构建首个大规模多场景TIR基准数据集HM-TIR，在复合退化场景下PSNR提升8.76%。

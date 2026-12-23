@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongVT: Incentivizing "Thinking with Long Videos" via Native Tool Calling
 
 **会议**: CVPR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/EvolvingLMMs-Lab/LongVT  
 **领域**: 视频理解 / 多模态VLM / LLM推理  
 **关键词**: 长视频推理、智能体、工具调用、时序定位、强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/](https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/)  
 
 ## 一句话总结
 LongVT 让多模态大模型像人一样"先全局速览、再放大可疑片段"地看长视频——把模型自带的时序定位能力封装成一个原生的 `crop_video` 工具，在推理链中交错调用、反复"再看一眼"以纠错，并配套自建的 VideoSIAH 数据套件与三阶段训练，在四个长视频基准上刷新开源 SOTA。

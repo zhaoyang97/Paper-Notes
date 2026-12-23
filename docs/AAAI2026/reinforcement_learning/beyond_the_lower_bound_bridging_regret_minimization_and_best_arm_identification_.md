@@ -13,13 +13,17 @@ tags:
   - "消除算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Lower Bound: Bridging Regret Minimization and Best Arm Identification in Lexicographic Bandits
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.05802](https://arxiv.org/abs/2511.05802)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 多目标赌博机, 词典序偏好, 遗憾最小化, 最优臂识别, 消除算法
+**关键词**: 多目标赌博机, 词典序偏好, 遗憾最小化, 最优臂识别, 消除算法  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/)  
 
 ## 一句话总结
 

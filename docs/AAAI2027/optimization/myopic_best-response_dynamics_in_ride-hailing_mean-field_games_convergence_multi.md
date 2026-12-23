@@ -13,6 +13,9 @@ tags:
   - "网约车调位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Myopic Best-Response Dynamics in Ride-Hailing Mean-Field Games: Convergence, Multiplicity, and Uniqueness
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LYP-CUHKSZ/rh-mfg](https://github.com/LYP-CUHKSZ/rh-mfg)  
 **领域**: 优化/理论  
 **关键词**: 平均场博弈、短视最佳响应、Filippov 系统、均衡收敛、网约车调位  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/](https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/)  
 
 ## 一句话总结
 

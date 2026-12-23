@@ -13,6 +13,9 @@ tags:
   - "多模态基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attend to Anything: Foundation Model for Unified Human Attention Modeling
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/wz-zhao/Attend-to-Anything  
 **领域**: 人体理解 / 注意力建模  
 **关键词**: 人类注意力, 视觉显著性, 双曲表示, Fokker-Planck动力学, 多模态基础模型  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/](https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/)  
 
 ## 一句话总结
 AAM把图像、视频和音视频显著性预测统一为一个带文本条件、双曲层级约束和Fokker-Planck时间动力学的注意力基础模型，在16个基准上整体优于专用模型，并把视频推理速度提升到约111 FPS。

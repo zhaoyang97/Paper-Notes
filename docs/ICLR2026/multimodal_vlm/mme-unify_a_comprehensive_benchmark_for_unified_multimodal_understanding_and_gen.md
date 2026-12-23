@@ -13,6 +13,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MME-Unify: A Comprehensive Benchmark for Unified Multimodal Understanding and Generation Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://mme-unify.github.io/（Benchmark 项目页，数据与代码以项目页为准）  
 **领域**: 多模态VLM / 统一多模态评测 / 多模态理解生成  
 **关键词**: 统一多模态模型, 多模态评测, 图文交错生成, 视觉推理, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/](https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/)  
 
 ## 一句话总结
 MME-Unify 提出一个面向统一多模态大模型的综合评测基准，把理解、生成以及“先理解推理再生成”的混合模态任务放到同一套可复现评分框架下，发现当前最强 U-MLLM 的总分也只有约 50，尤其在复杂指令跟随和多步视觉状态维护上仍然薄弱。

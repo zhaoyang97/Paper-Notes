@@ -13,13 +13,17 @@ tags:
   - "适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoDA: Modulation Adapter for Fine-Grained Visual Grounding in Instructional MLLMs
 
 **会议**: ICML2026  
 **arXiv**: [2506.01850](https://arxiv.org/abs/2506.01850)  
 **代码**: https://github.com/waybarrios/MoDA  
 **领域**: 多模态VLM / 视觉定位 / 指令微调  
-**关键词**: 多模态大模型, 通道级调制, 交叉注意力, 视觉定位, 适配器
+**关键词**: 多模态大模型, 通道级调制, 交叉注意力, 视觉定位, 适配器  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/](https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/)  
 
 ## 一句话总结
 针对 MLLM 因 ViT patch 表示里"多种视觉语义纠缠在一起"而难以做细粒度视觉定位的问题，本文提出轻量模块 MoDA——在已对齐的视觉特征上、由语言指令通过交叉注意力生成一个 $[0,1]$ 的**通道级软掩码**，用 Hadamard 乘法逐通道地放大与指令相关的特征维度、抑制无关维度；它即插即用、不改 MLLM 架构、不需额外监督，在 12 个基准、3 个 MLLM 架构上一致涨点（LLaVA-1.5 上 MMVP +12.0），而开销不到 1% FLOPs。

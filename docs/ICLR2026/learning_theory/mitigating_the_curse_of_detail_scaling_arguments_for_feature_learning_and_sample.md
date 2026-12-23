@@ -14,6 +14,9 @@ tags:
   - "变分近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating the Curse of Detail: Scaling Arguments for Feature Learning and Sample Complexity
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 特征学习  
 **关键词**: 特征学习, 样本复杂度, 贝叶斯神经网络, 标度律, 大偏差理论, 变分近似  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/](https://papernotes.org/ICLR2026/learning_theory/mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample/)  
 
 ## 一句话总结
 用统计物理的"标度分析"思路给贝叶斯神经网络做近似——不再求解高维非线性方程的精确解，而是用纸笔级的能量比较，预测各种特征学习模式（specialization、GFL 等）在什么数据量/宽度尺度下涌现，以及最小可学样本量 $P^*$ 的标度指数。

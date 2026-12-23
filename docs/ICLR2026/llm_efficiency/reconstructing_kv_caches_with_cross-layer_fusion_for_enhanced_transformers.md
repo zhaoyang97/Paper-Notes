@@ -13,13 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing KV Caches with Cross-Layer Fusion for Enhanced Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4pivvEJiCl](https://openreview.net/forum?id=4pivvEJiCl)  
 **代码**: https://github.com/LivingFutureLab/FusedKV  
 **领域**: LLM效率  
-**关键词**: KV Cache、跨层共享、键值非对称、RoPE 兼容、长上下文推理
+**关键词**: KV Cache、跨层共享、键值非对称、RoPE 兼容、长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/](https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/)  
 
 ## 一句话总结
 针对跨层 KV cache 共享（如 YOCO、CLA）一直打不过层内方法（GQA）的问题，本文发现了"键值非对称"现象——顶层的 value 主要来自底层、key 主要来自底层和中层，据此提出 FusedKV（在 post-RoPE key 上做可学习逐通道融合）及其轻量版 FusedKV-Lite（直接非对称复用），在 332M–4B 模型上把 KV cache 显存砍掉 50%，同时困惑度还低于满缓存的标准 Transformer。

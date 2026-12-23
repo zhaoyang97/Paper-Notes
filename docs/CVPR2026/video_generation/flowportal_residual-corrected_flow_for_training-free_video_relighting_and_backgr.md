@@ -13,13 +13,17 @@ tags:
   - "残差校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowPortal: Residual-Corrected Flow for Training-Free Video Relighting and Background Replacement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_FlowPortal_Residual-Corrected_Flow_for_Training-Free_Video_Relighting_and_Background_Replacement_CVPR_2026_paper.html)  
 **代码**: [项目页](https://gaowenshuo.github.io/FlowPortalProject/)（仅 project page，未见开源仓库）  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 视频重打光, 背景替换, 训练无关, Flow 编辑, 残差校正
+**关键词**: 视频重打光, 背景替换, 训练无关, Flow 编辑, 残差校正  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/](https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/)  
 
 ## 一句话总结
 FlowPortal 不训练任何模型，靠一套"残差校正流（Residual-Corrected Flow）"把现成的视频扩散 flow 模型改造成编辑模型：当源/目标条件相同时强制完美重建、不同时只沿光照方向变，再叠加解耦条件、高频迁移和前景掩码三招，在 3–5 分钟内完成时序连贯、结构保真、光照自然的视频重打光与背景替换。

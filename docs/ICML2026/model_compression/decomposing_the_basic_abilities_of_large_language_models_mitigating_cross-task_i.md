@@ -13,13 +13,17 @@ tags:
   - "正交基础能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposing the Basic Abilities of Large Language Models: Mitigating Cross-Task Interference in Multi-Task Instruct-Tuning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05676](https://arxiv.org/abs/2605.05676)  
 **代码**: https://github.com/wangbing1416/BADIT  
 **领域**: LLM效率 / 多任务微调 / LoRA / MoE  
-**关键词**: 多任务指令微调, 跨任务干扰, SVD-LoRA, 球面聚类, 正交基础能力
+**关键词**: 多任务指令微调, 跨任务干扰, SVD-LoRA, 球面聚类, 正交基础能力  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/](https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/)  
 
 ## 一句话总结
 论文针对多任务指令微调中的跨任务梯度冲突问题，提出 Badit：先用 SVD 把预训练权重分解为一组天然正交的高奇异值 LoRA "基础能力"专家，再在训练过程中用球面 K-means 对 rank-1 分量做动态正交分组，从而把"按任务隔离参数"的传统思路改为"按基础能力解耦"，在 6 个 LLM 上平均比 GainLoRA 提升 2.68 Rouge。

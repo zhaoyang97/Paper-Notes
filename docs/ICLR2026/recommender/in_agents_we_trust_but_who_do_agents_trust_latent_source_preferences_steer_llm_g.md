@@ -12,12 +12,16 @@ tags:
   - "品牌感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Agents We Trust, but Who Do Agents Trust? Latent Source Preferences Steer LLM Generations
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.15456](https://arxiv.org/abs/2602.15456)  
 **领域**: 推荐系统 / LLM 偏见分析  
-**关键词**: LLM Agent, 信息源偏好, 信任偏见, 品牌感知, 推荐系统
+**关键词**: LLM Agent, 信息源偏好, 信任偏见, 品牌感知, 推荐系统  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/](https://papernotes.org/ICLR2026/recommender/in_agents_we_trust_but_who_do_agents_trust_latent_source_preferences_steer_llm_g/)  
 
 ## 一句话总结
 

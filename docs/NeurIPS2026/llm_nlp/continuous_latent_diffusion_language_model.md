@@ -14,6 +14,9 @@ tags:
   - "非自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Latent Diffusion Language Model
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.06548](https://arxiv.org/abs/2605.06548)  
 **代码**: [https://hongcanguo.github.io/Cola-DLM/](https://hongcanguo.github.io/Cola-DLM/)  
 **领域**: LLM 其他  
-**关键词**: 连续潜空间扩散语言模型, 分层信息解耦, 块因果 DiT, 流匹配先验, 非自回归生成
+**关键词**: 连续潜空间扩散语言模型, 分层信息解耦, 块因果 DiT, 流匹配先验, 非自回归生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/)  
 
 ## 一句话总结
 Cola DLM 用块因果 DiT 生成连续潜变量，再由因果 Text VAE 的解码器生成文本，在约 2B 参数规模的训练算力对比中取得最高的终点八任务平均分。

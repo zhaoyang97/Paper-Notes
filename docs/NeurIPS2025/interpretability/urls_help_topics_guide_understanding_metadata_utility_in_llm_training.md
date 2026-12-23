@@ -14,13 +14,17 @@ tags:
   - "LLM training efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URLs Help, Topics Guide: Understanding Metadata Utility in LLM Training
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16570](https://arxiv.org/abs/2505.16570)  
 **代码**: 有（见论文链接）  
 **领域**: 可解释性  
-**关键词**: metadata conditioning, URL context, context-aware pretraining, classifier-free guidance, controllable generation, LLM training efficiency
+**关键词**: metadata conditioning, URL context, context-aware pretraining, classifier-free guidance, controllable generation, LLM training efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/](https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/)  
 
 ## 一句话总结
 系统评估了三类元数据（URL、质量分数、主题/格式域信息）作为预训练上下文的效果：发现只有 URL 能加速训练（100B token 用 60B 即达到相同下游性能），且仅在长 prompt（5-shot）下有效；质量分数和主题域信息不加速训练但可用于 classifier-free guidance 实现可控生成。

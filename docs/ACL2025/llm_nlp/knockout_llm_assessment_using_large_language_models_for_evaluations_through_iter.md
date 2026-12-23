@@ -13,13 +13,17 @@ tags:
   - "scoring accuracy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knockout LLM Assessment: Using Large Language Models for Evaluations through Iterative Pairwise Comparisons
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03785](https://arxiv.org/abs/2506.03785)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: LLM-as-a-Judge, pairwise comparison, knockout tournament, evaluation, scoring accuracy
+**关键词**: LLM-as-a-Judge, pairwise comparison, knockout tournament, evaluation, scoring accuracy  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/](https://papernotes.org/ACL2025/llm_nlp/knockout_llm_assessment_using_large_language_models_for_evaluations_through_iter/)  
 
 ## 一句话总结
 

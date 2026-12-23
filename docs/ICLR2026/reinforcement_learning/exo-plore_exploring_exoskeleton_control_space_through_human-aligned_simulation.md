@@ -12,6 +12,9 @@ tags:
   - "surrogate optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exo-Plore: Exploring Exoskeleton Control Space through Human-Aligned Simulation
 
 **会议**: ICLR2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [项目页](https://daebangstn.github.io/exo-plore/)  
 **领域**: 强化学习  
 **关键词**: exoskeleton optimization, neuromechanical simulation, deep reinforcement learning, human-in-the-loop, surrogate optimization  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/](https://papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/)  
 
 ## 一句话总结
 

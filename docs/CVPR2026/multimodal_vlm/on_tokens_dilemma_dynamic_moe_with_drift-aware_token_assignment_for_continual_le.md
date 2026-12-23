@@ -13,13 +13,17 @@ tags:
   - "Token分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27481](https://arxiv.org/abs/2603.27481)  
 **代码**: [https://zhaoc5.github.io/DyMoE](https://zhaoc5.github.io/DyMoE)  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 持续学习, 混合专家, 路由漂移, 大视觉语言模型, Token分配
+**关键词**: 持续学习, 混合专家, 路由漂移, 大视觉语言模型, Token分配  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/](https://papernotes.org/CVPR2026/multimodal_vlm/on_tokens_dilemma_dynamic_moe_with_drift-aware_token_assignment_for_continual_le/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "结构感知特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Feature Mining and Keypoint Mixup Padding for Category-Agnostic Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21140](https://arxiv.org/abs/2503.21140)  
 **代码**: [https://github.com/chenbys/FMMP](https://github.com/chenbys/FMMP)  
 **领域**: 人体/物体姿态估计  
-**关键词**: 类别无关姿态估计, 可变形注意力, 关键点混合填充, 少样本学习, 结构感知特征
+**关键词**: 类别无关姿态估计, 可变形注意力, 关键点混合填充, 少样本学习, 结构感知特征  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/](https://papernotes.org/CVPR2025/human_understanding/recurrent_feature_mining_and_keypoint_mixup_padding_for_category-agnostic_pose_e/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "驾驶场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Physics-Informed Spatial Intelligence with Human Priors: An Autonomous Driving Perspective
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21160](https://arxiv.org/abs/2510.21160)  
 **代码**: [项目主页](https://guanlinwu123.github.io/sigbench)  
 **领域**: 自动驾驶 / 空间智能  
-**关键词**: 空间智能网格, 视觉空间推理, 人类先验, 多模态大模型, 驾驶场景理解
+**关键词**: 空间智能网格, 视觉空间推理, 人类先验, 多模态大模型, 驾驶场景理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_physics-informed_spatial_intelligence_with_human_priors_an_autonomous_dr/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "多器官生物标记"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Marrying Generative Model of Healthcare Events with Digital Twin of Social Determinants of Health for Disease Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09771](https://arxiv.org/abs/2605.09771)  
 **代码**: 无  
 **领域**: 医学图像 / 生成模型 / 数字孪生 / 疾病预测  
-**关键词**: digital twin, ICD 自回归, latent diffusion, SPD 流形, Cholesky 分解, 多器官生物标记
+**关键词**: digital twin, ICD 自回归, latent diffusion, SPD 流形, Cholesky 分解, 多器官生物标记  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/](https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/)  
 
 ## 一句话总结
 本文提出 DiffDT：用一个条件 Latent Diffusion 框架把电子病历（ICD-coded 事件序列）与多器官生物标记数字孪生（脑/心/肝/肾的影像衍生表格特征与脑功能连接 SPD 矩阵）连起来，关键创新是一个基于 Cholesky 分解的 SPD-VQVAE 把 $\mathcal{O}(N^3)$ 的 SPD 流形扩散降到流形保形且高效的潜空间，再让 AR 模型借“生成数字孪生 → 预测下一个 ICD”这条中介路径完成多通路疾病推理；在 UKB 上对 1944 类疾病的下一次预测 AUC 提到 0.91，刷新 SOTA。

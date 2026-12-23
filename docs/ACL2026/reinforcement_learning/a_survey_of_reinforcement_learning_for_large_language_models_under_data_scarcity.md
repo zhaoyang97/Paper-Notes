@@ -12,13 +12,17 @@ tags:
   - "综述"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Reinforcement Learning for Large Language Models under Data Scarcity: Challenges and Solutions
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17312](https://arxiv.org/abs/2604.17312)  
 **代码**: [https://github.com/YuZhiyin/Data-Efficient-RL](https://github.com/YuZhiyin/Data-Efficient-RL)  
 **领域**: 强化学习 / LLM训练  
-**关键词**: 强化学习, 数据稀缺, LLM后训练, 数据效率, 综述
+**关键词**: 强化学习, 数据稀缺, LLM后训练, 数据效率, 综述  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/](https://papernotes.org/ACL2026/reinforcement_learning/a_survey_of_reinforcement_learning_for_large_language_models_under_data_scarcity/)  
 
 ## 一句话总结
 

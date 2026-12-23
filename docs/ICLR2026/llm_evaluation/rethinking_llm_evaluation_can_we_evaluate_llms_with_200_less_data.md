@@ -13,13 +13,17 @@ tags:
   - "冗余分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Evaluation: Can We Evaluate LLMs with 200× Less Data?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lZlZjSxdio](https://openreview.net/forum?id=lZlZjSxdio)  
 **代码**: https://github.com/gszfwsb/EssenceBench  
 **领域**: LLM效率 / 评测压缩  
-**关键词**: 基准压缩, 子集选择, 排名保持, 遗传算法, 冗余分析
+**关键词**: 基准压缩, 子集选择, 排名保持, 遗传算法, 冗余分析  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/)  
 
 ## 一句话总结
 针对"评测一个 benchmark 太贵、且要在大量模型上反复跑"的痛点，本文把基准压缩重新表述为"保住榜单整体排名"的子集优化问题，提出 EssenceBench——用文本+排名双重冗余过滤、遗传算法配固定代理预测器搜索子集、再用归因引导精修三步流水线，在 HellaSwag（1 万样本）上只用 50 条样本就把 95% 的模型排名误差控制在 5% 以内，实现 200× 压缩。

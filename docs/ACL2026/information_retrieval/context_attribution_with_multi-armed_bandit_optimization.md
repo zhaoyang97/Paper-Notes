@@ -13,13 +13,17 @@ tags:
   - "查询效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Attribution with Multi-Armed Bandit Optimization
 
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2506.19977](https://arxiv.org/abs/2506.19977)  
 **代码**: [https://github.com/pd90506/camab](https://github.com/pd90506/camab)  
 **领域**: 信息检索 / 可解释性  
-**关键词**: 上下文归因, 多臂赌博机, Thompson采样, 检索增强生成, 查询效率
+**关键词**: 上下文归因, 多臂赌博机, Thompson采样, 检索增强生成, 查询效率  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/](https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/)  
 
 ## 一句话总结
 

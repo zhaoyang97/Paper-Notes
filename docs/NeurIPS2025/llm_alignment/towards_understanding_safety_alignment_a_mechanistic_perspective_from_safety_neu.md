@@ -13,13 +13,17 @@ tags:
   - "alignment tax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Safety Alignment: A Mechanistic Perspective from Safety Neurons
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.14144](https://arxiv.org/abs/2406.14144)  
 **代码**: [THU-KEG/SafetyNeuron](https://github.com/THU-KEG/SafetyNeuron)  
 **领域**: LLM对齐  
-**关键词**: safety alignment, mechanistic interpretability, safety neurons, activation patching, alignment tax
+**关键词**: safety alignment, mechanistic interpretability, safety neurons, activation patching, alignment tax  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/](https://papernotes.org/NeurIPS2025/llm_alignment/towards_understanding_safety_alignment_a_mechanistic_perspective_from_safety_neu/)  
 
 ## 一句话总结
 

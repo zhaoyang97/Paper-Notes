@@ -13,13 +13,17 @@ tags:
   - "MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLoE: Expert Consistency Learning for Missing Modality Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.09316](https://arxiv.org/abs/2603.09316)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: missing modality, multimodal segmentation, expert consistency, brain tumor, MRI
+**关键词**: missing modality, multimodal segmentation, expert consistency, brain tumor, MRI  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/](https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/)  
 
 ## 一句话总结
 提出 CLoE 框架，将缺失模态分割的鲁棒性问题重新定义为决策层专家一致性控制问题，通过全局模态专家一致性(MEC)和区域专家一致性(REC)双分支约束减少专家漂移，并用轻量门控网络将一致性分数转化为可靠性权重指导特征融合，在 BraTS 2020 和 MSD Prostate 上超越 SOTA。

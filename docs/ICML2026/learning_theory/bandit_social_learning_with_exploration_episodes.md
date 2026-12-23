@@ -13,13 +13,17 @@ tags:
   - "贝叶斯遗憾"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit Social Learning with Exploration Episodes
 
 **会议**: ICML2026  
 **arXiv**: [2602.05835](https://arxiv.org/abs/2602.05835)  
 **代码**: 无（纯理论）  
 **领域**: 学习理论 / 多臂老虎机 / 社会学习  
-**关键词**: 社会学习, 多臂老虎机, 贪心算法, 探索失败, 贝叶斯遗憾
+**关键词**: 社会学习, 多臂老虎机, 贪心算法, 探索失败, 贝叶斯遗憾  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/](https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/)  
 
 ## 一句话总结
 本文研究"每个自私 agent 控制一小段连续决策（episode）"的老虎机式社会学习动态，证明即便 agent 在自己的 episode 内会自发探索，**聚合层面的探索仍会失败**——对任意 episode 长度 $m\geq 2$、任意聚合效用函数 $f$（sum/max/min 等），学习失败都以正概率发生，导致贝叶斯遗憾随时间**线性增长**。

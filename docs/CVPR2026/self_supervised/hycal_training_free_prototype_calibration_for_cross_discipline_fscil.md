@@ -13,13 +13,17 @@ tags:
   - "域引力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.15678](https://arxiv.org/abs/2604.15678)  
 **代码**: 无  
 **领域**: 自监督  
-**关键词**: 持续学习, 少样本增量学习, 跨域适应, 原型校准, 域引力
+**关键词**: 持续学习, 少样本增量学习, 跨域适应, 原型校准, 域引力  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/](https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/)  
 
 ## 一句话总结
 本文识别了异质域持续学习中的"域引力"（Domain Gravity）偏差——数据丰富或低熵域在共享嵌入空间中产生不成比例的影响，并提出 HyCal，一种无训练方法，通过融合余弦相似度和马氏距离进行原型校准，在跨学科不平衡少样本增量学习中实现稳健分类。

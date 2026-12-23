@@ -13,13 +13,17 @@ tags:
   - "统一模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PosterOmni_Generalized_Artistic_Poster_Creation_via_Task_Distillation_and_Unified_CVPR_2026_paper.html)  
 **代码**: 项目页 https://ephemeral182.github.io/PosterOmni/  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 图像到海报生成、任务蒸馏、奖励反馈、扩散强化学习、统一模型
+**关键词**: 图像到海报生成、任务蒸馏、奖励反馈、扩散强化学习、统一模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/](https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/)  
 
 ## 一句话总结
 PosterOmni 把"图生海报"拆成局部编辑（扩展/填充/缩放/身份保持）与全局创作（版式迁移/风格迁移）两类共六个任务，先训局部与全局两个专家、再用任务蒸馏把它们融进单一学生模型，最后用统一奖励模型 + DiffusionNFT 强化学习对齐审美与指令，单模型在自建 PosterOmni-Bench 上超过所有开源编辑模型、逼近甚至超过 Seedream-4.0 等闭源商业系统。

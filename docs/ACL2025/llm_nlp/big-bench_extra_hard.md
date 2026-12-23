@@ -13,13 +13,17 @@ tags:
   - "推理能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIG-Bench Extra Hard
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19187](https://arxiv.org/abs/2502.19187)  
 **代码**: [github.com/google-deepmind/bbeh](https://github.com/google-deepmind/bbeh)  
 **领域**: 其他  
-**关键词**: LLM评测, 通用推理, BIG-Bench, 基准饱和, 推理能力
+**关键词**: LLM评测, 通用推理, BIG-Bench, 基准饱和, 推理能力  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/](https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/)  
 
 ## 一句话总结
 

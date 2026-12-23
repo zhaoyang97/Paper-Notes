@@ -13,13 +13,17 @@ tags:
   - "语义补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Decomposition and Semantic Completion for Few-shot Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Bayesian_Decomposition_and_Semantic_Completion_for_Few-shot_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 小样本语义分割  
-**关键词**: 小样本语义分割, 贝叶斯分解, SAM, 类别无关定位, 语义补全
+**关键词**: 小样本语义分割, 贝叶斯分解, SAM, 类别无关定位, 语义补全  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/](https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/)  
 
 ## 一句话总结
 把小样本语义分割（FSS）按贝叶斯公式拆成「先验 + 似然 + 类一致性」三个轻量概率项，用 SAM 出结构化候选区、用一个二分类小网络（CALM）同时估似然与一致性、再用注意力补全模块（SCM）把碎片候选拼成完整 mask，在 PASCAL-5$^i$ / COCO-20$^i$ 上做到 SOTA 且高效。

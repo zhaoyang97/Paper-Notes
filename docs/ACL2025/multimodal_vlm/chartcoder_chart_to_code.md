@@ -13,6 +13,9 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartCoder: Advancing Multimodal Large Language Model for Chart-to-Code Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/thunlp/ChartCoder](https://github.com/thunlp/ChartCoder)  
 **领域**: 多模态VLM  
 **关键词**: 图表理解, 代码生成, Chart-to-Code, Code LLM, 合成数据  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/](https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/)  
 
 ## 一句话总结
 提出首个专用chart-to-code MLLM（ChartCoder），以Code LLM为语言骨干+160K大规模图表-代码数据集+Snippet-of-Thought逐步推理方法，7B模型在三个基准上超越所有开源MLLM，接近GPT-4o水平。

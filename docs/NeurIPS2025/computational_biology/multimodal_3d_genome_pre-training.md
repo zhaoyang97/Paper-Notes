@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal 3D Genome Pre-training
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.09060](https://arxiv.org/abs/2504.09060)  
 **代码**: [github.com/myang998/MIX-HIC](https://github.com/myang998/MIX-HIC)  
 **领域**: 计算生物  
-**关键词**: 3D基因组, Hi-C, 表观基因组, 多模态预训练, 基础模型
+**关键词**: 3D基因组, Hi-C, 表观基因组, 多模态预训练, 基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/](https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/)  
 
 ## 一句话总结
 提出MIX-HIC——首个面向3D基因组的多模态基础模型，通过跨模态交互块和跨模态映射块融合Hi-C接触图和表观基因组信号，在超过127万对样本上预训练，在Hi-C预测、染色质环检测和CAGE-seq表达预测三个下游任务上全面超越SOTA。

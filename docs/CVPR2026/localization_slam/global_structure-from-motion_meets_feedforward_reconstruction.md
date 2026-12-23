@@ -13,13 +13,17 @@ tags:
   - "相机位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Structure-from-Motion Meets Feedforward Reconstruction
 
 **会议**: CVPR2026  
 **arXiv**: [2605.26103](https://arxiv.org/abs/2605.26103)  
 **代码**: https://github.com/colmap/gluemap (有)  
 **领域**: 几何匹配与定位  
-**关键词**: Structure-from-Motion, 前馈重建, 全局运动平均, 束调整, 相机位姿估计
+**关键词**: Structure-from-Motion, 前馈重建, 全局运动平均, 束调整, 相机位姿估计  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/](https://papernotes.org/CVPR2026/localization_slam/global_structure-from-motion_meets_feedforward_reconstruction/)  
 
 ## 一句话总结
 GLUEMAP 把经典全局 SfM 的可扩展性/全局一致性和前馈多视图重建网络（π³）的局部鲁棒性拼在一起：用稀疏视图图限制前馈网络只做局部推理、用全局运动平均把上万张局部重建拼成全局解、再用"虚拟轨迹"增强束调整，在 5 个差异极大的数据集上同时超过纯经典和纯前馈方法，并能扩展到数万张图像、跑在单张 RTX 4090 上。

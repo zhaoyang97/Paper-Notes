@@ -13,13 +13,17 @@ tags:
   - "continual learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less, but Better: Efficient Multilingual Expansion for LLMs via Layer-wise Mixture-of-Experts
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22582](https://arxiv.org/abs/2505.22582)  
 **代码**: [https://github.com/XZhang00/LayerMoE](https://github.com/XZhang00/LayerMoE)  
 **领域**: 多语言翻译  
-**关键词**: multilingual expansion, MoE, layer-wise expert allocation, catastrophic forgetting, continual learning
+**关键词**: multilingual expansion, MoE, layer-wise expert allocation, catastrophic forgetting, continual learning  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/](https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/)  
 
 ## 一句话总结
 分析 LLM 不同层间的跨语言表征相似度，提出 LayerMoE 按层分配不同数量的新语言专家（高相似层少分配、低相似层多分配），用 60% 更少的专家参数超越 SOTA，并通过在高相似层添加路由分类器进一步缓解灾难性遗忘。

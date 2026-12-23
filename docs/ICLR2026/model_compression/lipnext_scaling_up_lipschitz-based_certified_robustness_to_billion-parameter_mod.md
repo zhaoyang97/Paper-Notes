@@ -13,13 +13,17 @@ tags:
   - "空间位移模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LipNeXt: Scaling up Lipschitz-based Certified Robustness to Billion-parameter Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.18513](https://arxiv.org/abs/2601.18513)  
 **代码**: 无  
 **领域**: 其他 / 对抗鲁棒性  
-**关键词**: Lipschitz约束, 认证鲁棒性, 正交矩阵, 流形优化, 空间位移模块
+**关键词**: Lipschitz约束, 认证鲁棒性, 正交矩阵, 流形优化, 空间位移模块  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/](https://papernotes.org/ICLR2026/model_compression/lipnext_scaling_up_lipschitz-based_certified_robustness_to_billion-parameter_mod/)  
 
 ## 一句话总结
 

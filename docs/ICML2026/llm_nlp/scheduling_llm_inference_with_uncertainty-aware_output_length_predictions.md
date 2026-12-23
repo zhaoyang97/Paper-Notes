@@ -13,13 +13,17 @@ tags:
   - "CVaR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions
 
 **会议**: ICML 2026  
 **arXiv**: [2604.00499](https://arxiv.org/abs/2604.00499)  
 **代码**: https://github.com/Hyzheng-code/TIE  
 **领域**: LLM 效率 / 推理调度  
-**关键词**: SJF 调度, 输出长度预测, 重尾分布, log-t 分布, CVaR
+**关键词**: SJF 调度, 输出长度预测, 重尾分布, log-t 分布, CVaR  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/](https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/)  
 
 ## 一句话总结
 本文把 LLM 推理调度中"预测单一输出长度"的点估计换成 log-t 分布拟合，并用一个加上 CVaR 尾部惩罚的期望（Tail Inflated Expectation, TIE）替代 SJF 中的输出长度作为优先级，在 LMSYS-Chat-1M 上把在线每 token 延迟相比最强 baseline LTR 再降 $2.31\times$，离线 SDG 吞吐量提升 $1.42\times$。

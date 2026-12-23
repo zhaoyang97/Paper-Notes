@@ -13,13 +13,17 @@ tags:
   - "形状真实性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Realistic and Consistent Orbital Video Generation via 3D Foundation Priors
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.12309](https://arxiv.org/abs/2604.12309)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 轨道视频生成, 3D先验, 视频扩散, 多视图一致性, 形状真实性
+**关键词**: 轨道视频生成, 3D先验, 视频扩散, 多视图一致性, 形状真实性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/](https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "2D卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multivariate Time Series Forecasting with Global Temporal Retrieval
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.10847](https://arxiv.org/abs/2602.10847)  
 **代码**: [https://github.com/macovaseas/GTR](https://github.com/macovaseas/GTR)  
 **领域**: 视频理解 / 时间序列预测  
-**关键词**: 时间序列预测, 全局周期性, 检索增强, 即插即用模块, 2D卷积
+**关键词**: 时间序列预测, 全局周期性, 检索增强, 即插即用模块, 2D卷积  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/](https://papernotes.org/ICLR2026/model_compression/enhancing_multivariate_time_series_forecasting_with_global_temporal_retrieval/)  
 
 ## 一句话总结
 

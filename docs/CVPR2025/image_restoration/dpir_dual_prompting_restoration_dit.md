@@ -13,13 +13,17 @@ tags:
   - "SD3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPIR: Dual Prompting Image Restoration with Diffusion Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.17825](https://arxiv.org/abs/2504.17825)  
 **代码**: 无  
 **领域**: 图像修复  
-**关键词**: 图像修复, 扩散Transformer, 双提示, 视觉提示, SD3
+**关键词**: 图像修复, 扩散Transformer, 双提示, 视觉提示, SD3  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/](https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/)  
 
 ## 一句话总结
 

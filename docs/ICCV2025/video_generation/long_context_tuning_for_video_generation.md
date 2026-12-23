@@ -13,13 +13,17 @@ tags:
   - "因果注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Context Tuning for Video Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.10589](https://arxiv.org/abs/2503.10589)  
 **代码**: 无（项目页面可用）  
 **领域**: 视频生成  
-**关键词**: 场景级视频生成, 多镜头一致性, 长上下文微调, 异步时间步, 因果注意力
+**关键词**: 场景级视频生成, 多镜头一致性, 长上下文微调, 异步时间步, 因果注意力  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/](https://papernotes.org/ICCV2025/video_generation/long_context_tuning_for_video_generation/)  
 
 ## 一句话总结
 本文提出Long Context Tuning（LCT），将预训练单镜头视频扩散模型的上下文窗口扩展到场景级别，通过交错3D位置嵌入和异步噪声策略实现跨镜头视觉/时序一致性，无需额外参数即支持联合和自回归多镜头生成，并展现出组合生成等涌现能力。

@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlugTrack: Multi-Perceptive Motion Analysis for Adaptive Fusion in Multi-Object Tracking
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13105](https://arxiv.org/abs/2511.13105)  
 **代码**: [https://github.com/VisualScienceLab-KHU/PlugTrack](https://github.com/VisualScienceLab-KHU/PlugTrack)  
 **领域**: 视频理解  
-**关键词**: 多目标跟踪, 卡尔曼滤波, 自适应融合, 运动预测, 即插即用
+**关键词**: 多目标跟踪, 卡尔曼滤波, 自适应融合, 运动预测, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/](https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/)  
 
 ## 一句话总结
 

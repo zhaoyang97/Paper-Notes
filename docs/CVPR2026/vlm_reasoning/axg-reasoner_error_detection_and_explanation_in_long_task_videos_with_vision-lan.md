@@ -13,6 +13,9 @@ tags:
   - "子动作图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AXG-Reasoner: Error Detection and Explanation in Long Task Videos with Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/robert80203/AXG-Reasoner  
 **领域**: 多模态VLM / 视频理解  
 **关键词**: 错误推理, 长任务视频, 视觉语言模型, 时序动作分割, 子动作图  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/](https://papernotes.org/CVPR2026/vlm_reasoning/axg-reasoner_error_detection_and_explanation_in_long_task_videos_with_vision-lan/)  
 
 ## 一句话总结
 针对"长任务视频里检测并解释用户操作错误"这一问题，本文用冻结 VLM + 自动构建的「动作执行图（AXG）」+ 时序动作分割，把每个动作段拆成细粒度子动作、只在子动作关键帧上查询 VLM，从而让模型聚焦于稀疏的时空错误线索，在 EgoPER 和 CaptainCook4D 上的错误解释和错误检测均显著超过 VLM 基线并达到 SOTA。

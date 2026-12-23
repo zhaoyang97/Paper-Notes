@@ -13,13 +13,17 @@ tags:
   - "Symbolic Reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Self-Consistency Improve the Recall of Encyclopedic Knowledge?
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19395](https://arxiv.org/abs/2604.19395)  
 **代码**: 暂无（论文未释出）  
 **领域**: LLM 推理 / 知识召回 / 评测  
-**关键词**: Self-Consistency, Chain-of-Thought, MMLU Split, Knowledge Recall, Symbolic Reasoning
+**关键词**: Self-Consistency, Chain-of-Thought, MMLU Split, Knowledge Recall, Symbolic Reasoning  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/](https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/)  
 
 ## 一句话总结
 作者对 MMLU 按学科应用 Sprague 等的 "=="-启发式把 57 个 subject 拆成 **符号推理** 与 **知识召回** 两个子集（约 1:2），实证证明 self-consistency (SC) 不仅在符号推理上有效——这是 CoT 已经擅长的领域——**在知识召回上也能持续增益**（n=20 时 +2.48），把 GPT-4o 的 MMLU 整体准确率推到 88.93%，并用"多数答案占比"作为置信度信号 (Pearson ρ ≈ 0.42) 给出机制解释。

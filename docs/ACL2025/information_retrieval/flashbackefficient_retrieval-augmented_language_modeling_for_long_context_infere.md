@@ -13,13 +13,17 @@ tags:
   - "上下文模式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashBack: Efficient Retrieval-Augmented Language Modeling for Fast Inference
 
 **会议**: ACL 2025  
 **arXiv**: [2405.04065](https://arxiv.org/abs/2405.04065)  
 **代码**: [https://github.com/BIT-NLP-GROUP/FlashBack](https://github.com/BIT-NLP-GROUP/FlashBack)  
 **领域**: 信息检索  
-**关键词**: 检索增强生成, KV Cache, 推理加速, LoRA, 上下文模式
+**关键词**: 检索增强生成, KV Cache, 推理加速, LoRA, 上下文模式  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/](https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/)  
 
 ## 一句话总结
 针对检索增强语言模型(RALM)中因检索内容前置(prepending)导致 KV cache 反复重算的推理效率问题，提出 FlashBack，将检索内容后置(appending)以保留输入的 KV cache，并用 Marking Token + LoRA 微调适配新的上下文模式，在 Llama 2-7B 上实现最高 4 倍推理加速且 perplexity 持平。

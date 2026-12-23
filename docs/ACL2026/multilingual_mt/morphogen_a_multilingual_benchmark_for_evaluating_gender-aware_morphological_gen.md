@@ -13,13 +13,17 @@ tags:
   - "性别偏差评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MORPHOGEN: A Multilingual Benchmark for Evaluating Gender-Aware Morphological Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18914](https://arxiv.org/abs/2604.18914)  
 **代码**: [GitHub](https://github.com/) (Code + Dataset 链接已提供)  
 **领域**: 多语言翻译  
-**关键词**: 性别感知形态生成, 多语言基准, 法语阿拉伯语印地语, LLM形态推理, 性别偏差评估
+**关键词**: 性别感知形态生成, 多语言基准, 法语阿拉伯语印地语, LLM形态推理, 性别偏差评估  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/](https://papernotes.org/ACL2026/multilingual_mt/morphogen_a_multilingual_benchmark_for_evaluating_gender-aware_morphological_gen/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "记忆引导操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Memory for Out-of-Vision Manipulation in Vision-Language-Action
 
 **会议**: ICML 2026  
 **arXiv**: [2605.22283](https://arxiv.org/abs/2605.22283)  
 **代码**: 待发布  
 **领域**: 机器人  
-**关键词**: VLA、空间记忆、视野外操作、可动头部相机、记忆引导操控
+**关键词**: VLA、空间记忆、视野外操作、可动头部相机、记忆引导操控  
+**网页版**: [https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/](https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/)  
 
 ## 一句话总结
 SOMA 给 VLA 装上由可动头部相机扫描构建、可在线增量更新、可被指令检索的持久化空间-语义记忆，使机器人能稳定操控当前视野之外的物体，在 5 个真实 OOV 抓取任务上把首次注视时间、头部搜索路径、抓取次数都压缩 40-60%。

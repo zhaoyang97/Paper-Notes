@@ -13,13 +13,17 @@ tags:
   - "领域对齐基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2303.05978](https://arxiv.org/abs/2303.05978)  
 **论文**: [https://arxiv.org/abs/2303.05978](https://arxiv.org/abs/2303.05978)  
 **领域**: 学习理论  
-**关键词**: 格罗莫夫-瓦瑟斯坦距离, 连续最优传输, 神经最优传输, 极小极大优化, 领域对齐基准
+**关键词**: 格罗莫夫-瓦瑟斯坦距离, 连续最优传输, 神经最优传输, 极小极大优化, 领域对齐基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/](https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/)  
 
 ## 一句话总结
 本文系统揭示了现有声称求解连续格罗莫夫-瓦瑟斯坦（GW）最优传输的方法严重依赖离散技术和数据显式相关性的致命缺陷，证明其在统计独立的真实数据下近乎完全失效，并提出了首个基于对偶极小极大化、完全摆脱离散近似的可扩展连续神经求解器 NeuralGW。

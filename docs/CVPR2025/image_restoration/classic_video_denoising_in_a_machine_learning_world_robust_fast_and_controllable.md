@@ -13,13 +13,17 @@ tags:
   - "fast inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classic Video Denoising in a Machine Learning World: Robust, Fast, and Controllable
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.03136](https://arxiv.org/abs/2504.03136)  
 **代码**: 无  
 **领域**: 图像修复  
-**关键词**: video denoising, classic methods, ML integration, controllable, fast inference
+**关键词**: video denoising, classic methods, ML integration, controllable, fast inference  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/](https://papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/)  
 
 ## 一句话总结
 重新审视经典视频去噪方法并与现代ML工具结合，实现鲁棒、快速且噪声级别可控的视频去噪

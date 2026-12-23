@@ -12,13 +12,17 @@ tags:
   - "半监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Pseudo-Label Learning in Semantic Segmentation: An Encoding Perspective
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.06870](https://arxiv.org/abs/2512.06870)  
 **代码**: [https://github.com/Woof6/ECOCSeg](https://github.com/Woof6/ECOCSeg)  
 **领域**: 分割  
-**关键词**: 伪标签学习, 语义分割, 纠错输出码, 无监督域适应, 半监督学习
+**关键词**: 伪标签学习, 语义分割, 纠错输出码, 无监督域适应, 半监督学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/](https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/)  
 
 ## 一句话总结
 

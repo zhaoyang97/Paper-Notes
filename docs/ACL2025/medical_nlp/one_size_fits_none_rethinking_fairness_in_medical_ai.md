@@ -13,13 +13,17 @@ tags:
   - "临床决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Size Fits None: Rethinking Fairness in Medical AI
 
 **会议**: ACL 2025  
 **arXiv**: [2506.14400](https://arxiv.org/abs/2506.14400)  
 **代码**: 无  
 **领域**: 医学NLP  
-**关键词**: 公平性, 子群体分析, 医学ML, 多模态, 临床决策
+**关键词**: 公平性, 子群体分析, 医学ML, 多模态, 临床决策  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/](https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/)  
 
 ## 一句话总结
 本文在三个多模态医学预测任务（ICU死亡率、移植物失败、急诊分诊）上进行子群体性能分析，揭示聚合指标掩盖的群体间性能差异，主张将公平性与透明度紧密结合，通过常规化的子群体报告推动负责任的医学AI部署。

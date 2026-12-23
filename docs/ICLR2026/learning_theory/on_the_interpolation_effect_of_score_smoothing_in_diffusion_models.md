@@ -13,6 +13,9 @@ tags:
   - "去噪动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Interpolation Effect of Score Smoothing in Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/google-research/diffusion-score-smoothing  
 **领域**: 学习理论 / 扩散模型  
 **关键词**: 分数平滑, 扩散模型, 记忆化, 泛化机理, 去噪动力学  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models/)  
 
 ## 一句话总结
 本文用解析推导加上数值实验论证：扩散模型之所以能"创造"训练集里没有的新样本，是因为神经网络在拟合经验分数函数（ESF）时学到了它的一个**平滑版本**，这个平滑直接驱动去噪轨迹生成在训练数据之间做插值的样本，从而避开了精确 ESF 必然导致的记忆化。

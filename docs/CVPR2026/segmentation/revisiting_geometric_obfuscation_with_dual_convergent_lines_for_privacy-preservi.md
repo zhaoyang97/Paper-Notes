@@ -13,13 +13,17 @@ tags:
   - "双汇聚直线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.22310](https://arxiv.org/abs/2604.22310)  
 **代码**: 无  
 **领域**: 隐私保护 / 视觉定位 / 几何混淆  
-**关键词**: 隐私保护图像查询, 视觉定位, 几何混淆, 关键点恢复攻击, 双汇聚直线
+**关键词**: 隐私保护图像查询, 视觉定位, 几何混淆, 关键点恢复攻击, 双汇聚直线  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/](https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/)  
 
 ## 一句话总结
 针对"把关键点替换成随机直线"的几何混淆会被邻域几何恢复攻击破解的问题，本文提出 Dual Convergent Lines（DCL）：把每个关键点提升到一条连向两个固定锚点之一的直线，让攻击者的点恢复优化变成病态问题（要么塌缩到锚点、要么在分界处近平行而高方差发散），在保持与 l6P 求解器兼容、可实时定位的同时，成为目前唯一能抵御该攻击的几何混淆方案。

@@ -13,13 +13,17 @@ tags:
   - "差分感知微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSICCLLM: A Multimodal Large Language Model for Remote Sensing Image Change Captioning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28266](https://arxiv.org/abs/2606.28266)  
 **代码**: [https://github.com/keaill/RSICCLLM](https://github.com/keaill/RSICCLLM) (有)  
 **领域**: 多模态VLM  
-**关键词**: 遥感图像变化描述, 多模态大语言模型, 偏好优化, 指令数据生成, 差分感知微调
+**关键词**: 遥感图像变化描述, 多模态大语言模型, 偏好优化, 指令数据生成, 差分感知微调  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/](https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/)  
 
 ## 一句话总结
 RSICCLLM 是首个面向遥感图像变化描述（RSICC）的大模型后训练框架：先利用二值变化掩码作为几何先验、借助 Qwen-VL-Max 自动生成大规模指令数据集 RSICI，再通过差分感知监督微调（CDC 几何纹理提取 + Hough 投票 + Cross-Attention 融合）显式注入变化表征，最后以双负样本偏好优化（DNPO）精炼输出质量，仅 7B 参数即在全部 8 项指标上超越 Qwen3-VL-235B、InternVL-3.5-241B 等数百 B 级通用模型和 RSICC 专用模型。

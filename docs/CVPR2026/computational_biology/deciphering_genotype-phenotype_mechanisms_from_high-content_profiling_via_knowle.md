@@ -13,13 +13,17 @@ tags:
   - "异质图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deciphering Genotype-Phenotype Mechanisms from High-Content Profiling via Knowledge-Guided Multi-modal Graph Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Deciphering_Genotype-Phenotype_Mechanisms_from_High-Content_Profiling_via_Knowledge-Guided_Multi-modal_Graph_CVPR_2026_paper.html)  
 **代码**: 论文未公开  
 **领域**: 计算生物 / 多模态图学习  
-**关键词**: 基因型-表型, 高内涵成像, 知识图谱, 边中心增强, 异质图神经网络
+**关键词**: 基因型-表型, 高内涵成像, 知识图谱, 边中心增强, 异质图神经网络  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/](https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/)  
 
 ## 一句话总结
 KERNEL 把高内涵细胞形态成像当作"关系证据"而非节点特征，用形态相似度在生物知识图谱上动态增补"伪边"并赋可学习置信度，再用知识引导的异质图学习做基因调控网络（GRN）推断、药物-靶点（DTI）预测和疾病亚型子网络发现，GRN 上 AUPR 最高提升 38.1%。

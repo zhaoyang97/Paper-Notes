@@ -13,13 +13,17 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration
 
 **会议**: ICML2026  
 **arXiv**: [2604.07821](https://arxiv.org/abs/2604.07821)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 多智能体协作, 零成本合作, 指令-效用鸿沟, 因果分解, LLM评测
+**关键词**: 多智能体协作, 零成本合作, 指令-效用鸿沟, 因果分解, LLM评测  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/](https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/)  
 
 ## 一句话总结
 作者搭了一个"帮人零成本、合作是显然最优解"的回合制多智能体环境，发现 8 个主流 LLM 中能力强弱完全预测不了合作度（o3 只达到最优的 17%，更弱的 o3-mini 反而 50%），并用"自动化一侧通信"的因果分解把失败拆成"不愿合作"和"不会执行"两类，再用显式协议、微小分享激励、隐藏对比信息三种低成本干预分别对症下药。

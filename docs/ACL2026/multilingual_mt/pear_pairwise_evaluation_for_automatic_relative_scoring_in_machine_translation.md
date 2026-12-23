@@ -13,13 +13,17 @@ tags:
   - "MBR 解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PEAR: Pairwise Evaluation for Automatic Relative Scoring in Machine Translation
 
 **会议**: ACL2026  
 **arXiv**: [2601.18006](https://arxiv.org/abs/2601.18006)  
 **代码**: https://github.com/prosho-97/pear  
 **领域**: 机器翻译评估 / 质量估计  
-**关键词**: 成对评估、机器翻译、质量估计、MQM、MBR 解码
+**关键词**: 成对评估、机器翻译、质量估计、MQM、MBR 解码  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/](https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/)  
 
 ## 一句话总结
 PEAR 将无参考机器翻译质量估计从“给单个译文打绝对分”改成“直接比较两个候选译文的相对差值”，在 WMT24 MQM 评测中以更小模型超过匹配的单候选 QE 基线和部分大规模指标。

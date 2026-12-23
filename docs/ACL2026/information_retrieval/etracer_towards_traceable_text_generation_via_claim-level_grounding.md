@@ -13,13 +13,17 @@ tags:
   - "引用粒度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # eTracer: Towards Traceable Text Generation via Claim-Level Grounding
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03669](https://arxiv.org/abs/2601.03669)  
 **代码**: https://github.com/chubohao/eTracer  
 **领域**: 文本生成 / 可溯源 / 生物医学 RAG  
-**关键词**: claim-level grounding, RAG 可验证性, 幻觉检测, 生物医学 QA, 引用粒度
+**关键词**: claim-level grounding, RAG 可验证性, 幻觉检测, 生物医学 QA, 引用粒度  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/](https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/)  
 
 ## 一句话总结
 eTracer 把 RAG 响应拆成原子 claim 再去上下文里搜支持/反驳的句级证据，用三步流水线（分解 → 嵌入检索 → 蕴含判定）输出带符号分数矩阵，从而在生物医学场景下既能精确反查每条事实的出处、又能定量评估响应的忠实度。

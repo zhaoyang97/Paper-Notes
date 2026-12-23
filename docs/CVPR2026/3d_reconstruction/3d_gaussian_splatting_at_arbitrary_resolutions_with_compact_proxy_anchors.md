@@ -13,13 +13,17 @@ tags:
   - "FiLM 调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html)  
 **代码**: https://github.com/JungMinKyun/ARCA-GS (有)  
 **领域**: 重建与渲染  
-**关键词**: 3D 高斯泼溅、任意分辨率渲染、抗锯齿、Anchor 压缩、FiLM 调制
+**关键词**: 3D 高斯泼溅、任意分辨率渲染、抗锯齿、Anchor 压缩、FiLM 调制  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/](https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/)  
 
 ## 一句话总结
 本文在 Scaffold-GS 的 anchor 框架上，用 FiLM 把"目标分辨率"注入 anchor 特征、再加一个"像素覆盖门"按采样率动态激活高斯，实现连续任意分辨率下的无锯齿渲染；同时只存约 30% 的 proxy anchor、用残差预测器在线重建其余 leaf anchor，把存储压到 Scaffold-GS 的一半左右而质量不降。

@@ -13,13 +13,17 @@ tags:
   - "拓扑感知注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Adaptive Graph Mixture of Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13062](https://arxiv.org/abs/2511.13062)  
 **代码**: [SAGMM](https://github.com/ast-fri/SAGMM)  
 **领域**: 图学习  
-**关键词**: 图神经网络, 混合专家, 自适应门控, 专家剪枝, 拓扑感知注意力
+**关键词**: 图神经网络, 混合专家, 自适应门控, 专家剪枝, 拓扑感知注意力  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/](https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/)  
 
 ## 一句话总结
 

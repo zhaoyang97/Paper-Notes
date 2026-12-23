@@ -13,6 +13,9 @@ tags:
   - "相关系数优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAL：把回归感知奖励塞进 RL，让 LLM-as-a-Judge 学会"差一分也是差"
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/YasminZhang/REAL (有)  
 **领域**: 强化学习 / LLM 后训练 / LLM 评测  
 **关键词**: LLM-as-a-Judge、回归感知奖励、广义策略梯度、策略相关奖励、相关系数优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/](https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/)  
 
 ## 一句话总结
 针对 LLM 充当评分器（LLM-as-a-Judge）时 RL 用 0/1 二值奖励忽视序数结构的本质缺陷，作者把 RAFT 的"期望值预测 + 平方误差"塞进 RL 目标，因为奖励此时显式依赖策略参数，所以改用广义策略梯度——它干净地拆成"CoT 探索项 + 预测精修项"两部分；在 8B–32B 多基座上相对 SFT/标准 RL 全面胜出，Qwen3-32B 上 Pearson/Spearman 相对 SFT 提 8.4/7.2 点。

@@ -13,13 +13,17 @@ tags:
   - "FLAME参数模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OFER: Occluded Face Expression Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.21629](https://arxiv.org/abs/2410.21629)  
 **代码**: [https://ofer.is.tue.mpg.de/](https://ofer.is.tue.mpg.de/)  
 **领域**: 图像生成  
-**关键词**: 遮挡人脸重建, 扩散模型, 多假设重建, 排序机制, FLAME参数模型
+**关键词**: 遮挡人脸重建, 扩散模型, 多假设重建, 排序机制, FLAME参数模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/](https://papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/)  
 
 ## 一句话总结
 

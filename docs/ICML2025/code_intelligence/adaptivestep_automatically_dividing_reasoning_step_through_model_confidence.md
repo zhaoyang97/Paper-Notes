@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveStep: Automatically Dividing Reasoning Step through Model Confidence
 
 **会议**: ICML 2025  
 **arXiv**: [2502.13943](https://arxiv.org/abs/2502.13943)  
 **代码**: [https://github.com/Lux0926/ASPRM](https://github.com/Lux0926/ASPRM)  
 **领域**: LLM Reasoning / Process Reward Model  
-**关键词**: 过程奖励模型, 推理步骤划分, 模型置信度, Token-level Value-guided Decoding, 数学推理
+**关键词**: 过程奖励模型, 推理步骤划分, 模型置信度, Token-level Value-guided Decoding, 数学推理  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/](https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/)  
 
 ## 一句话总结
 提出基于模型预测置信度自动划分推理步骤的方法 AdaptiveStep，用于训练更精确的 Process Reward Model（ASPRM），在数学推理和代码生成任务上以不到 70% 的数据构建成本超越现有开源 PRM，并能通过 Token 级引导解码进一步提升推理性能。

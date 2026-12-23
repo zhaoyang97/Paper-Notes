@@ -13,13 +13,17 @@ tags:
   - "JSD 视图加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Clustering Number Estimation for Contrastive Multi-View Clustering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Reliable_Clustering_Number_Estimation_for_Contrastive_Multi-View_Clustering_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多视图聚类  
-**关键词**: 对比多视图聚类, 聚类数估计, 强化学习, 表征退化, JSD 视图加权
+**关键词**: 对比多视图聚类, 聚类数估计, 强化学习, 表征退化, JSD 视图加权  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/](https://papernotes.org/CVPR2026/multimodal_vlm/reliable_clustering_number_estimation_for_contrastive_multi-view_clustering/)  
 
 ## 一句话总结
 RCNMC 用一个 JSD 自适应加权的语义感知对比模块缓解低质量视图把高质量视图"拖垮"的表征退化，再把"猜聚类数 K"建模成马尔可夫决策过程、用强化学习在单次训练里自动推断 K，从而在不预设 K、不依赖真值的条件下，在 9 个多视图数据集上达到甚至超过用了真值 K 的对比方法。

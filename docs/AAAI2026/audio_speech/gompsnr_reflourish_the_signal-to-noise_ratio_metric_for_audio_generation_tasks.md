@@ -13,6 +13,9 @@ tags:
   - "neural vocoder"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOMPSNR: Reflourish the Signal-to-Noise Ratio Metric for Audio Generation Tasks
 
 **会议**: AAAI2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [lingling-dai/GOMPSNR](https://github.com/lingling-dai/GOMPSNR)  
 **领域**: 音频语音  
 **关键词**: signal-to-noise ratio, phase derivatives, audio quality metric, loss function, neural vocoder  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/](https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/)  
 
 ## 一句话总结
 通过引入全方位相位导数（omnidirectional phase derivatives）替换瞬时相位来重构 SNR 指标，提出 GOMPSNR 作为更可靠的音频质量评估指标，并衍生出一系列新的损失函数显著提升神经声码器性能。

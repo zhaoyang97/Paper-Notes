@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Multimodal RAG Systems Leak Data? A Comprehensive Evaluation of Membership Inference and Image Caption Retrieval Attacks
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.17644](https://arxiv.org/abs/2601.17644)  
 **代码**: https://github.com/aliwister/mrag-attack-eval  
 **领域**: LLM 安全 / 隐私 / 多模态 RAG  
-**关键词**: Multimodal RAG, Membership Inference Attack, Image Caption Retrieval, Black-box Privacy, VLM
+**关键词**: Multimodal RAG, Membership Inference Attack, Image Caption Retrieval, Black-box Privacy, VLM  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/](https://papernotes.org/ACL2026/llm_safety/do_multimodal_rag_systems_leak_data_a_comprehensive_evaluation_of_membership_inf/)  
 
 ## 一句话总结
 作者首次系统评估了 **图像驱动的多模态 RAG (mRAG)** 系统的隐私泄露风险，证明仅靠最朴素的黑盒文本 prompt + 一张目标图就能在 4 个数据集 × 3 个 VLM 上达到 **MIA F1=0.993** 与 **caption exact-match=0.835**，即便对图像做裁剪/掩盖/旋转/噪声等变换攻击依然有效，并发现 prompt 中"目标图 vs 检索图"的相对位置和 cross-modal rerank 是两个关键缓解杠杆。

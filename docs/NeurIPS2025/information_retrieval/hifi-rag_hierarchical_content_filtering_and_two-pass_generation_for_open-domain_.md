@@ -13,13 +13,17 @@ tags:
   - "Flash-Pro级联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFi-RAG: Hierarchical Content Filtering and Two-Pass Generation for Open-Domain RAG
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.22442](https://arxiv.org/abs/2512.22442)  
 **代码**: 无  
 **领域**: LLM Agent / RAG  
-**关键词**: 检索增强生成, 层级过滤, 两阶段生成, 多LLM策略, Flash-Pro级联
+**关键词**: 检索增强生成, 层级过滤, 两阶段生成, 多LLM策略, Flash-Pro级联  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/](https://papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/)  
 
 ## 一句话总结
 通过分离轻量级 Flash 模型的过滤能力与 Pro 模型的推理能力，构建多阶段管道（查询优化→分层过滤→两阶段生成→引文验证），在 MMU-RAGent 竞赛中实现 SOTA 性能。

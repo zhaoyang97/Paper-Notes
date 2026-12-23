@@ -13,13 +13,17 @@ tags:
   - "CultureBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Culture Fades: Revealing the Cultural Gap in Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Where_Culture_Fades_Revealing_the_Cultural_Gap_in_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 可解释性 / 文本到图像生成 / 文化对齐  
-**关键词**: 文化一致性、神经元可解释性、稀疏自编码器、多语言T2I、CultureBench
+**关键词**: 文化一致性、神经元可解释性、稀疏自编码器、多语言T2I、CultureBench  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/](https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/)  
 
 ## 一句话总结
 作者发现多语言文生图模型在"只给名词"的提示下会产出文化中立或偏英语的图，并通过注意力 + 稀疏自编码器探针证明这是"激活不足"而非"知识缺失"——文化信号其实只集中在文本编码器的少数几层、少数几个神经元里；据此提出免训练放大这些神经元和只微调文化层两种轻量方案，在自建的 15 国基准 CultureBench 上把文化识别准确率（CultureVQA）从 ~22 提到 36.6。

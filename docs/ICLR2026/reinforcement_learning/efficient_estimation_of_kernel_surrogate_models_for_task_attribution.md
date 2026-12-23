@@ -13,13 +13,17 @@ tags:
   - "kernel ridge regression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Estimation of Kernel Surrogate Models for Task Attribution
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03783](https://arxiv.org/abs/2602.03783)  
 **代码**: [https://github.com/VirtuosoResearch/Kernel-surrogate-models](https://github.com/VirtuosoResearch/Kernel-surrogate-models)  
 **领域**: 强化学习  
-**关键词**: task attribution, kernel surrogate model, influence function, data attribution, kernel ridge regression
+**关键词**: task attribution, kernel surrogate model, influence function, data attribution, kernel ridge regression  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/)  
 
 ## 一句话总结
 提出核代理模型（KernelSM）用于任务归因，通过 RBF 核岭回归捕获任务间的非线性交互效应，结合梯度投影的高效估计算法避免重复训练，在数学推理、上下文学习和多目标 RL 等场景下相比线性代理和影响函数基线提升 25% 相关性。

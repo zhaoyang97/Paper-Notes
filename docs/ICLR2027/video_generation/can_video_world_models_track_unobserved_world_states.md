@@ -13,13 +13,17 @@ tags:
   - "测试时训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Video World Models Track Unobserved World States?
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.30692](https://arxiv.org/abs/2608.30692)  
 **OpenReview**: [https://openreview.net/forum?id=10hgMQcDFl](https://openreview.net/forum?id=10hgMQcDFl)  
 **领域**: 视频生成  
-**关键词**: 视频世界模型, 隐状态追踪, 长度外推, 线性注意力, 测试时训练
+**关键词**: 视频世界模型, 隐状态追踪, 长度外推, 线性注意力, 测试时训练  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/](https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/)  
 
 ## 一句话总结
 本文通过将 $S_5$ 群置换问题渲染为动作条件视觉「猜球游戏（Shell Game）」，证明仅靠像素级扩散目标训练的主流视频主干无法外推追踪不可见世界状态，并系统揭示了「可原地覆写状态 + 足够表达力的更新规则」的两种可行机制：负特征值线性注意力（GDN-neg 在 30 步交换上达 95% 准确率）与非线性快权重测试时训练（LaCT8 在 20 步交换上达 98% 准确率）。

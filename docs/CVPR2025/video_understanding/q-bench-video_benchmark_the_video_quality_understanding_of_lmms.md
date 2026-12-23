@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Bench-Video: Benchmark the Video Quality Understanding of LMMs
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.20063](https://arxiv.org/abs/2409.20063)  
 **代码**: [https://github.com/Q-Future/Q-Bench-Video](https://github.com/Q-Future/Q-Bench-Video)  
 **领域**: 视频理解 / 质量评估  
-**关键词**: 视频质量评估, 大模型基准, LMM, AIGC失真, 时序一致性
+**关键词**: 视频质量评估, 大模型基准, LMM, AIGC失真, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/](https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/)  
 
 ## 一句话总结
 

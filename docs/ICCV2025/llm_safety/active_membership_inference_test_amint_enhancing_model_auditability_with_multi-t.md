@@ -13,13 +13,17 @@ tags:
   - "模型透明度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Membership Inference Test (aMINT): Enhancing Model Auditability with Multi-Task Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.07879](https://arxiv.org/abs/2509.07879)  
 **代码**: [GitHub](https://github.com/DanieldeAlcala/Membership-Inference-Test.git)  
 **领域**: 安全  
-**关键词**: 成员推断, 数据审计, 多任务学习, AI可信赖性, 模型透明度
+**关键词**: 成员推断, 数据审计, 多任务学习, AI可信赖性, 模型透明度  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/](https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/)  
 
 ## 一句话总结
 本文提出 Active MINT（aMINT），一种多任务学习框架，在训练审核模型的同时联合训练 MINT 模型，使模型能够以超过 80% 的准确率检测特定数据是否被用于训练，显著优于現有的被动 MINT 和成员推断攻击方法。

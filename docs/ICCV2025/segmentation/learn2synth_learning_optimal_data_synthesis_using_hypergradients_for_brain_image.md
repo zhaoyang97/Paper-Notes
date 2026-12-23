@@ -13,13 +13,17 @@ tags:
   - "领域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn2Synth: Learning Optimal Data Synthesis Using Hypergradients for Brain Image Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.16719](https://arxiv.org/abs/2411.16719)  
 **代码**: [https://github.com/HuXiaoling/Learn2Synth](https://github.com/HuXiaoling/Learn2Synth)  
 **领域**: 图像分割  
-**关键词**: 域随机化, 超梯度, 合成数据增强, 脑图像分割, 领域泛化
+**关键词**: 域随机化, 超梯度, 合成数据增强, 脑图像分割, 领域泛化  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/](https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/)  
 
 ## 一句话总结
 提出Learn2Synth训练框架，通过超梯度（hypergradients）学习最优的合成数据增强参数，使在合成数据上训练的分割网络在真实数据上达到最优精度，兼顾域内高精度和域外强泛化，在脑MRI分割任务中全面超越SynthSeg和监督学习基线。

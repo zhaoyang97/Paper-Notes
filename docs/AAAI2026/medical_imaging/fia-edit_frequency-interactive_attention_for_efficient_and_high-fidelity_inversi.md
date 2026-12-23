@@ -14,13 +14,17 @@ tags:
   - "手术出血分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIA-Edit: Frequency-Interactive Attention for Efficient and High-Fidelity Inversion-Free Text-Guided Image Editing
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12151](https://arxiv.org/abs/2511.12151)  
 **代码**: [kk42yy/FIA-Edit](https://github.com/kk42yy/FIA-Edit)  
 **领域**: 医学图像 / 图像编辑  
-**关键词**: 文本引导图像编辑, 无反转编辑, 频域交互, 扩散 Transformer, 医学数据增强, 手术出血分类
+**关键词**: 文本引导图像编辑, 无反转编辑, 频域交互, 扩散 Transformer, 医学数据增强, 手术出血分类  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/](https://papernotes.org/AAAI2026/medical_imaging/fia-edit_frequency-interactive_attention_for_efficient_and_high-fidelity_inversi/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "图像描述"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVENEA: A Benchmark for Multimodal Retrieval-Augmented Visual Culture Understanding
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.14462](https://arxiv.org/abs/2505.14462)  
 **代码**: [https://jiaangli.github.io/ravenea](https://jiaangli.github.io/ravenea)  
 **领域**: 信息检索  
-**关键词**: 检索增强生成, 文化理解, 多模态基准, 视觉问答, 图像描述
+**关键词**: 检索增强生成, 文化理解, 多模态基准, 视觉问答, 图像描述  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/](https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/)  
 
 ## 一句话总结
 构建首个评估多模态检索增强文化理解的基准 Ravenea，包含 1868 个实例和 11396 篇人工排序的 Wikipedia 文档，覆盖 8 个国家 11 个类别，评估 7 个多模态检索器和 17 个 VLM，发现文化感知的 RAG 可在 cVQA 上平均提升 6%、cIC 上提升 11%。

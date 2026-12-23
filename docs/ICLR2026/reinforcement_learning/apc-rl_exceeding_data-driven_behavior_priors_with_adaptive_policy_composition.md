@@ -14,6 +14,9 @@ tags:
   - "demonstration misalignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APC-RL: Exceeding Data-Driven Behavior Priors with Adaptive Policy Composition
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 模仿学习 / 演示数据  
 **关键词**: 演示数据, 行为先验, Normalizing Flow, 分层强化学习, 策略组合, demonstration misalignment  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/](https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/)  
 
 ## 一句话总结
 APC 用一个"学习无关的仲裁选择器"在多个 Normalizing Flow 数据先验和一个无先验 actor 之间自适应切换，既能在演示对齐时加速学习，又能在演示次优/错位时绕开先验、避免被坏先验拖死，从而"超越"演示数据本身的性能上限。

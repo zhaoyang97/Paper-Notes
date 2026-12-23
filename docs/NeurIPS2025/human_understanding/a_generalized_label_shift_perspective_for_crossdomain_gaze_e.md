@@ -13,6 +13,9 @@ tags:
   - "核嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalized Label Shift Perspective for Cross-Domain Gaze Estimation
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 跨域视线估计, 广义标签偏移, 重要性重加权, 条件分布对齐, 核嵌入  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/](https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/)  
 
 ## 一句话总结
 本文将跨域视线估计(CDGE)问题建模为广义标签偏移(GLS)问题，指出现有域不变表示学习方法在标签偏移存在时理论上不充分，提出基于截断高斯分布的连续重要性重加权和概率感知条件算子差异(PCOD)来联合纠正标签偏移和条件偏移，在多个backbone上平均降低误差12%~27%。

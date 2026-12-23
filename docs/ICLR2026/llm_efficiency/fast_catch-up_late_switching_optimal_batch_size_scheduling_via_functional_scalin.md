@@ -13,13 +13,17 @@ tags:
   - "optimization theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.14208](https://arxiv.org/abs/2602.14208)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: batch size scheduling, scaling laws, LLM pretraining, fast catch-up, optimization theory
+**关键词**: batch size scheduling, scaling laws, LLM pretraining, fast catch-up, optimization theory  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/](https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/)  
 
 ## 一句话总结
 通过 Functional Scaling Law 框架理论推导出 batch size scheduling 的最优策略——对困难任务，最优策略是训练大部分时间用小 batch，仅在最后阶段切换到大 batch（late switching）；并揭示了 fast catch-up 效应——切换后 loss 迅速追上全程大 batch 的轨迹，在 1.1B 参数 1T token 的 LLM 预训练中验证了该原则。

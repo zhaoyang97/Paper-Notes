@@ -13,13 +13,17 @@ tags:
   - "术语一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BabelDOC: Better Layout-Preserving PDF Translation via Intermediate Representation
 
 **会议**: ACL 2026  
 **arXiv**: [2605.10845](https://arxiv.org/abs/2605.10845)  
 **代码**: https://github.com/funstory-ai/BabelDOC  
 **领域**: 多语言机器翻译 / 文档翻译 / Layout-aware NLP  
-**关键词**: PDF 翻译, 中间表示, 自适应排版, 公式占位符, 术语一致性
+**关键词**: PDF 翻译, 中间表示, 自适应排版, 公式占位符, 术语一致性  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/](https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/)  
 
 ## 一句话总结
 本文提出 BabelDOC：一个基于「中间表示（IR）」的版式保持 PDF 翻译系统，把视觉布局和语义内容解耦，让 LLM 翻译、术语提取、跨页上下文、公式占位等 NLP 操作发生在语义层，再用自适应排版引擎重新锚回原版式；在 200 页基准上 BIoU、layout fidelity、术语一致性都超过 PDFMathTranslate 和 DeepL Document Translation。

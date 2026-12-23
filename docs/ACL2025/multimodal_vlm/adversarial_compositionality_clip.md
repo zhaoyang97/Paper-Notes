@@ -13,6 +13,9 @@ tags:
   - "多模态表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Deceive CLIP? Benchmarking Adversarial Compositionality of Pre-trained Multimodal Representation via Text Updates
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://vision.snu.ac.kr/projects/mac](https://vision.snu.ac.kr/projects/mac)  
 **领域**: 多模态VLM  
 **关键词**: 组合性漏洞, 对抗攻击, CLIP, 自训练, 多模态表征  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/](https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/)  
 
 ## 一句话总结
 提出MAC基准和diversity-promoting自训练方法，通过让LLM生成欺骗性文本来系统暴露CLIP等预训练多模态表征的组合性漏洞，在图像/视频/音频三个模态上均显著超越已有方法。

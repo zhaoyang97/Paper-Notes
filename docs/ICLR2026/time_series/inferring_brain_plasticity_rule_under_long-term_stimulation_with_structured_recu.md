@@ -13,6 +13,9 @@ tags:
   - "深脑刺激"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring brain plasticity rule under long-term stimulation with structured recurrent dynamics
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ncclab-sustech/STEER.git  
 **领域**: 时间序列 / 神经动力学  
 **关键词**: 脑可塑性, 长期刺激, recurrent dynamics, 低秩动力系统, 深脑刺激  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/](https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/)  
 
 ## 一句话总结
 

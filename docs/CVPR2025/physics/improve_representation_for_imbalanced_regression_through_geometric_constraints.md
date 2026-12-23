@@ -13,13 +13,17 @@ tags:
   - "代理驱动学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Representation for Imbalanced Regression through Geometric Constraints
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.00876](https://arxiv.org/abs/2503.00876)  
 **代码**: 有  
 **领域**: 表征学习 / 人体理解  
-**关键词**: 不平衡回归, 几何约束, 表征均匀性, 包络损失, 代理驱动学习
+**关键词**: 不平衡回归, 几何约束, 表征均匀性, 包络损失, 代理驱动学习  
+**网页版**: [https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/](https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/)  
 
 ## 一句话总结
 本文首次研究深度不平衡回归（DIR）中的表征空间均匀性问题，提出包络损失（enveloping loss）和同质性损失（homogeneity loss）两种几何约束来确保回归表征在超球面上均匀分布，并设计代理驱动表征学习（SRL）框架将全局几何约束整合到mini-batch训练中，在年龄估计等多个DIR任务上达到SOTA。

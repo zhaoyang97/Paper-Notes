@@ -13,13 +13,17 @@ tags:
   - "SoftAdaLN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HINGE: Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19766](https://arxiv.org/abs/2603.19766)  
 **代码**: [https://github.com/donghaifang/HINGE](https://github.com/donghaifang/HINGE)  
 **领域**: 生物医学图像 / 生成模型  
-**关键词**: 空间转录组学, 单细胞基础模型, 掩码扩散, 组织学条件生成, SoftAdaLN
+**关键词**: 空间转录组学, 单细胞基础模型, 掩码扩散, 组织学条件生成, SoftAdaLN  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/](https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/)  
 
 ## 一句话总结
 提出HINGE框架，首次将预训练的表达空间单细胞基础模型(sc-FM, CellFM)改装为组织学图像条件的空间基因表达生成器，通过恒等初始化的SoftAdaLN调制轻量注入视觉上下文、表达空间掩码扩散过程对齐预训练目标、warm-start课程稳定训练，在三个ST数据集上达SOTA并保持优越的基因共表达一致性。

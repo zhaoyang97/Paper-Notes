@@ -12,13 +12,17 @@ tags:
   - "有限时间分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21468](https://arxiv.org/abs/2510.21468)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 黎曼优化, 非光滑非凸, Goldstein 稳定性, 零阶优化, 有限时间分析
+**关键词**: 黎曼优化, 非光滑非凸, Goldstein 稳定性, 零阶优化, 有限时间分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/](https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/)  
 
 ## 一句话总结
 提出 Riemannian Online to NonConvex (RO2NC) 算法及其零阶版本 ZO-RO2NC，首次为黎曼流形上完全非光滑非凸随机优化建立了 $O(\delta^{-1}\epsilon^{-3})$ 的有限时间样本复杂度保证，匹配欧几里德最优结果。

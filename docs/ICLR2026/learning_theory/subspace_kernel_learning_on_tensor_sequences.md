@@ -15,13 +15,17 @@ tags:
   - "骨架动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subspace Kernel Learning on Tensor Sequences
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kv22NbU2T2](https://openreview.net/forum?id=kv22NbU2T2)  
 **代码**: 无  
 **领域**: 核方法 / 张量学习 / 子空间几何  
-**关键词**: 张量核, Grassmann 流形, Nyström 近似, 不确定性建模, 骨架动作识别
+**关键词**: 张量核, Grassmann 流形, Nyström 近似, 不确定性建模, 骨架动作识别  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/](https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/)  
 
 ## 一句话总结
 本文提出 UKTL（Uncertainty-driven Kernel Tensor Learning），把高阶张量沿各个 mode 展开成子空间、在 Grassmann 流形上构造可学习的"和-积"核来比较张量序列，并用 Nyström 近似 + 软 k-means 动态枢轴让核可扩展、用 mode-wise 不确定性自适应降权噪声维度，端到端训练后在三个骨架动作识别基准上超过图卷积/超图/Transformer 方法。

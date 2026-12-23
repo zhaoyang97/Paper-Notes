@@ -13,13 +13,17 @@ tags:
   - "Think-Twice防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Jailbreak Attack for Image Generation Models via Editing Step by Step
 
 **会议**: ACL 2025  
 **arXiv**: [2410.03869](https://arxiv.org/abs/2410.03869)  
 **代码**: [https://github.com/Jarviswang94/Chain-of-Jailbreak](https://github.com/Jarviswang94/Chain-of-Jailbreak)  
 **领域**: LLM对齐/安全  
-**关键词**: 越狱攻击, 图像生成安全, 逐步编辑, 安全护栏, Think-Twice防御
+**关键词**: 越狱攻击, 图像生成安全, 逐步编辑, 安全护栏, Think-Twice防御  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/](https://papernotes.org/ACL2025/llm_alignment/chain-of-jailbreak_attack_for_image_generation_models_via_editing_step_by_step/)  
 
 ## 一句话总结
 提出 Chain-of-Jailbreak（CoJ）攻击，将无法直接绕过安全护栏的恶意 query 分解为多步编辑子 query（删然后插、插然后删、改然后改回），在 GPT-4V/4o/Gemini 上达到 60%+ 越狱成功率；同时提出 Think-Twice Prompting 防御，拦截 95%+ 的 CoJ 攻击。

@@ -14,13 +14,17 @@ tags:
   - "few-shot"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KAMP: Knowledge-Anchored Multimodal Pretraining Framework for Medical Image Representation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_KAMP_Knowledge-Anchored_Multimodal_Pretraining_Framework_for_Medical_Image_Representation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像 / 多模态 / 表示学习  
-**关键词**: 医学影像预训练, 跨模态对齐, LLM 个性化知识, 语义锚, GRPO, few-shot
+**关键词**: 医学影像预训练, 跨模态对齐, LLM 个性化知识, 语义锚, GRPO, few-shot  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/](https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/)  
 
 ## 一句话总结
 KAMP 用 LLM 生成的「患者个性化诊断知识」作为语义锚，把医学影像和病理、基因组等多模态生物医学信号对齐，并用三阶段训练（对齐 → GRPO 精炼生成器 → 重训对齐）让知识越练越准，在脑、膀胱、肝癌的 few-shot 分类上大多优于单模态/双模态/三模态基线。

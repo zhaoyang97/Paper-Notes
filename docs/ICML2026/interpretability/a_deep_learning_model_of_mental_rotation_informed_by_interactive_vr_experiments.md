@@ -13,6 +13,9 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/rkhz/menrot  
 **领域**: 机器人 / 空间推理 / 认知建模  
 **关键词**: mental rotation、VR 交互、等变表示、神经符号模型、空间推理  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/](https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/)  
 
 ## 一句话总结
 这篇论文用 VR 交互实验约束模型设计，提出一个由 3D 等变空间编码器、神经符号对象编码器和动作决策 MLP 组成的心理旋转模型，在准确率、动作次数和部分反应时趋势上复现了人类 mental rotation 行为。

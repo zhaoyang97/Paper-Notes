@@ -13,6 +13,9 @@ tags:
   - "在线梯度引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ro5UbANNbJ](https://openreview.net/forum?id=ro5UbANNbJ)  
 **代码**: [https://github.com/ZJU-OmniAI/vla-corrector](https://github.com/ZJU-OmniAI/vla-corrector)  
 **领域**: 机器人/具身智能  
-**关键词**: 具身智能、VLA模型、动作块机制、自适应时域、在线梯度引导
+**关键词**: 具身智能、VLA模型、动作块机制、自适应时域、在线梯度引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/](https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/)  
 
 ## 一句话总结
 针对动作块 VLA 模型在开环执行中因盲区累积误差导致任务失败的问题，本文提出无需微调骨干网络的轻量级纠错推理框架 VLA-Corrector，通过隐空间视觉监控器在线检测动态漂移并触发截断，结合在线梯度引导重规划实现自适应动作时域与鲁棒闭环恢复。

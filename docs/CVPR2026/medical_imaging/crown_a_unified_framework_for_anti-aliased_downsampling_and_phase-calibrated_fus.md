@@ -13,13 +13,17 @@ tags:
   - "跳连融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CROWn: 抗混叠下采样与相位校准融合的统一 3D 医学分割框架
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CROWn_A_Unified_Framework_for_Anti-Aliased_Downsampling_and_Phase-Calibrated_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/IMOP-lab/CROWn  
 **领域**: 医学图像  
-**关键词**: 3D 医学分割, 抗混叠下采样, 多相分析, 相位校准, 跳连融合
+**关键词**: 3D 医学分割, 抗混叠下采样, 多相分析, 相位校准, 跳连融合  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/](https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/)  
 
 ## 一句话总结
 CROWn 把采样理论塞进 U 形分割网络最易丢信息的两个环节——下采样和跳连融合：用 µPCAD 在抽取时做"池化查询 × 小波子带值"的协同注意力加显式抗混叠低通，用 OCF 把高分辨率跳连拆成八个相位陪集再做相位注意力 + 边缘门控对齐，在 15 个 CT/MRI/OCT 数据集上 IoU/Dice 全面 SOTA，且参数量只有 23.78M。

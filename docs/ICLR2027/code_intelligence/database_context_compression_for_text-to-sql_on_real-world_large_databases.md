@@ -13,13 +13,17 @@ tags:
   - "支持度-增益分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Database Context Compression for Text-to-SQL on Real-World Large Databases
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.28601](https://arxiv.org/abs/2606.28601)  
 **代码**: [https://github.com/MrBlankness/SchemaCompression](https://github.com/MrBlankness/SchemaCompression)  
 **领域**: 代码智能  
-**关键词**: Text-to-SQL, 数据库上下文压缩, 模式链接, 大规模数据库, 支持度-增益分解
+**关键词**: Text-to-SQL, 数据库上下文压缩, 模式链接, 大规模数据库, 支持度-增益分解  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/](https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/)  
 
 ## 一句话总结
 本文提出面向真实大规模企业数据库的上下文压缩中间件 DbCC，基于统一的支持度-增益组件分解原理（SGCF）对数据库模式、列语义与外部文档进行两阶段重写，在 Spider 2.0-Snow 大型数据库上将输入 token 从 2.6M 压缩至 34.7K，并将模式链接严格召回率从 0% 提升至 56.5%–63.1%。

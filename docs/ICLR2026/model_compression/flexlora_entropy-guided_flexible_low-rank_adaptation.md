@@ -13,6 +13,9 @@ tags:
   - "秩剪枝与扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 参数高效微调 / 模型压缩  
 **关键词**: LoRA, 动态秩分配, 谱熵, 参数高效微调, 秩剪枝与扩展  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/](https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/)  
 
 ## 一句话总结
 FlexLoRA 用「谱能量熵」在**矩阵级别**度量每个 LoRA 低秩更新的重要性，在全局秩预算下既能**剪掉冗余秩**又能给关键层**扩展新秩**，并用「零影响初始化」保证扩容时训练稳定，从而比固定秩 LoRA 和单向剪枝的 AdaLoRA 更充分地利用参数预算。

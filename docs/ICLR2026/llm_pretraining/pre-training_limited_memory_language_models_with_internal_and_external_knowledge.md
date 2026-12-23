@@ -12,13 +12,17 @@ tags:
   - "参数效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training Limited Memory Language Models with Internal and External Knowledge
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cvztBvlglK](https://openreview.net/forum?id=cvztBvlglK)  
 **代码**: https://github.com/kilian-group/LMLM  
 **领域**: LLM预训练 / 外部知识库 / 参数高效 / 机器遗忘  
-**关键词**: 知识外置, 预训练, 查询掩码, 机器遗忘, 参数效率
+**关键词**: 知识外置, 预训练, 查询掩码, 机器遗忘, 参数效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/)  
 
 ## 一句话总结
 LMLM（Limited Memory Language Model）在**预训练阶段**就把实体级事实查询调用插进语料、并把检索回来的事实值从损失里 mask 掉，逼模型学会「该查就查」而不是死记硬背，结果 382M 的小模型在事实精度上能逼近 LLaMA2-7B，还能靠改数据库一键遗忘。

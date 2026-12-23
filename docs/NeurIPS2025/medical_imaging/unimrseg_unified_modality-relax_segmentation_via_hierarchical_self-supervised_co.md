@@ -13,13 +13,17 @@ tags:
   - "统一参数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMRSeg: Unified Modality-Relax Segmentation via Hierarchical Self-Supervised Compensation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16170](https://arxiv.org/abs/2509.16170)  
 **代码**: [GitHub](https://github.com/Xiaoqi-Zhao-DLUT/UniMRSeg)  
 **领域**: 医学图像 / 多模态分割  
-**关键词**: 缺失模态分割, 自监督补偿, 对比学习, 反向注意力适配器, 统一参数
+**关键词**: 缺失模态分割, 自监督补偿, 对比学习, 反向注意力适配器, 统一参数  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/](https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/)  
 
 ## 一句话总结
 

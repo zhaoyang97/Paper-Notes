@@ -13,13 +13,17 @@ tags:
   - "子空间投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reasoning-Preserving Unlearning in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Reasoning-Preserving_Unlearning_in_Multimodal_Large_Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 机器遗忘 / AI安全  
-**关键词**: 机器遗忘, 推理多模态大模型, 激活转向, 推理泄漏, 子空间投影
+**关键词**: 机器遗忘, 推理多模态大模型, 激活转向, 推理泄漏, 子空间投影  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 针对"会思考"的多模态大模型，提出基准 RMLLMU-Bench 专门衡量**推理链里的信息泄漏**与**推理能力保留**，并给出一个免训练、推理时介入的框架 R-MUSE——通过子空间引导 + 自适应转向，在遗忘目标答案和中间推理痕迹的同时尽量不破坏通用推理。

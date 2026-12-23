@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scCBGM: Interpretable Single-Cell Counterfactual Editing
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07760](https://arxiv.org/abs/2606.07760)  
 **代码**: 无（论文未提供开源链接）  
 **领域**: 计算生物学 / 单细胞 / 反事实生成  
-**关键词**: 单细胞, 概念瓶颈, 反事实编辑, 流匹配, 可解释性
+**关键词**: 单细胞, 概念瓶颈, 反事实编辑, 流匹配, 可解释性  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/](https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/)  
 
 ## 一句话总结
 本文提出单细胞概念瓶颈生成模型 scCBGM，把"概念瓶颈"架构搬到单细胞 RNA 测序数据上，通过解码器跳连和交叉协方差解耦惩罚，实现对单个细胞做"如果改变某个生物概念会怎样"的可解释、可控反事实编辑，并能挂到流匹配模型上提升生成质量。

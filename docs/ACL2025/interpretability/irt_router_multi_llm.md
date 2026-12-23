@@ -13,13 +13,17 @@ tags:
   - "cost optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory
 
 **会议**: ACL 2025  
 **arXiv**: [2506.01048](https://arxiv.org/abs/2506.01048)  
 **代码**: [https://github.com/Mercidaiha/IRT-Router](https://github.com/Mercidaiha/IRT-Router)  
 **领域**: 可解释性  
-**关键词**: LLM routing, item response theory, multi-model selection, interpretability, cost optimization
+**关键词**: LLM routing, item response theory, multi-model selection, interpretability, cost optimization  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/](https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/)  
 
 ## 一句话总结
 IRT-Router 借鉴心理测量学的项目反应理论（IRT），将 LLM 视为"考生"、query 视为"考题"，学习多维能力向量和难度/区分度参数实现可解释的多 LLM 路由，在 OOD 场景下达 87%+ 准确率且成本仅为 GPT-4o 的 1/30。

@@ -13,6 +13,9 @@ tags:
   - "LLM评测可信性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Data Contamination from Reinforcement Learning Post-training for Large Language Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/yongding-tao/RL-Data-Contamination  
 **领域**: LLM评测 / 数据污染检测 / RL后训练  
 **关键词**: 数据污染检测, 会员推断攻击, RL后训练, 熵坍缩, LLM评测可信性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/)  
 
 ## 一句话总结
 这篇论文首次系统研究 LLM 在 RL 后训练阶段的 benchmark 数据污染检测问题，提出 Self-Critique 用两次生成的 token 级熵轨迹相似度捕捉被污染样本上的策略路径依赖，并构建 RL-MIA benchmark 证明传统基于似然的检测器在这一阶段接近随机猜测，而该方法能稳定提高 AUC。

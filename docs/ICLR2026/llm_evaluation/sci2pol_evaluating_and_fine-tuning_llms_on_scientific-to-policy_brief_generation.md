@@ -13,13 +13,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sci2Pol：评测与微调 LLM 的「科学→政策简报」生成能力
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S6gJESWNSX](https://openreview.net/forum?id=S6gJESWNSX)  
 **代码**: https://github.com/WeiminWu2000/Sci2Pol  
 **领域**: NLP理解 / LLM评测 / 数据集与基准  
-**关键词**: 政策简报生成, 评测基准, 训练语料, LLM-as-a-judge, 监督微调
+**关键词**: 政策简报生成, 评测基准, 训练语料, LLM-as-a-judge, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/](https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/)  
 
 ## 一句话总结
 本文提出首个面向「从科学论文生成政策简报（policy brief）」任务的评测基准 **Sci2Pol-Bench**（基于五阶段写作流程分解出 18 个任务）和训练语料 **Sci2Pol-Corpus**（从 560 万份政策文档中筛出 639 对高质量「论文–简报」配对），并指出 BERTScore/ROUGE 无法衡量简报质量、改用对齐专家判断的 LLM 评测指标；在语料上微调后，Gemma-3-27B 反超了规模大得多的 GPT-4o 与 DeepSeek-V3（671B）。

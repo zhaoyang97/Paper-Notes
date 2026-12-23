@@ -15,6 +15,9 @@ tags:
   - "一比特反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Contextual Online Bilateral Trade
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未开源（纯理论）  
 **领域**: learning theory  
 **关键词**: 在线学习, 双边交易, 上下文老虎机, 非参数, Lipschitz, 遗憾界, 一比特反馈  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/](https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/)  
 
 ## 一句话总结
 在买卖双方估值是上下文的任意 Lipschitz 函数、且只能看到"交易是否成交"这一个比特反馈、还必须强预算平衡的最苛刻设定下，给出一个基于层级树划分的定价算法，达到 $\tilde{O}(T^{(d-1)/d})$ 的遗憾界，并配上匹配下界证明其最优。

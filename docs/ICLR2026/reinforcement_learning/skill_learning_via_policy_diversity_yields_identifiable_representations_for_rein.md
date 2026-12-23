@@ -13,13 +13,17 @@ tags:
   - "自监督RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill Learning via Policy Diversity Yields Identifiable Representations for Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xsPWWSod4M](https://openreview.net/forum?id=xsPWWSod4M)  
 **代码**: https://github.com/bmucsanyi/identifiable-misl  
 **领域**: 强化学习 / 表示学习 / 可识别性理论  
-**关键词**: 互信息技能学习, 可识别性, 非线性ICA, 对比后继特征, 自监督RL
+**关键词**: 互信息技能学习, 可识别性, 非线性ICA, 对比后继特征, 自监督RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/](https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/)  
 
 ## 一句话总结
 本文用非线性 ICA 的可识别性理论解释了「互信息技能学习（MISL）」为什么有效：以 Contrastive Successor Features（CSF）为代表，证明只要技能足够多样、critic 用内积参数化，学到的特征就能把环境的真实状态恢复到「一个线性变换之内」——这是 RL 表示学习的第一个可识别性保证，并据此解释了内积参数化、互信息形式选择、最大熵正则等设计的优劣。

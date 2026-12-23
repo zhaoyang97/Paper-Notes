@@ -13,6 +13,9 @@ tags:
   - "连续生物测量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F$^2$-Assist: Multi-Phase Fetal Growth Forecast and Report Generation from Ultrasound Examination
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（数据集 GrowthFetus 暂未放出）  
 **领域**: 医学图像  
 **关键词**: 胎儿超声、纵向生长预测、报告生成、多模态LLM、连续生物测量  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/](https://papernotes.org/CVPR2026/medical_imaging/f2-assist_multi-phase_fetal_growth_forecast_and_report_generation_from_ultrasoun/)  
 
 ## 一句话总结
 F$^2$-Assist 把多次产检的多器官超声图像 + 连续生物测量值（HC/AC/BPD/FL）一起喂进一个统一的多模态 LLM，用「跨期器官对齐 + 历史感知时序编码 + 生长参数适配器」三个模块预测**下一期**的胎儿生长参数并同时生成超声报告，在数值预测上把 R² 从之前 SOTA 的 0.59 提到 0.78。

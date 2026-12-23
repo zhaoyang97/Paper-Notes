@@ -13,13 +13,17 @@ tags:
   - "条件独立采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Salience of Low-Probability Tokens for AI-Generated Text Detection: A Multiscale Uncertainty Perspective
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02158](https://arxiv.org/abs/2606.02158)  
 **代码**: https://github.com/guoyikai2000/Uncertainty-AIGT  
 **领域**: AIGC 检测 / 统计式 AI 文本检测 / 零样本检测  
-**关键词**: AIGT 检测, 低概率 token, Rényi 熵, 多尺度不确定性, 条件独立采样
+**关键词**: AIGT 检测, 低概率 token, Rényi 熵, 多尺度不确定性, 条件独立采样  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/](https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/)  
 
 ## 一句话总结
 针对零样本 AI 生成文本检测里"高频 boilerplate 稀释信号"和"单点概率脆弱"两大痼疾，作者提出 Uncertainty / Uncertainty++ 检测器：只在每段文本底部 $\rho$ 分位的低概率 token 上聚合 log-prob，并叠加同一组位置上的 Rényi 熵作为分布形状信号，再在 12 个生成器、7 个数据集上把平均 AUROC 从 Lastde 的 86.49 推到 88.74，且在改写 / 改解码这类扰动下显著更稳。

@@ -13,13 +13,17 @@ tags:
   - "算法追索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.04855](https://arxiv.org/abs/2510.04855)  
 **代码**: 无（使用 CARLA 库）  
 **领域**: 可解释AI / 因果推断  
-**关键词**: 反事实解释, 变分自编码器, 高斯混合, 鲁棒性, 算法追索
+**关键词**: 反事实解释, 变分自编码器, 高斯混合, 鲁棒性, 算法追索  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/](https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/)  
 
 ## 一句话总结
 提出 L-GMVAE（标签条件高斯混合 VAE）和 LAPACE 算法，通过在潜空间中学习每个类别的多个高斯聚类中心，然后从输入潜表征到目标类别中心进行线性插值，生成路径式反事实解释，同时保证有效性、似合性、多样性和对输入扰动的完美鲁棒性。

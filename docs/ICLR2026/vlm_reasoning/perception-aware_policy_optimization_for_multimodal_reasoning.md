@@ -13,13 +13,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perception-Aware Policy Optimization for Multimodal Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=izbBqTL8vb](https://openreview.net/forum?id=izbBqTL8vb)  
 **代码**: 待确认  
 **领域**: 多模态VLM / LLM推理 / 强化学习  
-**关键词**: 多模态推理, RLVR, GRPO, 隐式感知损失, 训练稳定性
+**关键词**: 多模态推理, RLVR, GRPO, 隐式感知损失, 训练稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/)  
 
 ## 一句话总结
 针对多模态 RLVR 中 67% 的错误其实源于"看不准图"这一被忽视的瓶颈，本文提出 PAPO，在 GRPO/DAPO 的优化目标里加一项"原图 vs 遮挡图"之间的隐式感知 KL 损失（外加双熵正则防崩溃），不需要任何额外标注/奖励模型/教师模型，就在 8 个多模态推理基准上带来 4.4%–17.5% 的整体提升、感知错误下降 30.5%。

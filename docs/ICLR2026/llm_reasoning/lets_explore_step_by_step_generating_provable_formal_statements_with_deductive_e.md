@@ -13,13 +13,17 @@ tags:
   - "数据蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let's Explore Step by Step: Generating Provable Formal Statements with Deductive Exploration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Njrkeo3DiJ](https://openreview.net/forum?id=Njrkeo3DiJ)  
 **代码**: https://github.com/Purewhite2019/dexploration_main  
 **领域**: LLM推理 / 形式化定理证明 / 数学问题合成  
-**关键词**: 形式化证明, Lean 4, 问题合成, 演绎探索, 数据蒸馏
+**关键词**: 形式化证明, Lean 4, 问题合成, 演绎探索, 数据蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/](https://papernotes.org/ICLR2026/llm_reasoning/lets_explore_step_by_step_generating_provable_formal_statements_with_deductive_e/)  
 
 ## 一句话总结
 本文提出 DExploration，把数学问题合成从"一次性生成"改成"在 Lean 4 里一步步演绎探索"，用三个原子动作（引入变量/假设、演绎新事实、提交结论）边走边验证，从而生成天然可证、覆盖广、难度高的形式化命题；并用 Exploratory Transformation 把已有证明数据蒸馏成探索轨迹来训练智能体，最终把成功率从 40.70% 提到 54.52%，token 成本降 83%。

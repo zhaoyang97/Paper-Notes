@@ -13,13 +13,17 @@ tags:
   - "点互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangForce: Bayesian Decomposition of Vision-Language-Action Models via Latent Action Queries
 
 **会议**: ICML 2026  
 **arXiv**: [2601.15197](https://arxiv.org/abs/2601.15197)  
 **代码**: 论文末尾标注 "Code and videos are available"，实际仓库未给出 URL  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: VLA、视觉捷径、贝叶斯分解、潜动作查询、点互信息
+**关键词**: VLA、视觉捷径、贝叶斯分解、潜动作查询、点互信息  
+**网页版**: [https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/](https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/)  
 
 ## 一句话总结
 LangForce 把 VLA 策略写成 $\pi(a\mid v,\ell)=p(\ell\mid a,v)\,p(a\mid v)/p(\ell\mid v)$ 这一贝叶斯分解，引入可学习的 Latent Action Queries 在同一套 VLM 权重上同时跑"只看视觉"和"视觉+语言"双分支，并通过最大化动作与指令的对数似然比来直接惩罚"视觉捷径"，在 SimplerEnv 上相对 QwenGR00T 基线提升 11.3 个绝对点。

@@ -14,13 +14,17 @@ tags:
   - "self-distillation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision
 
 **会议**: AAAI2026  
 **arXiv**: [2511.07062](https://arxiv.org/abs/2511.07062)  
 **代码**: 待确认  
 **领域**: 自监督  
-**关键词**: urban computing, region representation, cross-modal pre-training, CLIP, noise suppression, self-distillation
+**关键词**: urban computing, region representation, cross-modal pre-training, CLIP, noise suppression, self-distillation  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/](https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/)  
 
 ## 一句话总结
 提出 UrbanLN 框架，通过长文本感知的位置编码插值策略和数据-模型双层噪声抑制机制，改善基于 LLM 生成描述的城市区域表征学习。

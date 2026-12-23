@@ -13,13 +13,17 @@ tags:
   - "自校准训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.03820](https://arxiv.org/abs/2605.03820)  
 **代码**: https://github.com/XunCHN/CPSC (有)  
 **领域**: 多模态VLM  
-**关键词**: 多模态学习, 共形预测, 模态不平衡, 噪声鲁棒, 自校准训练
+**关键词**: 多模态学习, 共形预测, 模态不平衡, 噪声鲁棒, 自校准训练  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_learning_on_low-quality_data_with_conformal_predictive_self-calibrati/)  
 
 ## 一句话总结
 本文提出 CPSC（Conformal Predictive Self-Calibration），把模态不平衡和噪声污染这两个看似独立的"低质量数据"问题归因于同一个根源——模型对各模态/各样本可靠性的预测不确定性，并用共形预测（CP）在训练过程中实时生成可靠性分数，同时在**特征层**（挑出可靠特征分量重组）和**梯度层**（按样本可靠性重加权梯度）做自校准，在 6 个数据集的不平衡与噪声设置下都刷新了 SOTA。

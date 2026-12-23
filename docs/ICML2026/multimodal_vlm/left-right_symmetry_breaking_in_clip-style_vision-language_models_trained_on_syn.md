@@ -13,13 +13,17 @@ tags:
   - "位置嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Left-Right Symmetry Breaking in CLIP-style Vision-Language Models Trained on Synthetic Spatial-Relation Data
 
 **会议**: ICML 2026  
 **arXiv**: [2601.12809](https://arxiv.org/abs/2601.12809)  
 **代码**: 无（基于 OpenAI CLIP 与 Sea-Snell/grokking 公开代码修改）  
 **领域**: 多模态VLM  
-**关键词**: CLIP, 空间推理, 机制可解释性, 注意力分解, 位置嵌入
+**关键词**: CLIP, 空间推理, 机制可解释性, 注意力分解, 位置嵌入  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/](https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/)  
 
 ## 一句话总结
 作者用一个 1D 合成 image-text 测试床端到端训练 CLIP-style Transformer，发现这类模型能学到"左/右"关系并泛化到未见物体对，机制是**位置嵌入与 token 嵌入的交叉项 $EW_{QK}P^T$ 在 vision encoder 注意力 logit 中诱导出一条水平梯度**，打破左右对称；消融该项后左右判别准确率掉到随机水平。

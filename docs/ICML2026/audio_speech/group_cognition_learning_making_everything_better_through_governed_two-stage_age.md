@@ -13,13 +13,17 @@ tags:
   - "路由审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Cognition Learning: Making Everything Better Through Governed Two-Stage Agents Collaboration
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00370](https://arxiv.org/abs/2605.00370)  
 **代码**: 无  
 **领域**: 多模态情感分析 / 意图识别  
-**关键词**: 多模态融合, 模态主导, 虚假耦合, 边际增益门控, 路由审计
+**关键词**: 多模态融合, 模态主导, 虚假耦合, 边际增益门控, 路由审计  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/](https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/)  
 
 ## 一句话总结
 针对集中式多模态融合带来的"模态主导"和"虚假模态耦合"两个痼疾，GCL 把多模态学习重写为**两阶段四 agent 的协议化协作**：第一阶段由 Routing/Auditing agent 用边际预测增益逐样本决定哪些跨模态交流被允许，第二阶段由 Public-Factor/Aggregation agent 把共享语义与私有特化解耦后再聚合，在 MOSI/MOSEI/MIntRec 上拿到 SOTA。

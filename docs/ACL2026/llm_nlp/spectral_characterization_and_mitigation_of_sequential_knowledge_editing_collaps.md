@@ -13,13 +13,17 @@ tags:
   - "REVIVE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Characterization and Mitigation of Sequential Knowledge Editing Collapse
 
 **会议**: ACL2026  
 **arXiv**: [2601.11042](https://arxiv.org/abs/2601.11042)  
 **代码**: 无公开代码  
 **领域**: LLM 其他  
-**关键词**: 顺序知识编辑、谱分析、奇异子空间、模型崩溃、REVIVE
+**关键词**: 顺序知识编辑、谱分析、奇异子空间、模型崩溃、REVIVE  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/](https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/)  
 
 ## 一句话总结
 论文从 SVD 谱结构解释顺序知识编辑为何会让 LLM 一般能力崩溃，并提出 REVIVE，在原始权重的奇异向量基中滤除会干扰 dominant singular subspace 的更新分量，使 MEMIT、RECT、AlphaEdit 等编辑器在 10,000 到 20,000 次连续编辑下同时保持编辑成功率和通用能力。

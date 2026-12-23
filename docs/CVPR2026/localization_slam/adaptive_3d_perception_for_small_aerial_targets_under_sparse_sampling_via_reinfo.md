@@ -13,13 +13,17 @@ tags:
   - "闭环感知控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: LiDAR小目标感知, 反无人机, 强化学习自适应, 时序离散度, 闭环感知控制
+**关键词**: LiDAR小目标感知, 反无人机, 强化学习自适应, 时序离散度, 闭环感知控制  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/](https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/)  
 
 ## 一句话总结
 针对远距 LiDAR 下小型空中目标（鸟、无人机）点云极度稀疏且随运动剧烈抖动的问题，A3PRL 用一个轻量 5 维强化学习策略，根据无标签的稀疏度/接受率/轨迹连续性统计量，在线联合调节体素分辨率、检测阈值和关联门限，把"固定参数感知流水线"改造成"闭环自适应感知-控制系统"，在 MMAUD 跨场景测试上把 3D 定位误差降低约 19%。

@@ -13,13 +13,17 @@ tags:
   - "Lipschitz 平滑性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-aware and Context-guided Group Sampling for Active Probabilistic Subsampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GMxQHTyO2T](https://openreview.net/forum?id=GMxQHTyO2T)  
 **代码**: https://github.com/B9Kang/PGADPS  
 **领域**: 医学图像 / 压缩感知 / 主动采样  
-**关键词**: 概率子采样, 主动采样, MRI 加速, Gumbel-top-k, Lipschitz 平滑性
+**关键词**: 概率子采样, 主动采样, MRI 加速, Gumbel-top-k, Lipschitz 平滑性  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/](https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/)  
 
 ## 一句话总结
 在 Active Deep Probabilistic Subsampling（A-DPS）基础上，先用训练集学到的固定先验掩码采一批样本、再用 DPS-top-k 的分组主动采样按每个输入的上下文补采，配合 Lipschitz 理论证明分组采样让优化更平滑，在 MNIST/CIFAR-10 分类、fastMRI 重建、AeroRIT 高光谱分割上全面超过 A-DPS、DPS 等采样方法。

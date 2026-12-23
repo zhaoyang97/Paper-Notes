@@ -13,13 +13,17 @@ tags:
   - "few-step generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Stochastic Coefficients for Accelerating Diffusion Sampling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23285](https://arxiv.org/abs/2510.23285)  
 **代码**: [GitHub](https://github.com/WLU-wry02/AdaSDE)  
 **领域**: 扩散模型 / 采样加速  
-**关键词**: diffusion sampling, SDE solver, ODE solver, adaptive noise injection, few-step generation
+**关键词**: diffusion sampling, SDE solver, ODE solver, adaptive noise injection, few-step generation  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/](https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/)  
 
 ## 一句话总结
 通过理论分析 ODE 和 SDE 求解器的互补弱点（ODE 积累不可消除的梯度误差，SDE 在少步时离散化误差放大），提出 AdaSDE——在每个去噪步引入可学习随机系数 $\gamma_i$ 控制噪声注入强度，通过轻量蒸馏优化，在 5 NFE 下实现 CIFAR-10 FID 4.18、FFHQ FID 8.05 的 SOTA。

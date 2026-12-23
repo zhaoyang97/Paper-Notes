@@ -13,13 +13,17 @@ tags:
   - "VLM 解码加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of Low-Precision Vision-Language Models
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: https://github.com/SAI-Lab-NYU/WSVD (有)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 低秩分解, SVD, 加权微调, 量化感知训练, VLM 解码加速
+**关键词**: 低秩分解, SVD, 加权微调, 量化感知训练, VLM 解码加速  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/](https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/)  
 
 ## 一句话总结
 WSVD 把传统对整张 K/V 投影矩阵做的 SVD 改成"逐注意力头"做、再用 Fisher 重要度加权微调补回精度、最后叠加 W8A8 量化，并写了一个把低秩重建直接融进 Flash Decoding 的 Triton 算子，让视觉语言模型（VLM）在解码阶段相对 Flash Decoding 拿到 1.8× 以上的真实加速、几乎不掉点。

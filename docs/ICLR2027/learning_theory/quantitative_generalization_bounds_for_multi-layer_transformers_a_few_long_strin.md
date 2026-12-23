@@ -13,13 +13,17 @@ tags:
   - "Token 预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.35715](https://arxiv.org/abs/2610.35715)  
 **OpenReview**: [https://openreview.net/forum?id=qtothsftO6](https://openreview.net/forum?id=qtothsftO6)  
 **领域**: 学习理论  
-**关键词**: 长度泛化, 统计泛化界, 固定精度 Transformer, 偏序自动机, Token 预算分配
+**关键词**: 长度泛化, 统计泛化界, 固定精度 Transformer, 偏序自动机, Token 预算分配  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/](https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/)  
 
 ## 一句话总结
 本文针对多层固定精度 Transformer 首次建立了联合刻画样本数 $N$ 与训练长度 $K$ 的定量泛化界，证明在固定 Token 预算下适当拉长训练序列（至 $K \sim |\Sigma|C$）可比堆叠短样本带来指数级更高的样本效率。

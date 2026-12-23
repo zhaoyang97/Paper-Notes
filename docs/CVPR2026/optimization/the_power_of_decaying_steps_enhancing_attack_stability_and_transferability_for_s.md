@@ -13,6 +13,9 @@ tags:
   - "convergence guarantee"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Power of Decaying Steps: Enhancing Attack Stability and Transferability for Sign-based Optimizers
 
 **会议**: CVPR 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Wei Tao, Yang Dai, Jincai Huang, Qing Tao (国防科技大学, 军事科学院, 合肥工业大学)
 **代码**: [AndssY/MDCS_attack](https://github.com/AndssY/MDCS_attack)  
 **领域**: 优化  
-**关键词**: adversarial attack, transferability, sign-based optimizer, step-size scheduling, convergence guarantee
+**关键词**: adversarial attack, transferability, sign-based optimizer, step-size scheduling, convergence guarantee  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/](https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/)  
 
 ## 一句话总结
 

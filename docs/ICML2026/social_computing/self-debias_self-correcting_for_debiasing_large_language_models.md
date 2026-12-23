@@ -13,13 +13,17 @@ tags:
   - "在线自我改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Debias: Self-correcting for Debiasing Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2604.08243](https://arxiv.org/abs/2604.08243)  
 **代码**: 无  
 **领域**: 对齐RLHF / LLM 推理  
-**关键词**: 社会偏见缓解、链式推理、轨迹级 DPO、Jain 公平指数、在线自我改进
+**关键词**: 社会偏见缓解、链式推理、轨迹级 DPO、Jain 公平指数、在线自我改进  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/](https://papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/)  
 
 ## 一句话总结
 Self-Debias 把 LLM 的去偏问题重塑为「在自回归推理链上对概率质量做公平资源分配」：用轨迹级后缀边际作为资源单位，套 Jain 公平指数防止资源在易样本上塌缩，再配 cold-start SFT 与基于一致性过滤的在线自训练，仅用 20k 标注种子就让 Qwen3-8B 在 8 个 fairness/utility 基准上的平均分从 77.5 拉到 81.7，并把基础模型「自我纠错越纠越歪」的塌缩翻转成稳定 +0.4。

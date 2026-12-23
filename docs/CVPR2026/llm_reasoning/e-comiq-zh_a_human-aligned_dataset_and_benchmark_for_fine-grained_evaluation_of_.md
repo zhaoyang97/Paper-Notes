@@ -13,13 +13,17 @@ tags:
   - "中文文本质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21698](https://arxiv.org/abs/2602.21698)  
 **代码**: [GitHub](https://github.com/4mm7/E-comIQ-ZH)  
 **领域**: Image Quality Assessment / E-commerce AI  
-**关键词**: 电商海报评估, 图像质量评价, Chain-of-Thought, 多维度评分, 中文文本质量
+**关键词**: 电商海报评估, 图像质量评价, Chain-of-Thought, 多维度评分, 中文文本质量  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/](https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/)  
 
 ## 一句话总结
 构建首个面向中文电商海报的多维度质量评估框架 E-comIQ-ZH，包含18K专家标注数据集（含CoT推理链）、专用评估模型 E-comIQ-M（SFT+GRPO训练）和标准化基准 E-comIQ-Bench。

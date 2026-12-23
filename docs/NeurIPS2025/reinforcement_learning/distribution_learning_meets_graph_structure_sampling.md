@@ -13,13 +13,17 @@ tags:
   - "弦图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Learning Meets Graph Structure Sampling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.07914](https://arxiv.org/abs/2405.07914)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 贝叶斯网络, 分布学习, 图结构采样, 在线学习, 弦图
+**关键词**: 贝叶斯网络, 分布学习, 图结构采样, 在线学习, 弦图  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/](https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/)  
 
 ## 一句话总结
 本文建立了高维概率图模型 PAC 学习与图结构高效计数/采样之间的新联系，利用在线学习框架（EWA/RWM）将指数级专家集合的维护问题转化为 DAG 结构的加权采样问题，首次给出了弦图骨架贝叶斯网络的高效 agnostic 学习算法，并将树结构分布的样本复杂度从 O(nk³/ε) 改进到最优的 O(nk²/ε)。

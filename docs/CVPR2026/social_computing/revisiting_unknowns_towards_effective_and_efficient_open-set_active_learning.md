@@ -13,13 +13,17 @@ tags:
   - "detector-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Unknowns: Towards Effective and Efficient Open-Set Active Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.07898](https://arxiv.org/abs/2603.07898)  
 **代码**: [github.com/chenchenzong/E2OAL](https://github.com/chenchenzong/E2OAL)  
 **领域**: 社会计算  
-**关键词**: open-set active learning, Dirichlet calibration, unknown class exploitation, adaptive querying, detector-free
+**关键词**: open-set active learning, Dirichlet calibration, unknown class exploitation, adaptive querying, detector-free  
+**网页版**: [https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/](https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/)  
 
 ## 一句话总结
 

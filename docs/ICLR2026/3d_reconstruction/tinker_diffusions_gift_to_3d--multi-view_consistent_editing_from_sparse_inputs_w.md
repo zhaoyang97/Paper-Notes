@@ -13,13 +13,17 @@ tags:
   - "场景补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TINKER: Diffusion's Gift to 3D--Multi-View Consistent Editing From Sparse Inputs without Per-Scene Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j7Vt2lp2jX](https://openreview.net/forum?id=j7Vt2lp2jX)  
 **代码**: 将在录用后公开  
 **领域**: 重建与渲染  
-**关键词**: 多视角一致编辑, 3DGS编辑, 扩散模型, 稀疏视角, 场景补全
+**关键词**: 多视角一致编辑, 3DGS编辑, 扩散模型, 稀疏视角, 场景补全  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/](https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/)  
 
 ## 一句话总结
 TINKER 把大规模 2D 图像编辑模型和视频扩散模型改造成面向 3D 的多视角一致编辑流水线，只用一张或少量已编辑参考图就能生成密集一致视角，并在无需逐场景优化编辑模型的情况下完成高质量 3DGS 编辑。

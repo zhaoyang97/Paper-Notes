@@ -13,13 +13,17 @@ tags:
   - "向量量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Subspace Compression for Communication-Efficient Pipeline Parallelism
 
 **会议**: ICML2026  
 **arXiv**: [2606.05484](https://arxiv.org/abs/2606.05484)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 分布式训练  
-**关键词**: 流水线并行, 激活压缩, Stiefel 流形, 学习子空间, 向量量化
+**关键词**: 流水线并行, 激活压缩, Stiefel 流形, 学习子空间, 向量量化  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/](https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/)  
 
 ## 一句话总结
 针对低带宽网络下流水线并行训练「跨段激活通信」的瓶颈，本文提出 MAPL：让每个流水线段在 Stiefel 流形上**学习自己的正交投影**来压缩边界激活，配合因子化锚点嵌入剥离 token 偏移、再叠加残差向量量化，在 150M–1B 的 LLaMA 上实现 4–16× 通信压缩、性能仅比未压缩基线掉 1% 左右，远优于固定子空间的 SSN。

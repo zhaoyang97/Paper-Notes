@@ -13,13 +13,17 @@ tags:
   - "激活压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers without Normalization
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10622](https://arxiv.org/abs/2503.10622)  
 **代码**: [https://jiachenzhu.github.io/DyT](https://jiachenzhu.github.io/DyT)  
 **领域**: 自监督学习 / 网络架构  
-**关键词**: Dynamic Tanh, 归一化替代, LayerNorm, Transformer架构, 激活压缩
+**关键词**: Dynamic Tanh, 归一化替代, LayerNorm, Transformer架构, 激活压缩  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/](https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/)  
 
 ## 一句话总结
 

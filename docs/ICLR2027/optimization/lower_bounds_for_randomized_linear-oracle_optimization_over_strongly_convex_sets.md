@@ -13,13 +13,17 @@ tags:
   - "信息论复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.13590](https://arxiv.org/abs/2610.13590)  
 **OpenReview**: [https://openreview.net/forum?id=X03jTvF5rH](https://openreview.net/forum?id=X03jTvF5rH)  
 **领域**: 优化/理论  
-**关键词**: Frank-Wolfe, 线性最小化预言机, 强凸集合, 随机化下界, 信息论复杂度
+**关键词**: Frank-Wolfe, 线性最小化预言机, 强凸集合, 随机化下界, 信息论复杂度  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/](https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/)  
 
 ## 一句话总结
 本文在强凸集合上的一阶线性最小化预言机（LMO）优化模型中，为无约束随机化方法建立了 $\Omega(L\operatorname{diam}(S)^2/(T+1)^2)$ 的分布下界、至少 $3/4$ 概率的高概率下界以及停时尾界，并补充揭示了精确线搜索 Frank-Wolfe 慢轨迹的局部指数级初值敏感性与渐近慢包络的零测度性质。

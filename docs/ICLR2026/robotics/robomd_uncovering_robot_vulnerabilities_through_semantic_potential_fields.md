@@ -13,13 +13,17 @@ tags:
   - "深度强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gsrw1vxq1G](https://openreview.net/forum?id=Gsrw1vxq1G)  
 **代码**: https://github.com/somsagar07/RoboMD (有)  
 **领域**: 机器人 / 具身智能 / AI安全  
-**关键词**: 失效诊断, 操作策略鲁棒性, 视觉-语言嵌入, 势场, 深度强化学习
+**关键词**: 失效诊断, 操作策略鲁棒性, 视觉-语言嵌入, 势场, 深度强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/](https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/)  
 
 ## 一句话总结
 为预训练的机器人操作策略训练一个独立的深度 RL「诊断策略」πMD，让它在一个由少量成功/失败数据学出来的连续视觉-语言嵌入空间里搜索，把这个空间当作「势场」朝失效区漂移、远离成功区，从而不用大量真机试验就能预测出操作策略会在哪些环境变化下失效——比 SOTA 的视觉-语言基线多挖出最多 23% 的独特漏洞。

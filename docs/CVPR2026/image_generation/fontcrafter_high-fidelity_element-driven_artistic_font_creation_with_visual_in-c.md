@@ -13,13 +13,17 @@ tags:
   - "风格控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FontCrafter: High-Fidelity Element-Driven Artistic Font Creation with Visual In-Context Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22054](https://arxiv.org/abs/2603.22054)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 艺术字体生成, 元素驱动, 视觉上下文生成, 图像修复, 风格控制
+**关键词**: 艺术字体生成, 元素驱动, 视觉上下文生成, 图像修复, 风格控制  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/](https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/)  
 
 ## 一句话总结
 FontCrafter 将艺术字体生成重新定义为视觉上下文生成任务，通过将参考元素图像与空白画布拼接并输入预训练修复模型(FLUX.1-Fill)，实现高保真的元素驱动字体创建，在纹理和结构保真度上显著超越现有方法。

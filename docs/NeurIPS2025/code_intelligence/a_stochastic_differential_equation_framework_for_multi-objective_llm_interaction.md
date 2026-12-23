@@ -13,13 +13,17 @@ tags:
   - "code generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10739](https://arxiv.org/abs/2510.10739)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: stochastic differential equation, multi-objective optimization, LLM interaction, interference matrix, code generation
+**关键词**: stochastic differential equation, multi-objective optimization, LLM interaction, interference matrix, code generation  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/](https://papernotes.org/NeurIPS2025/code_intelligence/a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/)  
 
 ## 一句话总结
 将 LLM 迭代交互中的多目标优化建模为 SDE（漂移-扩散过程），通过干扰矩阵量化目标间的耦合模式，通过特征值谱分析策略收敛行为，在代码生成（安全性、效率、功能性三目标）上验证了不同策略的收敛率（0.33-1.29）和可预测性（$R^2$ 达 0.74）。

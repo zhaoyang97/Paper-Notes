@@ -12,13 +12,17 @@ tags:
   - "方差传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Matrix Transformers: Scaling the Size of the Residual Stream
 
 **会议**: ICML2025  
 **arXiv**: [2506.22696](https://arxiv.org/abs/2506.22696)  
 **代码**: [bmac3/residual-matrix-transformer](https://github.com/bmac3/residual-matrix-transformer)  
 **领域**: Transformer架构  
-**关键词**: Residual Stream, Outer Product Memory, 参数效率, 计算效率, 方差传播
+**关键词**: Residual Stream, Outer Product Memory, 参数效率, 计算效率, 方差传播  
+**网页版**: [https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/](https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/)  
 
 ## 一句话总结
 用外积记忆矩阵替换 Transformer 的残差流向量，使残差流大小可独立于模型参数量和 FLOPS 扩展，在相同 loss 下节省 58% FLOPS、25% 参数和 41% 训练 token。

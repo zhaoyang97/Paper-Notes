@@ -13,13 +13,17 @@ tags:
   - "自适应调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Streaming Referring Video Segmentation via Large Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Towards_Streaming_Referring_Video_Segmentation_via_Large_Language_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/wkzhang636/StreamingRVOS  
 **领域**: 视频理解 / 指代分割 / 多模态VLM  
-**关键词**: 指代视频分割, 流式推理, MLLM, 语义嵌入复用, 自适应调用
+**关键词**: 指代视频分割, 流式推理, MLLM, 语义嵌入复用, 自适应调用  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/](https://papernotes.org/CVPR2026/video_understanding/towards_streaming_referring_video_segmentation_via_large_language_model/)  
 
 ## 一句话总结
 StreamingRVOS 把基于 MLLM 的指代图像分割改造成「逐帧流式」的指代视频分割：用 **语义嵌入复用（SER）** 把上一帧的 `[SEG]` token 当作时序上下文喂回 MLLM，再用 **在线掩码一致性感知（OMCP）** 判断当前帧要不要重新调用 MLLM，从而在不加任何参数的前提下，1B 变体在 MeViS 上比 Sa2VA 提升 19.2%，流式推理达到 7 FPS（单卡 A800）。

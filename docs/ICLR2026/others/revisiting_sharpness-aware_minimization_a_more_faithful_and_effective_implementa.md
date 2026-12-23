@@ -7,6 +7,9 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Sharpness-Aware Minimization: A More Faithful and Effective Implementation
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/Cccjl219/XSAM](https://github.com/Cccjl219/XSAM)
 - **领域**: 其他
 - **关键词**: sharpness-aware minimization, SAM, optimization, generalization, flat minima
+- **网页版**: [https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/](https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/)
 
 ## 一句话总结
 对 SAM 的底层机制提出新的直觉解释——扰动点梯度近似局部最大值方向，并揭示其不精确性及多步退化问题，进而提出 XSAM 通过显式估计最大值方向实现更忠实更有效的锐度感知最小化。

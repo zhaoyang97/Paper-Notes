@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Step Further with Monte-Carlo Sampler to Guide Diffusion Better
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cpdHmRtx7d](https://openreview.net/forum?id=cpdHmRtx7d)  
 **代码**: https://github.com/AI4Science-WestlakeU/ABMS  
 **领域**: 扩散模型 / 条件生成 / 训练无关引导  
-**关键词**: 扩散后验采样, 训练无关引导, 蒙特卡洛采样, 估计偏差, 逆问题
+**关键词**: 扩散后验采样, 训练无关引导, 蒙特卡洛采样, 估计偏差, 逆问题  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/](https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/)  
 
 ## 一句话总结
 针对训练无关引导（DPS 系）中"用单点 $\hat{x}_0(x_t)$ 近似条件期望 $\mathbb{E}_{x_0|x_t}[f(x_0)]$"导致的系统性梯度偏差，本文提出 ABMS：多走一步反向去噪、在中间态上做蒙特卡洛采样再平均，得到更准的引导梯度；它是即插即用的，配合超球面约束的步长控制与"双焦点"评测，在手写轨迹、图像逆问题、分子逆设计、文本风格等任务上一致提升生成质量。

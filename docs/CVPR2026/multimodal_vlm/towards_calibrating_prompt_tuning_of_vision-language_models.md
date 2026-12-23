@@ -13,13 +13,17 @@ tags:
   - "预训练语义保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Calibrating Prompt Tuning of Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19024](https://arxiv.org/abs/2602.19024)  
 **代码**: [https://github.com/ashshaksharifdeen/TCPT](https://github.com/ashshaksharifdeen/TCPT)  
 **领域**: 多模态VLM  
-**关键词**: prompt tuning, 校准, CLIP, 置信度估计, 预训练语义保持
+**关键词**: prompt tuning, 校准, CLIP, 置信度估计, 预训练语义保持  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/)  
 
 ## 一句话总结
 针对prompt tuning后CLIP面临的"双重误校准"问题（基类欠自信+新类过自信），提出均值-方差margin正则化和文本矩匹配损失两个互补正则项，作为即插即用模块在7种prompt tuning方法和11个数据集上显著降低ECE。

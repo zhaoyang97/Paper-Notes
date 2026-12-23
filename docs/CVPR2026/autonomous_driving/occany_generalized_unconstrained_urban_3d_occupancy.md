@@ -13,13 +13,17 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccAny: Generalized Unconstrained Urban 3D Occupancy
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.23502](https://arxiv.org/abs/2603.23502)  
 **代码**: [https://github.com/valeoai/OccAny](https://github.com/valeoai/OccAny)  
 **领域**: 自动驾驶  
-**关键词**: 3D占用预测, 泛化, 无约束场景, 视觉几何基础模型, 语义分割
+**关键词**: 3D占用预测, 泛化, 无约束场景, 视觉几何基础模型, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/](https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/)  
 
 ## 一句话总结
 

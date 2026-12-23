@@ -13,11 +13,15 @@ tags:
   - "可解释推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Commonsense Abductive Reasoning using Knowledge from Multiple Sources
 
 **会议**: ACL 2025  
 **领域**: LLM推理  
-**关键词**: 溯因推理, 常识推理, 多源知识, 知识融合, 可解释推理
+**关键词**: 溯因推理, 常识推理, 多源知识, 知识融合, 可解释推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/](https://papernotes.org/ACL2025/llm_reasoning/commonsense_abductive_reasoning_using_knowledge_from_multiple_sources/)  
 
 ## 一句话总结
 本文提出一种融合多源知识（知识图谱、预训练语言模型、规则库）的常识溯因推理方法，通过联合利用结构化和非结构化知识来生成更准确、更可解释的最佳解释，在溯因推理基准上取得了显著提升。

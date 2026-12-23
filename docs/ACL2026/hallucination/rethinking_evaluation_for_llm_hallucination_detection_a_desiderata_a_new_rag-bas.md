@@ -13,13 +13,17 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights
 
 **会议**: ACL2026  
 **arXiv**: [2605.11330](https://arxiv.org/abs/2605.11330)  
 **代码**: https://github.com/amazon-science/hallucination-benchmark-trivialplus  
 **领域**: 幻觉检测  
-**关键词**: RAG幻觉检测、长上下文评测、标签噪声、Trivia++、LLM-as-a-Judge
+**关键词**: RAG幻觉检测、长上下文评测、标签噪声、Trivia++、LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/](https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/)  
 
 ## 一句话总结
 本文重新定义了 RAG 场景幻觉检测 benchmark 应具备的 7 条要求，构建了长上下文、人类多轮标注且带真实噪声标签的 Trivia++，并发现现有检测器在有机 RAG 幻觉上仍明显低于理想性能。

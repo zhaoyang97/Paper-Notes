@@ -13,6 +13,9 @@ tags:
   - "时空推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossVid: A Comprehensive Benchmark for Evaluating Cross-Video Reasoning in Multimodal Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/chuntianli666/CrossVid](https://github.com/chuntianli666/CrossVid)  
 **领域**: 视频理解 / 多模态VLM  
 **关键词**: 跨视频推理, 视频问答基准, 多视频理解, 多模态大语言模型评估, 时空推理  
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/](https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/)  
 
 ## 一句话总结
 提出首个系统评估多模态大语言模型（MLLM）跨视频推理（Cross-Video Reasoning, CVR）能力的综合基准CrossVid，涵盖4个维度10个任务、5,331个视频和9,015个QA对，实验揭示当前最佳模型Gemini-2.5-Pro仅达50.4%准确率，远低于人类89.2%。

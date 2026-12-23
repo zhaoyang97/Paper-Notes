@@ -13,13 +13,17 @@ tags:
   - "扩散加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Map Distillation Without Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tong_Flow_Map_Distillation_Without_Data_CVPR_2026_paper.html)  
 **代码**: [data-free-flow-distill.github.io](https://data-free-flow-distill.github.io)（项目页）  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: 流图蒸馏, 数据无关蒸馏, 一步生成, 预测-校正, 扩散加速
+**关键词**: 流图蒸馏, 数据无关蒸馏, 一步生成, 预测-校正, 扩散加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/](https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/)  
 
 ## 一句话总结
 把预训练 flow/扩散教师蒸馏成"一步出图"的 flow map，传统做法要从外部数据集采样，本文指出这会引入 **Teacher-Data Mismatch**（数据分布≠教师真实生成分布），改为**只从先验噪声采样**、用"预测+校正"双目标让学生骑在教师向量场上，在 ImageNet 256/512 上以 1-NFE 拿到 FID 1.45 / 1.49，超过所有用数据的蒸馏基线。

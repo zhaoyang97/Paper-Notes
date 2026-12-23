@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18337](https://arxiv.org/abs/2503.18337)  
 **代码**: [https://github.com/ZichenMiao/Coeff_Tuning](https://github.com/ZichenMiao/Coeff_Tuning)  
 **领域**: 参数高效微调 / 图学习  
-**关键词**: PEFT, 图卷积滤波器, 注意力子空间, 子空间系数, 即插即用
+**关键词**: PEFT, 图卷积滤波器, 注意力子空间, 子空间系数, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/](https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/)  
 
 ## 一句话总结
 将多头注意力重新解释为图卷积滤波器子空间，通过学习一组极小的子空间组合系数（$H \times H$ 矩阵）来线性组合预训练的注意力图，突破 softmax 造成的凸包约束从而扩展特征空间，以几乎零参数量的代价即插即用地提升各种 PEFT 方法的性能。

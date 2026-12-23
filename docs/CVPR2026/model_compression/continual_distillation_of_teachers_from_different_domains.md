@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Distillation of Teachers from Different Domains
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.04059](https://arxiv.org/abs/2605.04059)  
 **代码**: https://github.com/Nicolas1203/continual_distillation (有)  
 **领域**: 模型压缩 / 知识蒸馏 / 持续学习  
-**关键词**: 持续蒸馏, 知识蒸馏, 外部数据, 未见知识遗忘, 基础模型
+**关键词**: 持续蒸馏, 知识蒸馏, 外部数据, 未见知识遗忘, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/](https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/)  
 
 ## 一句话总结
 论文提出"持续蒸馏 (Continual Distillation, CD)"新范式——一个学生从**一串先后到来、彼此领域不同且互相不可见**的教师里顺序蒸馏，并发现用教师没训过的"外部数据"蒸馏能搬来未见域知识 (UKT)、但序列推进会把这些知识忘掉 (UKF)，进而用 SE2D（把自蒸馏限制在外部数据上）来缓解遗忘，在多个基准上提升跨域平均精度。

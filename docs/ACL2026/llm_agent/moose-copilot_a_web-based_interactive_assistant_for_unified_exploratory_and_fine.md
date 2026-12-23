@@ -13,6 +13,9 @@ tags:
   - "MOOSE-Chem"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOOSE-Copilot: A Web-Based Interactive Assistant for Unified Exploratory and Fine-Grained Scientific Hypothesis Discovery
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://moosedemo.com (演示网站；缓存未提供 GitHub 仓库链接)  
 **领域**: LLM Agent / 科学发现  
 **关键词**: 科学假设发现, 人机协同, 探索-利用, 交互式代理, MOOSE-Chem  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/](https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/)  
 
 ## 一句话总结
 MOOSE-Copilot 把发散式科研 idea 探索和收敛式细粒度假设 refinement 统一到一个可视化人机协同系统中，并用初始蓝图、阶段路由和反馈三类显式人工信号显著提升科学假设发现效果。

@@ -13,13 +13,17 @@ tags:
   - "Pareto Dominance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/if-rewardbench_benchmarking_judge_models_for_instruction-following_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/if-rewardbench_benchmarking_judge_models_for_instruction-following_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-RewardBench: Benchmarking Judge Models for Instruction-Following Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2603.04738](https://arxiv.org/abs/2603.04738)  
 **代码**: https://github.com/thu-coai/IF-RewardBench (有)  
 **领域**: LLM 评测 / 奖励模型 / Judge Benchmark  
-**关键词**: 指令跟随、Judge Model、Preference Graph、Listwise 评测、Pareto Dominance
+**关键词**: 指令跟随、Judge Model、Preference Graph、Listwise 评测、Pareto Dominance  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/if-rewardbench_benchmarking_judge_models_for_instruction-following_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/if-rewardbench_benchmarking_judge_models_for_instruction-following_evaluation/)  
 
 ## 一句话总结
 本文提出 IF-RewardBench：第一个同时覆盖单轮 / 多轮 / 系统提示三类指令、由 16 个 LLM 生成响应、由人工严格标注 (Cohen's $\kappa$=0.87) 的 judge 元评测基准；它把传统的 pairwise / BoN 评测范式升级为基于 **Pareto-dominance 偏好图**的 listwise 评测，对 22 个 SOTA judge（含 Gemini-3-Pro / GPT-5.1 / 各类 reward model）一通跑后发现：最强 judge 的 Kendall $\tau_b$ 也只有 0.609（远低于人类 0.755），所有专用 RM 均不超过 0.2，且本榜与下游 BoN 性能的相关性显著高于 RewardBench-2、PPE-IF 等现有 benchmark。

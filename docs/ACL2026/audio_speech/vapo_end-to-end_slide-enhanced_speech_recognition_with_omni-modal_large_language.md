@@ -13,6 +13,9 @@ tags:
   - "上下文ASR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAPO: End-to-end Slide-Enhanced Speech Recognition with Omni-modal Large Language Models
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/isruihu/SlideASR-Bench  
 **领域**: 强化学习  
 **关键词**: 全模态大模型, 幻灯片增强语音识别, 强化学习, 视觉锚定, 上下文ASR  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/](https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/)  
 
 ## 一句话总结
 本文发现端到端全模态大模型做 SlideASR 时会把幻灯片文字误抄成语音内容，并提出 VAPO 用“先看后听”的结构化推理链和多目标强化学习，把幻灯片文字变成语音识别的语义锚点而不是干扰源。

@@ -13,13 +13,17 @@ tags:
   - "DAPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Formal Proofs of Combinatorial Identities via Wilf–Zeilberger Guidance and LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04472](https://arxiv.org/abs/2605.04472)  
 **代码**: 暂未公开  
 **领域**: LLM 推理 / 自动定理证明 / 神经-符号  
-**关键词**: Lean 4, 组合恒等式, Wilf-Zeilberger, 神经符号, DAPO
+**关键词**: Lean 4, 组合恒等式, Wilf-Zeilberger, 神经符号, DAPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/](https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/)  
 
 ## 一句话总结
 WZ-LLM 把经典的 Wilf–Zeilberger 符号证明流程编译成 Lean 4 中可执行的证明骨架（递推 + 边界条件 + 侧条件），交给专门用 SFT + expert-iteration + DAPO 训练出的 WZ-Prover 逐项 discharge，在 100 个经典组合恒等式上把 pass@32 从 Goedel-Prover-V2 的 9% 提升到 34%。

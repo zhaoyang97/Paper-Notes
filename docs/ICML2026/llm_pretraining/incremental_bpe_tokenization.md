@@ -13,13 +13,17 @@ tags:
   - "流式输出"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incremental BPE Tokenization
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.30813](https://arxiv.org/abs/2605.30813)  
 **代码**: https://github.com/ModelTC/mtc-inc-bpe (有)  
 **领域**: NLP理解 / LLM效率（分词器、流式推理）  
-**关键词**: BPE 分词、增量算法、Aho–Corasick、Centroid Decomposition、流式输出
+**关键词**: BPE 分词、增量算法、Aho–Corasick、Centroid Decomposition、流式输出  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/](https://papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/)  
 
 ## 一句话总结
 本文提出首个具有严格 $\mathcal{O}(\log^2 t)$ 单字节最坏复杂度的增量 BPE 分词算法，通过 Aho–Corasick 自动机定位搜索空间、Centroid Decomposition 上的二分搜索定位"最后一个 token"，作为 drop-in replacement 相对 Hugging Face tokenizers 最高 $\sim 3\times$ 加速，并在病态输入上消除了 tiktoken 的 $\mathcal{O}(n^2)$ 退化。

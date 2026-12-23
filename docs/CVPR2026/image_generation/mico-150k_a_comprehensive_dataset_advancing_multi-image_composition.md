@@ -13,13 +13,17 @@ tags:
   - "评测指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICo-150K: A Comprehensive Dataset Advancing Multi-Image Composition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_MICo-150K_A_Comprehensive_Dataset_Advancing_Multi-Image_Composition_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据集与 benchmark 将开源）  
 **领域**: 图像生成 / 多图合成数据集  
-**关键词**: 多图合成, 身份一致性, 可控生成, 数据集, 评测指标
+**关键词**: 多图合成, 身份一致性, 可控生成, 数据集, 评测指标  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/](https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/)  
 
 ## 一句话总结
 针对"把多张参考图里的人/物/服饰/场景合成进一张连贯图像"（Multi-Image Composition, MICo）缺高质量训练数据的问题，本文用专有模型 Nano-Banana 配合 Compose-by-Retrieval 检索式提示、人在回路过滤与"分解-重组"流程，构建了 15 万级、含身份一致性的 MICo-150K 数据集与 MICo-Bench 评测集，并提出 Weighted-Ref-VIEScore 指标，多个开源 T2I 模型微调后 MICo 能力显著提升、甚至逼近闭源模型。

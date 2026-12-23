@@ -13,13 +13,17 @@ tags:
   - "多语言翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Multilingual Multimodal Machine Translation with Speech-Text Fusion
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.21646](https://arxiv.org/abs/2602.21646)  
 **代码**: [https://github.com/yxduir/LLM-SRT](https://github.com/yxduir/LLM-SRT)  
 **领域**: 多模态翻译 / 语音  
-**关键词**: 语音引导翻译, 多模态LLM, 自我进化, TTS, 多语言翻译
+**关键词**: 语音引导翻译, 多模态LLM, 自我进化, TTS, 多语言翻译  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/](https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/)  
 
 ## 一句话总结
 提出 Speech-guided Machine Translation（SMT）框架，用 TTS 将源文本合成语音后与文本联合输入 MLLM 做翻译，通过自我进化机制自动筛选有益的合成语音样本进行持续训练。在 Multi30K 超越所有 MMT 方法取得 SOTA，在 FLORES-200 的 108 个翻译方向上以仅 9B 参数达到平均 SOTA。

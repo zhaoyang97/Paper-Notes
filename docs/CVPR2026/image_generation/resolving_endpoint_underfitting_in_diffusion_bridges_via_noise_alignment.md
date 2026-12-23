@@ -13,13 +13,17 @@ tags:
   - "图像复原"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolving Endpoint Underfitting in Diffusion Bridges via Noise Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Resolving_Endpoint_Underfitting_in_Diffusion_Bridges_via_Noise_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/gyr02/NADB  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散桥, 端点欠拟合, 噪声对齐, 随机插值, 图像复原
+**关键词**: 扩散桥, 端点欠拟合, 噪声对齐, 随机插值, 图像复原  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/](https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/)  
 
 ## 一句话总结
 作者发现以 I2SB 为代表的扩散桥模型在靠近目标端点（$t\to0$）时会出现"端点欠拟合"——预测方差崩塌、方向错乱，根因是网络输入与回归目标的噪声幅度趋势相互矛盾；他们提出 NADB，用一个"幅度对齐的随机插值"修方差、用一个均值网络拉近桥的两端来修方向，在 ImageNet 多个复原/翻译任务上稳定超过 I2SB。

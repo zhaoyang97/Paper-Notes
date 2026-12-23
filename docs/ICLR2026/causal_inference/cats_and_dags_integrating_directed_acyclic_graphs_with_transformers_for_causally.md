@@ -13,6 +13,9 @@ tags:
   - "干预效应估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTs and DAGs: Integrating Directed Acyclic Graphs with Transformers for Causally Constrained Predictions
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/matthewvowels1/Causal_Transformer](https://github.com/matthewvowels1/Causal_Transformer)  
 **领域**: 因果推断 / 结构归纳偏置  
 **关键词**: 因果 Transformer, DAG 约束, 掩码注意力, 协变量漂移鲁棒性, 干预效应估计  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/](https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/)  
 
 ## 一句话总结
 本文提出 **Causal Transformer (CaT)**，把一张预先给定的因果有向无环图（DAG）的邻接矩阵作为掩码注入到 transformer 的交叉注意力中，让网络在保留强函数逼近能力的同时严格遵守因果结构，从而对协变量漂移更鲁棒、更可解释，并能直接估计干预效应。

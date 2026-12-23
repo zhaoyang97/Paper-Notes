@@ -13,13 +13,17 @@ tags:
   - "不可满足性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Certifying Constraint Solvers for Generating Step-wise Explanations
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10428](https://arxiv.org/abs/2511.10428)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 约束求解, 逐步解释, 证明日志, 可解释AI, 不可满足性
+**关键词**: 约束求解, 逐步解释, 证明日志, 可解释AI, 不可满足性  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/](https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/)  
 
 ## 一句话总结
 

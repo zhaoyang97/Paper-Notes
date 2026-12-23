@@ -13,13 +13,17 @@ tags:
   - "无监督模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IdEst: Assessing Self-Supervised Learning Representations via Intrinsic Dimension
 
 **会议**: ICML2026  
 **arXiv**: [2606.03338](https://arxiv.org/abs/2606.03338)  
 **代码**: 待确认  
 **领域**: 自监督学习 / 表示评估  
-**关键词**: 自监督学习, 内在维度, 最小生成树, 表示质量评估, 无监督模型选择
+**关键词**: 自监督学习, 内在维度, 最小生成树, 表示质量评估, 无监督模型选择  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/](https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/)  
 
 ## 一句话总结
 本文提出 IdEst：用最小生成树维度估计器 $\mathrm{dim}_{\mathrm{MST}}$ 去测自监督表示的内在维度（ID），把这个无标签的几何量当作下游线性 probe 精度的代理，在 33 个 SSL 模型上 Spearman $\rho \approx -0.8$，并可用于无标签超参选择。

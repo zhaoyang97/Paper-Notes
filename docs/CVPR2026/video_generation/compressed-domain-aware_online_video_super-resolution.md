@@ -13,13 +13,17 @@ tags:
   - "帧类型感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compressed-Domain-Aware Online Video Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07694](https://arxiv.org/abs/2603.07694)  
 **代码**: [https://github.com/sspBIT/CDA-VSR](https://github.com/sspBIT/CDA-VSR)  
 **领域**: 视频生成  
-**关键词**: 在线视频超分, 压缩域信息, 运动矢量, 可变形对齐, 帧类型感知
+**关键词**: 在线视频超分, 压缩域信息, 运动矢量, 可变形对齐, 帧类型感知  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/](https://papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/)  
 
 ## 一句话总结
 CDA-VSR 提出利用视频压缩域信息（运动矢量、残差图、帧类型）指导在线视频超分辨率的三个关键环节：运动矢量引导的可变形对齐实现高效精准配准、残差图门控融合抑制错配区域、帧类型感知重建自适应分配计算资源，在 REDS4 上以 93 FPS（>2倍于SOTA速度）达到最优 PSNR。

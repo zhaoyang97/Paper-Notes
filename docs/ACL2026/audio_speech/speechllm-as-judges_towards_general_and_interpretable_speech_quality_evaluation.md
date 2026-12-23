@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechLLM-as-Judges: Towards General and Interpretable Speech Quality Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2510.14664](https://arxiv.org/abs/2510.14664)  
 **代码**: https://github.com/NKU-HLT/SpeechLLM-as-Judges  
 **领域**: 语音质量评估 / 多模态大模型 / LLM安全  
-**关键词**: 语音质量评估、多任务评估、SpeechEval、CoT推理、GRPO
+**关键词**: 语音质量评估、多任务评估、SpeechEval、CoT推理、GRPO  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/](https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/)  
 
 ## 一句话总结
 这篇论文把语音质量评估从“给一个分数”扩展为“可解释的语音评审”，构建了含 32,207 条多语音频和 128,754 条标注的 SpeechEval 数据集，并用 CoT 指令微调与 GRPO 训练出 SQ-LLM，在质量评分、成对比较、改进建议和深伪检测四类任务上整体优于现有语音大模型与专家模型。

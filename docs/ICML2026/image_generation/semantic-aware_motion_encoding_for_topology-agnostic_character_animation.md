@@ -13,13 +13,17 @@ tags:
   - "图自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Aware Motion Encoding for Topology-Agnostic Character Animation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27055](https://arxiv.org/abs/2605.27055)  
 **代码**: https://github.com/zzysteve/SATA  
 **领域**: 3D视觉 / 人体运动 / 角色动画 / 表征学习  
-**关键词**: 运动表征、拓扑无关、跨物种重定向、语义调制、图自编码器
+**关键词**: 运动表征、拓扑无关、跨物种重定向、语义调制、图自编码器  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/](https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/)  
 
 ## 一句话总结
 SATA 用 MLLM 生成的关节语义标签做 FiLM 风格的特征调制，配合空间-时间交错的图自编码器，把任意骨架拓扑的 BVH 动作压到一个共享潜空间，实现高保真重建以及无配对数据的零样本跨物种动作重定向。

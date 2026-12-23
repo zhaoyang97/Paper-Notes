@@ -14,6 +14,9 @@ tags:
   - "scaling law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All-atom Diffusion Transformers: Unified Generative Modelling of Molecules and Materials
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Chaitanya K. Joshi, Xiang Fu, Yi-Lun Liao, Vahe Gharakhanyan, Benjamin Kurt Miller, Anuroop Sriram, Zachary W. Ulissi (Meta FAIR, Cambridge, MIT)
 **代码**: [facebookresearch/all-atom-diffusion-transformer](https://github.com/facebookresearch/all-atom-diffusion-transformer)  
 **领域**: 图像生成  
-**关键词**: latent diffusion, diffusion transformer, molecular generation, crystal generation, unified model, scaling law
+**关键词**: latent diffusion, diffusion transformer, molecular generation, crystal generation, unified model, scaling law  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/](https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/)  
 
 ## 一句话总结
 

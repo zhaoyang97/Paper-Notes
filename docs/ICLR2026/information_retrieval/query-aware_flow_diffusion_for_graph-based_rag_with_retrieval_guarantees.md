@@ -13,13 +13,17 @@ tags:
   - "Text-to-SQL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n28wnc2QTc](https://openreview.net/forum?id=n28wnc2QTc)  
 **代码**: 待确认（仅提供 Project Page）  
 **领域**: 信息检索 / 图上学习 / Graph RAG  
-**关键词**: Graph-based RAG、流扩散、查询感知遍历、子图检索保证、Text-to-SQL
+**关键词**: Graph-based RAG、流扩散、查询感知遍历、子图检索保证、Text-to-SQL  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/](https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/)  
 
 ## 一句话总结
 QAFD-RAG 把"流扩散（flow diffusion）"引入图式 RAG，用查询语义动态给图中每条边重新加权，让信息流只沿着与查询对齐的路径扩散，从而免训练地抽出紧凑、可解释的推理子图，并首次给出了"以高概率召回相关子图"的统计保证，在问答与 Text-to-SQL 上稳定超过 GraphRAG / LightRAG 等基线。

@@ -13,6 +13,9 @@ tags:
   - "端到端自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Road Ahead in Autonomous Driving: The KITScenes Multimodal Dataset
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2606.02956](https://arxiv.org/abs/2606.02956)  
 **代码**: [https://kitscenes.com/](https://kitscenes.com/)  
 **领域**: 自动驾驶  
-**关键词**: 多模态数据集、高精地图、Lanelet2、长距单目深度、端到端自动驾驶
+**关键词**: 多模态数据集、高精地图、Lanelet2、长距单目深度、端到端自动驾驶  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/](https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/)  
 
 ## 一句话总结
 KITScenes Multimodal 是一个面向欧洲复杂城市道路的高保真多模态自动驾驶数据集，配备 72.5 MP 全局快门环视相机阵列、探测距离超 400 米的密集激光雷达与 4D 成像毫米波雷达，首次在公开数据集中提供覆盖 62 平方公里、具备重投影精度与完整拓扑连接的生产级 Lanelet2 高精地图，并构建了涵盖在线拓扑建图、超长距深度、横向新视角合成与地图锚定端到端驾驶的严苛基准。

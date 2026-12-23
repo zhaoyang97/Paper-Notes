@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting the Future by Retrieving the Past
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.05859](https://arxiv.org/abs/2511.05859)  
 **代码**: [github.com/ddz16/PFRP](https://github.com/ddz16/PFRP)  
 **领域**: 时间序列  
-**关键词**: 检索增强预测, 全局记忆库, 对比学习, 单变量时间序列, 即插即用
+**关键词**: 检索增强预测, 全局记忆库, 对比学习, 单变量时间序列, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/](https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/)  
 
 ## 一句话总结
 

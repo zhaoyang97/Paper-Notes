@@ -13,6 +13,9 @@ tags:
   - "注意力先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NC-Bench and NCfold: A Benchmark and Closed-Loop Framework for RNA Non-Canonical Base-Pair Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/heqin-zhu/NCBench](https://github.com/heqin-zhu/NCBench)  
 **领域**: 计算生物学 / RNA 结构预测  
 **关键词**: 非经典碱基对, RNA 二级结构, 基准数据集, RNA 基础模型, 注意力先验  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/](https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/)  
 
 ## 一句话总结
 本文构建了首个面向 RNA 非经典（NC）碱基对预测的标准化基准 NC-Bench（925 条序列、6708 条 NC 标注），并提出双分支闭环框架 NCfold，通过 IsoScore 筛选 RNA 基础模型嵌入、以代表性嵌入融合（REF）注入注意力作为结构先验，在 NC 边类型与朝向预测上显著超越传统机器学习与 RFM 基线。

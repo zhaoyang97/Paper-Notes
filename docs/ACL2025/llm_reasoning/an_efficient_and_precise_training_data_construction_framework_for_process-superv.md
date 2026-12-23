@@ -13,13 +13,17 @@ tags:
   - "EpicPRM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient and Precise Training Data Construction Framework for Process-Supervised Reward Model in Mathematical Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2503.02382](https://arxiv.org/abs/2503.02382)  
 **代码**: [https://github.com/xiaolizh1/EpicPRM](https://github.com/xiaolizh1/EpicPRM)  
 **领域**: LLM推理 / 数学推理  
-**关键词**: 过程监督奖励模型、数据构建、Monte Carlo估计、二分搜索、EpicPRM
+**关键词**: 过程监督奖励模型、数据构建、Monte Carlo估计、二分搜索、EpicPRM  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/](https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/)  
 
 ## 一句话总结
 本文提出EpicPRM框架，通过基于困惑度（perplexity）的Monte Carlo估计量化每个推理步骤的贡献度，并使用自适应二分搜索高效定位首个错误步骤，构建了高质量的过程监督数据集Epic50k（仅50k标注步骤），训练出的PRM性能可媲美甚至超越在PRM800k上训练的模型。

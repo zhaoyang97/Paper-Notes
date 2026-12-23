@@ -13,6 +13,9 @@ tags:
   - "噪声感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blind2Sound: Self-Supervised Image Denoising without Residual Noise
 
 **会议**: ICCV2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Zejin Wang, Jiazheng Liu, Hao Zhai, Hua Han（中国科学院自动化研究所）
 **代码**: 论文补充材料中提供  
 **领域**: 图像复原  
-**关键词**: 自监督去噪, Poisson-Gaussian噪声, 盲去噪, 残余噪声消除, 噪声感知
+**关键词**: 自监督去噪, Poisson-Gaussian噪声, 盲去噪, 残余噪声消除, 噪声感知  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/](https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/)  
 
 ## 一句话总结
 

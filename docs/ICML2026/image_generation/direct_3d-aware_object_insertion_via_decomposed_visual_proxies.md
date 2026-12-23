@@ -14,13 +14,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct 3D-Aware Object Insertion via Decomposed Visual Proxies
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06601](https://arxiv.org/abs/2606.06601)  
 **代码**: https://gong1130.github.io/DIRECT （项目页）  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 物体插入, 位姿可控, 3D视觉代理, 解耦注入, 扩散模型, LoRA
+**关键词**: 物体插入, 位姿可控, 3D视觉代理, 解耦注入, 扩散模型, LoRA  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/](https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/)  
 
 ## 一句话总结
 DIRECT 把"物体插入"从 2D inpainting 升级成**位姿可控**任务：先用现成的 image-to-3D 模型把参考物体抬升成可交互的 3D 代理、按用户指定的 6-DoF 位姿渲染出稠密几何条件图，再把"几何 / 外观 / 上下文"三类条件**解耦成独立通路**注入扩散模型，从而在严格遵循指定 3D 位姿的同时保住参考外观、与背景和谐融合，几何可控性与视觉质量都超过此前方法。

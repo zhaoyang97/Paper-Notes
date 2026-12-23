@@ -13,13 +13,17 @@ tags:
   - "药物设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenMol: A Drug Discovery Generalist with Discrete Diffusion
 
 **会议**: ICML2025  
 **arXiv**: [2501.06158](https://arxiv.org/abs/2501.06158)  
 **代码**: [NVIDIA-Digital-Bio/genmol](https://github.com/NVIDIA-Digital-Bio/genmol)  
 **领域**: 药物发现 / 分子生成  
-**关键词**: 离散扩散模型, SAFE分子表示, 片段重掩码, 分子优化, 药物设计
+**关键词**: 离散扩散模型, SAFE分子表示, 片段重掩码, 分子优化, 药物设计  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/](https://papernotes.org/ICML2025/computational_biology/genmol_a_drug_discovery_generalist_with_discrete_diffusion/)  
 
 ## 一句话总结
 提出 GenMol，一个基于掩码离散扩散（Masked Discrete Diffusion）的通用分子生成框架，通过非自回归双向并行解码生成 SAFE 序列，并引入片段重掩码（fragment remasking）和分子上下文引导（MCG），用**单一模型**覆盖从头生成、片段约束生成、目标导向 hit 生成和先导化合物优化四大药物发现场景，全面超越此前最优方法。

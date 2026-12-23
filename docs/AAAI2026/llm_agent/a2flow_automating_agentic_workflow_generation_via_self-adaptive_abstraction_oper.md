@@ -13,13 +13,17 @@ tags:
   - "具身任务泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/a2flow_automating_agentic_workflow_generation_via_self-adaptive_abstraction_oper/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/a2flow_automating_agentic_workflow_generation_via_self-adaptive_abstraction_oper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2Flow: Automating Agentic Workflow Generation via Self-Adaptive Abstraction Operators
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20693](https://arxiv.org/abs/2511.20693)  
 **代码**: [https://github.com/pandawei-ele/A2FLOW](https://github.com/pandawei-ele/A2FLOW)  
 **领域**: LLM Agent  
-**关键词**: 工作流自动化, 抽象算子, MCTS, 算子记忆机制, 具身任务泛化
+**关键词**: 工作流自动化, 抽象算子, MCTS, 算子记忆机制, 具身任务泛化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/a2flow_automating_agentic_workflow_generation_via_self-adaptive_abstraction_oper/](https://papernotes.org/AAAI2026/llm_agent/a2flow_automating_agentic_workflow_generation_via_self-adaptive_abstraction_oper/)  
 
 ## 一句话总结
 

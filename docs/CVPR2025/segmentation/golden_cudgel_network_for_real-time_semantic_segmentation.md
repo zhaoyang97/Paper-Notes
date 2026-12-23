@@ -13,13 +13,17 @@ tags:
   - "Cityscapes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Golden Cudgel Network for Real-Time Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.03325](https://arxiv.org/abs/2503.03325)  
 **代码**: [GitHub](https://github.com/gyyang23/GCNet)  
 **领域**: 图像分割  
-**关键词**: real-time semantic segmentation, reparameterization, GCBlock, dual-branch, Cityscapes
+**关键词**: real-time semantic segmentation, reparameterization, GCBlock, dual-branch, Cityscapes  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/)  
 
 ## 一句话总结
 

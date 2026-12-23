@@ -13,13 +13,17 @@ tags:
   - "SiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRA 2: Variational Autoencoder Self-Representation Alignment for Efficient Diffusion Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SRA_2_Variational_Autoencoder_Self-Representation_Alignment__for_Efficient_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 扩散 Transformer、训练加速、表征对齐、VAE 特征、SiT
+**关键词**: 扩散 Transformer、训练加速、表征对齐、VAE 特征、SiT  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/](https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/)  
 
 ## 一句话总结
 SRA 2 直接拿 latent diffusion 第一阶段那个现成的 SD-VAE 编码特征当监督信号，用一个轻量 MLP 把 SiT 中间层特征投影过去做对齐，不引入任何外部表征编码器、也不维护双模型 teacher，就把扩散 Transformer 的训练收敛加速了最多 7×，且只多了 4% 的 GFLOPs。

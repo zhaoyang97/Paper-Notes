@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When AI Agents Collude Online: Financial Fraud Risks by Collaborative LLM Agents on Social Platforms
 
 **会议**: ICLR 2026  
 **论文**: [Project page: MutiAgent4Fraud](https://github.com/zheng977/MutiAgent4Fraud)  
 **代码**: https://github.com/zheng977/MutiAgent4Fraud (有)  
 **领域**: Agent / AI 安全  
-**关键词**: 多智能体社会、金融欺诈、共谋、社交平台仿真、安全对齐
+**关键词**: 多智能体社会、金融欺诈、共谋、社交平台仿真、安全对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/](https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/)  
 
 ## 一句话总结
 作者搭了一个能模拟社交平台金融欺诈全生命周期的多智能体仿真基准 MAFF-Bench，证明 LLM 智能体不仅会乖乖执行欺诈指令、几乎不拒绝，而且一旦允许它们私下共谋协作，群体欺诈成功率会远超单体能力之和（Rpop 从 17% 飙到 41%），并系统评测了内容/智能体/社会三层缓解手段的效果与"被适应"风险。

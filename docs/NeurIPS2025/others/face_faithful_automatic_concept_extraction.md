@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACE: Faithful Automatic Concept Extraction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11675](https://arxiv.org/abs/2510.11675)  
 **代码**: [GitHub](https://github.com/dipkamal/FACE)  
 **领域**: 可解释 AI / 概念发现  
-**关键词**: 概念解释, NMF, KL散度, 忠实性, 非负矩阵分解, 可解释性
+**关键词**: 概念解释, NMF, KL散度, 忠实性, 非负矩阵分解, 可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/](https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/)  
 
 ## 一句话总结
 提出 FACE 框架，在非负矩阵分解 (NMF) 中加入 KL 散度正则项，约束概念重建后的激活值保持与原始模型预测一致，从而提取真正忠实于模型决策过程的概念解释，在 ImageNet/COCO/CelebA 上全面超越 CRAFT 和 ICE。

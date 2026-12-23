@@ -13,13 +13,17 @@ tags:
   - "多轮交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpSeek: Self-Triggered Experience Seeking for Web Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.08605](https://arxiv.org/abs/2601.08605)  
 **代码**: [https://github.com/WYRipple/ExpSeek](https://github.com/WYRipple/ExpSeek)  
 **领域**: LLM Agent  
-**关键词**: Web Agent, 经验干预, 熵触发, 主动寻求指导, 多轮交互
+**关键词**: Web Agent, 经验干预, 熵触发, 主动寻求指导, 多轮交互  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/](https://papernotes.org/ACL2026/llm_agent/expseek_self-triggered_experience_seeking_for_web_agents/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "表征对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low rank adaptation of chemical foundation models generate effective odorant representations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 嗅觉表征学习  
 **关键词**: 嗅觉, 化学基础模型, LoRA 微调, 气味-受体亲和力, 交叉注意力, 表征对齐  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/](https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/)  
 
 ## 一句话总结
 本文先用大规模 benchmark 证明现成化学基础模型生成的气味分子表征并不比手工理化描述符更强（因为信息高度冗余重叠），再提出 LORAX——用 LoRA 对化学基础模型做嗅觉任务微调 + 交叉注意力 + XGBoost 集成，造出与神经表征更对齐、泛化更好的气味分子表征。

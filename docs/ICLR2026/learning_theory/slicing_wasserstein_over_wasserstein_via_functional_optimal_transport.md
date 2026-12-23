@@ -13,13 +13,17 @@ tags:
   - "高斯过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Slicing Wasserstein over Wasserstein via Functional Optimal Transport
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l3KtyVZde3](https://openreview.net/forum?id=l3KtyVZde3)  
 **代码**: https://github.com/MoePien/slicing_wasserstein_over_wasserstein  
 **领域**: 最优传输 / 学习理论  
-**关键词**: 最优传输, Wasserstein over Wasserstein, 切片 Wasserstein, 元测度, 高斯过程
+**关键词**: 最优传输, Wasserstein over Wasserstein, 切片 Wasserstein, 元测度, 高斯过程  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/](https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/)  
 
 ## 一句话总结
 本文提出**双重切片 Wasserstein（DSW）**距离，用「球面域切片 + 分位数函数的 $L^2$ 高斯过程切片」两层切片来高效逼近代价高昂的 Wasserstein over Wasserstein（WoW）距离，并证明在离散元测度上 DSW 的最小化与 WoW 的最小化等价，避开了已有切片方法对高阶矩的数值不稳定依赖，在数据集、形状、图像比较上都能作为 WoW 的可扩展替代。

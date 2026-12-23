@@ -13,6 +13,9 @@ tags:
   - "奖励作弊"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLAC: Reinforcement Learning with Adversarial Critic for Free-Form Generation Tasks
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://mianwu01.github.io/RLAC-website/](https://mianwu01.github.io/RLAC-website/)  
 **代码**: 见项目页  
 **领域**: 对齐RLHF / LLM后训练 / 强化学习  
-**关键词**: 自由形式生成、对抗 Critic、动态 rubric 验证、DPO、奖励作弊
+**关键词**: 自由形式生成、对抗 Critic、动态 rubric 验证、DPO、奖励作弊  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/](https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/)  
 
 ## 一句话总结
 RLAC 把"输出要满足海量隐式 rubric"的自由形式生成后训练，重写成生成器和一个可学习 Critic 之间的极小极大博弈——Critic 每次只挑一条最可能失败的 rubric 交给外部验证器核验，从而免去逐条枚举所有 rubric，在传记事实性和代码生成上既超过穷举验证又超过奖励模型，验证调用最多省 5.7×。

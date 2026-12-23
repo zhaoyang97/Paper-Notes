@@ -13,6 +13,9 @@ tags:
   - "物理仿真数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articraft: An Agentic System for Scalable Articulated 3D Asset Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5ygNle8IdK](https://openreview.net/forum?id=5ygNle8IdK)  
 **代码**: [https://articraft3d.github.io](https://articraft3d.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 铰接3D资产生成, 智能体系统, 代码即几何, 领域特定SDK, 物理仿真数据
+**关键词**: 铰接3D资产生成, 智能体系统, 代码即几何, 领域特定SDK, 物理仿真数据  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/](https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/)  
 
 ## 一句话总结
 提出端到端铰接3D生成智能体系统 Articraft，将资产生成重构为面向领域SDK的可执行代码编写与测试驱动修复闭环，无需昂贵的渲染视觉反馈即可轻量化生成结构严密且支持物理仿真的铰接资产，并构建了涵盖245个类别的首个万级铰接3D数据集 Articraft-10K。

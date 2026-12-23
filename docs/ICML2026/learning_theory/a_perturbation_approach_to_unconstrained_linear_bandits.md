@@ -13,6 +13,9 @@ tags:
   - "高概率界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Perturbation Approach to Unconstrained Linear Bandits
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码（理论论文，缓存未提供代码仓库）  
 **领域**: 优化 / 在线学习 / Bandit理论  
 **关键词**: 无约束线性bandit、在线线性优化、扰动估计、动态regret、高概率界  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/](https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/)  
 
 ## 一句话总结
 本文重新审视 Abernethy 等人的扰动式 bandit linear optimization 思路，提出 PABLO 归约，把无约束线性 bandit 转成可调用任意 OLO 子程序的问题，并由此得到 comparator-adaptive 静态/动态 regret、高概率界以及若干下界讨论。

@@ -13,13 +13,17 @@ tags:
   - "自动驾驶仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrITTI: Primitive-based Generation of Controllable and Editable 3D Semantic Urban Scenes
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.19117](https://arxiv.org/abs/2506.19117)  
 **代码**: https://raniatze.github.io/pritti/ (有，项目主页含源码)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D语义场景生成, primitive表示, 隐空间扩散, 可编辑性, 自动驾驶仿真
+**关键词**: 3D语义场景生成, primitive表示, 隐空间扩散, 可编辑性, 自动驾驶仿真  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/](https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/)  
 
 ## 一句话总结
 PrITTI 用「向量化的物体几何体（cuboid/ellipsoid）+ 栅格化的地面」混合表示替代体素，先用 Layout VAE 把 3D 城市语义布局压成结构化的 2D 隐空间，再训练隐空间扩散 Transformer 做可控生成，在 KITTI-360 上以更低显存、更快推理和更强可编辑性达到 SOTA，并天然支持场景编辑 / inpainting / outpainting / 街景合成等下游任务。

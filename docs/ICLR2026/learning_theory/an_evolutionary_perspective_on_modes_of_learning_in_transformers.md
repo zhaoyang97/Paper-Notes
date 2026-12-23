@@ -14,13 +14,17 @@ tags:
   - "学习成本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An evolutionary perspective on modes of learning in Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ubZyHPhnK](https://openreview.net/forum?id=5ubZyHPhnK)  
 **代码**: 待公开  
 **领域**: 学习理论 / Transformer 学习动力学  
-**关键词**: 上下文学习, 权重内学习, 环境稳定性, 线索可靠性, 学习成本
+**关键词**: 上下文学习, 权重内学习, 环境稳定性, 线索可靠性, 学习成本  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/](https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/)  
 
 ## 一句话总结
 这篇论文借用演化生物学中“可塑性 vs 遗传同化”的视角，把 Transformer 在上下文学习（ICL）与权重内学习（IWL）之间的选择解释为由环境稳定性、提示线索可靠性和策略学习成本共同决定的学习动力学问题。

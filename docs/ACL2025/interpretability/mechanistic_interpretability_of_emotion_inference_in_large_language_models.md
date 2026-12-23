@@ -13,13 +13,17 @@ tags:
   - "生成引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Interpretability of Emotion Inference in Large Language Models
 
 **会议**: ACL2025  
 **arXiv**: [2502.05489](https://arxiv.org/abs/2502.05489)  
 **代码**: GitHub（论文中提到）  
 **领域**: 可解释性  
-**关键词**: 机制可解释性, 情感推理, 激活修补, 认知评估理论, 生成引导
+**关键词**: 机制可解释性, 情感推理, 激活修补, 认知评估理论, 生成引导  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/](https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/)  
 
 ## 一句话总结
 

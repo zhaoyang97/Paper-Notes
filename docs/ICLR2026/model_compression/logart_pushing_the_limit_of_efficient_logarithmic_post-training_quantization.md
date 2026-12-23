@@ -13,13 +13,17 @@ tags:
   - "硬件友好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogART: Pushing the Limit of Efficient Logarithmic Post-Training Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V85HbymBLW](https://openreview.net/forum?id=V85HbymBLW)  
 **代码**: https://github.com/logart-lab/logart  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 对数量化, 可学习舍入, 动态底数, 硬件友好
+**关键词**: 后训练量化, 对数量化, 可学习舍入, 动态底数, 硬件友好  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/](https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/)  
 
 ## 一句话总结
 LogART 首次把"可学习舍入"引入对数域后训练量化（log-PTQ），再配上一个支持动态多底数、非对称、抗离群的对数量化器和高效超参搜索，把对数 PTQ 推到 3/4-bit 超低位宽，在 LLM、CNN、ViT 上同时拿到 SOTA 精度和更省面积/功耗的乘法器无关硬件。

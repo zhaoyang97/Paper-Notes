@@ -13,13 +13,17 @@ tags:
   - "扩散模型推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VFScale: Intrinsic Reasoning through Verifier-Free Test-time Scalable Diffusion Model
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.01989](https://arxiv.org/abs/2502.01989)  
 **代码**: [https://github.com/AI4Science-WestlakeU/VFScale](https://github.com/AI4Science-WestlakeU/VFScale)  
 **领域**: 扩散模型/推理  
-**关键词**: 测试时缩放, 无验证器, 能量函数, 蒙特卡洛树搜索, 扩散模型推理
+**关键词**: 测试时缩放, 无验证器, 能量函数, 蒙特卡洛树搜索, 扩散模型推理  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/](https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/)  
 
 ## 一句话总结
 VFScale提出无需外部验证器的测试时可缩放扩散模型，通过MRNCL损失和KL正则化改善能量景观使其内在能量函数可作为验证器，结合混合MCTS去噪实现高效搜索，在6×6训练的迷宫模型能解决88%的15×15迷宫，而标准扩散模型完全失败。

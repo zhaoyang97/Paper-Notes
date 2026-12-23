@@ -13,13 +13,17 @@ tags:
   - "非对称编解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra-Low Bitrate Perceptual Image Compression with Shallow Encoder
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Ultra-Low_Bitrate_Perceptual_Image_Compression_with_Shallow_Encoder_CVPR_2026_paper.html)  
 **代码**: https://github.com/LuizScarlet/AEIC  
 **领域**: 模型压缩 / 图像压缩  
-**关键词**: 超低码率压缩, 浅编码器, 单步扩散解码, 特征蒸馏, 非对称编解码
+**关键词**: 超低码率压缩, 浅编码器, 单步扩散解码, 特征蒸馏, 非对称编解码  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/](https://papernotes.org/CVPR2026/model_compression/ultra-low_bitrate_perceptual_image_compression_with_shallow_encoder/)  
 
 
 ## 一句话总结

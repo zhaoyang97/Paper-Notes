@@ -13,12 +13,16 @@ tags:
   - "AudioSet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unmute the Patch Tokens: Rethinking Probing in Multi-Label Audio Classification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FbY5Co2NWk](https://openreview.net/forum?id=FbY5Co2NWk)  
 **领域**: 音频/语音 / 自监督表示  
-**关键词**: 音频自监督, 探针评估, 多标签分类, 原型池化, AudioSet
+**关键词**: 音频自监督, 探针评估, 多标签分类, 原型池化, AudioSet  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/](https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/)  
 
 ## 一句话总结
 作者指出音频自监督模型在 AudioSet 上不得不靠昂贵 fine-tuning 拿 SOTA、而轻量 linear probe 表现差，根因不是 embedding 不行而是「全局池化瓶颈」——`[cls]`-token 把分散、局部的声音事件压成一个向量丢了信息；他们提出**二值化原型探针（protobin）**，用一组即时二值化的类无关原型对完整 token map 做按类、多向量聚合，简单到只加一个原型层却显著超过 linear 与 attentive 探针，把探针重新确立为评估音频 SSL 的高效、可信范式。

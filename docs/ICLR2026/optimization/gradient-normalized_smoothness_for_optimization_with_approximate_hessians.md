@@ -14,6 +14,9 @@ tags:
   - "Fisher/Gauss-Newton"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Normalized Smoothness for Optimization with Approximate Hessians
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/epfml/grad-norm-smooth](https://github.com/epfml/grad-norm-smooth)  
 **领域**: optimization  
 **关键词**: 二阶优化, 近似 Hessian, 梯度正则化牛顿法, 全局收敛, 自适应步长, Fisher/Gauss-Newton  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/](https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/)  
 
 ## 一句话总结
 本文提出"梯度归一化光滑性"(Gradient-Normalized Smoothness)这一与具体问题类无关的局部刻画，让带梯度正则化、使用近似 Hessian 的牛顿型方法自动适配到正确的光滑性类，从而在凸/非凸目标上恢复精确牛顿法的最优全局收敛率。

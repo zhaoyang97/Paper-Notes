@@ -13,13 +13,17 @@ tags:
   - "alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing while Preserving Monotonicity in Comparison-based Preference Learning Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08616](https://arxiv.org/abs/2506.08616)  
 **代码**: [github.com/pevab/gbtlab2](https://github.com/pevab/gbtlab2)  
 **领域**: LLM对齐  
-**关键词**: preference learning, monotonicity, Bradley-Terry, diffusion prior, alignment
+**关键词**: preference learning, monotonicity, Bradley-Terry, diffusion prior, alignment  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/](https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/)  
 
 ## 一句话总结
 

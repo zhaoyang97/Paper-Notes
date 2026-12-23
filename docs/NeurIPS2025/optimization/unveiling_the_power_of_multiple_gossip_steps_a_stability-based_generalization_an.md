@@ -13,13 +13,17 @@ tags:
   - "数据异构性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Power of Multiple Gossip Steps: A Stability-Based Generalization Analysis in Decentralized Training
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.07980](https://arxiv.org/abs/2510.07980)  
 **代码**: 无  
 **领域**: 分布式优化 / 泛化理论  
-**关键词**: 去中心化SGD, Gossip通信, 泛化界, 算法稳定性, 数据异构性
+**关键词**: 去中心化SGD, Gossip通信, 泛化界, 算法稳定性, 数据异构性  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/](https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/)  
 
 ## 一句话总结
 本文首次从算法稳定性角度分析去中心化 SGD（DSGD）中多步 Gossip 通信（MGS）的泛化效果，证明 MGS 以指数速率减少优化误差从而收紧泛化界，但即使 Gossip 步数趋于无穷也无法完全弥合与中心化训练的泛化差距。

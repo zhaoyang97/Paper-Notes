@@ -14,6 +14,9 @@ tags:
   - "DataComp"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matched Data, Better Models: Target Aligned Data Filtering with Sparse Autoencoders
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 数据筛选 / 子模优化 / 视觉语言预训练  
 **关键词**: 数据选择, 稀疏自编码器, 子模优化, 分布匹配, CLIP, DataComp  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/](https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/)  
 
 ## 一句话总结
 用稀疏自编码器把 CLIP 特征拆成"可计数"的单义概念，再把数据筛选建模成"让选中子集的概念分布去逼近目标分布"的子模最大化问题（SDM），在 DataComp-medium 上以更少样本和 5× 更少 GPU 时数逼近 SOTA。

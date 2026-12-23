@@ -13,13 +13,17 @@ tags:
   - "多模态数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUMAPS-4D: A Multimodal Dataset for HUman Motion Analysis with Physiological and Semantic informations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dabrowski_HUMAPS-4D_A_Multimodal_Dataset_for_HUman_Motion_Analysis_with_Physiological_CVPR_2026_paper.html)  
 **代码**: 数据集主页 https://humaps4d.wp.imt.fr/（受控授权访问）  
 **领域**: 人体理解 / 多模态数据集  
-**关键词**: 人体运动分析、足底压力、可穿戴传感、隐私保护、多模态数据集
+**关键词**: 人体运动分析、足底压力、可穿戴传感、隐私保护、多模态数据集  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/](https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/)  
 
 ## 一句话总结
 HUMAPS-4D 是一个把"光学动捕 + 多视角 RGB + IMU + 足底压力鞋垫 + 表面肌电(sEMG) + 人体测量 + 三层语义标注"全部时间同步在同一标准协议下的大规模人体运动数据集（32 人 × 30 动作 × 10 次 × 14 小时 = 576 万帧），目标是让"不依赖摄像头、靠足底压力等生理信号推断全身 3D 姿态/动作"成为可严谨 benchmark 的研究方向。

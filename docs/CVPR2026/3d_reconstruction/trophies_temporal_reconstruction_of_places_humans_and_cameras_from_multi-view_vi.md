@@ -13,12 +13,16 @@ tags:
   - "接触约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TROPHIES: Temporal Reconstruction of Places, Humans, and Cameras from Multi-view Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TROPHIES_Temporal_Reconstruction_of_Places_Humans_and_Cameras_from_Multi-view_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
-**关键词**: 多视角视频, 人体-场景联合重建, 4D重建, 相机位姿, 接触约束
+**关键词**: 多视角视频, 人体-场景联合重建, 4D重建, 相机位姿, 接触约束  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/](https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/)  
 
 ## 一句话总结
 TROPHIES 提出"多视角视频下统一重建人体、场景、相机"这一新任务，用一个解耦的人体分支 + 即插即用的场景分支 + 全局对齐优化模块，把动态人体、静态几何和相机轨迹放进同一个度量一致的 4D 世界坐标系，在 EgoHumans / EgoExo4D 上把 W-MPJPE 砍掉一半以上。

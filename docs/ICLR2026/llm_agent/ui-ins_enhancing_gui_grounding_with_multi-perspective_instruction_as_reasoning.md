@@ -13,13 +13,17 @@ tags:
   - "数据清洗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UI-Ins: Enhancing GUI Grounding with Multi-Perspective Instruction-as-Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dsQHm7YX9c](https://openreview.net/forum?id=dsQHm7YX9c)  
 **代码**: 有（论文称 All code and models are released）  
 **领域**: Agent / 多模态VLM  
-**关键词**: GUI grounding, 指令多视角, 指令即推理, SFT+GRPO, 数据清洗
+**关键词**: GUI grounding, 指令多视角, 指令即推理, SFT+GRPO, 数据清洗  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/](https://papernotes.org/ICLR2026/llm_agent/ui-ins_enhancing_gui_grounding_with_multi-perspective_instruction_as_reasoning/)  
 
 ## 一句话总结
 这篇论文把"自然语言指令"从被动输入升级为主动的推理路径（Instruction-as-Reasoning）：先用数据流水线清洗噪声标注并把每条指令扩成外观/功能/位置/意图四种视角，再用 SFT 教模型把"改写出某一视角的指令"当作显式推理、最后用 GRPO 让模型自己挑选/组合最有效的视角，得到的 UI-Ins-7B/32B 在 5 个 GUI grounding 基准上刷到 SOTA（UI-I2E-Bench 87.3%、ScreenSpot-Pro 57.0%），并在 AndroidWorld 在线 agent 上取得 74.1% 成功率。

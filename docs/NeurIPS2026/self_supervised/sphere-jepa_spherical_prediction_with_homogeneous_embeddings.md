@@ -12,13 +12,17 @@ tags:
   - "Cramér-Wold定理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHERE-JEPA: Spherical Prediction with Homogeneous Embeddings
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26900](https://arxiv.org/abs/2605.26900)  
 **OpenReview**: [https://openreview.net/forum?id=yZ1VgiAJie](https://openreview.net/forum?id=yZ1VgiAJie)  
 **领域**: 其他  
-**关键词**: 自监督学习, 超球面均匀性, 联合嵌入预测架构, 极小化极大最优性, Cramér-Wold定理
+**关键词**: 自监督学习, 超球面均匀性, 联合嵌入预测架构, 极小化极大最优性, Cramér-Wold定理  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/](https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/)  
 
 ## 一句话总结
 针对自监督学习中欧氏各向同性高斯先验因局部密度倾斜破坏近邻估计的缺陷，本文从极小化极大预测风险出发，证明了超球面均匀分布是线性回归、k 近邻与指数核岭回归的唯一样本最优几何分布，并据此提出利用 Cramér–Wold 随机切片投影与 Epps–Pulley 检验约束特征超球面均匀性的 SPHERE-JEPA 框架，在 ImageNet-1K 线性探测与非参数化纹理检索上均取得显著性能增益。

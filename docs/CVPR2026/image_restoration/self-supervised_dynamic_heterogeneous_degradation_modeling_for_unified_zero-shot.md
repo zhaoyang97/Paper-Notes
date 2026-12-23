@@ -13,13 +13,17 @@ tags:
   - "潜空间扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Dynamic Heterogeneous Degradation Modeling for Unified Zero-Shot Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Self-supervised_Dynamic_Heterogeneous_Degradation_Modeling_for_Unified_Zero-Shot_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/yangjinglyy/UP-ZeroIR  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: 零样本图像恢复, 退化建模, 广义高斯分布, 后验采样, 潜空间扩散
+**关键词**: 零样本图像恢复, 退化建模, 广义高斯分布, 后验采样, 潜空间扩散  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/](https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/)  
 
 ## 一句话总结
 UP-ZeroIR 发现噪声/雾霾/低光等异质退化在潜空间里都能被一个两参数的广义高斯分布（GGD）刻画，于是把退化建模重写成"分布对齐"问题，再配上一个自评估质量、动态调整采样轨迹的策略，让预训练扩散模型在不重训的零样本设定下同时刷新单退化与混合退化的恢复 SOTA。

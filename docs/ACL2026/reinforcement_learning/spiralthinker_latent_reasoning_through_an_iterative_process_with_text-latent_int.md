@@ -13,13 +13,17 @@ tags:
   - "隐式思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpiralThinker: Latent Reasoning through an Iterative Process with Text-Latent Interleaving
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.08983](https://arxiv.org/abs/2511.08983)  
 **代码**: [GitHub](https://github.com/shengminp/SpiralThinker)  
 **领域**: 强化学习  
-**关键词**: 潜在推理, 迭代精炼, 文本-潜在交替, 渐进对齐, 隐式思维链
+**关键词**: 潜在推理, 迭代精炼, 文本-潜在交替, 渐进对齐, 隐式思维链  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/](https://papernotes.org/ACL2026/reinforcement_learning/spiralthinker_latent_reasoning_through_an_iterative_process_with_text-latent_int/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "slot 标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMAN-Bench: A Cross-System Benchmark for Mobile Agents under Single- and Multi-path, Ambiguous, and Noisy Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IWDpCaSF9Q](https://openreview.net/forum?id=IWDpCaSF9Q)  
 **代码**: https://github.com/gezelligheid0314/SMAN-Bench  
 **领域**: Agent / 多模态VLM / Benchmark  
-**关键词**: 移动 GUI Agent、多路径评测、噪声鲁棒性、主动交互、slot 标注
+**关键词**: 移动 GUI Agent、多路径评测、噪声鲁棒性、主动交互、slot 标注  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/](https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/)  
 
 ## 一句话总结
 SMAN-Bench 把一个 300 万页的图结构手机操作语料（Mobile3M）改造成一个移动 Agent 评测基准：用 slot 模板自动给多条轨迹标注同一条指令，从而支持「离线多路径」评测（一条指令可以有多种正确走法），并额外造了带广告噪声和模糊指令两个子集，系统性地测出现有 VLM Agent 在真实脏环境和需要主动追问时的明显短板。

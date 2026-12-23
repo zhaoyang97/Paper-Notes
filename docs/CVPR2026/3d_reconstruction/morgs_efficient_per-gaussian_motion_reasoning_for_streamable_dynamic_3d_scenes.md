@@ -13,13 +13,17 @@ tags:
   - "流式重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRGS: Efficient Per-Gaussian Motion Reasoning for Streamable Dynamic 3D Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_MoRGS_Efficient_Per-Gaussian_Motion_Reasoning_for_Streamable_Dynamic_3D_Scenes_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 在线4D重建, 高斯泼溅, 逐高斯运动, 光流监督, 流式重建
+**关键词**: 在线4D重建, 高斯泼溅, 逐高斯运动, 光流监督, 流式重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/)  
 
 ## 一句话总结
 MoRGS 在流式动态场景的在线 3DGS 重建里，用稀疏关键视角光流显式监督「逐高斯运动」，再叠加一个可学习的逐高斯运动偏移场纠正稀疏光流的视角不一致，并用逐高斯运动置信度只对真正动起来的高斯做残差更新，从而在保持流式低延迟的同时把渲染质量和运动保真度都做到在线方法 SOTA。

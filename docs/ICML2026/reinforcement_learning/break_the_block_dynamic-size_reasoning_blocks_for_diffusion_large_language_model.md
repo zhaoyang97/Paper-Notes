@@ -13,13 +13,17 @@ tags:
   - "推理一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02263](https://arxiv.org/abs/2605.02263)  
 **代码**: https://github.com/YanJiangJerry/Block-R1 (有)  
 **领域**: LLM推理 / 扩散语言模型 / 强化学习  
-**关键词**: dLLM, GRPO, 动态块大小, 熵单调下降, 推理一致性
+**关键词**: dLLM, GRPO, 动态块大小, 熵单调下降, 推理一致性  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/](https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/)  
 
 ## 一句话总结
 针对扩散语言模型 (dLLM) 半自回归生成时"块大小固定"破坏推理逻辑链的问题，本文提出 b1：用 RL 学一个块结束指示 token 来生成动态长度块，并用一个"块级熵单调下降 (Monotonic Entropy Descent, MED) 奖励"驱动连贯推理，作为即插即用的奖励项接入现有 dLLM RL 框架（Diffu-GRPO/GDPO/d1/wd1），在 Countdown 上将 wd1 从 39.45 推到 58.98。

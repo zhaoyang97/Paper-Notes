@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Multimodal Driving Scenes via Next-Scene Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14945](https://arxiv.org/abs/2503.14945)  
 **代码**: [https://yanhaowu.github.io/UMGen](https://yanhaowu.github.io/UMGen) (项目页)  
 **领域**: 自动驾驶 / 场景生成  
-**关键词**: 多模态场景生成, 自回归模型, 驾驶仿真, 下一场景预测, 时序一致性
+**关键词**: 多模态场景生成, 自回归模型, 驾驶仿真, 下一场景预测, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/](https://papernotes.org/CVPR2025/autonomous_driving/generating_multimodal_driving_scenes_via_next-scene_prediction/)  
 
 ## 一句话总结
 

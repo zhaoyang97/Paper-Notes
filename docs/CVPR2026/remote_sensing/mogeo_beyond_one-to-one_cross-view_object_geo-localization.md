@@ -13,13 +13,17 @@ tags:
   - "注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOGeo: Beyond One-to-One Cross-View Object Geo-localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_MOGeo_Beyond_One-to-One_Cross-View_Object_Geo-localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/LV-BO001/MOGeo （承诺开源）  
 **领域**: 遥感 / 跨视图地理定位  
-**关键词**: 跨视图定位、多目标、脉冲位置编码、卫星-地面匹配、注意力
+**关键词**: 跨视图定位、多目标、脉冲位置编码、卫星-地面匹配、注意力  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/](https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/)  
 
 ## 一句话总结
 针对现有「跨视图目标地理定位（CVOGL）只能一张图定位单个目标」的不切实际假设，本文提出多目标版新任务 CVMOGL、配套 CMLocation 基准（25,520 对图像、63,888 个实例），并设计端到端方法 MOGeo——核心是用类 Dirac 脉冲的 one-hot 位置编码把每个查询目标钉成锐利的注意力峰，配合跨视图多特征融合与目标间相似度损失，在多目标场景下显著超过 DetGeo/VAGeo。

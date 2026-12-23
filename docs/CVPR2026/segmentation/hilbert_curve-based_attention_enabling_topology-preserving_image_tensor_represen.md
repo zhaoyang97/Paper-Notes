@@ -13,13 +13,17 @@ tags:
   - "无人机巡检"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert Curve-Based Attention Enabling Topology-Preserving Image Tensor Representation for Semantic Segmentation Network
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Hilbert_Curve-Based_Attention_Enabling_Topology-Preserving_Image_Tensor_Representation_for_Semantic_CVPR_2026_paper.html)  
 **代码**: https://github.com/mumu-k/TPSegformer  
 **领域**: 语义分割  
-**关键词**: 建筑缺陷分割、希尔伯特曲线、拓扑保持、自注意力、无人机巡检
+**关键词**: 建筑缺陷分割、希尔伯特曲线、拓扑保持、自注意力、无人机巡检  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/](https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/)  
 
 ## 一句话总结
 针对无人机拍摄的建筑表面缺陷分割，本文提出 TPSegformer，在解码器的注意力计算前用**希尔伯特曲线**而非传统行优先展开把二维特征压成一维序列，从而在降维时保住像素的空间邻接关系，再配合双分支特征增强、高低分辨率融合和 Dice+边缘联合辅助监督，在自建 BD3 缺陷数据集上拿到 80.77% mIoU / 90.22% Acc。

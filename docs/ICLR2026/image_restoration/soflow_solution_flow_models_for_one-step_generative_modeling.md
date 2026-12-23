@@ -13,13 +13,17 @@ tags:
   - "JVP-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoFlow: Solution Flow Models for One-Step Generative Modeling
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.15657](https://arxiv.org/abs/2512.15657)  
 **代码**: [https://github.com/zlab-princeton/SoFlow](https://github.com/zlab-princeton/SoFlow)  
 **领域**: 扩散模型 / 单步生成  
-**关键词**: solution function, flow matching, one-step generation, consistency loss, JVP-free
+**关键词**: solution function, flow matching, one-step generation, consistency loss, JVP-free  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/](https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/)  
 
 ## 一句话总结
 提出 Solution Flow Models (SoFlow)，直接学习速度 ODE 的解函数 $f(x_t, t, s)$（将 $t$ 时刻的 $x_t$ 映射到 $s$ 时刻的解），通过 Flow Matching 损失 + 无需 JVP 的解一致性损失从头训练，在 ImageNet 256 上 1-NFE FID 优于 MeanFlow（XL/2: 2.96 vs 3.43）。

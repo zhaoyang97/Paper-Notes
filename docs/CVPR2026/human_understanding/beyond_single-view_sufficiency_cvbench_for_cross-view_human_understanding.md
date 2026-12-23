@@ -13,6 +13,9 @@ tags:
   - "时空推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single-View Sufficiency: CVBench for Cross-View Human Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 人体理解 / 多模态VLM  
 **关键词**: 跨视角理解, MLLM评测基准, 多视角融合, 单视角偏置, 时空推理  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/](https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/)  
 
 ## 一句话总结
 针对现有 MLLM 基准默认"单视角足够"、只奖励单图识别的漏洞，本文构造 CVBench——3000 道每题都被强制验证"单视角不可解、跨视角才可解"的人体理解题（12 个时空任务、4 路同步相机），评测发现最强模型也落后人类近 50 分，并诊断出贯穿所有模型的系统性失败机制"单视角偏置"。

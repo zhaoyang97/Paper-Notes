@@ -13,13 +13,17 @@ tags:
   - "surrogate scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05528](https://arxiv.org/abs/2505.05528)  
 **代码**: [GitHub](https://github.com/HanxunH/X-Transfer)  
 **领域**: AI安全 / 对抗攻击  
-**关键词**: adversarial attack, CLIP, universal adversarial perturbation, transferability, surrogate scaling
+**关键词**: adversarial attack, CLIP, universal adversarial perturbation, transferability, surrogate scaling  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/](https://papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/)  
 
 ## 一句话总结
 

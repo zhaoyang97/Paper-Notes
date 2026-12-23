@@ -13,13 +13,17 @@ tags:
   - "长程任务规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.21198](https://arxiv.org/abs/2602.21198)  
 **代码**: [https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning](https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning)  
 **领域**: 机器人  
-**关键词**: 具身智能体, 测试时规划, 反思机制, 测试时训练, 长程任务规划
+**关键词**: 具身智能体, 测试时规划, 反思机制, 测试时训练, 长程任务规划  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/](https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/)  
 
 ## 一句话总结
 提出了具身大模型反思性测试时规划框架（Reflective Test-Time Planning），将人类“行动中反思”（前向模拟采样）与“行动后反思”（基于追溯性评估的双重循环测试时训练）统一，让具身智能体在长程部署中学会从试错中持续学习。

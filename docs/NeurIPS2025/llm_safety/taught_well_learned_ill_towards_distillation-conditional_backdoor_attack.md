@@ -13,13 +13,17 @@ tags:
   - "模型安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taught Well, Learned Ill: Towards Distillation-Conditional Backdoor Attack
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23871](https://arxiv.org/abs/2509.23871)  
 **代码**: [GitHub](https://github.com/WhitolfChen/SCAR)  
 **领域**: 安全  
-**关键词**: 知识蒸馏, backdoor attack, 双层优化, 隐式微分, 模型安全
+**关键词**: 知识蒸馏, backdoor attack, 双层优化, 隐式微分, 模型安全  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/](https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/)  
 
 ## 一句话总结
 本文提出了蒸馏条件后门攻击（DCBA）范式及其实现方法SCAR，通过双层优化在教师模型中植入"休眠"后门，该后门在教师模型上不可检测但会在知识蒸馏过程中被激活传递到学生模型，即使蒸馏数据集完全干净。

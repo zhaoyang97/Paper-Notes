@@ -13,13 +13,17 @@ tags:
   - "隐私泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 特征反演攻击, Split DNN, 黑盒攻击, Flow Matching, 隐私泄露
+**关键词**: 特征反演攻击, Split DNN, 黑盒攻击, Flow Matching, 隐私泄露  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/](https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/)  
 
 ## 一句话总结
 针对 Split DNN（边端跑头部、云端跑尾部）传输的中间特征，提出黑盒、数据高效的特征反演框架 FIA-Flow：先用 LFSAM 把任务特征对齐到 VAE 隐空间，再用确定性 Flow Matching（DIFM）一步把"离流形"的隐码拉回自然图像流形，仅用 <4096 张训练样本就能从中间特征高保真重建出原始私有图像。

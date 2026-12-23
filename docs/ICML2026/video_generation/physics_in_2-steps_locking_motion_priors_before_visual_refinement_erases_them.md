@@ -13,6 +13,9 @@ tags:
   - "免训练引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics in 2-Steps: Locking Motion Priors Before Visual Refinement Erases Them
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://dnwjddl.github.io/phaselock/ （项目主页）  
 **领域**: 视频生成 / 扩散模型  
 **关键词**: 图生视频, 物理一致性, 相位侵蚀, 频域分析, 免训练引导  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/](https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/)  
 
 ## 一句话总结
 这篇论文发现图生视频扩散模型「2 步推理比 50 步推理物理更靠谱」，把根因定位到去噪过程中相位谱被侵蚀，于是提出免训练的 PhaseLock——从 2 步推理里抽出运动先验，再用 Latent Delta Guidance 注入到高保真去噪轨迹中，平均把物理一致性提升 6.2 分，几乎不增加开销（1.06× 时间、1.02× 显存）。

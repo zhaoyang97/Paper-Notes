@@ -13,13 +13,17 @@ tags:
   - "VLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoFigure: Generating and Refining Publication-Ready Scientific Illustrations
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03828](https://arxiv.org/abs/2602.03828)  
 **代码**: [https://github.com/ResearAI/AutoFigure](https://github.com/ResearAI/AutoFigure)  
 **领域**: 音频语音  
-**关键词**: 科学插图生成, 多智能体框架, 长文本理解, FigureBench, VLM评估
+**关键词**: 科学插图生成, 多智能体框架, 长文本理解, FigureBench, VLM评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/](https://papernotes.org/ICLR2026/llm_agent/autofigure_generating_and_refining_publication-ready_scientific_illustrations/)  
 
 ## 一句话总结
 提出AutoFigure——第一个基于"推理渲染"范式的Agent框架，通过解耦结构布局规划和美学渲染两阶段自动从长科学文本生成达到出版质量的科学插图，配合首个大规模基准FigureBench（3,300对）进行系统评估，66.7%的生成结果被原作者认为可用于camera-ready版本。

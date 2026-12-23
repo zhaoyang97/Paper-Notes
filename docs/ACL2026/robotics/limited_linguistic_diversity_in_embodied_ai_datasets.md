@@ -13,13 +13,17 @@ tags:
   - "Open X-Embodiment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limited Linguistic Diversity in Embodied AI Datasets
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03136](https://arxiv.org/abs/2601.03136)  
 **代码**: 待确认  
 **领域**: 具身智能 / 数据分析 / VLA / 语言多样性  
-**关键词**: VLA 数据集审计、词汇多样性、语义多样性、句法多样性、Open X-Embodiment
+**关键词**: VLA 数据集审计、词汇多样性、语义多样性、句法多样性、Open X-Embodiment  
+**网页版**: [https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/](https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/)  
 
 ## 一句话总结
 本文对主流 VLA 训练语料（RT-1、BRIDGE、TacoPlay、Language Table、LIBERO）做系统性"语言多样性体检"，从词汇/语义/句法三维度量化发现：VLA 数据**仅 < 2% 指令唯一、RT-1 整库只有 49 个 unique word、否定/条件句 < 1%**，远逊于指令调优语料（OASST2 93%、Alpaca 99.8% 唯一），这种"模板化贫乏"或许正是 VLA 模型对 paraphrase 脆弱、泛化失败的根源。

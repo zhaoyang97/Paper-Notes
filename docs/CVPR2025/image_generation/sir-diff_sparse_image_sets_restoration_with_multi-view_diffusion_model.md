@@ -13,13 +13,17 @@ tags:
   - "超分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIR-DIFF: Sparse Image Sets Restoration with Multi-View Diffusion Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14463](https://arxiv.org/abs/2503.14463)  
 **代码**: [项目页面](https://myc634.github.io/sirdiff/)  
 **领域**: 3D视觉  
-**关键词**: 多视角图像修复, 扩散模型, 3D一致性, 去模糊, 超分辨率
+**关键词**: 多视角图像修复, 扩散模型, 3D一致性, 去模糊, 超分辨率  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/)  
 
 ## 一句话总结
 

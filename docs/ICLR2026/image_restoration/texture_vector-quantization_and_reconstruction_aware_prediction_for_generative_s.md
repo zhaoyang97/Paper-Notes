@@ -13,13 +13,17 @@ tags:
   - "重建感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Texture Vector-Quantization and Reconstruction Aware Prediction for Generative Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OCN81ZmYYj](https://openreview.net/forum?id=OCN81ZmYYj)  
 **代码**: https://github.com/LabShuHangGU/TVQ-RAP  
 **领域**: 图像恢复 / 生成式超分辨率 / 向量量化  
-**关键词**: 超分辨率, 向量量化, 纹理码本, 直通估计器, 重建感知
+**关键词**: 超分辨率, 向量量化, 纹理码本, 直通估计器, 重建感知  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/](https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/)  
 
 ## 一句话总结
 针对 VQ 类生成式超分的两大顽疾——码本编码误差大、预测器用「码级」监督训练，本文提出**纹理向量量化（TVQ）**只把 LR 里缺失的纹理交给码本、把结构剥离出去，再用**重建感知预测（RAP）**借助直通估计器把图像级重建损失直接灌给索引预测器，从而以极小算力（38ms/图）拿到 SOTA 级感知质量。

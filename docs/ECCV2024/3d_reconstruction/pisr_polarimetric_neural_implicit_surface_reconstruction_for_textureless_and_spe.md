@@ -13,13 +13,17 @@ tags:
   - "多视图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PISR: Polarimetric Neural Implicit Surface Reconstruction for Textureless and Specular Objects
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.14331](https://arxiv.org/abs/2409.14331)  
 **代码**: 有 ([https://github.com/GCChen97/PISR](https://github.com/GCChen97/PISR))  
 **领域**: 重建与渲染  
-**关键词**: 偏振重建, 神经隐式表面, SDF, 无纹理和镜面物体, 多视图重建
+**关键词**: 偏振重建, 神经隐式表面, SDF, 无纹理和镜面物体, 多视图重建  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/](https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)  
 
 ## 一句话总结
 

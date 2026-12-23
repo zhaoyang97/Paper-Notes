@@ -13,13 +13,17 @@ tags:
   - "Learning to Rank"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Interestingness Decoded: How GPT-4o Mirrors Human Interests
 
 **会议**: ICCV2025  
 **arXiv**: [2510.13316](https://arxiv.org/abs/2510.13316)  
 **代码**: [https://github.com/fiabdu/Visual-Interestingness-Decoded](https://github.com/fiabdu/Visual-Interestingness-Decoded)  
 **领域**: 多模态VLM / 视觉理解  
-**关键词**: Visual Interestingness, GPT-4o, Large Multimodal Models, Human-AI Alignment, Learning to Rank
+**关键词**: Visual Interestingness, GPT-4o, Large Multimodal Models, Human-AI Alignment, Learning to Rank  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/](https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/)  
 
 ## 一句话总结
 系统性研究了 GPT-4o 等大型多模态模型对"图像有趣性"这一主观视觉概念的理解程度，发现 GPT-4o 与人类评判有中等正相关（配对图像一致率 73.8%），并提出利用 GPT-4o 自动标注图像对训练 learning-to-rank 模型来预测图像有趣性，超越了所有现有方法。

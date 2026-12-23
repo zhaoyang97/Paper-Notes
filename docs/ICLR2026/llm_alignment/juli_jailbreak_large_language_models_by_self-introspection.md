@@ -13,13 +13,17 @@ tags:
   - "BiasNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JULI: Jailbreak Large Language Models by Self-Introspection
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.11790](https://arxiv.org/abs/2505.11790)  
 **代码**: [JessonWong/JULI](https://github.com/JessonWong/JULI)  
 **领域**: LLM 对齐  
-**关键词**: jailbreak, logit bias, API attack, token log probability, BiasNet
+**关键词**: jailbreak, logit bias, API attack, token log probability, BiasNet  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/](https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/)  
 
 ## 一句话总结
 揭示对齐 LLM 的 top-k token log probability 中仍包含有害信息的知识泄露问题，提出 JULI——仅用不到目标模型 1% 参数量的 BiasNet 插件操纵 logit bias，在仅访问 top-5 token 概率的 API 场景下成功越狱 Gemini-2.5-Pro（Harmful Info Score 4.19/5），比 LINT 快 140 倍同时 harmfulness 提升约 2 倍。

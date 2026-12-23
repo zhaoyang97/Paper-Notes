@@ -13,6 +13,9 @@ tags:
   - "层次化嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 对齐RLHF / 价值对齐  
 **关键词**: 价值对齐、价值多元、可控强度、排序式评测、层次化嵌入  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/](https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/)  
 
 ## 一句话总结
 针对「用 LLM 给价值打绝对分极不稳定、且没法控制价值表达强度」的难题，本文提出 VALUEFLOW——一个把价值「抽取—评测—引导」串成一条流水线的统一框架，核心是分层价值嵌入空间 HIVES、用 Plackett–Luce 排序聚合得到的价值强度库 VIDB，以及基于锚点排序的强度评测器，并在 10 个模型、4 套价值理论上系统刻画了 LLM 的可引导性规律。

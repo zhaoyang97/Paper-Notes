@@ -13,13 +13,17 @@ tags:
   - "无监督分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Your Diffusion Model is Secretly an Instance Edge Detector
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2503.07982](https://arxiv.org/abs/2503.07982)  
 **代码**: [项目页面](https://shjo-april.github.io/TRACE)  
 **领域**: 实例分割 / 全景分割  
-**关键词**: 扩散模型, 实例边缘, 自注意力, IEP, 无监督分割
+**关键词**: 扩散模型, 实例边缘, 自注意力, IEP, 无监督分割  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/](https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/)  
 
 ## 一句话总结
 

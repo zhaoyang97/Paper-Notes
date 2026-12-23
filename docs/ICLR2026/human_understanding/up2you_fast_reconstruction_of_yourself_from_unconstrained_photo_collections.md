@@ -13,6 +13,9 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UP2You: Fast Reconstruction of Yourself from Unconstrained Photo Collections
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称模型与代码将开源（暂未提供链接）  
 **领域**: 人体理解  
 **关键词**: 着装人体重建, 非受限照片, 数据矫正器, 姿态相关特征聚合, SMPL-X  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/](https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/)  
 
 ## 一句话总结
 UP2You 提出"数据矫正器"范式，把一堆姿态/视角/裁剪/遮挡各不相同的随手照片，用一次前向在几秒内矫正成干净的正交多视图 RGB 与法线图，再交给传统重建算法生成高保真带纹理人体网格，整套流程 1.5 分钟、显存几乎恒定，几何与纹理指标全面超过此前需要数小时优化的方法。

@@ -13,13 +13,17 @@ tags:
   - "SDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion-Based Articulated Object Generation by Partial Point Cloud Alignment and Physical Plausibility Constraints
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00558](https://arxiv.org/abs/2508.00558)  
 **代码**: 未公开  
 **领域**: 3D生成与编辑  
-**关键词**: 铰接物体生成, 扩散模型, 点云对齐, 物理约束, SDF
+**关键词**: 铰接物体生成, 扩散模型, 点云对齐, 物理约束, SDF  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/](https://papernotes.org/ICCV2025/3d_generation/guiding_diffusion-based_articulated_object_generation_by_partial_point_cloud_ali/)  
 
 ## 一句话总结
 

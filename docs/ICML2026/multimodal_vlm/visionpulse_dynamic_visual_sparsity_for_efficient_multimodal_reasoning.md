@@ -12,13 +12,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionPulse：多模态推理中的动态视觉稀疏化
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31457](https://arxiv.org/abs/2605.31457)  
 **代码**: 待确认  
 **领域**: 多模态 VLM  
-**关键词**: 视觉令牌剪枝, 推理效率, 动态预算分配, 多模态推理
+**关键词**: 视觉令牌剪枝, 推理效率, 动态预算分配, 多模态推理  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/](https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/)  
 
 ## 一句话总结
 VisionPulse 提出训练无关的步级视觉令牌动态剪枝框架——根据每个解码步骤中变化的视觉依赖性自适应调整保留令牌数，仅保留 5% 视觉令牌的同时维持推理精度，将推理长度缩短 11.2%。

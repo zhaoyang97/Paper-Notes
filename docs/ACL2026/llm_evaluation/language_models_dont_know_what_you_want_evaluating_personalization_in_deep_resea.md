@@ -13,13 +13,17 @@ tags:
   - "user-centered eval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Don't Know What You Want: Evaluating Personalization in Deep Research Needs Real Users
 
 **会议**: ACL 2026  
 **arXiv**: [2603.16120](https://arxiv.org/abs/2603.16120)  
 **代码**: https://github.com/allenai/personalized-scholarqa-eval  
 **领域**: LLM 评测 / 个性化 / Deep Research / 人机交互  
-**关键词**: 个性化 Deep Research、LLM-as-Judge、用户研究、可解释代理、user-centered eval
+**关键词**: 个性化 Deep Research、LLM-as-Judge、用户研究、可解释代理、user-centered eval  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/](https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/)  
 
 ## 一句话总结
 作者构建了首个开源个性化 Deep Research 系统 MyScholarQA（profile → action → report 三段式），在 16 项离线指标上几乎全胜其它 DR baseline；但 21 位真实研究员的 90 分钟访谈揭示了 9 类离线评测完全检测不到的个性化失败模式，且四个主流 LLM judge 都预测不准用户满意度，给"用 LLM judge 替代真实用户"敲响了警钟。

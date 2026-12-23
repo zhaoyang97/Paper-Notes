@@ -13,13 +13,17 @@ tags:
   - "特征恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14111](https://arxiv.org/abs/2602.14111)  
 **OpenReview**: [https://openreview.net/forum?id=nWEGPx5sz8](https://openreview.net/forum?id=nWEGPx5sz8)  
 **领域**: 可解释性  
-**关键词**: 稀疏自编码器, 机械可解释性, 随机基线, 懒惰训练机制, 特征恢复
+**关键词**: 稀疏自编码器, 机械可解释性, 随机基线, 懒惰训练机制, 特征恢复  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/](https://papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/)  
 
 ## 一句话总结
 本文通过已知真值的合成数据实验与三种冻结随机参数基线（Frozen/Soft-Frozen Decoder 及 Frozen Encoder），揭示了现有稀疏自编码器（SAE）即使达到 71% 的解释方差也仅能恢复 9% 的真实特征，且完全训练的 SAE 在自动解释度、稀疏探测和因果编辑指标上几乎无法超越随机基线，有力挑战了高重构与单义性代表真实内部机制解耦的学界假设。

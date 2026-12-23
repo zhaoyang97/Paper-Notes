@@ -13,13 +13,17 @@ tags:
   - "梯度影响力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient Medical Reasoning with Minimal Fine-Tuning Data
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.01450](https://arxiv.org/abs/2508.01450)  
 **代码**: [GitHub](https://github.com/mihara-bot/DIQ)  
 **领域**: 医学NLP  
-**关键词**: 数据选择, 医学推理, 大语言模型, SFT, 梯度影响力
+**关键词**: 数据选择, 医学推理, 大语言模型, SFT, 梯度影响力  
+**网页版**: [https://papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/](https://papernotes.org/CVPR2026/medical_nlp/towards_efficient_medical_reasoning_with_minimal_fine-tuning_data/)  
 
 ## 一句话总结
 

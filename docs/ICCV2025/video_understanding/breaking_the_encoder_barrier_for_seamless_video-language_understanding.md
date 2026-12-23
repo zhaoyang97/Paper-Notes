@@ -13,13 +13,17 @@ tags:
   - "hybrid resolution"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Encoder Barrier for Seamless Video-Language Understanding
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.18422](https://arxiv.org/abs/2503.18422)  
 **代码**: 无  
 **领域**: 视频理解 / 视频大语言模型  
-**关键词**: encoder-free, Video-LLM, token merging, video guidance, hybrid resolution
+**关键词**: encoder-free, Video-LLM, token merging, video guidance, hybrid resolution  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/](https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/)  
 
 ## 一句话总结
 

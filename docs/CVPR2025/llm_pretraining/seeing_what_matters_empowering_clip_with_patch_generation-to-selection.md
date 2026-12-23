@@ -13,13 +13,17 @@ tags:
   - "语义保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What Matters: Empowering CLIP with Patch Generation-to-Selection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17080](https://arxiv.org/abs/2503.17080)  
 **代码**: [GitHub](https://github.com/NUST-Machine-Intelligence-Laboratory/CLIP-PGS)  
 **领域**: LLM评测  
-**关键词**: CLIP训练效率, Patch掩码策略, 边缘检测, 最优传输正则化, 语义保持
+**关键词**: CLIP训练效率, Patch掩码策略, 边缘检测, 最优传输正则化, 语义保持  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/](https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/)  
 
 ## 一句话总结
 

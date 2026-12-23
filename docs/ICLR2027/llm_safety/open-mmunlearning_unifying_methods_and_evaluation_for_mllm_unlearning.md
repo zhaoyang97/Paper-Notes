@@ -13,6 +13,9 @@ tags:
   - "指标元评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=sDQ8S6CKCh](https://openreview.net/forum?id=sDQ8S6CKCh)  
 **代码**: [https://github.com/JunkaiChen1/Open-MMunlearning](https://github.com/JunkaiChen1/Open-MMunlearning)  
 **领域**: LLM 安全  
-**关键词**: 多模态机器遗忘, MLLM 安全与隐私, 统一评测框架, 鲁棒性审计, 指标元评估
+**关键词**: 多模态机器遗忘, MLLM 安全与隐私, 统一评测框架, 鲁棒性审计, 指标元评估  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/](https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/)  
 
 ## 一句话总结
 本文提出开源可扩展的多模态大模型遗忘统一框架 Open-MMUnlearning，整合 5 个基准、4 大模型家族的 8 个 MLLM、12 种遗忘方法及三类攻击面鲁棒性审计，并在统一协议下对比 10 种代表方法、对 13 项遗忘指标开展忠实度与鲁棒性元评估。

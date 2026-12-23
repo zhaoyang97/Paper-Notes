@@ -13,13 +13,17 @@ tags:
   - "难度剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Dataset Distillation: Hard Truths about Soft Labels
 
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2604.18811](https://arxiv.org/abs/2604.18811)  
 **代码**: 无（截至笔记时未在摘要中给出）  
 **领域**: 模型压缩 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 软标签, coreset, 计算预算, 难度剪枝
+**关键词**: 数据集蒸馏, 软标签, coreset, 计算预算, 难度剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/](https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/)  
 
 > ⚠️ 本篇 arXiv HTML 全文暂未发布（`/html/` 返回 404），笔记基于摘要 + 公开信息的**尽力还原**版本。文中带 ⚠️ 的具体数字/实现细节请以原文为准。
 

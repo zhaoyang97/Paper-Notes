@@ -13,13 +13,17 @@ tags:
   - "图文检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAG4DMC: Retrieval-Augmented Generation for Data-Level Modality Completion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6LA7KDjNsy](https://openreview.net/forum?id=6LA7KDjNsy)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 检索增强生成  
-**关键词**: 缺失模态补全, 检索增强生成, 双知识库, 跨模态对齐, 图文检索
+**关键词**: 缺失模态补全, 检索增强生成, 双知识库, 跨模态对齐, 图文检索  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/](https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/)  
 
 ## 一句话总结
 RAG4DMC 把检索增强生成（RAG）第一次搬到「数据级缺失模态补全」上：用「数据集内部完整样本 + 外部公开数据集」组成双知识库，经过跨模态映射、聚类过滤和正交对齐净化后，靠两阶段多模态融合检索取回最相关的示例，再引导生成模型产出多个候选并择优填补缺失的图像或文本，让下游图文检索 / 图像描述任务训练在补全后的数据上涨点最高 +5.0。

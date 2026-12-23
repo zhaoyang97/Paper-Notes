@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching Neural Processes
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [danrsm/flowNP](https://github.com/danrsm/flowNP)  
 **领域**: 图像生成  
 **关键词**: neural processes, flow matching, stochastic processes, conditional generation, transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/](https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/)  
 
 ## 一句话总结
 

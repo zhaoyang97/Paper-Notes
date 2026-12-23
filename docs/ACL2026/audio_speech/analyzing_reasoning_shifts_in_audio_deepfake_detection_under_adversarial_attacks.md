@@ -13,13 +13,17 @@ tags:
   - "取证审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/analyzing_reasoning_shifts_in_audio_deepfake_detection_under_adversarial_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/analyzing_reasoning_shifts_in_audio_deepfake_detection_under_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing Reasoning Shifts in Audio Deepfake Detection under Adversarial Attacks: The Reasoning Tax versus Shield Bifurcation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03615](https://arxiv.org/abs/2601.03615)  
 **代码**: 无  
 **领域**: LLM 安全 / 音频深度伪造检测  
-**关键词**: Audio Language Model, Chain-of-Thought, Adversarial Robustness, Cognitive Dissonance, 取证审计
+**关键词**: Audio Language Model, Chain-of-Thought, Adversarial Robustness, Cognitive Dissonance, 取证审计  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/analyzing_reasoning_shifts_in_audio_deepfake_detection_under_adversarial_attacks/](https://papernotes.org/ACL2026/audio_speech/analyzing_reasoning_shifts_in_audio_deepfake_detection_under_adversarial_attacks/)  
 
 ## 一句话总结
 本文为带推理链的音频语言模型（ALM）做深度伪造检测设计了"三维取证审计"框架（声学感知 / 认知一致性 / 认知失调），发现 CoT 推理并非普适增强——对声学感知强的模型（Qwen2-Audio）是"防护盾"，对感知弱的模型（Gemma-3n、Phi-4）反而是"推理税"；且当模型被攻破时，高认知失调可作为"无声警报"提醒人类审计员。

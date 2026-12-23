@@ -14,13 +14,17 @@ tags:
   - "贝叶斯最优预测子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuum Transformers Perform In-Context Learning by Operator Gradient Descent
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=X63V2CWjj3](https://openreview.net/forum?id=X63V2CWjj3)  
 **代码**: https://github.com/yashpatel5400/opicl  
 **领域**: 学习理论 / 上下文学习 / 神经算子  
-**关键词**: 上下文学习, 连续 Transformer, 算子 RKHS, 算子梯度下降, 贝叶斯最优预测子
+**关键词**: 上下文学习, 连续 Transformer, 算子 RKHS, 算子梯度下降, 贝叶斯最优预测子  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/](https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/)  
 
 ## 一句话总结
 这篇论文给"连续 Transformer"（处理无限维函数输入、用于 PDE 代理建模的 Transformer 变体）的上下文学习现象提供了首个理论刻画：证明它在前向传播中等价于在一个**算子 RKHS** 上做梯度下降，无限深度时恢复贝叶斯最优预测子，并且这套实现梯度下降的参数恰好是预训练目标的稳定点。

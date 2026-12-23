@@ -12,13 +12,17 @@ tags:
   - "graph classification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Topological Descriptors for Graph Products
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08846](https://arxiv.org/abs/2511.08846)  
 **代码**: [GitHub](https://github.com/Aalto-QuML/tda_graph_product)  
 **领域**: 其他  
-**关键词**: topological descriptors, graph products, Euler characteristic, persistent homology, graph classification
+**关键词**: topological descriptors, graph products, Euler characteristic, persistent homology, graph classification  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/](https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/)  
 
 ## 一句话总结
 系统研究在图的（box）积上施加各种滤过时拓扑描述子（欧拉特征 EC 和持续同调 PH）的表达能力，证明 PH 图积描述子严格强于对单图的计算，而 EC 不具备此性质，并给出高效 PH 计算算法。

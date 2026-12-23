@@ -13,13 +13,17 @@ tags:
   - "人头跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseMarks：通过点轨迹学习人头图像的规范嵌入
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KOvRxAMBzV](https://openreview.net/forum?id=KOvRxAMBzV)  
 **代码**: 待确认（作者称将公开 code 与 checkpoint）  
 **领域**: 人体理解 / 稠密对应 / 人头跟踪  
-**关键词**: 规范嵌入, 稠密对应, 点轨迹, 对比学习, 人头跟踪
+**关键词**: 规范嵌入, 稠密对应, 点轨迹, 对比学习, 人头跟踪  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/](https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/)  
 
 ## 一句话总结
 DenseMarks 用一个 ViT 嵌入器把人头图像的**每个像素**映射到一个 3D 规范单位立方体里的坐标，并用现成点跟踪器在野外说话人视频上自动产生的配对作监督、配合对比损失训练，得到一个跨身份、跨姿态一致且可解释的稠密对应表示，在几何感知点匹配和单目人头跟踪上达到 SOTA。

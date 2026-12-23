@@ -13,6 +13,9 @@ tags:
   - "人脸修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff-SemiER: Transparency-Aware Adaptive Fusion Diffusion Model with Generative Prior for Semi-Transparent Eyeglasses Removal
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/JiahaoLi03/Diff-SemiER  
 **领域**: 扩散模型 / 图像生成与修复  
 **关键词**: 半透明眼镜去除, 扩散模型, 生成先验, 软掩码自适应融合, 人脸修复  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/](https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/)  
 
 ## 一句话总结
 针对"半透明墨镜"这种镜片下既有残留可见信息、又被部分遮挡的难题，Diff-SemiER 用一条**生成先验扩散分支（GPDM）**先补出结构合理的无镜人脸，再用一条**透明度感知融合扩散分支（TAFDM）**配合软掩码把"生成内容"和"镜下真实细节"在通道+空间双维度上自适应融合，从而在不同遮挡程度下都能既保身份又保细节，在合成集和真实集上全面超过现有方法。

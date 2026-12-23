@@ -13,13 +13,17 @@ tags:
   - "autoencoder"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WGFormer: An SE(3)-Transformer Driven by Wasserstein Gradient Flows for Molecular Generation
 
 **会议**: ICML 2025  
 **arXiv**: [2410.09795](https://arxiv.org/abs/2410.09795)  
 **代码**: 无  
 **领域**: 分子生成 / 几何深度学习  
-**关键词**: molecular conformation, SE(3)-Transformer, Wasserstein gradient flow, ground-state conformation, autoencoder
+**关键词**: molecular conformation, SE(3)-Transformer, Wasserstein gradient flow, ground-state conformation, autoencoder  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/](https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/)  
 
 ## 一句话总结
 本文提出 WGFormer，一种由 Wasserstein 梯度流驱动的 SE(3)-Transformer，在自编码器框架内通过最小化原子潜在混合模型上的能量函数来优化分子构象，在基态构象预测任务上一致超越 SOTA。

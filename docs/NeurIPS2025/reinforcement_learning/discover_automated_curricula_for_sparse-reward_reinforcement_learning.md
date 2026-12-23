@@ -14,13 +14,17 @@ tags:
   - "goal-conditioned RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCOVER: Automated Curricula for Sparse-Reward Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19850](https://arxiv.org/abs/2505.19850)  
 **代码**: [已开源](https://github.com/LeanderDiazBone/discover)  
 **领域**: 强化学习  
-**关键词**: sparse reward, goal selection, exploration-exploitation, UCB, curriculum learning, goal-conditioned RL
+**关键词**: sparse reward, goal selection, exploration-exploitation, UCB, curriculum learning, goal-conditioned RL  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/)  
 
 ## 一句话总结
 提出 DISCOVER，一种面向稀疏奖励长视野 RL 的目标选择策略，通过同时平衡可达性（achievability）、新颖性（novelty）和相关性（relevance）来生成指向目标任务的课程，理论上证明达到目标的步数与目标距离线性相关（而非搜索空间体积），在高维导航和操作任务中显著超越先前 SOTA 探索策略。

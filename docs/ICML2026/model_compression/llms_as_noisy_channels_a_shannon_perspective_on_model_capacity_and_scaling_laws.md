@@ -13,13 +13,17 @@ tags:
   - "量化退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs as Noisy Channels: A Shannon Perspective on Model Capacity and Scaling Laws
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23901](https://arxiv.org/abs/2605.23901)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 扩展定律 / 信息论  
-**关键词**: Shannon 容量, 扩展定律, U 形损失, 灾难性过训练, 量化退化
+**关键词**: Shannon 容量, 扩展定律, U 形损失, 灾难性过训练, 量化退化  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/](https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/)  
 
 ## 一句话总结
 本文把 LLM 训练重新解释为 Shannon-Hartley 噪声信道——参数量对应带宽、训练 token 对应信号功率、数据/模型噪声对应信道噪声；从该框架推出 Shannon Scaling Law $C_{\text{LLM}} = aN^\alpha \log_2(1 + bD^\beta / (c(DN)^\gamma + dD^\delta + e))$，能统一解释经典单调 scaling 与近期发现的 U 形退化（catastrophic overtraining、quantization-induced degradation），并在 Pythia/OLMo2 上从 ≤6.9B 数据外推到 12B 模型 307B token 上 $R^2 = 0.847$。

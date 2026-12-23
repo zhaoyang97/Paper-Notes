@@ -13,13 +13,17 @@ tags:
   - "output-side adaptation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Prompting Decoder Helps Better Language Understanding
 
 **会议**: ACL2025  
 **arXiv**: [2406.06279](https://arxiv.org/abs/2406.06279)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: Model-as-a-Service, prompt tuning, optimal transport, few-shot learning, output-side adaptation
+**关键词**: Model-as-a-Service, prompt tuning, optimal transport, few-shot learning, output-side adaptation  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/](https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/)  
 
 ## 一句话总结
 

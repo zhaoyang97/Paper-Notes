@@ -12,13 +12,17 @@ tags:
   - "多模态采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Parallel Tempering via Neural Transports
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CODnlyYUli](https://openreview.net/forum?id=CODnlyYUli)  
 **代码**: 待确认  
 **领域**: 采样 / MCMC / 概率方法  
-**关键词**: 并行回火, 神经传输, MCMC 采样, 自由能估计, 多模态采样
+**关键词**: 并行回火, 神经传输, MCMC 采样, 自由能估计, 多模态采样  
+**网页版**: [https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/](https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/)  
 
 ## 一句话总结
 把并行回火（Parallel Tempering, PT）里那个"直接对换两条链当前状态"的死板交换动作，换成"先用神经传输（归一化流 / 受控扩散 / 扩散模型）把两个状态各自往中间推几步、再做 Metropolis 接受判定"，从而在相邻退火分布几乎不重叠时也能高概率交换，在保持 MCMC 渐近无偏的前提下大幅提升参考分布到目标分布的往返次数（round trip），并顺带得到低方差的自由能估计。

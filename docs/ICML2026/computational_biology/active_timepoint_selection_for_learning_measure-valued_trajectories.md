@@ -13,6 +13,9 @@ tags:
   - "单细胞时间序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Timepoint Selection for Learning Measure-Valued Trajectories
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/nicolashuynh/active_wass  
 **领域**: 时间序列 / 测度值轨迹学习  
 **关键词**: 主动采样, Wasserstein 轨迹, Linearized Optimal Transport, Gaussian Process, 单细胞时间序列  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/](https://papernotes.org/ICML2026/computational_biology/active_timepoint_selection_for_learning_measure-valued_trajectories/)  
 
 ## 一句话总结
 本文研究“什么时候采样一个分布快照最有价值”，用 LOT 把 Wasserstein 空间中的测度轨迹线性化，再用带时间扭曲的多输出 GP 给出 epistemic uncertainty，从而主动选择最能降低轨迹重建误差的时间点。

@@ -13,6 +13,9 @@ tags:
   - "极端压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- PocketLLM 论文笔记 -->
 # PocketLLM: Ultimate Compression of Large Language Models via Meta Networks
 
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩  
 **关键词**: LLM压缩, 元网络, 码本量化, 潜空间编码, 极端压缩  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/](https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/)  
 
 ## 一句话总结
 

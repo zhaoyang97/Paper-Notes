@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiMed: Multilingual Medical Speech Recognition via Attention Encoder Decoder
 
 **会议**: ACL 2025  
 **arXiv**: [2409.14074](https://arxiv.org/abs/2409.14074)  
 **代码**: [GitHub](https://github.com/leduckhai/MultiMed/tree/master/MultiMed)  
 **领域**: 音频语音  
-**关键词**: medical ASR, multilingual speech recognition, Whisper, dataset, attention encoder decoder
+**关键词**: medical ASR, multilingual speech recognition, Whisper, dataset, attention encoder decoder  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/](https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/)  
 
 ## 一句话总结
 发布 MultiMed——首个多语言医学 ASR 数据集（150小时，5种语言，10种录制场景，16种口音），配套小到大规模的端到端 Whisper 模型基线，首次系统研究医学领域的多语言 ASR：单语 vs 多语微调、AED vs Hybrid 架构对比，发现多语联合训练在小模型上有收益但大模型上可能退化。

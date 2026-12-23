@@ -12,13 +12,17 @@ tags:
   - "Upper Confidence Bound"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Put CASH on Bandits: A Max K-Armed Problem for Automated Machine Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.05226](https://arxiv.org/abs/2505.05226)  
 **代码**: [GitHub](https://github.com/amirbalef/CASH_with_Bandits)  
 **领域**: AutoML / 多臂老虎机  
-**关键词**: CASH, Max K-Armed Bandit, 超参数优化, AutoML, Upper Confidence Bound
+**关键词**: CASH, Max K-Armed Bandit, 超参数优化, AutoML, Upper Confidence Bound  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/](https://papernotes.org/NeurIPS2025/others/put_cash_on_bandits_a_max_k-armed_problem_for_automated_machine_learning/)  
 
 ## 一句话总结
 

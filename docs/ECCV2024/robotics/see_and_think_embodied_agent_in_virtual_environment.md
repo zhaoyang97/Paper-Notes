@@ -13,13 +13,17 @@ tags:
   - "Skill Retrieval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See and Think: Embodied Agent in Virtual Environment
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.15209](https://arxiv.org/abs/2311.15209)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: Embodied Agent, Minecraft, Multi-modal LLM, Open-world, Skill Retrieval
+**关键词**: Embodied Agent, Minecraft, Multi-modal LLM, Open-world, Skill Retrieval  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/](https://papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)  
 
 ## 一句话总结
 

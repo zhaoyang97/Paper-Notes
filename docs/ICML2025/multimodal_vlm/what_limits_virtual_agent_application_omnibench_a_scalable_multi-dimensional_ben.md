@@ -13,13 +13,17 @@ tags:
   - "automated pipeline"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities
 
 **会议**: ICML 2025 (Oral)  
 **arXiv**: [2506.08933](https://arxiv.org/abs/2506.08933)  
 **代码**: [https://omni-bench.github.io/](https://omni-bench.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: virtual agent, benchmark, graph-based tasks, multi-dimensional evaluation, automated pipeline
+**关键词**: virtual agent, benchmark, graph-based tasks, multi-dimensional evaluation, automated pipeline  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/](https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/)  
 
 ## 一句话总结
 本文提出 OmniBench——一个基于图结构的可扩展虚拟 Agent 基准，通过自动化流水线合成可控复杂度的任务，配合 OmniEval 多维评估框架，在 20 个应用场景中生成 36K 个任务，系统揭示了虚拟 Agent 在不同能力维度上的短板。

@@ -13,13 +13,17 @@ tags:
   - "preference learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00569](https://arxiv.org/abs/2506.00569)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: data mixing, multi-task DPO, minimax optimization, excess loss, preference learning
+**关键词**: data mixing, multi-task DPO, minimax optimization, excess loss, preference learning  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/](https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/)  
 
 ## 一句话总结
 AutoMixAlign 提出了一种理论驱动的多任务偏好优化数据混合方法：先训练各任务的 specialist model 确定最优 loss 基线，再通过 minimax 优化自适应调整数据混合比例，优先处理 excess loss（与 specialist 的差距）最大的任务，在 helpfulness/harmlessness/reasoning 多任务 DPO 中平均提升 9.42%。

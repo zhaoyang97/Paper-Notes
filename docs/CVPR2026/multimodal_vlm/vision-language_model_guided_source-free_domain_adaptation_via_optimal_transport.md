@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Model Guided Source-Free Domain Adaptation via Optimal Transport
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Vision-Language_Model_Guided_Source-Free_Domain_Adaptation_via_Optimal_Transport_CVPR_2026_paper.html)  
 **代码**: https://github.com/TangXu-Group/VSFOT (有)  
 **领域**: 多模态VLM / 源自由域适应 / 最优传输  
-**关键词**: 源自由域适应, 视觉-语言模型, 最优传输, 双向蒸馏, CLIP
+**关键词**: 源自由域适应, 视觉-语言模型, 最优传输, 双向蒸馏, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/](https://papernotes.org/CVPR2026/multimodal_vlm/vision-language_model_guided_source-free_domain_adaptation_via_optimal_transport/)  
 
 ## 一句话总结
 VSFOT 把无源域适应（SFDA）从"模型自己给自己打伪标签自训练"的死循环里解放出来，改成用冻结的 CLIP 当外部语义先验、通过最优传输（OT）把目标特征软对齐到源分类器原型，再让任务模型反向蒸馏微调 CLIP，两个方向交替优化形成双向蒸馏，在四个 benchmark 上稳定超过现有 SFDA 方法。

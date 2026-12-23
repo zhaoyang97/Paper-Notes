@@ -14,6 +14,9 @@ tags:
   - "循环重排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSA: An Alternative Efficient Implementation of Native Sparse Attention Kernel
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention](https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention)  
 **领域**: LLM 高效推理与训练 / 稀疏注意力 GPU Kernel  
 **关键词**: Native Sparse Attention, GQA, 注意力 Kernel, 长上下文, Triton, 循环重排  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/](https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/)  
 
 ## 一句话总结
 FSA 把 NSA 稀疏注意力 kernel 的"外层循环 query token、内层循环 KV block"翻转成"外层循环 KV block、内层循环 query token"，从而在每个 GQA group 只有少量 query head 的主流 LLM 上消除 padding 浪费，kernel 延迟最高降 3.5×、端到端训练最高加速 1.25×。

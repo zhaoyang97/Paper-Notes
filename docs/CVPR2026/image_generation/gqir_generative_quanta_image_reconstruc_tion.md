@@ -13,13 +13,17 @@ tags:
   - "VAE对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gQIR: Generative Quanta Image Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20417](https://arxiv.org/abs/2602.20417)  
 **代码**: [GitHub](https://github.com/Aryan-Garg/gQIR)  
 **领域**: 图像生成 / 图像重建 / 计算成像  
-**关键词**: 单光子传感器, 扩散模型, 图像重建, burst imaging, VAE对齐
+**关键词**: 单光子传感器, 扩散模型, 图像重建, burst imaging, VAE对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/](https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/)  
 
 ## 一句话总结
 

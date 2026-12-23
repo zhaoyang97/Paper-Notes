@@ -13,13 +13,17 @@ tags:
   - "Token 合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSM-Aware Token-Efficient VMamba via Adaptive Patch Pruning and Merging for Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SSM-Aware_Token-Efficient_VMamba_via_Adaptive_Patch_Pruning_and_Merging_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/YuanHuang0982/TE-VMamba  
 **领域**: 人体理解 / 行人重识别 / 模型效率  
-**关键词**: 行人重识别、视觉状态空间模型、VMamba、Token 剪枝、Token 合并
+**关键词**: 行人重识别、视觉状态空间模型、VMamba、Token 剪枝、Token 合并  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/](https://papernotes.org/CVPR2026/human_understanding/ssm-aware_token-efficient_vmamba_via_adaptive_patch_pruning_and_merging_for_pers/)  
 
 ## 一句话总结
 TE-VMamba 让 VMamba 的 SS2D 状态更新强度（步长 $\Delta$）和 token 相似度自己说话，在浅层按 $\Delta$ 剪掉对状态几乎没贡献的冗余 token、在深层把语义相似的 token 合并，在 Market-1501 上把 FLOPs 砍掉 60% 以上而 Rank-1 不降反升。

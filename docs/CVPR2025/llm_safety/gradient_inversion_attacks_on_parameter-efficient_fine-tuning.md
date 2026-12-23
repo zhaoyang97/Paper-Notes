@@ -13,13 +13,17 @@ tags:
   - "Adapter漏洞"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.04453](https://arxiv.org/abs/2506.04453)  
 **代码**: [https://github.com/info-ucr/PEFTLeak](https://github.com/info-ucr/PEFTLeak)  
 **领域**: 安全  
-**关键词**: 隐私攻击、梯度反演、PEFT安全、联邦学习、Adapter漏洞
+**关键词**: 隐私攻击、梯度反演、PEFT安全、联邦学习、Adapter漏洞  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/](https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/)  
 
 ## 一句话总结
 首次证明 Adapter-based PEFT 在联邦学习中不是隐私安全的——恶意服务器可以将预训练模型设计为恒等映射使 patch embedding 原样传播到 adapter 层，从 adapter 梯度中解析式恢复训练图像（CIFAR-100 SSIM 0.88）。

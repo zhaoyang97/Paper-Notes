@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Policy to Logic for Efficient and Interpretable Coverage Assessment
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.01266](https://arxiv.org/abs/2601.01266)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 神经符号推理, 覆盖政策, 规则引擎, 检索增强, 可解释AI
+**关键词**: 神经符号推理, 覆盖政策, 规则引擎, 检索增强, 可解释AI  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/](https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/)  
 
 ## 一句话总结
 

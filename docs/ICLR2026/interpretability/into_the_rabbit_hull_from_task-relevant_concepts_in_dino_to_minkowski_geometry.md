@@ -14,13 +14,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry
 
 **会议**: ICLR2026  
 **arXiv**: [2510.08638](https://arxiv.org/abs/2510.08638)  
 **代码**: [kempnerinstitute.github.io/dinovision](https://kempnerinstitute.github.io/dinovision)  
 **领域**: 可解释性  
-**关键词**: DINOv2, Sparse Autoencoder, Linear Representation Hypothesis, Minkowski Representation Hypothesis, interpretability, Vision Transformer
+**关键词**: DINOv2, Sparse Autoencoder, Linear Representation Hypothesis, Minkowski Representation Hypothesis, interpretability, Vision Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/](https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/)  
 
 ## 一句话总结
 通过在 DINOv2 上训练 32,000 单元的 Sparse Autoencoder 字典，系统分析了下游任务如何招募不同概念，发现表征几何偏离线性稀疏假说（LRH），进而提出 Minkowski Representation Hypothesis（MRH），认为 token 表征是多个凸多面体的 Minkowski 和，概念由原型点的邻近性而非线性方向定义。

@@ -13,13 +13,17 @@ tags:
   - "可变形注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning and Aligning Click-Aware Shape Prior for Interactive Amodal Instance Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_and_Aligning_Click-Aware_Shape_Prior_for_Interactive_Amodal_Instance_CVPR_2026_paper.html)  
 **代码**: https://github.com/chenbys/ClickPriorNet （有）  
 **领域**: 图像分割 / 交互式分割  
-**关键词**: 非模态分割, 交互式分割, 形状先验, triplet loss, 可变形注意力
+**关键词**: 非模态分割, 交互式分割, 形状先验, triplet loss, 可变形注意力  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/](https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/)  
 
 ## 一句话总结
 ClickPriorNet 把非模态实例分割（同时分割可见区域与被遮挡区域）做成交互式任务——用户每点几下，模型就用「上一轮掩码 + 当前点击」去形状码本里检索互补的形状先验，并用可变形注意力把先验对齐到目标实例上，从而在 KINS/D2SA/COCOA 三个数据集上以更少点击拿到更完整的非模态掩码。

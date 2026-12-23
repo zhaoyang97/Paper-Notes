@@ -12,13 +12,17 @@ tags:
   - "边际替代率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Meta-Design of Allocation Problems
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08786](https://arxiv.org/abs/2602.08786)  
 **代码**: [https://github.com/unai-fa/relative-value-of-prediction](https://github.com/unai-fa/relative-value-of-prediction)  
 **领域**: 其他  
-**关键词**: 资源分配, 元设计, 福利曲面, 预测价值, 边际替代率
+**关键词**: 资源分配, 元设计, 福利曲面, 预测价值, 边际替代率  
+**网页版**: [https://papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/](https://papernotes.org/NeurIPS2026/others/on_the_meta-design_of_allocation_problems/)  
 
 ## 一句话总结
 本文提出了公共资源分配问题的“元设计”（Meta-Design）统一分析框架，构建了刻画预测精度、干预容量与服务质量对下游最优策略影响的“福利曲面”（Welfare Surface），并通过埃塞俄比亚现金转移与德国失业救助两大真实案例指导有限预算在预测与容量间的帕累托最优配置。

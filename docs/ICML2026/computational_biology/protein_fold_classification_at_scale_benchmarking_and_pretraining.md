@@ -13,13 +13,17 @@ tags:
   - "自监督预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Fold Classification at Scale: Benchmarking and Pretraining
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.18552](https://arxiv.org/abs/2605.18552)  
 **代码**: https://github.com/BorgwardtLab/TEDBench  
 **领域**: 科学计算 / 蛋白质结构表示学习  
-**关键词**: 蛋白质折叠分类, 大规模基准, 掩码自编码器, SE(3) 不变, 自监督预训练
+**关键词**: 蛋白质折叠分类, 大规模基准, 掩码自编码器, SE(3) 不变, 自监督预训练  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/](https://papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/)  
 
 ## 一句话总结
 作者基于 TED + Foldseek 聚类的 AlphaFold 结构构建了规模空前（约 49 万条、965 类）的非冗余蛋白质折叠分类基准 TEDBench，并提出 SE(3)-不变的掩码自编码器 MiAE：用高达 90% 的极端掩码率 + 重编码器/轻解码器的非对称架构，仅 100M 参数即在线性探测和微调上击败 ESM2-650M、SaProt-650M 等更大模型。

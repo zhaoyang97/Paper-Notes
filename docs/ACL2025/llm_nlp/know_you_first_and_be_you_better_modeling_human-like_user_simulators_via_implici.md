@@ -13,13 +13,17 @@ tags:
   - "多轮对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles
 
 **会议**: ACL 2025  
 **arXiv**: [2502.18968](https://arxiv.org/abs/2502.18968)  
 **代码**: [有](https://github.com/wangkevin02/USP)  
 **领域**: LLM 其他  
-**关键词**: 用户模拟器, 隐式画像, 循环一致性, 强化学习, 多轮对话
+**关键词**: 用户模拟器, 隐式画像, 循环一致性, 强化学习, 多轮对话  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/](https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/)  
 
 ## 一句话总结
 

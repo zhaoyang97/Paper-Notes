@@ -14,13 +14,17 @@ tags:
   - "邻域类泄漏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection
 
 **会议**: ICML2026  
 **arXiv**: [2606.02601](https://arxiv.org/abs/2606.02601)  
 **代码**: 无  
 **领域**: AI 安全 / 异常检测 / OOD 评测  
-**关键词**: 异常检测, OOD 检测, 类内拆分基准, AUROC 反转, 评分方向不稳定, 邻域类泄漏
+**关键词**: 异常检测, OOD 检测, 类内拆分基准, AUROC 反转, 评分方向不稳定, 邻域类泄漏  
+**网页版**: [https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/](https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/)  
 
 ## 一句话总结
 作者指出"类内拆分"(class-split) 异常检测基准在异常类与正常混合分布在表示空间重叠时是病态的——AUROC 会塌缩到随机甚至反转，方向取决于未知的异常类，并提出一个无需训练的"邻域类泄漏"指标 $L_k$ 来在跑分前诊断这种基准失效。

@@ -13,13 +13,17 @@ tags:
   - "失败感知自举"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DPC$^2$hat: Towards Dynamic Point Cloud Understanding with Failure-Aware Bootstrapping
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03890](https://arxiv.org/abs/2602.03890)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 动态点云, 4D理解, 多模态大模型, 双向Mamba, 失败感知自举
+**关键词**: 动态点云, 4D理解, 多模态大模型, 双向Mamba, 失败感知自举  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/](https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/)  
 
 ## 一句话总结
 4DPC$^2$hat 是第一个面向"动态点云序列"（4D 点云）理解的多模态大模型：作者先用拓扑一致的构建流水线把 4.4 万个动画资产做成 20 万条跨模态 QA 数据集，再用"保留群组 token + 全局 token + 双向 Mamba"的时空架构避免把一帧压成单一向量，最后用"失败感知自举"反复挖出模型答错的题、合成针对性 QA 补训，使动作理解与时序推理大幅超越把视频逐帧喂给静态 3D 模型的做法。

@@ -13,6 +13,9 @@ tags:
   - "形状错误"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's All Just Vectorization: einx, a Universal Notation for Tensor Operations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/fferflo/einx](https://github.com/fferflo/einx)  
 **领域**: 张量编程 / 科学计算记号系统  
 **关键词**: 张量运算, 向量化, einops, einsum, 声明式记号, 形状错误  
+**网页版**: [https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/](https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/)  
 
 ## 一句话总结
 本文把"向量化"提升为统一的元概念，指出几乎所有 Numpy 风格的张量运算都可拆解为"少数几个基础运算 + 它们各自的向量化"，并据此设计了一套以循环记号为类比的声明式、带括号的通用张量记号 einx，把庞杂且规则不一致的张量 API 压缩为一小撮基础运算。

@@ -13,12 +13,16 @@ tags:
   - "真实+合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGeoRS: A Unified Benchmark for Tri-view Geo-Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_UniGeoRS_A_Unified_Benchmark_for_Tri-view_Geo-Localization_CVPR_2026_paper.html)  
 **领域**: 遥感 / 跨视角地理定位  
-**关键词**: 跨视角地理定位, 三视角数据集, 卫星-无人机-地面, 交叉注意力重排, 真实+合成数据
+**关键词**: 跨视角地理定位, 三视角数据集, 卫星-无人机-地面, 交叉注意力重排, 真实+合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/](https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/)  
 
 ## 一句话总结
 UniGeoRS 构建了首个把卫星、无人机、地面三种视角统一在一起、且同时混合真实与合成影像的跨视角地理定位（CVGL）基准数据集（1154 个目标、约 14 万张图），并配套提出一个即插即用的二阶段重排模块 CAME，用 Rank Distance + 交叉注意力挖掘候选集内部的平台间/平台内关系，在多个主流 CVGL 模型上稳定提升 Recall@1 与 AP。

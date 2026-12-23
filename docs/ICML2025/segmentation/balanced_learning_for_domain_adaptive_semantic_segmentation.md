@@ -13,13 +13,17 @@ tags:
   - "self-training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Learning for Domain Adaptive Semantic Segmentation
 
 **会议**: ICML 2025  
 **arXiv**: [2512.06886](https://arxiv.org/abs/2512.06886)  
 **代码**: [https://github.com/Woof6/BLDA](https://github.com/Woof6/BLDA)  
 **领域**: 语义分割  
-**关键词**: domain adaptation, semantic segmentation, class imbalance, logit calibration, self-training
+**关键词**: domain adaptation, semantic segmentation, class imbalance, logit calibration, self-training  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/](https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/)  
 
 ## 一句话总结
 

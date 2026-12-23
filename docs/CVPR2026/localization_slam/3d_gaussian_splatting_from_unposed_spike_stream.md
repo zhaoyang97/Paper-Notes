@@ -13,6 +13,9 @@ tags:
   - "神经渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nope-SGS：从无位姿脉冲流重建 3D 高斯
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
 **关键词**: 3D高斯, 脉冲相机, 位姿无关重建, 高速场景, 神经渲染  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/](https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/)  
 
 ## 一句话总结
 本文提出 Nope-SGS，第一个无需相机位姿先验、直接从脉冲相机（spike camera）原始脉冲流重建高速 3D 场景的框架：通过把脉冲成像重新建模成二项分布、从单帧不稳定脉冲里恢复出稳定的归一化监督信号（NBDS），再配合关键帧筛选与渐进式优化，同步求解相机轨迹与 3D 高斯，PSNR 最高比 SOTA 高 7.4dB、ATE 低 40%，且是脉冲方法里最快的。

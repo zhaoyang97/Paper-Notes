@@ -13,13 +13,17 @@ tags:
   - "旋转不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xz3hPommuG](https://openreview.net/forum?id=xz3hPommuG)  
 **代码**: 待确认  
 **领域**: 可解释性 / 表征相似性 / 最优传输  
-**关键词**: 表征对齐, 最优传输, 层级对应, 脑-模型比较, 旋转不变性
+**关键词**: 表征对齐, 最优传输, 层级对应, 脑-模型比较, 旋转不变性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/](https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/)  
 
 ## 一句话总结
 本文提出 Multi-Level Optimal Transport (MOT)，用「内层神经元传输 + 外层层级传输」的双层最优传输框架，把两个网络（或脑区）之间的表征对齐从「逐层贪心匹配」升级为「全局一致的软耦合」，既给出单一的网络级对齐分数，又能自然处理深度不一致，并自发地恢复出早层对早层、深层对深层的层级结构。

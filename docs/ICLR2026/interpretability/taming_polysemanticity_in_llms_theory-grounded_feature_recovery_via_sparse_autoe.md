@@ -13,13 +13,17 @@ tags:
   - "偏置自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Polysemanticity in LLMs: Theory-Grounded Feature Recovery via Sparse Autoencoders
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VtWkPIbAQ8](https://openreview.net/forum?id=VtWkPIbAQ8)  
 **代码**: https://github.com/FFishy-git/TamingSAE_GBA  
 **领域**: 可解释性 / 机制可解释性 / 稀疏自编码器  
-**关键词**: 稀疏自编码器, 多义性, 特征恢复, 神经元共振, 偏置自适应
+**关键词**: 稀疏自编码器, 多义性, 特征恢复, 神经元共振, 偏置自适应  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/](https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/)  
 
 ## 一句话总结
 本文从"神经元激活频率"的视角重新审视稀疏自编码器（SAE）训练，发现并证明了**神经元共振（neuron resonance）**现象——神经元的激活频率 $p$ 落在特征出现频率 $f$ 附近的"共振带"内时才能可靠学到单义特征——并据此设计了**分组偏置自适应（Group Bias Adaptation, GBA）**算法，给出了首个带理论恢复保证、且能扩展到 20 亿参数 LLM 的 SAE 训练方法。

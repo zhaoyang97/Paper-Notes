@@ -13,6 +13,9 @@ tags:
   - "LLM先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supporting High-Stakes Decision Making Through Interactive Preference Elicitation in the Latent Space
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未提供  
 **领域**: 推荐系统 / 交互式偏好获取 / 决策支持  
 **关键词**: 偏好获取, 决策支持, Preferential Bayesian Optimization, 潜空间优化, LLM先验  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/](https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/)  
 
 ## 一句话总结
 本文面向租房这类高风险、低频、反馈稀疏的决策场景，把用户访谈得到的 LLM 偏好先验、Autoencoder 潜空间压缩和 Preferential Bayesian Optimization 结合起来，用更少的成对比较学习用户效用函数，并在真实房源数据上比普通 PBO 获得更高的排序准确率。

@@ -13,13 +13,17 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tucker-FNO: Tensor Tucker-Fourier Neural Operator and its Universal Approximation Theory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UJvkXnuozY](https://openreview.net/forum?id=UJvkXnuozY)  
 **代码**: https://github.com/GuanchengZhou/Tucker-FNO  
 **领域**: 神经算子 / 科学计算 / PDE 求解 / 张量分解  
-**关键词**: Fourier 神经算子, Tucker 分解, 通用逼近定理, 高维 PDE, 隐式神经表示
+**关键词**: Fourier 神经算子, Tucker 分解, 通用逼近定理, 高维 PDE, 隐式神经表示  
+**网页版**: [https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/](https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/)  
 
 ## 一句话总结
 本文用 Tucker 张量分解把高维 Fourier 神经算子（FNO）拆成一组一维 FNO，把 $d$ 维 FFT 换成 $d$ 次一维 FFT，将 3 维 PDE 的 FFT 复杂度从 $O(d_v n^3 \log n^3)$ 降到 $O(3 d_v n \log n)$，并首次证明了这种张量分解 FNO 仍满足通用逼近定理，在 Navier-Stokes / Plasticity / Burgers 等高维 PDE 和图像/视频信号恢复上同时取得更快和更准的结果。

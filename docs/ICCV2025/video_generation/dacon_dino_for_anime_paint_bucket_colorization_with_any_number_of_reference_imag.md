@@ -13,13 +13,17 @@ tags:
   - "语义对应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DACoN: DINO for Anime Paint Bucket Colorization with Any Number of Reference Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.14685](https://arxiv.org/abs/2509.14685)  
 **代码**: [https://github.com/kzmngt/DACoN](https://github.com/kzmngt/DACoN)  
 **领域**: 视频生成  
-**关键词**: 动画上色, DINOv2, 线稿着色, 多参考图像, 语义对应
+**关键词**: 动画上色, DINOv2, 线稿着色, 多参考图像, 语义对应  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/](https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "解码策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Repetition Problems of LLMs in Code Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 文本生成/代码生成  
 **关键词**: 代码生成, 重复问题, 结构性重复, 语法规则, 解码策略  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/](https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/)  
 
 ## 一句话总结
 本文重新定义了代码生成中的重复问题，区分出比内容重复更普遍且更难处理的"结构性重复"，并提出基于语法规则的重复惩罚解码方法RPG（Repetition Penalization based on Grammar），在新构建的CodeRepetEval和标准基准上大幅缓解重复问题。

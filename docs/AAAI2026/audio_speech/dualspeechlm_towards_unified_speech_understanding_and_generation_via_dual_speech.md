@@ -13,13 +13,17 @@ tags:
   - "统一框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualSpeechLM: Towards Unified Speech Understanding and Generation via Dual Speech Token Modeling
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.08961](https://arxiv.org/abs/2508.08961)  
 **代码**: [https://github.com/lavendery/UUG](https://github.com/lavendery/UUG)  
 **领域**: Audio & Speech / 语音大模型  
-**关键词**: 语音大模型, 双token建模, 语音理解与生成, 语音分词器, 统一框架
+**关键词**: 语音大模型, 双token建模, 语音理解与生成, 语音分词器, 统一框架  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/](https://papernotes.org/AAAI2026/audio_speech/dualspeechlm_towards_unified_speech_understanding_and_generation_via_dual_speech/)  
 
 ## 一句话总结
 

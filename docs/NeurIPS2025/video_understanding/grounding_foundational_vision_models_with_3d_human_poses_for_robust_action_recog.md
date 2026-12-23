@@ -14,13 +14,17 @@ tags:
   - "CoMotion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Foundational Vision Models with 3D Human Poses for Robust Action Recognition
 
 **会议**: NEURIPS2025  
 **arXiv**: [2511.05622](https://arxiv.org/abs/2511.05622)  
 **代码**: [nbabey20/groundactrec](https://github.com/nbabey20/groundactrec)  
 **领域**: 视频理解  
-**关键词**: action recognition, multimodal fusion, 3D human pose, cross-attention, V-JEPA 2, CoMotion
+**关键词**: action recognition, multimodal fusion, 3D human pose, cross-attention, V-JEPA 2, CoMotion  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/](https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/)  
 
 ## 一句话总结
 

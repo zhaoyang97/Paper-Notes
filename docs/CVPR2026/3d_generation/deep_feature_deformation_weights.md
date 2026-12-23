@@ -13,13 +13,17 @@ tags:
   - "视觉对称性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Feature Deformation Weights
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Deep_Feature_Deformation_Weights_CVPR_2026_paper.html)  
 **代码**: https://threedle.github.io/dfd （项目页）  
 **领域**: 3D生成与编辑  
-**关键词**: handle-based deformation, 神经特征场, 线性混合权重, 特征蒸馏, 视觉对称性
+**关键词**: handle-based deformation, 神经特征场, 线性混合权重, 特征蒸馏, 视觉对称性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/](https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/)  
 
 ## 一句话总结
 本文提出 DFD（Deep Feature Deformation）权重：把预训练 2D 视觉模型的深度特征蒸馏成网格上的神经场，再用「特征相似度」直接定义 handle 的线性混合权重，从而把经典 handle-based 网格变形里需要逐次求解优化的权重计算，变成一次前向 + 特征距离的实时计算，既保留经典方法的细粒度控制与速度，又获得数据驱动方法的语义/对称感知能力，对百万面片网格也能实时变形。

@@ -13,13 +13,17 @@ tags:
   - "VisForm基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Generative Models via One-Dimensional Code Distributions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Evaluating_Generative_Models_via_One-Dimensional_Code_Distributions_CVPR_2026_paper.html)  
 **代码**: https://github.com/zexiJia/1d-Distance  
 **领域**: 图像生成 / 生成模型评估  
-**关键词**: 生成模型评估, 离散视觉token, 无参考质量评价, 直方图距离, VisForm基准
+**关键词**: 生成模型评估, 离散视觉token, 无参考质量评价, 直方图距离, VisForm基准  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/](https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/)  
 
 ## 一句话总结
 把生成模型的评估战场从「连续识别特征」搬到「离散视觉 token」上——用 1D tokenizer 把图像量化成 token 序列，再在 token 统计空间里设计一个训练-free 的分布距离（CHD）和一个自监督学习的无参考质量分（CMMS），两者在多个人类偏好基准上都拿到了与人评最高的相关性。

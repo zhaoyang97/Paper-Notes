@@ -13,13 +13,17 @@ tags:
   - "Gauss–Laguerre 求积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAY: Geometry-Aware Spherical Linearized Attention with Yat-Kernel
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04915](https://arxiv.org/abs/2602.04915)  
 **代码**: 无  
 **领域**: 线性注意力 / Transformer 高效化 / 长上下文建模 / 核方法  
-**关键词**: Yat-kernel, 球面归一化, Bernstein 定理, 正随机特征, Gauss–Laguerre 求积
+**关键词**: Yat-kernel, 球面归一化, Bernstein 定理, 正随机特征, Gauss–Laguerre 求积  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/](https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/)  
 
 ## 一句话总结
 SLAY 把受物理"逆平方相互作用"启发的 Yat-kernel 通过 (1) 球面归一化 (2) Bernstein 定理的 Laplace 积分表示 (3) Gauss-Laguerre 求积 (4) 多项式+指数核张量积正随机特征四步连击线性化，得到 $O(L)$ 时间复杂度且与 softmax 几乎无差异的注意力机制。

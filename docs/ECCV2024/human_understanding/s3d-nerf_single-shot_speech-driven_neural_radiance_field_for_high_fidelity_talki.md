@@ -13,13 +13,17 @@ tags:
   - "唇音同步"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S³D-NeRF: Single-Shot Speech-Driven Neural Radiance Field for High Fidelity Talking Head Synthesis
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.09347](https://arxiv.org/abs/2408.09347)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 说话头合成, 神经辐射场, 语音驱动, 单图驱动, 唇音同步
+**关键词**: 说话头合成, 神经辐射场, 语音驱动, 单图驱动, 唇音同步  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/](https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)  
 
 ## 一句话总结
 提出 S³D-NeRF，利用分层面部外观编码器、跨模态面部形变场和唇音同步判别器，实现了仅需一张图片即可由语音驱动生成高保真说话头视频的 NeRF 方法，在视频质量和唇音同步方面超越了现有单图方法。

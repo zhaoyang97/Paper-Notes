@@ -13,13 +13,17 @@ tags:
   - "多时间步"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Dark Side of the Forces: Assessing Non-Conservative Force Models for Atomistic Machine Learning
 
 **会议**: ICML 2025 Oral  
 **arXiv**: [2412.11569](https://arxiv.org/abs/2412.11569)  
 **代码**: [Zenodo](https://zenodo.org/records/14778891)  
 **领域**: 分子模拟 / 机器学习势函数  
-**关键词**: 能量守恒, 非保守力, 分子动力学, 机器学习势函数, 多时间步
+**关键词**: 能量守恒, 非保守力, 分子动力学, 机器学习势函数, 多时间步  
+**网页版**: [https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/](https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/)  
 
 ## 一句话总结
 系统评估非保守力（直接预测而非从势能求导）机器学习原子间势在几何优化和分子动力学中的灾难性后果，并提出保守+非保守混合模型通过多时间步方案兼顾效率与物理正确性。

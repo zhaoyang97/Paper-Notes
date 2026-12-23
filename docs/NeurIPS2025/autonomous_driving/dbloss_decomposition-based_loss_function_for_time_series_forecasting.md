@@ -13,6 +13,9 @@ tags:
   - "通用损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DBLoss: Decomposition-based Loss Function for Time Series Forecasting
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/decisionintelligence/DBLoss](https://github.com/decisionintelligence/DBLoss)  
 **领域**: 自动驾驶  
 **关键词**: 时间序列预测, 损失函数, 季节性-趋势分解, EMA, 通用损失  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/](https://papernotes.org/NeurIPS2025/autonomous_driving/dbloss_decomposition-based_loss_function_for_time_series_forecasting/)  
 
 ## 一句话总结
 提出 DBLoss——一种基于指数移动平均分解的通用损失函数，在预测窗口内将预测值与真实值分别分解为季节和趋势分量并分开计算损失，可即插即用替换 MSE 为任意深度学习预测模型带来一致性提升，在 8 个基准数据集 × 8 个 SOTA 模型上全面验证有效性。

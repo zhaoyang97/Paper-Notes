@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProstaTD: Bridging Surgical Triplet from Classification to Fully Supervised Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0NkXZ98BjJ](https://openreview.net/forum?id=0NkXZ98BjJ)  
 **代码**: https://github.com/chen-yiliang/ProstaTD  
 **领域**: 医学图像 / 手术视频理解 / 目标检测  
-**关键词**: 手术三元组检测, 全监督, 数据集, 前列腺切除, 自蒸馏
+**关键词**: 手术三元组检测, 全监督, 数据集, 前列腺切除, 自蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/](https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/)  
 
 ## 一句话总结
 本文构建了首个面向「全监督手术三元组检测」的大规模多中心数据集 ProstaTD（21 台机器人辅助前列腺切除术、71,775 帧、196,490 个带框实例、89 类三元组），用临床定义的时间边界 + 精确包围框把这个任务从「帧级弱监督分类」推进到「带空间定位的全监督检测」，并配套两款标注工具、一套评测工具和一个融合多任务学习 + 实例级自蒸馏的基线 TDnet。

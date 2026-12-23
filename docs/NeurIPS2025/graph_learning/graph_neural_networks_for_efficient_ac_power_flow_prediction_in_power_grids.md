@@ -13,13 +13,17 @@ tags:
   - "最优潮流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Neural Networks for Efficient AC Power Flow Prediction in Power Grids
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05702](https://arxiv.org/abs/2502.05702)  
 **代码**: [GitHub](https://github.com/Amirtalebi83/GNN-OptimalPowerFlow)  
 **领域**: 图学习 / 电力系统  
-**关键词**: GNN, AC 潮流计算, 电力系统, 图卷积, 最优潮流
+**关键词**: GNN, AC 潮流计算, 电力系统, 图卷积, 最优潮流  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/)  
 
 ## 一句话总结
 

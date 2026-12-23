@@ -13,13 +13,17 @@ tags:
   - "代理奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ymJuBifPUy](https://openreview.net/forum?id=ymJuBifPUy)  
 **代码**: https://github.com/SALT-NLP/autometrics  
 **领域**: LLM 评测 / LLM-as-a-Judge / 自动指标  
-**关键词**: 自动指标合成、LLM 评估器、PLS 回归、低数据评测、代理奖励
+**关键词**: 自动指标合成、LLM 评估器、PLS 回归、低数据评测、代理奖励  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/](https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/)  
 
 ## 一句话总结
 AutoMetrics 把不到 100 条稀疏的人类反馈（点赞/点踩、Likert、行为信号）自动转成一组可解释的评估指标：先生成候选 LLM-as-a-Judge 标准并从 48 个现成指标的 MetricBank 中检索，再用偏最小二乘（PLS）回归把它们组合成最贴合人类判断的复合指标，在 5 个任务上把与人类评分的 Kendall 相关性最多提升 33.4%，还能当代理奖励去优化下游 agent，效果不输可验证奖励。

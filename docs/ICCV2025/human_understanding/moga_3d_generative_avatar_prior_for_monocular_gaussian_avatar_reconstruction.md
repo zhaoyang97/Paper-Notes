@@ -13,13 +13,17 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoGA: 3D Generative Avatar Prior for Monocular Gaussian Avatar Reconstruction
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.23597](https://arxiv.org/abs/2507.23597)  
 **代码**: [项目页](https://zj-dong.github.io/MoGA/)  
 **领域**: 人体理解  
-**关键词**: 单视图人体重建, 3D Gaussian Avatar, 生成式先验, 模型反演, SMPL-X
+**关键词**: 单视图人体重建, 3D Gaussian Avatar, 生成式先验, 模型反演, SMPL-X  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/](https://papernotes.org/ICCV2025/human_understanding/moga_3d_generative_avatar_prior_for_monocular_gaussian_avatar_reconstruction/)  
 
 ## 一句话总结
 

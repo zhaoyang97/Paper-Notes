@@ -14,13 +14,17 @@ tags:
   - "SSR 设计范式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seek-CAD: A Self-Refined Generative Modeling for 3D Parametric CAD Using Local Inference via DeepSeek
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.17702](https://arxiv.org/abs/2505.17702)  
 **代码**: [https://github.com/Sunny-Hack/Seek-CAD](https://github.com/Sunny-Hack/Seek-CAD)  
 **领域**: CAD 生成 / LLM 推理  
-**关键词**: CAD 参数化建模, DeepSeek-R1, 无训练, Chain-of-Thought, 自我精炼, SSR 设计范式
+**关键词**: CAD 参数化建模, DeepSeek-R1, 无训练, Chain-of-Thought, 自我精炼, SSR 设计范式  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/](https://papernotes.org/ICLR2026/image_generation/seek-cad_a_self-refined_generative_modeling_for_3d_parametric_cad_using_local_in/)  
 
 ## 一句话总结
 

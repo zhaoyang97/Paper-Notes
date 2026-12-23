@@ -12,13 +12,17 @@ tags:
   - "博弈论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URB -- Urban Routing Benchmark for RL-Equipped Connected Autonomous Vehicles
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17734](https://arxiv.org/abs/2505.17734)  
 **代码**: [GitHub](https://github.com/COeXISTENCE-PROJECT/URB)  
 **领域**: 自动驾驶 / 强化学习路径规划  
-**关键词**: 城市路由基准, 多智能体强化学习, 自动驾驶, 交通仿真, 博弈论
+**关键词**: 城市路由基准, 多智能体强化学习, 自动驾驶, 交通仿真, 博弈论  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/](https://papernotes.org/NeurIPS2025/autonomous_driving/urb_--_urban_routing_benchmark_for_rl-equipped_connected_autonomous_vehicles/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "语义评价指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment
 
 **会议**: ACL2026  
 **arXiv**: [2604.11543](https://arxiv.org/abs/2604.11543)  
 **代码**: https://github.com/njust-winchy/llm4novelty  
 **领域**: AIGC检测 / 自动同行评审 / 学术文本评估  
-**关键词**: 学术新颖性评估, 自动同行评审, LLM评测, 评审文本生成, 语义评价指标
+**关键词**: 学术新颖性评估, 自动同行评审, LLM评测, 评审文本生成, 语义评价指标  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/](https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/)  
 
 ## 一句话总结
 NovBench 把“论文引言中的新颖性主张”和“审稿人对新颖性的文字评价”配对成 1,684 条基准样本，并用相关性、正确性、覆盖度、清晰度四个维度系统揭示：当前通用 LLM 和审稿专用 LLM 都能写出流畅评价，但仍难以真正理解和完整判断学术新颖性。

@@ -13,6 +13,9 @@ tags:
   - "平台差异"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We in the AI-Generated Text World Already? Quantifying and Monitoring AIGT on Social Media
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/TrustAIRLab/AIGT_on_Social_Media](https://github.com/TrustAIRLab/AIGT_on_Social_Media)  
 **领域**: AIGC检测  
 **关键词**: AI生成文本, 社交媒体监测, 文本检测, 纵向分析, 平台差异  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/](https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/)  
 
 ## 一句话总结
 首次大规模量化社交媒体上 AI 生成文本(AIGT)的占比变化——收集 Medium/Quora/Reddit 上 240 万帖子，构建 AIGTBench 训练最佳检测器 OSM-Det，发现 2022-2024 年间 Medium 和 Quora 的 AIGT 占比从~2% 飙升至~37-39%，而 Reddit 仅从 1.3% 增至 2.5%。

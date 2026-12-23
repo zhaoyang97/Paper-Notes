@@ -12,13 +12,17 @@ tags:
   - "轨迹预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Future-Aware Interaction Network For Motion Forecasting
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06565](https://arxiv.org/abs/2503.06565)  
 **代码**: 无（论文提及将根据接收情况公开）  
 **领域**: 自动驾驶  
-**关键词**: 运动预测, Mamba, 状态空间模型, 自动驾驶, 轨迹预测
+**关键词**: 运动预测, Mamba, 状态空间模型, 自动驾驶, 轨迹预测  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/](https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/)  
 
 ## 一句话总结
 

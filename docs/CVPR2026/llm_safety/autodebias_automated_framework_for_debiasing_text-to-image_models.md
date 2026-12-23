@@ -13,13 +13,17 @@ tags:
   - "VLM检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDebias: An Automated Framework for Detecting and Mitigating Backdoor Biases in Text-to-Image Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.00445](https://arxiv.org/abs/2508.00445)  
 **代码**: 无  
 **领域**: 文本到图像模型 / AI安全  
-**关键词**: 后门偏见, 文本到图像, 偏见检测与缓解, CLIP引导对齐, VLM检测
+**关键词**: 后门偏见, 文本到图像, 偏见检测与缓解, CLIP引导对齐, VLM检测  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/](https://papernotes.org/CVPR2026/llm_safety/autodebias_automated_framework_for_debiasing_text-to-image_models/)  
 
 ## 一句话总结
 

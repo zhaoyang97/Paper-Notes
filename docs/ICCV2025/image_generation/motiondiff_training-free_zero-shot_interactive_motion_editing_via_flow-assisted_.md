@@ -13,13 +13,17 @@ tags:
   - "3D点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionDiff: Training-Free Zero-Shot Interactive Motion Editing via Flow-Assisted Multi-View Diffusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17695](https://arxiv.org/abs/2503.17695)  
 **代码**: 无 (无)  
 **领域**: 图像编辑/运动编辑  
-**关键词**: 运动编辑, 光流引导, 多视图一致性, 免训练扩散, 3D点云
+**关键词**: 运动编辑, 光流引导, 多视图一致性, 免训练扩散, 3D点云  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/](https://papernotes.org/ICCV2025/image_generation/motiondiff_training-free_zero-shot_interactive_motion_editing_via_flow-assisted_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多模态条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyI2V: Animating Any Conditional Image with Motion Control
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.02857](https://arxiv.org/abs/2507.02857)  
 **代码**: [https://henghuiding.com/AnyI2V/](https://henghuiding.com/AnyI2V/) (有项目页面)  
 **领域**: 视频生成  
-**关键词**: training-free, Image-to-Video, Motion Control, diffusion model, 多模态条件
+**关键词**: training-free, Image-to-Video, Motion Control, diffusion model, 多模态条件  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/](https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/)  
 
 ## 一句话总结
 提出AnyI2V，一个无需训练的框架，可接受任意模态图像（mesh、点云、深度图、骨架等）作为首帧条件，结合用户定义的轨迹实现运动控制的视频生成，在FID/FVD/ObjMC指标上优于现有training-free方法并与训练方法竞争。

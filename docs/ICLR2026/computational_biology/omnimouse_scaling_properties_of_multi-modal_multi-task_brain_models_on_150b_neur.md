@@ -13,13 +13,17 @@ tags:
   - "小鼠视觉皮层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniMouse: Scaling properties of multi-modal, multi-task Brain Models on 150B Neural Tokens
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mEw4lhAn0F](https://openreview.net/forum?id=mEw4lhAn0F)  
 **代码**: https://github.com/enigma-brain/omnimouse  
 **领域**: 计算神经科学 / 脑活动建模 / 多模态多任务  
-**关键词**: 脑基础模型, 单神经元 tokenization, 多任务掩码, 缩放定律, 小鼠视觉皮层
+**关键词**: 脑基础模型, 单神经元 tokenization, 多任务掩码, 缩放定律, 小鼠视觉皮层  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/](https://papernotes.org/ICLR2026/computational_biology/omnimouse_scaling_properties_of_multi-modal_multi-task_brain_models_on_150b_neur/)  
 
 ## 一句话总结
 OmniMouse 用单神经元 token + 灵活掩码的统一架构，在 73 只小鼠视觉皮层、超 1500 亿神经元 token 上联合做神经预测/预报、行为解码与刺激编码，刷新了 SOTA；并发现一个反直觉的缩放结论——脑活动建模目前是**数据受限**而非参数受限，加数据持续有用，加模型规模很快饱和。

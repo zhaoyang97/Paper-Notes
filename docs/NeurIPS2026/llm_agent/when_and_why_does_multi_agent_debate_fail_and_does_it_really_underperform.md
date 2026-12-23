@@ -13,13 +13,17 @@ tags:
   - "错误检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.20963](https://arxiv.org/abs/2510.20963)  
 **代码**: [https://github.com/xxxx/ColMAD](https://github.com/xxxx/ColMAD)  
 **领域**: LLM Agent  
-**关键词**: 多智能体辩论, 辩论退化, 博弈论建模, 协同辩论, 错误检测
+**关键词**: 多智能体辩论, 辩论退化, 博弈论建模, 协同辩论, 错误检测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/](https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/)  
 
 ## 一句话总结
 本文从博弈论视角揭示了竞争型与求同型多智能体辩论因激励失准导致的辩论退化现象，并提出了重构为非零和博弈的协同辩论协议（ColMAD），在等计算预算下首次稳定击败单智能体基线。

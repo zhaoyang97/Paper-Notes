@@ -13,13 +13,17 @@ tags:
   - "上下文分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffDecompose: Layer-Wise Decomposition of Alpha-Composited Images via Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DiffDecompose_Layer-Wise_Decomposition_of_Alpha-Composited_Images_via_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wangzt1121/DiffDecompose  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: 图层分解, alpha 合成, 扩散 Transformer, 半透明去除, 上下文分解
+**关键词**: 图层分解, alpha 合成, 扩散 Transformer, 半透明去除, 上下文分解  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/](https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/)  
 
 ## 一句话总结
 针对玻璃、雾气、水印、X 光等半透明/透明遮挡场景，这篇论文把"从单张合成图里拆出前景层和背景层"重新定义成一个生成式后验推断问题，配套发布了首个大规模 AlphaBlend 数据集，并用扩散 Transformer 框架 DiffDecompose（核心是"上下文分解 ICD"+"图层位置编码克隆 LPEC"）实现无需掩码的多层分解，在多个去除/分解子任务上 RMSE 平均比次优方法低约 36%。

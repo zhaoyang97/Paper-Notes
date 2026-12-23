@@ -13,13 +13,17 @@ tags:
   - "AI safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Subliminal Learning: When and How Hidden Biases Transfer
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23886](https://arxiv.org/abs/2509.23886)  
 **代码**: [GitHub](https://github.com/lmb-freiburg/divergence-tokens)  
 **领域**: 可解释性  
-**关键词**: subliminal learning, knowledge distillation, divergence tokens, hidden bias transfer, AI safety
+**关键词**: subliminal learning, knowledge distillation, divergence tokens, hidden bias transfer, AI safety  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/](https://papernotes.org/ICLR2026/interpretability/towards_understanding_subliminal_learning_when_and_how_hidden_biases_transfer/)  
 
 ## 一句话总结
 

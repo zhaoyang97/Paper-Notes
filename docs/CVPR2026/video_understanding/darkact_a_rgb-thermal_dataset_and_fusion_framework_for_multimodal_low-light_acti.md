@@ -13,13 +13,17 @@ tags:
   - "光照自适应融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DarkAct: A RGB-Thermal Dataset and Fusion Framework for Multimodal Low-Light Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_DarkAct_A_RGB-Thermal_Dataset_and_Fusion_Framework_for_Multimodal_Low-Light_CVPR_2026_paper.html)  
 **代码**: https://github.com/darkact-creator/DarkAct  
 **领域**: 视频理解  
-**关键词**: 低光照动作识别, RGB-热成像融合, 多模态数据集, 运动注意力, 光照自适应融合
+**关键词**: 低光照动作识别, RGB-热成像融合, 多模态数据集, 运动注意力, 光照自适应融合  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/](https://papernotes.org/CVPR2026/video_understanding/darkact_a_rgb-thermal_dataset_and_fusion_framework_for_multimodal_low-light_acti/)  
 
 ## 一句话总结
 针对夜间/低光照下人体动作识别缺数据、缺方法的空白，作者构建了首个大规模 RGB–热成像配对视频数据集 DarkAct（12,778 对视频、27 类动作），并提出融合框架 DarkAct-Net——用运动感知注意力提取人体运动显著区、用光照自适应融合按可靠性动态整合两模态，在多模态识别上达到 74.4% Top-1，大幅超越所有单模态与现有融合基线。

@@ -13,13 +13,17 @@ tags:
   - "加速计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAP Values via Sparse Fourier Representation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.06300](https://arxiv.org/abs/2410.06300)  
 **代码**: 暂无  
 **领域**: 可解释AI / Shapley值计算  
-**关键词**: SHAP值, Fourier表示, 稀疏Walsh-Hadamard变换, 特征归因, 加速计算
+**关键词**: SHAP值, Fourier表示, 稀疏Walsh-Hadamard变换, 特征归因, 加速计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/](https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/)  
 
 ## 一句话总结
 

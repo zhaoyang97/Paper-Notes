@@ -13,6 +13,9 @@ tags:
   - "线性可扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/DEEP-PolyU/LinearRAG](https://github.com/DEEP-PolyU/LinearRAG)  
 **领域**: Information Retrieval / Graph-based RAG  
 **关键词**: GraphRAG, 关系无关图构建, 多跳检索, Personalized PageRank, 线性可扩展  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/](https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/)  
 
 ## 一句话总结
 LinearRAG 指出现有 GraphRAG 的性能瓶颈来自不稳定、昂贵的关系抽取，提出"只抽实体、不抽关系"的三层图（Tri-Graph）加两阶段检索（语义桥接激活实体 + 全局重要性聚合检索段落），在零 LLM token 消耗下把索引时间砍掉 77%，并在四个基准上超过所有 SOTA。

@@ -15,6 +15,9 @@ tags:
   - "自注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Temporal Causality for Interpretable Multivariate Time Series Anomaly Detection
 
 **会议**: NeurIPS 2025  
@@ -23,6 +26,7 @@ tags:
 **代码**: 未公开  
 **领域**: 时间序列  
 **关键词**: 多变量时间序列, 异常检测, 时序因果建模, 稳定潜在结构, 可解释性, LSTM, 自注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/](https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/)  
 
 ## 一句话总结
 

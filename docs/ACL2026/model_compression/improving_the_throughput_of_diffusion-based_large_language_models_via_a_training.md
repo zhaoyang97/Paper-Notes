@@ -13,13 +13,17 @@ tags:
   - "无训练方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CadLLM: Improving the Throughput of Diffusion-based LLMs via Training-Free Confidence-Aware Calibration
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.07173](https://arxiv.org/abs/2512.07173)  
 **代码**: 有  
 **领域**: 模型压缩  
-**关键词**: 扩散语言模型, 推理加速, 自适应解码, 置信度校准, 无训练方法
+**关键词**: 扩散语言模型, 推理加速, 自适应解码, 置信度校准, 无训练方法  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/](https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/)  
 
 ## 一句话总结
 提出 CadLLM，一种免训练的自适应推理加速方法，利用扩散语言模型（dLLM）的 token 解码置信度信号动态调整块大小、步数、词表采样范围和提交阈值四个维度，在 LLaDA 和 DREAM 上实现 1.1-2.28× 的吞吐量提升且保持竞争性准确率。

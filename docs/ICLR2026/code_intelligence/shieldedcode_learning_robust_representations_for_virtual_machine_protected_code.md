@@ -13,13 +13,17 @@ tags:
   - "软件安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShieldedCode: Learning Robust Representations for Virtual Machine Protected Code
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20679](https://arxiv.org/abs/2601.20679)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: 虚拟机保护, 代码表征学习, 对比学习, 多态生成, 软件安全
+**关键词**: 虚拟机保护, 代码表征学习, 对比学习, 多态生成, 软件安全  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/](https://papernotes.org/ICLR2026/code_intelligence/shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/)  
 
 ## 一句话总结
 

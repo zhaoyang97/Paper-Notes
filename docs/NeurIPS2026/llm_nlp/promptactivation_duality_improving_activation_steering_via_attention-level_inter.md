@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 52f9b8c31e7a4b01
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt–Activation Duality: Improving Activation Steering via Attention-Level Interventions
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 52f9b8c31e7a4b01
 **OpenReview**: [https://openreview.net/forum?id=Fi8p6Oc5Z5](https://openreview.net/forum?id=Fi8p6Oc5Z5)  
 **代码**: [https://github.com/dianchengkang/GCAD](https://github.com/dianchengkang/GCAD)  
 **领域**: LLM 其他  
-**关键词**: 激活引导, 表示工程, 注意力干预, KV 缓存污染, 多轮对话一致性
+**关键词**: 激活引导, 表示工程, 注意力干预, KV 缓存污染, 多轮对话一致性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/](https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/)  
 
 ## 一句话总结
 针对传统残差流激活引导在多轮对话中因 KV 缓存污染导致生成崩溃的痛点，本文提出门控裁剪注意力增量引导（GCAD），将系统提示词注意力增量注入注意力输出层并配合动态 token 门控，大幅提升多轮一致性与特征表达稳定性。

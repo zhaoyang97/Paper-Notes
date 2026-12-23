@@ -13,13 +13,17 @@ tags:
   - "CMA-ES"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2604.11399](https://arxiv.org/abs/2604.11399)  
 **OpenReview**: [https://openreview.net/forum?id=xjhDSxr3GE](https://openreview.net/forum?id=xjhDSxr3GE)  
 **领域**: VLM 推理  
-**关键词**: 视频语言模型, 时序推理, 模型合并, 层级选择, CMA-ES
+**关键词**: 视频语言模型, 时序推理, 模型合并, 层级选择, CMA-ES  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/](https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/)  
 
 ## 一句话总结
 本文提出无梯度的层级选择性模型合并框架 MERIT，通过 CMA-ES 在感知约束目标下为视频语言模型的各层自注意力选择 VLM 主导或预适应 LLM 主导的参数插值，在不新增参数与推理开销的前提下恢复被多模态适应削弱的时序推理能力，跨 3 个模型家族和 5 个视频基准在全部 15 项推理指标上取得稳定提升（相对最高达 27.8%）。

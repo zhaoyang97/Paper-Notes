@@ -13,13 +13,17 @@ tags:
   - "ScaLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaLoRA: Optimally Scaled Low-Rank Adaptation for Efficient High-Rank Fine-Tuning
 
 **会议**: ICML 2026  
 **arXiv**: [2510.23818](https://arxiv.org/abs/2510.23818)  
 **代码**: 论文未明示（无）  
 **领域**: 模型压缩 / 参数高效微调 / LoRA 变体  
-**关键词**: LoRA、高秩更新、列缩放、AdamW moment 等变、ScaLoRA
+**关键词**: LoRA、高秩更新、列缩放、AdamW moment 等变、ScaLoRA  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/](https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/)  
 
 ## 一句话总结
 作者证明 LoRA 累加更新被困在固定低秩子空间，提出 ScaLoRA：每步把旧 $AB^\top$ 合并到 $W^{pt}$ 后，**用一个可解析求得的最优"列缩放"** 重启 adapter，使 AdamW 一阶/二阶动量可以 $O((m+n)r)$ 等变传递 (不需要重置/warm-up)、累加更新自然变高秩——在 DeBERTaV3、LLaMA2-7B、LLaMA3-8B、Gemma3-12B 上一致打过 LoRA / MoRA / HiRA / ReLoRA / LoRA-GA。

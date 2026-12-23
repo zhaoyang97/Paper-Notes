@@ -13,13 +13,17 @@ tags:
   - "纹理感知采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remote Sensing Image Super-Resolution for Imbalanced Textures: A Texture-Aware Diffusion Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Remote_Sensing_Image_Super-Resolution_for_Imbalanced_Textures_A_Texture-Aware_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZezFuture/TexAdiff  
 **领域**: 遥感图像 / 超分辨率 / 扩散模型  
-**关键词**: 遥感超分、纹理不均衡、扩散先验、相对纹理密度图、纹理感知采样
+**关键词**: 遥感超分、纹理不均衡、扩散先验、相对纹理密度图、纹理感知采样  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/](https://papernotes.org/CVPR2026/remote_sensing/remote_sensing_image_super-resolution_for_imbalanced_textures_a_texture-aware_di/)  
 
 ## 一句话总结
 针对遥感图像"纹理全局随机、局部成团，导致纹理极度不均衡"这一与自然图像不同的特性，本文提出 TexADiff：先估计一张相对纹理密度图（RTDM）刻画纹理分布，再把它当作"空间条件 + 损失调制 + 采样调度"三管齐下地注入扩散超分流程，让模型在纹理丰富区生成更多真实高频细节、在纹理稀疏区抑制幻觉，从而在多数遥感基准上取得更优的感知指标。

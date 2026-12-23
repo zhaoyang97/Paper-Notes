@@ -13,13 +13,17 @@ tags:
   - "奖励模型编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # h-Edit: Effective and Flexible Diffusion-Based Editing via Doob's h-Transform
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.02187](https://arxiv.org/abs/2503.02187)  
 **代码**: [https://github.com/nktoan/h-edit](https://github.com/nktoan/h-edit)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 图像编辑, Doob h变换, 扩散桥, 免训练编辑, 奖励模型编辑
+**关键词**: 图像编辑, Doob h变换, 扩散桥, 免训练编辑, 奖励模型编辑  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/](https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/)  
 
 ## 一句话总结
 h-Edit 基于 Doob's h-transform 将扩散图像编辑形式化为反向时间桥建模问题，通过将编辑更新解耦为"重建项"和"编辑项"，首次实现了免训练的文本引导+奖励模型联合编辑，在 PIE-Bench 上全面超越现有 SOTA 方法。

@@ -13,13 +13,17 @@ tags:
   - "内在奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05262](https://arxiv.org/abs/2505.05262)  
 **代码**: [github.com/ddaedalus/smpe](https://github.com/ddaedalus/smpe)  
 **领域**: 强化学习  
-**关键词**: 多智能体强化学习, 部分可观测性, 状态建模, 对抗探索, 内在奖励
+**关键词**: 多智能体强化学习, 部分可观测性, 状态建模, 对抗探索, 内在奖励  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/)  
 
 ## 一句话总结
 

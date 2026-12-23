@@ -13,6 +13,9 @@ tags:
   - "等变正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Adversarially Train Diffusion Models?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/OmnAI-Lab/Adversarial-Training-DM  
 **领域**: 扩散模型  
 **关键词**: 对抗训练, 扩散模型, 鲁棒生成, 数据污染, 等变正则  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/why_adversarially_train_diffusion_models/)  
 
 ## 一句话总结
 这篇论文把分类器里的对抗训练重新改写成适合扩散模型的“等变平滑”正则，让去噪网络在训练数据高度污染或采样轨迹被攻击时仍能沿着更干净、更稳定的 score field 生成样本。

@@ -13,13 +13,17 @@ tags:
   - "RAG安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Privacy Leakage of Augmented Contextual Knowledge in Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.03026](https://arxiv.org/abs/2410.03026)  
 **代码**: [james-flemings/context_influence](https://github.com/james-flemings/context_influence)  
 **领域**: AI安全  
-**关键词**: 隐私泄露、上下文知识、差分隐私、语言模型、RAG安全
+**关键词**: 隐私泄露、上下文知识、差分隐私、语言模型、RAG安全  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/](https://papernotes.org/ACL2025/llm_safety/estimating_privacy_leakage_of_augmented_contextual_knowledge_in_language_models/)  
 
 ## 一句话总结
 本文提出context influence指标，基于差分隐私框架量化语言模型在解码时对增强上下文知识的隐私泄露程度，并系统分析了模型大小、上下文大小、生成位置等因素对隐私泄露的影响。

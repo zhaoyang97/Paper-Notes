@@ -13,6 +13,9 @@ tags:
   - "条件流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amodal Depth Anything: Amodal Depth Estimation in the Wild
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhyever/Amodal-Depth-Anything](https://github.com/zhyever/Amodal-Depth-Anything)  
 **领域**: 深度、法线与立体  
 **关键词**: 非模态深度估计, 相对深度, 遮挡感知, Depth Anything V2, 条件流匹配  
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/](https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/)  
 
 ## 一句话总结
 提出非模态相对深度估计新范式，构建大规模真实数据集ADIW（564K），基于Depth Anything V2和DepthFM设计两个互补框架（Amodal-DAV2和Amodal-DepthFM），通过最小化修改预训练模型实现遮挡区域深度预测，在ADIW上RMSE比之前SOTA提升27.4%。

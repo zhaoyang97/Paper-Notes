@@ -12,13 +12,17 @@ tags:
   - "Wiener chaos"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Bounds for Kernel Sums via Fast Spherical Embeddings
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01263](https://arxiv.org/abs/2605.01263)  
 **代码**: 无  
 **领域**: 算法理论 / 核密度估计 / 随机投影  
-**关键词**: KDE、Gaussian kernel、Fastfood、随机化 Hadamard 变换、Wiener chaos
+**关键词**: KDE、Gaussian kernel、Fastfood、随机化 Hadamard 变换、Wiener chaos  
+**网页版**: [https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/](https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/)  
 
 ## 一句话总结
 通过把 Bartal-Recht-Schulman 2011 的"随机 Nash 装置"球面嵌入定理用迭代 Fastfood 变换做成快速版（time $\widetilde{O}(d + \Lambda^2 + \varepsilon^{-2})$），再把它作为 Gaussian KDE 的预处理把直径压到 $\widetilde{O}(1/\sqrt{\varepsilon})$，得到新的 Gaussian KDE 查询时间界 $\widetilde{O}(d + \varepsilon \Delta_\sigma^2 + 1/\varepsilon^3)$，在小 $\varepsilon$ 中等直径的体制下优于 RFF / FJLT+RFF / Fastfood。

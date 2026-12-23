@@ -15,13 +15,17 @@ tags:
   - "Takens theorem"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massively Parallel Imitation Learning of Mouse Forelimb Musculoskeletal Reaching Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21848](https://arxiv.org/abs/2511.21848)  
 **代码**: [track-mjx](https://github.com/talmolab/track-mjx) + [stac-mjx](https://github.com/talmolab/stac-mjx)  
 **领域**: 计算神经科学 / 生物力学 / 模仿学习  
-**关键词**: musculoskeletal simulation, mouse forelimb, PPO, MuJoCo-MJX, EMG prediction, imitation learning, Takens theorem
+**关键词**: musculoskeletal simulation, mouse forelimb, PPO, MuJoCo-MJX, EMG prediction, imitation learning, Takens theorem  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/](https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/)  
 
 ## 一句话总结
 基于 MIMIC-MJX 平台构建小鼠前肢肌肉骨骼模拟学习流水线，通过 JAX 加速的大规模并行 PPO（120 万步/秒）训练物理感知模仿学习策略，证明控制成本正则化能使模拟肌肉活动更好地预测真实 EMG 信号，并用基于 Takens 定理的非线性动力学方法从关节运动学预测肌肉激活。

@@ -13,11 +13,15 @@ tags:
   - "长视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MS-Temba: Multi-Scale Temporal Mamba for Understanding Long Untrimmed Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sinha_MS-Temba_Multi-Scale_Temporal_Mamba_for_Understanding_Long_Untrimmed_Videos_CVPR_2026_paper.html)  
-**代码**: https://mstemba.github.io （项目页）
+**代码**: https://mstemba.github.io （项目页）  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/](https://papernotes.org/CVPR2026/video_understanding/ms-temba_multi-scale_temporal_mamba_for_understanding_long_untrimmed_videos/)  
 
 **领域**: 视频理解  
 **关键词**: 时序动作检测, 状态空间模型, Mamba, 多尺度建模, 长视频

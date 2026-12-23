@@ -13,13 +13,17 @@ tags:
   - "诊断性指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboSPA: Can VLA Models Go Beyond Simple Scenes and Handle Spatial Reasoning Complexities?
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1021/)  
 **代码**: [https://github.com/fanzhenxuan/RoboSPA](https://github.com/fanzhenxuan/RoboSPA)  
 **领域**: LLM Agent / 具身智能基准  
-**关键词**: VLA模型, 细粒度空间推理, 长程程序化规划, 具身评测基准, 诊断性指标
+**关键词**: VLA模型, 细粒度空间推理, 长程程序化规划, 具身评测基准, 诊断性指标  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/](https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/)  
 
 ## 一句话总结
 针对现有 VLA 基准局限于简单场景与短程指令、难以暴露空间与规划瓶颈的问题，本文提出包含 527K 轨迹、5 个难度等级的评估基准与数据集 RoboSPA，结合物体归一化目标精度与进度分等诊断指标，系统揭示了前沿 VLA 模型在细粒度空间推理与长程规划上的断崖式性能衰退。

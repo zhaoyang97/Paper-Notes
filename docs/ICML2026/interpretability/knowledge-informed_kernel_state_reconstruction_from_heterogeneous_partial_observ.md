@@ -13,13 +13,17 @@ tags:
   - "物理先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAAT: 基于知识引导核回归的异构部分观测状态重建
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22328](https://arxiv.org/abs/2601.22328)  
 **代码**: 未公开  
 **领域**: 科学计算 / 动力学系统建模 / 符号回归  
-**关键词**: 核状态重建、RKHS、异构观测算子、符号回归、物理先验
+**关键词**: 核状态重建、RKHS、异构观测算子、符号回归、物理先验  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/](https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/)  
 
 ## 一句话总结
 MAAT 把"从稀疏 + 异构 + 含噪观测里恢复一条物理一致的潜在状态轨迹"重新表述成一个 RKHS 上的带约束核岭回归问题，把观测算子、平滑性和物理先验（非负、守恒、单调）一起塞进同一个目标函数，给下游符号回归（SINDy / PySR）提供具有解析时间导数的高质量轨迹，在 9 个合成基准 + COVID-19 真实数据上把重建 MSE 降低 1–3 个数量级。

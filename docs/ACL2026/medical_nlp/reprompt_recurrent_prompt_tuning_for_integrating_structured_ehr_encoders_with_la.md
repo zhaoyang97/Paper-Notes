@@ -13,13 +13,17 @@ tags:
   - "临床预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePrompT: Recurrent Prompt Tuning for Integrating Structured EHR Encoders with Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17725](https://arxiv.org/abs/2604.17725)  
 **代码**: [https://github.com/KU-AI4H/RePrompT](https://github.com/KU-AI4H/RePrompT)  
 **领域**: 医学NLP  
-**关键词**: 电子健康记录, 提示调优, 循环状态传播, 结构化编码器, 临床预测
+**关键词**: 电子健康记录, 提示调优, 循环状态传播, 结构化编码器, 临床预测  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/](https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/)  
 
 ## 一句话总结
 本文提出 RePrompT，一种时间感知的 LLM 框架，通过循环提示调优（将前一次就诊的隐状态作为下一次就诊的软提示）和结构化编码提示调优（注入群体级 EHR 编码器的嵌入）两种互补机制，在 MIMIC-III/IV 上的再入院和死亡率预测任务上一致超越 EHR 基线和 LLM 基线。

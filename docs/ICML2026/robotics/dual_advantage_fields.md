@@ -13,6 +13,9 @@ tags:
   - "策略抽取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/dual_advantage_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dual_advantage_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Advantage Fields
 
 **会议**: ICML 2026 Workshop on Decision Making  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（ICML 2026 Workshop 论文）  
 **领域**: 强化学习 / 离线目标条件 RL  
 **关键词**: 离线 GCRL、对偶目标表示、双线性价值、优势加权回归、策略抽取  
+**网页版**: [https://papernotes.org/ICML2026/robotics/dual_advantage_fields/](https://papernotes.org/ICML2026/robotics/dual_advantage_fields/)  
 
 ## 一句话总结
 本文观察到双线性目标条件价值模型 $V_\theta(s,g)=\psi_\theta(s)^\top\phi_\theta(g)$ 中，目标嵌入 $\phi_\theta(g)$ 恰好就是价值场对状态嵌入的梯度方向，于是用一个 "动作特征位移预测器" $u_\xi(s,a)\approx\gamma\psi(s')-\psi(s)$ 与目标嵌入做内积，得到一个免学习 Q 网络的局部优势分数，在 OGBench 长程导航 + 操控 + 谜题任务上把 RLiable 聚合指标全面拉高。

@@ -13,6 +13,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Is All You Need for KV Cache in Diffusion LLMs
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://vila-lab.github.io/elastic-cache-webpage/](https://vila-lab.github.io/elastic-cache-webpage/)  
 **代码**: 待确认  
 **领域**: LLM效率 / 扩散语言模型 / KV Cache  
-**关键词**: 扩散语言模型, KV Cache, 自适应缓存, 注意力漂移, 推理加速
+**关键词**: 扩散语言模型, KV Cache, 自适应缓存, 注意力漂移, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/](https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/)  
 
 ## 一句话总结
 针对扩散语言模型（DLM）每步都重算全部 token、全部层 KV 的冗余问题，本文提出训练无关、架构无关的 Elastic-Cache：用「最受关注 token 的注意力漂移」判断**何时**刷新缓存、用「深层先变」的规律决定**从哪层往上**刷新，并对滑动窗口外的远端 MASK token 做块级缓存，在 LLaDA / Dream-7B 等模型上实现最高 45.1× 解码加速且几乎不掉点。

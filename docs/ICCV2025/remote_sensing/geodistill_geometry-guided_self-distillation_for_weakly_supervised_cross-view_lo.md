@@ -13,13 +13,17 @@ tags:
   - "方向估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.10935](https://arxiv.org/abs/2507.10935)  
 **代码**: [https://github.com/tongshw/GeoDistill](https://github.com/tongshw/GeoDistill)  
 **领域**: Remote Sensing / Cross-View Localization  
-**关键词**: 跨视角定位, 弱监督学习, 自蒸馏, FoV遮挡, 方向估计
+**关键词**: 跨视角定位, 弱监督学习, 自蒸馏, FoV遮挡, 方向估计  
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/](https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/)  
 
 ## 一句话总结
 

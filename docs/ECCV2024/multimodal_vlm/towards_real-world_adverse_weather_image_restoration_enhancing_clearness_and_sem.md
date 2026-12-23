@@ -13,13 +13,17 @@ tags:
   - "天气提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Real-World Adverse Weather Image Restoration: Enhancing Clearness and Semantics with Vision-Language Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.02101](https://arxiv.org/abs/2409.02101)  
 **代码**: [GitHub](https://github.com/jiaqixuac/WResVLM)  
 **领域**: 多模态VLM / 图像复原  
-**关键词**: 恶劣天气图像复原, 视觉-语言模型, 半监督学习, 伪标签, 天气提示学习
+**关键词**: 恶劣天气图像复原, 视觉-语言模型, 半监督学习, 伪标签, 天气提示学习  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/](https://papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)  
 
 ## 一句话总结
 本文提出WResVLM半监督学习框架，利用视觉-语言模型（VLM）为真实恶劣天气图像提供清晰度评估和语义描述监督信号，通过VLM图像评估+天气提示学习增强清晰度、描述辅助的语义正则化增强语义，在真实去雨/去雾/去雪任务上全面超越现有方法。

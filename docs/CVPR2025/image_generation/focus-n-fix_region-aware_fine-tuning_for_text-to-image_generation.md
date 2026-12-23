@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.06481](https://arxiv.org/abs/2501.06481)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 区域感知微调, 奖励微调, 安全生成, 伪影修复, 扩散模型
+**关键词**: 区域感知微调, 奖励微调, 安全生成, 伪影修复, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/)  
 
 ## 一句话总结
 提出 Focus-N-Fix，一种区域感知的 T2I 模型微调方法，通过定位问题区域并约束非问题区域不变，实现对伪影、过度性化、暴力等局部质量问题的精准修复，同时避免全局微调带来的灾难性遗忘和奖励黑客现象。

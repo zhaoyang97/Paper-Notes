@@ -13,13 +13,17 @@ tags:
   - "Bellman算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Robust Cross-Domain Offline Reinforcement Learning Against Dynamics Shifts
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.02486](https://arxiv.org/abs/2512.02486)  
 **代码**: [https://github.com/zq2r/DROCO](https://github.com/zq2r/DROCO)  
 **领域**: AI安全 / RL鲁棒性  
-**关键词**: 离线强化学习, 跨域迁移, 动力学偏移, 双重鲁棒性, Bellman算子
+**关键词**: 离线强化学习, 跨域迁移, 动力学偏移, 双重鲁棒性, Bellman算子  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/](https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/)  
 
 ## 一句话总结
 首次在跨域离线 RL 中同时处理训练时鲁棒性（源域-目标域动力学不匹配）和测试时鲁棒性（部署环境动力学偏移）：提出 DROCO 算法，核心是 Robust Cross-Domain Bellman (RCB) 算子——对源域数据施加鲁棒 Bellman 更新、对目标域数据施加标准 in-sample 更新，并通过对偶重构将不可处理的动力学不确定性映射为状态空间扰动，在 D4RL 基准上总分 1105.2 超越次优方法 14%，且在 hard 级别动力学扰动下性能退化仅为基线的一半。

@@ -13,13 +13,17 @@ tags:
   - "生成式奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2Grad: Reinforcement Learning from Natural Language Feedback
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SIE9fNq8lk](https://openreview.net/forum?id=SIE9fNq8lk)  
 **代码**: https://github.com/microsoft/Text2Grad (有)  
 **领域**: 对齐RLHF / LLM训练 / 强化学习  
-**关键词**: 自然语言反馈, span 级奖励, token 级信用分配, PPO, 生成式奖励模型
+**关键词**: 自然语言反馈, span 级奖励, token 级信用分配, PPO, 生成式奖励模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/](https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/)  
 
 ## 一句话总结
 把自由形式的文字批评对齐到输出的 token 片段、转成 token 级伪奖励，再据此构造"自然语言梯度"驱动 PPO 更新，让模型只修改"被批评的那几个 token"而非全局乱推，在摘要、代码生成、问答三类任务上同时超过标量奖励 RL 和纯提示反思基线。

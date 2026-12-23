@@ -13,13 +13,17 @@ tags:
   - "教育评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Educators' Perceptions of Large Language Models as Tutors: Comparing Human and AI Tutors in a Blind Text-only Setting
 
 **会议**: ACL 2025 (BEA Workshop)  
 **arXiv**: [2506.08702](https://arxiv.org/abs/2506.08702)  
 **代码**: 无  
 **领域**: NLP应用 / 教育AI  
-**关键词**: LLM辅导, 人类教师对比, 盲评实验, 数学辅导, 教育评估
+**关键词**: LLM辅导, 人类教师对比, 盲评实验, 数学辅导, 教育评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/](https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/)  
 
 ## 一句话总结
 

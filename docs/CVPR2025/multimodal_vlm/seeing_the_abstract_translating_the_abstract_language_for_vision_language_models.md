@@ -13,13 +13,17 @@ tags:
   - "VLM对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Abstract: Translating the Abstract Language for Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.03242](https://arxiv.org/abs/2505.03242)  
 **代码**: [https://github.com/davidetalon/fashionact](https://github.com/davidetalon/fashionact)  
 **领域**: 多模态VLM  
-**关键词**: 抽象语言理解、时尚检索、表征偏移、无训练方法、VLM对齐
+**关键词**: 抽象语言理解、时尚检索、表征偏移、无训练方法、VLM对齐  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/)  
 
 ## 一句话总结
 

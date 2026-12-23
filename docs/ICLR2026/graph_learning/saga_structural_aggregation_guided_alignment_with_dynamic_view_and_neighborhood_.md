@@ -13,6 +13,9 @@ tags:
   - "节点分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/f1shungry/SAGA  
 **领域**: 图学习 / 多视图图领域自适应  
 **关键词**: 多视图图学习, 图领域自适应, 结构对齐, 动态邻域选择, 节点分类  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/](https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/)  
 
 ## 一句话总结
 SAGA 面向多关系图上的无监督图领域自适应，提出 Structural Aggregation Distance 在训练中动态选择最可迁移的视图与邻域阶数组合，并用该组合引导跨视图、跨域对齐，在 ACM 与 MAG 多视图图节点分类迁移任务上显著优于现有 GDA 方法。

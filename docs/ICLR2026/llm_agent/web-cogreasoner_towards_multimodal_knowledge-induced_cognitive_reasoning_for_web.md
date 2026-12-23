@@ -13,6 +13,9 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web-CogReasoner: Towards Multimodal Knowledge-Induced Cognitive Reasoning for Web Agents
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://Gnonymous.github.io/Web-CogReasoner](https://Gnonymous.github.io/Web-CogReasoner)  
 **代码**: https://github.com/Gnonymous/Web-CogReasoner (有)  
 **领域**: Agent / 多模态VLM  
-**关键词**: Web Agent, 布鲁姆分类法, 知识驱动 CoT, 课程学习, 多模态
+**关键词**: Web Agent, 布鲁姆分类法, 知识驱动 CoT, 课程学习, 多模态  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/](https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/)  
 
 ## 一句话总结
 本文借鉴布鲁姆教育分类法，把 Web Agent 的能力拆成「知识内容学习」与「认知过程」两阶段，构建了事实/概念/程序三层的 Web-CogKnowledge 知识体系、配套数据集 Web-CogDataset 与评测基准 Web-CogBench，再用三阶段课程学习 + 知识驱动 CoT 训练出 Web-CogReasoner，在仅 7B 参数下于多个 web 导航基准上超越同规模开源 agent，并在未见任务上展现出由结构化知识带来的强泛化。

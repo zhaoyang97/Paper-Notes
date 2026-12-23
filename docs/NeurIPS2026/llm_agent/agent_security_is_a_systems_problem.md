@@ -14,6 +14,9 @@ tags:
   - "信息流控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Security is a Systems Problem
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=8gDb2bnWWf](https://openreview.net/forum?id=8gDb2bnWWf)  
 **论文**: [https://arxiv.org/abs/2605.18991](https://arxiv.org/abs/2605.18991)  
 **领域**: LLM Agent  
-**关键词**: 智能体安全, 系统安全, 指令与数据分离, 形式化策略验证, 信息流控制
+**关键词**: 智能体安全, 系统安全, 指令与数据分离, 形式化策略验证, 信息流控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/](https://papernotes.org/NeurIPS2026/llm_agent/agent_security_is_a_systems_problem/)  
 
 ## 一句话总结
 将智能体安全重新定义为系统安全问题，主张将不可信的大模型置于确定性可信计算基（TCB）之外，通过指令数据分离、可验证最小特权策略生成及信息流控制（IFC）从系统层构筑确定性安全不变式。

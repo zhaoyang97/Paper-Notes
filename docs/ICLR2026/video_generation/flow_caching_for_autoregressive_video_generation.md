@@ -13,6 +13,9 @@ tags:
   - "训练无关加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Caching for Autoregressive Video Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/mikeallen39/FlowCache](https://github.com/mikeallen39/FlowCache)  
 **领域**: 视频生成 / 推理加速  
 **关键词**: 自回归视频生成, 特征缓存, KV Cache 压缩, Diffusion Transformer, 训练无关加速  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/](https://papernotes.org/ICLR2026/video_generation/flow_caching_for_autoregressive_video_generation/)  
 
 ## 一句话总结
 FlowCache 指出自回归视频生成中不同 chunk 在同一时间步处于异质去噪状态，因此放弃"全帧统一缓存"，改为给每个 chunk 配独立的逐块自适应缓存策略，并配套一个联合重要性—冗余的 KV cache 压缩，在 MAGI-1 和 SkyReels-V2 上分别取得 2.38× / 6.7× 提速且画质几乎无损。

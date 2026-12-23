@@ -13,13 +13,17 @@ tags:
   - "多轮编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pico-Banana-400K: A Large-Scale Dataset for Text-Guided Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Pico-Banana-400K_A_Large-Scale_Dataset_for_Text-Guided_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 数据集公开发布（论文称已 publicly release，未在正文给出具体仓库链接 ⚠️ 以原文为准）  
 **领域**: 扩散模型 / 图像编辑 / 数据集  
-**关键词**: 指令式图像编辑、合成数据集、MLLM 评判、偏好对、多轮编辑
+**关键词**: 指令式图像编辑、合成数据集、MLLM 评判、偏好对、多轮编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/](https://papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/)  
 
 ## 一句话总结
 作者用 Nano-Banana（Gemini-2.5-Flash-Image）在真实照片（OpenImages）上批量生成约 40 万条指令式图像编辑样本，并用 Gemini-2.5-Pro 做自动质检，构建出一个覆盖 35 种编辑类型、同时支持单轮 SFT、偏好学习和多轮编辑研究的开源数据集 Pico-Banana-400K。

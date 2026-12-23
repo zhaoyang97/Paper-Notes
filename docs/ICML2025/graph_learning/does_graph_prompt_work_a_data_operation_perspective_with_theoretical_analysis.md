@@ -13,13 +13,17 @@ tags:
   - "误差上界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Graph Prompt Work? A Data Operation Perspective with Theoretical Analysis
 
 **会议**: ICML2025  
 **arXiv**: [2410.01635](https://arxiv.org/abs/2410.01635)  
 **代码**: [GitHub - dgpw](https://github.com/qunzhongwang/dgpw)  
 **领域**: 图学习  
-**关键词**: Graph Prompt, Bridge Set, 数据操作, 理论分析, 误差上界
+**关键词**: Graph Prompt, Bridge Set, 数据操作, 理论分析, 误差上界  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/](https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/)  
 
 ## 一句话总结
 首次从"数据操作"角度为 Graph Prompt 提供完整理论框架：证明 Prompt 能通过模拟图数据变换将原始图映射到"桥接图"使冻结模型适配下游任务，并推导了单图/多图场景下的误差上界与分布。

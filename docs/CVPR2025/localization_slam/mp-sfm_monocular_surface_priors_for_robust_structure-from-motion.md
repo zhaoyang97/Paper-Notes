@@ -14,13 +14,17 @@ tags:
   - "symmetry rejection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MP-SfM: Monocular Surface Priors for Robust Structure-from-Motion
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.20040](https://arxiv.org/abs/2504.20040)  
 **代码**: [github.com/cvg/mpsfm](https://github.com/cvg/mpsfm)  
 **领域**: 几何匹配与定位  
-**关键词**: structure-from-motion, monocular depth, surface normals, COLMAP, low overlap, symmetry rejection
+**关键词**: structure-from-motion, monocular depth, surface normals, COLMAP, low overlap, symmetry rejection  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/](https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/)  
 
 ## 一句话总结
 

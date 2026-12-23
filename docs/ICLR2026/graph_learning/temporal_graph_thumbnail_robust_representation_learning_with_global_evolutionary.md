@@ -13,13 +13,17 @@ tags:
   - "全局演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Graph Thumbnail: Robust Representation Learning with Global Evolutionary Skeleton
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4e0zoaiD8](https://openreview.net/forum?id=a4e0zoaiD8)  
 **代码**: https://github.com/shiwning/TGT  
 **领域**: 图表示学习 / 时序图  
-**关键词**: 时序图、表示鲁棒性、冯·诺依曼图熵、信息瓶颈、全局演化
+**关键词**: 时序图、表示鲁棒性、冯·诺依曼图熵、信息瓶颈、全局演化  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/](https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/)  
 
 ## 一句话总结
 TGT 把整段时序图蒸馏成一张静态"缩略图"（global evolutionary skeleton），用冯·诺依曼图熵刻画结构演化、用 Donsker-Varadhan 互信息估计刻画特征演化，再以这张缩略图作为信息瓶颈约束来引导表示学习；在 Bitcoin / MathOverflow / MOOC 三个数据集上，干净与多种噪声扰动下的链接预测都显著超过 SOTA，尤其在快速演化和重噪声场景。

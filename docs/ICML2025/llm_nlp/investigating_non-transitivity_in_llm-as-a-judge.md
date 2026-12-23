@@ -13,13 +13,17 @@ tags:
   - "位置偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Non-Transitivity in LLM-as-a-Judge
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2502.14074](https://arxiv.org/abs/2502.14074)  
 **代码**: [yix8/llm-nontransitivity](https://github.com/yix8/llm-nontransitivity)  
 **领域**: LLM 其他  
-**关键词**: LLM评估, 非传递性, Bradley-Terry模型, 锦标赛排名, 位置偏差
+**关键词**: LLM评估, 非传递性, Bradley-Terry模型, 锦标赛排名, 位置偏差  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/](https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/)  
 
 ## 一句话总结
 

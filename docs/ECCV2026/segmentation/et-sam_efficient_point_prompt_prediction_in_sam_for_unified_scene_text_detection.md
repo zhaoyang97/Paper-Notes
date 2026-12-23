@@ -13,13 +13,17 @@ tags:
   - "联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ET-SAM: Efficient Point Prompt Prediction in SAM for Unified Scene Text Detection and Layout Analysis
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.25168](https://arxiv.org/abs/2603.25168)  
 **代码**: 无 (论文称将开源)  
 **领域**: 语义分割  
-**关键词**: 场景文本检测, SAM, 点提示预测, 布局分析, 联合训练
+**关键词**: 场景文本检测, SAM, 点提示预测, 布局分析, 联合训练  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/](https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/)  
 
 ## 一句话总结
 ET-SAM 用轻量 Point Decoder 预测词级热力图以提取稀疏前景点，替代 Hi-SAM 从像素级分割中随机采样上千个点的做法，配合可学习任务提示和联合训练策略统一利用多粒度异构标注数据，在 HierText 上以约 3 倍推理加速达到有竞争力性能，并在 Total-Text/CTW1500/ICDAR2015 上平均 F-score 提升 11.0%。

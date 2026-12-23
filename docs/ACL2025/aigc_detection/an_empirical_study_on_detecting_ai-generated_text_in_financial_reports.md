@@ -13,11 +13,15 @@ tags:
   - "金融NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study on Detecting AI-Generated Text in Financial Reports
 
 **会议**: ACL 2025  
 **领域**: AIGC检测  
-**关键词**: AI生成文本检测、金融报告、LLM检测、文本真实性、金融NLP
+**关键词**: AI生成文本检测、金融报告、LLM检测、文本真实性、金融NLP  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/](https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/)  
 
 ## 一句话总结
 本文针对金融报告这一高监管领域，系统评估了多种AI生成文本检测方法（统计特征、神经网络分类器、水印检测等）在识别金融文档中AI生成内容方面的表现，揭示了领域特异性对检测效果的显著影响。

@@ -13,6 +13,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # anyECG-chat: A Generalist ECG-MLLM for Flexible ECG Input and Multi-Task Understanding
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CuCl-2/anyECG-chat](https://github.com/CuCl-2/anyECG-chat)  
 **领域**: 多模态VLM  
 **关键词**: ECG-MLLM, 心电图, 多任务理解, 动态输入, 课程学习  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/](https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/)  
 
 ## 一句话总结
 构建anyECG数据集（含报告生成、波形定位、多ECG比较三大任务）并提出anyECG-chat模型，通过动态ECG输入机制支持变长/少导联/多ECG输入，采用三阶段课程学习训练，在报告生成的OOD泛化、秒级异常波形定位和多ECG对比分析上全面超越现有ECG-MLLM。

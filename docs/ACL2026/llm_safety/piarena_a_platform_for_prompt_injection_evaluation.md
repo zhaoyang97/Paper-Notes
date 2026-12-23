@@ -12,13 +12,17 @@ tags:
   - "基准统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIArena: A Platform for Prompt Injection Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08499](https://arxiv.org/abs/2604.08499)  
 **代码**: [https://github.com/sleeepeer/PIArena](https://github.com/sleeepeer/PIArena)  
 **领域**: LLM评测  
-**关键词**: 提示注入攻击, 防御评估平台, 自适应攻击, LLM安全, 基准统一
+**关键词**: 提示注入攻击, 防御评估平台, 自适应攻击, LLM安全, 基准统一  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/](https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/)  
 
 ## 一句话总结
 本文提出 PIArena，一个统一且可扩展的提示注入（Prompt Injection）评估平台，集成了多种 SOTA 攻击和防御方法，支持即插即用评估，并设计了基于策略的自适应攻击方法，系统性地揭示了现有防御在泛化性、自适应攻击和任务对齐场景下的关键局限。

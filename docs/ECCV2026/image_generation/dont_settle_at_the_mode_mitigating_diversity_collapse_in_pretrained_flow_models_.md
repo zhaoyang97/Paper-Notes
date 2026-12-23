@@ -13,6 +13,9 @@ tags:
   - "免训练推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Settle at the Mode! Mitigating Diversity Collapse in Pretrained Flow Models via Feature Self-Guidance
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [dont-settle-at-the-mode.github.io](https://dont-settle-at-the-mode.github.io/)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 流匹配模型, 多样性坍塌, 特征自引导, 流形正则化, 免训练推理
+**关键词**: 流匹配模型, 多样性坍塌, 特征自引导, 流形正则化, 免训练推理  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/](https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/)  
 
 ## 一句话总结
 本文发现预训练流匹配模型（如 FLUX）在相同条件输入下生成多样本时会出现内部 MMDiT 特征坍塌，进而导致输出多样性坍塌；提出一种免训练的推理时特征自引导（Feature Self-Guidance）机制——对 batch 内样本的中间特征做迭代分散后，再通过同一 MMDiT block 重投影回流形，以极小的推理开销显著提升生成多样性，同时保持 prompt 对齐度。

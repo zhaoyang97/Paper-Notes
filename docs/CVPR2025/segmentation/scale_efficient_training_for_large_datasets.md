@@ -13,13 +13,17 @@ tags:
   - "滑动窗口策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale Efficient Training for Large Datasets
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.13385](https://arxiv.org/abs/2503.13385)  
 **代码**: [GitHub](https://github.com/mrazhou/SeTa)  
 **领域**: 分割/通用训练加速  
-**关键词**: 高效训练, 动态样本剪枝, 课程学习, 数据高效, 滑动窗口策略
+**关键词**: 高效训练, 动态样本剪枝, 课程学习, 数据高效, 滑动窗口策略  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/](https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/)  
 
 ## 一句话总结
 

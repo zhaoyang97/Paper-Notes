@@ -13,13 +13,17 @@ tags:
   - "Evaluatology"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CombinationTS: A Modular Framework for Understanding Time-Series Forecasting Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01231](https://arxiv.org/abs/2605.01231)  
 **代码**: https://github.com/BenchCouncil/CombinationTS  
 **领域**: 时间序列预测  
-**关键词**: 模块化归因、概率化评估、Identity Paradox、数据视图、Evaluatology
+**关键词**: 模块化归因、概率化评估、Identity Paradox、数据视图、Evaluatology  
+**网页版**: [https://papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/](https://papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/)  
 
 ## 一句话总结
 CombinationTS 把时序预测模型解耦为 Input Transformation / Embedding / Encoder / Decoder / Output Transformation 五个正交模块，在共享的"评估条件空间"上做配对蒙特卡洛采样，用边际性能 $\mu$ 和稳定性 $\sigma$ 取代脆弱的单点 MSE，结论是：一旦数据视图（Embedding）设计得好，参数无关的 Identity Encoder 就能打平甚至超过复杂 Transformer，时序预测领域的"SOTA 增益"很大程度上来自看数据的方式而不是建模能力。

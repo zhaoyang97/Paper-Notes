@@ -13,13 +13,17 @@ tags:
   - "帕累托前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.02680](https://arxiv.org/abs/2602.02680)  
 **代码**: https://github.com/RickZack/FlexRank  
 **领域**: 模型压缩 / 弹性推理 / 低秩分解  
-**关键词**: 弹性模型, 低秩分解, 嵌套子模型, 知识蒸馏, 帕累托前沿
+**关键词**: 弹性模型, 低秩分解, 嵌套子模型, 知识蒸馏, 帕累托前沿  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/](https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/)  
 
 ## 一句话总结
 FlexRank 把预训练大模型的每个线性层做 activation-aware 低秩分解（DataSVD），用动态规划在 $O(L\cdot K)$ 时间内挑出一组**严格嵌套**的子模型对应不同算力预算，再用知识蒸馏联合训练这套共享权重，最后通过 Gauge-Aligned Reparametrization 把秩节省真正翻译成 FLOPs 节省——一次训练即可在 LLM 与 ViT 上得到逼近真实帕累托前沿的"一族"可部署模型。

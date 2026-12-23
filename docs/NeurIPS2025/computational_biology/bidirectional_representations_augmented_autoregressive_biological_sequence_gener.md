@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossNovo: Bidirectional Representations Augmented Autoregressive Biological Sequence Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08169](https://arxiv.org/abs/2510.08169)  
 **代码**: 待确认  
 **领域**: 生物序列生成 / 蛋白质组学  
-**关键词**: 肽段测序, 自回归, 非自回归, CTC, 知识蒸馏
+**关键词**: 肽段测序, 自回归, 非自回归, CTC, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/](https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/)  
 
 ## 一句话总结
 CrossNovo 融合自回归（AR）和非自回归（NAR）解码器，通过共享谱编码器 + 重要性退火 + 梯度阻断知识蒸馏，让 NAR 的双向全局理解增强 AR 的序列生成能力，在 9-Species 基准上氨基酸精度达 0.811（+2.6%）、肽段召回 0.654（+5.3%）。

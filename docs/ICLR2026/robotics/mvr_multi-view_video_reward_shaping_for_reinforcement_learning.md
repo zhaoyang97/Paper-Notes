@@ -13,13 +13,17 @@ tags:
   - "状态相关性学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVR: Multi-view Video Reward Shaping for Reinforcement Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01694](https://arxiv.org/abs/2603.01694)  
 **代码**: [https://mvr-rl.github.io/](https://mvr-rl.github.io/)  
 **领域**: 强化学习  
-**关键词**: 视觉奖励塑形, 多视角视频, 强化学习, 视觉语言模型, 状态相关性学习
+**关键词**: 视觉奖励塑形, 多视角视频, 强化学习, 视觉语言模型, 状态相关性学习  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/)  
 
 ## 一句话总结
 提出 MVR 框架，利用多视角视频的视频-文本相似度学习状态相关性函数，结合状态依赖的奖励塑形（自动衰减 VLM 引导），在 HumanoidBench 和 MetaWorld 共 19 个任务上超越现有 VLM 奖励方法。

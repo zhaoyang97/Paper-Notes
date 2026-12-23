@@ -13,13 +13,17 @@ tags:
   - "V2X协同感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Discrepancy Learning for Roadside LiDAR Scene Completion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Probabilistic_Discrepancy_Learning_for_Roadside_LiDAR_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 路侧感知 / 点云补全  
-**关键词**: 路侧LiDAR, 场景补全, 扩散模型, 位姿校正, V2X协同感知
+**关键词**: 路侧LiDAR, 场景补全, 扩散模型, 位姿校正, V2X协同感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/](https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/)  
 
 ## 一句话总结
 PDL 把"路侧 LiDAR 因固定视角导致严重遮挡"重构成一个概率推断问题：先用概率位姿差异最小化（PPDM）把视觉检测器的噪声位姿校正成高精度伪真值，再用以伪真值为条件的扩散模型（SDL）做整场景补全，并配区域/全局两路差异损失与置信度自适应的 CFG 推理，在 V2X-Seq 与 TUMTraf-V2X 上平均把 Chamfer 距离降 14.5%、3D JSD 降 6%。

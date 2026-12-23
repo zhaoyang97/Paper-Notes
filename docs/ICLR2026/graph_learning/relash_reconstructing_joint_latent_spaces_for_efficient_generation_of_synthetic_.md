@@ -13,13 +13,17 @@ tags:
   - "得分扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLaSH: Reconstructing Joint Latent Spaces for Efficient Generation of Synthetic Hypergraphs with Hyperlink Attributes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SG3kS2h44t](https://openreview.net/forum?id=SG3kS2h44t)  
 **代码**: 无  
 **领域**: 图学习 / 生成模型 / 合成数据  
-**关键词**: 超图生成, 超边属性, 联合潜空间, 似然嵌入, 得分扩散
+**关键词**: 超图生成, 超边属性, 联合潜空间, 似然嵌入, 得分扩散  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/](https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/)  
 
 ## 一句话总结
 ReLaSH 把"带属性的超图"生成拆成两步——先用一个**可解释的似然嵌入模型**把超边和它们的属性压进一个低维联合潜空间，再用一个**分布无关的得分扩散生成器**在这个低维空间里重建数据分布，从而既绕开高维离散结构的维度灾难、又在医疗病历/论文合著/菜谱三类真实数据上全面超过 VAE/GAN/扩散等通用基线。

@@ -13,13 +13,17 @@ tags:
   - "蛋白质/分子设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRIDE: Post-Training LLMs to Reason and Refine Bio-Sequences via Edit Trajectories
 
 **会议**: ICML2026  
 **arXiv**: [2603.03573](https://arxiv.org/abs/2603.03573)  
 **代码**: https://github.com/daiheng-zhang/STRIDE  
 **领域**: 计算生物学  
-**关键词**: 生物序列优化, 编辑轨迹, 后训练, GRPO, 蛋白质/分子设计
+**关键词**: 生物序列优化, 编辑轨迹, 后训练, GRPO, 蛋白质/分子设计  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/](https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/)  
 
 ## 一句话总结
 STRIDE 把"优化蛋白质/分子序列"重新表述成"在编辑空间里做轨迹规划"：训练一个 LLM 显式吐出可执行的 INSERT/DELETE/REPLACE 原子编辑脚本，先用 Levenshtein 最短编辑路径做 SFT、再用 GRPO 类强化学习对齐任务奖励，从而在变长、带语法约束的离散序列优化上，把蛋白质全动作压力测试的成功率从 42% 拉到 89%、新颖性从 47% 拉到 97%。

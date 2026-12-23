@@ -14,6 +14,9 @@ tags:
   - "自监督预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/jingyingma01/CodeBrain](https://github.com/jingyingma01/CodeBrain)  
 **领域**: EEG 基础模型 / 神经科学与认知 / 时间序列表示学习  
 **关键词**: EEG foundation model, 解耦 tokenizer, 时频离散化, 状态空间模型, 小世界拓扑, 自监督预训练  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/](https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/)  
 
 ## 一句话总结
 CodeBrain 用「时频双码本解耦 tokenizer + 全局结构卷积 SSM 与滑动窗注意力并行的多尺度架构」打造 EEG 基础模型，在最大公开 EEG 语料上预训练后，于 8 类任务 10 个数据集上稳定超越现有 EEG 基础模型，并提供码本级的可解释性。

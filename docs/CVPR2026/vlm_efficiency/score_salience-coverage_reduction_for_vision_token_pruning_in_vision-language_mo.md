@@ -13,13 +13,17 @@ tags:
   - "LVLM 推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoRe: Salience-Coverage Reduction for Vision Token Pruning in Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SCoRe_Salience-Coverage_Reduction_for_Vision_Token_Pruning_in_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 视觉 token 剪枝, 加权 k-Center, 显著性-覆盖度, 训练无关, LVLM 推理加速
+**关键词**: 视觉 token 剪枝, 加权 k-Center, 显著性-覆盖度, 训练无关, LVLM 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/](https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/)  
 
 ## 一句话总结
 SCoRe 把 LVLM 的视觉 token 剪枝从"先按注意力 Top-k、再事后补多样性"的两段式启发式，重写成一个统一的"代表性优化问题"，并证明它等价于经典的加权 k-Center 问题；用一个同时编码显著性和覆盖度的复合分数做贪心选择，训练无关、即插即用，在剪掉 94.4% token 时仍保留 95% 性能。

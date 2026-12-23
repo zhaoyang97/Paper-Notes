@@ -13,6 +13,9 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influences on LLM Calibration: A Study of Response Agreement, Loss Functions, and Prompt Styles
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM评测  
 **关键词**: 校准、置信度估计、辅助模型、损失函数、Prompt风格  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/](https://papernotes.org/ACL2025/llm_evaluation/influences_on_llm_calibration_a_study_of_response_agreement_loss_functions_and_p/)  
 
 ## 一句话总结
 

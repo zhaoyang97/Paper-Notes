@@ -13,13 +13,17 @@ tags:
   - "representation learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoNCE Induces Gaussian Distribution
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.24012](https://arxiv.org/abs/2602.24012)  
 **代码**: 无  
 **领域**: 自监督学习 / 对比学习 / 理论分析  
-**关键词**: InfoNCE, contrastive learning, Gaussian distribution, uniformity, representation learning
+**关键词**: InfoNCE, contrastive learning, Gaussian distribution, uniformity, representation learning  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/](https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/)  
 
 ## 一句话总结
 从理论上证明 InfoNCE 损失函数在两种互补机制下会诱导表征趋向高斯分布：经验理想化路线（对齐+球面均匀性→高斯）和正则化路线（消失正则项→各向同性高斯），并在合成数据和 CIFAR-10 上验证。

@@ -13,13 +13,17 @@ tags:
   - "心理学建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanLLM: Benchmarking and Improving LLM Anthropomorphism via Human Cognitive Patterns
 
 **会议**: ACL 2026  
 **arXiv**: [2601.10198](https://arxiv.org/abs/2601.10198)  
 **代码**: [GitHub](https://github.com/YJGoodbye2024/HumanLLM)  
 **领域**: 角色扮演 / 人格模拟  
-**关键词**: 拟人化, 认知模式, 多模式动态, 角色扮演Agent, 心理学建模
+**关键词**: 拟人化, 认知模式, 多模式动态, 角色扮演Agent, 心理学建模  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/](https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/)  
 
 ## 一句话总结
 

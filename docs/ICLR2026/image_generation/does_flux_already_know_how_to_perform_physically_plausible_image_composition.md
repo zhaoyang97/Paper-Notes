@@ -13,13 +13,17 @@ tags:
   - "physically plausible"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does FLUX Already Know How to Perform Physically Plausible Image Composition?
 
 **会议**: ICLR2026  
 **arXiv**: [2509.21278](https://arxiv.org/abs/2509.21278)  
 **代码**: [GitHub](https://github.com/ZhumingLian/SHINE)  
 **领域**: 图像生成  
-**关键词**: image composition, training-free, diffusion model, FLUX, physically plausible
+**关键词**: image composition, training-free, diffusion model, FLUX, physically plausible  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/](https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/)  
 
 ## 一句话总结
 提出 SHINE，一个无需训练的图像合成框架，通过 Manifold-Steered Anchor Loss、Degradation-Suppression Guidance 和 Adaptive Background Blending 三个组件，利用预训练 T2I 模型（如 FLUX）内在的物理先验，实现在复杂光照条件下（阴影、水面反射等）的高质量物体插入。

@@ -13,6 +13,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Non-IID Drift in Zeroth-Order Federated LLM Fine-Tuning with Transferable Sparsity
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 高效 LLM 微调 / 联邦学习 / 零阶优化  
 **关键词**: Federated Learning, Zeroth-Order Optimization, Sparse Fine-Tuning, Non-IID, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/](https://papernotes.org/ICLR2026/llm_efficiency/mitigating_non-iid_drift_in_zeroth-order_federated_llm_fine-tuning_with_transfer/)  
 
 ## 一句话总结
 提出 MEERKAT——只更新 0.1% 预训练敏感参数的稀疏零阶联邦微调方法，用「极致稀疏 + 高频同步」压制 Non-IID 漂移；并基于可追溯的虚拟路径发现 GradIP 现象，进一步用 MEERKAT-VP 识别极端 Non-IID 客户端并早停，提升全局模型质量。

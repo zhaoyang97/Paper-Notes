@@ -13,12 +13,16 @@ tags:
   - "视觉规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TV2TV: A Unified Framework for Interleaved Language and Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_TV2TV_A_Unified_Framework_for_Interleaved_Language_and_Video_Generation_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 多模态  
-**关键词**: 交错生成, 视频流匹配, Mixture-of-Transformers, 可控视频生成, 视觉规划
+**关键词**: 交错生成, 视频流匹配, Mixture-of-Transformers, 可控视频生成, 视觉规划  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/](https://papernotes.org/CVPR2026/video_generation/tv2tv_a_unified_framework_for_interleaved_language_and_video_generation/)  
 
 ## 一句话总结
 TV2TV 用一个 Transfusion 风格的统一模型，把视频生成拆成「先用文字想清楚下一段画面要发生什么、再用像素把它画出来」的交错过程，让语言塔承担语义决策、视频塔负责渲染，从而在画质（人评 91% 胜率）和细粒度可控性（指令跟随准确率 +19 分）上同时超越「直接文生视频」和「先想完再生成」的基线。

@@ -13,13 +13,17 @@ tags:
   - "样本重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligner, Diagnose Thyself: A Meta-Learning Paradigm for Fusing Intrinsic Feedback in Preference Alignment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oIAUP1K5Dq](https://openreview.net/forum?id=oIAUP1K5Dq)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 偏好优化 / 噪声鲁棒  
-**关键词**: 偏好对齐, DPO, 噪声标签, 元学习, 样本重加权
+**关键词**: 偏好对齐, DPO, 噪声标签, 元学习, 样本重加权  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/](https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/)  
 
 ## 一句话总结
 针对偏好数据集里"标错的偏好对"会毁掉 DPO 对齐的问题，本文不再依赖困惑度差这类单一启发式，而是让模型"自我诊断"——从一致性、学习难度、生成置信度三个内在信号拼出一个诊断向量，再用元学习训一个小网络学会融合这些信号给每个样本自适应加权，在多种噪声比例下显著超过现有鲁棒对齐方法。

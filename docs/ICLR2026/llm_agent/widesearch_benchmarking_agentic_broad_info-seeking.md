@@ -12,13 +12,17 @@ tags:
   - "表格填充"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WideSearch: Benchmarking Agentic Broad Info-Seeking
 
 **会议**: ICLR 2026  
 **论文**: [项目主页](https://widesearch-seed.github.io)（ByteDance Seed）  
 **代码**: https://widesearch-seed.github.io （含数据集 + 评测框架，见补充材料）  
 **领域**: LLM Agent  
-**关键词**: 搜索智能体, 宽度信息检索, 多智能体, 自动评测, 表格填充
+**关键词**: 搜索智能体, 宽度信息检索, 多智能体, 自动评测, 表格填充  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/](https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/)  
 
 ## 一句话总结
 WideSearch 提出首个专门评测"宽度信息检索"（wide-scale info-seeking）的 benchmark——给定一句查询和一个表格 schema，让 agent 把整张表填满，200 道中英人工题、五阶段质控；结果是 10+ 主流搜索智能体整体成功率几乎全部接近 0%，最好的也只有 7%，而人类多人交叉验证能逼近 100%，暴露出当前 agent 在"大规模、零容错"信息收集上的致命短板。

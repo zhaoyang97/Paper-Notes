@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benefits and Limitations of Communication in Multi-Agent Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0aPIVJUz5T](https://openreview.net/forum?id=0aPIVJUz5T)  
 **代码**: https://github.com/michaelrizvi/coa-algorithmic  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 通信复杂度, 状态追踪, k-hop 推理, Transformer 表达力
+**关键词**: 多智能体系统, 通信复杂度, 状态追踪, k-hop 推理, Transformer 表达力  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/](https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/)  
 
 ## 一句话总结
 本文给"把长上下文切块、多个 LLM agent 分头处理再汇总"这类多智能体推理系统建了一套基于 Transformer 表达力的理论框架，在关联召回、状态追踪、k-hop 推理三类任务上证明了**需要多少个 agent、多少通信、能换来多少并行加速**的紧界，划出三种 depth–通信权衡区间，并用 Llama 在合成基准上验证理论预测的拐点确实出现。

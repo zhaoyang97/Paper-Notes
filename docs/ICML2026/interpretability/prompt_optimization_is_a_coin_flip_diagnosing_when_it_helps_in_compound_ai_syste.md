@@ -13,13 +13,17 @@ tags:
   - "headroom 测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Optimization Is a Coin Flip: Diagnosing When It Helps in Compound AI Systems
 
 **会议**: ICML 2026  
 **arXiv**: [2604.14585](https://arxiv.org/abs/2604.14585)  
 **代码**: 无  
 **领域**: 可解释性 / Prompt 优化 / Compound AI 系统  
-**关键词**: prompt 优化、compound AI、ANOVA 方差分解、多 agent 耦合、headroom 测试
+**关键词**: prompt 优化、compound AI、ANOVA 方差分解、多 agent 耦合、headroom 测试  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/](https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/)  
 
 ## 一句话总结
 本文用 18,000 次网格评估和 144 次优化运行实证检验了 compound AI 系统中端到端 prompt 优化的两个隐含假设——agent 之间存在耦合、单 agent prompt 值得优化——发现两者在主流 mid-tier 模型上几乎都不成立（49% 的优化运行表现差于 zero-shot，A×B 交互项 $p>0.52$），并据此提出一个两阶段诊断框架（\$80 的 ANOVA 耦合预测 + \$5 的 10 分钟 headroom 测试），把"是否做 prompt 优化"从抛硬币变成可量化的决策。

@@ -13,13 +13,17 @@ tags:
   - "超参数优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Multi-Agent Dynamic Algorithm Configuration
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23535](https://arxiv.org/abs/2510.23535)  
 **代码**: [https://github.com/lamda-bbo/seq-madac](https://github.com/lamda-bbo/seq-madac)  
 **领域**: 强化学习  
-**关键词**: 动态算法配置, 多智能体强化学习, 顺序依赖, 优势分解, 超参数优化
+**关键词**: 动态算法配置, 多智能体强化学习, 顺序依赖, 优势分解, 超参数优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/](https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_multi-agent_dynamic_algorithm_configuration/)  
 
 ## 一句话总结
 提出 Seq-MADAC 框架，将多超参数动态配置建模为上下文顺序多智能体 MDP，通过顺序优势分解网络（SADN）利用参数间的固有依赖关系，在多目标优化算法配置上超越现有 MARL 方法。

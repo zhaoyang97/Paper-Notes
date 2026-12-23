@@ -13,13 +13,17 @@ tags:
   - "深度补全基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: A Multi-Modal Automotive Dataset for Dense 3D Reconstruction in Challenging Road Topography
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05014](https://arxiv.org/abs/2605.05014)  
 **代码**: 数据集主页 https://card.content.cariad.digital ，数据托管于 https://huggingface.co/CARD-Data  
 **领域**: 自动驾驶 / 3D 重建 / 深度估计数据集  
-**关键词**: 自动驾驶数据集, 准稠密深度真值, 多 LiDAR 融合, 路面不规则形貌, 深度补全基准
+**关键词**: 自动驾驶数据集, 准稠密深度真值, 多 LiDAR 融合, 路面不规则形貌, 深度补全基准  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/](https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/)  
 
 ## 一句话总结
 CARD 是一个面向"非平整路面"（减速带、坑洼、不规则与越野路段）的多模态自动驾驶数据集，通过一套新颖的多 LiDAR 融合真值生成管线，给每帧图像提供约 50 万个 LiDAR 实测深度点（约为 KITTI Depth Completion 的 6.5 倍），并配套路面形貌 2D 标注框、轮-地接触点激励轨迹和标准化评测协议，专门用来评估细粒度路面几何的深度估计/补全能力。

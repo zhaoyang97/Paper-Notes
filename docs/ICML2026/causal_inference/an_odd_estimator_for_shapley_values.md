@@ -13,6 +13,9 @@ tags:
   - "Fourier回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Odd Estimator for Shapley Values
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/FFmgll/oddshap  
 **领域**: 可解释性  
 **关键词**: Shapley值、特征归因、OddSHAP、配对采样、Fourier回归  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/](https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/)  
 
 ## 一句话总结
 这篇论文证明 Shapley value 只依赖集合函数的 odd component，并据此提出 OddSHAP：用配对采样隔离 odd 信号、用 GBT 筛选高阶 odd Fourier 交互、再做稀疏 odd 回归，在中高维解释任务上显著优于灵活预算 Shapley 估计器。

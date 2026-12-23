@@ -12,13 +12,17 @@ tags:
   - "自适应思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual VLA: Self-Reflective Vision-Language-Action Model with Adaptive Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Counterfactual_VLA_Self-Reflective_Vision-Language-Action_Model_with_Adaptive_Reasoning_CVPR_2026_paper.html)  
 **代码**: 无（NVIDIA 内部数据集，未开源）  
 **领域**: 自动驾驶 / Vision-Language-Action  
-**关键词**: VLA、反事实推理、自反思、自动驾驶、自适应思考
+**关键词**: VLA、反事实推理、自反思、自动驾驶、自适应思考  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/](https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/)  
 
 ## 一句话总结
 CF-VLA 让自动驾驶 VLA 先生成"分时段元动作"，再对自己刚提出的动作做反事实推理（"如果照这个计划走会怎样、该不该改"）并在出轨迹前自我修正，配合一条 rollout–filter–label 数据管线只在难场景上标注反事实 trace，从而学出"只在该想的时候才想"的自适应推理，轨迹精度提升约 17.6%、安全指标提升约 20%。

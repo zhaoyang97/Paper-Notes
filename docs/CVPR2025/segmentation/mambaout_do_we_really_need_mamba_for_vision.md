@@ -13,13 +13,17 @@ tags:
   - "图像分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaOut: Do We Really Need Mamba for Vision?
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.07992](https://arxiv.org/abs/2405.07992)  
 **代码**: [https://github.com/yuweihao/MambaOut](https://github.com/yuweihao/MambaOut)  
 **领域**: 图像分类 / 视觉骨干网络  
-**关键词**: Mamba, SSM, Gated CNN, 视觉识别, 图像分类
+**关键词**: Mamba, SSM, Gated CNN, 视觉识别, 图像分类  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/](https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/)  
 
 ## 一句话总结
 本文通过概念分析指出 Mamba 的 SSM 机制适用于长序列+自回归任务，而 ImageNet 图像分类两者都不满足，因此构建了去掉 SSM 的 MambaOut（纯 Gated CNN）系列模型，在图像分类上全面超越所有视觉 Mamba 模型，有力证明了 SSM 对视觉分类是不必要的。

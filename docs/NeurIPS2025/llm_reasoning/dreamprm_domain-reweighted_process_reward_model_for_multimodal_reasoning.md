@@ -13,13 +13,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20241](https://arxiv.org/abs/2505.20241)  
 **代码**: [GitHub](https://github.com/coder-qicao/DreamPRM)  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, multimodal reasoning, domain reweighting, 双层优化, 测试时缩放
+**关键词**: 过程奖励模型, multimodal reasoning, domain reweighting, 双层优化, 测试时缩放  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/)  
 
 ## 一句话总结
 提出 DreamPRM，通过双层优化自动学习多模态推理数据集的域权重，解决 PRM 训练中的数据质量不均衡问题，在 MathVista 排行榜上以 o4-mini 模型达到 85.2% 的 top-1 准确率。

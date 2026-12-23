@@ -13,13 +13,17 @@ tags:
   - "质量条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Ground-Truth: Leveraging Image Quality Priors for Real-World Image Restoration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.29773](https://arxiv.org/abs/2603.29773)  
 **代码**: [https://github.com/fengyang1399-pixel/IQPIR](https://github.com/fengyang1399-pixel/IQPIR)  
 **领域**: 图像修复  
-**关键词**: 图像修复, 图像质量先验, 双Codebook, NR-IQA, 质量条件化
+**关键词**: 图像修复, 图像质量先验, 双Codebook, NR-IQA, 质量条件化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/](https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/)  
 
 ## 一句话总结
 提出IQPIR框架，引入预训练NR-IQA模型的图像质量先验(IQP)作为条件信号，通过质量条件化Transformer、双Codebook结构和离散表示空间质量优化三个机制，引导图像修复过程趋向最高感知质量，在盲人脸修复等任务上全面超越SOTA。

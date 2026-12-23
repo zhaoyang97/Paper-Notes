@@ -13,13 +13,17 @@ tags:
   - "GPU kernel"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Sparse Attention for Memory-Bound Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01910](https://arxiv.org/abs/2605.01910)  
 **代码**: <https://github.com/OPUSLab/SANTA.git>  
 **领域**: 模型压缩 / LLM 推理加速 / 注意力优化  
-**关键词**: 稀疏注意力, 随机采样, KV-cache, Stratified Sampling, GPU kernel
+**关键词**: 稀疏注意力, 随机采样, KV-cache, Stratified Sampling, GPU kernel  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/](https://papernotes.org/ICML2026/llm_efficiency/stochastic_sparse_attention_for_memory-bound_inference/)  
 
 ## 一句话总结
 SANTA 把 attention 的 value 聚合 $AV$ 看作 "按 softmax 概率 $A$ 对值行 $V$ 做加权求和", 改成 "从 $A$ 中无放回采样 $S\ll n_k$ 个索引、直接平均对应 $V$ 行"的无偏估计, 用 stratified / systematic 采样降方差, 再写成 GPU kernel 与 FlashDecoding 对齐——在 32k context 下端到端比 FlashInfer / FlashDecoding 快 1.5× 且精度不掉。

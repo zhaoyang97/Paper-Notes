@@ -13,13 +13,17 @@ tags:
   - "KV-Cache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOSCH: Black-Box Binary Optimization for Short-Context Attention-Head Selection in LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05942](https://arxiv.org/abs/2604.05942)  
 **代码**: 无  
 **领域**: LLM效率 / 注意力优化  
-**关键词**: 滑动窗口注意力, 注意力头选择, 黑盒优化, 大邻域搜索, KV-Cache
+**关键词**: 滑动窗口注意力, 注意力头选择, 黑盒优化, 大邻域搜索, KV-Cache  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/](https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/)  
 
 ## 一句话总结
 提出 BOSCH，一种免训练的注意力头级别 SWA 混合方法，将 SWA 头选择建模为大邻域搜索问题并分解为三阶段优化（层重要性探测→自适应比例分配→分组头选择），在 4 个模型 4 种比例设置下系统性超越层级启发式和 6 种静态头级别方法。

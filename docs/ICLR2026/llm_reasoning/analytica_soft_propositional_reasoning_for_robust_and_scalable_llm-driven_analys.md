@@ -13,6 +13,9 @@ tags:
   - "linear synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analytica: Soft Propositional Reasoning for Robust and Scalable LLM-Driven Analysis
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/chengjunyan1/analytica](https://github.com/chengjunyan1/analytica)  
 **领域**: LLM 推理 / Agent 架构 / 神经符号混合系统  
 **关键词**: soft propositional reasoning, bias-variance decomposition, divide-and-conquer agent, forecasting, linear synthesis  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/](https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/)  
 
 ## 一句话总结
 把复杂分析重构成"估计命题软真值"的问题，用偏差-方差分解作为设计原则：分治拆树降偏差、线性综合规则降方差，得到一个可验证、可扩展、抗噪的 LLM 预测 agent 架构 Analytica。

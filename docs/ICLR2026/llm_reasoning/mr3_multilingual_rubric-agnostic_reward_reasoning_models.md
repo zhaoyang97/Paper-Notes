@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mR3: Multilingual Rubric-Agnostic Reward Reasoning Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.01146](https://arxiv.org/abs/2510.01146)  
 **代码**: [github.com/rubricreward/mr3](https://github.com/rubricreward/mr3)  
 **领域**: LLM推理 / 对齐RLHF  
-**关键词**: 多语言奖励模型, 推理评估, 课程学习, rubric评估, 知识蒸馏
+**关键词**: 多语言奖励模型, 推理评估, 课程学习, rubric评估, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/)  
 
 ## 一句话总结
 提出 mR3，一系列覆盖72种语言的多语言rubric-agnostic推理奖励模型，通过系统化的数据构建（GPT-OSS-120B蒸馏+难度过滤）和课程学习策略训练，14B模型在多语言评估基准上超越120B教师模型及所有同类基线，同时支持point-wise/pair-wise/binary三种评估范式。

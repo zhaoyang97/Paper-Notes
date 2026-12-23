@@ -13,13 +13,17 @@ tags:
   - "网络搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Relevance to Authority: Authority-aware Generative Retrieval in Web Search Engines
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13468](https://arxiv.org/abs/2604.13468)  
 **代码**: 无  
 **领域**: 信息检索 / 搜索引擎  
-**关键词**: 生成式检索、权威性、GRPO、多模态评分、网络搜索
+**关键词**: 生成式检索、权威性、GRPO、多模态评分、网络搜索  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/](https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/)  
 
 ## 一句话总结
 本文提出AuthGR，首个将文档权威性系统性整合到生成式检索中的框架，通过VLM多模态权威评分、三阶段渐进式训练（CPT→SFT→GRPO）和混合集成部署管线，在Naver商业搜索引擎的大规模A/B测试中验证了显著的用户参与度提升。

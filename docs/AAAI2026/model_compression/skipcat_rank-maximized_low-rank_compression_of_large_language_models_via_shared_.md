@@ -13,13 +13,17 @@ tags:
   - "共享投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkipCat: Rank-Maximized Low-Rank Compression of Large Language Models via Shared Projection and Block Skipping
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.13494](https://arxiv.org/abs/2512.13494)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 低秩压缩, SVD, 秩最大化, Block Skipping, 共享投影
+**关键词**: 低秩压缩, SVD, 秩最大化, Block Skipping, 共享投影  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/](https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/)  
 
 ## 一句话总结
 SkipCat 提出了一种秩最大化的低秩压缩框架，通过层内共享投影（Cat）和块跳跃（Skip）两项技术，在相同压缩率下保留更多有效秩，无需微调即可在零样本任务上比现有低秩方法提升7%准确率。

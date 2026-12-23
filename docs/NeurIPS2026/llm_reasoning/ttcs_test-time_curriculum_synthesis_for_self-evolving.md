@@ -13,13 +13,17 @@ tags:
   - "复杂推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTCS: Test-Time Curriculum Synthesis for Self-Evolving
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22628](https://arxiv.org/abs/2601.22628)  
 **代码**: [https://github.com/XMUDeepLIT/TTCS](https://github.com/XMUDeepLIT/TTCS)  
 **领域**: 其他  
-**关键词**: 测试时训练, 自主进化, 课程学习合成, 群体相对策略优化, 复杂推理
+**关键词**: 测试时训练, 自主进化, 课程学习合成, 群体相对策略优化, 复杂推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/)  
 
 ## 一句话总结
 针对测试时强化学习面临的伪标签不可靠与缺乏可学习样本两大痛点，TTCS 提出题目合成器与推理求解器协同进化的测试时训练框架，通过动态构建能力对齐的渐进变体课程，实现了无标注环境下的稳健自主进化。

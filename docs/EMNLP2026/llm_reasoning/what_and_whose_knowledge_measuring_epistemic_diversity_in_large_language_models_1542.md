@@ -14,13 +14,17 @@ tags:
   - "跨文化知识表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What and Whose Knowledge? Measuring Epistemic Diversity in Large Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1542/)  
 **代码**: [https://github.com/dwright37/llm-knowledge](https://github.com/dwright37/llm-knowledge)  
 **领域**: LLM 推理  
-**关键词**: 认识论多样性, 知识崩塌, 希尔-香农多样性, 检索增强生成, 跨文化知识表征
+**关键词**: 认识论多样性, 知识崩塌, 希尔-香农多样性, 检索增强生成, 跨文化知识表征  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/](https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/)  
 
 ## 一句话总结
 本文提出了首个系统量化大语言模型“认识论多样性”（真实世界断言的多样性与知识崩塌风险）的评测体系，跨越 27 个模型、155 个主题与 12 个国家（涵盖 170 万条回答与 7000 万条断言），证实 LLM 的断言多样性随时间显著提升，但仍系统性落后于传统网络搜索基线，且大模型由于记忆效应反而呈现更低的多样性与强烈的英文知识偏见。

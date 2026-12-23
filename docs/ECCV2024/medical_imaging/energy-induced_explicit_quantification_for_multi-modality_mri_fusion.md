@@ -13,12 +13,16 @@ tags:
   - "空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-induced Explicit Quantification for Multi-modality MRI Fusion
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/JerryQseu/EEPA](https://github.com/JerryQseu/EEPA)  
 **领域**: 医学图像  
-**关键词**: 多模态MRI融合, 能量引导, 显式量化, 层级融合, 空间对齐
+**关键词**: 多模态MRI融合, 能量引导, 显式量化, 层级融合, 空间对齐  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "奖励建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuRL: Rubrics As Judge For Open-Ended Question Answering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DrhWTuhtYq](https://openreview.net/forum?id=DrhWTuhtYq)  
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 对齐  
-**关键词**: RLVR, 开放式问答, 评分细则, GRPO, 奖励建模
+**关键词**: RLVR, 开放式问答, 评分细则, GRPO, 奖励建模  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/)  
 
 ## 一句话总结
 QuRL 把开放式问答里"没有标准答案"的难题，转化成"从网络文章里自动挖出逐题评分细则（case-wise rubrics）当作可验证奖励"，再用 GRPO 训练策略模型，让 Qwen2.5-7B 相比 SFT 基线平均提升 +17.0 分。

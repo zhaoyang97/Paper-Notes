@@ -13,13 +13,17 @@ tags:
   - "解耦自-交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rays as Pixels: Learning A Joint Distribution of Videos and Camera Trajectories
 
 **会议**: ICML 2026  
 **arXiv**: [2604.09429](https://arxiv.org/abs/2604.09429)  
 **代码**: https://wbjang.github.io/raysaspixels/ (项目主页)  
 **领域**: 视频生成  
-**关键词**: 视频扩散, 相机位姿, 联合分布, raxel, 解耦自-交叉注意力
+**关键词**: 视频扩散, 相机位姿, 联合分布, raxel, 解耦自-交叉注意力  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/](https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/)  
 
 ## 一句话总结
 把每个相机的 per-pixel 光线"原点+方向"打包成一张与 RGB 同形状的 3 通道 raxel 图，让预训练视频 VAE 直接当相机编码器，再用 Decoupled Self-Cross Attention 把 raxel 和视频帧塞进同一个 Flow Matching DiT 联合去噪，从而第一次用一组权重同时支持位姿估计、相机可控视频生成与"视频+轨迹"联合生成三件事。

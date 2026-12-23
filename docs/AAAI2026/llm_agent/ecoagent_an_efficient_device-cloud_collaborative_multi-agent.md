@@ -13,6 +13,9 @@ tags:
   - "Dual-ReACT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoAgent: An Efficient Device-Cloud Collaborative Multi-Agent Framework for Mobile Automation
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Yi-Biao/EcoAgent](https://github.com/Yi-Biao/EcoAgent)  
 **领域**: LLM Agent  
 **关键词**: 设备-云端协作, 多Agent系统, 移动自动化, 隐私保护, Dual-ReACT  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/](https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/)  
 
 ## 一句话总结
 提出 EcoAgent，一个闭环设备-云端协作的多 Agent 移动自动化框架，通过 Dual-ReACT 双层推理规划 + 设备端轻量验证反馈 + Pre-Understanding 文本压缩模块，在 AndroidWorld 上达到与全云端 Agent 相当的成功率，同时大幅降低延迟（3.9s vs 15.3s）、云端调用（降89%）和上行数据量（降48.6倍）。

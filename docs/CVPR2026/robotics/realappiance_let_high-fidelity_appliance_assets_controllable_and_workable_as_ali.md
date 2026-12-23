@@ -13,13 +13,17 @@ tags:
   - "多模态大模型评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealAppliance: Let High-fidelity Appliance Assets Controllable and Workable as Aligned Real Manuals
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RealAppiance_Let_High-fidelity_Appliance_Assets_Controllable_and_Workable_as_Aligned_CVPR_2026_paper.html)  
 **代码**: https://realappliance.github.io/  
 **领域**: 具身智能 / 3D 数字资产 / 机器人  
-**关键词**: 家电操作规划, 高保真铰接资产, 说明书对齐, 仿真机制, 多模态大模型评测
+**关键词**: 家电操作规划, 高保真铰接资产, 说明书对齐, 仿真机制, 多模态大模型评测  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/](https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/)  
 
 ## 一句话总结
 作者手工建模了 100 件与真实说明书严格对齐的高保真家电数字资产（尺寸/纹理/物理机制/电子机制/程序逻辑全部按真实说明书复刻），并在其上搭建 RealAppliance-Bench，用「说明书检索 / 部件 grounding / 开环规划 / 闭环纠偏」四个任务系统评测主流 MLLM 与具身规划模型，发现哪怕 GPT-5 在完整开环规划上成功率也只有个位数。

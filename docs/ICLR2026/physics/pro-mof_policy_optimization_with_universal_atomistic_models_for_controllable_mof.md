@@ -13,13 +13,17 @@ tags:
   - "Pass@K"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BIzrFlp0hv](https://openreview.net/forum?id=BIzrFlp0hv)  
 **代码**: 无  
 **领域**: AI for Science / 材料生成 / 强化学习  
-**关键词**: 金属有机框架, 分层强化学习, 流匹配, 通用原子势, Pass@K
+**关键词**: 金属有机框架, 分层强化学习, 流匹配, 通用原子势, Pass@K  
+**网页版**: [https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/](https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/)  
 
 ## 一句话总结
 PRO-MOF 把金属有机框架（MOF）的逆向设计拆成「先选化学构件、再装配三维结构」的两层策略，用预训练通用原子势（UMA）当高保真物理环境给奖励，并把确定性流匹配生成器改写成随机微分方程以支持探索、配上 Pass@K 版 GRPO 抑制多样性坍缩，在 CO₂ 吸附、孔径定向、最低能量三类逆向设计任务上成功率和最优材料质量都显著超过扩散模型与遗传算法。

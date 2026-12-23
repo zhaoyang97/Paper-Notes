@@ -13,6 +13,9 @@ tags:
   - "ADD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate Evaluation of Quickest Changepoint Detectors via Non-parametric Survival Analysis
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TaikiMiyagawa/Kaplan-Meier-Average-Run-Length  
 **领域**: 时间序列 / 变点检测 / 评估指标  
 **关键词**: 在线变点检测、生存分析、Kaplan-Meier估计、ARL、ADD  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/](https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/)  
 
 ## 一句话总结
 本文把在线最快变点检测中的 ARL/ADD 评估改写成右删失生存分析问题，用 Kaplan-Meier 曲线估计有限且不规则长度序列下的检测时间和检测延迟，从而比传统只统计已触发样本的估计器更稳健、更少偏。

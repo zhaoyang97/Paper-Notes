@@ -13,13 +13,17 @@ tags:
   - "VLM benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fqehqG4WvL](https://openreview.net/forum?id=fqehqG4WvL)  
 **代码**: 有（论文项目页 / 补充材料）  
 **领域**: 多模态VLM / 空间推理 / 具身智能  
-**关键词**: 自我中心多视角、3D空间推理、认知地图、训练无关、VLM benchmark
+**关键词**: 自我中心多视角、3D空间推理、认知地图、训练无关、VLM benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/)  
 
 ## 一句话总结
 针对自动驾驶/机器人这类「多摄像头同时看前后左右」的自我中心多视角场景，本文建了第一个户外 3D 空间推理基准 Ego3D-Bench（8.6K QA），并提出一个**训练无关、即插即用**的框架 Ego3D-VLM：把被问到的物体在 3D 全局坐标里定位、生成一张紧凑的「文字版认知地图」喂给任意 VLM，让多选 QA 平均涨 12%、绝对距离 RMSE 平均降 56%。

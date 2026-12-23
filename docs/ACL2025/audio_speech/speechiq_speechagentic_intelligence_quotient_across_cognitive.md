@@ -13,13 +13,17 @@ tags:
   - "voice understanding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechIQ: Speech-Agentic Intelligence Quotient Across Cognitive Levels in Voice Understanding by Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2507.19361](https://arxiv.org/abs/2507.19361)  
 **代码**: [https://huggingface.co/spaces/nvidia/Speech-IQ-leaderboard](https://huggingface.co/spaces/nvidia/Speech-IQ-leaderboard)  
 **领域**: 音频语音  
-**关键词**: speech understanding, LLM evaluation, Bloom's Taxonomy, SpeechIQ, voice understanding
+**关键词**: speech understanding, LLM evaluation, Bloom's Taxonomy, SpeechIQ, voice understanding  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/](https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/)  
 
 ## 一句话总结
 提出 SpeechIQ，一个基于 Bloom 认知分类学的层次化语音理解评估框架，从 Remember（WER）、Understand（语义相似度）、Apply（QA 准确率）三个层次综合评估语音 LLM 的智能水平，发现级联 ASR+LLM 系统在同规模下优于端到端多模态模型。

@@ -13,13 +13,17 @@ tags:
   - "距离表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Dataset Distillation via Non-Critical Region Refinement
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18267](https://arxiv.org/abs/2503.18267)  
 **代码**: [https://github.com/tmtuan1307/NRR-DD](https://github.com/tmtuan1307/NRR-DD)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、非关键区域优化、类激活映射、软标签压缩、距离表示
+**关键词**: 数据集蒸馏、非关键区域优化、类激活映射、软标签压缩、距离表示  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/](https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/)  
 
 ## 一句话总结
 提出NRR-DD三阶段框架：用CAM选低置信度patch初始化合成图像、固定关键区域仅优化非关键区域提升信息密度、用2个距离值替代1000维软标签实现500倍存储压缩。在ImageNet-1K上IPC=10时达到46.1%（超RDED 25.7%），软标签存储从120GB降至0.2GB。

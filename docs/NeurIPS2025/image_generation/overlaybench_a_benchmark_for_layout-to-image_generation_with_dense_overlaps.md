@@ -13,13 +13,17 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OverLayBench: A Benchmark for Layout-to-Image Generation with Dense Overlaps
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19282](https://arxiv.org/abs/2509.19282)  
 **代码**: [https://mlpc-ucsd.github.io/OverLayBench](https://mlpc-ucsd.github.io/OverLayBench)  
 **领域**: 目标检测  
-**关键词**: Layout-to-Image, 重叠布局, Amodal Mask, 扩散模型, 基准评测
+**关键词**: Layout-to-Image, 重叠布局, Amodal Mask, 扩散模型, 基准评测  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/](https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/)  
 
 ## 一句话总结
 OverLayBench 构建了首个聚焦密集重叠场景的 Layout-to-Image 基准（4052 样本 + OverLayScore 难度指标），揭示 SOTA 方法在复杂重叠下 mIoU 从 71%→54% 急剧退化，提出 Amodal Mask 监督在重叠 IoU 上提升 15.9%。

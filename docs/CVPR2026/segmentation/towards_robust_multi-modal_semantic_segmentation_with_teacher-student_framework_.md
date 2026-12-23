@@ -13,11 +13,15 @@ tags:
   - "教师-学生反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Multi-Modal Semantic Segmentation with Teacher-Student Framework and Hybrid Prototype Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Robust_Multi-Modal_Semantic_Segmentation_with_Teacher-Student_Framework_and_Hybrid_CVPR_2026_paper.html)  
-**关键词**: 多模态语义分割, 缺失模态鲁棒性, 自蒸馏, 原型蒸馏, 教师-学生反馈
+**关键词**: 多模态语义分割, 缺失模态鲁棒性, 自蒸馏, 原型蒸馏, 教师-学生反馈  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/](https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/)  
 
 ## 一句话总结
 提出 RobustSeg——一个带反馈回环的教师-学生自蒸馏框架，用「跨模态原型蒸馏 + 主模态 IFV 蒸馏」混合策略（HPD）让模型在传感器缺失/退化时保持鲁棒，同时几乎不损失全模态精度（DeLiVER 上缺失模态 +2.40% mIoU，全模态仅 -0.1%）。

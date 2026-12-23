@@ -13,13 +13,17 @@ tags:
   - "morphology grouping"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Embodiment Offline Reinforcement Learning for Heterogeneous Robot Datasets
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.18025](https://arxiv.org/abs/2602.18025)  
 **代码**: 待确认  
 **领域**: 强化学习 / 机器人  
-**关键词**: cross-embodiment learning, offline RL, gradient conflict, robot foundation model, morphology grouping
+**关键词**: cross-embodiment learning, offline RL, gradient conflict, robot foundation model, morphology grouping  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/](https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/)  
 
 ## 一句话总结
 系统研究跨形态离线 RL 预训练范式，发现次优数据比例和机器人多样性增加时梯度冲突导致负迁移，提出基于形态图距离的 Embodiment Grouping（EG）策略将机器人按形态聚类后分组更新 actor，在 16 种机器人平台的 locomotion benchmark 上显著缓解负迁移（70% 次优数据集上 IQL+EG 比 IQL 提升 34%）。

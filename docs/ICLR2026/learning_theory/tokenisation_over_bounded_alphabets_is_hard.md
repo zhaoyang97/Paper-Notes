@@ -13,13 +13,17 @@ tags:
   - "不可近似性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenisation over Bounded Alphabets is Hard
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xhf9YqwlM4](https://openreview.net/forum?id=Xhf9YqwlM4)  
 **代码**: 无  
 **领域**: 学习理论 / 计算复杂度  
-**关键词**: 分词, 计算复杂度, NP-完全, APX-难, 不可近似性
+**关键词**: 分词, 计算复杂度, NP-完全, APX-难, 不可近似性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/](https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/)  
 
 ## 一句话总结
 此前已证明"找最优分词器"是 NP-完全的，但这些证明都假设字母表无限大（不现实）；本文把分词限制到**有限甚至二元、一元字母表**上，证明它仍然 NP-完全、而且 APX-难（除非 P=NP 否则不存在多项式时间近似方案），说明 BPE / UnigramLM 之所以是启发式算法是有理论必然性的。

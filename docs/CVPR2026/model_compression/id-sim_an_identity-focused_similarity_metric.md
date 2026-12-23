@@ -13,13 +13,17 @@ tags:
   - "DINOv3"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ID-Sim: An Identity-Focused Similarity Metric
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chae_ID-Sim_An_Identity-Focused_Similarity_Metric_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称有 project page，链接未在正文给出）  
 **领域**: 感知相似度度量 / 身份识别  
-**关键词**: 感知度量, 身份相似度, 选择性敏感, 对比学习, DINOv3
+**关键词**: 感知度量, 身份相似度, 选择性敏感, 对比学习, DINOv3  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/](https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/)  
 
 ## 一句话总结
 本文提出 ID-Sim——一个前馈式、专门衡量"身份一致性"的感知度量，它模仿人类的"选择性敏感"（对背景/姿态/光照等语境变化不敏感、却对细微的身份变化敏感）：在冻结的 DINOv3 ViT-L 上用真实+合成编辑数据训练 LoRA 与双头 MLP，配合全局 CLS 对比 + 局部 patch 最优传输对比双目标，在 7 个数据集、49 个评测设置里有 48 个超过现有度量，且用的标注数据少 100× 多、主干更小。

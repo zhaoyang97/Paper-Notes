@@ -12,13 +12,17 @@ tags:
   - "Instant-NGP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing and Optimizing the Spatial Kernel of Multi Resolution Hash Encodings
 
 **会议**: ICLR2026  
 **arXiv**: [2602.10495](https://arxiv.org/abs/2602.10495)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: multi-resolution hash encoding, neural radiance field, point spread function, spatial anisotropy, Instant-NGP
+**关键词**: multi-resolution hash encoding, neural radiance field, point spread function, spatial anisotropy, Instant-NGP  
+**网页版**: [https://papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/](https://papernotes.org/ICLR2026/others/characterizing_and_optimizing_the_spatial_kernel_of_multi_resolution_hash_encodi/)  
 
 ## 一句话总结
 从物理系统角度分析 Instant-NGP 的多分辨率哈希编码（MHE），推导出其点扩展函数（PSF）的闭式近似，发现有效分辨率由平均分辨率 $N_{\text{avg}}$ 而非最细分辨率 $N_{\max}$ 决定，且存在网格引起的各向异性，并提出零开销的 Rotated MHE（R-MHE）通过逐层旋转输入坐标消除各向异性。

@@ -13,6 +13,9 @@ tags:
   - "多轮对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoCar: Localization-Aware Evaluation of In-Vehicle Assistants through Fine-Grained Sociolinguistic Control
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码；数据包含行业合作方专有材料，论文说明不可公开  
 **领域**: LLM 评测 / 本地化 / 车载助手  
 **关键词**: 本地化评测、韩语敬语、车载助手、LLM-as-a-Judge、多轮对话  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/](https://papernotes.org/ACL2026/llm_evaluation/locar_localization-aware_evaluation_of_in-vehicle_assistants_through_fine-graine/)  
 
 ## 一句话总结
 LoCar 面向韩语车载助手提出 13 个部署级 KPI，并用人工校准的 LLM-as-a-Judge 与敬语形态验证来评测 11 个模型，发现通用理解能力接近饱和，但细粒度敬语控制和多轮策略性引导仍明显不稳定。

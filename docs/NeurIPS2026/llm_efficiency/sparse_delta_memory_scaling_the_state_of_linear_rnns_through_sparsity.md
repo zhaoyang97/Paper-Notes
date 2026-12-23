@@ -12,6 +12,9 @@ tags:
   - "线性注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Delta Memory: Scaling the State of Linear RNNs through Sparsity
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2607.07386](https://arxiv.org/abs/2607.07386)  
 **代码**: [https://github.com/facebookresearch/sparse-delta-memory](https://github.com/facebookresearch/sparse-delta-memory)  
 **领域**: LLM效率  
-**关键词**: 线性循环神经网络, 稀疏增量记忆, 乘积键记忆, 长上下文检索, 线性注意力
+**关键词**: 线性循环神经网络, 稀疏增量记忆, 乘积键记忆, 长上下文检索, 线性注意力  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/](https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/)  
 
 ## 一句话总结
 提出稀疏增量记忆（Sparse Delta Memory, SDM），利用乘积键稀疏寻址将门控线性 RNN 的隐状态容量扩展数千倍，在严格同 FLOPs 和同参数量下大幅超越 Gated DeltaNet 并媲美甚至超越全注意力模型。

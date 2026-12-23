@@ -13,13 +13,17 @@ tags:
   - "合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00837](https://arxiv.org/abs/2412.00837)  
 **代码**: [https://luoxue-star.github.io/AniMer_project_page/](https://luoxue-star.github.io/AniMer_project_page/) (项目页)  
 **领域**: 图像生成  
-**关键词**: 动物姿态估计, SMAL模型, Transformer, 对比学习, 合成数据集
+**关键词**: 动物姿态估计, SMAL模型, Transformer, 对比学习, 合成数据集  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/](https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/)  
 
 ## 一句话总结
 本文提出 AniMer，首次将高容量 ViT 骨干引入四足动物 SMAL 参数估计，通过动物科级监督对比学习区分不同物种的形状分布，配合基于 ControlNet 的合成数据集 CtrlAni3D（10k图像），在 Animal3D/CtrlAni3D/跨域 Animal Kingdom 上全面超越现有方法。

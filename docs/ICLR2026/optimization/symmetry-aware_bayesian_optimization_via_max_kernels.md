@@ -13,13 +13,17 @@ tags:
   - "PSD 投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetry-Aware Bayesian Optimization via Max Kernels
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zUbBaWAM1Q](https://openreview.net/forum?id=zUbBaWAM1Q)  
 **代码**: https://github.com/abardou/max-kernel  
 **领域**: 贝叶斯优化 / 高斯过程 / 对称性先验  
-**关键词**: 贝叶斯优化, 不变核, 群对称, 最大对齐核, PSD 投影
+**关键词**: 贝叶斯优化, 不变核, 群对称, 最大对齐核, PSD 投影  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/](https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/)  
 
 ## 一句话总结
 当黑盒目标函数在某个群 $G$ 作用下不变时，本文不再像主流做法那样对群轨道做"平均"得到不变核，而是取轨道间的"最大对齐"相似度 $k_{\max}$，再用特征值裁剪 + Nyström 扩展把它救成一个合法的（半正定）GP 核 $k_+^{(D)}$，在不增加渐进开销的前提下显著降低了贝叶斯优化的累积遗憾，且群越大优势越明显。

@@ -14,6 +14,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemGen: Weaving Generative Latent Memory for Self-Evolving Agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/bingreeky/MemGen](https://github.com/bingreeky/MemGen)  
 **领域**: LLM Agent / 智能体记忆 / 自进化  
 **关键词**: 生成式记忆, 潜在记忆, 自进化智能体, 元认知触发, LoRA, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/](https://papernotes.org/ICLR2026/llm_agent/memgen_weaving_generative_latent_memory_for_self-evolving_agents/)  
 
 ## 一句话总结
 MemGen 让 LLM 智能体在推理过程中由一个「记忆触发器」实时判断何时需要回忆，再由一个「记忆编织器」生成一段机器原生的潜在 token 序列注入推理流，从而把记忆与思考交织成动态循环，在冻结主干、不改一个参数的前提下显著超越参数式与检索式记忆。

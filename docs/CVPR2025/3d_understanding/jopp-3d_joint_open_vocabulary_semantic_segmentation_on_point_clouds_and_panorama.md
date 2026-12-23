@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JOPP-3D: Joint Open Vocabulary Semantic Segmentation on Point Clouds and Panoramas
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.06168](https://arxiv.org/abs/2603.06168)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 开放词汇分割, 点云语义分割, 全景图像, 视觉语言模型, 跨模态对齐
+**关键词**: 开放词汇分割, 点云语义分割, 全景图像, 视觉语言模型, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/](https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/)  
 
 ## 一句话总结
 提出 JOPP-3D 框架，通过将全景图切线分解为透视图像、利用 SAM+CLIP 进行3D实例-语义对齐，首次实现对3D点云和全景图像的联合开放词汇语义分割，在 Stanford-2D-3D-s 和 ToF-360 数据集上超越现有方法。

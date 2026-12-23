@@ -12,13 +12,17 @@ tags:
   - "自适应分箱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistMatch: Adaptive Binning via Distribution Matching for Robust Sequential Conformal
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00690](https://arxiv.org/abs/2606.00690)  
 **代码**: 待确认  
 **领域**: 时间序列 / 不确定性量化 / 保形预测  
-**关键词**: 序列保形预测, 分布漂移, Kolmogorov-Smirnov, 自适应分箱
+**关键词**: 序列保形预测, 分布漂移, Kolmogorov-Smirnov, 自适应分箱  
+**网页版**: [https://papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/](https://papernotes.org/ICML2026/time_series/distmatch_adaptive_binning_via_distribution_matching_for_robust_sequential_confo/)  
 
 ## 一句话总结
 DistMatch 提出基于 **KS 统计量**的递归分箱方法——通过将残差分组到近似可交换的叶子节点中**摒弃权重重新分配**，在分布漂移下提供有效的保形预测间隔；5 个数据集上均实现最小的区间宽度，同时保持有效覆盖率。

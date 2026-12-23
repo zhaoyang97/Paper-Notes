@@ -12,12 +12,16 @@ tags:
   - "特征聚类压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rebalancing Using Estimated Class Distribution for Imbalanced Semi-Supervised Learning under Class Distribution Mismatch
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 半监督学习  
-**关键词**: 类别不平衡, 半监督学习, 类别分布估计, 分布失配, 特征聚类压缩
+**关键词**: 类别不平衡, 半监督学习, 类别分布估计, 分布失配, 特征聚类压缩  
+**网页版**: [https://papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/](https://papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)  
 
 ## 一句话总结
 

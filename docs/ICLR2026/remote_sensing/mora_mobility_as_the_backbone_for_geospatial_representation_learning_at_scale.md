@@ -14,6 +14,9 @@ tags:
   - "标度律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ylzhouchris/MoRA](https://github.com/ylzhouchris/MoRA)  
 **领域**: 地理空间表示学习 / 多模态对齐 / 自监督  
 **关键词**: 人类移动图, 地理空间表示, 多模态对比学习, 空间分词, GNN, 标度律  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/](https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/)  
 
 ## 一句话总结
 MoRA 把人类移动（mobility）图当作多模态融合的"骨架锚点"，用 CLIP 式非对称对比学习把 POI、卫星影像、人口统计三种辅助模态对齐到十亿边级移动图上，在 9 个社会经济下游任务上以 128 维表征平均超越 SOTA 12.9%，并首次给出地理空间表示学习的标度律证据。

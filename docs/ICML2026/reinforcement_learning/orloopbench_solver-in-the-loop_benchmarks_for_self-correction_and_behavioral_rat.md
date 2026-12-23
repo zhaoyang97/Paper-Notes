@@ -13,13 +13,17 @@ tags:
   - "newsvendor偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORLoopBench: Solver-in-the-Loop Benchmarks for Self-Correction and Behavioral Rationality in Operations Research
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21008](https://arxiv.org/abs/2601.21008)  
 **代码**: https://github.com/Archer222arc/ORLoopBench  
 **领域**: LLM评测 / 自我纠错 / 运筹优化 / 求解器在环 / RLVR  
-**关键词**: solver-in-the-loop, IIS反馈, 自我纠错, GRPO, newsvendor偏差
+**关键词**: solver-in-the-loop, IIS反馈, 自我纠错, GRPO, newsvendor偏差  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/](https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/)  
 
 ## 一句话总结
 作者把"修一个 Infeasible 的运筹模型"形式化成"每改一步都要重跑 Gurobi 拿 IIS 反馈"的求解器在环 MDP，发布了配套基准 ORLoopBench（5362 条 LP/MILP 修复实例 + 库存决策偏差测评），并用 RLVR 把一个 8B 模型训到在 LP 修复上以 95.3% RR@5 反超闭源 API（92.4%）。

@@ -13,13 +13,17 @@ tags:
   - "3D目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-MAE: Temporal Masked Autoencoders for Point Cloud Representation Learning
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.10217](https://arxiv.org/abs/2312.10217)  
 **代码**: [https://github.com/weijie-wei/T-MAE](https://github.com/weijie-wei/T-MAE)  
 **领域**: 自动驾驶  
-**关键词**: 自监督学习, 点云表征学习, 掩码自编码器, 时序建模, 3D目标检测
+**关键词**: 自监督学习, 点云表征学习, 掩码自编码器, 时序建模, 3D目标检测  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/](https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)  
 
 ## 一句话总结
 T-MAE 提出了一种时序掩码自编码器预训练策略，以时序相邻两帧为输入，通过掩码当前帧并借助历史帧信息重建来学习时序依赖关系，配合设计的 SiamWCA（孪生编码器+窗口交叉注意力）架构，在 Waymo 和 ONCE 数据集上以更少标注数据和更少训练迭代次数超越 SOTA 自监督方法。

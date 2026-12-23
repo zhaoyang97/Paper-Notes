@@ -13,13 +13,17 @@ tags:
   - "文本生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyVAR: Accelerating Visual Autoregressive Models via Scale-wise Token Pruning and Parallel Group Decoding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_LazyVAR_Accelerating_Visual_Autoregressive_Models_via_Scale-wise_Token_Pruning_and_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩 / 生成模型加速  
-**关键词**: 视觉自回归(VAR)、训练免微调加速、Token 剪枝、并行解码、文本生图
+**关键词**: 视觉自回归(VAR)、训练免微调加速、Token 剪枝、并行解码、文本生图  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/](https://papernotes.org/CVPR2026/vlm_efficiency/lazyvar_accelerating_visual_autoregressive_models_via_scale-wise_token_pruning_a/)  
 
 ## 一句话总结
 LazyVAR 发现 VAR 在相邻尺度上的聚合潜变量特征越往大尺度越相似，于是用「尺度更新指数」做免训练 token 剪枝、再把更新极小的几个尺度打包并行解码，把 Infinity-2B 文生图模型加速最高 2.94×（1024×1024 单卡 RTX 4090 仅 0.5 秒），生成质量几乎不掉。

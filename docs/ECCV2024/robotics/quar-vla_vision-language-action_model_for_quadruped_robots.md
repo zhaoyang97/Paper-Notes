@@ -13,13 +13,17 @@ tags:
   - "multi-task"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUAR-VLA: Vision-Language-Action Model for Quadruped Robots
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.14457](https://arxiv.org/abs/2312.14457)  
 **代码**: 未公开  
 **领域**: 多模态VLM  
-**关键词**: quadruped robot, vision-language-action, imitation learning, sim-to-real, multi-task
+**关键词**: quadruped robot, vision-language-action, imitation learning, sim-to-real, multi-task  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)  
 
 ## 一句话总结
 首次提出四足机器人视觉-语言-动作（QUAR-VLA）范式，构建 259K episode 的多任务数据集 QUARD 和基于预训练多模态大模型的 QUART 模型，实现感知、导航、全身操作等多任务统一控制。

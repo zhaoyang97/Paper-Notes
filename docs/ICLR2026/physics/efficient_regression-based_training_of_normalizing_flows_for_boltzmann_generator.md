@@ -13,13 +13,17 @@ tags:
   - "reflow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Regression-based Training of Normalizing Flows for Boltzmann Generators
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ctdnzPxDI3](https://openreview.net/forum?id=ctdnzPxDI3)  
 **代码**: https://github.com/danyalrehman/RegFlow  
 **领域**: 科学计算 / 分子采样 / 归一化流 / Boltzmann Generator  
-**关键词**: 归一化流, 回归训练, Boltzmann Generator, 最优传输, reflow
+**关键词**: 归一化流, 回归训练, Boltzmann Generator, 最优传输, reflow  
+**网页版**: [https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/](https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/)  
 
 ## 一句话总结
 本文提出 REGFLOW，用一个简单的 $\ell_2$ 回归目标替代经典归一化流（NF）一直依赖的最大似然（MLE）训练，让 NF 直接去拟合由 reflow（预训练 CNF）或最优传输给出的"已知可逆映射"的噪声-数据配对，从而绕开 MLE 的数值不稳定与雅可比行列式开销，在分子构象平衡采样上既保住"一步采样 + 精确似然"，又显著超过 MLE 训练的同款架构。

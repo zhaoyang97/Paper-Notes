@@ -13,13 +13,17 @@ tags:
   - "零样本注册"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORM: Segment, Track, and Object Re-Localization from a Single Image
 
 **会议**: ICML 2026  
 **arXiv**: [2511.09771](https://arxiv.org/abs/2511.09771)  
 **代码**: https://github.com/YuDeng321/STORM  
 **领域**: 视频理解 / 6D 位姿跟踪 / 参考分割 / 具身智能感知  
-**关键词**: Reference-conditioned 6D tracking、HSFA、Tracking verifier、Energy-like score、零样本注册
+**关键词**: Reference-conditioned 6D tracking、HSFA、Tracking verifier、Energy-like score、零样本注册  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/](https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/)  
 
 ## 一句话总结
 STORM 提出"一张参考图就能跑"的 6D 位姿跟踪框架：用层级化空间融合注意力 HSFA 做参考-查询特征对齐（产出分割掩膜 + SAM3D 网格），再训一个 BCE 二分类的 Tracking Verifier，把其 logit 取负当作能量分数 $E=-g_\theta$，连续 $L=3$ 帧超阈值就触发自动重定位，从而在 LM-O / YCB-V 上把无标注 6D 跟踪精度推到接近 ground-truth 掩膜上限。

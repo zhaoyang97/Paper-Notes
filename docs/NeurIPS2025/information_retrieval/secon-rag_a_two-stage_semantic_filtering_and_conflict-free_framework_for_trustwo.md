@@ -13,13 +13,17 @@ tags:
   - "实体-意图-关系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeCon-RAG: A Two-Stage Semantic Filtering and Conflict-Free Framework for Trustworthy RAG
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09710](https://arxiv.org/abs/2510.09710)  
 **代码**: [GitHub](https://github.com/) (mentioned in paper)  
 **领域**: NLP理解 / RAG安全 / 对抗鲁棒性  
-**关键词**: RAG, 语料库投毒防御, 语义过滤, 冲突感知推理, 实体-意图-关系
+**关键词**: RAG, 语料库投毒防御, 语义过滤, 冲突感知推理, 实体-意图-关系  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/](https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/)  
 
 ## 一句话总结
 提出 SeCon-RAG 两阶段防御框架，第一阶段用聚类+语义图联合过滤毒化文档，第二阶段在推理时做冲突感知过滤，在5个LLM和3个QA数据集上全面超越现有RAG防御方法，在100%投毒率下仍保持高准确率和极低攻击成功率。

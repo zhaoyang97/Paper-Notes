@@ -14,12 +14,16 @@ tags:
   - "对齐脆弱性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Basin-like Loss Landscape in Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l4q2Zk2yfk](https://openreview.net/forum?id=l4q2Zk2yfk)  
 **领域**: 学习理论 / 损失景观 / LLM 安全  
-**关键词**: 损失景观, basin, 随机平滑, 灾难性遗忘, 对齐脆弱性
+**关键词**: 损失景观, basin, 随机平滑, 灾难性遗忘, 对齐脆弱性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/](https://papernotes.org/ICLR2026/learning_theory/unveiling_the_basin-like_loss_landscape_in_large_language_models/)  
 
 ## 一句话总结
 本文发现 LLM 的损失景观随模型规模增大而呈现出一片片"盆地（basin）"——盆地内任意扰动参数性能几乎不变、出了盆地能力骤崩；据此用随机平滑（randomized smoothing）证明任意微调/越狱造成的能力退化都被盆地半径所界定，并提出 GO 优化器主动把盆地撑大来缓解灾难性遗忘。

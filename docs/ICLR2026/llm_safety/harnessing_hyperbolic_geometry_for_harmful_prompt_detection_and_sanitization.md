@@ -14,6 +14,9 @@ tags:
   - "Lorentz 模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Hyperbolic Geometry for Harmful Prompt Detection and Sanitization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/HyPE-VLM/Hyperbolic-Prompt-Detection-and-Sanitization](https://github.com/HyPE-VLM/Hyperbolic-Prompt-Detection-and-Sanitization)  
 **领域**: AI 安全 / VLM 内容安全 / 异常检测  
 **关键词**: 双曲几何, 有害提示检测, 提示净化, 单类异常检测, SVDD, Lorentz 模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/](https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/)  
 
 ## 一句话总结
 把有害提示检测重新定义为「在双曲空间里找离群点」的异常检测问题，用只学一个半径参数的双曲 SVDD（HyPE）把良性提示框成一个紧致区域，再配上基于归因的逐词净化模块（HyPS），在六个数据集和多种对抗攻击下都比现有分类器更准、更鲁棒、更可解释。

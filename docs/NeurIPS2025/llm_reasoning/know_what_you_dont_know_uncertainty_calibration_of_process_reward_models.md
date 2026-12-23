@@ -13,13 +13,17 @@ tags:
   - "自适应采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know What You Don't Know: Uncertainty Calibration of Process Reward Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09338](https://arxiv.org/abs/2506.09338)  
 **代码**: [http://young-j-park.github.io/know-what-you-dont-know](http://young-j-park.github.io/know-what-you-dont-know)  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, 校准, 分位数回归, 推理时缩放, 自适应采样
+**关键词**: 过程奖励模型, 校准, 分位数回归, 推理时缩放, 自适应采样  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/)  
 
 ## 一句话总结
 本文提出了一种基于分位数回归的PRM校准方法，使PRM输出的分数更准确地反映LLM实际推理成功概率，并基于校准后的PRM设计了实例自适应推理时缩放（IAS）策略，在保持准确率的同时显著降低推理成本。

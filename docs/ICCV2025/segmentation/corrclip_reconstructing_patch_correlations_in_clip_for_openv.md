@@ -14,13 +14,17 @@ tags:
   - "inter-class correlation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CorrCLIP: Reconstructing Patch Correlations in CLIP for Open-Vocabulary Semantic Segmentation
 
 **会议**: ICCV 2025 (Oral)  
 **arXiv**: [2411.10086](https://arxiv.org/abs/2411.10086)  
 **代码**: [https://github.com/zdk258/CorrCLIP](https://github.com/zdk258/CorrCLIP)  
 **领域**: 语义分割 / 开放词汇  
-**关键词**: open-vocabulary segmentation, CLIP, patch correlation, SAM, training-free, inter-class correlation
+**关键词**: open-vocabulary segmentation, CLIP, patch correlation, SAM, training-free, inter-class correlation  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/](https://papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/)  
 
 ## 一句话总结
 揭示CLIP用于分割时patch间"类间相关性"是性能瓶颈的根本原因，提出CorrCLIP通过SAM限制patch交互范围（scope reconstruction）+DINO计算更一致的相似度值（value reconstruction）+空间/语义特征增强+SAM mask后处理，在8个benchmark上training-free方法平均mIoU从48.6%提升到53.6%。

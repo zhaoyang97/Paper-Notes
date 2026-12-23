@@ -14,6 +14,9 @@ tags:
   - "Pareto 前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Bits Are Equal: Scale-Dependent Memory Optimization Strategies for Reasoning Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/krafton-ai/not-all-bits-are-equal](https://github.com/krafton-ai/not-all-bits-are-equal)  
 **领域**: LLM 推理效率 / 显存优化  
 **关键词**: 推理模型, KV cache 压缩, 权重量化, test-time scaling, 显存-精度权衡, Pareto 前沿  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/](https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/)  
 
 ## 一句话总结
 通过 1700+ 组实验系统证明：非推理模型上"4-bit 量化是显存最优"的结论在推理模型上失效——显存最优策略由模型的**有效尺寸**（参数量×位宽）决定，存在"8-bit 4B"这一临界点，小模型应把显存花在更大权重上、大模型应花在更长生成/更多采样上。

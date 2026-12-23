@@ -12,13 +12,17 @@ tags:
   - "即插即用正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regulating Internal Alignment Flows for Robust Learning Under Spurious Correlations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L2L1hi0FGj](https://openreview.net/forum?id=L2L1hi0FGj)  
 **代码**: 待确认  
 **领域**: 鲁棒学习 / 去偏 / 公平性  
-**关键词**: 虚假相关, 最差组准确率, 神经元归因, 无组标签, 即插即用正则
+**关键词**: 虚假相关, 最差组准确率, 神经元归因, 无组标签, 即插即用正则  
+**网页版**: [https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/](https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/)  
 
 ## 一句话总结
 本文提出 Alignment-Gated Suppression（AGS）：在训练过程中为每个神经元算一个「类条件、置信度加权」的对齐能量，把那些在分位数尾部、对真实类贡献最强（最可能是走捷径）的连接做乘性衰减，从而在**不需要任何组标签、额外开销 < 5%** 的前提下同时提升平均准确率与最差组准确率。

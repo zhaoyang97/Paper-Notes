@@ -12,13 +12,17 @@ tags:
   - "probabilistic classifiers"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Each Metric Its Decoding: Post-Hoc Optimal Decision Rules of Probabilistic Hierarchical Classifiers
 
 **会议**: ICML 2025  
 **arXiv**: [2506.01552](https://arxiv.org/abs/2506.01552)  
 **代码**: [https://github.com/RomanPlaud/hierarchical_decision_rules](https://github.com/RomanPlaud/hierarchical_decision_rules)  
 **领域**: 分类学习 / 层次分类  
-**关键词**: hierarchical classification, decision rules, optimal decoding, F-beta score, probabilistic classifiers
+**关键词**: hierarchical classification, decision rules, optimal decoding, F-beta score, probabilistic classifiers  
+**网页版**: [https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/](https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/)  
 
 ## 一句话总结
 本文提出了针对概率层次分类器的后处理最优解码框架，为不同评价指标（如层次 $F_\beta$）推导了最优决策规则，在候选集限于节点集时给出通用算法，对子集预测推导了专门的层次 $hF_\beta$ 最优策略。

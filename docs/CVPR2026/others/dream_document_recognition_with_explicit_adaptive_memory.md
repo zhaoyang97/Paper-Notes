@@ -12,13 +12,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DREAM: Document Recognition with Explicit Adaptive Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_DREAM_Document_Recognition_with_Explicit_Adaptive_Memory_CVPR_2026_paper.html)  
 **代码**: https://github.com/TianqiZhao-THU/DREAM  
 **领域**: 文档识别(OCR) / 多模态VLM  
-**关键词**: 原型记忆, 文档识别, 交叉注意力, EMA固化, 即插即用
+**关键词**: 原型记忆, 文档识别, 交叉注意力, EMA固化, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/](https://papernotes.org/CVPR2026/others/dream_document_recognition_with_explicit_adaptive_memory/)  
 
 ## 一句话总结
 DREAM 给文档识别模型挂了一块「显式原型记忆」——把训练语料里反复出现的版面结构和书写风格（页边、斜排文字、表格线…）压缩成一组可检索的原型向量，区域特征用交叉注意力去稀疏地「读」这些原型、训练时再用 EMA「写」回去，作为非参数化的结构知识拼进视觉特征喂给解码器，在 Fox / DreamDoc / SCUT 手写数据集上以 0.6B 参数超过了数十倍体量的大模型。

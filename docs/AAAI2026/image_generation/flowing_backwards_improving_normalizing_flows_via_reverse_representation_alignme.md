@@ -13,13 +13,17 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flowing Backwards: Improving Normalizing Flows via Reverse Representation Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.22345](https://arxiv.org/abs/2511.22345)  
 **代码**: 无  
 **领域**: 生成模型 / 正则化流 / 表征对齐  
-**关键词**: Normalizing Flows, TARFlow, 表征对齐, 反向对齐, 图像生成, ImageNet
+**关键词**: Normalizing Flows, TARFlow, 表征对齐, 反向对齐, 图像生成, ImageNet  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/](https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/)  
 
 ## 一句话总结
 

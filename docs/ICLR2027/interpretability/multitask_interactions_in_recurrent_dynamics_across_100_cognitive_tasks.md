@@ -13,6 +13,9 @@ tags:
   - "任务相似性空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mHOeqQAdql](https://openreview.net/forum?id=mHOeqQAdql)  
 **代码**: [https://github.com/psynamic-lab/multitask_interactions.git](https://github.com/psynamic-lab/multitask_interactions.git)  
 **领域**: 可解释性  
-**关键词**: 循环神经网络, 多任务交互, 动力学机制, 近似线性RNN, 任务相似性空间
+**关键词**: 循环神经网络, 多任务交互, 动力学机制, 近似线性RNN, 任务相似性空间  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/](https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/)  
 
 ## 一句话总结
 本文在包含 100 项异质认知任务的基准上联合训练层级近似线性循环神经网络（Hierarchical AL-RNN），通过解耦非线性容量与低维任务特征，揭示了共享循环动力学中任务分离、结构复用、负迁移以及防遗忘适应的机制规律。

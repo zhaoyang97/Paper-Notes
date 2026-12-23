@@ -13,13 +13,17 @@ tags:
   - "多态 MBAR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Escorted Protocols For Multistate Free-Energy Estimation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Da8PJXp0js](https://openreview.net/forum?id=Da8PJXp0js)  
 **代码**: 待确认  
 **领域**: 物理科学应用 / 分子模拟 / 流匹配  
-**关键词**: 自由能估计, 护送协议, 条件流匹配, Jarzynski 等式, 多态 MBAR
+**关键词**: 自由能估计, 护送协议, 条件流匹配, Jarzynski 等式, 多态 MBAR  
+**网页版**: [https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/](https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/)  
 
 ## 一句话总结
 本文用条件流匹配（CFM）联合提出的条件密度匹配（CDM）来**学习**护送式非平衡（E-NEQ）自由能估计中的护送向量场 $b$ 与时变势能 $U$，再用 Lie-Trotter 分裂降低做功计算成本、用护送协议流图（EPFG）把多态估计的协议数从 $O(K^2)$ 压到 $K-1$，在丙氨酸二肽（ADP）六态体系上比 TFEP 更准。

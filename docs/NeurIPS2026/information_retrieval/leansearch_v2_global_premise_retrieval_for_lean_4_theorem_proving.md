@@ -13,6 +13,9 @@ tags:
   - "多轮推理检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5RERl0ybCa](https://openreview.net/forum?id=5RERl0ybCa)  
 **代码**: [https://github.com/frenzymath/LeanSearch-v2](https://github.com/frenzymath/LeanSearch-v2)  
 **领域**: 信息检索/RAG  
-**关键词**: Lean 4、全局前提检索、Mathlib、定理证明、多轮推理检索
+**关键词**: Lean 4、全局前提检索、Mathlib、定理证明、多轮推理检索  
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/](https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/)  
 
 ## 一句话总结
 针对 Lean 4 形式化证明中跨模块前提检索难题，提出包含标准模式（基于层次化非形式化语料与重排）与推理模式（基于草图-检索-反思循环）的 LeanSearch v2，大幅提升全局前提召回率及下游证明成功率。

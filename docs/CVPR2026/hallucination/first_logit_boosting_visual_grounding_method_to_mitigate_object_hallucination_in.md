@@ -13,6 +13,9 @@ tags:
   - "长程衰减"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First Logit Boosting: Visual Grounding Method to Mitigate Object Hallucination in Large Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jiwooha20/FLB  
 **领域**: 多模态VLM / 物体幻觉缓解  
 **关键词**: 物体幻觉, 视觉锚定, 对比解码, 训练无关, 长程衰减  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/](https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/)  
 
 ## 一句话总结
 针对大视觉语言模型（LVLM）"越生成越脱离图像、后段越容易编造物体"的长程衰减问题，本文提出 First Logit Boosting（FLB）：把**第一个生成 token 的 logit 存下来，按随步数递增的权重加回到后续每一步的 logit 上**，零训练、零外部模型、只需一次前向，就把 CHAIR/AMBER 上的物体幻觉显著压低且几乎不增加推理开销。

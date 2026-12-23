@@ -13,13 +13,17 @@ tags:
   - "roofline 模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretically Optimal Attention/FFN Ratios in Disaggregated LLM Serving
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21351](https://arxiv.org/abs/2601.21351)  
 **代码**: 有 ([anonymous.4open.science/r/AF-release-1C11](https://anonymous.4open.science/r/AF-release-1C11))  
 **领域**: LLM效率 / 推理系统 / Attention-FFN 解耦  
-**关键词**: AFD, A/F ratio, 双层优化, 几何分布, roofline 模型
+**关键词**: AFD, A/F ratio, 双层优化, 几何分布, roofline 模型  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/](https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/)  
 
 ## 一句话总结
 本文为新兴的 Attention-FFN 解耦 (AFD) 推理架构提供首个理论框架,基于"prefill 长度有限均值 + decode 长度服从几何分布"的概率工作负载模型,推导出 rA-1F 拓扑下最优 A/F 比的闭式解 $r^*=\max\{r_A, r_C, r_{\text{peak}}\}$,并用 trace-calibrated 模拟器验证理论与实测最优值偏差 <10%。

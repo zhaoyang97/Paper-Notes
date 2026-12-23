@@ -13,13 +13,17 @@ tags:
   - "伪造检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalizable AI-Generated Image Detection via Image-Adaptive Prompt Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.01603](https://arxiv.org/abs/2508.01603)  
 **代码**: 有  
 **领域**: 模型压缩  
-**关键词**: AI生成图像检测, 提示学习, 测试时适应, CLIP, 伪造检测
+**关键词**: AI生成图像检测, 提示学习, 测试时适应, CLIP, 伪造检测  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/](https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/)  
 
 ## 一句话总结
 

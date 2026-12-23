@@ -13,13 +13,17 @@ tags:
   - "多维评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aggregate vs. Personalized Judges in Business Idea Evaluation: Evidence from Expert Disagreement
 
 **会议**: ACL 2026 Oral  
 **arXiv**: [2604.22517](https://arxiv.org/abs/2604.22517)  
 **代码**: 无  
 **领域**: LLM 评测  
-**关键词**: LLM-as-a-Judge, 商业 idea 评估, 专家分歧, 个性化评判, 多维评分
+**关键词**: LLM-as-a-Judge, 商业 idea 评估, 专家分歧, 个性化评判, 多维评分  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/](https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/)  
 
 ## 一句话总结
 针对商业 idea 评估中专家系统性分歧的现实，构建了 3000 个个体专家评分的 PBIG-DATA 数据集，并实证证明在该领域"个性化 judge（条件于目标评审员历史）"比"汇总 judge（条件于多评审员混合历史）"更贴合专家行为，挑战了"用 pooled labels 当唯一 ground truth"的常见假设。

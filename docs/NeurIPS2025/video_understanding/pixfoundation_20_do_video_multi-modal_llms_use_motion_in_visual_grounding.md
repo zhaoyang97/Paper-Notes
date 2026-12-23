@@ -13,13 +13,17 @@ tags:
   - "运动理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixFoundation 2.0: Do Video Multi-Modal LLMs Use Motion in Visual Grounding?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.02807](https://arxiv.org/abs/2509.02807)  
 **代码**: [https://github.com/MSiam/PixFoundation-2.0](https://github.com/MSiam/PixFoundation-2.0)  
 **领域**: 视频理解 / 视觉接地  
-**关键词**: 运动中心评估, 视觉接地, 视频 MLLM, 指称分割, 运动理解
+**关键词**: 运动中心评估, 视觉接地, 视频 MLLM, 指称分割, 运动理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/](https://papernotes.org/NeurIPS2025/video_understanding/pixfoundation_20_do_video_multi-modal_llms_use_motion_in_visual_grounding/)  
 
 ## 一句话总结
 

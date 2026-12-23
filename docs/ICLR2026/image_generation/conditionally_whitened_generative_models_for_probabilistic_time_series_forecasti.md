@@ -13,13 +13,17 @@ tags:
   - "covariance estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting
 
 **会议**: ICLR2026  
 **arXiv**: [2509.20928](https://arxiv.org/abs/2509.20928)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: probabilistic forecasting, diffusion model, flow matching, conditional whitening, covariance estimation
+**关键词**: probabilistic forecasting, diffusion model, flow matching, conditional whitening, covariance estimation  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/](https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/)  
 
 ## 一句话总结
 提出 CW-Gen（条件白化生成模型），通过联合估计条件均值和滑动窗口协方差矩阵来替代扩散模型/流匹配中的标准高斯终端分布，理论证明了当估计器满足充分条件时采样质量必然提升，在 5 个数据集 × 6 个生成模型上一致改善多变量时间序列概率预测性能。

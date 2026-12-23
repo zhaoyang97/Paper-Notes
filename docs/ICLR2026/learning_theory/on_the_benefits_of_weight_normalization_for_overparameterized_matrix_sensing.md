@@ -14,13 +14,17 @@ tags:
   - "鞍点逃逸"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Benefits of Weight Normalization for Overparameterized Matrix Sensing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JIMM5YLShy](https://openreview.net/forum?id=JIMM5YLShy)  
 **代码**: 待确认  
 **领域**: 学习理论 / 优化  
-**关键词**: 权重归一化, 矩阵sensing, 过参数化, 黎曼优化, 鞍点逃逸
+**关键词**: 权重归一化, 矩阵sensing, 过参数化, 黎曼优化, 鞍点逃逸  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/](https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/)  
 
 ## 一句话总结
 本文给出了权重归一化（WN）在过参数化矩阵 sensing 上的首个理论刻画：把矩阵变量按"方向（Stiefel 流形）+ 幅度（对称矩阵）"解耦、配合黎曼梯度下降后，可以在有限样本下做到**线性收敛**（相比无 WN 的次线性下界是指数级加速），而且过参数化程度越高，迭代复杂度和样本复杂度反而**多项式地下降**。

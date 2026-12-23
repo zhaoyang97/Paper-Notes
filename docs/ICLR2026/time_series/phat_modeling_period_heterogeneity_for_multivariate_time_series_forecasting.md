@@ -13,13 +13,17 @@ tags:
   - "频域分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHAT: Modeling Period Heterogeneity for Multivariate Time Series Forecasting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lr4RlISR6x](https://openreview.net/forum?id=lr4RlISR6x)  
 **代码**: 已开源（论文称源码在 GitHub，仓库地址待确认）  
 **领域**: 时间序列预测  
-**关键词**: 多变量时序预测、周期异质性、周期桶、正负注意力、频域分析
+**关键词**: 多变量时序预测、周期异质性、周期桶、正负注意力、频域分析  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/](https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/)  
 
 ## 一句话总结
 PHAT 指出真实多变量时序里不同变量的周期长度各不相同且会动态变化（周期异质性），它先用 FFT 把变量按主周期分到不同「周期桶」并折叠成相位对齐的二维张量，再用一种带正负分解和周期调制项的「X 形」自注意力建模周期依赖，最后按频率显著性对多个周期分量加权融合，在 14 个真实数据集、18 个 baseline 上拿下约 74% 指标的 SOTA，同时参数量和计算量比 Transformer 类方法低一个数量级以上。

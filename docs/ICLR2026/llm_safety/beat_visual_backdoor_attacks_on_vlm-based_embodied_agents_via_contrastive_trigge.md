@@ -13,13 +13,17 @@ tags:
   - "visual trigger"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.27623](https://arxiv.org/abs/2510.27623)  
 **代码**: [https://zqs1943.github.io/BEAT](https://zqs1943.github.io/BEAT)  
 **领域**: 多模态VLM  
-**关键词**: backdoor attack, embodied agent, VLM security, contrastive learning, visual trigger
+**关键词**: backdoor attack, embodied agent, VLM security, contrastive learning, visual trigger  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/](https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/)  
 
 ## 一句话总结
 提出 BEAT，首个针对 VLM 驱动具身智能体的视觉后门攻击框架，使用环境中的物体（如刀具）作为触发器，通过两阶段训练（SFT + Contrastive Trigger Learning）实现精准的后门激活，攻击成功率最高 80%，同时维持正常任务性能，揭示了 VLM 具身智能体的关键安全漏洞。

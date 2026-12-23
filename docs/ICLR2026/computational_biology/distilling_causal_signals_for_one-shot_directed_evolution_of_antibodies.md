@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Causal Signals for One-Shot Directed Evolution of Antibodies
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M7PDJTrqcS](https://openreview.net/forum?id=M7PDJTrqcS)  
 **代码**: https://github.com/prescient-design/AffinityEnhancer  
 **领域**: 计算生物学 / 蛋白设计 / 抗体亲和力成熟  
-**关键词**: 抗体亲和力成熟, 单次定向进化, 因果信号蒸馏, 配对数据匹配, 图 Transformer
+**关键词**: 抗体亲和力成熟, 单次定向进化, 因果信号蒸馏, 配对数据匹配, 图 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/](https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/)  
 
 ## 一句话总结
 AFFINITYENHANCER 提出在「只给一条先导抗体序列、不给抗原信息、不微调、不用抗原-抗体复合物结构」的极端单次（one-shot）设定下做抗体亲和力成熟：通过在跨抗原数据集中构造「同抗原、低亲和力→高亲和力」的近邻配对，让一个残差图 Transformer 在冻结的序列-结构 embedding 空间里学习「把低亲和力 embedding 推向高亲和力」的映射，理论上证明这种配对监督被因果（causal）变化主导而把伪相关（spurious）漂移压在很小的预算内，从而泛化到完全没见过的抗体种子，并把突变集中在 paratope 界面的边缘（rim），效果超过结构条件反折叠（AntiFold）和序列 inpainting（IgCraft）基线。

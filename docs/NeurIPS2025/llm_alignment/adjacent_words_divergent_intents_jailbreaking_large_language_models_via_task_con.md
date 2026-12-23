@@ -13,13 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjacent Words, Divergent Intents: Jailbreaking Large Language Models via Task Concurrency
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21189](https://arxiv.org/abs/2510.21189)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: 越狱攻击, 任务并发, LLM安全, 防护绕过, 对抗鲁棒性
+**关键词**: 越狱攻击, 任务并发, LLM安全, 防护绕过, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/](https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/)  
 
 ## 一句话总结
 

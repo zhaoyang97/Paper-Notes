@@ -14,13 +14,17 @@ tags:
   - "structure-from-motion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18559](https://arxiv.org/abs/2511.18559)  
 **代码**: 待确认  
 **领域**: 遥感 / 跨视角跨模态匹配  
-**关键词**: cross-view correspondence, cross-modality, floor plan, pointmap, DUSt3R, structure-from-motion
+**关键词**: cross-view correspondence, cross-modality, floor plan, pointmap, DUSt3R, structure-from-motion  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/](https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/)  
 
 ## 一句话总结
 构建了包含 90K 地面照片-平面图对（597 个场景、153M 像素级对应和 85K 相机位姿）的 C3 数据集，揭示现有对应模型在跨视角跨模态（如地面照片 vs. 平面图）场景下的局限性，通过在该数据上训练可将最佳方法的 RMSE 降低 34%。

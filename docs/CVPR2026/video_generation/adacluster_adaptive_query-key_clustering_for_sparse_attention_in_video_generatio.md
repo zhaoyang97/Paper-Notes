@@ -13,13 +13,17 @@ tags:
   - "Top-K 注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCluster: Adaptive Query-Key Clustering for Sparse Attention in Video Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.18348](https://arxiv.org/abs/2604.18348)  
 **代码**: https://github.com/USTC-MLSys-Team/Adacluster (有)  
 **领域**: 视频生成 / 扩散模型 / 推理加速 / 稀疏注意力  
-**关键词**: 视频 DiT、稀疏注意力、Token 聚类、训练无关加速、Top-K 注意力
+**关键词**: 视频 DiT、稀疏注意力、Token 聚类、训练无关加速、Top-K 注意力  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/](https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/)  
 
 ## 一句话总结
 AdaCluster 是一个训练无关的稀疏注意力框架，针对视频 DiT 中 query 和 key 在注意力里扮演的不同角色，分别用「角度聚类」压缩 query、用「逐层自适应多阶段 K-means」聚类 key，再配合可跑在 Tensor Core 上的 TensorQuest 快速选关键簇，在 CogVideoX-2B / HunyuanVideo / Wan-2.1 上实现 1.67×–4.31× 端到端加速且画质几乎无损（PSNR 最高 30.99）。

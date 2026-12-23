@@ -13,13 +13,17 @@ tags:
   - "概念级遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-then-Unlearn: Embedding Alignment for LLM Unlearning
 
 **会议**: ICML 2025  
 **arXiv**: [2506.13181](https://arxiv.org/abs/2506.13181)  
 **代码**: [https://github.com/ExplainableML/align-then-unlearn](https://github.com/ExplainableML/align-then-unlearn)  
 **领域**: AI安全  
-**关键词**: LLM 遗忘, 嵌入空间, 语义遗忘, 隐私保护, 概念级遗忘
+**关键词**: LLM 遗忘, 嵌入空间, 语义遗忘, 隐私保护, 概念级遗忘  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/](https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/)  
 
 ## 一句话总结
 提出 Align-then-Unlearn 框架，通过在语义嵌入空间（而非 token 级别）执行遗忘操作，先训练嵌入预测模块对齐未来语义表示，再微调 LLM 使预测嵌入远离目标概念嵌入，实现对 prompt 改写鲁棒的概念级知识遗忘。

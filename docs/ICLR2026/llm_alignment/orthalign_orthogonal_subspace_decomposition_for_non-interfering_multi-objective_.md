@@ -13,13 +13,17 @@ tags:
   - "参数级冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthAlign: Orthogonal Subspace Decomposition for Non-Interfering Multi-Objective Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rO2uXIP019](https://openreview.net/forum?id=rO2uXIP019)  
 **代码**: https://github.com/233liang/OrthAlign  
 **领域**: 对齐RLHF  
-**关键词**: 多偏好对齐, 正交子空间, SVD, 谱范数约束, 参数级冲突
+**关键词**: 多偏好对齐, 正交子空间, SVD, 谱范数约束, 参数级冲突  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/](https://papernotes.org/ICLR2026/llm_alignment/orthalign_orthogonal_subspace_decomposition_for_non-interfering_multi-objective_/)  
 
 ## 一句话总结
 针对"提升一个偏好就损害另一个偏好"的多目标对齐困境，OrthAlign 把不同偏好的参数更新约束到彼此正交的子空间里，让各偏好的优化方向在数学上互不干扰，从而在不牺牲单项性能的前提下同时对齐 helpful / harmless / truthful，单项最高提升 50.89%、整体奖励平均提升 13.96%。

@@ -13,13 +13,17 @@ tags:
   - "机器学习加速优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Dual Smoothing for Column Generation
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.34740](https://arxiv.org/abs/2609.34740)  
 **OpenReview**: [https://openreview.net/forum?id=Q07fDe8K4W](https://openreview.net/forum?id=Q07fDe8K4W)  
 **领域**: 优化/理论  
-**关键词**: 列生成, 对偶平滑, 对偶稳定化, 线性规划, 机器学习加速优化
+**关键词**: 列生成, 对偶平滑, 对偶稳定化, 线性规划, 机器学习加速优化  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/](https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/)  
 
 ## 一句话总结
 本文提出预测对偶平滑（Predictive Dual Smoothing），用基于标准列生成轨迹离线训练的轻量级 MLP 预测未来第 $k$ 步的受限主问题对偶解作为平滑参考点，在通过精确检验数校验与回退定价严格保证最优性的前提下，在切割库存问题和广义指派问题上分别将配对运行时间比降至 0.630 和 0.041。

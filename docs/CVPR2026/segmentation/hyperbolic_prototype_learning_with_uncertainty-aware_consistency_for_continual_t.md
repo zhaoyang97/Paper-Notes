@@ -12,13 +12,17 @@ tags:
   - "不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Prototype Learning with Uncertainty-Aware Consistency for Continual Test-Time Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gole_Hyperbolic_Prototype_Learning_with_Uncertainty-Aware_Consistency_for_Continual_Test-Time_Segmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 语义分割 / 持续测试时自适应  
-**关键词**: 双曲几何, 原型学习, 持续测试时自适应, 不确定性, 语义分割
+**关键词**: 双曲几何, 原型学习, 持续测试时自适应, 不确定性, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/](https://papernotes.org/CVPR2026/segmentation/hyperbolic_prototype_learning_with_uncertainty-aware_consistency_for_continual_t/)  
 
 ## 一句话总结
 针对持续测试时分割（CTTA）里自训练伪标签误差越滚越大的问题，本文把分割重构成 Poincaré 球（双曲空间）里的度量学习——用 HyperProtoSeg 学出大间隔、低畸变的类原型，再用 HBCA 按跨视图一致性把像素分成"可信核心"和"不确定边界"两类，分别施加测地距离损失和切空间方向一致性损失，从而在长序列域漂移下既快速适应又不崩，在三个合成到真实基准上平均超过 SOTA。

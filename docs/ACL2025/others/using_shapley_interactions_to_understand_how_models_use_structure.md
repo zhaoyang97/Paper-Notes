@@ -12,13 +12,17 @@ tags:
   - "非线性表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Shapley Interactions to Understand How Models Use Structure
 
 **会议**: ACL 2025  
 **arXiv**: [2403.13106](https://arxiv.org/abs/2403.13106)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Shapley交互, 句法结构, 多词表达, 语音模型, 非线性表征
+**关键词**: Shapley交互, 句法结构, 多词表达, 语音模型, 非线性表征  
+**网页版**: [https://papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/](https://papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "LCB 采集函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Support-Proximity Augmented Diffusion Estimation for Offline Black-Box Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.11246](https://arxiv.org/abs/2605.11246)  
 **代码**: https://github.com/HarryYoung2018/spade (有)  
 **领域**: 扩散模型 / 离线黑盒优化  
-**关键词**: 离线 BBO、条件扩散代理、kNN 支撑度正则、LCB 采集函数
+**关键词**: 离线 BBO、条件扩散代理、kNN 支撑度正则、LCB 采集函数  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/](https://papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/)  
 
 ## 一句话总结
 SPADE 用一个条件扩散模型替代传统回归代理来建模 $p(y\mid\boldsymbol{x})$，并通过"均值/排序校准"+"kNN 支撑度正则（均值收缩 + 方差膨胀）"把数据先验隐式注入到代理里，使离线黑盒优化在 Design-Bench 和 LLM 数据混合任务上稳定达到 SOTA。

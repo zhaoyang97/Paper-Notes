@@ -13,6 +13,9 @@ tags:
   - "阴影修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFocusEraser: Refocusing for Small Object Removal with Robust Context-Shadow Repair
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ProAirVerse/ReFocusEraser.git  
 **领域**: 扩散模型 / 图像编辑  
 **关键词**: 物体移除, 图像修复, 小目标, 相机重对焦, 阴影修复  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/](https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/)  
 
 ## 一句话总结
 针对扩散模型移除小物体时细节丢失的问题，ReFocusEraser 用「相机自适应放大 + LoRA 微调修补」先把小目标放大后修好，再用「掩码贴回 + 接缝-阴影感知解码器」无痕贴回原图并自动去掉残留阴影，在 RORD 上把 PSNR 从 25.0 提到 31.3。

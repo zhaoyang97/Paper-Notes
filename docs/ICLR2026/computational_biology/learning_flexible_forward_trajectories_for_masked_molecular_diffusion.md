@@ -13,6 +13,9 @@ tags:
   - "逐元素扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Flexible Forward Trajectories for Masked Molecular Diffusion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://holymollyhao.github.io/MELD](https://holymollyhao.github.io/MELD)  
 **领域**: 计算生物 / 分子生成 / 离散扩散  
 **关键词**: 掩码扩散模型, 分子图生成, 可学习噪声调度, state-clashing, 逐元素扩散  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/](https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/)  
 
 ## 一句话总结
 本文发现把掩码扩散模型（MDM）直接搬到分子图生成上会因为不同分子在前向加噪中坍缩到同一中间态（state-clashing）而严重退化，于是提出 MELD——用一个可学习的噪声调度网络给每个原子/化学键分配各自的掩码速率，让前向轨迹相互错开，从而在 QM9/ZINC250K 上做到 100% 化学有效性且分布对齐 SOTA。

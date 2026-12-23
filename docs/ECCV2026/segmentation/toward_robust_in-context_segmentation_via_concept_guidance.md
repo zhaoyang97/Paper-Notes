@@ -13,13 +13,17 @@ tags:
   - "树搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Robust In-Context Segmentation via Concept Guidance
 
 **会议**: ECCV2026  
 **arXiv**: [2606.28149](https://arxiv.org/abs/2606.28149)  
 **代码**: [https://github.com/MAC-AutoML/CG-ICS](https://github.com/MAC-AutoML/CG-ICS)  
 **领域**: 语义分割  
-**关键词**: in-context分割, 鲁棒性, 概念引导, SAM3, 树搜索
+**关键词**: in-context分割, 鲁棒性, 概念引导, SAM3, 树搜索  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/](https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/)  
 
 ## 一句话总结
 CG-ICS 将 in-context 分割问题重新定义为概念引导的提示分割问题：用 MLLM 生成候选概念 + SAM3 打分 + 树搜索选出最佳文本概念，同时用图像拼接技巧从参考图提取查询侧的视觉样例，两者共同驱动冻结的 SAM3 完成分割，在保持高精度的同时显著降低不同参考选择导致的结果方差。

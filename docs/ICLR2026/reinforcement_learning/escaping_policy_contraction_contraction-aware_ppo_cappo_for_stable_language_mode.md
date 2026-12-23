@@ -13,12 +13,16 @@ tags:
   - "熵调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vDlkJewkDu](https://openreview.net/forum?id=vDlkJewkDu)  
 **领域**: 对齐RLHF / 强化学习  
 **关键词**: RLHF, PPO, 策略收缩, 多目标优化, 熵调度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/](https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/)  
 
 ## 一句话总结
 本文指出 PPO 做 RLHF 时会让策略"支撑集"逐步收缩（熵塌缩、重复变多、SFT 里很多合理回答概率被抹平），提出用支撑保留率 SRR 量化这一现象，并设计 CaPPO——把奖励、熵、KL 当成平级目标做最小范数多梯度更新，再配一个熵调度控制器，在不掉对齐胜率（反而 +2~4 点）的前提下把多样性和支撑保留率显著拉回来。

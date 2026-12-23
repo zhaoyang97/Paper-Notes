@@ -12,6 +12,9 @@ tags:
   - "混合规划器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Self-Play and Scale: A Behavior Benchmark for Generalization in Autonomous Driving
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Z1EcOqde6o](https://openreview.net/forum?id=Z1EcOqde6o)  
 **代码**: [https://github.com/boschresearch/behavior-bench/](https://github.com/boschresearch/behavior-bench/)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶、规划评测基准、强化学习泛化、交互多样性、混合规划器
+**关键词**: 自动驾驶、规划评测基准、强化学习泛化、交互多样性、混合规划器  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/](https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/)  
 
 ## 一句话总结
 针对大规模强化学习自动驾驶策略缺乏标准化评测、基准场景交互度严重匮乏以及评估交通流单一等断层问题，本文提出了 BehaviorBench 评测套件，通过跨模拟器接口连接 nuPlan、基于 WOMD 构建 1k 高交互筛选切分、并引入覆盖多驾驶风格与行为克隆的异构交通智能体，揭示了纯自博弈 RL 策略在跨行为场景下的严重过拟合缺陷，并提出了融合规则安全性与强化学习博弈能力的 PDM+PPO 强基线。

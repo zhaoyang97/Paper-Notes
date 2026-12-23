@@ -13,13 +13,17 @@ tags:
   - "密集预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting [CLS] and Patch Token Interaction in Vision Transformers
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.08626](https://arxiv.org/abs/2602.08626)  
 **代码**: 无  
 **领域**: 图像分割 / 视觉Transformer  
-**关键词**: Vision Transformer, [CLS] token, patch token, 归一化层, 密集预测
+**关键词**: Vision Transformer, [CLS] token, patch token, 归一化层, 密集预测  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/](https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/)  
 
 ## 一句话总结
 深入分析Vision Transformer中[CLS]全局token和patch局部token之间的交互摩擦，发现归一化层隐式地区分了两类token，提出在归一化层和早期QKV投影中引入专门化处理路径，仅增加8%参数即实现分割性能提升超2 mIoU，同时保持分类精度。

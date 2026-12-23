@@ -13,13 +13,17 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12998](https://arxiv.org/abs/2603.12998)  
 **代码**: [https://github.com/Supltz/Debias_VLM](https://github.com/Supltz/Debias_VLM)  
 **领域**: 多模态VLM  
-**关键词**: VLM debiasing, fairness, closed-form solution, Pareto-optimal, cross-modal space
+**关键词**: VLM debiasing, fairness, closed-form solution, Pareto-optimal, cross-modal space  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/](https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/)  
 
 ## 一句话总结
 提出一个 training-free、data-free 的 VLM 去偏方法，通过在 cross-modal 空间中推导闭式解，实现 Pareto-optimal 的公平性与效用保持，在零样本分类、text-to-image 检索和生成三个下游任务中全面超越已有方法。

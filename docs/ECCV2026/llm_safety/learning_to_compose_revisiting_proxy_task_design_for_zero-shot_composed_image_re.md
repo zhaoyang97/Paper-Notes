@@ -13,6 +13,9 @@ tags:
   - "跨实例对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Compose: Revisiting Proxy Task Design for Zero-Shot Composed Image Retrieval
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 零样本组合图像检索, 代理任务设计, 视觉-文本组合, 可学习组合机制, 跨实例对比学习  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/](https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/)  
 
 ## 一句话总结
 FoCo（Focus-then-Complete）将零样本组合图像检索（ZS-CIR）中的视觉-文本组合建模为可学习的"先聚焦后补全"两阶段过程，通过文本锚定的视觉聚合和上下文条件化的语义补全两个代理任务联合训练，配合跨实例对比损失防止捷径学习，在四个 ZS-CIR 基准上全面超越已有方法，且推理时不依赖 LLM。

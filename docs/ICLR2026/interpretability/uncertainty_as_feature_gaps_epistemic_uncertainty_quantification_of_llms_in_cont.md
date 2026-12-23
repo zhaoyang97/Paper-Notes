@@ -13,13 +13,17 @@ tags:
   - "top-down 可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty as Feature Gaps: Epistemic Uncertainty Quantification of LLMs in Contextual Question-Answering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OWvvdl27CE](https://openreview.net/forum?id=OWvvdl27CE)  
 **代码**: [https://github.com/Ybakman/Feature-Gaps](https://github.com/Ybakman/Feature-Gaps)  
 **领域**: 可解释性 / LLM 不确定性量化  
-**关键词**: 认知不确定性, 上下文问答, 特征间隙, 线性表征假设, top-down 可解释性
+**关键词**: 认知不确定性, 上下文问答, 特征间隙, 线性表征假设, top-down 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/](https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/)  
 
 ## 一句话总结
 本文把 LLM 的认知不确定性（epistemic uncertainty）推导为"当前模型隐藏状态与一个理想模型之间的特征间隙"，在上下文问答（contextual QA / RAG）场景下用三个语义特征（依赖上下文、理解上下文、诚实）近似这个间隙，仅靠极少标注样本提取特征方向并集成，在多个 QA 基准上以可忽略的推理开销把 PRR 最高提升约 13–16 个点。

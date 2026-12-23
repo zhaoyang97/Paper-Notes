@@ -13,13 +13,17 @@ tags:
   - "图像插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPOI: Listwise Preference Optimization for Vision Language Models
 
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2505.21061](https://arxiv.org/abs/2505.21061)  
 **代码**: [GitHub](https://github.com/fatemehpesaran310/lpoi)  
 **领域**: 对齐RLHF / 多模态VLM  
-**关键词**: 列表级偏好优化, 视觉语言模型, 幻觉缓解, 目标遮挡, 图像插值
+**关键词**: 列表级偏好优化, 视觉语言模型, 幻觉缓解, 目标遮挡, 图像插值  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/](https://papernotes.org/ACL2025/llm_alignment/lpoi_listwise_preference_optimization_for_vision_language_models/)  
 
 ## 一句话总结
 

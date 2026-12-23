@@ -13,13 +13,17 @@ tags:
   - "掩码筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TF-SSD: A Strong Pipeline via Synergic Mask Filter for Training-free Co-salient Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_TF-SSD_A_Strong_Pipeline_via_Synergic_Mask_Filter_for_Training-free_CVPR_2026_paper.html)  
 **代码**: https://github.com/hzz-yy/TF-SSD  
 **领域**: 协同显著目标检测 / 视觉基础模型  
-**关键词**: 协同显著检测, training-free, SAM, DINO, 掩码筛选
+**关键词**: 协同显著检测, training-free, SAM, DINO, 掩码筛选  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/](https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/)  
 
 ## 一句话总结
 不训练任何网络，把 SAM 生成的海量候选掩码当"原料池"，用三级质量过滤 + DINO 注意力做图内显著性 + DINO 原型做跨图语义一致性，逐级把掩码收敛成协同显著预测，在 CoCA 上比此前 training-free SOTA 高 13.7% F-measure。

@@ -15,13 +15,17 @@ tags:
   - "有限差分估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Data Manifold under the Microscope
 
 **会议**: ICML 2026  
 **arXiv**: [2606.15760](https://arxiv.org/abs/2606.15760)  
 **代码**: https://github.com/koulakis/manifold-microscope (有)  
 **领域**: 学习理论 / 流形几何 / 表示分析  
-**关键词**: 流形假设, 内蕴维度, 曲率, reach, 有限差分估计
+**关键词**: 流形假设, 内蕴维度, 曲率, reach, 有限差分估计  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/](https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/)  
 
 ## 一句话总结
 针对"流形拟合理论给的泛化/逼近界几乎无法在真实数据上验证"这个理论与实践的鸿沟，本文造了一个**可控的几何基准框架**：把 dSprites、COIL-20 这类数据集重做成沿变换轴**密集规则网格采样**的低维流形，再配上**有限差分几何估计器**，能在低内蕴维度下以接近真值的精度算出曲率、reach、体积，从而把 Genovese、Fefferman 等人的流形拟合界拿到"已知真值"的沙盒里做实测校准。

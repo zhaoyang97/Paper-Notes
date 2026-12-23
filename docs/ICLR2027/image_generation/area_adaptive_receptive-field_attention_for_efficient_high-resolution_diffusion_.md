@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Jn2Vq1iyPC](https://openreview.net/forum?id=Jn2Vq1iyPC)  
 **项目页**: [https://rajabi2001.github.io/area/](https://rajabi2001.github.io/area/)  
 **领域**: 图像生成  
-**关键词**: 高分辨率图像生成, 扩散模型, 自适应感受野注意力, 免训练推理, 扩散 Transformer
+**关键词**: 高分辨率图像生成, 扩散模型, 自适应感受野注意力, 免训练推理, 扩散 Transformer  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/](https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/)  
 
 ## 一句话总结
 本文提出免训练的自适应感受野注意力机制 AReA，让 DiT 的注意力范围随去噪进程从全局粗粒度池化平滑过渡到内容自适应的局部收缩窗口，在不修改 RoPE 且无额外参数的情况下，在 $6144^2$ 分辨率下实现最高 $3.2\times$ 加速并显著提升高分辨率生成质量与结构一致性。

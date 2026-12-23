@@ -13,13 +13,17 @@ tags:
   - "加速采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COT-FM: Cluster-wise Optimal Transport Flow Matching
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.13395](https://arxiv.org/abs/2603.13395)  
 **代码**: [项目主页](https://embodiedai-ntu.github.io/cotfm)  
 **领域**: 生成模型 / Flow Matching  
-**关键词**: Flow Matching, 最优传输, 聚类, 向量场拉直, 加速采样
+**关键词**: Flow Matching, 最优传输, 聚类, 向量场拉直, 加速采样  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/](https://papernotes.org/CVPR2026/vlm_reasoning/cot-fm_cluster-wise_optimal_transport_flow_matching/)  
 
 ## 一句话总结
 

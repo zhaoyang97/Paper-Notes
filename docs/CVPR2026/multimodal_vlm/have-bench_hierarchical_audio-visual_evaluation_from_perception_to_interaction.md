@@ -13,6 +13,9 @@ tags:
   - "Omni-MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAVE-Bench: Hierarchical Audio-Visual Evaluation from Perception to Interaction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（论文称将释出统一评测工具包，正文未给链接 ⚠️ 以原文为准）  
 **领域**: 多模态VLM / 音频-视觉评测基准  
 **关键词**: 音视频基准, 认知层级, 语音指令, 多轮交互, Omni-MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/](https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/)  
 
 ## 一句话总结
 HAVE-Bench 用「感知—推理—交互」三级认知层级 × 「音频作指令(AaI)/音频作上下文(AaC)」双角色搭出一个 2451 题的音视频评测基准，首次把多轮、依赖记忆的交互任务建模成任务图来考 Omni-MLLM，结果显示开源/闭源模型在推理和交互层级断崖式下滑，且语音问图远不如文本问图。

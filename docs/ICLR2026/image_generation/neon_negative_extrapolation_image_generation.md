@@ -13,13 +13,17 @@ tags:
   - "FID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neon: Negative Extrapolation From Self-Training Improves Image Generation
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.03597](https://arxiv.org/abs/2510.03597)  
 **代码**: [github.com/VITA-Group/Neon](https://github.com/VITA-Group/Neon)  
 **领域**: 图像生成 / 自训练  
-**关键词**: self-training, model collapse, weight merging, negative extrapolation, FID
+**关键词**: self-training, model collapse, weight merging, negative extrapolation, FID  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/](https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/)  
 
 ## 一句话总结
 提出 Neon，一种仅需 <1% 额外训练计算的后处理方法：先用模型自身生成的合成数据微调导致退化，再反向外推远离退化权重，证明 mode-seeking 采样器导致合成/真实数据梯度反对齐，因此负外推等价于向真实数据分布优化，在 ImageNet 256×256 上将 xAR-L 提升至 SOTA FID 1.02。

@@ -13,6 +13,9 @@ tags:
   - "DA-Next"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialBench: Is Your Spatial Foundation Model an All-Round Player
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5Fvw97JTqm](https://openreview.net/forum?id=5Fvw97JTqm)  
 **代码**: [https://github.com/Ropedia/SpatialBench](https://github.com/Ropedia/SpatialBench)  
 **领域**: 3D 视觉  
-**关键词**: 空间基础模型、几何三维重建、确定性多密度基准、具身视角泛化、DA-Next
+**关键词**: 空间基础模型、几何三维重建、确定性多密度基准、具身视角泛化、DA-Next  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/](https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/)  
 
 ## 一句话总结
 针对空间基础模型评测协议碎片化与具身泛化盲区，本文提出首个覆盖 6 大范式 41 个模型变体、聚合 19 个数据集与 546 个场景并支持确定性多密度采样的评测基准 SpatialBench，揭示全上下文与有限内存模型的互补边界，并发布 5.5M 帧具身数据集 DA-Next-5M 与基线模型 DA-Next。

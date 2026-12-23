@@ -13,13 +13,17 @@ tags:
   - "treewidth"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tractability via Low Dimensionality: The Parameterized Complexity of Training Quantized Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BAQNrsr987](https://openreview.net/forum?id=BAQNrsr987)  
 **代码**: 无（纯理论论文）  
 **领域**: 学习理论 / 参数化复杂度  
-**关键词**: 量化神经网络, 训练复杂度, 参数化复杂度, 固定参数可解, treewidth
+**关键词**: 量化神经网络, 训练复杂度, 参数化复杂度, 固定参数可解, treewidth  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/](https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/)  
 
 ## 一句话总结
 这篇论文第一次系统地从（参数化）复杂度理论的角度研究"全量化 ReLU 网络的训练"问题，证明哪怕在二值量化、单输出、无隐层这种极端简化的架构下训练也是 NP-hard，但只要把**输入维度 $\alpha$** 与网络宽度（或更一般的 treewidth）以及输出维度 $\omega$ 或误差界 $\ell$ 组合起来当参数，问题就变成固定参数可解（FPT）——核心结论是"难在数据维度高，而不难在架构复杂"。

@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TherA: Thermal-Aware Visual-Language Prompting for Controllable RGB-to-Thermal Infrared Translation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TherA_Thermal-Aware_Visual-Language_Prompting_for_Controllable_RGB-to-Thermal_Infrared_Translation_CVPR_2026_paper.html)  
 **代码**: https://github.com/donkeymouse/TherA  
 **领域**: 图像生成 / 图像翻译  
-**关键词**: RGB-to-TIR、热红外、视觉语言模型、潜空间扩散、可控生成
+**关键词**: RGB-to-TIR、热红外、视觉语言模型、潜空间扩散、可控生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/](https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/)  
 
 ## 一句话总结
 TherA 用一个"热感知"视觉语言模型（TherA-VLM）从 RGB 图推断出场景/物体/材质/发热状态的结构化热语义嵌入，再把这个嵌入注入潜空间扩散模型来条件生成 TIR 图，从而把 RGB→热红外翻译从"风格迁移"升级为"符合热物理"的可控合成，零样本翻译平均指标比 SOTA 高出最多 33%。

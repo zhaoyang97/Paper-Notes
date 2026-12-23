@@ -13,13 +13,17 @@ tags:
   - "datalake"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic NL2SQL to Reduce Computational Costs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.14808](https://arxiv.org/abs/2510.14808)  
 **代码**: 无  
 **领域**: Agent  
-**关键词**: NL2SQL, text-to-SQL, agentic reasoning, token reduction, datalake
+**关键词**: NL2SQL, text-to-SQL, agentic reasoning, token reduction, datalake  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/](https://papernotes.org/NeurIPS2025/llm_agent/agentic_nl2sql_to_reduce_computational_costs/)  
 
 ## 一句话总结
 提出 Datalake Agent，一个基于交互循环的 agentic NL2SQL 系统，通过分层的信息获取策略（GetDBDescription -> GetTables -> GetColumns -> DBQueryFinalSQL）让 LLM 按需请求数据库 schema 信息而非一次性接收全部，在 319 张表的场景下将 token 使用量减少 87%、成本降低 8 倍，同时在复杂查询上保持更好的性能。

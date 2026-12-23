@@ -13,13 +13,17 @@ tags:
   - "曝光偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVAR: Dynamic Visual Autoregressive Modeling for Image Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/YuZheng9/DVAR  
 **领域**: 图像恢复 / 超分辨率 / 视觉自回归  
-**关键词**: 视觉自回归(VAR), 真实图像超分(Real-ISR), 尺寸无关, next-scale prediction, 曝光偏差
+**关键词**: 视觉自回归(VAR), 真实图像超分(Real-ISR), 尺寸无关, next-scale prediction, 曝光偏差  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/)  
 
 ## 一句话总结
 DVAR 把视觉自回归（VAR）超分模型从「一个分辨率一套权重」的死板设计中解放出来：用一套**相对比例的标准缩放序列（canonical scaling dynamic）+ 由 LQ 图像导出的动态起始 token** 取代固定的 1×1 起点和绝对尺度表，再配一个几乎零开销的**动态采样调度器**缓解训练-推理失配，从而让单一模型处理任意尺寸输入，并在真实超分上取得 SOTA 的感知质量。

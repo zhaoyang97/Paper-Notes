@@ -13,13 +13,17 @@ tags:
   - "跨模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSPNet: Dual-vision Scene Perception for Robust 3D Question Answering
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.03190](https://arxiv.org/abs/2503.03190)  
 **代码**: [https://github.com/LZ-CH/DSPNet](https://github.com/LZ-CH/DSPNet)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D问答, 双视觉感知, 多视图融合, 点云特征增强, 跨模态推理
+**关键词**: 3D问答, 双视觉感知, 多视图融合, 点云特征增强, 跨模态推理  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/](https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/)  
 
 ## 一句话总结
 DSPNet 提出了一种双视觉场景感知网络，通过文本引导的多视图融合（TGMF）、自适应双视觉感知（ADVP）和多模态上下文引导推理（MCGR）三个模块，综合利用点云和多视图图像信息来解决 3D 问答中的精细感知和鲁棒推理问题，在 SQA3D 和 ScanQA 数据集上达到 SOTA。

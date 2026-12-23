@@ -13,6 +13,9 @@ tags:
   - "单语义特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revelio: Interpreting and Leveraging Semantic Information in Diffusion Models
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/revelio-diffusion/revelio)  
 **领域**: 扩散模型·表示学习  
 **关键词**: 扩散模型可解释性, k-稀疏自编码器, 表示学习, 迁移学习, 单语义特征  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/](https://papernotes.org/ICCV2025/image_generation/revelio_interpreting_and_leveraging_semantic_information_in_diffusion_models/)  
 
 ## 一句话总结
 

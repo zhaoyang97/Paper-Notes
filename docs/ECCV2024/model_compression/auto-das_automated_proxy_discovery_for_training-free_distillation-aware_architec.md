@@ -13,12 +13,16 @@ tags:
   - "自动代理发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-DAS: Automated Proxy Discovery for Training-free Distillation-aware Architecture Search
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/lliai/Auto-DAS](https://github.com/lliai/Auto-DAS)  
 **领域**: 模型压缩 / 神经架构搜索  
-**关键词**: 知识蒸馏, 架构搜索, 免训练代理, 进化算法, 自动代理发现
+**关键词**: 知识蒸馏, 架构搜索, 免训练代理, 进化算法, 自动代理发现  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/](https://papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)  
 
 ## 一句话总结
 

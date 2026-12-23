@@ -13,13 +13,17 @@ tags:
   - "条件生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_TRIDENT_A_Trimodal_Cascade_Generative_Framework_for_Drug_and_RNA-Conditioned_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 计算生物学 / 扩散模型  
-**关键词**: AI虚拟细胞, 细胞形态合成, 潜在扩散, 转录组-表型映射, 条件生成
+**关键词**: AI虚拟细胞, 细胞形态合成, 潜在扩散, 转录组-表型映射, 条件生成  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/](https://papernotes.org/CVPR2026/computational_biology/trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/)  
 
 ## 一句话总结
 TRIDENT 用「VAE 编码（药物+扰动前 RNA）→ 潜在条件 z → Diffusion Transformer 生成细胞形态」的级联框架，首次显式建模「RNA→形态」这条因果链，在自建的 MorphoGene 三模态数据集上把 FID 相比 SOTA 降低 5–7 倍，并能泛化到未见过的化合物。

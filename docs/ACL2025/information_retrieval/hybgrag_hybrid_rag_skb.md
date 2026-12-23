@@ -13,13 +13,17 @@ tags:
   - "self-reflection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybGRAG: Hybrid Retrieval-Augmented Generation on Textual and Relational Knowledge Bases
 
 **会议**: ACL 2025  
 **arXiv**: [2412.16311](https://arxiv.org/abs/2412.16311)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: RAG, Graph RAG, hybrid question answering, semi-structured knowledge base, self-reflection
+**关键词**: RAG, Graph RAG, hybrid question answering, semi-structured knowledge base, self-reflection  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/](https://papernotes.org/ACL2025/information_retrieval/hybgrag_hybrid_rag_skb/)  
 
 ## 一句话总结
 提出 HybGRAG 方法，通过检索器库（Retriever Bank）同时利用文本和关系信息，配合 Critic 模块的自反思迭代纠正问题路由错误，在半结构化知识库上的混合问答任务中 Hit@1 平均提升 51%。

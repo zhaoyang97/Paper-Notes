@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeSyPr: Neurosymbolic Proceduralization For Efficient Embodied Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19429](https://arxiv.org/abs/2510.19429)  
 **代码**: 无  
 **领域**: 机器人 / LLM Agent  
-**关键词**: 神经符号推理, 知识编译, 具身智能, 程序化知识, 语言模型
+**关键词**: 神经符号推理, 知识编译, 具身智能, 程序化知识, 语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/](https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/)  
 
 ## 一句话总结
 NeSyPr提出了一种神经符号程序化框架，通过将符号规划器生成的任务计划转化为可组合的程序化表示，使紧凑的语言模型在无需外部符号引导的情况下实现高效的单步推理，类似人类的知识编译过程。

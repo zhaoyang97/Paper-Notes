@@ -13,13 +13,17 @@ tags:
   - "人工标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Challenge of Teaching Reasoning to LLMs Without RL or Distillation
 
 **会议**: ICML 2025 (AI for Math Workshop)  
 **arXiv**: [2507.09850](https://arxiv.org/abs/2507.09850)  
 **代码**: 无（数据集已发布：nvidia/Nemotron-Math-HumanReasoning）  
 **领域**: 强化学习  
-**关键词**: Chain-of-Thought, 推理能力, 微调, 长CoT, 人工标注
+**关键词**: Chain-of-Thought, 推理能力, 微调, 长CoT, 人工标注  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/](https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "shift equivariance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alias-Free ViT: Fractional Shift Invariance via Linear Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22673](https://arxiv.org/abs/2510.22673)  
 **代码**: [https://github.com/hmichaeli/alias_free_vit](https://github.com/hmichaeli/alias_free_vit)  
 **领域**: 视觉Transformer / 鲁棒性  
-**关键词**: 平移不变性, 抗混叠, 线性注意力, 亚像素偏移, shift equivariance
+**关键词**: 平移不变性, 抗混叠, 线性注意力, 亚像素偏移, shift equivariance  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/](https://papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/)  
 
 ## 一句话总结
 

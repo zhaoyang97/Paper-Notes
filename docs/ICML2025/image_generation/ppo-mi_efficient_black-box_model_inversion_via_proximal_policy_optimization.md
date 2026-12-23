@@ -13,13 +13,17 @@ tags:
   - "隐私安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPO-MI: Efficient Black-Box Model Inversion via Proximal Policy Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2502.14370](https://arxiv.org/abs/2502.14370)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 模型反转攻击, 黑盒攻击, 强化学习, PPO, 隐私安全
+**关键词**: 模型反转攻击, 黑盒攻击, 强化学习, PPO, 隐私安全  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/](https://papernotes.org/ICML2025/image_generation/ppo-mi_efficient_black-box_model_inversion_via_proximal_policy_optimization/)  
 
 ## 一句话总结
 将黑盒模型反转攻击形式化为 MDP，用 PPO 强化学习在生成模型的隐空间中导航搜索，仅依赖目标模型的预测概率即可高效重建训练样本，以更少查询和更少类别数据实现了 SOTA 攻击成功率。

@@ -13,13 +13,17 @@ tags:
   - "高维码本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_VQRAE_Representation_Quantization_Autoencoders_for_Multimodal_Understanding_Generation_and_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/KlingAIResearch/VQRAE  
 **领域**: 多模态VLM  
-**关键词**: 统一 tokenizer、向量量化、表示自编码器、多模态统一、高维码本
+**关键词**: 统一 tokenizer、向量量化、表示自编码器、多模态统一、高维码本  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/](https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/)  
 
 ## 一句话总结
 VQRAE 把 RAE（用预训练视觉基座当编码器的表示自编码器）做成向量量化版，**一个 tokenizer 同时吐出连续语义特征供理解、离散 token 供生成与重建**，并首次证明：量化语义特征时码本要用**高维度**（1536）才能 100% 利用、不塌缩，彻底摆脱了双编码器和 CNN 像素编码器。

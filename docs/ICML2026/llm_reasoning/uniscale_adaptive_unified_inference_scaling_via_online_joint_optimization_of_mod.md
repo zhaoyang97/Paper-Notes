@@ -13,13 +13,17 @@ tags:
   - "上下文多臂老虎机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniScale：通过模型路由与测试时缩放在线联合优化的自适应统一推理缩放
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30898](https://arxiv.org/abs/2605.30898)  
 **代码**: 待确认  
 **领域**: LLM 推理  
-**关键词**: 模型路由, 测试时缩放, 联合优化, LinUCB, 上下文多臂老虎机
+**关键词**: 模型路由, 测试时缩放, 联合优化, LinUCB, 上下文多臂老虎机  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/](https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/)  
 
 ## 一句话总结
 提出 UniScale 框架——将模型路由和测试时缩放统一到一个决策空间，通过 LinUCB 上下文多臂老虎机在线学习自适应推理策略，解决 LLM 部署中质量-成本的精细权衡问题。

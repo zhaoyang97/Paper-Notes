@@ -13,13 +13,17 @@ tags:
   - "骨骼-文本匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Skeleton-Text Modality Gap: Diffusion-Powered Modality Alignment for Zero-shot Skeleton-based Action Recognition
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.10745](https://arxiv.org/abs/2411.10745)  
 **代码**: [https://kaist-viclab.github.io/TDSM_site](https://kaist-viclab.github.io/TDSM_site)  
 **领域**: 图像生成 / 动作识别  
-**关键词**: 零样本骨骼动作识别, 扩散模型, 跨模态对齐, Triplet Loss, 骨骼-文本匹配
+**关键词**: 零样本骨骼动作识别, 扩散模型, 跨模态对齐, Triplet Loss, 骨骼-文本匹配  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/](https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/)  
 
 ## 一句话总结
 

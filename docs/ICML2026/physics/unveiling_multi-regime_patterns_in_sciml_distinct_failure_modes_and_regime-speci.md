@@ -13,13 +13,17 @@ tags:
   - "损失面景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Multi-Regime Patterns in SciML: 不同失败模式与域特异优化
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29153](https://arxiv.org/abs/2605.29153)  
 **代码**: https://github.com/leastima/sciml_multi_regime  
 **领域**: 科学计算 / 神经网络优化 / 损失面景分析  
-**关键词**: SciML, 多域分析, PINN, 失败模式, 损失面景
+**关键词**: SciML, 多域分析, PINN, 失败模式, 损失面景  
+**网页版**: [https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/](https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/)  
 
 ## 一句话总结
 通过系统的多域诊断框架揭示 SciML 模型（PINNs、神经算子等）存在的三种一致失败模式——并分析其损失面景特异性，为优化方法选择提供指导。

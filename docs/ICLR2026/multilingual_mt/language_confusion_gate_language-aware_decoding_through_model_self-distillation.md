@@ -13,6 +13,9 @@ tags:
   - "plug-in 干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Confusion Gate: Language-Aware Decoding Through Model Self-Distillation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多语言 / 解码干预 / 大语言模型  
 **关键词**: 语言混淆, 语言感知解码, 自蒸馏, 嵌入范数, plug-in 干预  
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/](https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/)  
 
 ## 一句话总结
 本文提出 **Language Confusion Gate (LCG)**：一个不改动基座 LLM、只在解码时按需屏蔽错误语言族 token 的轻量两层 MLP，用「范数校准的自蒸馏」训练，把多模型的语言混淆率压低约一个数量级且不损任务性能。

@@ -13,13 +13,17 @@ tags:
   - "卷积核微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Tensor-based Parameter-Efficient Fine-Tuning via Lie Group Transformations
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.00851](https://arxiv.org/abs/2504.00851)  
 **代码**: [https://github.com/Chongjie-Si/Subspace-Tuning](https://github.com/Chongjie-Si/Subspace-Tuning)  
 **领域**: 参数高效微调 / 模型压缩  
-**关键词**: PEFT, LoRA, Lie Group, 高维参数空间, 卷积核微调
+**关键词**: PEFT, LoRA, Lie Group, 高维参数空间, 卷积核微调  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/](https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/)  
 
 ## 一句话总结
 

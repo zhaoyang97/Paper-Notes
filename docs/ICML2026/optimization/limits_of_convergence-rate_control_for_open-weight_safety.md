@@ -13,13 +13,17 @@ tags:
   - "tamper resistance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limits of Convergence-Rate Control for Open-Weight Safety
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18868](https://arxiv.org/abs/2602.18868)  
 **代码**: 暂未公开  
 **领域**: AI 安全 / 优化理论 / 开源权重模型治理  
-**关键词**: open-weight safety、convergence rate、Hessian 谱、spectral reparameterization、tamper resistance
+**关键词**: open-weight safety、convergence rate、Hessian 谱、spectral reparameterization、tamper resistance  
+**网页版**: [https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/](https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/)  
 
 ## 一句话总结
 作者把"开源权重安全"形式化为"如何延缓恶意 fine-tune 的收敛速度"，证明 Hessian 谱的最大奇异值由权重谱下界决定，由此设计了能严格减慢一阶/二阶优化的 SpecDef 算法，但同时证明任何此类收敛率控制方法都能被攻击者以"线性模型尺寸增加"的代价绕过。

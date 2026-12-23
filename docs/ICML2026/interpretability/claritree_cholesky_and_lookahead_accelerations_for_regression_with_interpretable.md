@@ -13,13 +13,17 @@ tags:
   - "近优树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARITree: Cholesky and Lookahead Accelerations for Regression with Interpretable Piecewise Linear Trees
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12840](https://arxiv.org/abs/2606.12840)  
 **代码**: https://github.com/Yixiao-Wang-Stats/CLARITree  
 **领域**: 可解释性 / 决策树回归  
-**关键词**: 回归树, 分段线性, lookahead 搜索, Cholesky 秩一更新, 近优树
+**关键词**: 回归树, 分段线性, lookahead 搜索, Cholesky 秩一更新, 近优树  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/](https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/)  
 
 ## 一句话总结
 针对"贪心回归树快但不准、最优回归树准但慢得跑不动"的两难，CLARITree 把一步 lookahead 搜索和岭回归 Gram 矩阵的秩一 Cholesky 更新结合起来，学出近优、稀疏、叶子带线性模型的回归树，在精度逼近最优解的同时把可扩展性拉到比现有最优方法高一个量级。

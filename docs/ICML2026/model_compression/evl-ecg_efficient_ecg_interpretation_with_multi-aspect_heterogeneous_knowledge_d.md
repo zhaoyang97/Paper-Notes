@@ -13,13 +13,17 @@ tags:
   - "几何关系匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29977](https://arxiv.org/abs/2605.29977)  
 **代码**: 待确认  
 **领域**: 医学图像 / VLM 蒸馏 / ECG 解读  
-**关键词**: ECG 基础模型, 跨架构知识蒸馏, 多头交叉注意力, 最优传输, 几何关系匹配
+**关键词**: ECG 基础模型, 跨架构知识蒸馏, 多头交叉注意力, 最优传输, 几何关系匹配  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/](https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/)  
 
 ## 一句话总结
 EVL-ECG 针对 ECG 解读的 VLM 蒸馏问题（teacher 与 student 在视觉 token 数量、tokenizer、序列长度上都异构），引入"多头交叉注意力对齐 + 最优传输视觉特征匹配 + 几何关系内部匹配"三模块的跨架构蒸馏框架，把 2B 学生模型推到 SOTA，AUC 比已有 KD 高 2.4%、临床准确率高 1.1%。

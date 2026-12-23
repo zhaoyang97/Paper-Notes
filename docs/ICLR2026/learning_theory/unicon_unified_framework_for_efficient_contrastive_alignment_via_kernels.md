@@ -13,13 +13,17 @@ tags:
   - "谱分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCon: Unified Framework for Efficient Contrastive Alignment via Kernels
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BjL4CSNJug](https://openreview.net/forum?id=BjL4CSNJug)  
 **代码**: https://github.com/suihangke/UniCon.git  
 **领域**: 学习理论 / 对比学习 / 多模态对齐  
-**关键词**: 对比学习, 核方法, RKHS, 谱分解, 多模态对齐
+**关键词**: 对比学习, 核方法, RKHS, 谱分解, 多模态对齐  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/](https://papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/)  
 
 ## 一句话总结
 UniCon 把 CLIP/InfoNCE 等对比学习目标改写成由对比相似度权重矩阵 $S(\gamma)$ 驱动的谱问题，并进一步用核方法推广到非线性编码器，从而用闭式谱更新替代长时间 SGD 训练，在多模态检索上保持甚至提升效果的同时带来数量级加速。

@@ -13,13 +13,17 @@ tags:
   - "统计假设检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/r2-seg_training-free_ood_medical_tumor_segmentation_via_anatomical_reasoning_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/r2-seg_training-free_ood_medical_tumor_segmentation_via_anatomical_reasoning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_R2-Seg_Training-Free_OOD_Medical_Tumor_Segmentation_via_Anatomical_Reasoning_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 肿瘤分割, 分布外泛化, 免训练, 测试时自适应, 统计假设检验
+**关键词**: 肿瘤分割, 分布外泛化, 免训练, 测试时自适应, 统计假设检验  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/r2-seg_training-free_ood_medical_tumor_segmentation_via_anatomical_reasoning_and/](https://papernotes.org/CVPR2026/medical_imaging/r2-seg_training-free_ood_medical_tumor_segmentation_via_anatomical_reasoning_and/)  
 
 ## 一句话总结
 R2-Seg 是一个**完全不更新参数**的免训练框架，靠"先推理后拒绝"（Reason-and-Reject）两步——先用 LLM 做解剖推理规划出 ROI，再用两样本统计检验（MMD² + FDR 控制）过滤冻结基础模型（BiomedParse）在 ROI 内产生的候选——把分布外（OOD）肿瘤分割的假阳性压下去，从而在多中心多模态肿瘤数据上同时提升 Dice、特异度和敏感度。

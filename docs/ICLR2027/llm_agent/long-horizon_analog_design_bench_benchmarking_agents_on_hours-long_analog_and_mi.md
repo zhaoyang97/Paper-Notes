@@ -13,13 +13,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.33356](https://arxiv.org/abs/2609.33356)  
 **OpenReview**: [https://openreview.net/forum?id=dF36jNvp1t](https://openreview.net/forum?id=dF36jNvp1t)  
 **领域**: LLM Agent  
-**关键词**: 长程智能体评测, 模拟与混合信号电路设计, 电子设计自动化, 隔离验证, 测试时缩放
+**关键词**: 长程智能体评测, 模拟与混合信号电路设计, 电子设计自动化, 隔离验证, 测试时缩放  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/](https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/)  
 
 ## 一句话总结
 本文构建了包含 50 个专家原创晶体管级任务的 Analog Design Bench，在开源 SKY130 PDK 与 ngspice 环境下评测了 27 种通用智能体配置共 4,050 次两小时设计尝试（最高 pass@1 达 98.7%），系统揭示了代码能力与模拟电路收敛之间的巨大鸿沟及长程测试时缩放规律。

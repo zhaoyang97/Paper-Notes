@@ -13,13 +13,17 @@ tags:
   - "形式语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Decoding of Diffusion LLMs with Context-Free Grammars
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7Sph4KyeYO](https://openreview.net/forum?id=7Sph4KyeYO)  
 **代码**: https://github.com/eth-sri/constrained-diffusion  
 **领域**: LLM / NLP（约束解码、形式语言）  
-**关键词**: 约束解码, 扩散语言模型, 上下文无关文法, 多区域填充, 形式语言
+**关键词**: 约束解码, 扩散语言模型, 上下文无关文法, 多区域填充, 形式语言  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/](https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/)  
 
 ## 一句话总结
 本文提出第一个能在**扩散语言模型（DLM）**上强制满足**上下文无关文法（CFG）**的约束解码方法：把"任意顺序生成的带洞文本能否补全成合法串"抽象为一个**加性填充判定问题**，再把它归约为"目标 CFG 与所有可能补全构成的正则语言之交集是否为空"，并用一套高度优化的空性判定算法把理论上立方级的开销压到实用范围，在 C++ 代码、JSON、SMILES 上把语法正确率提到近 100%，同时还小幅提升了功能正确率。

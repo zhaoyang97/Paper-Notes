@@ -14,6 +14,9 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fed-Duet: Dual Expert-Orchestrated Framework for Continual Federated Vision-Language Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文标注 FedDuet）  
 **领域**: 多模态 VLM / 联邦持续学习  
 **关键词**: 联邦持续学习, CLIP, 视觉语言模型, Mixture-of-Experts, 参数高效微调, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/](https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/)  
 
 ## 一句话总结
 Fed-Duet 把联邦持续学习里的 VLM 适配拆成"语义专家（prompt）+ 参数专家（adapter）"两条互补通路，由服务端知识编排器自适应分发共享语义专家、客户端用跨注意力门控融合本地/共享专家，配合路由一致性损失和专家稳定性损失，在非 IID + 任务流式演化场景下同时缓解遗忘并保住跨模态对齐。

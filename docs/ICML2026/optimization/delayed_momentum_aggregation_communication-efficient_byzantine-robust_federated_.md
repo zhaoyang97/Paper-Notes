@@ -13,13 +13,17 @@ tags:
   - "鲁棒聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delayed Momentum Aggregation: Communication-efficient Byzantine-robust Federated Learning with Partial Participation
 
 **会议**: ICML 2026  
 **arXiv**: [2509.02970](https://arxiv.org/abs/2509.02970)  
 **代码**: 暂未公开  
 **领域**: 优化 / 联邦学习  
-**关键词**: 联邦学习, 拜占庭鲁棒, 部分参与, 延迟动量, 鲁棒聚合
+**关键词**: 联邦学习, 拜占庭鲁棒, 部分参与, 延迟动量, 鲁棒聚合  
+**网页版**: [https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/](https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/)  
 
 ## 一句话总结
 针对部分参与下"采样客户端中拜占庭客户端临时占多数"会击垮已有鲁棒聚合的痛点，本文提出延迟动量聚合原则——服务器把当轮新动量与未被采样客户端的最近一次缓存动量一起送入鲁棒聚合器，将全局拜占庭比例 $\delta<1/2$ 永远延续到每一轮聚合，并据此设计 DeMoA 优化器，在 $p=0.1$、$\delta=0.2$ 的极端设置下仍能稳定训练 ResNet-18/CIFAR-10。

@@ -13,13 +13,17 @@ tags:
   - "监督对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse by Design: Learning Class Prototypes on the Hypersphere
 
 **会议**: ICML2026  
 **arXiv**: [2605.20302](https://arxiv.org/abs/2605.20302)  
 **代码**: https://github.com/pakoromilas/nc_by_design  
 **领域**: 可解释性  
-**关键词**: 神经坍缩, 超球面, 原型对比, 归一化 Softmax, 监督对比学习
+**关键词**: 神经坍缩, 超球面, 原型对比, 归一化 Softmax, 监督对比学习  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/](https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/)  
 
 ## 一句话总结
 把"分类器学习 (CE) "和"监督对比学习 (SCL) "统一成超球面上的原型对比，并通过两个新损失 NTCE/NONL（修 CE 侧）和固定原型分类器 FP（修 SCL 侧）让神经坍缩 NC 真正"按设计达成"，同时在精度、迁移、长尾、鲁棒性上全面占优。

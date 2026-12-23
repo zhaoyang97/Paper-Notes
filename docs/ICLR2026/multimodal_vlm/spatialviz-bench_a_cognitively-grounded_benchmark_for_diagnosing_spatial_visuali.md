@@ -13,13 +13,17 @@ tags:
   - "错误诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialViz-Bench：一个认知科学驱动、用于诊断 MLLM 空间可视化能力的基准
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OqZ7bm28Xx](https://openreview.net/forum?id=OqZ7bm28Xx)  
 **代码**: https://github.com/wangst0181/SpatialViz-Bench  
 **领域**: 多模态VLM  
-**关键词**: 空间可视化, MLLM 评测基准, 程序化生成, 认知科学, 错误诊断
+**关键词**: 空间可视化, MLLM 评测基准, 程序化生成, 认知科学, 错误诊断  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/](https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/)  
 
 ## 一句话总结
 针对现有多模态基准只考"看得见的信息"、却很难评测"在脑子里旋转/折叠/透视物体"这种空间可视化能力的空白，本文用认知科学把空间可视化拆成 4 个子能力 × 12 个任务，并用 Python+FreeCAD 程序化生成 1,180 道可无限扩展、防数据污染的题目；在 27 个 MLLM 上评测发现最强的 Gemini-2.5-pro 也只有 44.66%（人类 82.46%），且开源模型用 CoT 反而掉点。

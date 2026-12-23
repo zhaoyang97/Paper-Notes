@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARSE: Part-Aware Relational Spatial Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_PARSE_Part-Aware_Relational_Spatial_Modeling_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 部件级场景图, 3D室内场景生成, 物理合理布局, 空间推理, 数据集
+**关键词**: 部件级场景图, 3D室内场景生成, 物理合理布局, 空间推理, 数据集  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/](https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/)  
 
 ## 一句话总结
 PARSE 把"物体之间的关系"从粗糙的语言介词/物体级场景图下沉到**部件级几何约束**，用一张"部件中心装配图(PAG)"描述场景，再用一个由粗到细的求解器把图实例化成无碰撞、物理合理的 3D 室内场景，并据此造出含部件级接触标注的大规模数据集 PARSE-10K，显著提升 VLM 空间推理与可控 3D 场景生成。

@@ -13,13 +13,17 @@ tags:
   - "分类器引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra Diffusion Poser: Diffusion-Based Human Motion Tracking From Sparse Inertial Sensors and Ranging-Based Between-Sensor Distances
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.02153](https://arxiv.org/abs/2606.02153)  
 **代码**: https://github.com/eth-siplab/UltraDiffusionPoser (有)  
 **领域**: 人体姿态估计 / 可穿戴动捕 / 扩散模型  
-**关键词**: 稀疏惯性动捕, UWB 测距, 扩散模型, 多维标度, 分类器引导
+**关键词**: 稀疏惯性动捕, UWB 测距, 扩散模型, 多维标度, 分类器引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/](https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/)  
 
 ## 一句话总结
 把 6 个 IMU 之间的 UWB 测距从"额外特征"升级为"几何约束"——先用多维标度（MDS）从两两距离解析重建 3D 传感器布局当作扩散条件，再在去噪采样时用前向运动学把预测姿态映回传感器距离做引导对齐，使稀疏惯性人体姿态估计的关节位置误差最多降低 22%。

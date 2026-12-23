@@ -13,13 +13,17 @@ tags:
   - "Text-to-SQL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQLong: Enhanced NL2SQL for Longer Contexts with LLMs
 
 **会议**: ACL2025  
 **arXiv**: [2502.16747](https://arxiv.org/abs/2502.16747)  
 **代码**: 待开源（论文提及计划发布）  
 **领域**: LLM/NLP  
-**关键词**: NL2SQL, 长上下文, 数据增强, 大规模数据库Schema, Text-to-SQL
+**关键词**: NL2SQL, 长上下文, 数据增强, 大规模数据库Schema, Text-to-SQL  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/](https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/)  
 
 ## 一句话总结
 提出 SQLong，一种面向长上下文场景的 NL2SQL 数据增强框架，通过向训练数据中注入采样自其他数据库的合成 CREATE TABLE 语句来扩展上下文长度，使微调后的 LLM 在大规模 Schema 场景下显著提升 SQL 生成准确率。

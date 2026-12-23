@@ -13,6 +13,9 @@ tags:
   - "视频编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refaçade: Editing Object with Given Reference Texture
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/fishZe233/Refacade  
 **领域**: 扩散模型 / 图像视频编辑  
 **关键词**: 物体重纹理, 纹理-结构解耦, 拼图置换, 纹理擦除, 视频编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/](https://papernotes.org/CVPR2026/image_generation/refacade_editing_object_with_given_reference_texture/)  
 
 ## 一句话总结
 Refaçade 把"物体重纹理"（用参考图的局部纹理重绘目标物体、但保住它原本的几何）从图像扩展到视频，核心是两招解耦——训练一个"纹理擦除器"把源物体退化成只剩几何的无纹理视频、再用"拼图置换"把参考图打散成无全局结构的纹理碎片，从而在图像和视频上都做到精准、可控的纹理迁移，定量与人工评测全面超过一众强 baseline。

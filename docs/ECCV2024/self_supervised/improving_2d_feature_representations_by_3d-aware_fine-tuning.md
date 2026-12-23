@@ -13,13 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving 2D Feature Representations by 3D-Aware Fine-Tuning
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.20229](https://arxiv.org/abs/2407.20229)  
 **代码**: [https://ywyue.github.io/FiT3D](https://ywyue.github.io/FiT3D) (有项目页)  
 **领域**: 自监督学习  
-**关键词**: 表征学习, 3D Gaussian Splatting, 基础模型微调, 特征蒸馏, 多视角一致性
+**关键词**: 表征学习, 3D Gaussian Splatting, 基础模型微调, 特征蒸馏, 多视角一致性  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/](https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)  
 
 ## 一句话总结
 

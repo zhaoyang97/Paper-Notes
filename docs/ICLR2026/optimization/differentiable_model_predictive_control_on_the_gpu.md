@@ -13,13 +13,17 @@ tags:
   - "隐函数定理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Model Predictive Control on the GPU
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bFYfV6c9zu](https://openreview.net/forum?id=bFYfV6c9zu)  
 **代码**: https://github.com/ToyotaResearchInstitute/diffmpc  
 **领域**: 优化 / 可微优化 / 模型预测控制  
-**关键词**: 可微 MPC, GPU 并行, 序列二次规划, 预条件共轭梯度, 隐函数定理
+**关键词**: 可微 MPC, GPU 并行, 序列二次规划, 预条件共轭梯度, 隐函数定理  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/](https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/)  
 
 ## 一句话总结
 作者提出 DiffMPC——一个把可微模型预测控制（MPC）彻底搬上 GPU 的求解器：用序列二次规划（SQP）做前向、用带 stair 预条件子的共轭梯度（PCG）在时间维上并行求解 KKT 线性系统、再用隐函数定理复用同一 KKT 矩阵算梯度，相比 mpc.pytorch / trajax / Theseus 等基线在 GPU 上取得 4–7× 提速，并用它通过强化学习自动调参，让一辆丰田 Supra 稳健地漂移穿过路面水洼。

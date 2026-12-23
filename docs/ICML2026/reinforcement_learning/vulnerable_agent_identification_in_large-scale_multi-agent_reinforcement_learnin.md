@@ -13,13 +13,17 @@ tags:
   - "鲁棒 Bellman"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vulnerable Agent Identification in Large-Scale Multi-Agent Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2509.15103](https://arxiv.org/abs/2509.15103)  
 **代码**: https://github.com/Waken-dream/VAI  
 **领域**: 强化学习 / 多智能体 / 对抗鲁棒性  
-**关键词**: Mean-field MARL, Vulnerable Agent ID, Fenchel-Rockafellar, NP-hard 组合优化, 鲁棒 Bellman
+**关键词**: Mean-field MARL, Vulnerable Agent ID, Fenchel-Rockafellar, NP-hard 组合优化, 鲁棒 Bellman  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/](https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/)  
 
 ## 一句话总结
 本文研究"在 N 个智能体的大规模 MARL 系统中挑出 K 个最脆弱的智能体"这一双层 NP-hard 问题，把它建模为 HAD-MFC（Hierarchical Adversarial Decentralized Mean Field Control），用 Fenchel-Rockafellar 变换把下层最坏对抗策略的训练折叠成一个加正则项的"鲁棒 mean-field Bellman 算子"，再把上层组合选择问题转化为带稠密 reward 的 MDP 用贪心或 RL 求解，证明分解保持最优性，在 18 个任务中 17 个超 baseline。

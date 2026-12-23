@@ -13,13 +13,17 @@ tags:
   - "推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Did Apple Fall: Evaluating Curiosity in Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.20635](https://arxiv.org/abs/2510.20635)  
 **代码**: [https://github.com/Yukijudaii1352/CuriosityEval](https://github.com/Yukijudaii1352/CuriosityEval)  
 **领域**: LLM 评估 / 认知科学  
-**关键词**: 好奇心, LLM行为评估, 心理学量表, 行为实验, 推理增强
+**关键词**: 好奇心, LLM行为评估, 心理学量表, 行为实验, 推理增强  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/)  
 
 ## 一句话总结
 

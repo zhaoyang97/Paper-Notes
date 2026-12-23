@@ -13,6 +13,9 @@ tags:
   - "长程操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAP: Shortcut Learning for Abstract Planning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/isabelliu0/SLAP  
 **领域**: 机器人 / 任务与运动规划 / 强化学习  
 **关键词**: 抽象规划, TAMP, 选项发现, 强化学习, 长程操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/](https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/)  
 
 ## 一句话总结
 SLAP 在已有 TAMP 技能（pick/place/move）诱导出的抽象规划图上，用无模型 RL 自动学一批"捷径选项"（如把障碍塔一掌拍开的 slap），让规划器在评测时把这些捷径当成新边来搜更短的路径，在四个仿真机器人环境中把执行长度砍掉 50% 以上，同时成功率全面超过纯规划与纯 RL。

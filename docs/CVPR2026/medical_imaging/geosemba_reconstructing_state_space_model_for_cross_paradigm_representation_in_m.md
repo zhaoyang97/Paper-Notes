@@ -13,13 +13,17 @@ tags:
   - "空间-通道交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSemba: Reconstructing State Space Model for Cross Paradigm Representation in Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_GeoSemba_Reconstructing_State_Space_Model_for_Cross_Paradigm_Representation_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mrliujunwen/GeoSemba  
 **领域**: 医学图像 / 语义分割 / 状态空间模型(Mamba)  
-**关键词**: Mamba, 医学图像分割, 状态空间模型, 几何语义传播, 空间-通道交互
+**关键词**: Mamba, 医学图像分割, 状态空间模型, 几何语义传播, 空间-通道交互  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/](https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/)  
 
 ## 一句话总结
 针对 Mamba 把 2D 图像拉成 1D 序列后"按扫描顺序而非语义相关性传信息"和"空间-通道解耦"两大毛病，GeoSemba 用语义引导状态精炼器（SSR）做几何条件的跨区域语义传播、用跨维亲和精炼器（CAR）做粗到细的空间-通道选择性增强，在六种医学模态上以更低算力刷新分割精度。

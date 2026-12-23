@@ -13,13 +13,17 @@ tags:
   - "后门检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factor(U,T): Controlling Untrusted AI by Monitoring their Plans
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.14745](https://arxiv.org/abs/2512.14745)  
 **代码**: [https://github.com/edward-lcl/factor-ut-untrusted-decomposer](https://github.com/edward-lcl/factor-ut-untrusted-decomposer)  
 **领域**: 音频语音  
-**关键词**: AI控制, 因子化认知, 可信监控, 计划监测, 后门检测
+**关键词**: AI控制, 因子化认知, 可信监控, 计划监测, 后门检测  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/](https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/)  
 
 ## 一句话总结
 研究不可信 AI 做任务分解、可信 AI 做执行的 Factor(U,T) 协议安全性，发现监控分解计划的 AUROC 仅 0.52（接近随机），而监控具体代码实现可达 0.96——恶意意图在抽象计划中难以检测但在具体实现中暴露，结论是"结构性预防（可信分解器）优于事后监控"。

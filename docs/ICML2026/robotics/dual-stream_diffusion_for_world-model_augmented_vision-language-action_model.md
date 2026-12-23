@@ -13,6 +13,9 @@ tags:
   - "异步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Stream Diffusion for World-Model Augmented Vision-Language-Action Model
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目主页已公开（论文中以"Project page here"形式给出）  
 **领域**: 机器人  
 **关键词**: VLA、世界模型、多模态扩散、flow matching、异步采样  
+**网页版**: [https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/](https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/)  
 
 ## 一句话总结
 DUST 用一套"分流式"多模态扩散 Transformer（MMDiT）把动作流与未来视觉嵌入流并排走，靠共享 attention 做跨模态融合，再配独立噪声调度和动作-视觉异步采样，让 VLA 同时学会"做什么动作"和"动作会产生什么后果"，在 RoboCasa / GR-1 / Franka 真机上稳定刷过 GR00T-N1.5+FLARE。

@@ -14,13 +14,17 @@ tags:
   - "多切片整合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Context-aware Representation Learning for Spatially Resolved Transcriptomics
 
 **会议**: ICML2025  
 **arXiv**: [2506.15698](https://arxiv.org/abs/2506.15698)  
 **代码**: [yunhak0/Spotscape](https://github.com/yunhak0/Spotscape)  
 **领域**: 空间转录组学 / 图表示学习  
-**关键词**: 空间转录组学, 图神经网络, 自监督学习, 全局相似度, 批次效应校正, 多切片整合
+**关键词**: 空间转录组学, 图神经网络, 自监督学习, 全局相似度, 批次效应校正, 多切片整合  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/](https://papernotes.org/ICML2025/computational_biology/global_context-aware_representation_learning_for_spatially_resolved_transcriptom/)  
 
 ## 一句话总结
 

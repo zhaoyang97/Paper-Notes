@@ -13,13 +13,17 @@ tags:
   - "BehaviorLens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To See or To Read: User Behavior Reasoning in Multimodal LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03845](https://arxiv.org/abs/2511.03845)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 用户行为推理, 模态权衡, 序列推荐, 视觉表示, BehaviorLens
+**关键词**: 用户行为推理, 模态权衡, 序列推荐, 视觉表示, BehaviorLens  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/](https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/)  
 
 ## 一句话总结
 提出BehaviorLens基准框架，系统比较文本、散点图和流程图三种用户行为历史的表示方式对MLLM次购预测的影响，发现图像表示相比等效文本表示最高可提升87.5%的预测准确率，且无需额外计算开销。

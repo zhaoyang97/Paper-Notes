@@ -14,6 +14,9 @@ tags:
   - "采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Predictor-Corrector: Solving Homotopy Problems with Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 学习型数值求解器  
 **关键词**: Homotopy, Predictor-Corrector, Reinforcement Learning, Amortized Training, 鲁棒优化, 多项式求根, 采样  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/)  
 
 ## 一句话总结
 本文把鲁棒优化、全局优化、多项式求根、采样这四类看似无关的难题统一进「同伦（homotopy）」范式，指出它们的求解器都是「预测-校正（predictor-corrector, PC）」结构，并用强化学习取代手工设计的步长与终止启发式，训练出一个能跨实例泛化、即插即用的通用神经求解器 NPC。

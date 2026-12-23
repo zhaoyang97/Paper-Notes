@@ -13,13 +13,17 @@ tags:
   - "中国古典文学研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCGA: A Multi-task Classical Chinese Literary Genre Audio Corpus
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.09270](https://arxiv.org/abs/2601.09270)  
 **代码**: [https://github.com/yxduir/MCGA](https://github.com/yxduir/MCGA)  
 **领域**: 语音与自然语言处理/中国古典文学  
-**关键词**: 古典文学语音语料库, 多模态大语言模型, 语音情感分析, 跨模态一致性, 中国古典文学研究
+**关键词**: 古典文学语音语料库, 多模态大语言模型, 语音情感分析, 跨模态一致性, 中国古典文学研究  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/](https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "切空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-TRAK: Understanding how diffusion models learn concepts through concept attribution
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TRmIcgMe8I](https://openreview.net/forum?id=TRmIcgMe8I)  
 **代码**: 待确认  
 **领域**: 扩散模型可解释性 / 数据归因  
-**关键词**: 数据归因, 概念归因, 扩散模型, 影响函数, 切空间
+**关键词**: 数据归因, 概念归因, 扩散模型, 影响函数, 切空间  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/](https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/)  
 
 ## 一句话总结
 Concept-TRAK 把传统"整张图级"的训练数据归因细化到"单个概念级"——通过为影响函数设计**面向概念的奖励型训练损失与效用损失**，让人能精确查出某张 AI 生成图里的某个具体概念（如"皮卡丘"这个角色、而非铅笔画风格）究竟是被哪些训练样本影响出来的，在合成/CelebA-HQ/AbC 三套基准上都大幅超过 TRAK、D-TRAK、DAS。

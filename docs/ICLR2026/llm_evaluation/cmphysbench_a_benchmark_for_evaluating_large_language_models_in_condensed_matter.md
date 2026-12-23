@@ -13,6 +13,9 @@ tags:
   - "物理推理评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMPhysBench: A Benchmark for Evaluating Large Language Models in Condensed Matter Physics
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CMPhysBench/CMPhysBench](https://github.com/CMPhysBench/CMPhysBench)  
 **领域**: LLM 评测 / 科学推理基准  
 **关键词**: 凝聚态物理, 计算题基准, SEED 度量, 表达式编辑距离, 物理推理评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/](https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/)  
 
 ## 一句话总结
 提出 CMPhysBench——520 道研究生级凝聚态物理开放式计算题基准，并配套树编辑距离驱动的 SEED 度量给出细粒度部分分，揭示即便最强的 Grok-4 也只有 36 SEED / 29% 准确率，暴露 LLM 在前沿物理领域的巨大能力缺口。

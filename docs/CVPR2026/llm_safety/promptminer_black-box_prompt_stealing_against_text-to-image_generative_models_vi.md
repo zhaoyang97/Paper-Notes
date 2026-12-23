@@ -13,13 +13,17 @@ tags:
   - "VLM 引导搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROMPTMINER: Black-Box Prompt Stealing against Text-to-Image Generative Models via Reinforcement Learning and VLM-Guided Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PROMPTMINER_Black-Box_Prompt_Stealing_against_Text-to-Image_Generative_Models_via_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/aaFrostnova/PromptMiner  
 **领域**: 安全  
-**关键词**: prompt 窃取, 黑盒攻击, 强化学习, reward shaping, VLM 引导搜索
+**关键词**: prompt 窃取, 黑盒攻击, 强化学习, reward shaping, VLM 引导搜索  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/](https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/)  
 
 ## 一句话总结
 PromptMiner 是一个黑盒 prompt 窃取框架：给定一张文生图模型生成的图，它先用带 reward shaping 的强化学习反演出精准的"主体"prompt，再用 VLM 引导的进化搜索补全"风格修饰词"，无需模型梯度、无需大规模标注数据，就能恢复出能复现高度相似图像的 prompt，CLIP 相似度最高 0.958、SBERT 文本对齐最高 0.751，且对常见图像扰动防御鲁棒。

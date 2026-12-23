@@ -13,13 +13,17 @@ tags:
   - "关系注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.06377](https://arxiv.org/abs/2510.06377)  
 **代码**: [snap-stanford/relational-transformer](https://github.com/snap-stanford/relational-transformer)  
 **领域**: 关系数据建模 / 基础模型  
-**关键词**: 关系数据库, 零样本学习, Transformer, 基础模型, 关系注意力
+**关键词**: 关系数据库, 零样本学习, Transformer, 基础模型, 关系注意力  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/](https://papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/)  
 
 ## 一句话总结
 提出 Relational Transformer (RT) 架构，通过 task table prompting、cell tokenization 和 Relational Attention 机制，在多个关系数据库上预训练后可零样本迁移到未见过的数据集和任务，22M 参数模型零样本 AUROC 达到全监督方法的 93%，远超 27B LLM 的 84%。

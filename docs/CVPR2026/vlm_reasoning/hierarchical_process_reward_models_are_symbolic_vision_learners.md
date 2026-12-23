@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Process Reward Models are Symbolic Vision Learners
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Hierarchical_Process_Reward_Models_are_Symbolic_Vision_Learners_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vi-ocean.github.io/projects/SymVAE  
 **领域**: 多模态VLM  
-**关键词**: 符号视觉、过程奖励模型、几何图解析、自监督自编码器、GRPO
+**关键词**: 符号视觉、过程奖励模型、几何图解析、自监督自编码器、GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/](https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/)  
 
 ## 一句话总结
 把"几何图理解"重新定义为一个**符号自编码**问题——编码器把图解析成点/线/形/关系的逻辑形式（latent 不再是像素向量而是符号图），可执行渲染引擎再把逻辑形式重画回原图，并用一套**分层过程奖励（SymHPR）+ 稳定化 GRPO** 来监督这条非可微管线，使 7B 模型在几何图重建上 MSE 降 98.2%、感知/推理 benchmark 上分别 +13% / +3%。

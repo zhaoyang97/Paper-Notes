@@ -13,13 +13,17 @@ tags:
   - "edge deployment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Resource-Constrained Training of Transformers via Subspace Optimization
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.09160](https://arxiv.org/abs/2510.09160)  
 **代码**: [https://github.com/Le-TrungNguyen/ICLR2026-WASI.git](https://github.com/Le-TrungNguyen/ICLR2026-WASI.git)  
 **领域**: AI安全  
-**关键词**: subspace optimization, transformer compression, SVD, activation compression, edge deployment
+**关键词**: subspace optimization, transformer compression, SVD, activation compression, edge deployment  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/](https://papernotes.org/ICLR2026/llm_efficiency/efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/)  
 
 ## 一句话总结
 

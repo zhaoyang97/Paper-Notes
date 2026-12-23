@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientNav: Towards On-Device Object-Goal Navigation with Navigation Map Caching and Retrieval
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18546](https://arxiv.org/abs/2510.18546)  
 **代码**: [GitHub](https://github.com/PKU-SEC-Lab/EfficientNav)  
 **领域**: 机器人 / 导航 / 端侧部署  
-**关键词**: object-goal navigation, on-device LLM, KV cache优化, zero-shot导航, 边缘部署
+**关键词**: object-goal navigation, on-device LLM, KV cache优化, zero-shot导航, 边缘部署  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/](https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/)  
 
 ## 一句话总结
 通过离散内存缓存（KV cache分组独立计算+选择性加载）、注意力驱动聚类（LLM浅层attention指导分组）和语义感知检索（CLIP+背包问题适配不同内存预算），首次在Jetson Orin上用LLaMA-3.2-11b实现零样本ObjNav，比GPT-4基线提升11.1% SR且实时延迟降低6.7×。

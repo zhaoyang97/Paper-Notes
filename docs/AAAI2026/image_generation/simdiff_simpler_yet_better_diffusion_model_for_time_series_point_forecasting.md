@@ -14,6 +14,9 @@ tags:
   - "端到端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimDiff: Simpler Yet Better Diffusion Model for Time Series Point Forecasting
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [有](https://github.com/Dear-Sloth/SimDiff)  
 **领域**: 扩散模型 / 时间序列预测 / 点预测  
 **关键词**: 时间序列预测, 扩散模型, Transformer, Normalization Independence, Median-of-Means, 端到端  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/](https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/)  
 
 ## 一句话总结
 

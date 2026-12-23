@@ -13,13 +13,17 @@ tags:
   - "闭环驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Scene Understanding for Vision Language Models via MetaVQA
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.09167](https://arxiv.org/abs/2501.09167)  
 **代码**: [https://metadriverse.github.io/metavqa](https://metadriverse.github.io/metavqa)  
 **领域**: 多模态VLM  
-**关键词**: 具身场景理解、VQA基准、Set-of-Mark、仿真到真实迁移、闭环驾驶
+**关键词**: 具身场景理解、VQA基准、Set-of-Mark、仿真到真实迁移、闭环驾驶  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/](https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/)  
 
 ## 一句话总结
 构建了一个基于 Set-of-Mark 标注和场景图的大规模 VQA 基准（430 万问题），系统评估 VLM 的空间推理和具身理解能力，发现在 MetaVQA 上微调可显著提升空间推理（+28 点），且训练于仿真数据的能力可零样本迁移到真实场景和未见过的闭环驾驶任务。

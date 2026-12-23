@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Efficient Long-Term Interest Sketching and Internalized Reasoning for LLM-based Recommendation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NVrXCKaEjM](https://openreview.net/forum?id=NVrXCKaEjM)  
 **代码**: https://github.com/TommyDzh/SIREN  
 **领域**: 推荐系统 / LLM推理  
-**关键词**: LLM推荐, 评分预测, 长期兴趣压缩, 推理内化, GRPO
+**关键词**: LLM推荐, 评分预测, 长期兴趣压缩, 推理内化, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/](https://papernotes.org/ICLR2026/recommender/token-efficient_long-term_interest_sketching_and_internalized_reasoning_for_llm-/)  
 
 ## 一句话总结
 本文提出 SIREN，用「长期兴趣草图」把动辄上百条的用户历史压成一小串「喜欢/不喜欢的语义主题」喂给 LLM，再用「两阶段训练」先 RL 学会显式 CoT 推理、后把推理通过隐状态对齐内化进参数，从而在 answer-only 解码下保住 CoT 精度，输入 token 降 48.7%、推理延迟比 CoT 低 100×。

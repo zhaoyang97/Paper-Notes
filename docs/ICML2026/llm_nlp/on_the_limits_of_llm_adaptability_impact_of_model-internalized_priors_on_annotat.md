@@ -13,13 +13,17 @@ tags:
   - "置信度校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation
 
 **会议**: ICML 2026 Oral Spotlight  
 **arXiv**: [2606.00467](https://arxiv.org/abs/2606.00467)  
 **代码**: 待确认  
 **领域**: 社会计算 / LLM 可靠性  
-**关键词**: LLM 标注, 模型内化先验, 决策粘性, 提示词可操纵性, 置信度校准
+**关键词**: LLM 标注, 模型内化先验, 决策粘性, 提示词可操纵性, 置信度校准  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/](https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/)  
 
 ## 一句话总结
 通过对毒性检测的大规模实验（9 模型 × 5 数据集），论文发现 LLM 标注性能主要由**定义对齐**而非文本记忆决定；模型内化的先验使得绝大多数零样本错误对提示词纠正"有韧性"——即使明确提供定义和示例，**三分之二的错误**仍无法被修正（救援率仅 34.8%），且置信度无法用于检测定义错误。

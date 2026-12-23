@@ -13,13 +13,17 @@ tags:
   - "Ratio Cut"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Optimization on Relaxed Indicator Matrix Manifold
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ERJd7dMN6U](https://openreview.net/forum?id=ERJd7dMN6U)  
 **代码**: 见论文 Appendix H  
 **领域**: 优化理论 / 流形优化 / 聚类  
-**关键词**: 指示矩阵, 黎曼优化, 流形, 双随机矩阵, Ratio Cut
+**关键词**: 指示矩阵, 黎曼优化, 流形, 双随机矩阵, Ratio Cut  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/](https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/)  
 
 ## 一句话总结
 本文提出一种新的指示矩阵松弛——把列和约束从"等于某个固定值"放宽到"落在区间 $(l,u)$ 内"，证明这个松弛集构成一个 $(n-1)c$ 维的嵌入子流形（RIM 流形），并配套给出一整套黎曼优化工具箱，使原本在双随机流形上需 $O(n^3)$ 的梯度/Hessian 计算降到 $O(n)$，在百万级变量的图像去噪与 Ratio Cut 聚类上比双随机流形方法快 70–200 倍且结果更优。

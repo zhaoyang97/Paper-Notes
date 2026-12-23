@@ -13,6 +13,9 @@ tags:
   - "模型预测验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Schema: Discovering Unknown Environments via Agentic Program Induction
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=3IWnGo30Hq](https://openreview.net/forum?id=3IWnGo30Hq)  
 **论文**: [Project Page](https://schema-harness.github.io/)  
 **领域**: LLM Agent  
-**关键词**: 交互式程序归纳, 智能体框架, 可执行世界模型, 未知环境探索, 模型预测验证
+**关键词**: 交互式程序归纳, 智能体框架, 可执行世界模型, 未知环境探索, 模型预测验证  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/](https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/)  
 
 ## 一句话总结
 本文提出基于交互式程序归纳（Interactive Program Induction）的智能体框架 Schema，让冻结的大语言模型在持久化工作区中将未知环境机制编码为可执行程序，并通过全历史回测认证、程序内搜索规划与逐步行前验证的闭环，在 ARC-AGI-3、DiG-bench 与 MazeBench 上达到人类水平的环境机制发现与长程探索能力。

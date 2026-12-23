@@ -12,13 +12,17 @@ tags:
   - "重参数化采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negative Binomial Variational Autoencoders for Overdispersed Latent Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Negative_Binomial_Variational_Autoencoders_for_Overdispersed_Latent_Modeling_CVPR_2026_paper.html)  
 **代码**: https://github.com/co234/NegBio-VAE  
 **领域**: 概率生成建模 / VAE  
-**关键词**: 负二项分布、离散隐变量、过离散、VAE、重参数化采样
+**关键词**: 负二项分布、离散隐变量、过离散、VAE、重参数化采样  
+**网页版**: [https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/](https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/)  
 
 ## 一句话总结
 把 VAE 的离散脉冲隐变量从泊松分布换成负二项分布，引入一个色散参数让方差能超过均值，从而刻画真实神经脉冲的"过离散"，并配套设计了可训练的 KL 估计与重参数化采样，在四个数据集上把重建和生成质量同时拉到优于单层 VAE 基线。

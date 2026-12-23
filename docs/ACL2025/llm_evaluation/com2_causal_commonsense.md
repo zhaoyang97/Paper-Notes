@@ -14,6 +14,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Com2: A Causal-Guided Benchmark for Exploring Complex Commonsense Reasoning in Large Language Models
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/HIT-SCIR/Com2)  
 **领域**: LLM Evaluation / Commonsense Reasoning  
 **关键词**: 复杂常识推理, 因果图, 因果理论, 干预, 反事实, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/](https://papernotes.org/ACL2025/llm_evaluation/com2_causal_commonsense/)  
 
 ## 一句话总结
 

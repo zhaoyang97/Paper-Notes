@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowTable: Unlocking Creative Table Visualization with Collaborative Reflection and Refinement
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.13303](https://arxiv.org/abs/2512.13303)  
 **代码**: [https://lntzm.github.io/showtable-page/](https://lntzm.github.io/showtable-page/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 表格可视化, 自纠错, MLLM推理, 扩散模型, 强化学习
+**关键词**: 表格可视化, 自纠错, MLLM推理, 扩散模型, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/](https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/)  
 
 ## 一句话总结
 ShowTable 提出了"创意表格可视化"这一新任务（将数据表格生成为信息图），并设计了一个 MLLM（推理+反思）与扩散模型（生成+精修）协同的渐进式自纠错 pipeline，通过针对性训练的重写模块和用 RL 优化的精修模块，在自建的 TableVisBench 基准上显著提升所有基线模型的可视化质量。

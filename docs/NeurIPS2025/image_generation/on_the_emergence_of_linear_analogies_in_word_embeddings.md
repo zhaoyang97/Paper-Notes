@@ -13,13 +13,17 @@ tags:
   - "语义属性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Emergence of Linear Analogies in Word Embeddings
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18651](https://arxiv.org/abs/2505.18651)  
 **代码**: [GitHub](https://github.com/DJKorchinski/linear-analogies-word-embedding-reproduction)  
 **领域**: 表示学习 / NLP理论  
-**关键词**: 词嵌入, 线性类比, Word2Vec, PMI矩阵, 语义属性
+**关键词**: 词嵌入, 线性类比, Word2Vec, PMI矩阵, 语义属性  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/](https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/)  
 
 ## 一句话总结
 

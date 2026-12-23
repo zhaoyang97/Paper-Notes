@@ -13,13 +13,17 @@ tags:
   - "信息检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentFold: Long-Horizon Web Agents with Proactive Context Folding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuZoTgsUws](https://openreview.net/forum?id=IuZoTgsUws)  
 **代码**: https://github.com/Alibaba-NLP/DeepResearch （模型 AgentFold-30B-A3B-Preview）  
 **领域**: LLM Agent / Web Agent  
-**关键词**: 上下文折叠, 长程任务, web agent, 认知工作区, 信息检索
+**关键词**: 上下文折叠, 长程任务, web agent, 认知工作区, 信息检索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/](https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/)  
 
 ## 一句话总结
 AgentFold 把 web agent 的上下文当作可主动雕刻的"认知工作区"，每一步在推理时额外输出一个"折叠指令"，对历史轨迹做细粒度凝练或多步深度合并，使 100 轮交互后上下文仅约 7k token；仅 30B 激活 3B 的模型就在 BrowseComp 上拿到 36.2%，超过 671B 的 DeepSeek-V3.1 和 OpenAI o4-mini。

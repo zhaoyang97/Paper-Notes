@@ -13,13 +13,17 @@ tags:
   - "多样性度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Static Benchmarks: Synthesizing Harmful Content via Persona-based Simulation for Robust Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17020](https://arxiv.org/abs/2604.17020)  
 **代码**: https://github.com/huijelee/synthesizing_harmful_content (有)  
 **领域**: LLM 安全评测 / 有害内容检测  
-**关键词**: persona 模拟, 有害内容合成, 安全分类器评测, Reddit 数据, 多样性度量
+**关键词**: persona 模拟, 有害内容合成, 安全分类器评测, Reddit 数据, 多样性度量  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/](https://papernotes.org/ACL2026/llm_evaluation/beyond_static_benchmarks_synthesizing_harmful_content_via_persona-based_simulati/)  
 
 ## 一句话总结
 作者用"二维 persona"（内在身份 + 外在策略）驱动 LLM agent 在真实 Reddit 帖子上扮演用户写有害评论，合成出比传统静态 benchmark 更难、更多样、覆盖更广的有害内容评测集，对四类主流安全分类器的准确率打到 13–31%（vs. 静态集 60–94%），暴露了现有 benchmark 已被"刷穿"的事实。

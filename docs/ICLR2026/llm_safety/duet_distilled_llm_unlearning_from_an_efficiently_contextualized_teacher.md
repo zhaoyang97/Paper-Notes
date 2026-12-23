@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUET: Distilled LLM Unlearning from an Efficiently Contextualized Teacher
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xa6QRrXrKX](https://openreview.net/forum?id=Xa6QRrXrKX)  
 **代码**: 待确认  
 **领域**: LLM安全 / 知识遗忘（Unlearning）  
-**关键词**: LLM Unlearning, 知识蒸馏, 上下文遗忘, Top-K Logit, 鲁棒性
+**关键词**: LLM Unlearning, 知识蒸馏, 上下文遗忘, Top-K Logit, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/](https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/)  
 
 ## 一句话总结
 DUET 把一个"被遗忘提示词引导"的教师模型所产生的 Top-K logit 偏移蒸馏进学生模型参数里，用一个统一目标同时完成遗忘与保留，从而既有训练式遗忘的鲁棒性、又有上下文遗忘的精准与高效，且只需查询（不需要被遗忘答案）就能用比 SOTA 少几个数量级的数据完成遗忘。

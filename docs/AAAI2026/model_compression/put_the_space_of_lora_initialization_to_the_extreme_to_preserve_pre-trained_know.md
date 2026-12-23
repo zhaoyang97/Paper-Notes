@@ -13,13 +13,17 @@ tags:
   - "activation-aware initialization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Put the Space of LoRA Initialization to the Extreme to Preserve Pre-trained Knowledge
 
 **会议**: AAAI2026  
 **arXiv**: [2503.02659](https://arxiv.org/abs/2503.02659)  
 **代码**: [HungerPWAY/LoRA-Null](https://github.com/HungerPWAY/LoRA-Null)  
 **领域**: 模型压缩  
-**关键词**: LoRA, catastrophic forgetting, knowledge preservation, null space, activation-aware initialization
+**关键词**: LoRA, catastrophic forgetting, knowledge preservation, null space, activation-aware initialization  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/](https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/)  
 
 ## 一句话总结
 提出 LoRA-Null，将 LoRA 初始化在预训练知识 input activation 的 null space 中（而非权重的 null space），从信息论角度论证 activation 的 effective rank 远小于权重，因此其 null space 包含更少预训练知识信息，显著减轻微调时的灾难性遗忘。

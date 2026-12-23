@@ -13,13 +13,17 @@ tags:
   - "自回归模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Discriminative Optimization: Your Likelihood-Based Visual Generative Model is also a GAN Discriminator
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2503.01103](https://arxiv.org/abs/2503.01103)  
 **代码**: [https://research.nvidia.com/labs/dir/ddo/](https://research.nvidia.com/labs/dir/ddo/)  
 **领域**: Image Generation  
-**关键词**: 生成模型微调, GAN判别器, 似然比参数化, 扩散模型, 自回归模型
+**关键词**: 生成模型微调, GAN判别器, 似然比参数化, 扩散模型, 自回归模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/](https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/)  
 
 ## 一句话总结
 DDO 提出将似然模型本身参数化为 GAN 判别器（通过似然比），无需额外判别器网络即可用 GAN 目标微调预训练的扩散/自回归模型，在 CIFAR-10 和 ImageNet 上大幅刷新 FID 记录（EDM: 1.97→1.38, EDM2-S: 1.58→0.97）。

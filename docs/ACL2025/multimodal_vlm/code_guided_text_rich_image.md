@@ -13,6 +13,9 @@ tags:
   - "图表文档理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://yueyang1996.github.io/cosyn](https://yueyang1996.github.io/cosyn)  
 **领域**: 多模态VLM  
 **关键词**: 合成数据, 代码引导, 文本丰富图像, VLM指令微调, 图表文档理解  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/](https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/)  
 
 ## 一句话总结
 提出CoSyn框架，利用纯文本LLM的代码生成能力自动创建40万张文本丰富图像（图表、文档、图表等）+270万条指令微调数据，训练的7B VLM在7个基准上达到SOTA，超越GPT-4V和Gemini 1.5 Flash。

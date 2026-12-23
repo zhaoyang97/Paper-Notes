@@ -13,6 +13,9 @@ tags:
   - "端到端联合框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blur-Robust Detection via Feature Restoration: An End-to-End Framework for Prior-Guided Infrared UAV Target Detection
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [IVPLaboratory/JFD3](https://github.com/IVPLaboratory/JFD3)  
 **领域**: 图像复原  
 **关键词**: 运动模糊, 红外无人机目标检测, 特征域去模糊, 频率结构引导, 端到端联合框架  
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/](https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/)  
 
 ## 一句话总结
 提出 JFD3 端到端双分支框架，在特征域而非图像域进行去模糊，并利用频率结构先验引导检测网络，实现运动模糊条件下红外无人机目标的高精度实时检测。

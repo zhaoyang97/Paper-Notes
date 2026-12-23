@@ -12,13 +12,17 @@ tags:
   - "神经符号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretability in Deep Time Series Models Demands Semantic Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02239](https://arxiv.org/abs/2602.02239)  
 **代码**: 待确认  
 **领域**: 时间序列 / 可解释性  
-**关键词**: 语义对齐, 可解释性, 时间序列, 概念瓶颈, 神经符号
+**关键词**: 语义对齐, 可解释性, 时间序列, 概念瓶颈, 神经符号  
+**网页版**: [https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/](https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/)  
 
 ## 一句话总结
 本文是一篇**位置论文**——提出深度时间序列模型应该强制**语义对齐**：让模型的内部变量和机制对应领域专家的推理方式而非仅解释内部计算；核心创新是针对时间演化定义了语义对齐的持久性约束（这是时间序列特有问题）。

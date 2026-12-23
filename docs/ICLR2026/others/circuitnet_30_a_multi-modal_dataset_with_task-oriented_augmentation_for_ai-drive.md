@@ -14,6 +14,9 @@ tags:
   - "跨阶段表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CircuitNet 3.0: A Multi-Modal Dataset with Task-Oriented Augmentation for AI-Driven Circuit Design
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/sklp-eda-lab/iclr-circuitnet_3.0](https://github.com/sklp-eda-lab/iclr-circuitnet_3.0)  
 **领域**: AI for EDA / 数据集与基准  
 **关键词**: 芯片设计, EDA, 多模态数据集, 时序预测, 功耗预测, AST 数据增强, 跨阶段表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/](https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/)  
 
 ## 一句话总结
 把 8,659 个验证过的开源 RTL 设计，通过 Verilog 语法树变异 + 面向任务的筛选扩增成 15,863 个跨阶段（RTL/网表/版图）多模态实例，构成首个大规模公开的 AI4EDA 时序/功耗预测基准 CircuitNet 3.0。

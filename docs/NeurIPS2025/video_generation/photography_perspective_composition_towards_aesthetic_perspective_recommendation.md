@@ -12,13 +12,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Photography Perspective Composition: Towards Aesthetic Perspective Recommendation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20655](https://arxiv.org/abs/2505.20655)  
 **代码**: [项目页面](https://vivocameraresearch.github.io/ppc)  
 **领域**: 视频生成  
-**关键词**: 摄影构图, 透视变换, 视频生成, 美学评估, RLHF
+**关键词**: 摄影构图, 透视变换, 视频生成, 美学评估, RLHF  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/](https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/)  
 
 ## 一句话总结
 

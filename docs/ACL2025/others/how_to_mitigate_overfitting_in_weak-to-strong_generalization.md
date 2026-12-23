@@ -12,13 +12,17 @@ tags:
   - "自一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Mitigate Overfitting in Weak-to-Strong Generalization?
 
 **会议**: ACL 2025  
 **arXiv**: [2503.04249](https://arxiv.org/abs/2503.04249)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 弱到强泛化, 超级对齐, overfitting, data filtering, 自一致性
+**关键词**: 弱到强泛化, 超级对齐, overfitting, data filtering, 自一致性  
+**网页版**: [https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/](https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/)  
 
 ## 一句话总结
 提出两阶段训练框架解决弱到强泛化中的过拟合问题：第一阶段通过基于不确定性的过滤提高弱监督信号质量，第二阶段用已微调的强模型为被丢弃的难题重新生成答案以恢复问题质量，在 GSM8k 和 MATH 上将 PGR 从 7.19% 提升到 120.50%。

@@ -13,6 +13,9 @@ tags:
   - "多语言代码基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving
 
 **会议**: ICLR 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/) / [HuggingFace Dataset](https://huggingface.co/)  
 **领域**: LLM效率  
 **关键词**: 对抗性评测, CI流水线, Submitter-Reviewer, 检索增强代码生成(RACG), 多语言代码基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/](https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/)  
 
 ## 一句话总结
 提出SwingArena对抗性评测框架，让两个LLM在真实GitHub issue上交替扮演补丁提交者和测试审查者，通过仓库原生CI流水线（编译/lint/回归测试）端到端验证，在C++/Python/Rust/Go四语言400个实例上揭示了模型在"激进补丁生成"与"防御性质量保证"间的行为分化。

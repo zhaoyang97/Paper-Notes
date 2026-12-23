@@ -13,13 +13,17 @@ tags:
   - "自我改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM Reasoning via Unsupervised Post-Training
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22453](https://arxiv.org/abs/2505.22453)  
 **代码**: [https://github.com/waltonfuture/MM-UPT](https://github.com/waltonfuture/MM-UPT)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 无监督后训练, 多模态推理, GRPO, 多数投票, 自我改进
+**关键词**: 无监督后训练, 多模态推理, GRPO, 多数投票, 自我改进  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/](https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/)  
 
 ## 一句话总结
 提出 MM-UPT 框架，在 SFT 和 RL 之后引入第三阶段"无监督后训练"，通过多数投票作为伪奖励信号结合 GRPO 实现 MLLM 的自我改进，在 MathVista 上将 Qwen2.5-VL-7B 从 66.3% 提升至 72.9%。

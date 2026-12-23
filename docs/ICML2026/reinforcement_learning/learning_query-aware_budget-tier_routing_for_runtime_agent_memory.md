@@ -13,6 +13,9 @@ tags:
   - "performance-cost trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ViktorAxelsen/BudgetMem  
 **领域**: LLM Agent / 长期记忆 / 推理时算力调度  
 **关键词**: agent memory, runtime extraction, budget-tier routing, RL router, performance-cost trade-off  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/](https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/)  
 
 ## 一句话总结
 BudgetMem 把"运行时智能体记忆抽取"重新组织成"过滤 → 实体/时间/主题并行 → 摘要"的模块化流水线，给每个模块挂上 LOW/MID/HIGH 三档预算接口，并用 PPO 训练一个共享的轻量路由器在 query 到来时为每个模块挑档位，从而在 LoCoMo、LongMemEval、HotpotQA 上同时改善了 F1/Judge 和单 query 平均成本。

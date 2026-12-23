@@ -14,6 +14,9 @@ tags:
   - "RAGTruth"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason for Hallucination Span Detection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 幻觉检测 / 强化学习  
 **关键词**: 幻觉跨度检测, 强化学习, GRPO, 推理, span-F1, RAGTruth  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/](https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/)  
 
 ## 一句话总结
 本文提出 RL4HS：用强化学习（基于 span-F1 奖励的 GRPO）训练一个会"先推理后定位"的 7B/14B 模型来精确检测幻觉跨度，并设计 Class-Aware Policy Optimization (CAPO) 修正奖励对"无幻觉"类的系统性偏置，在 RAGTruth 上超越 SFT、专有大推理模型（GPT-5、o3）。

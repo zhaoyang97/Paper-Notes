@@ -13,13 +13,17 @@ tags:
   - "上下文知识整合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowShiftQA: How Robust are RAG Systems when Textbook Knowledge Shifts in K-12 Education?
 
 **会议**: ACL 2025  
 **arXiv**: [2412.08985](https://arxiv.org/abs/2412.08985)  
 **代码**: [GitHub](https://github.com/HKUST-KnowComp/KnowShiftQA)  
 **领域**: 检索增强生成 / 教育问答 / 知识冲突  
-**关键词**: RAG鲁棒性, 知识偏移, K-12教育, 假设性知识更新, 上下文知识整合
+**关键词**: RAG鲁棒性, 知识偏移, K-12教育, 假设性知识更新, 上下文知识整合  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/](https://papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/)  
 
 ## 一句话总结
 

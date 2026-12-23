@@ -13,13 +13,17 @@ tags:
   - "信念估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Robust Cooperative Multi-Agent Reinforcement Learning Against Unknown Adversaries
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G3gm7QBeMc](https://openreview.net/forum?id=G3gm7QBeMc)  
 **代码**: https://github.com/kiarashkaz/BATPAL  
 **领域**: 强化学习 / 多智能体 / 鲁棒性  
-**关键词**: 协作多智能体RL, 对抗鲁棒, 贝叶斯博弈, 完美贝叶斯均衡, 信念估计
+**关键词**: 协作多智能体RL, 对抗鲁棒, 贝叶斯博弈, 完美贝叶斯均衡, 信念估计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/)  
 
 ## 一句话总结
 针对协作多智能体强化学习（c-MARL）部署时可能遇到「目标未知」的对手，本文不再只学一条最坏情况下的 max–min 策略，而是按对手「破坏严重程度」把无穷多种对抗策略离散成有限个类型，对每类各学一个代表性最坏对手，再用带信念网络的同时梯度更新训出一条能随对手行为自适应的鲁棒策略 BATPAL，在四个基准上面对各种已见/未见攻击都稳定优于现有 SOTA。

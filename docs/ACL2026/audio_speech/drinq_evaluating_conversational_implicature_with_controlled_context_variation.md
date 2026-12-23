@@ -13,13 +13,17 @@ tags:
   - "LLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRInQ: Evaluating Conversational Implicature with Controlled Context Variation
 
 **会议**: ACL 2026  
 **arXiv**: [2605.24267](https://arxiv.org/abs/2605.24267)  
 **代码**: https://github.com/hjarai/drinq  
 **领域**: 语用推理 / LLM 评测  
-**关键词**: 会话含义、语用推理、上下文控制、speech acts、LLM 评测
+**关键词**: 会话含义、语用推理、上下文控制、speech acts、LLM 评测  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/](https://papernotes.org/ACL2026/audio_speech/drinq_evaluating_conversational_implicature_with_controlled_context_variation/)  
 
 ## 一句话总结
 DRInQ 用固定问题表面形式、系统变化上下文的方式构建会话含义评测集，发现 LLM 能生成看似合理的语用场景，却常在推理时过度解读上下文、低于人类判断一致性。

@@ -13,13 +13,17 @@ tags:
   - "目标/非目标攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R$^2$TUA: Reconstruction-residual Based Targeted and Untargeted Attack Against Text-Image Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_R2TUA_Reconstruction-residual_Based_Targeted_and_Untargeted_Attack_Against_Text-Image_Person_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 文本-图像行人重识别, 对抗攻击, 多模态融合, 重建残差, 目标/非目标攻击
+**关键词**: 文本-图像行人重识别, 对抗攻击, 多模态融合, 重建残差, 目标/非目标攻击  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/](https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/)  
 
 ## 一句话总结
 R²TUA 是首个针对「文本-图像行人重识别」(TI-ReID) 的多模态对抗攻击：给定一张图和一句对抗文本提示，它先用渐进式多模态融合把对抗身份属性注入图像、再「重建-残差」式提取出几乎不可见的扰动，既能让原图无法被真实描述检索到（非目标），又能误导检索指向对抗身份（目标），在三个数据集、三个模型上全面超过所有可迁移的现有攻击。

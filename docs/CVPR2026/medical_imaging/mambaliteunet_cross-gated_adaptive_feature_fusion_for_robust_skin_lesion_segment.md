@@ -13,13 +13,17 @@ tags:
   - "自适应特征融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.20286](https://arxiv.org/abs/2604.20286)  
 **代码**: https://github.com/maklachur/MambaLiteUNet (有)  
 **领域**: 医学图像  
-**关键词**: 皮肤病灶分割, Vision Mamba, 轻量化 U-Net, 跨门控注意力, 自适应特征融合
+**关键词**: 皮肤病灶分割, Vision Mamba, 轻量化 U-Net, 跨门控注意力, 自适应特征融合  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/](https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/)  
 
 ## 一句话总结
 把 Vision Mamba 状态空间建模塞进一个仅 0.494M 参数的轻量 U-Net，再用三个模块（多分支自适应 Mamba 融合 AMF、局部-全局特征混合 LGFM、跨门控注意力 CGA）分别强化多尺度融合、局部纹理与全局上下文交互、以及跳连精炼，在 ISIC2017/2018、HAM10000、PH2 四个皮肤病灶分割基准上取得平均 87.12% IoU / 93.09% Dice，超过一众 SOTA，且参数比 U-Net 少 93.6%、GFLOPs 少 97.6%。

@@ -13,13 +13,17 @@ tags:
   - "上下文元数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Aware Auto White Balance in Mobile Photography
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.05623](https://arxiv.org/abs/2504.05623)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 自动白平衡, 光照估计, 轻量化模型, 移动摄影, 上下文元数据
+**关键词**: 自动白平衡, 光照估计, 轻量化模型, 移动摄影, 上下文元数据  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/](https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/)  
 
 ## 一句话总结
 本文提出一种利用手机上下文元数据（时间戳和地理位置）辅助图像颜色信息的轻量化光照估计方法（约 5K 参数），在自建 3224 张智能手机数据集上达到或超过大模型性能，且可在旗舰手机 DSP 上 0.25ms 内完成推理。

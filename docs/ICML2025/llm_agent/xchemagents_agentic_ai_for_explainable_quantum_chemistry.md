@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xChemAgents: Agentic AI for Explainable Quantum Chemistry
 
 **会议**: ICML2025  
 **arXiv**: [2505.20574](https://arxiv.org/abs/2505.20574)  
 **代码**: [GitHub - xChemAgents](https://github.com/KurbanIntelligenceLab/xChemAgents)  
 **领域**: LLM Agent  
-**关键词**: 多Agent协作, 量子化学, 可解释性, 分子描述符选择, GNN
+**关键词**: 多Agent协作, 量子化学, 可解释性, 分子描述符选择, GNN  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/](https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/)  
 
 ## 一句话总结
 xChemAgents 提出了一个 Selector-Validator 双 Agent 协作框架，将物理感知的推理注入多模态分子性质预测中：Selector Agent 自适应选择稀疏加权描述符子集并给出自然语言解释，Validator Agent 通过量纲一致性和标度律检验迭代验证，在 QM9 基准上实现最高 22% 的 MAE 降低。

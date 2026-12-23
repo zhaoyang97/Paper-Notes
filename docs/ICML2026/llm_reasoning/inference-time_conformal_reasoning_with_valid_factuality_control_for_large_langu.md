@@ -13,13 +13,17 @@ tags:
   - "覆盖保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.08831](https://arxiv.org/abs/2606.08831)  
 **代码**: https://github.com/tinattw/ITCR  
 **领域**: LLM推理 / 不确定性量化 / 保形预测  
-**关键词**: 保形预测, 推理图, 事实性控制, 推理时干预, 覆盖保证
+**关键词**: 保形预测, 推理图, 事实性控制, 推理时干预, 覆盖保证  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/](https://papernotes.org/ICML2026/llm_reasoning/inference-time_conformal_reasoning_with_valid_factuality_control_for_large_langu/)  
 
 ## 一句话总结
 ITCR 把保形预测（conformal prediction）从"生成完再剪枝"的事后做法，改造成"边生成边判停"的推理时机制：它在 LLM 的推理图上学一个图级事实性不确定度函数，并构造一个随子图扩张单调递增的非一致性分数，一旦越过校准好的阈值就立刻停止扩张，从而对"输出里没有错误步骤（no-false）"或"输出包含所有正确步骤（no-miss）"给出 $1-\alpha$ 的有效覆盖保证，下游推理准确率平均提升 18.77%。

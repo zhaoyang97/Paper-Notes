@@ -14,6 +14,9 @@ tags:
   - "GPU 并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Submodular Maximization for Sums of Concave over Modular Functions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/lvymath1/Efficient-Submodular-Maximization](https://github.com/lvymath1/Efficient-Submodular-Maximization)  
 **领域**: optimization  
 **关键词**: 子模最大化, SCM, 凹扩展, 加速投影梯度, 随机舍入, GPU 并行  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/](https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/)  
 
 ## 一句话总结
 针对「凹函数复合模函数之和」(SCM) 这一子模函数子类，本文用「凹扩展 + 加速近似投影梯度上升 (AAPGA) + 随机舍入」三件套，把基数/背包/划分拟阵约束下的查询复杂度从 PGA 的 $O(n^2\varepsilon^{-2})$ 降到 $O(n^{1/2}\varepsilon^{-1/2}(T_1+T_2))$，实测最高加速 32.3 倍。

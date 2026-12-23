@@ -13,13 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-GRAND: A Million-Scale Dataset for 3D-LLMs with Better Grounding and Less Hallucination
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.05132](https://arxiv.org/abs/2406.05132)  
 **代码**: [https://3d-grand.github.io/](https://3d-grand.github.io/)  
 **领域**: 幻觉检测  
-**关键词**: 3D-LLM, Dense Grounding, Hallucination, 3D-POPE, sim-to-real
+**关键词**: 3D-LLM, Dense Grounding, Hallucination, 3D-POPE, sim-to-real  
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/](https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/)  
 
 ## 一句话总结
 构建了3D-GRAND——首个百万级**密集接地**的3D场景-语言数据集（40K场景、6.2M指令），并提出3D-POPE幻觉评估基准，证明密集接地的指令微调能显著提升3D-LLM的接地能力并减少幻觉，还展示了合成数据到真实场景的迁移效果。

@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xPEsxcO7F7](https://openreview.net/forum?id=xPEsxcO7F7)  
 **代码**: https://github.com/seamoke/DPH-RL (有)  
 **领域**: LLM推理 / 强化学习 / RLVR  
-**关键词**: RLVR, 多样性坍缩, f-散度, Pass@k, 灾难性遗忘
+**关键词**: RLVR, 多样性坍缩, f-散度, Pass@k, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/](https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/)  
 
 ## 一句话总结
 本文指出 RLVR 普遍采用的 reverse-KL（寻峰）正则是 Pass@k 多样性坍缩与灾难性遗忘的元凶，提出用 mass-covering 的 f-散度（forward-KL / JS）作为"复习机制"，配合数据集分区与生成函数实现，在数学与 SQL 任务上同时提升 Pass@1 和 Pass@k 并保住跨域能力。

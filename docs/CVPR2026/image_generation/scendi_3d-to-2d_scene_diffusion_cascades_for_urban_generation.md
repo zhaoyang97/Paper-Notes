@@ -13,13 +13,17 @@ tags:
   - "相机可控性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScenDi: 3D-to-2D Scene Diffusion Cascades for Urban Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_ScenDi_3D-to-2D_Scene_Diffusion_Cascades_for_Urban_Generation_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 https://xdimlab.github.io/ScenDi）  
 **领域**: 扩散模型 / 3D视觉  
-**关键词**: 城市场景生成, 3D高斯泼溅, 级联扩散, 视频扩散, 相机可控性
+**关键词**: 城市场景生成, 3D高斯泼溅, 级联扩散, 视频扩散, 相机可控性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/](https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/)  
 
 ## 一句话总结
 ScenDi 把城市场景生成拆成「3D 粗生成 → 2D 细化」的级联扩散：先用 3D 隐扩散生成带粗糙外观的 3D 高斯场景（保证相机可控），再用视频扩散模型在渲染图上补细节、画远景，从而在 Waymo / KITTI-360 上同时拿到高保真画质和精确相机轨迹。

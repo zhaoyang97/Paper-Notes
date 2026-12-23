@@ -13,6 +13,9 @@ tags:
   - "实例级场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGGT: Instance-Grounded Geometry Transformer for Semantic 3D Reconstruction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lifuguan/IGGT_official  
 **领域**: 3D表示与场景理解  
 **关键词**: 语义3D重建, 多视图实例匹配, 开放词汇分割, 3D一致性, 实例级场景理解  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/](https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/)  
 
 ## 一句话总结
 IGGT 用一个多视角 Geometry Transformer 同时预测相机、深度、点图和实例级特征，并通过 3D 一致对比学习把几何重建与实例语义绑在同一表示里，从而在语义 3D 重建、多视图实例匹配和开放词汇场景理解上取得更稳定的结果。

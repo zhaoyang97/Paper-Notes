@@ -13,13 +13,17 @@ tags:
   - "URDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_PhysX-Anything_Simulation-Ready_Physical_3D_Assets_from_Single_Image_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://physx-anything.github.io/）  
 **领域**: 3D生成与编辑  
-**关键词**: 仿真就绪3D生成、VLM、体素表示、关节物体、URDF
+**关键词**: 仿真就绪3D生成、VLM、体素表示、关节物体、URDF  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/](https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/)  
 
 ## 一句话总结
 给定一张真实场景照片，PhysX-Anything 用一个微调过的 VLM 通过多轮对话直接吐出物体的几何 + 关节结构 + 物理属性，并配套一种把几何 token 数压缩 193× 的体素表示，最终导出能直接丢进物理引擎跑的 URDF / XML 资产。

@@ -13,13 +13,17 @@ tags:
   - "量化感知蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disaggregated Quantization: Specializing LLM Prefill and Decode
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.26333](https://arxiv.org/abs/2609.26333)  
 **OpenReview**: [https://openreview.net/forum?id=pBIUl16cPA](https://openreview.net/forum?id=pBIUl16cPA)  
 **领域**: 模型压缩  
-**关键词**: 模型量化, 解耦推理, NVFP4, 权重卸载, 量化感知蒸馏
+**关键词**: 模型量化, 解耦推理, NVFP4, 权重卸载, 量化感知蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/](https://papernotes.org/ICLR2027/model_compression/disaggregated_quantization_specializing_llm_prefill_and_decode/)  
 
 ## 一句话总结
 本文提出解耦量化（Disaggregated Quantization, DQ），针对大语言模型推理中预填充（prefill）计算受限与解码（decode）访存受限的异质特性，分别对两阶段的计算格式、权重参数及存储驻留进行特化，在 1–4 bit 量化下同时显著提升精度与推理速度，并通过 SSD 流式卸载实现单卡零额外显存开销。

@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEPO: Dual-Efficiency Preference Optimization for LLM Agents
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://opencausalab.github.io/DEPO](https://opencausalab.github.io/DEPO)  
 **领域**: Agent / LLM  
 **关键词**: LLM Agent 效率优化, 偏好优化, KTO, 双重效率, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/](https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/)  
 
 ## 一句话总结
 

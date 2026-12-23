@@ -14,13 +14,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POLARIS: A High-contrast Polarimetric Imaging Benchmark Dataset for Exoplanetary Disk Representation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03511](https://arxiv.org/abs/2506.03511)  
 **代码**: [Zenodo](https://zenodo.org/) (数据集+代码开源)  
 **领域**: 物理学  
-**关键词**: 高对比度成像, 系外行星, 偏振成像, 自监督学习, 扩散模型, 对比学习
+**关键词**: 高对比度成像, 系外行星, 偏振成像, 自监督学习, 扩散模型, 对比学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/](https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/)  
 
 ## 一句话总结
 构建首个系外行星偏振成像ML基准数据集POLARIS（921张VLT/SPHERE/IRDIS偏振图像+75,910张预处理曝光），提出Diff-SimCLR框架（扩散模型增强对比学习），在参考星vs目标星分类任务上达到93%准确率，仅需<10%手动标注。

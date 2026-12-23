@@ -13,13 +13,17 @@ tags:
   - "鲁棒隐写"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Message Embedding via Attention Flow-Based Steganography
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.16414](https://arxiv.org/abs/2405.16414)  
 **代码**: 待确认  
 **领域**: 图像隐写术  
-**关键词**: 消息嵌入, 归一化流, 注意力机制, QR码, 鲁棒隐写
+**关键词**: 消息嵌入, 归一化流, 注意力机制, QR码, 鲁棒隐写  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/](https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/)  
 
 ## 一句话总结
 

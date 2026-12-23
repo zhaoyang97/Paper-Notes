@@ -13,13 +13,17 @@ tags:
   - "rank-one 局限"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Task Vectors in In-Context Learning: Emergence, Functionality, and Limitations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CLBVilFk7N](https://openreview.net/forum?id=CLBVilFk7N)  
 **代码**: https://github.com/Yuxin-Dong/ICL-TaskVector  
 **领域**: 可解释性 / 上下文学习机理  
-**关键词**: 任务向量, 上下文学习, 线性注意力, 损失景观, rank-one 局限
+**关键词**: 任务向量, 上下文学习, 线性注意力, 损失景观, rank-one 局限  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/](https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/)  
 
 ## 一句话总结
 本文提出「任务向量即代表性示例（Task Vectors as Representative Demonstrations）」猜想——注入的任务向量本质上是把多条上下文示例蒸馏成的**单条代表性示例**；并用线性注意力模型的临界点分析证明任务向量会在三元组（triplet）提示训练中自然涌现，同时预测并实证了它「只能表达 rank-one 映射、解不了双射任务」的根本局限，最后据此提出多向量注入的增强方法。

@@ -14,6 +14,9 @@ tags:
   - "功能预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Greater than the Sum of Its Parts: Building Substructure into Protein Encoding Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/rcalef/magneton](https://github.com/rcalef/magneton)  
 **领域**: 计算生物学 / 蛋白质表示学习  
 **关键词**: 蛋白质表示学习, 子结构, 监督微调, ESM, 结构域, 功能预测  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/](https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/)  
 
 ## 一句话总结
 本文提出 **Magneton** 环境（含 53 万蛋白、170 万子结构标注的数据集、训练框架与 13 项基准任务）和 **substructure-tuning** 这一模型无关的监督微调方法，把"蛋白由进化保守的重复子结构（domain、active site 等）组装而成"这一生物学先验显式注入预训练蛋白编码器，在不依赖全局结构输入的情况下系统性提升功能相关任务表现。

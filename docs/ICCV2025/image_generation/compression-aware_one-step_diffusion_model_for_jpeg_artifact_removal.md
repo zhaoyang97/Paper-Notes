@@ -13,13 +13,17 @@ tags:
   - "图像复原"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compression-Aware One-Step Diffusion Model for JPEG Artifact Removal
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.09873](https://arxiv.org/abs/2502.09873)  
 **代码**: [github.com/jp-guo/CODiff](https://github.com/jp-guo/CODiff)  
 **领域**: 图像生成/图像复原  
-**关键词**: JPEG伪影去除, 单步扩散模型, 压缩先验, 双重学习, 图像复原
+**关键词**: JPEG伪影去除, 单步扩散模型, 压缩先验, 双重学习, 图像复原  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/](https://papernotes.org/ICCV2025/image_generation/compression-aware_one-step_diffusion_model_for_jpeg_artifact_removal/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "SFT 初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internalizing Safety Understanding in Large Reasoning Models via Verification
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08930](https://arxiv.org/abs/2605.08930)  
 **代码**: https://github.com/AlphaLab-USTC/SInternal (有)  
 **领域**: LLM 推理 / 安全对齐  
-**关键词**: 安全对齐, 推理模型, 自我验证, 越狱防御, SFT 初始化
+**关键词**: 安全对齐, 推理模型, 自我验证, 越狱防御, SFT 初始化  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/](https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/)  
 
 ## 一句话总结
 本文论证「会生成安全答案」≠「懂安全」，提出 SInternal 框架：只训练大型推理模型去 verify 自己生成答案的安全性，由此涌现的内在安全理解大幅压制 jailbreak 攻击（StrongREJECT ASR 从 41% 降到 0.6%）并成为后续 RL 的更好起点。

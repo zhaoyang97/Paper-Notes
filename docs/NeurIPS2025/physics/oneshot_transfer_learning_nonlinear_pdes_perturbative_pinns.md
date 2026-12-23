@@ -13,13 +13,17 @@ tags:
   - "闭式求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Shot Transfer Learning for Nonlinear PDEs with Perturbative PINNs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11137](https://arxiv.org/abs/2511.11137)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: PINNs, 微扰理论, 迁移学习, 偏微分方程, 闭式求解
+**关键词**: PINNs, 微扰理论, 迁移学习, 偏微分方程, 闭式求解  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/](https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/)  
 
 ## 一句话总结
 将微扰理论与 PINNs 结合，将非线性PDE分解为线性子问题序列，用 Multi-Head PINN 学习线性算子的潜空间后，对新的PDE实例可通过闭式解在0.2秒内完成迁移，达到 $10^{-3}$ 量级误差。

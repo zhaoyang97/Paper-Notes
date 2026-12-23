@@ -13,6 +13,9 @@ tags:
   - "非光滑势函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOTA: Hamiltonian Framework for Optimal Transport Advection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/nazarblch/HOTA](https://github.com/nazarblch/HOTA)  
 **领域**: 优化 / 最优传输 / 动力学生成建模  
 **关键词**: Generalized Schrödinger Bridge, Hamilton-Jacobi-Bellman, 最优传输, Kantorovich 势, 非光滑势函数  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/](https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/)  
 
 ## 一句话总结
 HOTA 把广义 Schrödinger Bridge 的对偶问题重写成「Kantorovich 势 + HJB 值函数」的联合优化，用 RL 式的 replay buffer + 目标网络 + 自适应梯度平衡稳定训练，做到无需建模中间密度、能处理非光滑势函数，同时严格保证终端分布匹配。

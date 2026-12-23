@@ -13,12 +13,16 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Text Quality Interventions Reshape Neural Scaling Laws for LLMs: Empirical Study
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZC5QBfdOw7](https://openreview.net/forum?id=ZC5QBfdOw7)  
 **领域**: LLM预训练 / Scaling Law / 数据质量  
 **关键词**: 神经缩放律, 数据质量干预, 计算最优, 去重, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/](https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/)  
 
 ## 一句话总结
 作者构建了 23 个不同数据质量干预的数据集 QualityPajama，训练了 2000+ 个模型来系统测量「过滤 / 去重 / LLM 改写」如何改变神经缩放律的全部五个参数，发现数据干预同时改变缩放律的系数和指数（不像架构改动只改系数），导致计算最优的 token/参数比可跨数量级波动，从而把缩放律分析确立为评估数据策略的原则性框架。

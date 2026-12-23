@@ -14,6 +14,9 @@ tags:
   - "世界模拟器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2606.05328](https://arxiv.org/abs/2606.05328)  
 **代码**: [https://github.com/parsa-esmati/video-diffusion-physics](https://github.com/parsa-esmati/video-diffusion-physics)  
 **领域**: 视频生成  
-**关键词**: 视频扩散模型, 物理常识理解, 逆向采样轨迹, 线性探测, 世界模拟器
+**关键词**: 视频扩散模型, 物理常识理解, 逆向采样轨迹, 线性探测, 世界模拟器  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/](https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/)  
 
 ## 一句话总结
 对给定视频近似逆向采样后，线性探测器能从冻结的视频扩散 Transformer 中读出物理合理性和部分运动初值，其中 WAN-1.3B 在 IntPhys 与 InfLevel 合并评估中的单视频分类准确率为 81.27%。

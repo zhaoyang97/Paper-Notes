@@ -13,13 +13,17 @@ tags:
   - "长期自主性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSCD：无对齐场景的视频场景变化检测
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20821](https://arxiv.org/abs/2605.20821)  
 **代码**: https://github.com/AutoCompSysLab/VSCD  
 **领域**: 视频理解 / 视频比较  
-**关键词**: 场景变化检测, 视频对齐, 多参考匹配, 多视图几何, 长期自主性
+**关键词**: 场景变化检测, 视频对齐, 多参考匹配, 多视图几何, 长期自主性  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/](https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/)  
 
 ## 一句话总结
 本文引入 VSCD 任务——通过查询中心的多参考模型，在无约束相机运动和强烈视点失配条件下，利用时间一致性、补丁级对应和置信度加权融合，逐像素检测两段不同时间记录的同一环境视频中的物体级变化。

@@ -13,6 +13,9 @@ tags:
   - "Qwen2.5-VL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-range Modeling and Processing of Multimodal Event Sequences
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/JichuLi/MM-TPP](https://github.com/JichuLi/MM-TPP)  
 **领域**: 时间序列 / 时序点过程 / 多模态事件建模  
 **关键词**: Temporal Point Process, Multimodal LLM, Long-context, Sequence Compression, Qwen2.5-VL  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/](https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/)  
 
 ## 一句话总结
 MM-TPP 把时序点过程（TPP）从"时间+类型+文本"扩展到"时间+类型+文本+图像"的全多模态生成框架，并用一种基于时间间隔相似度的自适应序列压缩，把动辄上千事件、上万 token 的长序列塞进固定上下文窗口，从而在预测精度和长文分析报告生成两方面都超过 SOTA TPP 基线。

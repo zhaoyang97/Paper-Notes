@@ -12,13 +12,17 @@ tags:
   - "分辨率外推"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # nD-RoPE: A Generalized RoPE for n-Dimensional Position Embedding
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12146](https://arxiv.org/abs/2606.12146)  
 **代码**: 待确认  
 **领域**: Transformer 架构 / 位置编码  
-**关键词**: 旋转位置编码, 各向同性, 正则单纯形, 多尺度频率, 分辨率外推
+**关键词**: 旋转位置编码, 各向同性, 正则单纯形, 多尺度频率, 分辨率外推  
+**网页版**: [https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/](https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/)  
 
 ## 一句话总结
 把 RoPE 从「逐轴拆分」改成「把位置和频率都当成完整的 n 维向量、用一次内积旋转 $e^{j\boldsymbol{\omega}^\top\mathbf{x}}$ 编码」，并用正则单纯形波矢保证各向同性，从而在图像、视频、点云上都拿到一致的精度提升和更强的分辨率/密度外推。

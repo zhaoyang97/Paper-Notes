@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROVA: Are Video Reasoning Models Ready to Go Outside?
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.10652](https://arxiv.org/abs/2603.10652)  
 **项目页**: [https://robust-video-reason.github.io/](https://robust-video-reason.github.io/)  
 **领域**: VLM推理 / 鲁棒性  
-**关键词**: 视频推理鲁棒性, 扰动鲁棒训练, 自适应课程学习, GRPO, Benchmark
+**关键词**: 视频推理鲁棒性, 扰动鲁棒训练, 自适应课程学习, GRPO, Benchmark  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/](https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/)  
 
 ## 一句话总结
 ROVA 提出了一套鲁棒视频推理训练框架，通过结构化时空扰动生成、自反思难度感知在线课程、以及基于 GRPO 的双分支对齐来提升 VLM 在真实世界扰动（天气、遮挡、光照、相机抖动）下的推理鲁棒性。同时提出 PVRBench——首个系统性注入真实扰动的具身视频推理 benchmark，覆盖 9K+ 视频和 51K+ 问答对。

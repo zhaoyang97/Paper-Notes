@@ -13,13 +13,17 @@ tags:
   - "数据选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Training Data Attribution with Representational Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18513](https://arxiv.org/abs/2505.18513)  
 **代码**: [github.com/sunnweiwei/AirRep](https://github.com/sunnweiwei/AirRep)  
 **领域**: LLM预训练  
-**关键词**: training data attribution, 表示学习, 影响函数, attention pooling, 数据选择
+**关键词**: training data attribution, 表示学习, 影响函数, attention pooling, 数据选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/)  
 
 ## 一句话总结
 

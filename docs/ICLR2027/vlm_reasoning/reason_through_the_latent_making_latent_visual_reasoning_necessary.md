@@ -13,6 +13,9 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason Through the Latent! Making Latent Visual Reasoning Necessary
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=BP4NLWzSMg](https://openreview.net/forum?id=BP4NLWzSMg)  
 **代码**: [https://github.com/dmis-lab/CVRR](https://github.com/dmis-lab/CVRR)  
 **领域**: VLM Reasoning  
-**关键词**: 潜空间视觉推理, 因果路径必要性, 循环 Transformer, 激活修补, 多模态大模型
+**关键词**: 潜空间视觉推理, 因果路径必要性, 循环 Transformer, 激活修补, 多模态大模型  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/](https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/)  
 
 ## 一句话总结
 本文提出因果视觉循环推理框架 CVRR，在预训练 VLM 的中间因果视觉读取边界处以原生多模态问题隐状态初始化循环计算、反复重读固定视觉证据，并在解码前彻底移除视觉 token 与多模态 KV 缓存，在强制潜状态成为唯一视觉路径的前提下于 V*（81.2%）、MMVP Pair（52.7%）与 BLINK（55.2%）上完整保留了预训练视觉推理能力，而现有潜空间推理方法在同等无旁路约束下全部大幅崩塌。

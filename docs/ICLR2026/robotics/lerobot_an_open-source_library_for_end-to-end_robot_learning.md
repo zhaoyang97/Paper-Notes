@@ -14,6 +14,9 @@ tags:
   - "LeRobotDataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeRobot: An Open-Source Library for End-to-End Robot Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/huggingface/lerobot](https://github.com/huggingface/lerobot)  
 **领域**: 机器人学习 / 具身智能 / 开源基础设施  
 **关键词**: robot learning, open-source library, imitation learning, VLA, asynchronous inference, LeRobotDataset  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/](https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/)  
 
 ## 一句话总结
 LeRobot 是 Hugging Face 推出的端到端机器人学习开源库，从底层电机中间件、统一多模态数据集格式、解耦异步推理栈到一系列 SOTA 策略实现一体打通，把分散、闭源、各自为政的机器人学习工具栈整合成一个可复现、低门槛的垂直集成平台。

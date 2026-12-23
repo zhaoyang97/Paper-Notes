@@ -13,6 +13,9 @@ tags:
   - "形式化定理证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeanPolish: Verified Supervision for Lean Proof Compression
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=yRmdNlDhJS](https://openreview.net/forum?id=yRmdNlDhJS)  
 **代码**: [https://github.com/paulinebourigault/leanpolish](https://github.com/paulinebourigault/leanpolish)  
 **领域**: LLM 推理  
-**关键词**: Lean 4 证明压缩, 可验证监督, 神经符号混合优化, 搜索选择偏差, 形式化定理证明
+**关键词**: Lean 4 证明压缩, 可验证监督, 神经符号混合优化, 搜索选择偏差, 形式化定理证明  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/](https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/)  
 
 ## 一句话总结
 本文提出面向 Lean 4 证明压缩的符号流水线 LeanPolish 并开源 33,402 条内核验证局部编辑与约 6 万个全菜单候选池，通过严谨的去捷径对照实验揭示了搜索生成监督中的顺序泄漏与删除捷径，并厘清了微调模型相对强符号不动点与冻结基线的真实收益边界。

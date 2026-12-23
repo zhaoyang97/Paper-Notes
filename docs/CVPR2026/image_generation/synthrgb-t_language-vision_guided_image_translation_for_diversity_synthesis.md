@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynthRGB-T: Language-Vision Guided Image Translation for Diversity Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_SynthRGB-T_Language-Vision_Guided_Image_Translation_for_Diversity_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型 / 跨模态翻译  
-**关键词**: 红外-可见光翻译, 语言-视觉引导, 扩散模型, 双向翻译, 数据合成
+**关键词**: 红外-可见光翻译, 语言-视觉引导, 扩散模型, 双向翻译, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/](https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/)  
 
 ## 一句话总结
 SynthRGB-T 把红外↔可见光图像翻译重新表述为「视觉-语言引导的去噪扩散」，用基础模型自动抠出前景语义先验、再把前景/内容/文本三路条件解耦地注入 U-Net 不同分辨率层，实现一个模型既能双向翻译又能按文本提示生成多样化结果，在 I2V 和 V2I 两个方向多个真实基准上都拿到 SOTA。

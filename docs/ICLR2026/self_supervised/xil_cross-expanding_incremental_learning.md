@@ -13,13 +13,17 @@ tags:
   - "原型分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XIL: Cross-Expanding Incremental Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [Published as a conference paper at ICLR 2026](https://openreview.net/)（⚠️ 链接以原文为准）  
 **代码**: 未提及  
 **领域**: 持续学习 / 类增量学习 / 域泛化  
-**关键词**: 类增量学习, 跨域迁移, 域专属提示, 生成式回放, 原型分类
+**关键词**: 类增量学习, 跨域迁移, 域专属提示, 生成式回放, 原型分类  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/](https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/)  
 
 ## 一句话总结
 本文提出一个全新的持续学习设定 XIL——类增量数据来自**不断变化的域**，且要求模型把新类「补」回旧域、把旧类「扩」到新域（双向域迁移 BiDoT），并给出框架 XEED：用域专属提示 + 扩散模型生成跨域迁移样本 + 演化原型分类，在强域偏移数据集上把 BiDoT 分数最高拉高 31.41%。

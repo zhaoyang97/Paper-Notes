@@ -13,6 +13,9 @@ tags:
   - "渐进式压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Multi-Mode Pruning for Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Wuzimeng/CoMP.git  
 **领域**: 模型压缩  
 **关键词**: VLM剪枝, 参数剪枝, token剪枝, 联合剪枝, 渐进式压缩  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/](https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/)  
 
 ## 一句话总结
 针对 VLM 同时存在的"参数冗余"和"token 冗余"，CoMP 设计了一套协同重要性度量（CIM，消除参数剪枝和 token 剪枝互相干扰）和一套多模式剪枝策略（MPS，每一步自适应挑当前最划算的剪枝模式），在高剪枝率下显著优于只剪参数或只剪 token 的单模式方法（NLVR2 在 0.85 剪枝率下测试精度领先 3.51%）。

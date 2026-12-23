@@ -13,13 +13,17 @@ tags:
   - "黑洞成像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-Efficient Evidence Estimation of Score-Based Priors for Model Selection
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.20549](https://arxiv.org/abs/2602.20549)  
 **代码**: —  
 **领域**: 贝叶斯推断 / 扩散模型  
-**关键词**: 模型证据, 扩散先验, 后验采样, 模型选择, 黑洞成像
+**关键词**: 模型证据, 扩散先验, 后验采样, 模型选择, 黑洞成像  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/](https://papernotes.org/ICLR2026/image_generation/sample-efficient_evidence_estimation_of_score_based_priors_for_model_selection/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "扩展情感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Emotion Transfer for Emotion Editing in Talking Face Video
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.07786](https://arxiv.org/abs/2604.07786)  
 **代码**: [https://chanhyeok-choi.github.io/C-MET/](https://chanhyeok-choi.github.io/C-MET/)  
 **领域**: 图像生成 / 说话人脸  
-**关键词**: 情感编辑, 跨模态迁移, 说话人脸生成, 情感语义向量, 扩展情感
+**关键词**: 情感编辑, 跨模态迁移, 说话人脸生成, 情感语义向量, 扩展情感  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/](https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/)  
 
 ## 一句话总结
 提出 C-MET（Cross-Modal Emotion Transfer），通过建模语音和面部表情空间之间的情感语义向量映射，首次实现了基于语音驱动的扩展情感（如讽刺、魅力）说话人脸视频生成，情感准确率超越 SOTA 14%。

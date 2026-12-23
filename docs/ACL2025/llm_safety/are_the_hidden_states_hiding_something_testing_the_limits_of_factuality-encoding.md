@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are the Hidden States Hiding Something? Testing the Limits of Factuality-Encoding Capabilities in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2505.16520](https://arxiv.org/abs/2505.16520)  
 **代码**: [https://github.com](https://github.com)  
 **领域**: LLM / 事实性分析  
-**关键词**: 事实幻觉, 隐藏状态, 真实性编码, 探针分类器, 数据集构建
+**关键词**: 事实幻觉, 隐藏状态, 真实性编码, 探针分类器, 数据集构建  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/](https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/)  
 
 ## 一句话总结
 本文挑战了"LLM隐藏状态能编码事实真假信息"这一先前结论，通过构建更真实、更具挑战性的数据集（基于困惑度的负样本采样和基于QA的LLM生成数据集），发现先前方法在更贴近实际场景的数据上泛化能力有限，为LLM事实性评估研究提供了更严格的评估基准和实践指导。

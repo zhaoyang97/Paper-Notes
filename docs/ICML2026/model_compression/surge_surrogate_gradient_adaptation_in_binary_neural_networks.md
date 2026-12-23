@@ -13,13 +13,17 @@ tags:
   - "自适应梯度缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURGE: Surrogate Gradient Adaptation in Binary Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10989](https://arxiv.org/abs/2605.10989)  
 **代码**: 暂未公开  
 **领域**: 模型压缩 / 二值神经网络 / 量化感知训练  
-**关键词**: BNN、STE、梯度失配、双路径补偿、自适应梯度缩放
+**关键词**: BNN、STE、梯度失配、双路径补偿、自适应梯度缩放  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/](https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/)  
 
 ## 一句话总结
 SURGE 给每个二值化层并联一个"全精度辅助分支"，前向输出不变但反向能从全精度分支额外回传一份"非 STE 截断"的高阶梯度，并用 AGS 按梯度范数比动态平衡两路贡献，让 BNN 在 ResNet-18/ImageNet 上做到 62.0% top-1，比 ReCU 高 1.0%、比 IR-Net 高 3.9%。

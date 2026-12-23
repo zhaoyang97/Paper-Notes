@@ -13,13 +13,17 @@ tags:
   - "分布式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetroGS: Efficient and Stable Reconstruction of Geometrically Accurate High-Fidelity Large-Scale Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_MetroGS_Efficient_and_Stable_Reconstruction_of_Geometrically_Accurate_High-Fidelity_Large-Scale_CVPR_2026_paper.html)  
 **代码**: [项目页](https://m3phist0.github.io/MetroGS)  
 **领域**: 重建与渲染  
-**关键词**: 大规模场景重建, 2D高斯泼溅, 几何重建, 外观解耦, 分布式训练
+**关键词**: 大规模场景重建, 2D高斯泼溅, 几何重建, 外观解耦, 分布式训练  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/](https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/)  
 
 ## 一句话总结
 MetroGS 以分布式 2DGS 为骨干，配合「点云稠密增强 + 渐进式单目/多视图混合几何精修 + 深度引导外观建模」三件套，在城市级大规模场景上同时拿到更高的几何精度（F1）和渲染质量（PSNR），且训练时间只要 CityGSV2 的 25% 左右。

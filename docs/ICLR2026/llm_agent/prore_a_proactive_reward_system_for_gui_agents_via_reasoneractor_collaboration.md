@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProRe: A Proactive Reward System for GUI Agents via Reasoner–Actor Collaboration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xtysskccFc](https://openreview.net/forum?id=xtysskccFc)  
 **代码**: https://github.com/V-Droid-Agent/ProRe  
 **领域**: Agent  
-**关键词**: GUI Agent, 奖励模型, 主动探测, Reasoner-Actor, 测试时扩展
+**关键词**: GUI Agent, 奖励模型, 主动探测, Reasoner-Actor, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/](https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/)  
 
 ## 一句话总结
 针对 GUI agent 难以获得可验证奖励的问题，ProRe 让一个通用推理器（reasoner）调度"状态探测任务"、再由领域专用评估 agent（actor）主动操作界面去采集关键状态，最终用 chain-of-claims 推理判定任务是否成功，把奖励准确率做到 93.7%（首个 >90% 的 GUI 奖励系统），并把策略 agent 的成功率最多提升 22.4%。

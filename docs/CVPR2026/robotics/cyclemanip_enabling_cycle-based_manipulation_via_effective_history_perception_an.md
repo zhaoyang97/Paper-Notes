@@ -13,6 +13,9 @@ tags:
   - "扩散策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CycleManip: Enabling Cycle-based Manipulation via Effective History Perception and Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://isee-laboratory.github.io/CycleManip/ （未见公开 GitHub）  
 **领域**: 机器人  
 **关键词**: 机器人操作, 周期性任务, 历史建模, 模仿学习, 扩散策略  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/](https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/)  
 
 ## 一句话总结
 针对机器人"摇瓶子三次""敲钉子八下"这类需要数清楚循环次数并准时停手的周期性操作，CycleManip 在端到端模仿学习里用「成本感知采样」高效扩展历史观测视野、用「多任务进度预测」逼模型理解周期阶段，在仿真和真机上把周期任务成功率从个位数/几十拉到 53–97%。

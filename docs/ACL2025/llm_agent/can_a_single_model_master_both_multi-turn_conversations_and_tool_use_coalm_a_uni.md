@@ -13,13 +13,17 @@ tags:
   - "任务型对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can a Single Model Master Both Multi-turn Conversations and Tool Use? CoALM: A Unified Conversational Agentic Language Model
 
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.605/)
 **代码**: 无  
 **领域**: LLM Agent / 对话系统 / 工具使用  
-**关键词**: 对话Agent, 工具调用, 多轮对话, 统一模型, 任务型对话
+**关键词**: 对话Agent, 工具调用, 多轮对话, 统一模型, 任务型对话  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/](https://papernotes.org/ACL2025/llm_agent/can_a_single_model_master_both_multi-turn_conversations_and_tool_use_coalm_a_uni/)  
 
 ## 一句话总结
 

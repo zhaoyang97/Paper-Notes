@@ -13,6 +13,9 @@ tags:
   - "proper scoring rule"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Predictive Coding Done Right for Mutual Information Estimation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习  
 **关键词**: 对比学习, 互信息估计, InfoNCE, 密度比估计, proper scoring rule  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/](https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/)  
 
 ## 一句话总结
 这篇论文从理论上戳穿了"InfoNCE 是互信息估计器"这个流传已久的误解——它其实是另一种散度（K-way JSD）的变分下界，永远逼不到 KL 散度；作者用一个加"锚类"的简单改动（InfoNCE-anchor）让 critic 直接学到无歧义的密度比，得到低偏差、低方差的即插即用 MI 估计器，并用 proper scoring rule 把 NCE / InfoNCE / f-散度一族对比目标统一进同一框架。

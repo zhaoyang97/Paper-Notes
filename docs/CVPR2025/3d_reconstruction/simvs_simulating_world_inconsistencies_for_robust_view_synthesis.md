@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimVS: Simulating World Inconsistencies for Robust View Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07696](https://arxiv.org/abs/2412.07696)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 鲁棒视角合成, 视频扩散模型, 世界不一致性模拟, 多视图协调, 数据增强
+**关键词**: 鲁棒视角合成, 视频扩散模型, 世界不一致性模拟, 多视图协调, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/](https://papernotes.org/CVPR2025/3d_reconstruction/simvs_simulating_world_inconsistencies_for_robust_view_synthesis/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "BPE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StochasTok: Improving Fine-Grained Subword Understanding in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gqCh1k0CEX](https://openreview.net/forum?id=gqCh1k0CEX)  
 **代码**: https://github.com/anyasims/stochastok (有)  
 **领域**: LLM预训练 / 分词Tokenization  
-**关键词**: 随机分词, 子词理解, 预训练, 字符级任务, BPE
+**关键词**: 随机分词, 子词理解, 预训练, 字符级任务, BPE  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/](https://papernotes.org/ICLR2026/llm_pretraining/stochastok_improving_fine-grained_subword_understanding_in_llms/)  
 
 ## 一句话总结
 StochasTok 在分词之后加一个极轻量的后处理步骤——按概率随机把 token 拆成词表里等价的更小 token 对，让 LLM 在预训练时"看见"token 内部结构，从而在数字母、找子串、多位数加法等细粒度子词任务上大幅超越确定性分词与 BPE-dropout，且可热插拔到任意训练阶段。

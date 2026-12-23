@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proving the Limited Scalability of Centralized Distributed Optimization via a New Lower Bound Construction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0KXI6lDM9C](https://openreview.net/forum?id=0KXI6lDM9C)  
 **代码**: 待确认（理论论文，无代码）  
 **领域**: 分布式优化理论 / 下界  
-**关键词**: 联邦学习, 通信压缩, 非凸优化下界, worst-case 构造, 可扩展性
+**关键词**: 联邦学习, 通信压缩, 非凸优化下界, worst-case 构造, 可扩展性  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/](https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/)  
 
 ## 一句话总结
 这篇论文证明：在经典联邦学习（中心化分布式优化）里，一旦把"服务器→worker"方向的通信代价 $\tau_s$ 算进来，再用无偏稀疏化压缩器也无法让"通信项 $\tau_s d L\Delta/\varepsilon$"和"方差项 $h\sigma^2 L\Delta/\varepsilon^2$"同时随 worker 数 $n$ 改善——即便在所有 worker 共享同一函数的同质（i.i.d.）设定下，二者的可改善幅度也最多只有 $n$ 的多项式对数 $\mathrm{poly}\log n$ 倍；为此作者造了一个全新的链式 worst-case 函数并发展了把下界归约成"随机和集中不等式"的证明框架。

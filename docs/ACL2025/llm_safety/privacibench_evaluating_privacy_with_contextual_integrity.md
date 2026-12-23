@@ -13,13 +13,17 @@ tags:
   - "AI Act"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrivaCI-Bench: Evaluating Privacy with Contextual Integrity and Legal Compliance
 
 **会议**: ACL 2025  
 **arXiv**: [2502.17041](https://arxiv.org/abs/2502.17041)  
 **代码**: [https://github.com/HKUST-KnowComp/PrivaCI-Bench](https://github.com/HKUST-KnowComp/PrivaCI-Bench)  
 **领域**: 安全  
-**关键词**: contextual integrity, privacy evaluation, legal compliance, GDPR, AI Act
+**关键词**: contextual integrity, privacy evaluation, legal compliance, GDPR, AI Act  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/](https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/)  
 
 ## 一句话总结
 提出 PrivaCI-Bench，基于 Contextual Integrity 理论构建了目前最大的上下文隐私评估基准（154K 实例），涵盖真实法院案例、隐私政策和 EU AI Act 合规检查器合成数据，评估 LLM 在 HIPAA/GDPR/AI Act 下的法律合规能力。

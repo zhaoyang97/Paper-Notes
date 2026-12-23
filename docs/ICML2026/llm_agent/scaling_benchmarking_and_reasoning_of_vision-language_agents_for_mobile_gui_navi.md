@@ -13,13 +13,17 @@ tags:
   - "半在线评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling, Benchmarking, and Reasoning of Vision-Language Agents for Mobile GUI Navigation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27134](https://arxiv.org/abs/2605.27134)  
 **代码**: https://github.com/xiaomi-research/guievalkit (有)  
 **领域**: Agent / 多模态VLM  
-**关键词**: 移动 GUI 导航, VLM Agent, 数据 Scaling, DAPO-RL, 半在线评测
+**关键词**: 移动 GUI 导航, VLM Agent, 数据 Scaling, DAPO-RL, 半在线评测  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/](https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/)  
 
 ## 一句话总结
 小米团队针对 VLM 移动 GUI 智能体提出"数据-评测-推理"三位一体的系统性研究：发布 16k 任务 / 674 个中文 App 的 HyperTrack 数据集和支持 30+ 模型的 GUIEvalKit 评测工具，证明 DAPO 风格 RL 在 OOD 场景明显胜过 SFT、并用半在线评测 SOEval 揭示了"显式 reasoning 会牺牲 PASS@1 稳定性但提升 PASS@n 多样性"的核心权衡。

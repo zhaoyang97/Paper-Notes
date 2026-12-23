@@ -13,13 +13,17 @@ tags:
   - "稠密对应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoWTracker: Tracking by Warping instead of Correlation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_CoWTracker_Tracking_by_Warping_instead_of_Correlation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://cowtracker.github.io （代码待确认）  
 **领域**: 视频理解  
-**关键词**: 点追踪, 光流, 特征 warping, 时空 Transformer, 稠密对应
+**关键词**: 点追踪, 光流, 特征 warping, 时空 Transformer, 稠密对应  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/](https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/)  
 
 ## 一句话总结
 CoWTracker 把稠密点追踪里"算 cost volume 找匹配"换成"按当前轨迹估计把目标帧特征 warp 回参考帧 + 时空 Transformer 全局推理"，去掉了随分辨率平方增长的代价体，在 TAP-Vid / RoboTAP 上拿到 SOTA，且同一个模型零样本迁移到光流也能打过专门的光流方法。

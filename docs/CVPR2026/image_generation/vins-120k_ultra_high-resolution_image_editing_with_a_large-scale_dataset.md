@@ -13,13 +13,17 @@ tags:
   - "后适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_VINS-120K_Ultra_High-Resolution_Image_Editing_with_A_Large-Scale_Dataset_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像编辑 / 扩散模型  
-**关键词**: 超高分辨率编辑、指令编辑数据集、高频监督、长序列注意力、后适配
+**关键词**: 超高分辨率编辑、指令编辑数据集、高频监督、长序列注意力、后适配  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/](https://papernotes.org/CVPR2026/image_generation/vins-120k_ultra_high-resolution_image_editing_with_a_large-scale_dataset/)  
 
 ## 一句话总结
 本文构建了首个面向 4K 超高分辨率（UHR）指令式图像编辑的大规模数据集 VINS-120K（12 万条来自真实 UHR 视频的「指令-原图-编辑图」三元组），并提出一套「高频感知后适配」策略——用分辨率感知的注意力/RoPE 重标定稳住长序列、再用频域聚焦损失补回高频细节——把只在 1K 分辨率预训练的编辑模型（FLUX.1-Kontext）扩展到 4K，pFID 相比商用 Seedream 4.0 降低 28%。

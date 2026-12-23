@@ -13,6 +13,9 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is the Information Bottleneck Robust Enough? Towards Label-Noise Resistant Information Bottleneck Learning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/RingBDStack/LaT-IB](https://github.com/RingBDStack/LaT-IB)  
 **领域**: LLM 其他  
 **关键词**: 信息瓶颈, 标签噪声, 表示学习, 鲁棒性, 互信息  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/](https://papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/)  
 
 ## 一句话总结
 

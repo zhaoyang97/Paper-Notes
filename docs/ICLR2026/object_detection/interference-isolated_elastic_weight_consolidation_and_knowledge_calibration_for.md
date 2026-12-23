@@ -12,6 +12,9 @@ tags:
   - "语义漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 增量目标检测 / 持续学习 / 灾难性遗忘  
 **关键词**: Incremental Object Detection, Elastic Weight Consolidation, 任务干扰, 原型校准, 语义漂移  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/](https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/)  
 
 ## 一句话总结
 针对增量目标检测中"未标注的过去/未来类目标被当成背景"导致的任务知识冲突，本文重新推导 EWC 的贝叶斯后验，从参数重要度里**显式扣除干扰知识**（IKI-EWC），再用可学习投影层补偿原型语义漂移重训分类头（PKC），在 VOC/COCO 上稳超 SOTA。

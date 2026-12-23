@@ -13,13 +13,17 @@ tags:
   - "强化学习微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROGRESSLM: Towards Progress Reasoning in Vision-Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2601.15224](https://arxiv.org/abs/2601.15224)  
 **代码**: 缓存中标注 Website / Code / Model / Dataset，但未展开具体 URL  
 **领域**: 多模态 VLM / 具身任务进度推理  
-**关键词**: 进度推理, VLM评测, 具身智能, 两阶段推理, 强化学习微调
+**关键词**: 进度推理, VLM评测, 具身智能, 两阶段推理, 强化学习微调  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/](https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/)  
 
 ## 一句话总结
 本文把“从单帧观察判断任务完成到哪一步”定义为 VLM 的进度推理能力，构建 Progress-Bench 和 ProgressLM-45K，并证明显式学习“情景检索 + 心理模拟”比单纯提示推理更稳定。

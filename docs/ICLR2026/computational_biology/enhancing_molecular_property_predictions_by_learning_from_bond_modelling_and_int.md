@@ -13,13 +13,17 @@ tags:
   - "property prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00568](https://arxiv.org/abs/2603.00568)  
 **代码**: 有  
 **领域**: 自监督学习 / 分子表征学习 / 图神经网络  
-**关键词**: molecular representation, dual-graph, bond modeling, GNN, property prediction
+**关键词**: molecular representation, dual-graph, bond modeling, GNN, property prediction  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/](https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/)  
 
 ## 一句话总结
 提出 DeMol 双图增强多尺度交互框架，通过并行的原子中心图和键中心图通道以及 Double-Helix Blocks 显式建模原子-原子、原子-键、键-键三类交互，在 PCQM4Mv2、OC20、QM9 等基准上取得 SOTA。

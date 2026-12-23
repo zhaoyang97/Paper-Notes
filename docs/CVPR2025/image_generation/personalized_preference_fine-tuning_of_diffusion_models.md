@@ -13,13 +13,17 @@ tags:
   - "扩散模型微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Preference Fine-tuning of Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.06655](https://arxiv.org/abs/2501.06655)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 个性化偏好对齐, DPO, 多奖励优化, VLM用户嵌入, 扩散模型微调
+**关键词**: 个性化偏好对齐, DPO, 多奖励优化, VLM用户嵌入, 扩散模型微调  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/)  
 
 ## 一句话总结
 PPD 提出个性化偏好扩散模型微调框架：利用 VLM 从少量（4 对）偏好示例中提取用户嵌入，通过解耦交叉注意力层注入扩散模型，结合 DPO 目标同时优化多用户的个性化偏好，仅需 4 个偏好对即可为新用户生成匹配其偏好的图像（76% 胜率）。

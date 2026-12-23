@@ -14,6 +14,9 @@ tags:
   - "越狱检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/DH-davidhuang/rapid-poison  
 **领域**: 安全  
 **关键词**: 数据投毒, 后门攻击, 安全分类器, 提示注入, Rapid Response, 越狱检测  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/](https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/)  
 
 ## 一句话总结
 本文揭示部署在 Anthropic ASL-3 等生产系统中的 Rapid Response（RR）越狱检测框架可被系统性投毒：攻击者只需通过提示注入把毒样本送进 RR 的"增殖"流水线，在仅 1% 投毒率下就能让分类器对良性样本误报（最高 100% 假阳率）或对越狱样本漏报（最高 96% 假阴率），其中漏报攻击靠一个全新的"省略攻击（Omission Attack）"实现——只删不加、只改正类样本就能种下后门。

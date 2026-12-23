@@ -14,6 +14,9 @@ tags:
   - "贪婪路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging ML and Algorithms: Comparison of Hyperbolic Embeddings
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 双曲几何嵌入  
 **关键词**: 双曲嵌入, 标度无关网络, HRG 模型, 基准比较, 信息准则, 贪婪路由  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/](https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/)  
 
 ## 一句话总结
 这是一篇"打通学术壁垒"的实证基准论文：作者把机器学习、网络理论、算法三个长期互不引用的社区里的 14 种双曲嵌入方法放到 38 个真实网络 + 600 个模拟网络上同台竞技，发现 2016 年算法社区的近线性 BFKL 算法比 ML 社区当红的 Poincaré/Lorentz 嵌入快约 100 倍、质量却相当甚至更好，并提出一个会惩罚高维高半径的新质量指标 ICV。

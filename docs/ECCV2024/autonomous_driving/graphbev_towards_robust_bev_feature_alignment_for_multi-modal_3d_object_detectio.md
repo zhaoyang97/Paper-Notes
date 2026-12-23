@@ -13,13 +13,17 @@ tags:
   - "图匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphBEV: Towards Robust BEV Feature Alignment for Multi-Modal 3D Object Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.11848](https://arxiv.org/abs/2403.11848)  
 **代码**: [https://github.com/adept-thu/GraphBEV](https://github.com/adept-thu/GraphBEV)  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, 多模态融合, BEV特征对齐, LiDAR-Camera, 图匹配
+**关键词**: 3D目标检测, 多模态融合, BEV特征对齐, LiDAR-Camera, 图匹配  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)  
 
 ## 一句话总结
 针对多模态BEV融合中LiDAR与相机标定误差导致的特征错位问题，提出GraphBEV框架，通过LocalAlign（基于KD-Tree的邻域深度图匹配）和GlobalAlign（可学习偏移量全局对齐）两个模块，在nuScenes上达到70.1% mAP（超BEVFusion 1.6%），在噪声错位场景下超BEVFusion 8.3%。

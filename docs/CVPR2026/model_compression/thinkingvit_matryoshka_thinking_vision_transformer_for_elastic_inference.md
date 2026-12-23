@@ -13,13 +13,17 @@ tags:
   - "熵早退"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkingViT: Matryoshka Thinking Vision Transformer for Elastic Inference
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hojjat_ThinkingViT_Matryoshka_Thinking_Vision_Transformer_for_Elastic_Inference_CVPR_2026_paper.html)  
 **代码**: https://github.com/ds-kiel/ThinkingViT  
 **领域**: 模型压缩 / 弹性推理  
-**关键词**: 嵌套Transformer, 弹性推理, 输入自适应计算, Token复用, 熵早退
+**关键词**: 嵌套Transformer, 弹性推理, 输入自适应计算, Token复用, 熵早退  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/](https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/)  
 
 ## 一句话总结
 ThinkingViT 把"先用少量注意力头快速预测、不确定就扩大子网重新思考"的渐进机制塞进一个嵌套 ViT，并用 Token Recycling 把上一轮的特征喂回下一轮，在同等吞吐下比 MatFormer / HydraViT 等嵌套基线在 ImageNet-1K 上高出最多 2.0 个点。

@@ -13,6 +13,9 @@ tags:
   - "假设蜂群思维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic AI Scientists Are Not Built for Autonomous Scientific Discovery
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gwehHE2dU8](https://openreview.net/forum?id=gwehHE2dU8)  
 **代码**: [https://github.com/souspilot/hypothesis_hivemind](https://github.com/souspilot/hypothesis_hivemind)  
 **领域**: LLM Agent  
-**关键词**: AI科学家, 自主科学发现, 麦克纳马拉谬误, 偏好优化多样性压缩, 假设蜂群思维
+**关键词**: AI科学家, 自主科学发现, 麦克纳马拉谬误, 偏好优化多样性压缩, 假设蜂群思维  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/](https://papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/)  
 
 ## 一句话总结
 针对学界对端到端全自主“AI科学家”的过热宣称，本文系统揭示了从选题偏置（麦克纳马拉谬误）、语料缺陷（默会与失败知识缺失）、对齐压缩（RLHF/DPO多样性收缩及蜂群效应）到基准失效等四个根本性设计阻碍，并提出依托物理仿真器、持久可变认知状态与预注册机制重构真实科学发现闭环。

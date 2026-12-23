@@ -14,13 +14,17 @@ tags:
   - "CROWN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDP-CROWN: Efficient Bound Propagation for Neural Network Verification with Tightness of Semidefinite Programming
 
 **会议**: ICML2025  
 **arXiv**: [2506.06665](https://arxiv.org/abs/2506.06665)  
 **代码**: [Hong-Ming/SDP-CROWN](https://github.com/Hong-Ming/SDP-CROWN)  
 **领域**: 优化  
-**关键词**: 神经网络验证, 半定规划, 线性界传播, ℓ₂ 鲁棒性, ReLU 松弛, CROWN
+**关键词**: 神经网络验证, 半定规划, 线性界传播, ℓ₂ 鲁棒性, ReLU 松弛, CROWN  
+**网页版**: [https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/](https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/)  
 
 ## 一句话总结
 

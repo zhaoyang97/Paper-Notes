@@ -13,13 +13,17 @@ tags:
   - "pre-training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.09340](https://arxiv.org/abs/2401.09340)  
 **代码**: [https://scene-verse.github.io](https://scene-verse.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D vision-language, data scaling, grounded scene understanding, contrastive learning, pre-training
+**关键词**: 3D vision-language, data scaling, grounded scene understanding, contrastive learning, pre-training  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/](https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)  
 
 ## 一句话总结
 提出首个百万级 3D 视觉-语言数据集 SceneVerse（68K 室内场景 + 2.5M 场景-语言对），结合多层级对比预训练框架 GPS，在 3D visual grounding 和 QA 任务上取得 SOTA，并展现零样本迁移能力。

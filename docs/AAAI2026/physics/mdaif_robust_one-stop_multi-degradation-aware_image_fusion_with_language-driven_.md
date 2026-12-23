@@ -13,13 +13,17 @@ tags:
   - "通道注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MdaIF: Robust One-Stop Multi-Degradation-Aware Image Fusion with Language-Driven Semantics
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12525](https://arxiv.org/abs/2511.12525)  
 **代码**: [https://github.com/doudou845133/MdaIF](https://github.com/doudou845133/MdaIF)  
 **领域**: 物理/科学计算  
-**关键词**: 红外可见光融合, 退化感知, 混合专家, 视觉语言模型, 通道注意力
+**关键词**: 红外可见光融合, 退化感知, 混合专家, 视觉语言模型, 通道注意力  
+**网页版**: [https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/](https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/)  
 
 ## 一句话总结
 

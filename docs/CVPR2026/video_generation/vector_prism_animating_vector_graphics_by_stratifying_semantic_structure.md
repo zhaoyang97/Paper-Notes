@@ -13,12 +13,16 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yun_Vector_Prism_Animating_Vector_Graphics_by_Stratifying_Semantic_Structure_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 矢量图动画 / VLM 应用  
-**关键词**: SVG 动画, 语义结构恢复, Dawid-Skene, 多视图推断, VLM
+**关键词**: SVG 动画, 语义结构恢复, Dawid-Skene, 多视图推断, VLM  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/](https://papernotes.org/CVPR2026/video_generation/vector_prism_animating_vector_graphics_by_stratifying_semantic_structure/)  
 
 ## 一句话总结
 针对 VLM 直接给 SVG 写动画常常"乱动"的问题，Vector Prism 先用多种渲染视图让 VLM 给每个图元弱标注，再用 Dawid-Skene 统计推断把这些噪声标签聚成可靠的语义分组并重构出"可动画"的 SVG 层级，从而让 VLM 在有意义的部件粒度上生成动画，指令贴合度和视觉质量全面超过 AniClipart、GPT-5 乃至 Sora 2 等商业视频生成模型。

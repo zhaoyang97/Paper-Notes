@@ -13,6 +13,9 @@ tags:
   - "认知理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding
 
 **会议**: ICML 2025 (Spotlight, Top 2.6%)  
@@ -20,7 +23,8 @@ tags:
 **作者**: Zhicheng Zhang, Wuyou Xia, Chenxi Zhao, Zhou Yan, Xiaoqiang Liu, Yongjie Zhu, Wenyu Qin, Pengfei Wan, Di Zhang, Jufeng Yang
 **代码**: [https://zzcheng.top/MODA](https://zzcheng.top/MODA)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型, 注意力机制, 跨模态对齐, 情感理解, 认知理解
+**关键词**: 多模态大语言模型, 注意力机制, 跨模态对齐, 情感理解, 认知理解  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/](https://papernotes.org/ICML2025/multimodal_vlm/moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/)  
 
 ## 一句话总结
 

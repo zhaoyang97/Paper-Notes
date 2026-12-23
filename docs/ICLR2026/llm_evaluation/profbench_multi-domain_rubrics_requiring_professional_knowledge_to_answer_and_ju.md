@@ -13,13 +13,17 @@ tags:
   - "报告生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProfBench: Multi-Domain Rubrics requiring Professional Knowledge to Answer and Judge
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VwNzKPqBxk](https://openreview.net/forum?id=VwNzKPqBxk)  
 **代码**: https://github.com/NVlabs/ProfBench （数据 [HuggingFace](https://huggingface.co/datasets/nvidia/ProfBench)）  
 **领域**: LLM评估 / 基准测试  
-**关键词**: rubric 评测, 专业领域, LLM-as-Judge, 自我增强偏置, 报告生成
+**关键词**: rubric 评测, 专业领域, LLM-as-Judge, 自我增强偏置, 报告生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/](https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/)  
 
 ## 一句话总结
 ProfBench 用物理/化学博士与金融/咨询 MBA 专家亲手撰写的 7000+ 条「回答-评分准则」对，搭起一个跨 4 个专业领域、需要真专业知识才能答也才能判的 rubric 评测基准，并配套一个去偏置、便宜 2-3 个数量级的 LLM-Judge，发现连 GPT-5-high 也只能拿 65.9% 总分。

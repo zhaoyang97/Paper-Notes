@@ -13,13 +13,17 @@ tags:
   - "生成-验证差距"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sCL5mSTpKm](https://openreview.net/forum?id=sCL5mSTpKm)  
 **代码**: 待公开  
 **领域**: 强化学习 / 语言模型偏好微调  
-**关键词**: RLHF, 偏好优化, DPO, 奖励模型, 生成-验证差距
+**关键词**: RLHF, 偏好优化, DPO, 奖励模型, 生成-验证差距  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/](https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/)  
 
 ## 一句话总结
 这篇论文从信息几何、受控实验和复杂度直觉三个角度解释为什么语言模型微调中“两阶段奖励模型 + 在线 RL”常常优于直接离线最大似然，核心结论是 RL 的价值不在于凭空创造新信息，而在于借助更容易学习的 verifier 把策略搜索限制到一小类由简单奖励诱导的生成器。

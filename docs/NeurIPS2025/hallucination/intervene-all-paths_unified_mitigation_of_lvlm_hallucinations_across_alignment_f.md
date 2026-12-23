@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervene-All-Paths: Unified Mitigation of LVLM Hallucinations across Alignment Formats
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17254](https://arxiv.org/abs/2511.17254)  
 **代码**: [https://github.com/SooLab/AllPath](https://github.com/SooLab/AllPath)  
 **领域**: 幻觉检测  
-**关键词**: hallucination, attention head intervention, causal path, multi-path framework, training-free
+**关键词**: hallucination, attention head intervention, causal path, multi-path framework, training-free  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/](https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/)  
 
 ## 一句话总结
 提出 AllPath，一个基于 Transformer 因果架构的多路径幻觉干预框架，首次发现 LVLM 的幻觉不来自单一因果路径而是 image-to-input-text、image-to-output-text、text-to-text 三条路径的交互，并且模型会根据问答对齐格式自适应选择不同路径；通过为每条路径设计轻量级关键 head 识别方法并自适应干预，在 POPE、MCQ-POPE、CHAIR、MME 四个不同格式 benchmark 上一致降低幻觉。

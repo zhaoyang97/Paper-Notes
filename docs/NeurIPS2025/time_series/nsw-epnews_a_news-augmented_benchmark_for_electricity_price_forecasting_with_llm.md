@@ -13,13 +13,17 @@ tags:
   - "提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NSW-EPNews: A News-Augmented Benchmark for Electricity Price Forecasting with LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.11050](https://arxiv.org/abs/2506.11050)  
 **代码**: [Figshare Dataset](https://figshare.com/s/e25f3a98679d347f2a2e)  
 **领域**: 时间序列  
-**关键词**: 电力价格预测, LLM预测, 多模态基准, 幻觉检测, 提示工程
+**关键词**: 电力价格预测, LLM预测, 多模态基准, 幻觉检测, 提示工程  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/](https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/)  
 
 ## 一句话总结
 

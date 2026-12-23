@@ -14,13 +14,17 @@ tags:
   - "prefix mask"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masking in Multi-hop QA: How LMs Perform with Context Permutation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.11754](https://arxiv.org/abs/2505.11754)  
 **代码**: [https://github.com/hwy9855/MultiHopQA-Reasoning](https://github.com/hwy9855/MultiHopQA-Reasoning)  
 **领域**: LLM/NLP  
-**关键词**: multi-hop QA, causal mask, attention analysis, document permutation, encoder-decoder, prefix mask
+**关键词**: multi-hop QA, causal mask, attention analysis, document permutation, encoder-decoder, prefix mask  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/](https://papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/)  
 
 ## 一句话总结
 

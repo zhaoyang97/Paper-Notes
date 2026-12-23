@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention as a Compass: Efficient Exploration for Process-Supervised RL in Reasoning Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NCN8oUsiNf](https://openreview.net/forum?id=NCN8oUsiNf)  
 **代码**: https://github.com/RyanLiu112/AttnRL  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: 过程监督 RL、注意力分支、自适应采样、探索效率、数学推理
+**关键词**: 过程监督 RL、注意力分支、自适应采样、探索效率、数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/](https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/)  
 
 ## 一句话总结
 AttnRL 用模型自身的注意力分数当"指南针"，在推理过程中最关键的步骤上做树分支（而不是按固定长度或熵切分），再配合按题目难度自适应的采样和一步式 off-policy 训练流水线，让过程监督 RL（PSRL）在数学推理上既涨点又省算力——1.5B 上平均提升 7.5%，墙钟时间还比 TreeRL 更短。

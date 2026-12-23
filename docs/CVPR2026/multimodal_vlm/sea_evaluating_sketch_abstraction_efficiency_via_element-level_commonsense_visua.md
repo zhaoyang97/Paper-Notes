@@ -13,13 +13,17 @@ tags:
   - "元素级VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA: Evaluating Sketch Abstraction Efficiency via Element-level Commonsense Visual Question Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_SEA_Evaluating_Sketch_Abstraction_Efficiency_via_Element-level_Commonsense_Visual_Question_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://zihos.github.io/SEA/）  
 **领域**: 多模态VLM  
-**关键词**: 草图理解, 抽象效率评价, 无参考指标, 常识视觉元素, 元素级VQA
+**关键词**: 草图理解, 抽象效率评价, 无参考指标, 常识视觉元素, 元素级VQA  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/](https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/)  
 
 ## 一句话总结
 针对「草图好不好」没有合适指标的问题，本文提出无参考指标 SEA——把「识别概率 P、类别常识元素总数 E、草图实际画出的元素数 V」三个信号组合成奖励-惩罚式分数，专门衡量草图「用尽量少的笔画保留可识别性」的抽象效率，并配套发布首个带元素级标注的草图数据集 CommonSketch（300 类、23,100 张人工草图），实验证明 SEA 与人类判断高度一致（一致率约 88%）。

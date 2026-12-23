@@ -14,6 +14,9 @@ tags:
   - "Dyadic Block Sketching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_matrix_sketching_in_linear_bandits_achieving_sublinear_regret_via_dya/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_matrix_sketching_in_linear_bandits_achieving_sublinear_regret_via_dya/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Matrix Sketching in Linear Bandits: Achieving Sublinear Regret via Dyadic Block Sketching
 
 **会议**: ICLR 2026  
@@ -21,7 +24,8 @@ tags:
 **作者**: Dongxie Wen, Hanyan Yin, Xiao Zhang, Peng Zhao, Lijun Zhang, Zhewei Wei (人民大学 & 南京大学)
 **代码**: 无  
 **领域**: 强化学习 / 在线学习 / Bandit  
-**关键词**: 线性Bandit, 矩阵草图, Frequent Directions, 多尺度草图, 次线性遗憾, Dyadic Block Sketching
+**关键词**: 线性Bandit, 矩阵草图, Frequent Directions, 多尺度草图, 次线性遗憾, Dyadic Block Sketching  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_matrix_sketching_in_linear_bandits_achieving_sublinear_regret_via_dya/](https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_matrix_sketching_in_linear_bandits_achieving_sublinear_regret_via_dya/)  
 
 ## 一句话总结
 

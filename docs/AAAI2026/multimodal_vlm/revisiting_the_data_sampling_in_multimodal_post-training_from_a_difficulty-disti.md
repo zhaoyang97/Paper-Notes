@@ -13,13 +13,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Data Sampling in Multimodal Post-training from a Difficulty-Distinguish View
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06722](https://arxiv.org/abs/2511.06722)  
 **代码**: [https://github.com/qijianyu277/DifficultySampling](https://github.com/qijianyu277/DifficultySampling)  
 **领域**: 多模态VLM  
-**关键词**: 多模态后训练, 难度感知采样, GRPO, 强化学习, 数据筛选
+**关键词**: 多模态后训练, 难度感知采样, GRPO, 强化学习, 数据筛选  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/](https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/)  
 
 ## 一句话总结
 提出两种多模态数据难度评估策略——PISM（渐进图像语义遮蔽）和CMAB（跨模态注意力平衡），发现在难度分层数据上仅用GRPO训练即可一致超越传统SFT+GRPO流水线，证明了战略性数据筛选比复杂训练范式更重要。

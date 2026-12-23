@@ -13,11 +13,15 @@ tags:
   - "评审自动化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Large Language Models for Automated Review Generation
 
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
-**关键词**: 自动评审生成、大语言模型、学术同行评审、文本生成质量、评审自动化
+**关键词**: 自动评审生成、大语言模型、学术同行评审、文本生成质量、评审自动化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_large_language_models_for_automated_review_generation/)  
 
 ## 一句话总结
 本文是一项系统性实证研究，评估了多种大语言模型在自动生成学术论文同行评审方面的能力，分析了生成评审的质量、一致性和实用性，并揭示了当前LLM在评审生成任务上的优势、不足和改进方向。

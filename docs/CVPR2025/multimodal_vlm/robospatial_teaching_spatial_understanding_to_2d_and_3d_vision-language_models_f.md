@@ -13,13 +13,17 @@ tags:
   - "参考坐标系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16537](https://arxiv.org/abs/2411.16537)  
 **代码**: [https://github.com/chanh-ee/RoboSpatial](https://github.com/chanh-ee/RoboSpatial)  
 **领域**: 多模态VLM  
-**关键词**: 空间推理, 机器人操作, VLM微调, 3D空间理解, 参考坐标系
+**关键词**: 空间推理, 机器人操作, VLM微调, 3D空间理解, 参考坐标系  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/](https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/)  
 
 ## 一句话总结
 RoboSpatial 构建了一个包含 1M 图像、5k 3D 扫描和 3M 空间关系标注的大规模机器人空间理解数据集，通过自动化 pipeline 从已有 3D 场景数据中生成三类空间问答对（空间上下文/兼容性/配置），并引入三种参考坐标系（自我/世界/物体），在多个 2D 和 3D VLM 上训练后显著提升空间推理性能，并在真实机器人操作实验中验证了有效性。

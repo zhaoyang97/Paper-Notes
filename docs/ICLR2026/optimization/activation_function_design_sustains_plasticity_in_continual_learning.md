@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Function Design Sustains Plasticity in Continual Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lute47lillo/activations_plasticity](https://github.com/lute47lillo/activations_plasticity)  
 **领域**: 持续学习 / 可塑性 / 优化训练动力学  
 **关键词**: 可塑性丧失, 激活函数, 持续学习, 死亡神经元, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/](https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/)  
 
 ## 一句话总结
 本文把"激活函数"重新定位为缓解持续学习中**可塑性丧失**的首要、与架构无关的杠杆，通过对负半轴斜率与饱和行为的逐属性分析，提炼出三条设计准则，并据此提出两个即插即用非线性 Smooth-Leaky / Randomized Smooth-Leaky，在监督持续分类和非平稳 MuJoCo 强化学习上一致提升后期适应能力。

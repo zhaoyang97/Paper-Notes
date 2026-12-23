@@ -13,13 +13,17 @@ tags:
   - "模型偏见分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Mental Averages
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.29239](https://arxiv.org/abs/2603.29239)  
 **代码**: [项目页面](https://diffusion-mental-averages.github.io)  
 **领域**: Image Generation / Diffusion Models  
-**关键词**: 扩散模型, 概念原型, 轨迹对齐, 语义平均, 模型偏见分析
+**关键词**: 扩散模型, 概念原型, 轨迹对齐, 语义平均, 模型偏见分析  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/](https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/)  
 
 ## 一句话总结
 

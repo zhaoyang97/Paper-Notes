@@ -13,6 +13,9 @@ tags:
   - "参数化屋顶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShellMaker: Language-Guided Exterior Completion under Structural Constraints
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://ruiqixu37.github.io/ShellMaker_web/)  
 **代码**: 暂无（论文承诺开源）  
 **领域**: 3D生成与编辑  
-**关键词**: 建筑外观补全, 语言引导生成, 结构约束保持, PBR材质, 参数化屋顶
+**关键词**: 建筑外观补全, 语言引导生成, 结构约束保持, PBR材质, 参数化屋顶  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/](https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/)  
 
 ## 一句话总结
 ShellMaker 提出语言引导的建筑外观补全框架：给定建筑脚手架（室内生成器/CityGML/CAD 输出的墙体+门窗开洞布局）和一句风格提示词，通过参数化屋顶生成、LLM 部件感知提示词精化、兼容性感知的墙-屋顶纹理联合检索、几何感知装配四个模块，产出完整 PBR 外立面网格，在严格保持足迹和开洞布局的前提下匹配任意建筑风格，足迹 IoU 达 0.992，开洞中心误差仅 0.091。

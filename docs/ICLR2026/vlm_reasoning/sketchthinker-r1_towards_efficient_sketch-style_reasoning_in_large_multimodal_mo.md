@@ -13,6 +13,9 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchThinker-R1: Towards Efficient Sketch-Style Reasoning in Large Multimodal Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Ruiyang-061X/SketchThinker-R1  
 **领域**: VLM推理 / 高效推理 / 多模态大模型  
 **关键词**: 草图式推理, 多模态推理, 强化学习, 推理效率, 奖励模型  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/](https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/)  
 
 ## 一句话总结
 SketchThinker-R1 用“先把长推理压成草图式推理、再训练 SketchJudge 奖励模型、最后用 GRPO 强化学习”的三阶段流程，让多模态大模型在视觉问答和视觉逻辑/数学/物理推理中少写大量中间推理 token，同时保持甚至提升最终答案准确率。

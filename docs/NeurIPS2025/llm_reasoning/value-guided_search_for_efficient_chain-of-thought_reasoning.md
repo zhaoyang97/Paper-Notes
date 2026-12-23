@@ -13,13 +13,17 @@ tags:
   - "置信度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value-Guided Search for Efficient Chain-of-Thought Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17373](https://arxiv.org/abs/2505.17373)  
 **代码**: 无(研究型)  
 **领域**: LLM可靠性, 多步推理, 置信度校准  
-**关键词**: 故障检测, 步级评估, 自教学, 多跳推理, 置信度估计
+**关键词**: 故障检测, 步级评估, 自教学, 多跳推理, 置信度估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/value-guided_search_for_efficient_chain-of-thought_reasoning/)  
 
 ## 一句话总结
 本文扩展置信度估计到多步任务，证明步级评估相比整体评估能更有效地检测推理失败，相对整体评估在CoQA上AUC-ROC提升15%，为多步推理系统的可信部署提供实用框架。

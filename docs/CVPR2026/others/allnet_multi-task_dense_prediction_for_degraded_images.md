@@ -12,6 +12,9 @@ tags:
   - "跨任务协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALLNet: Multi-task Dense Prediction for Degraded Images
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多任务密集预测 / 图像恢复  
 **关键词**: 多任务密集预测, 图像恢复, 退化图像, 专家混合(MoE), 跨任务协同  
+**网页版**: [https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/](https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/)  
 
 ## 一句话总结
 ALLNet 把"先恢复、再做密集预测"的两阶段级联拆掉，用一个 U-Net 双解码器在每个尺度上让恢复流与预测流互相喂特征，靠一个退化自适应的专家混合模块（MaE）做去退化、再靠一个跨任务协同精修模块（TCR）做双向语义对齐，在退化版 NYUD-v2 / PASCAL-Context 上四个任务全面超过现有 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Machine Learning for Heart Transplant Allocation Policy Optimization Should Account for Incentives
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04990](https://arxiv.org/abs/2602.04990)  
 **代码**: 无（立场论文）  
 **领域**: 安全  
-**关键词**: 器官分配, 激励对齐, 战略分类, 机制设计, RLHF
+**关键词**: 器官分配, 激励对齐, 战略分类, 机制设计, RLHF  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/](https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/)  
 
 ## 一句话总结
 这是一篇 ICML 2026 立场论文：作者结合 UNOS 历史数据，论证美国心脏移植分配系统的下一代 ML 策略必须把"器官获取组织/移植中心/医生/患者/监管"之间的激励错位当成一等公民来建模，呼吁把机制设计、战略分类、因果推断、社会选择整合进 ML 流水线，否则再强的预测模型也会在部署时被各方策略性行为反噬。

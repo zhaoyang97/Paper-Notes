@@ -13,13 +13,17 @@ tags:
   - "高效存储"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Efficient Model Merging with Binary Task Switch
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00054](https://arxiv.org/abs/2412.00054)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 模型合并, 任务向量二值化, 参数冗余, 动态合并, 高效存储
+**关键词**: 模型合并, 任务向量二值化, 参数冗余, 动态合并, 高效存储  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/](https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/)  
 
 ## 一句话总结
 通过控制实验发现任务向量具有"脉冲特性"——只有幅度超过阈值的参数对任务有正贡献，据此提出T-Switch方法将任务向量二值化为激活开关、极性开关和缩放旋钮三个组件，仅需1-3%的存储空间即可实现显著优于现有基线的动态模型合并效果。

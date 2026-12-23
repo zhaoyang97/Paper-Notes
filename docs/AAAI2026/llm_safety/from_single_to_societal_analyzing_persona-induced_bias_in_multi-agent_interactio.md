@@ -13,13 +13,17 @@ tags:
   - "社会身份理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Single to Societal: Analyzing Persona-Induced Bias in Multi-Agent Interactions
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11789](https://arxiv.org/abs/2511.11789)  
 **代码**: [https://github.com/Jiayi-LizzZ/Persona-Induced-Bias-in-MAS](https://github.com/Jiayi-LizzZ/Persona-Induced-Bias-in-MAS)  
 **领域**: AI Safety  
-**关键词**: Multi-Agent System, Persona Bias, LLM 偏见, 内群体偏好, 社会身份理论
+**关键词**: Multi-Agent System, Persona Bias, LLM 偏见, 内群体偏好, 社会身份理论  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/](https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/)  
 
 ## 一句话总结
 本文首次系统研究了 LLM 多智能体交互中的人格诱导偏见，通过在协作问题解决和说服任务中的受控实验，揭示了三个关键发现：(1) 不同人格在可信度和坚持度上存在显著偏差（优势群体如男性和白人被视为更不可信）；(2) 智能体表现出显著的内群体偏好；(3) 这些偏见在多轮、多智能体场景中持续存在且有放大趋势。

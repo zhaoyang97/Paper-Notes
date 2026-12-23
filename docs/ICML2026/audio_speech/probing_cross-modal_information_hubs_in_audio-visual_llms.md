@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Cross-modal Information Hubs in Audio-Visual LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10815](https://arxiv.org/abs/2605.10815)  
 **代码**: https://github.com/kaistmm/crossmodal-hub  
 **领域**: 多模态VLM / 机械可解释性 / 音视频LLM  
-**关键词**: AVLLM, attention sink, 跨模态信息, 因果追踪, 幻觉缓解
+**关键词**: AVLLM, attention sink, 跨模态信息, 因果追踪, 幻觉缓解  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/](https://papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/)  
 
 ## 一句话总结
 作者用因果追踪 + 单模态主导框架揭示了音视频 LLM 中存在一类被称为"跨模态 sink token"的隐藏枢纽,绝大多数跨模态信息都凝聚在这些 token 上,据此提出训练免费的注意力放大策略显著缓解物体幻觉。

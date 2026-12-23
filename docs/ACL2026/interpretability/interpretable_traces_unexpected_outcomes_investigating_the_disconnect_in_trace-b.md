@@ -12,13 +12,17 @@ tags:
   - "推理链忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Traces, Unexpected Outcomes: Investigating the Disconnect in Trace-Based Knowledge Distillation
 
 **会议**: ACL 2026  
 **arXiv**: [2505.13792](https://arxiv.org/abs/2505.13792)  
 **代码**: 有（GitHub）  
 **领域**: 可解释性 / 知识蒸馏  
-**关键词**: CoT推理链, 知识蒸馏, 语义正确性, 可解释性, 推理链忠实度
+**关键词**: CoT推理链, 知识蒸馏, 语义正确性, 可解释性, 推理链忠实度  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/](https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/)  
 
 ## 一句话总结
 通过规则化问题分解方法构建可验证的中间推理链数据集，揭示 CoT 推理链的语义正确性与最终答案准确率不可靠地相关（正确链仅 28% 导致正确答案），且最可解释的推理链并非最提升性能的——冗长的 R1 链性能最优但用户评为最不可解释。

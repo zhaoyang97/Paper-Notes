@@ -13,13 +13,17 @@ tags:
   - "截断梯度展开"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERK: Long-Context Reasoning as Parameter-Efficient Test-Time Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qxDTe8fIyA](https://openreview.net/forum?id=qxDTe8fIyA)  
 **代码**: https://perk-long-context.web.app (项目页)  
 **领域**: LLM推理 / 长上下文 / 元学习  
-**关键词**: 长上下文推理, 测试时学习, 元学习, LoRA, 截断梯度展开
+**关键词**: 长上下文推理, 测试时学习, 元学习, LoRA, 截断梯度展开  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/](https://papernotes.org/ICLR2026/llm_reasoning/perk_long-context_reasoning_as_parameter-efficient_test-time_learning/)  
 
 ## 一句话总结
 PERK 把长上下文推理重新表述为「测试时学习」：推理时不再把超长文本塞进上下文窗口，而是用梯度下降把上下文「写进」一个 LoRA 适配器里，再让模型从这块参数化记忆中回忆并推理；配合元学习两层循环与截断梯度展开，0.5B 的 Qwen 就能在长上下文推理上把同规模 in-context 微调基线平均拉高约 20%，并超过专门训练过的 7B+ 长上下文模型。

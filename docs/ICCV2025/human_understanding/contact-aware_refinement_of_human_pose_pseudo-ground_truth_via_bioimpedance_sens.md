@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact-Aware Refinement of Human Pose Pseudo-Ground Truth via Bioimpedance Sensing
 
 **会议**: ICCV 2025  
 **arXiv**: [2512.04862](https://arxiv.org/abs/2512.04862)  
 **代码**: [biotuch.is.tue.mpg.de](https://biotuch.is.tue.mpg.de)  
 **领域**: Human Understanding / 3D人体姿态估计  
-**关键词**: 自接触检测, 生物阻抗传感, 3D人体姿态, SMPL-X, 多模态融合
+**关键词**: 自接触检测, 生物阻抗传感, 3D人体姿态, SMPL-X, 多模态融合  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/](https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/)  
 
 ## 一句话总结
 

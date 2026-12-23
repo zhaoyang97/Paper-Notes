@@ -12,6 +12,9 @@ tags:
   - "下一步预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automata from Agent Traces: Failure and Next-Step Prediction
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=taEDHOLbwW](https://openreview.net/forum?id=taEDHOLbwW)  
 **论文**: [https://arxiv.org/abs/2608.23670](https://arxiv.org/abs/2608.23670)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 有限状态机, 运行时监控, 失败预测, 下一步预测
+**关键词**: LLM Agent, 有限状态机, 运行时监控, 失败预测, 下一步预测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/](https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/)  
 
 ## 一句话总结
 本文提出将大语言模型智能体的无结构执行轨迹在毫秒级内折叠为紧凑的有限状态机（7–43 个状态），以此作为统一的结构化基底，在无需超参数的情况下同时实现高保真下一步预测、零样本与高精度早期失败监控。

@@ -13,13 +13,17 @@ tags:
   - "TD3+BC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Scaling of Policy Constraints for Offline Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=liOHottW7G](https://openreview.net/forum?id=liOHottW7G)  
 **代码**: 待确认  
 **领域**: 强化学习 / 离线 RL  
-**关键词**: 离线强化学习、策略约束、自适应缩放、双层优化、TD3+BC
+**关键词**: 离线强化学习、策略约束、自适应缩放、双层优化、TD3+BC  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/)  
 
 ## 一句话总结
 针对离线 RL 里"策略约束强度（RL 与行为克隆的配比）必须逐数据集手调"的痛点，本文提出 ASPC：把 TD3+BC 里的缩放因子 $\alpha$ 变成可学习参数，用二阶可微的双层优化在训练中动态调它，靠约束 Q 值变化率和 BC 损失变化率来稳定更新；在 D4RL 39 个数据集上**只用一套超参**就超过了需要逐数据集网格搜索的 SOTA，相对基线平均提升 35%。

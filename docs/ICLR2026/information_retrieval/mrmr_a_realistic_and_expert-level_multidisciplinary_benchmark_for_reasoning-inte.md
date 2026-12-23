@@ -14,6 +14,9 @@ tags:
   - "MMMU-Pro"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRMR: A Realistic and Expert-Level Multidisciplinary Benchmark for Reasoning-Intensive Multimodal Retrieval
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/rebeccaz4/MRMR](https://github.com/rebeccaz4/MRMR) · [数据集](https://huggingface.co/datasets/MRMRbenchmark)  
 **领域**: 信息检索 / 多模态检索 / Benchmark  
 **关键词**: 多模态检索, 推理密集检索, 专家领域, 矛盾检索, 图文交错, MMMU-Pro  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/](https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/)  
 
 ## 一句话总结
 MRMR 构建了首个面向**专家级、多学科、推理密集**场景的多模态检索基准——含 1,435 条横跨 23 个领域的查询，把查询和文档统一表示为图文交错序列，并首创"矛盾检索"任务，评测发现当前多模态检索模型在需要推理的任务上大幅落后于"文本检索器 + 图像描述"这种朴素方案。

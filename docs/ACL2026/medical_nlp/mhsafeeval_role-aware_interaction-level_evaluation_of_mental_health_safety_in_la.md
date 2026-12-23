@@ -13,13 +13,17 @@ tags:
   - "LLM安全基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHSafeEval: Role-Aware Interaction-Level Evaluation of Mental Health Safety in Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17730](https://arxiv.org/abs/2604.17730)  
 **代码**: [GitHub](https://github.com/suhyun565/MHSafeEval)  
 **领域**: 医疗NLP  
-**关键词**: 心理健康安全, 角色感知, 多轮对话评估, 对抗性交互, LLM安全基准
+**关键词**: 心理健康安全, 角色感知, 多轮对话评估, 对抗性交互, LLM安全基准  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/](https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/)  
 
 ## 一句话总结
 本文提出 R-MHSafe 角色感知心理健康安全分类体系和 MHSafeEval 闭环 agent 评估框架，通过对抗性多轮咨询交互系统性发现 LLM 在心理咨询场景中的角色依赖型累积安全失败，揭示了现有静态基准无法捕捉的交互层面危害。

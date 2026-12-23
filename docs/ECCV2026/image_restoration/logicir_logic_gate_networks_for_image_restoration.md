@@ -12,6 +12,9 @@ tags:
   - "比特解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicIR: Logic Gate Networks for Image Restoration
 
 **会议**: ECCV2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/jimmy9704/LogicIR](https://github.com/jimmy9704/LogicIR)  
 **领域**: 图像恢复 / 模型压缩  
 **关键词**: 逻辑门网络, 图像恢复, 二值神经网络, 轻量化推理, 比特解码  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/](https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/)  
 
 ## 一句话总结
 LogicIR 是首个专为图像恢复设计的逻辑门网络（LGN），通过全逻辑门 UNet 架构、可微比特解码层和 Index Shuffling 跨组通信机制，在去噪、去块、去雨任务上以远低于 BNN 和 LUT 方法的运算量（BOPs）达到竞争性恢复质量，证明了纯逻辑门计算在图像恢复中的可行性。

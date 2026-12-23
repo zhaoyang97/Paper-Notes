@@ -13,13 +13,17 @@ tags:
   - "VR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Recipe for Generating 3D Worlds from a Single Image
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.16611](https://arxiv.org/abs/2503.16611)  
 **代码**: [https://katjaschwarz.github.io/worlds/](https://katjaschwarz.github.io/worlds/) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 单图3D场景生成, 全景合成, 点云条件修复, 3DGS, VR
+**关键词**: 单图3D场景生成, 全景合成, 点云条件修复, 3DGS, VR  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/](https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/)  
 
 ## 一句话总结
 将单图到3D世界生成分解为两个更简单的子问题——全景合成（无训练in-context learning）和点云条件修复（仅5k步微调ControlNet），结合3DGS重建出可在VR中2米立方体范围内导航的沉浸式3D环境，在图像质量指标上全面超越WonderJourney和DimensionX等SOTA方法。

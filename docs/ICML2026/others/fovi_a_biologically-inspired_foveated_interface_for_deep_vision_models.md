@@ -12,13 +12,17 @@ tags:
   - "LoRA 适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOVI：面向深度视觉模型的生物启发式中心凹接口
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03766](https://arxiv.org/abs/2602.03766)  
 **代码**: https://github.com/nblauch/fovi  
 **领域**: 高效视觉架构 / 生物启发  
-**关键词**: 中心凹采样, 皮层放大函数, kNN 卷积, 核映射, LoRA 适配
+**关键词**: 中心凹采样, 皮层放大函数, kNN 卷积, 核映射, LoRA 适配  
+**网页版**: [https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/](https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/)  
 
 ## 一句话总结
 受人类视网膜—V1 通路启发,作者用"皮层放大函数 + 局部各向同性采样"构造出一种像素分布不均、但在传感器流形上密度均匀的中心凹输入接口 FOVI,并通过新颖的 kNN 卷积 + 核映射技术使其同时兼容 CNN 与 ViT,只用约 1/16 的像素就让 DINOv3-ViT 接近全分辨率基线的 ImageNet 精度。

@@ -13,13 +13,17 @@ tags:
   - "在线适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning with Calibration: Exploring Test-Time Computing of Spatio-Temporal Forecasting
 
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2506.00635](https://arxiv.org/abs/2506.00635)  
 **代码**: [https://github.com/Onedean/ST-TTC](https://github.com/Onedean/ST-TTC) (开源)  
 **领域**: 时间序列  
-**关键词**: 时空预测, 测试时计算, 频域校准, 非平稳性, 在线适应
+**关键词**: 时空预测, 测试时计算, 频域校准, 非平稳性, 在线适应  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/](https://papernotes.org/NeurIPS2025/time_series/learning_with_calibration_exploring_test-time_computing_of_spatio-temporal_forec/)  
 
 ## 一句话总结
 

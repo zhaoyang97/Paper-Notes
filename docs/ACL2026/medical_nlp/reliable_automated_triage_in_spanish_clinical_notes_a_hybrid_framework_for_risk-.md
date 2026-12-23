@@ -13,6 +13,9 @@ tags:
   - "西班牙电子病历"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/romorale/mil_uq_public  
 **领域**: 临床 NLP / 医疗文本分诊  
 **关键词**: 临床 NLP, 选择性分类, 不确定性量化, HIV 疑似识别, 西班牙电子病历  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/](https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/)  
 
 ## 一句话总结
 本文面向西班牙临床笔记中的早期 HIV 疑似识别，提出 MCP 处理 aleatoric uncertainty、MCMD 几何 veto 处理 epistemic uncertainty 的双验证选择性分诊框架，在严格安全约束下自动处理 67.7% 病例并达到 0.982 Clear $F_2$。

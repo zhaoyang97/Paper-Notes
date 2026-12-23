@@ -13,13 +13,17 @@ tags:
   - "跨注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Conditional JEPA for Learning Semantically Rich Visual Representations
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03245](https://arxiv.org/abs/2605.03245)  
 **代码**: 无  
 **领域**: 多模态VLM / 自监督表示学习  
-**关键词**: JEPA、文本条件、特征预测、细粒度视觉语言、跨注意力
+**关键词**: JEPA、文本条件、特征预测、细粒度视觉语言、跨注意力  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/](https://papernotes.org/ICML2026/multimodal_vlm/text-conditional_jepa_for_learning_semantically_rich_visual_representations/)  
 
 ## 一句话总结
 本文提出 TC-JEPA，把 I-JEPA 的 mask 特征预测器额外条件化在图像 caption 上，通过多层稀疏跨注意力让 patch 表示在文本"提示"下变得可预测，从而在不用对比损失的前提下学到语义更丰富、对密集预测尤其友好的视觉表征。

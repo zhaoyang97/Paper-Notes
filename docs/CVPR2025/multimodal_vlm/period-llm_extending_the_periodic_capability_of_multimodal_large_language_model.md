@@ -13,13 +13,17 @@ tags:
   - "重复计数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Period-LLM: Extending the Periodic Capability of Multimodal Large Language Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.24476](https://arxiv.org/abs/2505.24476)  
 **代码**: [https://github.com/keke-nice/Period-LLM](https://github.com/keke-nice/Period-LLM)  
 **领域**: 多模态VLM  
-**关键词**: 周期性任务, 多模态大语言模型, 渐进式训练, 梯度优化, 重复计数
+**关键词**: 周期性任务, 多模态大语言模型, 渐进式训练, 梯度优化, 重复计数  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/](https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/)  
 
 ## 一句话总结
 提出Period-LLM——首个具备周期性感知能力的MLLM，采用"从易到难"渐进式训练范式（文本重复→宏观周期视频→微观周期信号），配合"抵抗逻辑遗忘"（RLO）梯度优化策略，在重复动作计数、rPPG心率估计等跨模态周期任务上显著超越现有MLLM。

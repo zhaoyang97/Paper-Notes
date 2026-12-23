@@ -13,13 +13,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPRIG: Improving Large Language Model Performance by System Prompt Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VdVV24KSWK](https://openreview.net/forum?id=VdVV24KSWK)  
 **代码**: https://github.com/orange0629/prompting  
 **领域**: NLP理解 / 提示优化  
-**关键词**: 系统提示, 遗传算法, 提示优化, 奖励模型, 泛化
+**关键词**: 系统提示, 遗传算法, 提示优化, 奖励模型, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/](https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/)  
 
 ## 一句话总结
 SPRIG 用一套"编辑式遗传算法 + 代理奖励模型"自动拼装出一条**任务无关的系统提示**，单条系统提示在 47 类任务上的平均提升就能和"为每个任务单独优化的任务提示"打平，二者叠加还能进一步刷新 SOTA，并且能跨模型家族、跨语言迁移。

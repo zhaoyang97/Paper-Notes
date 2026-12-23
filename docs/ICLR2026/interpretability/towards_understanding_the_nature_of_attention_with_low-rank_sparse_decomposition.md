@@ -13,13 +13,17 @@ tags:
   - "替代模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding the Nature of Attention with Low-Rank Sparse Decomposition
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9A2etpDFIB](https://openreview.net/forum?id=9A2etpDFIB)  
 **代码**: https://github.com/OpenMOSS/Language-Model-SAEs  
 **领域**: 机制可解释性 / 注意力分析  
-**关键词**: 注意力叠加, 稀疏字典学习, 低秩 OV 电路, 归纳头, 替代模型
+**关键词**: 注意力叠加, 稀疏字典学习, 低秩 OV 电路, 归纳头, 替代模型  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/](https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/)  
 
 ## 一句话总结
 本文提出 Low-Rank Sparse Attention（Lorsa），用成千上万个稀疏激活、单维输出的注意力头去逼近原始多头自注意力（MHSA）的输出，从而把纠缠在"注意力叠加"中的原子注意力单元一个个拆解出来，使诱导头、后继头、attention sink 乃至全新的子词级诱导头都能被独立、干净地识别和解释。

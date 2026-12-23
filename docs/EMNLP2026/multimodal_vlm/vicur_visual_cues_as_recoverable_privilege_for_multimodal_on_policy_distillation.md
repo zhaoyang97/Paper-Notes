@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViCuR: Visual Cues as Recoverable Privilege for Multimodal On-Policy Distillation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.324.pdf)  
 **代码**: [https://github.com/tiankanghui/ViCuR](https://github.com/tiankanghui/ViCuR)  
 **领域**: 多模态VLM  
-**关键词**: 在策略蒸馏, 特权自蒸馏, 视觉线索恢复, 注意力汇聚, 多模态推理
+**关键词**: 在策略蒸馏, 特权自蒸馏, 视觉线索恢复, 注意力汇聚, 多模态推理  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/](https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/)  
 
 ## 一句话总结
 针对传统多模态在策略自蒸馏依赖答案侧特权所导致的训练-测试失配与作弊捷径问题，ViCuR 将特权信息重构为输入中可恢复的视觉线索，并设计轻量级注意力汇聚 cross-attention 模块在 prefill 阶段内部隐式聚合视觉证据，无需自回归开销与辅助文本损失即可显著提升多模态推理能力。

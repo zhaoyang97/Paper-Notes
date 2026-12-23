@@ -13,13 +13,17 @@ tags:
   - "特征解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACO: Task-Aware Contrastive Learning for Joint LiDAR Localization and 3D Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/xmuxly/OxfoLD  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: LiDAR定位, 3D目标检测, 多任务学习, 对比学习, 特征解耦
+**关键词**: LiDAR定位, 3D目标检测, 多任务学习, 对比学习, 特征解耦  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/](https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/)  
 
 ## 一句话总结
 TACO 用单个共享 backbone 同时做 LiDAR 定位和 3D 目标检测，并通过三个对比学习模块把"静态地理特征"和"动态物体特征"显式解耦再互相补充，在自建的 OxfoLD 数据集上把定位误差从基线 0.95m 降到 0.72m，同时检测精度也优于单任务模型。

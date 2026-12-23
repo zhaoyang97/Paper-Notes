@@ -13,13 +13,17 @@ tags:
   - "实证研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM4VLA: Revisiting Vision-Language-Models in Vision-Language-Action Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tc2UsBeODW](https://openreview.net/forum?id=tc2UsBeODW)  
 **项目页**: [https://cladernyjorn.github.io/VLM4VLA.github.io](https://cladernyjorn.github.io/VLM4VLA.github.io)  
 **领域**: 机器人 / 具身智能 / 多模态VLM  
-**关键词**: VLA、VLM 主干、具身控制、视觉编码器、实证研究
+**关键词**: VLA、VLM 主干、具身控制、视觉编码器、实证研究  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/)  
 
 ## 一句话总结
 本文搭了一个只加 <1% 参数的极简适配 pipeline（VLM4VLA），把 17 个通用 VLM 公平地转成 VLA 策略，系统研究"VLM 强不强是否决定 VLA 好不好"，结论是：VLM 预训练是必要前提，但通用能力、甚至具身专项能力都难以预测下游控制表现，真正的瓶颈在视觉编码器。

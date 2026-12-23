@@ -13,13 +13,17 @@ tags:
   - "RL 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_InterPrior_Scaling_Generative_Control_for_Physics-Based_Human-Object_Interactions_CVPR_2026_paper.html)  
 **代码**: 项目页 https://sirui-xu.github.io/InterPrior  
 **领域**: 人体理解 / 物理仿真人物交互 / 强化学习  
-**关键词**: 人-物交互、物理仿真、生成式控制器、变分蒸馏、RL 微调
+**关键词**: 人-物交互、物理仿真、生成式控制器、变分蒸馏、RL 微调  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/](https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/)  
 
 ## 一句话总结
 InterPrior 用「大规模模仿蒸馏 + RL 微调」的三阶段配方，把一个全参考模仿专家蒸馏成目标条件的变分策略，再用 RL 把它打磨成能从稀疏目标（快照/轨迹/接触）生成全身人-物交互、并在失败后自我纠正的可泛化生成式控制器。

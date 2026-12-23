@@ -13,13 +13,17 @@ tags:
   - "光度一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Appearance Codes and Bilateral Grids for Driving Scene Gaussian Splatting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05280](https://arxiv.org/abs/2506.05280)  
 **代码**: [https://bigcileng.github.io/bilateral-driving](https://bigcileng.github.io/bilateral-driving)  
 **领域**: 自动驾驶 / 神经渲染  
-**关键词**: Gaussian Splatting, 双边网格, 外观建模, 驾驶场景, 光度一致性
+**关键词**: Gaussian Splatting, 双边网格, 外观建模, 驾驶场景, 光度一致性  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/](https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/)  
 
 ## 一句话总结
 提出多尺度双边网格金字塔统一全局外观编码和像素级双边网格——3 级层级（粗→中→细）分别捕捉全局/区域/像素级光度变化，通过亮度引导的切片-融合管线和自适应正则化解决驾驶场景 3DGS 的光度不一致问题，Waymo 上 Chamfer Distance 比 OmniRe 改善 28.2%。

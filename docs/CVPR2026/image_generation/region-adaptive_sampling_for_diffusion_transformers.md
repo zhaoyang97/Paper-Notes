@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Adaptive Sampling for Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Region-Adaptive_Sampling_for_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散加速、Diffusion Transformer、区域自适应采样、KV 缓存、免训练
+**关键词**: 扩散加速、Diffusion Transformer、区域自适应采样、KV 缓存、免训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/)  
 
 ## 一句话总结
 RAS 是一个免训练的采样策略：每一步只把模型当前关注的「快更新区域」送进 DiT 去噪、其余「慢更新区域」直接复用上一步缓存的噪声，靠这种空间上非均匀的计算分配在 Stable Diffusion 3 和 Lumina-Next-T2I 上拿到 2.36×/2.51× 加速，质量几乎无损。

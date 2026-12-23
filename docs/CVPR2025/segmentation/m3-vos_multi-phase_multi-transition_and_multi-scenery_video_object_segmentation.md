@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3-VOS: Multi-Phase, Multi-Transition, and Multi-Scenery Video Object Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.13803](https://arxiv.org/abs/2412.13803)  
 **代码**: [https://zixuan-chen.github.io/M-cube-VOS.github.io/](https://zixuan-chen.github.io/M-cube-VOS.github.io/)  
 **领域**: 视频分割 / 视频目标分割  
-**关键词**: 视频目标分割, 物相转变, 逆向传播, 多相态, 基准数据集
+**关键词**: 视频目标分割, 物相转变, 逆向传播, 多相态, 基准数据集  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/](https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/)  
 
 ## 一句话总结
 本文引入"物相"（Phase）概念到视频目标分割任务中，构建了包含479个视频、205K掩码、覆盖6种相态和23种相变的M3-VOS基准，并提出即插即用的ReVOS方法通过逆向传播精炼来改善相变物体的分割性能。

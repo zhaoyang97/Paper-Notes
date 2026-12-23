@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14752](https://arxiv.org/abs/2605.14752)  
 **代码**: https://github.com/RoschildRui/acl2026_map (有)  
 **领域**: 模型压缩 / 知识蒸馏 / 教育 AI  
-**关键词**: 学生误解分类, 两阶段蒸馏, 不确定性样本选择, 难度自适应损失, 边缘部署
+**关键词**: 学生误解分类, 两阶段蒸馏, 不确定性样本选择, 难度自适应损失, 边缘部署  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/](https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/)  
 
 ## 一句话总结
 论文用两阶段知识蒸馏 + 基于教师认知不确定性的"双层边际样本选择" + 难度自适应损失，在仅用 10.30% 真实样本增量训练的情况下，把 4B 学生模型在 MAP-Charting 上做到 MAP@3 = 0.9585（+17.8%），并在 220 题中学代数误解 benchmark 上以 84.38% 准确率超过 GPT-5（67.73%）与直接微调的 72B 教师（81.25%），同时推理速度比教师快 23×。

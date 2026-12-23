@@ -13,13 +13,17 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mobile-GS: Real-time Gaussian Splatting for Mobile Devices
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11531](https://arxiv.org/abs/2603.11531)  
 **代码**: [https://xiaobiaodu.github.io/mobile-gs-project/](https://xiaobiaodu.github.io/mobile-gs-project/)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯溅射, 实时渲染, 移动端部署, 无排序渲染, 模型压缩
+**关键词**: 3D高斯溅射, 实时渲染, 移动端部署, 无排序渲染, 模型压缩  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/](https://papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
 
 ## 一句话总结
 提出 Mobile-GS，通过深度感知的无序渲染（消除排序瓶颈）+ 神经视角依赖增强 + 一阶SH蒸馏 + 神经向量量化 + 贡献度剪枝，首次在 Snapdragon 8 Gen 3 手机 GPU 上实现 116 FPS 实时高斯溅射渲染，存储仅 4.6MB 且视觉质量与原始 3DGS 相当。

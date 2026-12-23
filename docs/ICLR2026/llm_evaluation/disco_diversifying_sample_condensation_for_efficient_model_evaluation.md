@@ -13,6 +13,9 @@ tags:
   - "锚点选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Diversifying Sample Condensation for Efficient Model Evaluation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [DISCO Codebase（项目页提供）](https://openreview.net/forum?id=SoOgBHa3dZ)  
 **领域**: 高效模型评测 / LLM Evaluation  
 **关键词**: 高效评测, 样本压缩, 模型分歧, 性能预测, 锚点选择  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/)  
 
 ## 一句话总结
 DISCO 提出"挑选让模型们意见最不一致的样本"这一极简准则来压缩评测集，配合"模型签名 + 简单回归"直接预测全量性能，在 MMLU/HellaSwag/Winogrande/ARC 上用 100 个样本就把评测成本砍掉 99% 而误差仅约 1 个百分点，刷新了高效评测的 SOTA。

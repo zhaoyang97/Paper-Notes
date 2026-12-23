@@ -13,13 +13,17 @@ tags:
   - "运动 VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/unimotion_a_unified_framework_for_motion-text-vision_understanding_and_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/unimotion_a_unified_framework_for_motion-text-vision_understanding_and_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMotion: A Unified Framework for Motion-Text-Vision Understanding and Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.22282](https://arxiv.org/abs/2603.22282)  
 **代码**: [https://wangzy01.github.io/UniMotion](https://wangzy01.github.io/UniMotion)  
 **领域**: 人体理解 / 多模态VLM  
-**关键词**: 人体动作生成, 三模态统一, 连续运动表征, 跨模态对齐, 运动 VAE
+**关键词**: 人体动作生成, 三模态统一, 连续运动表征, 跨模态对齐, 运动 VAE  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/unimotion_a_unified_framework_for_motion-text-vision_understanding_and_generatio/](https://papernotes.org/ECCV2026/human_understanding/unimotion_a_unified_framework_for_motion-text-vision_understanding_and_generatio/)  
 
 ## 一句话总结
 UniMotion 把人体运动当作与 RGB 平权的**连续**模态塞进一个共享 LLM，用连续运动 VAE（CMA-VAE）+ 双路 embedder 替代离散 token，配合双后验 KL 对齐（DPA）注入视觉语义先验、潜空间重建对齐（LRA）解决运动通路冷启动，在 Motion-Text-RGB 三模态的理解、生成、编辑七个任务上做到统一并全面 SOTA。

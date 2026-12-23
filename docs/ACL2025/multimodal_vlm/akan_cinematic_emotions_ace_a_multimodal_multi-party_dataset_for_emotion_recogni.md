@@ -14,13 +14,17 @@ tags:
   - "声调语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AkaCE: A Multimodal Multi-party Dataset for Emotion Recognition in Movie Dialogues
 
 **会议**: ACL 2025  
 **arXiv**: [2502.10973](https://arxiv.org/abs/2502.10973)  
 **代码**: [GitHub](https://github.com/dsasu1/AkaCE)  
 **领域**: 多模态 / 情感识别 / 低资源语言  
-**关键词**: 阿坎语, 对话情感识别, 多模态数据集, 非洲语言, 韵律标注, 声调语言
+**关键词**: 阿坎语, 对话情感识别, 多模态数据集, 非洲语言, 韵律标注, 声调语言  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/](https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/)  
 
 ## 一句话总结
 构建 AkaCE——首个非洲语言多模态对话情感识别数据集，覆盖阿坎语（加纳主要语言，约 2000 万使用者），含 385 段对话 6162 条发言（音频+视觉+文本三模态）、308 名说话人（性别平衡 155男/153女），并提供首个非洲语言词级韵律突出标注。

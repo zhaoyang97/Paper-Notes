@@ -13,13 +13,17 @@ tags:
   - "URL 提升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WALT: Web Agents that Learn Tools
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgIDqcJcoI](https://openreview.net/forum?id=cgIDqcJcoI)  
 **代码**: https://github.com/SalesforceAIResearch/WALT  
 **领域**: Agent  
-**关键词**: Web Agent, 工具学习, 浏览器自动化, 逆向工程, URL 提升
+**关键词**: Web Agent, 工具学习, 浏览器自动化, 逆向工程, URL 提升  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/](https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/)  
 
 ## 一句话总结
 WALT 把网站早已设计好的功能（搜索、筛选、排序、发帖、增删改）逆向成一组可直接调用的确定性工具，让 web agent 从「一步步推理怎么点怎么填」转为「直接调用 `search(query)`」，在 VisualWebArena（52.9%）和 WebArena（50.1%）上拿到 SOTA，同时步数更少、对 LLM 推理依赖更低。

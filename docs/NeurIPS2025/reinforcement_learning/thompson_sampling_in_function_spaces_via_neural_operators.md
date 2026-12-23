@@ -13,6 +13,9 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thompson Sampling in Function Spaces via Neural Operators
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / 贝叶斯优化  
 **关键词**: Thompson采样, 函数空间, 神经算子, 贝叶斯优化, PDE  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/)  
 
 ## 一句话总结
 

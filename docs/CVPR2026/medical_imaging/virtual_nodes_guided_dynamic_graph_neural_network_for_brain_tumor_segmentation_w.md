@@ -13,12 +13,16 @@ tags:
   - "动态图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virtual Nodes Guided Dynamic Graph Neural Network for Brain Tumor Segmentation with Missing Modalities
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tao_Virtual_Nodes_Guided_Dynamic_Graph_Neural_Network_for_Brain_Tumor_CVPR_2026_paper.html)  
 **领域**: 医学图像  
-**关键词**: 脑肿瘤分割, 缺失模态, 图神经网络, 虚拟节点, 动态图
+**关键词**: 脑肿瘤分割, 缺失模态, 图神经网络, 虚拟节点, 动态图  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/](https://papernotes.org/CVPR2026/medical_imaging/virtual_nodes_guided_dynamic_graph_neural_network_for_brain_tumor_segmentation_w/)  
 
 ## 一句话总结
 把每个 MRI 模态当作图节点、给每个模态配一组零初始化的可学习"虚拟节点"，再用一套随可用模态动态改写邻接矩阵的图注意力网络做融合，从而用**单阶段训练**就能鲁棒地处理任意模态缺失下的脑肿瘤分割，在 BraTS-2018/2020 上几乎所有缺失子集都超过 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Semantic Parsing for Large Language Models: Enhancing LLM Performance with Semantic Hints
 
 **会议**: ACL 2025  
 **arXiv**: [2409.14469](https://arxiv.org/abs/2409.14469)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 语义解析, 提示工程, SENSE, LLM增强, 零样本
+**关键词**: 语义解析, 提示工程, SENSE, LLM增强, 零样本  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/](https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/)  
 
 ## 一句话总结
 针对"语义解析结果直接输入LLM反而降低性能"这一反直觉现象，提出SENSE——一种在prompt中嵌入语义提示（而非显式解析结果）的零样本方法，在GLUE理解任务、机器翻译、复述和简化等生成任务上一致性地提升了LLM表现。

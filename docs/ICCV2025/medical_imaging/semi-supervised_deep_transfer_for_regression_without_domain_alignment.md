@@ -13,13 +13,17 @@ tags:
   - "脑龄预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-supervised Deep Transfer for Regression without Domain Alignment
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.05092](https://arxiv.org/abs/2509.05092)  
 **代码**: 有（见附录 E.2）  
 **领域**: 医学图像  
-**关键词**: 无源域适应, 半监督迁移学习, 回归任务, EEG解码, 脑龄预测
+**关键词**: 无源域适应, 半监督迁移学习, 回归任务, EEG解码, 脑龄预测  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/](https://papernotes.org/ICCV2025/medical_imaging/semi-supervised_deep_transfer_for_regression_without_domain_alignment/)  
 
 ## 一句话总结
 

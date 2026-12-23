@@ -14,12 +14,16 @@ tags:
   - "rank collapse"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We Measuring Oversmoothing in Graph Neural Networks Correctly?
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.04591](https://arxiv.org/abs/2502.04591)  
 **领域**: 图神经网络 / 理论分析  
 **关键词**: oversmoothing, graph neural networks, Dirichlet energy, numerical rank, effective rank, rank collapse, GNN depth  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/](https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/)  
 
 ## 一句话总结
 

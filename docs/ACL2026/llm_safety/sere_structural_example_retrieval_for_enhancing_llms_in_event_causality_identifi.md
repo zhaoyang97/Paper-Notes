@@ -13,13 +13,17 @@ tags:
   - "ConceptNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERE: Structural Example Retrieval for Enhancing LLMs in Event Causality Identification
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.03701](https://arxiv.org/abs/2605.03701)  
 **代码**: https://github.com/DMIRLAB-Group/SERE  
 **领域**: LLM安全 / 因果关系识别  
-**关键词**: 事件因果识别、结构化检索、上下文学习、因果幻觉、ConceptNet
+**关键词**: 事件因果识别、结构化检索、上下文学习、因果幻觉、ConceptNet  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/](https://papernotes.org/ACL2026/llm_safety/sere_structural_example_retrieval_for_enhancing_llms_in_event_causality_identifi/)  
 
 ## 一句话总结
 SERE 认为事件因果识别中的示例选择不能只看语义相似度，而应检索概念路径、句法树和因果模式都结构相近的样例，从而让 LLM 在少样本推理时更少过度预测因果关系。

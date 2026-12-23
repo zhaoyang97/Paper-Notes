@@ -13,13 +13,17 @@ tags:
   - "演示增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCUBA: Salesforce Computer Use Benchmark
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bkjKnO9s7T](https://openreview.net/forum?id=bkjKnO9s7T)  
 **代码**: https://github.com/SalesforceAIResearch/SCUBA  
 **领域**: Agent / 计算机操作智能体 / Benchmark  
-**关键词**: 计算机操作智能体, CRM 工作流, 企业软件, 过程奖励, 演示增强
+**关键词**: 计算机操作智能体, CRM 工作流, 企业软件, 过程奖励, 演示增强  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/](https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/)  
 
 ## 一句话总结
 SCUBA 是一个建立在真实 Salesforce sandbox 环境上的计算机操作智能体（computer-use agent）评测基准，含 300 个来自真实用户访谈的 CRM 任务，配套可重置环境、里程碑式细粒度评估和人类演示，揭示了开源/闭源模型、浏览器型/桌面型智能体之间的巨大性能鸿沟（零样本下开源模型成功率 <5%，闭源最高 39%；加演示后可达 50% 并同时降本提速）。

@@ -13,13 +13,17 @@ tags:
   - "事件-语言对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventGPT: Event Stream Understanding with Multimodal Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00832](https://arxiv.org/abs/2412.00832)  
 **代码**: [https://github.com/EventGPT](https://github.com/EventGPT) (待确认)  
 **领域**: 多模态VLM  
-**关键词**: 事件相机、MLLM、时空聚合、三阶段训练、事件-语言对齐
+**关键词**: 事件相机、MLLM、时空聚合、三阶段训练、事件-语言对齐  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/eventgpt_event_stream_understanding_with_multimodal_large_language_models/)  
 
 ## 一句话总结
 首个专为事件相机流设计的 MLLM，通过三阶段渐进训练范式（视觉-语言对齐→事件-语言对齐→指令微调）跨越异步事件数据与语言之间的巨大领域差距，在事件场景描述和 VQA 上大幅超越通用 MLLM。

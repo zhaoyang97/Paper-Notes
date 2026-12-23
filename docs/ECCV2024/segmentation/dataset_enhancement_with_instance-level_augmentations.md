@@ -13,13 +13,17 @@ tags:
   - "数据隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Enhancement with Instance-Level Augmentations
 
 **会议**: ECCV 2024  
 **arXiv**: [2406.08249](https://arxiv.org/abs/2406.08249)  
 **代码**: [https://github.com/kupynorest/instance-augmentation](https://github.com/kupynorest/instance-augmentation)  
 **领域**: 图像分割  
-**关键词**: 数据增强, 实例级增强, 扩散模型, 图像修复, 数据隐私
+**关键词**: 数据增强, 实例级增强, 扩散模型, 图像修复, 数据隐私  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)  
 
 ## 一句话总结
 提出一种基于预训练扩散模型的实例级数据增强方法，通过在保持原始标注不变的前提下逐个重绘图像中的目标实例，显著提升了显著性目标检测、语义分割和目标检测的性能，同时支持数据匿名化。

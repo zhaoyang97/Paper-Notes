@@ -13,6 +13,9 @@ tags:
   - "奖励函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDPO-SR: Group Direct Preference Optimization for One-Step Generative Image Super-Resolution
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Joyies/GDPO  
 **领域**: 图像恢复 / 真实场景超分辨率  
 **关键词**: 一步扩散超分, 偏好优化, DPO, GRPO, 奖励函数  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/](https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/)  
 
 ## 一句话总结
 针对一步扩散超分（one-step Real-ISR）确定性输出导致无法做偏好优化的问题，本文先用"可控噪声注入 + 不等时间步"让一步模型生成多样化候选，再把 DPO 的像素级约束与 GRPO 的组内相对优势融合成 GDPO，并配一个按图像平滑/纹理占比动态加权的奖励函数，在不增加任何推理开销的前提下同时提升保真度和感知质量。

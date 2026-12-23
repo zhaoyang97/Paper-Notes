@@ -13,13 +13,17 @@ tags:
   - "gradient estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Momentum Recalibration in Online Gradient Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.06120](https://arxiv.org/abs/2603.06120)  
 **代码**: [GitHub](https://github.com/LilYau350/SGDF-Optimizer)  
 **领域**: 优化  
-**关键词**: optimizer, momentum, bias-variance tradeoff, optimal linear filter, gradient estimation
+**关键词**: optimizer, momentum, bias-variance tradeoff, optimal linear filter, gradient estimation  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/](https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/)  
 
 ## 一句话总结
 从信号处理视角揭示固定动量系数在偏差-方差权衡上的固有缺陷，提出SGDF优化器，通过在线计算最优时变增益（基于最小均方误差原则）动态平衡梯度估计的噪声抑制和信号保持，在多种视觉任务上超越SGD动量和Adam变体。

@@ -13,13 +13,17 @@ tags:
   - "curiosity drain"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity (GLANCE)
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03782](https://arxiv.org/abs/2605.03782)  
 **代码**: 暂未公开 (无)  
 **领域**: 多模态VLM / 强化学习 / Agent探索  
-**关键词**: VLM agent、好奇心驱动探索、跨模态对齐、internal world model、curiosity drain
+**关键词**: VLM agent、好奇心驱动探索、跨模态对齐、internal world model、curiosity drain  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/](https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/)  
 
 ## 一句话总结
 GLANCE 在 VLM agent 的强化学习里加了一个"想-看对齐"自监督头：让 LLM 在 CoT 里产出的"下一状态预测"通过一个轻量 projector 映射到由 EMA target 视觉编码器编码的真实下一帧表示，预测与实际之间的差距同时充当内在好奇心奖励、视觉编码器的训练信号、以及让 internalized world model "落地"的对齐损失；再配合周期性重置 projector 的课程探索机制对抗好奇心衰退，最终在 5 个 agentic 任务上稳定超过现有 exploitation-only 的 VLM-RL 方法。

@@ -13,13 +13,17 @@ tags:
   - "反应式智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIRA 2: Overcoming Bottlenecks in AI Research Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.26499](https://arxiv.org/abs/2603.26499)  
 **OpenReview**: [https://openreview.net/forum?id=OtCjJw41aB](https://openreview.net/forum?id=OtCjJw41aB)  
 **领域**: LLM Agent  
-**关键词**: AI研究智能体, 自动化机器学习, 进化搜索, 隐式一致评测, 反应式智能体
+**关键词**: AI研究智能体, 自动化机器学习, 进化搜索, 隐式一致评测, 反应式智能体  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/](https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/)  
 
 ## 一句话总结
 AIRA 2 针对 AI 研究智能体在计算吞吐量、验证集过拟合与静态算子上的三大结构性瓶颈，提出了异步多 GPU 稳态进化工作池、隐式一致评测协议（HCE）以及动态交互调试的 ReAct 算子，在 MLE-bench-30 上将 24 小时平均百分位排名提升至 81.5%（72 小时达 83.1%）。

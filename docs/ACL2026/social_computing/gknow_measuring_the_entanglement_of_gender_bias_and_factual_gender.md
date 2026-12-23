@@ -13,13 +13,17 @@ tags:
   - "EAP-IG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GKnow: Measuring the Entanglement of Gender Bias and Factual Gender
 
 **会议**: ACL 2026  
 **arXiv**: [2605.12299](https://arxiv.org/abs/2605.12299)  
 **代码**: https://github.com/leonorv/gknow  
 **领域**: 公平性 / 性别偏见 / 机制可解释性  
-**关键词**: 性别偏见, 事实性别, 电路分析, 神经元消融, EAP-IG
+**关键词**: 性别偏见, 事实性别, 电路分析, 神经元消融, EAP-IG  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/](https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/)  
 
 ## 一句话总结
 本文提出 **GKnow** 基准与一套电路-神经元两级机制分析，证明 LLM 中"性别偏见 (stereotypical gender)"与"事实性别 (factual gender)"在电路层 IoU/cross-task faithfulness 高度重叠、在神经元层共享同一组高 IG 神经元，因此简单的"消融性别偏见神经元"会同时削弱事实性别能力，但在仅评测偏见的 benchmark 上看起来像"成功去偏"，警告这种 debiasing 不可靠。

@@ -13,13 +13,17 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANTIC: Adaptive Neural Temporal In-situ Compressor
 
 **会议**: ICML 2026  
 **arXiv**: [2604.09543](https://arxiv.org/abs/2604.09543)  
 **代码**: https://github.com/AndreiB137/ANTIC  
 **领域**: 科学计算 / 神经压缩 / 神经场  
-**关键词**: 在线压缩, 神经场, 持续微调, LoRA, PDE 仿真
+**关键词**: 在线压缩, 神经场, 持续微调, LoRA, PDE 仿真  
+**网页版**: [https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/](https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/)  
 
 ## 一句话总结
 为了把 PB-EB 级别 PDE 仿真数据"边算边压"，本文提出 ANTIC：用 physics-aware 时间选择器只保留物理上重要的快照，再用神经场 + LoRA 持续微调编码相邻快照之间的残差，在 2D Kolmogorov 流上拿到 435× 压缩、在 4.2 TiB 的 3D 双黑洞合并模拟上拿到 6807× 时空联合压缩。

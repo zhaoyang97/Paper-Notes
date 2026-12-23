@@ -13,13 +13,17 @@ tags:
   - "注意力掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextGen: Contextual Layout Anchoring for Identity-Consistent Multi-Instance Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wEuWyQnLY5](https://openreview.net/forum?id=wEuWyQnLY5)  
 **代码**: https://github.com/nenhang/ContextGen  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 多实例生成、布局控制、身份一致性、Diffusion Transformer、注意力掩码
+**关键词**: 多实例生成、布局控制、身份一致性、Diffusion Transformer、注意力掩码  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/](https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/)  
 
 ## 一句话总结
 ContextGen 在 FLUX.1-Kontext 这套 Diffusion Transformer 上，用「把复合布局图和参考图一起塞进同一条上下文 token 序列」的思路，配合分层注意力掩码（前后层做全局布局锚定 CLA、中间层做实例级身份注入 ICA）和一套不重叠的位置索引，在多个主体的可控生成上同时把布局准确率和身份保真度做到了 SOTA，甚至在身份保持上反超 GPT-4o。

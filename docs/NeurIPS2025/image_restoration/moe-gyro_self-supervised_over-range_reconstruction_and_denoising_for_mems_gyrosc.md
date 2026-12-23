@@ -13,13 +13,17 @@ tags:
   - "信号降噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoE-Gyro: Self-Supervised Over-Range Reconstruction and Denoising for MEMS Gyroscopes
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06318](https://arxiv.org/abs/2506.06318)  
 **代码**: [GitHub](https://github.com/2002-Pan/Moe-Gyro)  
 **领域**: 信号处理/惯性导航/自监督学习  
-**关键词**: MEMS陀螺仪, 自监督学习, Mixture of Experts, 超量程重建, 信号降噪
+**关键词**: MEMS陀螺仪, 自监督学习, Mixture of Experts, 超量程重建, 信号降噪  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/](https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "伪梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/exoskeletonzj/MARS](https://github.com/exoskeletonzj/MARS)  
 **领域**: 强化学习  
 **关键词**: 自动提示优化, 苏格拉底对话, POMDP, Teacher-Critic-Student, 伪梯度  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/](https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/)  
 
 ## 一句话总结
 提出 MARS 五智能体框架做自动提示优化（APO）：Planner 生成任务特定的优化轨迹，Teacher-Critic-Student 三体进行苏格拉底对话式迭代精炼 prompt（模拟文本空间中的伪梯度下降），Target 执行并反馈，整体建模为 POMDP，在 17 个数据集上平均超越前 SOTA（PE2）6.04%（通用任务）和 6.42%（领域任务），且仅需 1-shot 训练数据。

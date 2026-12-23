@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/spard_defending_harmful_fine-tuning_attack_via_safety_projection_with_relevance-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/spard_defending_harmful_fine-tuning_attack_via_safety_projection_with_relevance-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARD: Defending Harmful Fine-Tuning Attack via Safety Projection with Relevance-Diversity Data Selection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28030](https://arxiv.org/abs/2605.28030)  
 **代码**: https://github.com/shuhao02/SPARD (有)  
 **领域**: LLM安全 / 对齐RLHF / 有害微调防御  
-**关键词**: 有害微调攻击, 安全投影, 行列式点过程, 安全约束优化, LoRA
+**关键词**: 有害微调攻击, 安全投影, 行列式点过程, 安全约束优化, LoRA  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/spard_defending_harmful_fine-tuning_attack_via_safety_projection_with_relevance-/](https://papernotes.org/ICML2026/llm_alignment/spard_defending_harmful_fine-tuning_attack_via_safety_projection_with_relevance-/)  
 
 ## 一句话总结
 SPARD 用"安全投影交替优化（SPAG）+ 相关性-多样性 DPP 安全样本选择"两件套，把"微调后模型必须满足安全损失约束"显式写成约束优化问题，每步先做效用更新，再用闭式投影把参数拉回安全半空间，同时只用 3% 任务相关且彼此互异的安全样本，就把四种有害微调攻击的平均 ASR 从 SFT 的 87.93% 砍到 9.45%，几乎不掉下游精度。

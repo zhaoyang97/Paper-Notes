@@ -13,13 +13,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNA-DetectLLM: Unveiling AI-Generated Text via a DNA-Inspired Mutation-Repair Paradigm
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15550](https://arxiv.org/abs/2509.15550)  
 **代码**: [github.com/Xiaoweizhu57/DNA-DetectLLM](https://github.com/Xiaoweizhu57/DNA-DetectLLM)  
 **领域**: AI安全 / AI文本检测  
-**关键词**: AI文本检测, 零样本检测, DNA突变修复, 困惑度, 对抗鲁棒性
+**关键词**: AI文本检测, 零样本检测, DNA突变修复, 困惑度, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/](https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/)  
 
 ## 一句话总结
 本文提出 DNA-DetectLLM，一种受 DNA 突变修复机制启发的零样本 AI 文本检测方法，通过构造理想 AI 序列并量化将输入文本修复到该序列的累积难度作为检测信号，在多个基准数据集上取得 AUROC 相对提升 5.55%、F1 提升 2.08% 的 SOTA 效果。

@@ -15,12 +15,16 @@ tags:
   - "跨规模泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Heuristic Generation Through LLMs with Meta-Optimization
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/yiding-s/MoH](https://github.com/yiding-s/MoH)  
 **领域**: optimization  
 **关键词**: 组合优化, 启发式生成, 大语言模型, 元优化, 元学习, LLM-EC, 跨规模泛化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/](https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/)  
 
 ## 一句话总结
 MoH 把 LLM 生成启发式的层级从"用固定进化算法演化启发式"上抬一层，让 LLM 在外层迭代地"造优化器"——通过自调用产生一群多样的启发式优化器，再用多任务效用挑出最优的当作下一轮的元优化器，从而摆脱手工预设进化框架的约束、显著提升跨规模泛化能力。

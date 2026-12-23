@@ -13,6 +13,9 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global and Local Topology-Aware Graph Generation via Dual Conditioning Diffusion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图生成 / 隐空间扩散模型  
 **关键词**: 图生成, 隐空间扩散, 全局-局部依赖, 双向条件, 分子生成  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/](https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/)  
 
 ## 一句话总结
 DualDiff 把图同时拆成节点级（局部）和聚类级（全局）两条扩散支路，并用一套「双向条件」机制让全局与局部信息在去噪过程中交替互为条件，从而在统一隐空间里联合建模 $p(Z_l, Z_g)$，显著提升了通用图与分子图的生成质量。

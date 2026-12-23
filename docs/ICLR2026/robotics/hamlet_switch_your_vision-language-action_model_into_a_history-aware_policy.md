@@ -14,6 +14,9 @@ tags:
   - "长时序操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAMLET: Switch Your Vision-Language-Action Model into a History-Aware Policy
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://myungkyukoo.github.io/hamlet/](https://myungkyukoo.github.io/hamlet/)  
 **领域**: 机器人 / 具身智能 (VLA, 历史感知策略)  
 **关键词**: Vision-Language-Action, 历史感知, moment token, 时间对比学习, 记忆模块, 长时序操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/](https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/)  
 
 ## 一句话总结
 HAMLET 通过给预训练 VLA 追加少量可学习的 moment token（用时间对比学习初始化）和一个轻量记忆模块，让"只看当前帧"的 VLA 以即插即用、近乎零开销的方式获得历史感知能力，在真实长时序任务上把成功率从 29.2% 拉到 76.4%。

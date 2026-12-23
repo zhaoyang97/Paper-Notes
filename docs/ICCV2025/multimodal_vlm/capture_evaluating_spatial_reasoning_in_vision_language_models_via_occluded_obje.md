@@ -13,13 +13,17 @@ tags:
   - "counting benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.15485](https://arxiv.org/abs/2504.15485)  
 **代码**: [https://github.com/atinpothiraj/CAPTURe](https://github.com/atinpothiraj/CAPTURe)  
 **领域**: 多模态VLM  
-**关键词**: VLM evaluation, spatial reasoning, amodal completion, occlusion, counting benchmark
+**关键词**: VLM evaluation, spatial reasoning, amodal completion, occlusion, counting benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/](https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/)  
 
 ## 一句话总结
 本文提出CAPTURe基准，通过要求VLM在遮挡场景中对规律排列的物体进行"模态补全计数"（amodal counting），系统评估VLM的空间推理和世界模型构建能力，发现即使最强的GPT-4o在遮挡场景下也有14.75%的计数误差，而人类几乎无误差。

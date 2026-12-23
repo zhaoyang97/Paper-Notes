@@ -13,13 +13,17 @@ tags:
   - "DUSt3R"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D$^2$USt3R: Enhancing 3D Reconstruction for Dynamic Scenes
 
 **会议**: NEURIPS2025  
 **arXiv**: [2504.06264](https://arxiv.org/abs/2504.06264)  
 **代码**: [cvlab-kaist/DDUSt3R](https://cvlab-kaist.github.io/DDUSt3R)  
 **领域**: 重建与渲染  
-**关键词**: dynamic 3D reconstruction, pointmap regression, dense correspondence, optical flow, DUSt3R
+**关键词**: dynamic 3D reconstruction, pointmap regression, dense correspondence, optical flow, DUSt3R  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/](https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/)  
 
 ## 一句话总结
 提出 Static-Dynamic Aligned Pointmap (SDAP) 表示，将静态和动态区域的 3D 对齐统一建模，使 DUSt3R 系列方法能够在动态场景中实现准确的稠密三维重建与对应关系估计。

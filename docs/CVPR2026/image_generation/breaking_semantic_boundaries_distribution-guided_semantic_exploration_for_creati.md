@@ -13,6 +13,9 @@ tags:
   - "编码器-解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 扩散模型 / 创意图像生成  
 **关键词**: 创意生成, 分布条件生成, 概念融合, 语义探索, 编码器-解码器  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/](https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/)  
 
 ## 一句话总结
 把"生成全新概念"重新表述为"以类别分布为条件的图像合成"，用一个轻量 encoder–decoder（DisTok）把任意类别分布或随机隐向量解码成可塞进 prompt 的"创意 token"，统一了可控的条件探索与开放式的无条件探索，在创意生成的文图对齐与人类偏好上达到 SOTA，且比同类方法快 13–40 倍。

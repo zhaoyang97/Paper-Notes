@@ -13,13 +13,17 @@ tags:
   - "概率平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaterMod: Modular Token-Rank Partitioning for Probability-Balanced LLM Watermarking
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.07863](https://arxiv.org/abs/2511.07863)  
 **代码**: [github](https://github.com/Shinwoo-Park/WaterMod)  
 **领域**: AI安全  
-**关键词**: LLM水印, 文本水印, 模算术, 零比特/多比特水印, 概率平衡
+**关键词**: LLM水印, 文本水印, 模算术, 零比特/多比特水印, 概率平衡  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/](https://papernotes.org/AAAI2026/llm_safety/watermod_modular_token-rank_partitioning_for_probability-balanced_llm_watermarki/)  
 
 ## 一句话总结
 

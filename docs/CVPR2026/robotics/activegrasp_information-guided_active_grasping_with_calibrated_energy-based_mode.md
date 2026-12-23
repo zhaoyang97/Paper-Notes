@@ -13,13 +13,17 @@ tags:
   - "模型校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveGrasp: Information-Guided Active Grasping with Calibrated Energy-based Model
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.12795](https://arxiv.org/abs/2511.12795)  
 **代码**: https://rpfey.github.io/activegrasp/ (项目主页)  
 **领域**: 机器人 / 主动感知 / 抓取  
-**关键词**: 主动抓取, Next-Best-View, 能量模型, SE(3) 流形, 模型校准
+**关键词**: 主动抓取, Next-Best-View, 能量模型, SE(3) 流形, 模型校准  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/](https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/)  
 
 ## 一句话总结
 针对杂乱场景下机器人靠有限视角难以抓准目标的问题，ActiveGrasp 用一个**校准过的能量模型**直接在 SE(3) 流形上建模抓取分布，把"下一最佳视角"的信息增益定义为**抓取成功熵的下降量**，从而把机器人引导到"抓取最不确定"的区域，在仿真和真机上以更少视角预算取得最高成功率（仿真 79% SR）。

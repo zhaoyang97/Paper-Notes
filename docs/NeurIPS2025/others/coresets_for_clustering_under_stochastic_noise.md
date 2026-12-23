@@ -12,12 +12,16 @@ tags:
   - "代理误差度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coresets for Clustering Under Stochastic Noise
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23438](https://arxiv.org/abs/2510.23438)  
 **领域**: 其他  
-**关键词**: Coreset, 聚类, 随机噪声, k-Means, 代理误差度量
+**关键词**: Coreset, 聚类, 随机噪声, k-Means, 代理误差度量  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/](https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/)  
 
 ## 一句话总结
 首次系统研究噪声数据下 $(k,z)$-聚类 coreset 构造问题，提出新的代理误差度量 $\mathsf{Err}_\alpha$ 替代传统 $\mathsf{Err}$，在温和数据假设下实现 coreset 大小缩减 $\text{poly}(k)$ 倍、质量保证收紧 $\text{poly}(k)$ 倍，并设计噪声感知的 cluster-wise 采样算法。

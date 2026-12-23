@@ -13,13 +13,17 @@ tags:
   - "人类偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM 3D: 3Dfy Anything in Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SAM_3D_3Dfy_Anything_in_Images_CVPR_2026_paper.html)  
 **代码**: https://ai.meta.com/sam3d  
 **领域**: 重建与渲染  
-**关键词**: 单图3D重建, 生成式重建, 流匹配, 数据引擎, 人类偏好对齐
+**关键词**: 单图3D重建, 生成式重建, 流匹配, 数据引擎, 人类偏好对齐  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/](https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/)  
 
 ## 一句话总结
 SAM 3D 是一个从**单张自然图像**出发、为图中任意物体重建完整 3D 形状/纹理/布局的生成式基础模型，靠"模型在环 + 人类标注"的数据飞轮和 LLM 式多阶段训练突破了真实世界 3D 数据稀缺的壁垒，在真实物体与场景上对此前 SOTA 拿到至少 5:1 的人类偏好胜率。

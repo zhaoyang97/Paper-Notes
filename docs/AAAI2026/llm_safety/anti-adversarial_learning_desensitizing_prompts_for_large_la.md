@@ -13,6 +13,9 @@ tags:
   - "代理模型梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-adversarial Learning: Desensitizing Prompts for Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/riken01/PromptObfus](https://github.com/riken01/PromptObfus)  
 **领域**: AI安全 / LLM隐私保护  
 **关键词**: prompt脱敏, 反对抗学习, 隐私保护, 掩码语言模型, 代理模型梯度  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/](https://papernotes.org/AAAI2026/llm_safety/anti-adversarial_learning_desensitizing_prompts_for_large_la/)  
 
 ## 一句话总结
 提出 PromptObfus，通过"反对抗学习"思路将用户 prompt 中的敏感词替换为语义不同但不影响任务输出的词，从而在不降低远端 LLM 任务表现的前提下彻底消除显式隐私泄露，并将隐式隐私推理攻击成功率降低 62.70%。

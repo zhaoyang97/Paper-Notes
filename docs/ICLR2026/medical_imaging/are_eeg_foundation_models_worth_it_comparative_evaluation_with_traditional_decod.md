@@ -13,13 +13,17 @@ tags:
   - "缩放律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are EEG Foundation Models Worth It? Comparative Evaluation with Traditional Decoders in Diverse BCI Tasks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5Xwm8e6vbh](https://openreview.net/forum?id=5Xwm8e6vbh)  
 **代码**: https://github.com/LiuyinYang1101/STEEGFormer  
 **领域**: 医学图像 / EEG 脑信号解码 / 基础模型评测  
-**关键词**: EEG 基础模型, BCI, 评测基准, 线性探测, 缩放律
+**关键词**: EEG 基础模型, BCI, 评测基准, 线性探测, 缩放律  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/](https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/)  
 
 ## 一句话总结
 作者在 7 个分类任务 + 2 个回归任务、6 种评测协议下对 5 个主流 EEG 基础模型做了带统计检验的系统对照，并提出一个只用掩码自编码（MAE）在 800 万段原始 EEG 上预训练的简单 ViT 基线 ST-EEGFormer，结论是：基础模型只在数据充足的群体级解码里有明显优势，在数据稀缺的个体级场景常常跑不赢紧凑的 CNN 甚至经典非神经网络解码器，线性探测普遍很弱，且看不到清晰的缩放律。

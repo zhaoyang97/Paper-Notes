@@ -13,6 +13,9 @@ tags:
   - "deblurring"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Jho-Yonsei/CoMoGaussian](https://github.com/Jho-Yonsei/CoMoGaussian) (项目页面: [https://Jho-Yonsei.github.io/CoMoGaussian/](https://Jho-Yonsei.github.io/CoMoGaussian/))  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, motion blur, neural ODE, camera trajectory, deblurring  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/](https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/)  
 
 ## 一句话总结
 用Neural ODE建模曝光时间内的连续相机运动轨迹，结合刚体变换和可学习的连续运动修正(CMR)变换，从运动模糊图像重建清晰3D高斯场景，在所有benchmark上大幅超越SOTA。

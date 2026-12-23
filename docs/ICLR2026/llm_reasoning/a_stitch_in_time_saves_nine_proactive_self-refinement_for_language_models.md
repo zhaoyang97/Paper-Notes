@@ -13,13 +13,17 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Stitch in Time Saves Nine: Proactive Self-Refinement for Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0GaCfBRFnf](https://openreview.net/forum?id=0GaCfBRFnf)  
 **代码**: https://github.com/JinyiHan99/Proactive-Self-Refine-in-LLMs/  
 **领域**: LLM推理  
-**关键词**: 自精炼, 强化学习, GRPO, 过程内精炼, 奖励设计
+**关键词**: 自精炼, 强化学习, GRPO, 过程内精炼, 奖励设计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/)  
 
 ## 一句话总结
 PASR 用强化学习（GRPO）训练 LLM 在**生成过程中**主动决定"是否/何时/如何"精炼自己的推理轨迹（而非生成完再返工），并设计了一套"对比式精炼奖励"鼓励有价值的修正；在 Qwen3-8B 上相比标准生成把平均 token 消耗降低 41.6% 的同时准确率提升 8.2%。

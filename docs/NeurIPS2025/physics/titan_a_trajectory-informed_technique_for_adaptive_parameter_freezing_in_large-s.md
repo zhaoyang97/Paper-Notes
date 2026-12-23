@@ -13,13 +13,17 @@ tags:
   - "深度学习辅助量子计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TITAN: A Trajectory-Informed Technique for Adaptive Parameter Freezing in Large-Scale VQE
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15193](https://arxiv.org/abs/2509.15193)  
 **代码**: GitHub (开源)  
 **领域**: 物理学  
-**关键词**: VQE, 参数冻结, barren plateau, 量子化学, 深度学习辅助量子计算
+**关键词**: VQE, 参数冻结, barren plateau, 量子化学, 深度学习辅助量子计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/](https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/)  
 
 ## 一句话总结
 提出TITAN框架，用深度学习模型预测VQE中的"冻结参数"（训练过程中始终不活跃的参数），在初始化阶段即冻结40-60%参数，实现最高3倍收敛加速和40-60%电路评估量减少，在30量子比特的分子系统上匹配或超越基线精度。

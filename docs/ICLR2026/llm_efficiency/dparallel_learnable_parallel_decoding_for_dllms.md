@@ -14,6 +14,9 @@ tags:
   - "Dream"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dParallel: Learnable Parallel Decoding for dLLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/czg1225/dParallel](https://github.com/czg1225/dParallel)  
 **领域**: LLM 推理加速 / 扩散语言模型 / 并行解码  
 **关键词**: diffusion LLM, parallel decoding, certainty-forcing distillation, self-distillation, LLaDA, Dream  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/](https://papernotes.org/ICLR2026/llm_efficiency/dparallel_learnable_parallel_decoding_for_dllms/)  
 
 ## 一句话总结
 通过"确定性强制蒸馏"把扩散语言模型(dLLM)原本"逐字串行收敛"的预测确定性改造成"并行同时收敛",让 LLaDA-8B 在 GSM8K 上把解码步数从 256 砍到 30(8.5× 加速)而精度不降。

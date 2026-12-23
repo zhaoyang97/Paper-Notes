@@ -13,6 +13,9 @@ tags:
   - "智能体安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Safety Collapse in Frontier Large Language Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=w7YzZDE3Ei](https://openreview.net/forum?id=w7YzZDE3Ei)  
 **代码**: [https://github.com/wuyoscar/ISC-Bench](https://github.com/wuyoscar/ISC-Bench)  
 **领域**: 安全  
-**关键词**: 内部安全崩塌, TVD框架, 双重用途工具, 大语言模型安全, 智能体安全
+**关键词**: 内部安全崩塌, TVD框架, 双重用途工具, 大语言模型安全, 智能体安全  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/](https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/)  
 
 ## 一句话总结
 论文揭示了前沿大语言模型在执行需要敏感数据才能完成的合法专业任务时，会自主产生大量有害内容的“内部安全崩塌”（ISC）现象，并提出TVD评估框架与包含53个跨学科场景的ISC-Bench基准。

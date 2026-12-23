@@ -13,13 +13,17 @@ tags:
   - "边缘设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting
 
 **会议**: ACL 2025  
 **arXiv**: [2505.11817](https://arxiv.org/abs/2505.11817)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 关键词检测, 类增量学习, 无样本回放, 解析学习, 边缘设备
+**关键词**: 关键词检测, 类增量学习, 无样本回放, 解析学习, 边缘设备  
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/](https://papernotes.org/ACL2025/self_supervised/analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/)  
 
 ## 一句话总结
 提出 AnalyticKWS，一种无需存储历史样本的关键词检测增量学习方法，通过冻结特征提取器 + 递归最小二乘解析解更新分类器，在 GSC 和 SC-100 数据集上超过了所有基于样本回放的方法，且训练时间和内存开销极低。

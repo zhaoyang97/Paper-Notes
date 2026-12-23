@@ -13,13 +13,17 @@ tags:
   - "时变混淆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overlap-Weighted Orthogonal Meta-Learner for Treatment Effect Estimation over Time
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0Xi3WDwd5w](https://openreview.net/forum?id=0Xi3WDwd5w)  
 **代码**: https://github.com/konstantinhess/wo_learner_timeseries  
 **领域**: 因果推断 / 时序处理效应估计  
-**关键词**: 异质处理效应、Neyman 正交、重叠权重、元学习器、时变混淆
+**关键词**: 异质处理效应、Neyman 正交、重叠权重、元学习器、时变混淆  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/](https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/)  
 
 ## 一句话总结
 本文提出 WO-learner（overlap-weighted orthogonal meta-learner），通过在训练样本上加一个"重叠权重"把估计聚焦到那些真正有可能接受目标干预序列的样本，并配套一个 Neyman 正交的加权总体风险函数，从而在时序处理效应估计中"重叠概率随预测步长指数衰减"的低重叠场景下保持稳定，在合成、半合成与真实数据上全面超越现有元学习器。

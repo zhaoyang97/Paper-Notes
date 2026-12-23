@@ -12,6 +12,9 @@ tags:
   - "乘法误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning for Decision Trees with Provable Guarantees
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 主动学习 / 理论  
 **关键词**: 主动学习, 决策树, 标签复杂度, 不一致系数, 乘法误差  
+**网页版**: [https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/](https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/)  
 
 ## 一句话总结
 为决策树主动学习提供首个理论保证：(1) 首次分析决策树的不一致系数（disagreement coefficient）并给出 $O(\ln^{OPT}(n))$ 上界；(2) 提出首个达到乘法误差 $(1+\epsilon)$ 保证的二分类主动学习算法；结合两者实现数据集大小的多对数标签复杂度。

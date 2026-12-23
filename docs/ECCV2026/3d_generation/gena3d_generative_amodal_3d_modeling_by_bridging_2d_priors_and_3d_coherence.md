@@ -13,6 +13,9 @@ tags:
   - "稀疏视图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GENA3D: Generative Amodal 3D Modeling by Bridging 2D Priors and 3D Coherence
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目**: [https://colezwhy.github.io/gena3d/](https://colezwhy.github.io/gena3d/)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 非模态3D生成, 2D先验与3D一致性, 多视图融合, 立体几何条件, 稀疏视图重建
+**关键词**: 非模态3D生成, 2D先验与3D一致性, 多视图融合, 立体几何条件, 稀疏视图重建  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/](https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/)  
 
 ## 一句话总结
 GENA3D 提出一种生成式非模态 3D 建模框架，通过 View-Wise Cross Attention 并行融合多视图 2D 补全特征、Stereo-Conditioned Cross Attention 将 MVS 点云作为几何门控注入注意力 logits，在稀疏遮挡输入下同时实现生成多样性与几何一致性，在 GSO 数据集上 FID 达 30.73（4视图），相比 Amodal3R 提升 4.4，且可见区域 SSIM 达到 0.838。

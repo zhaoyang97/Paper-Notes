@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AirSim360: A Panoramic Simulation Platform within Drone View
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_AirSim360_A_Panoramic_Simulation_Platform_within_Drone_View_CVPR_2026_paper.html)  
 **代码**: 待开源（作者承诺公开工具包、插件与数据集）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 全景仿真、无人机、闭环模拟、全向感知、合成数据
+**关键词**: 全景仿真、无人机、闭环模拟、全向感知、合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/](https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/)  
 
 ## 一句话总结
 基于 Unreal Engine（兼容 UE 4.27–5.6）搭一个面向无人机视角的 360° 全景闭环仿真平台 AirSim360，配套"渲染对齐的像素级标注、可交互行人系统、自动轨迹生成"三件套工具链，一口气合成 6 万多帧带深度/全景分割/3D 关键点的全向数据，并在深度估计、分割、行人测距、视觉语言导航等五类任务上证明合成数据能迁移到真实场景。

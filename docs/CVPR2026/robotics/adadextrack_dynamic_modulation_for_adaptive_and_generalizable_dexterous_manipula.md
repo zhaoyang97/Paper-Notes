@@ -13,6 +13,9 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDexTrack: Dynamic Modulation for Adaptive and Generalizable Dexterous Manipulation Tracking
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://janebek.github.io/AdaDexTrack （未见公开代码仓库）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 灵巧操作, 手物交互跟踪, 语言引导, 在环调制, sim-to-real  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/](https://papernotes.org/CVPR2026/robotics/adadextrack_dynamic_modulation_for_adaptive_and_generalizable_dexterous_manipula/)  
 
 ## 一句话总结
 AdaDexTrack 把"语言指令 → 灵巧手物交互"重新定义为**可调制的跟踪**：用一个蒸馏出来的通用跟踪器当"技能载体"，再在反馈环里塞一个 RL 训练的调制器，从「参考轨迹 / 物体隐变量 / 位置目标」三个接口实时纠偏，从而把含噪的文本生成参考稳定地执行成长程、抗漂移的操作，并实现零样本 sim-to-real。

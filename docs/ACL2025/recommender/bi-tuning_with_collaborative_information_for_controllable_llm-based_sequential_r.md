@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation
 
 **会议**: ACL 2025  
 **arXiv**: [2409.01605](https://arxiv.org/abs/2409.01605)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: 序列推荐、大语言模型、双端调优、协同信息、参数高效
+**关键词**: 序列推荐、大语言模型、双端调优、协同信息、参数高效  
+**网页版**: [https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/](https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/)  
 
 ## 一句话总结
 本文提出Laser框架，通过在LLM输入的前缀和后缀分别插入可训练虚拟token（Bi-Tuning），将用户-物品协同信息注入冻结的LLM，并设计基于MoE的M-Former来捕获不同类型用户的差异化特征，实现参数高效的序列推荐。

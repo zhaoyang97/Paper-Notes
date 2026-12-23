@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MORE-STEM: Long-Short MemOry REcall and Spatio-TEmporal Consistency Model for Query-Driven 3D/4D Point Cloud Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MORE-STEM_Long-Short_MemOry_REcall_and_Spatio-TEmporal_Consistency_Model_for_Query-Driven_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  
 **领域**: 3D表示与场景理解  
-**关键词**: 4D点云分割、指令分割、时空一致性、记忆机制、跨模态对齐
+**关键词**: 4D点云分割、指令分割、时空一致性、记忆机制、跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/](https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/)  
 
 ## 一句话总结
 针对"语言驱动的 3D 分割只能处理静态单帧、无法理解动态场景"的痛点，MORE-STEM 把查询驱动分割从 3D 扩到 4D 点云序列，用跨帧文本-视觉对齐 + 时空一致性建模（状态空间 + 稀疏 Transformer）+ 长短期记忆召回三个模块串起来，并构建了首个室外 3D/4D 指令分割基准 InstructKITTI，在指令/指代/语义多个分割任务上同时刷 SOTA。

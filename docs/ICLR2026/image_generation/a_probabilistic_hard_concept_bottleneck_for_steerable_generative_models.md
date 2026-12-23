@@ -13,6 +13,9 @@ tags:
   - "生成模型评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Probabilistic Hard Concept Bottleneck for Steerable Generative Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mariamartinezgarcia/vhcb  
 **领域**: 图像生成 / 可控生成 / 可解释生成模型  
 **关键词**: 概念瓶颈, 可控生成, 硬概念, 二值VAE, 生成模型评测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/](https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/)  
 
 ## 一句话总结
 

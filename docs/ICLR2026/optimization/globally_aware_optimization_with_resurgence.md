@@ -14,6 +14,9 @@ tags:
   - "全局信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Globally Aware Optimization with Resurgence
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 非凸优化, resurgence theory, Borel 变换, 配分函数, 学习率自适应, 全局信息  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/](https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/)  
 
 ## 一句话总结
 本文把数学物理里的 **resurgence（再现/复活）理论**搬进神经网络优化：先算参数空间配分函数 $Z(g)=\int e^{-L(\theta)/g}\,d\theta$ 的发散渐近级数，再用 Borel 变换把级数的奇点一一对应到损失函数所有临界点的取值，从而为局部梯度优化器提供"目标损失值"这一**全局信息**，包成可即插的学习率调度器 SURGE。

@@ -13,13 +13,17 @@ tags:
   - "文生图扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning by Analogy: A Causal Framework for Compositional Generalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Learning_by_Analogy_A_Causal_Framework_for_Compositional_Generalization_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自监督 / 因果表示学习 / 扩散模型  
-**关键词**: 组合泛化, 因果模块化, 隐变量层次模型, 可辨识性, 文生图扩散
+**关键词**: 组合泛化, 因果模块化, 隐变量层次模型, 可辨识性, 文生图扩散  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/](https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/)  
 
 ## 一句话总结
 本文用因果语言（模块化 + 最小变化原则）把"靠类比做组合泛化"这一人类认知形式化成一个隐变量层次生成过程，证明了该结构既能支撑复杂概念交互的组合泛化、又可从图文对中可辨识地恢复，并据此把扩散时间步解读为概念层级、做出 HierDiff，在 DPG-Bench 上从 ELLA 的 74.91 提升到 79.28。

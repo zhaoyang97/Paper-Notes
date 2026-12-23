@@ -13,13 +13,17 @@ tags:
   - "协同推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hypergraph-State Collaborative Reasoning for Multi-Object Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Hypergraph-State_Collaborative_Reasoning_for_Multi-Object_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/SkyeSong38/HyperMOT （有）  
 **领域**: 视频理解 / 多目标跟踪  
-**关键词**: 多目标跟踪, 运动估计, 超图, 状态空间模型, 协同推理
+**关键词**: 多目标跟踪, 运动估计, 超图, 状态空间模型, 协同推理  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/](https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/)  
 
 ## 一句话总结
 针对多目标跟踪里运动估计"各目标独立预测、易抖动、遮挡即断"的老毛病，本文提出 HyperSSM：用超图把运动状态相近的目标连成超边做"群体共识"，再把超图卷积嵌进状态空间模型（SSM）的状态转移里同时管时间平滑，从而让相关目标互相约束、彼此补全运动，在 MOT17/MOT20/DanceTrack/SportsMOT 四个线性与非线性基准上都拿到 SOTA。

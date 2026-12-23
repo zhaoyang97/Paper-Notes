@@ -7,7 +7,12 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Dual-Perspective NLG Meta-Evaluation Framework with Automatic Benchmark and Better Interpretability
+
+**网页版**: [https://papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/](https://papernotes.org/ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

@@ -13,13 +13,17 @@ tags:
   - "sanity check"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: All Current Generative Fidelity and Diversity Metrics are Flawed
 
 **会议**: ICML2025  
 **arXiv**: [2505.22450](https://arxiv.org/abs/2505.22450)  
 **代码**: [vanderschaarlab/position-fidelity-diversity-metrics-flawed](https://github.com/vanderschaarlab/position-fidelity-diversity-metrics-flawed)  
 **领域**: 图像生成  
-**关键词**: 生成模型评估, fidelity/diversity 指标, precision/recall, 合成数据质量, sanity check
+**关键词**: 生成模型评估, fidelity/diversity 指标, precision/recall, 合成数据质量, sanity check  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/](https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/)  
 
 ## 一句话总结
 

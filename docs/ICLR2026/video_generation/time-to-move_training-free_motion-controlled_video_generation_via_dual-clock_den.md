@@ -13,13 +13,17 @@ tags:
   - "外观控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-to-Move: Training-Free Motion-Controlled Video Generation via Dual-Clock Denoising
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OxO9OSYVw5](https://openreview.net/forum?id=OxO9OSYVw5)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: 运动可控视频生成, 图像到视频扩散, 免训练控制, 双时钟去噪, 外观控制
+**关键词**: 运动可控视频生成, 图像到视频扩散, 免训练控制, 双时钟去噪, 外观控制  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/](https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/)  
 
 ## 一句话总结
 Time-to-Move 把用户用拖拽或深度重投影得到的粗糙动画当作运动草图，通过首帧图像锚定外观，并在采样时对受控区域和非受控区域使用不同噪声时钟，从而在不训练、不改 backbone 的情况下实现精确运动与像素级外观控制。

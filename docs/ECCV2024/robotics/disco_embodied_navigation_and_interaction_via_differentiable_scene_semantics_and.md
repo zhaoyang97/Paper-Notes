@@ -14,13 +14,17 @@ tags:
   - "ALFRED"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Embodied Navigation and Interaction via Differentiable Scene Semantics and Dual-Level Control
 
 **会议**: ECCV2024  
 **arXiv**: [2407.14758](https://arxiv.org/abs/2407.14758)  
 **代码**: [AllenXuuu/DISCO](https://github.com/AllenXuuu/DISCO)  
 **领域**: 机器人  
-**关键词**: embodied navigation, mobile manipulation, differentiable scene representation, affordance, dual-level control, ALFRED
+**关键词**: embodied navigation, mobile manipulation, differentiable scene representation, affordance, dual-level control, ALFRED  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)  
 
 ## 一句话总结
 

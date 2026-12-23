@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mocap-2-to-3: Multi-view Lifting for Monocular Motion Recovery with 2D Pretraining
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Mocap-2-to-3_Multi-view_Lifting_for_Monocular_Motion_Recovery_with_2D_Pretraining_CVPR_2026_paper.html)  
 **代码**: https://wangzhumei.github.io/mocap-2-to-3/ (项目页)  
 **领域**: 人体理解 / 单目人体动作恢复 / 扩散模型  
-**关键词**: 单目动作捕捉, 多视角提升, 2D 预训练, 绝对位姿, 扩散模型
+**关键词**: 单目动作捕捉, 多视角提升, 2D 预训练, 绝对位姿, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/](https://papernotes.org/CVPR2026/human_understanding/mocap-2-to-3_multi-view_lifting_for_monocular_motion_recovery_with_2d_pretrainin/)  
 
 ## 一句话总结
 Mocap-2-to-3 把"从单目 2D 姿态恢复 3D 动作"重新表述成多视角合成问题：先用海量 2D 数据预训练一个单视角运动扩散模型、再在少量 3D 数据上做多视角微调，配合解耦的局部姿态/全局位移表征与地面点图约束，从单目输入恢复出带米制绝对位置的全身动作，在 RICH/AIST++ 上同时打败了相机空间与世界坐标的 SOTA。

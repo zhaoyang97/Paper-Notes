@@ -13,13 +13,17 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViewSRD: 3D Visual Grounding via Structured Multi-View Decomposition
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.11261](https://arxiv.org/abs/2507.11261)  
 **代码**: [https://github.com/visualjason/ViewSRD](https://github.com/visualjason/ViewSRD)  
 **领域**: 多模态VLM  
-**关键词**: 3D视觉定位, 多视角, 查询分解, 跨模态视角token, 空间推理
+**关键词**: 3D视觉定位, 多视角, 查询分解, 跨模态视角token, 空间推理  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/](https://papernotes.org/ICCV2025/multimodal_vlm/viewsrd_3d_visual_grounding_via_structured_multi-view_decomposition/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "容量松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.06006](https://arxiv.org/abs/2610.06006)  
 **OpenReview**: [https://openreview.net/forum?id=ZZ2jyq4qFC](https://openreview.net/forum?id=ZZ2jyq4qFC)  
 **领域**: 强化学习  
-**关键词**: 上下文排队老虎机, 逻辑斯蒂老虎机, 队列长度遗憾, 任意时刻最优算法, 容量松弛
+**关键词**: 上下文排队老虎机, 逻辑斯蒂老虎机, 队列长度遗憾, 任意时刻最优算法, 容量松弛  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/](https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/)  
 
 ## 一句话总结
 本文针对上下文排队老虎机（CQB）提出了任意时刻、无需已知时间范围的算法 WISE，在更弱的容量松弛条件且无需特征协方差最小特征值下界的前提下，实现了速率最优的 $\widetilde{\mathcal{O}}(t^{-1/2})$ 队列长度遗憾，并给出了首个刻画容量松弛退化效应的极小极大下界。

@@ -13,13 +13,17 @@ tags:
   - "Mamba-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.13623](https://arxiv.org/abs/2411.13623)  
 **代码**: [github](https://github.com/KatherLab/COBRA)  
 **领域**: 医学图像  
-**关键词**: 全切片图像表征学习, 自监督学习, 对比学习, 基础模型无关, Mamba-2
+**关键词**: 全切片图像表征学习, 自监督学习, 对比学习, 基础模型无关, Mamba-2  
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/](https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/)  
 
 ## 一句话总结
 

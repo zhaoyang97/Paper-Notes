@@ -13,13 +13,17 @@ tags:
   - "可控性评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_A_Self-Conditioned_Representation_Guided_Diffusion_Model_for_Realistic_Text-to-LiDAR_Scene_CVPR_2026_paper.html)  
 **代码**: https://github.com/QWTforGithub/T2LDM  
 **领域**: 扩散模型 / 自动驾驶 / 3D 场景生成  
-**关键词**: 文本到LiDAR生成、扩散模型、表征引导、方向位置编码、可控性评测
+**关键词**: 文本到LiDAR生成、扩散模型、表征引导、方向位置编码、可控性评测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/](https://papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/)  
 
 ## 一句话总结
 T2LDM 用一个训练时辅助、推理时丢弃的"引导网络"给去噪网络注入几何重建监督（SCRG），再加一个方向位置编码（DPE）纠正环形投影带来的街道扭曲，在 Text-LiDAR 配对极度稀缺的条件下也能生成结构精细、可控的 LiDAR 场景，并配套提出可控性 benchmark T2nuScenes 和 TBR 指标。

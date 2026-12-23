@@ -13,13 +13,17 @@ tags:
   - "时序偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Spoken Dialogue Models from User Interactions
 
 **会议**: ICML2025  
 **arXiv**: [2506.21463](https://arxiv.org/abs/2506.21463)  
 **代码**: 无  
 **领域**: 图像分割  
-**关键词**: 全双工语音对话, 偏好对齐, DPO, AI反馈, 时序偏好
+**关键词**: 全双工语音对话, 偏好对齐, DPO, AI反馈, 时序偏好  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/](https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/)  
 
 ## 一句话总结
 首次为全双工语音对话模型（Moshi）设计完整的偏好对齐框架，从15万+条真实用户语音对话中自动构建内容+时序两类偏好对，通过仅在文本token上做DPO-LN对齐，QA平均提升3.1%、安全性提升6.9%，并通过人类评估确认多轮对话质量的改善。

@@ -14,6 +14,9 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamic Causal Graphs Under Parametric Uncertainty via Polynomial Chaos Expansions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 因果发现  
 **关键词**: 因果发现, 参数不确定性, 多项式混沌展开 (PCE), 动态因果图, 工业过程, 不确定性量化  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/](https://papernotes.org/ICLR2026/causal_inference/learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos/)  
 
 ## 一句话总结
 把每条因果边的强度从"静态权重"升级成"操作参数 $\xi$ 的函数"，用多项式混沌展开 (PCE) 把这个函数学出来，从而发现随运行工况动态变化的因果结构，并给出可证明的可识别性与收敛保证。

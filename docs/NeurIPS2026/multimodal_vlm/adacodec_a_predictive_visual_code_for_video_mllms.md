@@ -14,6 +14,9 @@ tags:
   - "高效视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCodec: A Predictive Visual Code for Video MLLMs
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2606.02569](https://arxiv.org/abs/2606.02569)  
 **代码**: [https://HaowenHou.github.io/AdaCodec-Page/](https://HaowenHou.github.io/AdaCodec-Page/)  
 **领域**: 多模态VLM  
-**关键词**: 视频多模态大模型, 预测视觉编码, 运动残差表征, 自适应GOP, 高效视频理解
+**关键词**: 视频多模态大模型, 预测视觉编码, 运动残差表征, 自适应GOP, 高效视频理解  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/](https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/)  
 
 ## 一句话总结
 AdaCodec 用完整 ViT token 表示参考帧，用紧凑的运动残差 P-token 表示可预测帧：在五个通用视频基准的效率实验中节省 84.7% 的视觉 token 并降低首 token 时延，在可比 token 预算下则在 11 项基准上均优于逐帧 RGB 基线。

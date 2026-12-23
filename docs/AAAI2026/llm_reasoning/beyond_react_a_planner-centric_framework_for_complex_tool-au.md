@@ -13,6 +13,9 @@ tags:
   - "多工具编排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/weixiaolong94-hub/Beyond-React](https://github.com/weixiaolong94-hub/Beyond-React)  
 **领域**: Agent / LLM  
 **关键词**: 工具增强LLM, DAG规划, Plan-Execute范式, GRPO强化学习, 多工具编排  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/](https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/)  
 
 ## 一句话总结
 提出以Planner为核心的Plan-Execute框架，将复杂查询转化为DAG执行计划，通过SFT+GRPO两阶段训练专门的Planner模型，在ComplexTool-Plan和StableToolBench上超越ReAct等反应式方法，用更少推理步骤实现更高成功率。

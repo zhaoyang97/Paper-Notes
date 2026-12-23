@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction for Zero-Shot Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.24693](https://arxiv.org/abs/2505.24693)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 共形预测, 零样本, 不确定性, 校准, CLIP
+**关键词**: 共形预测, 零样本, 不确定性, 校准, CLIP  
+**网页版**: [https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/](https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/)  
 
 ## 一句话总结
 将保形预测（Conformal Prediction）应用于零样本模型，为 CLIP 等模型的预测提供有理论保证的不确定性量化和校准预测集

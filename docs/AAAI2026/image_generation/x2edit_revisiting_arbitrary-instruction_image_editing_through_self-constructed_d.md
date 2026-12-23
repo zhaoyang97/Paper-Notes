@@ -14,13 +14,17 @@ tags:
   - "task-aware"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X2Edit: Revisiting Arbitrary-Instruction Image Editing through Self-Constructed Data and Task-Aware Representation Learning
 
 **会议**: AAAI2026  
 **arXiv**: [2508.07607](https://arxiv.org/abs/2508.07607)  
 **代码**: [GitHub](https://github.com/OPPO-Mente-Lab/X2Edit)  
 **领域**: 图像生成  
-**关键词**: image editing, MoE-LoRA, contrastive learning, dataset construction, FLUX, task-aware
+**关键词**: image editing, MoE-LoRA, contrastive learning, dataset construction, FLUX, task-aware  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/](https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/)  
 
 ## 一句话总结
 构建 370 万高质量编辑数据集（14 类任务），并提出基于 Task-Aware MoE-LoRA + Contrastive Learning 的轻量级（0.9B 参数）plug-and-play 编辑模块，性能媲美 12B 全参数训练模型。

@@ -13,13 +13,17 @@ tags:
   - "扰动鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: AI Evaluations Should be Grounded on a Theory of Capability
 
 **会议**: ICML 2026  
 **arXiv**: [2509.19590](https://arxiv.org/abs/2509.19590)  
 **代码**: https://github.com/nathanaj99/ai_stat_test (有)  
 **领域**: LLM 评测 / 心理测量学 / 立场论文  
-**关键词**: AI 评测、能力理论、心理测量学、IRT、扰动鲁棒性
+**关键词**: AI 评测、能力理论、心理测量学、IRT、扰动鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/](https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/)  
 
 ## 一句话总结
 作者主张"benchmark 分数 = 能力"是一种**隐式推断**而非直接测量，呼吁把 AI 评测显式建模成统计推断任务，并借鉴心理测量学（CTT/IRT/CDM/BNSM）四种能力理论作为模板，给出一张"Evaluation Card"让评测者自证假设。

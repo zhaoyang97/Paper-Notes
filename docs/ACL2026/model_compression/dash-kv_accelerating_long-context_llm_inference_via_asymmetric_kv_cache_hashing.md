@@ -13,13 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DASH-KV: Accelerating Long-Context LLM Inference via Asymmetric KV Cache Hashing
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19351](https://arxiv.org/abs/2604.19351)  
 **代码**: [https://github.com/Zhihan-Zh/DASH-KV](https://github.com/Zhihan-Zh/DASH-KV)  
 **领域**: 模型压缩  
-**关键词**: KV缓存, 深度哈希, 非对称编码, 注意力加速, 长上下文推理
+**关键词**: KV缓存, 深度哈希, 非对称编码, 注意力加速, 长上下文推理  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/](https://papernotes.org/ACL2026/model_compression/dash-kv_accelerating_long-context_llm_inference_via_asymmetric_kv_cache_hashing/)  
 
 ## 一句话总结
 

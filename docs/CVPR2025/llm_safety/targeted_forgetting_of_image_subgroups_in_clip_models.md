@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Forgetting of Image Subgroups in CLIP Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.03117](https://arxiv.org/abs/2506.03117)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: CLIP遗忘, 子群图像遗忘, 相对Fisher信息, 模型合并, 知识蒸馏
+**关键词**: CLIP遗忘, 子群图像遗忘, 相对Fisher信息, 模型合并, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/](https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/)  
 
 ## 一句话总结
 提出三阶段 CLIP 子群图像遗忘框架（forgetting → reminding → restoring），通过相对 Fisher Information 选择关键层进行 LoRA 微调，利用 BatchNorm 统计量对齐 retain 数据分布，再通过 model souping 恢复零样本能力，在 ImageNet-1K 和 CIFAR-10 上实现精准子群遗忘（target↓到 0%）同时保持 85-93% 的综合得分。

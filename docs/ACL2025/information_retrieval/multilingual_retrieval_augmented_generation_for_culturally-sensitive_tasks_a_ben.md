@@ -13,13 +13,17 @@ tags:
   - "文化敏感任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Retrieval Augmented Generation for Culturally-Sensitive Tasks: A Benchmark for Cross-lingual Robustness
 
 **会议**: ACL 2025  
 **arXiv**: [2410.01171](https://arxiv.org/abs/2410.01171)  
 **代码**: 有（数据集和代码均已发布）  
 **领域**: 信息检索  
-**关键词**: 多语言RAG, 跨语言鲁棒性, 领土争端, 地缘政治偏差, 文化敏感任务
+**关键词**: 多语言RAG, 跨语言鲁棒性, 领土争端, 地缘政治偏差, 文化敏感任务  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/](https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/)  
 
 ## 一句话总结
 

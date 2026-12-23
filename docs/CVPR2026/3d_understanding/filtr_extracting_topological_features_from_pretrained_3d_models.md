@@ -13,6 +13,9 @@ tags:
   - "DETR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FILTR: Extracting Topological Features from Pretrained 3D Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://filtr-topology.github.io/  
 **领域**: 3D表示与场景理解  
 **关键词**: 拓扑数据分析, 持续图, 点云编码器, 集合预测, DETR  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/](https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/)  
 
 ## 一句话总结
 本文先用一个带拓扑标签的合成数据集 DONUT 探测「预训练 3D 点云编码器到底懂多少拓扑」，发现它们对全局拓扑（连通分量、亏格）理解很弱、但对多尺度结构有一定隐式感知；随后提出 FILTR——首个把 DETR 改造成「从冻结编码器特征直接前馈预测持续图」的集合预测模型，让持续图的提取从经典算法变成可学习、可与其他网络拼接的一步前向。

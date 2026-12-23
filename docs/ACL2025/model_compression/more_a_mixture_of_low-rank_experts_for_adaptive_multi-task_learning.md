@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRE: A Mixture of Low-Rank Experts for Adaptive Multi-Task Learning
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22694](https://arxiv.org/abs/2505.22694)  
 **代码**: [GitHub](https://github.com/NLPfreshman0/MoRE)  
 **领域**: 其他  
-**关键词**: LoRA, 多任务学习, 混合专家, 自适应秩选择, 参数高效微调
+**关键词**: LoRA, 多任务学习, 混合专家, 自适应秩选择, 参数高效微调  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/](https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/)  
 
 ## 一句话总结
 

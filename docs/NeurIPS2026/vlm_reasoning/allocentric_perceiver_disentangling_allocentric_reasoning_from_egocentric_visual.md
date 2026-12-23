@@ -13,6 +13,9 @@ tags:
   - "坐标变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Allocentric Perceiver: Disentangling Allocentric Reasoning from Egocentric Visual Priors via Frame Instantiation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=IchiIZiHVH](https://openreview.net/forum?id=IchiIZiHVH)  
 **代码**: 待开源  
 **领域**: VLM Reasoning  
-**关键词**: 空间推理, 视觉语言模型, 外中心参照系, 3D几何感知, 坐标变换
+**关键词**: 空间推理, 视觉语言模型, 外中心参照系, 3D几何感知, 坐标变换  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/](https://papernotes.org/NeurIPS2026/vlm_reasoning/allocentric_perceiver_disentangling_allocentric_reasoning_from_egocentric_visual/)  
 
 ## 一句话总结
 Allocentric Perceiver 是一种无需训练的即插即用框架，通过视觉专家与3D几何模型提取度量级状态，并显式构建目标物体驱动的外中心参照系与几何文本提示，将多模态大模型的内隐心理旋转转化为显式确定性计算，显著消除以自身为中心的视觉先验偏差。

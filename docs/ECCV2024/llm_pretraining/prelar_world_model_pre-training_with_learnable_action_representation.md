@@ -13,12 +13,16 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreLAR: World Model Pre-training with Learnable Action Representation
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/zhanglixuan0720/PreLAR](https://github.com/zhanglixuan0720/PreLAR)  
 **领域**: LLM预训练  
-**关键词**: 世界模型预训练, 可学习动作表示, 无监督预训练, 模型强化学习, 样本效率
+**关键词**: 世界模型预训练, 可学习动作表示, 无监督预训练, 模型强化学习, 样本效率  
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)  
 
 ## 一句话总结
 本文提出PreLAR，在无动作标签的视频上进行世界模型预训练时，通过从相邻帧编码隐式动作表示并设计动作-状态一致性损失来弥合无动作预训练与有动作微调之间的差距，显著提升了下游视觉控制任务的样本效率。

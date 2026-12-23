@@ -13,13 +13,17 @@ tags:
   - "递归表征压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Latent Prediction Transformers Learn Compact World Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.05963](https://arxiv.org/abs/2511.05963)  
 **代码**: [https://github.com/JaydenTeoh/NextLat](https://github.com/JaydenTeoh/NextLat)  
 **领域**: 模型压缩  
-**关键词**: 下一隐状态预测、世界模型、信念状态、自推测解码、递归表征压缩
+**关键词**: 下一隐状态预测、世界模型、信念状态、自推测解码、递归表征压缩  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/](https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/)  
 
 ## 一句话总结
 提出 NextLat（Next-Latent Prediction）自监督学习框架，在自回归 Transformer 中引入下一隐状态预测与自蒸馏辅助目标，促使注意力表征收敛为紧凑的信念状态世界模型，在零架构改动下实现高达 3.3× 的变长自推测解码推理加速。

@@ -13,13 +13,17 @@ tags:
   - "3D实例映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegMASt3R: Geometry Grounded Segment Matching
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.05051](https://arxiv.org/abs/2510.05051)  
 **代码**: 待确认  
 **领域**: 机器人  
-**关键词**: 宽基线匹配, MASt3R, 语义分割, Sinkhorn匹配, 3D实例映射
+**关键词**: 宽基线匹配, MASt3R, 语义分割, Sinkhorn匹配, 3D实例映射  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/](https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/)  
 
 ## 一句话总结
 SegMASt3R 在预训练 MASt3R 3D 基础模型上添加轻量分割特征头和可微 Sinkhorn 匹配层，利用 3D 几何先验实现极端视角变化（达 180°）下的鲁棒语义段匹配，AUPRC 在 135-180° 基线上达 83.6%（vs SAM2 的 17%）。

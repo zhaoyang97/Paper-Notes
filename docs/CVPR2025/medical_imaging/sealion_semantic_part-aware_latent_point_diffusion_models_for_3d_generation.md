@@ -13,13 +13,17 @@ tags:
   - "潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeaLion: Semantic Part-Aware Latent Point Diffusion Models for 3D Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.17721](https://arxiv.org/abs/2505.17721)  
 **代码**: [https://github.com/Dekai21/SeaLion](https://github.com/Dekai21/SeaLion)  
 **领域**: 医学图像  
-**关键词**: 点云生成, 扩散模型, 语义分割, 部件感知, 潜空间
+**关键词**: 点云生成, 扩散模型, 语义分割, 部件感知, 潜空间  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/](https://papernotes.org/CVPR2025/medical_imaging/sealion_semantic_part-aware_latent_point_diffusion_models_for_3d_generation/)  
 
 ## 一句话总结
 

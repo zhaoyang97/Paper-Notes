@@ -14,13 +14,17 @@ tags:
   - "compressed sensing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single Pixel Image Classification using an Ultrafast Digital Light Projector
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12036](https://arxiv.org/abs/2603.12036)  
 **代码**: 数据公开（链接见论文）  
 **领域**: 自动驾驶  
-**关键词**: single pixel imaging, image classification, microLED, Hadamard patterns, extreme learning machine, compressed sensing
+**关键词**: single pixel imaging, image classification, microLED, Hadamard patterns, extreme learning machine, compressed sensing  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/](https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/)  
 
 ## 一句话总结
 利用 microLED-on-CMOS 超快数字光投影器实现基于单像素成像（SPI）的 MNIST 图像分类，在 1.2 kfps 帧率下达到 >90% 分类精度，完全绕过图像重建直接从时序光信号分类。

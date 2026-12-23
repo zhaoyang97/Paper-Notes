@@ -12,6 +12,9 @@ tags:
   - "开集识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Mixture and Annotating Confusion for Active Universal Test-Time Adaptation
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 测试时自适应 / 主动学习 / 迁移学习  
 **关键词**: Universal Test-Time Adaptation, Active Learning, 双重偏移, 高斯混合模型, 开集识别  
+**网页版**: [https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/](https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/)  
 
 ## 一句话总结
 本文提出主动通用测试时自适应（AUTTA）新范式，并用 EMAC 方法在测试阶段引入少量人工标注：先用 SVD 解耦 + GMM 暴露同时存在域偏移和类偏移的"混淆区"样本，再用奖励驱动策略挑选最值得标注的代表样本，最后用聚类对比损失平衡标注与伪标签，在双重偏移下取得 SOTA。

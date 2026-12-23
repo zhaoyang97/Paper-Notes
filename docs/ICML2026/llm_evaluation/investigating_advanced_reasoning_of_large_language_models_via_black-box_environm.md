@@ -13,13 +13,17 @@ tags:
   - "ORACLE 基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Advanced Reasoning of Large Language Models via Black-Box Environment Interaction
 
 **会议**: ICML 2026  
 **arXiv**: [2508.19035](https://arxiv.org/abs/2508.19035)  
 **代码**: https://github.com/lemonsis/Oracle_Benchmark (有)  
 **领域**: LLM 评估 / 推理基准  
-**关键词**: 推理评估, 黑盒交互, 探索策略, 演绎归纳溯因, ORACLE 基准
+**关键词**: 推理评估, 黑盒交互, 探索策略, 演绎归纳溯因, ORACLE 基准  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/](https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/)  
 
 ## 一句话总结
 本文提出「黑盒环境交互」作为评估 LLM 集成式推理（演绎+归纳+溯因）的新范式，构建含 6 类任务 96 个环境的 ORACLE 基准，benchmark 19 个 LLM 后发现：即便最强的 o3 也只能在简单环境拿 70% 准确率、难环境跌到 40%，且所有 LLM 都缺乏「根据反馈自适应优化探索策略」的高层规划能力。

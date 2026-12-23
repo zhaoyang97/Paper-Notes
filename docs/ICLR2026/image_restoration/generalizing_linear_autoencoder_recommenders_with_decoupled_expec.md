@@ -13,6 +13,9 @@ tags:
   - "闭式解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/coderaBruce/DEQL](https://github.com/coderaBruce/DEQL)  
 **领域**: 图像复原  
 **关键词**: 线性自编码器, 推荐系统, 协同过滤, 期望二次损失, 闭式解  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/](https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/)  
 
 ## 一句话总结
 将 EDLAE 推荐模型的目标函数推广为解耦期望二次损失（DEQL），在超参数 $b>0$ 的更广范围内推导出闭式解，并通过 Miller 矩阵逆定理将计算复杂度从 $O(n^4)$ 降至 $O(n^3)$，在多个基准数据集上超越 EDLAE 和深度学习模型。

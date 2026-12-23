@@ -13,13 +13,17 @@ tags:
   - "自回归语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Speech Synthesis without Vector Quantization
 
 **会议**: ACL 2025  
 **arXiv**: [2407.08551](https://arxiv.org/abs/2407.08551)  
 **代码**: [https://aka.ms/melle](https://aka.ms/melle) (Demo)  
 **领域**: 语音合成 / TTS  
-**关键词**: 语音合成, 连续值token, mel-spectrogram, 变分推断, 自回归语言模型
+**关键词**: 语音合成, 连续值token, mel-spectrogram, 变分推断, 自回归语言模型  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/](https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/)  
 
 ## 一句话总结
 MELLE 提出了一种基于连续 mel-spectrogram 帧的自回归语言模型 TTS 方法，通过回归损失 + 变分推断采样模块 + spectrogram flux loss 直接预测连续频谱帧，避免了向量量化带来的保真度损失和采样鲁棒性问题，单阶段模型即可达到与人类水平相当的语音合成质量。

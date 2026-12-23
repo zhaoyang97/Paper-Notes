@@ -14,13 +14,17 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Molecular Conformer Generation with SO(3)-Averaged Flow Matching and Reflow
 
 **会议**: ICML2025  
 **arXiv**: [2507.09785](https://arxiv.org/abs/2507.09785)  
 **代码**: 未开源  
 **领域**: 分子构象生成 / 计算化学  
-**关键词**: 分子构象生成, Flow Matching, SO(3)对称性, Reflow, 蒸馏, 药物发现
+**关键词**: 分子构象生成, Flow Matching, SO(3)对称性, Reflow, 蒸馏, 药物发现  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/](https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/)  
 
 ## 一句话总结
 

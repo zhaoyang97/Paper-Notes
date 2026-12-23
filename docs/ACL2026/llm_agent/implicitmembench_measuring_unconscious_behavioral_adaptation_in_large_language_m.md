@@ -13,13 +13,17 @@ tags:
   - "经典条件反射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImplicitMemBench: Measuring Unconscious Behavioral Adaptation in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08064](https://arxiv.org/abs/2604.08064)  
 **代码**: [https://github.com/ImplicitMemBench](https://github.com/ImplicitMemBench)  
 **领域**: LLM Agent / LLM评估  
-**关键词**: 隐式记忆, 行为适应, 程序性记忆, 启动效应, 经典条件反射
+**关键词**: 隐式记忆, 行为适应, 程序性记忆, 启动效应, 经典条件反射  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/](https://papernotes.org/ACL2026/llm_agent/implicitmembench_measuring_unconscious_behavioral_adaptation_in_large_language_m/)  
 
 ## 一句话总结
 提出 ImplicitMemBench，首个系统评估 LLM 隐式记忆的基准，包含程序性记忆、启动效应和经典条件反射三种认知范式共 300 个测试项，在 17 个模型上揭示严重局限：最优模型仅达 66% 整体准确率，远低于人类基线。

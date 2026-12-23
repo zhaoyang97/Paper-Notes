@@ -13,13 +13,17 @@ tags:
   - "鲁棒性防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-branch Robust Unlearnable Examples
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01718](https://arxiv.org/abs/2605.01718)  
 **代码**: https://github.com/wxldragon/DUNE （有）  
 **领域**: 安全  
-**关键词**: Unlearnable Examples, 数据投毒, 空间-色彩双域, 集成扰动, 鲁棒性防御
+**关键词**: Unlearnable Examples, 数据投毒, 空间-色彩双域, 集成扰动, 鲁棒性防御  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/](https://papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/)  
 
 ## 一句话总结
 本文提出 DUNE：把不可学习样本（UE）的扰动从单一空间域扩展到"空间 + 色彩"双域优化，使扰动特征对齐到 shift-induced 标签并配合预训练模型集成增强，在 CIFAR-10 / ImageNet 上对 7 种主流防御（含 ECLIPSE、ISS-J、COIN）保持鲁棒，平均测试精度比 12 个 SOTA UE 方案再低 14.95%–50.82%。

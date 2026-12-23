@@ -13,13 +13,17 @@ tags:
   - "cross-domain generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Generalizable Shape Completion with SIM(3) Equivariance
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26631](https://arxiv.org/abs/2509.26631)  
 **代码**: [项目页](https://sime-completion.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: shape completion, SIM(3) equivariance, vector neurons, point cloud, cross-domain generalization
+**关键词**: shape completion, SIM(3) equivariance, vector neurons, point cloud, cross-domain generalization  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/](https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/)  
 
 ## 一句话总结
 提出首个 SIM(3) 等变形状补全网络 SIMECO，通过特征规范化→相似不变几何推理→变换恢复的三阶段模块设计，在去偏评估协议下超越所有增广和等变基线，KITTI 上 MMD 降低 17%、OmniObject3D 上 CD-$\ell_1$ 降低 14%，且在更严格协议下仍优于竞争者在其偏向性设置下的表现。

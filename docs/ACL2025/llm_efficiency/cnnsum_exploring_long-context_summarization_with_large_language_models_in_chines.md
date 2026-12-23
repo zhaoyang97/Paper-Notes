@@ -13,13 +13,17 @@ tags:
   - "RoPE extrapolation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CNNSum: Exploring Long-Context Summarization with Large Language Models in Chinese Novels
 
 **会议**: ACL 2025  
 **arXiv**: [2412.02819](https://arxiv.org/abs/2412.02819)  
 **代码**: [GitHub](https://github.com/CxsGhost/CNNSum)  
 **领域**: LLM效率  
-**关键词**: long-context summarization, Chinese novels, benchmark, LLM evaluation, RoPE extrapolation
+**关键词**: long-context summarization, Chinese novels, benchmark, LLM evaluation, RoPE extrapolation  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/](https://papernotes.org/ACL2025/llm_efficiency/cnnsum_exploring_long-context_summarization_with_large_language_models_in_chines/)  
 
 ## 一句话总结
 

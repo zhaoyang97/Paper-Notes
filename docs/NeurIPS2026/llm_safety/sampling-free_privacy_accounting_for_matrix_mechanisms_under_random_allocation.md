@@ -13,13 +13,17 @@ tags:
   - "条件组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling-Free Privacy Accounting for Matrix Mechanisms under Random Allocation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21636](https://arxiv.org/abs/2601.21636)  
 **OpenReview**: [https://openreview.net/forum?id=krYjrhQMCu](https://openreview.net/forum?id=krYjrhQMCu)  
 **领域**: LLM 安全  
-**关键词**: 差分隐私, 矩阵机制, 随机分配, Rényi散度, 条件组合
+**关键词**: 差分隐私, 矩阵机制, 随机分配, Rényi散度, 条件组合  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/](https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/)  
 
 ## 一句话总结
 针对带随机分配（小球落桶）子采样的矩阵机制隐私放大分析，提出首个无须蒙特卡洛采样的确定性隐私记账框架，分别构建基于循环带状动态规划的精确 Rényi 记账器与基于反向风险函数的条件组合记账器，彻底消除了蒙特卡洛记账对失效率 $\delta$ 倒数采样的算力开销与概率性松弛。

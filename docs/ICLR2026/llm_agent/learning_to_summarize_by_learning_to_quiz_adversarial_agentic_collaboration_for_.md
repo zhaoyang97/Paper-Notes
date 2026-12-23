@@ -12,6 +12,9 @@ tags:
   - "出题验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/weixuan-wang123/SummQ](https://github.com/weixuan-wang123/SummQ)  
 **领域**: LLM Agent  
 **关键词**: 长文档摘要, 多智能体, 对抗协作, LLM-as-a-Judge, 出题验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/](https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/)  
 
 ## 一句话总结
 SUMMQ 把"摘要"和"出题"做成一对相互对抗的多智能体任务——摘要负责覆盖全文，出题负责拷问摘要是否漏信息/失真，再加一个"考生"智能体验证摘要能否答对题目，靠多轮反馈迭代精炼，从而提升长文档摘要的完整性与事实一致性。

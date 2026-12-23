@@ -13,13 +13,17 @@ tags:
   - "几何深度学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDBench: Large-Scale Electron Density Data for Molecular Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.09262](https://arxiv.org/abs/2505.09262)  
 **代码**: 有（见论文主页）  
 **领域**: 计算生物  
-**关键词**: 电子密度, 分子力场, 密度泛函理论, 基准数据集, 几何深度学习
+**关键词**: 电子密度, 分子力场, 密度泛函理论, 基准数据集, 几何深度学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/](https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/)  
 
 ## 一句话总结
 构建了目前最大规模的电子密度（ED）数据集 EDBench（330 万分子，基于 B3LYP/6-31G** DFT 计算），并设计了涵盖预测、检索、生成三类任务的 ED 基准评估体系，首次系统评估了深度学习模型对电子密度的理解和利用能力。

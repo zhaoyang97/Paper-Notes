@@ -13,12 +13,16 @@ tags:
   - "Lewis信号博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translating Signals to Languages for sEMG-Based Activity Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Translating_Signals_to_Languages_for_sEMG-Based_Activity_Recognition_CVPR_2026_paper.html)  
 **领域**: 人体理解 / 时序信号 / LLM应用  
-**关键词**: 表面肌电、活动识别、语言涌现、VQ-VAE、Lewis信号博弈
+**关键词**: 表面肌电、活动识别、语言涌现、VQ-VAE、Lewis信号博弈  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/](https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/)  
 
 ## 一句话总结
 本文提出 LLM-sEMG，先用一个 sEMG 专用 VQ-VAE 把连续肌电信号离散成 token，再通过「Lewis 信号博弈 + 人类语言归纳偏置」让这些 token 演化成一种类自然语言的「sEMG 语言」，最后只用 LoRA 微调、冻结预训练权重的 LLM 直接读这门语言来识别动作，在 GRABMyo 和 NinaPro DB2 上把准确率分别推到 95.14% 和 93.17%，超过最强基线 STET 约 4 个点。

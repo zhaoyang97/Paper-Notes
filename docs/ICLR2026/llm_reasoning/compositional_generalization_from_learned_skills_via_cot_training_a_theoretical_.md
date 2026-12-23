@@ -13,13 +13,17 @@ tags:
   - "OOD泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Generalization from Learned Skills via CoT Training: A Theoretical and Structural Analysis for Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.04667](https://arxiv.org/abs/2502.04667)  
 **代码**: [https://github.com/chen123CtrlS/T-CotMechanism](https://github.com/chen123CtrlS/T-CotMechanism)  
 **领域**: AI Safety / LLM推理  
-**关键词**: 组合泛化, 思维链训练, 信息论泛化界, 推理电路, OOD泛化
+**关键词**: 组合泛化, 思维链训练, 信息论泛化界, 推理电路, OOD泛化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/](https://papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/)  
 
 ## 一句话总结
 本文通过信息论泛化界和可解释性分析证明，CoT 训练的核心机制是**组合泛化**——模型学会系统性地组合已学的简单技能来解决新颖复杂问题，并内化为两阶段组合推理电路，使中间结果在更浅层提取，释放深层专注于后续推理步骤。

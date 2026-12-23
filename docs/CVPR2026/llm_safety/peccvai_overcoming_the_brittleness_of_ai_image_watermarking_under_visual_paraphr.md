@@ -13,13 +13,17 @@ tags:
   - "生成式内容溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PECCAVI: Overcoming the Brittleness of AI Image Watermarking Under Visual Paraphrasing Attacks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.html)  
 **代码**: 有（论文声明开源，见原文脚注短链）  
 **领域**: 安全  
-**关键词**: AI图像水印、视觉改写攻击、频域水印、鲁棒性、生成式内容溯源
+**关键词**: AI图像水印、视觉改写攻击、频域水印、鲁棒性、生成式内容溯源  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/](https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/)  
 
 ## 一句话总结
 本文先提出一种能轻松抹掉现有 AI 图像水印的"视觉改写攻击"（先给图配文、再用扩散模型按文重画一张语义相同但无水印的图），再针对它设计 PECCAVI——把水印多通道嵌进图中"改写后仍稳定"的非熔点区域（NMP）的频域里，在 PSNR>30dB 下显著提升对改写攻击的存活率。

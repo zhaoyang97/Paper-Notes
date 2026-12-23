@@ -14,6 +14,9 @@ tags:
   - "test-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting LLM's Molecular Structure Elucidation with Knowledge Enhanced Tree Search Reasoning
 
 **会议**: ACL 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/HICAI-ZJU/K-MSE)  
 **领域**: LLM/NLP, 化学推理, 分子结构解析  
 **关键词**: molecular structure elucidation, MCTS, knowledge base, reward model, spectral data, test-time scaling  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/](https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/)  
 
 ## 一句话总结
 

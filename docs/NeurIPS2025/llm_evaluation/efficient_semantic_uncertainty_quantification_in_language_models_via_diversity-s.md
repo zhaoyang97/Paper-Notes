@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Semantic Uncertainty Quantification in Language Models via Diversity-Steered Sampling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21310](https://arxiv.org/abs/2510.21310)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 语义不确定性, 多样性采样, 重要性加权, NLI, 语言模型
+**关键词**: 语义不确定性, 多样性采样, 重要性加权, NLI, 语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/](https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/)  
 
 ## 一句话总结
 提出 diversity-steered sampling 框架：在解码时注入基于 NLI 的语义相似度惩罚来驱动生成语义多样化的样本，并用重要性加权+控制变量纠正偏差降低方差，在仅 16 个样本下即可准确估计 LLM 的语义熵（偶然不确定性）和互信息（认知不确定性）。

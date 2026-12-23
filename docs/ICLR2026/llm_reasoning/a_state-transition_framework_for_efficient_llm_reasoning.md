@@ -13,6 +13,9 @@ tags:
   - "long CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A State-Transition Framework for Efficient LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有  
 **领域**: 模型压缩  
 **关键词**: efficient reasoning, linear attention, state transition, KV cache, long CoT  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/a_state-transition_framework_for_efficient_llm_reasoning/)  
 
 ## 一句话总结
 提出将 LLM 推理过程建模为状态转移过程的高效推理框架，用 Linear Attention 将历史推理步骤的信息压缩为状态矩阵，使注意力复杂度从 $O(C^2)$ 降为 $O(C)$、KV cache 从 $O(C)$ 降为 $O(1)$，同时不缩短 CoT 序列，保持推理能力。额外的动量 momentum 策略缓解了噪声推理步导致的 overthinking 问题。

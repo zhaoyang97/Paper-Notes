@@ -14,13 +14,17 @@ tags:
   - "high dynamic range"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POLISH'ing the Sky: Wide-Field and High-Dynamic Range Interferometric Image Reconstruction with Application to Strong Lens Discovery
 
 **会议**: CVPR2025  
 **arXiv**: [2603.09162](https://arxiv.org/abs/2603.09162)  
 **代码**: 待确认  
 **领域**: 图像复原  
-**关键词**: radio interferometry, image reconstruction, super-resolution, deep learning, strong gravitational lensing, high dynamic range
+**关键词**: radio interferometry, image reconstruction, super-resolution, deep learning, strong gravitational lensing, high dynamic range  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/](https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/)  
 
 ## 一句话总结
 在 POLISH 框架基础上提出 POLISH+/++，通过**分块训练+拼接推理**和**arcsinh 非线性变换**两项改进，使深度学习方法首次能处理宽视场（12,960×12,960 像素）、高动态范围（~10⁶）的射电干涉成像，并展示了超分辨率对强引力透镜发现的 10× 提升潜力。

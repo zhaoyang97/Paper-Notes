@@ -13,13 +13,17 @@ tags:
   - "LLM 适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Robust Multilingual Adaptation of LLMs for Low-Resource Languages
 
 **会议**: ICML 2026  
 **arXiv**: [2510.14466](https://arxiv.org/abs/2510.14466)  
 **代码**: 论文承诺将开源，目前仓库待发布  
 **领域**: 多语言机器翻译 / 跨语言检索与推理  
-**关键词**: 低资源语言, 跨语言对齐, 锚定表示, 翻译噪声, LLM 适配
+**关键词**: 低资源语言, 跨语言对齐, 锚定表示, 翻译噪声, LLM 适配  
+**网页版**: [https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/](https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/)  
 
 ## 一句话总结
 LiRA 在冻结的多语言编码器与英文 LLM 之间插一层 "锚定 + 一致性正则" 的轻量微调模块，把低资源语言的句向量按 $\epsilon_1$（锚定误差）与 $\epsilon_2$（翻译 KL 距离）这两个理论可控的量约束到共享英文语义空间，从而在检索、排序与推理三类任务上同时拿到稳定提升。

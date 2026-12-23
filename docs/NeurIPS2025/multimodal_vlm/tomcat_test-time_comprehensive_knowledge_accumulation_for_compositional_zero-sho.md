@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOMCAT: Test-time Comprehensive Knowledge Accumulation for Compositional Zero-Shot Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20162](https://arxiv.org/abs/2510.20162)  
 **代码**: [https://github.com/xud-yan/TOMCAT](https://github.com/xud-yan/TOMCAT)  
 **领域**: 多模态VLM  
-**关键词**: 组合零样本学习, 测试时适应, 知识积累, 多模态原型, CLIP
+**关键词**: 组合零样本学习, 测试时适应, 知识积累, 多模态原型, CLIP  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/](https://papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/)  
 
 ## 一句话总结
 提出 TOMCAT，通过在测试时从无标签数据中累积文本和视觉双模态知识来动态更新组合原型，克服标签分布偏移问题，在四个 CZSL 基准上实现 SOTA。

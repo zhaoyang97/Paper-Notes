@@ -13,13 +13,17 @@ tags:
   - "域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Graph Foundation Models on Riemannian Graph-of-Graphs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09993](https://arxiv.org/abs/2605.09993)  
 **代码**: <https://github.com/USTC-DataDarknessLab/R-GFM>  
 **领域**: 图基础模型 / 自监督表示 / 黎曼几何  
-**关键词**: Graph Foundation Model, Graph-of-Graphs, Riemannian MoE, adaptive-hop, 域泛化
+**关键词**: Graph Foundation Model, Graph-of-Graphs, Riemannian MoE, adaptive-hop, 域泛化  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/](https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/)  
 
 ## 一句话总结
 R-GFM 把"不同 hop 数"的子图当作上层 Graph-of-Graphs 的节点，再用一套动态 MoE 路由把每个 GoG 分配到曲率最匹配的 Riemannian 流形（双曲 / 欧氏 / 球面），同时解决了现有图基础模型固定 receptive field 与单一 Euclidean 嵌入两个先天缺陷，下游最高带来 49% 相对提升。

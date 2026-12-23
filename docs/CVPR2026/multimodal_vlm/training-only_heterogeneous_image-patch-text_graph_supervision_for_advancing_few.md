@@ -13,13 +13,17 @@ tags:
   - "训练期监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/training-only_heterogeneous_image-patch-text_graph_supervision_for_advancing_few/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/training-only_heterogeneous_image-patch-text_graph_supervision_for_advancing_few/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Only Heterogeneous Image-Patch-Text Graph Supervision for Advancing Few-Shot Learning Adapters
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mohammad_Training-Only_Heterogeneous_Image-Patch-Text_Graph_Supervision_for_Advancing_Few-Shot_Learning_Adapters_CVPR_2026_paper.html)  
 **代码**: https://github.com/MR-Sherif/TOGA.git  
 **领域**: 多模态VLM  
-**关键词**: 少样本学习, CLIP适配器, 异构图, 跨模态蒸馏, 训练期监督
+**关键词**: 少样本学习, CLIP适配器, 异构图, 跨模态蒸馏, 训练期监督  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/training-only_heterogeneous_image-patch-text_graph_supervision_for_advancing_few/](https://papernotes.org/CVPR2026/multimodal_vlm/training-only_heterogeneous_image-patch-text_graph_supervision_for_advancing_few/)  
 
 ## 一句话总结
 TOGA 在训练阶段额外挂一个「图像-图块-文本」异构图教师做细粒度跨模态推理，并把这些关系知识蒸馏进 Tip-Adapter 的键值缓存里，测试时把整个图教师丢掉、推理路径和 Tip-Adapter 完全一样（零额外延迟/显存），在 11 个 1–16 shot 基准上刷新 SOTA。

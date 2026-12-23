@@ -13,13 +13,17 @@ tags:
   - "robot safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.03480](https://arxiv.org/abs/2503.03480)  
 **代码**: [项目主页](https://pku-safevla.github.io)  
 **领域**: LLM对齐  
-**关键词**: VLA safety, constrained MDP, safe reinforcement learning, embodied AI, robot safety
+**关键词**: VLA safety, constrained MDP, safe reinforcement learning, embodied AI, robot safety  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/](https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/)  
 
 ## 一句话总结
 首次系统性地将安全强化学习（SafeRL）的 CMDP 框架应用于视觉-语言-动作模型（VLA）的安全对齐，通过建模-激发-约束-保证四阶段集成安全方法（ISA），在移动操作任务上实现 83.58% 的安全违规成本下降同时保持任务性能（+3.85%）。

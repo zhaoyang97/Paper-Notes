@@ -13,13 +13,17 @@ tags:
   - "率失真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Image Compression via Sparse Attention and Adaptive Frequency
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learned_Image_Compression_via_Sparse_Attention_and_Adaptive_Frequency_CVPR_2026_paper.html)  
 **代码**: https://github.com/（论文称已开源 "SAAF"，具体地址 ⚠️ 以原文为准）  
 **领域**: 图像恢复 / 学习式图像压缩  
-**关键词**: 学习式图像压缩、稀疏注意力、自适应频率变换、去噪正则、率失真
+**关键词**: 学习式图像压缩、稀疏注意力、自适应频率变换、去噪正则、率失真  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/](https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/)  
 
 ## 一句话总结
 SAAF 用一条"空间-频率双路"变换网络做学习式图像压缩：空间路用稀疏窗口注意力（CSWA）以极少全局 token 高效建模长程依赖，频率路用内容自适应的频率重加权（AFB）替代固定小波变换，再加一个只在训练期生效的去噪正则（DaR）让潜空间更平滑，最终在 Kodak/CLIC/Tecnick 上同时拿到最优 BD-rate 和最低延迟（67 ms）。

@@ -14,13 +14,17 @@ tags:
   - "凸松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Approach to Controlling Linear Dynamical Systems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BQIzu1T6F0](https://openreview.net/forum?id=BQIzu1T6F0)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线控制  
-**关键词**: 在线非随机控制, 谱滤波, Hankel 矩阵, 遗憾界, 凸松弛
+**关键词**: 在线非随机控制, 谱滤波, Hankel 矩阵, 遗憾界, 凸松弛  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/](https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/)  
 
 ## 一句话总结
 本文提出 Online Spectral Control（OSC）：把对抗扰动下的线性动力系统控制问题，用一组与具体系统无关的「谱滤波器」（某个 Hankel 矩阵的特征向量）做凸松弛，从而在保持 $\tilde O(\gamma^{-4}\sqrt T)$ 最优遗憾的同时，把每步运行时间对稳定裕度 $\gamma$ 的依赖从多项式 $O(\gamma^{-1})$ 降到对数级 $O(\mathrm{polylog}(1/\gamma))$。

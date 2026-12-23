@@ -12,6 +12,9 @@ tags:
   - "column normalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Classifier-Free Guidance in Masked Diffusion: Low-Dim Theoretical Insights with High-Dim Impact
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 离散扩散 / 图像生成 / classifier-free guidance  
 **关键词**: masked diffusion, classifier-free guidance, guidance schedule, column normalization, discrete diffusion  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/](https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/)  
 
 ## 一句话总结
 本文在 1D/2D 掩码扩散这个能解析求解的低维玩具模型上推导出 CFG 的精确效果，发现现有离散 CFG 的配分函数 $Z_w$ 被错误地耦合进了跳转速率、导致早期解掩码过快而损害质量，进而提出一个"列归一化"修正（一行代码），并从理论上论证"前期弱、中后期强"的递增 guidance schedule 才是离散扩散的正解。

@@ -13,6 +13,9 @@ tags:
   - "错误分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态 VLM / 空间智能评测  
 **关键词**: 多图空间推理, MLLM 评测, VQA Benchmark, 空间智能, 错误分析  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/](https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/)  
 
 ## 一句话总结
 六位 3D 视觉研究者耗时 300+ 小时、从 12 万张真实图像中纯人工打磨出 1000 道**多图空间推理**选择题，构成 MMSI-Bench；37 个主流 MLLM 上最强开源仅 30%、GPT-5 也只有 41.9%，而人类 97%，并配套了一条借助人工推理标注的自动化错误诊断流水线。

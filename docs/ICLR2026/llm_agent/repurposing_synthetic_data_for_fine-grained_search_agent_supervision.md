@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repurposing Synthetic Data for Fine-grained Search Agent Supervision
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CByVWPpb8T](https://openreview.net/forum?id=CByVWPpb8T)  
 **代码**: 待确认  
 **领域**: LLM Agent / 强化学习 / 搜索智能体  
-**关键词**: 搜索智能体, GRPO, 实体感知奖励, 稠密奖励, 合成数据
+**关键词**: 搜索智能体, GRPO, 实体感知奖励, 稠密奖励, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/](https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/)  
 
 ## 一句话总结
 用来合成训练数据时埋下的"关键实体"反过来当作过程监督信号，提出实体感知的 E-GRPO：给答错但中间推理对了一半的"擦肩而过"样本按实体命中率发部分奖励，从而在多个 QA 与深度检索基准上稳定超过 GRPO，并且学到工具调用更少的策略。

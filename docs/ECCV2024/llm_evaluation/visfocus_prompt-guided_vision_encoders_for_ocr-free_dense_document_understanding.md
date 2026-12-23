@@ -13,13 +13,17 @@ tags:
   - "视觉-语言交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisFocus: Prompt-Guided Vision Encoders for OCR-Free Dense Document Understanding
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.12594](https://arxiv.org/abs/2407.12594)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: OCR-free, 文档理解, 提示感知视觉编码, Swin Transformer, 视觉-语言交互
+**关键词**: OCR-free, 文档理解, 提示感知视觉编码, Swin Transformer, 视觉-语言交互  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/](https://papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)  
 
 ## 一句话总结
 VisFocus提出了一种提示引导的视觉编码方法用于OCR-free文档理解：通过将用户提示（prompt）直接注入视觉编码器的patch merging层（ViLMA层），配合局部掩码提示建模（LMPM）预训练任务，使视觉编码器学会聚焦于与提示相关的文本区域，在多个文档VQA基准上达到同规模SOTA。

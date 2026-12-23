@@ -13,6 +13,9 @@ tags:
   - "规划稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Re-Plan: Subgoal Persistence in Hierarchical Latent Reasoning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: LLM 推理 / 潜变量推理架构  
 **关键词**: 层级推理, 潜变量计算, 子目标持久性, HRM, 规划稳定性  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/)  
 
 ## 一句话总结
 这篇论文在 Hierarchical Reasoning Model 中加入 manager-worker 式持久子目标，发现潜变量推理里的关键不是单纯注入子目标，而是子目标应该持续 $P=3$ 到 $6$ 个低层更新步，过快重规划会破坏组合结构，过强 alignment 又会干扰任务学习。

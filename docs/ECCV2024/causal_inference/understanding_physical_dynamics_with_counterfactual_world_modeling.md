@@ -13,13 +13,17 @@ tags:
   - "Physion基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Physical Dynamics with Counterfactual World Modeling
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.06721](https://arxiv.org/abs/2312.06721)  
 **代码**: 有（项目页面）  
 **领域**: 因果推理 / 物理动力学理解  
-**关键词**: 反事实世界建模, 时序分解遮蔽, 物理推理, 视觉结构提取, Physion基准
+**关键词**: 反事实世界建模, 时序分解遮蔽, 物理推理, 视觉结构提取, Physion基准  
+**网页版**: [https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)  
 
 ## 一句话总结
 

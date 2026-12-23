@@ -13,13 +13,17 @@ tags:
   - "离散时间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let the Experts Speak: Improving Survival Prediction & Calibration via Mixture-of-Experts Heads
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09567](https://arxiv.org/abs/2511.09567)  
 **代码**: [https://github.com/ToddMorrill/survival-moe](https://github.com/ToddMorrill/survival-moe)  
 **领域**: LLM效率  
-**关键词**: 生存分析, 混合专家模型, 校准, 聚类, 离散时间模型
+**关键词**: 生存分析, 混合专家模型, 校准, 聚类, 离散时间模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/](https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/)  
 
 ## 一句话总结
 

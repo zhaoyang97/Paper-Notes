@@ -13,13 +13,17 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DWorldBench: A Comprehensive Evaluation Framework for 3D/4D World Generation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.html)  
 **代码**: https://yeppp27.github.io/4DWorldBench （项目页）  
 **领域**: 世界生成评测 / 3D视觉 / 多模态评测  
-**关键词**: 世界生成模型, 评测基准, 物理真实性, 4D一致性, LLM-as-judge
+**关键词**: 世界生成模型, 评测基准, 物理真实性, 4D一致性, LLM-as-judge  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/](https://papernotes.org/CVPR2026/multimodal_vlm/4dworldbench_a_comprehensive_evaluation_framework_for_3d4d_world_generation_mode/)  
 
 ## 一句话总结
 4DWorldBench 提出一个统一、多模态、物理感知的 3D/4D 世界生成评测框架：把 text/image/video 三种条件全部映射到统一文本空间，沿"感知质量、条件-4D 对齐、物理真实性、4D 一致性"四个维度，用「LLM-as-judge + MLLM-as-judge + 传统度量」的自适应混合策略打分，并通过人类主观实验验证其打分比现有 benchmark 更贴近人的判断。

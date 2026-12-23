@@ -13,12 +13,16 @@ tags:
   - "即插即用适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttriCtrl: A Generalizable Framework for Controlling Semantic Attribute Intensity in Diffusion Models
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/CD22104/AttriCtrl](https://github.com/CD22104/AttriCtrl)  
 **领域**: 图像生成 / 可控扩散  
 **关键词**: 扩散模型, 美学属性控制, 连续强度调节, 值编码器, 即插即用适配器  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/](https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/)  
 
 ## 一句话总结
 AttriCtrl 通过把"亮度/细节/真实感/安全度"等美学属性统一量化到 $[0,1]$ 标量，再用一个轻量"值编码器"把数值翻译成可注入扩散模型的 token 序列，让用户能像调旋钮一样对单个或多个语义属性做连续、解耦、即插即用的强度控制。

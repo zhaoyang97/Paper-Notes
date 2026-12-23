@@ -13,13 +13,17 @@ tags:
   - "sim2real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A scalar per patch from pre-trained ViTs enables fast moving navigation in the real world
 
 **会议**: ECCV2026  
 **arXiv**: [2606.21216](https://arxiv.org/abs/2606.21216)   
 **代码**: 未在正文提及  
 **领域**: 机器人 / 具身导航  
-**关键词**: 视觉导航, 预训练ViT, 特征瓶颈, 可解释性, sim2real
+**关键词**: 视觉导航, 预训练ViT, 特征瓶颈, 可解释性, sim2real  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/](https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/)  
 
 ## 一句话总结
 这是一项在真实办公楼里跑了 966 次真机导航（累计 24km、0.7 m/s 快速移动）的大规模实证研究，系统对比了 DinoV2/DinoV3/VC-1/AM-Radio/Dune 等冻结视觉编码器在纯 RGB 点目标导航上的表现，并提出一种极简投影层 PAP（Pure Attention Projection）：把每个图像 patch 压成一个标量注意力值喂给下游 agent，既不掉导航性能，又让「可通行区域 / 障碍 / affordance」这类可解释热力图自发涌现。

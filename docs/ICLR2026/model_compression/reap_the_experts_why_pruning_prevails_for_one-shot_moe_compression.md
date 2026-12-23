@@ -13,13 +13,17 @@ tags:
   - "一次性压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAP the Experts: Why Pruning Prevails for One-Shot MoE Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ukGxWd2aDG](https://openreview.net/forum?id=ukGxWd2aDG)  
 **代码**: https://github.com/CerebrasResearch/reap  
 **领域**: 模型压缩  
-**关键词**: MoE 压缩, 专家剪枝, 专家合并, 路由器, 一次性压缩
+**关键词**: MoE 压缩, 专家剪枝, 专家合并, 路由器, 一次性压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/](https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/)  
 
 ## 一句话总结
 本文从理论上证明「合并专家」会因丢失路由器对专家的独立、输入相关调制能力而引入不可消除的误差，进而提出 REAP——一种同时考虑路由器门控值和专家激活范数的一次性剪枝准则，在 20B 到 1T 的多种 SMoE 上、尤其在生成式任务和 50% 压缩率下显著优于合并与其他剪枝方法，对 Qwen3-Coder-480B、Kimi-K2 在代码生成上做到接近无损。

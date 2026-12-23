@@ -13,13 +13,17 @@ tags:
   - "Sparse Regression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best Subset Selection: Optimal Pursuit for Feature Selection and Elimination
 
 **会议**: ICML 2025  
 **arXiv**: [2501.16815](https://arxiv.org/abs/2501.16815)  
 **代码**: [https://github.com/ZhihanZhu-math/Optimal_Pursuit_public](https://github.com/ZhihanZhu-math/Optimal_Pursuit_public)  
 **领域**: 模型压缩 / 特征选择 / 稀疏优化  
-**关键词**: Best Subset Selection, Optimal Pursuit, Feature Selection, Compressed Sensing, Sparse Regression
+**关键词**: Best Subset Selection, Optimal Pursuit, Feature Selection, Compressed Sensing, Sparse Regression  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/](https://papernotes.org/ICML2025/model_compression/best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/)  
 
 ## 一句话总结
 

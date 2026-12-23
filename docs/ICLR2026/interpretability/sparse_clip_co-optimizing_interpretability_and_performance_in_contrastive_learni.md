@@ -12,13 +12,17 @@ tags:
   - "视觉 steering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse CLIP: Co-optimizing Interpretability and Performance in Contrastive Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DjefrO8TJr](https://openreview.net/forum?id=DjefrO8TJr)  
 **代码**: 无  
 **领域**: 多模态VLM / 可解释性 / 对比学习  
-**关键词**: CLIP, 稀疏表征, 可解释性, 多模态, 视觉 steering
+**关键词**: CLIP, 稀疏表征, 可解释性, 多模态, 视觉 steering  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/](https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/)  
 
 ## 一句话总结
 本文把"稀疏"直接塞进 CLIP 的对比预训练（最终投影层加 ReLU 非负约束 + 维度大幅扩展），训练出既可解释、又不掉点、还天然保留跨模态能力的稀疏 CLIP 表征，从而推翻了"可解释性必然牺牲精度"这一通行假设。

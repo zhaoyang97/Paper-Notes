@@ -13,13 +13,17 @@ tags:
   - "免训练引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ISAC: Training-Free Instance-to-Semantic Attention Control for Multi-Instance Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2505.20935](https://arxiv.org/abs/2505.20935)  
 **代码**: [https://shjo-april.github.io/ISAC](https://shjo-april.github.io/ISAC) (有)  
 **领域**: 图像生成  
-**关键词**: 多实例生成, 注意力控制, 自注意力, 扩散模型, 免训练引导
+**关键词**: 多实例生成, 注意力控制, 自注意力, 扩散模型, 免训练引导  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/](https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/)  
 
 ## 一句话总结
 ISAC 通过层次化、实例优先的免训练注意力控制方法，先利用自注意力在早期去噪步中稳定实例布局，再在已确立的实例区域内绑定额外语义，显著提升扩散模型多实例生成的计数准确率和语义分离度。

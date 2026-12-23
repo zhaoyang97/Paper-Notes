@@ -13,6 +13,9 @@ tags:
   - "约束满足"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/dengyl20/SR2  
 **领域**: LLM推理 / 因果分析  
 **关键词**: 因果选择机制、潜变量推理、递归 Transformer、自我精炼、约束满足  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/](https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/)  
 
 ## 一句话总结
 这篇论文把 Sudoku、Maze、ARC 这类推理任务解释为因果选择机制下的潜变量约束满足问题，并提出 SR2 用反思式表示学习、依赖自我精炼和周期性中间对齐来迭代修正潜表示，在更少参数下显著提升结构化推理准确率。

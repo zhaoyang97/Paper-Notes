@@ -13,6 +13,9 @@ tags:
   - "自适应验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Decoding in Decentralized LLM Inference: Turning Communication Latency into Computation Throughput
 
 **会议**: ICML2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Jingwei Song (HKU / Gradient Network), Wanyi Chen (Soochow Univ), Xinyuan Song (Emory Univ), Max, Chris Tong, Gufeng Chen, Tianyi Zhao, Eric Yang, Bill Shi, Lynn Ai — Gradient Network
 **代码**: 未公开  
 **领域**: 模型压缩  
-**关键词**: 推测解码, 去中心化推理, LLM加速, 通信延迟优化, 自适应验证
+**关键词**: 推测解码, 去中心化推理, LLM加速, 通信延迟优化, 自适应验证  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/](https://papernotes.org/ICML2025/model_compression/speculative_decoding_in_decentralized_llm_inference_turning_communication_latenc/)  
 
 ## 一句话总结
 

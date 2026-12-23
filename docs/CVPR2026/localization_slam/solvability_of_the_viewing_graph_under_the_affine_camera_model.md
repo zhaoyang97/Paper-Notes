@@ -13,13 +13,17 @@ tags:
   - "平行刚性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solvability of the Viewing Graph Under the Affine Camera Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pedroni_Solvability_of_the_Viewing_Graph_Under_the_Affine_Camera_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/federica-arrigoni/affine-solvability  
 **领域**: 几何匹配与定位  
-**关键词**: viewing graph、仿射相机、SfM、可解性、平行刚性
+**关键词**: viewing graph、仿射相机、SfM、可解性、平行刚性  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/](https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/)  
 
 ## 一句话总结
 本文首次研究仿射相机模型下的 viewing graph 可解性，把"给定一组两视图关系能否唯一确定所有相机"这个问题刻画成一个**线性系统** $Ax=b$，由此给出基于矩阵秩的实用检验算法，并补上若干必要/充分条件，最后猜想"仿射可解 = 2D 平行刚性"。

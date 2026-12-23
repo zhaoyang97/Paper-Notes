@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws for Looped Mixture of Experts
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.40316](https://arxiv.org/abs/2609.40316)  
 **OpenReview**: [https://openreview.net/forum?id=wvQiB7TLyy](https://openreview.net/forum?id=wvQiB7TLyy)  
 **领域**: 预训练  
-**关键词**: 缩放定律, 循环 Transformer, 混合专家模型, 参数高效扩展, 测试时计算
+**关键词**: 缩放定律, 循环 Transformer, 混合专家模型, 参数高效扩展, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/](https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/)  
 
 ## 一句话总结
 本文提出首个联合建模模型规模、数据量、循环深度与 MoE 稀疏度的 Loop Scaling Laws，通过有界稀疏条件化有效参数映射精准预测循环 MoE 的预训练损失并指导算力/显存受限下的架构设计，在万亿 token 规模上验证了循环 MoE 可以一半参数匹配 2 倍大非循环 MoE 的推理能力并支持按需测试时扩展。

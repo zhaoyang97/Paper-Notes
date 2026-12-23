@@ -13,6 +13,9 @@ tags:
   - "高阶微分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mnSqH5lBww](https://openreview.net/forum?id=mnSqH5lBww)  
 **代码**: [https://github.com/HPC-AI-Team/LunaEquivariance](https://github.com/HPC-AI-Team/LunaEquivariance)  
 **领域**: 物理/科学计算  
-**关键词**: 等变机器学习原子间势, Clebsch-Gordan 张量积, GPU 算子优化, 节点中心执行, 高阶微分
+**关键词**: 等变机器学习原子间势, Clebsch-Gordan 张量积, GPU 算子优化, 节点中心执行, 高阶微分  
+**网页版**: [https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/](https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/)  
 
 ## 一句话总结
 LunaTP 针对等变机器学习原子间势（MLIP）的核心瓶颈 Clebsch-Gordan 张量积（CGTP）卷积，提出融合节点中心片上归约、受控路径组并行与多级编译期复用的 GPU 算子并扩展至三阶导数，在不改变数学表达的前提下在 H100 上实现最高 250.0× 算子加速（对比 e3nn）与最高 28.7× 端到端训练吞吐提升。

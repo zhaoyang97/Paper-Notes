@@ -13,13 +13,17 @@ tags:
   - "意图推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/proactivemobile_a_comprehensive_benchmark_for_boosting_proactive_intelligence_on/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/proactivemobile_a_comprehensive_benchmark_for_boosting_proactive_intelligence_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProactiveMobile: A Comprehensive Benchmark for Boosting Proactive Intelligence on Mobile Devices
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_ProactiveMobile_A_Comprehensive_Benchmark_for_Boosting_Proactive_Intelligence_On_Mobile_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiaomi-research/proactive-mobile  
 **领域**: Agent / 多模态VLM  
-**关键词**: 主动智能、移动 GUI 智能体、Benchmark、函数调用、意图推断
+**关键词**: 主动智能、移动 GUI 智能体、Benchmark、函数调用、意图推断  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/proactivemobile_a_comprehensive_benchmark_for_boosting_proactive_intelligence_on/](https://papernotes.org/CVPR2026/llm_agent/proactivemobile_a_comprehensive_benchmark_for_boosting_proactive_intelligence_on/)  
 
 ## 一句话总结
 针对当前移动智能体只会"被动执行命令"的局限，本文提出 ProactiveMobile——一个把"主动智能"形式化为「从四维设备上下文推断潜在用户意图并生成可执行函数序列」的大规模基准（3,660 条多意图样本 / 14 个场景 / 63 个 API），并配套可客观评测的 SR/FTR 指标，证明主动性是当前 MLLM 普遍缺失但可学习的能力（微调后的 Qwen2.5-VL-7B 达 20.82% 成功率，反超 o1 的 17.02%）。

@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Contrastive Learning for Weakly Supervised Affordance Grounding
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.07877](https://arxiv.org/abs/2508.07877)  
 **代码**: [https://github.com/hynnsk/SelectiveCL](https://github.com/hynnsk/SelectiveCL)  
 **领域**: 机器人  
-**关键词**: 可供性定位, 弱监督, 对比学习, 部件发现, CLIP
+**关键词**: 可供性定位, 弱监督, 对比学习, 部件发现, CLIP  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/](https://papernotes.org/ICCV2025/robotics/selective_contrastive_learning_for_weakly_supervised_affordance_grounding/)  
 
 ## 一句话总结
 

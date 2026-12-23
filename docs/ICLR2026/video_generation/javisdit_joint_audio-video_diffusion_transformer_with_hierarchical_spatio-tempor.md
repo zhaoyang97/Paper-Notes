@@ -13,6 +13,9 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://javisverse.github.io/JavisDiT-page/](https://javisverse.github.io/JavisDiT-page/)  
 **领域**: 扩散模型 / 视频生成  
 **关键词**: 音视频联合生成, DiT, 时空同步, 对比学习, 基准数据集  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/](https://papernotes.org/ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor/)  
 
 ## 一句话总结
 

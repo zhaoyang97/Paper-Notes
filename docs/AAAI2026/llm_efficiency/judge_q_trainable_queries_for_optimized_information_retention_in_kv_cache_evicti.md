@@ -13,6 +13,9 @@ tags:
   - "全局信息保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Mambaaaaaaaaa/Judge-Q)  
 **领域**: LLM效率 / KV Cache压缩  
 **关键词**: KV Cache剪枝, 可训练soft token, 注意力蒸馏, 长上下文推理, 全局信息保留  
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/](https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/)  
 
 ## 一句话总结
 提出Judge Q，在模型词表中引入可训练的soft token，训练其注意力模式对齐实际解码token的注意力模式，使其在prefill阶段能替代局部窗口查询来评估KV cache重要性，从而更好地保留全局信息，在LongBench上提升~1分，RULER上提升3+分。

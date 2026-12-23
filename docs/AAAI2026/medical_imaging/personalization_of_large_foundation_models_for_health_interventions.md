@@ -14,13 +14,17 @@ tags:
   - "数字孪生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalization of Large Foundation Models for Health Interventions
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.03482](https://arxiv.org/abs/2601.03482)  
 **代码**: 无  
 **领域**: 医学AI / 个性化医疗  
-**关键词**: 大基础模型, 个性化医疗, N-of-1 试验, 因果推断, 健康干预, 数字孪生
+**关键词**: 大基础模型, 个性化医疗, N-of-1 试验, 因果推断, 健康干预, 数字孪生  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/](https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/)  
 
 ## 一句话总结
 

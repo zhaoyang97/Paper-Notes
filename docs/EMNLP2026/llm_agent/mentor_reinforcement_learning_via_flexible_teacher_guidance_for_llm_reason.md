@@ -14,13 +14,17 @@ tags:
   - "小语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MENTOR: Reinforcement Learning via Flexible Teacher Guidance for LLM Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1286/)  
 **代码**: [https://github.com/choics2623/MENTOR-RL/](https://github.com/choics2623/MENTOR-RL/)  
 **领域**: LLM Agent  
-**关键词**: 工具集成推理, 策略蒸馏, 强化学习, 柔性奖励, 小语言模型
+**关键词**: 工具集成推理, 策略蒸馏, 强化学习, 柔性奖励, 小语言模型  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/](https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/)  
 
 ## 一句话总结
 针对小语言模型在工具集成推理中模仿静态轨迹泛化差、强化学习奖励在稀疏与严苛间难以权衡的问题，本文提出基于柔性教师优化奖励的在策略蒸馏框架 MENTOR，通过集合匹配对齐宏观工具选择并结合执行校验，显著提升了小模型的域外推理与工具泛化能力。

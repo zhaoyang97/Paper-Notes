@@ -14,6 +14,9 @@ tags:
   - "非凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Convex Federated Optimization under Cost-Aware Client Selection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization / federated-learning  
 **关键词**: 联邦优化, 客户端选择, 通信复杂度, 方差缩减, SAGA, 非凸优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/](https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/)  
 
 ## 一句话总结
 为联邦优化提出一个把「不同客户端选择策略对应不同通信成本」显式建模的代价感知框架，并基于不精确复合梯度法 (I-CGM) 配上新的 RG-SAGA 梯度估计器，得到在该模型下非凸优化通信与本地计算复杂度均最优的方法。

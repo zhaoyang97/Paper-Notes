@@ -13,6 +13,9 @@ tags:
   - "过度思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM推理  
 **关键词**: 推理质量改进, 自我重写, GRPO, 推理长度控制, 过度思考  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/](https://papernotes.org/AAAI2026/llm_reasoning/incorporating_self-rewriting_into_large_language_model_reasoning_reinforcement/)  
 
 ## 一句话总结
 提出Self-Rewriting框架，让LRM在RL训练中对"简单"样本（全部回答正确的query）重写自身推理文本并从中学习，仅增加约10%训练开销即可在保持准确率的同时将推理长度减少46%，内部推理质量（LLM-as-Judge）提升7.2分，有效缓解过度思考、冗余思考等问题。

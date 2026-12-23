@@ -13,13 +13,17 @@ tags:
   - "跨注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSURGE: Geo-localization using Semantic Fusion with Hierarchy of Geographic Embeddings
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.01448](https://arxiv.org/abs/2510.01448)  
 **代码**: 无  
 **领域**: 图像检索与定位  
-**关键词**: 视觉地理定位、语义融合、层级地理嵌入、对比学习、跨注意力
+**关键词**: 视觉地理定位、语义融合、层级地理嵌入、对比学习、跨注意力  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/](https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/)  
 
 ## 一句话总结
 GeoSURGE 提出层级地理嵌入和语义融合模块，将全球图像地理定位问题建模为视觉表征与学习得到的地理表征之间的匹配，在 5 个基准的 25 项指标中取得 22 项 SOTA。

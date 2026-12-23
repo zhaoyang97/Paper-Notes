@@ -13,6 +13,9 @@ tags:
   - "连续归一化流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Actor-Critic for Offline Reinforcement Learning (FAC)
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习  
 **关键词**: 离线RL, 流匹配, Actor-Critic, OOD检测, 连续归一化流  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/)  
 
 ## 一句话总结
 FAC 首次联合利用流模型（continuous normalizing flow）同时构建表达力强的 actor 策略和基于精确密度估计的 critic 惩罚机制，通过识别 OOD 区域对 Q 值进行选择性保守估计，在 OGBench 55 个任务上以 60.3 平均分大幅超越此前最佳的 43.6。

@@ -13,6 +13,9 @@ tags:
   - "三角测量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JUMP-Hand: Learning Joint-wise Uncertainty to Gate Mixture of View Experts for Multi-View 3D Hand Reconstruction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/HaohongKuang/JUMP-Hand  
 **领域**: 人体理解（多视图 3D 手部重建）  
 **关键词**: 多视图手部重建, 不确定性建模, 专家混合 MoE, 视图门控, 三角测量  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/](https://papernotes.org/CVPR2026/llm_efficiency/jump-hand_learning_joint-wise_uncertainty_to_gate_mixture_of_view_experts_for_mu/)  
 
 ## 一句话总结
 JUMP-Hand 把多视图 3D 手部重建重新表述成"每个视图是一个专家"的 MoE 问题，用**逐关节、逐视图的概率不确定性**当显式门控信号——既驱动粗阶段的不确定性加权三角测量，又驱动精修阶段的不确定性门控跨注意力，从而在严重遮挡下自适应地放大可靠视图、压制噪声视图，在三个多视图基准上取得 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Intrinsic Motivation Shapes Learned Representations in Decision Transformers: A Cognitive Interpretability Analysis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13958](https://arxiv.org/abs/2506.13958)  
 **代码**: 暂无  
 **领域**: 可解释性  
-**关键词**: 内在动机, Decision Transformer, 可解释性, 嵌入分析, 表示学习
+**关键词**: 内在动机, Decision Transformer, 可解释性, 嵌入分析, 表示学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/](https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/)  
 
 ## 一句话总结
 

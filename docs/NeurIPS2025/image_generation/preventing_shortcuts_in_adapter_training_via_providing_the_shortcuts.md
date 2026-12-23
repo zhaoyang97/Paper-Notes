@@ -13,13 +13,17 @@ tags:
   - "身份保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preventing Shortcuts in Adapter Training via Providing the Shortcuts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20887](https://arxiv.org/abs/2510.20887)  
 **代码**: [项目主页](https://snap-research.github.io/shortcut-rerouting/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Adapter训练, 快捷学习, 去纠缠, 个性化生成, 身份保持
+**关键词**: Adapter训练, 快捷学习, 去纠缠, 个性化生成, 身份保持  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/](https://papernotes.org/NeurIPS2025/image_generation/preventing_shortcuts_in_adapter_training_via_providing_the_shortcuts/)  
 
 ## 一句话总结
 

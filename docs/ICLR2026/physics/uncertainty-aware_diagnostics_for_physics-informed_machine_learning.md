@@ -13,6 +13,9 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Diagnostics for Physics-Informed Machine Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 物理信息机器学习 / 不确定性量化  
 **关键词**: 物理信息机器学习, Gaussian Process, 模型诊断, PILE, PDE 求解  
+**网页版**: [https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/](https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/)  
 
 ## 一句话总结
 本文在 physics-informed kernel learning 的 Gaussian Process 框架里提出 Physics-Informed Log Evidence (PILE)，用一个带不确定性解释的边际似然指标统一诊断数据拟合、物理约束和核/正则超参数选择，避免 PIML 里常见的多目标调参歧义。

@@ -13,12 +13,16 @@ tags:
   - "梯度方向优先"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAO-Attack: Toward Advanced Optimization-based Jailbreak Attacks for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XfbBiBG46D](https://openreview.net/forum?id=XfbBiBG46D)  
 **领域**: 对齐与安全 / LLM 越狱攻击  
-**关键词**: 越狱攻击, 优化型攻击, GCG, 两阶段损失, 梯度方向优先
+**关键词**: 越狱攻击, 优化型攻击, GCG, 两阶段损失, 梯度方向优先  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/](https://papernotes.org/ICLR2026/llm_safety/tao-attack_toward_advanced_optimization-based_jailbreak_attacks_for_large_langua/)  
 
 ## 一句话总结
 针对优化型越狱攻击（以 GCG 为代表）的三个老毛病——容易被拒答、产出"伪有害"内容、token 更新低效，TAO-Attack 用一个**两阶段损失函数**（先压拒答、再罚伪有害）配合**方向优先的 token 优化（DPTO）**，在三个对齐 LLM 上把攻击成功率（ASR）打到 100%，并在更严格的固定初始化设定下以更少迭代显著超过 I-GCG。

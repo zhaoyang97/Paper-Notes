@@ -13,13 +13,17 @@ tags:
   - "简单性偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Defense of Information Leakage in Concept-based Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.10669](https://arxiv.org/abs/2606.10669)  
 **代码**: 待确认  
 **领域**: 可解释性 / 概念模型 (XAI)  
-**关键词**: 概念瓶颈模型, 信息泄漏, 概念干预, 互信息, 简单性偏置
+**关键词**: 概念瓶颈模型, 信息泄漏, 概念干预, 互信息, 简单性偏置  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/](https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/)  
 
 ## 一句话总结
 这是一篇 position 论文：作者为概念模型里人人喊打的"信息泄漏"辩护，指出在真实场景概念注释天然不完整时，**适度的"良性泄漏"反而是构建准确且可干预模型的必要条件**，并给出一个只需多做一次前向的损失 $\mathcal{L}_{\text{int}}$ 来诱导这种良性泄漏。

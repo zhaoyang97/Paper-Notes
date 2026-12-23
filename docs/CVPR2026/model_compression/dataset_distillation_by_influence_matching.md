@@ -13,13 +13,17 @@ tags:
   - "软标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation by Influence Matching
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Dataset_Distillation_by_Influence_Matching_CVPR_2026_paper.html)  
 **代码**: https://github.com/hrtan/infmatch (待发布)  
 **领域**: 模型压缩 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 影响力函数, 结果对齐, 可微影响力估计, 软标签
+**关键词**: 数据集蒸馏, 影响力函数, 结果对齐, 可微影响力估计, 软标签  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/](https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/)  
 
 ## 一句话总结
 不再让合成数据去模仿真实数据的训练过程（梯度/轨迹），而是直接对齐"训练结果"——本文用一个线性时间、无需逆 Hessian 的可微影响力估计器，把数据集蒸馏重写成"合成集对参数的影响力 ≈ 真实集对参数的影响力"，在 CIFAR/Tiny-ImageNet/Flickr30K 上全面超过过程匹配 SOTA（Tiny-ImageNet IPC=10 上 31.5%，比 NCFM 高 4.7%）。

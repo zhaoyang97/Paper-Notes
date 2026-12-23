@@ -13,13 +13,17 @@ tags:
   - "容器化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanisms of Object Localization in Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19792](https://arxiv.org/abs/2605.19792)  
 **代码**: https://github.com/t9s9/vlm-loc-mechanisms (有)  
 **领域**: 多模态VLM / 机制可解释性  
-**关键词**: 机制可解释性, 物体定位, 因果中介分析, 注意力 knockout, 容器化
+**关键词**: 机制可解释性, 物体定位, 因果中介分析, 注意力 knockout, 容器化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/mechanisms_of_object_localization_in_vision-language_models/)  
 
 ## 一句话总结
 作者用一套机制可解释性工具（token 消融、注意力 knockout、因果中介分析）解剖了 LLaVA-1.5 与 InternVL-3.5 内部到底"怎么"把物体定位出来，发现定位靠的是一种"容器化"机制——物体区域的 token 集体框定空间范围，其内部语义排布几乎无关——并且整个因果链只由极少数注意力头承担，分类与定位用的是基本不重叠的两组专用头，且定位在因果上依赖分类的中间结果，呈现"先识别、后定位"的顺序计算。

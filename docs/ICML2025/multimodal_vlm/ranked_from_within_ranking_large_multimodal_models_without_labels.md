@@ -13,13 +13,17 @@ tags:
   - "LMM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranked from Within: Ranking Large Multimodal Models Without Labels
 
 **会议**: ICML 2025  
 **arXiv**: [2412.06461](https://arxiv.org/abs/2412.06461)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 无监督模型排名, 不确定性估计, VQA, 模型选择, LMM评测
+**关键词**: 无监督模型排名, 不确定性估计, VQA, 模型选择, LMM评测  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/](https://papernotes.org/ICML2025/multimodal_vlm/ranked_from_within_ranking_large_multimodal_models_without_labels/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "时空表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral-Guided Physical Dynamics Distillation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P6F4MxtOKp](https://openreview.net/forum?id=P6F4MxtOKp)  
 **领域**: 物理动力学建模 / 知识蒸馏  
-**关键词**: 物理动力学预测, 谱图分析, 知识蒸馏, 特权信息, 时空表征
+**关键词**: 物理动力学预测, 谱图分析, 知识蒸馏, 特权信息, 时空表征  
+**网页版**: [https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/](https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/)  
 
 ## 一句话总结
 针对"只给初始状态、要预测粒子长时程 3D 轨迹"这一难题，本文提出 SGDD：用一个能看到未来轨迹的教师编码器作为"特权信息"，在统一时空谱域上自适应加权关键频率分量，再把这种富含动力学信息的表征蒸馏给只看初始状态的学生编码器，从而在分子、蛋白质、人体运动等多尺度系统上实现更准更稳的长时程预测。

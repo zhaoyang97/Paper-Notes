@@ -13,13 +13,17 @@ tags:
   - "跨形态泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/unihm_unified_dexterous_hand_manipulation_with_vision_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unihm_unified_dexterous_hand_manipulation_with_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniHM: Unified Dexterous Hand Manipulation with Vision Language Model
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00732](https://arxiv.org/abs/2603.00732)  
 **代码**: [GitHub](https://unihm.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: 灵巧手操控, VLM, 统一 tokenizer, 物理动态优化, 跨形态泛化
+**关键词**: 灵巧手操控, VLM, 统一 tokenizer, 物理动态优化, 跨形态泛化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unihm_unified_dexterous_hand_manipulation_with_vision_language_model/](https://papernotes.org/ICLR2026/multimodal_vlm/unihm_unified_dexterous_hand_manipulation_with_vision_language_model/)  
 
 ## 一句话总结
 

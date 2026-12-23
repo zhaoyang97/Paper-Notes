@@ -12,13 +12,17 @@ tags:
   - "谬误特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Regularization for Performative Learning
 
 **会议**: ICML2026  
 **arXiv**: [2510.12249](https://arxiv.org/abs/2510.12249)  
 **代码**: https://github.com/totilas/regularization-vs-perf  
 **领域**: others（高维学习理论 / 表演性学习 / 岭回归）  
-**关键词**: 表演性学习, 岭正则化, 高维统计, 重复风险最小化, 谬误特征
+**关键词**: 表演性学习, 岭正则化, 高维统计, 重复风险最小化, 谬误特征  
+**网页版**: [https://papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/](https://papernotes.org/ICML2026/others/optimal_regularization_for_performative_learning/)  
 
 ## 一句话总结
 在高维岭回归框架下首次系统刻画了"模型部署反过来推动数据分布漂移"（performativity）场景中最优正则强度的标度律：最优 $\lambda$ 与表演性强度 $\bar b$ 成正比，并且在过参数化区域里恰当的正则甚至能利用表演效应反向降低风险。

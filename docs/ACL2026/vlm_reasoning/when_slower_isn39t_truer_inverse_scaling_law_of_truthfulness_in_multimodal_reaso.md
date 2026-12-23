@@ -13,13 +13,17 @@ tags:
   - "幻觉检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Slower Isn't Truer: Inverse Scaling Law of Truthfulness in Multimodal Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2505.20214](https://arxiv.org/abs/2505.20214)  
 **代码**: [https://truthfulvqa.github.io](https://truthfulvqa.github.io)  
 **领域**: 多模态VLM / AI安全  
-**关键词**: 多模态推理, 真实性评估, 逆缩放定律, 深度优先推理, 幻觉检测
+**关键词**: 多模态推理, 真实性评估, 逆缩放定律, 深度优先推理, 幻觉检测  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/](https://papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/)  
 
 ## 一句话总结
 

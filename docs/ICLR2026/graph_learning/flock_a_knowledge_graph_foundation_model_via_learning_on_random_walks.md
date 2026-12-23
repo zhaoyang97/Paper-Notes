@@ -13,6 +13,9 @@ tags:
   - "序列模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLOCK: A Knowledge Graph Foundation Model via Learning on Random Walks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jw9730/flock](https://github.com/jw9730/flock)  
 **领域**: 图学习 / 知识图谱基础模型  
 **关键词**: 知识图谱基础模型, 零样本链接预测, 随机游走, 概率等变性, 序列模型  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/](https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/)  
 
 ## 一句话总结
 FLOCK 用"采样随机游走→匿名化成序列→序列模型编码→共识池化"的范式替代了知识图谱基础模型（KGFM）惯用的消息传递与确定性等变约束，靠**概率性节点-关系等变**在保住跨图泛化的同时打破对称、区分"结构同构但语义相反"的关系，是 link-invariant 函数的通用逼近器，在 54 个 KG 上取得 SOTA。

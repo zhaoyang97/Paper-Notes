@@ -14,6 +14,9 @@ tags:
   - "轨迹建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://loopformer.github.io](https://loopformer.github.io)  
 **领域**: LLM 高效推理 / 弹性深度 / 循环 Transformer  
 **关键词**: 循环 Transformer, 潜在推理, 弹性深度, 预算可调推理, shortcut consistency, 轨迹建模  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/](https://papernotes.org/ICLR2026/llm_efficiency/loopformer_elastic-depth_looped_transformers_for_latent_reasoning_via_shortcut_m/)  
 
 ## 一句话总结
 LoopFormer 把循环 Transformer 的每次循环显式地条件化在「归一化时刻 $t$ + 步长 $\Delta t$」上，再用 shortcut-consistency 训练把不同长度的循环轨迹对齐到同一终点，从而让一个模型在推理时**任意指定计算预算 $M$、无需重训**就能优雅伸缩深度，避免了 naive 早退导致的表征塌缩。

@@ -13,6 +13,9 @@ tags:
   - "率失真优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Adaptive Hierarchical Hyperprior for Neural Video Coding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 模型压缩 / 神经视频编码  
 **关键词**: 神经视频编码, 层级结构, 超先验, 内容自适应, 率失真优化  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/](https://papernotes.org/CVPR2026/model_compression/content-adaptive_hierarchical_hyperprior_for_neural_video_coding/)  
 
 ## 一句话总结
 针对神经视频编码（NVC）长期被忽视的"层级结构"（质量结构 + 参考结构）优化问题，本文从当前帧提取一个**层级超先验（hierarchical hyperprior）**，用它统一引导质量分配和双参考融合的内容自适应联合优化，在 IP -1 / IP 32 两种设置下比前一代 SOTA 的 DCVC-FM 分别多省 15.51% / 12.20% 码率。

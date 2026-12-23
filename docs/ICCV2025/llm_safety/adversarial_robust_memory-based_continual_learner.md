@@ -13,13 +13,17 @@ tags:
   - "梯度混淆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Robust Memory-Based Continual Learner
 
 **会议**: ICCV 2025  
 **arXiv**: [2311.17608](https://arxiv.org/abs/2311.17608)  
 **代码**: 无  
 **领域**: Continual Learning / Adversarial Robustness  
-**关键词**: 持续学习, 对抗鲁棒性, 经验回放, Logit 校准, 梯度混淆
+**关键词**: 持续学习, 对抗鲁棒性, 经验回放, Logit 校准, 梯度混淆  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/](https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/)  
 
 ## 一句话总结
 

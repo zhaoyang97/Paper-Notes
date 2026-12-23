@@ -13,6 +13,9 @@ tags:
   - "求解器无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Fully First-Order Layer for Differentiable Optimization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/GT-KOALA/FFOLayer  
 **领域**: 优化 / 可微优化层  
 **关键词**: 可微优化, 双层优化, 一阶方法, 超梯度, 求解器无关  
+**网页版**: [https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/](https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/)  
 
 ## 一句话总结
 可微优化层的主流做法是对 KKT 条件做隐式微分，必须算 Hessian、解大型 KKT 线性系统，难以扩展到大规模问题；本文把可微优化重写成**双层优化**，构造"固定活动集 + 线性化活动约束"的 ghost 代理问题把不等式约束局部化简为等式约束，再用**有限差分**只靠一阶信息在近常数 $\mathcal{O}(\log(1/\epsilon))$ 次调用内估出超梯度，并做成一个与任意凸求解器（含 GUROBI/MOSEK）即插即用的 PyTorch 库 FFOLayer——收敛与精确法相当，但计算时间和峰值显存随问题规模近乎亚线性增长。

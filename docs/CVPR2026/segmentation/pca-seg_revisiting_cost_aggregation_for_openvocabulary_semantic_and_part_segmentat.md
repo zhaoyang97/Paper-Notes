@@ -13,13 +13,17 @@ tags:
   - "特征正交解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCA-Seg: Revisiting Cost Aggregation for Open-Vocabulary Semantic and Part Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17520](https://arxiv.org/abs/2603.17520)  
 **代码**: [https://github.com/NUST-Machine-Intelligence-Laboratory/PCA-Seg](https://github.com/NUST-Machine-Intelligence-Laboratory/PCA-Seg)  
 **领域**: 语义分割 / 开放词汇分割  
-**关键词**: 开放词汇分割, 代价聚合, 并行架构, 专家驱动学习, 特征正交解耦
+**关键词**: 开放词汇分割, 代价聚合, 并行架构, 专家驱动学习, 特征正交解耦  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/](https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/)  
 
 ## 一句话总结
 

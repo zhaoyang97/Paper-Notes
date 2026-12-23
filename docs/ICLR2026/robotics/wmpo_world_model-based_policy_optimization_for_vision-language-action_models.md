@@ -13,6 +13,9 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WMPO: World Model-based Policy Optimization for Vision-Language-Action Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://wm-po.github.io/](https://wm-po.github.io/)  
 **代码**: https://github.com/WM-PO/WMPO （有）  
 **领域**: 机器人 / 具身智能 / VLA / 强化学习 / 世界模型  
-**关键词**: VLA、世界模型、On-policy RL、GRPO、样本效率
+**关键词**: VLA、世界模型、On-policy RL、GRPO、样本效率  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/)  
 
 ## 一句话总结
 WMPO 把 VLA 策略的强化学习整个搬进一个**像素空间的动作条件视频世界模型**里"做梦"，用世界模型想象出完整轨迹、轻量奖励模型判成败、再跑 on-policy GRPO，从而无需真机交互就显著提升样本效率，并涌现出自纠错行为。

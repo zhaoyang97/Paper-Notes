@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniEdit: Dense Gradient Flow Optimization for Fine-Grained Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_CogniEdit_Dense_Gradient_Flow_Optimization_for_Fine-Grained_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/yl4467/CogniEdit  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 指令图像编辑, 细粒度对齐, GRPO, 稠密奖励优化, 多模态推理
+**关键词**: 指令图像编辑, 细粒度对齐, GRPO, 稠密奖励优化, 多模态推理  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/](https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/)  
 
 ## 一句话总结
 CogniEdit 用 MLLM 把复杂指令拆成可执行编辑指令、用动态 token focus 让不同网络层关注不同粒度的属性，再把 GRPO 从"单步独立优化"改成"跨连续去噪步累积梯度的轨迹级稠密优化"，在 Kris-Bench / GEdit-Bench 上把颜色/数量/位置这类细粒度指令的执行做到了 SOTA，同时不牺牲通用编辑能力。

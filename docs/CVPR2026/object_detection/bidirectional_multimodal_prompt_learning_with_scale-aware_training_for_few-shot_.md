@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Multimodal Prompt Learning with Scale-Aware Training for Few-Shot Multi-Class Anomaly Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2408.13516](https://arxiv.org/abs/2408.13516)  
 **代码**: 无  
 **领域**:目标检测  
-**关键词**: 少样本异常检测, 多类别统一模型, 双向提示学习, 尺度感知, CLIP
+**关键词**: 少样本异常检测, 多类别统一模型, 双向提示学习, 尺度感知, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/](https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/)  
 
 ## 一句话总结
 提出AnoPLe——一个轻量级多模态双向提示学习框架，无需手工异常描述或外部辅助模块，通过文本-视觉提示双向交互和尺度感知前缀实现少样本多类别异常检测，在MVTec-AD/VisA/Real-IAD上取得强竞争力的同时保持高效推理（~28 FPS）。

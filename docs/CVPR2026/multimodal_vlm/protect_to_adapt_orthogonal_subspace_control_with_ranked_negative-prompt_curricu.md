@@ -13,13 +13,17 @@ tags:
   - "少样本动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protect to Adapt: Orthogonal Subspace Control with Ranked Negative-Prompt Curriculum for Few-Shot Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Protect_to_Adapt_Orthogonal_Subspace_Control_with_Ranked_Negative-Prompt_Curriculum_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型适配, 参数高效微调, 正交子空间, 难负样本课程, 少样本动作识别
+**关键词**: 视觉语言模型适配, 参数高效微调, 正交子空间, 难负样本课程, 少样本动作识别  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/](https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/)  
 
 ## 一句话总结
 把 CLIP 适配到少样本动作识别（FSAR）时，作者用「正交子空间控制（OSC）」把 LoRA 更新约束到预训练权重主子空间的正交补里，避免破坏通用语义、抑制灾难性遗忘；再用「排序负提示课程（RNC）」让 LLM 生成由易到难、经校验器过滤的类内难负样本去拉大决策边界——只训 2% 参数就在 5 个 FSAR 基准上刷到 SOTA。

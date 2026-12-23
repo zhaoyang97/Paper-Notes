@@ -14,6 +14,9 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching LLMs to Abstain via Fine-Grained Semantic Confidence Reward
 
 **会议**: EMNLP 2026  
@@ -21,6 +24,7 @@ date: 2026-11-08
 **代码**: [https://github.com/Notbesidemoon/FiSCoRe](https://github.com/Notbesidemoon/FiSCoRe)  
 **领域**: 幻觉检测  
 **关键词**: 幻觉缓解, 选择性拒答, 语义置信度, GRPO, 知识边界  
+**网页版**: [https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/](https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/)  
 
 ## 一句话总结
 针对现有大模型拒答对齐依赖粗粒度全局信号导致知识边界模糊的问题，本文提出基于细粒度语义置信度奖励的强化学习框架 FISCORE，利用语义聚类簇大小刻画样本级置信度并通过 GRPO 对齐，同时提出单调敏感的可靠性度量指标 F1rel。

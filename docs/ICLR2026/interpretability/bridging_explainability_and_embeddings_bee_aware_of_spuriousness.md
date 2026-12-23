@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Explainability and Embeddings: BEE Aware of Spuriousness
 
 **会议**: ICLR 2026  
 **arXiv**: [2410.18970](https://arxiv.org/abs/2410.18970)  
 **代码**: [公开可用](https://arxiv.org/abs/2410.18970)  
 **领域**: 可解释性  
-**关键词**: 虚假相关性检测, 权重空间分析, 嵌入几何, 线性探测, 基础模型
+**关键词**: 虚假相关性检测, 权重空间分析, 嵌入几何, 线性探测, 基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/](https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/)  
 
 ## 一句话总结
 提出BEE框架，通过分析微调如何扰动预训练表征的权重空间几何结构，直接从分类器学到的权重中识别和命名虚假相关性（spurious correlations），无需反例样本即可发现隐藏的数据偏差，在ImageNet-1k上发现可导致准确率下降高达95%的虚假关联。

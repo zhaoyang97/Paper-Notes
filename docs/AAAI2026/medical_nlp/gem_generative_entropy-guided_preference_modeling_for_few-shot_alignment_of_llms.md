@@ -7,6 +7,9 @@ tags:
   - "医疗NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Generative Entropy-Guided Preference Modeling for Few-shot Alignment of LLMs
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/SNOWTEAM2023/GEM](https://github.com/SNOWTEAM2023/GEM)
 - **领域**: 医学NLP
 - **关键词**: 大语言模型对齐, 少样本偏好学习, 熵引导, 思维链, 策略优化, RLHF
+- **网页版**: [https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/](https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/)
 
 ## 一句话总结
 

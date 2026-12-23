@@ -13,13 +13,17 @@ tags:
   - "Caption评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/capability_a_comprehensive_visual_caption_benchmark_for_eval/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/capability_a_comprehensive_visual_caption_benchmark_for_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPability: A Comprehensive Visual Caption Benchmark for Evaluating Both Correctness and Thoroughness
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.14914](https://arxiv.org/abs/2502.14914)  
 **代码**: [项目主页](https://capability-bench.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 视觉描述评测, 多维度基准, 多模态大模型, 准确性与全面性, Caption评估
+**关键词**: 视觉描述评测, 多维度基准, 多模态大模型, 准确性与全面性, Caption评估  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/capability_a_comprehensive_visual_caption_benchmark_for_eval/](https://papernotes.org/NeurIPS2025/multimodal_vlm/capability_a_comprehensive_visual_caption_benchmark_for_eval/)  
 
 ## 一句话总结
 

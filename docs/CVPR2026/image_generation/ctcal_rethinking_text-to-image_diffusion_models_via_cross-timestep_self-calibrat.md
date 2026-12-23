@@ -13,13 +13,17 @@ tags:
   - "组合生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20741](https://arxiv.org/abs/2603.20741)  
 **代码**: [https://github.com/xiefan-guo/ctcal](https://github.com/xiefan-guo/ctcal)  
 **领域**: 图像生成 / 文本到图像扩散模型  
-**关键词**: 文本到图像生成, 扩散模型, Cross-Attention 对齐, 自校准, 组合生成
+**关键词**: 文本到图像生成, 扩散模型, Cross-Attention 对齐, 自校准, 组合生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/](https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/)  
 
 ## 一句话总结
 提出 CTCal（Cross-Timestep Self-Calibration），利用扩散模型在小时间步（低噪声）下形成的可靠文本-图像对齐（cross-attention maps）来校准大时间步（高噪声）下的表征学习，为文本到图像生成提供显式的跨时间步自监督，在 T2I-CompBench++ 和 GenEval 上全面超越现有方法。

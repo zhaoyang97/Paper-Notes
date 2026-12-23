@@ -13,13 +13,17 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeVOS: Foresight Expression Video Object Segmentation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25585](https://arxiv.org/abs/2606.25585)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频目标分割, 预测推理, 指代表达, 强化学习, 思维链
+**关键词**: 视频目标分割, 预测推理, 指代表达, 强化学习, 思维链  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/](https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/)  
 
 ## 一句话总结
 提出FeVOS（Foresight Expression Video Object Segmentation）任务——根据观察帧中的视觉线索预测未来事件并分割相关目标，构建包含968视频和14525条预测性表达的数据集并附带2904条合成思维链标注，设计FeVOS-R1两阶段训练框架（CoT监督微调冷启动 + GRPO强化学习纯IoU奖励精炼推理），在FeVOS上达到42.3 J&F，较微调Sa2VA基线提升6.5个点，同时在ReVOS（60.3）和MeViS（49.5）上展现出强零样本泛化能力。

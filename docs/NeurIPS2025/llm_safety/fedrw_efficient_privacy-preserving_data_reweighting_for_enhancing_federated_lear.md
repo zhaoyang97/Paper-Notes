@@ -13,13 +13,17 @@ tags:
   - "安全多方计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRW: Efficient Privacy-Preserving Data Reweighting for Enhancing Federated Learning of Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07505](https://arxiv.org/abs/2511.07505)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: 联邦学习, 隐私保护, 数据去重, 样本加权, 安全多方计算
+**关键词**: 联邦学习, 隐私保护, 数据去重, 样本加权, 安全多方计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/](https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/)  
 
 ## 一句话总结
 FedRW 提出首个无需可信第三方的联邦学习隐私保护软去重框架，通过安全多方计算获取全局样本频率并进行频率感知的样本加权，在预处理上实现最高 28.78× 加速，在模型性能上实现约 11.42% 的 perplexity 改善。

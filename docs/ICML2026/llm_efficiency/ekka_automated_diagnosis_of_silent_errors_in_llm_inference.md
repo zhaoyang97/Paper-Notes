@@ -13,13 +13,17 @@ tags:
   - "激活对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ekka: Automated Diagnosis of Silent Errors in LLM Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04594](https://arxiv.org/abs/2606.04594)  
 **代码**: 待确认  
 **领域**: LLM 效率 / LLM 服务系统 / 自动化调试  
-**关键词**: 静默错误, 差分调试, LLM 推理框架, Agent 调试, 激活对齐
+**关键词**: 静默错误, 差分调试, LLM 推理框架, Agent 调试, 激活对齐  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/](https://papernotes.org/ICML2026/llm_efficiency/ekka_automated_diagnosis_of_silent_errors_in_llm_inference/)  
 
 ## 一句话总结
 Ekka 把 LLM 服务框架里"输出悄悄变烂、却没有报错"的静默错误诊断问题，建模为以 HuggingFace 这类参考实现为 oracle 的差分调试任务，用一套"组件映射 → 激活对齐 → 变点分析"的 agentic 流水线自动定位到出问题的具体模块，在 17 个真实 vLLM/SGLang issue 上取得 80% pass@1 / 88% pass@5 的诊断准确率，并新发现 4 个被开发者确认的隐藏 bug。

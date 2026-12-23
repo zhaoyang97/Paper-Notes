@@ -13,13 +13,17 @@ tags:
   - "人脸识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIGFace: Virtual Identity Generation for Privacy-Free Face Recognition Dataset
 
 **会议**: ICCV 2025  
 **arXiv**: [2403.08277](https://arxiv.org/abs/2403.08277)  
 **代码**: [GitHub](https://github.com/kim1102/VIGFace)  
 **领域**: 扩散模型/人脸识别  
-**关键词**: 虚拟身份生成, 隐私安全, 合成人脸数据集, 扩散模型, 人脸识别
+**关键词**: 虚拟身份生成, 隐私安全, 合成人脸数据集, 扩散模型, 人脸识别  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/](https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/)  
 
 ## 一句话总结
 

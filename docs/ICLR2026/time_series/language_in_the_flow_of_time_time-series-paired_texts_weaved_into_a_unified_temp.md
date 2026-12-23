@@ -12,6 +12,9 @@ tags:
   - "plug-and-play framework"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative
 
 **会议**: ICLR2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [iDEA-iSAIL-Lab-UIUC/TaTS](https://github.com/iDEA-iSAIL-Lab-UIUC/TaTS)  
 **领域**: 时间序列  
 **关键词**: multimodal time series, text-augmented forecasting, Chronological Textual Resonance, plug-and-play framework  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/](https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/)  
 
 ## 一句话总结
 发现时间序列配对文本具有与时间序列相似的周期性（Chronological Textual Resonance），提出 TaTS 框架将文本表征转化为辅助变量，以即插即用方式增强任意现有时间序列模型的预测和插补性能。

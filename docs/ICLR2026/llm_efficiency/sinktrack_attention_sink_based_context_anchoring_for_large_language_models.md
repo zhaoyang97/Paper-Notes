@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SinkTrack: Attention Sink based Context Anchoring for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gg1aPETCL6](https://openreview.net/forum?id=Gg1aPETCL6)  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: 注意力汇聚, 上下文锚定, 长上下文推理, 推理时干预, 幻觉缓解
+**关键词**: 注意力汇聚, 上下文锚定, 长上下文推理, 推理时干预, 幻觉缓解  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/sinktrack_attention_sink_based_context_anchoring_for_large_language_models/)  
 
 ## 一句话总结
 SinkTrack 把 decoder-only LLM 中天然稳定受关注的 `<BOS>` 注意力汇聚点改造成上下文信息锚，通过训练免费的双轨 cross-attention 在 prefill 阶段向 `<BOS>` 注入输入上下文，从而在几乎不增加解码开销的情况下缓解幻觉和长上下文遗忘。

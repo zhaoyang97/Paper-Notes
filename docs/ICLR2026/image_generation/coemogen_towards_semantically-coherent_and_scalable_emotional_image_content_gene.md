@@ -13,6 +13,9 @@ tags:
   - "HiLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoEmoGen: Towards Semantically-Coherent and Scalable Emotional Image Content Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/yuankaishen2001/CoEmoGen  
 **领域**: 图像生成 / 情感图像内容生成  
 **关键词**: 情感图像生成, 扩散模型, 语义一致性, MLLM标注, HiLoRA  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/](https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/)  
 
 ## 一句话总结
 CoEmoGen 把情绪从一个抽象类别转成句子级、上下文连贯的视觉语义描述，再用分层 LoRA 在 Stable Diffusion 中同时建模情绪极性共享的低层视觉风格和具体情绪独有的高层语义，从而比 EmoGen 等方法生成更符合目标情绪、语义更自然且更容易扩展到新数据源的图像。

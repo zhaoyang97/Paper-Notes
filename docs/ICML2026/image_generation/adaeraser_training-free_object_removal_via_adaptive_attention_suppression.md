@@ -13,6 +13,9 @@ tags:
   - "图像修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaEraser: Training-Free Object Removal via Adaptive Attention Suppression
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成 / 扩散图像编辑  
 **关键词**: 目标移除, 训练无关编辑, 自注意力抑制, 扩散模型, 图像修复  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/](https://papernotes.org/ICML2026/image_generation/adaeraser_training-free_object_removal_via_adaptive_attention_suppression/)  
 
 ## 一句话总结
 AdaEraser 用“目标残留程度”自适应调节扩散模型 self-attention 抑制强度，在不训练新模型的情况下同时提升目标删除完整性和背景重建质量，并在 Mulan 与 OABench 上超过训练式和 training-free object removal 方法。

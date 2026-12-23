@@ -13,13 +13,17 @@ tags:
   - "A/B测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How can we assess human-agent interactions? Case studies in software agent design
 
 **会议**: ICML2026  
 **arXiv**: [2510.09801](https://arxiv.org/abs/2510.09801)  
 **代码**: 待确认（作者承诺开源 PULSE 框架代码 + 匿名化特征级数据集）  
 **领域**: 代码智能 / 软件工程Agent / 评估  
-**关键词**: 人机交互评估, 软件Agent, 预测驱动推断, 用户满意度, A/B测试
+**关键词**: 人机交互评估, 软件Agent, 预测驱动推断, 用户满意度, A/B测试  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/](https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/)  
 
 ## 一句话总结
 提出 PULSE 框架——收集用户反馈、训练一个 ML 模型预测用户满意度、再用预测驱动推断（PPI）把真人标签和模型伪标签结合起来高效估计 agent 设计改动的效应——并把它部署到开源编程 agent OpenHands 上，跨 1.5 万用户、3.6 万会话做了首个大规模真实环境 agent 设计评估，结果置信区间比标准 A/B 测试窄了约 40%，还发现 benchmark 表现和真人偏好会反相关（gpt-5 在 6/7 benchmark 上赢 claude-sonnet-4，但真人在 4/7 任务子集上更偏好 claude）。

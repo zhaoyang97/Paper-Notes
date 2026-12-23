@@ -13,13 +13,17 @@ tags:
   - "全身控制器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysMoDPO: Physically-Plausible Humanoid Motion with Preference Optimization
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13228](https://arxiv.org/abs/2603.13228)  
 **代码**: [https://mael-zys.github.io/PhysMoDPO/](https://mael-zys.github.io/PhysMoDPO/)  
 **领域**: LLM对齐 / 人体运动生成  
-**关键词**: 运动生成, DPO, 物理合理性, 人形机器人, 全身控制器
+**关键词**: 运动生成, DPO, 物理合理性, 人形机器人, 全身控制器  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/](https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/)  
 
 ## 一句话总结
 提出 PhysMoDPO，将 Direct Preference Optimization 应用于文本驱动的人体运动生成，通过将全身控制器（WBC）集成到训练 pipeline 中计算基于物理的奖励来构造偏好数据，使生成运动同时满足物理约束和文本指令，并在 Unitree G1 机器人上实现零样本部署。

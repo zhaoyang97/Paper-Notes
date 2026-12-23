@@ -13,6 +13,9 @@ tags:
   - "能力迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training Leaves Behavioral Shadows on Unrelated Decisions
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=cmznEFc4Wo](https://openreview.net/forum?id=cmznEFc4Wo)  
 **代码**: [https://github.com/myboker/ATD](https://github.com/myboker/ATD)  
 **领域**: 对齐/RLHF  
-**关键词**: 后训练, 行为阴影, 主动无任务蒸馏, 潜意识学习, 能力迁移
+**关键词**: 后训练, 行为阴影, 主动无任务蒸馏, 潜意识学习, 能力迁移  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/](https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/)  
 
 ## 一句话总结
 本文发现大语言模型的后训练更新会在与目标任务完全无关的普通选词决策上留下“行为阴影”，并提出主动无任务蒸馏（ATD），仅通过公开基座筛选出的近边界提示词与教师模型的单个贪婪词输出，即可在无需目标任务数据、logits 或参数的情况下将代码、科学问答与常识推理等能力迁移给同源学生模型（HumanEval+ 较精确对照提升 5.34 pp）。

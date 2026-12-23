@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mX8b64iUaa](https://openreview.net/forum?id=mX8b64iUaa)  
 **代码**: https://github.com/apple/ml-pararnn/  
 **领域**: LLM效率 / 序列建模架构  
-**关键词**: 非线性RNN, 序列并行, 牛顿迭代, 并行归约, 语言模型
+**关键词**: 非线性RNN, 序列并行, 牛顿迭代, 并行归约, 语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/)  
 
 ## 一句话总结
 把整条非线性 RNN 的逐步递推改写成一个 $L$ 元非线性方程组，用牛顿迭代 + 块双对角并行归约一次性求解，从而第一次让经典非线性 RNN（GRU/LSTM）也能像 Transformer/Mamba 一样沿序列长度并行训练——最高比朴素顺序应用快 665×，并据此训出 7B 规模、困惑度可与同尺寸 Transformer/Mamba2 比肩的 RNN 语言模型。

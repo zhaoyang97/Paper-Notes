@@ -13,13 +13,17 @@ tags:
   - "可逆遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Unlearning in LLMs: 转移、动力学与可逆性
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03291](https://arxiv.org/abs/2606.03291)  
 **代码**: https://github.com/MLCY1/multilingual-unlearning-in-llms  
 **领域**: 安全  
-**关键词**: LLM 遗忘, 跨语言转移, 表征空间, 转向向量, 可逆遗忘
+**关键词**: LLM 遗忘, 跨语言转移, 表征空间, 转向向量, 可逆遗忘  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/](https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/)  
 
 ## 一句话总结
 本文把 TOFU 遗忘基准扩到 5 种语言系统研究「跨语言遗忘转移」，发现遗忘强度随语言族/书写系统亲缘关系而变，且只动用了后段语言特化解码层、几乎不改前中段共享语义空间，因此能用一个推理时的转向向量恢复 Qwen 上 50%、Gemma 上 90% 的被遗忘知识——说明现有 LLM 遗忘本质是「表面抑制」而非真擦除。

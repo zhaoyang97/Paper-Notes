@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # External Knowledge Injection for CLIP-Based Class-Incremental Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08510](https://arxiv.org/abs/2503.08510)  
 **代码**: [GitHub](https://github.com/LAMDA-CL/ICCV25-ENGINE)  
 **领域**: 信息检索  
-**关键词**: 类增量学习, CLIP, 外部知识注入, GPT-4, 视觉语言模型
+**关键词**: 类增量学习, CLIP, 外部知识注入, GPT-4, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/](https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/)  
 
 ## 一句话总结
 

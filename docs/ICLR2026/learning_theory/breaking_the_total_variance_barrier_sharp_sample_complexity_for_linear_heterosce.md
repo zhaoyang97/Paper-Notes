@@ -14,6 +14,9 @@ tags:
   - "G-optimal design"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Total Variance Barrier: Sharp Sample Complexity for Linear Heteroscedastic Bandits with Fixed Action Set
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 学习理论 / Bandit 理论  
 **关键词**: 异方差线性 bandit, 固定动作集, 简单遗憾, 调和平均方差, G-optimal design  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/](https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/)  
 
 ## 一句话总结
 本文研究固定动作集下的异方差随机线性 bandit，指出传统总方差 $\Lambda=\sum_{t=1}^T \sigma_t^2$ 不能刻画低噪声轮次带来的信息增益，并用 VAEE / VAGD 两个方差自适应探索算法给出接近调和平均方差依赖的 sharp simple regret 上下界。

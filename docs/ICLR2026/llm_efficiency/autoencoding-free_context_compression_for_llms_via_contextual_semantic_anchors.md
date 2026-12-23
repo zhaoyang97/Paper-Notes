@@ -13,13 +13,17 @@ tags:
   - "自编码-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoencoding-Free Context Compression for LLMs via Contextual Semantic Anchors
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8Pi6Du0n7F](https://openreview.net/forum?id=8Pi6Du0n7F)  
 **代码**: https://github.com/lx-Meteors/SAC  
 **领域**: LLM 效率 / 上下文压缩  
-**关键词**: 上下文压缩, 语义锚点, KV 表示, 双向注意力, 自编码-free
+**关键词**: 上下文压缩, 语义锚点, KV 表示, 双向注意力, 自编码-free  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/](https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/)  
 
 ## 一句话总结
 SAC 不再像 ICAE 那样追加随机初始化的"压缩 token"并靠自编码预训练去重建上下文，而是直接从原文里挑出若干"锚点 token"、给它们加一个可学习的锚点嵌入、再用双向注意力让锚点聚合全局信息，把上下文压进锚点的 KV 里——彻底丢掉自编码任务后，在问答和长文摘要上反而稳定超过现有压缩方法。

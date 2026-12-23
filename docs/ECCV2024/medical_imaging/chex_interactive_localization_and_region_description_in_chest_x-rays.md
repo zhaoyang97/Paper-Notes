@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CheX: Interactive Localization and Region Description in Chest X-rays
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.15770](https://arxiv.org/abs/2404.15770)  
 **代码**: [https://github.com/philip-mueller/chex](https://github.com/philip-mueller/chex)  
 **领域**: 医学图像  
-**关键词**: 胸部X光, 报告生成, 视觉定位, 交互式诊断, 多任务学习
+**关键词**: 胸部X光, 报告生成, 视觉定位, 交互式诊断, 多任务学习  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/](https://papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)  
 
 ## 一句话总结
 

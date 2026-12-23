@@ -12,13 +12,17 @@ tags:
   - "工具使用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIPS: Turn-Level Information-Potential Reward Shaping for Search-Augmented LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eBMOr6a84z](https://openreview.net/forum?id=eBMOr6a84z)  
 **代码**: https://github.com/ucsd-wang-lab-lm/tips  
 **领域**: 对齐RLHF / Agent / LLM推理  
-**关键词**: 强化学习, 奖励塑形, 搜索增强LLM, 信用分配, 工具使用
+**关键词**: 强化学习, 奖励塑形, 搜索增强LLM, 信用分配, 工具使用  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/)  
 
 ## 一句话总结
 TIPS 用「策略自己的滞后副本」当 teacher，给每个「推理+检索」回合打一个基于答案对数似然增量的稠密奖励，把它构造成势能型奖励塑形（PBRS）注入 PPO，从而在不训练额外奖励模型的前提下解决多轮工具使用 RL 的稀疏奖励与信用分配难题——在 7B 模型上平均 EM 比 PPO 高 11.8%、F1 高 13.6%，并显著缓解训练崩溃。

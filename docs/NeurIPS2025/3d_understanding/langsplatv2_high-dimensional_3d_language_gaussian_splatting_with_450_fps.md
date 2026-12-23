@@ -13,13 +13,17 @@ tags:
   - "开放词汇查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07136](https://arxiv.org/abs/2507.07136)  
 **代码**: [项目主页](https://langsplat-v2.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D语言场, 高斯溅射, 稀疏编码, 实时推理, 开放词汇查询
+**关键词**: 3D语言场, 高斯溅射, 稀疏编码, 实时推理, 开放词汇查询  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/](https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "持续学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Shelf Life of Fine-Tuned LLM-Judges: Future-Proofing, Backward-Compatibility, and Question Generalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fVTqNpny5r](https://openreview.net/forum?id=fVTqNpny5r)  
 **代码**: https://github.com/iamjanvijay/judge-training-analysis  
 **领域**: 对齐RLHF / LLM-as-judge 评测  
-**关键词**: LLM 裁判, 分布偏移, 未来兼容性, 向后兼容性, 持续学习
+**关键词**: LLM 裁判, 分布偏移, 未来兼容性, 向后兼容性, 持续学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/](https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/)  
 
 ## 一句话总结
 这篇论文把"被微调好的 LLM 裁判能用多久"形式化成一个**双分布（问题分布 × 回复分布）偏移问题**，通过两个推理数据集、三种训练配方、三个 backbone 的系统实验发现：裁判很难"未来兼容"（在更强新模型的回复上掉点严重）、却比较容易"向后兼容"（在更弱旧回复上几乎不掉点），而持续学习能在新旧之间取得更平衡的适配，且所有裁判对训练时没见过的新问题都泛化不佳。

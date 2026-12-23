@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/team_leya_in_10th_abaw_competition_multimodal_ambivalencehesitancy_recognition_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/team_leya_in_10th_abaw_competition_multimodal_ambivalencehesitancy_recognition_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team LEYA in 10th ABAW Competition: Multimodal Ambivalence/Hesitancy Recognition Approach
 
 **会议**: CVPR 2025 (ABAW Workshop)  
 **arXiv**: [2603.12848](https://arxiv.org/abs/2603.12848)  
 **代码**: [GitHub](https://github.com/LEYA-HSE/ABAW10-BAH)  
 **领域**: 情感计算 / 多模态融合  
-**关键词**: 矛盾/犹豫识别, 多模态融合, Prototype-augmented, Mamba, Transformer融合
+**关键词**: 矛盾/犹豫识别, 多模态融合, Prototype-augmented, Mamba, Transformer融合  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/team_leya_in_10th_abaw_competition_multimodal_ambivalencehesitancy_recognition_a/](https://papernotes.org/CVPR2025/human_understanding/team_leya_in_10th_abaw_competition_multimodal_ambivalencehesitancy_recognition_a/)  
 
 ## 一句话总结
 本文提出面向视频级矛盾/犹豫（A/H）识别的多模态方法，整合场景（VideoMAE）、面部（EmotionEfficientNetB0）、音频（EmotionWav2Vec2.0+Mamba）和文本（EmotionDistilRoBERTa）四种模态，通过原型增强的 Transformer 融合模型实现 83.25% 平均 MF1，最终以五模型集成在测试集达到 71.43%。

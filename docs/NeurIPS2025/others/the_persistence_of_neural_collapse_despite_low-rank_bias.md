@@ -12,13 +12,17 @@ tags:
   - "Schatten准范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Persistence of Neural Collapse Despite Low-Rank Bias
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.23169](https://arxiv.org/abs/2410.23169)  
 **代码**: 无  
 **领域**: 深度学习理论  
-**关键词**: 神经坍缩, 低秩偏差, 深度无约束特征模型, 损失曲面, Schatten准范数
+**关键词**: 神经坍缩, 低秩偏差, 深度无约束特征模型, 损失曲面, Schatten准范数  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/](https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/)  
 
 ## 一句话总结
 

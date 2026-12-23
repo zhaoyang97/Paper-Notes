@@ -13,13 +13,17 @@ tags:
   - "Cut Elimination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Testing in Automated Theorem Proving
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23698](https://arxiv.org/abs/2604.23698)  
 **代码**: <https://github.com/ldilab/T2>  
 **领域**: 代码智能 / 定理证明 / LLM 评测  
-**关键词**: 自动定理证明、Lean 4、语义正确性、集成测试、Cut Elimination
+**关键词**: 自动定理证明、Lean 4、语义正确性、集成测试、Cut Elimination  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/](https://papernotes.org/ACL2026/code_intelligence/benchmarking_testing_in_automated_theorem_proving/)  
 
 ## 一句话总结
 借鉴软件工程「集成测试」思想，把生成定理的语义正确性判定为「所有依赖于它的后继定理是否仍能编译通过」，构建 2206 题的 Lean 4 基准 T2，揭示出主流 LLM 编译通过率 80%+ 但语义正确率只有 ~39% 的巨大缝隙。

@@ -13,13 +13,17 @@ tags:
   - "前馈式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.16148](https://arxiv.org/abs/2601.16148)  
 **代码**: [项目页](https://remysabathier.github.io/actionmesh/)  
 **领域**: 3D生成与编辑  
-**关键词**: 动画3D网格生成, 时序3D扩散, 拓扑一致, 免绑定, 前馈式
+**关键词**: 动画3D网格生成, 时序3D扩散, 拓扑一致, 免绑定, 前馈式  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/](https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/)  
 
 ## 一句话总结
 提出 ActionMesh，通过最小化扩展预训练3D扩散模型增加时间轴（时序3D扩散），再用时序3D自编码器将独立形状序列转为拓扑一致的动画网格，仅2分钟即可从视频/文本/3D网格等多种输入生成产品级动画3D网格，在几何精度和时间一致性上均达SOTA。

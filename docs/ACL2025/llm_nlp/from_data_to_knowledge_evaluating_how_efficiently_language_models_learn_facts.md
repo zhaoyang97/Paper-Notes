@@ -13,13 +13,17 @@ tags:
   - "power law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Data to Knowledge: Evaluating How Efficiently Language Models Learn Facts
 
 **会议**: ACL 2025  
 **arXiv**: [2506.16912](https://arxiv.org/abs/2506.16912)  
 **代码**: [https://github.com/Jabbawukis/sample-efficiency-evaluation](https://github.com/Jabbawukis/sample-efficiency-evaluation)  
 **领域**: LLM/NLP  
-**关键词**: sample efficiency, fact learning, knowledge probing, pre-training, power law
+**关键词**: sample efficiency, fact learning, knowledge probing, pre-training, power law  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/](https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/)  
 
 ## 一句话总结
 首次直接研究事实在预训练数据中出现频次与 LLM 能否回忆该事实之间的关系，提出两种样本效率指标，发现不同架构/规模的模型在高频事实上表现相似但在低频事实上差异显著——低频事实的学习能力是区分模型样本效率的关键。

@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective and Efficient Context-aware Nucleus Detection in Histopathology Whole Slide Images
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.05678](https://arxiv.org/abs/2503.05678)  
 **代码**: [https://github.com/windygoo/PathContext](https://github.com/windygoo/PathContext)  
 **领域**: 医学影像  
-**关键词**: 细胞核检测, 上下文感知, 全切片图像, 病理图像分析, 伪标签
+**关键词**: 细胞核检测, 上下文感知, 全切片图像, 病理图像分析, 伪标签  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/](https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/)  
 
 ## 一句话总结
 

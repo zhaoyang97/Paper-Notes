@@ -13,13 +13,17 @@ tags:
   - "逻辑一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualOverload: Probing Visual Understanding of VLMs in Really Dense Scenes
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.25339](https://arxiv.org/abs/2509.25339)  
 **代码**: https://paulgavrikov.github.io/visualoverload (评测服务器 + 私有真值)  
 **领域**: 多模态VLM  
-**关键词**: VQA benchmark, 密集场景, 细粒度感知, 计数/OCR, 逻辑一致性
+**关键词**: VQA benchmark, 密集场景, 细粒度感知, 计数/OCR, 逻辑一致性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/](https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/)  
 
 ## 一句话总结
 本文用 150 张超 4K 分辨率、人物动作高度密集的公版名画构建了 VisualOverload——一个含 2720 道人工标注问答、真值私有的 VQA benchmark，专门测 VLM 在"视觉过载"场景下的基础感知（活动/属性/计数/OCR/推理/场景分类），结果 37 个模型里最强的 o3 在最难子集上也只有 19.6% 准确率，说明"基础视觉理解已被解决"是个错觉。

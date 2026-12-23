@@ -13,13 +13,17 @@ tags:
   - "具身空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapNav: Benchmarking Vision Language Models on Capability-conditioned Indoor Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_CapNav_Benchmarking_Vision_Language_Models_on_Capability-conditioned_Indoor_Navigation_CVPR_2026_paper.html)  
 **代码**: https://makeabilitylab.github.io/CapNav/ （数据集 + 标注工具）  
 **领域**: 多模态VLM / 视觉语言导航 / Benchmark  
-**关键词**: 能力条件导航, VLM评测, 室内导航, 可通行性, 具身空间推理
+**关键词**: 能力条件导航, VLM评测, 室内导航, 可通行性, 具身空间推理  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/](https://papernotes.org/CVPR2026/multimodal_vlm/capnav_benchmarking_vision_language_models_on_capability-conditioned_indoor_navi/)  
 
 ## 一句话总结
 CapNav 提出一个"能力条件导航"评测基准：给 VLM 一段室内巡游视频、一张导航图、一个带物理/操作能力的智能体画像和一个"从 A 到 B"的任务，看它能否判断该智能体在这个空间里到底能不能走通、走哪条路；在 13 个主流 VLM 上的实验显示，一旦给智能体加上移动约束（不能上楼梯、过道太窄），导航性能就断崖式下跌。

@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LaVrNaBNwM](https://openreview.net/forum?id=LaVrNaBNwM)  
 **代码**: https://github.com/ZhouYuxuanYX/Hierarchical-Speculative-Decoding  
 **领域**: LLM效率 / 推测解码  
-**关键词**: 推测解码, 无损验证, 联合不可解, 分层重采样, 推理加速
+**关键词**: 推测解码, 无损验证, 联合不可解, 分层重采样, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/](https://papernotes.org/ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/)  
 
 ## 一句话总结
 本文提出 Hierarchical Speculative Decoding（HSD），用"分层分支重采样 + 封顶"的新验证策略，在不改变目标模型分布（provably lossless）的前提下显著提高每步接受的草稿 token 数，平均解码速度提升 6.7%，接进 EAGLE-3 后再涨 12% 以上。

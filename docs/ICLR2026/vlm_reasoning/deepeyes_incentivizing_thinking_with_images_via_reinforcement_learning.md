@@ -13,13 +13,17 @@ tags:
   - "视觉接地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xUyMXkI958](https://openreview.net/forum?id=xUyMXkI958)  
 **代码**: https://github.com/Visual-Agent/DeepEyes  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉语言模型、强化学习、主动感知、交错多模态思维链、视觉接地
+**关键词**: 视觉语言模型、强化学习、主动感知、交错多模态思维链、视觉接地  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/](https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/)  
 
 ## 一句话总结
 DeepEyes 让视觉语言模型把"放大看图"变成推理链里的一个内生动作，不靠冷启动 SFT、也不调外部工具，仅用端到端强化学习就让模型学会在思考时主动裁剪、放大关键区域，在 V\* 高分辨率基准上把 7B 模型从 71.2% 提到 90.1%。

@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynCity: Training-Free Generation of 3D Worlds
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.16420](https://arxiv.org/abs/2503.16420)  
 **代码**: 无  
 **领域**: 3D场景生成 / 模型压缩  
-**关键词**: 3D世界生成, 训练免微调, Tile-based生成, 3D Gaussian Splatting, Prompt Engineering
+**关键词**: 3D世界生成, 训练免微调, Tile-based生成, 3D Gaussian Splatting, Prompt Engineering  
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/](https://papernotes.org/ICCV2025/llm_pretraining/syncity_training-free_generation_of_3d_worlds/)  
 
 ## 一句话总结
 

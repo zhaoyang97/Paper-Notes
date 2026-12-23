@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmotiCrafter: Text-to-Emotional-Image Generation based on Valence-Arousal Model
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/idvxlab/EmotiCrafter](https://github.com/idvxlab/EmotiCrafter)
 - **领域**: 图像生成 / 情感计算
 - **关键词**: emotional image generation, valence-arousal, SDXL, continuous emotion, cross-attention injection
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/](https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/)
 
 ## 一句话总结
 

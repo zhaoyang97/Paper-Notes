@@ -13,13 +13,17 @@ tags:
   - "因果子空间干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent World Models in Grid Walkers: An Exactly Solvable Case Study
 
 **会议**: ICLR 2027  
 **arXiv**: [2603.16689](https://arxiv.org/abs/2603.16689)  
 **OpenReview**: [https://openreview.net/forum?id=tZVMivkWpv](https://openreview.net/forum?id=tZVMivkWpv)  
 **领域**: 可解释性  
-**关键词**: 涌现世界模型, 机制可解释性, 预测统计量, 均匀注意力电路, 因果子空间干预
+**关键词**: 涌现世界模型, 机制可解释性, 预测统计量, 均匀注意力电路, 因果子空间干预  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/](https://papernotes.org/ICLR2027/interpretability/emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study/)  
 
 ## 一句话总结
 本文构建了一组解析可解的二维格点受限随机游走任务，证明仅靠下一词元预测训练的 Transformer 会在首层注意力通过近似均匀平均构造跨任务共享的时空坐标 $(x_t/t, y_t/t, \log t)$ 并将其因果地用于预测，从而将“任务决定表征什么充分统计量”与“架构和词元决定表征几何形态”清晰解耦。

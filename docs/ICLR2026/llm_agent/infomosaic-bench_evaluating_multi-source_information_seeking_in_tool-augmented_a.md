@@ -13,12 +13,16 @@ tags:
   - "Agentic 数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoMosaic-Bench: Evaluating Multi-Source Information Seeking in Tool-Augmented Agents
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/DorothyDUUU/Info-Mosaic](https://github.com/DorothyDUUU/Info-Mosaic)  
 **领域**: LLM Agent / 工具增强 / 信息检索基准  
 **关键词**: 多源信息检索, MCP 工具, 工具增强 Agent, Benchmark, Agentic 数据合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/](https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/)  
 
 ## 一句话总结
 InfoMosaic-Bench 是首个专门评测「工具增强 Agent 跨多源信息检索」能力的基准，用 organizer–worker 架构的 InfoMosaic-Flow 流水线合成 621 道必须同时调用通用网页搜索 + 领域专用 MCP 工具才能解的题，揭示出当下最强的 GPT-5 也只有 38.2% 准确率，且领域工具带来的收益不稳定、22.4% 失败源于基本的工具误用。

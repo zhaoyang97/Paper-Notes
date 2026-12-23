@@ -13,13 +13,17 @@ tags:
   - "跨语言公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrofitting Large Language Models with Dynamic Tokenization
 
 **会议**: ACL 2025  
 **arXiv**: [2411.18553](https://arxiv.org/abs/2411.18553)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 动态分词、子词合并、嵌入预测超网络、推理加速、跨语言公平
+**关键词**: 动态分词、子词合并、嵌入预测超网络、推理加速、跨语言公平  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/](https://papernotes.org/ACL2025/llm_pretraining/retrofitting_large_language_models_with_dynamic_tokenization/)  
 
 ## 一句话总结
 

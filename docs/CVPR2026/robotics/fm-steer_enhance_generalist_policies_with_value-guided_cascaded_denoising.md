@@ -13,6 +13,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FM-Steer: Enhance Generalist Policies with Value-Guided Cascaded Denoising
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://hume-vla.github.io （项目页）  
 **领域**: 机器人 / 具身智能 / VLA  
 **关键词**: 测试时计算, 流匹配VLA, 价值引导采样, 级联去噪, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/](https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/)  
 
 ## 一句话总结
 FM-Steer 给流匹配（flow-matching）VLA 通用策略加了一套测试时计算框架：用一个中间流验证器对"半去噪"的候选动作打 Q 值、Best-of-N 选最优，再把选中的噪声动作交给一个轻量 Lite-Flow 去噪器异步补完剩余去噪，从而在不重训基座、还把控制频率从 4 Hz 拉到 90 Hz 的前提下，让 π0 在 LIBERO/Simpler/真机上分别涨 +4.4%/+25.9%/+12.9%。

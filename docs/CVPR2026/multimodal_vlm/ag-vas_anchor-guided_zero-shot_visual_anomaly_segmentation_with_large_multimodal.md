@@ -13,13 +13,17 @@ tags:
   - "工业/医学缺陷"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AG-VAS: Anchor-Guided Zero-Shot Visual Anomaly Segmentation with Large Multimodal Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiaozhen228/AG-VAS  
 **领域**: 多模态VLM / 异常分割  
-**关键词**: 零样本异常分割, 大多模态模型, 语义锚点, 指令分割, 工业/医学缺陷
+**关键词**: 零样本异常分割, 大多模态模型, 语义锚点, 指令分割, 工业/医学缺陷  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/](https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/)  
 
 ## 一句话总结
 AG-VAS 给大多模态模型（LMM）的词表里塞进三个可学习的"语义锚点"token——绝对锚点 `[SEG]` 把抽象的"异常"翻译成"洞/划痕"这样的具体视觉实体，相对锚点 `[NOR]`/`[ANO]` 建模正常 vs 异常的上下文对比——再配合语义-像素对齐模块（SPAM）和锚点引导掩码解码器（AGMD），让模型在未见类别上直接吐出二值异常掩码，在 6 个工业/医学基准上零样本刷到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "深度诱导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minor First, Major Last: A Depth-Induced Implicit Bias of Sharpness-Aware Minimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.08290](https://arxiv.org/abs/2603.08290)  
 **代码**: 无  
 **领域**: 优化理论  
-**关键词**: Sharpness-Aware Minimization, 隐式偏差, 线性对角网络, 特征放大, 深度诱导
+**关键词**: Sharpness-Aware Minimization, 隐式偏差, 线性对角网络, 特征放大, 深度诱导  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/](https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "文档可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReliabilityRAG: Effective and Provably Robust Defense for RAG-based Web-Search
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23519](https://arxiv.org/abs/2509.23519)  
 **代码**: 无  
 **领域**: AI安全 / RAG防御  
-**关键词**: RAG安全, 对抗鲁棒性, 最大独立集, 可证明防御, 文档可靠性
+**关键词**: RAG安全, 对抗鲁棒性, 最大独立集, 可证明防御, 文档可靠性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/](https://papernotes.org/NeurIPS2025/llm_safety/reliabilityrag_effective_and_provably_robust_defense_for_rag-based_web-search/)  
 
 ## 一句话总结
 

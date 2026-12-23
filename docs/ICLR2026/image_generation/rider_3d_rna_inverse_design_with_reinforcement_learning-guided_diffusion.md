@@ -13,13 +13,17 @@ tags:
   - "DDPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIDER: 3D RNA Inverse Design with Reinforcement Learning-Guided Diffusion
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.16548](https://arxiv.org/abs/2602.16548)  
 **代码**: —  
 **领域**: 生物分子设计 / 扩散模型 / 强化学习  
-**关键词**: RNA 逆向设计, 3D 结构相似性, 扩散模型, 强化学习微调, DDPO
+**关键词**: RNA 逆向设计, 3D 结构相似性, 扩散模型, 强化学习微调, DDPO  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/](https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/)  
 
 ## 一句话总结
 

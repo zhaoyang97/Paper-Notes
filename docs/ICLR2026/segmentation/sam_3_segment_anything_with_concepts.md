@@ -13,6 +13,9 @@ tags:
   - "视频跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM 3: Segment Anything with Concepts
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Meta AI SAM 3](https://ai.meta.com/sam3)  
 **代码**: https://github.com/facebookresearch (开源 SAM 3 权重、推理代码与 SA-Co benchmark)  
 **领域**: 3D视觉 / 视频理解 / 分割  
-**关键词**: 可提示概念分割, 开放词汇检测, presence token, 数据引擎, 视频跟踪
+**关键词**: 可提示概念分割, 开放词汇检测, presence token, 数据引擎, 视频跟踪  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/](https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/)  
 
 ## 一句话总结
 SAM 3 把"找出并分割图像/视频里某个概念的所有实例"（Promptable Concept Segmentation, PCS）做成一个统一模型——用名词短语或图像样例当提示，靠一个共享骨干 + 检测器 + 记忆跟踪器输出所有匹配实例的 mask 与跨帧身份，再配一套人机协同数据引擎产出 4M 概念标签的训练集，最终在图像/视频 PCS 上把现有系统的精度翻倍。

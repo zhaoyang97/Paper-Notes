@@ -13,13 +13,17 @@ tags:
   - "随机化选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Selective Activation with Randomized Temporal K-Winner-Take-All in Spiking Neural Networks for Continual Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uAkexWJ7dW](https://openreview.net/forum?id=uAkexWJ7dW)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 脉冲神经网络 / 持续学习  
-**关键词**: 脉冲神经网络, 持续学习, K-Winner-Take-All, 时序迹, 随机化选择
+**关键词**: 脉冲神经网络, 持续学习, K-Winner-Take-All, 时序迹, 随机化选择  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/](https://papernotes.org/ICLR2026/model_compression/robust_selective_activation_with_randomized_temporal_k-winner-take-all_in_spikin/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）持续学习中的灾难性遗忘，本文把传统基于发放率的确定性 K-WTA 升级为「随机化时序迹 K-WTA（RTK-WTA）」——用神经元的时序迹（trace）而非瞬时发放率来排序，并在 Top-K 选择里注入受控随机性 $\alpha$，从而扩大有效特征空间、拉大类间间隔，在 splitMNIST/splitCIFAR100 上比确定性 K-WTA 提升 3.07–10.05%。

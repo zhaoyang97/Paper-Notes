@@ -13,13 +13,17 @@ tags:
   - "GMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGSC: Adaptive Granularity and Semantic Clustering for Uncertainty Quantification in Long-text Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.06812](https://arxiv.org/abs/2604.06812)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 不确定性量化, 长文本生成, 自适应粒度, 语义聚类, GMM
+**关键词**: 不确定性量化, 长文本生成, 自适应粒度, 语义聚类, GMM  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/](https://papernotes.org/ACL2026/llm_safety/agsc_adaptive_granularity_and_semantic_clustering_for_uncertainty_quantification/)  
 
 ## 一句话总结
 

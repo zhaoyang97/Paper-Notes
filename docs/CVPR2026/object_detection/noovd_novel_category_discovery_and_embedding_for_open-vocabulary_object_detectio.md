@@ -13,13 +13,17 @@ tags:
   - "冻结VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21069](https://arxiv.org/abs/2603.21069)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 开放词汇目标检测、新类别发现、自蒸馏、K-FPN、冻结VLM
+**关键词**: 开放词汇目标检测、新类别发现、自蒸馏、K-FPN、冻结VLM  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/](https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/)  
 
 ## 一句话总结
 提出NoOVD框架，在基于冻结VLM的OVD训练中通过无参数K-FPN保留CLIP知识来发现潜在新类别目标、通过自蒸馏将新类别知识嵌入检测器、通过R-RPN在推理时提升新类别召回率，在OV-LVIS/OV-COCO/Objects365上取得SOTA。

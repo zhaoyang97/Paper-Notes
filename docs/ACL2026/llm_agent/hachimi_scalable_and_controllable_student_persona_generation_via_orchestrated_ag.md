@@ -13,13 +13,17 @@ tags:
   - "群体一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HACHIMI: Scalable and Controllable Student Persona Generation via Orchestrated Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2603.04855](https://arxiv.org/abs/2603.04855)  
 **代码**: https://github.com/ZeroLoss-Lab/HACHIMI  
 **领域**: LLM Agent  
-**关键词**: 学生画像、Multi-Agent、神经符号验证、分层采样、群体一致性
+**关键词**: 学生画像、Multi-Agent、神经符号验证、分层采样、群体一致性  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/](https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/)  
 
 ## 一句话总结
 HACHIMI 把"学生画像生成"形式化为 TAD-PG（理论对齐 + 分布可控）任务，用"提议–验证–修订"多智能体框架配合神经符号验证器和分层采样，产出 100 万条 1–12 年级合成学生画像；在 CEPS / PISA 2022 群体级评测中显示出明显的「保真梯度」——数学与好奇心相关构念高度对齐，而幸福感和家庭动态构念则只能弱对齐。

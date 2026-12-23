@@ -13,13 +13,17 @@ tags:
   - "子空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subspace Alignment for CLIP-based Continual Learning via Canonical Correlation Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Subspace_Alignment_for_CLIP-based_Continual_Learning_via_Canonical_Correlation_Analysis_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhwhu/CCA-CL  
 **领域**: 持续学习 / 多模态VLM  
-**关键词**: CLIP, 持续学习, 非对称漂移, 典型相关分析, 子空间对齐
+**关键词**: CLIP, 持续学习, 非对称漂移, 典型相关分析, 子空间对齐  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/](https://papernotes.org/CVPR2026/self_supervised/subspace_alignment_for_clip-based_continual_learning_via_canonical_correlation_a/)  
 
 ## 一句话总结
 针对 CLIP 持续学习中"视觉编码器漂移远大于文本编码器"导致的跨模态对齐退化（作者称之为 Asymmetric Drift），本文提出 CCA-CL：跨任务累积视觉-文本协方差统计，用闭式典型相关分析（CCA）解出一个最大化两模态相关性的共享子空间，在不改 CLIP 参数、不存样本的前提下把两模态拉回对齐，并用随机傅里叶投影补上非线性，在四个基准上同时拿下 SOTA 精度与最快训练速度（CIFAR-100 上 5.8 分钟）。

@@ -13,13 +13,17 @@ tags:
   - "渲染感知 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01517](https://arxiv.org/abs/2605.01517)  
 **代码**: 无（仅项目主页）  
 **领域**: 生成模型 / 矢量动画 / 多模态 LLM  
-**关键词**: SVG 动画、稀疏状态更新、Identification-First CoT、GRPO、渲染感知 RL
+**关键词**: SVG 动画、稀疏状态更新、Identification-First CoT、GRPO、渲染感知 RL  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/](https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/)  
 
 ## 一句话总结
 VAnim 把开放域 text-to-SVG 动画建模为「持久 DOM 树上的稀疏状态更新」+「Identification-First 运动规划」+「GRPO 渲染感知强化学习」，序列长度压缩 $9.86\times$ 的同时保持拓扑一致，并显著超越 GPT-5.2、Gemini 3 Pro 与 LiveSketch。

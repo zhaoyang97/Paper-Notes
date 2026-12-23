@@ -13,12 +13,16 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-Segmentor: Geometry-Enhanced Cross-View Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_VGGT-Segmentor_Geometry-Enhanced_Cross-View_Segmentation_CVPR_2026_paper.html)  
 **领域**: 跨视图分割 / 3D 视觉  
-**关键词**: 跨视图分割, ego-exo, VGGT, 几何先验, 自监督
+**关键词**: 跨视图分割, ego-exo, VGGT, 几何先验, 自监督  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/](https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/)  
 
 ## 一句话总结
 VGGT-Segmentor（VGGT-S）把多视图几何大模型 VGGT 当冻结骨干，在其上接一个三阶段的「联合分割头」，把 VGGT 可靠的物体级特征对齐转译成像素级掩码，并用单图自监督训练摆脱配对标注，在 Ego–Exo4D 跨视图分割上把平均 IoU 刷到 67.7%/68.0%，比之前最好方法高出 18.0%/12.8%。

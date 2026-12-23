@@ -13,13 +13,17 @@ tags:
   - "无需训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unseen Visual Anomaly Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.01078](https://arxiv.org/abs/2406.01078)  
 **代码**: [GitHub](https://hansunhayden.github.io/AnomalyAny.github.io/)  
 **领域**: 图像生成  
-**关键词**: 视觉异常生成, 异常检测, 稳定扩散, 注意力引导, 无需训练
+**关键词**: 视觉异常生成, 异常检测, 稳定扩散, 注意力引导, 无需训练  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/](https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/)  
 
 ## 一句话总结
 

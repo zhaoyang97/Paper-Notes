@@ -13,13 +13,17 @@ tags:
   - "粒子估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2RSI: Cross-View LiDAR-Based Place Recognition for Large-Scale Urban Scenes via Remote Sensing Imagery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.11245](https://arxiv.org/abs/2503.11245)  
 **代码**: [项目页面](https://shizw695.github.io/L2RSI/)  
 **领域**: 自动驾驶  
-**关键词**: 位置识别, LiDAR, 遥感影像, 跨视角检索, 粒子估计
+**关键词**: 位置识别, LiDAR, 遥感影像, 跨视角检索, 粒子估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/](https://papernotes.org/NeurIPS2025/autonomous_driving/l2rsi_cross-view_lidar-based_place_recognition_for_large-scale_urban_scenes_via_/)  
 
 ## 一句话总结
 

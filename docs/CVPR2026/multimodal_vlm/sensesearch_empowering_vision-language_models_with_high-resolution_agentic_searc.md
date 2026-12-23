@@ -13,13 +13,17 @@ tags:
   - "搜索增强推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SenseSearch: Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/OpenSenseNova/SenseNova-MARS （有）  
 **领域**: 多模态VLM / Agent  
-**关键词**: agentic VLM、多工具协同、强化学习、高分辨率视觉、搜索增强推理
+**关键词**: agentic VLM、多工具协同、强化学习、高分辨率视觉、搜索增强推理  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/](https://papernotes.org/CVPR2026/multimodal_vlm/sensesearch_empowering_vision-language_models_with_high-resolution_agentic_searc/)  
 
 ## 一句话总结
 SenseSearch 让一个 7B 的 VLM 在多轮推理过程中自主协调「文本搜索 + 图像搜索 + 图像裁剪」三种工具，用两阶段训练（冷启动 SFT + 自研 BN-GSPO 强化学习）学会同时应对「知识密集」和「高分辨率细粒度感知」两类难题，在新建的 HR-MMSearch 基准上比同规模基线高 19.18 个点。

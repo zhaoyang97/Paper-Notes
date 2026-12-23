@@ -13,13 +13,17 @@ tags:
   - "梯度调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GateRA: Token-Aware Modulation for Parameter-Efficient Fine-Tuning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.17582](https://arxiv.org/abs/2511.17582)  
 **代码**: 待确认  
 **领域**: 模型微调 / PEFT  
-**关键词**: 参数高效微调, token感知门控, LoRA, 熵正则化, 梯度调制
+**关键词**: 参数高效微调, token感知门控, LoRA, 熵正则化, 梯度调制  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/](https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/)  
 
 ## 一句话总结
 提出 GateRA，在 PEFT 方法（LoRA/DoRA/HiRA）中引入轻量级 token 感知门控模块，通过 sigmoid 门控动态调整每个 token 的适配强度——对分布内/简单 token 抑制更新以保留预训练知识，对挑战性 token 放大适配。结合熵正则化促进近二值门控决策，在常识推理（+1.1%）、对话和数学推理上一致优于 HiRA。

@@ -13,13 +13,17 @@ tags:
   - "模型可识别性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Neural Networks for Causal Inference with Missing Confounders
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1tTs2gZAJN](https://openreview.net/forum?id=1tTs2gZAJN)  
 **代码**: https://github.com/nixay/Stochastic-Neural-Networks-for-Causal-Inference-with-Missing-Confounders  
 **领域**: 因果推断 / 隐变量建模 / 贝叶斯深度学习  
-**关键词**: 缺失混杂因子、随机神经网络、隐变量插补、SGHMC、模型可识别性
+**关键词**: 缺失混杂因子、随机神经网络、隐变量插补、SGHMC、模型可识别性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/](https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/)  
 
 ## 一句话总结
 本文提出 CI-StoNet：用一个随机神经网络（StoNet）把因果 DAG 的马尔可夫分解直接编码进网络结构，再用自适应随机梯度哈密顿蒙特卡洛（SGHMC）一边插补缺失的隐混杂因子、一边估计稀疏网络参数，从而在「没观测到全部混杂因子」的观测数据上给出有模型级可识别性保证、且非线性建模能力强的因果效应估计。

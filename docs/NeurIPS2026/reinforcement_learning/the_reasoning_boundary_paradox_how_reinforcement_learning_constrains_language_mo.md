@@ -13,13 +13,17 @@ tags:
   - "数据选择 (SELF)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Reasoning Boundary Paradox: How Reinforcement Learning Constrains Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.02230](https://arxiv.org/abs/2510.02230)  
 **代码**: [https://github.com/mail-research/SELF-llm-interference](https://github.com/mail-research/SELF-llm-interference)  
 **领域**: 强化学习  
-**关键词**: 强化学习 (RLVR), 推理边界收缩 (Reasoning Boundary Shrinkage), 负干扰 (Negative Interference), 赢家通吃 (Winner-Take-All), 数据选择 (SELF)
+**关键词**: 强化学习 (RLVR), 推理边界收缩 (Reasoning Boundary Shrinkage), 负干扰 (Negative Interference), 赢家通吃 (Winner-Take-All), 数据选择 (SELF)  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/](https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/)  
 
 ## 一句话总结
 本文揭示了可验证奖励强化学习（RLVR）在提升大语言模型单次推理准确率（Pass@1）的同时，会因同策略采样与参数共享引发负干扰及赢家通吃效应，导致采样覆盖率（Pass@k）退化并收缩推理边界，进而提出了聚焦低先验成功率样本与前向KL正则的数据筛选算法 SELF。

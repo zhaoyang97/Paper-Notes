@@ -13,13 +13,17 @@ tags:
   - "自适应解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Please Refuse to Answer Me: Mitigating Over-Refusal in LLMs via Adaptive Contrastive Decoding
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17132](https://arxiv.org/abs/2604.17132)  
 **代码**: [GitHub](https://github.com/OutdoorManofML/AdaCD)  
 **领域**: LLM评估 / 安全性  
-**关键词**: 过度拒绝, 对比解码, 安全对齐, 推理时干预, 自适应解码
+**关键词**: 过度拒绝, 对比解码, 安全对齐, 推理时干预, 自适应解码  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/](https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/)  
 
 ## 一句话总结
 

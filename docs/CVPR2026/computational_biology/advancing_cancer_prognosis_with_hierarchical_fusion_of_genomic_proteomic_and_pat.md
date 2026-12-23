@@ -13,6 +13,9 @@ tags:
   - "病理全玻片图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Cancer Prognosis with Hierarchical Fusion of Genomic, Proteomic and Pathology Imaging Data from a Systems Biology Perspective
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 计算生物学 / 多模态生存预测  
 **关键词**: 癌症预后, 多组学融合, 蛋白质组, 超图学习, 病理全玻片图像  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/](https://papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/)  
 
 ## 一句话总结
 HFGPI 把"基因 → 蛋白质 → 组织形态"的系统生物学级联显式建模成一条分层融合管线，用图感知交叉注意力刻画基因对蛋白的调控、用超图把蛋白连到病理 patch，在 5 个 TCGA 队列上把生存预测的平均 C-index 推到 0.753，超过所有 SOTA。

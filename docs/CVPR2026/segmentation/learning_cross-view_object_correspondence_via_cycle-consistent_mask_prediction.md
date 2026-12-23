@@ -13,13 +13,17 @@ tags:
   - "自我中心视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.18996](https://arxiv.org/abs/2602.18996)  
 **代码**: [GitHub](https://github.com/shannany0606/CCMP)  
 **领域**: 分割 / 跨视角对应  
-**关键词**: 跨视角对应, 循环一致性, 条件分割, 测试时训练, 自我中心视角
+**关键词**: 跨视角对应, 循环一致性, 条件分割, 测试时训练, 自我中心视角  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/](https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/)  
 
 ## 一句话总结
 

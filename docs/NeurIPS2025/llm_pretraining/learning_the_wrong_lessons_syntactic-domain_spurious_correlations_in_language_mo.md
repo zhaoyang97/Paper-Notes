@@ -14,13 +14,17 @@ tags:
   - "领域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Wrong Lessons: Syntactic-Domain Spurious Correlations in Language Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21155](https://arxiv.org/abs/2509.21155)  
 **代码**: 待确认  
 **领域**: LLM预训练  
-**关键词**: spurious correlations, syntactic templates, LLM 安全, 越狱攻击, 指令微调, 领域泛化
+**关键词**: spurious correlations, syntactic templates, LLM 安全, 越狱攻击, 指令微调, 领域泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/)  
 
 ## 一句话总结
 

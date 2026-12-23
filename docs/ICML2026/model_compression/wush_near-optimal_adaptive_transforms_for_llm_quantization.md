@@ -13,6 +13,9 @@ tags:
   - "GPTQ"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WUSH: Near-Optimal Adaptive Transforms for LLM Quantization
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/IST-DASLab/WUSH  
 **领域**: 模型压缩 / LLM 量化  
 **关键词**: W4A4 量化, 自适应变换, Hadamard, MXFP4, GPTQ  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/](https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/)  
 
 ## 一句话总结
 WUSH 为 LLM 的 weight-activation 低比特量化推导出闭式、数据自适应的 blockwise 线性变换，把 Hadamard 的均匀扩散能力和权重/激活二阶统计结合起来，在 W4A4 尤其是 MXFP4 场景下显著提升精度且几乎不牺牲 FP4 kernel 吞吐。

@@ -13,6 +13,9 @@ tags:
   - "残差对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩  
 **关键词**: LLM 量化, 旋转量化, 层间旋转, 子空间近似, 残差对齐  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/](https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/)  
 
 ## 一句话总结
 ReSpinQuant 在低比特 LLM PTQ 中同时保留"全局旋转可与权重融合"和"层间旋转可适配各层离群点"两大优点，靠的是把残差连接处不可消去的旋转过渡矩阵 $\mathbf{T}=\mathbf{R}_{out}\mathbf{R}_{in}^{\top}$ 用一个秩 $r\!\approx\!32$ 的子空间正交近似替代，在线开销只增加 $\sim0.2\%$，W4A4/W3A3 上同时压过 SpinQuant 和 FlatQuant。

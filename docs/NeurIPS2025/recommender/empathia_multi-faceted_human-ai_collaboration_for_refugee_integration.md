@@ -13,13 +13,17 @@ tags:
   - "伦理AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMPATHIA: Multi-Faceted Human-AI Collaboration for Refugee Integration
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.07671](https://arxiv.org/abs/2508.07671)  
 **代码**: [KurbanIntelligenceLab/empathia](https://github.com/KurbanIntelligenceLab/empathia)  
 **领域**: 推荐/社会AI / 人道主义  
-**关键词**: 难民融合, 多Agent框架, 选择器-验证器, 文化感知AI, 伦理AI
+**关键词**: 难民融合, 多Agent框架, 选择器-验证器, 文化感知AI, 伦理AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/](https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/)  
 
 ## 一句话总结
 提出EMPATHIA多Agent框架，基于Kegan建构性发展理论，通过情感/文化/伦理三个专业化Agent的选择器-验证器协商评估难民安置建议，在6,359名难民的真实数据上达到87.4%收敛率和92.1%文化专家同意率。

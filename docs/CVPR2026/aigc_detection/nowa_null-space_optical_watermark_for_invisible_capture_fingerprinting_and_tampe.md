@@ -13,13 +13,17 @@ tags:
   - "端到端联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: AIGC 检测 / 图像取证 / 篡改定位 / 光学水印 / 计算摄影  
-**关键词**: 光学水印, 零空间, 篡改定位, 相位掩膜, 端到端联合优化
+**关键词**: 光学水印, 零空间, 篡改定位, 相位掩膜, 端到端联合优化  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/](https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/)  
 
 ## 一句话总结
 在相机光圈处插入一块可学习的相位掩膜，把认证信号编码进成像算子的**零空间**（拍摄时完全不可见），再用一个保证测量一致性的零空间网络（NSN）重建高质量图像并锚定该水印；篡改会破坏零空间投影里的统计结构，从而在像素级被检测器定位，在 AIGC 编辑下 F1 超过 EditGuard（0.993 vs 0.97）且对未知伪造者天然不可伪造。

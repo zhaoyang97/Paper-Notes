@@ -13,13 +13,17 @@ tags:
   - "数据混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minibatch Selection via Partition Matroid Constrained Gradient Matching
 
 **会议**: ICML2026  
 **arXiv**: [2606.07954](https://arxiv.org/abs/2606.07954)  
 **代码**: 已开源（论文 "Code is available here"，链接以原文为准）  
 **领域**: 优化 / 数据选择  
-**关键词**: minibatch 选择, 划分拟阵, 梯度匹配, 弱次模, 数据混合
+**关键词**: minibatch 选择, 划分拟阵, 梯度匹配, 弱次模, 数据混合  
+**网页版**: [https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/](https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/)  
 
 ## 一句话总结
 PartitionSel 把「跨域 minibatch 选择」建模成在**划分拟阵约束**（逐域预算）下最大化一个**验证引导的加权梯度匹配效用**，证明该目标单调且弱次模、可用正交匹配追踪（OMP）求解并带近似保证，从而在不训练任何代理模型的前提下，于每一步训练在 batch 级诱导出隐式的数据混合，减少跨域冗余与梯度冲突。

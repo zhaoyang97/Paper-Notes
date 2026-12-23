@@ -13,13 +13,17 @@ tags:
   - "推理LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Under the Curve: A Sequence-Level Entropy Area Metric for Reasoning LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.20384](https://arxiv.org/abs/2508.20384)  
 **代码**: 有  
 **领域**: LLM/NLP  
-**关键词**: 熵面积分数, 不确定性估计, token级熵, 训练数据选择, 推理LLM
+**关键词**: 熵面积分数, 不确定性估计, token级熵, 训练数据选择, 推理LLM  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/](https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/)  
 
 ## 一句话总结
 提出 Entropy Area Score (EAS)——通过单次前向传播积分 token 级预测熵来量化推理 LLM 的不确定性。EAS 无需外部模型或重复采样，与答案熵强相关（Pearson r=0.82），用于训练数据选择时比 Pass Rate 过滤多提升 1.2-2.3% Pass@1，是高效可解释的 LLM 不确定性工具。

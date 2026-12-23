@@ -13,13 +13,17 @@ tags:
   - "拓扑保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/learning_diffeomorphism_for_medical_image_registration_with_time-embedded_archit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/learning_diffeomorphism_for_medical_image_registration_with_time-embedded_archit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Matinkia_Learning_Diffeomorphism_for_Medical_Image_Registration_with_Time-Embedded_Architectures_Using_CVPR_2026_paper.html)  
 **代码**: https://mattkia.github.io/SGDIR/ （项目页）  
 **领域**: 医学图像  
-**关键词**: 微分同胚配准、半群正则、连续时间、时间嵌入架构、拓扑保持
+**关键词**: 微分同胚配准、半群正则、连续时间、时间嵌入架构、拓扑保持  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/learning_diffeomorphism_for_medical_image_registration_with_time-embedded_archit/](https://papernotes.org/CVPR2026/medical_imaging/learning_diffeomorphism_for_medical_image_registration_with_time-embedded_archit/)  
 
 ## 一句话总结
 SGDIR 把医学图像微分同胚配准重写成一个连续时间问题：用扩散模型里常见的时间嵌入骨干网络（UNet / DiT）直接预测任意时刻 $t$ 的形变场 $\phi_t$，并证明只需一个"偏半群（partial semigroup）"正则项，就能让网络隐式学到一条 ODE 的流（flow），从而免去 scaling-and-squaring 积分和各种手工正则，同时天然保证可逆性、循环一致性与近乎零折叠的微分同胚。

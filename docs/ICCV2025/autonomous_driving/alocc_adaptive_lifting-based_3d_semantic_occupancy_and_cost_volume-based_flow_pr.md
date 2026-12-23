@@ -13,13 +13,17 @@ tags:
   - "语义原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALOcc: Adaptive Lifting-Based 3D Semantic Occupancy and Cost Volume-Based Flow Predictions
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.07725](https://arxiv.org/abs/2411.07725)  
 **代码**: [https://github.com/cdb342/ALOcc](https://github.com/cdb342/ALOcc)  
 **领域**: 3D场景理解 / 自动驾驶  
-**关键词**: 3D语义占用预测, 占用流预测, 视图变换, BEV感知, 语义原型
+**关键词**: 3D语义占用预测, 占用流预测, 视图变换, BEV感知, 语义原型  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/](https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/)  
 
 ## 一句话总结
 提出ALOcc框架，通过遮挡感知自适应提升机制、语义原型占用头和BEV代价体积流预测三项创新，在多个3D语义占用和占用流预测基准上取得SOTA，同时提供实时到高精度的多种模型变体。

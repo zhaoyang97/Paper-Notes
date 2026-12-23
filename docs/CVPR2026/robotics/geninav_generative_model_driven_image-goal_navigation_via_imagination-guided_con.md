@@ -13,6 +13,9 @@ tags:
   - "轨迹评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeniNav: Generative Model Driven Image-Goal Navigation via Imagination-Guided Consistency Flow Matching
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://cyq638.github.io/geninav/（未见公开代码仓）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 图像目标导航, 生成式策略, 流匹配, 潜在子目标, 轨迹评估  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/](https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/)  
 
 ## 一句话总结
 GeniNav 用 VLM 在潜在空间"想象"中间子目标来引导一个多段一致性流匹配（MS-CFM）策略生成平滑轨迹，再用融合几何安全、语义对齐、视野增益的混合排序模块挑出最优路径，在无地图的图像目标导航上把成功率从 ~54% 提到 68.7%。

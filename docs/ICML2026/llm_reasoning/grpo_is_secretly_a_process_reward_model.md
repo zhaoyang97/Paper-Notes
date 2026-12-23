@@ -13,13 +13,17 @@ tags:
   - "RL 训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRPO is Secretly a Process Reward Model
 
 **会议**: ICML 2026  
 **arXiv**: [2509.21154](https://arxiv.org/abs/2509.21154)  
 **代码**: https://github.com/coli-saar/grpo-prm/ (有)  
 **领域**: LLM 推理 / 强化学习  
-**关键词**: GRPO, 过程奖励, 优势归一化, 数学推理, RL 训练加速
+**关键词**: GRPO, 过程奖励, 优势归一化, 数学推理, RL 训练加速  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/](https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/)  
 
 ## 一句话总结
 本文从理论上证明 GRPO + ORM 在"组内轨迹共享前缀"的温和条件下**等价于**一个带有 Monte-Carlo PRM 的过程奖励 RL 目标，从而揭示出 vanilla GRPO 隐藏的一个 bug——前缀长度不均会让高奖励轨迹的大部分 token 拿到负 advantage——并提出 $\lambda$-GRPO 做一个 PRM-aware 归一化，在推理 benchmark 上稳定超过 GRPO 且训练快约 2 倍。

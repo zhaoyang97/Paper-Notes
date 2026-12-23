@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Contrastive Learning For Gloss Free Sign Language Translation
 
 **会议**: ACL2026  
 **arXiv**: [2604.22374](https://arxiv.org/abs/2604.22374)  
 **代码**: 未公开  
 **领域**: 多模态VLM / 手语翻译  
-**关键词**: 光泽无关手语翻译、选择性对比学习、负样本选择、课程学习、跨模态对齐
+**关键词**: 光泽无关手语翻译、选择性对比学习、负样本选择、课程学习、跨模态对齐  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/](https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/)  
 
 ## 一句话总结
 这篇论文发现手语翻译中随机 in-batch 负样本经常是不可靠或语义冲突的监督信号，因此用参考模型的相似度轨迹筛选更有信息量的负样本，并通过从易到难的课程式对比学习提升 gloss-free 手语翻译质量。

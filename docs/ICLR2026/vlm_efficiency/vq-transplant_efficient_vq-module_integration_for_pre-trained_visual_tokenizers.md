@@ -13,6 +13,9 @@ tags:
   - "高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-Transplant: Efficient VQ-Module Integration for Pre-trained Visual Tokenizers
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: VLM效率 / 视觉Tokenizer / 向量量化  
 **关键词**: 视觉Tokenizer, 向量量化, VQ模块替换, MMD-VQ, 高效训练  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/](https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/)  
 
 ## 一句话总结
 VQ-Transplant 把预训练视觉 tokenizer 的 encoder-decoder 固定住，只替换并轻量适配 VQ 模块，使新量化算法能以约 22 小时训练成本接入 VAR 这类强 tokenizer，同时用 MMD-VQ 在 ImageNet-1K 上达到 0.81 r-FID，超过原始 VAR tokenizer 的 0.92 r-FID。

@@ -13,13 +13,17 @@ tags:
   - "多粒度解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGDHand: Multi-Granularity Prior-to-Inertial Distillation Framework for Sequential 3D Hand Pose Estimation from Sparse IMUs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MGDHand_Multi-Granularity_Prior-to-Inertial_Distillation_Framework_for_Sequential_3D_Hand_Pose_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 人体理解 / 3D 手部姿态估计  
-**关键词**: 稀疏 IMU, 手部姿态估计, 知识蒸馏, MANO, 多粒度解耦
+**关键词**: 稀疏 IMU, 手部姿态估计, 知识蒸馏, MANO, 多粒度解耦  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/](https://papernotes.org/CVPR2026/human_understanding/mgdhand_multi-granularity_prior-to-inertial_distillation_framework_for_sequentia/)  
 
 ## 一句话总结
 针对"从稀疏 IMU 直接回归稠密手部姿态因语义鸿沟而高度病态"的问题，MGDHand 先预训练一个 MANO-IMU 融合教师把先验编码成静态形状/动态姿态/时序运动三类，再用多粒度解耦蒸馏（SSD/DPD/TMD）把这三类先验在各自语义域分别迁移给只用 IMU 的学生，在 VIHand 上相比无蒸馏学生 MPJPE 降低 40.7%。

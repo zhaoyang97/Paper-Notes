@@ -13,6 +13,9 @@ tags:
   - "self-referential"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Improving Coding Agent
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MaximeRobeyns/self_improving_coding_agent](https://github.com/MaximeRobeyns/self_improving_coding_agent)  
 **领域**: 代码智能  
 **关键词**: self-improving agent, meta-agent, coding agent, automated agent design, self-referential  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/](https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/)  
 
 ## 一句话总结
 提出SICA（Self-Improving Coding Agent），一个能自主编辑自身代码库来提升性能的编程Agent——消除了meta-agent和target-agent的区分，通过迭代式自我改进在SWE-Bench Verified子集上从17%提升到53%。

@@ -13,13 +13,17 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Hierarchical Image Coding Optimization: A Spectral Regularization Perspective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lO6I66lweK](https://openreview.net/forum?id=lO6I66lweK)  
 **代码**: 无  
 **领域**: 图像压缩 / 低层视觉  
-**关键词**: 学习式图像压缩, 分层 VAE, 频率原则, 谱正则化, 训练动力学
+**关键词**: 学习式图像压缩, 分层 VAE, 频率原则, 谱正则化, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/](https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/)  
 
 ## 一句话总结
 针对分层学习式图像压缩"理论很美、实测打不过单尺度模型"的反差，本文从训练动力学的谱分析切入，定位到根因是跨尺度能量色散与谱混叠，进而提出两个只在训练期生效、推理零开销的谱正则——intra-scale 频率截断（让每个尺度低到高频逐步专精）与 inter-scale 隐变量相似度惩罚（压制尺度间频谱重叠），使训练加速 2.3×、相对 VTM-22.0 平均节省 20.65% 码率，刷新学习式图像压缩 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let LRMs Break Free from Overthinking via Self-Braking Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14604](https://arxiv.org/abs/2505.14604)  
 **代码**: [https://github.com/ZJU-REAL/Self-Braking-Tuning](https://github.com/ZJU-REAL/Self-Braking-Tuning)  
 **领域**: LLM推理  
-**关键词**: 高效推理, 过度思考, 自制动, 链式思维, 推理效率
+**关键词**: 高效推理, 过度思考, 自制动, 链式思维, 推理效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/](https://papernotes.org/NeurIPS2025/llm_reasoning/let_lrms_break_free_from_overthinking_via_self-braking_tuning/)  
 
 ## 一句话总结
 

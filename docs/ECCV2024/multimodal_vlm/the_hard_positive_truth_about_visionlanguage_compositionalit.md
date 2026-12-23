@@ -13,13 +13,17 @@ tags:
   - "视觉-语言对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hard Positive Truth About Vision-Language Compositionality
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.17958](https://arxiv.org/abs/2409.17958)  
 **代码**: [https://github.com/amitakamath/hard_positives](https://github.com/amitakamath/hard_positives)  
 **领域**: 多模态VLM  
-**关键词**: 组合性理解, CLIP, hard positives, hard negatives, 视觉-语言对齐
+**关键词**: 组合性理解, CLIP, hard positives, hard negatives, 视觉-语言对齐  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)  
 
 ## 一句话总结
 本文揭示了现有CLIP组合性基准的评估盲区——缺少hard positives测试，发现hard negative微调会导致模型"过敏"（对语义保持的改写也错误地降低匹配分数），并通过同时加入hard positives和hard negatives训练来缓解这一问题。

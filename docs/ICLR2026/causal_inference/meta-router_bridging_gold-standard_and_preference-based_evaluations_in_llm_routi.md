@@ -14,6 +14,9 @@ tags:
   - "Data Integration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Router: Bridging Gold-standard and Preference-based Evaluations in LLM Routing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/yichistat/Meta-router](https://github.com/yichistat/Meta-router)  
 **领域**: 因果推断 / LLM 路由 / 半参数估计  
 **关键词**: LLM Routing, Causal Inference, CATE, Meta-Learner, Bias Correction, Data Integration  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/](https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/)  
 
 ## 一句话总结
 把"金标准评测 vs 偏好评测"两种数据源的差异重新诠释为因果推断里的处理分配（treatment assignment），从而证明偏好数据的偏差恰好等于条件平均处理效应（CATE），并用 R-/DR-learner 元学习器把这个偏差估计出来、纠正掉，训练出一个又准又省样本的 LLM 路由器。

@@ -13,13 +13,17 @@ tags:
   - "TIES/DARE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Merging Scaling Laws in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2509.24244](https://arxiv.org/abs/2509.24244)  
 **代码**: https://github.com/InfiXAI/Merging-Scaling-Law (有)  
 **领域**: LLM 预训练 / 模型合并 / Scaling Law  
-**关键词**: 模型合并、scaling law、power law、task arithmetic、TIES/DARE
+**关键词**: 模型合并、scaling law、power law、task arithmetic、TIES/DARE  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/](https://papernotes.org/ICML2026/model_compression/model_merging_scaling_laws_in_large_language_models/)  
 
 ## 一句话总结
 作者用 10,866 个合并模型实测出一条形如 $L=L_*+BN^{-\beta}+A_0 N^{-\gamma}/(k+b)$ 的双轴幂律：基座规模 $N$ 决定 floor，专家数 $k$ 决定 tail，且四种主流合并方法（Average、TA、TIES、DARE）都共用同一条曲线，从而把"合多少个专家、合到哪一步停"变成一个可预测、可预算的工程问题。

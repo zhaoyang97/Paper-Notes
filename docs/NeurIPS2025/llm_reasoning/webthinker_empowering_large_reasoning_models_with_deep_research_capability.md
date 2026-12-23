@@ -13,13 +13,17 @@ tags:
   - "多步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebThinker: Empowering Large Reasoning Models with Deep Research Capability
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.21776](https://arxiv.org/abs/2504.21776)  
 **代码**: [GitHub](https://github.com/RUC-NLPIR/WebThinker)  
 **领域**: 其他  
-**关键词**: 深度研究, Web导航, 交互搜索, DPO训练, 多步推理
+**关键词**: 深度研究, Web导航, 交互搜索, DPO训练, 多步推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/](https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/)  
 
 ## 一句话总结
 WebThinker赋予大型推理模型(LRM)自主的网络搜索与导航能力，通过Think-Search-Draft策略实现推理、信息采集与报告生成的无缝交织，经RL优化后在复杂推理与科学报告生成任务上超越o1与Gemini。

@@ -13,6 +13,9 @@ tags:
   - "后验引导探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC-Bayesian Reinforcement Learning Trains Generalizable Policies
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / 泛化理论 / PAC-Bayes  
 **关键词**: PAC-Bayes 上界, 混合时间, Soft Actor-Critic, 部署证书, 后验引导探索  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/](https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/)  
 
 ## 一句话总结
 本文给出第一个**显式依赖马尔可夫链混合时间**且对长 horizon $1/(1-\gamma)$ 依赖只到一次方的 PAC-Bayesian RL 泛化上界，并把它作为活的训练目标内嵌进 SAC，得到 PB-SAC 算法——在 MuJoCo 连续控制任务上同时给出非空 (non-vacuous) 部署证书与具竞争力的性能。

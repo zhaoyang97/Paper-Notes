@@ -13,6 +13,9 @@ tags:
   - "机器人策略学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableHand: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.18553](https://arxiv.org/abs/2605.18553)  
 **代码**: [https://huajian-zeng.github.io/projects/stablehand](https://huajian-zeng.github.io/projects/stablehand)  
 **领域**: 人体理解  
-**关键词**: 第一人称双手动捕, 流匹配, 扩散Transformer, 质量感知生成, 机器人策略学习
+**关键词**: 第一人称双手动捕, 流匹配, 扩散Transformer, 质量感知生成, 机器人策略学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/](https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/)  
 
 ## 一句话总结
 针对第一人称视频中双手长时间出画与交互遮挡导致的严重跟踪漂移，StableHand 提出了质量感知流匹配框架，通过四通道质量感知前向调度、速度目标调整、AdaLN 调制及质量感知 ODE 初始化，将可靠观测锚定与不可靠通道的动作先验生成无缝统一。

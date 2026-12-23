@@ -13,12 +13,16 @@ tags:
   - "拒绝机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alleviating Hallucinations from Knowledge Misalignment in Large Language Models via Selective Abstention Learning
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 知识错位、选择性弃权、幻觉缓解、知识边界感知、拒绝机制
+**关键词**: 知识错位、选择性弃权、幻觉缓解、知识边界感知、拒绝机制  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/](https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/)  
 
 ## 一句话总结
 本文针对LLM中因知识错位（模型参数知识与事实不一致）导致的幻觉问题，提出选择性弃权学习（Selective Abstention Learning）方法，让模型在遇到知识边界外的问题时学会主动拒绝回答而非编造内容，从而减少幻觉。

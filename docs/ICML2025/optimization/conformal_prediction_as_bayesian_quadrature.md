@@ -13,13 +13,17 @@ tags:
   - "分布无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction as Bayesian Quadrature
 
 **会议**: ICML 2025 Oral  
 **arXiv**: [2502.13228](https://arxiv.org/abs/2502.13228)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 共形预测, 贝叶斯求积, 不确定性量化, 概率数值方法, 分布无关
+**关键词**: 共形预测, 贝叶斯求积, 不确定性量化, 概率数值方法, 分布无关  
+**网页版**: [https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/](https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/)  
 
 ## 一句话总结
 从贝叶斯视角重新审视共形预测——证明分裂共形预测和共形风险控制都是贝叶斯求积（Bayesian Quadrature）框架的特例，提出实用的贝叶斯替代方案，提供可解释的保证和对未来损失范围的更丰富表示。

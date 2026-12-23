@@ -13,6 +13,9 @@ tags:
   - "最优传输路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LAMDA-CL/ICML2026-AREA  
 **领域**: 模型压缩 / 持续学习  
 **关键词**: CLIP, 类增量学习, 属性锚点, 主测地分析, 最优传输路由  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/](https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/)  
 
 ## 一句话总结
 这篇论文把 CLIP 类增量学习中的遗忘拆成“属性抽取漂移”和“属性聚合漂移”，提出 Area 用 PGA 在超球面上固定视觉/文本属性锚点，再用轻量任务专家、VIB 正则和 OT 路由稳定属性聚合，从而在九个 CLIP-CIL benchmark 上显著提升平均精度和最终精度。

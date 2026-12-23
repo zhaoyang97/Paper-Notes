@@ -14,6 +14,9 @@ tags:
   - "LLM 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAPO: Stabilizing Off-Policy Reinforcement Learning for LLMs via Balanced Policy Optimization with Adaptive Clipping
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/WooooDyy/BAPO](https://github.com/WooooDyy/BAPO)  
 **领域**: 强化学习 / LLM 后训练  
 **关键词**: off-policy RL, 自适应裁剪, 熵坍缩, GRPO, 策略梯度平衡, LLM 推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/](https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/)  
 
 ## 一句话总结
 BAPO 通过逐步训练动态调整 PPO/GRPO 的上下裁剪边界 $c_{high}$、$c_{low}$，让正样本对策略梯度损失的贡献占比维持在目标值 $\rho_0$，从而在离线（off-policy）RL 中同时抑制负样本主导和熵坍缩，让 7B/32B 推理模型的训练稳定且高效。

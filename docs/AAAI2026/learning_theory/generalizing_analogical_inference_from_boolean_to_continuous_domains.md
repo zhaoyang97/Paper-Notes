@@ -13,13 +13,17 @@ tags:
   - "误差界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Analogical Inference from Boolean to Continuous Domains
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10416](https://arxiv.org/abs/2511.10416)  
 **代码**: 无  
 **领域**: AI 基础理论 / 类比推理  
-**关键词**: 类比推理, 布尔域推广, 连续域回归, 广义均值, 误差界
+**关键词**: 类比推理, 布尔域推广, 连续域回归, 广义均值, 误差界  
+**网页版**: [https://papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/](https://papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/)  
 
 ## 一句话总结
 

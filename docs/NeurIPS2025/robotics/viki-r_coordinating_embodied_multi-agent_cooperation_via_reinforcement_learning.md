@@ -14,13 +14,17 @@ tags:
   - "异构机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIKI-R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement Learning
 
 **会议**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2506.09049](https://arxiv.org/abs/2506.09049)  
 **代码**: 有（Project Page）  
 **领域**: 强化学习 / 具身多智能体  
-**关键词**: 多智能体合作, VIKI-Bench, VLM微调, Chain-of-Thought, 多级奖励, 异构机器人
+**关键词**: 多智能体合作, VIKI-Bench, VLM微调, Chain-of-Thought, 多级奖励, 异构机器人  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/)  
 
 ## 一句话总结
 构建了首个面向具身多智能体合作的层次化基准VIKI-Bench（含智能体激活、任务规划、轨迹感知三个层级），并提出两阶段框架VIKI-R（CoT示范微调+多级奖励RL），在多种机器人形态和多视角视觉观测下实现显著超越基线的合作表现，RL阶段涌现出组合式协作模式。

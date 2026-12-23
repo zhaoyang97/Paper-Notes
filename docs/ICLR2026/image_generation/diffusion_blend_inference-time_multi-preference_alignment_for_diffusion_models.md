@@ -13,6 +13,9 @@ tags:
   - "Pareto-optimal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（GitHub）  
 **领域**: 扩散模型 / 多目标对齐  
 **关键词**: multi-preference alignment, inference-time, backward SDE blending, KL regularization control, Pareto-optimal  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/)  
 
 ## 一句话总结
 提出 Diffusion Blend，通过在推理时混合多个奖励微调模型的反向扩散过程来实现多偏好对齐：DB-MPA 支持任意奖励线性组合、DB-KLA 支持动态 KL 正则化控制、DB-MPA-LS 通过随机 LoRA 采样消除推理开销，理论上证明了混合近似的误差界并在实验中接近 MORL oracle 上界。

@@ -13,13 +13,17 @@ tags:
   - "视频预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-GPT via Next Clip Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E0ZAcqy9TB](https://openreview.net/forum?id=E0ZAcqy9TB)  
 **代码**: 论文承诺开源（暂未给出仓库链接）  
 **领域**: 视频生成 / 扩散模型 / 世界模型  
-**关键词**: 视频生成式预训练, next clip diffusion, 自回归扩散混合, 世界模型, 视频预测
+**关键词**: 视频生成式预训练, next clip diffusion, 自回归扩散混合, 世界模型, 视频预测  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/](https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/)  
 
 ## 一句话总结
 把"视频里的一个片段（clip）"类比为"语言里的一个词"，提出 next clip diffusion 预训练范式——片段内部用扩散并行去噪、片段之间用自回归条件，从而让一个朴素 Transformer 在 7000 万条无标注视频上自监督预训练，在 Physics-IQ 物理世界建模基准上以 34.97 大幅超过 Kling（23.64）、Wan（20.89），并能迁移到 6 个下游视频生成与理解任务。

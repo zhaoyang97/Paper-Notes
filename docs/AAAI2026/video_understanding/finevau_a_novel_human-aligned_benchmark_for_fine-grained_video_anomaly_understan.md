@@ -13,13 +13,17 @@ tags:
   - "人类对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineVAU: A Novel Human-Aligned Benchmark for Fine-Grained Video Anomaly Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.17258](https://arxiv.org/abs/2601.17258)  
 **代码**: [https://finevau.github.io](https://finevau.github.io)  
 **领域**: 可解释性  
-**关键词**: 视频异常理解, 评估基准, LLM评判, 细粒度评估, 人类对齐
+**关键词**: 视频异常理解, 评估基准, LLM评判, 细粒度评估, 人类对齐  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/](https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/)  
 
 ## 一句话总结
 本文提出FineVAU基准，将视频异常理解 (VAU) 分解为事件(What)、实体(Who)、地点(Where)三个维度，设计了与人类感知高度对齐的FV-Score评估指标，并通过全自动LVLM辅助管线构建了FineW³数据集，实验揭示当前LVLM在细粒度异常事件感知上的关键短板。

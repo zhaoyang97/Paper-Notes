@@ -13,13 +13,17 @@ tags:
   - "遗传算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Kernel Design for Bayesian Optimization Is a Piece of CAKE with LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17998](https://arxiv.org/abs/2509.17998)  
 **代码**: [https://github.com/richardcsuwandi/cake](https://github.com/richardcsuwandi/cake)  
 **领域**: 贝叶斯优化 / LLM 应用  
-**关键词**: Bayesian Optimization, Gaussian Process, Kernel Design, LLM, 遗传算法
+**关键词**: Bayesian Optimization, Gaussian Process, Kernel Design, LLM, 遗传算法  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/](https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/)  
 
 ## 一句话总结
 提出 CAKE (Context-Aware Kernel Evolution)，利用 LLM 作为遗传算法的交叉和变异算子，在贝叶斯优化过程中自适应地生成和进化 GP 核函数表达式，结合 BAKER 排序机制平衡模型拟合（BIC）与期望改进（EI），在超参数优化、控制器调参和光子芯片设计等任务上持续超越固定核和自适应核基线。

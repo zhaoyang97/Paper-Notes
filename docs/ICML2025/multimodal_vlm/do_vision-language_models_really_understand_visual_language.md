@@ -13,13 +13,17 @@ tags:
   - "背景知识捷径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Really Understand Visual Language?
 
 **会议**: ICML 2025  
 **arXiv**: [2410.00193](https://arxiv.org/abs/2410.00193)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言理解, 图表理解, LVLM评估, 关系推理, 背景知识捷径
+**关键词**: 视觉语言理解, 图表理解, LVLM评估, 关系推理, 背景知识捷径  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/](https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/)  
 
 ## 一句话总结
 本文通过构建综合测试套件（含合成与真实图表）系统评估了大型视觉语言模型（LVLMs）的图表理解能力，发现模型虽可识别实体但对关系理解极为有限，其看似出色的图表推理表现实际源于利用背景知识作为捷径。

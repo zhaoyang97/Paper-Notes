@@ -13,13 +13,17 @@ tags:
   - "两跳推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHGraphBench: Knowledge Graph-Grounded Benchmarking of Mental Health Knowledge in Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2605.15589](https://arxiv.org/abs/2605.15589)  
 **代码**: 无（cache 未给出开源仓库）  
 **领域**: 医疗NLP  
-**关键词**: 心理健康、知识图谱、PrimeKG、关系判断、两跳推理
+**关键词**: 心理健康、知识图谱、PrimeKG、关系判断、两跳推理  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/](https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/)  
 
 ## 一句话总结
 MHGraphBench 从 PrimeKG 的心理健康子图自动构造 9 类多选任务，发现 LLM 在实体识别上接近满分，但在药物-疾病关系判断、禁忌边界和两跳 KG 推理上仍明显不足。

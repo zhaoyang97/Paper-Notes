@@ -13,13 +13,17 @@ tags:
   - "谱稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics
 
 **会议**: ICML 2026  
 **arXiv**: [2402.15415](https://arxiv.org/abs/2402.15415)  
 **代码**: 无  
 **领域**: 科学计算 / LoRA 理论 / 平均场 Transformer  
-**关键词**: LoRA、灾难性遗忘、平均场注意力、相变、谱稳定性
+**关键词**: LoRA、灾难性遗忘、平均场注意力、相变、谱稳定性  
+**网页版**: [https://papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/](https://papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/)  
 
 ## 一句话总结
 作者把 Transformer 自注意力写成 token 间相互作用的平均场粒子系统，把 LoRA 视作低秩扰动，证明遗忘与"扰动模长"和"网络深度"两条相变曲线相关，并给出由 $V$ 的特征值 gap 控制的长时稳定条件。

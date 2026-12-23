@@ -13,13 +13,17 @@ tags:
   - "混合整数线性规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best-of-∞: Asymptotic Performance of Test-Time LLM Ensembling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3qiCnLf3jf](https://openreview.net/forum?id=3qiCnLf3jf)  
 **代码**: https://github.com/jkomiyama/BoInf-code-publish/  
 **领域**: LLM 推理 / 测试时计算 / 集成  
-**关键词**: best-of-N、多数投票、自适应采样、贝叶斯因子、混合整数线性规划
+**关键词**: best-of-N、多数投票、自适应采样、贝叶斯因子、混合整数线性规划  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/](https://papernotes.org/ICLR2026/llm_nlp/best-of-infinity_asymptotic_performance_of_test-time_llm_ensembling/)  
 
 ## 一句话总结
 这篇论文把多数投票（majority voting）看作从模型答案分布里反复采样，研究采样数 $N\to\infty$ 时的极限准确率（称为 best-of-∞），并用贝叶斯因子做自适应停止来在有限预算下逼近这个极限；进一步把"多个 LLM 加权集成的最优权重"形式化成一个混合整数线性规划（MILP），证明集成能稳定超过任何单一模型。

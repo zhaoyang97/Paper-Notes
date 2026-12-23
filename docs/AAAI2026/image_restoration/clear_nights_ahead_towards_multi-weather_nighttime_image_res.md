@@ -12,13 +12,17 @@ tags:
   - "AllWeatherNight dataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clear Nights Ahead: Towards Multi-Weather Nighttime Image Restoration
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.16479](https://arxiv.org/abs/2505.16479)  
 **代码**: [https://henlyta.github.io/ClearNight/](https://henlyta.github.io/ClearNight/)  
 **领域**: 图像复原 / 夜间恶劣天气去除  
-**关键词**: nighttime image restoration, multi-weather, Retinex prior, dynamic MoE, AllWeatherNight dataset
+**关键词**: nighttime image restoration, multi-weather, Retinex prior, dynamic MoE, AllWeatherNight dataset  
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/](https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/)  
 
 ## 一句话总结
 

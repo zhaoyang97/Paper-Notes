@@ -13,6 +13,9 @@ tags:
   - "多语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/waynchi/editbench](https://github.com/waynchi/editbench)（Leaderboard: [https://waynechi.com/edit-bench/](https://waynechi.com/edit-bench/)）  
 **领域**: 代码智能 / Benchmark  
 **关键词**: 指令式代码编辑、真实世界数据、LLM 评测、上下文依赖、多语言  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/](https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/)  
 
 ## 一句话总结
 EDIT-Bench 把近 500 名真实开发者在自研 VSCode 插件里写下的 in-the-wild 指令式代码编辑请求，转成 540 道带测试用例的难题，评测 40 个 LLM，发现这是一个连 SOTA 都只有 1 个模型过 60% 的硬骨头。

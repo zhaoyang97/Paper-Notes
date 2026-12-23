@@ -13,13 +13,17 @@ tags:
   - "数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Effective CoT Traces for Mitigating Causal Hallucination
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12748](https://arxiv.org/abs/2604.12748)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 因果幻觉、思维链、事件因果识别、小模型微调、数据生成
+**关键词**: 因果幻觉、思维链、事件因果识别、小模型微调、数据生成  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/](https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/)  
 
 ## 一句话总结
 本文首先提出了因果幻觉率（CHR）指标来量化小型 LLM 在事件因果识别中过度预测因果关系的倾向，然后通过系统实验确定了有效 CoT 数据的两个关键标准（充分长度的语义解释+与目标模型对齐的分布），设计了一套低成本的 CoT 数据生成管线，将 Qwen2.5-1.5B 的 CHR 从 83.54% 降至 6.26%，同时提升平均准确率至 66.00%。

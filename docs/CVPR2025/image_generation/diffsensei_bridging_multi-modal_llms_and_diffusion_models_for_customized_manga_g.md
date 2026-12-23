@@ -13,13 +13,17 @@ tags:
   - "MangaZero"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07589](https://arxiv.org/abs/2412.07589)  
 **代码**: [https://jianzongwu.github.io/projects/diffsensei/](https://jianzongwu.github.io/projects/diffsensei/) (项目页)  
 **领域**: 图像生成  
-**关键词**: 漫画生成, 扩散模型, MLLM, 角色定制, MangaZero
+**关键词**: 漫画生成, 扩散模型, MLLM, 角色定制, MangaZero  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/](https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/)  
 
 ## 一句话总结
 本文提出新任务"定制化漫画生成"并引入 DiffSensei 框架，用 MLLM 作为文本兼容的角色适配器连接扩散模型，通过 masked cross-attention 实现精确布局控制，在自建的大规模 MangaZero 数据集（43K页/427K标注面板）上显著超越现有方法。

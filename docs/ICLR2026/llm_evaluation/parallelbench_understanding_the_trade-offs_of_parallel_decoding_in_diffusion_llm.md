@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParallelBench: Understanding the Trade-offs of Parallel Decoding in Diffusion LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OsZr5T7Cd0](https://openreview.net/forum?id=OsZr5T7Cd0)  
 **代码**: https://github.com/furiosa-ai/ParallelBench  
 **领域**: LLM评测 / 扩散语言模型 / 并行解码  
-**关键词**: diffusion LLM, 并行解码, 条件独立假设, 速度-质量权衡, benchmark
+**关键词**: diffusion LLM, 并行解码, 条件独立假设, 速度-质量权衡, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/](https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/)  
 
 ## 一句话总结
 这篇论文用信息论分析 + 可解析的合成列表任务，量化揭示了扩散语言模型（dLLM）并行解码因「条件独立假设」必然带来的质量损失，并据此构造了首个专门衡量并行解码速度-质量权衡的真实任务基准 ParallelBench（3 类 17 个任务），证明现有 dLLM 在对人类和自回归模型来说极其简单的任务上、一旦提高并行度就会严重掉点，且现有解码策略无法按任务难度自适应调节并行度。

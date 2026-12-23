@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCFlow: Implicitly Learning Style and Content Disentanglement with Flow Models
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/CompVis/SCFlow)
 - **领域**: 扩散模型 · 风格内容解耦
 - **关键词**: Flow Matching, 风格内容解耦, 可逆映射, CLIP嵌入空间, 数据集构建
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/](https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/)
 
 ## 一句话总结
 提出SCFlow，通过Flow Matching学习风格和内容的可逆合并映射，利用映射的可逆性让解耦作为合并过程的自然涌现属性，无需显式解耦监督。

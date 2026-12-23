@@ -13,13 +13,17 @@ tags:
   - "语义偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery
 
 **会议**: CVPR2026  
 **arXiv**: [2603.08075](https://arxiv.org/abs/2603.08075)  
 **代码**: [ynanwu/TALON](https://github.com/ynanwu/TALON)  
 **领域**: 模型压缩 / 开放世界学习  
-**关键词**: On-the-Fly Category Discovery, 测试时自适应, 原型学习, 类别爆炸, 语义偏移
+**关键词**: On-the-Fly Category Discovery, 测试时自适应, 原型学习, 类别爆炸, 语义偏移  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/](https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/)  
 
 ## 一句话总结
 

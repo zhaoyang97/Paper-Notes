@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightsOut: Diffusion-based Outpainting for Enhanced Lens Flare Removal
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.15868](https://arxiv.org/abs/2510.15868)  
 **代码**: [https://ray-1026.github.io/lightsout/](https://ray-1026.github.io/lightsout/)  
 **领域**: 自动驾驶 / 图像复原  
-**关键词**: 镜头光斑去除, 扩散模型, 图像外推, LoRA微调, 即插即用
+**关键词**: 镜头光斑去除, 扩散模型, 图像外推, LoRA微调, 即插即用  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/](https://papernotes.org/ICCV2025/autonomous_driving/lightsout_diffusion-based_outpainting_for_enhanced_lens_flare_removal/)  
 
 ## 一句话总结
 

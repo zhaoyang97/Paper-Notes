@@ -13,13 +13,17 @@ tags:
   - "内容审核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HateDay: Insights from a Global Hate Speech Dataset Representative of a Day on Twitter
 
 **会议**: ACL 2025  
 **arXiv**: [2411.15462](https://arxiv.org/abs/2411.15462)  
 **代码**: 无（数据集: [https://huggingface.co/datasets/manueltonneau/hateday](https://huggingface.co/datasets/manueltonneau/hateday)）  
 **领域**: NLP理解 / 仇恨言论检测  
-**关键词**: hate speech, 数据集, Twitter, 跨语言, 内容审核
+**关键词**: hate speech, 数据集, Twitter, 跨语言, 内容审核  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/](https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/)  
 
 ## 一句话总结
 HateDay 构建了首个全球代表性仇恨言论数据集——24 万条随机采样的 Twitter 推文覆盖 8 种语言和 4 个英语国家，揭示了学术数据集大幅高估了检测模型在真实场景中的表现，尤其对非欧洲语言检测能力极差。

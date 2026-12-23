@@ -14,6 +14,9 @@ tags:
   - "AlphaEvolve"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/hockeyguy123/openevolve-star-discrepancy](https://github.com/hockeyguy123/openevolve-star-discrepancy)  
 **领域**: 代码智能 / LLM 科学发现 / 拟蒙特卡洛  
 **关键词**: 程序合成, 进化搜索, 低偏差点集, 星偏差, Sobol 序列, AlphaEvolve  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/](https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/)  
 
 ## 一句话总结
 把两个困扰数十年的拟蒙特卡洛（QMC）设计问题——构造低星偏差有限点集、挑选 Sobol' 方向数——重新表述为"程序合成"任务，用一个 LLM 充当智能变异算子的进化循环来搜索生成代码，不做任何针对性训练就重现了已知最优解、并在多个有限规模和高维金融定价场景上刷新了人类手工设计的最好成绩。

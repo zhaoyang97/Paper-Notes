@@ -13,13 +13,17 @@ tags:
   - "微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiLTra-Bench: The Swiss Legal Translation Benchmark
 
 **会议**: ACL 2025  
 **arXiv**: [2503.01372](https://arxiv.org/abs/2503.01372)  
 **代码**: 有（论文提供了 Datasets 和 Code 链接）  
 **领域**: LLM评测  
-**关键词**: 法律翻译, 多语言基准, 瑞士法律, LLM翻译评估, 微调
+**关键词**: 法律翻译, 多语言基准, 瑞士法律, LLM翻译评估, 微调  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/swiltra-bench_the_swiss_legal_translation_benchmark/)  
 
 ## 一句话总结
 

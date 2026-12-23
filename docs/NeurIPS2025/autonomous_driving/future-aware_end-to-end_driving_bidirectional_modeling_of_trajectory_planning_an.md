@@ -13,13 +13,17 @@ tags:
   - "iterative refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Future-Aware End-to-End Driving: Bidirectional Modeling of Trajectory Planning and Scene Evolution
 
 **会议**: NEURIPS2025  
 **arXiv**: [2510.11092](https://arxiv.org/abs/2510.11092)  
 **代码**: [LogosRoboticsGroup/SeerDrive](https://github.com/LogosRoboticsGroup/SeerDrive)  
 **领域**: 自动驾驶  
-**关键词**: end-to-end driving, world model, BEV, trajectory planning, iterative refinement
+**关键词**: end-to-end driving, world model, BEV, trajectory planning, iterative refinement  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/](https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/)  
 
 ## 一句话总结
 提出 SeerDrive，通过双向建模场景演化与轨迹规划（未来感知规划 + 迭代交互），在 NAVSIM 和 nuScenes 上取得 SOTA。

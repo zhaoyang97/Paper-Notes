@@ -15,13 +15,17 @@ tags:
   - "等变映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Symmetry Increase in Equivariant Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dUgq4bLY4X](https://openreview.net/forum?id=dUgq4bLY4X)  
 **代码**: 待确认  
 **领域**: 学习理论 / 等变神经网络 / 几何深度学习  
-**关键词**: 等变网络, 对称性增大, 轨道类型, 对称下确界, 等变映射
+**关键词**: 等变网络, 对称性增大, 轨道类型, 对称下确界, 等变映射  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/)  
 
 ## 一句话总结
 本文系统刻画了等变神经网络在处理对称输入时"输出对称性反而被放大、丢失方向信息"这一退化现象，证明被放大的对称性存在一个由特征空间结构唯一决定的下确界（symmetry infimum），并给出可计算算法和特征设计指南来预测和规避有害的对称性增大。

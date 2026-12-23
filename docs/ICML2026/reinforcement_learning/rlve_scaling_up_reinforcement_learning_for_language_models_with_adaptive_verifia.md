@@ -13,13 +13,17 @@ tags:
   - "环境扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments
 
 **会议**: ICML2026  
 **arXiv**: [2511.07317](https://arxiv.org/abs/2511.07317)  
 **代码**: https://github.com/Zhiyuan-Zeng/RLVE  
 **领域**: 强化学习  
-**关键词**: RLVR、可验证环境、自适应难度、推理能力、环境扩展
+**关键词**: RLVR、可验证环境、自适应难度、推理能力、环境扩展  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/](https://papernotes.org/ICML2026/reinforcement_learning/rlve_scaling_up_reinforcement_learning_for_language_models_with_adaptive_verifia/)  
 
 ## 一句话总结
 RLVE 把语言模型 RL 训练的数据从"静态题库"换成 400 个**可程序化生成题目、可算法验证奖励**的"可验证环境"，并让每个环境的题目难度随策略模型能力实时上调，从而把训练信号始终钉在模型能力前沿；在已被 RLVR 训到饱和的 1.5B 强模型上，RLVE 用约 1/3 的算力把六个推理 benchmark 平均提升 $3.37\%$（对照组继续原 RL 训练只涨 $0.49\%$）。

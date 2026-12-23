@@ -13,13 +13,17 @@ tags:
   - "光照引导梯度缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Inspired Gaussian Splatting for HDR Novel View Synthesis
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28020](https://arxiv.org/abs/2603.28020)  
 **代码**: [https://huimin-zeng.github.io/PhysHDR-GS/](https://huimin-zeng.github.io/PhysHDR-GS/)  
 **领域**: 重建与渲染  
-**关键词**: HDR新视角合成, 3DGS, 物理渲染启发, 双分支架构, 光照引导梯度缩放
+**关键词**: HDR新视角合成, 3DGS, 物理渲染启发, 双分支架构, 光照引导梯度缩放  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/)  
 
 ## 一句话总结
 提出PhysHDR-GS——一个物理渲染启发的HDR新视角合成框架：将高斯颜色分解为固有反射率和可调环境光照，通过图像-曝光(IE)分支和高斯-光照(GI)分支互补捕获HDR细节，跨分支HDR一致性损失提供无GT的显式HDR监督，光照引导梯度缩放解决曝光偏差的梯度饥饿问题，在多个基准上优于HDR-GS 2.04dB且保持76FPS实时渲染。

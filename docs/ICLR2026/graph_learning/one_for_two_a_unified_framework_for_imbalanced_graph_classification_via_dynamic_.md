@@ -13,13 +13,17 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MraQM41SNS](https://openreview.net/forum?id=MraQM41SNS)  
 **代码**: https://github.com (有，原文给出 GitHub 链接)  
 **领域**: 图学习 / 图分类 / 不平衡学习  
-**关键词**: 不平衡图分类, 类别不平衡, 拓扑不平衡, 动态平衡原型, 信息瓶颈
+**关键词**: 不平衡图分类, 类别不平衡, 拓扑不平衡, 动态平衡原型, 信息瓶颈  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/](https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/)  
 
 ## 一句话总结
 UniImb 用一套"动态平衡原型 + 负载均衡正则"的统一框架，同时解决图分类里的**类别不平衡**（少数类样本太少）和**拓扑不平衡**（小图被大图淹没）两类问题，在 19 个数据集、对比 23 个基线上取得全面领先。

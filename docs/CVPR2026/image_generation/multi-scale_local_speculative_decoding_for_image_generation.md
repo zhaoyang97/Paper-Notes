@@ -13,6 +13,9 @@ tags:
   - "并行解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Local Speculative Decoding for Image Generation
 
 **会议**: CVPR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://qualcomm-ai-research.github.io/mulo-sd-webpage/ (项目页)  
 **领域**: 图像生成  
 **关键词**: 自回归图像生成、投机解码、多尺度、空间局部性、并行解码  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/)  
 
 ## 一句话总结
 MuLo-SD 把"低分辨率草稿 + 上采样 + 高分辨率并行验证"的多尺度思路引入投机解码，并用"只在被拒 token 的局部邻域里重采样"替代传统的 raster-scan 全序列回退，配合并行解码，在 Tar-1.5B/7B 上把自回归图像生成端到端加速到最高 $5.33\times$，同时保持语义对齐与感知质量基本不掉。

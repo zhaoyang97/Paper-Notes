@@ -13,13 +13,17 @@ tags:
   - "自适应训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/sat-rrg_llm-guided_self-adaptive_training_for_radiology_report_generation_with_t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sat-rrg_llm-guided_self-adaptive_training_for_radiology_report_generation_with_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAT-RRG: LLM-Guided Self-Adaptive Training for Radiology Report Generation with Token-Level Push–Pull Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SAT-RRG_LLM-Guided_Self-Adaptive_Training_for_Radiology_Report_Generation_with_Token-Level_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 放射报告生成, token 级监督, push–pull 优化, LLM 弱监督, 自适应训练
+**关键词**: 放射报告生成, token 级监督, push–pull 优化, LLM 弱监督, 自适应训练  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sat-rrg_llm-guided_self-adaptive_training_for_radiology_report_generation_with_t/](https://papernotes.org/CVPR2026/medical_imaging/sat-rrg_llm-guided_self-adaptive_training_for_radiology_report_generation_with_t/)  
 
 ## 一句话总结
 SAT-RRG 用一个冻结的 LLM 当"裁判"逐 token 标出生成报告里的语义错误，再用一对"推-拉"损失（压低错词、强化对词）配合熵-置信度自适应加权，把交叉熵训练改造成能自我纠错的过程，在 MIMIC-CXR 与 IU-Xray 上同时刷高语言指标和临床指标，且推理零额外开销。

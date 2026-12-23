@@ -13,13 +13,17 @@ tags:
   - "域泛化分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-Tune: Mining Causal Factors from Vision Foundation Models for Domain Generalized Semantic Segmentation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.16567](https://arxiv.org/abs/2512.16567)  
 **代码**: [https://github.com/zhangyin1996/Causal-Tune](https://github.com/zhangyin1996/Causal-Tune)  
 **领域**: 语义分割 / 域泛化  
-**关键词**: 因果分析, VFM微调, 频域分解, 带通滤波, 域泛化分割
+**关键词**: 因果分析, VFM微调, 频域分解, 带通滤波, 域泛化分割  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/](https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/)  
 
 ## 一句话总结
 本文提出Causal-Tune，一种基于因果机制的VFM微调策略，通过DCT频域变换和高斯带通滤波器将VFM特征分离为因果（域不变）和非因果（域特定）成分，仅对因果成分施加可学习token精炼，在域泛化语义分割中有效抑制VFM伪影并提升泛化性能。

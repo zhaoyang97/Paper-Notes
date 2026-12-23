@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecBound: Adaptive Bounded Self-Speculation with Layer-wise Confidence Calibration
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12247](https://arxiv.org/abs/2604.12247)  
 **代码**: [GitHub](https://github.com/ictnlp/SpecBound)  
 **领域**: LLM效率  
-**关键词**: 推测解码、自草稿、早退机制、置信度校准、推理加速
+**关键词**: 推测解码、自草稿、早退机制、置信度校准、推理加速  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/](https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/)  
 
 ## 一句话总结
 提出 SpecBound 自草稿推测解码框架，通过逐层温度退火抑制浅层虚假高置信度预测，并设计有界推测算法自适应控制草稿的深度和宽度，在保持输出无损的同时实现最高 2.33× 的推理加速。

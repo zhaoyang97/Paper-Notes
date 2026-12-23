@@ -15,6 +15,9 @@ tags:
   - "策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Optimization via Generative Ambiguity Modeling
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/CIGLAB-Houston/GAS-DRO](https://github.com/CIGLAB-Houston/GAS-DRO)  
 **领域**: optimization  
 **关键词**: 分布鲁棒优化, DRO, 生成模型, 扩散模型, 模糊集, OOD 泛化, 策略优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/](https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/)  
 
 ## 一句话总结
 把 DRO 的"模糊集"直接定义在生成模型（扩散模型 / VAE）的**参数空间**上，用重构损失约束生成分布与名义分布的一致性，再用对偶学习 + 策略优化求解内层最大化，得到一个既能跨支撑集搜索最坏分布、又可处理（tractable）的 DRO 算法 GAS-DRO。

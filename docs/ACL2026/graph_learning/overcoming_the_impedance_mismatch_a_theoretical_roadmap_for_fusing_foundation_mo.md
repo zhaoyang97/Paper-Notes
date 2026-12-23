@@ -13,6 +13,9 @@ tags:
   - "向量符号架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（纯理论论文）  
 **领域**: 图学习 / 神经符号 / 知识图谱  
 **关键词**: 阻抗失配、神经符号融合、知识图谱、多跳推理、向量符号架构  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/](https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/)  
 
 ## 一句话总结
 这是一篇纯理论的立场论文：作者把"基础模型（连续概率空间）与知识图谱（离散确定结构）难以真正融合"这一现象形式化为 **Impedance Mismatch（阻抗失配）**，用度量嵌入理论证明了从词法注入到注意力级整合的三类主流方案各自的数学失败上界，并给出一条"涌现—注入—编辑"的知识全生命周期理论路线图。

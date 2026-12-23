@@ -13,13 +13,17 @@ tags:
   - "因果干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifying Chain-of-Thought Reasoning via Its Computational Graph
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.09312](https://arxiv.org/abs/2510.09312)  
 **代码**: [有](https://github.com/facebookresearch/CRV)  
 **领域**: LLM Reasoning / Mechanistic Interpretability  
-**关键词**: Chain-of-Thought, 归因图, Transcoder, 推理验证, 因果干预
+**关键词**: Chain-of-Thought, 归因图, Transcoder, 推理验证, 因果干预  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/](https://papernotes.org/ICLR2026/llm_reasoning/verifying_chain-of-thought_reasoning_via_its_computational_graph/)  
 
 ## 一句话总结
 

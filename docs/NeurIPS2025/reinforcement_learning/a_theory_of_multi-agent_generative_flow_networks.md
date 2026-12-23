@@ -13,13 +13,17 @@ tags:
   - "cooperative decision-making"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theory of Multi-Agent Generative Flow Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20408](https://arxiv.org/abs/2509.20408)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: GFlowNet, multi-agent, flow matching, CTDE, cooperative decision-making
+**关键词**: GFlowNet, multi-agent, flow matching, CTDE, cooperative decision-making  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/)  
 
 ## 一句话总结
 提出多智能体生成流网络（MA-GFlowNets）的理论框架，证明了"局部-全局原理"——联合流函数可分解为各智能体独立流的乘积形式，设计了四种算法（CFN/IFN/JFN/CJFN），其中 JFN 和 CJFN 实现中心化训练+去中心化执行（CTDE），在 Hyper-Grid 和 StarCraft 环境中超越 RL 和 MCMC 方法。

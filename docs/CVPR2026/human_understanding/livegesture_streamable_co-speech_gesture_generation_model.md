@@ -13,13 +13,17 @@ tags:
   - "区域专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveGesture: Streamable Co-Speech Gesture Generation Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saleem_LiveGesture_Streamable_Co-Speech_Gesture_Generation_Model_CVPR_2026_paper.html)  
 **代码**: 待确认（项目页 m-usamasaleem.github.io）  
 **领域**: 人体理解 / 协同语音手势生成 / 流式自回归  
-**关键词**: 流式生成, 零前瞻, 协同语音手势, 自回归, 区域专家
+**关键词**: 流式生成, 零前瞻, 协同语音手势, 自回归, 区域专家  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/](https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/)  
 
 ## 一句话总结
 本文提出 LiveGesture——据称第一个**完全流式、零前瞻（zero look-ahead）**的语音驱动全身手势生成框架：用一个流式向量量化运动 tokenizer（SVQ，非对称的双向编码 + 因果解码）把每个身体区域离散成因果运动 token，再用分层自回归 Transformer（区域专家 xAR + 因果时空融合 xAR-Fuse）边收音频边逐帧生成 SMPL-X 全身手势，在 BEAT2 上以严格流式约束达到甚至超过离线 SOTA。

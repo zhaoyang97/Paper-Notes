@@ -13,13 +13,17 @@ tags:
   - "多跳问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle
 
 **会议**: ICML 2026  
 **arXiv**: [2510.16079](https://arxiv.org/abs/2510.16079)  
 **代码**: https://github.com/Edaizi/EvolveR (有)  
 **领域**: LLM Agent / 持续学习 / 强化学习  
-**关键词**: 经验生命周期、自蒸馏原则库、动态评分、GRPO、多跳问答
+**关键词**: 经验生命周期、自蒸馏原则库、动态评分、GRPO、多跳问答  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/](https://papernotes.org/ICML2026/llm_agent/evolver_self-evolving_llm_agents_through_an_experience-driven_lifecycle/)  
 
 ## 一句话总结
 EvolveR 给 LLM agent 套一个「在线交互 → 离线自蒸馏成原则库 → GRPO 策略进化」的闭环生命周期：agent 不再丢弃过去轨迹，而是把自己的成功失败抽象成可检索的「策略原则」，再用 RL 学会**如何用自己的原则**去解新问题，在 7 个多跳 QA benchmark 上明显跑赢 Search-R1 等 RL agent baseline。

@@ -14,6 +14,9 @@ tags:
   - "预测区域"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JAPAN: Joint Adaptive Prediction Areas with Normalising-Flows
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 共形预测 / 不确定性量化 / 时间序列预测  
 **关键词**: Conformal Prediction, Normalising Flows, 密度阈值, 多元回归, 时序预测, 预测区域  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/](https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/)  
 
 ## 一句话总结
 JAPAN 用归一化流估计（条件）密度、并以对数密度作为共形得分，通过在密度上设阈值来构造**几何无关、可不连通、随上下文自适应**的预测区域，在保持有限样本覆盖保证的同时把预测区域体积压到比一众残差类基线更紧。

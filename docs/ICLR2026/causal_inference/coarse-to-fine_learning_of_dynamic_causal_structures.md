@@ -13,13 +13,17 @@ tags:
   - "时变图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coarse-to-Fine Learning of Dynamic Causal Structures
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ooqnLFagKq](https://openreview.net/forum?id=ooqnLFagKq)  
 **代码**: 待确认  
 **领域**: 因果发现 / 时序因果  
-**关键词**: 动态因果结构、Granger 因果、无环约束、线性插值、时变图
+**关键词**: 动态因果结构、Granger 因果、无环约束、线性插值、时变图  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/](https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/)  
 
 ## 一句话总结
 本文提出 **DyCausal**，用滑动卷积窗口先捕捉时间序列在「粗粒度」若干时间步上的因果结构，再用一阶 Taylor 线性插值把因果矩阵细化到每个时间步，并配上一个基于矩阵 1-范数缩放的「永远可微」无环约束 $h_\text{norm}$，从而第一次稳定高效地恢复出**全动态**（瞬时与滞后因果都随时间变化）的时变因果图，在合成与真实数据上全面超过现有方法。

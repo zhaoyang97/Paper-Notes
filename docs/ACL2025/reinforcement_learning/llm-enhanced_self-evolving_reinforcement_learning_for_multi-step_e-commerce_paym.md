@@ -12,13 +12,17 @@ tags:
   - "电商支付"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection
 
 **会议**: ACL 2025  
 **arXiv**: [2509.18719](https://arxiv.org/abs/2509.18719)  
 **代码**: 无  
 **领域**: 强化学习 / LLM应用  
-**关键词**: 欺诈检测, 强化学习, LLM奖励函数设计, 进化算法, 电商支付
+**关键词**: 欺诈检测, 强化学习, LLM奖励函数设计, 进化算法, 电商支付  
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/](https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/)  
 
 ## 一句话总结
 将电商支付欺诈检测建模为多步 MDP，用 LLM（Mixtral/LLaMA/Gemma）通过进化算法自动生成和优化 RL 奖励函数，在 eBay 真实交易数据上比人工设计奖励函数和传统 SL 基线显著提升 dollar-wise precision。

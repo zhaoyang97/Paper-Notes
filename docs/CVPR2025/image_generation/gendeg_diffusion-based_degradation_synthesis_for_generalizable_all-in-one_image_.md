@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenDeg: Diffusion-based Degradation Synthesis for Generalizable All-In-One Image Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17687](https://arxiv.org/abs/2411.17687)  
 **代码**: [https://sudraj2002.github.io/gendegpage/](https://sudraj2002.github.io/gendegpage/) (项目页面)  
 **领域**: 图像生成  
-**关键词**: 图像退化合成, 扩散模型, All-In-One复原, 域外泛化, 合成数据
+**关键词**: 图像退化合成, 扩散模型, All-In-One复原, 域外泛化, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/](https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/)  
 
 ## 一句话总结
 本文提出GenDeg，一个基于Stable Diffusion的退化合成框架，能在任意干净图像上生成多种可控退化（雾/雨/雪/运动模糊/低光/雨滴），合成55万+图像构成GenDS数据集，训练在其上的All-In-One复原模型在域外测试集上获得显著性能提升。

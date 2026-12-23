@@ -13,6 +13,9 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未提供仓库链接（无）  
 **领域**: 多模态VLM / 视觉验证 / 强化学习  
 **关键词**: 多模态 meta-verifier, 符号化奖励, 解耦 RL, 视觉自校正, RLVR  
+**网页版**: [https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/](https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/)  
 
 ## 一句话总结
 针对多模态视觉验证器只输出 True/False 二值判断信号过粗、且文本解释易被 reward-hacking 的问题，本文提出 OmniVerifier-M1：用 bounding box 等符号化输出代替文本作为 meta-verification rationale 以支持 IoU 这种 rule-based reward，并在理论与实验上证明把二值判断与 meta-verification 解耦成两条独立 reward 流（而非合并成乘性 joint reward）能显著提升 SNR，最终把验证器升级为可驱动 region-level 自校正的 agentic 系统 M1-TTS。

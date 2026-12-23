@@ -13,13 +13,17 @@ tags:
   - "可解释安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety is Not Only About Refusal: Reasoning-Enhanced Fine-tuning for Interpretable LLM Safety
 
 **会议**: ACL 2025  
 **arXiv**: [2503.05021](https://arxiv.org/abs/2503.05021)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: LLM安全, 推理增强, 对抗攻击, Jailbreak防御, 可解释安全
+**关键词**: LLM安全, 推理增强, 对抗攻击, Jailbreak防御, 可解释安全  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/](https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "时空双重条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 相机可控视频生成  
 **关键词**: 相机可控视频生成、场景一致性、3D 场景记忆、动态 SLAM、时空双重条件  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/](https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/)  
 
 ## 一句话总结
 本文提出 **3DScenePrompt**，用「时序相邻帧 + 静态 3D 点云投影视图」的双重时空条件，从任意长度输入视频续生下一段视频，在精确相机控制的同时保持与整段历史的场景一致性。

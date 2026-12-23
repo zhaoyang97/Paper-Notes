@@ -13,6 +13,9 @@ tags:
   - "VLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics Question Scene Graph: Fine-grained Evaluation of Physical Plausibility in Text-to-Video Generation
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/atinpothiraj/pqsg](https://github.com/atinpothiraj/pqsg)  
 **领域**: 视频生成  
 **关键词**: 物理合理性评估, 场景图, 细粒度评估, 文本到视频生成, VLM评估  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/](https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/)  
 
 ## 一句话总结
 PQSG 将视频物理合理性评估分解为三层层次化问题图（Object -> Action -> Physics），由 VLM 自动生成带依赖关系的问题并逐节点回答，在 FinePhyEval 数据集上实现了比现有指标更高的人类判断相关性，且能精确定位视频在哪一维度（对象/动作/物理）违反物理规律。

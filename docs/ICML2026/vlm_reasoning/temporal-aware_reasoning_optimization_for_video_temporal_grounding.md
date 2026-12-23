@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal-Aware Reasoning Optimization for Video Temporal Grounding
 
 **会议**: ICML 2026  
 **arXiv**: [2606.09248](https://arxiv.org/abs/2606.09248)  
 **代码**: https://github.com/oceanflowlab/TaRO  
 **领域**: 多模态VLM / 视频推理  
-**关键词**: 视频时序定位, 多模态大模型, 强化学习, 推理质量奖励, 课程学习
+**关键词**: 视频时序定位, 多模态大模型, 强化学习, 推理质量奖励, 课程学习  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/](https://papernotes.org/ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding/)  
 
 ## 一句话总结
 本文提出 TaRO，针对"视频时序定位（VTG）里 RL 训出的推理华而不实"这个问题，用稠密字幕构造高质量推理轨迹做暖启动，再用"打乱关键帧后推理置信度掉多少"当奖励来衡量推理质量，逼模型真正"用时间思考"。

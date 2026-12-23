@@ -13,13 +13,17 @@ tags:
   - "神经算法推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17190](https://arxiv.org/abs/2505.17190)  
 **代码**: [GitHub](https://github.com/Baran-phys/Tropical-Attention/)  
 **领域**: 可解释性 / 神经算法推理  
-**关键词**: 热带几何, 注意力机制, 组合优化, 分布外泛化, 神经算法推理
+**关键词**: 热带几何, 注意力机制, 组合优化, 分布外泛化, 神经算法推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/](https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/)  
 
 ## 一句话总结
 Tropical Attention用热带代数几何替代softmax点积注意力，在热带射影空间中进行分段线性推理，实现与组合算法多面体决策结构的对齐，首次将神经算法推理扩展到NP-hard问题，在长度/数值/噪声三种OOD泛化上全面超越softmax基线。

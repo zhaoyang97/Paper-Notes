@@ -14,6 +14,9 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARL: Camera-Agnostic Representation Learning for Spectral Image Analysis
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/IMSY-DKFZ/CARL](https://github.com/IMSY-DKFZ/CARL)  
 **领域**: 自监督表示学习 / 光谱成像 / 跨相机泛化  
 **关键词**: 光谱成像, 相机无关表示, 波长位置编码, 自监督预训练, I-JEPA, 跨域泛化  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/](https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/)  
 
 ## 一句话总结
 CARL 用「波长位置编码 + 自注意力-交叉注意力光谱编码器」把任意通道数（RGB/多光谱/高光谱）的光谱图像蒸馏成相机无关的特征表示，再配一套特征级光谱+空间自监督策略（CARL-SSL），首次实现跨相机的时空-光谱联合表示学习，在医学、自动驾驶、卫星三个领域都超过相机专属和通道无关基线。

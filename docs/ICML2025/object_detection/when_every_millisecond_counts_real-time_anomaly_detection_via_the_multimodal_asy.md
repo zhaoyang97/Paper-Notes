@@ -13,13 +13,17 @@ tags:
   - "自动驾驶安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Every Millisecond Counts: Real-Time Anomaly Detection via the Multimodal Asynchronous Hybrid Network
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2506.17457](https://arxiv.org/abs/2506.17457)  
 **代码**: [有](https://github.com/PKU-XD/EventAD)  
 **领域**: 自动驾驶  
-**关键词**: 实时异常检测, 事件相机, 多模态融合, 异步图神经网络, 自动驾驶安全
+**关键词**: 实时异常检测, 事件相机, 多模态融合, 异步图神经网络, 自动驾驶安全  
+**网页版**: [https://papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/](https://papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/)  
 
 ## 一句话总结
 

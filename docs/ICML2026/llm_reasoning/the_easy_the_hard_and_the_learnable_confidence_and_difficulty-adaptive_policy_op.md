@@ -13,13 +13,17 @@ tags:
   - "置信度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Easy, the Hard, and the Learnable: Confidence and Difficulty-Adaptive Policy Optimization for LLM Reasoning
 
 **会议**: ICML2026  
 **arXiv**: [2606.07950](https://arxiv.org/abs/2606.07950)  
 **代码**: https://github.com/tmlr-group/CoDaPO  
 **领域**: LLM推理  
-**关键词**: GRPO、可验证奖励RL、计算分配、难度自适应、置信度
+**关键词**: GRPO、可验证奖励RL、计算分配、难度自适应、置信度  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/](https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/)  
 
 ## 一句话总结
 本文先把 GRPO 训练动态拆开看，发现它对简单/困难/可学习问题一视同仁导致算力错配，进而提出 CoDaPO——用每题的"置信度×难度"算一个有界价值，既给梯度更新加权又对高价值题重采样，在固定算力下把更新集中到"可学习带"，12 个推理基准上稳定超过 GRPO 等方法。

@@ -13,13 +13,17 @@ tags:
   - "imperfect retrieval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.07176](https://arxiv.org/abs/2410.07176)  
 **代码**: 无（Google Cloud AI Research）  
 **领域**: LLM Agent / RAG  
-**关键词**: RAG robustness, knowledge conflict, internal knowledge, source-aware consolidation, imperfect retrieval
+**关键词**: RAG robustness, knowledge conflict, internal knowledge, source-aware consolidation, imperfect retrieval  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/](https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/)  
 
 ## 一句话总结
 Astute RAG 提出了一种对不完美检索具有鲁棒性的 RAG 方法，通过自适应生成 LLM 内部知识作为补充、带有来源标注的知识整合、以及基于可靠性的答案生成三个步骤，在 Gemini 和 Claude 上显著优于现有鲁棒 RAG 方法，且是唯一在最坏情况下（检索全部无用）不劣于无 RAG 基线的方法。

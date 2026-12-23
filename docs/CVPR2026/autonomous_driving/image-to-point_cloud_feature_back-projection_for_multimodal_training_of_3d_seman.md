@@ -13,13 +13,17 @@ tags:
   - "纯 LiDAR 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-to-Point Cloud Feature Back-Projection for Multimodal Training of 3D Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Image-to-Point_Cloud_Feature_Back-Projection_for_Multimodal_Training_of_3D_Semantic_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: 多模态融合、3D 语义分割、特征反投影、单分支网络、纯 LiDAR 推理
+**关键词**: 多模态融合、3D 语义分割、特征反投影、单分支网络、纯 LiDAR 推理  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/](https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/)  
 
 ## 一句话总结
 IPFP 提出一种"只在训练时启用"的图像-LiDAR 融合策略：把聚合后的图像特征按估计深度**反投影回 3D 物理空间**，与 LiDAR 特征共处同一坐标系、共用单分支主干训练；推理时关掉图像分支即可纯 LiDAR 部署，在 nuScenes/KITTI/Waymo 上一致提升 PTv3、SPVCNN 等 SOTA 分割模型且几乎不增推理成本。

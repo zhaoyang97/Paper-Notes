@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triangular Consistency as a Universal Constraint for Learning Optical Flow
 
 **会议**: ECCV2026  
 **arXiv**: [2606.19938](https://arxiv.org/abs/2606.19938)  
 **代码**: [https://github.com/lsuvision/tri-flow](https://github.com/lsuvision/tri-flow)  
 **领域**: video_understanding  
-**关键词**: 光流估计, 三角一致性, 几何约束, 自监督学习, 数据增强
+**关键词**: 光流估计, 三角一致性, 几何约束, 自监督学习, 数据增强  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/](https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/)  
 
 ## 一句话总结
 本文从位移场可复合的几何第一性原理出发，提出三角一致性（triangular consistency）——一种与架构、监督类型和数据集无关的通用光流约束，通过对三帧构成的最小三角形施加组合一致性损失，在有监督、无监督和自监督域适应三种训练范式下均取得一致提升。

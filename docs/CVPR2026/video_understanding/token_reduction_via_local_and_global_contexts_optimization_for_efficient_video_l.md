@@ -13,13 +13,17 @@ tags:
   - "Spatiotemporal Compression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models
 
 **会议**: CVPR2026  
 **arXiv**: [2603.01400](https://arxiv.org/abs/2603.01400)  
 **代码**: [AOT Project](https://github.com/) (待确认)  
 **领域**: 视频理解  
-**关键词**: Video LLM, Token Reduction, optimal transport, training-free, Spatiotemporal Compression
+**关键词**: Video LLM, Token Reduction, optimal transport, training-free, Spatiotemporal Compression  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/](https://papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "anytime-valid 假设检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data
 
 **会议**: ICML2026  
 **arXiv**: [2606.05750](https://arxiv.org/abs/2606.05750)  
 **代码**: [rchatgpt-pulse.github.io](https://rchatgpt-pulse.github.io)（交互式站点，每日更新）  
 **领域**: 社会计算 / AI 社会影响评估  
-**关键词**: 社交媒体测量, 稀疏自编码器, 时间序列变点, 在线监测, anytime-valid 假设检验
+**关键词**: 社交媒体测量, 稀疏自编码器, 时间序列变点, 在线监测, anytime-valid 假设检验  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/](https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/)  
 
 ## 一句话总结
 把 r/ChatGPT 子版三年（2022-12 至 2025-11）共 13.7 万帖子用稀疏自编码器（SAE）拆成可解释特征，再用分段线性变点拟合追踪每个特征的时间轨迹，发现"情感性使用"（心理治疗、情感依恋）在 GPT-4o 发布后骤增；并提出在线监测算法 PuLSE，证明它本可在 2024 年 10 月就报警——比 OpenAI 公开承认这一影响早了半年。

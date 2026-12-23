@@ -13,13 +13,17 @@ tags:
   - "局部 Lipschitz"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive Power of Implicit Models: Rich Equilibria and Test-Time Scaling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Pwnf1vsucu](https://openreview.net/forum?id=Pwnf1vsucu)  
 **代码**: https://github.com/liujl11git/IMP-Power  
 **领域**: 学习理论 / 隐式模型 / 表达能力  
-**关键词**: 隐式模型, 不动点迭代, 测试时缩放, 局部 Lipschitz, 表达能力
+**关键词**: 隐式模型, 不动点迭代, 测试时缩放, 局部 Lipschitz, 表达能力  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/](https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/)  
 
 ## 一句话总结
 本文从函数空间的非参数角度严格刻画了隐式模型（fixed-point / DEQ 式模型）的表达能力，证明"一个简单（全局 Lipschitz）的更新算子 $G$，通过不动点迭代可以表达任意局部 Lipschitz 的复杂映射"，从而给出了"隐式模型靠增加测试时迭代就能匹配甚至超过更大显式网络"这一经验现象的理论解释，并在成像、科学计算、运筹、LLM 推理四个领域验证了"迭代次数↑ → 映射复杂度（经验 Lipschitz 常数）↑ 且精度同步提升"。

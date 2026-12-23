@@ -13,13 +13,17 @@ tags:
   - "minmax learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Interval Targets
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20925](https://arxiv.org/abs/2510.20925)  
 **代码**: [bloomberg/interval_targets](https://github.com/bloomberg/interval_targets)  
 **领域**: 优化  
-**关键词**: interval regression, weak supervision, generalization bound, Lipschitz constraint, minmax learning
+**关键词**: interval regression, weak supervision, generalization bound, Lipschitz constraint, minmax learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/](https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/)  
 
 ## 一句话总结
 研究仅有区间标签（上下界）的回归问题，建立了基于假设类平滑性的非渐进泛化界（不依赖小 ambiguity degree 假设），并提出 minmax 学习框架利用平滑约束限制最坏情况标签，在 18 个真实数据集上显著优于无约束方法。

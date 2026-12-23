@@ -13,13 +13,17 @@ tags:
   - "实例分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLASS: Guided Latent Slot Diffusion for Object-Centric Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.17929](https://arxiv.org/abs/2407.17929)  
 **代码**: [https://visinf.github.io/glass/](https://visinf.github.io/glass/)  
 **领域**: 扩散模型 / 多模态VLM  
-**关键词**: 物体中心学习, Slot Attention, 扩散模型, 语义引导, 实例分割
+**关键词**: 物体中心学习, Slot Attention, 扩散模型, 语义引导, 实例分割  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/](https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/)  
 
 ## 一句话总结
 本文提出 GLASS，一种基于 Slot Attention 的物体中心学习方法，通过在扩散模型生成的图像空间中学习，利用语义引导模块（扩散模型的交叉注意力生成伪语义掩码）和实例引导模块（MLP 重建编码器特征）协同解决过分割和欠分割问题，在真实场景的物体发现和条件/组合生成任务上大幅超越前方法。

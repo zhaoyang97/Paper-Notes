@@ -12,13 +12,17 @@ tags:
   - "Wideformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relieving the Over-Aggregating Effect in Graph Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21267](https://arxiv.org/abs/2510.21267)  
 **代码**: [https://github.com/sunjss/over-aggregating](https://github.com/sunjss/over-aggregating)  
 **领域**: 图学习 / Graph Transformer  
-**关键词**: Over-Aggregating, Graph Transformer, Attention Entropy, Wideformer, Linear Attention
+**关键词**: Over-Aggregating, Graph Transformer, Attention Entropy, Wideformer, Linear Attention  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/](https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/)  
 
 ## 一句话总结
 发现了 Graph Transformer 中的 over-aggregating 现象——大量节点以近均匀注意力分数被聚合导致关键信息被稀释，提出 Wideformer 通过分割聚合+引导注意力来缓解，作为即插即用模块在 13 个数据集上一致提升骨干模型性能。

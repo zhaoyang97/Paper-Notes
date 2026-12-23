@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ea6j8k8Rnw](https://openreview.net/forum?id=ea6j8k8Rnw)  
 **代码**: 待确认（论文标注 Project 页可用）  
 **领域**: 机器人 / 具身智能 / VLA 效率  
-**关键词**: VLA 模型, 视觉 token 剪枝, 动作感知, 推理加速, 机器人操作
+**关键词**: VLA 模型, 视觉 token 剪枝, 动作感知, 推理加速, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/](https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/)  
 
 ## 一句话总结
 针对 VLA（视觉-语言-动作）模型推理时视觉 token 太多、算力被注意力吃光的问题，本文提出 ADP（Action-aware Dynamic Pruning）：用文本相关性挑出任务相关的视觉 token 做前瞻式剪枝，再用机器人末端执行器的近期运动幅度当门控信号——粗动作阶段（位移大）激进剪枝省算力、精细操作阶段（位移小）恢复全视觉保精度，在 LIBERO 上把 OpenVLA-OFT 加速到 1.35× 而成功率几乎不掉，真机延迟降到 1.49×。

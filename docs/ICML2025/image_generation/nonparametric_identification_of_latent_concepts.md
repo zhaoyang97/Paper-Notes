@@ -13,13 +13,17 @@ tags:
   - "解耦表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Identification of Latent Concepts
 
 **会议**: ICML2025  
 **arXiv**: [2510.00136](https://arxiv.org/abs/2510.00136)  
 **代码**: 待确认  
 **领域**: 概念学习  
-**关键词**: 概念学习, 可识别性, 非参数, 潜在变量, 解耦表示学习
+**关键词**: 概念学习, 可识别性, 非参数, 潜在变量, 解耦表示学习  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/](https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/)  
 
 ## 一句话总结
 提出首个非参数概念可识别性理论框架，证明在不假设概念类型、函数关系或参数生成模型的情况下，仅通过多类别观测的多样性即可识别隐藏概念（至逐元素变换+置换不确定性）。

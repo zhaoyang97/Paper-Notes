@@ -13,13 +13,17 @@ tags:
   - "user preference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumT DumT: Measuring and Controlling Human-like Language in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13259](https://arxiv.org/abs/2502.13259)  
 **代码**: [github.com/myracheng/humtdumt](https://github.com/myracheng/humtdumt)  
 **领域**: NLP生成 / 人机交互 / AI安全  
-**关键词**: human-like tone, anthropomorphism, DPO, social perception, user preference
+**关键词**: human-like tone, anthropomorphism, DPO, social perception, user preference  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/](https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/)  
 
 ## 一句话总结
 

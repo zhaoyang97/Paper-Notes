@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Single-Object Tracking in Point Clouds with High Temporal Variation
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 几何匹配与定位  
 **关键词**: 3D单目标跟踪, 点云, 高时间变化, 记忆模块, 注意力机制  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/](https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)  
 
 ## 一句话总结
 HVTrack首次探索高时间变化场景下的3D单目标跟踪，通过相对位姿感知记忆模块(RPM)、基础-扩展特征交叉注意力(BEA)和上下文点引导自注意力(CPA)三个模块，分别解决点云形状剧变、相似物体干扰和背景噪声问题，在KITTI-HV 5帧间隔下比SOTA提升11.3%/15.7% Success/Precision。

@@ -13,6 +13,9 @@ tags:
   - "网格世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/SPAR-Telos/interp；https://github.com/SPAR-Telos/reveng  
 **领域**: 可解释性 / Agent 评估 / AI 安全  
 **关键词**: 目标导向性、LLM Agent、表示探针、认知地图、网格世界  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/](https://papernotes.org/ICML2026/interpretability/a_behavioural_and_representational_evaluation_of_goal-directedness_in_language_m/)  
 
 ## 一句话总结
 这篇论文提出一种把行为评估和内部表示探针结合起来的 LLM Agent 目标导向性评估框架，并在 GPT-OSS-20B 的网格导航任务中发现：行为上它大体按目标行动，内部也编码了粗粒度空间地图和短期计划，但会被无功能的目标状物体诱导。

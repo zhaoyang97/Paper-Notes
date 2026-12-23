@@ -7,6 +7,9 @@ tags:
   - "信息检索/RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangBridge: Interpreting Image as a Combination of Language Embeddings
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [项目主页](https://curryx-001.github.io/LangBridge.github.io/)
 - **领域**: 信息检索
 - **关键词**: 视觉语言对齐, 适配器迁移, 词汇嵌入投影, MLP分析, 跨模型复用
+- **网页版**: [https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/](https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/)
 
 ## 一句话总结
 

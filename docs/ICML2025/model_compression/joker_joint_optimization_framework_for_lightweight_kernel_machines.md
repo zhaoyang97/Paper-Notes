@@ -15,13 +15,17 @@ tags:
   - "低内存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joker: Joint Optimization Framework for Lightweight Kernel Machines
 
 **会议**: ICML2025  
 **arXiv**: [2505.17765](https://arxiv.org/abs/2505.17765)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: 核方法, 大规模学习, 对偶优化, 块坐标下降, 信赖域方法, 随机傅里叶特征, 低内存
+**关键词**: 核方法, 大规模学习, 对偶优化, 块坐标下降, 信赖域方法, 随机傅里叶特征, 低内存  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/](https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/)  
 
 ## 一句话总结
 

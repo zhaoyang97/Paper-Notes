@@ -13,13 +13,17 @@ tags:
   - "检索系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Claims Evolve: Evaluating and Enhancing the Robustness of Embedding Models Against Misinformation Edits
 
 **会议**: ACL 2025 Findings  
 **arXiv**: [2503.03417](https://arxiv.org/abs/2503.03417)  
 **代码**: [https://github.com/JabezNzomo99/claim-matching-robustness](https://github.com/JabezNzomo99/claim-matching-robustness)  
 **领域**: 信息检索  
-**关键词**: 事实核查、声明匹配、嵌入模型鲁棒性、虚假信息变体、检索系统
+**关键词**: 事实核查、声明匹配、嵌入模型鲁棒性、虚假信息变体、检索系统  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/](https://papernotes.org/ACL2025/information_retrieval/when_claims_evolve_evaluating_and_enhancing_the_robustness_of_embedding_models_a/)  
 
 ## 一句话总结
 

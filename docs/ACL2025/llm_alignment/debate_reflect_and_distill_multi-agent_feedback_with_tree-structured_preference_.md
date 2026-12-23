@@ -13,13 +13,17 @@ tags:
   - "树结构DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debate, Reflect, and Distill: Multi-Agent Feedback with Tree-Structured Preference Optimization for Efficient Language Model Enhancement
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03541](https://arxiv.org/abs/2506.03541)  
 **代码**: [https://github.com/zhouxiaofengshelf/D-R](https://github.com/zhouxiaofengshelf/D-R)  
 **领域**: LLM对齐  
-**关键词**: 多智能体辩论, 知识蒸馏, 偏好优化, 自我反思, 树结构DPO
+**关键词**: 多智能体辩论, 知识蒸馏, 偏好优化, 自我反思, 树结构DPO  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/](https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/)  
 
 ## 一句话总结
 提出 D&R 框架，让小模型（student）与多个大模型（teacher）进行多轮辩论并收集自我反思和教师反馈，然后将辩论日志组织为偏好树做 Tree-structured DPO (T-DPO) 蒸馏，在 MMLU Pro 和 MATH 上平均提升 14.18 分，且推理效率优于基线。

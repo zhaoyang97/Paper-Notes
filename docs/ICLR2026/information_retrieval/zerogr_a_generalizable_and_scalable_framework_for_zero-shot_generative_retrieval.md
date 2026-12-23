@@ -13,13 +13,17 @@ tags:
   - "逆退火解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroGR: A Generalizable and Scalable Framework for Zero-Shot Generative Retrieval
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RBoAwiQl5L](https://openreview.net/forum?id=RBoAwiQl5L)  
 **代码**: https://github.com/sunnweiwei/ZeroGR  
 **领域**: 信息检索 / 生成式检索  
-**关键词**: 生成式检索, 零样本检索, 指令微调, DocID, 逆退火解码
+**关键词**: 生成式检索, 零样本检索, 指令微调, DocID, 逆退火解码  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/)  
 
 ## 一句话总结
 ZeroGR 用自然语言任务指令把生成式检索（GR）从有监督单任务推广到零样本异构检索：把任意格式文档统一压成关键词式文本 DocID、用指令微调的查询生成器为语料造伪查询来建索引、再用"温度逐步升高"的逆退火解码在精度与召回间取平衡，在 BEIR/MAIR 上刷新 GR 的 SOTA 并逼近稠密检索。

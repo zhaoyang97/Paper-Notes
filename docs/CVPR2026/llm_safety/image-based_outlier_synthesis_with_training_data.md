@@ -13,13 +13,17 @@ tags:
   - "z-score 标准化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-based Outlier Synthesis With Training Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Regmi_Image-based_Outlier_Synthesis_With_Training_Data_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 分布外检测, 虚拟离群点合成, 梯度归因, 离群点暴露, z-score 标准化
+**关键词**: 分布外检测, 虚拟离群点合成, 梯度归因, 离群点暴露, z-score 标准化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/](https://papernotes.org/CVPR2026/llm_safety/image-based_outlier_synthesis_with_training_data/)  
 
 ## 一句话总结
 不借助任何外部数据，仅用训练集内的图像通过"梯度归因加扰"破坏不变特征、保留环境特征来合成近流形虚拟离群点，再以离群点暴露 + z-score 标准化特征联合训练，统一解决伪相关（spurious）、细粒度（fine-grained）和常规三类 OOD 检测。

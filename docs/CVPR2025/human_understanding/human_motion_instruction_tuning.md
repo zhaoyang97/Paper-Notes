@@ -13,13 +13,17 @@ tags:
   - "视频分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Motion Instruction Tuning
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16805](https://arxiv.org/abs/2411.16805)  
 **代码**: [https://github.com/ILGLJ/LLaMo](https://github.com/ILGLJ/LLaMo)  
 **领域**: 人体理解 / 多模态VLM  
-**关键词**: 人体运动理解, 指令微调, 多模态框架, 运动序列, 视频分析
+**关键词**: 人体运动理解, 指令微调, 多模态框架, 运动序列, 视频分析  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/](https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/)  
 
 ## 一句话总结
 LLaMo 提出了一种保留运动原始表示（而非转化为语言 token）的多模态指令微调框架，通过同时处理视频、运动序列和文本输入来增强模型对复杂人体行为的理解和预测能力。

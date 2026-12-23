@@ -13,13 +13,17 @@ tags:
   - "对抗扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Tokens Suffice: Jailbreaking Audio Language Models via Token-Aware Gradient Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04700](https://arxiv.org/abs/2605.04700)  
 **代码**: 未公开  
 **领域**: 音频语音 / AI 安全  
-**关键词**: 音频语言模型, 越狱攻击, 稀疏优化, 梯度异质性, 对抗扰动
+**关键词**: 音频语言模型, 越狱攻击, 稀疏优化, 梯度异质性, 对抗扰动  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/](https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/)  
 
 ## 一句话总结
 本文发现音频语言模型 (ALM) 越狱优化中的波形梯度高度集中在少数 token 上，提出 TAGO 在每步只更新 top-$\zeta$ 高能量 token 对应的波形区段，在 Qwen3-Omni 上仅保留 25% token 就能维持 86% 的 LLM-judge 越狱成功率 (vs 全量 token 的 87%)。

@@ -13,12 +13,16 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Ensemble Framework for Unbiased Language Model Watermarking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iZ7i2y1YxO](https://openreview.net/forum?id=iZ7i2y1YxO)  
 **领域**: AI安全 / LLM水印  
 **关键词**: 无偏水印, 集成框架, logits 重加权, 信号检测, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/](https://papernotes.org/ICLR2026/llm_safety/an_ensemble_framework_for_unbiased_language_model_watermarking/)  
 
 ## 一句话总结
 本文提出 ENS，一个把多个独立密钥的无偏 logits 水印**串联复合**起来的集成框架——每层只注入一点点不可察觉的弱信号，叠 $n$ 层后检测端把 $n$ 把密钥的分数聚合，信噪比约提升 $\sqrt{n}$，从而在严格保持输出分布不变（无偏）的前提下大幅提升检测力与抗改写鲁棒性。

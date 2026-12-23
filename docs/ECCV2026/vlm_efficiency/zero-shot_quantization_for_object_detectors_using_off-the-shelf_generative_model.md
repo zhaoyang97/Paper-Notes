@@ -13,13 +13,17 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/zero-shot_quantization_for_object_detectors_using_off-the-shelf_generative_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/zero-shot_quantization_for_object_detectors_using_off-the-shelf_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoodQ: 利用现成生成模型实现目标检测器的零样本量化
 
 **会议**: ECCV2026  
 **arXiv**: [2606.31456](https://arxiv.org/abs/2606.31456)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 目标检测  
-**关键词**: 零样本量化, 目标检测, 扩散模型, 知识蒸馏, 模型压缩
+**关键词**: 零样本量化, 目标检测, 扩散模型, 知识蒸馏, 模型压缩  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/zero-shot_quantization_for_object_detectors_using_off-the-shelf_generative_model/](https://papernotes.org/ECCV2026/vlm_efficiency/zero-shot_quantization_for_object_detectors_using_off-the-shelf_generative_model/)  
 
 ## 一句话总结
 

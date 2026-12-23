@@ -13,6 +13,9 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deforming Videos to Masks: Flow Matching for Referring Video Segmentation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/xmz111/FlowRVS](https://github.com/xmz111/FlowRVS)  
 **领域**: 指代视频目标分割 / 生成式分割 / Flow Matching  
 **关键词**: RVOS, Flow Matching, 文生视频模型, 端到端分割, 时序一致性  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/](https://papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/)  
 
 ## 一句话总结
 把指代视频目标分割（RVOS）重新定义为「在文本引导下、把视频隐空间表征连续形变成掩码」的 ODE 流问题，直接微调预训练文生视频（T2V）模型 Wan2.1，用三个聚焦轨迹起点的策略稳住训练，在 MeViS、Ref-YouTube-VOS、Ref-DAVIS17 上全面刷到 SOTA。

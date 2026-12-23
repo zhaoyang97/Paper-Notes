@@ -14,13 +14,17 @@ tags:
   - "世界坐标系轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18558](https://arxiv.org/abs/2606.18558)  
 **代码**: [https://github.com/allenai/molmo-motion](https://github.com/allenai/molmo-motion)  
 **领域**: 机器人  
-**关键词**: 3D点轨迹预测, 语言引导运动预测, 具身智能规划, 视频生成控制, 世界坐标系轨迹
+**关键词**: 3D点轨迹预测, 语言引导运动预测, 具身智能规划, 视频生成控制, 世界坐标系轨迹  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/](https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/)  
 
 ## 一句话总结
 MolmoMotion 从自动标注的视频学习按语言指令预测物体表面点的公制 3D 轨迹，在 PointMotionBench 的多数指标上领先，并展示了对仿真抓取后操作和视频生成的迁移价值。

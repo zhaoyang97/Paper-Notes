@@ -13,13 +13,17 @@ tags:
   - "有效推理长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-HORIZON: How Far Can Your Large Reasoning Model Really Go in Breadth and Depth?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRB1bYErbL](https://openreview.net/forum?id=rRB1bYErbL)  
 **代码**: https://github.com/meituan-longcat/R-HORIZON  
 **领域**: LLM推理  
-**关键词**: 长程推理, 查询组合, 推理基准, RLVR, 有效推理长度
+**关键词**: 长程推理, 查询组合, 推理基准, RLVR, 有效推理长度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/](https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/)  
 
 ## 一句话总结
 本文提出 R-HORIZON：通过把多道独立题目用「答案依赖」串成一条必须顺序求解的长链，既造出一个能压垮当前最强大推理模型的长程推理基准，又把同样的组合数据喂给 RLVR 训练，结果不仅大幅提升多题连解能力，连单题成绩也跟着涨（AIME2024 +7.5）。

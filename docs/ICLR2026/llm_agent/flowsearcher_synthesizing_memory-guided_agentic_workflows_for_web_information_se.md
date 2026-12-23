@@ -13,13 +13,17 @@ tags:
   - "Web 信息搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSearcher: Synthesizing Memory-Guided Agentic Workflows for Web Information Seeking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=34v7DVz2l0](https://openreview.net/forum?id=34v7DVz2l0)  
 **代码**: https://github.com/XiangKeYiNTU/flowsearcher  
 **领域**: LLM Agent / 深度搜索 / Agentic Workflow  
-**关键词**: 工作流合成, 分层记忆, 经验复用, 深度研究智能体, Web 信息搜索
+**关键词**: 工作流合成, 分层记忆, 经验复用, 深度研究智能体, Web 信息搜索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/](https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/)  
 
 ## 一句话总结
 FlowSearcher 把 Web 信息搜索从「ReAct 式的线性工具链」重新表述为「记忆引导的 agentic 工作流合成」——先把查询拆成子目标、为每个子目标合成一张有类型的工作流 DAG，再用一套 node/graph/task 三级记忆把过往轨迹沉淀为可复用的结构化经验注入编排与执行，从而在不做任何监督微调或 RLHF 的前提下，在 GAIA / BrowseComp / GPQA 上追平甚至超过同规模的 RL 训练 Web 智能体。

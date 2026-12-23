@@ -13,13 +13,17 @@ tags:
   - "one-shot 剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Models Can be Accurately Pruned Via Chain-of-Thought Reconstruction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tyGfwG6xTh](https://openreview.net/forum?id=tyGfwG6xTh)  
 **代码**: https://github.com/RyanLucas3/Reasoning-Aware-Compression  
 **领域**: 模型压缩  
-**关键词**: 模型剪枝, 推理模型, 思维链, 校准数据, one-shot 剪枝
+**关键词**: 模型剪枝, 推理模型, 思维链, 校准数据, one-shot 剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/](https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/)  
 
 ## 一句话总结
 作者发现把标准 LLM 剪枝方法（如 SparseGPT）直接套到 DeepSeek-R1 这类长思维链推理模型上会严重掉点、甚至更慢，根因是这些方法只用「输入提示」做校准、而推理是「解码主导」任务；他们提出 RAC（Reasoning-Aware Compression），在剪枝校准时让模型自己生成思维链、把这些 on-policy 激活一并塞进重建目标，作为一个即插即用的补丁让 SparseGPT 在 50% 稀疏度下仍保住稠密模型约 95% 的精度。

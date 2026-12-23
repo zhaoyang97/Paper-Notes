@@ -13,13 +13,17 @@ tags:
   - "门控交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Visually Grounded Multimodal Summarization via Cross-Modal Transformer and Gated Attention
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.11753](https://arxiv.org/abs/2605.11753)  
 **代码**: https://github.com/abidmeeraj/SPeCTrA-Sum  
 **领域**: 多模态VLM / 多模态摘要  
-**关键词**: 多模态摘要, 视觉grounding, 图像选择, DPP蒸馏, 门控交叉注意力
+**关键词**: 多模态摘要, 视觉grounding, 图像选择, DPP蒸馏, 门控交叉注意力  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/](https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/)  
 
 ## 一句话总结
 这篇论文提出 SPeCTrA-Sum，把层级对齐的 Deep Visual Processor、门控跨模态注意力和 DPP 蒸馏的图像选择器合在一起，使多模态摘要不仅保持接近 SOTA 的 ROUGE，还能选出更相关且更多样的支撑图像。

@@ -13,13 +13,17 @@ tags:
   - "运动表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Care-PD: A Multi-Site Anonymized Clinical Dataset for Parkinson's Disease Gait Assessment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04312](https://arxiv.org/abs/2510.04312)  
 **代码**: [Website](https://neurips2025.care-pd.ca)  
 **领域**: 医学图像  
-**关键词**: 帕金森病, 步态分析, SMPL 3D 网格, 多站点数据集, 运动表征学习
+**关键词**: 帕金森病, 步态分析, SMPL 3D 网格, 多站点数据集, 运动表征学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/](https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/)  
 
 ## 一句话总结
 发布 Care-PD——目前最大的面向帕金森病步态分析的多站点匿名 3D 网格数据集（9 个队列、8 个临床中心、362 名受试者、8477 段步行），并在 UPDRS 步态评分和运动预训练任务上提供系统性 benchmark，证明在 Care-PD 上微调可将 MPJPE 从 60.8mm 降至 7.5mm，F1 提升 17 个百分点。

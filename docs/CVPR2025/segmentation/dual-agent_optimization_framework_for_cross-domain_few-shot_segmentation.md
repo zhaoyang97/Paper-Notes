@@ -13,12 +13,16 @@ tags:
   - "特征适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Agent Optimization framework for Cross-Domain Few-Shot Segmentation
 
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 图像分割  
-**关键词**: 跨域小样本分割, 域不变特征, 一致性互聚合, 相关性修正, 特征适配
+**关键词**: 跨域小样本分割, 域不变特征, 一致性互聚合, 相关性修正, 特征适配  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/](https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/)  
 
 ## 一句话总结
 提出 Dual-Agent Optimization (DATO) 框架，包含一致性互聚合（CMA）模块学习跨域不变特征以增强表示，以及相关性修正策略（CRS）将 support-query 匹配转移到域不敏感的特征空间，有效提升跨域小样本分割的泛化能力。

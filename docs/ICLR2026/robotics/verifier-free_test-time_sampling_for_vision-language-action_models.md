@@ -13,12 +13,16 @@ tags:
   - "条件掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifier-Free Test-Time Sampling for Vision-Language-Action Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UD4Rw8MOEK](https://openreview.net/forum?id=UD4Rw8MOEK)  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、测试时缩放、Best-of-N、KL散度置信度、条件掩码
+**关键词**: VLA、测试时缩放、Best-of-N、KL散度置信度、条件掩码  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/)  
 
 ## 一句话总结
 本文提出 MG-Select：一个**无需外部验证器、无需额外训练模块**的 VLA 测试时缩放框架——并行采样 $N$ 个候选动作，用「模型自己在掩码掉部分输入条件后产生的参考分布」与正常预测分布之间的 KL 散度作为置信度来做 Best-of-N 选择，在仿真与真机抓取放置任务上把基座 VLA 的成功率显著拉高（RoboCasa 30 演示样本下相对提升 168%）。

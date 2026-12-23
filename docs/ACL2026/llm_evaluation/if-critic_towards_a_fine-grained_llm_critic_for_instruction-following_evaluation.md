@@ -13,13 +13,17 @@ tags:
   - "GRPO 奖励信号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-Critic: Towards a Fine-Grained LLM Critic for Instruction-Following Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2511.01014](https://arxiv.org/abs/2511.01014)  
 **代码**: https://github.com/thu-coai/IF-CRITIC (有)  
 **领域**: LLM 评测 / 奖励模型 / 指令跟随  
-**关键词**: 指令跟随评测、Checklist Critic、约束级 DPO、Critique Filtering、GRPO 奖励信号
+**关键词**: 指令跟随评测、Checklist Critic、约束级 DPO、Critique Filtering、GRPO 奖励信号  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/)  
 
 ## 一句话总结
 本文提出 IF-Critic-14B：先用一个 Checklist Generator 把复杂指令拆成约束清单，再让 critic 在**一次推理内**对所有约束逐条给出"解释+0/1 判断"，并通过多阶段过滤的高质量 critique 训练 + 约束级 DPO 进行训练，最终在四个指令跟随评测榜上超过 o4-mini / Gemini-3-Pro，并以约 1/3 的算力让 7B/8B 策略模型在 Multi-IF / CFBench / SysBench 上经 GRPO 训练后追平 32B/70B 同族模型。

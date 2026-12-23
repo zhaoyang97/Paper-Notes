@@ -13,13 +13,17 @@ tags:
   - "空间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoVOS: Bridging Non-panoramic and Panoramic Views with Transformer for Video Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2309.12303](https://arxiv.org/abs/2309.12303)  
 **代码**: [https://github.com/shilinyan99/PanoVOS](https://github.com/shilinyan99/PanoVOS)  
 **领域**: 自动驾驶  
-**关键词**: 全景视频分割, 视频目标分割, 数据集, Transformer, 空间一致性
+**关键词**: 全景视频分割, 视频目标分割, 数据集, Transformer, 空间一致性  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)  
 
 ## 一句话总结
 

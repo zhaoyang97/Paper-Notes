@@ -13,13 +13,17 @@ tags:
   - "自动驾驶仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGGT: Feedforward 4D Reconstruction of Dynamic Driving Scenes using Unposed Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DGGT_Feedforward_4D_Reconstruction_of_Dynamic_Driving_Scenes_using_Unposed_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiaomi-research/dggt (有)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 4D重建, 前馈高斯泼溅, 无位姿重建, 动态场景, 自动驾驶仿真
+**关键词**: 4D重建, 前馈高斯泼溅, 无位姿重建, 动态场景, 自动驾驶仿真  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/](https://papernotes.org/CVPR2026/autonomous_driving/dggt_feedforward_4d_reconstruction_of_dynamic_driving_scenes_using_unposed_image/)  
 
 ## 一句话总结
 把"相机位姿"从输入变成输出，用一个 ViT 多头网络一次前向就从**无位姿**的稀疏图像直接重建出动态驾驶场景的 4D 高斯表示（含位姿、深度、动态图、3D 运动），再用单步扩散精修渲染，在 Waymo 上达到 27.41 PSNR、单场景 0.39 秒，且支持任意输入帧数和跨数据集零样本迁移。

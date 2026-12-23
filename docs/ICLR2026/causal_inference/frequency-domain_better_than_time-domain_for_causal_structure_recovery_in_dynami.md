@@ -14,6 +14,9 @@ tags:
   - "FFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Domain Better than Time-Domain for Causal Structure Recovery in Dynamical Systems on Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 动态系统 / 时间序列  
 **关键词**: 因果结构恢复, Wiener 滤波, 频域, Markov 等价图, 相位信息, FFT  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/](https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/)  
 
 ## 一句话总结
 针对网络化动态系统的因果图恢复，本文从理论上证明频域 Wiener 滤波比时域更快（FFT 带来 $O(L^2/\log N)$ 加速），并发现频域复数估计独有的**相位信息**可在一大类网络上直接读出骨架与共同子节点（colliders），由此提出无需组合式 CI 测试的 "Wiener-Phase" 算法。

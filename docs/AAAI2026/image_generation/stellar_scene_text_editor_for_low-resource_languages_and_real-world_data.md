@@ -13,13 +13,17 @@ tags:
   - "文本外观相似性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STELLAR: Scene Text Editor for Low-Resource Languages and Real-World Data
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09977](https://arxiv.org/abs/2511.09977)  
 **代码**: [github.com/yongchoooon/stellar](https://github.com/yongchoooon/stellar)  
 **领域**: 多语言翻译  
-**关键词**: 场景文本编辑, 低资源语言, 扩散模型, 域适应, 文本外观相似性
+**关键词**: 场景文本编辑, 低资源语言, 扩散模型, 域适应, 文本外观相似性  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/](https://papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/)  
 
 ## 一句话总结
 

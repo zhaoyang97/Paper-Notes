@@ -13,13 +13,17 @@ tags:
   - "learning dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Emergence of Sparse Attention: Impact of Data Distribution and Benefits of Repetition
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17863](https://arxiv.org/abs/2505.17863)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: sparse attention, emergence, power law, repetition, learning dynamics
+**关键词**: sparse attention, emergence, power law, repetition, learning dynamics  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/](https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/)  
 
 ## 一句话总结
 通过理论分析和受控实验研究 sparse attention 的涌现机制，揭示涌现时间遵循关于序列长度和维度的幂律关系 $T_\epsilon \propto \sqrt{d} \cdot T$，并发现 in-context 和 cross-sample 两种数据重复策略都能加速涌现，为理解 LLM 能力涌现提供了统一的 sparse attention 视角。

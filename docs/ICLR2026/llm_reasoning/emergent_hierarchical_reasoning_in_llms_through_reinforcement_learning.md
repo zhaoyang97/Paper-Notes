@@ -13,12 +13,16 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Hierarchical Reasoning in LLMs through Reinforcement Learning
 
 **会议**: ICLR 2026  
 **代码**: https://tiger-ai-lab.github.io/Hierarchical-Reasoner/  
 **领域**: LLM 推理  
-**关键词**: 强化学习、分层推理、信用分配、策略规划、GRPO
+**关键词**: 强化学习、分层推理、信用分配、策略规划、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_reasoning/emergent_hierarchical_reasoning_in_llms_through_reinforcement_learning/)  
 
 ## 一句话总结
 通过分析 RL 训练动态发现 LLM 推理能力的提升由"低级程序巩固→高级策略探索"两阶段分层机制驱动，并据此提出 HICRA 算法将优化信号集中于高影响的规划 token，在多个数学推理基准上显著超越 GRPO 基线。

@@ -14,13 +14,17 @@ tags:
   - "preference optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization
 
 **会议**: CVPR2026  
 **arXiv**: [2603.03192](https://arxiv.org/abs/2603.03192)  
 **代码**: 待确认  
 **领域**:幻觉检测  
-**关键词**: omni LLM, cross-modal hallucination, DPO, modality decoupling, audio-visual, preference optimization
+**关键词**: omni LLM, cross-modal hallucination, DPO, modality decoupling, audio-visual, preference optimization  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/](https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/)  
 
 ## 一句话总结
 提出 MoD-DPO（Modality-Decoupled DPO），通过不变性正则化、敏感性正则化和语言先验去偏三个机制解耦多模态 LLM 中各模态的贡献，有效缓解跨模态幻觉（如用听觉信息回答视觉问题），并推导出闭式最优策略。

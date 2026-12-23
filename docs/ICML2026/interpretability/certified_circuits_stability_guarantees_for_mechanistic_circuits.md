@@ -13,6 +13,9 @@ tags:
   - "数据集稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Circuits: Stability Guarantees for Mechanistic Circuits
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AlaaAnani/certified-circuits  
 **领域**: AI安全/可解释性  
 **关键词**: 机械可解释性, 电路发现, 随机平滑, 鲁棒性认证, 数据集稳定性  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/](https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/)  
 
 ## 一句话总结
 提出 Certified Circuits 框架，通过基于删除的随机平滑为机械可解释性中的电路发现提供可证明的数据集级稳定性保证，使得发现的电路在概念数据集的有界编辑距离扰动下保持不变，从而产生更紧凑、更准确且 OOD 泛化更好的电路。

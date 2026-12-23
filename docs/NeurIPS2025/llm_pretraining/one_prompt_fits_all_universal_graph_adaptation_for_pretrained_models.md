@@ -13,13 +13,17 @@ tags:
   - "kNN graph"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Prompt Fits All: Universal Graph Adaptation for Pretrained Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22416](https://arxiv.org/abs/2509.22416)  
 **代码**: [GitHub](https://github.com/hedongxiao-tju/UniPrompt)  
 **领域**: LLM预训练  
-**关键词**: graph prompt learning, pretrained GNN, few-shot, graph topology, kNN graph
+**关键词**: graph prompt learning, pretrained GNN, few-shot, graph topology, kNN graph  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/)  
 
 ## 一句话总结
 理论证明表示级图提示（representation-level prompt）本质等价于线性探针，据此提出 UniPrompt——基于可学习 kNN 拓扑提示图的输入级方法，通过 bootstrapping 策略融合提示图和原图，在同域和跨域 few-shot 节点分类中一致超越现有图提示学习方法。

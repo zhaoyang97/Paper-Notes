@@ -14,13 +14,17 @@ tags:
   - "极小极大遗憾"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision Aggregation under Quantal Response
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VtN1z92lvu](https://openreview.net/forum?id=VtN1z92lvu)  
 **代码**: 待确认  
 **领域**: 学习理论 / 信息聚合 / 有限理性  
-**关键词**: 决策聚合, 量化响应, 有限理性, 多数投票, 极小极大遗憾
+**关键词**: 决策聚合, 量化响应, 有限理性, 多数投票, 极小极大遗憾  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/](https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/)  
 
 ## 一句话总结
 本文在量化响应（quantal response）刻画的有限理性下研究如何聚合 $n$ 个专家的二元决策，证明当群体理性低于一个依赖群体规模的阈值 $g(n)$ 时，朴素的多数投票就是极小极大意义下最鲁棒的聚合器，而且有限理性的群体竟能反超完全理性的群体——因为决策中的随机性会把确定性行为里丢失的弱信号编码进来；并用 LLM 的温度参数作为天然的"理性旋钮"在实证上验证了这一点。

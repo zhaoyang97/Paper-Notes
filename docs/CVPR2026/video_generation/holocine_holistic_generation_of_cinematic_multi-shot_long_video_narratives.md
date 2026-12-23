@@ -13,13 +13,17 @@ tags:
   - "分钟级长视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloCine: Holistic Generation of Cinematic Multi-Shot Long Video Narratives
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_HoloCine_Holistic_Generation_of_Cinematic_Multi-Shot_Long_Video_Narratives_CVPR_2026_paper.html)  
 **代码**: 项目页 holo-cine.github.io  
 **领域**: 视频生成 / 多镜头长视频叙事  
-**关键词**: 多镜头视频生成、整体式生成、窗口交叉注意力、稀疏镜头间自注意力、分钟级长视频
+**关键词**: 多镜头视频生成、整体式生成、窗口交叉注意力、稀疏镜头间自注意力、分钟级长视频  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/](https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/)  
 
 ## 一句话总结
 HoloCine 在 Wan2.2 这类 DiT 视频扩散模型上，用「窗口交叉注意力」把每个镜头对齐到自己的分镜文本、用「稀疏镜头间自注意力」把全序列自注意力的二次复杂度降到近线性，从而**一次性整体生成**一整场分钟级、角色一致、可精确控制转场的多镜头电影化叙事。

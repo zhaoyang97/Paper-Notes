@@ -13,13 +13,17 @@ tags:
   - "投影几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cut Less, Fold More: Model Compression through the Lens of Projection Geometry
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.18116](https://arxiv.org/abs/2602.18116)  
 **代码**: 有 (附录链接)  
 **领域**: 模型压缩  
-**关键词**: 模型折叠, 结构化剪枝, 正交投影, 免校准压缩, 投影几何
+**关键词**: 模型折叠, 结构化剪枝, 正交投影, 免校准压缩, 投影几何  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/](https://papernotes.org/ICLR2026/model_compression/cut_less_fold_more_model_compression_through_the_lens_of_projection_geometry/)  
 
 ## 一句话总结
 

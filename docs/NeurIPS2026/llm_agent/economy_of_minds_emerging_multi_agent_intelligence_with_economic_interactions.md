@@ -13,13 +13,17 @@ tags:
   - "演化适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02859](https://arxiv.org/abs/2606.02859)  
 **代码**: [https://github.com/zhentingqi/Economy-of-Minds](https://github.com/zhentingqi/Economy-of-Minds)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 市场机制, 去中心化协调, 信用分配, 演化适应
+**关键词**: 多智能体系统, 市场机制, 去中心化协调, 信用分配, 演化适应  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/](https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/)  
 
 ## 一句话总结
 受到哈耶克分散式市场理论启发，本文提出一种基于经济机制的多智能体系统 EoM，通过局部竞价拍卖、水桶流水线点对点支付与基于财富破产/突变的演化选择，使弱局部智能体自发涌现全局协作与多步推理能力，超越单体大模型。

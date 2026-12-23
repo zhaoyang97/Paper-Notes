@@ -13,13 +13,17 @@ tags:
   - "多尺度编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Detect Objects from Multi-Agent LiDAR Scans without Manual Labels
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.08421](https://arxiv.org/abs/2503.08421)  
 **代码**: [https://github.com/xmuqimingxia/DOtA](https://github.com/xmuqimingxia/DOtA)  
 **领域**: 自动驾驶  
-**关键词**: 多智能体 LiDAR, 无监督检测, 协作感知, 伪标签, 多尺度编码
+**关键词**: 多智能体 LiDAR, 无监督检测, 协作感知, 伪标签, 多尺度编码  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/](https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/)  
 
 ## 一句话总结
 提出 DOtA（Detect Objects from Multi-Agent），一种无需人工标注的多智能体 LiDAR 3D 目标检测方法：利用协作智能体内部共享的自车位姿和车身形状完成检测器初始化，再通过智能体间互补观测进行多尺度编码，解码出高低质量伪标签分别指导特征学习，实现完全无监督的高质量 3D 目标检测。

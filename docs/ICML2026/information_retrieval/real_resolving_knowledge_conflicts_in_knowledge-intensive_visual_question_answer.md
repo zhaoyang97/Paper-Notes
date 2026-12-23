@@ -13,13 +13,17 @@ tags:
   - "多模态 RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAL: Resolving Knowledge Conflicts in Knowledge-Intensive Visual Question Answering via Reasoning-Pivot Alignment
 
 **会议**: ICML2026  
 **arXiv**: [2602.14065](https://arxiv.org/abs/2602.14065)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: 知识冲突、KI-VQA、Reasoning-Pivot、对比解码、多模态 RAG
+**关键词**: 知识冲突、KI-VQA、Reasoning-Pivot、对比解码、多模态 RAG  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer/](https://papernotes.org/ICML2026/information_retrieval/real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer/)  
 
 ## 一句话总结
 本文提出 REAL 框架，用"Reasoning-Pivot"（推理链中必须依赖外部证据才能补全的原子节点/边）重新定义 KI-VQA 中的知识冲突，并通过 RPA-SFT 训练 pivot 感知的冲突判别器 + RPGD 训练免费的对比解码策略，在 E-VQA / InfoSeek / A-OKVQA 上分别取得 +3.8% / +1.6% / +3.6% 的提升。

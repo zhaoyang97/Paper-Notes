@@ -13,13 +13,17 @@ tags:
   - "tool augmentation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios
 
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2412.08972](https://arxiv.org/abs/2412.08972)  
 **代码**: [https://github.com/skyriver-2000/rulearena](https://github.com/skyriver-2000/rulearena)  
 **领域**: LLM推理 / Benchmark  
-**关键词**: rule-guided reasoning, LLM evaluation, real-world benchmark, complex instruction following, tool augmentation
+**关键词**: rule-guided reasoning, LLM evaluation, real-world benchmark, complex instruction following, tool augmentation  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/](https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/)  
 
 ## 一句话总结
 提出 RuleArena——一个基于航空行李费、NBA交易规则、税务法规三个真实场景的benchmark，用于评估LLM遵循复杂自然语言规则进行推理的能力；实验发现即使最强模型（o1-preview）在最难任务上准确率也不足50%，暴露了LLM在规则召回、规则区分和数学计算三方面的系统性缺陷。

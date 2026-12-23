@@ -14,6 +14,9 @@ tags:
   - "reward ensemble"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow-Your-Preference: Towards Preference-Aligned Image Inpainting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/shenytzzz/Follow-Your-Preference](https://github.com/shenytzzz/Follow-Your-Preference)  
 **领域**: 图像生成 / 图像修复 / 偏好对齐  
 **关键词**: image inpainting, preference alignment, DPO, reward model, reward hacking, reward ensemble  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/](https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/)  
 
 ## 一句话总结
 本文不提新方法，而是回到基础系统性地回答「用 DPO + 公开奖励模型做图像修复偏好对齐」的几个根本问题——奖励模型是否可靠、偏好数据如何 scaling、reward hacking 从何而来——并发现**简单地把 9 个奖励模型做集成排序**就能消除各自偏差、显著超越 SOTA，给这个新方向立了一个简单而扎实的 baseline。

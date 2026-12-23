@@ -13,13 +13,17 @@ tags:
   - "Pareto 优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Supported Dynamic Algorithm Configuration for Multi-Objective Combinatorial Optimization
 
 **会议**: ICML2025  
 **arXiv**: [2505.16471](https://arxiv.org/abs/2505.16471)  
 **代码**: [GitHub](https://github.com/RobbertReijnen/GS-MODAC)  
 **领域**: 算法配置 / 多目标组合优化  
-**关键词**: 动态算法配置, 图神经网络, 深度强化学习, 多目标进化算法, Pareto 优化
+**关键词**: 动态算法配置, 图神经网络, 深度强化学习, 多目标进化算法, Pareto 优化  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/](https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/)  
 
 ## 一句话总结
 

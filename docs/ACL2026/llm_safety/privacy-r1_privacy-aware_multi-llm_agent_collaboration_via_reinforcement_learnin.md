@@ -13,13 +13,17 @@ tags:
   - "多 LLM 协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2510.16054](https://arxiv.org/abs/2510.16054)  
 **代码**: [GitHub](https://github.com/zackhuiiiii/Privacy-R1)  
 **领域**: LLM 安全 / 隐私保护 / 多模型协作  
-**关键词**: 隐私委托, PII 泄露, 动态路由, 强化学习, 多 LLM 协作
+**关键词**: 隐私委托, PII 泄露, 动态路由, 强化学习, 多 LLM 协作  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/](https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/)  
 
 ## 一句话总结
 Privacy-R1 将隐私敏感查询的本地/远程模型委托问题建模为逐句路由的序列决策任务，用轻量 Transformer policy + PPO 学到隐私与任务质量之间的动态折中，在 PUPA 和高 PII 密度的 Med-PCD 上都比静态改写方法取得更好的质量-泄露前沿。

@@ -13,12 +13,16 @@ tags:
   - "FM-Index"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindRef: Mimicking Human Memory for Hierarchical Reference Retrieval with Fine-Grained Location Awareness
 
 **会议**: ACL 2025  
 **arXiv**: [2402.17010](https://arxiv.org/abs/2402.17010)  
 **领域**: 知识密集型检索 / 生成式检索  
-**关键词**: 生成式检索, 参数化知识, 层次化召回, 约束解码, FM-Index
+**关键词**: 生成式检索, 参数化知识, 层次化召回, 约束解码, FM-Index  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/](https://papernotes.org/ACL2025/llm_nlp/mindref_mimicking_human_memory_hierarchical_reference_retrieval/)  
 
 ## 一句话总结
 

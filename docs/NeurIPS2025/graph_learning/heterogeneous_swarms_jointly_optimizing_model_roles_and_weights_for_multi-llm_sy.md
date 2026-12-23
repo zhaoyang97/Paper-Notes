@@ -13,13 +13,17 @@ tags:
   - "模型权重优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Swarms: Jointly Optimizing Model Roles and Weights for Multi-LLM Systems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04510](https://arxiv.org/abs/2502.04510)  
 **代码**: [https://github.com/BunsenFeng/heterogeneous_swarm](https://github.com/BunsenFeng/heterogeneous_swarm)  
 **领域**: 多LLM系统 / 图学习  
-**关键词**: 多LLM协作, 粒子群优化, DAG结构学习, 模型角色优化, 模型权重优化
+**关键词**: 多LLM协作, 粒子群优化, DAG结构学习, 模型角色优化, 模型权重优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/](https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/)  
 
 ## 一句话总结
 提出 Heterogeneous Swarms 算法，将多 LLM 系统建模为有向无环图（DAG），通过粒子群优化（PSO）交替执行 role-step（优化 LLM 之间的拓扑连接结构）和 weight-step（通过 JFK-score 量化个体贡献后优化模型权重），在 12 个任务上平均超过 17 种基线方法 18.5%。

@@ -13,13 +13,17 @@ tags:
   - "超性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias at the End of the Score
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magid_Bias_at_the_End_of_the_Score_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 奖励模型, 人口统计偏置, T2I, 反事实评估, 超性化
+**关键词**: 奖励模型, 人口统计偏置, T2I, 反事实评估, 超性化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/](https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/)  
 
 ## 一句话总结
 本文对文本到图像（T2I）系统中广泛使用的五个奖励模型（PickScore、ImageReward、HPS、VQAScore、CLIP）做了一次大规模偏置审计，证明这些被当作"图像质量"代理的打分函数其实编码了系统性的人口统计偏置——在用作噪声优化器时会不成比例地对女性主体超性化、把非白人主体"洗"成白人，并且打分本身与现实世界的人口分布（如各职业的性别比例）高度相关，而非真正衡量质量。

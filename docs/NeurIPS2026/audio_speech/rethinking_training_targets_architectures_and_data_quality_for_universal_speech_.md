@@ -13,6 +13,9 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Training Targets, Architectures and Data Quality for Universal Speech Enhancement
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=RvRtBJQkGQ](https://openreview.net/forum?id=RvRtBJQkGQ)  
 **代码**: [https://huggingface.co/nvidia/RE-USE](https://huggingface.co/nvidia/RE-USE)  
 **领域**: 音频/语音  
-**关键词**: 通用语音增强、去混响目标、失真感知权衡、数据质量清洗、Mamba
+**关键词**: 通用语音增强、去混响目标、失真感知权衡、数据质量清洗、Mamba  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/](https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/)  
 
 ## 一句话总结
 

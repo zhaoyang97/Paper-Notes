@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising Weak Lensing Mass Maps with Diffusion Model and Generative Adversarial Network
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Shohei D. Aoyama, Ken Osato, Masato Shirasaki
 - **机构**: Chiba University, National Astronomical Observatory of Japan
 - **代码**: 未公开
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/](https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/)
 
 ## 一句话总结
 将扩散模型（DM）应用于弱引力透镜质量图去噪任务，与 GAN（pix2pix）在相同实验设置下进行系统性对比，证明 DM 在训练稳定性、多样本平均鲁棒性和多种统计量重建精度上全面优于 GAN。

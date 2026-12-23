@@ -14,6 +14,9 @@ tags:
   - "搜索效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPRAG: Hierarchical Process Rewards for Efficient Agentic Retrieval Augmented Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/qualidea1217/HiPRAG](https://github.com/qualidea1217/HiPRAG)  
 **领域**: 信息检索 / Agentic RAG / 强化学习  
 **关键词**: Agentic RAG, 过程奖励, 强化学习, over-search, under-search, 搜索效率  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/](https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/)  
 
 ## 一句话总结
 HiPRAG 把 agentic RAG 的推理轨迹拆成可解析的离散步骤，对每一步搜索决策在线判定"该不该搜"，再用一个门控的分层过程奖励喂给 RL，让模型在准确率涨点的同时把过度搜索率从 27% 压到 2.3%。

@@ -13,13 +13,17 @@ tags:
   - "置信度神经元"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Transformers Don't Need LayerNorm at Inference Time: Scaling LayerNorm Removal to GPT-2 XL and Implications for Mechanistic Interpretability
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VPtHqcafIY](https://openreview.net/forum?id=VPtHqcafIY)  
 **代码**: 模型已发布在 Hugging Face（LN-free GPT-2 全家桶）  
 **领域**: 机制可解释性 / Transformer 架构分析  
-**关键词**: LayerNorm 移除, 机制可解释性, GPT-2, Direct Logit Attribution, 置信度神经元
+**关键词**: LayerNorm 移除, 机制可解释性, GPT-2, Direct Logit Attribution, 置信度神经元  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/](https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/)  
 
 ## 一句话总结
 通过逐层微调把 GPT-2 全家桶（直到 15 亿参数的 GPT-2 XL）里所有 LayerNorm 替换成纯线性变换，验证损失只升高约 $+0.03 \sim 0.1$ 交叉熵，证明推理阶段 LN 并非必需，且去掉 LN 后 Direct Logit Attribution 误差从 50% 降到 0%，让机制可解释性分析变得精确。

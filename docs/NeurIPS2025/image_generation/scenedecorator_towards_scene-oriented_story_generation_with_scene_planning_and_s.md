@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneDecorator: Towards Scene-Oriented Story Generation with Scene Planning and Scene Consistency
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22994](https://arxiv.org/abs/2510.22994)  
 **代码**: [https://lulupig12138.github.io/SceneDecorator](https://lulupig12138.github.io/SceneDecorator) (项目页面)  
 **领域**: 扩散模型 / 故事图像生成  
-**关键词**: 场景一致性, 故事生成, scene planning, 训练无关, 注意力机制
+**关键词**: 场景一致性, 故事生成, scene planning, 训练无关, 注意力机制  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/](https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/)  
 
 ## 一句话总结
 SceneDecorator 提出了一个无需训练的框架，通过 VLM 引导的场景规划（global-to-local）和长期场景共享注意力机制，首次系统性地解决了故事生成中的场景规划和场景一致性问题，在场景对齐和一致性指标上显著优于现有方法。

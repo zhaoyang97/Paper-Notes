@@ -12,13 +12,17 @@ tags:
   - "最近邻检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentLens: Revealing Highly Interpretable Visual Tokens in LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00462](https://arxiv.org/abs/2602.00462)  
 **代码**: 有（论文提供 Demo 与 pip 包）  
 **领域**: 可解释性 / 多模态VLM  
-**关键词**: 视觉 token, 可解释性, VLM, 上下文化表示, 最近邻检索
+**关键词**: 视觉 token, 可解释性, VLM, 上下文化表示, 最近邻检索  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/](https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/)  
 
 ## 一句话总结
 本文提出 LatentLens——一种无需训练的可解释性方法，用大语料库的**上下文化文本 token 表示**作为参照、对 VLM 中每层视觉 token 做最近邻检索并返回句子级描述，证明此前常用的 LogitLens/EmbeddingLens 严重低估了视觉 token 的可解释性（平均 68% vs 24%/32% 可解释），并揭示出"中层跃迁"现象。

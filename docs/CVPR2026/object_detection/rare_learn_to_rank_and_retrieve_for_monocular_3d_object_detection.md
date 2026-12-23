@@ -13,13 +13,17 @@ tags:
   - "query set"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RARE: Learn to RAnk and REtrieve for Monocular 3D Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_RARE_Learn_to_RAnk_and_REtrieve_for_Monocular_3D_Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/HyeonjeongPark37/RARE  
 **领域**: 目标检测 / 3D视觉  
-**关键词**: 单目3D检测, 置信度估计, learning-to-rank, 多假设, query set
+**关键词**: 单目3D检测, 置信度估计, learning-to-rank, 多假设, query set  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/)  
 
 ## 一句话总结
 RARE 用"排序 + 检索"两个机制统一解决单目 3D 检测的两大顽疾：把置信度估计从回归绝对分改成**学相对排序**，再为每个物体构造一组 query 预测多个合理的 3D 假设、按学到的置信度**检索**出最优解，在 KITTI / nuScenes 上超过一众单目 SOTA。

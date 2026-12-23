@@ -13,13 +13,17 @@ tags:
   - "触发器隐蔽性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Stealthy and Effective Backdoor Attacks on Lane Detection: A Naturalistic Data Poisoning Approach
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Towards_Stealthy_and_Effective_Backdoor_Attacks_on_Lane_Detection_A_CVPR_2026_paper.html)  
 **代码**: 无（仅提供数据与 demo：https://sites.google.com/view/dbald）  
 **领域**: 安全  
-**关键词**: 后门攻击, 车道检测, 数据投毒, 扩散修复, 触发器隐蔽性
+**关键词**: 后门攻击, 车道检测, 数据投毒, 扩散修复, 触发器隐蔽性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/](https://papernotes.org/CVPR2026/llm_safety/towards_stealthy_and_effective_backdoor_attacks_on_lane_detection_a_naturalistic/)  
 
 ## 一句话总结
 DBALD 用「梯度注意力热图选最敏感位置 + 区域扩散修复合成自然触发器」把车道检测后门攻击的触发器从扎眼的白块/泥纹噪声，做成一个看起来就该在路上的锥桶或泥点，在 4 个车道检测模型上把平均攻击成功率提升 +10.87%、同时把取证检测率压到 3% 以下。

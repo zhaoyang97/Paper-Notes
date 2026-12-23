@@ -13,13 +13,17 @@ tags:
   - "Safety-Aware Fine-Tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20968](https://arxiv.org/abs/2502.20968)  
 **代码**: [https://github.com/yulinlp/SaRFT](https://github.com/yulinlp/SaRFT)  
 **领域**: LLM/NLP  
-**关键词**: 角色扮演安全, 微调安全退化, 隐式奖励函数, 角色自适应数据选择, Safety-Aware Fine-Tuning
+**关键词**: 角色扮演安全, 微调安全退化, 隐式奖励函数, 角色自适应数据选择, Safety-Aware Fine-Tuning  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/](https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/)  
 
 ## 一句话总结
 首次系统评估了角色扮演微调（role-play fine-tuning）对 LLM 安全性的影响，发现安全退化程度与角色特质（特别是反派角色）正相关，并提出 SaRFT 框架，通过隐式奖励函数自适应识别对不同角色有害的训练数据子集，配合 KL 散度正则化实现角色表现力与安全性的 Pareto 最优平衡。

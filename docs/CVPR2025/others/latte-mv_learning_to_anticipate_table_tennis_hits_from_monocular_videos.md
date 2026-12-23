@@ -12,13 +12,17 @@ tags:
   - "共形预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATTE-MV: Learning to Anticipate Table Tennis Hits from Monocular Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20936](https://arxiv.org/abs/2503.20936)  
 **代码**: [https://sastry-group.github.io/LATTE-MV/](https://sastry-group.github.io/LATTE-MV/) (项目页)  
 **领域**: 其他  
-**关键词**: 乒乓球预测, 单目视频3D重建, 预判式控制, Transformer, 共形预测
+**关键词**: 乒乓球预测, 单目视频3D重建, 预判式控制, Transformer, 共形预测  
+**网页版**: [https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/](https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/)  
 
 ## 一句话总结
 LATTE-MV 提出一套从单目乒乓球比赛视频中重建 3D 比赛数据的可扩展系统，并训练 Transformer 模型预判对手击球意图，结合共形预测实现不确定性感知的预判式控制，将仿真中机器人回球率从 49.9% 提升至 59.0%。

@@ -13,13 +13,17 @@ tags:
   - "hallucination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2604.24300](https://arxiv.org/abs/2604.24300)  
 **代码**: 有（项目页 + GitHub + HuggingFace）  
 **领域**: 多模态 VLM / 评测基准 / 视觉空间智能  
-**关键词**: VSI-Bench、空间推理、帧预算、虚拟视频、hallucination
+**关键词**: VSI-Bench、空间推理、帧预算、虚拟视频、hallucination  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/](https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/)  
 
 ## 一句话总结
 本文系统揭示了被广泛使用的 VSI-Bench 因 3D 标注漂移与帧采样不一致而存在结构性失效，进而重新标注 381 个场景、5365 个对象，并设计帧预算自适应 QA 与"删除查询对象帧"的 dummy 视频压力测试，构建出名为 ReVSI 的高保真空间智能基准；评估显示开源 VLM 在 ReVSI 上掉点最多 40%，且在 dummy 视频上幻觉率仍高，暴露出现有空间推理能力被 VSI-Bench 系统性高估。

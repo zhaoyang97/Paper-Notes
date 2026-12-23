@@ -13,13 +13,17 @@ tags:
   - "正向扩散修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # There and Back Again: On the Relation between Noise and Image Inversions in Diffusion Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2410.23530](https://arxiv.org/abs/2410.23530)  
 **代码**: [GitHub](https://github.com/luk-st/taba)  
 **领域**: 扩散模型 / 反转分析 / 图像编辑  
-**关键词**: DDIM反转, 潜在编码, 噪声相关性, 平滑区域, 正向扩散修复
+**关键词**: DDIM反转, 潜在编码, 噪声相关性, 平滑区域, 正向扩散修复  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/](https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/)  
 
 ## 一句话总结
 

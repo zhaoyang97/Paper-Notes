@@ -13,6 +13,9 @@ tags:
   - "语音语言理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Gap Between Text and Speech Understanding in LLMs
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 语音 / 多模态 LLM  
 **关键词**: 语音适配 LLM, 跨模态蒸馏, 主动数据选择, 灾难性遗忘, 语音语言理解  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/](https://papernotes.org/ICLR2026/audio_speech/closing_the_gap_between_text_and_speech_understanding_in_llms/)  
 
 ## 一句话总结
 本文把"语音适配 LLM 在语言理解任务上不如文本原版"这个现象拆解为**遗忘**和**跨模态错位**两个可量化病因，并据此提出 SALAD——先用跨模态蒸馏在自然语音上对齐、再用错位信号驱动的主动选择补一小撮合成语音，只用比同行少一个数量级的语音数据，就让 3B/7B 模型在六个广域知识与推理基准上逼近最强开源模型。

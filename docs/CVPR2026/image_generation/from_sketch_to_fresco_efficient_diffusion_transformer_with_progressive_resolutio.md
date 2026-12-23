@@ -13,6 +13,9 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sketch to Fresco: Efficient Diffusion Transformer with Progressive Resolution
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/DarrenZheng303/Fresco  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 动态分辨率采样, 扩散加速, 统一噪声场, 渐进上采样, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/](https://papernotes.org/CVPR2026/image_generation/from_sketch_to_fresco_efficient_diffusion_transformer_with_progressive_resolutio/)  
 
 ## 一句话总结
 Fresco 用一个「坐标绑定的统一噪声场」+「按 token 方差自适应渐进上采样」替换掉传统动态分辨率采样里那套割裂的逐阶段重加噪，让低分辨率草图和高分辨率精修朝同一个目标收敛，免训练地把 FLUX 加速 10×、HunyuanVideo 加速 5×，且和蒸馏/特征缓存正交、叠加后可达 22×。

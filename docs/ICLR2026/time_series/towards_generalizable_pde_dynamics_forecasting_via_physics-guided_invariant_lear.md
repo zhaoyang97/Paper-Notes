@@ -13,13 +13,17 @@ tags:
   - "神经算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalizable PDE Dynamics Forecasting via Physics-Guided Invariant Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24332](https://arxiv.org/abs/2509.24332)  
 **代码**: [GitHub](https://github.com/LSY-Cython/iMOOE)  
 **领域**: 时间序列 / PDE动力学预测  
-**关键词**: PDE不变性学习, 零样本OOD泛化, 混合算子专家, 频率增强, 神经算子
+**关键词**: PDE不变性学习, 零样本OOD泛化, 混合算子专家, 频率增强, 神经算子  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/](https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/)  
 
 ## 一句话总结
 

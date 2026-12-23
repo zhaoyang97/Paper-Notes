@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoITG: Multimodal Video Understanding with Instructed Temporal Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VideoITG_Multimodal_Video_Understanding_with_Instructed_Temporal_Grounding_CVPR_2026_paper.html)  
 **代码**: https://nvlabs.github.io/VideoITG/ （项目页）  
 **领域**: 视频理解  
-**关键词**: 视频大模型, 帧采样, 指令时序定位, 数据标注流水线, 即插即用
+**关键词**: 视频大模型, 帧采样, 指令时序定位, 数据标注流水线, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/](https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/)  
 
 ## 一句话总结
 VideoITG 把"根据用户指令挑帧"做成一个独立的时序定位任务：先用 GPT-4o 驱动的 VidThinker 三阶段流水线自动标出 40K 视频里"哪些帧和这条指令相关"，造出 50 万条指令对齐标注，再训练一个即插即用的帧选择器接到各种 Video-LLM 前面，用 16~32 帧就追平甚至超过均匀采样 64 帧的效果。

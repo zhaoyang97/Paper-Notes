@@ -13,6 +13,9 @@ tags:
   - "置换等变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSpec: Adaptive Spectrum for Enhanced Node Distinguishability
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Mia-321/AdaSpec](https://github.com/Mia-321/AdaSpec)  
 **领域**: 图学习 / 谱图神经网络  
 **关键词**: 谱图神经网络, 节点可区分性, 图矩阵生成, 特征频率, 置换等变  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/](https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/)  
 
 ## 一句话总结
 本文从"节点可区分性"角度刻画谱 GNN 的表达能力，证明可区分节点数的下界由图矩阵的不同特征值个数与节点特征的非零频率分量个数共同决定，并据此提出即插即用的自适应图矩阵生成模块 AdaSpec，在不提升计算复杂度阶数、保持置换等变的前提下显著增强谱 GNN 区分异配图节点的能力。

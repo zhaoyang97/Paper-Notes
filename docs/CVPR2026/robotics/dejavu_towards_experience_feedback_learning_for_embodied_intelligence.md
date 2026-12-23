@@ -13,6 +13,9 @@ tags:
   - "Soft Actor-Critic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dejavu: Towards Experience Feedback Learning for Embodied Intelligence
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://dejavu2025.github.io/  
 **领域**: 具身智能 / 机器人  
 **关键词**: VLA, 经验回放检索, 残差策略, 部署后学习, Soft Actor-Critic  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/](https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/)  
 
 ## 一句话总结
 给一个**冻结的 VLA 策略**外挂一个经验反馈网络（EFN）：它从一个会在部署中持续增长的「经验库」里检索语义相似的历史轨迹，用强化学习预测一个加到原动作上的**残差修正**，从而让机器人在不更新任何主干权重的前提下，靠「攒记忆 + 调用记忆」越用越好，LIBERO 长任务成功率从 53.7% 提到 76.5%，真机平均成功率从 25.8% 提到 70.2%。

@@ -13,13 +13,17 @@ tags:
   - "路由统计量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.10703](https://arxiv.org/abs/2606.10703)  
 **代码**: https://github.com/callmeloui/observational_metrics  
 **领域**: 因果推断 / 机制可解释性  
-**关键词**: MoE 剪枝, 因果审计, 干预性证据, 专家重要性, 路由统计量
+**关键词**: MoE 剪枝, 因果审计, 干预性证据, 专家重要性, 路由统计量  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/](https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/)  
 
 ## 一句话总结
 作者用「逐 token 消融」的干预性审计去检验 MoE 剪枝里「观测性路由统计量能预测哪些专家可删」这一隐含假设，在三个高冗余 MoE 模型上得到一个干净的「三模型零结果」：60 个指标-层组合里没有任何观测指标在多重比较校正后能预测专家的因果重要性，说明现有剪枝方法之所以有效，不是因为指标真挑出了「没用的专家」，而是因为早中层的冗余让几乎任何选择准则都同样安全。

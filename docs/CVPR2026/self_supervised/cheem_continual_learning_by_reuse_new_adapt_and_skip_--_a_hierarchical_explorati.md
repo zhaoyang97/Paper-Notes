@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHEEM: Continual Learning by Reuse, New, Adapt and Skip -- A Hierarchical Exploration-Exploitation Approach
 
 **会议**: CVPR 2026  
 **arXiv**: [2303.08250](https://arxiv.org/abs/2303.08250)  
 **代码**: [GitHub](https://github.com/savadikarc/cheem)  
 **领域**:自监督学习  
-**关键词**: 持续学习, 无样本类增量学习, 神经架构搜索, 层间操作, Vision Transformer
+**关键词**: 持续学习, 无样本类增量学习, 神经架构搜索, 层间操作, Vision Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/](https://papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/)  
 
 ## 一句话总结
 

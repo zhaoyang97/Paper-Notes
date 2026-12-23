@@ -13,13 +13,17 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeakerVid-5M: A Large-Scale High-Quality Dataset for Audio-Visual Dyadic Interactive Human Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U004uqALWl](https://openreview.net/forum?id=U004uqALWl)  
 **代码**: 数据集与处理代码将公开（论文承诺开源）  
 **领域**: 人体理解 / 音视频数字人 / 数据集与 Benchmark  
-**关键词**: 数字人生成, 双人交互, 音视频对齐, 数据集, 自回归生成
+**关键词**: 数字人生成, 双人交互, 音视频对齐, 数据集, 自回归生成  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/](https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/)  
 
 ## 一句话总结
 针对"主动交互式数字人"这一新兴方向缺乏公开数据的痛点，本文构建了 SpeakerVid-5M——首个面向音视频双人（dyadic）交互数字人生成的大规模高质量数据集（8743 小时、520 万单人 clip、77 万双人对话对），配套提出一个自回归视频对话 baseline 和 VidChatBench 评测基准。

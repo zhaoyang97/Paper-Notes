@@ -13,6 +13,9 @@ tags:
   - "Held-out Data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Identifiers for Privacy and Data Audits in Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 隐私审计 / 差分隐私 / 成员推断  
 **关键词**: Natural Identifiers, Post-hoc DP Auditing, Dataset Inference, Membership Inference, Held-out Data  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/)  
 
 ## 一句话总结
 本文发现训练语料里天然存在的结构化随机串（如哈希值、短链、加密货币地址，称为 **Natural Identifiers / NIDs**），它们的生成函数已知，因此可以无限生成同分布的"held-out 数据"，从而在**不重训模型**、**不需要私有同分布验证集**的前提下，对已训练好的 LLM 做事后差分隐私审计（DP audit）和数据集推断（Dataset Inference）。

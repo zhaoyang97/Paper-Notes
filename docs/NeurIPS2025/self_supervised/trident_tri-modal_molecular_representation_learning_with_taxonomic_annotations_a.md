@@ -13,13 +13,17 @@ tags:
   - "局部对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIDENT: Tri-Modal Molecular Representation Learning with Taxonomic Annotations and Structural Relationships
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21028](https://arxiv.org/abs/2506.21028)  
 **代码**: [GitHub](https://github.com/uta-smile/TRIDENT)  
 **领域**: 自监督  
-**关键词**: 分子属性预测, 三模态对齐, 层次分类标注, 体积对比损失, 局部对齐
+**关键词**: 分子属性预测, 三模态对齐, 层次分类标注, 体积对比损失, 局部对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/](https://papernotes.org/NeurIPS2025/self_supervised/trident_tri-modal_molecular_representation_learning_with_taxonomic_annotations_a/)  
 
 ## 一句话总结
 

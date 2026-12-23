@@ -13,13 +13,17 @@ tags:
   - "鲁棒感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/dsert-roll_robust_multi-modal_perception_for_diverse_driving_conditions_with_ste/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/dsert-roll_robust_multi-modal_perception_for_diverse_driving_conditions_with_ste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSERT-RoLL: Robust Multi-Modal Perception for Diverse Driving Conditions with Stereo Event-RGB-Thermal Cameras, 4D Radar, and Dual-LiDAR
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_DSERT-RoLL_Robust_Multi-Modal_Perception_for_Diverse_Driving_Conditions_with_Stereo_CVPR_2026_paper.html)  
 **代码**: 项目页 https://jeongyh98.github.io/dsert-roll （暂未见公开代码仓库）  
 **领域**: 自动驾驶感知 / 3D目标检测  
-**关键词**: 多模态融合, 3D目标检测, 4D雷达, 事件相机, 鲁棒感知
+**关键词**: 多模态融合, 3D目标检测, 4D雷达, 事件相机, 鲁棒感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/dsert-roll_robust_multi-modal_perception_for_diverse_driving_conditions_with_ste/](https://papernotes.org/CVPR2026/autonomous_driving/dsert-roll_robust_multi-modal_perception_for_diverse_driving_conditions_with_ste/)  
 
 ## 一句话总结
 本文发布了同时采集双目事件-RGB-热成像相机、4D 雷达与双 LiDAR、覆盖雨雪雾/夜间/HDR 等极端工况的驾驶数据集 DSERT-RoLL，并配套提出一个「先用测距传感器出初始框、再用三路相机特征以体素为中心做可变形采样补充语义、最后按相机置信度门控融合」的多模态 3D 检测框架，在全部天气/光照条件下取得最高 AP。

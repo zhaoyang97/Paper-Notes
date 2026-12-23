@@ -13,13 +13,17 @@ tags:
   - "图扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoinnCARE: Hyperbolic Multi-Modal Learning for Enzyme Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dGxAYNK6JU](https://openreview.net/forum?id=dGxAYNK6JU)  
 **代码**: https://github.com/kkkkk001/PoinnCARE  
 **领域**: 计算生物学 / 酶功能预测  
-**关键词**: 酶分类、EC number、双曲空间、多模态学习、图扩散
+**关键词**: 酶分类、EC number、双曲空间、多模态学习、图扩散  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/](https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/)  
 
 ## 一句话总结
 PoinnCARE 把酶的序列、结构、活性位点三种模态投影到双曲（Poincaré 球）空间里联合编码与对齐，用图扩散补全稀疏的活性位点标注、用双曲几何忠实保留 EC 编号系统的树状层级，在 CARE 基准四个测试集上的 EC number 预测全面超过 12 个 SOTA，level-4 最高领先 CLEAN 10.4%。

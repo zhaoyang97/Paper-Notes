@@ -14,13 +14,17 @@ tags:
   - "视觉-语言歧义"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Class Purification for Open-Vocabulary Semantic Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00557](https://arxiv.org/abs/2508.00557)  
 **代码**: [GitHub](https://github.com/chenqi1126/FreeCP)  
 **领域**: 图像分割  
-**关键词**: 开放词汇语义分割, 训练免费, 类别净化, CLIP, 类别冗余, 视觉-语言歧义
+**关键词**: 开放词汇语义分割, 训练免费, 类别净化, CLIP, 类别冗余, 视觉-语言歧义  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/](https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/)  
 
 ## 一句话总结
 

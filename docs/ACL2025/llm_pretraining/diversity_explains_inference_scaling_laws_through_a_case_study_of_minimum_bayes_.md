@@ -13,13 +13,17 @@ tags:
   - "information theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity Explains Inference Scaling Laws: Through a Case Study of Minimum Bayes Risk Decoding
 
 **会议**: ACL 2025  
 **arXiv**: [2410.15021](https://arxiv.org/abs/2410.15021)  
 **代码**: [https://github.com/naist-nlp/mbr-bias-diversity](https://github.com/naist-nlp/mbr-bias-diversity)  
 **领域**: LLM预训练  
-**关键词**: MBR Decoding, Bias-Diversity Decomposition, Inference Scaling Laws, 集成学习, information theory
+**关键词**: MBR Decoding, Bias-Diversity Decomposition, Inference Scaling Laws, 集成学习, information theory  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/](https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/)  
 
 ## 一句话总结
 从 bias-diversity 分解的理论视角重新解释 MBR 解码：质量估计误差 MSE = Bias - Diversity，增加 diversity（伪参考的多样性）是提升 MBR 性能的关键；进一步通过信息论扩展到一般推理方法，揭示 diversity 是推理 scaling law（增加采样提升性能但边际递减）的理论根源，并在机器翻译、摘要、图像描述任务上实证验证。

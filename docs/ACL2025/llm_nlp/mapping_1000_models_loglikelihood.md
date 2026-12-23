@@ -13,13 +13,17 @@ tags:
   - "benchmark prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping 1,000+ Language Models via the Log-Likelihood Vector
 
 **会议**: ACL 2025  
 **arXiv**: [2502.16173](https://arxiv.org/abs/2502.16173)  
 **代码**: [https://github.com/shimo-lab/modelmap](https://github.com/shimo-lab/modelmap)  
 **领域**: LLM / NLP  
-**关键词**: model mapping, log-likelihood vector, KL divergence, model clustering, benchmark prediction
+**关键词**: model mapping, log-likelihood vector, KL divergence, model clustering, benchmark prediction  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/](https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/)  
 
 ## 一句话总结
 提出用对数似然向量（log-likelihood vector）将 1000+ 语言模型映射到一个统一空间，证明向量间欧氏距离近似 KL 散度，可实现模型聚类可视化、基准性能预测（r=0.96）和数据泄漏检测。

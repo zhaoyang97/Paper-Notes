@@ -13,13 +13,17 @@ tags:
   - "前馈重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDOL: Instant Photorealistic 3D Human Creation from a Single Image
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.14963](https://arxiv.org/abs/2412.14963)  
 **代码**: [https://yiyuzhuang.github.io/IDOL/](https://yiyuzhuang.github.io/IDOL/)  
 **领域**: 视频生成  
-**关键词**: 单图人体重建, 3D高斯溅射, SMPL-X, 大规模数据集, 前馈重建
+**关键词**: 单图人体重建, 3D高斯溅射, SMPL-X, 大规模数据集, 前馈重建  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/](https://papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/)  
 
 ## 一句话总结
 

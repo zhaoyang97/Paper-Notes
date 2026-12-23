@@ -13,13 +13,17 @@ tags:
   - "元学习聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Longitudinal Medical Report Generation via Temporally-Aware Federated Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Personalized_Longitudinal_Medical_Report_Generation_via_Temporally-Aware_Federated_Adaptation_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhuhe98/FedTAR-MedicalReport-Generation  
 **领域**: 医学图像 / 联邦学习  
-**关键词**: 纵向医学报告生成, 联邦学习, 时间漂移, 个性化 LoRA, 元学习聚合
+**关键词**: 纵向医学报告生成, 联邦学习, 时间漂移, 个性化 LoRA, 元学习聚合  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/](https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/)  
 
 ## 一句话总结
 本文提出"联邦时间适应"（FTA）这一把时间演化当作一等公民的联邦学习设定，并用 FedTAR 框架——以人口学信息驱动的个性化 LoRA + 元学习时间残差聚合——在隐私约束下建模患者随访的纵向变化，在 J-MID（约 100 万次检查）和 MIMIC-CXR 上同时提升了语言准确度、时间连贯性和跨机构泛化。

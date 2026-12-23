@@ -13,6 +13,9 @@ tags:
   - "多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Diverse Training Samples for Relation Extraction with Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/Lzx-ZBC](https://github.com/Lzx-ZBC)  
 **领域**: LLM 其他  
 **关键词**: 关系抽取, 数据增强, LLM生成训练数据, DPO微调, 多样性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/](https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/)  
 
 ## 一句话总结
 

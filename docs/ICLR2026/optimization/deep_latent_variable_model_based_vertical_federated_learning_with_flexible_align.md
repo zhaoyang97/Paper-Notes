@@ -13,13 +13,17 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Latent Variable Model based Vertical Federated Learning with Flexible Alignment and Labeling Scenarios
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qCM2vo896B](https://openreview.net/forum?id=qCM2vo896B)  
 **代码**: 待确认  
 **领域**: 联邦学习 / 概率方法 / 变分推断  
-**关键词**: 纵向联邦学习, 深度潜变量模型, 缺失数据机制, 半监督, 变分推断
+**关键词**: 纵向联邦学习, 深度潜变量模型, 缺失数据机制, 半监督, 变分推断  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/](https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/)  
 
 ## 一句话总结
 把纵向联邦学习中"用户对不齐"的问题重新解释成经典的"块状缺失数据"问题，用一个深度潜变量模型 + 两阶段（无监督预训练 / 有监督微调）训练，第一次在多方场景下同时吃下不对齐、无标签、任意缺失机制（MCAR/MAR/MNAR）的数据，在 168 个配置里有 160 个超过最强基线，平均领先 9.6 个百分点。

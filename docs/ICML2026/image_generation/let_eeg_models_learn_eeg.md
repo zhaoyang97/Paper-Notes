@@ -13,13 +13,17 @@ tags:
   - "结构化约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let EEG Models Learn EEG
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21280](https://arxiv.org/abs/2605.21280)  
 **代码**: https://y-research-sbu.github.io/JET/ (项目页)  
 **领域**: 医学图像 / 神经信号生成 / 流匹配  
-**关键词**: EEG 生成, 条件流匹配, Transformer, 频谱保真, 结构化约束
+**关键词**: EEG 生成, 条件流匹配, Transformer, 频谱保真, 结构化约束  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/](https://papernotes.org/ICML2026/image_generation/let_eeg_models_learn_eeg/)  
 
 ## 一句话总结
 JET 把多通道 EEG 生成重新定义为"在神经流形上的连续轨迹"，用条件流匹配 + 标准 Transformer 直接对原始波形建模，并配三条专门刻画 EEG 频谱/平稳性/统计的结构化约束，在 TUH 三大临床基准上把 TS-FID 较强基线降低 40% 以上。

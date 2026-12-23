@@ -13,13 +13,17 @@ tags:
   - "模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOS: Mitigating Optical-SAR Modality Gap for Cross-Modal Ship Re-Identification
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.03404](https://arxiv.org/abs/2512.03404)  
 **代码**: 即将发布  
 **领域**: 图像生成 / 跨模态检索  
-**关键词**: 跨模态ReID, 光学-SAR, 船舶识别, 扩散桥模型, 模态对齐
+**关键词**: 跨模态ReID, 光学-SAR, 船舶识别, 扩散桥模型, 模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/](https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/)  
 
 ## 一句话总结
 提出 MOS 框架解决光学-SAR 跨模态船舶重识别问题，包含两个核心模块：(1) MCRL 通过 SAR 图像去噪和类别级模态对齐损失在训练阶段缩小模态差距；(2) CDGF 利用布朗桥扩散模型在推理阶段从光学图像生成伪 SAR 样本并融合特征，在 HOSS ReID 数据集上 SAR→Optical 的 R1 提升 +16.4%。

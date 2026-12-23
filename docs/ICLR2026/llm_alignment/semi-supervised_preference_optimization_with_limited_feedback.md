@@ -13,13 +13,17 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Preference Optimization with Limited Feedback
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ghwxbTx7do](https://openreview.net/forum?id=ghwxbTx7do)  
 **代码**: https://github.com/MLAI-Yonsei/SSPO  
 **领域**: 对齐RLHF  
-**关键词**: 偏好优化, 半监督学习, 伪标注, 奖励阈值, 数据效率
+**关键词**: 偏好优化, 半监督学习, 伪标注, 奖励阈值, 数据效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/](https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/)  
 
 ## 一句话总结
 SSPO 把偏好优化重述成一个概率分类问题，从少量成对偏好标签中学到一个能可靠分开"赢/输"回答的奖励阈值，再用这个阈值给海量无配对样本（如 SFT 数据）打伪标签，配合课程式调度联合训练——只用 1% 的 UltraFeedback 就能稳定超过用 10% 数据训练的强基线。

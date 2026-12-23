@@ -13,13 +13,17 @@ tags:
   - "模型架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ladder Residual: Parallelism-Aware Architecture for Accelerating Large Model Inference
 
 **会议**: ICML 2025  
 **arXiv**: [2501.06589](https://arxiv.org/abs/2501.06589)  
 **代码**: 无（基于 gpt-fast 实现）  
 **领域**: LLM效率  
-**关键词**: 张量并行, 通信隐藏, 残差连接, 推理加速, 模型架构
+**关键词**: 张量并行, 通信隐藏, 残差连接, 推理加速, 模型架构  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/](https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/)  
 
 ## 一句话总结
 本文提出 Ladder Residual，一种简单的架构修改——将每个模块的输入从上一层的输出改为上上层的输出（错位残差），使模块计算与 AllReduce 通信解耦，从而实现通信与计算的重叠，在 70B 模型 8 卡 TP 推理中实现 29% 的端到端加速，且模型性能与标准 Transformer 持平。

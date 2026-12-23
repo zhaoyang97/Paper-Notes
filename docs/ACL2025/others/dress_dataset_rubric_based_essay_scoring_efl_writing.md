@@ -13,6 +13,9 @@ tags:
   - "CASE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DREsS: Dataset for Rubric-based Essay Scoring on EFL Writing
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（数据集需提交consent form获取）  
 **领域**: 其他  
 **关键词**: 自动作文评分, AES, EFL写作, 评分准则, 数据增强, CASE  
+**网页版**: [https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/](https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/)  
 
 ## 一句话总结
 发布DREsS大规模标准化评分准则数据集，包含三个子集（DREsS_New真实课堂数据1.7K + DREsS_Std标准化历史数据集6.5K + DREsS_CASE增强数据40.1K），提出基于腐蚀的作文增强策略CASE，将BERT基线的QWK分数从0.471提升至0.685（提升45.44%）。

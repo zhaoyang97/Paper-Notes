@@ -13,11 +13,15 @@ tags:
   - "预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-Pro: Align Protein Representations Through Multi-Modal Learning
 
 **会议**: ACL 2025  
 **领域**: 计算生物  
-**关键词**: 蛋白质表示学习、多模态对齐、序列-结构-功能、对比学习、预训练
+**关键词**: 蛋白质表示学习、多模态对齐、序列-结构-功能、对比学习、预训练  
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/](https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/)  
 
 ## 一句话总结
 Align-Pro通过多模态对比学习框架，将蛋白质的序列、结构和功能描述三种模态的表示对齐到统一的嵌入空间中，从而实现跨模态的蛋白质检索、分类和功能预测。

@@ -13,6 +13,9 @@ tags:
   - "自 refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称已开源，缓存未提供具体 URL  
 **领域**: AIGC 检测 / 可解释事实核查  
 **关键词**: 可解释事实核查, 激活 steering, 幻觉抑制, 判决锚定解释, 自 refinement  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/](https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/)  
 
 ## 一句话总结
 REFLEX 将事实核查中的判决预测和解释生成绑定起来，用 backbone 与微调模型之间的自分歧样本构造内部 steering 向量，在不依赖搜索 API 或闭源教师模型的情况下提升判决 Macro-F1，并让解释更短、更一致、更少误导。

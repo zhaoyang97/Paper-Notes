@@ -13,13 +13,17 @@ tags:
   - "生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR-SAC: Distributionally Robust Soft Actor-Critic for Reinforcement Learning under Uncertainty
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a19MA0ksbc](https://openreview.net/forum?id=a19MA0ksbc)  
 **代码**: https://github.com/Lemutisme/DR-SAC  
 **领域**: 强化学习 / 分布鲁棒优化 / 离线RL  
-**关键词**: 分布鲁棒RL, 软演员-评论家, 最大熵RL, KL散度不确定集, 生成模型
+**关键词**: 分布鲁棒RL, 软演员-评论家, 最大熵RL, KL散度不确定集, 生成模型  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/](https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/)  
 
 ## 一句话总结
 DR-SAC 是第一个面向连续动作空间、离线学习的 actor-critic 型分布鲁棒强化学习算法：它在以 KL 散度球刻画的转移分布不确定集上做"最坏情况下的最大熵优化"，给出带收敛保证的分布鲁棒软策略迭代，并用泛函化重写 + VAE 生成模型把算法落地到连续控制，扰动下平均回报最高比 SAC 高 9.8×、训练时间比已有 DR-RL 方法 RFQI 省 80% 以上。

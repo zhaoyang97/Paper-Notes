@@ -13,12 +13,16 @@ tags:
   - "自我验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Weaknesses of Large Reasoning Models through Graph Algorithm Problems
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Bklight999/GrAlgoBench](https://github.com/Bklight999/GrAlgoBench)  
 **领域**: LLM 推理 / 评测基准  
 **关键词**: 大推理模型, 图算法, 长上下文推理, 过度思考, 自我验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/](https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/)  
 
 ## 一句话总结
 提出 GRALGOBENCH——一个用图算法问题（8–160 节点、三类推理范式、九个任务）评测大推理模型（LRM）的基准，借助可程序化验证、可控难度和天然长上下文的特性，系统揭露 LRM 的两大软肋：上下文一长准确率断崖式下跌，以及由大量却低效的自我验证驱动的"过度思考"。

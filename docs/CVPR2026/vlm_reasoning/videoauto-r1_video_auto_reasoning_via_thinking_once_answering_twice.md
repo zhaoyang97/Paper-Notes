@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoAuto-R1: Video Auto Reasoning via Thinking Once, Answering Twice
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.05175](https://arxiv.org/abs/2601.05175)  
 **代码**: [https://ivul-kaust.github.io/projects/videoauto-r1](https://ivul-kaust.github.io/projects/videoauto-r1)  
 **领域**: 视频理解 / LLM推理  
-**关键词**: 视频推理、自适应思考、链式推理、强化学习、推理效率
+**关键词**: 视频推理、自适应思考、链式推理、强化学习、推理效率  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/](https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/)  
 
 ## 一句话总结
 提出 VideoAuto-R1，一个"按需推理"的视频理解框架：训练时采用"思考一次、回答两次"（answer→think→answer）范式，推理时通过首次回答的置信度决定是否启动 CoT 推理，在保持 SOTA 精度的同时将平均响应长度从 149 降至 44 token（约 3.3 倍压缩）。

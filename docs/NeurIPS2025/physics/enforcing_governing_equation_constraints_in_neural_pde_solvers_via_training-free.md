@@ -13,13 +13,17 @@ tags:
   - "后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enforcing Governing Equation Constraints in Neural PDE Solvers via Training-free Projections
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17258](https://arxiv.org/abs/2511.17258)  
 **代码**: 无  
 **领域**: 科学计算 / PDE求解  
-**关键词**: Neural PDE Solver, 约束投影, LBFGS, 物理一致性, 后处理
+**关键词**: Neural PDE Solver, 约束投影, LBFGS, 物理一致性, 后处理  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/](https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/)  
 
 ## 一句话总结
 提出两种无需训练的后处理投影方法（非线性LBFGS优化和局部线性化投影），将神经PDE求解器的输出投影到满足控制方程约束的可行流形上，在Lorenz/KS/Navier-Stokes上大幅降低约束违反并提升精度，且效果显著优于physics-informed训练。

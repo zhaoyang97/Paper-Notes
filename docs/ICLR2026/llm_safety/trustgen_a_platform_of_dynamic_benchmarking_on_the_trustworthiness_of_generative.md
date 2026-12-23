@@ -13,13 +13,17 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrustGen：生成式基础模型可信度的动态评测平台
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Fcf5fLmaeG](https://openreview.net/forum?id=Fcf5fLmaeG)  
 **数据集**: https://huggingface.co/datasets/TrustGen/Trustgen_dataset  
 **领域**: AI安全 / 可信评测 / 多模态  
-**关键词**: 可信度评测、动态基准、生成式基础模型、模型即裁判、跨模态
+**关键词**: 可信度评测、动态基准、生成式基础模型、模型即裁判、跨模态  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/](https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/)  
 
 ## 一句话总结
 TrustGen 把"可信度评测"从一次性、静态、各模态各自为政的散点工作，重构成一个由"元数据策展器 + 测试用例构建器 + 上下文变换器"三模块驱动、能持续自动生成新题目的动态评测平台，用统一的 7 大维度（25+ 细分）一致地衡量文生图、LLM、视觉-语言三类生成式基础模型，并据此评测 39 个模型得出"开源已追平闭源、头部差距收窄、可信度会牵连其他行为"等结论。

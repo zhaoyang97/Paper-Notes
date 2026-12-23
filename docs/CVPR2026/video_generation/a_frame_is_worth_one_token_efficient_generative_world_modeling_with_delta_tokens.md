@@ -13,13 +13,17 @@ tags:
   - "Best-of-Many训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Frame is Worth One Token: Efficient Generative World Modeling with Delta Tokens
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.04913](https://arxiv.org/abs/2604.04913)  
 **代码**: [deltatok.github.io](https://deltatok.github.io)  
 **领域**:视频生成  
-**关键词**: 世界模型, Delta token, 视频预测, 帧差压缩, Best-of-Many训练
+**关键词**: 世界模型, Delta token, 视频预测, 帧差压缩, Best-of-Many训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/](https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/)  
 
 ## 一句话总结
 提出 DeltaTok 将连续帧的 VFM 特征差压缩为单个 delta token，配合 Best-of-Many 训练的 DeltaWorld 在单次前向传播中高效生成多样化未来预测，参数量仅为 Cosmos 的 1/35、FLOPs 仅为 1/2000，但在密集预测任务上表现更优。

@@ -13,13 +13,17 @@ tags:
   - "VLM奖励优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyCo: Learning Controllable Physical Priors for Generative Motion
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.28169](https://arxiv.org/abs/2604.28169)  
 **代码**: https://phyco-video.github.io (项目主页)  
 **领域**: 扩散模型 / 可控视频生成  
-**关键词**: 物理一致性, 视频扩散, ControlNet, 物理属性条件, VLM奖励优化
+**关键词**: 物理一致性, 视频扩散, ControlNet, 物理属性条件, VLM奖励优化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/](https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/)  
 
 ## 一句话总结
 PhyCo 通过「10万条物理仿真视频数据集 + 用 ControlNet 注入像素对齐的物理属性图做监督微调 + 用微调过的 VLM 对生成视频做物理问答打分提供可微奖励」三件套，让视频扩散模型能在推理时**不依赖任何仿真器/几何重建**，就连续可控地生成符合摩擦、回弹、形变、外力等物理规律的运动，在 Physics-IQ 基准上把 IQ Score 从 baseline 的 ~28 提到 43.6。

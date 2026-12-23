@@ -13,13 +13,17 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpPortrait: Expressive Portrait Generation via Personalized Representation
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19900](https://arxiv.org/abs/2602.19900)  
 **代码**: 无  
 **领域**: 人像生成 / 面部重演  
-**关键词**: 人像动画, 个性化头部表征, 表情迁移, 扩散Transformer, SMPL-X
+**关键词**: 人像动画, 个性化头部表征, 表情迁移, 扩散Transformer, SMPL-X  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/](https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/)  
 
 ## 一句话总结
 

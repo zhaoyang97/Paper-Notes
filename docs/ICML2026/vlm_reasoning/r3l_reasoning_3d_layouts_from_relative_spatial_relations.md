@@ -13,13 +13,17 @@ tags:
   - "自洽性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R$^3$L: Reasoning 3D Layouts from Relative Spatial Relations
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06758](https://arxiv.org/abs/2605.06758)  
 **代码**: 有（github.com/Neal2020GitHub/R3L）  
 **领域**: 多模态 VLM / 3D 场景生成 / 空间推理  
-**关键词**: 3D Layout Generation, MLLM, 关系推理, 参考系变换, 自洽性
+**关键词**: 3D Layout Generation, MLLM, 关系推理, 参考系变换, 自洽性  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/](https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/)  
 
 ## 一句话总结
 R³L 把 MLLM 多跳"相对空间关系"推理的两类系统性误差（语义漂移与度量漂移）归因于"反复发生的参考系变换"，并通过不变性空间分解（缩短关系链）、一致性空间想象（imagine-and-revise 循环消除冲突）与支持性空间优化（全局-局部位姿重参数化）三个模块，让 GPT-5 生成的开放词汇 3D 场景在 9 类场景下的碰撞率与越界率都接近 0、语义指标显著反超 LayoutVLM/Holodeck/LayoutGPT。

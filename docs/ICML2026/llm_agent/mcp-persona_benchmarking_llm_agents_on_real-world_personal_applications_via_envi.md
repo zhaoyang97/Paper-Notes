@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Persona: 用环境模拟评估 LLM agent 在真实个人化应用上的能力
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02470](https://arxiv.org/abs/2606.02470)  
 **代码**: https://github.com/wwh0411/MCP-Persona  
 **领域**: LLM Agent / Benchmark / 工具使用  
-**关键词**: MCP, 个人化, agent benchmark, 环境模拟, 工具调用
+**关键词**: MCP, 个人化, agent benchmark, 环境模拟, 工具调用  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/](https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/)  
 
 ## 一句话总结
 MCP-Persona 是首个针对真实个人化 MCP 工具（Slack/Rednote/Instagram/Lark 等 12 服务器）的 LLM agent benchmark；提出 Tool-Traverse + Context-Tree + Persona-Gen 三套方法，用 LLM 自动 synthesize Python simulator 代码避免真实账号问题；测 10+ SOTA agent 发现连 Claude-Sonnet-4.5 也只达 38.66% Acc，证明个人化工具使用是被严重低估的能力短板。

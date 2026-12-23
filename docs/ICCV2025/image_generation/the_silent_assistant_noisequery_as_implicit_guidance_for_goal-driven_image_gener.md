@@ -13,13 +13,17 @@ tags:
   - "T2I增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Assistant: NoiseQuery as Implicit Guidance for Goal-Driven Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.05101](https://arxiv.org/abs/2412.05101)  
 **代码**: [https://github.com/wangruoyu02/NoiseQuery](https://github.com/wangruoyu02/NoiseQuery)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 初始噪声优化, Noise Library, 跨模型一致性, 低层视觉属性控制, T2I增强
+**关键词**: 初始噪声优化, Noise Library, 跨模型一致性, 低层视觉属性控制, T2I增强  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/](https://papernotes.org/ICCV2025/image_generation/the_silent_assistant_noisequery_as_implicit_guidance_for_goal-driven_image_gener/)  
 
 ## 一句话总结
 

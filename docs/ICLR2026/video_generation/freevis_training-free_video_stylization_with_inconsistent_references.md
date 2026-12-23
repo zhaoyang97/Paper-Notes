@@ -14,6 +14,9 @@ tags:
   - "光流引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeViS: Training-free Video Stylization with Inconsistent References
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [https://xujiacong.github.io/FreeViS/](https://xujiacong.github.io/FreeViS/)  
 **领域**: 视频生成 / 视频风格化  
 **关键词**: 视频风格化, 训练无关, 扩散反演, I2V 模型, 多参考帧, 光流引导  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/](https://papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/)  
 
 ## 一句话总结
 FreeViS 把多张「彼此不一致」的风格化参考帧塞进预训练 I2V 扩散模型，用隔离注意力 + 高频补偿 + 光流引导三件套，在完全无需训练的条件下解决了单参考帧方法的风格传播误差，做出风格细节丰富又时序连贯的视频风格化。

@@ -14,13 +14,17 @@ tags:
   - "predictive coding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Consolidation of Top-Down Modulations Achieves Sparsely Supervised Continual Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14125](https://arxiv.org/abs/2505.14125)  
 **代码**: [有](https://arxiv.org/abs/2505.14125)（见论文链接）  
 **领域**: 物理/科学计算  
-**关键词**: 持续学习, 对比学习, top-down modulation, 灾难性遗忘, sparse supervision, predictive coding
+**关键词**: 持续学习, 对比学习, top-down modulation, 灾难性遗忘, sparse supervision, predictive coding  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/](https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/)  
 
 ## 一句话总结
 提出 Task-Modulated Contrastive Learning (TMCL)，受大脑新皮层自顶向下调制启发，在持续学习中通过 affine modulation 集成稀疏标签信息（仅需 1% 标签），再利用对比学习将调制信息固化到前馈权重中，在 class-incremental 和迁移学习上超越无监督和有监督基线。

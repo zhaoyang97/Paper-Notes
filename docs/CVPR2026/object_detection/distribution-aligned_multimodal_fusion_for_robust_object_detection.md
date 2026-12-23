@@ -13,6 +13,9 @@ tags:
   - "高斯混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Aligned Multimodal Fusion for Robust Object Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 目标检测 / 多模态融合  
 **关键词**: RGB-红外检测, 分布对齐, 跨退化泛化, 参数高效融合, 高斯混合模型  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/](https://papernotes.org/CVPR2026/object_detection/distribution-aligned_multimodal_fusion_for_robust_object_detection/)  
 
 ## 一句话总结
 针对 RGB-红外多模态检测在「未见过的退化场景」上泛化差的问题，本文冻结预训练检测器、只训练一个轻量融合模块，并用红外互补信息把融合特征显式拉回到「预训练检测器表现最好的正常特征分布 $P_\text{normal}$」上，而不是去适配训练时见过的退化分布，从而在三个基准上达到 SOTA 且训练快 4 倍。

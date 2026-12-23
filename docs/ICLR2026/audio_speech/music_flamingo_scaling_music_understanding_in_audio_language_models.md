@@ -14,6 +14,9 @@ tags:
   - "MF-Think"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Music Flamingo: Scaling Music Understanding in Audio Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码 / 项目主页**: [https://research.nvidia.com/labs/adlr/MF/](https://research.nvidia.com/labs/adlr/MF/)  
 **领域**: 音频语言模型 / 音乐理解 / 多模态  
 **关键词**: Large Audio-Language Model, Music Understanding, Chain-of-Thought, GRPO, MF-Skills, MF-Think  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/](https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/)  
 
 ## 一句话总结
 通过构建 500 万级别的多文化、全曲长、分层标注音乐数据集（MF-Skills + MF-Think），并在增强版 Audio Flamingo 3 骨干上叠加「SFT → CoT 冷启动 → GRPO 强化学习」的训练配方，Music Flamingo 让音频语言模型从"识别表层属性"跃升到"像训练有素的音乐家一样进行分层、理论感知的音乐推理"，在 12+ 音乐理解与推理基准上刷新 SOTA。

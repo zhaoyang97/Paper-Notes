@@ -13,13 +13,17 @@ tags:
   - "VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Information Flow in Multimodal Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18620](https://arxiv.org/abs/2411.18620)  
 **代码**: [https://github.com/FightingFighting/cross-modal-information-flow-in-MLLM](https://github.com/FightingFighting/cross-modal-information-flow-in-MLLM)  
 **领域**: 多模态VLM  
-**关键词**: 多模态信息流、注意力机制可解释性、跨模态融合、LLaVA、VQA
+**关键词**: 多模态信息流、注意力机制可解释性、跨模态融合、LLaVA、VQA  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/cross-modal_information_flow_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 通过"attention knockout"方法系统性地追踪 MLLM 中视觉和语言信息的流动路径，发现视觉信息分两阶段（先全局后局部）融入语言表征，最终在中间层由问题位置传播到最后位置生成答案。

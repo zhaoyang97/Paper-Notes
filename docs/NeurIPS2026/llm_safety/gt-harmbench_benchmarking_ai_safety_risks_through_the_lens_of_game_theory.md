@@ -13,6 +13,9 @@ tags:
   - "评测有效性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory
 
 **会议**: NeurIPS2026（任务队列标签，不代表已核验录用）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/causalNLP/gt-harmbench](https://github.com/causalNLP/gt-harmbench)  
 **领域**: 安全  
 **关键词**: 战略协调、社会福利、博弈结构、制度干预、评测有效性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/](https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/)  
 
 ## 一句话总结
 

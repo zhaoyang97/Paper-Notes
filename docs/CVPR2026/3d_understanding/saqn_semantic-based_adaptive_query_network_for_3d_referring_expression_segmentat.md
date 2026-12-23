@@ -13,13 +13,17 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAQN: Semantic-based Adaptive Query Network for 3D Referring Expression Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SAQN_Semantic-based_Adaptive_Query_Network_for_3D_Referring_Expression_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D指代分割, 语义级查询, 自适应查询, 点云分割, 视觉语言
+**关键词**: 3D指代分割, 语义级查询, 自适应查询, 点云分割, 视觉语言  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/](https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/)  
 
 ## 一句话总结
 SAQN 把 3D 指代分割里"按点生成查询"的做法换成"每个语义类一个可学习查询"，用极少的查询（21 类 + 10 个自适应查询，共 31 个）取代过去上百个查询，并用 Adaptive Query Fusion 模块化解"一个类查询要代表场景里所有同类物体"带来的歧义，在 ScanRefer 与 Multi3DRefer 上同时刷到 3D-RES / 3D-GRES 的 SOTA。

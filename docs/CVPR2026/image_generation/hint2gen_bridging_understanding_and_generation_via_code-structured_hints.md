@@ -13,13 +13,17 @@ tags:
   - "FLUX.1 Kontext"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hint2Gen: Bridging Understanding and Generation via Code-structured Hints
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Hint2Gen_Bridging_Understanding_and_Generation_via_Code-structured_Hints_CVPR_2026_paper.html)  
 **代码**: https://hint2gen.github.io  
 **领域**: 图像生成 / 多模态推理  
-**关键词**: 推理感知生成, 代码结构化提示, SVG/HTML, 统一模型, FLUX.1 Kontext
+**关键词**: 推理感知生成, 代码结构化提示, SVG/HTML, 统一模型, FLUX.1 Kontext  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/](https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/)  
 
 ## 一句话总结
 统一图文模型解不了走迷宫、拼七巧板这类推理任务，但 VLM/LLM 其实"会推理只是不会画"；本文把 VLM/LLM 的推理结果写成 SVG/HTML 代码、渲染成叠在图上的"提示图"，作为连接理解与生成的可执行桥梁，既能零训练地塞给现成模型涨点，也能微调出专门吃这种提示的 Hint2Gen 模型，并配套 Reason2Gen 基准（3300 样本 / 22 类 / 7 维度），在所有维度上超过 GPT-Image、Nano Banana Pro 等开闭源系统。

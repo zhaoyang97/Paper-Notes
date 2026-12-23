@@ -13,13 +13,17 @@ tags:
   - "无损压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learned Data Compression via Dual-Stream Feature Decoupling
 
 **会议**: ACL 2026  
 **arXiv**: [2604.07239](https://arxiv.org/abs/2604.07239)  
 **代码**: [https://github.com/huidong-ma/FADE](https://github.com/huidong-ma/FADE)  
 **领域**: 模型压缩 / 数据压缩  
-**关键词**: 学习型数据压缩、双流特征解耦、概率建模、并行流水线、无损压缩
+**关键词**: 学习型数据压缩、双流特征解耦、概率建模、并行流水线、无损压缩  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/](https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/)  
 
 ## 一句话总结
 本文提出FADE框架，通过双流多尺度解耦器将微观句法和宏观语义特征分离到并行浅层流中处理（取代深层串行堆叠），结合层次化门控精炼器和并发流并行流水线，在压缩率和吞吐量上同时达到SOTA。

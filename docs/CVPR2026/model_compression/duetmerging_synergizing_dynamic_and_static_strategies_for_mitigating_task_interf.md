@@ -13,13 +13,17 @@ tags:
   - "MoE 路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuetMerging: Synergizing Dynamic and Static Strategies for Mitigating Task Interference in Model Merging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DuetMerging_Synergizing_Dynamic_and_Static_Strategies_for_Mitigating_Task_Interference_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩 / 模型融合  
-**关键词**: 模型融合, 任务干扰, Tucker 分解, 神经元稀疏化, MoE 路由
+**关键词**: 模型融合, 任务干扰, Tucker 分解, 神经元稀疏化, MoE 路由  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/](https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/)  
 
 ## 一句话总结
 DuetMerging 把多个专家模型的任务向量堆成 3D 张量做 Tucker 分解，得到一个"共享核张量"驱动的动态专家池来抑制任务冲突，再用神经元激活引导的稀疏化从分解残差里"外科手术式"抢救任务专属知识做静态修正，两路一动一静合奏，在 8 个图像分类任务的模型融合上刷到 SOTA（ViT-B/32 归一化精度 99.2%）。

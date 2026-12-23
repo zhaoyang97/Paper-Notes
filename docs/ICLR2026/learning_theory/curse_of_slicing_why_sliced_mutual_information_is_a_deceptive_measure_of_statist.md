@@ -15,13 +15,17 @@ tags:
   - "维度诅咒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curse of Slicing: Why Sliced Mutual Information is a Deceptive Measure of Statistical Dependence
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KxeBgh1zWr](https://openreview.net/forum?id=KxeBgh1zWr)  
 **代码**: 待确认  
 **领域**: 学习理论 / 信息论 / 表示学习  
-**关键词**: 切片互信息, 互信息估计, 统计依赖度量, 冗余偏置, 维度诅咒
+**关键词**: 切片互信息, 互信息估计, 统计依赖度量, 冗余偏置, 维度诅咒  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/](https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/)  
 
 ## 一句话总结
 这篇论文系统地揭穿了"切片互信息"(Sliced Mutual Information, SMI)作为可扩展互信息替代品的可靠性：通过闭式解、反例和大量合成实验证明，SMI 会过早饱和、偏好信息冗余而非信息量、在高维下衰减到零，某些情况下甚至不如简单的相关系数，因此用它来度量统计依赖会得出系统性误导的结论。

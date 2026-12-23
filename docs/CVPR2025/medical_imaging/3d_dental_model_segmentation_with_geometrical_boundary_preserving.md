@@ -13,13 +13,17 @@ tags:
   - "Boundary Preserving"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Dental Model Segmentation with Geometrical Boundary Preserving
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.23702](https://arxiv.org/abs/2503.23702)  
 **代码**: [https://github.com/XiShuFan/CrossTooth_CVPR2025](https://github.com/XiShuFan/CrossTooth_CVPR2025)  
 **领域**: 医学图像  
-**关键词**: Dental Segmentation, Intraoral Scan, Selective Downsampling, Cross-modal Fusion, Boundary Preserving
+**关键词**: Dental Segmentation, Intraoral Scan, Selective Downsampling, Cross-modal Fusion, Boundary Preserving  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/](https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/)  
 
 ## 一句话总结
 提出 CrossTooth，通过基于曲率先验的选择性下采样（边界区域顶点密度提升 10-15%）和多视角渲染图像的跨模态边界特征融合，在 3DTeethSeg'22 公开数据集上实现 95.86% mIoU 和 82.05% boundary IoU，分别比之前 SOTA（ToothGroupNet）提升 2.3% 和 5.7%。

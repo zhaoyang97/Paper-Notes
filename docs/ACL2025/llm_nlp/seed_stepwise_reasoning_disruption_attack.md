@@ -13,13 +13,17 @@ tags:
   - "隐蔽性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepwise Reasoning Disruption Attack of LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2412.11934](https://arxiv.org/abs/2412.11934)  
 **代码**: [https://github.com/Applied-Machine-Learning-Lab/SEED-Attack](https://github.com/Applied-Machine-Learning-Lab/SEED-Attack)  
 **领域**: LLM/NLP  
-**关键词**: 对抗攻击, 推理安全, Chain-of-Thought, 步骤操纵, 隐蔽性
+**关键词**: 对抗攻击, 推理安全, Chain-of-Thought, 步骤操纵, 隐蔽性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/](https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/)  
 
 ## 一句话总结
 提出 SEED（Stepwise rEasoning Error Disruption）攻击方法，通过在 LLM 的推理链前几步中巧妙注入细微错误（如微调计算数字），让模型在后续推理中自然传播错误得出错误答案，兼容零样本/少样本设置，GPT-4o 检测率低至 0.8%，揭示了 LLM 逐步推理过程的严重安全漏洞。

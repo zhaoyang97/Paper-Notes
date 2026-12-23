@@ -13,13 +13,17 @@ tags:
   - "无训练记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMindRAG: Low-Cost LLM-Guided Knowledge Graph Traversal for Efficient RAG
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13193](https://arxiv.org/abs/2510.13193)  
 **代码**: [有](https://github.com/kilgrims/ReMindRAG)  
 **领域**: 图学习 / RAG  
-**关键词**: 知识图谱, RAG, LLM引导图遍历, 记忆重放, 无训练记忆
+**关键词**: 知识图谱, RAG, LLM引导图遍历, 记忆重放, 无训练记忆  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/](https://papernotes.org/NeurIPS2025/graph_learning/remindrag_low-cost_llm-guided_knowledge_graph_traversal_for_efficient_rag/)  
 
 ## 一句话总结
 

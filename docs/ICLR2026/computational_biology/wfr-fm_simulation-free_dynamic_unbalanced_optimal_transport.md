@@ -13,13 +13,17 @@ tags:
   - "生灭动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=wfr-fm)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/QiangweiPeng/WFR-FM (有)  
 **领域**: 计算生物学 / 最优传输 / Flow Matching  
-**关键词**: Wasserstein–Fisher–Rao、不平衡最优传输、Flow Matching、单细胞轨迹推断、生灭动力学
+**关键词**: Wasserstein–Fisher–Rao、不平衡最优传输、Flow Matching、单细胞轨迹推断、生灭动力学  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/](https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/)  
 
 ## 一句话总结
 WFR-FM 把 flow matching 扩展到「质量不守恒」的动态不平衡最优传输：在 Wasserstein–Fisher–Rao（WFR）几何下，同时回归一个位移速度场和一个标量生长率函数，用解析的 Dirac-to-Dirac 测地线构造条件路径，从而**无需 ODE 仿真**就能恢复带细胞增殖/凋亡的单细胞动力学，在轨迹推断的精度、稳定性和效率上全面超过现有 ODE/FM 基线。

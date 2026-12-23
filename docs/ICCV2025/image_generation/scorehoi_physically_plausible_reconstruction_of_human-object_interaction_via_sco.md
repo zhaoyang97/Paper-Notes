@@ -13,13 +13,17 @@ tags:
   - "接触预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScoreHOI: Physically Plausible Reconstruction of Human-Object Interaction via Score-Guided Diffusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.07920](https://arxiv.org/abs/2509.07920)  
 **代码**: [https://github.com/RammusLeo/ScoreHOI.git](https://github.com/RammusLeo/ScoreHOI.git)  
 **领域**: 图像生成  
-**关键词**: 人物交互重建, 扩散模型, score-guided sampling, 物理约束, 接触预测
+**关键词**: 人物交互重建, 扩散模型, score-guided sampling, 物理约束, 接触预测  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/](https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/)  
 
 ## 一句话总结
 ScoreHOI 利用 score-based 扩散模型作为优化器，结合 DDIM 逆向-正向采样与物理约束（接触、穿透、地面接触）引导去噪过程，并通过接触驱动的迭代细化策略，从单目图像实现物理合理的人体-物体交互三维重建，在 BEHAVE 上接触 F-Score 提升 9%。

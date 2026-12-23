@@ -13,13 +13,17 @@ tags:
   - "长程一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Walking in the Implicit: Interactive World Exploration via Neural Scene Representation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30045](https://arxiv.org/abs/2606.30045)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: 世界模型, 相机可控探索, 神经隐式场景, 潜空间扩散, 长程一致性
+**关键词**: 世界模型, 相机可控探索, 神经隐式场景, 潜空间扩散, 长程一致性  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/](https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/)  
 
 ## 一句话总结
 NeuWorld 把交互式世界探索的"rollout 状态"从会不断增长的视频帧潜变量，换成一组定长、可渲染、局部锚定的神经隐式场景（NIS）token，让扩散模型只在这个紧凑状态空间里做转移、再用冻结解码器按查询相机位姿渲染观测，从而在完全从零训练、不借助任何预训练视频大模型的前提下，取得优异的长程位姿一致性、回访一致性与推理效率。

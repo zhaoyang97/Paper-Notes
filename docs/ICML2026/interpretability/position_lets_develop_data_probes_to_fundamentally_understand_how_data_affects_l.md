@@ -13,13 +13,17 @@ tags:
   - "位置论文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Let's Develop Data Probes to Fundamentally Understand How Data Affects LLM Performance
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18801](https://arxiv.org/abs/2605.18801)  
 **代码**: 无（position paper，仅给出 GPT-2 + Markov 链的示例性实验）  
 **领域**: 可解释性 / LLM 数据科学 / 信息论分析  
-**关键词**: 数据探针, 典型集, 马尔可夫链, 可证伪转移, 位置论文
+**关键词**: 数据探针, 典型集, 马尔可夫链, 可证伪转移, 位置论文  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/](https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/)  
 
 ## 一句话总结
 作者主张：与其继续用大规模真实语料反复试错，不如设计一类"数据探针"——从**完全已知**的随机过程采样出的合成序列，用它们去训练/微调 LLM 并把模型生成结果**送回已知分布**做似然分析，从而把"哪种数据让模型学会什么"这个问题从经验启发式上升为可证伪的科学命题。

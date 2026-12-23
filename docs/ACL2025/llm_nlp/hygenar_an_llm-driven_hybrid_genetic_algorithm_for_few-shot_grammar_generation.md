@@ -13,13 +13,17 @@ tags:
   - "Context-Free Grammar"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyGenar: An LLM-Driven Hybrid Genetic Algorithm for Few-Shot Grammar Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.16978](https://arxiv.org/abs/2505.16978)  
 **代码**: [https://github.com/RutaTang/HyGenar](https://github.com/RutaTang/HyGenar)  
 **领域**: LLM NLP / 语法推理  
-**关键词**: Grammar Generation, BNF, Few-Shot, Genetic Algorithm, Context-Free Grammar
+**关键词**: Grammar Generation, BNF, Few-Shot, Genetic Algorithm, Context-Free Grammar  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/](https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/)  
 
 ## 一句话总结
 构建 540 个挑战的文法生成数据集，设计 6 种评测指标，提出基于 LLM 驱动的混合遗传算法 HyGenar，显著提升 LLM 从少量示例生成 BNF 文法的能力。

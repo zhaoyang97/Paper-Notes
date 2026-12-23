@@ -13,13 +13,17 @@ tags:
   - "高效渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth-Guided Bundle Sampling for Efficient Generalizable Neural Radiance Field Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.19793](https://arxiv.org/abs/2505.19793)  
 **代码**: [https://github.com/KLMAV-CUC/GDB-NeRF](https://github.com/KLMAV-CUC/GDB-NeRF)  
 **领域**: 重建与渲染  
-**关键词**: 新视角合成, 泛化NeRF, 束采样, 深度引导, 高效渲染
+**关键词**: 新视角合成, 泛化NeRF, 束采样, 深度引导, 高效渲染  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/](https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/)  
 
 ## 一句话总结
 

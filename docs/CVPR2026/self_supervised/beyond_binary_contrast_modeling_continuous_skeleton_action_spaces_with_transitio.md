@@ -13,6 +13,9 @@ tags:
   - "置信度标定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary Contrast: Modeling Continuous Skeleton Action Spaces with Transitional Anchors
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（论文称 Code will be made publicly available）  
 **领域**: 自监督 / 骨架动作识别  
 **关键词**: 骨架动作识别, 对比学习, 过渡锚点, 流形校准, 置信度标定  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/](https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/)  
 
 ## 一句话总结
 针对自监督骨架动作识别中"二元对比"把动作切成孤立簇、边界僵硬的问题，TranCLR 在动作之间合成"过渡锚点"作为流形正则项，并用三级几何流形校准把表征空间从离散点云重塑成连续平滑流形，在 NTU/PKU-MMD 上线性评估、迁移、检索全面 SOTA，且把置信度标定误差 ECE 从 ~5.6% 砍到 0.65%。

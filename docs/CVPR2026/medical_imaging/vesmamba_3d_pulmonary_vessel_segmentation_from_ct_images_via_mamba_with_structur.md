@@ -13,13 +13,17 @@ tags:
   - "深监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VesMamba: 3D Pulmonary Vessel Segmentation from CT images via Mamba with Structural Perception and Scale-aware Filtering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_VesMamba_3D_Pulmonary_Vessel_Segmentation_from_CT_images_via_Mamba_CVPR_2026_paper.html)  
 **代码**: https://github.com/Lzpbright/VesMamba  
 **领域**: 医学图像  
-**关键词**: 3D肺血管分割, Mamba, 状态空间模型, 多尺度滤波, 深监督
+**关键词**: 3D肺血管分割, Mamba, 状态空间模型, 多尺度滤波, 深监督  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/](https://papernotes.org/CVPR2026/medical_imaging/vesmamba_3d_pulmonary_vessel_segmentation_from_ct_images_via_mamba_with_structur/)  
 
 ## 一句话总结
 VesMamba 把 Mamba 改造成能感知 3D 血管空间各向异性的分割骨干——用动态方向卷积给 Mamba 补上空间感知、用双向尺度滤波在编码器各层抑噪、再用高层 mask 约束低层解码器，在 Parse22 和自建 Lung79 上以约 1/4 的计算量超过一众 CNN / Transformer / Mamba SOTA。

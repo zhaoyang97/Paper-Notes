@@ -13,13 +13,17 @@ tags:
   - "混合专家系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equivariant Spherical Transformer for Efficient Molecular Modeling
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.23086](https://arxiv.org/abs/2505.23086)  
 **代码**: [https://github.com/anjunyi/EST](https://github.com/anjunyi/EST)  
 **领域**: 图学习  
-**关键词**: 等变神经网络, 球面傅里叶变换, 分子表征学习, 球面注意力, 混合专家系统
+**关键词**: 等变神经网络, 球面傅里叶变换, 分子表征学习, 球面注意力, 混合专家系统  
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/](https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/)  
 
 ## 一句话总结
 针对传统等变图神经网络依赖 Clebsch-Gordan 张量积卷积导致非线性表达受限与高次表征计算代价高昂的问题，本文提出 Equivariant Spherical Transformer (EST)，通过基于斐波那契晶格与分子动力学校准的均匀球面傅里叶采样将群表征投射至连续空间域，利用跨方向球面注意力与混合专家 FFN 显著提升表征能力并严格保持 SO(3) 等变性。

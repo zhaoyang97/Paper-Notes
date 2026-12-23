@@ -13,13 +13,17 @@ tags:
   - "稠密过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Programming Vision: Towards a Unified View for Thinking with Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking_with_Programming_Vision_Towards_a_Unified_View_for_Thinking_CVPR_2026_paper.html)  
 **代码**: https://github.com/ByteDance-BandAI/CodeVision  
 **领域**: 多模态VLM  
-**关键词**: 以图思考, 代码即工具, 工具调用, 强化学习, 稠密过程奖励
+**关键词**: 以图思考, 代码即工具, 工具调用, 强化学习, 稠密过程奖励  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/)  
 
 ## 一句话总结
 本文提出 CodeVision，让 MLLM 直接"写代码"作为统一工具接口去操纵图像（旋转、翻转、裁剪、增强……），并用「SFT 冷启动 + 稠密过程奖励 RL」两阶段训练，使模型在被旋转/翻转污染的图像上恢复出健壮的多轮多工具推理能力——在自建的方向变换基准上比基座模型平均提升十几个点，在多工具基准 MVToolBench 上几乎把次优模型的分数翻倍。

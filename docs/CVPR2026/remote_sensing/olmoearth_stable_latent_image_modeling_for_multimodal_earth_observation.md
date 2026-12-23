@@ -13,13 +13,17 @@ tags:
   - "稳定训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OlmoEarth: Stable Latent Image Modeling for Multimodal Earth Observation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Herzog_OlmoEarth_Stable_Latent_Image_Modeling_for_Multimodal_Earth_Observation_CVPR_2026_paper.html)  
 **代码**: https://github.com/allenai/olmoearth_pretrain  
 **领域**: 遥感 / 地球观测基础模型 / 自监督表示学习  
-**关键词**: 地球观测、基础模型、潜空间掩码建模、多模态、稳定训练
+**关键词**: 地球观测、基础模型、潜空间掩码建模、多模态、稳定训练  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/](https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/)  
 
 ## 一句话总结
 OlmoEarth 用一套专为地球观测设计的自监督配方（冻结随机投影做目标编码器的 Latent MIM Lite + 模态感知掩码 + 模态内对比损失），在潜空间里稳定地训练时空多模态基础模型，在 24 个嵌入任务里 15 个、29 个微调任务里 19 个超过其他 12 个基础模型，并落地成服务公益组织的端到端平台。

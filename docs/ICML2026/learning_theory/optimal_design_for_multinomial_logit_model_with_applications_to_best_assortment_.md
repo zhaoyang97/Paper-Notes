@@ -13,13 +13,17 @@ tags:
   - "最佳组合识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Design for Multinomial Logit Model with Applications to Best Assortment Identification
 
 **会议**: ICML2026  
 **arXiv**: [2605.25592](https://arxiv.org/abs/2605.25592)  
 **代码**: 待确认  
 **领域**: others（多项式逻辑斯蒂 bandits / 实验设计 / 纯探索）  
-**关键词**: MNL bandits, G-optimal design, Frank-Wolfe, 混合整数规划, 最佳组合识别
+**关键词**: MNL bandits, G-optimal design, Frank-Wolfe, 混合整数规划, 最佳组合识别  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
 
 ## 一句话总结
 在多项式逻辑斯蒂（MNL）bandit 的组合动作空间里首次给出**计算可行**的 G-optimal 实验设计——把 Frank–Wolfe 线性最大化谱写成 0–1 MILP 或多项式时间 Schur 补松弛——并据此造出第一个面向"线性效用 + 非均匀收益"的最佳组合识别算法，样本复杂度 $\tilde{\mathcal{O}}(d\log N / \Delta^2)$。

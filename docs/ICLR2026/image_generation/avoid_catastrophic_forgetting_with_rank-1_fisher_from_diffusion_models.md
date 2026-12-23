@@ -13,13 +13,17 @@ tags:
   - "类增量生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avoid Catastrophic Forgetting with Rank-1 Fisher from Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zCZcbRsc4g](https://openreview.net/forum?id=zCZcbRsc4g)  
 **代码**: https://github.com/Teachable-AI-Lab/iclr2026-rank1-fisher  
 **领域**: 扩散模型 / 持续学习  
-**关键词**: 灾难性遗忘, 弹性权重巩固, Fisher信息矩阵, 扩散模型, 类增量生成
+**关键词**: 灾难性遗忘, 弹性权重巩固, Fisher信息矩阵, 扩散模型, 类增量生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/)  
 
 ## 一句话总结
 本文发现扩散模型在低信噪比时间步上的逐样本梯度近似共线，导致经验 Fisher 信息矩阵实质上是 rank-1 的，于是提出一个和对角近似一样廉价、却能抓住主曲率方向的 rank-1 EWC 惩罚，再配合生成蒸馏，在类增量图像生成任务上几乎消除了遗忘。

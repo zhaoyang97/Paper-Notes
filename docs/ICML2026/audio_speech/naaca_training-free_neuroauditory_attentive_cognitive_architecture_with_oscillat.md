@@ -12,13 +12,17 @@ tags:
   - "ALM 长音频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAACA: Training-Free NeuroAuditory Attentive Cognitive Architecture with Oscillatory Working Memory for Salience-Driven Attention Gating
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13651](https://arxiv.org/abs/2605.13651)  
 **代码**: https://github.com/zjyuan1208/NAACA-Oscillatory-Working-Memory (有)  
 **领域**: 音频语言模型 / 神经启发架构 / 注意力分配  
-**关键词**: 听觉显著性、振荡工作记忆、训练无关门控、ALM 长音频理解
+**关键词**: 听觉显著性、振荡工作记忆、训练无关门控、ALM 长音频理解  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/](https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/)  
 
 ## 一句话总结
 用一套受皮层振荡启发的二维波动场（OWM）做实时显著性检测，给 Audio Language Model 在长音频上当一个"训练无关的注意力门"，只把真正显著的窗口送进 ALM，从而在 XD-Violence 上把 AP 从 53.5% 拉到 70.6%，同时减少约 40% 的 ALM 调用。

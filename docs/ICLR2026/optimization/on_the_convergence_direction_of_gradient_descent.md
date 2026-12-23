@@ -13,13 +13,17 @@ tags:
   - "梯度猜想"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence Direction of Gradient Descent
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3U6wH7uAPZ](https://openreview.net/forum?id=3U6wH7uAPZ)  
 **代码**: 待确认  
 **领域**: 优化理论 / 梯度下降动力学  
-**关键词**: 梯度下降, 收敛方向, Edge of Stability, sharpness, 梯度猜想
+**关键词**: 梯度下降, 收敛方向, Edge of Stability, sharpness, 梯度猜想  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/](https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/)  
 
 ## 一句话总结
 本文证明：当梯度下降（GD）收敛到一个局部强凸极小点时，它的轨迹并不是朝任意方向逼近，而是要么**对齐到一个固定方向**（小学习率），要么**沿一条直线来回振荡收敛**（大学习率），分界线恰好是 $\eta = 2/(\lambda_1+\lambda_n)$；这个离散版"梯度猜想"还顺带为 Edge of Stability 里 sharpness 的振荡现象给出了一个解释。

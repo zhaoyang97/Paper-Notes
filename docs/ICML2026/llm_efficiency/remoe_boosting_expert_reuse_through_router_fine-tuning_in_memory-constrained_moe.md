@@ -13,13 +13,17 @@ tags:
   - "缓存命中"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMoE: Boosting Expert Reuse through Router Fine-Tuning in Memory-Constrained MoE LLM Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27081](https://arxiv.org/abs/2605.27081)  
 **代码**: https://github.com/BUAA-OSCAR/ReMoE (有)  
 **领域**: LLM效率 / MoE 推理 / 边端部署  
-**关键词**: 细粒度 MoE、专家卸载、时序局部性、Router 微调、缓存命中
+**关键词**: 细粒度 MoE、专家卸载、时序局部性、Router 微调、缓存命中  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/](https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/)  
 
 ## 一句话总结
 ReMoE 冻结所有非 router 参数、仅微调 gate，用一个"时序局部性正则 + Trust-KL 语义锚"的复合损失把 router 出来的路由轨迹整形得更"缓存友好"，在不改架构、不加运行时开销的前提下把相邻 token 的专家重用率提升约 26%，并在 Jetson Orin NX 上把 TPOT 降低 43.6–49.8%（解码加速 1.77–1.99×）。

@@ -13,13 +13,17 @@ tags:
   - "免训练防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Lag, RAG: Training-Free Adversarial Detection Using RAG
 
 **会议**: ICML 2025 (VecDB Workshop)  
 **arXiv**: [2504.04858](https://arxiv.org/abs/2504.04858)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 对抗样本检测, 对抗补丁攻击, 视觉RAG, VLM推理, 免训练防御
+**关键词**: 对抗样本检测, 对抗补丁攻击, 视觉RAG, VLM推理, 免训练防御  
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/](https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/)  
 
 ## 一句话总结
 本文提出 VRAG 框架，通过构建对抗补丁数据库 + 视觉检索增强生成（VRAG）+ VLM 推理的免训练 pipeline，实现对多种对抗补丁攻击的高效检测，Gemini-2.0 达到 98% 准确率，开源模型 UI-TARS-72B-DPO 达 95%。

@@ -13,13 +13,17 @@ tags:
   - "科研复现性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dude: A Dual-Detection Multi-Agent System for Paper-Code Discrepancy Detection
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1017/)  
 **代码**: [https://github.com/VinnyLiu0817/Dude](https://github.com/VinnyLiu0817/Dude)  
 **领域**: 代码智能  
-**关键词**: 论文代码不一致检测, 大语言模型多智能体, 粒度对齐协商, 显著性过滤, 科研复现性
+**关键词**: 论文代码不一致检测, 大语言模型多智能体, 粒度对齐协商, 显著性过滤, 科研复现性  
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/](https://papernotes.org/EMNLP2026/code_intelligence/dude_a_dual_detection_multi_agent_system_for_paper_code_discrepancy_detection/)  
 
 ## 一句话总结
 针对单智能体 LLM 因上下文窗口受限与单向检测导致论文-代码不一致检出率低（仅 46%~58%）的问题，提出首个双向检测多智能体系统 Dude，通过粒度对齐协商机制消除自然语言与代码粒度不对称引起的过度解读，并结合两阶段显著性过滤抑制琐碎代码的过度汇报，在 SciCoQA 上将 F1 分数提升高达 18.7%。

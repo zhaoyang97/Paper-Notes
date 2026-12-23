@@ -13,13 +13,17 @@ tags:
   - "层次化指令数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holmes-VAU: Towards Long-term Video Anomaly Understanding at Any Granularity
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06171](https://arxiv.org/abs/2412.06171)  
 **代码**: [https://github.com/pipixin321/HolmesVAU](https://github.com/pipixin321/HolmesVAU)  
 **领域**: 图像分割  
-**关键词**: 视频异常理解, 多粒度标注, 异常聚焦采样, 多模态大语言模型, 层次化指令数据
+**关键词**: 视频异常理解, 多粒度标注, 异常聚焦采样, 多模态大语言模型, 层次化指令数据  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/](https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/)  
 
 ## 一句话总结
 

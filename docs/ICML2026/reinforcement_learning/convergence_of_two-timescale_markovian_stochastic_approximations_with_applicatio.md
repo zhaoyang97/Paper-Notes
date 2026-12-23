@@ -13,13 +13,17 @@ tags:
   - "TDC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of Two-Timescale Markovian Stochastic Approximations with Applications in Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31172](https://arxiv.org/abs/2605.31172)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 两时间尺度, 随机逼近, ODE 方法, Markov 噪声, TDC
+**关键词**: 两时间尺度, 随机逼近, ODE 方法, Markov 噪声, TDC  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/](https://papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/)  
 
 ## 一句话总结
 本文首次在 Markov 噪声且不依赖任何投影算子的条件下，建立了一般两时间尺度随机逼近 (SA) 的稳定性与几乎必然收敛性，并据此给出离策略线性函数逼近下 TDC($\lambda$) 算法的首个几乎必然收敛结果。

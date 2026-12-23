@@ -13,13 +13,17 @@ tags:
   - "帧检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoLLaMB: Long Streaming Video Understanding with Recurrent Memory Bridges
 
 **会议**: ICCV 2025  
 **arXiv**: [2409.01071](https://arxiv.org/abs/2409.01071)  
 **代码**: [https://github.com/bigai-nlco/VideoLLaMB](https://github.com/bigai-nlco/VideoLLaMB)  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 循环记忆, 流式视频, 视频语言模型, 帧检索
+**关键词**: 长视频理解, 循环记忆, 流式视频, 视频语言模型, 帧检索  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/](https://papernotes.org/ICCV2025/video_understanding/videollamb_long_streaming_video_understanding_with_recurrent_memory_bridges/)  
 
 ## 一句话总结
 

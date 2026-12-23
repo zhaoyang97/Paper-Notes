@@ -13,6 +13,9 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zqy0126/OTQMS](https://github.com/zqy0126/OTQMS)  
 **领域**: 迁移学习 / 多源迁移学习 / 高维统计  
 **关键词**: 多源迁移学习, 最优迁移量, K-L散度, Fisher信息矩阵, 数据效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/](https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/)  
 
 ## 一句话总结
 提出基于K-L散度和高维统计分析的理论框架，用于确定多源迁移学习中每个源任务的最优样本迁移数量，避免"用所有源数据"带来的负迁移问题，在DomainNet和Office-Home上超过SOTA 1.0-1.5%的同时减少47.85%的样本使用量和35.19%的训练时间。

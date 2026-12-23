@@ -13,13 +13,17 @@ tags:
   - "缺失模式泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: One-to-One Channel-Head Binding for Multivariate Time-Series Imputation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.21043](https://arxiv.org/abs/2602.21043)  
 **代码**: [GitHub](https://github.com/Oppenheimerdinger/T1)  
 **领域**: 时间序列/缺失值填充  
-**关键词**: 时序填充, CNN-Transformer混合, 通道-头绑定, 选择性信息传递, 缺失模式泛化
+**关键词**: 时序填充, CNN-Transformer混合, 通道-头绑定, 选择性信息传递, 缺失模式泛化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/](https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/)  
 
 ## 一句话总结
 

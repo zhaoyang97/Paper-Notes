@@ -13,6 +13,9 @@ tags:
   - "分层分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Residual Injection for Full-Spectrum Forensic Signal Perception in Multimodal Large Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/KQL11/Deep-VRM  
 **领域**: 多模态VLM / AIGC检测  
 **关键词**: AI生成图像检测, 多模态大模型, 残差注入, 灾难性遗忘, 分层分析  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/](https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/)  
 
 ## 一句话总结
 本文发现：把 MLLM 直接微调去学生成器留下的低级伪影，会破坏它早期形成的语义表征（灾难性遗忘）；于是提出 Deep-VRM——冻结早中层保住语义，只在 LLM 深层用一条 LoRA 旁路把伪影特征"残差注入"进去，让同一个 MLLM 不依赖任何外部专家检测器就拿下大多数 AIGI 基准的 SOTA。

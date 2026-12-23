@@ -13,13 +13,17 @@ tags:
   - "提示鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Persona, Many Cues, Different Results: How Sociodemographic Cues Impact LLM Personalization
 
 **会议**: ACL 2026  
 **arXiv**: [2601.18572](https://arxiv.org/abs/2601.18572)  
 **代码**: [GitHub](https://github.com/frawee/persona_cues)  
 **领域**: LLM公平性 / 个性化  
-**关键词**: 人物画像提示, 社会人口统计线索, LLM个性化偏差, 外部效度, 提示鲁棒性
+**关键词**: 人物画像提示, 社会人口统计线索, LLM个性化偏差, 外部效度, 提示鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/](https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/)  
 
 ## 一句话总结
 

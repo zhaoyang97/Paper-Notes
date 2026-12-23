@@ -12,13 +12,17 @@ tags:
   - "细粒度分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Interpretability for Visual Prompt Tuning with Cross-layer Concepts
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.06084](https://arxiv.org/abs/2503.06084)  
 **代码**: [github.com/ThomasWangY/IVPT](https://github.com/ThomasWangY/IVPT)  
 **领域**: 可解释性  
-**关键词**: Visual Prompt Tuning, 可解释性, 概念原型, 跨层融合, 细粒度分类
+**关键词**: Visual Prompt Tuning, 可解释性, 概念原型, 跨层融合, 细粒度分类  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/](https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/)  
 
 ## 一句话总结
 提出IVPT（Interpretable Visual Prompt Tuning），通过跨层类别无关概念原型将抽象visual prompt关联到人类可理解的语义区域，在保持参数高效微调优势的同时，首次实现了visual prompt的可解释性，在CUB-200等细粒度分类基准上同时提升解释一致性（+8.4%）和准确率。

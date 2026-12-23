@@ -13,13 +13,17 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.13333](https://arxiv.org/abs/2508.13333)  
 **代码**: [GitHub](https://github.com/Challenger-XJTU/HiFo-Prompt)  
 **领域**: 模型压缩  
-**关键词**: 自动启发式设计, LLM+进化计算, 知识管理, 探索-利用平衡, 组合优化
+**关键词**: 自动启发式设计, LLM+进化计算, 知识管理, 探索-利用平衡, 组合优化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/](https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/)  
 
 ## 一句话总结
 提出 HiFo-Prompt 框架，通过 Hindsight（回顾式知识池）和 Foresight（前瞻式进化导航器）两个协同模块提升 LLM 驱动的自动启发式设计（AHD），在 TSP 和 FSSP 等任务上显著超越现有方法。

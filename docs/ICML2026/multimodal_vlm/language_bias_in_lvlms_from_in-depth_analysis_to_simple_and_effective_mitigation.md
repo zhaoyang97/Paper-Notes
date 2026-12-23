@@ -13,13 +13,17 @@ tags:
   - "训练即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LBR/LBP: Language Bias in LVLMs — From In-Depth Analysis to Simple and Effective Mitigation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25036](https://arxiv.org/abs/2605.25036)  
 **代码**: https://github.com/lab-klc/LVLM-Language-Bias  
 **领域**: 多模态VLM / 训练目标 / 幻觉缓解  
-**关键词**: 语言偏置, VIT, DPO, 模态错位, 训练即插即用
+**关键词**: 语言偏置, VIT, DPO, 模态错位, 训练即插即用  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/](https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/)  
 
 ## 一句话总结
 本文系统量化 LVLM 训练中的语言偏置——发现 VIT 和 DPO 两个阶段都让 text-only likelihood $\pi(y|x)$ 涨得几乎不输 multimodal likelihood $\pi(y|x,v)$，证明 LVLM 在系统性低估视觉输入；提出 Language Bias Regularization（VIT 阶段用 $|\mathcal{B}|$ 把语言路径钉回参考水平）和 Language Bias Penalty（DPO 阶段用 sigmoid 惩罚主动把已有偏置往负压），不加任何数据/辅助模型就显著提升 10+ benchmark 性能并降幻觉。

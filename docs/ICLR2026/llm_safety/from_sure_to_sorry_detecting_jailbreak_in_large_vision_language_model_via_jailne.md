@@ -13,6 +13,9 @@ tags:
   - "泛化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From "Sure" to "Sorry": Detecting Jailbreak in Large Vision Language Model via JailNeurons
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 多模态大模型越狱检测  
 **关键词**: 越狱检测, LVLM 安全, JailNeurons, 神经元定位, 泛化检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/](https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/)  
 
 ## 一句话总结
 JDJN 把 LVLM 越狱检测落到"神经元级"——用因果消融在每层定位出一小撮专门被越狱输入激活的 **JailNeurons**，再跨层聚合它们的激活训练一个轻量 SVM，从而以近乎零误报、超低延迟实现对未见攻击类型的强泛化检测。

@@ -13,13 +13,17 @@ tags:
   - "partial detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09996](https://arxiv.org/abs/2506.09996)  
 **代码**: [Project](https://liesy.github.io/SCM)  
 **领域**: LLM对齐  
-**关键词**: streaming moderation, harmful content detection, early stopping, token-level annotation, partial detection
+**关键词**: streaming moderation, harmful content detection, early stopping, token-level annotation, partial detection  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/](https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/)  
 
 ## 一句话总结
 提出 Streaming Content Monitor (SCM)——首个原生支持部分检测的流式有害内容监控器，通过 FineHarm 数据集（29K 样本含 token 级标注）和层次一致性感知学习，平均仅需看到 18% 的 response tokens 即可达到 0.95+ macro F1，实现对 LLM 有害输出的实时早停。

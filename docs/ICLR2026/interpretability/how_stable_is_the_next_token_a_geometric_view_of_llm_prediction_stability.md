@@ -13,6 +13,9 @@ tags:
   - "提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Stable is the Next Token? A Geometric View of LLM Prediction Stability
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / LLM 预测鲁棒性  
 **关键词**: 预测稳定性, 输出嵌入几何, Jacobian, 上下文鲁棒性, 提示工程  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/](https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/)  
 
 ## 一句话总结
 本文提出 **Token Constraint Bound（δTCB）**——一个量化「LLM 内部隐状态 $h$ 在被扰动多少之后下一个 token 的预测才会显著改变」的几何指标，并证明它由输出嵌入空间相对当前预测分布的「概率加权离散度」决定，从而揭示困惑度/准确率看不见的局部预测鲁棒性。

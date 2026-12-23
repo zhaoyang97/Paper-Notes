@@ -13,6 +13,9 @@ tags:
   - "Sinkhorn"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastRef: Fast Prototype Refinement for Few-shot Industrial Anomaly Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/liyufei25/FastRef （论文承诺开源）  
 **领域**: 目标检测 / 工业异常检测  
 **关键词**: 工业异常检测, 少样本, 原型精炼, 最优传输, Sinkhorn  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/)  
 
 ## 一句话总结
 FastRef 把"用 query 特征精炼正常原型"写成一个**特征迁移 + 异常抑制**的嵌套优化问题，在推理时用闭式更新的 transform matrix 把 query 信息搬进原型、再用 Sinkhorn 最优传输把混进来的异常抑制掉，作为即插即用模块挂到 PatchCore / WinCLIP / AnomalyDINO 上，在 1/2/4-shot 下一致提升检测与定位 AUROC，且满足实时要求。

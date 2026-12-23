@@ -14,6 +14,9 @@ tags:
   - "马尔可夫采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Time Analysis of Actor-Critic Methods with Deep Neural Network Approximation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement_learning / 强化学习理论  
 **关键词**: Actor-Critic, 有限时间分析, 深度神经网络逼近, 单时间尺度, 时间平均奖励, 马尔可夫采样  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/](https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/)  
 
 ## 一句话总结
 本文给出了**首个**在连续状态-动作空间、时间平均奖励设置下、对**单时间尺度神经 Actor-Critic** 算法的有限时间收敛分析，证明奖励/critic/actor 三类误差以 $\tilde{O}(T^{-1/2})$ 速率收敛到驻点，且收敛速率**不依赖网络宽度 $m$ 发散**。

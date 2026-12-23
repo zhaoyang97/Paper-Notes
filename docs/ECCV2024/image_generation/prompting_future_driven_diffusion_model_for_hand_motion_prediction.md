@@ -13,12 +13,16 @@ tags:
   - "未来驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompting Future Driven Diffusion Model for Hand Motion Prediction
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型 / 手部运动预测  
-**关键词**: 手部运动预测, 扩散模型, 提示学习, 第一人称/第三人称, 未来驱动
+**关键词**: 手部运动预测, 扩散模型, 提示学习, 第一人称/第三人称, 未来驱动  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)  
 
 ## 一句话总结
 本文提出PromptFDDM，一个基于prompt的未来驱动扩散模型用于手部运动预测，通过空间-时间提取网络(STEN)结合Ground Truth提取网络(GTEN)和参考数据生成网络(RDGN)的引导机制，以及交互式prompt增强，在第一和第三人称视角的手部运动预测中达到SOTA。

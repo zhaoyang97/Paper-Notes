@@ -13,13 +13,17 @@ tags:
   - "causal ordering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.12650](https://arxiv.org/abs/2508.12650)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: causal discovery, neural operator, score matching, Hessian diagonal, causal ordering
+**关键词**: causal discovery, neural operator, score matching, Hessian diagonal, causal ordering  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/](https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/)  
 
 ## 一句话总结
 提出 SciNO（Score-informed Neural Operator），一种在光滑函数空间中设计的概率生成模型，稳定近似 log-密度 Hessian 对角以提升排序式因果发现，合成图上 order divergence 降低 42.7%，真实数据降低 31.5%。

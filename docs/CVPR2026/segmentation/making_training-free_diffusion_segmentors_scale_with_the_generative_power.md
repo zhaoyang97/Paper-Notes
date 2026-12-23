@@ -14,13 +14,17 @@ tags:
   - "生成能力扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Training-Free Diffusion Segmentors Scale with the Generative Power
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.06178](https://arxiv.org/abs/2603.06178)  
 **代码**: [有](https://github.com/MengBenyuan/GoCA)  
 **领域**: 语义分割  
-**关键词**: 扩散模型、无训练分割、交叉注意力、自动聚合、逐像素重缩放、生成能力扩展
+**关键词**: 扩散模型、无训练分割、交叉注意力、自动聚合、逐像素重缩放、生成能力扩展  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/](https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/)  
 
 ## 一句话总结
 

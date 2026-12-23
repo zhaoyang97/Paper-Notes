@@ -13,13 +13,17 @@ tags:
   - "层次化条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegTune: Structured and Fine-Grained Control for Song Generation
 
 **会议**: ACL 2026 Best Paper Oral  
 **arXiv**: [2606.02638](https://arxiv.org/abs/2606.02638)  
 **代码**: 待确认  
 **领域**: 音频语音  
-**关键词**: 歌曲生成, 分段控制, 扩散Transformer, 时长预测, 层次化条件
+**关键词**: 歌曲生成, 分段控制, 扩散Transformer, 时长预测, 层次化条件  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/](https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/)  
 
 ## 一句话总结
 提出 SegTune，一种基于 Diffusion Transformer 的歌曲生成框架，通过层次化文本条件（全局 + 分段级提示）和 LLM 时长预测器实现对歌曲结构和音乐属性的细粒度时序控制。

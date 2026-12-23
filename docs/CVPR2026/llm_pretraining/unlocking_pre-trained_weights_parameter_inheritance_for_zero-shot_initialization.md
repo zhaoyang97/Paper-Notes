@@ -13,13 +13,17 @@ tags:
   - "ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Pre-trained Weights: Parameter Inheritance for Zero-Shot Initialization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Unlocking_Pre-trained_Weights_Parameter_Inheritance_for_Zero-Shot_Initialization_CVPR_2026_paper.html)  
 **代码**: https://github.com/mathieuxu/PITH-ParameterInheriTance-HyperNetwork  
 **领域**: 模型初始化 / 超网络 / 参数生成  
-**关键词**: 图超网络, 参数继承, 零样本初始化, 参数投影, ViT
+**关键词**: 图超网络, 参数继承, 零样本初始化, 参数投影, ViT  
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/](https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/)  
 
 ## 一句话总结
 PITH 用图超网络给目标网络动态生成「投影矩阵」，把预训练大模型的内部权重直接投影到任意尺寸的目标 ViT 上完成初始化，使得初始化后的网络无需任何训练就能直接用——在 ImageNet-1K 上 ViT-Base 零样本精度 53.35%，比上一代 SOTA（TAL）高 6.54%。

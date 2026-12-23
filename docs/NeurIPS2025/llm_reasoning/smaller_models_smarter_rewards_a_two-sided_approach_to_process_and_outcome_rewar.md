@@ -13,13 +13,17 @@ tags:
   - "小模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smaller Models, Smarter Rewards: A Two-Sided Approach to Process and Outcome Rewards
 
 **会议**: NeurIPS 2025 (Workshop: Foundations of Reasoning in Language Models)  
 **arXiv**: [2510.23083](https://arxiv.org/abs/2510.23083)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 奖励模型, 过程奖励, 结果奖励, 代码生成, 小模型
+**关键词**: 奖励模型, 过程奖励, 结果奖励, 代码生成, 小模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/](https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/)  
 
 ## 一句话总结
 将 Phi-4 系列小模型（3.8B/14B）的最后一层替换为回归头并微调，使其同时具备 ORM（结果奖励）和 PRM（过程奖励）能力，在代码生成任务上通过选择最优 rollout 实现 20%+ 的 pass@k 提升。

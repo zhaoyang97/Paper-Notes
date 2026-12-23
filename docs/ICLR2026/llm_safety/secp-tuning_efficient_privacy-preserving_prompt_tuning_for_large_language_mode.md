@@ -13,6 +13,9 @@ tags:
   - "随机特征注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SecP-Tuning: Efficient Privacy-Preserving Prompt Tuning for Large Language Models via MPC
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: AI安全  
 **关键词**: 隐私保护, 安全多方计算, 提示调优, 前向调优, 随机特征注意力  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/](https://papernotes.org/ICLR2026/llm_safety/secp-tuning_efficient_privacy-preserving_prompt_tuning_for_large_language_mode/)  
 
 ## 一句话总结
 

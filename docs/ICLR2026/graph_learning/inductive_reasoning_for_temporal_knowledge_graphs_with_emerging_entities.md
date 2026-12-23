@@ -14,12 +14,16 @@ tags:
   - "模式迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inductive Reasoning for Temporal Knowledge Graphs with Emerging Entities
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/zhaodazhuang2333/TransFIR](https://github.com/zhaodazhuang2333/TransFIR)  
 **领域**: 图学习 / 时序知识图谱推理  
 **关键词**: 时序知识图谱, 归纳推理, 新增实体, 向量量化码本, 表征坍缩, 模式迁移  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/](https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/)  
 
 ## 一句话总结
 针对时序知识图谱里「没有任何历史交互」的新增实体，TransFIR 用一个 BERT 文本嵌入 + 可学习 VQ 码本把实体归入语义簇，再把语义相似的已知实体的交互链模式迁移过去，从而避免表征坍缩，在四个基准上 MRR 平均提升 28.6%。

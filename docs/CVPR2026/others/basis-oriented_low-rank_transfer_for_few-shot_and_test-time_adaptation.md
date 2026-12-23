@@ -12,13 +12,17 @@ tags:
   - "测试时自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Basis-Oriented Low-rank Transfer for Few-Shot and Test-Time Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Basis-Oriented_Low-rank_Transfer_for_Few-Shot_and_Test-Time_Adaptation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 迁移学习 / 参数高效微调  
-**关键词**: 低秩迁移, 任务向量, 谱基底, 少样本, 测试时自适应
+**关键词**: 低秩迁移, 任务向量, 谱基底, 少样本, 测试时自适应  
+**网页版**: [https://papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/](https://papernotes.org/CVPR2026/others/basis-oriented_low-rank_transfer_for_few-shot_and_test-time_adaptation/)  
 
 ## 一句话总结
 BOLT 把一批已经微调好的源模型的"任务向量"做逐层 SVD 并正交化，得到一组共享的正交谱基底；面对全新任务时冻结这组基底，只训练每层极少的对角系数（约 8k 参数），从而在不做任何元训练的前提下，给少样本、OOD 和无标签测试时自适应提供一个强初始化与参数高效微调路径。

@@ -13,13 +13,17 @@ tags:
   - "谱图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sheaves Reloaded: A Directional Awakening
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iDiiETH7Qv](https://openreview.net/forum?id=iDiiETH7Qv)  
 **代码**: https://github.com/hakanaktas0/DSNN  
 **领域**: 图学习 / Sheaf 神经网络 / 有向图  
-**关键词**: 胞腔层, 有向图, 层拉普拉斯, 磁拉普拉斯, 谱图神经网络
+**关键词**: 胞腔层, 有向图, 层拉普拉斯, 磁拉普拉斯, 谱图神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/](https://papernotes.org/ICLR2026/graph_learning/sheaves_reloaded_a_direction_awakening/)  
 
 ## 一句话总结
 本文提出**有向胞腔层（Directed Cellular Sheaf）**，用复值、方向感知的限制映射把边的方向编码进相位，进而构造 Hermitian 的**有向层拉普拉斯 $L_{\tilde F}$**，得到第一个把方向归纳偏置嵌入架构的 Sheaf 神经网络 DSNN，在 12 个节点分类基准上 10 个取得最优。

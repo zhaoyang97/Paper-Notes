@@ -13,13 +13,17 @@ tags:
   - "单细胞转录组"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Count Bridges enable Modeling and Deconvolving Transcriptomic Data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4nOZBufbLC](https://openreview.net/forum?id=4nOZBufbLC)  
 **代码**: 有（论文中提供匿名仓库链接）  
 **领域**: 计算生物学 / 生成模型 / 离散扩散 / 转录组解卷积  
-**关键词**: 计数数据、随机桥、Poisson 生灭过程、解卷积、单细胞转录组
+**关键词**: 计数数据、随机桥、Poisson 生灭过程、解卷积、单细胞转录组  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/](https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/)  
 
 ## 一句话总结
 本文提出 Count Bridges——一个定义在整数格 $\mathbb{Z}^d$ 上、由 Poisson 生灭过程驱动的随机桥模型，为计数数据提供了扩散模型的精确可解析对应；并通过 EM 把"只观测到聚合计数"的解卷积纳入同一框架，在合成分布匹配、bulk RNA-seq 核苷酸级解卷积和空间转录组 spot 解卷积上都达到 SOTA。

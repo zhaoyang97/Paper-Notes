@@ -13,13 +13,17 @@ tags:
   - "证据定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciMDR: Advancing Scientific Multimodal Document Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2603.12249](https://arxiv.org/abs/2603.12249)  
 **代码**: 未找到公开代码链接  
 **领域**: 多模态VLM / 科学文档理解  
-**关键词**: 科学文档推理、多模态QA、数据合成、长文档理解、证据定位
+**关键词**: 科学文档推理、多模态QA、数据合成、长文档理解、证据定位  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/](https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/)  
 
 ## 一句话总结
 SciMDR 提出 synthesize-and-reground 数据构造框架，先在原子 claim 上合成可信 QA 与推理链，再把它们重嵌入完整科学论文中训练模型，使 7B VLM 在科学多模态文档推理上接近 GPT-5 系列表现。

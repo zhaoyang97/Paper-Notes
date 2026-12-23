@@ -13,13 +13,17 @@ tags:
   - "视频分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSiC: Optimal-Transport Motion Trajectory for Dense Self-Supervised Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.08694](https://arxiv.org/abs/2506.08694)  
 **代码**: [github.com/SMSD75/MoSiC](https://github.com/SMSD75/MoSiC)  
 **领域**: 自监督学习 / 视频表示学习  
-**关键词**: 稠密自监督学习, 最优传输, 运动轨迹, 时空一致性, 视频分割
+**关键词**: 稠密自监督学习, 最优传输, 运动轨迹, 时空一致性, 视频分割  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/](https://papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/)  
 
 ## 一句话总结
 

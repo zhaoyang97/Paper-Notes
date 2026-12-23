@@ -14,6 +14,9 @@ tags:
   - "classifier-free guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperspherical Latents Improve Continuous-Token Autoregressive Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/guolinke/SphereAR](https://github.com/guolinke/SphereAR)  
 **领域**: 图像生成 / 自回归生成 / 连续 token tokenizer  
 **关键词**: 自回归图像生成, 超球面 VAE, 连续 token, vMF / Power Spherical, 方差坍缩, classifier-free guidance  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/](https://papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/)  
 
 ## 一句话总结
 把连续 token 自回归（AR）图像生成的所有输入输出（含 CFG 后的预测）都约束到固定半径的超球面上，用超球面 VAE 替换对角高斯 VAE，消除导致方差坍缩的尺度自由度，让纯 next-token 光栅序 AR 首次在同等参数规模上超过扩散与掩码生成模型（SphereAR-H 943M 在 ImageNet 256×256 上 FID 1.34）。

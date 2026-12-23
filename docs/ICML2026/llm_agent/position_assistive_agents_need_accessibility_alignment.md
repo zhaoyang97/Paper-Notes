@@ -13,13 +13,17 @@ tags:
   - "生命周期设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Assistive Agents Need Accessibility Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13579](https://arxiv.org/abs/2605.13579)  
 **代码**: 无  
 **领域**: Agent / 无障碍 AI / 人本对齐  
-**关键词**: 盲人辅助、accessibility alignment、agentic AI、风险校准、生命周期设计
+**关键词**: 盲人辅助、accessibility alignment、agentic AI、风险校准、生命周期设计  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/](https://papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/)  
 
 ## 一句话总结
 这是一篇 position paper，作者通过对 417 篇文献中 778 个盲人辅助任务实例做系统综述，论证 "accessibility alignment" 应当被视为与 helpful/harmless/honest 并列的 Agent 一级对齐目标，并提出覆盖目标-交互-风险-生命周期四维度的设计 pipeline。

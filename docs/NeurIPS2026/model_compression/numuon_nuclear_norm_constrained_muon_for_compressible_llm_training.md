@@ -12,12 +12,16 @@ tags:
   - "谱正交化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NuMuon: Nuclear-Norm-Constrained Muon for Compressible LLM Training
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.03597](https://arxiv.org/abs/2603.03597)  
 **领域**: 模型压缩  
 **关键词**: 大模型优化器, 模型压缩, 低秩近似, 核范数约束, 谱正交化  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/](https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/)  
 
 ## 一句话总结
 针对 Muon 优化器全秩正交化更新在高压缩率下性能急剧恶化的问题，本文提出在谱范数 LMO 基础上引入核范数预算的 NuMuon 优化器，通过闭式 top-$k$ 奇异向量截断显式约束更新秩，在保持预训练收敛速度的同时将权重低秩可压缩性提升高达 55.8%。

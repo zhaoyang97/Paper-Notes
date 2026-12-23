@@ -13,13 +13,17 @@ tags:
   - "三值脉冲"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difference Predictive Coding for Training Spiking Neural Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iu9dbz2lB9](https://openreview.net/forum?id=iu9dbz2lB9)  
 **代码**: 待确认  
 **领域**: 优化 / 脉冲神经网络 / 神经形态计算  
-**关键词**: 差分预测编码, 脉冲神经网络, 预测编码, 局部学习, 三值脉冲
+**关键词**: 差分预测编码, 脉冲神经网络, 预测编码, 局部学习, 三值脉冲  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/](https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/)  
 
 ## 一句话总结
 本文把"预测编码"这套生物启发的局部学习框架改造成**完全脉冲原生**的训练算法 DiffPC：层间不再传稠密浮点数，而是只在状态发生变化时发出稀疏的三值脉冲（-1/0/1），在 MNIST 99.3%、Fashion-MNIST 89.6%、CIFAR-10 上超过反向传播基线的同时，把训练时的通信量压低了两个数量级以上。

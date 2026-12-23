@@ -13,13 +13,17 @@ tags:
   - "室外场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outdoor Monocular SLAM with Global Scale-Consistent 3D Gaussian Pointmaps
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.03737](https://arxiv.org/abs/2507.03737)  
 **代码**: [项目页面](https://3dagentworld.github.io/S3PO-GS/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3DGS SLAM, 单目视觉, 尺度一致性, Pointmap, 室外场景
+**关键词**: 3DGS SLAM, 单目视觉, 尺度一致性, Pointmap, 室外场景  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/](https://papernotes.org/ICCV2025/localization_slam/outdoor_monocular_slam_with_global_scale-consistent_3d_gaussian_pointmaps/)  
 
 ## 一句话总结
 

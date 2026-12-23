@@ -13,13 +13,17 @@ tags:
   - "元学习器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overlap-Adaptive Regularization for Conditional Average Treatment Effect Estimation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HMMSnGgYOy](https://openreview.net/forum?id=HMMSnGgYOy)  
 **代码**: https://github.com/Valentyn1997/OAR  
 **领域**: 因果推断 / CATE 估计 / 元学习器  
-**关键词**: 条件平均处理效应, 重叠权重, 自适应正则化, Neyman 正交性, 元学习器
+**关键词**: 条件平均处理效应, 重叠权重, 自适应正则化, Neyman 正交性, 元学习器  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/](https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/)  
 
 ## 一句话总结
 针对条件平均处理效应（CATE）估计中"低重叠区域"难学的老大难问题，本文提出 Overlap-Adaptive Regularization（OAR）：让两阶段元学习器第二阶段模型的正则化强度随重叠权重 $\nu(x)$ 反比变化（重叠越低、正则越强），并给出可保持 Neyman 正交性的去偏版本 dOAR，在多组（半）合成数据上稳定优于"常数正则化"。

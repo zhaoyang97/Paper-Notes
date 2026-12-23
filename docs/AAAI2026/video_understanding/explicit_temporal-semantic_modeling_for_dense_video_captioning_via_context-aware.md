@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit Temporal-Semantic Modeling for Dense Video Captioning via Context-Aware Cross-Modal Interaction
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10134](https://arxiv.org/abs/2511.10134)  
 **代码**: 无  
 **领域**: Video Understanding  
-**关键词**: Dense Video Captioning, 跨模态检索, 时序聚类, 特征增强, 检索增强生成
+**关键词**: Dense Video Captioning, 跨模态检索, 时序聚类, 特征增强, 检索增强生成  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/](https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/)  
 
 ## 一句话总结
 本文提出 CACMI 框架，通过显式时序-语义建模解决密集视频描述任务中的两个基本限制（时序建模不足和模态鸿沟），使用跨模态帧聚合（CFA）提取时序一致的事件语义，再用上下文感知特征增强（CFE）桥接视觉-文本模态差距，在 ActivityNet Captions 和 YouCook2 上达到 SOTA。

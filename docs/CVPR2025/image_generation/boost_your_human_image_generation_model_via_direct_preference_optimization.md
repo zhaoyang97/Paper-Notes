@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boost Your Human Image Generation Model via Direct Preference Optimization
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.20216](https://arxiv.org/abs/2405.20216)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 人像生成  
-**关键词**: DPO, Human Image, Curriculum Learning, Statistics Matching, LoRA
+**关键词**: DPO, Human Image, Curriculum Learning, Statistics Matching, LoRA  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/](https://papernotes.org/CVPR2025/image_generation/boost_your_human_image_generation_model_via_direct_preference_optimization/)  
 
 ## 一句话总结
 提出 HG-DPO，以真实人像作为 DPO 的 winning image（而非生成图像对）+ 三阶段课程学习（Easy/Normal/Hard）渐进弥合生成-真实图像分布 gap + 统计匹配损失解决色偏，FID 从 37.34 降至 29.41（-21.4%），CI-Q 0.906→0.934，win-rate 超越 Diffusion-DPO 达 99.97%。

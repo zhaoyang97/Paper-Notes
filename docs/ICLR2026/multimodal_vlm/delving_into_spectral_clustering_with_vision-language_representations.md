@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving into Spectral Clustering with Vision-Language Representations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=s1ea8y8VUL](https://openreview.net/forum?id=s1ea8y8VUL)  
 **代码**: 待确认（论文称在补充材料提供源码）  
 **领域**: 多模态VLM / 无监督聚类  
-**关键词**: 谱聚类, 神经正切核, 视觉语言模型, 亲和矩阵, CLIP
+**关键词**: 谱聚类, 神经正切核, 视觉语言模型, 亲和矩阵, CLIP  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/](https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/)  
 
 ## 一句话总结
 这篇论文把谱聚类从只看图像的单模态范式推进到多模态：用 CLIP 文本端的"正样本名词"去锚定一个神经正切核（NTK），让两张图的亲和度变成"视觉邻近 × 语义重叠"的乘积，从而天然强化块对角结构，再用一个正则化亲和扩散机制自适应集成多个 prompt 的亲和矩阵，在 16 个基准上大幅超越此前 SOTA（如 STL-10 98.3% ACC、ImageNet-Dogs 84.9% ACC）。

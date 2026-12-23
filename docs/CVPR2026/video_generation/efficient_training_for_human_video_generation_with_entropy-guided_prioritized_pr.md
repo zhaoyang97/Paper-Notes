@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training for Human Video Generation with Entropy-Guided Prioritized Progressive Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Efficient_Training_for_Human_Video_Generation_with_Entropy-Guided_Prioritized_Progressive_CVPR_2026_paper.html)  
 **代码**: https://github.com/changlin31/Ent-Prog  
 **领域**: 视频生成  
-**关键词**: 高效训练, 人体视频生成, 渐进式学习, 条件熵, 扩散模型
+**关键词**: 高效训练, 人体视频生成, 渐进式学习, 条件熵, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/](https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/)  
 
 ## 一句话总结
 针对人体视频扩散模型训练显存高、耗时长的问题，本文提出 Ent-Prog：用「条件熵膨胀（CEI）」给每个网络 block 打一个任务相关的重要度分数，优先解冻对条件遵循贡献最大的 block，再用一个「嵌套扩散超网」在每个阶段在线估计该解冻多少个 block 才收敛最快，从而在三个人体视频数据集上做到最高 2.2× 训练加速、2.4× 显存下降而不掉质量。

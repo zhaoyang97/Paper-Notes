@@ -13,6 +13,9 @@ tags:
   - "轨迹冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionE: Adaptive Region-Aware Generation for Efficient Image Editing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Peyton-Chen/RegionE  
 **领域**: 图像生成 / 图像编辑 / 扩散模型加速  
 **关键词**: 指令图像编辑, 区域感知生成, 扩散模型加速, KV Cache, 轨迹冗余  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/](https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/)  
 
 ## 一句话总结
 RegionE 观察到指令图像编辑中未编辑区域的生成轨迹近似直线、编辑区域轨迹更弯但相邻步速度相似，于是用自适应区域划分、区域级 KV 注入和速度衰减缓存，在不训练新模型的情况下把 Step1X-Edit、FLUX.1 Kontext、Qwen-Image-Edit 加速约 2.06-2.57 倍，并基本保持原模型输出质量。

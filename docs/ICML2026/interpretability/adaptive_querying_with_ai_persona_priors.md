@@ -13,13 +13,17 @@ tags:
   - "冷启动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Querying with AI Persona Priors
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00696](https://arxiv.org/abs/2605.00696)  
 **代码**: https://github.com/yw3453/adaptive-query-ai-persona-priors (有)  
 **领域**: 贝叶斯实验设计 / 自适应问询 / LLM 应用  
-**关键词**: AI Persona, 贝叶斯自适应问询, 数字孪生, 自适应测验, 冷启动
+**关键词**: AI Persona, 贝叶斯自适应问询, 数字孪生, 自适应测验, 冷启动  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/](https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/)  
 
 ## 一句话总结
 作者把"LLM 在 persona 条件下产生的回答分布"打包成一个有限混合的贝叶斯先验，让用户在仅被问几道题的情况下，通过对 persona 后验做闭式更新来高效预测其他回答，性能上压过经典 CAT/IRT 基线。

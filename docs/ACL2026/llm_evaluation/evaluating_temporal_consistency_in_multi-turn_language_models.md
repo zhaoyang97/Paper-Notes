@@ -13,13 +13,17 @@ tags:
   - "present-day bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Temporal Consistency in Multi-Turn Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23051](https://arxiv.org/abs/2604.23051)  
 **代码**: <https://github.com/yashkumaratri/ChronoScope>  
 **领域**: LLM 评测 / 时序推理 / 多轮对话  
-**关键词**: 时序一致性、多轮问答、ChronoScope、Wikidata、present-day bias
+**关键词**: 时序一致性、多轮问答、ChronoScope、Wikidata、present-day bias  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models/)  
 
 ## 一句话总结
 本文提出 ChronoScope，一个基于 Wikidata 自动合成的 146 万条多轮问答 chain 评测集，专门用来测 LLM 能否在多轮交互中"维持先前对话隐含的时间作用域"，发现包括 GPT-4 / Gemini-2.5 在内的强模型都会系统性地"漂移到现在"（present-day drift），且交互越长越严重，即便给 oracle 上文也无法消除。

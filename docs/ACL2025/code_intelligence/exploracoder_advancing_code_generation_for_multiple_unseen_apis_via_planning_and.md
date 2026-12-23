@@ -14,6 +14,9 @@ tags:
   - "Torchdata"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Yunkun Wang, Yue Zhang, Zhen Qin, Chen Zhi, Binhua Li, Fei Huang, Yongbin Li, Shuiguang Deng
 **机构**: Zhejiang University, Alibaba Group
 **领域**: 代码生成 / 模型压缩（API调用）  
-**关键词**: 未知API代码生成, 探索式编程, 链式API探索, 任务规划, RAG增强代码生成, Torchdata
+**关键词**: 未知API代码生成, 探索式编程, 链式API探索, 任务规划, RAG增强代码生成, Torchdata  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/](https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/)  
 
 ## 一句话总结
 

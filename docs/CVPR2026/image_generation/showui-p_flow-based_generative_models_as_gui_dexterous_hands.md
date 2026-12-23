@@ -13,13 +13,17 @@ tags:
   - "数字灵巧手"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowUI-π: Flow-based Generative Models as GUI Dexterous Hands
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_ShowUI-p_Flow-based_Generative_Models_as_GUI_Dexterous_Hands_CVPR_2026_paper.html)  
 **代码**: https://showlab.github.io/showui-pi （项目页）  
 **领域**: GUI Agent / VLA / 流匹配  
-**关键词**: GUI 自动化, 流匹配, 连续轨迹, 拖拽操作, 数字灵巧手
+**关键词**: GUI 自动化, 流匹配, 连续轨迹, 拖拽操作, 数字灵巧手  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/](https://papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/)  
 
 ## 一句话总结
 ShowUI-π 把机器人里用来做灵巧操作的「流匹配 VLA」搬到 GUI 上，用一个 450M 的轻量动作专家，把点击和拖拽统一成连续坐标轨迹来生成，从而让智能体能完成旋转、绘画、解滑块验证码这类需要边看边调的高自由度拖拽，并配套发布了 ScreenDrag 数据集与在线/离线评测基准。

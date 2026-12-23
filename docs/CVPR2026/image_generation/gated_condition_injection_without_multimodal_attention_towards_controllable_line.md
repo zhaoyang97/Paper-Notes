@@ -13,6 +13,9 @@ tags:
   - "SANA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated Condition Injection without Multimodal Attention: Towards Controllable Linear-Attention Transformers
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 可控图像生成  
 **关键词**: 可控生成, 线性注意力, 门控机制, 端侧部署, SANA  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/](https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/)  
 
 ## 一句话总结
 针对线性注意力扩散模型（如 SANA）上做可控生成时 ControlNet 不适配非对齐条件、OminiControl 在空间对齐任务收敛极慢的问题，本文提出 GateControl——用「共享主干 + 块内统一交互 + 一个 0.09M 参数的 token 级门控」三件套，在仅增加约 1.18% 可训练参数的前提下，把空间任务的收敛提速 10× 以上，同时统一支持空间对齐（Canny/深度/上色）与非对齐（主体驱动）两类条件。

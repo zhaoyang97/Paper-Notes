@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.20707](https://arxiv.org/abs/2510.20707)  
 **代码**: [GitHub](https://github.com/xuyang-liu16/MixKV)  
 **领域**: 多模态VLM/推理效率  
-**关键词**: KV Cache压缩, 语义冗余, 多样性, 注意力头, 视觉语言模型
+**关键词**: KV Cache压缩, 语义冗余, 多样性, 注意力头, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/](https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/)  
 
 ## 一句话总结
 发现LVLM中KV Cache存在模态特异和注意力头特异的语义冗余，仅靠重要性选择会丢失语义覆盖，提出MixKV按头自适应混合重要性与多样性分数进行KV Cache压缩，在极端压缩下平均提升5.1%。

@@ -13,13 +13,17 @@ tags:
   - "视觉解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finer-CAM: Spotting the Difference Reveals Finer Details for Visual Explanation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.11309](https://arxiv.org/abs/2501.11309)  
 **代码**: [https://github.com/Imageomics/Finer-CAM](https://github.com/Imageomics/Finer-CAM)  
 **领域**: 多模态VLM  
-**关键词**: 可解释性、CAM改进、细粒度识别、类别对比、视觉解释
+**关键词**: 可解释性、CAM改进、细粒度识别、类别对比、视觉解释  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/](https://papernotes.org/CVPR2025/multimodal_vlm/finer-cam_spotting_the_difference_reveals_finer_details_for_visual_explanation/)  
 
 ## 一句话总结
 将 CAM 的解释目标从单类 logit $y^c$ 改为类间差值 $y^c - \gamma \cdot y^d$（目标类与相似类的 logit 差），零额外参数地将任何 CAM 方法升级为细粒度版本，使激活图从"整体轮廓"细化到"区分性局部细节"。

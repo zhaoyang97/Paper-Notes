@@ -13,12 +13,16 @@ tags:
   - "Softmax替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NdDlqHV1md](https://openreview.net/forum?id=NdDlqHV1md)  
 **领域**: LLM效率  
-**关键词**: 混合专家, 路由函数, Nadaraya-Watson回归, 核方法, Softmax替代
+**关键词**: 混合专家, 路由函数, Nadaraya-Watson回归, 核方法, Softmax替代  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/](https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/)  
 
 ## 一句话总结
 本文用经典的 Nadaraya-Watson 核回归重新解释 MoE 路由（路由权重 = 核函数、专家输出 = 被加权的"标签"），并据此把 MoE 看成一个"大 FFN"，进而提出零额外开销的 FFN 风格路由函数 KERN（ReLU 激活 + $\ell_2$ 归一化），在多种规模、序列长度和稀疏度下都稳定优于 Softmax / Sigmoid 路由。

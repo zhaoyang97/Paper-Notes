@@ -13,13 +13,17 @@ tags:
   - "用户反馈驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Live Interactive Training for Video Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26929](https://arxiv.org/abs/2603.26929)  
 **代码**: [项目页面](https://youngxinyu1802.github.io/projects/LIT/)  
 **领域**: 分割 / 视频目标分割  
-**关键词**: 交互式视频分割, 在线学习, LoRA适配, SAM2, 用户反馈驱动
+**关键词**: 交互式视频分割, 在线学习, LoRA适配, SAM2, 用户反馈驱动  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/](https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/)  
 
 ## 一句话总结
 

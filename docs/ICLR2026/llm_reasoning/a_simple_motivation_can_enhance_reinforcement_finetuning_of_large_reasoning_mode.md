@@ -14,6 +14,9 @@ tags:
   - "探索效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple "Motivation" Can Enhance Reinforcement Finetuning of Large Reasoning Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 强化学习  
 **关键词**: RLVR, 上下文学习, 奖励函数描述, GRPO, 可验证奖励, 探索效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/](https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/)  
 
 ## 一句话总结
 MeRF 把可验证奖励函数用自然语言写进 prompt，作为"游戏规则说明书"在 RL 训练时直接告诉模型优化目标，让大推理模型不再盲目试错，在逻辑/数学推理任务上显著超越 RLVR baseline。

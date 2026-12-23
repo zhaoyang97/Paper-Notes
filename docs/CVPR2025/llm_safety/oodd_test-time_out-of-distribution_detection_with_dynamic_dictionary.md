@@ -13,13 +13,17 @@ tags:
   - "KNN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OODD: Test-time Out-of-Distribution Detection with Dynamic Dictionary
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10468](https://arxiv.org/abs/2503.10468)  
 **代码**: [GitHub](https://github.com/zxk1212/OODD)  
 **领域**: 安全  
-**关键词**: 分布外检测, 动态字典, 优先队列, 测试时自适应, KNN
+**关键词**: 分布外检测, 动态字典, 优先队列, 测试时自适应, KNN  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/](https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/)  
 
 ## 一句话总结
 

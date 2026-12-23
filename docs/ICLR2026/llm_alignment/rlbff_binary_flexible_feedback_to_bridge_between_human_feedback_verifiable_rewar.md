@@ -13,13 +13,17 @@ tags:
   - "蕴含判断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLBFF: Binary Flexible Feedback to Bridge Between Human Feedback & Verifiable Rewards
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P3R3S6S5Km](https://openreview.net/forum?id=P3R3S6S5Km)  
 **代码**: https://huggingface.co/collections/nvidia/reward-models-10-2025 (模型与数据开源)  
 **领域**: 对齐RLHF  
-**关键词**: 奖励模型, RLHF, 可验证奖励, 二元原则, 蕴含判断
+**关键词**: 奖励模型, RLHF, 可验证奖励, 二元原则, 蕴含判断  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/](https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/)  
 
 ## 一句话总结
 本文提出 RLBFF（Reinforcement Learning with Binary Flexible Feedback），从自然语言反馈里抽取「可二元回答的原则」（如「信息准确性：是」「代码可读性：否」），把奖励模型训练改造成「回答是否满足某条原则」的蕴含判断，从而兼得 RLHF 的广覆盖和 RLVR 的可解释/抗 reward hacking；训练出的标量奖励模型在 RM-Bench（83.6）、JudgeBench（76.3）上超过同数据的 Bradley-Terry 模型，GenRM 进一步把 RM-Bench/JudgeBench 推到 86.2/81.4（榜首），并用它把 Qwen3-32B 对齐到媲美 o3-mini/DeepSeek R1 的水平、推理成本不到对手 5%。

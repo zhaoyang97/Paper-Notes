@@ -13,6 +13,9 @@ tags:
   - "self-distillation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KaVa: Latent Reasoning via Compressed KV-Cache Distillation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 隐式推理 / KV-Cache 压缩蒸馏  
 **关键词**: latent reasoning, KV-cache distillation, continuous thought, CoT compression, self-distillation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/](https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/)  
 
 ## 一句话总结
 KaVa 把教师模型从显式 CoT 算出的 KV-cache 先做冗余-重要性压缩、再直接蒸馏进学生的连续隐式推理轨迹，用"逐步对齐 KV"这一新监督信号补上隐式推理长期缺乏的中间步监督，从而在自然语言推理 trace 上同时拿到 CoT 的精度和隐式推理的效率。

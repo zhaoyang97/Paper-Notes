@@ -13,6 +13,9 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Multimodal Large Language Models on Video Captioning via Monte Carlo Tree Search
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/tjunlp-lab/MCTS-VCB](https://github.com/tjunlp-lab/MCTS-VCB)  
 **领域**: 多模态VLM  
 **关键词**: 视频描述, MCTS, 评估基准, 关键点生成, 视频理解  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/](https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/)  
 
 ## 一句话总结
 提出AutoCaption框架，利用蒙特卡洛树搜索(MCTS)自动迭代生成细粒度视频描述关键点（平均122个/视频），构建MCTS-VCB基准评估20+个MLLM的视频描述能力，并证明生成的数据可用于微调显著提升模型性能。

@@ -13,13 +13,17 @@ tags:
   - "MHR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM 3D Body: Robust Full-Body Human Mesh Recovery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SAM_3D_Body_Robust_Full-Body_Human_Mesh_Recovery_CVPR_2026_paper.html)  
 **代码**: 开源（论文称 3DB 与 MHR 均已开源）  
 **领域**: 人体理解  
-**关键词**: 人体网格恢复、提示式推理、全身姿态、数据引擎、MHR
+**关键词**: 人体网格恢复、提示式推理、全身姿态、数据引擎、MHR  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/](https://papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/)  
 
 ## 一句话总结
 SAM 3D Body（3DB）是一个 SAM 风格的可提示单图全身人体网格恢复模型：它用共享编码器 + 身体/手部双解码器架构，基于解耦骨骼与体型的 MHR 表示，配上一个能挖掘困难样本、产出 700 万张高质量标注的数据引擎，在野外图像上把身体和手部姿态同时做到 SOTA。

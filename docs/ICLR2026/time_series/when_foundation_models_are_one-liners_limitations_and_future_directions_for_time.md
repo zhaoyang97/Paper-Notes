@@ -13,12 +13,16 @@ tags:
   - "基线诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Foundation Models Are One-Liners: Limitations and Future Directions for Time Series Anomaly Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H27kvyG4qf](https://openreview.net/forum?id=H27kvyG4qf)  
 **领域**: 时序异常检测  
-**关键词**: 时序基础模型, 异常检测, 重建误差, 预测误差, 基线诊断
+**关键词**: 时序基础模型, 异常检测, 重建误差, 预测误差, 基线诊断  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/](https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/)  
 
 ## 一句话总结
 这篇论文系统验证了 MOMENT、Chronos、TimesFM、Time-MoE、TSPulse 五大时序基础模型（TSFM）在时序异常检测（TSAD）上的真实表现，发现它们在零样本下与「移动窗口方差」「平方差」这两条一行代码就能写完的朴素基线没有显著差别，根因是「异常更难重建/预测」这一核心假设根本不成立，并据此提出三条让 TSFM 真正发挥作用的补救方向。

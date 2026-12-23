@@ -13,6 +13,9 @@ tags:
   - "高效预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Token is Worth over 1,000 Tokens: Efficient Knowledge Distillation through Low-Rank Clone
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: GitHub + HuggingFace (论文中提及)  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, 低秩投影, 小语言模型, 激活克隆, 高效预训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/](https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/)  
 
 ## 一句话总结
 提出 Low-Rank Clone (LRC)，通过可学习低秩投影矩阵将 teacher 权重压缩为 student 权重（软剪枝），同时对齐 attention 和 FFN 的中间激活（激活克隆），仅用 20B tokens 训练的 1.7B 模型即超过用 36T tokens 训练的 Qwen3-1.7B（64.98 vs 63.17），实现 **1000 倍训练效率提升**。

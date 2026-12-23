@@ -15,6 +15,9 @@ tags:
   - "单调改进保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Agent Q-weighted Policy Optimization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 多智能体强化学习  
 **关键词**: 多智能体强化学习, 异构智能体, 扩散策略, Q-加权变分目标, 顺序更新, 信赖域, 单调改进保证  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/)  
 
 ## 一句话总结
 HAQO 把"顺序优势更新 + Q-加权扩散策略 + 熵正则"三件套统一进一个框架，让异构多智能体既能用扩散模型表达多模态策略，又能像信赖域方法那样保证联合回报单调改进。

@@ -14,13 +14,17 @@ tags:
   - "相似度精调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OASIS: Order-Augmented Strategy for Improved Code Search
 
 **会议**: ACL 2025  
 **arXiv**: [2503.08161](https://arxiv.org/abs/2503.08161)  
 **代码**: [HuggingFace](https://huggingface.co/Kwaipilot/OASIS-code-embedding-1.5B)  
 **领域**: 其他（代码搜索/代码嵌入）  
-**关键词**: 代码搜索, 代码嵌入, 对比学习, 序标签, 负样本对, 相似度精调
+**关键词**: 代码搜索, 代码嵌入, 对比学习, 序标签, 负样本对, 相似度精调  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/](https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/)  
 
 ## 一句话总结
 

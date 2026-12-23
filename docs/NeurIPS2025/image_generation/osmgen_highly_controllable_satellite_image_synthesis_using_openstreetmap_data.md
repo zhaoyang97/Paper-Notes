@@ -13,13 +13,17 @@ tags:
   - "变化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSMGen: Highly Controllable Satellite Image Synthesis using OpenStreetMap Data
 
 **会议**: NeurIPS 2025 (Workshop: UrbanAI 2025)  
 **arXiv**: [2511.00345](https://arxiv.org/abs/2511.00345)  
 **代码**: 有 ([https://github.com/amir-zsh/OSMGen](https://github.com/amir-zsh/OSMGen))  
 **领域**: 图像生成 / 遥感  
-**关键词**: 卫星图像合成, OpenStreetMap, ControlNet, DDIM反演, 变化检测
+**关键词**: 卫星图像合成, OpenStreetMap, ControlNet, DDIM反演, 变化检测  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/](https://papernotes.org/NeurIPS2025/image_generation/osmgen_highly_controllable_satellite_image_synthesis_using_openstreetmap_data/)  
 
 ## 一句话总结
 

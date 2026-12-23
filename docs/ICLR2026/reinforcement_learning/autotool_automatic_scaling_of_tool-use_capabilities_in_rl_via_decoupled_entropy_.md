@@ -13,13 +13,17 @@ tags:
   - "agentic LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.13348](https://arxiv.org/abs/2603.13348)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 工具使用, 强化学习, 测试时缩放, entropy constraint, GRPO, agentic LLM
+**关键词**: 工具使用, 强化学习, 测试时缩放, entropy constraint, GRPO, agentic LLM  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/](https://papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/)  
 
 ## 一句话总结
 

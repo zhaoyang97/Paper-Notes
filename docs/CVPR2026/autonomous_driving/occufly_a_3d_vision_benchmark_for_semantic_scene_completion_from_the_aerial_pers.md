@@ -13,13 +13,17 @@ tags:
   - "深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccuFly: A 3D Vision Benchmark for Semantic Scene Completion from the Aerial Perspective
 
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2512.20770](https://arxiv.org/abs/2512.20770)  
 **代码**: [https://github.com/markus-42/occufly](https://github.com/markus-42/occufly) (有，代码即将释放)  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 语义场景补全, 航拍视角, 无人机, 基准数据集, 深度估计
+**关键词**: 语义场景补全, 航拍视角, 无人机, 基准数据集, 深度估计  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/](https://papernotes.org/CVPR2026/autonomous_driving/occufly_a_3d_vision_benchmark_for_semantic_scene_completion_from_the_aerial_pers/)  
 
 ## 一句话总结
 

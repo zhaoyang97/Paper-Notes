@@ -13,13 +13,17 @@ tags:
   - "LLaMA-Adapter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOD³Cap: Towards 3D Dense Captioning in Outdoor Scenes
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.19589](https://arxiv.org/abs/2403.19589)  
 **代码**: [https://github.com/jxbbb/TOD3Cap](https://github.com/jxbbb/TOD3Cap)  
 **领域**: 自动驾驶 / 3D视觉-语言  
-**关键词**: 3D dense captioning, outdoor scenes, BEV, Relation Q-Former, LLaMA-Adapter
+**关键词**: 3D dense captioning, outdoor scenes, BEV, Relation Q-Former, LLaMA-Adapter  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)  
 
 ## 一句话总结
 首次提出户外 3D 密集描述任务，构建百万级 TOD3Cap 数据集（850 场景 2.3M 描述），设计基于 BEV 特征 + Relation Q-Former + LLaMA-Adapter 的端到端网络，超越适配后的室内方法 +9.6 CIDEr@0.5IoU。

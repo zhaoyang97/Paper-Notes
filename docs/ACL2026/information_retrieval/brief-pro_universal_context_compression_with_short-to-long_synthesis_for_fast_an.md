@@ -13,13 +13,17 @@ tags:
   - "用户可控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRIEF-Pro: Universal Context Compression with Short-to-Long Synthesis for Fast and Accurate Multi-Hop Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.13799](https://arxiv.org/abs/2510.13799)  
 **代码**: https://github.com/JasonForJoy/BRIEF (有)  
 **领域**: 信息检索 / RAG / 上下文压缩  
-**关键词**: 长上下文压缩, RAG, 多跳问答, 合成数据, 用户可控
+**关键词**: 长上下文压缩, RAG, 多跳问答, 合成数据, 用户可控  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/](https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/)  
 
 ## 一句话总结
 针对 RAG 在 10k+ 词长上下文下推理慢、信息淹没的问题，作者用「短上下文种子数据 → 维基扩张 → 头尾迭代裁剪」合成多跳长上下文训练数据，微调一个 3B 的 Llama-3.2 抽取式摘要器 BRIEF-Pro，在四个多跳 QA 数据集上以 32× 压缩率反超 LongLLMLingua 的 9× 压缩，并支持用户用句数指令直接控制摘要长度。

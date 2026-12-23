@@ -13,13 +13,17 @@ tags:
   - "枚举任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogiConBench: Benchmarking Logical Consistencies of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULEHJkolxB](https://openreview.net/forum?id=ULEHJkolxB)  
 **代码**: https://github.com/Bellafc/LogiConBench.git  
 **领域**: LLM评测 / 逻辑推理 / Benchmark  
-**关键词**: 逻辑一致性, 自动数据生成, 逻辑图, 推理路径, 枚举任务
+**关键词**: 逻辑一致性, 自动数据生成, 逻辑图, 推理路径, 枚举任务  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/](https://papernotes.org/ICLR2026/llm_evaluation/logiconbench_benchmarking_logical_consistencies_of_llms/)  
 
 ## 一句话总结
 LogiConBench 用「自动生成逻辑图 → 采样命题并沿推理路径传播真值 → 翻译成自然语言」的流水线，造出可无限扩展、深度可控、带显式推理路径的 280K 逻辑一致性评测集，并设计判别 / 枚举 / 生成三类任务，揭示出前沿 LLM 在枚举任务上 exact accuracy 最高只有 34% 的硬伤。

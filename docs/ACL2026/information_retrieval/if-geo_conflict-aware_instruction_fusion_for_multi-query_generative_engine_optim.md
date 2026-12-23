@@ -13,13 +13,17 @@ tags:
   - "风险感知稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-GEO: Conflict-Aware Instruction Fusion for Multi-Query Generative Engine Optimization
 
 **会议**: ACL 2026  
 **arXiv**: [2601.13938](https://arxiv.org/abs/2601.13938)  
 **代码**: 论文未声明（截至接收）  
 **领域**: 信息检索 / 生成式搜索引擎优化 (GEO) / RAG  
-**关键词**: GEO、生成式搜索、多查询优化、冲突感知指令融合、风险感知稳定性
+**关键词**: GEO、生成式搜索、多查询优化、冲突感知指令融合、风险感知稳定性  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/](https://papernotes.org/ACL2026/information_retrieval/if-geo_conflict-aware_instruction_fusion_for_multi-query_generative_engine_optim/)  
 
 ## 一句话总结
 本文把"为多条潜在查询同时优化一篇文档"视为受限多目标优化问题，提出 IF-GEO："先发散后收敛"——先用 LLM 反向挖掘代表性 query 并生成结构化编辑请求，再通过 **优先级×必要性打分 + 去重 + 冲突解决 + Global Revision Blueprint** 把多个互相打架的编辑指令融合成一份可执行的修改蓝图，并配套引入 WCP/DR/WTR 三项 risk-aware 稳定性指标；在 GEO-Bench 上把 objective overall 从 Auto-GEO 的 7.59 推到 11.03，同时把最坏单查询跌幅从 -0.0511 降至 -0.0090。

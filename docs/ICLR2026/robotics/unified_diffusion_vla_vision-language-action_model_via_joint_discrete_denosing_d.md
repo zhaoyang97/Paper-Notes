@@ -13,13 +13,17 @@ tags:
   - "混合注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Diffusion VLA: Vision-Language-Action Model via Joint Discrete Denoising Diffusion Process
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UvQOcw2oCD](https://openreview.net/forum?id=UvQOcw2oCD)  
 **代码**: 有（项目页，论文中以链接给出）  
 **领域**: 机器人 / 具身智能 / 视觉-语言-动作模型 / 离散扩散  
-**关键词**: VLA、统一离散扩散、联合去噪、未来帧预测、混合注意力
+**关键词**: VLA、统一离散扩散、联合去噪、未来帧预测、混合注意力  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/](https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/)  
 
 ## 一句话总结
 UD-VLA 把"看图读指令 → 生成未来画面 → 推断动作"三件事压进**同一条离散去噪轨迹**（JD3P），让动作 token 在每一步去噪时都能反复"盯着"逐渐清晰的未来图像 token 来精修自己，在 CALVIN / LIBERO / SimplerEnv 上拿到 SOTA 的同时把推理速度提到自回归方法的 4 倍。

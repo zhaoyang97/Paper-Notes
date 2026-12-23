@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MisMatched: A Benchmark for Scientific Natural Language Inference
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04603](https://arxiv.org/abs/2506.04603)  
 **代码**: [https://github.com/fshaik8/MisMatched](https://github.com/fshaik8/MisMatched)  
 **领域**: NLI / 科学文本理解  
-**关键词**: scientific NLI, out-of-domain evaluation, cross-domain generalization, implicit relations, benchmark
+**关键词**: scientific NLI, out-of-domain evaluation, cross-domain generalization, implicit relations, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/](https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/)  
 
 ## 一句话总结
 引入 MisMatched——首个覆盖非 CS 领域（心理学、工程、公共卫生）的科学 NLI 评估基准，包含 2,700 对人工标注句子对，最佳 SLM 基线（SciBERT）Macro F1 仅 78.17%，最佳 LLM 基线（Phi-3）仅 57.16%，并证明训练时加入隐式关系句子对可提升模型性能。

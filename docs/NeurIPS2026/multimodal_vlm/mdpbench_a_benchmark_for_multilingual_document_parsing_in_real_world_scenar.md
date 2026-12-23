@@ -13,13 +13,17 @@ tags:
   - "鲁棒性评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28130](https://arxiv.org/abs/2603.28130)  
 **代码**: [https://github.com/Yuliang-Liu/MultimodalOCR](https://github.com/Yuliang-Liu/MultimodalOCR)  
 **领域**: 多模态VLM  
-**关键词**: 多语言文档解析, 真实拍摄场景, 文档基准评测, 多模态大模型, 鲁棒性评测
+**关键词**: 多语言文档解析, 真实拍摄场景, 文档基准评测, 多模态大模型, 鲁棒性评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/)  
 
 ## 一句话总结
 MDPBench 是首个针对真实拍摄与数字生成场景的多语言文档解析基准，覆盖 17 种语言共 3,400 张高保真标注图像，揭示出开源与专用模型在非拉丁语系与复杂拍摄畸变下性能急剧崩溃的严峻瓶颈。

@@ -15,6 +15,9 @@ tags:
   - "模型平均"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/Goedel-LM/Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2)  
 **领域**: 强化学习 / 形式化定理证明 / LLM 推理  
 **关键词**: 自动定理证明, Lean, 专家迭代, 强化学习 (GRPO/DAPO), 自我纠错, 数据合成, 模型平均  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/](https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/)  
 
 ## 一句话总结
 通过"脚手架式数据合成 + 编译器反馈驱动的自我纠错 + 模型平均"三件套，把开源 Lean 定理证明器做到新 SOTA：8B 模型超过 671B 的 DeepSeek-Prover-V2，32B 模型在 MiniF2F 上 pass@32 达 90.4%，参数量小 20 倍而算力预算大幅更低。

@@ -13,13 +13,17 @@ tags:
   - "轻量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightRR: A Lightweight Network for Single Image Reflection Removal
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_LightRR_A_Lightweight_Network_for_Single_Image_Reflection_Removal_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 反射去除 / 轻量化  
-**关键词**: 单图反射去除、Mamba 状态空间、小波变换、知识蒸馏、轻量化
+**关键词**: 单图反射去除、Mamba 状态空间、小波变换、知识蒸馏、轻量化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/](https://papernotes.org/CVPR2026/image_restoration/lightrr_a_lightweight_network_for_single_image_reflection_removal/)  
 
 ## 一句话总结
 针对单图反射去除（SIRR）模型又大又慢的问题，LightRR 用小波分频把反射主要集中的低频交给 Mamba 状态空间模型重点处理、高频走轻量旁路无损保留，再用知识蒸馏让小编码器在训练时偷师大预训练模型、推理时丢弃，最终只用 RDNet 的 3.01% 参数和 5.22% FLOPs 就拿到接近 SOTA 的去反射效果。

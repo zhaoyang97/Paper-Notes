@@ -13,13 +13,17 @@ tags:
   - "自适应门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VRCLIP: Multimodal Canonical Correlation Alignment for CLIP-Driven Vision-Radio Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VRCLIP_Multimodal_Canonical_Correlation_Alignment_for_CLIP-Driven_Vision-Radio_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: 无（作者承诺开源 VRR 数据集）  
 **领域**: 人体理解 / 行人重识别 / 视觉-无线电多模态融合  
-**关键词**: 行人重识别, 视觉-射频融合, 典型相关分析(CCA), CLIP, 自适应门控
+**关键词**: 行人重识别, 视觉-射频融合, 典型相关分析(CCA), CLIP, 自适应门控  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/](https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/)  
 
 ## 一句话总结
 VRCLIP 把 RGB 图像和低频射频(RF)信号融合做行人重识别，核心是用典型相关分析(CCA)把"分布对齐"换成"相关性最大化"，在保留各模态独有特征的前提下对齐共享语义，配合 CLIP 视觉编码器的光照解耦微调和 RF 锚定的自适应门控融合，在自建的 65 万对 VRR 数据集上拿到 93.9% mAP。

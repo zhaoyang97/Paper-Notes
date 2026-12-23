@@ -13,13 +13,17 @@ tags:
   - "motif scaffolding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Diffusion for Protein Design with Hard Structural Constraints
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kkvqVRu2Zy](https://openreview.net/forum?id=kkvqVRu2Zy)  
 **代码**: 随补充材料发布（含 PDZ 基准）  
 **领域**: 计算生物学 / 蛋白质设计 / 扩散模型  
-**关键词**: 约束扩散, 蛋白质设计, 近端优化, ADMM, motif scaffolding
+**关键词**: 约束扩散, 蛋白质设计, 近端优化, ADMM, motif scaffolding  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/](https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/)  
 
 ## 一句话总结
 把约束扩散重新解释成"随机近端优化"，在每一步**预测出的干净结构**上施加可行性修正、再加噪回到数据流形（predict-prox-renoise），并用 ADMM 把局部立体化学与全局拓扑约束解耦，从而在蛋白质 motif scaffolding 和空腔设计任务上做到**键长键角约束 100% 严格满足**，可用率远超 RFDiffusion 系列基线。

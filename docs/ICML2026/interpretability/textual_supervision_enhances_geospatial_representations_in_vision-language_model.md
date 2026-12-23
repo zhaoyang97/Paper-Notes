@@ -13,13 +13,17 @@ tags:
   - "模型操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textual Supervision Enhances Geospatial Representations in Vision-Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.07172](https://arxiv.org/abs/2606.07172)  
 **代码**: https://github.com/marceloslo/Textual-Supervision-Enhances-Geospatial-Representations  
 **领域**: 可解释性 / 多模态VLM  
-**关键词**: 地理空间表征, 线性探针, 机制可解释性, 文本监督, 模型操控
+**关键词**: 地理空间表征, 线性探针, 机制可解释性, 文本监督, 模型操控  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/](https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/)  
 
 ## 一句话总结
 作者用**层级线性探针**去问一个问题——视觉/多模态模型在没有任何地理监督的情况下，隐藏层里到底有没有"这张图拍在地球哪儿"的信息；结论是**带文本监督的 VLM（CLIP、LLaVA、Qwen、Gemma）远比纯视觉模型（ViT、DINOv2）更会编码经纬度**，而且这种地理信息集中在很少的几个维度里、甚至可以被"换维度"操控来改写模型生成的地名。

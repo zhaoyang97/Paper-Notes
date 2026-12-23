@@ -13,6 +13,9 @@ tags:
   - "reward sparsity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LANG: Reinforcement Learning for Multilingual Reasoning with Language-Adaptive Hint Guidance
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/fmm170/LANG  
 **领域**: 强化学习 / 多语言推理  
 **关键词**: 多语言推理、GRPO、hint-guided RL、语言一致性、reward sparsity  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/](https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/)  
 
 ## 一句话总结
 LANG 用同语种推理 hint 启动多语言数学推理 RL，再通过余弦衰减和按语言难度自适应关停 hint，让模型在保持语言一致性的同时提升非英语推理准确率。

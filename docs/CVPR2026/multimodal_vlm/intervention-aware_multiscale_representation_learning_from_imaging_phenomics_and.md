@@ -13,13 +13,17 @@ tags:
   - "弱配对数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervention-Aware Multiscale Representation Learning from Imaging Phenomics and Perturbation Transcriptomics
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.22832](https://arxiv.org/abs/2604.22832)  
 **代码**: https://github.com/The-Real-JerryChen/BioMicroscopyProfiler (有)  
 **领域**: 多模态VLM / 计算生物学 / 表示学习  
-**关键词**: 表型筛选, 知识蒸馏, 扰动转录组, 药物发现, 弱配对数据
+**关键词**: 表型筛选, 知识蒸馏, 扰动转录组, 药物发现, 弱配对数据  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/](https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/)  
 
 ## 一句话总结
 用配对的扰动转录组（RNA-seq）作为"特权信息"在训练期指导显微图像编码器学习——通过一个"转录组条件教师 → 纯图像学生"的蒸馏框架，把药物作用的机制信号灌进图像表征，使得测试时只用显微图像就能对**未见过的药物/基因扰动**做 one-shot 迁移和药物-靶基因发现，显著优于自监督（MAE/DINO）和对齐（CLIP-style）基线。

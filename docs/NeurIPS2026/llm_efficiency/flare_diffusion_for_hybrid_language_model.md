@@ -10,13 +10,17 @@ tags:
   - Efficient Inference
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Diffusion for Hybrid Language Model
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01774](https://arxiv.org/abs/2606.01774)  
 **代码**: [https://github.com/yuchen-zhu-zyc/FLARE](https://github.com/yuchen-zhu-zyc/FLARE)  
 **领域**: LLM效率  
-**关键词**: 扩散大语言模型, 混合注意力架构, Gated DeltaNet, 状态调度, 投机解码
+**关键词**: 扩散大语言模型, 混合注意力架构, Gated DeltaNet, 状态调度, 投机解码  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/](https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "镶嵌表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URICA: A Uniformity Region Affine Identifier Capture Algorithm for Arbitrary Region Retrieval in Pathology Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_URICA_A_Uniformity_Region_Affine_Identifier_Capture_Algorithm_for_Arbitrary_CVPR_2026_paper.html)  
 **代码**: https://github.com/HKUSTMDI/URICA-CVPR26  
 **领域**: 医学图像  
-**关键词**: 全切片图像检索, 病理图像, 任意区域检索, 仿射不变, 镶嵌表示
+**关键词**: 全切片图像检索, 病理图像, 任意区域检索, 仿射不变, 镶嵌表示  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/](https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/)  
 
 ## 一句话总结
 URICA 把全切片病理图像（WSI）的区域检索重新定义成「任意空间变换下的语义最优匹配问题」，用语义镶嵌（semantic tessellation）把基础模型的 patch 特征组织成几何感知的区域描述子，再用对旋转/缩放不变的「仿射标识符」做一致性匹配，在 24,811 张 TCGA WSI 上把切片级检索准确率做到 98.38%，并首次支持任意朝向、任意大小区域的检索。

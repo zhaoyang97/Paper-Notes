@@ -13,6 +13,9 @@ tags:
   - "实时ISP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Real-Time Raw-to-Raw Denoising for Extreme Low-Light Ultra HD Video on Mobile Devices
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（项目页见论文，未公开代码）  
 **领域**: 图像/视频复原  
 **关键词**: RAW视频去噪, 极暗光, 移动端部署, 结构重参数化, 实时ISP  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/](https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/)  
 
 ## 一句话总结
 针对手机在 <1lx 极暗光下拍 4K/8K 视频噪声大、又必须满足 <33ms 延迟和 <250mA 功耗的难题，三星这篇论文给出一套从「混合数据集构建 → 轻量 mRLFB 去噪网络 → 蒸馏/重参数化/量化部署优化」的端到端工程方案，做出一个能直接插进商用 ISP 管线（raw 进 raw 出、保留 CFA）的实时去噪器，在骁龙 NPU 上 4K@30fps 运行，PSNR 与重型 SOTA 持平但延迟/功耗低一个数量级。

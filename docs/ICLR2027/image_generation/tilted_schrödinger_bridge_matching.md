@@ -13,13 +13,17 @@ tags:
   - "无配对图像翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tilted Schrödinger Bridge Matching
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.34642](https://arxiv.org/abs/2609.34642)  
 **OpenReview**: [https://openreview.net/forum?id=k6thgLDk5O](https://openreview.net/forum?id=k6thgLDk5O)  
 **领域**: 图像生成  
-**关键词**: 薛定谔桥, 奖励倾斜, 随机最优控制, 伴随匹配, 无配对图像翻译
+**关键词**: 薛定谔桥, 奖励倾斜, 随机最优控制, 伴随匹配, 无配对图像翻译  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/](https://papernotes.org/ICLR2027/image_generation/tilted_schrödinger_bridge_matching/)  
 
 ## 一句话总结
 本文提出 Tilted Schrödinger Bridge Matching（TSBM），通过将预训练薛定谔桥作为相对参考测度并交替执行控制器匹配与校正器匹配，在保持源分布不变的前提下精确微调出目标边缘分布按 $p_1^r \propto p_1 e^r$ 倾斜的新薛定谔桥，在 Colored MNIST 和 CelebA 无配对图像翻译中以与原模型相同的推理开销取得最优的泛化奖励与视觉保真度。

@@ -13,13 +13,17 @@ tags:
   - "源域亲和度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measurement Plasticity: Sensor-Level Adaptation for Vision–Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2512.12571](https://arxiv.org/abs/2512.12571)  
 **代码**: 待确认  
 **领域**: 多模态VLM（测试时自适应 / 传感器级适应）  
-**关键词**: 视觉语言模型, 测试时自适应, 物理提示, 曝光三角, 源域亲和度
+**关键词**: 视觉语言模型, 测试时自适应, 物理提示, 曝光三角, 源域亲和度  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/measurement_plasticity_sensor-level_adaptation_for_vision-language_models/)  
 
 ## 一句话总结
 这篇论文把视觉语言模型（VLM）的测试时自适应（TTA）从"调模型/调 token"搬到了"调相机/调光子"——把相机的曝光三角（ISO、快门、光圈）当作可控的"物理提示"，在拍摄阶段就用源域亲和度选出多个物理视图、再经熵过滤和硬投票聚合，无需任何梯度或改模型，就在传感器级分布偏移下显著超过只在数字域做适应的 TTA 方法。

@@ -13,13 +13,17 @@ tags:
   - "Hessian-free 估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Destructive Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ERNpUGr8M5](https://openreview.net/forum?id=ERNpUGr8M5)  
 **代码**: https://github.com/ZJUWYH/seam  
 **领域**: AI安全 / 对齐 / 有害微调防御  
-**关键词**: 有害微调攻击, 自毁模型, 梯度耦合, 对齐增强, Hessian-free 估计
+**关键词**: 有害微调攻击, 自毁模型, 梯度耦合, 对齐增强, Hessian-free 估计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/)  
 
 ## 一句话总结
 本文提出 SEAM，一种对齐阶段的防御方法：通过让良性任务与有害任务的梯度方向"反着走"，把 LLM 训练成"自毁模型"——正常任务照常微调，一旦被有害数据微调就会大幅退化甚至彻底崩坏，让攻击者陷入"弱攻击破不了、强攻击模型自爆"的两难。

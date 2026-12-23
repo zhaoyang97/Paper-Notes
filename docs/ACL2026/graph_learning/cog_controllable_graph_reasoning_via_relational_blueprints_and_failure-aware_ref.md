@@ -13,13 +13,17 @@ tags:
   - "training-free agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoG: Controllable Graph Reasoning via Relational Blueprints and Failure-Aware Refinement over Knowledge Graphs
 
 **会议**: ACL 2026  
 **arXiv**: [2601.11047](https://arxiv.org/abs/2601.11047)  
 **代码**: https://github.com/zjukg/CoG (有)  
 **领域**: 图学习 / KG 推理  
-**关键词**: 知识图谱问答, dual-process, 关系蓝图, 失败感知回溯, training-free agent
+**关键词**: 知识图谱问答, dual-process, 关系蓝图, 失败感知回溯, training-free agent  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/](https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/)  
 
 ## 一句话总结
 CoG 是一个 training-free 的 KGQA 框架，把 Kahneman 的 Dual-Process Theory 落到 KG 推理上：System 1 离线把训练集 SPARQL 蒸馏成"关系蓝图"模板库，在线作为软结构约束指导 candidate relation 的 rerank 与剪枝；System 2 在搜索停滞时触发证据条件反思和定向回溯，纠正前期错误决策；在 CWQ / WebQSP / GrailQA 三个多跳 KGQA 基准上同时拿到 SOTA 准确率（GPT-4 backbone CWQ 77.8、WebQSP 89.7、GrailQA 86.4）和最低成本（CWQ 比 PoG 少 13% token、少 12% call）。

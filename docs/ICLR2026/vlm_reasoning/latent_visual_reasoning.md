@@ -13,6 +13,9 @@ tags:
   - "细粒度视觉理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Visual Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（论文承诺后续放出代码与模型权重）  
 **领域**: 多模态视觉推理 / MLLM  
 **关键词**: 隐空间推理, 视觉语义重建, MLLM, GRPO, 细粒度视觉理解  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/)  
 
 ## 一句话总结
 LVR 让多模态大模型不再只在文本空间里"想"，而是用 LLM 的最后隐状态直接在视觉嵌入空间里自回归地重建出与问题相关的视觉语义（"先看后说"），并配合改造版 GRPO 强化学习，在感知密集型 VQA 任务上显著超越"Think about/with Images"两类范式。

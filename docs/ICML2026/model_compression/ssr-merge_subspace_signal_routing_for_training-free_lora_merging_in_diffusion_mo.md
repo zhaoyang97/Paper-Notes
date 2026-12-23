@@ -13,13 +13,17 @@ tags:
   - "最小二乘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSR-Merge: Subspace Signal Routing for Training-Free LoRA Merging in Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.10617](https://arxiv.org/abs/2606.10617)  
 **代码**: https://github.com/nagara214/SSR-Merge  
 **领域**: 模型压缩 / LoRA 合并 / 扩散模型  
-**关键词**: LoRA合并, 免训练, 信号路由, 子空间, 最小二乘
+**关键词**: LoRA合并, 免训练, 信号路由, 子空间, 最小二乘  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/](https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/)  
 
 ## 一句话总结
 把多个 LoRA 合并这件事从"参数空间做算术"改成"在统一子空间里路由内部信号"：先沿 rank 维拼出统一子空间，再用一个由二阶统计闭式构造的路由器 $R=\mathbf{Q}\mathbf{G}^{-1}$（去相关 + 定向引导）把混叠信号导向各自任务，理论上等价于最小二乘最优解，免训练、流式更新、零推理开销，在 FLUX.1-dev 上显著超过 TIES/DARE 等 SOTA。

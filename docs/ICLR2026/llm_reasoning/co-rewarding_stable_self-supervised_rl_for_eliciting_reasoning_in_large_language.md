@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.00410](https://arxiv.org/abs/2508.00410)  
 **代码**: [https://github.com/tmlr-group/Co-rewarding](https://github.com/tmlr-group/Co-rewarding)  
 **领域**: 强化学习  
-**关键词**: 自监督RL, 无标签推理, 训练崩溃, GRPO, 对比学习
+**关键词**: 自监督RL, 无标签推理, 训练崩溃, GRPO, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/](https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/)  
 
 ## 一句话总结
 Co-rewarding 提出自监督 RL 框架，通过数据侧（对比改写问题的跨视角一致性）和模型侧（EMA 教师模型提供伪标签）两种互补监督方式，解决自奖励 RL 中的训练崩溃问题，在无人工标签条件下多项数学推理基准上达到甚至超过 RLVR（有标签）的性能。

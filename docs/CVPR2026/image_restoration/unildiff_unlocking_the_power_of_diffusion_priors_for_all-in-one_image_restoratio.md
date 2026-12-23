@@ -13,12 +13,16 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniLDiff: Unlocking the Power of Diffusion Priors for All-in-One Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_UniLDiff_Unlocking_the_Power_of_Diffusion_Priors_for_All-in-One_Image_CVPR_2026_paper.html)  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: All-in-One 图像恢复, 潜在扩散模型, 退化感知特征融合, 细节专家模块, MoE
+**关键词**: All-in-One 图像恢复, 潜在扩散模型, 退化感知特征融合, 细节专家模块, MoE  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/](https://papernotes.org/CVPR2026/image_restoration/unildiff_unlocking_the_power_of_diffusion_priors_for_all-in-one_image_restoratio/)  
 
 ## 一句话总结
 UniLDiff 以 Stable Diffusion XL 为底座搭一个统一图像恢复框架，用「退化感知特征融合 DAFF」把低质特征在每个去噪步动态注入扩散轨迹、用解码器里的「细节专家模块 DAEM」靠 MoE 找回 VAE 压缩丢掉的高频细节，在多任务、复合退化与零样本真实退化上都拿到 SOTA 感知质量。

@@ -13,13 +13,17 @@ tags:
   - "BEV 检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-Space: Enhancing Heterogeneous Collaborative Perception with Ground Truth Feature Space
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fwTRpXMsxB](https://openreview.net/forum?id=fwTRpXMsxB)  
 **代码**: https://github.com/KingScar/GT-Space (有)  
 **领域**: 自动驾驶 / V2X 协同感知  
-**关键词**: 协同感知, 异构特征对齐, 公共特征空间, 对比学习, BEV 检测
+**关键词**: 协同感知, 异构特征对齐, 公共特征空间, 对比学习, BEV 检测  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/](https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/)  
 
 ## 一句话总结
 GT-Space 用真值标注（物体框）构造一个统一的 BEV「公共特征空间」作为对齐锚点，让每个异构智能体只需训练一个轻量 projector 就能把自己的特征投到这个空间里融合，配合跨模态组合对比损失，在 OPV2V / V2XSet / RCooper 上的异构协同 3D 检测精度全面超过需要重训编码器或两两适配的现有方法。

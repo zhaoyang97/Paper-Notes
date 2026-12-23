@@ -15,13 +15,17 @@ tags:
   - "motion transfer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion Prompting: Controlling Video Generation with Motion Trajectories
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02700](https://arxiv.org/abs/2412.02700)  
 **代码**: [https://motion-prompting.github.io/](https://motion-prompting.github.io/)  
 **领域**: 视频生成  
-**关键词**: motion prompting, video diffusion, point trajectories, ControlNet, camera control, object control, motion transfer
+**关键词**: motion prompting, video diffusion, point trajectories, ControlNet, camera control, object control, motion transfer  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/](https://papernotes.org/CVPR2025/video_generation/motion_prompting_controlling_video_generation_with_motion_trajectories/)  
 
 ## 一句话总结
 

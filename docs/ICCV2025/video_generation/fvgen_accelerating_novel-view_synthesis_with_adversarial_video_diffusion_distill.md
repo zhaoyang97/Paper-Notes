@@ -13,13 +13,17 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVGen: Accelerating Novel-View Synthesis with Adversarial Video Diffusion Distillation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.06392](https://arxiv.org/abs/2508.06392)  
 **代码**: [https://wbteng9526.github.io/fvgen/](https://wbteng9526.github.io/fvgen/)  
 **领域**: 视频生成  
-**关键词**: 新视角合成, 视频扩散蒸馏, 对抗训练, 软化反向KL散度, 少步采样
+**关键词**: 新视角合成, 视频扩散蒸馏, 对抗训练, 软化反向KL散度, 少步采样  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/](https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/)  
 
 ## 一句话总结
 

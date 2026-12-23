@@ -13,13 +13,17 @@ tags:
   - "大运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamMover: Leveraging the Prior of Diffusion Models for Image Interpolation with Large Motion
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.09605](https://arxiv.org/abs/2409.09605)  
 **代码**: [项目页面](https://dreamm0ver.github.io)  
 **领域**: 图像生成  
-**关键词**: 图像插值, 扩散模型先验, 光流估计, 语义一致性, 大运动
+**关键词**: 图像插值, 扩散模型先验, 光流估计, 语义一致性, 大运动  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/](https://papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)  
 
 ## 一句话总结
 

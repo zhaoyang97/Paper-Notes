@@ -13,6 +13,9 @@ tags:
   - "Greedy Traversal Clustering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTR-Suite: A Framework for Evaluating and Synthesizing Conversational Retrieval Benchmarks
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/rangehow/mtr-suite  
 **领域**: 信息检索 / Conversational Retrieval  
 **关键词**: 对话检索, RAG评测, 合成基准, LLM-as-a-Judge, Greedy Traversal Clustering  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/](https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/)  
 
 ## 一句话总结
 MTR-Suite 提出一套从 benchmark 审计、对话数据合成到检索评测的完整框架，用 MTR-Eval 诊断标注质量，用 MTR-Pipeline 以约 1/400 人工成本生成高难度多轮检索基准 MTR-Bench。

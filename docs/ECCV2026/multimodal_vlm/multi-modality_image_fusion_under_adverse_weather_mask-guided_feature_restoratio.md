@@ -13,13 +13,17 @@ tags:
   - "跨模态注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modality Image Fusion under Adverse Weather: Mask-Guided Feature Restoration and Interaction
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26812](https://arxiv.org/abs/2606.26812)  
 **代码**: [https://github.com/ixilai/AMG-Fuse](https://github.com/ixilai/AMG-Fuse) (有)  
 **领域**: 多模态VLM  
-**关键词**: 多模态图像融合, 红外可见光融合, 恶劣天气图像恢复, 掩码引导学习, 跨模态注意力
+**关键词**: 多模态图像融合, 红外可见光融合, 恶劣天气图像恢复, 掩码引导学习, 跨模态注意力  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/](https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/)  
 
 ## 一句话总结
 AMG-Fuse 提出掩码引导的恶劣天气多模态图像融合框架，通过从"伪真值"（Pseudo Ground Truth）中解耦模态贡献掩码，结合掩码引导特征提取模块（MFEM）中的跨模态交叉注意力（MCCA）、掩码引导学习策略（MGLS）和任务耦合退化感知学习策略（TDAS），在统一网络中同时完成特征恢复与跨模态交互，在雪/雨/雾三类恶劣天气及真实场景下全面超越 SOTA，并在下游目标检测任务中取得最优 mAP。

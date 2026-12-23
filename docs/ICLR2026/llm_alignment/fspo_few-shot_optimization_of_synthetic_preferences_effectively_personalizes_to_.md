@@ -14,6 +14,9 @@ tags:
   - "奖励建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSPO: Few-Shot Optimization of Synthetic Preferences Effectively Personalizes to Real Users
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（论文提供匿名仓库，基于 DPO 官方代码库）  
 **领域**: LLM 对齐 / 个性化偏好优化  
 **关键词**: 个性化对齐, 元学习, 少样本偏好优化, 合成偏好数据, Sim2Real, 奖励建模  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/](https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/)  
 
 ## 一句话总结
 把奖励建模重构成"以用户为任务"的黑盒元学习问题，用少样本上下文偏好让 LLM 快速推断每个用户的个性化奖励函数，并配合百万级合成偏好数据集（强调多样性 + 结构性）实现从合成用户到真实用户的迁移，在开放式问答上对真人取得 70% 胜率。

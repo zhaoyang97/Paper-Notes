@@ -13,6 +13,9 @@ tags:
   - "属性中心表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT-Distill: Open-Set Fine-Grained Retrieval via Generative Curriculum Knowledge
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: 知识蒸馏, 开集细粒度检索, 扩散Transformer, 课程蒸馏, 属性中心表示  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/](https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/)  
 
 ## 一句话总结
 把预训练文生图扩散 Transformer（DiT）在去噪过程中编码的"由粗到细的生成课程知识"先精炼、再蒸馏进一个轻量 ViT 检索骨干，让小模型在推理时完全甩掉 DiT，却能在开集细粒度检索（OSFR）上把 R@1 大幅刷高（CUB 上 +9.8%、Stanford Cars 上 +18.6%）。

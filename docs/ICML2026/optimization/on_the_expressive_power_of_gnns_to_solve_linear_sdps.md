@@ -13,13 +13,17 @@ tags:
   - "warm-start"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressive Power of GNNs to Solve Linear SDPs
 
 **会议**: ICML 2026  
 **arXiv**: [2604.27786](https://arxiv.org/abs/2604.27786)  
 **代码**: 未公开  
 **领域**: 优化 / 图神经网络 / 学习优化  
-**关键词**: 半定规划, GNN 表达力, Weisfeiler-Leman, PDHG, warm-start
+**关键词**: 半定规划, GNN 表达力, Weisfeiler-Leman, PDHG, warm-start  
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/](https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/)  
 
 ## 一句话总结
 本文从 Weisfeiler–Leman 层级的角度首次刻画了学习线性 SDP 解所需的最小 GNN 表达力，证明标准的变量-约束二部图消息传递（VC-WL）和高阶 VC-2-WL 都不够，而 2-FWL 等价的 VC-2-FWL 架构足以仿真 PDHG 求解器的更新步骤，并在合成与 SDPLIB 上把高质量预测用作 warm-start，最多带来约 80% 的加速。

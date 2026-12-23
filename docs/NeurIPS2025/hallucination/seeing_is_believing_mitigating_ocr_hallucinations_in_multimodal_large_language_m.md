@@ -13,13 +13,17 @@ tags:
   - "视觉退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing is Believing? Mitigating OCR Hallucinations in Multimodal Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.20168](https://arxiv.org/abs/2506.20168)  
 **代码**: [https://huggingface.co/datasets/bytedance-research/KIE-HVQA](https://huggingface.co/datasets/bytedance-research/KIE-HVQA) (数据集公开)  
 **领域**: 幻觉检测  
-**关键词**: OCR幻觉, 文档理解, 强化学习, GRPO, 视觉退化
+**关键词**: OCR幻觉, 文档理解, 强化学习, GRPO, 视觉退化  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/](https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/)  
 
 ## 一句话总结
 针对多模态大模型在退化文档场景下的OCR幻觉问题，提出首个退化文档幻觉评测基准KIE-HVQA，并设计基于GRPO的多目标奖励强化学习框架，在7B参数模型上实现比GPT-4o高约28%的幻觉抑制准确率提升。

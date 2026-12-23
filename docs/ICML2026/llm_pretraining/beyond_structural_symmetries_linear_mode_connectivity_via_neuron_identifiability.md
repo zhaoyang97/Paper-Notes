@@ -13,6 +13,9 @@ tags:
   - "损失景观"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Structural Symmetries: Linear Mode Connectivity via Neuron Identifiability
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/vuenc/neuron-identifiability  
 **领域**: 优化与理论  
 **关键词**: 参数对称性, 神经元可辨识性, 线性模式连通性, 模型合并, 损失景观  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/](https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/)  
 
 ## 一句话总结
 

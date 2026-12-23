@@ -12,13 +12,17 @@ tags:
   - "大场景数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Crowd Tracking Transformer with View-Ground Interactions Under Large Real-World Scenes
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19318](https://arxiv.org/abs/2604.19318)  
 **代码**: https://github.com/zqyq/MVTrackTrans  
 **领域**: 多视角跟踪 / 目标检测  
-**关键词**: 多视角人群跟踪、Transformer、视图-地面交互、BEV、大场景数据集
+**关键词**: 多视角人群跟踪、Transformer、视图-地面交互、BEV、大场景数据集  
+**网页版**: [https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/](https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/)  
 
 ## 一句话总结
 首次把多视角人群跟踪从 Wildtrack/MultiviewX 这类几十帧小场景推进到上百米的大规模真实场景，提出一个完全基于 Transformer 的模型 MVTrackTrans（在地面 BEV 空间做跟踪 + 视图-地面交叉注意力补全外观信息），并配套发布两个大场景长序列数据集 MVCrowdTrack 与 CityTrack，在大数据集上 MOTA/IDF1 全面领先 CNN 方法。

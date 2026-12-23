@@ -13,6 +13,9 @@ tags:
   - "构象 ensemble"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称代码已在公开仓库提供，缓存中未给出具体链接  
 **领域**: 计算生物 / 蛋白质结构生成  
 **关键词**: 蛋白质设计, 几何预训练, SE(3)刚体表示, Flow Matching, 构象 ensemble  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/](https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/)  
 
 ## 一句话总结
 RigidSSL 把蛋白质骨架表示为残基级刚体序列，先在 AFDB 静态结构上学习 SE(3) 扰动下稳定的几何先验，再用 MD 轨迹学习真实构象转移，从而提升蛋白质骨架生成、motif scaffolding 和 GPCR 构象 ensemble 生成的设计性、多样性与生物物理合理性。

@@ -13,13 +13,17 @@ tags:
   - "联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSJoE: Jointly Evolving MLLM and Sampler for Efficient Long-Form Video Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22932](https://arxiv.org/abs/2602.22932)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 长视频理解, 关键帧采样, 强化学习, GRPO, 联合优化
+**关键词**: 长视频理解, 关键帧采样, 强化学习, GRPO, 联合优化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/](https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/)  
 
 ## 一句话总结
 提出 MSJoE 框架，将 MLLM 和轻量关键帧采样器通过强化学习联合进化——MLLM 生成视觉查询引导帧检索，1D U-Net 采样器从 CLIP 相似度矩阵中学习选帧，两者端到端联合优化实现长视频问答中 +8% 的准确率提升。

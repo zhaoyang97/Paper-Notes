@@ -13,13 +13,17 @@ tags:
   - "token 范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MZi9SYPVz5](https://openreview.net/forum?id=MZi9SYPVz5)  
 **代码**: https://github.com/bingjunluo/ST-GridPool  
 **领域**: 多模态VLM / 视频理解 / VLM效率  
-**关键词**: 视频大模型, 视觉 token 压缩, 训练无关, 时空池化, token 范数
+**关键词**: 视频大模型, 视觉 token 压缩, 训练无关, 时空池化, token 范数  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/](https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/)  
 
 ## 一句话总结
 针对视频大语言模型把成千上万视觉 token 压缩进有限上下文时丢失时空信息的问题，提出训练无关的 ST-GridPool：用「金字塔时序网格化」在不同时间尺度上聚合帧 token 注入多粒度运动信息，再用「基于范数的空间池化」依据 token 的 L2 范数加权保留高信息量区域，在 LLaVA-Video / LLaVA-OneVision 上即插即用、不需重训就稳定涨点。

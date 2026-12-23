@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A More Word-like Image Tokenization for MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/snuviplab/DiVT  
 **领域**: 多模态VLM  
-**关键词**: 视觉投影器, 视觉token压缩, 语义聚类, 动态token预算, MLLM
+**关键词**: 视觉投影器, 视觉token压缩, 语义聚类, 动态token预算, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/a_more_word-like_image_tokenization_for_mllms/)  
 
 ## 一句话总结
 DiVT 用一个基于聚类的视觉投影器替换 LLaVA 里的 MLP projector，把 ViT 的 patch 特征按语义聚成"视觉词"、每个簇生成一个 token，token 数量随图像复杂度自适应，仅靠语言建模目标训练；在 8 个多模态 benchmark 上用 1/4 甚至 1/40 的视觉 token 就追平或超过满分辨率基线。

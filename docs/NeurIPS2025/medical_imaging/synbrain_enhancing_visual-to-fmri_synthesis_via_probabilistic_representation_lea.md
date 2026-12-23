@@ -13,13 +13,17 @@ tags:
   - "少样本适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynBrain: Enhancing Visual-to-fMRI Synthesis via Probabilistic Representation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.10298](https://arxiv.org/abs/2508.10298)  
 **代码**: [GitHub](https://github.com/MichaelMaiii/SynBrain)  
 **领域**: 可解释性  
-**关键词**: 视觉-fMRI合成, 变分自编码器, 概率表示学习, 脑编码, 少样本适应
+**关键词**: 视觉-fMRI合成, 变分自编码器, 概率表示学习, 脑编码, 少样本适应  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/](https://papernotes.org/NeurIPS2025/medical_imaging/synbrain_enhancing_visual-to-fmri_synthesis_via_probabilistic_representation_lea/)  
 
 ## 一句话总结
 

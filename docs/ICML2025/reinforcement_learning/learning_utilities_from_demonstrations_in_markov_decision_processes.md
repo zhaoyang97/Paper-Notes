@@ -13,13 +13,17 @@ tags:
   - "MDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Utilities from Demonstrations in Markov Decision Processes
 
 **会议**: ICML 2025  
 **arXiv**: [2409.17355](https://arxiv.org/abs/2409.17355)  
 **代码**: 无  
 **领域**: Reinforcement Learning / Inverse RL  
-**关键词**: 效用学习, 风险敏感行为, 逆强化学习, 效用函数, MDP
+**关键词**: 效用学习, 风险敏感行为, 逆强化学习, 效用函数, MDP  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/](https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/)  
 
 ## 一句话总结
 本文提出 Utility Learning (UL) 问题，通过从演示中推断智能体的效用函数来捕捉其风险态度，设计了两个可证明高效的算法并分析了样本复杂度和可辨识性。

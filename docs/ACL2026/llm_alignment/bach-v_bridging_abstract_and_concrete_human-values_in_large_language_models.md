@@ -13,13 +13,17 @@ tags:
   - "抽象-具体落地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BACH-V: Bridging Abstract and Concrete Human-Values in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2601.14007](https://arxiv.org/abs/2601.14007)  
 **代码**: 无  
 **领域**: LLM 对齐 / 价值观 / 可解释性  
-**关键词**: 价值表示, 概念探针, 激活引导, 对齐机制, 抽象-具体落地
+**关键词**: 价值表示, 概念探针, 激活引导, 对齐机制, 抽象-具体落地  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/](https://papernotes.org/ACL2026/llm_alignment/bach-v_bridging_abstract_and_concrete_human-values_in_large_language_models/)  
 
 ## 一句话总结
 本文提出 abstraction-grounding 框架，把 LLM 的概念理解拆成"抽象-抽象 / 抽象-具体 / 具体-具体"三层，并用概念探针 + 激活引导在 6 个开源 LLM、10 个价值维度上证明：LLM 内部确实存在结构化的价值表示，能跨抽象层迁移、并因果地驱动具体决策。

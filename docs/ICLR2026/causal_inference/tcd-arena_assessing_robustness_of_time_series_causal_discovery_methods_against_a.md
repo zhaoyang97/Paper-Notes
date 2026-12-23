@@ -13,13 +13,17 @@ tags:
   - "模型集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCD-Arena: Assessing Robustness of Time Series Causal Discovery Methods Against Assumption Violations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MtdrOCLAGY](https://openreview.net/forum?id=MtdrOCLAGY)  
 **代码**: https://github.com/TCD-Arena  
 **领域**: 因果推断 / 时间序列因果发现  
-**关键词**: 时间序列因果发现, 因果发现基准, 假设违反, 鲁棒性评估, 模型集成
+**关键词**: 时间序列因果发现, 因果发现基准, 假设违反, 鲁棒性评估, 模型集成  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/](https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/)  
 
 ## 一句话总结
 TCD-Arena 提出一个可扩展的时间序列因果发现鲁棒性测试套件，用 33 类逐步加剧的现实假设违反和约 3600 万次因果发现尝试系统评估 10 类方法，并发现不同算法的鲁棒性画像差异很大，简单集成在滞后图和摘要图上能进一步提升稳定性。

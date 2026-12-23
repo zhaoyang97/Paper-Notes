@@ -12,13 +12,17 @@ tags:
   - "惊异度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget, Anticipate and Adapt: Test Time Training for Long Videos
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26515](https://arxiv.org/abs/2606.26515)  
 **代码**: [https://github.com/rajatmodi62/ffn](https://github.com/rajatmodi62/ffn) (项目页)  
 **领域**: 语义分割  
-**关键词**: 测试时训练、长视频、语义分割、自适应窗口、惊异度
+**关键词**: 测试时训练、长视频、语义分割、自适应窗口、惊异度  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/](https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/)  
 
 ## 一句话总结
 提出 Frame Forgetting Network（FFN），通过只处理滑动窗口中退出/进入两帧的「遗忘—预测—适应」机制，将长视频测试时训练的计算复杂度从 O(k) 降至常数，并基于「惊异度」动态决定何时执行 TTT，在密集分割、深度估计和动作分类上达到更优的精度-效率权衡。

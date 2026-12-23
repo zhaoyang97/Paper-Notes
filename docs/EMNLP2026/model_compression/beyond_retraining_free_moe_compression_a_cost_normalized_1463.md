@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Retraining-Free MoE Compression: A Cost-Normalized Study of Post-Compression Adjustment
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1463/)  
 **代码**: [https://aidaslab.github.io/Post-Compression-Adjustment/](https://aidaslab.github.io/Post-Compression-Adjustment/)  
 **领域**: 模型压缩  
-**关键词**: 混合专家模型, MoE压缩, 专家剪枝与合并, 压缩后微调, 知识蒸馏
+**关键词**: 混合专家模型, MoE压缩, 专家剪枝与合并, 压缩后微调, 知识蒸馏  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/](https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/)  
 
 ## 一句话总结
 本文重新审视了免重训练（retraining-free）MoE压缩范式，指出压缩后检查点应被视作“压缩初始化”而非最终产物，并系统证明仅需 3,000 条样本单轮因果语言模型全参数微调，即可在可控 GPU 开销下挽回平均 37.3% 的性能掉点。

@@ -13,13 +13,17 @@ tags:
   - "坐标聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVP: Multiple View Prediction Improves GUI Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MVP_Multiple_View_Prediction_Improves_GUI_Grounding_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZJUSCL/MVP （有）  
 **领域**: 多模态VLM / GUI Agent  
-**关键词**: GUI定位、多视图推理、免训练、注意力裁剪、坐标聚类
+**关键词**: GUI定位、多视图推理、免训练、注意力裁剪、坐标聚类  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/)  
 
 ## 一句话总结
 针对 GUI 定位模型「截图轻微扰动就让坐标预测剧烈跳变」的不稳定性，提出免训练的 MVP 框架：用指令-视觉注意力裁出多个子视图各自独立预测，再把这些坐标做空间聚类、取最大簇中心作为最终输出，在 ScreenSpot-Pro 上把 Qwen3VL-32B 从 55.3 拉到 74.0。

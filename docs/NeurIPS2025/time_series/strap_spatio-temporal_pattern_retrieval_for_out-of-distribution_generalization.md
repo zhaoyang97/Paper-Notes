@@ -13,13 +13,17 @@ tags:
   - "模式库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StRap: Spatio-Temporal Pattern Retrieval for Out-of-Distribution Generalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19547](https://arxiv.org/abs/2505.19547)  
 **代码**: 无  
 **领域**: 时空预测 / 图神经网络  
-**关键词**: 时空图神经网络, OOD 泛化, 检索增强学习, 持续学习, 模式库
+**关键词**: 时空图神经网络, OOD 泛化, 检索增强学习, 持续学习, 模式库  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/](https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/)  
 
 ## 一句话总结
 

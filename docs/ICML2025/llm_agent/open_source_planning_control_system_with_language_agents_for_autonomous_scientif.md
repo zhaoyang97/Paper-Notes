@@ -13,13 +13,17 @@ tags:
   - "自主科学发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Source Planning & Control System with Language Agents for Autonomous Scientific Discovery
 
 **会议**: ICML 2025 (Workshop on Machine Learning for Astrophysics)  
 **arXiv**: [2507.07257](https://arxiv.org/abs/2507.07257)  
 **代码**: [https://github.com/CMBAgents/cmbagent](https://github.com/CMBAgents/cmbagent) (开源)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 科研自动化, Planning & Control, 宇宙学, LLM Agent, 自主科学发现
+**关键词**: 多智能体系统, 科研自动化, Planning & Control, 宇宙学, LLM Agent, 自主科学发现  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/](https://papernotes.org/ICML2025/llm_agent/open_source_planning_control_system_with_language_agents_for_autonomous_scientif/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOVE: Motion-Guided Few-Shot Video Object Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22061](https://arxiv.org/abs/2507.22061)  
 **代码**: [https://henghuiding.com/MOVE/](https://henghuiding.com/MOVE/)  
 **领域**: 分割 / 视频理解 / Few-Shot  
-**关键词**: few-shot video segmentation, motion understanding, video object segmentation, temporal modeling, benchmark
+**关键词**: few-shot video segmentation, motion understanding, video object segmentation, temporal modeling, benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/](https://papernotes.org/ICCV2025/segmentation/move_motion-guided_few-shot_video_object_segmentation/)  
 
 ## 一句话总结
 

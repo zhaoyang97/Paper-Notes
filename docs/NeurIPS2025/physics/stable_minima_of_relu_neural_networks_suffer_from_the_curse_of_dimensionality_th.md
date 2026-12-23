@@ -13,13 +13,17 @@ tags:
   - "非参数估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Minima of ReLU Neural Networks Suffer from the Curse of Dimensionality: The Neural Shattering Phenomenon
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.20779](https://arxiv.org/abs/2506.20779)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: 稳定极小值, ReLU网络, 维度灾难, 隐式偏置, 非参数估计
+**关键词**: 稳定极小值, ReLU网络, 维度灾难, 隐式偏置, 非参数估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/](https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/)  
 
 ## 一句话总结
 本文研究了两层过参数化 ReLU 网络中稳定极小值（flat minima）的泛化性质，证明虽然平坦性确实蕴含泛化，但其收敛速率随输入维度指数级恶化（即存在维度灾难），与不受维度灾难影响的低范数解（weight decay）形成指数级分离；并揭示了"neural shattering"现象作为高维失败的几何机制。

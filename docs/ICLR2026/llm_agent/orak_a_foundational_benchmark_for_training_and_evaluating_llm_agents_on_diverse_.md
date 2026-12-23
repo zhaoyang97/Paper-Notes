@@ -12,13 +12,17 @@ tags:
   - "微调数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orak: A Foundational Benchmark for Training and Evaluating LLM Agents on Diverse Video Games
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H1ncX6O6Yh](https://openreview.net/forum?id=H1ncX6O6Yh)  
 **代码**: https://github.com/krafton-ai/Orak （含 HuggingFace 数据集 KRAFTON/Orak）  
 **领域**: Agent / 数据集与基准  
-**关键词**: LLM Agent、游戏基准、MCP 接口、Agentic 模块、微调数据集
+**关键词**: LLM Agent、游戏基准、MCP 接口、Agentic 模块、微调数据集  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/](https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/)  
 
 ## 一句话总结
 Orak 用 MCP 即插即用接口把 12 款覆盖全部 6 大类型的真实视频游戏统一封装成基准，既能系统评测 LLM 的 agentic 模块（反思 / 规划 / 工具）效果，又随附一份专家 LLM 游玩轨迹微调数据集，把通用 LLM 转成有效的游戏 agent。

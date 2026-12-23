@@ -13,13 +13,17 @@ tags:
   - "条件扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doloris: Dual Conditional Diffusion Implicit Bridges with Sparsity Masking Strategy for Unpaired Single-Cell Perturbation Estimation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rvpDHfoTd2](https://openreview.net/forum?id=rvpDHfoTd2)  
 **代码**: https://github.com/ChangxiChi/Doloris  
 **领域**: 计算生物学 / 扩散模型 / 单细胞扰动预测  
-**关键词**: 单细胞扰动, 双扩散隐式桥, 非配对数据, 稀疏掩码, 条件扩散
+**关键词**: 单细胞扰动, 双扩散隐式桥, 非配对数据, 稀疏掩码, 条件扩散  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/](https://papernotes.org/ICLR2026/computational_biology/doloris_dual_conditional_diffusion_implicit_bridges_with_sparsity_masking_strate/)  
 
 ## 一句话总结
 Doloris 用两个共享高斯隐空间的条件扩散模型分别建模"未扰动细胞"和"扰动后细胞"的分布，靠隐式桥（DDIB）绕过单细胞测序"同一细胞测不到扰动前后两态"的非配对难题，再配一个稀疏掩码模型专门预测哪些基因被沉默，让扩散模型把力气花在真正表达的基因上，从而在遗传/分子扰动数据集上达到 SOTA 并保住单细胞响应的多样性。

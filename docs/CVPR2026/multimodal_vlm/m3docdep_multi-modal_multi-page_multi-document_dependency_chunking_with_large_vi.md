@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/m3docdep_multi-modal_multi-page_multi-document_dependency_chunking_with_large_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/m3docdep_multi-modal_multi-page_multi-document_dependency_chunking_with_large_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3DocDep: Multi-modal, Multi-page, Multi-document Dependency Chunking with Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shin_M3DocDep_Multi-modal_Multi-page_Multi-document_Dependency_Chunking_with_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 文档理解 / RAG  
-**关键词**: 文档分块, 依存树, 多模态文档解析, LVLM, 检索增强生成
+**关键词**: 文档分块, 依存树, 多模态文档解析, LVLM, 检索增强生成  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/m3docdep_multi-modal_multi-page_multi-document_dependency_chunking_with_large_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/m3docdep_multi-modal_multi-page_multi-document_dependency_chunking_with_large_vi/)  
 
 ## 一句话总结
 M3DocDep 用冻结的大视觉语言模型（LVLM）把长篇多页工业文档的版面块编码成多模态表示，先用 biaffine 打分 + MST 解码恢复一棵全局合法的"父子依存树"，再沿着这棵树切出保留章节层级和图表-标题绑定的检索块，从而在层级恢复（STEDS +28.5~39.6%）、检索（nDCG +1.1~15.3%）和问答（ANLS +4.5~15.3%）三个环节同时提升文档 RAG 效果。

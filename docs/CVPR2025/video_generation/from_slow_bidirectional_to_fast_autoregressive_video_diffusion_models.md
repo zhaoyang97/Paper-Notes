@@ -12,13 +12,17 @@ tags:
   - "实时视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Slow Bidirectional to Fast Autoregressive Video Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07772](https://arxiv.org/abs/2412.07772)  
 **代码**: [https://causvid.github.io/](https://causvid.github.io/) (项目页+代码)  
 **领域**: 扩散模型  
-**关键词**: 视频生成, 自回归扩散, 蒸馏, KV缓存, 实时视频
+**关键词**: 视频生成, 自回归扩散, 蒸馏, KV缓存, 实时视频  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/)  
 
 ## 一句话总结
 CausVid 通过非对称蒸馏将预训练的双向视频扩散 Transformer 蒸馏为因果自回归 4 步生成器，结合 ODE 初始化和 KV 缓存，实现 9.4 FPS 的流式视频生成（比 CogVideoX 快 160×），在 VBench-Long 基准上以 84.27 分排名第一。

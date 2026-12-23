@@ -12,13 +12,17 @@ tags:
   - "prior generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlurDM: A Blur Diffusion Model for Image Deblurring
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03979](https://arxiv.org/abs/2512.03979)  
 **代码**: [https://jin-ting-he.github.io/BlurDM/](https://jin-ting-he.github.io/BlurDM/)  
 **领域**: 图像生成  
-**关键词**: image deblurring, blur diffusion, dual diffusion, motion blur, prior generation
+**关键词**: image deblurring, blur diffusion, dual diffusion, motion blur, prior generation  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/](https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/)  
 
 ## 一句话总结
 提出 BlurDM，将运动模糊的物理形成过程（连续曝光导致渐进模糊累积）集成到扩散模型——双扩散前向（同时加噪声+模糊）+ 双去噪去模糊反向，作为隐空间先验生成器一致性增强 4 种去模糊方法在 4 个数据集上的效果，GoPro 平均 +0.31 dB，RealBlur-J 平均 +0.78 dB，仅增加 ~4 GFLOPs 和 ~9ms。

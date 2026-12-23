@@ -13,13 +13,17 @@ tags:
   - "GRPO强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AceTone: Bridging Words and Colors for Conditional Image Grading
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.00530](https://arxiv.org/abs/2604.00530)  
 **代码**: [https://github.com/martian422/AceTone](https://github.com/martian422/AceTone)  
 **领域**: 图像修复  
-**关键词**: 色彩调色, 3D-LUT, VQ-VAE tokenizer, VLM, GRPO强化学习
+**关键词**: 色彩调色, 3D-LUT, VQ-VAE tokenizer, VLM, GRPO强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/](https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/)  
 
 ## 一句话总结
 提出AceTone，首个支持文本和参考图像多模态条件色彩调色的统一框架，通过VQ-VAE将3D-LUT压缩为64个离散token，训练VLM预测LUT token序列，再用GRPO强化学习对齐色彩相似度和美学偏好，在风格迁移和指令调色上LPIPS改善50%。

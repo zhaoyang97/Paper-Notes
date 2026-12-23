@@ -13,6 +13,9 @@ tags:
   - "测试时搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Optimal Execution of Action Chunk Policies Beyond Demonstration Speed
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://clvrai.github.io/RACE/](https://clvrai.github.io/RACE/)  
 **代码**: 待开源（论文承诺发布完整代码与配置）  
 **领域**: 机器人 / 模仿学习 / 动作分块策略加速  
-**关键词**: 模仿学习, 动作分块, 时间最优路径参数化, 异步推理, 测试时搜索
+**关键词**: 模仿学习, 动作分块, 时间最优路径参数化, 异步推理, 测试时搜索  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/](https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/)  
 
 ## 一句话总结
 针对模仿学习（含 VLA）策略执行速度被演示速度死死卡住的问题，本文提出 RACE：把"动作"重定义为期望状态、对每个动作块做可达性感知的时间最优重定时、再用测试时搜索挑选最平滑可控的未来块，在不掉成功率的前提下把执行速度提到演示的 2 倍、原策略的 4 倍。

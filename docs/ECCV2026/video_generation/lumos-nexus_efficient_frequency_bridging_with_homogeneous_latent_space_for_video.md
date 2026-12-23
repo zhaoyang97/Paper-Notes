@@ -13,6 +13,9 @@ tags:
   - "训练高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lumos-Nexus: Efficient Frequency Bridging with Homogeneous Latent Space for Video Unified Generation
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目**: [https://jiazheng-xing.github.io/nexus-lumos-home/](https://jiazheng-xing.github.io/nexus-lumos-home/)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 统一视频生成, 频率桥接, 同质潜空间, 推理驱动生成, 训练高效
+**关键词**: 统一视频生成, 频率桥接, 同质潜空间, 推理驱动生成, 训练高效  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/](https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/)  
 
 ## 一句话总结
 Lumos-Nexus 提出一种训练高效的两阶段统一视频生成框架：训练时仅微调轻量生成器吸收 VLM 语义，推理时通过统一渐进频率桥接（UPFB）将生成责任从轻量生成器逐步移交给大容量预训练生成器，在共享同质潜空间中实现粗到细的视频合成，兼顾推理驱动的语义准确性与高保真视觉质量。

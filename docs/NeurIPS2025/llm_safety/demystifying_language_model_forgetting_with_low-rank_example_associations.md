@@ -13,13 +13,17 @@ tags:
   - "选择性回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Language Model Forgetting with Low-Rank Example Associations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.14026](https://arxiv.org/abs/2406.14026)  
 **代码**: [GitHub](https://github.com/AuCson/low-rank-forgetting)  
 **领域**: LLM安全  
-**关键词**: 灾难性遗忘, 低秩关联, 矩阵补全, 遗忘预测, 选择性回放
+**关键词**: 灾难性遗忘, 低秩关联, 矩阵补全, 遗忘预测, 选择性回放  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/](https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/)  
 
 ## 一句话总结
 发现 LLM 微调后上游样本遗忘与新学任务之间的关联矩阵具有低秩结构（rank-3 即 $R^2 > 0.69$），利用矩阵补全预测未见任务导致的遗忘，指导选择性回放以减轻遗忘。

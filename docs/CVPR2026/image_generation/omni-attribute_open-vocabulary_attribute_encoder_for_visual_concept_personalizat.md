@@ -13,13 +13,17 @@ tags:
   - "可组合生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Attribute: Open-vocabulary Attribute Encoder for Visual Concept Personalization
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10955](https://arxiv.org/abs/2512.10955)  
 **代码**: https://snap-research.github.io/omni-attribute (项目页)  
 **领域**: 扩散模型 / 图像个性化  
-**关键词**: 属性解耦, 开放词表编码器, 视觉概念个性化, 对比学习, 可组合生成
+**关键词**: 属性解耦, 开放词表编码器, 视觉概念个性化, 对比学习, 可组合生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/](https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/)  
 
 ## 一句话总结
 针对现有个性化方法用通用图像编码器（CLIP/DINOv2/VAE）提取的整体嵌入"什么都纠缠在一起"、容易把光照、衣着等无关信息一起搬过去（copy-and-paste 伪影）的问题，Omni-Attribute 让编码器同时吃「图像 + 一段文字属性描述」，专门学习只编码指定属性（身份/表情/光照/风格…）的开放词表嵌入；通过「正负属性配对数据 + 生成损失与对比损失双目标训练」，在属性检索、个性化、多属性组合三个任务上都取得 SOTA。

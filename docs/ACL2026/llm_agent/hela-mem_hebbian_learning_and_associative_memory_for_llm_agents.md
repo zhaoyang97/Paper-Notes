@@ -13,13 +13,17 @@ tags:
   - "扩散激活"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2604.16839](https://arxiv.org/abs/2604.16839)  
 **代码**: [GitHub](https://github.com/hela-mem)  
 **领域**: LLM Agent / 记忆系统  
-**关键词**: Hebbian学习, 联想记忆, 长期对话, 情景-语义双路径, 扩散激活
+**关键词**: Hebbian学习, 联想记忆, 长期对话, 情景-语义双路径, 扩散激活  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/](https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/)  
 
 ## 一句话总结
 HeLa-Mem 提出了一种受神经科学启发的 LLM 代理记忆架构，将对话历史建模为带 Hebbian 学习动力学的动态图——通过共激活强化记忆间连接、反思性蒸馏将枢纽记忆凝练为语义知识、双路径检索结合语义相似度和 Hebbian 扩散激活，在 LoCoMo 上以显著更少的 token 达到最优性能。

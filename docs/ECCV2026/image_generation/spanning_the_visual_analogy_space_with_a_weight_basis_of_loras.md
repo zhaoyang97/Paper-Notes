@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spanning the Visual Analogy Space with a Weight Basis of LoRAs
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.15727](https://arxiv.org/abs/2602.15727)  
 **代码**: 有（见项目主页）  
 **领域**: 扩散模型  
-**关键词**: 视觉类比, LoRA基分解, 图像编辑, 动态路由, 流匹配
+**关键词**: 视觉类比, LoRA基分解, 图像编辑, 动态路由, 流匹配  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/](https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/)  
 
 ## 一句话总结
 LoRWeB 用一组可学习的 LoRA 基（basis）替代单 LoRA 做视觉类比编辑：一个轻量 CLIP 编码器根据输入类比样本对动态计算 attention 权重，将 N 个基 LoRA 加权组合成任务专属的混合 LoRA 注入 Flux.1-Kontext，在推理仅比单 LoRA 慢 3% 的前提下实现了对未见变换类型的显著泛化提升。

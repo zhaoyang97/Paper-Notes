@@ -13,13 +13,17 @@ tags:
   - "开放词汇分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINOv2 Meets Text: A Unified Framework for Image- and Pixel-Level Vision-Language Alignment
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.16334](https://arxiv.org/abs/2412.16334)  
 **代码**: 无（Meta FAIR 内部项目）  
 **领域**: 分割 / 多模态VLM  
-**关键词**: DINOv2, 视觉语言对齐, LiT, 零样本分类, 开放词汇分割
+**关键词**: DINOv2, 视觉语言对齐, LiT, 零样本分类, 开放词汇分割  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/](https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/)  
 
 ## 一句话总结
 

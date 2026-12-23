@@ -13,6 +13,9 @@ tags:
   - "协同集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 (VLA)  
 **关键词**: Vision-Language-Action, 扩散策略, 自回归, 统一模型, 协同集成  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/](https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/)  
 
 ## 一句话总结
 HybridVLA 让同一个 LLM backbone 在同一条 token 序列里同时承担扩散去噪和自回归动作预测两种范式，并用基于置信度的协同集成自适应融合两者，仿真和真机分别比 SOTA 提升 17% 和 19%。

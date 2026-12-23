@@ -14,6 +14,9 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeRV-Diffusion: Diffuse Implicit Neural Representation for Video Synthesis
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 隐式神经表示 / 扩散模型  
 **关键词**: NeRV, INR, 视频扩散, 权重生成, 隐式 tokenizer, DiT  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/](https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/)  
 
 ## 一句话总结
 把一段视频压缩成一个"小型卷积网络的权重"（即 NeRV 这种隐式神经表示 INR），再让扩散 Transformer 直接在这组高斯分布的权重 token 上去噪生成新视频——从而绕开传统视频 tokenizer 的逐帧特征图与跨帧注意力，得到更紧凑、解码更快、且分辨率/时长开销次线性增长的视频生成框架。

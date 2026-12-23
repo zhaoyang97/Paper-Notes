@@ -16,6 +16,9 @@ tags:
   - "似然无关推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Posterior Estimation with Latent Basis Expansions
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 概率方法 / 摊销变分推断 / 仿真推断（SBI）  
 **关键词**: Neural Posterior Estimation, 变分族, 指数族, 基函数展开, 凸优化, 似然无关推断  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/](https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/)  
 
 ## 一句话总结
 把神经后验估计（NPE）的变分族改写成"对数密度 = 一组潜变量基函数的线性组合"——即一个用神经网络参数化的指数族，从而在低维后验投影上既保留高表达力、又把优化问题做成（边际）凸的，稳定地超越混合高斯和归一化流。

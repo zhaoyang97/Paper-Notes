@@ -13,12 +13,16 @@ tags:
   - "交叉层转码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsically Interpretable Attention via Sparse Post-Training
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.05865](https://arxiv.org/abs/2512.05865)  
 **领域**: 可解释性  
-**关键词**: 稀疏注意力, 机械可解释性, 事后训练, 激活补丁, 交叉层转码器
+**关键词**: 稀疏注意力, 机械可解释性, 事后训练, 激活补丁, 交叉层转码器  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/](https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/)  
 
 ## 一句话总结
 提出一种基于拉格朗日约束优化的稀疏注意力事后训练方法，在保持原有语言模型预训练损失几乎无损的前提下，将注意力连接边削减至 0.4% 以下，诱导模型形成紧凑、模块化的内生可解释计算回路。

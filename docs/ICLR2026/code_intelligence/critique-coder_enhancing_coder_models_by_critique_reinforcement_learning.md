@@ -13,13 +13,17 @@ tags:
   - "反思能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-Coder: Enhancing Coder Models by Critique Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tsuxIeLUsz](https://openreview.net/forum?id=tsuxIeLUsz)  
 **代码**: [项目页](https://tiger-ai-lab.github.io/Critique-Coder)  
 **领域**: 代码智能 / LLM 推理 / 强化学习  
-**关键词**: 批判强化学习, 代码生成, GRPO, 可验证奖励, 反思能力
+**关键词**: 批判强化学习, 代码生成, GRPO, 可验证奖励, 反思能力  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/](https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出"批判强化学习"（Critique Reinforcement Learning, CRL）——让模型对"问题-解答"对做出 True/False 判断、用判断是否正确作为可验证奖励，并把它和标准代码 RL 按 20%:80% 混合训练，得到的 Critique-Coder 在多个代码基准上一致超过纯 RL，8B 模型 LiveCodeBench(v5) 突破 60，并把批判能力迁移到逻辑推理任务。

@@ -13,13 +13,17 @@ tags:
   - "Sudoku-Extreme"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21488](https://arxiv.org/abs/2605.21488)  
 **代码**: https://github.com/locuslab/EqR (有)  
 **领域**: LLM推理 / 迭代潜变量推理 / 测试时计算扩展  
-**关键词**: 不动点动力系统, 吸引子, 权重共享迭代, 深度-广度扩展, Sudoku-Extreme
+**关键词**: 不动点动力系统, 吸引子, 权重共享迭代, 深度-广度扩展, Sudoku-Extreme  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/](https://papernotes.org/ICML2026/interpretability/equilibrium_reasoners_learning_attractors_enables_scalable_reasoning/)  
 
 ## 一句话总结
 本文把"通过迭代更新潜变量做推理"的模型重新解释为一个学到的吸引子动力系统，提出 Equilibrium Reasoners (EqR)：用随机初始化 + 路径噪声两条轻量训练干预塑造吸引子地形，配合"深度（迭代步数 $D$）+ 广度（多次随机重启 $B$）"两轴测试时扩展和基于残差收敛的选轨规则，在训练时最多 16 步迭代的前提下，把 Sudoku-Extreme 的精确准确率从 feedforward 的 2.6% 推到 99.8%（等效展开 40,000 层）。

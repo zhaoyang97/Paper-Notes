@@ -13,12 +13,16 @@ tags:
   - "内存高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value Matching: Scalable and Gradient-Free Reward-Guided Flow Adaptation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7iXt44Actj](https://openreview.net/forum?id=7iXt44Actj)  
 **领域**: 扩散模型 / 流匹配 / 奖励对齐  
-**关键词**: 流模型适配, 值函数学习, 随机最优控制, 不可微奖励, 内存高效
+**关键词**: 流模型适配, 值函数学习, 随机最优控制, 不可微奖励, 内存高效  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/](https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/)  
 
 ## 一句话总结
 把"用奖励适配大规模流/扩散模型"重新表述成随机最优控制问题，**只在线学习一个小的值网络**而冻结基模型，从而支持不可微（黑盒）奖励、按需调节显存，在图像与分子生成上用不到微调方法 5% 的显存达到可比性能。

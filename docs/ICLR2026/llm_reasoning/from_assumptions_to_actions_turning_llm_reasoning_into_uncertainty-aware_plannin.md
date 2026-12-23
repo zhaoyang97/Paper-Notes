@@ -13,6 +13,9 @@ tags:
   - "通信优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（匿名补充材料）  
 **领域**: LLM/NLP  
 **关键词**: 不确定性感知规划, LLM多智能体协作, 决策树, 部分可观测环境, 通信优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/](https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/)  
 
 ## 一句话总结
 

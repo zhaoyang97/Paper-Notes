@@ -13,6 +13,9 @@ tags:
   - "状态保持机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explore and Establish Synergistic Effects between Weight Pruning and Coreset Selection
 
 **会议**: AAAI 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Weilin Wan, Fan Yi, Weizhong Zhang, Quan Zhou, Cheng Jin (Fudan University)
 **代码**: 未公开  
 **领域**: 模型压缩  
-**关键词**: 权重剪枝, 核心集选择, 协同效应, 训练加速, 状态保持机制
+**关键词**: 权重剪枝, 核心集选择, 协同效应, 训练加速, 状态保持机制  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/](https://papernotes.org/AAAI2026/model_compression/explore_and_establish_synergistic_effects_between_weight_pruning_and_coreset_sel/)  
 
 ## 一句话总结
 

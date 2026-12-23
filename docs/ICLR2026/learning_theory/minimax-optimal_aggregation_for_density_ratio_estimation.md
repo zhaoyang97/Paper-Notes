@@ -16,6 +16,9 @@ tags:
   - "域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax-Optimal Aggregation for Density Ratio Estimation
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 密度比估计  
 **关键词**: density ratio estimation, model aggregation, minimax-optimal rates, hyperparameter selection, RKHS, self-concordant loss, domain adaptation  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/](https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/)  
 
 ## 一句话总结
 针对密度比估计（DRE）对超参数极度敏感的痛点，本文提出一种把多个不同超参训练出来的模型**线性聚合**的算法，通过最小化 Bregman 散度的上界得到解析的聚合权重，理论上**无需预知密度比光滑度**即可达到 minimax-optimal 收敛率，在 DRE 基准与大规模域适应任务上超过交叉验证与模型平均。

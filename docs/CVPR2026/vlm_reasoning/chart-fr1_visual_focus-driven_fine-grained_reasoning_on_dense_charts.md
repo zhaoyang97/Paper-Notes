@@ -13,6 +13,9 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chart-FR1: Visual Focus-Driven Fine-Grained Reasoning on Dense Charts
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/phkhub/Chart-FR1  
 **领域**: 多模态VLM  
 **关键词**: 图表推理, 视觉聚焦, 强化学习, GRPO, 思维链  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/](https://papernotes.org/CVPR2026/vlm_reasoning/chart-fr1_visual_focus-driven_fine-grained_reasoning_on_dense_charts/)  
 
 ## 一句话总结
 针对子图密集、图例标注繁多的「高信息密度图表」，Chart-FR1 用 `<focus>` 标签把推理步骤显式锚定到 OCR 文本和局部框区域（Focus-CoT），再用带「信息效率奖励 + 自适应 KL 惩罚」的 Focus-GRPO 做强化学习，把 Qwen2.5-VL-7B 在五个图表 benchmark 上平均拉高 6.1%，并反超 GPT-4o。

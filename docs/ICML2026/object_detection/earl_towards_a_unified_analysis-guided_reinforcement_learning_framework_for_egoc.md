@@ -13,13 +13,17 @@ tags:
   - "SAM2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EARL: Towards a Unified Analysis-Guided Reinforcement Learning Framework for Egocentric Interaction Reasoning and Pixel Grounding
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14742](https://arxiv.org/abs/2605.14742)  
 **代码**: https://github.com/yuggiehk/EARL  
 **领域**: 第一人称视觉 / MLLM / 像素级 grounding / 强化学习 (GRPO)  
-**关键词**: Ego-IRG、coarse-to-fine、Analysis-guided Feature Synthesizer、多面奖励、SAM2
+**关键词**: Ego-IRG、coarse-to-fine、Analysis-guided Feature Synthesizer、多面奖励、SAM2  
+**网页版**: [https://papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/](https://papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/)  
 
 ## 一句话总结
 EARL 用"粗解析-细响应"两阶段 MLLM 框架把第一视角交互理解任务（描述+答问+像素掩膜）做成统一管线：第一阶段输出整图交互的全局描述并把最后一层 hidden state 当作语义先验，再通过新的 Analysis-guided Feature Synthesizer 注入到第二阶段，用 GRPO + 三路奖励（格式/答案/grounding 准确率）联合训练，在 Ego-IRGBench 上 cIoU 反超 Seg-Zero 8.37%。

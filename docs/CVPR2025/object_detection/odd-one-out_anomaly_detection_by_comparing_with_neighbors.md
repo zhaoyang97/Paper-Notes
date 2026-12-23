@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Odd-One-Out: Anomaly Detection by Comparing with Neighbors
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.20099](https://arxiv.org/abs/2406.20099)  
 **代码**: [https://github.com/VICO-UoE/OddOneOutAD](https://github.com/VICO-UoE/OddOneOutAD)  
 **领域**: 3D视觉  
-**关键词**: 场景级异常检测、cross-instance matching、DINOv2 蒸馏、可微渲染、Slot voxel attention
+**关键词**: 场景级异常检测、cross-instance matching、DINOv2 蒸馏、可微渲染、Slot voxel attention  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/](https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/)  
 
 ## 一句话总结
 OddOneOutAD 把工业质检中的"在一组同类产品里找异常品"形式化为场景级异常检测：用稀疏 5 视角图像在 3D 体素空间构建对象表示，通过 DINOv2 知识蒸馏 + 可微渲染获得部件感知特征，再用 cross-instance sparse voxel attention 比较实例间相似度，识别每个实例是否异常；同时贡献 ToysAD-8K 与 PartsAD-15K 两个新基准。

@@ -13,13 +13,17 @@ tags:
   - "隐语义增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement
 
 **会议**: ACL 2026  
 **arXiv**: [2604.06155](https://arxiv.org/abs/2604.06155)  
 **代码**: [GitHub](https://github.com/QiminZhong/LSE-MTP)  
 **领域**: 世界模型 / LLM 表示学习  
-**关键词**: 多token预测, 世界模型, 信念状态, 结构性幻觉, 隐语义增强
+**关键词**: 多token预测, 世界模型, 信念状态, 结构性幻觉, 隐语义增强  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/](https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/)  
 
 ## 一句话总结
 从理论上分析了多 Token 预测（MTP）如何通过梯度耦合机制诱导表示收缩性从而促进信念状态的涌现，但同时揭示了 MTP 的"结构性幻觉"问题（隐空间中的非法捷径），并提出 LSE-MTP 框架通过隐一致性损失和语义锚定损失将预测锚定到真实隐状态轨迹，在合成图和真实曼哈顿出租车导航上显著改善路径合法性和鲁棒性。

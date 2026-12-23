@@ -13,13 +13,17 @@ tags:
   - "Pareto 最优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Reward Soups: Query-efficient Multi-Reward Guidance for Text-to-Image Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MNVxrgRcJV](https://openreview.net/forum?id=MNVxrgRcJV)  
 **代码**: https://github.com/EvaFlower/Sample-Reward-Soups-ICLR26  
 **领域**: 扩散模型 / 文本到图像生成 / 推理时对齐  
-**关键词**: 多奖励对齐, 推理时引导, 黑盒奖励, 搜索梯度, Pareto 最优
+**关键词**: 多奖励对齐, 推理时引导, 黑盒奖励, 搜索梯度, Pareto 最优  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/](https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/)  
 
 ## 一句话总结
 在不训练扩散模型的前提下，本文用"插值搜索梯度"代替"逐权重组合逐个查询黑盒奖励"，让文生图模型在推理时同时对齐多个黑盒奖励，且在去噪早期大幅减少奖励查询次数（最高省 2.7×），同时避免微调方法常见的奖励过优化。

@@ -13,13 +13,17 @@ tags:
   - "代码可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATGen: Adversarial Reinforcement Learning for Test Case Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Sxj4o3qXtl](https://openreview.net/forum?id=Sxj4o3qXtl)  
 **代码**: https://github.com/SIMONLQY/ATGen  
 **领域**: 代码智能 / 测试用例生成  
-**关键词**: 测试用例生成, 对抗强化学习, GRPO, 动态课程, 代码可靠性
+**关键词**: 测试用例生成, 对抗强化学习, GRPO, 动态课程, 代码可靠性  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/](https://papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/)  
 
 ## 一句话总结
 ATGen 把一个"测试用例生成器"和一个"对抗代码生成器"放进一个互相博弈的强化学习循环里——生成器越强，对手就被逼着造出越隐蔽的 bug，这种自动加难的动态课程打破了静态数据集的"固定难度天花板"，让 7B 模型的攻击成功率比 SFT 方法 UTGen 翻倍（36.99% vs 16.24%）。

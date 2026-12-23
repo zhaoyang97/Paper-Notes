@@ -13,6 +13,9 @@ tags:
   - "工业+医学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**:目标检测  
 **关键词**: 零样本异常检测, Vision Transformer, 无语言分支, 可学习token, 工业+医学  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/](https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/)  
 
 ## 一句话总结
 

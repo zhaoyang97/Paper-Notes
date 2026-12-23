@@ -13,6 +13,9 @@ tags:
   - "大语言模型智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=JZSS6Stlhv](https://openreview.net/forum?id=JZSS6Stlhv)  
 **代码**: [https://anonymous.4open.science/r/arbo-30C6/](https://anonymous.4open.science/r/arbo-30C6/)  
 **领域**: 强化学习  
-**关键词**: 奖励函数发现, 智能体黑盒优化, 强化学习控制, 样本效率, 大语言模型智能体
+**关键词**: 奖励函数发现, 智能体黑盒优化, 强化学习控制, 样本效率, 大语言模型智能体  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/)  
 
 ## 一句话总结
 本文提出智能体奖励黑盒优化框架 ARBO，用具备文件与命令行工具的 LLM 智能体在运行时自主检索完整评估历史并迭代生成奖励代码，取代预定义脚本搜索规则，在相同评估预算下将 Bi-DexHands 灵巧操作平均成功率较基线均值提升 29.9%，将电网调度得分提升 192.8%。

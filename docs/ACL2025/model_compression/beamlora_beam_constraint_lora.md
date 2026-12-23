@@ -13,13 +13,17 @@ tags:
   - "dynamic allocation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeamLoRA: Beam-Constraint Low-Rank Adaptation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13604](https://arxiv.org/abs/2502.13604)  
 **代码**: [https://github.com/gccnlp/BeamLoRA](https://github.com/gccnlp/BeamLoRA)  
 **领域**: 模型压缩  
-**关键词**: LoRA, parameter-efficient fine-tuning, rank importance, beam search, dynamic allocation
+**关键词**: LoRA, parameter-efficient fine-tuning, rank importance, beam search, dynamic allocation  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/](https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/)  
 
 ## 一句话总结
 BeamLoRA 发现 LoRA 模块中不同 rank 的重要性存在显著差异且随训练动态演变，受 beam search 启发，提出在训练过程中动态评估 rank 重要性、剪枝不重要的 rank 并将参数空间扩展给重要 rank，在固定总 rank 下提升性能，在三个基座模型的 12 个数据集上持续优于 LoRA 及其变体。

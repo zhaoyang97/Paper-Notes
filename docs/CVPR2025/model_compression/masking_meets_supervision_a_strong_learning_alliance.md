@@ -13,13 +13,17 @@ tags:
   - "正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masking Meets Supervision: A Strong Learning Alliance
 
 **会议**: CVPR 2025  
 **arXiv**: [2306.11339](https://arxiv.org/abs/2306.11339)  
 **代码**: [https://github.com/naver-ai/augsub](https://github.com/naver-ai/augsub)  
 **领域**: 模型压缩/训练优化  
-**关键词**: 监督学习, mask增强, 自蒸馏, ViT训练, 正则化
+**关键词**: 监督学习, mask增强, 自蒸馏, ViT训练, 正则化  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/](https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/)  
 
 ## 一句话总结
 

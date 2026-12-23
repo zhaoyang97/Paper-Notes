@@ -13,6 +13,9 @@ tags:
   - "自适应扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASAM: Multimodal Adaptive Sharpness-Aware Minimization for Heterogeneous Data Fusion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Orange2107/MASAM-Multimodal-Adaptive-SAM](https://github.com/Orange2107/MASAM-Multimodal-Adaptive-SAM)  
 **领域**: 多模态优化 / 平衡多模态学习  
 **关键词**: 模态不平衡, Sharpness-Aware Minimization, 损失曲面平坦度, 异构数据融合, 自适应扰动  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/](https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/)  
 
 ## 一句话总结
 把单模态里用来找平坦极小值的 SAM 改造成「模态自适应」版本：用一个自适应扰动分数挑出当前最强势的模态、只对它施加沿融合梯度方向的解耦扰动，从而在异构融合中同时缓解模态不平衡、把每个模态的编码器都拽进平坦区。

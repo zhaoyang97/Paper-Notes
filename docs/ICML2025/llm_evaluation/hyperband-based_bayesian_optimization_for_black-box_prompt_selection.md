@@ -15,13 +15,17 @@ tags:
   - "黑盒LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperband-based Bayesian Optimization for Black-box Prompt Selection
 
 **会议**: ICML 2025  
 **arXiv**: [2412.07820](https://arxiv.org/abs/2412.07820)  
 **代码**: 未公开  
 **领域**: LLM评测  
-**关键词**: prompt选择, 贝叶斯优化, Hyperband, 多保真度优化, 高斯过程, 深度核, 黑盒LLM
+**关键词**: prompt选择, 贝叶斯优化, Hyperband, 多保真度优化, 高斯过程, 深度核, 黑盒LLM  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/](https://papernotes.org/ICML2025/llm_evaluation/hyperband-based_bayesian_optimization_for_black-box_prompt_selection/)  
 
 ## 一句话总结
 

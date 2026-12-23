@@ -13,13 +13,17 @@ tags:
   - "长程工作流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02240](https://arxiv.org/abs/2605.02240)  
 **代码**: [https://healthrex.github.io/PhysicianBench/](https://healthrex.github.io/PhysicianBench/)  
 **领域**: 医疗 LLM  
-**关键词**: 临床智能体, 电子健康档案, 交互式评测, FHIR环境, 长程工作流
+**关键词**: 临床智能体, 电子健康档案, 交互式评测, FHIR环境, 长程工作流  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/](https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/)  
 
 ## 一句话总结
 斯坦福团队推出 PhysicianBench，基于真实临床电子会诊案例与标准 FHIR 电子健康档案环境构建了包含 100 个长程任务与 670 个检查点的可验证执行评测基准，全面揭示当前 LLM Agent 应对复杂临床多步工作流的显著能力断层。

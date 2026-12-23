@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes for Text to 360-degree Panorama Generation with Stable Diffusion?
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/jinhong-ni/UniPano)
 - **领域**: 扩散模型 · 全景图生成
 - **关键词**: 全景图生成, LoRA微调, 注意力机制分析, Stable Diffusion, 球面失真
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/](https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/)
 
 ## 一句话总结
 通过系统分析LoRA微调中$W_{\{q,k,v,o\}}$各组件的行为，揭示了$W_v$和$W_o$负责学习全景球面结构而$W_q$和$W_k$保留透视域共享知识的机制，并据此提出高效的单分支全景生成框架UniPano。

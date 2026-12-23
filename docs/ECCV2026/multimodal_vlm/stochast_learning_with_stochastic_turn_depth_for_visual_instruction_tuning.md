@@ -13,13 +13,17 @@ tags:
   - "训练-评估不匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StochasT: Learning with Stochastic Turn Depth for Visual Instruction Tuning
 
 **会议**: ECCV2026  
 **arXiv**: [2607.00465](https://arxiv.org/abs/2607.00465)  
 **代码**: [https://yuanqing-ai.github.io/StochasT](https://yuanqing-ai.github.io/StochasT)  
 **领域**: 多模态VLM  
-**关键词**: 视觉指令微调, 多轮对话, 上下文鲁棒性, 随机深度, 训练-评估不匹配
+**关键词**: 视觉指令微调, 多轮对话, 上下文鲁棒性, 随机深度, 训练-评估不匹配  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/](https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/)  
 
 ## 一句话总结
 

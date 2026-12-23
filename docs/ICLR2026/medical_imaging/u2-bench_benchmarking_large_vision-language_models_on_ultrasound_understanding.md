@@ -13,13 +13,17 @@ tags:
   - "临床报告生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U2-BENCH: Benchmarking Large Vision-Language Models on Ultrasound Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jU10qDevGg](https://openreview.net/forum?id=jU10qDevGg)  
 **代码**: https://dolphin-sound.github.io/u2-bench/ （数据集见 HuggingFace DolphinAI/u2-bench）  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 超声理解、医学基准、大视觉语言模型、空间推理、临床报告生成
+**关键词**: 超声理解、医学基准、大视觉语言模型、空间推理、临床报告生成  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/](https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/)  
 
 ## 一句话总结
 U2-BENCH 是第一个系统评测大视觉语言模型（LVLM）超声理解能力的基准，它从 40 个授权数据集采样 7,241 个病例、覆盖 15 个解剖部位，定义了横跨分类/检测/回归/文本生成四大类的 8 个临床任务，对 20 个开源闭源模型评测后发现：模型在图像级分类上表现尚可，但在空间推理和临床语言生成上普遍崩盘。

@@ -14,6 +14,9 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 长文本建模 / LLM 效率 / 强化学习  
 **关键词**: 长上下文、固定长度记忆、线性复杂度、长度外推、Multi-Conv DAPO、RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/](https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/)  
 
 ## 一句话总结
 MemAgent 把"无界长文档"切成定长 chunk 流式处理，用一段固定长度、可被覆写的 token 记忆替代不断膨胀的上下文，再用扩展版的 Multi-Conv DAPO 端到端训练记忆读写策略，使 8K 窗口模型几乎无损外推到 3.5M token 的 QA 任务，且推理复杂度严格线性。

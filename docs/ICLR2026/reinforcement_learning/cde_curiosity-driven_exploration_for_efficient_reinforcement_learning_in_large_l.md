@@ -13,12 +13,16 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rXN5knHKW](https://openreview.net/forum?id=5rXN5knHKW)  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: RLVR, 好奇心驱动探索, 困惑度, 多头 critic, 校准
+**关键词**: RLVR, 好奇心驱动探索, 困惑度, 多头 critic, 校准  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/](https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/)  
 
 ## 一句话总结
 针对 RLVR（可验证奖励强化学习）训练 LLM 时探索不足、过早收敛、熵坍塌的问题，CDE 让模型用自身的"好奇心"来引导探索——actor 端用生成回复的困惑度（PPL）、critic 端用多头 critic 价值估计的方差作为探索奖励，无需训练额外表征模块，在 AIME 等数学推理 benchmark 上比标准 GRPO/PPO 稳定提升约 +3 点，还顺带修复了一个被称为"校准坍塌"的训练失效模式。

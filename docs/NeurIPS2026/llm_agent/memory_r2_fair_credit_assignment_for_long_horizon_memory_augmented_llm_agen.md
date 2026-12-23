@@ -13,13 +13,17 @@ tags:
   - "多会话交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21768](https://arxiv.org/abs/2605.21768)  
 **代码**: [https://github.com/SikuanYan/Memory-R2](https://github.com/SikuanYan/Memory-R2)  
 **领域**: LLM Agent  
-**关键词**: 记忆增强智能体, 强化学习, 信用分配, GRPO, 多会话交互
+**关键词**: 记忆增强智能体, 强化学习, 信用分配, GRPO, 多会话交互  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/](https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/)  
 
 ## 一句话总结
 针对多会话记忆智能体中记忆修改导致环境非平稳、轨迹级对比不公平的痛点，本文提出结合全局与局部重采样优势估计的 LoGo-GRPO 算法，并配合事实提取与记忆管理共享参数协同演化架构以及跨会话课程学习，大幅提升长程记忆构建与下游问答表现。

@@ -13,13 +13,17 @@ tags:
   - "显存优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Lossless Memory-efficient Training of Spiking Neural Networks via Gradient Checkpointing and Spike Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nrBJ0Uvj7c](https://openreview.net/forum?id=nrBJ0Uvj7c)  
 **代码**: https://github.com/AllenYolk/snn-gradient-checkpointing  
 **领域**: 模型压缩 / 脉冲神经网络 / 高效训练  
-**关键词**: SNN、BPTT、梯度检查点、无损脉冲压缩、显存优化
+**关键词**: SNN、BPTT、梯度检查点、无损脉冲压缩、显存优化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/](https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）用 BPTT 直接训练时 $O(LT)$ 显存爆炸的痛点，本文把「逐层梯度检查点 + 无损二值脉冲压缩 + 多阶段检查点结构调整」打包成一个自动优化 pass，在不改精度、慢不超过 20% 的前提下把峰值显存压到原来的 0.12×～0.47×。

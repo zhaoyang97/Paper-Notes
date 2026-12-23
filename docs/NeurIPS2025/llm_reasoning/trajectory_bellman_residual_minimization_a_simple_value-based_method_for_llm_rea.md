@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Bellman Residual Minimization: A Simple Value-Based Method for LLM Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15311](https://arxiv.org/abs/2505.15311)  
 **代码**: 待公开  
 **领域**: LLM对齐  
-**关键词**: 贝尔曼残差, 价值学习, 单次采样, 无批评器, 数学推理
+**关键词**: 贝尔曼残差, 价值学习, 单次采样, 无批评器, 数学推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/](https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/)  
 
 ## 一句话总结
 TBRM 通过最小化轨迹级贝尔曼残差，将 LLM 输出 logits 视为隐式 Q 值，仅需每个 prompt 一次前向采样即可训练，复杂度远低于 PPO/GRPO 但数学推理性能相当或更优。

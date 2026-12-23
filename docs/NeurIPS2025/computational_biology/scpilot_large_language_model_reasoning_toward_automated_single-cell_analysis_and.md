@@ -13,13 +13,17 @@ tags:
   - "trajectory inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.11609](https://arxiv.org/abs/2602.11609)  
 **代码**: [https://github.com/maitrix-org/scPilot](https://github.com/maitrix-org/scPilot)  
 **领域**: 计算生物  
-**关键词**: single-cell RNA-seq, LLM reasoning, omics-native reasoning, cell-type annotation, trajectory inference
+**关键词**: single-cell RNA-seq, LLM reasoning, omics-native reasoning, cell-type annotation, trajectory inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/](https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/)  
 
 ## 一句话总结
 提出 scPilot 框架和 scBench 基准，让LLM直接在单细胞RNA-seq数据上进行"组学原生推理"（读取标记基因→提出假设→调用工具验证→迭代修正），实现细胞类型标注准确率提升11%、轨迹推断graph-edit distance降低30%。

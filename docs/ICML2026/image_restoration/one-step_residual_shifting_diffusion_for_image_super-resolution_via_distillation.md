@@ -13,13 +13,17 @@ tags:
   - "假模型对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation
 
 **会议**: ICML2026  
 **arXiv**: [2503.13358](https://arxiv.org/abs/2503.13358)  
 **代码**: https://github.com/Daniil-Selikhanovych/RSD  
 **领域**: 图像超分辨率 / 图像恢复  
-**关键词**: 真实图像超分, 扩散蒸馏, 单步推理, ResShift, 假模型对齐
+**关键词**: 真实图像超分, 扩散蒸馏, 单步推理, ResShift, 假模型对齐  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/](https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/)  
 
 ## 一句话总结
 针对扩散超分模型推理慢的问题，本文提出 RSD（Residual Shifting Distillation）：把 15 步的 ResShift 教师蒸馏成**单步**学生生成器，方法核心是「训练学生使得用它的输出再训出来的一个『假 ResShift』恰好等于真教师」——这等价于匹配教师与学生在所有时间步上的**联合分布**（而非 VSD 那样只匹配边缘）；结果在 LPIPS / CLIPIQA / MUSIQ 上反超教师、超过同类蒸馏方法 SinSR，并以仅 174M 参数、0.5GB 显存、5 GPU·小时训练逼近大体量 T2I 超分模型的感知质量。

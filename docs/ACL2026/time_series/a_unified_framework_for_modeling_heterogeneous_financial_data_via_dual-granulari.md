@@ -13,13 +13,17 @@ tags:
   - "工业部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Modeling Heterogeneous Financial Data via Dual-Granularity Prompting
 
 **会议**: ACL 2026 Oral  
 **arXiv**: [2404.13004](https://arxiv.org/abs/2404.13004)  
 **代码**: [GitHub](https://github.com/didiglobal-fintech-credit-risk/FinLangNet)  
 **领域**: Time Series / Financial NLP  
-**关键词**: 信用风险预测, 异构金融数据, 双粒度提示, 多尺度预测, 工业部署
+**关键词**: 信用风险预测, 异构金融数据, 双粒度提示, 多尺度预测, 工业部署  
+**网页版**: [https://papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/](https://papernotes.org/ACL2026/time_series/a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/)  
 
 ## 一句话总结
 

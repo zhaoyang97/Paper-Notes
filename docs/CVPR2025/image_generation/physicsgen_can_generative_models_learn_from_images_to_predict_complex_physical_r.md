@@ -13,13 +13,17 @@ tags:
   - "声波传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysicsGen: Can Generative Models Learn from Images to Predict Complex Physical Relations?
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.05333](https://arxiv.org/abs/2503.05333)  
 **代码**: [项目页面](http://www.physics-gen.org)  
 **领域**: 图像生成/物理仿真  
-**关键词**: 物理仿真, 生成模型, 图像到图像, 基准测试, 声波传播
+**关键词**: 物理仿真, 生成模型, 图像到图像, 基准测试, 声波传播  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/](https://papernotes.org/CVPR2025/image_generation/physicsgen_can_generative_models_learn_from_images_to_predict_complex_physical_r/)  
 
 ## 一句话总结
 

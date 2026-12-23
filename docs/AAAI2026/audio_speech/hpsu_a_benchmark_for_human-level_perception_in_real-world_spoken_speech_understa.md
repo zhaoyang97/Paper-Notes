@@ -13,13 +13,17 @@ tags:
   - "adversarial evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HPSU: A Benchmark for Human-Level Perception in Real-World Spoken Speech Understanding
 
 **会议**: AAAI2026  
 **arXiv**: [2511.23178](https://arxiv.org/abs/2511.23178)  
 **代码**: [Ichen12/HPSU-Benchmark](https://github.com/Ichen12/HPSU-Benchmark)  
 **领域**: 音频语音  
-**关键词**: Speech LLM, benchmark, spoken language understanding, emotion reasoning, adversarial evaluation
+**关键词**: Speech LLM, benchmark, spoken language understanding, emotion reasoning, adversarial evaluation  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/](https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/)  
 
 ## 一句话总结
 提出 HPSU 基准，包含 20,000+ 中英文专家标注样本和 16 项任务，系统评估 Speech LLM 在真实口语场景下的深层感知与推理能力，发现最强模型（Gemini 2.5 Pro，62.6%）与人类表现（87.3%）仍有巨大差距。

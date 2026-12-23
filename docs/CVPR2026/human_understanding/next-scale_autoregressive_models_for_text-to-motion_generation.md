@@ -13,13 +13,17 @@ tags:
   - "运动合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Scale Autoregressive Models for Text-to-Motion Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.03799](https://arxiv.org/abs/2604.03799)  
 **代码**: 见项目主页  
 **领域**:人体理解  
-**关键词**: 文本到动作生成, 自回归模型, 多尺度预测, 层次化生成, 运动合成
+**关键词**: 文本到动作生成, 自回归模型, 多尺度预测, 层次化生成, 运动合成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/](https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/)  
 
 ## 一句话总结
 

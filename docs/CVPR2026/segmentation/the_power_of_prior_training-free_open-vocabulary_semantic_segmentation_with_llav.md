@@ -13,13 +13,17 @@ tags:
   - "SAM 提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Power of Prior: Training-Free Open-Vocabulary Semantic Segmentation with LLaVA
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_The_Power_of_Prior_Training-Free_Open-Vocabulary_Semantic_Segmentation_with_LLaVA_CVPR_2026_paper.html)  
 **代码**: https://github.com/zbf1991/FSeg-LLaVA  
 **领域**: 开放词汇分割 / 多模态VLM  
-**关键词**: 训练免调、开放词汇语义分割、MLLM 先验、LLaVA、SAM 提示
+**关键词**: 训练免调、开放词汇语义分割、MLLM 先验、LLaVA、SAM 提示  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/](https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/)  
 
 ## 一句话总结
 把冻结的 LLaVA 当成分割器：通过结构化问答让它"承认"图里有哪些类，再从 LLM 中间层的视觉-类别 token 距离里反查激活区域，最后用原型净化后的高置信区域当点/框提示喂给 SAM，完全不训练就在 VOC21（68.0% mIoU）和 COCO-Object（42.0%）上刷新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "无需训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free on the Fly: Enhancing Flexibility in Test-Time Adaptation with Online EM
 
 **会议**: CVPR 2025  
 **arXiv**: [2507.06973](https://arxiv.org/abs/2507.06973)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 测试时适应, 视觉语言模型, 在线EM算法, 高斯混合模型, 无需训练
+**关键词**: 测试时适应, 视觉语言模型, 在线EM算法, 高斯混合模型, 无需训练  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/](https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/)  
 
 ## 一句话总结
 

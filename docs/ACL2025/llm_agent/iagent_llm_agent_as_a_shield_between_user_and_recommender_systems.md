@@ -13,13 +13,17 @@ tags:
   - "回音室效应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iAgent: LLM Agent as a Shield between User and Recommender Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14662](https://arxiv.org/abs/2502.14662)  
 **代码**: [https://github.com/agiresearch/iAgent](https://github.com/agiresearch/iAgent)  
 **领域**: LLM Agent / 推荐系统  
-**关键词**: 用户-Agent-平台范式, 推荐系统, 信息保护层, 动态记忆, 回音室效应
+**关键词**: 用户-Agent-平台范式, 推荐系统, 信息保护层, 动态记忆, 回音室效应  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/](https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/)  
 
 ## 一句话总结
 提出用户-Agent-平台三层范式，在用户和推荐系统之间插入 LLM Agent 作为保护层，通过指令解析、知识获取、重排序和动态用户画像实现个性化推荐，在四个数据集上平均提升 16.6%，同时有效缓解回音室效应和低活跃用户的不公平问题。

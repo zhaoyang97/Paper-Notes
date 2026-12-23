@@ -13,13 +13,17 @@ tags:
   - "模型蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMAIA: Interactive Maps AI Assistant for Travel Planning and Geo-Spatial Intelligence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_IMAIA_Interactive_Maps_AI_Assistant_for_Travel_Planning_and_Geo-Spatial_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多智能体 / 地理空间智能 / 多模态VLM  
-**关键词**: 交互式地图、多智能体编排、视觉提示、地点接地、模型蒸馏
+**关键词**: 交互式地图、多智能体编排、视觉提示、地点接地、模型蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/](https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/)  
 
 ## 一句话总结
 IMAIA 把"桌面端看地图"和"到达目的地最后 100 米的实景导航"统一进一个由轻量多智能体编排器协调的框架：地图侧用 quadkey 网格把视口变成结构化视觉提示让 VLM 做视图条件推理（地点检测从 <43% 提到 ~90%），实景侧由编排器调度"地点理解 / 朝向导航 / 空间推理"三个专用 agent，其中蒸馏出的 Florence-2 空间推理模块以 84% 准确率换来比 agent 流水线 7.3× 的提速。

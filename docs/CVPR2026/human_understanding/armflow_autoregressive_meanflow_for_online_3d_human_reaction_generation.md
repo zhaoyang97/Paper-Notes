@@ -13,13 +13,17 @@ tags:
   - "实时动作合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMFlow: AutoRegressive MeanFlow for Online 3D Human Reaction Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_ARMFlow_AutoRegressive_MeanFlow_for_Online_3D_Human_Reaction_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZenGengChin/armflow_official  
 **领域**: 人体理解  
-**关键词**: 3D人体反应生成, MeanFlow, 自回归生成, 单步推理, 实时动作合成
+**关键词**: 3D人体反应生成, MeanFlow, 自回归生成, 单步推理, 实时动作合成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/](https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/)  
 
 ## 一句话总结
 把"单步生成"的 MeanFlow 范式首次引入人体动作领域，用一个"因果上下文编码器 + 轻量 MLP 速度预测器"的自回归结构，配合自举历史训练（BSCE）抑制误差累积，让在线 3D 人体反应生成在单次推理内完成，FID 比已有在线方法降约 30%，速度还最快。

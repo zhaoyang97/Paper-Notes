@@ -14,6 +14,9 @@ tags:
   - "MoE-LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M³E: Continual Vision-and-Language Navigation via Mixture of Macro and Micro Experts
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://yongliangjiang.top/m3e](https://yongliangjiang.top/m3e)  
 **领域**: 视觉语言导航 / 持续学习 / 具身智能  
 **关键词**: VLN, Continual Learning, Mixture-of-Experts, Replay-free, Catastrophic Forgetting, MoE-LoRA  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/](https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/)  
 
 ## 一句话总结
 M³E 把 LLM 导航智能体的 FFN 层换成"宏观+微观"双路由的 MoE-LoRA 层——宏观路由用 GNN 在认知地图上做拓扑感知的场景级专家选择，微观路由按 token 隐状态做指令级专家选择——再配一个动态动量更新策略冻结/激进更新不同专家，从而在**不存任何历史轨迹（replay-free）**的前提下实现跨环境持续学习，在 R2R / REVERIE 上同时改善导航成功率和抗遗忘能力。

@@ -13,13 +13,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SinGeo: Unlock Single Model's Potential for Robust Cross-View Geo-Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SinGeo_Unlock_Single_Models_Potential_for_Robust_Cross-View_Geo-Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yangchen-nudt/SinGeo  
 **领域**: 遥感 / 跨视角地理定位  
-**关键词**: 跨视角地理定位, 鲁棒性, 课程学习, 对比学习, 自监督
+**关键词**: 跨视角地理定位, 鲁棒性, 课程学习, 对比学习, 自监督  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/](https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/)  
 
 ## 一句话总结
 SinGeo 用「双分支判别学习 + 课程学习」让**一个模型**同时适应任意朝向和任意 FoV 的跨视角地理定位，无需为不同 FoV 各训一个模型，在 CVUSA 极端窄视场（FoV=90°/70°）下首次把 R@1 推过 70%/50%，还能即插即用地提升 ViT/CNN/混合架构的鲁棒性。

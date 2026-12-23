@@ -13,13 +13,17 @@ tags:
   - "WSD schedule"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Scaling Laws in Kernel Regression: Loss Dynamics and Learning Rate Schedules
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.19189](https://arxiv.org/abs/2509.19189)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: scaling law, 学习率调度, 核回归, loss 动力学, WSD schedule
+**关键词**: scaling law, 学习率调度, 核回归, loss 动力学, WSD schedule  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/](https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/)  
 
 ## 一句话总结
 在幂律核回归模型中建立了 Functional Scaling Law (FSL)，通过引入"内在时间"概念统一刻画任意学习率调度下的完整 loss 轨迹，并推导出常数/指数衰减/WSD 三种调度在数据受限和计算受限条件下的显式 scaling 关系，理论解释了 WSD 优于纯衰减的经验现象。

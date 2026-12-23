@@ -13,13 +13,17 @@ tags:
   - "稀疏深度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Belief Propagation Network for Depth Completion
 
 **会议**: ECCV 2026  
 **arXiv**: [2601.21291](https://arxiv.org/abs/2601.21291)  
 **代码**: [https://github.com/kakaxi314/GBPN](https://github.com/kakaxi314/GBPN)  
 **领域**: 深度、法线与立体  
-**关键词**: 深度补全, 置信传播, 马尔可夫随机场, 概率图模型, 稀疏深度
+**关键词**: 深度补全, 置信传播, 马尔可夫随机场, 概率图模型, 稀疏深度  
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/](https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/)  
 
 ## 一句话总结
 GBPN 把深度补全重新表述为「在一张由网络动态构建的马尔可夫随机场上做高斯置信传播」——网络不直接回归深度，而是学出 MRF 的势函数、边权和非局部边结构，再用可微的高斯 BP 迭代推理出稠密深度分布（均值当深度、精度当置信度），在 NYUv2 / KITTI 上达到 SOTA，尤其在极稀疏输入下鲁棒性远超纯回归网络。

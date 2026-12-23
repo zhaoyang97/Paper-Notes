@@ -13,13 +13,17 @@ tags:
   - "LLM reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Fine-Tuning for Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.04010](https://arxiv.org/abs/2410.04010)  
 **代码**: [https://github.com/marlin-codes/HypLoRA](https://github.com/marlin-codes/HypLoRA)  
 **领域**: LLM评测  
-**关键词**: hyperbolic geometry, LoRA, parameter-efficient fine-tuning, Lorentz model, LLM reasoning
+**关键词**: hyperbolic geometry, LoRA, parameter-efficient fine-tuning, Lorentz model, LLM reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/](https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/)  
 
 ## 一句话总结
 发现 LLM token 嵌入具有幂律分布和树状双曲结构，据此提出 HypLoRA——在 Lorentz 双曲流形上直接执行低秩适配（避免切空间映射的相消效应），在算术推理和常识推理任务上相比标准 LoRA 取得显著提升（如 Qwen2.5-7B 上 M.AVG +7.5%）。

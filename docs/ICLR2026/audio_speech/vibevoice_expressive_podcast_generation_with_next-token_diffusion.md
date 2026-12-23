@@ -13,13 +13,17 @@ tags:
   - "多说话人 TTS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeVoice: Expressive Podcast Generation with Next-Token Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FihSkzyxdv](https://openreview.net/forum?id=FihSkzyxdv)  
 **代码**: https://github.com/microsoft/VibeVoice  
 **领域**: 语音合成 / 多说话人 / 扩散模型  
-**关键词**: 播客生成, 长时语音合成, next-token diffusion, 连续语音 tokenizer, 多说话人 TTS
+**关键词**: 播客生成, 长时语音合成, next-token diffusion, 连续语音 tokenizer, 多说话人 TTS  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/](https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/)  
 
 ## 一句话总结
 VibeVoice 用一个超低帧率（7.5 Hz）的连续语音 tokenizer 把长音频压成极短序列，再让 LLM 以「next-token diffusion」方式逐段预测声学隐变量，从而零样本合成最长 90 分钟、最多 4 个说话人、带自然轮流和呼吸/咂嘴等非词汇细节的播客级对话语音。

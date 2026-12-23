@@ -14,13 +14,17 @@ tags:
   - "UBP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpiritSight Agent: Advanced GUI Agent with One Look
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.03196](https://arxiv.org/abs/2503.03196)  
 **代码**: [https://hzhiyuan.github.io/SpiritSight-Agent](https://hzhiyuan.github.io/SpiritSight-Agent)  
 **领域**: LLM Agent  
-**关键词**: GUI Agent, VLM, 元素定位, 多平台, 动态分辨率, UBP
+**关键词**: GUI Agent, VLM, 元素定位, 多平台, 动态分辨率, UBP  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/](https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/)  
 
 ## 一句话总结
 提出 SpiritSight，一个基于视觉的端到端 GUI agent，通过 573 万样本的多层级数据集 GUI-Lasagne 和 Universal Block Parsing (UBP) 方法解决动态高分辨率输入的定位歧义，SpiritSight-8B 在 Multimodal-Mind2Web 上非候选元素设置下 Step SR 达 52.7%，全面超越所有视觉/语言/混合方法。

@@ -13,13 +13,17 @@ tags:
   - "board games"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret-Guided Search Control for Efficient Learning in AlphaZero
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.20809](https://arxiv.org/abs/2602.20809)  
 **代码**: [Project Page](https://rlg.iis.sinica.edu.tw/papers/rgsc)  
 **领域**: 强化学习  
-**关键词**: AlphaZero, search control, regret network, MCTS, board games
+**关键词**: AlphaZero, search control, regret network, MCTS, board games  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/](https://papernotes.org/ICLR2026/reinforcement_learning/regret-guided_search_control_for_efficient_learning_in_alphazero/)  
 
 ## 一句话总结
 

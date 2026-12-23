@@ -13,13 +13,17 @@ tags:
   - "测试时搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kao_Dynamics_Language-Based_Representation_for_Inferring_Rigid-Body_Dynamics_From_Videos_CVPR_2026_paper.html)  
 **代码**: https://iandrover.github.io/2026_dynamics/ (项目页)  
 **领域**: 视频理解 / 3D视觉（物理推断 video-to-simulation）  
-**关键词**: 刚体动力学, 视觉语言模型, 结构化文本表示, 光流, 测试时搜索
+**关键词**: 刚体动力学, 视觉语言模型, 结构化文本表示, 光流, 测试时搜索  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/](https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/)  
 
 ## 一句话总结
 本文把"从单目视频反推刚体物理状态与参数"重新定义成一个**文本生成**问题：训练一个 VLM（ΔYNAMICS，基于 Qwen2.5-VL-3B）直接吐出一段描述整个场景的 YAML 配置（几何 / 初速 / 材料 / 相机 / 重力），交给 MuJoCo 重新仿真，并辅以"先用自然语言推理运动事件、再生成配置"和"光流输入"两招提升泛化，在 CLEVRER 上分割 IoU 比主流 VLM 高 7 倍，并能迁移到 235 段真实视频。

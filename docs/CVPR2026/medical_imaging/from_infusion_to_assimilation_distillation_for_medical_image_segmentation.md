@@ -13,6 +13,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Infusion to Assimilation Distillation for Medical Image Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hjklearn/IAD  
 **领域**: 医学图像  
 **关键词**: 知识蒸馏, 医学图像分割, SAM, 原型对齐, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/](https://papernotes.org/CVPR2026/medical_imaging/from_infusion_to_assimilation_distillation_for_medical_image_segmentation/)  
 
 ## 一句话总结
 针对现有知识蒸馏（KD）"灌进去就完事、不让学生消化"导致泛化反而变差的问题，本文提出两阶段框架 IAD：先用软标签+类加权原型对齐把 SAM 教师的语义"注入"轻量学生，再用对比语义自优化+反向特征约束让学生"同化"知识、保住自己原有的优势，在 Synapse/ACDC/Polyp 上 DICE 分别涨 4.32%/1.85%/2.42%，跨数据集泛化平均涨 4.16%。

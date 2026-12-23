@@ -13,13 +13,17 @@ tags:
   - "长程建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccMamba: Semantic Occupancy Prediction with State Space Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.09859](https://arxiv.org/abs/2408.09859)  
 **代码**: [https://github.com/USTCLH/OccMamba](https://github.com/USTCLH/OccMamba)  
 **领域**: 自动驾驶 / 3D 感知 / 语义占据预测  
-**关键词**: 语义占据、Mamba、Hilbert 曲线、LiDAR-Camera 融合、长程建模
+**关键词**: 语义占据、Mamba、Hilbert 曲线、LiDAR-Camera 融合、长程建模  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/](https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/)  
 
 ## 一句话总结
 OccMamba 把 SSM/Mamba 引入户外语义占据预测，用 height-prioritized 2D Hilbert 展开把 3D voxel 序列化为 1D 序列，再用层次化 Mamba + 局部上下文处理器同时建模全局和局部，在 OpenOccupancy/SemanticKITTI/SemanticPOSS 上全面 SOTA，且显存远小于 transformer 方案。

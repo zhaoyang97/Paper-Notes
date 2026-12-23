@@ -13,13 +13,17 @@ tags:
   - "多模态基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMVU: Measuring Expert-Level Multi-Discipline Video Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.12380](https://arxiv.org/abs/2501.12380)  
 **代码**: [https://github.com/yale-nlp/MMVU](https://github.com/yale-nlp/MMVU)  
 **领域**: 视频理解  
-**关键词**: 视频理解基准, 专家级推理, 多学科评测, 领域知识, 多模态基础模型
+**关键词**: 视频理解基准, 专家级推理, 多学科评测, 领域知识, 多模态基础模型  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/mmvu_measuring_expert-level_multi-discipline_video_understanding/)  
 
 ## 一句话总结
 

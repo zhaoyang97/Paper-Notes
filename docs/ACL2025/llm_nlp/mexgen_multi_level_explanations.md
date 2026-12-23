@@ -14,13 +14,17 @@ tags:
   - "多层次解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MExGen: Multi-Level Explanations for Generative Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2403.14459](https://arxiv.org/abs/2403.14459)  
 **代码**: [GitHub (ICX360)](https://github.com/IBM/ICX360)  
 **领域**: LLM / NLP  
-**关键词**: 可解释性, 输入归因, LIME, SHAP, scalarizer, 多层次解释
+**关键词**: 可解释性, 输入归因, LIME, SHAP, scalarizer, 多层次解释  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/](https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/)  
 
 ## 一句话总结
 

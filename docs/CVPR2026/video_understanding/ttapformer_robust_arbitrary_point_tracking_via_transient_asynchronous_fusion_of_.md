@@ -13,12 +13,16 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPFormer: Robust Arbitrary Point Tracking via Transient Asynchronous Fusion of Frames and Events
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TTAPFormer_Robust_Arbitrary_Point_Tracking_via_Transient_Asynchronous_Fusion_of_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 任意点跟踪、帧-事件融合、事件相机、异步融合、Transformer
+**关键词**: 任意点跟踪、帧-事件融合、事件相机、异步融合、Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/](https://papernotes.org/CVPR2026/video_understanding/ttapformer_robust_arbitrary_point_tracking_via_transient_asynchronous_fusion_of_/)  
 
 ## 一句话总结
 TAPFormer 用一套"瞬态异步融合"机制，把低帧率 RGB 帧和高频事件流融成一个随事件持续更新的连续潜在表示，让任意点跟踪在运动模糊、低光、高速场景下都保持高频稳定，在自建真实帧-事件数据集上把阈值内平均像素误差提升了 28.2%。

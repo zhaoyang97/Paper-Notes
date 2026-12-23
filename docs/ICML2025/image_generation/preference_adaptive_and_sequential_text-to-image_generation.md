@@ -13,13 +13,17 @@ tags:
   - "用户偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Adaptive and Sequential Text-to-Image Generation
 
 **会议**: ICML 2025  
 **arXiv**: [2412.10419](https://arxiv.org/abs/2412.10419)  
 **代码**: [https://www.kaggle.com/datasets/googleai/pasta-data](https://www.kaggle.com/datasets/googleai/pasta-data) (数据集)  
 **领域**: Image Generation  
-**关键词**: 文本到图像, 个性化, 序列交互, 强化学习, 用户偏好
+**关键词**: 文本到图像, 个性化, 序列交互, 强化学习, 用户偏好  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/](https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/)  
 
 ## 一句话总结
 PASTA 将个性化 T2I 生成建模为多轮序列决策问题，通过 VLM 生成候选 prompt + EM 训练用户偏好模型 + IQL 离线 RL 学习价值函数，在人类评估中显著优于基线 LMM。

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code Driven Planning with Domain-Adaptive Selector
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yDbJHQlrbf](https://openreview.net/forum?id=yDbJHQlrbf)  
 **代码**: 补充材料随论文提供（待确认公开仓库）  
 **领域**: LLM Agent / 序列决策规划  
-**关键词**: LLM 规划、代码驱动、域自适应选择器、混合专家、强化学习
+**关键词**: LLM 规划、代码驱动、域自适应选择器、混合专家、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/](https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/)  
 
 ## 一句话总结
 CoPiC 让 LLM 一次性生成多个"高层规划程序"（而非逐步问 LLM 要计划），由这些程序自己跟环境闭环交互产出候选计划，再用一个经 RL 微调的小模型"域自适应选择器"挑出最契合长期回报的计划执行，从而在 ALFWorld / NetHack / 星际争霸 II 造兵三个环境上把成功率平均提升 19.14%、token 开销平均削减 79.39%。

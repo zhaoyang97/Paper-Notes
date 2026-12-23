@@ -8,14 +8,17 @@ tags:
   - "LLM对齐"
 ---
 
-# RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
 
+# RPO: Retrieval Preference Optimization for Robust Retrieval-Augmented Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2501.13726](https://arxiv.org/abs/2501.13726)  
 **作者**: Shi-Qi Yan, Quan Liu, Zhen-Hua Ling（中国科大 / 科大讯飞）
 **代码**: 未公开  
-**领域**: LLM Alignment / RAG
+**领域**: LLM Alignment / RAG  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/](https://papernotes.org/ACL2025/llm_alignment/rpo_retrieval_preference_optimization_for_robust_retrieval-augmented_generation/)  
 
 ## 一句话总结
 

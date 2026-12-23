@@ -13,13 +13,17 @@ tags:
   - "边界定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Guided Task Synergy for Skeleton based Temporal Action Segmentation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vgh30npuN3](https://openreview.net/forum?id=Vgh30npuN3)  
 **代码**: 待确认  
 **领域**: 人体理解 / 骨架动作分割 / 时序动作分割  
-**关键词**: 骨架动作分割, 曲率几何先验, 任务协同, 混合专家, 边界定位
+**关键词**: 骨架动作分割, 曲率几何先验, 任务协同, 混合专家, 边界定位  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/](https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/)  
 
 ## 一句话总结
 CurvSeg 针对骨架时序动作分割中"分类要时序不变、边界定位要时序敏感"的内在冲突，提出用**分类特征轨迹的几何曲率**当边界先验——动作段内曲率高、转换处曲率低，由此在分类与定位之间建立双向闭环协同，并配一套双专家 MoE 给两个子任务各自蒸馏特征，作为即插即用模块提升 DeST/LaSA 等基线在四个数据集上的分割精度。

@@ -13,13 +13,17 @@ tags:
   - "成本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MasRouter: Learning to Route LLMs for Multi-Agent Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11133](https://arxiv.org/abs/2502.11133)  
 **代码**: [https://github.com/yanweiyue/masrouter](https://github.com/yanweiyue/masrouter)  
 **领域**: LLM/NLP  
-**关键词**: 多智能体路由、LLM选择、协作模式、级联控制器、成本效率
+**关键词**: 多智能体路由、LLM选择、协作模式、级联控制器、成本效率  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/](https://papernotes.org/ACL2025/llm_nlp/masrouter_learning_to_route_llms_for_multi-agent_systems/)  
 
 ## 一句话总结
 

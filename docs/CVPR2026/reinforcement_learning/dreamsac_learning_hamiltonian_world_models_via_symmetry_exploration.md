@@ -13,13 +13,17 @@ tags:
   - "外推泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamSAC: Learning Hamiltonian World Models via Symmetry Exploration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_DreamSAC_Learning_Hamiltonian_World_Models_via_Symmetry_Exploration_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 强化学习 / 世界模型  
-**关键词**: 世界模型, 哈密顿动力学, 内在好奇心, 对称性探索, 外推泛化
+**关键词**: 世界模型, 哈密顿动力学, 内在好奇心, 对称性探索, 外推泛化  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/](https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/)  
 
 ## 一句话总结
 DreamSAC 给基于像素的世界模型（DreamerV3）换上一个 SE(3) 不变的哈密顿动力学先验，并用一个"主动做功打破对称性"的内在好奇心去采集物理信息量最大的数据，让模型不再只学像素统计相关性、而是学到守恒律，从而在质量/重力/摩擦力等未见物理参数上的外推泛化比 SOTA 高 22%–163%。

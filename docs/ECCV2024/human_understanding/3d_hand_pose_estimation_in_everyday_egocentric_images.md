@@ -13,6 +13,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Hand Pose Estimation in Everyday Egocentric Images
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ap229997/wild-hands](https://github.com/ap229997/wild-hands)  
 **领域**: 3D视觉 / 手部姿态估计  
 **关键词**: 3D手部姿态, 第一人称视觉, 透视畸变, 辅助监督, 零样本泛化  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)  
 
 ## 一句话总结
 通过系统研究裁剪输入、相机内参感知位置编码(KPE)、辅助监督(手部分割+抓握标签)和多数据集联合训练这四个实践，提出WildHands系统，在仅用ResNet50和少量数据的条件下，实现了对野外第一人称图像中3D手部姿态的鲁棒估计，零样本泛化超过FrankMocap全部指标且与10倍大的HaMeR竞争。

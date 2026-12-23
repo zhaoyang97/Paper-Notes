@@ -13,13 +13,17 @@ tags:
   - "曝光偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q&C: When Quantization Meets Cache in Efficient Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AH7hbA7Zkk](https://openreview.net/forum?id=AH7hbA7Zkk)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 扩散模型加速  
-**关键词**: 后训练量化, 特征缓存, 扩散模型, 校准数据集, 曝光偏差
+**关键词**: 后训练量化, 特征缓存, 扩散模型, 校准数据集, 曝光偏差  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/](https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/)  
 
 ## 一句话总结
 本文首次系统研究"量化 + 缓存"两种加速机制的联合效应，指出二者叠加会破坏 PTQ 校准集的样本有效性、并放大采样分布的曝光偏差，进而提出温度感知并行聚类（TAP）重选校准样本、方差补偿（VC）免训练校正分布方差，最终在 DiT 上实现最高 $12.7\times$ 加速且几乎不掉生成质量。

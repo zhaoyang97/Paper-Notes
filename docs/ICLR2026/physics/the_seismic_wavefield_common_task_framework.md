@@ -13,13 +13,17 @@ tags:
   - "科学机器学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Seismic Wavefield Common Task Framework
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u4N7Kl6gzE](https://openreview.net/forum?id=u4N7Kl6gzE)  
 **代码**: https://github.com/CTF-for-Science/ctf4science  
 **领域**: 物理/科学计算  
-**关键词**: 地震波场, 通用任务框架(CTF), 隐藏测试集, 多指标评测, 科学机器学习
+**关键词**: 地震波场, 通用任务框架(CTF), 隐藏测试集, 多指标评测, 科学机器学习  
+**网页版**: [https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/](https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/)  
 
 ## 一句话总结
 这篇论文把 NLP/CV 里催生 ImageNet、AlphaZero 的"通用任务框架(Common Task Framework, CTF)"思路搬到地震学，提供三套多尺度地震波场数据集 + 一套 12 分制的隐藏测试集评测协议，并用它公平横评了 18 个主流科学机器学习模型——结果发现绝大多数复杂模型连"全预测 0"的朴素基线都打不过。

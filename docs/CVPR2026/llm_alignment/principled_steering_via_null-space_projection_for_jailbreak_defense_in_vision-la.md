@@ -13,13 +13,17 @@ tags:
   - "推理时防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Steering via Null-space Projection for Jailbreak Defense in Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22094](https://arxiv.org/abs/2603.22094)  
 **代码**: 无  
 **领域**: LLM Alignment / VLM Safety  
-**关键词**: 越狱防御, 激活转向, 零空间投影, VLM安全, 推理时防御
+**关键词**: 越狱防御, 激活转向, 零空间投影, VLM安全, 推理时防御  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/](https://papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/)  
 
 ## 一句话总结
 

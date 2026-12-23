@@ -13,6 +13,9 @@ tags:
   - "表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerSync: Self-aligning Intermediate Layers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/vita-epfl/LayerSync.git  
 **领域**: 图像生成 / 扩散模型训练加速 / 中间层表征对齐  
 **关键词**: 扩散模型, 中间层对齐, 自监督正则化, 训练加速, 表征学习  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/](https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/)  
 
 ## 一句话总结
 LayerSync 发现扩散 Transformer 的深层中间表征本身就能当作语义教师，通过无参数的层间余弦对齐让浅层向强表征层靠拢，从而在不依赖外部模型和额外数据的情况下提升生成质量、加速训练，并可迁移到图像、音频、视频和人体动作生成。

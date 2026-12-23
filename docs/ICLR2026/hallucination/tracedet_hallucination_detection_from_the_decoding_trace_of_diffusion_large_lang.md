@@ -12,13 +12,17 @@ tags:
   - "AUROC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceDet: Hallucination Detection from the Decoding Trace of Diffusion Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4puxTouUSV](https://openreview.net/forum?id=4puxTouUSV)  
 **代码**: https://github.com/chang-sx/TraceDet  
 **领域**: 幻觉检测 / 扩散语言模型 / LLM 安全  
-**关键词**: 扩散大模型, 幻觉检测, 去噪轨迹, 信息瓶颈, AUROC
+**关键词**: 扩散大模型, 幻觉检测, 去噪轨迹, 信息瓶颈, AUROC  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/](https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/)  
 
 ## 一句话总结
 针对扩散大语言模型（D-LLM）多步去噪过程中暴露出的幻觉信号，本文把去噪轨迹建模成一条"动作轨迹"，用信息瓶颈原理自动挑出对幻觉最有信息量的子轨迹来训练分类器，在两个开源 D-LLM、三个 QA 数据集上把幻觉检测 AUROC 平均提升 15.2%。

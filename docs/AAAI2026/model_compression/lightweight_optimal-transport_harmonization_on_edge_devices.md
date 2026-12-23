@@ -13,13 +13,17 @@ tags:
   - "轻量化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Optimal-Transport Harmonization on Edge Devices
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12785](https://arxiv.org/abs/2511.12785)  
 **代码**: [github](https://github.com/maria-larchenko/mkl-harmonizer)  
 **领域**: 模型压缩  
-**关键词**: 颜色协调, 最优传输, 边缘设备, 增强现实, 轻量化推理
+**关键词**: 颜色协调, 最优传输, 边缘设备, 增强现实, 轻量化推理  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/](https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/)  
 
 ## 一句话总结
 提出 MKL-Harmonizer，利用经典最优传输理论中的 Monge-Kantorovich 线性映射（MKL），训练一个轻量级编码器预测 12 维颜色变换参数，实现边缘设备上的实时图像颜色协调，在 AR 场景的感知质量-速度综合指标上达到最优。

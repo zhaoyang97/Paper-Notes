@@ -13,13 +13,17 @@ tags:
   - "分布外偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Preference Alignment via Directional Neighborhood Consensus
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.20498](https://arxiv.org/abs/2510.20498)  
 **代码**: [rcmao/robust-preference-alignment](https://github.com/rcmao/robust-preference-alignment)  
 **领域**: 信号通信  
-**关键词**: 偏好对齐, 鲁棒性, 推理时调整, 方向性邻域共识, 分布外偏好
+**关键词**: 偏好对齐, 鲁棒性, 推理时调整, 方向性邻域共识, 分布外偏好  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/](https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/)  
 
 ## 一句话总结
 提出Robust Preference Selection (RPS)，一种无需重训练的推理时偏好对齐增强方法，通过从目标偏好的局部邻域采样多个候选方向并生成响应、再根据原始偏好选择最优响应，在OOD偏好上相比基线达到最高69%的胜率。

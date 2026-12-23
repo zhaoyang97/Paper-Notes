@@ -13,6 +13,9 @@ tags:
   - "高压缩比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartSplat: Feature-Smart Gaussians for Scalable Compression of Ultra-High-Resolution Images
 
 **会议**: AAAI2026  
@@ -21,6 +24,7 @@ tags:
 **作者**: Linfei Li, Lin Zhang, Zhong Wang, Ying Shen  
 **领域**: 图像恢复  
 **关键词**: 2D Gaussian Splatting, 图像压缩, 超高分辨率, 特征引导采样, 高压缩比  
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/](https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/)  
 
 ## 一句话总结
 

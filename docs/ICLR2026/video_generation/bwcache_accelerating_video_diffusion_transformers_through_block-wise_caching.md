@@ -13,6 +13,9 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BWCache: Accelerating Video Diffusion Transformers through Block-Wise Caching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/hsc113/BWCache](https://github.com/hsc113/BWCache)  
 **领域**: 视频生成 / 扩散模型加速  
 **关键词**: Diffusion Transformer, 视频生成, 训练无关加速, 特征缓存, DiT block, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/](https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/)  
 
 ## 一句话总结
 BWCache 发现视频 DiT 中各个 block 的特征在相邻时间步上呈 U 形相似度曲线（中间时间步高度冗余），于是在 block 粒度上缓存并复用特征，并用一个轻量相似度指标动态决定何时复用，做到训练无关、即插即用、最高 2.6× 加速且画质几乎不掉。

@@ -13,6 +13,9 @@ tags:
   - "跨流形蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://janeyeon.github.io/hyflclip](https://janeyeon.github.io/hyflclip)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 双曲空间微调, 长上下文图文对齐, CLIP微调, 层次蕴涵关系, 跨流形蒸馏
+**关键词**: 双曲空间微调, 长上下文图文对齐, CLIP微调, 层次蕴涵关系, 跨流形蒸馏  
+**网页版**: [https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/](https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/)  
 
 ## 一句话总结
 HyFL-CLIP 将预训练 CLIP 的欧氏图文对齐蒸馏到双曲空间（Lorentz 模型），通过爱因斯坦中点聚合建模"全局描述--局部成分"的层次蕴涵关系，使模型在长文本被扰动（重排、删除、丢词）时仍能稳定检索正确图像，在扰动词下比最强基线提升最高 19.5%。

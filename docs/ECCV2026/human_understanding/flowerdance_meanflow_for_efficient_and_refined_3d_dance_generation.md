@@ -13,13 +13,17 @@ tags:
   - "非自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowerDance: MeanFlow for Efficient and Refined 3D Dance Generation
 
 **会议**: ECCV2026  
 **arXiv**: [2511.21029](https://arxiv.org/abs/2511.21029)  
 **代码**: [https://sun-happy-ykx.github.io/FlowerDance/](https://sun-happy-ykx.github.io/FlowerDance/)（录用后开源）  
 **领域**: 人体理解 / 3D 动作生成  
-**关键词**: 音乐到舞蹈生成, 流匹配, MeanFlow, 双向 Mamba, 非自回归生成
+**关键词**: 音乐到舞蹈生成, 流匹配, MeanFlow, 双向 Mamba, 非自回归生成  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/](https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/)  
 
 ## 一句话总结
 FlowerDance 将 MeanFlow（用区间平均速度替代瞬时速度预测的流匹配变体）与物理一致性约束、双向 Mamba 骨干和通道级跨模态融合相结合，仅需 5-20 步采样即可生成高质量的 3D 舞蹈，在 FineDance 和 AIST++ 上达到 SOTA 的同时推理速度（2008 FPS）远超此前最佳方法（MatchDance 345 FPS），为实时 3D 渲染留出充足算力空间。

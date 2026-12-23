@@ -13,13 +13,17 @@ tags:
   - "视觉token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERGO: Efficient High-Resolution Visual Understanding for Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ehKzPoOReW](https://openreview.net/forum?id=ehKzPoOReW)  
 **代码**: [github.com/nota-github/ERGO](https://github.com/nota-github/ERGO)  
 **领域**: 多模态VLM  
-**关键词**: 高分辨率理解, coarse-to-fine, thinking with images, 强化学习, 视觉token效率
+**关键词**: 高分辨率理解, coarse-to-fine, thinking with images, 强化学习, 视觉token效率  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/)  
 
 ## 一句话总结
 ERGO 用一套面向"效率"设计的 RL 奖励（区域验证奖励 + 框尺寸调节奖励），让 LVLM 在低分辨率粗看图上做"推理驱动的感知"——即使目标物体被降采样到看不清，也能借上下文线索定位到正确区域再放大重编码，在 V* 上比 Qwen2.5-VL-7B 高 4.7 分却只用 23% 的视觉 token、推理快 3 倍。

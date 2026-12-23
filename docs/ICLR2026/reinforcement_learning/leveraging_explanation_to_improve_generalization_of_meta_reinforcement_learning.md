@@ -15,6 +15,9 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Explanation to Improve Generalization of Meta Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement learning / meta-RL  
 **关键词**: 元强化学习, 泛化, 可解释性, 样本解释, 条件互信息, mixup 数据增强, 双层优化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/)  
 
 ## 一句话总结
 模仿"人犯错后回去复习最相关的旧题"的策略：先用样本解释找出与适应得差的任务最相关的"关键训练任务"，再用条件互信息引导元策略对这些关键任务"多加注意"——通过学一个最优的 mixup 增强分布把更多关键任务信息写进元参数，从而 post-hoc 地修好元强化学习的不均衡泛化。

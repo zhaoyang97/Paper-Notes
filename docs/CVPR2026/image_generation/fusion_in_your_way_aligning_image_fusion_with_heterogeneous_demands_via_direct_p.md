@@ -13,13 +13,17 @@ tags:
   - "区域级对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fusion in Your Way: Aligning Image Fusion with Heterogeneous Demands via Direct Preference Optimization
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.06049](https://arxiv.org/abs/2605.06049)  
 **代码**: https://github.com/suweijian1996/DPOFusion （有）  
 **领域**: 扩散模型 / 多模态图像融合 / 偏好对齐  
-**关键词**: 红外可见光融合、直接偏好优化、潜空间扩散、异质需求、区域级对齐
+**关键词**: 红外可见光融合、直接偏好优化、潜空间扩散、异质需求、区域级对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/](https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/)  
 
 ## 一句话总结
 DPOFusion 把 LLM 里的直接偏好优化（DPO）搬到红外-可见光图像融合上，先用一个属性对齐的潜空间扩散模型生成多样化融合候选，再用「实例级 DPO」只在感兴趣区域做偏好微调、区域外强制和参考模型保持一致，从而用一套框架同时满足人类、VLM、检测、分割四类异质偏好。

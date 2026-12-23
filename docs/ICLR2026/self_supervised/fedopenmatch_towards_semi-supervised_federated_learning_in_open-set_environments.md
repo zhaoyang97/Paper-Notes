@@ -13,6 +13,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedOpenMatch: Towards Semi-Supervised Federated Learning in Open-Set Environments
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 半监督学习 / 联邦学习 / 开集识别  
 **关键词**: open-set, semi-supervised federated learning, OVA classifier, logit adjustment, pseudo-labeling  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/](https://papernotes.org/ICLR2026/self_supervised/fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/)  
 
 ## 一句话总结
 本文首次提出"开集半监督联邦学习"（OSSFL）问题——客户端无标注数据里混有标签空间之外的未知类样本，并给出首个框架 FedOpenMatch，用一个被"梯度截断 + logit 调整"加固的 one-vs-all 离群检测器配合 logit 一致性正则，在联邦异构数据下把开集准确率最高提升 14.33%。

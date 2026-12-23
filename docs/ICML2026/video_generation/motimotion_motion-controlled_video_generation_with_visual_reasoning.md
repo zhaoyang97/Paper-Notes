@@ -12,13 +12,17 @@ tags:
   - "物理约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotiMotion: Motion-Controlled Video Generation with Visual Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.22818](https://arxiv.org/abs/2605.22818)  
 **代码**: 待确认  
 **领域**: 视频生成 / 可控生成  
-**关键词**: 运动控制, 视觉推理, VLM, 视频生成, 物理约束
+**关键词**: 运动控制, 视觉推理, VLM, 视频生成, 物理约束  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/](https://papernotes.org/ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning/)  
 
 ## 一句话总结
 MotiMotion 通过 VLM 推理把用户稀疏不精确的轨迹和文本提示**转化**为物理可信且因果一致的动作轨迹和文本描述，再用**置信度加权**的控制策略引导扩散模型生成符合世界知识和物理原理的自然视频——在 MotiBench 上物理真实性 0.302 远超 Wan-Move 的 0.218（+38%）。

@@ -15,6 +15,9 @@ tags:
   - "双语手写"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate Stylized Handwritten Text via a Unified Representation of Style, Content, and Noise
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 手写文本生成 (Handwritten Text Generation)  
 **关键词**: 手写文本生成, 扩散 Transformer, 上下文生成, 统一潜空间, 多行掩码补全, 位置编码, 双语手写  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/](https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/)  
 
 ## 一句话总结
 InkSpire 把风格、内容、噪声塞进**同一个潜空间**，用 FLUX 扩散 Transformer 的上下文补全能力直接在原始多行手写页面上做掩码 inpainting，从而扔掉了过往方法里那些独立的风格/内容编码器和手工损失，单模型就能高保真生成任意长度的中英双语手写并支持字符级编辑。

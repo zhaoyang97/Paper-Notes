@@ -13,13 +13,17 @@ tags:
   - "概念瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparling: End-to-End Spatial Concept Learning via Extremely Sparse Activations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfBs0GQxx9](https://openreview.net/forum?id=yfBs0GQxx9)  
 **代码**: `sparling` PyPI 包（论文提及，仓库待确认）  
 **领域**: 可解释性 / 概念瓶颈 / 表示学习  
-**关键词**: motif、空间概念、极端稀疏、可辨识性、概念瓶颈
+**关键词**: motif、空间概念、极端稀疏、可辨识性、概念瓶颈  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/](https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/)  
 
 ## 一句话总结
 本文证明了一个「Motif 可辨识性定理」——只要中间概念是局部的、稀疏的、且对输出充分必要，就能仅靠端到端监督（无任何中间概念标注）把它精确还原；并给出 SPARLING 算法，用一个把激活强制压到 99% 以上稀疏的「空间稀疏层」+ 退火式自适应稀疏调度来逼近这个最优解，在三个合成域上以 >90% 的精度定位出中间空间概念。

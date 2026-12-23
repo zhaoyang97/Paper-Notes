@@ -12,13 +12,17 @@ tags:
   - "单前向传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Estimation by Flexible Evidential Deep Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18322](https://arxiv.org/abs/2510.18322)  
 **代码**: [有](https://github.com/TaeseongYoon/F-EDL)  
 **领域**: Uncertainty Quantification  
-**关键词**: 不确定性量化, 证据深度学习, Flexible Dirichlet分布, OOD检测, 单前向传播
+**关键词**: 不确定性量化, 证据深度学习, Flexible Dirichlet分布, OOD检测, 单前向传播  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/](https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/)  
 
 ## 一句话总结
 

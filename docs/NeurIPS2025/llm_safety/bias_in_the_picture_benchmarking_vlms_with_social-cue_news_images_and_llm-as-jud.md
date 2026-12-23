@@ -13,13 +13,17 @@ tags:
   - "忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias in the Picture: Benchmarking VLMs with Social-Cue News Images and LLM-as-Judge Assessment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19659](https://arxiv.org/abs/2509.19659)  
 **代码**: 无（论文承诺开源 prompts / rubric / code，正文未给出确切仓库地址，⚠️ 以原文为准）  
 **领域**: AI安全 / 多模态VLM  
-**关键词**: 社会偏见, 视觉语言模型, 基准测试, LLM-as-Judge, 忠实度
+**关键词**: 社会偏见, 视觉语言模型, 基准测试, LLM-as-Judge, 忠实度  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/](https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/)  
 
 ## 一句话总结
 作者构建了一个由 1,343 张真实新闻图片–开放式问题对组成的基准，给每张图标注了年龄/性别/种族/职业/运动等社会属性，再用 GPT-4o 作为裁判从「准确率/偏见/忠实度」三个维度给 15 个主流 VLM 打分，发现视觉社会线索会系统性地改变模型回答、性别与职业偏见最严重，而且忠实度更高并不意味着偏见更低。

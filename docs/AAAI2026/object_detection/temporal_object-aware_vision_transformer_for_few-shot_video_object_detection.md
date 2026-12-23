@@ -13,13 +13,17 @@ tags:
   - "对象感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Object-Aware Vision Transformer for Few-Shot Video Object Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13784](https://arxiv.org/abs/2511.13784)  
 **代码**: [https://github.com/yogesh-iitj/fs-video-vit](https://github.com/yogesh-iitj/fs-video-vit)  
 **领域**: 目标检测  
-**关键词**: 少样本检测, 视频目标检测, 时序建模, OWL-ViT, 对象感知
+**关键词**: 少样本检测, 视频目标检测, 时序建模, OWL-ViT, 对象感知  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/](https://papernotes.org/AAAI2026/object_detection/temporal_object-aware_vision_transformer_for_few-shot_video_object_detection/)  
 
 ## 一句话总结
 

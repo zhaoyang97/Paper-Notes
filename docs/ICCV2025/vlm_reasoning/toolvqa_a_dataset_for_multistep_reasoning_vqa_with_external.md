@@ -13,13 +13,17 @@ tags:
   - "LCS matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.03284](https://arxiv.org/abs/2508.03284)  
 **代码**: [https://github.com/Fugtemypt123/ToolVQA-release](https://github.com/Fugtemypt123/ToolVQA-release)  
 **领域**: 多模态VLM / 工具使用 / 多步推理  
-**关键词**: tool-augmented VQA, multi-step reasoning, dataset, DFS trajectory, LCS matching
+**关键词**: tool-augmented VQA, multi-step reasoning, dataset, DFS trajectory, LCS matching  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/](https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/)  
 
 ## 一句话总结
 提出ToolVQA，一个23K样本的多模态工具使用VQA数据集，通过ToolEngine数据生成pipeline（图像引导DFS + LCS示例匹配）从真实图像中构造隐式多步推理问题（平均2.78步），在该数据上微调LLaVA-7B后在5个OOD benchmark上超过GPT-3.5-Turbo，并揭示了当前LFM在参数预测和答案总结方面的瓶颈。

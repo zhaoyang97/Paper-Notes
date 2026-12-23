@@ -13,6 +13,9 @@ tags:
   - "物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReWeaver: Towards Simulation-Ready and Topology-Accurate Garment Reconstruction
 
 **会议**: CVPR2026  
@@ -21,7 +24,8 @@ tags:
 **机构**: 浙江大学, 上海创新研究院, 西湖大学, 复旦大学, Adobe, 西安电子科技大学
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 服装重建, 缝纫模式, 拓扑重建, 多视图重建, 物理仿真
+**关键词**: 服装重建, 缝纫模式, 拓扑重建, 多视图重建, 物理仿真  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/)  
 
 ## 一句话总结
 

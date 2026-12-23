@@ -13,13 +13,17 @@ tags:
   - "动态查询选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQDT: Pseudo-Query Dual Transformer for Robust Point Cloud Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PQDT_Pseudo-Query_Dual_Transformer_for_Robust_Point_Cloud_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/ins-uni-bonn/PQDT  
 **领域**: 其他  
-**关键词**: 点云修复, 伪查询, Transformer, 几何嵌入, 动态查询选择
+**关键词**: 点云修复, 伪查询, Transformer, 几何嵌入, 动态查询选择  
+**网页版**: [https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/](https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/)  
 
 ## 一句话总结
 PQDT 用一个"伪查询双阶段 Transformer"统一处理点云补全、去噪、形变三类退化——先用观测引导生成一批抗噪的伪查询锚点，再用形状先验对它们做精修，配合稀疏几何嵌入注意力和动态查询选择，在 ShapeNet-55/34 及作者新建的三个退化数据集上全面刷新 SOTA。

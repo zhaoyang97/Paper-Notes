@@ -12,12 +12,16 @@ tags:
   - "流式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments
 
 **会议**: AAAI 2027（作者稿自报录用，未独立核实）  
 **arXiv**: [2612.04994](https://arxiv.org/abs/2612.04994)  
 **领域**: 3D表示与场景理解  
 **关键词**: 4D 场景图、三维关系理解、人–物交互、流式推理  
+**网页版**: [https://papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/](https://papernotes.org/AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human/)  
 
 ## 一句话总结
 

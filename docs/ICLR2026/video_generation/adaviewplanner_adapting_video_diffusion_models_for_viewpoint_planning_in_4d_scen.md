@@ -13,13 +13,17 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaViewPlanner: Adapting Video Diffusion Models for Viewpoint Planning in 4D Scenes
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c2EfS9E5CJ](https://openreview.net/forum?id=c2EfS9E5CJ)  
 **代码**: [项目主页](https://yuli0103.github.io/AdaViewPlanner/)  
 **领域**: 视频生成 / 扩散模型 / 4D 视角规划  
-**关键词**: 文本到视频扩散、相机轨迹规划、4D 场景、计算电影摄影、世界模型
+**关键词**: 文本到视频扩散、相机轨迹规划、4D 场景、计算电影摄影、世界模型  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/](https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/)  
 
 ## 一句话总结
 把预训练文本到视频（T2V）扩散模型当成"虚拟摄影师"，通过两阶段范式——先让它根据 4D 人体动作生成隐含专业运镜的视频、再用一个相机外参扩散分支把视角显式抽出来——实现了在 4D 场景中自动规划相机轨迹，开放域泛化和文本可控性大幅超过专用模型。

@@ -13,13 +13,17 @@ tags:
   - "自动驾驶感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionPAD: A Vision-Centric Pre-training Paradigm for Autonomous Driving
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14716](https://arxiv.org/abs/2411.14716)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 自监督预训练, 3D高斯溅射, 体素速度估计, 光度一致性, 自动驾驶感知
+**关键词**: 自监督预训练, 3D高斯溅射, 体素速度估计, 光度一致性, 自动驾驶感知  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/)  
 
 ## 一句话总结
 

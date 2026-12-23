@@ -15,6 +15,9 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Along the $K$-Amplitude for Generative Modeling
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / Flow Matching / 频域生成  
 **关键词**: K-Flow, Flow Matching, 频域生成, 小波变换, 傅里叶变换, PCA, 可控生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/](https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/)  
 
 ## 一句话总结
 本文提出 K-Flow，把流匹配的"时间"重新解释为组织频率/尺度的**标度参数 $k$**，让生成沿着 K-amplitude（频带/系数）空间从低频到高频逐级展开，从而获得天然的尺度可控生成能力（类条件可省、频段可编辑、免训练复原），并在图像生成上取得有竞争力的 FID。

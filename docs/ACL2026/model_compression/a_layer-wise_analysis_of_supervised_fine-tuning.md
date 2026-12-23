@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Layer-wise Analysis of Supervised Fine-Tuning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11838](https://arxiv.org/abs/2604.11838)  
 **代码**: [GitHub](https://github.com/lshowway/base)  
 **领域**: 模型压缩  
-**关键词**: 监督微调, 逐层分析, 参数高效微调, 灾难性遗忘, LoRA
+**关键词**: 监督微调, 逐层分析, 参数高效微调, 灾难性遗忘, LoRA  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/](https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/)  
 
 ## 一句话总结
 通过信息论、几何和优化三个视角对 1B-32B 模型的 SFT 进行逐层分析，发现指令跟随能力集中在中间层（20%-80%），而非均匀分布，据此提出 Mid-Block Efficient Tuning 策略，选择性更新中间层，在 GSM8K 上比标准 LoRA 提升高达 10.2%。

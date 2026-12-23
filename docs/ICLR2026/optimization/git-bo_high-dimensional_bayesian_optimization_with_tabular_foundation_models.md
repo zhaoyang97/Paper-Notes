@@ -13,13 +13,17 @@ tags:
   - "UCB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIT-BO: High-Dimensional Bayesian Optimization with Tabular Foundation Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9iTdKS4SRQ](https://openreview.net/forum?id=9iTdKS4SRQ)  
 **代码**: 待公开  
 **领域**: 高维贝叶斯优化 / 表格基础模型  
-**关键词**: 高维贝叶斯优化、TabPFN、表格基础模型、主动子空间、UCB
+**关键词**: 高维贝叶斯优化、TabPFN、表格基础模型、主动子空间、UCB  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/](https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/)  
 
 ## 一句话总结
 GIT-BO 用冻结的 TabPFN v2 作为零训练贝叶斯优化代理模型，再从其预测均值梯度中估计低维主动子空间，并在该子空间内用 UCB 选点，从而在最高 500 维的合成与工程优化任务上取得比多种 GP-based 高维 BO 方法更好的性能-时间折中。

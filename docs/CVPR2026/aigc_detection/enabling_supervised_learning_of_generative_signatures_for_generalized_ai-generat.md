@@ -12,13 +12,17 @@ tags:
   - "跨模型泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/jumpycat/GenSign  
 **领域**: AI安全 / AIGC检测 / 视觉取证  
-**关键词**: AIGC检测, 生成痕迹, 代理监督, 动态架构重建, 跨模型泛化
+**关键词**: AIGC检测, 生成痕迹, 代理监督, 动态架构重建, 跨模型泛化  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/](https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/)  
 
 ## 一句话总结
 针对"AI生成图像里的生成痕迹没有干净配对、无法监督式提取"这个死结，本文用一个**随机变结构的图像重建器**在真实图上人工"造痕迹"、把重建残差当伪标签去训练一个**生成签名（GenSign）提取器**，再用 GenSign + RGB 双流分类器做检测，在四个 benchmark 上把跨模型泛化刷到 SOTA。

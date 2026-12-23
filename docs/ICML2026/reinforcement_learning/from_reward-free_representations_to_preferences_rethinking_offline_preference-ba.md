@@ -13,13 +13,17 @@ tags:
   - "Successor Measure"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Reward-Free Representations to Preferences: Rethinking Offline Preference-Based Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01123](https://arxiv.org/abs/2606.01123)  
 **代码**: https://github.com/rl-bandits-lab/FB-PbRL (有)  
 **领域**: 强化学习 / 偏好学习  
-**关键词**: PbRL、Forward-Backward表示、对比学习、零样本RL、Successor Measure
+**关键词**: PbRL、Forward-Backward表示、对比学习、零样本RL、Successor Measure  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/](https://papernotes.org/ICML2026/reinforcement_learning/from_reward-free_representations_to_preferences_rethinking_offline_preference-ba/)  
 
 ## 一句话总结
 本文把离线偏好强化学习 (PbRL) 改写在 Forward-Backward (FB) 表示空间里，证明在 FB 框架下标准的 Bradley-Terry 偏好损失等价于 SimCLR 对比损失，从而提出 FB-PbRL：先在无奖励离线数据上预训练 FB 表示，再在偏好数据上用对比目标搜索任务向量 $\boldsymbol{z}^\star$ 并微调表示，整个流程不再训练任何显式奖励或偏好模型。

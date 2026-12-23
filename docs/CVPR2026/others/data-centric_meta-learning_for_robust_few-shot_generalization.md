@@ -12,6 +12,9 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Centric Meta-Learning for Robust Few-Shot Generalization
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 少样本元学习  
 **关键词**: 优化型元学习, 少样本跨域泛化, 可视化提示(visual prompt), 梯度冲突, 双层优化  
+**网页版**: [https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/](https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/)  
 
 ## 一句话总结
 针对优化型元学习在跨域少样本场景下泛化崩塌的问题，本文把"可学习视觉提示"从测试期辅助件升格为贯穿整个元训练过程的核心机制——通过在数据空间对各任务输入做对齐，压低任务间梯度方向冲突，从而学到更通用的先验知识，并在测试期只更新提示和分类头即可高效适配。

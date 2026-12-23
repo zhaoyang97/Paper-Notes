@@ -13,13 +13,17 @@ tags:
   - "临床导向评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Reasoning Advances Interpretable Real-World Disease Screening
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15171](https://arxiv.org/abs/2605.15171)  
 **代码**: https://github.com/DopamineLcy/EviScreen (有)  
 **领域**: 医学图像 / 可解释 AI / 异常检测  
-**关键词**: 双知识库、循证推理、coreset 记忆库、对比检索、临床导向评测
+**关键词**: 双知识库、循证推理、coreset 记忆库、对比检索、临床导向评测  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/](https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/)  
 
 ## 一句话总结
 EviScreen 用「正常 + 病理」双知识库做区域级证据检索，再以 cross-attention + self-attention 在当前病例和证据间做循证推理，既给出**回溯式可解释性**（哪几个历史病例支持当前判断）又给出**定位可解释性**（对比检索得到的异常图），在 4 个真实外部测试集上把高召回处的特异性提升到 SOTA。

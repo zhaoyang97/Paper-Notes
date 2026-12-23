@@ -13,13 +13,17 @@ tags:
   - "自适应策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Articulated Object Manipulation On The Fly with Foundation Model Reasoning and Part Grounding
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.18276](https://arxiv.org/abs/2507.18276)  
 **代码**: 无  
 **领域**: 机器人操作  
-**关键词**: 铰接物体操作, 基础模型, 零件分割, 可操作性预测, 自适应策略
+**关键词**: 铰接物体操作, 基础模型, 零件分割, 可操作性预测, 自适应策略  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/](https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/)  
 
 ## 一句话总结
 本文提出 AdaRPG 框架，利用基础视觉-语言模型对铰接物体进行零件级分割和可操作性推理，并借助 GPT-4o 生成高层控制代码以自适应调度原子操作技能，在仿真和真实环境中实现了跨类别零样本泛化操作。

@@ -14,6 +14,9 @@ tags:
   - "Dragonnet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 异质处理效应评估  
 **关键词**: HTE, 相对误差, 半参数效率, 倾向得分, 双重稳健, Dragonnet  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/](https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/)  
 
 ## 一句话总结
 本文提出一套基于**相对误差**的 HTE 估计器评估框架：通过精心设计的加权最小二乘损失 + 平衡正则项 + Dragonnet 式神经网络，使相对误差估计在**结果回归模型设定错误**时仍保持 $\sqrt{n}$ 一致、渐近正态、置信区间有效（只需倾向得分模型正确），从而可靠地比较不同 HTE 估计器；并顺带衍生出一个聚合式 HTE 学习算法。

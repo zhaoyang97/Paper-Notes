@@ -13,13 +13,17 @@ tags:
   - "微调失败模式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Supervised Fine-Tuning Fails to Learn: A Systematic Study of Incomplete Learning in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10079](https://arxiv.org/abs/2604.10079)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 不完全学习, SFT诊断, 知识冲突, 遗忘, 微调失败模式
+**关键词**: 不完全学习, SFT诊断, 知识冲突, 遗忘, 微调失败模式  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/](https://papernotes.org/ACL2026/llm_alignment/why_supervised_fine-tuning_fails_to_learn_a_systematic_study_of_incomplete_learn/)  
 
 ## 一句话总结
 

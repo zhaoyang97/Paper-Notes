@@ -13,13 +13,17 @@ tags:
   - "可微属性搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Textual Prompt Learning with Anchored Attributes
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.09442](https://arxiv.org/abs/2412.09442)  
 **代码**: [https://github.com/zhengli97/ATPrompt](https://github.com/zhengli97/ATPrompt)  
 **领域**: 多模态VLM  
-**关键词**: Prompt Learning, CLIP, 属性锚定, 零样本泛化, 可微属性搜索
+**关键词**: Prompt Learning, CLIP, 属性锚定, 零样本泛化, 可微属性搜索  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/](https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/)  
 
 ## 一句话总结
 本文提出 ATPrompt，通过在文本 prompt 中嵌入通用属性 token（如颜色、形状），将软 prompt 的学习空间从一维类别级别拓展到多维属性级别，作为即插即用的模块可无缝集成到现有文本 prompt 学习方法中，在 11 个数据集上一致性提升基线性能。

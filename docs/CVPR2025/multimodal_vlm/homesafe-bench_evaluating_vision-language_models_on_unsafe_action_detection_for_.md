@@ -13,13 +13,17 @@ tags:
   - "双脑架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11975](https://arxiv.org/abs/2603.11975)  
 **代码**: 有  
 **领域**: 多模态VLM / AI安全  
-**关键词**: 家庭安全, 不安全行为检测, VLM评估, 具身智能, 双脑架构
+**关键词**: 家庭安全, 不安全行为检测, VLM评估, 具身智能, 双脑架构  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/](https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/)  
 
 ## 一句话总结
 HomeSafe-Bench是首个评估VLM在家庭场景中不安全行为检测的benchmark（438个案例覆盖6个功能区域），并提出HD-Guard层次化流式架构协调轻量FastBrain和大规模SlowBrain实现实时安全监控。

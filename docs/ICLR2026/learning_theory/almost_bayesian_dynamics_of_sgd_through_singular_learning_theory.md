@@ -14,6 +14,9 @@ tags:
   - "贝叶斯后验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Almost Bayesian: Dynamics of SGD Through Singular Learning Theory
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未见开源代码  
 **领域**: 学习理论 / SGD 动力学  
 **关键词**: SGD动力学, 奇异学习理论, 局部学习系数, 分数Fokker-Planck方程, 贝叶斯后验  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/](https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/)  
 
 ## 一句话总结
 本文把长时间运行后的 SGD 描述为奇异损失地形上的多孔介质扩散，用局部学习系数刻画可达低损失区域的几何复杂度，并推导出 SGD 稳态分布近似等于经过可达性温度修正的贝叶斯后验。

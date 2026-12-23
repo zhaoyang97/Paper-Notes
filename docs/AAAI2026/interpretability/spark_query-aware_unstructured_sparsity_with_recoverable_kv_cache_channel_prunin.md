@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparK: Query-Aware Unstructured Sparsity with Recoverable KV Cache Channel Pruning
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.15212](https://arxiv.org/abs/2508.15212)  
 **代码**: 待公开  
 **领域**: 可解释性  
-**关键词**: KV Cache压缩, 通道剪枝, 非结构化稀疏, 长上下文推理, 注意力机制
+**关键词**: KV Cache压缩, 通道剪枝, 非结构化稀疏, 长上下文推理, 注意力机制  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/](https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/)  
 
 ## 一句话总结
 提出SparK——一种training-free的KV cache通道级非结构化剪枝方法，通过query-aware的saliency评估选择关键通道+recovery机制恢复被剪枝通道的贡献，在80%剪枝率下性能损失<5%，与token eviction方法正交互补，可额外减少30%+ KV cache存储。

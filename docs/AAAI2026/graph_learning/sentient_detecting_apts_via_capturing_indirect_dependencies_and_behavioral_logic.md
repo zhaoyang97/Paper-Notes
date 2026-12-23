@@ -13,13 +13,17 @@ tags:
   - "行为意图分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sentient: Detecting APTs Via Capturing Indirect Dependencies and Behavioral Logic
 
 **会议**: AAAI 2026  
 **arXiv**: [2502.06521](https://arxiv.org/abs/2502.06521)  
 **代码**: 无  
 **领域**: 图学习 / 网络安全  
-**关键词**: APT检测, 溯源图, 图Transformer, Mamba, 行为意图分析
+**关键词**: APT检测, 溯源图, 图Transformer, Mamba, 行为意图分析  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/](https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/)  
 
 ## 一句话总结
 

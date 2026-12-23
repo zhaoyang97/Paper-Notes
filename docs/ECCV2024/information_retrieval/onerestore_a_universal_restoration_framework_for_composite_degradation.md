@@ -13,13 +13,17 @@ tags:
   - "contrastive loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneRestore: A Universal Restoration Framework for Composite Degradation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.04621](https://arxiv.org/abs/2407.04621)  
 **代码**: [GitHub](https://github.com/gy65896/OneRestore)  
 **领域**: 信息检索  
-**关键词**: image restoration, composite degradation, scene descriptor, controllable restoration, contrastive loss
+**关键词**: image restoration, composite degradation, scene descriptor, controllable restoration, contrastive loss  
+**网页版**: [https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)  
 
 ## 一句话总结
 提出 OneRestore，一种基于 Transformer 的通用图像复原框架，通过场景描述符引导的交叉注意力机制和复合退化复原损失，能在单一模型中自适应地处理低光照、雾、雨、雪及其任意组合的复合退化场景，并支持文本/视觉双模式的可控复原。

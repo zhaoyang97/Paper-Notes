@@ -14,6 +14,9 @@ tags:
   - "高斯基函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Function-Centric Graph Neural Network Approach for Predicting Electron Densities
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/sciai-lab/boa](https://github.com/sciai-lab/boa)  
 **领域**: 机器学习量子化学 / 等变图神经网络  
 **关键词**: 电子密度预测, KS-DFT 代理模型, 等变消息传递, 重叠矩阵, 密度矩阵, 高斯基函数  
+**网页版**: [https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/](https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/)  
 
 ## 一句话总结
 本文提出 **Basis Overlap Architecture (BOA)**——一种把网络内部特征解释为「基函数展开的空间函数」、并用原子基函数之间重叠积分来传递消息的等变 GNN，用基函数乘积的二次展开（即密度矩阵）表示电子密度，在 QM9 与 MD 密度数据集上刷新 SOTA，并能从 9 个重原子的小分子泛化到近 200 个原子的大分子。

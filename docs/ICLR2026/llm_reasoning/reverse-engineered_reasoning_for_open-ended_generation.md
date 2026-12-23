@@ -13,13 +13,17 @@ tags:
   - "思维链数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse-Engineered Reasoning for Open-Ended Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aK9JneKTL8](https://openreview.net/forum?id=aK9JneKTL8)  
 **代码**: 待确认（开源了 DeepWriting-20K 数据集与 DeepWriter-8B 模型）  
 **领域**: LLM推理  
-**关键词**: 深度推理, 开放式生成, 逆向工程推理, 困惑度搜索, 思维链数据合成
+**关键词**: 深度推理, 开放式生成, 逆向工程推理, 困惑度搜索, 思维链数据合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/](https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/)  
 
 ## 一句话总结
 针对"深度推理在开放式创作任务上无法落地"的难题，本文提出 REER（逆向工程推理）——不再正向地用 RL 试错或蒸馏去"造"推理过程，而是从已有的高质量答案"倒推"出能生成它的隐式思维链，用困惑度作为质量代理、以无梯度局部搜索合成 2 万条深度推理轨迹（DeepWriting-20K），训出的 8B 模型 DeepWriter 在写作 benchmark 上比肩甚至超过 GPT-4o 与 Claude 3.5。

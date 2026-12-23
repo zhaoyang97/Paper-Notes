@@ -13,13 +13,17 @@ tags:
   - "隐私安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memories of Forgotten Concepts
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00782](https://arxiv.org/abs/2412.00782)  
 **代码**: [https://github.com/matanr/Memories_of_Forgotten_Concepts](https://github.com/matanr/Memories_of_Forgotten_Concepts)  
 **领域**: 扩散模型 / AI安全  
-**关键词**: 概念擦除, 扩散模型, 机器遗忘, 潜空间分析, 隐私安全
+**关键词**: 概念擦除, 扩散模型, 机器遗忘, 潜空间分析, 隐私安全  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/](https://papernotes.org/CVPR2025/image_generation/memories_of_forgotten_concepts/)  
 
 ## 一句话总结
 本文揭示了扩散模型中概念擦除方法的根本缺陷——通过扩散反演找到高似然度的潜变量种子，证明被擦除的概念信息仍然存留在模型中，且可以从多个不同的种子向量重建出被擦除概念的高质量图像。

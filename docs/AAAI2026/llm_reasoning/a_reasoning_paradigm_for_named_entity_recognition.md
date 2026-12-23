@@ -13,6 +13,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Reasoning Paradigm for Named Entity Recognition
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HuiResearch/ReasoningIE](https://github.com/HuiResearch/ReasoningIE)  
 **领域**: LLM推理  
 **关键词**: NER, Chain-of-Thought, 推理范式, GRPO强化学习, 零样本泛化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/](https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/)  
 
 ## 一句话总结
 提出 ReasoningNER，将命名实体识别从"隐式模式匹配"转变为"显式推理"范式，通过三阶段流程（CoT数据构建→CoT微调→GRPO强化增强）让模型先推理再抽取实体，在零样本设定下F1超GPT-4达12.3个百分点，8B模型在CrossNER上达72.4平均F1。

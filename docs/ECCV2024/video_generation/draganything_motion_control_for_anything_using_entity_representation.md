@@ -13,13 +13,17 @@ tags:
   - "轨迹引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DragAnything: Motion Control for Anything using Entity Representation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.07420](https://arxiv.org/abs/2403.07420)  
 **代码**: [https://github.com/showlab/DragAnything](https://github.com/showlab/DragAnything)  
 **领域**: 视频生成  
-**关键词**: 可控视频生成, 运动控制, 实体表征, 扩散模型, 轨迹引导
+**关键词**: 可控视频生成, 运动控制, 实体表征, 扩散模型, 轨迹引导  
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)  
 
 ## 一句话总结
 提出DragAnything，利用扩散模型的隐空间特征作为实体表征（Entity Representation）来实现实体级运动控制，解决了现有轨迹驱动方法仅拖拽像素而无法精确控制目标对象运动的问题，在VIPSeg上实现SOTA的FVD/FID指标，用户研究中运动控制投票超出DragNUWA 26%。

@@ -12,6 +12,9 @@ tags:
   - "亚稳态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Phase Transition for Opinion Dynamics with Competing Biases
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 相变、观点动力学、有向图、偏差竞争、亚稳态  
+**网页版**: [https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/](https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/)  
 
 ## 一句话总结
 在有向随机图上建模两种对立力量（外部颠覆性偏差 vs 个体顽固性）对二元观点传播的影响，证明系统存在尖锐相变：偏差超过临界阈值 $p_c$ 时群体快速达成新共识，低于阈值则长期处于亚稳极化状态，且临界点仅由度序列的两个简单统计量决定。

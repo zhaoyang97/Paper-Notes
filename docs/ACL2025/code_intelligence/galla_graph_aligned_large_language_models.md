@@ -13,13 +13,17 @@ tags:
   - "model-agnostic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GALLa: Graph Aligned Large Language Models for Improved Source Code Understanding
 
 **会议**: ACL 2025  
 **arXiv**: [2409.04183](https://arxiv.org/abs/2409.04183)  
 **代码**: [https://github.com/codefuse-ai/GALLa](https://github.com/codefuse-ai/GALLa)  
 **领域**: 代码智能  
-**关键词**: code understanding, graph alignment, GNN, AST/DFG, model-agnostic
+**关键词**: code understanding, graph alignment, GNN, AST/DFG, model-agnostic  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/](https://papernotes.org/ACL2025/code_intelligence/galla_graph_aligned_large_language_models/)  
 
 ## 一句话总结
 提出 GALLa，通过 GNN 编码代码的 AST/DFG 结构图并用跨模态适配器对齐到 LLM 嵌入空间，在微调时作为辅助任务注入代码结构信息，推理时丢弃 GNN 和 adapter 实现零额外开销，在 5 个代码任务 × 7 个基线 LLM（350M-14B）上持续提升。

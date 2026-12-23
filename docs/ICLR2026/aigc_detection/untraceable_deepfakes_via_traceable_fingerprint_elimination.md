@@ -13,12 +13,16 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Untraceable DeepFakes via Traceable Fingerprint Elimination
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LkWsQ3Tawx](https://openreview.net/forum?id=LkWsQ3Tawx)  
 **领域**: AIGC检测 / 深度伪造溯源 / 对抗攻击  
-**关键词**: 深度伪造溯源, 模型指纹, 乘性攻击, 反取证, 黑盒攻击
+**关键词**: 深度伪造溯源, 模型指纹, 乘性攻击, 反取证, 黑盒攻击  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/](https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/)  
 
 ## 一句话总结
 本文指出现有规避溯源的攻击都是"加性"的——只能遮挡却无法消除生成模型留在图像里的指纹，因而容易被对抗训练防住；作者转而提出"乘性攻击"，用一个仅靠真实数据训练的对抗网络把指纹从根上抹掉，在 12 个生成模型、6 个溯源模型上取得 97.08% 的平均攻击成功率（ASR），即使面对防御仍超过 72.39%。

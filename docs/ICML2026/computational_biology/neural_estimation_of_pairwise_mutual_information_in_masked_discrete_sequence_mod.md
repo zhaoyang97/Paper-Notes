@@ -13,13 +13,17 @@ tags:
   - "Sudoku"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Estimation of Pairwise Mutual Information in Masked Discrete Sequence Models
 
 **会议**: ICML2026  
 **arXiv**: [2605.20187](https://arxiv.org/abs/2605.20187)  
 **代码**: 待确认  
 **领域**: 计算生物  
-**关键词**: 掩码扩散模型, 互信息, 并行采样, ESM-C, Sudoku
+**关键词**: 掩码扩散模型, 互信息, 并行采样, ESM-C, Sudoku  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/](https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/)  
 
 ## 一句话总结
 本文从一个预训练 masked diffusion model (MDM) 的隐藏状态出发，训练一个轻量级"互信息预测头"，一次前向就能输出全部 token 对之间的条件互信息矩阵，并据此挑选"条件独立"的 token 子集做并行解码，在 Sudoku 和蛋白质 (ESM-C) 上把推理 NFE 降低 3-5 倍同时保持甚至超过顺序解码的质量。

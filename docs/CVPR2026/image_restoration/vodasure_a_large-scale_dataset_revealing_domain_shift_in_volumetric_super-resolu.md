@@ -13,13 +13,17 @@ tags:
   - "OME-Zarr"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoDaSuRe: A Large-Scale Dataset Revealing Domain Shift in Volumetric Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoeg_VoDaSuRe_A_Large-Scale_Dataset_Revealing_Domain_Shift_in_Volumetric_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://augusthoeg.github.io/VoDaSuRe/ （有）  
 **领域**: 图像恢复 / 体积超分 / 数据集  
-**关键词**: 体积超分、配对多分辨率数据集、域偏移、micro-CT、OME-Zarr
+**关键词**: 体积超分、配对多分辨率数据集、域偏移、micro-CT、OME-Zarr  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/](https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/)  
 
 ## 一句话总结
 作者构建了 VoDaSuRe——迄今体素总量最大（∼194 gigavoxels、16 个样本 32 次扫描）的**真实配对多分辨率 CT 数据集**，并用它揭示了一个被现有体积超分研究掩盖的事实：当前 SOTA 模型的"惊艳效果"主要来自在**下采样合成数据**上训练，一旦换成**物理采集的真实低分辨率扫描**，模型只会输出空间平均后的模糊结果，根本没在重建丢失的微结构。

@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Different from the Past? Spatio-Temporal Time Series Forecasting with Self-Supervised Deviation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04908](https://arxiv.org/abs/2510.04908)  
 **代码**: [GitHub](https://github.com/Jimmy-7664/ST-SSDL)  
 **领域**: 自动驾驶  
-**关键词**: 时空预测, 自监督学习, 偏差建模, 原型学习, 对比学习
+**关键词**: 时空预测, 自监督学习, 偏差建模, 原型学习, 对比学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/](https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/)  
 
 ## 一句话总结
 

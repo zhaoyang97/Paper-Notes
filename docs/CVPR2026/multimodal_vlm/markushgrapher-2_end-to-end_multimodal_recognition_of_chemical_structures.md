@@ -13,13 +13,17 @@ tags:
   - "OCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarkushGrapher-2: End-to-end Multimodal Recognition of Chemical Structures
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28550](https://arxiv.org/abs/2603.28550)  
 **代码**: [https://github.com/DS4SD/MarkushGrapher](https://github.com/DS4SD/MarkushGrapher)  
 **领域**: 多模态VLM / 文档理解  
-**关键词**: 化学结构识别、Markush结构、多模态编码、专利文档分析、OCR
+**关键词**: 化学结构识别、Markush结构、多模态编码、专利文档分析、OCR  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/](https://papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/)  
 
 ## 一句话总结
 

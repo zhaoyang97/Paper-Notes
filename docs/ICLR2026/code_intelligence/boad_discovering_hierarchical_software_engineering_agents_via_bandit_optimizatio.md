@@ -13,13 +13,17 @@ tags:
   - "SWE-bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=O6stE173BD](https://openreview.net/forum?id=O6stE173BD)  
 **代码**: https://github.com/iamxjy/BOAD-SWE-Agent  
 **领域**: LLM Agent / 软件工程  
-**关键词**: 软件工程 agent、多臂老虎机、分层多智能体、信用分配、SWE-bench
+**关键词**: 软件工程 agent、多臂老虎机、分层多智能体、信用分配、SWE-bench  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/](https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/)  
 
 ## 一句话总结
 BOAD 把"为软件工程任务设计一套分层多智能体系统"这件事重新表述成多臂老虎机问题——每个候选子智能体是一根臂、奖励是它在团队协作中的"有用度"（helpfulness），再用 UCB 做探索-利用、用中餐馆过程动态扩档案、用 hindsight 信用分配避免"搭便车"，从而在有限评测预算下自动发现"一个 orchestrator + 两个专精子智能体"的结构；在 SWE-bench-Verified 上 36B 模型拿到 53.2%，在更偏分布外的 SWE-bench-Live 上以 20.0% 一度位列排行榜第二，超过 GPT-4o、Claude 3.7 等更大的模型。

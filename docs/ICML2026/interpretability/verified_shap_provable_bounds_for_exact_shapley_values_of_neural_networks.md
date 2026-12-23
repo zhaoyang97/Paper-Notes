@@ -12,13 +12,17 @@ tags:
   - "可证明界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verified SHAP: 神经网络精确 Shapley 值的可证明界
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24084](https://arxiv.org/abs/2605.24084)  
 **代码**: https://github.com/sen-uni-kn/verishap  
 **领域**: 可解释性 / 神经网络验证  
-**关键词**: SHAP, 可解释性, 神经网络验证, 分支定界, 可证明界
+**关键词**: SHAP, 可解释性, 神经网络验证, 分支定界, 可证明界  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/](https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/)  
 
 ## 一句话总结
 VERISHAP 通过组合分支定界与神经网络验证技术，首次为神经网络 SHAP 值计算提供可证明的界限——并能扩展到比现有精确方法大几个数量级的特征搜索空间。

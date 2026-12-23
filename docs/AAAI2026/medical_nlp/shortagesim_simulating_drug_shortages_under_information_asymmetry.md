@@ -13,13 +13,17 @@ tags:
   - "监管政策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShortageSim: Simulating Drug Shortages under Information Asymmetry
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2509.01813](https://arxiv.org/abs/2509.01813)  
 **代码**: [https://github.com/Lemutisme/ShortageSim](https://github.com/Lemutisme/ShortageSim)  
 **领域**: 其他  
-**关键词**: 药品短缺, 多智能体模拟, 大语言模型, 信息不对称, 监管政策
+**关键词**: 药品短缺, 多智能体模拟, 大语言模型, 信息不对称, 监管政策  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/](https://papernotes.org/AAAI2026/medical_nlp/shortagesim_simulating_drug_shortages_under_information_asymmetry/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FantasyVLN: Unified Multimodal Chain-of-Thought Reasoning for Vision-and-Language Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FantasyVLN_Unified_Multimodal_Chain-of-Thought_Reasoning_for_Vision-and-Language_Navigation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Fantasy-AMAP/fantasy-vln  
 **领域**: 机器人 / 具身智能（视觉语言导航 VLN）  
-**关键词**: 视觉语言导航, 多模态CoT, 隐式推理, VAR潜空间, 跨模态对齐
+**关键词**: 视觉语言导航, 多模态CoT, 隐式推理, VAR潜空间, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/](https://papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/)  
 
 ## 一句话总结
 FantasyVLN 让一个 VLN 模型在训练时同时学文本、视觉、多模态三种思维链（CoT），并把"想象的未来观测"压进 VAR 潜空间避免 token 爆炸，再用跨模态对齐约束把这些推理能力蒸馏进"不出 CoT 的直接决策"通路，从而在推理时直接 instruction→action、零显式推理开销，却仍保留推理能力，在长程导航 LH-VLN 上 SR 从次优的 0.65 提到 2.44、推理延迟比显式 CoT 快约一个数量级。

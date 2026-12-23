@@ -13,13 +13,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconciling Visual Perception and Generation in Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yKC3CaFg8K](https://openreview.net/forum?id=yKC3CaFg8K)  
 **代码**: 已开源（论文中标注为 GenRep，链接以原文为准）  
 **领域**: 扩散模型 / 视觉感知与生成统一  
-**关键词**: 扩散模型, 统一感知生成, 蒙特卡洛近似, 梯度对齐, 表示学习
+**关键词**: 扩散模型, 统一感知生成, 蒙特卡洛近似, 梯度对齐, 表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/)  
 
 ## 一句话总结
 GenRep 在同一个扩散模型里同时做判别式感知和生成式建模：用蒙特卡洛把扩散模型的分布知识蒸馏给感知任务，再把感知学到的高层语义反过来引导生成的去噪过程，并用梯度对齐协调两个目标，最终在感知和生成两类基准上都达到领先。

@@ -13,6 +13,9 @@ tags:
   - "视频目标 grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://stvg-r1.github.io/)  
 **代码**: 未公开  
 **领域**: 多模态VLM / 视频时空定位 / 强化学习  
-**关键词**: 视频时空定位, 实例级推理, 视觉提示, GRPO, 视频目标 grounding
+**关键词**: 视频时空定位, 实例级推理, 视觉提示, GRPO, 视频目标 grounding  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/](https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/)  
 
 ## 一句话总结
 

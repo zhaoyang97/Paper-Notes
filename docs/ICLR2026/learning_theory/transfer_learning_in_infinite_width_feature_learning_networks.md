@@ -14,12 +14,16 @@ tags:
   - "自适应核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transfer Learning in Infinite Width Feature Learning Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Oox4QOhmi9](https://openreview.net/forum?id=Oox4QOhmi9)  
 **领域**: 学习理论 / 无限宽网络 / 迁移学习  
-**关键词**: 无限宽神经网络, 特征学习, 迁移学习, 动力学平均场理论 (DMFT), 自适应核
+**关键词**: 无限宽神经网络, 特征学习, 迁移学习, 动力学平均场理论 (DMFT), 自适应核  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/](https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/)  
 
 ## 一句话总结
 在 mean-field/µP 参数化下用梯度流训练无限宽 MLP，作者用动力学平均场理论 (DMFT) 推出一套迁移学习理论，把"预训练到底有没有用"量化为源/目标任务对齐度 $\alpha_s$、两任务数据量 $\nu_1,\nu_2$ 与特征学习强度 $\gamma_1,\gamma_2$ 的闭式函数，并给出何时正迁移、何时负迁移的相图。

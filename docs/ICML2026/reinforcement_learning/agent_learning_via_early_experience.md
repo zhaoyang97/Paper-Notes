@@ -13,6 +13,9 @@ tags:
   - "Agent 强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Learning via Early Experience
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / LLM Agent  
 **关键词**: 早期经验, 隐式世界模型, 自我反思, 模仿学习, Agent 强化学习  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/](https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/)  
 
 ## 一句话总结
 本文提出 early experience 范式，让语言 Agent 在没有外部奖励的情况下利用自己尝试动作后的未来状态学习环境动态和决策反思，从而在 8 个 Agent 环境中稳定超过纯模仿学习，并为后续 GRPO 强化学习提供更好的初始化。

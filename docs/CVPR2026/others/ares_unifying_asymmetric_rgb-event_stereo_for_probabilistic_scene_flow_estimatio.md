@@ -13,6 +13,9 @@ tags:
   - "概率建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARES: Unifying Asymmetric RGB-Event Stereo for Probabilistic Scene Flow Estimation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/leejielong/ARES  
 **领域**: 其他  
 **关键词**: 场景流, RGB-事件相机立体, 多模态融合, 视差后验, 概率建模  
+**网页版**: [https://papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/](https://papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/)  
 
 ## 一句话总结
 用一个"事件相机 + RGB 相机"的非对称双目装置，先靠 Multimodal Contextual Attention 把异步事件的时间线索和 RGB 的空间结构融成统一表征同时估计光流与视差，再用 Temporal Disparity Posterior Fusion 概率地建模视差随时间的演化，从而恢复出几何一致、时间稳定的稠密场景流，在 RGB-事件立体设置下取得 SOTA 场景流精度。

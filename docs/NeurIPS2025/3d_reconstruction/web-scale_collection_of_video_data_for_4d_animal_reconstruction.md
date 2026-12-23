@@ -13,13 +13,17 @@ tags:
   - "单视图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web-Scale Collection of Video Data for 4D Animal Reconstruction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01169](https://arxiv.org/abs/2511.01169)  
 **代码**: [https://github.com/briannlongzhao/Animal-in-Motion](https://github.com/briannlongzhao/Animal-in-Motion)  
 **领域**: 重建与渲染  
-**关键词**: 4D动物重建, 数据管线, YouTube视频挖掘, 基准数据集, 单视图重建
+**关键词**: 4D动物重建, 数据管线, YouTube视频挖掘, 基准数据集, 单视图重建  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/](https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/)  
 
 ## 一句话总结
 提出一个全自动化的大规模视频数据采集管线，从 YouTube 挖掘并处理得到 30K 动物视频（2M帧），建立首个 4D 四足动物重建基准 Animal-in-Motion（230序列/11K帧），并提出 4D-Fauna 基线方法实现序列级优化的无模型 4D 重建。

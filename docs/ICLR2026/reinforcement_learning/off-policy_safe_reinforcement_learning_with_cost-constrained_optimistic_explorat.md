@@ -13,13 +13,17 @@ tags:
   - "分位数评论家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Off-Policy Safe Reinforcement Learning with Constrained Optimistic Exploration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EHs3tSukHC](https://openreview.net/forum?id=EHs3tSukHC)  
 **代码**: https://github.com/RomainLITUD/COXQ  
 **领域**: 强化学习 / 安全强化学习  
-**关键词**: 安全RL, off-policy, 乐观探索, 梯度冲突, 分位数评论家
+**关键词**: 安全RL, off-policy, 乐观探索, 梯度冲突, 分位数评论家  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/](https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/)  
 
 ## 一句话总结
 本文提出 COX-Q，一种 off-policy 安全强化学习算法：在线探索阶段用 Policy-MGDA 在动作空间化解奖励与成本的梯度冲突、并用自适应步长把数据采集成本压在阈值内，离线学习阶段用截断分位数评论家（TQC）稳定成本价值估计并量化认知不确定性，从而在保持高样本效率的同时让训练与测试阶段的成本都满足约束。

@@ -13,13 +13,17 @@ tags:
   - "CWE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESCUE: Retrieval Augmented Secure Code Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gbxhesw4UH](https://openreview.net/forum?id=gbxhesw4UH)  
 **代码**: https://github.com/steven1518/RESCUE  
 **领域**: 代码智能 / 安全代码生成 / 检索增强生成  
-**关键词**: 安全代码生成, RAG, 程序切片, 多面检索, CWE
+**关键词**: 安全代码生成, RAG, 程序切片, 多面检索, CWE  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/](https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/)  
 
 ## 一句话总结
 RESCUE 针对"安全代码生成"提出一套新的 RAG 框架：离线用"聚类-总结 + 程序切片"把杂乱的漏洞修复数据蒸馏成分层安全知识库，在线用"分层多面检索"从漏洞成因、API 模式、代码三个安全视角主动分析任务并融合检索，在四个基准、六个 LLM 上把兼顾安全与功能的 SecurePass@1 指标平均提升 4.8 个点，刷新 SOTA。

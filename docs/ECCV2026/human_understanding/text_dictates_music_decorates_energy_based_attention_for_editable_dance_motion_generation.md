@@ -13,13 +13,17 @@ tags:
   - "文本可控编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text Dictates, Music Decorates: Energy-based Attention for Editable Dance Motion Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22726](https://arxiv.org/abs/2606.22726)  
 **代码**: [https://github.com/SeongJong-Yoo/STREAM](https://github.com/SeongJong-Yoo/STREAM)  
 **领域**: 人体理解 / 舞蹈动作生成  
-**关键词**: 舞蹈动作生成, 能量注意力, 模态解耦, 扩散Transformer, 文本可控编辑
+**关键词**: 舞蹈动作生成, 能量注意力, 模态解耦, 扩散Transformer, 文本可控编辑  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/](https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNF: Unconditional 4D Generation with Dictionary-Based Neural Fields
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.05161](https://arxiv.org/abs/2412.05161)  
 **代码**: [https://xzhang-t.github.io/project/DNF](https://xzhang-t.github.io/project/DNF)  
 **领域**: 图像生成 / 3D视觉  
-**关键词**: 4D生成, 字典学习, 神经场, 形变建模, 扩散模型
+**关键词**: 4D生成, 字典学习, 神经场, 形变建模, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/](https://papernotes.org/CVPR2025/image_generation/dnf_unconditional_4d_generation_with_dictionary-based_neural_fields/)  
 
 ## 一句话总结
 

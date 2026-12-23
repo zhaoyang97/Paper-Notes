@@ -13,13 +13,17 @@ tags:
   - "零样本编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/salad_skeleton-aware_latent_diffusion_for_text-driven_motion_generation_and_edit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/salad_skeleton-aware_latent_diffusion_for_text-driven_motion_generation_and_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SALAD: Skeleton-aware Latent Diffusion for Text-driven Motion Generation and Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.13836](https://arxiv.org/abs/2503.13836)  
 **代码**: [项目页面](https://kaist-visual-ai-group.github.io/SALAD/)  
 **领域**: 图像生成/动作生成  
-**关键词**: 文本驱动动作生成, 骨骼感知扩散, 潜在空间, 注意力调制, 零样本编辑
+**关键词**: 文本驱动动作生成, 骨骼感知扩散, 潜在空间, 注意力调制, 零样本编辑  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/salad_skeleton-aware_latent_diffusion_for_text-driven_motion_generation_and_edit/](https://papernotes.org/CVPR2025/image_generation/salad_skeleton-aware_latent_diffusion_for_text-driven_motion_generation_and_edit/)  
 
 ## 一句话总结
 

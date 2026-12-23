@@ -13,13 +13,17 @@ tags:
   - "传感器仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneCrafter: Controllable Multi-View Driving Scene Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.19488](https://arxiv.org/abs/2506.19488)  
 **代码**: 无  
 **领域**: 自动驾驶 / 场景编辑  
-**关键词**: 多视角一致性, 驾驶场景编辑, 扩散模型, 合成数据生成, 传感器仿真
+**关键词**: 多视角一致性, 驾驶场景编辑, 扩散模型, 合成数据生成, 传感器仿真  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/](https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/)  
 
 ## 一句话总结
 

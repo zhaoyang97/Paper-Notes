@@ -13,13 +13,17 @@ tags:
   - "BEV检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Hitch: Dynamic Calibration and Articulated Perception for Autonomous Trucks
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.23711](https://arxiv.org/abs/2603.23711)  
 **代码**: 即将开源（论文声明将公开数据集、开发工具包和源代码）  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶卡车, 动态标定, 铰接感知, 挂车位姿估计, BEV检测
+**关键词**: 自动驾驶卡车, 动态标定, 铰接感知, 挂车位姿估计, BEV检测  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/](https://papernotes.org/CVPR2026/autonomous_driving/mind_the_hitch_dynamic_calibration_and_articulated_perception_for_autonomous_tru/)  
 
 ## 一句话总结
 

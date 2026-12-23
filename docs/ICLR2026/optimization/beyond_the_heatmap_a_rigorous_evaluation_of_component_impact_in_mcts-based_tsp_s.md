@@ -13,13 +13,17 @@ tags:
   - "公平评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Heatmap: A Rigorous Evaluation of Component Impact in MCTS-Based TSP Solvers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=H6PLJnnK6e](https://openreview.net/forum?id=H6PLJnnK6e)  
 **代码**: https://github.com/LOGO-CUHKSZ/beyond-heatmap-mcts-tsp  
 **领域**: 神经组合优化 / TSP 求解 / 评估方法学  
-**关键词**: 旅行商问题, Heatmap+MCTS, 蒙特卡洛树搜索, 超参调优, 公平评估
+**关键词**: 旅行商问题, Heatmap+MCTS, 蒙特卡洛树搜索, 超参调优, 公平评估  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/](https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/)  
 
 ## 一句话总结
 这是一篇"打假"性质的评估论文：作者系统拆解"Heatmap + MCTS"求解 TSP 这条主流范式，用大量实验证明大家拼命卷的"热力图复杂度"其实没那么关键——被长期忽视的 MCTS 搜索超参才是性能主导因素，一个零学习、零参数的 k-近邻先验热力图（GT-Prior）配上调好的 MCTS 就能追平甚至超过 DIFUSCO 这类复杂学习模型。

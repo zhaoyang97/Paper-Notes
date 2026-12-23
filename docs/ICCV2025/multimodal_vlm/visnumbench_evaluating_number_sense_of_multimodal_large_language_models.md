@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisNumBench: Evaluating Number Sense of Multimodal Large Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.14939](https://arxiv.org/abs/2503.14939)  
 **代码**: [https://wwwtttjjj.github.io/VisNumBench/](https://wwwtttjjj.github.io/VisNumBench/)  
 **领域**: 多模态VLM  
-**关键词**: 数字感知, 视觉数值估计, MLLM评测基准, 数量感知, 多模态推理
+**关键词**: 数字感知, 视觉数值估计, MLLM评测基准, 数量感知, 多模态推理  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/](https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/)  
 
 ## 一句话总结
 

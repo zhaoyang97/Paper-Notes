@@ -13,13 +13,17 @@ tags:
   - "N 因子模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-based Greedy Search for Structure Identification of Partially Observed Causal Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BNHplerBYE](https://openreview.net/forum?id=BNHplerBYE)  
 **代码**: https://github.com/dongxinshuai/scm-identify (有)  
 **领域**: 因果发现 / 含隐变量的因果结构学习  
-**关键词**: 因果发现, 隐变量, 分数贪婪搜索, 马尔可夫等价类, N 因子模型
+**关键词**: 因果发现, 隐变量, 分数贪婪搜索, 马尔可夫等价类, N 因子模型  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/](https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/)  
 
 ## 一句话总结
 本文提出第一个带可识别性保证的、面向含隐变量因果模型的**分数贪婪搜索**方法 LGES：先用似然分数 + 最小维度建立"代数等价"判据，再用 Generalized N Factor Model（GNFM）这一弱图结构假设把代数等价收紧到马尔可夫等价类，最后用两个删边算子驱动的两阶段贪婪搜索高效恢复包含隐变量在内的整张结构，在小样本和真实心理学数据上都优于现有约束类方法。

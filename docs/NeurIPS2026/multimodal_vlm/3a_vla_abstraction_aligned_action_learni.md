@@ -13,13 +13,17 @@ tags:
   - "自适应损失重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02212](https://arxiv.org/abs/2602.02212)  
 **项目主页**: [https://3a-vla.github.io/](https://3a-vla.github.io/)  
 **领域**: 多模态大模型  
-**关键词**: 具身智能、视觉语言动作模型、意图抽象、环境语义抽象、自适应损失重加权
+**关键词**: 具身智能、视觉语言动作模型、意图抽象、环境语义抽象、自适应损失重加权  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/](https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/)  
 
 ## 一句话总结
 针对 3D 开放世界与实时 PvP 竞技中高维视觉感知过载与长文本指令冗余的问题，3A-VLA 提出将意图抽象（IA 关键词）与环境语义抽象（ESA 空间-功能可负担性格栅）作为辅助监督，并设计基于对齐度量与自适应重加权（AAR）模块动态平衡动作模仿学习，在保持标准低延迟动作输出的同时显著提升了决策鲁棒性与跨游戏零样本泛化能力。

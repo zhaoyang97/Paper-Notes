@@ -13,13 +13,17 @@ tags:
   - "在线经验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving Loops for Visual Robotic Planning
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.06658](https://arxiv.org/abs/2506.06658)  
 **代码**: [https://diffusion-supervision.github.io/silvr/](https://diffusion-supervision.github.io/silvr/)  
 **领域**: 图像生成  
-**关键词**: 视觉规划, 自我改进, 视频生成模型, 逆动力学模型, 在线经验
+**关键词**: 视觉规划, 自我改进, 视频生成模型, 逆动力学模型, 在线经验  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/](https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/)  
 
 ## 一句话总结
 

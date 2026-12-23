@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMBoundary: Advancing MLLM Knowledge Boundary Awareness through Reasoning Step Confidence Calibration
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23224](https://arxiv.org/abs/2505.23224)  
 **代码**: [https://github.com/Zhitao-He/MMBoundary](https://github.com/Zhitao-He/MMBoundary)  
 **领域**: 多模态VLM  
-**关键词**: 多模态LLM, 置信度校准, 推理步骤, 知识边界, 强化学习
+**关键词**: 多模态LLM, 置信度校准, 推理步骤, 知识边界, 强化学习  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/](https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/)  
 
 ## 一句话总结
 提出 MMBoundary 框架，通过在推理链的每一步插入自然语言置信度表述（而非只在最终回答后给置信度），结合文本+跨模态的自奖励信号估计置信度，并用 SFT+RL 两阶段训练实现步级置信度校准，平均降低 7.5% 校准误差并提升 8.3% 任务准确率。

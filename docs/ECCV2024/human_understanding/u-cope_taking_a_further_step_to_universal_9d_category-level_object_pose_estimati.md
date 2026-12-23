@@ -13,12 +13,16 @@ tags:
   - "点对特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-COPE: Taking a Further Step to Universal 9D Category-Level Object Pose Estimation
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体/物体姿态理解  
-**关键词**: 类别级位姿估计, 9D位姿, 刚性物体, 铰接物体, 点对特征
+**关键词**: 类别级位姿估计, 9D位姿, 刚性物体, 铰接物体, 点对特征  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)  
 
 ## 一句话总结
 本文提出 U-COPE，首个统一处理刚性和铰接物体的类别级 9D 位姿估计框架，通过将刚性物体视为单部件铰接物体来统一问题定义，利用 Point Pair Features（PPF）独立提取各部件特征并通过通用投票策略预测关键位姿参数，在合成和真实数据集上均达到 SOTA。

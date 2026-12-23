@@ -13,13 +13,17 @@ tags:
   - "训练后压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIRE-Prune: Asymptotic Impulse-Response Energy for State Pruning in State Space Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLUxTl1Um6](https://openreview.net/forum?id=JLUxTl1Um6)  
 **代码**: https://github.com/falcon-arrow/AIRE-Prune （论文承诺释出）  
 **领域**: 模型压缩 / 状态空间模型  
-**关键词**: 状态空间模型, 结构化剪枝, 模型降阶, 脉冲响应能量, 训练后压缩
+**关键词**: 状态空间模型, 结构化剪枝, 模型降阶, 脉冲响应能量, 训练后压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/](https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/)  
 
 ## 一句话总结
 AIRE-Prune 为对角状态空间模型（SSM）的每个状态算出一个闭式的"无限时域脉冲响应能量"分数，再用前缀归一化把不同层的分数拉到同一尺度，仅凭一个全局阈值、无需重训就能剪掉平均 60.8% 的状态，而精度只掉 0.29 个百分点。

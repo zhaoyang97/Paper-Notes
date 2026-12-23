@@ -14,6 +14,9 @@ tags:
   - "计算高效评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Pass@k: A Bayesian Framework for Large Language Model Evaluation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/mohsenhariri/scorio](https://github.com/mohsenhariri/scorio)  
 **领域**: LLM 评估 / 基准方法学  
 **关键词**: Pass@k, 贝叶斯评估, Dirichlet 先验, 可信区间, 排名稳定性, 计算高效评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/)  
 
 ## 一句话总结
 本文把"评估 LLM"本身当成一个统计推断问题，用 Dirichlet 先验下的贝叶斯后验估计（Bayes@N）替代 Pass@k 和 avg@N，用闭式后验均值 + 可信区间在更少的采样下给出稳定排名，并提供"区间不重叠才宣布胜负"的透明决策规则。

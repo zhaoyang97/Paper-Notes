@@ -13,13 +13,17 @@ tags:
   - "FFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trion: FFT-based Dynamic Subspace Selection for Low-Rank Adaptive Optimization of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TkHjRwbMNl](https://openreview.net/forum?id=TkHjRwbMNl)  
 **代码**: https://github.com/IST-DASLab/Trion  
 **领域**: LLM效率 / 优化器 / 内存高效训练  
-**关键词**: 低秩优化, DCT, 动态列选择, 优化器状态压缩, FFT
+**关键词**: 低秩优化, DCT, 动态列选择, 优化器状态压缩, FFT  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/](https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/)  
 
 ## 一句话总结
 本文用一个**固定的离散余弦变换（DCT）正交矩阵 + 动态列选择**来替代 GaLore/Dion 等低秩优化器里昂贵的 SVD/QR 投影，每层只需存 $r$ 个整数索引而非完整投影矩阵，由此得到运行时与秩无关、内存最多降 25% 而精度不掉的两款优化器 Trion 与 DCT-AdamW。

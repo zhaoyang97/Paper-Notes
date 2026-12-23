@@ -13,6 +13,9 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化 / 采样算法 / 黑盒逆问题  
 **关键词**: 零阶采样, 非对数凹分布, 方差缩减, Langevin Monte Carlo, 逆问题  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/](https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/)  
 
 ## 一句话总结
 本文提出一种带方差缩减的零阶 Langevin 采样方法，用间歇性大 batch 估计和递推式小 batch 更新替代每步 $O(d)$ 次函数查询，并把它扩展为 ZO-APMC，用预训练 score-based prior 在只有前向模型查询的黑盒逆问题中做有收敛保证的后验采样。

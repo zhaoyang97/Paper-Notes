@@ -13,13 +13,17 @@ tags:
   - "交互式系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicQuill V2: Precise and Interactive Image Editing with Layered Visual Cues
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_MagicQuill_V2_Precise_and_Interactive_Image_Editing_with_Layered_Visual_CVPR_2026_paper.html)  
 **代码**: 待确认（仅有项目页 demo）  
 **领域**: 图像生成 / 交互式图像编辑  
-**关键词**: 分层编辑, 扩散 Transformer, 可控生成, FLUX Kontext, 交互式系统
+**关键词**: 分层编辑, 扩散 Transformer, 可控生成, FLUX Kontext, 交互式系统  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/](https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/)  
 
 ## 一句话总结
 MagicQuill V2 把"用一句话提示编辑整张图"的范式拆成**内容层 / 空间层 / 结构层 / 颜色层**四类可独立叠加的视觉线索，在 FLUX Kontext 基础上用一套统一控制模块 + 因果调制注意力把这些线索精确注入扩散过程，配上一套像 Photoshop 一样的图层式交互界面，让用户对"画什么、放哪里、长什么样、什么颜色"做到逐项精确控制。

@@ -13,12 +13,16 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Identification and Generation in the Limit
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06211](https://arxiv.org/abs/2605.06211)  
 **领域**: 学习理论  
-**关键词**: 极限学习理论, 对比学习, 极限识别, 极限生成, 对抗鲁棒性
+**关键词**: 极限学习理论, 对比学习, 极限识别, 极限生成, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/](https://papernotes.org/NeurIPS2026/learning_theory/contrastive_identification_and_generation_in_the_limit/)  
 
 ## 一句话总结
 论文将 Gold 的极限识别与 Kleinberg–Mullainathan 的极限生成范式拓展至无向异或对比数据流（仅知每对样本标签相反但不知正负朝向），基于“公共跨割图”完整刻画了可识别性与可生成性，建立了四者构成的严格菱形层级，并证明在有限对抗污染下对比数据展现出超越正例数据的鲁棒性反转。

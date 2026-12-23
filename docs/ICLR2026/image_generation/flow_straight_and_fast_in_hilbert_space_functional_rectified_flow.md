@@ -14,6 +14,9 @@ tags:
   - "神经算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Straight and Fast in Hilbert Space: Functional Rectified Flow
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 基于 Franzese et al. (2023) 与 Kerrigan et al. (2024) 的开源代码库 (JAX) 改写  
 **领域**: 生成模型 / 函数空间生成 / Rectified Flow  
 **关键词**: Rectified Flow, Hilbert 空间, 函数生成模型, Flow Matching, 叠加原理, 神经算子  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/](https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/)  
 
 ## 一句话总结
 本文把 rectified flow 严格推广到无限维可分 Hilbert 空间，证明其"边际保持"性质在函数空间依然成立，并将函数式 flow matching、函数式概率流 ODE 统一为该框架下的非线性特例，同时去掉了已有理论中难以验证的测度论假设。

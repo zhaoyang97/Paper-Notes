@@ -13,12 +13,16 @@ tags:
   - "免训练推理优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1367/)  
 **领域**: LLM推理  
 **关键词**: 循环语言模型, 对比解码, 隐式推理, 难样本词元, 免训练推理优化  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/](https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/)  
 
 ## 一句话总结
 针对循环语言模型（LoopLM）在深度循环中出现的非单调振荡与早期过度自信等「循环不稳定性」，提出免训练的层间对比解码 LoopCD，利用同一模型前期未充分收敛的循环 logit 作为负向参考反向抑制难词元误差，以极低推理开销显著刷新数学、代码及常识推理基准。

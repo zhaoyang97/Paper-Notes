@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHAN: Asymmetric Hierarchical Attention Network for Identical Twin Face Verification
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂无  
 **领域**: 人脸识别 / 细粒度识别  
 **关键词**: 同卵双胞胎验证, 面部不对称性, 层次交叉注意力, 细粒度人脸识别, Vision Transformer  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/](https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/)  
 
 ## 一句话总结
 针对同卵双胞胎人脸验证这一极端细粒度识别挑战，提出 AHAN 多流架构，通过层次交叉注意力 (HCA) 对语义面部区域做多尺度分析、面部不对称注意力模块 (FAAM) 捕获左右脸差异签名、以及双胞胎感知配对交叉注意力 (TA-PWCA) 训练正则化，在 ND_TWIN 数据集上将双胞胎验证精度从 88.9% 提升至 92.3%（+3.4%）。

@@ -13,13 +13,17 @@ tags:
   - "identity-aware"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PVChat: Personalized Video Chat with One-Shot Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17069](https://arxiv.org/abs/2503.17069)  
 **代码**: [https://github.com/PVChat](https://github.com/PVChat)  
 **领域**: 医学图像  
-**关键词**: personalized video LLM, one-shot learning, mixture-of-heads, video question answering, identity-aware
+**关键词**: personalized video LLM, one-shot learning, mixture-of-heads, video question answering, identity-aware  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/](https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/)  
 
 ## 一句话总结
 

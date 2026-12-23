@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Paradigm for Genome-wide DNA Methylation Prediction Without Methylation Input
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8wQ7Oc08vo](https://openreview.net/forum?id=8wQ7Oc08vo)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 表观遗传基础模型  
-**关键词**: DNA 甲基化, 基因表达上下文, Transformer, 全基因组预测, 基础模型
+**关键词**: DNA 甲基化, 基因表达上下文, Transformer, 全基因组预测, 基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/](https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/)  
 
 ## 一句话总结
 MethylProphet 是一个"基因上下文 + DNA 序列"驱动的 Transformer 基础模型，**完全不需要任何已测甲基化值作为输入**，仅凭一个样本的基因表达谱和每个 CpG 位点周围的局部 DNA 序列，就能推断全基因组（约 2800 万个 CpG）的甲基化水平，并能泛化到训练时从未见过的 CpG 位点和样本。

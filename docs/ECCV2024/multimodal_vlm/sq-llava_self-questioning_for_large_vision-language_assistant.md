@@ -13,13 +13,17 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQ-LLaVA: Self-Questioning for Large Vision-Language Assistant
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.11299](https://arxiv.org/abs/2403.11299)  
 **代码**: [https://github.com/heliossun/SQ-LLaVA](https://github.com/heliossun/SQ-LLaVA)  
 **领域**: 多模态VLM  
-**关键词**: Visual Instruction Tuning, Self-Questioning, Prototype Extractor, LoRA, Vision-Language Alignment
+**关键词**: Visual Instruction Tuning, Self-Questioning, Prototype Extractor, LoRA, Vision-Language Alignment  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)  
 
 ## 一句话总结
 提出视觉自提问（Visual Self-Questioning）训练范式，让 LLM 不仅学习回答问题，还学习根据图像主动提问，通过充分利用指令数据中问题本身的丰富语义信息来增强视觉-语言对齐。

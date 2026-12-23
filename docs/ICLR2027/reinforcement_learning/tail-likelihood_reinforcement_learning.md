@@ -13,6 +13,9 @@ tags:
   - "策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tail-Likelihood Reinforcement Learning
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TEw9rDyXY7](https://openreview.net/forum?id=TEw9rDyXY7)  
 **代码**: [https://zanette-labs.github.io/TailRL-website/](https://zanette-labs.github.io/TailRL-website/)  
 **领域**: 强化学习  
-**关键词**: 尾部似然, 连续奖励强化学习, Best-of-k, 测试时扩展, 策略梯度
+**关键词**: 尾部似然, 连续奖励强化学习, Best-of-k, 测试时扩展, 策略梯度  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/tail-likelihood_reinforcement_learning/)  
 
 ## 一句话总结
 针对连续奖励强化学习中均值优化易丢失高奖励罕见轨迹覆盖的问题，本文提出 Tail-Likelihood Reinforcement Learning（TailRL），通过最大化策略超越均匀随机阈值的对数尾部概率，将目标分解为所有 Best-of-k 梯度的调和加权和，仅需替换优势函数即可在目标定位、迷宫导航、GUI 定位和代码加速四类任务中显著提升测试时扩展与反坍缩能力。

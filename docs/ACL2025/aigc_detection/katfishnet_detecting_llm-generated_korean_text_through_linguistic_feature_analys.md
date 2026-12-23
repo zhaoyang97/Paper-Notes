@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KatFishNet: Detecting LLM-Generated Korean Text through Linguistic Feature Analysis
 
 **会议**: ACL 2025  
 **arXiv**: [2503.00032](https://arxiv.org/abs/2503.00032)  
 **代码**: [GitHub](https://github.com/Shinwoo-Park/detecting_llm_generated_korean_text_through_linguistic_analysis)  
 **领域**: AIGC检测 / 韩语NLP  
-**关键词**: LLM生成文本检测、韩语语言学特征、逗号使用模式、词间距、基准数据集
+**关键词**: LLM生成文本检测、韩语语言学特征、逗号使用模式、词间距、基准数据集  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/](https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/)  
 
 ## 一句话总结
 

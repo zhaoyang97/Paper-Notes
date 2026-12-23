@@ -13,6 +13,9 @@ tags:
   - "过程感知评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: https://github.com/BUPT-Reasoning-Lab/ScholScan  
 **数据**: https://huggingface.co/datasets/BUPT-Reasoning-Lab/ScholScan  
 **领域**: 多模态VLM / LLM推理 / Benchmark  
-**关键词**: 扫描式推理、学术论文理解、科学错误检测、MLLM评测、过程感知评估
+**关键词**: 扫描式推理、学术论文理解、科学错误检测、MLLM评测、过程感知评估  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/)  
 
 ## 一句话总结
 ScholScan 提出一种「扫描式（scan-oriented）」学术论文推理新范式——不再给模型预设检索目标，而是让它像审稿人一样通读整篇论文、主动发现内部不一致的科学错误；基于 715 篇真实论文、9 类错误、1800 道题构建多模态基准，评测 15 个模型 / 24 种输入配置后发现：当前最强 MLLM 在所有错误类别上得分都低于 60，RAG 几乎没有帮助，暴露了现有「检索式」范式的系统性短板。

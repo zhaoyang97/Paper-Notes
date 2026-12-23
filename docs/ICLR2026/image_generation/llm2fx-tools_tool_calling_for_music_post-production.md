@@ -13,13 +13,17 @@ tags:
   - "多模态LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM2Fx-Tools: Tool Calling for Music Post-Production
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.01559](https://arxiv.org/abs/2512.01559)  
 **代码**: [Demo](https://seungheondoh.github.io/llm2fx-tools-demo/)  
 **领域**: 图像生成  
-**关键词**: 音效链估计, 工具调用, 思维链推理, 音乐后期制作, 多模态LLM
+**关键词**: 音效链估计, 工具调用, 思维链推理, 音乐后期制作, 多模态LLM  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/](https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/)  
 
 ## 一句话总结
 提出 LLM2Fx-Tools，首个将 LLM 工具调用应用于音效模块的框架，通过多模态 LLM 理解音频输入，利用 CoT 推理选择音效类型、确定顺序并估计参数，实现可解释和可控的音乐后期制作。

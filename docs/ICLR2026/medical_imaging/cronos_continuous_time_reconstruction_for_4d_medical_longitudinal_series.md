@@ -13,13 +13,17 @@ tags:
   - "序列到图像预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRONOS: Continuous time reconstruction for 4D medical longitudinal series
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XxqdbYD74l](https://openreview.net/forum?id=XxqdbYD74l)  
 **代码**: https://github.com/MIC-DKFZ/Longitudinal4DMed （待开源）  
 **领域**: 医学图像 / 时空预测 / 流匹配  
-**关键词**: 4D 医学影像、纵向序列、连续时间、流匹配、序列到图像预测
+**关键词**: 4D 医学影像、纵向序列、连续时间、流匹配、序列到图像预测  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/](https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/)  
 
 ## 一句话总结
 CRONOS 把流匹配（Flow Matching）重铸成"序列到图像"的搬运问题，用一个共享的时空速度场把多张历史 3D 扫描同时朝目标体积搬运，从而在一个模型里同时支持网格对齐（discrete）和任意实值时间戳（continuous）的体素级 4D 医学影像预测，在 Cine-MRI、灌注 CT、纵向胶质瘤 MRI 三个数据集上全面超过现有时空基线和强启发式 LCI。

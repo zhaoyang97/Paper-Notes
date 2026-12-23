@@ -13,13 +13,17 @@ tags:
   - "通用实例感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Generalized Re-Identification: A Step Towards Universal Instance Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Object-Generalized_Re-Identification_A_Step_Towards_Universal_Instance_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/whucsy/OG-ReID  
 **领域**: 目标检测 / 实例感知 / 重识别  
-**关键词**: 物体重识别, 跨类别泛化, 元学习, 语义不变性, 通用实例感知
+**关键词**: 物体重识别, 跨类别泛化, 元学习, 语义不变性, 通用实例感知  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/](https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/)  
 
 ## 一句话总结
 提出 Object-Generalized ReID（OG-ReID）新范式——用一个统一模型识别人、车、动物、船舶、建筑等异构物体的"同一实例"，并设计 MGOR 框架把元学习重新诠释为"语义分布正则化"，在 100+ 个未见类别上无需目标域适配就超过现有 ReID 方法。

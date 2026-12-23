@@ -13,13 +13,17 @@ tags:
   - "对齐偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.13400](https://arxiv.org/abs/2509.13400)  
 **代码**: LLMReviewBias (开源仓库见文中链接)  
 **领域**: LLM 评测 / 公平性 / 同行评议  
-**关键词**: 反事实评测、affiliation bias、hidden bias、soft rating、对齐偏差
+**关键词**: 反事实评测、affiliation bias、hidden bias、soft rating、对齐偏差  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/](https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/)  
 
 ## 一句话总结
 作者用"只改作者元数据、不改论文内容"的反事实评测在 9 个 LLM 上系统性地审计了 LLM 同行评议偏见，发现所有模型都对名校（RS）有显著好感、对资深 PI 与高产作者更宽容，且关键是：当模型在 hard rating 上看似中立时，soft rating（基于 token 概率的期望评分）暴露出更强的隐藏偏见，揭示了"对齐只是把偏好藏起来而没消除"的对齐失败模式。

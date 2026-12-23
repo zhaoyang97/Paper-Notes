@@ -15,6 +15,9 @@ tags:
   - "replica 方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit bias produces neural scaling laws in learning curves, from perceptrons to deep networks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning_theory  
 **关键词**: 神经标度律, 隐式偏置, 感知机, 统计力学, 学习曲线, 谱复杂度, replica 方法  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/](https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/)  
 
 ## 一句话总结
 作者提出"沿训练全过程、把学习曲线画成模型范数 $\lambda(t)$ 的函数"这一新视角，在感知机里用统计力学解析地推出两条**动态标度律**，并证明它们的乘积恰好复现经典的"测试误差 vs 数据量"端点标度律；这套规律在 CNN / ResNet / ViT 上同样成立，根源是梯度训练全程的隐式偏置。

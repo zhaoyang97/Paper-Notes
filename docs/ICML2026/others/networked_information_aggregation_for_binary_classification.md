@@ -12,13 +12,17 @@ tags:
   - "超额损失下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Networked Information Aggregation for Binary Classification
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01082](https://arxiv.org/abs/2605.01082)  
 **代码**: 无  
 **领域**: 分布式学习 / 网络聚合 / 二分类理论  
-**关键词**: vertical federated learning、logistic 回归、DAG 顺序学习、Bregman 散度、超额损失下界
+**关键词**: vertical federated learning、logistic 回归、DAG 顺序学习、Bregman 散度、超额损失下界  
+**网页版**: [https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/](https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/)  
 
 ## 一句话总结
 把 Kearns-Roth-Ryu 2026 的"在 DAG 上让线性回归 agent 顺序传 prediction 列即可逼近全局最优"结论推广到二分类：每个 agent 只看到部分特征列、顺序地把自己的 logit 转发给下游，能在 $M$-coverage 条件下用 $O(M/\sqrt{D})$ 超额 BCE loss 达到全局逻辑回归最优；同时构造硬实例证明 $\Omega(k/D)$ 下界，把网络深度刻画成信息聚合的根本瓶颈。

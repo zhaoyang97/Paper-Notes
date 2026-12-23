@@ -14,13 +14,17 @@ tags:
   - "自回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoftMoE: Soft Differentiable Routing for Mixture-of-Experts in LLMs
 
 **会议**: ICML2026  
 **arXiv**: [2606.17952](https://arxiv.org/abs/2606.17952)  
 **代码**: https://github.com/dlcuda/SoftMoE  
 **领域**: LLM 效率 / 混合专家  
-**关键词**: 混合专家, 可微路由, 软 top-k, LapSum, 专家分配, 自回归
+**关键词**: 混合专家, 可微路由, 软 top-k, LapSum, 专家分配, 自回归  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/](https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/)  
 
 ## 一句话总结
 SoftMoE 用一个基于 LapSum 的可微「软 top-$k$」算子替换 MoE 里不可导的硬 top-$k$ 选择，让路由可以梯度优化、激活专家数随 token 自适应；再加一个全局预算约束让模型**自己学每层该分多少专家**，结果在更省专家的前提下匹配甚至超过稀疏 MoE，并发现一个有趣规律——**越靠后的层越想多激活专家**。

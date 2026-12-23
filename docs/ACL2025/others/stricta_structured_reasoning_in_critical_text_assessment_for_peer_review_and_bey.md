@@ -12,13 +12,17 @@ tags:
   - "human-AI collaboration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond
 
 **会议**: ACL 2025  
 **arXiv**: [2409.05367](https://arxiv.org/abs/2409.05367)  
 **代码**: [GitHub](https://github.com/UKPLab/acl2025-stricta)  
 **领域**: 其他  
-**关键词**: structured reasoning, peer review, causal model, text assessment, human-AI collaboration
+**关键词**: structured reasoning, peer review, causal model, text assessment, human-AI collaboration  
+**网页版**: [https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/](https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/)  
 
 ## 一句话总结
 提出 STRICTA 框架，基于结构因果模型（SCM）将文本评审建模为显式的逐步推理图（workflow），在生物医学论文评审中收集 40+ 位专家的 4000+ 推理步骤数据集，发现先验知识差异是专家分歧主因、写作风格对最终评审有因果影响，LLM 存在错误传播但人类监督可有效缓解。

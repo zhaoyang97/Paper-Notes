@@ -13,13 +13,17 @@ tags:
   - "渐进式强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniGen2: Towards Instruction-Aligned Multimodal Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OmniGen2_Towards_Instruction-Aligned_Multimodal_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/VectorSpaceLab/OmniGen2  
 **领域**: 图像生成 / 统一多模态生成 / 指令对齐  
-**关键词**: 统一多模态生成、指令对齐、解耦架构、Omni-RoPE、渐进式强化学习
+**关键词**: 统一多模态生成、指令对齐、解耦架构、Omni-RoPE、渐进式强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/](https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/)  
 
 ## 一句话总结
 OmniGen2 用「解耦 VLM + 扩散」的统一架构（VLM 理解、扩散出图，靠 VLM 变长隐状态 + VAE 特征作条件）配上 Omni-RoPE 位置编码与一套「先建强基座、再渐进式 RL 对齐」的两阶段训练，让一个模型在文生图、图像编辑、上下文生成上都能精准跟随复杂指令，GenEval 拿到 0.95。

@@ -13,13 +13,17 @@ tags:
   - "模型坍塌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCPO: Proportionate Credit Policy Optimization for Preference Alignment of Image Generation Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=alY08iknli](https://openreview.net/forum?id=alY08iknli)  
 **代码**: https://github.com/jaylee2000/pcpo/  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: 文生图对齐, 策略梯度, GRPO, 信用分配, 模型坍塌
+**关键词**: 文生图对齐, 策略梯度, GRPO, 信用分配, 模型坍塌  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/)  
 
 ## 一句话总结
 本文发现把策略梯度（PPO/GRPO）用到扩散/流模型对齐时，采样器的数学结构会给不同去噪时间步分配**严重不成比例的信用权重** $w(t)$，是训练不稳定与模型坍塌的根因；PCPO 通过「数值更稳的 log-hinge 目标重构 + 让各时间步权重趋于均匀的有原则重加权」来修正这一点，从而显著加速收敛、缓解坍塌、在 DanceGRPO 等 SOTA 基线上全面胜出。

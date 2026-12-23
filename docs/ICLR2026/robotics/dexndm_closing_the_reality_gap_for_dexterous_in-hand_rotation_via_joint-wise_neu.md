@@ -13,6 +13,9 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexNDM: Closing the Reality Gap for Dexterous In-Hand Rotation via Joint-Wise Neural Dynamics Model
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [meowuu7.github.io/DexNDM](https://meowuu7.github.io/DexNDM)  
 **领域**: 机器人 / 灵巧操作 / Sim-to-Real  
 **关键词**: 手内旋转, 神经动力学模型, 残差策略, 自主数据采集, 信息瓶颈  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/](https://papernotes.org/ICLR2026/robotics/dexndm_closing_the_reality_gap_for_dexterous_in-hand_rotation_via_joint-wise_neu/)  
 
 ## 一句话总结
 DexNDM 用**逐关节神经动力学模型**把高维手-物系统拆成单关节的低维有效动力学，配合"混沌箱"自主采数据，训练残差策略修正仿真基础策略，让单一策略在真实世界中首次实现对复杂形状、高长径比、小尺寸物体在多种手腕朝向下的稳健手内旋转。

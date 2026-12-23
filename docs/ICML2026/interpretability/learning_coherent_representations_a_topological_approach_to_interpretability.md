@@ -13,13 +13,17 @@ tags:
   - "稀疏自编码器替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Coherent Representations: A Topological Approach to Interpretability
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02841](https://arxiv.org/abs/2606.02841)  
 **代码**: 待确认  
 **领域**: 可解释性 / 拓扑数据分析 / 表征学习  
-**关键词**: coherence、Vietoris-Rips、Fréchet 方差、barycentric map、稀疏自编码器替代
+**关键词**: coherence、Vietoris-Rips、Fréchet 方差、barycentric map、稀疏自编码器替代  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/](https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/)  
 
 ## 一句话总结
 本文提出 **coherence**（相干性）这一受脑神经编码启发的几何性质，要求样本-特征矩阵的行列在 Vietoris-Rips 滤过下拓扑互相 interleave，并给出可微的 `Coh` 损失，在自编码器与 BERT token embedding 上得到拓扑对齐、语义可读的 features，效果远超 L1 稀疏。

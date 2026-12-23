@@ -14,6 +14,9 @@ tags:
   - "协同感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESOLVE: A Multi-Resolution and Multi-Modal Dataset for Roadside Cooperative Perception
 
 **会议**: ECCV 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ASU-Suo-Lab/RESOLVE](https://github.com/ASU-Suo-Lab/RESOLVE)  
 **领域**: 自动驾驶  
 **关键词**: 路侧协同感知, 多分辨率LiDAR, 多模态融合, 3D目标检测, 路侧数据集, 协同感知  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/](https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/)  
 
 ## 一句话总结
 RESOLVE 是首个真实世界多分辨率、多模态路侧协同感知数据集，通过在真实城市交叉路口同时部署 16/64/128 线三种分辨率的 LiDAR 并严格保持传感和环境因素一致，系统评测了 LiDAR 分辨率变化对 3D 检测、多目标追踪和协同感知的影响，揭示了多模态融合如何在点云稀疏时补偿感知下降，以及跨分辨率训练-推理不匹配造成的领域漂移问题。

@@ -13,13 +13,17 @@ tags:
   - "novel view synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-HGS: 3D Half-Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.02720](https://arxiv.org/abs/2406.02720)  
 **代码**: [https://lihaolin88.github.io/CVPR-2025-3DHGS](https://lihaolin88.github.io/CVPR-2025-3DHGS)  
 **领域**: 重建与渲染  
-**关键词**: Half-Gaussian, Reconstruction Kernel, plug-and-play, Discontinuity, novel view synthesis
+**关键词**: Half-Gaussian, Reconstruction Kernel, plug-and-play, Discontinuity, novel view synthesis  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/3d-hgs_3d_half-gaussian_splatting/)  
 
 ## 一句话总结
 提出3D Half-Gaussian (3D-HGS)核函数——用一个分割平面将3D高斯分成两半，每半有独立不透明度，作为**即插即用**的重建核替换标准高斯核，在不牺牲渲染速度的前提下显著提升形状和颜色不连续处的渲染质量，在Mip-NeRF360/T&T/Deep Blending上全面超越所有SOTA方法。

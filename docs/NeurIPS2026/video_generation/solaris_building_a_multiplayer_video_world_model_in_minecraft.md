@@ -14,13 +14,17 @@ tags:
   - "Minecraft"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solaris: Building a Multiplayer Video World Model in Minecraft
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22208](https://arxiv.org/abs/2602.22208)  
 **代码**: [https://github.com/solaris-wm/solaris](https://github.com/solaris-wm/solaris)  
 **领域**: 视频生成  
-**关键词**: 视频世界模型, 多智能体协同模拟, 视频扩散 Transformer, 自强训练, Minecraft
+**关键词**: 视频世界模型, 多智能体协同模拟, 视频扩散 Transformer, 自强训练, Minecraft  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/](https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/)  
 
 ## 一句话总结
 Solaris 用同步双人数据、交织式自注意力和 Checkpointed Self Forcing 生成 Minecraft 双人动作条件视频，在五项评测中均取得比论文所测基线更低的 FID，但并非每项语义准确率都领先。

@@ -13,6 +13,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Prediction Policy 2: Predict Better, Act Better
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=puc8b9cUyy](https://openreview.net/forum?id=puc8b9cUyy)  
 **代码**: [https://github.com/roboterax/video-prediction-policy-2](https://github.com/roboterax/video-prediction-policy-2)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界动作模型, 视频预测策略, 具身操作, 一致性蒸馏, 零样本泛化
+**关键词**: 世界动作模型, 视频预测策略, 具身操作, 一致性蒸馏, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/](https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/)  
 
 ## 一句话总结
 VPP2 通过详细字幕驱动的事件级操作视频继续预训练、固定时域后训练与单步一致性蒸馏，以及带 LoRA 保护的 MoT 动作专家，在视频指令跟随（超越 Cosmos3-64B 11.0 个百分点）、真机 ALOHA 零样本操作（58.5%）及 LIBERO-Pro / LIBERO-OOD / RoboDojo 等高难度泛化基准上全面刷新最优表现。

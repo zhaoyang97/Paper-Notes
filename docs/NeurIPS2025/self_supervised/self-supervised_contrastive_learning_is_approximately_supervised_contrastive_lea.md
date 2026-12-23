@@ -13,13 +13,17 @@ tags:
   - "小样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Contrastive Learning is Approximately Supervised Contrastive Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04411](https://arxiv.org/abs/2506.04411)  
 **代码**: 有 (project page)  
 **领域**: 可解释性  
-**关键词**: 对比学习, 自监督, 有监督对比损失, Neural Collapse, 小样本学习
+**关键词**: 对比学习, 自监督, 有监督对比损失, Neural Collapse, 小样本学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/](https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/)  
 
 ## 一句话总结
 从理论上证明自监督对比学习（DCL）近似等价于一种有监督对比损失（NSCL），两者差距以 $O(1/C)$ 速度随类别数增加而消失；进一步证明 NSCL 全局最优解满足 Neural Collapse（增强坍缩 + 类内坍缩 + Simplex ETF），并提出基于方向性 CDNV 的更紧的 few-shot 误差界。

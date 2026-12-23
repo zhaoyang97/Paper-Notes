@@ -13,6 +13,9 @@ tags:
   - "对话语料"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surprisal Minimisation over Goal-directed Alternatives Predicts Production Choice in Dialogue
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM 其他  
 **关键词**: surprisal, goal-directed alternatives, 语言生产, UID, 对话语料  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/](https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/)  
 
 ## 一句话总结
 这篇论文把自然对话中的话语生成建模为在上下文替代项中的成本敏感选择，并发现相对于“同一交际目标”的 goal-directed alternatives 最小化 surprisal，最能预测人类实际说出的 continuation。

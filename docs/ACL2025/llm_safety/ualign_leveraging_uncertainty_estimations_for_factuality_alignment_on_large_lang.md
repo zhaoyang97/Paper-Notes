@@ -14,13 +14,17 @@ tags:
   - "置信度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAlign: Leveraging Uncertainty Estimations for Factuality Alignment on Large Language Models
 
 **会议**: ACL2025  
 **arXiv**: [2412.11803](https://arxiv.org/abs/2412.11803)  
 **代码**: [AmourWaltz/UAlign](https://github.com/AmourWaltz/UAlign)  
 **领域**: LLM安全  
-**关键词**: 不确定性估计, 事实性对齐, 知识边界, PPO, 语义熵, 置信度
+**关键词**: 不确定性估计, 事实性对齐, 知识边界, PPO, 语义熵, 置信度  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/](https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/)  
 
 ## 一句话总结
 

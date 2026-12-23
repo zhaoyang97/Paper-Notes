@@ -13,13 +13,17 @@ tags:
   - "转向向量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Language Models Conflate Logical Validity with Plausibility: A Representational Analysis of Content Effects
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.06700](https://arxiv.org/abs/2510.06700)  
 **代码**: [https://github.com/leobertolazzi/content-effect-interpretability](https://github.com/leobertolazzi/content-effect-interpretability)  
 **领域**: 社会计算  
-**关键词**: 内容效应, 逻辑有效性, 合理性, 线性表示, 转向向量
+**关键词**: 内容效应, 逻辑有效性, 合理性, 线性表示, 转向向量  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/](https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/)  
 
 ## 一句话总结
 通过表示分析揭示 LLM 中"逻辑有效性"和"合理性"两个概念在隐层空间中高度对齐，导致模型将合理性与有效性混淆（内容效应），并构造去偏转向向量有效解耦这两个概念，减少内容效应同时提升推理准确率。

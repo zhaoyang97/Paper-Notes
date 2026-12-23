@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments
 
 **会议**: ACL 2025  
 **arXiv**: [2505.17629](https://arxiv.org/abs/2505.17629)  
 **代码**: TransBench (将公开)  
 **领域**: 人机交互 / GUI Agent  
-**关键词**: GUI grounding, 迁移性, 跨版本, 跨平台, 跨应用, benchmark
+**关键词**: GUI grounding, 迁移性, 跨版本, 跨平台, 跨应用, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/](https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/)  
 
 ## 一句话总结
 提出首个系统评估 GUI Agent **迁移性**（跨版本/跨平台/跨应用）的 benchmark TransBench，涵盖 81 个中文 App、1459 张截图、22K+ 标注指令，实验表明在旧版本上微调可有效迁移到新版本和其他平台，而跨平台迁移中 Android 数据的泛化性最强。

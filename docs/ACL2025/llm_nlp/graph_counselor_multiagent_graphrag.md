@@ -13,6 +13,9 @@ tags:
   - "图结构推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Counselor: Adaptive Graph Exploration via Multi-Agent Synergy to Enhance LLM Reasoning
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Graph-Counselor](https://github.com/Graph-Counselor)  
 **领域**: LLM/NLP  
 **关键词**: 图检索增强生成, 多智能体协作, 知识图谱推理, 自反思, 图结构推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/](https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/)  
 
 ## 一句话总结
 Graph Counselor 提出了一个多智能体协作的 GraphRAG 推理框架，通过 Planning/Thought/Execution 三个 Agent 自适应提取图结构信息，并引入多视角自反思机制纠正推理偏差，在多个图推理任务上超越现有方法。

@@ -13,6 +13,9 @@ tags:
   - "跨生成器迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Images as Tables: In-Context Learning with TabPFN for Low-Data Detection of AI-Generated Images
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jpwalter30/Towards-Generalizable-Detection-of-AI-Generated-Images  
 **领域**: AI 生成图像检测 / 表格基础模型 / 上下文学习  
 **关键词**: AIGC 检测, TabPFN, DINOv3, 上下文学习, 跨生成器迁移  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/](https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/)  
 
 ## 一句话总结
 作者把 AI 生成图像检测改写成"先用冻结的 DINOv3 把每张图压成 768 维 CLS 向量、再 PCA 降到 500 维当作一行表格、最后扔给 TabPFN 做上下文推断"的三段式流水线，从而把"换一个新生成器要重训分类头"变成"只换 TabPFN 上下文样本"，在 GenImage 低数据与跨生成器场景下相比强基线 LATTE 最高领先 8.2%，在 64 对生成器迁移里 54 对胜出。

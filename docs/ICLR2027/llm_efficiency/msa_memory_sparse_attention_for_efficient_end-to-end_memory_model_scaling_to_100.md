@@ -13,12 +13,16 @@ tags:
   - "多跳推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens
 
 **会议**: ICLR 2027  
 **arXiv**: [2603.23516](https://arxiv.org/abs/2603.23516)  
 **领域**: LLM效率  
-**关键词**: 记忆稀疏注意力, 超长上下文, KV 缓存压缩, 文档级 RoPE, 多跳推理
+**关键词**: 记忆稀疏注意力, 超长上下文, KV 缓存压缩, 文档级 RoPE, 多跳推理  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/](https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/)  
 
 ## 一句话总结
 本文提出记忆稀疏注意力框架 MSA，通过高层文档级稀疏路由、分块 KV 压缩、文档独立 RoPE 与软硬协同的 Memory Parallel 推理引擎，以线性复杂度将端到端大语言模型记忆扩展至 1 亿 token，在 16K 到 100M 跨度内性能衰减不到 9%，并在仅 2 张 A800 GPU 上完成 100M token 推理。

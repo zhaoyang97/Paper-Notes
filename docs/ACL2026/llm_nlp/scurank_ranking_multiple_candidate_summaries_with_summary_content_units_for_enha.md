@@ -13,13 +13,17 @@ tags:
   - "信息丰富度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCURank: Ranking Multiple Candidate Summaries with Summary Content Units for Enhanced Summarization
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19185](https://arxiv.org/abs/2604.19185)  
 **代码**: [https://github.com/IKMLab/SCURank](https://github.com/IKMLab/SCURank)  
 **领域**: LLM 其他  
-**关键词**: 摘要排序, 内容单元, 对比学习, 多LLM蒸馏, 信息丰富度
+**关键词**: 摘要排序, 内容单元, 对比学习, 多LLM蒸馏, 信息丰富度  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/](https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/)  
 
 ## 一句话总结
 

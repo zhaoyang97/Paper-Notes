@@ -13,13 +13,17 @@ tags:
   - "子空间跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPINE: Orthogonal Projection in Invertible Nonlinear Embeddings for Turbulent Flows
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.00216](https://arxiv.org/abs/2611.00216)  
 **OpenReview**: [https://openreview.net/forum?id=sgtpPybHlA](https://openreview.net/forum?id=sgtpPybHlA)  
 **领域**: 物理/科学计算  
-**关键词**: 湍流降阶建模, 本征正交分解, 可逆神经网络, 非线性坐标变换, 子空间跟踪
+**关键词**: 湍流降阶建模, 本征正交分解, 可逆神经网络, 非线性坐标变换, 子空间跟踪  
+**网页版**: [https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/](https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/)  
 
 ## 一句话总结
 针对湍流等输运主导非线性物理场中本征正交分解（POD）需要过多模态、而标准非线性自编码器缺乏正交有序嵌套表示的痛点，本文提出 OPINE 框架，将可逆非线性坐标变换与显式 POD 投影解耦，并设计带 Procrustes 对齐的阻尼正交迭代进行无特征分解反传的联合训练，在合成流形、1D 混沌动力学及 2D/3D 湍流上于所有大于 1 的保留维度全面超越 POD，且在 1D 动力学大维度上比自编码器精度高出两个数量级以上。

@@ -13,13 +13,17 @@ tags:
   - "spatio-temporal tube"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classification Matters: Improving Video Action Detection with Class-Specific Attention
 
 **会议**: ECCV2024  
 **arXiv**: [2407.19698](https://arxiv.org/abs/2407.19698)  
 **代码**: [jinsingsangsung/ClassificationMatters](https://jinsingsangsung.github.io/ClassificationMatters/)  
 **领域**: 视频理解  
-**关键词**: video action detection, class-specific attention, transformer decoder, class queries, spatio-temporal tube
+**关键词**: video action detection, class-specific attention, transformer decoder, class queries, spatio-temporal tube  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)  
 
 ## 一句话总结
 

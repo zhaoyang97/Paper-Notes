@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong Generalization with Failure Trajectories
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TXZ54qxdAF](https://openreview.net/forum?id=TXZ54qxdAF)  
 **代码**: https://github.com/yeruimeng/TraTree.git  
 **领域**: 对齐RLHF / LLM Agent  
-**关键词**: 弱到强泛化, 失败轨迹, 轨迹树, MCTS, DPO
+**关键词**: 弱到强泛化, 失败轨迹, 轨迹树, MCTS, DPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/](https://papernotes.org/ICLR2026/llm_alignment/weak-to-strong_generalization_with_failure_trajectories/)  
 
 ## 一句话总结
 本文把"弱到强泛化"（W2SG）从二分类扩展到多步交互式决策任务：用一个弱模型探索出大量包含成功与失败的动作轨迹，按公共前缀合并成"轨迹树"，再用结构化对比对的 TreeDPO 或离线 MCTS 路径搜索去微调强模型，结果强模型在三个 Agent 环境上不仅超过 SFT 弱模型，甚至反超用专家数据训练的 SFT 强模型。

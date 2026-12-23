@@ -14,13 +14,17 @@ tags:
   - "cache size"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 结构化广义线性 token mixing：用 SND + Kronecker 在复杂度与表达力之间换挡
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31367](https://arxiv.org/abs/2605.31367)  
 **代码**: 未列  
 **领域**: 注意力 / 状态空间模型 / 高效序列建模  
-**关键词**: token mixing, attention, SSM, 高阶递归, 时间复杂度, cache size
+**关键词**: token mixing, attention, SSM, 高阶递归, 时间复杂度, cache size  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/](https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/)  
 
 ## 一句话总结
 论文提出统一的"直接输入混合 $\mathbf{A}$ + 输出递归混合 $\mathbf{B}$"框架 $Y = (I - B)^{-1} A X$ 涵盖 attention/SSM/linear recurrence/高阶递归，证明 sparsity pattern of $A, B$ 直接控制 $\mathcal{O}(n^{\log n})$ 到 $\mathcal{O}(n^2)$ 的复杂度梯度，提出 $f(k) = 2^k$ 和 $f(k) = k^2+1$ 两种 translation-invariant 模式给出 $\mathcal{O}(n \log n)$ 和 $\mathcal{O}(n \sqrt{n})$ 的新选择，且 cache 可缩到 $\mathcal{O}(\log n)$ 或 $\mathcal{O}(\sqrt{n})$。

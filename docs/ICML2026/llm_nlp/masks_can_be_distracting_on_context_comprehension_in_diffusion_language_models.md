@@ -13,13 +13,17 @@ tags:
   - "掩码无关微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masks Can Be Distracting: On Context Comprehension in Diffusion Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2511.21338](https://arxiv.org/abs/2511.21338)  
 **代码**: 待确认  
 **领域**: LLM / NLP（扩散语言模型）  
-**关键词**: 掩码扩散语言模型, 上下文理解, 局部性偏置, 逆向缩放, 掩码无关微调
+**关键词**: 掩码扩散语言模型, 上下文理解, 局部性偏置, 逆向缩放, 掩码无关微调  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/](https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/)  
 
 ## 一句话总结
 这篇论文系统揭示了掩码扩散语言模型（MDLM）两个被忽视的缺陷——和自回归模型一样存在强局部性偏置、以及"为并行生成而追加的掩码 token 会像干扰物一样拖垮上下文理解"，并提出一个掩码无关（mask-agnostic）微调损失，强制模型预测对掩码数量保持不变，从而显著恢复鲁棒性。

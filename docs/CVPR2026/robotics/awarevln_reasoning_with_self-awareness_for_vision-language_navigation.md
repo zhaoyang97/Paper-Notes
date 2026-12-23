@@ -13,13 +13,17 @@ tags:
   - "VLN-CE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AwareVLN: Reasoning with Self-awareness for Vision-Language Navigation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.22816](https://arxiv.org/abs/2605.22816)  
 **代码**: https://gwxuan.github.io/AwareVLN/ (项目主页)  
 **领域**: 机器人 / 具身导航 / 多模态VLM  
-**关键词**: 视觉语言导航, 自我感知推理, 稀疏推理, 自动数据引擎, VLN-CE
+**关键词**: 视觉语言导航, 自我感知推理, 稀疏推理, 自动数据引擎, VLN-CE  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/](https://papernotes.org/CVPR2026/robotics/awarevln_reasoning_with_self-awareness_for_vision-language_navigation/)  
 
 ## 一句话总结
 AwareVLN 给端到端 VLN 模型装上"自我感知推理"能力——只在关键导航节点（子任务完成 / 走偏 / 停错）稀疏触发结构化推理，并用一个无需人工标注的自动数据引擎生成这种自省式监督，使纯单目 RGB 智能体在 R2R-CE / RxR-CE 上大幅超过此前 SOTA。

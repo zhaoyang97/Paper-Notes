@@ -14,6 +14,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fantastic Tractor-Dogs and How Not to Find Them With Open-Vocabulary Detectors
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文附录 A.1 提供独立代码片段（MM-Grounding DINO）  
 **领域**: 开放词表目标检测 / 视觉-语言融合  
 **关键词**: open-vocabulary detection, false positives, attention sink, early fusion, hallucination, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/](https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/)  
 
 ## 一句话总结
 本文揭示早期融合（early-fusion）开放词表检测器在「不含目标物体」的背景图上会大量产生高置信度假阳性（如在金毛狗的照片里自信地框出"tractor"），定位病根在视觉-语言融合层的跨模态注意力无法"什么都不选"，并提出一个免训练的解法：往 prompt 里追加几个语义中性的"注意力汇（attention sink）"token，把无处安放的注意力吸走，从而几乎消除背景假阳性。

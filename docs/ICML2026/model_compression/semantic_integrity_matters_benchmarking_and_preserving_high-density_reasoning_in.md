@@ -13,13 +13,17 @@ tags:
   - "长上下文生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression
 
 **会议**: ICML 2026  
 **arXiv**: [2502.01941](https://arxiv.org/abs/2502.01941)  
 **代码**: 无（论文未给出公开链接）  
 **领域**: 模型压缩 / LLM 效率  
-**关键词**: KV cache 压缩、高密度推理、few-shot 语义单元、prefill-decoding 分离、长上下文生成
+**关键词**: KV cache 压缩、高密度推理、few-shot 语义单元、prefill-decoding 分离、长上下文生成  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/](https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/)  
 
 ## 一句话总结
 本文先用新基准 KVFundaBench 系统揭示「检索类长上下文压得动、推理类压不动」的关键不对称，并把原因归结到 KV 压缩破坏了少样本示例这一「语义单元」的完整性；据此提出 ShotKV——在 prefill 阶段保留整个 shot 作为不可分割单元、在 decoding 阶段做动态 token 级压缩，让 LG-GSM8K 在 40% 压缩率下从 baseline 46.0 提升到 47.33，并在长输入设置下端到端延迟降低 11.3%。

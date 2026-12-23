@@ -13,13 +13,17 @@ tags:
   - "SDXL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoEdit: On Learning Quantity Perception for Multi-Object Image Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10112](https://arxiv.org/abs/2503.10112)  
 **代码**: [Tear-kitty/MoEdit](https://github.com/Tear-kitty/MoEdit)  
 **领域**: 医学图像  
-**关键词**: multi-object editing, quantity perception, feature compensation, Stable Diffusion, SDXL
+**关键词**: multi-object editing, quantity perception, feature compensation, Stable Diffusion, SDXL  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/](https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/)  
 
 ## 一句话总结
 

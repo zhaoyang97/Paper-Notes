@@ -13,13 +13,17 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffBED: Scaling Bayesian Experimental Design to High-Dimensions
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pNO7VqKAcY](https://openreview.net/forum?id=pNO7VqKAcY)  
 **代码**: 待确认  
 **领域**: 贝叶斯实验设计 / 扩散模型 / 概率方法  
-**关键词**: 贝叶斯实验设计, 期望信息增益, 扩散引导, 模型失配, 奖励黑客
+**关键词**: 贝叶斯实验设计, 期望信息增益, 扩散引导, 模型失配, 奖励黑客  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/](https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/)  
 
 ## 一句话总结
 DiffBED 指出贝叶斯实验设计（BED）在高维设计空间失效的根因不是 EIG 估计器不够好，而是似然在远离数据流形处被"过度自信"地利用（一种奖励黑客行为）；它把一个扩散模型当作"现实性先验"，用 EIG 的梯度去引导扩散的逆向 SDE，从而生成既高信息量又真实可行的设计，第一次把 BED 推到了 75 万维以上的图像设计空间。

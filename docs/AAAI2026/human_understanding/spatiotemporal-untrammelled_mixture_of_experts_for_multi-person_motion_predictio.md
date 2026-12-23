@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal-Untrammelled Mixture of Experts for Multi-Person Motion Prediction
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.21707](https://arxiv.org/abs/2512.21707)  
 **代码**: [https://github.com/alanyz106/ST-MoE](https://github.com/alanyz106/ST-MoE)  
 **领域**: 人体理解  
-**关键词**: 多人运动预测, 混合专家模型, Mamba, 时空建模, 高效推理
+**关键词**: 多人运动预测, 混合专家模型, Mamba, 时空建模, 高效推理  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/](https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/)  
 
 ## 一句话总结
 

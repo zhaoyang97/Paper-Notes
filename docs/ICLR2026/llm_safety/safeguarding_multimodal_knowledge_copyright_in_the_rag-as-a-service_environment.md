@@ -13,13 +13,17 @@ tags:
   - "黑盒审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eWBu4tY9ta](https://openreview.net/forum?id=eWBu4tY9ta)  
 **代码**: https://github.com/tychenn/AQUA  
 **领域**: LLM安全  
-**关键词**: 多模态RAG, 数据版权, 图像水印, RAG-as-a-Service, 黑盒审计
+**关键词**: 多模态RAG, 数据版权, 图像水印, RAG-as-a-Service, 黑盒审计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/](https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/)  
 
 ## 一句话总结
 AQUA 面向 RAG-as-a-Service 中被平台私自接入的多模态图像知识库，设计了两类可被检索、可在文本回答中显形、又不明显破坏正常服务的语义水印图像，用少量 probe query 就能统计性地判断某个黑盒多模态 RAG 是否使用了版权所有者的数据。

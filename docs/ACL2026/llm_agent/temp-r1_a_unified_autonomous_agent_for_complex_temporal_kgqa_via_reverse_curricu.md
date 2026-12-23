@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temp-R1: A Unified Autonomous Agent for Complex Temporal KGQA via Reverse Curriculum Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2601.18296](https://arxiv.org/abs/2601.18296)  
 **代码**: https://github.com/zjukg/Temp-R1  
 **领域**: LLM Agent / 时序知识图谱问答  
-**关键词**: Temporal KGQA、Autonomous Agent、GRPO、Reverse Curriculum、工具调用
+**关键词**: Temporal KGQA、Autonomous Agent、GRPO、Reverse Curriculum、工具调用  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/](https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/)  
 
 ## 一句话总结
 Temp-R1 把时序知识图谱问答从人工设计的固定 prompt workflow 改造成可强化学习训练的自主 agent，通过显式内部动作、SFT 冷启动、GRPO 和“先难后易”的反向课程，在 8B 开源模型上超过多种 GPT-4o/DeepSeek-V3 驱动的强基线。

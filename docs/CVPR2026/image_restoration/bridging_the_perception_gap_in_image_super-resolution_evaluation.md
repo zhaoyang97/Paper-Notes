@@ -13,13 +13,17 @@ tags:
   - "用户研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Perception Gap in Image Super-Resolution Evaluation
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.13074](https://arxiv.org/abs/2503.13074)  
 **代码**: [项目页面](https://color.cvc.uab.cat/rqi/)  
 **领域**: 图像超分辨率 / 图像质量评估  
-**关键词**: 超分辨率评估, 图像质量指标, 感知差距, 相对质量指数, 用户研究
+**关键词**: 超分辨率评估, 图像质量指标, 感知差距, 相对质量指数, 用户研究  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/](https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/)  
 
 ## 一句话总结
 通过大规模用户研究揭示现有 SR 评估指标（PSNR、SSIM、LPIPS 等）与人类感知严重不一致，分析其内在缺陷后提出极简但有效的 RQI（Relative Quality Index）框架，通过学习图像对之间的相对质量差异实现更可靠的 SR 评估，且可作为损失函数指导 SR 训练。

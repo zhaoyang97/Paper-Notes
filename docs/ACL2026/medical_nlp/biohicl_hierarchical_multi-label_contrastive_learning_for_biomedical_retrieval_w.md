@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioHiCL: Hierarchical Multi-Label Contrastive Learning for Biomedical Retrieval with MeSH Labels
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15591](https://arxiv.org/abs/2604.15591)  
 **代码**: [https://github.com/MengfeiLan/BioHiCL](https://github.com/MengfeiLan/BioHiCL)  
 **领域**: 医疗NLP  
-**关键词**: 生物医学检索、MeSH层级、对比学习、多标签、参数高效微调
+**关键词**: 生物医学检索、MeSH层级、对比学习、多标签、参数高效微调  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/](https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/)  
 
 ## 一句话总结
 BioHiCL 利用 MeSH（医学主题词）的**层级多标签标注**为稠密检索器提供结构化监督，通过深度加权的标签相似度对齐嵌入空间与 MeSH 语义空间，使 0.1B 模型在生物医学检索、句子相似度和问答任务上超越大多数专用模型。

@@ -15,13 +15,17 @@ tags:
   - "mesh enhancement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01370](https://arxiv.org/abs/2503.01370)  
 **代码**: [项目页](https://ltt-o.github.io/Kiss3dgen.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D generation, 3D Bundle Image, Flux, LoRA, ControlNet, text-to-3D, mesh enhancement
+**关键词**: 3D generation, 3D Bundle Image, Flux, LoRA, ControlNet, text-to-3D, mesh enhancement  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/](https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/)  
 
 ## 一句话总结
 

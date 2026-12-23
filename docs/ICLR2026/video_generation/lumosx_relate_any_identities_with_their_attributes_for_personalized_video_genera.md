@@ -14,6 +14,9 @@ tags:
   - "Wan2.1"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumosX: Relate Any Identities with Their Attributes for Personalized Video Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目主页](https://jiazheng-xing.github.io/lumosx-home/)  
 **领域**: 视频生成 / 个性化多主体定制  
 **关键词**: 多主体视频生成, 人脸-属性绑定, DiT, 旋转位置编码, 注意力掩码, Wan2.1  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/](https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/)  
 
 ## 一句话总结
 LumosX 在 Wan2.1 视频 DiT 上引入「关系自注意力」与「关系交叉注意力」，通过关系旋转位置编码、因果自注意力掩码和多级交叉注意力掩码，把每张人脸与其属性（衣着、配饰、发型）显式绑成一个主体组，配合一套带人脸-属性依赖标注的数据管线，解决了多主体个性化视频生成中长期存在的「属性张冠李戴」问题。

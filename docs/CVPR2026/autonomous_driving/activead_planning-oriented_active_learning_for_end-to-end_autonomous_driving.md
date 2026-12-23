@@ -13,13 +13,17 @@ tags:
   - "长尾分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveAD: Planning-Oriented Active Learning for End-to-End Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/Thinklab-SJTU/ActiveAD  
 **领域**: 自动驾驶  
-**关键词**: 主动学习, 端到端自动驾驶, 规划导向, 数据标注效率, 长尾分布
+**关键词**: 主动学习, 端到端自动驾驶, 规划导向, 数据标注效率, 长尾分布  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 ActiveAD 为端到端自动驾驶设计了一套"规划导向"的主动学习策略：用几乎免费的元信息（天气/光照/驾驶指令/车速）做多样性初始化解决冷启动，再用位移误差、软碰撞、Agent 不确定性三个免标注准则挑出最该标的场景，只标 30% 数据就在 nuScenes 开环和 CARLA 闭环上追平用 100% 数据训练的 SOTA。

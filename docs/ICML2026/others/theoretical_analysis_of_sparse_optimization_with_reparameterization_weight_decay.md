@@ -12,6 +12,9 @@ tags:
   - "自适应学习率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Analysis of Sparse Optimization with Reparameterization, Weight Decay, and Adaptive Learning Rate
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/childofcuriosity/rewa (有)  
 **领域**: 优化理论 / 稀疏训练  
 **关键词**: 稀疏优化, $\ell_p$ 正则, 重参数化, 权重衰减, 自适应学习率  
+**网页版**: [https://papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/](https://papernotes.org/ICML2026/others/theoretical_analysis_of_sparse_optimization_with_reparameterization_weight_decay/)  
 
 ## 一句话总结
 本文提出 ReWA：把待优化变量重参数化为 $\boldsymbol{x}=\boldsymbol{y}^{K}$、对 $\boldsymbol{y}$ 加权重衰减、并使用一种坐标级自适应步长 $\eta_t \boldsymbol{y}^{M}/(\boldsymbol{y}^{K-1}+\epsilon)$，把不可优化的 $\ell_p\;(0<p<1)$ 稀疏正则等价转化为一个梯度有界、不易陷入零鞍点的可训练目标，并在 CIFAR-10 / ImageNet 上用 ResNet 验证了相对 $\ell_1$ 的稀疏性提升。

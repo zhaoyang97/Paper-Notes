@@ -12,13 +12,17 @@ tags:
   - "局部学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable and Scalable Deep Predictive Coding Networks with Meta-Prediction Errors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kE5jJUHl9i](https://openreview.net/forum?id=kE5jJUHl9i)  
 **代码**: 无  
 **领域**: 类脑学习 / 预测编码 / 局部学习规则  
-**关键词**: 预测编码网络, 元预测误差, 动力学平均场, 反向传播替代, 局部学习
+**关键词**: 预测编码网络, 元预测误差, 动力学平均场, 反向传播替代, 局部学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/](https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/)  
 
 ## 一句话总结
 本文用动力学平均场理论（DMFT）诊断出深层预测编码网络（PCN）训练不稳定的两大病根——预测误差不均衡与预测误差爆炸/消失，并提出 Meta-PCN：用「误差的误差」（meta-PE）损失把非线性推理线性化、再用方差归一化把权重谱范数压到 1 附近，在 CIFAR-10/100 与 TinyImageNet 上以纯局部规则在 30 个配置里 29 个超过反向传播。

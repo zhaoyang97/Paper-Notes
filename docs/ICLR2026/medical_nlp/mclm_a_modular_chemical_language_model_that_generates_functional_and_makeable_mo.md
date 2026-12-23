@@ -13,13 +13,17 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mCLM: A Modular Chemical Language Model that Generates Functional and Makeable Molecules
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.12565](https://arxiv.org/abs/2505.12565)  
 **代码**: 有（论文中提供）  
 **领域**: 医学 / 分子生成  
-**关键词**: 化学语言模型, 分子优化, 自动化合成, 模块化设计, 药物发现
+**关键词**: 化学语言模型, 分子优化, 自动化合成, 模块化设计, 药物发现  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/](https://papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/)  
 
 ## 一句话总结
 提出 mCLM（模块化化学语言模型），通过将分子表示为可合成构建模块的序列，使 LLM 能生成同时满足药理功能和自动化合成可行性的分子，在 430 种 FDA 批准药物上显著改善了药代动力学和毒性性质。

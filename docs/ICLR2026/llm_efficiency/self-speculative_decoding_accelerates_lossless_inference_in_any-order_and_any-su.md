@@ -13,13 +13,17 @@ tags:
   - "填空生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Speculative Decoding Accelerates Lossless Inference in Any-Order and Any-Subset Autoregressive Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hZnibTOke7](https://openreview.net/forum?id=hZnibTOke7)  
 **代码**: https://github.com/gabeguo/any-order-speculative-decoding （有）  
 **领域**: LLM效率 / 投机解码 / 任意顺序自回归  
-**关键词**: 任意子集自回归模型、投机解码、并行采样、无损加速、填空生成
+**关键词**: 任意子集自回归模型、投机解码、并行采样、无损加速、填空生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/)  
 
 ## 一句话总结
 本文提出 Any-Subset Speculative Decoding（ASSD），让任意子集自回归模型（AS-ARM）用同一个网络既当快速草稿、又当联合密度裁判，通过拒绝采样在**保证从真实联合分布无损采样**的同时并行生成多 token，并从理论上证明神经网络调用次数永远不会超过生成 token 数。

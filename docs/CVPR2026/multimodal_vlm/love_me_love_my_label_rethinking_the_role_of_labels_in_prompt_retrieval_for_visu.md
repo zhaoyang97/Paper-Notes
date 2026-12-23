@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.03657](https://arxiv.org/abs/2604.03657)  
 **代码**: [https://github.com/luotc-why/CVPR26-LaPR](https://github.com/luotc-why/CVPR26-LaPR)  
 **领域**: 多模态VLM / 分割  
-**关键词**: 视觉上下文学习, 提示检索, 标签一致性, 混合专家, 对比学习
+**关键词**: 视觉上下文学习, 提示检索, 标签一致性, 混合专家, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/](https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oasis: One Image is All You Need for Multimodal Instruction Data Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08741](https://arxiv.org/abs/2503.08741)  
 **代码**: [https://github.com/Letian2003/MM_INF](https://github.com/Letian2003/MM_INF)  
 **领域**: AI Safety / 多模态数据合成  
-**关键词**: 多模态数据合成, 指令跟随数据, 质量控制, LLaVA, MLLM
+**关键词**: 多模态数据合成, 指令跟随数据, 质量控制, LLaVA, MLLM  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/](https://papernotes.org/ICCV2025/multimodal_vlm/oasis_one_image_is_all_you_need_for_multimodal_instruction_data_synthesis/)  
 
 ## 一句话总结
 

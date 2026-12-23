@@ -13,13 +13,17 @@ tags:
   - "双层注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CustAny: Customizing Anything from A Single Example
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.11643](https://arxiv.org/abs/2406.11643)  
 **代码**: [https://github.com/LingjieKong-fdu/CustAny](https://github.com/LingjieKong-fdu/CustAny)  
 **领域**: 图像生成 / 定制化生成  
-**关键词**: 零样本定制, 身份保持, 扩散模型, 通用物体, 双层注入
+**关键词**: 零样本定制, 身份保持, 扩散模型, 通用物体, 双层注入  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/](https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/)  
 
 ## 一句话总结
 本文构建了首个大规模通用物体定制数据集MC-IDC（315K图像、10K+类别），并提出CustAny框架，通过多模型ID提取、全局-局部双层ID注入和ID感知解耦模块，实现从单张参考图像对任意物体的零样本定制生成。

@@ -12,13 +12,17 @@ tags:
   - "自适应邻居发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Noise Resilience in Face Clustering via Sparse Differential Transformer
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.22612](https://arxiv.org/abs/2512.22612)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 人脸聚类, Jaccard相似度, 稀疏差分Transformer, 噪声边, 自适应邻居发现
+**关键词**: 人脸聚类, Jaccard相似度, 稀疏差分Transformer, 噪声边, 自适应邻居发现  
+**网页版**: [https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/](https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/)  
 
 ## 一句话总结
 提出预测驱动的 Top-K Jaccard 相似度系数提升邻居纯度，配合稀疏差分 Transformer（SDT）消除噪声注意力，在 MS-Celeb-1M 等大规模人脸聚类数据集上达到 SOTA 性能。

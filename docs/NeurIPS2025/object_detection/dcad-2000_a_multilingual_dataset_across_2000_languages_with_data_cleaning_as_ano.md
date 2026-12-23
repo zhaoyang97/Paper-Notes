@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCAD-2000: A Multilingual Dataset across 2000+ Languages with Data Cleaning as Anomaly Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11546](https://arxiv.org/abs/2502.11546)  
 **代码**: [https://github.com/yl-shen/DCAD-2000](https://github.com/yl-shen/DCAD-2000)  
 **领域**: 多语言翻译  
-**关键词**: 多语言数据集, 数据清洗, 异常检测, Common Crawl, 低资源语言
+**关键词**: 多语言数据集, 数据清洗, 异常检测, Common Crawl, 低资源语言  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/](https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/)  
 
 ## 一句话总结
 构建覆盖2282种语言、46.72TB文本的多语言数据集DCAD-2000，提出将数据清洗重构为异常检测问题的语言无关框架，通过8维统计特征+Isolation Forest动态过滤噪声数据，在多个多语言benchmark上验证效果，尤其对低资源语言提升显著。

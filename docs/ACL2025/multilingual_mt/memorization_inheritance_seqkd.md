@@ -13,13 +13,17 @@ tags:
   - "SeqKD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorization Inheritance in Sequence-Level Knowledge Distillation for Neural Machine Translation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.01491](https://arxiv.org/abs/2502.01491)  
 **代码**: [https://github.com/vernadankers/memseqkd](https://github.com/vernadankers/memseqkd)  
 **领域**: 多语言翻译  
-**关键词**: 知识蒸馏, 记忆, 幻觉, 机器翻译, SeqKD
+**关键词**: 知识蒸馏, 记忆, 幻觉, 机器翻译, SeqKD  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/](https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/)  
 
 ## 一句话总结
 本文首次系统研究了序列级知识蒸馏（SeqKD）中教师模型的记忆行为如何传递给学生模型，发现学生模型虽未直接接触原始训练数据，但其提取式记忆率比基线模型高 57%，幻觉率也增加，并提出 Adaptive-SeqKD 通过在高质量子集上微调教师来缓解这些问题。

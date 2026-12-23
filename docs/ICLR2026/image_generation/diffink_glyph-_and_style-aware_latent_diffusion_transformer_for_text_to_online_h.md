@@ -13,6 +13,9 @@ tags:
   - "Chinese handwriting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffInk: Glyph- and Style-Aware Latent Diffusion Transformer for Text to Online Handwriting Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/awei669/DiffInk](https://github.com/awei669/DiffInk)  
 **领域**: 扩散模型 / 手写生成  
 **关键词**: online handwriting generation, latent diffusion transformer, VAE regularization, glyph-style disentanglement, Chinese handwriting  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/](https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/)  
 
 ## 一句话总结
 提出 DiffInk，首个面向全行手写生成的潜在扩散 Transformer 框架，包含 InkVAE（通过 OCR + 风格分类双正则化学习结构化潜空间）和 InkDiT（在潜空间中做条件去噪生成），在中文手写生成上大幅超越 SOTA（AR 94.38% vs 91.48%），速度提升 800×。

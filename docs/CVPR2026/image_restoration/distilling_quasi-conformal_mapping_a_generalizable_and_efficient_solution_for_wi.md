@@ -13,6 +13,9 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Quasi-Conformal Mapping: A Generalizable and Efficient Solution for Wide-Angle Correction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像恢复 / 低层视觉  
 **关键词**: 广角畸变校正, 拟共形映射, 几何知识蒸馏, 人体畸变, Mamba  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/](https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/)  
 
 ## 一句话总结
 用拟共形映射（QC mapping）作"教师"自动生成无标注的广角校正流真值，再蒸馏给一个 CNN-Mamba 学生网络 QDWC-Net 直接预测校正流，既摆脱人工标注、又把单图推理从 26.33s 压到 0.81s（32× 加速），在人体畸变校正上取得 SOTA。

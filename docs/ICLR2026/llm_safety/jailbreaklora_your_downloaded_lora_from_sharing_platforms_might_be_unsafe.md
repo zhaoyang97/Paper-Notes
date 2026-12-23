@@ -13,6 +13,9 @@ tags:
   - "推理时幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JailbreakLoRA: Your Downloaded LoRA from Sharing Platforms might be Unsafe
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/tmlr-group/JailbreakLoRA](https://github.com/tmlr-group/JailbreakLoRA)  
 **领域**: LLM 安全 / 后门攻击 / LoRA 供应链  
 **关键词**: LoRA 后门, 越狱攻击, 多任务优化, 梯度冲突, 推理时幻觉  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/](https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/)  
 
 ## 一句话总结
 本文指出 LoRA 共享平台存在被投毒的供应链风险：攻击者可训练一个**既擅长下游任务、又能在触发词下越狱**的恶意 LoRA，通过不确定性加权 + 梯度冲突缓解解决多目标训练干扰，再用触发词—肯定前缀注入借助推理时幻觉放大越狱效果，使恶意适配器更容易被平台推荐、被用户采纳。

@@ -14,6 +14,9 @@ tags:
   - "PGD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Deep Speech Denoising Models Robust to Adversarial Noise?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/audiolabs/speech-denoising-adversarial)（UMass Amherst + Dolby Labs）  
 **领域**: 图像复原  
 **关键词**: 对抗攻击, 语音去噪, 心理声学掩蔽, DNS, 对抗鲁棒性, PGD  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/](https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/)  
 
 ## 一句话总结
 首次系统性评估 4 款 SOTA 深度语音去噪（DNS）模型在对抗噪声下的鲁棒性：通过心理声学约束的 PGD 攻击生成人耳不可感知的对抗噪声，可令 Demucs、Full-SubNet+、FRCRN 和 MP-SENet 输出完全不可理解的 gibberish，实验覆盖多种声学条件和人类评估，同时揭示了目标攻击、通用扰动和跨模型迁移的局限性。

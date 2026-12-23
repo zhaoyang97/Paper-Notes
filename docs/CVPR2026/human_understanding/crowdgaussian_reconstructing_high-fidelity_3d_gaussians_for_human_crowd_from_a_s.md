@@ -13,13 +13,17 @@ tags:
   - "人群场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrowdGaussian: Reconstructing High-Fidelity 3D Gaussians for Human Crowd from a Single Image
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17779](https://arxiv.org/abs/2603.17779)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 人体重建, 3D高斯泼溅, 遮挡恢复, 扩散模型精炼, 人群场景
+**关键词**: 人体重建, 3D高斯泼溅, 遮挡恢复, 扩散模型精炼, 人群场景  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/](https://papernotes.org/CVPR2026/human_understanding/crowdgaussian_reconstructing_high-fidelity_3d_gaussians_for_human_crowd_from_a_s/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeurIPT: Foundation Model for Neural Interfaces
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16548](https://arxiv.org/abs/2510.16548)  
 **代码**: [https://github.com/](https://github.com/) (有，项目页面已提供)  
 **领域**: 医学影像 / 脑机接口  
-**关键词**: EEG基础模型, 自监督预训练, Mixture-of-Experts, 脑电信号, 脑机接口
+**关键词**: EEG基础模型, 自监督预训练, Mixture-of-Experts, 脑电信号, 脑机接口  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/](https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/)  
 
 ## 一句话总结
 NeurIPT是一个面向多样化脑机接口(BCI)应用的EEG基础模型，通过振幅感知掩码预训练(AAMP)、渐进式专家混合(PMoE)架构、3D电极空间编码和脑叶内/跨脑叶池化(IILP)四大创新设计，在八个下游BCI任务上实现了SOTA性能。

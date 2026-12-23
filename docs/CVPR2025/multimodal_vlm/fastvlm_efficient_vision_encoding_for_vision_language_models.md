@@ -13,13 +13,17 @@ tags:
   - "TTFT优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/fastvlm_efficient_vision_encoding_for_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/fastvlm_efficient_vision_encoding_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVLM: Efficient Vision Encoding for Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.13303](https://arxiv.org/abs/2412.13303)  
 **代码**: [https://github.com/apple/ml-fastvlm](https://github.com/apple/ml-fastvlm)  
 **领域**: 多模态VLM  
-**关键词**: 视觉编码器、混合卷积-Transformer、高效VLM、token压缩、TTFT优化
+**关键词**: 视觉编码器、混合卷积-Transformer、高效VLM、token压缩、TTFT优化  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/fastvlm_efficient_vision_encoding_for_vision_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/fastvlm_efficient_vision_encoding_for_vision_language_models/)  
 
 ## 一句话总结
 提出混合卷积-Transformer视觉编码器 FastViTHD，通过 5 阶段架构实现 32× 空间下采样，在同等精度下比 ViT-L/14 生成 16× 更少的视觉 token 且编码速度提升 3.7×，TTFT 降低高达 85×。

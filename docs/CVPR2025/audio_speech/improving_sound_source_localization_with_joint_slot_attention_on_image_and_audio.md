@@ -13,13 +13,17 @@ tags:
   - "音视频对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sound Source Localization with Joint Slot Attention on Image and Audio
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.15118](https://arxiv.org/abs/2504.15118)  
 **代码**: 有  
 **领域**: 音频语音 / 声源定位  
-**关键词**: 声源定位, 槽注意力, 跨模态对比, 注意力匹配, 音视频对齐
+**关键词**: 声源定位, 槽注意力, 跨模态对比, 注意力匹配, 音视频对齐  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/](https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "policy learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Policy Learning for Multi-Agent Online Coordination Beyond Submodular Objectives
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22596](https://arxiv.org/abs/2509.22596)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: multi-agent coordination, submodular, weakly submodular, online optimization, policy learning
+**关键词**: multi-agent coordination, submodular, weakly submodular, online optimization, policy learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/](https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/)  
 
 ## 一句话总结
 提出 MA-SPL 和 MA-MPL 两个多智能体在线协调算法，通过"基于策略的连续扩展"技术突破次模性限制，首次在次模和弱次模目标函数上均实现最优 $(1 - c/e)$ 近似比，支持时变目标和仅局部反馈的实际约束。

@@ -13,13 +13,17 @@ tags:
   - "自动驾驶安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Temporal Misalignment Attacks in Multimodal Fusion for Autonomous Driving
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SWlCJab9gZ](https://openreview.net/forum?id=SWlCJab9gZ)  
 **代码**: https://github.com/shahriar0651/AION  
 **领域**: 自动驾驶 / AI安全 / 多模态感知  
-**关键词**: 时序错位攻击, 多模态融合, 动态时间规整, 对比学习, 自动驾驶安全
+**关键词**: 时序错位攻击, 多模态融合, 动态时间规整, 对比学习, 自动驾驶安全  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/](https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/)  
 
 ## 一句话总结
 针对自动驾驶相机-LiDAR 融合依赖精确时间同步这一隐患，本文提出轻量级即插即用防御 AION：用"连续性感知对比学习"训练一个共享多模态编码器，再用动态时间规整（DTW）追踪两路传感器表征的对齐路径，把偏离对角线的程度转成异常分数，在 KITTI / nuScenes 上对七类时序错位攻击平均 AUROC 达 0.92~0.95，且推理只增加约 3.26 ms。

@@ -14,6 +14,9 @@ tags:
   - "协同自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Summarize User Information for Personalized RLHF（PLUS）
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（基于 OpenRLHF）  
 **领域**: LLM 对齐 / 个性化 RLHF  
 **关键词**: 多元对齐, 个性化奖励模型, RLHF, 用户摘要, PPO, 协同自适应  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/](https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/)  
 
 ## 一句话总结
 PLUS 用 RL（PPO）训练一个"用户摘要器"，把每个用户的偏好、特征、历史对话压缩成一段**自然语言摘要** $z$，再用这段摘要去 condition 奖励模型，并让摘要器和奖励模型在线协同自适应，从而在不假设"所有人偏好相同"的前提下，把奖励模型准确率相对 Bradley-Terry 提升 11–77%。

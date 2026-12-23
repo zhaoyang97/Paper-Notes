@@ -7,6 +7,9 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variance-Based Pruning for Accelerating and Compressing Trained Networks
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/boschresearch/variance-based-pruning](https://github.com/boschresearch/variance-based-pruning)
 - **领域**: 模型压缩 / 结构化剪枝
 - **关键词**: 结构化剪枝, 方差剪枝, 一次性剪枝, 均值偏移补偿, Vision Transformer
+- **网页版**: [https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/](https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/)
 
 ## 一句话总结
 

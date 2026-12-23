@@ -13,13 +13,17 @@ tags:
   - "混合伪造生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_AVFakeBench_A_Comprehensive_Audio-Video_Forgery_Detection_Benchmark_for_AV-LMMs_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 音视频伪造检测, AV-LMM, 评测基准, 多级标注, 混合伪造生成
+**关键词**: 音视频伪造检测, AV-LMM, 评测基准, 多级标注, 混合伪造生成  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/](https://papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/)  
 
 ## 一句话总结
 AVFakeBench 是首个覆盖「人类+通用场景、7 类音视频伪造组合、4 级标注」的综合音视频伪造检测基准（3K 片段 / 12K 问答），用一套「专有模型规划 + 专家生成模型执行」的多阶段混合伪造框架批量造假数据，并评测了 11 个音视频大模型（AV-LMM）和 2 个专家检测器，发现 AV-LMM 在二分类真伪判断上已超过专家模型，但在细粒度伪造分类与解释推理上几乎全线崩溃。

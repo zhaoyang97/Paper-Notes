@@ -12,13 +12,17 @@ tags:
   - "超级token注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/joint_spectral_image_reconstruction_and_semantic_segmentation_with_cooperative_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/joint_spectral_image_reconstruction_and_semantic_segmentation_with_cooperative_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Spectral Image Reconstruction and Semantic Segmentation with Cooperative Unfolding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Joint_Spectral_Image_Reconstruction_and_Semantic_Segmentation_with_Cooperative_Unfolding_CVPR_2026_paper.html)  
 **代码**: https://github.com/zjhe02/CRSDUN  
 **领域**: 语义分割 / 高光谱成像 / 深度展开网络  
-**关键词**: CASSI、高光谱重建、语义分割、深度展开、超级token注意力
+**关键词**: CASSI、高光谱重建、语义分割、深度展开、超级token注意力  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/joint_spectral_image_reconstruction_and_semantic_segmentation_with_cooperative_u/](https://papernotes.org/CVPR2026/segmentation/joint_spectral_image_reconstruction_and_semantic_segmentation_with_cooperative_u/)  
 
 ## 一句话总结
 针对压缩感知高光谱成像（CASSI）下游做语义分割时"先重建再分割"两阶段管线误差累积、且割裂了两任务互补线索的问题，本文提出首个协同重建-分割深度展开网络 CRSDUN，把 HSI 重建与分割统一进一个半二次分裂（HQS）优化框架交替求解，并用跨聚合超级token注意力（CASTA）在两条分支间双向传递像素级与语义级表征，在仿真和真实 CASSI 数据上重建与分割双双取得 SOTA 且算力更省。

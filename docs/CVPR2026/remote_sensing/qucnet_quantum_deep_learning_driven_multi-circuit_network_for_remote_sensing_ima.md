@@ -13,13 +13,17 @@ tags:
   - "遥感场景分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuCNet: Quantum Deep Learning Driven Multi-Circuit Network for Remote Sensing Image Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Komal_QuCNet_Quantum_Deep_Learning_Driven_Multi-Circuit_Network_for_Remote_Sensing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 遥感图像分类 / 量子深度学习  
-**关键词**: 混合量子-经典网络, 可训练量子电路, 表达力分析, 权重共享, 遥感场景分类
+**关键词**: 混合量子-经典网络, 可训练量子电路, 表达力分析, 权重共享, 遥感场景分类  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/](https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/)  
 
 ## 一句话总结
 QuCNet 把一个极轻量的卷积编码器和 16 路并行的 4-qubit 可训练量子电路（TQC）缝在一起，用「混合循环权重共享（HCWS）」让 16 路电路只用 64 个独立参数，并以 KL 散度表达力分析挑选门序列来回避贫瘠高原，最终在 7 个遥感基准上用 8.7 万参数（比同类混合模型小 85×）跑出超过经典 CNN 的精度，还在真实 IBM 量子处理器上完成了硬件推理。

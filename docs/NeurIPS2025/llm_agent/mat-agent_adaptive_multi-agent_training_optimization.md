@@ -13,13 +13,17 @@ tags:
   - "dynamic configuration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAT-Agent: Adaptive Multi-Agent Training Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17845](https://arxiv.org/abs/2510.17845)  
 **代码**: 无  
 **领域**: Agent  
-**关键词**: 多智能体系统, training optimization, 多标签分类, 强化学习, dynamic configuration
+**关键词**: 多智能体系统, training optimization, 多标签分类, 强化学习, dynamic configuration  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/](https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/)  
 
 ## 一句话总结
 提出 MAT-Agent，一个由四个自主 agent（分别负责数据增强、优化器、学习率调度、损失函数）组成的多智能体框架，在训练过程中动态调整训练配置，用 DQN 学习策略以替代传统静态超参配置，在多标签图像分类任务上实现了 SOTA。

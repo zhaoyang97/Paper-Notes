@@ -13,12 +13,16 @@ tags:
   - "训练监控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Downstream Performance Scaling of LLMs: A Clustering-Based Perspective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3HrDPUi4jx](https://openreview.net/forum?id=3HrDPUi4jx)  
 **领域**: LLM预训练 / Scaling Law  
-**关键词**: 下游性能预测, scaling law, 难度聚类, 涌现现象, 训练监控
+**关键词**: 下游性能预测, scaling law, 难度聚类, 涌现现象, 训练监控  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/](https://papernotes.org/ICLR2026/llm_pretraining/unveiling_downstream_performance_scaling_of_llms_a_clustering-based_perspective/)  
 
 ## 一句话总结
 本文提出 Clustering-On-Difficulty（COD）框架：先按"难度 scaling 特征"把评测样本聚类、筛掉不可外推的簇，再用一条新推导的下游性能 scaling law 对每个簇做 compute-性能外推，最后用一个平滑映射把"可预测子集"的精度还原到完整评测集——在 70B 模型的 8 个主流 benchmark 上把平均预测误差压到 1.55%。

@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04162](https://arxiv.org/abs/2503.04162)  
 **代码**: [GitHub](https://github.com/ziqiangcui/SRA-CL)  
 **领域**: 推荐系统  
-**关键词**: 序列推荐, 对比学习, 大语言模型, 语义检索, 数据增强
+**关键词**: 序列推荐, 对比学习, 大语言模型, 语义检索, 数据增强  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/](https://papernotes.org/NeurIPS2025/recommender/semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/)  
 
 ## 一句话总结
 

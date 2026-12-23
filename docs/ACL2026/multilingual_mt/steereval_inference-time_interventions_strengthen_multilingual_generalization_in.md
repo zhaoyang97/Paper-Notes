@@ -13,13 +13,17 @@ tags:
   - "英文枢轴语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteerEval: Inference-time Interventions Strengthen Multilingual Generalization in Neural Summarization Metrics
 
 **会议**: ACL2026  
 **arXiv**: [2601.15809](https://arxiv.org/abs/2601.15809)  
 **代码**: 论文未提供公开仓库链接  
 **领域**: 多语种评测 / 机器翻译与摘要评估  
-**关键词**: activation steering、多语种摘要评测、LLM-as-a-judge、COMET、英文枢轴语言
+**关键词**: activation steering、多语种摘要评测、LLM-as-a-judge、COMET、英文枢轴语言  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/](https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/)  
 
 ## 一句话总结
 SteerEval 研究在推理时把多语种评测模型的隐藏表示向高资源枢轴语言对齐，发现向英语或法语方向 steering 能普遍提高多语种摘要自动指标与人工评分的相关性，尤其能改善低基线语言和 encoder-based COMET 指标。

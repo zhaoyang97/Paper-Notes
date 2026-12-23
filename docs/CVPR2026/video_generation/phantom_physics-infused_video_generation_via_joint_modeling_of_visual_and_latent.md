@@ -13,13 +13,17 @@ tags:
   - "潜在物理动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom: Physics-Infused Video Generation via Joint Modeling of Visual and Latent Physical Dynamics
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08503](https://arxiv.org/abs/2604.08503)  
 **代码**: [https://plan-lab.github.io/phantom](https://plan-lab.github.io/phantom)  
 **领域**: 视频生成 / 物理一致性  
-**关键词**: 物理一致视频生成, 流匹配, 双分支架构, V-JEPA2, 潜在物理动力学
+**关键词**: 物理一致视频生成, 流匹配, 双分支架构, V-JEPA2, 潜在物理动力学  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/](https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/)  
 
 ## 一句话总结
 提出Phantom框架，在预训练视频扩散模型（Wan2.2-TI2V）之上增加一个物理动力学分支，利用V-JEPA2提取的物理感知嵌入作为潜在物理状态，通过双向交叉注意力联合建模视觉内容和物理动力学演化，在物理一致性基准上大幅超越基线（VideoPhy PC提升50.4%），同时保持视觉质量。

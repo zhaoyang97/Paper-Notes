@@ -13,6 +13,9 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Modeling for Transferability Estimation of Vision Foundation Models
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [BUAAHugeGun/ITM](https://github.com/BUAAHugeGun/ITM)  
 **领域**: 自监督  
 **关键词**: 可迁移性估计, 预训练模型选择, 嵌入空间演化, 变分近似, 视觉基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/](https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/)  
 
 ## 一句话总结
 

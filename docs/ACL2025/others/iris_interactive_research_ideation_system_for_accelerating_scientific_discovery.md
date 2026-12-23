@@ -12,13 +12,17 @@ tags:
   - "LLM辅助发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRIS: Interactive Research Ideation System for Accelerating Scientific Discovery
 
 **会议**: ACL 2025  
 **arXiv**: [2504.16728](https://arxiv.org/abs/2504.16728)  
 **代码**: 有（开源平台）  
 **领域**: 其他  
-**关键词**: 科学假设生成, Human-in-the-Loop, MCTS, 研究构思, LLM辅助发现
+**关键词**: 科学假设生成, Human-in-the-Loop, MCTS, 研究构思, LLM辅助发现  
+**网页版**: [https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/](https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "分布式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSSD: Efficient Edge-Device LLM Deployment and Collaborative Inference via Distributed Split Speculative Decoding
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Jiahong Ning, Ce Zheng, Tingting Yang
 **代码**: [JasonNing96/DSSD-Efficient-Edge-Computing](https://github.com/JasonNing96/DSSD-Efficient-Edge-Computing)  
 **领域**: LLM效率  
-**关键词**: 推测解码, 边缘计算, LLM部署, 设备-边缘协作, 通信优化, 分布式推理
+**关键词**: 推测解码, 边缘计算, LLM部署, 设备-边缘协作, 通信优化, 分布式推理  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/](https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/)  
 
 ## 一句话总结
 

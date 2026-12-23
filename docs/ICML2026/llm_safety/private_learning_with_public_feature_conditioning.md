@@ -14,6 +14,9 @@ tags:
   - "回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Learning with Public Feature Conditioning
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 差分隐私, DP-SGD, 公共特征, 条件化, 标签DP, 回归  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/](https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/)  
 
 ## 一句话总结
 针对带有公共（非敏感）特征的差分隐私回归问题，本文提出 Cond-DP——在 DP-SGD 前用一个由公共特征矩阵构造的条件矩阵 $\bm{C}=\bm{V}\Sigma^{-1}\bm{V}^T$ 对嵌入参数空间做几何重塑，在不增加任何隐私开销的前提下放大低谱方向的信号噪声比，从而在高隐私（小 $\epsilon$）场景下显著优于现有标签 DP 回归方法。

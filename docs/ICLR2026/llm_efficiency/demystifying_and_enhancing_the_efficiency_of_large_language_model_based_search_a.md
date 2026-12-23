@@ -13,13 +13,17 @@ tags:
   - "优先级调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying and Enhancing the Efficiency of Large Language Model Based Search Agents
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BtWBi17eVi](https://openreview.net/forum?id=BtWBi17eVi)  
 **代码**: https://github.com/tiannuo-yang/SearchAgent-X  
 **领域**: LLM效率 / 推理系统 / 检索增强  
-**关键词**: 搜索智能体, 推理系统, KV-cache, 近似最近邻检索, 优先级调度
+**关键词**: 搜索智能体, 推理系统, KV-cache, 近似最近邻检索, 优先级调度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/](https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/)  
 
 ## 一句话总结
 本文先系统分析了 LLM 搜索智能体（边推理边检索）为什么慢——既不是检索越准越好（高召回开销大、低召回逼模型多检索几轮），又对检索延迟极度敏感（FCFS 调度和检索引发的停顿会反复把长请求的 KV-cache 挤掉重算）——再提出推理系统 SearchAgent-X，用高召回近似检索 + 优先级调度 + 非阻塞检索三招，把吞吐做到最高 3.4×、延迟降到 0.2–0.6×，且生成质量与精确检索持平。

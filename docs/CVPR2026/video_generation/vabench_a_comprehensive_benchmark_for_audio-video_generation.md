@@ -13,13 +13,17 @@ tags:
   - "MLLM 评判"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VABench: A Comprehensive Benchmark for Audio-Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_VABench_A_Comprehensive_Benchmark_for_Audio-Video_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 音视频生成 / 评测基准  
-**关键词**: 音视频生成, 同步评测, 多模态基准, 立体声评测, MLLM 评判
+**关键词**: 音视频生成, 同步评测, 多模态基准, 立体声评测, MLLM 评判  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/](https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/)  
 
 ## 一句话总结
 VABench 是面向「同步音视频生成」的综合评测基准，覆盖文本→音视频（T2AV）、图像→音视频（I2AV）和立体声三类任务、七大内容类别，用「专家模型 + 多模态大模型」双轨共 15 个细粒度指标（外加 9 个立体声声学指标）对 Veo3 / Sora2 / Wan2.5 等端到端模型与「视频生成器 + V2A」解耦组合做无参考评测，并用用户研究验证打分与人类偏好高度相关。

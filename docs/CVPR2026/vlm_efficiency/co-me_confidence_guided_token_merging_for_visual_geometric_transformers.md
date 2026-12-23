@@ -13,6 +13,9 @@ tags:
   - "3D重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://co-me-tokens.github.io  
 **领域**: 模型压缩  
 **关键词**: token合并, 视觉几何Transformer, 推理加速, 置信度蒸馏, 3D重建  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/](https://papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/)  
 
 ## 一句话总结
 Co-Me 给 VGGT、π3 这类视觉几何 Transformer 装上一个轻量的"置信度预测器"，把网络自己认为不重要（低置信度）的 patch token 合并成一个 token 再送进后半段网络，从而在不重训、不改主干结构的前提下，对 attention 和 MLP 同时提速，VGGT 上最高加速 21.5×、精度几乎不掉。

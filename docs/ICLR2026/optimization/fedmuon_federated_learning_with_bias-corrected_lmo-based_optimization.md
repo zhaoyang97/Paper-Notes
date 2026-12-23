@@ -15,6 +15,9 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMuon: Federated Learning with Bias-corrected LMO-based Optimization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 联邦学习, Muon, LMO, 偏差校正, Newton-Schulz, SCAFFOLD, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/](https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/)  
 
 ## 一句话总结
 本文指出把 Muon（基于线性最小化预言机 LMO 的优化器）直接当作 FedAvg 的本地优化器无法收敛（因为 LMO 是有偏算子），提出用类 SCAFFOLD 控制变量做偏差校正的 FedMuon，并首次证明它对任意次数的 Newton-Schulz 迭代都能收敛、迭代越多收敛越快。

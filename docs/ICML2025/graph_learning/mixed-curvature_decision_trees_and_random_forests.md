@@ -15,6 +15,9 @@ tags:
   - "非欧几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixed-Curvature Decision Trees and Random Forests
 
 **会议**: ICML 2025  
@@ -23,7 +26,8 @@ tags:
 **机构**: Columbia University
 **代码**: [pchlenski/manify](https://github.com/pchlenski/manify)  
 **领域**: 图学习  
-**关键词**: 决策树, 随机森林, 乘积流形, 混合曲率, 双曲空间, 球面空间, 非欧几何
+**关键词**: 决策树, 随机森林, 乘积流形, 混合曲率, 双曲空间, 球面空间, 非欧几何  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/](https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/)  
 
 ## 一句话总结
 

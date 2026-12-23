@@ -13,13 +13,17 @@ tags:
   - "形状分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Learning of Hybrid Part-aware 3D Representations of 2D Gaussians and Superquadrics
 
 **会议**: ICCV 2025  
 **arXiv**: [2408.10789](https://arxiv.org/abs/2408.10789)  
 **代码**: [zhirui-gao/PartGS](https://zhirui-gao.github.io/PartGS)  
 **领域**: 机器人  
-**关键词**: 部件感知重建, 2D高斯溅射, 超二次曲面, 自监督, 形状分解
+**关键词**: 部件感知重建, 2D高斯溅射, 超二次曲面, 自监督, 形状分解  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/](https://papernotes.org/ICCV2025/robotics/self-supervised_learning_of_hybrid_part-aware_3d_representations_of_2d_gaussians/)  
 
 ## 一句话总结
 

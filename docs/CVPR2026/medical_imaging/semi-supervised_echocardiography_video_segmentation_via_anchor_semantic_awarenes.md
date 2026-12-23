@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-supervised Echocardiography Video Segmentation via Anchor Semantic Awareness and Continuous Pseudo-label Reforging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Semi-supervised_Echocardiography_Video_Segmentation_via_Anchor_Semantic_Awareness_and_Continuous_CVPR_2026_paper.html)  
 **代码**: https://github.com/YunPeng-Fang/EchoForge  
 **领域**: 医学图像  
-**关键词**: 超声心动图分割, 半监督视频分割, 可学习锚点, 伪标签, 时序一致性
+**关键词**: 超声心动图分割, 半监督视频分割, 可学习锚点, 伪标签, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/](https://papernotes.org/CVPR2026/medical_imaging/semi-supervised_echocardiography_video_segmentation_via_anchor_semantic_awarenes/)  
 
 ## 一句话总结
 EchoForge 用一组可学习锚点重校准超声噪声区域、跨帧传播解剖语义原型，再用"渐进重铸"的伪标签策略充分利用未标注帧，从而在只有 ED/ES 两帧标注的极稀疏监督下实现实时且精准的超声心动图视频分割。

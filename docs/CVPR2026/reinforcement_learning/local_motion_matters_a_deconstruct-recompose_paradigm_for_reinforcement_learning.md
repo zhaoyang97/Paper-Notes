@@ -12,12 +12,16 @@ tags:
   - "跨形态迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Motion Matters: A Deconstruct-Recompose Paradigm for Reinforcement Learning Pre-training from Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Local_Motion_Matters_A_Deconstruct-Recompose_Paradigm_for_Reinforcement_Learning_Pre-training_CVPR_2026_paper.html)  
 **领域**: 强化学习 / 视频预训练  
-**关键词**: 视频预训练、强化学习、局部运动、世界模型、跨形态迁移
+**关键词**: 视频预训练、强化学习、局部运动、世界模型、跨形态迁移  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/](https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/)  
 
 ## 一句话总结
 把视频里复杂的"整体运动"拆解成一批与身体形态无关的"原子动作"（局部光流块），用双注意力编码器学到可跨智能体迁移的局部运动表征，再通过一个可学习的聚合 token 重组进世界模型，从而在 DMControl Remastered 和 Meta-World 等下游机器人控制任务上显著提升 RL 的样本效率与最终性能。

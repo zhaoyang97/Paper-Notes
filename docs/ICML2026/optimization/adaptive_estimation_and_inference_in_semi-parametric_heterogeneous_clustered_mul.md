@@ -13,13 +13,17 @@ tags:
   - "渐近正态性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Estimation and Inference in Semi-parametric Heterogeneous Clustered Multitask Learning via Neyman Orthogonality
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01907](https://arxiv.org/abs/2605.01907)  
 **代码**: 无  
 **领域**: 多任务学习 / 因果推断 / 半参数统计  
-**关键词**: Neyman 正交性, 自适应融合, 潜在聚类, 异质噪声, 渐近正态性
+**关键词**: Neyman 正交性, 自适应融合, 潜在聚类, 异质噪声, 渐近正态性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/](https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/)  
 
 ## 一句话总结
 本文桥接双重机器学习与聚类多任务学习，提出自适应框架结合 Neyman 正交性与数据驱动的配对融合罚项，在异质（可能无限维）噪声的半参数设置中精确恢复任务潜在聚类、以汇总率达到预言水平，并建立渐近正态性，实现有效统计推断。

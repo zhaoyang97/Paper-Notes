@@ -13,6 +13,9 @@ tags:
   - "人类感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echoes of Humanity: Exploring the Perceived Humanness of AI Music
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/uai-ufmg/hp-study)  
 **领域**: 音频语音  
 **关键词**: AI音乐感知, 图灵测试, 随机对照交叉试验, 混合方法内容分析, 人类感知  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/](https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/)  
 
 ## 一句话总结
 通过随机对照交叉试验(RCCT)和混合方法内容分析，系统研究听众区分AI生成音乐(AIM)与人类创作音乐的能力，发现随机配对时听众无法区分（准确率≈随机猜测），但相似配对时显著提升至66%，且声音/技术/人声线索是成功区分的关键因素。

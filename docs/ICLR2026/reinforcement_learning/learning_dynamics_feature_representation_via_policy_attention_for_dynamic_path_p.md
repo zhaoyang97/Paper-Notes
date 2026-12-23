@@ -14,6 +14,9 @@ tags:
   - "DQN/PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics Feature Representation via Policy Attention for Dynamic Path Planning in Urban Road Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://anonymous.4open.science/r/UrbanDynamicPathPlanning-A59E](https://anonymous.4open.science/r/UrbanDynamicPathPlanning-A59E)  
 **领域**: 强化学习 / 动态路径规划  
 **关键词**: 动态路径规划, 状态表示, 策略注意力, n-hop 邻域, 城市路网, DQN/PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/)  
 
 ## 一句话总结
 针对 RL 解动态路径规划时「全局动态信息完整但太贵、局部动态高效但漏关键信息」的两难，本文用「策略注意力筛任务相关子图 + n-hop 邻域抽节点局部特征」的分层蒸馏，把高维全局路网动态压成紧凑且近似满足马尔可夫性的状态，给任意 RL 主干提速且提质。

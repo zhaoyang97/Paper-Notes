@@ -13,13 +13,17 @@ tags:
   - "user-role bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Impact of Instruction-Tuning on LLMs' Susceptibility to Misinformation
 
 **会议**: ACL 2025  
 **arXiv**: [2507.18203](https://arxiv.org/abs/2507.18203)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: instruction-tuning, misinformation, sycophancy, knowledge conflict, user-role bias
+**关键词**: instruction-tuning, misinformation, sycophancy, knowledge conflict, user-role bias  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/](https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/)  
 
 ## 一句话总结
 首次系统研究指令微调如何影响 LLM 对虚假信息的易感性，发现指令微调使模型从偏信 assistant-role 转变为偏信 user-role，当虚假信息以独立 user-turn 呈现时易感性最高，揭示了指令微调的"副作用"。

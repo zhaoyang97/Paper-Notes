@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastFlow: Accelerating The Generative Flow Matching Models with Bandit Inference
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wWkyL8D9xd](https://openreview.net/forum?id=wWkyL8D9xd)  
 **代码**: https://github.com/Div290/FastFlow  
 **领域**: 扩散/流匹配生成 · 推理加速  
-**关键词**: 流匹配, 推理加速, 多臂老虎机, 有限差分外推, 免训练
+**关键词**: 流匹配, 推理加速, 多臂老虎机, 有限差分外推, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/](https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/)  
 
 ## 一句话总结
 FastFlow 是一个免训练、即插即用的流匹配（flow matching）推理加速框架：它用有限差分外推零成本地近似掉那些"几乎走直线"的冗余去噪步，并用一个多臂老虎机在线决定每次能安全跳几步，在图像/视频生成与编辑任务上拿到 2.6× 以上加速且基本不掉质量。

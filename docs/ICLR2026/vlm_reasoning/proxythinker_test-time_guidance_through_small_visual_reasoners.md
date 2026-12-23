@@ -13,13 +13,17 @@ tags:
   - "慢思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxyThinker: Test-Time Guidance Through Small Visual Reasoners
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dt6fnFypEn](https://openreview.net/forum?id=dt6fnFypEn)  
 **代码**: https://github.com/MrZilinXiao/ProxyThinker  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉推理, 解码时引导, logits 差分, 强化微调, 慢思考
+**关键词**: 视觉推理, 解码时引导, logits 差分, 强化微调, 慢思考  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/](https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/)  
 
 ## 一句话总结
 ProxyThinker 提出一种**完全免训练**的推理时方法：把一个小的「RFT 推理专家」与同尺寸「base 业余模型」的 token 级 logits 差分，按系数 $\alpha$ 加到大 base 模型的输出 logits 上，就能让 32B/72B 大模型在不更新任何参数的前提下"继承"小模型经强化微调学到的自我验证、自我纠错等慢思考行为，在数学与多学科视觉推理基准上逼近甚至超过同尺寸全量 RFT 模型，并通过 vLLM 异步并行实现做到 38× 加速。

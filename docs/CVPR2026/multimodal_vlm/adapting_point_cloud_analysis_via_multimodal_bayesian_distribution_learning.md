@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Point Cloud Analysis via Multimodal Bayesian Distribution Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22070](https://arxiv.org/abs/2603.22070)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 测试时适配, 点云识别, 贝叶斯推断, 多模态分布学习, 零样本泛化
+**关键词**: 测试时适配, 点云识别, 贝叶斯推断, 多模态分布学习, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/)  
 
 ## 一句话总结
 BayesMM 提出了一个无需训练的动态贝叶斯分布学习框架，将文本和几何模态建模为高斯分布，并通过贝叶斯模型平均自动调节模态权重，在多个点云基准上实现了鲁棒的测试时适配，平均提升超过 4%。

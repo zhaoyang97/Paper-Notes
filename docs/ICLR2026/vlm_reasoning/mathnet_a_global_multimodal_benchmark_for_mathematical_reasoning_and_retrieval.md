@@ -13,6 +13,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathNet: A Global Multimodal Benchmark for Mathematical Reasoning and Retrieval
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/主页**: [mathnet.mit.edu](https://mathnet.mit.edu)  
 **领域**: 多模态数学推理 / 数学检索 / 评测基准  
 **关键词**: Olympiad Math, Multilingual, Math-Aware Retrieval, RAG, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/](https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/)  
 
 ## 一句话总结
 MathNet 构建了目前规模最大的奥赛级数学题库（30K+ 道、47 国、17 种语言、跨 40 年官方真题），并首次把"数学感知检索"作为独立任务，配套问题求解、数学检索、检索增强求解三大基准，揭示前沿模型在几何/离散数学与"识别数学等价题"上仍严重受限。

@@ -13,13 +13,17 @@ tags:
   - "语义偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vanish into Thin Air: Cross-prompt Universal Adversarial Attacks for SAM2
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24195](https://arxiv.org/abs/2510.24195)  
 **代码**: [GitHub](https://github.com/CGCL-codes/UAP-SAM2)  
 **领域**: 图像分割  
-**关键词**: 对抗攻击, SAM2, 通用对抗扰动, 视频分割, 语义偏移
+**关键词**: 对抗攻击, SAM2, 通用对抗扰动, 视频分割, 语义偏移  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/](https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/)  
 
 ## 一句话总结
 

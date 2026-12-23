@@ -13,13 +13,17 @@ tags:
   - "可变形卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gyro-based Deep Video Deblurring
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Gyro-based_Deep_Video_Deblurring_CVPR_2026_paper.html)  
 **代码**: http://cg.postech.ac.kr/research/GyroDVD （项目页，代码待确认）  
 **领域**: 视频复原 / 视频去模糊  
-**关键词**: 陀螺仪去模糊, 视频去模糊, 模糊核构造, 平移运动, 可变形卷积
+**关键词**: 陀螺仪去模糊, 视频去模糊, 模糊核构造, 平移运动, 可变形卷积  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/](https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/)  
 
 ## 一句话总结
 GyroDVD 是第一个面向「陀螺仪辅助视频去模糊」的学习式框架：它用一个分解式相机运动模型把每个像素的运动拆成旋转（陀螺仪测）和平移（光流估）两部分，据此构造逐像素模糊核，再用核引导的图像编码器 + 视频解码器把模糊视频还原成清晰视频，在自建的大规模真实数据集 GyroVD 上显著超过此前所有陀螺仪图像/视频去模糊方法。

@@ -13,13 +13,17 @@ tags:
   - "Token-level Regularization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00434](https://arxiv.org/abs/2605.00434)  
 **代码**: https://github.com/XuHuangbiao/LIMSSR  
 **领域**: 多模态 VLM / 不完整多模态学习 / 动作质量评估  
-**关键词**: Incomplete Multimodal Learning、LLM Reasoning、Action Quality Assessment、Mask-Aware Fusion、Token-level Regularization
+**关键词**: Incomplete Multimodal Learning、LLM Reasoning、Action Quality Assessment、Mask-Aware Fusion、Token-level Regularization  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/](https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/)  
 
 ## 一句话总结
 作者把"训练阶段就缺模态"的多模态动作质量评估重新建模成"基于 LLM 的条件序列到分数推理"问题，用 prompt + 特殊 token 让 LLM 在没有完整数据监督的情况下补全缺失语义，再配合掩码感知的双路融合抑制幻觉，在三个 AQA 数据集上全面超越依赖完整训练数据的 SOTA。

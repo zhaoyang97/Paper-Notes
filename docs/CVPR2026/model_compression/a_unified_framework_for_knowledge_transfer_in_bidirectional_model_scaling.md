@@ -12,6 +12,9 @@ tags:
   - "模型扩张"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Knowledge Transfer in Bidirectional Model Scaling
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开（论文未提供）  
 **领域**: 模型压缩 / 知识迁移 / 高效预训练  
 **关键词**: 跨架构初始化, 小波变换, learngene, 模型扩张, 模型压缩  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/](https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/)  
 
 ## 一句话总结
 BoT 把神经网络权重看成"连续信号"、不同大小的模型只是同一信号的不同分辨率离散化，于是用 3D 离散小波变换（DWT）下采样实现大变小（L2S）、用逆变换（IDWT）零填充高频后上采样实现小变大（S2L），首次用一个**免训练、无额外参数**的框架统一了两个方向的跨架构知识迁移，在 DeiT/BERT/GPT 上最多省 67.1% 预训练 FLOPs。

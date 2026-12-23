@@ -13,13 +13,17 @@ tags:
   - "可进化性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cracking Factual Knowledge: A Comprehensive Analysis of Degenerate Knowledge Neurons in Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2402.13731](https://arxiv.org/abs/2402.13731)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 知识神经元, 退化性, 事实知识存储, 鲁棒性, 可进化性
+**关键词**: 知识神经元, 退化性, 事实知识存储, 鲁棒性, 可进化性  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/](https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/)  
 
 ## 一句话总结
 本文从结构和功能双重角度重新定义了LLM中的退化知识神经元（DKN），提出神经拓扑聚类方法获取任意数量和结构的DKN，并通过34个实验揭示了DKN与LLM鲁棒性、可进化性和复杂性的内在关联。

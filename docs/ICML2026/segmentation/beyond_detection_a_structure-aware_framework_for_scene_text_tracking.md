@@ -13,6 +13,9 @@ tags:
   - "自适应推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Detection: A Structure-Aware Framework for Scene Text Tracking
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/EdisonYCM/SymTrack  
 **领域**: 视频理解  
 **关键词**: 场景文字跟踪, 视觉目标跟踪, 双分支架构, 文字特征校准, 自适应推理  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/](https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/)  
 
 ## 一句话总结
 提出 SymTrack，一个无需检测的双分支场景文字跟踪框架，通过预测性 Token 校正（PTR）解决透视畸变导致的特征瓶颈，跨专家校准（CEC）消除文字实例间的高视觉歧义，自适应推理引擎（AIE）稳定细粒度定位，在三个基准上大幅刷新 SOTA（最高 +12.32% AUC）。

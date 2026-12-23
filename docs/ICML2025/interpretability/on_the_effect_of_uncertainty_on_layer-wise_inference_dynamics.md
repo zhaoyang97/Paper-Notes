@@ -13,13 +13,17 @@ tags:
   - "hallucination detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Effect of Uncertainty on Layer-wise Inference Dynamics
 
 **会议**: ICML 2025 (Actionable Interpretability Workshop)  
 **arXiv**: [2507.06722](https://arxiv.org/abs/2507.06722)  
 **代码**: 无  
 **领域**: 可解释性 / LLM  
-**关键词**: uncertainty, layer-wise dynamics, Tuned Lens, interpretability, hallucination detection
+**关键词**: uncertainty, layer-wise dynamics, Tuned Lens, interpretability, hallucination detection  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/](https://papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/)  
 
 ## 一句话总结
 

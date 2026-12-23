@@ -13,13 +13,17 @@ tags:
   - "细粒度分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Evolving Visual Concept Library using Vision-Language Critics
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.00185](https://arxiv.org/abs/2504.00185)  
 **代码**: [https://trishullab.github.io/escher-web](https://trishullab.github.io/escher-web)  
 **领域**: 多模态VLM  
-**关键词**: 概念瓶颈模型、库学习、视觉概念进化、VLM评判、细粒度分类
+**关键词**: 概念瓶颈模型、库学习、视觉概念进化、VLM评判、细粒度分类  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/](https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/)  
 
 ## 一句话总结
 

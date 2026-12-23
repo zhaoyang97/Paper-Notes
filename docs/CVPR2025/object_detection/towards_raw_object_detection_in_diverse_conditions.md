@@ -12,13 +12,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards RAW Object Detection in Diverse Conditions
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15678](https://arxiv.org/abs/2411.15678)  
 **代码**: [GitHub](https://github.com/lzyhha/AODRaw)  
 **领域**: 目标检测  
-**关键词**: RAW图像检测, 恶劣条件感知, 跨域蒸馏, 数据集
+**关键词**: RAW图像检测, 恶劣条件感知, 跨域蒸馏, 数据集  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/](https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "PBR材质"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.04689](https://arxiv.org/abs/2501.04689)  
 **代码**: [https://spar3d.github.io](https://spar3d.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 单图3D重建, 点云扩散, 双阶段重建, 交互编辑, PBR材质
+**关键词**: 单图3D重建, 点云扩散, 双阶段重建, 交互编辑, PBR材质  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/](https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/)  
 
 ## 一句话总结
 SPAR3D 提出两阶段单图 3D 物体重建方法：第一阶段用轻量点云扩散模型生成稀疏点云处理遮挡不确定性，第二阶段用 triplane transformer 将点云转化为带 PBR 材质的高质量 mesh，实现 0.7 秒推理和交互式编辑。

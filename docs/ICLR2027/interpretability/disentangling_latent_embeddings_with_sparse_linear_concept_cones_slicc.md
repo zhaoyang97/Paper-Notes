@@ -13,13 +13,17 @@ tags:
   - "表示可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Latent Embeddings with Sparse Linear Concept Cones (SLiCC)
 
 **会议**: ICLR 2027  
 **arXiv**: [2508.20322](https://arxiv.org/abs/2508.20322)  
 **OpenReview**: [https://openreview.net/forum?id=EmKx9dIbAs](https://openreview.net/forum?id=EmKx9dIbAs)  
 **领域**: 可解释性  
-**关键词**: 概念解耦, 稀疏字典学习, 概念锥, 概念过滤检索, 表示可解释性
+**关键词**: 概念解耦, 稀疏字典学习, 概念锥, 概念过滤检索, 表示可解释性  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/](https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/)  
 
 ## 一句话总结
 本文提出稀疏线性概念锥（SLiCC），通过带非负与组稀疏约束的字典学习及自编码器，将预训练视觉模型（CLIP 与 DINOv2）的图像嵌入分解为多个概念专属的凸锥分量，仅用粗粒度标签即可显著提升粗细两级概念过滤检索精度，并支持潜在空间中的概念删除、跨图重组与条件生成。

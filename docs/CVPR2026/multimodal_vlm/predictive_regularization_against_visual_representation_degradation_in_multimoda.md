@@ -13,13 +13,17 @@ tags:
   - "视觉保真度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Regularization Against Visual Representation Degradation in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20808](https://arxiv.org/abs/2603.20808)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉表征退化、多模态大语言模型、预测正则化、自监督、视觉保真度
+**关键词**: 视觉表征退化、多模态大语言模型、预测正则化、自监督、视觉保真度  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/](https://papernotes.org/CVPR2026/multimodal_vlm/predictive_regularization_against_visual_representation_degradation_in_multimoda/)  
 
 ## 一句话总结
 本文系统诊断了MLLM中LLM中间层视觉表征在全局功能和patch语义结构两个层面的退化现象，揭示其本质是纯文本生成目标下的"视觉牺牲"，并提出Predictive Regularization (PRe) 通过让退化的中间层特征预测初始视觉特征来缓解退化，在多个VL基准上取得一致提升。

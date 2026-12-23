@@ -13,13 +13,17 @@ tags:
   - "实时生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PortraitDirector: A Hierarchical Disentanglement Framework for Controllable and Real-time Facial Reenactment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_PortraitDirector_A_Hierarchical_Disentanglement_Framework_for_Controllable_and_Real-time_Facial_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 人脸重演  
-**关键词**: 人脸重演, 运动解耦, 信息瓶颈, 扩散蒸馏, 实时生成
+**关键词**: 人脸重演, 运动解耦, 信息瓶颈, 扩散蒸馏, 实时生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/](https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/)  
 
 ## 一句话总结
 PortraitDirector 把人脸重演从"驱动一个纠缠的整体运动信号"重构为"分层组合任务"，用空间层/语义层/组合层把头姿、局部表情（眼/嘴）、全局情绪分别解耦再重组，并配一个基于信息瓶颈的情绪过滤模块去除局部运动里的残留情绪，最后靠扩散蒸馏 + 因果注意力 + 轻量 VAE 在单张 5090 上实现 512×512、20 FPS、800 ms 延迟的可控实时重演。

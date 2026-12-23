@@ -12,13 +12,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASAG: Toward the Frontiers of Reliable Diffusion Sampling via Adversarial Sinkhorn Attention Guidance
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07499](https://arxiv.org/abs/2511.07499)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 注意力引导, 最优传输, Sinkhorn算法, 扩散采样, 即插即用
+**关键词**: 注意力引导, 最优传输, Sinkhorn算法, 扩散采样, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/](https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/)  
 
 ## 一句话总结
 提出 ASAG（Adversarial Sinkhorn Attention Guidance），从最优传输理论角度重新解读扩散模型中的自注意力分数，通过 Sinkhorn 算法在注意力层中注入对抗性传输代价来故意降低 query-key 相似度，从而破坏误导性注意力对齐并提升条件/无条件采样质量，方法轻量、即插即用、无需重训练。

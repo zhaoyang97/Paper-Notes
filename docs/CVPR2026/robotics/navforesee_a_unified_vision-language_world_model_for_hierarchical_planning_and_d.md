@@ -13,13 +13,17 @@ tags:
   - "双时间尺度预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_NavForesee_A_Unified_Vision-Language_World_Model_for_Hierarchical_Planning_and_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身导航 / 视觉语言导航  
-**关键词**: 视觉语言导航, 世界模型, 分层规划, VLM, 双时间尺度预测
+**关键词**: 视觉语言导航, 世界模型, 分层规划, VLM, 双时间尺度预测  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/](https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/)  
 
 ## 一句话总结
 NavForesee 把"高层语言规划"和"世界模型未来预测"统一进同一个 Qwen2.5-VL-3B 里——一边把长指令拆成里程碑子目标并跟踪进度，一边在隐空间预测短期（k 步）和长期（到下个里程碑）的深度/语义特征，再用一个 MLP 把这些"想象的未来"转成连续航点动作，在 R2R-CE 上达到 66.2% SR / 78.4% OSR，只用公开数据就接近 SOTA。

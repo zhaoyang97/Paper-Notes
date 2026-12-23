@@ -13,13 +13,17 @@ tags:
   - "人体运动视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Motion Graphs
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.20218](https://arxiv.org/abs/2503.20218)  
 **代码**: 无（Adobe Research）  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 视频运动图, 视频帧插值, 运动扩散模型, 检索式视频生成, 人体运动视频
+**关键词**: 视频运动图, 视频帧插值, 运动扩散模型, 检索式视频生成, 人体运动视频  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/](https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/)  
 
 ## 一句话总结
 

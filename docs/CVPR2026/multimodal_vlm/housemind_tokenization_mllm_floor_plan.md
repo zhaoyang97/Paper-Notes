@@ -13,13 +13,17 @@ tags:
   - "层次化token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HouseMind: Tokenization Allows MLLMs to Understand, Generate and Edit Architectural Floor Plans
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.11640](https://arxiv.org/abs/2603.11640)  
 **代码**: [https://housemind.github.io/](https://housemind.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: 建筑平面图, VQ-VAE, 多模态LLM, 空间推理, 层次化token
+**关键词**: 建筑平面图, VQ-VAE, 多模态LLM, 空间推理, 层次化token  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/](https://papernotes.org/CVPR2026/multimodal_vlm/housemind_tokenization_mllm_floor_plan/)  
 
 ## 一句话总结
 提出 HouseMind，通过层次化 VQ-VAE 将建筑平面图的轮廓和房间实例分别离散化为空间 token，与文本 token 统一到同一词汇表中，使小规模 LLM（0.6B）就能在单一自回归框架下实现平面图的理解、生成和编辑三大任务，性能全面超越基于扩散模型和大规模 VLM 的方法。

@@ -13,11 +13,15 @@ tags:
   - "跨模态对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidTAG: Temporally Aligned Video to GPS Geolocalization with Denoising Sequence Prediction at a Global Scale
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kulkarni_VidTAG_Temporally_Aligned_Video_to_GPS_Geolocalization_with_Denoising_Sequence_CVPR_2026_paper.html)  
-**关键词**: 视频地理定位, 帧到GPS检索, 时序一致性, 轨迹去噪, 跨模态对比学习
+**关键词**: 视频地理定位, 帧到GPS检索, 时序一致性, 轨迹去噪, 跨模态对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/](https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/)  
 
 ## 一句话总结
 VidTAG 把"视频地理定位"重新表述成**逐帧到 GPS 坐标的检索**问题，用 CLIP+DINOv2 双编码器抽帧特征、TempGeo 做帧间时序对齐、GeoRefiner 做轨迹去噪，在全球尺度上生成时序连贯的 GPS 轨迹，1km 阈值上比 GeoCLIP 提升约 20%。

@@ -13,6 +13,9 @@ tags:
   - "CodeAct"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling LLM Agent into Small Models with Retrieval and Code Tools
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Nardien/agent-distillation](https://github.com/Nardien/agent-distillation)  
 **领域**: LLM Agent / 知识蒸馏  
 **关键词**: agent distillation, first-thought prefix, self-consistent action generation, small language model, CodeAct  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/](https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/)  
 
 ## 一句话总结
 提出 Agent Distillation 框架，将 LLM agent 的完整 reason-act-observe 交互行为（而非静态 CoT）蒸馏到 0.5B-7B 小模型中，配合 first-thought prefix 提升教师轨迹质量和 self-consistent action generation 提升推理鲁棒性，使小模型达到比其大 2-4× 的 CoT 蒸馏模型的性能。

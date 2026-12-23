@@ -13,13 +13,17 @@ tags:
   - "核检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Martingalized U-statistics-based sequential inference: a blessing of degeneracy
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.00753](https://arxiv.org/abs/2611.00753)  
 **OpenReview**: [https://openreview.net/forum?id=3AaAwSvSXV](https://openreview.net/forum?id=3AaAwSvSXV)  
 **领域**: 学习理论  
-**关键词**: 退化 U 统计量, 序贯推断, 置信序列, 鞅化, 核检验
+**关键词**: 退化 U 统计量, 序贯推断, 置信序列, 鞅化, 核检验  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/](https://papernotes.org/ICLR2027/learning_theory/martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy/)  
 
 ## 一句话总结
 本文通过对二阶退化 U 统计量做行归一化构造鞅，在调和方差时钟上建立强高斯逼近与在线方差/协方差估计，从而无需估计核特征谱即可获得渐近时间一致的标量置信序列、单侧序贯检验及多维 Mahalanobis 置信椭球。

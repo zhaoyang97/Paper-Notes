@@ -13,13 +13,17 @@ tags:
   - "scalability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional amortized inference for large-scale hierarchical Bayesian models
 
 **会议**: ICLR2026  
 **arXiv**: [2505.14429](https://arxiv.org/abs/2505.14429)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: amortized Bayesian inference, hierarchical model, compositional score matching, diffusion model, scalability
+**关键词**: amortized Bayesian inference, hierarchical model, compositional score matching, diffusion model, scalability  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/](https://papernotes.org/ICLR2026/image_generation/compositional_amortized_inference_for_large-scale_hierarchical_bayesian_models/)  
 
 ## 一句话总结
 将组合分数匹配（CSM）扩展到层次贝叶斯模型，通过新的误差衰减估计器和 mini-batch 策略解决大量数据组下的数值不稳定问题，首次实现超过 75 万参数（25 万+ 数据组）的大规模层次模型的摊销推断，并在荧光寿命成像的真实科学应用中验证有效性。

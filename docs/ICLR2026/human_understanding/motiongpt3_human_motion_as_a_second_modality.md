@@ -14,6 +14,9 @@ tags:
   - "多模态 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionGPT3: Human Motion as a Second Modality
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/OpenMotionLab/MotionGPT3  
 **领域**: 人体理解 / 动作-语言统一建模  
 **关键词**: 人体动作生成, 动作-文本理解, 连续 VAE 隐空间, 双流 Transformer, 隐空间扩散, 多模态 LLM  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/](https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/)  
 
 ## 一句话总结
 把人体动作当作"第二种模态"，用连续 VAE 隐空间替代离散 VQ token、用对称的动作分支 + 共享注意力替代单流骨干，再配一个挂在自回归 backbone 上的轻量扩散头，让一个统一模型同时做文本→动作生成和动作→文本理解，并且训练收敛快 2–4×。

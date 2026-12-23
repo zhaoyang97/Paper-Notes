@@ -13,13 +13,17 @@ tags:
   - "异常感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alert-CLIP: Abnormality-aware Latent-Enhanced Representation Tuning of CLIP for Video Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Alert-CLIP_Abnormality-aware_Latent-Enhanced_Representation_Tuning_of_CLIP_for_Video_Anomaly_CVPR_2026_paper.html)  
 **代码**: https://github.com/ClarkZhu216/Alert-CLIP_dataset （数据集 VAGTA，有）  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 视频异常检测, CLIP微调, 跨模态对齐, 难负样本, 异常感知
+**关键词**: 视频异常检测, CLIP微调, 跨模态对齐, 难负样本, 异常感知  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/](https://papernotes.org/CVPR2026/video_understanding/alert-clip_abnormality-aware_latent-enhanced_representation_tuning_of_clip_for_v/)  
 
 ## 一句话总结
 针对 CLIP 在文本空间里把"正常"和"异常"描述高度纠缠、导致视频对两类 prompt 给出几乎一样相似度的问题，本文用全局/区域/难负样本三级跨模态对比训练（配套自建的带框标注数据集 VAGTA）重塑 CLIP 的嵌入几何，让它成为异常感知更强的 backbone，在弱监督、零样本、开放词表三种 VAD 设定下都稳定超过原始 CLIP。

@@ -13,13 +13,17 @@ tags:
   - "LoCoMo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-mem: Multi-Agent Based Episodic Context Reconstruction for LLM Agent Memory
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21714](https://arxiv.org/abs/2601.21714)  
 **代码**: https://github.com/dog-last/E-mem  
 **领域**: LLM Agent  
-**关键词**: 情景记忆、上下文重构、Master-Assistant 架构、SLM 助手、LoCoMo
+**关键词**: 情景记忆、上下文重构、Master-Assistant 架构、SLM 助手、LoCoMo  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/](https://papernotes.org/ICML2026/llm_agent/e-mem_multi-agent_based_episodic_context_reconstruction_for_llm_agent_memory/)  
 
 ## 一句话总结
 E-mem 把"预处理压缩成嵌入/图"的传统记忆范式改成"保留原始上下文 + 小模型助手就地推理"的情景重构范式：master agent 只做全局规划，多个 SLM assistant 各自守着一段未压缩的原文，按多路由检索激活后再做局部推理回传证据，在 LoCoMo 上 F1 反超 SOTA 7.75 个点的同时把 token 消耗砍掉 70%。

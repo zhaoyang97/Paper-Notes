@@ -13,13 +13,17 @@ tags:
   - "模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieve and Segment: Are a Few Examples Enough to Bridge the Supervision Gap in Open-Vocabulary Segmentation?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aravanis_Retrieve_and_Segment_Are_a_Few_Examples_Enough_to_Bridge_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 分割 / 开放词表分割  
-**关键词**: 开放词表分割, 检索增强, 测试时适配, 少样本, 模态融合
+**关键词**: 开放词表分割, 检索增强, 测试时适配, 少样本, 模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/](https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/)  
 
 ## 一句话总结
 针对开放词表分割（OVS）落后于全监督模型的现状，本文用「几张带像素标注的支持图」补充文本提示，提出 RNS——一个检索增强的测试时适配器：为每张测试图临时训练一个轻量线性分类器，把检索来的视觉支持特征和文本支持特征做「学习式逐图融合」，在 A100 上不到 1 秒就把零样本到全监督的差距缩小到 11.5 mIoU。

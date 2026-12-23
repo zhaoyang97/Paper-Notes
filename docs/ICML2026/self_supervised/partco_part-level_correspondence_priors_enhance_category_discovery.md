@@ -12,13 +12,17 @@ tags:
   - "部分级对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartCo: Part-Level Correspondence Priors Enhance Category Discovery
 
 **会议**: ICML 2026  
 **arXiv**: [2509.22769](https://arxiv.org/abs/2509.22769)  
 **代码**: 待确认  
 **领域**: 自监督学习 / 开放世界视觉  
-**关键词**: 类别发现, 部分级对应, ViT 特征, 部分级对比学习
+**关键词**: 类别发现, 部分级对应, ViT 特征, 部分级对比学习  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/](https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/)  
 
 ## 一句话总结
 PartCo 通过显式利用 Vision Transformer 的补丁令牌中蕴含的**部分级特征对应关系**，引入一个**即插即用**的框架来增强广义类别发现——在 CUB / Stanford-Cars / ImageNet-100 等多个基准上将 SimGCD / SPTNet / FlipClass 等基线提升 2-10%。

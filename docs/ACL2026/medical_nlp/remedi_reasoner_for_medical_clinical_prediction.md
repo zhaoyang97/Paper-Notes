@@ -13,13 +13,17 @@ tags:
   - "困难样本再生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMedi: Reasoner for Medical Clinical Prediction
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.01474](https://arxiv.org/abs/2605.01474)  
 **代码**: 未见公开代码  
 **领域**: 医学临床预测 / EHR 建模 / 医学大语言模型  
-**关键词**: 电子健康记录、临床预测、推理微调、偏好优化、困难样本再生成
+**关键词**: 电子健康记录、临床预测、推理微调、偏好优化、困难样本再生成  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/](https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/)  
 
 ## 一句话总结
 ReMedi 将 EHR 临床预测改写成“理由-答案”生成与偏好学习问题，通过带真实结局提示的困难样本再生成、SFT 和 DPO 让医学 LLM 学会更细粒度地解释患者风险，在 MIMIC-IV 三类预测任务上相对 KARE 最高带来 19.9 个 F1 点提升。

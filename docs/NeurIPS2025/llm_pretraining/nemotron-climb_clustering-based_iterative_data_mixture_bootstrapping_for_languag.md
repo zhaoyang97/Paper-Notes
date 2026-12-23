@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-CLIMB: CLustering-based Iterative Data Mixture Bootstrapping for Language Model Pre-training
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.13161](https://arxiv.org/abs/2504.13161)  
 **代码**: [数据已公开](https://huggingface.co/nvidia/Nemotron-ClimbMix)  
 **领域**: LLM预训练  
-**关键词**: data mixture, pre-training, clustering, iterative optimization, LLM
+**关键词**: data mixture, pre-training, clustering, iterative optimization, LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/](https://papernotes.org/NeurIPS2025/llm_pretraining/nemotron-climb_clustering-based_iterative_data_mixture_bootstrapping_for_languag/)  
 
 ## 一句话总结
 

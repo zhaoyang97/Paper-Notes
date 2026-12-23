@@ -13,13 +13,17 @@ tags:
   - "语义点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/pe3r_perception-efficient_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pe3r_perception-efficient_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PE3R: Perception-Efficient 3D Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.07507](https://arxiv.org/abs/2503.07507)  
 **代码**: [https://github.com/hujiecpp/PE3R](https://github.com/hujiecpp/PE3R)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D语义重建, 开放词汇分割, 免调优, 前馈推理, 语义点云
+**关键词**: 3D语义重建, 开放词汇分割, 免调优, 前馈推理, 语义点云  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pe3r_perception-efficient_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_understanding/pe3r_perception-efficient_3d_reconstruction/)  
 
 ## 一句话总结
 PE3R 提出一个免调优的前馈式3D语义重建框架，通过像素嵌入消歧、语义点云重建和全局视图感知三个模块，从无位姿的2D图像直接生成语义3D点云，实现了9倍加速且在开放词汇分割和深度估计上达到新SOTA。

@@ -13,13 +13,17 @@ tags:
   - "方差收缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Membership Privacy Risks of Sharpness Aware Minimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2310.00488](https://arxiv.org/abs/2310.00488)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: Sharpness-Aware Minimization, 成员推断攻击, 隐私泄露, 记忆化, 方差收缩
+**关键词**: Sharpness-Aware Minimization, 成员推断攻击, 隐私泄露, 记忆化, 方差收缩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/](https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/)  
 
 ## 一句话总结
 

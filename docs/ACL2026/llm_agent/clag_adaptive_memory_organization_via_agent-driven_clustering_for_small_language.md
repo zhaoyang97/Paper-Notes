@@ -13,13 +13,17 @@ tags:
   - "两阶段检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAG: Adaptive Memory Organization via Agent-Driven Clustering for Small Language Model Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.15421](https://arxiv.org/abs/2603.15421)  
 **代码**: [https://github.com/dmis-lab/CLAG](https://github.com/dmis-lab/CLAG)  
 **领域**: 模型压缩  
-**关键词**: 小语言模型、聚类记忆、Agent记忆管理、局部进化、两阶段检索
+**关键词**: 小语言模型、聚类记忆、Agent记忆管理、局部进化、两阶段检索  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/](https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/)  
 
 ## 一句话总结
 本文提出 CLAG，一种基于聚类的 Agent 记忆框架，通过 SLM 驱动的路由将记忆组织到语义一致的聚类中，在聚类内部进行局部进化更新，并通过两阶段检索过滤噪声，在多个 QA 数据集上显著优于全局记忆池基线。

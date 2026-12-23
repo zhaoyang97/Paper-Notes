@@ -12,13 +12,17 @@ tags:
   - "恶劣天气"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24322](https://arxiv.org/abs/2603.24322)  
 **代码**: 无  
 **领域**: 语义分割 / 域适应  
-**关键词**: 无监督域适应, 语义分割, 课程学习, 强化学习, 恶劣天气
+**关键词**: 无监督域适应, 语义分割, 课程学习, 强化学习, 恶劣天气  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/](https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/)  
 
 ## 一句话总结
 

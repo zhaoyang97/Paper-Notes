@@ -13,13 +13,17 @@ tags:
   - "VQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGA: Masked Generative Autoencoder for Human Mesh Recovery
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.18839](https://arxiv.org/abs/2405.18839)  
 **代码**: [https://g-fiche.github.io/research-pages/mega/](https://g-fiche.github.io/research-pages/mega/) (项目页)  
 **领域**: 人体理解  
-**关键词**: 人体网格恢复, 遮掩生成建模, 多输出预测, 自监督预训练, VQ-VAE
+**关键词**: 人体网格恢复, 遮掩生成建模, 多输出预测, 自监督预训练, VQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/](https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/)  
 
 ## 一句话总结
 MEGA 提出了一种基于遮掩生成建模的人体网格恢复方法，通过将人体 mesh 离散化为 token 序列，在自监督预训练后进行图像条件生成，同时支持确定性单次预测和随机多输出生成模式，在两种模式下均达到 SOTA 性能。

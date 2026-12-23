@@ -13,6 +13,9 @@ tags:
   - "多任务统一生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniBioTransfer: A Unified Framework for Multiple Biometrics Transfer
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=CSvwscsOjR](https://openreview.net/forum?id=CSvwscsOjR)  
 **论文**: [Project Page](https://scy639.github.io/UniBioTransfer.github.io/)  
 **领域**: 图像生成  
-**关键词**: 深度人脸生成, 生物特征迁移, 混合专家模型, 扩散模型, 多任务统一生成
+**关键词**: 深度人脸生成, 生物特征迁移, 混合专家模型, 扩散模型, 多任务统一生成  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/](https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/)  
 
 ## 一句话总结
 本文提出首个同时覆盖换脸、动作驱动、换发与换头等多层级生物特征迁移的统一扩散框架 UniBioTransfer，通过基于替换的动态属性破坏数据构造、结构感知专家混合模块 BioMoE 与两阶段自适应秩训练，在单一模型内超越现有统一与单任务 SOTA，并能以不足 20% 数据和 10% 训练代价快速适配眼、鼻、唇及组合属性迁移。

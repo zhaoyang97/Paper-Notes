@@ -13,13 +13,17 @@ tags:
   - "最坏情况优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Game of Thought: Robust Information Seeking with Large Language Models Using Game Theory
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01708](https://arxiv.org/abs/2602.01708)  
 **代码**: 无  
 **领域**: LLM 推理 / 博弈论 / 信息搜索  
-**关键词**: 20 Questions, Nash equilibrium, EFG, subgame search, 最坏情况优化
+**关键词**: 20 Questions, Nash equilibrium, EFG, subgame search, 最坏情况优化  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/](https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/)  
 
 ## 一句话总结
 本文把 LLM 主动提问场景（20 Questions / 医疗诊断 / 故障排查）建模成两人零和扩展式博弈 (EFG)，提出 Game of Thought (GoT)：用深度有限的子博弈构造 + CFR 求 Nash 均衡来产生“随机化提问策略”，在所有数据集上把 worst-case 交互轮数显著降低，且 weighted 变体下相对 UoT 提升 15–40%。

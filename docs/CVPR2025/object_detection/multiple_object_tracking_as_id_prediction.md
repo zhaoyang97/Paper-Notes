@@ -13,13 +13,17 @@ tags:
   - "端到端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple Object Tracking as ID Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2403.16848](https://arxiv.org/abs/2403.16848)  
 **代码**: [https://github.com/MCG-NJU/MOTIP](https://github.com/MCG-NJU/MOTIP)  
 **领域**: 目标检测/多目标跟踪  
-**关键词**: 多目标跟踪, ID预测, in-context learning, DETR, 端到端
+**关键词**: 多目标跟踪, ID预测, in-context learning, DETR, 端到端  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/](https://papernotes.org/CVPR2025/object_detection/multiple_object_tracking_as_id_prediction/)  
 
 ## 一句话总结
 

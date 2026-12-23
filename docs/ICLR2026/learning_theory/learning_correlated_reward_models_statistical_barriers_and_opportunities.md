@@ -16,6 +16,9 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Correlated Reward Models: Statistical Barriers and Opportunities
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 偏好建模 / RLHF 奖励模型  
 **关键词**: Random Utility Model, 相关 probit 模型, IIA 假设, best-of-three 偏好, 可识别性, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/](https://papernotes.org/ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities/)  
 
 ## 一句话总结
 本文证明了 RLHF 里主流的成对偏好数据**根本无法**学到用户效用之间的相关性，而 best-of-three（三选一排序）数据既必要又充分，并据此给出了相关 probit 模型的首个可识别性结果和一个近最优的多项式时间估计器。

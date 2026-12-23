@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Guided One-Step Diffusion Model for Nighttime Flare Removal
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_Language-Guided_One-Step_Diffusion_Model_for_Nighttime_Flare_Removal_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 夜间炫光去除  
-**关键词**: 夜间炫光去除, 一步扩散, 视觉语言模型, 语义蒸馏, 数据合成
+**关键词**: 夜间炫光去除, 一步扩散, 视觉语言模型, 语义蒸馏, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/](https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/)  
 
 ## 一句话总结
 针对"夜间强光源造成的炫光会遮挡局部区域、现有方法缺乏被遮挡区的语义先验因而补出伪影/丢细节"的痛点，本文做了首个炫光专用视觉语言模型 Flare-VLM 输出结构化炫光描述、用它引导一步扩散在单次前向里重建严重受损区，并提出语义感知分布蒸馏（SADD）把噪声集中到炫光区、配合指令驱动的数据合成管线生成更贴近真实的训练数据，在恢复质量与下游检测上都优于现有方法。

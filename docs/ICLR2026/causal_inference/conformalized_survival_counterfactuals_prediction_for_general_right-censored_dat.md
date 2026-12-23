@@ -14,6 +14,9 @@ tags:
   - "双重稳健"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformalized Survival Counterfactuals Prediction for General Right-Censored Data
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推断 / 生存分析 / Conformal Prediction  
 **关键词**: 反事实预测, 生存分析, 右删失数据, 加权 Conformal, 下预测界 (LPB), 双重稳健  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/](https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/)  
 
 ## 一句话总结
 在「一般右删失 + 不同治疗方案」的临床场景下，本文用势结果框架 + 加权 conformal prediction 为反事实生存时间构造下预测界 (LPB)，把先前方法只能给出的 PAC 近似覆盖升级为**精确边际覆盖**，且对模型设定误差具有双重稳健性。

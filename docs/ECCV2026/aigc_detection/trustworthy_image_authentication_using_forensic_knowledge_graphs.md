@@ -13,13 +13,17 @@ tags:
   - "VLM 可解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trustworthy Image Authentication using Forensic Knowledge Graphs
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23917](https://arxiv.org/abs/2606.23917)  
 **代码**: 无  
 **领域**: AIGC检测 / 图像取证  
-**关键词**: 图像取证, 伪造检测, 取证知识图谱, 自监督指纹, VLM 可解释
+**关键词**: 图像取证, 伪造检测, 取证知识图谱, 自监督指纹, VLM 可解释  
+**网页版**: [https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/](https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/)  
 
 ## 一句话总结
 把图像取证的「找证据」和 VLM 的「说人话」拼成一套系统：先用自监督学到的取证指纹把图像切成来源一致的区域、判定每块区域的源/后处理/压缩历史，组织成一张结构化的「取证知识图谱」，再让 VLM 依图逐条给出可核验的自然语言判据，在检测、伪造类型/定位、取证解释三个维度全面超过纯取证器和纯 VLM。

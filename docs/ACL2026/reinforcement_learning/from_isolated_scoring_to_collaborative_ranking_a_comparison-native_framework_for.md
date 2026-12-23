@@ -13,6 +13,9 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Isolated Scoring to Collaborative Ranking: A Comparison-Native Framework for LLM-Based Paper Evaluation
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称已开源，但当前 cache 未给出具体 GitHub URL  
 **领域**: LLM评估 / 自动化同行评审 / 排序学习  
 **关键词**: 比较式评估, 论文排序, 论文评审LLM, Bradley-Terry, RLVR  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/](https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/)  
 
 ## 一句话总结
 这篇论文把 LLM 论文评审从“单篇打绝对分”改成“成对比较再全局排序”，用语义图采样、比较式 SFT 与可验证奖励强化训练 7B 模型，在 ICLR-2025 论文排序和录用预测上显著超过 DeepReview-14B，并能迁移到多个未见会议。

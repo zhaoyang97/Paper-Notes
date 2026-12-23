@@ -13,6 +13,9 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Ivan-Tang3D/3DGen-R1  
 **领域**: 3D生成与编辑  
 **关键词**: 文本到3D生成, 强化学习, GRPO, 奖励模型, 自回归生成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/](https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/)  
 
 ## 一句话总结
 这篇论文第一次系统地把强化学习引入文本到 3D 自回归生成，从奖励设计、RL 算法、评测基准、RL 范式四个维度逐一拆解，最终提出分层 coarse-to-fine 的 Hi-GRPO 并训练出首个 RL 增强的文本到 3D 模型 AR3D-R1，在 Toys4K 和新基准 MME-3DR 上都超过 Trellis。

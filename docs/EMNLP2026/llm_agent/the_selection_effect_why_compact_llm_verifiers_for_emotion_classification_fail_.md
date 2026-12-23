@@ -13,13 +13,17 @@ tags:
   - "分流共形预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Selection Effect: Why Compact LLM Verifiers for Emotion Classification Fail Behind Encoder Confidence Gates
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1049/)  
 **代码**: [https://github.com/tikhomirovd/selective-emotion-classification](https://github.com/tikhomirovd/selective-emotion-classification)  
 **领域**: LLM Agent  
-**关键词**: 紧凑LLM验证器, 选择效应, 选择性路由, 编码器置信度门控, 分流共形预测
+**关键词**: 紧凑LLM验证器, 选择效应, 选择性路由, 编码器置信度门控, 分流共形预测  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/](https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/)  
 
 ## 一句话总结
 针对封闭标签情感分类，本文构建了成本感知的选择性路由与多目标 Pareto 搜索框架，证明在具备领域内有监督编码器时，紧凑型 LLM 验证器因门控机制筛选出的样本天然具有标注模糊性与分布新颖性（选择效应），无法改进高质低成本 Pareto 前沿，同质 LLM 扩展甚至无力回天，而分流共形拒识与小型编码器集成才是更优方案。

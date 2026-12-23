@@ -13,13 +13,17 @@ tags:
   - "高效融合编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient RGB-D Scene Understanding via Multi-task Adaptive Learning and Cross-dimensional Feature Guidance
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.07570](https://arxiv.org/abs/2603.07570)  
 **代码**: 待确认  
 **领域**: 图像分割 / RGB-D场景理解 / 多任务学习  
-**关键词**: RGB-D 场景理解, 多任务自适应学习, 跨维度特征引导, 全景分割, 高效融合编码器
+**关键词**: RGB-D 场景理解, 多任务自适应学习, 跨维度特征引导, 全景分割, 高效融合编码器  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/](https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/)  
 
 ## 一句话总结
 提出一个高效 RGB-D 多任务场景理解网络，通过改进融合编码器利用冗余特征加速推理，引入归一化聚焦通道层 (NFCL) 和上下文特征交互层 (CFIL) 进行跨维度特征引导，并设计多任务自适应损失函数动态调整任务权重，在 NYUv2/SUN RGB-D/Cityscapes 上达到 SOTA。

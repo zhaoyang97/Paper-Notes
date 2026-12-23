@@ -13,13 +13,17 @@ tags:
   - "湿实验验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # De novo generation of functional terpene synthases using TpsGPT
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.08772](https://arxiv.org/abs/2512.08772)  
 **代码**: [https://github.com/colorfulcereal/TpsGPT](https://github.com/colorfulcereal/TpsGPT)  
 **领域**: 蛋白质设计 / 酶工程  
-**关键词**: 萜烯合酶, 蛋白质语言模型, ProtGPT2, 从头设计, 湿实验验证
+**关键词**: 萜烯合酶, 蛋白质语言模型, ProtGPT2, 从头设计, 湿实验验证  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/](https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/)  
 
 ## 一句话总结
 TpsGPT 通过在 79K 萜烯合酶（TPS）序列上微调蒸馏版 ProtGPT2 Tiny（38.9M 参数），生成 28K 候选序列，经多阶段过滤（困惑度/pLDDT/EnzymeExplorer/CLEAN/InterPro/Foldseek）筛选出 7 条进化距离远（<60% 序列相似度）但结构保守的从头 TPS 序列，湿实验验证其中 2 条具有 TPS 酶活性——以不到 $200 GPU 成本实现功能酶从头设计。

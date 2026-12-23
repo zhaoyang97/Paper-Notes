@@ -14,6 +14,9 @@ tags:
   - "长尾威胁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 对齐 / 安全对齐  
 **关键词**: 逆强化学习, 动态奖励缩放, GRPO, 安全对齐, 影子奖励模型, 长尾威胁  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/](https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/)  
 
 ## 一句话总结
 DR-IRL 用逆强化学习从「均衡的安全演示数据」训练分类别的影子奖励模型，再给 GRPO 的优势函数乘上一个由「数据难度 × 模型响应度」共同决定的动态系数，把优化火力集中到长尾、高难度的有害样本上，从而在不牺牲（甚至提升）通用能力的前提下显著增强安全对齐。

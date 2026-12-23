@@ -14,6 +14,9 @@ tags:
   - "分割改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-Attending Vision Transformer
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/sinahmr/LocAtViT/)  
 **领域**: 分割  
 **关键词**: Vision Transformer, 局部注意力, 高斯核, Patch 表示精炼, 密集预测, 分割改进  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/](https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/)  
 
 ## 一句话总结
 

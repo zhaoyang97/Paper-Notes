@@ -13,11 +13,15 @@ tags:
   - "对话基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoPrUS: Consistency Preserving Utterance Synthesis Towards More Realistic Benchmark
 
 **会议**: ACL 2025  
 **领域**: LLM评测  
-**关键词**: 对话合成、一致性保持、基准构建、数据增强、对话基准测试
+**关键词**: 对话合成、一致性保持、基准构建、数据增强、对话基准测试  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/](https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/)  
 
 ## 一句话总结
 本文提出 CoPrUS 框架，一种面向对话基准构建的一致性保持话语合成方法，通过在生成对话数据时显式维护人设、知识和对话历史的一致性约束，生成比现有方法更真实的对话基准数据。

@@ -13,13 +13,17 @@ tags:
   - "动态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Structured Memory for Dynamic Multi-modal In-Context Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.11853](https://arxiv.org/abs/2606.11853)  
 **代码**: 待确认  
 **领域**: 多模态VLM / KV Cache 压缩 / 多模态上下文学习  
-**关键词**: 多模态ICL, KV cache压缩, 任务向量, token合并, 动态检索
+**关键词**: 多模态ICL, KV cache压缩, 任务向量, token合并, 动态检索  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/](https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/)  
 
 ## 一句话总结
 针对多模态多示例上下文学习里 KV cache 爆炸的问题，TASM 提出一个免训练框架：用"任务向量"而非样本特定注意力来打分（去样本偏差），用二部图匹配做语义感知的 token 合并而非硬剪枝（保住视觉拓扑），再用 JS 散度触发的分层动态检索（让被压掉的细节在需要时还能召回），在压掉最多 80% 显存的同时把性能拉到接近全上下文。

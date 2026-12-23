@@ -13,6 +13,9 @@ tags:
   - "代价体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA3D: Event-Augmented 3D Diffusion for Generalizable Novel View Synthesis
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 事件相机, 新视角合成, 视频扩散, 可泛化, 代价体  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/](https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/)  
 
 ## 一句话总结
 EA3D 把事件相机的连续几何线索和稀疏 RGB 帧的外观线索，融合成视角相关的 3D 特征，再用一个 3D 感知的视频扩散模型（改造自 CogVideoX）解码成时序一致的新视角视频，从而在快速相机运动、大基线、跨场景设定下实现**无需逐场景优化**的可泛化新视角合成。

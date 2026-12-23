@@ -13,13 +13,17 @@ tags:
   - "CoT监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoKR: Towards Knowledge- and Reasoning-Intensive Video Understanding
 
 **会议**: ICML 2026  
 **arXiv**: [2606.05259](https://arxiv.org/abs/2606.05259)  
 **代码**: 待确认（论文声明开源语料与基准）  
 **领域**: 多模态VLM / 视频推理  
-**关键词**: 视频理解, 知识密集推理, 后训练语料, 技能导向QA合成, CoT监督
+**关键词**: 视频理解, 知识密集推理, 后训练语料, 技能导向QA合成, CoT监督  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/](https://papernotes.org/ICML2026/vlm_reasoning/videokr_towards_knowledge-_and_reasoning-intensive_video_understanding/)  
 
 ## 一句话总结
 VideoKR 是首个面向「知识与推理密集型视频理解」的大规模后训练语料——它新采集 14.5 万条 CC 许可的专业领域长视频、合成 31.5 万条带 CoT 推理链的 QA，靠「人在回路 + 技能导向」的合成管线保证难度/多样性/可靠性，并配套构建去掉「单帧可答」捷径的 VideoKR-Eval 基准；在标准 SFT→GRPO 流程下，仅靠数据设计就让 7/8B 模型在知识密集视频推理上超过此前后训练方法。

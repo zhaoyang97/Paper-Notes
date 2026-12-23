@@ -13,13 +13,17 @@ tags:
   - "数据稀缺归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FailureAtlas: Mapping the Failure Landscape of T2I Models via Active Exploration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_FailureAtlas_Mapping_the_Failure_Landscape_of_T2I_Models_via_Active_CVPR_2026_paper.html)  
 **代码**: https://github.com/curelab/FailureAtlas  
 **领域**: 文生图评测 / 扩散模型  
-**关键词**: 文生图评测、错误切片发现、主动探索、树搜索、数据稀缺归因
+**关键词**: 文生图评测、错误切片发现、主动探索、树搜索、数据稀缺归因  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/](https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/)  
 
 ## 一句话总结
 不再用固定 prompt 集被动给 T2I 模型打分，而是把"找错"形式化为在 entity×attribute 组合空间上的结构化树搜索，靠规则剪枝 + 学习型优先级两招把天文数字级搜索压到可行，自动挖出 SD1.5 上 24.7 万个此前未知的"最小失败切片"，并首次大规模佐证这些失败与训练数据稀缺相关。

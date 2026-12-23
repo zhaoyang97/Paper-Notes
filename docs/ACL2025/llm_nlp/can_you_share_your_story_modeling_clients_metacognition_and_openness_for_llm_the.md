@@ -13,13 +13,17 @@ tags:
   - "认知行为治疗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Share Your Story? Modeling Clients' Metacognition and Openness for LLM Therapist Evaluation
 
 **会议**: ACL 2025 Findings  
 **arXiv**: [2507.19643](https://arxiv.org/abs/2507.19643)  
 **代码**: 无  
 **领域**: NLP应用 / LLM评估  
-**关键词**: LLM心理治疗师评估、客户模拟器、元认知、开放性、认知行为治疗
+**关键词**: LLM心理治疗师评估、客户模拟器、元认知、开放性、认知行为治疗  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/](https://papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/)  
 
 ## 一句话总结
 

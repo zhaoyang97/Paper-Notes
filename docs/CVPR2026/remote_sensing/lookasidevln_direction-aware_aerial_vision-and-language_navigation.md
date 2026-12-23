@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookasideVLN: Direction-Aware Aerial Vision-and-Language Navigation
 
 **会议**: CVPR2026  
 **arXiv**: [2604.17190](https://arxiv.org/abs/2604.17190)  
 **代码**: 待确认  
 **领域**: 遥感 / 空中视觉语言导航（Aerial VLN）  
-**关键词**: Aerial VLN、方向线索、自我中心图、MLLM 导航、零样本
+**关键词**: Aerial VLN、方向线索、自我中心图、MLLM 导航、零样本  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/](https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/)  
 
 ## 一句话总结
 针对无人机空中视觉语言导航中"地标描述歧义大、全局场景图维护昂贵"的问题，LookasideVLN 提出"侧看（lookaside）"范式：用指令里天然带的方向线索（左转/右转/上升）构建一张轻量的自我中心地标图，把候选路径翻译成"类指令"文本交给 MLLM 做语义对齐，从而在零样本、单层前瞻下就超过需要全局序列前瞻的 SOTA（CityNavAgent）。

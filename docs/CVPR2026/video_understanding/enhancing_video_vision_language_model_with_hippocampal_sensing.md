@@ -13,13 +13,17 @@ tags:
   - "对比强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Video Vision Language Model with Hippocampal Sensing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Enhancing_Video_Vision_Language_Model_with_Hippocampal_Sensing_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 视频VLM, 跨模态预测, 音视频联合推理, 海马体感知, 对比强化学习
+**关键词**: 视频VLM, 跨模态预测, 音视频联合推理, 海马体感知, 对比强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/](https://papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/)  
 
 ## 一句话总结
 本文模仿海马体的跨模态联想机制，让视频 VLM 先用「跨模态时序预测」（看视频补音频、听音频补视频）做 SFT，再用一种带「负样本感知奖励」的对比 RL（VANAO）逼模型真正联合音视频推理，使 7B/8B 小模型在多个视频 VQA 上逼平 GPT-4o、Gemini-1.5-Pro。

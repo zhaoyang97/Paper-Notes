@@ -13,13 +13,17 @@ tags:
   - "热序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Real-world Infrared Image Super-Resolution: A Unified Autoregressive Framework and Benchmark Dataset
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.04745](https://arxiv.org/abs/2603.04745)  
 **代码**: [https://github.com/JZD151/Real-IISR](https://github.com/JZD151/Real-IISR)  
 **领域**: 图像修复 / 红外超分辨率  
-**关键词**: 红外图像超分辨率, 视觉自回归, 热结构引导, 条件自适应码本, 热序一致性
+**关键词**: 红外图像超分辨率, 视觉自回归, 热结构引导, 条件自适应码本, 热序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/](https://papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/)  
 
 ## 一句话总结
 

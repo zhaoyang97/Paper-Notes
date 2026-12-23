@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Precipitation Nowcasting with Rectified Flow Transformers
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.31204](https://arxiv.org/abs/2605.31204)  
 **代码**: https://github.com/CompVis/weather-rf (有)  
 **领域**: 时序预测 / 扩散模型 / 气象临近预报  
-**关键词**: 降水临近预报, 整流流, 概率压缩, 不确定性量化, 时空 Transformer
+**关键词**: 降水临近预报, 整流流, 概率压缩, 不确定性量化, 时空 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/](https://papernotes.org/CVPR2026/time_series/probabilistic_precipitation_nowcasting_with_rectified_flow_transformers/)  
 
 ## 一句话总结
 本文提出 FREUD——一个用整流流（rectified flow）Transformer 充当"压缩第一阶段"的框架：帧级编码器独立编码每帧、联合视频解码器一次性重建所有帧，把确定性解码换成概率式解码，从而在压缩阶段就能量化不确定性；配合潜空间整流流临近预报模型，在 SEVIR 降水临近预报基准上取得 SOTA 的 CRPS（0.0190）和 SSIM。

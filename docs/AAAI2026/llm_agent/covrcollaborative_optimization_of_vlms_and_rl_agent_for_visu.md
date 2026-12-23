@@ -13,6 +13,9 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COVR: Collaborative Optimization of VLMs and RL Agent for Visual-Based Control
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（截至 2026-03）  
 **领域**: 多模态VLM / Agent / 强化学习  
 **关键词**: VLM-RL协同优化, 视觉强化学习, 知识蒸馏, 动态数据筛选, 自动驾驶  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/](https://papernotes.org/AAAI2026/llm_agent/covrcollaborative_optimization_of_vlms_and_rl_agent_for_visu/)  
 
 ## 一句话总结
 

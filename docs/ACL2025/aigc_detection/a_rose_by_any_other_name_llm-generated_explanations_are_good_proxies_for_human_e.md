@@ -13,13 +13,17 @@ tags:
   - "标注分歧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Rose by Any Other Name: LLM-Generated Explanations Are Good Proxies for Human Explanations to Collect Label Distributions on NLI
 
 **会议**: ACL 2025  
 **arXiv**: [2412.13942](https://arxiv.org/abs/2412.13942)  
 **代码**: [https://github.com/mainlp/MJD-Estimator](https://github.com/mainlp/MJD-Estimator)  
 **领域**: 标注分歧 / 人工判断分布  
-**关键词**: 人工判断分布, NLI, LLM解释生成, 标签变异, 标注分歧
+**关键词**: 人工判断分布, NLI, LLM解释生成, 标签变异, 标注分歧  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/](https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "毫米波电路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21923](https://arxiv.org/abs/2505.21923)  
 **代码**: [https://github.com/AsalMehradfar/FALCON](https://github.com/AsalMehradfar/FALCON)  
 **领域**: 图学习  
-**关键词**: 模拟电路设计, 图神经网络, 逆向设计, 版图感知优化, 毫米波电路
+**关键词**: 模拟电路设计, 图神经网络, 逆向设计, 版图感知优化, 毫米波电路  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/](https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/)  
 
 ## 一句话总结
 FALCON 提出端到端的模拟/RF 电路自动化设计框架，通过 MLP 拓扑选择 + 边中心 GNN 性能预测 + 可微版图约束梯度推理三阶段流水线，在 100 万级 Cadence 仿真数据集上实现 >99% 拓扑选择准确率、<10% 性能预测误差，单实例推理不到 1 秒。

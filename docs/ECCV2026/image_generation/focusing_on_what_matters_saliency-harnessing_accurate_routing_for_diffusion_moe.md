@@ -13,6 +13,9 @@ tags:
   - "视觉生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focusing on What Matters: Saliency-Harnessing Accurate Routing for Diffusion MoE
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型  
 **关键词**: Mixture-of-Experts, 扩散模型, 显著性感知路由, 后训练, 视觉生成  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/](https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/)  
 
 ## 一句话总结
 SharpMoE 提出一种即插即用的后训练框架，利用前一步去噪预测的干净潜变量 x̂₀ 替代噪声潜变量作为路由器输入，解决扩散 MoE 中"噪声路由"导致显著性 token 识别失败的核心问题，并辅以轨迹路由损失全局对齐累积计算分配，仅需 100K 步后训练即可显著提升多种已收敛预训练扩散 MoE 模型的生成质量。

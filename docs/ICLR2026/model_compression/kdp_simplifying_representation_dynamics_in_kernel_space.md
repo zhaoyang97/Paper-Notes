@@ -13,6 +13,9 @@ tags:
   - "LLM Compression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KDP: Simplifying Representation Dynamics in Kernel Space
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / LLM 层剪枝  
 **关键词**: Layer Pruning, Kernel Method, Random Fourier Features, Slow Manifold, LLM Compression  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/](https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/)  
 
 ## 一句话总结
 把 LLM 的前向传播看成离散动力系统，发现相邻层进入"慢流形"后表征高度相似，于是把表征投影到核空间——非线性的层间变换在那里近似变成线性，再用一个简单网络学逆变换，从而把整块连续 Transformer 层折叠掉，无需全模型微调即可剪掉约 25% 参数。

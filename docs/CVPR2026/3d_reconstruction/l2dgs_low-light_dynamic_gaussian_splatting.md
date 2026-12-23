@@ -13,13 +13,17 @@ tags:
   - "光照-反射率分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $L^{2}DGS$: Low-Light Dynamic Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_L2DGS_Low-Light_Dynamic_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://github.com/akumar005/L2DGS  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯泼溅, 低光重建, 动态场景, 自监督, 光照-反射率分解
+**关键词**: 4D高斯泼溅, 低光重建, 动态场景, 自监督, 光照-反射率分解  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/)  
 
 ## 一句话总结
 L2DGS 是首个直接从低光视频自监督重建"明亮动态场景"的 4D 高斯泼溅框架，把每个高斯的颜色拆成"随视角和时间变的光照 × 场景本征反射率"，用 OCD-Net 建模运动引起的时变光照、再用 BAFs+BAFE-Net 把明亮场景前向退化成低光来实现自监督，在合成与真实低光动态数据上大幅超越现有方法。

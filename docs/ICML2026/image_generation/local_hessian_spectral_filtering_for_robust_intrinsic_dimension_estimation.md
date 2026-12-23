@@ -13,13 +13,17 @@ tags:
   - "记忆化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Hessian Spectral Filtering for Robust Intrinsic Dimension Estimation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01221](https://arxiv.org/abs/2605.01221)  
 **代码**: 无  
 **领域**: 扩散模型 / 流形学习 / 内禀维度估计  
-**关键词**: 局部内禀维度, Hessian 谱滤波, 扩散模型, Stochastic Lanczos Quadrature, 记忆化检测
+**关键词**: 局部内禀维度, Hessian 谱滤波, 扩散模型, Stochastic Lanczos Quadrature, 记忆化检测  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/](https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/)  
 
 ## 一句话总结
 本文提出 LHSD，把 score 模型的对数密度 Hessian 做一个 Hill 型谱滤波只保留近零特征值来数切空间维数，再用 Stochastic Lanczos Quadrature 把 $\mathcal{O}(D^3)$ 的代价压到 $\mathcal{O}(D)$，从而在 3072 维图像空间稳定估计局部内禀维度，并用于诊断扩散模型的训练样本记忆化。

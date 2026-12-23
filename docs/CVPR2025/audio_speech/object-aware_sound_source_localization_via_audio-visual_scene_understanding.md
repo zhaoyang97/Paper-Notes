@@ -12,13 +12,17 @@ tags:
   - "Wasserstein 区域分离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-aware Sound Source Localization via Audio-Visual Scene Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.18557](https://arxiv.org/abs/2506.18557)  
 **代码**: [https://github.com/VisualAIKHU/OA-SSL](https://github.com/VisualAIKHU/OA-SSL)  
 **领域**: 音频视觉学习 / 声源定位 / 多模态对比  
-**关键词**: 声源定位、MLLM 监督、Object-aware contrastive、Wasserstein 区域分离
+**关键词**: 声源定位、MLLM 监督、Object-aware contrastive、Wasserstein 区域分离  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/](https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/)  
 
 ## 一句话总结
 本文提出 OA-SSL：在训练阶段用 MLLM 为每张图生成"K 个发声物 + 1 个静音物"的细粒度描述作为额外监督锚点，再用 OCA (object-aware contrastive alignment) 和 ORI (object region isolation) 两个损失，让模型即使在画面里有多把吉他、只有一把在弹的复杂场景下也能只定位真正在发声的物体。

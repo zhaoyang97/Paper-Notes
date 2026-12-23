@@ -13,13 +13,17 @@ tags:
   - "SVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Fair Null-Space Projections for Continuous Attributes to Kernel Methods
 
 **会议**: ICML 2026  
 **arXiv**: [2511.03304](https://arxiv.org/abs/2511.03304)  
 **代码**: https://github.com/Felix-St/FairKernelDecomposition (有)  
 **领域**: 安全  
-**关键词**: 连续公平性、零空间投影、核方法、经验特征空间、SVR
+**关键词**: 连续公平性、零空间投影、核方法、经验特征空间、SVR  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/](https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/)  
 
 ## 一句话总结
 本文把 Ravfogel 等人为线性模型设计的「迭代零空间投影 (INLP)」公平化方法搬到核方法上：通过在经验特征空间 (empirical feature space) 推导一个直接作用在核矩阵 $\mathbf{K}$ 上的闭式变换 $\mathbf{T}$，使得变换后的 $\mathbf{K}_{(m)}$ 仍是半正定核，但已被剥离了对连续受保护属性的预测信息，从而把任意基于核的算法（KRR、SVR）一键改造为「连续公平」版本，在 Crimes / ACSIncome / ACSTravelTime 上取得有竞争力或更优的 fairness–accuracy 帕累托。

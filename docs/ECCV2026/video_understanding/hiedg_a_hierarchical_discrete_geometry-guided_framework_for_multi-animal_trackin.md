@@ -13,13 +13,17 @@ tags:
   - "身份关联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HieDG: A Hierarchical Discrete Geometry-Guided Framework for Multi-Animal Tracking
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00494](https://arxiv.org/abs/2607.00494)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 多动物追踪, 离散几何表示, 残差向量量化, 查询式多目标追踪, 身份关联
+**关键词**: 多动物追踪, 离散几何表示, 残差向量量化, 查询式多目标追踪, 身份关联  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/](https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/)  
 
 ## 一句话总结
 HieDG 将多动物追踪中不稳定的连续几何信号（位置、尺度、速度）通过两级残差码本离散化为结构化 token，再与视觉特征融合注入 query-based 追踪器，在 AnimalTrack / BFT / BuckTales 三个动物追踪基准上取得 SOTA 关联性能（HOTA、AssA、IDF1 显著提升），并在 DanceTrack / SportsMOT 上验证了泛化性。

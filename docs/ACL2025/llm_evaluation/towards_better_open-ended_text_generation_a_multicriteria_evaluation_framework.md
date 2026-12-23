@@ -13,13 +13,17 @@ tags:
   - "text quality metric"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Open-Ended Text Generation: A Multicriteria Evaluation Framework
 
 **会议**: ACL 2025 (workshop GEM²)  
 **arXiv**: [2410.18653](https://arxiv.org/abs/2410.18653)  
 **代码**: [GitHub](https://github.com/YecanLee/2BeOETG)  
 **领域**: LLM评测  
-**关键词**: open-ended text generation, multicriteria evaluation, decoding strategies, Bradley-Terry model, text quality metric
+**关键词**: open-ended text generation, multicriteria evaluation, decoding strategies, Bradley-Terry model, text quality metric  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/](https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/)  
 
 ## 一句话总结
 针对开放式文本生成中多指标（coherence/diversity/perplexity）之间的权衡问题，提出三种互补的多准则评估方法——Extended Bradley-Terry 模型（序数排名）、Union-Free Generic Depth（允许不可比性的偏序）和 Q*Text（基数评估综合指标），在6个 LLM × 59种解码策略 × 180万+生成文本上验证，发现中等超参配置普遍优于极端配置，小模型+合理解码策略可匹敌大模型。

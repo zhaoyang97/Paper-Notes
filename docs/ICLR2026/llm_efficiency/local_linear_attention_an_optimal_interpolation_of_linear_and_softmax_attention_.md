@@ -14,6 +14,9 @@ tags:
   - "关联记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention for Test-Time Regression
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 高效注意力 / 序列建模架构  
 **关键词**: 局部线性注意力, 测试时回归, 非参统计, 偏差-方差权衡, FlashLLA, 关联记忆  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/](https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/)  
 
 ## 一句话总结
 把注意力看成"测试时回归求解器"，作者用统计学里的**局部线性回归**升级 Softmax 注意力，得到既能像线性注意力那样随上下文增长不断逼近、又比 Softmax 更强的 Local Linear Attention（LLA），并配套设计了硬件高效的 FlashLLA 分块算法把朴素实现的二次内存压回线性。

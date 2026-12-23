@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/img-diff_contrastive_data_synthesis_for_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/img-diff_contrastive_data_synthesis_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Img-Diff: Contrastive Data Synthesis for Multimodal Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.04594](https://arxiv.org/abs/2408.04594)  
 **代码**: [https://github.com/modelscope/data-juicer/tree/ImgDiff](https://github.com/modelscope/data-juicer/tree/ImgDiff)  
 **领域**: 多模态VLM  
-**关键词**: 对比数据合成、图像差异描述、多模态大语言模型、细粒度视觉理解、数据增强
+**关键词**: 对比数据合成、图像差异描述、多模态大语言模型、细粒度视觉理解、数据增强  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/img-diff_contrastive_data_synthesis_for_multimodal_large_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/img-diff_contrastive_data_synthesis_for_multimodal_large_language_models/)  
 
 ## 一句话总结
 提出一种受对比学习启发的数据合成方法，自动生成包含细微物体差异的相似图像对及其差异描述，用于微调MLLM后在MMVP上超越GPT-4V和Gemini达12个点，并在8个通用MLLM基准上平均提升3.06%。

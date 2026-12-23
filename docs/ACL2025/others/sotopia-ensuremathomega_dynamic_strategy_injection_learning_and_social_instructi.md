@@ -12,13 +12,17 @@ tags:
   - "谈判理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOTOPIA-Ω: Dynamic Strategy Injection Learning and Social Instruction Following Evaluation for Social Agents
 
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2502.15538](https://arxiv.org/abs/2502.15538)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 社交智能体、策略注入、社交指令跟随、对话数据构建、谈判理论
+**关键词**: 社交智能体、策略注入、社交指令跟随、对话数据构建、谈判理论  
+**网页版**: [https://papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/](https://papernotes.org/ACL2025/others/sotopia-ensuremathomega_dynamic_strategy_injection_learning_and_social_instructi/)  
 
 ## 一句话总结
 

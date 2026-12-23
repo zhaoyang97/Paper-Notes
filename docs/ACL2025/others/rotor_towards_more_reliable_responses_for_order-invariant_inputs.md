@@ -12,13 +12,17 @@ tags:
   - "选择路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoToR: Towards More Reliable Responses for Order-Invariant Inputs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.08662](https://arxiv.org/abs/2502.08662)  
 **代码**: 有 ([https://github.com/soyoung97/RoToR](https://github.com/soyoung97/RoToR))  
 **领域**: 其他  
-**关键词**: 位置偏差, 顺序不变性, 位置编码, 因果语言模型, 选择路由
+**关键词**: 位置偏差, 顺序不变性, 位置编码, 因果语言模型, 选择路由  
+**网页版**: [https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/](https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/)  
 
 ## 一句话总结
 

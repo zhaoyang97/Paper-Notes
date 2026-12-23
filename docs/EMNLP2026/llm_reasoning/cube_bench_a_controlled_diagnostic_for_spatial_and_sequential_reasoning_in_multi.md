@@ -13,6 +13,9 @@ tags:
   - "错误自恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cube Bench: A Controlled Diagnostic for Spatial and Sequential Reasoning in Multimodal Large Language Models
 
 **会议**: EMNLP 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1259/)  
 **代码**: [https://github.com/dana-23/cube-bench](https://github.com/dana-23/cube-bench)  
 **领域**: LLM推理  
-**关键词**: 多模态大语言模型, 空间序列推理, 魔方基准, 因果预测, 错误自恢复
+**关键词**: 多模态大语言模型, 空间序列推理, 魔方基准, 因果预测, 错误自恢复  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/)  
 
 ## 一句话总结
 本文提出基于三阶魔方的受控闭环诊断基准 Cube Bench，解耦感知、因果预测、动作执行、反思与错误恢复五阶段，揭示当前多模态大模型在单步感知与多步恢复之间存在严重断裂（所有模型单步错误恢复率均为 0%）。

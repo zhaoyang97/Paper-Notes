@@ -14,6 +14,9 @@ tags:
   - "LSTM 编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LD-EnSF: Synergizing Latent Dynamics with Ensemble Score Filters for Fast Data Assimilation with Sparse Observations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/pengpeng-xiao/ld-ensf](https://github.com/pengpeng-xiao/ld-ensf)  
 **领域**: 数据同化 / 科学计算 / 基于分数的滤波  
 **关键词**: 数据同化, Ensemble Score Filter, 潜空间动力学, LDNet, 稀疏观测, LSTM 编码器  
+**网页版**: [https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/](https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/)  
 
 ## 一句话总结
 LD-EnSF 用可学习的潜动力学网络（LDNet）替代昂贵的全空间数值前向模拟，把基于分数的集合滤波（EnSF）完全搬进一个极低维潜空间，并用历史感知的 LSTM 编码器对齐稀疏不规则观测，从而在保持高精度的同时把数据同化加速数个量级。

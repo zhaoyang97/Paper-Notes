@@ -13,6 +13,9 @@ tags:
   - "零推理开销"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Prototype Learning for Semantic Segmentation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 语义分割 / 层级语义 / 原型对比学习  
 **关键词**: 层级原型, 对比学习, 粗到细, 训练期增强, 零推理开销  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/](https://papernotes.org/ICLR2026/segmentation/hierarchical_prototype_learning_for_semantic_segmentation/)  
 
 ## 一句话总结
 HiPoSeg 在分割模型输出端挂一套「高层 + 低层」类别原型记忆库，用层级对比学习与跨层 margin 对齐把表示空间按「先认整体再分部件」的人类视觉方式组织起来，纯训练期插件、推理零开销，四个基准平均涨 +3.07%p mIoU。

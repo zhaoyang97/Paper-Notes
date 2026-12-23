@@ -13,13 +13,17 @@ tags:
   - "Jacobian 影响力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Quantifying Long-Range Interactions in Graph Machine Learning: A Large Graph Dataset and a Measurement
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fylMiUmg39](https://openreview.net/forum?id=fylMiUmg39)  
 **代码**: https://github.com/LeonResearch/City-Networks (有)  
 **领域**: 图机器学习 / 图神经网络 / 数据集与基准  
-**关键词**: 长程依赖、图神经网络、图 Transformer、过平滑、Jacobian 影响力
+**关键词**: 长程依赖、图神经网络、图 Transformer、过平滑、Jacobian 影响力  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/](https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/)  
 
 ## 一句话总结
 本文用四座真实城市的道路网络构建了一个百万级节点、直径上百的大图转导式数据集 City-Networks，并用「局部偏心率」标注出天然需要远距离信息的节点分类任务；在此基础上提出一个基于 Jacobian 的「逐跳影响力」度量，可以直接量化任意 GNN/GT 究竟用到了多远的邻居信息，从而把过去靠「全局注意力 vs 局部聚合」性能差来间接论证长程依赖的做法，换成可测、可比、有理论支撑的方案。

@@ -13,13 +13,17 @@ tags:
   - "长程规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Schrödinger Eigenfunction Method for Long-Horizon Stochastic Optimal Control
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lcEw5NcSij](https://openreview.net/forum?id=lcEw5NcSij)  
 **代码**: 待确认  
 **领域**: 优化 / 随机最优控制 / 谱方法  
-**关键词**: 随机最优控制, HJB 方程, 薛定谔算子, 特征函数学习, 长程规划
+**关键词**: 随机最优控制, HJB 方程, 薛定谔算子, 特征函数学习, 长程规划  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/](https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/)  
 
 ## 一句话总结
 对于「无控漂移是某势函数梯度」这一类随机最优控制（SOC）问题，本文证明其线性化后的 HJB 算子与一个谱纯离散的薛定谔算子酉等价，于是长程最优控制可由该算子的**最大特征函数**直接给出（修正项随时间跨度指数衰减）；据此给出对称 LQR 的闭式解，并提出去掉「隐式重加权」偏差的相对特征函数损失，把长程 SOC 的内存/时间复杂度从 $O(Td)$ 降到 $O(d)$，控制精度提升约一个数量级。

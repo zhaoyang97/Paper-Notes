@@ -13,13 +13,17 @@ tags:
   - "参考无关评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXPERT: An Explainable Image Captioning Evaluation Metric with Structured Explanations
 
 **会议**: ACL 2025  
 **arXiv**: [2506.24016](https://arxiv.org/abs/2506.24016)  
 **代码**: [有](https://github.com/hjkim811/EXPERT)  
 **领域**: 可解释性  
-**关键词**: 图像描述评估, 可解释评估指标, 结构化解释, VLM微调, 参考无关评估
+**关键词**: 图像描述评估, 可解释评估指标, 结构化解释, VLM微调, 参考无关评估  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/](https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/)  
 
 ## 一句话总结
 

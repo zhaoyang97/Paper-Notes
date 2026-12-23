@@ -13,6 +13,9 @@ tags:
   - "reasoning dataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAT-1M: A Large Reasoning Dataset for Multimodal Agent Tuning
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/VIS-MPU-Agent/MMAT-1M](https://github.com/VIS-MPU-Agent/MMAT-1M)  
 **领域**: 多模态VLM / Agent  
 **关键词**: multimodal agent tuning, chain-of-thought, reflection, tool usage, reasoning dataset  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/](https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/)  
 
 ## 一句话总结
 提出首个百万规模的多模态agent调优数据集MMAT-1M，通过四阶段数据引擎（基础数据→推理轨迹生成→反思纠错→格式整合）为MLLM注入CoT推理、工具调用和反思能力，在InternVL2.5-8B上平均提升2.7%，RAG任务上提升8.8%。

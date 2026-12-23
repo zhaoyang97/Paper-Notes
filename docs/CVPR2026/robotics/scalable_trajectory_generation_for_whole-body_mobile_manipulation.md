@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Trajectory Generation for Whole-Body Mobile Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_Scalable_Trajectory_Generation_for_Whole-Body_Mobile_Manipulation_CVPR_2026_paper.html)  
 **代码**: https://automoma.pages.dev/ （项目页）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 全身移动操作、轨迹生成、GPU 加速运动规划、增强运动学表示、模仿学习
+**关键词**: 全身移动操作、轨迹生成、GPU 加速运动规划、增强运动学表示、模仿学习  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/](https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/)  
 
 ## 一句话总结
 AutoMoMa 把移动底盘、机械臂和被操作物体统一成单条"增强运动学链（AKR）"，再把轨迹优化和碰撞检测整体搬到 GPU 上批量并行，从而以每 GPU·小时 5000 条的速度（比 CPU 基线快约 80 倍）自动合成 50 万条物理可行的全身协调轨迹，证明此前阻碍全身移动操作策略学习的根本瓶颈是数据规模而非算法。

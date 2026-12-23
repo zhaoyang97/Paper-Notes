@@ -14,13 +14,17 @@ tags:
   - "零阶优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth over Fidelity in Fixed-Budget Noisy Evolution Strategies
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06555](https://arxiv.org/abs/2606.06555)  
 **代码**: https://github.com/sichen-wang/Depth-over-Fidelity_ICML2026  
 **领域**: 黑盒优化 / 演化策略  
-**关键词**: 演化策略, 噪声优化, 固定预算, CMA-ES, Rao–Blackwell, 零阶优化
+**关键词**: 演化策略, 噪声优化, 固定预算, CMA-ES, Rao–Blackwell, 零阶优化  
+**网页版**: [https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/](https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/)  
 
 ## 一句话总结
 在评估次数被严格限死（fixed budget）的噪声黑盒优化里，与其花预算反复测量去"洗干净"代际内排序（fidelity），不如把这些预算省下来多做几代分布更新（depth）；论文用 **PEM（概率精英隶属度）** 把硬排序权重换成"对排序不确定性求期望"的软权重，并用 **残差自助（RB-PEM）** 以接近零的额外开销估计它，在高错排、预算受限的场景上稳定跑赢"先去噪再排序"的主流做法。

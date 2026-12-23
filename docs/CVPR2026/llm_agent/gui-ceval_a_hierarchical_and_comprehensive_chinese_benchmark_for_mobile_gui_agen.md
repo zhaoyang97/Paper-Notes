@@ -13,13 +13,17 @@ tags:
   - "手机交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-CEval: A Hierarchical and Comprehensive Chinese Benchmark for Mobile GUI Agents
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.15039](https://arxiv.org/abs/2603.15039)  
 **代码**: 待公开  
 **领域**: LLM Agent  
-**关键词**: GUI Agent, 中文移动端基准, 多模态评估, 分层诊断, 手机交互
+**关键词**: GUI Agent, 中文移动端基准, 多模态评估, 分层诊断, 手机交互  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/](https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/)  
 
 ## 一句话总结
 提出 GUI-CEval，首个面向中文移动端 GUI Agent 的综合评测基准，覆盖 201 个主流中文 App、4 种设备类型，采用"基础能力+应用能力"两层结构从感知、规划、反思、执行、评估五个维度进行细粒度诊断，在 20 个代表性模型上的实验揭示当前模型在反思和自我评估方面仍有明显短板。

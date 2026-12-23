@@ -13,6 +13,9 @@ tags:
   - "残差量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualToken: Towards Unifying Visual Understanding and Generation with Dual Visual Vocabularies
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页见论文（Project page available）  
 **领域**: 多模态 / 统一视觉理解与生成  
 **关键词**: 统一视觉 Tokenizer, 双视觉码本, 自回归多模态, SigLIP, 残差量化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/](https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/)  
 
 ## 一句话总结
 DualToken 把"理解要语义、生成要像素"这对天然冲突的目标，沿 ViT 的浅层/深层结构解耦开来——浅层学重建得到像素码本、深层学语义得到语义码本，在单一 tokenizer 里同时拿到 0.25 rFID 和 82.0% 零样本精度，并让一个纯自回归 MLLM 同时把图看懂和画好。

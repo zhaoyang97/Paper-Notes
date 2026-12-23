@@ -13,13 +13,17 @@ tags:
   - "动作理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing without Pixels: Perception from Camera Trajectories
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.21681](https://arxiv.org/abs/2511.21681)  
 **代码**: [https://sites.google.com/view/seeing-without-pixels](https://sites.google.com/view/seeing-without-pixels)  
 **领域**: 人体理解 / 多模态学习  
-**关键词**: 相机轨迹、对比学习、视频感知、模态融合、动作理解
+**关键词**: 相机轨迹、对比学习、视频感知、模态融合、动作理解  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/](https://papernotes.org/CVPR2026/human_understanding/seeing_without_pixels_perception_from_camera_trajectories/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "石油天然气行业"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multimodal Benchmark for Framing of Oil & Gas Advertising and Potential Greenwashing Detection
 
 **会议**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2510.21679](https://arxiv.org/abs/2510.21679)  
 **代码**: [GitHub](https://github.com/climate-nlp/multimodal-oil-gas-benchmark) / [HuggingFace](https://huggingface.co/datasets/climate-nlp/multimodal-oil-gas-benchmark)  
 **领域**: 多模态VLM / 社会计算  
-**关键词**: 洗绿检测, 框架分析, 视频广告, 视觉语言模型, 石油天然气行业
+**关键词**: 洗绿检测, 框架分析, 视频广告, 视觉语言模型, 石油天然气行业  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/](https://papernotes.org/NeurIPS2025/multimodal_vlm/a_multimodal_benchmark_for_framing_of_oil_gas_advertising_an/)  
 
 ## 一句话总结
 

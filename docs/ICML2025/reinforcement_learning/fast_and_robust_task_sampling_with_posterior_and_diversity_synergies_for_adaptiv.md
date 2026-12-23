@@ -13,13 +13,17 @@ tags:
   - "无穷臂老虎机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Robust: Task Sampling with Posterior and Diversity Synergies for Adaptive Decision-Makers in Randomized Environments
 
 **会议**: ICML2025  
 **arXiv**: [2504.19139](https://arxiv.org/abs/2504.19139)  
 **代码**: [项目页面](https://thu-rllab.github.io/PDTS_project_page)  
 **领域**: 元学习 / 强化学习 (Meta-RL, Domain Randomization)  
-**关键词**: 鲁棒主动任务采样 (RATS), 后验采样, 多样性正则化, CVaR, 无穷臂老虎机
+**关键词**: 鲁棒主动任务采样 (RATS), 后验采样, 多样性正则化, CVaR, 无穷臂老虎机  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/](https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/)  
 
 ## 一句话总结
 提出 PDTS（Posterior and Diversity Synergized Task Sampling），将鲁棒主动任务采样建模为无穷臂老虎机问题，通过后验采样替代 UCB 并引入多样性正则化，以极简实现在 Domain Randomization 和 Meta-RL 中达到接近最坏情况的鲁棒适应性能。

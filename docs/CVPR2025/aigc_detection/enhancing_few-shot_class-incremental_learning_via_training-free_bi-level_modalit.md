@@ -14,12 +14,16 @@ tags:
   - "视觉原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Few-Shot Class-Incremental Learning via Training-Free Bi-Level Modality Calibration
 
 **会议**: CVPR 2025  
 **代码**: [https://github.com/yychen016/BiMC](https://github.com/yychen016/BiMC)  
 **领域**: 小样本增量学习 / 视觉语言模型  
-**关键词**: FSCIL, 双层模态校准, CLIP, 无训练, LLM描述, 视觉原型
+**关键词**: FSCIL, 双层模态校准, CLIP, 无训练, LLM描述, 视觉原型  
+**网页版**: [https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/](https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/)  
 
 ## 一句话总结
 提出 BiMC（Bi-level Modality Calibration）框架，基于冻结 CLIP 模型，通过模态内校准（结合 LLM 生成的细粒度类别描述与视觉原型）和模态间校准（融合预训练语言知识与任务特定视觉先验），在无需任何参数训练的情况下实现 FSCIL SOTA，在 CIFAR-100 上超越最优对比方法 4.25%。

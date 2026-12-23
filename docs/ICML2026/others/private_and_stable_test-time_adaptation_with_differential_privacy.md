@@ -12,6 +12,9 @@ tags:
   - "ImageNet-C"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private and Stable Test-Time Adaptation with Differential Privacy
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 暂无  
 **领域**: AI安全 / 差分隐私 / 测试时自适应  
 **关键词**: Test-Time Adaptation, Differential Privacy, DP-SGD, Per-Sample Clipping, ImageNet-C  
+**网页版**: [https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/](https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/)  
 
 ## 一句话总结
 本文首次指出测试时自适应 (TTA) 会让模型参数泄露测试数据隐私，并把 Tent / EATA / SAR / DeYO / COME 五种主流 TTA 方法系统改造为带 per-sample 梯度裁剪 + 高斯噪声的 DP 版本，在 ImageNet-C 上既给出可证明的 $(\epsilon,\delta)$-DP 保证，又意外发现"裁剪本身"就能让 TTA 精度提升 $0.1\%$–$4.1\%$。

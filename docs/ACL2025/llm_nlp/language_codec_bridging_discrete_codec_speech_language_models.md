@@ -13,12 +13,16 @@ tags:
   - "傅里叶变换解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Codec: Bridging Discrete Codec Representations and Speech Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2402.12208](https://arxiv.org/abs/2402.12208)  
 **领域**: LLM/NLP  
-**关键词**: 离散音频编解码器, 残差向量量化, 语音语言模型, 掩码通道机制, 傅里叶变换解码器
+**关键词**: 离散音频编解码器, 残差向量量化, 语音语言模型, 掩码通道机制, 傅里叶变换解码器  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/](https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/)  
 
 ## 一句话总结
 

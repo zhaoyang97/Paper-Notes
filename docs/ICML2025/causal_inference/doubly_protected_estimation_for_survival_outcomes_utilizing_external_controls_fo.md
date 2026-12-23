@@ -13,13 +13,17 @@ tags:
   - "选择性借用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Protected Estimation for Survival Outcomes Utilizing External Controls for Randomized Clinical Trials
 
 **会议**: ICML 2025  
 **arXiv**: [2410.18409](https://arxiv.org/abs/2410.18409)  
 **代码**: 待公开（论文提及接受后开源）  
 **领域**: 生物统计 / 临床试验  
-**关键词**: 外部对照、生存分析、双重稳健估计、限制平均生存时间、选择性借用
+**关键词**: 外部对照、生存分析、双重稳健估计、限制平均生存时间、选择性借用  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/](https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/)  
 
 ## 一句话总结
 

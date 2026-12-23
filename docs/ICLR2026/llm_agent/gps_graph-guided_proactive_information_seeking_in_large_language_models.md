@@ -14,6 +14,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPS: Graph-guided Proactive Information Seeking in Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/lrq111/GPS](https://github.com/lrq111/GPS)  
 **领域**: LLM Agent / 主动澄清 / RAG  
 **关键词**: 主动信息获取, 澄清问题, 条件推理 DAG, RAG, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/](https://papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/)  
 
 ## 一句话总结
 GPS 把检索文档里隐含的"if-then 规则"显式建模成一张逻辑完备的有向无环图（DAG），再用动态遍历剪枝按需提问，并用混合奖励的强化学习（GRPO）训 Reasoner LLM 生成高质量 DAG，从而让 LLM 在面对信息不全的用户提问时既问得准又问得少。

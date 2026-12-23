@@ -13,13 +13,17 @@ tags:
   - "modality conflict"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanisms of Prompt-Induced Hallucination in Vision–Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2601.05201](https://arxiv.org/abs/2601.05201)  
 **代码**: https://github.com/michalg04/prompt-induced_hallucinations.git  
 **领域**: 幻觉检测  
-**关键词**: prompt-induced hallucination, attention head knockout, mean ablation, object counting, modality conflict
+**关键词**: prompt-induced hallucination, attention head knockout, mean ablation, object counting, modality conflict  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/](https://papernotes.org/ACL2026/hallucination/mechanisms_of_prompt-induced_hallucination_in_vision-language_models/)  
 
 ## 一句话总结
 在受控的目标计数任务里把"模型听 prompt 不看图"的幻觉行为定位到 LLaVA-OneVision / Qwen-VL / Janus-Pro **早期层** (主要是 L0-1) 的 3-10 个 attention head，对它们做 mean ablation 不需要任何再训练就让 prompt-following 从 42–64% 掉到 <11%，把真实计数恢复率推到 70–78%，并能 zero-shot 迁移到颜色识别任务 (PIH 抑制 40–95%)。

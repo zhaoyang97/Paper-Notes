@@ -13,13 +13,17 @@ tags:
   - "无损加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseD: Sparse Attention for Diffusion Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dwbrZtYP04](https://openreview.net/forum?id=dwbrZtYP04)  
 **代码**: https://github.com/INV-WZQ/SparseD  
 **领域**: LLM效率 / 扩散语言模型 / 稀疏注意力  
-**关键词**: 扩散语言模型, 稀疏注意力, 推理加速, 长上下文, 无损加速
+**关键词**: 扩散语言模型, 稀疏注意力, 推理加速, 长上下文, 无损加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/sparsed_sparse_attention_for_diffusion_language_models/)  
 
 ## 一句话总结
 针对扩散语言模型（DLM）双向注意力随上下文长度二次膨胀、推理慢的问题，SparseD 通过"早期步用全注意力 + 一次性预计算 head-specific 稀疏模式并跨步复用 + prefill/generation 孤立选择"三招，在 64k 上下文、1024 步去噪下相对 FlashAttention 最高获得 1.50× 无损加速。

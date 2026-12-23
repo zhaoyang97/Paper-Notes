@@ -13,13 +13,17 @@ tags:
   - "机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELEMENTAL: Interactive Learning from Demonstrations and Vision-Language Models for Reward Design in Robotics
 
 **会议**: ICML 2025  
 **arXiv**: [2411.18825](https://arxiv.org/abs/2411.18825)  
 **代码**: 无  
 **领域**: Multimodal / VLM  
-**关键词**: 奖励设计, VLM, 逆强化学习, 从演示学习, 机器人
+**关键词**: 奖励设计, VLM, 逆强化学习, 从演示学习, 机器人  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/](https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/)  
 
 ## 一句话总结
 ELEMENTAL 将视觉语言模型 (VLM) 与逆强化学习 (IRL) 融合，通过 VLM 提取特征函数 + IRL 优化权重 + 自我反思迭代改进，在 IsaacGym 9 个任务上比 EUREKA 提升 42.3%。

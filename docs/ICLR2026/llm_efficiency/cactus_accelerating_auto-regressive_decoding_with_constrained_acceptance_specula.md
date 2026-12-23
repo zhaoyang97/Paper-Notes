@@ -14,6 +14,9 @@ tags:
   - "大模型推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/MANGA-UOFA/Cactus](https://github.com/MANGA-UOFA/Cactus)  
 **领域**: LLM 推理加速 / 投机采样  
 **关键词**: 投机采样, 约束优化, KL 散度, 接受率, 无损解码, 大模型推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/](https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/)  
 
 ## 一句话总结
 本文把投机采样重新刻画成"在受控散度约束下最大化接受率"的约束优化问题，并由此提出 Cactus——只需读取候选 token 一个概率值、给它加一个由 $q$ 和散度预算 $\delta$ 决定的"奖励"，在保证与验证器分布偏差可控的前提下显著提高接受率与吞吐。

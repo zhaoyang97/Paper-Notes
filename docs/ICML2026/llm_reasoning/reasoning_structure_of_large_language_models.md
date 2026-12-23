@@ -13,13 +13,17 @@ tags:
   - "过程评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Structure of Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.03883](https://arxiv.org/abs/2606.03883)  
 **代码**: https://github.com/ETH-DISCO/llm-reasoning-efficiency  
 **领域**: LLM推理  
-**关键词**: 推理图、结构熵、效率指标、逻辑谜题、过程评估
+**关键词**: 推理图、结构熵、效率指标、逻辑谜题、过程评估  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/](https://papernotes.org/ICML2026/llm_reasoning/reasoning_structure_of_large_language_models/)  
 
 ## 一句话总结
 本文把大型推理模型（LRM）的自由文本思维链转成"原子声明 + 演绎依赖"的可验证 DAG，并基于吸收马尔可夫链的结构熵定义一个推理流效率指标 $\eta$，证明在准确率和 token 数都饱和或重叠的区间，$\eta$ 仍能分辨"专注推理"与"发散探索"两种行为，从而成为诊断 LRM 失败模式的细粒度工具。

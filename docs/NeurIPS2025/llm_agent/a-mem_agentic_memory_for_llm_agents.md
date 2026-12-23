@@ -12,13 +12,17 @@ tags:
   - "知识管理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A-MEM: Agentic Memory for LLM Agents
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12110](https://arxiv.org/abs/2502.12110)  
 **代码**: [https://github.com/WujiangXu/AgenticMemory](https://github.com/WujiangXu/AgenticMemory)  
 **领域**: LLM Agent / 记忆系统  
-**关键词**: Agentic Memory, Zettelkasten, 长期记忆, LLM Agent, 知识管理
+**关键词**: Agentic Memory, Zettelkasten, 长期记忆, LLM Agent, 知识管理  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/](https://papernotes.org/NeurIPS2025/llm_agent/a-mem_agentic_memory_for_llm_agents/)  
 
 ## 一句话总结
 提出 A-Mem，一种受 Zettelkasten 启发的 LLM Agent 智能记忆系统，每条记忆自动生成结构化笔记（关键词/标签/上下文描述），动态建立记忆间链接，并在新记忆加入时触发旧记忆的演化更新，在 LoCoMo 长对话 QA 上显著超越 MemGPT 等基线。

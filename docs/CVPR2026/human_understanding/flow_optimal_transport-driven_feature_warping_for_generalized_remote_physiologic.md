@@ -13,13 +13,17 @@ tags:
   - "时序特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLOW: Optimal Transport-Driven Feature Warping for Generalized Remote Physiological Measurement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLOW_Optimal_Transport-Driven_Feature_Warping_for_Generalized_Remote_Physiological_Measurement_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 远程生理测量(rPPG) / 域泛化  
-**关键词**: rPPG, 域泛化, 最优传输, 原型对齐, 时序特征
+**关键词**: rPPG, 域泛化, 最优传输, 原型对齐, 时序特征  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/](https://papernotes.org/CVPR2026/human_understanding/flow_optimal_transport-driven_feature_warping_for_generalized_remote_physiologic/)  
 
 ## 一句话总结
 FLOW 把端到端 rPPG 模型跨域时的"分布漂移"看成一个特征级最优传输（OT）问题——先用轻量时序细化模块（TRM）把不同域的时序特征统一去噪，再用基于可学习原型库的跨时序最优传输（PCOT）做软对齐，配两条正则项，在四个 rPPG 基准上以即插即用、骨干无关的方式刷到跨域 SOTA。

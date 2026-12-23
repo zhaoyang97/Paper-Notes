@@ -13,13 +13,17 @@ tags:
   - "结构运动恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21761](https://arxiv.org/abs/2503.21761)  
 **代码**: [https://davidyao99.github.io/uni4d](https://davidyao99.github.io/uni4d)  
 **领域**: 4D场景理解 / 3D视觉  
-**关键词**: 4D建模, 视觉基础模型, 动态场景重建, 相机位姿估计, 结构运动恢复
+**关键词**: 4D建模, 视觉基础模型, 动态场景重建, 相机位姿估计, 结构运动恢复  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/](https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/)  
 
 ## 一句话总结
 

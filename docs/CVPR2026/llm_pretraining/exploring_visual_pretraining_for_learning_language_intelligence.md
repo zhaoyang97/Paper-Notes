@@ -13,6 +13,9 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Visual Pretraining for Learning Language Intelligence
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督表示学习 / 多模态预训练  
 **关键词**: 视觉预训练, 掩码自回归, LLM, 文档图像, 数学推理  
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/](https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/)  
 
 ## 一句话总结
 这篇论文提出 MAPLE：不把 PDF 抽成文本喂给 LLM，而是直接拿文档**页面图像**做掩码自回归预训练，让 LLM 通过"为遮挡区域生成隐式假设"来学语言智能，在四个数学推理基准上相对纯文本预训练平均提升至多 40.2%。

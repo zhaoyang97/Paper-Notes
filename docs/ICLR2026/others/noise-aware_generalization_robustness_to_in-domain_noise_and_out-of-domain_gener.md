@@ -12,13 +12,17 @@ tags:
   - "DL4ND"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Aware Generalization: Robustness to In-Domain Noise and Out-of-Domain Generalization
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.02996](https://arxiv.org/abs/2504.02996)  
 **代码**: [GitHub](https://github.com/SunnySiqi/Noise-Aware-Generalization)  
 **领域**: 鲁棒学习 / 域泛化  
-**关键词**: Noise-Aware Generalization, Domain Generalization, Learning with Noisy Labels, Cross-Domain Noise Detection, DL4ND
+**关键词**: Noise-Aware Generalization, Domain Generalization, Learning with Noisy Labels, Cross-Domain Noise Detection, DL4ND  
+**网页版**: [https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/](https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/)  
 
 ## 一句话总结
 

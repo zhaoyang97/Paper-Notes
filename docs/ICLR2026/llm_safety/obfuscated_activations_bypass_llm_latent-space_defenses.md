@@ -13,13 +13,17 @@ tags:
   - "OOD 检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obfuscated Activations Bypass LLM Latent-Space Defenses
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ktGmDGoWnB](https://openreview.net/forum?id=ktGmDGoWnB)  
 **代码**: https://github.com/LukeBailey181/obfuscated-activations  
 **领域**: AI 安全 / 对抗攻击 / 可解释性  
-**关键词**: 潜空间监控, 激活探针, 越狱攻击, 混淆激活, OOD 检测
+**关键词**: 潜空间监控, 激活探针, 越狱攻击, 混淆激活, OOD 检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/](https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/)  
 
 ## 一句话总结
 这篇论文提出"混淆攻击"——在越狱/SQL 等行为目标之外再加一项"骗过潜空间监控"的损失，联合优化对抗后缀，结果能把各类激活探针（线性/MLP/OOD）的召回率从 100% 压到 0% 而越狱成功率仍达 90%，证明白盒潜空间监控对最坏情况攻击并不鲁棒，但同时发现了一个"混淆税"：在写正确 SQL 这类复杂任务上躲探针会拉低模型本身的性能。

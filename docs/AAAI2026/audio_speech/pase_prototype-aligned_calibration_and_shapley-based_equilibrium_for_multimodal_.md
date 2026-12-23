@@ -14,13 +14,17 @@ tags:
   - "gradient modulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaSE: Prototype-aligned Calibration and Shapley-based Equilibrium for Multimodal Sentiment Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.17585](https://arxiv.org/abs/2511.17585)  
 **代码**: 待确认  
 **领域**: 音频语音  
-**关键词**: multimodal sentiment analysis, modality competition, prototype alignment, Shapley value, optimal transport, gradient modulation
+**关键词**: multimodal sentiment analysis, modality competition, prototype alignment, Shapley value, optimal transport, gradient modulation  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/](https://papernotes.org/AAAI2026/audio_speech/pase_prototype-aligned_calibration_and_shapley-based_equilibrium_for_multimodal_/)  
 
 ## 一句话总结
 

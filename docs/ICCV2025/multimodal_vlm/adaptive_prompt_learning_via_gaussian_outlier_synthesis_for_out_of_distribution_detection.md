@@ -13,12 +13,16 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out_of_distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out_of_distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Prompt Learning via Gaussian Outlier Synthesis for Out-of-distribution Detection
 
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: OOD detection, prompt learning, Gaussian outlier synthesis, vision-language model, contrastive learning
+**关键词**: OOD detection, prompt learning, Gaussian outlier synthesis, vision-language model, contrastive learning  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out_of_distribution_detection/](https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out_of_distribution_detection/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "SAM2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMaMa: Mask-Guided Video Matting via Generative Prior
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lim_VideoMaMa_Mask-Guided_Video_Matting_via_Generative_Prior_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/VideoMaMa （项目页）  
 **领域**: 视频抠图 / 分割  
-**关键词**: 视频抠图, alpha matte, 视频扩散先验, 伪标注, SAM2
+**关键词**: 视频抠图, alpha matte, 视频扩散先验, 伪标注, SAM2  
+**网页版**: [https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/](https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/)  
 
 ## 一句话总结
 VideoMaMa 用预训练视频扩散模型（SVD）把粗糙的二值分割掩码"翻译"成像素级精确的 alpha matte，仅靠合成数据训练却能零样本泛化到真实视频，并借此把 SA-V 的分割标注自动转成 5 万多段真实视频的抠图数据集 MA-V，反过来把普通 SAM2 微调成更鲁棒的抠图模型 SAM2-Matte。

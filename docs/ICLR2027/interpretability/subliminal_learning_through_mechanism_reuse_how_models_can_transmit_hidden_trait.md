@@ -13,13 +13,17 @@ tags:
   - "动态权重嫁接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.00831](https://arxiv.org/abs/2606.00831)  
 **OpenReview**: [https://openreview.net/forum?id=9ZuIeQQvE1](https://openreview.net/forum?id=9ZuIeQQvE1)  
 **领域**: 可解释性  
-**关键词**: 潜意识学习, 机制复用, 机械可解释性, 激活修补, 动态权重嫁接
+**关键词**: 潜意识学习, 机制复用, 机械可解释性, 激活修补, 动态权重嫁接  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/](https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/)  
 
 ## 一句话总结
 本文通过激活修补、注意力写入低维子空间投影与动态权重嫁接，将大语言模型中的潜意识学习定位到“共享上下文触发的早期 FFN 注入 → 跨任务共享注意力草稿本 → SwiGLU 门控读出”通路，并在无容量受限的单层 Transformer 玩具模型中证明跨任务机制复用足以产生潜意识迁移。

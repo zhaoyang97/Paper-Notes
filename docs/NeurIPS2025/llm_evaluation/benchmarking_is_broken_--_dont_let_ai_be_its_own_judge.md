@@ -13,13 +13,17 @@ tags:
   - "声誉系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking is Broken — Don't Let AI be its Own Judge
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07575](https://arxiv.org/abs/2510.07575)  
 **代码**: [https://peerbench.ai](https://peerbench.ai)  
 **领域**: AI 安全 / 评估方法论  
-**关键词**: 基准评估, 数据污染, PeerBench, 同行评审, 声誉系统
+**关键词**: 基准评估, 数据污染, PeerBench, 同行评审, 声誉系统  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/)  
 
 ## 一句话总结
 系统性批评当前 AI 基准评估的根本缺陷——数据污染（MMLU 45%+ 重叠）、选择性报告、缺乏监考——并提出 PeerBench 方案：借鉴高考/GRE 的监考范式，用滚动更新的保密题库 + 同行评审质量控制 + 声誉加权评分 + 加密承诺机制构建下一代 AI 评估基础设施。

@@ -13,13 +13,17 @@ tags:
   - "自进化采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Effective Tool-Integrated Reasoning via Self-Evolved Preference Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mNeitRAdWV](https://openreview.net/forum?id=mNeitRAdWV)  
 **代码**: https://github.com/RUC-NLPIR/Tool-Light  
 **领域**: LLM推理  
-**关键词**: 工具集成推理, 信息熵, 偏好学习, DPO, 自进化采样
+**关键词**: 工具集成推理, 信息熵, 偏好学习, DPO, 自进化采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/](https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/)  
 
 ## 一句话总结
 提出 Tool-Light 框架，从信息熵视角分析工具集成推理（TIR）的低效根源，用「熵引导采样 + 两阶段自进化 DPO」让模型学会"该调工具时调、不该调时不调"，在 10 个数学与知识密集型任务上同时提升了工具调用的准确性与效率。

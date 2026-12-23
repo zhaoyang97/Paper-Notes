@@ -13,13 +13,17 @@ tags:
   - "单步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Diffusion Planners in Offline RL via Reward-Aware Consistency Trajectory Distillation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hRuTBS07C7](https://openreview.net/forum?id=hRuTBS07C7)  
 **代码**: 待确认（论文承诺录用后开源）  
 **领域**: 强化学习 / 扩散模型 / 一致性蒸馏  
-**关键词**: 离线强化学习, 扩散规划器, 一致性轨迹蒸馏, 奖励引导, 单步采样
+**关键词**: 离线强化学习, 扩散规划器, 一致性轨迹蒸馏, 奖励引导, 单步采样  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/](https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/)  
 
 ## 一句话总结
 RACTD 把奖励优化目标直接塞进一致性轨迹蒸馏过程，用一个预训练的扩散教师规划器 + 一个独立训练的无噪声奖励模型，蒸馏出一个**单步采样**的学生规划器；它在 D4RL 上比之前 SOTA 平均高 9.7%，同时推理比扩散教师快多达 142 倍。

@@ -13,13 +13,17 @@ tags:
   - "双模态修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Repairing Unsafe Channels in Vision-Language Models via Causal Discovery and Dual-Modal Safety Subspace Projection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27240](https://arxiv.org/abs/2603.27240)  
 **代码**: 无  
 **领域**: Multimodal / VLM  
-**关键词**: VLM安全, 因果中介分析, 安全子空间投影, 对抗攻击防御, 双模态修复
+**关键词**: VLM安全, 因果中介分析, 安全子空间投影, 对抗攻击防御, 双模态修复  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/](https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/)  
 
 ## 一句话总结
 提出 CARE 框架，先用因果中介分析精确定位 VLM 中与不安全行为因果相关的神经元和层（诊断），再通过广义特征分解构建双模态安全子空间并在推理时投影激活值（修复），将攻击成功率降至 10% 以下且几乎不损失通用能力。

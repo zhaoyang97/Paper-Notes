@@ -12,13 +12,17 @@ tags:
   - "发型注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Head Swapping in Real-World Scenarios
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.00861](https://arxiv.org/abs/2503.00861)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 头部替换, 零样本, 扩散模型, 自动掩码生成, 发型注入
+**关键词**: 头部替换, 零样本, 扩散模型, 自动掩码生成, 发型注入  
+**网页版**: [https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/](https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/)  
 
 ## 一句话总结
 

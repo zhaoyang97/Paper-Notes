@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.09426](https://arxiv.org/abs/2504.09426)  
 **代码**: [https://github.com/shawnking98/BabyVLM](https://github.com/shawnking98/BabyVLM) (项目主页: shawnking98.github.io/BabyVLM)  
 **领域**: 多模态VLM  
-**关键词**: 数据高效预训练, 婴儿学习启发, 视觉语言模型, 发展心理学, 合成数据
+**关键词**: 数据高效预训练, 婴儿学习启发, 视觉语言模型, 发展心理学, 合成数据  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/](https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/)  
 
 ## 一句话总结
 受人类婴儿高效学习能力的启发，提出BabyVLM框架，包括合成训练数据集（将通用数据转化为儿童导向的格式）和多个发展对齐的评估基准，实现了紧凑VLM在有限数据下的高效预训练，性能优于仅用SAYCam或通用数据训练的模型。

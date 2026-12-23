@@ -13,13 +13,17 @@ tags:
   - "LLM推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HORIZON: A Benchmark for in-the-wild User Behaviour Modeling
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17259](https://arxiv.org/abs/2604.17259)  
 **代码**: [https://github.com/microsoft/horizon-benchmark](https://github.com/microsoft/horizon-benchmark)  
 **领域**: 推荐系统 / 用户行为建模  
-**关键词**: 序列推荐, 跨领域用户建模, 长期行为预测, 时序泛化, LLM推荐
+**关键词**: 序列推荐, 跨领域用户建模, 长期行为预测, 时序泛化, LLM推荐  
+**网页版**: [https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/](https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/)  
 
 ## 一句话总结
 

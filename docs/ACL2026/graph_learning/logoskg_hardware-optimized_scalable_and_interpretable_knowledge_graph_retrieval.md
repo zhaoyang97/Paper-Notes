@@ -13,13 +13,17 @@ tags:
   - "KG-LLM交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogosKG: Hardware-Optimized Scalable and Interpretable Knowledge Graph Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18913](https://arxiv.org/abs/2604.18913)  
 **代码**: [GitHub](https://github.com/LARK-NLP-Lab/LogosKG)  
 **领域**: 图学习/知识图谱  
-**关键词**: 知识图谱检索, 硬件对齐优化, 多跳遍历, 稀疏矩阵运算, KG-LLM交互
+**关键词**: 知识图谱检索, 硬件对齐优化, 多跳遍历, 稀疏矩阵运算, KG-LLM交互  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/](https://papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/)  
 
 ## 一句话总结
 

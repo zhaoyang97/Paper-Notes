@@ -13,13 +13,17 @@ tags:
   - "端侧学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Study of Training Dynamics for Memory-Constrained Fine-Tuning (TraDy)
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BhfIg0tuti](https://openreview.net/forum?id=BhfIg0tuti)  
 **代码**: 论文提供匿名仓库（含 training_metrics 与复现脚本）  
 **领域**: 模型压缩 / 内存高效训练 / 端侧学习  
-**关键词**: 内存受限微调, 梯度剪枝, 动态通道选择, 重尾梯度, 端侧学习
+**关键词**: 内存受限微调, 梯度剪枝, 动态通道选择, 重尾梯度, 端侧学习  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/](https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/)  
 
 ## 一句话总结
 针对端侧设备内存极度受限、无法做完整反向传播的问题，本文先用三条关于微调训练动态的观察（梯度重尾、层重要性由架构决定、通道重要性由任务决定）把"该更新哪里"拆成离线选层 + 在线动态选通道两步，提出 TraDy——在架构预选出的高重要层内、每个 epoch 重新随机采样输入通道来更新，在严格内存预算下逼近全梯度，做到最高 99% 激活稀疏、95% 权重导数稀疏、97% 反向 FLOPs 削减，且精度反超确定性 oracle。

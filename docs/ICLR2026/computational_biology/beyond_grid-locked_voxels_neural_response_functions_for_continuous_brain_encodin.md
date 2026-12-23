@@ -13,13 +13,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Grid-Locked Voxels: Neural Response Functions for Continuous Brain Encoding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wBKXuuLZbc](https://openreview.net/forum?id=wBKXuuLZbc)  
 **代码**: https://github.com/haomiao8/NRF  
 **领域**: 计算神经科学 / 脑编码 / 隐式神经表示  
-**关键词**: fMRI 编码模型, 隐式神经表示, MNI 解剖坐标, 跨被试迁移, 数据高效
+**关键词**: fMRI 编码模型, 隐式神经表示, MNI 解剖坐标, 跨被试迁移, 数据高效  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/](https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/)  
 
 ## 一句话总结
 本文提出 NRF（Neural Response Function），把 fMRI 视觉编码从"对每个被试的离散体素向量做回归"改成"在标准 MNI 解剖空间上学一个连续隐式函数 $\Phi(M,x)$"，输入图像 $M$ 和坐标 $x=(x,y,z)$ 直接预测该位置的脑响应，从而利用体素的局部平滑性和跨被试解剖对齐，做到在只有几百张图的低数据场景下也明显超过传统编码模型，并支持把一个被试上预训练的模型微调迁移到新被试。

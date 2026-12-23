@@ -13,13 +13,17 @@ tags:
   - "模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are General-Purpose Vision Models All We Need for 2D Medical Image Segmentation?
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13044](https://arxiv.org/abs/2603.13044)  
 **代码**: [GitHub](https://github.com/VanessaBorst/GPVision4MIS/)  
 **领域**: 医学图像  
-**关键词**: 医学图像分割, 通用视觉模型, 跨数据集基准评测, 可解释性分析, 模型选择
+**关键词**: 医学图像分割, 通用视觉模型, 跨数据集基准评测, 可解释性分析, 模型选择  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/](https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/)  
 
 ## 一句话总结
 

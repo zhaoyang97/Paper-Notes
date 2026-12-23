@@ -13,13 +13,17 @@ tags:
   - "概率流回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-op: Correspondence-based Novel Object Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17731](https://arxiv.org/abs/2503.17731)  
 **代码**: 有（推断，NAVER LABS）  
 **领域**: 人体理解  
-**关键词**: 6DoF位姿估计, 新物体泛化, 对应关系匹配, 混合表示, 概率流回归
+**关键词**: 6DoF位姿估计, 新物体泛化, 对应关系匹配, 混合表示, 概率流回归  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/)  
 
 ## 一句话总结
 本文提出 Co-op，一个基于对应关系的新物体6DoF位姿估计框架，在粗估计阶段用混合表示（patch级分类+偏移回归）仅42个模板即可快速准确估计初始位姿，在精细化阶段用概率流回归+可微PnP端到端优化，在BOP Challenge七个核心数据集上大幅超越现有方法。

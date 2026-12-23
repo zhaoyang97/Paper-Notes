@@ -13,6 +13,9 @@ tags:
   - "KL divergence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Gradient Flow Approach to Solving Inverse Problems with Latent Diffusion Models
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 逆问题 / 贝叶斯推断  
 **关键词**: latent diffusion model, Wasserstein gradient flow, inverse problem, posterior sampling, KL divergence  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/](https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/)  
 
 ## 一句话总结
 提出 DWGF（Diffusion-regularized Wasserstein Gradient Flow），将隐空间扩散模型的后验采样问题严格形式化为 KL 散度在 Wasserstein-2 空间上的正则化梯度流，推导出隐空间中的 ODE 系统用于求解图像逆问题，在 FFHQ-512 上的修复和超分辨率任务中 PSNR 大幅超越基线。

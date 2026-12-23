@@ -13,6 +13,9 @@ tags:
   - "auxiliary classifier"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Words: Augmenting Discriminative Richness via Diffusions in Unsupervised Prompt Learning
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Hairui Ren, Fan Tang, He Zhao, et al.
 **机构**: Jilin University, Chinese Academy of Sciences (CAS), CSIRO
 **领域**: 多模态VLM  
-**关键词**: VLM, unsupervised prompt learning, diffusion model, pseudo-label, auxiliary classifier
+**关键词**: VLM, unsupervised prompt learning, diffusion model, pseudo-label, auxiliary classifier  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/](https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/)  
 
 ## 一句话总结
 提出AiR（Augmenting discriminative Richness）方法，利用LoRA微调的Stable Diffusion生成合成图像构建辅助分类器，与文本分类器互补融合，将无监督prompt learning中的文本-图像匹配扩展为图像-图像匹配，显著提升细粒度/遥感等困难数据集上的分类准确率。

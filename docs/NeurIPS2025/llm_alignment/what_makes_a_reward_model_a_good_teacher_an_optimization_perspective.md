@@ -13,13 +13,17 @@ tags:
   - "策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Reward Model a Good Teacher? An Optimization Perspective
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.15477](https://arxiv.org/abs/2503.15477)  
 **代码**: [github](https://github.com/princeton-pli/what-makes-good-rm)  
 **领域**: LLM 对齐 / RLHF  
-**关键词**: 奖励模型, RLHF, 奖励方差, 优化景观, 策略梯度
+**关键词**: 奖励模型, RLHF, 奖励方差, 优化景观, 策略梯度  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/](https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/)  
 
 ## 一句话总结
 从优化理论角度证明：奖励模型的准确率（accuracy）不足以衡量其作为 RLHF "教师"的质量——即使完美准确的奖励模型，如果诱导的奖励方差（reward variance）过低，也会导致 RLHF 目标函数景观平坦，使 policy gradient 优化极慢；不同的语言模型需要不同的奖励模型。

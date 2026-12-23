@@ -13,13 +13,17 @@ tags:
   - "条件分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Representation Condition Improves Equivariant Molecule Generation
 
 **会议**: ICML 2025 (Spotlight)  
 **arXiv**: [2410.03655](https://arxiv.org/abs/2410.03655)  
 **代码**: [https://github.com/GraphPKU/GeoRCG](https://github.com/GraphPKU/GeoRCG)  
 **领域**: 计算生物  
-**关键词**: 分子生成, 等变扩散, 几何表示条件, 两阶段生成, 条件分子生成
+**关键词**: 分子生成, 等变扩散, 几何表示条件, 两阶段生成, 条件分子生成  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/](https://papernotes.org/ICML2025/computational_biology/geometric_representation_condition_improves_equivariant_molecule_generation/)  
 
 ## 一句话总结
 GeoRCG 提出两阶段分子生成框架——先生成低维的几何表示(informative representation)，再以此为条件生成完整分子，在条件分子生成任务上平均提升 50%，同时可将扩散步数从 1000 减少到 100。

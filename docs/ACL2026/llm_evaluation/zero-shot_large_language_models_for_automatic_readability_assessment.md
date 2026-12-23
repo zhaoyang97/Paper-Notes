@@ -13,13 +13,17 @@ tags:
   - "医疗文本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot Large Language Models for Automatic Readability Assessment
 
 **会议**: ACL2026  
 **arXiv**: [2604.24470](https://arxiv.org/abs/2604.24470)  
 **代码**: https://github.com/rag24/LAURAE  
 **领域**: 自动可读性评估 / 医学文本可读性 / NLP评估  
-**关键词**: 可读性评估, 零样本LLM, LAURAE, 置信度集成, 医疗文本
+**关键词**: 可读性评估, 零样本LLM, LAURAE, 置信度集成, 医疗文本  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/](https://papernotes.org/ACL2026/llm_evaluation/zero-shot_large_language_models_for_automatic_readability_assessment/)  
 
 ## 一句话总结
 本文系统评估 10 个开源 LLM 在 14 个多语言可读性数据集上的零样本 ARA 能力，并提出 LAURAE：用 LLM 的期望值可读性分数与传统可读性公式按 verbal confidence 加权集成，从而在 13/14 个数据集上优于既有无监督方法。

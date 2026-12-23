@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Autoformalizing Theorems through Lifting, Augmentation, and Synthesis of Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05567](https://arxiv.org/abs/2502.05567)  
 **代码**: [GitHub](https://github.com/XiaoyangLiu-sjtu/ATLAS)  
 **领域**: 自动形式化 / 定理证明  
-**关键词**: Autoformalization, Lean4, 知识蒸馏, 专家迭代, 数据增强
+**关键词**: Autoformalization, Lean4, 知识蒸馏, 专家迭代, 数据增强  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/](https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/)  
 
 ## 一句话总结
 

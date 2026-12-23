@@ -13,13 +13,17 @@ tags:
   - "计算效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Many Tokens Do 3D Point Cloud Transformer Architectures Really Need?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05449](https://arxiv.org/abs/2511.05449)  
 **代码**: [https://gitmerge3d.github.io](https://gitmerge3d.github.io)  
 **领域**: 模型压缩  
-**关键词**: 点云Transformer, Token冗余, Token合并, 3D语义分割, 计算效率
+**关键词**: 点云Transformer, Token冗余, Token合并, 3D语义分割, 计算效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/](https://papernotes.org/NeurIPS2025/model_compression/how_many_tokens_do_3d_point_cloud_transformer_architectures_really_need/)  
 
 ## 一句话总结
 本文系统性地揭示了 3D 点云 Transformer（如 PTv3、Sonata）中存在 90-95% 的 token 冗余，并提出 gitmerge3D——一种全局信息感知的图 token 合并方法，通过能量分数自适应合并策略实现了高达 5.3× FLOPs 降低和 6.4× 显存节省而几乎不损失精度。

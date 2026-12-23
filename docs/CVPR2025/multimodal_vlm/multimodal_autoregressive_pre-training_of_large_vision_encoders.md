@@ -13,13 +13,17 @@ tags:
   - "大规模视觉模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Autoregressive Pre-training of Large Vision Encoders
 
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2411.14402](https://arxiv.org/abs/2411.14402)  
 **代码**: [https://github.com/apple/ml-aim](https://github.com/apple/ml-aim)  
 **领域**: 多模态VLM  
-**关键词**: 视觉编码器, 自回归预训练, 多模态预训练, AIMV2, 大规模视觉模型
+**关键词**: 视觉编码器, 自回归预训练, 多模态预训练, AIMV2, 大规模视觉模型  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/](https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/)  
 
 ## 一句话总结
 Apple提出AIMV2系列视觉编码器，通过将ViT编码器与一个多模态自回归解码器配对——同时生成原始图像patch和文本token作为预训练目标，在保持简洁训练流程的同时实现了跨任务的通用性能，AIMV2-3B在ImageNet冻结主干评估中达到89.5%，并在多模态理解基准上全面超越CLIP和SigLIP。

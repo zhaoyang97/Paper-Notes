@@ -13,6 +13,9 @@ tags:
   - "LoRA 识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Linear Probes Miss: Multi-View Probing for Weight-Space Learning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AI-hew-math/MVProbe  
 **领域**: 可解释性 / 权重空间学习  
 **关键词**: 权重空间学习, probing, 模型识别, Gram 矩阵, LoRA 识别  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/](https://papernotes.org/ICML2026/interpretability/what_linear_probes_miss_multi-view_probing_for_weight-space_learning/)  
 
 ## 一句话总结
 这篇论文指出单视角一阶 probe 会漏掉权重矩阵的行列交互与二阶相关结构，并提出 MVProbe 用行/列一阶投影加行/列 Gram 分支的多视角表示，在 Model Jungle 和 Stable Diffusion LoRA 识别上显著超过 ProbeX。

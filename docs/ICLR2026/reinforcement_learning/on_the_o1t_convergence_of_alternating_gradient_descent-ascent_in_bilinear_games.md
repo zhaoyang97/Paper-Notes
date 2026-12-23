@@ -13,13 +13,17 @@ tags:
   - "性能估计编程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the $O(1/T)$ Convergence of Alternating Gradient Descent-Ascent in Bilinear Games
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.03855](https://arxiv.org/abs/2510.03855)  
 **代码**: 无  
 **领域**: 强化学习 / 博弈论 / 优化  
-**关键词**: 交替梯度下降上升, 双线性博弈, Nash均衡, 收敛速率, 性能估计编程
+**关键词**: 交替梯度下降上升, 双线性博弈, Nash均衡, 收敛速率, 性能估计编程  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/)  
 
 ## 一句话总结
 首次证明交替梯度下降上升（AltGDA）在有约束双线性零和博弈中以 $O(1/T)$ 速率收敛到Nash均衡（存在内部NE时），比同步GDA的 $O(1/\sqrt{T})$ 快，用能量函数衰减刻画轨迹碰撞边界时的"摩擦"效应，并通过性能估计编程（PEP）进一步优化步长。

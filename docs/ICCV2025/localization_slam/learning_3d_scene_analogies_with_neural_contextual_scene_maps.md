@@ -13,13 +13,17 @@ tags:
   - "粗到细"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Scene Analogies with Neural Contextual Scene Maps
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.15897](https://arxiv.org/abs/2503.15897)  
 **代码**: [https://82magnolia.github.io/3d_scene_analogies/](https://82magnolia.github.io/3d_scene_analogies/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D场景类比, 场景映射, 描述子场, 对比学习, 粗到细
+**关键词**: 3D场景类比, 场景映射, 描述子场, 对比学习, 粗到细  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/](https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/)  
 
 ## 一句话总结
 

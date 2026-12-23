@@ -13,13 +13,17 @@ tags:
   - "医学目标检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iDPA: Instance Decoupled Prompt Attention for Incremental Medical Object Detection
 
 **会议**: ICML 2025  
 **arXiv**: [2506.00406](https://arxiv.org/abs/2506.00406)  
 **代码**: [https://github.com/HarveyYi/iDPA](https://github.com/HarveyYi/iDPA)  
 **领域**: 医学图像  
-**关键词**: 增量目标检测, 持续学习, prompt tuning, 多模态融合, 医学目标检测
+**关键词**: 增量目标检测, 持续学习, prompt tuning, 多模态融合, 医学目标检测  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/](https://papernotes.org/ICML2025/medical_imaging/idpa_instance_decoupled_prompt_attention_for_incremental_medical_object_detectio/)  
 
 ## 一句话总结
 

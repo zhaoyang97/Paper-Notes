@@ -15,13 +15,17 @@ tags:
   - "计数机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softmax Transformers are Turing-Complete
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FdkPOHlChS](https://openreview.net/forum?id=FdkPOHlChS)  
 **代码**: 待确认  
 **领域**: 学习理论 / Transformer 表达力 / 形式语言  
-**关键词**: 图灵完备, softmax 注意力, 思维链, C-RASP, 计数机
+**关键词**: 图灵完备, softmax 注意力, 思维链, C-RASP, 计数机  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/](https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/)  
 
 ## 一句话总结
 本文首次证明带思维链（CoT）的 **softmax** 注意力 Transformer 是图灵完备的，且这种构造还自带长度泛化保证——关键技巧不是去硬模拟图灵机的读写头，而是用 softmax 自带的"计数"能力（经由 C-RASP）去模拟 Minsky 计数机，并辅以一个与任务无关的相对位置编码（RPE）把任意输入编码成数字。

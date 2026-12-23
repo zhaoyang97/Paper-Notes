@@ -13,13 +13,17 @@ tags:
   - "压缩感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Posterior Sampling by Combining Diffusion Models with Annealed Langevin Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26324](https://arxiv.org/abs/2510.26324)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 后验采样, 扩散模型, Langevin动力学, 逆问题, 压缩感知
+**关键词**: 后验采样, 扩散模型, Langevin动力学, 逆问题, 压缩感知  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/](https://papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/)  
 
 ## 一句话总结
 

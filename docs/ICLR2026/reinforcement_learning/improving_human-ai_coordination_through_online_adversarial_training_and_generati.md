@@ -14,6 +14,9 @@ tags:
   - "Overcooked"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Human-AI Coordination through Online Adversarial Training and Generative Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://sites.google.com/view/goat-2025/home](https://sites.google.com/view/goat-2025/home)  
 **领域**: 强化学习 / 人机协作 / 零样本协调  
 **关键词**: 零样本协调, 对抗训练, 生成模型, regret, 课程学习, Overcooked  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/](https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/)  
 
 ## 一句话总结
 GOAT 把一个**冻结的合作策略生成模型（VAE）**塞进在线对抗训练回路，让对手只在生成模型的潜空间里搜索"最大化 regret"的合作伙伴，从而既能持续暴露协作智能体的弱点、又不会退化成自我破坏，在 Overcooked 真人评测上拿到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "身份混淆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Multi-Identity Consistency for Image Customization via Multi-to-Multi Matching Paradigm
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Scaling_Multi-Identity_Consistency_for_Image_Customization_via_Multi-to-Multi_Matching_Paradigm_CVPR_2026_paper.html)  
 **代码**: https://github.com/bytedance/UMO  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 图像定制、多人身份保持、奖励反馈学习、二分图匹配、身份混淆
+**关键词**: 图像定制、多人身份保持、奖励反馈学习、二分图匹配、身份混淆  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/](https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/)  
 
 ## 一句话总结
 UMO 把"多人身份定制"重新表述成多参考图与多生成人脸之间的全局指派问题，用一套即插即用的奖励反馈学习（ReReFL）+ 匈牙利匹配奖励（MIMR），在不重训基座的前提下显著提升身份相似度并压住身份混淆。

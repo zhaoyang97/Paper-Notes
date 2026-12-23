@@ -14,13 +14,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReBaPL: Repulsive Bayesian Prompt Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bendou_ReBaPL_Repulsive_Bayesian_Prompt_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/SigmaNova/ReBaPL  
 **领域**: 多模态VLM  
-**关键词**: prompt 学习, 贝叶斯推断, SGHMC, 排斥力, 后验采样, 泛化
+**关键词**: prompt 学习, 贝叶斯推断, SGHMC, 排斥力, 后验采样, 泛化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/rebapl_repulsive_bayesian_prompt_learning/)  
 
 ## 一句话总结
 ReBaPL 把 CLIP 的 prompt 学习从"找一个最优解"改成"用循环式 SGHMC 从后验里采一组多样的好 prompt"，并在表征空间用 MMD/Wasserstein 度量加一个"排斥力"防止采样塌缩到单一模式，从而以即插即用的方式给任意 MLE prompt 学习方法（MaPLe、MMRL）加上贝叶斯外壳，显著改善 base-to-novel、跨数据集与域泛化。

@@ -12,13 +12,17 @@ tags:
   - "paired data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Broadband Ground Motion Synthesis by Diffusion Model with Minimal Condition
 
 **会议**: ICML2025  
 **arXiv**: [2412.17333](https://arxiv.org/abs/2412.17333)  
 **代码**: 未开源  
 **领域**: 扩散模型 / 地震波形合成  
-**关键词**: diffusion model, seismic waveform, ground motion synthesis, latent diffusion, paired data
+**关键词**: diffusion model, seismic waveform, ground motion synthesis, latent diffusion, paired data  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/](https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/)  
 
 ## 一句话总结
 

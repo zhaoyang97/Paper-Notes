@@ -13,13 +13,17 @@ tags:
   - "OLMo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Idiomaticity Decomposability Hypothesis: Evidence from Distributional Learning
 
 **会议**: ACL2026  
 **arXiv**: [2606.03817](https://arxiv.org/abs/2606.03817)  
 **代码**: https://github.com/mi-m1/idiom_decomp  
 **领域**: NLP理解 / 短语语义 / 语言模型分析  
-**关键词**: idiom decomposability, syntactic flexibility, distributional learning, contextual representations, OLMo
+**关键词**: idiom decomposability, syntactic flexibility, distributional learning, contextual representations, OLMo  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/](https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/)  
 
 ## 一句话总结
 这篇论文用上下文化语言模型作为“受控的分布式学习者”重新检验 Idiom Decomposability Hypothesis，发现模型派生的可分解性只弱相关于人类判断，并且与句法灵活性呈小而稳定的负相关，说明习语行为更像是由分布经验、surprisal 和表征稳定过程共同塑造。

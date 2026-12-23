@@ -13,6 +13,9 @@ tags:
   - "VLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROVER: Benchmarking Reciprocal Cross-Modal Reasoning for Omnimodal Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未在缓存中确认  
 **领域**: 多模态VLM / 跨模态推理评测 / 全模态生成  
 **关键词**: 跨模态推理、统一多模态模型、图像生成评测、视觉中间推理、VLM-as-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/](https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/)  
 
 ## 一句话总结
 ROVER 提出一个面向统一多模态模型的 reciprocal cross-modal reasoning benchmark，用 1,312 个任务和 1,876 张图像同时考察“语言推理能否约束图像生成”与“视觉中间结果能否帮助文字推理”，并发现当前模型在具象物理视觉推理上有收益、在抽象符号视觉化上仍明显失灵。

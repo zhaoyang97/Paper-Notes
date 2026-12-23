@@ -13,13 +13,17 @@ tags:
   - "QADG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Joint Structured Pruning and Quantization for Efficient Neural Network Training and Compression
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.16638](https://arxiv.org/abs/2502.16638)  
 **代码**: —  
 **领域**: 优化 / 模型压缩  
-**关键词**: structured pruning, quantization-aware training, joint optimization, dependency graph, QADG
+**关键词**: structured pruning, quantization-aware training, joint optimization, dependency graph, QADG  
+**网页版**: [https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/](https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/)  
 
 ## 一句话总结
 提出 GETA 框架实现自动联合结构化剪枝和量化感知训练：量化感知依赖图（QADG）构建通用剪枝搜索空间 + 部分投影 SGD 保证逐层比特约束 + 可解释的联合学习策略，在 CNN 和 Transformer 上均达到竞争力或领先的压缩性能。

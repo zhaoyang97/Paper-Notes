@@ -14,13 +14,17 @@ tags:
   - "detectability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Unbiased Watermark for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11268](https://arxiv.org/abs/2502.11268)  
 **代码**: [https://github.com/RayRuiboChen/MCMark](https://github.com/RayRuiboChen/MCMark)  
 **领域**: AI安全  
-**关键词**: watermark, unbiased, LLM, MCmark, multi-channel, detectability
+**关键词**: watermark, unbiased, LLM, MCmark, multi-channel, detectability  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/](https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/)  
 
 ## 一句话总结
 提出 MCmark，一族基于多通道（Multi-Channel）的无偏水印算法，通过将词表分割为 $l$ 个段并在选中段内提升 token 概率来嵌入统计信号，在保持 LLM 原始输出分布的同时，可检测性比现有无偏水印提升超 10%。

@@ -13,13 +13,17 @@ tags:
   - "同质性子群"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moscat: Mixture of Scope Experts at Test for Generalizing Deeper GNNs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.06998](https://arxiv.org/abs/2409.06998)  
 **代码**: [https://github.com/Hydrapse/moscat](https://github.com/Hydrapse/moscat)  
 **领域**: 图神经网络 / 泛化理论  
-**关键词**: GNN深度困境, PAC-Bayes界, 解耦专家混合, 测试时门控, 同质性子群
+**关键词**: GNN深度困境, PAC-Bayes界, 解耦专家混合, 测试时门控, 同质性子群  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/](https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/)  
 
 ## 一句话总结
 

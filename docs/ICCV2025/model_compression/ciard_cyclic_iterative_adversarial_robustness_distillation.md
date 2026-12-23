@@ -13,6 +13,9 @@ tags:
   - "contrastive push loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIARD: Cyclic Iterative Adversarial Robustness Distillation
 
 **会议**: ICCV 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [https://github.com/eminentgu/CIARD](https://github.com/eminentgu/CIARD)  
 **机构**: NJUST, HKUST(GZ), INSAIT Sofia University, Peking University
 **领域**: 模型压缩 / 对抗鲁棒蒸馏 / 知识蒸馏  
-**关键词**: adversarial robustness distillation, 知识蒸馏, 对抗训练, dual-teacher, contrastive push loss, 模型压缩
+**关键词**: adversarial robustness distillation, 知识蒸馏, 对抗训练, dual-teacher, contrastive push loss, 模型压缩  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/](https://papernotes.org/ICCV2025/model_compression/ciard_cyclic_iterative_adversarial_robustness_distillation/)  
 
 ## 一句话总结
 提出CIARD，通过对比推离损失（Contrastive Push Loss）解决双教师ARD框架中clean teacher和robust teacher的优化目标冲突，并设计迭代教师训练（ITT）策略持续更新robust teacher以防止性能退化，在CIFAR-10/100和Tiny-ImageNet上同时提升对抗鲁棒性+3.53%和干净准确率+5.87%。

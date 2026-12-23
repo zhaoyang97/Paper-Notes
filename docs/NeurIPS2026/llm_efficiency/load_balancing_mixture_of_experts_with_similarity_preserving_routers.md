@@ -13,6 +13,9 @@ tags:
   - "成对专家相似度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Load Balancing Mixture of Experts with Similarity Preserving Routers
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lucidrains/st-moe-pytorch](https://github.com/lucidrains/st-moe-pytorch)  
 **领域**: 大模型效率  
 **关键词**: 混合专家模型、负载均衡、正交路由器、专家冗余、成对专家相似度  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/](https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/)  
 
 ## 一句话总结
 针对传统 MoE 负载均衡损失强制专家均匀分布导致专家知识冗余的问题，本文提出相似度保持路由器（SimBal），通过对路由器权重施加软正交性正则化，在防止专家坍缩的同时保持输入语义几何结构，实现训练收敛加速 36% 并显著降低专家冗余。

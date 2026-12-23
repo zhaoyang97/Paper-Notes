@@ -13,13 +13,17 @@ tags:
   - "记忆机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Prior Meets Local Consistency: Dual-Memory Augmented Vision-Language-Action Model for Efficient Robotic Manipulation
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20200](https://arxiv.org/abs/2602.20200)  
 **代码**: https://cybertronagent.github.io/OptimusVLA.github.io/ (项目主页)  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: 视觉-语言-动作模型, 流匹配, 检索式先验, 时序一致性, 记忆机制
+**关键词**: 视觉-语言-动作模型, 流匹配, 检索式先验, 时序一致性, 记忆机制  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/](https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/)  
 
 ## 一句话总结
 OptimusVLA 给分层 VLA 的动作生成器配了两块记忆——全局先验记忆（GPM）用检索到的相似轨迹替换高斯噪声起点、缩短流匹配生成路径，局部一致性记忆（LCM）用轻量结构建模历史动作、注入时序一致性约束——在三个仿真平台和真机上同时拿到更高成功率（LIBERO 98.6%）和 2.9× 的推理加速。

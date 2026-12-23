@@ -12,13 +12,17 @@ tags:
   - "黑盒检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Backdoor Detection for Object Detection Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15293](https://arxiv.org/abs/2503.15293)  
 **代码**: 无  
 **领域**: 目标检测 / AI安全  
-**关键词**: 后门攻击检测, 目标检测, 测试时防御, 变换一致性, 黑盒检测
+**关键词**: 后门攻击检测, 目标检测, 测试时防御, 变换一致性, 黑盒检测  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/](https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/)  
 
 ## 一句话总结
 TRACE（TRAnsformation Consistency Evaluation）提出了首个面向目标检测模型的测试时后门样本检测方法，基于两个关键观察——中毒样本在不同背景下检测结果更一致、干净样本在不同聚焦信息下更一致——通过对前景和背景施加变换后计算目标置信度方差来检测中毒样本，实现黑盒通用检测，AUROC 比 SOTA 提升 30%。

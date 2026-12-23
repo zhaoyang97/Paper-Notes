@@ -13,13 +13,17 @@ tags:
   - "self-taught reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Taught Agentic Long-Context Understanding
 
 **会议**: ACL 2025  
 **arXiv**: [2502.15920](https://arxiv.org/abs/2502.15920)  
 **代码**: [https://github.com/EvanZhuang/AgenticLU](https://github.com/EvanZhuang/AgenticLU)  
 **领域**: LLM Agent  
-**关键词**: long-context understanding, agentic workflow, chain-of-clarifications, inference-time scaling, self-taught reasoning
+**关键词**: long-context understanding, agentic workflow, chain-of-clarifications, inference-time scaling, self-taught reasoning  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/](https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/)  
 
 ## 一句话总结
 提出 AgenticLU 框架，通过 Chain-of-Clarifications (CoC) 工作流让 LLM 自主生成澄清问题并检索相关上下文，再通过 SFT+DPO 两阶段微调将树搜索路径蒸馏到模型中，使 8B 模型在 128K 长上下文 QA 任务上大幅超越基线。

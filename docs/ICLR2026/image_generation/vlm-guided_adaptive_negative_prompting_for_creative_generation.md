@@ -13,13 +13,17 @@ tags:
   - "推理时控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Guided Adaptive Negative Prompting for Creative Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JzA6d2II4Q](https://openreview.net/forum?id=JzA6d2II4Q)  
 **代码**: 待发布  
 **领域**: 图像生成 / 多模态反馈控制  
-**关键词**: 创意生成, 文生图扩散模型, VLM反馈, 负提示词, 推理时控制
+**关键词**: 创意生成, 文生图扩散模型, VLM反馈, 负提示词, 推理时控制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/](https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/)  
 
 ## 一句话总结
 这篇论文提出一种无需训练的 VLM 引导自适应负提示方法，在扩散模型去噪过程中不断识别当前图像里显露出的常规概念，并把它们累积成负提示来推开生成轨迹，从而生成更有新意但仍属于目标类别的图像。

@@ -13,13 +13,17 @@ tags:
   - "语义梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metis: Learning to Jailbreak LLMs via Self-Evolving Metacognitive Policy Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10067](https://arxiv.org/abs/2605.10067)  
 **代码**: 无  
 **领域**: LLM 安全 / 红队 / Jailbreak / 推理时策略优化  
-**关键词**: 红队, jailbreak, POMDP, 元认知, 语义梯度
+**关键词**: 红队, jailbreak, POMDP, 元认知, 语义梯度  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/](https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/)  
 
 ## 一句话总结
 把多轮 jailbreak 重新形式化为推理时的策略优化问题——在 adversarial POMDP 框架下，Attacker 与 Metacognitive Evaluator 构成闭环：Evaluator 输出的密集分析反馈被当作「语义梯度」来引导 Attacker 的 belief 更新与策略改进，从而在不重新训练任何权重的情况下，对包括 O1 / GPT-5-chat / Claude-3.7 在内的 10 个前沿模型平均 ASR 89.2%，token 消耗较强 baseline 平均降低 8.2 倍。

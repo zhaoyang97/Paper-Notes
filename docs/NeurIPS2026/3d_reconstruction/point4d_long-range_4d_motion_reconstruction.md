@@ -14,6 +14,9 @@ tags:
   - "跨视窗串接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point4D: Long-Range 4D Motion Reconstruction
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=3L4DUaI1nh](https://openreview.net/forum?id=3L4DUaI1nh)  
 **代码**: [https://point-4d.github.io](https://point-4d.github.io)  
 **领域**: 其他  
-**关键词**: 4D重建, 运动轨迹估计, 长视频追踪, 三维查询解码, 跨视窗串接
+**关键词**: 4D重建, 运动轨迹估计, 长视频追踪, 三维查询解码, 跨视窗串接  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/)  
 
 ## 一句话总结
 提出基于三维坐标查询的前馈式长视频 4D 运动重建模型 Point4D，将运动轨迹预测与像平面可见性解耦，通过在视窗重叠区直接重查询三维端点实现免重投影自回归串接，在论文的三个长视频基准上均取得最高存活率。

@@ -13,13 +13,17 @@ tags:
   - "句法自然度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Large Language Models Have an English Accent? Evaluating and Improving the Naturalness of Multilingual LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2410.15956](https://arxiv.org/abs/2410.15956)  
 **代码**: 无  
 **领域**: LLM NLP / 多语言  
-**关键词**: 多语言LLM, 自然度评估, 英语偏见, 词汇分布, 句法自然度
+**关键词**: 多语言LLM, 自然度评估, 英语偏见, 词汇分布, 句法自然度  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/](https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/)  
 
 ## 一句话总结
 本文揭示多语言 LLM 在非英语语言生成中存在"英语口音"——词汇和句法上偏向英语模式，提出了基于 JSD（词汇分布）和 WL 图核+MMD（句法依赖树）的语料级自然度指标，并通过 DPO 对齐方法有效提升目标语言的自然度。

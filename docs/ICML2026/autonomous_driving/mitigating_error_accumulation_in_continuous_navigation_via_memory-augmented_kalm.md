@@ -13,13 +13,17 @@ tags:
   - "贝叶斯估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Error Accumulation in Continuous Navigation via Memory-Augmented Kalman Filtering
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11183](https://arxiv.org/abs/2602.11183)  
 **代码**: https://github.com/yinntag/Neuro-Kalman (有)  
 **领域**: 具身智能 / UAV 视觉语言导航 / 状态估计  
-**关键词**: 卡尔曼滤波, 记忆库检索, 状态漂移, VLN, 贝叶斯估计
+**关键词**: 卡尔曼滤波, 记忆库检索, 状态漂移, VLN, 贝叶斯估计  
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/](https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/)  
 
 ## 一句话总结
 把无人机连续 VLN 的 step-by-step 预测重写成"递归贝叶斯估计 = GRU 先验 + 记忆库似然 + 可学习卡尔曼增益"的闭环, 在 TravelUAV 上仅用 10% 数据微调就把 L1-Full 的 SR 从 17.6% 推到 25.9%, 同时把 100 步后还在不断累积的位置漂移压平到 30–40 米。

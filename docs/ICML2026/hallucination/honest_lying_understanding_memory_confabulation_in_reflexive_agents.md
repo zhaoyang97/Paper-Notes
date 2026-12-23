@@ -13,13 +13,17 @@ tags:
   - "自我诊断失败"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Honest Lying: Understanding Memory Confabulation in Reflexive Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29463](https://arxiv.org/abs/2605.29463)  
 **代码**: 无（论文未公开代码仓库）  
 **领域**: 幻觉检测  
-**关键词**: Reflexion, 记忆虚构, RRR, 反馈接地, 自我诊断失败
+**关键词**: Reflexion, 记忆虚构, RRR, 反馈接地, 自我诊断失败  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/](https://papernotes.org/ICML2026/hallucination/honest_lying_understanding_memory_confabulation_in_reflexive_agents/)  
 
 ## 一句话总结
 本文揭露 Reflexion 类 agent 一种系统性失败模式——"记忆虚构 (memory confabulation)"：agent 会把错误的任务理解写进反思记忆并跨 trial 反复使用，作者用 Reflection Repetition Rate (RRR) 量化该现象，并用程序化反馈抽取替代开放式自我诊断，把 ALFWorld 上正确对象提及率从 0% 拉到 86%、RRR 从 0.64 降到 0.10。

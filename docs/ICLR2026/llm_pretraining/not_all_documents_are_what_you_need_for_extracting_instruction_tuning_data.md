@@ -13,12 +13,16 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Documents Are What You Need for Extracting Instruction Tuning Data
 
 **会议**: ICLR 2026  
 **代码**: https://anonymous.4open.science/r/EQUAL-DD20  
 **领域**: LLM预训练 / 指令微调数据 / 数据选择  
-**关键词**: 指令微调, 数据抽取, 多臂老虎机, 最优传输, 对比学习
+**关键词**: 指令微调, 数据抽取, 多臂老虎机, 最优传输, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/](https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/)  
 
 ## 一句话总结
 针对"从网络语料里抽取指令微调 QA 数据又贵又脏"的问题，本文提出 EQUAL：先用对比学习把文档和 QA 的特征空间对齐再聚类，再把每个文档簇当成多臂老虎机的一条臂、用最优传输分数衡量"这个簇能产出多贴近目标分布的 QA"，迭代地"选簇—抽取—更新"，从而把抽取成本降低 5–10 倍、同时下游准确率反升约 2.5%。

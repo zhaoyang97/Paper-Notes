@@ -12,13 +12,17 @@ tags:
   - "特征利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MI-DETR: An Object Detection Model with Multi-time Inquiries Mechanism
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01463](https://arxiv.org/abs/2503.01463)  
 **代码**: 待公开  
 **领域**: 目标检测  
-**关键词**: DETR, 并行解码器, 多次查询, 特征利用, 目标检测
+**关键词**: DETR, 并行解码器, 多次查询, 特征利用, 目标检测  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/](https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/)  
 
 ## 一句话总结
 MI-DETR 提出了并行多次查询（MI）机制替代传统 DETR 级联解码器架构，让 object queries 通过多个参数独立的 inquiry heads 并行地从图像特征中学习多模式信息，配合 U-like Feature Interaction（UFI），在 COCO 上以 ResNet-50 backbone 达到 52.7 AP，超越所有已有 DETR 变体。

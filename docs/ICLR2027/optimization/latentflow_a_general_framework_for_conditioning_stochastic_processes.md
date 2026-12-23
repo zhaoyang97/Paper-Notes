@@ -13,13 +13,17 @@ tags:
   - "经验贝叶斯参数估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentFlow: A General Framework for Conditioning Stochastic Processes
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.12922](https://arxiv.org/abs/2607.12922)  
 **OpenReview**: [https://openreview.net/forum?id=5f4catzyzC](https://openreview.net/forum?id=5f4catzyzC)  
 **领域**: 优化/理论  
-**关键词**: 随机过程条件采样, 潜空间引导扩散, 无训练后验推理, 蒙特卡洛引导场, 经验贝叶斯参数估计
+**关键词**: 随机过程条件采样, 潜空间引导扩散, 无训练后验推理, 蒙特卡洛引导场, 经验贝叶斯参数估计  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/](https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/)  
 
 ## 一句话总结
 本文提出无需训练神经网络的通用随机过程条件采样框架 LatentFlow，通过将任意随机过程表示为标准高斯潜创新变量的确定性前向映射，把复杂条件似然拉回潜空间并用蒙特卡洛引导的逆时 SDE 采样，实现单机 CPU 秒级、误差可显式控制的条件采样与参数估计。

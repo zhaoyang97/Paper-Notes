@@ -13,13 +13,17 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Cross-Modal Graph Alignment for Referring Segmentation in 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tao_Geometry-Aware_Cross-Modal_Graph_Alignment_for_Referring_Segmentation_in_3D_Gaussian_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 指代分割, 3D高斯泼溅, 跨模态对齐, 图匹配, 空间推理
+**关键词**: 指代分割, 3D高斯泼溅, 跨模态对齐, 图匹配, 空间推理  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/](https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/)  
 
 ## 一句话总结
 GeoCGA 把"用自然语言在 3DGS 场景里指认并分割目标物体"这件事，重新表述成一个**几何感知的跨模态图对齐**问题：一边把文本扩成带空间关系的语义图，一边把高斯点云抽成物体级几何图，再让两张图在节点和边两个层级对齐，并用多视角一致性约束稳住接地，在 Ref-LERF / LERF-OVS / 3D-OVS 上相对 mIoU 分别提升 20.8% / 5.7% / 1.0%，且参数和 FLOPs 还都更省。

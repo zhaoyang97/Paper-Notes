@@ -13,13 +13,17 @@ tags:
   - "轻量分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective Waste Segmentation for Automated Waste Recycling in Cluttered Background
 
 **会议**: ICML 2026  
 **arXiv**: [2606.13587](https://arxiv.org/abs/2606.13587)  
 **代码**: 有（论文标注 Code / Webpage 链接）  
 **领域**: 语义分割 / 频域增强 / 自动垃圾回收  
-**关键词**: 垃圾分割, 频域上下文, 高斯差分, 边界增强, 轻量分割
+**关键词**: 垃圾分割, 频域上下文, 高斯差分, 边界增强, 轻量分割  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/](https://papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/)  
 
 ## 一句话总结
 针对自动垃圾回收里"杂乱背景 + 半透明/可变形废品 + 现有方法靠大 backbone 太重"的痛点，提出轻量分割网络 EWSegNet：用**空间域模块抓局部结构、频域模块抓全局上下文**级联互补，再加一个用**高斯差分 + 池化注意力**强化边界与团块（blob）的辅助增强模块 AFEM，在更小参数/更低延迟下达到与 SOTA 相当甚至更好的分割精度。

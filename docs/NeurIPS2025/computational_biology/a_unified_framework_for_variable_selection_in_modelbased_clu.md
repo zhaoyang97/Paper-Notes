@@ -14,13 +14,17 @@ tags:
   - "BIC一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Variable Selection in Model-Based Clustering with Missing Not at Random
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19093](https://arxiv.org/abs/2505.19093)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 模型聚类, 变量选择, MNAR缺失, 高斯混合模型, LASSO惩罚, BIC一致性
+**关键词**: 模型聚类, 变量选择, MNAR缺失, 高斯混合模型, LASSO惩罚, BIC一致性  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/](https://papernotes.org/NeurIPS2025/computational_biology/a_unified_framework_for_variable_selection_in_modelbased_clu/)  
 
 ## 一句话总结
 在高斯混合模型的聚类框架中，统一解决变量选择（区分信号变量、冗余变量和噪声变量）与MNAR缺失数据建模，通过两阶段策略（LASSO惩罚排序加BIC角色分配）和谱距离自适应惩罚权重实现高维场景下的高效推理，并证明了可辨识性和渐近选择一致性。

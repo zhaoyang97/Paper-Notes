@@ -13,13 +13,17 @@ tags:
   - "τ-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Impatient Users Confuse AI Agents: High-fidelity Simulations of Human Traits for Testing Agents
 
 **会议**: ACL 2026 (Oral)  
 **arXiv**: [2510.04491](https://arxiv.org/abs/2510.04491)  
 **代码**: https://github.com/collinear-ai/tau-trait  
 **领域**: LLM Agent / 鲁棒性测试 / 激活引导  
-**关键词**: AI Agent鲁棒性, 用户模拟, 激活引导, 人格向量, τ-Bench
+**关键词**: AI Agent鲁棒性, 用户模拟, 激活引导, 人格向量, τ-Bench  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/](https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/)  
 
 ## 一句话总结
 作者提出 TraitBasis——一种无需微调、模型无关的轻量方法，用对比激活差在隐藏空间里抽出「不耐烦/困惑/怀疑/语无伦次」等用户特质方向，可在推理时缩放、组合、注入来高保真地模拟刁难型用户；把它接进 τ-Bench 得到 τ-trait 基准后，发现前沿 agent 在用户行为变化下性能平均掉 4%–20%（最高 46%），戳穿了「benchmark 高分=真鲁棒」的假象。

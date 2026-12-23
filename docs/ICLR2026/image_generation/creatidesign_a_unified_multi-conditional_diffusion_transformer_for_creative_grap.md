@@ -13,6 +13,9 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CreatiDesign: A Unified Multi-Conditional Diffusion Transformer for Creative Graphic Design
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 多条件可控生成、扩散 Transformer、图形设计、注意力掩码、数据集构建  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/](https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/)  
 
 ## 一句话总结
 CreatiDesign 在 FLUX.1-dev 基础上仅加 4.1% 参数，把「主体图像 + 语义版面（描述+框）+ 全局 prompt」三类异质条件统一编码进同一 token 序列、用多模态注意力联合交互，再用一套注意力掩码让每个条件只精确控制自己那块画布区域且互不串味，配合一条全自动管线造出 40 万样本数据集，从而在主体保真、版面对齐、整体协调三方面同时超越单条件专家模型和已有多条件模型。

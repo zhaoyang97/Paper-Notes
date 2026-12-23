@@ -13,6 +13,9 @@ tags:
   - "相对语义旋转位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Baton: Explicit Semantic Blueprints for Joint Video-Audio Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=JMIXvPCjrz](https://openreview.net/forum?id=JMIXvPCjrz)  
 **代码**: [https://francis-rings.github.io/Baton](https://francis-rings.github.io/Baton)  
 **领域**: 音频/语音  
-**关键词**: 音频视频联合生成、语义蓝图规划、多模态语言模型、扩散变换器、相对语义旋转位置编码
+**关键词**: 音频视频联合生成、语义蓝图规划、多模态语言模型、扩散变换器、相对语义旋转位置编码  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/](https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/)  
 
 ## 一句话总结
 Baton 首次将显式语义规划解耦引入音视频联合生成，通过多模态规划器（VA-Planner）预先生成相互对齐的关键帧级感知蓝图，并配合相对语义 RoPE 解决非对称网格失配，彻底消除了复杂长程提示下双模态去噪轨迹的对抗漂移。

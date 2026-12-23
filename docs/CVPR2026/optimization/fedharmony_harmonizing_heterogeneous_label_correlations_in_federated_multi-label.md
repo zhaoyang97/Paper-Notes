@@ -13,13 +13,17 @@ tags:
   - "块内优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedHarmony: Harmonizing Heterogeneous Label Correlations in Federated Multi-Label Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.28024](https://arxiv.org/abs/2604.28024)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: 联邦多标签学习, 标签相关性漂移, 共识相关性, 相关性感知聚合, 块内优化
+**关键词**: 联邦多标签学习, 标签相关性漂移, 共识相关性, 相关性感知聚合, 块内优化  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/](https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/)  
 
 ## 一句话总结
 针对联邦多标签学习中各客户端只见到局部标签空间、学出的标签相关性互相打架（标签相关性漂移）的问题，FedHarmony 用"多数客户端的共识相关性"当全局教师在本地训练时纠偏，并在服务器聚合时同时按数据量和相关性质量给客户端加权，在 FLAIR / COCO-80 / VOC2007 三个非 IID 联邦基准上一致超过现有 SOTA（FLAIR mAP +11.4）。

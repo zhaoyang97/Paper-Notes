@@ -13,13 +13,17 @@ tags:
   - "CT分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Tumor Segmentation: Best Lessons from Real and Synthetic Data
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.14831](https://arxiv.org/abs/2510.14831)  
 **代码**: [https://github.com/BodyMaps/AbdomenAtlas2.0](https://github.com/BodyMaps/AbdomenAtlas2.0)  
 **领域**: 医学影像 / 肿瘤分割  
-**关键词**: 数据缩放定律, 肿瘤分割, 合成数据, AbdomenAtlas, CT分割
+**关键词**: 数据缩放定律, 肿瘤分割, 合成数据, AbdomenAtlas, CT分割  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/](https://papernotes.org/ICCV2025/medical_imaging/scaling_tumor_segmentation_best_lessons_from_real_and_synthetic_data/)  
 
 ## 一句话总结
 

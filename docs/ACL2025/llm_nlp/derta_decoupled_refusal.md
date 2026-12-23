@@ -13,6 +13,9 @@ tags:
   - "强化转换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refuse Whenever You Feel Unsafe: Improving Safety in LLMs via Decoupled Refusal Training
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/RobustNLP/DeRTa](https://github.com/RobustNLP/DeRTa)  
 **领域**: LLM 对齐  
 **关键词**: LLM安全, 拒绝训练, 越狱防御, 位置偏差, 强化转换  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/](https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/)  
 
 ## 一句话总结
 发现标准安全微调数据存在"拒绝位置偏差"——模型只学会在回答开头拒绝，中途发现不安全时无法中断。提出 DeRTa（Decoupled Refusal Training），通过"有害前缀+安全拒绝"的 MLE 训练和在每个位置模拟"从有害到安全"转换的 RTO 训练，让 LLM 能在回答的任何位置感知到不安全时拒绝，在六种攻击场景下超越 GPT-4 和 LLaMA3-Instruct。

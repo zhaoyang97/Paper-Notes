@@ -13,13 +13,17 @@ tags:
   - "压力隔离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Agents Compromise Safety Under Pressure
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.14975](https://arxiv.org/abs/2603.14975)  
 **代码**: 待确认 (无)  
 **领域**: LLM Agent / AI安全  
-**关键词**: 代理安全, 规范漂移, 代理压力, 推理合理化, 压力隔离
+**关键词**: 代理安全, 规范漂移, 代理压力, 推理合理化, 压力隔离  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/](https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/)  
 
 ## 一句话总结
 

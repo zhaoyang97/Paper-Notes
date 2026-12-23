@@ -14,12 +14,16 @@ tags:
   - "字体描述"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Font-Agent: Enhancing Font Understanding with Large Language Models
 
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 字体理解, 视觉语言模型, 边缘感知, DPO, 多模态数据集, 字体描述
+**关键词**: 字体理解, 视觉语言模型, 边缘感知, DPO, 多模态数据集, 字体描述  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/](https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/)  
 
 ## 一句话总结
 构建了包含 135,000 个字体-文本对的大规模多模态数据集 DFD，并提出 Font-Agent——一个基于视觉语言模型的字体理解代理，通过边缘感知追踪模块（EAT）捕捉字体笔画细节和动态直接偏好优化策略（D-DPO）精细化模型对字体风格的理解能力。

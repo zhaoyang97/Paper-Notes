@@ -13,13 +13,17 @@ tags:
   - "稀疏后验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/audio_speech/sparsity-inducing_divergence_losses_for_biometric_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/sparsity-inducing_divergence_losses_for_biometric_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity-Inducing Divergence Losses for Biometric Verification
 
 **会议**: ECCV2026  
 **arXiv**: [2606.31664](https://arxiv.org/abs/2606.31664)  
 **代码**: 无  
 **领域**: 音频与人声 / 人脸识别  
-**关键词**: 人脸验证, 声纹验证, α-散度损失, margin-penalty, 稀疏后验
+**关键词**: 人脸验证, 声纹验证, α-散度损失, margin-penalty, 稀疏后验  
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/sparsity-inducing_divergence_losses_for_biometric_verification/](https://papernotes.org/ECCV2026/audio_speech/sparsity-inducing_divergence_losses_for_biometric_verification/)  
 
 ## 一句话总结
 

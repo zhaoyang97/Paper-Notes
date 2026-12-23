@@ -14,6 +14,9 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Segregation by Signed Weights in Artificial Vision Systems and Biological Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机制可解释性 / 计算神经科学  
 **关键词**: 符号权重, Dale 定律, 特征可视化, 消融分析, 腹侧视觉通路, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/](https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/)  
 
 ## 一句话总结
 本文发现 ImageNet 训练的 CNN 即使不强加生物学的 Dale 定律，也会自发地把"物体/前景"特征分配给正权重、把"背景/上下文纹理"分配给负权重，并在猕猴腹侧视觉皮层（V1/V4/IT）的神经模型中验证了这一同源的"按符号分离特征"策略。

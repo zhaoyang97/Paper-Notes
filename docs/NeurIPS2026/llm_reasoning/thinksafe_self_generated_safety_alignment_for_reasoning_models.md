@@ -12,13 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkSafe: Self-Generated Safety Alignment for Reasoning Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23143](https://arxiv.org/abs/2601.23143)  
 **OpenReview**: [https://openreview.net/forum?id=j99oLs1zyq](https://openreview.net/forum?id=j99oLs1zyq)  
 **领域**: LLM 推理  
-**关键词**: 大语言模型推理, 安全对齐, 拒绝引导, 自蒸馏, 分布偏移
+**关键词**: 大语言模型推理, 安全对齐, 拒绝引导, 自蒸馏, 分布偏移  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/)  
 
 ## 一句话总结
 ThinkSafe 揭示了外部教师蒸馏导致的不可约 KL 分布偏移是损伤大推理模型（LRMs）原生推理能力的根源，提出通过前置轻量拒绝引导指令激发模型内部潜在的安全知识并完成自生成采样，在严格保持自身最优安全 KL 投影的同时大幅提升采纳率，以远低于在线强化学习的离线计算成本实现了安全鲁棒性与推理能力的帕累托双赢。

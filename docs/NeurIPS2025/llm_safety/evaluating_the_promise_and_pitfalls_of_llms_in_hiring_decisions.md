@@ -13,13 +13,17 @@ tags:
   - "EEOC four-fifths rule"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Promise and Pitfalls of LLMs in Hiring Decisions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02087](https://arxiv.org/abs/2507.02087)  
 **代码**: 无  
 **领域**: AI Safety / 公平性与偏见  
-**关键词**: LLM bias, hiring fairness, algorithmic auditing, disparate impact, EEOC four-fifths rule
+**关键词**: LLM bias, hiring fairness, algorithmic auditing, disparate impact, EEOC four-fifths rule  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/](https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/)  
 
 ## 一句话总结
 在约 10,000 个真实招聘候选人-职位配对上系统评测了 GPT-4o/4.1、Claude 3.5、Gemini 2.5、Llama 3.1/4、DeepSeek R1 等主流 LLM 的招聘匹配表现，发现专用领域模型 Match Score 在准确性（AUC 0.85 vs 0.77）和公平性（种族 IR 0.957 vs ≤0.809）上全面优于通用 LLM。

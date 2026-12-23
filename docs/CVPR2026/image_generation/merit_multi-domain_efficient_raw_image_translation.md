@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERIT: Multi-domain Efficient RAW Image Translation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MERIT_Multi-domain_Efficient_RAW_Image_Translation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接待确认）  
 **领域**: 图像生成 / RAW 图像翻译 / 跨相机域适应  
-**关键词**: RAW2RAW 翻译, 多域生成, 传感器噪声建模, 大核注意力, GAN
+**关键词**: RAW2RAW 翻译, 多域生成, 传感器噪声建模, 大核注意力, GAN  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/](https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/)  
 
 ## 一句话总结
 MERIT 是首个用单一模型完成多相机域 RAW-to-RAW 翻译的统一框架：靠风格嵌入条件化实现任意源域到任意目标域的转换，用传感器感知噪声建模损失显式对齐 Poisson-Gaussian 噪声统计，配合多尺度大核注意力增强 RAW 特征建模，并发布首个多域 RAW 基准 MDRAW，在画质（+5.56 dB PSNR）和可扩展性（训练迭代减少约 80%）上同时超过此前方法。

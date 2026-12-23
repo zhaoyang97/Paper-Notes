@@ -14,13 +14,17 @@ tags:
   - "计算高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget Forgetting: Continual Learning in a World of Abundant Memory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvL8IIEPxG](https://openreview.net/forum?id=fvL8IIEPxG)  
 **代码**: 待确认  
 **领域**: 持续学习 / 终身学习  
-**关键词**: 持续学习, 充足回放内存, 稳定性-可塑性, 权重空间, 参数重置, 权重平均, 计算高效
+**关键词**: 持续学习, 充足回放内存, 稳定性-可塑性, 权重空间, 参数重置, 权重平均, 计算高效  
+**网页版**: [https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/](https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/)  
 
 ## 一句话总结
 当存储便宜、GPU 才是瓶颈时，持续学习的真正难点从"防遗忘"翻转成"保可塑性"；本文用一个轻量的权重空间方法（排序式参数重置 + 训练中权重平均）以接近朴素 Replay 的成本同时拿回稳定性与可塑性。

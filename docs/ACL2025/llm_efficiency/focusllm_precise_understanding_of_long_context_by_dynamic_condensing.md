@@ -13,13 +13,17 @@ tags:
   - "无信息丢失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocusLLM: Precise Understanding of Long Context by Dynamic Condensing
 
 **会议**: ACL 2025  
 **arXiv**: [2408.11745](https://arxiv.org/abs/2408.11745)  
 **代码**: [https://github.com/leezythu/focusllm](https://github.com/leezythu/focusllm)  
 **领域**: LLM效率  
-**关键词**: 长上下文理解, 上下文压缩, 并行解码, 动态浓缩, 无信息丢失
+**关键词**: 长上下文理解, 上下文压缩, 并行解码, 动态浓缩, 无信息丢失  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/](https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/)  
 
 ## 一句话总结
 提出FocusLLM框架，通过将长文本分块并为每块注入动态提示（dynamic prompt），用可训练的候选token浓缩各块的关键信息，再通过并行解码机制聚合到本地上下文中生成下一个token，仅用8K训练长度和0.5B训练预算即可扩展LLaMA-2到400K上下文，在LongBench和∞-Bench上超越所有基线。

@@ -13,6 +13,9 @@ tags:
   - "Two-Axis Evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/数据**: [https://neuromedbench.github.io/](https://neuromedbench.github.io/)  
 **领域**: 多模态医学推理评测 / VLM Benchmark  
 **关键词**: 医学 VLM、临床推理、神经科、评测幻觉、Two-Axis Evaluation  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/)  
 
 ## 一句话总结
 本文指出现有医学 VLM 基准只考分类精度、制造了"评测幻觉"，提出"广度—深度"双轴评测框架，并构建神经科深度推理基准 Neural-MedBench（120 个多模态病例、200 个推理任务），实测发现 GPT-5、Claude-4、MedGemma 等顶尖模型在深度推理上集体崩盘，且失败主要源于推理而非感知。

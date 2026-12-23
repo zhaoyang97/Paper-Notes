@@ -14,6 +14,9 @@ tags:
   - "WebArena"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://agentdataprotocol.com](https://agentdataprotocol.com)  
 **领域**: LLM Agent / Agent SFT / 数据标准化  
 **关键词**: Agent Data Protocol, 智能体微调, 数据统一表示, 跨任务迁移, SWE-Bench, WebArena  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/](https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/)  
 
 ## 一句话总结
 提出一种轻量的「智能体数据中间语言」ADP，把 13 个格式各异的智能体训练集统一成同一套 Trajectory/Action/Observation 模式，再分发到不同 agent 框架做 SFT，平均比 base 模型涨约 20%，在编码/浏览/工具使用等任务上达到 SOTA 或接近 SOTA。

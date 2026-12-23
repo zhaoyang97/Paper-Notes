@@ -13,13 +13,17 @@ tags:
   - "批大小"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Curriculum Learning for Efficient LLM Post-Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zqOCacBD3P](https://openreview.net/forum?id=zqOCacBD3P)  
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 后训练  
-**关键词**: RLVR, 课程学习, 价值模型, 提示难度, 批大小
+**关键词**: RLVR, 课程学习, 价值模型, 提示难度, 批大小  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/](https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/)  
 
 ## 一句话总结
 本文系统研究了 RL 后训练 LLM 时「批大小」与「提示难度」如何共同影响收敛，发现存在最优批大小、且成功率约 50% 的中等难度提示最高效，据此提出用一个在线学习的价值模型单次前向预测提示难度来筛选中等难度提示的轻量算法 PCL，在数学推理基准上要么取得最高性能、要么大幅缩短训练时间，且筛选提示比基于 rollout 的方法快 12.1×～16.9×。

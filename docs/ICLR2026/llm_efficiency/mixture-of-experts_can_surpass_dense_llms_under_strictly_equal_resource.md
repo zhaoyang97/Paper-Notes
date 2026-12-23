@@ -13,6 +13,9 @@ tags:
   - "架构搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://huggingface.co/kamanphoebe/moe_surpass_dense](https://huggingface.co/kamanphoebe/moe_surpass_dense)  
 **领域**: LLM 高效化 / MoE 架构  
 **关键词**: Mixture-of-Experts, 激活率, 等资源对比, 数据复用, 架构搜索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/](https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/)  
 
 ## 一句话总结
 在**总参数量 N、训练算力 C、数据量 D 三者严格相等**的前提下，作者通过优化 MoE 骨干并把激活率控制在约 20% 的最优区间，首次证明 MoE 能稳定超越同等资源的 dense 模型，并用数据复用策略消解 MoE 额外的数据需求。

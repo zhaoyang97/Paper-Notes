@@ -13,13 +13,17 @@ tags:
   - "incentive compatibility"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanism Design for LLM Fine-tuning with Multiple Reward Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.16276](https://arxiv.org/abs/2405.16276)  
 **代码**: 无  
 **领域**: 对齐RLHF / 机制设计  
-**关键词**: mechanism design, RLHF, preference aggregation, VCG payment, incentive compatibility
+**关键词**: mechanism design, RLHF, preference aggregation, VCG payment, incentive compatibility  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/](https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/)  
 
 ## 一句话总结
 将多方偏好聚合的 RLHF 微调建模为机制设计问题，证明了在社会福利最大化训练规则下各方有动机虚报偏好，并通过扩展 VCG 支付机制实现了占优策略激励相容（DSIC），确保各方如实报告偏好。

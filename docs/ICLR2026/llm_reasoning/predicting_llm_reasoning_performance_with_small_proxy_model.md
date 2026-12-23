@@ -12,13 +12,17 @@ tags:
   - "negative log-likelihood"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting LLM Reasoning Performance with Small Proxy Model
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21013](https://arxiv.org/abs/2509.21013)  
 **代码**: 有（计划开源数据集和代码）  
 **领域**: LLM评测  
-**关键词**: scaling law, proxy model, reasoning, pre-training data selection, negative log-likelihood
+**关键词**: scaling law, proxy model, reasoning, pre-training data selection, negative log-likelihood  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/](https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/)  
 
 ## 一句话总结
 提出 rBridge，通过使用 frontier 模型的推理 trace 作为 gold label 并按 token 级任务对齐加权 NLL，使 ≤1B 的小模型能有效预测 13B-32B 大模型的推理性能，在数据集排名任务中实现 100× 以上的计算节省。

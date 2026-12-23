@@ -13,13 +13,17 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClaimPKG: Enhancing Claim Verification via Pseudo-Subgraph Generation with Lightweight Specialized LLM
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22552](https://arxiv.org/abs/2505.22552)  
 **代码**: [https://github.com/HoangHoang1408/ClaimPKG](https://github.com/HoangHoang1408/ClaimPKG)  
 **领域**: 模型压缩  
-**关键词**: 知识图谱, 声明验证, 伪子图生成, Trie约束解码, LLM推理
+**关键词**: 知识图谱, 声明验证, 伪子图生成, Trie约束解码, LLM推理  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/](https://papernotes.org/ACL2025/model_compression/claimpkg_enhancing_claim_verification_via_pseudo-subgraph_generation_with_lightw/)  
 
 ## 一句话总结
 

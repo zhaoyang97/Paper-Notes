@@ -13,13 +13,17 @@ tags:
   - "伪影分类体系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10652](https://arxiv.org/abs/2512.10652)  
 **代码**: [https://j1anglin.github.io/TriDF/](https://j1anglin.github.io/TriDF/)  
 **领域**: 幻觉检测  
-**关键词**: 深度伪造检测, 可解释检测, 多模态大模型, 幻觉评估, 伪影分类体系
+**关键词**: 深度伪造检测, 可解释检测, 多模态大模型, 幻觉评估, 伪影分类体系  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/](https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/)  
 
 ## 一句话总结
 提出TriDF——首个从感知 (Perception)、检测 (Detection) 和幻觉 (Hallucination) 三个维度综合评估可解释深度伪造检测的基准，包含55K高质量样本覆盖16种DeepFake类型和3种模态，揭示了准确感知是可靠检测的基础但幻觉会严重破坏决策的三方耦合关系。

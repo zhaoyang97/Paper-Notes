@@ -13,13 +13,17 @@ tags:
   - "时序 token 传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RELO: Reinforcement Learning to Localize for Visual Object Tracking
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07379](https://arxiv.org/abs/2605.07379)  
 **代码**: https://github.com/Multimedia-Analytics-Laboratory/RELO (有)  
 **领域**: 视频理解 / 视觉目标跟踪 / 强化学习  
-**关键词**: 视觉跟踪, RL 定位, MDP, AUC 奖励, 时序 token 传播
+**关键词**: 视觉跟踪, RL 定位, MDP, AUC 奖励, 时序 token 传播  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/](https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/)  
 
 ## 一句话总结
 RELO 把视觉单目标跟踪中"哪里是目标"这件事重构成一个空间特征图上的 MDP,把每个空间位置当作 action,用 actor-critic + IoU/AUC 直接奖励替换掉传统的手工中心热图监督,并配合"先 warmup 回归 + 层对齐时序 token 传播"两个稳定化设计,在 LaSOText 上以 57.5% AUC 拿到 SOTA。

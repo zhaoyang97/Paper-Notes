@@ -14,12 +14,16 @@ tags:
   - "提升式规划 (lifted planning)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Language PDDL (NL-PDDL): Open-world Goal-oriented Commonsense Regression Planning in Embodied AI
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/D3Mlab/NL-PDDL](https://github.com/D3Mlab/NL-PDDL)  
 **领域**: LLM Agent / 具身规划  
 **关键词**: PDDL, 回归规划 (regression planning), 开放世界规划, 常识蕴含, 具身 AI, 提升式规划 (lifted planning)  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/](https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/)  
 
 ## 一句话总结
 把经典 PDDL 的符号谓词替换成"带类型的自然语言谓词"，再用 LLM 蕴含判断驱动一阶回归规划，从而在部分可观测、目标与动作描述不对齐的开放世界里既保住符号规划的正确性，又获得 LLM 的常识泛化能力。

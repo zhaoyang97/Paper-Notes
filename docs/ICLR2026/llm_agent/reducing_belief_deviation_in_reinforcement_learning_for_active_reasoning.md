@@ -13,13 +13,17 @@ tags:
   - "credit assignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.12264](https://arxiv.org/abs/2510.12264)  
 **代码**: [https://github.com/unimpor/T3](https://github.com/unimpor/T3)  
 **领域**: LLM Agent  
-**关键词**: active reasoning, reinforcement-learning, LLM agent, belief tracking, POMDP, credit assignment
+**关键词**: active reasoning, reinforcement-learning, LLM agent, belief tracking, POMDP, credit assignment  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/](https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/)  
 
 ## 一句话总结
 

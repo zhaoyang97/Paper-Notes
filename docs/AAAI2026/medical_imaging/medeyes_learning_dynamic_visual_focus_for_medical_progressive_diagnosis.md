@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedEyes: Learning Dynamic Visual Focus for Medical Progressive Diagnosis
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.22018](https://arxiv.org/abs/2511.22018)  
 **代码**: [GitHub](https://github.com/zhcz328/MedEyes)  
 **领域**: 医学图像  
-**关键词**: 医学VQA, 强化学习, 视觉思维链, 动态注意力, GRPO
+**关键词**: 医学VQA, 强化学习, 视觉思维链, 动态注意力, GRPO  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/](https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/)  
 
 ## 一句话总结
 提出 MedEyes，一个混合策略强化学习框架，通过注视引导推理导航器（GRN）模拟临床医生"扫描-钻探"的诊断视觉搜索模式，结合置信度值采样器（CVS）和双流 GRPO 优化，实现动态视觉聚焦的医学渐进式诊断推理，在五个医学 VQA 基准上平均提升 8.5pp。

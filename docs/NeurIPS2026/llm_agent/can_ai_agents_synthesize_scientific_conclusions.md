@@ -13,6 +13,9 @@ tags:
   - "循证医学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can AI Agents Synthesize Scientific Conclusions?
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mWOGkdnMZp](https://openreview.net/forum?id=mWOGkdnMZp)  
 **代码**: [https://github.com/hayoungjungg/SciConBench](https://github.com/hayoungjungg/SciConBench)  
 **领域**: LLM Agent  
-**关键词**: 科学结论综合, AI Agent 评测, 数据泄露防护, 事实精准率与召回率, 循证医学
+**关键词**: 科学结论综合, AI Agent 评测, 数据泄露防护, 事实精准率与召回率, 循证医学  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/](https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/)  
 
 ## 一句话总结
 论文提出了包含 9,110 道循证医学系统评价问答对的大规模动态评测基准 SciConBench、隔离真实文献的无污染沙箱 SciConHarness 以及经专家校准的原子事实评测管线，系统评估了 8 款前沿模型与深度研究 Agent，揭示了在杜绝数据泄露的真实科研综合场景下当前 Agent 的事实 F1 仅有 0.337 的严峻短板。

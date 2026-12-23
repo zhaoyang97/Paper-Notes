@@ -13,13 +13,17 @@ tags:
   - "开源模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.18951](https://arxiv.org/abs/2506.18951)  
 **代码**: [https://bird-critic.github.io/](https://bird-critic.github.io/)  
 **领域**: AI安全  
-**关键词**: SQL调试, LLM Agent, 数据库安全, 代码修复, 开源模型
+**关键词**: SQL调试, LLM Agent, 数据库安全, 代码修复, 开源模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/](https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/)  
 
 ## 一句话总结
 

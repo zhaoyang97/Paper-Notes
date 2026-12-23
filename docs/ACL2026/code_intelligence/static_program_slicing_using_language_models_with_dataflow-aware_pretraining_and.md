@@ -13,13 +13,17 @@ tags:
   - "静态分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Static Program Slicing Using Language Models With Dataflow-Aware Pretraining and Constrained Decoding
 
 **会议**: ACL2026  
 **arXiv**: [2604.26961](https://arxiv.org/abs/2604.26961)  
 **代码**: https://anonymous.4open.science/r/staticsliceT5-4E22  
 **领域**: 代码智能 / 程序分析  
-**关键词**: 程序切片、数据流预训练、约束解码、CodeT5+、静态分析
+**关键词**: 程序切片、数据流预训练、约束解码、CodeT5+、静态分析  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/](https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/)  
 
 ## 一句话总结
 Sliceformer 把静态程序切片重写为小型代码语言模型的 seq2seq 任务，通过数据流感知预训练学习依赖关系，并用词法与语法约束解码防止幻觉，在 Java 和 Python 切片基准上显著提升 ExactMatch。

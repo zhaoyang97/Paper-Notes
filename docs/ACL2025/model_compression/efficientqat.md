@@ -12,13 +12,17 @@ tags:
   - "step size"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/efficientqat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/efficientqat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientQAT: Efficient Quantization-Aware Training for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2407.11062](https://arxiv.org/abs/2407.11062)  
 **代码**: [https://github.com/OpenGVLab/EfficientQAT](https://github.com/OpenGVLab/EfficientQAT)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: quantization-aware training, LLM compression, block-wise training, low-bit quantization, step size
+**关键词**: quantization-aware training, LLM compression, block-wise training, low-bit quantization, step size  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/efficientqat/](https://papernotes.org/ACL2025/model_compression/efficientqat/)  
 
 ## 一句话总结
 EfficientQAT 提出两阶段 QAT 框架——先逐块训练所有参数（Block-AP）提供良好初始化，再端到端训练量化参数（E2E-QP）捕获跨块交互，在单张 A100 上 41 小时完成 Llama-2-70B 的 2-bit 量化，精度仅降 3 点。

@@ -13,13 +13,17 @@ tags:
   - "CNN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Linear to Nonlinear: Provable Weak-to-Strong Generalization through Feature Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24812](https://arxiv.org/abs/2510.24812)  
 **代码**: 无  
 **领域**: 学习理论 / 超对齐  
-**关键词**: 弱到强泛化, 超级对齐, benign overfitting, 特征学习, CNN
+**关键词**: 弱到强泛化, 超级对齐, benign overfitting, 特征学习, CNN  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/](https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/)  
 
 ## 一句话总结
 本文首次在非线性特征学习设定（线性 CNN → 两层 ReLU CNN）下严格分析了 weak-to-strong 泛化现象，揭示了数据匮乏和数据丰富两种机制下的不同行为：前者通过良性过拟合实现泛化（或因有害过拟合失败），后者通过早停的标签纠正实现泛化（但过训练会退化）。

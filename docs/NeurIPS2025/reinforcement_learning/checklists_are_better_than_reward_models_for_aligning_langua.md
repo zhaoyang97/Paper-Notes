@@ -14,13 +14,17 @@ tags:
   - "对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Checklists Are Better Than Reward Models For Aligning Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.18624](https://arxiv.org/abs/2507.18624)  
 **代码**: 已开源（WildChecklists 数据集 + 模型 + 代码）  
 **领域**: 强化学习  
-**关键词**: RLCF, checklist, 奖励模型, DPO, 指令遵循, 对齐
+**关键词**: RLCF, checklist, 奖励模型, DPO, 指令遵循, 对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/](https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/)  
 
 ## 一句话总结
 提出 Reinforcement Learning from Checklist Feedback (RLCF)，将指令分解为动态生成的 yes/no checklist，结合 AI judge 和代码验证器逐项评分后做 DPO 训练，在 5 个 benchmark 上一致性提升 Qwen2.5-7B-Instruct，是唯一在所有 benchmark 上都有正收益的方法（FollowBench +4pt, InFoBench +6pt, Arena-Hard +3pt）。

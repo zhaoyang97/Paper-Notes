@@ -13,13 +13,17 @@ tags:
   - "边界框回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectify the Regression Bias in Long-Tailed Object Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.15885](https://arxiv.org/abs/2401.15885)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 长尾目标检测, 回归偏差, 类别不可知, LVIS, 边界框回归
+**关键词**: 长尾目标检测, 回归偏差, 类别不可知, LVIS, 边界框回归  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)  
 
 ## 一句话总结
 

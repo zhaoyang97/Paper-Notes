@@ -13,6 +13,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: 视频生成 / 指令引导视频编辑评测  
 **关键词**: 指令引导视频编辑, 视频编辑评测, 多模态大模型评估, 视频保真度, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/](https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/)  
 
 ## 一句话总结
 IVEBench 构建了一个专门面向 instruction-guided video editing 的现代评测套件，用 600 个高质量源视频、8 大类 35 小类编辑指令和视频质量 / 指令遵循 / 视频保真度三维指标，系统暴露了现有视频编辑模型在复杂指令遵循和高保真编辑上的短板。

@@ -12,6 +12,9 @@ tags:
   - "视觉-语言对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/llava-kd_a_framework_of_distilling_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/llava-kd_a_framework_of_distilling_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-KD: A Framework of Distilling Multimodal Large Language Models
 
 **会议**: ICCV2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/Fantasyele/LLaVA-KD)  
 **领域**: 多模态VLM  
 **关键词**: 知识蒸馏, 多模态大模型, 小模型训练, 视觉-语言对齐  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/llava-kd_a_framework_of_distilling_multimodal_large_language_models/](https://papernotes.org/ICCV2025/multimodal_vlm/llava-kd_a_framework_of_distilling_multimodal_large_language_models/)  
 
 ## 一句话总结
 

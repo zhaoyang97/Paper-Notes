@@ -13,13 +13,17 @@ tags:
   - "列表式奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-WoM: Retrieval-augmented World Model for Computer-use Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ZaoXB3MdP](https://openreview.net/forum?id=5ZaoXB3MdP)  
 **代码**: 待确认  
 **领域**: Agent / 计算机操作智能体 / 世界模型 / 检索增强  
-**关键词**: 世界模型, 计算机操作智能体, 检索增强, 长程规划, 列表式奖励
+**关键词**: 世界模型, 计算机操作智能体, 检索增强, 长程规划, 列表式奖励  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/](https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/)  
 
 ## 一句话总结
 作者先系统验证「LLM 当世界模型」短程能行、长程崩，再提出 R-WoM——用外部教程检索把世界模型的多步想象和奖励估计「接地」，在 OSWorld / WebArena 上相对最强基线提升最高 23.4%，且越是长程优势越明显。

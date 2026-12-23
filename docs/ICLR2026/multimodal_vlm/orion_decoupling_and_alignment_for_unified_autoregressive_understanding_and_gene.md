@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORION: Decoupling and Alignment for Unified Autoregressive Understanding and Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PP7j0xvvUB](https://openreview.net/forum?id=PP7j0xvvUB)  
 **代码**: 待确认（作者声明将开源全部代码/数据/模型）  
 **领域**: 多模态VLM / 统一理解与生成  
-**关键词**: 统一多模态大模型, 自回归, 语义-结构冲突, 表征对齐, 知识蒸馏
+**关键词**: 统一多模态大模型, 自回归, 语义-结构冲突, 表征对齐, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/](https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/)  
 
 ## 一句话总结
 ORION 指出"单体自回归"统一多模态大模型在同时学理解与生成时存在**语义-结构表征冲突**（理解要语义可分、生成要低层可重建，二者在共享表征里互相拉扯），用一个**非线性视觉头解耦** + 一个**表征一致性蒸馏损失对齐**，再配三阶段渐进训练，让纯单体自回归骨干在不加任何任务专用参数的情况下，理解与生成都打平甚至超过更复杂的统一模型。

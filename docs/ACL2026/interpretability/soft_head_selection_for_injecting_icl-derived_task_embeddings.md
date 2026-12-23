@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SITE: Soft Head Selection for Injecting ICL-Derived Task Embeddings
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.20906](https://arxiv.org/abs/2507.20906)  
 **代码**: [https://github.com/SNU-DRL/Soft_Injection](https://github.com/SNU-DRL/Soft_Injection)  
 **领域**: 可解释性 / 参数高效适配  
-**关键词**: 注意力头选择, 任务嵌入, 上下文学习, 激活补丁, 参数高效
+**关键词**: 注意力头选择, 任务嵌入, 上下文学习, 激活补丁, 参数高效  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/](https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/)  
 
 ## 一句话总结
 

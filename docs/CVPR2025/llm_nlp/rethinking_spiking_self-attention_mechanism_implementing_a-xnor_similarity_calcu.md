@@ -13,12 +13,16 @@ tags:
   - "能效计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Spiking Self-Attention Mechanism: Implementing a-XNOR Similarity Calculation in Spiking Transformers
 
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 脉冲神经网络, 脉冲Transformer, 自注意力机制, XNOR相似度, 能效计算
+**关键词**: 脉冲神经网络, 脉冲Transformer, 自注意力机制, XNOR相似度, 能效计算  
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/](https://papernotes.org/CVPR2025/llm_nlp/rethinking_spiking_self-attention_mechanism_implementing_a-xnor_similarity_calcu/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可解释取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locate-Then-Examine: Grounded Region Reasoning Improves Detection of AI-Generated Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: AIGC检测 / 多模态VLM  
-**关键词**: AI生成图像检测、区域定位、VLM取证推理、GRPO强化学习、可解释取证
+**关键词**: AI生成图像检测、区域定位、VLM取证推理、GRPO强化学习、可解释取证  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/](https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/)  
 
 ## 一句话总结
 LTE 让视觉语言模型先"全局扫描定位可疑区域"再"放大裁剪复核给出最终判定"，把一次性分类升级为两阶段的区域接地（region-grounded）推理，并配套构建带框级标注与取证解释的 TRACE 数据集，在准确率、鲁棒性和可解释性上同时获得提升。

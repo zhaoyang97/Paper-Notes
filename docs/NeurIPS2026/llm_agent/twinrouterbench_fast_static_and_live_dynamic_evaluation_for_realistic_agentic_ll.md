@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18859](https://arxiv.org/abs/2605.18859)  
 **代码**: [https://github.com/CommonstackAI/TwinRouterBench](https://github.com/CommonstackAI/TwinRouterBench)  
 **领域**: 大模型智能体  
-**关键词**: LLM routing, Agentic LLM, SWE-bench, 成本优化, 基准测试
+**关键词**: LLM routing, Agentic LLM, SWE-bench, 成本优化, 基准测试  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/)  
 
 ## 一句话总结
 提出了首个面向真实多轮长上下文 Agent 场景的单步级模型路由基准 TwinRouterBench，通过包含 970 个执行验证前缀的离线静态轨与 100 例 SWE-bench Verified 在线动态轨，实现了无在线 LLM Judge 的毫秒级离线评估与真实成本验证，训练得到的路由策略在保持相近解决率下降低了 53.1% 的 API 支出。

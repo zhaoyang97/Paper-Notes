@@ -13,6 +13,9 @@ tags:
   - "异步流水线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E$^2$-SCI: Elastic Edge-Cloud Speculative Decoding via Credit Inertia
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM效率 / 投机解码  
 **关键词**: 投机解码, 边云协同, 自适应阈值, 信用惯性, 异步流水线  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/](https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/)  
 
 ## 一句话总结
 本文发现边云投机解码中相邻窗口的 token 接受率存在强时序一致性（称为"信用惯性"），据此用历史接受率动态调节验证阈值，再配合异步流水线（PLC）把草稿生成与云端验证并行起来，在 DeepSeek-R1-Distill-Qwen (1.5B/32B) 上达到 9.4+ tokens/s、相对 FSD 基线提速 88.5% 且不损精度。

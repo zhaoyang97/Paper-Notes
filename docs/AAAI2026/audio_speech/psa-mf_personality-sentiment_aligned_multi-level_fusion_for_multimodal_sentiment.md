@@ -14,6 +14,9 @@ tags:
   - "个性化情感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis
 
 **会议**: AAAI2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 音频语音  
 **关键词**: 多模态情感分析, 人格-情感对齐, 多层融合, 对比学习, BERT, 个性化情感  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/](https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/)  
 
 ## 一句话总结
 

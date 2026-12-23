@@ -13,13 +13,17 @@ tags:
   - "z-score"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Token Choice for Code Watermarking: An RL Approach
 
 **会议**: ICML 2026  
 **arXiv**: [2508.11925](https://arxiv.org/abs/2508.11925)  
 **代码**: https://github.com/TimeLovercc/CodeTracer (有)  
 **领域**: 安全  
-**关键词**: 代码水印, GRPO, Gumbel-Top-k, 直通估计, z-score
+**关键词**: 代码水印, GRPO, Gumbel-Top-k, 直通估计, z-score  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/](https://papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/)  
 
 ## 一句话总结
 CodeTracer 在冻结的 code LLM 旁边挂一个小的 watermark policy 网络，用 GRPO + 双奖励（执行通过 + z-score）+ Gumbel-Top-k 直通估计联合学习"在哪个 token 位置加水印、选哪一组 green token"，在几乎不掉 Pass@1 的前提下把代码水印的检测 AUROC 从 ~70% 抬到 ~78%。

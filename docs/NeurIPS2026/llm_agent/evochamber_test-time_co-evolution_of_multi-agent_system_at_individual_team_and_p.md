@@ -13,6 +13,9 @@ tags:
   - "涌现专业化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVOCHAMBER: Test-Time Co-evolution of Multi-Agent System at Individual, Team, and Population Scales
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=jNJFL5PPGJ](https://openreview.net/forum?id=jNJFL5PPGJ)  
 **代码**: [https://github.com/Mercury7353/EvoChamber](https://github.com/Mercury7353/EvoChamber)  
 **领域**: 大语言模型智能体  
-**关键词**: 多智能体系统、测试时演化、协同梦境、非对称知识迁移、涌现专业化
+**关键词**: 多智能体系统、测试时演化、协同梦境、非对称知识迁移、涌现专业化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/](https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/)  
 
 ## 一句话总结
 提出无需梯度更新的测试时多智能体协同演化框架 EvoChamber，通过个体经验归档、小队角色动态组建与结构选择、以及基于协同梦境（CoDream）的非对称知识蒸馏与生命周期管理，在多任务流中自发涌现稳定的生态位专家。

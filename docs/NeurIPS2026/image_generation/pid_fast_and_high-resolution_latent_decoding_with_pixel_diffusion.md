@@ -13,6 +13,9 @@ tags:
   - "早期终止解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tkGw4mDy71](https://openreview.net/forum?id=tkGw4mDy71)  
 **论文**: [https://research.nvidia.com/labs/sil/projects/pid/](https://research.nvidia.com/labs/sil/projects/pid/)  
 **领域**: 图像生成  
-**关键词**: 潜在扩散模型, 像素扩散解码器, 高分辨率图像合成, DMD2蒸馏, 早期终止解码
+**关键词**: 潜在扩散模型, 像素扩散解码器, 高分辨率图像合成, DMD2蒸馏, 早期终止解码  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/](https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/)  
 
 ## 一句话总结
 PiD 将潜在空间到像素空间的解码过程重构为条件像素扩散模型，将潜在解码与超分辨率上采样统一为单一生成模块，并通过噪声感知门控和 DMD2 蒸馏实现 4 步极速 2K/4K 像素级高质量图像重建。

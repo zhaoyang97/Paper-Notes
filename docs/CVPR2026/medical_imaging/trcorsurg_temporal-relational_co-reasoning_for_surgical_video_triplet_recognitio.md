@@ -13,13 +13,17 @@ tags:
   - "一致性评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TRCoRSurg_Temporal-Relational_Co-Reasoning_for_Surgical_Video_Triplet_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/Neesky/TRCoRSurg  
 **领域**: 医学图像 / 手术视频理解  
-**关键词**: 手术三元组识别, 标签相关性, 时序-关系协同推理, 共现先验, 一致性评测
+**关键词**: 手术三元组识别, 标签相关性, 时序-关系协同推理, 共现先验, 一致性评测  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/](https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/)  
 
 ## 一句话总结
 TRCoRSurg 把手术视频里 `<器械, 动作, 目标>` 三元组识别拆成"帧内标签依赖 + 帧间时序语义"两条线，用 GCN 建标签图（节点融合语义先验与 CAM 视觉证据、边由 MS-CAMRE 自适应学共现）再用双向门控注意力 BTRFA 让时序与关系两路互相校正，在 CholecT45 / ProstaTD 上 APIVT 分别提升 5.1% / 7.8%，并提出 TCER 指标专门衡量三元组组合一致性。

@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Stream Network for Combinatorial Explosion Problem in Deformable Medical Image Registration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ShaochenBi/DySNet  
 **领域**: 医学图像  
 **关键词**: 可变形配准, 动态感受野, 动态权重, 组合爆炸, 注意力机制  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/](https://papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/)  
 
 ## 一句话总结
 针对可变形医学图像配准（DMIR）因「双图输入」导致的特征关系组合爆炸问题，本文提出 DySNet，用 AdSB 模块动态变形感受野（缩小搜索空间）+ DySA 模块动态生成注意力权重（校准搜索方向），把两路动态机制统一进一个动态卷积核，在 3D 心脏 CT / 3D&2D 脑 MRI 三个任务上平均 Dice 达 82.0%，全面超过 8 个 SOTA。

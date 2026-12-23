@@ -12,13 +12,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabXEval: Why this is a Bad Table? An eXhaustive Rubric for Table Evaluation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22176](https://arxiv.org/abs/2505.22176)  
 **代码**: 有 ([https://coral-lab-asu.github.io/tabxeval/](https://coral-lab-asu.github.io/tabxeval/))  
 **领域**: NLP / 表格评估  
-**关键词**: 表格评估, rubric, 结构对齐, 语义比较, LLM-as-Judge
+**关键词**: 表格评估, rubric, 结构对齐, 语义比较, LLM-as-Judge  
+**网页版**: [https://papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/](https://papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/)  
 
 ## 一句话总结
 

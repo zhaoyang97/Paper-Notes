@@ -15,6 +15,9 @@ tags:
   - "前门调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Models for Causal Inference via Prior-Data Fitted Networks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/yccm/CausalFM](https://github.com/yccm/CausalFM)  
 **领域**: 因果推断 / 表格基础模型 / In-Context Learning  
 **关键词**: PFN, 因果推断, CATE, 结构因果模型, 贝叶斯推断, 工具变量, 前门调整  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/](https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/)  
 
 ## 一句话总结
 CausalFM 把"表格基础模型"PFN 搬到因果推断：用结构因果模型（SCM）造合成先验、在合成数据上预训练一个 Transformer，使其能在不重训的情况下，通过 in-context learning 对后门 / 前门 / 工具变量三类设定直接给出贝叶斯式的 CATE 估计。

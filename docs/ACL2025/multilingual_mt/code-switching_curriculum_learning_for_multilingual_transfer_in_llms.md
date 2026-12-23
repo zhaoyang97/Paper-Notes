@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/code-switching_curriculum_learning_for_multilingual_transfer_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/code-switching_curriculum_learning_for_multilingual_transfer_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code-Switching Curriculum Learning for Multilingual Transfer in LLMs
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2411.02460](https://arxiv.org/abs/2411.02460)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 语码转换, 课程学习, 多语言迁移, 跨语言对齐, 低资源语言
+**关键词**: 语码转换, 课程学习, 多语言迁移, 跨语言对齐, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/code-switching_curriculum_learning_for_multilingual_transfer_in_llms/](https://papernotes.org/ACL2025/multilingual_mt/code-switching_curriculum_learning_for_multilingual_transfer_in_llms/)  
 
 ## 一句话总结
 

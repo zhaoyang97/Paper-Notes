@@ -14,13 +14,17 @@ tags:
   - "时序 PageRank"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoReTTA: A Low Resource Framework To Poison Continuous Time Dynamic Graphs
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07379](https://arxiv.org/abs/2511.07379)  
 **代码**: [https://github.com/ansh997/LoReTTA](https://github.com/ansh997/LoReTTA)  
 **领域**: 时间序列 / 图神经网络安全  
-**关键词**: 时序图神经网络, 对抗攻击, 数据投毒, 连续时间动态图, 图稀疏化, 时序 PageRank
+**关键词**: 时序图神经网络, 对抗攻击, 数据投毒, 连续时间动态图, 图稀疏化, 时序 PageRank  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/](https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/)  
 
 ## 一句话总结
 提出 LoReTTA，一种无需代理模型的两阶段对抗投毒攻击框架：先通过 16 种时序重要性度量稀疏化高影响力边，再用保度数负采样算法替换对抗边，在 4 个数据集 × 4 个 TGNN 模型上平均降低 29.47% 性能，同时逃避 4 种异常检测系统且抵御 4 种防御方法。

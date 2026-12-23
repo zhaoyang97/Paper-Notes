@@ -13,13 +13,17 @@ tags:
   - "财报电话会议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeFine: Decision-Making with Analogical Reasoning over Factor Profiles
 
 **会议**: ACL 2025  
 **arXiv**: [2410.01772](https://arxiv.org/abs/2410.01772)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 类比推理, 决策, 因子画像, Bradley-Terry模型, 财报电话会议
+**关键词**: 类比推理, 决策, 因子画像, Bradley-Terry模型, 财报电话会议  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/](https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/)  
 
 ## 一句话总结
 提出 DeFine 框架，从财报电话会议等复杂场景的语音转录文本中构建概率因子画像(factor profile)，结合 Bradley-Terry 模型识别关键因子并通过因子画像间的 KL 散度做类比推理，用于辅助 LLM 在不确定性下做投资决策，准确率和 F1 均超越基线。

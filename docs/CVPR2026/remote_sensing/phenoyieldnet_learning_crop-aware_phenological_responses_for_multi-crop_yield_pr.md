@@ -13,13 +13,17 @@ tags:
   - "对比自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhenoYieldNet: Learning Crop-Aware Phenological Responses for Multi-Crop Yield Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_PhenoYieldNet_Learning_Crop-Aware_Phenological_Responses_for_Multi-Crop_Yield_Prediction_CVPR_2026_paper.html)  
 **代码**: https://github.com/roroyo/PhenoYieldNet  
 **领域**: 遥感 / 农业作物估产  
-**关键词**: 多作物估产, 作物物候, 时序注意力, 遥感基础模型, 对比自适应
+**关键词**: 多作物估产, 作物物候, 时序注意力, 遥感基础模型, 对比自适应  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/](https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/)  
 
 ## 一句话总结
 PhenoYieldNet 用一套统一模型做多作物县级产量预测：靠一个「作物物候库」给每种作物分配可学习的查询向量，再用「作物物候注意力」把时序特征分解成长期趋势与短期波动并注入到注意力偏置里，配合两阶段的时序对比自适应把遥感基础模型迁移到农业时序，在 CropNet / MODIS 上全面超过单作物与多作物 SOTA。

@@ -12,6 +12,9 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2510.02300](https://arxiv.org/abs/2510.02300)  
 **代码**: [https://raywang4.github.io/equilibrium_matching/](https://raywang4.github.io/equilibrium_matching/)  
 **领域**: 图像生成  
-**关键词**: 平衡态匹配, 隐式能量模型, 优化采样, 流匹配, 图像生成
+**关键词**: 平衡态匹配, 隐式能量模型, 优化采样, 流匹配, 图像生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/](https://papernotes.org/NeurIPS2026/image_generation/equilibrium_matching_generative_modeling_with_implicit_energy-based_models/)  
 
 ## 一句话总结
 Equilibrium Matching (EqM) 摒弃了扩散与流匹配模型对时间/噪声条件的依赖及非平衡动力学，通过构造在真实数据流形处梯度消失的目标场来学习隐式能量景观的平衡态梯度，使推理生成转化为自适应步长的梯度下降优化，在 ImageNet 256×256 上取得 1.90 FID 并原生支持部分加噪去噪与无监督 OOD 检测。

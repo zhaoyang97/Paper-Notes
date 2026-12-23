@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOREVER: Forgetting Curve-Inspired Memory Replay for Language Model Continual Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03938](https://arxiv.org/abs/2601.03938)  
 **代码**: https://github.com/WoodScene/FOREVER  
 **领域**: 持续学习 / LLM / 记忆回放  
-**关键词**: 遗忘曲线, 模型时间, 参数更新动态, 间隔重复, 灾难性遗忘
+**关键词**: 遗忘曲线, 模型时间, 参数更新动态, 间隔重复, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/](https://papernotes.org/ACL2026/llm_pretraining/forever_forgetting_curve-inspired_memory_replay_for_language_model_continual_lea/)  
 
 ## 一句话总结
 作者把 Ebbinghaus 遗忘曲线的"间隔回放"思路从"训练步数"重新对齐到"模型时间" (parameter update norm $\Delta_t = \|\Theta_t - \Theta_{t-1}\|_2$ 累积)——既用累积模型时间 $\tau_t$ 决定**何时回放**，又用最近更新强度 $\mu_t$ 与基线 $\mu_0$ 的不稳定比 $r_t$ 自适应控制**如何回放** (regularization 强度)；在 3 个 CL 基准、4 种 backbone (0.6B–13B) 上一致超越 SOTA，OP +1.2%、BWT +0.9% vs 最强 baseline VBM。

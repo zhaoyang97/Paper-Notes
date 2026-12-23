@@ -15,6 +15,9 @@ tags:
   - "机器遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hubble: A Model Suite to Advance the Study of LLM Memorization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://allegro-lab.github.io/hubble/](https://allegro-lab.github.io/hubble/)  
 **领域**: LLM Safety / 隐私与记忆  
 **关键词**: LLM 记忆、开源模型套件、版权、隐私、测试集污染、成员推断、机器遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/](https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/)  
 
 ## 一句话总结
 HUBBLE 是一套完全开源的 LLM 套件（1B/8B，100B/500B token），通过在预训练语料中**受控插入**版权段落、传记、测试集等"敏感扰动文本"并随机化重复次数，把过去只能在小模型上做的记忆性因果实验搬到接近商用规模的模型上，从而系统量化并给出缓解 LLM 记忆风险的最佳实践。

@@ -13,13 +13,17 @@ tags:
   - "reranker 预算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sequential Reranking: Reranker-Guided Search Improves Reasoning Intensive Retrieval
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fjw3OqdjTj](https://openreview.net/forum?id=Fjw3OqdjTj)  
 **代码**: https://github.com/xuhaike/Reranker-Guided-Search  
 **领域**: 信息检索 / 重排 / 推理密集型检索  
-**关键词**: reranker、近邻图搜索、bi-metric、推理密集型检索、reranker 预算
+**关键词**: reranker、近邻图搜索、bi-metric、推理密集型检索、reranker 预算  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/](https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/)  
 
 ## 一句话总结
 本文把"检索-重排"管线里那条死板的"top-k 顺序扫描"换成在文档相似度近邻图上的贪心搜索（Reranker-Guided-Search, RGS），让 reranker 优先去看那些"邻居已被判高分"的有潜力文档，从而在每个 query 只允许调用 reranker 100 次的预算下，在 BRIGHT/FollowIR/M-BEIR 三个推理密集型检索基准上分别比顺序重排提升 3.5/2.9/5.1 个 NDCG@10。

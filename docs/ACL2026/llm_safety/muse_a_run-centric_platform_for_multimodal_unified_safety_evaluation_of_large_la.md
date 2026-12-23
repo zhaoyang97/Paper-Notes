@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: A Run-Centric Platform for Multimodal Unified Safety Evaluation of Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2603.02482](https://arxiv.org/abs/2603.02482)  
 **代码**: 未公开仓库；论文仅给出 Demo 视频 https://youtu.be/xHTUJlXJSmc  
 **领域**: 多模态安全评测 / 音频语音 / 红队平台  
-**关键词**: 多模态安全评测、自动化红队、多轮越狱、跨模态攻击、LLM-as-Judge
+**关键词**: 多模态安全评测、自动化红队、多轮越狱、跨模态攻击、LLM-as-Judge  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/](https://papernotes.org/ACL2026/llm_safety/muse_a_run-centric_platform_for_multimodal_unified_safety_evaluation_of_large_la/)  
 
 ## 一句话总结
 MUSE 把跨模态 payload 生成、多轮红队攻击、统一模型路由和五级安全裁判整合成一个以 run 为中心的可复现实验平台，并用约 3700 次实验说明：多轮策略能击穿单轮几乎全拒答的多模态 LLM，而跨轮模态切换更像是加速防线松动的机制，不是普适提高最终 ASR 的银弹。

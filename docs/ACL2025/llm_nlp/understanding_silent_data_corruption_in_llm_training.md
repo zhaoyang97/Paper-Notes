@@ -13,13 +13,17 @@ tags:
   - "梯度噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Silent Data Corruption in LLM Training
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12340](https://arxiv.org/abs/2502.12340)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 静默数据损坏, LLM训练, 硬件故障, 训练稳定性, 梯度噪声
+**关键词**: 静默数据损坏, LLM训练, 硬件故障, 训练稳定性, 梯度噪声  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/](https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/)  
 
 ## 一句话总结
 

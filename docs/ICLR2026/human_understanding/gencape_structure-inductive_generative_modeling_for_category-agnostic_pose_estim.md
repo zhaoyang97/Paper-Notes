@@ -13,13 +13,17 @@ tags:
   - "少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCape: Structure-Inductive Generative Modeling for Category-Agnostic Pose Estimation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVjs6vNDhV](https://openreview.net/forum?id=IVjs6vNDhV)  
 **代码**: 无  
 **领域**: 人体理解 / 类别无关姿态估计  
-**关键词**: 类别无关姿态估计, 变分图自编码器, 潜在骨架结构, 贝叶斯融合, 少样本
+**关键词**: 类别无关姿态估计, 变分图自编码器, 潜在骨架结构, 贝叶斯融合, 少样本  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/](https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/)  
 
 ## 一句话总结
 GenCape 把类别无关姿态估计（CAPE）里的关键点骨架结构当作**潜在变量**来生成：用一个迭代式结构感知变分自编码器（i-SVAE）从支撑图像里推断实例特定的软邻接矩阵，再用组合图迁移（CGT）模块把多张采样图按不确定性与 query 相关性贝叶斯融合成一张 query 感知的图，从而**完全摆脱预定义骨架和文本先验**，在 MP-100 上 1-shot/5-shot 均刷出新 SOTA（mPCK 比 FMMP +1.59%）。

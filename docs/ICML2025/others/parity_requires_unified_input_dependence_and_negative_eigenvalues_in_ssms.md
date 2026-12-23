@@ -12,13 +12,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parity Requires Unified Input Dependence and Negative Eigenvalues in SSMs
 
 **会议**: ICML2025  
 **arXiv**: [2508.07395](https://arxiv.org/abs/2508.07395)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 状态空间模型, 奇偶校验, 表达力, 负特征值, Mamba
+**关键词**: 状态空间模型, 奇偶校验, 表达力, 负特征值, Mamba  
+**网页版**: [https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/](https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/)  
 
 ## 一句话总结
 从理论上证明了线性SSM（如S4/Mamba）无法计算奇偶校验(parity)函数——即使允许输入依赖参数化——除非状态转移矩阵包含负特征值，为SSM的表达力瓶颈提供了精确的数学刻画。

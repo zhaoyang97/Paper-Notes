@@ -14,13 +14,17 @@ tags:
   - "FLUX-Kontext"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit in 2D, Verify in 3D: Reinforcement Learning for Multi-view Consistent Scene Editing
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.03143](https://arxiv.org/abs/2603.03143)  
 **代码**: 将开源  
 **领域**: 图像生成  
-**关键词**: 3D场景编辑, 多视图一致性, 强化学习, VGGT, GRPO, FLUX-Kontext
+**关键词**: 3D场景编辑, 多视图一致性, 强化学习, VGGT, GRPO, FLUX-Kontext  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/](https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/)  
 
 ## 一句话总结
 RL3DEdit利用GRPO强化学习框架，以VGGT三维基础模型的置信度图和位姿预测作为几何感知奖励信号，无需成对3D编辑数据即可将FLUX-Kontext二维编辑器锚定到三维一致流形上，实现单遍推理的高效多视图一致3D场景编辑。

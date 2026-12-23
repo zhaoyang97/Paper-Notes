@@ -13,13 +13,17 @@ tags:
   - "原型网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientFSL: Enhancing Few-Shot Classification via Query-Only Tuning in Vision Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.08499](https://arxiv.org/abs/2601.08499)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 少样本学习, 参数高效微调, Vision Transformer, 查询式调优, 原型网络
+**关键词**: 少样本学习, 参数高效微调, Vision Transformer, 查询式调优, 原型网络  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/](https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/)  
 
 ## 一句话总结
 提出 EfficientFSL，一种针对 ViT 少样本分类的 query-only 参数高效微调框架，通过 Forward Block（解耦的主动/冻结子块）、Combine Block（自适应多层特征融合）和 SQ Attention Block（支持-查询分布对齐）三个模块，仅用1.25M~2.48M可训练参数即可在4个域内+6个跨域基准上达到 SOTA。

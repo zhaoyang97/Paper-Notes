@@ -13,13 +13,17 @@ tags:
   - "communication efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSL-SAGE: Accelerating Federated Split Learning via Smashed Activation Gradient Estimation
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23182](https://arxiv.org/abs/2505.23182)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: federated learning, split learning, gradient estimation, auxiliary model, communication efficiency
+**关键词**: federated learning, split learning, gradient estimation, auxiliary model, communication efficiency  
+**网页版**: [https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/](https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/)  
 
 ## 一句话总结
 本文提出 FSL-SAGE，一种联邦分裂学习算法，通过辅助模型估计服务端梯度反馈，在保持与 FedAvg 相当的 $O(1/\sqrt{T})$ 收敛速率的同时，大幅降低通信开销和客户端内存需求。

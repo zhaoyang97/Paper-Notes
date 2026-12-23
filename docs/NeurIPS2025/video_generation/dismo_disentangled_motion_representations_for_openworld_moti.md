@@ -13,6 +13,9 @@ tags:
   - "动作分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisMo: Disentangled Motion Representations for Open-World Motion Transfer
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://compvis.github.io/DisMo](https://compvis.github.io/DisMo) (项目页)  
 **领域**: 视频生成 / 运动迁移 / 表征学习  
 **关键词**: 运动解耦, 开放世界运动迁移, flow matching, 抽象运动表征, 动作分类  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/](https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/)  
 
 ## 一句话总结
 DisMo 通过双流架构（运动提取器 + 帧生成器）和图像空间重建目标，从原始视频中学习与外观、姿态、类别无关的抽象运动表征，实现跨类别/跨视角的开放世界运动迁移，并在零样本动作分类上大幅超越 V-JEPA 等视频表征模型。

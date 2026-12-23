@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/jasper_flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/jasper_flash_elastic_token_compression_and_progressive_distillation_for_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jasper-Flash: Elastic Token Compression and Progressive Distillation for Inference-Scalable Text Embedding Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1125/)  
 **代码**: [https://huggingface.co/infgrad/Jasper-Token-Compression-600M](https://huggingface.co/infgrad/Jasper-Token-Compression-600M)  
 **领域**: 模型压缩  
-**关键词**: 文本嵌入模型, 弹性标记压缩, 渐进式知识蒸馏, 多教师融合, 推理加速
+**关键词**: 文本嵌入模型, 弹性标记压缩, 渐进式知识蒸馏, 多教师融合, 推理加速  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/jasper_flash_elastic_token_compression_and_progressive_distillation_for_inferenc/](https://papernotes.org/EMNLP2026/model_compression/jasper_flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
 
 ## 一句话总结
 针对长文本嵌入检索中自注意力机制计算复杂度随序列长度二次增长的瓶颈，Jasper-Flash 提出了基于 MLP 与一维自适应平均池化的弹性标记压缩模块（ETC），并结合解耦的四阶段压缩自适应渐进式蒸馏策略（CAPD），在保持双语表征质量的同时将 1024 标记长文本的编码延迟由 24.24 ms 压缩至最低 4.48 ms。

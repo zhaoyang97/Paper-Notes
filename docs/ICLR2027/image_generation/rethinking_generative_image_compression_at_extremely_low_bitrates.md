@@ -13,6 +13,9 @@ tags:
   - "语义坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Generative Image Compression at Extremely Low Bitrates
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=FoWmPowLwj](https://openreview.net/forum?id=FoWmPowLwj)  
 **代码**: [https://github.com/LuizScarlet/RAE-CoD](https://github.com/LuizScarlet/RAE-CoD)  
 **领域**: 图像生成  
-**关键词**: 生成式图像压缩, 极低码率, 表征自编码器, 扩散模型, 语义坍缩
+**关键词**: 生成式图像压缩, 极低码率, 表征自编码器, 扩散模型, 语义坍缩  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/](https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/)  
 
 ## 一句话总结
 本文揭示了现有生成式图像压缩编解码器在推向极低码率（逼近 0 bit）时普遍出现的「语义坍缩」现象及其根源，提出构建在冻结 DINOv3 表征自编码器（RAE）空间、并直接对压缩条件做语义对齐的扩散编解码器 RAE-CoD，在 MSCOCO-30K 的 0.001–0.008 bpp 区间将五模型 VFM 相对特征 MSE 与 Fréchet 距离比分别降低至少 25.7% 和 69.1%，甚至在 16 bit 下仍能保持高语义可识别性与自然结构。

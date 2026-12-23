@@ -13,13 +13,17 @@ tags:
   - "泛化能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proximal Supervised Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hQtwQqYikp](https://openreview.net/forum?id=hQtwQqYikp)  
 **代码**: 基于开源 verl 框架实现（随补充材料提供）  
 **领域**: 对齐RLHF / LLM后训练 / 监督微调  
-**关键词**: 监督微调, 信任域, PPO裁剪, 熵坍缩, 泛化能力
+**关键词**: 监督微调, 信任域, PPO裁剪, 熵坍缩, 泛化能力  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/](https://papernotes.org/ICLR2026/reinforcement_learning/proximal_supervised_fine-tuning/)  
 
 ## 一句话总结
 PSFT 把标准 SFT 重新理解为"优势恒为正的策略梯度"，再借用 PPO 的裁剪式信任域机制给 SFT 的更新套上一个软约束，从而在保住目标任务性能的同时大幅缓解熵坍缩、保留模型的通用能力，并为后续 RL / DPO 阶段留出更大的优化空间。

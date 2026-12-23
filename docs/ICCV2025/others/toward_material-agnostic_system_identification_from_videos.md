@@ -12,13 +12,17 @@ tags:
   - "differentiable simulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Material-Agnostic System Identification from Videos
 
 **会议**: ICCV2025  
 **arXiv**: [2508.01112](https://arxiv.org/abs/2508.01112)  
 **代码**: [Skaldak/MASIV](https://github.com/Skaldak/MASIV)  
 **领域**: 物理仿真 / 系统辨识 / 可微渲染  
-**关键词**: system identification, neural constitutive model, material point method, 3D Gaussian splatting, differentiable simulation
+**关键词**: system identification, neural constitutive model, material point method, 3D Gaussian splatting, differentiable simulation  
+**网页版**: [https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/](https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "时空关系解析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointRePar: SpatioTemporal Point Relation Parsing for Robust Category-Unified 3D Tracking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DLcnrY5Uqo](https://openreview.net/forum?id=DLcnrY5Uqo)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 3D单目标跟踪, 点云, 类别统一, Mamba, 时空关系解析
+**关键词**: 3D单目标跟踪, 点云, 类别统一, Mamba, 时空关系解析  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/](https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/)  
 
 ## 一句话总结
 PointRePar 是一个"类别统一"的 3D 单目标跟踪器：用 Mamba 搭建的 U 型空间关系解析骨干 + 动态特征聚合学到更可分的形状特征，再用点级 / 框级双层时序解析捕捉运动，配合稀疏自适应的高斯扰动训练，使得一个模型联合训练所有类别就能超过此前的类别统一方法 CUTrack，并与逐类别训练的 SOTA 掰手腕。

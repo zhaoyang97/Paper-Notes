@@ -13,13 +13,17 @@ tags:
   - "OCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressive Power of Permutation-Equivariant Weight-Space Networks
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.01083](https://arxiv.org/abs/2602.01083)  
 **代码**: https://github.com/dayanadir/capacity_increase_inr_editing_experiment  
 **领域**: 权重空间学习 / 表达力理论 / 等变神经网络  
-**关键词**: weight-space learning, permutation equivariance, universality, INR editing, OCE
+**关键词**: weight-space learning, permutation equivariance, universality, INR editing, OCE  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/](https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/)  
 
 ## 一句话总结
 本文为操作在 MLP 权重上的置换等变 weight-space 网络（DWS / NFN / GMN / NG-GNN 等）建立了首个系统的表达力理论，证明这些架构在表达力上几乎完全等价，并在"general position"假设下对四种逼近场景（函数空间泛函/算子、置换不变泛函、置换等变算子）给出了普适性刻画；由理论得出的简单修改 OCE（输出端 ensemble 多个 MLP）在 INR 编辑基准上相对 SOTA 提升 34%。

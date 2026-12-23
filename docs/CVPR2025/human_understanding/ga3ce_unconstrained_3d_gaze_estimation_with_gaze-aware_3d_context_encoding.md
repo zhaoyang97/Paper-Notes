@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GA3CE: Unconstrained 3D Gaze Estimation with Gaze-Aware 3D Context Encoding
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.10671](https://arxiv.org/abs/2505.10671)  
 **代码**: [https://woven-visionai.github.io/ga3ce-project](https://woven-visionai.github.io/ga3ce-project) (项目页)  
 **领域**: 人体理解  
-**关键词**: 3D注视估计, 自我中心变换, 位置编码, 场景理解, Transformer
+**关键词**: 3D注视估计, 自我中心变换, 位置编码, 场景理解, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/](https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/)  
 
 ## 一句话总结
 提出 GA3CE 方法，通过将主体 3D 姿态和场景物体位置编码到以主体为中心的自我中心空间中，并设计方向-距离分解的 D3 位置编码，在 Transformer 中学习 3D 注视方向与场景上下文的空间关系，在无约束设置下将 3D 注视角度误差降低 13%–37%。

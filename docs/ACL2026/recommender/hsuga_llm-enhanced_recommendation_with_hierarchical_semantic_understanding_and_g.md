@@ -13,13 +13,17 @@ tags:
   - "分组自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.11662](https://arxiv.org/abs/2605.11662)  
 **代码**: HSUGA (GitHub, 名称已给但链接未在原文 PDF 中给出)  
 **领域**: 推荐系统 / LLM 增强序列推荐 / 长尾用户  
-**关键词**: 序列推荐, LLM 语义嵌入, 阶段式偏好演化, 编辑操作, 分组自蒸馏
+**关键词**: 序列推荐, LLM 语义嵌入, 阶段式偏好演化, 编辑操作, 分组自蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/](https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/)  
 
 ## 一句话总结
 HSUGA 把 LLM 增强序列推荐的两个核心环节拆开来打补丁：用"阶段式 + 四类原子编辑（Add/Delete/Update/Retain）"的 HSU 模块把长交互序列的语义抽取做稳，再用按活跃度分组（20% 头部 / 80% 长尾）的 GAA 自蒸馏对齐解决长尾用户欠监督、活跃用户过对齐的问题，在 Steam/Fashion/Beauty 三个数据集 + GRU4Rec/BERT4Rec/SASRec 三个 backbone 上即插即用都涨点。

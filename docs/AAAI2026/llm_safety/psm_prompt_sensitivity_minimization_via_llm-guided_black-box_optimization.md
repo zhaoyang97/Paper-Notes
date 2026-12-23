@@ -13,13 +13,17 @@ tags:
   - "防御盾牌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSM: Prompt Sensitivity Minimization via LLM-Guided Black-Box Optimization
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.16209](https://arxiv.org/abs/2511.16209)  
 **代码**: [github.com/psm-defense/psm](https://github.com/psm-defense/psm)  
 **领域**: AI安全  
-**关键词**: 系统提示安全, 提示提取攻击, 黑盒优化, LLM-as-Optimizer, 防御盾牌
+**关键词**: 系统提示安全, 提示提取攻击, 黑盒优化, LLM-as-Optimizer, 防御盾牌  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/](https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/)  
 
 ## 一句话总结
 

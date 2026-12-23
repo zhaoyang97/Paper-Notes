@@ -13,13 +13,17 @@ tags:
   - "长序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Matters: Query-aware Dynamic Long Sequence Modeling of Gigapixel Images
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18984](https://arxiv.org/abs/2501.18984)  
 **代码**: 有（GitHub）  
 **领域**: 医学图像  
-**关键词**: 全切片图像, 多实例学习, 动态注意力, 计算病理学, 长序列建模
+**关键词**: 全切片图像, 多实例学习, 动态注意力, 计算病理学, 长序列建模  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/](https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/)  
 
 ## 一句话总结
 提出 Querent 框架——通过 query-aware 的动态区域重要性评估实现千亿像素全切片图像（WSI）中的高效长程上下文建模，在理论上有界逼近完整自注意力，在 10+ 个 WSI 数据集的生物标志物预测/基因突变预测/癌症分型/生存分析中超越 SOTA。

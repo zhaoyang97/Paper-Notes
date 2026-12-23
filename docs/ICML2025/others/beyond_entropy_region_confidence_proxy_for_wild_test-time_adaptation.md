@@ -12,13 +12,17 @@ tags:
   - "野外场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Entropy: Region Confidence Proxy for Wild Test-Time Adaptation
 
 **会议**: ICML 2025  
 **arXiv**: [2505.20704](https://arxiv.org/abs/2505.20704)  
 **代码**: [https://github.com/hzcar/ReCAP](https://github.com/hzcar/ReCAP)  
 **领域**: 其他/测试时适应  
-**关键词**: 测试时适应, 熵最小化, 区域置信度, 分布偏移, 野外场景
+**关键词**: 测试时适应, 熵最小化, 区域置信度, 分布偏移, 野外场景  
+**网页版**: [https://papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/](https://papernotes.org/ICML2025/others/beyond_entropy_region_confidence_proxy_for_wild_test-time_adaptation/)  
 
 ## 一句话总结
 揭示熵最小化在野外测试时适应（WTTA）中的根本局限——局部区域内语义相似样本的预测不一致导致冲突优化动态，提出 ReCAP 框架用概率区域建模和有限到无穷渐近近似将不可处理的区域置信度转化为高效可优化的代理目标，在 ImageNet-C 上一致超越 SOTA。

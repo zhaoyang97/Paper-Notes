@@ -13,13 +13,17 @@ tags:
   - "Quantisation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierarchicalPrune: Position-Aware Compression for Large-Scale Diffusion Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04663](https://arxiv.org/abs/2508.04663)  
 **代码**: 无  
 **领域**: 图像生成/模型压缩  
-**关键词**: Diffusion Model Compression, Pruning, Knowledge Distillation, MMDiT, Quantisation
+**关键词**: Diffusion Model Compression, Pruning, Knowledge Distillation, MMDiT, Quantisation  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/](https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/)  
 
 ## 一句话总结
 提出 HierarchicalPrune，利用 MMDiT 扩散模型中块的层级功能差异（早期块建立语义结构、后期块处理纹理细节），通过层级位置剪枝（HPP）、位置权重保护（PWP）和敏感度引导蒸馏（SGDistill）三种技术协同，结合 INT4 量化，将 SD3.5 Large Turbo（8B）从 15.8GB 压缩至 3.24GB（79.5% 内存缩减），仅损失 4.8% 图像质量。

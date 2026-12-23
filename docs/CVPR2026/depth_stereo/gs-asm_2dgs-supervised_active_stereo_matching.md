@@ -13,6 +13,9 @@ tags:
   - "混合监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-ASM: 2DGS-Supervised Active Stereo Matching
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布（论文称代码与数据集将开源）  
 **领域**: 深度、法线与立体  
 **关键词**: 主动立体匹配, 深度估计, 2D高斯泼溅, 代理标签, 混合监督  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/](https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/)  
 
 ## 一句话总结
 针对主动立体匹配缺真值、只能自监督导致精度受限的问题，本文用 2D 高斯泼溅（2DGS）从真实场景重建几何并渲染出高质量视差「代理标签」，把无真值的主动立体网络变成「有监督」训练，再配一套动态平衡代理监督与自监督的混合监督正则策略，在多种 backbone 上刷出 SOTA，并超过商用 RealSense D435 深度相机。

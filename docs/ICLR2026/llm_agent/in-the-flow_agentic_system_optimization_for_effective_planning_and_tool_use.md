@@ -13,13 +13,17 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-the-Flow Agentic System Optimization for Effective Planning and Tool Use
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Mf5AleTUVK](https://openreview.net/forum?id=Mf5AleTUVK)  
 **代码**: https://agentflow.stanford.edu （项目页，含 Code/Model/Demo）  
 **领域**: Agent  
-**关键词**: 智能体系统, 工具调用, 多轮强化学习, 在线优化, 信用分配
+**关键词**: 智能体系统, 工具调用, 多轮强化学习, 在线优化, 信用分配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/](https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/)  
 
 ## 一句话总结
 提出 AGENTFLOW——一个由 planner / executor / verifier / generator 四模块加共享记忆协同的可训练智能体系统，并配套 Flow-GRPO 算法，在多轮交互的「活流程」中只在线优化 planner；7B 骨干在 10 个基准上平均涨 4~15 个点，甚至超过 ~200B 的 GPT-4o。

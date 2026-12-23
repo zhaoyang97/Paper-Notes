@@ -13,13 +13,17 @@ tags:
   - "PPO改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment Policy Optimization: Effective Segment-Level Credit Assignment in RL for Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23564](https://arxiv.org/abs/2505.23564)  
 **代码**: [GitHub](https://github.com/AIFrameResearch/SPO)  
 **领域**: LLM推理  
-**关键词**: 信用分配, 段级advantages, 蒙特卡洛估计, 树形采样, PPO改进
+**关键词**: 信用分配, 段级advantages, 蒙特卡洛估计, 树形采样, PPO改进  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/](https://papernotes.org/NeurIPS2025/llm_reasoning/segment_policy_optimization_effective_segment-level_credit_assignment_in_rl_for_/)  
 
 ## 一句话总结
 提出SPO框架，采用段级（而非令牌级或轨迹级）的advantage估计，通过新颖的蒙特卡洛方法和树形采样，在短CoT和长CoT场景下分别超越PPO和GRPO 6-12和7-11个百分点。

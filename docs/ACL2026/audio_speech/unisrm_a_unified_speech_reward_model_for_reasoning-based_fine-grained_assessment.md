@@ -12,13 +12,17 @@ tags:
   - "语音合成评价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSRM：用于细粒度语音评估的统一语音奖励模型
 
 **会议**: ACL 2026  
 **arXiv**: [2605.23261](https://arxiv.org/abs/2605.23261)  
 **代码**: https://github.com/lavendery/UniSRM  
 **领域**: 语音评估 / 奖励模型  
-**关键词**: 语音奖励模型、多维度评估、推理一致性、语音合成评价
+**关键词**: 语音奖励模型、多维度评估、推理一致性、语音合成评价  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/](https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/)  
 
 ## 一句话总结
 本文提出 UniSRM，一个统一的语音奖励模型，通过两阶段训练（SFT+GRPO）和推理一致性奖励（RCR）机制，支持从话语级质量到对话级连贯性的多维度、可解释的语音评估，在多个评估任务上显著优于现有方法。

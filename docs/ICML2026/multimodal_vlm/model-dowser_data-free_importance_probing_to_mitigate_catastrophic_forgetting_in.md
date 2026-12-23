@@ -13,13 +13,17 @@ tags:
   - "数据无关探测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Dowser: Data-Free Importance Probing to Mitigate Catastrophic Forgetting in Multimodal Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04509](https://arxiv.org/abs/2602.04509)  
 **代码**: 暂无  
 **领域**: 多模态 VLM / 持续学习 / 稀疏微调  
-**关键词**: MLLM、灾难性遗忘、稀疏微调、参数重要性、数据无关探测
+**关键词**: MLLM、灾难性遗忘、稀疏微调、参数重要性、数据无关探测  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/](https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/)  
 
 ## 一句话总结
 Model-Dowser 用"权重幅值 × 输入激活 × 输出 Jacobian"三因素给 MLLM 的每个参数打分，冻结高分参数、只更新低分参数，从而在 LLaVA/NVILA 上深层微调时既能学好下游任务又能保留预训练知识，相比 SPIDER、ModelTailor 在 H-score 上稳定领先。

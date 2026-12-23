@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Reviews Disagree: Fine-Grained Contradiction Analysis in Scientific Peer Reviews
 
 **会议**: ACL2026  
 **arXiv**: [2605.10171](https://arxiv.org/abs/2605.10171)  
 **代码**: https://github.com/sandeep82945/Contradiction-Intensity.git  
 **领域**: 模型压缩  
-**关键词**: 同行评审、矛盾检测、强度评分、多智能体审议、知识蒸馏
+**关键词**: 同行评审、矛盾检测、强度评分、多智能体审议、知识蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/](https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/)  
 
 ## 一句话总结
 这篇论文把审稿意见分歧从句对级二分类推进到完整 review 上的证据抽取与强度评分，并用 IMPACT 多智能体教师蒸馏出单次前向即可部署的 TIDE 小模型。

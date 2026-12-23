@@ -13,13 +13,17 @@ tags:
   - "Hindi/Bengali/Marathi"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Pause: Disfluency-Aware Objective Tuning for Multilingual Speech Correction with LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2605.12242](https://arxiv.org/abs/2605.12242)  
 **代码**: https://github.com/deepak-kumar-98/Mind-the-Pause (有)  
 **领域**: 语音 / 多语言 NLP / 印度语言 / LLM fine-tuning  
-**关键词**: disfluency correction、contrastive loss、MuRIL、instruction tuning、Hindi/Bengali/Marathi
+**关键词**: disfluency correction、contrastive loss、MuRIL、instruction tuning、Hindi/Bengali/Marathi  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/](https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/)  
 
 ## 一句话总结
 作者提出一个多语言 disfluency 修正流水线：先用 MuRIL 在 token 级标注 fluent/disfluent 标签，再把"原始转录 + token 标签"一起喂给 Llama-3.2-3B / Qwen2.5-3B 做 instruction fine-tuning，关键创新是引入一个**对比损失项**，对生成 disfluent token 的概率显式惩罚（penalize $-\log(1-\sum_v w_v P_\theta(v))$），在 Hindi/Bengali/Marathi 三语种实ASR数据上比无对比 baseline +1.97 BLEU、比 mBART +8.54 BLEU，且 3B 模型在多数 setting 上能匹配甚至超越 GPT-4o。

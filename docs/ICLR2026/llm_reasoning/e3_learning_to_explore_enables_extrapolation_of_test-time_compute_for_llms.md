@@ -14,6 +14,9 @@ tags:
   - "RL curriculum"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # e3: Learning to Explore Enables Extrapolation of Test-Time Compute for LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://matthewyryang.github.io/e3/](https://matthewyryang.github.io/e3/)  
 **领域**: LLM 推理 / 测试时计算扩展 / 强化学习后训练  
 **关键词**: test-time scaling, extrapolation, in-context exploration, verification-generation asymmetry, negative gradient, RL curriculum  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/](https://papernotes.org/ICLR2026/llm_reasoning/e3_learning_to_explore_enables_extrapolation_of_test-time_compute_for_llms/)  
 
 ## 一句话总结
 本文指出绝大多数开源推理模型无法把测试时计算"外推"到训练预算之外，并提出 e3 配方——靠**链接基座模型的非对称能力 + RL 负梯度 + 耦合课程**让模型学会 in-context exploration，使一个 1.7B 模型在 AIME/HMMT'25 上外推到 2.5× 训练预算仍持续涨点，超越所有 ≤2B 模型。

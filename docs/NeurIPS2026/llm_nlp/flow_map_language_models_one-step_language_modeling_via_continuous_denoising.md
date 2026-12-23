@@ -13,6 +13,9 @@ tags:
   - "概率单纯形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Map Language Models: One-step Language Modeling via Continuous Denoising
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VqiKJfJ98m](https://openreview.net/forum?id=VqiKJfJ98m)  
 **代码**: [https://github.com/david3684/flm](https://github.com/david3684/flm)  
 **领域**: LLM 其他  
-**关键词**: 流匹配, 连续扩散语言模型, 流映射蒸馏, 单步生成, 概率单纯形
+**关键词**: 流匹配, 连续扩散语言模型, 流映射蒸馏, 单步生成, 概率单纯形  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/](https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/)  
 
 ## 一句话总结
 针对离散扩散语言模型在极少步采样下因因式分解误差而质量崩塌的瓶颈，提出在连续单热嵌入空间构建连续流语言模型（FLM），并通过流映射二元去噪重参数化将其蒸馏为流映射语言模型（FMLM），首次在单个前向评估下超越 8 步离散扩散生成质量。

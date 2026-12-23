@@ -13,13 +13,17 @@ tags:
   - "端侧推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniDraft: A Cross-Vocabulary Online Adaptive Drafter for On-Device Speculative Decoding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02659](https://arxiv.org/abs/2507.02659)  
 **代码**: 暂无  
 **领域**: LLM效率  
-**关键词**: 推测解码, 跨词表, 在线蒸馏, 自适应起草, 端侧推理
+**关键词**: 推测解码, 跨词表, 在线蒸馏, 自适应起草, 端侧推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/](https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/)  
 
 ## 一句话总结
 

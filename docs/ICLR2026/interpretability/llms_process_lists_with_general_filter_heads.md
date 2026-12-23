@@ -14,6 +14,9 @@ tags:
   - "谓词表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Process Lists With General Filter Heads
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [filter.baulab.info](https://filter.baulab.info)  
 **领域**: 机制可解释性 / 注意力机制分析  
 **关键词**: filter heads, causal mediation, activation patching, list processing, functional programming, 谓词表示  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/](https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/)  
 
 ## 一句话总结
 本文发现 LLM 在做"从列表里挑出满足条件的项"这类任务时，会用一小撮中层注意力头（filter heads）把"筛选谓词"编码成 query 空间里一个紧凑、可搬运的几何方向，复现了函数式编程里 `filter` 操作的抽象计算原语。

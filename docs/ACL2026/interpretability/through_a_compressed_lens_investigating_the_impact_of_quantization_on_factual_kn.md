@@ -13,6 +13,9 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码 / 待确认  
 **领域**: 可解释性 / 模型压缩 / 事实知识回忆  
 **关键词**: 量化、事实知识回忆、知识神经元、隐式多跳推理、模型压缩  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/](https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/)  
 
 ## 一句话总结
 这篇论文系统评估 GPTQ、AWQ、BitsAndBytes 等权重量化对 LLM 事实知识回忆的影响，发现量化通常会造成信息损失并削弱知识调用，尤其伤害较小模型和未饱和关系，但 8-bit / BitsAndBytes 往往能较好保留能力，个别量化甚至会提升多跳事实回忆。

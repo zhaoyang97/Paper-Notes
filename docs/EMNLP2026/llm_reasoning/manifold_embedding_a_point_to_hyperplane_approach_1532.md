@@ -14,13 +14,17 @@ tags:
   - "大语言模型参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manifold Embedding: A Point-to-Hyperplane Approach
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1532/)  
 **代码**: [https://aclanthology.org/2026.emnlp-main.1532/](https://aclanthology.org/2026.emnlp-main.1532/)  
 **领域**: LLM推理  
-**关键词**: 流形嵌入, 非欧几里得神经网络, 点到超平面距离, 双曲与球面几何, 大语言模型参数高效微调
+**关键词**: 流形嵌入, 非欧几里得神经网络, 点到超平面距离, 双曲与球面几何, 大语言模型参数高效微调  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/](https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/)  
 
 ## 一句话总结
 本文提出点到超平面距离映射（PHDM），将欧氏全连接输出分量严格诠释为目标流形规范超平面的有符号测地距离，通过闭式解精确反构流形坐标，作为完全免学习参数的通用输入层在 LLM 算术推理、图像分类及图学习中全面超越传统指数映射。

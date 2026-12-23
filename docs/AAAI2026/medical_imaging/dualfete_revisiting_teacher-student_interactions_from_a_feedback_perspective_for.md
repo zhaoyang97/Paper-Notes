@@ -13,13 +13,17 @@ tags:
   - "双教师框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualFete: Revisiting Teacher-Student Interactions from a Feedback Perspective for Semi-supervised Medical Image Segmentation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09319](https://arxiv.org/abs/2511.09319)  
 **代码**: [github.com/lyricsyee/dualfete](https://github.com/lyricsyee/dualfete)  
 **领域**: 医学图像分割 / 半监督学习  
-**关键词**: 半监督医学图像分割, 教师-学生模型, 反馈机制, 确认偏差, 双教师框架
+**关键词**: 半监督医学图像分割, 教师-学生模型, 反馈机制, 确认偏差, 双教师框架  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/](https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/)  
 
 ## 一句话总结
 

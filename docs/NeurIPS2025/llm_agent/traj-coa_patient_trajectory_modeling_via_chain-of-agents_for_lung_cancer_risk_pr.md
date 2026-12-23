@@ -13,13 +13,17 @@ tags:
   - "lung cancer prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traj-CoA: Patient Trajectory Modeling via Chain-of-Agents for Lung Cancer Risk Prediction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10454](https://arxiv.org/abs/2510.10454)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: multi-agent system, EHR, patient trajectory, temporal reasoning, lung cancer prediction
+**关键词**: multi-agent system, EHR, patient trajectory, temporal reasoning, lung cancer prediction  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/](https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/)  
 
 ## 一句话总结
 提出Traj-CoA多agent框架，通过chain-of-agents架构配合EHRMem长期记忆模块对长且噪声的纵向EHR进行时序推理，在零样本肺癌风险预测任务中（5年EHR数据，最高160k tokens）超越ML/DL/BERT/LLM等多类基线。

@@ -12,6 +12,9 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Contamination Means Benchmarks Test Shallow Generalization
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=UBmysDOEQQ](https://openreview.net/forum?id=UBmysDOEQQ)  
 **代码**: [https://github.com/AriSpiesberger/Soft-Contamination-Prevelance](https://github.com/AriSpiesberger/Soft-Contamination-Prevelance)  
 **领域**: LLM评测  
-**关键词**: 数据污染、软污染、语义重复、浅层泛化、LLM评测
+**关键词**: 数据污染、软污染、语义重复、浅层泛化、LLM评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/](https://papernotes.org/NeurIPS2026/llm_evaluation/soft_contamination_means_benchmarks_test_shallow_generalization/)  
 
 ## 一句话总结
 本文系统揭示了基于字符去重的传统清洗流程无法过滤训练集与评测基准间的“语义重复”（软污染），并通过对开源数据模型 Olmo3 的万亿级语料检索与微调消融证实：极低比例的软污染即可诱导基准性能大幅虚高，且该收益属于基准内的“浅层泛化”，无法迁移至同领域独立测试。

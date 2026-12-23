@@ -14,13 +14,17 @@ tags:
   - "Youden指数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Verification via Optimal Transport: Coverage, ROC, & Sub-Optimality
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BBDhQJh6GB](https://openreview.net/forum?id=BBDhQJh6GB)  
 **代码**: https://github.com/marcellobullo/ot-resampling  
 **领域**: LLM推理 / 学习理论  
-**关键词**: 测试时扩展, 验证器, 最优传输, 次优性, Youden指数
+**关键词**: 测试时扩展, 验证器, 最优传输, 次优性, Youden指数  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/](https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/)  
 
 ## 一句话总结
 本文把"带验证器的测试时扩展"重新表述成一个最优传输（采样）问题，用一套统一框架精确刻画了**生成器覆盖度、验证器 ROC、采样算法次优性**三者的几何关系，揭示出次优性—覆盖度曲线存在「传输 / 策略改进 / 饱和」三段制，并据此设计与分析了序贯（SRS、SMC）和批量（BRS）两类采样算法。

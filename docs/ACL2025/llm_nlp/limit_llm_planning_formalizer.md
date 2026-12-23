@@ -13,6 +13,9 @@ tags:
   - "自然语言到形式语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Limit of Language Models as Planning Formalizers
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CassieHuang22/llm-as-pddl-formalizer](https://github.com/CassieHuang22/llm-as-pddl-formalizer)  
 **领域**: LLM/NLP  
 **关键词**: PDDL, 规划形式化, LLM推理, 神经符号, 自然语言到形式语言  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/](https://papernotes.org/ACL2025/llm_nlp/limit_llm_planning_formalizer/)  
 
 ## 一句话总结
 系统评估"LLM-as-Formalizer"方法论的极限——首次要求 LLM 生成完整 PDDL 表示（而非部分），从不同自然度的文本描述中形式化规划领域，发现最强模型（GPT-4o/o3-mini/DeepSeek-R1）可有效形式化超越直接规划，但描述越自然性能越低，弱模型卡在语法错误而强模型面临语义错误。

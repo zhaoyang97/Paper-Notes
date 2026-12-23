@@ -13,13 +13,17 @@ tags:
   - "蕴含损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-guided Compositional Alignment with Part-to-Whole Semantic Representativeness in Hyperbolic Vision-Language Models
 
 **会议**: CVPR2026  
 **arXiv**: [2603.22042](https://arxiv.org/abs/2603.22042)  
 **代码**: [github.com/jeeit17/UNCHA](https://github.com/jeeit17/UNCHA)  
 **领域**: 多模态VLM  
-**关键词**: 双曲VLM, 不确定性建模, 部分-整体对齐, 组合性理解, 蕴含损失
+**关键词**: 双曲VLM, 不确定性建模, 部分-整体对齐, 组合性理解, 蕴含损失  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/)  
 
 ## 一句话总结
 提出UNCHA框架，在双曲VLM中用双曲不确定性建模部分图像对整体场景的语义代表性，通过不确定性引导的对比损失和蕴含损失增强组合性场景理解，在多个下游任务上超越现有双曲VLM。

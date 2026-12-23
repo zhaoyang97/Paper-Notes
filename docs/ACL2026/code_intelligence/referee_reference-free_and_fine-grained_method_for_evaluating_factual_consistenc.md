@@ -13,13 +13,17 @@ tags:
   - "依赖分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFEree: Reference-Free and Fine-Grained Method for Evaluating Factual Consistency in Real-World Code Summarization
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10520](https://arxiv.org/abs/2604.10520)  
 **代码**: [GitHub](https://github.com/bsy99615/ReFEree)  
 **领域**: 代码智能 / 代码摘要评估  
-**关键词**: 事实一致性, 代码摘要, 无参考评估, 细粒度评估, 依赖分析
+**关键词**: 事实一致性, 代码摘要, 无参考评估, 细粒度评估, 依赖分析  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/](https://papernotes.org/ACL2026/code_intelligence/referee_reference-free_and_fine-grained_method_for_evaluating_factual_consistenc/)  
 
 ## 一句话总结
 

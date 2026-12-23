@@ -13,13 +13,17 @@ tags:
   - "代码重生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/precise_debugging_benchmark_is_your_model_debugging_or_regenerating/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/precise_debugging_benchmark_is_your_model_debugging_or_regenerating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise Debugging Benchmark: Is Your Model Debugging or Regenerating?
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17338](https://arxiv.org/abs/2604.17338)  
 **代码**: [GitHub](https://github.com)  
 **领域**: 代码智能 / 调试评估  
-**关键词**: 代码调试, LLM编程, 精确编辑, 基准测试, 代码重生成
+**关键词**: 代码调试, LLM编程, 精确编辑, 基准测试, 代码重生成  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/precise_debugging_benchmark_is_your_model_debugging_or_regenerating/](https://papernotes.org/ACL2026/code_intelligence/precise_debugging_benchmark_is_your_model_debugging_or_regenerating/)  
 
 ## 一句话总结
 

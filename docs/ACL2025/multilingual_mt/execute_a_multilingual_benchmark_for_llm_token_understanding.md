@@ -13,13 +13,17 @@ tags:
   - "writing system"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXECUTE: A Multilingual Benchmark for LLM Token Understanding
 
 **会议**: ACL 2025  
 **arXiv**: [2505.17784](https://arxiv.org/abs/2505.17784)  
 **代码**: [https://github.com/Leukas/EXECUTE](https://github.com/Leukas/EXECUTE)  
 **领域**: 多语言翻译  
-**关键词**: multilingual, tokenization, character understanding, benchmark, writing system
+**关键词**: multilingual, tokenization, character understanding, benchmark, writing system  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/](https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/)  
 
 ## 一句话总结
 扩展字符理解基准 CUTE 到 8 种语言和多种文字系统，提出 EXECUTE 框架，发现 LLM 在不同语言的字符/词/子字符级别表现差异巨大，且意外发现 LLM 对越不熟悉的语言反而在 token 理解任务上表现越好。

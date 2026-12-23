@@ -13,6 +13,9 @@ tags:
   - "共享几何潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo2: Geometry-Guided Cross-view Geo-Localization and Image Synthesis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://fobow.github.io/geo2.github.io/  
 **领域**: 遥感 / 跨视角地理定位  
 **关键词**: 跨视角地理定位, 跨视角图像合成, 几何基础模型, 流匹配, 共享几何潜空间  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/](https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/)  
 
 ## 一句话总结
 Geo2 借用几何基础模型（VGGT）的 3D 先验，把地面全景图和卫星图嵌进一个**共享的几何感知潜空间**，让跨视角地理定位（CVGL）与双向跨视角图像合成（CVIS）在同一框架里互相增强，且只训单方向就能做双向生成，在 CVUSA/CVACT/VIGOR 上定位与合成双双刷到 SOTA。

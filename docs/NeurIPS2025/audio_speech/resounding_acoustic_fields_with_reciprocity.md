@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resounding Acoustic Fields with Reciprocity
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20602](https://arxiv.org/abs/2510.20602)  
 **代码**: [有](https://waves.seas.upenn.edu/projects/versa)  
 **领域**: 音频/语音 / 声学建模  
-**关键词**: 声场学习, 互易性, 脉冲响应, 数据增强, 自监督学习
+**关键词**: 声场学习, 互易性, 脉冲响应, 数据增强, 自监督学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/](https://papernotes.org/NeurIPS2025/audio_speech/resounding_acoustic_fields_with_reciprocity/)  
 
 ## 一句话总结
 利用声波传播的互易性原理，提出Versa方法（ELE数据增强+SSL自监督学习），通过交换发射器和接收器角色来生成物理有效的虚拟训练样本，在稀疏发射器配置下大幅提升声场估计性能。

@@ -13,13 +13,17 @@ tags:
   - "SVG生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layered Image Vectorization via Semantic Simplification
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.05404](https://arxiv.org/abs/2406.05404)  
 **代码**: 无（基于 PyTorch + DiffVG 实现）  
 **领域**: 图像生成 / 模型压缩  
-**关键词**: 图像矢量化, 语义简化, SDS蒸馏, 分层表示, SVG生成
+**关键词**: 图像矢量化, 语义简化, SDS蒸馏, 分层表示, SVG生成  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/](https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/)  
 
 ## 一句话总结
 本文提出一种渐进式图像矢量化方法，利用 Score Distillation Sampling（SDS）的特征平均效应生成逐级简化的图像序列，以此引导从宏观语义结构到精细细节的分层矢量重建，在视觉保真度、语义对齐和紧凑分层表示上显著优于现有方法。

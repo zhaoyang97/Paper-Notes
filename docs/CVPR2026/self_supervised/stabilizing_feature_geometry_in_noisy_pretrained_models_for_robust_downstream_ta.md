@@ -13,13 +13,17 @@ tags:
   - "黑盒微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Feature Geometry in Noisy Pretrained Models for Robust Downstream Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stabilizing_Feature_Geometry_in_Noisy_Pretrained_Models_for_Robust_Downstream_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 表示学习 / 预训练鲁棒性  
-**关键词**: 灾难性继承、特征几何、主方向旋转、噪声预训练、黑盒微调
+**关键词**: 灾难性继承、特征几何、主方向旋转、噪声预训练、黑盒微调  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/](https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/)  
 
 ## 一句话总结
 作者发现预训练噪声不仅会削弱特征谱能量、更会让主特征子空间发生「旋转」，提出用主方向角 PDA 量化这种旋转，并设计一个只在 backbone 后插轻量投影头、用扰动一致性 + 方差-激活正则 + 特征一致蒸馏三件套（FGS 框架）来稳住特征几何，在多个视觉 benchmark 上比之前的谱方法平均高至少 +1.53%。

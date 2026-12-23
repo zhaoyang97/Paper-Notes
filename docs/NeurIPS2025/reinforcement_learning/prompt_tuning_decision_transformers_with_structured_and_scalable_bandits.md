@@ -13,13 +13,17 @@ tags:
   - "少样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Tuning Decision Transformers with Structured and Scalable Bandits
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04979](https://arxiv.org/abs/2502.04979)  
 **代码**: 已提供（附录材料）  
 **领域**: 强化学习  
-**关键词**: Decision Transformer, prompt tuning, Multi-Armed Bandit, 离线多任务RL, 少样本泛化
+**关键词**: Decision Transformer, prompt tuning, Multi-Armed Bandit, 离线多任务RL, 少样本泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/](https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/)  
 
 ## 一句话总结
 

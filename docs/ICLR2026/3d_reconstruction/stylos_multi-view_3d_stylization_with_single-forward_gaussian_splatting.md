@@ -13,13 +13,17 @@ tags:
   - "前馈模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stylos: Multi-View 3D Stylization with Single-Forward Gaussian Splatting
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.26455](https://arxiv.org/abs/2509.26455)  
 **代码**: [https://github.com/HanzhouLiu/Stylos](https://github.com/HanzhouLiu/Stylos)  
 **领域**: 重建与渲染  
-**关键词**: 3D风格迁移, 高斯溅射, 跨视角一致性, 体素风格损失, 前馈模型
+**关键词**: 3D风格迁移, 高斯溅射, 跨视角一致性, 体素风格损失, 前馈模型  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/stylos_multi-view_3d_stylization_with_single-forward_gaussian_splatting/)  
 
 ## 一句话总结
 

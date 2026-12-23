@@ -13,13 +13,17 @@ tags:
   - "视觉生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViPO: Visual Preference Optimization at Scale
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x5zP3k64Nl](https://openreview.net/forum?id=x5zP3k64Nl)  
 **代码**: https://github.com/liming-ai/ViPO (有)  
 **领域**: 扩散模型 / 对齐RLHF / 偏好优化  
-**关键词**: Diffusion-DPO, 偏好优化, 多项式损失, 大规模数据集, 视觉生成
+**关键词**: Diffusion-DPO, 偏好优化, 多项式损失, 大规模数据集, 视觉生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/](https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/)  
 
 ## 一句话总结
 针对视觉生成的偏好优化"放大不动"的问题，本文一手做算法、一手做数据：提出只加两行代码、调一个超参 $\alpha$ 的 Poly-DPO 让训练变成"置信度感知"以扛住噪声偏好，并构建百万级、类目均衡、1024px 的 ViPO 偏好数据集；二者互相印证——数据质量足够高时 Poly-DPO 自动退化为标准 DPO（$\alpha\to0$），而数据有噪声时 Poly-DPO 在 GenEval 上比 Diffusion-DPO 最高提升 6.87 分。

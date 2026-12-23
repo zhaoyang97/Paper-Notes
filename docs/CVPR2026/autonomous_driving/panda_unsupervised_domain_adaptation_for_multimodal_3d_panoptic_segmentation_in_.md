@@ -13,13 +13,17 @@ tags:
   - "教师-学生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_PanDA_Unsupervised_Domain_Adaptation_for_Multimodal_3D_Panoptic_Segmentation_in_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 3D 视觉  
-**关键词**: 无监督域适应、多模态、3D 全景分割、伪标签精修、教师-学生
+**关键词**: 无监督域适应、多模态、3D 全景分割、伪标签精修、教师-学生  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/](https://papernotes.org/CVPR2026/autonomous_driving/panda_unsupervised_domain_adaptation_for_multimodal_3d_panoptic_segmentation_in_/)  
 
 ## 一句话总结
 本文首次研究"多模态 3D 全景分割（mm-3DPS）的无监督域适应"，提出 PanDA：在均值教师框架上用"非对称多模态丢弃（AMD）"在源域模拟单模态退化以学到域不变特征，并用"双专家伪标签精修（DualRefine）"借 3D 几何超点和 2D 视觉基础模型修补不完整、错分的目标域伪标签，在时间/天气/地点/传感器四类域偏移上大幅超过 3D 语义分割的 UDA 基线。

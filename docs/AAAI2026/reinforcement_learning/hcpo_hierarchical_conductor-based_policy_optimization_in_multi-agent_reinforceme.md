@@ -13,12 +13,16 @@ tags:
   - "trust region"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCPO: Hierarchical Conductor-Based Policy Optimization in Multi-Agent Reinforcement Learning
 
 **会议**: AAAI2026  
 **arXiv**: [2511.12123](https://arxiv.org/abs/2511.12123)  
 **领域**: 强化学习  
-**关键词**: multi-agent RL, cooperative MARL, joint policy optimization, hierarchical framework, trust region
+**关键词**: multi-agent RL, cooperative MARL, joint policy optimization, hierarchical framework, trust region  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/](https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/)  
 
 ## 一句话总结
 提出 HCPO 算法，通过引入 conductor（指挥者）机制增强多智能体联合策略的表达能力和探索效率，构建类似 Gaussian mixture model 的联合策略框架，并证明两级策略更新的单调改进保证。

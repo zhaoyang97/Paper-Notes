@@ -13,13 +13,17 @@ tags:
   - "幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.00332](https://arxiv.org/abs/2510.00332)  
 **代码**: [GitHub](https://github.com/SurfAI-CybertinoLab/CAIA)  
 **领域**: 幻觉检测  
-**关键词**: AI Agent 评估, 对抗性基准, 加密货币, 工具选择, 幻觉
+**关键词**: AI Agent 评估, 对抗性基准, 加密货币, 工具选择, 幻觉  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/](https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
 
 ## 一句话总结
 

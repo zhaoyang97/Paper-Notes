@@ -13,13 +13,17 @@ tags:
   - "潜空间压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoencoder-Based Hybrid Replay for Class-Incremental Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05926](https://arxiv.org/abs/2505.05926)  
 **代码**: 论文附带源码，将开源  
 **领域**: 图像生成  
-**关键词**: 类增量学习, 混合重放, 自编码器, 斥力算法, 潜空间压缩
+**关键词**: 类增量学习, 混合重放, 自编码器, 斥力算法, 潜空间压缩  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/](https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/)  
 
 ## 一句话总结
 

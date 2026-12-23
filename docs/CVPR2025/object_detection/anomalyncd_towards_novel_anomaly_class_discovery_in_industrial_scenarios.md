@@ -13,13 +13,17 @@ tags:
   - "industrial inspection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnomalyNCD: Towards Novel Anomaly Class Discovery in Industrial Scenarios
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.14379](https://arxiv.org/abs/2410.14379)  
 **代码**: [GitHub](https://github.com/HUST-SLOW/AnomalyNCD)  
 **领域**: 其他  
-**关键词**: novel class discovery, anomaly classification, MEBin, mask-guided attention, industrial inspection
+**关键词**: novel class discovery, anomaly classification, MEBin, mask-guided attention, industrial inspection  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/](https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/)  
 
 ## 一句话总结
 提出 AnomalyNCD，首个基于自监督的工业多类异常分类方法：MEBin 提取主要异常区域 → 掩码引导 ViT 聚焦弱语义异常 → 区域融合策略实现灵活的区域/图像级分类，MVTec AD 上 F1 提升 10.8%，NMI 提升 8.8%。

@@ -14,6 +14,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Depth Completion Model from Sparse Observations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://pkqbajng.github.io/ldcm/](https://pkqbajng.github.io/ldcm/)（Project Page）  
 **领域**: 深度、法线与立体  
 **关键词**: 深度补全, 点图回归, 单目深度基础模型, 泊松重建, 度量尺度, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/](https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/)  
 
 ## 一句话总结
 LDCM 用一个"不堆复杂模块"的极简框架做稀疏深度补全：前端用泊松重建把单目深度基础模型的相对深度和稀疏观测对齐成度量一致的粗深度，后端把传统深度回归头换成逐像素 3D 点图回归头，从而在六个 benchmark 的零样本深度补全与点图估计上全面刷到 SOTA。

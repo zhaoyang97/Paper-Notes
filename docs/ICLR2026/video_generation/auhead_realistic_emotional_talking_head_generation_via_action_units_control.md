@@ -13,13 +13,17 @@ tags:
   - "可控扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AUHead: Realistic Emotional Talking Head Generation via Action Units Control
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dmzlAUkulz](https://openreview.net/forum?id=dmzlAUkulz)  
 **代码**: https://github.com/laura990501/AUHead_ICLR  
 **领域**: 视频生成 / 说话人头生成  
-**关键词**: 说话人头生成, 情感表达, 面部动作单元(AU), 音频语言模型, 可控扩散
+**关键词**: 说话人头生成, 情感表达, 面部动作单元(AU), 音频语言模型, 可控扩散  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/](https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/)  
 
 ## 一句话总结
 AUHead 把"音频→情感视频"这个直接生成问题拆成两阶段：先用音频语言模型从语音里"听懂情感"并推理出离散的面部动作单元(AU)序列，再用一个 AU 驱动的可控扩散模型把 AU 渲染成既同步又有细腻表情的说话人头视频，在 MEAD/CREMA 上情感真实度与口型精度同时超过现有方法。

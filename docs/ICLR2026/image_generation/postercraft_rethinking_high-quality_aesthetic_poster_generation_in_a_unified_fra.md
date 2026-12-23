@@ -13,13 +13,17 @@ tags:
   - "统一框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterCraft: Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GhqnOEXQh3](https://openreview.net/forum?id=GhqnOEXQh3)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 美学海报生成, 文本渲染, 偏好优化, 视觉-语言反馈, 统一框架
+**关键词**: 美学海报生成, 文本渲染, 偏好优化, 视觉-语言反馈, 统一框架  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/](https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/)  
 
 ## 一句话总结
 PosterCraft 抛弃"VLM 规划布局 + 单独生成背景再叠加"的模块化老路，用一个标准扩散骨干（Flux-dev）跑一条四阶段级联训练流水线（文本渲染优化 → 高质量海报微调 → 美学-文本强化学习 → 视觉-语言反馈精修），并为每个阶段配套自动构建的专用数据集，最终端到端直出文字准确、布局协调、整体美观的海报，在文本指标上逼近闭源商业系统。

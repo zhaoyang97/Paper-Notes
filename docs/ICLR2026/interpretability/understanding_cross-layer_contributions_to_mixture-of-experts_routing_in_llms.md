@@ -13,13 +13,17 @@ tags:
   - "专家纠缠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Cross-Layer Contributions to Mixture-of-Experts Routing in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BqyPLOkxFY](https://openreview.net/forum?id=BqyPLOkxFY)  
 **代码**: https://github.com/wengangli/routing-contribution  
 **领域**: 机制可解释性 / LLM / MoE  
-**关键词**: Mixture-of-Experts, 路由机制, 机制可解释性, 跨层分解, 专家纠缠
+**关键词**: Mixture-of-Experts, 路由机制, 机制可解释性, 跨层分解, 专家纠缠  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/](https://papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/)  
 
 ## 一句话总结
 本文提出一套轻量的**递归分解**方法，把 MoE 路由器给每个专家打的分拆成「token 嵌入 + 各层注意力输出 + 各层 MoE 输出」乃至单个注意力头/专家的贡献，再用打分**方差**衡量影响力，从而首次从跨层视角揭示 MoE 路由不是局部决策，而是由深层组件之间的纠缠效应共同塑造。

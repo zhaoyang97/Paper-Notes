@@ -13,6 +13,9 @@ tags:
   - "树引导修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decompose, Structure, and Repair: A Neuro-Symbolic Framework for Autoformalization via Operator Trees
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/XiaoyangLiu-sjtu/DSR  
 **领域**: LLM推理 / 形式化数学 / 神经符号  
 **关键词**: 自动形式化, Lean 4, 算子树, 课程学习, 树引导修复  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/](https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/)  
 
 ## 一句话总结
 本文提出 DSR（Decompose-Structure-Repair）神经符号框架，把自然语言定理形式化拆解为「分解 NL 成分 → 联合生成 FL 成分与算子树（OPT） → 基于子树定位的层级化修复」三阶段，在 ProverBench / ProofNet / PRIME 上以 7B 模型刷新 SOTA，并配套发布 156 题的研究生级 Lean 4 基准 PRIME。

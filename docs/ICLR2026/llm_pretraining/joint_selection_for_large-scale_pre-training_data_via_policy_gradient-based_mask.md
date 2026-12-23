@@ -13,6 +13,9 @@ tags:
   - "FineWeb"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Selection for Large-Scale Pre-Training Data via Policy Gradient-based Mask Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ByteDance-Seed/DATAMASK](https://github.com/ByteDance-Seed/DATAMASK)  
 **领域**: LLM 预训练 / 数据选择  
 **关键词**: 预训练数据选择, 质量-多样性联合优化, 掩码学习, 策略梯度, FineWeb  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/](https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/)  
 
 ## 一句话总结
 把万亿 token 级预训练数据选择重新表述成"可学习掩码"问题，用分组策略梯度同时优化质量与多样性两类指标，比贪心算法快 98.9%，从 15T 的 FineWeb 选出 1.5T 的 FineWeb-Mask，在 1.5B/7B 模型上分别带来 3.2%/1.9% 的平均提升。

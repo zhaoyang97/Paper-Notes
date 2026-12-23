@@ -13,6 +13,9 @@ tags:
   - "事实准确性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Removal of Hallucination on Hallucination: Debate-Augmented RAG
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Huenao/Debate-Augmented-RAG)  
 **领域**: 幻觉检测  
 **关键词**: 检索增强生成, 幻觉消除, 多智能体辩论, 训练免微调, 事实准确性  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/](https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/)  
 
 ## 一句话总结
 DRAG（Debate-Augmented RAG）提出在RAG系统的检索和生成两个阶段均引入多智能体辩论（MAD）机制，通过正反方辩论+裁判仲裁的结构化流程，消除因错误检索导致的"幻觉传递幻觉"问题，在6个QA基准上显著提升事实准确性。

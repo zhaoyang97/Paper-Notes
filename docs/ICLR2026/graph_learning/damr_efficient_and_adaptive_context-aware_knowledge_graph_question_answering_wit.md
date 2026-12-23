@@ -13,13 +13,17 @@ tags:
   - "伪路径自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mUx7WLC8q6](https://openreview.net/forum?id=mUx7WLC8q6)  
 **代码**: 待确认  
 **领域**: 图学习 / 知识图谱问答 / LLM 推理  
-**关键词**: KGQA, 蒙特卡洛树搜索, LLM 规划器, 路径评估, 伪路径自训练
+**关键词**: KGQA, 蒙特卡洛树搜索, LLM 规划器, 路径评估, 伪路径自训练  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/](https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/)  
 
 ## 一句话总结
 DAMR 把 KGQA 建成一棵由 LLM 规划器引导扩展的蒙特卡洛树搜索：LLM 只在扩展步选 top-k 相关关系把搜索空间剪小，路径打分交给一个轻量 Transformer 评分器（交叉注意力联合编码问题与关系序列），并用搜索过程中产生的伪路径在线微调这个评分器；最终在 WebQSP（Hits@1 94.0）和 CWQ（78.0）上超越所有 SOTA，同时把 LLM 调用次数和 token 消耗分别砍掉 50%+ 与 75%+。

@@ -14,6 +14,9 @@ tags:
   - "隐私友好部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/blacknickwield/ReGraphT](https://github.com/blacknickwield/ReGraphT)  
 **领域**: 代码智能 / CUDA 代码生成 / 检索增强推理  
 **关键词**: CUDA 优化, 小语言模型, 推理图, 蒙特卡洛图搜索, 检索增强生成, 隐私友好部署  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/](https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/)  
 
 ## 一句话总结
 ReGraphT 把大模型积累的 CUDA 优化轨迹组织成一张可复用的「推理图」，再用蒙特卡洛图搜索（MCGS）在图上引导小模型逐步选择优化手段，从而在不训练、不上云的前提下让 7B 级小模型逼近 671B 大模型的 CUDA 代码生成性能，平均加速 2.33×。

@@ -13,13 +13,17 @@ tags:
   - "批次校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l7QEoK4uDP](https://openreview.net/forum?id=l7QEoK4uDP)  
 **代码**: https://github.com/fdu-wangfeilab/sc-save  
 **领域**: 计算生物学 / 单细胞生成 / 条件生成 / Flow Matching  
-**关键词**: 单细胞 RNA 测序, 基因块注意力, 条件生成, Flow Matching, 批次校正
+**关键词**: 单细胞 RNA 测序, 基因块注意力, 条件生成, Flow Matching, 批次校正  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/](https://papernotes.org/ICLR2026/computational_biology/save_a_generalizable_framework_for_multi-condition_single-cell_generation_with_g/)  
 
 ## 一句话总结
 SAVE 把单细胞表达谱里的几千个基因按 LLM 语义相似度聚成若干"基因块"，在块粒度上做 Transformer 注意力 + 变分自编码压缩 + 潜空间 Flow Matching 生成，并用 AdaLN 注入条件、用条件掩码统一生成与迁移任务，在条件生成、批次校正、扰动预测三类任务上、尤其在低资源和未见条件组合下显著超过现有方法。

@@ -13,13 +13,17 @@ tags:
   - "动态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Depth Lightweight RGB-T Tracking with Holistic Token Routing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Adaptive_Depth_Lightweight_RGB-T_Tracking_with_Holistic_Token_Routing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: RGB-T 跟踪, 自适应早退出, 轻量化, 跨模态融合, 动态推理
+**关键词**: RGB-T 跟踪, 自适应早退出, 轻量化, 跨模态融合, 动态推理  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/](https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/)  
 
 ## 一句话总结
 ADTrack 把网络深度当作可动态分配的算力预算——给冻结的双流 ViT-T 骨干装上多层"随时可出结果"的预测头和置信度校准的早退出策略，并用一个只有 37.3K 参数的整体令牌路由模块（HTGI）做廉价跨模态融合，在 LasHeR 上拿到 70.2% PR / 56.3% SR 的同时跑到 GPU 148.3 FPS、CPU 50.2 FPS、边缘端 28.7 FPS。

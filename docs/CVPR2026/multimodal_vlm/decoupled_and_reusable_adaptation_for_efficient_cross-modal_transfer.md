@@ -13,6 +13,9 @@ tags:
   - "模态专家混合(MoE)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled and Reusable Adaptation for Efficient Cross-Modal Transfer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 跨模态迁移, 参数高效迁移, LoRA, 自监督学习, 模态专家混合(MoE)  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/](https://papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/)  
 
 ## 一句话总结
 把"将 RGB 基础模型迁移到红外/深度/事件等非 RGB 模态"的过程拆成"一次性学模态知识（自监督训出可复用的模态 LoRA）+ 轻量学任务知识（任务提示 + 模态专家混合）"两段，从而在换任务时不必从头重训，在 6 个跨模态场景上同时拿到数据、计算、存储三重效率优势。

@@ -14,6 +14,9 @@ tags:
   - "Envelope 算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Matters Now: Dynamic Preference Inference under Contextual Shifts
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/XianweiC/DPI](https://github.com/XianweiC/DPI)  
 **领域**: 多目标强化学习 / 偏好推断 / 认知启发决策  
 **关键词**: 多目标 RL、动态偏好、变分推断、偏好条件策略、非平稳环境、Envelope 算子  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/)  
 
 ## 一句话总结
 把多目标 RL 中常被当作"已知常量"的偏好权重，建模成**会随情境漂移的隐变量**，用变分推断在线维护一个"现在什么最重要"的后验信念，并与偏好条件 actor–critic 联合训练，让智能体在事件驱动的分布漂移后快速重排目标优先级。

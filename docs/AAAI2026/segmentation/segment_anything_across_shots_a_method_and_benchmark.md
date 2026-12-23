@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment Anything Across Shots: A Method and Benchmark
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13715](https://arxiv.org/abs/2511.13715)  
 **代码**: [https://henghuiding.com/SAAS/](https://henghuiding.com/SAAS/)  
 **领域**: 分割  
-**关键词**: 多镜头视频分割, SAM2, 数据增强, 镜头切换检测, benchmark
+**关键词**: 多镜头视频分割, SAM2, 数据增强, 镜头切换检测, benchmark  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/](https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/)  
 
 ## 一句话总结
 

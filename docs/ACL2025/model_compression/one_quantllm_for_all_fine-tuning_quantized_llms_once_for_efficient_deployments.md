@@ -1,3 +1,6 @@
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments
 
 ## 基本信息
@@ -8,6 +11,7 @@
 - **领域**: 模型压缩 (Model Compression)
 - **关键词**: LLM量化, Once-for-All, 混合精度, LoRA, 量化感知训练
 - **一句话总结**: 提出 LLM-QFA 框架，通过为每种量化位宽分配独立 LoRA 适配器消除权重共享干扰，并引入非参数化资源均衡采样调度器，实现一次训练即可为多种部署场景导出最优混合精度量化子网络。
+- **网页版**: [https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/](https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/)
 
 ## 一句话总结
 

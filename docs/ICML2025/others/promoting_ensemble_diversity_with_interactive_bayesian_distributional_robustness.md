@@ -13,12 +13,16 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IBDR: Promoting Ensemble Diversity with Interactive Bayesian Distributional Robustness
 
 **会议**: ICML 2025  
 **arXiv**: [2506.07247](https://arxiv.org/abs/2506.07247)  
 **领域**: 贝叶斯推断 / 集成学习 / 模型微调  
-**关键词**: 贝叶斯推断, 粒子多样性, 分布鲁棒性, SAM, DPP, LoRA
+**关键词**: 贝叶斯推断, 粒子多样性, 分布鲁棒性, SAM, DPP, LoRA  
+**网页版**: [https://papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/](https://papernotes.org/ICML2025/others/promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness/)  
 
 ## 一句话总结
 提出IBDR贝叶斯推断框架，通过在乘积分布空间上引入交互式损失和Wasserstein分布鲁棒性优化，构建兼顾多样性与低锐度的粒子集成，在VTAB-1K上以ViT-B/16实现73.6%平均准确率超越所有基线。

@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Representations for Spatial Intelligence from Unposed Multi-View Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Learning_3D_Representations_for_Spatial_Intelligence_from_Unposed_Multi-View_Images_CVPR_2026_paper.html)  
 **代码**: https://bobochow.github.io/UniSplat （项目页）  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D表示学习, 前馈高斯泼溅, 无位姿多视图, 自监督, 具身智能
+**关键词**: 3D表示学习, 前馈高斯泼溅, 无位姿多视图, 自监督, 具身智能  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/)  
 
 ## 一句话总结
 UniSplat 是一个从「无相机位姿的稀疏多视图图像」直接前馈学习统一 3D 表示的框架，用双掩码强化几何归纳、用粗到细高斯泼溅弥合「语义粗 / 外观细」的粒度错配、用位姿条件重校准把几何与语义对齐，在 ScanNet 的新视图合成 / 开放词汇分割 / 深度估计上全面超过无位姿基线 LSM，并作为具身智能视觉骨干在 268 个任务上拿到 62.5 的平均分。

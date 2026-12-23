@@ -12,13 +12,17 @@ tags:
   - "数值计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoNumerics-Zero: Automated Discovery of State-of-the-Art Mathematical Functions
 
 **会议**: ICML2026  
 **arXiv**: [2312.08472](https://arxiv.org/abs/2312.08472)  
 **代码**: https://github.com/google-deepmind/autonumerics_zero  
 **领域**: 其他  
-**关键词**: 符号回归, 进化搜索, 超越函数逼近, 程序发现, 数值计算
+**关键词**: 符号回归, 进化搜索, 超越函数逼近, 程序发现, 数值计算  
+**网页版**: [https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/](https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/)  
 
 ## 一句话总结
 提出 AutoNumerics-Zero，一种零先验知识的进化符号回归方法，从空程序出发自动发现逼近超越函数（如指数、余弦）的算术程序，在有限精度目标下以更少的运算次数超越了数百年来数学家设计的经典逼近方法。

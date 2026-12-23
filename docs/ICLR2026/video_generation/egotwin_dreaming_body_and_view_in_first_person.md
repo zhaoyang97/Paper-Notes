@@ -13,13 +13,17 @@ tags:
   - "跨模态时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoTwin: Dreaming Body and View in First Person
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QFJkvv3zMi](https://openreview.net/forum?id=QFJkvv3zMi)  
 **代码**: https://egotwin.pages.dev/（项目页，代码仓库未明确公开）  
 **领域**: 视频生成 / 人体运动生成 / Egocentric 生成建模  
-**关键词**: 第一人称视频生成, 视频-动作联合建模, 扩散 Transformer, 头部中心表征, 跨模态时序一致性
+**关键词**: 第一人称视频生成, 视频-动作联合建模, 扩散 Transformer, 头部中心表征, 跨模态时序一致性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/](https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/)  
 
 ## 一句话总结
 EgoTwin 把“第一人称视频生成”和“人体动作生成”放在同一个扩散 Transformer 里联合建模，通过头部中心动作表征与带因果约束的跨模态注意力，让生成的视频视角轨迹和人体运动在时间上同步、在几何上对齐。

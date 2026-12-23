@@ -13,13 +13,17 @@ tags:
   - "能效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Aware Multi-Granularity Phase Coding: Towards Lower Conversion Error for Spike-Driven Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=meDMftHUlX](https://openreview.net/forum?id=meDMftHUlX)  
 **代码**: https://github.com/njzhenghy/SpikingLLM  
 **领域**: 模型压缩 / 脉冲神经网络 / ANN-to-SNN 转换  
-**关键词**: 脉冲大模型, ANN-to-SNN 转换, 相位编码, 激活分布对齐, 能效
+**关键词**: 脉冲大模型, ANN-to-SNN 转换, 相位编码, 激活分布对齐, 能效  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/](https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/)  
 
 ## 一句话总结
 针对脉冲大模型转换时"激活分布非均匀、却被均匀离散化"导致的潜在转换误差，本文提出**分布感知的多粒度相位编码**——用多个可学习的相位基把离散值密度对齐到激活分布，再配一套只训神经元、不动权重的交替优化转换范式，在 LLaMA-2-7B / LLaMA-3-8B 上以极短转换时间（约 2 分钟）拿到接近 ANN 的精度与最低困惑度，同时 MAC+AC 能耗降低 42%。

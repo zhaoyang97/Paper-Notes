@@ -13,13 +13,17 @@ tags:
   - "neural network verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Stage Learning of Stabilizing Neural Controllers via Zubov Sampling and Iterative Domain Expansion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01356](https://arxiv.org/abs/2506.01356)  
 **代码**: [GitHub](https://github.com/Verified-Intelligence/Two-Stage_Neural_Controller_Training)  
 **领域**: LLM推理  
-**关键词**: neural controller, Lyapunov function, region of attraction, Zubov theorem, neural network verification
+**关键词**: neural controller, Lyapunov function, region of attraction, Zubov theorem, neural network verification  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/](https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/)  
 
 ## 一句话总结
 提出两阶段训练框架——先用 Zubov 采样 + 动态域扩展估计吸引域（ROA），再用 CEGIS 反例精炼——联合学习神经网络控制器和 Lyapunov 函数，ROA 体积比基线大 5 到 $1.5 \times 10^5$ 倍，验证速度比 dReal 快 40-10000 倍。

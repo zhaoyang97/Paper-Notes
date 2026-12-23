@@ -13,13 +13,17 @@ tags:
   - "MMD回报估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Peak-Return Greedy Slicing: Subtrajectory Selection for Transformer-based Offline RL
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7vpehpWnnY](https://openreview.net/forum?id=7vpehpWnnY)  
 **代码**: https://github.com/deligentfool/PRGS  
 **领域**: 强化学习 / 离线RL  
-**关键词**: 离线强化学习, Decision Transformer, 子轨迹选择, 拼接能力, MMD回报估计
+**关键词**: 离线强化学习, Decision Transformer, 子轨迹选择, 拼接能力, MMD回报估计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/](https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/)  
 
 ## 一句话总结
 PRGS 给 Transformer 类离线 RL 加了一个"在时间步级别挑好片段"的前处理：先用 MMD 回报估计器给每个状态-动作对算出乐观的未来回报分布，再贪心地把每条轨迹切成"峰值回报子轨迹"用于训练，评估时再自适应地截断历史，使其在 D4RL / BabyAI / AuctionNet 等多个基准上平均提升 15.8%。

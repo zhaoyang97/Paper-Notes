@@ -13,13 +13,17 @@ tags:
   - "人机交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Biased LLMs Can Influence Political Decision-Making
 
 **会议**: ACL 2025  
 **arXiv**: [2410.06415](https://arxiv.org/abs/2410.06415)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 政治偏见、LLM影响力、决策实验、党派偏见、人机交互
+**关键词**: 政治偏见、LLM影响力、决策实验、党派偏见、人机交互  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/](https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/)  
 
 ## 一句话总结
 通过两项大规模交互实验（N=299），本文首次实证证明带有党派偏见的LLM可以显著影响人类的政治观点和预算分配决策，且这种影响甚至跨越党派——民主党人会被保守偏见的LLM说服，共和党人也会被自由偏见的LLM影响。

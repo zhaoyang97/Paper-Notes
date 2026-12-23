@@ -13,13 +13,17 @@ tags:
   - "时序预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Non-Stationary Time Series Forecasting with Temporal Stabilization and Frequency Differencing
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08229](https://arxiv.org/abs/2511.08229)  
 **代码**: [https://github.com/decisionintelligence/DTAF](https://github.com/decisionintelligence/DTAF)  
 **领域**: 时间序列  
-**关键词**: 非平稳时间序列, 混合专家, 频域差分, 双分支建模, 时序预测
+**关键词**: 非平稳时间序列, 混合专家, 频域差分, 双分支建模, 时序预测  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/](https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/)  
 
 ## 一句话总结
 

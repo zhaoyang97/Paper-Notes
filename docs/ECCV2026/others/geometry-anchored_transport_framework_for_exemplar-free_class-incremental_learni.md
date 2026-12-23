@@ -12,13 +12,17 @@ tags:
   - "表示漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Anchored Transport Framework for Exemplar-Free Class-Incremental Learning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25347](https://arxiv.org/abs/2606.25347)  
 **代码**: [https://github.com/HXuSz11/GATF_ECCV2026](https://github.com/HXuSz11/GATF_ECCV2026)  
 **领域**: 持续学习 / 类增量学习  
-**关键词**: 无样本类增量学习, 特征传输, 拓扑保持, Mahalanobis 分类, 表示漂移
+**关键词**: 无样本类增量学习, 特征传输, 拓扑保持, Mahalanobis 分类, 表示漂移  
+**网页版**: [https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/](https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/)  
 
 ## 一句话总结
 

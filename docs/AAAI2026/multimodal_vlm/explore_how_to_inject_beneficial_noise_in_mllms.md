@@ -13,6 +13,9 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explore How to Inject Beneficial Noise in MLLMs
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhuruishu0848/MuNG](https://github.com/zhuruishu0848/MuNG)  
 **领域**: 多模态VLM  
 **关键词**: 正激励噪声, 参数高效微调, 多模态大模型, 变分推断, 跨模态对齐  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/](https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/)  
 
 ## 一句话总结
 提出 Multimodal Noise Generator (MuNG)，通过变分推断框架从图文对中动态生成"有益噪声"注入冻结的MLLM视觉特征中，以抑制无关语义、增强跨模态表征对齐，仅需约1%额外参数即可超越全参数微调和LoRA等PEFT方法。

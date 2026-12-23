@@ -13,13 +13,17 @@ tags:
   - "跨层交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Life-IQA: Boosting Blind Image Quality Assessment through GCN-enhanced Layer Interaction and MoE-based Feature Decoupling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Life-IQA_Boosting_Blind_Image_Quality_Assessment_through_GCN-enhanced_Layer_Interaction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像质量评估 / 低层视觉  
-**关键词**: 盲图像质量评估, GCN, 混合专家(MoE), Transformer解码器, 跨层交互
+**关键词**: 盲图像质量评估, GCN, 混合专家(MoE), Transformer解码器, 跨层交互  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/](https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/)  
 
 ## 一句话总结
 针对盲图像质量评估(BIQA)中"把所有层特征一股脑融合反而引入噪声"的问题，Life-IQA 只用骨干网最深两层特征做质量解码：用 GCN 增强的查询拓扑把 stage4 特征当 query、stage3 特征当 key/value 做跨层交互，再用一个后置的 MoE 头按失真类型解耦特征，在七个 BIQA 基准上以约 95M 参数取得 SOTA。

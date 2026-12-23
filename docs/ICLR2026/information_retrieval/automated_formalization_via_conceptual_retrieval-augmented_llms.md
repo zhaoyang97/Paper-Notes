@@ -14,6 +14,9 @@ tags:
   - "概念多态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Formalization via Conceptual Retrieval-Augmented LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/kahvia0526/CRAMF](https://github.com/kahvia0526/CRAMF)  
 **领域**: 信息检索 / 自动形式化 / 检索增强生成  
 **关键词**: 自动形式化, RAG, Lean 4, Mathlib, 数学概念检索, 概念多态  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/](https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/)  
 
 ## 一句话总结
 CRAMF 把 Mathlib4 自动构建成"概念—定义"知识库，再用查询增强 + 双通道混合检索 + 重排，给 LLM 自动形式化器喂进精准的形式化定义，作为即插即用插件把翻译准确率平均相对提升 29.9%、最高 62.1%。

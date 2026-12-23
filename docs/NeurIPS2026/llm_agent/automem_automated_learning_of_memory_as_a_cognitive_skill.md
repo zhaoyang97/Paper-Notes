@@ -13,6 +13,9 @@ tags:
   - "长程决策智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMem: Automated Learning of Memory as a Cognitive Skill
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gOtWoYZuUo](https://openreview.net/forum?id=gOtWoYZuUo)  
 **代码**: [https://github.com/autoLearnMem/AutoMem](https://github.com/autoLearnMem/AutoMem)  
 **领域**: LLM Agent  
-**关键词**: 元记忆, 外部文件系统记忆, 脚手架优化, 记忆专长模型, 长程决策智能体
+**关键词**: 元记忆, 外部文件系统记忆, 脚手架优化, 记忆专长模型, 长程决策智能体  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/](https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/)  
 
 ## 一句话总结
 AutoMem 将记忆管理重新建模为智能体在文件系统上的自主认知技能，通过元大模型驱动的双层外循环分别迭代记忆脚手架结构与微调专用记忆模型，在不触碰底层世界动作权重的约束下使 32B 开源模型在长程复杂游戏任务中取得 2 至 4 倍的性能飞跃。

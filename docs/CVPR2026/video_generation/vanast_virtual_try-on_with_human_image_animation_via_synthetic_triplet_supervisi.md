@@ -13,13 +13,17 @@ tags:
   - "视频扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vanast: Virtual Try-On with Human Image Animation via Synthetic Triplet Supervision
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.04934](https://arxiv.org/abs/2604.04934)  
 **代码**: [https://hyunsoocha.github.io/vanast/](https://hyunsoocha.github.io/vanast/)  
 **领域**: 视频生成  
-**关键词**: 虚拟试穿、人体动画、合成三元组、Dual Module、视频扩散
+**关键词**: 虚拟试穿、人体动画、合成三元组、Dual Module、视频扩散  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/](https://papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/)  
 
 ## 一句话总结
 

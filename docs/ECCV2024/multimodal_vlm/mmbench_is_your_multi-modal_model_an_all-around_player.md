@@ -13,13 +13,17 @@ tags:
   - "bilingual benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMBench: Is Your Multi-modal Model an All-Around Player?
 
 **会议**: ECCV2024  
 **arXiv**: [2307.06281](https://arxiv.org/abs/2307.06281)  
 **代码**: [VLMEvalKit](https://github.com/open-compass/VLMEvalKit)  
 **领域**: 多模态VLM  
-**关键词**: VLM benchmark, multi-modal evaluation, CircularEval, choice extraction, bilingual benchmark
+**关键词**: VLM benchmark, multi-modal evaluation, CircularEval, choice extraction, bilingual benchmark  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "镜像下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Trust Your Preference Models? Stackelberg Games for Alignment
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.15008](https://arxiv.org/abs/2610.15008)  
 **OpenReview**: [https://openreview.net/forum?id=S2DezbHPhP](https://openreview.net/forum?id=S2DezbHPhP)  
 **领域**: LLM对齐  
-**关键词**: Stackelberg 博弈, 偏好模型, 奖励劫持, 集成不确定性, 镜像下降
+**关键词**: Stackelberg 博弈, 偏好模型, 奖励劫持, 集成不确定性, 镜像下降  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/](https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/)  
 
 ## 一句话总结
 本文将“主动挖掘偏好模型误判样本”建模为两个大模型之间的上下文零和 Stackelberg 博弈，提出具有线性末迭代收敛保证的 SMIDA 及其神经网络版本 Deep-SMIDA，在 UltraFeedback 留出集上将高分歧对抗三元组的产出率提升至参考策略的 2–11 倍。

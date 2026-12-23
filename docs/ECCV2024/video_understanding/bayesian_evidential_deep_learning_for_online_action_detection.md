@@ -13,12 +13,16 @@ tags:
   - "教师-学生架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Evidential Deep Learning for Online Action Detection
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 动作检测  
-**关键词**: 在线动作检测, 贝叶斯神经网络, 证据深度学习, 不确定性量化, 教师-学生架构
+**关键词**: 在线动作检测, 贝叶斯神经网络, 证据深度学习, 不确定性量化, 教师-学生架构  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/](https://papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)  
 
 ## 一句话总结
 

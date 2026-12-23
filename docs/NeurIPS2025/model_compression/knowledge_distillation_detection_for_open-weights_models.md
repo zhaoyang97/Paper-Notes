@@ -13,13 +13,17 @@ tags:
   - "文本到图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Distillation Detection for Open-weights Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02302](https://arxiv.org/abs/2510.02302)  
 **代码**: [GitHub](https://github.com/shqii1j/distillation_detection)  
 **领域**: 图像生成  
-**关键词**: 知识蒸馏检测, 模型溯源, 数据无关合成, 统计检测, 文本到图像生成
+**关键词**: 知识蒸馏检测, 模型溯源, 数据无关合成, 统计检测, 文本到图像生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/](https://papernotes.org/NeurIPS2025/model_compression/knowledge_distillation_detection_for_open-weights_models/)  
 
 ## 一句话总结
 

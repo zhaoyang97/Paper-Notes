@@ -13,6 +13,9 @@ tags:
   - "推理时搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Alignment for Large Language Models via Textual Model Predictive Control
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://rl-bandits-lab.github.io/TMPC/)  
 **代码**: https://rl-bandits-lab.github.io/TMPC/ (项目页)  
 **领域**: 对齐RLHF / LLM测试时对齐  
-**关键词**: 测试时对齐, 模型预测控制, 子目标规划, 轨迹优化, 推理时搜索
+**关键词**: 测试时对齐, 模型预测控制, 子目标规划, 轨迹优化, 推理时搜索  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/](https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/)  
 
 ## 一句话总结
 把 LLM 的测试时偏好对齐重述成一个轨迹优化问题，借控制论里的模型预测控制（MPC）做"边走边规划"，靠**事后子目标识别**从已生成的 rollout 里挑出高奖励片段当 waypoint、再**条件化重新生成**滚动逼近最优，在机器翻译、长文回复、代码生成三类任务上都不动模型参数就稳定涨点。

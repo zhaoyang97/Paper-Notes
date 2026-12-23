@@ -13,13 +13,17 @@ tags:
   - "域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18350](https://arxiv.org/abs/2509.18350)  
 **代码**: [项目页](https://deepscenario.github.io/OrthoLoC)  
 **领域**: 遥感 / 视觉定位  
-**关键词**: UAV定位, 6-DoF, 正射地理数据, 特征匹配, 域适应
+**关键词**: UAV定位, 6-DoF, 正射地理数据, 特征匹配, 域适应  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/](https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/)  
 
 ## 一句话总结
 OrthoLoC构建了首个面向正射地理数据（DOP+DSM）的大规模UAV 6-DoF定位基准数据集，包含16425张真实UAV图像覆盖德国和美国47个区域，并引入AdHoP（自适应单应性预处理）匹配改进技术，在不修改特征匹配器的情况下将匹配性能提升95%、平移误差降低63%。

@@ -13,13 +13,17 @@ tags:
   - "全模态模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiViBench: An Omnimodal Benchmark for Interactive Livestream Video Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.15016](https://arxiv.org/abs/2601.15016)  
 **代码**: [github](https://github.com/Wang-Xiaodong1899/LiViBench)  
 **领域**: 视频理解  
-**关键词**: 直播视频理解, 多模态基准, 实时评论, 指令微调, 全模态模型
+**关键词**: 直播视频理解, 多模态基准, 实时评论, 指令微调, 全模态模型  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/](https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/)  
 
 ## 一句话总结
 

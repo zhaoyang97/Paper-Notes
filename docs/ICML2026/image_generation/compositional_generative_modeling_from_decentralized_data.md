@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Generative Modeling from Decentralized Data
 
 **会议**: ICML 2026  
 **arXiv**: [2606.10153](https://arxiv.org/abs/2606.10153)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / 流匹配 / 联邦学习  
-**关键词**: 组合泛化, 去中心化生成, 流匹配, 条件独立, 知识蒸馏
+**关键词**: 组合泛化, 去中心化生成, 流匹配, 条件独立, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/](https://papernotes.org/ICML2026/image_generation/compositional_generative_modeling_from_decentralized_data/)  
 
 ## 一句话总结
 当生成因子被切碎在互不共享原始数据的多个客户端里时，本文用 **DCFM（去中心化组合流匹配）** 在全局强制属性的条件独立约束，让模型生成出任何单个客户端都没见过的属性组合，在条件图像生成、机器人空间规划、胸片疾病共现三类任务上都显著超过联邦学习与专家混合基线。

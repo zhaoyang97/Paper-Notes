@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAISE: Requirement-Adaptive Evolutionary Refinement for Training-Free Text-to-Image Alignment
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00483](https://arxiv.org/abs/2603.00483)  
 **代码**: [https://github.com/LiyaoJiang1998/RAISE](https://github.com/LiyaoJiang1998/RAISE)  
 **领域**: 图像生成  
-**关键词**: 推理时计算缩放, 文本-图像对齐, 进化优化, 需求驱动, 多智能体
+**关键词**: 推理时计算缩放, 文本-图像对齐, 进化优化, 需求驱动, 多智能体  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/](https://papernotes.org/CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima/)  
 
 ## 一句话总结
 提出 RAISE 框架，将 T2I 生成建模为需求驱动的自适应进化过程：通过需求分析器将提示词分解为结构化检查清单，用多动作变异（提示重写+噪声重采样+指令编辑）并发进化候选群体，再通过工具增强的视觉验证逐轮淘汰不满足需求的候选，实现自适应推理时缩放——在 GenEval 上达到 0.94 SOTA，同时比反射微调基线减少 30-40% 生成样本和 80% VLM 调用。

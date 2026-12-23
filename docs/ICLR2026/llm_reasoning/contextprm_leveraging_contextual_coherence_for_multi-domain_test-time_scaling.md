@@ -13,13 +13,17 @@ tags:
   - "CoT 标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextPRM: Leveraging Contextual Coherence for multi-domain Test-Time Scaling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9H0gBsNjCv](https://openreview.net/forum?id=9H0gBsNjCv)  
 **代码**: https://github.com/shintaro329/ContextPRM  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, 测试时缩放, 上下文连贯性, 跨领域泛化, CoT 标注
+**关键词**: 过程奖励模型, 测试时缩放, 上下文连贯性, 跨领域泛化, CoT 标注  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/)  
 
 ## 一句话总结
 ContextPRM 把过程奖励模型（PRM）的学习目标从"验证某一步是否事实正确"换成"评估相邻推理步之间的逻辑过渡是否连贯"，配套提出一套连贯性标注标准与上下文感知训练方法，让仅在数学数据上训练的 PRM 也能泛化到法律、历史、哲学等非数学领域，在 MMLU-Pro 非数学领域上相对多数投票基线取得 6.5% 的平均准确率提升，远超此前 SOTA VersaPRM 的 2.2%。

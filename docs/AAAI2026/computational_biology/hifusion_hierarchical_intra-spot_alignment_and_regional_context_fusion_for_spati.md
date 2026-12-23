@@ -13,13 +13,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFusion: Hierarchical Intra-Spot Alignment and Regional Context Fusion for Spatial Gene Expression Prediction from Histopathology
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12969](https://arxiv.org/abs/2511.12969)  
 **代码**: [GitHub](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/HiFusion)  
 **领域**: 医学图像 / 空间转录组学  
-**关键词**: 空间转录组学, 基因表达预测, 多尺度特征融合, 组织病理学, 交叉注意力
+**关键词**: 空间转录组学, 基因表达预测, 多尺度特征融合, 组织病理学, 交叉注意力  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/](https://papernotes.org/AAAI2026/computational_biology/hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/)  
 
 ## 一句话总结
 

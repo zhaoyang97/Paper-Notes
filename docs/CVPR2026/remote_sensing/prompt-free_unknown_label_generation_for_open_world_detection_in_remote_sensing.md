@@ -12,13 +12,17 @@ tags:
   - "无提示标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Free Unknown Label Generation for Open World Detection in Remote Sensing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Azeem_Prompt-Free_Unknown_Label_Generation_for_Open_World_Detection_in_Remote_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 遥感 / 开放世界目标检测  
-**关键词**: 开放世界检测, 遥感, 层次语义图, 上下文共现, 无提示标注
+**关键词**: 开放世界检测, 遥感, 层次语义图, 上下文共现, 无提示标注  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/](https://papernotes.org/CVPR2026/remote_sensing/prompt-free_unknown_label_generation_for_open_world_detection_in_remote_sensing/)  
 
 ## 一句话总结
 HSGDet 让遥感检测器在部署时不靠任何文本提示，就能一边发现未知目标、一边借助"层次语义图 + 场景共现上下文"自动给它合成一个 CLIP 语义标签并把新类塞回词表，从而在 Known mAP 上比 SOTA 高 6.6 分、Unknown Recall 高 9.9 分、Wilderness Impact 降 36%。

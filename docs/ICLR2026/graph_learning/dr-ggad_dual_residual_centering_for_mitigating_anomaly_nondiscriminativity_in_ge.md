@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/dr-ggad_dual_residual_centering_for_mitigating_anomaly_nondiscriminativity_in_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dr-ggad_dual_residual_centering_for_mitigating_anomaly_nondiscriminativity_in_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR-GGAD: Dual Residual Centering for Mitigating Anomaly Non‑Discriminativity in Generalist Graph Anomaly Detection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kCuCHNChLE](https://openreview.net/forum?id=kCuCHNChLE)  
 **代码**: 待确认  
 **领域**: 图学习 / 图异常检测 / 跨域泛化  
-**关键词**: 通用图异常检测, 异常不可分性, 残差中心, 零样本迁移, 图神经网络
+**关键词**: 通用图异常检测, 异常不可分性, 残差中心, 零样本迁移, 图神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dr-ggad_dual_residual_centering_for_mitigating_anomaly_nondiscriminativity_in_ge/](https://papernotes.org/ICLR2026/graph_learning/dr-ggad_dual_residual_centering_for_mitigating_anomaly_nondiscriminativity_in_ge/)  
 
 ## 一句话总结
 针对"训练好的图异常检测器迁移到新图后，正常/异常节点表示纠缠在一起"这个老大难问题，本文先提出一个可量化的指标 AnD（异常不可分性）把它说清楚，再用"不直接比较节点、而是让每个节点和两个域不变残差中心比"的双残差中心化（Hyper Residual + Affinity Residual）来缓解它，参数冻结、零目标域微调，在 8 个目标图上平均 AUROC 比之前最好的通用方法高 5.14%。

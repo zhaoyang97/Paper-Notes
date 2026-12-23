@@ -13,13 +13,17 @@ tags:
   - "DPO对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.08564](https://arxiv.org/abs/2601.08564)  
 **代码**: [https://github.com/githigher/MASH](https://github.com/githigher/MASH)  
 **领域**: 图像生成/文本检测对抗  
-**关键词**: AI生成文本检测, 黑盒对抗攻击, 风格迁移, 文本人性化, DPO对齐
+**关键词**: AI生成文本检测, 黑盒对抗攻击, 风格迁移, 文本人性化, DPO对齐  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/](https://papernotes.org/ACL2026/aigc_detection/mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/)  
 
 ## 一句话总结
 

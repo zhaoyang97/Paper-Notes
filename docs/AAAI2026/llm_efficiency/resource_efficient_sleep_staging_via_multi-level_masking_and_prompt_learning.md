@@ -14,13 +14,17 @@ tags:
   - "resource efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resource Efficient Sleep Staging via Multi-Level Masking and Prompt Learning
 
 **会议**: AAAI2026  
 **arXiv**: [2511.06785](https://arxiv.org/abs/2511.06785)  
 **代码**: [AnsonAiTRAY/MASS](https://github.com/AnsonAiTRAY/MASS)  
 **领域**: LLM效率  
-**关键词**: sleep staging, EEG, masking, prompt learning, wearable monitoring, resource efficiency
+**关键词**: sleep staging, EEG, masking, prompt learning, wearable monitoring, resource efficiency  
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/](https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/)  
 
 ## 一句话总结
 提出 MASS (Mask-Aware Sleep Staging) 框架，通过多层级 masking 策略和层次化 prompt learning 机制，仅用 **10% 的原始 EEG 信号**即可实现可靠的睡眠分期，为资源受限的可穿戴睡眠监测系统提供方案。

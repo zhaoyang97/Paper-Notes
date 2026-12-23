@@ -14,13 +14,17 @@ tags:
   - "免学习数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pseudo-Non-Linear Data Augmentation: A Constrained Energy Minimization Viewpoint
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p9A1oyktVB](https://openreview.net/forum?id=p9A1oyktVB)  
 **代码**: 待确认  
 **领域**: 学习理论 / 信息几何 / 数据增强  
-**关键词**: 信息几何, 能量模型, 偏序集对数线性模型, 投影理论, 免学习数据增强
+**关键词**: 信息几何, 能量模型, 偏序集对数线性模型, 投影理论, 免学习数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/](https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/)  
 
 ## 一句话总结
 本文从信息几何与能量模型出发，把数据嵌入到一个对偶平坦的统计流形上，用「前向投影编码 + 后向投影解码」模仿自编码器，提出一种**免训练、可控、跨模态**的数据增强方法 PNL，在多个下游分类任务上取得与生成式/经典增强相当甚至更优的精度，同时显著降低方差。

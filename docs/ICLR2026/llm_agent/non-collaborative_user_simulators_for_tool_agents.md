@@ -13,13 +13,17 @@ tags:
   - "多轮对话评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Collaborative User Simulators for Tool Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23124](https://arxiv.org/abs/2509.23124)  
 **代码**: [https://github.com/holi-lab/NCUser](https://github.com/holi-lab/NCUser)  
 **领域**: LLM Agent  
-**关键词**: 非协作用户模拟, 工具Agent鲁棒性, 对话系统压力测试, 用户行为建模, 多轮对话评测
+**关键词**: 非协作用户模拟, 工具Agent鲁棒性, 对话系统压力测试, 用户行为建模, 多轮对话评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/](https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/)  
 
 ## 一句话总结
 基于marketing研究定义四类非协作用户行为（不可用服务/跑题闲聊/不耐烦/不完整表述），构建了可保持goal-alignment的模拟框架，在MultiWOZ和τ-bench上系统暴露了SOTA工具Agent的行为特异性失败机制——跑题闲聊导致平均SR下降29.1%，且不同模型呈现截然不同的崩溃路径（GPT系列陷入helper API重复调用，Qwen系列倾向于幻觉编造API结果）。

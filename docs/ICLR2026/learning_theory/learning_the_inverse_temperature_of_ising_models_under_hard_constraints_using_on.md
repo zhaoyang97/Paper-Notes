@@ -15,6 +15,9 @@ tags:
   - "单样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample
 
 **会议**: ICLR2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 无  
 **领域**: 学习理论 / 图模型 / 统计学习  
 **关键词**: Ising模型、逆温度估计、硬约束、伪似然、单样本学习  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/](https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/)  
 
 ## 一句话总结
 这篇论文研究在已知有界度图和 k-SAT 硬约束截断集合下，如何仅凭一个样本估计 Ising 模型的逆温度参数，并证明基于最大伪似然的投影梯度算法能以近线性时间达到 $O(\Delta^3 / \sqrt{n})$ 的一致性误差。

@@ -12,13 +12,17 @@ tags:
   - "exponential tail"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixing the Loose Brake: Exponential-Tailed Stopping Time in Best Arm Identification
 
 **会议**: ICML2025  
 **arXiv**: [2411.01808](https://arxiv.org/abs/2411.01808)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: best arm identification, multi-armed bandit, fixed confidence, stopping time, exponential tail
+**关键词**: best arm identification, multi-armed bandit, fixed confidence, stopping time, exponential tail  
+**网页版**: [https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/](https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/)  
 
 ## 一句话总结
 揭示了经典固定置信度最佳臂识别算法（Successive Elimination、KL-LUCB）存在永不停止的正概率事件，并提出 FC-DSH 和元算法 BrakeBooster 两种方案，首次实现了停止时间的指数尾衰减保证，且不损失实例依赖复杂度（仅差对数因子）。

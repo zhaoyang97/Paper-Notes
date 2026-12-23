@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culture In a Frame: C$^3$B as a Comic-Based Benchmark for Multimodal Culturally Awareness
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jvPdTOSTVl](https://openreview.net/forum?id=jvPdTOSTVl)  
 **代码**: https://c3b-benchmark.github.io/  
 **领域**: 多模态VLM / 评测Benchmark  
-**关键词**: 文化感知, 漫画, 多模态评测, 多语言, MLLM
+**关键词**: 文化感知, 漫画, 多模态评测, 多语言, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/)  
 
 ## 一句话总结
 C3B（Comics Cross-Cultural Benchmark）用 2220 张漫画、18789 个 QA 对，把"识别文化物体 → 判断文化冲突 → 跨语言文化内容生成"三个递进难度的任务串成一条链，专门考查多模态大模型的文化感知能力；在 11 个开源 MLLM 上的评测显示它们离人类水平还差一大截。

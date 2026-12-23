@@ -13,13 +13,17 @@ tags:
   - "中间状态承诺"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAST: Achieving Stable LLM-based Text Analysis for Data Analytics
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.15861](https://arxiv.org/abs/2602.15861)  
 **代码**: [https://github.com/jxtse/CAST-text-analysis](https://github.com/jxtse/CAST-text-analysis)  
 **领域**: LLM评测  
-**关键词**: 输出稳定性, 文本分析, 表格数据, 算法提示, 中间状态承诺
+**关键词**: 输出稳定性, 文本分析, 表格数据, 算法提示, 中间状态承诺  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/](https://papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/)  
 
 ## 一句话总结
 

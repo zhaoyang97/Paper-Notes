@@ -13,13 +13,17 @@ tags:
   - "机器人控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Generated Gaussian Process Experts for Online Learning and Control: Extended Version
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.03679](https://arxiv.org/abs/2508.03679)  
 **代码**: [https://github.com/Zewen-Yang/SkyGP](https://github.com/Zewen-Yang/SkyGP)  
 **领域**: 机器学习 / 在线学习  
-**关键词**: 高斯过程, 在线学习, 流数据, 混合专家, 机器人控制
+**关键词**: 高斯过程, 在线学习, 流数据, 混合专家, 机器人控制  
+**网页版**: [https://papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/](https://papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/)  
 
 ## 一句话总结
 

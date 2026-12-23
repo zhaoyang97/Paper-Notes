@@ -13,13 +13,17 @@ tags:
   - "推理时对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Activation Steering: Steering Less, Achieving More
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.04428](https://arxiv.org/abs/2602.04428)  
 **代码**: [https://github.com/zijian678/AUSteer](https://github.com/zijian678/AUSteer)  
 **领域**: LLM NLP  
-**关键词**: 激活转向, 原子单元, 细粒度干预, 可解释性, 推理时对齐
+**关键词**: 激活转向, 原子单元, 细粒度干预, 可解释性, 推理时对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/](https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/)  
 
 ## 一句话总结
 AUSteer 发现块级激活转向（steering）本质上是异质的——不同维度控制不同 token 分布，混合转向既放大有益信号也放大有害信号。提出原子单元（AU）级细粒度转向：用激活动量定位判别性维度，自适应调节转向强度，仅转向 ≤100 个维度即大幅超越转向数千维度的 SOTA 方法。

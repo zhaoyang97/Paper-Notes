@@ -14,13 +14,17 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoPoseFormer v2: Accurate Egocentric Human Motion Estimation for AR/VR
 
 **会议**: CVPR2026  
 **arXiv**: [2603.04090](https://arxiv.org/abs/2603.04090)  
 **代码**: 未开源  
 **领域**: 人体理解 (Human Understanding)  
-**关键词**: 自我中心姿态估计, Transformer, 半监督学习, 自动标注, AR/VR, 时序建模
+**关键词**: 自我中心姿态估计, Transformer, 半监督学习, 自动标注, AR/VR, 时序建模  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/](https://papernotes.org/CVPR2026/human_understanding/egoposeformer_v2_accurate_egocentric_human_motion_estimation_for_arvr/)  
 
 ## 一句话总结
 

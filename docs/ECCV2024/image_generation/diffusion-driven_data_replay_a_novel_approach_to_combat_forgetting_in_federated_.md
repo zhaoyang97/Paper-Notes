@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.01128](https://arxiv.org/abs/2409.01128)  
 **代码**: [有 (GitHub)](https://github.com/jinglin-liang/DDDR)  
 **领域**: 扩散模型 / 联邦学习  
-**关键词**: 联邦类别持续学习, 灾难性遗忘, 扩散模型, 数据回放, 对比学习
+**关键词**: 联邦类别持续学习, 灾难性遗忘, 扩散模型, 数据回放, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)  
 
 ## 一句话总结
 

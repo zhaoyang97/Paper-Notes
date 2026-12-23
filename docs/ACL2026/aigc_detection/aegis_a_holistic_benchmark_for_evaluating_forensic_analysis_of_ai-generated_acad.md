@@ -13,13 +13,17 @@ tags:
   - "manipulation localization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images
 
 **会议**: ACL 2026  
 **arXiv**: [2604.28177](https://arxiv.org/abs/2604.28177)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/AEGIS (有)  
 **领域**: 图像生成 / AIGC 检测 / 学术诚信  
-**关键词**: AI-generated image forensics, academic image, benchmark, MLLM, manipulation localization
+**关键词**: AI-generated image forensics, academic image, benchmark, MLLM, manipulation localization  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/](https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/)  
 
 ## 一句话总结
 AEGIS 是首个面向学术图像伪造取证的综合基准，覆盖 7 大学术图类与 39 子类、4 种伪造策略（整图捏造、参考图改写、局部修复、局部编辑）和 25 个生成模型，提出取证范围判别、文字伪影识别、操作类型分类、篡改像素定位四项任务，对 25 个 MLLM 与 9 个专家模型联评后发现：即使 GPT-5.1 综合分仅 48.80%，专家模型像素 IoU 仅 30.09%，凸显「生成进化快于取证」与「MLLM 推理 vs 专家模型敏感度」的结构性互补。

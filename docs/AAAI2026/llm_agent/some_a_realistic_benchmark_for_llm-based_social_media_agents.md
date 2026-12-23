@@ -13,13 +13,17 @@ tags:
   - "social media analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoMe: A Realistic Benchmark for LLM-based Social Media Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.14720](https://arxiv.org/abs/2512.14720)  
 **代码**: [https://github.com/LivXue/SoMe](https://github.com/LivXue/SoMe)  
 **领域**: LLM Agent  
-**关键词**: social media agent, LLM benchmark, tool-use, agent evaluation, social media analysis
+**关键词**: social media agent, LLM benchmark, tool-use, agent evaluation, social media analysis  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/](https://papernotes.org/AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents/)  
 
 ## 一句话总结
 

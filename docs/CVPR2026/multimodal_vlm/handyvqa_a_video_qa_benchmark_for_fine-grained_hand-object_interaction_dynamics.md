@@ -13,13 +13,17 @@ tags:
   - "视频基础模型评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/handyvqa_a_video_qa_benchmark_for_fine-grained_hand-object_interaction_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/handyvqa_a_video_qa_benchmark_for_fine-grained_hand-object_interaction_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HanDyVQA: A Video QA Benchmark for Fine-Grained Hand-Object Interaction Dynamics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tateno_HanDyVQA_A_Video_QA_Benchmark_for_Fine-Grained_Hand-Object_Interaction_Dynamics_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://masatate.github.io/HanDyVQA-project-page/)  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 视频问答、手物交互、细粒度时空动态、Reasoning VOS、视频基础模型评测
+**关键词**: 视频问答、手物交互、细粒度时空动态、Reasoning VOS、视频基础模型评测  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/handyvqa_a_video_qa_benchmark_for_fine-grained_hand-object_interaction_dynamics/](https://papernotes.org/CVPR2026/multimodal_vlm/handyvqa_a_video_qa_benchmark_for_fine-grained_hand-object_interaction_dynamics/)  
 
 ## 一句话总结
 HanDyVQA 是一个面向"手-物交互（HOI）动态过程"的细粒度视频问答 benchmark，用 6 类问题（动作/过程/物体/位置/状态变化/部件）覆盖"操作→效果"全链路，含 1.11 万道五选一选择题和 1.03 万帧分割掩码，实测最强模型 Gemini-2.5-Pro 也只有 73% 准确率，远低于人类的 97%。

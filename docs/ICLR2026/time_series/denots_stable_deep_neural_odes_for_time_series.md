@@ -13,6 +13,9 @@ tags:
   - "稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeNOTS: Stable Deep Neural ODEs for Time Series
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/Ilykuleshov/denots_iclr2025  
 **领域**: 时间序列 / 神经ODE / 连续时间建模  
 **关键词**: 神经控制微分方程, 时间缩放, 负反馈, 不规则时间序列, 稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/](https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/)  
 
 ## 一句话总结
 DeNOTS 把 Neural CDE 的“深度”从调低求解器 tolerance 转向显式拉长积分时间，并用反相负反馈稳定长时间积分，使模型在不规则时间序列分类、回归与预测任务上同时获得更强表达力、更稳轨迹和更低离散化误差累积。

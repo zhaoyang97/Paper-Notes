@@ -13,13 +13,17 @@ tags:
   - "策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepProofLog: Efficient Proving in Deep Stochastic Logic Programs
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.08581](https://arxiv.org/abs/2511.08581)  
 **代码**: [DeepProofLog/DPrL-AAAI](https://github.com/DeepProofLog/DPrL-AAAI)  
 **领域**: 强化学习  
-**关键词**: 神经符号AI, 随机逻辑程序, 马尔可夫决策过程, 动态规划, 策略梯度
+**关键词**: 神经符号AI, 随机逻辑程序, 马尔可夫决策过程, 动态规划, 策略梯度  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/](https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/)  
 
 ## 一句话总结
 

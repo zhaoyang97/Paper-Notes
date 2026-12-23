@@ -13,13 +13,17 @@ tags:
   - "minimax 下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Learnability of Test-Time Adaptation: A Recovery Complexity Perspective
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28057](https://arxiv.org/abs/2605.28057)  
 **代码**: 无  
 **领域**: 学习理论 / Test-Time Adaptation / 非平稳在线学习  
-**关键词**: TTA可学习性、恢复复杂度、Wasserstein 量化、ϕ-mixing、minimax 下界
+**关键词**: TTA可学习性、恢复复杂度、Wasserstein 量化、ϕ-mixing、minimax 下界  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/](https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/)  
 
 ## 一句话总结
 本文首次为测试时自适应（TTA）建立可学习性理论框架，用 $(\epsilon,\delta)$-Recovery Complexity 衡量分布漂移后模型把超额风险压到 $\epsilon$ 所需时间，并配合 $(\epsilon,\rho)$-TTA Learnability 把局部恢复推广到整条非平稳测试流，导出匹配阶的 minimax 上/下界，揭示了 TTA 的"适应速度—信息约束"内在权衡。

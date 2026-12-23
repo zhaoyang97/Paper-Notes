@@ -13,6 +13,9 @@ tags:
   - "不动点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Description of Local Minima in the Loss Landscape of High-Dimensional Two-Layer ReLU Networks
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化理论 / 神经网络景观 / 平均场分析  
 **关键词**: 损失景观, ReLU 两层网络, 概要统计, 过参数化, 不动点  
+**网页版**: [https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/](https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/)  
 
 ## 一句话总结
 本文在教师-学生两层 ReLU 网络的高维 Gaussian 输入设定下，用一组关于权重重叠 $(Q,R)$ 的精确低维概要统计方程，给出 population loss 所有局部极小的层级化分类，并刻画过参数化如何把低阶 spurious 极小变成鞍点、把高阶极小保留下来，从而首次同时调和了 Safran–Shamir 的存在性结果、Arjevani–Field 的群论分类和 Safran 等人的 Hessian 失稳论。

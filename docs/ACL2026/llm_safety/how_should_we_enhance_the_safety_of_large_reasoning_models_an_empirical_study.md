@@ -13,13 +13,17 @@ tags:
   - "短推理链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Should We Enhance the Safety of Large Reasoning Models: An Empirical Study
 
 **会议**: ACL 2026  
 **arXiv**: [2505.15404](https://arxiv.org/abs/2505.15404)  
 **代码**: [GitHub](https://github.com/thu-coai/LRM-Safety-Study)  
 **领域**: LLM 安全 / 推理模型  
-**关键词**: 推理模型安全, 风险推理模式, 弱犹豫, 安全蒸馏, 短推理链
+**关键词**: 推理模型安全, 风险推理模式, 弱犹豫, 安全蒸馏, 短推理链  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/](https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/)  
 
 ## 一句话总结
 

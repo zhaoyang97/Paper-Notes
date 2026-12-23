@@ -13,13 +13,17 @@ tags:
   - "注意力修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Training-Free Style-Personalization via SVD-Based Feature Decomposition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_A_Training-Free_Style-Personalization_via_SVD-Based_Feature_Decomposition_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 风格个性化, 免训练, SVD特征分解, 尺度自回归模型, 注意力修正
+**关键词**: 风格个性化, 免训练, SVD特征分解, 尺度自回归模型, 注意力修正  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/](https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/)  
 
 ## 一句话总结
 基于尺度自回归模型 Infinity，本文发现生成过程第 3 个特征 $F_3$ 的**最大奇异值分量**专门编码风格信息，于是免训练地用 SVD 把参考图风格注入这一步特征（Principal Feature Blending），再借内容分支的注意力图稳住结构（Structural Attention Correction），在 3.58 秒内做到与微调方法相当的风格保真度，速度快达 195 倍。

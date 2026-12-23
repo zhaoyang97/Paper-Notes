@@ -13,6 +13,9 @@ tags:
   - "mechanistic interpretability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Chain-of-Thought Works? Tracing Information Flow from Decoding, Projection, and Activation
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/How-Young-X/cot  
 **领域**: LLM推理 / 机制可解释性 / Prompt分析  
 **关键词**: Chain-of-Thought, 信息流追踪, decoding space pruning, neuron activation, mechanistic interpretability  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/](https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/)  
 
 ## 一句话总结
 这篇论文从解码、概率投影和 FFN 激活三个层面反向追踪 CoT 的信息流，发现 CoT 可能主要通过约束答案结构、降低预测熵，并按任务类型调节神经元激活来提升推理表现，而不只是让模型“真的更会逻辑推理”。

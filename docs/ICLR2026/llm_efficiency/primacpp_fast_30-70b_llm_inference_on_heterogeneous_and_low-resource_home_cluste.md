@@ -13,13 +13,17 @@ tags:
   - "整数线性规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prima.cpp: Fast 30-70B LLM Inference on Heterogeneous and Low-Resource Home Clusters
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=h0LjpOG1jq](https://openreview.net/forum?id=h0LjpOG1jq)  
 **代码**: https://gitee.com/zonghang-li/prima.cpp  
 **领域**: LLM效率 / 分布式推理系统  
-**关键词**: 设备端推理, 流水环并行, 磁盘卸载, 异构调度, 整数线性规划
+**关键词**: 设备端推理, 流水环并行, 磁盘卸载, 异构调度, 整数线性规划  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/](https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/)  
 
 ## 一句话总结
 prima.cpp 把家里的笔记本、台式机、手机、平板拼成一个异构低端集群，用「流水环并行 + 预取」把磁盘加载延迟藏进计算里，再用 Halda 调度器按设备真实算力/内存/磁盘求解最优分层方案，让一台普通家庭集群在内存严重不足的情况下也能跑 30-70B 模型，70B 达到 674 ms/token、内存压力 <6%，相比 llama.cpp 把 TPOT 降低 5-17×。

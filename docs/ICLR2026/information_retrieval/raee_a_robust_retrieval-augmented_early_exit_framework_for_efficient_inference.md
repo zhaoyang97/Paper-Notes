@@ -13,6 +13,9 @@ tags:
   - "纠错机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAEE: A Robust Retrieval-Augmented Early Exit Framework for Efficient Inference
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/HugeRaabbit/RAEE)  
 **领域**: 信息检索  
 **关键词**: 早退机制, 检索增强, 分布预测, 推理加速, 纠错机制  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/](https://papernotes.org/ICLR2026/information_retrieval/raee_a_robust_retrieval-augmented_early_exit_framework_for_efficient_inference/)  
 
 ## 一句话总结
 

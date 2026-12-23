@@ -14,6 +14,9 @@ tags:
   - "Jericho"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Scale World Memory for LLM Agents towards Hard-Exploration Problems
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/mnskim/glow](https://github.com/mnskim/glow)  
 **领域**: LLM Agent / 探索与决策  
 **关键词**: 硬探索, LLM 智能体, 世界记忆, Go-Explore, 优势学习, Jericho  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/](https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/)  
 
 ## 一句话总结
 提出 GLoW：用"全局轨迹前沿 + 局部多路径优势反思"的双尺度文本世界记忆武装 LLM 智能体，在 Jericho 文字游戏的稀疏奖励硬探索任务上刷新 LLM 方法的 SOTA，并以少 100–800× 的环境交互逼近最强 RL 方法。

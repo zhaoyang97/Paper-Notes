@@ -13,6 +13,9 @@ tags:
   - "鲁棒融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/kangverse/EBMC  
 **领域**: 多模态VLM / 多模态情感分析  
 **关键词**: 多模态情感分析, 模态不平衡, 能量模型, 弱模态增强, 鲁棒融合  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/](https://papernotes.org/CVPR2026/multimodal_vlm/enhance-then-balance_modality_collaboration_for_robust_multimodal_sentiment_anal/)  
 
 ## 一句话总结
 EBMC 用"先增强、再平衡"两阶段框架做多模态情感分析：先靠语义解耦和跨模态互补把被压制的音频/视觉弱模态喂饱，再用能量模型拉平各模态的优化动态、并在样本级按可信度重加权融合，从而在 MOSI/MOSEI/IEMOCAP 上拿到 SOTA，且在缺失模态场景下掉点远小于基线。

@@ -13,13 +13,17 @@ tags:
   - "计算生物学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Generative Decoder
 
 **会议**: ICML 2026  
 **arXiv**: [2506.19133](https://arxiv.org/abs/2506.19133)  
 **代码**: https://github.com/yhsure/riemannian-generative-decoder (有)  
 **领域**: 表示学习 / 几何深度学习 / 可解释生成模型  
-**关键词**: 黎曼流形、生成式解码器、几何正则化、MAP 估计、计算生物学
+**关键词**: 黎曼流形、生成式解码器、几何正则化、MAP 估计、计算生物学  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/](https://papernotes.org/ICML2026/interpretability/riemannian_generative_decoder/)  
 
 ## 一句话总结
 本文针对 Riemannian VAE 必须为每种流形手工设计复杂概率密度的痛点，提出 Riemannian Generative Decoder (RGD)——彻底丢掉 encoder，把每个样本的 latent 当作自由参数用黎曼优化器 (RiemannianAdam) 直接训，同时引入"按局部度量逆缩放的输入噪声"作为几何正则，在合成分支扩散树、人类线粒体 DNA、细胞周期 scRNA-seq 三个真实生物数据上恢复出更忠实的几何，且在高维下数值稳定胜过 VAE 基线。

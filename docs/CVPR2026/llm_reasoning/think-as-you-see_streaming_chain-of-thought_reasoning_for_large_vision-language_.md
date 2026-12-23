@@ -13,13 +13,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think-as-You-See_Streaming_Chain-of-Thought_Reasoning_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认（原文称已开源，未给出明确仓库地址）  
 **领域**: LLM推理 / 多模态VLM  
-**关键词**: 流式推理, 视频CoT, KV缓存, 时序因果, LVLM
+**关键词**: 流式推理, 视频CoT, KV缓存, 时序因果, LVLM  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/](https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/)  
 
 ## 一句话总结
 TaYS 把大视觉语言模型（LVLM）的视频推理从「看完整段再想」的批处理范式，改造成「边看边想」的流式范式——通过流式注意力掩码、解耦位置编码和并行双 KV 缓存三件套，让推理与视频帧同步增量推进，在 VideoEspresso 上把首 token 延迟从 10.6s 压到近乎为零、推理-事件偏差降低 55%，同时推理准确率提升 2.9%。

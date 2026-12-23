@@ -14,13 +14,17 @@ tags:
   - "QLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LlamaDuo: LLMOps Pipeline for Seamless Migration from Service LLMs to Small-Scale Local LLMs
 
 **会议**: ACL2025  
 **arXiv**: [2408.13467](https://arxiv.org/abs/2408.13467)  
 **代码**: [deep-diver/llamaduo](https://github.com/deep-diver/llamaduo)  
 **领域**: LLM/NLP  
-**关键词**: LLMOps, 知识蒸馏, 合成数据, 小模型微调, 服务迁移, QLoRA
+**关键词**: LLMOps, 知识蒸馏, 合成数据, 小模型微调, 服务迁移, QLoRA  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/](https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/)  
 
 ## 一句话总结
 提出 LlamaDuo 自动化 LLMOps 流水线，通过服务 LLM 生成合成数据迭代微调小模型，使 2B-8B 本地模型在特定下游任务上逼近甚至匹敌 GPT-4o 等大模型性能，且长期部署成本显著降低。

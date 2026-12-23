@@ -13,13 +13,17 @@ tags:
   - "全局收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.19876](https://arxiv.org/abs/2606.19876)  
 **OpenReview**: [https://openreview.net/forum?id=WynVXMD98I](https://openreview.net/forum?id=WynVXMD98I)  
 **领域**: 优化/理论  
-**关键词**: 分数匹配, 反向 Fisher 散度, 梯度下降, 高斯混合模型, 全局收敛
+**关键词**: 分数匹配, 反向 Fisher 散度, 梯度下降, 高斯混合模型, 全局收敛  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/](https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/)  
 
 ## 一句话总结
 本文证明在高斯混合模型（GMM）的分数匹配问题中，将训练目标从标准的前向 Fisher 散度替换为以学生分布取期望的反向 Fisher 散度后，梯度下降在单峰目标下可从任意初始化全局收敛，在多峰目标下配合大球面随机初始化与对数级分离条件也能以高概率实现全局收敛并给出总变差距离界。

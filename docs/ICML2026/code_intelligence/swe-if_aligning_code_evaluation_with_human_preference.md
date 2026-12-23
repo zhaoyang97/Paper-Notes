@@ -13,13 +13,17 @@ tags:
   - "人类偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-IF: Aligning Code Evaluation with Human Preference
 
 **会议**: ICML 2026  
 **arXiv**: [2510.07315](https://arxiv.org/abs/2510.07315)  
 **代码**: 见论文（Google DeepMind / UIUC）  
 **领域**: 代码智能 / 代码评估基准 / 指令遵循  
-**关键词**: 可验证指令、vibe coding、指令遵循、代码评估、人类偏好对齐
+**关键词**: 可验证指令、vibe coding、指令遵循、代码评估、人类偏好对齐  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/](https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/)  
 
 ## 一句话总结
 针对「代码评估只看 pass@k 功能正确性、却和真实用户偏好脱节」的问题，本文提出 VERICODE（30 条带确定性 verifier 的可验证代码指令分类法）和 SWE-IF 测试床，把功能正确性与「指令遵循」一起测，评测 31 个 LLM 后发现：功能正确性 + 指令遵循的复合分数最贴近人类偏好，而指令遵循才是高端模型之间真正的区分点。

@@ -13,13 +13,17 @@ tags:
   - "时间表对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Budget-Constrained Step-Level Diffusion Caching
 
 **会议**: ICML 2026  
 **arXiv**: [2606.13496](https://arxiv.org/abs/2606.13496)  
 **代码**: https://github.com/Westlake-AGI-Lab/BudCache  
 **领域**: 扩散模型 / 图像生成 / 推理加速  
-**关键词**: 步级缓存, 预算约束, 组合优化, 模拟退火, 时间表对齐
+**关键词**: 步级缓存, 预算约束, 组合优化, 模拟退火, 时间表对齐  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/](https://papernotes.org/ICML2026/image_generation/budget-constrained_step-level_diffusion_caching/)  
 
 ## 一句话总结
 BudCache 把扩散模型的步级缓存从"用阈值被动触发、延迟随输入飘"翻转成"先锁死算力预算 B，再离线搜出最优缓存策略"，用模拟退火+爬山在几分钟内搜出一个静态缓存 mask，并在预算极紧时用师生蒸馏重对齐时间表，在 FLUX.1-dev 和 Wan2.1 上同等延迟下质量全面超过 TeaCache/MagCache 等启发式缓存。

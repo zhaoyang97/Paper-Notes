@@ -15,13 +15,17 @@ tags:
   - "蛋白质语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Data Pruning for Pretraining Biological Foundation Models at Scale
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.12932](https://arxiv.org/abs/2512.12932)  
 **代码**: [github.com/victor-yifanwu/bio-coreset](https://github.com/victor-yifanwu/bio-coreset)  
 **领域**: 医学图像 / 生物信息 / 基础模型  
-**关键词**: 数据剪枝, 生物基础模型, 影响函数, 核心集选择, RNA-FM, ESM, 蛋白质语言模型
+**关键词**: 数据剪枝, 生物基础模型, 影响函数, 核心集选择, RNA-FM, ESM, 蛋白质语言模型  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/](https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/)  
 
 ## 一句话总结
 提出一个基于影响函数的后验数据剪枝框架，通过子集自影响估计（Subset-Based Self-Influence）和两种选择策略（Top-k Influence 和 Coverage-Centric Influence），在超过 99% 的极端剪枝率下，用仅 0.2M 序列预训练的 RNA-FM 在多项下游任务上媲美甚至超越用 23M 序列训练的完整模型，揭示了生物序列数据集的巨大冗余性。

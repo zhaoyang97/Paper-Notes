@@ -13,13 +13,17 @@ tags:
   - "用户研究"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Make It Sound Like You? Post-Editing LLM-Generated Text for Personal Style
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24444](https://arxiv.org/abs/2604.24444)  
 **代码**: https://github.com/ctbaumler/personal_style_postedit  
 **领域**: LLM 其他  
-**关键词**: 个人写作风格、Post-editing、LLM 协作写作、风格 embedding、用户研究
+**关键词**: 个人写作风格、Post-editing、LLM 协作写作、风格 embedding、用户研究  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/](https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/)  
 
 ## 一句话总结
 作者设计一项 81 人预注册在线研究，让被试用 GPT-o4-mini 起草+人工 post-edit 重写婚礼誓词、道歉信等"在意个人风格"的文本，发现 post-edit 确实能显著拉近被试自身风格、远离 LLM 风格，但被编辑后的文本仍系统性地比独立写作更"AI 味"——而被试自己却感知不到这种残留风格痕迹。

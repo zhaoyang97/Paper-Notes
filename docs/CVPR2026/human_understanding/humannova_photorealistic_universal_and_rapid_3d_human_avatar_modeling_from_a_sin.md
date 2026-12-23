@@ -13,13 +13,17 @@ tags:
   - "大规模数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanNOVA: Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image
 
 **会议**: CVPR2026  
 **arXiv**: [2606.02573](https://arxiv.org/abs/2606.02573)  
 **代码**: 项目页 https://HumanNOVA.github.io （未确认开源）  
 **领域**: 人体理解  
-**关键词**: 单图人体重建, 前馈LRM, 三平面表示, SMPL先验, 大规模数据生成
+**关键词**: 单图人体重建, 前馈LRM, 三平面表示, SMPL先验, 大规模数据生成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/](https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/)  
 
 ## 一句话总结
 HumanNOVA 把通用物体大重建模型（LRM）迁移到人体域，用「双模态 token 条件 + 三平面」前馈架构在 1 秒内从单张图重建照片级 3D 人体，并配套一条把训练数据扩到 10 万资产（约 20 倍）的合成+真实数据生成管线，在三个 benchmark 上相对 LPIPS 提升 40%+。

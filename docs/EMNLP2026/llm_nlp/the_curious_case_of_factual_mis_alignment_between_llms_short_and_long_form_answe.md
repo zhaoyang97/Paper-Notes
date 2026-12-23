@@ -12,13 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of Factual (Mis)Alignment between LLMs’ Short- and Long-Form Answers
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.143/)  
 **代码**: [https://github.com/WorldHellow/SLAQ](https://github.com/WorldHellow/SLAQ)  
 **领域**: LLM 其他  
-**关键词**: 事实一致性、长文本问答、动量效应、机制可解释性、零消融
+**关键词**: 事实一致性、长文本问答、动量效应、机制可解释性、零消融  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answe/)  
 
 ## 一句话总结
 本文提出 SLAQ 评估框架探究 LLMs 在单事实短问与多事实长查询间的事实一致性，揭示出高一致性主要源于共同回答错误及正负动量级联效应，并通过零消融机制分析证明注意力头排序相似性可有效预测问答对齐。

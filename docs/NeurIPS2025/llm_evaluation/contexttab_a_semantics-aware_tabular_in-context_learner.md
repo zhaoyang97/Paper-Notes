@@ -13,13 +13,17 @@ tags:
   - "零样本预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConTextTab: A Semantics-Aware Tabular In-Context Learner
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.10707](https://arxiv.org/abs/2506.10707)  
 **代码**: [SAP-samples/sap-rpt-1-oss](https://github.com/SAP-samples/sap-rpt-1-oss)  
 **领域**: 表格学习/上下文学习  
-**关键词**: 表格学习, 上下文学习, 语义编码, 基础模型, 零样本预测
+**关键词**: 表格学习, 上下文学习, 语义编码, 基础模型, 零样本预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/](https://papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/)  
 
 ## 一句话总结
 

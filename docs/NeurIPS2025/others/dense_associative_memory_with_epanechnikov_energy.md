@@ -13,13 +13,17 @@ tags:
   - "ReLU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Associative Memory with Epanechnikov Energy
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.10801](https://arxiv.org/abs/2506.10801)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: associative memory, Hopfield network, energy function, Epanechnikov kernel, emergent memory, ReLU
+**关键词**: associative memory, Hopfield network, energy function, Epanechnikov kernel, emergent memory, ReLU  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/](https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/)  
 
 ## 一句话总结
 提出基于 Epanechnikov 核的 log-sum-ReLU（LSR）能量函数替代传统的 log-sum-exp（LSE），在 Dense Associative Memory 中首次实现了"精确记忆所有模式 + 同时涌现新的创造性局部极小"的共存，且保持指数级记忆容量。

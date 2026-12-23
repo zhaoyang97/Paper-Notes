@@ -9,12 +9,16 @@ tags:
   - "通用效用 MDP / 单试评估 / 占用 MDP / 在线规划 / 蒙特卡洛树搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving General-Utility Markov Decision Processes in the Single-Trial Regime with Online Planning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2XSP20jV0T](https://openreview.net/forum?id=2XSP20jV0T)  
 **领域**: 强化学习 / 序贯决策理论  
 **关键词**: 通用效用 MDP / 单试评估 / 占用 MDP / 在线规划 / 蒙特卡洛树搜索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/](https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/)  
 
 ## 一句话总结
 本文首次给出在「单条轨迹评估」（single-trial）下求解无限期折扣**通用效用 MDP（GUMDP）**的方法：先证明此时必须用历史相关策略、并把问题等价改写成一个跟踪「累计占用」的标准 MDP（occupancy MDP），再用蒙特卡洛树搜索（MCTS）在线规划逐步求解，在熵探索、模仿学习、对抗 MDP 三类任务上都显著优于无限试最优策略与随机策略。

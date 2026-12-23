@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PEACE: Empowering Geologic Map Holistic Understanding with MLLMs
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.06184](https://arxiv.org/abs/2501.06184)  
 **代码**: 无  
 **领域**: 人体理解 / 多模态VLM  
-**关键词**: 地质图理解, 多模态大模型, AI智能体, 领域知识注入, 基准测试
+**关键词**: 地质图理解, 多模态大模型, AI智能体, 领域知识注入, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/](https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/)  
 
 ## 一句话总结
 本文构建了首个地质图理解基准 GeoMap-Bench（5 种能力、25 个任务、3864 个问题），并提出 GeoMap-Agent（层级信息提取 + 领域知识注入 + 增强问答），在地质图理解上以 0.811 的整体得分大幅超越 GPT-4o 的 0.369。

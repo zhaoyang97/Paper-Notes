@@ -13,13 +13,17 @@ tags:
   - "方差缩减"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Banach-Space Theory of Markovian Halpern Iteration for Non-Expansive Maps
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.15966](https://arxiv.org/abs/2608.15966)  
 **OpenReview**: [https://openreview.net/forum?id=yDXgQtI0tf](https://openreview.net/forum?id=yDXgQtI0tf)  
 **领域**: 优化/理论  
-**关键词**: Halpern 迭代, 非扩张算子, 马尔可夫随机逼近, 巴拿赫空间, 方差缩减
+**关键词**: Halpern 迭代, 非扩张算子, 马尔可夫随机逼近, 巴拿赫空间, 方差缩减  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/](https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/)  
 
 ## 一句话总结
 针对单条连续马尔可夫轨迹上的非扩张算子不动点逼近问题，本文提出 Markovian PAGE-Halpern 算法及基于位移级 Halpern 界与泊松方程分解的有限样本理论，将直接分块基线的 $\tilde{O}(\epsilon^{-5})$ 样本复杂度降至希尔伯特空间的 $O(\epsilon^{-3})$ 与一般有限维巴拿赫空间的 $\tilde{O}(\epsilon^{-3})$，并在辅助光滑范数下给出同阶高概率保证。

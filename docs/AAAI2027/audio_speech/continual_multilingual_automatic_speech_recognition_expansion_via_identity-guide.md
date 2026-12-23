@@ -13,12 +13,16 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/audio_speech/continual_multilingual_automatic_speech_recognition_expansion_via_identity-guide/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/continual_multilingual_automatic_speech_recognition_expansion_via_identity-guide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation
 
 **会议**: AAAI 2027（作者自报录用，未独立核实）  
 **arXiv**: [2612.10498](https://arxiv.org/abs/2612.10498)  
 **领域**: 音频/语音  
 **关键词**: 多语言语音识别、持续学习、语言识别、声学调制、LoRA  
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/continual_multilingual_automatic_speech_recognition_expansion_via_identity-guide/](https://papernotes.org/AAAI2027/audio_speech/continual_multilingual_automatic_speech_recognition_expansion_via_identity-guide/)  
 
 ## 一句话总结
 

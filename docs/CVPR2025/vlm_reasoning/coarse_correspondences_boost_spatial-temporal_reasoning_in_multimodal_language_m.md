@@ -13,13 +13,17 @@ tags:
   - "3D场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coarse Correspondences Boost Spatial-Temporal Reasoning in Multimodal Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.00754](https://arxiv.org/abs/2408.00754)  
 **代码**: [GitHub](https://coarse-correspondence.github.io)  
 **领域**: 视频理解  
-**关键词**: 多模态语言模型, 空间时序推理, 视觉提示, 目标跟踪, 3D场景理解
+**关键词**: 多模态语言模型, 空间时序推理, 视觉提示, 目标跟踪, 3D场景理解  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/](https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/)  
 
 ## 一句话总结
 本文提出Coarse Correspondences，一种轻量级的training-free视觉提示方法，通过在图像帧上叠加目标跟踪得到的粗粒度实例对应关系标记，显著增强MLLM的空间时序推理能力，在ScanQA上提升+20.5%、OpenEQA上+9.7%、EgoSchema上+6.0%和R2R导航上+11%。

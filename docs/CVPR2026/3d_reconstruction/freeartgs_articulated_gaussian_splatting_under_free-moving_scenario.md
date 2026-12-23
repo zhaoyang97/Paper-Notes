@@ -13,13 +13,17 @@ tags:
   - "运动分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeArtGS: Articulated Gaussian Splatting Under Free-Moving Scenario
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22102](https://arxiv.org/abs/2603.22102)  
 **代码**: [https://freeartgs.github.io/](https://freeartgs.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 铰接物体重建, 高斯溅射, 自由移动, 关节估计, 运动分割
+**关键词**: 铰接物体重建, 高斯溅射, 自由移动, 关节估计, 运动分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/](https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/)  
 
 ## 一句话总结
 FreeArtGS 提出在"自由移动场景"(物体姿态和关节状态同时任意变化)下从单目RGB-D视频重建铰接物体的方法，通过运动驱动的部件分割、鲁棒关节估计和端到端3DGS优化的三阶段流程，在自建FreeArt-21基准和现有数据集上远超所有基线。

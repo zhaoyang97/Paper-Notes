@@ -13,13 +13,17 @@ tags:
   - "混合专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phased DMD: Few-step Distribution Matching Distillation via Score Matching within Subintervals
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Phased_DMD_Few-step_Distribution_Matching_Distillation_via_Score_Matching_within_CVPR_2026_paper.html)  
 **代码**: https://x-niper.github.io/projects/Phased-DMD/  
 **领域**: 扩散模型蒸馏 / 模型加速  
-**关键词**: 扩散模型蒸馏, 少步生成, 分布匹配蒸馏, SNR 子区间, 混合专家
+**关键词**: 扩散模型蒸馏, 少步生成, 分布匹配蒸馏, SNR 子区间, 混合专家  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/](https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/)  
 
 ## 一句话总结
 针对「一步 DMD 蒸馏容量不足、多样性差，而直接多步扩展又显存爆炸、用随机梯度截断（SGTS）则退化回一步」的困境，本文提出 Phased DMD：把 SNR 区间切成子区间、每个阶段只蒸馏一个专家并渐进推向更高 SNR（中间阶段在中间时刻而非干净样本处停止），再为「无干净样本」推导出无偏的子区间分数匹配目标，从而天然产出少步 MoE 生成器，在 Qwen-Image-20B、Wan2.2-28B 等大模型上同时改善运动动态、视觉保真和生成多样性。

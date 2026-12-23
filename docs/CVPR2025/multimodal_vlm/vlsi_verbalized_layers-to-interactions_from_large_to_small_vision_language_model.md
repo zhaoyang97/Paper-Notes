@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLsI: Verbalized Layers-to-Interactions from Large to Small Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01822](https://arxiv.org/abs/2412.01822)  
 **代码**: [https://github.com/byungkwanlee/VLsI](https://github.com/byungkwanlee/VLsI)  
 **领域**: 多模态VLM  
-**关键词**: 知识蒸馏, 层间对齐, 自然语言蒸馏, 小模型VLM, 高效推理
+**关键词**: 知识蒸馏, 层间对齐, 自然语言蒸馏, 小模型VLM, 高效推理  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/](https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/)  
 
 ## 一句话总结
 VLsI 提出了一种基于自然语言的层间蒸馏方法，通过在大小 VLM 的中间层引入 "verbalizer" 将特征映射到语言空间，并采用自适应层匹配策略对齐推理过程，使 2B/7B 小模型在 10 个 VL 基准上平均超过 GPT-4V 达 11.0%/17.4%，无需改变架构或增加参数。

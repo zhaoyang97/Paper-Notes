@@ -12,13 +12,17 @@ tags:
   - "因果推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Model Performance in the Presence of an Intervention
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.05805](https://arxiv.org/abs/2511.05805)  
 **代码**: [GitHub](https://github.com/MLD3/NPW)  
 **领域**: 其他  
-**关键词**: 模型评估, 随机对照试验, AUROC, 干预效应, 因果推断
+**关键词**: 模型评估, 随机对照试验, AUROC, 干预效应, 因果推断  
+**网页版**: [https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/](https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/)  
 
 ## 一句话总结
 针对存在干预（intervention）时 AI 模型评估偏差的问题，提出 Nuisance Parameter Weighting (NPW) 方法，通过对 RCT 治疗组数据进行因果加权，实现无偏的 AUROC 估计，使样本效率提升 5 倍，显著改善了模型选择和假设检验的统计功效。

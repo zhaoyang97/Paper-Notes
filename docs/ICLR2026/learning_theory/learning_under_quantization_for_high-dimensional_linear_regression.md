@@ -15,6 +15,9 @@ tags:
   - "乘性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning under Quantization for High-Dimensional Linear Regression
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 量化训练  
 **关键词**: 低比特量化, 高维线性回归, SGD, 超额风险界, 加性量化, 乘性量化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/](https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/)  
 
 ## 一句话总结
 本文给出了第一个系统刻画"量化如何影响学习性能"的理论框架——在高维线性回归 + 有限步 SGD 设定下，对数据/标签/参数/激活/梯度五类量化目标推导出精确的超额风险上界，并证明加性量化（对应 INT）会污染数据谱、乘性量化（对应 FP）则保留谱结构，从而在高维下更优。

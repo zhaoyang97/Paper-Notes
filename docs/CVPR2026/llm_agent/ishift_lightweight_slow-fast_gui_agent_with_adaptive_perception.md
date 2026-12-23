@@ -13,13 +13,17 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSHIFT: Lightweight Slow-Fast GUI Agent with Adaptive Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mehrotra_iSHIFT_Lightweight_Slow-Fast_GUI_Agent_with_Adaptive_Perception_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，CVF 正文未给出具体链接）  
 **领域**: GUI Agent / 多模态VLM  
-**关键词**: GUI 智能体, 慢快推理, 隐式思维 token, 自适应感知, 视觉定位
+**关键词**: GUI 智能体, 慢快推理, 隐式思维 token, 自适应感知, 视觉定位  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/](https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/)  
 
 ## 一句话总结
 iSHIFT 是一个仅 2.5B 参数的多模态 GUI 智能体，让模型**自己用 token 生成**来决定要不要进入"慢思考"——简单动作（滑动）走轻量快路径，需要精确点击小图标时才临时调起一个 DINO 视觉感知模块做细粒度定位，从而在小模型尺寸下逼平 18B 级 SOTA 的准确率。

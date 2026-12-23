@@ -13,13 +13,17 @@ tags:
   - "VAE 特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UPLiFT: Efficient Pixel-Dense Feature Upsampling with Local Attenders
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Walmer_UPLiFT_Efficient_Pixel-Dense_Feature_Upsampling_with_Local_Attenders_CVPR_2026_paper.html)  
 **代码**: https://github.com/mwalmer-umd/UPLiFT/ （有）  
 **领域**: 表示学习 / 特征上采样 / 通用视觉  
-**关键词**: 特征上采样、局部注意力、线性复杂度、DINOv2、VAE 特征
+**关键词**: 特征上采样、局部注意力、线性复杂度、DINOv2、VAE 特征  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/](https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/)  
 
 ## 一句话总结
 UPLiFT 用一个权重共享的卷积式 2× 解码器迭代地把预训练骨干（如 DINOv2）的低分辨率特征上采样到逐像素密度，并提出一个完全基于固定局部偏移的 **Local Attender** 算子来取代跨注意力，从而在保持特征语义一致、避免「迭代上采样语义漂移」的同时把复杂度从二次降到线性——在分割/深度估计上超过所有现有上采样器，速度还更快。

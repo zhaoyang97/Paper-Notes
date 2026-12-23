@@ -13,13 +13,17 @@ tags:
   - "标签粒度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BackSplit: The Importance of Sub-dividing the Background in Biomedical Lesion Segmentation
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.19394](https://arxiv.org/abs/2511.19394)  
 **代码**: 有（Project Page，论文未给出仓库链接）  
 **领域**: 医学图像  
-**关键词**: 病灶分割, 背景细分, Fisher 信息, 辅助监督, 标签粒度
+**关键词**: 病灶分割, 背景细分, Fisher 信息, 辅助监督, 标签粒度  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/](https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/)  
 
 ## 一句话总结
 论文提出 BackSplit：把病灶分割里被一锅端的「背景」拆成有语义的辅助器官/组织类、做多类 softmax 联合训练，用 Fisher 信息理论证明这比二分类训练保留更多信息、估计更稳，并在 5 个数据集上一致提升小病灶 Dice，且推理零额外开销。

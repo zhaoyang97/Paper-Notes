@@ -13,13 +13,17 @@ tags:
   - "tool use"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning for Long-Horizon Multi-Turn Search Agents
 
 **会议**: NeurIPS 2025 Workshop  
 **arXiv**: [2510.24126](https://arxiv.org/abs/2510.24126)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: RL agent, multi-turn search, legal document retrieval, GRPO, tool use
+**关键词**: RL agent, multi-turn search, legal document retrieval, GRPO, tool use  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/)  
 
 ## 一句话总结
 展示 RL 训练的 14B 参数搜索 agent 在法律文档检索任务上通过多轮交互可以超越 frontier 模型（85% vs GPT o3 的 81%），关键在于精心设计的分段奖励结构和允许长 horizon 多轮交互。

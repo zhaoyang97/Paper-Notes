@@ -13,6 +13,9 @@ tags:
   - "隐式互补松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Differentiable Interior-Point Method in Single Precision
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.17913](https://arxiv.org/abs/2605.17913)  
 **代码**: [https://github.com/qpax-solver/qpax](https://github.com/qpax-solver/qpax)  
 **领域**: 优化/理论  
-**关键词**: 可微凸优化, 二次规划 (QP), 内点法 (IPM), 单精度浮点 (f32), 隐式互补松弛
+**关键词**: 可微凸优化, 二次规划 (QP), 内点法 (IPM), 单精度浮点 (f32), 隐式互补松弛  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/](https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/)  
 
 ## 一句话总结
 针对传统内点法在单精度浮点运算下因互补松弛条件导致线性系统病态发散的瓶颈，提出基于 softplus 辅助变量的隐式互补紧致投影与谱有界 KKT 系统，首次在 f32 下实现了高鲁棒二次规划求解与高保真隐函数求导。

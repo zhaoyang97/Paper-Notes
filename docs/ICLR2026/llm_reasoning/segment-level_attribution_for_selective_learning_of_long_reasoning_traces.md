@@ -13,6 +13,9 @@ tags:
   - "CoT compression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Level Attribution for Selective Learning of Long Reasoning Traces
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/SiyuanWangw/SegmentSelectiveSFT)  
 **领域**: LLM推理  
 **关键词**: reasoning trace, integrated gradients, selective SFT, segment attribution, CoT compression  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/](https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/)  
 
 ## 一句话总结
 用Integrated Gradients计算长推理链中每个segment对最终答案的归因强度和方向一致性，识别重要segment进行选择性SFT，相比全CoT训练提升准确率达4.7%同时缩短输出18%。

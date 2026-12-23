@@ -16,6 +16,9 @@ tags:
   - "Nash 均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look-ahead Reasoning with a Learned Model in Imperfect Information Games
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement learning / 博弈论  
 **关键词**: 不完美信息博弈, 测试时推理, 学习环境模型, MuZero, 抽象, continual resolving, CFR, Nash 均衡  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/](https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/)  
 
 ## 一句话总结
 本文提出 LAMIR，在没有显式游戏规则的前提下，从交互轨迹中学一个**带抽象的不完美信息博弈模型**，让 MuZero 式的"学模型再做前瞻推理"范式首次能在大规模不完美信息博弈中以理论可靠的方式运行。

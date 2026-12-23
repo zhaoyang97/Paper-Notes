@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Lottery: Unsupervised Discovery of Critical Instances for LLM Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=76OZBE4Rb6](https://openreview.net/forum?id=76OZBE4Rb6)  
 **代码**: https://github.com/YushengZhao/SampleLottery  
 **领域**: LLM推理 / RLVR / 数据选择  
-**关键词**: 彩票样本假设, 程序波动性, 结果波动性, 共形预测, GRPO
+**关键词**: 彩票样本假设, 程序波动性, 结果波动性, 共形预测, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/)  
 
 ## 一句话总结
 本文提出"彩票样本假设"——RLVR 训练集中存在一个极小子集，单独用它训练就能逼近全量数据的效果，并设计了无监督选样框架 CONST：用"程序波动性 + 结果波动性"刻画每道题的潜在价值，再用共形预测集的大小作为筛选标准，仅标注和训练 < 0.5% 的样本就达到接近全量数据的推理性能，平均超过各类基线 10.97%。

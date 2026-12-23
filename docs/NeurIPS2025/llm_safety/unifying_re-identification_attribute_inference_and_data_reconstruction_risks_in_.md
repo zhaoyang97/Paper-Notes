@@ -13,13 +13,17 @@ tags:
   - "f-DP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Re-Identification, Attribute Inference, and Data Reconstruction Risks in Differential Privacy
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06969](https://arxiv.org/abs/2507.06969)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 差分隐私, 重识别, 属性推断, 数据重建, f-DP
+**关键词**: 差分隐私, 重识别, 属性推断, 数据重建, f-DP  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/](https://papernotes.org/NeurIPS2025/llm_safety/unifying_re-identification_attribute_inference_and_data_reconstruction_risks_in_/)  
 
 ## 一句话总结
 

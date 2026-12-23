@@ -15,13 +15,17 @@ tags:
   - "create-to-reuse"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Decision Making with Generative Action Sets
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J8hn5LzNOE](https://openreview.net/forum?id=J8hn5LzNOE)  
 **代码**: 待确认  
 **领域**: 在线学习理论 / 序贯决策 / Bandit  
-**关键词**: 在线决策, 可扩展动作空间, 双重乐观, 遗憾界, create-to-reuse
+**关键词**: 在线决策, 可扩展动作空间, 双重乐观, 遗憾界, create-to-reuse  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/](https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/)  
 
 ## 一句话总结
 本文研究一类动作集合可以"花钱生成、永久复用"的在线决策问题，提出用 LCB 选已有动作、UCB 决定是否生成新动作的"双重乐观"算法，并证明它达到 $O(T^{\frac{d}{d+2}}d^{\frac{d}{d+2}} + d\sqrt{T\log T})$ 的最优遗憾，是首个针对动作空间动态扩张场景的次线性遗憾界。

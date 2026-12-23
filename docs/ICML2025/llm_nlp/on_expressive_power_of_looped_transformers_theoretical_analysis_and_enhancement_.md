@@ -15,13 +15,17 @@ tags:
   - "连续性模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding
 
 **会议**: ICML2025  
 **arXiv**: [2410.01405](https://arxiv.org/abs/2410.01405)  
 **代码**: [kevin671/tmlt](https://github.com/kevin671/tmlt)  
 **领域**: LLM/NLP  
-**关键词**: Looped Transformer, 表达能力, 逼近速率, 权重共享, 时间步编码, 通用逼近, 连续性模
+**关键词**: Looped Transformer, 表达能力, 逼近速率, 权重共享, 时间步编码, 通用逼近, 连续性模  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/](https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/)  
 
 ## 一句话总结
 

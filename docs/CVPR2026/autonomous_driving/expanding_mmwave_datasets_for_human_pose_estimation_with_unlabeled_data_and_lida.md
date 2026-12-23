@@ -13,13 +13,17 @@ tags:
   - "半监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMDUL: Expanding mmWave Datasets for Human Pose Estimation with Unlabeled Data and LiDAR Datasets
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.14507](https://arxiv.org/abs/2603.14507)  
 **代码**: [GitHub](https://github.com/Shimmer93/EMDUL)  
 **领域**: 自动驾驶  
-**关键词**: 毫米波雷达, 人体姿态估计, 数据扩展, LiDAR点云转换, 半监督学习
+**关键词**: 毫米波雷达, 人体姿态估计, 数据扩展, LiDAR点云转换, 半监督学习  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/](https://papernotes.org/CVPR2026/autonomous_driving/expanding_mmwave_datasets_for_human_pose_estimation_with_unlabeled_data_and_lida/)  
 
 ## 一句话总结
 

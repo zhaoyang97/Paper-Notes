@@ -13,13 +13,17 @@ tags:
   - "不确定性学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-MOT: Cultivating Instance Awareness from Point Seeds for Multi-Object Tracking
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30476](https://arxiv.org/abs/2606.30476)  
 **代码**: 有（开源）  
 **领域**: 人体理解  
-**关键词**: 多目标追踪, 点监督, 弱监督学习, 小波变换, 不确定性学习
+**关键词**: 多目标追踪, 点监督, 弱监督学习, 小波变换, 不确定性学习  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 

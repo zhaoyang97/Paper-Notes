@@ -13,13 +13,17 @@ tags:
   - "聚合噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.16936](https://arxiv.org/abs/2602.16936)  
 **代码**: [GitHub](https://github.com/TNI-playground/Fed-PLoRA)  
 **领域**: AI安全  
-**关键词**: 联邦微调, LoRA, 异构秩, 初始化噪声, 聚合噪声
+**关键词**: 联邦微调, LoRA, 异构秩, 初始化噪声, 聚合噪声  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/](https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/)  
 
 ## 一句话总结
 提出Fed-PLoRA框架，用多个并行一秩模块(PLoRA)替代多秩LoRA，通过Select-N-Fold策略（选N个训练+折叠其余到冻结权重）实现异构联邦微调的零初始化噪声和最小聚合噪声，在6个LLM/多任务上全面超越现有方法。

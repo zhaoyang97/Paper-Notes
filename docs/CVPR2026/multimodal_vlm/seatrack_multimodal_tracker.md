@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker
 
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2604.12502](https://arxiv.org/abs/2604.12502)  
 **代码**: 有  
 **领域**: 目标跟踪 / 多模态  
-**关键词**: 多模态跟踪, 参数高效微调, 注意力对齐, 混合专家, LoRA
+**关键词**: 多模态跟踪, 参数高效微调, 注意力对齐, 混合专家, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/](https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/)  
 
 ## 一句话总结
 

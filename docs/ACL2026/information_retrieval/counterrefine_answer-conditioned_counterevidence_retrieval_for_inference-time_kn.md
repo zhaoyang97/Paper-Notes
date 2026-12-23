@@ -13,13 +13,17 @@ tags:
   - "RAG增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounterRefine: Answer-Conditioned Counterevidence Retrieval for Inference-Time Knowledge Repair in Factual Question Answering
 
 **会议**: ACL 2026  
 **arXiv**: [2603.16091](https://arxiv.org/abs/2603.16091)  
 **代码**: 无  
 **领域**: 信息检索 / 问答系统  
-**关键词**: 推理时修复、反证检索、答案条件化、事实QA、RAG增强
+**关键词**: 推理时修复、反证检索、答案条件化、事实QA、RAG增强  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/](https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/)  
 
 ## 一句话总结
 本文提出 CounterRefine，一个轻量级推理时修复层：先用标准 RAG 产生初步答案，再通过答案条件化的反证检索收集支持/反对证据，最后通过受限的 KEEP/REVISE 决策和确定性验证修复错误答案，在 SimpleQA 上将 GPT-5 的正确率从 67.3% 提升至 73.1%。

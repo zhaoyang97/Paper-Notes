@@ -13,13 +13,17 @@ tags:
   - "深度感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.27606](https://arxiv.org/abs/2510.27606)  
 **代码**: [GitHub](https://github.com/InternLM/Spatial-SSRL)  
 **领域**: 图像生成  
-**关键词**: 空间理解, 自监督学习, 强化学习RLVR, 大视觉语言模型, 深度感知
+**关键词**: 空间理解, 自监督学习, 强化学习RLVR, 大视觉语言模型, 深度感知  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/](https://papernotes.org/CVPR2026/image_generation/spatial-ssrl_enhancing_spatial_understanding_via_self-supervised_reinforcement_l/)  
 
 ## 一句话总结
 本文提出Spatial-SSRL，一种自监督强化学习范式，通过从普通RGB/RGB-D图像自动构造五种pretext任务（patch重排、翻转识别、裁剪修补、深度排序、相对3D位置预测），利用GRPO优化LVLM的空间理解能力，在七个空间benchmark上平均提升3.89%-4.63%，且无需人工标注或外部工具。

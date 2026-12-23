@@ -13,13 +13,17 @@ tags:
   - "不平衡损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepGB-TB: A Risk-Balanced Cross-Attention Gradient-Boosted Convolutional Network for Rapid, Interpretable Tuberculosis Screening
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.02741](https://arxiv.org/abs/2508.02741)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 结核病筛查, 咳嗽音频, 多模态融合, 交叉注意力, 不平衡损失
+**关键词**: 结核病筛查, 咳嗽音频, 多模态融合, 交叉注意力, 不平衡损失  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/](https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/)  
 
 ## 一句话总结
 提出 DeepGB-TB，一个结合轻量级1D-CNN（处理咳嗽音频）和梯度提升决策树（处理人口统计特征）的多模态TB筛查系统，通过双向交叉注意力（CM-BCA）模拟临床推理过程融合异构数据，配合风险平衡损失（TRBL）最小化漏诊，在7国数据集上达到 AUROC 0.903，可在手机上离线实时运行。

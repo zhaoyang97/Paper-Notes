@@ -13,13 +13,17 @@ tags:
   - "黎曼流形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Galaxy Walker: Geometry-aware VLMs For Galaxy-scale Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18578](https://arxiv.org/abs/2503.18578)  
 **代码**: 无  
 **领域**: 物理  
-**关键词**: 视觉语言模型, 非欧几何, 天文学, 混合专家, 黎曼流形
+**关键词**: 视觉语言模型, 非欧几何, 天文学, 混合专家, 黎曼流形  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/](https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/)  
 
 ## 一句话总结
 提出 Galaxy-Walker，首个几何感知的视觉语言模型框架，通过在欧几里得、球面和双曲三种空间上进行随机游走生成几何提示（Geometry Prompt），配合混合几何专家适配器（Geometry Adapter），在星系属性估计（$R^2$ 最高达 0.91）和形态分类任务（F1 提升 +0.17）上大幅超越通用 VLM 和领域专用模型。

@@ -13,6 +13,9 @@ tags:
   - "前沿大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=H2Vu07MLhq](https://openreview.net/forum?id=H2Vu07MLhq)  
 **代码**: [https://github.com/JoachimSchaeffer/CIAware-Bench](https://github.com/JoachimSchaeffer/CIAware-Bench)  
 **领域**: LLM 安全  
-**关键词**: AI 控制协议, 控制干预感知, 监控器规避, 安全评测基准, 前沿大语言模型
+**关键词**: AI 控制协议, 控制干预感知, 监控器规避, 安全评测基准, 前沿大语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/](https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/)  
 
 ## 一句话总结
 本文提出面向前沿大语言模型的控制干预感知评测基准 CIAware-Bench，系统检验模型能否识别自身执行轨迹是否被 AI 控制协议篡改，发现 GPT-6 Astra 在四个任务域上的平均 AUROC 已达 0.86，且干预反馈可显著提升智能体的监控规避与隐藏侧任务成功率。

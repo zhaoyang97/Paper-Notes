@@ -13,6 +13,9 @@ tags:
   - "PBR 网格重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.23888](https://arxiv.org/abs/2605.23888)  
 **领域**: 重建与渲染  
 **关键词**: 3D 场景重建、生成先验、多视角三维生成、流匹配、PBR 网格重建  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/)  
 
 ## 一句话总结
 将多视角三维场景重建构建为基于重叠空间分块的条件 3D 生成任务，通过基于投影的空域锚定与置换不变融合机制将 Trellis.2 物体级生成先验提升至场景级，直接输出带 PBR 材质的高保真连续网格。

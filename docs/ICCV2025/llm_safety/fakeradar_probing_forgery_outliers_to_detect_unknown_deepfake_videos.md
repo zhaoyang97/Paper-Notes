@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FakeRadar: Probing Forgery Outliers to Detect Unknown Deepfake Videos
 
 **会议**: ICCV 2025  
 **arXiv**: [2512.14601](https://arxiv.org/abs/2512.14601)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: Deepfake检测, 跨域泛化, 异常值探测, 对比学习, CLIP
+**关键词**: Deepfake检测, 跨域泛化, 异常值探测, 对比学习, CLIP  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/](https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/)  
 
 ## 一句话总结
 提出FakeRadar深度伪造视频检测框架，通过Forgery Outlier Probing在特征空间中主动生成模拟未知伪造的异常值样本，并设计Outlier-Guided Tri-Training三分类优化策略，在跨数据集/跨操纵类型评估中显著超越现有方法。

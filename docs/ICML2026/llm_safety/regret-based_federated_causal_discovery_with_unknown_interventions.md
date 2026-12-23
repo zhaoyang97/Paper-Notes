@@ -14,13 +14,17 @@ tags:
   - "差分隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret-Based Federated Causal Discovery with Unknown Interventions
 
 **会议**: ICML 2026  
 **arXiv**: [2512.23626](https://arxiv.org/abs/2512.23626)  
 **代码**: https://github.com/CIPHOD/pyCIPHOD (有)  
 **领域**: 安全  
-**关键词**: 因果发现, 联邦学习, 未知干预, Φ-Markov 等价类, Regret, 差分隐私
+**关键词**: 因果发现, 联邦学习, 未知干预, Φ-Markov 等价类, Regret, 差分隐私  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/](https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/)  
 
 ## 一句话总结
 本文提出 I-PERI：在客户端干预目标完全未知、且只能共享 regret 标量的联邦设置下，用"有向一致掩码 + 无向一致掩码"两阶段流程，恢复出一个比观测 MEC 更紧、比 I-MEC 更松的全新等价类 Φ-MEC，并通过 Laplace 噪声给出 ε-差分隐私保证。

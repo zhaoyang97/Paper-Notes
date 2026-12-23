@@ -13,13 +13,17 @@ tags:
   - "自我对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARTA Alignment: Collectively Aligning Multiple Language Models through Combat
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04721](https://arxiv.org/abs/2506.04721)  
 **代码**: [https://github.com/yurujiang2003/sparta](https://github.com/yurujiang2003/sparta)  
 **领域**: LLM效率  
-**关键词**: 集体对齐, 多模型竞技, 声誉系统, DPO, 自我对齐
+**关键词**: 集体对齐, 多模型竞技, 声誉系统, DPO, 自我对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/](https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/)  
 
 ## 一句话总结
 让多个LLM组成"斯巴达部落"互相竞技和互评，通过声誉加权的判断聚合生成偏好对，再用DPO迭代训练所有模型，在12个任务中的10个上超越Self-Rewarding等自对齐基线，平均提升7%。

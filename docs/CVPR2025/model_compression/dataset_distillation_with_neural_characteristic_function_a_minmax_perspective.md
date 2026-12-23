@@ -13,13 +13,17 @@ tags:
   - "复平面"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation with Neural Characteristic Function: A Minmax Perspective
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20653](https://arxiv.org/abs/2502.20653)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、特征函数、分布匹配、对抗优化、复平面
+**关键词**: 数据集蒸馏、特征函数、分布匹配、对抗优化、复平面  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/](https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/)  
 
 ## 一句话总结
 提出NCFM方法，通过在复平面上用神经网络参数化的特征函数差异（NCFD）作为分布距离度量，将数据集蒸馏重构为minmax对抗优化问题，同时对齐相位（真实性）和幅值（多样性）信息，在ImageNet子集上最高提升20.5%，且GPU内存降低300倍以上。

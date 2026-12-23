@@ -13,13 +13,17 @@ tags:
   - "Lightroom"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RetouchIQ: MLLM Agents for Instruction-Based Image Retouching with Generalist Reward
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RetouchIQ_MLLM_Agents_for_Instruction-Based_Image_Retouching_with_Generalist_Reward_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: Agent / 多模态VLM / 图像修饰  
-**关键词**: MLLM agent, 图像修饰, 强化学习, 通用奖励模型, Lightroom
+**关键词**: MLLM agent, 图像修饰, 强化学习, 通用奖励模型, Lightroom  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/](https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/)  
 
 ## 一句话总结
 针对"创意修图本质主观、单一参考图的规则化奖励不可靠"的痛点，提出 RetouchIQ：让 MLLM agent 把自然语言指令翻译成可执行的 Lightroom 参数，并用一个会"逐例自生成评价 metrics 再打分"的通用奖励模型（GRM）配合策略引导奖励训练（PGRT）做 RL，在自建 RetouchEval 与 MIT-Adobe5K 上的语义一致性与感知质量都超过 MLLM/扩散基线。

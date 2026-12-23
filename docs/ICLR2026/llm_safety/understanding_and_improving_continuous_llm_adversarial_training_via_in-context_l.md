@@ -13,13 +13,17 @@ tags:
   - "嵌入矩阵奇异值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Continuous Adversarial Training for LLMs via In-Context Learning Theory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7zztxcmlyZ](https://openreview.net/forum?id=7zztxcmlyZ)  
 **代码**: https://github.com/fshp971/continuous-adv-icl  
 **领域**: LLM安全 / 对抗训练 / 越狱防御  
-**关键词**: 连续对抗训练, 越狱攻击, 上下文学习理论, 鲁棒泛化界, 嵌入矩阵奇异值
+**关键词**: 连续对抗训练, 越狱攻击, 上下文学习理论, 鲁棒泛化界, 嵌入矩阵奇异值  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/](https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/)  
 
 ## 一句话总结
 这篇论文用上下文学习（ICL）理论首次从理论上解释了「连续对抗训练（CAT）为什么有效」——证明在嵌入空间施加扰动能降低 token 空间越狱攻击的鲁棒风险上界，并据此发现鲁棒性与嵌入矩阵奇异值密切相关，从而提出在 CAT 目标里加一项「奇异值方差正则」的 ER-CAT，在 6 个真实 LLM 上拿到更好的鲁棒性-效用权衡。

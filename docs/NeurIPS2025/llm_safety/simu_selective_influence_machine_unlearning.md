@@ -12,6 +12,9 @@ tags:
   - "影响函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMU: Selective Influence Machine Unlearning
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开  
 **领域**: LLM安全  
 **关键词**: 机器遗忘, LLM安全, 二阶优化, 神经元定位, 影响函数  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/](https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/)  
 
 ## 一句话总结
 

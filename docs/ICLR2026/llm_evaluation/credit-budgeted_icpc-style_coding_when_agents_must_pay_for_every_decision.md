@@ -14,6 +14,9 @@ tags:
   - "POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Credit-Budgeted ICPC-Style Coding: When Agents Must Pay for Every Decision
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/maple-zhou/USACOArena](https://github.com/maple-zhou/USACOArena)  
 **领域**: LLM 评测 / 编程智能体 / 资源感知决策  
 **关键词**: 编程智能体, 成本感知评测, ACM-ICPC, 信用预算, 智能体集群, POMDP  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/](https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/)  
 
 ## 一句话总结
 本文提出 **USACOArena**——一个用统一"信用"经济驱动的 ACM-ICPC 风格在线竞技场，让编程智能体为生成的每个 token、每次本地测试和每一秒墙钟时间付费，把对编程智能体的评测从"孤立的代码正确率"转向"预算约束下的成本感知决策"。

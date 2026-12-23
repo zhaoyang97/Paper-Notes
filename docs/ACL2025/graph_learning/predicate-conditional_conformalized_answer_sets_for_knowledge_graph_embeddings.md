@@ -13,13 +13,17 @@ tags:
   - "link prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicate-Conditional Conformalized Answer Sets for Knowledge Graph Embeddings
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.16877](https://arxiv.org/abs/2505.16877)  
 **代码**: 有  
 **领域**: 图学习/知识图谱  
-**关键词**: knowledge graph embedding, conformal prediction, conditional coverage, uncertainty quantification, link prediction
+**关键词**: knowledge graph embedding, conformal prediction, conditional coverage, uncertainty quantification, link prediction  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/](https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/)  
 
 ## 一句话总结
 提出 CondKGCP——基于谓词条件的 conformal prediction 方法用于知识图谱嵌入的不确定性量化，通过合并相似谓词增大校准集+双重校准（score+rank）减小预测集大小，在保证谓词级条件覆盖率的同时输出更紧凑的答案集，在多个KGE基准上优于5个baseline。

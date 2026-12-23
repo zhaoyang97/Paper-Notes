@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialLadder：用渐进式训练为视觉-语言模型构建空间推理能力
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KtrFXlvgrK](https://openreview.net/forum?id=KtrFXlvgrK)  
 **代码**: https://github.com/ZJU-REAL/SpatialLadder  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 空间推理, 渐进式训练, GRPO, 课程学习, VLM
+**关键词**: 空间推理, 渐进式训练, GRPO, 课程学习, VLM  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/](https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/)  
 
 ## 一句话总结
 本文提出 SpatialLadder，先用 ScanNet 重建构造覆盖定位/单图/多视角/视频的 26k 空间数据集，再用"感知定位 → 空间理解 → 强化推理"三阶段渐进式训练，把一个 3B 的 Qwen2.5-VL 训成空间推理 SOTA，整体比 base 提升 23.4%，超过 GPT-4o 20.8%。

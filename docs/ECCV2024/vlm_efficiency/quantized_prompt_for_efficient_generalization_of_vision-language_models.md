@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Prompt for Efficient Generalization of Vision-Language Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.10704](https://arxiv.org/abs/2407.10704)  
 **代码**: [GitHub](https://github.com)  
 **领域**: 多模态VLM  
-**关键词**: 量化, prompt tuning, 泛化, 视觉语言模型, 参数高效微调
+**关键词**: 量化, prompt tuning, 泛化, 视觉语言模型, 参数高效微调  
+**网页版**: [https://papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/](https://papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)  
 
 ## 一句话总结
 将量化误差视为一种正则化噪声，对VLM的可学习prompt进行极低比特量化（最低1-bit），在大幅减少存储开销（最高16倍压缩）的同时显著提升模型在未见类别上的泛化能力，QCoOp仅需0.26KB即超越大量SOTA方法。

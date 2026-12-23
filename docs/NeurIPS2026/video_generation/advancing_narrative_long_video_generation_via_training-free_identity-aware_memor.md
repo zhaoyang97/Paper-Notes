@@ -13,13 +13,17 @@ tags:
   - "免训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18733](https://arxiv.org/abs/2605.18733)  
 **代码**: [https://github.com/Eddie0521/IAMFlow](https://github.com/Eddie0521/IAMFlow)  
 **领域**: 视频生成  
-**关键词**: 叙事长视频生成、自回归视频生成、身份感知记忆、跨提示词一致性、免训练加速
+**关键词**: 叙事长视频生成、自回归视频生成、身份感知记忆、跨提示词一致性、免训练加速  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/](https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/)  
 
 ## 一句话总结
 提出无需额外训练的自回归长视频生成框架 IAMFlow，通过大模型构建全局实体注册表以显式维护跨片段角色身份，结合注意力键向量匹配检索关键帧，并配合自适应提示词过渡与异步视觉校验，在显著提升长视频身份一致性的同时实现了 1.69 倍的端到端生成加速。

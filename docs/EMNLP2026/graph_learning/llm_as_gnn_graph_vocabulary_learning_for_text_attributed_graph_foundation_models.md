@@ -13,13 +13,17 @@ tags:
   - "前缀树约束解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as GNN: Graph Vocabulary Learning for Text-Attributed Graph Foundation Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.929/)  
 **代码**: [https://github.com/agiresearch/PromptGFM](https://github.com/agiresearch/PromptGFM)  
 **领域**: 图学习  
-**关键词**: 文本属性图, 图基础模型, 提示词图神经网络, 图词表学习, 前缀树约束解码
+**关键词**: 文本属性图, 图基础模型, 提示词图神经网络, 图词表学习, 前缀树约束解码  
+**网页版**: [https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/](https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/)  
 
 ## 一句话总结
 PromptGFM 抛弃传统 GNN-LLM 两阶段分离嵌入架构，在纯文本空间让大语言模型复刻 GNN 邻居采样、聚合更新与对比优化的完整消息传递流程，并通过构建基于自然语言的无 OOV 统一图词表与前缀树约束解码，实现了跨图与跨任务的高性能图基础模型。

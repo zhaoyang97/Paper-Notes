@@ -13,13 +13,17 @@ tags:
   - "视角到全景提升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_pretraining/360anything_geometry-free_lifting_of_images_and_videos_to_360/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_pretraining/360anything_geometry-free_lifting_of_images_and_videos_to_360/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 360Anything: Geometry-Free Lifting of Images and Videos to 360°
 
 **会议**: ECCV2026  
 **arXiv**: [2601.16192](https://arxiv.org/abs/2601.16192)  
 **代码**: 无  
 **领域**: 3D视觉  
-**关键词**: 全景图生成, 扩散Transformer, 几何无关, 循环潜在编码, 视角到全景提升
+**关键词**: 全景图生成, 扩散Transformer, 几何无关, 循环潜在编码, 视角到全景提升  
+**网页版**: [https://papernotes.org/ECCV2026/llm_pretraining/360anything_geometry-free_lifting_of_images_and_videos_to_360/](https://papernotes.org/ECCV2026/llm_pretraining/360anything_geometry-free_lifting_of_images_and_videos_to_360/)  
 
 ## 一句话总结
 

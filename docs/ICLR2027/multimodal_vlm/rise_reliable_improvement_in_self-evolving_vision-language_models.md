@@ -13,13 +13,17 @@ tags:
   - "无标注图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISE: Reliable Improvement in Self-Evolving Vision-Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.20914](https://arxiv.org/abs/2605.20914)  
 **代码**: [https://github.com/AMAP-ML/RISE](https://github.com/AMAP-ML/RISE)  
 **领域**: 多模态 VLM  
-**关键词**: 自演化视觉语言模型、多模态推理、强化学习、GRPO、无标注图像
+**关键词**: 自演化视觉语言模型、多模态推理、强化学习、GRPO、无标注图像  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/](https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/)  
 
 ## 一句话总结
 本文提出面向视觉语言模型（VLM）的可靠自演化框架 RISE，通过细粒度角色交替、共享参数的质量监督器与技能感知动态平衡三大机制，仅依赖无标注图像即可在七个多模态基准上稳定提升 Qwen2.5-VL-7B（+4.09 AVG）与 Qwen3-VL-8B（+3.99 AVG）。

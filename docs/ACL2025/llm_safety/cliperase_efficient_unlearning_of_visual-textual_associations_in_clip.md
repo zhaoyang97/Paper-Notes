@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIPErase: Efficient Unlearning of Visual-Textual Associations in CLIP
 
 **会议**: ACL 2025  
 **arXiv**: [2410.23330](https://arxiv.org/abs/2410.23330)  
 **代码**: [https://tianyu-yang-anna.github.io/ClipErase-ACL/](https://tianyu-yang-anna.github.io/ClipErase-ACL/)  
 **领域**: LLM安全  
-**关键词**: 机器遗忘, CLIP, 多模态, 视觉-文本对齐, 隐私保护
+**关键词**: 机器遗忘, CLIP, 多模态, 视觉-文本对齐, 隐私保护  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/](https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/)  
 
 ## 一句话总结
 

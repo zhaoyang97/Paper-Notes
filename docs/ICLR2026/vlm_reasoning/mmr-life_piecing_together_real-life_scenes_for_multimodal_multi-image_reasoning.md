@@ -13,13 +13,17 @@ tags:
   - "基准评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.02024](https://arxiv.org/abs/2603.02024)  
 **代码**: [项目页面](https://mmr-life-bench.github.io/)  
 **领域**: 多模态评估基准  
-**关键词**: 多模态推理, 多图推理, 真实场景, 推理类型, 基准评估
+**关键词**: 多模态推理, 多图推理, 真实场景, 推理类型, 基准评估  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/)  
 
 ## 一句话总结
 

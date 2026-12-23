@@ -14,6 +14,9 @@ tags:
   - "Math Reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATH-Beyond: A Benchmark for RL to Expand Beyond the Base Model
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码 / 数据**: [https://huggingface.co/datasets/brendel-group/MATH-Beyond](https://huggingface.co/datasets/brendel-group/MATH-Beyond)  
 **领域**: 强化学习 / LLM 数学推理 / 评测基准  
 **关键词**: RL for Reasoning, Exploration, pass@k, Expansion Rate, Benchmark, Math Reasoning  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/](https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/)  
 
 ## 一句话总结
 作者指出现在流行的数学推理 RL 基准（MATH-500、AIME24）在 pass@1024 下早被开源基座模型几乎全解，导致 RL 微调只是在"磨锐"已有解法而非"发现"新能力；为此他们构造了 MATH-Beyond——一套刻意让 ≤8B 开源模型在 1024 次采样下仍解不出的高中竞赛题集，把评测目标从"提高 pass@k"转向"扩张基座模型的推理边界"。

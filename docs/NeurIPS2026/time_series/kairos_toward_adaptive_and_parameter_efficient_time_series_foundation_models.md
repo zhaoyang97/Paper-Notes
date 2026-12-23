@@ -13,6 +13,9 @@ tags:
   - "零样本预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models
 
 **会议**: NeurIPS2026（任务清单归属；本文依据 arXiv v4）  
@@ -20,6 +23,7 @@ tags:
 **论文**: [项目页](https://foundation-model-research.github.io/Kairos)  
 **领域**: 时间序列  
 **关键词**: 自适应分块、混合粒度编码、动态旋转位置编码、多块预测、零样本预测  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/)  
 
 ## 一句话总结
 

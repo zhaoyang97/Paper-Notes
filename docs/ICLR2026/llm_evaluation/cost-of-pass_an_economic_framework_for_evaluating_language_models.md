@@ -13,13 +13,17 @@ tags:
   - "经济学框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-of-Pass: An Economic Framework for Evaluating Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vC9S20zsgN](https://openreview.net/forum?id=vC9S20zsgN)  
 **代码**: https://github.com/mhamzaerol/Cost-of-Pass  
 **领域**: LLM 评测  
-**关键词**: 语言模型评测, 推理成本, 生产前沿, 成本效益, 经济学框架
+**关键词**: 语言模型评测, 推理成本, 生产前沿, 成本效益, 经济学框架  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/)  
 
 ## 一句话总结
 这篇论文借用经济学里的"生产前沿"理论，提出 **cost-of-pass**（生成一个正确答案的期望美元成本）这一把"准确率 × 推理成本"合并成单一指标的评测框架，并用它揭示出不同体量模型在不同任务上的经济生态位、过去一年成本前沿的下降速度，以及多数推理时增强技巧（多数投票、自我修正）在"花钱买正确"这个尺度上其实并不划算。

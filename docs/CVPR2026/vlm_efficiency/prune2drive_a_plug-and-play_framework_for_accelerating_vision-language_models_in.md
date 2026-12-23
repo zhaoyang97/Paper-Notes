@@ -13,6 +13,9 @@ tags:
   - "自动驾驶加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune2Drive: A Plug-and-Play Framework for Accelerating Vision-Language Models in Autonomous Driving
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MinhaoXiong/Prune2Drive](https://github.com/MinhaoXiong/Prune2Drive)  
 **领域**: 多模态VLM  
 **关键词**: 多视角VLM, 视觉Token剪枝, 最远点采样, 视图自适应, 自动驾驶加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/](https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/)  
 
 ## 一句话总结
 

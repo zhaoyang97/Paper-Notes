@@ -13,13 +13,17 @@ tags:
   - "原型匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-level Visual Active Tracking with Occlusion-Aware Planning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.21453](https://arxiv.org/abs/2604.21453)  
 **代码**: https://github.com/SHWplus/OA-VAT (有)  
 **领域**: 视觉主动跟踪 / 具身智能 / 无人机感知  
-**关键词**: 主动视觉跟踪, 实例级判别, 遮挡恢复, 扩散策略规划, 原型匹配
+**关键词**: 主动视觉跟踪, 实例级判别, 遮挡恢复, 扩散策略规划, 原型匹配  
+**网页版**: [https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/](https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/)  
 
 ## 一句话总结
 OA-VAT 用一张参考图离线构建判别性"实例原型"来对抗相似干扰物，在线 EMA 增强原型 + 置信度自适应卡尔曼滤波保持稳定跟踪，并训练一个以目标框为条件的扩散轨迹规划器在目标被遮挡时主动绕障找回——在 UnrealCV 上平均 SR 0.93、真实图像平均 CAR 90.8%、真机无人机 TSR 81.6%，且 RTX 3090 上 35 FPS 实时。

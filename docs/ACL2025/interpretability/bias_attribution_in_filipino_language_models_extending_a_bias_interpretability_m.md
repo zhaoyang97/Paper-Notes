@@ -12,13 +12,17 @@ tags:
   - "token归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias Attribution in Filipino Language Models: Extending a Bias Interpretability Metric for Application on Agglutinative Languages
 
 **会议**: ACL 2025  
 **arXiv**: [2506.07249](https://arxiv.org/abs/2506.07249)  
 **代码**: [https://github.com/gamboalance/bias_attribution_filipino](https://github.com/gamboalance/bias_attribution_filipino)  
 **领域**: 可解释性  
-**关键词**: 偏见归因, 菲律宾语, 黏着语, 可解释性, token归因
+**关键词**: 偏见归因, 菲律宾语, 黏着语, 可解释性, token归因  
+**网页版**: [https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/](https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/)  
 
 ## 一句话总结
 将信息论偏见归因分数指标扩展到黏着语（菲律宾语），通过对子词分数取均值来处理复杂词素结构，在 4 个多语言 PLM 上揭示菲律宾语模型的偏见由实体类主题词（人物/物品/关系）驱动，与英语中动作类主题词（犯罪/性行为）形成鲜明对比。

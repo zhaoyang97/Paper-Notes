@@ -12,13 +12,17 @@ tags:
   - "命名实体识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChuLo: Chunk-Level Key Information Representation for Long Document Understanding
 
 **会议**: ACL2025  
 **arXiv**: [2410.11119](https://arxiv.org/abs/2410.11119)  
 **代码**: [adlnlp/Chulo](https://github.com/adlnlp/Chulo)  
 **领域**: 其他  
-**关键词**: 长文档理解, 分块表示, 无监督关键词抽取, 文档分类, 命名实体识别
+**关键词**: 长文档理解, 分块表示, 无监督关键词抽取, 文档分类, 命名实体识别  
+**网页版**: [https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/](https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/)  
 
 ## 一句话总结
 ChuLo 的核心不是单纯把长文档切小，而是先在全文范围内找出最关键的语义短语，再把这些关键信息重新注入每个 chunk 的表示里，从而在只用紧凑块表示的前提下，同时保住全局语义和细粒度 token 信息。

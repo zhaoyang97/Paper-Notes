@@ -12,13 +12,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.07521](https://arxiv.org/abs/2610.07521)  
 **OpenReview**: [https://openreview.net/forum?id=nYiGxv1qqJ](https://openreview.net/forum?id=nYiGxv1qqJ)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶, 接地规划, 实体引用, 视觉语言动作模型, 流匹配
+**关键词**: 自动驾驶, 接地规划, 实体引用, 视觉语言动作模型, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/](https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/)  
 
 ## 一句话总结
 本文提出面向物理智能自动驾驶的接地规划框架 GroundAct，通过 Token-as-Reference 接口将离散推理中提及的关键交通参与者直接绑定到模型内部可寻址的连续实体状态，并在流匹配规划阶段仅依据被引用实体的预测物理交互对轨迹速度场做选择性残差修正，使 3.9B 模型在开环与闭环基准上整体可匹敌并在多项指标上超越 34B 规模的 Alpamayo 2 Super。

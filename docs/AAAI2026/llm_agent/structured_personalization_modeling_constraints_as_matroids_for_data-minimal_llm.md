@@ -13,13 +13,17 @@ tags:
   - "数据最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Personalization: Modeling Constraints as Matroids for Data-Minimal LLM Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11907](https://arxiv.org/abs/2512.11907)  
 **代码**: 无  
 **领域**: LLM Agent / 个性化优化  
-**关键词**: 个性化数据选择、子模优化、拟阵约束、知识图谱编译、数据最小化
+**关键词**: 个性化数据选择、子模优化、拟阵约束、知识图谱编译、数据最小化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/](https://papernotes.org/AAAI2026/llm_agent/structured_personalization_modeling_constraints_as_matroids_for_data-minimal_llm/)  
 
 ## 一句话总结
 

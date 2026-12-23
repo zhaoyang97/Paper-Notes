@@ -12,13 +12,17 @@ tags:
   - "类不平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Balanced Knowledge from a Biased Teacher
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.18496](https://arxiv.org/abs/2506.18496)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, 长尾分布, 模型压缩, KL 散度分解, 类不平衡
+**关键词**: 知识蒸馏, 长尾分布, 模型压缩, KL 散度分解, 类不平衡  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/](https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/)  
 
 ## 一句话总结
 

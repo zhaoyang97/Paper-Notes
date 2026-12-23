@@ -13,13 +13,17 @@ tags:
   - "设备端学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Stale Gradients into Stable Gradients: Coherent Coordinate Descent with Implicit Landscape Smoothing for Lightweight Zeroth-Order Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14373](https://arxiv.org/abs/2605.14373)  
 **代码**: https://github.com/chen-dylan-liang/CoCD (有)  
 **领域**: 模型压缩 / 零阶优化 / 边缘训练  
-**关键词**: 零阶优化, 坐标下降, 陈旧梯度, 隐式平滑, 设备端学习
+**关键词**: 零阶优化, 坐标下降, 陈旧梯度, 隐式平滑, 设备端学习  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/](https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/)  
 
 ## 一句话总结
 本文把"陈旧的"块循环坐标下降梯度估计存进 FIFO buffer，配上 momentum 衰减重用，并证明这等价于带 warm-start 的 BCCD；同时给出反直觉结论——更大的有限差分步长 $\epsilon$ 会隐式平滑 loss landscape、降低有效 Lipschitz 常数，从而让 stale gradient 反而能换来稳定下降。

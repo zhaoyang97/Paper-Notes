@@ -13,6 +13,9 @@ tags:
   - "自我批判"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iMAD: Intelligent Multi-Agent Debate for Efficient and Accurate LLM Inference
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Fanwei100/iMAD](https://github.com/Fanwei100/iMAD)  
 **领域**: LLM Agent  
 **关键词**: Multi-Agent Debate, 选择性触发, Token效率, 置信度校准, 自我批判  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/](https://papernotes.org/AAAI2026/llm_agent/imad_intelligent_multi-agent_debate_for_efficient_and_accura/)  
 
 ## 一句话总结
 iMAD 提出选择性触发多Agent辩论的框架：先让单Agent生成带自我批判的结构化响应，从中提取 41 个可解释的语言/语义特征，用轻量 MLP 分类器（FocusCal 损失训练）判断是否需要触发 MAD，在 6 个 QA/VQA 数据集上减少高达 92% 的 Token 开销，同时提升准确率高达 13.5%。

@@ -13,13 +13,17 @@ tags:
   - "VLM智能体优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interact3D: Compositional 3D Generation of Interactive Objects
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.16085](https://arxiv.org/abs/2603.16085)  
 **代码**: [https://github.com/SII-Hui/Interact3D](https://github.com/SII-Hui/Interact3D)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D组合生成, 物理感知组合, 碰撞避免, SDF优化, VLM智能体优化
+**关键词**: 3D组合生成, 物理感知组合, 碰撞避免, SDF优化, VLM智能体优化  
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/](https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/)  
 
 ## 一句话总结
 Interact3D 提出无需训练的"先生成再组合"框架，利用 2D/3D 生成模型的空间先验将 3D 组合生成转化为结构化配准问题，通过两阶段组合管线（全局到局部几何对齐锚定主物体 + SDF 碰撞感知优化放置剩余物体）和 VLM 驱动的智能体闭环迭代修正，从单张图像和文本提示自动生成物理合理、无碰撞的交互式 3D 组合场景，并发布 8,000+ 对交互式 3D 数据集。

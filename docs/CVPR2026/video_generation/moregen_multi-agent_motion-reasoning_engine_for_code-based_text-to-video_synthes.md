@@ -13,13 +13,17 @@ tags:
   - "轨迹评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoReGen: Multi-Agent Motion-Reasoning Engine for Code-based Text-to-Video Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_MoReGen_Multi-Agent_Motion-Reasoning_Engine_for_Code-based_Text-to-Video_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无（论文称在 GitHub 主页提供 code/dataset，未给具体地址 ⚠️ 以原文为准）  
 **领域**: 视频生成  
-**关键词**: 文生视频, 物理一致性, 多智能体, 代码生成, 轨迹评测
+**关键词**: 文生视频, 物理一致性, 多智能体, 代码生成, 轨迹评测  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/](https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/)  
 
 ## 一句话总结
 MoReGen 不走扩散去噪，而是让多个 LLM 智能体把自然语言变成可执行的物理仿真代码——文本解析 agent 抽取物理参数、写码 agent 生成仿真脚本、渲染 agent 把轨迹画成视频、评估器再回环修正，从而生成严格遵守牛顿力学的视频；配套提出 1275 段标注轨迹的 MoReSet 基准和基于轨迹对齐的 MoRe 指标，证明现有 SOTA 文生视频模型在物理精度上集体失守。

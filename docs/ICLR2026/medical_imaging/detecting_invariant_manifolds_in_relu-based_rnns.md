@@ -13,13 +13,17 @@ tags:
   - "混沌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Invariant Manifolds in ReLU-Based RNNs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EAwLAwHvhk](https://openreview.net/forum?id=EAwLAwHvhk)  
 **代码**: https://github.com/DurstewitzLab/DetectingManifolds  
 **领域**: 时间序列 / 动力系统重构 / RNN 可解释性  
-**关键词**: 分段线性 RNN、不变流形、吸引盆、同宿轨、混沌
+**关键词**: 分段线性 RNN、不变流形、吸引盆、同宿轨、混沌  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/](https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/)  
 
 ## 一句话总结
 这篇论文给基于 ReLU 的分段线性 RNN（PLRNN）提出了一套半解析算法，能直接计算鞍点/鞍周期点的稳定与不稳定流形，从而画出状态空间中不同吸引盆的边界、找到同宿/异宿交点并据此证明 RNN 内部存在混沌——填补了"离散时间、雅可比带间断的 ReLU RNN 该如何分析其动力学拓扑"这一长期空白。

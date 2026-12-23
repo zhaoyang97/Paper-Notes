@@ -13,6 +13,9 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking ECG FMs: A Reality Check Across Clinical Tasks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/AI4HealthUOL/ecg-fm-benchmarking](https://github.com/AI4HealthUOL/ecg-fm-benchmarking)  
 **领域**: 时间序列  
 **关键词**: ECG, 基础模型, 结构化状态空间模型, 心电图, 基准评测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/](https://papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/)  
 
 ## 一句话总结
 对8个ECG基础模型在12个数据集、26个临床任务上进行"现实检验"式全面基准评测，发现紧凑的结构化状态空间模型（SSM）ECG-CPC在7个任务类别中的5个上超越了大规模Transformer，证明架构设计比模型规模更重要。

@@ -13,13 +13,17 @@ tags:
   - "退化建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeAltHDR: Learning HDR Video Reconstruction from Degraded Alternating Exposure Sequences
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=buzIPnGxA8](https://openreview.net/forum?id=buzIPnGxA8)  
 **代码**: https://zhang-shuohao.github.io/DeAltHDR/ （有）  
 **领域**: 图像/视频复原 · HDR 视频重建  
-**关键词**: HDR 视频重建, 交替曝光, 光流引导掩码注意力, 自监督适配, 退化建模
+**关键词**: HDR 视频重建, 交替曝光, 光流引导掩码注意力, 自监督适配, 退化建模  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/](https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/)  
 
 ## 一句话总结
 DeAltHDR 首次正面处理「交替曝光 LDR 帧本身就带噪声和运动模糊」这一被忽视的现实问题，用一个光流引导的掩码注意力（FGMA）只在光流不可靠的遮挡区域才做跨帧注意力对齐、其余区域沿用廉价的光流 warp，从而在效率和质量间取得可调权衡；再配一套面向视频大运动改进的自监督适配方法，在合成与真实数据集上都超过了现有 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "时间引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoForcing: A Unified Framework for Real-Time Audio-Driven Character Control with Diffusion Forcing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28491](https://arxiv.org/abs/2605.28491)  
 **代码**: https://discoforcing.github.io/ (有)  
 **领域**: 人体理解 / 音乐驱动动作生成 / 流式扩散  
-**关键词**: 音频驱动角色控制, Diffusion Forcing, 流式生成, VQ-PAE, 时间引导
+**关键词**: 音频驱动角色控制, Diffusion Forcing, 流式生成, VQ-PAE, 时间引导  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/](https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/)  
 
 ## 一句话总结
 DiscoForcing 把"音乐 → 全身舞蹈"的离线生成问题改写成严格因果、有界延迟的流式问题，用一个 VQ-PAE 因果音乐编码器 + 潜空间 Diffusion Forcing + 混合时间噪声调度 + 时间引导采样，把音乐流实时翻译成可直接驱动 Unity 虚拟人和宇树 G1 人形机器人的 30 FPS 全身动作。

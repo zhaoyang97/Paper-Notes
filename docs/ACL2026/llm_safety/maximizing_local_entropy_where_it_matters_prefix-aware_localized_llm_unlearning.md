@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximizing Local Entropy Where It Matters: Prefix-Aware Localized LLM Unlearning
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03190](https://arxiv.org/abs/2601.03190)  
 **代码**: [GitHub](https://github.com/nxZhai/PALU)  
 **领域**: LLM 安全 / 机器遗忘  
-**关键词**: LLM遗忘学习, 局部熵最大化, 前缀感知, 词表稀疏优化, 隐私保护
+**关键词**: LLM遗忘学习, 局部熵最大化, 前缀感知, 词表稀疏优化, 隐私保护  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/](https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/)  
 
 ## 一句话总结
 

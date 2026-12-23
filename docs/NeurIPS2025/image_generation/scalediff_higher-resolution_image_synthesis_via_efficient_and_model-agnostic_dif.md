@@ -13,13 +13,17 @@ tags:
   - "结构引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleDiff: Higher-Resolution Image Synthesis via Efficient and Model-Agnostic Diffusion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25818](https://arxiv.org/abs/2510.25818)  
 **代码**: 无  
 **领域**: 扩散模型 / 高分辨率图像生成  
-**关键词**: 高分辨率生成, 免训练, Patch注意力, 频率混合, 结构引导
+**关键词**: 高分辨率生成, 免训练, Patch注意力, 频率混合, 结构引导  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/](https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/)  
 
 ## 一句话总结
 

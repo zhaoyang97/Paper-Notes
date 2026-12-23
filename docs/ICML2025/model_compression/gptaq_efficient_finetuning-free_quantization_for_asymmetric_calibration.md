@@ -13,13 +13,17 @@ tags:
   - "低比特量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPTAQ: Efficient Finetuning-Free Quantization for Asymmetric Calibration
 
 **会议**: ICML 2025  
 **arXiv**: [2504.02692](https://arxiv.org/abs/2504.02692)  
 **代码**: [https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ](https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ)  
 **领域**: 模型压缩 / 量化  
-**关键词**: 后训练量化, 非对称校准, 最优脑压缩, GPTQ改进, 低比特量化
+**关键词**: 后训练量化, 非对称校准, 最优脑压缩, GPTQ改进, 低比特量化  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/](https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/)  
 
 ## 一句话总结
 GPTAQ 提出了一种非对称校准（asymmetric calibration）的无微调量化方法，通过将量化层输出与全精度模型的精确输出对齐（而非仅当前层输出），并利用最优脑压缩框架推导闭式解来同时最小化量化误差和累积非对称误差，仅增加约 20 行代码即显著提升 GPTQ 在低比特量化下的性能。

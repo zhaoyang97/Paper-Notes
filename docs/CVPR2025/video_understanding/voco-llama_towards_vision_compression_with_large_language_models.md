@@ -12,13 +12,17 @@ tags:
   - "KV Cache复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/voco-llama_towards_vision_compression_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/voco-llama_towards_vision_compression_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoCo-LLaMA: Towards Vision Compression with Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.12275](https://arxiv.org/abs/2406.12275)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态 (Video Understanding / Vision-Language Models)  
-**关键词**: 视觉Token压缩, 大语言模型, 注意力蒸馏, KV Cache复用, 视频理解
+**关键词**: 视觉Token压缩, 大语言模型, 注意力蒸馏, KV Cache复用, 视频理解  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/voco-llama_towards_vision_compression_with_large_language_models/](https://papernotes.org/CVPR2025/video_understanding/voco-llama_towards_vision_compression_with_large_language_models/)  
 
 ## 一句话总结
 

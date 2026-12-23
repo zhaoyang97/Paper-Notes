@@ -13,13 +13,17 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weighting Schedules Govern What and When Score-Based Generative Models Learn from Multimodal Data
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.35322](https://arxiv.org/abs/2609.35322)  
 **OpenReview**: [https://openreview.net/forum?id=i92p25UnbU](https://openreview.net/forum?id=i92p25UnbU)  
 **领域**: 学习理论  
-**关键词**: 基于分数的生成模型, 权重调度, 随机插值器, 分化时间, 训练动力学
+**关键词**: 基于分数的生成模型, 权重调度, 随机插值器, 分化时间, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/](https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/)  
 
 ## 一句话总结
 本文在高维极限下对不平衡与层级高斯混合模型的训练动力学进行精确解析，揭示了随机插值器的有效信噪比权重分布（尤其是分化时间附近分配的权重比例）如何定量决定多模态数据中模态方向与相对权重的学习内容与时间尺度，并在 MNIST 与人类基因组单倍型生成实验中得到验证。

@@ -14,6 +14,9 @@ tags:
   - "摊销推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bayesian Nonparametric Framework for Learning Disentangled Representations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 表示学习 / 解耦表示 / 贝叶斯非参  
 **关键词**: 解耦表示, 可识别性, 狄利克雷过程, 层次混合先验, 结构化变分推断, 摊销推断  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/](https://papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/)  
 
 ## 一句话总结
 本文用一个**贝叶斯非参的层次混合先验**取代 VAE 里常见的各向同性高斯先验，在保留可证明可识别性的同时让每个生成因子的混合分量数随数据自适应增长，从而无需任何额外正则项就学到模块化、紧致的解耦表示。

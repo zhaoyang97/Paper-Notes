@@ -13,13 +13,17 @@ tags:
   - "星露谷物语"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StarDojo: Benchmarking Open-Ended Behaviors of Agentic Multimodal LLMs in Production–Living Simulations with Stardew Valley
 
 **会议**: ECCV 2026  
 **arXiv**: [2507.07445](https://arxiv.org/abs/2507.07445)  
 **代码**: [https://weihaotan.github.io/StarDojo](https://weihaotan.github.io/StarDojo)  
 **领域**: 多模态VLM / Agent  
-**关键词**: MLLM 智能体, 开放世界基准, 生产-生活模拟, 长程规划, 星露谷物语
+**关键词**: MLLM 智能体, 开放世界基准, 生产-生活模拟, 长程规划, 星露谷物语  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/](https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/)  
 
 ## 一句话总结
 本文基于《星露谷物语》构建了 StarDojo——首个把「生产活动」与「社交生活」耦合在一起评测的开放世界 MLLM 智能体基准，含 1000 个精标任务，最强的 GPT-4.1 也只有 12.7% 成功率，暴露出当前 MLLM 在视觉理解、多模态推理与低层控制上的严重短板。

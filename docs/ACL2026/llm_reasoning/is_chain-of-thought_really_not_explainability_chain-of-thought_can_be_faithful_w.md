@@ -13,13 +13,17 @@ tags:
   - "faithful@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization
 
 **会议**: ACL 2026  
 **arXiv**: [2512.23032](https://arxiv.org/abs/2512.23032)  
 **代码**: https://github.com/KeremZaman/IsCotExplainability (有)  
 **领域**: LLM 推理 / 可解释性 / CoT 忠实度  
-**关键词**: Chain-of-Thought, 忠实性评估, hint verbalization, causal mediation analysis, faithful@k
+**关键词**: Chain-of-Thought, 忠实性评估, hint verbalization, causal mediation analysis, faithful@k  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/](https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/)  
 
 ## 一句话总结
 论文系统反驳"CoT 不算可解释性"这一近年流行结论：用 Filler Tokens、FUR、faithful@k 与 Causal Mediation Analysis 四种互补指标证明，被 Biasing Features（hint verbalization）判为不忠实的 CoT 里超过一半其实"以其它方式"忠实地反映了模型推理；不忠实主要来自"自然语言对分布式计算做了 lossy 压缩"导致的不完整（incompleteness），而非真不忠实——增大采样预算可让 hint 出现概率涨到 90%，未明示 hint 的 CoT 也能因果性地传递 hint 影响。

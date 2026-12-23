@@ -12,13 +12,17 @@ tags:
   - "Head Output Norm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Evaluating Inactive Heads in Pretrained LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.03889](https://arxiv.org/abs/2504.03889)  
 **代码**: [GitHub](https://github.com/psandovalsegura/inactive-heads)  
 **领域**: LLM 预训练 / 模型分析  
-**关键词**: Inactive Attention Head, Score Function, Attention Sink, Model Intervention, Head Output Norm
+**关键词**: Inactive Attention Head, Score Function, Attention Sink, Model Intervention, Head Output Norm  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/](https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/)  
 
 ## 一句话总结
 

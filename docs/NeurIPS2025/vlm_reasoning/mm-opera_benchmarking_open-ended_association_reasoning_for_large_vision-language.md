@@ -14,6 +14,9 @@ tags:
   - "convergent thinking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-OPERA: Benchmarking Open-ended Association Reasoning for Large Vision-Language Models
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/MM-OPERA-Bench/MM-OPERA](https://github.com/MM-OPERA-Bench/MM-OPERA)  
 **领域**: 多模态VLM / 关联推理 / 评估基准  
 **关键词**: association reasoning, open-ended evaluation, LLM-as-a-Judge, process reward, divergent thinking, convergent thinking  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/](https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/)  
 
 ## 一句话总结
 提出 MM-OPERA，一个包含 11,497 实例的开放式联想推理基准，通过远程物品关联（RIA）和上下文关联（ICA）两大任务评估 LVLM 的关联推理能力，配套设计了 LLM-as-a-Judge 评分策略和过程奖励评估方法，揭示当前最强 LVLM 仍显著落后于人类。

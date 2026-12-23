@@ -13,13 +13,17 @@ tags:
   - "协方差收缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Gaussian Expansion for On-the-fly Category Discovery
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Y59JeAbM3j](https://openreview.net/forum?id=Y59JeAbM3j)  
 **代码**: https://github.com/Ashengl/AGE  
 **领域**: 自监督 / 表示学习  
-**关键词**: 即时类别发现, 开放集识别, 高斯密度估计, 在线增量聚类, 协方差收缩
+**关键词**: 即时类别发现, 开放集识别, 高斯密度估计, 在线增量聚类, 协方差收缩  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/](https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/)  
 
 ## 一句话总结
 本文先证明了"即时类别发现"（OCD）任务存在一个被现有哈希方法忽视的性能下界，进而把 OCD 拆成"开放集识别 + 实时新类发现"两个子任务，用软阈值先把已知类直接判出，再用基于多元高斯密度的自适应高斯扩展（AGE）在线增量地聚出新类，在多个数据集上把整体准确率平均拉高约 10%。

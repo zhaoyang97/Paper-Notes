@@ -13,13 +13,17 @@ tags:
   - "列表级学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_efficiency/locore_image_re-ranking_with_long-context_sequence_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/locore_image_re-ranking_with_long-context_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOCORE: Image Re-ranking with Long-Context Sequence Modeling
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21772](https://arxiv.org/abs/2503.21772)  
 **代码**: [GitHub](https://github.com/MrZilinXiao/LongContextReranker)  
 **领域**: LLM效率  
-**关键词**: 图像重排序, 长上下文序列模型, 局部描述子, Longformer, 列表级学习
+**关键词**: 图像重排序, 长上下文序列模型, 局部描述子, Longformer, 列表级学习  
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/locore_image_re-ranking_with_long-context_sequence_modeling/](https://papernotes.org/CVPR2025/llm_efficiency/locore_image_re-ranking_with_long-context_sequence_modeling/)  
 
 ## 一句话总结
 

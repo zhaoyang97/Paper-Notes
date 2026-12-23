@@ -14,6 +14,9 @@ tags:
   - "Transparent Objects"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matting Anything 2: Towards Video Matting for Anything
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: Matting-Anything-2（论文声明开源）  
 **领域**: 视频抠图 / 分割（Video Matting）  
 **关键词**: Video Matting, SAM2, Trimap, Promptable Decoder, Temporal Consistency, Transparent Objects  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/](https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/)  
 
 ## 一句话总结
 基于 SAM2 构建一个可由点/框/掩码提示驱动的通用视频抠图模型 MAM2，通过"双模态解码器同时出 mask 与 trimap"以及"记忆分离孪生机制"解决透明物体跨帧崩溃问题，把抠图能力从人像扩展到火焰、气泡、水流等任意自然物体。

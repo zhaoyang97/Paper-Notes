@@ -12,6 +12,9 @@ tags:
   - "adaptive classifier assignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Multimodal Learning from the Perspective of Mitigating Classification Ability Disproportion
 
 **会议**: NeurIPS 2025  
@@ -19,7 +22,8 @@ tags:
 **代码**: [https://github.com/njustkmg/NeurIPS25-AUG](https://github.com/njustkmg/NeurIPS25-AUG)  
 **作者**: Qing-Yuan Jiang, Longfei Huang, Yang Yang（南京理工大学 / 南京大学）
 **领域**: 多模态学习 · 模态不平衡  
-**关键词**: modality imbalance, classification ability disproportion, sustained boosting, adaptive classifier assignment
+**关键词**: modality imbalance, classification ability disproportion, sustained boosting, adaptive classifier assignment  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/](https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/)  
 
 ## 一句话总结
 

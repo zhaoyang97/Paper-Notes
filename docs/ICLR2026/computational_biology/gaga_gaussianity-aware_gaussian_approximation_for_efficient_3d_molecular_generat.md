@@ -13,6 +13,9 @@ tags:
   - "训练与采样加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAGA: Gaussianity-Aware Gaussian Approximation for Efficient 3D Molecular Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/QuJX/GAGA](https://github.com/QuJX/GAGA)  
 **领域**: 计算生物学 / 3D 分子生成 / 扩散与流匹配加速  
 **关键词**: 高斯概率路径生成模型, 3D 分子生成, 轨迹截断, 高斯近似, 训练与采样加速  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/](https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/)  
 
 ## 一句话总结
 GAGA 发现 3D 分子数据在前向加噪过程中**远早于图像**就达到了"足够高斯"的状态，于是用统计检验定位这个特征时间步 $T^*$、把它之后的冗余轨迹直接替换成闭式高斯近似，从而在**不改架构、不改噪声调度**的前提下同时加速训练与采样并提升生成质量。

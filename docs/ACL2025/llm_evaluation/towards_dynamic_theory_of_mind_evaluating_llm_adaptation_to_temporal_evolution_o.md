@@ -13,13 +13,17 @@ tags:
   - "LLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Dynamic Theory of Mind: Evaluating LLM Adaptation to Temporal Evolution of Human States
 
 **会议**: ACL2025  
 **arXiv**: [2505.17663](https://arxiv.org/abs/2505.17663)  
 **代码**: [GitHub & HuggingFace](https://github.com/)  
 **领域**: LLM评测  
-**关键词**: 心智理论, 动态推理, 心理状态追踪, 社会认知, LLM评估
+**关键词**: 心智理论, 动态推理, 心理状态追踪, 社会认知, LLM评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/](https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/)  
 
 ## 一句话总结
 提出 DynToM 基准，通过 1,100 个社会情境中 5,500 个时序关联场景和 78,100 道题目，评估 LLM 追踪人类心理状态时序演化的能力，揭示模型平均落后人类 44.7%。

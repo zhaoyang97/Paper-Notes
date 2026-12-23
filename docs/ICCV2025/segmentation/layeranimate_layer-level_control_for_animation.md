@@ -13,13 +13,17 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerAnimate: Layer-level Control for Animation
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.08295](https://arxiv.org/abs/2501.08295)  
 **代码**: [https://layeranimate.github.io](https://layeranimate.github.io)  
 **领域**: 图像分割  
-**关键词**: 动画视频生成, 图层控制, 视频扩散模型, 数据策划, ControlNet
+**关键词**: 动画视频生成, 图层控制, 视频扩散模型, 数据策划, ControlNet  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/](https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/)  
 
 ## 一句话总结
 

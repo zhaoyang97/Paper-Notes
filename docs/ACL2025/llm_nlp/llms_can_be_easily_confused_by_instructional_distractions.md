@@ -13,13 +13,17 @@ tags:
   - "输入混淆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Be Easily Confused by Instructional Distractions
 
 **会议**: ACL 2025  
 **arXiv**: [2502.04362](https://arxiv.org/abs/2502.04362)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 指令干扰, 指令跟随鲁棒性, DIM-Bench, 数据处理任务, 输入混淆
+**关键词**: 指令干扰, 指令跟随鲁棒性, DIM-Bench, 数据处理任务, 输入混淆  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/](https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "Dirichlet 能量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Common Substructures Transferable? Riemannian Graph Foundation Model with Neural Vector Bundles
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/RiemannGraph/GAUGE  
 **领域**: 图学习 / 图基础模型  
 **关键词**: 图基础模型, 黎曼几何, 神经向量丛, 结构迁移, Dirichlet 能量  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/](https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/)  
 
 ## 一句话总结
 这篇论文把图预训练中的“可迁移公共子结构”重新定义为表示空间中的行为不变性，并用神经向量丛、门控几何展平和 Dirichlet 损失构建 Gauge，使图模型在跨域少样本迁移、零样本链路预测和图同构任务上获得更强的结构泛化能力。

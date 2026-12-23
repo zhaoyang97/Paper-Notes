@@ -13,13 +13,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Data Engineering for Scaling LLM Terminal Capabilities
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.21193](https://arxiv.org/abs/2602.21193)  
 **代码**: [https://huggingface.co/collections/nvidia/nemotron-terminal](https://huggingface.co/collections/nvidia/nemotron-terminal)  
 **领域**: LLM 其他  
-**关键词**: 终端智能体, 数据工程, 合成任务生成, 轨迹采集, 监督微调
+**关键词**: 终端智能体, 数据工程, 合成任务生成, 轨迹采集, 监督微调  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/](https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/)  
 
 ## 一句话总结
 针对终端交互智能体训练数据稀缺且闭源的问题，本文提出 Terminal-Task-Gen 数据合成框架与高质量终端数据集 Terminal-Corpus，并在 Qwen3 基础上微调得到 Nemotron-Terminal 系列模型，在 Terminal-Bench 2.0 上仅凭 32B 参数便超越了 480B 级前沿模型。

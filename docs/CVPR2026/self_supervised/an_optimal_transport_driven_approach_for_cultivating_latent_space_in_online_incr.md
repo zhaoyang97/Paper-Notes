@@ -13,13 +13,17 @@ tags:
   - "潜在空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Optimal Transport-driven Approach for Cultivating Latent Space in Online Incremental Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2211.16780](https://arxiv.org/abs/2211.16780)  
 **代码**: 无  
 **领域**: 持续学习 / 在线增量学习  
-**关键词**: 在线类增量学习, 最优传输, 高斯混合模型, 灾难性遗忘, 潜在空间
+**关键词**: 在线类增量学习, 最优传输, 高斯混合模型, 灾难性遗忘, 潜在空间  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/](https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/)  
 
 ## 一句话总结
 

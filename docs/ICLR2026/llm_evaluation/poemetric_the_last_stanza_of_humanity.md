@@ -13,13 +13,17 @@ tags:
   - "人类专家校验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POEMetric: The Last Stanza of Humanity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9VkJ058cTa](https://openreview.net/forum?id=9VkJ058cTa)  
 **代码**: https://github.com/Bingru-Li/POEMetric  
 **领域**: LLM 评测 / 创意写作基准  
-**关键词**: 诗歌生成、LLM 评测、创意能力、LLM-as-a-judge、人类专家校验
+**关键词**: 诗歌生成、LLM 评测、创意能力、LLM-as-a-judge、人类专家校验  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/](https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/)  
 
 ## 一句话总结
 本文提出 POEMetric——第一个系统评估诗歌生成的框架，用 10 个维度（基础指令遵循 + 高级创作能力 + 总体评价）、203 首人类定型诗 + 30 个 LLM 生成的 6090 首诗，通过「规则算法 + LLM 评委 + 人类专家」三方互证，量化地证明了：顶级 LLM 在格律和主题上已逼近满分，但在创意、个性、情感共鸣、意象与修辞这些「诗之所以为诗」的能力上仍远不及人类诗人。

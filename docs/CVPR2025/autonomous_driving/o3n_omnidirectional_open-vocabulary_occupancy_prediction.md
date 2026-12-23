@@ -14,13 +14,17 @@ tags:
   - "模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # O3N: Omnidirectional Open-Vocabulary Occupancy Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12144](https://arxiv.org/abs/2603.12144)  
 **代码**: 即将开源  
 **领域**: 自动驾驶 / 3D占用预测  
-**关键词**: 全向视觉, 开放词汇, 占用预测, Mamba, 极坐标螺旋, 模态对齐
+**关键词**: 全向视觉, 开放词汇, 占用预测, Mamba, 极坐标螺旋, 模态对齐  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/](https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/)  
 
 ## 一句话总结
 O3N 首次提出纯视觉端到端的全向开放词汇占用预测框架，通过极坐标螺旋 Mamba（PsM）建模全向空间连续性、占用代价聚合（OCA）统一几何和语义监督、以及无梯度自然模态对齐（NMA）桥接像素-体素-文本模态间隙，在 QuadOcc 和 Human360Occ 上达到 SOTA。

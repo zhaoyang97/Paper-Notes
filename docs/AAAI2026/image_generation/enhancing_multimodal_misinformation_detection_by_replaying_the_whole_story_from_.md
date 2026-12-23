@@ -13,13 +13,17 @@ tags:
   - "信息增益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multimodal Misinformation Detection by Replaying the Whole Story from Image Modality Perspective
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06284](https://arxiv.org/abs/2511.06284)  
 **代码**: [https://github.com/wangbing1416/RETSIMD](https://github.com/wangbing1416/RETSIMD)  
 **领域**: Image Generation / Multimodal  
-**关键词**: 多模态虚假信息检测, 文本转图像, 图神经网络, 模态贡献, 信息增益
+**关键词**: 多模态虚假信息检测, 文本转图像, 图神经网络, 模态贡献, 信息增益  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/](https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/)  
 
 ## 一句话总结
 提出 RetSimd，通过将文本分段并用文本转图像模型生成一系列增补图像来"重放完整故事"，配合图神经网络融合多图像关系，显著提升了图像模态对虚假信息检测的贡献，在三个基准数据集上一致性地改进了五种 SOTA 方法的性能。

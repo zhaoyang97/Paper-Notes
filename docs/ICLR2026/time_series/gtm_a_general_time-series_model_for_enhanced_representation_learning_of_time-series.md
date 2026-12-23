@@ -13,13 +13,17 @@ tags:
   - "时间粒度感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTM: A General Time-series Model for Enhanced Representation Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.03264](https://arxiv.org/abs/2502.03264)  
 **代码**: [https://github.com/MMTS4All/GTM](https://github.com/MMTS4All/GTM)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 频域注意力, 混合掩码预训练, 多任务, 时间粒度感知
+**关键词**: 时间序列基础模型, 频域注意力, 混合掩码预训练, 多任务, 时间粒度感知  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/](https://papernotes.org/ICLR2026/time_series/gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/)  
 
 ## 一句话总结
 提出 GTM，一个通过频域注意力机制捕获时间粒度感知特征、并通过混合掩码统一重建与自回归预训练目标的通用时间序列基础模型，在预测、补全、异常检测、分类等多任务上均达到 SOTA。

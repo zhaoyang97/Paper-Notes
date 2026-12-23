@@ -14,13 +14,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridNorm: Towards Stable and Efficient Transformer Training via Hybrid Normalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04598](https://arxiv.org/abs/2503.04598)  
 **代码**: [https://github.com/BryceZhuo/HybridNorm](https://github.com/BryceZhuo/HybridNorm)  
 **领域**: LLM评测  
-**关键词**: 混合归一化, QKV归一化, Pre-Norm, Post-Norm, 梯度流, 训练稳定性
+**关键词**: 混合归一化, QKV归一化, Pre-Norm, Post-Norm, 梯度流, 训练稳定性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/](https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/)  
 
 ## 一句话总结
 提出 HybridNorm 混合归一化策略——注意力模块用 QKV 归一化解耦梯度、FFN 用 Post-Norm 增强正则化，在 550M-7B 规模上同时获得 Pre-Norm 的训练稳定性和 Post-Norm 的泛化性能，7B 模型下游任务平均提升 2.45%。

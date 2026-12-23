@@ -14,6 +14,9 @@ tags:
   - "NER"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Case Study of Cross-Lingual Zero-Shot Generalization for Classical Languages in LLMs
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [GitHub](https://github.com/mahesh-ak/SktQA)  
 **机构**: University of Tübingen, University of Lyon 1, Indian Institute of Technology Kanpur
 **领域**: NLP / 多语言与机器翻译 / 跨语言泛化  
-**关键词**: Cross-Lingual Generalization, Classical Languages, Sanskrit, Zero-Shot, RAG, NER
+**关键词**: Cross-Lingual Generalization, Classical Languages, Sanskrit, Zero-Shot, RAG, NER  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/](https://papernotes.org/ACL2025/multilingual_mt/a_case_study_of_cross-lingual_zero-shot_generalization_for_classical_languages_i/)  
 
 ## 一句话总结
 

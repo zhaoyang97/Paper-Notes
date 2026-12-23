@@ -13,13 +13,17 @@ tags:
   - "推理时视觉注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaMI: Augmenting Large Language Models via Late Multi-Image Fusion
 
 **会议**: ACL 2026  
 **arXiv**: [2406.13621](https://arxiv.org/abs/2406.13621)  
 **代码**: [项目主页](https://guyyariv.github.io/LaMI/)  
 **领域**: 多模态VLM  
-**关键词**: 后融合, 多图像生成, 视觉常识推理, 视觉增强LLM, 推理时视觉注入
+**关键词**: 后融合, 多图像生成, 视觉常识推理, 视觉增强LLM, 推理时视觉注入  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/](https://papernotes.org/ACL2026/multimodal_vlm/lami_augmenting_large_language_models_via_late_multi-image_fusion/)  
 
 ## 一句话总结
 

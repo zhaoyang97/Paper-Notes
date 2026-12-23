@@ -13,13 +13,17 @@ tags:
   - "场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScanReason: Empowering 3D Visual Grounding with Reasoning Capabilities
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.01525](https://arxiv.org/abs/2407.01525)  
 **代码**: [https://github.com/ZCMax/ScanReason](https://github.com/ZCMax/ScanReason)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D visual grounding, reasoning, MLLM, chain-of-grounding, 3D scene understanding
+**关键词**: 3D visual grounding, reasoning, MLLM, chain-of-grounding, 3D scene understanding  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/](https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)  
 
 ## 一句话总结
 提出 3D reasoning grounding 新任务和 ScanReason 基准（10K+ QA-location pairs，5种推理类型），设计 ReGround3D 框架将 MLLM 推理与 3D grounding 模块通过 Chain-of-Grounding 机制协同，在隐式指令下实现准确的 3D 目标定位。

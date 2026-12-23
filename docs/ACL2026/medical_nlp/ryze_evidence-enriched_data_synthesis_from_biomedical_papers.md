@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ryze: Evidence-Enriched Data Synthesis from Biomedical Papers
 
 **会议**: ACL2026  
 **arXiv**: [2606.00902](https://arxiv.org/abs/2606.00902)  
 **代码**: https://github.com/Chivier/Ryze  
 **领域**: 医疗NLP  
-**关键词**: 生物医学VLM, 证据增强数据合成, 科学PDF理解, 图表感知OCR, GRPO
+**关键词**: 生物医学VLM, 证据增强数据合成, 科学PDF理解, 图表感知OCR, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/](https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/)  
 
 ## 一句话总结
 Ryze 将生物医学论文 PDF 自动转成保留图表、caption、结构化抽取和引用段落的证据增强 QA 数据，并用进度门控的 SFT+GRPO 训练 BioVLM-8B，在 LAB-Bench 上以 48.0% weighted accuracy 超过 Qwen3-VL-8B base 12.6 个百分点、超过 GPT-5.2 3.8 个百分点。

@@ -13,13 +13,17 @@ tags:
   - "自动化提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P3: Prompts Promote Prompting
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2507.15675](https://arxiv.org/abs/2507.15675)  
 **代码**: 无  
 **领域**: LLM / NLP  
-**关键词**: 提示优化、自改进框架、系统提示、用户提示、自动化提示工程
+**关键词**: 提示优化、自改进框架、系统提示、用户提示、自动化提示工程  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/](https://papernotes.org/ACL2025/llm_nlp/p3_prompts_promote_prompting/)  
 
 ## 一句话总结
 

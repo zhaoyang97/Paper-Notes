@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Essence of Beauty: Advanced Aesthetic Reasoning with Relative-Absolute Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=or3ZukbrKw](https://openreview.net/forum?id=or3ZukbrKw)  
 **代码**: https://github.com/ssssmark/AesR1  
 **领域**: 多模态VLM / 图像美学评估 / 强化学习  
-**关键词**: 图像美学评估, 多模态推理, 相对-绝对奖励, 冷启动SFT, GRPO
+**关键词**: 图像美学评估, 多模态推理, 相对-绝对奖励, 冷启动SFT, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/](https://papernotes.org/ICLR2026/vlm_reasoning/unlocking_the_essence_of_beauty_advanced_aesthetic_reasoning_with_relative-absol/)  
 
 ## 一句话总结
 本文提出 Aes-R1 框架，先用自动化数据流水线 AesCoT 蒸馏出五维度美学推理语料做冷启动 SFT，再用同时优化"绝对分数回归 + 相对排序"的强化学习算法 RAPO，让多模态大模型在只用 15K 训练样本的情况下把图像美学评估的平均 PLCC/SRCC 相对 backbone 提升 47.9%/34.8%，超过同规模 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Flexi-UNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale Space Diffusion：把尺度空间塞进扩散过程
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mukhopadhyay_Scale_Space_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（项目页 prateksha.github.io/projects/scale-space-diffusion）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 尺度空间, 像素扩散, 广义线性退化, 多分辨率生成, Flexi-UNet
+**关键词**: 尺度空间, 像素扩散, 广义线性退化, 多分辨率生成, Flexi-UNet  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/](https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/)  
 
 ## 一句话总结
 这篇论文指出"扩散加噪"和"尺度空间下采样"在信息退化上几乎等价——高噪声状态携带的信息量不比一张小图多，于是把"逐步下采样"当作扩散的退化算子，推导出一族广义线性退化扩散（Scale Space Diffusion, SSD），让模型在低分辨率上跑高噪声步、在高分辨率上跑低噪声步，并配套提出只激活相关网络层的 Flexi-UNet，在 CelebA / ImageNet 上以 FID 略升的代价把训练时间和 FLOPs 砍掉一半以上。

@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAR-FL: A Communication Efficient Peer-to-Peer Federated Learning System
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05234](https://arxiv.org/abs/2512.05234)  
 **代码**: [https://github.com/felix-fjm/mar-fl](https://github.com/felix-fjm/mar-fl)  
 **领域**: 优化 / 联邦学习  
-**关键词**: 联邦学习, P2P通信, Moshpit All-Reduce, 差分隐私, 知识蒸馏
+**关键词**: 联邦学习, P2P通信, Moshpit All-Reduce, 差分隐私, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/](https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/)  
 
 ## 一句话总结
 

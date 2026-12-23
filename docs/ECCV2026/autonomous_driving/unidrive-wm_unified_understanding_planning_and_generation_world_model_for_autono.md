@@ -13,13 +13,17 @@ tags:
   - "端到端驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDrive-WM: Unified Understanding, Planning and Generation World Model for Autonomous Driving
 
 **会议**: ECCV2026  
 **arXiv**: [2601.04453](https://arxiv.org/abs/2601.04453)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 世界模型, 轨迹规划, 未来图像生成, 视觉语言模型, 端到端驾驶
+**关键词**: 世界模型, 轨迹规划, 未来图像生成, 视觉语言模型, 端到端驾驶  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/](https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/)  
 
 ## 一句话总结
 

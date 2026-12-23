@@ -12,13 +12,17 @@ tags:
   - "置换一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Permutation-Consistent Variational Encoding for Incomplete Multi-View Multi-Label Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=y4LyiOIOUn](https://openreview.net/forum?id=y4LyiOIOUn)  
 **代码**: 待确认  
 **领域**: 多视图多标签学习  
-**关键词**: 不完整多视图、缺失多标签、信息瓶颈、变分编码、置换一致性
+**关键词**: 不完整多视图、缺失多标签、信息瓶颈、变分编码、置换一致性  
+**网页版**: [https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/](https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/)  
 
 ## 一句话总结
 针对视图与标签"双缺失"的多视图多标签分类（iM3C），本文提出 PCVE 框架——在信息瓶颈目标下用跨视图变分编码器学习每个视图的共享语义分布，再用一种"置换一致性"正则把不同视图编码出来的同一目标语义对齐，从而在 50% 视图、50% 标签缺失下稳定超越 9 个强基线。

@@ -13,13 +13,17 @@ tags:
   - "LLM 协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IdF6JqXWzx](https://openreview.net/forum?id=IdF6JqXWzx)  
 **代码**: https://github.com/pettingllms-ai/PettingLLMs  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, on-policy RL, GRPO, 角色专精, LLM 协作
+**关键词**: 多智能体系统, on-policy RL, GRPO, 角色专精, LLM 协作  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/](https://papernotes.org/ICLR2026/llm_agent/stronger-mas_multi-agent_reinforcement_learning_for_collaborative_llms/)  
 
 ## 一句话总结
 针对"把 on-policy RL 训到多智能体系统（MAS）上"这一空白，本文提出 AT-GRPO——一套按"智能体 + 轮次"分组的 group-relative RL 算法（配树状采样与全局/局部混合奖励）加上一套支持多策略并发 on-policy 训练的系统，在游戏、规划、代码、数学四类任务上一致提升，长程规划任务的成功率从单智能体 RL 的 14–47% 直接拉到 96.0–99.5%。

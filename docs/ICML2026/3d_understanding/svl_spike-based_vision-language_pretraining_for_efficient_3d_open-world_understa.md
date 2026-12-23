@@ -13,13 +13,17 @@ tags:
   - "神经形态硬件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVL: Spike-based Vision-Language Pretraining for Efficient 3D Open-World Understanding
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2505.17674](https://arxiv.org/abs/2505.17674)  
 **代码**: 有（论文中标注 "Code is available at SVL"）  
 **领域**: 3D表示与场景理解  
-**关键词**: 脉冲神经网络, 3D开放世界理解, 视觉-语言预训练, 三模态对齐, 神经形态硬件
+**关键词**: 脉冲神经网络, 3D开放世界理解, 视觉-语言预训练, 三模态对齐, 神经形态硬件  
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/](https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/)  
 
 ## 一句话总结
 SVL 用「3D-图像-文本」三模态对比预训练给脉冲神经网络（SNN）注入开放世界理解能力，并通过把文本编码器"重参数化"为一组分类权重，让推理阶段完全脱离文本塔、保持纯脉冲驱动，在 ModelNet40 零样本分类上达到 85.4% 同时能耗仅为同档 ANN 方法的 0.5%–11%。

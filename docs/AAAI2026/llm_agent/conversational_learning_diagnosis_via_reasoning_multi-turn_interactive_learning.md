@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conversational Learning Diagnosis via Reasoning Multi-Turn Interactive Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.03236](https://arxiv.org/abs/2603.03236)  
 **代码**: [https://github.com/fannazya/ParLD](https://github.com/fannazya/ParLD)  
 **领域**: LLM Agent  
-**关键词**: 对话式学习诊断, 知识追踪, 多Agent协作, 认知状态, LLM
+**关键词**: 对话式学习诊断, 知识追踪, 多Agent协作, 认知状态, LLM  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/](https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/)  
 
 ## 一句话总结
 提出 ParLD（Preview-Analyze-Reason 框架），通过多 Agent 协作实现对话式学习过程中学生认知状态的细粒度逐轮诊断，在性能预测上超越传统知识追踪方法 10%，并显著提升辅导效果。

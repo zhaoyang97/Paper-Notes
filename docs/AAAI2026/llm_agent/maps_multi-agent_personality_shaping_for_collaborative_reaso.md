@@ -13,6 +13,9 @@ tags:
   - "性格塑造"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPS: Multi-Agent Personality Shaping for Collaborative Reasoning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/exoskeletonzj/MAPS](https://github.com/exoskeletonzj/MAPS)  
 **领域**: LLM Agent  
 **关键词**: 大五人格理论, 多Agent协作, 苏格拉底批评, 多模态科学推理, 性格塑造  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/](https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/)  
 
 ## 一句话总结
 提出 MAPS 五 Agent 协作推理框架，基于大五人格理论为 4 个功能 Agent 赋予不同"性格"（Interpreter-开放性、Aligner-宜人性、Scholar-尽责性、Solver-外向性）实现异质化协作，加上 Critic Agent（神经质→苏格拉底式反思）做迭代修正，在 MathVista/OlympiadBench/EMMA 上超越 GPT-4o 基线 15.84%，首次超过人类专家 3.58%。

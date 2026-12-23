@@ -13,13 +13,17 @@ tags:
   - "OOD问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFORM: Reflected Flows for On-support Offline RL via Noise Manipulation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.05051](https://arxiv.org/abs/2602.05051)  
 **代码**: [项目页面](https://mit-realm.github.io/reform/)  
 **领域**: 强化学习  
-**关键词**: 离线强化学习, Flow Matching, 支撑约束, 反射流, OOD问题
+**关键词**: 离线强化学习, Flow Matching, 支撑约束, 反射流, OOD问题  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/](https://papernotes.org/ICLR2026/reinforcement_learning/reform_reflected_flows_for_on-support_offline_rl_via_noise_manipulation/)  
 
 ## 一句话总结
 

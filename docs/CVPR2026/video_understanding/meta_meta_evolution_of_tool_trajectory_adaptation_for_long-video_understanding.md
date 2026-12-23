@@ -13,12 +13,16 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # META: Meta Evolution of Tool Trajectory Adaptation for Long-Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_META_Meta_Evolution_of_Tool_Trajectory_Adaptation_for_Long-Video_Understanding_CVPR_2026_paper.html)  
 **领域**: 视频理解 / Agent  
-**关键词**: 长视频理解, 工具智能体, 宏工具进化, 工具轨迹, 免训练
+**关键词**: 长视频理解, 工具智能体, 宏工具进化, 工具轨迹, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/](https://papernotes.org/CVPR2026/video_understanding/meta_meta_evolution_of_tool_trajectory_adaptation_for_long-video_understanding/)  
 
 ## 一句话总结
 META 让一个免训练的视频理解 agent 在反复解题中"自我进化工具箱"——把成功轨迹里反复出现的多步工具组合凝练成可复用的宏工具，把失败轨迹蒸馏成工具使用约束，不更新任何参数就在三个长视频 benchmark 上把强 VLM 提升 4.6%~7.6%。

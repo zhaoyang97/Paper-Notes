@@ -13,13 +13,17 @@ tags:
   - "暗物质"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blind Strong Gravitational Lensing Inversion: Joint Inference of Source and Lens Mass with Score-Based Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04792](https://arxiv.org/abs/2511.04792)  
 **代码**: 有  
 **领域**: 科学计算 / 天文学 / 生成模型  
-**关键词**: 强引力透镜, 盲反演, Score-based模型, 联合推断, 暗物质
+**关键词**: 强引力透镜, 盲反演, Score-based模型, 联合推断, 暗物质  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/](https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/)  
 
 ## 一句话总结
 首次将 score-based 生成模型先验应用于强引力透镜的盲反演——联合推断背景源天体形态和透镜质量分布参数，通过将 GibbsDDRM 扩展到连续时间域实现采样，重建残差与观测噪声一致，透镜参数边际后验无系统偏差。

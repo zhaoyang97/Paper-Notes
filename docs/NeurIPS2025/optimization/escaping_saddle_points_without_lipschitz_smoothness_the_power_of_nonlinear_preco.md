@@ -14,13 +14,17 @@ tags:
   - "梯度裁剪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Saddle Points without Lipschitz Smoothness: The Power of Nonlinear Preconditioning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15817](https://arxiv.org/abs/2509.15817)  
 **代码**: 无  
 **领域**: 优化理论  
-**关键词**: 非线性预条件, 鞍点逃逸, 各向异性光滑, $(L_0,L_1)$-光滑, 梯度裁剪
+**关键词**: 非线性预条件, 鞍点逃逸, 各向异性光滑, $(L_0,L_1)$-光滑, 梯度裁剪  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/](https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/)  
 
 ## 一句话总结
 本文提出统一的充分条件连接 $(L_0,L_1)$-光滑性与各向异性光滑性两种广义光滑框架，证明非线性预条件梯度法（含梯度裁剪）在此放松条件下保持鞍点规避性质，并给出扰动变体以多项对数维数依赖达到二阶稳定点。

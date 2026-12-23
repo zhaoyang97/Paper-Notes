@@ -13,13 +13,17 @@ tags:
   - "元聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/better_than_average_spatially-aware_aggregation_of_segmentation_uncertainty_impr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/better_than_average_spatially-aware_aggregation_of_segmentation_uncertainty_impr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better than Average: Spatially-Aware Aggregation of Segmentation Uncertainty Improves Downstream Performance
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.29941](https://arxiv.org/abs/2603.29941)  
 **代码**: [https://github.com/Kainmueller-Lab/aggrigator](https://github.com/Kainmueller-Lab/aggrigator)  
 **领域**: 医学影像  
-**关键词**: 不确定性量化, 空间聚合策略, OoD检测, 失败检测, 元聚合
+**关键词**: 不确定性量化, 空间聚合策略, OoD检测, 失败检测, 元聚合  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/better_than_average_spatially-aware_aggregation_of_segmentation_uncertainty_impr/](https://papernotes.org/CVPR2026/medical_imaging/better_than_average_spatially-aware_aggregation_of_segmentation_uncertainty_impr/)  
 
 ## 一句话总结
 首次系统研究分割任务中像素级不确定性到图像级评分的聚合策略，提出融合空间结构信息（Moran's I、边缘密度、Shannon熵）的SMR聚合器和基于GMM的元聚合器，在10个数据集上证明全局平均(AVG)是次优选择，GMM-All元聚合在OoD和失败检测上表现稳健。

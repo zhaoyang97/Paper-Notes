@@ -13,6 +13,9 @@ tags:
   - "残差动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/dexterous_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dexterous_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dexterous World Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://snuvclab.github.io/dwm/ (项目页)  
 **领域**: 机器人/具身智能  
 **关键词**: 世界模型, 灵巧操作, 视频扩散, 第一人称, 残差动态  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dexterous_world_models/](https://papernotes.org/CVPR2026/robotics/dexterous_world_models/)  
 
 ## 一句话总结
 给定一个静态 3D 场景和一段第一人称的灵巧手部运动，DWM 用「场景-动作」条件化的视频扩散模型只生成手部操作引起的残差视觉变化（抓取、开门、移物），同时保持相机运动与未受影响区域不变，让原本只能导航/看的数字孪生第一次"动"起来，并能当作可仿真的视觉世界模型来评估候选动作。

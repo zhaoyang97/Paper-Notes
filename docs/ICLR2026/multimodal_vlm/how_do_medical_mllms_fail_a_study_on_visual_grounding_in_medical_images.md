@@ -13,13 +13,17 @@ tags:
   - "推理时修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Medical MLLMs Fail? A Study on Visual Grounding in Medical Images
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.14323](https://arxiv.org/abs/2603.14323)  
 **代码**: [项目页面](https://guimeng-leo-liu.github.io/Medical-MLLMs-Fail/)  
 **领域**: 多模态VLM  
-**关键词**: 医学VQA, 视觉扎根, 注意力分析, MLLM失败模式, 推理时修正
+**关键词**: 医学VQA, 视觉扎根, 注意力分析, MLLM失败模式, 推理时修正  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/](https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/)  
 
 ## 一句话总结
 

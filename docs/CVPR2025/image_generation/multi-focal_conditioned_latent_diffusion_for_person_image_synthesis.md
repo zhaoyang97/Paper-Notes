@@ -13,13 +13,17 @@ tags:
   - "外观纹理保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-focal Conditioned Latent Diffusion for Person Image Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15686](https://arxiv.org/abs/2503.15686)  
 **代码**: [https://github.com/jqliu09/mcld](https://github.com/jqliu09/mcld)  
 **领域**: 扩散模型 / 人物图像生成  
-**关键词**: 姿态引导人物图像生成, 潜在扩散模型, 多焦点条件, 人脸身份保持, 外观纹理保持
+**关键词**: 姿态引导人物图像生成, 潜在扩散模型, 多焦点条件, 人脸身份保持, 外观纹理保持  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/](https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/)  
 
 ## 一句话总结
 MCLD通过将源人物图像解耦为面部区域、外观纹理和整体图像三个焦点条件，设计多焦点条件聚合模块(MFCA)在UNet不同阶段选择性注入不同条件，有效缓解了LDM压缩导致的面部和纹理细节退化问题，在DeepFashion上取得SOTA。

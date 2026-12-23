@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve and Sculpt: Manifold-Aligned Fine-tuning of Vision-Language Models for Few-Shot Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZGJJF1e2u0](https://openreview.net/forum?id=ZGJJF1e2u0)  
 **代码**: https://github.com/kaderxon/MPS-Tuning  
 **领域**: 多模态VLM  
-**关键词**: CLIP、少样本微调、语义流形、Gromov-Wasserstein、对比学习
+**关键词**: CLIP、少样本微调、语义流形、Gromov-Wasserstein、对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/](https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/)  
 
 ## 一句话总结
 本文把 CLIP 特征空间看成一张「语义流形」，少样本微调时一边用 Gram 矩阵对齐约束流形的内在几何不被破坏（保形），一边用多模态 query-support 匹配把同类样本拉近、异类推远来增强可分性（雕刻），在 11 个数据集上把少样本分类的 SOTA 又往上抬了约 1-2.5 个点。

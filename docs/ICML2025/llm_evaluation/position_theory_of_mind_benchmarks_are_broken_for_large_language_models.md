@@ -12,13 +12,17 @@ tags:
   - "基准可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Theory of Mind Benchmarks are Broken for Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2412.19726](https://arxiv.org/abs/2412.19726)  
 **代码**: 无公开仓库（论文未提供）  
 **领域**: LLM评测  
-**关键词**: Theory of Mind, LLM评测, 多智能体交互, 功能性适应, 基准可靠性
+**关键词**: Theory of Mind, LLM评测, 多智能体交互, 功能性适应, 基准可靠性  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/](https://papernotes.org/ICML2025/llm_evaluation/position_theory_of_mind_benchmarks_are_broken_for_large_language_models/)  
 
 ## 一句话总结
 

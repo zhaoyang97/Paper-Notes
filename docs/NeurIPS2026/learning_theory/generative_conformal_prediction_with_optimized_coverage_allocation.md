@@ -14,12 +14,16 @@ tags:
   - "高密度区域"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Conformal Prediction with Optimized Coverage Allocation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2410.13735](https://arxiv.org/abs/2410.13735)  
 **领域**: 学习理论 / Learning Theory  
-**关键词**: 符合预测, 生成模型, 覆盖分配, 混合整数线性规划, 高密度区域
+**关键词**: 符合预测, 生成模型, 覆盖分配, 混合整数线性规划, 高密度区域  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/](https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/)  
 
 ## 一句话总结
 针对传统符合预测在多模态与异质分布下不确定性区间过于保守的问题，本文提出三阶段框架 ORCA，利用生成模型采样结合局域密度排名将覆盖分配转化为混合整数线性规划，在保证有限样本有效性的同时渐进收敛至神谕最高密度区域。

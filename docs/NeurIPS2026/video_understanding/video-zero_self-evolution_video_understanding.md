@@ -12,6 +12,9 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Zero: Self-Evolution Video Understanding
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=aoXXt7fcDl](https://openreview.net/forum?id=aoXXt7fcDl)  
 **代码**: [https://github.com/Zzz99999/Video-Zero](https://github.com/Zzz99999/Video-Zero)  
 **领域**: 视频理解  
-**关键词**: 视频理解, 自我演化, 时序定位, 强化学习, 多模态大模型
+**关键词**: 视频理解, 自我演化, 时序定位, 强化学习, 多模态大模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/](https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/)  
 
 ## 一句话总结
 针对视频自演化中全视频生成易依赖静态偏置与语言先验的问题，Video-Zero 提出以局部时序证据为核心的提问者-求解者协同演化框架，无需人工标注即可大幅提升视频时序定位与长程推理能力。

@@ -13,13 +13,17 @@ tags:
   - "自监督重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Monocular 3D Keypoint Discovery from Multi-View Diffusion Priors
 
 **会议**: CVPR 2026  
 **arXiv**: [2507.12336](https://arxiv.org/abs/2507.12336)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 无监督关键点、单目3D、多视角扩散先验、体素特征、自监督重建
+**关键词**: 无监督关键点、单目3D、多视角扩散先验、体素特征、自监督重建  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/](https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/)  
 
 ## 一句话总结
 KeyDiff3D 把预训练多视角扩散模型当作"几何先验来源"——既用它从单张图生成多视角图像做自监督信号，又从它的中间特征里抽出隐含的 3D 几何线索升维成显式体素，从而在没有任何 3D 标注、相机参数或多视角采集的情况下，仅凭一张图就预测出准确且可泛化的 3D 关键点（Human3.6M 单视角 MPJPE 119mm，超过所有单视角无监督基线，甚至打平部分多视角方法）。

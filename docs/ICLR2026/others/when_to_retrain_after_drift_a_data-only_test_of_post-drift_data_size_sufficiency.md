@@ -13,13 +13,17 @@ tags:
   - "状态依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Retrain after Drift: A Data-Only Test of Post-Drift Data Size Sufficiency
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.09024](https://arxiv.org/abs/2603.09024)  
 **代码**: 未提及  
 **领域**: 其他 / 流数据学习  
-**关键词**: 概念漂移, 重训练时机, 数据充分性, 流式学习, 加权局部回归, 状态依赖
+**关键词**: 概念漂移, 重训练时机, 数据充分性, 流式学习, 加权局部回归, 状态依赖  
+**网页版**: [https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/](https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/)  
 
 ## 一句话总结
 CALIPER提出了一种检测器和模型无关的、仅依赖数据的检验方法，通过跟踪加权局部回归的代理误差随局部性参数$\theta$的单调性变化，来估计突发概念漂移后重训练所需的最小数据量，无需实际重训练下游模型。

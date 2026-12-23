@@ -13,13 +13,17 @@ tags:
   - "方差下限正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00115](https://arxiv.org/abs/2606.00115)  
 **代码**: https://github.com/wenjiewang3/PhysicsFromVideo (有)  
 **领域**: 视频中的物理参数识别 / 因果表示学习 / 科学机器学习  
-**关键词**: 结构可识别性、二阶 ODE、Decoder-Free、Level-Set Slope Coverage、方差下限正则
+**关键词**: 结构可识别性、二阶 ODE、Decoder-Free、Level-Set Slope Coverage、方差下限正则  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/](https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/)  
 
 ## 一句话总结
 本文给出了"只用 encoder（无 decoder/无像素重建）从原始视频识别二阶线性 ODE 参数 $(\gamma_1,\gamma_0)$"的首个结构可识别性定理：用一个几何条件 **level-set slope coverage** 刻画"单条轨迹够 vs. 必须三条轨迹"的临界，证明欠阻尼可单视频识别、其它阻尼区必须三条不同轨迹，并配套提出"方差下限正则 + 中心差分"的有限样本估计器。

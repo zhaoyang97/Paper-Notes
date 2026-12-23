@@ -13,13 +13,17 @@ tags:
   - "复杂推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Table Question Answering in the Era of Large Language Models: A Comprehensive Survey
 
 **会议**: ACL 2026  
 **arXiv**: [2510.09671](https://arxiv.org/abs/2510.09671)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 表格问答, LLM, 综述, 表格理解, 复杂推理
+**关键词**: 表格问答, LLM, 综述, 表格理解, 复杂推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/](https://papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/)  
 
 ## 一句话总结
 全面综述了 LLM 时代表格问答（TQA）研究，从五个维度（表格格式、问题复杂度、答案格式、模态、领域）系统化分类任务设置，按核心挑战（表格理解、复杂查询、大输入、数据异构、知识集成）组织建模方法，覆盖 277 篇论文，并前瞻性讨论了强化学习、可解释性等新兴方向。

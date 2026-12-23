@@ -13,13 +13,17 @@ tags:
   - "contextual bandit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $f$-Divergence Regularized RLHF: Two Tales of Sampling and Unified Analyses
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06977](https://arxiv.org/abs/2605.06977)  
 **代码**: 无（理论论文）  
 **领域**: RLHF 对齐 / Online Learning / 理论  
-**关键词**: $f$-divergence、optimism、derivative-as-uncertainty、regret bound、contextual bandit
+**关键词**: $f$-divergence、optimism、derivative-as-uncertainty、regret bound、contextual bandit  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/](https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/)  
 
 ## 一句话总结
 本文给在线 RLHF 在**通用 $f$-divergence 正则**下首次建立 $O(\log T)$ regret 和 $O(1/T)$ 次优 gap 上界，提出两套采样策略：(1) 基于 optimism in face of uncertainty 加 bonus 项；(2) 一个新颖的 **"derivative-as-uncertainty"** 视角——把 $f'$ 当作不确定性信号，从而设计 derivative-based 采样而无需在每轮显式估计 confidence bound。

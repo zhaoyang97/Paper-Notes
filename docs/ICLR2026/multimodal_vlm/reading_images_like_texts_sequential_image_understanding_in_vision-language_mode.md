@@ -13,13 +13,17 @@ tags:
   - "token 压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qYcZVezPW7](https://openreview.net/forum?id=qYcZVezPW7)  
 **代码**: https://github.com/Siriuslala/vlm_interp  
 **领域**: 多模态VLM / 可解释性  
-**关键词**: VLM 可解释性, logit lens, 2D RoPE, 空间感知, token 压缩
+**关键词**: VLM 可解释性, logit lens, 2D RoPE, 空间感知, token 压缩  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/](https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/)  
 
 ## 一句话总结
 本文借鉴人脑视觉的"双流假说"，把 VLM 的视觉处理拆成"识物（what）"和"定位（where）"两条线分别解剖：用 logit lens 把图像 patch 翻译成文本 token，发现视觉编码器是"先认属性、再消歧成物体"的两阶段格式塔式过程；又从理论上推导出 2D RoPE 编码空间关系的几何结构；并据此提出一个指令无关的 token 压缩算法（提速）和一个 RoPE scaling 技巧（增强空间推理）。

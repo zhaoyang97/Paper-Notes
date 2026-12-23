@@ -13,13 +13,17 @@ tags:
   - "数据中心范式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Everything in Its Place: Benchmarking Spatial Intelligence of Text-to-Image Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20354](https://arxiv.org/abs/2601.20354)  
 **代码**: 有 ([GitHub](https://github.com/AMAP-ML/SpatialGenEval))  
 **领域**: 图像生成  
-**关键词**: 空间智能, 文本到图像生成, 基准评测, 信息密集提示, 数据中心范式
+**关键词**: 空间智能, 文本到图像生成, 基准评测, 信息密集提示, 数据中心范式  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/](https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/)  
 
 ## 一句话总结
 

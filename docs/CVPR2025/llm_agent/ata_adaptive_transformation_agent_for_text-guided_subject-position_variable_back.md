@@ -12,13 +12,17 @@ tags:
   - "background generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATA: Adaptive Transformation Agent for Text-Guided Subject-Position Variable Background Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.01603](https://arxiv.org/abs/2504.01603)  
 **代码**: 无  
 **领域**: LLM Agent / 图像生成  
-**关键词**: text-guided generation, subject-position control, adaptive transformation, background generation
+**关键词**: text-guided generation, subject-position control, adaptive transformation, background generation  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/](https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/)  
 
 ## 一句话总结
 提出 ATA（Adaptive Transformation Agent）框架，在文本引导的背景生成中实现对主体位置和姿态的精确控制，通过自适应变换模块动态调整主体在背景中的放置，兼顾视觉一致性和语义合理性。

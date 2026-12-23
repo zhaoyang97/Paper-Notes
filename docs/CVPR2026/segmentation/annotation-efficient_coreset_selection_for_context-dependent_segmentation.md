@@ -13,13 +13,17 @@ tags:
   - "数据剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annotation-Efficient Coreset Selection for Context-dependent Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Annotation-Efficient_Coreset_Selection_for_Context-dependent_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 语义分割 / 数据剪枝  
-**关键词**: 核心集选择, 上下文相关分割, 最优传输, 弱标注, 数据剪枝
+**关键词**: 核心集选择, 上下文相关分割, 最优传输, 弱标注, 数据剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/](https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/)  
 
 ## 一句话总结
 针对伪装目标、医学病灶等"上下文相关"分割任务标注极贵的问题，本文用基于点标注的最优传输给每张图打"重要性分"，再用最大距离熵策略挑出兼顾覆盖与多样的核心集（CostSet），在 40% 剪枝率下相对全量训练仅掉约 1% IoU。

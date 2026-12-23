@@ -12,13 +12,17 @@ tags:
   - "残差流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revealing the Deceptiveness of Knowledge Editing: A Mechanistic Analysis of Superficial Editing
 
 **会议**: ACL 2025  
 **arXiv**: [2505.12636](https://arxiv.org/abs/2505.12636)  
 **代码**: 有  
 **领域**: 安全  
-**关键词**: 知识编辑, 表面编辑, 机制分析, 注意力头, 残差流
+**关键词**: 知识编辑, 表面编辑, 机制分析, 注意力头, 残差流  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/](https://papernotes.org/ACL2025/llm_safety/revealing_the_deceptiveness_of_knowledge_editing_a_mechanistic_analysis_of_super/)  
 
 ## 一句话总结
 

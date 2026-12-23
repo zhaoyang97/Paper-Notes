@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TADFormer: Task-Adaptive Dynamic Transformer for Efficient Multi-Task Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.04293](https://arxiv.org/abs/2501.04293)  
 **代码**: 无  
 **领域**: 模型压缩 / 多任务学习  
-**关键词**: 参数高效微调, 多任务学习, 动态卷积, 任务提示, Transformer
+**关键词**: 参数高效微调, 多任务学习, 动态卷积, 任务提示, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/](https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/)  
 
 ## 一句话总结
 TADFormer 提出一种面向多任务学习的参数高效微调框架，通过动态任务滤波器（DTF）根据输入上下文动态提取细粒度任务特征，结合任务提示条件操作和跨任务交互，在 PASCAL-Context 上以少于全微调 8.4 倍的参数量实现更高精度。

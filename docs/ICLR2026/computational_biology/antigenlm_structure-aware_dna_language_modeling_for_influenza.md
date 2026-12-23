@@ -13,6 +13,9 @@ tags:
   - "疫苗设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AntigenLM: Structure-Aware DNA Language Modeling for Influenza
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/peilab-cnic/AntigenLM](https://github.com/peilab-cnic/AntigenLM)  
 **领域**: 生物序列生成 / DNA语言模型  
 **关键词**: DNA语言模型, 流感病毒预测, 功能单元编码, 全基因组建模, 疫苗设计  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/](https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/)  
 
 ## 一句话总结
 AntigenLM 是一个保留基因组功能单元完整性的 GPT-2 风格 DNA 语言模型，通过在流感病毒全基因组上预训练并微调，能够自回归预测未来流行毒株的抗原序列，在氨基酸错配率上显著优于进化模型 beth-1 和通用基因组模型。

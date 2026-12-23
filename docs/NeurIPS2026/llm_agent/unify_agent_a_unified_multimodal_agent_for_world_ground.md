@@ -12,12 +12,16 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.29620](https://arxiv.org/abs/2603.29620)  
 **领域**: LLM Agent  
-**关键词**: 多模态智能体；统一多模态模型；世界知识接地；事实性图像生成；证据重描述
+**关键词**: 多模态智能体；统一多模态模型；世界知识接地；事实性图像生成；证据重描述  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/](https://papernotes.org/NeurIPS2026/llm_agent/unify_agent_a_unified_multimodal_agent_for_world_ground/)  
 
 ## 一句话总结
 针对传统统一多模态模型依赖固定参数记忆而难以生成长尾实体的问题，Unify-Agent 提出将图像生成重构为“思考-检索-重描述-生成”的端到端交替决策序列，借助 VAE 感知隐变量与 ViT 高阶语义协同理解外部证据，实现高保真、强事实一致的世界接地图像合成。

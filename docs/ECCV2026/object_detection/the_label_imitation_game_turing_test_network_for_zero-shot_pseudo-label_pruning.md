@@ -13,13 +13,17 @@ tags:
   - "半监督检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/the_label_imitation_game_turing_test_network_for_zero-shot_pseudo-label_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/the_label_imitation_game_turing_test_network_for_zero-shot_pseudo-label_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Label Imitation Game: Turing Test Network for Zero-Shot Pseudo-Label Pruning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30875](https://arxiv.org/abs/2606.30875)  
 **代码**: [https://github.com/voxel51/ttn](https://github.com/voxel51/ttn)  
 **领域**: 目标检测  
-**关键词**: 伪标签剪枝, 零样本任务迁移, 噪声鲁棒学习, 基础模型幻觉, 半监督检测
+**关键词**: 伪标签剪枝, 零样本任务迁移, 噪声鲁棒学习, 基础模型幻觉, 半监督检测  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/the_label_imitation_game_turing_test_network_for_zero-shot_pseudo-label_pruning/](https://papernotes.org/ECCV2026/object_detection/the_label_imitation_game_turing_test_network_for_zero-shot_pseudo-label_pruning/)  
 
 ## 一句话总结
 把「伪标签剪枝」形式化成一场图灵测试式的对抗审讯，训练一个只在图像分类数据上学过、却能零样本迁移去审判目标检测伪标签的轻量「裁判网络」（TTN），靠数据集级语义上下文识别并剔除基础模型的系统性幻觉，让最差类别的 F1 提升 28%（微调后 44%）。

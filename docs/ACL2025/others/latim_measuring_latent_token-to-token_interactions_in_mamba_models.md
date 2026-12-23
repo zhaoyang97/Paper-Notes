@@ -12,13 +12,17 @@ tags:
   - "注意力归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaTIM: Measuring Latent Token-to-Token Interactions in Mamba Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.15612](https://arxiv.org/abs/2502.15612)  
 **代码**: [https://github.com/deep-spin/latim](https://github.com/deep-spin/latim)  
 **领域**: 其他  
-**关键词**: 状态空间模型, Mamba, 可解释性, token交互分解, 注意力归因
+**关键词**: 状态空间模型, Mamba, 可解释性, token交互分解, 注意力归因  
+**网页版**: [https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/](https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/)  
 
 ## 一句话总结
 

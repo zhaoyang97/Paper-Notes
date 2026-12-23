@@ -13,13 +13,17 @@ tags:
   - "概念引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Steering without Sacrifice: Principled Training of Steering Vectors for Prompt-only Interventions
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05983](https://arxiv.org/abs/2605.05983)  
 **代码**: 论文中未给出（无）  
 **领域**: LLM 控制 / 表征工程 / 模型压缩  
-**关键词**: 操控向量、联合训练、缩放理论、Prompt-only 干预、概念引导
+**关键词**: 操控向量、联合训练、缩放理论、Prompt-only 干预、概念引导  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/](https://papernotes.org/ICML2026/model_compression/towards_steering_without_sacrifice_principled_training_of_steering_vectors_for_p/)  
 
 ## 一句话总结
 作者用神经网络无穷宽缩放理论推出 steering vector 的 factor / direction 联合训练应满足 $\eta_{\mathbf{v}}\eta_{\alpha}=\Theta(1)$ 这一缩放约束，从而消掉推理时人工选 $\alpha$ 的环节；同时受 ReFT 启发只在前 4 个 prompt token 上做加性干预（PrOSV），在 AxBench 上既能维持模型实用性，又能在三档 Gemma2/Qwen2.5 模型上一致超过全序列 FSSV。

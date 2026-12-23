@@ -13,13 +13,17 @@ tags:
   - "2D Gaussian Splatting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaRa: Efficient Large-Baseline Radiance Fields
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.04699](https://arxiv.org/abs/2407.04699)  
 **代码**: [https://apchenstu.github.io/LaRa/](https://apchenstu.github.io/LaRa/)  
 **领域**: 重建与渲染  
-**关键词**: 大基线重建, 前馈辐射场, 高斯体素, 分组注意力, 2D Gaussian Splatting
+**关键词**: 大基线重建, 前馈辐射场, 高斯体素, 分组注意力, 2D Gaussian Splatting  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/](https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)  
 
 ## 一句话总结
 

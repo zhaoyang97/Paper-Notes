@@ -12,12 +12,16 @@ tags:
   - "词元级注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11042](https://arxiv.org/abs/2612.11042)  
 **领域**: LLM效率  
-**关键词**: 微调数据选择、上下文学习、教师强制、词元级注意力
+**关键词**: 微调数据选择、上下文学习、教师强制、词元级注意力  
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/](https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/)  
 
 ## 一句话总结
 

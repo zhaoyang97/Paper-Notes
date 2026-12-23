@@ -13,13 +13,17 @@ tags:
   - "大语言模型后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.03962](https://arxiv.org/abs/2606.03962)  
 **OpenReview**: [https://openreview.net/forum?id=HxeuXB34hg](https://openreview.net/forum?id=HxeuXB34hg)  
 **领域**: 强化学习  
-**关键词**: 奖励不确定性, 行为多样性, 策略梯度, 动作集合优化, 大语言模型后训练
+**关键词**: 奖励不确定性, 行为多样性, 策略梯度, 动作集合优化, 大语言模型后训练  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/using_reward_uncertainty_to_induce_diverse_behaviour_in_reinforcement_learning/)  
 
 ## 一句话总结
 本文将强化学习中的行为多样性重构为对奖励函数不确定性的理性响应，提出在奖励函数分布上优化非线性动作集合目标的 ROSA 框架，在无需牺牲期望奖励的前提下自然导出可控的随机最优策略，并在多偏好冲突、多正确解及噪声评判器的大语言模型推理后训练中显著优于标准策略梯度与多样性奖励方法。

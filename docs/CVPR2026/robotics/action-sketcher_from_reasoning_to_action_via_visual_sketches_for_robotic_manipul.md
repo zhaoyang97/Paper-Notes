@@ -13,13 +13,17 @@ tags:
   - "思考-行动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/action-sketcher_from_reasoning_to_action_via_visual_sketches_for_robotic_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/action-sketcher_from_reasoning_to_action_via_visual_sketches_for_robotic_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-Sketcher: From Reasoning to Action via Visual Sketches for Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Action-Sketcher_From_Reasoning_to_Action_via_Visual_Sketches_for_Robotic_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://action-sketcher.github.io)（代码状态待确认）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、视觉草图、长程操作、人在回路、思考-行动
+**关键词**: VLA、视觉草图、长程操作、人在回路、思考-行动  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/action-sketcher_from_reasoning_to_action_via_visual_sketches_for_robotic_manipul/](https://papernotes.org/CVPR2026/robotics/action-sketcher_from_reasoning_to_action_via_visual_sketches_for_robotic_manipul/)  
 
 ## 一句话总结
 本文提出 Action-Sketcher：让 VLA 模型在"看-想-画-做"（See-Think-Sketch-Act）循环里，先把空间意图画成一张由点、框、箭头组成的**视觉草图**（Visual Sketch）作为人可读、可改的中间表示，再据此生成动作；在长程、杂乱、指代模糊的真实操作任务上显著超过 π0.5、OpenVLA-OFT 等强基线，且草图允许人在回路里直接修改来进一步把成功率拉高。

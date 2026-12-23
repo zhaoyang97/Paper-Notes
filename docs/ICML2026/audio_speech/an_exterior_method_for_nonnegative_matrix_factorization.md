@@ -13,6 +13,9 @@ tags:
   - "HALS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Exterior Method for Nonnegative Matrix Factorization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/roychowdhuryresearch/eNMF  
 **领域**: 优化  
 **关键词**: 非负矩阵分解、外点方法、ADMM、正交旋转、HALS  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/](https://papernotes.org/ICML2026/audio_speech/an_exterior_method_for_nonnegative_matrix_factorization/)  
 
 ## 一句话总结
 这篇论文提出 eNMF，把 NMF 从“始终待在非负正交锥内部优化”改成“先从无约束 SVD 最优解的旋转等价类外部逼近非负锥，再可行化并下降”，在合成、文本、音频、图像和推荐数据上比 9 类 NMF baseline 更快达到更低重构误差。

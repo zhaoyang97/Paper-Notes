@@ -13,13 +13,17 @@ tags:
   - "跨物种重定向"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCapAnything: Unified 3D Motion Capture for Arbitrary Skeletons from Monocular Videos
 
 **会议**: CVPR2026  
 **arXiv**: [2512.10881](https://arxiv.org/abs/2512.10881)  
 **代码**: https://animotionlab.github.io/MoCapAnything/ (项目页)  
 **领域**: 人体理解  
-**关键词**: 类别无关动捕, 任意骨架, 单目视频, 逆向运动学, 跨物种重定向
+**关键词**: 类别无关动捕, 任意骨架, 单目视频, 逆向运动学, 跨物种重定向  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/](https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/)  
 
 ## 一句话总结
 给定一段单目视频和一个带骨架的任意 3D 资产（人/动物/机器人/玩具）作为 prompt，MoCapAnything 先预测逐关节的 3D 轨迹、再用约束感知的逆向运动学（IK）解出该资产自身骨架的旋转动画（如 BVH），从而在异构骨架间做到统一的动捕与跨物种重定向，在 Truebones Zoo 上把 unseen 物种的 MPJPE 从 7.42cm 压到 1.76cm。

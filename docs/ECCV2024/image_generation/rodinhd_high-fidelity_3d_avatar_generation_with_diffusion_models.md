@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RodinHD: High-Fidelity 3D Avatar Generation with Diffusion Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.06938](https://arxiv.org/abs/2407.06938)  
 **代码**: 有 (项目页面)  
 **领域**: Image Generation  
-**关键词**: 3D头像生成, 高保真, 扩散模型, triplane, 灾难性遗忘
+**关键词**: 3D头像生成, 高保真, 扩散模型, triplane, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)  
 
 ## 一句话总结
 

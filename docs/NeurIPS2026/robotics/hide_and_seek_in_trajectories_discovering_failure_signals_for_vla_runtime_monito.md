@@ -13,13 +13,17 @@ tags:
   - "共形预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30834](https://arxiv.org/abs/2605.30834)  
 **代码**: [https://github.com/wisc-sharonli-lab/hide-and-seek](https://github.com/wisc-sharonli-lab/hide-and-seek)  
 **领域**: 机器人  
-**关键词**: 视觉语言动作模型 (VLA), 运行时故障监测, 弱监督学习, 对比学习, 共形预测
+**关键词**: 视觉语言动作模型 (VLA), 运行时故障监测, 弱监督学习, 对比学习, 共形预测  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/](https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/)  
 
 ## 一句话总结
 Hide-and-Seek 将视觉语言动作模型（VLA）的运行时故障检测形式化为粗粒度弱监督学习问题，仅凭轨迹级成功/失败标签，联合跨轨迹极值对比与轨迹内时序突变对比目标自适应搜寻潜在故障信号，并结合泛函共形预测实现高准确率、低延迟的实时安全监控与策略引导。

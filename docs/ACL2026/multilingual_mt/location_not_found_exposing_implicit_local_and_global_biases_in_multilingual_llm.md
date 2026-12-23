@@ -13,13 +13,17 @@ tags:
   - "隐式偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19292](https://arxiv.org/abs/2604.19292)  
 **代码**: [https://github.com/google-research-datasets/locqa/](https://github.com/google-research-datasets/locqa/)  
 **领域**: 多语言 / 偏差分析  
-**关键词**: 多语言LLM, 地域偏差, 美国中心主义, 文化本地化, 隐式偏差
+**关键词**: 多语言LLM, 地域偏差, 美国中心主义, 文化本地化, 隐式偏差  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/](https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/)  
 
 ## 一句话总结
 

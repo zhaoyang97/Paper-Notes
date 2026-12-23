@@ -14,6 +14,9 @@ tags:
   - "CFG debiasing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CREPE: Controlling Diffusion with Replica Exchange
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 有（GitHub）  
 **领域**: 扩散模型 / 推理时控制  
 **关键词**: replica exchange, parallel tempering, inference-time control, SMC alternative, reward tilting, CFG debiasing  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/](https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/)  
 
 ## 一句话总结
 提出 CREPE，一种基于 Replica Exchange（并行回火/Parallel Tempering）的扩散模型推理时控制方法，作为 SMC 的计算对偶——在去噪步维度上并行、在样本维度上串行生成，具有高样本多样性、可在线精炼、支持温度退火/奖励倾斜/模型组合/CFG 去偏等多种任务。

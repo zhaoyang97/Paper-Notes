@@ -13,6 +13,9 @@ tags:
   - "超人表现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Language Models Discover Scaling Laws?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（论文提供 Website / HuggingFace / GitHub 链接）  
 **领域**: LLM Agent / 自动科学发现  
 **关键词**: 缩放律发现, 进化式智能体, 符号回归, AI Scientist, 超人表现  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/](https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/)  
 
 ## 一句话总结
 本文提出 **SLDAgent**——一个协同进化「公式生成器 + 参数优化器」的进化式智能体，并配套首个缩放律发现基准 **SLDBench**，首次证明 LLM 智能体能自动发现出在全部 8 个任务上外推精度都超过人类专家手工推导的缩放律。

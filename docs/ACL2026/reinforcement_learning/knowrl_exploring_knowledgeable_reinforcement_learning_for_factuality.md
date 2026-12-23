@@ -13,13 +13,17 @@ tags:
   - "refusal 激励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowRL: Exploring Knowledgeable Reinforcement Learning for Factuality
 
 **会议**: ACL 2026  
 **arXiv**: [2506.19807](https://arxiv.org/abs/2506.19807)  
 **代码**: https://github.com/zjunlp/KnowRL  
 **领域**: 强化学习 / 慢思考 LLM / 事实性 / 幻觉缓解  
-**关键词**: 过程级奖励、原子事实校验、GRPO、知识边界、refusal 激励
+**关键词**: 过程级奖励、原子事实校验、GRPO、知识边界、refusal 激励  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/](https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/)  
 
 ## 一句话总结
 KnowRL 把"原子事实校验"作为过程级奖励直接塞进 GRPO 训练循环，对慢思考模型的 CoT 每一步进行事实判定，同时用"拒答给正奖励"教模型识别自己的知识边界，在 SimpleQA Incorrect Rate 上直降 20.3% 的同时不损失（甚至略升）GPQA / AIME 等推理能力，并展现出英文知识 → 中文 QA 的跨语言迁移。

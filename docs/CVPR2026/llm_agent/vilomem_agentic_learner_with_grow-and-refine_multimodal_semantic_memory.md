@@ -13,13 +13,17 @@ tags:
   - "终身学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViLoMem: Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_ViLoMem_Agentic_Learner_with_Grow-and-Refine_Multimodal_Semantic_Memory_CVPR_2026_paper.html)  
 **代码**: 项目页 https://weihao-bo.github.io/ViLoMeo-page/ （未明确开源仓库）  
 **领域**: Agent / 多模态记忆  
-**关键词**: 多模态记忆、Agent 自我改进、视觉感知错误、grow-and-refine、终身学习
+**关键词**: 多模态记忆、Agent 自我改进、视觉感知错误、grow-and-refine、终身学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/](https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/)  
 
 ## 一句话总结
 ViLoMem 给多模态大模型外挂一套「视觉流 + 逻辑流」双通道语义记忆，让 agent 在解题失败后把感知错误和推理错误**分开归因、分开存储、分开检索**，用 grow-and-refine 的增量更新避免遗忘，在六个多模态推理 benchmark 上稳定提升 pass@1 并显著减少重复犯错。

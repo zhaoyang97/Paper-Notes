@@ -13,13 +13,17 @@ tags:
   - "场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13108](https://arxiv.org/abs/2603.13108)  
 **代码**: PanoMMOcc (待开源)  
 **领域**: 自动驾驶  
-**关键词**: occupancy prediction, panoramic perception, multimodal fusion, quadruped robot, 3D scene understanding
+**关键词**: occupancy prediction, panoramic perception, multimodal fusion, quadruped robot, 3D scene understanding  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/](https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/)  
 
 ## 一句话总结
 首个面向四足机器人的全景多模态语义占用预测框架 VoxelHound，提出 PanoMMOcc 数据集（全景 RGB + 热成像 + 偏振 + LiDAR），通过垂直抖动补偿（VJC）和多模态信息提示融合（MIPF）模块达到 23.34% mIoU。

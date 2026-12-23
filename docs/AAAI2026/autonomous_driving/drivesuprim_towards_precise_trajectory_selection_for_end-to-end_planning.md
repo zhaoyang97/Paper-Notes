@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveSuprim: Towards Precise Trajectory Selection for End-to-End Planning
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.06659](https://arxiv.org/abs/2506.06659)  
 **代码**: [有](https://github.com/William-Yao-2000/DriveSuprim)  
 **领域**: 自动驾驶  
-**关键词**: 端到端规划, 轨迹选择, 粗到精, 数据增强, 自蒸馏
+**关键词**: 端到端规划, 轨迹选择, 粗到精, 数据增强, 自蒸馏  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/](https://papernotes.org/AAAI2026/autonomous_driving/drivesuprim_towards_precise_trajectory_selection_for_end-to-end_planning/)  
 
 ## 一句话总结
 

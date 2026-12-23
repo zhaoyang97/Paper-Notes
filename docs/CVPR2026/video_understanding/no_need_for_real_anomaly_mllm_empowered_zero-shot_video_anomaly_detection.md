@@ -13,13 +13,17 @@ tags:
   - "token压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Need For Real Anomaly: MLLM Empowered Zero-Shot Video Anomaly Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19248](https://arxiv.org/abs/2602.19248)  
 **代码**: [https://github.com/VitaminCreed/LAVIDA](https://github.com/VitaminCreed/LAVIDA)  
 **领域**:视频理解  
-**关键词**: 视频异常检测, 零样本, MLLM, 伪异常, token压缩
+**关键词**: 视频异常检测, 零样本, MLLM, 伪异常, token压缩  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/](https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/)  
 
 ## 一句话总结
 提出端到端零样本视频异常检测框架 LAVIDA，通过异常暴露采样器将语义分割数据集转化为伪异常进行训练，结合 MLLM 提取深层异常语义特征和反注意力 token 压缩处理时空稀疏性，无需任何真实 VAD 数据即实现帧级/像素级 SOTA。

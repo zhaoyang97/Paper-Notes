@@ -14,13 +14,17 @@ tags:
   - "竞争比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Alibaba Dataset and Benchmark for Learning-Augmented Scheduling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QBvxXzHdZx](https://openreview.net/forum?id=QBvxXzHdZx)  
 **代码**: https://github.com/zhiyunjiang0810/non-clairvoyant-with-predictions  
 **领域**: 数据集与基准 / 学习增强调度 / 算法与预测  
-**关键词**: 学习增强调度, 非透视调度, 阿里 PAI trace, 作业时长预测, 竞争比
+**关键词**: 学习增强调度, 非透视调度, 阿里 PAI trace, 作业时长预测, 竞争比  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/](https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/)  
 
 ## 一句话总结
 本文把阿里 PAI-2020 GPU 集群 trace 清洗、特征工程成一个 73 万作业、带真实作业时长标签的「非透视调度（non-clairvoyant scheduling）」数据集 ATLAS，并配套一个端到端基准 LASched——既评测「用提交时特征预测作业时长」的预测任务，又评测「把预测喂给调度器、在总完成时间/最大伸展/makespan 三个目标上做学习增强调度」的调度任务，让一直只能在合成数据上跑的「算法+预测」理论第一次能在真实负载上被公平复现和对比。

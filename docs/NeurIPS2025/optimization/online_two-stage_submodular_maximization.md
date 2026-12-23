@@ -13,13 +13,17 @@ tags:
   - "matroid constraints"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Two-Stage Submodular Maximization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19480](https://arxiv.org/abs/2510.19480)  
 **代码**: [GitHub](https://github.com/jasonNikolaou/online-two-stage-sub-max)  
 **领域**: 优化 / 子模函数 / 在线学习  
-**关键词**: submodular maximization, online learning, two-stage optimization, regret minimization, matroid constraints
+**关键词**: submodular maximization, online learning, two-stage optimization, regret minimization, matroid constraints  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/](https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/)  
 
 ## 一句话总结
 首次提出在线两阶段子模最大化（O2SSM）问题，针对加权阈值势函数（WTP）设计了 RAOCO 算法，通过分数松弛+随机管道舍入实现多项式时间运行下的次线性 $(1-1/e)^2$-regret 保证，同时改进了离线问题的近似比。

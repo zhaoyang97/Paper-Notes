@@ -13,13 +13,17 @@ tags:
   - "功能注释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFP-Gen: Combinatorial Functional Protein Generation via Diffusion Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22869](https://arxiv.org/abs/2505.22869)  
 **代码**: 无  
 **领域**: 医学图像/蛋白质设计  
-**关键词**: 蛋白质设计, 扩散语言模型, 多功能约束, 组合条件生成, 功能注释
+**关键词**: 蛋白质设计, 扩散语言模型, 多功能约束, 组合条件生成, 功能注释  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/](https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/)  
 
 ## 一句话总结
 提出 CFP-Gen——一种大规模扩散语言模型，通过注释引导特征调制（AGFM）和残基级控制编码（RCFE）实现多模态功能约束（功能注释 + 序列基序 + 3D 结构）的组合蛋白质生成，F1 分数比 ESM3 提升 30%。

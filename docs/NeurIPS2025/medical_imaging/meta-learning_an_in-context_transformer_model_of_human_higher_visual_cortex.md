@@ -13,13 +13,17 @@ tags:
   - "超网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Learning an In-Context Transformer Model of Human Higher Visual Cortex
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15813](https://arxiv.org/abs/2505.15813)  
 **代码**: [GitHub](https://github.com/leomqyu/BraInCoRL)  
 **领域**: 3D视觉  
-**关键词**: fMRI编码模型, 元学习, 上下文学习, 高级视觉皮层, 超网络
+**关键词**: fMRI编码模型, 元学习, 上下文学习, 高级视觉皮层, 超网络  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/](https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/)  
 
 ## 一句话总结
 

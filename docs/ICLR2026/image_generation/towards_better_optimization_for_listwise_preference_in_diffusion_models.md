@@ -13,12 +13,16 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Optimization for Listwise Preference in Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ippWaS9PG9](https://openreview.net/forum?id=ippWaS9PG9)  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: 扩散模型对齐, 列表偏好优化, Plackett-Luce, Direct Preference Optimization, 文生图
+**关键词**: 扩散模型对齐, 列表偏好优化, Plackett-Luce, Direct Preference Optimization, 文生图  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Diffusion-LPO，把扩散模型的 DPO 偏好对齐从"成对比较"推广到"整条排序列表"——用 Plackett-Luce 模型导出一个让每张图都优于所有比它低排名图的列表式目标，在文生图、图像编辑、个性化对齐三类任务上一致超过成对 Diffusion-DPO（SD1.5 上 PickScore 胜率提升超 12%）。

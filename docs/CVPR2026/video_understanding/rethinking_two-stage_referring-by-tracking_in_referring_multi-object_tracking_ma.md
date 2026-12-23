@@ -13,13 +13,17 @@ tags:
   - "语言条件增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexHook: Rethinking Two-Stage Referring-by-Tracking in RMOT
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.07516](https://arxiv.org/abs/2503.07516)  
 **代码**: [GitHub](https://github.com/buptLwz/FlexHook)  
 **领域**: 视频理解  
-**关键词**: 指代多目标跟踪, 两阶段RBT, 采样式特征构建, 成对对应解码, 语言条件增强
+**关键词**: 指代多目标跟踪, 两阶段RBT, 采样式特征构建, 成对对应解码, 语言条件增强  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/](https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/)  
 
 ## 一句话总结
 提出 FlexHook，一种新颖的两阶段 Referring-by-Tracking 框架，通过基于采样的 Conditioning Hook（C-Hook）重新定义特征构建，并用 Pairwise Correspondence Decoder（PCD）替换 CLIP 余弦相似度匹配，首次使两阶段方法全面超越当前 SOTA 的一阶段方法。

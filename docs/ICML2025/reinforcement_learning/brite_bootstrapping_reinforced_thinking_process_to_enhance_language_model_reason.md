@@ -12,13 +12,17 @@ tags:
   - "过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRITE: Bootstrapping Reinforced Thinking Process to Enhance Language Model Reasoning
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18858](https://arxiv.org/abs/2501.18858)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: LLM推理, 强化学习, 思维过程, 自举, 过程奖励
+**关键词**: LLM推理, 强化学习, 思维过程, 自举, 过程奖励  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/](https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/)  
 
 ## 一句话总结
 提出 BRITE——通过自举（bootstrapping）方式迭代收集和强化 LLM 的中间思维过程，结合过程级奖励模型和 PPO 训练，持续提升 LLM 在数学推理等任务上的表现。

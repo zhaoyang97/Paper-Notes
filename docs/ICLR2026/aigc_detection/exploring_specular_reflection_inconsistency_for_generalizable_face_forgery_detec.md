@@ -13,13 +13,17 @@ tags:
   - "跨注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Specular Reflection Inconsistency for Generalizable Face Forgery Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KwXkLYmZvR](https://openreview.net/forum?id=KwXkLYmZvR)  
 **代码**: 无  
 **领域**: AIGC检测 / 人脸伪造检测  
-**关键词**: deepfake检测, 镜面反射, Phong光照模型, Retinex纹理, 跨注意力
+**关键词**: deepfake检测, 镜面反射, Phong光照模型, Retinex纹理, 跨注意力  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/](https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/)  
 
 ## 一句话总结
 这篇论文从人脸成像的物理原理出发，指出 Phong 光照模型里的「镜面反射」分量参数最多、非线性最强、最难被伪造方法复刻，于是用 Retinex 纹理估计精确分离出镜面反射，再用两阶段跨注意力网络 SRI-Net 建模「镜面反射↔纹理↔直射光」三者之间的不一致，在传统 deepfake 和扩散生成 deepfake 上都拿到 SOTA。

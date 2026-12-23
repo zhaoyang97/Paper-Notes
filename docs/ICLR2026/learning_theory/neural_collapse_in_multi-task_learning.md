@@ -14,6 +14,9 @@ tags:
   - "Feature Sharing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse in Multi-Task Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning_theory  
 **关键词**: Neural Collapse, Multi-Task Learning, Simplex ETF, Unconstrained Feature Model, Inductive Bias, Feature Sharing  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/](https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/)  
 
 ## 一句话总结
 本文首次把"神经坍缩"(Neural Collapse) 理论从单任务推广到多任务学习，刻画了单源/多源两种多任务设置下任务专属分类器与特征在训练末期的几何结构（任务专属 Simplex ETF、跨任务正交、共享特征=各任务专属特征之和），并用无约束特征模型给出了全局最优解的严格证明，进而揭示了"任务相关性会重塑分类器几何、促进特征对齐"这一多任务学习的归纳偏置。

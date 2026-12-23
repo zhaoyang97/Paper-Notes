@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriSim: Tri-Dimensional Similarity Modeling with Extreme Value Theory for False-Negative Mitigation in Remote Sensing Image-Text Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_TriSim_Tri-Dimensional_Similarity_Modeling_with_Extreme_Value_Theory_for_False-Negative_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 遥感图文检索 / 跨模态检索  
-**关键词**: 遥感图文检索, 假阴样本, 极值理论, 三维相似度空间, 对比学习
+**关键词**: 遥感图文检索, 假阴样本, 极值理论, 三维相似度空间, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/](https://papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/)  
 
 ## 一句话总结
 针对遥感图文检索里"靠单一跨模态相似度阈值判假阴样本太脆弱"的问题，TriSim 把每对样本映射到 ⟨图-文, 图-图, 文-文⟩ 三维相似度空间，用马氏距离 + 极值理论（EVT）两条互补的尾部检测策略找出真正的假阴样本，再配一个 intra-modal 显著性引导的增益矩阵细化判别区域，在 RSICD / RSITMD 上 mR 分别超过最强基线 1.51% / 2.25%。

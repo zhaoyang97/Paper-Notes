@@ -13,13 +13,17 @@ tags:
   - "单步扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Super-Resolution
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.16024](https://arxiv.org/abs/2511.16024)  
 **代码**: 无  
 **领域**: 图像生成 / 图像超分辨率  
-**关键词**: 图像超分辨率, 混合专家, LoRA, 退化感知, 单步扩散
+**关键词**: 图像超分辨率, 混合专家, LoRA, 退化感知, 单步扩散  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/](https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/)  
 
 ## 一句话总结
 

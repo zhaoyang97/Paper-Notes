@@ -13,6 +13,9 @@ tags:
   - "分子设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoGrape: Bayesian optimization over graphs with shortest-path encoded
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 贝叶斯优化、图优化、最短路图核、混合整数规划、分子设计  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/](https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/)  
 
 ## 一句话总结
 BoGrape 把"在图结构本身上做贝叶斯优化"这件难事，转化成一个混合整数规划（MIP）问题：用决策变量精确刻画未知图的最短路结构，再把最短路图核与高斯过程后验编码进 MIP，从而对采集函数做**全局**优化、并能塞进分子可行性等任务约束，在合成基准和 QM7/QM9 分子设计上都打过现有图 BO 方法。

@@ -13,13 +13,17 @@ tags:
   - "多阶段链式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DASH: A Meta-Attack Framework for Synthesizing Effective and Stealthy Adversarial Examples
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.13309](https://arxiv.org/abs/2508.13309)  
 **代码**: https://github.com/siege-research/DASH (有)  
 **领域**: 安全  
-**关键词**: 对抗攻击, 感知对齐, 可微元攻击, 软注意力组合, 多阶段链式
+**关键词**: 对抗攻击, 感知对齐, 可微元攻击, 软注意力组合, 多阶段链式  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/](https://papernotes.org/CVPR2026/llm_safety/dash_a_meta-attack_framework_for_synthesizing_effective_and_stealthy_adversarial/)  
 
 ## 一句话总结
 DASH 把一堆现成的 $\ell_p$ 范数攻击（PGD、CW、各种 FGSM 变体等）当作零件，用一组可学习的 softmax 权重把它们的对抗样本"软组合"起来，并多阶段链式精化，靠一个同时优化攻击成功率和 SSIM 感知相似度的元损失端到端学权重——在对抗训练过的鲁棒模型上既把攻击成功率拉到接近 100%，又比专门的感知对齐攻击（如 AdvAD）更隐蔽。

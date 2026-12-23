@@ -12,13 +12,17 @@ tags:
   - "visual foundation models"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.12884](https://arxiv.org/abs/2403.12884)  
 **代码**: [https://github.com/ControlNet/HYDRA](https://github.com/ControlNet/HYDRA)  
 **领域**: LLM Agent  
-**关键词**: compositional visual reasoning, reinforcement-learning, LLM agent, dynamic planning, visual foundation models
+**关键词**: compositional visual reasoning, reinforcement-learning, LLM agent, dynamic planning, visual foundation models  
+**网页版**: [https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)  
 
 ## 一句话总结
 （注：基于摘要的简要笔记）提出 HYDRA，一种多阶段动态组合式视觉推理框架，通过规划器（Planner）、强化学习认知控制器（RL Agent）和推理器（Reasoner）三模块协作，实现可靠且渐进式的视觉推理，在 RefCOCO/RefCOCO+、OK-VQA、GQA 等多个数据集上取得 SOTA。

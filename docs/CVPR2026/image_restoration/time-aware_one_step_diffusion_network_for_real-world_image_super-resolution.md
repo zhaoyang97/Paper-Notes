@@ -13,13 +13,17 @@ tags:
   - "保真度-真实感权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Aware One Step Diffusion Network for Real-World Image Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/zty557/TADSR  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: 真实世界超分, 单步扩散, 变分分数蒸馏, 时间步感知, 保真度-真实感权衡
+**关键词**: 真实世界超分, 单步扩散, 变分分数蒸馏, 时间步感知, 保真度-真实感权衡  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/)  
 
 ## 一句话总结
 TADSR 指出现有单步扩散超分都把 student 的 timestep 写死在 999，白白浪费了 SD 在不同时间步上各异的生成先验；它给 VAE encoder 加时间嵌入、让同一张图随 timestep 编出不同 latent，再用一个映射把 student 和 teacher 的 timestep 绑起来，从而单步就能拿到一致的生成引导，并且只靠调一个 $t_s$ 就能在保真度和真实感之间无级滑动，多个真实/合成数据集上无参考指标全面 SOTA。

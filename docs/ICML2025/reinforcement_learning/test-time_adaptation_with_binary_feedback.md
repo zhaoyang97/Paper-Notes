@@ -12,13 +12,17 @@ tags:
   - "在线学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation with Binary Feedback
 
 **会议**: ICML 2025  
 **arXiv**: [2505.18514](https://arxiv.org/abs/2505.18514)  
 **代码**: [GitHub](https://github.com/taeckyung/BiTTA)  
 **领域**: 机器学习 / 测试时自适应  
-**关键词**: 测试时自适应, 二元反馈, 强化学习, 领域偏移, 在线学习
+**关键词**: 测试时自适应, 二元反馈, 强化学习, 领域偏移, 在线学习  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/](https://papernotes.org/ICML2025/reinforcement_learning/test-time_adaptation_with_binary_feedback/)  
 
 ## 一句话总结
 

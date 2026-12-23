@@ -14,6 +14,9 @@ tags:
   - "长程交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://vlm-rmd.github.io/](https://vlm-rmd.github.io/)  
 **领域**: 人体理解 / 物理仿真人物动作合成 (Physics-based HOI)  
 **关键词**: 人物-物体交互, VLM 引导, 相对运动动力学, 自动奖励设计, 强化学习, 长程交互  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/](https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/)  
 
 ## 一句话总结
 用 VLM 把高层指令翻译成一种「相对运动动力学 (RMD)」的人-物部件级二部图，自动构造强化学习的目标状态和奖励函数，让物理仿真角色无需动捕数据、无需手工调奖励就能完成对静态/动态/铰接物体的长程交互。

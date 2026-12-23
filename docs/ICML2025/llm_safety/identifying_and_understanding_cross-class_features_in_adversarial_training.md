@@ -13,13 +13,17 @@ tags:
   - "特征归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Understanding Cross-Class Features in Adversarial Training
 
 **会议**: ICML2025  
 **arXiv**: [2506.05032](https://arxiv.org/abs/2506.05032)  
 **代码**: [PKU-ML/Cross-Class-Features-AT](https://github.com/PKU-ML/Cross-Class-Features-AT)  
 **领域**: 安全  
-**关键词**: 对抗训练, 跨类特征, 鲁棒过拟合, 知识蒸馏, 特征归因
+**关键词**: 对抗训练, 跨类特征, 鲁棒过拟合, 知识蒸馏, 特征归因  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/](https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/)  
 
 ## 一句话总结
 

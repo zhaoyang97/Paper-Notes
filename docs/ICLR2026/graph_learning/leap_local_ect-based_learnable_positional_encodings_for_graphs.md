@@ -13,6 +13,9 @@ tags:
   - "可微拓扑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAP: Local ECT-Based Learnable Positional Encodings for Graphs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 几何拓扑表示学习  
 **关键词**: 位置编码, Euler Characteristic Transform, 拓扑数据分析, 图神经网络, 可微拓扑  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/](https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/)  
 
 ## 一句话总结
 LEAP 把"局部欧拉示性变换"（ℓ-ECT）做成一个端到端可训练的局部结构位置编码：对每个节点的 m-hop 邻域算一张可微 ECT 矩阵，再用可学习投影压成低维向量插进 GNN，从而同时编码几何与拓扑信息，且复杂度与一步消息传递同阶。

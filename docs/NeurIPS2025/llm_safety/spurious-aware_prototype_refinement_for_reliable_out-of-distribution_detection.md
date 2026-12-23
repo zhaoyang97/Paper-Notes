@@ -13,13 +13,17 @@ tags:
   - "K-means"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPROD: Spurious-Aware Prototype Refinement for Reliable Out-of-Distribution Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23881](https://arxiv.org/abs/2506.23881)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 虚假相关, 原型精炼, 生成式评分, 分布外检测, K-means
+**关键词**: 虚假相关, 原型精炼, 生成式评分, 分布外检测, K-means  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/](https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/)  
 
 ## 一句话总结
 SPROD 是一种后置（post-hoc）OOD 检测方法，专门应对训练数据中的虚假相关——通过将每个类别的原型细分为"正确分类"和"误分类"子组（后者共享虚假特征），配合 K-means 式精炼和距离式（生成式）评分，在 5 个虚假相关 OOD 基准上平均 AUROC 85.1%（+4.8% vs 次优 KNN），FPR@95 49.0%（-9.3% vs 次优）。

@@ -13,13 +13,17 @@ tags:
   - "图像视频统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneThinker: All-in-one Reasoning Model for Image and Video
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.03043](https://arxiv.org/abs/2512.03043)  
 **代码**: https://github.com/tulerfeng/OneThinker (有)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理通才, 强化学习, GRPO, 多任务奖励归一化, 图像视频统一
+**关键词**: 多模态推理通才, 强化学习, GRPO, 多任务奖励归一化, 图像视频统一  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/](https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/)  
 
 ## 一句话总结
 用一个 8B 模型同时把图像和视频上的 10 类基础视觉任务（问答、描述、时空 grounding、跟踪、分割）统一成「先 think 再结构化输出」的推理范式，靠新提出的 EMA-GRPO 解决多任务 RL 里不同任务奖励量纲/密度差异巨大导致的优化失衡，在 31 个 benchmark 上全面超越同规模专用模型。

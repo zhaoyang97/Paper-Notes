@@ -13,13 +13,17 @@ tags:
   - "纵深防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xcf0QcTcGS](https://openreview.net/forum?id=xcf0QcTcGS)  
 **代码**: 待确认  
 **领域**: AI 安全 / LLM 安全  
-**关键词**: 预训练数据过滤, 防篡改, 开源权重安全, 生物威胁知识, 纵深防御
+**关键词**: 预训练数据过滤, 防篡改, 开源权重安全, 生物威胁知识, 纵深防御  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/](https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/)  
 
 ## 一句话总结
 作者提出一条「黑名单 + ModernBERT 分类器」的多阶段预训练数据过滤流水线，把双用途生物威胁相关文本从语料里删掉，再从头训练 6.9B 模型，使其在高达 10,000 步、3 亿 token 的对抗微调下仍守住「无害」——比现有后训练防御强一个数量级，且不损伤通用能力。

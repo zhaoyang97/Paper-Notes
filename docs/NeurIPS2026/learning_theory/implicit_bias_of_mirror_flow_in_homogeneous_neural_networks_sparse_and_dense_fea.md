@@ -13,12 +13,16 @@ tags:
   - "特征学习 (Feature Learning)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias of Mirror Flow in Homogeneous Neural Networks: Sparse and Dense Feature Learning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19458](https://arxiv.org/abs/2605.19458)  
 **领域**: 学习理论  
-**关键词**: 镜像流 (Mirror Flow), 隐式偏置 (Implicit Bias), 齐次神经网络, 最大间隔 (Max-Margin), 特征学习 (Feature Learning)
+**关键词**: 镜像流 (Mirror Flow), 隐式偏置 (Implicit Bias), 齐次神经网络, 最大间隔 (Max-Margin), 特征学习 (Feature Learning)  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/](https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/)  
 
 ## 一句话总结
 本文通过凸对偶理论为齐次神经网络中的镜像流建立了守恒的对偶平衡方程，提出了由凸共轭势函数界定的 Q-margin，证明了方向迭代向视界函数诱导的最大间隔 KKT 点收敛，并揭示了镜像映射在特征学习中诱导稀疏与稠密表征的几何机理。

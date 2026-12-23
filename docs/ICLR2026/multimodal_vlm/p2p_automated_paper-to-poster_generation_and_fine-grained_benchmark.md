@@ -13,13 +13,17 @@ tags:
   - "指令数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2P: Automated Paper-to-Poster Generation and Fine-Grained Benchmark
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JojyT9niJL](https://openreview.net/forum?id=JojyT9niJL)  
 **代码**: https://github.com/multimodal-art-projection/P2P  
 **领域**: 多模态VLM  
-**关键词**: 学术海报生成, 多智能体, 文档理解, 细粒度评测, 指令数据集
+**关键词**: 学术海报生成, 多智能体, 文档理解, 细粒度评测, 指令数据集  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/](https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/)  
 
 ## 一句话总结
 P2P 把论文到学术海报的生成拆成图表理解、内容组织和 HTML 版式编排三个带自检回路的智能体，并配套提出 P2PINSTRUCT 指令数据集与 P2PEVAL 双视角基准，用客观内容保真和主观整体质量同时评估生成海报。

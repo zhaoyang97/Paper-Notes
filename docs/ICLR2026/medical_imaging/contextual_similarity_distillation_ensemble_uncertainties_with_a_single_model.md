@@ -13,13 +13,17 @@ tags:
   - "稀疏奖励探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Similarity Distillation: Ensemble Uncertainties with a Single Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=arms7s9dDK](https://openreview.net/forum?id=arms7s9dDK)  
 **代码**: https://github.com/anyboby/contextual-similarity-distillation （有，另含 VizDoom 复现仓）  
 **领域**: 强化学习 / 不确定性量化  
-**关键词**: 认识不确定性、深度集成、神经正切核、单模型估计、稀疏奖励探索
+**关键词**: 认识不确定性、深度集成、神经正切核、单模型估计、稀疏奖励探索  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/](https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/)  
 
 ## 一句话总结
 用单个模型、单次前向就估计出"无穷大随机初始化集成"的预测方差——把集成方差重新表述成一个带核相似度标签的监督回归问题，从而无需真的训练集成、也无需求逆 Gram 矩阵，就能给出和深度集成相当甚至更好的不确定性，并在 OOD 检测和稀疏奖励 RL 探索上验证。

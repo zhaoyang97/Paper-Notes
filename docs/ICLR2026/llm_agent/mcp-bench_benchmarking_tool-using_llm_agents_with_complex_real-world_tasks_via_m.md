@@ -14,6 +14,9 @@ tags:
   - "任务合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Accenture/mcp-bench](https://github.com/Accenture/mcp-bench)  
 **领域**: LLM Agent / Tool Use / Benchmark  
 **关键词**: MCP, 工具调用智能体, 多跳规划, 跨服务编排, LLM-as-a-Judge, 任务合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/](https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/)  
 
 ## 一句话总结
 MCP-Bench 把智能体接到 28 个真实生产级 MCP 服务（共 250 个工具、覆盖金融/科研/旅行等 11 个领域），用自动合成的「模糊指令、多目标、跨域」复杂任务，加上「规则检查 + LLM 评委」两层评估，系统性地暴露了 20 个主流 LLM 在长程规划与依赖推理上的真实短板。

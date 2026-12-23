@@ -13,13 +13,17 @@ tags:
   - "内生混淆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Cost of Learning Under Multiple Change Points
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11406](https://arxiv.org/abs/2602.11406)  
 **代码**: 待确认  
 **领域**: 时间序列 / 在线学习理论  
-**关键词**: 在线学习, 变点检测, 动态遗憾, 非平稳环境, 内生混淆
+**关键词**: 在线学习, 变点检测, 动态遗憾, 非平稳环境, 内生混淆  
+**网页版**: [https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/](https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/)  
 
 ## 一句话总结
 本文提出 Anytime Tracking CUSUM (ATC) 算法，通过时变自适应阈值 + 选择性检测原理，在**无任何可检测性假设**（最小间距 / 最小跳幅）下达到近似最小最优的动态遗憾 $O(\sigma^2 (S+1) \log T)$；并首次形式化量化了多变点场景中"漏检带来的内生混淆"的对数级退化界。

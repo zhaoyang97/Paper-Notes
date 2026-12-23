@@ -13,13 +13,17 @@ tags:
   - "多维分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalluAudio: A Comprehensive Benchmark for Hallucination Detection in Large Audio-Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19300](https://arxiv.org/abs/2604.19300)  
 **代码**: [https://github.com/Feiyuzhao25/halluaudio](https://github.com/Feiyuzhao25/halluaudio)  
 **领域**: 幻觉检测  
-**关键词**: 音频幻觉, 大型音频语言模型, 基准评测, 对抗性提示, 多维分析
+**关键词**: 音频幻觉, 大型音频语言模型, 基准评测, 对抗性提示, 多维分析  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/](https://papernotes.org/ACL2026/hallucination/halluaudio_a_comprehensive_benchmark_for_hallucination_detection_in_large_audio-/)  
 
 ## 一句话总结
 

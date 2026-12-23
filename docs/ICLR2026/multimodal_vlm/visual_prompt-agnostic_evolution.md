@@ -14,6 +14,9 @@ tags:
   - "Lyapunov稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Prompt-Agnostic Evolution
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [reeive/PAE](https://github.com/reeive/PAE)  
 **领域**: 多模态VLM  
 **关键词**: Visual Prompt Tuning, Vision Transformer, 参数高效微调, Koopman算子, 频域初始化, Lyapunov稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/)  
 
 ## 一句话总结
 提出 Prompt-Agnostic Evolution (PAE)，通过频域感知的任务初始化 (MPA) 和 Koopman-Lyapunov 动力系统 (KLD) 跨层关联 prompt，加速 VPT 收敛（平均 1.41× 加速）并在 25 个数据集上提升 1–3% 精度，且对各类 VPT 变体即插即用、无推理开销。

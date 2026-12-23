@@ -13,13 +13,17 @@ tags:
   - "图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegGen: Supercharging Segmentation Models with Text2Mask and Mask2Img Synthesis
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.03355](https://arxiv.org/abs/2311.03355)  
 **代码**: 未明确提及  
 **领域**: 语义分割 / 数据生成  
-**关键词**: data generation, Text2Mask, Mask2Img, diffusion model, segmentation
+**关键词**: data generation, Text2Mask, Mask2Img, diffusion model, segmentation  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)  
 
 ## 一句话总结
 提出 SegGen 数据生成框架，反转传统"先生图再标注"的流程为"先从文本生成分割掩码，再从掩码生成图像"，打破分割数据合成的"鸡生蛋"瓶颈，在 ADE20K 上将 Mask2Former R50 的 mIoU 从 47.2 提升至 49.9（+2.7）。

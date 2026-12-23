@@ -13,13 +13,17 @@ tags:
   - "高斯DP松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Secret-Protected Evolution for Differentially Private Synthetic Text Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1vacZJxi56](https://openreview.net/forum?id=1vacZJxi56)  
 **代码**: 无  
 **领域**: LLM安全 / 差分隐私 / 合成数据生成  
-**关键词**: 差分隐私, 合成文本, 秘密保护, Private Evolution, 高斯DP松弛
+**关键词**: 差分隐私, 合成文本, 秘密保护, Private Evolution, 高斯DP松弛  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/](https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/)  
 
 ## 一句话总结
 针对差分隐私（DP）合成文本生成对"非敏感内容也一视同仁地加噪"造成的效用损失与算力浪费，本文提出 **SecPE（Secret-Protected Evolution）**，把保护目标从"成员身份"换成"预定义的秘密"，用单点松弛高斯 DP 来减小噪声，并用"秘密聚类 + 代表中心投票"把 Private Evolution 的相似度计算复杂度从 $O(MN_{\text{syn}})$ 砍到 $O(KN_{\text{syn}})$，在 OpenReview / PubMed / Yelp 上同时取得更低 FID、更高下游准确率与最高约 10000× 的投票加速。

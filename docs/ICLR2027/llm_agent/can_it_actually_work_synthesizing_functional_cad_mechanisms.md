@@ -13,6 +13,9 @@ tags:
   - "机械机构合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can It Actually Work? Synthesizing Functional CAD Mechanisms
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=zHRDZOCIpD](https://openreview.net/forum?id=zHRDZOCIpD)  
 **论文**: [https://thegenlab.ai/funcad/](https://thegenlab.ai/funcad/)  
 **领域**: LLM Agent  
-**关键词**: 功能性 CAD 设计, 物理仿真验证, LLM 智能体框架, 候选特定测试绑定, 机械机构合成
+**关键词**: 功能性 CAD 设计, 物理仿真验证, LLM 智能体框架, 候选特定测试绑定, 机械机构合成  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/](https://papernotes.org/ICLR2027/llm_agent/can_it_actually_work_synthesizing_functional_cad_mechanisms/)  
 
 ## 一句话总结
 本文提出功能性 CAD 设计任务、涵盖 46 类机械机构的基准 FunCADBench，以及通过候选特定物理测试绑定与诊断反馈闭环驱动设计修订的智能体框架 FunCAD-Harness，显著提升前沿 LLM 在完整物理功能验证下的整任务通过率（例如 GPT-6 Astra 从仅用仿真工具的 8/46 提升至 22/46，Grok 4.6 从 10/46 提升至 19/46，多轮带历史记录进一步达到 36/46）。

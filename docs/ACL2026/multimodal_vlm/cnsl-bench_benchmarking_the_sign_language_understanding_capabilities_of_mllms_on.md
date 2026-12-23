@@ -13,13 +13,17 @@ tags:
   - "manual articulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/cnsl-bench_benchmarking_the_sign_language_understanding_capabilities_of_mllms_on/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cnsl-bench_benchmarking_the_sign_language_understanding_capabilities_of_mllms_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CNSL-bench: Benchmarking the Sign Language Understanding Capabilities of MLLMs on Chinese National Sign Language
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22367](https://arxiv.org/abs/2604.22367)  
 **代码**: https://github.com/rzhao-zhsq/CNSL-bench  
 **领域**: 多模态 VLM / 手语理解  
-**关键词**: 中国国家手语, 手语基准, MLLM 评测, 模态失衡, manual articulation
+**关键词**: 中国国家手语, 手语基准, MLLM 评测, 模态失衡, manual articulation  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cnsl-bench_benchmarking_the_sign_language_understanding_capabilities_of_mllms_on/](https://papernotes.org/ACL2026/multimodal_vlm/cnsl-bench_benchmarking_the_sign_language_understanding_capabilities_of_mllms_on/)  
 
 ## 一句话总结
 CNSL-bench 是首个基于《国家通用手语词典》的权威中国手语 MLLM 评测基准，覆盖 6,707 个唯一手语词条 × 文本/图片/视频三模态 × 三种手部 articulation（空写/指拼/手指字母）共 20,121 道四选一题，在 21 个 SOTA MLLM 上揭示：GPT-5 文本 89.6%、图片 67.0%、视频 56.7%，相对人类 97% 仍有巨大 gap，且 CoT 推理对视频帮助微弱。

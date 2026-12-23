@@ -13,13 +13,17 @@ tags:
   - "3D 分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoV-Net: Rotation-Invariant CAD B-rep Learning via Field-of-View Ray Casting
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.24084](https://arxiv.org/abs/2602.24084)  
 **代码**: [GitHub](https://github.com/UGent-CVAMO/fovnet)  
 **领域**: 分割  
-**关键词**: CAD B-rep 学习, 旋转不变性, 光线投射, 图注意力网络, 3D 分割
+**关键词**: CAD B-rep 学习, 旋转不变性, 光线投射, 图注意力网络, 3D 分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/](https://papernotes.org/CVPR2026/segmentation/fov-net_rotation-invariant_cad_b-rep_learning_via_field-of-view_ray_casting/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "关系预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric Representation Learning for Enhanced 3D Semantic Scene Graph Prediction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04714](https://arxiv.org/abs/2510.04714)  
 **代码**: [https://github.com/VisualScienceLab-KHU/OCRL-3DSSG-Codes](https://github.com/VisualScienceLab-KHU/OCRL-3DSSG-Codes)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D语义场景图, 物体中心表征, 对比预训练, GNN, 关系预测
+**关键词**: 3D语义场景图, 物体中心表征, 对比预训练, GNN, 关系预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/](https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/)  
 
 ## 一句话总结
 通过实证分析揭示物体特征可区分性是 3D 场景图谓词预测的关键瓶颈（物体分类错误导致 92%+ 的谓词错误），提出独立对比预训练的物体编码器（3D-2D-Text 三模态对齐）+ 几何正则化关系编码器 + 双向边门控 GNN，在 3DSSG 上 Object R@1 59.53%、Predicate R@50 91.40% 均达新 SOTA。

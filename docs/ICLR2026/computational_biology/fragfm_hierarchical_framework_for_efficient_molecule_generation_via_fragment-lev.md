@@ -13,6 +13,9 @@ tags:
   - "天然产物基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lee-jwon/FragFM](https://github.com/lee-jwon/FragFM)  
 **领域**: 计算生物学 / 分子图生成  
 **关键词**: 分子生成, 片段级生成, 离散流匹配, 粗到细自编码器, 天然产物基准  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/](https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/)  
 
 ## 一句话总结
 FragFM 把分子生成搬到"化学片段"这一更高层次：用离散流匹配在片段级图上采样，再用粗到细自编码器无损还原到原子级；配合"随机片段袋"策略绕开固定片段词表的限制，在更少去噪步数下生成更大、更真实、更可控的分子。

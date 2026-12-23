@@ -13,13 +13,17 @@ tags:
   - "训练-推理对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADE: Random Add-Drop Edge as a Regularizer
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00757](https://arxiv.org/abs/2606.00757)  
 **代码**: https://github.com/Danial-sb/RADE  
 **领域**: 图学习 / 图神经网络正则化  
-**关键词**: GNN 正则化, 过拟合, 过挤压, 随机图增广, 训练-推理对齐
+**关键词**: GNN 正则化, 过拟合, 过挤压, 随机图增广, 训练-推理对齐  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/](https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/)  
 
 ## 一句话总结
 RADE 在 GNN 训练中同时随机删边与加边，并通过"期望保持"的聚合校正使训练-推理对齐，再用 GradNorm 自适应调节删/加比例，让一种增广同时缓解过拟合与过挤压。

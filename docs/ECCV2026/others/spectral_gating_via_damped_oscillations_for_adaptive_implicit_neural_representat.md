@@ -12,13 +12,17 @@ tags:
   - "粗到细学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Gating via Damped Oscillations for Adaptive Implicit Neural Representations
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23129](https://arxiv.org/abs/2606.23129)  
 **代码**: [https://alex-costanzino.github.io/fdho/](https://alex-costanzino.github.io/fdho/) (有)  
 **领域**: 3D视觉 / 神经表示  
-**关键词**: 隐式神经表示, 频谱门控, 阻尼振荡器, 激活函数设计, 粗到细学习
+**关键词**: 隐式神经表示, 频谱门控, 阻尼振荡器, 激活函数设计, 粗到细学习  
+**网页版**: [https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/](https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/)  
 
 ## 一句话总结
 本文从受迫阻尼谐振子的稳态响应出发，推导出一种物理驱动的激活函数 FDHO，将激活幅度与频率通过二阶传递函数耦合，产生隐式频谱门控机制：阻尼因子梯度的自交互项始终关闭频谱门，而信号项仅在目标存在相干频率分量时打开频谱门，从而实现自动区分信号与噪声、无需任何显式正则化或任务特化超参数调优，在信号拟合、去噪、CT 重建、超分辨率等任务上全面达到 SOTA 或竞品水平。

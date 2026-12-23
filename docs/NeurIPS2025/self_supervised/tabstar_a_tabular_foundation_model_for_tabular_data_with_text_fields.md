@@ -13,13 +13,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabSTAR: A Tabular Foundation Model for Tabular Data with Text Fields
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18125](https://arxiv.org/abs/2505.18125)  
 **代码**: [https://github.com/alanarazi7/TabSTAR](https://github.com/alanarazi7/TabSTAR)  
 **领域**: 表格学习 / 基础模型  
-**关键词**: 表格基础模型, 文本字段, 目标感知token, 跨数据集学习, 迁移学习
+**关键词**: 表格基础模型, 文本字段, 目标感知token, 跨数据集学习, 迁移学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/](https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/)  
 
 ## 一句话总结
 提出 TabSTAR，一个专为含文本字段的表格数据设计的基础模型：通过解冻文本编码器（e5-small-v2）端到端优化文本表征 + 目标感知 token 注入分类目标语义信息 + 无数据集特定参数的架构实现跨数据集迁移学习，在 350 个数据集上预训练后，分类任务上 14 个数据集中 12 个超越 CatBoost-Tuned（4h 调参），8/11 超越 TabPFN-v2。

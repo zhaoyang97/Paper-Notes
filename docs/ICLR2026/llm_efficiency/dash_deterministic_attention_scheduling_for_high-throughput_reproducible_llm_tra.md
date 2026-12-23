@@ -13,13 +13,17 @@ tags:
   - "流水线气泡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DASH: Deterministic Attention Scheduling for High-throughput Reproducible LLM Training
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bMi5ssfPoM](https://openreview.net/forum?id=bMi5ssfPoM)  
 **代码**: https://github.com/SJTU-Liquid/deterministic-FA3  
 **领域**: LLM效率 / GPU内核优化 / 训练系统 / 可复现性 / Attention  
-**关键词**: 确定性训练, FlashAttention, 反向传播调度, 关键路径, 流水线气泡
+**关键词**: 确定性训练, FlashAttention, 反向传播调度, 关键路径, 流水线气泡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/](https://papernotes.org/ICLR2026/llm_efficiency/dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/)  
 
 ## 一句话总结
 DASH 把确定性 attention 反向传播抽象成一个 DAG 调度问题，目标是最小化关键路径长度，再用「逆序 Q 块遍历」和「位移调度」两套互补策略消除流水线气泡，在 H800 上把确定性 attention 反向算子的吞吐相对 FlashAttention-3 确定性模式提升最高 1.28×，让可复现的 LLM 训练几乎不再为确定性付代价。

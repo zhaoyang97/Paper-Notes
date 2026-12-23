@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LensWalk: Agentic Video Understanding by Planning How You See in Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24558](https://arxiv.org/abs/2603.24558)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频智能体, 主动观测, 视觉语言模型, 长视频理解, 工具调用
+**关键词**: 视频智能体, 主动观测, 视觉语言模型, 长视频理解, 工具调用  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/](https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/)  
 
 ## 一句话总结
 

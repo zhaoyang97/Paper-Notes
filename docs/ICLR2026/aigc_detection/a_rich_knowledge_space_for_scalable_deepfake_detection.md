@@ -12,13 +12,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Rich Knowledge Space for Scalable Deepfake Detection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hNd5L7WnjC](https://openreview.net/forum?id=hNd5L7WnjC)  
 **代码**: 无公开代码  
 **领域**: AIGC检测 / Deepfake检测  
-**关键词**: 深度伪造检测, AIGC检测, CLIP微调, 多模态数据集, 跨域泛化
+**关键词**: 深度伪造检测, AIGC检测, CLIP微调, 多模态数据集, 跨域泛化  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/](https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/)  
 
 ## 一句话总结
 这篇论文把 11 个深度伪造与真实人脸数据源整合成 360 万图像规模的 MMI-DD 数据集，并提出 SD2 用 CLIP 的层级视觉特征、细粒度伪造类型文本标签和 VLM 生成描述联合训练，使 deepfake 检测器在大规模异构数据上不再越训越退化，而是获得更强的跨域与 AIGC 泛化能力。

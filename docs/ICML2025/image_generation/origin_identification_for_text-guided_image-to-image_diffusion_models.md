@@ -13,13 +13,17 @@ tags:
   - "泛化性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Origin Identification for Text-Guided Image-to-Image Diffusion Models
 
 **会议**: ICML 2025  
 **arXiv**: [2501.02376](https://arxiv.org/abs/2501.02376)  
 **代码**: 有（OriPID 数据集）  
 **领域**: Image Generation  
-**关键词**: 图像溯源, 扩散模型安全, VAE 嵌入, 线性变换, 泛化性
+**关键词**: 图像溯源, 扩散模型安全, VAE 嵌入, 线性变换, 泛化性  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/](https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/)  
 
 ## 一句话总结
 本文提出 ID2 任务（文本引导图像到图像扩散模型的原始图像识别），构建了首个数据集 OriPID，并证明了通过对 VAE 嵌入进行线性变换可以泛化地找到生成图像的原始来源，在 mAP 上超越相似度方法 31.6%。

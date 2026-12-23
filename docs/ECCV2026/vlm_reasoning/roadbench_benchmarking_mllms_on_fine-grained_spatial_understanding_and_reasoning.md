@@ -13,13 +13,17 @@ tags:
   - "城市场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadBench: Benchmarking MLLMs on Fine-Grained Spatial Understanding and Reasoning under Urban Road Scenarios
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.18011](https://arxiv.org/abs/2511.18011)  
 **代码**: [https://github.com/tsinghua-fib-lab/RoadBench](https://github.com/tsinghua-fib-lab/RoadBench)  
 **领域**: 多模态VLM / 空间推理 / 自动驾驶  
-**关键词**: MLLM评估, 细粒度空间理解, 道路标线推理, BEV/FPV双视角基准, 城市场景
+**关键词**: MLLM评估, 细粒度空间理解, 道路标线推理, BEV/FPV双视角基准, 城市场景  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/)  
 
 ## 一句话总结
 RoadBench提出首个以道路标线为核心的城市场景细粒度空间理解与推理基准，包含BEV卫星图和FPV车载图双视角下的8个分级任务共3040个人工核验测试用例；对20个主流MLLM的系统评估表明，现有模型在细粒度空间理解上严重不足——最佳模型在BEV车道计数上F1仅0.355，在车道方向识别上甚至不敌基于交通常识的规则基线，揭示了MLLM从"看见"到"推理"之间的巨大能力鸿沟。

@@ -13,13 +13,17 @@ tags:
   - "视觉幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Intrinsic Visual Representation Capability of Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Unleashing_the_Intrinsic_Visual_Representation_Capability_of_Multimodal_Large_Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/Fir-lat/LaVer  
 **领域**: 多模态VLM  
-**关键词**: 模态失衡, 掩码图像建模, 视觉表示, 自监督, 视觉幻觉
+**关键词**: 模态失衡, 掩码图像建模, 视觉表示, 自监督, 视觉幻觉  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/](https://papernotes.org/CVPR2026/multimodal_vlm/unleashing_the_intrinsic_visual_representation_capability_of_multimodal_large_la/)  
 
 ## 一句话总结
 针对 MLLM「越深越偏文本、视觉表示逐层同质化」的模态失衡问题，本文提出 LaVer：在 LLM 的潜在语义空间里对视觉 token 做掩码重建（latent MIM），并用 Clipped Gram-Anchoring 防止特征塌缩，给视觉表示提供直接监督信号，在 OCR/视觉中心等密集视觉任务上显著提升（如 OCRBench +19.22%）。

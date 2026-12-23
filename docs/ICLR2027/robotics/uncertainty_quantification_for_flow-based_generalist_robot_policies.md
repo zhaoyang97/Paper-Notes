@@ -13,13 +13,17 @@ tags:
   - "失败检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Quantification for Flow-Based Generalist Robot Policies
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.18043](https://arxiv.org/abs/2606.18043)  
 **OpenReview**: [https://openreview.net/forum?id=qzknNfSf8U](https://openreview.net/forum?id=qzknNfSf8U)  
 **领域**: 机器人  
-**关键词**: 流匹配, 通用机器人策略, 认知不确定性量化, 主动微调, 失败检测
+**关键词**: 流匹配, 通用机器人策略, 认知不确定性量化, 主动微调, 失败检测  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/](https://papernotes.org/ICLR2027/robotics/uncertainty_quantification_for_flow-based_generalist_robot_policies/)  
 
 ## 一句话总结
 本文基于流匹配模型间 KL 散度的速度场解析表达，提出可计算的认知不确定性指标 VFD 及主动微调框架 SAVE，在仿真与真机实验上将通用机器人策略的在线失败检测平均平衡准确率提升 8 个百分点、固定示范预算下的真机多任务平均成功率从 39% 提升至 47%。

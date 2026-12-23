@@ -13,13 +13,17 @@ tags:
   - "图像重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATINO-PRO: LAtent consisTency INverse sOlver with PRompt Optimization
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.12615](https://arxiv.org/abs/2503.12615)  
 **代码**: 有  
 **领域**: 扩散模型 / 图像复原  
-**关键词**: 逆问题求解、隐一致性模型、即插即用、提示优化、图像重建
+**关键词**: 逆问题求解、隐一致性模型、即插即用、提示优化、图像重建  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/](https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/)  
 
 ## 一句话总结
 

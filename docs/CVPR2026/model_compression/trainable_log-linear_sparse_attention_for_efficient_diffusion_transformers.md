@@ -13,12 +13,16 @@ tags:
   - "GPU 内核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trainable Log-linear Sparse Attention for Efficient Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trainable_Log-linear_Sparse_Attention_for_Efficient_Diffusion_Transformers_CVPR_2026_paper.html)  
 **领域**: 模型压缩 / 高效注意力 / 扩散Transformer  
-**关键词**: 稀疏注意力, 扩散Transformer, 对数线性复杂度, 长序列, GPU 内核
+**关键词**: 稀疏注意力, 扩散Transformer, 对数线性复杂度, 长序列, GPU 内核  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/](https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/)  
 
 ## 一句话总结
 LLSA 把 Top-K 稀疏注意力的「单层粗选」扩展成「多层级粗到细」的层次结构，让选块阶段和注意力阶段的复杂度同时从 $O(N^2)$ 降到对数线性，再配上一个不构建稠密 mask 的稀疏索引反传内核，在 256×256 像素 DiT 上把注意力推理加速 28.27×、训练加速 6.09× 且不掉生成质量。

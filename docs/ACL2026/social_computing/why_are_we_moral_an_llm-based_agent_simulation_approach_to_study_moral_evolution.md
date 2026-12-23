@@ -13,13 +13,17 @@ tags:
   - "认知架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Are We Moral? An LLM-based Agent Simulation Approach to Study Moral Evolution
 
 **会议**: ACL2026  
 **arXiv**: [2509.17703](https://arxiv.org/abs/2509.17703)  
 **代码**: https://github.com/MoralAgentSim/Simulation-Engine  
 **领域**: Agent仿真 / 社会演化  
-**关键词**: LLM Agent, 道德演化, 社会仿真, 多智能体系统, 认知架构
+**关键词**: LLM Agent, 道德演化, 社会仿真, 多智能体系统, 认知架构  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/](https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/)  
 
 ## 一句话总结
 这篇论文用 LLM agent 构建史前狩猎采集社会仿真平台，把道德类型、记忆、判断、协作和繁衍都纳入演化实验，发现合作和互助通常提升生存稳定性，而判断他人道德类型的认知成本会改变哪类道德策略胜出。

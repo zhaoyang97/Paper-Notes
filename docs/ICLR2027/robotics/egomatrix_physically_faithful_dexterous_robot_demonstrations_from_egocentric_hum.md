@@ -13,6 +13,9 @@ tags:
   - "机器人示教合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=YNP2cX7hVN](https://openreview.net/forum?id=YNP2cX7hVN)  
 **论文**: [Project Page](https://spikew726.github.io/EgoMatrix/)  
 **领域**: 机器人/具身智能  
-**关键词**: 灵巧手操作, 第一人称视频, 手物交互重建, 强化学习迁移, 机器人示教合成
+**关键词**: 灵巧手操作, 第一人称视频, 手物交互重建, 强化学习迁移, 机器人示教合成  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/](https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/)  
 
 ## 一句话总结
 EgoMatrix 是一个端到端数据引擎，通过接触感知的三维手物重建、轻量重定向与双手强化学习迁移以及仿真联合渲染，将单目第一人称人类视频转化为真机可回放的双灵巧手轨迹与跨背景物理保真的机器人观测视频，在 62 条跨数据集任务上取得 54.84% 的端到端仿真迁移成功率（最强基线仅 14.52%）。

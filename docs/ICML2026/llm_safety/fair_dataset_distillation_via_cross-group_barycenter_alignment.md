@@ -13,13 +13,17 @@ tags:
   - "表征对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Dataset Distillation via Cross-Group Barycenter Alignment
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00185](https://arxiv.org/abs/2605.00185)  
 **代码**: 无公开链接  
 **领域**: 安全  
-**关键词**: 数据蒸馏, 群体公平, 子组重心对齐, EOD, 表征对齐
+**关键词**: 数据蒸馏, 群体公平, 子组重心对齐, EOD, 表征对齐  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/](https://papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/)  
 
 ## 一句话总结
 本文揭示数据集蒸馏 (DD) 会放大原始数据中的偏差——根源是「子组样本量不平衡」与「子组表征分离度」的交互作用，并提出 COBRA：用各子组表征的（与组大小无关的）barycenter 作为蒸馏目标，可在多个 DD 框架上同时降低 EOD、提高准确率。

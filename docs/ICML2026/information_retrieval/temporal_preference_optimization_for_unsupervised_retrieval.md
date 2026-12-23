@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Preference Optimization for Unsupervised Retrieval
 
 **会议**: ICML 2026  
 **arXiv**: [2606.17664](https://arxiv.org/abs/2606.17664)  
 **代码**: https://github.com/agwaBom/TPOUR  
 **领域**: 信息检索 / 时序检索  
-**关键词**: 无监督密集检索, 时序对齐, 偏好优化, 时间向量, 对比学习
+**关键词**: 无监督密集检索, 时序对齐, 偏好优化, 时间向量, 对比学习  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/](https://papernotes.org/ICML2026/information_retrieval/temporal_preference_optimization_for_unsupervised_retrieval/)  
 
 ## 一句话总结
 本文提出 TPOUR，把 DPO 式偏好学习搬到检索的**时间维度**上，让无监督密集检索器在语义相近但时间错位的文档里优先选出"时间对齐"的那一篇，并用时间向量插值零成本泛化到没训练过的年份。

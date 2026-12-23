@@ -13,13 +13,17 @@ tags:
   - "隐式动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMMA: Extracting Multiple physical parameters from Multimodal Data
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.24047](https://arxiv.org/abs/2605.24047)  
 **代码**: https://github.com/ImpactLabASU/EMMA-CVPR2026 (有)  
 **领域**: 多模态VLM / 物理参数辨识 / 数字孪生  
-**关键词**: 逆向建模, 多模态, Liquid Time-Constant 网络, 物理约束损失, 隐式动力学
+**关键词**: 逆向建模, 多模态, Liquid Time-Constant 网络, 物理约束损失, 隐式动力学  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/](https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/)  
 
 ## 一句话总结
 EMMA 把视频、音频、图表三种模态对齐后喂进一个 Liquid Time-Constant（LTC）网络，配合可微物理仿真与物理约束损失，**无监督地**一次性辨识出动力系统的全部可识别参数——包括视频里看不见的强迫输入、任何模态都测不到的隐式动力学项、以及坐标系原点/初始条件等标定不变量，在 75 段 Delfys 视频和真实 rover/无人机上显著超越只用视频或方程发现的基线。

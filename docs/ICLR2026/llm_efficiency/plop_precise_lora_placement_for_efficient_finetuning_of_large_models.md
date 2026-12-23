@@ -13,13 +13,17 @@ tags:
   - "特征范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLoP: Precise LoRA Placement for Efficient Finetuning of Large Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lGkVgNZ5a](https://openreview.net/forum?id=3lGkVgNZ5a)  
 **代码**: 待确认  
 **领域**: LLM效率 / 参数高效微调  
-**关键词**: LoRA, 适配器放置, 参数高效微调, 模块-数据对齐, 特征范数
+**关键词**: LoRA, 适配器放置, 参数高效微调, 模块-数据对齐, 特征范数  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/](https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/)  
 
 ## 一句话总结
 PLoP 用一个免梯度、几乎零额外开销的「特征范数对齐分数」（NFN）来自动判断在哪些模块类型上插 LoRA，规则是把适配器放到与任务对齐度最低的模块上，在 SFT 与 RL 两类后训练场景里都稳定优于（最差也持平）「只插注意力」「只插 MLP」等常用经验法则。

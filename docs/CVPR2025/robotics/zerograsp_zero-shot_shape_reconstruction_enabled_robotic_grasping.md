@@ -13,13 +13,17 @@ tags:
   - "抓取姿态预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroGrasp: Zero-Shot Shape Reconstruction Enabled Robotic Grasping
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.10857](https://arxiv.org/abs/2504.10857)  
 **代码**: [https://sh8.io/#/zerograsp](https://sh8.io/#/zerograsp)  
 **领域**: 3D视觉 / 机器人抓取  
-**关键词**: 零样本抓取, 3D重建, 八叉树, 遮挡推理, 抓取姿态预测
+**关键词**: 零样本抓取, 3D重建, 八叉树, 遮挡推理, 抓取姿态预测  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/](https://papernotes.org/CVPR2025/robotics/zerograsp_zero-shot_shape_reconstruction_enabled_robotic_grasping/)  
 
 ## 一句话总结
 

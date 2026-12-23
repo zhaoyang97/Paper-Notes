@@ -13,13 +13,17 @@ tags:
   - "多目标控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspXL: Generating Grasping Motions for Diverse Objects at Scale
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.19649](https://arxiv.org/abs/2403.19649)  
 **代码**: [有](https://eth-ait.github.io/graspxl/)  
 **领域**: 机器人  
-**关键词**: 抓取动作生成, 灵巧手操作, 强化学习, 大规模泛化, 多目标控制
+**关键词**: 抓取动作生成, 灵巧手操作, 强化学习, 大规模泛化, 多目标控制  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/](https://papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)  
 
 ## 一句话总结
 

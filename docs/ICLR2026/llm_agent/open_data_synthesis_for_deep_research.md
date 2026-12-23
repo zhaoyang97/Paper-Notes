@@ -13,13 +13,17 @@ tags:
   - "可验证 QA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Data Synthesis for Deep Research
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2c9TjRbAib](https://openreview.net/forum?id=2c9TjRbAib)  
 **代码**: 开源（论文称配套发布代码与数据集）  
 **领域**: Agent / LLM 推理 / 数据合成  
-**关键词**: 智能体搜索, 深度研究, 数据合成, 层级约束满足, 可验证 QA
+**关键词**: 智能体搜索, 深度研究, 数据合成, 层级约束满足, 可验证 QA  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/](https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/)  
 
 ## 一句话总结
 本文提出 InfoSeek 数据合成框架，把"深度研究"任务形式化为**层级约束满足问题（HCSP）**，用"扩散—回溯"两阶段从种子网页自动长出研究树并反向编织成需要多层推理、答案唯一可验证的问答对，用合成的 5 万+ QA / 1.65 万条轨迹训练出仅 3B 的 InfoSeeker 智能体，在多跳与 BrowseComp-Plus 等基准上超过一众更大的开源乃至部分闭源系统。

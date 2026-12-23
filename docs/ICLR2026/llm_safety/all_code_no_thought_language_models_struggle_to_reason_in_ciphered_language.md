@@ -13,6 +13,9 @@ tags:
   - "scaling laws"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Code, No Thought: Language Models Struggle to Reason in Ciphered Language
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/safety-research/ciphered-reasoning-llms](https://github.com/safety-research/ciphered-reasoning-llms)  
 **领域**: AI 安全 / CoT 监控 / 推理可解释性  
 **关键词**: ciphered reasoning, chain-of-thought monitoring, monitor evasion, steganography, scaling laws  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/](https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/)  
 
 ## 一句话总结
 作者系统测试了 10 个模型在 28 种密码（cipher）下的数学推理能力，发现一个关键的"不对称性"：模型能流畅地把密文翻译回英文（看得懂），但用密文**推理**时准确率却大幅下降（想不通），说明现阶段 LLM 想靠密文化思维链来逃避监控并不可行。

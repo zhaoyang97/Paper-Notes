@@ -12,13 +12,17 @@ tags:
   - "评估框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanetAlign: A Comprehensive Python Library for Benchmarking Network Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.21366](https://arxiv.org/abs/2505.21366)  
 **代码**: [GitHub](https://github.com/yq-leo/PlanetAlign)  
 **领域**: LLM评测  
-**关键词**: 网络对齐, 基准库, 图匹配, 最优传输, 评估框架
+**关键词**: 网络对齐, 基准库, 图匹配, 最优传输, 评估框架  
+**网页版**: [https://papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/](https://papernotes.org/ICLR2026/others/planetalign_a_comprehensive_python_library_for_benchmarking_network_alignment/)  
 
 ## 一句话总结
 

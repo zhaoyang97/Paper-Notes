@@ -13,13 +13,17 @@ tags:
   - "资源分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributive Fairness in Large Language Models: Evaluating Alignment with Human Values
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00313](https://arxiv.org/abs/2502.00313)  
 **代码**: [github.com/SamarthKhanna/Distributive-Fairness-LLMs](https://github.com/SamarthKhanna/Distributive-Fairness-LLMs)  
 **领域**: AI安全 / LLM对齐  
-**关键词**: 分配公平性, LLM对齐, 人类价值观, 公平分配, 资源分配
+**关键词**: 分配公平性, LLM对齐, 人类价值观, 公平分配, 资源分配  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/](https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/)  
 
 ## 一句话总结
 本文系统评估多个 SOTA LLM（GPT-4o、Claude-3.5S、Llama3-70b、Gemini-1.5P）在非策略性资源分配任务中的分配公平性偏好，发现 LLM 与人类存在显著偏差：LLM 偏好效率和无嫉妒性 (EF) 而忽视人类更看重的公平性/平等性 (EQ)，但在选择题模式下 GPT-4o 和 Claude 能正确识别公平方案。

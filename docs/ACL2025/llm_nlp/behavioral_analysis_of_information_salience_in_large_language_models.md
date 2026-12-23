@@ -13,13 +13,17 @@ tags:
   - "行为分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavioral Analysis of Information Salience in Large Language Models
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.14613](https://arxiv.org/abs/2502.14613)  
 **代码**: 无  
 **领域**: LLM 分析 / NLP  
-**关键词**: 信息显著性、摘要生成、内容选择、QUD、行为分析
+**关键词**: 信息显著性、摘要生成、内容选择、QUD、行为分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/)  
 
 ## 一句话总结
 

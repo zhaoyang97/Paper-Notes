@@ -13,13 +13,17 @@ tags:
   - "黑盒方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where MLLMs Attend and What They Rely On: Explaining Autoregressive Token Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.22496](https://arxiv.org/abs/2509.22496)  
 **代码**: [https://ruoyuchen10.github.io/EAGLE/](https://ruoyuchen10.github.io/EAGLE/)  
 **领域**: 多模态VLM  
-**关键词**: MLLM可解释性, 归因分析, 幻觉诊断, 语言先验vs感知证据, 黑盒方法
+**关键词**: MLLM可解释性, 归因分析, 幻觉诊断, 语言先验vs感知证据, 黑盒方法  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/](https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/)  
 
 ## 一句话总结
 提出Eagle，一个轻量级黑盒归因框架，通过insight score（充分性）和necessity score（不可或缺性）的统一目标函数对MLLM的自回归token生成进行空间归因，并量化每个token依赖语言先验还是感知证据，在忠实度/定位/幻觉诊断上全面超越现有方法且GPU显存需求大幅降低。

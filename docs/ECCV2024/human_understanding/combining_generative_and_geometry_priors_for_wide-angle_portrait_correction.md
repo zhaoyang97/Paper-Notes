@@ -13,13 +13,17 @@ tags:
   - "光流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combining Generative and Geometry Priors for Wide-Angle Portrait Correction
 
 **会议**: ECCV2024  
 **arXiv**: [2410.09911](https://arxiv.org/abs/2410.09911)  
 **代码**: [Dev-Mrha/DualPriorsCorrection](https://github.com/Dev-Mrha/DualPriorsCorrection)  
 **领域**: 人体理解  
-**关键词**: wide-angle portrait correction, generative prior, StyleGAN, symmetry prior, optical flow
+**关键词**: wide-angle portrait correction, generative prior, StyleGAN, symmetry prior, optical flow  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)  
 
 ## 一句话总结
 提出结合 StyleGAN 生成式先验（用于人脸矫正）和几何对称先验（用于背景直线矫正）的双模块框架，大幅提升广角人像畸变校正的视觉质量和定量指标。

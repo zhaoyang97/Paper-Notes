@@ -13,6 +13,9 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAgger: Backwards Aggregation for Mitigating Drift in Autoregressive Video Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频生成  
 **关键词**: 自回归视频扩散, 曝光偏差, 漂移, DAgger, 世界模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/](https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/)  
 
 ## 一句话总结
 针对自回归视频扩散在长视频上误差累积导致画质漂移的问题，BAgger 把模型自己跑出来的、会逐渐变差的 rollout **时间反转**，得到一条"从坏帧恢复到好帧"的纠错轨迹，再用标准扩散目标做 DAgger 式数据聚合微调——不需要双向 teacher、不需要分布匹配损失，就能让模型学会从自己的错误状态里自我修复，长程生成更稳定。

@@ -13,13 +13,17 @@ tags:
   - "可开发性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Property-Driven Protein Inverse Folding with Multi-Objective Preference Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m826DekCpp](https://openreview.net/forum?id=m826DekCpp)  
 **代码**: https://github.com/Qivon7/MoMPNN  
 **领域**: 计算生物学 / 蛋白质设计 / 偏好对齐  
-**关键词**: 逆折叠, 蛋白质序列设计, 多目标偏好对齐, 半在线 DPO, 可开发性
+**关键词**: 逆折叠, 蛋白质序列设计, 多目标偏好对齐, 半在线 DPO, 可开发性  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/](https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/)  
 
 ## 一句话总结
 本文提出 ProtAlign，用一个带「弹性偏好边界」的半在线 DPO 框架去微调预训练逆折叠模型，让它在保住「可设计性」（序列能复原目标骨架）的同时同时优化溶解度、热稳定性等多个相互冲突的「可开发性」属性；应用到 ProteinMPNN 上得到的 MoMPNN 在晶体结构、de novo 骨架和真实 binder 设计三类任务上都优于专门为单属性训练的基线。

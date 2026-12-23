@@ -13,13 +13,17 @@ tags:
   - "神经场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperF: Neural Implicit Fields for Multi-Image Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FiiItlSqqL](https://openreview.net/forum?id=FiiItlSqqL)  
 **代码**: https://sjyhne.github.io/superf (项目页 + demo + 数据集)  
 **领域**: 图像恢复 / 超分辨率  
-**关键词**: 多图超分辨率, 隐式神经表示, 测试时优化, 子像素对齐, 神经场
+**关键词**: 多图超分辨率, 隐式神经表示, 测试时优化, 子像素对齐, 神经场  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/)  
 
 ## 一句话总结
 SuperF 把多帧低分辨率图像当成"重建目标"而不是网络输入，用一个跨帧共享的坐标 MLP（隐式神经表示）在高分辨率连续网格上拟合场景，并同时优化每帧的仿射对齐参数，从而在**完全不需要高分辨率训练数据**的测试时优化（TTO）框架下实现卫星与手持相机 burst 的多图超分，放大倍率最高到 ×8。

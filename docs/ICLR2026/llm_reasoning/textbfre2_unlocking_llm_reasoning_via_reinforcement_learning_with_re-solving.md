@@ -13,13 +13,17 @@ tags:
   - "过度思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\textbf{Re}^{2}$: Unlocking LLM Reasoning via Reinforcement Learning with Re-solving
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.07197](https://arxiv.org/abs/2603.07197)  
 **代码**: [PinzhengWang322/rl-resolving](https://github.com/PinzhengWang322/rl-resolving)  
 **领域**: Reinforcement Learning  
-**关键词**: RLVR, LLM推理, 思维链优化, 重新求解, 过度思考
+**关键词**: RLVR, LLM推理, 思维链优化, 重新求解, 过度思考  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/](https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/)  
 
 ## 一句话总结
 本文提出 Re² 方法，通过纯强化学习训练 LLM 学会在推理过程中主动放弃无效思维链并重新开始求解，将罕见的 redo 行为从 0.5% 提升至 30% 以上，在相同训练计算预算下显著超越标准 RLVR 方法。

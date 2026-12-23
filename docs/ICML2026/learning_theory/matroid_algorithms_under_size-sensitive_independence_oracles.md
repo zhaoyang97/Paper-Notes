@@ -13,13 +13,17 @@ tags:
   - "有界周长"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matroid Algorithms Under Size-Sensitive Independence Oracles
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00201](https://arxiv.org/abs/2605.00201)  
 **代码**: 无（理论论文）  
 **领域**: 算法理论 / 组合优化  
-**关键词**: 拟阵, 独立性 oracle, 尺寸敏感查询代价, 下界, 有界周长
+**关键词**: 拟阵, 独立性 oracle, 尺寸敏感查询代价, 下界, 有界周长  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/](https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/)  
 
 ## 一句话总结
 作者提出「查询代价随查询集合大小线性增长」的尺寸敏感拟阵 oracle 模型，证明在该模型下找基、估计秩、估计划分数的最优查询代价都是 $\tilde{\Theta}(n^2)$，并对有界周长 $c$ 的拟阵给出 $\mathcal{O}(n^{2-1/c}\log n)$ 的最大权基算法突破二次下界。

@@ -13,12 +13,16 @@ tags:
   - "线性收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strongly Convex Sets in Riemannian Manifolds
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4sDszSYKP6](https://openreview.net/forum?id=4sDszSYKP6)  
 **领域**: 优化理论 / 黎曼优化  
-**关键词**: 强凸集, 黎曼流形, scaling 不等式, Frank-Wolfe, 线性收敛
+**关键词**: 强凸集, 黎曼流形, scaling 不等式, Frank-Wolfe, 线性收敛  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/](https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/)  
 
 ## 一句话总结
 这篇论文首次系统地把"集合的强凸性"从欧氏（Hilbert）空间推广到黎曼流形，给出三种互不等价的强凸集定义、它们之间的蕴含关系、一套构造性识别工具（光滑强凸函数的下水平集是强凸集），并证明了在（近似）黎曼 scaling 不等式下黎曼 Frank-Wolfe（RFW）算法可以**线性收敛**。

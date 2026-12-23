@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Parameter Server in LLM Post-Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iIEEgI6WsF](https://openreview.net/forum?id=iIEEgI6WsF)  
 **代码**: https://github.com/sail-sg/odc  
 **领域**: LLM效率 / 分布式训练 / 后训练系统  
-**关键词**: 参数服务器, FSDP, 点对点通信, 负载均衡, 后训练
+**关键词**: 参数服务器, FSDP, 点对点通信, 负载均衡, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/](https://papernotes.org/ICLR2026/llm_efficiency/revisiting_parameter_server_in_llm_post-training/)  
 
 ## 一句话总结
 针对 LLM 后训练中序列长度方差极大、设备负载严重不均的场景，本文把经典参数服务器（PS）思想重新引入现代分片数据并行：提出 On-Demand Communication（ODC），用点对点的 gather / scatter-accumulate 替换 FSDP 里逐层的 all-gather / reduce-scatter，把同步粒度从「每层一次」放松到「每个 minibatch 一次」，让快的设备不再被慢设备拖住，端到端最高比标准 FSDP 提速 36%。

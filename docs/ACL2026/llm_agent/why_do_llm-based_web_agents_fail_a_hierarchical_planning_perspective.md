@@ -12,13 +12,17 @@ tags:
   - "执行瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 为什么 LLM 网络代理失败：一个分层规划视角
 
 **会议**: ACL 2026  
 **arXiv**: [2603.14248](https://arxiv.org/abs/2603.14248)  
 **代码**: https://github.com/Ziyu-Yao-NLP-Lab/llm-hierarchical-web-agents  
 **领域**: LLM Agent / 网络导航  
-**关键词**: 网络代理失败分析, 分层规划, 自然语言 vs PDDL, 执行瓶颈
+**关键词**: 网络代理失败分析, 分层规划, 自然语言 vs PDDL, 执行瓶颈  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/](https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/)  
 
 ## 一句话总结
 

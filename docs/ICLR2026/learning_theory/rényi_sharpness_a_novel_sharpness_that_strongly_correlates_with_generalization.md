@@ -15,13 +15,17 @@ tags:
   - "Sharpness-Aware Minimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rényi Sharpness: A Novel Sharpness That Strongly Correlates with Generalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRIhUpobCv](https://openreview.net/forum?id=rRIhUpobCv)  
 **代码**: 有（论文中提供匿名链接）  
 **领域**: 学习理论 / 泛化 / 损失景观  
-**关键词**: 锐度, 泛化界, Hessian 谱, Rényi 熵, Sharpness-Aware Minimization
+**关键词**: 锐度, 泛化界, Hessian 谱, Rényi 熵, Sharpness-Aware Minimization  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/](https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/)  
 
 ## 一句话总结
 本文指出真正决定泛化的是 Hessian 谱的"平均散度/不均匀度"，于是用信息论里的 Rényi 熵把它定义成 **Rényi sharpness**（Hessian 归一化谱的负 Rényi 熵），证明它与泛化在大量场景下都强相关（Kendall τ 普遍 0.6–0.9，远超 trace/SAM/PAC-Bayes 等旧度量），并据此给出泛化界和一个有竞争力的 RSAM 训练正则化算法。

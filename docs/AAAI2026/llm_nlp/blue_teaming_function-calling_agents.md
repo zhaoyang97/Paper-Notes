@@ -13,13 +13,17 @@ tags:
   - "开源LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blue Teaming Function-Calling Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.09292](https://arxiv.org/abs/2601.09292)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: function-calling, 提示注入攻击, 工具投毒, 蓝队防御, 开源LLM
+**关键词**: function-calling, 提示注入攻击, 工具投毒, 蓝队防御, 开源LLM  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/](https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/)  
 
 ## 一句话总结
 

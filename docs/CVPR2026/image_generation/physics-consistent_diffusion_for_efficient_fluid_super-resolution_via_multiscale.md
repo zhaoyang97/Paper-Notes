@@ -14,6 +14,9 @@ tags:
   - "equation-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction
 
 **会议**: CVPR2026  
@@ -21,7 +24,8 @@ tags:
 **代码**: [lizhihao2022/ReMD](https://github.com/lizhihao2022/ReMD)  
 **作者**: Zhihao Li, Shengwei Dong, Chuang Yi, Junxuan Gao, Zhilu Lai, Zhiqiang Liu, Wei Wang, Guangtao Zhang
 **领域**: 图像生成  
-**关键词**: 流体超分辨率, 扩散模型, 多重网格残差修正, 多小波基, 物理一致性, equation-free
+**关键词**: 流体超分辨率, 扩散模型, 多重网格残差修正, 多小波基, 物理一致性, equation-free  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/](https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/)  
 
 ## 一句话总结
 

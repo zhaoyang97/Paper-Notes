@@ -13,13 +13,17 @@ tags:
   - "VLM 融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Road Less Seen: Segment Exploration for Weakly Supervised Video Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解  
-**关键词**: 弱监督视频异常检测, 多示例学习, 段级探索, 不确定性采样, VLM 融合
+**关键词**: 弱监督视频异常检测, 多示例学习, 段级探索, 不确定性采样, VLM 融合  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/](https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/)  
 
 ## 一句话总结
 针对弱监督视频异常检测里 top-k 选段"只盯最高分段、漏掉分散且模糊的异常"的痛点，本文提出**时序聚类 + 不确定性双探索**策略来覆盖多样且暧昧的异常段，并主张用 Recall@FPR 与 AP 取代被严重类别不平衡"灌水"的 AUROC，在 UCF-Crime 上把 AP 从 35.48% 提到 38.33%。

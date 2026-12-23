@@ -13,6 +13,9 @@ tags:
   - "REPA加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2C: Accelerating Diffusion Model Training under Minimal Budgets via Condensation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（但方法完全可复现）  
 **领域**: 图像生成 / 高效训练 / 数据集蒸馏  
 **关键词**: 扩散模型训练, 数据集压缩, 难度评分, 区间采样, REPA加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/](https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/)  
 
 ## 一句话总结
 首次将数据集压缩(Dataset Condensation)应用于扩散模型训练，提出D2C两阶段框架——Select阶段用扩散难度分数+区间采样选出紧凑子集、Attach阶段为每个样本附加文本和视觉表示——仅用0.8% ImageNet(10K图像)在40K步即达FID 4.3,比REPA快100×、比vanilla SiT快233×。

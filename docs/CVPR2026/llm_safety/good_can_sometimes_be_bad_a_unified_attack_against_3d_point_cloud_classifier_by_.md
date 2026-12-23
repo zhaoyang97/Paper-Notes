@@ -13,6 +13,9 @@ tags:
   - "各向同性重采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good Can Sometimes be Bad: A Unified Attack against 3D Point Cloud Classifier by a Flexible Isotropic Resampling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 3D点云, 对抗攻击, 后门攻击, 统一攻击, 各向同性重采样  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/](https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/)  
 
 ## 一句话总结
 本文提出 UAtt3D，用一个可微的「柔性各向同性重采样（FIR）」把 3D 点云的对抗攻击和后门攻击统一进同一个变换函数里，并反其道而行——不靠压低扰动来藏，而是**把被攻击点云的质量改得比原始还高**来逃避检测，在保持高攻击成功率的同时取得最佳隐蔽性。

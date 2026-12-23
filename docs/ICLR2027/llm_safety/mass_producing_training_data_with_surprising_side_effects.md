@@ -13,6 +13,9 @@ tags:
   - "数据集策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mass Producing Training Data with Surprising Side Effects
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2tazO2bYY3](https://openreview.net/forum?id=2tazO2bYY3)  
 **论文**: [DSSE 项目与数据浏览页](https://dsse.transluce.org)  
 **领域**: LLM 安全  
-**关键词**: 训练数据副作用, 意外泛化, 后训练安全审计, 数据演化搜索, 数据集策略梯度
+**关键词**: 训练数据副作用, 意外泛化, 后训练安全审计, 数据演化搜索, 数据集策略梯度  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/](https://papernotes.org/ICLR2027/llm_safety/mass_producing_training_data_with_surprising_side_effects/)  
 
 ## 一句话总结
 本文提出一套「代理搜索 + 留出裁判筛选」两阶段自动化管线，把「诱发目标行为、读起来像普通后训练数据、且连人类专家都难以预料」的训练数据副作用发现过程规模化，在 8 种行为上自动产出了 6,575 个数据集（DSSE-1），其中 72% 可跨模型家族与参数量迁移，且人类研究者预测准确率仅 63%（随机为 50%）。

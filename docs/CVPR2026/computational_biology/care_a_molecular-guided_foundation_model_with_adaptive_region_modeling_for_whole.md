@@ -14,13 +14,17 @@ tags:
   - "RNA/蛋白质引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis
 
 **会议**: CVPR2026  
 **arXiv**: [2602.21637](https://arxiv.org/abs/2602.21637)  
 **代码**: [zdipath/CARE](https://github.com/zdipath/CARE)  
 **领域**: 计算生物  
-**关键词**: 计算病理学, 全切片图像分析, 基础模型, 自适应区域建模, 跨模态对齐, RNA/蛋白质引导
+**关键词**: 计算病理学, 全切片图像分析, 基础模型, 自适应区域建模, 跨模态对齐, RNA/蛋白质引导  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/](https://papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "spatial intelligence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents
 
 **会议**: NeurIPS 2025 (Datasets & Benchmarks)  
 **arXiv**: [2505.20148](https://arxiv.org/abs/2505.20148)  
 **代码**: [项目主页](https://mineanybuild.github.io/)  
 **领域**: 机器人  
-**关键词**: spatial planning, Minecraft, open-world agent, MLLM benchmark, spatial intelligence
+**关键词**: spatial planning, Minecraft, open-world agent, MLLM benchmark, spatial intelligence  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/](https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/)  
 
 ## 一句话总结
 

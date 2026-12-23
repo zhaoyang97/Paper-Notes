@@ -13,13 +13,17 @@ tags:
   - "语义不变水印"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualGuard: Dual-stream Large Language Model Watermarking Defense against Paraphrase and Spoofing Attack
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.16182](https://arxiv.org/abs/2512.16182)  
 **代码**: https://github.com/hlee-top/DualGuard  
 **领域**: LLM 安全 / 水印  
-**关键词**: 双流水印、Spoofing 攻击、Paraphrase 攻击、对抗式溯源、语义不变水印
+**关键词**: 双流水印、Spoofing 攻击、Paraphrase 攻击、对抗式溯源、语义不变水印  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/](https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/)  
 
 ## 一句话总结
 DualGuard 首次提出**双流水印**机制：用两个互补的标准 / 对抗水印头根据当前内容是"良性"还是"恶意"自适应地注入不同水印，使良性文本两路一致、恶意文本两路发散，从而在保持对 paraphrase 鲁棒的同时**首次能检测并溯源** piggyback spoofing 注入的恶意片段。

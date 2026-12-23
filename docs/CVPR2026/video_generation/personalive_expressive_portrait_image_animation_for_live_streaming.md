@@ -13,13 +13,17 @@ tags:
   - "直播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaLive! Expressive Portrait Image Animation for Live Streaming
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PersonaLive_Expressive_Portrait_Image_Animation_for_Live_Streaming_CVPR_2026_paper.html)  
 **代码**: https://github.com/GVCLab/PersonaLive  
 **领域**: 视频生成 / 肖像动画  
-**关键词**: 肖像动画, 扩散蒸馏, 流式生成, 实时推理, 直播
+**关键词**: 肖像动画, 扩散蒸馏, 流式生成, 实时推理, 直播  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/](https://papernotes.org/CVPR2026/video_generation/personalive_expressive_portrait_image_animation_for_live_streaming/)  
 
 ## 一句话总结
 PersonaLive 用「混合运动控制 + 少步外观蒸馏 + 微块自回归流式生成」三阶段方案，把扩散式肖像动画从需要 20+ 步去噪、每块秒级延迟的离线模型，压到 4 步去噪、15.82 FPS、0.253 秒延迟的实时直播可用状态，相比此前扩散方法加速 7–22×，且长序列时序稳定性还更好。

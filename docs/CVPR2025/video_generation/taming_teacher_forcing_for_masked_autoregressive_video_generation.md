@@ -12,13 +12,17 @@ tags:
   - "曝光偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Teacher Forcing for Masked Autoregressive Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.12389](https://arxiv.org/abs/2501.12389)  
 **代码**: [项目页面](https://MAGI-Video-Generation.Github.Io)  
 **领域**: Video Understanding / Video Generation  
-**关键词**: 视频生成, 自回归, 掩码建模, 教师强制, 曝光偏差
+**关键词**: 视频生成, 自回归, 掩码建模, 教师强制, 曝光偏差  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/](https://papernotes.org/CVPR2025/video_generation/taming_teacher_forcing_for_masked_autoregressive_video_generation/)  
 
 ## 一句话总结
 

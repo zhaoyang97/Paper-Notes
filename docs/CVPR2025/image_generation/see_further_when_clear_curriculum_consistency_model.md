@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See Further When Clear: Curriculum Consistency Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06295](https://arxiv.org/abs/2412.06295)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 一致性模型, 课程学习, 扩散蒸馏, 少步生成, Flow Matching
+**关键词**: 一致性模型, 课程学习, 扩散蒸馏, 少步生成, Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/](https://papernotes.org/CVPR2025/image_generation/see_further_when_clear_curriculum_consistency_model/)  
 
 ## 一句话总结
 

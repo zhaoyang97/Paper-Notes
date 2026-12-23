@@ -13,13 +13,17 @@ tags:
   - "分支扩散过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring Stochastic Dynamics with Growth from Cross-Sectional Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13197](https://arxiv.org/abs/2505.13197)  
 **代码**: 无  
 **领域**: 计算生物学 / 随机动力学推断  
-**关键词**: 概率流推断, Fokker-Planck方程, 细胞动力学, 最优传输, 分支扩散过程
+**关键词**: 概率流推断, Fokker-Planck方程, 细胞动力学, 最优传输, 分支扩散过程  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/](https://papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/)  
 
 ## 一句话总结
 

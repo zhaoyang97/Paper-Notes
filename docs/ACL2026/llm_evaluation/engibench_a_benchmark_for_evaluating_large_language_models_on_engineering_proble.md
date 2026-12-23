@@ -13,13 +13,17 @@ tags:
   - "扰动测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EngiBench: A Benchmark for Evaluating Large Language Models on Engineering Problem Solving
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.17677](https://arxiv.org/abs/2509.17677)  
 **代码**: https://github.com/AI4Engi/EngiBench  
 **领域**: LLM 评测 / 工程问题 / 推理基准  
-**关键词**: 工程推理、分层评测、可控变体、开放式建模、扰动测试
+**关键词**: 工程推理、分层评测、可控变体、开放式建模、扰动测试  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/](https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/)  
 
 ## 一句话总结
 提出 EngiBench——首个面向真实工程问题求解的多层级 LLM 评测基准，把任务按三档难度 (基础知识检索 → 上下文推理 → 开放式建模) 组织、配以三种受控变体 (扰动 / 知识增强 / 数学抽象)，覆盖三大工程子领域 1,760 题，发现即使 GPT-4.1 / Claude 3.7 Sonnet 在 Level 3 开放式工程任务上也明显落后于人类专家。

@@ -13,12 +13,16 @@ tags:
   - "特征适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural-Centric Video Processing Pipeline for Unified Multi-Task Inference
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Neural-Centric_Video_Processing_Pipeline_for_Unified_Multi-Task_Inference_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 视频编码 / 推理效率  
-**关键词**: 隐式神经表示, 视频编码, 多任务推理, 部分解码, 特征适配器
+**关键词**: 隐式神经表示, 视频编码, 多任务推理, 部分解码, 特征适配器  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/](https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/)  
 
 ## 一句话总结
 把视频直接编码成隐式神经表示（INR/NeRV），用 CKA 挑出"INR 中间层 ↔ 下游骨干网络注入点"的最佳配对，再训练极轻量的 1×1 卷积 Micro Adapter 做特征转换，从而在推理时**只解码到所需中间层**、跳过像素重建和骨干早期层，让同一份表示同时服务分类/检测/动作识别/字幕等多任务，端到端延迟最多降 89.5%、推理 FLOPs 最多降 29.9%。

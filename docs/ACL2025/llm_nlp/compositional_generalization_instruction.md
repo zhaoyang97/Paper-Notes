@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Compositional Generalization Capability of Large Language Models Considering Instruction Following Ability
 
 **会议**: ACL 2025  
 **arXiv**: [2506.15629](https://arxiv.org/abs/2506.15629)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 组合泛化, 指令遵循, 生成式常识推理, CommonGen, benchmark
+**关键词**: 组合泛化, 指令遵循, 生成式常识推理, CommonGen, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/](https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/)  
 
 ## 一句话总结
 

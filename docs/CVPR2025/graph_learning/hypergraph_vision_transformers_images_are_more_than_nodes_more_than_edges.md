@@ -13,13 +13,17 @@ tags:
   - "动态邻接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hypergraph Vision Transformers: Images are More than Nodes, More than Edges
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.08710](https://arxiv.org/abs/2504.08710)  
 **代码**: 无  
 **领域**: 图学习  
-**关键词**: 超图、Vision Transformer、高阶关系、虚拟顶点、动态邻接
+**关键词**: 超图、Vision Transformer、高阶关系、虚拟顶点、动态邻接  
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/](https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/)  
 
 ## 一句话总结
 提出HgVT，将层次化二部超图结构嵌入ViT中，通过主图像patch顶点和虚拟顶点的分离处理、动态余弦邻接构建和超边通信池三层注意力机制，无需聚类即可捕获patch间高阶语义关系，在ImageNet-1K上HgVT-Ti以7.7M参数达到76.2%准确率（超ViHGNN-Ti 1.9%），并在图像检索中达到73.23% mAP@10。

@@ -13,13 +13,17 @@ tags:
   - "梯度稀释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 当梯度相撞：多目标提示优化对 LLM 评判员的失效模式
 
 **会议**: ACL 2026  
 **arXiv**: [2605.26046](https://arxiv.org/abs/2605.26046)  
 **代码**: 无  
 **领域**: LLM / 提示优化  
-**关键词**: 多目标优化, 文本梯度, LLM 评判, 提示工程, 梯度稀释
+**关键词**: 多目标优化, 文本梯度, LLM 评判, 提示工程, 梯度稀释  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/](https://papernotes.org/ACL2026/llm_nlp/when_gradients_collide_failure_modes_of_multi-objective_prompt_optimization_for_/)  
 
 ## 一句话总结
 

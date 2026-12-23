@@ -13,13 +13,17 @@ tags:
   - "数字孪生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DENALI: A Dataset Enabling Non-Line-of-Sight Spatial Reasoning with Low-Cost LiDARs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Behari_DENALI_A_Dataset_Enabling_Non-Line-of-Sight_Spatial_Reasoning_with_Low-Cost_LiDARs_CVPR_2026_paper.html)  
 **代码**: 暂未明确开源（项目页 https://nikhilbehari.github.io/denali ）  
 **领域**: 3D表示与场景理解  
-**关键词**: 非视距感知、低成本LiDAR、瞬态成像、三次反射、数字孪生
+**关键词**: 非视距感知、低成本LiDAR、瞬态成像、三次反射、数字孪生  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/](https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/)  
 
 ## 一句话总结
 DENALI 是首个用约 10 美元消费级 flash LiDAR（ams TMF8828）采集的大规模真实「时空直方图」数据集——72,000 个隐藏物体场景、每个配一份物理渲染的数字孪生——并用它证明：消费级 LiDAR 丢弃的多次反射光子信号足以支撑数据驱动的非视距（NLOS）物体定位、形状分类与尺寸估计（定位 RMSE 0.046m、尺寸准确率 0.95）。

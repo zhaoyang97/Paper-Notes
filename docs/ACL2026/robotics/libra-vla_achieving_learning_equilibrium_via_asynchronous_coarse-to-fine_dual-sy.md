@@ -13,13 +13,17 @@ tags:
   - "coarse-to-fine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24921](https://arxiv.org/abs/2604.24921)  
 **代码**: <https://libra-vla.github.io/>  
 **领域**: VLA / 具身智能 / 双系统架构  
-**关键词**: 视觉语言动作模型、混合动作空间、双系统、异步执行、coarse-to-fine
+**关键词**: 视觉语言动作模型、混合动作空间、双系统、异步执行、coarse-to-fine  
+**网页版**: [https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/](https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/)  
 
 ## 一句话总结
 Libra-VLA 把机器人动作分解为"离散宏方向（macro-intent）+ 连续微姿态（micro-pose）"的混合动作空间，再用 System 2（VLM + 并行 coarse-action head）低频规划、System 1（diffusion transformer + 独立 SigLIP 编码器）高频精修，通过 intent buffer 实现真正异步执行，在 LIBERO 上拿到 97.2% SoTA、LIBERO-Plus 零样本 79.5%（比之前 OpenVLA-OFT+ 高 10 个点）。

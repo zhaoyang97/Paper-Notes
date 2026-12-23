@@ -13,13 +13,17 @@ tags:
   - "4K原生生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CubeComposer: Spatio-Temporal Autoregressive 4K 360° Video Generation from Perspective Video
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.04291](https://arxiv.org/abs/2603.04291)  
 **代码**: [项目主页](https://lg-li.github.io/project/cubecomposer)  
 **领域**: 视频生成 / 360°全景视频  
-**关键词**: 360°视频生成, 立方体映射, 时空自回归, 扩散模型, 4K原生生成
+**关键词**: 360°视频生成, 立方体映射, 时空自回归, 扩散模型, 4K原生生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/](https://papernotes.org/CVPR2026/video_generation/cubecomposer_spatio-temporal_autoregressive_4k_360_video_generation_from_perspec/)  
 
 ## 一句话总结
 

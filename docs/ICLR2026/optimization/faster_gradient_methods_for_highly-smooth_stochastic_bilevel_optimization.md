@@ -13,13 +13,17 @@ tags:
   - "complexity lower bound"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Gradient Methods for Highly-Smooth Stochastic Bilevel Optimization
 
 **会议**: ICLR2026  
 **arXiv**: [2509.02937](https://arxiv.org/abs/2509.02937)  
 **代码**: [GitHub](https://github.com/TrueNobility303/F2BA)  
 **领域**: 优化  
-**关键词**: bilevel optimization, stochastic optimization, finite difference, hyper-gradient estimation, complexity lower bound
+**关键词**: bilevel optimization, stochastic optimization, finite difference, hyper-gradient estimation, complexity lower bound  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/](https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/)  
 
 ## 一句话总结
 通过将 F2SA 方法重新解释为前向差分近似 hyper-gradient，提出利用高阶有限差分的 F2SA-p 方法族，在高阶光滑条件下将随机双层优化的 SFO 复杂度从 $\tilde{\mathcal{O}}(\epsilon^{-6})$ 改进至 $\tilde{\mathcal{O}}(p\epsilon^{-4-2/p})$，并证明了 $\Omega(\epsilon^{-4})$ 下界表明该方法在 $p$ 足够大时近乎最优。

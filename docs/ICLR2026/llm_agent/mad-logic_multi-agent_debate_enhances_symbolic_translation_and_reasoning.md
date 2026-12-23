@@ -13,6 +13,9 @@ tags:
   - "多数投票"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAD-Logic: Multi-Agent Debate Enhances Symbolic Translation and Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yhc-666/MAD-Logic](https://github.com/yhc-666/MAD-Logic)  
 **领域**: LLM Agent  
 **关键词**: 逻辑推理, 符号翻译, 多智能体辩论, 稀疏通信, 多数投票  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/](https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/)  
 
 ## 一句话总结
 让多个智能体把同一道逻辑题翻译成 LP/FOL/SAT 三种符号语言、再让"求解器派"和"自然语言派"多轮辩论后多数投票，并用基于置信度与信息增益的稀疏通信剪掉无用交流，从而在逻辑问答上同时拿到强推理与强鲁棒，还更省 token。

@@ -13,12 +13,16 @@ tags:
   - "非归一化似然"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Type-Compliant Adaptation Cascades: Adapting Programmatic LM Workflows to Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aJmXct3igl](https://openreview.net/forum?id=aJmXct3igl)  
 **领域**: Agent / LLM 工作流  
-**关键词**: 类型化概率程序, LM 工作流适配, PEFT, MC-EM, 非归一化似然
+**关键词**: 类型化概率程序, LM 工作流适配, PEFT, MC-EM, 非归一化似然  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/](https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/)  
 
 ## 一句话总结
 本文把由多个 LLM 调用 + 确定性逻辑串成的工作流，整体重铸成一个"有类型的非归一化概率程序"，用轻量 PEFT 适配器作为可学习参数、配上一套丢掉配分函数梯度也证明无偏的 TACSTaR（MC-EM）训练算法，使整条管线能端到端梯度训练，在 FinQA、MGSM-SymPy 等结构化推理任务上大幅超过 DSPy 这类离散提示优化基线。

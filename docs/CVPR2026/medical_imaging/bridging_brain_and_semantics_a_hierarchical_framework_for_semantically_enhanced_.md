@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Brain and Semantics: A Hierarchical Framework for Semantically Enhanced fMRI-to-Video Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.14569](https://arxiv.org/abs/2605.14569)  
 **代码**: 无（论文未提供）  
 **领域**: 医学图像 / 脑解码 / 视频生成  
-**关键词**: fMRI 视频重建, 脑解码, 语义富集, 记忆混合, 扩散模型
+**关键词**: fMRI 视频重建, 脑解码, 语义富集, 记忆混合, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/](https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/)  
 
 ## 一句话总结
 CineNeuron 借鉴大脑「自下而上感知 + 自上而下记忆」的双通路机制，先用多任务对齐把含噪 fMRI 信号映射到同时编码图像/文本/动作/类别的语义空间，再用 Mixture-of-Memories 从历史样本里检索并融合多模态「记忆」来补全细节，最终驱动视频扩散模型，在 cc2017 与 CineBrain 两个 fMRI-to-video 基准上全面超越 SOTA。

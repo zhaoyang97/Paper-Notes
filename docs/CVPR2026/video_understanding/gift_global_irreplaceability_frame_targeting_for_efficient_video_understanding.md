@@ -13,13 +13,17 @@ tags:
   - "长视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFT: Global Irreplaceability Frame Targeting for Efficient Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_GIFT_Global_Irreplaceability_Frame_Targeting_for_Efficient_Video_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库）  
 **领域**: 视频理解 / 视频大模型效率  
-**关键词**: 关键帧选择, 视频VLM, 训练免费, 全局不可替代性, 长视频理解
+**关键词**: 关键帧选择, 视频VLM, 训练免费, 全局不可替代性, 长视频理解  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/gift_global_irreplaceability_frame_targeting_for_efficient_video_understanding/)  
 
 ## 一句话总结
 GIFT 是一个免训练的关键帧选择框架，把"选哪些帧喂给视频大模型"从贪心式逐帧加点，重构成全局评估每一帧的"不可替代性"（相关性高 × 在更相关帧中视觉上孤立），再用"预算自适应精化"随帧预算增大逐步补回时序上下文，在 LLaVA-Video-7B 上相比均匀采样最高平均提升 12.5%。

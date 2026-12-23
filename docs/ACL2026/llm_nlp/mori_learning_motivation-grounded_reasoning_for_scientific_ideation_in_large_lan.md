@@ -13,13 +13,17 @@ tags:
   - "对比语义增益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRI: Learning Motivation-Grounded Reasoning for Scientific Ideation in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2603.19044](https://arxiv.org/abs/2603.19044)  
 **代码**: 见论文 GitHub（论文内提到 "The code is available on GitHub"，未给具体地址）  
 **领域**: 科学创意 / LLM 推理 / RL for Reasoning  
-**关键词**: 科学 Ideation, Motivation-grounded Reasoning, GRPO, 熵感知信息增益, 对比语义增益
+**关键词**: 科学 Ideation, Motivation-grounded Reasoning, GRPO, 熵感知信息增益, 对比语义增益  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/](https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/)  
 
 ## 一句话总结
 把科学 ideation 显式建模为「context → motivation → reasoning → method」的两阶段条件推理任务，在 SFT 冷启动基础上用 GRPO + 一对新型可验证奖励（**熵感知信息增益 EAIG** + **对比语义增益 CSG**）训练 14B 模型，让其在 ICLR/NeurIPS 留出测试集上同时超越 GPT-4o、Claude-3.5-Sonnet 与 AI-Scientist-V2 等 agentic 框架。

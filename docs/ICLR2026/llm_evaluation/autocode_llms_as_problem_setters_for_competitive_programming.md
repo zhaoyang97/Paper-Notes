@@ -13,6 +13,9 @@ tags:
   - "一致性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoCode: LLMs as Problem Setters for Competitive Programming
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评估 / 代码智能  
 **关键词**: 竞赛编程, 测试用例生成, 问题生成, RLVR 验证器, 一致性评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/](https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/)  
 
 ## 一句话总结
 AutoCode 用「Validator-Generator-Checker(-Interactor)」闭环多角色框架，让 LLM 既能为已有竞赛题生成接近官方判罚 99% 一致性的测试数据，又能从种子题出发、通过「参考解 vs 暴力解」双重验证自动生成被 Grandmaster 认可为比赛级别的新题。

@@ -13,13 +13,17 @@ tags:
   - "多模态动作分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching Policy Gradients
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eoEmoKoQpJ](https://openreview.net/forum?id=eoEmoKoQpJ)  
 **代码**: 论文承诺开源（待确认）  
 **领域**: 强化学习 / 扩散策略 / Flow Matching  
-**关键词**: Flow Matching, 策略梯度, PPO, 扩散策略, 多模态动作分布
+**关键词**: Flow Matching, 策略梯度, PPO, 扩散策略, 多模态动作分布  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/](https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/)  
 
 ## 一句话总结
 本文提出 **Flow Policy Optimization (FPO)**，把条件 flow matching 损失直接塞进 PPO-clip 框架，用「新旧策略 CFM 损失之差的指数」当作似然比的代理，从而能在不计算流模型精确似然、也不绑定任何采样器的前提下，用纯 on-policy 策略梯度从零训练扩散/流式策略，在连续控制和欠条件人形控制上达到甚至超过高斯策略。

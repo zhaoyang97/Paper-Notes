@@ -13,13 +13,17 @@ tags:
   - "context length vulnerability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Really Matters in Many-Shot Attacks? An Empirical Study of Long-Context Vulnerabilities in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19773](https://arxiv.org/abs/2505.19773)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: many-shot jailbreaking, 长上下文, LLM 安全, 对齐, context length vulnerability
+**关键词**: many-shot jailbreaking, 长上下文, LLM 安全, 对齐, context length vulnerability  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/](https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/)  
 
 ## 一句话总结
 系统分析 Many-Shot Jailbreaking（MSJ）攻击的关键因素，发现上下文长度是攻击成功的决定性因素，而内容的有害性、主题、格式几乎不重要——即使重复安全内容、随机无意义文本（Lorem Ipsum）都能在长上下文下突破模型安全对齐。

@@ -13,13 +13,17 @@ tags:
   - "排序优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QUE0CuClXe](https://openreview.net/forum?id=QUE0CuClXe)  
 **代码**: https://github.com/viscom-tongji/WS-COC  
 **领域**: 目标计数 / 多模态VLM / 弱监督学习  
-**关键词**: 类无关计数、弱监督、MLLM、对话式课程学习、排序优化
+**关键词**: 类无关计数、弱监督、MLLM、对话式课程学习、排序优化  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/](https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/)  
 
 ## 一句话总结
 WS-COC 是首个用多模态大模型（MLLM）做弱监督类无关目标计数的框架，只用图像级总数作监督，靠"二分对话调优 + 比较排序优化 + 全局局部融合"三个简单策略把 MLLM 的计数能力激活出来，在 FSC-147 等四个数据集上逼近甚至超过部分点级监督的全监督方法。

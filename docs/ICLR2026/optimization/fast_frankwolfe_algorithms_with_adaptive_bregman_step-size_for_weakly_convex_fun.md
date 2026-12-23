@@ -15,6 +15,9 @@ tags:
   - "线性收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Frank–Wolfe Algorithms with Adaptive Bregman Step-Size for Weakly Convex Functions
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 基于 [FrankWolfe.jl](https://github.com/ZIB-IOL/FrankWolfe.jl)（评估代码随附 supplementary）  
 **领域**: optimization  
 **关键词**: Frank–Wolfe, 条件梯度法, Bregman 距离, 相对光滑(L-smad), 弱凸优化, 自适应步长, 线性收敛  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/](https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/)  
 
 ## 一句话总结
 把 Frank–Wolfe 算法从"梯度 Lipschitz + 凸"的经典假设里解放出来——只要目标函数对某个核生成距离满足"相对光滑(L-smad)"且弱凸，本文用自适应 Bregman 步长就能在凸/非凸下给出从次线性到线性的收敛保证，并首次为一类非凸问题证明了 FW 的局部线性收敛。

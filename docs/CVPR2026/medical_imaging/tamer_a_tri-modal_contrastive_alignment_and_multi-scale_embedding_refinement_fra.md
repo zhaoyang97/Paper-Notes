@@ -13,13 +13,17 @@ tags:
   - "报告引导细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/tamer_a_tri-modal_contrastive_alignment_and_multi-scale_embedding_refinement_fra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/tamer_a_tri-modal_contrastive_alignment_and_multi-scale_embedding_refinement_fra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAMER: A Tri-Modal Contrastive Alignment and Multi-Scale Embedding Refinement Framework for Zero-Shot ECG Diagnosis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_TAMER_A_Tri-Modal_Contrastive_Alignment_and_Multi-Scale_Embedding_Refinement_Framework_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhouxw12345/TAMER  
 **领域**: 医学图像 / 自监督表示学习  
-**关键词**: 心电图诊断, 零样本, 三模态对比学习, 时频对齐, 报告引导细化
+**关键词**: 心电图诊断, 零样本, 三模态对比学习, 时频对齐, 报告引导细化  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/tamer_a_tri-modal_contrastive_alignment_and_multi-scale_embedding_refinement_fra/](https://papernotes.org/CVPR2026/medical_imaging/tamer_a_tri-modal_contrastive_alignment_and_multi-scale_embedding_refinement_fra/)  
 
 ## 一句话总结
 TAMER 把心电图（ECG）波形、STFT 频谱图和临床诊断报告当成三个互补模态做自监督预训练，通过"时-频"全局/局部对齐 + "报告锚定"的诊断级与波形级细化，在三个公开数据集上拿到了零样本分类（平均 AUC 81.2%）和跨域迁移（83.1%）的 SOTA。

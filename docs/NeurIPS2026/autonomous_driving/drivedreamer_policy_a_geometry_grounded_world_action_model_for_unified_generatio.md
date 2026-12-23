@@ -12,13 +12,17 @@ tags:
   - "端到端规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveDreamer-Policy: A Geometry-Grounded World–Action Model for Unified Generation and Planning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.01765](https://arxiv.org/abs/2604.01765)  
 **代码**: [https://drivedreamer-policy.github.io/](https://drivedreamer-policy.github.io/)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶, 世界动作模型, 深度生成, 视频扩散, 端到端规划
+**关键词**: 自动驾驶, 世界动作模型, 深度生成, 视频扩散, 端到端规划  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/](https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/)  
 
 ## 一句话总结
 DriveDreamer-Policy 将大语言模型与轻量级生成专家统一集成，通过引入显式单目深度生成构建 3D 几何脚手架，以因果式「深度→视频→动作」信息流实现了高质量环境想象与鲁棒端到端运动规划。

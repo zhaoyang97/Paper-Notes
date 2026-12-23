@@ -13,13 +13,17 @@ tags:
   - "模型在环验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EntropyLong: Effective Long-Context Training via Predictive Uncertainty
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SFXX5Pjl5K](https://openreview.net/forum?id=SFXX5Pjl5K)  
 **代码**: 待确认（论文声明将开源数据集）  
 **领域**: LLM效率  
-**关键词**: 长上下文训练、预测熵、信息增益、数据构造、模型在环验证
+**关键词**: 长上下文训练、预测熵、信息增益、数据构造、模型在环验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/](https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/)  
 
 ## 一句话总结
 EntropyLong 用模型自身的预测熵定位"信息缺口"，检索远端上下文并**实测它能否降低该位置的熵**，只保留真正带来信息增益的依赖来拼接 128K 训练样本，从而构造出"被验证过的"长程依赖，在 RULER 和 LongBench-v2 上显著超越启发式数据构造方法。

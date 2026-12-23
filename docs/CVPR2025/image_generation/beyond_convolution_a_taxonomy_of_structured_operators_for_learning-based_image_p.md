@@ -14,13 +14,17 @@ tags:
   - "分类学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Convolution: A Taxonomy of Structured Operators for Learning-Based Image Processing
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12067](https://arxiv.org/abs/2603.12067)  
 **代码**: 待确认  
 **领域**: 图像处理 / 综述  
-**关键词**: 卷积替代算子, SVD去噪, 自适应权重卷积, F-transform, 注意力机制, 分类学
+**关键词**: 卷积替代算子, SVD去噪, 自适应权重卷积, F-transform, 注意力机制, 分类学  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/](https://papernotes.org/CVPR2025/image_generation/beyond_convolution_a_taxonomy_of_structured_operators_for_learning-based_image_p/)  
 
 ## 一句话总结
 

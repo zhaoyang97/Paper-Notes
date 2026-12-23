@@ -13,13 +13,17 @@ tags:
   - "组合式训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Decompositional Human Motion Generation with Energy-Based Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Towards_Decompositional_Human_Motion_Generation_with_Energy-Based_Diffusion_Models_CVPR_2026_paper.html)  
 **项目页**: https://jiro-zhang.github.io/DeMoGen/  
 **领域**: 人体动作生成 / 扩散模型  
-**关键词**: 文本到动作、能量扩散、动作分解、概念重组、组合式训练
+**关键词**: 文本到动作、能量扩散、动作分解、概念重组、组合式训练  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/](https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/)  
 
 ## 一句话总结
 DeMoGen 把"文本生成人体动作"反过来做——用能量扩散模型在没有分解级真值的情况下，把一段整体动作拆成若干语义可解释的动作概念（如"走 Z 字形"+"挥左手"），再让这些概念自由重组生成训练集里没见过的新动作，同时在 HumanML3D 与 MTT 的文本到动作、组合、多概念三类任务上都拿到提升。

@@ -13,6 +13,9 @@ tags:
   - "幻觉检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Heads: Robust Evidence Identification for Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [Xuan-Van/ExpertHead](https://github.com/Xuan-Van/ExpertHead)  
 **领域**: 信息检索 / 注意力可解释性  
 **关键词**: 注意力头、证据识别、位置敏感、文档排序、幻觉检测  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/](https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/)  
 
 ## 一句话总结
 通过在文档排列扰动下统计注意力分布，作者发现一小撮"专家头（Expert Heads）"无论金标文档放在哪里都稳定地把注意力压在它身上，并把这些头的投票用作零训练的文档检索与排序信号，在 HotpotQA / 2Wiki / MuSiQue 上大幅超过稠密检索器。

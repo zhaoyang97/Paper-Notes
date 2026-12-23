@@ -13,13 +13,17 @@ tags:
   - "轨迹诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean4Agent: Formal Modeling and Verification for Agent Workflow and Trajectory
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06523](https://arxiv.org/abs/2606.06523)  
 **代码**: [https://github.com/RickySkywalker/Lean4Agent](https://github.com/RickySkywalker/Lean4Agent)  
 **领域**: LLM Agent  
-**关键词**: 智能体工作流, 形式化验证, Lean4, 依值类型论, 轨迹诊断
+**关键词**: 智能体工作流, 形式化验证, Lean4, 依值类型论, 轨迹诊断  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/](https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/)  
 
 ## 一句话总结
 首个基于依赖类型论证明助手 Lean4 的大模型智能体工作流建模与验证框架，构建了涵盖结构、静态语义与运行时轨迹的三层库 FormalAgentLib，并通过形式化引导的演化机制 LeanEvolve 实现工作流的闭环自愈与修复。

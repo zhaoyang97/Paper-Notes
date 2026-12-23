@@ -13,13 +13,17 @@ tags:
   - "AI for Science"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo-Expert: 用 LoRA 把 8B 模型微调成专家级地质推理 LLM
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24844](https://arxiv.org/abs/2605.24844)  
 **代码**: 论文未提供  
 **领域**: 领域适配 / 科学 LLM / 地质推理  
-**关键词**: 地质 LLM, LoRA, 指令合成, CoT, AI for Science
+**关键词**: 地质 LLM, LoRA, 指令合成, CoT, AI for Science  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/](https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/)  
 
 ## 一句话总结
 Geo-Expert 把 11,518 条从五本地质学经典教科书蒸馏出的 CoT-enhanced 指令数据用 LoRA 微调 Qwen3-8B/32B 和 Gemma-3-27B；在 Geo-Eval（387 hard boundary 题）上 Qwen3-8B-geo 平均 6.27 超过 Llama-3.1-70B-Instruct（4.12）和 GPT-4o（5.93），Qwen3-32B-geo 6.82 接近 GPT-5.4（7.15）；证明 high-quality domain alignment 比 scaling 重要。

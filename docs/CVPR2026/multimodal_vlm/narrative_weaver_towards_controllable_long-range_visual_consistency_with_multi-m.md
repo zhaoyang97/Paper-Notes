@@ -13,13 +13,17 @@ tags:
   - "电商广告"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Narrative Weaver: Towards Controllable Long-Range Visual Consistency with Multi-Modal Conditioning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.06688](https://arxiv.org/abs/2603.06688)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 长程视觉一致性, 叙事生成, AR+Diffusion, Memory Bank, 电商广告
+**关键词**: 长程视觉一致性, 叙事生成, AR+Diffusion, Memory Bank, 电商广告  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/](https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/)  
 
 ## 一句话总结
 提出 Narrative Weaver 框架，结合 MLLM 的叙事规划与扩散模型的精细生成，通过可学习查询和动态 Memory Bank 实现多模态条件下的长程视觉一致性生成，并构建首个电商广告视频分镜数据集 EAVSD（330K+ 图像）。

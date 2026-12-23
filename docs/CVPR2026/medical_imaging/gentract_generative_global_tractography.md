@@ -13,6 +13,9 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenTract: Generative Global Tractography
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/alecsargood/GenTract  
 **领域**: 医学图像 / 扩散模型  
 **关键词**: 脑白质纤维束追踪, 全局 tractography, 条件生成, 扩散模型, Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/](https://papernotes.org/CVPR2026/medical_imaging/gentract_generative_global_tractography/)  
 
 ## 一句话总结
 GenTract 把脑白质纤维束追踪（tractography）从"一步步沿局部方向走"的局部搜索，改写成"以整脑 dMRI 为条件、一次并行采样出整条流线坐标"的全局条件生成任务，用 VAE 编码 fODF + 条件 Transformer（Diffusion / Flow Matching），在高质量数据上精度做到 SOTA，在低分辨率/噪声场景下比次优方法高出最多约 3.5 倍。

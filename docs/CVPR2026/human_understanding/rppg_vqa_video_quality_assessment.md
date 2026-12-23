@@ -13,13 +13,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # rPPG-VQA: A Video Quality Assessment Framework for Unsupervised rPPG Training
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.11156](https://arxiv.org/abs/2604.11156)  
 **代码**: [https://github.com/Tianyang-Dai/rPPG-VQA](https://github.com/Tianyang-Dai/rPPG-VQA)  
 **领域**: 人体理解  
-**关键词**: 远程光体积描记, 视频质量评估, 无监督学习, 多模态大语言模型, 数据筛选
+**关键词**: 远程光体积描记, 视频质量评估, 无监督学习, 多模态大语言模型, 数据筛选  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/](https://papernotes.org/CVPR2026/human_understanding/rppg_vqa_video_quality_assessment/)  
 
 ## 一句话总结
 rPPG-VQA 提出首个面向远程心率检测（rPPG）的视频质量评估框架，结合信号级多方法共识 SNR 和场景级 MLLM 干扰识别，配合两阶段自适应采样策略筛选野外视频构建训练集。

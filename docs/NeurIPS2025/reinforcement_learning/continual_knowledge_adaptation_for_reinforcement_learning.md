@@ -13,13 +13,17 @@ tags:
   - "knowledge merging"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Knowledge Adaptation for Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19314](https://arxiv.org/abs/2510.19314)  
 **代码**: [GitHub](https://github.com/Fhujinwu/CKA-RL)  
 **领域**: 强化学习 / 持续学习  
-**关键词**: continual RL, knowledge vector, catastrophic forgetting, forward transfer, knowledge merging
+**关键词**: continual RL, knowledge vector, catastrophic forgetting, forward transfer, knowledge merging  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/continual_knowledge_adaptation_for_reinforcement_learning/)  
 
 ## 一句话总结
 提出 CKA-RL，为每个任务维护知识向量（task-specific knowledge vector），通过 softmax 加权的动态知识适配和自适应知识合并机制，在三个持续 RL 基准上实现 4.20% 的整体性能提升和 8.02% 的前向迁移提升。

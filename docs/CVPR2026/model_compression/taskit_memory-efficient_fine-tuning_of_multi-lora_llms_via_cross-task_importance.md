@@ -13,13 +13,17 @@ tags:
   - "显存预算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaskIT: Memory-Efficient Fine-Tuning of Multi-LoRA LLMs via Cross-Task Importance Transfer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_TaskIT_Memory-Efficient_Fine-Tuning_of_Multi-LoRA_LLMs_via_Cross-Task_Importance_Transfer_CVPR_2026_paper.html)  
 **代码**: https://github.com/haojuns/TaskIT  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 多LoRA、稀疏微调、端侧部署、跨任务迁移、显存预算
+**关键词**: 多LoRA、稀疏微调、端侧部署、跨任务迁移、显存预算  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/](https://papernotes.org/CVPR2026/model_compression/taskit_memory-efficient_fine-tuning_of_multi-lora_llms_via_cross-task_importance/)  
 
 ## 一句话总结
 TaskIT 在显存受限的端侧设备上为多 LoRA 大模型适配新任务：它先用「跨任务迁移」在不训练任何新模块的前提下预测每个候选 LoRA 位置的重要性，再用「块级显存预测器」准确估出 Transformer 上的激活显存，最后用动态规划调度器在显存预算内挑选 LoRA 的位置、数量和秩，从而拿到比 Zero-FT / non-LoRA / 现有 LoRA 微调更好的精度-显存折中。

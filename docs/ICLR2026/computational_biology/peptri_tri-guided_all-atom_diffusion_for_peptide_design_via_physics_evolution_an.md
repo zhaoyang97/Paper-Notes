@@ -13,13 +13,17 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PepTri: 物理、进化与互信息三重引导的全原子扩散肽设计
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yQlTgHo1um](https://openreview.net/forum?id=yQlTgHo1um)  
 **代码**: https://github.com/aigensciences/PepTri  
 **领域**: 计算生物 / 扩散模型 / 蛋白肽设计  
-**关键词**: 肽设计, 全原子扩散, SE(3)等变, 物理引导, 互信息
+**关键词**: 肽设计, 全原子扩散, SE(3)等变, 物理引导, 互信息  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/](https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/)  
 
 ## 一句话总结
 PepTri 在一个 SE(3) 等变的潜空间里把肽的序列和三维结构一起做扩散生成，并在去噪过程中同时注入物理、进化和互信息三路引导，让生成的肽既物理稳定、又进化上合理、还序列-结构自洽，在多个肽-蛋白设计基准上取得 SOTA。

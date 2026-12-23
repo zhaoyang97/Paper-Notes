@@ -13,13 +13,17 @@ tags:
   - "风格一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infinite-Story: A Training-Free Consistent Text-to-Image Generation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13002](https://arxiv.org/abs/2511.13002)  
 **代码**: 无  
 **领域**: 图像生成 / 一致性生成  
-**关键词**: 一致性文本到图像生成, 视觉故事, 自回归生成, training-free, 风格一致性
+**关键词**: 一致性文本到图像生成, 视觉故事, 自回归生成, training-free, 风格一致性  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/](https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/)  
 
 ## 一句话总结
 基于 scale-wise 自回归模型（Infinity），通过三个 training-free 技术——Identity Prompt Replacement（消除文本编码器的上下文偏差）、Adaptive Style Injection（参考图像特征注入）和 Synchronized Guidance Adaptation（同步 CFG 两个分支），实现了身份与风格一致的多图像生成，速度比扩散模型快 6 倍（1.72 秒/张）。

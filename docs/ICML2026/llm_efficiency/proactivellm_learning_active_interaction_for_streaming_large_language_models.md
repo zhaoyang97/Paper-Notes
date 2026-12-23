@@ -13,6 +13,9 @@ tags:
   - "内生信号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProactiveLLM: Learning Active Interaction for Streaming Large Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文声明开源,仓库链接见正文末尾  
 **领域**: LLM效率 / 流式生成  
 **关键词**: 流式LLM, 主动交互, 掩码流式建模, 自蒸馏, 内生信号  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/](https://papernotes.org/ICML2026/llm_efficiency/proactivellm_learning_active_interaction_for_streaming_large_language_models/)  
 
 ## 一句话总结
 ProactiveLLM 让流式 LLM 用自己的内部状态（注意力或预测熵）来决定"什么时候该开口"，靠掩码流式建模 + 同步特权自蒸馏在不依赖任何外部对齐标注的前提下学会感知"语义已经够了没"，把交互延迟显著压下去的同时几乎不掉点。

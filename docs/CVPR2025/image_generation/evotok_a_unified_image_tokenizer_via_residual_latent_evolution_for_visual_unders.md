@@ -13,13 +13,17 @@ tags:
   - "多模态LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoTok: A Unified Image Tokenizer via Residual Latent Evolution for Visual Understanding and Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12108](https://arxiv.org/abs/2603.12108)  
 **代码**: [https://github.com/VisionXLab/EvoTok](https://github.com/VisionXLab/EvoTok)  
 **领域**: 图像生成 / 多模态  
-**关键词**: 统一图像Tokenizer, 残差量化, 视觉理解与生成, VQ-VAE, 多模态LLM
+**关键词**: 统一图像Tokenizer, 残差量化, 视觉理解与生成, VQ-VAE, 多模态LLM  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/](https://papernotes.org/CVPR2025/image_generation/evotok_a_unified_image_tokenizer_via_residual_latent_evolution_for_visual_unders/)  
 
 ## 一句话总结
 EvoTok 提出了一种基于残差潜在演化（Residual Latent Evolution）的统一图像 tokenizer，通过在共享潜空间中级联残差向量量化，使表示从浅层的像素级细节渐进演化到深层的语义级抽象，在仅用 13M 图像训练的情况下实现了 0.43 rFID 的重建质量，并在 7/9 个理解 benchmark 和 GenEval/GenAI-Bench 上取得优异效果。

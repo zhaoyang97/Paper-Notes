@@ -13,6 +13,9 @@ tags:
   - "后训练压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeSTD: LLM Compression via Learning-based Sparse Tensor Decomposition
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 张量分解 / LLM  
 **关键词**: Tucker 分解, 稀疏核张量, 数据无关压缩, 多头注意力, 后训练压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/](https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/)  
 
 ## 一句话总结
 LeSTD 把一层多头注意力的 Q/K/V/O 权重打包成一个四阶张量做"跨头共享"的 Tucker 分解，再用一个有闭式重要性分数支撑的剪枝把稠密核张量稀疏化，从而突破张量分解方法的"稠密核瓶颈"，在更高压缩率下保住精度，并能直接在压缩域上推理。

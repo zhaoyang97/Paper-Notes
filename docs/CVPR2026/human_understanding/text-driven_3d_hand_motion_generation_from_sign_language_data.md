@@ -13,13 +13,17 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Driven 3D Hand Motion Generation from Sign Language Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bensabath_Text-Driven_3D_Hand_Motion_Generation_from_Sign_Language_Data_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://imagine.enpc.fr/~leore.bensabath/HandMDM，作者承诺开源模型与数据）  
 **领域**: 人体理解  
-**关键词**: 手部动作生成, 文本条件扩散, 手语数据, 数据规模化, SMPL-X
+**关键词**: 手部动作生成, 文本条件扩散, 手语数据, 数据规模化, SMPL-X  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/](https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/)  
 
 ## 一句话总结
 本文借助大规模手语视频 + 手语词典 + LLM，自动构建了 130 万条「文本-3D手部动作」配对数据集 BOBSL3DT，并在其上训练出能由自由文本描述（手型、位置、手指/手臂运动）驱动的手部动作扩散模型 HandMDM，且对未见手势、异种手语乃至非手语手部动作都有不错的泛化。

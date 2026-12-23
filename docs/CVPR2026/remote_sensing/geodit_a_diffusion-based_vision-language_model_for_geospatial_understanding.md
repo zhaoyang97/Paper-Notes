@@ -13,13 +13,17 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDiT: A Diffusion-based Vision-Language Model for Geospatial Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GeoDiT_A_Diffusion-based_Vision-Language_Model_for_Geospatial_Understanding_CVPR_2026_paper.html)  
 **代码**: 论文称资源可在项目页获取，未给出明确仓库链接（⚠️ 以原文为准）  
 **领域**: 遥感 / 多模态VLM / 扩散模型  
-**关键词**: 遥感VLM, 离散扩散, 并行解码, 掩码-预测, 视觉定位
+**关键词**: 遥感VLM, 离散扩散, 并行解码, 掩码-预测, 视觉定位  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/](https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/)  
 
 ## 一句话总结
 GeoDiT 把遥感图像的文本生成从「自回归逐 token」改成「离散扩散并行迭代去噪」，用 SigLIP-2 视觉条件 + LLaDA-8B 双向 Transformer 一次性预测整句再低置信度重掩码精修，在多目标检测、视觉定位、图像描述等需要结构化输出的任务上刷出新 SOTA。

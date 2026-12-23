@@ -13,6 +13,9 @@ tags:
   - "端到端学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Laplacian Matrix Guided Superpixel Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jeremyJJB/Differentiable-Laplacian-Matrix-Guided-Superpixel-Segmentation  
 **领域**: 语义分割  
 **关键词**: 超像素分割, 图拉普拉斯, 连通性, 可微后处理, 端到端学习  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/](https://papernotes.org/CVPR2026/segmentation/differentiable_laplacian_matrix_guided_superpixel_segmentation/)  
 
 ## 一句话总结
 针对深度超像素模型必须靠不可微的「强制连通(EC)」后处理才能消掉碎片的痛点，本文提出一个完全可微、与模型无关的图拉普拉斯损失（外加最小语义距离损失和加权重建损失），在训练中就把超像素逼向连通，几乎不掉 ASA 的同时大幅减少碎片，朝「去掉后处理、真正端到端」迈了一步。

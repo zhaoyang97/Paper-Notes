@@ -13,13 +13,17 @@ tags:
   - "一致性约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Unsupervised Cross-Modal Flow Estimation: Learning from Decoupled Optimization and Consistency Constraint
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7kZQsiy36f](https://openreview.net/forum?id=7kZQsiy36f)  
 **代码**: https://github.com/RM-Zhang/DCFlow  
 **领域**: 自监督学习 / 跨模态光流估计  
-**关键词**: 跨模态光流, 自监督, 解耦优化, 数据合成, 一致性约束
+**关键词**: 跨模态光流, 自监督, 解耦优化, 数据合成, 一致性约束  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/](https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/)  
 
 ## 一句话总结
 DCFlow 把无监督跨模态光流估计从"只靠外观相似度隐式学"改成"解耦优化 + 显式运动监督"：用几何感知的单图数据合成给光流网络造出可靠的合成光流标签，让模态迁移网络和光流网络各练各的子任务，再用跨模态一致性约束把两者联合微调，在五个真实跨模态数据集上把 EPE 大幅压低并刷到无监督方法 SOTA。

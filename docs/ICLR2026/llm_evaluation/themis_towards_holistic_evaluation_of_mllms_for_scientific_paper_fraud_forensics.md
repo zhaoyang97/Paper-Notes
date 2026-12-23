@@ -13,13 +13,17 @@ tags:
   - "多任务基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # THEMIS: Towards Holistic Evaluation of MLLMs for Scientific Paper Fraud Forensics
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y3UkklvoW9](https://openreview.net/forum?id=y3UkklvoW9)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/THEMIS （含项目页与 HuggingFace 数据集）  
 **领域**: 多模态VLM评测 / 学术造假取证 / 视觉鉴伪基准  
-**关键词**: MLLM 评测, 图像鉴伪, 学术造假, 视觉推理, 多任务基准
+**关键词**: MLLM 评测, 图像鉴伪, 学术造假, 视觉推理, 多任务基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/](https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/)  
 
 ## 一句话总结
 THEMIS 构建了一个面向「学术论文图像造假取证」的多任务基准（4054 道题、5 类造假手法、16 种细粒度篡改操作、7 个真实学术场景），把造假类型映射到 5 种专家级视觉推理能力，对 16 个主流 MLLM 做体检，发现连最强的 GPT-5 综合分也只有 56.15%，揭示当前模型在复杂真实场景下「鉴伪」能力的系统性短板。

@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Style Experts for Diverse Image Stylization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Mixture_of_Style_Experts_for_Diverse_Image_Stylization_CVPR_2026_paper.html)  
 **代码**: https://hh-lg.github.io/StyleExpert-Page/ (项目页)  
 **领域**: 图像生成 / 风格迁移  
-**关键词**: 风格迁移, 混合专家(MoE), 风格编码器, 扩散Transformer, LoRA
+**关键词**: 风格迁移, 混合专家(MoE), 风格编码器, 扩散Transformer, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/](https://papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/)  
 
 ## 一句话总结
 StyleExpert 用「对比学习预训练的风格编码器 + 相似度感知路由的 MoE-LoRA 适配器」改造扩散 Transformer，让风格迁移不再退化成简单的颜色搬运，而能真正迁移纹理、笔触、材质等语义级风格；并配套构建了一个 50 万级语义-颜色更均衡的 content-style-stylized 三元组数据集，在 Qwen 语义分等指标上大幅领先现有方法。

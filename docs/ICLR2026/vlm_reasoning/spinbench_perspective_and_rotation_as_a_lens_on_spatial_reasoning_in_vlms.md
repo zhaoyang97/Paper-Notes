@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25390](https://arxiv.org/abs/2509.25390)  
 **代码**: [https://spinbench25.github.io/](https://spinbench25.github.io/)  
 **领域**: 多模态视觉语言模型 (Multimodal VLM)  
-**关键词**: 空间推理, 视角转换, 心理旋转, 视觉语言模型, benchmark
+**关键词**: 空间推理, 视角转换, 心理旋转, 视觉语言模型, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/](https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/)  
 
 ## 一句话总结
 

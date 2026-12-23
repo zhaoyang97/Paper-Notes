@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nnN2TKlS5C](https://openreview.net/forum?id=nnN2TKlS5C)  
 **代码**: https://github.com/Donya-Jafari/DAK-UCB  
 **领域**: 学习理论 / 上下文老虎机 / 生成模型选择  
-**关键词**: 上下文老虎机, 核化UCB, 多样性度量, prompt路由, 生成模型选择
+**关键词**: 上下文老虎机, 核化UCB, 多样性度量, prompt路由, 生成模型选择  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/](https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/)  
 
 ## 一句话总结
 本文提出 DAK-UCB——一个把"多样性"显式塞进核化 UCB 上下文老虎机的在线模型选择算法，用可分解成两样本期望的联合核分数（JKD / I-JRKE）作为多样性奖励，在为一连串 prompt 路由生成模型时同时兼顾保真度和多样性，并给出后悔界保证。

@@ -14,13 +14,17 @@ tags:
   - "Lost in the Middle"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMemo: LVLMs Need Image Context with Image Memory
 
 **会议**: ICML2025  
 **arXiv**: [2506.06279](https://arxiv.org/abs/2506.06279)  
 **代码**: [项目页](https://lalbj.github.io/projects/CoMemo/)  
 **领域**: 多模态VLM  
-**关键词**: LVLM, Dual-Path Architecture, Cross-Attention, RoPE, Dynamic High Resolution, Lost in the Middle
+**关键词**: LVLM, Dual-Path Architecture, Cross-Attention, RoPE, Dynamic High Resolution, Lost in the Middle  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/](https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/)  
 
 ## 一句话总结
 提出CoMemo双路径架构——Context路径将图像token拼入文本做自回归、Memory路径用交叉注意力做图像持久记忆，结合RoPE-DHR位置编码保持2D空间感知和缓解远程衰减，通过三阶段训练策略平衡双路径，在同等设置下全面超越LVLM-S和LVLM-X。

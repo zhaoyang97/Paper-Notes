@@ -13,13 +13,17 @@ tags:
   - "表征范式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability under Scrutiny: Benchmarking Representation Paradigms for Online HD Map Construction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mxz5RqhCMe](https://openreview.net/forum?id=mxz5RqhCMe)  
 **代码**: https://stablehdmap.github.io/ (有)  
 **领域**: 自动驾驶 / 在线高精地图  
-**关键词**: 在线HD地图, 时序稳定性, 评测基准, mAS, 表征范式
+**关键词**: 在线HD地图, 时序稳定性, 评测基准, mAS, 表征范式  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/](https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/)  
 
 ## 一句话总结
 这篇论文指出在线高精地图（HD map）领域一直只盯着单帧精度 mAP、却忽视了地图在连续帧之间会"抖动/闪烁"的时序稳定性问题，于是首次提出一套多维稳定性评测框架（Presence / Localization / Shape 三项指标融合成 mAS），在 42 个模型与变体上做了大规模评测，发现 mAP 和 mAS 基本相互独立，并系统分析了传感器、骨干、BEV 编码器、时序融合、训练时长等设计选择各自如何影响精度与稳定性。

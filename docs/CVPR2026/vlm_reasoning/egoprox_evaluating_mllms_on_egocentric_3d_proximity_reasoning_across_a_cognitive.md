@@ -13,13 +13,17 @@ tags:
   - "空间VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoProx: Evaluating MLLMs on Egocentric 3D Proximity Reasoning Across a Cognitive Hierarchy
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.24456](https://arxiv.org/abs/2605.24456)  
 **代码**: https://lijinzhao30.github.io/Egoprox/ (项目主页)  
 **领域**: 多模态VLM / 第一人称视频 / 空间智能 / Benchmark  
-**关键词**: 第一人称视角, 3D邻近推理, 认知层级, Agent数据引擎, 空间VQA
+**关键词**: 第一人称视角, 3D邻近推理, 认知层级, Agent数据引擎, 空间VQA  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/](https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/)  
 
 ## 一句话总结
 EgoProx 是第一个评测多模态大模型（MLLM）能否从第一人称视角做"身体—物体"3D 邻近推理的基准：它把任务按人类认知层级组织成 Intention / Exploration / Exploitation / Chain-of-Actions 四类，用一个以 Gemini-2.5-Pro 为大脑、编排多种 3D 工具的 agent 数据引擎自动生成 2405 条高质量 QA，结果显示即便 GPT-5、Gemini-2.5-Pro 也远低于人类水平，但少量指令微调就能大幅解锁模型预训练里"沉睡"的空间知识。

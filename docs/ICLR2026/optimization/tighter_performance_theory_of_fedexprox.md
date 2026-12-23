@@ -13,13 +13,17 @@ tags:
   - "通信复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tighter Performance Theory of FedExProx
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PHsFWKJhGv](https://openreview.net/forum?id=PHsFWKJhGv)  
 **代码**: 无  
 **领域**: 联邦优化 / 凸优化理论  
-**关键词**: 联邦学习, 外推, 近端算子, 收敛速率, 通信复杂度
+**关键词**: 联邦学习, 外推, 近端算子, 收敛速率, 通信复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/](https://papernotes.org/ICLR2026/optimization/tighter_performance_theory_of_fedexprox/)  
 
 ## 一句话总结
 本文重新审视联邦外推近端方法 FedExProx，指出其原有理论在二次问题上竟然不比最朴素的梯度下降（GD）更好，进而用「先证距离收敛、再翻译成函数值收敛」的新分析绕开了导致松弛的 $L_{\max}$ 依赖，首次严格证明在通信主导计算的真实联邦场景下 FedExProx 的总时间复杂度可以**严格优于 GD**，并把结论推广到部分参与、自适应外推与 PŁ 条件。

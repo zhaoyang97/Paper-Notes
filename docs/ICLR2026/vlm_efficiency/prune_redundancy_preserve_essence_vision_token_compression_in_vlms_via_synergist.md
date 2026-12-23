@@ -13,13 +13,17 @@ tags:
   - "非极大值抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i36E5Ezm0H](https://openreview.net/forum?id=i36E5Ezm0H)  
 **代码**: https://github.com/ZhengyaoFang/PruneSID  
 **领域**: 多模态VLM / VLM效率  
-**关键词**: 视觉token压缩, 训练免训, 重要性-多样性, 语义聚类, 非极大值抑制
+**关键词**: 视觉token压缩, 训练免训, 重要性-多样性, 语义聚类, 非极大值抑制  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/](https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/)  
 
 ## 一句话总结
 PRUNESID 是一个训练免训（training-free）的视觉 token 压缩框架，用「语义主成分聚类（PSCA）+ 组内非极大值抑制（NMS）」两阶段流水线同时兼顾 token 的语义重要性和信息多样性，并按图像复杂度动态分配 token 预算，在 LLaVA-1.5 上只保留 11.1% token 就拿到 96.3% 的相对精度，在 LLaVA-NeXT 极端压缩（5.6%）下仍保 92.8%。

@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HN-MVTS: HyperNetwork-based Multivariate Time Series Forecasting
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08340](https://arxiv.org/abs/2511.08340)  
 **代码**: [github.com/av-savchenko/HN-MVTS](https://github.com/av-savchenko/HN-MVTS)  
 **领域**: 时间序列  
-**关键词**: 多变量时间序列预测, 超网络, 通道依赖, 通道独立, 即插即用
+**关键词**: 多变量时间序列预测, 超网络, 通道依赖, 通道独立, 即插即用  
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/](https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/)  
 
 ## 一句话总结
 

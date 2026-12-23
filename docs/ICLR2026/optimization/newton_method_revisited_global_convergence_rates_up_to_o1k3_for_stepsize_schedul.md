@@ -15,6 +15,9 @@ tags:
   - "局部 Hessian 范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Newton Method Revisited: Global Convergence Rates up to $O(1/k^3)$ for Stepsize Schedules and Linesearch Procedures
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: Newton 方法, 二阶优化, 全局收敛率, 步长策略, 线搜索, Hölder 连续, 局部 Hessian 范数  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/](https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/)  
 
 ## 一句话总结
 本文用"三阶导 Hölder 连续"这个非常规视角重新分析带步长的 Newton 法，提出一族可显式计算的步长策略（RN），把经典 Newton 法的全局收敛率从 $O(1/k^2)$ 一举推到 $O(1/k^3)$，并给出无需预知光滑常数的线搜索/回溯版本（GRLS、UN），顺带首次证明了实践常用的贪心 Newton 线搜索的收敛保证。

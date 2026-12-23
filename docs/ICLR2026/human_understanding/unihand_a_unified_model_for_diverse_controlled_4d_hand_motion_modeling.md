@@ -13,13 +13,17 @@ tags:
   - "联合VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniHand: A Unified Model for Diverse Controlled 4D Hand Motion Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upUl6hMYwy](https://openreview.net/forum?id=upUl6hMYwy)  
 **代码**: 待确认  
 **领域**: 3D视觉 / 人体理解 / 扩散模型  
-**关键词**: 4D手部运动, 手部姿态估计, 条件运动生成, 隐空间扩散, 联合VAE
+**关键词**: 4D手部运动, 手部姿态估计, 条件运动生成, 隐空间扩散, 联合VAE  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/](https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/)  
 
 ## 一句话总结
 UniHand 把"从视频里估计手部姿态"和"在结构化条件下生成手部运动"这两个长期割裂的任务统一成一个**条件运动合成**问题，用一个联合 VAE 把 MANO 参数、2D/3D 骨架对齐进共享隐空间、再用隐空间扩散模型融合多种条件（含一个直接从全图特征里"挑"手部 token 的 hand perceptron），在 DexYCB / HO3D / HOT3D 上即便面对严重遮挡和时序缺帧也拿到 SOTA（DexYCB PA-MPJPE 4.08mm）。

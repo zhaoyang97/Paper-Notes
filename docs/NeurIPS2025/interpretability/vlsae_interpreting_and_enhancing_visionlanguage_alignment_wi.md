@@ -12,6 +12,9 @@ tags:
   - "幻觉消除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-SAE: Interpreting and Enhancing Vision-Language Alignment with a Unified Concept Set
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/ssfgunner/VL-SAE](https://github.com/ssfgunner/VL-SAE)  
 **领域**: 多模态VLM / 可解释性 / 表示对齐  
 **关键词**: Sparse Autoencoder, 视觉-语言对齐, 统一概念集, 可解释性, 幻觉消除  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/](https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/)  
 
 ## 一句话总结
 提出VL-SAE，一种带有距离编码器和模态特定解码器的稀疏自编码器，将视觉和语言表示的语义映射到统一概念集，从而解释和增强VLM的视觉-语言对齐机制，在零样本分类平均提升0.6-0.9%，在POPE幻觉消除上超越专用方法VCD。

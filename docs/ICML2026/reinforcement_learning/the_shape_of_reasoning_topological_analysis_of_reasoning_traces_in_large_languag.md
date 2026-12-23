@@ -13,13 +13,17 @@ tags:
   - "AIME"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Shape of Reasoning: Topological Analysis of Reasoning Traces in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2510.20665](https://arxiv.org/abs/2510.20665)  
 **代码**: 待确认  
 **领域**: LLM推理 / 推理评估 / 可解释性  
-**关键词**: 推理迹评估, 拓扑数据分析, 持续同调, Smith-Waterman 对齐, AIME
+**关键词**: 推理迹评估, 拓扑数据分析, 持续同调, Smith-Waterman 对齐, AIME  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/](https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/)  
 
 ## 一句话总结
 本文把 LLM 的 chain-of-thought 看作嵌入空间中的"点云", 用拓扑数据分析 (TDA) 提取持续同调特征作为推理质量的客观度量, 在 AIME 数据集上证明 TDA 特征对 Smith-Waterman 对齐分数的预测能力 (平均 $R^2=0.236$) 显著高于传统图统计 (平均 $R^2=0.064$)。

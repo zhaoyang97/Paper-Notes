@@ -13,13 +13,17 @@ tags:
   - "approximate softmax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Attention Temperature Improves the Robustness of In-Context Learning under Distribution Shift in High Dimensions
 
 **会议**: ICML 2026  
 **arXiv**: [2511.01292](https://arxiv.org/abs/2511.01292)  
 **代码**: 未公开  
 **领域**: 可解释性 / In-Context Learning / Transformer 理论  
-**关键词**: attention temperature, ICL, 分布偏移, 高维线性回归, approximate softmax
+**关键词**: attention temperature, ICL, 分布偏移, 高维线性回归, approximate softmax  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/](https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/)  
 
 ## 一句话总结
 本文在高维线性回归 ICL 框架下，用一种保留 softmax 归一化与温度选择性、又解析可解的"近似 softmax 注意力"，**给出 ICL 泛化误差的闭式解和最优 attention temperature 的显式表达式** $\tau_{\text{opt}}$，证明只要调对推理时温度就能恢复近 Bayes 最优表现；在 GPT-2、Llama2-7B 的真实 QA 中也验证了这把"轻量旋钮"的有效性。

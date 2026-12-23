@@ -13,6 +13,9 @@ tags:
   - "距离防御绕过"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminate Distance Differences Induced by Backdoor Attacks: Layer-Selective Training and Clipping to Mask Backdoor Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: 联邦学习, 后门攻击, 隐蔽攻击, 层敏感度, 距离防御绕过  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/](https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/)  
 
 ## 一句话总结
 LaySelFL 是一种针对联邦学习的隐蔽后门攻击：它先评估每一层对后门目标的"敏感度"、只在最敏感的少数层上投毒，再用约束损失把投毒层逼近 server 模型、对其余正常层做逐元素裁剪，从而抹掉后门模型与干净模型之间的距离差异，使攻击整体有效性提升 25%、并把五种 SOTA 基于距离/相似度的防御方法的拦截率从 26.6% 压到 4%。

@@ -12,6 +12,9 @@ tags:
   - "置信度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BayesAgent: Bayesian Agentic Reasoning Under Uncertainty via Verbalized Probabilistic Graphical Modeling
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/xingbpshen/agentic-reasoning-vpgm](https://github.com/xingbpshen/agentic-reasoning-vpgm)  
 **领域**: LLM推理 / Agent  
 **关键词**: 贝叶斯推理, 概率图模型, LLM Agent, 不确定性校准, 置信度估计  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/](https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/)  
 
 ## 一句话总结
 提出 vPGM 框架，通过自然语言引导 LLM Agent 模拟概率图模型（PGM）的贝叶斯推理过程，发现隐变量并推断后验分布，再用 Dirichlet 先验做数值贝叶斯校准（BayesVPGM），在多个推理任务上同时提升准确率和置信度校准。

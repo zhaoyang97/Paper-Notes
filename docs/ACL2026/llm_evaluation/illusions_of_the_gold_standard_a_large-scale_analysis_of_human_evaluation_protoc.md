@@ -13,13 +13,17 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illusions of the Gold Standard: A Large-scale Analysis of Human Evaluation Protocols for Long-form Text Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2606.07936](https://arxiv.org/abs/2606.07936)  
 **代码**: https://github.com/larchlab/Illusions-of-the-Gold-Standard  
 **领域**: LLM评估 / NLP生成 / 可复现性  
-**关键词**: 人工评估, 可复现性, 报告规范, 长文本生成, LLM-as-judge
+**关键词**: 人工评估, 可复现性, 报告规范, 长文本生成, LLM-as-judge  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/](https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/)  
 
 ## 一句话总结
 作者把研究镜头对准 NLP 社区自己：用一套 20 条「可报告标准」的 codebook，对 2023–2025 年 *CL 会议 9100+ 篇论文做大规模审查（284 篇全人工标注 + 1800+ 篇 LLM 辅助标注），证明被奉为「黄金标准」的人工评估其实普遍报告缺失——超半数论文只报告了 20 条里的 ≤7 条，统计显著性几乎没人报、power analysis 零人用，黄金标准更像是一种「错觉」。

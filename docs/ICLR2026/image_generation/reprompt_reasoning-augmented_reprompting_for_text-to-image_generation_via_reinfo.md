@@ -13,13 +13,17 @@ tags:
   - "组合生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePrompt: Reasoning-Augmented Reprompting for Text-to-Image Generation via Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HJ3vgg7TYQ](https://openreview.net/forum?id=HJ3vgg7TYQ)  
 **代码**: https://github.com/microsoft/DKI_LLM/tree/main/RePrompt  
 **领域**: 扩散模型 / 文本生成图像  
-**关键词**: 提示词改写, 链式推理, 强化学习, GRPO, 组合生成
+**关键词**: 提示词改写, 链式推理, 强化学习, GRPO, 组合生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/](https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/)  
 
 ## 一句话总结
 RePrompt 用强化学习训练一个小语言模型（Qwen2.5-3B），让它在改写用户提示词时先做显式链式推理、再产出结构化的增强提示词，并用一套"图像级"集成奖励直接优化下游生成结果，在 GenEval 和 T2I-Compbench 上把空间位置、计数等组合能力刷到新 SOTA，同时推理延迟远低于迭代式优化方法。

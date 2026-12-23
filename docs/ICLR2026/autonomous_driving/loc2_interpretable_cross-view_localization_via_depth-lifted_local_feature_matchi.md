@@ -14,6 +14,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loc²: Interpretable Cross-View Localization via Depth-Lifted Local Feature Matching
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/vita-epfl/Loc2](https://github.com/vita-epfl/Loc2)  
 **领域**: 自动驾驶 / 跨视角视觉定位  
 **关键词**: 跨视角定位, 局部特征匹配, 单目深度, Procrustes 对齐, 弱监督, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/](https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/)  
 
 ## 一句话总结
 Loc² 直接在**地面图像与航拍图像的像素平面**上学习局部特征对应，再用单目深度把匹配点抬升到 BEV、用**尺度感知 Procrustes 对齐**解析地解出 3-DoF 位姿与深度尺度——只靠相机位姿弱监督，无需像素级标注，在跨区域和未知朝向等难场景下取得 SOTA，且匹配点本身就是定位质量的可视化解释。

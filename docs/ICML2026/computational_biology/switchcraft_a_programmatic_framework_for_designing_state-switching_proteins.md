@@ -13,6 +13,9 @@ tags:
   - "生物传感器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwitchCraft: A Programmatic Framework for Designing State-Switching Proteins
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/bjing2016/switchcraft  
 **领域**: 蛋白质设计 / 科学计算 / 结构生物学  
 **关键词**: 多态蛋白设计、Boltz-1、可微结构预测、变构调控、生物传感器  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/](https://papernotes.org/ICML2026/computational_biology/switchcraft_a_programmatic_framework_for_designing_state-switching_proteins/)  
 
 ## 一句话总结
 SwitchCraft 把"设计一个能在多个功能态之间切换的蛋白质"形式化为一个对组合约束求解的优化问题，通过对结构预测模型 Boltz-1 反向传播多组状态相关的损失（基序、结合、构象变化、接触），直接梯度下降优化氨基酸 logits，实现首个通用的多态蛋白计算设计框架，并在体外硅基实验中演示了正/负变构、基序切换、诱导结合、配体修饰、配体辨识与 cpGFP 荧光生物传感器的从头设计。

@@ -13,6 +13,9 @@ tags:
   - "跨数据集泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCORE: Scene Context Matters in Open-Vocabulary Remote Sensing Instance Segmentation
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HuangShiqi128/SCORE](https://github.com/HuangShiqi128/SCORE)  
 **领域**: 图像分割  
 **关键词**: 开放词汇实例分割, 遥感, 场景上下文, 视觉语言模型, 跨数据集泛化  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/](https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/)  
 
 ## 一句话总结
 提出SCORE框架，通过引入区域上下文（RAI）和全局上下文适配（GCA）两个模块，将遥感专用CLIP的多粒度场景知识注入到开放词汇实例分割pipeline中，在多个遥感数据集上的跨数据集评估中平均mAP超越前SOTA 5.53%。

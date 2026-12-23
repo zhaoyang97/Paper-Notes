@@ -13,13 +13,17 @@ tags:
   - "鲁棒语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLP: A Real-World Dataset of Contaminated Lens Protectors for Robust Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_CLP_A_Real-World_Dataset_of_Contaminated_Lens_Protectors_for_Robust_CVPR_2026_paper.html)  
 **代码**: https://clp-dataset.github.io （项目页）  
 **领域**: 语义分割 / 鲁棒感知 / 数据集  
-**关键词**: 镜头保护罩污染、真实退化、配对干净-退化图像、多距离采集、鲁棒语义分割
+**关键词**: 镜头保护罩污染、真实退化、配对干净-退化图像、多距离采集、鲁棒语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/](https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/)  
 
 ## 一句话总结
 作者用一个 3D 打印的"玻璃片支架"在手机镜头前固定可替换的脏污玻璃片，造出了 CLP——一个**真实物理污染**的镜头保护罩数据集（泥、水滴、雾凝结三类污染 × 0/1/3/5 cm 四种镜头-保护罩间距），提供严格对齐的「干净/退化」图像对和 125 类稠密语义标注，并系统评测了一大批分割与修复模型，给出"鲁棒性更靠适配策略而非模型规模""任务感知修复才真正帮分割"等基准结论。

@@ -13,13 +13,17 @@ tags:
   - "3D生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnCommon Objects in 3D
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.07574](https://arxiv.org/abs/2501.07574)  
 **代码**: [https://github.com/facebookresearch/uco3d](https://github.com/facebookresearch/uco3d)  
 **领域**: 重建与渲染  
-**关键词**: 3D数据集, 物体中心, 高斯泼溅, 新视角合成, 3D生成
+**关键词**: 3D数据集, 物体中心, 高斯泼溅, 新视角合成, 3D生成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/](https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/)  
 
 ## 一句话总结
 Meta 推出 uCO3D——目前最大的公开物体中心 3D 数据集，包含 1,000+ 物体类别的高分辨率视频和 360° 全覆盖 3D 标注（相机位姿、深度图、点云、3D 高斯泼溅重建、文本描述），在多个 3D 学习任务上训练效果显著优于 MVImgNet 和 CO3Dv2。

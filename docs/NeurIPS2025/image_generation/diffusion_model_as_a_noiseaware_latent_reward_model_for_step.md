@@ -15,6 +15,9 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Model as a Noise-Aware Latent Reward Model for Step-Level Preference Optimization
 
 **会议**: NeurIPS 2025  
@@ -23,6 +26,7 @@ tags:
 **领域**: 图像生成 / 偏好优化  
 **关键词**: 扩散模型, 偏好优化, 奖励模型, latent space, step-level, noise-aware, DPO  
 **机构**: 中科院自动化所 + 快手  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/](https://papernotes.org/NeurIPS2025/image_generation/diffusion_model_as_a_noiseaware_latent_reward_model_for_step/)  
 
 ## 一句话总结
 提出 Latent Reward Model (LRM) 和 Latent Preference Optimization (LPO)，将预训练扩散模型本身复用为噪声感知的潜空间奖励模型，在噪声潜在空间直接进行步级偏好优化，相比 Diffusion-DPO 实现 10-28× 训练加速，相比 SPO 实现 2.5-3.5× 加速。

@@ -13,13 +13,17 @@ tags:
   - "SO(3)流形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseD-Flow: Versatile and Guided Flow Matching Model of Human Pose
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nadar_PoseD-Flow_Versatile_and_Guided_Flow_Matching_Model_of_Human_Pose_CVPR_2026_paper.html)  
 **代码**: https://github.com/circle-group/PoseDFlow  
 **领域**: 3D人体姿态 / 生成式先验 / 流匹配  
-**关键词**: 黎曼流匹配, 人体姿态先验, training-free guidance, 逆问题, SO(3)流形
+**关键词**: 黎曼流匹配, 人体姿态先验, training-free guidance, 逆问题, SO(3)流形  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/](https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/)  
 
 ## 一句话总结
 本文提出 PoseD-Flow，第一个把**黎曼流匹配（RFM）**搬到人体姿态上的生成式先验 PoseRFM（直接定义在关节旋转的乘积流形 $SO(3)^K$ 上），再配上一个**无需任务训练的引导机制 Riemannian D-Flow**（对黎曼 ODE 采样过程反传梯度、只优化源点），在姿态补全、去噪、逆运动学三类逆问题上、尤其在遮挡与噪声下达到新 SOTA。

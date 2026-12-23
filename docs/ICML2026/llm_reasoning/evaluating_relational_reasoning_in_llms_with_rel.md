@@ -13,13 +13,17 @@ tags:
   - "高 arity 绑定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Relational Reasoning in LLMs with REL
 
 **会议**: ICML 2026  
 **arXiv**: [2604.12176](https://arxiv.org/abs/2604.12176)  
 **代码**: 有（Project Page + GitHub + Hugging Face）  
 **领域**: LLM 评测 / 关系推理 / 科学推理 Benchmark  
-**关键词**: 关系复杂度、Raven's Progressive Tensor、同形演化、分子异构体、高 arity 绑定
+**关键词**: 关系复杂度、Raven's Progressive Tensor、同形演化、分子异构体、高 arity 绑定  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/](https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/)  
 
 ## 一句话总结
 作者把认知科学里的"关系复杂度"（Relational Complexity, RC）—— 即一次推理步骤里必须同时绑定的独立变量数 —— 作为衡量任务难度的统一坐标轴，构建了横跨代数 / 生物 / 化学三个学科的生成式 benchmark REL，发现前沿 LLM（Claude Opus 4.5 / Gemini 3 Pro / GPT-5.2）的准确率随 RC 单调下降，且 test-time compute、ICL、外接工具都救不回来。

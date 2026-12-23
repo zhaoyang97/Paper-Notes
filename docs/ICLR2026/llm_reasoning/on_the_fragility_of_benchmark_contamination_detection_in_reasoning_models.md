@@ -13,13 +13,17 @@ tags:
   - "评估完整性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On The Fragility of Benchmark Contamination Detection in Reasoning Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.02386](https://arxiv.org/abs/2510.02386)  
 **代码**: [https://github.com/ASTRAL-Group/LRM_Conta_Detection_Arena.git](https://github.com/ASTRAL-Group/LRM_Conta_Detection_Arena.git)  
 **领域**: LLM推理  
-**关键词**: 基准污染, 推理模型, GRPO, 检测脆弱性, 评估完整性
+**关键词**: 基准污染, 推理模型, GRPO, 检测脆弱性, 评估完整性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/)  
 
 ## 一句话总结
 系统性研究发现 LRM 的基准污染检测极其脆弱：SFT 阶段引入的污染在经过 GRPO 训练后检测信号几乎消失（PPO 式重要性采样/裁剪是根因），而对高级 LRM 直接用 CoT 做 SFT 污染则几乎不留任何可检测痕迹，现有 10 种检测方法均接近随机猜测。

@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alloc-MoE: Budget-Aware Expert Activation Allocation for Efficient Mixture-of-Experts Inference
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08133](https://arxiv.org/abs/2604.08133)  
 **代码**: 无  
 **领域**: LLM 效率 / MoE 推理  
-**关键词**: Mixture-of-Experts, 专家激活预算, 动态规划, Token 级再分配, 推理加速
+**关键词**: Mixture-of-Experts, 专家激活预算, 动态规划, Token 级再分配, 推理加速  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/](https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/)  
 
 ## 一句话总结
 把 MoE 推理的"激活专家个数"抽象成全局预算 $B$，先用动态规划在层间做最优 Top-K 分配（Alloc-L），再用全局 Top-(K·T) 选择在 token 间重分配（Alloc-T），在 DeepSeek-V2-Lite 上把激活预算砍掉一半还能保持精度，prefill 加速 1.15×、decode 加速 1.34×。

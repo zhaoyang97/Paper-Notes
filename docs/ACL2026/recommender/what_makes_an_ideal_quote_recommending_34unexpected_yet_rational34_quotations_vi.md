@@ -13,13 +13,17 @@ tags:
   - "续写偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes an Ideal Quote? Recommending "Unexpected yet Rational" Quotations via Novelty
 
 **会议**: ACL 2026  
 **arXiv**: [2602.22220](https://arxiv.org/abs/2602.22220)  
 **代码**: 无  
 **领域**: 推荐系统 / 自然语言生成  
-**关键词**: 引用推荐, 新颖性估计, 陌生化理论, 深层语义检索, 续写偏差
+**关键词**: 引用推荐, 新颖性估计, 陌生化理论, 深层语义检索, 续写偏差  
+**网页版**: [https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/](https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/)  
 
 ## 一句话总结
 

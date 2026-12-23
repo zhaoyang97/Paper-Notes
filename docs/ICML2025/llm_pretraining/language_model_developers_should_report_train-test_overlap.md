@@ -13,13 +13,17 @@ tags:
   - "模型评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Developers Should Report Train-Test Overlap
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2410.08385](https://arxiv.org/abs/2410.08385)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 训练-测试重叠, 数据污染, 评估透明度, 基准可信度, 模型评估
+**关键词**: 训练-测试重叠, 数据污染, 评估透明度, 基准可信度, 模型评估  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/](https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/)  
 
 ## 一句话总结
 

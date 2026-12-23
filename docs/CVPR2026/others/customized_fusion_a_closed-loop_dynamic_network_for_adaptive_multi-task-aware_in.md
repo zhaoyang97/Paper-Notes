@@ -12,13 +12,17 @@ tags:
   - "语义补偿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Customized Fusion: A Closed-Loop Dynamic Network for Adaptive Multi-Task-Aware Infrared-Visible Image Fusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08924](https://arxiv.org/abs/2604.08924)  
 **代码**: https://github.com/YR0211/CLDyN (有)  
 **领域**: 红外可见光图像融合 / 多任务自适应 / 动态网络  
-**关键词**: 图像融合, 闭环优化, 任务自适应, 动态卷积, 语义补偿
+**关键词**: 图像融合, 闭环优化, 任务自适应, 动态卷积, 语义补偿  
+**网页版**: [https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/](https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/)  
 
 ## 一句话总结
 提出闭环动态网络 CLDyN，让一个冻结的融合网络在不重训的前提下，通过一个仅 0.46M 参数的"需求驱动语义补偿（RSC）"模块接收下游任务（检测/分割/显著性）反馈的语义特征、动态定制卷积结构来做任务专属补偿，从而用一套模块同时适配多个任务，在 M3FD/FMB/VT5000 上既保住融合质量又取得领先的多任务适应性。

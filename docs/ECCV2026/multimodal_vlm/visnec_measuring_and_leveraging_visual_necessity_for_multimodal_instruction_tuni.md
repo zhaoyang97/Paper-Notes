@@ -13,13 +13,17 @@ tags:
   - "跨模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/visnec_measuring_and_leveraging_visual_necessity_for_multimodal_instruction_tuni/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/visnec_measuring_and_leveraging_visual_necessity_for_multimodal_instruction_tuni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisNec: Measuring and Leveraging Visual Necessity for Multimodal Instruction Tuning
 
 **会议**: ECCV2026  
 **arXiv**: [2603.01195](https://arxiv.org/abs/2603.01195)  
 **代码**: [https://dmk041218.github.io/VisNec/](https://dmk041218.github.io/VisNec/)  
 **领域**: 多模态VLM  
-**关键词**: 视觉必要性, 数据选择, 多模态指令微调, 视觉冗余, 跨模态推理
+**关键词**: 视觉必要性, 数据选择, 多模态指令微调, 视觉冗余, 跨模态推理  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/visnec_measuring_and_leveraging_visual_necessity_for_multimodal_instruction_tuni/](https://papernotes.org/ECCV2026/multimodal_vlm/visnec_measuring_and_leveraging_visual_necessity_for_multimodal_instruction_tuni/)  
 
 ## 一句话总结
 

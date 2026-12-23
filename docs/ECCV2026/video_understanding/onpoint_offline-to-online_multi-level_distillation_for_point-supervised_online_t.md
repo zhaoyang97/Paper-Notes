@@ -13,6 +13,9 @@ tags:
   - "滑动窗口检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OnPoint: Offline-to-Online Multi-Level Distillation for Point-Supervised Online Temporal Action Localization
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: 无（受 NDA 限制未开源，但提供了详细实现描述和 pseudocode）  
 **项目页**: [https://sakibreza.github.io/OnPoint/](https://sakibreza.github.io/OnPoint/)  
 **领域**: 视频理解  
-**关键词**: 点监督时序动作定位, 在线学习, 离线到在线蒸馏, 动作性校准注意力, 滑动窗口检测
+**关键词**: 点监督时序动作定位, 在线学习, 离线到在线蒸馏, 动作性校准注意力, 滑动窗口检测  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/](https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/)  
 
 ## 一句话总结
 OnPoint 提出离线到在线的多级蒸馏框架，用仅需单帧点标注的离线教师模型生成伪段标签、帧级类激活序列（CAS）和窗口级动作预期信号，通过实例级、帧级、窗口级三层蒸馏注入严格在线的学生模型，辅以动作性校准注意力解码和锚点级原始点监督来稳定训练，在五个数据集上一致超越强基线（THUMOS 上平均 mAP 提升 4.8%，最高 +7.0%），首次打通了点监督在线时序动作定位（POTAL）这一新任务。

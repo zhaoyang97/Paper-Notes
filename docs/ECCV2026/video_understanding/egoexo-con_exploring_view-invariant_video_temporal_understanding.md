@@ -13,13 +13,17 @@ tags:
   - "ego-exo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/egoexo-con_exploring_view-invariant_video_temporal_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/egoexo-con_exploring_view-invariant_video_temporal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoExo-Con: Exploring View-Invariant Video Temporal Understanding
 
 **会议**: ECCV 2026  
 **arXiv**: [2510.26113](https://arxiv.org/abs/2510.26113)  
 **代码**: [https://github.com/mjjung/EgoExo-Con](https://github.com/mjjung/EgoExo-Con)  
 **领域**: 视频理解  
-**关键词**: 视频理解, 视角不变性, 时序定位, 强化学习, 跨视角一致性, ego-exo
+**关键词**: 视频理解, 视角不变性, 时序定位, 强化学习, 跨视角一致性, ego-exo  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/egoexo-con_exploring_view-invariant_video_temporal_understanding/](https://papernotes.org/ECCV2026/video_understanding/egoexo-con_exploring_view-invariant_video_temporal_understanding/)  
 
 ## 一句话总结
 本文提出 EgoExo-Con 基准（1,148 对同步 ego-exo 视频 + 2,269 条人工精炼的时序查询），首次系统评估 Video-LLM 在不同视角下时序理解的一致性，发现现有模型跨视角一致性仅勉强达到单视角性能的一半；并提出 View-GRPO 强化学习框架，通过语义对齐与结构一致性双重推理奖励，显著提升跨视角时序理解的鲁棒性和一致性。

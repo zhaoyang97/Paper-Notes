@@ -13,13 +13,17 @@ tags:
   - "长上下文检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing to Generalize: How Visual Data Corrects Binding Shortcuts
 
 **会议**: ICML 2026  
 **arXiv**: [2602.15183](https://arxiv.org/abs/2602.15183)  
 **代码**: 无（论文未声明公开仓库）  
 **领域**: 多模态 VLM / 机制可解释性 / 长文本信息检索  
-**关键词**: 跨模态训练、binding mechanism、symbolic vs positional、OOD 泛化、长上下文检索
+**关键词**: 跨模态训练、binding mechanism、symbolic vs positional、OOD 泛化、长上下文检索  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/](https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/)  
 
 ## 一句话总结
 本文用一个"颜色-形状-item"受控合成检索任务复现了"VLM 在纯文本任务上超过其 base LLM"的奇怪现象，并用机制可解释性证明：图像训练让模型把变量绑定策略从"位置捷径"切换到"语义符号匹配"，这一切换在重新接回纯文本后被保留下来，使 OOD 检索准确率从 37.2% 提升到 69.5%；在真实 Qwen2/2.5/3 家族上也观察到一致的"symbolic/positional 比例上升"。

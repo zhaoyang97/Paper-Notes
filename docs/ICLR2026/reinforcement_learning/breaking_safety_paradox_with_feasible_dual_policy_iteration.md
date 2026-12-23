@@ -13,13 +13,17 @@ tags:
   - "重要性采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Safety Paradox with Feasible Dual Policy Iteration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BHSSV1nHvU](https://openreview.net/forum?id=BHSSV1nHvU)  
 **代码**: 待确认  
 **领域**: 安全强化学习  
-**关键词**: 安全RL, 可行性函数, 安全悖论, 对偶策略, 重要性采样
+**关键词**: 安全RL, 可行性函数, 安全悖论, 对偶策略, 重要性采样  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_safety_paradox_with_feasible_dual_policy_iteration/)  
 
 ## 一句话总结
 本文发现安全 RL 里一个反直觉的"安全悖论"——策略越安全、违约样本越稀疏，可行性函数估计反而越差，最终拖垮安全性；并提出 FDPI 用一个专门"故意违约"的对偶策略往回灌违约样本、配合重要性采样和 KL 约束，在 Safety-Gymnasium 上同时拿到最低违约和近乎最高回报。

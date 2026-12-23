@@ -13,13 +13,17 @@ tags:
   - "极端条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-coding for Uncertainties: Edge-awareness Semantic Concordance for Resilient Event-RGB Segmentation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08269](https://arxiv.org/abs/2511.08269)  
 **代码**: [https://github.com/iCVTEAM/ESC](https://github.com/iCVTEAM/ESC)  
 **领域**: 语义分割 / 多模态融合  
-**关键词**: Event-RGB融合, 语义边缘, 离散潜空间, 不确定性优化, 极端条件
+**关键词**: Event-RGB融合, 语义边缘, 离散潜空间, 不确定性优化, 极端条件  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/](https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/)  
 
 ## 一句话总结
 

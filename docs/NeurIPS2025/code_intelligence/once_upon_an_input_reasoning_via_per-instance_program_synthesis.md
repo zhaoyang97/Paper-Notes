@@ -13,13 +13,17 @@ tags:
   - "多步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Once Upon an Input: Reasoning via Per-Instance Program Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22849](https://arxiv.org/abs/2510.22849)  
 **代码**: [https://github.com/adaminsky/pips](https://github.com/adaminsky/pips)  
 **领域**: 代码智能  
-**关键词**: 程序合成, LLM推理, 代码生成, 神经符号, 多步推理
+**关键词**: 程序合成, LLM推理, 代码生成, 神经符号, 多步推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/](https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/)  
 
 ## 一句话总结
 提出 PIPS（Per-Instance Program Synthesis），通过实例级别的程序合成与结构化反馈迭代改进，结合置信度度量动态选择直接推理或程序合成，在30个基准上将调和平均准确率提升8.6%。

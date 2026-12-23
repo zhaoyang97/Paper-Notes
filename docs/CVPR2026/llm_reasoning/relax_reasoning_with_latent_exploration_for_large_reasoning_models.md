@@ -13,13 +13,17 @@ tags:
   - "隐空间动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLaX: Reasoning with Latent Exploration for Large Reasoning Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ReLaX_Reasoning_with_Latent_Exploration_for_Large_Reasoning_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhangShimin1/ReLaX  
 **领域**: LLM推理  
-**关键词**: RLVR, 探索-利用, Koopman算子, 熵坍缩, 隐空间动力学
+**关键词**: RLVR, 探索-利用, Koopman算子, 熵坍缩, 隐空间动力学  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/](https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/)  
 
 ## 一句话总结
 ReLaX 不再像现有方法那样在 token 层面强行抬高熵来对抗 RLVR 的熵坍缩，而是用 Koopman 算子把大推理模型的隐状态动力学线性化、提出"动态谱发散（DSD）"这个量化策略内部计算灵活度的指标，再把它整形进 GRPO 目标，在 7 个多模态 + 6 个纯文本推理基准上刷新同规模 SOTA。

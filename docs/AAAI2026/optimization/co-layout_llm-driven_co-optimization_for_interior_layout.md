@@ -13,6 +13,9 @@ tags:
   - "粗到精策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Layout: LLM-driven Co-optimization for Interior Layout
 
 **会议**: AAAI 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: 无  
 **项目主页**: [https://xccelephant.github.io/paper/co-layout/](https://xccelephant.github.io/paper/co-layout/)
 **领域**: 优化 / 室内设计  
-**关键词**: 室内布局, 整数规划, 大语言模型, 协同优化, 粗到精策略
+**关键词**: 室内布局, 整数规划, 大语言模型, 协同优化, 粗到精策略  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/](https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/)  
 
 ## 一句话总结
 提出 Co-Layout 框架，利用 LLM 从自然语言需求中提取结构化约束，再通过基于网格的整数规划（IP）联合优化房间布局与家具摆放，辅以粗到精求解策略提升效率，显著优于现有两阶段方案。

@@ -13,13 +13,17 @@ tags:
   - "无监督验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Consistency for LLM-Based Motion Trajectory Generation and Verification
 
 **会议**: CVPR2026  
 **arXiv**: [2603.29301](https://arxiv.org/abs/2603.29301)  
 **代码**: [majiaju.io/trajectory-self-consistency](https://majiaju.io/trajectory-self-consistency)  
 **领域**: 多模态VLM  
-**关键词**: 自一致性, 运动轨迹, 几何变换群, 形状族, 无监督验证
+**关键词**: 自一致性, 运动轨迹, 几何变换群, 形状族, 无监督验证  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/](https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/)  
 
 ## 一句话总结
 将 LLM 的自一致性范式从自然语言推理扩展到视觉域——用 Lie 变换群层次结构定义运动轨迹的形状族，通过在变换不变距离度量下聚类 LLM 采样的多条轨迹，实现无监督的轨迹生成改进（+4-6%）和验证（精度+11.8%），无需训练。

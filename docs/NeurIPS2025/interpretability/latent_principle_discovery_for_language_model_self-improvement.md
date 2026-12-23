@@ -13,13 +13,17 @@ tags:
   - "自我修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Principle Discovery for Language Model Self-Improvement
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16927](https://arxiv.org/abs/2505.16927)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 自我改进, 隐式原则发现, EM算法, Constitutional AI, 自我修正
+**关键词**: 自我改进, 隐式原则发现, EM算法, Constitutional AI, 自我修正  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/](https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/)  
 
 ## 一句话总结
 STaPLe 提出后验正则化的蒙特卡洛 EM 算法，让 7-8B 小模型自行发现指导自我修正的"原则"（latent principle），通过迭代发现-学习循环实现自我改进，在 AlpacaEval 上提升 8-10% 胜率、MT-Bench 平均提升 +0.3，并可通过聚类压缩至可解释的 constitution。

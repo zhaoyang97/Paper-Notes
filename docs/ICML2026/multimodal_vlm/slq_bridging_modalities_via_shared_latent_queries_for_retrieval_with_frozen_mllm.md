@@ -13,13 +13,17 @@ tags:
   - "KARR-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLQ: Bridging Modalities via Shared Latent Queries for Retrieval with Frozen MLLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2604.13710](https://arxiv.org/abs/2604.13710)  
 **代码**: <https://github.com/CnFaker/SLQ>  
 **领域**: 多模态 VLM / 跨模态检索 / 参数高效微调  
-**关键词**: 冻结 MLLM, Shared Latent Queries, 知识感知推理检索, 对比学习, KARR-Bench
+**关键词**: 冻结 MLLM, Shared Latent Queries, 知识感知推理检索, 对比学习, KARR-Bench  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/](https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/)  
 
 ## 一句话总结
 SLQ 把一小组"共享潜在查询" $\mathbf{Q}$ 追加到图像/文本 token 序列尾部，借助 MLLM 自身的因果注意力聚合全局上下文，**只训练几千个查询参数**就让冻结的 MLLM 变成检索器，在 COCO/Flickr30K 上胜过全量微调和 LoRA，并配套发布了考验"隐式知识推理"能力的 KARR-Bench。

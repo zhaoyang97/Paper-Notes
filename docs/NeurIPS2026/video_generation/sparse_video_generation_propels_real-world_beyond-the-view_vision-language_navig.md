@@ -13,6 +13,9 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=6xFifx1LaW](https://openreview.net/forum?id=6xFifx1LaW)  
 **代码**: [https://github.com/OpenDriveLab/SparseVideoNav](https://github.com/OpenDriveLab/SparseVideoNav)  
 **领域**: 视频生成  
-**关键词**: 稀疏视频生成, 视觉语言导航, 视界外导航, 扩散蒸馏, 具身智能
+**关键词**: 稀疏视频生成, 视觉语言导航, 视界外导航, 扩散蒸馏, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/](https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/)  
 
 ## 一句话总结
 针对视觉语言导航中 LLM 短视距监督导致的死胡同受困与原地打转问题，提出首个基于稀疏视频生成的世界模型导航系统 SparseVideoNav，通过四阶段渐进训练与蒸馏实现长达 20 秒稀疏未来视界与亚秒级连续动作推理。

@@ -13,6 +13,9 @@ tags:
   - "homophily"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed Depth: Adaptive Graph Neural Networks for Node Classification Under Varying Homophily
 
 **会议**: AAAI2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习  
 **关键词**: GNN, adaptive depth, heterophily, node classification, homophily  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/](https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/)  
 
 ## 一句话总结
 提出 AD-GNN，通过理论分析节点级别的同配/异配特性，为每个节点自适应分配不同的聚合深度，在统一框架中同时处理同配和异配图上的节点分类任务。

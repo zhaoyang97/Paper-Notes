@@ -13,13 +13,17 @@ tags:
   - "两阶段剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nüwa: Mending the Spatial Integrity Torn by VLM Token Pruning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C9yclwdquU](https://openreview.net/forum?id=C9yclwdquU)  
 **代码**: https://github.com/Man-PaperRejected/Nuwa  
 **领域**: 多模态VLM / LLM效率 / 视觉token剪枝  
-**关键词**: 视觉token剪枝, 视觉定位, 空间完整性, 群体智能, 两阶段剪枝
+**关键词**: 视觉token剪枝, 视觉定位, 空间完整性, 群体智能, 两阶段剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/](https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/)  
 
 ## 一句话总结
 本文发现现有视觉 token 剪枝方法之所以在视觉定位（visual grounding, VG）任务上崩盘，是因为它们破坏了由位置编码构建的"全局空间参考系"，于是提出 Nüwa——一个受群体智能（Boids）启发的两阶段剪枝框架，先在视觉编码器侧用"分区-对齐-聚合"保住空间锚点、再在 LLM 中段做文本引导的精筛，把 VG 任务的性能保持率从 ~7% 拉到 47%，同时 VQA 维持在 95%。

@@ -13,13 +13,17 @@ tags:
   - "层级化生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.09153](https://arxiv.org/abs/2602.09153)  
 **代码**: https://scenesmith.github.io/ (项目主页)  
 **领域**: 3D视觉 / 室内场景生成 / Agentic AI / 机器人仿真  
-**关键词**: 室内场景合成、VLM Agent、机器人仿真、文本到3D、层级化生成
+**关键词**: 室内场景合成、VLM Agent、机器人仿真、文本到3D、层级化生成  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/](https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/)  
 
 ## 一句话总结
 SceneSmith 用 designer-critic-orchestrator 三角 VLM agent 在「布局→家具→小物件」的层级树上逐层构建室内场景，并把 text-to-3D 生成、铰接物体检索与物理属性估计深度耦合到 agent 工具链中，从单条自然语言提示直接产出"可直接喂给物理仿真器"的稠密、可操作环境，每个房间平均 71 个物体（基线只有 11–23 个），物体间碰撞率 <2%、重力下稳定率 96%，远超此前所有方法。

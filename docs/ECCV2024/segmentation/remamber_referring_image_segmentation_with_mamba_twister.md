@@ -13,13 +13,17 @@ tags:
   - "视觉-语言交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMamber: Referring Image Segmentation with Mamba Twister
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.17839](https://arxiv.org/abs/2403.17839)  
 **代码**: [https://github.com/yyh-rain-song/ReMamber](https://github.com/yyh-rain-song/ReMamber)  
 **领域**: 图像分割 / 多模态VLM  
-**关键词**: 指称图像分割, Mamba, 多模态融合, 状态空间模型, 视觉-语言交互
+**关键词**: 指称图像分割, Mamba, 多模态融合, 状态空间模型, 视觉-语言交互  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)  
 
 ## 一句话总结
 

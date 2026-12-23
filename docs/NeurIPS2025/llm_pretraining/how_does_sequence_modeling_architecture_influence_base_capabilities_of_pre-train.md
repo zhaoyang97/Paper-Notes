@@ -15,13 +15,17 @@ tags:
   - "Top-1 selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Sequence Modeling Architecture Influence Base Capabilities of Pre-trained Language Models?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18522](https://arxiv.org/abs/2505.18522)  
 **代码**: [GitHub](https://github.com/luxinxyz/TSA)  
 **领域**: LLM预训练  
-**关键词**: sequence modeling, base capabilities, Transformer, Mamba, RWKV, attention, Top-1 selection
+**关键词**: sequence modeling, base capabilities, Transformer, Mamba, RWKV, attention, Top-1 selection  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/](https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/)  
 
 ## 一句话总结
 通过"限定领域预训练 + OOD 测试"的评估框架揭示 Mamba/RWKV 等 stateful 架构存在基础能力退化，并归纳出关键设计原则——"全序列任意选择能力"（full-sequence visibility + real relation calculation + non-uniform distribution），用极简的 Top-1 Element/Chunk Selection 架构验证该原则可恢复至接近 Transformer 的基础能力。

@@ -13,13 +13,17 @@ tags:
   - "对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPO: Multilingual Safety Alignment via Reward Gap Optimization
 
 **会议**: ACL 2025  
 **arXiv**: [2505.16869](https://arxiv.org/abs/2505.16869)  
 **代码**: [https://github.com/circle-hit/MPO](https://github.com/circle-hit/MPO)  
 **领域**: 对齐RLHF  
-**关键词**: multilingual safety, reward gap, 偏好优化, 跨语言迁移, 对齐
+**关键词**: multilingual safety, reward gap, 偏好优化, 跨语言迁移, 对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/](https://papernotes.org/ACL2025/llm_alignment/mpo_multilingual_safety_alignment/)  
 
 ## 一句话总结
 MPO 发现 LLM 在主导语言（英文）和目标语言间的隐式 Reward Gap 与安全性能强相关，提出直接最小化两者 Reward Gap 差异来将主导语言的安全对齐能力迁移到多语言，在三个模型上显著降低了低资源语言的攻击成功率且不损害通用能力。

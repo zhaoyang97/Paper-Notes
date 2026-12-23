@@ -13,13 +13,17 @@ tags:
   - "忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Object Detectors via Collective Contribution of Pixels
 
 **会议**: CVPR 2026  
 **arXiv**: [2412.00666](https://arxiv.org/abs/2412.00666)  
 **代码**: https://github.com/tttt-0814/VX-CODE （有）  
 **领域**: 目标检测 / 可解释性  
-**关键词**: 检测器可解释性、Shapley值、像素交互、贪心patch选择、忠实度
+**关键词**: 检测器可解释性、Shapley值、像素交互、贪心patch选择、忠实度  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/](https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/)  
 
 ## 一句话总结
 本文提出 VX-CODE，用博弈论中的 Shapley 值（个体贡献）与 interaction（集体贡献）来解释目标检测器，并通过 self-context 变体 + 贪心 patch 选择把指数级计算降到可用，生成同时覆盖"主体特征 + 协同背景线索"的忠实热力图，insertion/deletion AUC 相比 SOTA 最高提升约 19%。

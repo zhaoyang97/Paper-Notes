@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 暂未提供  
 **领域**: 多模态VLM / 描述式目标检测 / 否定理解  
-**关键词**: 否定感知、肯定偏置、token 合并、描述式目标检测、LoRA
+**关键词**: 否定感知、肯定偏置、token 合并、描述式目标检测、LoRA  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/](https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/)  
 
 ## 一句话总结
 针对视觉-语言模型在描述式目标检测里"看不懂否定"（把"戴帽子的人"和"没戴帽子的人"当成同一目标）的肯定偏置问题，本文用一条 CoT+VQA 流水线造出否定密集的 COVAND 数据集，再配上一个在 tokenization 层面把"not + 属性"合并成单一语义单元并放大否定信号的 NegToMe 模块 + 深层交叉注意力 LoRA，仅改 <0.1% 参数就在 OVDEval 的 NMS-AP 上提升最高 +10.8 mAP。

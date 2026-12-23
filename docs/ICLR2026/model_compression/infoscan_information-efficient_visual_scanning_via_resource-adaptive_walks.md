@@ -13,6 +13,9 @@ tags:
   - "高分辨率表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoScan: Information-Efficient Visual Scanning via Resource-Adaptive Walks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SIAT-CV-wuyifeng/Infoscan-ICLR2026](https://github.com/SIAT-CV-wuyifeng/Infoscan-ICLR2026)  
 **领域**: 高效视觉骨干 / 状态空间模型 (Mamba)  
 **关键词**: Visual Mamba, 内容自适应扫描, 信息论, 强化学习扫描策略, 高分辨率表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/](https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/)  
 
 ## 一句话总结
 InfoScan 给 Mamba 类视觉骨干换掉了固定的栅格/Hilbert 扫描顺序，用「熵+局部方差」量化每个 patch 的信息量，再用强化学习学一条「先看信息密集区」的自适应扫描路径，在分类/检测/分割上以更少参数同时拿到更高精度。

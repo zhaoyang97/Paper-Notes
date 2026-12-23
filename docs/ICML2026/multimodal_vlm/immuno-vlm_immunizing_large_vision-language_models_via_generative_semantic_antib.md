@@ -13,6 +13,9 @@ tags:
   - "近分布OOD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Immuno-VLM: Immunizing Large Vision-Language Models via Generative Semantic Antibodies for Open-World Trustworthiness
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未给出公开仓库  
 **领域**: AI安全 / 开放世界识别 / OOD检测 / 视觉-语言模型  
 **关键词**: 语义抗体, 阴性选择, vMF原型, 开放空间风险, 近分布OOD  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/](https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/)  
 
 ## 一句话总结
 本文把生物免疫系统中的"阴性选择"原理搬到 CLIP 等 VLM 上：用 LLM 主动幻觉一批"看起来像但不是已知类"的文本描述作为语义抗体，再以一个轻量 adapter 把视觉特征推离这些抗体，从而在不重训骨干的情况下显著降低开放世界场景下的"高自信误判"。

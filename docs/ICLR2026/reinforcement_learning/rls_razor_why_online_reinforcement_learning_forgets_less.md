@@ -13,6 +13,9 @@ tags:
   - "持续学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL's Razor: Why Online Reinforcement Learning Forgets Less
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 强化学习 / 持续学习理论  
 **关键词**: 在线强化学习, 灾难性遗忘, KL散度, 策略梯度, 持续学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/](https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/)  
 
 ## 一句话总结
 本文发现新任务分布上的基模型与微调模型 KL 散度能预测灾难性遗忘，并解释了为什么 on-policy RL 相比 SFT 更倾向于找到离原策略更近的高奖励解，从而在学会新任务时忘得更少。

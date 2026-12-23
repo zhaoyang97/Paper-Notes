@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineVQ: Fine-Grained User Generated Content Video Quality Assessment
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19238](https://arxiv.org/abs/2412.19238)  
 **代码**: [https://github.com/IntMeGroup/FineVQ](https://github.com/IntMeGroup/FineVQ)  
 **领域**: 推荐系统  
-**关键词**: 视频质量评估, 用户生成内容, 细粒度评估, 大型多模态模型, 指令微调
+**关键词**: 视频质量评估, 用户生成内容, 细粒度评估, 大型多模态模型, 指令微调  
+**网页版**: [https://papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/](https://papernotes.org/CVPR2025/recommender/finevq_fine-grained_user_generated_content_video_quality_assessment/)  
 
 ## 一句话总结
 构建了首个大规模细粒度 UGC 视频质量评估数据库 FineVD（6104 视频、80 万+评分、6 个维度），并提出基于大型多模态模型的 FineVQ 方法，以一个模型同时实现质量评级、质量评分和质量归因三种能力，在 FineVD 和其他 UGC-VQA 数据集上达到 SOTA。

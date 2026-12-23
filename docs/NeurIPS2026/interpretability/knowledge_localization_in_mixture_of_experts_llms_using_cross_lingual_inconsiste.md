@@ -12,12 +12,16 @@ tags:
   - "因果消融"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17102](https://arxiv.org/abs/2603.17102)  
 **领域**: 可解释性  
-**关键词**: 混合专家模型 (MoE), 知识定位, 跨语言不一致性, 可解释性, 因果消融
+**关键词**: 混合专家模型 (MoE), 知识定位, 跨语言不一致性, 可解释性, 因果消融  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/](https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/)  
 
 ## 一句话总结
 利用大语言模型在多语言事实召回中自然存在的跨语言不一致性，提出 XICI 框架，通过对比成功与失败正向传播中的 MoE 路由激活定位事实知识专家，仅需消融约 0.3% 的专家即可使模型事实召回失败率超过 40%。

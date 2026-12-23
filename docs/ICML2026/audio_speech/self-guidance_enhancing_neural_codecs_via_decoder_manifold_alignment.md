@@ -13,13 +13,17 @@ tags:
   - "低码率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Guidance: Enhancing Neural Codecs via Decoder Manifold Alignment
 
 **会议**: ICML2026  
 **arXiv**: [2606.12940](https://arxiv.org/abs/2606.12940)  
 **代码**: [demo 站点](https://sgvqvae.github.io/sgvqvae-demo)（demo，代码未明确开源）  
 **领域**: 语音编解码 / 音频 tokenizer / VQ-VAE  
-**关键词**: 神经语音编解码、量化误差、解码器流形对齐、自引导、低码率
+**关键词**: 神经语音编解码、量化误差、解码器流形对齐、自引导、低码率  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/](https://papernotes.org/ICML2026/audio_speech/self-guidance_enhancing_neural_codecs_via_decoder_manifold_alignment/)  
 
 ## 一句话总结
 在 VQ-VAE 语音编解码器训练时，让解码器同时吃「量化后 token」和「量化前连续 latent」两条路，用一个轻量特征对齐损失逼着前者的解码器内部特征去对齐后者，从而在零推理开销下显著提升重建保真度，并能把码本缩小 4 倍而不掉点。

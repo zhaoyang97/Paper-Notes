@@ -16,13 +16,17 @@ tags:
   - "局部平滑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric and Stochastic Analysis of Discontinuities in Sparse Mixture-of-Experts
 
 **会议**: ICML 2026  
 **arXiv**: [2606.19036](https://arxiv.org/abs/2606.19036)  
 **代码**: https://github.com/thotranhuu99/Smooth_SMoE  
 **领域**: 学习理论 / 稀疏专家混合 / 路由连续性  
-**关键词**: Sparse MoE, Top-k 路由, 不连续性分析, 测度论, 扩散过程, 局部平滑
+**关键词**: Sparse MoE, Top-k 路由, 不连续性分析, 测度论, 扩散过程, 局部平滑  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/](https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/)  
 
 ## 一句话总结
 首次对稀疏专家混合（SMoE）中 Top-$k$ 路由带来的"输入—输出映射不连续性"做严格的几何 + 随机分析——按"打平专家个数"给不连续面分阶，证明低阶（order-1）不连续面占据几乎全部"近不连续"体积、高阶面体积可忽略，并用扩散过程证明随机扰动几乎必然首次撞上 order-1 面；据此提出一个即插即用的 $\ell_\infty$ 局部平滑机制 SmoothSMoE，在几乎不增算力的前提下让 SMoE 映射连续并提升语言/视觉任务性能。

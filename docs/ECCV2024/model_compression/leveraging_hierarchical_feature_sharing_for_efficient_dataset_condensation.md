@@ -13,13 +13,17 @@ tags:
   - "存储效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Hierarchical Feature Sharing for Efficient Dataset Condensation
 
 **会议**: ECCV 2024  
 **arXiv**: [2310.07506](https://arxiv.org/abs/2310.07506)  
 **代码**: 无（论文未提供代码链接）  
 **领域**: 模型压缩 / 数据蒸馏  
-**关键词**: 数据蒸馏, 数据参数化, 层级特征共享, 数据冗余剪枝, 存储效率
+**关键词**: 数据蒸馏, 数据参数化, 层级特征共享, 数据冗余剪枝, 存储效率  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对抗扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust3DGSW: Toward Robust Watermarking for Quantization-Aware 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Robust3DGSW_Toward_Robust_Watermarking_for_Quantization-Aware_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 3D高斯泼溅, 数字水印, 量化感知, 中频嵌入, 对抗扰动
+**关键词**: 3D高斯泼溅, 数字水印, 量化感知, 中频嵌入, 对抗扰动  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/](https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/)  
 
 ## 一句话总结
 针对"把 3DGS 模型量化到低比特后水印会被抹掉、渲染质量也崩"的问题，Robust3DGSW 提出一个两阶段量化感知水印框架：第一阶段把水印嵌进 3D 高斯位置与 2D 渲染图的**中频带**抵抗量化损失，第二阶段用多尺度对抗扰动 + 渐进量化训练双解码器，使得在 4-bit 量化下水印提取准确率仍能 >80%，同时保持高质量渲染。

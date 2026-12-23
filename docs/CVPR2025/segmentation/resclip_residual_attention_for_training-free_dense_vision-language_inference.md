@@ -13,13 +13,17 @@ tags:
   - "密集推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResCLIP: Residual Attention for Training-free Dense Vision-language Inference
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15851](https://arxiv.org/abs/2411.15851)  
 **代码**: [GitHub](https://github.com/yvhangyang/ResCLIP)  
 **领域**: 语义分割  
-**关键词**: 开放词汇语义分割, CLIP, 免训练, 残差注意力, 密集推理
+**关键词**: 开放词汇语义分割, CLIP, 免训练, 残差注意力, 密集推理  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/](https://papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/)  
 
 ## 一句话总结
 

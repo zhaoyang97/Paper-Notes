@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Prior Guided Null-Space Learning with Mixture-of-Splines for Arbitrary Medical Slice Super-Resolution
 
 **会议**: ECCV2026  
 **arXiv**: [2606.26716](https://arxiv.org/abs/2606.26716)  
 **代码**: [https://github.com/DeepMed-Lab-ECNU/Medical-Image-Reconstruction](https://github.com/DeepMed-Lab-ECNU/Medical-Image-Reconstruction)  
 **领域**: 医学图像  
-**关键词**: 医学切片超分辨率, 零空间学习, B样条专家混合, 测量一致性投影, 逆问题
+**关键词**: 医学切片超分辨率, 零空间学习, B样条专家混合, 测量一致性投影, 逆问题  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/](https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/)  
 
 ## 一句话总结
 本文将医学切片任意倍率超分辨率重新建模为受约束的逆问题，通过零-值空间分解实现测量一致性硬约束，并在零空间内用混合B样条专家按局部解剖特征自适应分配连续性阶数，严格保证已采集切片不变的同时生成解剖合理的插值细节。

@@ -13,13 +13,17 @@ tags:
   - "auto-regressive"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GiT: Towards Generalist Vision Transformer through Universal Language Interface
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.09394](https://arxiv.org/abs/2403.09394)  
 **代码**: [https://github.com/Haiyang-W/GiT](https://github.com/Haiyang-W/GiT)  
 **领域**: 语义分割 / 多任务视觉建模  
-**关键词**: generalist vision model, universal language interface, multi-task learning, ViT, auto-regressive
+**关键词**: generalist vision model, universal language interface, multi-task learning, ViT, auto-regressive  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)  
 
 ## 一句话总结
 提出 GiT 框架，通过通用语言接口将图像描述、目标检测、实例分割、语义分割和视觉定位五大视觉任务统一为自回归序列生成，仅用纯 ViT（无任何任务特定模块）实现多任务联合训练，且任务间互相增强。

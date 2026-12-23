@@ -13,13 +13,17 @@ tags:
   - "流形表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAtCha Gaussians: Atlas of Charts for High-Quality Geometry and Photorealism From Sparse Views
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06767](https://arxiv.org/abs/2412.06767)  
 **代码**: [https://anttwo.github.io/matcha/](https://anttwo.github.io/matcha/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视图重建, 3D Gaussian Splatting, 表面重建, 单目深度先验, 流形表示
+**关键词**: 稀疏视图重建, 3D Gaussian Splatting, 表面重建, 单目深度先验, 流形表示  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/](https://papernotes.org/CVPR2025/3d_reconstruction/matcha_gaussians_atlas_of_charts_for_high-quality_geometry_and_photorealism_from/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "DCE-MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRI Contrast Enhancement Kinetics World Model
 
 **会议**: CVPR2026  
 **arXiv**: [2602.19285](https://arxiv.org/abs/2602.19285)  
 **代码**: [GitHub](https://github.com/DD0922/MRI-Contrast-Enhancement-Kinetics-World-Model)  
 **领域**: 医学图像  
-**关键词**: MRI造影增强, 世界模型, 时空一致性学习, 潜空间对齐, 扩散模型, DCE-MRI
+**关键词**: MRI造影增强, 世界模型, 时空一致性学习, 潜空间对齐, 扩散模型, DCE-MRI  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/](https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/)  
 
 ## 一句话总结
 

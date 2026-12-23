@@ -13,13 +13,17 @@ tags:
   - "表情控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LCA: Large-scale Codec Avatars - The Unreasonable Effectiveness of Large-scale Avatar Pretraining
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02320](https://arxiv.org/abs/2604.02320)  
 **代码**: [https://junxuan-li.github.io/lca](https://junxuan-li.github.io/lca)  
 **领域**: 人体理解 / 3D视觉  
-**关键词**: 3D头像, 大规模预训练, 前馈生成, 高斯溅射, 表情控制
+**关键词**: 3D头像, 大规模预训练, 前馈生成, 高斯溅射, 表情控制  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/](https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/)  
 
 ## 一句话总结
 

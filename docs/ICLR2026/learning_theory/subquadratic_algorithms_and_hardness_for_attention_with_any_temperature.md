@@ -14,13 +14,17 @@ tags:
   - "SETH"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subquadratic Algorithms and Hardness for Attention with Any Temperature
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSaJZktut7](https://openreview.net/forum?id=PSaJZktut7)  
 **代码**: 无（理论论文）  
 **领域**: 学习理论 / 注意力复杂度  
-**关键词**: 注意力机制, 亚二次算法, 细粒度复杂度, 多项式方法, SETH
+**关键词**: 注意力机制, 亚二次算法, 细粒度复杂度, 多项式方法, SETH  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/](https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/)  
 
 ## 一句话总结
 本文回答了"任意温度下注意力能否被快速计算"这一基础问题：在头维度 $d=O(1)$ 时给出首个对熵界 $B$ 仅呈对数依赖的真·亚二次算法 $\tilde{O}(n^{2-1/d}\cdot\mathrm{polylog}(B/\varepsilon))$，并用 Max-IP / OV 归约证明在 $d=2^{\Omega(\log^* n)}$ 及 $d=\mathrm{poly}(n)$ 两个区间内标准算法本质最优，从而几乎完整刻画了注意力计算的复杂度图谱。

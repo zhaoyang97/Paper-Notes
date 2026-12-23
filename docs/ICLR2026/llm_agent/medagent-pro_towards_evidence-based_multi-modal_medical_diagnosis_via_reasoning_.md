@@ -14,6 +14,9 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedAgent-Pro: Towards Evidence-based Multi-modal Medical Diagnosis via Reasoning Agentic Workflow
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（论文复现声明中给出匿名链接）  
 **领域**: LLM/VLM Agent · 医疗多模态诊断  
 **关键词**: 医疗诊断、Agentic Workflow、RAG、工具调用、证据驱动推理、VLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/](https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/)  
 
 ## 一句话总结
 MedAgent-Pro 把现代临床"循证诊断"流程拆成**疾病级标准化计划生成**和**患者级逐步证据推理**两层 agentic workflow，用 RAG 对齐医学指南、用视觉/编码工具做量化分析、用证据反思机制逐步剔除不可靠中间结论，让 VLM 从"凭经验一跳作答"变成"有指标、有证据、可追溯"的诊断系统。

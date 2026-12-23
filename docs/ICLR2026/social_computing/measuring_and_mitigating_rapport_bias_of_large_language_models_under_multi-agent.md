@@ -14,6 +14,9 @@ tags:
   - "KAIROS benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring and Mitigating Rapport Bias of Large Language Models under Multi-Agent Social Interactions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://anonymous.4open.science/r/KAIROS-4F71](https://anonymous.4open.science/r/KAIROS-4F71)  
 **领域**: 社会计算 / 多智能体系统 / LLM 社会偏见  
 **关键词**: 多智能体, rapport bias, 从众偏见, 社会鲁棒性, GRPO, KAIROS benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/](https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/)  
 
 ## 一句话总结
 本文提出 KAIROS 基准，把"历史 rapport（交往默契）× 当前同伴行为 × 模型自信度"三轴精确可控地塞进 quiz 式多智能体协作场景，系统刻画 LLM 在社会压力下的决策偏移，并发现只有带多智能体上下文、用结果奖励的 GRPO 才能在提升准确率的同时保住社会鲁棒性。

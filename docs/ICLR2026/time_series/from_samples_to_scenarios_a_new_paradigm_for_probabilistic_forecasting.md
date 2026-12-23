@@ -13,13 +13,17 @@ tags:
   - "linear model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.19975](https://arxiv.org/abs/2509.19975)  
 **代码**: [GitHub](https://github.com/Fifthky/TimePrism)  
 **领域**: 时间序列  
-**关键词**: probabilistic forecasting, time series, scenario generation, discrete probability, linear model
+**关键词**: probabilistic forecasting, time series, scenario generation, discrete probability, linear model  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/](https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/)  
 
 ## 一句话总结
 提出 Probabilistic Scenarios 范式，用模型直接输出有限个 {场景, 概率} 对取代采样，并用仅含三层平行线性层的 TimePrism 在5个基准数据集上取得9/10 SOTA。

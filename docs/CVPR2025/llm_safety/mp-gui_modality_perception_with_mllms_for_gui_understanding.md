@@ -13,13 +13,17 @@ tags:
   - "融合门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MP-GUI: Modality Perception with MLLMs for GUI Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14021](https://arxiv.org/abs/2503.14021)  
 **代码**: [https://github.com/BigTaige/MP-GUI](https://github.com/BigTaige/MP-GUI)  
 **领域**: 人机交互 / 多模态VLM  
-**关键词**: GUI理解, 多模态大语言模型, 模态感知, 空间结构建模, 融合门控
+**关键词**: GUI理解, 多模态大语言模型, 模态感知, 空间结构建模, 融合门控  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/](https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/)  
 
 ## 一句话总结
 MP-GUI设计了三个专用感知器分别提取GUI中的图形、文本和空间模态信息，通过空间结构精炼策略和自适应融合门控将三种模态组合，在有限训练数据下在多种GUI理解任务上取得了优于通用MLLM的表现。

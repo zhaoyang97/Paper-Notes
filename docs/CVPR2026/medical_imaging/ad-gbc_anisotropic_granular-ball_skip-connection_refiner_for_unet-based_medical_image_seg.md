@@ -13,13 +13,17 @@ tags:
   - "UNet skip-connection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AD-GBC: Anisotropic Granular-Ball Skip-Connection Refiner for UNet-Based Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_AD-GBC_Anisotropic_Granular-Ball_Skip-Connection_Refiner_for_UNet-Based_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/SiaShen-dot/AD-GBC （有）  
 **领域**: 医学图像  
-**关键词**: 医学图像分割、粒球计算、各向异性原型、可微聚类、UNet skip-connection
+**关键词**: 医学图像分割、粒球计算、各向异性原型、可微聚类、UNet skip-connection  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/](https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/)  
 
 ## 一句话总结
 把 UNet 里"点原型 / 各向同性球"的语义锚点升级成**带各向异性向量尺度的可微粒球**，以「像素集合 ↔ 粒球」的双向聚合-广播机制充当 skip-connection 的语义精炼器，再加两个几何正则防止锚点塌缩，在四个医学分割基准上对 Rolling-UNet / U-KAN 两种骨干都带来稳定涨点（平均 IoU +1.3~1.7%）。

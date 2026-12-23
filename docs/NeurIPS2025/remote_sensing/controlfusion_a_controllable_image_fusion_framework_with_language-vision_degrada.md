@@ -13,13 +13,17 @@ tags:
   - "可控融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlFusion: A Controllable Image Fusion Framework with Language-Vision Degradation Prompts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.23356](https://arxiv.org/abs/2503.23356)  
 **代码**: [https://github.com/Linfeng-Tang/ControlFusion](https://github.com/Linfeng-Tang/ControlFusion)  
 **领域**: 遥感  
-**关键词**: 红外可见光融合, 退化恢复, 语言-视觉提示, CLIP, 可控融合
+**关键词**: 红外可见光融合, 退化恢复, 语言-视觉提示, CLIP, 可控融合  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/](https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/)  
 
 ## 一句话总结
 提出 ControlFusion，一种基于语言-视觉退化提示的可控红外-可见光图像融合框架，通过物理驱动的退化成像模型模拟复合退化，并用 prompt-modulated 网络动态恢复+融合，在真实世界和复合退化场景下全面超越 SOTA。

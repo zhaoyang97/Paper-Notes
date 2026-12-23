@@ -13,13 +13,17 @@ tags:
   - "单目视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanBA: Human-Aware Bundle Adjustment via Global Human-Camera Decoupling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_HumanBA_Human-Aware_Bundle_Adjustment_via_Global_Human-Camera_Decoupling_CVPR_2026_paper.html)  
 **代码**: https://github.com/MartaYang/HumanBA  
 **领域**: 几何匹配与定位  
-**关键词**: 全局人体重建, SLAM, 光束法平差, 运动解耦, 单目视频
+**关键词**: 全局人体重建, SLAM, 光束法平差, 运动解耦, 单目视频  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/](https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/)  
 
 ## 一句话总结
 针对单目视频里前景人体占满画面导致传统 SLAM 失效的问题，HumanBA 不再把人当作要被掩盖的动态干扰，而是先用 HMR 估计出人体自身运动并从观测轨迹里减掉它，得到一组"伪静态"人体关节地标，再按运动稳定性自适应加权后塞进光束法平差（BA），让相机位姿和全局人体重建在迭代中相互增益，在 EMDB2 / SLOPER4D 上同时降低了相机与人体的轨迹误差。

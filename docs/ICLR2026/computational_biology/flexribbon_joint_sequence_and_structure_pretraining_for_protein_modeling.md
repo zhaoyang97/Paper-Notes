@@ -14,6 +14,9 @@ tags:
   - "single-sequence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexRibbon: Joint Sequence and Structure Pretraining for Protein Modeling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/bjzgcai/FlexRibbon](https://github.com/bjzgcai/FlexRibbon)  
 **领域**: 计算生物学 / 蛋白质基础模型  
 **关键词**: 蛋白质基础模型, 序列-结构联合预训练, 扩散模型, 掩码语言模型, 抗体设计, single-sequence  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/](https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/)  
 
 ## 一句话总结
 FlexRibbon 用「掩码语言建模 + 扩散去噪」把氨基酸序列和三维结构在预训练阶段**双向**绑在一起，不依赖 MSA，在抗体/纳米抗体 CDR、多肽界面、蛋白-配体对接、功能注释等 12 个任务上刷新 SOTA，尤其在高突变、低同源场景下显著超越 AlphaFold 这类 MSA 方法。

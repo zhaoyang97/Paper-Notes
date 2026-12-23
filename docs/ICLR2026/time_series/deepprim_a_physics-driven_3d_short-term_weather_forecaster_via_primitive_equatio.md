@@ -13,6 +13,9 @@ tags:
   - "短临预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepPrim: a Physics-Driven 3D Short-term Weather Forecaster via Primitive Equation Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/DAMO-DI-ML/DeepPrim  
 **领域**: 时间序列 / 天气预测 / 物理信息时空建模  
 **关键词**: 物理驱动天气预报、原始方程、Neural ODE、3D大气动力学、短临预测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/](https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/)  
 
 ## 一句话总结
 DeepPrim 把大气原始方程中的平流、力项和源汇项显式写进 Neural ODE 预测框架，用 3D-BiViT 学习经纬度-气压层耦合动力学，在 6-24 小时全球和区域天气预报上显著优于多数数据驱动基线。

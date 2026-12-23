@@ -13,13 +13,17 @@ tags:
   - "Anomaly Detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SABRE-FL: Selective and Accurate Backdoor Rejection for Federated Prompt Learning
 
 **会议**: ICLR2026  
 **arXiv**: [2506.22506](https://arxiv.org/abs/2506.22506)  
 **代码**: 待发布  
 **领域**: AI安全  
-**关键词**: federated learning, Prompt Learning, Backdoor Attack, CLIP, Anomaly Detection
+**关键词**: federated learning, Prompt Learning, Backdoor Attack, CLIP, Anomaly Detection  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/](https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/)  
 
 ## 一句话总结
 首次研究联邦 Prompt Learning 场景下的后门攻击威胁，并提出 SABRE-FL——一种基于 embedding 空间异常检测的轻量级服务器端防御方法，无需访问客户端原始数据即可有效过滤中毒 prompt 更新。

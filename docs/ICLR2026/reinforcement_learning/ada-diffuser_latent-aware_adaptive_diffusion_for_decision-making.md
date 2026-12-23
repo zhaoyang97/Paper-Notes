@@ -13,13 +13,17 @@ tags:
   - "因果生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PKifFVXtSR](https://openreview.net/forum?id=PKifFVXtSR)  
 **代码**: 项目页 <https://sites.google.com/view/ada-diffuser>  
 **领域**: 强化学习 / 扩散决策  
-**关键词**: 扩散决策, 潜变量辨识, POMDP, 自回归扩散, 因果生成
+**关键词**: 扩散决策, 潜变量辨识, POMDP, 自回归扩散, 因果生成  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/](https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/)  
 
 ## 一句话总结
 Ada-Diffuser 把"随时间演化的隐藏上下文（风、目标、技能）"显式塞进扩散式决策模型：先用理论证明只需 4 个相邻观测的小时间块就能辨识潜变量，再用一个"去噪—精修"机制 + zig-zag 采样让扩散模型在线推断潜变量并据此规划/控制，在 8 个环境 23 种设定上稳定超过现有扩散规划器与潜上下文 baseline。

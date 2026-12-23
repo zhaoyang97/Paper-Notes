@@ -12,13 +12,17 @@ tags:
   - "计算频闪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter-Photon-Limited Videography
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Inter-Photon-Limited_Videography_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://www.dgp.toronto.edu/inter-photon)（未明确开源代码仓库）  
 **领域**: 计算摄影 / 单光子成像 / 视频重建  
-**关键词**: 单光子相机、光子受限成像、神经通量场、泊松似然、计算频闪
+**关键词**: 单光子相机、光子受限成像、神经通量场、泊松似然、计算频闪  
+**网页版**: [https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/](https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/)  
 
 ## 一句话总结
 本文提出"光子间隔受限（inter-photon-limited）"这一被忽视的成像速度极限——当场景变化快于光子到达时像素会"失明"，并用一个把时间重参数化为"每光子周期数 $f_p$"的统一框架来刻画其难度，再用一个无需预训练的**神经通量场（Neural Flux Field, NFF）**结合泊松统计与空间-时间先验，从极稀疏的单光子探测中重建出此前无法企及的动态视频。

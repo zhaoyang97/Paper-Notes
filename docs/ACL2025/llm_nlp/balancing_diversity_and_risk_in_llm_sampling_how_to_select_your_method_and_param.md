@@ -13,13 +13,17 @@ tags:
   - "参数选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Diversity and Risk in LLM Sampling: How to Select Your Method and Parameter for Open-Ended Text Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2408.13586](https://arxiv.org/abs/2408.13586)  
 **代码**: [https://github.com/ZhouYuxuanYX/Benchmarking-and-Guiding-Adaptive-Sampling-Decoding-for-LLMs](https://github.com/ZhouYuxuanYX/Benchmarking-and-Guiding-Adaptive-Sampling-Decoding-for-LLMs)  
 **领域**: LLM 其他  
-**关键词**: 采样解码策略、截断采样、多样性与风险权衡、前缀树、参数选择
+**关键词**: 采样解码策略、截断采样、多样性与风险权衡、前缀树、参数选择  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/](https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/)  
 
 ## 一句话总结
 本文提出了一种基于上下文保持前缀树（CP-Trie）的系统性评估框架，通过不依赖概率和参数调优的指标来评估截断采样方法在多样性与风险之间的内在适应能力，并为实际应用中的参数选择提供指导。

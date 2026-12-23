@@ -13,6 +13,9 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Quality-Guided Mixture of Score-Fusion Experts Framework for Human Recognition
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/jiezhu23/QME_ICCV25)  
 **领域**: 多模态VLM  
 **关键词**: 全身生物特征识别, 分数融合, 混合专家, 质量评估, 多模态融合  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/](https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/)  
 
 ## 一句话总结
 

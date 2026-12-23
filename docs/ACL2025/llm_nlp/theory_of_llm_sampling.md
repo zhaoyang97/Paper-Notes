@@ -13,13 +13,17 @@ tags:
   - "System-1"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive
 
 **会议**: ACL 2025  
 **arXiv**: [2402.11005](https://arxiv.org/abs/2402.11005)  
 **代码**: 无  
 **领域**: LLM理论 / 认知科学  
-**关键词**: LLM采样, 规范性偏差, 描述性规范, 原型理论, System-1
+**关键词**: LLM采样, 规范性偏差, 描述性规范, 原型理论, System-1  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/](https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/)  
 
 ## 一句话总结
 

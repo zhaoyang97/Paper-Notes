@@ -13,13 +13,17 @@ tags:
   - "人形机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12193](https://arxiv.org/abs/2603.12193)  
 **代码**: [https://lmzpai.github.io/SaPaVe](https://lmzpai.github.io/SaPaVe)  
 **领域**: 多模态VLM / 机器人  
-**关键词**: 主动感知, VLA模型, 解耦动作空间, 3D空间注入, 人形机器人
+**关键词**: 主动感知, VLA模型, 解耦动作空间, 3D空间注入, 人形机器人  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/](https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/)  
 
 ## 一句话总结
 SaPaVe提出端到端主动操作框架，通过解耦相机动作和操作动作的底层到顶层训练策略，先用20万对语义相机控制数据学习主动感知先验，再联合优化实现主动操作，在真实世界中超越π₀和GR00T N1达31.25%成功率提升。

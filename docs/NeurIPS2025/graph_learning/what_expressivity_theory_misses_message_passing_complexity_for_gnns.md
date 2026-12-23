@@ -13,13 +13,17 @@ tags:
   - "连续度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Expressivity Theory Misses: Message Passing Complexity for GNNs
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.01254](https://arxiv.org/abs/2509.01254)  
 **代码**: [https://www.cs.cit.tum.de/daml/message-passing-complexity/](https://www.cs.cit.tum.de/daml/message-passing-complexity/)  
 **领域**: GNN 理论 / 表达力  
-**关键词**: 消息传递复杂度, lossyWL, GNN表达力, 过压缩, 连续度量
+**关键词**: 消息传递复杂度, lossyWL, GNN表达力, 过压缩, 连续度量  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/](https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/)  
 
 ## 一句话总结
 批判 GNN 的二值表达力理论无法解释实际性能差异，提出 MPC——基于概率性 lossyWL 的连续、任务特定复杂度度量，与准确率的 Spearman 相关性达 -1（传统 WLC 恒为零），成功解释了 GCN+虚拟节点为何在长程任务上优于更高表达力的高阶模型。

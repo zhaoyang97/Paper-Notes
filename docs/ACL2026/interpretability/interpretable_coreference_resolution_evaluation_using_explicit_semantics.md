@@ -13,13 +13,17 @@ tags:
   - "定向数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Coreference Resolution Evaluation Using Explicit Semantics
 
 **会议**: ACL 2026  
 **arXiv**: [2605.10627](https://arxiv.org/abs/2605.10627)  
 **代码**: https://github.com/SapienzaNLP/cner-coref (有)  
 **领域**: 可解释性 / 共指消解 / 评测 / 数据增强  
-**关键词**: 共指消解、CNER、语义评测、Typed F1、定向数据增强
+**关键词**: 共指消解、CNER、语义评测、Typed F1、定向数据增强  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/](https://papernotes.org/ACL2026/interpretability/interpretable_coreference_resolution_evaluation_using_explicit_semantics/)  
 
 ## 一句话总结
 本文用 Concept and Named Entity Recognition (CNER) 把 29 类细粒度语义标签按"提及 + 簇级多数投票"覆盖到共指消解的输出上，得到按语义类别分层的 Mention F1 和 Link F1 诊断指标，从而看清"模型在哪个类别上系统性失败"，再用这些诊断指导仅 3 篇合成文档的定向数据增强，把 LitBank 训练的模型在 OntoNotes/PreCo 上 CoNLL-F1 提了 +2.5/+2.8，Mention F1 提了约 +9.5。

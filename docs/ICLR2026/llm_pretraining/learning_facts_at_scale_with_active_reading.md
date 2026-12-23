@@ -13,6 +13,9 @@ tags:
   - "持续预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Facts at Scale with Active Reading
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/模型**: 公开 WikiExpert-8B 模型与 1T-token 合成数据集  
 **领域**: LLM 预训练 / 知识注入 / 合成数据  
 **关键词**: Active Reading, 合成数据生成, 事实召回, 知识注入, 持续预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/](https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/)  
 
 ## 一句话总结
 让模型自己为每篇文档生成一组"学习策略"（释义、自测、知识联想、类比……）再据此合成多样化训练数据，从而把一份封闭知识高效地刻进参数里——8B 的 WikiExpert 在 SimpleQA 上反超 405B 的 Llama 和 236B 的 DeepSeekV2。

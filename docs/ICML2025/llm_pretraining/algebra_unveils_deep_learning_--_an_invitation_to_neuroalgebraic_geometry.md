@@ -13,13 +13,17 @@ tags:
   - "半代数簇"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algebra Unveils Deep Learning -- An Invitation to Neuroalgebraic Geometry
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18915](https://arxiv.org/abs/2501.18915)  
 **代码**: 无（理论 position paper）  
 **领域**: LLM预训练  
-**关键词**: 神经代数几何, 神经流形, 代数几何, 深度学习理论, 半代数簇
+**关键词**: 神经代数几何, 神经流形, 代数几何, 深度学习理论, 半代数簇  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/](https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "VLM-as-a-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImagenWorld: Stress-Testing Image Generation Models with Explainable Human Evaluation on Open-ended Real-World Tasks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 评测基准  
 **关键词**: 图像生成基准, 可解释人类评测, 图像编辑, 统一生成模型, VLM-as-a-judge  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/](https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/)  
 
 ## 一句话总结
 ImagenWorld 用 3.6K 条件集 × 6 任务 × 6 领域 + 2 万条细粒度人工标注，构建了一个能"指出模型错在哪个物体/哪个区域"的可解释图像生成评测基准，系统揭示了当前 14 个生成/编辑模型在局部编辑和文字密集内容上的共性失败模式。

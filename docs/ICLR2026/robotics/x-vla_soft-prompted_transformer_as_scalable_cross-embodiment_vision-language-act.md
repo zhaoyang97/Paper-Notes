@@ -13,6 +13,9 @@ tags:
   - "机器人预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 跨本体 Vision-Language-Action  
 **关键词**: 跨本体机器人, VLA, soft prompt, flow matching, 机器人预训练  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/](https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/)  
 
 ## 一句话总结
 X-VLA 把每个机器人数据源的硬件与采集差异编码成一组可学习 soft prompt，并配合简洁的 Transformer + flow matching 动作生成框架，在大规模异构机器人数据预训练后实现强跨本体适配。

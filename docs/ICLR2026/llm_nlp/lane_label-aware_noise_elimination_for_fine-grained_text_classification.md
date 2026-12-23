@@ -14,6 +14,9 @@ tags:
   - "AUM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LANE: Label-Aware Noise Elimination for Fine-Grained Text Classification
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/tsosea2/Label-Aware-Noise-Elimination](https://github.com/tsosea2/Label-Aware-Noise-Elimination)  
 **领域**: LLM 其他  
 **关键词**: 噪声标签, 标签感知边距, 文本分类, 对比学习, 样本加权, AUM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/](https://papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/)  
 
 ## 一句话总结
 LANE 把"识别错标样本"的经典 margin 指标升级为**标签感知边距 (Label-aware Margin)**——同样是负边距，若被错标的类别与模型预测类别语义相近（如把"愤怒"标成"恐惧"）就少惩罚，语义相远（把"信任"标成"恐惧"）才重罚，并据此对每个样本动态加权而非硬删除，在 10 个文本分类数据集上稳定超过 AUM/HMW 等强基线。

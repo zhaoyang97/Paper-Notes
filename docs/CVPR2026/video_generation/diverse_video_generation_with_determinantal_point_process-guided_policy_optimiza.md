@@ -13,6 +13,9 @@ tags:
   - "set-level 策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Video Generation with Determinantal Point Process-Guided Policy Optimization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://diverse-video.github.io （项目页，作者声明开源代码 + 30K prompt 基准）  
 **领域**: 视频生成 / 扩散模型 / 强化学习对齐  
 **关键词**: 文生视频, 多样性生成, 行列式点过程(DPP), GRPO, set-level 策略优化  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/](https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/)  
 
 ## 一句话总结
 针对文生视频模型"同一 prompt 采多次结果高度雷同"的多样性塌缩问题，本文把"生成一组多样视频"建模成 set-level 策略优化，用 DPP 的边际增益给每个新样本一个"递减回报"的多样性奖励、再叠加一个相关性奖励，用 GRPO 训练一个**改写 prompt 的策略模型**（而非改视频生成器本身），即插即用地让 Wan2.1 / CogVideoX / Veo3 在不损失保真度的前提下显著提升镜头、场景、运动的多样性。

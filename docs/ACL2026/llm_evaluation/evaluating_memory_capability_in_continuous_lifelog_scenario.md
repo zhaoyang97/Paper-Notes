@@ -13,13 +13,17 @@ tags:
   - "长期对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Memory Capability in Continuous Lifelog Scenario
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11182](https://arxiv.org/abs/2604.11182)  
 **代码**: [https://github.com/RayNeo-AI-2025/LifeDialBench](https://github.com/RayNeo-AI-2025/LifeDialBench)  
 **领域**: LLM评测  
-**关键词**: 生活日志记忆、在线评估、可穿戴设备、RAG基线、长期对话
+**关键词**: 生活日志记忆、在线评估、可穿戴设备、RAG基线、长期对话  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/)  
 
 ## 一句话总结
 本文提出LifeDialBench，一个评估连续生活日志场景下记忆能力的基准（含7天真实数据的EgoMem和1年模拟的LifeMem），引入在线评估协议确保时间因果性，反直觉地发现简单RAG基线一致优于复杂记忆系统。

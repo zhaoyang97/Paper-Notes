@@ -13,6 +13,9 @@ tags:
   - "JDR/JCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto-Guided Optimal Transport for Multi-Reward Alignment
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 文生图对齐 / 多奖励优化  
 **关键词**: 多奖励对齐, 奖励 hacking, Pareto 前沿, 最优传输, JDR/JCR  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/](https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/)  
 
 ## 一句话总结
 PG-OT 把「多奖励文生图对齐」从「加权全局求和」改成「为每个 prompt 单独构造 Pareto 前沿、用 Sinkhorn 最优传输把被支配样本传到前沿」，并引入 Joint Domination Rate / Joint Collapse Rate 两个新指标暴露平均值掩盖的奖励 hacking，在 Parti-Prompts 上 JDR₂ 47.98% 比强基线提升 11%，人评胜率近 80%。

@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Bayesian Stopping for Efficient Inference of Consistent LLM Answers
 
 **会议**: ICML 2026  
 **arXiv**: [2602.05395](https://arxiv.org/abs/2602.05395)  
 **代码**: https://github.com/jh9959-afk/Paper (有)  
 **领域**: LLM 效率 / 测试时计算 / 自适应自洽性  
-**关键词**: 自适应采样, 自洽性, 贝叶斯停止, 序贯假设检验, 测试时扩展
+**关键词**: 自适应采样, 自洽性, 贝叶斯停止, 序贯假设检验, 测试时扩展  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/](https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/)  
 
 ## 一句话总结
 本文把"自洽性 (Self-Consistency) 多次采样选众数"问题建模为带先验信息的贝叶斯最优停止问题，并提出一种只跟踪"出现次数最多 / 次多 / 其他合计"三类计数的 $L$-聚合后验近似，从理论上证明 $L=3$ 即可在 $\delta \to 0$ 时达到与精确后验完全一致的渐近最优停止时间，实验上以约 1.4 倍 ASC 的速度在 GSM8K / CommonsenseQA 上节省 30%–80% 的 LLM 调用。

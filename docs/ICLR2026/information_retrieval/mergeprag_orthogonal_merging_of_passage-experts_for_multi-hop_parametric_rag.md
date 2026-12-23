@@ -14,6 +14,9 @@ tags:
   - "知识注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergePRAG: Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Liu-Xuebing/MhQA_hypernetwork](https://github.com/Liu-Xuebing/MhQA_hypernetwork)  
 **领域**: 信息检索 / 检索增强生成（参数化 RAG）  
 **关键词**: Parametric RAG, Multi-hop QA, 超网络, 正交合并, Gram–Schmidt, 知识注入  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/](https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/)  
 
 ## 一句话总结
 MergePRAG 用超网络把每一跳检索到的段落翻译成"段落专家"参数，并通过基于 Gram–Schmidt 正交化的持续合并机制把它们逐跳叠加进 LLM 的关键层，从而第一次把参数化 RAG（PRAG）从单跳扩展到多跳推理场景。

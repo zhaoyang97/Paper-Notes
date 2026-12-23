@@ -13,13 +13,17 @@ tags:
   - "实时跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Spatial Tracking with Visual Geometry Transformer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Fast_Spatial_Tracking_with_Visual_Geometry_Transformer_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 几何匹配与定位  
-**关键词**: 3D点跟踪, 视觉几何Transformer, 双分支解码, 单目视频, 实时跟踪
+**关键词**: 3D点跟踪, 视觉几何Transformer, 双分支解码, 单目视频, 实时跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/](https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/)  
 
 ## 一句话总结
 本文用一个前馈的视觉几何 Transformer 直接从单目视频预测任意查询点的 2D/3D 轨迹，靠"全局分支 + 帧级分支 + 双向交互"的双分支设计取代了传统 3D 跟踪对稠密深度估计和场景重建的依赖，做到 28 ms/帧的实时速度同时在 TAPVid-3D 上拿到 19.0 AJ / 28.9 ADP 的 SOTA。

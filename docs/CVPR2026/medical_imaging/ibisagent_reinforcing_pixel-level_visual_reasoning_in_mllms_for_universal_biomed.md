@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_IBISAgent_Reinforcing_Pixel-Level_Visual_Reasoning_in_MLLMs_for_Universal_Biomedical_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yankai96/IBISAgent  
 **领域**: 医学图像 / 多模态智能体 / 像素级推理分割  
-**关键词**: 生物医学分割, 智能体 MLLM, 多步推理, 交互式分割, 强化学习
+**关键词**: 生物医学分割, 智能体 MLLM, 多步推理, 交互式分割, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/](https://papernotes.org/CVPR2026/medical_imaging/ibisagent_reinforcing_pixel-level_visual_reasoning_in_mllms_for_universal_biomed/)  
 
 ## 一句话总结
 针对现有医学 MLLM 分割依赖隐式 `<SEG>` token + 外接像素解码器联合微调（易灾难性遗忘、跨域差、且只能单次前向）的问题，IBISAgent 把分割重构成"思考→点击动作→调用分割工具→观测掩码"的多步马尔可夫决策过程，用冷启动 SFT + 智能体 RL（细粒度规则奖励）训练 Qwen2.5-VL-7B，无需改架构即可迭代精修掩码，在域内/域外多个生物医学分割基准上大幅超越闭源与开源 SOTA（域内 IoU 85.58 vs 次优 50.74）。

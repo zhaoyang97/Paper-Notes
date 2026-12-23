@@ -12,13 +12,17 @@ tags:
   - "实时处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integral Fast Fourier Color Constancy
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.03494](https://arxiv.org/abs/2502.03494)  
 **代码**: 无  
 **领域**: 计算摄影 / 颜色恒常性  
-**关键词**: 自动白平衡, 多光源场景, 积分直方图, 快速傅里叶变换, 实时处理
+**关键词**: 自动白平衡, 多光源场景, 积分直方图, 快速傅里叶变换, 实时处理  
+**网页版**: [https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/](https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/)  
 
 ## 一句话总结
 本文提出 IFFCC，将 FFCC 算法扩展到多光源场景，通过积分 UV 直方图加速区域直方图计算并行化傅里叶卷积操作，实现了与像素级神经网络相当的精度，同时参数量减少 400 倍、速度提升 20-100 倍的实时多光源自动白平衡。

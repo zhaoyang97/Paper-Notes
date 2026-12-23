@@ -13,13 +13,17 @@ tags:
   - "交错条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Captain Cinema: Towards Short Movie Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zlNZBxQZIC](https://openreview.net/forum?id=zlNZBxQZIC)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 短电影生成、长上下文、关键帧规划、记忆压缩、交错条件
+**关键词**: 短电影生成、长上下文、关键帧规划、记忆压缩、交错条件  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/](https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/)  
 
 ## 一句话总结
 Captain Cinema 把"生成一部短电影"拆成"自上而下先画一整套关键帧分镜、自下而上再把关键帧之间补成视频"两步，并用黄金比例记忆压缩（GoldenMem）把上千秒、几十个镜头的历史画面压进固定的 token 预算里，从而在长达数十个交错镜头上仍保持人物与场景一致。

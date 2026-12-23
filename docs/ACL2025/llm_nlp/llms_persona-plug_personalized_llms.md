@@ -13,13 +13,17 @@ tags:
   - "语言模型个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs + Persona-Plug = Personalized LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2409.11901](https://arxiv.org/abs/2409.11901)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 个性化生成, 用户建模, 插件式方法, 用户嵌入, 语言模型个性化
+**关键词**: 个性化生成, 用户建模, 插件式方法, 用户嵌入, 语言模型个性化  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/](https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/)  
 
 ## 一句话总结
 

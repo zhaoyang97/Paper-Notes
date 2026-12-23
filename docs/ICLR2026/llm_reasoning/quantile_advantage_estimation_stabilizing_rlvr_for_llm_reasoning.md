@@ -13,13 +13,17 @@ tags:
   - "GRPO/DAPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantile Advantage Estimation: Stabilizing RLVR for LLM Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WDP5b3mtFV](https://openreview.net/forum?id=WDP5b3mtFV)  
 **代码**: https://github.com/junkangwu/QAE  
 **领域**: LLM推理 / 强化学习  
-**关键词**: RLVR, 优势估计, 分位数基线, 策略熵, GRPO/DAPO
+**关键词**: RLVR, 优势估计, 分位数基线, 策略熵, GRPO/DAPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning/)  
 
 ## 一句话总结
 本文把 value-free RL（GRPO/DAPO）里用「组内均值」当优势基线的做法换成「组内 K-分位数」基线（QAE），用一个超参 $K$ 在硬题上奖励稀有正确、在易题上惩罚残余错误，并证明这能同时防住熵塌缩与熵爆炸，在 AIME/AMC 数学推理上稳定地提升 pass@1。

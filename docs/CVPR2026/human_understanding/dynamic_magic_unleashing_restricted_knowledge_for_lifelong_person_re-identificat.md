@@ -13,13 +13,17 @@ tags:
   - "跨域知识复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Magic: Unleashing Restricted Knowledge for Lifelong Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Dynamic_Magic_Unleashing_Restricted_Knowledge_for_Lifelong_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 人体理解 / 终身学习 / 行人重识别  
-**关键词**: 终身行人重识别, 灾难性遗忘, 动态扩展, LoRA专家适配器, 跨域知识复用
+**关键词**: 终身行人重识别, 灾难性遗忘, 动态扩展, LoRA专家适配器, 跨域知识复用  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/](https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/)  
 
 ## 一句话总结
 针对终身行人重识别（LReID）中固定网络架构"塞不下"持续累积知识、导致灾难性遗忘的问题，本文提出动态扩展框架 VIA：用级联双 LoRA 适配器给每个新域单独建模、用共享专家池路由复用跨域共性、再用域相似度自适应调节编码器学习率，最终在 5 个见过域上把平均 mAP 从 baseline 的 66.4% 拉到 77.7%。

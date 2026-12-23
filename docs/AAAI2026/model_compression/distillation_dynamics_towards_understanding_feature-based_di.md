@@ -13,13 +13,17 @@ tags:
   - "负迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distillation Dynamics: Towards Understanding Feature-Based Distillation in Vision Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06848](https://arxiv.org/abs/2511.06848)  
 **代码**: [GitHub](https://github.com/thy960112/Distillation-Dynamics)  
 **领域**: 视频理解  
-**关键词**: 知识蒸馏, Vision Transformer, 频谱分析, 信息瓶颈, 负迁移
+**关键词**: 知识蒸馏, Vision Transformer, 频谱分析, 信息瓶颈, 负迁移  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/](https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/)  
 
 ## 一句话总结
 

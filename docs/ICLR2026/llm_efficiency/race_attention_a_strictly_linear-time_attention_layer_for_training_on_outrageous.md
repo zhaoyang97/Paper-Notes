@@ -13,13 +13,17 @@ tags:
   - "角度核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RACE Attention: A Strictly Linear-Time Attention Layer for Training on Outrageously Large Contexts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RR8Lh8RHgA](https://openreview.net/forum?id=RR8Lh8RHgA)  
 **代码**: https://github.com/sahiljoshi515/RACE_Attention  
 **领域**: LLM效率  
-**关键词**: 线性注意力, 局部敏感哈希, RACE草图, 长上下文, 角度核
+**关键词**: 线性注意力, 局部敏感哈希, RACE草图, 长上下文, 角度核  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/](https://papernotes.org/ICLR2026/llm_efficiency/race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous/)  
 
 ## 一句话总结
 本文用一个"锐化角度核 + 可微 LSH 草图（RACE）"替换 Softmax 注意力，把注意力做成在序列长度和嵌入维度上都**严格线性**的算子，从而在单层注意力上把单次前反向能处理的上下文从 FlashAttention 的约 400 万 token 推到 GPU 上 1200 万、CPU 上 7500 万 token，且在 64K 以内的真实任务上精度与强基线持平甚至更好。

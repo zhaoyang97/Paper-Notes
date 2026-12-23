@@ -14,6 +14,9 @@ tags:
   - "proxy model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Off-policy Reinforcement Learning in Biological Sequence Design
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Hyeonah Kim, Minsu Kim, Taeyoung Yun, Sanghyeok Choi, Emmanuel Bengio, Alex Hernández-García, Jinkyoo Park (KAIST, Mila)
 **代码**: 待确认  
 **领域**: 计算生物  
-**关键词**: biological sequence design, GFlowNets, off-policy RL, conservative search, active learning, proxy model
+**关键词**: biological sequence design, GFlowNets, off-policy RL, conservative search, active learning, proxy model  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/](https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/)  
 
 ## 一句话总结
 提出 δ-Conservative Search (δ-CS)，一种面向生物序列设计的新型 off-policy 搜索方法，通过对高分离线序列进行 token 级噪声注入（以概率 δ 随机遮蔽）再用 GFlowNet 策略去噪，并根据代理模型不确定性自适应调节保守程度，在 DNA、RNA、蛋白质和肽设计任务上显著优于现有方法。

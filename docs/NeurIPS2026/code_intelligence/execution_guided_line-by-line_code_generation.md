@@ -13,6 +13,9 @@ tags:
   - "推理时搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Execution Guided Line-by-Line Code Generation
 
 **会议**: NeurIPS2026（任务清单归档；本文缓存未提供该会议录用依据）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/boazlavon/eg_cfg](https://github.com/boazlavon/eg_cfg)  
 **领域**: 代码智能  
 **关键词**: 执行反馈、逐行代码生成、无分类器引导、执行轨迹、推理时搜索  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/)  
 
 阅读版本为 arXiv v2，2025-10-23；以下数字与方法边界均对应该版本，而非对 NeurIPS2026 录用状态的确认。
 

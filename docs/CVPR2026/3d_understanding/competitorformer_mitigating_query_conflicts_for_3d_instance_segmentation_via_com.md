@@ -13,6 +13,9 @@ tags:
   - "ScanNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompetitorFormer: Mitigating Query Conflicts for 3D Instance Segmentation via Competitive Strategy
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/DuanchuWang/CompetitorFormer  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D实例分割, Transformer解码器, query冲突, 竞争建模, ScanNet  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/](https://papernotes.org/CVPR2026/3d_understanding/competitorformer_mitigating_query_conflicts_for_3d_instance_segmentation_via_com/)  
 
 ## 一句话总结
 针对 Transformer 式 3D 实例分割中"多个 query 抢同一个物体导致 mask 碎片化"的痼疾，本文用一个 Query Competition Layer 在每层解码前显式计算每个 query 的"竞争态势"（谁和我空间重叠最大、我比它强还是弱），再配合改造的 self-attention 与 cross-attention 让强者通吃，在 ScanNetV2/200、S3DIS、ScanNet++V2 四个基准上既收敛更快又刷到 SOTA。

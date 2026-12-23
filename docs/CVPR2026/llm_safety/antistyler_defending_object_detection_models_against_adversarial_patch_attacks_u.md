@@ -13,6 +13,9 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AntiStyler: Defending Object Detection Models Against Adversarial Patch Attacks Using Style Removal
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/IdanYankelev/AntiStyler  
 **领域**: 安全  
 **关键词**: 对抗补丁防御, 目标检测, 风格移除, 零样本防御, 实时推理  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/](https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/)  
 
 ## 一句话总结
 把风格迁移（style transfer）反转成"风格移除"（style removal），用它把对抗补丁那种"随机纹理风格"从图像里抹掉、定位并 mask 掉补丁像素，做出一个不需训练、对模型/补丁/攻击全不可知的零样本防御，在保持干净图性能的同时把对抗 mAP 提升 8–15 个点，且只需 40–90ms/张、能跑 10–12 FPS 满足实时检测。

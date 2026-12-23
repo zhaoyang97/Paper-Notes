@@ -13,13 +13,17 @@ tags:
   - "learngene"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNITE: Universal Knowledge Integration from Task-Specific Experts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WnW0zndglL](https://openreview.net/forum?id=WnW0zndglL)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 混合专家, 通用知识抽取, Tucker分解, Fisher信息, learngene
+**关键词**: 混合专家, 通用知识抽取, Tucker分解, Fisher信息, learngene  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/](https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/)  
 
 ## 一句话总结
 针对 MoE 大模型里专家知识"碎片化、跨层冗余"的问题，UNITE 先用 Fisher 信息把每层多个专家加权融合成一个专家，再用 Tucker 分解把跨层共享的低秩输入/输出子空间（作为"通用知识 / learngene"）从层特有系数中剥离出来，最后用这套共享子空间一次抽取、反复重组，搭建任意深度的轻量目标模型——在推理类任务上比随机初始化基线高出 +6% 以上，参数量却只有压缩基线的几分之一。

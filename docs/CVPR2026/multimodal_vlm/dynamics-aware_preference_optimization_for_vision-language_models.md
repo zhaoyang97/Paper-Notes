@@ -13,13 +13,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics-Aware Preference Optimization for Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Dynamics-Aware_Preference_Optimization_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/jushengzhang/Dynamics-Aware-Preference-Optimization  
 **领域**: 多模态VLM / 对齐RLHF  
-**关键词**: VLM对齐, 偏好优化, DPO, 学习动力学, 校准
+**关键词**: VLM对齐, 偏好优化, DPO, 学习动力学, 校准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/dynamics-aware_preference_optimization_for_vision-language_models/)  
 
 ## 一句话总结
 本文从"学习动力学"视角诊断出 VLM 偏好微调不稳定的根因——"挤压效应"（easy negative 虽然 loss 近零却仍带来巨大且方向错误的梯度），并提出两阶段的 CW-DPO：先用受约束的平滑 SFT 把分布"摊平"，再用一个随模型置信度自适应缩放负样本梯度的"冷却权重"压住无信息更新，在 COCO/Flickr30k/NoCaps/MMMU/MMBench 上全面 SOTA（COCO CIDEr 142.6，比 PPO +3.4；MMMU +2.4% 绝对精度），同时改善校准、收敛步数减半。

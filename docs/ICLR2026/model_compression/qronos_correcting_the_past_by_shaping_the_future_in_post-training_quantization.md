@@ -13,13 +13,17 @@ tags:
   - "LLM 量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Qronos: Correcting the Past by Shaping the Future... in Post-Training Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7axclBCYul](https://openreview.net/forum?id=7axclBCYul)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 训练后量化  
-**关键词**: 训练后量化, 自适应取整, 误差校正, 误差扩散, LLM 量化
+**关键词**: 训练后量化, 自适应取整, 误差校正, 误差扩散, LLM 量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/](https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/)  
 
 ## 一句话总结
 Qronos 是一种新的训练后量化（PTQ）取整算法，逐列、逐元素地交替执行"误差校正"和"误差扩散"，不仅校正当前权重/激活的量化误差，还显式校正前面已量化层累积下来的残差误差；论文证明它存在一个等价的高效实现，把 Llama3-8B 的峰值显存降低 18 倍、单层运算加速最高 13.8 倍，并在 Llama3/Qwen3 上 4-bit 及更低比特时一致超过 OPTQ/GPFQ/GPTAQ 等 SOTA 取整方法。

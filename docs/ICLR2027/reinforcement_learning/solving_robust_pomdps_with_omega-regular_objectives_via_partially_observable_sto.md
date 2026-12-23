@@ -13,13 +13,17 @@ tags:
   - "奇偶博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.24986](https://arxiv.org/abs/2608.24986)  
 **OpenReview**: [https://openreview.net/forum?id=PMq14jTY5H](https://openreview.net/forum?id=PMq14jTY5H)  
 **领域**: 强化学习  
-**关键词**: 鲁棒 POMDP, ω-正则目标, 部分可观测随机博弈, 计算复杂度, 奇偶博弈
+**关键词**: 鲁棒 POMDP, ω-正则目标, 部分可观测随机博弈, 计算复杂度, 奇偶博弈  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/](https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/)  
 
 ## 一句话总结
 本文首次在多项式时间内证明了具有 $(s,a)$-矩形多胞体不确定集的鲁棒 POMDP（RPOMDP）与部分可观测随机博弈（POSG）在一般 $\omega$-正则目标下的双向语义等价性，从而系统刻画了 RMDP、单边与双边 RPOMDP 在四类求解问题上的完整计算复杂度版图。

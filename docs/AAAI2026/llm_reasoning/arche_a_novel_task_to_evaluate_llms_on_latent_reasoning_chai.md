@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARCHE: A Novel Task to Evaluate LLMs on Latent Reasoning Chain Extraction
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12485](https://arxiv.org/abs/2511.12485)  
 **代码**: [GitHub](https://github.com/Linsonng/ARCHEBenchmark/)  
 **领域**: LLM评测 / 科学推理  
-**关键词**: 潜在推理链提取, Peirce推理范式, 演绎/归纳/溯因, 推理逻辑树, benchmark
+**关键词**: 潜在推理链提取, Peirce推理范式, 演绎/归纳/溯因, 推理逻辑树, benchmark  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/](https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/)  
 
 ## 一句话总结
 

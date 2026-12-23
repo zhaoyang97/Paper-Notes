@@ -13,6 +13,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITA: Zero-Shot Value Functions via Test-Time Adaptation of Vision–Language Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Website](https://chziakas.github.io/vita/)  
 **代码**: 见项目主页  
 **领域**: 机器人 / 强化学习 / 多模态VLM  
-**关键词**: 零样本价值函数, 测试时自适应, 元学习, 奖励塑形, 机器人操作
+**关键词**: 零样本价值函数, 测试时自适应, 元学习, 奖励塑形, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/](https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/)  
 
 ## 一句话总结
 VITA 把冻结的对比式 VLM（CLIP）当作目标条件价值函数的底座，在推理时对一个轻量自适应模块按帧做梯度更新——更新规则本身是元学习出来的自监督损失，从而把轨迹历史隐式编码进参数里，让一个只在单一环境训练过的价值函数零样本泛化到全新任务、环境和机器人本体，并超过基于自回归 VLM 的 SOTA 方法 GVL。

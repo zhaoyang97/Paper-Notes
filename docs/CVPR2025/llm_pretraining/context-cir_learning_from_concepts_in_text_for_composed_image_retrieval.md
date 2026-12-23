@@ -13,6 +13,9 @@ tags:
   - "synthetic data"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [mvrl/ConText-CIR](https://github.com/mvrl/ConText-CIR)  
 **机构**: Washington University in St. Louis / Saint Louis University / George Washington University
 **领域**: 图像检索 / 视觉语言模型  
-**关键词**: Composed Image Retrieval, Text Concept-Consistency, CLIP, zero-shot retrieval, synthetic data
+**关键词**: Composed Image Retrieval, Text Concept-Consistency, CLIP, zero-shot retrieval, synthetic data  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/](https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/)  
 
 ## 一句话总结
 提出 ConText-CIR 框架，通过 Text Concept-Consistency 损失让文本修改中的名词短语更好地关注查询图像的相关部分，配合合成数据生成管线，在多个 CIR 基准上取得 SOTA。

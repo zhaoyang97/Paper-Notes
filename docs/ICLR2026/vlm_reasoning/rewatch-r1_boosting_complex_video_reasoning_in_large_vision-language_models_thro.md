@@ -13,13 +13,17 @@ tags:
   - "过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReWatch-R1: Boosting Complex Video Reasoning in Large Vision-Language Models through Agentic Data Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xindJJLSr1](https://openreview.net/forum?id=xindJJLSr1)  
 **代码**: 项目页见论文（Project Page）  
 **领域**: 多模态VLM / 视频理解 / LLM推理  
-**关键词**: 视频推理, RLVR, 智能体数据合成, ReAct, 过程奖励
+**关键词**: 视频推理, RLVR, 智能体数据合成, ReAct, 过程奖励  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/](https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/)  
 
 ## 一句话总结
 针对复杂视频推理缺乏高质量训练数据这一瓶颈，本文用一条多阶段「智能体数据合成」流水线造出 ReWatch 数据集（分级字幕 + 高难度 QA + 重看式 CoT），再用 SFT + 带「观察与推理（O&R）」奖励的 RLVR 把 Qwen2.5-VL-7B 训成 ReWatch-R1，在五个高难视频推理基准上拿下同尺寸 SOTA。

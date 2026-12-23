@@ -13,13 +13,17 @@ tags:
   - "pre-training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Series-Symbol Data Generation for Time Series Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08445](https://arxiv.org/abs/2510.08445)  
 **代码**: [GitHub](https://github.com/wwhenxuan/SymTime)  
 **领域**: 时间序列  
-**关键词**: time series foundation model, synthetic data generation, symbolic expressions, contrastive learning, pre-training
+**关键词**: time series foundation model, synthetic data generation, symbolic expressions, contrastive learning, pre-training  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/](https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/)  
 
 ## 一句话总结
 提出 Series-Symbol (S²) 数据生成机制和 SymTime 双模态基础模型，利用 Takens 定理和符号动力学理论生成无限规模的合成时序-符号配对数据（40M 对/50B token），通过跨模态对比学习预训练在 5 大时序任务上达到与真实数据预训练模型竞争的性能。

@@ -13,6 +13,9 @@ tags:
   - "不确定性加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Visual Reprogramming for CLIP with Dual Granularity Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/JiayangWU66/DGA  
 **领域**: 多模态VLM  
 **关键词**: 视觉重编程, CLIP少样本, 标签层级, 多尺度对齐, 不确定性加权  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/)  
 
 ## 一句话总结
 针对 CLIP 视觉重编程（只训练输入端的视觉提示、冻结黑盒 CLIP）只做"单层对齐"的缺陷，本文提出 DGA，从数据里挖出两种被忽略的结构信息——语义粒度（标签层级）和视觉粒度（多尺度），用 PLH+HKP 做层级语义对齐、用多尺度裁剪+UPF 做不确定性加权的视觉对齐，两路协同融合，在 12 个识别数据集上比上一代 SOTA（DVP）平均提升 4.5%。

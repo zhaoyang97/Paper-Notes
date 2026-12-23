@@ -13,13 +13,17 @@ tags:
   - "对抗边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness Under Data Scarcity: Few-Shot Continual Adversarial Training for Evolving Threats
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Robustness_Under_Data_Scarcity_Few-Shot_Continual_Adversarial_Training_for_Evolving_CVPR_2026_paper.html)  
 **代码**: https://github.com/aup520/FS_CAT  
 **领域**: 安全  
-**关键词**: 对抗训练, 持续学习, 小样本, 灾难性遗忘, 对抗边界
+**关键词**: 对抗训练, 持续学习, 小样本, 灾难性遗忘, 对抗边界  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/](https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/)  
 
 ## 一句话总结
 现实中防守方往往只能拿到很少的对抗样本去应对不断涌现的新攻击，本文提出"小样本持续对抗训练（FS-CAT）"这一新设定，并用三件套——把干净样本推离决策边界的对抗边界损失（ADM）、用高斯混合模型合成伪特征做免存储回放的 GMM 原型回放、把更新方向拉向多数旧域的多域平衡损失（MDB）——在 ImageNet-1K 与 CIFAR-100 上同时缓解小样本下的鲁棒泛化困难与灾难性遗忘。

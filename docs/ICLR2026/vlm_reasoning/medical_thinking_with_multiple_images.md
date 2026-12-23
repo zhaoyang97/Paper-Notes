@@ -13,6 +13,9 @@ tags:
   - "超越准确率评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medical Thinking with Multiple Images
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **数据集**: [https://huggingface.co/datasets/bio-nlp-umass/MedThinkVQA](https://huggingface.co/datasets/bio-nlp-umass/MedThinkVQA)  
 **领域**: 多模态推理 / 医学 VLM / 评测基准  
 **关键词**: 多图诊断推理, think-with-images, 医学 VQA, 跨视图证据融合, 超越准确率评估  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/](https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/)  
 
 ## 一句话总结
 提出 MedThinkVQA——首个平均每例 6.62 张图、专家标注的多图医学诊断推理基准，并通过三步式"看图思考"监督与超越准确率的步级评测，揭示当下顶级多模态大模型的真正瓶颈不是推理链长度，而是跨视图地"提取-对齐-组合"视觉证据的能力。

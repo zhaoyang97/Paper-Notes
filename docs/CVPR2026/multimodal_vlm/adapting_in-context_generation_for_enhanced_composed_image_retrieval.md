@@ -13,13 +13,17 @@ tags:
   - "域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting In-context Generation for Enhanced Composed Image Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/JThuge/DAIG  
 **领域**: 多模态VLM / 图文检索  
-**关键词**: 组合图像检索, 少样本, 文生图微调, 合成三元组, 域自适应
+**关键词**: 组合图像检索, 少样本, 文生图微调, 合成三元组, 域自适应  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/)  
 
 ## 一句话总结
 本文提出 DAIG：用 32 张目标域样本对预训练 T2I 模型（Flux）做 in-context 微调（CIR-LoRA），让它批量合成"无偏、贴合目标域"的组合图像检索（CIR）三元组，再用一个两阶段训练框架（特征扰动预训练 DRSP + 角度间隔微调 FRA）把这些合成数据喂给任意现成 CIR 模型，在 CIRR/FashionIQ 上以即插即用、零额外推理成本的方式显著涨点。

@@ -13,13 +13,17 @@ tags:
   - "说话风格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PC-Talk: Precise Facial Animation Control for Audio-Driven Talking Face Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PC-Talk_Precise_Facial_Animation_Control_for_Audio-Driven_Talking_Face_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bq-wang0511.github.io/PC-Talk/)  
 **领域**: 数字人 / 说话人脸生成  
-**关键词**: 音频驱动说话人脸、隐式关键点、唇音对齐、情绪控制、说话风格
+**关键词**: 音频驱动说话人脸、隐式关键点、唇音对齐、情绪控制、说话风格  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/](https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/)  
 
 ## 一句话总结
 PC-Talk 在隐式关键点（implicit keypoint）这一中间表示上做「可加性形变」，用 LAC 模块控制带说话风格的唇音对齐、用 EMC 模块通过「减去中性表情」解耦出纯情绪形变，从而对说话风格、唇动幅度、情绪强度乃至分区域复合情绪做精细可控的实时（30 FPS）说话人脸生成，并在 HDTF / MEAD 上取得 SOTA。

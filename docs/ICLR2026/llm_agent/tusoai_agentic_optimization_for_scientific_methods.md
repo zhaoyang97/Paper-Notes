@@ -12,13 +12,17 @@ tags:
   - "单细胞分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TusoAI: Agentic Optimization for Scientific Methods
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0M6BfcAVMW](https://openreview.net/forum?id=0M6BfcAVMW)  
 **代码**: https://github.com/Alistair-Turcan/TusoAI  
 **领域**: Agent / 科学发现 / 自动机器学习  
-**关键词**: 科学方法优化, LLM Agent, 知识树, 贝叶斯采样, 单细胞分析
+**关键词**: 科学方法优化, LLM Agent, 知识树, 贝叶斯采样, 单细胞分析  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/](https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/)  
 
 ## 一句话总结
 TusoAI 是一个为「科研计算方法开发」量身定制的 agent：给定任务描述、数据和一个评测函数 $h(\cdot)$，它把领域知识组织成知识树，再用贝叶斯更新的分层规划 + 诊断式细粒度优化，在候选解池上迭代自我改进，最终在 11 个科学任务上稳定超过专家方法、MLE agent 和通用科学 agent，还在两个遗传学难题上改进了 SOTA 方法并发现了被旧方法遗漏的新生物学。

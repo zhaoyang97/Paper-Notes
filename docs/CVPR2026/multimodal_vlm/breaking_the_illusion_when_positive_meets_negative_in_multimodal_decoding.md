@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Illusion: When Positive Meets Negative in Multimodal Decoding
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.06679](https://arxiv.org/abs/2605.06679)  
 **代码**: https://github.com/JiangYubo4399/PND (有)  
 **领域**: 多模态VLM / 幻觉抑制 / 推理时解码  
-**关键词**: 物体幻觉, 对比解码, 跨模态注意力, 贝叶斯信念调整, 训练无关
+**关键词**: 物体幻觉, 对比解码, 跨模态注意力, 贝叶斯信念调整, 训练无关  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/)  
 
 ## 一句话总结
 针对视觉语言模型（VLM）"过度依赖语言先验、忽视视觉证据"导致的物体幻觉，本文提出训练无关的 Positive-and-Negative Decoding（PND）：用外部 BLIP 跨模态注意力定位视觉证据区域，构造"放大证据"的正路径和"抹除证据、暴露先验"的负路径，在每步解码时对三路 logits 做对比融合，把生成拉向视觉事实，POPE 上准确率最高提升 6.5%。

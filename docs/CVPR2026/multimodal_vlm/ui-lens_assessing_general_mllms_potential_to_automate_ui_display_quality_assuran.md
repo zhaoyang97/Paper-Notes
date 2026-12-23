@@ -13,13 +13,17 @@ tags:
   - "商业App界面"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UI-Lens: Assessing General MLLMs' Potential to Automate UI Display Quality Assurance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_UI-Lens_Assessing_General_MLLMs_Potential_to_Automate_UI_Display_Quality_CVPR_2026_paper.html)  
 **代码**: 数据集公开（论文称将开源中/英文版，链接以原文为准）  
 **领域**: 多模态VLM  
-**关键词**: UI缺陷检测, MLLM评测基准, 细粒度边界感知, 跨界面语义一致性, 商业App界面
+**关键词**: UI缺陷检测, MLLM评测基准, 细粒度边界感知, 跨界面语义一致性, 商业App界面  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/](https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/)  
 
 ## 一句话总结
 UI-Lens 构建了一个面向真实商业 App 的多语言 UI 显示缺陷检测基准（中文 4,759 张界面 + 英文 3,392 张，6 类缺陷、专家标注），系统评测 9 个主流 MLLM/VLM 后发现：它们在细粒度边界缺陷（文字溢出 F1 仅 22.19%）和跨界面语义一致性（F1 仅 11.44%）上几乎等同随机猜测，暴露出当前模型"只认识物体是什么、不关心它怎么呈现"的根本短板。

@@ -13,6 +13,9 @@ tags:
   - "相机控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World-R1: Reinforcing 3D Constraints for Text-to-Video Generation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频生成 / 世界模型  
 **关键词**: 文本到视频生成, 3D 一致性, 强化学习, Flow-GRPO, 相机控制  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/](https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/)  
 
 ## 一句话总结
 World-R1 把文本到视频模型的 3D 一致性问题转化为强化学习后训练：用隐式相机条件和 3D-aware reward 对 Wan 2.1 等视频基础模型做 Flow-GRPO 对齐，在不改模型架构和推理流程的情况下显著减少几何幻觉，同时保持一般视频生成质量。

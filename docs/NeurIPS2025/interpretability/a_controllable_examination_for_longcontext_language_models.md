@@ -13,6 +13,9 @@ tags:
   - "传记生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Controllable Examination for Long-Context Language Models
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 音频语音  
 **关键词**: 长上下文评估, LongBioBench, 合成基准, 可控实验, 传记生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/](https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/)  
 
 ## 一句话总结
 提出LongBioBench，通过生成虚构传记作为可控的needle和haystack，构建满足"无缝上下文、可控设置、可靠评估"三大原则的长上下文LLM评估框架，测试18个模型后揭示当前LCLM在检索能力尚可的情况下推理和可信性仍有显著短板。

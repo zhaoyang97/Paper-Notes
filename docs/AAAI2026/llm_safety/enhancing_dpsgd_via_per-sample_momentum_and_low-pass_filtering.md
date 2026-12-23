@@ -13,13 +13,17 @@ tags:
   - "Privacy-Utility Trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing DPSGD via Per-Sample Momentum and Low-Pass Filtering
 
 **会议**: AAAI2026  
 **arXiv**: [2511.08841](https://arxiv.org/abs/2511.08841)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: differential privacy, DPSGD, Per-Sample Momentum, Low-Pass Filtering, Privacy-Utility Trade-off
+**关键词**: differential privacy, DPSGD, Per-Sample Momentum, Low-Pass Filtering, Privacy-Utility Trade-off  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/](https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/)  
 
 ## 一句话总结
 提出 DP-PMLF，通过逐样本动量（per-sample momentum）降低裁剪偏差，同时利用低通滤波器（low-pass filter）抑制高频 DP 噪声，首次同时从两个方向缓解 DPSGD 的精度退化问题。

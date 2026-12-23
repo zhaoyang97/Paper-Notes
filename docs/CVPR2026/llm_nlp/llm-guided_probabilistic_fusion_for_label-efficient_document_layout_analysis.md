@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Guided Probabilistic Fusion for Label-Efficient Document Layout Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shihab_LLM-Guided_Probabilistic_Fusion_for_Label-Efficient_Document_Layout_Analysis_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 文档智能 / 半监督目标检测  
-**关键词**: 文档版面分析, 半监督检测, LLM结构先验, 逆方差融合, 伪标签
+**关键词**: 文档版面分析, 半监督检测, LLM结构先验, 逆方差融合, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/](https://papernotes.org/CVPR2026/llm_nlp/llm-guided_probabilistic_fusion_for_label-efficient_document_layout_analysis/)  
 
 ## 一句话总结
 本文把文本预训练 LLM 当作"结构先验生成器"塞进半监督版面检测的伪标签精化环节——用 OCR+LLM 推断文档层级区域，再和教师检测器输出做逆方差概率融合（含可学习的实例自适应门控），仅用 5% 标注就在 PubLayNet 上达到 88.2 AP（轻量骨干）/89.7 AP（LayoutLMv3），并对标题/页眉等稀有版面元素提升最大。

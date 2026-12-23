@@ -13,13 +13,17 @@ tags:
   - "元数据感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query Pipeline Optimization for Cancer Patient Question Answering Systems
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2412.14751](https://arxiv.org/abs/2412.14751)  
 **代码**: 无  
 **领域**: 医疗NLP  
-**关键词**: 癌症问答, RAG 查询流水线, 混合检索, 语义分割, 元数据感知
+**关键词**: 癌症问答, RAG 查询流水线, 混合检索, 语义分割, 元数据感知  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/](https://papernotes.org/ACL2026/medical_nlp/query_pipeline_optimization_for_cancer_patient_question_answering_systems/)  
 
 ## 一句话总结
 

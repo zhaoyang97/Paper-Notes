@@ -13,6 +13,9 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: GitHub / HuggingFace 开源（论文中提供）  
 **领域**: LLM 评测 / 金融搜索智能体 Benchmark  
 **关键词**: 金融搜索, 智能体评测, 时效性数据, 端到端 Agent, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/](https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/)  
 
 ## 一句话总结
 FinSearchComp 是首个全开源、端到端的开放域金融搜索与推理智能体 benchmark，由 70 名金融专家标注 635 道横跨全球与大中华市场的三类分析师任务，评测 21 个模型后发现最强的 Grok 4（web）也仍落后人类专家 6.1 个百分点。

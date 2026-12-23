@@ -13,13 +13,17 @@ tags:
   - "对话式澄清"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARITY: A Framework and Benchmark for Conversational Language Ambiguity and Unanswerability in Interactive NL2SQL Systems
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22313](https://arxiv.org/abs/2604.22313)  
 **代码**: 暂无（Oracle 内部框架）  
 **领域**: LLM 评测 / 对话式 NL2SQL / 歧义检测  
-**关键词**: NL2SQL 评测, 多面歧义, 不可答性, schema 定位, 对话式澄清
+**关键词**: NL2SQL 评测, 多面歧义, 不可答性, schema 定位, 对话式澄清  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/](https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/)  
 
 ## 一句话总结
 CLARITY 是 Oracle 提出的首个支持 "**multi-facet 歧义 + 不可答** + 单/多轮对话 + 多种用户澄清行为" 的 NL2SQL 诊断基准，用 SQL→pivot term→改写→对话→筛查的可控 LLM pipeline 把 Spider/BIRD 自动扩展出 ~3 万实例，并通过 schema 级 pivot/group 标注揭示出 SOTA LLM "能检测歧义却定位不到 schema 元素"的失败模式。

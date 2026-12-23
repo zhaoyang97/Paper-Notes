@@ -13,13 +13,17 @@ tags:
   - "蛋白质肽链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Equilibrium Sampling with Sequential Boltzmann Generators
 
 **会议**: ICML2025  
 **arXiv**: [2502.18462](https://arxiv.org/abs/2502.18462)  
 **代码**: [GitHub](https://github.com/transferable-samplers/transferable-samplers)  
 **领域**: 计算生物  
-**关键词**: Boltzmann生成器, 规范化流, 分子采样, 退火Langevin动力学, 蛋白质肽链
+**关键词**: Boltzmann生成器, 规范化流, 分子采样, 退火Langevin动力学, 蛋白质肽链  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/](https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/)  
 
 ## 一句话总结
 SBG通过Transformer架构规范化流(TarFlow)和退火Langevin动力学的序列蒙特卡洛，首次在笛卡尔坐标系中实现六肽(66原子)系统的高效平衡采样。

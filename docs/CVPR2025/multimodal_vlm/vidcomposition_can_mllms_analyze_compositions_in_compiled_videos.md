@@ -13,13 +13,17 @@ tags:
   - "镜头语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidComposition: Can MLLMs Analyze Compositions in Compiled Videos?
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.10979](https://arxiv.org/abs/2411.10979)  
 **代码**: [https://yunlong10.github.io/VidComposition/](https://yunlong10.github.io/VidComposition/)  
 **领域**: 多模态VLM  
-**关键词**: 视频理解, 视频组成分析, MLLM基准, 电影分析, 镜头语言
+**关键词**: 视频理解, 视频组成分析, MLLM基准, 电影分析, 镜头语言  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/](https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/)  
 
 ## 一句话总结
 提出VidComposition基准，专门评估MLLM对**编辑合成视频**（影视、动画等）的构图理解能力，涵盖**5大类15个子任务**（镜头运动、叙事结构、角色理解等），对33个MLLM的评测揭示了模型与人类在电影级视频理解上的巨大差距（最佳模型63.3% vs 人类86.3%）。

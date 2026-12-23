@@ -13,6 +13,9 @@ tags:
   - "超参数学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Width Neural Networks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/nec-research/Adaptive-Width-Neural-Networks](https://github.com/nec-research/Adaptive-Width-Neural-Networks)  
 **领域**: 模型压缩 / 神经架构学习  
 **关键词**: 自适应宽度, 变分推断, 神经元重要性排序, 网络压缩, 超参数学习  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/](https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/)  
 
 ## 一句话总结
 提出AWN框架，通过变分推断在训练过程中自动学习每层的无上界宽度（神经元数量），利用单调递减的重要性函数对神经元施加软排序，实现宽度自适应于任务难度，并支持零成本的训练后截断压缩。

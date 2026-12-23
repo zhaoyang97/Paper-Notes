@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditAR: Unified Conditional Generation with Autoregressive Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.04699](https://arxiv.org/abs/2501.04699)  
 **代码**: [https://jitengmu.github.io/EditAR/](https://jitengmu.github.io/EditAR/)  
 **领域**: 图像分割  
-**关键词**: 自回归模型, 统一条件生成, 图像编辑, 图像翻译, 知识蒸馏
+**关键词**: 自回归模型, 统一条件生成, 图像编辑, 图像翻译, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/](https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/)  
 
 ## 一句话总结
 提出 EditAR——首个将图像编辑（纹理修改、物体替换/移除、局部编辑）和图像翻译（深度/边缘/分割图到图像）统一在单一自回归框架中的方法，通过在 LlamaGen 基础上引入条件图像 token 前缀和 DINOv2 蒸馏损失，在标准 next-token prediction 范式下即可对多种条件生成任务取得与专用模型竞争的性能。

@@ -13,13 +13,17 @@ tags:
   - "长视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-to-All Animation: Alignment-Free Character Animation and Image Pose Transfer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_One-to-All_Animation_Alignment-Free_Character_Animation_and_Image_Pose_Transfer_CVPR_2026_paper.html)  
 **代码**: https://github.com/ssj9596/One-to-All-Animation  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 角色动画, 姿态迁移, 错位参考, outpainting, 长视频生成
+**关键词**: 角色动画, 姿态迁移, 错位参考, outpainting, 长视频生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/](https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/)  
 
 ## 一句话总结
 针对参考图与驱动视频"空间错位"这一长期未解的难题，本文把角色动画训练重构成一个自监督 outpainting 任务，配合专门的参考特征提取器、身份-骨架解耦的姿态控制和 token replace 长视频策略，使**任意布局**的单张参考图都能驱动跨尺度的视频动画与图像姿态迁移，质量超过同规模 SOTA。

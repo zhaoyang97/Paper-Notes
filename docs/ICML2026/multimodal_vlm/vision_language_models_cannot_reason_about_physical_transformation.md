@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Language Models 无法推理物理变换
 
 **会议**: ICML 2026  
 **arXiv**: [2603.07109](https://arxiv.org/abs/2603.07109)  
 **代码**: 待确认  
 **领域**: 多模态 VLM / 物理理解 / 视觉推理  
-**关键词**: 视觉语言模型, 物理推理, 不变性, 守恒性, 基准测试
+**关键词**: 视觉语言模型, 物理推理, 不变性, 守恒性, 基准测试  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/](https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/)  
 
 ## 一句话总结
 本文通过 ConservationBench 基准测试揭示——112 个 VLM 虽然声称具有强大的感知和推理能力，但在判断物理变换中的守恒性（如倒水体积不变）时系统性失败，仅依赖文本先验而非真正的视觉理解。

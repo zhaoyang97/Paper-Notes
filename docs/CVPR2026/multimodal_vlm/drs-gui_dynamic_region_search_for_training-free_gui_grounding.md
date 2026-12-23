@@ -13,13 +13,17 @@ tags:
   - "视觉搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRS-GUI: Dynamic Region Search for Training-Free GUI Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DRS-GUI_Dynamic_Region_Search_for_Training-Free_GUI_Grounding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / GUI Agent  
-**关键词**: GUI grounding, 训练无关, 动态区域搜索, 蒙特卡洛树搜索, 视觉搜索
+**关键词**: GUI grounding, 训练无关, 动态区域搜索, 蒙特卡洛树搜索, 视觉搜索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/)  
 
 ## 一句话总结
 DRS-GUI 在 MLLM 做坐标预测前插入一个"先搜后定位"的免训练阶段：用 UI Perceptor 把截图解析成带语义相关度的 UI 元素，再用 MCTS 调度 Focus/Shift/Scatter 三种类人感知动作、配合区域质量奖励反复搜索出最相关的紧凑区域，在高分辨率密集界面基准 ScreenSpot-Pro 上把 Qwen2.5-VL-7B 与 UGround-V1-7B 的 grounding 准确率提升约 14%。

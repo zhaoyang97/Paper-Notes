@@ -13,13 +13,17 @@ tags:
   - "LoRA融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Pro: Cross-Task Procedural Memory Transfer for Vision-Language-Action Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29562](https://arxiv.org/abs/2605.29562)  
 **OpenReview**: [https://openreview.net/forum?id=8GvqvSyg1S](https://openreview.net/forum?id=8GvqvSyg1S)  
 **领域**: 机器人/具身智能  
-**关键词**: 视觉-语言-动作模型、具身智能、程序性记忆、跨任务迁移、LoRA融合
+**关键词**: 视觉-语言-动作模型、具身智能、程序性记忆、跨任务迁移、LoRA融合  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/](https://papernotes.org/NeurIPS2026/robotics/vla-pro_cross-task_procedural_memory_transfer_for_vision-language-action_models/)  
 
 ## 一句话总结
 针对现有 VLA 模型在未见任务中泛化受阻且易产生高频动作执行偏差的问题，本文提出 VLA-Pro，构建包含结构化程序状态与任务 LoRA 适配器的可检索程序性记忆库，并在推理阶段动态检索并加权融合记忆参数以实现即插即用的跨任务经验迁移。

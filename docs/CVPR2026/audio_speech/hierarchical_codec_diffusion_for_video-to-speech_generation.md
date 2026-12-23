@@ -13,13 +13,17 @@ tags:
   - "AdaLN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Codec Diffusion for Video-to-Speech Generation
 
 **会议**: CVPR2026  
 **arXiv**: [2604.15923](https://arxiv.org/abs/2604.15923)  
 **代码**: https://github.com/Jiaxin-Ye/HiCoDiT (有)  
 **领域**: 多模态生成 / 语音合成 / 离散扩散  
-**关键词**: 视频转语音(VTS), RVQ Codec, 离散扩散, 语音层级先验, AdaLN
+**关键词**: 视频转语音(VTS), RVQ Codec, 离散扩散, 语音层级先验, AdaLN  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/](https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/)  
 
 ## 一句话总结
 HiCoDiT 把"哑视频→语音"这件事重新拆成**沿 RVQ 离散 token 层级逐层生成**的掩码扩散任务——低层 token 负责内容与音色、由唇动和身份引导，高层 token 负责韵律、由表情通过双尺度 AdaLN 调制，从而在 LRS2/LRS3 上跨数据集零训练就拿下自然度、可懂度和唇同步的领先成绩。

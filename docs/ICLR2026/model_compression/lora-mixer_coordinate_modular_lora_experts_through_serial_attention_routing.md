@@ -14,12 +14,16 @@ tags:
   - "注意力投影层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA-Mixer: Coordinate Modular LoRA Experts Through Serial Attention Routing
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/hustcselwb/LoRA-Mixer](https://github.com/hustcselwb/LoRA-Mixer)  
 **领域**: 模型压缩 / 参数高效微调（LoRA-MoE）  
 **关键词**: LoRA, Mixture-of-Experts, 参数高效微调, 多任务适配, 路由专精, 注意力投影层  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/](https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/)  
 
 ## 一句话总结
 把多个独立训练的 LoRA 专家"串联"进注意力模块的输入/输出投影矩阵，而不是替换 FFN 或并联分支，再配一个用熵正则把"负载均衡"和"输入感知专精"统一起来的 RSL 路由损失，从而用 48% 的可训练参数在 15 个多任务基准上超越 LoRA-MoE SOTA。

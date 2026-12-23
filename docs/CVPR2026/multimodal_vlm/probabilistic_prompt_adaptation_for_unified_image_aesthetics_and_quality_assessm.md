@@ -13,13 +13,17 @@ tags:
   - "概率混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Prompt Adaptation for Unified Image Aesthetics and Quality Assessment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hara_Probabilistic_Prompt_Adaptation_for_Unified_Image_Aesthetics_and_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 图像美学评估, 图像质量评估, CLIP, prompt 边缘化, 概率混合模型
+**关键词**: 图像美学评估, 图像质量评估, CLIP, prompt 边缘化, 概率混合模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/](https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/)  
 
 ## 一句话总结
 PPA 把"用哪句文本 prompt 来评分"当成一个隐变量，对一池由 LLM 预采样的对立 prompt 做概率加权边缘化，从而在**只用 (任务, 图像, 分数) 三元组、不需要任何 prompt/属性标注**的情况下，同时学到一个高精度的任务打分器和一个可被任意文本 prompt 控制的通用美学/质量评估器。

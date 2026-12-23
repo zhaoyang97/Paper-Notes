@@ -12,6 +12,9 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/ivanluizmatos/BISE  
 **领域**: 模型去偏 / 结构化剪枝  
 **关键词**: 算法偏见, 子网络抽取, 结构化剪枝, 互信息正则, 公平性  
+**网页版**: [https://papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/](https://papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/)  
 
 ## 一句话总结
 BISE 提出：一个在偏置数据上常规训练（vanilla）出来的有偏模型里，其实**已经藏着一个相对无偏的子网络**——只要冻结原参数、学一组结构化剪枝掩码，配合「重加权交叉熵 + 偏置互信息正则」把依赖捷径特征的神经元剪掉，就能在不重训、不需要额外无偏数据集的前提下抽出这个子网络，性能与 SOTA 去偏方法持平、再微调可反超，同时模型更小更快。

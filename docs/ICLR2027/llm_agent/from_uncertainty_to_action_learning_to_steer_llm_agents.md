@@ -12,13 +12,17 @@ tags:
   - "风险预算触发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Uncertainty to Action: Learning to Steer LLM Agents
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.09115](https://arxiv.org/abs/2610.09115)  
 **OpenReview**: [https://openreview.net/forum?id=Dfse4Co8tA](https://openreview.net/forum?id=Dfse4Co8tA)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 不确定性量化, 轨迹引导, 反事实评估, 风险预算触发
+**关键词**: LLM Agent, 不确定性量化, 轨迹引导, 反事实评估, 风险预算触发  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/](https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/)  
 
 ## 一句话总结
 本文构建了包含约 82,000 条反事实续写轨迹的逐步结果表（SOT），揭示了现有不确定性信号虽能识别失败轨迹但无法单靠阈值定位最佳干预步骤，进而提出结合学习式引导价值函数与伤害预算触发器的轨迹级监控器 VoS，在 3 个基准、2 个智能体及离线/在线共 12 组设置中全数超越未干预基线（平均 +7.8 个百分点），并在 11 组中领先最强既有方法（平均 +2.9 个百分点）。

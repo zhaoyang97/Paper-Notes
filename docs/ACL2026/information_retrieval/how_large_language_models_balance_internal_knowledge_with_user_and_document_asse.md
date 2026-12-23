@@ -13,13 +13,17 @@ tags:
   - "后训练影响"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Large Language Models Balance Internal Knowledge with User and Document Assertions
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.22193](https://arxiv.org/abs/2604.22193)  
 **代码**: https://github.com/shuowl/llm-source-balancing (有)  
 **领域**: RAG / 知识冲突 / 阿谀  
-**关键词**: 三源交互, 文档偏好, 阿谀, 鉴别力, 后训练影响
+**关键词**: 三源交互, 文档偏好, 阿谀, 鉴别力, 后训练影响  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/](https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/)  
 
 ## 一句话总结
 本文跳出"参数知识 vs 单一外部源"的二元冲突范式，提出"参数 / 用户主张 / 文档主张"三源交互评测框架，在 27 个 LLM × 2 数据集上发现：大多数模型对文档比对用户更轻信，后训练进一步强化这一偏好，且大部分模型属于"impressionable"——分不清外部信息是帮还是害。

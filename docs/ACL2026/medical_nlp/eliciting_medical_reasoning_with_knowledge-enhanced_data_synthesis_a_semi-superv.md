@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/eliciting_medical_reasoning_with_knowledge-enhanced_data_synthesis_a_semi-superv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/eliciting_medical_reasoning_with_knowledge-enhanced_data_synthesis_a_semi-superv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliciting Medical Reasoning with Knowledge-enhanced Data Synthesis: A Semi-Supervised Reinforcement Learning Approach
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11547](https://arxiv.org/abs/2604.11547)  
 **代码**: [https://github.com/tdlhl/MedSSR](https://github.com/tdlhl/MedSSR)  
 **领域**: 医学NLP  
-**关键词**: 医学推理、罕见病、数据合成、半监督强化学习、GRPO
+**关键词**: 医学推理、罕见病、数据合成、半监督强化学习、GRPO  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/eliciting_medical_reasoning_with_knowledge-enhanced_data_synthesis_a_semi-superv/](https://papernotes.org/ACL2026/medical_nlp/eliciting_medical_reasoning_with_knowledge-enhanced_data_synthesis_a_semi-superv/)  
 
 ## 一句话总结
 本文提出MedSSR框架，通过注入罕见病知识的可控数据合成和"自监督RL→监督RL"的半监督训练范式，高效提升LLM的医学推理能力，在罕见病任务上实现最高+5.93%的提升，突破了现有方法+3%的改进上限。

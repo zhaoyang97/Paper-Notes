@@ -13,13 +13,17 @@ tags:
   - "低次多项式下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiently Learning Drifting Halfspaces with Massart Noise
 
 **会议**: ICML2026  
 **arXiv**: [2606.11149](https://arxiv.org/abs/2606.11149)  
 **代码**: 无（纯理论文）  
 **领域**: 学习理论  
-**关键词**: 分布漂移, 半空间学习, Massart 噪声, 信息-计算鸿沟, 低次多项式下界
+**关键词**: 分布漂移, 半空间学习, Massart 噪声, 信息-计算鸿沟, 低次多项式下界  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/](https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/)  
 
 ## 一句话总结
 在分布随时间漂移、标签又被 Massart 噪声污染的在线学习场景下，本文给出第一个**多项式时间**学习 $\gamma$-间隔半空间的算法，误差为 $\eta+\tilde{O}(\Delta^{1/3}/\gamma)$，并用低次多项式下界证明 $\Delta^{1/3}$ 这个指数对高效算法来说是无法绕过的，从而揭示出一条信息-计算鸿沟。

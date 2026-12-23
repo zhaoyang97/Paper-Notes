@@ -12,13 +12,17 @@ tags:
   - "OOD泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Active Learning from Unreliable Labels via Neural Collapse Geometry
 
 **会议**: NeurIPS 2025 (Workshop)  
 **arXiv**: [2510.09740](https://arxiv.org/abs/2510.09740)  
 **代码**: [https://github.com/Vision-IIITD/NCAL](https://github.com/Vision-IIITD/NCAL)  
 **领域**: 主动学习 / 可靠机器学习  
-**关键词**: 主动学习, Neural Collapse, 特征几何, 噪声标签鲁棒, OOD泛化
+**关键词**: 主动学习, Neural Collapse, 特征几何, 噪声标签鲁棒, OOD泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/](https://papernotes.org/NeurIPS2025/others/reliable_active_learning_from_unreliable_labels_via_neural_collapse_geometry/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "MC dropout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATCH: Multi-faceted Adaptive Topo-Consistency for Semi-Supervised Histopathology Segmentation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01532](https://arxiv.org/abs/2510.01532)  
 **代码**: [GitHub](https://github.com/Melon-Xu/MATCH)  
 **领域**: 医学图像  
-**关键词**: 半监督分割, 拓扑一致性, 持久同调, 组织病理学, MC dropout
+**关键词**: 半监督分割, 拓扑一致性, 持久同调, 组织病理学, MC dropout  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/](https://papernotes.org/NeurIPS2025/medical_imaging/match_multi-faceted_adaptive_topo-consistency_for_semi-supervised_histopathology/)  
 
 ## 一句话总结
 

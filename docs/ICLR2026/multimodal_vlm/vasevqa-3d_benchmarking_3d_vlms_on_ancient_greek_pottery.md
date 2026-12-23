@@ -13,13 +13,17 @@ tags:
   - "领域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LcgzZZ921O](https://openreview.net/forum?id=LcgzZZ921O)  
 **代码**: https://github.com/AIGeeksGroup/VaseVQA-3D  
 **领域**: 多模态VLM / 3D视觉 / 数字文化遗产  
-**关键词**: 3D VQA、古希腊陶器、文化遗产、可验证奖励、领域自适应
+**关键词**: 3D VQA、古希腊陶器、文化遗产、可验证奖励、领域自适应  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/](https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/)  
 
 ## 一句话总结
 本文构建了首个面向古希腊陶器的 3D 视觉问答数据集 VaseVQA-3D（664 个 3D 陶器模型 + 4460 条问答），并基于一条「2D 图像过滤 → 单图 3D 重建 → 六维考古语义清洗」的合成管线，训练出领域专用模型 VaseVLM，其 7B-RL 版本在 R@1 上相对最强基线提升 12.8%、词汇相似度提升 6.6%。

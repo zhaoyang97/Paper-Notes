@@ -13,13 +13,17 @@ tags:
   - "细粒度追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flat-Pack Bench: Evaluating Spatio-Temporal Understanding in Large Vision-Language Models through Furniture Assembly
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.21625](https://arxiv.org/abs/2605.21625)  
 **代码**: flat-pack-bench.github.io（项目主页，有 viewer / 样例）  
 **领域**: 多模态VLM / 视频理解 / 评测基准  
-**关键词**: 视频问答, 时空理解, 家具装配, 视觉提示, 细粒度追踪
+**关键词**: 视频问答, 时空理解, 家具装配, 视觉提示, 细粒度追踪  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/](https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/)  
 
 ## 一句话总结
 以"宜家家具装配视频"为沙盒，构建了一个专测大视觉语言模型（LVLM）**细粒度时空理解**的视频问答基准 Flat-Pack Bench（602 道选择题、4 类任务），发现 GPT-5 等最强模型只有 ~38% 准确率，远低于人类的 94.18%，并定位出"追踪、接触判断、区域指代"才是真正的瓶颈。

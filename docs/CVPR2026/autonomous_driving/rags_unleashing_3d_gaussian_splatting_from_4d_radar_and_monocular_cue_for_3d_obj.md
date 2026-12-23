@@ -13,13 +13,17 @@ tags:
   - "BEV"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaGS: Unleashing 3D Gaussian Splatting from 4D Radar and Monocular Cue for 3D Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_RaGS_Unleashing_3D_Gaussian_Splatting_from_4D_Radar_and_Monocular_CVPR_2026_paper.html)  
 **代码**: https://github.com/shawnnnkb/RaGS  
 **领域**: 自动驾驶  
-**关键词**: 4D毫米波雷达, 相机融合, 3D高斯泼溅, 3D目标检测, BEV
+**关键词**: 4D毫米波雷达, 相机融合, 3D高斯泼溅, 3D目标检测, BEV  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/](https://papernotes.org/CVPR2026/autonomous_driving/rags_unleashing_3d_gaussian_splatting_from_4d_radar_and_monocular_cue_for_3d_obj/)  
 
 ## 一句话总结
 RaGS 把场景建模成一片连续的 3D 高斯场，用单目图像的前景线索初始化高斯、再迭代地吸收雷达几何与图像语义把高斯往前景物体上"挪"，最后渲染成多层 BEV 特征做检测，在 VoD / TJ4DRadSet / OmniHD-Scenes 三个 4D 雷达-相机基准上取得 SOTA。

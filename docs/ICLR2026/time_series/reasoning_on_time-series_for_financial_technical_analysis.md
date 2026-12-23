@@ -13,6 +13,9 @@ tags:
   - "可解释预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning on Time-Series for Financial Technical Analysis
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: [chen-jan/VTA](https://github.com/chen-jan/VTA)  
 **领域**: 时间序列  
 **关键词**: 时间序列推理, 金融技术分析, 强化学习, LLM微调, 可解释预测  
-**作者**: Kelvin J.L. Koa, Jan Chen, Yunshan Ma, Huanhuan Zheng, Tat-Seng Chua (NUS, TUM, SMU, CityU HK)
+**作者**: Kelvin J.L. Koa, Jan Chen, Yunshan Ma, Huanhuan Zheng, Tat-Seng Chua (NUS, TUM, SMU, CityU HK)  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
 
 ---
 

@@ -13,13 +13,17 @@ tags:
   - "因果干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can SAEs Reveal and Mitigate Racial Biases of LLMs in Healthcare?
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.00177](https://arxiv.org/abs/2511.00177)  
 **代码**: [https://github.com/hibaahsan/sae_bias/](https://github.com/hibaahsan/sae_bias/)  
 **领域**: 医学NLP / AI安全 / LLM对齐  
-**关键词**: 稀疏自编码器, 种族偏见, 医疗AI, 可解释性, 因果干预
+**关键词**: 稀疏自编码器, 种族偏见, 医疗AI, 可解释性, 因果干预  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/](https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/)  
 
 ## 一句话总结
 研究稀疏自编码器（SAE）能否揭示和缓解 LLM 在医疗场景中的种族偏见：发现 SAE 能识别出与种族相关的有害联想（如黑人与暴力），但在复杂临床任务中缓解偏见的效果有限（FLDD < 3%），远不如简单的提示策略（FLDD 8-15%）。

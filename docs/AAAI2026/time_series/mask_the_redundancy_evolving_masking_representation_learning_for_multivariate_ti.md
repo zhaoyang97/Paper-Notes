@@ -12,13 +12,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mask the Redundancy: Evolving Masking Representation Learning for Multivariate Time-Series Clustering
 
 **会议**: AAAI2026  
 **arXiv**: [2511.17008](https://arxiv.org/abs/2511.17008)  
 **代码**: [yueliangy/EMTC](https://github.com/yueliangy/EMTC)  
 **领域**: 时间序列  
-**关键词**: multivariate time-series clustering, masking, representation learning, contrastive learning
+**关键词**: multivariate time-series clustering, masking, representation learning, contrastive learning  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/](https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/)  
 
 ## 一句话总结
 提出 EMTC 框架，通过 Importance-aware Variate-wise Masking (IVM) 动态屏蔽冗余时间戳，结合 Multi-Endogenous Views (MEV) 多视图生成与 cluster-guided contrastive learning，在 15 个 MTS 聚类基准上平均 F1 提升 4.85%。

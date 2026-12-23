@@ -13,13 +13,17 @@ tags:
   - "频谱重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alethia: A Foundational Encoder for Voice Deepfakes
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00251](https://arxiv.org/abs/2605.00251)  
 **代码**: 未公开  
 **领域**: 语音深度伪造 / 音频基础模型 / 自监督预训练  
-**关键词**: voice deepfake, 语音基础模型, 掩码嵌入预测, Flow Matching, 频谱重建
+**关键词**: voice deepfake, 语音基础模型, 掩码嵌入预测, Flow Matching, 频谱重建  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/](https://papernotes.org/ICML2026/audio_speech/alethia_a_foundational_encoder_for_voice_deepfakes/)  
 
 ## 一句话总结
 Alethia 提出一种"瓶颈式掩码嵌入预测 + Flow-Matching 频谱生成"的双分支预训练范式，训出首个面向语音 deepfake 检测/定位/溯源的基础编码器，在 5 类任务 56 个数据集上显著超过 Wav2vec2/HuBERT/WavLM 等通用 SFM，并对未见过的歌声 deepfake 和真实扰动表现出强零样本鲁棒性。

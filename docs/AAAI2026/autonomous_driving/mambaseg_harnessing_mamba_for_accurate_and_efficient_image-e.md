@@ -13,6 +13,9 @@ tags:
   - "时空交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaSeg: Harnessing Mamba for Accurate and Efficient Image-Event Semantic Segmentation
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CQU-UISC/MambaSeg](https://github.com/CQU-UISC/MambaSeg)  
 **领域**: 自动驾驶  
 **关键词**: 事件相机, 多模态融合, Mamba/SSM, 语义分割, 时空交互  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/](https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/)  
 
 ## 一句话总结
 提出 MambaSeg，用双分支并行 Mamba 编码器分别处理 RGB 图像和事件流，通过空间-时间双维度交互模块 (DDIM) 实现细粒度跨模态融合，在 DDD17 和 DSEC 数据集上以 25.44M 参数取得 77.56%/75.10% mIoU 的 SOTA，效率远优于 Transformer 方案。

@@ -13,13 +13,17 @@ tags:
   - "即插即用适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapRoute: Semantic Routing for Precise Concept Erasure with Mapper
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MapRoutePrecise-Concept_Erasing_Mappers_via_Semantic_Routing_CVPR_2026_paper.html)  
 **代码**: https://github.com/GG-li/MapRoute  
 **领域**: 图像生成 / 概念擦除 / 扩散模型安全  
-**关键词**: 概念擦除, 文本到图像扩散, 条件恒等映射, 语义路由, 即插即用适配器
+**关键词**: 概念擦除, 文本到图像扩散, 条件恒等映射, 语义路由, 即插即用适配器  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/](https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/)  
 
 ## 一句话总结
 MapRoute 在冻结文本编码器之后插入一组轻量"Mapper"模块——每个 Mapper 通过两阶段训练学会一个"条件恒等映射"（把待擦除目标概念的 embedding 映射到代理概念、对其余概念保持恒等），推理时再用 top-K 语义路由按输入提示动态选择并串行施加相关 Mapper，从而在彻底擦除指定概念的同时几乎不损伤无关概念，在物体/名人/艺术风格/混合概念擦除上全面超过 MACE、UCE 等 SOTA。

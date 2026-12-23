@@ -13,13 +13,17 @@ tags:
   - "列重排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PT2-LLM: Post-Training Ternarization for Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.03267](https://arxiv.org/abs/2510.03267)  
 **代码**: [GitHub](https://github.com/XIANGLONGYAN/PT2-LLM)  
 **领域**: LLM/NLP  
-**关键词**: 三值化, 后训练量化, 极低比特, LLM压缩, 列重排序
+**关键词**: 三值化, 后训练量化, 极低比特, LLM压缩, 列重排序  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/](https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/)  
 
 ## 一句话总结
 

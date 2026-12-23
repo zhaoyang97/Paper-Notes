@@ -13,6 +13,9 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune Wisely, Reconstruct Sharply: Compact 3D Gaussian Splatting via Adaptive Pruning and Difference-of-Gaussian Primitives
 
 **会议**: CVPR 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Haoran Wang, Guoxi Huang, Fan Zhang, David Bull, Nantheera Anantrasirichai (University of Bristol)  
 **代码**: 即将公开  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 模型剪枝, Difference-of-Gaussians, 紧凑表示, 新视角合成
+**关键词**: 3D Gaussian Splatting, 模型剪枝, Difference-of-Gaussians, 紧凑表示, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/](https://papernotes.org/CVPR2026/3d_reconstruction/prune_wisely_reconstruct_sharply_compact_3d_gaussian_splatting_via_adaptive_prun/)  
 
 ## 一句话总结
 

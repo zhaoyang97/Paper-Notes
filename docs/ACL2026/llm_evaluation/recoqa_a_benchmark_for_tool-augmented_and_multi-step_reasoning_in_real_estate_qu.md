@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCoQA: A Benchmark for Tool-Augmented and Multi-Step Reasoning in Real Estate Question and Answering
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17944](https://arxiv.org/abs/2604.17944)  
 **代码**: [https://github.com/Husky-989/ReCoQA](https://github.com/Husky-989/ReCoQA)  
 **领域**: LLM推理  
-**关键词**: 工具增强推理, 多步推理, 房地产问答, 多Agent框架, 基准数据集
+**关键词**: 工具增强推理, 多步推理, 房地产问答, 多Agent框架, 基准数据集  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/](https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/)  
 
 ## 一句话总结
 本文构建了 ReCoQA——一个包含 29,270 个房地产问答对的大规模基准，要求模型融合数据库查询和地图 API 调用进行混合多源推理，并提出层次化多 Agent 框架 HIRE-Agent 作为强基线，系统性地揭示了现有 LLM 在垂直领域复杂推理中的瓶颈。

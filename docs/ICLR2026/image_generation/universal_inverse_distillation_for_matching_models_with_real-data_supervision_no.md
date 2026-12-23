@@ -13,13 +13,17 @@ tags:
   - "flow matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealUID：用真实数据监督蒸馏所有 Matching 模型（无需 GAN）
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8NuN5UzXLC](https://openreview.net/forum?id=8NuN5UzXLC)  
 **代码**: https://github.com/David-cripto/RealUID  
 **领域**: 扩散模型 / 一步生成 / 模型蒸馏  
-**关键词**: matching 模型, 一步蒸馏, 真实数据监督, 逆向优化, flow matching
+**关键词**: matching 模型, 一步蒸馏, 真实数据监督, 逆向优化, flow matching  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/](https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/)  
 
 ## 一句话总结
 RealUID 用一个"线性化 + 逆向优化"的统一视角把 SiD / FGM / IBMD 这些只针对单一框架的一步蒸馏方法收编成同一个 min-max 损失，并由此设计出一种**不依赖 GAN、不加判别器**就能把真实数据直接注入蒸馏目标的损失，在 CIFAR-10 上把 flow 蒸馏的 FID 从 2.58 压到 1.98（无条件）、2.21 压到 1.87（有条件），收敛速度也快约 3 倍。

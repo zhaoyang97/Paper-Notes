@@ -13,13 +13,17 @@ tags:
   - "道德推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PapersPlease: A Benchmark for Evaluating Motivational Values of Large Language Models Based on ERG Theory
 
 **会议**: ACL 2025 (GEM2 Workshop)  
 **arXiv**: [2506.21961](https://arxiv.org/abs/2506.21961)  
 **代码**: [https://github.com/yeonsuuuu28/papers-please](https://github.com/yeonsuuuu28/papers-please)  
 **领域**: LLM评测  
-**关键词**: LLM价值观评估, ERG理论, 角色扮演, 社会偏见, 道德推理
+**关键词**: LLM价值观评估, ERG理论, 角色扮演, 社会偏见, 道德推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/](https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/)  
 
 ## 一句话总结
 提出PapersPlease基准，包含3700个基于ERG动机理论构建的道德困境场景，让LLM扮演移民检查官决定是否放行，揭示了6个LLM在动机价值优先级上的显著差异以及对边缘化身份群体的偏见。

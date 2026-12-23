@@ -12,12 +12,16 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07725](https://arxiv.org/abs/2612.07725)  
 **领域**: 时间序列  
 **关键词**: 时间序列生成、文本条件、原型检索、流匹配  
+**网页版**: [https://papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/](https://papernotes.org/AAAI2027/time_series/protoflowts_retrieval-grounded_residual_flow_for_text-conditioned_time_series_ge/)  
 
 ## 一句话总结
 

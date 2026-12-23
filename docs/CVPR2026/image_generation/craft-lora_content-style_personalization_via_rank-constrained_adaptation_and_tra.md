@@ -13,6 +13,9 @@ tags:
   - "低秩约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFT-LoRA: Content-Style Personalization via Rank-Constrained Adaptation and Training-Free Fusion
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Skylanding/CraftLoRA （有）  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: LoRA融合, 内容-风格解耦, 个性化生成, Classifier-Free Guidance, 低秩约束  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/](https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/)  
 
 ## 一句话总结
 CRAFT-LoRA 用「秩约束的骨干微调（造一个利于解耦的初始化）+ 专家编码器分支路由（按 prompt 标记把内容/风格 LoRA 装到不相交的层）+ 时序非对称 CFG（推理时免训练稳住融合）」三件套，让独立训练的内容 LoRA 和风格 LoRA 能干净地组合，在内容相似度、风格相似度和 GPT-4o 综合评分上都刷到 SOTA。

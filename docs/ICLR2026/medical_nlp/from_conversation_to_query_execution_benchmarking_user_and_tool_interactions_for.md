@@ -13,13 +13,17 @@ tags:
   - "值不匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Conversation to Query Execution: Benchmarking User and Tool Interactions for EHR Database Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23415](https://arxiv.org/abs/2509.23415)  
 **代码**: [GitHub](https://github.com/glee4810/EHR-ChatQA)  
 **领域**: 医疗NLP  
-**关键词**: EHR, 数据库Agent, 交互式QA, 查询歧义, 值不匹配
+**关键词**: EHR, 数据库Agent, 交互式QA, 查询歧义, 值不匹配  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/](https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/)  
 
 ## 一句话总结
 提出EHR-ChatQA基准，首次评估数据库Agent在电子病历场景中的端到端交互工作流（澄清模糊查询→解决术语不匹配→生成SQL→返回答案），发现最强模型(o4-mini)的Pass@5超90%但Pass∧5(全部成功)大幅下降(差距达60%)，暴露了安全关键领域的鲁棒性缺陷。

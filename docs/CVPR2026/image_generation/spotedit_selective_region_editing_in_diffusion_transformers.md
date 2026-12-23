@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpotEdit: Selective Region Editing in Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_SpotEdit_Selective_Region_Editing_in_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: https://biangbiang0321.github.io/SpotEdit.github.io/ （项目页）  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 扩散 Transformer、指令图像编辑、区域选择、训练免训练、推理加速
+**关键词**: 扩散 Transformer、指令图像编辑、区域选择、训练免训练、推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/)  
 
 ## 一句话总结
 SpotEdit 是一个无需训练的 DiT 图像编辑框架，利用"非编辑区域在去噪早期就快速收敛"这一现象，用感知相似度自动找出稳定 token 并把它们移出 DiT 计算、直接复用条件图特征，配合一个随时间退火的 KV 融合机制保住上下文，从而在 FLUX.1-Kontext 上做到 1.7×–1.95× 加速且编辑质量几乎不掉。

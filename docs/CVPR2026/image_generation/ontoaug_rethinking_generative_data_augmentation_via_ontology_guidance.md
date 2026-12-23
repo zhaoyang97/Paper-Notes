@@ -13,11 +13,15 @@ tags:
   - "细粒度分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OntoAug: Rethinking Generative Data Augmentation via Ontology Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_OntoAug_Rethinking_Generative_Data_Augmentation_via_Ontology_Guidance_CVPR_2026_paper.html)  
-**关键词**: 生成式数据增强、本体引导、扩散模型、前景背景解耦、细粒度分类
+**关键词**: 生成式数据增强、本体引导、扩散模型、前景背景解耦、细粒度分类  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/](https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/)  
 
 ## 一句话总结
 OntoAug 把一张图显式拆成「本体部分」（前景主体）和「附属部分」（背景），用前景掩码作为扩散 inpainting 的硬约束只改背景、不动主体，再配上几何布局变换 + LVLM/LLM 扩充的背景词表，从而在生成增强样本时同时拿到「主体稳定、背景多样、整体协调」三者，在细粒度分类、小样本、WSOL、VLM 强化微调上均刷到 SOTA。

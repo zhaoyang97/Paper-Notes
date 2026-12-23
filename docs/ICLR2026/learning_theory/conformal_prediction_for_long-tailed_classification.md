@@ -14,13 +14,17 @@ tags:
   - "覆盖-集合大小权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction for Long-Tailed Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8L83ZbFDjk](https://openreview.net/forum?id=8L83ZbFDjk)  
 **代码**: https://github.com/tiffanyding/long-tail-conformal  
 **领域**: 学习理论 / 不确定性量化 / 保形预测  
-**关键词**: 保形预测, 长尾分类, 类条件覆盖, 预测集, 覆盖-集合大小权衡
+**关键词**: 保形预测, 长尾分类, 类条件覆盖, 预测集, 覆盖-集合大小权衡  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/)  
 
 ## 一句话总结
 针对长尾分类中"小集合却漏掉稀有类 vs 覆盖好但集合巨大"的两难，本文提出两种保留边际覆盖保证的保形预测方法：一个新打分函数 PAS（按类先验校正 softmax，最优权衡集合大小与宏覆盖），一个新过程 INTERP-Q（线性插值 Classwise 与 Standard 的分位阈值，用一个参数滑动权衡），在 Pl@ntNet-300K（1081 类）和 iNaturalist-2018（8142 类）上显著改善了集合大小与类条件覆盖的折中。

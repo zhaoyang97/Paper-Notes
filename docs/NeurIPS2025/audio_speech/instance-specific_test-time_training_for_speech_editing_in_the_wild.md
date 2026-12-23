@@ -13,13 +13,17 @@ tags:
   - "野外适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-Specific Test-Time Training for Speech Editing in the Wild
 
 **会议**: NeurIPS 2025 (Workshop on GenProCC)  
 **arXiv**: [2506.13295](https://arxiv.org/abs/2506.13295)  
 **代码**: 待确认  
 **领域**: 语音处理 / 语音编辑  
-**关键词**: 语音编辑, 测试时训练, 带宽不连续, 音素预测, 野外适配
+**关键词**: 语音编辑, 测试时训练, 带宽不连续, 音素预测, 野外适配  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/](https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/)  
 
 ## 一句话总结
 提出面向野外语音编辑的实例特定测试时训练方法：在推理前利用未编辑区域的真实声学特征做直接监督、编辑区域通过时长约束和音素预测辅助损失做间接监督，对模型进行实例级自适应微调，有效缓解编辑边界的带宽不连续问题，并支持通过 mask 长度调整精确控制语速，在野外 benchmark 上主客观评估均超越现有系统。

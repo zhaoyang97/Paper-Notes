@@ -12,13 +12,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Upsample Anything: A Simple and Hard to Beat Baseline for Feature Upsampling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_Upsample_Anything_A_Simple_and_Hard_to_Beat_Baseline_for_CVPR_2026_paper.html)  
 **代码**: https://seominseok0429.github.io/Upsample-Anything/ (项目页)  
 **领域**: 通用视觉 / 特征上采样  
-**关键词**: 特征上采样, 测试时优化, 联合双边上采样, 高斯泼溅, 视觉基础模型
+**关键词**: 特征上采样, 测试时优化, 联合双边上采样, 高斯泼溅, 视觉基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/](https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/)  
 
 ## 一句话总结
 Upsample Anything 把经典联合双边上采样（JBU）和 2D 高斯泼溅统一成一个逐像素各向异性高斯核，靠每张图各跑 50 步「RGB 自重建」的测试时优化学出这套核，再把核原封不动搬到基础模型的低分辨率特征上做纯混合上采样——不需要任何数据集级训练、224×224 图只要约 0.419 秒，却在分割、深度、深度图/概率图上采样上全面达到或逼近 SOTA。

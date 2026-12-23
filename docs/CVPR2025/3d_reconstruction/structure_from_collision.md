@@ -13,13 +13,17 @@ tags:
   - "逆向工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure from Collision
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.21335](https://arxiv.org/abs/2505.21335)  
 **代码**: 无（项目页面: [https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc/](https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc/) ）  
 **领域**: 重建与渲染  
-**关键词**: 内部结构估计, NeRF, 碰撞, 物理约束, 逆向工程
+**关键词**: 内部结构估计, NeRF, 碰撞, 物理约束, 逆向工程  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/](https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/)  
 
 ## 一句话总结
 

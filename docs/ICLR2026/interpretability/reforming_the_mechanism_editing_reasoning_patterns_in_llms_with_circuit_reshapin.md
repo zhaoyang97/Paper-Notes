@@ -13,13 +13,17 @@ tags:
   - "命题逻辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reforming the Mechanism: Editing Reasoning Patterns in LLMs with Circuit Reshaping
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Af16P0ODP6](https://openreview.net/forum?id=Af16P0ODP6)  
 **代码**: https://github.com/LzyFischer/REdit  
 **领域**: 可解释性 / 模型编辑 / LLM推理  
-**关键词**: 推理编辑, 神经回路, 对比学习, 模型编辑, 命题逻辑
+**关键词**: 推理编辑, 神经回路, 对比学习, 模型编辑, 命题逻辑  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/](https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/)  
 
 ## 一句话总结
 本文提出"推理编辑"这一新范式——只修改 LLM 某一类推理模式而不动其他推理能力，发现了"回路-干扰定律"（两种推理模式的神经回路重叠越多、编辑相互干扰越强），并据此提出 REdit：在编辑前先用对比学习主动"重塑回路"把重叠的回路解耦，从而同时改善泛化性（Generality）与局部性（Locality），在 Qwen2.5-3B 的命题逻辑任务上全面超过 LoRA/ROME/AlphaEdit 等编辑基线。

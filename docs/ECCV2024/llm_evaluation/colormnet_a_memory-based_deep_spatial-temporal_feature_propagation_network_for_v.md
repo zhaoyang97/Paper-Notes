@@ -13,13 +13,17 @@ tags:
   - "exemplar-based"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorMNet: A Memory-based Deep Spatial-Temporal Feature Propagation Network for Video Colorization
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.06251](https://arxiv.org/abs/2404.06251)  
 **代码**: [GitHub](https://github.com/yyang181/colormnet)  
 **领域**: LLM评测  
-**关键词**: video colorization, memory-based feature propagation, DINOv2, temporal consistency, exemplar-based
+**关键词**: video colorization, memory-based feature propagation, DINOv2, temporal consistency, exemplar-based  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)  
 
 ## 一句话总结
 提出 ColorMNet，一种基于记忆机制的时空特征传播网络，通过预训练大视觉模型引导的特征提取（PVGFE）、基于记忆的特征传播（MFP）和局部注意力（LA）三个模块，在显著降低 GPU 显存消耗（仅需 1.9G）的同时实现了优于 SOTA 的视频上色效果。

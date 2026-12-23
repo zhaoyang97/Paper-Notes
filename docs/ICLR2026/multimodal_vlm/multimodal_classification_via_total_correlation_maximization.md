@@ -13,13 +13,17 @@ tags:
   - "损失函数设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Classification via Total Correlation Maximization
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.13015](https://arxiv.org/abs/2602.13015)  
 **代码**: [https://github.com/hubaak/TCMax](https://github.com/hubaak/TCMax)  
 **领域**: 多模态VLM  
-**关键词**: 多模态学习, 模态竞争, 总相关性, 信息论, 损失函数设计
+**关键词**: 多模态学习, 模态竞争, 总相关性, 信息论, 损失函数设计  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/)  
 
 ## 一句话总结
 从信息论角度分析多模态分类中的模态竞争问题，提出 TCMax 损失函数通过最大化多模态特征与标签之间的总相关性（Total Correlation），同时兼顾联合学习、单模态学习和跨模态对齐三重目标，在多个音视频/图文分类基准上超越 SOTA。

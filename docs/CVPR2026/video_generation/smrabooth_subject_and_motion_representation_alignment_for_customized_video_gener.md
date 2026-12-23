@@ -13,13 +13,17 @@ tags:
   - "稀疏 LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMRABooth: Subject and Motion Representation Alignment for Customized Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SMRABooth_Subject_and_Motion_Representation_Alignment_for_Customized_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://smrabooth.github.io)  
 **领域**: 视频生成 / 定制化生成  
-**关键词**: 定制视频生成, 主体对齐, 运动对齐, 光流, 稀疏 LoRA
+**关键词**: 定制视频生成, 主体对齐, 运动对齐, 光流, 稀疏 LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/](https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/)  
 
 ## 一句话总结
 SMRABooth 用自监督视觉编码器（DINOv2）和光流编码器（SEA-RAFT）分别为「主体外观」和「物体运动」提供 object-level 的对齐目标，再用一套「跨层 + 跨时间步」的稀疏 LoRA 注入策略把两者解耦，从而在 DiT 视频扩散模型上同时做到主体保真和运动一致。

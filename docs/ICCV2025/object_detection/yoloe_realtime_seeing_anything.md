@@ -13,13 +13,17 @@ tags:
   - "real-time"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLOE: Real-Time Seeing Anything
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07465](https://arxiv.org/abs/2503.07465)  
 **代码**: [https://github.com/THU-MIG/yoloe](https://github.com/THU-MIG/yoloe)  
 **领域**: 目标检测 / 实例分割 / 开放词汇  
-**关键词**: open-vocabulary detection, YOLO, text/visual/prompt-free, re-parameterization, real-time
+**关键词**: open-vocabulary detection, YOLO, text/visual/prompt-free, re-parameterization, real-time  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/](https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/)  
 
 ## 一句话总结
 提出YOLOE，在YOLO架构中统一支持文本提示、视觉提示和无提示三种开放场景的检测和分割，通过RepRTA（可重参数化区域-文本对齐）、SAVPE（语义激活视觉提示编码器）和LRPC（懒惰区域-提示对比）三个设计实现高效率高性能，以3x更少的训练成本在LVIS上超越YOLO-World v2。

@@ -13,13 +13,17 @@ tags:
   - "beam search"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Table Pruning in TableQA: From Sequential Revisions to Gold Trajectory-Supervised Parallel Search
 
 **会议**: ACL2026 Oral  
 **arXiv**: [2601.03851](https://arxiv.org/abs/2601.03851)  
 **代码**: 无  
 **领域**: 表格问答 / 表格剪枝 / LLM推理  
-**关键词**: TableQA, table pruning, gold trajectory, verifier, beam search
+**关键词**: TableQA, table pruning, gold trajectory, verifier, beam search  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/](https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/)  
 
 ## 一句话总结
 这篇论文提出 TabTrim，把表格剪枝从容易累积错误的单路径顺序修订改成“SQL 轨迹监督的剪枝器 + loss-aware verifier + 并行轨迹搜索”，在 WikiTQ、TabFact 和 TableBench 上把平均准确率提升到 73.5%，比最强基线高 3.2 个点。

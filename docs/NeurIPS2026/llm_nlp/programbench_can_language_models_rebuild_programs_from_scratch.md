@@ -13,6 +13,9 @@ tags:
   - "代码基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProgramBench: Can Language Models Rebuild Programs From Scratch?
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=liufgqTAEe](https://openreview.net/forum?id=liufgqTAEe)  
 **代码**: [https://github.com/facebookresearch/ProgramBench](https://github.com/facebookresearch/ProgramBench)  
 **领域**: LLM 其他  
-**关键词**: 软件工程智能体、从零代码重建、行为测试、黑盒评测、代码基准
+**关键词**: 软件工程智能体、从零代码重建、行为测试、黑盒评测、代码基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/](https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/)  
 
 ## 一句话总结
 针对现有代码评测局限于局部缺陷修复或预设骨架填空的不足，本文提出 ProgramBench 基准，仅向模型提供目标可执行程序与使用文档，要求智能体在完全断网环境下从零规划架构并重建可执行软件，并通过覆盖率引导的黑盒端到端行为测试集实现实现不可知的严谨评测。

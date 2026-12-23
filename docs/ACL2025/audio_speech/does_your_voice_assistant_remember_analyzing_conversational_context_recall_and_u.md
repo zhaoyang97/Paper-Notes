@@ -13,13 +13,17 @@ tags:
   - "多轮对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/does_your_voice_assistant_remember_analyzing_conversational_context_recall_and_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/does_your_voice_assistant_remember_analyzing_conversational_context_recall_and_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Your Voice Assistant Remember? Analyzing Conversational Context Recall and Utilization in Voice Interaction Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19759](https://arxiv.org/abs/2502.19759)  
 **代码**: [https://huggingface.co/datasets/ContextDialog/ContextDialog](https://huggingface.co/datasets/ContextDialog/ContextDialog)  
 **领域**: 语音  
-**关键词**: 语音交互模型, 对话记忆, 上下文回忆, 检索增强生成, 多轮对话
+**关键词**: 语音交互模型, 对话记忆, 上下文回忆, 检索增强生成, 多轮对话  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/does_your_voice_assistant_remember_analyzing_conversational_context_recall_and_u/](https://papernotes.org/ACL2025/audio_speech/does_your_voice_assistant_remember_analyzing_conversational_context_recall_and_u/)  
 
 ## 一句话总结
 

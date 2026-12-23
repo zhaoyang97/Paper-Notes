@@ -14,13 +14,17 @@ tags:
   - "real-time interaction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionStream: Real-Time Video Generation with Interactive Motion Controls
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.01266](https://arxiv.org/abs/2511.01266)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: streaming video generation, motion control, causal distillation, attention sink, distribution matching distillation, real-time interaction
+**关键词**: streaming video generation, motion control, causal distillation, attention sink, distribution matching distillation, real-time interaction  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/](https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/)  
 
 ## 一句话总结
 提出MotionStream——首个运动控制的实时流式视频生成系统：先训练轻量track head的双向运动控制teacher，再通过Self Forcing + DMD蒸馏为因果student，引入注意力沉降（attention sink）+滚动KV缓存（rolling KV cache）实现训练-推理分布完全匹配，单H100 GPU上480P达17FPS/29FPS（+Tiny VAE），支持无限长度恒速生成。

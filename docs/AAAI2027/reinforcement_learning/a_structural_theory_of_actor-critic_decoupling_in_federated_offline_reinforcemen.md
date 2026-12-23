@@ -12,12 +12,16 @@ tags:
   - "轨迹证书"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Structural Theory of Actor-Critic Decoupling in Federated Offline Reinforcement Learning
 
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2612.08702](https://arxiv.org/abs/2612.08702)  
 **领域**: 强化学习  
 **关键词**: 联邦离线强化学习、Actor–Critic、目标相对聚合、轨迹证书  
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/](https://papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/)  
 
 ## 一句话总结
 

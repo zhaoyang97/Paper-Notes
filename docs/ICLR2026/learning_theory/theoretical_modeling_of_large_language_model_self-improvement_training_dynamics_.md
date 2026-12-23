@@ -14,13 +14,17 @@ tags:
   - "跨提升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Modeling of Large Language Model Self-Improvement Training Dynamics Through Solver-Verifier Gap
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hh7x3c0cZl](https://openreview.net/forum?id=Hh7x3c0cZl)  
 **代码**: 待确认  
 **领域**: 学习理论 / LLM 自提升 / 训练动力学  
-**关键词**: 自提升, 求解器-验证器差距, 训练动力学, 不确定性, 跨提升
+**关键词**: 自提升, 求解器-验证器差距, 训练动力学, 不确定性, 跨提升  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/](https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/)  
 
 ## 一句话总结
 这篇论文把 LLM「自提升」训练过程建模成一组受物理势能启发的耦合微分方程，用「求解器能力」与「验证器能力」之间的差距来驱动两者随训练轮次的指数式收敛，从而可以拟合真实训练曲线、量化自提升的能力上限，并进一步分析「跨提升」中外部数据该如何分配。

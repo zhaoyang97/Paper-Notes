@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerfGuard: A Performance-Aware Agent for Visual Content Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.22571](https://arxiv.org/abs/2601.22571)  
 **代码**: [GitHub](https://github.com/FelixChan9527/PerfGuard)  
 **领域**: AI Agent/视觉内容生成  
-**关键词**: LLM Agent, 工具选择, 性能边界建模, 视觉生成, AIGC, 偏好优化
+**关键词**: LLM Agent, 工具选择, 性能边界建模, 视觉生成, AIGC, 偏好优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/](https://papernotes.org/ICLR2026/llm_agent/radiometrically_consistent_gaussian_surfels_for_inverse_rendering/)  
 
 ## 一句话总结
 提出PerfGuard——面向视觉内容生成的性能感知Agent框架：用多维评分矩阵替代文本描述建模工具性能边界(PASM)→自适应偏好更新(APU)动态校准理论排名与实际执行的偏差→能力对齐规划优化(CAPO)引导Planner生成与工具能力匹配的子任务，在图像生成和编辑任务上全面超越GenArtist/T2I-Copilot等SOTA方法。

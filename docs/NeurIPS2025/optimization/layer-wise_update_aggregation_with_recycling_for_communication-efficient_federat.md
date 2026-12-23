@@ -13,13 +13,17 @@ tags:
   - "non-IID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-wise Update Aggregation with Recycling for Communication-Efficient Federated Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.11146](https://arxiv.org/abs/2503.11146)  
 **代码**: [swblaster/FedLUAR](https://github.com/swblaster/FedLUAR)  
 **领域**: 优化  
-**关键词**: federated learning, communication efficiency, gradient recycling, layer-wise aggregation, non-IID
+**关键词**: federated learning, communication efficiency, gradient recycling, layer-wise aggregation, non-IID  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/](https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/)  
 
 ## 一句话总结
 提出 FedLUAR：基于梯度-权重比的层级优先级度量选择低优先级层复用上一轮梯度（而非丢弃），在仅 17% 通信开销下保持与 FedAvg 几乎相同的精度。

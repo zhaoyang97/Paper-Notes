@@ -12,13 +12,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opponent Shaping in LLM Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yJoHTqUNry](https://openreview.net/forum?id=yJoHTqUNry)  
 **代码**: https://github.com/martaemili/shape-llm  
 **领域**: LLM Agent / 多智能体 / 博弈论  
-**关键词**: 对手塑造, 多智能体强化学习, LLM Agent, 重复矩阵博弈, PPO
+**关键词**: 对手塑造, 多智能体强化学习, LLM Agent, 重复矩阵博弈, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/)  
 
 ## 一句话总结
 本文首次研究 LLM Agent 之间的"对手塑造"（opponent shaping），提出 ShapeLLM——一种把"历史"和"上下文"压进结构化自然语言提示、用 PPO 训练的免模型对手塑造算法，证明 LLM Agent 既能主动操纵对手的学习动态把它引向可被剥削的均衡（竞争博弈中独吞收益），也能用同一机制促成合作、提升集体福利。

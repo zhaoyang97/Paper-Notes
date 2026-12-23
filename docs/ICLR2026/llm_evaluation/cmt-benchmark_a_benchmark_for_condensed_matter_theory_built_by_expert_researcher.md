@@ -14,6 +14,9 @@ tags:
   - "AI 研究助手"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: Hugging Face 数据集已公开，机器评分代码承诺后续释放  
 **领域**: LLM 评测 / 科学推理基准  
 **关键词**: 科学基准, 凝聚态物理, LLM 推理, 自动评分, 非对易算符, AI 研究助手  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/](https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/)  
 
 ## 一句话总结
 由全球凝聚态理论专家亲手出题，构建了 50 道研究级物理难题的 CMT-Benchmark，并用能处理非对易算符代数的自动评分管线检验 17 个前沿大模型——结果最强的 GPT-5 也只做对 30%，平均仅 11.4%，戳穿了"LLM 能当科研助手"的幻觉。

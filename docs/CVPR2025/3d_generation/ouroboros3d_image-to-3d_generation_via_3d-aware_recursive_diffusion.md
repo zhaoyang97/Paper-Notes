@@ -13,13 +13,17 @@ tags:
   - "联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.03184](https://arxiv.org/abs/2406.03184)  
 **代码**: [项目页面](https://costwen.github.io/Ouroboros3D/)  
 **领域**: 3D生成与编辑  
-**关键词**: 图像到3D生成, 递归扩散, 3D感知反馈, 多视图一致性, 联合训练
+**关键词**: 图像到3D生成, 递归扩散, 3D感知反馈, 多视图一致性, 联合训练  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/](https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/)  
 
 ## 一句话总结
 

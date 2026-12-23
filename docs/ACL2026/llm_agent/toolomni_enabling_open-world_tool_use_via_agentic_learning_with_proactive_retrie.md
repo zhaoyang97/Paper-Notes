@@ -13,13 +13,17 @@ tags:
   - "端到端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolOmni: Enabling Open-World Tool Use via Agentic Learning with Proactive Retrieval and Grounded Execution
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13787](https://arxiv.org/abs/2604.13787)  
 **代码**: [GitHub](https://github.com/Huangsz2021/ToolOmni)  
 **领域**: LLM Agent  
-**关键词**: 工具学习, 主动检索, 开放世界, GRPO, 端到端
+**关键词**: 工具学习, 主动检索, 开放世界, GRPO, 端到端  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/](https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/)  
 
 ## 一句话总结
 

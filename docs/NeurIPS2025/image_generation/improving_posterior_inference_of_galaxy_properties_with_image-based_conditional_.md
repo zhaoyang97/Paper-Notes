@@ -13,6 +13,9 @@ tags:
   - "posterior inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Posterior Inference of Galaxy Properties with Image-Based Conditional Flow Matching
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像生成  
 **关键词**: conditional flow matching, galaxy property estimation, simulation-based inference, morphology, posterior inference  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/](https://papernotes.org/NeurIPS2025/image_generation/improving_posterior_inference_of_galaxy_properties_with_image-based_conditional_/)  
 
 ## 一句话总结
 

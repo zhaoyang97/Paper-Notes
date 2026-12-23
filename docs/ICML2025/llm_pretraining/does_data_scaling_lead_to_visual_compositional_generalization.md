@@ -13,13 +13,17 @@ tags:
   - "预训练模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Data Scaling Lead to Visual Compositional Generalization?
 
 **会议**: ICML 2025  
 **arXiv**: [2507.07102](https://arxiv.org/abs/2507.07102)  
 **代码**: [https://github.com/oshapio/visual-compositional-generalization](https://github.com/oshapio/visual-compositional-generalization)  
 **领域**: LLM预训练  
-**关键词**: 组合泛化, 数据多样性, 线性分解表示, 视觉推理, 预训练模型
+**关键词**: 组合泛化, 数据多样性, 线性分解表示, 视觉推理, 预训练模型  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/](https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/)  
 
 ## 一句话总结
 本文通过受控实验系统研究了数据规模与数据多样性对视觉模型组合泛化能力的影响，发现组合泛化的关键驱动力是数据多样性而非数据量，并证明当表示呈线性分解结构时仅需每个概念值2个组合样本即可完美泛化。

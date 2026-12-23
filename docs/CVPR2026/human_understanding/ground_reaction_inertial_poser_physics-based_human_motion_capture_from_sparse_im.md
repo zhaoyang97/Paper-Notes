@@ -13,13 +13,17 @@ tags:
   - "人形机器人控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground Reaction Inertial Poser: Physics-based Human Motion Capture from Sparse IMUs and Insole Pressure Sensors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hori_Ground_Reaction_Inertial_Poser_Physics-based_Human_Motion_Capture_from_Sparse_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ryosukehori.github.io/grip-project/)  
 **领域**: 3D人体姿态 / 动作捕捉 / 物理仿真  
-**关键词**: 稀疏IMU动捕、鞋垫压力传感、物理仿真、强化学习、人形机器人控制
+**关键词**: 稀疏IMU动捕、鞋垫压力传感、物理仿真、强化学习、人形机器人控制  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/](https://papernotes.org/CVPR2026/human_understanding/ground_reaction_inertial_poser_physics-based_human_motion_capture_from_sparse_im/)  
 
 ## 一句话总结
 GRIP 用 4 个可穿戴设备（双腕智能手表 + 双脚智能鞋垫）的 IMU 信号加足底压力，先用 KinematicsNet 估出运动学状态，再用 DynamicsNet 在物理仿真器里以力矩驱动一个"数字孪生"人形按 PPO 策略复现该运动，从而在极少传感器下输出全局轨迹准确、物理上自洽（无脚滑、无穿地、无漂浮）的全身动作。

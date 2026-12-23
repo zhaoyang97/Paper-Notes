@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ro-SLM: Onboard Small Language Models for Robot Task Planning and Operation Code Generation
 
 **会议**: ACL2026  
 **arXiv**: [2604.10929](https://arxiv.org/abs/2604.10929)  
 **代码**: https://github.com/ai-uavsec/Ro-SLM  
 **领域**: 代码智能  
-**关键词**: 小语言模型、机器人规划、代码生成、知识蒸馏、边缘部署
+**关键词**: 小语言模型、机器人规划、代码生成、知识蒸馏、边缘部署  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/](https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/)  
 
 ## 一句话总结
 Ro-SLM 用 LLM 合成和校验机器人任务-代码数据，再通过 SFT 与 LLM 奖励的 GRPO 优化 Llama-3.1-8B，使小模型能在无人机和地面车任务中接近云端 LLM 的规划与操作代码生成能力。

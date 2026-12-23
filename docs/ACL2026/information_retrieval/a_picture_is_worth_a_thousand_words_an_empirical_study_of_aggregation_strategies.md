@@ -13,13 +13,17 @@ tags:
   - "金融文档"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Picture is Worth a Thousand Words? An Empirical Study of Aggregation Strategies for Visual Financial Document Retrieval
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14581](https://arxiv.org/abs/2605.14581)  
 **代码**: 论文未在 abstract 中给出公开链接  
 **领域**: 信息检索 / 视觉文档检索 / VLM 诊断  
-**关键词**: visual RAG, 单向量聚合, ColPali, MinPatch 诊断, 金融文档
+**关键词**: visual RAG, 单向量聚合, ColPali, MinPatch 诊断, 金融文档  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/](https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/)  
 
 ## 一句话总结
 通过精心设计的金融文档诊断 benchmark（单数字扰动 + 文本掩码），实证证明「把 VLM 的 patch tokens 聚合成单向量」会让 $1.2M vs $7.2M 这种语义巨大差异坍缩成 cosine 相似度 > 0.99 的几乎相同向量，根因是「全局纹理主导」，多种缓解策略和 retrieval-tuned embedding 都救不回来。

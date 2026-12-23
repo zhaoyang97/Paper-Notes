@@ -13,6 +13,9 @@ tags:
   - "物理约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentanglement-wise Image Dehazing through Cross-Domain Manifold Consensus
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未开源（论文未提供链接）  
 **领域**: 图像恢复  
 **关键词**: 图像去雾, 跨域流形, 对比学习, HSV 解耦, 物理约束  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/](https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/)  
 
 ## 一句话总结
 本文把"不同感知域（空间/频率/非局部/扩散/压缩感知）的雾图特征其实共享同一个散射语义核"这个假设落地成一个**跨域不变流形 CIM**，用共识密度驱动的对比学习把多域特征对齐到统一隐空间，再叠一条**物理引导的 HSV 解耦网络**专门拆解雾导致的颜色通道耦合，从而同时解决"误判雾特征"和"颜色失真"两大顽疾，在多个真实/合成基准上达到 SOTA 且推理最快（0.062s）。

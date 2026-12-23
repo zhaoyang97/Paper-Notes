@@ -13,13 +13,17 @@ tags:
   - "参考引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.00267](https://arxiv.org/abs/2604.00267)  
 **代码**: [项目页](https://sampson-lee.github.io/omni-mmsi-project-page)  
 **领域**: 音频语音 / 社交理解  
-**关键词**: 社交交互理解, 身份归因, 多模态推理, 链式推理, 参考引导
+**关键词**: 社交交互理解, 身份归因, 多模态推理, 链式推理, 参考引导  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/](https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "无训练推理干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeLeaker: Dynamic Inference-Time Reweighting For Semantic Leakage Mitigation in Text-to-Image Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://venturamor.github.io/DeLeaker](https://venturamor.github.io/DeLeaker)  
 **领域**: 图像生成 / 文生图 / 注意力控制  
 **关键词**: 语义泄漏, 文生图, Diffusion Transformer, 注意力重加权, 无训练推理干预  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/](https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/)  
 
 ## 一句话总结
 DeLeaker 在 DiT 文生图模型的去噪过程中直接对注意力图做动态重加权——抑制实体间的跨实体注意力、强化每个实体的自身身份对齐——从而无需训练、无需外部输入地缓解"语义泄漏"，并配套提出首个专用数据集 SLIM 与一套 VLM 自动评测框架。

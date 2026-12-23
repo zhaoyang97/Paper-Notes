@@ -13,13 +13,17 @@ tags:
   - "长程探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hunt Instead of Wait: Evaluating Deep Data Research on Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02039](https://arxiv.org/abs/2602.02039)  
 **代码**: 待确认  
 **领域**: LLM Agent / Agentic Benchmark / 数据科学 Agent  
-**关键词**: Deep Data Research, 投研型智能, ReAct Agent, Checklist 评估, 长程探索
+**关键词**: Deep Data Research, 投研型智能, ReAct Agent, Checklist 评估, 长程探索  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/](https://papernotes.org/ICML2026/llm_agent/hunt_instead_of_wait_evaluating_deep_data_research_on_large_language_models/)  
 
 ## 一句话总结
 本文提出 Deep Data Research（DDR）这一开放式 agentic 任务范式——只给 LLM 一个结构化数据库和最小工具集（SQL+Python），不给任何具体问题或回合上限，要求模型自主探索、提出假设并决定何时停止；并构建 DDR-Bench（MIMIC-IV / GLOBEM / 10-K，291 个实体、2058 条 checklist），用从非结构化文本抽取的可验证 fact checklist 客观评测主流 LLM 的"investigatory intelligence"，结果显示即使 Claude 4.5 Sonnet 也只能拿到 47.7% 平均准确率。

@@ -13,13 +13,17 @@ tags:
   - "可解释预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Pretraining with Continuous Concepts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wTGcb3DxOn](https://openreview.net/forum?id=wTGcb3DxOn)  
 **代码**: 无公开代码  
 **领域**: LLM预训练  
-**关键词**: 连续概念, 稀疏自编码器, 下一词预测, 弱到强监督, 可解释预训练
+**关键词**: 连续概念, 稀疏自编码器, 下一词预测, 弱到强监督, 可解释预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/](https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/)  
 
 ## 一句话总结
 

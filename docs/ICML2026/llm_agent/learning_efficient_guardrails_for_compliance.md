@@ -13,13 +13,17 @@ tags:
   - "Prefix 检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Efficient Guardrails for Compliance
 
 **会议**: ICML 2026  
 **arXiv**: [2510.03485](https://arxiv.org/abs/2510.03485)  
 **代码**: 项目主页 learning-efficient-guardrails-for-compliance（论文给出 project page 链接）  
 **领域**: LLM 安全 / Agent 合规 / Guardrail  
-**关键词**: 策略合规、轨迹审计、Guardrail 模型、Web Agent、Prefix 检测
+**关键词**: 策略合规、轨迹审计、Guardrail 模型、Web Agent、Prefix 检测  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/](https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/)  
 
 ## 一句话总结
 本文构造了一个 60k 规模的 PolicyGuardBench（5 个域、733 条标准化轨迹 × 2195 条原子策略 → 6 万 trajectory-policy 对，含跨子域和前缀截断设置），并基于 Qwen3-4B-Instruct 全参数 SFT 出一个轻量 guardrail 模型 PolicyGuard-4B，在 22.5 ms/样本的延迟下取得 90.14% 准确率 / 87.59% F1，匹配甚至超过 70B 级开源模型和 Claude-Sonnet-4，并展现了强跨域泛化（LODO OOD F1≈0.91）。

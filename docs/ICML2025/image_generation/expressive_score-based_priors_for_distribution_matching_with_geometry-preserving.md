@@ -14,13 +14,17 @@ tags:
   - "CLIP语义空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive Score-Based Priors for Distribution Matching with Geometry-Preserving Regularization
 
 **会议**: ICML2025  
 **arXiv**: [2506.14607](https://arxiv.org/abs/2506.14607)  
 **代码**: [inouye-lab/SAUB](https://github.com/inouye-lab/SAUB)  
 **领域**: 生成模型 / 分布匹配  
-**关键词**: Distribution Matching, Score-based Prior, VAE, Gromov-Wasserstein, 几何保持正则化, CLIP语义空间
+**关键词**: Distribution Matching, Score-based Prior, VAE, Gromov-Wasserstein, 几何保持正则化, CLIP语义空间  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/](https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/)  
 
 ## 一句话总结
 

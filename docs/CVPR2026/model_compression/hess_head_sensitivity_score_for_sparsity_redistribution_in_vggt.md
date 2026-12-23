@@ -13,13 +13,17 @@ tags:
   - "3D重建加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeSS: Head Sensitivity Score for Sparsity Redistribution in VGGT
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25336](https://arxiv.org/abs/2603.25336)  
 **代码**: [https://github.com/libary753/HeSS](https://github.com/libary753/HeSS)  
 **领域**: 模型压缩  
-**关键词**: 注意力稀疏化, VGGT, 头部敏感性, Fisher信息矩阵, 3D重建加速
+**关键词**: 注意力稀疏化, VGGT, 头部敏感性, Fisher信息矩阵, 3D重建加速  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/](https://papernotes.org/CVPR2026/model_compression/hess_head_sensitivity_score_for_sparsity_redistribution_in_vggt/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointAlign: Feature-Level Alignment Regularization for 3D Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00412](https://arxiv.org/abs/2603.00412)  
 **代码**: [https://github.com/yharoldsu0627/PointAlign](https://github.com/yharoldsu0627/PointAlign)  
 **领域**: 多模态VLM  
-**关键词**: 3D点云理解, 视觉语言模型, 特征对齐, 几何信息保持, 正则化
+**关键词**: 3D点云理解, 视觉语言模型, 特征对齐, 几何信息保持, 正则化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/)  
 
 ## 一句话总结
 提出 PointAlign，在 3D VLM 的 LLM 中间层对点云 token 施加特征级对齐正则化（与 Q-Former 输出对齐），仅训练轻量对齐投影器和 LoRA 适配器，即可有效防止几何信息在语言建模过程中退化，在开放词汇分类上提升 7.50pp。

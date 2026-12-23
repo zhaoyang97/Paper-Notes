@@ -13,13 +13,17 @@ tags:
   - "脉冲神经 SLAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geodesic Flow Matching for Denoising High-Dimensional Structured Representations
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00248](https://arxiv.org/abs/2606.00248)  
 **代码**: https://github.com/kremHabashy/CleanupSSP  
 **领域**: 几何匹配与定位  
-**关键词**: 测地线流匹配、空间语义指针 SSP、Clifford 超环面、神经符号清理、脉冲神经 SLAM
+**关键词**: 测地线流匹配、空间语义指针 SSP、Clifford 超环面、神经符号清理、脉冲神经 SLAM  
+**网页版**: [https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/](https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/)  
 
 ## 一句话总结
 针对 Vector Symbolic Architecture 里 Spatial Semantic Pointer 这种"被嵌进单位超球面 Clifford 超环面"的高维结构化表示，作者指出标准 Flow Matching 的欧氏直线插值会从球面内部"穿心而过"导致幅值塌缩、相位毁掉，于是用 Log/Exp 映射把流约束在球面上做 **Geodesic Flow Matching (GFM)**，在脉冲神经 SLAM 上把路径误差降低 72%，并让 1500 神经元的路径积分器达到 2500 神经元 baseline 的精度。

@@ -13,12 +13,16 @@ tags:
   - "测试时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Reasoning Hop Exposes Weaknesses: Demystifying and Improving Hop Generalization in Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21214](https://arxiv.org/abs/2601.21214)  
 **领域**: 模型压缩/LLM可解释性  
 **关键词**: 推理跳步泛化, Chain-of-Thought, 注意力头竞争机制, 错误处理头, 测试时干预  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/](https://papernotes.org/ICLR2026/model_compression/scaling_reasoning_hop_exposes_weaknesses_demystifying_and_improving_hop_generali/)  
 
 ## 一句话总结
 

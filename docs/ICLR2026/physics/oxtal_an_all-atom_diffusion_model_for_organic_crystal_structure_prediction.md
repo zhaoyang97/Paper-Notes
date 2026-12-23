@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OXtal: An All-Atom Diffusion Model for Organic Crystal Structure Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6Jd5aBml0y](https://openreview.net/forum?id=6Jd5aBml0y)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 分子晶体结构预测 / AI for Science  
-**关键词**: 晶体结构预测, 全原子扩散模型, 分子晶体, 周期性堆积, 数据增强
+**关键词**: 晶体结构预测, 全原子扩散模型, 分子晶体, 周期性堆积, 数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/](https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/)  
 
 ## 一句话总结
 OXtal 是一个 1 亿参数的全原子扩散 Transformer，只给定分子的 2D 化学图就直接采样出实验上可实现的 3D 晶体结构（分子构象 + 周期堆积），用一套"无晶格"的随机壳层采样训练方案 S4 替代显式晶格参数化和等变架构，在 60 万条实验晶体上训练后，比已有 ML 方法的 CSP 性能高出几个数量级，且比传统 DFT 量化方法便宜几个数量级。

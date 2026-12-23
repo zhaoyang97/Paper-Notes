@@ -13,13 +13,17 @@ tags:
   - "光度一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2GS: Physical Prior-guided Gaussian Splatting for Photometrically Consistent Urban Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shimomura_P2GS_Physical_Prior-guided_Gaussian_Splatting_for_Photometrically_Consistent_Urban_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅、HDR辐射场、曝光解耦、自动驾驶仿真、光度一致性
+**关键词**: 高斯泼溅、HDR辐射场、曝光解耦、自动驾驶仿真、光度一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/](https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/)  
 
 ## 一句话总结
 P2GS 把 3DGS 的优化从 LDR 像素空间搬到线性 HDR 域，仅靠 LDR 图像就联合解出"视角无关的 HDR 辐射 + 逐视角曝光 + 逐视角色调映射"，从而消除多相机驾驶数据里的曝光接缝和光度不一致，得到适合自动驾驶仿真的曝光不变重建。

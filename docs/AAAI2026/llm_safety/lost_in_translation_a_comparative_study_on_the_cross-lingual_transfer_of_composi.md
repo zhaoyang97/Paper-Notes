@@ -12,13 +12,17 @@ tags:
   - "印度语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation? A Comparative Study on the Cross-Lingual Transfer of Composite Harms
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.07963](https://arxiv.org/abs/2602.07963)  
 **代码**: 无（数据集可联系通讯作者获取）  
 **领域**: AI安全  
-**关键词**: LLM安全, 多语言评估, 对抗攻击, 跨语言迁移, 印度语言
+**关键词**: LLM安全, 多语言评估, 对抗攻击, 跨语言迁移, 印度语言  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/](https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/)  
 
 ## 一句话总结
 

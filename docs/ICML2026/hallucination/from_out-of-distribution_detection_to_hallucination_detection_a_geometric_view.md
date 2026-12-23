@@ -12,13 +12,17 @@ tags:
   - "单样本无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Out-of-Distribution Detection to Hallucination Detection: A Geometric View
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07253](https://arxiv.org/abs/2602.07253)  
 **代码**: 待确认  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测、OOD 检测、几何不确定性、决策边界、单样本无训练
+**关键词**: 幻觉检测、OOD 检测、几何不确定性、决策边界、单样本无训练  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/](https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/)  
 
 ## 一句话总结
 本文把 LLM 的下一 token 预测视为一个超大词表上的分类任务，将两个轻量级 OOD 检测器 NCI（特征与权重向量的接近度）与 fDBD（特征到决策边界的距离）迁移过来，配合"训练特征均值的解析代理 $\mu_G$"和"只在 top-$k$ 候选 token 上算边界距离"两个适配，得到一个**无训练、单样本**的推理类幻觉检测器，在 CSQA / GSM8K / AQuA 上稳定优于困惑度、Semantic Entropy、SelfCheckGPT 等基线。

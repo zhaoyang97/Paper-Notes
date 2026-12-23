@@ -15,6 +15,9 @@ tags:
   - "BIG-bench Hard"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Reliable is Language Model Micro-Benchmarking?
 
 **会议**: ICLR2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [dill-lab/micro-benchmarking-reliability](https://github.com/dill-lab/micro-benchmarking-reliability)  
 **领域**: LLM评测  
 **关键词**: micro-benchmarking, evaluation reliability, MDAD, pairwise ranking, random sampling, MMLU-Pro, BIG-bench Hard  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/](https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/)  
 
 ## 一句话总结
 

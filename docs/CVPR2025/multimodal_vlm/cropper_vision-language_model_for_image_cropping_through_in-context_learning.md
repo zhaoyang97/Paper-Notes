@@ -13,13 +13,17 @@ tags:
   - "迭代优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cropper: Vision-Language Model for Image Cropping through In-Context Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.07790](https://arxiv.org/abs/2408.07790)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 图像裁剪, 视觉上下文学习, VLM, prompt检索, 迭代优化
+**关键词**: 图像裁剪, 视觉上下文学习, VLM, prompt检索, 迭代优化  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/)  
 
 ## 一句话总结
 本文提出Cropper框架，首次利用大型视觉-语言模型（VLM）的上下文学习（ICL）能力来解决图像裁剪任务，通过高效的prompt检索和基于反馈的迭代裁剪优化策略，无需任何训练即可在自由裁剪、主体感知裁剪和宽高比裁剪三种任务上大幅超越有监督SOTA方法。

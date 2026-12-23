@@ -13,13 +13,17 @@ tags:
   - "SWAP test"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Reliable Cryptographic Framework for Empirical Machine Unlearning Evaluation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2404.11577](https://arxiv.org/abs/2404.11577)  
 **代码**: 无  
 **领域**: AI安全 / 机器遗忘评估 / 隐私保护  
-**关键词**: machine unlearning, evaluation metric, cryptographic game, membership inference attack, SWAP test
+**关键词**: machine unlearning, evaluation metric, cryptographic game, membership inference attack, SWAP test  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/](https://papernotes.org/NeurIPS2025/llm_safety/a_reliable_cryptographic_framework_for_empirical_machine_unl/)  
 
 ## 一句话总结
 将机器遗忘的评估问题建模为密码学博弈（unlearning sample inference game），通过定义adversary的"advantage"来衡量遗忘质量，克服了传统MIA准确率作为评估指标的多种缺陷（不以retrain为零基准、对数据划分敏感、对MIA选择敏感），并提出SWAP test作为高效的实用近似方案。

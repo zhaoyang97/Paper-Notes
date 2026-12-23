@@ -13,13 +13,17 @@ tags:
   - "脉冲机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neurodynamics-Driven Coupled Neural P Systems for Multi-Focus Image Fusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.17704](https://arxiv.org/abs/2509.17704)  
 **代码**: [MorvanLi/ND-CNPFuse](https://github.com/MorvanLi/ND-CNPFuse)  
 **领域**: 可解释性  
-**关键词**: 多焦点图像融合, 耦合神经P系统, 神经动力学, 决策图, 脉冲机制
+**关键词**: 多焦点图像融合, 耦合神经P系统, 神经动力学, 决策图, 脉冲机制  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/](https://papernotes.org/CVPR2026/interpretability/neurodynamics-driven_coupled_neural_p_systems_for_multi-focus_image_fusion/)  
 
 ## 一句话总结
 

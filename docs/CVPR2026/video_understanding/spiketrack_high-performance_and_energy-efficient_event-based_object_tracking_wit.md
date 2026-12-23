@@ -13,13 +13,17 @@ tags:
   - "能效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeTrack: High-performance and Energy-efficient Event-Based Object Tracking with Spiking Neural Network
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpikeTrack_High-performance_and_Energy-efficient_Event-Based_Object_Tracking_with_Spiking_Neural_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解（事件相机目标跟踪 / 脉冲神经网络）  
-**关键词**: 事件相机, 单目标跟踪, 脉冲神经网络, Spiking Transformer, 能效
+**关键词**: 事件相机, 单目标跟踪, 脉冲神经网络, Spiking Transformer, 能效  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/](https://papernotes.org/CVPR2026/video_understanding/spiketrack_high-performance_and_energy-efficient_event-based_object_tracking_wit/)  
 
 ## 一句话总结
 SpikeTrack 用一个**纯脉冲驱动**的 Spiking Transformer 做事件相机单目标跟踪，靠「多搜索帧-单模板（MSST）」训练范式把跟踪天然的时序连续性喂进 SNN 的膜电位累积里，再用「动态整数 LIF（DI-LIF）」神经元按输入稀疏程度自适应调节脉冲发放上限，在 FE108 / FELT / VisEvent 三个基准上同时拿到 SOTA 精度，且能耗只有次优方法的 6.6%、参数量只有 25.8%。

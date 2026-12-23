@@ -12,13 +12,17 @@ tags:
   - "占据扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HilDA: Hierarchical Distillation with Diffusion for Advancing Self-Supervised LiDAR Pre-training
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.20189](https://arxiv.org/abs/2606.20189)  
 **代码**: [https://maxiuw.github.io/hilda](https://maxiuw.github.io/hilda)  
 **领域**: 自动驾驶 / 自监督 / 跨模态知识蒸馏  
-**关键词**: 自动驾驶, LiDAR 预训练, 跨模态蒸馏, 视觉基础模型, 占据扩散
+**关键词**: 自动驾驶, LiDAR 预训练, 跨模态蒸馏, 视觉基础模型, 占据扩散  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/](https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/)  
 
 ## 一句话总结
 HilDA 用视觉基础模型（VFM）的「分层语义结构 + CLS 全局上下文」而非只用最后一层特征来蒸馏 LiDAR 骨干网络，并额外挂一个「预测未来 BEV 占据」的条件扩散任务补齐时空几何信息，在跨模态蒸馏的分割、检测、场景流、语义占据多个下游任务上刷新 SOTA。

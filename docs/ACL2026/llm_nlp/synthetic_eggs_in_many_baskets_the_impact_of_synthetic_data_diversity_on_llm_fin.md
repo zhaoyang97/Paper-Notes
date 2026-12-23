@@ -13,13 +13,17 @@ tags:
   - "Self-preference bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.01490](https://arxiv.org/abs/2511.01490)  
 **代码**: https://github.com/maxschaffelder/synthetic_data_diversity  
 **领域**: LLM / 合成数据 / 模型安全  
-**关键词**: 合成数据多样性, 模型坍缩, LoRA 微调, 越狱鲁棒性, Self-preference bias
+**关键词**: 合成数据多样性, 模型坍缩, LoRA 微调, 越狱鲁棒性, Self-preference bias  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/](https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/)  
 
 ## 一句话总结
 这篇论文系统比较了单一模型、多模型和人类数据作为监督微调来源时对 Llama 模型的影响，发现多源合成数据能缓解分布坍缩和自偏好，但合成数据也可能在保留输出质量的同时削弱安全护栏，且风险会随源模型规模和混合方式发生复杂变化。

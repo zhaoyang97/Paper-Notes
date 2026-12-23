@@ -13,6 +13,9 @@ tags:
   - "联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Text to Talk: Audio-Language Model Needs Non-Autoregressive Joint Training
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ai4ed/TtT](https://github.com/ai4ed/TtT)  
 **领域**: 音频/语音、语音对话大模型  
 **关键词**: 语音到语音、音频-语言模型、离散扩散、非自回归生成、联合训练  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/](https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/)  
 
 ## 一句话总结
 针对端到端语音对话模型「用同一套自回归目标同时生成文本和音频」的根本错配，TtT 在单个 Transformer 里把文本的自回归（AR）生成与音频的非自回归（NAR）离散扩散统一起来，借助吸收态扩散的「任意顺序 AR」性质给出统一训练目标，并配三条训练策略消除训练-推理鸿沟，让 3B 小模型在 Audio-QA/ASR/AAC/S2S 上超过同尺度甚至部分 7B 基线。

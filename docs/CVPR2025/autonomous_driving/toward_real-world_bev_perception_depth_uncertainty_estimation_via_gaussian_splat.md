@@ -13,13 +13,17 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Real-World BEV Perception: Depth Uncertainty Estimation via Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.01957](https://arxiv.org/abs/2504.01957)  
 **代码**: [https://hcis-lab.github.io/GaussianLSS/](https://hcis-lab.github.io/GaussianLSS/)  
 **领域**: 自动驾驶  
-**关键词**: BEV感知, 深度不确定性, Gaussian Splatting, Lift-Splat-Shoot, 语义分割
+**关键词**: BEV感知, 深度不确定性, Gaussian Splatting, Lift-Splat-Shoot, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/](https://papernotes.org/CVPR2025/autonomous_driving/toward_real-world_bev_perception_depth_uncertainty_estimation_via_gaussian_splat/)  
 
 ## 一句话总结
 

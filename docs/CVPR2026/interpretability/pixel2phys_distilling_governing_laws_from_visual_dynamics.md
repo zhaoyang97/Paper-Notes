@@ -13,13 +13,17 @@ tags:
   - "AI for Science"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel2Phys: Distilling Governing Laws from Visual Dynamics
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19516](https://arxiv.org/abs/2602.19516)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 物理定律发现, 多智能体框架, 符号回归, 视频理解, AI for Science
+**关键词**: 物理定律发现, 多智能体框架, 符号回归, 视频理解, AI for Science  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/](https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/)  
 
 ## 一句话总结
 提出 Pixel2Phys，一个基于 MLLM 的多智能体协作框架，通过 Plan-Variable-Equation-Experiment 四个 Agent 的迭代假设-验证-精化循环，从原始视频中自动发现可解释的物理控制方程，外推精度比基线提升 45.35%。

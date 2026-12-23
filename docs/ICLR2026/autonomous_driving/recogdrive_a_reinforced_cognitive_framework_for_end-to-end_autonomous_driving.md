@@ -13,13 +13,17 @@ tags:
   - "NAVSIM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JoXwhGbuMi](https://openreview.net/forum?id=JoXwhGbuMi)  
 **代码**: https://github.com/xiaomi-research/recogdrive （ReCogDrive GitHub，⚠️ 仓库地址以原文为准）  
 **领域**: 端到端自动驾驶 / 视觉语言模型 / 扩散规划 / 强化学习  
-**关键词**: 端到端驾驶, VLM 认知先验, 扩散规划器, DiffGRPO, NAVSIM
+**关键词**: 端到端驾驶, VLM 认知先验, 扩散规划器, DiffGRPO, NAVSIM  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 ReCogDrive 用「认知 VLM + 扩散规划器」取代「把轨迹当文本生成」的范式：先用分层数据管线把人类驾驶认知灌进 VLM，再把 VLM 的隐状态作为条件喂给扩散规划器输出连续轨迹，最后用一个为扩散策略量身定制的 DiffGRPO 强化学习阶段在 NAVSIM 模拟器里优化安全与舒适，在 NAVSIM（PDMS 90.8）和 Bench2Drive 上双双刷到 SOTA，并比纯文本输出快 3.5×。

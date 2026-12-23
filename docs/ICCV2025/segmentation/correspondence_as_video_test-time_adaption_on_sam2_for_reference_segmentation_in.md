@@ -13,13 +13,17 @@ tags:
   - "测试时自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correspondence as Video: Test-Time Adaption on SAM2 for Reference Segmentation in the Wild
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.07759](https://arxiv.org/abs/2508.07759)  
 **代码**: [https://github.com/wanghr64/cav-sam](https://github.com/wanghr64/cav-sam)  
 **领域**: 图像分割 / 少样本分割  
-**关键词**: 参考分割, SAM2, 视频对象分割, 扩散模型语义过渡, 测试时自适应
+**关键词**: 参考分割, SAM2, 视频对象分割, 扩散模型语义过渡, 测试时自适应  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/](https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/)  
 
 ## 一句话总结
 

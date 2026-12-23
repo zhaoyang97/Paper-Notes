@@ -13,13 +13,17 @@ tags:
   - "planning domains"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Satisficing and Optimal Generalised Planning via Goal Regression (Extended Version)
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11095](https://arxiv.org/abs/2511.11095)  
 **代码**: [https://github.com/dillonzchen/moose](https://github.com/dillonzchen/moose)  
 **领域**: 模型压缩  
-**关键词**: generalised planning, goal regression, policy synthesis, search pruning, planning domains
+**关键词**: generalised planning, goal regression, policy synthesis, search pruning, planning domains  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/](https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/)  
 
 ## 一句话总结
 

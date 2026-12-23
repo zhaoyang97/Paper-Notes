@@ -13,6 +13,9 @@ tags:
   - "可解释嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aitchison Embeddings for Learning Compositional Graph Representations
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Nicknakis/AICoG  
 **领域**: 图学习 / 可解释表示学习  
 **关键词**: Aitchison 几何, 图表示学习, 组合数据, ILR 坐标, 可解释嵌入  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/](https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/)  
 
 ## 一句话总结
 本文提出 AICoG，将节点表示为 simplex 上的潜在原型混合，并用 Aitchison 几何与 ILR 等距坐标学习图嵌入，在保持与欧氏 latent distance model 同等表达力的同时，让节点角色相似性具有基于相对比例 trade-off 的内生解释。

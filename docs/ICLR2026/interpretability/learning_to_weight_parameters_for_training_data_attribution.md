@@ -14,6 +14,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Weight Parameters for Training Data Attribution
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 训练数据归因（Data Attribution）  
 **关键词**: data attribution, influence functions, gradient-based attribution, parameter heterogeneity, self-supervised, diffusion models  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/](https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/)  
 
 ## 一句话总结
 本文指出梯度归因里"不同参数组的归因质量差异巨大"被现有方法忽视，提出一个统一框架用**自监督**直接从数据里学一组参数组权重 $w$，无需标注就把 TracIn / TRAK / EK-FAC 等方法的归因精度系统性拉高，并能解耦 subject/style/background 等语义维度。

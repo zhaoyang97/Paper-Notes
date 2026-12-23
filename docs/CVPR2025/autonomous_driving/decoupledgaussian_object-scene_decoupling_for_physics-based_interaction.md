@@ -13,13 +13,17 @@ tags:
   - "interaction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecoupledGaussian: Object-Scene Decoupling for Physics-Based Interaction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.05484](https://arxiv.org/abs/2503.05484)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: Gaussian Splatting, object decoupling, physics simulation, scene editing, interaction
+**关键词**: Gaussian Splatting, object decoupling, physics simulation, scene editing, interaction  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/](https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/)  
 
 ## 一句话总结
 将 3DGS 场景中的物体与背景解耦，使物体支持物理仿真（碰撞、抓取等），同时保持场景的高质量渲染

@@ -13,13 +13,17 @@ tags:
   - "扰动 leader"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Decision-Focused Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FJhtHBphCt](https://openreview.net/forum?id=FJhtHBphCt)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线学习 / 决策聚焦学习  
-**关键词**: 决策聚焦学习, 在线学习, 静态/动态 regret, 双层优化, 扰动 leader
+**关键词**: 决策聚焦学习, 在线学习, 静态/动态 regret, 双层优化, 扰动 leader  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/](https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/)  
 
 ## 一句话总结
 本文首次把决策聚焦学习（decision-focused learning, DFL）从 i.i.d. 批量设定推广到目标函数随时间变化的在线设定，通过"正则化内层问题换可微性 + 近似 oracle 与扰动换可处理非凸"两招，提出 DF-FTPL 和 DF-OGD 两个算法，分别给出可证明的静态与动态 regret 上界。

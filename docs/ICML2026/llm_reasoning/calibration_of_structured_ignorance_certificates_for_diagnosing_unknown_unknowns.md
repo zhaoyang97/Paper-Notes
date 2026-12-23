@@ -13,13 +13,17 @@ tags:
   - "检索规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibration of Structured Ignorance Certificates for Diagnosing Unknown Unknowns in Reasoning Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.08571](https://arxiv.org/abs/2606.08571)  
 **代码**: 待确认  
 **领域**: LLM推理 / 不确定性校准  
-**关键词**: 认知不确定性、未知的未知、GRPO、结构化生成、检索规划
+**关键词**: 认知不确定性、未知的未知、GRPO、结构化生成、检索规划  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/](https://papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/)  
 
 ## 一句话总结
 本文提出 **结构化无知证书（Structured Ignorance Certificate, SIC）**——一种强制模型在遇到超出知识边界的跨域问题时，不再瞎编答案、而是用 JSON 显式说出"缺哪两个领域的交叉知识、需要哪些概念、该去检索什么"的输出格式；通过自动合成的 7,347 条"未知的未知"跨域问题数据集 + GRPO 强化微调，让 14B 模型学会稳定产出这种证书（JSON 合法率 99.46%、概念具体度 0.967）。

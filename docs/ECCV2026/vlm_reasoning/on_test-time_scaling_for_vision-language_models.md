@@ -13,13 +13,17 @@ tags:
   - "系统性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Test-Time Scaling for Vision-Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28864](https://arxiv.org/abs/2606.28864)   
 **代码**: 无  
 **领域**: 多模态VLM / LLM推理 / 测试时扩展  
-**关键词**: 测试时扩展, 视觉语言模型, 思维链, 注意力分析, 系统性评估
+**关键词**: 测试时扩展, 视觉语言模型, 思维链, 注意力分析, 系统性评估  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/](https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/)  
 
 ## 一句话总结
 这是第一篇系统研究「LLM 上的测试时扩展（test-time scaling）方法能否直接搬到大型视觉语言模型（LVLM）上」的实证工作，横跨 13 个模型、9 种扩展策略、6 个 benchmark，颠覆了「小模型不受益」的旧结论——小而强的指令模型受益最大（最高约 +30%，可达到甚至超过大模型），同时揭示了「算力过量反而伤害感知任务」和「视觉信息在推理链早期就被编码进文本 token」两个关键现象。

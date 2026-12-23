@@ -13,13 +13,17 @@ tags:
   - "谱域投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Preconditioning for Efficient and Reliable Reward-Guided Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08646](https://arxiv.org/abs/2602.08646)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / Test-time 优化  
-**关键词**: reward-guided generation, 一步生成模型, 白高斯噪声约束, 梯度预条件, 谱域投影
+**关键词**: reward-guided generation, 一步生成模型, 白高斯噪声约束, 梯度预条件, 谱域投影  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/](https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/)  
 
 ## 一句话总结
 通过把 reward 梯度投影到一个用 DFT 块状 $\ell_1/\ell_2$ 范数刻画的"白高斯噪声可行集"上，作者把一步生成模型的 test-time latent 优化变得既快又稳：在 FLUX 上只用 30% 的 wall-clock 时间就追平 SOTA 正则化方法 MPGR 的 Aesthetic Score，并彻底避免 reward hacking。

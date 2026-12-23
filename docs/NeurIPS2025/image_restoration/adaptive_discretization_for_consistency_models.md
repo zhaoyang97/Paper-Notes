@@ -13,13 +13,17 @@ tags:
   - "Lagrange乘子法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Discretization for Consistency Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17266](https://arxiv.org/abs/2510.17266)  
 **代码**: [GitHub](https://github.com/rainstonee/ADCM)  
 **领域**: 图像复原  
-**关键词**: Consistency Model, 自适应离散化, 训练效率, 单步生成, Lagrange乘子法
+**关键词**: Consistency Model, 自适应离散化, 训练效率, 单步生成, Lagrange乘子法  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/](https://papernotes.org/NeurIPS2025/image_restoration/adaptive_discretization_for_consistency_models/)  
 
 ## 一句话总结
 

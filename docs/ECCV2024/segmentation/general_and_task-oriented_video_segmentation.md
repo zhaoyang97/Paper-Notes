@@ -13,13 +13,17 @@ tags:
   - "时序对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General and Task-Oriented Video Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.06540](https://arxiv.org/abs/2407.06540)  
 **代码**: [https://github.com/kagawa588/GvSeg](https://github.com/kagawa588/GvSeg)  
 **领域**: 图像分割  
-**关键词**: 视频分割, 通用框架, 任务导向, 查询匹配, 时序对比学习
+**关键词**: 视频分割, 通用框架, 任务导向, 查询匹配, 时序对比学习  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/](https://papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)  
 
 ## 一句话总结
 

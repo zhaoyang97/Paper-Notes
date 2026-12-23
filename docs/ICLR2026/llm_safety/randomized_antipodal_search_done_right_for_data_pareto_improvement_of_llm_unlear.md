@@ -13,13 +13,17 @@ tags:
   - "Pareto 前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomized Antipodal Search Done Right for Data Pareto Improvement of LLM Unlearning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xn6EnJZghu](https://openreview.net/forum?id=Xn6EnJZghu)  
 **代码**: 待确认  
 **领域**: LLM安全 / 机器遗忘  
-**关键词**: LLM unlearning, 数据检索, 影响核, 随机哈希, Pareto 前沿
+**关键词**: LLM unlearning, 数据检索, 影响核, 随机哈希, Pareto 前沿  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/](https://papernotes.org/ICLR2026/llm_safety/randomized_antipodal_search_done_right_for_data_pareto_improvement_of_llm_unlear/)  
 
 ## 一句话总结
 本文指出 LLM unlearning 真正的瓶颈不在优化器而在「从海量语料里检索出该忘的 forget 集和该留的 retain 集」，并提出 RASLIK——用排列-投影哈希把梯度压成低维 sketch、再做对跖（antipodal）搜索一次性取出对齐样本（forget）和反对齐样本（retain），既把检索复杂度降到次线性，又通过受控随机化降低选样方差，在多模型/多数据集/多遗忘算法上把遗忘-保留的 Pareto 前沿推到比确定性基线甚至 oracle 采样更外侧。

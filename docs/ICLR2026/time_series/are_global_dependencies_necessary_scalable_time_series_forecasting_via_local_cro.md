@@ -13,13 +13,17 @@ tags:
   - "线性复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Global Dependencies Necessary? Scalable Time Series Forecasting via Local Cross-Variate Modeling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CNVL194fO5](https://openreview.net/forum?id=CNVL194fO5)  
 **代码**: https://github.com/iuaku/VPNet/  
 **领域**: 时序预测  
-**关键词**: 多变量时序预测, 跨变量依赖, 局部建模, 深度可分离卷积, 线性复杂度
+**关键词**: 多变量时序预测, 跨变量依赖, 局部建模, 深度可分离卷积, 线性复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/](https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/)  
 
 ## 一句话总结
 针对多变量时序预测里"用全局注意力建模跨变量依赖导致复杂度随变量数二次膨胀"的痛点，本文提出"局部充分性假设"——稠密系统中一个有限的局部邻域就大概率包含足够的预测信号，并据此设计 VPNet：把 patch 嵌入重排成「变量 × patch」二维场，用深度可分离 2D 卷积做局部混合，使复杂度随变量数线性增长，在 8 个基准上同时拿下 SOTA 精度与显著效率优势。

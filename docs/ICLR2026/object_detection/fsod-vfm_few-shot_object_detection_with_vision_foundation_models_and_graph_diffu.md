@@ -13,13 +13,17 @@ tags:
   - "SAM2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSOD-VFM: Few-Shot Object Detection with Vision Foundation Models and Graph Diffusion
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03137](https://arxiv.org/abs/2602.03137)  
 **代码**: [https://intellindust-ai-lab.github.io/projects/FSOD-VFM](https://intellindust-ai-lab.github.io/projects/FSOD-VFM)  
 **领域**: 目标检测 / 少样本学习  
-**关键词**: 少样本目标检测, 视觉基础模型, 图扩散, 免训练, SAM2
+**关键词**: 少样本目标检测, 视觉基础模型, 图扩散, 免训练, SAM2  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/](https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/)  
 
 ## 一句话总结
 提出一个无需训练的少样本目标检测框架，组合 UPN、SAM2 和 DINOv2 三个基础模型生成提案和匹配特征，并通过图扩散算法精化置信度分数和抑制碎片化提案，在 Pascal-5i 和 COCO-20i 上大幅超越 SOTA。

@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics Context Builders: A Modular Framework for Physical Reasoning in Vision-Language Models
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **领域**: Multimodal VLM / 物理推理
 - **关键词**: VLM物理推理, 模块化增强, 仿真数据, Sim2Real迁移, 上下文构建
 - **作者**: Vahid Balazadeh (U Toronto), Mohammadmehdi Ataei, Hyunmin Cheong, Amir Hosein Khasahmadi (Autodesk Research), Rahul G. Krishnan (U Toronto)
+- **网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/](https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/)
 
 ## 一句话总结
 

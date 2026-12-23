@@ -12,11 +12,15 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Estepa_Learning_from_Semantic_Dictionaries_Discriminative_Codebook_Contrastive_Learning_for_Unified_CVPR_2026_paper.html)  
 **代码**: https://github.com/ImaGonEs/LEASE  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/](https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/)  
 
 **领域**: 自监督 / 统一视觉表示与生成  
 **关键词**: 自监督学习, 码本对比, 统一表示, 掩码重建, VQGAN

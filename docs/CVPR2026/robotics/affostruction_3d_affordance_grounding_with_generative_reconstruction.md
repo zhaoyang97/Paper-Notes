@@ -13,13 +13,17 @@ tags:
   - "主动视角选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affostruction: 3D Affordance Grounding with Generative Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.09211](https://arxiv.org/abs/2601.09211)  
 **代码**: [项目页面](https://chrockey.github.io/Affostruction/)  
 **领域**: 机器人  
-**关键词**: 3D功能可供性, 生成式重建, 稀疏体素融合, Flow Matching, 主动视角选择
+**关键词**: 3D功能可供性, 生成式重建, 稀疏体素融合, Flow Matching, 主动视角选择  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/](https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/)  
 
 ## 一句话总结
 

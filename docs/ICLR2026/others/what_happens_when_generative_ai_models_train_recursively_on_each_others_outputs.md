@@ -12,6 +12,9 @@ tags:
   - "模型同质化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What happens when generative AI models train recursively on each others' outputs?
 
 **会议**: ICLR2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/arguslab-duke/multi_models_interaction  
 **领域**: 其他 / 生成模型递归训练  
 **关键词**: 模型坍缩、递归训练、合成数据、数据媒介交互、模型同质化  
+**网页版**: [https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/](https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/)  
 
 ## 一句话总结
 本文把“多个生成式 AI 模型会不会在未来互相吃到彼此生成内容”形式化为数据媒介交互训练问题，理论和 LLM 实验证明：适量混合真实数据与其他模型的合成数据能带来跨任务迁移，但过度依赖合成数据会损害原任务并让模型输出逐渐同质化。

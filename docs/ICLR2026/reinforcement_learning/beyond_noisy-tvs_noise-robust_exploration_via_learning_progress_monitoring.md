@@ -13,13 +13,17 @@ tags:
   - "信息增益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Noisy-TVs: Noise-Robust Exploration Via Learning Progress Monitoring
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wzm38DRLhC](https://openreview.net/forum?id=wzm38DRLhC)  
 **代码**: https://github.com/Akuna23Matata/LPM_exploration  
 **领域**: 强化学习 / 内在动机探索  
-**关键词**: 噪声鲁棒探索、Noisy-TV、学习进度、内在奖励、信息增益
+**关键词**: 噪声鲁棒探索、Noisy-TV、学习进度、内在奖励、信息增益  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/)  
 
 ## 一句话总结
 针对内在动机探索里经典的"噪声电视"陷阱，本文提出 **Learning Progress Monitoring (LPM)**：用"模型这一轮比上一轮进步了多少"当内在奖励，而不是用预测误差或新颖度——因为不可学习的随机转移不会带来任何进步，所以天然不会被噪声吸住；在 MNIST、3D 迷宫、Atari 上都比 SOTA 收敛更快、覆盖更多状态、外在回报更高。

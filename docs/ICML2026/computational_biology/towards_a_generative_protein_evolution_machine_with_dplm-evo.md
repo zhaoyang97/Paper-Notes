@@ -13,13 +13,17 @@ tags:
   - "插入删除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards A Generative Protein Evolution Machine with DPLM-Evo
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00182](https://arxiv.org/abs/2605.00182)  
 **代码**: 无  
 **领域**: 蛋白质生成 / 离散扩散 / 生物医学  
-**关键词**: 蛋白质语言模型, 离散扩散, 进化建模, 变长生成, 插入删除
+**关键词**: 蛋白质语言模型, 离散扩散, 进化建模, 变长生成, 插入删除  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/](https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/)  
 
 ## 一句话总结
 本文提出 DPLM-Evo，把蛋白质语言模型的离散扩散从"只支持掩码替换"扩展为"显式建模替换+插入+删除三种进化编辑"，通过把变长观测序列解耦到上采样长度的隐对齐空间 + 上下文化进化噪声核，实现变长进化生成、进化轨迹式的蛋白质后编辑/优化，并在 ProteinGym 单序列变体效应预测上取得 SOTA。

@@ -14,6 +14,9 @@ tags:
   - "PAUC Reward"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMDuet2: Enhancing Proactive Interaction of Video MLLMs with Multi-Turn Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态视频 MLLM / 流式主动交互  
 **关键词**: Proactive Interaction, Video MLLM, Streaming Video, Multi-turn RL, GRPO, PAUC Reward  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/](https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/)  
 
 ## 一句话总结
 MMDuet2 把流式视频的"何时该开口回复"这件事改写成纯文本的多轮对话——每个 user turn 喂 1~2 帧、assistant 自己决定输出回复还是 "NO REPLY"，再用一套以 PAUC 为核心、无需精确回复时间标注的多轮 GRPO 奖励训练模型，让 3B 视频 MLLM 在 ProactiveVideoQA 上又快又准地主动应答。

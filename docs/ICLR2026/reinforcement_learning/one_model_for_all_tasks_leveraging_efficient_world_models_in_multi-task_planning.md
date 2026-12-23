@@ -14,13 +14,17 @@ tags:
   - "dynamic parameter scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.07945](https://arxiv.org/abs/2509.07945)  
 **代码**: [https://github.com/opendilab/LightZero](https://github.com/opendilab/LightZero)  
 **领域**: 多任务强化学习 / 世界模型  
-**关键词**: multitask RL, world model, MoE, MCTS, plasticity collapse, dynamic parameter scaling
+**关键词**: multitask RL, world model, MoE, MCTS, plasticity collapse, dynamic parameter scaling  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/](https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/)  
 
 ## 一句话总结
 提出 ScaleZero，通过在统一世界模型中引入 MoE 架构解决多任务学习中的梯度冲突和可塑性崩塌问题，结合动态参数扩展（DPS）策略自适应分配模型容量，单个多任务模型在 Atari/DMC/Jericho 三个基准上达到与单任务专家模型相当的性能，同时减少约 28.5% 的环境交互。

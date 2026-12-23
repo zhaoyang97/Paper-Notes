@@ -14,13 +14,17 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit Learning in Matching Markets Robust to Adversarial Corruptions
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CoWJc5ofDO](https://openreview.net/forum?id=CoWJc5ofDO)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线学习 / 多臂老虎机  
-**关键词**: 匹配市场, 多臂老虎机, 对抗污染, 鲁棒在线学习, 遗憾界
+**关键词**: 匹配市场, 多臂老虎机, 对抗污染, 鲁棒在线学习, 遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/](https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/)  
 
 ## 一句话总结
 这篇论文首次研究"反馈被对手污染"下的去中心化双边匹配市场 bandit 学习问题，分别针对污染总量 $C$ 已知和未知两种情形给出鲁棒算法——已知时把经典 ETGS 的置信区间按 $C$ 加宽，未知时用"多层 ETGS 赛跑 + 子阶段级同步"自适应抵御任意污染，并证明两者的玩家最优稳定遗憾上界与一个匹配的下界。

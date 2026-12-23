@@ -13,13 +13,17 @@ tags:
   - "方差减小"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12893](https://arxiv.org/abs/2603.12893)  
 **代码**: 有（论文附代码链接）  
 **领域**: 扩散模型  
-**关键词**: 强化学习后训练, 文本生成图像, 流匹配, 有限差分, 方差减小
+**关键词**: 强化学习后训练, 文本生成图像, 流匹配, 有限差分, 方差减小  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/](https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/)  
 
 ## 一句话总结
 本文提出一种基于有限差分的在线 RL 变体（FDFO），通过采样成对轨迹并将 flow velocity 拉向生成更优图像的方向来优化扩散/流匹配 T2I 模型，将整个采样过程视为单一 action，比现有 RL 后训练方法收敛更快、输出质量和 prompt 对齐更优。

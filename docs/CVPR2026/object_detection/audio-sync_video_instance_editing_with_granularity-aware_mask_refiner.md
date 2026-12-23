@@ -13,6 +13,9 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Audio-sync Video Instance Editing with Granularity-Aware Mask Refiner
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://hjzheng.net/projects/AVI-Edit/ （项目页，无开源代码）  
 **领域**: 视频编辑 / 扩散模型 / 视听同步  
 **关键词**: 音视频同步编辑、实例级编辑、掩码细化、音频Agent、流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/](https://papernotes.org/CVPR2026/object_detection/audio-sync_video_instance_editing_with_granularity-aware_mask_refiner/)  
 
 ## 一句话总结
 AVI-Edit 在预训练视频扩散 backbone 上做"音视频同步的实例级编辑"——用一个**粒度感知掩码细化器**把用户给的粗糙掩码（甚至是 bounding box）逐步细化成精确实例轮廓，再用一个**自反馈音频 Agent**（分离-生成-混音-返工流水线）调出与编辑后画面在时序上对齐的伴随音频，在视觉质量、条件遵循和音视频同步上全面超过现有方法。

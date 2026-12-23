@@ -13,13 +13,17 @@ tags:
   - "确定性等价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When do data mixtures improve scaling laws? Insights from high-dimensional regression.
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38011](https://arxiv.org/abs/2609.38011)  
 **OpenReview**: [https://openreview.net/forum?id=B7gpcboEWu](https://openreview.net/forum?id=B7gpcboEWu)  
 **领域**: 学习理论  
-**关键词**: 数据混合, 缩放律, 高维岭回归, 极小极大风险, 确定性等价
+**关键词**: 数据混合, 缩放律, 高维岭回归, 极小极大风险, 确定性等价  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/](https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/)  
 
 ## 一句话总结
 本文在高维异质协方差回归框架下建立了多域混合数据的极小极大风险与岭回归确定性等价，精确刻画了双域幂律谱下辅助数据严格改善缩放律指数的充要条件（辅助谱更重尾 $\delta>1$ 且样本增速处于窗口 $\gamma_{\rm c}<\gamma_2<1$），并在 81.5M 语言模型预训练上观察到了定性一致的现象。

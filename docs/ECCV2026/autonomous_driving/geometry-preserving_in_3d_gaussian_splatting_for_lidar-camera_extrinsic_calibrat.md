@@ -13,6 +13,9 @@ tags:
   - "梯度解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Preserving in 3D Gaussian Splatting for LiDAR-Camera Extrinsic Calibration
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自动驾驶  
 **关键词**: 3D高斯泼溅, 激光雷达-相机外参标定, 无目标标定, 几何保持, 梯度解耦  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/](https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/)  
 
 ## 一句话总结
 提出 GeoP-Calib，通过稠密深度锚定（DDA，多视角 LiDAR 点云累积构建稠密深度先验）和梯度解耦（GD，阻断光度损失对高斯空间参数的反传）两条设计，缓解 3DGS 标定中的"几何衰退"问题，在 KITTI-360 和 KITTI 上平移误差显著优于现有无目标标定方法。

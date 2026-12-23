@@ -13,13 +13,17 @@ tags:
   - "自监督辅助学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=13r06yROEZ](https://openreview.net/forum?id=13r06yROEZ)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习（集合表示学习）  
-**关键词**: 集合表示, 最优传输, Sliced-Wasserstein, 对抗扰动, 自监督辅助学习
+**关键词**: 集合表示, 最优传输, Sliced-Wasserstein, 对抗扰动, 自监督辅助学习  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/](https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/)  
 
 ## 一句话总结
 SRAL 把每个集合看成一个经验分布，用 2-Sliced-Wasserstein 距离编码出能感知"集合间差异"的表示，再在**特征/编码层而非输入层**注入对抗扰动、用 min-max 优化逼模型抵抗最坏扰动，作为一个可插到各种下游任务的自监督辅助目标；理论上证明该目标在期望意义下等价于优化集合间的 Sliced-Wasserstein 距离，在集合相似度排序、捆绑推荐、点云分类、主题集扩展四类任务上稳定超过现有集合编码器。

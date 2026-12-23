@@ -13,12 +13,16 @@ tags:
   - "隐私泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tab-MIA: A Benchmark Dataset for Membership Inference Attacks on Tabular Data in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ioYdy7aghG](https://openreview.net/forum?id=ioYdy7aghG)  
 **领域**: AI安全 / LLM隐私  
-**关键词**: 成员推断攻击, 表格数据, 记忆化, 编码格式, 隐私泄露
+**关键词**: 成员推断攻击, 表格数据, 记忆化, 编码格式, 隐私泄露  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/](https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/)  
 
 ## 一句话总结
 本文提出首个针对「在表格数据上微调的 LLM」的成员推断攻击（MIA）基准 Tab-MIA，把 5 个真实表格数据集统一序列化成 6 种编码格式，系统评估编码格式、微调轮数、模型规模如何影响隐私泄露——发现仅微调 3 个 epoch、最高 AUROC 就逼近 97.7%，且 Line-Separated / Key-Value 这类「扁平行式」编码最易被攻破。

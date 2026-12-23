@@ -13,13 +13,17 @@ tags:
   - "代码混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.13867](https://arxiv.org/abs/2602.13867)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 多语言安全, 参数高效对齐, 文化敏感性, 低资源语言, 代码混合
+**关键词**: 多语言安全, 参数高效对齐, 文化敏感性, 低资源语言, 代码混合  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/](https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/)  
 
 ## 一句话总结
 

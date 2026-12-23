@@ -13,13 +13,17 @@ tags:
   - "自适应集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rBt9aW3Mx7](https://openreview.net/forum?id=rBt9aW3Mx7)  
 **代码**: 待确认  
 **领域**: 时序异常检测 / 时序基础模型  
-**关键词**: 时序基础模型, 异常检测, 重建误差, 复杂度度量, 自适应集成
+**关键词**: 时序基础模型, 异常检测, 重建误差, 复杂度度量, 自适应集成  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/](https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/)  
 
 ## 一句话总结
 把时序基础模型（TFM，如 MOMENT）搬到重建式异常检测上时，会因「过泛化」（连异常也重建得很好）和「过平稳化」（实例归一化抹掉了均值方差）而失灵；本文用一个从重建/插补误差差导出的复杂度指标 $\alpha$ 自适应地把 TFM 与轻量统计模型混合（CAE），再把均值方差重新注入解码端（MOMENT-Stat），在 23 个单变量 + 17 个多变量基准上把 VUS-PR 从此前 SOTA 的 0.4233 提到 0.4679。

@@ -12,13 +12,17 @@ tags:
   - "AGOP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xRFM: Accurate, scalable, and interpretable feature learning models for tabular data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wHuVdpnUFp](https://openreview.net/forum?id=wHuVdpnUFp)  
 **代码**: https://github.com/dmbeaglehole/xRFM  
 **领域**: 可解释表格特征学习  
-**关键词**: 表格数据, 特征学习, 核方法, AGOP, 可解释性
+**关键词**: 表格数据, 特征学习, 核方法, AGOP, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/](https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/)  
 
 ## 一句话总结
 xRFM 把基于 AGOP 的 Recursive Feature Machine 放进一棵监督划分的二叉树里，让表格模型既能在不同数据子群上学习局部相关特征，又能把训练复杂度降到近似 $O(n\log n)$、推理复杂度降到 $O(\log n)$，并在 TALENT 回归、TabArena-Lite 和大规模 meta-test 表格基准上达到强竞争力。

@@ -13,13 +13,17 @@ tags:
   - "反向合成损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastJAM: a Fast Joint Alignment Model for Images
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22842](https://arxiv.org/abs/2510.22842)  
 **代码**: [https://github.com/BGU-CS-VIL/FastJAM](https://github.com/BGU-CS-VIL/FastJAM)  
 **领域**: 图学习 / 图像对齐  
-**关键词**: 图像联合对齐, 图神经网络, 单应性估计, 非参数聚类, 反向合成损失
+**关键词**: 图像联合对齐, 图神经网络, 单应性估计, 非参数聚类, 反向合成损失  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/](https://papernotes.org/NeurIPS2025/graph_learning/fastjam_a_fast_joint_alignment_model_for_images/)  
 
 ## 一句话总结
 

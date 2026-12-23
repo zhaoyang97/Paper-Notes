@@ -13,13 +13,17 @@ tags:
   - "激活引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Vector of Logical Reasoning in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23877](https://arxiv.org/abs/2604.23877)  
 **代码**: https://github.com/lei-nlp-lab/knowledge_vector_acl_2026  
 **领域**: 可解释性 / 逻辑推理 / 激活引导  
-**关键词**: 知识向量、逻辑推理、稀疏自编码器、互补子空间、激活引导
+**关键词**: 知识向量、逻辑推理、稀疏自编码器、互补子空间、激活引导  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 作者证明 LLM 内部的演绎、归纳、溯因三类逻辑推理能力可以被线性表示为三条几乎正交的"知识向量"，并提出一个基于 SAE 子空间约束的互补精炼框架，让这三条向量在保留各自独特特征的同时互相借鉴，从而在 steering 设置下稳定提升三类推理性能。

@@ -13,13 +13,17 @@ tags:
   - "公平性约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Spectral Clustering under Fairness Constraints
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08143](https://arxiv.org/abs/2506.08143)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 公平聚类, 谱聚类, DC优化, ADMM, 公平性约束
+**关键词**: 公平聚类, 谱聚类, DC优化, ADMM, 公平性约束  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/](https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/)  
 
 ## 一句话总结
 将公平谱聚类（Fair SC）问题转化为凸差分（DC）优化框架，通过变量增广策略和 ADMM 类型算法，避免了昂贵的特征分解计算，在大规模问题上实现显著加速。

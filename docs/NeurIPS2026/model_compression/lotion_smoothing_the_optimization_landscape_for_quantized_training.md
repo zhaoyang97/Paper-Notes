@@ -13,12 +13,16 @@ tags:
   - "二阶曲率正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOTION: Smoothing the Optimization Landscape for Quantized Training
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.08757](https://arxiv.org/abs/2510.08757)  
 **领域**: 模型压缩  
-**关键词**: 神经网络量化, 量化感知训练, 随机舍入, 损失函数平滑, 二阶曲率正则
+**关键词**: 神经网络量化, 量化感知训练, 随机舍入, 损失函数平滑, 二阶曲率正则  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/](https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/)  
 
 ## 一句话总结
 针对低比特量化训练中量化算子分段常数导致的梯度消失与直通估计器（STE）不稳定性，LOTION 提出在随机舍入噪声的期望下直接平滑量化损失函数，证明其保持原始量化全局极小值并导出等价于对角高斯-牛顿曲率正则的连续可微目标，在 150M/300M 语言模型 INT4/FP4 训练中显著优于传统 QAT。

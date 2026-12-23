@@ -13,13 +13,17 @@ tags:
   - "记忆机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM2Text: Towards Prompt-Free and Multi-Resolution Video Scene Text Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SAM2Text_Towards_Prompt-Free_and_Multi-Resolution_Video_Scene_Text_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/insuper-zhang/SAM2Text/  
 **领域**: 视频理解 / 语义分割  
-**关键词**: 视频场景文字分割, SAM2, 自提示, 多分辨率解码, 记忆机制
+**关键词**: 视频场景文字分割, SAM2, 自提示, 多分辨率解码, 记忆机制  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/](https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/)  
 
 ## 一句话总结
 把 SAM2 系统性改造成专做视频场景文字分割（video STS）的 SAM2Text：用 LoRA 让编码器学到文字特征、加一个自提示模块去掉外部 prompt、给解码器补 512/1024 高分辨率分支保住笔画细节、再用「短期 FIFO + Top-K 长期检索」的双层记忆稳住跨帧抖动，并配套发布两个像素级视频文字数据集（STS-SynthV / STS-RealV），在图像和视频多个基准上都刷到 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "协调机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Coordination of Value-Maximizing Bidders
 
 **会议**: ICML 2026  
 **arXiv**: [2511.04993](https://arxiv.org/abs/2511.04993)  
 **代码**: 无  
 **领域**: 在线广告 / 自动出价 / 机制设计  
-**关键词**: 价值最大化、自动出价、第二价拍卖、RoS 约束、协调机制
+**关键词**: 价值最大化、自动出价、第二价拍卖、RoS 约束、协调机制  
+**网页版**: [https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/](https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/)  
 
 ## 一句话总结
 本文形式化研究了在线广告中多个 value-maximizing 自动出价者的"协调"问题，提出"只让联盟中价值最高的成员出价、其余出 0"的简单协调机制，并证明对一大类自动出价算法而言，该机制能同时降低每个联盟成员的 RoS 违反量、并把联盟总价值推到所有协调机制的渐近最优。

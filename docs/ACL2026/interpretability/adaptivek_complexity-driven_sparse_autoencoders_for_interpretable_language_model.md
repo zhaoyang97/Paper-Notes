@@ -13,6 +13,9 @@ tags:
   - "表征复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hiyukie/adaptiveK  
 **领域**: 模型可解释性 / Sparse Autoencoder  
 **关键词**: 稀疏自编码器, 机制可解释性, 线性探针, 自适应稀疏, 表征复杂度  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/](https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/)  
 
 ## 一句话总结
 AdaptiveK 提出一种由输入语义复杂度驱动的 Sparse Autoencoder，让简单文本激活更少特征、复杂文本激活更多特征，在 8 个自回归 LLM 和附加架构实验上改善重构质量、概念解耦与训练效率，并减少固定 TopK 需要反复调参的问题。

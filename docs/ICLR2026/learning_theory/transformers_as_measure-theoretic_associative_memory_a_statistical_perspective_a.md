@@ -14,13 +14,17 @@ tags:
   - "泛化界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers as Measure-Theoretic Associative Memory: A Statistical Perspective and Minimax Optimality
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2JilrTRyhh](https://openreview.net/forum?id=2JilrTRyhh)  
 **代码**: 待确认  
 **领域**: 学习理论 / Transformer 理论  
-**关键词**: 联想记忆, 测度论, softmax 注意力, 极小极大最优, 泛化界
+**关键词**: 联想记忆, 测度论, softmax 注意力, 极小极大最优, 泛化界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/](https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/)  
 
 ## 一句话总结
 本文把 Transformer 的"联想记忆"重新建模在概率测度层面——上下文是一族 token 分布的混合，注意力是作用在测度上的积分算子——并证明一个浅层（深度 2）"测度论 Transformer + MLP"经过经验风险最小化（ERM）能学到"召回相关分量分布、再从中预测标量"这一映射，泛化误差以亚多项式速率 $\exp(-\Theta((\log n)^{\alpha/(\alpha+1)}))$ 收敛，且给出指数项完全匹配的极小极大下界，说明这个收敛阶是最优的。

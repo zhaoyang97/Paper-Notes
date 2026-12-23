@@ -13,13 +13,17 @@ tags:
   - "闭环驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Language-Action Understanding and Generation for Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Unifying_Language-Action_Understanding_and_Generation_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/x1nyangwang/Link-VLA （有）  
 **领域**: 自动驾驶 / 多模态VLM  
-**关键词**: VLA、语言-动作对齐、统一离散词表、粗到细生成、闭环驾驶
+**关键词**: VLA、语言-动作对齐、统一离散词表、粗到细生成、闭环驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/)  
 
 ## 一句话总结
 LinkVLA 把语言指令和驾驶轨迹塞进同一个离散词表、再加一个"看着轨迹反推指令"的理解任务来强行对齐语言与动作，并用两步粗到细解码替代逐点自回归，在 CARLA 闭环上把驾驶得分推到 91.01 的同时把推理延迟从 361ms 砍到 48ms（省 86%）。

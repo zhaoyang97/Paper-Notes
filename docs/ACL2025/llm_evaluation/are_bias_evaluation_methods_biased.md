@@ -13,13 +13,17 @@ tags:
   - "元评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Bias Evaluation Methods Biased?
 
 **会议**: ACL 2025  
 **arXiv**: [2506.17111](https://arxiv.org/abs/2506.17111)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 偏见评估, 排名一致性, 社会偏见, 基准鲁棒性, 元评估
+**关键词**: 偏见评估, 排名一致性, 社会偏见, 基准鲁棒性, 元评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/](https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/)  
 
 ## 一句话总结
 严格控制变量后比较三种主流偏见评估方法（结构化问答 BBQ、LLM-as-a-Judge、情感分析），发现不同方法对同一组 LLM 产生显著不同的偏见排名——偏见评估方法本身就是有偏的，企业不应依赖单一偏见基准来选择模型。

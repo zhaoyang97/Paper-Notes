@@ -12,13 +12,17 @@ tags:
   - "双线性评分矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training for Zero-Resource Dense Retrieval Reranking
 
 **会议**: ACL2026  
 **arXiv**: [2606.01070](https://arxiv.org/abs/2606.01070)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 零样本重排序, 测试时自适应, 密集检索, 双线性评分矩阵
+**关键词**: 零样本重排序, 测试时自适应, 密集检索, 双线性评分矩阵  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/](https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/)  
 
 ## 一句话总结
 提出 DART，通过在推理时用双线性矩阵自适应地调整密集检索器的评分函数，利用检索结果本身作为伪标签实现零样本无标注重排序，在 BEIR 基准上平均提升 2.1% NDCG@10，延迟控制在 10ms 以内。

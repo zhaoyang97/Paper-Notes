@@ -14,6 +14,9 @@ tags:
   - "ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light of Normals: Unified Feature Representation for Universal Photometric Stereo
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
 **关键词**: Universal Photometric Stereo, 法线估计, 光照解耦, Register Token, 小波变换, ViT  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/](https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/)  
 
 ## 一句话总结
 LINO UniPS 用「带光照对齐监督的 Light Register Token + 交错注意力」在编码器内显式把光照从法线特征中剥离，再用「小波双分支 + 法线梯度感知损失」保住高频几何细节，在 DiLiGenT / Luces 等基准上把通用光度立体的法线误差刷到新 SOTA。

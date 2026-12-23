@@ -13,13 +13,17 @@ tags:
   - "跨架构泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonic Dataset Distillation for Time Series Forecasting
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.03760](https://arxiv.org/abs/2603.03760)  
 **代码**: 无  
 **领域**: 时间序列预测 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 时间序列预测, 频域优化, 谐波匹配, 跨架构泛化
+**关键词**: 数据集蒸馏, 时间序列预测, 频域优化, 谐波匹配, 跨架构泛化  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/](https://papernotes.org/AAAI2026/time_series/harmonic_dataset_distillation_for_time_series_forecasting/)  
 
 ## 一句话总结
 

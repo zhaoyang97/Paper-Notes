@@ -13,6 +13,9 @@ tags:
   - "T2V"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Noisy Latent Rewards for Trajectory Preference Optimization in Diffusion Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: TAPO（论文称将开源，缓存中未给出可访问 URL）  
 **领域**: 扩散模型 / 视频生成 / 偏好优化  
 **关键词**: 扩散模型偏好对齐、噪声潜变量奖励模型、轨迹级偏好优化、T2I、T2V  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/](https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/)  
 
 ## 一句话总结
 本文提出 SLRM + TAPO：先用保留扩散 score 能力的噪声 latent 奖励模型稳定评估中间采样状态，再用多时间步 SDE 探索和筛选构造更一致的 win-lose 轨迹对，从而提升文本到图像和文本到视频扩散模型的偏好对齐效果。

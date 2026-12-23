@@ -13,13 +13,17 @@ tags:
   - "自适应特征调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PADiff: Predictive and Adaptive Diffusion Policies for Ad Hoc Teamwork
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07260](https://arxiv.org/abs/2511.07260)  
 **代码**: 无  
 **领域**: 图像生成 / 多智能体协作  
-**关键词**: Ad Hoc Teamwork, 扩散模型, 多模态策略, 预测引导, 自适应特征调制
+**关键词**: Ad Hoc Teamwork, 扩散模型, 多模态策略, 预测引导, 自适应特征调制  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/](https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "IT 皮层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Semantic Selectivity of Latent Groups in Higher Visual Cortex with Mutual Information-Guided Diffusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pWX9PUbqPj](https://openreview.net/forum?id=pWX9PUbqPj)  
 **代码**: https://github.com/BRAINML-GT/MIG-Vis  
 **领域**: 计算神经科学 / 可解释性 / 扩散模型  
-**关键词**: 高级视觉皮层, 语义选择性, 群组解耦, 互信息引导扩散, IT 皮层
+**关键词**: 高级视觉皮层, 语义选择性, 群组解耦, 互信息引导扩散, IT 皮层  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/](https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/)  
 
 ## 一句话总结
 本文提出 MIG-Vis：先用「群组解耦 VAE」把猕猴 IT 皮层的神经放电编成多个低维 latent 组，再用「互信息引导的确定性 DDIM 编辑」把每组 latent 的微扰可视化成图像变化，从而**直接看见**高级视觉皮层里哪一簇神经元负责姿态、哪一簇负责类别、哪一簇负责类内细节。

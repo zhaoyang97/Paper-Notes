@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LADDER: Language Driven Slice Discovery and Error Rectification in Vision Classifiers
 
 **会议**: ACL 2025  
 **arXiv**: [2408.07832](https://arxiv.org/abs/2408.07832)  
 **代码**: https://github.com/batmanlab/Ladder  
 **领域**: 可解释性 / 模型偏见与去偏  
-**关键词**: 错误切片发现, 偏见缓解, LLM 推理, 视觉分类器, 伪标签
+**关键词**: 错误切片发现, 偏见缓解, LLM 推理, 视觉分类器, 伪标签  
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/](https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/)  
 
 ## 一句话总结
 LADDER 把预训练视觉分类器的内部激活"翻译"成自然语言、检索出与错误相关的句子，再让 LLM 据此推理出"模型在缺少哪个属性时会犯错"的可检验假设，从而无需任何属性标注就能发现并缓解任意现成分类器的多重偏见；在 6 个自然/医学数据集、200+ 分类器上一致超过 Domino/Facts/DFR 等基线。

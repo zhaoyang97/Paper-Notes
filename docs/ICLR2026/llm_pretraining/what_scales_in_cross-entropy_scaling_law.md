@@ -13,13 +13,17 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Scales in Cross-Entropy Scaling Law?
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: https://github.com/yanjx2021/RethinkCE （有）  
 **领域**: LLM 预训练 / 缩放定律  
-**关键词**: 缩放定律, 交叉熵, 误差熵, 排名误差, 训练动力学
+**关键词**: 缩放定律, 交叉熵, 误差熵, 排名误差, 训练动力学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/](https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/)  
 
 ## 一句话总结
 这篇论文把交叉熵损失精确拆解成「误差熵（Error-Entropy）+ 自对齐（Self-Alignment）+ 置信度（Confidence）」三项，用 32 个跨 5 个数量级的模型实验证明：真正随模型规模呈幂律下降的只有误差熵，另外两项基本不随规模变化——这解释了为什么交叉熵缩放定律在小模型上很准、在超大模型上却会失效。

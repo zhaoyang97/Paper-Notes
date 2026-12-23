@@ -13,6 +13,9 @@ tags:
   - "难度证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Algorithms for Bad Triangle Transversals with Applications to Correlation Clustering
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 算法理论 / 近似算法 / 图聚类  
 **关键词**: 坏三角形覆盖, Correlation Clustering, 近似算法, LP rounding, 难度证明  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/](https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/)  
 
 ## 一句话总结
 本文为有符号图上的"坏三角形覆盖"问题（Bad Triangle Transversal, BTT）给出两个仅需单次解 LP 的简洁 2-近似算法，证明在完全图上 BTT 与 Correlation Clustering、MinSTC、Cluster Deletion 同时具有 $\tfrac{2137}{2136}$ 的 NP-难逼近下界，并构造了一种新的 pivot 流程把任意可行 BTT 覆盖转化为最多 $\tfrac{3}{2}|F|$ 错误的聚类，从而把 BTT 与 CC 最优值的差距从 2 收紧到 $3/2$。

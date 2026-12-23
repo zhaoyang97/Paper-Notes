@@ -15,13 +15,17 @@ tags:
   - "数据自由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-to-Energy Stochastic Dynamics
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=S1JJyWg1VG](https://openreview.net/forum?id=S1JJyWg1VG)  
 **代码**: [mmacosha/d2e-stochastic-dynamics](https://github.com/mmacosha/d2e-stochastic-dynamics)  
 **领域**: 概率方法 / 生成建模 / 随机最优传输  
-**关键词**: 薛定谔桥, 迭代比例拟合, 扩散采样器, off-policy 强化学习, 数据自由
+**关键词**: 薛定谔桥, 迭代比例拟合, 扩散采样器, off-policy 强化学习, 数据自由  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/](https://papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/)  
 
 ## 一句话总结
 本文提出第一个"数据到能量"（data-to-energy）的薛定谔桥求解算法：当目标分布只给出未归一化密度（能量函数）、拿不到任何样本时，把经典的迭代比例拟合（IPF）推广到无数据情形——用扩散采样器里的 off-policy 强化学习损失（log-variance loss）替换掉原本需要样本的最大似然步，从而在两个分布之间学出最优随机动力学，并落地为一种"无需配对数据的图像到图像翻译"方法。

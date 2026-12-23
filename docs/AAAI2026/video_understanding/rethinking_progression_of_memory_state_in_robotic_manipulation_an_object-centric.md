@@ -13,13 +13,17 @@ tags:
   - "机器人基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11478](https://arxiv.org/abs/2511.11478)  
 **代码**: [libero-mem.github.io](https://libero-mem.github.io)  
 **领域**: 视频理解 / 机器人操作  
-**关键词**: 非马尔可夫决策, 物体中心记忆, 状态空间模型, VLA, 机器人基准
+**关键词**: 非马尔可夫决策, 物体中心记忆, 状态空间模型, VLA, 机器人基准  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/](https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/)  
 
 ## 一句话总结
 

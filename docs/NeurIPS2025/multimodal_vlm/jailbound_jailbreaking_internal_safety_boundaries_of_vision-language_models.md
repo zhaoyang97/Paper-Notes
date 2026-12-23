@@ -13,13 +13,17 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19610](https://arxiv.org/abs/2505.19610)  
 **代码**: 待确认  
 **领域**: 多模态VLM / AI安全 / 对抗攻击  
-**关键词**: jailbreak, safety boundary, latent space attack, ELK, cross-modal perturbation
+**关键词**: jailbreak, safety boundary, latent space attack, ELK, cross-modal perturbation  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/](https://papernotes.org/NeurIPS2025/multimodal_vlm/jailbound_jailbreaking_internal_safety_boundaries_of_vision-language_models/)  
 
 ## 一句话总结
 受 Eliciting Latent Knowledge (ELK) 框架启发，首次揭示 VLM 在 fusion layer 潜空间中存在可近似的安全决策边界，提出 JailBound 两阶段攻击框架（Safety Boundary Probing + Safety Boundary Crossing），通过联合优化图像和文本对抗扰动跨越该边界，在白盒和黑盒场景分别达到 94.32% 和 67.28% 平均攻击成功率，显著超越 SOTA。

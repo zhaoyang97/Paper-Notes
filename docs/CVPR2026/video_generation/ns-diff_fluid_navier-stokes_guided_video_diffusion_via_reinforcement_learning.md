@@ -13,12 +13,16 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NS-Diff: Fluid Navier-Stokes Guided Video Diffusion via Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_NS-Diff_Fluid_Navier-Stokes_Guided_Video_Diffusion_via_Reinforcement_Learning_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 扩散模型 / 强化学习  
-**关键词**: 视频扩散, 物理可信性, Navier-Stokes, 强化学习, PPO
+**关键词**: 视频扩散, 物理可信性, Navier-Stokes, 强化学习, PPO  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/](https://papernotes.org/CVPR2026/video_generation/ns-diff_fluid_navier-stokes_guided_video_diffusion_via_reinforcement_learning/)  
 
 ## 一句话总结
 NS-Diff 把视频扩散的去噪轨迹重新表述成一个"物理约束的马尔可夫决策过程"，在 DiT 的潜空间里检测刚体/流体区域、注入速度场与形变梯度，再用 PPO 把"刚体最小 jerk + 流体简化 Navier-Stokes"当作奖励来微调去噪策略，从而在不依赖物理仿真和人工标注的前提下让生成视频的运动更符合物理规律（jerk 误差降 43%、流体散度降 33%、FVD 提升 22.7%）。

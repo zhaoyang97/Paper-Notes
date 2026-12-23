@@ -13,13 +13,17 @@ tags:
   - "变分量子电路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AQER: A Scalable and Efficient Data Loader for Digital Quantum Computers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0zKfU1rsXd](https://openreview.net/forum?id=0zKfU1rsXd)  
 **代码**: 有（论文称已开源于 GitHub，⚠️ 具体仓库地址以原文为准）  
 **领域**: 量子计算 / 量子机器学习  
-**关键词**: 近似量子加载器, 量子态制备, 纠缠度量, 信息论界, 变分量子电路
+**关键词**: 近似量子加载器, 量子态制备, 纠缠度量, 信息论界, 变分量子电路  
+**网页版**: [https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/](https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/)  
 
 ## 一句话总结
 本文把五花八门的近似量子加载器（AQL）统一成一个"最小化目标态与电路输出态距离"的优化问题，并证明加载的近似误差由一种新提出的纠缠度量 $S$ 线性主导；据此设计了 AQER——通过贪心地往电路里追加两比特门块逐步削减纠缠，再用解析单比特旋转和参数微调收尾，在 MNIST/CIFAR-10/SST-2 等经典数据和最多 50 比特的量子多体态上都以更少的两比特门取得更低的不保真度。

@@ -12,13 +12,17 @@ tags:
   - "发展轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Transformers Learn Variable Binding in Symbolic Programs?
 
 **会议**: ICML2025  
 **arXiv**: [2505.20896](https://arxiv.org/abs/2505.20896)  
 **代码**: [variablescope.org](https://variablescope.org)  
 **领域**: 其他  
-**关键词**: 变量绑定, Transformer机制, 残差流, 因果干预, 发展轨迹
+**关键词**: 变量绑定, Transformer机制, 残差流, 因果干预, 发展轨迹  
+**网页版**: [https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/](https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/)  
 
 ## 一句话总结
 通过训练Transformer在合成程序上做变量解引用(dereference)，揭示了三阶段发展轨迹：(1)随机预测→(2)浅层启发式→(3)系统性解引用机制，因果干预证明模型学会将残差流用作可寻址内存空间。

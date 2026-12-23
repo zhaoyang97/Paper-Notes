@@ -12,13 +12,17 @@ tags:
   - "机械可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavioural vs. Representational Systematicity in End-to-End Models: An Opinionated Survey
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04461](https://arxiv.org/abs/2506.04461)  
 **代码**: 无  
 **领域**: 认知语言学 / 组合性泛化  
-**关键词**: 系统性, 组合性, 行为vs表征, Hadley分类, 机械可解释性
+**关键词**: 系统性, 组合性, 行为vs表征, Hadley分类, 机械可解释性  
+**网页版**: [https://papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/](https://papernotes.org/ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "WildChat"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flipping the Dialogue: Training and Evaluating User Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/模型**: [microsoft/UserLM-8b](https://huggingface.co/microsoft/UserLM-8b)  
 **领域**: LLM评测  
 **关键词**: User Language Model, 用户模拟器, 多轮对话, 助手评测, WildChat  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/)  
 
 ## 一句话总结
 把对话"翻转"过来——不再训练 LLM 当好助手，而是专门后训练一个**用户语言模型（User LM）**去模拟真实人类用户，用它在多轮对话里逼出助手 LM 在真实场景下的短板（GPT-4o 任务成功率从 74.6% 掉到 57.4%）。

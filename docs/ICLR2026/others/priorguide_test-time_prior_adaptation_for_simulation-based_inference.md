@@ -12,13 +12,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorGuide: Test-Time Prior Adaptation for Simulation-Based Inference
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G4I23g5Ugh](https://openreview.net/forum?id=G4I23g5Ugh)  
 **代码**: https://github.com/acerbilab/prior-guide  
 **领域**: 概率方法 / 仿真推断 / 扩散模型  
-**关键词**: 仿真推断(SBI)、摊销贝叶斯推断、扩散引导、先验适配、测试时计算
+**关键词**: 仿真推断(SBI)、摊销贝叶斯推断、扩散引导、先验适配、测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/](https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/)  
 
 ## 一句话总结
 PriorGuide 让一个已经训练好的扩散式摊销仿真推断模型，在**测试时不重训**的前提下换用新的先验分布——它把"换先验"转化为一个加到扩散得分上的引导项，并用高斯混合近似让引导项有闭式解，从而灵活注入专家知识或做先验敏感性分析。

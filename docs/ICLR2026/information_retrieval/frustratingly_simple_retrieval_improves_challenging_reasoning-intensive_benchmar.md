@@ -13,6 +13,9 @@ tags:
   - "ANN+精确搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [CompactDS-102GB / compactds-retrieval](https://huggingface.co/datasets/alrope/CompactDS-102GB)  
 **领域**: 信息检索 / 检索增强生成（RAG）  
 **关键词**: 检索增强生成、推理密集型基准、Web 规模数据存储、两阶段稠密检索、ANN+精确搜索  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/](https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/)  
 
 ## 一句话总结
 作者构建了一个 380B 词、可在单机 456GB 内存下亚秒级检索的高质量数据存储 COMPACTDS，证明一个"朴素到令人沮丧"的最小 RAG 流程就能在 MMLU、MMLU Pro、GPQA、MATH 等推理密集型基准上稳定大涨（最高相对提升 33%），并媲美甚至超过 Google 搜索和复杂的 agentic RAG 系统。

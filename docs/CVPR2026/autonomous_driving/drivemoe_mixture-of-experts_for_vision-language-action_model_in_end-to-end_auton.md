@@ -13,13 +13,17 @@ tags:
   - "闭环评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.16278](https://arxiv.org/abs/2505.16278)  
 **代码**: https://thinklab-sjtu.github.io/DriveMoE/ (项目主页)  
 **领域**: 自动驾驶 / 端到端规划 / VLA / 混合专家  
-**关键词**: 端到端自动驾驶, Mixture-of-Experts, Vision-Language-Action, 多视角感知, 闭环评测
+**关键词**: 端到端自动驾驶, Mixture-of-Experts, Vision-Language-Action, 多视角感知, 闭环评测  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/](https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/)  
 
 ## 一句话总结
 DriveMoE 把混合专家（MoE）同时塞进 VLA 自动驾驶模型的感知端和决策端——感知端用 Vision MoE 动态挑选关键摄像头视角省 token，决策端用 Action MoE 为不同驾驶技能分配专属专家，在 Bench2Drive 闭环上把驾驶分从 55.85 拉到 74.22、成功率从 30% 拉到 48.64%。

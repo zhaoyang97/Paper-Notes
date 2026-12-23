@@ -13,13 +13,17 @@ tags:
   - "视频复原"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UDC-VIT: A Real-World Video Dataset for Under-Display Cameras
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.18545](https://arxiv.org/abs/2501.18545)  
 **代码**: [GitHub](https://github.com/mcrl/UDC-VIT)  
 **领域**: 人体理解  
-**关键词**: 屏下摄像头, 视频数据集, 图像退化, 人脸识别, 视频复原
+**关键词**: 屏下摄像头, 视频数据集, 图像退化, 人脸识别, 视频复原  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/](https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/)  
 
 ## 一句话总结
 

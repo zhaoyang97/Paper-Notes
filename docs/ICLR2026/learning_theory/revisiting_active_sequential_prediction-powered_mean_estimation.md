@@ -15,13 +15,17 @@ tags:
   - "查询概率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Active Sequential Prediction-Powered Mean Estimation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Iw0tMeLed8](https://openreview.net/forum?id=Iw0tMeLed8)  
 **代码**: 随补充材料提供（Jupyter notebook，复现 Figure 1 等）  
 **领域**: 学习理论 / 主动统计推断 / 预测增强推断（PPI）  
-**关键词**: 主动序贯均值估计, 非渐近分析, Freedman 不等式, FTRL, 查询概率
+**关键词**: 主动序贯均值估计, 非渐近分析, Freedman 不等式, FTRL, 查询概率  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/](https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/)  
 
 ## 一句话总结
 本文重新审视"主动序贯预测增强均值估计"：先给出此前只有渐近保证的估计量的**非渐近、任意时刻成立**的数据相关置信界，再用 FTRL 在线学习去选每轮的标签查询概率，理论与实验共同表明——当查询概率对**当前**协变量不可见时，最优策略就是简单地令查询概率收敛到预算上界 $T_b/T$，精心设计的不确定性加权几乎不带来额外收益。

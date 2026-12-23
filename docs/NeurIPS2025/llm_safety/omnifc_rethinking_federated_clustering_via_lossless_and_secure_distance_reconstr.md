@@ -13,13 +13,17 @@ tags:
   - "安全计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniFC: Rethinking Federated Clustering via Lossless and Secure Distance Reconstruction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13071](https://arxiv.org/abs/2505.13071)  
 **代码**: 待发布  
 **领域**: 安全  
-**关键词**: 联邦聚类, Lagrange编码计算, 距离矩阵重建, 无损聚合, 安全计算
+**关键词**: 联邦聚类, Lagrange编码计算, 距离矩阵重建, 无损聚合, 安全计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/](https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/)  
 
 ## 一句话总结
 提出 OmniFC，一个模型无关的联邦聚类框架：通过 Lagrange 编码计算在有限域上精确重建全局成对距离矩阵，任意集中式聚类方法（K-Means/谱聚类/DBSCAN/层次聚类等）可直接在其上运行，仅需一轮通信，天然抵抗 Non-IID，在 7 个数据集上全面超越 k-FED/MUFC/FedSC 等专用方法。

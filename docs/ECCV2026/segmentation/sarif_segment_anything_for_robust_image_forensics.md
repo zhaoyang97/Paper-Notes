@@ -13,13 +13,17 @@ tags:
   - "反馈引导解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SARIF: Segment Anything for Robust Image Forensics
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.21108](https://arxiv.org/abs/2606.21108)  
 **代码**: [https://github.com/...](https://github.com/...)（有）  
 **领域**: 语义分割  
-**关键词**: 图像取证, 篡改定位, SAM, 双编码器残差, 反馈引导解码
+**关键词**: 图像取证, 篡改定位, SAM, 双编码器残差, 反馈引导解码  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/](https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/)  
 
 ## 一句话总结
 SARIF 同时运行一个冻结的原始 SAM 编码器和一个 LoRA 微调编码器，计算两者在各全局注意力层的残差作为篡改特定线索，再与上一轮预测掩码融合成提示、驱动 SAM 原有轻量解码器做 5 步渐进精化，在跨数据集篡改定位上达到了最强的平均性能。

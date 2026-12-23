@@ -12,13 +12,17 @@ tags:
   - "低秩生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Selection for Latent Factor Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.10128](https://arxiv.org/abs/2412.10128)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 特征选择、潜因子模型、信噪比、类增量学习、低秩生成模型
+**关键词**: 特征选择、潜因子模型、信噪比、类增量学习、低秩生成模型  
+**网页版**: [https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/](https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/)  
 
 ## 一句话总结
 提出基于信噪比（SNR）的类特异性特征选择方法用于低秩生成模型（PPCA/LFA/ELF），每新增一个类只需$O(1)$计算（不需重训旧类模型），避免了灾难性遗忘，并提出新的非参数潜因子模型ELF，在微阵列癌症分类和高维特征选择上验证了有效性。

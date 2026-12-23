@@ -13,13 +13,17 @@ tags:
   - "概率映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenTiming: A Dynamic Alignment Method for Universal Speculative Decoding Model Pairs
 
 **会议**: ACL2026  
 **arXiv**: [2510.15545](https://arxiv.org/abs/2510.15545)  
 **代码**: 待确认  
 **领域**: 时间序列 / LLM推理加速  
-**关键词**: 投机解码, 异构词表, 动态时间规整, 推理加速, 概率映射
+**关键词**: 投机解码, 异构词表, 动态时间规整, 推理加速, 概率映射  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/](https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/)  
 
 ## 一句话总结
 TokenTiming 把草稿模型生成的 token 序列重新编码到目标 tokenizer 空间，再用动态时间规整构造多对多 token 对齐，从而让不同词表的现成小模型也能作为投机解码 draft model，并在多个 14B-70B 目标模型上取得最高 1.57x 的异构投机解码加速。

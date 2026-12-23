@@ -13,11 +13,15 @@ tags:
   - "图谱补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting
 
 **会议**: ACL 2025  
 **领域**: 时间序列  
-**关键词**: 时序知识图谱, 链接预测, 类比推理, 历史事件回放, 图谱补全
+**关键词**: 时序知识图谱, 链接预测, 类比推理, 历史事件回放, 图谱补全  
+**网页版**: [https://papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/](https://papernotes.org/ACL2025/time_series/anre_analogical_replay_for_temporal_knowledge_graph_forecasting/)  
 
 ## 一句话总结
 本文提出ANRE（Analogical Replay）方法，通过检索历史知识图谱快照中与当前查询结构类似的"类比事件"，将其作为推理线索辅助时序知识图谱的未来事件预测，在多个基准数据集上取得了显著的性能提升。

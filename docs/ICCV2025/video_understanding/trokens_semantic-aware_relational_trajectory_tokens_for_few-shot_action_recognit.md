@@ -13,13 +13,17 @@ tags:
   - "HoD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trokens: Semantic-Aware Relational Trajectory Tokens for Few-Shot Action Recognition
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.03695](https://arxiv.org/abs/2508.03695)  
 **代码**: [项目页面](https://pulkitkumar95.github.io/trokens)  
 **领域**: 视频理解 / 小样本动作识别  
-**关键词**: Few-Shot Action Recognition, 点轨迹追踪, 语义采样, 运动建模, HoD
+**关键词**: Few-Shot Action Recognition, 点轨迹追踪, 语义采样, 运动建模, HoD  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/](https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/)  
 
 ## 一句话总结
 

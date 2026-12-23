@@ -13,13 +13,17 @@ tags:
   - "元评审"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnoEval: On Research Idea Evaluation as a Knowledge-Grounded, Multi-Perspective Reasoning Problem
 
 **会议**: ICML 2026  
 **arXiv**: [2602.14367](https://arxiv.org/abs/2602.14367)  
 **代码**: https://github.com/zjunlp/InnoEval （项目页 innoeval.zjukg.cn）  
 **领域**: LLM 评估 / 科研 Agent / 研究想法评估  
-**关键词**: 想法评估、异构知识检索、多视角评审、人格化 reviewer、元评审
+**关键词**: 想法评估、异构知识检索、多视角评审、人格化 reviewer、元评审  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/](https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/)  
 
 ## 一句话总结
 InnoEval 把"评一个研究 idea"重新定义成一个**知识接地 + 多视角推理**的问题：先用一个异构深度搜索引擎从论文/网页/代码里在线捞活知识并细粒度对齐到 idea 的每个部件，再用一个由不同学术人格组成的"创新评审委员会"在五个维度上各自打分、汇总成带决策的元评审，在点评、配对、分组三类任务上全面超过现有 baseline 且与人类专家高度一致。

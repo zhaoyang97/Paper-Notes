@@ -13,13 +13,17 @@ tags:
   - "VLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Click That: Teaching Web Agents to Resist Deceptive Interfaces
 
 **会议**: ACL 2026  
 **arXiv**: [2605.09497](https://arxiv.org/abs/2605.09497)  
 **代码**: https://github.com/(DUDE 项目链接见论文)  
 **领域**: LLM Agent / 安全 / Web Agent / GUI 鲁棒性  
-**关键词**: Deceptive UI Defense, Hybrid-Reward RL, Experience Summarization, Dark Patterns, VLM Agent
+**关键词**: Deceptive UI Defense, Hybrid-Reward RL, Experience Summarization, Dark Patterns, VLM Agent  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/](https://papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/)  
 
 ## 一句话总结
 作者首次把"对抗欺骗性 UI"形式化为 web agent 的独立防御问题，提出两阶段框架 **DUDE**（不对称惩罚的 hybrid-reward RL 学一个 evaluator + 用 experience summarization 把失败模式蒸馏成可迁移上下文），并发布含 1407 个真实/合成场景的 **RUC** 基准，在 3 个 VLM agent base 上把欺骗诱发失败率从 23.5% 降到 1.5%、任务成功率从 9.5% 推到 60.5%，且 Stage-2 优化的 prompt 能零样本迁移到闭源模型。

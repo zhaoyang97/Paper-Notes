@@ -14,6 +14,9 @@ tags:
   - "特征空间损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling via Drifting
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=FCkkBolf4o](https://openreview.net/forum?id=FCkkBolf4o)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 漂移模型, 单步生成, 推进分布演化, 漂移场, 特征空间损失
+**关键词**: 漂移模型, 单步生成, 推进分布演化, 漂移场, 特征空间损失  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/](https://papernotes.org/NeurIPS2026/image_generation/generative_modeling_via_drifting/)  
 
 ## 一句话总结
 本文提出漂移模型（Drifting Models），跳出扩散/流动模型在推理端迭代求解的范式，将分布推进过程转移到训练期动态演化，借助反对称漂移场驱动生成样本趋向真实数据平衡态，实现了原生的高质量单步（1-NFE）图像生成。

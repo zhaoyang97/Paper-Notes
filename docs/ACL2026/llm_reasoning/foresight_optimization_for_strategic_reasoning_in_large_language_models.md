@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresight Optimization for Strategic Reasoning in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13592](https://arxiv.org/abs/2604.13592)  
 **代码**: [GitHub](https://github.com/wangjs9/ForesightOptim)  
 **领域**: LLM 推理 / 博弈策略  
-**关键词**: 策略推理, 前瞻优化, 对手建模, 自我博弈, 多智能体
+**关键词**: 策略推理, 前瞻优化, 对手建模, 自我博弈, 多智能体  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/llm_reasoning/foresight_optimization_for_strategic_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 

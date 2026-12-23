@@ -13,13 +13,17 @@ tags:
   - "dynamic inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Continual Learning Performance and Efficiency with Auxiliary Classifiers
 
 **会议**: ICML 2025  
 **arXiv**: [2403.07404](https://arxiv.org/abs/2403.07404)  
 **代码**: [https://anonymous.4open.science/r/ContinualEE](https://anonymous.4open.science/r/ContinualEE) (待公开)  
 **领域**: 持续学习 / 高效推理  
-**关键词**: continual learning, early-exit networks, catastrophic forgetting, task-recency bias, dynamic inference
+**关键词**: continual learning, early-exit networks, catastrophic forgetting, task-recency bias, dynamic inference  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/](https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/)  
 
 ## 一句话总结
 本文首次探索了早退出网络（early-exit networks）在持续学习中的应用，发现早期分类器天然遭受更少的灾难性遗忘，并提出 Task-wise Logits Correction (TLC) 方法来均衡任务偏差，在阶段增量学习中以不到 70% 的计算量匹配标准方法的准确率。

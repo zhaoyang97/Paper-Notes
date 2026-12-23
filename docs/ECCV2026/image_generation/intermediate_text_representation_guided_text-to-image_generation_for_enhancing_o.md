@@ -13,6 +13,9 @@ tags:
   - "免训练方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/intermediate_text_representation_guided_text-to-image_generation_for_enhancing_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/intermediate_text_representation_guided_text-to-image_generation_for_enhancing_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intermediate Text Representation Guided Text-to-Image Generation for Enhancing One-and-Only Alignment
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页面**: https://soyoun-won.github.io/one-and-only-ir-guidance/  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 文本到图像生成, 概念关联偏置, 中间表示引导, 信息论, 免训练方法
+**关键词**: 文本到图像生成, 概念关联偏置, 中间表示引导, 信息论, 免训练方法  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/intermediate_text_representation_guided_text-to-image_generation_for_enhancing_o/](https://papernotes.org/ECCV2026/image_generation/intermediate_text_representation_guided_text-to-image_generation_for_enhancing_o/)  
 
 ## 一句话总结
 本文通过信息论分析证明文本编码器中间层比最终嵌入保留更多概念互信息，提出 IR-guided diffusion——在去噪早期将中间隐藏状态注入条件信号以恢复被强先验压制的属性，无需训练或外部模型，在 OAO-AttackBench 上 VQAScore 最高提升 19.1 个百分点，同时保持生成质量与人类偏好。

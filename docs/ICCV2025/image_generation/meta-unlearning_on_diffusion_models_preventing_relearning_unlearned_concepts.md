@@ -13,13 +13,17 @@ tags:
   - "概念擦除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Unlearning on Diffusion Models: Preventing Relearning Unlearned Concepts
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.12777](https://arxiv.org/abs/2410.12777)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 机器遗忘, 扩散模型, 恶意微调防御, 元学习, 概念擦除
+**关键词**: 机器遗忘, 扩散模型, 恶意微调防御, 元学习, 概念擦除  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/](https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/)  
 
 ## 一句话总结
 

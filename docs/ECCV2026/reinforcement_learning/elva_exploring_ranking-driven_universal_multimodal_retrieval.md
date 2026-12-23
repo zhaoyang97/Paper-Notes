@@ -12,6 +12,9 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/reinforcement_learning/elva_exploring_ranking-driven_universal_multimodal_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/reinforcement_learning/elva_exploring_ranking-driven_universal_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELVA: Exploring Ranking-Driven Universal Multimodal Retrieval
 
 **会议**: ECCV 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM / 强化学习 / 信息检索  
 **关键词**: 通用多模态检索, 强化学习, 粒度盲区, 排序驱动, 可验证奖励  
+**网页版**: [https://papernotes.org/ECCV2026/reinforcement_learning/elva_exploring_ranking-driven_universal_multimodal_retrieval/](https://papernotes.org/ECCV2026/reinforcement_learning/elva_exploring_ranking-driven_universal_multimodal_retrieval/)  
 
 ## 一句话总结
 ELVA 提出基于规则的可验证奖励 RL 框架，通过排序奖励和间隔奖励联合优化 MLLM 的检索排序能力，解决对比学习适配检索任务时产生的"粒度盲区"（grain blindness）问题，在 M-BEIR 和自建多粒度基准 MRBench 上均取得 SOTA，其中 MRBench 提升 13.1%。

@@ -13,6 +13,9 @@ tags:
   - "放射性追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=P9qqypDzuC](https://openreview.net/forum?id=P9qqypDzuC)  
 **代码**: [https://github.com/aritra741/AgentCollabBench](https://github.com/aritra741/AgentCollabBench)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、过程级评测、拓扑合成瓶颈、指令衰减、放射性追踪
+**关键词**: 多智能体系统、过程级评测、拓扑合成瓶颈、指令衰减、放射性追踪  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/](https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/)  
 
 ## 一句话总结
 针对多智能体系统在协作过程中容易静默丢弃约束、扩散错误信念及跨任务泄露上下文的隐蔽缺陷，本文提出了包含900个真实任务的诊断基准 AgentCollabBench，通过四个解耦的行为级指标与控制注入，揭示了通信拓扑对多跳信息留存高达7%–40%的方差解释力及汇聚DAG特有的信息合成瓶颈。

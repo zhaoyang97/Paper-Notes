@@ -14,13 +14,17 @@ tags:
   - "字符级噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Data, Big Noise: Adversarial Training for Robust Parameter-Efficient Fine-Tuning
 
 **会议**: ACL 2026  
 **arXiv**: [2606.10610](https://arxiv.org/abs/2606.10610)  
 **代码**: https://github.com/shaham-lab/SDBN  
 **领域**: LLM效率 / 参数高效微调 / 对抗训练 / 鲁棒优化  
-**关键词**: PEFT, LoRA, 对抗训练, 鲁棒优化, 低资源, 字符级噪声
+**关键词**: PEFT, LoRA, 对抗训练, 鲁棒优化, 低资源, 字符级噪声  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/](https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/)  
 
 ## 一句话总结
 把对抗训练接进参数高效微调（PEFT），用一个统一的鲁棒优化框架 SDBN 在嵌入空间生成最坏扰动，并针对"破坏分词的字符噪声"和"生成式任务"各补一套离散不确定集，在小数据 + 噪声场景下显著提升 LoRA/Adapter/BitFit 的鲁棒性，且不增加任何可训练参数或显存。

@@ -13,13 +13,17 @@ tags:
   - "混合相似度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Category Discovery
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.06120](https://arxiv.org/abs/2504.06120)  
 **代码**: [https://visual-ai.github.io/hypcd/](https://visual-ai.github.io/hypcd/)  
 **领域**: 自监督学习  
-**关键词**: 广义类别发现、双曲空间、Poincaré球、层次结构、混合相似度
+**关键词**: 广义类别发现、双曲空间、Poincaré球、层次结构、混合相似度  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/](https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/)  
 
 ## 一句话总结
 提出HypCD框架，将广义类别发现（GCD）中的表示学习从欧氏/球面空间迁移到双曲空间（Poincaré球模型），利用双曲空间指数级体积增长天然适合编码层次结构的特性，通过距离-角度混合相似度学习和双曲分类器，在CUB上将SelEx从69.1%提升到71.8%，在ImageNet-100上从87.1%提升到88.3%。

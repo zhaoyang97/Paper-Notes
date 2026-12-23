@@ -13,13 +13,17 @@ tags:
   - "动态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Horizons in Action Chunking
 
 **会议**: ICML 2026  
 **arXiv**: [2511.19433](https://arxiv.org/abs/2511.19433)  
 **代码**: 待确认  
 **领域**: 机器人 / VLA / Action Chunking  
-**关键词**: VLA, 动作分块, 多尺度 horizon, 门控融合, 动态推理
+**关键词**: VLA, 动作分块, 多尺度 horizon, 门控融合, 动态推理  
+**网页版**: [https://papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/](https://papernotes.org/ICML2026/robotics/mixture_of_horizons_in_action_chunking/)  
 
 ## 一句话总结
 本文针对 VLA 模型中"动作块长度（horizon）选择"导致的"长视野规划 vs. 短视野精控"权衡问题，提出 Mixture of Horizons (MoH)：把同一条动作块拆成多个不同长度的子块，用共享的 action transformer 并行预测，再用 2k 参数的线性门控融合，配合负载均衡损失和"跨 horizon 共识"的动态推理，使 $\pi_{0.5}$ 在 LIBERO 上首次达到 99% 平均成功率，并把吞吐量提高到基线的 2.5 倍。

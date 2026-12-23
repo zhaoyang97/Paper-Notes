@@ -13,13 +13,17 @@ tags:
   - "解耦评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni IIE Bench: Benchmarking the Practical Capabilities of Image Editing Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Omni_IIE_Bench_Benchmarking_the_Practical_Capabilities_of_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/Young-2000/OmniIIEBench  
 **领域**: 图像生成 / 指令式图像编辑 / 评测基准  
-**关键词**: 图像编辑, 诊断基准, 语义尺度, 多轮编辑, 解耦评估
+**关键词**: 图像编辑, 诊断基准, 语义尺度, 多轮编辑, 解耦评估  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/](https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/)  
 
 ## 一句话总结
 Omni IIE Bench 是一个**专门诊断"指令式图像编辑模型在跨语义尺度任务上一致性"**的高质量人工标注基准：用"单轮一致性 + 最长 16 轮多轮协调"双轨设计、12 数据集来源、三阶段（自动生成→自动 mask→多遍人工严审）构建出 2856 张样本，并提出解耦评估框架（全局质量 + 前/背景区域保真 + 指令合规），首次量化出"几乎所有主流编辑模型从低语义尺度切到高语义尺度时性能显著下滑、多轮中因误差累积进一步崩塌"这一普遍失效模式。

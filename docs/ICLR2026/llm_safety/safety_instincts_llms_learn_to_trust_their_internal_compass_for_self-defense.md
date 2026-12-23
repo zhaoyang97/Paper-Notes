@@ -12,6 +12,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Instincts: LLMs Learn to Trust Their Internal Compass for Self-Defense
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待发布  
 **领域**: LLM安全 / 自对齐 / Jailbreak防御  
 **关键词**: LLM安全, 自对齐, 响应熵, Jailbreak防御, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/](https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/)  
 
 ## 一句话总结
 

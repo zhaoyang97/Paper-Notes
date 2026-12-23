@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELMUR: External Layer Memory with Update/Rewrite for Long-Horizon RL Problems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bm3rbtEMFj](https://openreview.net/forum?id=bm3rbtEMFj)  
 **代码**: https://elmur-paper.github.io/  
 **领域**: 强化学习 / 长程记忆 / 决策 Transformer  
-**关键词**: 外部记忆, 段级递归, LRU, 部分可观测, 模仿学习
+**关键词**: 外部记忆, 段级递归, LRU, 部分可观测, 模仿学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/](https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/)  
 
 ## 一句话总结
 ELMUR 给 Transformer 的**每一层**都挂上一块结构化外部记忆，通过双向 cross-attention 读写、再用 LRU 规则（替换 / 凸混合）维护有界但持久的记忆，把有效记忆horizon 拉到注意力窗口的 10 万倍，在百万步 T-Maze 上拿到 100% 成功率，并在稀疏奖励的视觉机器人操作上把强基线的成功率几乎翻倍。

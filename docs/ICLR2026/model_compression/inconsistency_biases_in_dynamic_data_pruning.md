@@ -13,6 +13,9 @@ tags:
   - "累积时序重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inconsistency Biases in Dynamic Data Pruning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/mrazhou/RePB](https://github.com/mrazhou/RePB)  
 **领域**: 高效训练 / 动态数据剪枝  
 **关键词**: 动态数据剪枝, 分数上下文漂移, 时序梯度偏差, 局部窗口剪枝, 累积时序重加权  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/](https://papernotes.org/ICLR2026/model_compression/inconsistency_biases_in_dynamic_data_pruning/)  
 
 ## 一句话总结
 本文指出动态数据剪枝长期被两类"不一致偏差"拖累——跨模型状态比较重要性分数的**分数上下文漂移**、以及逐 epoch 非均匀采样累积出的**时序梯度偏差**，并用 RePB 框架（局部窗口剪枝 + 均匀重采样 + 累积时序重加权）从结构上消除这两类偏差，在 16 数据集 / 17 模型 / 13 任务上以约 30% 剪枝率逼近甚至超过全量训练精度。

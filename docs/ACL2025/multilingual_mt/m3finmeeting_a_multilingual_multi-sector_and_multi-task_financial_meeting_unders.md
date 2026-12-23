@@ -13,13 +13,17 @@ tags:
   - "问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3FinMeeting: A Multilingual, Multi-Sector, and Multi-Task Financial Meeting Understanding Evaluation Dataset
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02510](https://arxiv.org/abs/2506.02510)  
 **代码**: [有](https://github.com/aliyun/qwen-dianjin)  
 **领域**: 多语言翻译  
-**关键词**: 金融会议, 多语言基准, 长上下文理解, 摘要, 问答
+**关键词**: 金融会议, 多语言基准, 长上下文理解, 摘要, 问答  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/](https://papernotes.org/ACL2025/multilingual_mt/m3finmeeting_a_multilingual_multi-sector_and_multi-task_financial_meeting_unders/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "注意力掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneHOI: Unifying Human-Object Interaction Generation and Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoe_OneHOI_Unifying_Human-Object_Interaction_Generation_and_Editing_CVPR_2026_paper.html)  
 **代码**: https://jiuntian.github.io/OneHOI/ (项目页/数据集)  
 **领域**: 扩散模型 / 可控图像生成与编辑  
-**关键词**: 人物交互, 扩散 Transformer, 可控生成, 图像编辑, 注意力掩码
+**关键词**: 人物交互, 扩散 Transformer, 可控生成, 图像编辑, 注意力掩码  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/](https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/)  
 
 ## 一句话总结
 OneHOI 用一个扩散 Transformer（R-DiT）把「人-物交互（HOI）图像生成」和「HOI 图像编辑」统一成同一个条件去噪过程，通过 HOI 编码器、动词中介的结构化注意力和 HOI 专用 RoPE 显式建模交互结构，在编辑、布局可控生成和首次提出的多 HOI 编辑任务上都拿到 SOTA。

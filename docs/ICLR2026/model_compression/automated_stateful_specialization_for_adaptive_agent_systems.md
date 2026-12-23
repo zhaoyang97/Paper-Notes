@@ -13,13 +13,17 @@ tags:
   - "元控制器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Stateful Specialization for Adaptive Agent Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UESTP6dR1K](https://openreview.net/forum?id=UESTP6dR1K)  
 **代码**: https://github.com/myanvoos/ASpec  
 **领域**: 多智能体系统 / 自动智能体设计 / 自进化智能体  
-**关键词**: 多智能体、自动设计、专家智能体、进化搜索、元控制器
+**关键词**: 多智能体、自动设计、专家智能体、进化搜索、元控制器  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/](https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/)  
 
 ## 一句话总结
 ASPEC 提出一套全自动的"有状态专家智能体团队"生命周期框架：先用进化搜索离线发现一批领域专家算子、再让它们在经验中反思培养出持久记忆，最后在线用一个轻量的 "retain-then-escalate"（先保留、再升级）元控制器决定每个查询是沿用现有团队还是重新搜索架构，从而在专家级科学基准 GPQA 上把 Gemini 2.0 Flash 从 56.3% 拉到 62.8%，同时训练+推理成本远低于同类自动框架。

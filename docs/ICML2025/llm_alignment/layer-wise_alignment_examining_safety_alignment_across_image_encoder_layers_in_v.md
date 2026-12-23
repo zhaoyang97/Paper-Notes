@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-wise Alignment: Examining Safety Alignment Across Image Encoder Layers in Vision Language Models
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2411.04291](https://arxiv.org/abs/2411.04291)  
 **代码**: 无  
 **领域**: LLM对齐/RLHF  
-**关键词**: VLM安全对齐, 图像编码器, 层级安全性, 早退出漏洞, RLHF
+**关键词**: VLM安全对齐, 图像编码器, 层级安全性, 早退出漏洞, RLHF  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/](https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/)  
 
 ## 一句话总结
 本文发现了 VLM 中图像编码器的"早退出"漏洞（ICET）——跳过图像编码器的部分层会大幅增加有害输出概率，提出 Layer-wise PPO (L-PPO) 修改 Clipped-PPO 算法在不同层级做多模态 RLHF，在 ASR 上降低高达 48%、毒性分数降低 33.64%。

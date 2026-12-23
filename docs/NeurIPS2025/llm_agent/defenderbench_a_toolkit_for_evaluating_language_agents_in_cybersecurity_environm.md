@@ -12,13 +12,17 @@ tags:
   - "网络入侵模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00739](https://arxiv.org/abs/2506.00739)  
 **代码**: [https://github.com/microsoft/DefenderBench](https://github.com/microsoft/DefenderBench)  
 **领域**: LLM Agent  
-**关键词**: 网络安全, LLM Agent, 评测基准, 漏洞检测, 网络入侵模拟
+**关键词**: 网络安全, LLM Agent, 评测基准, 漏洞检测, 网络入侵模拟  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/](https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/)  
 
 ## 一句话总结
 提出 DefenderBench，一个开源模块化工具包，用于在攻防和知识理解三类网络安全任务上系统评估 LLM Agent 的能力，覆盖网络入侵模拟、恶意内容检测、代码漏洞检测/修复、CTI 知识问答五大场景，基准测试显示 Claude-3.7-sonnet 综合最强（81.65 分）。

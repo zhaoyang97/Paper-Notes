@@ -13,13 +13,17 @@ tags:
   - "2D-3D知识迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEAL: Generalizable 3D Affordance Learning with Cross-Modal Consistency
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.09511](https://arxiv.org/abs/2412.09511)  
 **代码**: [https://github.com/DylanOrange/geal](https://github.com/DylanOrange/geal)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D功能可供性, 跨模态对齐, 高斯溅射, 鲁棒性基准, 2D-3D知识迁移
+**关键词**: 3D功能可供性, 跨模态对齐, 高斯溅射, 鲁棒性基准, 2D-3D知识迁移  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/](https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/)  
 
 ## 一句话总结
 GEAL 提出双分支架构，用 3D 高斯溅射将点云渲染为逼真 2D 图像从而利用预训练 2D 基础模型的泛化能力，通过粒度自适应融合和 2D-3D 一致性对齐实现跨模态知识迁移，在标准和腐败数据基准上全面超越现有 3D 功能可供性方法。

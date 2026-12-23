@@ -15,6 +15,9 @@ tags:
   - "文档嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When People are Floods: Analyzing Dehumanizing Metaphors in Immigration Discourse with Large Language Models
 
 **会议**: ACL 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [github.com/juliamendelsohn/when_people_are_floods](https://github.com/juliamendelsohn/when_people_are_floods)  
 **领域**: LLM/NLP  
 **关键词**: 隐喻检测, 去人化语言, 移民话语, 政治意识形态, 社交媒体分析, LLM, 文档嵌入  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/](https://papernotes.org/ACL2025/llm_nlp/dehumanizing_metaphors_immigration/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScAle: Attention Head Scaling as a Minimal Adapter for Spatial Reasoning in Vision–Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29579](https://arxiv.org/abs/2606.29579)  
 **代码**: [https://github.com/rchowdhubnor/ScAle.git](https://github.com/rchowdhubnor/ScAle.git)  
 **领域**: 多模态VLM / LLM效率  
-**关键词**: 空间推理, 参数高效微调, 激活缩放, 注意力头, VLM
+**关键词**: 空间推理, 参数高效微调, 激活缩放, 注意力头, VLM  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/](https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/)  
 
 ## 一句话总结
 ScAle提出一种极轻量的VLM空间推理适配方法：在完全冻结的backbone中，为每层每个注意力头和MLP输出学习一个bounded scalar（通过tanh约束在(1-s_max, 1+s_max)范围内），仅对last token的激活值做乘法缩放，以约1K可训练参数在SpatialEval上实现最高134.1%的相对精度提升，参数效率比LoRA高2500倍以上。

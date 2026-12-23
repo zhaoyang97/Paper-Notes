@@ -14,6 +14,9 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IncVGGT: Incremental VGGT for Memory-Bounded Long-Range 3D Reconstruction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: VGGT, 流式 3D 重建, KV Cache 剪枝, 图像配准与拼接, 显存受限, 边缘部署  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/](https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/)  
 
 ## 一句话总结
 IncVGGT 在**完全免训练**的前提下，用「输入端配准合成 + 历史端 Top-k 缓存剪枝」两个正交模块改造 VGGT/StreamVGGT，把注意力的二次增长压成近乎常数级，从而在 80GB GPU 上处理 1 万帧仍不爆显存，相比 StreamVGGT 在 500 帧上算子数减少 58.5×、显存降 9×、能耗降 25.7×、推理快 4.9×，且精度基本持平。

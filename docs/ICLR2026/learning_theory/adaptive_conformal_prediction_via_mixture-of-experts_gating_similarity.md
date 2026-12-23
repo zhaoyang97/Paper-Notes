@@ -13,13 +13,17 @@ tags:
   - "潜在域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Conformal Prediction via Mixture-of-Experts Gating Similarity
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vCmnu4q8C3](https://openreview.net/forum?id=vCmnu4q8C3)  
 **代码**: 待确认  
 **领域**: 学习理论 / 不确定性估计  
-**关键词**: 保形预测, Mixture-of-Experts, 不确定性估计, 加权校准, 潜在域自适应
+**关键词**: 保形预测, Mixture-of-Experts, 不确定性估计, 加权校准, 潜在域自适应  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/](https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/)  
 
 ## 一句话总结
 这篇论文提出 MoE-CP，把 Mixture-of-Experts 的 gating 概率当作软域归属，用 gating 相似度给校准残差加权，从而在保持保形预测边际覆盖保证的同时，让预测区间随潜在子群体的噪声与残差分布自适应变宽或变窄。

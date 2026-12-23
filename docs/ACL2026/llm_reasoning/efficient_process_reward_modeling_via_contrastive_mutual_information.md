@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Process Reward Modeling via Contrastive Mutual Information
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10660](https://arxiv.org/abs/2604.10660)  
 **代码**: [GitHub](https://github.com/nakyungLee20/CPMI)  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, 步级监督, 互信息, 对比学习, 数学推理
+**关键词**: 过程奖励模型, 步级监督, 互信息, 对比学习, 数学推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/](https://papernotes.org/ACL2026/llm_reasoning/efficient_process_reward_modeling_via_contrastive_mutual_information/)  
 
 ## 一句话总结
 提出 CPMI（Contrastive Pointwise Mutual Information），一种高效的自动步级奖励标注方法，通过对比推理步骤对正确答案和错误答案的条件概率变化量来估计步级贡献，比 Monte Carlo 估计减少 84% 构建时间和 98% token 生成量，同时在过程级评估和数学推理基准上取得更高准确率。

@@ -13,6 +13,9 @@ tags:
   - "缺失响应插补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whom to Query for What: Adaptive Group Elicitation via Multi-Turn LLM Interactions
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZDCSlab/Group-Adaptive-Elicitation  
 **领域**: 图学习 / LLM 交互式群体建模  
 **关键词**: 自适应询问, 群体偏好, 异构图神经网络, 信息增益, 缺失响应插补  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/](https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/)  
 
 ## 一句话总结
 这篇论文把多轮问卷式 elicitation 从“问什么问题”扩展到“问谁、问什么”的联合决策，用 LLM 估计问题的信息增益、用异构 GNN 在群体关系图上传播和插补缺失回答，从而在有限受访者预算下更快恢复群体偏好。

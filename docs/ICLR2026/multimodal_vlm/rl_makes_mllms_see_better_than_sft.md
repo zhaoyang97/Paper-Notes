@@ -13,13 +13,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Makes MLLMs See Better Than SFT
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3gM6HwHvnc](https://openreview.net/forum?id=3gM6HwHvnc)  
 **代码**: https://github.com/junha1125/PIVOT  
 **领域**: 多模态VLM  
-**关键词**: MLLM、DPO、SFT、视觉编码器、偏好对齐
+**关键词**: MLLM、DPO、SFT、视觉编码器、偏好对齐  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/](https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/)  
 
 ## 一句话总结
 这篇论文系统对比了 SFT 与 RL（以 DPO 为代表）对多模态大模型（MLLM）及其视觉编码器的不同影响，发现 DPO 不仅在视觉密集的 VQA 任务上更强，还能把视觉编码器重塑得更细粒度、更具定位能力，并据此提出一个极低成本的视觉编码器进化配方 PIVOT。

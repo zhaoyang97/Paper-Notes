@@ -15,6 +15,9 @@ tags:
   - "幻觉抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mix-ECom: Towards Mixed-Type E-Commerce Dialogues with Complex Domain Rules
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 数据集承诺公开（待确认链接）  
 **领域**: LLM Agent / 电商客服对话 / Benchmark  
 **关键词**: 电商 Agent, 混合类型对话, 复杂领域规则, ReAct, Plan-and-Solve, 工具调用, 幻觉抑制  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/](https://papernotes.org/ICLR2026/llm_agent/mix-ecom_towards_mixed-type_e-commerce_dialogues_with_complex_domain_rules/)  
 
 ## 一句话总结
 本文构建了首个"一段对话里混合四种对话类型 + 82 条真实电商领域规则"的客服 Benchmark **Mix-ECom**，并提出在 ReAct / Plan-and-Solve 前面挂一个**动态规则筛选模块**来抑制复杂规则带来的幻觉，揭示出当前最强的多模态 LLM Agent 在真实电商客服上的总分仍只有 62%。

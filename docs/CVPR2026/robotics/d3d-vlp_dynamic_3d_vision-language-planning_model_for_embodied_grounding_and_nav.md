@@ -13,6 +13,9 @@ tags:
   - "碎片化监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D3D-VLP: Dynamic 3D Vision-Language-Planning Model for Embodied Grounding and Navigation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/MrZihan/D3D-VLP (有)  
 **领域**: 具身智能 / 3D视觉 / 视觉语言导航  
 **关键词**: 具身导航, 3D视觉语言模型, 3D Chain-of-Thought, 动态重规划, 碎片化监督  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/](https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/)  
 
 ## 一句话总结
 D3D-VLP 把"规划—3D 定位—导航"三件事重写成一个 3D-VLM 内部的统一自回归链式思考（3D CoT），并配一个 CoT 记忆反馈回路实现动态重规划；再用「碎片化监督」策略让大量只标了一部分（比如只标导航动作）的 1000 万样本也能联合训练，在 R2R-CE、REVERIE-CE、HM3D-OVON、SG3D 等多个具身导航/定位基准上刷到新 SOTA。

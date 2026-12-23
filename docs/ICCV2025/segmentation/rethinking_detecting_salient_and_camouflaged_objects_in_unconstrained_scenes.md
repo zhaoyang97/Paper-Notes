@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Detecting Salient and Camouflaged Objects in Unconstrained Scenes
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.10943](https://arxiv.org/abs/2412.10943)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: 图像分割  
-**关键词**: 显著性检测, 伪装目标检测, 无约束场景, 属性关系建模, SAM
+**关键词**: 显著性检测, 伪装目标检测, 无约束场景, 属性关系建模, SAM  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/](https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/)  
 
 ## 一句话总结
 构建首个无约束显著性和伪装目标检测数据集USC12K（覆盖四种场景类型），提出基于SAM的USCNet网络，通过属性关系建模（ARM）模块显式建模显著和伪装目标的关系，并设计新指标CSCS衡量混淆程度，在所有场景中达到SOTA。

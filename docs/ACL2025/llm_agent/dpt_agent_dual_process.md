@@ -13,6 +13,9 @@ tags:
   - "有限状态机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Dual Process Theory in Language Agent Framework for Real-time Simultaneous Human-AI Collaboration
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sjtu-marl/DPT-Agent](https://github.com/sjtu-marl/DPT-Agent)  
 **领域**: LLM Agent  
 **关键词**: 双过程理论, 实时协作, 人机协同, 心智理论, 有限状态机  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/](https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/)  
 
 ## 一句话总结
 提出 DPT-Agent，首个将双过程理论（Dual Process Theory）系统化地融入语言智能体框架的方法——用有限状态机(FSM)+code-as-policy 作为快速直觉的 System 1，用心智理论(ToM)+异步反思的 LLM 作为慢速深思的 System 2，首次实现了自主的实时同步人机协作（在 Overcooked 困难版中）。

@@ -13,13 +13,17 @@ tags:
   - "CLIP 蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReAlign: Generalizable Image Forgery Detection via Reasoning-Aligned Representation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.16080](https://arxiv.org/abs/2605.16080)  
 **代码**: 无  
 **领域**: AIGI 检测 / 图像取证  
-**关键词**: AIGI 伪造检测、推理文本表示、GRPO、对比对齐、CLIP 蒸馏
+**关键词**: AIGI 伪造检测、推理文本表示、GRPO、对比对齐、CLIP 蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/](https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/)  
 
 ## 一句话总结
 ReAlign 先用 GRPO 训出一个会"讲理由"的多模态大模型 AIGI-R1，再把它生成的推理文本作为"桥梁"，通过对比学习把推理文本空间蒸馏进一个轻量 CLIP 检测器，让小模型同时继承大模型的跨域泛化和语义错误敏感性，推理时只用图像编码器即可，在 AIGCDetectBenchmark / AIGI-Holmes / 自建 UltraSynth-10k 上都拿到 SOTA（mAcc 96.14% / 99.44% / 97.09%）。

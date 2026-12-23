@@ -14,6 +14,9 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETCH: Generalizing Body Fitting to Clothed Humans via Equivariant Tightness
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://boqian-li.github.io/ETCH](https://boqian-li.github.io/ETCH)  
 **领域**: 人体理解  
 **关键词**: Body Fitting, Clothed Humans, SE(3) Equivariance, Tightness Vector, SMPL, Point Cloud  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/](https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/)  
 
 ## 一句话总结
 提出ETCH框架，通过建模从衣物表面到体表的SE(3)等变紧密度向量(tightness vector)，将穿衣人体的body fitting简化为tightness-aware的稀疏marker拟合任务，在CAPE和4D-Dress数据集上相比SOTA方法（含tightness-agnostic和tightness-aware方法）在宽松衣物上提升16.7%~69.5%的关节误差，形状精度平均提升49.9%。

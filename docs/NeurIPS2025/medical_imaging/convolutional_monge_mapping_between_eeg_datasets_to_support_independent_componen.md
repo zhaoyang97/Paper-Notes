@@ -13,13 +13,17 @@ tags:
   - "独立成分分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convolutional Monge Mapping between EEG Datasets to Support Independent Component Labeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01721](https://arxiv.org/abs/2509.01721)  
 **代码**: [https://github.com/cniel-ud/ICWaves](https://github.com/cniel-ud/ICWaves)  
 **领域**: EEG信号处理 / 域适应  
-**关键词**: EEG, 域适应, 最优传输, Convolutional Monge Mapping, 独立成分分类
+**关键词**: EEG, 域适应, 最优传输, Convolutional Monge Mapping, 独立成分分类  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/](https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/)  
 
 ## 一句话总结
 本文扩展 CMMN（Convolutional Monge Mapping Normalization）方法，提出通道平均 PSD + $\ell_1$ 归一化质心和 subject-to-subject 匹配两种策略，生成单一时域滤波器实现不同通道数的 EEG 数据集间域适应，在独立成分（IC）脑/非脑分类中 F1 从 0.77 提升至 0.84，超越 ICLabel（0.88→0.91）。

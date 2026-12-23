@@ -13,6 +13,9 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Reliability: A New Evaluation Metric for Conditional Generation
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://ggc29.github.io/CReL/ (有)  
 **领域**: 图像生成  
 **关键词**: 可靠性评估, 保形预测, 条件生成, 最坏情况分析, 不确定性量化  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/](https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/)  
 
 ## 一句话总结
 提出基于保形预测（Conformal Prediction）的可靠性评分 CReL，通过在隐空间构建凸预测集并优化最坏情况下的指标表现，实现对条件生成模型的不确定性感知评估，在图文互生任务上揭示了传统单输出指标无法捕捉的模型可靠性差异。

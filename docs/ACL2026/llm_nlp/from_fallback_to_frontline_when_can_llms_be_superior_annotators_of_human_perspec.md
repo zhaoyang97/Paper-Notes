@@ -13,13 +13,17 @@ tags:
   - "反直觉发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fallback to Frontline: When Can LLMs be Superior Annotators of Human Perspectives?
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17968](https://arxiv.org/abs/2604.17968)  
 **代码**: https://github.com/shasanamin/llm-perspective-taking  
 **领域**: LLM 数据标注 / Perspective-Taking / 主观判断 / 偏差-方差分析  
-**关键词**: Perspective-Taking, LLM as Annotator, Bias-Variance Decomposition, 主观标注, 反直觉发现
+**关键词**: Perspective-Taking, LLM as Annotator, Bias-Variance Decomposition, 主观标注, 反直觉发现  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/](https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/)  
 
 ## 一句话总结
 本文把"perspective-taking (PT)"这个长期被视为人类专属的主观标注任务重新形式化为「对潜在群体均值 $f^*(x,g)$ 的统计估计问题」，用偏差-方差-相关性三项分解证明 LLM 在低预算 / 群体宽泛 / out-group 场景下不只是廉价替代品，而是**比 in-group 人类标注者更优**的估计器，并发现"打开 reasoning 反而变差"的 reasoning paradox。

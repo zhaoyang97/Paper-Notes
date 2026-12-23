@@ -15,6 +15,9 @@ tags:
   - "隐私审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 隐私安全 / 差分隐私 / 成员推断攻击  
 **关键词**: 差分隐私, DP 微调, 成员推断攻击 (RMIA), 数据提取, 分布偏移, LoRA, 隐私审计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/](https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/)  
 
 ## 一句话总结
 作者系统性地拷问了一个被默认正确的信条——「给 LLM 微调上差分隐私 (DP) 就安全了」，发现实证隐私风险其实由**适配数据与预训练数据的分布距离**主导：越接近预训练分布、风险越高（哪怕没有直接重叠），而 LoRA 在同等理论 $\varepsilon$ 下对 OOD 数据给出最强的经验保护。

@@ -13,13 +13,17 @@ tags:
   - "LLM agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.14926](https://arxiv.org/abs/2602.14926)  
 **代码**: [GitHub](https://github.com/CLMFAP/MAC-AMP_v1/)  
 **领域**: LLM Agent  
-**关键词**: 抗菌肽设计, 多智能体协作, 闭环强化学习, 多目标优化, LLM agent
+**关键词**: 抗菌肽设计, 多智能体协作, 闭环强化学习, 多目标优化, LLM agent  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/](https://papernotes.org/ICLR2026/llm_agent/mac-amp_a_closed-loop_multi-agent_collaboration_system_for_multi-objective_antim/)  
 
 ## 一句话总结
 

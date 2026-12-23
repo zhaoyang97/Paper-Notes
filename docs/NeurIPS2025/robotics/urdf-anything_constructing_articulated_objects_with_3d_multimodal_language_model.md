@@ -13,13 +13,17 @@ tags:
   - "机器人仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URDF-Anything: Constructing Articulated Objects with 3D Multimodal Language Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00940](https://arxiv.org/abs/2511.00940)  
 **代码**: [项目主页](https://lzvsdy.github.io/URDF-Anything/)  
 **领域**: 机器人  
-**关键词**: 关节物体重建, URDF, 3D多模态大语言模型, 数字孪生, 机器人仿真
+**关键词**: 关节物体重建, URDF, 3D多模态大语言模型, 数字孪生, 机器人仿真  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/](https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/)  
 
 ## 一句话总结
 提出URDF-Anything，首个基于3D多模态大语言模型（MLLM）的端到端关节物体重建框架，通过[SEG] token机制实现几何分割与运动学参数的联合预测，在分割精度（mIoU提升17%）、参数误差（降低29%）和物理可执行性（超越基线50%）上均达到SOTA。

@@ -13,13 +13,17 @@ tags:
   - "尺度一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Box Supervision: Bias-Free Weakly Supervised Medical Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Rethinking_Box_Supervision_Bias-Free_Weakly_Supervised_Medical_Segmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 语义分割 / 弱监督学习 / 医学图像  
-**关键词**: 弱监督分割、边界框监督、医学图像、可微变换、尺度一致性
+**关键词**: 弱监督分割、边界框监督、医学图像、可微变换、尺度一致性  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/](https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/)  
 
 ## 一句话总结
 针对边界框弱监督医学分割中"框形偏置导致预测趋于矩形"的痛点，作者提出 WeakMed 框架，用一个可微的 Mask-to-Box（M2B）变换把预测掩码投影到与框对齐的表示上做监督以消除框形偏置，再用一个 Scale Consistency（SC）尺度一致性损失补偿 M2B 丢掉的细粒度信息，两个组件均只在训练时启用、不改网络结构、零推理开销，在 9 任务/9 数据集/6 模态上稳超已有弱监督方法并逼近全监督。

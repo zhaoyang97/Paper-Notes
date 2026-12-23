@@ -13,13 +13,17 @@ tags:
   - "泛化能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Neural Combinatorial Optimization for Vehicle Routing Problems with Different Constraint Tightness Degrees
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24627](https://arxiv.org/abs/2505.24627)  
 **代码**: [GitHub](https://github.com/CIAM-Group/Rethinking_Constraint_Tightness)  
 **领域**: 优化  
-**关键词**: 神经组合优化, 车辆路径问题, 约束紧度, 多专家模块, 泛化能力
+**关键词**: 神经组合优化, 车辆路径问题, 约束紧度, 多专家模块, 泛化能力  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/](https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/)  
 
 ## 一句话总结
 

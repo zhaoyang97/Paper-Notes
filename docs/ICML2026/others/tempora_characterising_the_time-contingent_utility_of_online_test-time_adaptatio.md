@@ -12,13 +12,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEMPORA: Characterising the Time-Contingent Utility of Online Test-Time Adaptation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.06136](https://arxiv.org/abs/2602.06136)  
 **代码**: https://github.com/sudotensor/tempora (有)  
 **领域**: 自监督 / 测试时自适应 / 评测框架  
-**关键词**: TTA、时延约束、排名不稳定、效用分解、边缘部署
+**关键词**: TTA、时延约束、排名不稳定、效用分解、边缘部署  
+**网页版**: [https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/](https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/)  
 
 ## 一句话总结
 TEMPORA 把 TTA 评测从「无时延上限的离线精度」改写为「时延受限下的可服务效用」，用离散 / 连续 / 摊销三类时间约束 + 可分解的效用指标，在 ImageNet-C × ResNet-50 上跑 750+ 次实验证明：离线榜首方法在 87.9% 的时延场景下输掉冠军，且越接近真实部署越不预测。

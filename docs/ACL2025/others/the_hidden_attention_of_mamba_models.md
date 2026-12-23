@@ -12,13 +12,17 @@ tags:
   - "选择性SSM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hidden Attention of Mamba Models
 
 **会议**: ACL 2025  
 **arXiv**: [2403.01590](https://arxiv.org/abs/2403.01590)  
 **代码**: [https://github.com/AmeenAli/HiddenMambaAttn](https://github.com/AmeenAli/HiddenMambaAttn)  
 **领域**: 其他  
-**关键词**: Mamba模型, 状态空间模型, 隐式注意力, 可解释性, 选择性SSM
+**关键词**: Mamba模型, 状态空间模型, 隐式注意力, 可解释性, 选择性SSM  
+**网页版**: [https://papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/](https://papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "认知科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.09250](https://arxiv.org/abs/2603.09250)  
 **代码**: 见论文 Reproducibility Statement  
 **领域**: 个性化 / 信息检索  
-**关键词**: LLM 个性化, 记忆检索, 双过程理论, 自适应检索, 认知科学
+**关键词**: LLM 个性化, 记忆检索, 双过程理论, 自适应检索, 认知科学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/](https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/)  
 
 ## 一句话总结
 

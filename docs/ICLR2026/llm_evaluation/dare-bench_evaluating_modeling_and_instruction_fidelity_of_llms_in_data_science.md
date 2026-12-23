@@ -13,13 +13,17 @@ tags:
   - "LLM agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.24288](https://arxiv.org/abs/2602.24288)  
 **代码**: [https://github.com/Snowflake-Labs/dare-bench](https://github.com/Snowflake-Labs/dare-bench)  
 **领域**: LLM评测  
-**关键词**: data science benchmark, instruction following, ML modeling, RLVR, LLM agent
+**关键词**: data science benchmark, instruction following, ML modeling, RLVR, LLM agent  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/](https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/)  
 
 ## 一句话总结
 DARE-bench 是一个面向数据科学任务的大规模可验证基准，包含 6300 个 Kaggle 衍生任务，支持 ML 建模和指令遵循两类评估，提供训练集支持 SFT 和 RL——SFT 将 Qwen3-32B 提升 1.83×，RL 将 Qwen3-4B 提升 8× 以上。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sruA4AZmZI](https://openreview.net/forum?id=sruA4AZmZI)  
 **代码**: https://github.com/RUCAIBox/DEPO  
 **领域**: 强化学习 / RLVR / LLM推理  
-**关键词**: RLVR, 数据效率, 数据选择, 可探索性, GRPO
+**关键词**: RLVR, 数据效率, 数据选择, 可探索性, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/](https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/)  
 
 ## 一句话总结
 DEPO 把"离线选数据"和"在线选 rollout"两件事第一次合到一个 RLVR 流程里：离线用 PageRank 加权 DPP + 难度感知正态采样挑出多样、有影响力、难度适中的子集，在线用样本级可探索性指标跳过低潜力样本的 rollout 并回放欠探索样本，结果只用 20% 数据、40% rollout 就能在 AIME24/25 上达到全量 GRPO 的水平，训练提速约 1.6–1.85 倍。

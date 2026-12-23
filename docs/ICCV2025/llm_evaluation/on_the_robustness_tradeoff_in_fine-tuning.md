@@ -13,6 +13,9 @@ tags:
   - "OOD鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness Tradeoff in Fine-Tuning
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/kyangl/robustness-finetuning](https://github.com/kyangl/robustness-finetuning)  
 **领域**: LLM评测  
 **关键词**: 微调鲁棒性, 对抗鲁棒性, 参数高效微调, Pareto前沿, OOD鲁棒性  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/](https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/)  
 
 ## 一句话总结
 首次系统研究微调过程中对抗鲁棒性与准确率的权衡关系，在231个模型、7种微调策略和6个数据集上揭示：(1)微调初期鲁棒性先升后降；(2)不同PEFT策略和任务复杂度导致不同的Pareto前沿；(3)OOD鲁棒性不存在类似权衡而是紧跟准确率变化。

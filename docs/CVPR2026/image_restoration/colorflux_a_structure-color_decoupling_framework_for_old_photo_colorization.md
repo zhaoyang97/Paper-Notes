@@ -13,6 +13,9 @@ tags:
   - "视觉语义提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorFLUX: A Structure-Color Decoupling Framework for Old Photo Colorization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 图像恢复 / 扩散模型  
 **关键词**: 老照片上色, 结构-色彩解耦, FLUX扩散, 渐进式DPO, 视觉语义提示  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/](https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/)  
 
 ## 一句话总结
 ColorFLUX 把"保结构"和"补颜色"拆成相互冻结的两段训练，让生成扩散模型 FLUX 在不被结构任务干扰的前提下学到准确语义着色，再用一套由粗到细的渐进式 DPO 后训练修正老照片特有的褪色，在合成与真实老照片上都超过了现有开源/闭源商业上色模型。

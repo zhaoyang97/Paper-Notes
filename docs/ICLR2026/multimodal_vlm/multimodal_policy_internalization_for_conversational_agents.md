@@ -14,6 +14,9 @@ tags:
   - "Tool-Use Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Policy Internalization for Conversational Agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（论文承诺开源数据集、训练配方与评测）  
 **领域**: 多模态大模型 / 策略内化 / 对话智能体  
 **关键词**: Multimodal Policy Internalization, TriMPI, PolicyRollout, VM-CPT, GRPO/DAPO, Tool-Use Agent  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/)  
 
 ## 一句话总结
 提出"多模态策略内化（MPI）"新任务——把冗长复杂的多模态策略（决策规则、工具调用规则、甚至演示图）从 in-context prompt 写进模型参数里，并用三阶段训练框架 **TriMPI**（视觉掩码续训 + CoT-SFT + 带 PolicyRollout 的 RL）让模型在推理时不带策略也能高度合规，相对 CoT-SFT 基线绝对提升最高达 70.7%。

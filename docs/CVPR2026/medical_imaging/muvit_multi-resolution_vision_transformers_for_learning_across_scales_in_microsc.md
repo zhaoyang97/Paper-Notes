@@ -13,13 +13,17 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuViT: Multi-Resolution Vision Transformers for Learning Across Scales in Microscopy
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.24222](https://arxiv.org/abs/2602.24222)  
 **代码**: [github.com/weigertlab/muvit](https://github.com/weigertlab/muvit)  
 **领域**: 医学图像  
-**关键词**: 多分辨率、Vision Transformer、RoPE、显微镜图像、语义分割
+**关键词**: 多分辨率、Vision Transformer、RoPE、显微镜图像、语义分割  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/](https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/)  
 
 ## 一句话总结
 

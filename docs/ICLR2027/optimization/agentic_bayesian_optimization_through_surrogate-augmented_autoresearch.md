@@ -13,13 +13,17 @@ tags:
   - "自然语言先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Bayesian Optimization through Surrogate-Augmented Autoresearch
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.00316](https://arxiv.org/abs/2608.00316)  
 **OpenReview**: [https://openreview.net/forum?id=ZIF61XReMF](https://openreview.net/forum?id=ZIF61XReMF)  
 **领域**: 优化/理论  
-**关键词**: 贝叶斯优化, 智能体优化, 代理模型增强, 自动化研究, 自然语言先验
+**关键词**: 贝叶斯优化, 智能体优化, 代理模型增强, 自动化研究, 自然语言先验  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/](https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/)  
 
 ## 一句话总结
 本文提出智能体贝叶斯优化（Agentic BO）范式并实现 Sara + lenz 系统，由大语言模型智能体主导搜索策略与动态重构、由模块化 BoTorch 后端提供校准后的概率代理模型与不确定性估计，在无先验合成任务上保持与 Ax 相当的可靠性、在自然语言先验任务上显著超越 Ax 与 LLAMBO，并支持中途无损重构目标与约束。

@@ -13,6 +13,9 @@ tags:
   - "LLM 优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGZO: Activation-Guided Zeroth-Order Optimization for LLM Fine-Tuning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM效率 / 零阶优化  
 **关键词**: 零阶微调, 激活子空间, 低秩扰动, 内存高效训练, LLM 优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/](https://papernotes.org/ICML2026/llm_evaluation/agzo_activation-guided_zeroth-order_optimization_for_llm_fine-tuning/)  
 
 ## 一句话总结
 AGZO 发现线性层梯度行空间受前向激活子空间约束，并据此在零阶微调中只沿激活引导的低秩方向扰动参数，从而在几乎保持 MeZO 级别显存占用的同时提升梯度对齐和下游任务性能。

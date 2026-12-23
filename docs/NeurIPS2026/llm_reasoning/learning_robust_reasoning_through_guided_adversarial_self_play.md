@@ -13,6 +13,9 @@ tags:
   - "错误诊断与恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Robust Reasoning through Guided Adversarial Self-Play
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=BiyhNYlJ62](https://openreview.net/forum?id=BiyhNYlJ62)  
 **论文**: [https://arxiv.org/abs/2602.00173](https://arxiv.org/abs/2602.00173)  
 **领域**: Reasoning  
-**关键词**: 鲁棒推理, 对抗自博弈, 可验证奖励强化学习, 分布内修复引导, 错误诊断与恢复
+**关键词**: 鲁棒推理, 对抗自博弈, 可验证奖励强化学习, 分布内修复引导, 错误诊断与恢复  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/](https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/)  
 
 ## 一句话总结
 提出 GASP（引导式对抗自博弈）框架，通过单模型扮演污染者与推理智能体进行对抗博弈，结合基于自身分布内修复片段的轻量模仿引导，仅凭最终结果可验证奖励即可让模型学会诊断错误并自适应修复，显著提升推理鲁棒性并抑制表征漂移。

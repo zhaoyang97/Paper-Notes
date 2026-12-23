@@ -13,13 +13,17 @@ tags:
   - "知识增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinMMR: Make Financial Numerical Reasoning More Multimodal, Comprehensive, and Challenging
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.04625](https://arxiv.org/abs/2508.04625)  
 **代码**: 无（提供在线评测平台）  
 **领域**: 多模态视觉语言模型  
-**关键词**: 金融数值推理, 多模态基准, 大语言模型评估, 思维链推理, 知识增强
+**关键词**: 金融数值推理, 多模态基准, 大语言模型评估, 思维链推理, 知识增强  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/](https://papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/)  
 
 ## 一句话总结
 

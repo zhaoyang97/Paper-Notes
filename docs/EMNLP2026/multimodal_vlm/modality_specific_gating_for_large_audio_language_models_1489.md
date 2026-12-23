@@ -13,12 +13,16 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality-Specific Gating for Large Audio-Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1489/)  
 **领域**: 多模态 VLM  
 **关键词**: 大音频语言模型, 模态特异性门控, 模态偏置, 跨模态冲突, 鲁棒性  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/](https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/)  
 
 ## 一句话总结
 针对大音频语言模型在自回归解码中过度偏向文本提示、忽视声学证据的问题，本文提出轻量级模态特异性门控机制（MSG），在自注意力前通过查询条件为音频键添加可学习动态偏置，以极小参数代价大幅提升模型在对抗性或无关文本提示下的声学着地鲁棒性。

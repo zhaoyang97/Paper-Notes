@@ -13,13 +13,17 @@ tags:
   - "像差校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lens Component Deletion based on Differentiable Ray Tracing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Lens_Component_Deletion_based_on_Differentiable_Ray_Tracing_CVPR_2026_paper.html)  
 **代码**: https://github.com/WenguanZhang/HappyLens（项目页）  
 **领域**: 物理/科学计算  
-**关键词**: 镜片删除, 可微光线追踪, 衍射 PSF, 联合优化, 像差校正
+**关键词**: 镜片删除, 可微光线追踪, 衍射 PSF, 联合优化, 像差校正  
+**网页版**: [https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/](https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/)  
 
 ## 一句话总结
 针对微型光学镜头的小型化/降本需求，提出一条"自动删片"流水线：用一个贡献度指标自动挑出系统中最不重要的镜片，用一个删除损失把它逐渐压薄压平直至安全删除，再配合基于 Rayleigh-Sommerfeld 衍射理论的可微 PSF 估计，把简化后镜头与后处理复原网络联合优化，在删掉一片镜片后仍能保持与原系统相当的成像质量。

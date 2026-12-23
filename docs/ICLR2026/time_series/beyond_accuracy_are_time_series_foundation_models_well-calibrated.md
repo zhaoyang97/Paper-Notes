@@ -14,6 +14,9 @@ tags:
   - "预测头"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration](https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration)  
 **领域**: 时间序列基础模型 / 不确定性校准  
 **关键词**: 时间序列基础模型, 概率校准, PCE, 过自信, 自回归预测, 预测头  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/](https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/)  
 
 ## 一句话总结
 作者用一套专门衡量"校准而非锐度"的指标系统评测了 5 个时间序列基础模型（TSFM）与 2 个传统基线，发现 TSFM 不仅点预测更准，概率校准也始终优于基线，且不像图像/文本基础模型那样系统性过自信。

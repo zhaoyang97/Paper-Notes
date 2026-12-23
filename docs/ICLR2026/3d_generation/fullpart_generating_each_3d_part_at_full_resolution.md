@@ -13,6 +13,9 @@ tags:
   - "3D数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FullPart: Generating each 3D Part at Full Resolution
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://fullpart3d.github.io)  
 **代码**: https://github.com/ (见 https://fullpart3d.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 部件级3D生成, 体素表示, 布局生成, 扩散模型, 3D数据集
+**关键词**: 部件级3D生成, 体素表示, 布局生成, 扩散模型, 3D数据集  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/](https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/)  
 
 ## 一句话总结
 FullPart 把"先用隐式 vecset 扩散生成包围盒布局、再让每个部件在自己独立的全分辨率体素网格里生成细节"这两套范式拼到一起，配合中心-角点编码解决不同尺寸部件拼接时的尺度错位，并发布了迄今最大的人工标注 3D 部件数据集 PartVerse-XL（40K 物体 / 320K 部件），在部件级 3D 生成上取得 SOTA。

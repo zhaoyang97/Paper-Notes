@@ -13,13 +13,17 @@ tags:
   - "多模态脑 MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8dLexnao2h](https://openreview.net/forum?id=8dLexnao2h)  
 **代码**: 待确认  
 **领域**: 医学图像 / 图像配准 / 分布式系统  
-**关键词**: 图像配准, 巨体素, 融合 CUDA 核, 张量分片, 多模态脑 MRI
+**关键词**: 图像配准, 巨体素, 融合 CUDA 核, 张量分片, 多模态脑 MRI  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/](https://papernotes.org/ICLR2026/medical_imaging/a_scalable_distributed_framework_for_multimodal_gigavoxel_image_registration/)  
 
 ## 一句话总结
 本文提出 FFDP——一套 IO 感知的非 GEMM 融合 CUDA 核加上支持卷积感知张量分片的分布式框架，把传统/深度图像配准流程加速 6–7×、峰值显存降低 20–59%，并首次在 8 张 A6000 上用约一分钟完成 100µm 离体人脑 MRI（超 110 亿变换参数、比临床数据大 570×）的原生分辨率多模态配准。

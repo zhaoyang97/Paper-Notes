@@ -13,13 +13,17 @@ tags:
   - "多任务训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni2Sound: Towards Unified Video-Text-to-Audio Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Omni2Sound_Towards_Unified_Video-Text-to-Audio_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://omni2sound.github.io  
 **领域**: 扩散模型 / 音频生成 / 多模态VLM  
-**关键词**: 统一音频生成、视频-文本-到-音频、扩散 Transformer、数据集构建、多任务训练
+**关键词**: 统一音频生成、视频-文本-到-音频、扩散 Transformer、数据集构建、多任务训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/](https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/)  
 
 ## 一句话总结
 本文要训练一个**单一模型同时干好** video-to-audio（V2A）、text-to-audio（T2A）和 video-text-to-audio（VT2A）三件事，但卡在"高质量 V-A-T 对齐字幕稀缺"和"任务间/任务内相互竞争"两道坎上；为此先用一条智能体标注流水线造出 47 万对紧对齐字幕数据集 SoundAtlas，再配一个解耦双分支 DiT + 三阶段渐进训练的 Omni2Sound 模型，最终用一个标准 DiT 骨干在三项任务上全部刷到 SOTA。

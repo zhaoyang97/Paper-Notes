@@ -12,13 +12,17 @@ tags:
   - "架构表达力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Group Composition: A Window into the Mechanics of Deep Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03655](https://arxiv.org/abs/2602.03655)  
 **代码**: 无  
 **领域**: 机制可解释性 / 学习动力学  
-**关键词**: 群论组合, 不可约表示, 群上 Fourier 分析, Alternating Gradient Flow, 架构表达力
+**关键词**: 群论组合, 不可约表示, 群上 Fourier 分析, Alternating Gradient Flow, 架构表达力  
+**网页版**: [https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/](https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/)  
 
 ## 一句话总结
 作者把"对一段群元素求累积乘积"这个统一任务作为显微镜，用群上 Fourier 分析 + AGF 框架证明两层网络会按 Fourier 能量从大到小逐个学习不可约表示（irrep），并刻画两层、RNN、深层 MLP 三种架构在序列长度 $k$ 上分别需要 $2^k$ 宽度、$k$ 步、$\log k$ 层的表达力鸿沟。

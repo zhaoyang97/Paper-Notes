@@ -12,13 +12,17 @@ tags:
   - "测地约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching DINOv3 About Partial 3D Geometry: A Self-Supervised Geometry-Aware Approach
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ehm_Teaching_DINOv3_About_Partial_3D_Geometry_A_Self-Supervised_Geometry-Aware_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/vikiehm/geo-lora  
 **领域**: 自监督 / 3D视觉  
-**关键词**: 自监督学习, 视觉基础模型, LoRA微调, 部分形状匹配, 测地约束
+**关键词**: 自监督学习, 视觉基础模型, LoRA微调, 部分形状匹配, 测地约束  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/](https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/)  
 
 ## 一句话总结
 本文提出 GeoLoRA：用合成的「完整形状↔部分形状」配对作自监督信号，在冻结的 DINOv3 上挂一个共享权重的 LoRA 模块，配合一个带测地距离加权的 PointInfoNCE 对比损失，把 3D 几何感注入 2D 基础特征，从而在部分形状匹配（partial-to-full / partial-to-partial）和左右手性判别上拿到 SOTA。

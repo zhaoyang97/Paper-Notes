@@ -14,13 +14,17 @@ tags:
   - "实体共现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Popular but Wrong: Understanding and Mitigating LLM Overconfidence through Knowledge Popularity
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1231/)  
 **代码**: [https://github.com/shiyuni2000/PopCalib](https://github.com/shiyuni2000/PopCalib)  
 **领域**: 模型压缩  
-**关键词**: 知识流行度, 概率置信度校准, LLM过度自信, 幻觉缓解, 实体共现
+**关键词**: 知识流行度, 概率置信度校准, LLM过度自信, 幻觉缓解, 实体共现  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/](https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/)  
 
 ## 一句话总结
 本文从预训练知识流行度与实体共现频率的全新视角，揭示了大语言模型在事实问答中产生高置信度错误的核心机理，并提出利用生成端流行度特征训练轻量 MLP 校准器，将错误预测平均置信度从 0.765 骤降至 0.254，校准误差 ECE 从 0.356 压减至 0.050。

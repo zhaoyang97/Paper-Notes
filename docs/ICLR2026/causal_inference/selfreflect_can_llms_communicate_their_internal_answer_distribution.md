@@ -13,13 +13,17 @@ tags:
   - "不确定性沟通"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.20295](https://arxiv.org/abs/2505.20295)  
 **代码**: [apple/ml-selfreflect](https://github.com/apple/ml-selfreflect)  
 **领域**: 因果推理  
-**关键词**: LLM不确定性, 内部分布, 信息论距离, 忠实性度量, 不确定性沟通
+**关键词**: LLM不确定性, 内部分布, 信息论距离, 忠实性度量, 不确定性沟通  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/](https://papernotes.org/ICLR2026/causal_inference/selfreflect_can_llms_communicate_their_internal_answer_distribution/)  
 
 ## 一句话总结
 提出SelfReflect度量指标——一个衡量LLM自述不确定性摘要与其真实内部答案分布之间差异的信息论距离，发现现代LLM普遍无法自主反映内部不确定性，但通过采样多个输出并反馈到上下文中可以生成忠实的不确定性摘要。

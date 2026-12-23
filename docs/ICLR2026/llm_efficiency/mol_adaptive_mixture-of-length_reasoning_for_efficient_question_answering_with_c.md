@@ -13,6 +13,9 @@ tags:
   - "上下文问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/cong03/MoL](https://github.com/cong03/MoL)  
 **领域**: 高效推理 / LLM 推理压缩  
 **关键词**: 自适应推理长度, 难度评估, 双目标奖励, GRPO, 上下文问答  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/](https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/)  
 
 ## 一句话总结
 MoL 用基于跨文档信息冗余的难度评估给每个问题打"难度分"，再配一个"答错就奖励变长、答对就奖励变短"的双目标奖励做 GRPO 训练，让模型自然涌现出"智能简洁"——简单题短答、难题长答，在多个带上下文 QA 任务上同时提升准确率并大幅压缩 token。

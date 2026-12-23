@@ -13,13 +13,17 @@ tags:
   - "深度聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARC-9: A Large-scale Dataset for Multi-Class Tissue Classification for CRC Histopathology
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00383](https://arxiv.org/abs/2511.00383)  
 **代码**: [GitHub](https://github.com/Path2AI/STARC-9)  
 **领域**: 医学图像  
-**关键词**: 结直肠癌, 组织分类, 数据集, 组织病理学, 深度聚类
+**关键词**: 结直肠癌, 组织分类, 数据集, 组织病理学, 深度聚类  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/](https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/)  
 
 ## 一句话总结
 

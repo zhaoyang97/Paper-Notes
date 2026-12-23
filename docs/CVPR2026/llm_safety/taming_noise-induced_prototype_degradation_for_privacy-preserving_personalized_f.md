@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning
 
 **会议**: CVPR2026  
 **arXiv**: [2604.27833](https://arxiv.org/abs/2604.27833)  
 **代码**: https://github.com/yuCoryx/ProtoPFL_VPDR  
 **领域**: 安全  
-**关键词**: 原型联邦学习, 局部差分隐私, 各向异性噪声, 软裁剪, 知识蒸馏
+**关键词**: 原型联邦学习, 局部差分隐私, 各向异性噪声, 软裁剪, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/](https://papernotes.org/CVPR2026/llm_safety/taming_noise-induced_prototype_degradation_for_privacy-preserving_personalized_f/)  
 
 ## 一句话总结
 针对原型化个性化联邦学习（ProtoPFL）在共享类原型时为满足局部差分隐私而注入各向同性高斯噪声、却把判别性维度也一并淹没的问题，本文提出客户端即插件 VPDR：用方差自适应的 VPP 把噪声预算从判别子空间挪向冗余子空间、用蒸馏引导的 DCR 让特征范数主动贴近裁剪阈值，在同等 LDP 保证下显著改善隐私-效用权衡。

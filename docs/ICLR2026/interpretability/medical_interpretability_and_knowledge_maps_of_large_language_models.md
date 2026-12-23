@@ -14,6 +14,9 @@ tags:
   - "医学知识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medical Interpretability and Knowledge Maps of Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/TheLumos/medical-interpretability-llms](https://github.com/TheLumos/medical-interpretability-llms)  
 **领域**: 机制可解释性 / 医学 LLM  
 **关键词**: 机制可解释性, 知识定位, UMAP, 激活补丁, 层消融, 医学知识  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/](https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/)  
 
 ## 一句话总结
 作者用四种可解释性手段（UMAP 投影、权重梯度显著性、层消融、激活补丁）系统扫描 5 个开源 LLM，画出"医学知识地图"——把年龄、症状、疾病、药物、剂量这些知识分别定位到模型的哪些层，并意外发现年龄流形非线性、疾病进程表征呈环形非单调等现象。

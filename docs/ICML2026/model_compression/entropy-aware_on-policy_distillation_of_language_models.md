@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Aware On-Policy Distillation of Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2603.07079](https://arxiv.org/abs/2603.07079)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, 在策略蒸馏, KL散度, 熵感知, 语言模型
+**关键词**: 知识蒸馏, 在策略蒸馏, KL散度, 熵感知, 语言模型  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/](https://papernotes.org/ICML2026/model_compression/entropy-aware_on-policy_distillation_of_language_models/)  
 
 ## 一句话总结
 针对在策略蒸馏中 reverse KL 在教师高熵区域引发多样性坍缩和梯度不稳的问题，提出根据教师 token 级熵值自适应混合 forward KL 与 reverse KL 的蒸馏策略，在六个数学推理基准上 Pass@8 最高提升 +5.05。

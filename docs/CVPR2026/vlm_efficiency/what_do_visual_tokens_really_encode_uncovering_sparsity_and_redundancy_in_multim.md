@@ -13,13 +13,17 @@ tags:
   - "token冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00510](https://arxiv.org/abs/2603.00510)  
 **代码**: [https://github.com/EIT-NLP/EmbedLens](https://github.com/EIT-NLP/EmbedLens)  
 **领域**: 多模态VLM  
-**关键词**: 视觉token分析, 语义稀疏性, MLLM可解释性, 注意力sink, token冗余
+**关键词**: 视觉token分析, 语义稀疏性, MLLM可解释性, 注意力sink, token冗余  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/](https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/)  
 
 ## 一句话总结
 提出EmbedLens探针工具系统分析MLLM中视觉token的内部结构，发现视觉token分为sink/dead/alive三类（约40%为无用token），alive token已在进入LLM前编码丰富语义（"预语言"特性），且LLM内部视觉计算对大多数任务冗余，直接中层注入即可。

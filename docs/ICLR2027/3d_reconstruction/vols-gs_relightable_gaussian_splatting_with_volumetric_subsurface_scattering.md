@@ -13,6 +13,9 @@ tags:
   - "逆渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=RWcRiQ45vV](https://openreview.net/forum?id=RWcRiQ45vV)  
 **论文**: [Project Page](https://justin4ai.github.io/VolS-GS)  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 重光照, 次表面散射, 有限体积法, 逆渲染
+**关键词**: 高斯泼溅, 重光照, 次表面散射, 有限体积法, 逆渲染  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/](https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/)  
 
 ## 一句话总结
 VolS-GS 直接以 3D 高斯云的占据场为计算域构建可微有限体积扩散求解器，首次在 3D 高斯泼溅框架内显式模拟穿过物体内部的次表面光传输，在三个 OLAT 重光照基准上全面刷新 SOTA 并实现 64.5 FPS 实时渲染。

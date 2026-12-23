@@ -14,6 +14,9 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Softmax and Entropy: Convergence Rates of Policy Gradients with $f$-SoftArgmax Parameterization & Coupled Regularization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Labbi-Safwan/f-regularised-policy-gradient](https://github.com/Labbi-Safwan/f-regularised-policy-gradient)  
 **领域**: reinforcement learning / policy gradient theory  
 **关键词**: 策略梯度, softmax 参数化, f-散度, Tsallis 散度, 最后迭代收敛, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/)  
 
 ## 一句话总结
 把 RL 里默认的「softmax 参数化 + 熵正则」换成「$f$-softargmax 参数化 + 同源 $f$-散度正则」这对**耦合搭档**，作者证明耦合后的正则目标满足 Polyak-Łojasiewicz 不等式，从而首次给出无需预条件的随机策略梯度**显式最后迭代收敛保证**；其中 Tsallis 散度把 softmax 的指数级样本复杂度改进为多项式级。

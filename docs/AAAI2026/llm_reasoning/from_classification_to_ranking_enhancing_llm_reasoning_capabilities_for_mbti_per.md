@@ -13,13 +13,17 @@ tags:
   - "人格检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Classification to Ranking: Enhancing LLM Reasoning for MBTI Personality Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.18582](https://arxiv.org/abs/2601.18582)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: MBTI, 排序学习, GRPO, NDCG, 人格检测
+**关键词**: MBTI, 排序学习, GRPO, NDCG, 人格检测  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/](https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/)  
 
 ## 一句话总结
 将MBTI人格检测从传统的四维二分类重构为listwise排序任务，通过SFT冷启动+GRPO强化学习（NDCG+维度相似度双奖励），在Kaggle和PANDORA数据集上以7B模型达到SOTA。

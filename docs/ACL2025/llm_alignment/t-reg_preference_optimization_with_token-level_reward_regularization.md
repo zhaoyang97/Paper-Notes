@@ -13,13 +13,17 @@ tags:
   - "对比提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-REG: Preference Optimization with Token-Level Reward Regularization
 
 **会议**: ACL 2025  
 **arXiv**: [2412.02685](https://arxiv.org/abs/2412.02685)  
 **代码**: [https://github.com/wzhouad/T-REG](https://github.com/wzhouad/T-REG)  
 **领域**: 对齐RLHF  
-**关键词**: 偏好优化, token级奖励, 信用分配, DPO正则化, 对比提示
+**关键词**: 偏好优化, token级奖励, 信用分配, DPO正则化, 对比提示  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/](https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/)  
 
 ## 一句话总结
 

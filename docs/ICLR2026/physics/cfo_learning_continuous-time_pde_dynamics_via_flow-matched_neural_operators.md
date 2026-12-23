@@ -13,13 +13,17 @@ tags:
   - "时间分辨率不变性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFO: Learning Continuous-Time PDE Dynamics via Flow-Matched Neural Operators
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IQhaeSzyup](https://openreview.net/forum?id=IQhaeSzyup)  
 **代码**: https://github.com/shannon-hou/CFO_official  
 **领域**: PDE 神经算子 / 科学计算  
-**关键词**: 神经算子, 流匹配, 连续时间动力学, PDE 代理模型, 时间分辨率不变性
+**关键词**: 神经算子, 流匹配, 连续时间动力学, PDE 代理模型, 时间分辨率不变性  
+**网页版**: [https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/](https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/)  
 
 ## 一句话总结
 CFO 把生成模型里的流匹配「借」过来学时变 PDE 的右端项动力学——给轨迹拟一条样条、用有限差分估计样条在节点处的时间导数当作速度场标签，训练一个神经算子去回归这个解析速度，从而既不用像神经 ODE 那样反传穿过 ODE 求解器，又能在不规则时间网格上训练、在任意时间分辨率上推理，仅用 25% 不规则采样数据就把全数据自回归基线的相对误差最多降了 87%。

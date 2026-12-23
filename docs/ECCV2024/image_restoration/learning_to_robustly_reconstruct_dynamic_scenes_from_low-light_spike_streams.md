@@ -13,13 +13,17 @@ tags:
   - "高速场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Robustly Reconstruct Dynamic Scenes from Low-Light Spike Streams
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.10461](https://arxiv.org/abs/2401.10461)  
 **代码**: [GitHub](https://github.com/Acnext/Learning-to-Robustly-Reconstruct-Dynamic-Scenes-from-Low-light-Spike-Streams/)  
 **领域**: 图像重建 / 神经形态视觉  
-**关键词**: 脉冲相机, 低光重建, 双向循环网络, 光鲁棒表示, 高速场景
+**关键词**: 脉冲相机, 低光重建, 双向循环网络, 光鲁棒表示, 高速场景  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)  
 
 ## 一句话总结
 

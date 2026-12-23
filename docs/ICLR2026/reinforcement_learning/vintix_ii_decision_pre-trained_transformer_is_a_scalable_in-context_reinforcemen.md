@@ -13,13 +13,17 @@ tags:
   - "通用智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vintix II: Decision Pre-Trained Transformer is a Scalable In-Context Reinforcement Learner
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t6roJiPN6Y](https://openreview.net/forum?id=t6roJiPN6Y)  
 **代码**: 待开源（论文承诺 rebuttal 阶段向审稿人提供，并最终开源数据与代码）  
 **领域**: 强化学习 / In-Context RL  
-**关键词**: 上下文强化学习, Decision Pre-Trained Transformer, 流匹配, 后验采样, 通用智能体
+**关键词**: 上下文强化学习, Decision Pre-Trained Transformer, 流匹配, 后验采样, 通用智能体  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/)  
 
 ## 一句话总结
 本文把 Decision Pre-Trained Transformer（DPT）从简化离散环境扩展到 10 个领域、209 个任务的跨域连续控制场景，用 rectified flow（流匹配）策略头替换高斯头来建模多模态动作分布、同时保留 DPT 作为「贝叶斯后验采样」的解释，训出一个 928M 参数、可在线/离线两种模式同时工作的通用 Large Action Model，在 46 个未见任务上显著超越此前的 Vintix 与 REGENT。

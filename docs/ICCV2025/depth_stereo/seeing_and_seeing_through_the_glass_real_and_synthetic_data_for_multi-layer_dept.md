@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing and Seeing Through the Glass: Real and Synthetic Data for Multi-Layer Depth Estimation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.11633](https://arxiv.org/abs/2503.11633)  
 **代码**: [项目页](https://layereddepth.cs.princeton.edu)  
 **领域**: 深度、法线与立体  
-**关键词**: 多层深度估计, 透明物体, 合成数据, 相对深度, 基准数据集
+**关键词**: 多层深度估计, 透明物体, 合成数据, 相对深度, 基准数据集  
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/](https://papernotes.org/ICCV2025/depth_stereo/seeing_and_seeing_through_the_glass_real_and_synthetic_data_for_multi-layer_dept/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "同行评审"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # De-Anonymization at Scale via Tournament-Style Attribution
 
 **会议**: ACL 2026 Oral  
 **arXiv**: [2601.12407](https://arxiv.org/abs/2601.12407)  
 **代码**: 无  
 **领域**: AI 安全 / 隐私  
-**关键词**: 作者归因, 去匿名化, LLM隐私威胁, 锦标赛式匹配, 同行评审
+**关键词**: 作者归因, 去匿名化, LLM隐私威胁, 锦标赛式匹配, 同行评审  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/](https://papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/)  
 
 ## 一句话总结
 

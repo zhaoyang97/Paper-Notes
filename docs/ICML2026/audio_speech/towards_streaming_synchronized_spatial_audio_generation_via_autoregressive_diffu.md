@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Streaming Synchronized Spatial Audio Generation via Autoregressive Diffusion Transformer
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30940](https://arxiv.org/abs/2605.30940)  
 **代码**: 无（仅 demo 页：https://swanaigc.github.io/#swansphere）  
 **领域**: 多模态生成 / 空间音频 / 自回归扩散  
-**关键词**: 空间音频生成、First-Order Ambisonics、流式生成、自回归扩散、对比学习
+**关键词**: 空间音频生成、First-Order Ambisonics、流式生成、自回归扩散、对比学习  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/](https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/)  
 
 ## 一句话总结
 SwanSphere 提出"因果 AR 语言模型 + 局部 DiT（LocDiT）"的两阶段流式架构，从全景视频或文本生成一阶 Ambisonics（FOA）四通道空间音频，配合 SVAC 物理感知对比学习与三目标 ODPO，把首块延迟压到 0.21s 的同时在 FD/KL/角度误差上全面超越级联与端到端基线。

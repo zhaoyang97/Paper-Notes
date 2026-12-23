@@ -13,13 +13,17 @@ tags:
   - "投影梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Multi-Objective Reinforcement Learning with Max-Min Criterion
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31388](https://arxiv.org/abs/2605.31388)  
 **代码**: https://github.com/Giseung-Park/Constrained-Maxmin-MORL  
 **领域**: 强化学习 / 多目标 RL / 约束优化  
-**关键词**: max-min 公平性, 约束 MORL, 占用测度, 对偶凸优化, 投影梯度下降
+**关键词**: max-min 公平性, 约束 MORL, 占用测度, 对偶凸优化, 投影梯度下降  
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/](https://papernotes.org/ICML2026/autonomous_driving/constrained_multi-objective_reinforcement_learning_with_max-min_criterion/)  
 
 ## 一句话总结
 本文把"max-min 多目标公平性"和"硬性约束满足"统一到同一个 MORL 框架中——通过占用测度 (occupancy measure) 重新表述为凸规划，再对偶出一个关于权重 $(u,w)$ 的凸优化问题，从而用一套投影梯度下降算法同时实现公平性和约束可行性，并给出几何收敛速率的理论保证。

@@ -13,13 +13,17 @@ tags:
   - "动态场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseCam4D: Spatio-Temporally Consistent 4D Reconstruction from Sparse Cameras
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26481](https://arxiv.org/abs/2603.26481)  
 **代码**: [https://inspatio.github.io/sparse-cam4d/](https://inspatio.github.io/sparse-cam4d/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏相机4D重建, 时空扭曲场, 4D高斯溅射, 视频扩散模型, 动态场景
+**关键词**: 稀疏相机4D重建, 时空扭曲场, 4D高斯溅射, 视频扩散模型, 动态场景  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/](https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "长上下文架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Are Linear RNNs More Parallelizable?
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://arg-git.informatik.uni-kl.de/pub/LinearRNN  
 **领域**: LLM效率 / 序列模型理论 / 并行计算  
 **关键词**: Linear RNN, 并行化, 电路复杂度, 表达能力, 长上下文架构  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/](https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/)  
 
 ## 一句话总结
 这篇论文用电路复杂度严格解释了为什么 Linear RNN 比传统非线性 RNN 更容易像 Transformer 一样并行：LRNN 可落在近似 log-depth 的算术电路类中，而非线性 RNN 能表达更难并行的 logspace / polynomial-time 完全问题，二者形成表达力与并行性的基本权衡。

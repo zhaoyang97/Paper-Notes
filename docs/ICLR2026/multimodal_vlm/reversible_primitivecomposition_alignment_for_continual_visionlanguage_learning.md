@@ -13,12 +13,16 @@ tags:
   - "谱稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reversible Primitive–Composition Alignment for Continual Vision–Language Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eiTy6AYeQi](https://openreview.net/forum?id=eiTy6AYeQi)  
 **领域**: 多模态VLM / 持续学习  
 **关键词**: 持续学习, 视觉语言模型, 组合泛化, 可逆映射, 谱稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/)  
 
 ## 一句话总结
 针对 VLM 在序列适配中"基元识别还在、组合能力却退化"这一被忽视的现象，本文提出 COMPO-REALIGN——一个轻量对齐头，用一个 Cayley 正交可逆 composer 把基元嵌入合成组合嵌入、用一个多正样本 InfoNCE 把文本组合与合成组合当作图像的双正样本对齐、再用一个谱信任域在对齐敏感度膨胀时裁剪梯度，在组合式 DIL 与多域 MTIL 检索上把最强基线再提 +2.4 R@1、遗忘降低约 40%。

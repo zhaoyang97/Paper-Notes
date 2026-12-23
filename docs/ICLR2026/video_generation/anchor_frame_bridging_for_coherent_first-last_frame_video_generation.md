@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchor Frame Bridging for Coherent First-Last Frame Video Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=isNjWnVsUR](https://openreview.net/forum?id=isNjWnVsUR)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: 首尾帧视频生成, 锚帧, 训练无关, 时序一致性, 扩散模型
+**关键词**: 首尾帧视频生成, 锚帧, 训练无关, 时序一致性, 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/](https://papernotes.org/ICLR2026/video_generation/anchor_frame_bridging_for_coherent_first-last_frame_video_generation/)  
 
 ## 一句话总结
 针对首尾帧视频生成（FLF2V）中间帧语义衰减、画面崩坏的问题，本文提出训练无关的 Anchor Frame Bridging（AFB）：在视频时序断裂最严重的位置自适应插入一帧"锚帧"，把首尾帧的语义"接力"到中段，在 Wan2.1-I2V 上 FVD 提升 16.58%、PSNR 提升 10.21%。

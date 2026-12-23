@@ -13,13 +13,17 @@ tags:
   - "工业维护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndustryAssetEQA: A Neurosymbolic Operational Intelligence System for Embodied Question Answering in Industrial Asset Maintenance
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23446](https://arxiv.org/abs/2604.23446)  
 **代码**: https://github.com/IBM/AssetOpsBench/tree/IndustryAssetEQA/IndustryAssetEQA (有)  
 **领域**: 知识图谱 / 工业 / 神经符号 / Embodied QA  
-**关键词**: FMEA 知识图谱、Embodied QA、反事实风险、Provenance、工业维护
+**关键词**: FMEA 知识图谱、Embodied QA、反事实风险、Provenance、工业维护  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/](https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/)  
 
 ## 一句话总结
 本文把工业资产维护问答重新建模成"具身决策"任务，提出由 episode 化遥测、FMEA 知识图谱、参数化反事实风险模拟器、provenance 校验和安全门组成的神经符号系统 IndustryAssetEQA，在 4 个工业数据集上把结构有效性、反事实方向准确率、解释蕴含率分别提升最多 0.51 / 0.47 / 0.64，并把专家判定的严重过度断言从 28% 压到 2%。

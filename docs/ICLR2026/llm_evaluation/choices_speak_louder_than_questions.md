@@ -13,6 +13,9 @@ tags:
   - "NPSQ"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Choices Speak Louder than Questions
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测  
 **关键词**: MCQA 评测、选项敏感性、对数似然打分、评测偏差、NPSQ  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/](https://papernotes.org/ICLR2026/llm_evaluation/choices_speak_louder_than_questions/)  
 
 ## 一句话总结
 这篇论文指出多选题（MCQA）评测里大模型常常"看选项不看题"——决策被答案选项的表面特征主导而非真正理解问题，并提出一个把"题目贡献"从"选项贡献"中剥离出来的新打分方法 NPSQ，让评测在选项被恶意篡改时依然稳定。

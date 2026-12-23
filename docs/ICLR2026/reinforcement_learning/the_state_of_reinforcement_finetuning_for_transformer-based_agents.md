@@ -13,13 +13,17 @@ tags:
   - "Q引导策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The State of Reinforcement Finetuning for Transformer-based Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cbg9MR6dR7](https://openreview.net/forum?id=Cbg9MR6dR7)  
 **代码**: 无  
 **领域**: 强化学习 / 决策Transformer / meta-RL / 强化微调  
-**关键词**: 强化微调(RFT), Transformer Agent, meta-RL, Prompt-DT, Q引导策略优化
+**关键词**: 强化微调(RFT), Transformer Agent, meta-RL, Prompt-DT, Q引导策略优化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/)  
 
 ## 一句话总结
 这篇论文系统性地把强化微调(RFT)搬到 Transformer-based Agent(TA)的少样本 meta-RL 适配上，沿「微调参数配置 × 微调算法」两条轴做了大规模实证对比，发现没有任何单一算法全场最优，并据此提出一个轻量增强 QP（Q-guided Policy Optimization），把 SFT 的稳定性和 RL 的策略改进能力拼到一起，在所有设置下稳定优于强 SFT/RFT baseline。

@@ -13,13 +13,17 @@ tags:
   - "图决策问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConRep4CO: Contrastive Representation Learning of Combinatorial Optimization Instances across Types
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OXRnvOOiAf](https://openreview.net/forum?id=OXRnvOOiAf)  
 **代码**: https://github.com/Thinklab-SJTU/ConRep4CO  
 **领域**: 组合优化 / 表示学习 / 对比学习 / 图神经网络  
-**关键词**: 组合优化、对比预训练、SAT 归约、跨类型表示、图决策问题
+**关键词**: 组合优化、对比预训练、SAT 归约、跨类型表示、图决策问题  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/](https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/)  
 
 ## 一句话总结
 ConRep4CO 把不同类型的组合优化（CO）实例统一归约成 SAT 形式作为"中介模态"，再以"原始实例 ↔ 其 SAT 形式"为正对做免增强的对比预训练，从而学到跨问题类型通用的表示，把它嫁接进 MVC/MIS/MC/MDS 等专用神经求解器后，目标值 gap 平均缩小 32%~61%。

@@ -13,13 +13,17 @@ tags:
   - "Chatbot Arena"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dropping Just a Handful of Preferences Can Change Top Large Language Model Rankings
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jNiEMDsRgc](https://openreview.net/forum?id=jNiEMDsRgc)  
 **代码**: 待确认  
 **领域**: LLM 其他  
-**关键词**: 排行榜稳健性, 数据丢弃, Bradley–Terry, 影响函数, Chatbot Arena
+**关键词**: 排行榜稳健性, 数据丢弃, Bradley–Terry, 影响函数, Chatbot Arena  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/](https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/)  
 
 ## 一句话总结
 本文提出一个计算极快的稳健性检验：在 Chatbot Arena 这类基于 Bradley–Terry 模型的 LLM 排行榜上，只要丢掉**最坏情况**下极小一撮（最少 0.003%、两条）人类偏好评测，就能让排名第一的模型换人——并且方法还能精确指出是哪几条偏好导致了翻盘。

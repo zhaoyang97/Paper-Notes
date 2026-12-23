@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-time Sparsity for Extreme Fast Action Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Test-time_Sparsity_for_Extreme_Fast_Action_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/ky-ji/Test-time-Sparsity  
 **领域**: 模型压缩 / 扩散加速 / 机器人动作策略  
-**关键词**: 动作扩散, 测试时稀疏, 特征复用, 推理加速, VLA
+**关键词**: 动作扩散, 测试时稀疏, 特征复用, 推理加速, VLA  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/](https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/)  
 
 ## 一句话总结
 本文提出"测试时稀疏（test-time sparsity）"，用一个共享编码器的轻量 pruner 在每次前向时动态预测可剪掉的残差块，再配上把历史特征组织成 3D 点阵的"全向复用"策略，在机器人动作扩散上做到 95% 稀疏、92% FLOPs 削减、5× 实际加速，把推理频率从 6Hz 拉到 47.5Hz 且成功率不掉。

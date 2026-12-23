@@ -13,13 +13,17 @@ tags:
   - "视觉先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARC Is a Vision Problem!
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_ARC_Is_a_Vision_Problem_CVPR_2026_paper.html)  
 **代码**: https://github.com/lillian039/VARC  
 **领域**: 视觉推理 / 抽象推理 / Vision Transformer  
-**关键词**: ARC, 抽象推理, 图到图翻译, 测试时训练, 视觉先验
+**关键词**: ARC, 抽象推理, 图到图翻译, 测试时训练, 视觉先验  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/](https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/)  
 
 ## 一句话总结
 这篇 MIT（Kaiming He 组）的工作把一向被当成"语言/序列推理"的 ARC 抽象推理基准重新表述为**图到图翻译**问题，用一个从零训练、仅 18M 参数的标准 ViT 配合"画布表示 + 平移/缩放增强 + 测试时训练"，在 ARC-1 上拿到 54.5%（集成后 60.4%），追平人类平均水平并大幅超过同样从零训练的循环推理模型。

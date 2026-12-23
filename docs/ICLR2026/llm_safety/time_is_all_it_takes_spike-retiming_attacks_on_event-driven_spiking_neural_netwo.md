@@ -14,13 +14,17 @@ tags:
   - "LIF神经元"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03284](https://arxiv.org/abs/2602.03284)  
 **代码**: [github.com/yuyi-sd/Spike-Retiming-Attacks](https://github.com/yuyi-sd/Spike-Retiming-Attacks)  
 **领域**: 安全  
-**关键词**: 脉冲神经网络, 对抗攻击, 时序重定时, 事件驱动, 时间鲁棒性, LIF神经元
+**关键词**: 脉冲神经网络, 对抗攻击, 时序重定时, 事件驱动, 时间鲁棒性, LIF神经元  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/](https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/)  
 
 ## 一句话总结
 提出Spike-Retiming Attack——一种仅改变脉冲时间戳而不增删脉冲的时序攻击方法，形式化了容量-1约束下的统一三范数预算（$\mathcal{B}_\infty$局部抖动/$\mathcal{B}_1$总延迟/$\mathcal{B}_0$篡改数），通过Projected-in-the-Loop (PIL)优化在前向严格投影、反向软微分间解耦，在CIFAR10-DVS/DVS-Gesture/N-MNIST上以<2%脉冲扰动达到>90% ASR，揭示事件驱动SNN存在严重的时序脆弱性。

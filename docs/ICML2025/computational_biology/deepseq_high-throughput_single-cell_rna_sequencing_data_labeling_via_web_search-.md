@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSeq: High-Throughput Single-Cell RNA Sequencing Data Labeling via Web Search-Augmented Agentic Generative AI Foundation Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.13817](https://arxiv.org/abs/2506.13817)  
 **代码**: [有](https://github.com/saleemaldajani/deepseq)  
 **领域**: 医学影像/生物信息学  
-**关键词**: 单细胞RNA测序, 大语言模型, 细胞类型标注, 智能体 AI, 基础模型
+**关键词**: 单细胞RNA测序, 大语言模型, 细胞类型标注, 智能体 AI, 基础模型  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/](https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/)  
 
 ## 一句话总结
 

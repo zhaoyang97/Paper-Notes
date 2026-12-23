@@ -13,13 +13,17 @@ tags:
   - "面部动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HunyuanPortrait: Implicit Condition Control for Enhanced Portrait Animation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18860](https://arxiv.org/abs/2503.18860)  
 **代码**: 有（项目页面提供）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 肖像动画, 隐式运动表征, 视频扩散模型, 身份保持, 面部动态
+**关键词**: 肖像动画, 隐式运动表征, 视频扩散模型, 身份保持, 面部动态  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/](https://papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/)  
 
 ## 一句话总结
 HunyuanPortrait提出了首个基于Stable Video Diffusion的隐式条件肖像动画框架，通过强度感知运动编码器和ID感知多尺度适配器实现了对精细面部动态的高保真控制和强身份一致性。

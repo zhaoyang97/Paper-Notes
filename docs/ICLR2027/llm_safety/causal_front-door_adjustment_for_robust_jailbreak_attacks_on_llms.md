@@ -13,13 +13,17 @@ tags:
   - "LLM 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs
 
 **会议**: ICLR 2027  
 **arXiv**: [2602.05444](https://arxiv.org/abs/2602.05444)  
 **OpenReview**: [https://openreview.net/forum?id=Rsl5OMHAGB](https://openreview.net/forum?id=Rsl5OMHAGB)  
 **领域**: 安全  
-**关键词**: 越狱攻击, 因果前门调整, 稀疏自编码器, 权重正交化, LLM 安全
+**关键词**: 越狱攻击, 因果前门调整, 稀疏自编码器, 权重正交化, LLM 安全  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/](https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/)  
 
 ## 一句话总结
 本文从 Pearl 因果前门调整视角建模大语言模型越狱过程，提出 CFA2 白盒攻击框架：通过稀疏自编码器（SAE）结合任务匹配的拒绝/顺从对比对分离防御方向，再经离线权重正交化实现零逐样本优化推理，在 HarmBench 四个开源模型上取得 99.45% 平均攻击成功率并能有效指导同家族黑盒提示迁移。

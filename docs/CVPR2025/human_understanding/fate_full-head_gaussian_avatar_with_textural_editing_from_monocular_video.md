@@ -13,13 +13,17 @@ tags:
   - "FLAME"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FATE: Full-head Gaussian Avatar with Textural Editing from Monocular Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15604](https://arxiv.org/abs/2411.15604)  
 **代码**: 有（项目主页）  
 **领域**: 人体理解 / 头部重建  
-**关键词**: 高斯头部化身, 纹理编辑, 采样密化, 神经烘焙, FLAME
+**关键词**: 高斯头部化身, 纹理编辑, 采样密化, 神经烘焙, FLAME  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/](https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/)  
 
 ## 一句话总结
 

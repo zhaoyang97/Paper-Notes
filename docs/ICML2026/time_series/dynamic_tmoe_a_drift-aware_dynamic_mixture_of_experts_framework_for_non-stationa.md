@@ -13,13 +13,17 @@ tags:
   - "非平稳数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-TMoE: A Drift-Aware Dynamic Mixture of Experts Framework for Non-Stationary Time Series
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20678](https://arxiv.org/abs/2605.20678)  
 **代码**: 待确认  
 **领域**: 时间序列 / 混合专家  
-**关键词**: 时间序列预测, 动态专家, 分布漂移检测, 混合专家网络, 非平稳数据
+**关键词**: 时间序列预测, 动态专家, 分布漂移检测, 混合专家网络, 非平稳数据  
+**网页版**: [https://papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/](https://papernotes.org/ICML2026/time_series/dynamic_tmoe_a_drift-aware_dynamic_mixture_of_experts_framework_for_non-stationa/)  
 
 ## 一句话总结
 通过 **MMD 检测分布漂移**并动态扩展异构专家池，结合**时间记忆路由器**保证选择一致性，Dynamic-TMoE 在九个时间序列基准上达到新的 SOTA——相比所有基线平均降低 MSE 10.4%、MAE 7.8%。

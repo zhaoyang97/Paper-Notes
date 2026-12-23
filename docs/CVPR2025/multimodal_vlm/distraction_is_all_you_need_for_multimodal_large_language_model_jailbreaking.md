@@ -13,13 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distraction is All You Need for Multimodal Large Language Model Jailbreaking
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.10794](https://arxiv.org/abs/2502.10794)  
 **代码**: [https://github.com/TeamPigeonLab/CS-DJ](https://github.com/TeamPigeonLab/CS-DJ)  
 **领域**: 多模态VLM  
-**关键词**: MLLM安全、越狱攻击、注意力分散、对比子图、黑盒攻击
+**关键词**: MLLM安全、越狱攻击、注意力分散、对比子图、黑盒攻击  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/](https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/)  
 
 ## 一句话总结
 提出"分散假说"——通过构造高对比度多子图复合输入增加视觉复杂度来制造 OOD 效果，配合查询分解和精心设计的无害指令，实现对 GPT-4o 等闭源 MLLM 高达 42-64% 攻击成功率的黑盒越狱。

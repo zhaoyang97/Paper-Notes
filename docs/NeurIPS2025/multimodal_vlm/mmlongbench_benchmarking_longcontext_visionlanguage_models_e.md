@@ -13,13 +13,17 @@ tags:
   - "NIAH"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMLongBench: Benchmarking Long-Context Vision-Language Models Effectively and Thoroughly
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.10610](https://arxiv.org/abs/2505.10610)  
 **代码**: [GitHub](https://github.com/EdinburghNLP/MMLongBench)  
 **领域**: 多模态VLM / 长上下文评估  
-**关键词**: long-context VLM, benchmark, multi-task evaluation, cross-modal tokenization, NIAH
+**关键词**: long-context VLM, benchmark, multi-task evaluation, cross-modal tokenization, NIAH  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/)  
 
 ## 一句话总结
 构建首个全面的长上下文视觉语言模型（LCVLM）评估基准 MMLongBench——13,331 个样本覆盖 5 类下游任务、混合图像类型、5 级标准化输入长度（8K-128K tokens），评估 46 个模型后发现单任务性能是整体能力的弱代理，且强推理能力与长上下文性能正相关。

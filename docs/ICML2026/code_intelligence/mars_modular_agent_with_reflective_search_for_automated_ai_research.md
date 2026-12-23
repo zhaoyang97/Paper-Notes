@@ -13,13 +13,17 @@ tags:
   - "Lesson Learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: Modular Agent with Reflective Search for Automated AI Research
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02660](https://arxiv.org/abs/2602.02660)  
 **代码**: https://github.com/jfc43/MARS (有)  
 **领域**: LLM Agent / 自动化机器学习 (AutoML) / MLE Agent  
-**关键词**: MLE-Bench, 模块化 Agent, Budget-Aware MCTS, Comparative Reflective Memory, Lesson Learning
+**关键词**: MLE-Bench, 模块化 Agent, Budget-Aware MCTS, Comparative Reflective Memory, Lesson Learning  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/](https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/)  
 
 ## 一句话总结
 MARS 把自动化 AI 研究重构成"在软件仓库空间中搜索最优解"的问题，用 **预算感知 MCTS + 模块化"设计-分解-实现"流水线 + 比较式反思记忆** 三根支柱，在 MLE-Bench 上拿到开源框架 SOTA，金牌率 31.1%（Gemini-3-Pro-Preview），并出现 63% 的跨分支课程迁移这种"Aha! moment"。

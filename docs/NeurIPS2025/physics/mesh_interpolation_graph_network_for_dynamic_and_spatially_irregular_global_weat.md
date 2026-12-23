@@ -13,13 +13,17 @@ tags:
   - "空间泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh Interpolation Graph Network for Dynamic and Spatially Irregular Global Weather Forecasting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20911](https://arxiv.org/abs/2509.20911)  
 **代码**: [有](https://github.com/compasszzn/MIGN)  
 **领域**: 物理/科学计算  
-**关键词**: 图神经网络, 全球天气预报, 网格插值, 球谐函数, 空间泛化
+**关键词**: 图神经网络, 全球天气预报, 网格插值, 球谐函数, 空间泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/](https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/)  
 
 ## 一句话总结
 

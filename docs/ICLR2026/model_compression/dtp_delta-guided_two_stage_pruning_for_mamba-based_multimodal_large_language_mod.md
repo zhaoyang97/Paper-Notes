@@ -13,6 +13,9 @@ tags:
   - "Delta重要性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTP: Delta-Guided Two Stage Pruning for Mamba-based Multimodal Large Language Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩  
 **关键词**: Mamba, 多模态大模型, 视觉Token剪枝, 推理加速, Delta重要性  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/](https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/)  
 
 ## 一句话总结
 DTP 针对 Mamba-based 多模态大模型的视觉 token 冗余问题，用 Mamba 内部的输入相关参数 $\Delta_t$ 估计 token 重要性，并在早期层选择性剪枝、晚期层完全剪枝，在接近减半 FLOPs 的同时尽量保住多模态任务性能。

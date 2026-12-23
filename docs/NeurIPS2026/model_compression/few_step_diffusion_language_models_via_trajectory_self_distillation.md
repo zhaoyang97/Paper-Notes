@@ -13,13 +13,17 @@ tags:
   - "直接判别优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Step Diffusion Language Models via Trajectory Self-Distillation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12262](https://arxiv.org/abs/2602.12262)  
 **代码**: [https://github.com/Tyrion58/T3D](https://github.com/Tyrion58/T3D)  
 **领域**: 模型压缩  
-**关键词**: 扩散大语言模型, 自蒸馏, 轨迹蒸馏, 标记分解误差, 直接判别优化
+**关键词**: 扩散大语言模型, 自蒸馏, 轨迹蒸馏, 标记分解误差, 直接判别优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/](https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/)  
 
 ## 一句话总结
 针对掩码扩散大语言模型在步数压缩时因标记独立分解假设导致的质量塌缩，本文提出轨迹自蒸馏框架 T3D，通过拟合教师完整去噪轨迹并结合基于反向 KL 的直接判别优化（DDO）与早期标记路径一致性正则，在极少步数下实现了高保真推理并大幅缩小与全步数扩散解码的性能差距。

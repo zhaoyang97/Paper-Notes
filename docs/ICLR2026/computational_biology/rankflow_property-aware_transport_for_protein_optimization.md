@@ -13,13 +13,17 @@ tags:
   - "表征转换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RankFlow: Property-aware Transport for Protein Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uS5rA4fDJp](https://openreview.net/forum?id=uS5rA4fDJp)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 蛋白质优化 / 条件流匹配  
-**关键词**: 蛋白质适应度预测、条件流、能量引导、可微排序、表征转换
+**关键词**: 蛋白质适应度预测、条件流、能量引导、可微排序、表征转换  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/](https://papernotes.org/ICLR2026/computational_biology/rankflow_property-aware_transport_for_protein_optimization/)  
 
 ## 一句话总结
 RankFlow 不再把蛋白质语言模型（PLM）的嵌入直接接一个回归头去拟合适应度数值，而是学一个能量引导的条件流，把"与性质无关"的 PLM 表征**搬运**成"与目标性质对齐"的分布，再配上一个可微排序损失（RC2）和一个性质引导的方向门（PSG），在 ProteinGym、PEER、FLIP 三大基准上拿到 SOTA 的排序精度和更强的跨实验泛化。

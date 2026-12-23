@@ -13,6 +13,9 @@ tags:
   - "Rectified Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreqEdit: Preserving High-Frequency Features for Robust Multi-Turn Image Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://freqedit.github.io/ (项目页)  
 **领域**: 图像编辑 / 扩散模型  
 **关键词**: 多轮图像编辑, 高频特征, 小波变换, 训练免调优, Rectified Flow  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/](https://papernotes.org/CVPR2026/image_generation/freqedit_preserving_high-frequency_features_for_robust_multi-turn_image_editing/)  
 
 ## 一句话总结
 FreqEdit 发现"多轮指令编辑会逐轮崩坏"的根因是高频信息在迭代中持续流失，于是在去噪早期用上下文图构造一条参考速度场、把它的高频小波分量按空间自适应地注入到编辑速度场里，再配上路径补偿和质量引导，做到一个**免训练**框架就能让 FLUX.1 Kontext / Qwen-Image 稳定编辑 10+ 轮而不变形。

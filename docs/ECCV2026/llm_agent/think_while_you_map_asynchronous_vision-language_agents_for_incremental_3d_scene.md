@@ -13,6 +13,9 @@ tags:
   - "语义闭环检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think While You Map: Asynchronous Vision-Language Agents for Incremental 3D Scene Graphs
 
 **会议**: ECCV2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://denizbickici.github.io/thinkgraphs/  
 **代码**: 有（项目页）  
 **领域**: LLM Agent / 3D视觉  
-**关键词**: 3D场景图, 异步推理, VLM Agent, 增量映射, 语义闭环检测
+**关键词**: 3D场景图, 异步推理, VLM Agent, 增量映射, 语义闭环检测  
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/](https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/)  
 
 ## 一句话总结
 ThinkGraphs 提出异步架构，将轻量增量3D映射与重型VLM推理解耦，通过后台运行的 Critic Agent（语义闭环检测合并碎片化轨迹）和 Description Agent（多目标帧调度注入细粒度属性）在不阻塞在线映射的同时持续丰富场景图语义，在 Sr3D+/Nr3D/ScanRefer 三个视觉定位基准上超越此前最优 15.3-18.8 A@0.25。

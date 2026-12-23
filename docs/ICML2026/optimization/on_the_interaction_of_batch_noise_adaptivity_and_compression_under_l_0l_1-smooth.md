@@ -14,13 +14,17 @@ tags:
   - "稳定性修正 SDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Interaction of Batch Noise, Adaptivity, and Compression, under $(L_0,L_1)$-Smoothness: An SDE Approach
 
 **会议**: ICML 2026  
 **arXiv**: [2506.00181](https://arxiv.org/abs/2506.00181)  
 **代码**: 待确认  
 **领域**: 优化 / 分布式 SGD / SDE 连续时间分析  
-**关键词**: $(L_0,L_1)$-光滑, 分布式压缩 SGD, SignSGD, 重尾噪声, 稳定性修正 SDE
+**关键词**: $(L_0,L_1)$-光滑, 分布式压缩 SGD, SignSGD, 重尾噪声, 稳定性修正 SDE  
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/](https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/)  
 
 ## 一句话总结
 本文指出文献中标准一阶 / 二阶 SDE 在 $(L_0,L_1)$-光滑下完全错失学习率稳定性约束（甚至预测发散区间也收敛），通过在漂移项中把曲率项符号翻正，作者构造出一族"稳定性忠实"的一阶弱近似 SDE，首次在统一框架内分析 DCSGD 与 DSignSGD 在压缩 + 仿射方差 + 重尾噪声下的收敛性，并给出归一化强度该如何选取的具体处方。

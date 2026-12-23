@@ -14,6 +14,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Collective Variables from BioEmu with Time-Lagged Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 分子动力学 / 增强采样  
 **关键词**: 集体变量(CV), 增强采样, BioEmu, 时滞生成, 蛋白质折叠, 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/](https://papernotes.org/ICLR2026/computational_biology/learning_collective_variables_from_bioemu_with_time-lagged_generation/)  
 
 ## 一句话总结
 把冻结的蛋白质生成基础模型 BioEmu 改造成「时滞生成器」——给它当前构象 $x_t$，逼它生成 $\tau$ 时间后的构象 $x_{t+\tau}$，从而让一个轻量编码器自动学到只编码慢自由度的一维集体变量(CV)，可直接喂给 OPES、Steered MD 等增强采样方法。

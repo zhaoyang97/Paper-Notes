@@ -14,13 +14,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Digitizing Nepal's Written Heritage: A Comprehensive HTR Pipeline for Old Nepali Manuscripts
 
 **会议**: ACL 2026  
 **arXiv**: [2512.17111](https://arxiv.org/abs/2512.17111)  
 **代码**: https://github.com/anjalisarawgi/nepOCR/ (有)  
 **领域**: 多语言 / OCR / 低资源文档识别  
-**关键词**: HTR、Devanagari、低资源、TrOCR、三阶段迁移学习、数据增强
+**关键词**: HTR、Devanagari、低资源、TrOCR、三阶段迁移学习、数据增强  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/](https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/)  
 
 ## 一句话总结
 首个端到端的**古尼泊尔语手写文本识别 (HTR)** 完整 pipeline：用 "合成 Devanagari → 印刷 Nagari → 古尼泊尔手稿" 三阶段迁移学习 + 20 种数据增强 + 字节级 BPE + script-aware decoder，把 CER 从 fine-tuned TrOCR baseline 的 9.6% 降到 **4.9%**，并开源代码、模型与 Streamlit web 应用。

@@ -12,13 +12,17 @@ tags:
   - "归因分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting Object-level Foundation Models via Visual Precision Search
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16198](https://arxiv.org/abs/2411.16198)  
 **代码**: [https://github.com/RuoyuChen10/VPS](https://github.com/RuoyuChen10/VPS)  
 **领域**: 目标检测  
-**关键词**: 模型可解释性, 目标检测, 视觉精确搜索, 子模函数, 归因分析
+**关键词**: 模型可解释性, 目标检测, 视觉精确搜索, 子模函数, 归因分析  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/](https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/)  
 
 ## 一句话总结
 针对 Grounding DINO 和 Florence-2 等目标级基础模型的可解释性问题，本文提出 Visual Precision Search (VPS) 方法，通过超像素稀疏化+子模函数引导的贪心搜索精确定位关键决策子区域，在 MS COCO/RefCOCO/LVIS 上的忠实度指标(Insertion)分别超过 SOTA 方法 D-RISE 达 23.7%/20.1%/31.6%。

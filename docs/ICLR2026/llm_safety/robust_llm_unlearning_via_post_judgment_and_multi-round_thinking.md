@@ -13,13 +13,17 @@ tags:
   - "选择性分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust LLM Unlearning via Post Judgment and Multi-Round Thinking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBTUVO9vkj](https://openreview.net/forum?id=GBTUVO9vkj)  
 **代码**: https://github.com/ChnIRuI/PoRT_LLM_Unlearning  
 **领域**: AI 安全 / LLM 遗忘 (Unlearning)  
-**关键词**: LLM 遗忘, 对抗鲁棒性, 输入预过滤, 后判定, 选择性分类
+**关键词**: LLM 遗忘, 对抗鲁棒性, 输入预过滤, 后判定, 选择性分类  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/](https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/)  
 
 ## 一句话总结
 针对"输入预过滤"式 LLM 遗忘方法在前缀/复合问题攻击下几乎完全失效的问题，本文提出 PoRT 框架——先用上下文学习清洗对抗输入，再对"清洗后的问答对"做带置信度的后判定，最后只对不合规/低置信输出触发多轮自纠正，使遗忘在对抗攻击下仍保持高鲁棒（TOFU 上 HFQ 稳定在 0.83 以上，WMDP 危险知识准确率贴近 25% 随机基线），同时几乎不损失通用效用、推理开销仅增加约 1%。

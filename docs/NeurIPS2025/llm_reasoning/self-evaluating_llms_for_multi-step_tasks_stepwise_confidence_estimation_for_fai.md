@@ -13,13 +13,17 @@ tags:
   - "思考长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Evaluating LLMs for Multi-Step Tasks: Stepwise Confidence Estimation for Failure Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07364](https://arxiv.org/abs/2511.07364)  
 **代码**: [GitHub](https://github.com/QwenLM/PolyMath)  
 **领域**: 多语言LLM, 数学推理, 基准评估  
-**关键词**: 多语言基准, 难度分级, 推理转移, 语言一致性, 思考长度
+**关键词**: 多语言基准, 难度分级, 推理转移, 语言一致性, 思考长度  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/](https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/)  
 
 ## 一句话总结
 PolyMath构建的18语言、4难度级、500问题数学推理基准揭露：(1)推理性能跨语言差异达10分，(2)推理模型输入-输出语言一致性低且可能影响性能，(3)思考长度在语言间显著不一致，为多语言推理研究提供新视角。

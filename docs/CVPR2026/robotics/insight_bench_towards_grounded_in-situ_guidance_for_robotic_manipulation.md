@@ -13,12 +13,16 @@ tags:
   - "物理约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INSIGHT Bench: Towards Grounded IN-SItu Guidance for Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_INSIGHT_Bench_Towards_Grounded_IN-SItu_Guidance_for_Robotic_ManipulaTion_CVPR_2026_paper.html)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 机器人操作, VLA, 在物指引, benchmark, 物理约束
+**关键词**: 机器人操作, VLA, 在物指引, benchmark, 物理约束  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/](https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/)  
 
 ## 一句话总结
 针对当前 VLA 模型"会听外部语言指令、却读不懂物体上印着的 PUSH/PULL/箭头/squeeze 等在物符号"这一空白，本文提出 INSIGHT Bench——一个把在物视觉指引与物理约束程序化绑定的机器人操作基准，配套五类指引分类法、可扩展的自动数据生成管线和 14,076 条轨迹数据集，并实测出 π0、GR00T N1.5、SmolVLA 普遍无法稳定 ground 这类在物指引。

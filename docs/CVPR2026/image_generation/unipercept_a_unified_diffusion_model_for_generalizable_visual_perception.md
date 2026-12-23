@@ -13,13 +13,17 @@ tags:
   - "Rectified Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPercept: A Unified Diffusion Model for Generalizable Visual Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.html)  
 **代码**: 项目页 https://VIPL-GENUN.github.io/Project-UniPercept （代码待确认）  
 **领域**: 扩散模型 / 视觉感知  
-**关键词**: 扩散模型, 视觉感知, 基座-适配器, 参数高效微调, Rectified Flow
+**关键词**: 扩散模型, 视觉感知, 基座-适配器, 参数高效微调, Rectified Flow  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/](https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/)  
 
 ## 一句话总结
 UniPercept 把一个 DiT 扩散模型改造成「共享基座 + 轻量适配器」的通用视觉感知框架：基座在深度、法线、反照率、分割等 7 个感知任务上联合训练学到通用感知先验，新任务只需训练 <1% 参数的小适配器、1000 张样本就能高效适配，在 14 个感知任务上多数超过统一型生成模型、逼近专用模型。

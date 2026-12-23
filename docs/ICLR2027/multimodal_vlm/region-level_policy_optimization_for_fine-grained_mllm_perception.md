@@ -13,6 +13,9 @@ tags:
   - "视觉 Token 效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Level Policy Optimization for Fine-grained MLLM Perception
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=YoY3Gk7Syu](https://openreview.net/forum?id=YoY3Gk7Syu)  
 **代码**: [https://github.com/YuHengsss/VisionRL2](https://github.com/YuHengsss/VisionRL2)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态大语言模型, 细粒度视觉感知, 区域级强化学习, 稀疏视觉编码, 视觉 Token 效率
+**关键词**: 多模态大语言模型, 细粒度视觉感知, 区域级强化学习, 稀疏视觉编码, 视觉 Token 效率  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/](https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/)  
 
 ## 一句话总结
 本文提出面向多模态大语言模型细粒度感知的区域级策略优化框架 Vision-RL2，利用冻结 MLLM 阅读器的答案似然变化对轻量级候选区域预测器进行减法剪枝与加法补全，并结合稀疏视觉编码，在无需区域标注且仅微调极少量参数的情况下，以约 $4\times$ 更少的视觉 token 超越满预算基座模型及全参微调 SOTA。

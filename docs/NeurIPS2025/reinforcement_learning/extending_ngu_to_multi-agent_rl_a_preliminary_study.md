@@ -13,13 +13,17 @@ tags:
   - "稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending NGU to Multi-Agent RL: A Preliminary Study
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01321](https://arxiv.org/abs/2512.01321)  
 **代码**: [GitHub](https://github.com/juan-hernandez/extending-ngu-marl)  
 **领域**: 强化学习  
-**关键词**: Never Give Up, 多智能体强化学习, 内在动机, 探索, 稀疏奖励
+**关键词**: Never Give Up, 多智能体强化学习, 内在动机, 探索, 稀疏奖励  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/](https://papernotes.org/NeurIPS2025/reinforcement_learning/extending_ngu_to_multi-agent_rl_a_preliminary_study/)  
 
 ## 一句话总结
 将单智能体 NGU（Never Give Up）算法扩展至多智能体环境，通过共享回放缓冲区、共享新颖性信号和异构 β 参数三个设计维度的系统消融，发现 NGU + 共享经验池组合在 PettingZoo simple_tag 追捕任务中显著优于多智能体 DQN 基线。

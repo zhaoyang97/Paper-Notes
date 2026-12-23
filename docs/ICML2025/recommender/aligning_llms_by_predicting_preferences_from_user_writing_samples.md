@@ -12,13 +12,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning LLMs by Predicting Preferences from User Writing Samples
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23815](https://arxiv.org/abs/2505.23815)  
 **代码**: 无  
 **领域**: 推荐系统 / LLM对齐  
-**关键词**: preference prediction, user writing samples, personalized alignment, LLM
+**关键词**: preference prediction, user writing samples, personalized alignment, LLM  
+**网页版**: [https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/](https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/)  
 
 ## 一句话总结
 提出通过分析用户写作样本预测其偏好来实现个性化 LLM 对齐的新范式，无需显式偏好标注即可从用户文本风格中推断偏好信号，为个性化对齐开辟了新的数据来源。

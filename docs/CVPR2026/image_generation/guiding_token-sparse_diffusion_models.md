@@ -13,6 +13,9 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Token-Sparse Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://compvis.github.io/sparse-guidance （项目页）  
 **领域**: 扩散模型  
 **关键词**: token稀疏, 扩散引导, 高效推理, capacity gap, 文生图  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/guiding_token-sparse_diffusion_models/)  
 
 ## 一句话总结
 针对"token 稀疏训练的扩散模型对 CFG 几乎不响应"这一痛点，本文提出 Sparse Guidance（SG）：在推理时用两个不同的 token 稀疏率跑出一强一弱、**都带条件**的预测，靠两者的"容量差"取代 CFG 里的无条件分支来引导生成，无需任何 dense 微调即在 ImageNet-256 上拿到 1.58 FID 并省 25% FLOPs，且在 2.5B 文生图模型上同样有效。

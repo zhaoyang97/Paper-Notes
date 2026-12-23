@@ -14,6 +14,9 @@ tags:
   - "nuScenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianFusion: Unified 3D Gaussian Representation for Multi-Modal Fusion Perception
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / 多模态融合感知  
 **关键词**: 3D Gaussian Splatting, 多模态融合, BEV, 3D 目标检测, 语义占用预测, nuScenes  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/](https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/)  
 
 ## 一句话总结
 用连续的 3D 高斯表征取代离散 BEV 栅格作为相机-LiDAR 多模态融合的统一空间，在量化之前完成跨模态对齐与交互，从而在 3D 检测和占用预测两个任务上同时刷新精度并大幅降低显存/时延。

@@ -13,13 +13,17 @@ tags:
   - "异构数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data
 
 **会议**: ICCV 2025  
 **arXiv**: [2602.07081](https://arxiv.org/abs/2602.07081)  
 **代码**: [github.com/hangpt01/FedPrime](https://github.com/hangpt01/FedPrime)  
 **领域**: 优化  
-**关键词**: 联邦学习, Prompt-Tuning, 多模态, 缺失模态, 异构数据
+**关键词**: 联邦学习, Prompt-Tuning, 多模态, 缺失模态, 异构数据  
+**网页版**: [https://papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/](https://papernotes.org/ICCV2025/optimization/federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/)  
 
 ## 一句话总结
 

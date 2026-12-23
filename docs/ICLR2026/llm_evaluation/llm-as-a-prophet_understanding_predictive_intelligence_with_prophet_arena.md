@@ -14,6 +14,9 @@ tags:
   - "live benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-as-a-Prophet: Understanding Predictive Intelligence with Prophet Arena
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/平台**: [https://www.prophetarena.co](https://www.prophetarena.co)  
 **领域**: LLM 评测 / 预测智能 / 实时基准  
 **关键词**: 预测市场, 开放域预测, 校准误差, Brier 分数, 数据污染, live benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/](https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/)  
 
 ## 一句话总结
 本文提出"LLM-as-a-Prophet"评测范式与 **Prophet Arena** 实时基准：用 Kalshi 预测市场上不断更新的真实未来事件来考核大模型的预测智能，既天然免疫数据污染，又能用 Brier 分数、校准误差、市场收益三类指标系统拆解出前沿模型在事件回忆、信息源理解、临近结算时信息聚合上的瓶颈。

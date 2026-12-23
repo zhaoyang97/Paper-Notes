@@ -13,12 +13,16 @@ tags:
   - "评估数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Benchmark Generation from Scientific Papers via Retrieval-Augmented LLMs
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 自动基准生成, 科学论文, 检索增强, LLM, 评估数据集
+**关键词**: 自动基准生成, 科学论文, 检索增强, LLM, 评估数据集  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/](https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/)  
 
 ## 一句话总结
 本文提出一种基于检索增强LLM的自动基准生成方法，从科学论文中自动抽取可测试的知识点并生成高质量的评估题目，在NLP、机器学习、生物信息学等领域验证了方法的有效性，为领域特定LLM评估基准的快速构建提供了新范式。

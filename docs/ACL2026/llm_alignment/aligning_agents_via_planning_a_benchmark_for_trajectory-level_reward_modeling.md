@@ -13,13 +13,17 @@ tags:
   - "规划基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Agents via Planning: A Benchmark for Trajectory-Level Reward Modeling
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08178](https://arxiv.org/abs/2604.08178)  
 **代码**: 无（待企业审批后公开）  
 **领域**: LLM对齐  
-**关键词**: 奖励模型, 智能体评估, 轨迹级偏好, 工具调用, 规划基准
+**关键词**: 奖励模型, 智能体评估, 轨迹级偏好, 工具调用, 规划基准  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/](https://papernotes.org/ACL2026/llm_alignment/aligning_agents_via_planning_a_benchmark_for_trajectory-level_reward_modeling/)  
 
 ## 一句话总结
 

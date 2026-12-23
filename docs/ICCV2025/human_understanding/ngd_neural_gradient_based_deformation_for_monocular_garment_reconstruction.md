@@ -13,13 +13,17 @@ tags:
   - "differentiable rendering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NGD: Neural Gradient Based Deformation for Monocular Garment Reconstruction
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.17712](https://arxiv.org/abs/2508.17712)  
 **代码**: [https://github.com/astonishingwolf/NGD/](https://github.com/astonishingwolf/NGD/)  
 **领域**: 人体理解  
-**关键词**: garment reconstruction, neural Jacobian field, adaptive remeshing, monocular video, differentiable rendering
+**关键词**: garment reconstruction, neural Jacobian field, adaptive remeshing, monocular video, differentiable rendering  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/](https://papernotes.org/ICCV2025/human_understanding/ngd_neural_gradient_based_deformation_for_monocular_garment_reconstruction/)  
 
 ## 一句话总结
 

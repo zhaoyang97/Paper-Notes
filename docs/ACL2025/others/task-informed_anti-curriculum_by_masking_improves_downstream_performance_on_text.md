@@ -12,13 +12,17 @@ tags:
   - "情感分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Informed Anti-Curriculum by Masking Improves Downstream Performance on Text
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12953](https://arxiv.org/abs/2502.12953)  
 **代码**: 有 ([https://github.com/JarcaAndrei/TIACBM](https://github.com/JarcaAndrei/TIACBM))  
 **领域**: 其他  
-**关键词**: 掩码语言模型, 反课程学习, 任务感知掩码, 微调策略, 情感分析
+**关键词**: 掩码语言模型, 反课程学习, 任务感知掩码, 微调策略, 情感分析  
+**网页版**: [https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/](https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion MRI Transformer with a Diffusion Space Rotary Positional Embedding (D-RoPE)
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/gustavochau/D-RoPE （有）  
 **领域**: 医学图像  
 **关键词**: 扩散磁共振成像, 表示学习, 旋转位置编码, 掩码自编码, Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/](https://papernotes.org/CVPR2026/medical_imaging/diffusion_mri_transformer_with_a_diffusion_space_rotary_positional_embedding_d-r/)  
 
 ## 一句话总结
 针对扩散磁共振（dMRI）数据「每个体积对应球面上一个采样方向、协议还各不相同」的特殊几何结构，本文设计了一个把旋转位置编码（RoPE）推广到扩散球面空间的 D-RoPE，配合空间/扩散交替注意力的 Transformer 和掩码自编码预训练，学到的通用表征在轻认知障碍分类上比基线高约 6% 准确率、在认知评分回归上相关系数提升约 0.05。

@@ -13,13 +13,17 @@ tags:
   - "中间表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap Between Human Motion and Action Semantics via Kinematic Phrases
 
 **会议**: ECCV 2024  
 **arXiv**: [2310.04189](https://arxiv.org/abs/2310.04189)  
 **代码**: [https://foruck.github.io/KP/](https://foruck.github.io/KP/)  
 **领域**: 人体理解 / 动作生成  
-**关键词**: 运动学短语, 动作语义, 动作生成评估, 运动理解, 中间表示
+**关键词**: 运动学短语, 动作语义, 动作生成评估, 运动理解, 中间表示  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)  
 
 ## 一句话总结
 

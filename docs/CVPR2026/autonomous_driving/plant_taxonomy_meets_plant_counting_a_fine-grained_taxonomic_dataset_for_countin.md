@@ -13,13 +13,17 @@ tags:
   - "密度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plant Taxonomy Meets Plant Counting: A Fine-Grained, Taxonomic Dataset for Counting Hundreds of Plant Species
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21229](https://arxiv.org/abs/2603.21229)  
 **代码**: [https://github.com/tiny-smart/TPC-268](https://github.com/tiny-smart/TPC-268)  
 **领域**: 自动驾驶  
-**关键词**: 植物计数, 类无关计数, 分类学层次结构, 细粒度数据集, 密度估计
+**关键词**: 植物计数, 类无关计数, 分类学层次结构, 细粒度数据集, 密度估计  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/](https://papernotes.org/CVPR2026/autonomous_driving/plant_taxonomy_meets_plant_counting_a_fine-grained_taxonomic_dataset_for_countin/)  
 
 ## 一句话总结
 

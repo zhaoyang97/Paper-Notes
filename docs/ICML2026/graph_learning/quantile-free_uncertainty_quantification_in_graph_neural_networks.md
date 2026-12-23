@@ -13,13 +13,17 @@ tags:
   - "Label-only Loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantile-Free Uncertainty Quantification in Graph Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04847](https://arxiv.org/abs/2605.04847)  
 **代码**: 有（论文标 anonymous.4open.science/r/QpiGNN-30808）  
 **领域**: 图神经网络 / 不确定性量化 / 节点回归  
-**关键词**: GNN, Prediction Interval, Quantile Regression, 双头架构, Label-only Loss
+**关键词**: GNN, Prediction Interval, Quantile Regression, 双头架构, Label-only Loss  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/](https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/)  
 
 ## 一句话总结
 QpiGNN 提出"无需分位输入、无需后处理"的 GNN 节点级预测区间框架，用双头 GNN（一头预测均值、一头预测半宽）配合直接优化"覆盖率+区间宽度"的标签级联合损失，在 19 个合成/真实数据集上平均覆盖率提高 22%、区间宽度收窄 50%。

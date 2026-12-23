@@ -13,12 +13,16 @@ tags:
   - "概念表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concreteness Versus Abstractness: A Selectivity Analysis in LLMs
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 具体性, 抽象性, 语义选择性, 神经元分析, 概念表示
+**关键词**: 具体性, 抽象性, 语义选择性, 神经元分析, 概念表示  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/](https://papernotes.org/ACL2025/llm_nlp/concreteness_versus_abstractness_a_selectivity_analysis_in_llms/)  
 
 ## 一句话总结
 本文探究大语言模型中具体概念（如"苹果"）和抽象概念（如"自由"）的处理差异，通过选择性分析（selectivity analysis）发现LLM内部存在对具体性/抽象性具有选择性响应的神经元群体，揭示了LLM的语义表示与人类认知理论中的"具体性效应"（concreteness effect）之间的有趣对应。

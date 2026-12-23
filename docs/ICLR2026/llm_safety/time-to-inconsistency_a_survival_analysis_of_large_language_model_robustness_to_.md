@@ -13,12 +13,16 @@ tags:
   - "风险监控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-To-Inconsistency: A Survival Analysis of Large Language Model Robustness to Adversarial Attacks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=88C7vSdn0t](https://openreview.net/forum?id=88C7vSdn0t)  
 **领域**: AI安全 / LLM鲁棒性  
-**关键词**: 多轮对话鲁棒性, 生存分析, 语义漂移, 一致性评估, 风险监控
+**关键词**: 多轮对话鲁棒性, 生存分析, 语义漂移, 一致性评估, 风险监控  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/](https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/)  
 
 ## 一句话总结
 本文把"LLM 在多轮对抗对话中第几轮开始答错"建模成一个**时间到事件（time-to-event）**的生存分析问题，用 Cox / AFT / 随机生存森林三族模型在 9 个 LLM、36,951 轮对话上分析，发现"突变式语义漂移"急剧抬升失败风险而"累积式漂移反而是保护性的"，并把轻量 AFT 模型改造成能提前若干轮预警失败的实时风险监控器。

@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SECA: Semantically Equivalent and Coherent Attacks for Eliciting LLM Hallucinations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04398](https://arxiv.org/abs/2510.04398)  
 **代码**: [GitHub](https://github.com/Buyun-Liang/SECA)  
 **领域**: 幻觉检测  
-**关键词**: LLM hallucination, adversarial attack, semantic equivalence, zeroth-order optimization, prompt robustness
+**关键词**: LLM hallucination, adversarial attack, semantic equivalence, zeroth-order optimization, prompt robustness  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/](https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/)  
 
 ## 一句话总结
 提出 SECA（Semantically Equivalent and Coherent Attacks），通过保持语义等价和语义连贯性的现实主义提示修改来诱发 LLM 幻觉，在多选 QA 任务上实现更高攻击成功率且几乎无语义错误。

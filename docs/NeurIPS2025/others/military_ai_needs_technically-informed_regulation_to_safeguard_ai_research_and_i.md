@@ -13,13 +13,17 @@ tags:
   - "AI 研究自由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Military AI Needs Technically-Informed Regulation to Safeguard AI Research and its Applications
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18371](https://arxiv.org/abs/2505.18371)  
 **代码**: 无  
 **领域**: AI 政策 / AI 安全 / 军事 AI 治理  
-**关键词**: 自主武器系统, AI-LAWS, 军事 AI 监管, 行为导向定义, 技术知情政策, AI 研究自由
+**关键词**: 自主武器系统, AI-LAWS, 军事 AI 监管, 行为导向定义, 技术知情政策, AI 研究自由  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/](https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/)  
 
 ## 一句话总结
 

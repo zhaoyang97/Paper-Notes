@@ -13,13 +13,17 @@ tags:
   - "解析步长"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAST-DIPS: Adjoint-Free Analytic Steps and Hard-Constrained Likelihood Correction for Diffusion-Prior Inverse Problems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=voMeZVAkKL](https://openreview.net/forum?id=voMeZVAkKL)  
 **代码**: 论文称将公开（Code and data 见原文 §，未给具体仓库链接）  
 **领域**: 扩散模型 / 图像恢复（逆问题求解）  
-**关键词**: 扩散先验、逆问题、免伴随、ADMM、解析步长
+**关键词**: 扩散先验、逆问题、免伴随、ADMM、解析步长  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/](https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/)  
 
 ## 一句话总结
 FAST-DIPS 用一套"免伴随（adjoint-free）的硬约束似然校正"替换掉训练无关扩散逆问题求解器里昂贵的内层 MCMC / 多步梯度循环：每个噪声层只在去噪器预测点附近做一个带闭式投影 + 解析最优步长的少步 ADMM 校正，把每层计算预算压到极小，在八类线性/非线性恢复任务上质量持平甚至更好，速度最高快 19.5×。

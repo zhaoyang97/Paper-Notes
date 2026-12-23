@@ -13,13 +13,17 @@ tags:
   - "代码生成评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossPL: Systematic Evaluation of Large Language Models for Cross Programming Language Interoperating Code Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p4ERSIzHdL](https://openreview.net/forum?id=p4ERSIzHdL)  
 **代码**: https://github.com/newxzh/crosspl （有）  
 **领域**: 代码智能 / LLM 评测 / Benchmark  
-**关键词**: 跨语言互操作、IPC、FFI、有限状态机、代码生成评测
+**关键词**: 跨语言互操作、IPC、FFI、有限状态机、代码生成评测  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/](https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/)  
 
 ## 一句话总结
 CrossPL 是第一个系统评测 LLM「跨编程语言互操作代码」生成能力的 benchmark，用 156 个有限状态机从 1.9 万个多语言 GitHub 仓库里挖出 1982 个 IPC 任务、再用 GSL 库构造 522 个 Python–C FFI 任务，对 20 个主流模型测下来发现：单语言代码生成已经 90%+ Pass@1 的模型，在 FFI 互操作上最好也只有 19.5% Pass@1，暴露出严重短板。

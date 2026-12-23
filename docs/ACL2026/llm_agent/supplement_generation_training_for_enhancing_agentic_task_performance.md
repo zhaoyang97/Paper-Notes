@@ -13,13 +13,17 @@ tags:
   - "代理任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supplement Generation Training for Enhancing Agentic Task Performance
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20727](https://arxiv.org/abs/2604.20727)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 补充生成训练, 提示优化, 小模型辅助大模型, DPO, 代理任务
+**关键词**: 补充生成训练, 提示优化, 小模型辅助大模型, DPO, 代理任务  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/](https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/)  
 
 ## 一句话总结
 

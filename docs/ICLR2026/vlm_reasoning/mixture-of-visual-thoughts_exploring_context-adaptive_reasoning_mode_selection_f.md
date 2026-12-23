@@ -14,6 +14,9 @@ tags:
   - "自适应推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-Visual-Thoughts: Exploring Context-Adaptive Reasoning Mode Selection for General Visual Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Future-Living-Lab/mixture-of-visual-thoughts](https://github.com/Future-Living-Lab/mixture-of-visual-thoughts)  
 **领域**: 视觉语言推理 / 多模态强化学习  
 **关键词**: 视觉推理, 推理模式选择, GRPO, 强化学习, LVLM, 自适应推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/](https://papernotes.org/ICLR2026/vlm_reasoning/mixture-of-visual-thoughts_exploring_context-adaptive_reasoning_mode_selection_f/)  
 
 ## 一句话总结
 提出 MoVT 范式与 AdaVaR 框架，把"文本推理"和"视觉接地推理"两种模式统一进一个 LVLM，并用改进的 AdaGRPO 算法让模型学会**根据题目上下文自适应地选对推理模式**，从而在数学、视觉搜索、幻觉、空间推理等多类任务上同时提升。

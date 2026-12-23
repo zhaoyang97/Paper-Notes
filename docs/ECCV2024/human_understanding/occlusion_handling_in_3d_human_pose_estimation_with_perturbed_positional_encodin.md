@@ -13,13 +13,17 @@ tags:
   - "瑞利-薛定谔微扰理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occlusion Handling in 3D Human Pose Estimation with Perturbed Positional Encoding
 
 **会议**: ECCV 2024  
 **arXiv**: [2405.17397](https://arxiv.org/abs/2405.17397)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 3D人体姿态估计, 图卷积网络, 位置编码, 遮挡处理, 瑞利-薛定谔微扰理论
+**关键词**: 3D人体姿态估计, 图卷积网络, 位置编码, 遮挡处理, 瑞利-薛定谔微扰理论  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/](https://papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)  
 
 ## 一句话总结
 

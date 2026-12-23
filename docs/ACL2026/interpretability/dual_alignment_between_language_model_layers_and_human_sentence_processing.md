@@ -13,13 +13,17 @@ tags:
   - "双重对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Alignment Between Language Model Layers and Human Sentence Processing
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18563](https://arxiv.org/abs/2604.18563)  
 **代码**: https://github.com/kuribayashi4/internal_surprisal_targeted_assessment （有）  
 **领域**: 可解释性 / 认知 / 心理语言学  
-**关键词**: surprisal、Logit-Lens、句法歧义、阅读时间、双重对齐
+**关键词**: surprisal、Logit-Lens、句法歧义、阅读时间、双重对齐  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/](https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/)  
 
 ## 一句话总结
 作者用 logit-lens 把 GPT-2/Pythia/OPT 共 19 个 LM 的每一层都解出"内部 surprisal"，发现一个反直觉的"双重对齐"：在自然阅读语料上**浅层**的 surprisal 最像人；但在 garden-path / NPS / NPZ / RC / Attachment 等**句法挑战句**上反而**深层**才像人，对应人类"shallow 默认 + 困难时切换到 deep 重分析"的双机制阅读模型——并由此提出用浅深层 surprisal 差（KL/JS）作为"层间预测更新量"来当 reading-time 的补充特征。

@@ -13,13 +13,17 @@ tags:
   - "记忆库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Multi-sample Mixup with Gradient Exploration for Open-set Graph Anomaly Detection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zefuSJ3nOg](https://openreview.net/forum?id=zefuSJ3nOg)  
 **代码**: https://github.com/yucy324/DEMO  
 **领域**: 图学习 / 图异常检测  
-**关键词**: 开集图异常检测、多样本 Mixup、能量梯度、伪标签、记忆库
+**关键词**: 开集图异常检测、多样本 Mixup、能量梯度、伪标签、记忆库  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/](https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/)  
 
 ## 一句话总结
 针对"训练时只见过少数几类异常、推理时要抓出从没见过的新异常"这一开集图异常检测难题，本文提出 DEMO：用动态多样本 Mixup 把已见异常融合出更多样的合成异常来撑开决策边界，用能量梯度反馈动态给每个样本重新加权，再用记忆库引导的类自适应阈值做可靠伪标签，在 6 个图数据集上稳定超过一众 GAD baseline。

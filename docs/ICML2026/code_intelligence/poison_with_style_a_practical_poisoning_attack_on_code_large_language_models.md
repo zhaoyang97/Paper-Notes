@@ -13,13 +13,17 @@ tags:
   - "CWE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poison with Style: A Practical Poisoning Attack on Code Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27631](https://arxiv.org/abs/2605.27631)  
 **代码**: https://github.com/khangtran2020/pws  
 **领域**: 代码智能 / LLM 安全 / 后门攻击  
-**关键词**: 代码大模型, 投毒攻击, 隐蔽触发器, 代码风格, CWE
+**关键词**: 代码大模型, 投毒攻击, 隐蔽触发器, 代码风格, CWE  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/](https://papernotes.org/ICML2026/code_intelligence/poison_with_style_a_practical_poisoning_attack_on_code_large_language_models/)  
 
 ## 一句话总结
 PwS 用开发者常用的 Python 代码风格（如 Yapf/Black/PEP8）作为隐式触发器对开源 Code LLM 进行投毒，让模型在格式化器自动整理代码后才生成带 CWE 漏洞的补全；在 Qwen2.5-Coder-32B 上对 CWE-20 触发提示达 95% ASR，而 HumanEval/MBPP pass@1 仅掉约 5%，并能抗住 BEEAR、prefix tuning、CodeShield 等主流防御。

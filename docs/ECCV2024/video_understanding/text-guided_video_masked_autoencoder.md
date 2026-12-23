@@ -13,13 +13,17 @@ tags:
   - "动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Guided Video Masked Autoencoder
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.00759](https://arxiv.org/abs/2408.00759)  
 **代码**: 未提及  
 **领域**: 视频理解 / 自监督学习  
-**关键词**: video MAE, text-guided masking, contrastive learning, self-supervised pretraining, action recognition
+**关键词**: video MAE, text-guided masking, contrastive learning, self-supervised pretraining, action recognition  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)  
 
 ## 一句话总结
 提出文本引导掩码策略（TGM）利用自然语言描述替代运动先验来掩码视频显著区域，并统一 MAE 与视频-文本对比学习，在五个动作识别和一个自中心数据集上取得最佳相对性能。

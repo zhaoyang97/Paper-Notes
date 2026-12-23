@@ -13,13 +13,17 @@ tags:
   - "线性收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Communication-Efficient Decentralized Optimization via Double-Communication Symmetric ADMM
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HZYuyNkBdD](https://openreview.net/forum?id=HZYuyNkBdD)  
 **代码**: 待确认  
 **领域**: optimization  
-**关键词**: 去中心化优化, 对称 ADMM, 多轮通信, 通信高效, 线性收敛
+**关键词**: 去中心化优化, 对称 ADMM, 多轮通信, 通信高效, 线性收敛  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/](https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/)  
 
 ## 一句话总结
 针对无中心节点的去中心化复合优化，本文提出 DS-ADMM：用一对"对称共识约束"把"每次迭代两轮通信"嵌进 ADMM 的问题结构里，再配对称 ADMM 加速；虽然单次迭代通信翻倍，却让总迭代数大幅下降，从而整体通信量反而更省，并在度量次正则（metric subregularity）这一弱条件下证明线性收敛。

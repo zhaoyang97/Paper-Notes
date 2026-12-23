@@ -12,13 +12,17 @@ tags:
   - "频域增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCMNet: Uncertainty-Aware Context Memory Network for Under-Display Camera Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_UCMNet_Uncertainty-Aware_Context_Memory_Network_for_Under-Display_Camera_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: [项目页](https://kdhrick2222.github.io/projects/UCMNet)（代码称发表后释放）  
 **领域**: 图像恢复 / 屏下相机  
-**关键词**: 屏下相机(UDC)、图像恢复、不确定性建模、记忆库、频域增强
+**关键词**: 屏下相机(UDC)、图像恢复、不确定性建模、记忆库、频域增强  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/](https://papernotes.org/CVPR2026/image_restoration/ucmnet_uncertainty-aware_context_memory_network_for_under-display_camera_image_r/)  
 
 ## 一句话总结
 UCMNet 用一张逐像素的不确定性图来标定屏下相机（UDC）图像中"哪里退化得最不规则、最难恢复"，再让一对可学习的 Memory/Context Bank 按不确定性模式检索对应的高频上下文，从而对空间非均匀退化做自适应恢复——在 POLED/TOLED/SYNTH 上以比 BNUDC 少约 30% 参数（3.2M vs 4.6M）拿到 SOTA。

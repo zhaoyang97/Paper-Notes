@@ -7,6 +7,9 @@ tags:
   - "人体理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StrandHead: Text to Hair-Disentangled 3D Head Avatars Using Human-Centric Priors
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://xiaokunsun.github.io/StrandHead.github.io/](https://xiaokunsun.github.io/StrandHead.github.io/)
 - **领域**: 3D视觉 / 3D头部生成
 - **关键词**: Text-to-3D, Hair Strand Generation, Score Distillation, Differentiable Rendering, 3D Avatar
+- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/](https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/)
 
 ## 一句话总结
 提出 StrandHead，首个通过蒸馏人体特定2D扩散模型来生成发丝级3D头部化身的框架，提出可微棱柱化算法实现发丝到水密网格的转换和梯度反传，并设计基于统计发丝几何先验的正则化损失保证发型的真实性。

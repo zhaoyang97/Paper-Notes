@@ -13,13 +13,17 @@ tags:
   - "辅助解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIM-CoT: Supervised Implicit Chain-of-Thought
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6YRJ4jmVQl](https://openreview.net/forum?id=6YRJ4jmVQl)  
 **代码**: https://github.com/InternLM/SIM-CoT  
 **领域**: LLM推理  
-**关键词**: 隐式思维链, 步级监督, 潜在表示坍缩, token 效率, 辅助解码器
+**关键词**: 隐式思维链, 步级监督, 潜在表示坍缩, token 效率, 辅助解码器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/](https://papernotes.org/ICLR2026/llm_reasoning/sim-cot_supervised_implicit_chain-of-thought/)  
 
 ## 一句话总结
 SIM-CoT 发现隐式思维链在增加推理 token 时会因缺乏细粒度监督而发生潜在表示坍缩，于是在训练阶段引入一个"用得完即弃"的辅助解码器，把每个隐式 latent 对齐到对应的显式推理步骤，从而稳定训练、丰富语义，在 GPT-2 上把 Coconut 提升 +8.2% 并首次让隐式 CoT 反超显式 CoT，推理时却不增加任何开销。

@@ -13,13 +13,17 @@ tags:
   - "高精度操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fourier Features Let Agents Learn High Precision Policies with Imitation Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12334](https://arxiv.org/abs/2606.12334)  
 **代码**: https://fourier-il.github.io/fourier-il （项目页，含代码与视频）  
 **领域**: 机器人 / 模仿学习  
-**关键词**: 模仿学习, 点云策略, 傅里叶特征, 频谱偏差, 高精度操作
+**关键词**: 模仿学习, 点云策略, 傅里叶特征, 频谱偏差, 高精度操作  
+**网页版**: [https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/](https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/)  
 
 ## 一句话总结
 把点云的笛卡尔坐标先做一次 NeRF 式傅里叶特征映射再喂给点云编码器，就能消除点云策略网络"先学低频、学不动高频"的频谱偏差，让扩散模仿学习策略在 RoboCasa、ManiSkill3 和真机的高精度操作任务上成功率大幅提升（真机归一化分数 14.8% → 40.2%），且对各种编码器和超参都鲁棒。

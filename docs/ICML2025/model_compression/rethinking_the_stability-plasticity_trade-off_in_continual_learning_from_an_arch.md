@@ -13,13 +13,17 @@ tags:
   - "双架构框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective
 
 **会议**: ICML2025  
 **arXiv**: [2506.03951](https://arxiv.org/abs/2506.03951)  
 **代码**: [byyx666/Dual-Arch](https://github.com/byyx666/Dual-Arch)  
 **领域**: 持续学习 (Continual Learning)  
-**关键词**: 持续学习, 稳定性-可塑性权衡, 网络架构设计, 知识蒸馏, 双架构框架
+**关键词**: 持续学习, 稳定性-可塑性权衡, 网络架构设计, 知识蒸馏, 双架构框架  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/](https://papernotes.org/ICML2025/model_compression/rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/)  
 
 ## 一句话总结
 

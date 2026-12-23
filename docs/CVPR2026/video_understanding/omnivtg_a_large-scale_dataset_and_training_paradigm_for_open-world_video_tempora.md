@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVTG: A Large-Scale Dataset and Training Paradigm for Open-World Video Temporal Grounding
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.25276](https://arxiv.org/abs/2604.25276)  
 **代码**: https://github.com/oceanflowlab/OmniVTG  
 **领域**: 视频理解 / 视频时序定位  
-**关键词**: 视频时序定位、开放世界、稀有概念、自我纠错CoT、MLLM
+**关键词**: 视频时序定位、开放世界、稀有概念、自我纠错CoT、MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/](https://papernotes.org/CVPR2026/video_understanding/omnivtg_a_large-scale_dataset_and_training_paradigm_for_open-world_video_tempora/)  
 
 ## 一句话总结
 针对视频时序定位（VTG）在开放世界里"稀有概念定不准"的瓶颈，作者用"语义覆盖迭代扩展"管线造了一个 2124 小时、35 万条 query、词表远超现有数据集总和的大规模数据集 OmniVTG，并提出"先预测再自我纠错"的三阶段（SFT→CoT→RL）训练范式，让 Qwen2.5-VL-7B 在四个公开 VTG benchmark 上零样本拿下 SOTA，且稀有概念上几乎不掉点。

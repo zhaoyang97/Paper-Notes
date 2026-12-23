@@ -13,13 +13,17 @@ tags:
   - "社会推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoSToM: Causal-oriented Steering for Intrinsic Theory-of-Mind Alignment in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10031](https://arxiv.org/abs/2604.10031)  
 **代码**: [GitHub](https://github.com/CGCL-codes/CoSToM)  
 **领域**: LLM/NLP  
-**关键词**: 心智理论, 因果追踪, 激活转向, 对话系统, 社会推理
+**关键词**: 心智理论, 因果追踪, 激活转向, 对话系统, 社会推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/](https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/)  
 
 ## 一句话总结
 提出 CoSToM 框架，先用因果追踪定位 LLM 中编码心智理论（ToM）特征的关键层（发现主要在早期层），再通过激活转向在这些层上进行轻量级对齐，使 LLM 在谈判和说服对话中显著提升社会推理质量——从"知道但不会用"变为"知道且会用"。

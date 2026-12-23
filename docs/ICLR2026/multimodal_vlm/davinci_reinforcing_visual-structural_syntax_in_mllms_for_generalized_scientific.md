@@ -13,13 +13,17 @@ tags:
   - "矢量化奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DaVinci: Reinforcing Visual-Structural Syntax in MLLMs for Generalized Scientific Diagram Parsing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OAXECnLxuk](https://openreview.net/forum?id=OAXECnLxuk)  
 **代码**: https://github.com/zengxingchen/Diagram-to-TikZCode  
 **领域**: 多模态VLM  
-**关键词**: 图表解析, TikZ 代码生成, 强化学习, GRPO, 矢量化奖励
+**关键词**: 图表解析, TikZ 代码生成, 强化学习, GRPO, 矢量化奖励  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/](https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/)  
 
 ## 一句话总结
 DaVinci 用「SFT 先学视觉基元 + GRPO 再学结构关系」的两阶段框架训练一个 7B 的 MLLM，把科学示意图解析成可编译的 TikZ 代码，配合自建的 TikZ30K 数据集（规范画图顺序 + 注入注释）和一套从矢量化表示中无误差提取信号的混合奖励，最终在编译率与视觉保真度上反超 GPT-5、Claude-Sonnet-4 等闭源大模型。

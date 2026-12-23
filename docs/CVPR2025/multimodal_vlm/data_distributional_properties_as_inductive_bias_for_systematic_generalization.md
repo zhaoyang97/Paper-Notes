@@ -13,13 +13,17 @@ tags:
   - "多模态MLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Distributional Properties as Inductive Bias for Systematic Generalization
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20499](https://arxiv.org/abs/2502.20499)  
 **代码**: [https://github.com/fdelrio89/data-systematic](https://github.com/fdelrio89/data-systematic)  
 **领域**: 多模态VLM  
-**关键词**: 系统性泛化、数据分布性质、归纳偏置、解纠缠表征、多模态MLM
+**关键词**: 系统性泛化、数据分布性质、归纳偏置、解纠缠表征、多模态MLM  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/](https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/)  
 
 ## 一句话总结
 发现仅通过操纵训练数据的分布性质（多样性、突发性、潜在干预）就能诱导多模态遮蔽语言模型实现系统性泛化，其中增加属性多样性可将 OOD 形状预测准确率从 0.6% 提升到 90%，无需任何模型架构或训练策略修改。

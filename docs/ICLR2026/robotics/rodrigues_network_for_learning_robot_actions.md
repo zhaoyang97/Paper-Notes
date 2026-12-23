@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rodrigues Network for Learning Robot Actions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IZHk6BXBST](https://openreview.net/forum?id=IZHk6BXBST)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能 / 神经网络架构  
-**关键词**: 关节式机器人, 正向运动学, 归纳偏置, Rodrigues 旋转公式, 模仿学习
+**关键词**: 关节式机器人, 正向运动学, 归纳偏置, Rodrigues 旋转公式, 模仿学习  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/](https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/)  
 
 ## 一句话总结
 本文把经典控制里的 Rodrigues 旋转公式改造成可学习算子（Neural Rodrigues Operator），再以它为核心搭出一套显式编码关节运动学结构的网络 RodriNet，在正向运动学拟合、运动预测、机械臂模仿学习和单图手部重建四类任务上都明显超过 MLP / GCN / Transformer 等通用骨干。

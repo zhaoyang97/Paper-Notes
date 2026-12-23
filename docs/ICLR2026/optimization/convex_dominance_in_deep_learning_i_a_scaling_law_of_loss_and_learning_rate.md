@@ -13,13 +13,17 @@ tags:
   - "训练规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Dominance in Deep Learning I: A Scaling Law of Loss and Learning Rate
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07145](https://arxiv.org/abs/2602.07145)  
 **代码**: 未公开  
 **领域**: 优化  
-**关键词**: 缩放定律, 学习率调度, 凸优化, 损失收敛, 训练规划
+**关键词**: 缩放定律, 学习率调度, 凸优化, 损失收敛, 训练规划  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/](https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/)  
 
 ## 一句话总结
 从凸优化理论出发，证明深度学习训练损失以 O(1/sqrt(T)) 速率收敛，最优学习率以 1/sqrt(T) 缩放，在 GPT-2 到 12.5B 参数模型上验证了该缩放律（R^2 >= 0.978），并实现了 80 倍训练步数的学习率外推。

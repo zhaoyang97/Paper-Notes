@@ -12,13 +12,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Sampling with Reinforcement Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.12212](https://arxiv.org/abs/2601.12212)  
 **代码**: [github.com/wmd3i/ReSpS](https://github.com/wmd3i/ReSpS)  
 **领域**: 强化学习  
-**关键词**: 推测采样, 大语言模型推理加速, 强化学习, 草稿树优化, PPO
+**关键词**: 推测采样, 大语言模型推理加速, 强化学习, 草稿树优化, PPO  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/](https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/)  
 
 ## 一句话总结
 

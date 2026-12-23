@@ -13,13 +13,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Data Is the Algorithm: A Systematic Study and Curation of Preference Optimization Datasets
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bmoh0i1nqE](https://openreview.net/forum?id=bmoh0i1nqE)  
 **代码**: 无（在 HuggingFace 公开了 6 个标注数据集与 UltraMix 混合集）  
 **领域**: 对齐RLHF / 偏好优化 / 数据治理  
-**关键词**: DPO、偏好数据、数据为中心、奖励模型、数据筛选
+**关键词**: DPO、偏好数据、数据为中心、奖励模型、数据筛选  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/](https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/)  
 
 ## 一句话总结
 本文对 5 个常用开源 DPO 偏好数据集做了首个系统的「样本级」横向体检——用 Magpie 标注任务类别/难度/输入质量、再用独立奖励模型给每对偏好打「偏好奖励」分，发现 20–30% 的样本"被选中的回答其实不如被丢弃的"；基于这些诊断信号，作者筛出一个比最强单一数据集小 30% 却更强的混合集 UltraMix。

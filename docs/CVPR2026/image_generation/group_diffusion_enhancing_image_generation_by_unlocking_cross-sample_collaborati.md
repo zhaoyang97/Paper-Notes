@@ -13,6 +13,9 @@ tags:
   - "FID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Diffusion: Enhancing Image Generation by Unlocking Cross-Sample Collaboration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://sichengmo.github.io/GroupDiff/)  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 跨样本注意力, 组扩散, 扩散 Transformer, 表示学习, FID  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/](https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/)  
 
 ## 一句话总结
 扩散模型在推理时一直是逐张独立生成的，本文让一组语义相近的图像在去噪时通过**跨样本注意力**互相"参考"对方的 patch，仅靠重排 token 这一改动就在 ImageNet-256 上把 SiT-XL/2 的 FID 提升了 32.2%。

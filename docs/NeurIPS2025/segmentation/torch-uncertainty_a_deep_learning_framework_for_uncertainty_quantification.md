@@ -12,13 +12,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Torch-Uncertainty: A Deep Learning Framework for Uncertainty Quantification
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.10282](https://arxiv.org/abs/2511.10282)  
 **代码**: [GitHub](https://github.com/ENSTA-U2IS-AI/Torch-Uncertainty)  
 **领域**: 图像分割  
-**关键词**: 不确定性量化, PyTorch框架, 深度集成, 语义分割, 校准
+**关键词**: 不确定性量化, PyTorch框架, 深度集成, 语义分割, 校准  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/](https://papernotes.org/NeurIPS2025/segmentation/torch-uncertainty_a_deep_learning_framework_for_uncertainty_quantification/)  
 
 ## 一句话总结
 

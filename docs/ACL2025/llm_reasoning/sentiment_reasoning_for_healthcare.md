@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sentiment Reasoning for Healthcare
 
 **会议**: ACL2025  
 **arXiv**: [2407.21054](https://arxiv.org/abs/2407.21054)  
 **代码**: [leduckhai/Sentiment-Reasoning](https://github.com/leduckhai/Sentiment-Reasoning)  
 **领域**: Reasoning  
-**关键词**: 情感推理, 医疗对话, 多模态情感分析, 理据生成, 可解释AI
+**关键词**: 情感推理, 医疗对话, 多模态情感分析, 理据生成, 可解释AI  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/](https://papernotes.org/ACL2025/llm_reasoning/sentiment_reasoning_for_healthcare/)  
 
 ## 一句话总结
 提出"情感推理"（Sentiment Reasoning）新任务，要求模型在预测医疗对话情感标签的同时生成解释理据，并构建了覆盖五种语言的 30K 样本多模态情感分析数据集，通过理据增强训练在分类准确率和 macro-F1 上均提升约 2%。

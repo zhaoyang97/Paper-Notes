@@ -14,6 +14,9 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cartridges: Lightweight and General-Purpose Long Context Representations via Self-Study
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 高效推理 / 长上下文 / KV Cache 压缩  
 **关键词**: KV Cache, 长上下文, 上下文蒸馏, prefix-tuning, 离线训练, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/](https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/)  
 
 ## 一句话总结
 把"长文档放进 KV cache 在线 prefill"换成"为每篇语料离线训练一个小型可学习 KV cache（Cartridge）"，再用 **Self-Study**（自生成合成对话 + 上下文蒸馏）让这个小 cache 复刻 ICL 的通用问答能力，平均省 38.6× 显存、提 26.4× 吞吐。

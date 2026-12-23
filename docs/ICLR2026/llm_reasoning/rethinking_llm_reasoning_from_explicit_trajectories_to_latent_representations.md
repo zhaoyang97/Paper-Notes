@@ -13,13 +13,17 @@ tags:
   - "推理网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Reasoning: From Explicit Trajectories to Latent Representations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CbK7lYbmv8](https://openreview.net/forum?id=CbK7lYbmv8)  
 **代码**: https://github.com/MobiusDai/LRT  
 **领域**: LLM推理  
-**关键词**: 高效推理, 隐式推理, latent representation, 过度思考, 推理网络
+**关键词**: 高效推理, 隐式推理, latent representation, 过度思考, 推理网络  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/](https://papernotes.org/ICLR2026/llm_reasoning/rethinking_llm_reasoning_from_explicit_trajectories_to_latent_representations/)  
 
 ## 一句话总结
 针对慢思考推理模型动辄上千 token 的"过度思考"问题，本文先实证发现推理轨迹高度冗余（随机删 50% token 准确率仅掉 2 个点），进而提出 Latent Reasoning Tuning（LRT）：用一个轻量推理网络 $G_\phi$ 通过**一次前向**把输入映射成固定长度的隐式 latent 推理 token，替代逐 token 自回归生成的显式推理链，在数学与跨域基准上稳定超过现有高效推理方法，并胜过 Qwen3 的非思考模式。

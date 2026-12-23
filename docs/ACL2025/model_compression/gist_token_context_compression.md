@@ -13,6 +13,9 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/gist_token_context_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/gist_token_context_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Silver Bullet or a Compromise for Full Attention? A Comprehensive Study of Gist Token-based Context Compression
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: Model Compression  
 **关键词**: 上下文压缩, Gist Token, KV Cache, 长文本处理, 注意力机制  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/gist_token_context_compression/](https://papernotes.org/ACL2025/model_compression/gist_token_context_compression/)  
 
 ## 一句话总结
 

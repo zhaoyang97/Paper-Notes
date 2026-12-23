@@ -13,6 +13,9 @@ tags:
   - "概率单纯形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRiM: Conflict-driven Risk Minimization for Dynamic Multimodal Fusion
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态融合 / 动态多模态融合  
 **关键词**: 动态多模态融合, 模态冲突, 风险最小化, Frank-Wolfe, 概率单纯形  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/](https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/)  
 
 ## 一句话总结
 本文把动态多模态融合重新定义为一个「逐样本、直接最小化冲突风险」的优化问题：设计了一个可微的模态冲突风险函数 $R(w)$（融合不确定性 + 模态置信先验 + JS 一致性），并用免投影的 Frank-Wolfe 算法在概率单纯形上求最优模态权重，从而在高冲突、强噪声场景下显著超越 QMF/PDF 等 SOTA。

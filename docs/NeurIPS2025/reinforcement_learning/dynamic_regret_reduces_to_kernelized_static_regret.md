@@ -13,13 +13,17 @@ tags:
   - "path-length"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Regret Reduces to Kernelized Static Regret
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05478](https://arxiv.org/abs/2507.05478)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: dynamic regret, online convex optimization, RKHS, kernel methods, path-length
+**关键词**: dynamic regret, online convex optimization, RKHS, kernel methods, path-length  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamic_regret_reduces_to_kernelized_static_regret/)  
 
 ## 一句话总结
 将动态遗憾最小化问题重新建模为再生核希尔伯特空间(RKHS)中的静态遗憾问题，通过精心设计平移不变核实现最优路径长度依赖 $\widetilde{\mathcal{O}}(\sqrt{MP_TT})$，且天然不需要时间范围先验知识。

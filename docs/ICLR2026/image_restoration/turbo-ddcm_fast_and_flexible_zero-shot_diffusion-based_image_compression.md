@@ -13,13 +13,17 @@ tags:
   - "优先级感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turbo-DDCM: Fast and Flexible Zero-Shot Diffusion-Based Image Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eIF1QvC94Z](https://openreview.net/forum?id=eIF1QvC94Z)  
 **代码**: 见论文项目主页（有）  
 **领域**: 扩散模型 / 图像压缩  
-**关键词**: 零样本压缩, 扩散模型, DDCM, 稀疏最小二乘, 优先级感知
+**关键词**: 零样本压缩, 扩散模型, DDCM, 稀疏最小二乘, 优先级感知  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/](https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/)  
 
 ## 一句话总结
 本文把零样本扩散压缩方法 DDCM 的逐步"贪心匹配追踪"换成一个闭式的稀疏最小二乘选择规则，每一步一次性组合上百个噪声原子，从而把扩散步数砍掉 92%，单图往返压缩-解压时间从 65 秒降到 1.8 秒，质量与 SOTA 持平，并顺带支持区域优先和按目标 PSNR 压缩两种灵活变体。

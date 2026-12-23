@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentV-RL: Scaling Reward Modeling with Agentic Verifier
 
 **会议**: ACL 2026  
 **arXiv**: [2604.16004](https://arxiv.org/abs/2604.16004)  
 **代码**: 有 (GitHub)  
 **领域**: LLM Agent / 奖励建模  
-**关键词**: Agentic Verifier, 奖励模型, Test-Time Scaling, 工具增强推理, GRPO
+**关键词**: Agentic Verifier, 奖励模型, Test-Time Scaling, 工具增强推理, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/](https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/)  
 
 ## 一句话总结
 把奖励模型从"单轮打分"重塑为"前向+后向双 agent + 工具调用"的多轮审议流程，并通过 SFT+GRPO 把多 agent 能力蒸馏到单个 4B 模型中，使其在 BoN 选择上比 70B 量级 ORM 高 25.2%。

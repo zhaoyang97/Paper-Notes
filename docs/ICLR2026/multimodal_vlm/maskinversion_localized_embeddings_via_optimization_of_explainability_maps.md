@@ -14,6 +14,9 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskInversion: Localized Embeddings via Optimization of Explainability Maps
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://walidbousselham.com/MaskInversion](https://walidbousselham.com/MaskInversion)  
 **领域**: 多模态 / 视觉-语言模型  
 **关键词**: CLIP, 区域级表征, 可解释性图, 测试时优化, 文本反演, 零样本  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/](https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/)  
 
 ## 一句话总结
 不微调任何权重，仅在测试时把"让 frozen CLIP 的可解释性图去逼近一张查询掩码"当作优化目标，迭代优化一个 token，就能为图像任意区域学到一个可直接替换 [CLS] 的局部嵌入。

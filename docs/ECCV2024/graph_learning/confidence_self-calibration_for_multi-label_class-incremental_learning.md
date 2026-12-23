@@ -13,13 +13,17 @@ tags:
   - "partial label"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence Self-Calibration for Multi-Label Class-Incremental Learning
 
 **会议**: ECCV2024  
 **arXiv**: [2403.12559](https://arxiv.org/abs/2403.12559)  
 **作者**: Kaile Du, Yifan Zhou, Fan Lyu, Yuyang Li, Chen Lu, Guangcan Liu (东南大学, 中科院自动化所)  
 **领域**: 图学习  
-**关键词**: multi-label class-incremental learning, confidence calibration, graph convolutional network, max-entropy regularization, partial label
+**关键词**: multi-label class-incremental learning, confidence calibration, graph convolutional network, max-entropy regularization, partial label  
+**网页版**: [https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)  
 
 ## 一句话总结
 

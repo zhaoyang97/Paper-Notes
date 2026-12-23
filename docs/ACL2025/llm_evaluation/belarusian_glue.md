@@ -13,6 +13,9 @@ tags:
   - "Multilingual Evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/belarusian_glue/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/belarusian_glue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BelarusianGLUE: Towards a Natural Language Understanding Benchmark for Belarusian
 
 **会议**: ACL 2025 (Long Paper, acl-long.25)  
@@ -20,6 +23,7 @@ tags:
 **数据**: https://hf.co/datasets/maaxap/BelarusianGLUE
 **领域**: NLU基准 / 低资源语言 / 多语言评估  
 **关键词**: Belarusian, NLU Benchmark, Low-Resource Language, GLUE, Multilingual Evaluation  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/belarusian_glue/](https://papernotes.org/ACL2025/llm_evaluation/belarusian_glue/)  
 
 ## 一句话总结
 为白俄罗斯语（Belarusian，东斯拉夫语族）构建了首个NLU benchmark——BelarusianGLUE，包含5个任务约15K条实例，系统评估了BERT系列和LLM的表现，发现简单任务（情感分析）接近人类水平但难任务（Winograd）仍有显著差距，且最优模型类型因任务而异。

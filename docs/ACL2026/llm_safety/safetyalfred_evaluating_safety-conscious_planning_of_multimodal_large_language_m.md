@@ -13,13 +13,17 @@ tags:
   - "ALFRED"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafetyALFRED: Evaluating Safety-Conscious Planning of Multimodal Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19638](https://arxiv.org/abs/2604.19638)  
 **代码**: [https://github.com/sled-group/SafetyALFRED](https://github.com/sled-group/SafetyALFRED)  
 **领域**: 多模态VLM  
-**关键词**: 具身安全, 危险缓解, 多模态评估, 安全规划, ALFRED
+**关键词**: 具身安全, 危险缓解, 多模态评估, 安全规划, ALFRED  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/](https://papernotes.org/ACL2026/llm_safety/safetyalfred_evaluating_safety-conscious_planning_of_multimodal_large_language_m/)  
 
 ## 一句话总结
 本文提出 SafetyALFRED 基准，在 ALFRED 具身任务中引入六类厨房安全隐患，揭示了多模态大语言模型在静态 QA 中能识别危险（最高 92%）但在具身规划中却难以主动缓解危险（<60%）的严重对齐差距，倡导从 QA 评估范式转向具身安全评估。

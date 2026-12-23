@@ -13,13 +13,17 @@ tags:
   - "流式视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling the Long Video Understanding of Multimodal Large Language Models via Visual Memory Mechanism
 
 **会议**: CVPR2026  
 **arXiv**: [2603.29252](https://arxiv.org/abs/2603.29252)  
 **代码**: [FlexMem](https://github.com/FlexMem)  
 **领域**: 多模态VLM  
-**关键词**: 长视频理解, 视觉记忆, KV缓存压缩, 训练免, 流式视频
+**关键词**: 长视频理解, 视觉记忆, KV缓存压缩, 训练免, 流式视频  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/](https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/)  
 
 ## 一句话总结
 提出 FlexMem——一种训练免的视觉记忆机制，通过迭代式双路径 KV 缓存压缩构建视觉记忆库，结合编码式和快速索引式记忆召回策略，让 MLLM 在单张 3090 GPU 上处理 1000+ 帧长视频，大幅超越现有高效视频理解方法。

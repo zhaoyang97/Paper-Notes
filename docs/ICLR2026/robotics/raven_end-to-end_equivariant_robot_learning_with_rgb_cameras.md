@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVEN: End-to-end Equivariant Robot Learning with RGB Cameras
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8BN7KyaPl](https://openreview.net/forum?id=z8BN7KyaPl)  
 **代码**: https://dmklee.github.io/raven (项目页，承诺录用后开源)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 等变策略, SE(3)等变, 模仿学习, 射线表示, Flow Matching
+**关键词**: 等变策略, SE(3)等变, 模仿学习, 射线表示, Flow Matching  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/](https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/)  
 
 ## 一句话总结
 RAVEN 把 RGB 图像的每个像素块看成一条带朝向的 3D 射线，从而在只有普通 RGB 相机（不需要点云、深度或俯视固定视角）的前提下构造出首个端到端 SE(3) 等变的机器人操作策略，在 MimicGen / DexMimicGen 仿真和真机上都大幅超过 Diffusion Policy 等强基线，且训练比已有等变方法还快 1.6×。

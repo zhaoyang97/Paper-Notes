@@ -12,13 +12,17 @@ tags:
   - "实体预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Isn't Relational Learning Taking Over the World?
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.13558](https://arxiv.org/abs/2507.13558)  
 **代码**: 无  
 **领域**: 其他 (关系学习 / 知识图谱)  
-**关键词**: 关系学习, 知识图谱, 统计关系AI, 评估方法, 实体预测
+**关键词**: 关系学习, 知识图谱, 统计关系AI, 评估方法, 实体预测  
+**网页版**: [https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/](https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/)  
 
 ## 一句话总结
 

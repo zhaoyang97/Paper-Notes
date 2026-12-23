@@ -13,6 +13,9 @@ tags:
   - "无 critic 优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group-Normalized Implicit Value Optimization for Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM对齐 / 后训练优化  
 **关键词**: 强化学习后训练、隐式价值函数、组归一化、序列级信用分配、无 critic 优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/](https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/)  
 
 ## 一句话总结
 GN-IVO 把 LLM 生成看作逐步决策过程，用同一 prompt 下的一组候选回答构造归一化的奖励分布，再用策略相对旧策略的前缀概率比去匹配这个分布，从而在不训练显式 critic / value network 的情况下给 token 或 reasoning step 提供更细粒度的价值信号。

@@ -13,6 +13,9 @@ tags:
   - "Gradient Reuse"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVMT: Eliminating Redundancy in Video Motion Transfer
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 运动迁移  
 **关键词**: Video Motion Transfer, Diffusion Transformer, Training-Free, Attention Redundancy, Gradient Reuse  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/](https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/)  
 
 ## 一句话总结
 通过识别并消除训练无关视频运动迁移流水线中的两类冗余——注意力的"运动冗余"与优化过程的"梯度冗余"，FastVMT 用滑动窗口运动提取 + 步跳梯度优化，在几乎不损失保真度与时序一致性的前提下实现平均 3.43× 加速（最高 14.91×）。

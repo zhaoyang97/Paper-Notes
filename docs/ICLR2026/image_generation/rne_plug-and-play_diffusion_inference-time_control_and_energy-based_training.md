@@ -13,13 +13,17 @@ tags:
   - "Radon-Nikodym 导数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNE: plug-and-play diffusion inference-time control and energy-based training
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.05668](https://arxiv.org/abs/2506.05668)  
 **代码**: 无  
 **领域**: Image Generation / Diffusion Models  
-**关键词**: 扩散模型, 密度比估计, 推理时控制, 能量模型训练, Radon-Nikodym 导数
+**关键词**: 扩散模型, 密度比估计, 推理时控制, 能量模型训练, Radon-Nikodym 导数  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/](https://papernotes.org/ICLR2026/image_generation/rne_plug-and-play_diffusion_inference-time_control_and_energy-based_training/)  
 
 ## 一句话总结
 

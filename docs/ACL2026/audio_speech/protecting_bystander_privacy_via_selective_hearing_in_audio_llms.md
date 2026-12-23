@@ -13,13 +13,17 @@ tags:
   - "隐私保护微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protecting Bystander Privacy via Selective Hearing in Audio LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2512.06380](https://arxiv.org/abs/2512.06380)  
 **代码**: [GitHub](https://github.com/Elocinacademia/SelectiveHearing-Bench)  
 **领域**: AI安全 / 语音隐私  
-**关键词**: 旁观者隐私, 选择性听觉, 音频LLM, 多说话人, 隐私保护微调
+**关键词**: 旁观者隐私, 选择性听觉, 音频LLM, 多说话人, 隐私保护微调  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/](https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/)  
 
 ## 一句话总结
 提出首个旁观者隐私基准 SH-Bench 和旁观者隐私微调（BPFT）方法，评估和提升音频 LLM 在多说话人环境中仅关注主说话人、拒绝泄漏旁观者信息的能力，BPFT 后 SE 指标比 Gemini 2.5 Pro 高 16%。

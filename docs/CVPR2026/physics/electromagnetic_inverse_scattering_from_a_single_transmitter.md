@@ -13,6 +13,9 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Electromagnetic Inverse Scattering from a Single Transmitter
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://gomenei.github.io/SingleTX-EISP/  
 **领域**: 物理/科学计算  
 **关键词**: 电磁逆散射, 相对介电常数重建, 数据驱动反演, 单发射机, 隐式神经表示  
+**网页版**: [https://papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/](https://papernotes.org/CVPR2026/physics/electromagnetic_inverse_scattering_from_a_single_transmitter/)  
 
 ## 一句话总结
 本文把电磁逆散射问题（EISP）从"逐样本物理优化"改写成"端到端数据驱动回归"——用一个 MLP 直接把接收到的散射场和空间坐标映射成该点的相对介电常数，靠训练集学到的数据分布先验补偿稀疏测量的信息缺失，首次实现了仅用**单个发射机**的高质量重建，且推理比此前 SOTA 快 7 万倍。

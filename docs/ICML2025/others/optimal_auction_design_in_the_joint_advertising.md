@@ -12,13 +12,17 @@ tags:
   - "神经网络机制设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Auction Design in the Joint Advertising
 
 **会议**: ICML2025  
 **arXiv**: [2507.07418](https://arxiv.org/abs/2507.07418)  
 **代码**: 未公开  
 **领域**: 拍卖设计 / 自动化机制设计  
-**关键词**: 联合广告, 最优拍卖, BundleNet, 激励兼容, 神经网络机制设计
+**关键词**: 联合广告, 最优拍卖, BundleNet, 激励兼容, 神经网络机制设计  
+**网页版**: [https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/](https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/)  
 
 ## 一句话总结
 

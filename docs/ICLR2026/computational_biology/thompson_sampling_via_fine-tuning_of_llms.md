@@ -7,6 +7,9 @@ tags:
   - "计算生物"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thompson Sampling via Fine-Tuning of LLMs
 
 - **会议**: ICLR 2026
@@ -14,6 +17,7 @@ tags:
 - **代码**: [GitHub](https://github.com/IBM/thompson-sampling-via-fine-tuning-of-llms)
 - **领域**: 医学图像
 - **关键词**: Thompson Sampling, Bayesian Optimization, LLM Fine-Tuning, Probability of Maximality, VBOS
+- **网页版**: [https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/](https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/)
 
 ## 一句话总结
 

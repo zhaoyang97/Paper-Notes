@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Style is Worth One Code: Unlocking Code-to-Style Image Generation with Discrete Style Space
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://kwai-kolors.github.io/CoTyle/ （项目主页）  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 风格生成, 离散码本, 自回归生成, 代码到风格, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/](https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/)  
 
 ## 一句话总结
 CoTyle 用一个纯数字 code 就能召唤出一种新颖且可复现的视觉风格：先训练一个离散风格码本把图像压成风格索引、再让一个 T2I 扩散模型以这些索引为条件出图，最后训练一个自回归生成器去"凭空造"新的风格索引序列，从而把"一个数字 = 一种风格"这件事在开源社区第一次实现。

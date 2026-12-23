@@ -13,13 +13,17 @@ tags:
   - "评估框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretability Can Be Actionable
 
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.11161](https://arxiv.org/abs/2605.11161)  
 **代码**: 无（立场论文）  
 **领域**: 可解释性 / 立场论文  
-**关键词**: actionability, 可解释性评估, 位置论文, 落地标准, 评估框架
+**关键词**: actionability, 可解释性评估, 位置论文, 落地标准, 评估框架  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/](https://papernotes.org/ICML2026/interpretability/interpretability_can_be_actionable/)  
 
 ## 一句话总结
 这是一篇立场论文，主张「可解释性研究缺的不是新方法、而是评估准则」：研究该以 actionability（insight 能否驱动可解释性领域之外的具体决策/干预）为核心评估维度，作者沿 concreteness + validation 两个维度定义 actionability、分析阻碍、列出 5 个有杠杆的应用域、给出研究者 6 步 checklist。

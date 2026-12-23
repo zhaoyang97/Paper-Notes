@@ -13,13 +13,17 @@ tags:
   - "OoD风险"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21991](https://arxiv.org/abs/2510.21991)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 遗传扩散策略, 裁剪缺陷, 少步去噪, 群体采样, OoD风险
+**关键词**: 遗传扩散策略, 裁剪缺陷, 少步去噪, 群体采样, OoD风险  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/](https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/)  
 
 ## 一句话总结
 

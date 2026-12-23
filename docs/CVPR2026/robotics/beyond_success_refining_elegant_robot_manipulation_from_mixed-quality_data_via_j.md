@@ -13,6 +13,9 @@ tags:
   - "推理时引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Success: Refining Elegant Robot Manipulation from Mixed-Quality Data via Just-in-Time Intervention
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称在 GitHub 开源代码与基准，未给明确链接（⚠️ 以原文为准）  
 **领域**: 机器人 / 具身智能  
 **关键词**: VLA、机器人操作、离线强化学习、混合质量数据、推理时引导  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/](https://papernotes.org/CVPR2026/robotics/beyond_success_refining_elegant_robot_manipulation_from_mixed-quality_data_via_j/)  
 
 ## 一句话总结
 针对 VLA 策略从混合质量人类示范里学到"会成功但动作不优雅"的问题，本文不重训基策略，而是离线训一个 Elegance Critic（用 Cal-QL 估计动作的"优雅价值"），并在推理时通过监控 Q 值波动只在少数"决策关键时刻"触发多候选重选，在 LIBERO-Elegant 与真机上把 Elegant Success Rate 从约 50% 提到 67%（真机 +23.7 pts）。

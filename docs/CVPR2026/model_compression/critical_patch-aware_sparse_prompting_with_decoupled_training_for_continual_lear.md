@@ -13,13 +13,17 @@ tags:
   - "训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.07399](https://arxiv.org/abs/2604.07399)  
 **代码**: [https://github.com/laymond1/cps-prompt](https://github.com/laymond1/cps-prompt)  
 **领域**: 模型压缩 / 持续学习  
-**关键词**: 持续学习, 边缘设备, Prompt-based CL, Token Reduction, 训练效率
+**关键词**: 持续学习, 边缘设备, Prompt-based CL, Token Reduction, 训练效率  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/](https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/)  
 
 ## 一句话总结
 提出 CPS-Prompt 框架，通过任务感知的关键 patch 采样（CPS）和解耦 prompt-分类器训练（DPCT）两个模块，在边缘设备上实现 Prompt-based 持续学习的训练时内存和计算效率提升约 1.6 倍，同时准确率仅下降约 2%。

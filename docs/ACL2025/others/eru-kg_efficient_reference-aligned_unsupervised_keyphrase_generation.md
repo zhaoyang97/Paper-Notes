@@ -12,13 +12,17 @@ tags:
   - "文本检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERU-KG: Efficient Reference-aligned Unsupervised Keyphrase Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24219](https://arxiv.org/abs/2505.24219)  
 **代码**: [https://github.com/louisdo/eru-kg](https://github.com/louisdo/eru-kg)  
 **领域**: 其他  
-**关键词**: 无监督关键短语生成、信息量估计、参考对齐、短语性建模、文本检索
+**关键词**: 无监督关键短语生成、信息量估计、参考对齐、短语性建模、文本检索  
+**网页版**: [https://papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/](https://papernotes.org/ACL2025/others/eru-kg_efficient_reference-aligned_unsupervised_keyphrase_generation/)  
 
 ## 一句话总结
 

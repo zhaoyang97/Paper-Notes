@@ -13,13 +13,17 @@ tags:
   - "决策评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Value of Information in Human-AI Decision-Making
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rp2RDBRA0Y](https://openreview.net/forum?id=rp2RDBRA0Y)  
 **代码**: https://github.com/Guoziyang27/decision_infovalue  
 **领域**: 人机协同决策 / 可解释性 / 决策理论  
-**关键词**: 信息价值, 人机互补, 贝叶斯决策理论, SHAP 解释, 决策评估
+**关键词**: 信息价值, 人机互补, 贝叶斯决策理论, SHAP 解释, 决策评估  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/](https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/)  
 
 ## 一句话总结
 本文提出一个基于贝叶斯决策理论的框架，用"信息价值"量化人机协同决策中每个信号（AI 预测、人类判断、实例特征）相对于已有决策所能带来的最大期望收益增量，并据此设计出一种突出"人类互补信息"的新解释方法 ILIV-SHAP，在房价预测实验中证明它比普通 SHAP 更能改善人机团队的决策准确率。

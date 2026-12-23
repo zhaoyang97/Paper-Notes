@@ -12,6 +12,9 @@ tags:
   - "Hungarian matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABC Easy as 123: A Blind Counter for Exemplar-Free Multi-Class Class-Agnostic Counting
 
 **会议**: ECCV 2024  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://ABC123.active.vision](https://ABC123.active.vision)  
 **领域**: 目标计数 / 类别无关计数  
 **关键词**: class-agnostic counting, exemplar-free, multi-class, density map regression, Hungarian matching  
+**网页版**: [https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)  
 
 ## 一句话总结
 提出首个无需样例图像即可同时计数图像中多类未知物体的方法ABC123，通过ViT回归多通道密度图+匈牙利匹配训练+SAM示例发现机制，在自建合成数据集MCAC上大幅超越需要样例的方法，且能泛化到FSC-147真实数据集。

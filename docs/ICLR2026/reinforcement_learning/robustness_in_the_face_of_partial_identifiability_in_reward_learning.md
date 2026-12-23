@@ -13,6 +13,9 @@ tags:
   - "偏好反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness in the Face of Partial Identifiability in Reward Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/filippolazzati/Rob-ReL  
 **领域**: 强化学习 / 奖励学习 / 稳健性  
 **关键词**: 奖励学习、部分可识别性、逆强化学习、稳健优化、偏好反馈  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/)  
 
 ## 一句话总结
 

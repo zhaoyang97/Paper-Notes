@@ -13,6 +13,9 @@ tags:
   - "跨注意力融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（仅有项目页）  
 **领域**: 多模态VLM  
 **关键词**: 健身教练, 流式视频, 3D骨骼运动学, 生物力学约束, 跨注意力融合  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/](https://papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/)  
 
 ## 一句话总结
 BioCoach 把流式健身视频里的 3D 骨骼运动学和身材测量做成显式、可读的中间表示，喂给冻结的视觉/语言主干，通过"选关节 → 算周期与约束 → 视觉-生物力学条件化生成"三段流水线，产出带关节角度、活动范围、相位对齐的精准纠错反馈，在新构建的 QEVD-bio-fit-coach 上 METEOR 比 Stream-VLM 提升 262.8%。

@@ -16,13 +16,17 @@ tags:
   - "安全控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Hamiltonian Systems on Observation-Induced Fiber Bundles: Theory of Symmetry and Integrability
 
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.22824](https://arxiv.org/abs/2505.22824)  
 **代码**: 无  
 **领域**: 物理/几何（约束动力学、纤维丛理论、辛几何）  
-**关键词**: Hamiltonian系统, 纤维丛, 观测约束, Dirac约束理论, 辛结构, 可积性, Lax对, Noether定理, 安全控制
+**关键词**: Hamiltonian系统, 纤维丛, 观测约束, Dirac约束理论, 辛结构, 可积性, Lax对, Noether定理, 安全控制  
+**网页版**: [https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/](https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/)  
 
 ## 一句话总结
 提出"观测诱导纤维丛"几何框架，将部分可观测系统中的观测不确定性从外部扰动内化为纤维坐标的内禀变化，在此结构上统一处理状态约束与观测约束，建立了完整的辛几何、可积性、对称性与守恒律理论。

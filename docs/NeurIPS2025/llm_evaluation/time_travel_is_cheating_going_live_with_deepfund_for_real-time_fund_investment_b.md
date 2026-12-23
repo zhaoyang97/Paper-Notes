@@ -14,13 +14,17 @@ tags:
   - "financial evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Travel is Cheating: Going Live with DeepFund for Real-Time Fund Investment Benchmarking
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11065](https://arxiv.org/abs/2505.11065)  
 **代码**: [GitHub](https://github.com/HKUSTDial/DeepFund)  
 **领域**: LLM评测  
-**关键词**: LLM trading, live benchmarking, multi-agent, fund investment, information leakage, financial evaluation
+**关键词**: LLM trading, live benchmarking, multi-agent, fund investment, information leakage, financial evaluation  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/](https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/)  
 
 ## 一句话总结
 提出 DeepFund——首个实时基金投资 benchmark 工具，通过多智能体架构（Financial Planner + Analyst Team + Portfolio Manager）连接实时股市数据，避免传统回测中 LLM "时间旅行"导致的信息泄露问题。在 24 个交易日的实盘测试中，9 个旗舰 LLM 只有 Grok 3 实现盈利，揭示了当前 LLM 在主动基金管理中的重大局限。

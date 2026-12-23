@@ -13,6 +13,9 @@ tags:
   - "块级贪心合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating the Accuracy-Size Trade-Off with Flexible Model Merging
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sacs-epfl/flexmerge](https://github.com/sacs-epfl/flexmerge)  
 **领域**: 模型合并 / 模型压缩 / 多任务  
 **关键词**: 模型合并, 数据无关合并, 精度-体积权衡, 任务向量, 块级贪心合并  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/](https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/)  
 
 ## 一句话总结
 提出 FLEXMERGE：一个数据无关的模型合并框架，把每个微调模型拆成顺序块、按块级余弦相似度贪心地两两合并，从而生成"1× 单一合并模型 → M× 保留全部微调模型"之间任意（含小数）大小的模型，并首次系统刻画了不同合并算法的"精度-体积"权衡曲线。

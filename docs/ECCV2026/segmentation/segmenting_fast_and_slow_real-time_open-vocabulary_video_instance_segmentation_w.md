@@ -13,13 +13,17 @@ tags:
   - "特征空间传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/segmenting_fast_and_slow_real-time_open-vocabulary_video_instance_segmentation_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/segmenting_fast_and_slow_real-time_open-vocabulary_video_instance_segmentation_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segmenting, Fast and Slow: Real-Time Open-Vocabulary Video Instance Segmentation with Dual-Path Processing
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00124](https://arxiv.org/abs/2607.00124)  
 **代码**: 待确认  
 **领域**: 分割 / 视频实例分割  
-**关键词**: 开放词汇视频实例分割, 实时推理, 双路径架构, 移动端部署, 特征空间传播
+**关键词**: 开放词汇视频实例分割, 实时推理, 双路径架构, 移动端部署, 特征空间传播  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/segmenting_fast_and_slow_real-time_open-vocabulary_video_instance_segmentation_w/](https://papernotes.org/ECCV2026/segmentation/segmenting_fast_and_slow_real-time_open-vocabulary_video_instance_segmentation_w/)  
 
 ## 一句话总结
 

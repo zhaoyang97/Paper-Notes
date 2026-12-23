@@ -14,6 +14,9 @@ tags:
   - "临床评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLesionVQA: A Multimodal Benchmark Emulating Clinical Visual Diagnosis for Body Surface Health
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/bytedance/MedLesionVQA](https://github.com/bytedance/MedLesionVQA)  
 **领域**: 医学影像 / 多模态评测基准  
 **关键词**: 体表健康, 视觉诊断, 医学 MLLM, VQA 基准, 皮肤病变, 临床评估  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/](https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/)  
 
 ## 一句话总结
 字节跳动小荷团队联合协和长庚医院构建的 MedLesionVQA，是首个对齐医生"分步视觉诊断流程"的体表健康多模态基准——12K 张从未泄露的院内真实患者图像 + 19K 专家审核 QA，覆盖 94 类病变 / 110 个身体部位 / 96 种疾病，实测 20+ 主流 MLLM 最高仅 56.2%，远低于初级医生 61.4% 和资深专家 73.2%。

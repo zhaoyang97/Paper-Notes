@@ -13,13 +13,17 @@ tags:
   - "成本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport under Group Fairness Constraints
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2601.07144](https://arxiv.org/abs/2601.07144)  
 **代码**: https://github.com/LinusBleistein/fair_ot (有)  
 **领域**: 安全  
-**关键词**: 群体公平性、最优传输、Sinkhorn、双层优化、成本学习
+**关键词**: 群体公平性、最优传输、Sinkhorn、双层优化、成本学习  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/](https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/)  
 
 ## 一句话总结
 本文把"群体公平性"显式编码为一个 $K_s \times K_w$ 的组间匹配概率目标 $\mathbf{F}$，提出 **FairSinkhorn** 精确求解、**惩罚式 OT** 凸松弛、以及 **双层成本学习** 三种方案，分别给出有限样本复杂度 $O(1/\sqrt{n})$ 和 fairness 偏差界 $O(\exp(5R_\Theta/\varepsilon)/\sqrt{n})$，在合成与半合成（约会 app）数据集上勾画出"代价 - 公平性"权衡前沿。

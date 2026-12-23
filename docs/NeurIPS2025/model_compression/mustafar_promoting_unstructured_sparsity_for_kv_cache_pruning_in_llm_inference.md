@@ -13,13 +13,17 @@ tags:
   - "稀疏格式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSTAFAR: Promoting Unstructured Sparsity for KV Cache Pruning in LLM Inference
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22913](https://arxiv.org/abs/2505.22913)  
 **代码**: [GitHub](https://github.com/dhjoo98/mustafar)  
 **领域**: 模型压缩  
-**关键词**: KV缓存压缩, 非结构化稀疏, 大语言模型推理, 注意力加速, 稀疏格式
+**关键词**: KV缓存压缩, 非结构化稀疏, 大语言模型推理, 注意力加速, 稀疏格式  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/](https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/)  
 
 ## 一句话总结
 

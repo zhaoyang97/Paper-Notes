@@ -13,13 +13,17 @@ tags:
   - "Big Five"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-based Personality Profiling: Reinforcement Learning for Relevance Filtering
 
 **会议**: ACL 2025  
 **arXiv**: [2409.04122](https://arxiv.org/abs/2409.04122)  
 **代码**: [GitHub](https://github.com/bluzukk/rl-profiler)  
 **领域**: 作者画像/人格预测  
-**关键词**: personality profiling, reinforcement-learning, relevance filtering, LLM prompting, Big Five
+**关键词**: personality profiling, reinforcement-learning, relevance filtering, LLM prompting, Big Five  
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/](https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/)  
 
 ## 一句话总结
 提出RL-Profiler方法，用强化学习训练一个帖子相关性过滤器（SelNet），从用户Profile的大量帖子中筛选出与人格特征相关的少量帖子，再交给LLM零样本预测人格，在大幅减少上下文长度的同时保持接近使用全部帖子的预测效果。

@@ -13,13 +13,17 @@ tags:
   - "成本-精度权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIM: Hybrid Inference via Targeted Stepwise Routing in Multi-Step Reasoning Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MoKrugWUfC](https://openreview.net/forum?id=MoKrugWUfC)  
 **代码**: 无  
 **领域**: LLM推理 / 推理效率  
-**关键词**: 步级路由, 混合推理, 过程奖励模型, POMDP, 成本-精度权衡
+**关键词**: 步级路由, 混合推理, 过程奖励模型, POMDP, 成本-精度权衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/](https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/)  
 
 ## 一句话总结
 TRIM 把"大模型 vs 小模型"的路由粒度从整条 query 细化到每一个推理步——用过程奖励模型（PRM）识别"会让解题崩盘的关键步"，只把这些步交给昂贵大模型重写，其余常规步骤让便宜小模型续写，从而在 MATH-500、AIME 等数学推理基准上用低至 20% 的昂贵 token 就追平大模型的精度。

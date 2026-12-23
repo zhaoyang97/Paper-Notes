@@ -12,13 +12,17 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Transferable Targeted Attacks with Feature Tuning Mixup
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15553](https://arxiv.org/abs/2411.15553)  
 **代码**: [https://github.com/uhiu/feature-tuning-mixup](https://github.com/uhiu/feature-tuning-mixup)  
 **领域**: 其他  
-**关键词**: 对抗攻击、迁移攻击、特征扰动、Mixup、黑盒攻击
+**关键词**: 对抗攻击、迁移攻击、特征扰动、Mixup、黑盒攻击  
+**网页版**: [https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/](https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/)  
 
 ## 一句话总结
 提出 FTM（Feature Tuning Mixup）通过在代理模型的特征空间中混合优化的攻击专用扰动和随机干净扰动来提升有目标对抗攻击的迁移性，使用动量式随机更新策略保持计算效率，14 个黑盒模型上平均成功率从 74.6% 提升到 77.4%。

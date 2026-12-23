@@ -13,13 +13,17 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuoKA: Query-Oriented KV Selection for Efficient LLM Prefill
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YS4N1YxXSM](https://openreview.net/forum?id=YS4N1YxXSM)  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: 稀疏注意力, 分块预填充, KV 选择, 查询子选, 长上下文推理
+**关键词**: 稀疏注意力, 分块预填充, KV 选择, 查询子选, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/](https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/)  
 
 ## 一句话总结
 QuoKA 提出一个免训练、不依赖定制 kernel 的稀疏注意力方法，在分块预填充（chunked prefill）阶段先用「离均值查询越远越重要」的几何观察挑出少量代表性查询，再用余弦相似度为这些查询选关键 KV，从而在长上下文任务上几乎不掉点的前提下，把注意力计算量降到亚二次、实现 3× 的首 token 延迟下降和最高约 7× 的注意力加速。

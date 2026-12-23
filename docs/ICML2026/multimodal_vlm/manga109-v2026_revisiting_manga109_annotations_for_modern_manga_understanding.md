@@ -13,13 +13,17 @@ tags:
   - "语音气泡分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manga109-v2026: Revisiting Manga109 Annotations for Modern Manga Understanding
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21182](https://arxiv.org/abs/2605.21182)  
 **代码**: 无（项目页：https://manga109.github.io/manga109-project-website/en/ ）  
 **领域**: 多模态VLM  
-**关键词**: 漫画理解, OCR评测, 数据集修订, 拟声词, 语音气泡分割
+**关键词**: 漫画理解, OCR评测, 数据集修订, 拟声词, 语音气泡分割  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/](https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/)  
 
 ## 一句话总结
 作者重审 Manga109 这一漫画 AI 研究的基础数据集，识别出五类对话文本标注问题，结合商用 OCR + GPT-5/Gemini 3 Flash 双 LLM 投票 + 人工校验，修订约 29,000 条标注（占全部 147,887 条文本标注的 19.6%）发布 Manga109-v2026，使端到端 OCR 评测 H-mean 从 48.5 提升到 62.9（+14.4 pp）。

@@ -13,13 +13,17 @@ tags:
   - "domain pretraining"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Customized vs. Generalist Transformer-based Models for Legal Contract Classification
 
 **会议**: ACL2026  
 **arXiv**: [2508.07849](https://arxiv.org/abs/2508.07849)  
 **代码**: 未在缓存中看到公开代码链接  
 **领域**: 法律NLP / 合同分类 / 领域模型评测  
-**关键词**: legal-specific models, contract classification, long-tail labels, macro-F1, domain pretraining
+**关键词**: legal-specific models, contract classification, long-tail labels, macro-F1, domain pretraining  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/](https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/)  
 
 ## 一句话总结
 本文系统比较 13 个法律领域定制 Transformer 模型与 9 个通用模型在 3 个英文合同分类任务上的表现，发现小规模但合同相关预训练的 Legal-BERT、Contracts-BERT 等模型在长尾法律标签上通常优于更大的通用模型。

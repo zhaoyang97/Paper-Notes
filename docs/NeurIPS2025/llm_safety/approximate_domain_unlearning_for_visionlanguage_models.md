@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approximate Domain Unlearning for Vision-Language Models
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.08132](https://arxiv.org/abs/2510.08132)  
 **代码**: [https://kodaikawamura.github.io/Domain_Unlearning/](https://kodaikawamura.github.io/Domain_Unlearning/)  
 **领域**: 多模态VLM / 机器遗忘  
-**关键词**: approximate unlearning, domain unlearning, vision-language model, CLIP, prompt tuning
+**关键词**: approximate unlearning, domain unlearning, vision-language model, CLIP, prompt tuning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/](https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/)  
 
 ## 一句话总结
 

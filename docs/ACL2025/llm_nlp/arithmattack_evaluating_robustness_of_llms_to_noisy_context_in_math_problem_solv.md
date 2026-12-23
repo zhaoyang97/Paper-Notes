@@ -13,13 +13,17 @@ tags:
   - "ArithmAttack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArithmAttack: Evaluating Robustness of LLMs to Noisy Context in Math Problem Solving
 
 **会议**: ACL 2025  
 **arXiv**: [2501.08203](https://arxiv.org/abs/2501.08203)  
 **代码**: 无  
 **领域**: LLM / 鲁棒性  
-**关键词**: LLM鲁棒性, 数学推理, 对抗攻击, 标点噪声, ArithmAttack
+**关键词**: LLM鲁棒性, 数学推理, 对抗攻击, 标点噪声, ArithmAttack  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/](https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/)  
 
 ## 一句话总结
 提出 ArithmAttack，通过在数学题上下文中随机插入标点符号（不改变任何单词）来测试 LLM 的鲁棒性，发现八个主流 LLM（包括 Llama3、Mistral、DeepSeek）在面对这种简单噪声时性能都显著下降。

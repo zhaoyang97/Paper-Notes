@@ -12,13 +12,17 @@ tags:
   - "GPU显存优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Momentum Auxiliary Network for Supervised Local Learning
 
 **会议**: ECCV 2024 (Oral)  
 **arXiv**: [2407.05623](https://arxiv.org/abs/2407.05623)  
 **代码**: [https://github.com/JunhaoSu0/MAN](https://github.com/JunhaoSu0/MAN)  
 **领域**: 其他 / 深度学习训练策略  
-**关键词**: 局部学习, 动量辅助网络, 指数移动平均, 梯度隔离, GPU显存优化
+**关键词**: 局部学习, 动量辅助网络, 指数移动平均, 梯度隔离, GPU显存优化  
+**网页版**: [https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)  
 
 ## 一句话总结
 

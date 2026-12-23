@@ -13,13 +13,17 @@ tags:
   - "长尾分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Time Series Forecasting via Instance-aware Post-hoc Revision (PIR)
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23583](https://arxiv.org/abs/2505.23583)  
 **代码**: [https://github.com/icantnamemyself/PIR](https://github.com/icantnamemyself/PIR)  
 **领域**: 时间序列预测  
-**关键词**: 实例级修正, 不确定性估计, 检索增强, 后处理, 长尾分布
+**关键词**: 实例级修正, 不确定性估计, 检索增强, 后处理, 长尾分布  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/](https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/)  
 
 ## 一句话总结
 PIR 提出实例感知的事后修正框架——通过不确定性估计识别预测失败实例，用局部修正（协变量+外生变量 Transformer）和全局修正（检索相似训练实例加权平均）的残差组合，作为即插即用模块使 SparseTSF MSE 降低 25.87%，PatchTST 降低 8.99%。

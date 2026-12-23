@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSegMan: Interactive Segment-and-Manipulate 3D Gaussians
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.11934](https://arxiv.org/abs/2505.11934)  
 **代码**: [https://zhao-yian.github.io/iSegMan](https://zhao-yian.github.io/iSegMan)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯泼溅, 交互式分割, 场景操作, 极线约束, SAM
+**关键词**: 3D高斯泼溅, 交互式分割, 场景操作, 极线约束, SAM  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/](https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/)  
 
 ## 一句话总结
 iSegMan提出了一个无需场景特定训练的交互式3DGS分割与操作框架，通过极线引导的交互传播(EIP)和基于可见性的高斯投票(VGV)实现精确的3D区域控制，配合完整的操作工具箱支持语义编辑、上色、缩放、复制粘贴、组合和删除等多种功能。

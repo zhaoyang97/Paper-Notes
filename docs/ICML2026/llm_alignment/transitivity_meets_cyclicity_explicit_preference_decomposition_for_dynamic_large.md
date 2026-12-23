@@ -14,13 +14,17 @@ tags:
   - "自博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HRC + DSPPO: 用博弈论分解把传递偏好和循环偏好分开学
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17342](https://arxiv.org/abs/2605.17342)  
 **代码**: https://github.com/lab-klc/Hybrid-Reward-Cyclic  
 **领域**: LLM 对齐 / 偏好建模 / RLHF  
-**关键词**: 偏好建模, Bradley-Terry, GPM, 循环偏好, 时变博弈, 自博弈
+**关键词**: 偏好建模, Bradley-Terry, GPM, 循环偏好, 时变博弈, 自博弈  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/](https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/)  
 
 ## 一句话总结
 HRC 把人类偏好显式拆成正交的「传递标量分量」（BT 模型）+「循环向量分量」（GPM），用博弈论分解定理证明这种 hybrid 形式既能保 dominant 候选又能建模 RPS 式循环，再配套时变博弈 DSPPO 让对齐过程从「先稳住传递骨架，再学循环细节」走到 Nash 均衡——在 RewardBench 2 上 Gemma-2B-it 平均涨 1.23%、AlpacaEval 2.0 LC win-rate 拉到 44.75%。

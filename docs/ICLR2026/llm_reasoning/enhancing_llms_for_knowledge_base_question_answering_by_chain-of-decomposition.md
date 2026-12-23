@@ -13,13 +13,17 @@ tags:
   - "推理路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing LLMs for Knowledge Base Question Answering by Chain-of-Decomposition
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4vfEo07rmv](https://openreview.net/forum?id=4vfEo07rmv)  
 **代码**: https://github.com/YonggangZhang9412/KBQA-CoD  
 **领域**: LLM推理  
-**关键词**: 知识库问答, 任务分解, 因果图分解, 检索增强, 推理路径
+**关键词**: 知识库问答, 任务分解, 因果图分解, 检索增强, 推理路径  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/)  
 
 ## 一句话总结
 本文提出 Chain-of-Decomposition (CoD)，借助一张因果图把知识库问答（KBQA）的答案生成分布因式分解为「检索 → 重构 → 推理」三个子任务，其中检索用小模型、重构用规则（两者都不依赖 LLM），只把一个轻量的「推理路径是否成立」的二分类任务交给微调 LLM，结果用 Llama-2 7B 就在 WebQSP / CWQ 上超过了带检索知识的 GPT-4，刷到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "ImageNet 类条件生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-AR: Diffusion via Autoregressive Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IhuvSLIsUN](https://openreview.net/forum?id=IhuvSLIsUN)  
 **代码**: https://github.com/showlab/D-AR  
 **领域**: 图像生成 / 扩散模型 / 自回归生成  
-**关键词**: 自回归视觉生成, 扩散模型, 序列扩散 tokenizer, next-token prediction, ImageNet 类条件生成
+**关键词**: 自回归视觉生成, 扩散模型, 序列扩散 tokenizer, next-token prediction, ImageNet 类条件生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/](https://papernotes.org/ICLR2026/image_generation/d-ar_diffusion_via_autoregressive_models/)  
 
 ## 一句话总结
 D-AR 设计了一个「序列扩散 tokenizer」，把图像扩散过程重新编码成一串从粗到细的离散 token，让一个原封不动的 Llama 解码器用最标准的 next-token prediction 就能逐 token 生成图像、并在生成过程中实时解码出对应的扩散去噪步骤，在 ImageNet 256×256 上用 775M / 1.4B 参数拿到 2.09 / 2.00 FID。

@@ -13,13 +13,17 @@ tags:
   - "预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperIMTS: Hypergraph Neural Network for Irregular Multivariate Time Series Forecasting
 
 **会议**: ICML 2025  
 **arXiv**: [2505.17431](https://arxiv.org/abs/2505.17431)  
 **代码**: [https://github.com/qianlima-lab/PyOmniTS](https://github.com/qianlima-lab/PyOmniTS)  
 **领域**: Time Series Forecasting  
-**关键词**: 不规则多元时间序列, 超图神经网络, 时间感知消息传递, 变量依赖建模, 预测
+**关键词**: 不规则多元时间序列, 超图神经网络, 时间感知消息传递, 变量依赖建模, 预测  
+**网页版**: [https://papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/](https://papernotes.org/ICML2025/time_series/hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/)  
 
 ## 一句话总结
 提出 HyperIMTS，利用超图结构表示不规则多元时间序列（IMTS）中的观测值和其依赖关系，通过三种消息传递机制（节点→超边、超边→超边、超边→节点）实现不规则性感知的时间和变量依赖学习，在 5 个 IMTS 数据集上达到 SOTA 且计算效率优于 padding 方法。

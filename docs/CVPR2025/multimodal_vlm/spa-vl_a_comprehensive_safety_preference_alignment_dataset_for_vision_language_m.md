@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPA-VL: A Comprehensive Safety Preference Alignment Dataset for Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.12030](https://arxiv.org/abs/2406.12030)  
 **代码**: [https://sqrtizhang.github.io/SPA-VL/](https://sqrtizhang.github.io/SPA-VL/)  
 **领域**: 多模态VLM  
-**关键词**: 安全对齐, 偏好学习, RLHF, VLM安全, 数据集
+**关键词**: 安全对齐, 偏好学习, RLHF, VLM安全, 数据集  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/](https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/)  
 
 ## 一句话总结
 SPA-VL 构建了一个包含 100,788 个四元组（问题、图像、优选回答、劣选回答）的大规模VLM安全偏好对齐数据集，覆盖6大领域/13类/53子类有害内容，基于12个VLM的多样化回答和全自动化标注流程，使用DPO/PPO训练后模型在安全性上大幅提升同时保持帮助性。

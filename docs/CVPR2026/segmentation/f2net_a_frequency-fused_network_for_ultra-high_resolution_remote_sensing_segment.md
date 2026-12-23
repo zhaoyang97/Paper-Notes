@@ -12,6 +12,9 @@ tags:
   - "梯度平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F2Net: A Frequency-Fused Network for Ultra-High Resolution Remote Sensing Segmentation
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/easm002/F2Net  
 **领域**: 遥感分割 / 超高分辨率分割  
 **关键词**: 超高分辨率遥感, 频域分解, 多分支网络, 语义分割, 梯度平衡  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/](https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/)  
 
 ## 一句话总结
 F2Net 把超高分辨率（UHR）遥感图像在频域上拆成高频和低频分量分路处理——高频分支保全分辨率抠边界细节、低频分支降采样后再分短程/长程两个子分支抠语义，用一个混合频率融合模块（HFF）整合三路特征，并配两个跨频损失稳住多分支训练，在 DeepGlobe / Inria Aerial 上分别拿到 80.22 / 83.39 mIoU 的 SOTA。

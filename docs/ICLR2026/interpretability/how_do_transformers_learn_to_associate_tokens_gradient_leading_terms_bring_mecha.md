@@ -13,13 +13,17 @@ tags:
   - "闭式权重表达"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Understanding
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19208](https://arxiv.org/abs/2601.19208)  
 **代码**: 无  
 **领域**: LLM / NLP (Mechanistic Interpretability)  
-**关键词**: Transformer可解释性, 训练动态, 梯度前导项, 语义关联, 闭式权重表达
+**关键词**: Transformer可解释性, 训练动态, 梯度前导项, 语义关联, 闭式权重表达  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/](https://papernotes.org/ICLR2026/interpretability/how_do_transformers_learn_to_associate_tokens_gradient_leading_terms_bring_mecha/)  
 
 ## 一句话总结
 通过对训练梯度的前导项近似分析，推导出Transformer在训练早期阶段各权重矩阵的闭式表达——均可分解为三种基函数（bigram、token-interchangeability、context mapping）的简单组合——从而揭示Transformer如何从自然语言数据中学习"bird"↔"flew"这类语义关联，且理论预测与真实LLM的学到权重高度吻合。

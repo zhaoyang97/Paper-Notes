@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Decoder Adapter: ID-Preserving Tokenizer Adaption for Autoregressive Text Rendering
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.01911](https://arxiv.org/abs/2606.01911)  
 **代码**: https://github.com/CSU-JPG/RDA (有)  
 **领域**: 图像生成 / 自回归视觉生成  
-**关键词**: 视觉 tokenizer, 自回归图像生成, 文本渲染, 残差解码, 即插即用
+**关键词**: 视觉 tokenizer, 自回归图像生成, 文本渲染, 残差解码, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/](https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/)  
 
 ## 一句话总结
 针对自回归（AR）图像生成在"画字"时笔画模糊、字形扭曲的老毛病，本文把根因定位到视觉 tokenizer 的重建能力不足，提出 **Residual Decoder Adapter (RDA)**：冻结原 tokenizer 和 AR 模型，外挂一个共享 token-ID 的 Hint 码本 + 一条像素级残差解码支路，在不改 token 空间、不重训任何模型的前提下把文字重建质量补回来——Janus-Pro 1B 的 OCR 准确率从 24.52% 飙到 58.26%。

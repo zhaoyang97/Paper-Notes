@@ -13,13 +13,17 @@ tags:
   - "大规模评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Insights for Graph Transformers in Theory and Practice
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.08028](https://arxiv.org/abs/2511.08028)  
 **代码**: 有  
 **领域**: 图学习  
-**关键词**: Graph Transformer, GD-WL, 位置编码表达力, few-shot迁移, 大规模评估
+**关键词**: Graph Transformer, GD-WL, 位置编码表达力, few-shot迁移, 大规模评估  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/](https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/)  
 
 ## 一句话总结
 提出 Generalized-Distance Transformer (GDT)，一种基于标准注意力（无需修改注意力机制）的图 Transformer 架构，理论证明其表达力等价于 GD-WL 算法，并通过覆盖 800 万图/2.7 亿 token 的大规模实验首次建立了 PE 表达力的细粒度经验层次，在 few-shot 迁移设置下无需微调即可超越 SOTA。

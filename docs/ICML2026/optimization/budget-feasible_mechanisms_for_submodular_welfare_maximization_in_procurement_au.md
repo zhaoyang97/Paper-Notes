@@ -13,13 +13,17 @@ tags:
   - "近似比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Budget-Feasible Mechanisms for Submodular Welfare Maximization in Procurement Auctions
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00411](https://arxiv.org/abs/2605.00411)  
 **代码**: https://anonymous.4open.science/r/BFM-SWM (有, 匿名仓库)  
 **领域**: 机制设计 / 算法博弈论 / 子模优化  
-**关键词**: 采购拍卖, 预算可行, 子模社会福利, 降序时钟拍卖, 近似比
+**关键词**: 采购拍卖, 预算可行, 子模社会福利, 降序时钟拍卖, 近似比  
+**网页版**: [https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/](https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/)  
 
 ## 一句话总结
 首次给"预算受限 + 私有成本"的子模社会福利最大化采购拍卖给出有近似比保证的真值机制 BFM-SWM——用几何递增阈值的降序时钟拍卖 + 单点保护 + 价/付率参数 $\beta$ 实现非负盈余 + 预算可行，一般子模函数 0.0328-近似、单调子模 0.0877-近似；副产品 BFM-VM 把估值最大化的确定性最佳近似比从 1/64 提升到 $1/(12+4\sqrt{3})\approx 0.0528$，并将运行时间从 $\mathcal{O}(n^2\log n)$ 降到 $\mathcal{O}(n\log n)$。

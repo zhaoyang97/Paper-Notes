@@ -14,6 +14,9 @@ tags:
   - "脑疾病计算建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inducing Dyslexia in Vision Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（论文称 Code available via GitHub）  
 **领域**: 可解释性 / 计算神经科学（VLM 功能定位与消融）  
 **关键词**: 视觉词形区(VWFA), 功能定位, 单元消融, 失读症建模, Qwen2-VL, 脑疾病计算建模  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/](https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/)  
 
 ## 一句话总结
 通过在视觉-语言模型中"功能定位"出对视觉词形选择性的单元并将其消融，作者在不损伤一般视觉与推理能力的前提下，复现了人类失读症的核心特征（选择性阅读缺陷 + 偏音韵的缺损），并证明这些单元能预测人类 VWFA 的真实 fMRI 响应。

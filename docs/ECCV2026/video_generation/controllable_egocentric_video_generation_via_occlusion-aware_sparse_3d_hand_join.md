@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Egocentric Video Generation via Occlusion-Aware Sparse 3D Hand Joints
 
 **会议**: ECCV2026  
 **arXiv**: [2603.11755](https://arxiv.org/abs/2603.11755)  
 **代码**: [https://zhangcyg.github.io/handcontrolvideo/](https://zhangcyg.github.io/handcontrolvideo/)  
 **领域**: 视频生成  
-**关键词**: 第一人称视频生成, 手部姿态控制, 3D关节点, 遮挡感知, 扩散模型
+**关键词**: 第一人称视频生成, 手部姿态控制, 3D关节点, 遮挡感知, 扩散模型  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/](https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/)  
 
 ## 一句话总结
 

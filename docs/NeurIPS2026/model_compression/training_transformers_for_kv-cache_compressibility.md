@@ -12,6 +12,9 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Transformers for KV-Cache Compressibility
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待开源  
 **领域**: 模型压缩  
 **关键词**: KV缓存压缩, 模型压缩, 持续预训练, 自蒸馏, 长上下文推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/](https://papernotes.org/NeurIPS2026/model_compression/training_transformers_for_kv-cache_compressibility/)  
 
 ## 一句话总结
 针对事后KV缓存压缩受限于冻结预训练表征固有冗余结构的瓶颈，本文形式化界定了Transformer的KV可压缩性并从理论上证明其取决于表征结构，进而提出KV压缩感知训练（KV-CAT），通过训练期自适应KV稀疏化与自蒸馏目标引导模型自发学习可压缩表征。

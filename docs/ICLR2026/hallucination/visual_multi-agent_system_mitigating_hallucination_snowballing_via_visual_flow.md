@@ -13,13 +13,17 @@ tags:
   - "注意力重分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ii4HBlERix](https://openreview.net/forum?id=Ii4HBlERix)  
 **代码**: https://github.com/YU-deep/ViF.git  
 **领域**: 多模态VLM / Agent / 幻觉缓解  
-**关键词**: 多智能体系统, 视觉幻觉, 幻觉滚雪球, 视觉中继 token, 注意力重分配
+**关键词**: 多智能体系统, 视觉幻觉, 幻觉滚雪球, 视觉中继 token, 注意力重分配  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/](https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/)  
 
 ## 一句话总结
 本文发现 VLM 多智能体系统（MAS）会出现"幻觉滚雪球"——某个 agent 的视觉误判被后续 agent 通过纯文本流不断放大；作者通过逐轮/逐层/逐 token 的注意力分析定位到"中间层单峰视觉 token"是承载视觉证据的关键，进而提出 ViF：用这批视觉中继 token 在 agent 之间额外搭一条"视觉流"，并配合注意力重分配，模型无关地缓解滚雪球，在 8 个 benchmark、4 种 MAS 结构、10 个底座上稳定提升 2.4–3.8%。

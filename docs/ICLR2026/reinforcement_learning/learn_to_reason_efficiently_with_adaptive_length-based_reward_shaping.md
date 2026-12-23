@@ -14,6 +14,9 @@ tags:
   - "动态目标长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn to Reason Efficiently with Adaptive Length-based Reward Shaping
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [hkust-nlp/Laser](https://github.com/hkust-nlp/Laser)  
 **领域**: 强化学习 / 高效推理 / Large Reasoning Models  
 **关键词**: 长度奖励塑形、过度思考、RL、CoT 压缩、难度感知、动态目标长度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/](https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/)  
 
 ## 一句话总结
 本文把各种"压缩长推理链"的 RL 方法统一进一个"长度奖励塑形"框架，并基于该视角提出阶跃式奖励 LASER 及其动态、难度感知版本 LASER-D，在 1.5B–32B 五个推理模型上同时提升准确率与 token 效率（AIME24 上 +5.3 准确率、-64% token）。

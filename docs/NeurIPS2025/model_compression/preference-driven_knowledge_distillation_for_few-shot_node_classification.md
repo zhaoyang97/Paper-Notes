@@ -13,13 +13,17 @@ tags:
   - "文本属性图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PKD: Preference-driven Knowledge Distillation for Few-shot Node Classification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10116](https://arxiv.org/abs/2510.10116)  
 **代码**: [https://github.com/GEEX-Weixing/PKD](https://github.com/GEEX-Weixing/PKD)  
 **领域**: 图学习 / 少样本学习  
-**关键词**: 少样本节点分类, LLM-GNN协同, 知识蒸馏, RL教师选择, 文本属性图
+**关键词**: 少样本节点分类, LLM-GNN协同, 知识蒸馏, RL教师选择, 文本属性图  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/](https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/)  
 
 ## 一句话总结
 PKD 框架协同 LLM 和多 GNN 教师做文本属性图少样本节点分类——GNN 偏好节点选择器（GNS）用 KL 散度不确定性选择需要 LLM 标注的节点，节点偏好 GNN 选择器（NGS）用 RL 为每个节点匹配最优 GNN 教师，在 9 个数据集上一致 SOTA（Cornell 87% vs 基线 59-82%）。

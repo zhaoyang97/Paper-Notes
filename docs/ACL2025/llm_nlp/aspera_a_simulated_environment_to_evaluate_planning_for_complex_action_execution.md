@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASPERA: A Simulated Environment to Evaluate Planning for Complex Action Execution
 
 **会议**: ACL 2025  
 **arXiv**: [2507.15501](https://arxiv.org/abs/2507.15501)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 动作规划、数字助手、程序生成、模拟环境、基准测试
+**关键词**: 动作规划、数字助手、程序生成、模拟环境、基准测试  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/](https://papernotes.org/ACL2025/llm_nlp/aspera_a_simulated_environment_to_evaluate_planning_for_complex_action_execution/)  
 
 ## 一句话总结
 

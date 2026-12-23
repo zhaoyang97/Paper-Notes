@@ -13,6 +13,9 @@ tags:
   - "chance adjustment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Post-Training Forgetting in Language Models at Scale
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://post-forget.github.io/](https://post-forget.github.io/)  
 **领域**: LLM 评测, 持续学习, 后训练分析  
 **关键词**: post-training, catastrophic forgetting, backward transfer, sample-wise metrics, chance adjustment  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/](https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/)  
 
 ## 一句话总结
 提出一套**样本级 + 去随机猜测修正**的遗忘/反向迁移度量，对近 30 个 base→后训练模型对、约 100 个子基准做大规模实测，发现现实中的后训练遗忘远比持续学习文献预测的轻，而数学/逻辑上的反向迁移普遍存在。

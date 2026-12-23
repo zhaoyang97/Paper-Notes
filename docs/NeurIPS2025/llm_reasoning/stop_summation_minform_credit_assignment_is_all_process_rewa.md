@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Summation: Min-Form Credit Assignment Is All Process Reward Model Needs for Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.15275](https://arxiv.org/abs/2504.15275)  
 **代码**: [github.com/CJReinforce/PURE](https://github.com/CJReinforce/PURE)  
 **领域**: LLM推理  
-**关键词**: 过程奖励模型, 信用分配, 奖励篡改, min-form, 强化学习
+**关键词**: 过程奖励模型, 信用分配, 奖励篡改, min-form, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/](https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/)  
 
 ## 一句话总结
 PURE 发现 PRM 导致 reward hacking 的根本原因是 RL 中标准的 sum-form 信用分配（$V(s) = \sum \gamma^t r_t$），并提出 min-form 替代方案（$V(s) = \min_{t' \geq t} r_{t'}$），通过将价值函数限制为未来奖励的最小值而非累积和，显著缓解 reward hacking——仅用 30% 训练步数就达到与规则奖励方法相当的推理性能。

@@ -14,13 +14,17 @@ tags:
   - "key content extraction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow4Agent: Long-form Video Understanding via Motion Prior from Optical Flow
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.05836](https://arxiv.org/abs/2510.05836)  
 **代码**: 待确认  
 **领域**: 长视频理解 / 多模态大语言模型 / 光流先验  
-**关键词**: long-form video understanding, optical flow, motion prior, token pruning, MLLM, temporal granularity, key content extraction
+**关键词**: long-form video understanding, optical flow, motion prior, token pruning, MLLM, temporal granularity, key content extraction  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/](https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/)  
 
 ## 一句话总结
 Flow4Agent 首次将光流运动先验引入 LLM-based 视频理解，通过时域粒度优化（TGO）利用粗粒度光流聚类视频事件并用语义先验过滤冗余场景，通过运动 Token 剪枝（MTP）利用细粒度光流去除帧内静态冗余 token，在 VideoMME/MLVU/LongVideoBench 等长视频基准上取得领先表现。

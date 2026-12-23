@@ -14,13 +14,17 @@ tags:
   - "Model-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Kernel-based Conditional Independence Testing via Adaptive Betting
 
 **会议**: ICML 2026  
 **arXiv**: [2606.18993](https://arxiv.org/abs/2606.18993)  
 **代码**: [github.com/he-zh/SKCI](https://github.com/he-zh/SKCI)  
 **领域**: 学习理论 / 序贯假设检验  
-**关键词**: 条件独立性检验, testing-by-betting, anytime-valid, 核方法, Model-X
+**关键词**: 条件独立性检验, testing-by-betting, anytime-valid, 核方法, Model-X  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/](https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/)  
 
 ## 一句话总结
 SKCI 提出一个序贯（可随时停止）的条件独立性检验：它把"投注式检验（testing-by-betting）"用在一个**自归一化的核条件独立统计量**上，再配一套"截断 + 移位"的高斯近似校准，使得即便 Model-X 假设里的条件分布 $P_{A\mid C}$ 必须在线估计（而非精确已知）、估计有误差时，Type I error 也只轻微膨胀、同时保持高检验功效——在高维合成基准和真实公平性审计任务上都优于现有序贯 Model-X 方法。

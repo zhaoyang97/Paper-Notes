@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01166](https://arxiv.org/abs/2602.01166)  
 **代码**: 公开 (Project Page)  
 **领域**: 多模态 VLA / 具身智能 / 机器人  
-**关键词**: VLA、Latent CoT、视觉预测、curriculum 训练、推理效率
+**关键词**: VLA、Latent CoT、视觉预测、curriculum 训练、推理效率  
+**网页版**: [https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/](https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/)  
 
 ## 一句话总结
 LaRA-VLA 把 VLA 模型里的文本 CoT 和视觉 CoT 全部内化为连续 latent，通过三阶段 curriculum 训练（显式 CoT → latent 替换 → 动作专家适配）让推理留在 latent 空间里完成，推理延迟相比显式 CoT 降低高达 90%，控制频率重回实时区间。

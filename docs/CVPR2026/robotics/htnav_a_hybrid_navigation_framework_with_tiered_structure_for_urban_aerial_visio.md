@@ -13,11 +13,15 @@ tags:
   - "地图表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HTNav: A Hybrid Navigation Framework with Tiered Structure for Urban Aerial Vision-and-Language Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_HTNav_A_Hybrid_Navigation_Framework_with_Tiered_Structure_for_Urban_CVPR_2026_paper.html)  
-**领域**: 机器人 / 具身导航（空中视觉语言导航）
+**领域**: 机器人 / 具身导航（空中视觉语言导航）  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/](https://papernotes.org/CVPR2026/robotics/htnav_a_hybrid_navigation_framework_with_tiered_structure_for_urban_aerial_visio/)  
 
 **关键词**: 空中VLN、无人机导航、模仿学习+强化学习、分层决策、地图表征学习
 

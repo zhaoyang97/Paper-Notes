@@ -13,13 +13,17 @@ tags:
   - "MTEB 相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders
 
 **会议**: ACL 2026  
 **arXiv**: [2403.03952](https://arxiv.org/abs/2403.03952)  
 **代码**: https://github.com/hyp1231/BLaIR-Bench  
 **领域**: 推荐系统 / LLM 语义编码 / 信息检索  
-**关键词**: BLaIR、Amazon Reviews 2023、语义编码器、复杂 query 搜索、MTEB 相关性
+**关键词**: BLaIR、Amazon Reviews 2023、语义编码器、复杂 query 搜索、MTEB 相关性  
+**网页版**: [https://papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/](https://papernotes.org/ACL2026/recommender/bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/)  
 
 ## 一句话总结
 本文发布 Amazon Reviews 2023 大规模数据集（570M reviews / 48M items）并基于它构建 BLaIR 基准，覆盖序列推荐 / 协同过滤 / 商品搜索 (短 query + 复杂 query) 三大场景，benchmark 了 11 个顶尖 LLM 作为语义编码器，发现它们在 BLaIR 上的排名与 MTEB 几乎不相关（Spearman -0.476），并指出推荐场景对语义编码器有独特要求。

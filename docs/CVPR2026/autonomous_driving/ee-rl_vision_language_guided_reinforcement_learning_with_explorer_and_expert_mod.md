@@ -13,13 +13,17 @@ tags:
   - "经验回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EE-RL: Vision Language Guided Reinforcement Learning with Explorer and Expert model for End-to-End Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.html)  
 **代码**: https://github.com/CAVTestLab/EE-RL  
 **领域**: 自动驾驶 / 端到端驾驶  
-**关键词**: 端到端自动驾驶, 强化学习, 视觉语言模型, 稀疏关键场景, 经验回放
+**关键词**: 端到端自动驾驶, 强化学习, 视觉语言模型, 稀疏关键场景, 经验回放  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/](https://papernotes.org/CVPR2026/autonomous_driving/ee-rl_vision_language_guided_reinforcement_learning_with_explorer_and_expert_mod/)  
 
 ## 一句话总结
 EE-RL 用一个 RL「探索者」+ 两个 LoRA 微调的 VLM「专家」+ 双经验回放池组成端到端驾驶框架，让 VLM 专门为红灯、行人横穿这类「稀疏但要命」的场景生成奖励与经验，再配合 StateHash 跳过冗余 VLM 推理，在 CARLA Leaderboard 上把 Town03 的驾驶分和违规分各拉高约 20%，并在红灯闯行场景做到 0% 事故率。

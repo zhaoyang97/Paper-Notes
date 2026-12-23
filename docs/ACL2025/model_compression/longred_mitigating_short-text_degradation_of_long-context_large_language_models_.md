@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.07365](https://arxiv.org/abs/2502.07365)  
 **代码**: [https://github.com/RUCAIBox/LongReD](https://github.com/RUCAIBox/LongReD)  
 **领域**: 模型压缩  
-**关键词**: 长上下文扩展, 知识蒸馏, 分布漂移, 灾难性遗忘, 位置编码
+**关键词**: 长上下文扩展, 知识蒸馏, 分布漂移, 灾难性遗忘, 位置编码  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/](https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/)  
 
 ## 一句话总结
 本文系统分析了长上下文LLM在短文本任务上性能退化的两个原因（分布漂移和灾难性遗忘），并提出LongReD方法，通过短文本蒸馏和短到长蒸馏两个训练目标来最小化扩展模型与原始模型之间的分布差异，在保持长文本建模能力的同时将短文本性能保留至原始模型的99.4%。

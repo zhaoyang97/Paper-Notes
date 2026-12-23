@@ -12,13 +12,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concepts from Representations: Post-hoc Concept Bottleneck Models via Sparse Decomposition of Visual Representations
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.12303](https://arxiv.org/abs/2601.12303)  
 **代码**: [GitHub](https://github.com/peterant330/PCBM_ReD)  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 可解释性, CLIP, 稀疏分解, 表示学习
+**关键词**: 概念瓶颈模型, 可解释性, CLIP, 稀疏分解, 表示学习  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/](https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/)  
 
 ## 一句话总结
 

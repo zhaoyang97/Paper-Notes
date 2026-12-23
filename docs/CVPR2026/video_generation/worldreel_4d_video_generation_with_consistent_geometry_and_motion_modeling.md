@@ -13,13 +13,17 @@ tags:
   - "DPT 多任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldReel: 4D Video Generation with Consistent Geometry and Motion Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_WorldReel_4D_Video_Generation_with_Consistent_Geometry_and_Motion_Modeling_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://bshfang.github.io/worldreel/ ）  
 **领域**: 视频生成 / 4D 生成 / 世界模型  
-**关键词**: 4D 视频生成, 几何-运动隐空间, 场景流, 视频扩散, DPT 多任务
+**关键词**: 4D 视频生成, 几何-运动隐空间, 场景流, 视频扩散, DPT 多任务  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/](https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/)  
 
 ## 一句话总结
 WorldReel 把视频扩散模型的隐空间用「深度+光流」增广，并让模型在生成 RGB 的同时直接吐出逐帧点云、相机轨迹、3D 场景流和动态掩码，用合成数据的精确 4D 标签加正则项把静态几何和动态运动解耦监督，从而生成在大幅相机/非刚性运动下仍然 3D 一致的视频，深度误差从 0.353 降到 0.287。

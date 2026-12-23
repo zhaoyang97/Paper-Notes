@@ -13,13 +13,17 @@ tags:
   - "闭环评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.20563](https://arxiv.org/abs/2512.20563)  
 **代码**: https://github.com/kesai-labs/lead (有)  
 **领域**: 自动驾驶 / 机器人 / 模仿学习  
-**关键词**: 端到端驾驶, 模仿学习, 特权专家, CARLA, 闭环评测
+**关键词**: 端到端驾驶, 模仿学习, 特权专家, CARLA, 闭环评测  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/](https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/)  
 
 ## 一句话总结
 这篇论文指出 CARLA 里"学车（student）学不会老司机（privileged expert）"的根因不是模型不够强，而是专家用了学生看不到/测不准的特权信息、以及导航意图给得太稀疏；通过把专家的感知和决策约束到学生能观测的范围（LEAD 专家+数据集）、并重构学生策略的目标点注入方式（TFv6），在 Bench2Drive 上拿到 95 DS、在 Longest6 v2 / Town13 上把此前最好成绩翻倍以上。

@@ -13,13 +13,17 @@ tags:
   - "图像 IP 保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RevINN: An End-to-End Invertible Neural Network for Reversible Adversarial Examples Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_RevINN_An_End-to-End_Invertible_Neural_Network_for_Reversible_Adversarial_Examples_CVPR_2026_paper.html)  
 **代码**: https://github.com/WongJaylen/RevINN  
 **领域**: 安全  
-**关键词**: 可逆对抗样本, 可逆神经网络, 小波域攻击, 频率调制, 图像 IP 保护
+**关键词**: 可逆对抗样本, 可逆神经网络, 小波域攻击, 频率调制, 图像 IP 保护  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/](https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/)  
 
 ## 一句话总结
 RevINN 用一个可逆神经网络（INN）在小波频域里"交换/扰乱"图像自身的高低频判别信息来一步生成可逆对抗样本（RAE），既能误导未授权模型、又能由授权用户近无损还原原图，彻底甩掉了传统"先攻击、再嵌入扰动"两阶段方案带来的画质和攻击力双重退化。

@@ -14,6 +14,9 @@ tags:
   - "Potts模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDNS: Masked Diffusion Neural Sampler via Stochastic Optimal Control
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [github.com/yuchen-zhu-zyc/MDNS](https://github.com/yuchen-zhu-zyc/MDNS)  
 **领域**: 优化  
 **关键词**: 离散扩散模型, 神经采样器, 随机最优控制, 连续时间马尔可夫链, Ising模型, Potts模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/](https://papernotes.org/NeurIPS2025/optimization/mdns_masked_diffusion_neural_sampler_via_stochastic_optimal_control/)  
 
 ## 一句话总结
 

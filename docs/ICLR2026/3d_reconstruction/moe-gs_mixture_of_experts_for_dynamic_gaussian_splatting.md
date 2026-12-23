@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoE-GS: Mixture of Experts for Dynamic Gaussian Splatting
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.19210](https://arxiv.org/abs/2510.19210)  
 **代码**: [https://cvsp-lab.github.io/MoE-GS](https://cvsp-lab.github.io/MoE-GS)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, dynamic scene, mixture of experts, novel view synthesis, knowledge distillation
+**关键词**: 3D Gaussian Splatting, dynamic scene, mixture of experts, novel view synthesis, knowledge distillation  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/)  
 
 ## 一句话总结
 提出 MoE-GS，首个将混合专家架构引入动态高斯泼溅的框架，通过 Volume-aware Pixel Router 自适应融合多种异构变形先验（HexPlane/逐高斯/多项式/插值），在 N3V 和 Technicolor 数据集上一致超越 SOTA，并通过单次渲染、门控剪枝和知识蒸馏保持效率。

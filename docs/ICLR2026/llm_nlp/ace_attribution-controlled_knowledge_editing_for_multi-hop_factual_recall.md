@@ -12,13 +12,17 @@ tags:
   - "MQuAKE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACE: Attribution-Controlled Knowledge Editing for Multi-hop Factual Recall
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuWIzmMvKo](https://openreview.net/forum?id=IuWIzmMvKo)  
 **代码**: 待确认  
 **领域**: LLM 其他  
-**关键词**: 知识编辑, 多跳推理, 神经元归因, query-value 神经元, MQuAKE
+**关键词**: 知识编辑, 多跳推理, 神经元归因, query-value 神经元, MQuAKE  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/](https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/)  
 
 ## 一句话总结
 ACE 通过神经元级归因发现「隐式主语在多跳推理里扮演 query 神经元、逐层激活 value 神经元」这一被忽视的机制，并据此把编辑从「层级启发式」精细到「query-value 通路」，在多跳事实召回上比 SOTA 的 PMET 在 GPT-J 上高 9.44%、在 Qwen3-8B 上高 37.46%。

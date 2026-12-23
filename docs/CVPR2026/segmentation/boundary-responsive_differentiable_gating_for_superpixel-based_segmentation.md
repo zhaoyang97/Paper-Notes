@@ -13,13 +13,17 @@ tags:
   - "实时分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boundary-Responsive Differentiable Gating for Superpixel-Based Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ahmed_Boundary-Responsive_Differentiable_Gating_for_Superpixel-Based_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 语义分割 / 手术场景理解  
-**关键词**: 可微超像素, 边界门控, 选择性精修, 对比学习, 实时分割
+**关键词**: 可微超像素, 边界门控, 选择性精修, 对比学习, 实时分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/](https://papernotes.org/CVPR2026/segmentation/boundary-responsive_differentiable_gating_for_superpixel-based_segmentation/)  
 
 ## 一句话总结
 BRDG 把"可微超像素 + 边界门控 + 选择性精修"组成三智能体流水线：只在被判定为"边界"的超像素上启用高精度精修头，稳定区域内部直接走廉价粗分类，从而在手术分割上同时拿到高精度（mIoU +4.5~7.0、Boundary-F1 +10）和实时速度（150 FPS、24M 参数）。

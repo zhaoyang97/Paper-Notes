@@ -13,6 +13,9 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency Beyond Contrast: Enhancing Open-Vocabulary Object Detection Robustness via Contextual Consistency Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/bozhao-li/CCL  
 **领域**: 开放词表目标检测  
 **关键词**: 开放词表检测, 上下文一致性, 数据生成, 背景鲁棒性, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/](https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/)  
 
 ## 一句话总结
 本文发现开放词表检测器对同一物体在不同背景下会输出大幅漂移的特征（背景过拟合），提出 CCL 框架——用扩散模型批量造出"同物体换背景"的成对样本（CBDG），再用一个类内对比形式的一致性损失（CCLoss）强制同类特征对背景不变，在 OmniLabel 上提升 +16.3 AP、D3 上提升 +14.9 AP，且零额外推理开销、模型无关。

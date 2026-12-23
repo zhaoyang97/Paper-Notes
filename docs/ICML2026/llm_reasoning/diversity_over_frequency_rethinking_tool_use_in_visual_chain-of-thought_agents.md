@@ -13,13 +13,17 @@ tags:
   - "探索多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity Over Frequency: Rethinking Tool Use in Visual Chain-of-Thought Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00096](https://arxiv.org/abs/2606.00096)  
 **代码**: https://scaffolded-exploration.github.io  
 **领域**: LLM推理 / 视觉Agent / 强化学习  
-**关键词**: 视觉链式推理, 工具使用崩溃, 熵正则化, RFT, 探索多样性
+**关键词**: 视觉链式推理, 工具使用崩溃, 熵正则化, RFT, 探索多样性  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/](https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/)  
 
 ## 一句话总结
 在 3D 空间推理这类"工具非必需"的视觉 Agent 任务上，作者发现 vanilla RFT 会让工具调用率塌缩到接近 0、强制鼓励工具调用又只带来边际收益；真正驱动性能提升的是 rollout 的探索多样性，于是用自适应熵正则化把 3DSRBench 准确率从 59.2% 推到 62.9%，并把工具重新定位为"训练期脚手架"而非推理期必备品。

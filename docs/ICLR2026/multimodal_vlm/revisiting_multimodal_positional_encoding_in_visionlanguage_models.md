@@ -13,13 +13,17 @@ tags:
   - "视觉-语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Multimodal Positional Encoding in Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sCCF4ygDAw](https://openreview.net/forum?id=sCCF4ygDAw)  
 **代码**: https://github.com/JJJYmmm/Multimodal-RoPEs (有)  
 **领域**: 多模态VLM  
-**关键词**: 多模态位置编码, RoPE, MRoPE, 频率分配, 视觉-语言模型
+**关键词**: 多模态位置编码, RoPE, MRoPE, 频率分配, 视觉-语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/)  
 
 ## 一句话总结
 本文系统拆解多模态 RoPE 的「位置设计」与「频率分配」两大支柱，提炼出位置一致性、全频谱利用、保留文本先验三条准则，并据此提出无需改架构的 spatial-reset 位置设计与 MHRoPE / MRoPE-I 两种频率分配变体，在图像、视频、视觉定位 20+ 个 benchmark 上一致超过现有 RoPE 方案。

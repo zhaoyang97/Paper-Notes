@@ -14,13 +14,17 @@ tags:
   - "频率分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reparameterized Tensor Ring Functional Decomposition for Multi-Dimensional Data Recovery
 
 **会议**: CVPR2026  
 **arXiv**: [2603.01034](https://arxiv.org/abs/2603.01034)  
 **代码**: [YangyangXu2002/RepTRFD](https://github.com/YangyangXu2002/RepTRFD)  
 **领域**: 图像恢复  
-**关键词**: Tensor Ring分解, 隐式神经表示, 重参数化, 图像修复, 点云恢复, 频率分析
+**关键词**: Tensor Ring分解, 隐式神经表示, 重参数化, 图像修复, 点云恢复, 频率分析  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/](https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/)  
 
 ## 一句话总结
 

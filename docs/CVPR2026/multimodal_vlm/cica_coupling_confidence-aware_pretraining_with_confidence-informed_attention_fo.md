@@ -13,6 +13,9 @@ tags:
   - "模态冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CICA: Coupling Confidence-Aware Pretraining with Confidence-Informed Attention for Robust Multimodal Sentiment Analysis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 多模态VLM  
 **关键词**: 多模态情感分析, 置信度感知, 可靠性建模, 自适应融合, 模态冲突  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/](https://papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/)  
 
 ## 一句话总结
 CICA 让每个单模态编码器在预训练时学会"自评"信号可靠性（输出置信度 $s_m$ 和不确定度 $u_m$），再用这两个信号去调制一个置信度感知注意力的输出，从而在文本/视觉/语音相互矛盾或缺失时自适应地放大可信模态、压制噪声模态，在 MOSI/MOSEI/CH-SIMS/CH-SIMSv2 四个基准上刷新 SOTA。

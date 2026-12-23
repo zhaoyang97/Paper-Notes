@@ -13,10 +13,14 @@ tags:
   - "参数化复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Clashing Teaching in Graphs: Algorithms, Complexity, and Bounds
 
 **会议**: ICLR 2026  
-**arXiv**: [2602.00657](https://arxiv.org/abs/2602.00657)
+**arXiv**: [2602.00657](https://arxiv.org/abs/2602.00657)  
+**网页版**: [https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/](https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/)  
 
 **领域**: 学习理论/机器教学  
 **关键词**: 非冲突教学, 图概念类, FPT算法, 教学维度, 组合复杂度, 参数化复杂度

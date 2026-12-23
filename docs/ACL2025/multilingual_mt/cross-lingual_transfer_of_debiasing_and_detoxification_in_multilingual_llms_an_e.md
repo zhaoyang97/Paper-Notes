@@ -14,13 +14,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Transfer of Debiasing and Detoxification in Multilingual LLMs: An Extensive Investigation
 
 **会议**: ACL2025  
 **arXiv**: [2412.14050](https://arxiv.org/abs/2412.14050)  
 **代码**: [GitHub](https://github.com/Veranep/crosslingualdetoxdebias)  
 **领域**: 多语言翻译  
-**关键词**: 跨语言迁移, 去偏见, 去毒化, 多语言LLM, DPO, 监督微调
+**关键词**: 跨语言迁移, 去偏见, 去毒化, 多语言LLM, DPO, 监督微调  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/)  
 
 ## 一句话总结
 

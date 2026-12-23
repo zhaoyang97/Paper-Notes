@@ -14,6 +14,9 @@ tags:
   - "维度灾难"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax Rates for Learning Pairwise Interactions in Attention-Style Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning_theory  
 **关键词**: 注意力机制, minimax 率, 非参数估计, 交互粒子系统, 样本复杂度, 维度灾难  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/](https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/)  
 
 ## 一句话总结
 本文把单层注意力建模为交互粒子系统的逆问题，证明从聚合输出中学习两两交互函数 $g^\star(x,y)=\phi^\star(x^\top A^\star y)$ 的 minimax 率为 $M^{-\frac{2\beta}{2\beta+1}}$，且在低秩条件下该率与嵌入维度 $d$、token 数 $N$、矩阵秩 $r$ 全部无关——从统计意义上解释了注意力机制为何能规避维度灾难。

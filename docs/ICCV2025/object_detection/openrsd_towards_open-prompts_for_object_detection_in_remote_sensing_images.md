@@ -13,13 +13,17 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06146](https://arxiv.org/abs/2503.06146)  
 **代码**: 无（论文称将发布）  
 **领域**: 目标检测 / 遥感  
-**关键词**: 开放提示检测, 遥感目标检测, 旋转框检测, 多模态提示, 自训练
+**关键词**: 开放提示检测, 遥感目标检测, 旋转框检测, 多模态提示, 自训练  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/](https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/)  
 
 ## 一句话总结
 

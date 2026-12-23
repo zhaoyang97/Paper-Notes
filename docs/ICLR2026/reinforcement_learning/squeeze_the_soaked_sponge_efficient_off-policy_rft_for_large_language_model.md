@@ -13,13 +13,17 @@ tags:
   - "策略再生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Squeeze the Soaked Sponge: Efficient Off-Policy RFT for Large Language Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=quBjNSJMrC](https://openreview.net/forum?id=quBjNSJMrC)  
 **代码**: https://anitaleungxx.github.io/ReMix/  
 **领域**: 强化学习 / LLM 后训练  
-**关键词**: 离线策略 RL, 强化微调 RFT, 数学推理, 样本效率, 策略再生
+**关键词**: 离线策略 RL, 强化微调 RFT, 数学推理, 样本效率, 策略再生  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/](https://papernotes.org/ICLR2026/reinforcement_learning/squeeze_the_soaked_sponge_efficient_off-policy_rft_for_large_language_model/)  
 
 ## 一句话总结
 本文提出 ReMix，把 PPO/GRPO 这类天生 on-policy 的强化微调（RFT）方法改造成能复用历史 rollout 的混合策略算法，用 Mix-PPG + KL-Convex 约束 + 策略再生三件套，在五个数学推理基准上以 30×–450× 更少的 rollout 数据量打到 SOTA 级别准确率。

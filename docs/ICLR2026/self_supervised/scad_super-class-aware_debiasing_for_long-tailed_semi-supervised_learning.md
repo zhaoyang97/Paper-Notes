@@ -13,6 +13,9 @@ tags:
   - "局部类别不均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAD: Super-Class-Aware Debiasing for Long-Tailed Semi-Supervised Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/aitrics-tom/SCAD  
 **领域**: 长尾半监督学习 / 自监督与半监督表示学习  
 **关键词**: 长尾半监督学习, 伪标签去偏, logit adjustment, super-class, 局部类别不均衡  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/)  
 
 ## 一句话总结
 SCAD 发现长尾半监督学习里“语义相近类别内部也长尾”的局部偏置问题，并用自动发现的 super-class 上下文对 logit adjustment 做样本级动态修正，在 CIFAR、STL、ImageNet-127 和 Food101-LT 等基准上稳定提升现有 LTSSL 方法。

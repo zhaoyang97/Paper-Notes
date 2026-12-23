@@ -15,13 +15,17 @@ tags:
   - "mini-bucket 启发式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Branch and Bound Search for Exact MAP Inference in Credal Networks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DTqbEtXXP3](https://openreview.net/forum?id=DTqbEtXXP3)  
 **代码**: 待确认（论文附录附带）  
 **领域**: 概率图模型 / 精确推断 / 启发式搜索  
-**关键词**: 信度网络, MAP 推断, 分支定界, AND/OR 搜索, mini-bucket 启发式
+**关键词**: 信度网络, MAP 推断, 分支定界, AND/OR 搜索, mini-bucket 启发式  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/](https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/)  
 
 ## 一句话总结
 本文为信度网络（credal network）中的精确 MAP 推断设计了首个深度优先分支定界算法：把问题定义成 maximax / maximin 两类 MAP 任务，在 AND/OR 搜索空间里利用问题分解，再用带 cost-shifting 的 mini-bucket 启发式做剪枝，能在保证最优性的前提下求解超过 3000 个变量的大规模实例，比 OR 搜索和局部搜索快几个数量级。

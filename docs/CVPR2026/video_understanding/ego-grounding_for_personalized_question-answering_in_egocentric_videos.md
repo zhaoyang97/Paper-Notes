@@ -13,13 +13,17 @@ tags:
   - "长程记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego-Grounding for Personalized Question-Answering in Egocentric Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Ego-Grounding_for_Personalized_Question-Answering_in_Egocentric_Videos_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 自我中心视频, 个性化问答, ego-grounding, VideoQA 基准, 长程记忆
+**关键词**: 自我中心视频, 个性化问答, ego-grounding, VideoQA 基准, 长程记忆  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/](https://papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/)  
 
 ## 一句话总结
 本文提出 **MyEgo**——首个针对「个性化自我中心视频问答」的诊断性基准（541 段长视频、5K 道问"我的东西/我的活动/我的过去"的问题），系统检验主流 MLLM 是否能做 **ego-grounding**（理解、记住、追踪"戴相机的人/我"）；结果发现 GPT-5 仅 46% 准确率、落后人类近 40 个点，且放大模型规模和加思维链都救不了，瓶颈在长程记忆与身份追踪。

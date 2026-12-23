@@ -13,6 +13,9 @@ tags:
   - "生成不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Calibration of Confidence Scores in Text Generation Using the Output Distribution's Characteristics
 
 **会议**: ACL 2025 (Short)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ljyflores/calibrated-confidence-for-nlg](https://github.com/ljyflores/calibrated-confidence-for-nlg)  
 **领域**: LLM评测  
 **关键词**: 置信度校准, 文本生成, 概率分布, 尾部稀薄度, 生成不确定性  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/](https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/)  
 
 ## 一句话总结
 针对文本生成中多个有效输出导致传统置信度指标失效的问题，提出两种任务无关的置信度度量——"比率"（头部vs中部概率比）和"尾部稀薄度"（分布尾部薄厚），仅依赖模型输出概率即可改善 BART/Flan-T5 在摘要、翻译、问答任务上的置信度校准。

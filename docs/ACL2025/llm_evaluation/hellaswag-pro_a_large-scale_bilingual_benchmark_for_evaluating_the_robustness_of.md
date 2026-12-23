@@ -13,13 +13,17 @@ tags:
   - "HellaSwag"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HellaSwag-Pro: A Large-Scale Bilingual Benchmark for Evaluating the Robustness of LLMs in Commonsense Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11393](https://arxiv.org/abs/2502.11393)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: commonsense reasoning, robustness evaluation, bilingual benchmark, question variants, HellaSwag
+**关键词**: commonsense reasoning, robustness evaluation, bilingual benchmark, question variants, HellaSwag  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/](https://papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/)  
 
 ## 一句话总结
 

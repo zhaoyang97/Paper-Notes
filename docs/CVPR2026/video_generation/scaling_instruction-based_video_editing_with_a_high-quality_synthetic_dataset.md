@@ -13,13 +13,17 @@ tags:
   - "VLM 过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Instruction-Based Video Editing with a High-Quality Synthetic Dataset
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_Scaling_Instruction-Based_Video_Editing_with_a_High-Quality_Synthetic_Dataset_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据/模型/代码均在 project page 开源）  
 **领域**: 视频生成 / 指令视频编辑 / 合成数据集  
-**关键词**: 指令视频编辑、合成数据、in-context 视频生成、模态课程学习、VLM 过滤
+**关键词**: 指令视频编辑、合成数据、in-context 视频生成、模态课程学习、VLM 过滤  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/](https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/)  
 
 ## 一句话总结
 本文提出数据合成框架 **Ditto**，用「图像编辑先验 + 深度视频」驱动一个 in-context 视频生成器、配合蒸馏加速与 VLM 智能体自动控质，耗费 1.2 万 GPU-天造出百万级指令视频编辑数据集 **Ditto-1M**，并用「模态课程学习」训出能纯靠文本指令编辑视频的模型 **Editto**，在自动指标和人评上都刷新了指令视频编辑的 SOTA。

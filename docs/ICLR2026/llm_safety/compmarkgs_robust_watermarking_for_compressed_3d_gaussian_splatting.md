@@ -13,12 +13,16 @@ tags:
   - "量化失真层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompMarkGS: Robust Watermarking for Compressed 3D Gaussian Splatting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NXQvejGBFx](https://openreview.net/forum?id=NXQvejGBFx)  
 **领域**: 安全  
 **关键词**: 3DGS水印, 版权保护, 抗压缩鲁棒性, anchor-based 3DGS, 量化失真层  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/)  
 
 ## 一句话总结
 针对现有 3DGS 水印在量化压缩后被冲毁的问题，本文把水印嵌进 anchor-based 3DGS 的 anchor feature、再用「量化失真层」在训练时模拟压缩噪声，使水印在 HAC/ContextGS 压缩前后都能保持 ~94% 比特准确率，同时靠频率感知 anchor 生长和 HSV loss 维持渲染质量。

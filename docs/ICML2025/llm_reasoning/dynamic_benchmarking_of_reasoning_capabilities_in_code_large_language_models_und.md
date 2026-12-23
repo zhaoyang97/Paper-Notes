@@ -13,13 +13,17 @@ tags:
   - "DyPass"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyCodeEval: Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination
 
 **会议**: ICML 2025  
 **arXiv**: [2503.04149](https://arxiv.org/abs/2503.04149)  
 **代码**: [项目页](https://codekaleidoscope.github.io/dycodeeval.html)  
 **领域**: 代码智能  
-**关键词**: Code LLM benchmarking, data contamination, metamorphic testing, dynamic evaluation, DyPass
+**关键词**: Code LLM benchmarking, data contamination, metamorphic testing, dynamic evaluation, DyPass  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/](https://papernotes.org/ICML2025/llm_reasoning/dynamic_benchmarking_of_reasoning_capabilities_in_code_large_language_models_und/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Chow-Liu 树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINE: Pruning Boosted Tree Ensembles with Conformal In-Distribution Prediction Equivalence
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28068](https://arxiv.org/abs/2605.28068)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 树集成剪枝 / Conformal Prediction  
-**关键词**: 树集成剪枝, 忠实剪枝, 共形预测, 分布内等价, Chow-Liu 树
+**关键词**: 树集成剪枝, 忠实剪枝, 共形预测, 分布内等价, Chow-Liu 树  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/](https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/)  
 
 ## 一句话总结
 PINE 把"忠实剪枝"对 boosted 树集成的等价约束从全输入空间收缩到一个由 Chow-Liu 树似然 + 分裂共形校准定义的"分布内区域" $\mathcal{X}_{\text{ID}}(\alpha)$，用单一参数 $\alpha$ 平滑控制压缩-保真折中，在 12 个公开 tabular 数据集上把压缩率相对 FIPE 最高提升 30%，同时把"剪枝前后预测一致"的概率以 $\geq 1-\alpha$ 的形式给出可证明保证。

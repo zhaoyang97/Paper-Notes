@@ -13,6 +13,9 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jenna-russell/human_detectors](https://github.com/jenna-russell/human_detectors)  
 **领域**: AI 安全  
 **关键词**: AI文本检测, 人类检测者, LLM写作, 人机对比, 鲁棒性  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/](https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/)  
 
 ## 一句话总结
 通过 1,740 条标注实验发现，经常使用 LLM 进行写作任务的人类标注者可以极高精度（5人投票仅错 1/300）检测 AI 生成文本，即使面对改写和人性化逃逸策略也显著优于大多数自动检测器。

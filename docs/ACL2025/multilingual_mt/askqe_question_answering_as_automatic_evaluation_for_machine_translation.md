@@ -13,13 +13,17 @@ tags:
   - "error detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AskQE: Question Answering as Automatic Evaluation for Machine Translation
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.11582](https://arxiv.org/abs/2504.11582)  
 **代码**: [GitHub](https://github.com/dayeonki/askqe)  
 **领域**: NLP理解/机器翻译  
-**关键词**: machine translation evaluation, quality estimation, question answering, QA-based evaluation, error detection
+**关键词**: machine translation evaluation, quality estimation, question answering, QA-based evaluation, error detection  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/](https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/)  
 
 ## 一句话总结
 提出 AskQE——基于问答的机器翻译质量估计框架，通过对源文本生成问题、分别在源文本和回译输出上回答、对比答案差异来检测翻译错误，帮助不懂目标语言的用户判断翻译是否可接受，在 BioMQM 数据集上 Kendall's τ 相关和决策准确率均优于现有 QE 指标。

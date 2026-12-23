@@ -13,13 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4Real-Video: Learning Generalizable Photo-Realistic 4D Video Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04462](https://arxiv.org/abs/2412.04462)  
 **代码**: [https://snap-research.github.io/4Real-Video/](https://snap-research.github.io/4Real-Video/) (无独立代码仓库)  
 **领域**: 视频生成 / 4D生成  
-**关键词**: 4D视频生成, 双流架构, 同步层, 视频扩散, 多视角一致性
+**关键词**: 4D视频生成, 双流架构, 同步层, 视频扩散, 多视角一致性  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/4real-video_learning_generalizable_photo-realistic_4d_video_diffusion/)  
 
 ## 一句话总结
 提出4Real-Video，一种基于双流架构的4D视频生成框架，通过将视频token分为时间流和视角流并行处理，引入hard/soft同步层协调两流信息，约1分钟即可生成8×8的高质量时空视频网格，在视觉质量和多视角一致性上超越现有方法。

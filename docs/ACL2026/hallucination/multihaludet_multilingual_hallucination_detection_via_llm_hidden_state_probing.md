@@ -13,13 +13,17 @@ tags:
   - "跨语言鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing
 
 **会议**: ACL2026  
 **arXiv**: [2605.24919](https://arxiv.org/abs/2605.24919)  
 **代码**: https://github.com/alvi-uiu/MultiHaluDet  
 **领域**: 幻觉检测  
-**关键词**: 多语言幻觉检测, 隐状态探针, 多尺度注意力, OOF stacking, 跨语言鲁棒性
+**关键词**: 多语言幻觉检测, 隐状态探针, 多尺度注意力, OOF stacking, 跨语言鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/](https://papernotes.org/ACL2026/hallucination/multihaludet_multilingual_hallucination_detection_via_llm_hidden_state_probing/)  
 
 ## 一句话总结
 MultiHaluDet 用冻结 LLM 的全层隐状态轨迹做多尺度序列建模，再通过 out-of-fold 表征和集成元学习器判别幻觉，在 HaluEval / TriviaQA 上达到约 98% AUROC，并能迁移到法语、孟加拉语和阿姆哈拉语。

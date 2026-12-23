@@ -13,13 +13,17 @@ tags:
   - "implicit bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Neural Networks Need Gradient Descent to Generalize? A Theoretical Study
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03931](https://arxiv.org/abs/2506.03931)  
 **代码**: 无  
 **领域**: 学习理论 / 泛化理论  
-**关键词**: generalization, volume hypothesis, Guess & Check, matrix factorization, implicit bias
+**关键词**: generalization, volume hypothesis, Guess & Check, matrix factorization, implicit bias  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/](https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/)  
 
 ## 一句话总结
 本文在矩阵分解（神经网络理论的经典测试平台）上证明了 Guess & Check（随机抽参数直到拟合训练集）的泛化能力随宽度增加而退化（首次证明存在 G&C 可证明劣于梯度下降的典范情况），但随深度增加而改善，揭示了宽度和深度对泛化的截然不同作用。

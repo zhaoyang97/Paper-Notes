@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAT: Skill-Targeted Adaptive Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m3jG3GaNIj](https://openreview.net/forum?id=m3jG3GaNIj)  
 **代码**: https://github.com/princeton-pli/STAT  
 **领域**: LLM推理 / 数据选择 / 监督微调  
-**关键词**: 技能定向训练, 缺失技能画像, SFT 饱和, 元认知教师, 数学推理
+**关键词**: 技能定向训练, 缺失技能画像, SFT 饱和, 元认知教师, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/](https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/)  
 
 ## 一句话总结
 用一个更强的 LLM 当"老师"，先诊断学生模型在数学题上**到底缺哪些技能**，再据此重加权或合成训练数据做 SFT，让在 MATH 上已经"练饱和"的小模型继续涨点（MATH 最高 +7.5%、OOD 平均 +4.6%），而且和后续 GRPO 强化学习互补叠加。

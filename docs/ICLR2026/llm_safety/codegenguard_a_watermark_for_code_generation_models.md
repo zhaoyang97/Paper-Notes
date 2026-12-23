@@ -14,6 +14,9 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeGenGuard: A Watermark for Code Generation Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: AI 安全 / 模型版权保护 / 神经网络水印  
 **关键词**: 代码生成模型, 模型水印, 语义保持变换 (SPT), 后门水印, 模型抽取攻击, LoRA  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/](https://papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/)  
 
 ## 一句话总结
 CodeGenGuard 用"语义保持变换 (SPT)"作为水印模式，配合可优化 token 触发器、双 LoRA 影子训练和辅助语义提示，在**参数公开**的代码生成模型上嵌入一个对微调/蒸馏鲁棒、且几乎不损害代码生成质量的所有权水印。

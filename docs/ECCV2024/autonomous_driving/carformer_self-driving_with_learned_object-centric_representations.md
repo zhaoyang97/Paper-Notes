@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CarFormer: Self-Driving with Learned Object-Centric Representations
 
 **会议**: ECCV2024  
 **arXiv**: [2407.15843](https://arxiv.org/abs/2407.15843)  
 **代码**: [https://kuis-ai.github.io/CarFormer/](https://kuis-ai.github.io/CarFormer/)  
 **领域**: 自动驾驶  
-**关键词**: object-centric learning, slot attention, self-driving, bird's eye view, autoregressive transformer
+**关键词**: object-centric learning, slot attention, self-driving, bird's eye view, autoregressive transformer  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)  
 
 ## 一句话总结
 

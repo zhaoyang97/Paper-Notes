@@ -13,13 +13,17 @@ tags:
   - "多任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MakeAnything: Harnessing Diffusion Transformers for Multi-Domain Procedural Sequence Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MakeAnything_Harnessing_Diffusion_Transformers_for_Multi-Domain_Procedural_Sequence_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/MakeAnything  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 程序序列生成, Diffusion Transformer, 非对称 LoRA, 图像条件生成, 多任务
+**关键词**: 程序序列生成, Diffusion Transformer, 非对称 LoRA, 图像条件生成, 多任务  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/](https://papernotes.org/CVPR2026/image_generation/makeanything_harnessing_diffusion_transformers_for_multi-domain_procedural_seque/)  
 
 ## 一句话总结
 MakeAnything 用 Flux（DiT）的 in-context 能力，通过把"绘画/手工/烹饪"等创作过程的多帧排成网格、再用非对称 LoRA 微调，第一次实现了跨 21 个领域的"分步教程"生成，既支持文本→过程，也支持上传成品图反推制作步骤（ReCraft）。

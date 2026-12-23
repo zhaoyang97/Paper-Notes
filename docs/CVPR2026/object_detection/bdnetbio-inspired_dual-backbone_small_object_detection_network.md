@@ -13,13 +13,17 @@ tags:
   - "颜色拮抗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BDNet: Bio-Inspired Dual-Backbone Small Object Detection Network
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_BDNetBio-Inspired_Dual-Backbone_Small_Object_Detection_Network_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 目标检测 / 小目标检测 / 遥感图像  
-**关键词**: 小目标检测, 遥感, 双骨干网络, 仿生视觉, 颜色拮抗
+**关键词**: 小目标检测, 遥感, 双骨干网络, 仿生视觉, 颜色拮抗  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/](https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/)  
 
 ## 一句话总结
 BDNet 模仿人类视觉系统的 LGN/V1–V2–V4 颜色通路和 V1–V4 边缘通路，搭了一个「颜色增强 + 边缘强化 + 分层融合」的双骨干检测网络，专门补救遥感小目标"颜色对比度低、边缘模糊"导致的特征提取不足，在 VisDrone2019、NWPU VHR-10、AI-TODv2 三个数据集上用仅 2.59M 参数刷到了 SOTA。

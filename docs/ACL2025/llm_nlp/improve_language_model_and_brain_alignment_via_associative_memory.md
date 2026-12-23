@@ -14,6 +14,9 @@ tags:
   - "LLaMA-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Language Model and Brain Alignment via Associative Memory
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/lemonsis/Association)  
 **领域**: 认知神经科学 / 语言模型  
 **关键词**: brain alignment, associative memory, fMRI, 指令微调, GPT-2, LLaMA-2  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/](https://papernotes.org/ACL2025/llm_nlp/improve_language_model_and_brain_alignment_via_associative_memory/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LLM 引导扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Generation from Contextually-Contradictory Prompts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huberman_Image_Generation_from_Contextually-Contradictory_Prompts_CVPR_2026_paper.html)  
 **代码**: 项目页 https://tdpc2025.github.io/SAP/（未见公开代码）  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 文生图、上下文矛盾、阶段感知提示、提示分解、LLM 引导扩散
+**关键词**: 文生图、上下文矛盾、阶段感知提示、提示分解、LLM 引导扩散  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/](https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/)  
 
 ## 一句话总结
 文生图扩散模型在遇到"上下文矛盾"提示（如"蝴蝶在蜂巢里"，蝴蝶被模型与花强绑定从而与蜂巢冲突）时常常画错，本文提出免训练的 Stage-Aware Prompting（SAP）：用 LLM 把目标提示分解成一串"代理提示 + 时间步区间"，按扩散去噪"由粗到细"的进程在不同阶段注入不同提示，从而在不重训的情况下显著提升语义对齐。

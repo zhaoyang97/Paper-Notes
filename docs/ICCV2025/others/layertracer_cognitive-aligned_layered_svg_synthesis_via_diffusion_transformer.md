@@ -14,13 +14,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.01105](https://arxiv.org/abs/2502.01105)  
 **代码**: [https://github.com/showlab/LayerTracer](https://github.com/showlab/LayerTracer)  
 **领域**: 矢量图形生成 / 扩散模型  
-**关键词**: SVG生成, 分层矢量图, 扩散 Transformer, 认知对齐, 序列化设计过程, 矢量化, LoRA
+**关键词**: SVG生成, 分层矢量图, 扩散 Transformer, 认知对齐, 序列化设计过程, 矢量化, LoRA  
+**网页版**: [https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/](https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/)  
 
 ## 一句话总结
 

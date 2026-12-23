@@ -13,13 +13,17 @@ tags:
   - "攻击性内容检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent VLMs Guided Self-Training with PNU Loss for Low-Resource Offensive Content Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13759](https://arxiv.org/abs/2511.13759)  
 **代码**: [github](https://github.com/Social-AI-Studio/MA-VLM.git)  
 **领域**: 多模态VLM  
-**关键词**: 自训练, 多智能体VLM, 伪标签, PNU损失, 攻击性内容检测
+**关键词**: 自训练, 多智能体VLM, 伪标签, PNU损失, 攻击性内容检测  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/](https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/)  
 
 ## 一句话总结
 本文提出了一种多智能体视觉语言模型（MA-VLMs）引导的自训练框架，结合新颖的PNU损失函数，在仅有少量标注数据（如50个）的低资源场景下实现高质量攻击性内容检测，性能接近大规模模型。

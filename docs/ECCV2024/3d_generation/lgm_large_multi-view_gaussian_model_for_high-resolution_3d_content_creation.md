@@ -13,13 +13,17 @@ tags:
   - "U-Net"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation
 
 **会议**: ECCV 2024  
 **arXiv**: [2402.05054](https://arxiv.org/abs/2402.05054)  
 **代码**: [https://github.com/3DTopia/LGM](https://github.com/3DTopia/LGM)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 高斯溅射, 多视角重建, 高分辨率, U-Net
+**关键词**: 3D生成, 高斯溅射, 多视角重建, 高分辨率, U-Net  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/](https://papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)  
 
 ## 一句话总结
 

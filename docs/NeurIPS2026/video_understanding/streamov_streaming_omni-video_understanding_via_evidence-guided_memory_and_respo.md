@@ -13,6 +13,9 @@ tags:
   - "主动人机交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=kzU6tZ4CEa](https://openreview.net/forum?id=kzU6tZ4CEa)  
 **代码**: 待开源  
 **领域**: 视频理解  
-**关键词**: 流式视频理解、全模态推理、音视频对齐记忆、内生响应触发、主动人机交互
+**关键词**: 流式视频理解、全模态推理、音视频对齐记忆、内生响应触发、主动人机交互  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/](https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/)  
 
 ## 一句话总结
 针对传统全模态模型难以胜任连续流式交互的问题，StreamOV 提出了基于证据解耦路由的长短期受限记忆机制与免自回归生成静默 Token 的前缀隐藏状态内生响应触发器，在固定计算预算下实现了高准确率的主动音视频推理。

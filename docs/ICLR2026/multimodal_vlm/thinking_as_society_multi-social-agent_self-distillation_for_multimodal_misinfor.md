@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking as Society: Multi-Social-Agent Self-Distillation for Multimodal Misinformation Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nHW64r5KFG](https://openreview.net/forum?id=nHW64r5KFG)  
 **代码**: 无  
 **领域**: 多模态VLM / 误导信息检测 / 偏好优化  
-**关键词**: 多模态误导信息检测, 社会智能体, 自蒸馏, 社会思维链, 偏好优化
+**关键词**: 多模态误导信息检测, 社会智能体, 自蒸馏, 社会思维链, 偏好优化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/)  
 
 ## 一句话总结
 用一群"社会用户"MLLM 智能体从不同立场对多模态内容做真伪判断，把它们的集体反馈蒸馏成高质量的"社会思维链"偏好数据，再用一种以"社会误判程度"为可验证权重的偏好优化算法 SCPO 把集体推理能力内化进单个 7B Qwen2-VL，让它在 MFC-Bench / MMFakeBench 上超过更大的开源模型、专门的多智能体框架，甚至逼近/超过 GPT-4o 和 Claude。

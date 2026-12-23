@@ -13,13 +13,17 @@ tags:
   - "角色一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operation Veja: Fixing Fundamental Concepts Missing from Modern Roleplaying Training Paradigms
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.06039](https://arxiv.org/abs/2601.06039)  
 **代码**: [GitHub](https://github.com/HyouinKyoumaIRL/Operation-Veja)  
 **领域**: 机器人  
-**关键词**: 角色扮演, VEJA框架, 价值冲突推理, 数据策化, 角色一致性
+**关键词**: 角色扮演, VEJA框架, 价值冲突推理, 数据策化, 角色一致性  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/](https://papernotes.org/NeurIPS2025/robotics/operation_veja_fixing_fundamental_concepts_missing_from_modern_roleplaying_train/)  
 
 ## 一句话总结
 

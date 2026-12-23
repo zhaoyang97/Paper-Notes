@@ -13,13 +13,17 @@ tags:
   - "chain-of-thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocThinker: Explainable Multimodal Large Language Models with Rule-based Reinforcement Learning for Document Understanding
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.08589](https://arxiv.org/abs/2508.08589)  
 **代码**: [https://github.com/wenwenyu/DocThinker](https://github.com/wenwenyu/DocThinker)  
 **领域**: 多模态VLM / 文档理解 / 强化学习推理  
-**关键词**: rule-based RL, GRPO, document understanding, interpretability, chain-of-thought
+**关键词**: rule-based RL, GRPO, document understanding, interpretability, chain-of-thought  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/](https://papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/)  
 
 ## 一句话总结
 提出DocThinker，首个将GRPO（Group Relative Policy Optimization）强化学习应用于文档理解的框架，通过四目标规则奖励（格式、答案准确度、RoI IoU、问题改写质量）训练MLLM自主生成可解释的推理过程，仅用4K训练数据在DocVQA上将Qwen2.5-VL-7B从0.355提升到0.579（RL vs SFT: 0.579 vs 0.355），并在视觉定位任务上达到82.4%精度。

@@ -13,13 +13,17 @@ tags:
   - "提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCoT: Persuasion-Augmented Chain of Thought for Detecting Fake News and Social Media Disinformation
 
 **会议**: ICML 2025  
 **arXiv**: [2506.06842](https://arxiv.org/abs/2506.06842)  
 **代码**: [有](https://github.com/ArkadiusDS/PCoT)  
 **领域**: LLM推理  
-**关键词**: 虚假信息检测, Chain of Thought, 说服技术, 零样本分类, 提示工程
+**关键词**: 虚假信息检测, Chain of Thought, 说服技术, 零样本分类, 提示工程  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/](https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/)  
 
 ## 一句话总结
 

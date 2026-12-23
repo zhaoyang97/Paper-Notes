@@ -13,13 +13,17 @@ tags:
   - "OOD鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closer Look at Cross-Domain Few-Shot Object Detection: Fine-Tuning Matters and Parallel Decoder Helps
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28182](https://arxiv.org/abs/2603.28182)  
 **代码**: [https://github.com/Intellindust-AI-Lab/FT-FSOD](https://github.com/Intellindust-AI-Lab/FT-FSOD)  
 **领域**: 目标检测  
-**关键词**: 少样本目标检测, 跨域迁移, 混合集成解码器, 渐进微调, OOD鲁棒性
+**关键词**: 少样本目标检测, 跨域迁移, 混合集成解码器, 渐进微调, OOD鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/](https://papernotes.org/CVPR2026/object_detection/a_closer_look_at_cross-domain_few-shot_object_detection_fine-tuning_matters_and_/)  
 
 ## 一句话总结
 提出混合集成解码器(HED)和渐进微调策略用于跨域少样本目标检测，通过并行化部分解码层并随机初始化去噪查询引入预测多样性，在CD-FSOD/ODinW-13/RF100-VL三个基准上达到SOTA，不引入额外参数。

@@ -13,12 +13,16 @@ tags:
   - "Burer-Monteiro 分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Second-Order Riemannian Optimization for K-means Clustering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FNWNG1ftuw](https://openreview.net/forum?id=FNWNG1ftuw)  
 **领域**: 优化 / 聚类  
-**关键词**: K-means、黎曼优化、半定规划松弛、二阶临界点、Burer-Monteiro 分解
+**关键词**: K-means、黎曼优化、半定规划松弛、二阶临界点、Burer-Monteiro 分解  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/](https://papernotes.org/ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering/)  
 
 ## 一句话总结
 本文把带非负约束的低秩 K-means SDP 松弛重写成一个**乘积流形上的无约束光滑优化**问题，用立方正则化的黎曼牛顿法求解，并通过流形分解把每步牛顿子问题的代价降到关于样本数 $n$ 的线性级，从而在 $n\cdot\epsilon^{-3/2}\cdot\mathrm{poly}(r,d)$ 时间内收敛到二阶临界点（在良性非凸假设下即全局最优），比一阶 SOTA 方法快 2–4 倍且统计精度相当。

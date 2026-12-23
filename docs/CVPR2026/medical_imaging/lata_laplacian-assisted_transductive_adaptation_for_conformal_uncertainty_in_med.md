@@ -13,13 +13,17 @@ tags:
   - "零样本不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bozorgtabar_LATA_Laplacian-Assisted_Transductive_Adaptation_for_Conformal_Uncertainty_in_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 医学图像 / 多模态VLM / 不确定性与共形预测  
-**关键词**: 共形预测, 医学VLM, 转导式适配, 图拉普拉斯, 零样本不确定性
+**关键词**: 共形预测, 医学VLM, 转导式适配, 图拉普拉斯, 零样本不确定性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/](https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/)  
 
 ## 一句话总结
 LATA 在不更新 VLM、不用标签、不做反传的前提下，把零样本概率沿"图-图 kNN 图"做几步 CCCP 均场平滑，再叠一个"感知失败"的共形非一致性分数，从而在保持 split conformal（SCP）有限样本覆盖保证的同时，把医学 VLM 的预测集变小、类间覆盖更均衡——在 3 个医学 VLM、9 个任务上一致优于已有转导式 baseline，且算力远低。

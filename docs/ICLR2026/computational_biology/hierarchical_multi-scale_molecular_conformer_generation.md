@@ -14,6 +14,9 @@ tags:
   - "即插即用框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Multi-Scale Molecular Conformer Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Taserita/MSGEN-Full](https://github.com/Taserita/MSGEN-Full)  
 **领域**: 计算生物 / 分子构象生成 / 扩散生成模型  
 **关键词**: 分子构象生成, 多尺度层次生成, 几何引导, 分子上采样, 扩散模型, 即插即用框架  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/](https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/)  
 
 ## 一句话总结
 MSGEN 把分子构象生成拆成"粗骨架→细原子"的多阶段层次过程，用前一阶段生成的关键子结构位置作为几何引导，并配上一套尊重化学连接性的"分子上采样"来弥合尺度差，从而以即插即用的方式让 GeoDiff / ET-Flow / EBD 等多种生成模型产出更稳定、更化学合理的构象。

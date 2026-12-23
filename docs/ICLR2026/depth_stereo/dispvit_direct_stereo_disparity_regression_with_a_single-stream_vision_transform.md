@@ -13,13 +13,17 @@ tags:
   - "相对位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DispViT: Direct Stereo Disparity Regression with a Single-Stream Vision Transformer
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c21yqwf02V](https://openreview.net/forum?id=c21yqwf02V)  
 **代码**: https://github.com/aeolusguan/DispViT  
 **领域**: 深度、法线与立体  
-**关键词**: 立体视差估计, 单流 ViT, 直接回归, 立体 tokenization, 相对位置编码
+**关键词**: 立体视差估计, 单流 ViT, 直接回归, 立体 tokenization, 相对位置编码  
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/](https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/)  
 
 ## 一句话总结
 DispViT 抛弃立体匹配领域几十年的"构造代价体 + 迭代精修"范式，改用一个单流 ViT 把左右目图像 token 化成同一序列后**直接回归视差**，靠移位嵌入 tokenizer、非对称初始化、概率化视差参数化和视差感知 RoPE 这几个轻量设计撑起来，在 Scene Flow 等基准上达到 SOTA 精度，且对遮挡、反光、透明等匹配歧义场景明显更鲁棒、更快。

@@ -13,13 +13,17 @@ tags:
   - "涂鸦提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadGIE: Towards A Global-Scale Aerial Benchmark for Generalizable Interactive Road Extraction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_RoadGIE_Towards_A_Global-Scale_Aerial_Benchmark_for_Generalizable_Interactive_Road_CVPR_2026_paper.html)  
 **代码**: https://github.com/chaineypung/RoadGIE  
 **领域**: 遥感  
-**关键词**: 路网提取, 交互式分割, 遥感基准, 拓扑连通性, 涂鸦提示
+**关键词**: 路网提取, 交互式分割, 遥感基准, 拓扑连通性, 涂鸦提示  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/](https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/)  
 
 ## 一句话总结
 本文先造了 WorldRoadSeg-360K——一个覆盖 38 国 223 城、36.7 万张像素级标注的全球航拍路网分割基准，再基于它提出 RoadGIE：一个仅 3.7M 参数、支持点击/涂鸦"连通性感知"交互的实时路网提取框架，在分割精度和拓扑一致性上都刷到 SOTA，同时把人工标注时间砍掉约 79%。

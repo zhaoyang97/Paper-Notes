@@ -13,6 +13,9 @@ tags:
   - "动态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wengminghe/Dynamic-DINO](https://github.com/wengminghe/Dynamic-DINO)  
 **领域**: 目标检测 / 开放词汇 / MoE  
 **关键词**: Mixture of Experts, open-vocabulary detection, Grounding DINO, 细粒度专家分解, 动态推理  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/](https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/)  
 
 ## 一句话总结
 首次将Mixture of Experts引入实时开放词汇目标检测器，通过MoE-Tuning将Grounding DINO 1.5 Edge从dense模型扩展为动态推理框架，提出细粒度专家分解和预训练权重分配策略，仅用1.56M开源数据超越使用20M私有数据训练的原版模型。

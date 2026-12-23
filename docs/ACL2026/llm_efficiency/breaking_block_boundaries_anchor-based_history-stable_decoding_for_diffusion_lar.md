@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Block Boundaries: Anchor-based History-stable Decoding for Diffusion Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08964](https://arxiv.org/abs/2604.08964)  
 **代码**: [GitHub](https://github.com/zs1314/AHD)  
 **领域**: LLM效率  
-**关键词**: 扩散语言模型, 半自回归解码, 跨块稳定token, 动态锚点, 推理加速
+**关键词**: 扩散语言模型, 半自回归解码, 跨块稳定token, 动态锚点, 推理加速  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/](https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/)  
 
 ## 一句话总结
 提出 AHD（Anchor-based History-stable Decoding），一种无需训练的即插即用动态解码策略，通过动态锚点回溯历史轨迹判定扩散LLM中跨块稳定token，实现早期解锁，在BBH上减少80%解码步数的同时提升3.67%性能。

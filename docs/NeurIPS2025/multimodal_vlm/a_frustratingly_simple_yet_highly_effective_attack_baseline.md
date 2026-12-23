@@ -13,13 +13,17 @@ tags:
   - "模型集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Frustratingly Simple Yet Highly Effective Attack Baseline: Over 90% Success Rate Against the Strong Black-box Models of GPT-4.5/4o/o1
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.10635](https://arxiv.org/abs/2503.10635)  
 **代码**: [https://github.com/VILA-Lab/M-Attack](https://github.com/VILA-Lab/M-Attack)  
 **领域**: 多模态VLM / 对抗攻击  
-**关键词**: 黑盒迁移攻击, 局部语义匹配, 对抗扰动, LVLM安全, 模型集成
+**关键词**: 黑盒迁移攻击, 局部语义匹配, 对抗扰动, LVLM安全, 模型集成  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/](https://papernotes.org/NeurIPS2025/multimodal_vlm/a_frustratingly_simple_yet_highly_effective_attack_baseline/)  
 
 ## 一句话总结
 

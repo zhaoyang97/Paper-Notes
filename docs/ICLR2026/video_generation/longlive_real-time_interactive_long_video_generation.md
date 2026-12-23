@@ -14,12 +14,16 @@ tags:
   - "实时交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongLive: Real-time Interactive Long Video Generation
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/NVlabs/LongLive](https://github.com/NVlabs/LongLive)  
 **领域**: 视频生成 / 自回归长视频 / 实时交互生成  
 **关键词**: 长视频生成, 帧级自回归, KV-recache, 流式长训练, 注意力 sink, 实时交互  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/](https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/)  
 
 ## 一句话总结
 LongLive 用帧级因果自回归框架，配合 KV-recache、流式长训练（train-long-test-long）和短窗口注意力 + 帧级 attention sink 三件套，把 1.3B 短片模型在 32 GPU-天内微调成能在单张 H100 上以 20.7 FPS 实时生成、支持随时切换 prompt、最长 240 秒的交互式长视频生成器。

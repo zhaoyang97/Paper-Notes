@@ -13,13 +13,17 @@ tags:
   - "引用锚定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebWeaver: Structuring Web-Scale Evidence with Dynamic Outlines for Open-Ended Deep Research
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 conference paper]  
 **代码**: https://github.com/Alibaba-NLP/DeepResearch (有)  
 **领域**: Agent / 深度研究 / LLM 检索增强  
-**关键词**: 开放式深度研究, 双智能体, 动态提纲, 记忆库, 引用锚定
+**关键词**: 开放式深度研究, 双智能体, 动态提纲, 记忆库, 引用锚定  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/](https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/)  
 
 ## 一句话总结
 WebWeaver 用「规划者 + 写作者」双智能体模拟人类做研究的过程：规划者边搜索边迭代优化一份带引用的提纲，写作者再按提纲逐节"取证-写作-剪枝"，从而在 DeepResearch Bench、DeepConsult、DeepResearchGym 三个开放式深度研究基准上拿下 SOTA，引用准确率高达 92%。

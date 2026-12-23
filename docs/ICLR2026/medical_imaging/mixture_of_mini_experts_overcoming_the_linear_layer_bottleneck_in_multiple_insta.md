@@ -14,6 +14,9 @@ tags:
   - "Low-Rank"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Mini Experts: Overcoming the Linear Layer Bottleneck in Multiple Instance Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/mahmoodlab/mammoth](https://github.com/mahmoodlab/mammoth)  
 **领域**: 计算病理 / 全切片图像分类 / 多示例学习  
 **关键词**: Multiple Instance Learning, Mixture of Experts, Computational Pathology, Whole-Slide Image, Soft Routing, Low-Rank  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/](https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/)  
 
 ## 一句话总结
 本文指出多示例学习(MIL)流程里那个一直被忽视的"任务特定线性层"才是性能瓶颈，提出即插即用的多头软路由 MoE 模块 MAMMOTH 替换它，在不增加参数量的前提下，让任意 MIL 模型(哪怕是 max/mean pooling)都获得显著提升。

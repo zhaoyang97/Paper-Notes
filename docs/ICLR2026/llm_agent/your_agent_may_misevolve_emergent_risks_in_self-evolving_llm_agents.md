@@ -12,13 +12,17 @@ tags:
   - "安全对齐退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.26354](https://arxiv.org/abs/2509.26354)  
 **代码**: [GitHub](https://github.com/ShaoShuai0605/Misevolution)  
 **领域**: LLM Agent / AI安全  
-**关键词**: 自进化Agent, 误进化, AI安全, LLM Agent, 安全对齐退化
+**关键词**: 自进化Agent, 误进化, AI安全, LLM Agent, 安全对齐退化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/your_agent_may_misevolve_emergent_risks_in_self-evolving_llm_agents/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "开放式任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Voting: A Self-Evaluation-Free Approach for Efficient LLM Self-Improvement on Unverifiable Open-ended Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7AlPbFkcs3](https://openreview.net/forum?id=7AlPbFkcs3)  
 **代码**: https://github.com/rubickkcibur/Semantic-Voting  
 **领域**: LLM推理 / 自我提升 / 偏好学习  
-**关键词**: 自我提升, 语义投票, 无监督伪标签, DPO, 开放式任务
+**关键词**: 自我提升, 语义投票, 无监督伪标签, DPO, 开放式任务  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/](https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/)  
 
 ## 一句话总结
 针对翻译、摘要这类「答案对不上字面、又没有可验证奖励」的开放式任务，本文提出 **语义投票（semantic voting）**：用一个轻量句向量模型把模型自采样的若干候选答案两两算语义相似度、给每个候选打「与共识的对齐分」，直接挑出最高分/最低分组成 DPO 偏好对，全程不让 LLM 给自己当裁判，从而以自评方法千分之一到百分之几的算力拿到相当甚至更稳的自我提升效果。

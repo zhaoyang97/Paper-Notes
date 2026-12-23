@@ -13,13 +13,17 @@ tags:
   - "评测可信度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C²LEVA: Toward Comprehensive and Contamination-Free Language Model Evaluation
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2412.04947](https://arxiv.org/abs/2412.04947)  
 **代码**: 有（项目页面）  
 **领域**: LLM/NLP  
-**关键词**: 语言模型评测, 数据污染, 双语基准, 测试数据更新, 评测可信度
+**关键词**: 语言模型评测, 数据污染, 双语基准, 测试数据更新, 评测可信度  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/](https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/)  
 
 ## 一句话总结
 

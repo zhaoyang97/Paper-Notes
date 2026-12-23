@@ -14,13 +14,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloE: On-the-Fly MoE Inference on Memory-constrained GPU
 
 **会议**: ICML2025  
 **arXiv**: [2505.05950](https://arxiv.org/abs/2505.05950)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: MoE推理, 专家卸载, 激活稀疏性, 超低比特量化, GPU内存受限, 推理加速
+**关键词**: MoE推理, 专家卸载, 激活稀疏性, 超低比特量化, GPU内存受限, 推理加速  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/](https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/)  
 
 ## 一句话总结
 提出 FloE，一个面向消费级 GPU 的 MoE 即时推理系统，通过专家内部混合压缩（上下文稀疏化 + 超低比特量化）和双预测器实现计算-传输流水线化，在 RTX 3090 上仅 11GB 显存即可部署 Mixtral-8×7B，相比 DeepSpeed-MII 加速 48.7 倍，性能仅下降 4.4%~7.6%。

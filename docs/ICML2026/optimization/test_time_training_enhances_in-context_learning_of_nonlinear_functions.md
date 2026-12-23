@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test time training enhances in-context learning of nonlinear functions
 
 **会议**: ICML 2026  
 **arXiv**: [2509.25741](https://arxiv.org/abs/2509.25741)  
 **代码**: 无  
 **领域**: 学习理论 / Transformer / 测试时训练  
-**关键词**: in-context learning、test-time training、single-index model、general exponent、LoRA
+**关键词**: in-context learning、test-time training、single-index model、general exponent、LoRA  
+**网页版**: [https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/](https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/)  
 
 ## 一句话总结
 本文给单层 softmax-attention transformer + LoRA 测试时微调的组合建立了首个严格泛化界，证明在 single-index 多项式任务上 TTT 把 ICL 的样本复杂度从 $r^{\Theta(\mathrm{ie}(\sigma_*))}$ 压到 $r^{\Theta(\mathrm{ge}(\sigma_*))}$ 并允许 link 函数逐任务变化、推理误差可随上下文长度 $\to$ 噪声水平。

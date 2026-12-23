@@ -13,13 +13,17 @@ tags:
   - "DPO防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red Queen: Safeguarding Large Language Models against Concealed Multi-Turn Jailbreaking
 
 **会议**: ACL 2025  
 **arXiv**: [2409.17458](https://arxiv.org/abs/2409.17458)  
 **代码**: [https://github.com/kriti-hippo/red_queen](https://github.com/kriti-hippo/red_queen)  
 **领域**: AI安全 / 对齐RLHF  
-**关键词**: Jailbreak Attack, Multi-Turn, Theory of Mind, 意图隐藏, DPO防御
+**关键词**: Jailbreak Attack, Multi-Turn, Theory of Mind, 意图隐藏, DPO防御  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/](https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/)  
 
 ## 一句话总结
 提出 Red Queen Attack——首个基于 Theory of Mind（ToM）构建多轮对话场景并隐藏恶意意图的越狱攻击方法，生成 56K 多轮隐蔽攻击数据，在 GPT-4o 上达到 87.6% ASR；同时提出 Red Queen Guard 防御策略，通过多轮 DPO 数据训练将 ASR 降至 <1%，同时不影响通用基准性能。

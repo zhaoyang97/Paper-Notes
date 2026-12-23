@@ -13,13 +13,17 @@ tags:
   - "可认证加密"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapter Shield: A Unified Framework with Built-in Authentication for Preventing Unauthorized Zero-Shot Image-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像版权保护  
-**关键词**: 零样本图像生成, 对抗扰动, 身份保护, 风格防抄, 可认证加密
+**关键词**: 零样本图像生成, 对抗扰动, 身份保护, 风格防抄, 可认证加密  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/](https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/)  
 
 ## 一句话总结
 针对 IP-Adapter / InstantID 这类「一张图就能克隆人脸或画风」的零样本图生图，本文提出 Adapter Shield：先用一对可训练的「加密器/解密器」把图像编码器输出的 embedding 按密码映射成乱码，再用多目标对抗扰动把原图「钉」向这些乱码 embedding，从而让未授权者生成失真结果，而持正确密码的授权者能解密复原正常使用——是该领域第一个把「防护」和「认证」合二为一的通用框架。

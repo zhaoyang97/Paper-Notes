@@ -13,13 +13,17 @@ tags:
   - "图像特征注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Vision-Language Compositional Understanding with Multimodal Synthetic Data (SPARCL)
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01167](https://arxiv.org/abs/2503.01167)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 组合理解, CLIP微调, 合成数据, 自适应margin损失, 图像特征注入
+**关键词**: 组合理解, CLIP微调, 合成数据, 自适应margin损失, 图像特征注入  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/](https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/)  
 
 ## 一句话总结
 本文提出SPARCL，通过将真实图像特征注入快速T2I模型的padding嵌入来生成高保真微变化合成图像，并设计自适应margin损失过滤噪声合成样本聚焦难样本学习，将CLIP的组合理解准确率在四个基准上平均提升8%以上，在三个基准上超越SOTA 2%。

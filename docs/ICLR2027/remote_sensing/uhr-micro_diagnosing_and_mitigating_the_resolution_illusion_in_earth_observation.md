@@ -13,13 +13,17 @@ tags:
   - "诊断基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.12237](https://arxiv.org/abs/2605.12237)  
 **OpenReview**: [https://openreview.net/forum?id=f7PFD39fL5](https://openreview.net/forum?id=f7PFD39fL5)  
 **领域**: 遥感  
-**关键词**: 超高分辨率遥感, 微小目标感知, 视觉语言模型, 主动感知, 诊断基准
+**关键词**: 超高分辨率遥感, 微小目标感知, 视觉语言模型, 主动感知, 诊断基准  
+**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/](https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/)  
 
 ## 一句话总结
 本文提出面向超高分辨率对地观测的微小目标诊断基准 UHR-Micro（1,212 张 4K+ 遥感影像、11,072 条确定性指令，目标平均面积占比不足 0.01%），揭示主流 VLM 普遍存在「分辨率幻觉」，并提出免训练的微证据主动感知框架 MAP，在两个开源主干上平均提升 8.65 个百分点，使 8B 模型超越 235B 开源旗舰与闭源前沿模型。

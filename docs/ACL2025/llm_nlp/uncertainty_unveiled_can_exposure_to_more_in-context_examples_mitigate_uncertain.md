@@ -13,13 +13,17 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Unveiled: Can Exposure to More In-context Examples Mitigate Uncertainty for Large Language Models?
 
 **会议**: ACL2025  
 **arXiv**: [2505.21003](https://arxiv.org/abs/2505.21003)  
 **代码**: 未公开  
 **领域**: LLM/NLP  
-**关键词**: 不确定性量化, 上下文学习, many-shot ICL, 认知不确定性, 长上下文
+**关键词**: 不确定性量化, 上下文学习, many-shot ICL, 认知不确定性, 长上下文  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/](https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/)  
 
 ## 一句话总结
 

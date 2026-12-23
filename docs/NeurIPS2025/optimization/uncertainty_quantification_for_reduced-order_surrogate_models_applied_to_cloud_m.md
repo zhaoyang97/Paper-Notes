@@ -14,13 +14,17 @@ tags:
   - "预测区间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Quantification for Reduced-Order Surrogate Models Applied to Cloud Microphysics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04534](https://arxiv.org/abs/2511.04534)  
 **代码**: [GitHub](https://github.com/jonaskat87/UQ_AE-SINDy)  
 **领域**: 其他  
-**关键词**: 降阶模型, 共形预测, 云微物理, 自编码器-SINDy, 代理模型, 预测区间
+**关键词**: 降阶模型, 共形预测, 云微物理, 自编码器-SINDy, 代理模型, 预测区间  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/](https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/)  
 
 ## 一句话总结
 

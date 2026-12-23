@@ -15,13 +15,17 @@ tags:
   - "treewidth"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Network Structural Consensus via Greedy Min-Cut Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.00467](https://arxiv.org/abs/2504.00467)  
 **代码**: [https://github.com/ptorrijos99/BayesFL](https://github.com/ptorrijos99/BayesFL)  
 **领域**: others (贝叶斯网络 / 联邦学习)  
-**关键词**: Bayesian network, structural fusion, consensus, min-cut, max-flow, greedy equivalence search, federated learning, treewidth
+**关键词**: Bayesian network, structural fusion, consensus, min-cut, max-flow, greedy equivalence search, federated learning, treewidth  
+**网页版**: [https://papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/](https://papernotes.org/AAAI2026/others/bayesian_network_structural_consensus_via_greedy_min-cut_analysis/)  
 
 ## 一句话总结
 

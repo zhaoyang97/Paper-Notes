@@ -14,13 +14,17 @@ tags:
   - "Plackett-Luce 模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Learning and Equilibrium Computation with Ranking Feedback
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lg6H2oJPky](https://openreview.net/forum?id=lg6H2oJPky)  
 **代码**: 待确认  
 **领域**: 在线学习 / 博弈论 / 学习理论  
-**关键词**: 在线学习, 排名反馈, 无悔学习, 粗相关均衡, Plackett-Luce 模型
+**关键词**: 在线学习, 排名反馈, 无悔学习, 粗相关均衡, Plackett-Luce 模型  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/](https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/)  
 
 ## 一句话总结
 本文把经典的"数值效用反馈"在线学习推广到只能看到**动作排名**的场景，先证明在对抗环境下纯排名反馈何时根本不可能做到 sublinear regret，再构造一套"从排名估计效用 + 黑盒喂进任意无悔算法"的模算法，在效用变化受限的假设下拿到 sublinear regret，并进一步保证多玩家重复博弈收敛到近似粗相关均衡（CCE），最后用一个在线 LLM 路由实验验证。

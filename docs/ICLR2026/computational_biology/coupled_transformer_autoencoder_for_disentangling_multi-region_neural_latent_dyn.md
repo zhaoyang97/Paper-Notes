@@ -13,13 +13,17 @@ tags:
   - "潜在动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Transformer Autoencoder for Disentangling Multi-Region Neural Latent Dynamics
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oeoCgcYIyf](https://openreview.net/forum?id=oeoCgcYIyf)  
 **代码**: https://github.com/Mishne-Lab/ctae-multiregion （有）  
 **领域**: 计算神经科学 / 神经潜在动态 / 表示解耦  
-**关键词**: 多脑区神经记录、共享-私有解耦、Transformer 自编码器、通信子空间、潜在动态
+**关键词**: 多脑区神经记录、共享-私有解耦、Transformer 自编码器、通信子空间、潜在动态  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/](https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/)  
 
 ## 一句话总结
 CTAE 用一对（或多个）耦合的因果 Transformer 自编码器同时建模多个脑区的神经群体活动，把每个脑区的潜在空间显式切成「跨区共享」和「区域私有」两个正交子空间，靠四个损失函数把跨区共有的信号逼进共享块、把区域特有的信号留在私有块，从而在保留非平稳非线性时序动态的同时干净地分离共享与私有成分，下游用简单线性解码器就能比 DLAG/mDLAG 等线性方法更准地解出行为变量。

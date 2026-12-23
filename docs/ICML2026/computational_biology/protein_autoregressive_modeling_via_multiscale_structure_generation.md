@@ -13,13 +13,17 @@ tags:
   - "曝光偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Autoregressive Modeling via Multiscale Structure Generation
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.04883](https://arxiv.org/abs/2602.04883)  
 **代码**: https://par-protein.github.io (项目主页)  
 **领域**: 科学计算 / 蛋白质结构生成 / 自回归生成模型  
-**关键词**: 蛋白质骨架生成, 多尺度自回归, next-scale prediction, flow matching, 曝光偏差
+**关键词**: 蛋白质骨架生成, 多尺度自回归, next-scale prediction, flow matching, 曝光偏差  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/](https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/)  
 
 ## 一句话总结
 PAR 把图像领域 VAR 的 "next-scale prediction" 思路搬到蛋白质 Cα 骨架生成上，用多尺度下采样 + 自回归 Transformer + flow-based 解码器替代单尺度扩散模型，配合 noisy context learning 和 scheduled sampling 缓解曝光偏差，在无条件生成 FPSD 上达到 161.0 的同时解锁 zero-shot 点提示生成与 motif scaffolding，并取得 2.5× 采样加速。

@@ -12,13 +12,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-Subgroup Equivariant Networks via Symmetry Breaking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jz3d7nvtGz](https://openreview.net/forum?id=jz3d7nvtGz)  
 **代码**: https://github.com/amgoel21/perm_equivariance_graph_formulation  
 **领域**: 等变网络 / 几何深度学习  
-**关键词**: 等变网络, 对称破缺, 置换子群, 2-闭包, 图神经网络
+**关键词**: 等变网络, 对称破缺, 置换子群, 2-闭包, 图神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/](https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/)  
 
 ## 一句话总结
 本文提出 ASEN（Any-Subgroup Equivariant Network），用一个对大群等变的基座网络 + 一个"自对称群恰好等于目标子群"的破缺输入，让**单个网络**通过切换辅助输入就能等变到任意置换子群，并用 2-闭包给出高效近似算法，在图、图像的对称选择以及序列多任务/迁移学习上同时超过分立的等变模型和单个非等变模型。

@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weaving Context Across Images: Improving Vision-Language Models through Focus-Centric Visual Chains
 
 **会议**: ACL 2025  
 **arXiv**: [2504.20199](https://arxiv.org/abs/2504.20199)  
 **代码**: [GitHub - VISC](https://github.com/zhangjuntian/VISC)  
 **领域**: 多模态VLM  
-**关键词**: 多图推理, 视觉语言模型, 数据合成, Chain-of-Thought, 多模态推理
+**关键词**: 多图推理, 视觉语言模型, 数据合成, Chain-of-Thought, 多模态推理  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/](https://papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/)  
 
 ## 一句话总结
 

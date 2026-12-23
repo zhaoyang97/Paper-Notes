@@ -14,6 +14,9 @@ tags:
   - "深度计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Sinks and Compression Valleys in LLMs are Two Sides of the Same Coin
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 大模型可解释性 / 表示几何  
 **关键词**: 注意力沉降, 压缩谷, 海量激活, 残差流, 信息流, 深度计算  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/](https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/)  
 
 ## 一句话总结
 本文证明 LLM 中两个看似独立的谜题——注意力沉降（attention sinks）与压缩谷（compression valleys）——其实是**残差流里海量激活（massive activations）这同一机制的两个侧面**，并据此提出 Mix-Compress-Refine 三阶段信息流理论，统一解释了为什么 embedding 任务在中层最强、生成任务却要走满全深度。

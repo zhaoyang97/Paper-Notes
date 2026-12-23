@@ -13,13 +13,17 @@ tags:
   - "对齐税"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TS²：训练用 Sparsemax+、测试用 Softmax，让 LLM 微调既准又多样
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CylRqa82Rk](https://openreview.net/forum?id=CylRqa82Rk)  
 **代码**: https://github.com/xzy-bit/TS-2-ICLR-2026  
 **领域**: 对齐RLHF / LLM微调  
-**关键词**: 监督微调, 输出多样性, Sparsemax, Fenchel-Young 损失, 对齐税
+**关键词**: 监督微调, 输出多样性, Sparsemax, Fenchel-Young 损失, 对齐税  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/](https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/)  
 
 ## 一句话总结
 针对交叉熵（CE）监督微调把概率挤成 one-hot、压垮输出多样性的问题，本文提出 TS²：训练时用带尾部抑制项的 Sparsemax+ 损失（稀疏支撑 + 显式压尾），推理时换回 softmax 解码，从而在不改模型结构的前提下同时提升 Llama-3.1-8B / Qwen-2.5-7B 在聊天、代码、开放生成上的准确率与多样性。

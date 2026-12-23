@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeBias-CLIP: CLIP Is Shortsighted — Paying Attention Beyond the First Sentence
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22419](https://arxiv.org/abs/2602.22419)  
 **代码**: [https://github.com/TRAILab/DeBias-CLIP.git](https://github.com/TRAILab/DeBias-CLIP.git)  
 **领域**: 语义分割  
-**关键词**: CLIP, 长文本检索, 注意力偏向, 首句偏差, 数据增强
+**关键词**: CLIP, 长文本检索, 注意力偏向, 首句偏差, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/](https://papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/)  
 
 ## 一句话总结
 发现 CLIP 模型在长文本场景中严重偏向于编码首句摘要和早期 token（"近视"行为），通过三种零参数增量的训练增强策略——去除摘要句、句子随机采样、token 前缀填充——实现了全方位 SOTA 的长文本检索性能，同时改善了短文本检索。

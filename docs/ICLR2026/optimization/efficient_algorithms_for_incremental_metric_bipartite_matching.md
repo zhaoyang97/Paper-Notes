@@ -15,6 +15,9 @@ tags:
   - "近似算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Algorithms for Incremental Metric Bipartite Matching
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/ritesh-777/Incremental-Metric-Bipartite-Matching-Algorithm](https://github.com/ritesh-777/Incremental-Metric-Bipartite-Matching-Algorithm)  
 **领域**: optimization  
 **关键词**: 二分图匹配, 增量算法, 度量空间, push-relabel, 最优传输, Wasserstein 距离, 近似算法  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/](https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/)  
 
 ## 一句话总结
 本文给出了**任意度量空间下增量最小成本二分图匹配的第一个常数因子近似算法**：在固定服务器集合 $S$、请求点单边在线到达的设定下，用一套"距离缩放层级 + push-relabel"框架维护 $O(1/\delta^{0.631})$ 近似的匹配，每次插入的摊还更新时间为 $\tilde{O}(n^{1+\delta})$，并且天然可并行、可上 GPU。

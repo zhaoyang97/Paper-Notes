@@ -13,13 +13,17 @@ tags:
   - "数据质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Data Selection: The Data That Predicts Is the Data That Teaches
 
 **会议**: ICML2025  
 **arXiv**: [2503.00808](https://arxiv.org/abs/2503.00808)  
 **代码**: [hkust-nlp/PreSelect](https://github.com/hkust-nlp/PreSelect)  
 **领域**: 数据选择  
-**关键词**: 预训练数据选择, 压缩即智能, 预测强度, fastText分类器, 数据质量
+**关键词**: 预训练数据选择, 压缩即智能, 预测强度, fastText分类器, 数据质量  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/](https://papernotes.org/ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weasel: 通过重要性-多样性数据选择实现 Web Agent 的域外泛化
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20291](https://arxiv.org/abs/2605.20291)  
 **代码**: https://github.com/fatemehpesaran310/weasel  
 **领域**: LLM Agent / Web Agent  
-**关键词**: 数据选择, Web Agent, 域外泛化, 轨迹精选, 训练效率
+**关键词**: 数据选择, Web Agent, 域外泛化, 轨迹精选, 训练效率  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/](https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/)  
 
 ## 一句话总结
 通过结合目标相关性和多样性的轨迹步骤选择方法，Weasel 在减少训练数据到原始 20% 的同时实现 9.7-12.5 倍训练加速，并显著提升 Web Agent 在未见域上的泛化能力。

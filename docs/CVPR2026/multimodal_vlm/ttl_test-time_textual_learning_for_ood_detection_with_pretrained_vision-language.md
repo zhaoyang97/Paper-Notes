@@ -13,13 +13,17 @@ tags:
   - "伪标签净化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.15756](https://arxiv.org/abs/2604.15756)  
 **代码**: https://github.com/figec/TTL (有)  
 **领域**: 多模态VLM / OOD检测 / 测试时适应  
-**关键词**: OOD检测, CLIP, 测试时适应, 提示学习, 伪标签净化
+**关键词**: OOD检测, CLIP, 测试时适应, 提示学习, 伪标签净化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/](https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/)  
 
 ## 一句话总结
 针对现有 CLIP OOD 检测依赖"固定外部 OOD 标签"无法覆盖开放世界的痛点，TTL 在测试流上**只更新一组可学习的 OOD 文本提示**，用伪标签放大 OOD 相似度、用净化损失剔除 ID 边界样本噪声、再用一个文本知识库做跨批次分数校准，在两大基准九个 OOD 数据集上把平均 FPR95 降了 12.67%、AUROC 提了 3.94%。

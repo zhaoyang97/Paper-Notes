@@ -13,6 +13,9 @@ tags:
   - "现代化改造"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/naver-ai/rdnet](https://github.com/naver-ai/rdnet)  
 **领域**: 网络架构设计  
 **关键词**: DenseNet, 密集连接, 特征拼接, ConvNeXt, 现代化改造  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)  
 
 ## 一句话总结
 重新审视 DenseNet 的密集拼接连接（concatenation shortcut），通过系统性现代化改造（加宽减深、现代化 block、扩大中间维度、更多 transition 层等），提出 RDNet（Revitalized DenseNet），在 ImageNet-1K 上超越 Swin Transformer、ConvNeXt、DeiT-III，证明了拼接连接作为一种被低估的范式具有强大潜力。

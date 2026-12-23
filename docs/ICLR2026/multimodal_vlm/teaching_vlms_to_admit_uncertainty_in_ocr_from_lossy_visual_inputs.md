@@ -13,13 +13,17 @@ tags:
   - "退化文档"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching VLMs to Admit Uncertainty in OCR from Lossy Visual Inputs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyCjizqOxB](https://openreview.net/forum?id=zyCjizqOxB)  
 **代码**: https://github.com/NikoGuan/Uncertainty_OCR  
 **领域**: 多模态VLM  
-**关键词**: 不确定性感知OCR, 视觉语言模型, 幻觉, GRPO, 退化文档
+**关键词**: 不确定性感知OCR, 视觉语言模型, 幻觉, GRPO, 退化文档  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/](https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/)  
 
 ## 一句话总结
 针对 VLM 在模糊/退化文档上"流畅地编造错字却不示警"的幻觉问题，本文让模型在转写的同时用一对 `<C>...</C>` 标签把自己拿不准的片段框出来，靠"伪标注冷启动 + 多目标奖励 GRPO"训练，在自建的 Blur-OCR 基准上把不确定标签的 word 级 F1 做到 0.685、且不损失转写精度。

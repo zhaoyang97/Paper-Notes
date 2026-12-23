@@ -13,13 +13,17 @@ tags:
   - "GPU kernel"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eD8IPvNoZB](https://openreview.net/forum?id=eD8IPvNoZB)  
 **代码**: https://github.com/thu-ml/SLA  
 **领域**: 模型压缩 / 高效注意力 / 扩散模型  
-**关键词**: 稀疏注意力, 线性注意力, 扩散 Transformer, 视频生成加速, GPU kernel
+**关键词**: 稀疏注意力, 线性注意力, 扩散 Transformer, 视频生成加速, GPU kernel  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/](https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/)  
 
 ## 一句话总结
 作者发现扩散 Transformer 的注意力权重可以拆成"少量高秩 + 大量极低秩"两部分，于是提出 SLA——对关键块用精确稀疏注意力、对边缘块用线性注意力、对可忽略块直接跳过，三者融进同一个 GPU kernel，只需几千步微调就把注意力计算量砍掉约 95%、端到端视频生成提速 2.2×，且画质几乎无损。

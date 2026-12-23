@@ -13,13 +13,17 @@ tags:
   - "确定性生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDIS: Language-Guided Dichotomous Image Segmentation with Flow Matching
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05077](https://arxiv.org/abs/2605.05077)  
 **代码**: https://github.com/Picsart-AI-Research/FlowDIS （有）  
 **领域**: 图像分割 / 流匹配生成 / 语言引导  
-**关键词**: 二分图像分割（DIS）、流匹配、语言可控、实例配对、确定性生成
+**关键词**: 二分图像分割（DIS）、流匹配、语言可控、实例配对、确定性生成  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/](https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/)  
 
 ## 一句话总结
 FlowDIS 把高精度二分图像分割（DIS）重新表述成一个**流匹配**问题——直接学一个时间相关的速度场把「图像分布」搬运到「掩码分布」，用确定性 ODE 取代扩散模型从噪声去噪的随机过程；再配上 PAIP 实例配对训练策略增强语言可控性，在 DIS5K 全部测试集刷新 SOTA，仅 1 步推理就比次优的 LawDIS 在 DIS-TE 上 $F_\beta^\omega$ 高约 5.5%、MAE 低约 43%。

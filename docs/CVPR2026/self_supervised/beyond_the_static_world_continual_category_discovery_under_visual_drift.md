@@ -13,6 +13,9 @@ tags:
   - "类别拓扑一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Static World: Continual Category Discovery under Visual Drift
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自监督 / 类别发现 / 持续学习  
 **关键词**: 开放持续类别发现, 部分非平衡最优传输, 域偏移, 对抗对齐, 类别拓扑一致性  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/](https://papernotes.org/CVPR2026/self_supervised/beyond_the_static_world_continual_category_discovery_under_visual_drift/)  
 
 ## 一句话总结
 针对"无标注数据流既冒出新类、又来自陌生域"的现实场景，本文提出 OCCD 任务，并用"最优传输自动分离已知/未知样本 → 对抗对齐已知类原型 → 频域增强约束类别拓扑一致性"三件套，在 DomainNet 和 SSB-C 上同时把新类发现和旧类识别拉到新 SOTA。

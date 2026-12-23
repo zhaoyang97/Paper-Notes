@@ -13,13 +13,17 @@ tags:
   - "残差预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARCHE: Autoregressive Residual Compression with Hyperprior and Excitation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10188](https://arxiv.org/abs/2603.10188)  
 **代码**: [sof-il/ARCHE](https://github.com/sof-il/ARCHE)  
 **领域**: 模型压缩 / 学习型图像压缩  
-**关键词**: 学习型图像压缩, 自回归熵模型, Hyperprior, Squeeze-and-Excitation, 残差预测
+**关键词**: 学习型图像压缩, 自回归熵模型, Hyperprior, Squeeze-and-Excitation, 残差预测  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/](https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/)  
 
 ## 一句话总结
 

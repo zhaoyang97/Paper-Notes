@@ -14,6 +14,9 @@ tags:
   - "算子学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locally Subspace-Informed Neural Operators for Efficient Multiscale PDE Solving
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: AI for Science / 多尺度 PDE 求解  
 **关键词**: 神经算子, GMsFEM, 多尺度有限元, 子空间对齐损失, 高对比度异质介质, 算子学习  
+**网页版**: [https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/](https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/)  
 
 ## 一句话总结
 用神经算子（FNO）直接预测 GMsFEM 的多尺度谱基函数所张成的**子空间**，并配上一个对齐子空间而非单个基函数的 subspace-informed 损失，把 GMsFEM 最贵的离线基函数构造阶段加速 60 倍以上，同时保留传统数值方法的精度与可靠性。

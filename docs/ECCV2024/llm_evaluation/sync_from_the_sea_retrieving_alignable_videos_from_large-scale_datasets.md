@@ -13,13 +13,17 @@ tags:
   - "自监督特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sync from the Sea: Retrieving Alignable Videos from Large-Scale Datasets
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.01445](https://arxiv.org/abs/2409.01445)  
 **代码**: [有](https://daveishan.github.io/avr-webpage/)  
 **领域**: LLM评测  
-**关键词**: 视频对齐, 视频检索, 时序对齐, Dynamic Time Warping, 自监督特征
+**关键词**: 视频对齐, 视频检索, 时序对齐, Dynamic Time Warping, 自监督特征  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)  
 
 ## 一句话总结
 

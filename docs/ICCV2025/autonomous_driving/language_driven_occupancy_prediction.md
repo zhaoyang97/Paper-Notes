@@ -14,6 +14,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Driven Occupancy Prediction (LOcc)
 
 **会议**: ICCV 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [https://github.com/pkqbajng/LOcc](https://github.com/pkqbajng/LOcc)  
 **机构**: Zhejiang University, CaiNiao (Alibaba)
 **领域**: 自动驾驶 / 占据预测 / 开放词汇  
-**关键词**: open-vocabulary occupancy, language-driven, semantic transitive labeling, 3D perception, occupancy prediction, CLIP
+**关键词**: open-vocabulary occupancy, language-driven, semantic transitive labeling, 3D perception, occupancy prediction, CLIP  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/](https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/)  
 
 ## 一句话总结
 提出LOcc，一个有效且可泛化的开放词汇占据(OVO)预测框架，核心是设计了语义传递标注管线（LVLM+OV-Seg→LiDAR→voxel），生成密集细粒度的3D语言占据伪GT，替代了噪声大且稀疏的传统中间特征蒸馏，在Occ3D-nuScenes上全面超越SOTA。

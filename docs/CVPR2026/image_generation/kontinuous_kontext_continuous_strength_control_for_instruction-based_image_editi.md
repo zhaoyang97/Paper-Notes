@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kontinuous Kontext: Continuous Strength Control for Instruction-based Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Parihar_Kontinuous_Kontext_Continuous_Strength_Control_for_Instruction-based_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 指令图像编辑, 编辑强度, 连续控制, 调制空间, 合成数据
+**关键词**: 指令图像编辑, 编辑强度, 连续控制, 调制空间, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/](https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/)  
 
 ## 一句话总结
 给指令式图像编辑模型（Flux Kontext）额外接入一个标量「编辑强度」输入，通过一个轻量投影网络把强度+指令映射成 DiT 调制空间里的偏移量，从而在不为每种属性单独训练的前提下，让任意编辑都能从「不改」平滑过渡到「全力改」。

@@ -13,6 +13,9 @@ tags:
   - "任务引导优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Guided Visual Synthesis for Data-Efficient Multimodal Depression Recognition
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 医学图像 / 多模态VLM  
 **关键词**: 抑郁识别, 多模态融合, 条件生成增强, CVAE, 任务引导优化  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/](https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/)  
 
 ## 一句话总结
 用音频和文本作为条件，通过 CVAE 在特征层合成新的"视觉行为特征"来缓解临床抑郁数据稀缺，并用下游识别器的损失反向引导这个生成过程，让合成特征不是追求"逼真"而是追求"对识别有用"，在 DAIC-WOZ 和 E-DAIC 上刷到 SOTA。

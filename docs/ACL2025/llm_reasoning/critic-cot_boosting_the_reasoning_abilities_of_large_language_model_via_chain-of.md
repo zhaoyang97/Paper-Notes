@@ -14,13 +14,17 @@ tags:
   - "System-2思维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critic-CoT: Boosting the Reasoning Abilities of Large Language Model via Chain-of-Thoughts Critic
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2408.16326](https://arxiv.org/abs/2408.16326)  
 **代码**: [GitHub](https://github.com/AlignRM/Critic-CoT)  
 **领域**: LLM推理  
-**关键词**: Self-Critic, Chain-of-Thought, 逐步推理批判, 弱监督数据构建, 迭代精炼, System-2思维
+**关键词**: Self-Critic, Chain-of-Thought, 逐步推理批判, 弱监督数据构建, 迭代精炼, System-2思维  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/](https://papernotes.org/ACL2025/llm_reasoning/critic-cot_boosting_the_reasoning_abilities_of_large_language_model_via_chain-of/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多轮基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.23751](https://arxiv.org/abs/2610.23751)  
 **OpenReview**: [https://openreview.net/forum?id=qd37WgGvOq](https://openreview.net/forum?id=qd37WgGvOq)  
 **领域**: 图像生成  
-**关键词**: 多轮图像编辑, 打包轨迹画布, 视觉质量漂移, 上下文感知编辑, 多轮基准
+**关键词**: 多轮图像编辑, 打包轨迹画布, 视觉质量漂移, 上下文感知编辑, 多轮基准  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/](https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/)  
 
 ## 一句话总结
 本文提出基于打包轨迹画布（Packed Trajectory Canvas, PTC）一次性联合生成多轮编辑状态的数据构建管线，构建了覆盖 500K 条轨迹、最长 8 轮的 MTEdit 数据集与 MTEdit-Bench 评测基准，微调得到的 Qwen-Image-MTEdit 在开源多轮图像编辑模型中全面领先。

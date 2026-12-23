@@ -13,13 +13,17 @@ tags:
   - "训练无关推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference
 
 **会议**: ACL2026  
 **arXiv**: [2605.05225](https://arxiv.org/abs/2605.05225)  
 **代码**: 待确认  
 **领域**: LLM效率 / 多模态VLM  
-**关键词**: MoE MLLM, 专家并行, straggler 效应, 熵加权负载, 训练无关推理
+**关键词**: MoE MLLM, 专家并行, straggler 效应, 熵加权负载, 训练无关推理  
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/](https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/)  
 
 ## 一句话总结
 针对 MoE 多模态大模型在专家并行（EP）推理下被"最慢专家"拖累的 straggler 问题，MACS 用视觉 token 的熵当作语义重要性权重来重估专家负载，并按 batch 的实时模态构成动态缩放各专家容量，是一个无需训练的推理框架，在 12 个多模态基准上几乎不掉点（平均保留 vanilla 99.7%）而显著优于按 token 计数的 CAI-MoE。

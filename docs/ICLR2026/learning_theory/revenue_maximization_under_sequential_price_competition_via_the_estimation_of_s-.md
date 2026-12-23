@@ -15,12 +15,16 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revenue Maximization under Sequential Price Competition via the Estimation of s-Concave Demand Functions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrdXjkCWze](https://openreview.net/forum?id=rrdXjkCWze)  
 **领域**: 学习理论 / 动态定价 / 在线学习  
-**关键词**: 序贯价格竞争, 纳什均衡, 形状约束估计, s-凹性, 遗憾界
+**关键词**: 序贯价格竞争, 纳什均衡, 形状约束估计, s-凹性, 遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/](https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/)  
 
 ## 一句话总结
 本文研究多卖家在 $T$ 期里反复同时定价的竞争问题，用「半参数最小二乘 + 形状约束」估计每个卖家未知的非线性需求函数，提出 SPE-BR 策略，证明价格以 $\tilde O(N^{3/4}T^{-1/7})$ 速率收敛到纳什均衡、个体遗憾为 $\tilde O(N^{3/2}T^{5/7})$，并把均衡存在性统一刻画到 s-凹性这一形状约束之下。

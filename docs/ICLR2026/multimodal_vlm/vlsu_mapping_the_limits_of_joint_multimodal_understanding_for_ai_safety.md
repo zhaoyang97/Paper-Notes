@@ -13,13 +13,17 @@ tags:
   - "组合推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLSU: Mapping the Limits of Joint Multimodal Understanding for AI Safety
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OzPAI04hi5](https://openreview.net/forum?id=OzPAI04hi5)  
 **代码**: https://github.com/apple/ml-vlsu  
 **领域**: 多模态VLM / AI 安全  
-**关键词**: 多模态安全, 联合理解, 安全基准, borderline 严重度, 组合推理
+**关键词**: 多模态安全, 联合理解, 安全基准, borderline 严重度, 组合推理  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/](https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/)  
 
 ## 一句话总结
 作者构建了 VLSU——一个含 8187 个真实图文对、覆盖 15 类危害和 17 种安全组合模式的多模态安全基准，系统揭示了主流 VLM 在「单模态都安全、组合起来才危险」这类需要跨模态联合推理的场景下从 90%+ 准确率骤降到 20–55% 的根本缺陷。

@@ -13,13 +13,17 @@ tags:
   - "ASR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confident and Adaptive Generative Speech Recognition via Risk Control
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ck5T7QeiDh](https://openreview.net/forum?id=ck5T7QeiDh)  
 **代码**: https://github.com/amitdamritau/adaptive-ger  
 **领域**: 语音识别 / 不确定性量化  
-**关键词**: 生成式纠错, 风险控制, Learn then Test, 自适应假设集, ASR
+**关键词**: 生成式纠错, 风险控制, Learn then Test, 自适应假设集, ASR  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/](https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/)  
 
 ## 一句话总结
 针对"用 LLM 对 ASR 的 N-best 假设做生成式纠错（GER）"中固定 N 既浪费算力又可能引入噪声的问题，本文用 ASR 置信度分数自适应地为每条语音决定假设个数，并用 Learn then Test（LTT）风险控制框架给出"相对最优性能退化"的高概率上界，在三个数据集上把平均假设数最多砍掉 52% 的同时保持甚至提升纠错效果。

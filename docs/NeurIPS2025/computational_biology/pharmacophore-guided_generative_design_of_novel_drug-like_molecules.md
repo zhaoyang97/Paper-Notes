@@ -13,13 +13,17 @@ tags:
   - "结构多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pharmacophore-Guided Generative Design of Novel Drug-Like Molecules
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01480](https://arxiv.org/abs/2510.01480)  
 **代码**: 暂无（camera-ready版本后公开）  
 **领域**: 计算生物  
-**关键词**: 药效团引导, 分子生成, 强化学习, 药物设计, 结构多样性
+**关键词**: 药效团引导, 分子生成, 强化学习, 药物设计, 结构多样性  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/](https://papernotes.org/NeurIPS2025/computational_biology/pharmacophore-guided_generative_design_of_novel_drug-like_molecules/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "匹配追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Concept Embedding & Pursuit for Interpretable Image Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Hierarchical_Concept_Embedding__Pursuit_for_Interpretable_Image_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/nghiahhnguyen/hcep  
 **领域**: 可解释性 / 概念瓶颈  
-**关键词**: 可解释分类, 稀疏概念恢复, 层级几何, 字典学习, 匹配追踪
+**关键词**: 可解释分类, 稀疏概念恢复, 层级几何, 字典学习, 匹配追踪  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/](https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/)  
 
 ## 一句话总结
 HCEP 把"概念有层级结构（hypernym→hyponym）"这一先验显式编码进 CLIP 嵌入空间的几何条件，再用带 beam search 的层级化正交匹配追踪（HB-OMP）沿"根到叶"路径恢复概念，从而在保持分类精度的同时显著提升概念恢复的 precision/recall，尤其在 few-shot 下优势明显。

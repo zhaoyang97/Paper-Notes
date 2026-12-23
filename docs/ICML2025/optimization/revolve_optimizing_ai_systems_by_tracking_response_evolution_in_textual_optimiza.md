@@ -13,13 +13,17 @@ tags:
   - "提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVOLVE: Optimizing AI Systems by Tracking Response Evolution in Textual Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2412.03092](https://arxiv.org/abs/2412.03092)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 文本优化, LLM系统优化, 响应演化, TextGrad, 提示工程
+**关键词**: 文本优化, LLM系统优化, 响应演化, TextGrad, 提示工程  
+**网页版**: [https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/](https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/)  
 
 ## 一句话总结
 REVOLVE 通过跟踪 LLM 系统中响应在迭代过程中的"演化"趋势来指导优化，比 TextGrad 等基于即时反馈的方法更稳定高效，在提示优化、方案改进和代码优化上分别提升 7.8%、20.72% 和 29.17%。

@@ -13,13 +13,17 @@ tags:
   - "渐进强度假设"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KWtOTMMvKU](https://openreview.net/forum?id=KWtOTMMvKU)  
 **代码**: https://github.com/snudatalab/PQQP  
 **领域**: 模型压缩  
-**关键词**: 联合压缩、压缩顺序、剪枝、量化、渐进强度假设
+**关键词**: 联合压缩、压缩顺序、剪枝、量化、渐进强度假设  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/](https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/)  
 
 ## 一句话总结
 当把剪枝和量化拼在一条流水线上时，先做哪个后做哪个会显著影响最终精度；本文把"压缩顺序优化"这个长期被忽视的问题形式化，提出"渐进强度假设"（弱扰动先做、强扰动后做），并给出理论证明与跨语言/视觉模型的大量实证支持。

@@ -13,13 +13,17 @@ tags:
   - "语义一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/can_text-to-video_generation_help_video-language_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/can_text-to-video_generation_help_video-language_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Text-to-Video Generation Help Video-Language Alignment?
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18507](https://arxiv.org/abs/2503.18507)  
 **代码**: [https://lucazanella.github.io/synvita/](https://lucazanella.github.io/synvita/)  
 **领域**: 视频生成  
-**关键词**: 视频-语言对齐、合成视频、文本到视频生成、对齐加权、语义一致性
+**关键词**: 视频-语言对齐、合成视频、文本到视频生成、对齐加权、语义一致性  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/can_text-to-video_generation_help_video-language_alignment/](https://papernotes.org/CVPR2025/video_generation/can_text-to-video_generation_help_video-language_alignment/)  
 
 ## 一句话总结
 提出 SynViTA 框架探索文本到视频生成模型产生的合成视频能否改善视频-语言对齐（VLA），通过基于对齐质量的样本加权和语义一致性正则化解决合成视频的语义不一致和外观偏差问题，在时序挑战性任务上提升 4+ 个点。

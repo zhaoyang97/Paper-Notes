@@ -13,13 +13,17 @@ tags:
   - "kNN-LM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Predictive Power of Representation Dispersion in Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qvVrAMdK2F](https://openreview.net/forum?id=qvVrAMdK2F)  
 **代码**: https://github.com/yanhong-lbh/rep_dispersion  
 **领域**: 可解释性 / 表征几何分析  
-**关键词**: 表征离散度, 嵌入几何, 困惑度, 零标注诊断, kNN-LM
+**关键词**: 表征离散度, 嵌入几何, 困惑度, 零标注诊断, kNN-LM  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/](https://papernotes.org/ICLR2026/interpretability/on_the_predictive_power_of_representation_dispersion_in_language_models/)  
 
 ## 一句话总结
 本文发现语言模型隐状态的"铺得有多开"（平均成对余弦距离，称为表征离散度）与困惑度强负相关——越强的模型把上下文分得越散，并把这一简单几何量变成四种零标注的实用工具：样本难度排序、模型选择、kNN-LM 层选择，以及一个直接降困惑度的 push-away 训练损失。

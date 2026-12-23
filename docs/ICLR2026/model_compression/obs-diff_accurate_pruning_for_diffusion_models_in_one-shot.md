@@ -13,13 +13,17 @@ tags:
   - "免训练压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OBS-Diff: Accurate Pruning For Diffusion Models in One-Shot
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eYdPMpW5os](https://openreview.net/forum?id=eYdPMpW5os)  
 **代码**: https://github.com/Alrightlone/OBS-Diff  
 **领域**: 模型压缩 / 扩散模型  
-**关键词**: 一次性剪枝, Optimal Brain Surgeon, 时间步感知 Hessian, 文生图扩散模型, 免训练压缩
+**关键词**: 一次性剪枝, Optimal Brain Surgeon, 时间步感知 Hessian, 文生图扩散模型, 免训练压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/](https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/)  
 
 ## 一句话总结
 OBS-Diff 把经典的 Optimal Brain Surgeon（OBS）剪枝复活并改造到大规模文生图扩散模型上，通过「时间步感知 Hessian」让剪枝准则对去噪早期步骤更敏感、用「模块包（Module Packages）」把昂贵的逐层标定摊薄，在完全免训练、免微调的前提下支持非结构化 / N:M 半结构化 / 结构化三种粒度，并在 50%–70% 这类高稀疏度下大幅领先 Wanda、DSnoT 等基线。

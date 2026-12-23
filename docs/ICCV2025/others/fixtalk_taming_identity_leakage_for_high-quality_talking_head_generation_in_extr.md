@@ -12,13 +12,17 @@ tags:
   - "运动解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FixTalk: Taming Identity Leakage for High-Quality Talking Head Generation in Extreme Cases
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.01390](https://arxiv.org/abs/2507.01390)  
 **代码**: 无  
 **领域**: Others (Talking Head Generation)  
-**关键词**: 说话人头像生成, 身份泄漏, 渲染伪影, GAN, 运动解耦
+**关键词**: 说话人头像生成, 身份泄漏, 渲染伪影, GAN, 运动解耦  
+**网页版**: [https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/](https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/)  
 
 ## 一句话总结
 

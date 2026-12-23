@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCLIP: Rethinking Self-Attention for Dense Vision-Language Inference
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.01597](https://arxiv.org/abs/2312.01597)  
 **代码**: [https://github.com/wangf3014/SCLIP](https://github.com/wangf3014/SCLIP)  
 **领域**: 语义分割 / 视觉-语言  
-**关键词**: CLIP, self-attention, zero-shot segmentation, spatial covariance, training-free
+**关键词**: CLIP, self-attention, zero-shot segmentation, spatial covariance, training-free  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)  
 
 ## 一句话总结
 发现 CLIP 的密集预测失败源于自注意力导致的空间位置错位问题，提出 Correlative Self-Attention (CSA) 机制——仅修改最后一层自注意力的计算方式（无需训练），将 CLIP 的零样本语义分割从 14.1% 平均 mIoU 提升至 38.2%，超越所有已有方法。

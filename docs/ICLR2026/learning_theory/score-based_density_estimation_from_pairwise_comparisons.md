@@ -15,13 +15,17 @@ tags:
   - "随机效用模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Based Density Estimation from Pairwise Comparisons
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hYojmwkXwQ](https://openreview.net/forum?id=hYojmwkXwQ)  
 **代码**: https://github.com/petrus-mikkola/pairwise2diffusion  
 **领域**: 学习理论 / 概率方法 / 分数匹配 / 专家知识获取  
-**关键词**: 成对比较, 分数匹配, 扩散模型, 回火场, 随机效用模型
+**关键词**: 成对比较, 分数匹配, 扩散模型, 回火场, 随机效用模型  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/](https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/)  
 
 ## 一句话总结
 本文证明了"目标信念密度的分数"与"可观测的胜者边缘密度的分数"之间存在一个**逐点共线**的精确关系——二者被一个位置相关的「回火场」$\tau(x)$ 连接，从而把"只能拿到成对比较 $x \succ x'$"这种几乎无法直接学密度的难题，转化为"用分数模型学胜者密度 + 估一个回火场再反回火"的可解流程，仅用数百到数千次成对比较就能学到复杂的多峰信念密度。

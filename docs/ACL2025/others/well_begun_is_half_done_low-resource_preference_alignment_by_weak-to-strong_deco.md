@@ -12,13 +12,17 @@ tags:
   - "alignment tax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Well Begun is Half Done: Low-resource Preference Alignment by Weak-to-Strong Decoding
 
 **会议**: ACL 2025  
 **arXiv**: [2506.07434](https://arxiv.org/abs/2506.07434)  
 **代码**: 有（已开源代码、数据集和 Pilot-3B 模型）  
 **领域**: 其他  
-**关键词**: 偏好对齐, 低资源, 弱到强解码, 投机解码, alignment tax
+**关键词**: 偏好对齐, 低资源, 弱到强解码, 投机解码, alignment tax  
+**网页版**: [https://papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/](https://papernotes.org/ACL2025/others/well_begun_is_half_done_low-resource_preference_alignment_by_weak-to-strong_deco/)  
 
 ## 一句话总结
 

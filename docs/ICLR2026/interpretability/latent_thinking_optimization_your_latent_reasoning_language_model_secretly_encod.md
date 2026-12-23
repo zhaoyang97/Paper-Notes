@@ -14,6 +14,9 @@ tags:
   - "process reward"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 潜在推理 / 测试时优化  
 **关键词**: latent reasoning, Huginn-3.5B, reward model, test-time scaling, interpretability, process reward  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/](https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/)  
 
 ## 一句话总结
 本文系统解剖了潜在推理语言模型 Huginn-3.5B 的"潜在思考"过程，发现正确与错误的潜在思维轨迹在隐空间里高度可分，于是训练一个轻量分类器作为"潜在奖励模型(LRM)"，并提出 Latent Thinking Optimization (LTO) ——一个用接受-拒绝采样在隐空间里挑出高奖励轨迹的概率算法，把奖励建模和测试时扩展直接搬进隐空间。

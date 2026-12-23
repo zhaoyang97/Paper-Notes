@@ -13,13 +13,17 @@ tags:
   - "深度感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEV-CAR: Enhancing Monocular Bird's Eye View Segmentation with Context-Aware Rasterization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_BEV-CAR_Enhancing_Monocular_Birds_Eye_View_Segmentation_with_Context-Aware_Rasterization_CVPR_2026_paper.html)  
 **代码**: https://github.com/BEV-DAR/BEV-DAR  
 **领域**: 自动驾驶 / BEV 感知  
-**关键词**: 单目 BEV 分割, 上下文光栅化, 遮挡推理, 射线监督, 深度感知
+**关键词**: 单目 BEV 分割, 上下文光栅化, 遮挡推理, 射线监督, 深度感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/](https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/)  
 
 ## 一句话总结
 BEV-CAR 用一个「训练时才开、推理时移除」的上下文光栅化机制，把解码器输出沿视线方向重排成一条条射线、按 Bresenham 算法离散采样后逐射线监督，再叠加深度+全局双分支 BEV 特征融合，在 nuScenes（mIoU 31.5%）和 Argoverse（29.9%）上拿到 SOTA，且推理零额外开销、43.1 FPS 实时。

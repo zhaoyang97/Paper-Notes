@@ -14,6 +14,9 @@ tags:
   - "文本到图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping
 
 **会议**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2604.08364](https://arxiv.org/abs/2604.08364)  
 **代码**: [https://jeoyal.github.io/MegaStyle/](https://jeoyal.github.io/MegaStyle/)  
 **领域**: 图像生成  
-**关键词**: 风格迁移, 扩散模型, 风格数据集, 对比学习, 文本到图像生成
+**关键词**: 风格迁移, 扩散模型, 风格数据集, 对比学习, 文本到图像生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/](https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/)  
 
 ## 一句话总结
 利用先进文生图模型中由风格描述映射到一致图像风格的能力，构建包含 170K 风格提示词与 140 万风格图像对的规模化数据集 MegaStyle-1.4M，并训练出专用风格表征编码器与基于 FLUX 的泛化风格迁移模型。

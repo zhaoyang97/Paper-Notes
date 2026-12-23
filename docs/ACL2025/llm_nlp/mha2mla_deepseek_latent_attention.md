@@ -13,13 +13,17 @@ tags:
   - "reasoning efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHA2MLA: Towards Economical Inference by Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14837](https://arxiv.org/abs/2502.14837)  
 **代码**: [https://github.com/JT-Ushio/MHA2MLA](https://github.com/JT-Ushio/MHA2MLA)  
 **领域**: LLM/NLP  
-**关键词**: Multi-Head Latent Attention, KV cache compression, partial RoPE, SVD, reasoning efficiency
+**关键词**: Multi-Head Latent Attention, KV cache compression, partial RoPE, SVD, reasoning efficiency  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/](https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/)  
 
 ## 一句话总结
 MHA2MLA 首次提出将已训练好的 MHA 模型高效迁移到 DeepSeek 的 MLA 架构的方法，通过贡献度感知的 partial-RoPE 移除和联合 SVD 低秩近似，仅用 0.6%-1% 的训练数据即可恢复性能，将 Llama2-7B 的 KV cache 压缩 92.19% 且 LongBench 性能仅下降 1%。

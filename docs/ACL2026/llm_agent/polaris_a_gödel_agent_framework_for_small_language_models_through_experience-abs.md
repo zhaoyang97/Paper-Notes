@@ -13,13 +13,17 @@ tags:
   - "策略修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2603.23129](https://arxiv.org/abs/2603.23129)  
 **代码**: 论文缓存中未给出公开仓库地址  
 **领域**: LLM Agent  
-**关键词**: Gödel Agent、小语言模型、自我改进、经验抽象、策略修复
+**关键词**: Gödel Agent、小语言模型、自我改进、经验抽象、策略修复  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/](https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/)  
 
 ## 一句话总结
 Polaris 将 Gödel Agent 的递归自我改进改造成适合 7B/8B 小模型的“失败分析 → 经验抽象 → 最小代码补丁 → 执行校验”策略修复循环，在 MGSM、DROP、GPQA、LitBench 上让小模型获得可解释、可持久复用的 policy-level 改进。

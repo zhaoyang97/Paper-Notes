@@ -14,6 +14,9 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CroCoDiLight: Repurposing Cross-View Completion Encoders for Relighting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/alistairfoggin/CroCoDiLight](https://github.com/alistairfoggin/CroCoDiLight)  
 **领域**: 图像生成 / 重光照 / 本征图像分解  
 **关键词**: 重光照, 跨视角补全 (CroCo), 光照解耦, 阴影去除, 反照率估计, 自监督  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/](https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/)  
 
 ## 一句话总结
 本文揭示几何视觉预训练模型 CroCo 的隐空间里其实已经隐式编码了光照信息，于是用极小数据（比 CroCo 少两个数量级）把其 patch 隐表示解耦成"一个全局光照向量 + 逐 patch 本征向量"，从而免训练地撬动重光照、阴影去除、反照率估计等一系列光度任务。

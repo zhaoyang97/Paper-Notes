@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HomeBench: Evaluating LLMs in Smart Homes with Valid and Invalid Instructions Across Single and Multiple Devices
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19628](https://arxiv.org/abs/2505.19628)  
 **代码**: [https://github.com/BITHLP/HomeBench](https://github.com/BITHLP/HomeBench)  
 **领域**: LLM评测  
-**关键词**: 智能家居, LLM评估, 无效指令, 多设备控制, 基准测试
+**关键词**: 智能家居, LLM评估, 无效指令, 多设备控制, 基准测试  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/](https://papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/)  
 
 ## 一句话总结
 

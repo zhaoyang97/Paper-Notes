@@ -13,13 +13,17 @@ tags:
   - "多轮对抗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Into the Gray Zone: Domain Contexts Can Blur LLM Safety Boundaries
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15717](https://arxiv.org/abs/2604.15717)  
 **代码**: [https://github.com/JerryHung1103/JARGON](https://github.com/JerryHung1103/JARGON)  
 **领域**: LLM 安全 / 对齐  
-**关键词**: 越狱攻击, 安全边界, 领域上下文, 灰色地带, 多轮对抗
+**关键词**: 越狱攻击, 安全边界, 领域上下文, 灰色地带, 多轮对抗  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/](https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/)  
 
 ## 一句话总结
 

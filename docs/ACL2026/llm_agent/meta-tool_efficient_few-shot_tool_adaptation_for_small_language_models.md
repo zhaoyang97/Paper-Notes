@@ -13,13 +13,17 @@ tags:
   - "负面结果"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Tool: Efficient Few-Shot Tool Adaptation for Small Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20148](https://arxiv.org/abs/2604.20148)  
 **代码**: [GitHub](https://github.com/techsachinkr/Meta-Tool)  
 **领域**: 模型压缩  
-**关键词**: 小语言模型, 工具使用, few-shot适应, 超网络, 负面结果
+**关键词**: 小语言模型, 工具使用, few-shot适应, 超网络, 负面结果  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/](https://papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/)  
 
 ## 一句话总结
 通过在四个基准上系统对比超网络 LoRA 适应 vs 精心设计的 few-shot 提示，发现 2.28 亿参数的超网络提供零增益——few-shot 示例贡献 +21.5%、文档编码贡献 +5.0%、超网络贡献 0%，3B 模型配合良好提示可达 GPT-5 平均性能的 79.7% 且延迟低 10 倍。

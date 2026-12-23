@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Mask Distillation for Self-supervised Video Representation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Progressive_Mask_Distillation_for_Self-supervised_Video_Representation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自监督学习 / 视频理解  
-**关键词**: 自监督视频表示、掩码视频建模、渐进蒸馏、动态掩码率、知识蒸馏
+**关键词**: 自监督视频表示、掩码视频建模、渐进蒸馏、动态掩码率、知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/](https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/)  
 
 ## 一句话总结
 PMD 针对掩码视频自监督"单一掩码率学不全复杂语义"的问题，用四个逐步升高掩码率（75%→80%→85%→90%）的学生做渐进蒸馏，让低掩码率学生先学好低层语义、再当辅助教师引导高掩码率学生学高层语义，并辅以难度感知区域增强和跨层特征对齐，在 SSv2/K400/UCF-101/HMDB-51 上取得 SOTA。

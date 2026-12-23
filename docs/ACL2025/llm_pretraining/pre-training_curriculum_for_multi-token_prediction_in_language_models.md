@@ -13,13 +13,17 @@ tags:
   - "小语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-Training Curriculum for Multi-Token Prediction in Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22757](https://arxiv.org/abs/2505.22757)  
 **代码**: [https://github.com/aynetdia/mtp_curriculum](https://github.com/aynetdia/mtp_curriculum)  
 **领域**: LLM预训练  
-**关键词**: multi-token prediction, 课程学习, 预训练策略, 推理加速, 小语言模型
+**关键词**: multi-token prediction, 课程学习, 预训练策略, 推理加速, 小语言模型  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/](https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/)  
 
 ## 一句话总结
 针对小语言模型（SLM）难以直接受益于多 token 预测（MTP）目标的问题，提出前向/反向课程学习策略——前向课程（NTP→MTP）使 SLM 在保持自推测解码加速的同时提升生成质量，反向课程（MTP→NTP）在 NTP 性能上更优但失去推理加速优势。

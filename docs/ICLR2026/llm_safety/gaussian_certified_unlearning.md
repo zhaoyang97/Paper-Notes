@@ -14,13 +14,17 @@ tags:
   - "privacy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Certified Unlearning in High Dimensions: A Hypothesis Testing Approach
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.13094](https://arxiv.org/abs/2510.13094)  
 **代码**: [匿名仓库](https://anonymous.4open.science/r/unlearning-E14D)  
 **领域**: AI Safety / 机器遗忘 / 高维统计  
-**关键词**: machine unlearning, Gaussian certifiability, hypothesis testing, high-dimensional statistics, Newton method, privacy
+**关键词**: machine unlearning, Gaussian certifiability, hypothesis testing, high-dimensional statistics, Newton method, privacy  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/](https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/)  
 
 ## 一句话总结
 

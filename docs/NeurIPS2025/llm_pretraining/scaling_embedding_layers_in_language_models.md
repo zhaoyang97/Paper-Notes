@@ -13,13 +13,17 @@ tags:
   - "Scone"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Embedding Layers in Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01637](https://arxiv.org/abs/2502.01637)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: embedding scaling, n-gram embeddings, reasoning efficiency, offloading, Scone
+**关键词**: embedding scaling, n-gram embeddings, reasoning efficiency, offloading, Scone  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/)  
 
 ## 一句话总结
 提出Scone方法，通过为高频n-gram学习上下文化的嵌入（用独立Transformer模型训练），在推理时将这些嵌入卸载到主存/SSD，实现"训练时用更多计算但推理时不增加加速器资源"的新缩放范式，1B参数模型超越1.9B基线。

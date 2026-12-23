@@ -13,13 +13,17 @@ tags:
   - "层自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25209](https://arxiv.org/abs/2603.25209)  
 **代码**: [https://github.com/Westlake-AGI-Lab/FreeLOC](https://github.com/Westlake-AGI-Lab/FreeLOC)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 长视频生成, 免训练, 位置编码外推, 稀疏注意力, 层自适应
+**关键词**: 长视频生成, 免训练, 位置编码外推, 稀疏注意力, 层自适应  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/](https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/)  
 
 ## 一句话总结
 FreeLOC 提出一种免训练的层自适应框架，通过识别视频DiT中各层对"帧级相对位置OOD"和"上下文长度OOD"两种分布外问题的敏感度差异，选择性地在敏感层应用多粒度位置重编码(VRPR)和分层稀疏注意力(TSA)，在不增加训练成本的情况下实现SOTA的长视频生成质量。

@@ -12,13 +12,17 @@ tags:
   - "跨语言泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code-Switching and Syntax: A Large-Scale Experiment
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.01846](https://arxiv.org/abs/2506.01846)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 语码转换, 句法分析, 双语处理, 最小对实验, 跨语言泛化
+**关键词**: 语码转换, 句法分析, 双语处理, 最小对实验, 跨语言泛化  
+**网页版**: [https://papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/](https://papernotes.org/ACL2025/others/code-switching_and_syntax_a_large-scale_experiment/)  
 
 ## 一句话总结
 

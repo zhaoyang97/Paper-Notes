@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Predict Distributions over Weight Updates for Test-Time Adaptation
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.01934](https://arxiv.org/abs/2610.01934)  
 **OpenReview**: [https://openreview.net/forum?id=JXYRjlh1Wh](https://openreview.net/forum?id=JXYRjlh1Wh)  
 **领域**: LLM效率  
-**关键词**: 分布式超网络, 测试时自适应, 权重空间采样, LoRA, 测试时扩展
+**关键词**: 分布式超网络, 测试时自适应, 权重空间采样, LoRA, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/](https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/)  
 
 ## 一句话总结
 本文提出仅依赖单条输入查询的分布式超网络，通过可微蒙特卡洛目标直接预测 LoRA 权重更新的概率分布，在推理期以单次前向传递生成均值适配器（相比确定性超网络在 7 个基准上平均提升可达 11.8 个百分点），并开辟了“权重空间采样”这一全新的测试时扩展维度。

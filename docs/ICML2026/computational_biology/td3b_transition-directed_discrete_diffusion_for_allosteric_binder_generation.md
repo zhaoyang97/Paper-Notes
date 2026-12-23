@@ -13,13 +13,17 @@ tags:
   - "门控奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.09810](https://arxiv.org/abs/2605.09810)  
 **代码**: https://huggingface.co/ChatterjeeLab/TD3B (有)  
 **领域**: 医学与药物 / 离散扩散 / 蛋白质生成  
-**关键词**: 变构调控、激动剂/拮抗剂、掩码离散扩散、方向 Oracle、门控奖励
+**关键词**: 变构调控、激动剂/拮抗剂、掩码离散扩散、方向 Oracle、门控奖励  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/](https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/)  
 
 ## 一句话总结
 TD3B 把激动剂/拮抗剂的设计当作「方向性转移算子」生成任务，用一个方向 Oracle + 亲和力门控 + 树搜索摊销微调的掩码离散扩散框架，让预训练肽段生成器学会写出能定向偏移蛋白质活/失活构象转移的多肽序列。

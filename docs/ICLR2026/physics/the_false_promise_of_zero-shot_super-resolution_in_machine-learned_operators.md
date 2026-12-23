@@ -13,13 +13,17 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The False Promise of Zero-Shot Super-Resolution in Machine-Learned Operators
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hkF7ZM7fEp](https://openreview.net/forum?id=hkF7ZM7fEp)  
 **代码**: https://github.com/msakarvadia/operator_aliasing  
 **领域**: 科学机器学习 / 神经算子 / PDE 建模  
-**关键词**: Fourier 神经算子, 零样本超分辨, 混叠, 多分辨率推理, PDE 求解算子
+**关键词**: Fourier 神经算子, 零样本超分辨, 混叠, 多分辨率推理, PDE 求解算子  
+**网页版**: [https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/](https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/)  
 
 ## 一句话总结
 这篇论文系统证伪了 Fourier 神经算子（FNO）一类机器学习算子（MLO）"零样本超分辨"的承诺——把多分辨率推理拆成"分辨率插值"和"频率信息外推"两个子能力后，发现 FNO 两个都做不到、反而严重混叠，物理约束和带限学习也救不回来；最后提出一个朴素但有效的多分辨率训练协议，用极少的高分辨率数据就能换来稳健的跨分辨率泛化。

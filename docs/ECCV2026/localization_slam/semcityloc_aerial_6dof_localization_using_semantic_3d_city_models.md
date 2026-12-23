@@ -13,6 +13,9 @@ tags:
   - "无人机定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemCityLoc: Aerial 6DoF Localization Using Semantic 3D City Models  
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://albertchen98.github.io/SemCityLoc](https://albertchen98.github.io/SemCityLoc)  
 **领域**: 几何匹配与定位  
 **关键词**: 空中定位, 6DoF位姿估计, 语义3D城市模型, 语义-几何对齐, 无人机定位  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/](https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/)  
 
 ## 一句话总结
 SemCityLoc 将无人机空中 6DoF 位姿估计重新定义为「基础模型视觉先验（语义分割 + 单目深度）与标准化语义 3D 城市模型之间的结构化表面配准」问题，通过「4D 语义代价体积粗定位 → 粒子滤波联合语义-深度精对齐」的两阶段管线，在无需稠密辐射重建的前提下，将城市峡谷场景的定位召回率从 35.11% 提升至 69.15%（2m-2度阈值），位置误差从 9.89m 降至 2.62m，并同步发布首个厘米级精度真实无人机定位基准 SemCityLockeD。

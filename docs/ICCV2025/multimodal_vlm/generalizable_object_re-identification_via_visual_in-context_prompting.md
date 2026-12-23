@@ -13,13 +13,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Object Re-Identification via Visual In-Context Prompting
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.21222](https://arxiv.org/abs/2508.21222)  
 **代码**: [https://github.com/Hzzone/VICP](https://github.com/Hzzone/VICP)  
 **领域**: Multimodal / Vision-Language Model  
-**关键词**: 目标重识别, 泛化ReID, 视觉上下文提示, LLM引导, 视觉基础模型
+**关键词**: 目标重识别, 泛化ReID, 视觉上下文提示, LLM引导, 视觉基础模型  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/](https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/)  
 
 ## 一句话总结
 

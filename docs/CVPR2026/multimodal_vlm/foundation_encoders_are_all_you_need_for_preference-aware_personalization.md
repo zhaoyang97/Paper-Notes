@@ -13,6 +13,9 @@ tags:
   - "免微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Encoders Are All You Need for Preference-Aware Personalization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Burf/FAN  
 **领域**: 多模态VLM / 个性化图像生成  
 **关键词**: 偏好感知个性化, 基础编码器, 个性化注意力, 条件级个性化, 免微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/](https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/)  
 
 ## 一句话总结
 FAN 不给文生图模型加任何额外结构或微调，只把预训练文本编码器里的自注意力"改造"成个性化注意力，再配上一套面向目标 query 的画像策略，就能在 SD V1/XL/V3、FLUX 等多种基础模型上做到"既贴用户偏好又不丢目标语义"的个性化合成。

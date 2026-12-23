@@ -13,13 +13,17 @@ tags:
   - "域迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn from the Learnt: Source-Free Active Domain Adaptation via Contrastive Sampling and Visual Persistence
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.18899](https://arxiv.org/abs/2407.18899)  
 **代码**: 有 ([https://github.com/lyumengyao/lftl](https://github.com/lyumengyao/lftl))  
 **领域**: LLM评测  
-**关键词**: 无源域适应, 主动学习, 对比采样, 视觉持久性, 域迁移
+**关键词**: 无源域适应, 主动学习, 对比采样, 视觉持久性, 域迁移  
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/](https://papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/)  
 
 ## 一句话总结
 

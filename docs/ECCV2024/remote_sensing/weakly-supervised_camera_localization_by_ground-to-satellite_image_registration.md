@@ -13,13 +13,17 @@ tags:
   - "跨视角特征匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly-Supervised Camera Localization by Ground-to-Satellite Image Registration
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.06471](https://arxiv.org/abs/2409.06471)  
 **代码**: [https://github.com/YujiaoShi/G2SWeakly](https://github.com/YujiaoShi/G2SWeakly)  
 **领域**: 遥感 / 跨视角相机定位  
-**关键词**: 弱监督定位, 地面-卫星图像配准, 自监督旋转估计, 对比学习, 跨视角特征匹配
+**关键词**: 弱监督定位, 地面-卫星图像配准, 自监督旋转估计, 对比学习, 跨视角特征匹配  
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/](https://papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)  
 
 ## 一句话总结
 

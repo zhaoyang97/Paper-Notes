@@ -13,6 +13,9 @@ tags:
   - "免重训"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-based Learned Image Compression without Blocking Artifacts
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩 / 学习图像压缩  
 **关键词**: 学习图像压缩, 块级编码, 重叠传播, 峰值内存, 免重训  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/](https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/)  
 
 ## 一句话总结
 本文用一套解析递推公式，精确算出 CNN 图像压缩模型按块编解码时每层所需的**最小重叠**，从而让现成模型在不重训的前提下按块运行、峰值内存降到约 13%，且重建结果与整图推理逐比特一致、完全没有块边界伪影。

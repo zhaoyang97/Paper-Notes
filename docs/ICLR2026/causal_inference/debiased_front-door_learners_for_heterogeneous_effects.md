@@ -14,12 +14,16 @@ tags:
   - "R-Learner"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased Front-Door Learners for Heterogeneous Effects
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/yonghanjung/FD-CATE](https://github.com/yonghanjung/FD-CATE)  
 **领域**: 因果推断 / 异质处理效应  
 **关键词**: 前门调整, 异质处理效应, 去偏学习, quasi-oracle 速率, DR-Learner, R-Learner  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/](https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/)  
 
 ## 一句话总结
 本文把 back-door 设定下成熟的 DR-Learner 与 R-Learner 移植到**前门(front-door)识别**场景，提出 FD-DR-Learner 和 FD-R-Learner 两个去偏估计器，即使 nuisance 函数只以 $n^{-1/4}$ 的慢速率收敛，条件前门效应 $\tau(C)$ 仍能达到 quasi-oracle 速率。

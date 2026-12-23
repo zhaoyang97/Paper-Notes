@@ -15,6 +15,9 @@ tags:
   - "位级编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosted Trees on a Diet: Compact Models for Resource-Constrained Devices
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/TinyAIoT/LightGBM-ToaD](https://github.com/TinyAIoT/LightGBM-ToaD)  
 **领域**: 模型压缩 / TinyML / 梯度提升树  
 **关键词**: 梯度提升决策树, GBDT, 模型压缩, TinyML, IoT, LightGBM, 特征复用, 位级编码  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/](https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/)  
 
 ## 一句话总结
 ToaD（Trees on a Diet）在 GBDT 训练时加入鼓励"复用特征和阈值"的正则项，并配合一套无指针、按位编码、全局共享阈值/叶值的内存布局，在保持精度不变的前提下把 LightGBM 模型压缩 4–16 倍，让提升树能塞进 KB 级微控制器。

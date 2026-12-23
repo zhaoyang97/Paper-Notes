@@ -13,13 +13,17 @@ tags:
   - "对话助手"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13410](https://arxiv.org/abs/2511.13410)  
 **代码**: [GitHub](https://github.com/hzp3517/Mem-PAL)  
 **领域**: 信息检索  
-**关键词**: 个性化对话, 长期记忆, 分层记忆, 用户建模, 对话助手
+**关键词**: 个性化对话, 长期记忆, 分层记忆, 用户建模, 对话助手  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/](https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/)  
 
 ## 一句话总结
 提出H2Memory四层分层异构记忆结构（日志图/背景记忆/主题大纲/原则），通过PAL-Set数据集（100用户×8.4个月交互）验证，在需求重述和方案建议任务上将BLEU-1从13.59提升至26.67。

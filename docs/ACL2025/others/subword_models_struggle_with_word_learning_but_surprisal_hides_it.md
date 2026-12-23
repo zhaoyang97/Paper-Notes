@@ -12,13 +12,17 @@ tags:
   - "surprisal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subword Models Struggle with Word Learning, but Surprisal Hides It
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12835](https://arxiv.org/abs/2502.12835)  
 **代码**: 有  
 **领域**: NLP / 认知语言学  
-**关键词**: 词汇学习, 子词分词, 字符级模型, 词汇决策, surprisal
+**关键词**: 词汇学习, 子词分词, 字符级模型, 词汇决策, surprisal  
+**网页版**: [https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/](https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/)  
 
 ## 一句话总结
 

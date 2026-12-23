@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tong_Thinking_with_Video_Video_Generation_as_a_Promising_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/tongjingqi/Thinking-with-Video  
 **领域**: 视频生成 / 多模态推理  
-**关键词**: 视频生成推理, Sora-2, 多模态统一, VideoThinkBench, 测试时扩展
+**关键词**: 视频生成推理, Sora-2, 多模态统一, VideoThinkBench, 测试时扩展  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/](https://papernotes.org/CVPR2026/video_generation/thinking_with_video_video_generation_as_a_promising_multimodal_reasoning_paradig/)  
 
 ## 一句话总结
 本文提出"Thinking with Video"（用视频思考）这一新的多模态推理范式，主张让 Sora-2 这类视频生成模型把推理过程画进视频帧里，并构建了覆盖"几何直觉→视觉归纳→抽象规则→空间规划→语言推理"五级能力的 VideoThinkBench 来系统评测——发现 Sora-2 在 eyeballing 几何题上反超 GPT-5 约 10%，在 MATH 上拿到 92% 音频准确率，证明视频生成模型有望成为统一理解与生成的推理载体。

@@ -12,13 +12,17 @@ tags:
   - "GroupDRO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spurious Correlation-Aware Embedding Regularization for Worst-Group Robustness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Grb5AOs7WC](https://openreview.net/forum?id=Grb5AOs7WC)  
 **代码**: https://github.com/MLAI-Yonsei/SCER  
 **领域**: 鲁棒性 / 虚假相关 / 最差组泛化  
-**关键词**: 虚假相关, 最差组准确率, 嵌入正则, 子群偏移, GroupDRO
+**关键词**: 虚假相关, 最差组准确率, 嵌入正则, 子群偏移, GroupDRO  
+**网页版**: [https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/](https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/)  
 
 ## 一句话总结
 SCER 首次给出"最差组误差 = 分类器对虚假方向的依赖 − 对核心方向的依赖"的理论分解，并据此在嵌入空间直接加一项正则——压制分类器权重与"虚假方向"的对齐、增强与"核心方向"的对齐，在 Waterbirds / CelebA / MetaShift / ColorMNIST / CivilComments / MultiNLI 六个基准上把最差组准确率刷到 SOTA。

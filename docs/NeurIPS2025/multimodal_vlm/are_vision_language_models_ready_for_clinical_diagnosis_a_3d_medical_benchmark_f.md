@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Vision Language Models Ready for Clinical Diagnosis? A 3D Medical Benchmark for Tumor-centric Visual Question Answering
 
 **会议**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2505.18915](https://arxiv.org/abs/2505.18915)  
 **代码**: [GitHub](https://github.com/Schuture/DeepTumorVQA)  
 **领域**: 多模态VLM  
-**关键词**: VQA, 3D医学影像, CT肿瘤, 视觉语言模型, benchmark
+**关键词**: VQA, 3D医学影像, CT肿瘤, 视觉语言模型, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/](https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/)  
 
 ## 一句话总结
 

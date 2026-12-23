@@ -13,13 +13,17 @@ tags:
   - "语速预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMS-LLaMA: Efficient LLM-based Audio-Visual Speech Recognition with Minimal Multimodal Speech Tokens
 
 **会议**: ACL 2025  
 **arXiv**: [2503.11315](https://arxiv.org/abs/2503.11315)  
 **代码**: [https://github.com/JeongHun0716/MMS-LLaMA](https://github.com/JeongHun0716/MMS-LLaMA)  
 **领域**: 语音  
-**关键词**: 音视频语音识别, LLM语音识别, Token压缩, Q-Former, 语速预测
+**关键词**: 音视频语音识别, LLM语音识别, Token压缩, Q-Former, 语速预测  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/](https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/)  
 
 ## 一句话总结
 

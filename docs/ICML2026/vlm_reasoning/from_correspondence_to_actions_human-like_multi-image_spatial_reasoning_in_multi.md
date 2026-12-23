@@ -13,13 +13,17 @@ tags:
   - "几何监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Correspondence to Actions: Human-Like Multi-Image Spatial Reasoning in Multi-modal Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2602.08735](https://arxiv.org/abs/2602.08735)  
 **代码**: https://stjohn2007.github.io/HATCH_project/ (项目页)  
 **领域**: 多模态VLM / 空间推理 / 强化学习  
-**关键词**: 多图空间推理, 跨视角对应, 视角变换, GRPO, 几何监督
+**关键词**: 多图空间推理, 跨视角对应, 视角变换, GRPO, 几何监督  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/](https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/)  
 
 ## 一句话总结
 HATCH 受人类空间认知启发，给多模态大模型设计两个互补训练目标——用几何监督让跨视角对应的图像块特征对齐（PaStA），再用强化学习逼模型先生成显式的"换视角动作"再回答（ActoR）——只用 3B 底座就把多图空间推理刷到能和 GPT-5.2 掰手腕的水平。

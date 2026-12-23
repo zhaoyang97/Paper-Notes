@@ -13,13 +13,17 @@ tags:
   - "真值翻转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/evaluating_and_enhancing_negation_comprehension_in_remote_sensing_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/evaluating_and_enhancing_negation_comprehension_in_remote_sensing_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating and Enhancing Negation Comprehension in Remote Sensing MLLMs
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.20177](https://arxiv.org/abs/2606.20177)  
 **代码**: [https://hhc1997.github.io/RS-Neg-and-NeFo/](https://hhc1997.github.io/RS-Neg-and-NeFo/)  
 **领域**: 多模态VLM  
-**关键词**: 否定理解, 遥感多模态大模型, 测试时自适应, 基准数据集, 真值翻转
+**关键词**: 否定理解, 遥感多模态大模型, 测试时自适应, 基准数据集, 真值翻转  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/evaluating_and_enhancing_negation_comprehension_in_remote_sensing_mllms/](https://papernotes.org/ECCV2026/multimodal_vlm/evaluating_and_enhancing_negation_comprehension_in_remote_sensing_mllms/)  
 
 ## 一句话总结
 针对遥感 MLLM 在否定查询下性能严重退化的问题，本文构建首个遥感否定理解基准 RS-Neg（22K 样本，覆盖区域级到场景级四类任务），并提出测试时自适应方法 NeFo，将否定的逻辑角色（真值翻转算子）显式建模为优化目标，仅用约 5% 无标签测试样本即可显著提升多个基座模型的否定理解能力，并在未见任务上展现强泛化性。

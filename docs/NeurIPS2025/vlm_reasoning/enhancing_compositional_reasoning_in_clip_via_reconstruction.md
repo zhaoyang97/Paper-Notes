@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # READ: Enhancing Compositional Reasoning in CLIP via Reconstruction and Alignment of Text Descriptions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16540](https://arxiv.org/abs/2510.16540)  
 **代码**: 有  
 **领域**: 多模态VLM / CLIP改进  
-**关键词**: CLIP, compositional reasoning, text reconstruction, paraphrase alignment, contrastive learning
+**关键词**: CLIP, compositional reasoning, text reconstruction, paraphrase alignment, contrastive learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/)  
 
 ## 一句话总结
 提出 READ 微调方法，通过两个辅助目标——(1) token-level 重建（冻结解码器从文本嵌入重建替代描述）和 (2) sentence-level 对齐（强制改述的嵌入一致）——增强 CLIP 文本编码器的组合推理能力，在 5 个组合推理基准上达到 SOTA（超 NegCLIP 4.5%，超 FSC-CLIP 4.1%）。

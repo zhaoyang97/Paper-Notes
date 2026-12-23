@@ -13,13 +13,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Good Embodied Reward Models Need Bad Behavior Data
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2606.01036](https://arxiv.org/abs/2606.01036)  
 **代码**: 无  
 **领域**: 具身智能 / 机器人 / 奖励建模  
-**关键词**: 具身奖励模型, 失败数据, RoboArena, VLM 奖励, 偏好对齐
+**关键词**: 具身奖励模型, 失败数据, RoboArena, VLM 奖励, 偏好对齐  
+**网页版**: [https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/](https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/)  
 
 ## 一句话总结
 一篇 position paper：作者用 RoboArena 真人评分实证了三类 SOTA 具身奖励模型（ReWind / GVL / Dopamine）会系统性"高估"实际失败的机器人行为，根因是训练数据几乎只有专家成功示范，并通过把真实"坏"行为视频 + 稠密负向奖励标签塞进 GVL 的 in-context 提示，证明哪怕极少量负样本就能显著修正偏好排序，从而呼吁社区主动收集和发布"坏"机器人数据。

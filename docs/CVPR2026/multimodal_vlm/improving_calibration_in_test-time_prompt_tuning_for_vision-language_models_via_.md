@@ -13,13 +13,17 @@ tags:
   - "数据无关预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Calibration in Test-Time Prompt Tuning for Vision-Language Models via Data-Free Flatness-Aware Prompt Pretraining
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.27715](https://arxiv.org/abs/2604.27715)  
 **代码**: https://github.com/YonseiML/fpp (有)  
 **领域**: 多模态VLM / 测试时自适应 / 校准  
-**关键词**: CLIP, 测试时 prompt 调优(TPT), 模型校准, 平坦极小值, 数据无关预训练
+**关键词**: CLIP, 测试时 prompt 调优(TPT), 模型校准, 平坦极小值, 数据无关预训练  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/](https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/)  
 
 ## 一句话总结
 本文发现"给 TPT 加正则项改善校准"的本质是把 prompt 推向损失曲面的平坦极小值，于是提出 FPP——一个数据无关的 prompt 预训练框架，直接把初始 prompt 放进平坦区域，仅替换初始化、不改 TPT 任何流程，就同时刷新了准确率和校准（ECE/SCE）的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Picard迭代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Integrate Diffusion ODEs by Averaging the Derivatives
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14502](https://arxiv.org/abs/2505.14502)  
 **代码**: [GitHub](https://github.com/poppuppy/secant-expectation)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散模型加速, 割线损失, ODE积分, 蒙特卡洛积分, Picard迭代
+**关键词**: 扩散模型加速, 割线损失, ODE积分, 蒙特卡洛积分, Picard迭代  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/](https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/)  
 
 ## 一句话总结
 

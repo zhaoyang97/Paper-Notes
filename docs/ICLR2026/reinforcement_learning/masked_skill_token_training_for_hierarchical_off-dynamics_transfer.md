@@ -13,13 +13,17 @@ tags:
   - "扩散策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Skill Token Training for Hierarchical Off-Dynamics Transfer
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K4ngUOra9m](https://openreview.net/forum?id=K4ngUOra9m)  
 **代码**: 待确认  
 **领域**: 强化学习 / 离线分层 RL / 跨动力学迁移  
-**关键词**: off-dynamics 迁移, 离线分层 RL, 技能 token, 掩码 Bellman, 扩散策略
+**关键词**: off-dynamics 迁移, 离线分层 RL, 技能 token, 掩码 Bellman, 扩散策略  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/](https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/)  
 
 ## 一句话总结
 MSTT 把"环境结构变化导致某些技能不可执行"抽象成一张二值技能掩码，用 VQ-VAE 把轨迹切成离散技能 token、用随机掩码模拟动力学漂移训出一个"可行性感知"的 critic，再配合扩散轨迹生成器做可行性过滤，从而仅凭目标环境里**一条只有观测、没有动作标签**的演示，就能零样本迁移到结构被改变的新环境。

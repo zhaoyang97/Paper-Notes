@@ -13,13 +13,17 @@ tags:
   - "实时重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04351](https://arxiv.org/abs/2610.04351)  
 **OpenReview**: [https://openreview.net/forum?id=3nIgOGSdxt](https://openreview.net/forum?id=3nIgOGSdxt)  
 **领域**: 重建与渲染  
-**关键词**: 3D 高斯泼溅, 前馈 3D 重建, 新视角合成, 局部上下文聚合, 实时重建
+**关键词**: 3D 高斯泼溅, 前馈 3D 重建, 新视角合成, 局部上下文聚合, 实时重建  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/](https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/)  
 
 ## 一句话总结
 LoCoSplat 用无参数的双尺度网格局部平均和仅 0.14M 参数的逐点 MLP 替代前馈 3DGS 中沉重的稀疏 3D U-Net，使整个编码器得以作为单个 fp16 CUDA 图以 30.3 FPS 实时运行，在 RealEstate10K、ACID 和 ScanNet 上全面超越 VolSplat，并在 24 视角下取得 +3.3 PSNR 的领先优势。

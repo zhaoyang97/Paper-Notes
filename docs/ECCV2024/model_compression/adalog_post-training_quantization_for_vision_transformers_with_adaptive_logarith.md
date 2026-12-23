@@ -13,6 +13,9 @@ tags:
   - "ViT量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaLog: Post-Training Quantization for Vision Transformers with Adaptive Logarithm Quantizer
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/GoatWu/AdaLog](https://github.com/GoatWu/AdaLog)  
 **领域**: 图像分割  
 **关键词**: PTQ, 非均匀量化, 自适应对数底, 超参搜索, ViT量化  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)  
 
 ## 一句话总结
 提出自适应对数底量化器AdaLog，通过可搜索的对数底替代固定log₂/log√2量化器来处理ViT中post-Softmax和post-GELU激活的幂律分布，并设计快速渐进组合搜索(FPCS)策略高效确定量化超参，在极低比特(3/4-bit)下显著优于现有ViT PTQ方法。

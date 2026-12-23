@@ -13,13 +13,17 @@ tags:
   - "地理上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SounDiT: Geo-Contextual Soundscape-to-Landscape Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SounDiT_Geo-Contextual_Soundscape-to-Landscape_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://gisense.github.io/SounDiT-Page/  
 **领域**: 扩散模型 / 图像生成 / 跨模态生成  
-**关键词**: 声景到景观生成、音频到图像、扩散 Transformer、混合专家、地理上下文
+**关键词**: 声景到景观生成、音频到图像、扩散 Transformer、混合专家、地理上下文  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/](https://papernotes.org/CVPR2026/image_generation/soundit_geo-contextual_soundscape-to-landscape_generation/)  
 
 ## 一句话总结
 这篇论文提出了"地理情境下的声景到景观生成"（GeoS2L）这一新任务——从环境声景（而非单个发声物体）合成地理上真实的景观图像，并配套构建了两个大规模声景-景观配对数据集（SoundingSVI 16.9 万对、SonicUrban 23.7 万对）、一个在 DiT 基础上注入声景与场景上下文的 SounDiT 模型，以及一个衡量"地理一致性"的 Place Similarity Score（PSS）评测框架，在 FID 等指标上大幅超越现有音频到图像方法（FID 从 34→16、41→11）。

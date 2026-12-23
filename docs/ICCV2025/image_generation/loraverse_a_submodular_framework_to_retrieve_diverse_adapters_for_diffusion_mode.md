@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRAverse: A Submodular Framework to Retrieve Diverse Adapters for Diffusion Models
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 未公开
 - **领域**: 图像生成
 - **关键词**: LoRA模型检索, 子模优化, 多样性, 概念提取, CivitAI
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/](https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/)
 
 ## 一句话总结
 将从100K+ LoRA适配器库中检索相关且多样化的LoRA组合建模为组合优化问题，提出基于子模函数最大化的LoRAverse框架，通过概念提取+子模检索实现兼顾相关性和多样性的LoRA选择。

@@ -13,13 +13,17 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiverseDiT: Towards Diverse Representation Learning in Diffusion Transformers
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.04239](https://arxiv.org/abs/2603.04239)  
 **代码**: [有](https://github.com/kobeshegu/DiverseDiT)  
 **领域**: 自监督/表示学习  
-**关键词**: 扩散 Transformer, 表示多样性, 长残差连接, 多样性损失, 图像生成
+**关键词**: 扩散 Transformer, 表示多样性, 长残差连接, 多样性损失, 图像生成  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/](https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/)  
 
 ## 一句话总结
 

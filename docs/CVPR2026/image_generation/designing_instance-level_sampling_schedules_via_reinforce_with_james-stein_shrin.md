@@ -13,13 +13,17 @@ tags:
   - "文生图后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Instance-Level Sampling Schedules via REINFORCE with James-Stein Shrinkage
 
 **会议**: CVPR2026  
 **arXiv**: [2511.22177](https://arxiv.org/abs/2511.22177)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 采样调度, REINFORCE, James-Stein 收缩, Dirichlet 策略, 文生图后训练
+**关键词**: 采样调度, REINFORCE, James-Stein 收缩, Dirichlet 策略, 文生图后训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/](https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/)  
 
 ## 一句话总结
 不动模型权重，只为冻结的文生图采样器学一个"按 prompt 和噪声定制的采样时间表"——用单次前向的 Dirichlet 策略一口气吐出整条 schedule，并用 James-Stein 收缩做 REINFORCE 的 reward baseline 来压低梯度方差，使得 SD/Flux 在相同步数下文图对齐更好、5 步就能逼近蒸馏过的 Flux-Schnell。

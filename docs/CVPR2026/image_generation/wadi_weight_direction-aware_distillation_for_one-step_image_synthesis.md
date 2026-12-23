@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaDi: Weight Direction-aware Distillation for One-step Image Synthesis
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.08258](https://arxiv.org/abs/2603.08258)  
 **代码**: [https://github.com/gudaochangsheng/WaDi](https://github.com/gudaochangsheng/WaDi)  
 **领域**: 图像生成  
-**关键词**: 扩散蒸馏, 权重方向, 低秩旋转, 一步生成, 参数高效
+**关键词**: 扩散蒸馏, 权重方向, 低秩旋转, 一步生成, 参数高效  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/](https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/)  
 
 ## 一句话总结
 通过分析蒸馏过程中权重变化的范数-方向分解，发现方向变化是蒸馏的关键驱动因素（变化幅度比范数大 22×），提出 LoRaD（低秩权重方向旋转）适配器，集成到 VSD 框架中构成 WaDi，仅用 ~10% 可训练参数即在 COCO 上取得一步生成 SOTA FID。

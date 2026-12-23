@@ -15,12 +15,16 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Match-and-Fuse: Consistent Generation from Unstructured Image Sets
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.22287](https://arxiv.org/abs/2511.22287)  
 **领域**: 图像生成 / 一致性生成  
-**关键词**: 集合到集合生成, 跨图一致性, 扩散模型, 特征融合, 对应关系, 训练无关, 零样本
+**关键词**: 集合到集合生成, 跨图一致性, 扩散模型, 特征融合, 对应关系, 训练无关, 零样本  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/](https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/)  
 
 ## 一句话总结
 提出 Match-and-Fuse，首个面向非结构化图像集合的训练无关一致性生成方法。以图为节点、图对为边建立成对一致性图，通过多视角特征融合（MFF）和特征引导在扩散推理中操控内部特征，实现集合级跨图一致性，DINO-MatchSim 达 0.80 远超所有基线。

@@ -13,6 +13,9 @@ tags:
   - "演化搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Site](https://astraea-project.github.io/ASTRAEA/)  
 **代码**: 暂未确认公开代码  
 **领域**: 视频生成 / 视频扩散加速  
-**关键词**: 视频扩散 Transformer, token 级加速, 稀疏注意力, token 缓存, 演化搜索
+**关键词**: 视频扩散 Transformer, token 级加速, 稀疏注意力, token 缓存, 演化搜索  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/](https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/)  
 
 ## 一句话总结
 Astraea 面向视频扩散 Transformer 的推理瓶颈，提出一种 token 级选择、GPU 友好的稀疏注意力和演化式 token 预算搜索框架，在尽量保持生成质量的同时把单卡推理最高加速到约 2.4 倍、多卡场景最高扩展到 13.2 倍。

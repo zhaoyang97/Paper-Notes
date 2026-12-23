@@ -13,13 +13,17 @@ tags:
   - "模态差距"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Textual Semantic Priors for Knowledge Transfer and Refinement in CLIP-Driven Continual Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.01579](https://arxiv.org/abs/2508.01579)  
 **代码**: [https://github.com/HHHLF/SECA_master](https://github.com/HHHLF/SECA_master)  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, CLIP, 文本语义先验, 知识蒸馏, 模态差距
+**关键词**: 持续学习, CLIP, 文本语义先验, 知识蒸馏, 模态差距  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/](https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/)  
 
 ## 一句话总结
 本文提出SECA框架，利用CLIP文本分支的稳定语义先验来指导骨干网络中语义相关的历史知识迁移（SG-AKT模块），并通过文本嵌入的类间语义关系精炼视觉原型构建混合分类器（SE-VPR模块），在ImageNetR/A和CIFAR100上超越现有SOTA。

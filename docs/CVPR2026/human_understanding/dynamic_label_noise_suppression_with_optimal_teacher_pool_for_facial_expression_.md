@@ -13,13 +13,17 @@ tags:
   - "置信度加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Label Noise Suppression with Optimal Teacher Pool for Facial Expression Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Dynamic_Label_Noise_Suppression_with_Optimal_Teacher_Pool_for_Facial_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  
 **领域**: 人体理解 / 面部表情识别  
-**关键词**: 面部表情识别, 噪声标签学习, 教师-学生网络, 标签平滑, 置信度加权
+**关键词**: 面部表情识别, 噪声标签学习, 教师-学生网络, 标签平滑, 置信度加权  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/](https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/)  
 
 ## 一句话总结
 针对面部表情识别（FER）数据集中普遍存在的噪声标签，本文提出 OTP-NS 框架：用一个"最优教师池"替代单一 EMA 教师以打破师生参数耦合与噪声累积，再叠加样本级的相似度感知标签平滑（SALS）和质心置信加权（CWL）两个抑噪部件，在多个 benchmark 的各噪声比例下超过现有 SOTA，且推理零额外开销。

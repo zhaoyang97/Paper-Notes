@@ -14,6 +14,9 @@ tags:
   - "任务无关表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Hearing: Learning Task-Agnostic ExG Representations from Earphones via Physiology-Informed Tokenization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督表示学习 / 生理信号基础模型  
 **关键词**: ExG、可穿戴传感、耳机脑电、多频带 tokenization、自监督预训练、任务无关表示  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/](https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/)  
 
 ## 一句话总结
 用耳机形态的轻量硬件采集 50 小时自由生活态 ExG 数据，并提出"生理学先验的多频带 tokenization (PiMT)"把信号拆成 12 个物理意义明确的子频带 token，配合重建式自监督预训练，学到一套跨视/听/味/触/嗅五感任务都能用的任务无关 ExG 表示。

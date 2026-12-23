@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.09702](https://arxiv.org/abs/2504.09702)  
 **代码**: [HuggingFace](https://huggingface.co/spaces/launch/MLRC_Bench)  
 **领域**: LLM Agent / AI for Science  
-**关键词**: 研究Agent, 基准测试, ML竞赛, 方法创新, LLM-as-Judge
+**关键词**: 研究Agent, 基准测试, ML竞赛, 方法创新, LLM-as-Judge  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/](https://papernotes.org/NeurIPS2025/llm_agent/mlrc-bench_can_language_agents_solve_machine_learning_research_challenges/)  
 
 ## 一句话总结
 

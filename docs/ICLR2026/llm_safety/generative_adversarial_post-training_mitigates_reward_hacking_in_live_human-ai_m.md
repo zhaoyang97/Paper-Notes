@@ -14,6 +14,9 @@ tags:
   - "多样性坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Adversarial Post-Training Mitigates Reward Hacking in Live Human-AI Music Interaction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/lukewys/realchords-pytorch](https://github.com/lukewys/realchords-pytorch)  
 **领域**: 安全  
 **关键词**: 奖励黑客, RL 后训练, 生成对抗, 判别器, 实时音乐伴奏, 多样性坍缩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/](https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/)  
 
 ## 一句话总结
 针对实时旋律-和弦伴奏中 RL 后训练"为刷一致性奖励而坍缩成重复和弦"的奖励黑客问题，本文提出 **GAPT**：用一个与策略协同进化的判别器提供"像不像真实数据"的对抗奖励，配合两阶段自适应更新调度，在不牺牲和声一致性的前提下把输出多样性恢复到接近数据集水平，并在 12 位职业音乐人的实时对弹用户研究中显著提升适应速度与掌控感。

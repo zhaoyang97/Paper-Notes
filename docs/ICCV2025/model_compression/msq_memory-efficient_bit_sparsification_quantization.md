@@ -12,13 +12,17 @@ tags:
   - "Hessian"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSQ: Memory-Efficient Bit Sparsification Quantization
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22349](https://arxiv.org/abs/2507.22349)  
 **机构**: Sungkyunkwan University, University of Arizona
 **领域**: 模型压缩 / 量化 / 混合精度量化  
-**关键词**: mixed-precision quantization, bit-level sparsity, quantization-aware training, memory-efficient, Hessian, model compression
+**关键词**: mixed-precision quantization, bit-level sparsity, quantization-aware training, memory-efficient, Hessian, model compression  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/](https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/)  
 
 ## 一句话总结
 提出MSQ，通过RoundClamp量化器从权重直接计算最低有效位(LSB)并施加L1正则化诱导稀疏性，无需显式创建bit-level可训练参数即可实现混合精度量化发现，训练参数减少8倍、训练时间减少86%，同时保持竞争性的精度-压缩权衡。

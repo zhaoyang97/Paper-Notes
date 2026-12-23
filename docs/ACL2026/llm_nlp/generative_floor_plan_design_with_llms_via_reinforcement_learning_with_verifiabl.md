@@ -13,13 +13,17 @@ tags:
   - "bubble diagram"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Floor Plan Design with LLMs via Reinforcement Learning with Verifiable Rewards
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14117](https://arxiv.org/abs/2605.14117)  
 **代码**: <https://github.com/ludolara/floor-plan-rlvr>  
 **领域**: LLM 生成 / RLVR / 建筑设计  
-**关键词**: 户型生成、JSON 结构化输出、GRPO、verifiable rewards、bubble diagram
+**关键词**: 户型生成、JSON 结构化输出、GRPO、verifiable rewards、bubble diagram  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/](https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/)  
 
 ## 一句话总结
 作者把 RPLAN 中 8 万套真实公寓户型转成 JSON 多边形格式，用 Llama-3.3-70B-Instruct 做两阶段训练（SFT + GRPO with verifiable rewards：connectivity + total-area 奖励，重叠/解析失败硬置零），让 LLM 输出能同时满足 bubble diagram 拓扑约束和数值面积约束的 CAD-ready 户型，在 8 房间任务上 Compatibility 相比 HouseDiffusion 下降 94%（2.5 → 0.15）。

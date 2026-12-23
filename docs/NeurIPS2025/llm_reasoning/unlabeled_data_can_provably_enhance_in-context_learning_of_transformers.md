@@ -14,13 +14,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlabeled Data Can Provably Enhance In-Context Learning of Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.10058](https://arxiv.org/abs/2601.10058)  
 **代码**: 无  
 **领域**: LLM推理 / 理论  
-**关键词**: in-context learning, unlabeled data, semi-supervised learning, EM algorithm, chain-of-thought, transformer theory
+**关键词**: in-context learning, unlabeled data, semi-supervised learning, EM algorithm, chain-of-thought, transformer theory  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/](https://papernotes.org/NeurIPS2025/llm_reasoning/unlabeled_data_can_provably_enhance_in-context_learning_of_transformers/)  
 
 ## 一句话总结
 提出增强型ICL框架，在prompt中同时包含少量标记样本和大量无标记样本，理论证明多层Transformer通过CoT可模拟EM算法从无标记数据中提取信息，将分类excess risk从 $\mathcal{O}(1/\sqrt{N})$ 改进到 $\mathcal{O}(1/\sqrt{N + \text{poly}(M)})$。

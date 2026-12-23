@@ -13,13 +13,17 @@ tags:
   - "对等管道广播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECHO-2: A Large-Scale Distributed Rollout Framework for Cost-Efficient Reinforcement Learning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02192](https://arxiv.org/abs/2602.02192)  
 **代码**: [https://github.com/gradient-ai/echo-2](https://github.com/gradient-ai/echo-2)  
 **领域**: 强化学习  
-**关键词**: 分布式强化学习, 大语言模型后训练, Rollout 解耦, 有界滞后, 对等管道广播
+**关键词**: 分布式强化学习, 大语言模型后训练, Rollout 解耦, 有界滞后, 对等管道广播  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/](https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/)  
 
 ## 一句话总结
 ECHO-2 通过解耦中心化策略训练与广域网异构分布式推理计算池，结合有界滞后执行模型、重叠容量闭式配置规则以及分块对等中继广播流水线，在保障大模型 RL 训练质量与稳定性的同时大幅降低计算成本。

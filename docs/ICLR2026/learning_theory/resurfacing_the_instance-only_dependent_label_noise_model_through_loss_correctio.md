@@ -14,13 +14,17 @@ tags:
   - "泛化界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tuvkrivvbG](https://openreview.net/forum?id=tuvkrivvbG)  
 **代码**: https://github.com/mustafaaydn/NDX  
 **领域**: 学习理论 / 带噪标签学习  
-**关键词**: 标签噪声, 损失修正, 风险等价, 实例独立噪声, 泛化界
+**关键词**: 标签噪声, 损失修正, 风险等价, 实例独立噪声, 泛化界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/](https://papernotes.org/ICLR2026/learning_theory/resurfacing_the_instance-only_dependent_label_noise_model_through_loss_correctio/)  
 
 ## 一句话总结
 本文重新启用"只依赖实例、不依赖标签"的标签噪声模型（IDN），基于风险等价为任意分类校准损失设计一个实例感知的修正损失 $\tilde{\ell}$，把"在噪声标签上做经验风险最小化"严格桥接到"在干净标签上做真风险最小化"，并且每个样本只需估一个标量翻转率 $\rho_x$ 而非一整个转移矩阵，在图像/音频/表格三类数据、神经网络和梯度提升树两类学习器上都验证了泛化能力。

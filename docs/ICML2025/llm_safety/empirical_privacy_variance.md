@@ -14,13 +14,17 @@ tags:
   - "语言模型微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empirical Privacy Variance
 
 **会议**: ICML2025  
 **arXiv**: [2503.12314](https://arxiv.org/abs/2503.12314)  
 **代码**: [empvv/empirical-privacy-variance](https://github.com/empvv/empirical-privacy-variance)  
 **领域**: 隐私 / AI Safety  
-**关键词**: 差分隐私, DP-SGD, 经验隐私, 记忆化, 超参数选择, 语言模型微调
+**关键词**: 差分隐私, DP-SGD, 经验隐私, 记忆化, 超参数选择, 语言模型微调  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/](https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/)  
 
 ## 一句话总结
 

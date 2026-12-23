@@ -13,13 +13,17 @@ tags:
   - "单次调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D&R: Recovery-based AI-Generated Text Detection via a Single Black-box LLM Call
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FiMZSxo4DO](https://openreview.net/forum?id=FiMZSxo4DO)  
 **代码**: https://github.com/Yuxia-Sun/D-R  
 **领域**: AIGC检测 / AI生成文本检测 / 黑盒检测  
-**关键词**: AI文本检测, 黑盒检测, 后验集中, 恢复相似度, 单次调用
+**关键词**: AI文本检测, 黑盒检测, 后验集中, 恢复相似度, 单次调用  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/](https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/)  
 
 ## 一句话总结
 D&R 把待测文本在标点切分的局部块内随机打乱（Within-Chunk Shuffling），只调用**一次**黑盒大模型去复原，然后测复原文本和原文的语义+结构相似度——AI 生成的文本更容易被"恢复"得几乎一模一样，人写的则更分散——用这个相似度差喂给轻量分类器即可判别，长文 AUROC 0.96、短文 0.87，且不需要概率访问、只花一次调用。

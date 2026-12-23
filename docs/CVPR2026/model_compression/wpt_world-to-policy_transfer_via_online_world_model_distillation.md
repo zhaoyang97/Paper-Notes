@@ -13,13 +13,17 @@ tags:
   - "在线蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WPT: World-to-Policy Transfer via Online World Model Distillation
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.20095](https://arxiv.org/abs/2511.20095)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 世界模型, 策略蒸馏, 奖励模型, 自动驾驶, 在线蒸馏
+**关键词**: 世界模型, 策略蒸馏, 奖励模型, 自动驾驶, 在线蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/](https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/)  
 
 ## 一句话总结
 WPT 提出世界-策略转移训练范式，通过可训练的奖励模型将世界模型的未来预测知识注入教师策略，再通过策略蒸馏和世界奖励蒸馏转移到轻量学生策略，实现79.23驾驶得分（闭环）且推理速度提升4.9倍。

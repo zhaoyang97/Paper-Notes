@@ -13,13 +13,17 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Slow-Fast Policy Optimization: Reposition-Before-Update for LLM Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.04072](https://arxiv.org/abs/2510.04072)  
 **代码**: [slow-fast-po.github.io](https://slow-fast-po.github.io/)  
 **领域**: LLM对齐  
-**关键词**: 强化学习, GRPO, 策略优化, 数学推理, 样本效率
+**关键词**: 强化学习, GRPO, 策略优化, 数学推理, 样本效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/slow-fast_policy_optimization_reposition-before-update_for_llm_reasoning/)  
 
 ## 一句话总结
 

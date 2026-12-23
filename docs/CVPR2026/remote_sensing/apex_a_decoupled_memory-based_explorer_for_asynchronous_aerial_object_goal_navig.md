@@ -13,13 +13,17 @@ tags:
   - "异步并行框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEX: A Decoupled Memory-based Explorer for Asynchronous Aerial Object Goal Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_APEX_A_Decoupled_Memory-based_Explorer_for_Asynchronous_Aerial_Object_Goal_CVPR_2026_paper.html)  
 **代码**: 有（论文称源码已开源于 GitHub，未给出具体地址）  
 **领域**: 空中具身导航 / 遥感无人机  
-**关键词**: 空中目标导航, UAV, 3D时空语义地图, 强化学习, 异步并行框架
+**关键词**: 空中目标导航, UAV, 3D时空语义地图, 强化学习, 异步并行框架  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/](https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/)  
 
 ## 一句话总结
 APEX 把"无人机找目标物"这个空中目标导航任务拆成三个解耦模块——用 MLLM 动态构建 3D 时空语义地图当记忆、用 PPO 强化学习把地图翻译成动作、用开放词表检测器做最后的目标确认——再用异步并行框架让三者以不同频率同时跑，从而绕开大模型推理延迟，在 UAV-ON benchmark 上比之前 SOTA 提升 +4.2% SR 和 +2.8% SPL。

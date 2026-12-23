@@ -13,13 +13,17 @@ tags:
   - "基准构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.html)  
 **代码**: https://github.com/ChonghuinanWang/CREval  
 **领域**: 图像生成 / 评测基准  
-**关键词**: 指令式图像编辑, 创意编辑评测, VQA 打分, MLLM 评估, 基准构建
+**关键词**: 指令式图像编辑, 创意编辑评测, VQA 打分, MLLM 评估, 基准构建  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/](https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/)  
 
 ## 一句话总结
 CREval 用「先生成带标准答案的是非题、再让 MLLM 逐题作答、答对才给分」的 VQA 范式取代「让 MLLM 直接打个分」的黑盒做法，配套一个覆盖 3 大类 9 维度、874 个创意编辑样本的 CREval-Bench，把指令遵循（IF）、视觉一致性（VC）、视觉质量（VQ）拆成可解释的三项指标，发现当前主流编辑模型在「自由创意编辑」上普遍仍吃力，尤其难保住原图关键元素。

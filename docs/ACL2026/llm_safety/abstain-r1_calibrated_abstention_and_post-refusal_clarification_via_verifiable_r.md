@@ -13,13 +13,17 @@ tags:
   - "不可回答查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstain-R1: Calibrated Abstention and Post-Refusal Clarification via Verifiable RL
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17073](https://arxiv.org/abs/2604.17073)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 拒答校准、后拒答澄清、可验证奖励、GRPO、不可回答查询
+**关键词**: 拒答校准、后拒答澄清、可验证奖励、GRPO、不可回答查询  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/](https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/)  
 
 ## 一句话总结
 Abstain-R1 提出一种**澄清感知的 RLVR 奖励**，在不可回答查询上联合优化"明确拒答"和"拒答后给出有用澄清（指出缺失信息）"，使 3B 模型在拒答和澄清质量上接近甚至超越 DeepSeek-R1 等大模型。

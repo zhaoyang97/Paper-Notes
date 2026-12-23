@@ -13,6 +13,9 @@ tags:
   - "探索与知识获取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ln32dm0b7b](https://openreview.net/forum?id=ln32dm0b7b)  
 **代码**: [https://github.com/Infini-AI-Lab/ServeLearnBench](https://github.com/Infini-AI-Lab/ServeLearnBench)  
 **领域**: LLM Agent  
-**关键词**: 智能体持续学习, 演化环境基准, 在线服务经验, 记忆与技能框架, 探索与知识获取
+**关键词**: 智能体持续学习, 演化环境基准, 在线服务经验, 记忆与技能框架, 探索与知识获取  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/](https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/)  
 
 ## 一句话总结
 本文提出演化环境流式数据集范式（EESD）与大规模评测基准 ServeLearnBench（3 大领域、9 个难度场景、53 个环境窗口、7,718 条任务），系统评测 6 个前沿模型与 5 类持续学习框架在隐式规则随时间演化时的在线自我改进能力，揭示了当前方法在学习缺口、成本与已有能力退化以及探索不足上的核心瓶颈。

@@ -13,13 +13,17 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Reasoner: 冻结 LLM 的可组合即插即用推理器
 
 **会议**: ICML 2026  
 **arXiv**: [2505.19075](https://arxiv.org/abs/2505.19075)  
 **代码**: https://github.com/hangeol/UniR  
 **领域**: LLM 推理  
-**关键词**: 推理增强, 模块化推理, 可组合推理, 冻结 LLM, 可验证奖励
+**关键词**: 推理增强, 模块化推理, 可组合推理, 冻结 LLM, 可验证奖励  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/](https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/)  
 
 ## 一句话总结
 提出通用推理器（UniR）——通过训练独立的轻量推理模块来捕获奖励导向的推理行为，在推理时通过逻辑叠加与冻结 LLM 组合，实现无需微调冻结模型、跨模型大小转移和多任务可组合的推理增强。

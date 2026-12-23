@@ -13,13 +13,17 @@ tags:
   - "高阶关系建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonverbal Interaction Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08133](https://arxiv.org/abs/2407.08133)  
 **代码**: [有](https://github.com/weijianan1/NVI)  
 **领域**: 目标检测 / 社交信号处理  
-**关键词**: 非语言交互, 超图学习, 社交智能, 人体检测, 高阶关系建模
+**关键词**: 非语言交互, 超图学习, 社交智能, 人体检测, 高阶关系建模  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)  
 
 ## 一句话总结
 

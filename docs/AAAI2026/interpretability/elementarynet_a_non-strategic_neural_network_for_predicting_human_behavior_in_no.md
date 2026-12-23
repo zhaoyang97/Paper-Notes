@@ -12,13 +12,17 @@ tags:
   - "迭代推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElementaryNet: A Non-Strategic Neural Network for Predicting Human Behavior in Normal-Form Games
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.05925](https://arxiv.org/abs/2503.05925)  
 **代码**: [https://github.com/gregdeon/elementarynet](https://github.com/gregdeon/elementarynet)  
 **领域**: 可解释性  
-**关键词**: 行为博弈论, 人类行为预测, 非策略性神经网络, 迭代推理, 可解释性
+**关键词**: 行为博弈论, 人类行为预测, 非策略性神经网络, 迭代推理, 可解释性  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/](https://papernotes.org/AAAI2026/interpretability/elementarynet_a_non-strategic_neural_network_for_predicting_human_behavior_in_no/)  
 
 ## 一句话总结
 

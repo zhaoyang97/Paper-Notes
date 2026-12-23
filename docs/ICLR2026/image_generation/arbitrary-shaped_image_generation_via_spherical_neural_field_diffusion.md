@@ -13,13 +13,17 @@ tags:
   - "全景/鱼眼生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Shaped Image Generation via Spherical Neural Field Diffusion
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UNeL5NdLzc](https://openreview.net/forum?id=UNeL5NdLzc)  
 **代码**: https://github.com/xjyjjy/ASIG  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 任意形状图像生成、球面神经场、网格化球面隐扩散、视角控制、全景/鱼眼生成
+**关键词**: 任意形状图像生成、球面神经场、网格化球面隐扩散、视角控制、全景/鱼眼生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/](https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/)  
 
 ## 一句话总结
 ASIG 把整个场景先用"网格化球面隐扩散"在一颗细分二十面体球面上一次性生成出来，再用"球面神经场"按坐标条件从这颗球上任意采样，从而第一次在统一框架内对视角、FOV、分辨率做显式控制，并能无畸变地输出透视、全景、鱼眼乃至不规则形状的图像，质量全面超过各类专用方法。

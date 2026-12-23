@@ -13,6 +13,9 @@ tags:
   - "执行上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ld4BYzroVP](https://openreview.net/forum?id=ld4BYzroVP)  
 **论文**: [Project Page](https://ethannju.github.io/carryon)  
 **领域**: LLM Agent  
-**关键词**: 长程智能体, 面向对象上下文, 上下文折叠, 续接载体, 执行上下文
+**关键词**: 长程智能体, 面向对象上下文, 上下文折叠, 续接载体, 执行上下文  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/](https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/)  
 
 ## 一句话总结
 本文提出面向对象的长程智能体上下文运行时 CarryOn，以可复用的任务对象（续接载体）替代压缩历史作为任务续接核心，结合互补的执行上下文与实时交互尾段动态折叠上下文，在 OSWorld 2.0 和 BrowseComp-Plus 上分别将任务得分提升 5.8% 和 7.0%，同时将总 token 消耗降低 51.9% 和 22.9%。

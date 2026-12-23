@@ -14,6 +14,9 @@ tags:
   - "LoRA替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Text Generation with Contrastive Activation Steering
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Jinghao Zhang, Yuting Liu, Wenjie Wang, Qiang Liu, Shu Wu, Liang Wang, Tat-Seng Chua
 **机构**: 中科院自动化所, 中国科学院大学, 东北大学, 中国科大, 新加坡国立大学
 **领域**: LLM 其他  
-**关键词**: 个性化生成, 风格向量, 对比激活引导, Activation Steering, 无训练框架, LoRA替代
+**关键词**: 个性化生成, 风格向量, 对比激活引导, Activation Steering, 无训练框架, LoRA替代  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/](https://papernotes.org/ACL2025/llm_nlp/personalized_text_generation_with_contrastive_activation_steering/)  
 
 ## 一句话总结
 

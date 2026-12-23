@@ -13,6 +13,9 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KinemaDiff: Towards Diffusion for Coherent and Physically Plausible Human Motion Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 人体理解 / 随机人体运动预测  
 **关键词**: 人体运动预测, 扩散模型, 关节自适应噪声, 骨骼结构约束, 物理合理性  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/](https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/)  
 
 ## 一句话总结
 KinemaDiff 把人体骨骼拓扑和关节级动力学**直接嵌进扩散过程本身**，用关节自适应噪声生成器和结构对齐正则器替代"靠网络结构隐式编码先验"的常规做法，让随机人体运动预测在保持多样性的同时显著提升物理合理性与精度。

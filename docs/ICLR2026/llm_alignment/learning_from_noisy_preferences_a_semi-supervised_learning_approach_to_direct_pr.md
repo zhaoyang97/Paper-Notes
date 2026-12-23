@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Noisy Preferences: A Semi-Supervised Learning Approach to Direct Preference Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRc04jyoAk](https://openreview.net/forum?id=rRc04jyoAk)  
 **代码**: https://github.com/L-CodingSpace/semi-dpo  
 **领域**: 对齐RLHF / 扩散模型  
-**关键词**: Diffusion DPO, 偏好对齐, 标签噪声, 半监督学习, 伪标签
+**关键词**: Diffusion DPO, 偏好对齐, 标签噪声, 半监督学习, 伪标签  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/](https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/)  
 
 ## 一句话总结
 针对"人类视觉偏好是多维的、却被压成一个二元标签"导致的 Diffusion-DPO 梯度冲突问题，本文提出 Semi-DPO：把多个奖励模型一致认可的样本当作干净标注、把维度冲突的样本当作含噪未标注数据，用扩散模型自身作为隐式分类器在不同 timestep 上生成伪标签做迭代自训练，在不引入额外人工标注和显式奖励模型的前提下取得 SOTA 对齐效果。

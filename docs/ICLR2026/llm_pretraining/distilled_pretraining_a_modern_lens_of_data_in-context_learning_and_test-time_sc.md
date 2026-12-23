@@ -13,13 +13,17 @@ tags:
   - "bigram 沙盒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilled Pretraining: A modern lens of Data, In-Context Learning and Test-Time Scaling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PNm2dl7HcY](https://openreview.net/forum?id=PNm2dl7HcY)  
 **代码**: 待确认  
 **领域**: LLM预训练 / 知识蒸馏  
-**关键词**: 蒸馏预训练, 测试时缩放, 上下文学习, 归纳头, bigram 沙盒
+**关键词**: 蒸馏预训练, 测试时缩放, 上下文学习, 归纳头, bigram 沙盒  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/](https://papernotes.org/ICLR2026/llm_pretraining/distilled_pretraining_a_modern_lens_of_data_in-context_learning_and_test-time_sc/)  
 
 ## 一句话总结
 这篇论文系统拆解了"用蒸馏做预训练（DPT）"在现代 LLM 范式下的得失：发现蒸馏能显著增强测试时缩放（pass@k 多样性），却同时损害上下文学习（削弱归纳头），并用一个 bigram 沙盒证明这两件相反的事其实出自同一机制——蒸馏只对高熵分布有帮助、对低熵确定性映射无益甚至有害，最后给出 token routing 等可落地的预训练设计建议。

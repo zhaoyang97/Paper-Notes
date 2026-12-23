@@ -13,13 +13,17 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-Guided Layer-Adaptive Vision Transformer for UAV Tracking
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06625](https://arxiv.org/abs/2503.06625)  
 **代码**: [GitHub](https://github.com/GXNU-ZhongLab/SGLATrack)  
 **领域**: 视频理解  
-**关键词**: UAV跟踪, ViT加速, 层冗余, 动态层选择, 实时推理
+**关键词**: UAV跟踪, ViT加速, 层冗余, 动态层选择, 实时推理  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/](https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/)  
 
 ## 一句话总结
 

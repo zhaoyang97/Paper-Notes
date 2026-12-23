@@ -13,13 +13,17 @@ tags:
   - "有限时间收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeFlowMatcher: Safe and Fast Planning using Flow Matching with Control Barrier Functions
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24243](https://arxiv.org/abs/2509.24243)  
 **代码**: 见项目页面  
 **领域**: 图像生成  
-**关键词**: Flow Matching, 控制障碍函数 (CBF), 安全规划, 预测-修正积分器, 有限时间收敛
+**关键词**: Flow Matching, 控制障碍函数 (CBF), 安全规划, 预测-修正积分器, 有限时间收敛  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/](https://papernotes.org/ICLR2026/image_generation/safeflowmatcher_safe_and_fast_planning_using_flow_matching_with_control_barrier_/)  
 
 ## 一句话总结
 

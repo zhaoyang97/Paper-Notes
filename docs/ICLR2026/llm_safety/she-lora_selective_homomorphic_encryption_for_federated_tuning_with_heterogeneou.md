@@ -13,13 +13,17 @@ tags:
   - "异构设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.21051](https://arxiv.org/abs/2505.21051)  
 **代码**: [GitHub](https://github.com/liyan2015/SHE-LoRA)  
 **领域**: AI安全/隐私保护  
-**关键词**: 联邦学习, 同态加密, LoRA, 隐私保护, 异构设备
+**关键词**: 联邦学习, 同态加密, LoRA, 隐私保护, 异构设备  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/](https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/)  
 
 ## 一句话总结
 提出SHE-LoRA——将选择性同态加密(SHE)与LoRA结合用于跨设备联邦LLM微调：基于参数敏感度的列级加密子集协商 + 列交换参数混淆 + 列感知自适应聚合，在保持与非隐私基线可比的模型性能同时，通信开销减少99.71%、加密时间减少99.87%，完全抵御SOTA梯度反演攻击DAGER。

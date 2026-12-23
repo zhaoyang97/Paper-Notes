@@ -13,13 +13,17 @@ tags:
   - "Token剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-SAM3D: 3Dfy Anything in Images but Faster
 
 **会议**: ICML 2026  
 **arXiv**: [2602.05293](https://arxiv.org/abs/2602.05293)  
 **代码**: https://github.com/wlfeng0509/Fast-SAM3D  
 **领域**: 3D生成与编辑  
-**关键词**: SAM3D加速, 单视图3D重建, 训练无关推理优化, 扩散步缓存, Token剪枝
+**关键词**: SAM3D加速, 单视图3D重建, 训练无关推理优化, 扩散步缓存, Token剪枝  
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/](https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/)  
 
 ## 一句话总结
 针对 SAM3D 单视图 3D 重建模型推理太慢的问题，本文做了第一份模块级时延剖析，发现性能瓶颈来自三种异质性（形状/布局动力学差异、纹理稀疏性、几何谱差异），并据此提出训练无关的 Fast-SAM3D 框架，用模态感知步缓存、时空 Token 雕刻与谱感知 Token 聚合三件套，在几乎不损质量的前提下把对象级速度推到 2.67×，重建 F-Score 反而从 92.34 微升到 92.59。

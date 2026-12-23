@@ -13,13 +13,17 @@ tags:
   - "序列到序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/fastdiss_few-step_match_many-step_diffusion_language_model_on_sequence-to-sequen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/fastdiss_few-step_match_many-step_diffusion_language_model_on_sequence-to-sequen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastDiSS: Few-step Match Many-step Diffusion Language Model on Sequence-to-Sequence Generation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05551](https://arxiv.org/abs/2604.05551)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 扩散语言模型、少步采样、自条件化扰动、噪声缩放、序列到序列
+**关键词**: 扩散语言模型、少步采样、自条件化扰动、噪声缩放、序列到序列  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/fastdiss_few-step_match_many-step_diffusion_language_model_on_sequence-to-sequen/](https://papernotes.org/ACL2026/llm_nlp/fastdiss_few-step_match_many-step_diffusion_language_model_on_sequence-to-sequen/)  
 
 ## 一句话总结
 本文分析了连续扩散语言模型在少步采样时自条件化信号的不匹配和训练饱和两个瓶颈，提出FastDiSS框架通过自条件化扰动（SCP）和模型感知噪声缩放（MANS）来改善鲁棒性，在6个基准上实现4×-400×加速同时保持质量。

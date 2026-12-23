@@ -13,6 +13,9 @@ tags:
   - "data valuation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Influence Functions for Hessian-Free Data Attribution
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: influence functions, training data attribution, Bayesian inference, SGMCMC, Hessian-free, data valuation  
+**网页版**: [https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/](https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/)  
 
 ## 一句话总结
 提出 Local Bayesian Influence Function (BIF)，用 SGLD 采样估计的协方差替代经典影响函数中不可行的 Hessian 逆运算，实现了对数十亿参数模型的无架构限制数据归因，在重训练实验中达到 SOTA。

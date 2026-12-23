@@ -13,13 +13,17 @@ tags:
   - "分类体系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Automatic Prompt Optimization with Instruction-focused Heuristic-based Search Algorithm
 
 **会议**: ACL 2025  
 **arXiv**: [2502.18746](https://arxiv.org/abs/2502.18746)  
 **代码**: [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-Prompt-Optimization)  
 **领域**: LLM/NLP  
-**关键词**: 自动提示优化, 启发式搜索, 指令优化, 进化算法, 分类体系
+**关键词**: 自动提示优化, 启发式搜索, 指令优化, 进化算法, 分类体系  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/)  
 
 ## 一句话总结
 系统综述 80+ 种基于启发式搜索算法的自动 Prompt 优化方法，提出五维分类体系（Where/What/What criteria/Which operators/Which algorithms）将碎片化研究统一到一个完整的分析框架下。

@@ -13,13 +13,17 @@ tags:
   - "Nyström 近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlattenGPT: Depth Compression for Transformer with Layer Flattening
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08858](https://arxiv.org/abs/2602.08858)  
 **代码**: 未公开  
 **领域**: 模型压缩 / LLM 加速 / 深度剪枝  
-**关键词**: LLM 剪枝, 深度压缩, 层合并, 通道剪枝, Nyström 近似
+**关键词**: LLM 剪枝, 深度压缩, 层合并, 通道剪枝, Nyström 近似  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/](https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/)  
 
 ## 一句话总结
 本文提出 FlattenGPT，先把 LLM 中输入相似度高的相邻 transformer 层"扁平化"合并为一个 2× 宽度的层 (保留所有参数知识)，再对合并层做通道剪枝把宽度恢复到原始规模——既享受深度压缩的推理加速，又避免传统层剪枝直接丢知识的性能塌方。

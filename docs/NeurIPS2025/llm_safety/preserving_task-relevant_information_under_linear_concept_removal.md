@@ -13,13 +13,17 @@ tags:
   - "偏见消除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving Task-Relevant Information Under Linear Concept Removal
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10703](https://arxiv.org/abs/2506.10703)  
 **代码**: [https://github.com/](https://github.com/) (有，论文脚注提供链接)  
 **领域**: 安全  
-**关键词**: 概念擦除, 公平表示学习, 斜投影, 线性守护, 偏见消除
+**关键词**: 概念擦除, 公平表示学习, 斜投影, 线性守护, 偏见消除  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/](https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/)  
 
 ## 一句话总结
 SPLINCE通过构造一种斜投影(oblique projection)，在保证线性守护性（不可被线性分类器预测敏感属性）的同时，精确保留表征与目标标签之间的协方差，解决了现有概念擦除方法在移除敏感概念的同时误删任务相关信息的问题。

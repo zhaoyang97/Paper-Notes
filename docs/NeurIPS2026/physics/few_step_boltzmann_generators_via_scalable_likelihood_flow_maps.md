@@ -13,6 +13,9 @@ tags:
   - "分子构象采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2606.29110](https://arxiv.org/abs/2606.29110)  
 **代码**: [https://github.com/oxai/scallop](https://github.com/oxai/scallop)  
 **领域**: 物理/科学计算  
-**关键词**: 玻尔兹曼生成器, 流映射蒸馏, 条件散度匹配, 似然估计, 分子构象采样
+**关键词**: 玻尔兹曼生成器, 流映射蒸馏, 条件散度匹配, 似然估计, 分子构象采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/](https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/)  
 
 ## 一句话总结
 针对连续流模型似然估计依赖高方差 Hutchinson 迹估计或高阶雅可比行列式的计算瓶颈，本文提出无迹估计且可向量化的条件散度匹配目标 SCALLOP，实现分子玻尔兹曼生成器在数步函数评估下的高效采样与精确似然协同推断。

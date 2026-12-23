@@ -13,13 +13,17 @@ tags:
   - "缓存适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensed Test-Time Adaptation of VLMs for Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Condensed_Test-Time_Adaptation_of_VLMs_for_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库，方法 training-free）  
 **领域**: 多模态VLM  
-**关键词**: 测试时自适应, 零样本动作识别, 视频特征浓缩, 训练免微调, 缓存适配器
+**关键词**: 测试时自适应, 零样本动作识别, 视频特征浓缩, 训练免微调, 缓存适配器  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/](https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/)  
 
 ## 一句话总结
 针对训练免微调的缓存式测试时自适应（TDA）里「视觉-视觉对齐被外观主导、视觉-文本对齐被语义主导」造成的映射链非传递性，CONDA 用文本语义反过来指导视觉缓存的构建——只把和动作语义正相关的 patch 浓缩进缓存（PSPS）并扩成时空 tube（ATC），在 7 个动作识别基准上平均稳超 TDA 1~3.5%，且可即插即用到任意 VLM。

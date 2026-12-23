@@ -14,13 +14,17 @@ tags:
   - "known MDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2D2: Remembering, Replaying and Dynamic Decision Making with a Reflective Agentic Memory
 
 **会议**: ACL 2025  
 **arXiv**: [2501.12485](https://arxiv.org/abs/2501.12485)  
 **代码**: 无  
 **领域**: LLM Agent / Web Agent  
-**关键词**: web agent, replay buffer, reflective memory, A* search, WebArena, known MDP
+**关键词**: web agent, replay buffer, reflective memory, A* search, WebArena, known MDP  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/](https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/)  
 
 ## 一句话总结
 R2D2 提出了一个结合 Remember（经验回放缓冲区 + A* 搜索导航）和 Reflect（错误反思 + 反思记忆存储）两范式的 Web Agent 框架，将 Web 导航从 Unknown MDP 转化为 Known MDP，在 WebArena 上导航错误减少 50%，任务完成率提升 3 倍，超越 SOTA 17%。

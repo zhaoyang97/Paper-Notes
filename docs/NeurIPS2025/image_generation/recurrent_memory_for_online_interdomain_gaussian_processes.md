@@ -13,13 +13,17 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Memory for Online Interdomain Gaussian Processes
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.08736](https://arxiv.org/abs/2502.08736)  
 **代码**: [GitHub](https://github.com/harrisonzhu508/HIPPOSVGP)  
 **领域**: 高斯过程 / 在线学习  
-**关键词**: 高斯过程, HiPPO, 在线学习, 长期记忆, 状态空间模型
+**关键词**: 高斯过程, HiPPO, 在线学习, 长期记忆, 状态空间模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/](https://papernotes.org/NeurIPS2025/image_generation/recurrent_memory_for_online_interdomain_gaussian_processes/)  
 
 ## 一句话总结
 

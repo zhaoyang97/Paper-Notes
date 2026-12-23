@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Universal Gene Regulatory Network Inference: Unlocking Generalizable Regulatory Knowledge in Single-cell Foundation Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08128](https://arxiv.org/abs/2605.08128)  
 **代码**: 未公开  
 **领域**: 基础模型 / 单细胞生物信息 / 表征蒸馏  
-**关键词**: 基因调控网络, scFM, 反事实扰动, 梯度轨迹, 零样本泛化
+**关键词**: 基因调控网络, scFM, 反事实扰动, 梯度轨迹, 零样本泛化  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/](https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/)  
 
 ## 一句话总结
 本文指出单细胞基础模型 (scFM) 蕴含丰富但被"重建式预训练"遮蔽的基因调控知识，并提出 Virtual Value Perturbation 与 Gradient Trajectory 两种探针，从冻结的 scFM 中蒸馏出可跨基因/跨数据集泛化的成对基因特征，在 BEELINE 基准上把 AUPRC 从 ~0.5 推到 0.8–0.97，开启了"通用 GRN 推断 (UGRN)"这一新范式。

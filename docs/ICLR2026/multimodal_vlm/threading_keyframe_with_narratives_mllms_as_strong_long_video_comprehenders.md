@@ -13,6 +13,9 @@ tags:
   - "训练-free推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Threading Keyframe with Narratives: MLLMs as Strong Long Video Comprehenders
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/bofang98/Nar-KFC  
 **领域**: 多模态VLM / 长视频理解  
 **关键词**: 长视频理解、关键帧选择、MLLM、视频问答、训练-free推理  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/](https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/)  
 
 ## 一句话总结
 Nar-KFC把长视频输入压缩成“查询相关且内容多样的关键帧 + 按真实时间插入的非关键帧叙事”，在不训练 MLLM 的情况下显著提升多种长视频问答和开放生成任务。

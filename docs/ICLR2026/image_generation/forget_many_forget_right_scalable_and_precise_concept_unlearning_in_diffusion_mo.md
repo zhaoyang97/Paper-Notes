@@ -13,6 +13,9 @@ tags:
   - "mutual information"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget Many, Forget Right: Scalable and Precise Concept Unlearning in Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/kaiyuan02415/scapre](https://github.com/kaiyuan02415/scapre)  
 **领域**: 图像生成 / 扩散模型概念遗忘  
 **关键词**: concept unlearning, diffusion model, closed-form editing, cross-attention, mutual information  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/](https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/)  
 
 ## 一句话总结
 ScaPre 用一个无需训练、无需额外数据的闭式解，同时解决大规模概念遗忘中的"更新冲突"和"误伤相似概念"两大顽疾，能在 120 秒内稳定遗忘 50 个概念，比最强基线多遗忘 5 倍概念而不崩坏生成质量。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindPower: Enabling Theory-of-Mind Reasoning in VLM-based Embodied Agents
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.23055](https://arxiv.org/abs/2511.23055)  
 **代码**: [zhangdaxia22.github.io/MindPower/](https://zhangdaxia22.github.io/MindPower/) (Benchmark)  
 **领域**: 多模态VLM  
-**关键词**: Theory of Mind, BDI推理, 具身Agent, Mind-Reward, GRPO
+**关键词**: Theory of Mind, BDI推理, 具身Agent, Mind-Reward, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/](https://papernotes.org/CVPR2026/vlm_reasoning/mindpower_enabling_theoryofmind_reasoning_in_vlmba/)  
 
 ## 一句话总结
 

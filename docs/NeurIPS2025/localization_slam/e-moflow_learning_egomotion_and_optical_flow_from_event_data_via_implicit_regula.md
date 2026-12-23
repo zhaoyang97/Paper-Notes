@@ -14,6 +14,9 @@ tags:
   - "Neural ODE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-MoFlow: Learning Egomotion and Optical Flow from Event Data via Implicit Regularization
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目页面](https://akawincent.github.io/EMoFlow/)  
 **领域**: 几何匹配与定位  
 **关键词**: 事件相机, 光流估计, 自运动估计, 隐式正则化, 无监督学习, Neural ODE  
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/](https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "免训练扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaricHarmony: Contrastive Diffusion Paths for Identity-Preserving Caricature Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CaricHarmony_Contrastive_Diffusion_Paths_for_Identity-Preserving_Caricature_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://dongyuuw.github.io/CaricHarmony/ （项目页）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 漫画合成, 身份保持, 草图引导, 能量函数引导, 免训练扩散
+**关键词**: 漫画合成, 身份保持, 草图引导, 能量函数引导, 免训练扩散  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/](https://papernotes.org/CVPR2026/image_generation/caricharmony_contrastive_diffusion_paths_for_identity-preserving_caricature_synt/)  
 
 ## 一句话总结
 CaricHarmony 把"既要夸张变形又要保住身份"这个老大难问题重新诊断为扩散去噪轨迹里的**条件信号污染**，提出一个**免训练**框架：推理时并行跑三条去噪路径（纯身份、纯草图、融合输出），用作用在 cross-attention 特征上的能量函数把融合路径拉回身份与形状之间的平衡区，在不微调任何参数、16 秒出图的前提下把 shape CLIP 提到 0.8615（DemoCaricature 0.8450），用户总体偏好 7.81（vs 6.06）。

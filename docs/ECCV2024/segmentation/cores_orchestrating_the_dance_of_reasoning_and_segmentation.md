@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoReS: Orchestrating the Dance of Reasoning and Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.05673](https://arxiv.org/abs/2404.05673)  
 **代码**: [https://chain-of-reasoning-and-segmentation.github.io](https://chain-of-reasoning-and-segmentation.github.io)  
 **领域**: 图像分割  
-**关键词**: reasoning segmentation, chain-of-thought, MLLM, multi-modal reasoning, SAM
+**关键词**: reasoning segmentation, chain-of-thought, MLLM, multi-modal reasoning, SAM  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)  
 
 ## 一句话总结
 提出 CoReS（Chains of Reasoning and Segmenting），一种双链结构的多模态思维链框架，通过推理链和分割链的层次化协作，结合 in-context 引导策略，实现对复杂推理文本中目标物体的渐进式精确分割，在 ReasonSeg 数据集上超越 LISA 6.5%。

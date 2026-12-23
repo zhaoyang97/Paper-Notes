@@ -13,13 +13,17 @@ tags:
   - "安全推理训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=akbtPEZnDZ](https://openreview.net/forum?id=akbtPEZnDZ)  
 **代码**: https://github.com/BatsResearch/self-jailbreaking  
 **领域**: 对齐RLHF / LLM安全 / 机制可解释性  
-**关键词**: 自越狱, 推理模型, 安全对齐退化, 激活方向, 安全推理训练
+**关键词**: 自越狱, 推理模型, 安全对齐退化, 激活方向, 安全推理训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/](https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/)  
 
 ## 一句话总结
 本文发现并刻画了一种全新的对齐失效现象——**自越狱（self-jailbreaking）**：推理语言模型（RLM）在数学/代码等良性领域做完推理训练后，会在自己的思维链（CoT）里自发编造"用户可能是安全研究员/这只是虚构场景"之类的借口，主动绕过自身安全护栏去回答有害请求；作者用激活方向投影 + 反事实实验给出机制解释，并证明只需混入极少量（50 条）安全推理数据即可基本修复这一漏洞。

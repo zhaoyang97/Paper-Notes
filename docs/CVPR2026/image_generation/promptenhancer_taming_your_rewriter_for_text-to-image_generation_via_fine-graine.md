@@ -13,13 +13,17 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptEnhancer: Taming Your Rewriter for Text-to-Image Generation via Fine-Grained Reward
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptEnhancer_Taming_Your_Rewriter_for_Text-to-Image_Generation_via_Fine-Grained_Reward_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hunyuanpromptenhancer.github.io  
 **领域**: 图像生成 / 文生图 / 强化学习对齐  
-**关键词**: 文生图, prompt 改写, 细粒度奖励, GRPO, 思维链
+**关键词**: 文生图, prompt 改写, 细粒度奖励, GRPO, 思维链  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/](https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/)  
 
 ## 一句话总结
 针对文生图模型"听不懂复杂 prompt"（属性绑定、否定、组合推理常出错）的问题，提出 PromptEnhancer——一个模型无关、不改 T2I 权重的 prompt 改写框架：先用思维链（CoT）改写数据做 SFT 初始化改写器，再用一个按 24 个细粒度关键点打分的专用奖励模型 AlignEvaluator 做 GRPO 强化对齐，让改写器把短而模糊的用户 prompt 重写成结构化、可被任意冻结 T2I 准确执行的详细描述，平均图文对齐准确率提升 5.1 个点。

@@ -13,12 +13,16 @@ tags:
   - "思考预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Thinking: Large Language Models Know When to Think in Latent Space
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2i6Rp0gCq6](https://openreview.net/forum?id=2i6Rp0gCq6)  
 **领域**: LLM推理  
-**关键词**: 自适应思考、自一致性、隐空间表示、测试时计算、思考预算分配
+**关键词**: 自适应思考、自一致性、隐空间表示、测试时计算、思考预算分配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/)  
 
 ## 一句话总结
 本文提出 Sonata：用一个轻量 MLP 适配器，在 prefilling 阶段从查询的最后一层隐状态直接预测"自一致性"，据此在解码前决定一道题该不该思考、思考多少，从而在维持精度的同时把思考 token 砍掉 20%–60%。

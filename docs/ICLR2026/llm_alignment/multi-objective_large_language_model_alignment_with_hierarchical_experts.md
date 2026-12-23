@@ -14,6 +14,9 @@ tags:
   - "偏好可控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-objective Large Language Model Alignment with Hierarchical Experts
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文中给出链接，待确认具体仓库）  
 **领域**: LLM 对齐 / 多目标对齐 / 参数高效  
 **关键词**: 多目标对齐, Pareto 前沿, LoRA, Mixture-of-Experts, 模型合并, 偏好可控  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/](https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/)  
 
 ## 一句话总结
 HoE 把多目标对齐拆解成一系列"单偏好子问题"，用免训练抽取的 LoRA 专家 + 轻量路由专家 + 无参偏好路由构成三层 Mixture-of-Experts，无需重训主干即可即插即用地覆盖整条 Pareto 前沿、响应任意用户偏好权重。

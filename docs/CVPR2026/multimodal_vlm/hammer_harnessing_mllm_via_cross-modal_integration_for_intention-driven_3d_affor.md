@@ -13,13 +13,17 @@ tags:
   - "意图理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAMMER: Harnessing MLLM via Cross-Modal Integration for Intention-Driven 3D Affordance Grounding
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02329](https://arxiv.org/abs/2603.02329)  
 **代码**: [https://rayyoh.github.io/Hammer/](https://rayyoh.github.io/Hammer/)  
 **领域**: 多模态VLM  
-**关键词**: 3D可供性, MLLM, 跨模态融合, 点云, 意图理解
+**关键词**: 3D可供性, MLLM, 跨模态融合, 点云, 意图理解  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/](https://papernotes.org/CVPR2026/multimodal_vlm/hammer_harnessing_mllm_via_cross-modal_integration_for_intention-driven_3d_affor/)  
 
 ## 一句话总结
 提出 HAMMER 框架，通过从 MLLM 中提取接触感知的意图嵌入、层次化跨模态融合增强点云特征、以及多粒度几何提升模块为意图嵌入注入3D空间信息，实现基于交互图像的3D可供性定位，在 PIAD 基准上全面超越现有方法。

@@ -13,13 +13,17 @@ tags:
   - "差分隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Exponential Convergence for Offline RLHF with Pairwise Comparisons
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2406.12205](https://arxiv.org/abs/2406.12205)  
 **代码**: 无  
 **领域**: LLM Alignment / 强化学习理论  
-**关键词**: 离线RLHF, 指数收敛, 成对比较, 实例依赖下界, 差分隐私
+**关键词**: 离线RLHF, 指数收敛, 成对比较, 实例依赖下界, 差分隐私  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/](https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/)  
 
 ## 一句话总结
 

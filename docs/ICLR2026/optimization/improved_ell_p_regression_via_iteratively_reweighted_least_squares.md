@@ -13,13 +13,17 @@ tags:
   - "线性系统求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved ℓp Regression via Iteratively Reweighted Least Squares
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l5zZ2EEijD](https://openreview.net/forum?id=l5zZ2EEijD)  
 **代码**: 复用 https://github.com/fast-algos/pIRLS （实验基于此实现搭建）  
 **领域**: 优化理论 / 凸优化  
-**关键词**: ℓp 回归, 迭代重加权最小二乘 (IRLS), 原始-对偶, 迭代精炼, 线性系统求解
+**关键词**: ℓp 回归, 迭代重加权最小二乘 (IRLS), 原始-对偶, 迭代精炼, 线性系统求解  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/](https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/)  
 
 ## 一句话总结
 这篇论文为 $p\in(1,\infty)$ 的 $\ell_p$ 回归设计了一套全新的、基于原始-对偶视角的 IRLS 算法：它用一个轻量的乘性更新规则就把迭代复杂度做到了 $O\!\big(p^2 n^{\frac{p-2}{3p-2}}\log\frac{n}{\epsilon}\big)$，**首次让一个实用的 IRLS 方法同时达到了此前只有复杂理论算法才有的最优迭代界**，实验上比经典的 p-IRLS 和 CVX 都明显更快。

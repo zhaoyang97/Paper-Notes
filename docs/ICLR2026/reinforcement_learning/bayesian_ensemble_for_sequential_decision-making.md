@@ -13,6 +13,9 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Ensemble for Sequential Decision-Making
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 强化学习 / 序贯决策  
 **关键词**: 贝叶斯集成, Thompson Sampling, 上下文 bandit, DQN, 不确定性建模  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/)  
 
 ## 一句话总结
 本文提出 Bayesian Ensemble，把“从集成模型里选哪个成员”本身建模成一个带贝叶斯更新的内层 bandit，从而在 contextual bandit 和 DQN 中用反馈奖励动态调整集成成员的采样分布，在几乎不增加 ensemble+ 开销的情况下显著降低 regret，并在 MiniGrid 强化学习任务上提升累计回报。

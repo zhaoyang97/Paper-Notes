@@ -13,13 +13,17 @@ tags:
   - "Generation-Understanding Gap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair in Mind, Fair in Action? A Synchronous Benchmark for Understanding and Generation in UMLLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00590](https://arxiv.org/abs/2603.00590)  
 **代码**: 无  
 **领域**: AI安全 / 公平性  
-**关键词**: Fairness Benchmark, Unified Multimodal LLM, Bias Evaluation, Demographic Fairness, Generation-Understanding Gap
+**关键词**: Fairness Benchmark, Unified Multimodal LLM, Bias Evaluation, Demographic Fairness, Generation-Understanding Gap  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/](https://papernotes.org/ICLR2026/llm_safety/fair_in_mind_fair_in_action_a_synchronous_benchmark_for_understanding_and_genera/)  
 
 ## 一句话总结
 

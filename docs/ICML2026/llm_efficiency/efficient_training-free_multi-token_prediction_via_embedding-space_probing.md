@@ -13,13 +13,17 @@ tags:
   - "动态草稿树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training-Free Multi-Token Prediction via Embedding-Space Probing
 
 **会议**: ICML 2026  
 **arXiv**: [2603.17942](https://arxiv.org/abs/2603.17942)  
 **代码**: 待确认  
 **领域**: LLM效率 / 推测解码 / 多 token 预测  
-**关键词**: 多 token 预测, 训练免费, 嵌入空间探针, 推测解码, 动态草稿树
+**关键词**: 多 token 预测, 训练免费, 嵌入空间探针, 推测解码, 动态草稿树  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/](https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/)  
 
 ## 一句话总结
 本文提出 ESP（Embedding-Space Probing）：在不修改任何权重、不训练任何辅助模型的前提下，把"prompt 嵌入均值"作为 mask token 注入到冻结 LLM 的输入序列里，借助一次前向同时探出未来多个 token，再用基础模型自身做无损推测验证，在 LLaMA3 / Qwen3 上比同类训练免费基线（LADE / STAND / PLD）的平均接受长度高 7–11%、吞吐高 15–19%。

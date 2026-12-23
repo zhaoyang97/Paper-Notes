@@ -13,13 +13,17 @@ tags:
   - "运动规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLEDGE: Synthesizing Driving Environments with Generative Models and Rule-Based Traffic
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.17933](https://arxiv.org/abs/2403.17933)  
 **代码**: [GitHub](https://github.com/autonomousvision/sledge)  
 **领域**: 自动驾驶  
-**关键词**: 扩散 Transformer, 驾驶仿真, 车道图生成, 潜在扩散模型, 运动规划
+**关键词**: 扩散 Transformer, 驾驶仿真, 车道图生成, 潜在扩散模型, 运动规划  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)  
 
 ## 一句话总结
 

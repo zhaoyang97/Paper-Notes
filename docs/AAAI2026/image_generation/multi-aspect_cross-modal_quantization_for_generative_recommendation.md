@@ -13,13 +13,17 @@ tags:
   - "语义ID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Aspect Cross-modal Quantization for Generative Recommendation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.15122](https://arxiv.org/abs/2511.15122)  
 **代码**: [github.com/zhangfw123/MACRec](https://github.com/zhangfw123/MACRec)  
 **领域**: 图像生成 / 推荐系统  
-**关键词**: 生成式推荐, 跨模态量化, 残差量化, 对比学习, 语义ID
+**关键词**: 生成式推荐, 跨模态量化, 残差量化, 对比学习, 语义ID  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/](https://papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "特征融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCE-Pose: Global Context Enhancement for Category-Level Object Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.04293](https://arxiv.org/abs/2502.04293)  
 **代码**: [https://colin-de.github.io/GCE-Pose/](https://colin-de.github.io/GCE-Pose/)  
 **领域**: 3D视觉 / 人体理解  
-**关键词**: 类别级位姿估计, 全局上下文, 语义形状重建, 深度线性形状模型, 特征融合
+**关键词**: 类别级位姿估计, 全局上下文, 语义形状重建, 深度线性形状模型, 特征融合  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/)  
 
 ## 一句话总结
 

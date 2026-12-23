@@ -13,13 +13,17 @@ tags:
   - "测试时精修"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layered Motion Fusion: Lifting Motion Segmentation to 3D in Egocentric Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.05546](https://arxiv.org/abs/2506.05546)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 动态场景分割, 神经辐射场, 第一人称视频, 运动分割融合, 测试时精修
+**关键词**: 动态场景分割, 神经辐射场, 第一人称视频, 运动分割融合, 测试时精修  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/](https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/)  
 
 ## 一句话总结
 本文提出 Layered Motion Fusion（LMF），将 2D 运动分割模型的预测融合到分层神经辐射场的动态和半静态层中，结合测试时精修策略，首次证明 3D 方法能在第一人称视频的动态目标分割中超越 2D 基线，动态目标分割 mAP 提升 30.5%。

@@ -13,13 +13,17 @@ tags:
   - "语义半径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SupCLAP: Controlling Optimization Trajectory Drift in Audio-Text Contrastive Learning with Support Vector Regularization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S1CW6PLsqS](https://openreview.net/forum?id=S1CW6PLsqS)  
 **代码**: 无  
 **领域**: 音频语音 / 多模态对比学习  
-**关键词**: CLAP, 对比学习, 优化轨迹漂移, 支持向量正则化, 语义半径
+**关键词**: CLAP, 对比学习, 优化轨迹漂移, 支持向量正则化, 语义半径  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/](https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/)  
 
 ## 一句话总结
 本文把对比学习的梯度拆成"拉力"和"推力"，发现负样本推力中垂直于拉力的分量虽含丰富信息但不受控、会导致优化轨迹漂移，于是提出支持向量正则化（SVR）：构造一个朝正样本偏移的文本支持向量，用语义半径 $R$ 自适应压制这个垂直分量，在不加任何推理开销的前提下让 InfoNCE / SigLIP 在音频-文本检索和零样本分类上都涨点。

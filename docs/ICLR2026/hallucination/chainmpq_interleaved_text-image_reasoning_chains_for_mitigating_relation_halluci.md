@@ -13,13 +13,17 @@ tags:
   - "注意力增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x5UMMVUfkO](https://openreview.net/forum?id=x5UMMVUfkO)  
 **代码**: [项目页](https://yike-wu.github.io/chainmpq-project)  
 **领域**: 多模态VLM / 幻觉缓解  
-**关键词**: 关系幻觉, LVLM, 交错图文推理链, 多视角问题, 注意力增强
+**关键词**: 关系幻觉, LVLM, 交错图文推理链, 多视角问题, 注意力增强  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/](https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/)  
 
 ## 一句话总结
 ChainMPQ 是一个无需训练的推理框架：把"主体—关系—客体"这一关系问题拆成 5 个互补子问题，按顺序喂给视觉语言模型，并把每一步的文本答案与视觉注意力记忆传递给后续步骤，形成交错的图文推理链，从而在多个 LVLM 和关系幻觉基准上稳定降低关系幻觉。

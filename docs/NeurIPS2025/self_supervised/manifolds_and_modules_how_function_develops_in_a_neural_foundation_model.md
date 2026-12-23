@@ -13,13 +13,17 @@ tags:
   - "小鼠视觉系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manifolds and Modules: How Function Develops in a Neural Foundation Model
 
 **会议**: NeurIPS 2025 Findings  
 **arXiv**: [2512.07869](https://arxiv.org/abs/2512.07869)  
 **代码**: [GitHub](https://github.com/cajal/fnn) (FNN模型) / [GitHub](https://github.com/dyballa/NeuralEncodingManifolds) (分析工具)  
 **领域**: 计算神经科学 / 自监督学习  
-**关键词**: 神经基础模型, 编码流形, 解码流形, 可解释性, 小鼠视觉系统
+**关键词**: 神经基础模型, 编码流形, 解码流形, 可解释性, 小鼠视觉系统  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/](https://papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/)  
 
 ## 一句话总结
 

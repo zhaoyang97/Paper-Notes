@@ -13,13 +13,17 @@ tags:
   - "道德基础"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inertia in Moral and Value Judgments of Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2408.09049](https://arxiv.org/abs/2408.09049)  
 **代码**: 待确认（论文称 camera-ready 时公开）  
 **领域**: LLM 对齐 / 价值观 / 安全 / 评测  
-**关键词**: 角色扮演、价值惯性、可操控性、Persona Injection、道德基础
+**关键词**: 角色扮演、价值惯性、可操控性、Persona Injection、道德基础  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/](https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/)  
 
 ## 一句话总结
 本文用"大规模随机 persona × 道德 / 价值问卷"的范式系统地测出 7 个主流 LLM 在 Harm / Fairness 维度上有高度稳定的"价值惯性"——任何 persona 都很难推动它们的回答方向，并提出 Inertia Index 和 Steerability 两个可量化指标揭示这种偏好其实分布不均、与对齐目标对齐。

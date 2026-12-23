@@ -13,13 +13,17 @@ tags:
   - "线性复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Core Context Aware Transformers for Long Context Language Modeling
 
 **会议**: ICML 2025  
 **arXiv**: [2412.12465](https://arxiv.org/abs/2412.12465)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 长上下文建模, 高效注意力, KV缓存压缩, 核心上下文, 线性复杂度
+**关键词**: 长上下文建模, 高效注意力, KV缓存压缩, 核心上下文, 线性复杂度  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/](https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/)  
 
 ## 一句话总结
 

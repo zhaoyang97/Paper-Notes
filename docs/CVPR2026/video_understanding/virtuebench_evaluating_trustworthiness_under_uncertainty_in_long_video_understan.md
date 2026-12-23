@@ -13,13 +13,17 @@ tags:
   - "VLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07071](https://arxiv.org/abs/2603.07071)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频理解Benchmark, 不确定性下的可信度, 长视频理解, 拒绝行为评估, VLM评测
+**关键词**: 视频理解Benchmark, 不确定性下的可信度, 长视频理解, 拒绝行为评估, VLM评测  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/](https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/)  
 
 ## 一句话总结
 提出 VirtueBench，首个评估 VLM 在不确定性下可信度的长视频理解基准，通过为每个视频构建多级帧采样并标注可回答/不可回答的 ground truth，揭示了现有模型普遍倾向于猜测而非诚实拒绝的问题。

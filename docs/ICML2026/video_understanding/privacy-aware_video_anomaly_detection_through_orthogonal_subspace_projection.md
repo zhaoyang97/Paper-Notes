@@ -13,13 +13,17 @@ tags:
   - "子空间解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.08651](https://arxiv.org/abs/2605.08651)  
 **代码**: 论文未明确公开  
 **领域**: 人体理解 / 视频异常检测 / 隐私保护表示学习  
-**关键词**: 视频异常检测、正交投影、面部抑制、隐私感知、子空间解耦
+**关键词**: 视频异常检测、正交投影、面部抑制、隐私感知、子空间解耦  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/](https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/)  
 
 ## 一句话总结
 作者提出 OPL（Orthogonal Projection Layer）和加强版 G-OPL，用一个 QR 分解出来的可学习正交子空间，在视频异常检测特征空间中显式投影掉"任务无关变量"和"人脸隐私分量"，同时引入 SSC/ARD/PD/FPD 四个隐私感知指标，在保持/提升 VAD AUC 的前提下让线性 SVM 探针对面部预测的准确率显著下降。

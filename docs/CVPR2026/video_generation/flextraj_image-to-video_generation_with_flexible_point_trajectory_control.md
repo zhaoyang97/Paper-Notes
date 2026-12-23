@@ -13,13 +13,17 @@ tags:
   - "退火训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexTraj: Image-to-Video Generation with Flexible Point Trajectory Control
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_FlexTraj_Image-to-Video_Generation_with_Flexible_Point_Trajectory_Control_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bestzzhang.github.io/FlexTraj)  
 **领域**: 视频生成  
-**关键词**: 图像到视频生成, 轨迹控制, 点轨迹表示, 序列拼接条件注入, 退火训练
+**关键词**: 图像到视频生成, 轨迹控制, 点轨迹表示, 序列拼接条件注入, 退火训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/](https://papernotes.org/CVPR2026/video_generation/flextraj_image-to-video_generation_with_flexible_point_trajectory_control/)  
 
 ## 一句话总结
 FlexTraj 用一套带轨迹ID/分割ID/可选颜色的统一点轨迹表示，配合"高效序列拼接"的条件注入和"密度-对齐退火"训练课程，让单个图像到视频模型同时支持稠密、空间稀疏、时间稀疏乃至非对齐的多粒度轨迹控制，在 DAVIS / FlexBench 上轨迹误差与视频质量都显著优于现有专用方法。

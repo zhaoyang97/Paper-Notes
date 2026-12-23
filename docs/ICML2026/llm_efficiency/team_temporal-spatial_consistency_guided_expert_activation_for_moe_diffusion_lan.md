@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEAM: Temporal-Spatial Consistency Guided Expert Activation for MoE Diffusion Language Model Acceleration
 
 **会议**: ICML2026  
 **arXiv**: [2602.08404](https://arxiv.org/abs/2602.08404)  
 **代码**: https://github.com/PKU-SEC-Lab/TEAM-MoE-dLLM  
 **领域**: LLM效率 / 扩散语言模型 / MoE  
-**关键词**: 扩散语言模型, MoE, 专家激活, 时空一致性, 推理加速
+**关键词**: 扩散语言模型, MoE, 专家激活, 时空一致性, 推理加速  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/](https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/)  
 
 ## 一句话总结
 TEAM 针对 MoE 扩散语言模型（dLLM）"激活了大量专家却只接受少量 token"的固有错配，利用 block 内解码的时间一致性与空间一致性，为已解码 / 热 / 冷三类 token 设计差异化的专家激活与解码策略，在 SDAR 30B-A3B 上以近乎零精度损失换得最高 2.2× 加速。

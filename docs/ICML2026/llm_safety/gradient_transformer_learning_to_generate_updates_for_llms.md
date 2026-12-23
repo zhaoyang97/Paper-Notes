@@ -13,13 +13,17 @@ tags:
   - "differential privacy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Transformer: Learning to Generate Updates for LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27591](https://arxiv.org/abs/2605.27591)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: update vector, weak-to-strong distillation, Grad-Transformer, LoRA, differential privacy
+**关键词**: update vector, weak-to-strong distillation, Grad-Transformer, LoRA, differential privacy  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/](https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/)  
 
 ## 一句话总结
 本文提出 Grad-Transformer，把客户在私有数据上微调小模型 (TinyLM) 得到的 update vector，用一个 encoder-decoder Transformer 自回归地"翻译"为目标大模型 (LLM) 的 update vector，从而实现完全不接触私有数据的 weak-to-strong 知识蒸馏，在 6 个推理/摘要数据集上平均 PGR 达到 91.88%，比最优 baseline (58.94%) 提升 55.89%，且对差分隐私扰动鲁棒。

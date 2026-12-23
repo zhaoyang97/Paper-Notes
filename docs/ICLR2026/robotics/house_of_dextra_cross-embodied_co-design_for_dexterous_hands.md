@@ -13,6 +13,9 @@ tags:
   - "手内旋转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # House Of Dextra : Cross-Embodied Co-Design for Dexterous Hands
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有，作者称完整框架与硬件设计开源，具体入口见论文项目页  
 **领域**: 机器人 / 灵巧手 / 具身智能  
 **关键词**: 灵巧手设计、形态控制协同优化、跨 embodiment 控制、sim-to-real、手内旋转  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/](https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/)  
 
 ## 一句话总结
 House of Dextra 提出一个面向灵巧手的跨 embodiment 协同设计框架，把可制造的模块化手型语法、形态条件控制策略和图启发式搜索连起来，在仿真中筛选并微调手型，最终把 3 指、4 指、5 指等多种设计零样本部署到真实硬件上完成盲手内旋转。

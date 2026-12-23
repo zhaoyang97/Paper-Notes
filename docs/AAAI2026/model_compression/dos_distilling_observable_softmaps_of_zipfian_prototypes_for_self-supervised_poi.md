@@ -13,13 +13,17 @@ tags:
   - "语义软图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOS: Distilling Observable Softmaps of Zipfian Prototypes for Self-Supervised Point Representation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11465](https://arxiv.org/abs/2512.11465)  
 **代码**: 无（释放了预训练权重）  
 **领域**: 模型压缩  
-**关键词**: 自监督学习, 点云表征, 自蒸馏, 长尾分布, 语义软图
+**关键词**: 自监督学习, 点云表征, 自蒸馏, 长尾分布, 语义软图  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/](https://papernotes.org/AAAI2026/model_compression/dos_distilling_observable_softmaps_of_zipfian_prototypes_for_self-supervised_poi/)  
 
 ## 一句话总结
 提出DOS框架，通过仅在可观测（未掩码）点上蒸馏语义软图（Softmap），结合Zipfian先验的Zipf-Sinkhorn正则化来处理3D语义的长尾分布，在六个3D基准上实现了自监督学习的SOTA，线性探测可达监督性能的95%。

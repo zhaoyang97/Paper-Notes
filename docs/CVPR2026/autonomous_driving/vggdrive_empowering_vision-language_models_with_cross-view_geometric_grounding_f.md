@@ -12,13 +12,17 @@ tags:
   - "跨视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20794](https://arxiv.org/abs/2602.20794)  
 **代码**: [https://github.com/WJ-CV/VGGDrive](https://github.com/WJ-CV/VGGDrive)  
 **领域**:自动驾驶  
-**关键词**: 自动驾驶, 3D几何感知, VLM, VGGT, 跨视图
+**关键词**: 自动驾驶, 3D几何感知, VLM, VGGT, 跨视图  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/](https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/)  
 
 ## 一句话总结
 提出VGGDrive框架，通过冻结的3D视觉基础模型VGGT为VLM注入跨视图几何感知能力，设计插拔式CVGE模块分层自适应地将3D特征注入VLM各层的2D视觉嵌入中，在五个自动驾驶基准上实现显著性能提升。

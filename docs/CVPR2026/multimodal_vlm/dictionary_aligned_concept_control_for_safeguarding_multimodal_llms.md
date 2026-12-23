@@ -13,13 +13,17 @@ tags:
   - "越狱防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dictionary-Aligned Concept Control for Safeguarding Multimodal LLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08846](https://arxiv.org/abs/2604.08846)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多模态安全, 激活引导, 稀疏自编码器, 概念字典, 越狱防御
+**关键词**: 多模态安全, 激活引导, 稀疏自编码器, 概念字典, 越狱防御  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/)  
 
 ## 一句话总结
 本文提出 DACO 框架，通过从 WordNet 和 CC-3M 构建包含 15,000 个多模态概念的字典，结合稀疏自编码器（SAE）实现对冻结 MLLM 激活空间的细粒度概念控制，在多个安全基准上显著提升安全性的同时保持通用能力。

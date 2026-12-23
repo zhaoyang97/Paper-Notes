@@ -14,13 +14,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-DPPO: Divergence Proximal Policy Optimization for Flow Matching Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11025](https://arxiv.org/abs/2606.11025)  
 **OpenReview**: [https://openreview.net/forum?id=drpFiVnG8v](https://openreview.net/forum?id=drpFiVnG8v)  
 **领域**: 图像生成  
-**关键词**: 流匹配模型, 强化学习微调, 置信域策略优化, KL散度掩码, 灾难性遗忘
+**关键词**: 流匹配模型, 强化学习微调, 置信域策略优化, KL散度掩码, 灾难性遗忘  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/](https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/)  
 
 ## 一句话总结
 Flow-DPPO 用无需额外模型前向的闭式高斯 KL 度量去噪策略偏移，以非对称掩码替代 PPO 比率截断，并在图像实验中改善了样本复用。

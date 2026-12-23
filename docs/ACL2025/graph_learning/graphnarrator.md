@@ -13,6 +13,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/graphnarrator/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/graphnarrator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphNarrator: Generating Textual Explanations for Graph Neural Networks
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图学习  
 **关键词**: GNN可解释性, 自然语言解释, 文本属性图, 专家迭代, 知识蒸馏  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/graphnarrator/](https://papernotes.org/ACL2025/graph_learning/graphnarrator/)  
 
 ## 一句话总结
 

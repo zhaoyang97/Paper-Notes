@@ -13,13 +13,17 @@ tags:
   - "CASAP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Availability-aware Sensor Fusion via Unified Canonical Space
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.07029](https://arxiv.org/abs/2503.07029)  
 **代码**: [https://github.com/kaist-avelab/k-radar](https://github.com/kaist-avelab/k-radar)  
 **领域**: 自动驾驶 / 传感器融合  
-**关键词**: 多传感器融合, 传感器降级鲁棒性, 统一规范空间, 4D Radar, CASAP
+**关键词**: 多传感器融合, 传感器降级鲁棒性, 统一规范空间, 4D Radar, CASAP  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/](https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/)  
 
 ## 一句话总结
 提出 ASF（Availability-aware Sensor Fusion），通过统一规范投影（UCP）将 Camera/LiDAR/4D Radar 特征映射到共享空间 + 跨传感器沿 patch 交叉注意力（CASAP，复杂度 $O(N_qN_s)$ 而非 $O(N_qN_sN_p)$）自动适配可用传感器 + 传感器组合损失（SCL）覆盖所有 7 种组合，在 K-Radar 上 AP_3D 73.6%（超 SOTA 20.1%），传感器故障时性能仅降 1.7%。

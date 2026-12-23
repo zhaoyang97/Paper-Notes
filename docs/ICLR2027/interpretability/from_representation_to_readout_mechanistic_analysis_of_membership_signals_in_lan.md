@@ -13,13 +13,17 @@ tags:
   - "RLVR 数据污染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.41445](https://arxiv.org/abs/2610.41445)  
 **OpenReview**: [https://openreview.net/forum?id=urcLHSoYdD](https://openreview.net/forum?id=urcLHSoYdD)  
 **领域**: 可解释性  
-**关键词**: 成员推理攻击, 机制可解释性, 表示与读出分解, 激活修补, RLVR 数据污染
+**关键词**: 成员推理攻击, 机制可解释性, 表示与读出分解, 激活修补, RLVR 数据污染  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/](https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/)  
 
 ## 一句话总结
 本文提出 DUG 逐层信息分解框架（可解码信息分数、已用信息分数与读出可达性差距）并结合双重差分与激活修补，揭示了 SFT 同时改变成员样本的内部表示与读出、而基于 RL 的成员推理攻击主要通过选择性豁免读出抑制来放大成员信号，同时证明在奖励不依赖参考解的 RLVR 污染中行为级成员差异与似然级 MIA 信号会发生解耦。

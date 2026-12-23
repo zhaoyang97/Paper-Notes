@@ -13,13 +13,17 @@ tags:
   - "专家自标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyMerge: From Non-Interference to Synergistic Merging via Single-Layer Adaptation
 
 **会议**: ICML 2026  
 **arXiv**: [2412.19098](https://arxiv.org/abs/2412.19098)  
 **代码**: https://aim-skku.github.io/SyMerge (有)  
 **领域**: 模型压缩 / 模型合并  
-**关键词**: 模型合并、任务协同、测试时自适应、单层适配、专家自标注
+**关键词**: 模型合并、任务协同、测试时自适应、单层适配、专家自标注  
+**网页版**: [https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/](https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/)  
 
 ## 一句话总结
 本文把"模型合并"的目标从"避免任务干扰"重新定义为"促进任务协同"，提出 SyMerge：只联合优化每个任务的一个 task-specific 层和编码器的层级 merging 系数，再用 fine-tuned 专家模型当软标签老师，避免熵最小化在测试时漂移，从而在视觉/密集预测/NLP 三类基准上把合并模型推到接近单任务上限的水平。

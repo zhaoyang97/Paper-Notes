@@ -15,6 +15,9 @@ tags:
   - "DreamBooth"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Semantic Collapse in Generative Personalization with Test-Time Embedding Adjustment
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/tuananhbui89/Embedding-Adjustment](https://github.com/tuananhbui89/Embedding-Adjustment)  
 **领域**: 图像生成 / 生成式个性化 (Generative Personalization)  
 **关键词**: 文生图扩散模型, 个性化定制, 语义崩塌, 测试时调整, 文本嵌入, Textual Inversion, DreamBooth  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/](https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/)  
 
 ## 一句话总结
 本文提出并刻画了生成式个性化中的"语义崩塌问题"(SCP)——学到的个性化 token V* 会在嵌入空间里既膨胀模长又偏转方向，最终在复杂提示词中压倒所有上下文；作者用一个免训练的测试时嵌入调整 (TEA) 把 V* 的模长和方向往原始语义概念 c 拉回，显著改善文图对齐。

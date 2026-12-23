@@ -13,13 +13,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VectorArk: Learning Practical Image Vectorization with Rounded Polygon Representation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.24398](https://arxiv.org/abs/2605.24398)  
 **代码**: 无  
 **领域**: 图像生成 / 图像矢量化 / 多模态LLM  
-**关键词**: 图像矢量化, SVG生成, 圆角多边形表示, 退化模型, 测试时缩放
+**关键词**: 图像矢量化, SVG生成, 圆角多边形表示, 退化模型, 测试时缩放  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/](https://papernotes.org/CVPR2026/image_generation/vectorark_learning_practical_image_vectorization_with_rounded_polygon_representa/)  
 
 ## 一句话总结
 VectorArk 把"光栅图→矢量图(SVG)"重新设计成对生成模型友好的圆角多边形表示，配合轮廓化输入、矢量化退化训练和 DINO 排序的测试时缩放，让一个仅 1B 参数的多模态 LLM 在真实世界（含文生图输出）的矢量化任务上几何完整度和去伪影能力都大幅超过 StarVector / OmniSVG。

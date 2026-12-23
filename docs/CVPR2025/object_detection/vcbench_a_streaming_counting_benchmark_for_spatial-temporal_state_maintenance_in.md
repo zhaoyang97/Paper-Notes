@@ -13,13 +13,17 @@ tags:
   - "Video LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VCBench: A Streaming Counting Benchmark for Spatial-Temporal State Maintenance in Long Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12703](https://arxiv.org/abs/2603.12703)  
 **代码**: GitHub (见项目页)  
 **领域**: 视频理解  
-**关键词**: 视频流式评估, 计数benchmark, 时空状态维护, 长视频理解, Video LLM
+**关键词**: 视频流式评估, 计数benchmark, 时空状态维护, 长视频理解, Video LLM  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/](https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/)  
 
 ## 一句话总结
 VCBench 将计数重新定位为诊断视频模型"时空状态维护"能力的最小探针，提出了覆盖物体计数（当前状态/身份追踪）和事件计数（瞬时事件/周期活动）的 8 种子类别，通过沿时间线的流式多点查询观察模型预测轨迹，在 406 个视频/4576 个查询点上评估主流模型，发现当前模型在时空状态维护上仍存在显著缺陷。

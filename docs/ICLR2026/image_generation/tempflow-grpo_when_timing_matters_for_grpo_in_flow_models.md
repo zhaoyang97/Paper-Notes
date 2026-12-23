@@ -13,13 +13,17 @@ tags:
   - "时间感知优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempFlow-GRPO: When Timing Matters for GRPO in Flow Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7mCo3R3Wyn](https://openreview.net/forum?id=7mCo3R3Wyn)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成 / 强化学习对齐  
-**关键词**: Flow Matching, GRPO, 文生图对齐, 过程奖励, 时间感知优化
+**关键词**: Flow Matching, GRPO, 文生图对齐, 过程奖励, 时间感知优化  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/](https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/)  
 
 ## 一句话总结
 TempFlow-GRPO 指出现有 flow 模型的 GRPO 训练把所有去噪步「一视同仁」是核心瓶颈，通过「轨迹分叉做过程奖励 + 按噪声水平重加权 + 种子分组」三件套，让优化强度匹配每一步真实的探索潜力，在 GenEval 和 PickScore 上以更少步数取得 SOTA（GenEval 0.63→0.97，约 10× 训练效率）。

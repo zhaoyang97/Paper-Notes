@@ -13,13 +13,17 @@ tags:
   - "证据评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11985](https://arxiv.org/abs/2510.11985)  
 **代码**: [GitHub](https://github.com/owencqueen/cgbench)  
 **领域**: 医疗NLP  
-**关键词**: 临床遗传学, 语言模型, 科学推理, benchmark, 证据评估
+**关键词**: 临床遗传学, 语言模型, 科学推理, benchmark, 证据评估  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/](https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/)  
 
 ## 一句话总结
 提出 CGBench，一个基于 ClinGen 专家标注的临床遗传学 benchmark，从变异和基因策展角度评估 LLM 的科学文献推理能力，涵盖证据评分、证据验证和实验证据提取三个任务，发现推理模型在细粒度任务上表现最佳但在高层判断上不如非推理模型。

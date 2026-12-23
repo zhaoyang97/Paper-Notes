@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoEvolve: Training LLM Agents via Agent-Data Mutual Evolution
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15840](https://arxiv.org/abs/2604.15840)  
 **代码**: [https://github.com/AMAP-ML/CoEvolve](https://github.com/AMAP-ML/CoEvolve)  
 **领域**: LLM Agent  
-**关键词**: 智能体训练、数据合成、共进化、遗忘信号、强化学习
+**关键词**: 智能体训练、数据合成、共进化、遗忘信号、强化学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/](https://papernotes.org/ACL2026/llm_agent/coevolve_training_llm_agents_via_agent-data_mutual_evolution/)  
 
 ## 一句话总结
 CoEvolve 提出**智能体-数据共进化框架**，通过从训练轨迹中提取遗忘/边界/稀有三类弱点信号，引导 LLM 做针对性环境再探索和任务合成，使训练数据分布随智能体能力动态适应，在 AppWorld 和 BFCL 上分别带来 19-23% 的绝对提升。

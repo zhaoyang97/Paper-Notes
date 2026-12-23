@@ -13,6 +13,9 @@ tags:
   - "diminishing returns"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of Diminishing Returns: Measuring Long Horizon Execution in LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有  
 **领域**: LLM推理  
 **关键词**: 长期执行, 自我条件化, 思维链, 规模缩放, diminishing returns  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/the_illusion_of_diminishing_returns_measuring_long_horizon_execution_in_llms/)  
 
 ## 一句话总结
 揭示短任务基准给出"收益递减"的假象——单步准确率的微小提升在长任务中指数级放大；发现 LLM 的"自我条件化效应"（自身错误增加后续出错概率），thinking 模型可修复此效应；GPT-5 thinking 可执行超过 2100 步长任务。

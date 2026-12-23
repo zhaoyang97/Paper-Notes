@@ -13,13 +13,17 @@ tags:
   - "对比解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fa_One_Token_Two_Fates_A_Unified_Framework_via_Vision_Token_CVPR_2026_paper.html)  
 **代码**: https://github.com/Fazhan-cs/OTT  
 **领域**: 多模态VLM / MLLM幻觉缓解  
-**关键词**: MLLM幻觉, 训练免调, 视觉token操控, 隐空间校准, 对比解码
+**关键词**: MLLM幻觉, 训练免调, 视觉token操控, 隐空间校准, 对比解码  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/](https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
 
 ## 一句话总结
 本文把 MLLM 物体幻觉重新定义为"视觉-语言失衡"问题，提出一个 training-free 框架，**只在中间表示层操控视觉 token**：一边用增广图像的视觉 token 强化视觉信号（SVC），一边用剪枝后的视觉 token 在隐空间造负样本、提纯模型内部偏置（CRC），在 LLaVA-1.5 上 POPE 平均提升约 2% 绝对精度，推理只多 1.06× 延迟。

@@ -14,6 +14,9 @@ tags:
   - "pass^4"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) · [mcpmark.ai](https://mcpmark.ai)  
 **领域**: LLM Agent / MCP / Benchmark  
 **关键词**: Model Context Protocol, Agent Benchmark, Tool Use, CRUD, Programmatic Verification, pass^4  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/](https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/)  
 
 ## 一句话总结
 MCPMark 构造了 127 个跨 5 类真实 MCP 环境（Notion / GitHub / Filesystem / PostgreSQL / Playwright）、由专家与 agent 协作打磨、带程序化验证脚本的高难度任务，强调多步 CRUD 工作流，结果最强的 gpt-5-medium 也只有 52.56% pass@1、33.86% pass^4，把当前 agent 在真实 MCP 使用上的能力上限狠狠压了一把。

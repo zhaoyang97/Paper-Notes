@@ -13,6 +13,9 @@ tags:
   - "条件特征调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DepthFocus: Controllable Depth Estimation for See-Through Scenes
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无开源代码（仅项目页）  
 **领域**: 深度、法线与立体  
 **关键词**: 立体深度估计, 可控深度估计, 透明/反射场景, 多层深度, 条件特征调制  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/](https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/)  
 
 ## 一句话总结
 DepthFocus 把立体深度估计从"被动输出最近表面"重新定义为"由一个物理参考距离 $c$ 驱动的可控过程"，用一个可转向（steerable）的 ViT 通过条件 MoE + 条件注入两个模块动态调制特征，让网络像人眼对焦一样"逐层剥开"透明/反射遮挡，在标准单层基准和复杂多层场景上同时拿到 SOTA。

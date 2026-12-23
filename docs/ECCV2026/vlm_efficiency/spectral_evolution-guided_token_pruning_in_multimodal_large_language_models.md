@@ -13,13 +13,17 @@ tags:
   - "MLLM 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Evolution-Guided Token Pruning in Multimodal Large Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24165](https://arxiv.org/abs/2606.24165)  
 **代码**: <[https://github.com/zjubinchen/CLSE>](https://github.com/zjubinchen/CLSE>)  
 **领域**: LLM效率 / 多模态VLM  
-**关键词**: 视觉 token 剪枝, 跨层谱演化, 频域高通滤波, training-free 加速, MLLM 推理
+**关键词**: 视觉 token 剪枝, 跨层谱演化, 频域高通滤波, training-free 加速, MLLM 推理  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/](https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/)  
 
 ## 一句话总结
 本文提出 CLSE(Cross-Layer Spectral Evolution),一个 training-free 的视觉 token 剪枝框架:不再用单层 attention 或特征幅值判断 token 重要性,而是把每层视觉 token 变换到频域、经高通滤波后度量其高频结构能量在相邻 LLM 层之间的相对变化量,变化剧烈的 token 被判为语义活跃并保留;在 LLaVA/Qwen2-VL/Video-LLaVA 等多个 MLLM、剪到 11%~33% token 的激进压缩下,精度保持显著优于 FastV、SparseVLM、PDrop 等。

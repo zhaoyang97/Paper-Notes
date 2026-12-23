@@ -13,13 +13,17 @@ tags:
   - "Behavior Cloning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIMEWARP: Evaluating Web Agents by Revisiting the Past
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.04949](https://arxiv.org/abs/2603.04949)  
 **代码**: [https://timewarp-web.github.io](https://timewarp-web.github.io)  
 **领域**: 智能体 / LLM Agent  
-**关键词**: Web Agent, Temporal Robustness, Benchmark, Plan Distillation, Behavior Cloning
+**关键词**: Web Agent, Temporal Robustness, Benchmark, Plan Distillation, Behavior Cloning  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/](https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/)  
 
 ## 一句话总结
 提出了跨越互联网不同演化纪元的网页智能体评测基准 TIMEWARP，并设计基于高层规划蒸馏的轨迹采集与动作/非动作全响应行为克隆方法 TIMEWARP-BC，显著提升开源智能体跨越前端界面变迁的泛化鲁棒性。

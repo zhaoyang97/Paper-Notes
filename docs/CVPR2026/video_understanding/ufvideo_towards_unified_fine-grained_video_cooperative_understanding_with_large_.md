@@ -13,13 +13,17 @@ tags:
   - "Video LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UFVideo: Towards Unified Fine-Grained Video Cooperative Understanding with Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.11336](https://arxiv.org/abs/2512.11336)  
 **代码**: [https://github.com/Heven-Pan/UFVideo](https://github.com/Heven-Pan/UFVideo)  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 统一视频理解, 多粒度协同, 像素级分割, 时序定位, Video LLM
+**关键词**: 统一视频理解, 多粒度协同, 像素级分割, 时序定位, Video LLM  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/](https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/)  
 
 ## 一句话总结
 UFVideo 是首个统一全局、像素级和时序级三种粒度视频理解能力的 Video LLM，通过视觉-语言引导对齐策略和 SAM2 mask decoder，在单一模型内同时支持视频问答、目标引用、视频分割和时序定位，并构建了多粒度协同理解基准 UFVideo-Bench。

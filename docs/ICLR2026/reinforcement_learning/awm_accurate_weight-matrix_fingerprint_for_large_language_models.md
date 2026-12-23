@@ -13,6 +13,9 @@ tags:
   - "linear assignment problem"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AWM: Accurate Weight-Matrix Fingerprint for Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LUMIA-Group/AWM](https://github.com/LUMIA-Group/AWM)  
 **领域**: 强化学习  
 **关键词**: model fingerprinting, intellectual property, weight manipulation, CKA, linear assignment problem  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/)  
 
 ## 一句话总结
 提出 AWM，一种无需训练的 LLM 权重矩阵指纹方法，利用线性分配问题（LAP）恢复嵌入层的置换和符号翻转，再用无偏 CKA 消除 Q/K 矩阵的正交变换影响，在 150 对 LLM 上实现完美 AUC（1.0），对 SFT、持续预训练（5.5T token）、RL、多模态扩展、剪枝、upcycling 六类后训练均鲁棒，30 秒内完成。

@@ -14,13 +14,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attack via Overfitting: 10-shot Benign Fine-tuning to Jailbreak LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02833](https://arxiv.org/abs/2510.02833)  
 **代码**: [GitHub](https://github.com/ZHIXINXIE/ten_benign)  
 **领域**: 对齐RLHF  
-**关键词**: 越狱攻击, 微调安全性, 过拟合, 对齐脆弱性, FaaS安全, 灾难性遗忘
+**关键词**: 越狱攻击, 微调安全性, 过拟合, 对齐脆弱性, FaaS安全, 灾难性遗忘  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/](https://papernotes.org/NeurIPS2025/llm_alignment/attack_via_overfitting_10-shot_benign_fine-tuning_to_jailbreak_llms/)  
 
 ## 一句话总结
 提出两阶段微调攻击：第一阶段用10个问题配相同拒绝答案使LLM过拟合到窄最优解（尖锐loss landscape），第二阶段用相同10个问题配正常答案触发灾难性遗忘——安全对齐被"忘掉"，仅用完全良性数据即达94.84%越狱成功率，与恶意微调（97.25%）相当且完全绕过审核模型。

@@ -14,6 +14,9 @@ tags:
   - "legal NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs on Trial: Evaluating Judicial Fairness for Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/THUYRan/LLM-Fairness](https://github.com/THUYRan/LLM-Fairness)  
 **领域**: LLM 安全 / 公平性评测 / LLM-as-a-Judge / 法律 NLP  
 **关键词**: judicial fairness, LLM-as-a-judge, counterfactual prompting, bias, fixed-effect regression, legal NLP  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/)  
 
 ## 一句话总结
 本文从司法公平理论出发，构建了含 65 个标签、161 个取值的 LLM 司法公平评测框架与 17.7 万条反事实案件数据集 JudiFair，并用「不一致性 / 偏见 / 不平衡误差」三指标 + 固定效应回归 + Bernoulli 检验严格审计 16 个 LLM，发现所有模型都存在普遍且系统性的司法不公平。

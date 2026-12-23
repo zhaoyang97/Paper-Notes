@@ -13,13 +13,17 @@ tags:
   - "Graph RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Knowledge Graph Construction through Synthetic Data Generation and Distillation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VaBkEapGl5](https://openreview.net/forum?id=VaBkEapGl5)  
 **代码**: 暂未公开（作者承诺将开源 100K 文档-KG 数据集与核心代码）  
 **领域**: 知识图谱构建 / 数据合成 / 蒸馏 / 检索增强生成  
-**关键词**: 文档级知识图谱、合成数据、蒸馏、ontology-free、Graph RAG
+**关键词**: 文档级知识图谱、合成数据、蒸馏、ontology-free、Graph RAG  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/](https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/)  
 
 ## 一句话总结
 针对文档级知识图谱构建中"大模型贵、小模型差"的两难，本文用一条多步合成管线 SynthKG（分块→去上下文化→实体/命题/三元组抽取）造出 10 万对高质量文档-KG 训练数据，再把这套多步流程蒸馏进一个 8B 小模型 Distill-SynthKG，使其单步推理就能产出媲美 8 倍大模型的 KG，并在检索与多跳问答上全面超过 GraphRAG / HippoRAG。

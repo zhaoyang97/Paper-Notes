@@ -13,13 +13,17 @@ tags:
   - "可解释动作评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoExo-Fitness: Towards Egocentric and Exocentric Full-Body Action Understanding
 
 **会议**: ECCV 2024  
 **arXiv**: [2406.08877](https://arxiv.org/abs/2406.08877)  
 **代码**: [GitHub](https://github.com/iSEE-Laboratory/EgoExo-Fitness)  
 **领域**: 人体理解  
-**关键词**: 第一人称视觉, 全身动作理解, 健身数据集, 跨视角, 可解释动作评估
+**关键词**: 第一人称视觉, 全身动作理解, 健身数据集, 跨视角, 可解释动作评估  
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)  
 
 ## 一句话总结
 

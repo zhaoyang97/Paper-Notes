@@ -13,13 +13,17 @@ tags:
   - "生物医学对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Excuse Me, May I Say Something…" CoLabScience: A Proactive AI Assistant for Biomedical Discovery
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15588](https://arxiv.org/abs/2604.15588)  
 **代码**: [https://github.com/YANGWU001/CoLabScience](https://github.com/YANGWU001/CoLabScience)  
 **领域**: 医学NLP  
-**关键词**: 主动干预、科学协作、正无标注学习、强化学习、生物医学对话
+**关键词**: 主动干预、科学协作、正无标注学习、强化学习、生物医学对话  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/](https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/)  
 
 ## 一句话总结
 CoLabScience 通过 PULI（正无标注学习干预）框架，训练一个能在生物医学团队讨论中**主动判断何时介入、如何介入**的 LLM 助手，利用 GRPO 和强化学习协调器从流式对话中自动识别最佳干预时机并生成科学建议。

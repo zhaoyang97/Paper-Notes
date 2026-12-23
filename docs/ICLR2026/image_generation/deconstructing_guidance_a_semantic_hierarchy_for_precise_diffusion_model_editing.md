@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconstructing Guidance: A Semantic Hierarchy for Precise Diffusion Model Editing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nLikuHmC98](https://openreview.net/forum?id=nLikuHmC98)  
 **代码**: 待开源（补充材料含源码，论文发表后公开）  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 文本引导图像编辑, Classifier-Free Guidance, 语义尺度, Fisher 信息, 免训练
+**关键词**: 文本引导图像编辑, Classifier-Free Guidance, 语义尺度, Fisher 信息, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/](https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/)  
 
 ## 一句话总结
 本文发现扩散模型 CFG 里的"引导差向量" $\Delta\epsilon$ 的**幅度**编码了编辑的语义尺度（物体=大幅度、背景=小幅度），并用 Tweedie 公式把它证明成 Fisher 信息密度的必然结果；据此提出免训练、即插即用的 Prism-Edit，把引导信号按语义分层后**定向放大**被压制的背景信号，从而第一次让"背景修改"这一老大难任务变得稳定可控。

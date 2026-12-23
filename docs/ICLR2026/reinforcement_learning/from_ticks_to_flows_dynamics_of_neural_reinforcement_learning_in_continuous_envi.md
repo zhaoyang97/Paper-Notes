@@ -14,6 +14,9 @@ tags:
   - "两时间尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Ticks to Flows: Dynamics of Neural Reinforcement Learning in Continuous Environments
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement learning / 连续控制理论  
 **关键词**: 连续时间 RL, Actor-Critic, 随机微分方程, 无限宽神经网络, Itô-Taylor 展开, 两时间尺度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/](https://papernotes.org/ICLR2026/reinforcement_learning/from_ticks_to_flows_dynamics_of_neural_reinforcement_learning_in_continuous_envi/)  
 
 ## 一句话总结
 把连续控制的深度 RL 建模成一个连续时间随机过程，引入"环境时钟"和"梯度时钟"两个时间尺度，并用 Itô-Taylor 展开 + 无限宽线性化网络，首次推导出在每个梯度步状态分布如何无穷小演化的方程，最终化简为一个只有五个时变量的闭合系统。

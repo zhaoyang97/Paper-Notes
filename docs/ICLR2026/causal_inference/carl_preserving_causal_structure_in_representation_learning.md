@@ -13,13 +13,17 @@ tags:
   - "可识别性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARL: Preserving Causal Structure in Representation Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I43IOiimO6](https://openreview.net/forum?id=I43IOiimO6)  
 **代码**: 待确认  
 **领域**: 因果推断  
-**关键词**: 因果表征学习, 跨模态对齐, 条件独立, Markov 边界, 可识别性
+**关键词**: 因果表征学习, 跨模态对齐, 条件独立, Markov 边界, 可识别性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/](https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/)  
 
 ## 一句话总结
 CARL 研究跨模态表征学习中的因果结构漂移问题，通过条件独立保持、Markov 边界保留和单调对齐一致性三类约束，把多模态数据映射到共享表征空间时尽量保住原始因果图中的独立关系、媒介变量信息和因果效应可识别条件。

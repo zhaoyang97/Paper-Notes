@@ -13,13 +13,17 @@ tags:
   - "evaluation bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Too Vivid to Be Real? Benchmarking and Calibrating Generative Color Fidelity
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.10990](https://arxiv.org/abs/2603.10990)  
 **代码**: [GitHub](https://github.com/ZhengyaoFang/CFM)  
 **领域**: 图像生成  
-**关键词**: color fidelity, text-to-image evaluation, guidance scale, realistic generation, evaluation bias
+**关键词**: color fidelity, text-to-image evaluation, guidance scale, realistic generation, evaluation bias  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/](https://papernotes.org/CVPR2026/image_generation/too_vivid_to_be_real_benchmarking_and_calibrating_generative_color_fidelity/)  
 
 ## 一句话总结
 

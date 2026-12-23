@@ -14,6 +14,9 @@ tags:
   - "Inference Acceleration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseMM: Head Sparsity Emerges from Visual Concept Responses in MLLMs
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/CR400AF-A/SparseMM](https://github.com/CR400AF-A/SparseMM)  
 **领域**: 多模态大模型 / 模型加速 / KV Cache优化  
 **关键词**: Visual Head, MLLM, KV-Cache Compression, Head Sparsity, Attention Analysis, Inference Acceleration  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/](https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/)  
 
 ## 一句话总结
 揭示了多模态大语言模型(MLLM)中仅约5%的注意力头实际参与视觉理解的"visual head sparsity"现象，提出基于OCR任务的免训练visual head识别框架，并设计SparseMM——一种按视觉分数对不同head分配不对称KV-Cache预算的加速策略，实现1.38×实时加速和52%显存降低，同时保持性能不降。

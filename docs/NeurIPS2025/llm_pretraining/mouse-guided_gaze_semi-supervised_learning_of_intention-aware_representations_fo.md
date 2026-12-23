@@ -13,13 +13,17 @@ tags:
   - "可访问性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mouse-Guided Gaze: Semi-Supervised Learning of Intention-Aware Representations for Reading Detection
 
 **会议**: NeurIPS 2025 (Workshop: Foundation Models for the Brain and Body)  
 **arXiv**: [2509.19574](https://arxiv.org/abs/2509.19574)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 半监督学习, 眼动追踪, 屏幕放大, 阅读行为分类, 可访问性
+**关键词**: 半监督学习, 眼动追踪, 屏幕放大, 阅读行为分类, 可访问性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/](https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/)  
 
 ## 一句话总结
 

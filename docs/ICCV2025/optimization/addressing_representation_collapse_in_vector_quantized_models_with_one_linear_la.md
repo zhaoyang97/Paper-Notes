@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Representation Collapse in Vector Quantized Models with One Linear Layer
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.02038](https://arxiv.org/abs/2411.02038)  
 **代码**: [https://github.com/youngsheen/SimVQ](https://github.com/youngsheen/SimVQ)  
 **领域**: 优化  
-**关键词**: 向量量化, 表示崩塌, 码本利用率, 线性变换, 多模态
+**关键词**: 向量量化, 表示崩塌, 码本利用率, 线性变换, 多模态  
+**网页版**: [https://papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/](https://papernotes.org/ICCV2025/optimization/addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/)  
 
 ## 一句话总结
 

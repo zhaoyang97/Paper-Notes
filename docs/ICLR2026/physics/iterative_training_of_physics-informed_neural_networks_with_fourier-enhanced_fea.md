@@ -13,6 +13,9 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Training of Physics-Informed Neural Networks with Fourier-enhanced Features
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/CyberAltrumi/IFeF-PINN  
 **领域**: PINN / Scientific ML / Physics-Informed Learning  
 **关键词**: PINN, 谱偏置, 随机傅里叶特征, 双层优化, 高频 PDE  
+**网页版**: [https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/](https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/)  
 
 ## 一句话总结
 IFeF-PINN 把 PINN 的隐藏层特征先扩展成随机傅里叶基，再交替求解“基函数生成”和“线性系数回归”，从而在高频和多尺度 PDE 上显著缓解普通 PINN 的谱偏置。

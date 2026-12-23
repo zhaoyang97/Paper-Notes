@@ -13,13 +13,17 @@ tags:
   - "反事实前缀增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMEL: Confidence-Gated Reflection for Reward Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2602.20670](https://arxiv.org/abs/2602.20670)  
 **代码**: 暂未公开  
 **领域**: 对齐RLHF / 奖励模型 / LLM推理  
-**关键词**: 奖励模型、置信度门控、反思机制、GRPO、反事实前缀增强
+**关键词**: 奖励模型、置信度门控、反思机制、GRPO、反事实前缀增强  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/](https://papernotes.org/ICML2026/reinforcement_learning/camel_confidence-gated_reflection_for_reward_modeling/)  
 
 ## 一句话总结
 本文观察到 verdict token 的 log-probability margin 与判断正确率高度相关，据此提出 CAMEL —— 先用单 token 快速给出偏好判断，仅在低置信度时才触发反思生成，并用反事实前缀增强 GRPO 训练自我纠错能力，在三个奖励模型 benchmark 上以 14B 参数取得 82.9% 的平均准确率（超过此前最佳 70B 模型 3.2%）。

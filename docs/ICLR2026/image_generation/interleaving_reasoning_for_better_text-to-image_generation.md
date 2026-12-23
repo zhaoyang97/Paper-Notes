@@ -13,6 +13,9 @@ tags:
   - "细粒度保真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interleaving Reasoning for Better Text-to-Image Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Osilly/Interleaving-Reasoning-Generation  
 **领域**: 图像生成 / 推理增强文本到图像生成  
 **关键词**: 交错推理、文本到图像生成、统一多模态模型、反思式生成、细粒度保真  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/](https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/)  
 
 ## 一句话总结
 本文提出 Interleaving Reasoning Generation，让统一多模态生成模型按“文本思考 $\rightarrow$ 初始图像 $\rightarrow$ 文本反思 $\rightarrow$ 改进图像”的轨迹生成图片，并用 IRGL-300K 的六类分解学习任务训练这一流程，在多项 T2I benchmark 上比 BAGEL self-CoT 和其他统一模型更强，尤其改善指令遵循、世界知识和细节质量。

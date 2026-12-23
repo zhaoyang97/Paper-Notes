@@ -13,13 +13,17 @@ tags:
   - "分类公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Extrinsic Gender Bias for Bangla Classification Tasks
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2411.10636](https://arxiv.org/abs/2411.10636)  
 **代码**: [GitHub](https://github.com/sajib-kumar/Mitigating-Bangla-Extrinsic-Gender-Bias)  
 **领域**: 多语言/公平性  
-**关键词**: 性别偏见缓解、孟加拉语NLP、KL散度正则化、反事实数据增强、分类公平性
+**关键词**: 性别偏见缓解、孟加拉语NLP、KL散度正则化、反事实数据增强、分类公平性  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/](https://papernotes.org/ACL2026/multilingual_mt/mitigating_extrinsic_gender_bias_for_bangla_classification_tasks/)  
 
 ## 一句话总结
 针对孟加拉语预训练模型在下游分类任务中的外在性别偏见，提出 RandSymKL 方法，通过随机化交叉熵损失和对称 KL 散度联合优化，在保持分类准确率的同时有效缩小性别间预测差异。

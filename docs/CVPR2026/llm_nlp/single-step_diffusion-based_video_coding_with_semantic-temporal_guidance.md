@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-step Diffusion-based Video Coding with Semantic-Temporal Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Single-step_Diffusion-based_Video_Coding_with_Semantic-Temporal_Guidance_CVPR_2026_paper.html)  
 **代码**: [项目页](https://onedc-codec.github.io/s2vc/)（代码暂未确认）  
 **领域**: 神经视频压缩 / 扩散模型 / 低层视觉  
-**关键词**: 神经视频编码, 单步扩散, 感知压缩, 语义引导, 时序一致性
+**关键词**: 神经视频编码, 单步扩散, 感知压缩, 语义引导, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/](https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/)  
 
 ## 一句话总结
 S2VC 把一个**单步扩散生成器**塞进条件视频编码框架，用从解码特征缓冲里抽取的「上下文语义引导（CSG）」替代文本 prompt、再用插进 U-Net 的「时序一致性引导（TCG）」做跨帧对齐，在 0.02 bpp 以下的极低码率下拿到 SOTA 感知质量，相比上一代感知编解码器平均省 51.62% 码率（DISTS BD-Rate）。

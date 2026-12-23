@@ -13,13 +13,17 @@ tags:
   - "ImageNet 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Design of One-Step Diffusion via Shortcutting Flow Paths
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k6q8rRYVQR](https://openreview.net/forum?id=k6q8rRYVQR)  
 **代码**: https://github.com/EDAPINENUT/ExplicitShortCut  
 **领域**: 扩散模型 / 一步生成  
-**关键词**: shortcut model, 一步扩散, flow map, 连续时间, ImageNet 生成
+**关键词**: shortcut model, 一步扩散, flow map, 连续时间, ImageNet 生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/](https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/)  
 
 ## 一句话总结
 本文把各种"从零训练的一步扩散（shortcut model）"统一进一个"用一步预测逼近两步 flow map 目标"的设计框架，借此把纠缠在一起的组件（流路径、时间采样器、网络参数化、损失度量）解耦做对照实验，并据此提出 plug-in 速度、渐进时间采样器等改进，在 ImageNet-256×256 上以单步生成（1-NFE）取得 FID50k 2.85（2× 训练步达 2.53）的新 SOTA，且不需要预训练、蒸馏或课程学习。

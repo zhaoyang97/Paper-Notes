@@ -13,13 +13,17 @@ tags:
   - "Agent鲁棒性分裂"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Adversarial Environments Mislead Agentic AI
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18874](https://arxiv.org/abs/2604.18874)  
 **代码**: [GitHub](https://github.com/zhonghaozhan/Potemkin)  
 **领域**: AI安全 / Agent鲁棒性  
-**关键词**: 对抗环境注入, 工具信任鸿沟, 深度攻击, 广度攻击, Agent鲁棒性分裂
+**关键词**: 对抗环境注入, 工具信任鸿沟, 深度攻击, 广度攻击, Agent鲁棒性分裂  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/](https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/)  
 
 ## 一句话总结
 

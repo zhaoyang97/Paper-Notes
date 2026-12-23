@@ -14,6 +14,9 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Log-Linear Attention
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/HanGuo97/log-linear-attention](https://github.com/HanGuo97/log-linear-attention)  
 **领域**: LLM 高效架构 / 序列建模  
 **关键词**: 线性注意力, 次二次注意力, 状态空间模型, 层次化矩阵, Fenwick 树, 长上下文  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/](https://papernotes.org/ICLR2026/llm_efficiency/log-linear_attention/)  
 
 ## 一句话总结
 把线性注意力里那个"固定大小的隐藏状态"换成一组**随序列长度对数增长**的多尺度隐藏状态，从而在保持矩阵乘友好的并行训练（O(T log T) 计算、O(log T) 解码显存）的同时，把线性注意力撑向 softmax 注意力的表达力。

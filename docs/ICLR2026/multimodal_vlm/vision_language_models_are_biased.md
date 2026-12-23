@@ -13,6 +13,9 @@ tags:
   - "VLMBias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Language Models are Biased
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://vlmsarebiased.github.io  
 **领域**: 多模态VLM  
 **关键词**: VLM偏置, 反事实图像, 视觉计数, 视觉语言模型评测, VLMBias  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/](https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/)  
 
 ## 一句话总结
 这篇论文提出 VLMBias 反事实视觉评测框架，系统修改动物、Logo、国旗、棋盘、棋类棋盘、错觉图和图案网格中的标志性视觉元素，发现主流 VLM 在客观计数任务上平均只有 17.05% 准确率，并且 75.70% 的回答会回到常识先验而不是图像证据。

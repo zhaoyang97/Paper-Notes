@@ -13,13 +13,17 @@ tags:
   - "芯片设计自动化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15669](https://arxiv.org/abs/2605.15669)  
 **代码**: https://github.com/snu-mllab/Rule2DRC (有)  
 **领域**: LLM Agent / 代码生成 / EDA / 测试生成  
-**关键词**: DRC脚本合成, KLayout, Best-of-N选择, 测试驱动聚类, 芯片设计自动化
+**关键词**: DRC脚本合成, KLayout, Best-of-N选择, 测试驱动聚类, 芯片设计自动化  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/](https://papernotes.org/ICML2026/llm_agent/rule2drc_benchmarking_llm_agents_for_drc_script_synthesis_with_execution-guided_/)  
 
 ## 一句话总结
 作者构建了 Rule2DRC —— 一个含 1000 条自然语言设计规则、13921 个评测版图的大规模 EDA 基准，通过 KLayout 引擎做执行级别打分而非代码相似度对比，并提出 SplitTester：把 N 个候选 DRC 脚本按"在当前测试下是否输出一致"做聚类，每轮挑「分数 × 簇大小」最大的簇生成新版图把它拆开，最后让 judge LLM 在 Top-3 候选与其差异化测试上选最优。

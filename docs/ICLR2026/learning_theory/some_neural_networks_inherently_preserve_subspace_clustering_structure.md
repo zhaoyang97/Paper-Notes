@@ -13,12 +13,16 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Some Neural Networks Inherently Preserve Subspace Clustering Structure
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Pjcz6ik78E](https://openreview.net/forum?id=Pjcz6ik78E)  
 **领域**: 学习理论  
-**关键词**: 子空间聚类, ReLU, 扰动理论, Davis-Kahan, 表示学习
+**关键词**: 子空间聚类, ReLU, 扰动理论, Davis-Kahan, 表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/](https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/)  
 
 ## 一句话总结
 本文用扰动理论证明：当数据具有"子空间聚类（union-of-subspaces）"结构时，带 ReLU 等激活函数的单层（乃至多层）网络在满足一个谱隙条件下会**原样保留**这种聚类结构，而且网络在普通训练中**无需任何显式正则**就会自发学到满足该条件的权重 $W$——也就是说这类网络其实是在"用闭式解做聚类"。

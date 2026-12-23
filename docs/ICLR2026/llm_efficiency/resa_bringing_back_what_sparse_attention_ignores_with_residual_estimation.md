@@ -13,12 +13,16 @@ tags:
   - "长文本推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESA: Bringing Back What Sparse Attention Ignores with Residual Estimation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ktcq26hMCH](https://openreview.net/forum?id=ktcq26hMCH)  
 **领域**: LLM效率  
-**关键词**: 稀疏注意力, KV cache, 低秩, 残差估计, 长文本推理
+**关键词**: 稀疏注意力, KV cache, 低秩, 残差估计, 长文本推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/](https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/)  
 
 ## 一句话总结
 针对稀疏注意力（SA）"只算选中的 KV、把其余 KV 当作零贡献"的盲区，RESA 利用注意力 logits 矩阵天然的低秩特性，用一个 rank-1 先验把被忽略 KV 的贡献估计回来，并以与 SA 同阶的开销在线融合，从而在相同 KV 预算下把模型质量最多提升 26%，或在同等质量下把 KV 预算压缩 33.2%、注意力吞吐提升 1.23×。

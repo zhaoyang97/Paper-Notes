@@ -13,13 +13,17 @@ tags:
   - "期望分位数回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Adversarial Reinforcement Learning in Stochastic Games via Sequence Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11877](https://arxiv.org/abs/2510.11877)  
 **代码**: 暂无  
 **领域**: 强化学习  
-**关键词**: 对抗鲁棒性, Decision Transformer, 随机博弈, NashQ, 期望分位数回归
+**关键词**: 对抗鲁棒性, Decision Transformer, 随机博弈, NashQ, 期望分位数回归  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/)  
 
 ## 一句话总结
 

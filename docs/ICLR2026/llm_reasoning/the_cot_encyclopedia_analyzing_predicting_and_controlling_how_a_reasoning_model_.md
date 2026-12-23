@@ -13,12 +13,16 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The CoT Encyclopedia：分析、预测并控制推理模型的思考方式
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ugZKZ8vufv](https://openreview.net/forum?id=ugZKZ8vufv)  
 **领域**: LLM推理  
-**关键词**: 长思维链, 推理策略分类, 可控推理, 自下而上聚类, 安全对齐
+**关键词**: 长思维链, 推理策略分类, 可控推理, 自下而上聚类, 安全对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/](https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/)  
 
 ## 一句话总结
 本文提出 CoT Encyclopedia，一个**自下而上、数据驱动**的框架：从模型自己生成的长思维链里自动挖掘推理策略维度、聚类成可解释的对比式 rubric，再用它预测并主动引导模型采用更优策略——在 5 个基准上把准确率/安全率提升了 12.2–16.1%，还揭示了「训练数据格式比领域更能塑造推理方式」这一关键洞察。

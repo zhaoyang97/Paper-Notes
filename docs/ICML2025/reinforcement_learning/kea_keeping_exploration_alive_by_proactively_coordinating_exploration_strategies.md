@@ -14,13 +14,17 @@ tags:
   - "NovelD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KEA: Keeping Exploration Alive by Proactively Coordinating Exploration Strategies
 
 **会议**: ICML2025  
 **arXiv**: [2503.18234](https://arxiv.org/abs/2503.18234)  
 **代码**: 待确认  
 **领域**: 强化学习  
-**关键词**: 探索策略协调, 稀疏奖励, Soft Actor-Critic, 新颖性探索, RND, NovelD
+**关键词**: 探索策略协调, 稀疏奖励, Soft Actor-Critic, 新颖性探索, RND, NovelD  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/](https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/)  
 
 ## 一句话总结
 

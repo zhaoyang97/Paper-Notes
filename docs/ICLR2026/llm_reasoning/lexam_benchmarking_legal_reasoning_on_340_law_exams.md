@@ -14,6 +14,9 @@ tags:
   - "过程式评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEXam: Benchmarking Legal Reasoning on 340 Law Exams
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://lexam-benchmark.github.io/](https://lexam-benchmark.github.io/)  
 **领域**: LLM 推理 / 法律 NLP 评测基准  
 **关键词**: 法律推理, 评测基准, 长文本开放问答, 多语言, LLM-as-a-Judge, 过程式评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/](https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/)  
 
 ## 一句话总结
 LEXam 把苏黎世大学 340 套真实法学院考试整理成 7,537 道英德双语题（开放问答 + 多选），不只看最终答案对不对，还用专家校准过的集成 LLM 评委去评判模型的多步法律推理过程，揭示当前 SOTA 模型在结构化法律推理上仍大面积翻车。

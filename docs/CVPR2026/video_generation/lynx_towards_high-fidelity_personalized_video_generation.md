@@ -13,13 +13,17 @@ tags:
   - "ArcFace"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lynx: Towards High-Fidelity Personalized Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sang_Lynx_Towards_High-Fidelity_Personalized_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://byteaigc.github.io/Lynx/  
 **领域**: 视频生成 / 个性化生成 / 扩散模型  
-**关键词**: 个性化视频生成, 身份保持, DiT, 适配器(Adapter), ArcFace
+**关键词**: 个性化视频生成, 身份保持, DiT, 适配器(Adapter), ArcFace  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/](https://papernotes.org/CVPR2026/video_generation/lynx_towards_high-fidelity_personalized_video_generation/)  
 
 ## 一句话总结
 Lynx 在开源视频基座 Wan2.1-14B（DiT）上挂两个轻量适配器——把 ArcFace 人脸向量压成 16 个身份 token 注入的 ID-adapter，和走冻结参考分支抽稠密 VAE 特征逐层注入的 Ref-adapter——只需单张人脸图就能生成身份高度相似、动作自然的个性化视频，在 40 主体 × 20 prompt 的 800 例基准上人脸相似度全面领先。

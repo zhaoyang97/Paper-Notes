@@ -13,13 +13,17 @@ tags:
   - "Lean"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving
 
 **会议**: ACL 2025  
 **arXiv**: [2503.09730](https://arxiv.org/abs/2503.09730)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 自动定理证明, 验证器反馈, GRPO, DPO, Lean
+**关键词**: 自动定理证明, 验证器反馈, GRPO, DPO, Lean  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/](https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/)  
 
 ## 一句话总结
 提出 LeanListener，在自动定理证明(ATP)中引入 verifier-in-the-loop 设计，利用 Lean 验证器在每步提供中间反馈（子目标数变化）而非仅轨迹级奖励，通过在线 GRPO 训练使 ReProver 的 tactic 有效率和证明率均获提升，证明速度快 20%。

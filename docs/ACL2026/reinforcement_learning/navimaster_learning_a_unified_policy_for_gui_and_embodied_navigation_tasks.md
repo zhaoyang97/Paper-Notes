@@ -13,13 +13,17 @@ tags:
   - "密集奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaviMaster: Learning a Unified Policy for GUI and Embodied Navigation Tasks
 
 **会议**: ACL2026  
 **arXiv**: [2508.02046](https://arxiv.org/abs/2508.02046)  
 **代码**: https://iron-boyy.github.io/navimaster-page/  
 **领域**: 强化学习 / 多模态智能体 / GUI导航 / 具身导航  
-**关键词**: 统一导航策略、GUI智能体、具身导航、GRPO、密集奖励
+**关键词**: 统一导航策略、GUI智能体、具身导航、GRPO、密集奖励  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/](https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/)  
 
 ## 一句话总结
 NaviMaster 把 GUI 操作和具身导航都改写成“视觉目标定位 + 动作执行”的统一 MDP，并用混合轨迹上的 GRPO 与距离感知密集奖励训练一个 Qwen2.5-VL-7B 策略，在 OOD GUI、空间可供性预测和 ObjectNav 上都超过单域训练与主流基线。

@@ -13,13 +13,17 @@ tags:
   - "不确定性引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Think and When to Look: Uncertainty-Guided Lookback
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.15613](https://arxiv.org/abs/2511.15613)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视觉推理, 链式思维, 大视觉语言模型, 自适应解码, 不确定性引导
+**关键词**: 视觉推理, 链式思维, 大视觉语言模型, 自适应解码, 不确定性引导  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/](https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/)  
 
 ## 一句话总结
 本文首次系统分析了 LVLM 中 test-time thinking 对视觉推理的影响，发现"多想不如多看"——长推理链常忽略图像导致"long-wrong"轨迹，并据此提出不确定性引导的 lookback 解码策略，通过在推理链漂移时注入视觉回看提示，在不修改模型的前提下将 MMMU 等 6 个基准提升 2-6 个点。

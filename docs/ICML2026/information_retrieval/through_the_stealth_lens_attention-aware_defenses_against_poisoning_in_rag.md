@@ -13,13 +13,17 @@ tags:
   - "自适应攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG
 
 **会议**: ICML 2026  
 **arXiv**: [2506.04390](https://arxiv.org/abs/2506.04390)  
 **代码**: https://github.com/sarthak-choudhary/Stealthy_Attacks_Against_RAG (有)  
 **领域**: 信息检索 / RAG 安全 / 检索投毒防御  
-**关键词**: RAG投毒, 注意力分析, 隐蔽性博弈, 投毒检测, 自适应攻击
+**关键词**: RAG投毒, 注意力分析, 隐蔽性博弈, 投毒检测, 自适应攻击  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/](https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/)  
 
 ## 一句话总结
 本文指出现有 RAG 投毒攻击虽然能用少量恶意段落操纵 LLM 输出，但**并非真正隐蔽**——成功的低预算攻击必然会让模型把注意力过度集中在恶意段落上，因此作者用每段落归一化注意力分数 NPAS 和基于其方差的 AV Filter 把异常段落筛掉，在 4 数据集 × 5 LLM × 5 攻击的设定下把 RACC 比 Certified Robust RAG 最高拉高 20%。

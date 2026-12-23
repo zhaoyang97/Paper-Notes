@@ -13,13 +13,17 @@ tags:
   - "ACAV100M"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MECAT: A Multi-Experts Constructed Benchmark for Fine-Grained Audio Understanding Tasks
 
 **会议**: ICML 2026  
 **arXiv**: [2507.23511](https://arxiv.org/abs/2507.23511)  
 **代码**: https://github.com/xiaomi-research/mecat  
 **领域**: 音频-语言理解 / 评测基准  
-**关键词**: 细粒度音频理解, 多专家流水线, 开放式 QA, 区分性评估指标 DATE, ACAV100M
+**关键词**: 细粒度音频理解, 多专家流水线, 开放式 QA, 区分性评估指标 DATE, ACAV100M  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/](https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/)  
 
 ## 一句话总结
 MECAT 用「多专家模型 + CoT 大模型推理」构造了 20k 条多视角细粒度音频字幕与 10 万条开放式 QA，并提出 DATE 指标（语义相似度 × 跨样本可区分度的调和平均），首次能稳定区分泛泛而谈与细节准确的音频模型输出。

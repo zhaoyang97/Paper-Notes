@@ -15,6 +15,9 @@ tags:
   - "Dataset Construction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nano3D: A Training-Free Approach for Efficient 3D Editing Without Masks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
 **关键词**: 3D Editing, Training-Free, TRELLIS, FlowEdit, Rectified Flow, Voxel Merge, Dataset Construction  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/](https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/)  
 
 ## 一句话总结
 把 2D 的免训练编辑方法 FlowEdit 搬进 TRELLIS 的几何-外观两阶段生成里，再用一套基于连通域分析的 Voxel/Slat-Merge 把"该改的区域"贴回原物体，从而无需 mask、无需训练、无需多视图重建就能对 3D 物体做局部一致的增删改，并据此造出首个 10 万规模的 3D 编辑数据集。

@@ -13,13 +13,17 @@ tags:
   - "importance sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MFPO: 用 Few-step MeanFlow Policy 把 MaxEnt RL 跑到接近 Gaussian policy 的速度
 
 **会议**: ICML 2026  
 **arXiv**: [2604.14698](https://arxiv.org/abs/2604.14698)  
 **代码**: https://github.com/dongxiaoyi-xyz/MFPO  
 **领域**: 强化学习 / 扩散策略 / 流匹配  
-**关键词**: MeanFlow, MaxEnt RL, soft policy iteration, 平均散度网络, importance sampling
+**关键词**: MeanFlow, MaxEnt RL, soft policy iteration, 平均散度网络, importance sampling  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/](https://papernotes.org/ICML2026/reinforcement_learning/mean_flow_policy_optimization/)  
 
 ## 一句话总结
 MFPO 用 MeanFlow models（学 average velocity 而非 instantaneous velocity）当 RL policy 把扩散策略采样步数从 20+ 降到 2 步，用 average divergence network 解决 action likelihood 计算、用 ESS-weighted SNIS 组合 Gaussian + policy proposal 解决 soft policy improvement，在 MuJoCo/DMC/HumanoidBench 上性能 ≥ diffusion baseline 且训练时间降 ~50%。

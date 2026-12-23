@@ -7,6 +7,9 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small but Mighty: Dynamic Wavelet Expert-Guided Fine-Tuning of Large-Scale Models for Optical Remote Sensing Object Segmentation
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/CSYSI/WEFT](https://github.com/CSYSI/WEFT)
 - **领域**: 医学图像
 - **关键词**: 遥感目标分割, 小波专家, 大模型微调, 参数高效, 稀疏注意力, 边界感知
+- **网页版**: [https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/](https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/)
 
 ## 一句话总结
 

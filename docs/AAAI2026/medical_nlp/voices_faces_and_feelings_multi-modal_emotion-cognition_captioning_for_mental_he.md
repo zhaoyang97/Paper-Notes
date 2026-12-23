@@ -13,13 +13,17 @@ tags:
   - "抑郁检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.01816](https://arxiv.org/abs/2603.01816)  
 **代码**: [github](https://github.com/zhouzyhfut/ECMC)  
 **领域**: 医学NLP  
-**关键词**: 情感认知描述, 多模态, 心理健康, 大语言模型, 抑郁检测
+**关键词**: 情感认知描述, 多模态, 心理健康, 大语言模型, 抑郁检测  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/](https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/)  
 
 ## 一句话总结
 提出情感-认知协同多模态描述（ECMC）任务和框架，通过双流BridgeNet从视频、音频、文本中提取情感和认知特征，利用LLaMA生成自然语言描述，为心理健康评估提供可解释的情感-认知画像，显著提升辅助诊断的准确性和可解释性。

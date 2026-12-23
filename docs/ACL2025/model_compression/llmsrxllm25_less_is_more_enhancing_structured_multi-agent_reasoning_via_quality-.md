@@ -13,13 +13,17 @@ tags:
   - "质量引导过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMSR@XLLM25: Less is More: Enhancing Structured Multi-Agent Reasoning via Quality-Guided Distillation
 
 **会议**: ACL 2025 (XLLM Workshop)  
 **arXiv**: [2504.16408](https://arxiv.org/abs/2504.16408)  
 **代码**: [GitHub](https://github.com/JhCircle/Less-is-More)  
 **领域**: 模型压缩 / LLM推理  
-**关键词**: 结构化推理, 多智能体框架, 知识蒸馏, 低资源学习, 质量引导过滤
+**关键词**: 结构化推理, 多智能体框架, 知识蒸馏, 低资源学习, 质量引导过滤  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/](https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/)  
 
 ## 一句话总结
 

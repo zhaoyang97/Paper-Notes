@@ -13,13 +13,17 @@ tags:
   - "无穷维 Grassmann 流形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exemplar-Free Continual Learning for State Space Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2505.18604](https://arxiv.org/abs/2505.18604)  
 **代码**: 待确认  
 **领域**: 持续学习 / 状态空间模型 (Mamba/SSM) / Vision Mamba  
-**关键词**: 持续学习, 灾难性遗忘, 状态空间模型, 扩展可观测子空间, 无穷维 Grassmann 流形
+**关键词**: 持续学习, 灾难性遗忘, 状态空间模型, 扩展可观测子空间, 无穷维 Grassmann 流形  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/)  
 
 ## 一句话总结
 本文提出 Inf-SSM——一种几何感知、无需存旧样本的正则化方法，把 SSM（如 Vim/Mamba）的"无穷时域行为"编码成扩展可观测子空间上的一个点，通过约束新旧任务子空间在无穷维 Grassmann 流形上的距离来抑制灾难性遗忘，并把原本 $\mathcal{O}(n^3)$ 的求解代价降到 $\mathcal{O}(n^2)$，即插即用地把现有持续学习方法平均 AA 提升 8.31%、遗忘 FM 降低 9.36%。

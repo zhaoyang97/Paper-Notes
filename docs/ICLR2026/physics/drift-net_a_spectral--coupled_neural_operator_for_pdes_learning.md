@@ -13,13 +13,17 @@ tags:
   - "Navier-Stokes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT-Net: A Spectral--Coupled Neural Operator for PDEs Learning
 
 **会议**: ICLR2026  
 **arXiv**: [2509.24868](https://arxiv.org/abs/2509.24868)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: neural operator, PDE, spectral coupling, dual-branch, Navier-Stokes
+**关键词**: neural operator, PDE, spectral coupling, dual-branch, Navier-Stokes  
+**网页版**: [https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/](https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/)  
 
 ## 一句话总结
 提出 DRIFT-Net 双分支神经算子，通过受控低频混合（谱分支）和局部细节保真（图像分支）的带宽融合（radial gating），解决窗口注意力中全局谱耦合不足导致的自回归漂移问题，在 Navier-Stokes 基准上误差降低 7%-54%。

@@ -13,11 +13,15 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge
 
 **会议**: ACL 2025  
 **领域**: 多模态VLM / 地理问答  
-**关键词**: 地理视觉问答, 自适应推理, 常识知识, 多模态融合, 空间推理
+**关键词**: 地理视觉问答, 自适应推理, 常识知识, 多模态融合, 空间推理  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/](https://papernotes.org/ACL2025/vlm_reasoning/answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/)  
 
 ## 一句话总结
 本文提出一种面向复杂地理问题的自适应推理框架，结合视觉上下文（如地图、卫星图像）和外部常识知识库进行多步推理，根据问题复杂度动态选择推理路径，在地理VQA任务上显著超越直接端到端回答的方法。

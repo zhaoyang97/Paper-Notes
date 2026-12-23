@@ -13,13 +13,17 @@ tags:
   - "时空显著性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TP-Spikformer: Token Pruned Spiking Transformer
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L5llQD0nMf](https://openreview.net/forum?id=L5llQD0nMf)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 脉冲神经网络, 脉冲 Transformer, Token 剪枝, 免训练, 时空显著性
+**关键词**: 脉冲神经网络, 脉冲 Transformer, Token 剪枝, 免训练, 时空显著性  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/](https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/)  
 
 ## 一句话总结
 针对脉冲 Transformer 部署开销大的问题，本文提出一种**免训练、不改结构**的 token 剪枝方法 TP-Spikformer：先用受神经科学启发的「时空信息保留准则」(IRToP) 给每个 token 打分，再用「块级早停架构」(IR-Arc) 让不重要的 token 跳过后续计算而非直接删除，在 ImageNet 等多个架构与任务上以零微调换来最高约 48% 的算力下降而精度仅掉 0.5–1.5%。

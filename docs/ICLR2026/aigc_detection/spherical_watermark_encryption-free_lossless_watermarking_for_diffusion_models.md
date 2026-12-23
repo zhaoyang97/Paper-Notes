@@ -13,13 +13,17 @@ tags:
   - "免加密"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spherical Watermark: Encryption-Free, Lossless Watermarking for Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2eAGrunxVz](https://openreview.net/forum?id=2eAGrunxVz)  
 **代码**: 无  
 **领域**: AIGC检测 / 扩散模型水印 / 内容溯源  
-**关键词**: 无损水印, 扩散模型, 球面映射, 内容溯源, 免加密
+**关键词**: 无损水印, 扩散模型, 球面映射, 内容溯源, 免加密  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/](https://papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Spherical Watermark：一种免加密、无损的扩散模型水印框架，把二进制水印先经矩阵混合成高熵码、再通过"投影到单位球面 → 正交旋转 → 卡方半径缩放"精确还原成标准高斯噪声，作为扩散初始噪声注入图像；既不改模型权重、不存逐图密钥，又在保真度、溯源精度、计算效率和抗攻击鲁棒性上同时超过有损与无损基线。

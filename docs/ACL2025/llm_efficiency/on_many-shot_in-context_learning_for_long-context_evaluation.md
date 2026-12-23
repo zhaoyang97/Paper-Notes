@@ -13,13 +13,17 @@ tags:
   - "All-Sample Learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Many-Shot In-Context Learning for Long-Context Evaluation
 
 **会议**: ACL 2025  
 **arXiv**: [2411.07130](https://arxiv.org/abs/2411.07130)  
 **代码**: [https://github.com/launchnlp/ManyICLBench](https://github.com/launchnlp/ManyICLBench)  
 **领域**: LLM Efficiency / 长上下文评估  
-**关键词**: Many-shot ICL, Long-context Evaluation, ManyICLBench, Similar-Sample Learning, All-Sample Learning
+**关键词**: Many-shot ICL, Long-context Evaluation, ManyICLBench, Similar-Sample Learning, All-Sample Learning  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/](https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/)  
 
 ## 一句话总结
 深入研究 many-shot ICL 用于长上下文语言模型评估，提出 Sample Learning Ratio 指标区分 SSL 和 ASL 任务，构建 ManyICLBench 基准全面评测 12 个 LCLM。

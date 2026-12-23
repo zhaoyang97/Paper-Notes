@@ -13,13 +13,17 @@ tags:
   - "实时4K"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_FastGaMer_Efficient_GainMap_Learning_for_Practical_Inverse_Tone_Mapping_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 逆色调映射 / HDR 重建  
-**关键词**: 逆色调映射, 彩色增益图, 双边网格, 可学习3D LUT, 实时4K
+**关键词**: 逆色调映射, 彩色增益图, 双边网格, 可学习3D LUT, 实时4K  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/](https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/)  
 
 ## 一句话总结
 FastGaMer 把逆色调映射（SDR→HDR/WCG）重新表述为「预测一张三通道彩色增益图（Color Gain Map）」，并按照本地色调映射的退化结构把全局压缩与局部自适应分开求逆——用动态双边网格反演局部畸变、用可学习 3D LUT 做全局重映射、用轻量神经调制器保证全局一致，所有高分辨率算子都是「无网络」操作，因此能在 V100 上 6.2 ms 处理一张 4K 图，PQ-PSNR 比此前最好的轻量方法高 1.4 dB，runtime 降 70%。

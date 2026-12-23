@@ -13,6 +13,9 @@ tags:
   - "通用检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magic-MM-Embedding: Towards Visual-Token-Efficient Universal Multimodal Embedding with MLLMs
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/xxx](https://github.com/xxx) (无)  
 **领域**: 多模态VLM  
 **关键词**: 多模态嵌入、视觉Token压缩、渐进式训练、MLLM-as-a-Judge、通用检索  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/](https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/)  
 
 ## 一句话总结
 Magic-MM-Embedding 在 InternVL3 基础上引入无参数视觉 token 压缩（降至 25%）并搭配三阶段渐进式训练（生成恢复→对比预训练→MLLM裁判精调），不仅克服了压缩带来的性能损失，还在 MMEB / VisDoc / 跨模态检索上全面超越先前 SOTA 同时大幅降低推理延迟。

@@ -13,13 +13,17 @@ tags:
   - "多领域基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.13104](https://arxiv.org/abs/2606.13104)  
 **代码**: https://github.com/floating-reeds/AuthorityBench  
 **领域**: LLM评测 / 幻觉 / 引用偏见  
-**关键词**: 引用权威、认知易感性、幻觉评测、2×2 因子设计、多领域基准
+**关键词**: 引用权威、认知易感性、幻觉评测、2×2 因子设计、多领域基准  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/](https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/)  
 
 ## 一句话总结
 本文提出 AuthorityBench——一个 22 万条提示的多领域基准，用**完全平衡的 2×2 因子设计**（独立操纵"论断真假 × 引用真假"）来隔离"引用这个权威信号本身"对 LLM 认知行为的影响，发现**只要带上引用（无论真伪）都会抬高幻觉率**，而其中"真论断 + 伪造引用"是所有被测模型里幻觉最严重的条件（最高把通识领域幻觉拉到 35–77%），且模型越大并不越鲁棒。

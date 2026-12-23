@@ -13,6 +13,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FitCF: A Framework for Automatic Feature Importance-guided Counterfactual Example Generation
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Qianli Wang, Nils Feldhus, Simon Ostermann, Luis Felipe Villa-Arenas, Sebastian Möller, Vera Schmitt
 **机构**: TU Berlin, DFKI, Deutsche Telekom, Saarland Informatics Campus
 **领域**: 因果推理 / 可解释AI  
-**关键词**: 反事实生成, 特征归因, few-shot提示, 标签翻转验证, 可解释性
+**关键词**: 反事实生成, 特征归因, few-shot提示, 标签翻转验证, 可解释性  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/](https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/)  
 
 ## 一句话总结
 

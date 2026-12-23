@@ -13,13 +13,17 @@ tags:
   - "单视图可回答性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoSR: Open-Vocabulary Spatial Reasoning on Monocular Images
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.19119](https://arxiv.org/abs/2511.19119)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 单目空间推理、开放世界、VLM基准、空间VQA、单视图可回答性
+**关键词**: 单目空间推理、开放世界、VLM基准、空间VQA、单视图可回答性  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/](https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/)  
 
 ## 一句话总结
 MonoSR 构建了首个大规模开放世界单目空间推理数据集（100万+ QA对，覆盖室内/室外/物体中心三大场景共98个语义类别），通过四阶段可观察性过滤机制保证每对QA均可从单张RGB图像回答，并系统性评测了7个开源/闭源VLM以及多种辅助信息对空间推理能力的影响。

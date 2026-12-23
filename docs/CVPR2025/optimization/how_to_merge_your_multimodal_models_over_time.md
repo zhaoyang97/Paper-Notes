@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Merge Your Multimodal Models Over Time?
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06712](https://arxiv.org/abs/2412.06712)  
 **代码**: [https://github.com/explainableml/time](https://github.com/explainableml/time)  
 **领域**: 多模态VLM  
-**关键词**: 模型融合, 时序模型融合, 多模态学习, 持续学习, 基础模型
+**关键词**: 模型融合, 时序模型融合, 多模态学习, 持续学习, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/](https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/)  
 
 ## 一句话总结
 本文提出 TIME（Temporal Integration of Model Expertise）框架，系统研究了多模态专家模型随时间渐进融合的问题，通过初始化策略、部署策略和融合技术三个轴定义搜索空间，在 FoMo-in-Flux 基准上揭示了时序模型融合的关键设计原则。

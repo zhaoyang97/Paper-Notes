@@ -13,6 +13,9 @@ tags:
   - "Hilbert 空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Mean Flow in Hilbert Space
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 函数空间生成、Mean Flow、一步生成、Flow Matching、Hilbert 空间  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/](https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/)  
 
 ## 一句话总结
 把"一步生成"的 Mean Flow 从有限维欧氏空间搬到无限维 Hilbert（函数）空间，用两参数流的 Fréchet 导数重建了平均速度场的训练目标，并提出更稳定的 x1-prediction 变体，使时间序列、图像、PDE、3D 形状等各种函数型数据都能用单步采样高质量生成。

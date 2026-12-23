@@ -14,6 +14,9 @@ tags:
   - "MotionVid-QA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionSight: Boosting Fine-Grained Motion Understanding in Multimodal LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://nju-pcalab.github.io/projects/MotionSight](https://nju-pcalab.github.io/projects/MotionSight)  
 **领域**: 多模态视频理解 / MLLM 视觉提示  
 **关键词**: 细粒度运动理解, 视觉提示, 视觉聚光灯, 运动模糊, 物体/相机运动解耦, MotionVid-QA  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/](https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/)  
 
 ## 一句话总结
 MotionSight 提出一种**无需训练的视频视觉提示方法**，用"视觉聚光灯"放大物体运动、用"合成运动模糊"放大相机运动，把这两类信号解耦后喂给现成 MLLM，从而显著提升细粒度运动理解；并据此蒸馏出首个大规模细粒度运动数据集 MotionVid-QA（40K 视频 / 87K QA）训练出 MotionChat。

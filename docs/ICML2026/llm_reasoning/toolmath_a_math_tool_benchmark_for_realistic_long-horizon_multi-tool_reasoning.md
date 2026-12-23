@@ -13,13 +13,17 @@ tags:
   - "Plan+ReAct"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolMATH: A Math Tool Benchmark for Realistic Long-Horizon Multi-Tool Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.21265](https://arxiv.org/abs/2602.21265)  
 **代码**: 无  
 **领域**: LLM Agent / 工具使用基准  
-**关键词**: 工具调用评测, 长程多工具推理, 干扰工具, 工具缺失场景, Plan+ReAct
+**关键词**: 工具调用评测, 长程多工具推理, 干扰工具, 工具缺失场景, Plan+ReAct  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/)  
 
 ## 一句话总结
 作者把 MATH 数据集的人工标注解题步骤逐步翻译成"带描述与类型签名的可复用 Python 工具"，构造出含 8K 题 + 12K 工具的 ToolMATH 基准；它同时覆盖长程多工具组合（hop 1-8+）、可控的干扰工具相似度（5 级 × 4 种密度）、以及"金标工具被全部移除"的工具缺失场景，验证显示模型失败的主导因素不是工具选择而是推理本身——thought error 占 90%+，而干扰工具会把早期的小偏差放大成不可逆的执行漂移。

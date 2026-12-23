@@ -13,13 +13,17 @@ tags:
   - "自我提升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Energy-Driven Reinforcement Learning with Adaptive Advantage Shaping for Unsupervised Reasoning in LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2605.04065](https://arxiv.org/abs/2605.04065)  
 **代码**: 暂未公开  
 **领域**: 强化学习 / 无监督 RL / LLM 推理 / GRPO  
-**关键词**: Free Energy Principle, Unsupervised RL, Advantage Shaping, GRPO, 自我提升
+**关键词**: Free Energy Principle, Unsupervised RL, Advantage Shaping, GRPO, 自我提升  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/](https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/)  
 
 ## 一句话总结
 FREIA 把自由能原理 (FEP) 引入无标签 RL 微调，用「共识 + 探索」自适应奖励 (FER) 和基于奖励分布偏度的自适应优势整形 (AAS) 同时解决传统多数投票 / 自信度 reward 的过早收敛和 advantage 估计在训练阶段错配两个问题，在 3 个推理任务、9 个数据集上达到与 supervised GRPO 持平甚至更好的水平。

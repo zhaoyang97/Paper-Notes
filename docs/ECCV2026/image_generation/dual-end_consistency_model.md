@@ -13,13 +13,17 @@ tags:
   - "PF-ODE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-End Consistency Model
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.10764](https://arxiv.org/abs/2602.10764)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 一致性模型, 扩散蒸馏, 少步生成, 流匹配, PF-ODE
+**关键词**: 一致性模型, 扩散蒸馏, 少步生成, 流匹配, PF-ODE  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/](https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/)  
 
 ## 一句话总结
 DE-CM 通过从 PF-ODE 整条轨迹中挑选三条关键子轨迹（一致性轨迹 + 瞬时速度轨迹 + 噪声到噪声轨迹）作为优化目标，用流匹配做边界正则化稳定训练，用 N2N 映射缓解误差累积，在 ImageNet 256 上以一步生成达到 FID 1.70 的 SOTA 水平。

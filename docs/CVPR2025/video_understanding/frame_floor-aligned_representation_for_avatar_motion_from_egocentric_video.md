@@ -13,13 +13,17 @@ tags:
   - "地面对齐表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRAME: Floor-aligned Representation for Avatar Motion from Egocentric Video
 
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2503.23094](https://arxiv.org/abs/2503.23094)  
 **代码**: [https://github.com/abcamiletto/frame](https://github.com/abcamiletto/frame)  
 **领域**: 视频理解 / 人体运动捕捉  
-**关键词**: 自我中心动作捕捉, 全身姿态估计, VR/AR, 多模态融合, 地面对齐表示
+**关键词**: 自我中心动作捕捉, 全身姿态估计, VR/AR, 多模态融合, 地面对齐表示  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/](https://papernotes.org/CVPR2025/video_understanding/frame_floor-aligned_representation_for_avatar_motion_from_egocentric_video/)  
 
 ## 一句话总结
 FRAME 提出了一种基于地面对齐坐标系的自我中心动作捕捉方法，通过建立轻量级 VR 数据采集系统收集大规模真实世界数据集，并设计了一个几何感知的多模态融合架构将设备 6D 位姿与相机图像有效结合，在 300 FPS 下实现了 state-of-the-art 的全身姿态预测。

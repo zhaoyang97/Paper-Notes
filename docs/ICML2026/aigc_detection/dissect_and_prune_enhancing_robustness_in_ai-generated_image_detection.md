@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissect and Prune: Enhancing Robustness in AI-Generated Image Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2606.10309](https://arxiv.org/abs/2606.10309)  
 **代码**: https://github.com/dahyedahye/dear  
 **领域**: AIGC检测 / 模型可解释性  
-**关键词**: AI生成图像检测, 预测不对称, 网络解剖, 特征剪枝, 鲁棒性
+**关键词**: AI生成图像检测, 预测不对称, 网络解剖, 特征剪枝, 鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/](https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/)  
 
 ## 一句话总结
 针对现有 AI 生成图像（AIGI）检测器"看起来准、其实只会把图判成真"的预测不对称问题，本文提出 DEAR：用 inpainting 图像当探针、按通道激活与生成区域的对齐度（RAD）做"解剖"，再把两端极值通道双侧剪掉、只重训线性分类头，让检测器丢掉脆弱的捷径特征，在未见生成器与后处理下显著更鲁棒。

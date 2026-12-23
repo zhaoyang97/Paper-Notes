@@ -13,13 +13,17 @@ tags:
   - "表征引导 (Steering)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Low-Rank Structure of VLA Reinforcement Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.34599](https://arxiv.org/abs/2609.34599)  
 **OpenReview**: [https://openreview.net/forum?id=xmJrldZD2r](https://openreview.net/forum?id=xmJrldZD2r)  
 **领域**: 机器人  
-**关键词**: 视觉-语言-动作模型 (VLA), 强化学习后训练, 低秩参数更新, 时间步模块 (Timestep Modules), 表征引导 (Steering)
+**关键词**: 视觉-语言-动作模型 (VLA), 强化学习后训练, 低秩参数更新, 时间步模块 (Timestep Modules), 表征引导 (Steering)  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/](https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/)  
 
 ## 一句话总结
 本文首次从参数空间揭示了流匹配 VLA 模型（如 $\pi_{0.5}$、GR00T N1.5/N1.6）在强化学习后训练中的低秩结构：由于在线 RL 仅在离散去噪时间步上更新，参数变化高度集中在动作专家的「时间步模块（Timestep Modules）」且呈极低秩（$r_{95}\approx 6\text{--}30$），其中平移向量（shift vector）主导了新方向的学习，可用于高达 99.6% ROC-AUC 的任务成败探测，并在测试时免训练引导 RL 策略再提升 2.0%–4.0%。

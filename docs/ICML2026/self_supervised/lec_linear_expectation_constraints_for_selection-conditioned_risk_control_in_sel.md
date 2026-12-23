@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEC: Linear Expectation Constraints for Selection-Conditioned Risk Control in Selective Prediction and Routing Systems
 
 **会议**: ICML 2026  
 **arXiv**: [2512.01556](https://arxiv.org/abs/2512.01556)  
 **代码**: 论文 Figure 1 caption 标注 "Code is available here"（开源链接未在正文给出）  
 **领域**: AI 安全 / 选择性预测 / 不确定性量化  
-**关键词**: 选择性预测, 风险控制, 共形预测, 模型路由, 不确定性量化
+**关键词**: 选择性预测, 风险控制, 共形预测, 模型路由, 不确定性量化  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/](https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/)  
 
 ## 一句话总结
 针对大模型 selective prediction 中"UCB 风险界过于保守、能用阈值很少"这个老问题，作者把"接受后错误率 ≤ α"重写成一条关于选择/错误两个 0-1 指示函数的**线性期望约束**，由此推出一个只依赖校准集的有限样本充分条件（Eq. 5），既保持有限样本严格保证又显著比 UCB 紧，同时把同一套框架自然推广到两模型路由系统并联合标定两个阈值，在 CommonsenseQA / TriviaQA / ScienceQA / MM-Vet v2 上 power 普涨、TriviaQA 上比 Clopper-Pearson UCB 多接受 9.5% 样本。

@@ -13,13 +13,17 @@ tags:
   - "音视频同步"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMControl: Unified Multi-Modal Control for Joint Audio-Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.19679](https://arxiv.org/abs/2604.19679)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 联合音视频生成, 多模态控制, 扩散Transformer, 可控生成, 音视频同步
+**关键词**: 联合音视频生成, 多模态控制, 扩散Transformer, 可控生成, 音视频同步  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/](https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/)  
 
 ## 一句话总结
 MMControl 提出首个面向联合音视频生成的多模态统一控制框架，通过 MMCU 将参考图像、参考音频、深度图和姿态序列等异构控制信号统一编码，经双流旁路架构非侵入式注入冻结的 Joint DiT 骨干，并在推理时以模态专属引导缩放因子独立调节视觉与声学控制强度，在身份一致性、音色保真度和结构对齐上全面超越现有单模态控制方法。

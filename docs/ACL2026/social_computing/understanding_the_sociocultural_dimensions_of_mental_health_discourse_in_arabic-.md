@@ -13,13 +13,17 @@ tags:
   - "LLM 标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Sociocultural Dimensions of Mental Health Discourse in Arabic-Language X Communities
 
 **会议**: ACL2026  
 **arXiv**: [2606.08307](https://arxiv.org/abs/2606.08307)  
 **代码**: https://github.com/amalqahtani/arabic-x-mental-health-discourse  
 **领域**: 社会计算 / 计算社会科学 / 阿拉伯语 NLP  
-**关键词**: 阿拉伯语心理健康、自披露识别、文化关键词、加权对数几率、LLM 标注
+**关键词**: 阿拉伯语心理健康、自披露识别、文化关键词、加权对数几率、LLM 标注  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/](https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/)  
 
 ## 一句话总结
 本文用 GPT-4.1 自披露识别管线，从三个阿拉伯语 X（原 Twitter）心理健康社区筛出 8,147 条"亲历者"推文，再用加权对数几率、NMF 主题建模和六域文化关键词框架，刻画出边缘型人格障碍（BPD）、双相障碍、ADHD 三类社区在宗教、医学、关系、身份等维度上的话语差异，并明确把所有结论定位为"生成假设"而非"确认结论"。

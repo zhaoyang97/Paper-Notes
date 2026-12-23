@@ -13,6 +13,9 @@ tags:
   - "多尺度潜空间网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Latent Arbitrary Lagrangian-Eulerian Grids for Fluid-Solid Interaction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/therontau0054/Fisale](https://github.com/therontau0054/Fisale)  
 **领域**: 科学计算 / 物理仿真 (AI for Science · 流固耦合)  
 **关键词**: 流固耦合(FSI), Arbitrary Lagrangian-Eulerian, 分区耦合, 神经算子, 多尺度潜空间网格  
+**网页版**: [https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/](https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/)  
 
 ## 一句话总结
 Fisale 把经典数值方法里的 ALE（任意拉格朗日-欧拉）网格和分区耦合算法搬进神经网络，用多尺度"潜空间 ALE 网格"为流体、固体、耦合界面提供统一的几何感知表示，再用分区耦合模块把双向流固耦合拆成"更新固体→更新网格→更新流体→对齐界面"四个子步逐级迭代，在 2D/3D 三个真实场景上做到双向 FSI 的 SOTA。

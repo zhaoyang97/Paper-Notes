@@ -13,13 +13,17 @@ tags:
   - "mixture of experts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.12409](https://arxiv.org/abs/2508.12409)  
 **代码**: [S5](https://github.com/lianglyu/S5)  
 **领域**: 遥感图像分割  
-**关键词**: semi-supervised learning, remote sensing, foundation model, semantic segmentation, mixture of experts
+**关键词**: semi-supervised learning, remote sensing, foundation model, semantic segmentation, mixture of experts  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/](https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/)  
 
 ## 一句话总结
 

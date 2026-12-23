@@ -12,13 +12,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded Geospatial Chain-of-Thought for Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lJ7zecny2e](https://openreview.net/forum?id=lJ7zecny2e)  
 **代码**: 暂未发布（作者称将在论文发表后释放 Geo-CoT380k 数据集与 RSThinker 模型）  
 **领域**: 遥感 / 多模态VLM / LLM推理  
-**关键词**: 遥感、地理空间思维链、感知接地、视觉语言模型、GRPO
+**关键词**: 遥感、地理空间思维链、感知接地、视觉语言模型、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/](https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/)  
 
 ## 一句话总结
 本文提出"感知接地的地理空间思维链"（Geo-CoT），让遥感 VLM 把分析过程拆成"规划→接地取证→综合"三步、每一步都用边界框把论断锚定到具体像素区域；通过构建 38 万条结构化推理数据集 Geo-CoT380k + 两阶段对齐（SFT 灌输认知结构、GRPO 精炼忠实度），训出的 RSThinker 在视觉定位、计数、检测、描述、VQA 等十余个遥感任务上大幅领先现有 SOTA。

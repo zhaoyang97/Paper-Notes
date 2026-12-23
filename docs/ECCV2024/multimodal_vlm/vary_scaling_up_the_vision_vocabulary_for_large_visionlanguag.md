@@ -13,6 +13,9 @@ tags:
   - "fine-grained perception"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Ucas-HaoranWei/Vary](https://github.com/Ucas-HaoranWei/Vary)  
 **领域**: 多模态/VLM  
 **关键词**: vision vocabulary, LVLM, document OCR, chart understanding, fine-grained perception  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)  
 
 ## 一句话总结
 提出 Vary 方法，通过生成并融合新的视觉词汇表（vision vocabulary）来扩展 LVLM 的视觉感知能力，使模型在保持原有通用能力的同时，获得文档级 OCR、图表理解等细粒度视觉感知新能力。

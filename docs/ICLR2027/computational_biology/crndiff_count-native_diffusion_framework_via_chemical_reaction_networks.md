@@ -13,6 +13,9 @@ tags:
   - "稀有细胞群生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRNDiff: Count-Native Diffusion Framework via Chemical Reaction Networks
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MIu0NmpXXq](https://openreview.net/forum?id=MIu0NmpXXq)  
 **代码**: [https://anonymous.4open.science/r/CRNDiff-EDCA/](https://anonymous.4open.science/r/CRNDiff-EDCA/)  
 **领域**: 计算生物  
-**关键词**: 计数原生扩散模型, 化学反应网络, 单细胞 RNA 测序, Feynman-Kac 引导, 稀有细胞群生成
+**关键词**: 计数原生扩散模型, 化学反应网络, 单细胞 RNA 测序, Feynman-Kac 引导, 稀有细胞群生成  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/](https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/)  
 
 ## 一句话总结
 本文提出基于随机化学反应网络（CRN）的计数原生扩散框架 CRNDiff，通过独立生灭过程获得闭式转移核、数据驱动的终止加噪时间与倾斜 Feynman-Kac（FK）推理时引导，在不重训冻结生成器的前提下显著提升了人类心脏单细胞 RNA 测序中稀有细胞群的条件生成保真度与谱系多样性。

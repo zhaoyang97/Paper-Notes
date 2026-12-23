@@ -13,13 +13,17 @@ tags:
   - "自生成推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach
 
 **会议**: ICML 2026  
 **arXiv**: [2511.04393](https://arxiv.org/abs/2511.04393)  
 **代码**: 暂未公开  
 **领域**: LLM Agent / 在线决策 / 后训练  
-**关键词**: 后悔最小化、迭代 SFT、在线决策、多臂赌博机、自生成推理
+**关键词**: 后悔最小化、迭代 SFT、在线决策、多臂赌博机、自生成推理  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/](https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/)  
 
 ## 一句话总结
 作者提出 Iterative RMFT，把 LLM 自己 rollout 出来的决策轨迹按 regret 从低到高排序，挑出最优的 $k$ 条用 SFT 反复微调模型，从而在不依赖任何已知最优算法（如 UCB/FTRL）也不需要人工设计 CoT 模板的前提下，让 LLM 在多臂赌博机、在线学习和非平稳赌博机这三类语言化决策任务上自动涌现出 no-regret 行为和合理的探索-利用平衡。

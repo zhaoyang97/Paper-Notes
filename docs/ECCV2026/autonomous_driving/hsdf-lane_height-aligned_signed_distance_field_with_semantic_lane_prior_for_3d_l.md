@@ -13,13 +13,17 @@ tags:
   - "语义位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSDF-Lane: Height-Aligned Signed Distance Field with Semantic Lane Prior for 3D Lane Detection
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31172](https://arxiv.org/abs/2606.31172)  
 **代码**: [https://github.com/JiyongBoo/HSDF-Lane](https://github.com/JiyongBoo/HSDF-Lane)  
 **领域**: 自动驾驶  
-**关键词**: 3D车道检测, 有符号距离场, 高度估计, 单目视觉, 语义位置编码
+**关键词**: 3D车道检测, 有符号距离场, 高度估计, 单目视觉, 语义位置编码  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/](https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/)  
 
 ## 一句话总结
 HSDF-Lane 用垂直方向对齐的有符号距离场（HSDF）替代传统稀疏斜率锚点来隐式建模道路表面，通过可微渲染同时输出精确高度图和表面对齐特征，并引入车道感知语义位置编码（LSPE）将车道存在先验注入 Transformer 查询，在 OpenLane 基准上取得 3D 车道检测和高度估计双项 SOTA。

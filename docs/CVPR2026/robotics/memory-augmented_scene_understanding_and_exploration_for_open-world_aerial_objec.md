@@ -13,12 +13,16 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Memory-Augmented_Scene_Understanding_and_Exploration_for_Open-World_Aerial_Object-Goal_Navigation_CVPR_2026_paper.html)  
 **领域**: 具身导航 / 机器人 / 视觉语言导航  
-**关键词**: 空中目标导航, UAV, 八叉树记忆, 指令调制查询, 具身智能
+**关键词**: 空中目标导航, UAV, 八叉树记忆, 指令调制查询, 具身智能  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/](https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/)  
 
 ## 一句话总结
 针对无人机在大尺度户外场景中"只给目标物体描述、没有逐步指令"的空中目标导航任务，本文提出 OctMem-Agent：用一个**自适应八叉树记忆**把历史 RGB-D 观测增量聚合成可扩展的分层 3D 表征，再用**指令调制的记忆查询**抽出"定位用"和"探索用"两类紧凑 token 喂给 VLA 决策，在 UAV-ON 基准上成功率比此前最优方法提升 7.5%。

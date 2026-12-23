@@ -13,13 +13,17 @@ tags:
   - "解耦表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Zero-shot Anomaly Detection under Limited Auxiliary Anomaly Priors
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.29428](https://arxiv.org/abs/2606.29428)  
 **代码**: [https://github.com/ZhouF-ECNU/DIVE](https://github.com/ZhouF-ECNU/DIVE) (有)  
 **领域**: 异常检测  
-**关键词**: 零样本异常检测, CLIP, 视觉语言模型, 提示学习, 解耦表征
+**关键词**: 零样本异常检测, CLIP, 视觉语言模型, 提示学习, 解耦表征  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/](https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/)  
 
 ## 一句话总结
 DIVE 首次研究辅助数据中异常先验有限场景下的零样本异常检测问题，通过浅层+深层文本嵌入注入策略让视觉编码器从有限的辅助异常模式中抽象出跨域通用的异常概念，并引入解耦机制消除物体语义对视觉嵌入的干扰；在使用纹理数据集 DTD 作为辅助数据时，DIVE 在 12 个目标数据集上的分类和分割性能最高超越 SOTA 基线 28.5%（AP）和 47.0%（AUPRO），同时将辅助数据多样性不足导致的性能退化幅度压缩约 46.5%-77.3%。

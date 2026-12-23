@@ -13,13 +13,17 @@ tags:
   - "逻辑错误率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAQ: Stabilizer-Aware Quantum Error Correction Decoder
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ySp8faVj6k](https://openreview.net/forum?id=ySp8faVj6k)  
 **代码**: https://github.com/DavidZenati/SAQ-Decoder/tree/main  
 **领域**: 量子纠错 / 物理  
-**关键词**: 量子纠错, 稳定子码, 神经解码器, Transformer, 逻辑错误率
+**关键词**: 量子纠错, 稳定子码, 神经解码器, Transformer, 逻辑错误率  
+**网页版**: [https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/](https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/)  
 
 ## 一句话总结
 SAQ-Decoder 用稳定子结构感知的双流 Transformer 学习 syndrome 到逻辑错误类别和物理纠错操作的映射，再用约束投影的 CPND 后处理保证 syndrome 一致性，在 toric code 上把独立噪声和退相干噪声阈值分别推到 10.99% 和 18.6%，接近最大似然解码上界。

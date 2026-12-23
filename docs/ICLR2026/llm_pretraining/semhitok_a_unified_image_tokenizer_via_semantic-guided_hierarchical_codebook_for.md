@@ -14,12 +14,16 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemHiTok: A Unified Image Tokenizer via Semantic-Guided Hierarchical Codebook
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.06764](https://arxiv.org/abs/2503.06764)  
 **领域**: LLM预训练  
-**关键词**: 图像tokenizer, 层次codebook, 语义引导, 理解+生成统一, SGHC, MLLM
+**关键词**: 图像tokenizer, 层次codebook, 语义引导, 理解+生成统一, SGHC, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/](https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/)  
 
 ## 一句话总结
 提出SemHiTok——通过语义引导层次codebook(SGHC)统一理解和生成的tokenizer：预训练语义codebook上建像素子codebook，结构和训练解耦(分阶段优化)避免联合训练的语义-像素冲突，LLaVA设定下离散tokenizer中理解和重建都SOTA。

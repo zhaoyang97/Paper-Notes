@@ -14,13 +14,17 @@ tags:
   - "视频生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.11049](https://arxiv.org/abs/2508.11049)  
 **代码**: [Project Page](https://colinyu1.github.io/genflowrl)  
 **领域**: 图像生成  
-**关键词**: 强化学习, 物体中心流, 奖励塑形, 机器人操控, 跨具身, 视频生成模型
+**关键词**: 强化学习, 物体中心流, 奖励塑形, 机器人操控, 跨具身, 视频生成模型  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/](https://papernotes.org/ICCV2025/image_generation/genflowrl_shaping_rewards_with_generative_object-centric_flow_in_visual_reinforc/)  
 
 ## 一句话总结
 

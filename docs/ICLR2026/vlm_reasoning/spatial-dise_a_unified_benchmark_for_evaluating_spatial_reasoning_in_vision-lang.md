@@ -13,13 +13,17 @@ tags:
   - "mental transformation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13394](https://arxiv.org/abs/2510.13394)  
 **代码**: [https://github.com/Spatial-DISE](https://github.com/Spatial-DISE)  
 **领域**: 多模态VLM  
-**关键词**: spatial reasoning, VLM benchmark, cognitive taxonomy, DISE framework, mental transformation
+**关键词**: spatial reasoning, VLM benchmark, cognitive taxonomy, DISE framework, mental transformation  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/](https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/)  
 
 ## 一句话总结
 提出基于认知科学 2×2 分类法（内在/外在 × 静态/动态）的统一空间推理基准 Spatial-DISE，包含 559 个评估 VQA 对和 12K+ 训练数据，在 32 个 SOTA VLM 上的评测揭示了模型在动态空间推理（尤其是心理旋转和折叠）上与人类的巨大差距。

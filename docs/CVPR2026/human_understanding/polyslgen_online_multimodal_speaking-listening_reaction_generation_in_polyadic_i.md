@@ -13,13 +13,17 @@ tags:
   - "多模态LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolySLGen: Online Multimodal Speaking-Listening Reaction Generation in Polyadic Interaction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_PolySLGen_Online_Multimodal_Speaking-Listening_Reaction_Generation_in_Polyadic_Interaction_CVPR_2026_paper.html)  
 **代码**: https://github.com/zylinzy/PolySLGen  
 **领域**: 人体理解 / 多模态反应生成  
-**关键词**: 多人交互, 反应生成, 说话-倾听, 轮替建模, 多模态LLM
+**关键词**: 多人交互, 反应生成, 说话-倾听, 轮替建模, 多模态LLM  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/](https://papernotes.org/CVPR2026/human_understanding/polyslgen_online_multimodal_speaking-listening_reaction_generation_in_polyadic_i/)  
 
 ## 一句话总结
 PolySLGen 把多人群体的过去语音和动作喂进一个 LoRA 微调的 LLM，在线生成目标参与者未来的语音、身体动作和"说话状态分数"，靠姿态融合模块与社交线索编码器统一建模多人非语言信号，从而既能说也能听，在动作质量、语音-动作对齐、说话状态预测上都显著超过把双人方法硬扩到多人的基线。

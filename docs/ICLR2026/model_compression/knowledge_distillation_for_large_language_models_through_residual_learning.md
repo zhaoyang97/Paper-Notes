@@ -14,6 +14,9 @@ tags:
   - "LLM 压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Distillation for Large Language Models through Residual Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, 残差学习, 白盒蒸馏, 跨分词器蒸馏, MoE 蒸馏, LLM 压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/)  
 
 ## 一句话总结
 针对白盒蒸馏中"教师本身会出错"的问题，本文提出残差学习：让学生只在教师预测错误的位置去学习自身表征与教师表征之差，从而吸收教师有用知识、规避教师偏差，并配套低维投影、MoE 专家融合与跨分词器注意力，在同/异分词器蒸馏上全面超越现有白盒方法。

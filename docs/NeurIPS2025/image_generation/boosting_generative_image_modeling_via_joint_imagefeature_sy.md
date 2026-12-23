@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Generative Image Modeling via Joint Image-Feature Synthesis
 
 **会议**: NeurIPS 2025 **Spotlight**  
 **arXiv**: [2504.16064](https://arxiv.org/abs/2504.16064)  
 **代码**: [GitHub](https://representationdiffusion.github.io/)  
 **领域**: 图像生成  
-**关键词**: 联合图像-特征生成, diffusion model, DINOv2, Representation Guidance, DiT
+**关键词**: 联合图像-特征生成, diffusion model, DINOv2, Representation Guidance, DiT  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/](https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/)  
 
 ## 一句话总结
 

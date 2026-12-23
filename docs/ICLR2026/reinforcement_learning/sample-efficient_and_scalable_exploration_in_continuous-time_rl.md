@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-efficient and Scalable Exploration in Continuous-Time RL
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://go.klem.nz/combrl](https://go.klem.nz/combrl)
 - **领域**: 强化学习
 - **关键词**: continuous-time RL, model-based RL, optimistic exploration, epistemic uncertainty, Gaussian processes, Bayesian neural networks
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/)
 
 ## 一句话总结
 提出 COMBRL 算法，通过最大化外在奖励与模型认知不确定性的加权和，在连续时间模型基 RL 中实现可扩展且样本高效的探索，并具有次线性后悔理论保证。

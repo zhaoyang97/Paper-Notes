@@ -13,6 +13,9 @@ tags:
   - "功能通路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHAMask: Reliable Task Specification for Large Audio Language Models without Instructions
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/X-LANCE/SALMONN-AHAMask](https://github.com/X-LANCE/SALMONN-AHAMask)  
 **领域**: 语音与音频处理 / 大语言模型可解释性  
 **关键词**: 大音频语言模型, 注意力头掩码, 提示敏感性, 任务指定, 功能通路  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/](https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/)  
 
 ## 一句话总结
 通过对大音频语言模型（LALM）Transformer 骨干中的注意力头进行二值掩码（AHAMask），无需文本指令即可可靠触发特定声学任务功能，同时揭示了 LALM 内部存在"声学功能通路"。

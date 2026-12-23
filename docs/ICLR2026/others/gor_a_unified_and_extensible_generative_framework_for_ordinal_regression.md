@@ -12,6 +12,9 @@ tags:
   - "model-agnostic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoR: A Unified and Extensible Generative Framework for Ordinal Regression
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/snailma0229/GoR.git](https://github.com/snailma0229/GoR.git)  
 **领域**: 序数回归 / 生成式建模 / 机器学习方法  
 **关键词**: ordinal regression, autoregressive generation, vocabulary construction, bias-variance trade-off, model-agnostic  
+**网页版**: [https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/](https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/)  
 
 ## 一句话总结
 把序数回归（预测有内在顺序的目标值，如年龄、美学评分、观看时长）从"连续空间离散化成固定 bin 再分类"重构成"自回归生成一串有序 token、累加得到预测值并由动态 ⟨EOS⟩ 决定何时停"，并用偏差-方差分解推出误差界与 CoDi 词表构建准则，在 5 大领域 15 个基准上一致超过 SOTA。

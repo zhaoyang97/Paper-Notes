@@ -13,13 +13,17 @@ tags:
   - "Scene Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVLO: Deep Visual-LiDAR Odometry with Local-to-Global Feature Fusion and Bi-directional Structure Alignment
 
 **会议**: ECCV2024  
 **arXiv**: [2403.18274](https://arxiv.org/abs/2403.18274)  
 **代码**: [IRMVLab/DVLO](https://github.com/IRMVLab/DVLO)  
 **领域**: 自动驾驶  
-**关键词**: Visual-LiDAR Odometry, Multi-Modal Fusion, Clustering-based Fusion, Bi-Directional Structure Alignment, Scene Flow
+**关键词**: Visual-LiDAR Odometry, Multi-Modal Fusion, Clustering-based Fusion, Bi-Directional Structure Alignment, Scene Flow  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/](https://papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "特征预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed Formulas: Data-Driven Linear Predictor for Efficient Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.26365](https://arxiv.org/abs/2604.26365)  
 **代码**: https://github.com/Aredstone/L2P-Cache (有)  
 **领域**: 扩散模型 / 图像生成 / 推理加速  
-**关键词**: 特征缓存, Diffusion Transformer, 可学习线性预测, 免训练加速, 特征预测
+**关键词**: 特征缓存, Diffusion Transformer, 可学习线性预测, 免训练加速, 特征预测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/)  
 
 ## 一句话总结
 本文先证明 TaylorSeer、FoCa 等"预测式特征缓存"在数学上都退化成了对历史特征的**固定系数线性组合**，再用实测说明 DiT 特征轨迹本就高度线性可重建，于是提出 $L^2P$——用一组**每个时间步可学习的线性权重**替换手工推导的固定系数，仅用 50 张图、单卡 20 秒训练，就在 FLUX/Qwen-Image 上把扩散采样加速到 4.5–7.2× 的同时保持远高于现有方法的 PSNR。

@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2505.18291](https://arxiv.org/abs/2505.18291)  
 **代码**: [https://zifuwan.github.io/InstructPart/](https://zifuwan.github.io/InstructPart/)  
 **领域**: 分割 / 视觉语言模型  
-**关键词**: 部件分割, 任务导向, 指令推理, VLM, affordance, benchmark
+**关键词**: 部件分割, 任务导向, 指令推理, VLM, affordance, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/](https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/)  
 
 ## 一句话总结
 提出 InstructPart，首个将任务导向指令与部件级分割结合的真实世界 benchmark——2400 张图像、48 类物体、44 类部件、9600 条人工标注的任务指令，评估发现当前 VLM 在指令驱动的部件分割上严重不足，基于 LISA+DINOv2 的 baseline 微调后性能提升约 100%。

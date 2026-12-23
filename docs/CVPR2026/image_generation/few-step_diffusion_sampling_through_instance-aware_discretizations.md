@@ -13,6 +13,9 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Step Diffusion Sampling Through Instance-Aware Discretizations
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 扩散采样加速、时间步离散化、实例自适应、少步采样、Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/](https://papernotes.org/CVPR2026/image_generation/few-step_diffusion_sampling_through_instance-aware_discretizations/)  
 
 ## 一句话总结
 针对扩散/Flow Matching 采样里"所有样本共用一套时间步离散"的次优问题，本文提出 INDIS：训练一个轻量网络 $\phi(\mathbf{x}_T, \mathbf{c})$，为每个初始噪声和条件生成专属的时间步离散方案，在几乎零推理开销下把 3~7 步采样的 FID 显著拉低（CIFAR10 NFE=3 从 16.5 降到 9.3）。

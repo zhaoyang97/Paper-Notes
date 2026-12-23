@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TF-FAS: Twofold-Element Fine-Grained Semantic Guidance for Generalizable Face Anti-Spoofing
 
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1098_ECCV_2024_paper.php)
 **代码**: [GitHub](https://github.com/xudongww/TF-FAS) (代码待公开)  
 **领域**: 人脸理解 / 人脸安全 / 人脸反欺骗  
-**关键词**: 人脸反欺骗, 视觉语言模型, 细粒度语义引导, 泛化能力, CLIP
+**关键词**: 人脸反欺骗, 视觉语言模型, 细粒度语义引导, 泛化能力, CLIP  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/](https://papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)  
 
 ## 一句话总结
 

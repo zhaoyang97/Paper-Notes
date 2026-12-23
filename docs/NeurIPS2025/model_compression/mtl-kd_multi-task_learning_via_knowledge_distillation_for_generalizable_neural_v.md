@@ -13,13 +13,17 @@ tags:
   - "规模泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTL-KD: Multi-Task Learning Via Knowledge Distillation for Generalizable Neural Vehicle Routing Solver
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02935](https://arxiv.org/abs/2506.02935)  
 **代码**: [GitHub](https://github.com/CIAM-Group/MTLKD)  
 **领域**: 强化学习  
-**关键词**: 车辆路径问题, 多任务学习, 知识蒸馏, 神经组合优化, 规模泛化
+**关键词**: 车辆路径问题, 多任务学习, 知识蒸馏, 神经组合优化, 规模泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/](https://papernotes.org/NeurIPS2025/model_compression/mtl-kd_multi-task_learning_via_knowledge_distillation_for_generalizable_neural_v/)  
 
 ## 一句话总结
 

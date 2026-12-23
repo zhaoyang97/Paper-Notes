@@ -14,13 +14,17 @@ tags:
   - "Pose Refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling of Shape-Dependent Self-Contact Human Poses
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.23393](https://arxiv.org/abs/2509.23393)  
 **代码**: [https://tkhkaeio.github.io/projects/25-scgen](https://tkhkaeio.github.io/projects/25-scgen)  
 **领域**: 图像生成 / 人体姿态建模 / 自接触姿态  
-**关键词**: Self-Contact, Body Shape, diffusion model, SMPL-X, Pose Generation, Pose Refinement
+**关键词**: Self-Contact, Body Shape, diffusion model, SMPL-X, Pose Generation, Pose Refinement  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/](https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/)  
 
 ## 一句话总结
 构建首个大规模精确形状标注的自接触姿态数据集Goliath-SC（383K姿态/130个subject），提出形状条件的部件感知潜在扩散模型PAPoseDiff来建模体型依赖的自接触姿态分布，并利用学到的扩散先验进行单视角姿态refinement，在unseen subject上超越BUDDI和SMPLer-X等SOTA方法。

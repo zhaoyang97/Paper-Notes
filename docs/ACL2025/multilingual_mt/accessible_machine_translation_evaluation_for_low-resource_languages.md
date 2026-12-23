@@ -13,12 +13,16 @@ tags:
   - "多语言NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accessible Machine Translation Evaluation For Low-Resource Languages
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 机器翻译评估, 低资源语言, 可访问性评估, 翻译质量估计, 多语言NLP
+**关键词**: 机器翻译评估, 低资源语言, 可访问性评估, 翻译质量估计, 多语言NLP  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/](https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/)  
 
 ## 一句话总结
 本文针对低资源语言的机器翻译评估困境，提出了一套不依赖高质量参考翻译和大规模标注数据的可访问评估框架，使得资源匮乏的语言可以有效评估翻译质量。

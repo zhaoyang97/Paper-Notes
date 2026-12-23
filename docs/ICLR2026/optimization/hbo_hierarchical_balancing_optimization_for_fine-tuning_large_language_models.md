@@ -13,13 +13,17 @@ tags:
   - "动态课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HBO: Hierarchical Balancing Optimization for Fine-Tuning Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JnhahbMvRE](https://openreview.net/forum?id=JnhahbMvRE)  
 **代码**: https://github.com/weixuan-wang123/HBO  
 **领域**: LLM 微调优化 / 数据采样 / 多任务训练  
-**关键词**: 层级采样, 双层优化, 数据混合, LLM微调, 动态课程学习
+**关键词**: 层级采样, 双层优化, 数据混合, LLM微调, 动态课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/](https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/)  
 
 ## 一句话总结
 HBO 把 LLM 指令微调中的数据混合问题拆成“跨数据集怎么采样”和“每个数据集内部按难度怎么采样”两层，用 Global Actor 与 Local Actor 根据训练状态动态更新采样概率，在多语言和多任务微调上稳定优于静态采样与已有动态数据混合方法。

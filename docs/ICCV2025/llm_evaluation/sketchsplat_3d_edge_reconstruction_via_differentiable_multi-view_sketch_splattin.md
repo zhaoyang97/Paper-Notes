@@ -13,13 +13,17 @@ tags:
   - "CAD建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchSplat: 3D Edge Reconstruction via Differentiable Multi-view Sketch Splatting
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.14786](https://arxiv.org/abs/2503.14786)  
 **代码**: [https://oceanying.github.io/SketchSplat](https://oceanying.github.io/SketchSplat)  
 **领域**: LLM评测  
-**关键词**: 3D边缘重建, 可微渲染, 高斯溅射, 参数化曲线, CAD建模
+**关键词**: 3D边缘重建, 可微渲染, 高斯溅射, 参数化曲线, CAD建模  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/](https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/)  
 
 ## 一句话总结
 

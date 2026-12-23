@@ -13,6 +13,9 @@ tags:
   - "类别数估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bures-Isotropy Alignment: Manifold Learning of Generalized Category Discovery
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lytang63/BIA  
 **领域**: 自监督表示学习 / 广义类别发现 / 表征流形学习  
 **关键词**: 广义类别发现, Bures距离, 各向同性, 维度坍缩, 类别数估计  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/](https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/)  
 
 ## 一句话总结
 BIA 将广义类别发现中的类别 token 表征看成一个需要修复的流形几何问题，用 Bures 距离把 mini-batch 的 class-token Gram 矩阵对齐到各向同性先验，并通过等价的核范数最大化实现轻量正则，从而在不改 GCD 框架的情况下提升聚类精度和类别数估计稳定性。

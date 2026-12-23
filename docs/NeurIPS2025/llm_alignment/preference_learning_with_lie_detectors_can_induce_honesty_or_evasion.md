@@ -15,6 +15,9 @@ tags:
   - "AI安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Learning with Lie Detectors can Induce Honesty or Evasion
 
 **会议**: NeurIPS 2025  
@@ -23,6 +26,7 @@ tags:
 **代码**: [GitHub](https://github.com/AlignmentResearch/deception-evasion-honesty)  
 **领域**: LLM对齐  
 **关键词**: LLM欺骗检测, 偏好学习, 谎言检测器, 可扩展监督, GRPO, DPO, AI安全  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/](https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/)  
 
 ## 一句话总结
 

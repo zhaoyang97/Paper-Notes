@@ -13,13 +13,17 @@ tags:
   - "flow matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy Rectifying Guidance for Diffusion and Flow Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.13987](https://arxiv.org/abs/2504.13987)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: diffusion models, guidance mechanism, attention energy, classifier-free guidance, flow matching
+**关键词**: diffusion models, guidance mechanism, attention energy, classifier-free guidance, flow matching  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/](https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayeredFlow: A Real-World Benchmark for Non-Lambertian Multi-Layer Optical Flow
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.05688](https://arxiv.org/abs/2409.05688)  
 **代码**: 有 ([https://layeredflow.cs.princeton.edu](https://layeredflow.cs.princeton.edu))  
 **领域**: 视频理解 / 光流估计  
-**关键词**: 非朗伯体, 多层光流, 真实世界基准, 透明物体, 合成数据集
+**关键词**: 非朗伯体, 多层光流, 真实世界基准, 透明物体, 合成数据集  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)  
 
 ## 一句话总结
 

@@ -16,6 +16,9 @@ tags:
   - "对角线性网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Never Saddle for Reparameterized Steepest Descent as Mirror Flow
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 最速下降, 镜像流, 隐式偏置, 鞍点逃逸, 特征学习, AdamW, 权重衰减, 对角线性网络  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/](https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/)  
 
 ## 一句话总结
 本文提出"最速镜像流(steepest mirror flow)"统一框架，把重参数化下的 SignGF(≈Adam)到 GF(≈SGD)的整族最速下降算法都纳入镜像流视角，从几何上解释了为何更陡的下降能更快逃离鞍点、更好地学到稀疏特征，从而说明了 Adam/AdamW 在微调任务上常优于 SGD 的两个机制。

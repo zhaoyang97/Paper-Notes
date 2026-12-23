@@ -13,13 +13,17 @@ tags:
   - "DiT加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-DiT: Accurate Post-Training Quantization for Diffusion Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.17343](https://arxiv.org/abs/2406.17343)  
 **代码**: [GitHub](https://github.com/Juanerx/Q-DiT)  
 **领域**: 图像生成 / 模型压缩 (Image Generation / Model Compression)  
-**关键词**: 扩散Transformer量化, 后训练量化, 动态激活量化, 组粒度分配, DiT加速
+**关键词**: 扩散Transformer量化, 后训练量化, 动态激活量化, 组粒度分配, DiT加速  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/](https://papernotes.org/CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "模型控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICLIP: Learning to Interpret Representation in Vision Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目主页](https://foundation-model-research.github.io/MICLIP)  
 **领域**: interpretability and explainable AI  
 **关键词**: 机理可解释性, 对比学习, CLIP, 神经元解释, 稀疏自编码器, 模型控制  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/](https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/)  
 
 ## 一句话总结
 MICLIP 把 CLIP 的对比学习范式搬到"模型内部表征"上，训练一个神经元编码器把神经元/SAE 特征投影进 CLIP 语义空间，从而绕开"激活越大概念越强"的旧假设，实现既能解释又能精准操控视觉模型内部机制的统一框架。

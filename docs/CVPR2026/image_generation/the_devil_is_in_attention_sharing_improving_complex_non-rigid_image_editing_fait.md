@@ -13,13 +13,17 @@ tags:
   - "免训练编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_The_Devil_is_in_Attention_Sharing_Improving_Complex_Non-rigid_Image_CVPR_2026_paper.html)  
 **代码**: [项目页](https://synps26.github.io/)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 非刚性图像编辑, 注意力共享, 位置编码, RoPE, 免训练编辑
+**关键词**: 非刚性图像编辑, 注意力共享, 位置编码, RoPE, 免训练编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/](https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/)  
 
 ## 一句话总结
 针对免训练非刚性图像编辑中「注意力坍塌」的问题，本文提出 SynPS：先用图像相似度/文本相似度之比量化每步该编多少，再据此**动态缩放注意力共享里 RoPE 的相对距离**，在「保留原图结构」与「跟随目标语义」之间逐步自适应平衡，在 PIE-Bench 与自建基准上把 MLLM 评分大幅刷到新 SOTA。

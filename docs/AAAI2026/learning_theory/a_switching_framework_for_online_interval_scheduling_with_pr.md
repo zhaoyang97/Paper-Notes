@@ -13,6 +13,9 @@ tags:
   - "随机化算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Switching Framework for Online Interval Scheduling with Predictions
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 在线算法 / 学习增强算法 / 调度优化  
 **关键词**: 在线区间调度, 学习增强算法, 竞争比, 一致性-鲁棒性权衡, 随机化算法  
+**网页版**: [https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/](https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/)  
 
 ## 一句话总结
 针对不可撤销的在线区间调度问题，提出 SemiTrust-and-Switch 框架和 SmoothMerge 随机算法，通过在信任预测和经典贪心算法之间切换/融合，在预测准确时趋近最优（一致性），预测错误时性能优雅退化（鲁棒性和平滑性），并证明了该框架在特定实例上的紧性。

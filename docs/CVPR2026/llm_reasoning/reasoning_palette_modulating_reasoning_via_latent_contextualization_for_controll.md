@@ -13,13 +13,17 @@ tags:
   - "前缀注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_Reasoning_Palette_Modulating_Reasoning_via_Latent_Contextualization_for_Controllable_Exploration_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 隐变量调制, 可控探索, 强化学习, VAE, 前缀注入
+**关键词**: 隐变量调制, 可控探索, 强化学习, VAE, 前缀注入  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/](https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/)  
 
 ## 一句话总结
 这篇论文用一个 VAE 学到的隐空间给 (V)LM 注入一个"推理调色板"——每采一个隐变量就解码成一段可学习前缀贴到 prompt 前面，让模型在生成第一个 token 之前就选定某种推理风格，从而把 RL 里的"token 级随机采样"升级成"策略级结构化探索"，在多个数学推理 benchmark 上稳定超过标准 GRPO/RLOO。

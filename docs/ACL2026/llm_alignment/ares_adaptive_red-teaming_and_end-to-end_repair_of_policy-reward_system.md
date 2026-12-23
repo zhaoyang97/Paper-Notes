@@ -13,13 +13,17 @@ tags:
   - "RLHF 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARES: Adaptive Red-Teaming and End-to-End Repair of Policy-Reward System
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18789](https://arxiv.org/abs/2604.18789)  
 **代码**: 无  
 **领域**: 对齐 RLHF / AI 安全  
-**关键词**: 红队测试, 奖励模型修复, 系统性弱点, 双重攻击, RLHF 安全
+**关键词**: 红队测试, 奖励模型修复, 系统性弱点, 双重攻击, RLHF 安全  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/](https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/)  
 
 ## 一句话总结
 ARES 通过一个能动态组合「话题 / 人设 / 目标 / 战术」四元结构的 Safety Mentor 同时探测 Core LLM 和 Reward Model 的「系统性弱点」（两者同时失守），然后用先修 RM 再修策略的两阶段闭环把 RedTeam 安全率从 0.28 提到 0.96，几乎不损失通用能力。

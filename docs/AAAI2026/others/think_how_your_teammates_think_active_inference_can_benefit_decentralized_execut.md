@@ -12,12 +12,16 @@ tags:
   - "去中心化执行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think How Your Teammates Think: Active Inference Can Benefit Decentralized Execution
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.18761](https://arxiv.org/abs/2511.18761)  
 **领域**: LLM评测  
-**关键词**: 多智能体协作, 主动推理, 队友建模, 无通信框架, 去中心化执行
+**关键词**: 多智能体协作, 主动推理, 队友建模, 无通信框架, 去中心化执行  
+**网页版**: [https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/](https://papernotes.org/AAAI2026/others/think_how_your_teammates_think_active_inference_can_benefit_decentralized_execut/)  
 
 ## 一句话总结
 

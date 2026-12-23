@@ -13,13 +13,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Alignment Heads: Unveiling Attention's Role in LLM Multilingual Translation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q8fTgw8e5E](https://openreview.net/forum?id=q8fTgw8e5E)  
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性 / 多语言翻译  
-**关键词**: 注意力头, 机制可解释性, 多语言翻译, 词对齐, 数据筛选
+**关键词**: 注意力头, 机制可解释性, 多语言翻译, 词对齐, 数据筛选  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/](https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/)  
 
 ## 一句话总结
 作者在 LLM 里定位出一类专门负责"把源语言 token 映射到目标语言 token"的注意力头——token alignment heads（翻译对齐头），证明它们普遍存在、极其稀疏、跨语言一致且对翻译有直接因果作用，并据此设计数据打分算法 TRater，用极少量关键数据就能显著提升模型翻译能力。

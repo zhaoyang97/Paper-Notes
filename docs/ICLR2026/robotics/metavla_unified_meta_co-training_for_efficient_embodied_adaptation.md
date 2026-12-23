@@ -13,6 +13,9 @@ tags:
   - "Post-Training Efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaVLA: Unified Meta Co-Training for Efficient Embodied Adaptation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（论文承诺 Code will be available）  
 **领域**: 机器人 / 具身智能（VLA 后训练）  
 **关键词**: Vision-Language-Action, Meta-Learning, Multi-Task Co-Training, Attentive Neural Processes, Post-Training Efficiency  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/](https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/)  
 
 ## 一句话总结
 MetaVLA 在 VLA 后训练阶段引入一个由 Attentive Neural Process 派生的轻量上下文记忆模块（Action-ANP），把多任务联合训练从"任务越多越崩"变成"加辅助任务还能涨点"，用单个模型在 LIBERO 上把 OpenVLA 240K 步训练压到 75K 步、GPU 时间砍 76%，长程任务还反超 8%。

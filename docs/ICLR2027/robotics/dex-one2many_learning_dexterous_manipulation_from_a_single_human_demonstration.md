@@ -13,6 +13,9 @@ tags:
   - "零样本真机迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=mFld0i4oyi](https://openreview.net/forum?id=mFld0i4oyi)  
 **论文**: [Project Page](https://dex-one2many.github.io)  
 **领域**: 机器人/具身智能  
-**关键词**: 灵巧手操作, 场景图抽象, 强化学习, 单视频学习, 零样本真机迁移
+**关键词**: 灵巧手操作, 场景图抽象, 强化学习, 单视频学习, 零样本真机迁移  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/](https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/)  
 
 ## 一句话总结
 Dex-One2Many 将单段人类演示视频抽象为仅保留实体关系的阶段化场景图，并据此生成覆盖全工作空间的物理验证重置状态与谓词奖励来训练强化学习策略，在五个真实灵巧手操作任务的新位姿场景中达到 75% 平均成功率，较次优基线高出 71 个百分点。

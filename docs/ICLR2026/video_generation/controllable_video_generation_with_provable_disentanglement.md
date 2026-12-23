@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Video Generation with Provable Disentanglement
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OcLNKpcY4J](https://openreview.net/forum?id=OcLNKpcY4J)  
 **代码**: 待确认  
 **领域**: 视频生成 / 可控视频生成  
-**关键词**: 可控视频生成, 表征解耦, 可识别性, 时序动态建模, GAN
+**关键词**: 可控视频生成, 表征解耦, 可识别性, 时序动态建模, GAN  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/](https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/)  
 
 ## 一句话总结
 这篇论文提出 CoVoGAN，把视频里的静态内容变量和随时间变化的动态风格变量分开建模，并用最小变化原则、充分变化性质和时序条件独立约束给出可识别性保证，从而让视频生成中的头部运动、眨眼、相机位移等因素可以被更独立地控制。

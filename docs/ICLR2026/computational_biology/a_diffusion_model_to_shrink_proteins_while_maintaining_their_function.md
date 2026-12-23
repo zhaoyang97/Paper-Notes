@@ -14,6 +14,9 @@ tags:
   - "ProteinGym"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusion Model to Shrink Proteins While Maintaining Their Function
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 蛋白质生成 / 离散扩散模型  
 **关键词**: 蛋白质工程, 离散扩散, 序列删除, 进化序列建模, ESM2, ProteinGym  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/](https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/)  
 
 ## 一句话总结
 提出 SCISOR——一个只学"删字母"的离散扩散模型：用纯生灭过程（随机插入）做前向加噪，训练去噪器反向规划删除，从而把长蛋白序列缩短成既"自然"又保功能的短序列，在 ProteinGym 删除效应预测上达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-MII: Meta-Learning Instruction Induction for LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zD9fjEj4Oz](https://openreview.net/forum?id=zD9fjEj4Oz)  
 **代码**: https://github.com/millix19/promptmii  
 **领域**: NLP理解 / 提示优化 / 元学习  
-**关键词**: 指令归纳, 提示优化, 元学习, 强化学习, 上下文学习
+**关键词**: 指令归纳, 提示优化, 元学习, 强化学习, 上下文学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/](https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/)  
 
 ## 一句话总结
 本文把"从一堆样例里写出一条好任务指令"这件事变成一个可学习的策略：用强化学习在 3000+ 个分类数据集上元训练一个指令生成器，让它对任意新任务一次前向就吐出一条精炼指令，效果追平 100-shot 上下文学习（ICL），但用的 token 少 3-13 倍。

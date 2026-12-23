@@ -13,6 +13,9 @@ tags:
   - "知识互蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Reasoning Language Model: Unifying Knowledge and Language for Inductive Knowledge Graph Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lazyloafer/KRLM](https://github.com/lazyloafer/KRLM)  
 **领域**: 图学习 / 知识图谱推理 / LLM  
 **关键词**: 归纳式知识图谱推理, 知识图谱基础模型, LLM, 知识失真, 知识互蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/](https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/)  
 
 ## 一句话总结
 KRLM 把知识图谱的结构表示与 LLM 的内在知识统一成一种"知识推理语言"(KRL)，通过 KRL 分词器、带知识记忆的 KRL 注意力层和结构感知的下一实体预测器三件套，在归纳式 KGR 任务上抑制 LLM 被稀疏 KG 上下文带偏的"知识失真"和越界幻觉。

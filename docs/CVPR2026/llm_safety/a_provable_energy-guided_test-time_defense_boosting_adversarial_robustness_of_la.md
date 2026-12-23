@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Provable Energy-Guided Test-Time Defense Boosting Adversarial Robustness of Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mirza_A_Provable_Energy-Guided_Test-Time_Defense_Boosting_Adversarial_Robustness_of_Large_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code is available on GitHub"，仓库地址以原文为准）  
 **领域**: 安全  
-**关键词**: 对抗鲁棒, 测试时防御, 能量模型, 视觉语言模型, CLIP
+**关键词**: 对抗鲁棒, 测试时防御, 能量模型, 视觉语言模型, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/](https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/)  
 
 ## 一句话总结
 ET3 把分类器 logit 的 LogSumExp 解释为输入的"能量"，在推理时只对图像做几步梯度下降把能量压低，就能把被对抗扰动推离数据流形的样本拉回正确类别——免训练、几乎零开销，对纯分类器、CLIP 零样本、以及 LLaVA 这类大型 VLM 的对抗鲁棒性都有显著提升，并给出了二分类下"必定纠正"的可证明保证。

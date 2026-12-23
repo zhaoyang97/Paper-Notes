@@ -13,13 +13,17 @@ tags:
   - "资源分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2507.10069](https://arxiv.org/abs/2507.10069)  
 **代码**: 无（即将开源）  
 **领域**: 多模态VLM  
-**关键词**: MLLM推理服务, 弹性并行, 模态感知调度, 推理解耦, 资源分配
+**关键词**: MLLM推理服务, 弹性并行, 模态感知调度, 推理解耦, 资源分配  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/](https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "视觉注意力漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teach to Reason Safely: Policy-Guided Safety Tuning for MLRMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgy4i74Dq7](https://openreview.net/forum?id=cgy4i74Dq7)  
 **领域**: 多模态安全对齐 / LLM 安全  
-**关键词**: 多模态大推理模型, 安全对齐, 策略引导, 偏好优化, 视觉注意力漂移
+**关键词**: 多模态大推理模型, 安全对齐, 策略引导, 偏好优化, 视觉注意力漂移  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/](https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/)  
 
 ## 一句话总结
 本文发现"推理能力越强、安全性越差"的反直觉权衡，归因于视觉注意力漂移与不安全推理模式两类机制，并提出两阶段对齐框架 PST（策略引导 SFT + 安全推理偏好优化），把显式安全策略嵌进推理链路，在多个多模态安全 benchmark 上把有害率压到个位数，同时几乎不损失通用推理能力。

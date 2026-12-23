@@ -14,6 +14,9 @@ tags:
   - "预训练后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending the Context of Pretrained LLMs by Dropping Their Positional Embedding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已随投稿开源（论文声明，链接待确认）  
 **领域**: llm_efficiency / 长上下文外推  
 **关键词**: 位置编码, RoPE, NoPE, 零样本上下文扩展, 长上下文, 预训练后处理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/](https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/)  
 
 ## 一句话总结
 RoPE 在预训练时是加速收敛的关键归纳偏置，却也是阻碍长度外推的根源；本文提出 **DroPE**——预训练完成后直接删掉所有位置编码、再用极少 token 短暂"重校准"，即可让 LLM 零样本泛化到远超训练长度的序列，无需任何长上下文微调。

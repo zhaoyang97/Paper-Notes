@@ -13,6 +13,9 @@ tags:
   - "长度外推"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context LLMs
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/OpenMOSS/rope_pp  
 **领域**: LLM效率  
 **关键词**: 长上下文, RoPE, 位置编码, KV Cache, 长度外推  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/](https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/)  
 
 ## 一句话总结
 RoPE++ 重新拿回标准 RoPE 复数注意力中被丢弃的负虚部，把它作为与真实部并行的 imaginary attention head，在不增加 KV cache 或直接减半 cache 的配置下提升长上下文建模能力。

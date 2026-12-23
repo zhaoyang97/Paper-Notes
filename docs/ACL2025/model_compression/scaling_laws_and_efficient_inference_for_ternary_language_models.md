@@ -13,13 +13,17 @@ tags:
   - "GPU内核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectra 1.1: Scaling Laws and Efficient Inference for Ternary Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.23025](https://arxiv.org/abs/2506.23025)  
 **代码**: 即将开源（Spectra-1.1 模型 + TriRun 推理内核，MIT 许可证）  
 **领域**: 模型压缩 / LLM 效率  
-**关键词**: 三值量化, Scaling Law, 推理加速, 权重打包, GPU内核
+**关键词**: 三值量化, Scaling Law, 推理加速, 权重打包, GPU内核  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/](https://papernotes.org/ACL2025/model_compression/scaling_laws_and_efficient_inference_for_ternary_language_models/)  
 
 ## 一句话总结
 

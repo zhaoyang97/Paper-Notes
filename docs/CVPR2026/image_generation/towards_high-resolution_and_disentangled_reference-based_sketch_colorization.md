@@ -13,13 +13,17 @@ tags:
   - "SDXL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards High-resolution and Disentangled Reference-based Sketch Colorization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Towards_High-resolution_and_Disentangled_Reference-based_Sketch_Colorization_CVPR_2026_paper.html)  
 **代码**: https://github.com/tellurionkanata/ColorizeDiffusionXL  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 参考图上色, 空间纠缠, Gram 正则, 分布偏移, SDXL
+**关键词**: 参考图上色, 空间纠缠, Gram 正则, 分布偏移, SDXL  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/](https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/)  
 
 ## 一句话总结
 针对"参考图引导线稿上色"中训练/推理分布不一致导致的**空间纠缠**（模型把参考图的空间结构错误地搬进结果），本文用一个共享权重的**双分支特征对齐（DBFA）** 架构显式建模训练态和推理态，并用一个**Gram 正则损失**强制两支的空间相关性一致，从根上把"几何来自线稿、颜色风格来自参考"解耦；再配合 anime 专用 WD-Tagger 编码器和低层 Plugin 模块，在 1024~1280px 高分辨率下做到 SOTA 的上色质量与可控性。

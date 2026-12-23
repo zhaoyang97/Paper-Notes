@@ -13,13 +13,17 @@ tags:
   - "探索-利用权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Clairvoyant Scheduling with Progress Bars
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19662](https://arxiv.org/abs/2509.19662)  
 **代码**: 暂无  
 **领域**: 在线调度算法 / 学习增强算法 / 竞争分析  
-**关键词**: 非透视调度, 进度条, 竞争比, 学习增强算法, 探索-利用权衡
+**关键词**: 非透视调度, 进度条, 竞争比, 学习增强算法, 探索-利用权衡  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/](https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/)  
 
 ## 一句话总结
 

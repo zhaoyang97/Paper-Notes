@@ -13,13 +13,17 @@ tags:
   - "部分奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning for Machine Learning Engineering Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mfIbSouoaZ](https://openreview.net/forum?id=mfIbSouoaZ)  
 **代码**: https://github.com/sherryy/rl4mle  
 **领域**: 强化学习 / Agent  
-**关键词**: ML工程Agent, 异步RL, 时长感知梯度, 环境插桩, 部分奖励
+**关键词**: ML工程Agent, 异步RL, 时长感知梯度, 环境插桩, 部分奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/)  
 
 ## 一句话总结
 本文指出：在有可靠 verifier 的机器学习工程（MLE）任务里，与其反复 prompt 一个冻结的大模型，不如用 RL 去更新一个小模型（Qwen2.5-3B）的参数——只要给够算力，小模型经 RL 适配后能在 12 个 Kaggle 任务上以平均 22% 的优势反超用 SOTA scaffold（AIDE）驱动的 Claude-3.5-Sonnet；为此作者解决了异步 RL 的两个痛点：用「时长感知梯度」纠正快动作偏置、用「环境插桩」把稀疏奖励变成可验证的部分奖励。

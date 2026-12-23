@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JavisDiT++: Unified Modeling and Optimization for Joint Audio-Video Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.19163](https://arxiv.org/abs/2602.19163)  
 **代码**: [GitHub](https://JavisVerse.github.io/JavisDiT2-page)  
 **领域**: 视频生成  
-**关键词**: Joint Audio-Video Generation, DiT, Mixture-of-Experts, RoPE, DPO
+**关键词**: Joint Audio-Video Generation, DiT, Mixture-of-Experts, RoPE, DPO  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/](https://papernotes.org/ICLR2026/video_generation/javisdit_unified_modeling_and_optimization_for_joint_audio-video_generation/)  
 
 ## 一句话总结
 

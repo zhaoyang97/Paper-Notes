@@ -13,13 +13,17 @@ tags:
   - "规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRIME: Planning and Retrieval-Integrated Memory for Enhanced Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.22315](https://arxiv.org/abs/2509.22315)  
 **代码**: 有  
 **领域**: 信息检索  
-**关键词**: 双系统推理, 快思考慢思考, 检索增强, 多Agent, 规划
+**关键词**: 双系统推理, 快思考慢思考, 检索增强, 多Agent, 规划  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/](https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/)  
 
 ## 一句话总结
 受双系统认知理论启发，提出PRIME多Agent推理框架——Quick Thinking Agent（System 1）快速生成直觉答案，Reflection Agent评估可信度，不确定时触发System 2的6个专门化Agent（规划/搜索/阅读/假设/整合/决策）进行深度知识检索推理，使开源LLaMA 3在医学/多跳QA上接近GPT-4o性能。

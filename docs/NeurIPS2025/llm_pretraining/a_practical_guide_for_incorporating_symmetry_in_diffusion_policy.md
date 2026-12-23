@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Practical Guide for Incorporating Symmetry in Diffusion Policy
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13431](https://arxiv.org/abs/2505.13431)  
 **代码**: [https://sym-in-dp.github.io](https://sym-in-dp.github.io) (项目页)  
 **领域**: 扩散模型 / 机器人策略学习  
-**关键词**: Diffusion Policy, 等变性, SE(3)不变性, Frame Averaging, 机器人操作
+**关键词**: Diffusion Policy, 等变性, SE(3)不变性, Frame Averaging, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/](https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/)  
 
 ## 一句话总结
 本文提出了一套将对称性融入扩散策略的实用指南——通过不变性表征（相对轨迹动作 + 手眼感知）、等变视觉编码器和 Frame Averaging 三种简单方法，在 MimicGen 12 个任务上达到了接近甚至超越完全等变扩散策略的性能，同时实现复杂度大幅降低。

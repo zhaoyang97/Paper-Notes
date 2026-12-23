@@ -13,13 +13,17 @@ tags:
   - "token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAPE: Stage-aware Hierarchical Advantage via Potential Estimation for LLM Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2604.06636](https://arxiv.org/abs/2604.06636)  
 **代码**: 未公开  
 **领域**: LLM评估 / LLM推理  
-**关键词**: 过程监督、潜势估计、信用分配、数学推理、token效率
+**关键词**: 过程监督、潜势估计、信用分配、数学推理、token效率  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/](https://papernotes.org/ACL2026/llm_reasoning/shape_stage-aware_hierarchical_advantage_via_potential_estimation_for_llm_reason/)  
 
 ## 一句话总结
 SHAPE 把 LLM 推理看成在“可解性潜势”状态空间中的轨迹，用长度感知的阶段级优势和熵驱动的 token 级重分配同时提升数学推理准确率并减少约 30% 生成 token。

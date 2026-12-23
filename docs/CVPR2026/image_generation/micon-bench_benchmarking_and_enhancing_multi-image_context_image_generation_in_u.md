@@ -13,13 +13,17 @@ tags:
   - "检查点评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICON-Bench: Benchmarking and Enhancing Multi-Image Context Image Generation in Unified Multimodal Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19497](https://arxiv.org/abs/2602.19497)  
 **代码**: [https://github.com/Angusliuuu/MICON-Bench](https://github.com/Angusliuuu/MICON-Bench)  
 **领域**: 图像生成 / 多模态评估  
-**关键词**: 多图上下文生成, 统一多模态模型, benchmark, 动态注意力重平衡, 检查点评估
+**关键词**: 多图上下文生成, 统一多模态模型, benchmark, 动态注意力重平衡, 检查点评估  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/](https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/)  
 
 ## 一句话总结
 提出 MICON-Bench，覆盖 6 项任务（1043 案例）的多图上下文生成基准，配合 MLLM 驱动的 Evaluation-by-Checkpoint 自动评估框架；同时提出 DAR（Dynamic Attention Rebalancing）训练无关机制，通过动态调整推理时注意力权重提升 UMM 的多图生成一致性和质量。

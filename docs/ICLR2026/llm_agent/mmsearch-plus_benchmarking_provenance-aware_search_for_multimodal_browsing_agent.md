@@ -13,6 +13,9 @@ tags:
   - "MLLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSearch-Plus: Benchmarking Provenance-Aware Search for Multimodal Browsing Agents
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态智能体 / Agent Benchmark  
 **关键词**: 多模态浏览智能体, Set-of-Mark, 时空外推, provenance-aware search, MLLM Agent  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/](https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/)  
 
 ## 一句话总结
 MMSearch-Plus 提出一个 311 题的多模态浏览基准，通过"时空外推"强制要求 agent 从图中细粒度视觉线索外推到图外事实，并配套一个含 Set-of-Mark 缩放检索的模型无关 agent 框架，揭示当前最强 MLLM 端到端准确率仅 36%。

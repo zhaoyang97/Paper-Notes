@@ -14,6 +14,9 @@ tags:
   - "score maximization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 离线强化学习 / 生成式决策 / 计算广告（自动出价）  
 **关键词**: auto-bidding, generative planning, offline RL, trajectory evaluator, KL-Lipschitz constraint, score maximization  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/](https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/)  
 
 ## 一句话总结
 本文提出 AIGB-Pearl，给"生成式自动出价"（AIGB）配上一个轨迹评估器作为离线 reward 信号，并用一套有理论保证的 **KL-Lipschitz 约束 score-maximization** 让生成规划器安全地探索离线数据集之外的高质量轨迹，从而突破纯模仿学习的性能天花板。

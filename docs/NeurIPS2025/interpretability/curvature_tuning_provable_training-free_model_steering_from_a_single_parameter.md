@@ -13,13 +13,17 @@ tags:
   - "决策边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature Tuning: Provable Training-free Model Steering From a Single Parameter
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07783](https://arxiv.org/abs/2502.07783)  
 **代码**: [GitHub](https://github.com/Leon-Leyang/curvature-tuning)  
 **领域**: 可解释性  
-**关键词**: 曲率调节, 激活函数, 样条理论, 参数高效微调, 决策边界
+**关键词**: 曲率调节, 激活函数, 样条理论, 参数高效微调, 决策边界  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/](https://papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/)  
 
 ## 一句话总结
 

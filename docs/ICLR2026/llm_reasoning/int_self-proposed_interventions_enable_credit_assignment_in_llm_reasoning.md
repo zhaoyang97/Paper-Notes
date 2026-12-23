@@ -13,12 +13,16 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InT: Self-Proposed Interventions Enable Credit Assignment in LLM Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YAhTj2VgBw](https://openreview.net/forum?id=YAhTj2VgBw)  
 **领域**: LLM推理  
-**关键词**: 信用分配, 强化学习, 自我验证, 单步干预, 数学推理
+**关键词**: 信用分配, 强化学习, 自我验证, 单步干预, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/)  
 
 ## 一句话总结
 针对 outcome-reward RL「整条轨迹一起奖惩、无法区分对错步骤」的信用分配难题，本文让模型对照参考答案自我验证、给错误轨迹的第一处错误提出一个**单步纠正干预**，再用 SFT 把这些干预「打补丁」进基模型后接 RL，在 4B 模型上把 IMO-AnswerBench 准确率提了近 14%，反超 gpt-oss-20b。

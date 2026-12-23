@@ -13,13 +13,17 @@ tags:
   - "假设搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Ordinary Differential Equations with LLM-Based Qualitative and Quantitative Evaluation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07323](https://arxiv.org/abs/2605.07323)  
 **代码**: https://github.com/Bon99yun/DoLQ  
 **领域**: 科学发现 / 符号回归 / LLM 多智能体  
-**关键词**: 符号回归, 常微分方程, LLM Agent, 物理可解释性, 假设搜索
+**关键词**: 符号回归, 常微分方程, LLM Agent, 物理可解释性, 假设搜索  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/](https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/)  
 
 ## 一句话总结
 DoLQ 在 LLM 符号回归的搜索循环里插入一个 "Scientist Agent"，对候选项同时做定性（物理合理性）+ 定量（消融式 MSE 贡献）评估，把 LLM-SR 那种 "低误差但项数臃肿、物理上荒谬" 的方程逼到既数值精确又结构紧凑。

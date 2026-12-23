@@ -13,13 +13,17 @@ tags:
   - "版权归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large-Scale Training Data Attribution for Music Generative Models via Unlearning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.18312](https://arxiv.org/abs/2506.18312)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 训练数据归因, 机器遗忘, 音乐生成, 扩散模型, 版权归因
+**关键词**: 训练数据归因, 机器遗忘, 音乐生成, 扩散模型, 版权归因  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/](https://papernotes.org/NeurIPS2025/image_generation/large-scale_training_data_attribution_for_music_generative_models_via_unlearning/)  
 
 ## 一句话总结
 

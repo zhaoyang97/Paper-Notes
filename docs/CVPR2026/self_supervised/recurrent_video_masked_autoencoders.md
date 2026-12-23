@@ -13,6 +13,9 @@ tags:
   - "通用视觉编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Video Masked Autoencoders
 
 **会议**: CVPR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zoran_Recurrent_Video_Masked_Autoencoders_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://rvm-paper.github.io ）  
 **领域**: 自监督学习 / 视频表征  
-**关键词**: 视频掩码自编码、循环网络、GRU、非对称掩码、通用视觉编码器
+**关键词**: 视频掩码自编码、循环网络、GRU、非对称掩码、通用视觉编码器  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/](https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/)  
 
 ## 一句话总结
 RVM 用「Transformer + GRU 混合循环核」逐帧聚合视频特征，只靠一个非对称像素重建目标（用未掩码的过去帧去重建一个被 95% 掩码的未来帧）训练，得到一个同时擅长时空任务（动作识别、点/物体跟踪）和稠密空间任务（深度、分割对应）的通用编码器，且小模型不蒸馏就能打、参数效率比同类视频 MAE 高达 30×。

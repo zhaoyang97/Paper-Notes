@@ -13,6 +13,9 @@ tags:
   - "糖尿病决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Generalization Under Distribution Shift in Safe Reinforcement Learning: A Diabetes Testbed
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: GlucoSim + GlucoAlg (GitHub, safe-autonomy-lab)  
 **领域**: 强化学习 / 安全 RL  
 **关键词**: 安全强化学习, 分布偏移, 测试时屏蔽, 神经 ODE, 糖尿病决策  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/](https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/)  
 
 ## 一句话总结
 作者在 UVA-Padova 物理模型基础上搭了一个统一的 T1D/T2D 糖尿病模拟器，发现 8 种主流 Safe RL 算法虽然在训练病人上能满足安全约束，但部署到未见病人时 Time-in-Range 普遍掉 8–13%，于是提出用 Basis-Adaptive Neural ODE 预测血糖轨迹、再用预测性屏蔽 (predictive shielding) 在测试时过滤危险动作，让 PPO-Lag / CPO 等基线在 OOD 病人上重新拿回 13–14% TIR。

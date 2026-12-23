@@ -13,13 +13,17 @@ tags:
   - "社会选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimizing Inequity in Facility Location Games
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.01048](https://arxiv.org/abs/2602.01048)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 设施选址, 组间公平, 策略防护, 近似比, 社会选择
+**关键词**: 设施选址, 组间公平, 策略防护, 近似比, 社会选择  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/](https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/)  
 
 ## 一句话总结
 研究实数轴上设施选址博弈中最小化组间最大加权效果（Maximum Group Effect）的问题，提出 BALANCED 和 MAJOR-PHANTOM 两种策略防护机制，在单设施场景下实现紧近似比，统一了功利主义（社会成本）、平等主义（最大成本）等经典目标和组公平目标，并将 endpoint 机制扩展到双设施场景。

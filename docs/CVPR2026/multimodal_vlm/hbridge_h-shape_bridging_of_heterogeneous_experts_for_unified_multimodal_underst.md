@@ -13,13 +13,17 @@ tags:
   - "扩散先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HBridge: H-Shape Bridging of Heterogeneous Experts for Unified Multimodal Understanding and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HBridge_H-Shape_Bridging_of_Heterogeneous_Experts_for_Unified_Multimodal_Understanding_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 统一理解与生成  
-**关键词**: 统一多模态, MoT, 异构专家, 中层桥接, 扩散先验
+**关键词**: 统一多模态, MoT, 异构专家, 中层桥接, 扩散先验  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/](https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/)  
 
 ## 一句话总结
 HBridge 把"统一理解+生成"模型里两个对称、逐层共享注意力的 MoT 专家，换成一对**异构专家**（冻结大 VLM + 预训练扩散 DiT），只在**中间若干层**桥接注意力、并加一组**语义重建 token**，用 BAGEL 约 1/12 的 T2I 训练 token 就在 DPG-Bench / GenEval / ImgEdit 上反超 BAGEL。

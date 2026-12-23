@@ -13,13 +13,17 @@ tags:
   - "Material Point Method"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffWind: Physics-Informed Differentiable Modeling of Wind-Driven Object Dynamics
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.09668](https://arxiv.org/abs/2603.09668)  
 **代码**: 无（论文提及项目页面）  
 **领域**: 物理/科学计算  
-**关键词**: physics-informed, differentiable simulation, wind modeling, 3D Gaussian Splatting, Material Point Method
+**关键词**: physics-informed, differentiable simulation, wind modeling, 3D Gaussian Splatting, Material Point Method  
+**网页版**: [https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/](https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/)  
 
 ## 一句话总结
 提出 DiffWind，一个物理约束的可微分框架，通过将风建模为网格物理场、物体表示为 3D Gaussian Splatting 粒子系统、用 Material Point Method（MPM）建模风-物交互，并引入 Lattice Boltzmann Method（LBM）作为物理约束，实现了从视频中联合重建风力场和物体运动，并支持新风条件下的前向仿真和风力迁移等应用，在自建的 WD-Objects 数据集上显著超越已有动态场景建模方法。

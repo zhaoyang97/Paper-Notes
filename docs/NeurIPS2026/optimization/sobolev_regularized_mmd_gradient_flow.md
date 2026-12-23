@@ -13,6 +13,9 @@ tags:
   - "全局收敛性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sobolev Regularized MMD Gradient Flow
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=RiNRfwPQ7Z](https://openreview.net/forum?id=RiNRfwPQ7Z)  
 **代码**: [https://github.com/FerdTian/SrMMD](https://github.com/FerdTian/SrMMD)  
 **领域**: 优化/理论  
-**关键词**: 索伯列夫正则化, MMD梯度流, 斯坦核, 粒子系统, 全局收敛性
+**关键词**: 索伯列夫正则化, MMD梯度流, 斯坦核, 粒子系统, 全局收敛性  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/](https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/)  
 
 ## 一句话总结
 针对最大均值差异（MMD）与核斯坦差异（KSD）梯度流非凸性导致的收敛瓶颈，本文提出对检验函数施加梯度罚项的索伯列夫正则化 MMD（SrMMD）流，在连续和离散时间下证明了不依赖目标测度等周常数的全局指数收敛性，并给出了统一适用于未归一化采样与生成建模的高效粒子实现。

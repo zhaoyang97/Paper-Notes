@@ -13,6 +13,9 @@ tags:
   - "原子专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEAPr: Hessian-based Efficient Atomic Expert Pruning in Output Space
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LLIKKE/HEAPr](https://github.com/LLIKKE/HEAPr)  
 **领域**: 模型压缩 / MoE 剪枝  
 **关键词**: Mixture-of-Experts, 模型剪枝, Optimal Brain Surgeon, 二阶信息, 原子专家  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/](https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/)  
 
 ## 一句话总结
 HEAPr 把 MoE 的每个专家拆成不可再分的"原子专家"（W_up/W_gate 的一列 + W_down 的一行），用 Optimal Brain Surgeon 的二阶信息衡量每个原子专家的重要性，并通过"参数空间→输出空间"的两步化简把 Hessian 存储复杂度从 $O(d^4)$ 降到 $O(d^2)$，只需两次前向 + 一次反向即可在小校准集上对全模型原子专家做全局排序剪枝，在 20%~25% 剪枝比下接近无损。

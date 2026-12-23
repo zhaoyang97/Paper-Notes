@@ -14,13 +14,17 @@ tags:
   - "图像修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RestoreGrad: Signal Restoration Using Conditional Denoising Diffusion Models with Jointly Learned Prior
 
 **会议**: ICML2025  
 **arXiv**: [2502.13574](https://arxiv.org/abs/2502.13574)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 信号恢复  
-**关键词**: 扩散模型, 信号恢复, 可学习先验, VAE-DDPM融合, 语音增强, 图像修复
+**关键词**: 扩散模型, 信号恢复, 可学习先验, VAE-DDPM融合, 语音增强, 图像修复  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/](https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/)  
 
 ## 一句话总结
 提出 RestoreGrad 框架，通过 Prior Net 和 Posterior Net 联合学习条件 DDPM 的先验分布（而非固定标准高斯），利用退化信号与干净信号之间的相关性构建更具信息量的先验，在语音增强和图像修复任务上实现 5-10× 更快收敛和 2-2.5× 更少推理步数。

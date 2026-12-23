@@ -15,13 +15,17 @@ tags:
   - "maximum margin"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benefits of Early Stopping in Gradient Descent for Overparameterized Logistic Regression
 
 **会议**: ICML2025  
 **arXiv**: [2502.13283](https://arxiv.org/abs/2502.13283)  
 **代码**: 无（理论工作）  
 **领域**: 优化  
-**关键词**: early stopping, implicit regularization, logistic regression, overparameterization, gradient descent, calibration, maximum margin
+**关键词**: early stopping, implicit regularization, logistic regression, overparameterization, gradient descent, calibration, maximum margin  
+**网页版**: [https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/](https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/)  
 
 ## 一句话总结
 在过参数化逻辑回归中，理论证明了早停梯度下降（early-stopped GD）相比渐近 GD 具有统计优势：早停 GD 是校准且一致的，而渐近 GD 的 logistic risk 趋于无穷且校准误差不消失；同时建立了早停与 $\ell_2$ 正则化之间的定量联系。

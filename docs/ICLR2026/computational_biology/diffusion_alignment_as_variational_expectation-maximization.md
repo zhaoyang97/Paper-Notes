@@ -13,6 +13,9 @@ tags:
   - "mode collapse prevention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Alignment as Variational Expectation-Maximization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Jaewoopudding/dav](https://github.com/Jaewoopudding/dav)  
 **领域**: 计算生物  
 **关键词**: diffusion alignment, expectation-maximization, test-time search, reward optimization, mode collapse prevention  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/](https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/)  
 
 ## 一句话总结
 将扩散模型对齐形式化为变分 EM 算法：E-step 用 test-time search（soft Q 引导 + 重要性采样）探索高奖励多模态轨迹，M-step 通过 forward-KL 蒸馏将搜索结果写入模型参数，在图像生成和 DNA 序列设计上同时实现高奖励和高多样性。

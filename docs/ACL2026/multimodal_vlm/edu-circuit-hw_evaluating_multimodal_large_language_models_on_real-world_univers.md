@@ -13,13 +13,17 @@ tags:
   - "human-in-the-loop"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDU-CIRCUIT-HW: Evaluating Multimodal Large Language Models on Real-World University-Level STEM Student Handwritten Solutions
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.00095](https://arxiv.org/abs/2602.00095)  
 **代码**: 项目站点 + GitHub（论文给出 Project Website / GitHub Repository 链接）  
 **领域**: 多模态 VLM / 教育评测  
-**关键词**: STEM 手写理解、MLLM 评测、auto-grading、识别误差传播、human-in-the-loop
+**关键词**: STEM 手写理解、MLLM 评测、auto-grading、识别误差传播、human-in-the-loop  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/](https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/)  
 
 ## 一句话总结
 作者发布 1,334 条真实大学电路课手写作业的 EDU-CIRCUIT-HW 数据集，并提出"upstream 识别 + downstream 评分"双层评测协议，发现即便最强 MLLM（GPT-5.1 / Gemini-3-Preview）也有 37–85% 样本含识别错误，但仅 7–20% 会传播到评分；通过 LLM-judge 错误模式 + 仅 3.3% 人工兜底的 regrading 模块，可把 point-agreement 从 70 %提升到 76 %。

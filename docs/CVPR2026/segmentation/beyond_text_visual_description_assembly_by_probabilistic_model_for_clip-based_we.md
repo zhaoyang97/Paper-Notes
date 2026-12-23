@@ -13,13 +13,17 @@ tags:
   - "模态鸿沟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text: Visual Description Assembly by Probabilistic Model for CLIP-based Weakly Supervised Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Beyond_Text_Visual_Description_Assembly_by_Probabilistic_Model_for_CLIP-based_CVPR_2026_paper.html)  
 **代码**: 论文称 "Code is available"，未给出明确仓库链接（⚠️ 以原文为准）  
 **领域**: 弱监督语义分割  
-**关键词**: 弱监督语义分割, CLIP, 概率模型/GMM, 视觉原型, 模态鸿沟
+**关键词**: 弱监督语义分割, CLIP, 概率模型/GMM, 视觉原型, 模态鸿沟  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/](https://papernotes.org/CVPR2026/segmentation/beyond_text_visual_description_assembly_by_probabilistic_model_for_clip-based_we/)  
 
 ## 一句话总结
 针对 CLIP-based 弱监督分割中"文本原型与视觉特征存在模态鸿沟、且静态文本无法适配多样实例"的问题，本文用可逆神经网络把 CLIP 视觉特征建模成层级高斯混合模型，从视觉空间里显式解耦出类内属性、按实例响应动态组装成视觉描述原型替代文本查询，并用密度权重自适应回退到文本锚点，在 VOC/COCO 上把单阶段 WSSS 刷到 79.9%/51.4% mIoU 的新 SOTA。

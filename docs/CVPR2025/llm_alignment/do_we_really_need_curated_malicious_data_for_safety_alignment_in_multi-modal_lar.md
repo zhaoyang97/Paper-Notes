@@ -12,13 +12,17 @@ tags:
   - "MLLM safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Really Need Curated Malicious Data for Safety Alignment in Multi-Modal LLMs?
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.10000](https://arxiv.org/abs/2504.10000)  
 **代码**: 无  
 **领域**: LLM对齐 / 多模态安全  
-**关键词**: safety alignment, multi-modal LLM, malicious data curation, MLLM safety
+**关键词**: safety alignment, multi-modal LLM, malicious data curation, MLLM safety  
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/](https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/)  
 
 ## 一句话总结
 探讨多模态大语言模型安全对齐是否真正需要精心策划的恶意数据，发现利用现有良性数据并结合简单的安全微调策略即可实现有效的安全对齐，大幅降低了安全对齐的数据成本。

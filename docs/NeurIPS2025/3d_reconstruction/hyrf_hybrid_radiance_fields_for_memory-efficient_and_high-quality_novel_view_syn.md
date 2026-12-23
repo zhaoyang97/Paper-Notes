@@ -13,13 +13,17 @@ tags:
   - "实时渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyRF: Hybrid Radiance Fields for Memory-efficient and High-quality Novel View Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17083](https://arxiv.org/abs/2509.17083)  
 **代码**: [项目主页](https://wzpscott.github.io/hyrf/)  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 神经辐射场, 混合表示, 模型压缩, 实时渲染
+**关键词**: 3D Gaussian Splatting, 神经辐射场, 混合表示, 模型压缩, 实时渲染  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/](https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/)  
 
 ## 一句话总结
 

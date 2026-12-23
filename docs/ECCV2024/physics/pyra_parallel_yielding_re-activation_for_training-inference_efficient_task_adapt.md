@@ -13,13 +13,17 @@ tags:
   - "训练推理高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PYRA: Parallel Yielding Re-Activation for Training-Inference Efficient Task Adaptation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.09192](https://arxiv.org/abs/2403.09192)  
 **代码**: [https://github.com/THU-MIG/PYRA](https://github.com/THU-MIG/PYRA)  
 **领域**: 物理/科学计算  
-**关键词**: 参数高效微调, 模型压缩, 令牌合并, Vision Transformer, 训练推理高效
+**关键词**: 参数高效微调, 模型压缩, 令牌合并, Vision Transformer, 训练推理高效  
+**网页版**: [https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/](https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)  
 
 ## 一句话总结
 本文提出 PYRA，通过并行生成解耦的自适应调制权重并以 re-activation 策略调节待合并 token 的特征，实现了 Vision Transformer 在下游任务适配时同时兼顾训练效率（仅调 0.4% 参数）和推理效率（约 1.7-3.2 倍加速），性能与不压缩的 PEFT 方法持平甚至更优。

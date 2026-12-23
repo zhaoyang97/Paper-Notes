@@ -13,6 +13,9 @@ tags:
   - "Pointwise 重排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Global Similarity: Multi-Conditional Retrieval for Fine-Grained Cross-Modal Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/EIT-NLP/MCMR  
 **领域**: 细粒度跨模态检索  
 **关键词**: 多条件检索, 跨模态对齐, MLLM 检索, 双证据约束, Pointwise 重排  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_global_similarity_multi-conditional_retrieval_for_fine-grained_cross-moda/)  
 
 ## 一句话总结
 本文提出 MCMR 基准——一个要求"图像与文本上的多个互补条件同时满足才算命中"的细粒度跨模态商品检索数据集，并系统评测了主流 MLLM 检索器与 MLLM-as-Reranker，发现现有检索器擅长粗粒度召回但难以做多条件的精排，而显式逐对验证的 pointwise 重排能大幅提升 top 排序质量。

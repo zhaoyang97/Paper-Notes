@@ -14,13 +14,17 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Near-Optimal Best-of-Both-Worlds Algorithm for Federated Bandits
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Lkndkxeemx](https://openreview.net/forum?id=Lkndkxeemx)  
 **代码**: 待确认（补充材料含源码）  
 **领域**: 在线学习理论 / 多臂赌博机  
-**关键词**: 联邦赌博机, Best-of-Both-Worlds, FTRL, 延迟反馈, 遗憾界
+**关键词**: 联邦赌博机, Best-of-Both-Worlds, FTRL, 延迟反馈, 遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/](https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/)  
 
 ## 一句话总结
 本文提出 FEDFTRL——首个在联邦多臂赌博机里同时对随机环境和对抗环境都拿到近最优个体遗憾界的算法，核心做法是把"去中心化通信带来的信息延迟"重新解释成"延迟反馈赌博机"，再用混合正则器的 FTRL 配上截断损失估计器与偏差记录通信方案，把对抗环境下的遗憾从此前最好的 $O(T^{2/3})$ 压到 $O(T^{1/2})$。

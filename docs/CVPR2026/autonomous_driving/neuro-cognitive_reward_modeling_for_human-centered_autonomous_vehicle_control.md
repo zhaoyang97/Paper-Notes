@@ -13,13 +13,17 @@ tags:
   - "碰撞避免"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-Cognitive Reward Modeling for Human-Centered Autonomous Vehicle Control
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Neuro-Cognitive_Reward_Modeling_for_Human-Centered_Autonomous_Vehicle_Control_CVPR_2026_paper.html)  
 **代码**: 项目页 https://alex95gogo.github.io/Cognitive-Reward/  
 **领域**: 自动驾驶 / 强化学习 / 人类反馈对齐  
-**关键词**: 脑电信号、事件相关电位、认知奖励、RLHF、碰撞避免
+**关键词**: 脑电信号、事件相关电位、认知奖励、RLHF、碰撞避免  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/](https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/)  
 
 ## 一句话总结
 这篇论文用脑电信号（EEG）里的事件相关电位（ERP）作为"人类认知反馈"，训练一个能从场景图像直接预测 ERP 强度的轻量 CNN，把它的输出当作奖励项注入强化学习（TD3），让自动驾驶智能体在紧急制动和左转两个高难度场景里学会更安全、更像人的避撞行为——而且推理时完全不需要再采 EEG。

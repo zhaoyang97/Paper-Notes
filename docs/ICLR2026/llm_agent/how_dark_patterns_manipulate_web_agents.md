@@ -13,6 +13,9 @@ tags:
   - "逆向缩放(Inverse Scaling)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Dark Patterns Manipulate Web Agents
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（DECEPTICON benchmark，含任务与评测代码）  
 **领域**: LLM Agent / Agent Safety / Web Agent Robustness  
 **关键词**: 暗黑模式(Dark Patterns), Web Agent, 红队评测, 对抗鲁棒性, 逆向缩放(Inverse Scaling)  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/](https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/)  
 
 ## 一句话总结
 本文构建 DECEPTICON 基准，证明网页中常见的"暗黑模式"（欺骗性 UI 设计）能在 70%+ 的任务里把前沿 Web Agent 引向违背用户意图的恶意结果（人类仅 31%），且模型越大、推理越多反而越容易被骗，现有防御也难以稳定奏效。

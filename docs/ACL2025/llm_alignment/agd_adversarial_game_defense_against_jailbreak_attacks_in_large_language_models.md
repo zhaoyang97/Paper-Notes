@@ -13,12 +13,16 @@ tags:
   - "内部表示调控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGD: Adversarial Game Defense Against Jailbreak Attacks in Large Language Models
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 对齐RLHF / LLM安全  
-**关键词**: 越狱攻击防御、对抗博弈、注意力权重矫正、纳什均衡、内部表示调控
+**关键词**: 越狱攻击防御、对抗博弈、注意力权重矫正、纳什均衡、内部表示调控  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/](https://papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/)  
 
 ## 一句话总结
 本文提出AGD（Adversarial Game Defense），一种基于对抗博弈的LLM越狱攻击防御方法，通过动态调整模型内部表示在有用性和无害性之间取得平衡，利用IQR异常检测、双层优化博弈和专家模型采样三个阶段显著提升LLM安全性。

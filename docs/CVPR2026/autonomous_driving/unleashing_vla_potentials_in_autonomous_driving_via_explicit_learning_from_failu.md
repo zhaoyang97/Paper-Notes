@@ -12,12 +12,16 @@ tags:
   - "长尾场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing VLA Potentials in Autonomous Driving via Explicit Learning from Failures
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Unleashing_VLA_Potentials_in_Autonomous_Driving_via_Explicit_Learning_from_CVPR_2026_paper.html)  
 **领域**: 自动驾驶 / 视觉-语言-动作 (VLA) / 强化学习  
-**关键词**: VLA、自动驾驶、GRPO、失败反馈、长尾场景
+**关键词**: VLA、自动驾驶、GRPO、失败反馈、长尾场景  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/)  
 
 ## 一句话总结
 ELF-VLA 让自动驾驶 VLA 模型在强化学习卡住（长尾场景里所有 rollout 都拿零分、稀疏奖励无法定位错因）时，用一个教师 VLM 生成「规划/推理/执行」三层结构化失败诊断，引导 student 重采样出高分修正轨迹并回注 GRPO 训练 batch，从而突破性能平台，在 NAVSIM 上把 PDMS 刷到 91.0 的新 SOTA。

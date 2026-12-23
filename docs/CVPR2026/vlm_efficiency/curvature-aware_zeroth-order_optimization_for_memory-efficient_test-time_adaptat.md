@@ -13,6 +13,9 @@ tags:
   - "内存高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Aware Zeroth-Order Optimization for Memory-Efficient Test-Time Adaptation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Hollyming/CAZO  
 **领域**: 模型压缩 / 测试时自适应  
 **关键词**: 零阶优化, 测试时自适应, 曲率感知, Hessian低秩, 内存高效  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/](https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/)  
 
 ## 一句话总结
 针对设备端测试时自适应（TTA）需要省内存的场景，本文用**只做前向、不做反向**的零阶优化（ZO）来微调一个轻量 adapter，并利用「TTA 过程中 Hessian 持续低秩且缓变」这个观察，把各向同性的随机扰动换成**曲率感知的各向异性扰动**，大幅压低 ZO 梯度估计的方差——在 ImageNet-C 上达到 69.0% 的 SOTA，同时比 BP 方法省约 70% 显存。

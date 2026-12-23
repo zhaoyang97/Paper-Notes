@@ -13,6 +13,9 @@ tags:
   - "几何接地分词"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceMoS: Scene-Aware 3D Human Motion Synthesis by Planning with Geometry-Grounded Tokens
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://anindita127.github.io/SceMoS  
 **领域**: 人体理解  
 **关键词**: 场景感知运动合成, 人-场景交互, BEV, 高度图, 几何接地分词  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/](https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/)  
 
 ## 一句话总结
 SceMoS 用两种轻量级 2D 场景线索取代昂贵的 3D 体素/点云监督——鸟瞰图 DINOv2 特征做全局语义规划、局部 2D 高度图把表面物理直接焊进运动 token 词表，从而在 TRUMANS 上达到 SOTA 的运动真实度与接触精度，同时把场景编码的可训练参数砍掉一个数量级（约 4M vs 约 50M）。

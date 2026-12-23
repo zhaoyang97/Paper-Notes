@@ -13,6 +13,9 @@ tags:
   - "固定预算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multi-objective Prompt Optimization via Pure-exploration Bandits
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未开源）  
 **领域**: LLM NLP / Prompt Optimization  
 **关键词**: 多目标提示优化, 纯探索Bandit, 约束最优提示, Pareto前沿, 固定预算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/](https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/)  
 
 ## 一句话总结
 这篇论文把“提示词选择”从单指标优化扩展到多目标固定预算优化，基于纯探索 bandit 提出 GENSEC 与 GENPSI 两类算法，在摘要任务中显著优于均匀采样基线，并给出线性结构下的误差上界。  

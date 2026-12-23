@@ -13,13 +13,17 @@ tags:
   - "一致性损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Brain Surface and Volume Registration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7FvUJu63zq](https://openreview.net/forum?id=7FvUJu63zq)  
 **代码**: https://github.com/mabulnaga/neuralign  
 **领域**: 医学图像  
-**关键词**: 脑MRI配准, 皮层表面配准, 球面配准, 可微形变, 一致性损失
+**关键词**: 脑MRI配准, 皮层表面配准, 球面配准, 可微形变, 一致性损失  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/](https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/)  
 
 ## 一句话总结
 NeurAlign 用一个共享框架同时训练「体积配准网络」和「球面配准网络」，并通过一条皮层一致性损失把两者耦合起来，让脑 MRI 的皮层（表面）和皮层下（体积）结构在一次前向中被一致地对齐，推理时只需一张 MRI、不需要网格或分割，配准精度（皮层 Dice 最高 +7 分）和速度（比标准方法 CVS 快几个数量级）都显著领先。

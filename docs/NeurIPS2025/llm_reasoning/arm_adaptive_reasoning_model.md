@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARM: Adaptive Reasoning Model
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.20258](https://arxiv.org/abs/2505.20258)  
 **代码**: [https://team-arm.github.io/arm](https://team-arm.github.io/arm)  
 **领域**: LLM推理效率 / 强化学习  
-**关键词**: 自适应推理, 过度思考, GRPO, 推理格式选择, 测试时计算
+**关键词**: 自适应推理, 过度思考, GRPO, 推理格式选择, 测试时计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/](https://papernotes.org/NeurIPS2025/llm_reasoning/arm_adaptive_reasoning_model/)  
 
 ## 一句话总结
 ARM 通过让模型自适应地选择四种推理格式（直接回答、短CoT、代码、长CoT），配合改进的 Ada-GRPO 训练算法解决 format collapse 问题，在保持与纯长CoT模型持平的准确率的同时平均节省 ~30% token，最多节省 ~70%。

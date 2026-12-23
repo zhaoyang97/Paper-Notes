@@ -13,13 +13,17 @@ tags:
   - "优化视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying LLM Thought from Lens of Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bOMQmyR492](https://openreview.net/forum?id=bOMQmyR492)  
 **代码**: https://github.com/open-compass/RePro  
 **领域**: LLM推理 / 强化学习  
-**关键词**: 长思维链, 过程级奖励, RLVR, 过度思考, 优化视角
+**关键词**: 长思维链, 过程级奖励, RLVR, 过度思考, 优化视角  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/](https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/)  
 
 ## 一句话总结
 本文把长思维链（CoT）的推理过程类比成一次"梯度下降"，提出 REPRO：用模型对正确答案的对数似然作为代理目标函数，沿推理轨迹打两个分（增量分 + 稳定分）合成过程级奖励，插进 RLVR 训练，从而在数学/科学/代码多个 benchmark 上一致提升推理精度并显著压缩"过度思考"的冗余 token。

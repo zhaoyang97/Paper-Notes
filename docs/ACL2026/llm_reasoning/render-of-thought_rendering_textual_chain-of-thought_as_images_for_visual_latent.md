@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2601.14750](https://arxiv.org/abs/2601.14750)  
 **代码**: [TencentBAC/RoT](https://github.com/TencentBAC/RoT)  
 **领域**: LLM推理  
-**关键词**: 链式思维压缩, 视觉潜空间推理, 文本渲染为图像, CoT token压缩, 自蒸馏
+**关键词**: 链式思维压缩, 视觉潜空间推理, 文本渲染为图像, CoT token压缩, 自蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/](https://papernotes.org/ACL2026/llm_reasoning/render-of-thought_rendering_textual_chain-of-thought_as_images_for_visual_latent/)  
 
 ## 一句话总结
 

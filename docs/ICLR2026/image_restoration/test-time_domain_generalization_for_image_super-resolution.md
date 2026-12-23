@@ -13,13 +13,17 @@ tags:
   - "投票选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Domain Generalization for Image Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jBuMH3DOPQ](https://openreview.net/forum?id=jBuMH3DOPQ)  
 **代码**: https://github.com/ZaizuoTang/MC-TTDG  
 **领域**: 图像超分辨率 / 测试时域泛化 / 底层视觉  
-**关键词**: 测试时域泛化, 图像超分, 多码本, 像素级特征迁移, 投票选择
+**关键词**: 测试时域泛化, 图像超分, 多码本, 像素级特征迁移, 投票选择  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/)  
 
 ## 一句话总结
 针对超分这类像素级任务，本文提出 MC-TTDG：在源域上学一组「域不变码本 + 多个域专属码本」，测试时把目标域特征逐像素最近邻替换成码字来完成细粒度迁移，并用投票策略选出最合适的域专属码本，从而无需在目标域微调就显著提升了超分网络的跨域性能。

@@ -13,12 +13,16 @@ tags:
   - "版权保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/self_supervised/zipfian_adaptive_loss_for_neural_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/self_supervised/zipfian_adaptive_loss_for_neural_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoT-Pass: Long-term-robust Image Watermarking for Image to Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2509.17773](https://arxiv.org/abs/2509.17773)  
 **领域**: 自监督学习  
 **关键词**: 图像水印, I2V生成, 长时间鲁棒性, 时序反演, 版权保护  
+**网页版**: [https://papernotes.org/ECCV2026/self_supervised/zipfian_adaptive_loss_for_neural_compression/](https://papernotes.org/ECCV2026/self_supervised/zipfian_adaptive_loss_for_neural_compression/)  
 
 ## 一句话总结
 LoT-Pass 提出双向鲁棒策略——训练阶段用时序演变模拟主动扩大水印的鲁棒距离，推理阶段用光流反演把严重漂移帧"拉回"可提取状态——首次在 I2V 生成场景下实现超过 95% 的视频级水印提取准确率。

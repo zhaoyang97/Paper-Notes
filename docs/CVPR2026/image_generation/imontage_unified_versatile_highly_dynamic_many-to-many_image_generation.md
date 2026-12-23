@@ -13,13 +13,17 @@ tags:
   - "数据 curation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iMontage: Unified, Versatile, Highly Dynamic Many-to-many Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_iMontage_Unified_Versatile_Highly_Dynamic_Many-to-many_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://kr1sjfu.github.io/iMontage-web/ （承诺开源代码与权重）  
 **领域**: 图像生成  
-**关键词**: 多对多生成, 视频扩散先验, 统一图像生成, RoPE, 数据 curation
+**关键词**: 多对多生成, 视频扩散先验, 统一图像生成, RoPE, 数据 curation  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/](https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/)  
 
 ## 一句话总结
 iMontage 把预训练视频扩散模型（HunyuanVideo）改造成"接受任意张参考图、按指令吐出任意张高动态输出图"的统一生成器，靠一套几乎不动原网络的 Marginal RoPE（把输入/输出图当作视频序列两端的"伪帧"）保住运动先验、又打破连续帧的动态局限，在图像编辑、多对一生成、故事板生成上拿到开源最优。

@@ -14,13 +14,17 @@ tags:
   - "aerial imagery"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACPV-Net: All-Class Polygonal Vectorization for Seamless Vector Map Generation from Aerial Imagery
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16616](https://arxiv.org/abs/2603.16616)  
 **代码**: [HeinzJiao/ACPV-Net](https://github.com/HeinzJiao/ACPV-Net)  
 **领域**: 遥感  
-**关键词**: polygonal vectorization, vector map generation, planar partition, conditional diffusion, topological consistency, aerial imagery
+**关键词**: polygonal vectorization, vector map generation, planar partition, conditional diffusion, topological consistency, aerial imagery  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/](https://papernotes.org/CVPR2026/remote_sensing/acpv-net_all-class_polygonal_vectorization_for_seamless_vector_map_generation_fr/)  
 
 ## 一句话总结
 

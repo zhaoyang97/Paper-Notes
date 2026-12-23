@@ -13,13 +13,17 @@ tags:
   - "长度约束提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2-Router: A New Paradigm for LLM Routing with Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02823](https://arxiv.org/abs/2602.02823)  
 **代码**: https://github.com/UCF-ML-Research/R2-Router (有)  
 **领域**: LLM推理 / LLM路由 / 推理时计算  
-**关键词**: LLM 路由, 输出长度预算, 质量-成本曲线, 推理式路由, 长度约束提示
+**关键词**: LLM 路由, 输出长度预算, 质量-成本曲线, 推理式路由, 长度约束提示  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/)  
 
 ## 一句话总结
 本文提出 R2-Router，把"输出 token 预算"从被动估计量改造成可控变量，让路由器在 (LLM, 预算) 联合空间里搜索，用一个轻量的多头质量预测器把每个 LLM 从一个静态点扩展成一条质量-成本曲线，从而以 4–5× 更低的成本达到与现有路由器相当的质量。

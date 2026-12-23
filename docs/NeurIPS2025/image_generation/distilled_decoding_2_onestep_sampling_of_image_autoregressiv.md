@@ -12,13 +12,17 @@ tags:
   - "条件分数蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilled Decoding 2: One-step Sampling of Image Auto-regressive Models with Conditional Score Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21003](https://arxiv.org/abs/2510.21003)  
 **代码**: [GitHub](https://github.com/imagination-research/Distilled-Decoding-2)  
 **领域**: 图像生成 / 模型加速  
-**关键词**: 自回归模型加速, 一步生成, 分数蒸馏, 条件分数蒸馏, 图像生成
+**关键词**: 自回归模型加速, 一步生成, 分数蒸馏, 条件分数蒸馏, 图像生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/](https://papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/)  
 
 ## 一句话总结
 

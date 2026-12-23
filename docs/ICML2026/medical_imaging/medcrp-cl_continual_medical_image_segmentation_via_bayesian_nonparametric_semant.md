@@ -13,13 +13,17 @@ tags:
   - "EWC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCRP-CL: Continual Medical Image Segmentation via Bayesian Nonparametric Semantic Modality Discovery
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20297](https://arxiv.org/abs/2605.20297)  
 **代码**: https://github.com/zygao930/MedCRP-CL (有)  
 **领域**: 医学图像分割 / 持续学习  
-**关键词**: 持续学习, 医学图像分割, 中国餐馆过程, LoRA, EWC
+**关键词**: 持续学习, 医学图像分割, 中国餐馆过程, LoRA, EWC  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/](https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/)  
 
 ## 一句话总结
 用中国餐馆过程 (CRP) 对临床文本 prompt 做在线贝叶斯非参数聚类，自动发现"语义模态"，再为每个语义模态分配独立 LoRA 适配器并配合模态内 EWC，在 16 个医学分割任务上把 Dice 推到 73.3% 同时遗忘率降到 4.1%，参数仅为 MoE 基线的 1/6。

@@ -13,13 +13,17 @@ tags:
   - "版权保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoisePrints: Distortion-Free Watermarks for Authorship in Private Diffusion Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gwHCXvPDBd](https://openreview.net/forum?id=gwHCXvPDBd)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 扩散模型水印, 作者身份验证, 随机种子, 零知识证明, 版权保护
+**关键词**: 扩散模型水印, 作者身份验证, 随机种子, 零知识证明, 版权保护  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/](https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/)  
 
 ## 一句话总结
 NoisePrints 把扩散模型生成时的随机种子当作天然作者指纹，通过哈希种子生成初始噪声并与生成内容的 VAE latent 做相关性验证，在不改模型、不改采样、不做反演的前提下实现图像和视频生成内容的轻量级作者身份验证。

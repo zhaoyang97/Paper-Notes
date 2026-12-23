@@ -13,13 +13,17 @@ tags:
   - "行为正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient and Expressive Offline RL via Flow-Anchored Noise-conditioned Q-Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01663](https://arxiv.org/abs/2605.01663)  
 **代码**: https://github.com/brianlsy98/FAN (有)  
 **领域**: 强化学习 / 离线 RL / 生成式策略  
-**关键词**: 离线RL, Flow Matching策略, 分布式critic, 噪声条件Q学习, 行为正则化
+**关键词**: 离线RL, Flow Matching策略, 分布式critic, 噪声条件Q学习, 行为正则化  
+**网页版**: [https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/](https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/)  
 
 ## 一句话总结
 本文提出 FAN：把"昂贵的生成式策略 + 分布式 critic"压缩到"单步 flow 锚定 + 单噪声样本 critic"——用 Flow Anchoring 在一次 flow 评估内完成行为正则化，用 noise-conditioned critic 把 quantile 多样本替换成单 Gaussian 噪声样本，在 D4RL/OGBench 上做到 SOTA 性能同时训练比同类分布式方法快 5-14×。

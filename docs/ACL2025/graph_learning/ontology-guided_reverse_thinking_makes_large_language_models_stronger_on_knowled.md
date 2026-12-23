@@ -13,13 +13,17 @@ tags:
   - "标签推理路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ontology-Guided Reverse Thinking Makes Large Language Models Stronger on Knowledge Graph Question Answering
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11491](https://arxiv.org/abs/2502.11491)  
 **代码**: 无  
 **领域**: 图学习  
-**关键词**: 知识图谱问答, 本体引导, 逆向推理, LLM, 标签推理路径
+**关键词**: 知识图谱问答, 本体引导, 逆向推理, LLM, 标签推理路径  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/](https://papernotes.org/ACL2025/graph_learning/ontology-guided_reverse_thinking_makes_large_language_models_stronger_on_knowled/)  
 
 ## 一句话总结
 

@@ -12,6 +12,9 @@ tags:
   - "推理驱动幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalluGuard: Demystifying Data-Driven and Reasoning-Driven Hallucinations in LLMs
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 已开源（HalluGuard，论文中给出链接）  
 **领域**: 大模型幻觉检测 / 可信 LLM  
 **关键词**: 幻觉检测, Neural Tangent Kernel, 幻觉风险界, 数据驱动幻觉, 推理驱动幻觉  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/](https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/)  
 
 ## 一句话总结
 本文提出统一的「幻觉风险界（Hallucination Risk Bound）」理论框架，把 LLM 幻觉风险用三角不等式分解为**数据驱动项**（训练期表示偏差）与**推理驱动项**（解码期不稳定），并据此设计无需外部参考、无需幻觉标注的 NTK 谱代理分数 HalluGuard，在 10 个基准、11 个基线、9 个骨干上一致取得 SOTA。

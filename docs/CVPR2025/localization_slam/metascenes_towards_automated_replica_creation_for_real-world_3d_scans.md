@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaScenes: Towards Automated Replica Creation for Real-world 3D Scans
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.02388](https://arxiv.org/abs/2505.02388)  
 **代码**: [https://meta-scenes.github.io/](https://meta-scenes.github.io/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D场景重建, 真实到仿真, 资产替换, 多模态对齐, 具身智能
+**关键词**: 3D场景重建, 真实到仿真, 资产替换, 多模态对齐, 具身智能  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/](https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/)  
 
 ## 一句话总结
 MetaScenes 构建了一个大规模可仿真3D场景数据集（15366个物体, 831类），通过从真实扫描中自动替换物体资产实现 Real-to-Sim 转换，并提出多模态对齐模型 Scan2Sim 实现自动化资产选择，在场景合成和VLN跨域迁移任务上验证了数据集的价值。

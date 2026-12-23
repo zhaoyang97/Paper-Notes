@@ -13,6 +13,9 @@ tags:
   - "动态提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/caoyunkang/AdaCLIP](https://github.com/caoyunkang/AdaCLIP) (开源，298⭐)  
 **领域**: 医学图像  
 **关键词**: 零样本异常检测, CLIP, 可学习提示, 静态提示, 动态提示  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)  
 
 ## 一句话总结
 在CLIP中同时引入静态（全局共享）和动态（逐图生成）两种可学习提示，用辅助异常检测数据训练后，在14个工业+医学异常检测数据集上实现零样本SOTA，核心在于"任务级+实例级"双层自适应的混合提示设计。

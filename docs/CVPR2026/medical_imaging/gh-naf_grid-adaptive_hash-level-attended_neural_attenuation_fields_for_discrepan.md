@@ -13,6 +13,9 @@ tags:
   - "投影差异建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GH-NAF: Grid-Adaptive Hash-Level-Attended Neural Attenuation Fields for Discrepancy-Aware CBCT
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/seongje-oh/GH-NAF  
 **领域**: 医学图像  
 **关键词**: 稀疏视角CBCT重建, 神经衰减场, 多分辨率哈希编码, 哈希层级注意力, 投影差异建模  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/](https://papernotes.org/CVPR2026/medical_imaging/gh-naf_grid-adaptive_hash-level-attended_neural_attenuation_fields_for_discrepan/)  
 
 ## 一句话总结
 GH-NAF 给基于哈希编码的 NeRF 式 CBCT 重建加上一个"按空间位置自适应挑选哈希分辨率层级"的注意力机制，并配合可微的投影差异校正渲染和不确定性加权监督，让模型在均匀组织里压低高频、在结构边界处保留细节，从而在真实 CBCT 上同时改善材料内对比度和边界清晰度。

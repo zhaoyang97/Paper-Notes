@@ -13,13 +13,17 @@ tags:
   - "Wiktionary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In the LLM Era, Word Sense Induction Remains Unsolved
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2603.11686](https://arxiv.org/abs/2603.11686)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 词义归纳, 词义消歧, LLM, 聚类, Wiktionary
+**关键词**: 词义归纳, 词义消歧, LLM, 聚类, Wiktionary  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/](https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/)  
 
 ## 一句话总结
 

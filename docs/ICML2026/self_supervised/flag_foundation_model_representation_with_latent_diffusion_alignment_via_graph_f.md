@@ -13,13 +13,17 @@ tags:
   - "基因基础模型对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLAG: Foundation Model Representation with Latent Diffusion Alignment via Graph for Spatial Gene Expression Prediction
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18055](https://arxiv.org/abs/2605.18055)  
 **代码**: https://github.com/darkflash03/FLAG  
 **领域**: 医学图像 / 空间转录组 / 扩散模型  
-**关键词**: 空间转录组, 病理 H&E, 潜在扩散, 图编码器, 基因基础模型对齐
+**关键词**: 空间转录组, 病理 H&E, 潜在扩散, 图编码器, 基因基础模型对齐  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/](https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/)  
 
 ## 一句话总结
 FLAG 把"从 H&E 病理图预测空间基因表达"重新表述为结构化分布生成问题，用一个固定的空间图编码器把组织拓扑压成条件向量，再用 DiT 在基因维度去噪，并通过基因基础模型 (GFM) 的中间层对齐注入基因-基因调控先验，从而在保持 PCC/MSE 竞争力的同时把基因结构相关性 (GSC) 和空间结构相关性 (SSC) 拉到新的高度。

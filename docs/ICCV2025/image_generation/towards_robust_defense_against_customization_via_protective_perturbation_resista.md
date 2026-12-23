@@ -13,13 +13,17 @@ tags:
   - "adversarial attack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Defense against Customization via Protective Perturbation Resistant to Diffusion-based Purification
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.13922](https://arxiv.org/abs/2509.13922)  
 **代码**: 无（未提及）  
 **领域**: 图像生成 / 对抗防御 / 扩散模型安全  
-**关键词**: Protective Perturbation, Anti-Purification, DreamBooth, Diffusion Purification, adversarial attack
+**关键词**: Protective Perturbation, Anti-Purification, DreamBooth, Diffusion Purification, adversarial attack  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/](https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/)  
 
 ## 一句话总结
 提出 AntiPure，一种针对扩散模型净化（purification）过程的对抗扰动方法，通过 Patch-wise Frequency Guidance 和 Erroneous Timestep Guidance 两种引导机制，生成在净化后仍能持续干扰定制化微调的保护性扰动，在"净化-定制化"工作流中全面超越现有防护方法。

@@ -14,13 +14,17 @@ tags:
   - "Offline-to-Online RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Trust Bellman Updates: Selective State-Adaptive Regularization for Offline RL
 
 **会议**: ICML2025  
 **arXiv**: [2505.19923](https://arxiv.org/abs/2505.19923)  
 **代码**: [QinwenLuo/SSAR](https://github.com/QinwenLuo/SSAR)  
 **领域**: 离线强化学习 (Offline RL)  
-**关键词**: 离线RL, 状态自适应正则化, 选择性约束, 值函数正则化, 策略约束, Offline-to-Online RL
+**关键词**: 离线RL, 状态自适应正则化, 选择性约束, 值函数正则化, 策略约束, Offline-to-Online RL  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/](https://papernotes.org/ICML2025/reinforcement_learning/learning_to_trust_bellman_updates_selective_state-adaptive_regularization_for_of/)  
 
 ## 一句话总结
 提出选择性状态自适应正则化（SSAR），用神经网络为每个状态动态生成正则化系数，并仅在高质量动作上施加约束，统一了CQL（值正则化）和TD3+BC（策略约束）两大离线RL范式，在D4RL离线和O2O场景均大幅超越基线。

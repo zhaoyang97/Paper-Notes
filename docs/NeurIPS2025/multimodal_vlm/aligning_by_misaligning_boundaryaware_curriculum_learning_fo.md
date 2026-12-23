@@ -13,13 +13,17 @@ tags:
   - "boundary-aware sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning by Misaligning: Boundary-aware Curriculum Learning for Multimodal Alignment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08399](https://arxiv.org/abs/2511.08399)  
 **代码**: 未公开  
 **领域**: 多模态VLM  
-**关键词**: multimodal alignment, 对比学习, 课程学习, 困难负样本, boundary-aware sampling
+**关键词**: multimodal alignment, 对比学习, 课程学习, 困难负样本, boundary-aware sampling  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/](https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/)  
 
 ## 一句话总结
 提出 BACL（Boundary-Aware Curriculum with Local Attention），通过可学习的边界感知负样本采样器（由易到难课程学习）+ 对比局部注意力损失（定位 token 级 mismatch），在 LAION-400M 上为 CLIP 带来 +32% R@1 提升，并在四个大规模基准上取得 SOTA。

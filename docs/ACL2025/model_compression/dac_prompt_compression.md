@@ -13,13 +13,17 @@ tags:
   - "long context"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAC: A Dynamic Attention-aware Approach for Task-Agnostic Prompt Compression
 
 **会议**: ACL 2025  
 **arXiv**: [2507.11942](https://arxiv.org/abs/2507.11942)  
 **代码**: [https://github.com/QQQ-yi/DAC](https://github.com/QQQ-yi/DAC)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: prompt compression, attention score, information entropy, task-agnostic, long context
+**关键词**: prompt compression, attention score, information entropy, task-agnostic, long context  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/](https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/)  
 
 ## 一句话总结
 DAC 提出动态注意力感知的 prompt 压缩方法，通过融合信息熵和注意力分数作为 token 重要性度量，并动态感知压缩过程中的熵偏移来进行细粒度压缩，在 LongBench 上比 SOTA 方法提升平均 1.33 分。

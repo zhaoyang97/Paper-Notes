@@ -13,13 +13,17 @@ tags:
   - "multi-objective optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Parameter to Representation: A Closed-Form Approach for Controllable Model Merging
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10943](https://arxiv.org/abs/2511.10943)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: model merging, controllable merging, Pareto front, representation correction, multi-objective optimization
+**关键词**: model merging, controllable merging, Pareto front, representation correction, multi-objective optimization  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/](https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/)  
 
 ## 一句话总结
 提出 ReACT，将可控模型合并从参数空间优化转移到表征空间校正，通过闭式解实现任意用户偏好下的 Pareto 最优模型即时生成，比现有方法快 36-208 倍且性能更优。

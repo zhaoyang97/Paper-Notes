@@ -13,13 +13,17 @@ tags:
   - "过拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Data Analysis for Growing Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.13375](https://arxiv.org/abs/2405.13375)  
 **代码**: 无  
 **领域**: 机器学习理论  
-**关键词**: 自适应数据分析, 差分隐私, 泛化界, 动态数据, 过拟合
+**关键词**: 自适应数据分析, 差分隐私, 泛化界, 动态数据, 过拟合  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/](https://papernotes.org/NeurIPS2025/learning_theory/adaptive_data_analysis_for_growing_data/)  
 
 ## 一句话总结
 本文首次给出了动态增长数据上自适应分析的泛化界，允许分析者根据数据规模自适应调度查询，并通过时变经验精度界和差分隐私机制实现随数据积累越来越紧的泛化保证。

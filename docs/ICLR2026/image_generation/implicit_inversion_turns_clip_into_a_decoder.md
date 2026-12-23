@@ -14,12 +14,16 @@ tags:
   - "判别模型的生成能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Inversion turns CLIP into a Decoder
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/OmnAI-Lab/implicit-inversion](https://github.com/OmnAI-Lab/implicit-inversion)  
 **领域**: 图像生成 / Text-to-Image  
 **关键词**: CLIP 反演, 隐式神经表示 (INR), 文生图, 模态鸿沟, 频率感知, 判别模型的生成能力  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/](https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/)  
 
 ## 一句话总结
 不训练任何生成解码器、也不微调 CLIP，仅靠"反演"一个**冻结的 CLIP 图像编码器**——用频率感知的隐式神经表示（INR）从一个文本嵌入反推出图像，就能实现文生图、风格迁移和图像重建，揭示判别模型里藏着尚未被利用的生成能力。

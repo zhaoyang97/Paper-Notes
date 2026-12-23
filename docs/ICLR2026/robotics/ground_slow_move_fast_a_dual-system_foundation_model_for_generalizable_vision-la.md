@@ -13,6 +13,9 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground Slow, Move Fast: A Dual-System Foundation Model for Generalizable Vision-Language Navigation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [InternNav (InternVLA-N1)](https://github.com/InternRobotics/InternNav)  
 **领域**: 具身导航 / 视觉语言导航 (VLN) / 双系统 VLA  
 **关键词**: Vision-Language Navigation, Dual-System, Diffusion Policy, Pixel Goal, Flow Matching  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/](https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/)  
 
 ## 一句话总结
 DualVLN（InternVLA-N1）把视觉语言导航拆成「慢系统」7B VLM 做像素目标 grounding + 「快系统」轻量扩散策略生成连续轨迹，两系统异步运行，在 VLN-CE / VLN-PE 上全面刷新 SOTA 并实现真机动态避障。

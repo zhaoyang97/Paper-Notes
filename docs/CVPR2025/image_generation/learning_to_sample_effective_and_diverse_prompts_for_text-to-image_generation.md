@@ -13,13 +13,17 @@ tags:
   - "概率推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Sample Effective and Diverse Prompts for Text-to-Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.11477](https://arxiv.org/abs/2502.11477)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 提示词优化, GFlowNets, 文本到图像生成, 多样性, 概率推断
+**关键词**: 提示词优化, GFlowNets, 文本到图像生成, 多样性, 概率推断  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/learning_to_sample_effective_and_diverse_prompts_for_text-to-image_generation/)  
 
 ## 一句话总结
 提出PAG（Prompt Adaptation with GFlowNets），将提示词适配重新定义为概率推断问题，利用GFlowNets从奖励分布中采样而非最大化奖励，结合流重激活、奖励优先采样和奖励分解三大技术解决模式坍塌问题，生成既高质量又多样化的文本到图像提示词。

@@ -13,13 +13,17 @@ tags:
   - "learned image compression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Stereo Image Compression with Cross-Dimensional Entropy Model
 
 **会议**: ECCV2024  
 **arXiv**: [2407.10632](https://arxiv.org/abs/2407.10632)  
 **代码**: [GitHub](https://github.com/LIUZhening111/BiSIC)  
 **领域**: 模型压缩  
-**关键词**: stereo image compression, bidirectional coding, 3D convolution, cross-dimensional entropy model, learned image compression
+**关键词**: stereo image compression, bidirectional coding, 3D convolution, cross-dimensional entropy model, learned image compression  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/](https://papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)  
 
 ## 一句话总结
 

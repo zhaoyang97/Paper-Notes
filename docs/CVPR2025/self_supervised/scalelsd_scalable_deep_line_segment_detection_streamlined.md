@@ -12,13 +12,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleLSD: Scalable Deep Line Segment Detection Streamlined
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.09369](https://arxiv.org/abs/2506.09369)  
 **代码**: [https://github.com/ant-research/scalelsd](https://github.com/ant-research/scalelsd)  
 **领域**: 自监督学习 / 底层视觉  
-**关键词**: 线段检测, 自监督学习, HAT场, 大规模训练, 伪标签
+**关键词**: 线段检测, 自监督学习, HAT场, 大规模训练, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/](https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/)  
 
 ## 一句话总结
 

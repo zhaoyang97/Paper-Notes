@@ -12,13 +12,17 @@ tags:
   - "semantic representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Slowness in Central Vision Drives Semantic Object Learning
 
 **会议**: ICLR2026  
 **arXiv**: [2602.04462](https://arxiv.org/abs/2602.04462)  
 **代码**: 无  
 **领域**: 自监督  
-**关键词**: central vision, temporal slowness, self-supervised learning, Ego4D, semantic representation
+**关键词**: central vision, temporal slowness, self-supervised learning, Ego4D, semantic representation  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/](https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/)  
 
 ## 一句话总结
 通过模拟人类中央视觉（注视点裁剪）和时间慢性原则（时间对比学习），在 Ego4D 数据上训练 SSL 模型，发现两者组合能有效提升语义对象表征——中央视觉强化前景提取，时间慢性在注视凝视期间蒸馏语义信息。

@@ -12,13 +12,17 @@ tags:
   - "gated delta rule"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDKVM: Echocardiography Video Segmentation via Spatiotemporal Key-Value Memory with Gated Delta Rule
 
 **会议**: ICCV 2025  
 **arXiv**: [2512.10252](https://arxiv.org/abs/2512.10252)  
 **代码**: [https://github.com/wangrui2025/GDKVM](https://github.com/wangrui2025/GDKVM)  
 **领域**: 医学图像  
-**关键词**: echocardiography segmentation, linear attention, key-value memory, gated delta rule, video segmentation
+**关键词**: echocardiography segmentation, linear attention, key-value memory, gated delta rule, video segmentation  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/](https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/)  
 
 ## 一句话总结
 

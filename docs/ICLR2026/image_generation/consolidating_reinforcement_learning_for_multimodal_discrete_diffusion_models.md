@@ -13,13 +13,17 @@ tags:
   - "文图对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consolidating Reinforcement Learning for Multimodal Discrete Diffusion Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9nxCJP4q0i](https://openreview.net/forum?id=9nxCJP4q0i)  
 **代码**: https://github.com/martian422/MaskGRPO  
 **领域**: 扩散模型 / 多模态生成  
-**关键词**: 离散扩散、GRPO、强化学习、重要性采样、文图对齐
+**关键词**: 离散扩散、GRPO、强化学习、重要性采样、文图对齐  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/)  
 
 ## 一句话总结
 本文提出 MaskGRPO，第一个能稳定扩展到多模态离散扩散模型（DDM）的 GRPO 强化学习框架：先为 DDM 的不可解似然给出一套可计算的重要性估计与 KL 近似，再按"语言/视觉"两类模态分别定制反掩码（re-mask）与采样策略——文本用淡出式 AR 反掩码、图像用高截断随机反掩码加 emerge 采样器，在数学推理、代码、文图生成上把 RL 收益几乎翻倍，同时训练提速最多 30%。

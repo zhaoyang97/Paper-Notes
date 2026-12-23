@@ -13,13 +13,17 @@ tags:
   - "去模糊"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CL-DPS: A Contrastive Learning Approach to Blind Nonlinear Inverse Problem Solving via Diffusion Posterior Sampling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KoLYNHJRBY](https://openreview.net/forum?id=KoLYNHJRBY)  
 **代码**: https://anonymous.4open.science/r/CL-DPS-4F5D （匿名仓）  
 **领域**: 扩散模型 / 图像复原 / 逆问题求解  
-**关键词**: 盲逆问题, 非线性算子, 扩散后验采样, 对比学习, 去模糊
+**关键词**: 盲逆问题, 非线性算子, 扩散后验采样, 对比学习, 去模糊  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/](https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/)  
 
 ## 一句话总结
 CL-DPS 用一个离线训练的对比学习编码器去近似扩散后验采样里那个棘手的似然项 $p(y\mid x_t)$，从而在**不知道、也不估计测量算子参数**的前提下，第一次让扩散模型能解盲**非线性**逆问题（如旋转模糊、缩放模糊），在这些任务上现有方法全部崩溃而它能干净复原，同时在线性盲去模糊上也保持竞争力。

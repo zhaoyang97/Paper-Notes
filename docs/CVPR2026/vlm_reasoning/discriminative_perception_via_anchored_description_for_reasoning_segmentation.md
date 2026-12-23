@@ -15,6 +15,9 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPAD: Discriminative Perception via Anchored Description for Reasoning Segmentation
 
 **会议**: CVPR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/mrazhou/DPAD](https://github.com/mrazhou/DPAD)  
 **领域**: 推理分割  
 **关键词**: [推理分割, 强化学习, GRPO, 判别性感知, CLIP, 锚定描述, 奖励设计]  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/](https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/)  
 
 ## 一句话总结
 针对推理分割(RS)中RL+GRPO训练的geometric reward无法约束reasoning chain是否聚焦目标unique attributes的问题，提出DPAD方法：MLLM生成reasoning chain+geometric localization+anchored description，引入基于CLIP的Discriminative Perception Reward比较description与ROI/AOI的相似度差异，迫使caption更具判别性从而间接约束推理链聚焦目标，ReasonSeg上cIoU提升3.09%且推理链长度减少42%。

@@ -13,6 +13,9 @@ tags:
   - "language neutrality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/langsamp_multilingual_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/langsamp_multilingual_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangSAMP: Language-Script Aware Multilingual Pretraining
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/cisnlp/LangSAMP)  
 **领域**: 多语言翻译  
 **关键词**: multilingual pretraining, language embedding, script embedding, crosslingual transfer, language neutrality  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/langsamp_multilingual_pretraining/](https://papernotes.org/ACL2025/multilingual_mt/langsamp_multilingual_pretraining/)  
 
 ## 一句话总结
 提出 LangSAMP 方法，在多语言预训练中将语言和文字系统 (script) embedding 添加到 Transformer 输出端（而非输入端），使模型主干学到更语言中立的表示，在 500+ 语言的零样本跨语言迁移中一致优于基线。

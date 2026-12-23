@@ -13,12 +13,16 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TandemFoilSet: Datasets for Flow Field Prediction of Tandem-Airfoil Through the Reuse of Single Airfoils
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4Z0P4Nbosn](https://openreview.net/forum?id=4Z0P4Nbosn)  
 **领域**: 科学机器学习 / CFD 流场预测 / 数据集  
-**关键词**: 串列翼型, 流场预测, 课程学习, 残差训练, 图神经网络
+**关键词**: 串列翼型, 流场预测, 课程学习, 残差训练, 图神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/](https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/)  
 
 ## 一句话总结
 本文发布了首个**串列翼型（tandem-airfoil）流场预测数据集 TandemFoilSet**（8104 个 CFD 算例，其中 4152 个为串列构型，并配对了对应的单翼型数据），并提供了一套以"复用单翼型数据"为核心的课程学习 benchmark——用自由来流（freestream）作物理先验做残差预训练、把多个单翼型预测做平滑融合（smooth-combining）当估计场、再用多网络（multi-NN）分域推理，平均把 GNN baseline 的预测误差降低约 65%。

@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuetGraph: Coarse-to-Fine Knowledge Graph Reasoning with Dual-Pathway Global-Local Fusion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.11229](https://arxiv.org/abs/2507.11229)  
 **代码**: [https://github.com/USTC-DataDarknessLab/DuetGraph](https://github.com/USTC-DataDarknessLab/DuetGraph)  
 **领域**: 图学习  
-**关键词**: 知识图谱推理, 双通路融合, 粗到精优化, 过平滑, 图神经网络
+**关键词**: 知识图谱推理, 双通路融合, 粗到精优化, 过平滑, 图神经网络  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/](https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/)  
 
 ## 一句话总结
 DuetGraph 提出双通路（消息传递 + 全局注意力）并行融合模型与粗到精推理优化策略，通过分离而非堆叠局部/全局信息处理来缓解 KG 推理中的分数过平滑问题，在归纳与传导推理任务上取得 SOTA，MRR 最高提升 8.7%、训练加速 1.8×。

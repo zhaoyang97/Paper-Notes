@@ -13,13 +13,17 @@ tags:
   - "Training Data Quality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First is Not Really Better Than Last: Evaluating Layer Choice and Aggregation Strategies in Language Model Data Influence Estimation
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.04715](https://arxiv.org/abs/2511.04715)  
 **代码**: 有  
 **领域**: LLM/NLP (其他)  
-**关键词**: Influence Functions, Data Attribution, Layer Analysis, LLM Interpretability, Training Data Quality
+**关键词**: Influence Functions, Data Attribution, Layer Analysis, LLM Interpretability, Training Data Quality  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/](https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/)  
 
 ## 一句话总结
 通过理论和实验证明先前工作所推崇的"第一层（embedding）最适合做 influence estimation"的结论是不可靠的，发现中间 attention 层才是更好的估计层，并提出 Rank 和 Vote 两种新的跨层聚合策略以及 Noise Detection Rate (NDR) proxy 指标，显著改善了 LLM 中有害训练样本的检测效果。

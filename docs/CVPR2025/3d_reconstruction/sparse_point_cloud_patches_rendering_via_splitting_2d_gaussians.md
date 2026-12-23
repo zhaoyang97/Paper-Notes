@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/sparse_point_cloud_patches_rendering_via_splitting_2d_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sparse_point_cloud_patches_rendering_via_splitting_2d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Point Cloud Patches Rendering via Splitting 2D Gaussians
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.09413](https://arxiv.org/abs/2505.09413)  
 **代码**: [https://github.com/murcherful/GauPCRender](https://github.com/murcherful/GauPCRender)  
 **领域**: 重建与渲染  
-**关键词**: 点云渲染, 2D高斯溅射, 稀疏点云, 跨类泛化, 新视角合成
+**关键词**: 点云渲染, 2D高斯溅射, 稀疏点云, 跨类泛化, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sparse_point_cloud_patches_rendering_via_splitting_2d_gaussians/](https://papernotes.org/CVPR2025/3d_reconstruction/sparse_point_cloud_patches_rendering_via_splitting_2d_gaussians/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "矢量图形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StarVector: Generating Scalable Vector Graphics Code from Images and Text
 
 **会议**: CVPR 2025  
 **arXiv**: [2312.11556](https://arxiv.org/abs/2312.11556)  
 **代码**: [https://github.com/joanrod/star-vector](https://github.com/joanrod/star-vector)  
 **领域**: 多模态VLM  
-**关键词**: SVG生成、图像矢量化、多模态大语言模型、代码生成、矢量图形
+**关键词**: SVG生成、图像矢量化、多模态大语言模型、代码生成、矢量图形  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/](https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/)  
 
 ## 一句话总结
 提出 StarVector，一个基于多模态大语言模型的 SVG 生成框架，将图像矢量化重新定义为逆渲染+代码生成任务，通过视觉语义理解直接生成包含丰富SVG基元（圆形、多边形、文本等）的紧凑SVG代码，在10个数据集3个任务上建立了新的SOTA。

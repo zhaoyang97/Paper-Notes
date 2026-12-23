@@ -13,6 +13,9 @@ tags:
   - "phase congruency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Fractional Superlets with a Spectro-Temporal Emotion Encoder for Speech Emotion Recognition
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/alaaNfissi/LFST-for-SER](https://github.com/alaaNfissi/LFST-for-SER)  
 **领域**: 语音情感识别 / 可学习时频前端  
 **关键词**: speech emotion recognition, learnable front-end, fractional superlet, time-frequency analysis, phase congruency  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/](https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/)  
 
 ## 一句话总结
 把经典"超分辨小波"（superlet）改造成完全可微、端到端可学的时频前端 LFST，让频率网格、每频带循环数、分数阶混合权重都由数据学出来，再配一个轻量的 STEE 编码器，用极小参数量在三个语音情感数据集上刷出 SOTA。

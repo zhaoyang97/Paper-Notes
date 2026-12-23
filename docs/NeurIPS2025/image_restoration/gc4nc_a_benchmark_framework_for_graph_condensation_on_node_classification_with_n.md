@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GC4NC: A Benchmark Framework for Graph Condensation on Node Classification with New Insights
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.16715](https://arxiv.org/abs/2406.16715)  
 **代码**: [https://github.com/Emory-Melody/GraphSlim](https://github.com/Emory-Melody/GraphSlim)  
 **领域**: 图像复原  
-**关键词**: 图凝缩, 数据蒸馏, 节点分类, 基准评估, 隐私保护
+**关键词**: 图凝缩, 数据蒸馏, 节点分类, 基准评估, 隐私保护  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/](https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/)  
 
 ## 一句话总结
 提出 GC4NC——首个系统化的图凝缩（Graph Condensation）评估基准框架，跨 8 个维度（性能/效率/隐私保护/去噪/NAS有效性/可迁移性等）统一评估多种图凝缩方法，发现轨迹匹配方法最优、无结构方法效率最高，并在 1000x 压缩下图凝缩显著优于图像凝缩。

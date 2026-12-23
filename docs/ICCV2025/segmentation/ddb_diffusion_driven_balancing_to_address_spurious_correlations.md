@@ -13,13 +13,17 @@ tags:
   - "图像修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDB: Diffusion Driven Balancing to Address Spurious Correlations
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17226](https://arxiv.org/abs/2503.17226)  
 **代码**: [https://github.com/ArianYp/DDB](https://github.com/ArianYp/DDB)  
 **领域**: 图像分割  
-**关键词**: 虚假相关性, 扩散模型数据增强, 组鲁棒性, 文本反演, 图像修复
+**关键词**: 虚假相关性, 扩散模型数据增强, 组鲁棒性, 文本反演, 图像修复  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/](https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/)  
 
 ## 一句话总结
 提出Diffusion Driven Balancing（DDB）方法，利用Stable Diffusion的文本反演和图像修复能力，自动生成少数组样本来平衡数据集中的虚假相关性，结合基于ERM模型预测概率和积分梯度的双重剪枝策略确保生成质量，在Waterbirds和MetaShift上达到最优最差组准确率。

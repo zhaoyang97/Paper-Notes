@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Windsock is Dancing: Adaptive Multimodal Retrieval-Augmented Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22694](https://arxiv.org/abs/2510.22694)  
 **代码**: 暂无  
 **领域**: 信息检索  
-**关键词**: 多模态RAG, 自适应检索, 模态选择, 噪声鲁棒训练, 检索增强生成
+**关键词**: 多模态RAG, 自适应检索, 模态选择, 噪声鲁棒训练, 检索增强生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/](https://papernotes.org/NeurIPS2025/multimodal_vlm/windsock_is_dancing_adaptive_multimodal_retrieval-augmented_generation/)  
 
 ## 一句话总结
 

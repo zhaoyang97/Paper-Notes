@@ -14,6 +14,9 @@ tags:
   - "线性规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Multi-Armed Bandits with Minimum Aggregated Revenue Constraints
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: learning theory  
 **关键词**: 多臂老虎机, 上下文老虎机, 约束老虎机, 收益保障, 后悔界, 线性规划  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/](https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/)  
 
 ## 一句话总结
 本文研究"上下文老虎机 + 每臂最低聚合收益约束"这一新设定（MAB-ARC），用线性规划刻画最优分配、提出乐观（OLP）与乐观-悲观（OPLP）两套算法，并通过下界证明：一旦上下文出现，前人依赖的"免费探索"性质失效，探索-利用权衡被重新激活。

@@ -13,6 +13,9 @@ tags:
   - "共享分类器对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Cross-Modal Knowledge via Feature Disentanglement
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Johumliu/FD-CMKD)  
 **领域**: 模型压缩 / 跨模态知识蒸馏  
 **关键词**: 跨模态蒸馏, 频域特征解耦, 知识迁移, 尺度一致性, 共享分类器对齐  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/](https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/)  
 
 ## 一句话总结
 

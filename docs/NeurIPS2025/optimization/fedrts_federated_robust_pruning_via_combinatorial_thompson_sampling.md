@@ -13,13 +13,17 @@ tags:
   - "稀疏训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRTS: Federated Robust Pruning via Combinatorial Thompson Sampling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.19122](https://arxiv.org/abs/2501.19122)  
 **代码**: [GitHub](https://github.com/Little0o0/FedRTS)  
 **领域**: 优化  
-**关键词**: 联邦学习, 动态剪枝, Thompson Sampling, 组合多臂赌博机, 稀疏训练
+**关键词**: 联邦学习, 动态剪枝, Thompson Sampling, 组合多臂赌博机, 稀疏训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/](https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/)  
 
 ## 一句话总结
 将联邦动态剪枝重新建模为组合多臂赌博机(CMAB)问题，提出基于 Thompson Sampling 的拓扑调整机制 TSAdj，通过概率性决策替代确定性决策来获得更鲁棒的稀疏模型拓扑，同时显著降低通信开销。

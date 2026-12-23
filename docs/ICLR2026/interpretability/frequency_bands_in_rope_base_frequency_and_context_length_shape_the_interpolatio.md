@@ -14,6 +14,9 @@ tags:
   - "NoPE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Bands in RoPE: Base Frequency and Context Length Shape the Interpolation–Extrapolation Trade-off
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 位置编码分析  
 **关键词**: RoPE, 频率带 (Frequency Band), base frequency θ, 长上下文, 内插-外推权衡, NoPE  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/](https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/)  
 
 ## 一句话总结
 本文揭示 RoPE 中存在由 base 频率 θ 和训练长度 $L_{train}$ 共同决定、且在预训练早期就形成并被位置内插继承的"频率带"，证明带以下的低频维度近乎等价于 NoPE，并据此推翻"调大 θ 一定利于长上下文"的主流直觉——增大 θ 只是把能量重新分配从而提升内插却损害外推。

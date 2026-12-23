@@ -13,13 +13,17 @@ tags:
   - "多任务微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAP: Enhancing RAG with Recursive Evaluation and Adaptive Planning for Multi-Hop Question Answering
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09966](https://arxiv.org/abs/2511.09966)  
 **代码**: [https://github.com/Deus-Glen/REAP](https://github.com/Deus-Glen/REAP)  
 **领域**: NLP理解 / RAG  
-**关键词**: 多跳问答, 检索增强生成, 自适应规划, 事实提取, 多任务微调
+**关键词**: 多跳问答, 检索增强生成, 自适应规划, 事实提取, 多任务微调  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/](https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/)  
 
 ## 一句话总结
 提出 REAP 双模块迭代框架，通过子任务规划器 (SP) 维护全局视角动态指导推理轨迹，事实提取器 (FE) 从检索内容中提取结构化事实和潜在线索，两者递归协作解决多跳问答。在 4 个基准上以 Llama-3.1-8B 显著超越所有基线（HotpotQA F1 68.0 vs 次优 63.4）。

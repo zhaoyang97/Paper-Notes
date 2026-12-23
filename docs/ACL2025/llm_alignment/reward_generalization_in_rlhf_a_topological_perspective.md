@@ -13,13 +13,17 @@ tags:
   - "generalization bounds"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Generalization in RLHF: A Topological Perspective
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2402.10184](https://arxiv.org/abs/2402.10184)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: RLHF, reward modeling, information topology, tree-structured preference, generalization bounds
+**关键词**: RLHF, reward modeling, information topology, tree-structured preference, generalization bounds  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/](https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/)  
 
 ## 一句话总结
 从信息拓扑的角度系统刻画 RLHF 中 reward 信息的流动——宏观层面将 RLHF 建模为自编码过程，微观层面提出 Induced Bayesian Network (IBN) 分析偏好数据拓扑对 reward 泛化的影响，进而提出树结构偏好数据方法，在 HH-RLHF/GSM-8K/DialogSum 三个任务上平均 65% win rate 超越链式 baseline。

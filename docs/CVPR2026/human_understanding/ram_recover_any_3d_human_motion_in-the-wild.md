@@ -13,13 +13,17 @@ tags:
   - "运动预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAM: Recover Any 3D Human Motion in-the-Wild
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19929](https://arxiv.org/abs/2603.19929)  
 **代码**: 无  
 **领域**: 人体理解 / 3D 人体运动恢复  
-**关键词**: 多人3D运动恢复, 零样本跟踪, SAM2, 时序人体网格恢复, 运动预测
+**关键词**: 多人3D运动恢复, 零样本跟踪, SAM2, 时序人体网格恢复, 运动预测  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/](https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/)  
 
 ## 一句话总结
 

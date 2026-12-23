@@ -13,13 +13,17 @@ tags:
   - "潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Degradation Modeling via Latent Flow Matching for Real-World Super-Resolution
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.04193](https://arxiv.org/abs/2602.04193)  
 **代码**: [GitHub](https://github.com/present091/DegFlow)  
 **领域**: 图像生成  
-**关键词**: 真实世界超分辨率, 退化建模, Flow Matching, 连续尺度, 潜空间
+**关键词**: 真实世界超分辨率, 退化建模, Flow Matching, 连续尺度, 潜空间  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/](https://papernotes.org/AAAI2026/image_generation/continuous_degradation_modeling_via_latent_flow_matching_for_real-world_super-re/)  
 
 ## 一句话总结
 

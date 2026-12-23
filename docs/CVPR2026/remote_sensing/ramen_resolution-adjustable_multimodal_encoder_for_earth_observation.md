@@ -13,13 +13,17 @@ tags:
   - "掩码自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAMEN: Resolution-Adjustable Multimodal Encoder for Earth Observation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Houdre_RAMEN_Resolution-Adjustable_Multimodal_Encoder_for_Earth_Observation_CVPR_2026_paper.html)  
 **代码**: https://github.com/nicolashoudre/RAMEN （有）  
 **领域**: 遥感 / 地球观测多模态基础模型  
-**关键词**: 地球观测、分辨率可调、多模态编码器、传感器无关、掩码自监督
+**关键词**: 地球观测、分辨率可调、多模态编码器、传感器无关、掩码自监督  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/](https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/)  
 
 ## 一句话总结
 RAMEN 是一个"传感器无关、分辨率可调"的统一 Transformer 编码器：它把模态、空间分辨率（GSD）、时间分辨率都当作输入特征显式编码进共享潜空间，并**把空间分辨率做成推理时可控的输出参数**，让用户在精度与算力之间自由权衡；用一次掩码重建预训练在异质地球观测语料上，冻结编码器后在 PANGAEA 基准 8 个下游任务上以更轻的 ViT-Base 超越体量更大的 TerraMind-L 等 SOTA。

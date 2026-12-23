@@ -13,13 +13,17 @@ tags:
   - "缓存预取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttentionPredictor: Temporal Patterns Matter for KV Cache Compression
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04077](https://arxiv.org/abs/2502.04077)  
 **代码**: [GitHub](https://github.com/MIRALab-USTC/LLM-AttentionPredictor)  
 **领域**: 时间序列 / 高效推理  
-**关键词**: KV缓存压缩, 注意力预测, 时序模式, LLM推理加速, 缓存预取
+**关键词**: KV缓存压缩, 注意力预测, 时序模式, LLM推理加速, 缓存预取  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/](https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/)  
 
 ## 一句话总结
 AttentionPredictor是首个学习型方法直接预测注意力模式以实现KV缓存压缩和关键token识别，通过轻量CNN捕捉注意力分数的时空模式，实现13倍KV缓存压缩和5.6倍推理加速，统一预测模型仅21KB可跨所有Transformer层共享。

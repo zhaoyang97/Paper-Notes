@@ -13,13 +13,17 @@ tags:
   - "梯度掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Retention for Continual Learning with Vision Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.05454](https://arxiv.org/abs/2602.05454)  
 **代码**: 无  
 **领域**: LLM安全  
-**关键词**: 持续学习, Vision Transformer, 注意力保持, 灾难性遗忘, 梯度掩码
+**关键词**: 持续学习, Vision Transformer, 注意力保持, 灾难性遗忘, 梯度掩码  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/](https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/)  
 
 ## 一句话总结
 提出ARCL-ViT框架，通过注意力掩码生成和梯度掩码两步策略防止ViT在持续学习中的注意力漂移，在ImageNet-R和CIFAR-100上取得SOTA结果，证明保持注意力模式是解决灾难性遗忘的关键。

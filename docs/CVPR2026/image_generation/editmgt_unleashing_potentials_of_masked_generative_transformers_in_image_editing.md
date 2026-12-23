@@ -13,6 +13,9 @@ tags:
   - "编辑泄漏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditMGT: Unleashing Potentials of Masked Generative Transformers in Image Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://weichow23.github.io/EditMGT （项目页 / 代码 / 数据集）  
 **领域**: 图像生成 / 图像编辑  
 **关键词**: 指令图像编辑, 掩码生成式Transformer(MGT), 注意力注入, 区域保持采样, 编辑泄漏  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/](https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/)  
 
 ## 一句话总结
 EditMGT 是首个基于掩码生成式 Transformer（MGT）的指令图像编辑模型，利用 MGT「逐 token 翻转」的局部解码特性，用多层注意力聚合定位编辑区域、再用区域保持采样把低注意力区域 token 翻回原图，从而从机制上杜绝扩散模型的「编辑泄漏」，仅 960M 参数就在四个基准上拿到图像相似度 SOTA，且编辑速度比同档模型快 6×。

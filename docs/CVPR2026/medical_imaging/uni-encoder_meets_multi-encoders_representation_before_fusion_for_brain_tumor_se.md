@@ -13,13 +13,17 @@ tags:
   - "表征先于融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-Encoder Meets Multi-Encoders: Representation Before Fusion for Brain Tumor Segmentation with Missing Modalities
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.22177](https://arxiv.org/abs/2604.22177)  
 **代码**: https://github.com/Hooorace-S/UniME (有)  
 **领域**: 医学图像  
-**关键词**: 脑肿瘤分割、缺失模态、掩码自监督、ViT-CNN 异构、表征先于融合
+**关键词**: 脑肿瘤分割、缺失模态、掩码自监督、ViT-CNN 异构、表征先于融合  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/](https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/)  
 
 ## 一句话总结
 UniME 用「表征先于融合」的两阶段异构设计解决缺失模态下的脑肿瘤分割：阶段一用单个 ViT Uni-Encoder 做掩码自监督预训练、学到对缺失模态鲁棒的统一表征，阶段二再并联多个模态专属 CNN Multi-Encoders 补回高分辨细节，在 BraTS 2023/2024 上对各种缺模态组合的平均 DSC 都超过此前 SOTA（ET 提升 2.4%~2.9%）。

@@ -13,13 +13,17 @@ tags:
   - "非欧几里得次梯度法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon Does Not Converge on Convex Lipschitz Functions
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08980](https://arxiv.org/abs/2605.08980)  
 **OpenReview**: [https://openreview.net/forum?id=78YklG22EU](https://openreview.net/forum?id=78YklG22EU)  
 **领域**: 优化/理论  
-**关键词**: 优化理论、Muon优化器、凸利普希茨函数、误差反馈、非欧几里得次梯度法
+**关键词**: 优化理论、Muon优化器、凸利普希茨函数、误差反馈、非欧几里得次梯度法  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/](https://papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/)  
 
 ## 一句话总结
 

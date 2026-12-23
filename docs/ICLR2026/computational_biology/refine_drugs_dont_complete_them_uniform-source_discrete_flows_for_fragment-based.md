@@ -13,13 +13,17 @@ tags:
   - "PPO+遗传算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refine Drugs, Don't Complete Them: Uniform-Source Discrete Flows for Fragment-Based Drug Discovery
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qdu92a5DiM](https://openreview.net/forum?id=Qdu92a5DiM)  
 **代码**: https://github.com/invirtuolabs/InVirtuoGen_results  
 **领域**: 计算生物 / 药物设计 / 分子生成 / 离散流  
-**关键词**: 离散流、片段化SMILES、均匀源、分子优化、PPO+遗传算法
+**关键词**: 离散流、片段化SMILES、均匀源、分子优化、PPO+遗传算法  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/](https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/)  
 
 ## 一句话总结
 InVirtuoGen 用「均匀源连续时间离散流」在片段化 SMILES 上生成小分子，把生成范式从「逐步补全」改成「全位置同时精炼」，既在 de novo 生成上刷出更优的质量-多样性帕累托前沿，又靠遗传算法 + PPO 的混合优化在 PMO 基准和先导优化上拿到新 SOTA。

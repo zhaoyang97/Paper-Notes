@@ -13,13 +13,17 @@ tags:
   - "记忆整合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-term Dialogue
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1014/)  
 **代码**: [https://github.com/Silent-Rain02/CogMem](https://github.com/Silent-Rain02/CogMem)  
 **领域**: LLM Agent  
-**关键词**: 认知记忆图谱, 语义坍塌, 主动重构, 心智理论, 记忆整合
+**关键词**: 认知记忆图谱, 语义坍塌, 主动重构, 心智理论, 记忆整合  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolvable_cognitive_memory_for_lon/)  
 
 ## 一句话总结
 针对长程对话中传统检索易混淆主观信念与客观事实的“语义坍塌”缺陷，CogMem 提出基于 PEC2F 图谱模式与互补学习系统的主动认知记忆架构，通过分层图算子组合实现从被动检索到主动重构的范式转变。

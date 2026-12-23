@@ -13,6 +13,9 @@ tags:
   - "分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Good Teacher Adapts Their Knowledge for Distillation
 
 **会议**: ICCV 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: 无公开代码  
 **领域**: 知识蒸馏  
 **关键词**: 知识蒸馏, 容量差距, 类内分布, 教师适应, 分布对齐  
-**作者**: Chengyao Qian, Trung Le, Mehrtash Harandi (Monash University)
+**作者**: Chengyao Qian, Trung Le, Mehrtash Harandi (Monash University)  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/](https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/)  
 
 ## 一句话总结
 本文揭示了知识蒸馏中教师-学生容量差距问题的本质原因在于**输出分布的类内分布不匹配**，并提出 AID（Adapted Intra-class Distribution）方法，在蒸馏前对教师模型进行微调以优化其类内分布使之更符合学生的学习能力，在多种架构组合上取得了SOTA性能。

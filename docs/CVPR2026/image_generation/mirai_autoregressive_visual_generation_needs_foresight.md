@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirai: Autoregressive Visual Generation Needs Foresight
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Mirai_Autoregressive_Visual_Generation_Needs_Foresight_CVPR_2026_paper.html)  
 **代码**: 有（项目页 https://y0uroy.github.io/Mirai ）  
 **领域**: 图像生成 / 自回归生成 / 表征对齐  
-**关键词**: 自回归视觉生成, 前瞻信号, 表征对齐, 2D 网格, 训练加速
+**关键词**: 自回归视觉生成, 前瞻信号, 表征对齐, 2D 网格, 训练加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/](https://papernotes.org/CVPR2026/image_generation/mirai_autoregressive_visual_generation_needs_foresight/)  
 
 ## 一句话总结
 自回归（AR）图像生成器逐 token 因果建模、只看"下一个 token"，导致全局结构容易错乱、收敛慢；本文提出 Mirai，在训练时额外引入"前瞻（foresight）"信号——把 AR 模型的中间层表征在 **2D 网格** 上对齐到未来 token 的表征（来自 EMA 的显式前瞻 Mirai-E，或来自冻结双向编码器 DINOv2 的隐式前瞻 Mirai-I），不改架构、不增推理开销，就把 LlamaGen-B 的收敛加速最多 10×、FID 从 5.34 降到 4.34。

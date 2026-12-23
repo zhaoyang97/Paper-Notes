@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Symbolic Music Arrangement: Track-Aware Reconstruction and Structured Tokenization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.15176](https://arxiv.org/abs/2408.15176)  
 **代码**: [https://www.oulongshen.xyz/automatic_arrangement](https://www.oulongshen.xyz/automatic_arrangement)  
 **领域**: 音频与语音 / 符号音乐生成  
-**关键词**: 音乐编排, 符号音乐, 多轨音乐生成, 音乐token化, 自监督学习
+**关键词**: 音乐编排, 符号音乐, 多轨音乐生成, 音乐token化, 自监督学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/](https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/)  
 
 ## 一句话总结
 提出一个统一的符号音乐编排框架，通过段级自监督重建目标（解耦内容和乐器风格）和新的多轨token化方案REMI-z，使单个预训练模型能够处理乐队编排、钢琴缩编和鼓编排等多种编排任务，并在三个典型任务上超越了任务特定的SOTA。

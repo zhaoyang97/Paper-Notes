@@ -13,13 +13,17 @@ tags:
   - "自反思推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Known: An Unknown-Aware Large Language Model for Open-Set Text Classification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BqLGlQF46f](https://openreview.net/forum?id=BqLGlQF46f)  
 **代码**: https://github.com/cx9941/UnLLM  
 **领域**: NLP理解 / 开放集分类 / OOD检测  
-**关键词**: 开放集文本分类, OOD检测, 大语言模型, 子集条件分类, 自反思推理
+**关键词**: 开放集文本分类, OOD检测, 大语言模型, 子集条件分类, 自反思推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/](https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/)  
 
 ## 一句话总结
 本文提出 UnLLM，把开放集文本分类从「闭集训练 + 事后 OOD 检测」改写成「给 LLM 喂部分标签子集、把候选外的样本显式标成 unknown」的子集条件分类任务，再用「表示—概率—推理」三级优化把对未知类的建模做实，在 6 个基准上 K-F1 / N-F1 双双稳定超过 SOTA。

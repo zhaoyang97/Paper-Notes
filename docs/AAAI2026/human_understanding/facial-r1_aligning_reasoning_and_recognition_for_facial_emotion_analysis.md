@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10254](https://arxiv.org/abs/2511.10254)  
 **代码**: [https://github.com/RobitsG/Facial-R1](https://github.com/RobitsG/Facial-R1)  
 **领域**: Human Understanding  
-**关键词**: 面部情绪分析, 强化学习, Action Unit, 视觉语言模型, GRPO
+**关键词**: 面部情绪分析, 强化学习, Action Unit, 视觉语言模型, GRPO  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/](https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/)  
 
 ## 一句话总结
 提出 Facial-R1，一个三阶段对齐训练框架（SFT → RL → 数据合成），通过将 AU 和情绪标签作为可验证奖励信号来对齐 VLM 的推理过程与情绪识别结果，在 8 个基准上达到 SOTA，并构建了 FEA-20K 数据集。

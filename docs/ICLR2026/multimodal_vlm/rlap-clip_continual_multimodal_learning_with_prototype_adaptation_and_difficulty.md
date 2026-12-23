@@ -13,6 +13,9 @@ tags:
   - "混合专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM / 持续学习 / CLIP  
 **关键词**: CLIP持续学习, 原型优化, 双模态提示, 难度感知路由, 混合专家  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/](https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/)  
 
 ## 一句话总结
 RLAP-CLIP 面向 CLIP 的类增量多模态持续学习，把类别原型从简单均值改成强化学习加权优化，同时用视觉-文本双模态 prompt 和难度感知 MoE 路由处理不同复杂度样本，在 8 个分类数据集上稳定超过 PROOF、C-CLIP 等持续视觉语言学习方法。

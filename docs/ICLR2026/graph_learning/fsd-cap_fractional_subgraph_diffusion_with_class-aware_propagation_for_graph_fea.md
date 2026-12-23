@@ -14,6 +14,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSD-CAP: Fractional Subgraph Diffusion with Class-Aware Propagation for Graph Feature Imputation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ssjcode/FSD-CAP](https://github.com/ssjcode/FSD-CAP)  
 **领域**: 图学习 / 图特征补全 (Graph Feature Imputation)  
 **关键词**: 缺失特征补全, 扩散传播, 分数阶扩散, 子图扩展, 类感知传播, GNN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/](https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/)  
 
 ## 一句话总结
 针对图节点特征极端稀疏（缺失率高达 99.5%）的补全问题，FSD-CAP 用一个可调"锐度"的分数阶扩散算子做局部自适应传播、用从已观测节点逐层向外扩张的渐进式子图扩散抑制误差累积，再用伪标签 + 邻域熵驱动的类感知传播注入语义结构，让补全后的特征在节点分类和链路预测上逼近甚至超过用完整特征训练的 GCN。

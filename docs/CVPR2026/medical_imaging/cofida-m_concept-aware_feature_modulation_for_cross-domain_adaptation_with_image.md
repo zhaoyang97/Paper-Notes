@@ -13,13 +13,17 @@ tags:
   - "教师-学生蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFiDA-M: Concept-Aware Feature Modulation for Cross-Domain Adaptation with Image-Only Inference
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.31591](https://arxiv.org/abs/2605.31591)  
 **代码**: 有（论文称 Implementation code available at GitHub，⚠️ 具体仓库地址以原文为准）  
 **领域**: 医学图像 / 域适应 / 知识蒸馏  
-**关键词**: 皮肤癌筛查, 特权信息, FiLM 特征调制, 概念引导, 教师-学生蒸馏
+**关键词**: 皮肤癌筛查, 特权信息, FiLM 特征调制, 概念引导, 教师-学生蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/](https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/)  
 
 ## 一句话总结
 针对"皮肤镜专家图 → 手机临床图"的域偏移，CoFiDA-M 在**训练时**用 MONET 临床概念分数（特权信息）引导 FiLM 编辑视觉特征、教出一个"会临床推理"的教师，再把教师**编辑后的特征**蒸馏进一个**只吃图像**的学生，让学生在 6 个未见数据集上保持高 AUROC 和高黑色素瘤召回，同时部署时不依赖任何概念元数据。

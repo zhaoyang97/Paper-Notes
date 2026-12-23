@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAPO: Trust-Region Adaptive Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oXlSEcxD6N](https://openreview.net/forum?id=oXlSEcxD6N)  
 **代码**: https://github.com/Su-my/TRAPO  
 **领域**: LLM推理 / 强化学习 / 后训练  
-**关键词**: 后训练, SFT-RL 融合, 信赖域, 自适应专家引导, 数学推理
+**关键词**: 后训练, SFT-RL 融合, 信赖域, 自适应专家引导, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/trust-region_adaptive_policy_optimization/)  
 
 ## 一句话总结
 TRAPO 把 SFT 和 RL 从「先 SFT 再 RL」的两阶段串行拆开，改为在**每条样本内部**交错进行——专家轨迹的前缀用 SFT 学、模型自己续写的部分用 RL 学，并用一个信赖域版的 SFT（TrSFT）把 forward KL 偷偷掰向 reverse KL 以稳住训练，再用自适应前缀长度按题目难度发放引导，在五个数学推理 benchmark 上平均 56.6 分，超过 SFT、纯 RL 和 SFT-then-RL。

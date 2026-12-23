@@ -13,13 +13,17 @@ tags:
   - "时序推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13251](https://arxiv.org/abs/2510.13251)  
 **代码**: [项目页面](https://map-the-flow.github.io)  
 **领域**: 视频理解 / 可解释AI  
-**关键词**: VideoLLM, 信息流分析, 机制可解释性, 注意力剪枝, 时序推理
+**关键词**: VideoLLM, 信息流分析, 机制可解释性, 注意力剪枝, 时序推理  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/](https://papernotes.org/ICLR2026/video_understanding/map_the_flow_revealing_hidden_pathways_of_information_in_videollms/)  
 
 ## 一句话总结
 

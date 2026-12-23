@@ -13,13 +13,17 @@ tags:
   - "canonical link"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03332](https://arxiv.org/abs/2606.03332)  
 **代码**: 待确认（论文署名 "tailored-psr"，未明确给出仓库 URL）  
 **领域**: 因果推断 / 概率估计 / IPW / 严格 proper scoring rule  
-**关键词**: proper scoring rule, IPW, ATE, 倾向得分, canonical link
+**关键词**: proper scoring rule, IPW, ATE, 倾向得分, canonical link  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/](https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/)  
 
 ## 一句话总结
 本文提出一个通用框架：通过让训练损失的局部二阶曲率 $w_\ell(p)$ 匹配下游任务误差的曲率 $w_{\text{task}}(p)$，可派生出与下游任务"几何对齐"的严格 proper scoring rule；将其应用到 IPW 估计 ATE，得到闭式损失 + 闭式 canonical 激活函数（解一个四次方程），在 IHDP / Jobs / Kang-Schafer / ACIC 2017 上稳定优于 log-loss 与 covariate balancing 类基线。

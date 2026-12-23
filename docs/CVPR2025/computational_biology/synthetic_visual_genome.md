@@ -13,13 +13,17 @@ tags:
   - "指代表达理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Visual Genome
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.07643](https://arxiv.org/abs/2506.07643)  
 **代码**: [https://synthetic-visual-genome.github.io/](https://synthetic-visual-genome.github.io/)  
 **领域**: 计算生物  
-**关键词**: 场景图, 关系推理, 合成数据, 自蒸馏, 指代表达理解
+**关键词**: 场景图, 关系推理, 合成数据, 自蒸馏, 指代表达理解  
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/](https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/)  
 
 ## 一句话总结
 

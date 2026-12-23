@@ -13,6 +13,9 @@ tags:
   - "RAFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA-Flow3D: Simplified, Efficient, and Accurate Scene Flow via Spatial Vector Sampling and Multi-scale Refinement
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/HanLingsgjk/SEAFLOW3D  
 **领域**: 其他  
 **关键词**: 场景流, RGB-D, 空间向量采样, 多尺度迭代优化, RAFT  
+**网页版**: [https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/](https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/)  
 
 ## 一句话总结
 SEA-Flow3D 在 RAFT 式稠密场景流框架的相关采样里额外塞进一份「匹配点对之间的 3D 方向向量」（Spatial Vector Sampling），让迭代优化器在 2D 相关性之外持续看到深度/几何方向，再配上轻量 ConvNeXtV2 RNN 优化器和粗到细多尺度结构，在 KITTI（SF-all 3.55）和 Sintel（Final 2.04）上同时刷新精度并把推理压到 60–72 ms。

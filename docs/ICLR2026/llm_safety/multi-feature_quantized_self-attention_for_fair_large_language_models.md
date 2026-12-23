@@ -14,6 +14,9 @@ tags:
   - "多属性偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Feature Quantized Self-Attention for Fair Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 公平性去偏  
 **关键词**: 公平性, 去偏, 自注意力, 向量量化, 对抗自编码器, 多属性偏见  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/)  
 
 ## 一句话总结
 提出 MQAR：在**冻结**的 LLM 自注意力层前插一个「向量量化 + 对抗自编码器」的轻量插件，在不动 backbone、不接触预训练数据的前提下，把性别/种族等多个敏感属性信息从注意力表征里挤掉，同时把下游精度损失压在 0.4% 以内。

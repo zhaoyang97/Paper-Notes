@@ -13,13 +13,17 @@ tags:
   - "相机跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow4DGS-SLAM: Optical Flow-Guided 4D Gaussian Splatting SLAM
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)  
 **代码**: https://github.com/wangys16/Flow4DGS-SLAM  
 **领域**: 几何匹配与定位  
-**关键词**: 动态SLAM, 4D高斯泼溅, 光流引导, 运动分解, 相机跟踪
+**关键词**: 动态SLAM, 4D高斯泼溅, 光流引导, 运动分解, 相机跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/](https://papernotes.org/CVPR2026/localization_slam/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam/)  
 
 ## 一句话总结
 针对动态场景下的 3DGS SLAM，本文用「相机自运动 + 光流」做类别无关的动态/静态分解，并用「显式关键帧高斯中心 + GMM 时变透明度/旋转」的混合 4D 高斯表示，配合场景流传播与自适应插入加速动态高斯训练，在跟踪精度、渲染质量和速度上同时超过 4DGS-SLAM（mapping 从 110 秒/步降到 6 秒/步）。

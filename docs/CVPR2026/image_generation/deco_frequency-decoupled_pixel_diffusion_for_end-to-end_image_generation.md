@@ -13,13 +13,17 @@ tags:
   - "频率感知损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCo: Frequency-Decoupled Pixel Diffusion for End-to-End Image Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.19365](https://arxiv.org/abs/2511.19365)  
 **代码**: [https://github.com/Zehong-Ma/DeCo](https://github.com/Zehong-Ma/DeCo)  
 **领域**: 图像生成  
-**关键词**: 像素扩散, 频率解耦, 端到端生成, 扩散Transformer, 频率感知损失
+**关键词**: 像素扩散, 频率解耦, 端到端生成, 扩散Transformer, 频率感知损失  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/](https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/)  
 
 ## 一句话总结
 DeCo 提出频率解耦的像素扩散框架，用轻量像素解码器处理高频细节并让DiT专注低频语义建模，配合频率感知flow matching损失，在ImageNet上达到FID 1.62（256）和2.22（512），缩小了像素扩散与潜空间扩散的差距。

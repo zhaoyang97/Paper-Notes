@@ -13,13 +13,17 @@ tags:
   - "策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Guidance for Discrete Diffusion Models via Gradient-Informed Logit Correction
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06303](https://arxiv.org/abs/2606.06303)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 可控生成 / 计算生物学  
-**关键词**: 离散扩散、即插即用引导、logit 修正、变分代理、策略梯度
+**关键词**: 离散扩散、即插即用引导、logit 修正、变分代理、策略梯度  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/](https://papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/)  
 
 ## 一句话总结
 本文提出 GILC（Gradient-Informed Logit Correction），把预训练的去噪网络当作价值函数的变分代理，再用一个「绕过模型雅可比、直接在 clean 预测 logit 上做梯度修正」的机制，实现**无需任何再训练**的离散扩散可控生成，在 DNA、蛋白质、分子三类科学任务上同时超过免训练基线、甚至打平/超过微调方法。

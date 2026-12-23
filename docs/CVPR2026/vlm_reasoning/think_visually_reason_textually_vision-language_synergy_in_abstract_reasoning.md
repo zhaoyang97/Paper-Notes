@@ -13,13 +13,17 @@ tags:
   - "自我纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Visually, Reason Textually: Vision-Language Synergy in Abstract Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think_Visually_Reason_Textually_Vision-Language_Synergy_in_Abstract_Reasoning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: ARC-AGI, 抽象推理, 视觉-语言协同, 模态切换, 自我纠错
+**关键词**: ARC-AGI, 抽象推理, 视觉-语言协同, 模态切换, 自我纠错  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/)  
 
 ## 一句话总结
 针对 ARC-AGI 抽象推理，作者发现"视觉擅长归纳规则、文本擅长精确执行"这一互补性，提出训练无关的 VLSR（在规则归纳阶段用图、在规则应用阶段用文本）和 MSSC（用视觉验证文本答案做跨模态自纠错），在 GPT-4o / Gemini-2.5-Pro / o4-mini / Qwen3-VL 上平均比纯文本基线提升最高 4.33%。

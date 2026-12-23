@@ -13,6 +13,9 @@ tags:
   - "模型生命周期解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=AULx4qdRPs](https://openreview.net/forum?id=AULx4qdRPs)  
 **代码**: [https://github.com/Quark-Medical/rpmem/tree/main](https://github.com/Quark-Medical/rpmem/tree/main)  
 **领域**: LLM Agent  
-**关键词**: 参数化记忆, 长期记忆, 跨会话整合, 循环门控, 模型生命周期解耦
+**关键词**: 参数化记忆, 长期记忆, 跨会话整合, 循环门控, 模型生命周期解耦  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/](https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/)  
 
 ## 一句话总结
 本文提出 RPMem，将每个交互会话通过单次前向编译进模型无关的固定形状潜在记忆空间，经任务训练的循环门控跨会话选择性整合后再解码为当前冻结主干模型的 LoRA 参数，在 PERMA 上以 Qwen3-8B 达到 85.52%（分别领先最强参数化基线 Metis-9B 5.32 pp 与 Full Context 12.98 pp），且支持主干替换后的记忆无缝复用。

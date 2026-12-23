@@ -13,13 +13,17 @@ tags:
   - "Agentic工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SO-Bench: A Structural Output Evaluation of Multimodal LLM
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_SO-Bench_A_Structural_Output_Evaluation_of_Multimodal_LLM_CVPR_2026_paper.html)  
 **代码**: https://github.com/apple/ml-sobench  
 **领域**: 多模态VLM  
-**关键词**: 结构化输出, JSON Schema, 多模态评测基准, 信息抽取, Agentic工具调用
+**关键词**: 结构化输出, JSON Schema, 多模态评测基准, 信息抽取, Agentic工具调用  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/](https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/)  
 
 ## 一句话总结
 这是 Apple 提出的首个系统评测「多模态大模型把视觉输入转成符合预定义 JSON Schema 的结构化输出」能力的 benchmark——SO-Bench 用一条三阶段自动标注管线，从 11.2 万张四领域图像、6.5K 个 JSON Schema 中构造了 1.8K 个「图像–Schema–指令」三元组，配套三级评测指标，揭示了即便最强的 Gemini-2.5-Pro 完全正确率也只有 18.9% 的巨大差距。

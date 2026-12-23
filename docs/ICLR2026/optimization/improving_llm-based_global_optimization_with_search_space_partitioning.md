@@ -14,6 +14,9 @@ tags:
   - "贝叶斯优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving LLM-based Global Optimization with Search Space Partitioning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/arberzela/mohollm](https://github.com/arberzela/mohollm)  
 **领域**: optimization  
 **关键词**: 黑盒优化, 大语言模型, 空间划分, KD-tree, 多臂老虎机, 贝叶斯优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/](https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/)  
 
 ## 一句话总结
 HOLLM 把搜索空间用 KD-tree 自适应切成一堆「子区域元臂」，靠一个 bandit 风格的打分函数挑出有希望的局部区域，再让 LLM 只在这些小区域里采样候选点——从而把 LLM 全局采样「撒不开、撒得偏」的毛病，转化为局部低维采样的优势，在多模态函数和超参优化上稳压全局 LLM 采样与传统贝叶斯优化。

@@ -13,13 +13,17 @@ tags:
   - "联合建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clothe and Pose
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sharma_Clothe_and_Pose_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解 / 虚拟试衣 / 图像生成  
-**关键词**: 虚拟试衣, 姿态迁移, 多流注意力, 潜空间扩散, 联合建模
+**关键词**: 虚拟试衣, 姿态迁移, 多流注意力, 潜空间扩散, 联合建模  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/](https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/)  
 
 ## 一句话总结
 这篇论文把"换衣服"和"换姿势"两件原本被拆成两段流水线做的事合并成一个任务（Clothe and Pose），用一个基于 SDXL 的多流（multi-stream）扩散模型同时吃用户图、服装前后视图和目标姿态骨架，单步生成"指定的人穿指定衣服摆指定姿势"的图像，并配套提出了带真值三元组的评测协议，在四种姿态变换上全面超过"试衣模型+重姿态模型"串行 baseline 以及 20B 的 Qwen-Image-Edit。

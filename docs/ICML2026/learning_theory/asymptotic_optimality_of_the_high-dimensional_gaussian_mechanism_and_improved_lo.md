@@ -13,13 +13,17 @@ tags:
   - "紧致组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymptotic Optimality of the High-Dimensional Gaussian Mechanism and Improved Low-Dimensional Mechanisms for Differential Privacy
 
 **会议**: ICML2026  
 **arXiv**: [2606.08681](https://arxiv.org/abs/2606.08681)  
 **代码**: 无（理论 + 数值算法，论文未给代码链接）  
 **领域**: 学习理论 / 差分隐私  
-**关键词**: 差分隐私, 高斯机制, 加性噪声, 球对称分布, 紧致组合
+**关键词**: 差分隐私, 高斯机制, 加性噪声, 球对称分布, 紧致组合  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/](https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/)  
 
 ## 一句话总结
 这篇理论文回答两个长期悬而未决的问题：在高维下高斯机制是不是加性噪声差分隐私的最优选择（答：当维度 $T\to\infty$ 时，在固定均方误差下没有任何加性噪声能渐近超过高斯），以及在低维下有没有比高斯和 $\ell_2$ 机制都更好的机制（答：有——作者提出三参数的 Spherical Generalized Gamma 噪声族，在某些低维设置下 MSE 比两者都低最多 15%，并给出它们的紧致组合，顺带解决了 Joseph et al. 关于 $\ell_2$ 机制的一个 open question）。

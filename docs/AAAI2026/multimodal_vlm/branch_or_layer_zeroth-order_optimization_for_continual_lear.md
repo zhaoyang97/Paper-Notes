@@ -13,6 +13,9 @@ tags:
   - "模态感知优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Branch, or Layer? Zeroth-Order Optimization for Continual Learning of Vision-Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: 零阶优化, 持续学习, CLIP, 参数高效微调, 模态感知优化  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/](https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/)  
 
 ## 一句话总结
 本文系统探索了零阶（ZO）优化在基于PEFT的视觉-语言持续学习（VLCL）中的应用，发现全ZO替换会导致训练不稳定，提出从分支级（branch-wise）到层级（layer-wise）的渐进式ZO-FO混合策略，并基于视觉模态方差更大的理论发现提出MoZO策略（梯度符号归一化+视觉扰动约束），在四个benchmark上达到SOTA。

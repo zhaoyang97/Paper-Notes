@@ -13,13 +13,17 @@ tags:
   - "成对损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-Learner: Orthogonal Ranking of Treatment Effects
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03517](https://arxiv.org/abs/2602.03517)  
 **代码**: https://github.com/henriarnoUG/rank-learner (有)  
 **领域**: 因果推断 / 处理效应排序 / 正交学习  
-**关键词**: 处理效应排序, Neyman 正交, 两阶段学习器, 双重稳健, 成对损失
+**关键词**: 处理效应排序, Neyman 正交, 两阶段学习器, 双重稳健, 成对损失  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/](https://papernotes.org/ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects/)  
 
 ## 一句话总结
 在观测数据上提出 Rank-Learner——第一个 Neyman-正交的两阶段处理效应**排序**学习器，用成对软标签 + 双重稳健修正项替代"先估 CATE 再排"的间接做法，在合成、半合成与 Criteo uplift 真实数据集上稳定优于 T/DR-learner 与非正交 plug-in ranker。

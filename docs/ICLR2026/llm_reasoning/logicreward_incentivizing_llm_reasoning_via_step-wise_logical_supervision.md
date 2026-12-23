@@ -13,6 +13,9 @@ tags:
   - "软统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页](https://llm-symbol.github.io/LogicReward)  
 **领域**: LLM推理  
 **关键词**: 逻辑推理, 定理证明器, 步骤级奖励, 自动形式化, 软统一  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/](https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/)  
 
 ## 一句话总结
 提出LogicReward奖励函数，用Isabelle定理证明器做步骤级逻辑正确性验证，结合Autoformalization with Soft Unification减少自然语言歧义，训练出的8B模型在NLI和逻辑推理任务上超越GPT-4o 11.6%和o4-mini 2%。

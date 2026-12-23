@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Once-for-All: Scalable Simultaneous Forecasting via Equilibrium State Estimation
 
 **会议**: ICML2026  
 **arXiv**: [2606.13285](https://arxiv.org/abs/2606.13285)  
 **代码**: 待确认  
 **领域**: 时间序列预测  
-**关键词**: 多系统预测, 均衡态估计, 协整收敛, 线性复杂度, 即插即用
+**关键词**: 多系统预测, 均衡态估计, 协整收敛, 线性复杂度, 即插即用  
+**网页版**: [https://papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/](https://papernotes.org/ICML2026/time_series/once-for-all_scalable_simultaneous_forecasting_via_equilibrium_state_estimation/)  
 
 ## 一句话总结
 针对「多个相互影响的系统要同时预测」这类场景（如 16 国汇率、几百个区县的疫情新增），本文提出 Equilibrium State Estimation（ESE）：先一次性估出所有系统的「均衡态比例」，再用当前状态偏离均衡的方向做单遍预测，从而把原本一个一个系统反复预测的 $O(n)$ 训练换成线性时间的一次推理，精度持平 SOTA、速度快 10–70×，还能即插即用地包住任意现成预测器。

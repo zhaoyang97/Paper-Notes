@@ -13,6 +13,9 @@ tags:
   - "2D旋转位置嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotary Position Embedding for Vision Transformer
 
 **会议**: ECCV 2024  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/naver-ai/rope-vit](https://github.com/naver-ai/rope-vit)  
 **领域**: 图像分割  
 **关键词**: RoPE, 位置编码, Vision Transformer, 分辨率外推, 2D旋转位置嵌入  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)  
 
 ## 一句话总结
 本文系统研究了将 RoPE（Rotary Position Embedding）从1D语言模型扩展到2D视觉任务的方法，提出 RoPE-Mixed（混合可学习频率）替代传统的 Axial 频率分配，在 ViT 和 Swin Transformer 上实现了显著的分辨率外推性能提升，在 ImageNet 分类、COCO 检测和 ADE20k 分割上均带来一致增益。

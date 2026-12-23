@@ -13,13 +13,17 @@ tags:
   - "领域特化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Divergence Learning for MoE-based Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00054](https://arxiv.org/abs/2603.00054)  
 **代码**: 未公开  
 **领域**: LLM效率 / MoE  
-**关键词**: 混合专家, 专家同质化, 路由多样性, Jensen-Shannon散度, 领域特化
+**关键词**: 混合专家, 专家同质化, 路由多样性, Jensen-Shannon散度, 领域特化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/)  
 
 ## 一句话总结
 解决 MoE 训练中的专家同质化问题，通过最大化不同数据域之间路由分布的 Jensen-Shannon 散度，鼓励不同域激活不同专家子集，在 15B-A1.5B 模型上提升专家特化程度和语言建模性能。

@@ -13,13 +13,17 @@ tags:
   - "Kronecker 积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-Spectrum Graph Neural Network: Expressive and Scalable
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05759](https://arxiv.org/abs/2605.05759)  
 **代码**: 无  
 **领域**: 图学习 / 谱图神经网络 / 表达力理论  
-**关键词**: 谱 GNN, 节点对域, 双变量滤波, 异质图, Local 2-GNN, Kronecker 积
+**关键词**: 谱 GNN, 节点对域, 双变量滤波, 异质图, Local 2-GNN, Kronecker 积  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/](https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/)  
 
 ## 一句话总结
 本文把经典谱 GNN 的单变量特征值滤波器 $g(\lambda_i)$ 推广为双变量滤波器 $g(\lambda_i,\lambda_j)$，把信号从节点域抬到节点对域，理论上能逼近 Local 2-GNN（超越 1-WL），并通过低秩张量分解避开 $n^2\times n^2$ 显式计算，在异质图节点分类和子结构计数上拿到强结果。

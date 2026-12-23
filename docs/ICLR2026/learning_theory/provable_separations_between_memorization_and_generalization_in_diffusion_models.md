@@ -13,13 +13,17 @@ tags:
   - "网络逼近"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Separations between Memorization and Generalization in Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=42gfTZzyvV](https://openreview.net/forum?id=42gfTZzyvV)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 学习理论  
-**关键词**: 扩散模型, 记忆化, 去噪分数匹配, Fisher 散度, 网络逼近
+**关键词**: 扩散模型, 记忆化, 去噪分数匹配, Fisher 散度, 网络逼近  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/)  
 
 ## 一句话总结
 本文从「统计估计」和「网络逼近」两个互补视角证明：扩散模型里的记忆化（reproduce 训练样本而非泛化生成）根本上来源于真实分数函数与经验分数函数之间的两道可证明的「分离」——真实分数并不最小化去噪分数匹配损失，且经验分数需要随样本数增长的网络才能逼近——并据此给出一个面向 DiT 的剪枝缓解方法。

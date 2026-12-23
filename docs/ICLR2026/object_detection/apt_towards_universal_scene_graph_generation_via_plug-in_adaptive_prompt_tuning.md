@@ -13,6 +13,9 @@ tags:
   - "插件模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CGCL-codes/APT](https://github.com/CGCL-codes/APT)  
 **领域**: 场景图生成 / 视觉关系检测 / 提示微调  
 **关键词**: Scene Graph Generation, Prompt Tuning, 语义表征, Open-Vocabulary, 插件模块  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/](https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/)  
 
 ## 一句话总结
 APT 把场景图生成长期沿用的「冻结词向量语义先验」换成一组轻量可学习提示，将静态语义特征动态调制成依赖视觉上下文的表征，作为即插即用模块塞进任意一阶段 / 两阶段 / 开放词表 SGG 框架，用 <0.5M 参数和更短训练时间换来全面涨点。

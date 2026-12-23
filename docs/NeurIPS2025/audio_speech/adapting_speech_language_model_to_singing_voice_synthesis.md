@@ -13,13 +13,17 @@ tags:
   - "歌声合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Speech Language Model to Singing Voice Synthesis
 
 **会议**: NeurIPS 2025 (Workshop)  
 **arXiv**: [2512.14657](https://arxiv.org/abs/2512.14657)  
 **代码**: [https://tsukasane.github.io/SLMSVS/](https://tsukasane.github.io/SLMSVS/)  
 **领域**: 图像生成  
-**关键词**: Speech Language Model, SVS, Flow Matching, Codec, 歌声合成
+**关键词**: Speech Language Model, SVS, Flow Matching, Codec, 歌声合成  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/](https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/)  
 
 ## 一句话总结
 将 1.7B 参数的 TTS 预训练 Speech Language Model 适配到歌声合成（SVS）任务，通过乐谱 tokenization + multi-stream LM 预测 + conditional flow matching 精修 + vocoder，仅用 135 小时合成歌声数据达到与专用 SVS 系统可比的性能。

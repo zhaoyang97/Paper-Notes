@@ -13,13 +13,17 @@ tags:
   - "training-free 引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Correcting Concept Omission in Multimodal Diffusion Transformers
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14270](https://arxiv.org/abs/2605.14270)  
 **代码**: 论文未提供公开仓库链接  
 **领域**: 扩散模型 / 文本到图像生成 / 表征干预  
-**关键词**: MM-DiT, 概念遗漏, 线性探针, 注意力 key 干预, training-free 引导
+**关键词**: MM-DiT, 概念遗漏, 线性探针, 注意力 key 干预, training-free 引导  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/](https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/)  
 
 ## 一句话总结
 论文用线性探针发现 MM-DiT (FLUX / SD3.5) 在中间层的某些注意力头里、其 text token 的 key 向量天然编码了"目标概念是否会出现"的二元信号，并由此提出 Omission Signal Intervention (OSI)：在 inference 时把"omission 类 - existence 类"的均值差方向以 $\alpha\sigma\boldsymbol{\theta}$ 的强度注入 Top-K 头的 key 向量，激发模型对缺失概念的"自我感知"并补全生成；在 FLUX 上 GenEval 6-object 准确率从 0.18 → 0.40，且无需任何 fine-tune。

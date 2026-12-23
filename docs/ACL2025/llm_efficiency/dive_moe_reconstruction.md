@@ -13,13 +13,17 @@ tags:
   - "领域亲和性挖掘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVE into MoE: Diversity-Enhanced Reconstruction of Large Language Models from Dense into Mixture-of-Experts
 
 **会议**: ACL 2025  
 **arXiv**: [2506.09351](https://arxiv.org/abs/2506.09351)  
 **代码**: [https://github.com/yuchenblah/DIVE](https://github.com/yuchenblah/DIVE)  
 **领域**: LLM效率  
-**关键词**: Mixture-of-Experts, 结构化剪枝, Dense-to-MoE转换, 专家多样性, 领域亲和性挖掘
+**关键词**: Mixture-of-Experts, 结构化剪枝, Dense-to-MoE转换, 专家多样性, 领域亲和性挖掘  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/](https://papernotes.org/ACL2025/llm_efficiency/dive_moe_reconstruction/)  
 
 ## 一句话总结
 提出 DIVE，一种将 Dense LLM 重构为 MoE 架构的方法，核心洞察是不同领域的校准数据集会让结构化剪枝产生不同的剪枝结果，利用这种多样性构建领域特异的专家，配合高效的两阶段重训练（router dense训练 + expert LoRA稀疏训练），在仅调不到 1% 参数的情况下实现优于现有剪枝和 MoE 重构方法的效果。

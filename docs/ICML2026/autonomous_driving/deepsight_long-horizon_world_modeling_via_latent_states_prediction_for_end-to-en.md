@@ -13,13 +13,17 @@ tags:
   - "自适应 CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10564](https://arxiv.org/abs/2605.10564)  
 **代码**: https://github.com/hotdogcheesewhite/DeepSight  
 **领域**: 自动驾驶 / VLM / 世界模型 / 端到端规划  
-**关键词**: 端到端驾驶, 世界模型, 隐式语义特征, BEV 长时预测, 自适应 CoT
+**关键词**: 端到端驾驶, 世界模型, 隐式语义特征, BEV 长时预测, 自适应 CoT  
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/](https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/)  
 
 ## 一句话总结
 DeepSight 把"未来世界预测"从显式像素重建（codebook 单帧）换成在 BEV 空间对 DINOv3 语义特征做**多帧并行隐式预测**，再叠加一个按需触发的 Adaptive Chain-of-Thought，让 Qwen2.5-VL-3B 在 Bench2Drive 闭环上 Driving Score 86.23 (+7.39)、Success Rate 71.36% (+13.63)，且只多 ~4% 推理延迟。

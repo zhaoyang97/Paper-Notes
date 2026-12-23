@@ -13,13 +13,17 @@ tags:
   - "low-rank adaptation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting LoRA through the Lens of Parameter Redundancy: Spectral Encoding Helps
 
 **会议**: ACL 2025  
 **arXiv**: [2506.16787](https://arxiv.org/abs/2506.16787)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: LoRA, parameter-efficient fine-tuning, spectral encoding, sparse learning, low-rank adaptation
+**关键词**: LoRA, parameter-efficient fine-tuning, spectral encoding, sparse learning, low-rank adaptation  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/](https://papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/)  
 
 ## 一句话总结
 

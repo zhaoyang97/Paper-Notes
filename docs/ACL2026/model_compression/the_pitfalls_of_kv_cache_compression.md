@@ -13,6 +13,9 @@ tags:
   - "公平驱逐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Pitfalls of KV Cache Compression
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/alexluchen/pitfalls-of-kv-cache-compression  
 **领域**: 模型压缩 / LLM 推理效率  
 **关键词**: KV cache 压缩、指令遵循、系统提示泄露、eviction bias、公平驱逐  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/](https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/)  
 
 ## 一句话总结
 这篇论文指出 KV cache 压缩在多指令提示中会导致选择性遗忘和系统提示泄露，问题来自不同指令被不均匀驱逐以及关键 token 被错误删除，并提出白名单保留和 fair eviction 两种简单改造来显著降低泄露、稳定指令遵循。

@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyInv: Toward Fast and Better DDIM Inversion
 
 **会议**: ICML 2025  
 **arXiv**: [2408.05159](https://arxiv.org/abs/2408.05159)  
 **代码**: [potato-kitty/EasyInv](https://github.com/potato-kitty/EasyInv)  
 **领域**: 扩散模型/图像反演  
-**关键词**: DDIM Inversion, 扩散模型, 图像编辑, 卡尔曼滤波, 推理加速
+**关键词**: DDIM Inversion, 扩散模型, 图像编辑, 卡尔曼滤波, 推理加速  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/](https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/)  
 
 ## 一句话总结
 

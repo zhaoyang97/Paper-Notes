@@ -13,6 +13,9 @@ tags:
   - "Pass@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pass@1: Self-Play with Variational Problem Synthesis Sustains RLVR
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/MasterVito/SvS  
 **领域**: LLM推理 / 强化学习  
 **关键词**: RLVR, 自博弈, 问题合成, 策略熵, Pass@k  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/)  
 
 ## 一句话总结
 针对标准 RLVR 训练熵塌缩、Pass@k 停滞的问题，本文提出 **SVS（Self-play with Variational problem Synthesis）**：让策略模型用自己对难题的正确解去"反向"合成一批答案不变的变体新题、再去解这些新题，在线扩充训练数据从而维持策略熵，在 AIME24/25 上把 Pass@32 绝对提升 18.3% / 22.8%。

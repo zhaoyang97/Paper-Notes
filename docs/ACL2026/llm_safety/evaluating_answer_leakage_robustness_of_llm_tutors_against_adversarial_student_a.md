@@ -13,13 +13,17 @@ tags:
   - "教育安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18660](https://arxiv.org/abs/2604.18660)  
 **代码**: 论文中提供（this link）  
 **领域**: LLM 对齐 / 教育 / 鲁棒性评估  
-**关键词**: LLM tutor, 答案泄露, 对抗学生, 多轮 jailbreak, 教育安全
+**关键词**: LLM tutor, 答案泄露, 对抗学生, 多轮 jailbreak, 教育安全  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/](https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/)  
 
 ## 一句话总结
 本文系统评估 LLM 家教在「学生想骗答案」场景下的答案泄露鲁棒性：定义 6 类对抗/说服技巧，比较 4 类对抗学生代理（基础、推理增强、多代理、SFT 微调），并验证两种简单防御（推理优先、多代理 tutor）可在多数模型上把泄露率从 70–85% 压到 < 10%。

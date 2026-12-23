@@ -13,13 +13,17 @@ tags:
   - "反向 SDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantization-Aware Diffusion Models for Maximum Likelihood Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ekhMkawuT](https://openreview.net/forum?id=5ekhMkawuT)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成 / 密度估计  
-**关键词**: 扩散模型, 数据量化, 最大似然, 密度估计, 反向 SDE
+**关键词**: 扩散模型, 数据量化, 最大似然, 密度估计, 反向 SDE  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/](https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/)  
 
 ## 一句话总结
 针对"真实数字图像其实是离散量化值、而扩散模型却把它当连续信号"这一根本矛盾，本文给信号预测器设计了一种"软取整 + 超指数衰减残差"的参数化，使反向 SDE 在 $t\to0$ 时必然收敛到量化点，从而把扩散模型的密度估计推到极致——CIFAR-10 的 NLL 从此前 SOTA 的 2.42 bpd 暴降到 0.27 bpd。

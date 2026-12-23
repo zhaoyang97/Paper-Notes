@@ -14,13 +14,17 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Realignment Problem: When Right becomes Wrong in LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2511.02623](https://arxiv.org/abs/2511.02623)  
 **代码**: 有 (论文中提到 release)  
 **领域**: LLM对齐 / 偏好学习 / 政策再对齐  
-**关键词**: realignment, alignment-reality gap, triage, IPO, NPO, 双层优化
+**关键词**: realignment, alignment-reality gap, triage, IPO, NPO, 双层优化  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/](https://papernotes.org/ICML2026/llm_alignment/the_realignment_problem_when_right_becomes_wrong_in_llms/)  
 
 ## 一句话总结
 本文把"模型部署后政策变了怎么办"形式化为 Realignment 问题,提出 TRACE 框架:用更强的 proxy 模型把已有 preference pair 三分类 (Invert / Punish / Retain) 后用混合 IPO+NPO+KL 目标做手术式再对齐,无需新一轮人工标注就能跟上政策漂移。

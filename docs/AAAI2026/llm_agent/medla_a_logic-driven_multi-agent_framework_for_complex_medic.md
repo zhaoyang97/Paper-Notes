@@ -13,6 +13,9 @@ tags:
   - "前提级对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLA: A Logic-Driven Multi-Agent Framework for Complex Medical Reasoning with Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/alexander2618/MedLA](https://github.com/alexander2618/MedLA)  
 **领域**: LLM Agent  
 **关键词**: 三段论推理, 逻辑树, 多Agent讨论, 医学问答, 前提级对齐  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/](https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/)  
 
 ## 一句话总结
 提出 MedLA，首个基于三段论逻辑树的医学多 Agent 推理框架：每个 Agent 将推理组织为显式的逻辑树（大前提-小前提-结论三段论节点），多个 Agent 通过图引导的多轮讨论在前提级别对齐和修正逻辑树，在 MedDDx 上超越所有基线 7.4%（8B 模型），在医学 QA 上以 8B 模型达到 69.9% 平均准确率（超 70B RAG 模型）。

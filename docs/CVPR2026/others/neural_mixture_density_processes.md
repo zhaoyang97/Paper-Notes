@@ -12,12 +12,16 @@ tags:
   - "EM/MM优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/neural_mixture_density_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/neural_mixture_density_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Mixture Density Processes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Neural_Mixture_Density_Processes_CVPR_2026_paper.html)  
 **领域**: 概率元学习 / 神经过程  
-**关键词**: 神经过程, 混合密度, Dirichlet先验, 重要性采样, EM/MM优化
+**关键词**: 神经过程, 混合密度, Dirichlet先验, 重要性采样, EM/MM优化  
+**网页版**: [https://papernotes.org/CVPR2026/others/neural_mixture_density_processes/](https://papernotes.org/CVPR2026/others/neural_mixture_density_processes/)  
 
 ## 一句话总结
 针对经典神经过程（NP）因假设高斯似然而只能输出单峰预测分布的局限，本文提出神经混合密度过程（NMDP）：用单纯形上的 Dirichlet 隐变量去线性加权一组任务共享的密度专家，再用重要性加权的 EM/MM 式代理目标来训练，从而在异质、多峰的函数族上取得有竞争力的预测精度、更好的不确定性校准和可解释的任务表示。

@@ -13,6 +13,9 @@ tags:
   - "多跳问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARise: Towards Knowledge-Augmented Reasoning via Risk-Adaptive Search
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://opencausalab.github.io/ARise](https://opencausalab.github.io/ARise)  
 **领域**: 其他  
 **关键词**: 知识增强推理, MCTS, 风险评估, RAG, 多跳问答  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/](https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/)  
 
 ## 一句话总结
 

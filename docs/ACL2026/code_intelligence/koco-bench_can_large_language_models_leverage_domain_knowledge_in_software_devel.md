@@ -13,13 +13,17 @@ tags:
   - "软件工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KoCo-Bench: Can Large Language Models Leverage Domain Knowledge in Software Development?
 
 **会议**: ACL 2026  
 **arXiv**: [2601.13240](https://arxiv.org/abs/2601.13240)  
 **代码**: [https://github.com/jiangxxxue/KOCO-bench](https://github.com/jiangxxxue/KOCO-bench)  
 **领域**: 信息检索  
-**关键词**: 领域代码生成, 基准测试, 领域特化, 知识语料库, 软件工程
+**关键词**: 领域代码生成, 基准测试, 领域特化, 知识语料库, 软件工程  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/](https://papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/)  
 
 ## 一句话总结
 

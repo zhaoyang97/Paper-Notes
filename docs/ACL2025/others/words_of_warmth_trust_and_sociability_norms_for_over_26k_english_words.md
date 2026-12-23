@@ -13,13 +13,17 @@ tags:
   - "social cognition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Words of Warmth: Trust and Sociability Norms for over 26k English Words
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03993](https://arxiv.org/abs/2506.03993)  
 **代码**: [http://saifmohammad.com/warmth.html](http://saifmohammad.com/warmth.html)  
 **领域**: 其他  
-**关键词**: warmth, trust, sociability, lexicon, stereotypes, social cognition
+**关键词**: warmth, trust, sociability, lexicon, stereotypes, social cognition  
+**网页版**: [https://papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/](https://papernotes.org/ACL2025/others/words_of_warmth_trust_and_sociability_norms_for_over_26k_english_words/)  
 
 ## 一句话总结
 

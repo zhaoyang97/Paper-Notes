@@ -7,6 +7,9 @@ tags:
   - "预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowMo: Flow to the Mode — Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **领域**: LLM预训练
 - **关键词**: 扩散自编码器, 图像tokenization, rectified flow, mode-seeking, 离散分词器
 - **作者**: Kyle Sargent, Kyle Hsu, Justin Johnson, Li Fei-Fei, Jiajun Wu (Stanford, UMich)
+- **网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/](https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/)
 
 ## 一句话总结
 

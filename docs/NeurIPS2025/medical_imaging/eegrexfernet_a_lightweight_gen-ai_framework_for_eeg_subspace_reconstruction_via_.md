@@ -13,13 +13,17 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEGReXferNet: A Lightweight Gen-AI Framework for EEG Subspace Reconstruction via Cross-Subject Transfer Learning and Channel-Aware Embedding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02848](https://arxiv.org/abs/2511.02848)  
 **代码**: [https://github.com/ShanSarkar75/EEGReXferNet](https://github.com/ShanSarkar75/EEGReXferNet)  
 **领域**: 生成模型 / 脑电信号处理  
-**关键词**: EEG重建, 轻量级生成模型, 跨被试迁移学习, 通道感知嵌入, 脑机接口
+**关键词**: EEG重建, 轻量级生成模型, 跨被试迁移学习, 通道感知嵌入, 脑机接口  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/](https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/)  
 
 ## 一句话总结
 提出 EEGReXferNet，一种轻量级生成式 AI 框架，通过邻域通道感知输入选择、频带特定子窗口卷积编解码、动态滑窗隐空间和参考统计量缩放，在跨被试迁移学习设置下实现 EEG 子空间重建，参数减少约 45%、推理延迟 <1ms，同时保持 PSD 相关性 $\geq 0.95$ 和谱图 RV 系数 $\geq 0.85$。

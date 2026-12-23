@@ -13,6 +13,9 @@ tags:
   - "segment intrusion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Documents to Segments: A Contextual Reformulation for Topic Assignment
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 数据集 https://huggingface.co/datasets/LG-AI-Research/SemEval-STM；代码仓库缓存未提供  
 **领域**: 主题建模 / 可解释文本分析 / NLP理解  
 **关键词**: 主题建模, 文本分段, 主题污染, SemEval-STM, segment intrusion  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/](https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/)  
 
 ## 一句话总结
 本文把主题分配的基本单位从 document 改成 segment，提出 SBTA 和 SemEval-STM 数据集，证明在多主题短文本中按语义片段分配主题能显著提升主题纯度、可解释性和下游检索可用性。

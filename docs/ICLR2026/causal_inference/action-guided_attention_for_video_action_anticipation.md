@@ -13,6 +13,9 @@ tags:
   - "EPIC-Kitchens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-Guided Attention for Video Action Anticipation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 因果推理  
 **关键词**: 动作预期, 注意力机制, 视频Transformer, 可解释性, EPIC-Kitchens  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/](https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/)  
 
 ## 一句话总结
 提出动作引导注意力 (AGA) 机制，用模型自身的动作预测序列作为注意力的 Query 和 Key（而非像素特征），结合自适应门控融合历史上下文和当前帧特征，在 EPIC-Kitchens-100 上实现从验证集到测试集的良好泛化，同时支持训练后的可解释性分析。

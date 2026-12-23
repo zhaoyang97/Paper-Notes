@@ -13,13 +13,17 @@ tags:
   - "操作语法图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextNav: Towards Agentic Multimodal In-Context Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=k3DZzBl2EZ](https://openreview.net/forum?id=k3DZzBl2EZ)  
 **代码**: 待确认（项目页 https://contextnavpage.github.io/）  
 **领域**: 多模态VLM / 多模态上下文学习 / Agent  
-**关键词**: 多模态 ICL, agentic 工作流, 上下文去噪, 检索, 操作语法图
+**关键词**: 多模态 ICL, agentic 工作流, 上下文去噪, 检索, 操作语法图  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/contextnav_towards_agentic_multimodal_in-context_learning/)  
 
 ## 一句话总结
 ContextNav 把"为多模态 in-context learning 挑选并清洗示例"这件事做成一个由 MLLM 驱动的闭环 agentic 工作流——先资源感知地嵌入并检索候选，再用 agent 推理去掉语义噪声和结构噪声，最后用一张操作语法图约束工具调用顺序、并靠下游 ICL 反馈持续优化策略，在 8 个数据集上把平均 ICL 增益从 SOTA 的 7.6% 提到 16.8%。

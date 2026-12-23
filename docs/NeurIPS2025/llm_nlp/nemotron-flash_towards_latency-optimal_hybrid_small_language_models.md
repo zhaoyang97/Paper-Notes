@@ -12,13 +12,17 @@ tags:
   - "进化搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-Flash: Towards Latency-Optimal Hybrid Small Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18890](https://arxiv.org/abs/2511.18890)  
 **代码**: [Hugging Face模型卡](https://huggingface.co/nvidia/Nemotron-Flash-1B)  
 **领域**: SLM 设计, 延迟优化  
-**关键词**: 混合算子, 深宽比, 权重归一化, 进化搜索
+**关键词**: 混合算子, 深宽比, 权重归一化, 进化搜索  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/)  
 
 ## 一句话总结
 Nemotron-Flash 通过系统优化深宽比、进化搜索混合算子组合（DeltaNet+Mamba2+Attention）以及权重归一化训练，构建延迟最优的小语言模型家族，相比 Qwen3-1.7B/0.6B 分别实现 1.3×/1.9× 延迟下降与 +5.5% 平均准确率提升。

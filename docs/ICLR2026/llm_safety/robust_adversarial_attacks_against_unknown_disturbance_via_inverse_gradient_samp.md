@@ -13,13 +13,17 @@ tags:
   - "未知扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Adversarial Attacks Against Unknown Disturbances via Inverse Gradient Sample
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WhFS8mxWJh](https://openreview.net/forum?id=WhFS8mxWJh)  
 **代码**: https://github.com/nimingck/IGSA  
 **领域**: 安全  
-**关键词**: 对抗样本, 鲁棒攻击, 逆梯度采样, 迁移性, 未知扰动
+**关键词**: 对抗样本, 鲁棒攻击, 逆梯度采样, 迁移性, 未知扰动  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/)  
 
 ## 一句话总结
 提出 IGSA（Inverse Gradient Sample-based Attack），用"逆梯度采样"主动找到对抗样本邻域内最具破坏性的扰动方向，再沿该方向做扰动引导优化，从而生成在各种**未知扰动**（模糊、JPEG、旋转、透视等）下仍能保持攻击成功率的鲁棒对抗样本，理论与实验都显著超过 EOT 等现有方法。

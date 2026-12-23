@@ -13,13 +13,17 @@ tags:
   - "数据驱动改进"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Do Not Understand Negation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.09425](https://arxiv.org/abs/2501.09425)  
 **代码**: [https://NegBench.github.io](https://NegBench.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 否定理解, 视觉语言模型, CLIP, 基准测试, 数据驱动改进
+**关键词**: 否定理解, 视觉语言模型, CLIP, 基准测试, 数据驱动改进  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/)  
 
 ## 一句话总结
 本文提出 NegBench 基准，系统揭示了 CLIP 等视觉语言模型在否定理解上的严重缺陷（表现接近随机水平），并通过在大规模合成否定数据集上微调，将否定查询的检索召回率提升 10%、MCQ 准确率提升高达 40%。

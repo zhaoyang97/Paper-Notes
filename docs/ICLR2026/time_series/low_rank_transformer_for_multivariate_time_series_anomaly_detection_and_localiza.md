@@ -13,6 +13,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low Rank Transformer for Multivariate Time Series Anomaly Detection and Localization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/CharisShimillas/ALoRa](https://github.com/CharisShimillas/ALoRa)  
 **领域**: 时间序列  
 **关键词**: 多变量时间序列, 异常检测, 异常定位, 低秩正则, 自注意力, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/](https://papernotes.org/ICLR2026/time_series/low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza/)  
 
 ## 一句话总结
 本文从理论上把 Transformer 编码器在多变量时间序列上的学习过程映射到经典 STAR 统计模型，进而提出对自注意力施加低秩正则的 ALoRa-T，用注意力矩阵的"秩"作为异常信号做检测，并借助可解释的贡献权重把异常回溯到具体变量做定位。

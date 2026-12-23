@@ -14,13 +14,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polychromic Objectives for Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zzTQISAGUp](https://openreview.net/forum?id=zzTQISAGUp)  
 **代码**: 待确认  
 **领域**: 强化学习 / RLFT / 探索  
-**关键词**: 强化学习微调, 熵坍缩, 多样性探索, 集合强化学习, vine 采样, PPO
+**关键词**: 强化学习微调, 熵坍缩, 多样性探索, 集合强化学习, vine 采样, PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/polychromic_objectives_for_reinforcement_learning/)  
 
 ## 一句话总结
 针对 RL 微调（RLFT）容易把策略坍缩到少数高奖励行为、丢掉预训练模型多样性的问题，本文提出"多彩目标（polychromic objective）"——把奖励和多样性绑在一起、只给"既成功又多样"的一整组轨迹打高分，并用 vine 采样 + 集合共享优势把它改造进 PPO（即 Polychromic PPO），在 BabyAI / Minigrid / Algorithmic Creativity 上同时拿到更高成功率、更高 pass@k 覆盖率和更强的扰动鲁棒性。

@@ -13,13 +13,17 @@ tags:
   - "训练环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Agentic Reinforcement Learning for Tool-Integrated Reasoning in VLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Scaling_Agentic_Reinforcement_Learning_for_Tool-Integrated_Reasoning_in_VLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/Lucanyc/VISTA-Gym  
 **领域**: LLM推理 / 多模态VLM / Agent  
-**关键词**: 工具集成推理, 视觉智能体, 强化学习, GRPO, 训练环境
+**关键词**: 工具集成推理, 视觉智能体, 强化学习, GRPO, 训练环境  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/](https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/)  
 
 ## 一句话总结
 本文提出可规模化的视觉工具智能体训练环境 VISTA-Gym（7 类任务、13 个数据集、26 个标准化视觉工具），并在其中用「模仿学习预热 + 多轮 GRPO 在线 RL」训练出 VISTA-R1，让 8B 级 VLM 学会在推理过程中动态选择/调用/协同视觉工具，在 11 个推理密集型 VQA 基准上比同体量 SOTA 高出 9.51%–18.72%。

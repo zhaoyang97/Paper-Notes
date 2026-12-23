@@ -15,6 +15,9 @@ tags:
   - "自回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Long-term Test-Time Adaptation for 3D Human Pose Estimation through Motion Discretization
 
 **会议**: AAAI 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 人体理解  
 **关键词**: 3D 人体姿态估计, 测试时自适应, 运动离散化, 误差累积, 个性化适应, 软重置, 自回放  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/](https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "弱监督定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Self-Critiquing Mechanisms for Region-Guided Chest X-Ray Report Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学影像 / 放射报告生成  
 **关键词**: 胸片报告生成, 自我批判, 异常定位 grounding, 检索式生成, 弱监督定位  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/](https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/)  
 
 ## 一句话总结
 RadSCR 把放射科医生「反复自我质疑」的诊断过程编码进模型结构，用「换异常类别、换病人图像、查漏诊」三种自我批判机制端到端学习，在不引入测试时 LLM 推理的前提下显著提升了胸片报告的临床准确率与异常定位可靠性。

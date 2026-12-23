@@ -14,13 +14,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBcHWGBnIb](https://openreview.net/forum?id=qBcHWGBnIb)  
 **代码**: [https://github.com/j1mk1m/AutoExperiment](https://github.com/j1mk1m/AutoExperiment)  
 **领域**: LLM 评测 / 科研 Agent Benchmark / 代码生成  
-**关键词**: 研究 Agent、实验复现、渐进式代码掩码、Pass@k、可交互 Agent、测试时计算
+**关键词**: 研究 Agent、实验复现、渐进式代码掩码、Pass@k、可交互 Agent、测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/](https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/)  
 
 ## 一句话总结
 提出 AUTOEXPERIMENT 基准：给 Agent 一篇论文 + 一份被「渐进式掩码」掉若干关键函数的代码库 + 运行命令，让它补全缺失代码、跑实验并报告结果，通过调节掩码函数数量 $n$ 在「复现(reproduction)」与「从零复刻(replication)」之间连续插值，量化研究 Agent 的真实能力边界。

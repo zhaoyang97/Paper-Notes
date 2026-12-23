@@ -13,6 +13,9 @@ tags:
   - "Self-Evolution"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K²-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 移动设备控制 / GUI Agent  
 **关键词**: Mobile Device Control, Hierarchical Agent, Declarative & Procedural Knowledge, GRPO, Self-Evolution  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/](https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/)  
 
 ## 一句话总结
 K²-Agent 借鉴人类「知道是什么（declarative）」与「知道怎么做（procedural）」两套认知系统，用一个高层 planner 跑 SRLR 自进化循环演化任务知识、低层 executor 用课程式 C-GRPO 学操作技能，二者闭环协同进化，仅靠原始截图和开源 7B/72B 骨干就在 AndroidWorld 上拿到 76.1% 成功率的新 SOTA。

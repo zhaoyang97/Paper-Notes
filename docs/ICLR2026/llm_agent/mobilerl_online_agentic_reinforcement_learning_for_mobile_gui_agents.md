@@ -15,6 +15,9 @@ tags:
   - "奖励重塑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/THUDM/MobileRL](https://github.com/THUDM/MobileRL)  
 **领域**: LLM Agent / Mobile GUI Agent / 智能体强化学习  
 **关键词**: GUI Agent, Agentic RL, GRPO, 难度自适应, 经验回放, 课程过滤, 奖励重塑  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/](https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/)  
 
 ## 一句话总结
 MobileRL 用"两阶段推理 SFT 热身 + 难度自适应 GRPO（AdaGRPO）"的在线智能体 RL 框架训练手机 GUI 智能体，靠正样本回放、失败课程过滤、最短路径奖励三招稳住稀疏奖励下的多轮训练，让 9B 模型在 AndroidWorld 上success rate 冲到 80.2%、AndroidLab 53.6%，刷新 SOTA。

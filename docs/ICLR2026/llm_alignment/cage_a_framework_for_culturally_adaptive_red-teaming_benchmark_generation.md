@@ -13,13 +13,17 @@ tags:
   - "benchmark generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAGE: A Framework for Culturally Adaptive Red-Teaming Benchmark Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.20170](https://arxiv.org/abs/2602.20170)  
 **代码**: [https://github.com/selectstar-ai/CAGE-paper](https://github.com/selectstar-ai/CAGE-paper)  
 **领域**: LLM对齐  
-**关键词**: red teaming, cultural adaptation, semantic mold, multilingual safety, benchmark generation
+**关键词**: red teaming, cultural adaptation, semantic mold, multilingual safety, benchmark generation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/](https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/)  
 
 ## 一句话总结
 提出 CAGE 框架，通过 Semantic Mold（语义模具）将红队攻击 prompt 的对抗结构与文化内容解耦，能系统性地将英语红队基准适配到不同文化语境中，生成的文化扎根 prompt 比直接翻译的 ASR 显著更高。

@@ -14,6 +14,9 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Thought, Less Accuracy? On the Dual Nature of Reasoning in Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态推理 / VLM 强化学习  
 **关键词**: VLM, 多模态推理, GRPO, 视觉遗忘, 感知奖励, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/](https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/)  
 
 ## 一句话总结
 论文揭示了多模态推理的"双刃剑"本质——更长的推理虽提升逻辑能力却会因"视觉遗忘"削弱感知 grounding，并提出 VAPO（视觉锚定策略优化），用插入视觉锚点 + 感知奖励的方式把推理拉回视觉证据上，得到新 SOTA 的 VAPO-Thinker-7B。

@@ -13,13 +13,17 @@ tags:
   - "类别贡献估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Representation Enhancement (TRE): Learning to Forget Dominant Patterns for Enhanced Temporal Spiking Features
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Temporal_Representation_Enhancement_TRE_Learning_to_Forget_Dominant_Patterns_for_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 脉冲神经网络 / 时序表示学习  
-**关键词**: 脉冲神经网络(SNN), 时序冗余, 学习遗忘, 通道门控, 类别贡献估计
+**关键词**: 脉冲神经网络(SNN), 时序冗余, 学习遗忘, 通道门控, 类别贡献估计  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/](https://papernotes.org/CVPR2026/self_supervised/temporal_representation_enhancement_tre_learning_to_forget_dominant_patterns_for/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）在多个时间步上反复激活同一批主导通道、导致时序表示高度冗余的问题，本文提出 TRE：训练时按类别估计每个通道的贡献度，用自适应阈值门控把"过度主导"的通道暂时遮蔽掉，逼后续时间步去挖互补语义；推理时不加任何遮蔽、零额外开销，在 CIFAR-100/ImageNet/DVS-CIFAR10 上稳定涨点。

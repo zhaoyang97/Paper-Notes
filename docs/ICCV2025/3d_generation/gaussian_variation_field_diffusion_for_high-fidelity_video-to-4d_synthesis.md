@@ -13,13 +13,17 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Variation Field Diffusion for High-fidelity Video-to-4D Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.23785](https://arxiv.org/abs/2507.23785)  
 **代码**: [GVFDiffusion.github.io](https://GVFDiffusion.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 4D生成, 视频到4D, 高斯变化场, 扩散模型, 3D Gaussian Splatting
+**关键词**: 4D生成, 视频到4D, 高斯变化场, 扩散模型, 3D Gaussian Splatting  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/](https://papernotes.org/ICCV2025/3d_generation/gaussian_variation_field_diffusion_for_high-fidelity_video-to-4d_synthesis/)  
 
 ## 一句话总结
 

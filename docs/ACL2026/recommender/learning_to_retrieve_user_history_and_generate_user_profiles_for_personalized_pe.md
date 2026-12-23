@@ -13,13 +13,17 @@ tags:
   - "个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05654](https://arxiv.org/abs/2601.05654)  
 **代码**: [GitHub](https://github.com/holi-lab/ReCAP)  
 **领域**: 个性化推荐与用户建模  
-**关键词**: 说服力预测, 用户画像, 检索增强, DPO训练, 个性化
+**关键词**: 说服力预测, 用户画像, 检索增强, DPO训练, 个性化  
+**网页版**: [https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/](https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/)  
 
 ## 一句话总结
 

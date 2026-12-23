@@ -13,6 +13,9 @@ tags:
   - "贪心解码退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Temperature: Hyperfitting as a Late-Stage Geometric Expansion
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩 / 参数高效微调  
 **关键词**: Hyperfitting, 秩重排序, 终端几何扩展, Late-Stage LoRA, 贪心解码退化  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/](https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/)  
 
 ## 一句话总结
 本文通过控制实验证明 Hyperfitting（在小数据集上将 LLM 训练到近零损失）的本质不是温度缩放式的分布锐化，而是一种动态的、上下文相关的 token 秩重排序（Rank Reordering）机制，该机制集中发生在 Transformer 最后一层的"终端几何扩展"（$\Delta \text{Dim} \approx +80.8$），并据此提出仅微调最后 5 层的 Late-Stage LoRA，在减少约 80% 可训练参数的同时保持生成多样性。

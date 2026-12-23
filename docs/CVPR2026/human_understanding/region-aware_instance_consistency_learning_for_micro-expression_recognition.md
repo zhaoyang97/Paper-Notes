@@ -13,13 +13,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Aware Instance Consistency Learning for Micro-Expression Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Region-Aware_Instance_Consistency_Learning_for_Micro-Expression_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 微表情识别  
-**关键词**: 微表情识别, 无 apex 标注, 实例一致性, 注意力一致性, 自监督
+**关键词**: 微表情识别, 无 apex 标注, 实例一致性, 注意力一致性, 自监督  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/](https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/)  
 
 ## 一句话总结
 把一段微表情序列看成「onset 帧 + 多个中段帧」组成的多实例集合，用孪生网络强制不同实例的注意力热图对齐（IRC）、再用可学习面部 query 挖出被忽略的微弱激活区（MRD），从而彻底甩掉昂贵的 apex 帧标注，在四个公开数据集上全面超过 SOTA。

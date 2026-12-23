@@ -13,13 +13,17 @@ tags:
   - "温度平滑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smoothing the Score Function to Enhance Generalization in Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Smoothing_the_Score_Function_to_Enhance_Generalization_in_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/XinyuZhou2001/smoothing_the_score  
 **领域**: 扩散模型  
-**关键词**: 记忆化, 泛化, score function, 高斯混合, 温度平滑
+**关键词**: 记忆化, 泛化, score function, 高斯混合, 温度平滑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/)  
 
 ## 一句话总结
 本文从理论上证明扩散模型的记忆化（生成样本逐字复制训练样本）源于经验 score function 是一个"尖锐 softmax 加权"的高斯分量和，单个训练点会主导采样导致塌缩；据此提出两种让权重变平滑的方法——噪声去条件化（Noise Unconditioning）和温度平滑（Temperature Smoothing），在几乎不损失生成质量的前提下显著提升泛化、缓解记忆化。

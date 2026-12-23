@@ -13,13 +13,17 @@ tags:
   - "LLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models?
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.29678](https://arxiv.org/abs/2605.29678)  
 **代码**: [https://github.com/Batorskq/spurious](https://github.com/Batorskq/spurious)  
 **领域**: LLM 评测  
-**关键词**: 虚假提示, 提示敏感性, 黑盒演化搜索, 行为操控, LLM 评测
+**关键词**: 虚假提示, 提示敏感性, 黑盒演化搜索, 行为操控, LLM 评测  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/](https://papernotes.org/ICLR2027/llm_evaluation/spurious_prompts_can_irrelevant_prompts_steer_large_language_models/)  
 
 ## 一句话总结
 本文提出「虚假提示（Spurious Prompts）」概念及一套纯黑盒演化搜索流程，证明表面上与目标任务毫无语义关联的自然语言系统提示，不仅能在推理与问答基准上追平甚至超越 Zero-Shot CoT 与 PromptWizard（在 Qwen3.5-27B 七项基准均值上达 73.24%，领先 PromptWizard 5.25 个百分点），还能在不做显式指令的情况下将模型隐蔽操控至选错、恒选 A 选项或输出特定数值属性。

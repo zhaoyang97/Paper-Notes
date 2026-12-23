@@ -13,13 +13,17 @@ tags:
   - "模态干扰"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/taming_text-to-sounding_video_generation_via_advanced_modality_condition_and_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/taming_text-to-sounding_video_generation_via_advanced_modality_condition_and_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Text-to-Sounding Video Generation via Advanced Modality Condition and Interaction
 
 **会议**: ECCV 2026  
 **arXiv**: [2510.03117](https://arxiv.org/abs/2510.03117)  
 **代码**: [https://bridgedit-t2sv.github.io/](https://bridgedit-t2sv.github.io/)  
 **领域**: 视频生成 / 音视频联合生成 / 扩散模型  
-**关键词**: 文本到有声视频, 双塔扩散, 交叉注意力, 字幕解耦, 模态干扰
+**关键词**: 文本到有声视频, 双塔扩散, 交叉注意力, 字幕解耦, 模态干扰  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/taming_text-to-sounding_video_generation_via_advanced_modality_condition_and_int/](https://papernotes.org/ECCV2026/video_generation/taming_text-to-sounding_video_generation_via_advanced_modality_condition_and_int/)  
 
 ## 一句话总结
 针对「从文本同时生成画面 + 同步音效」（T2SV）任务，本文用一个双 agent 的字幕改写框架（CRR）给视频塔和音频塔分别喂互不干扰的模态纯净字幕，再用双塔扩散 BridgeDiT 以双向交叉注意力（DCA）在两塔之间搭桥交换特征，在三个基准上多数指标取得 SOTA。

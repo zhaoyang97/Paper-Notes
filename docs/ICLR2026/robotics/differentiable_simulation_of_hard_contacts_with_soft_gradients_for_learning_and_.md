@@ -13,6 +13,9 @@ tags:
   - "MuJoCo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Simulation of Hard Contacts with Soft Gradients for Learning and Control
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/martius-lab/diffmjx  
 **领域**: 机器人 / 可微仿真 / 梯度优化  
 **关键词**: 可微仿真, 硬接触, 自适应积分, 直通估计, MuJoCo  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/](https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/)  
 
 ## 一句话总结
 针对惩罚式仿真器（MuJoCo）在硬接触下自动微分梯度失真、以及物体未接触时梯度为零这两个老问题，本文用「自适应步长积分（DiffMJX）」修正离散化导致的梯度误差，再用「距离接触 CFD + 直通技巧」在不破坏前向真实性的前提下给未接触物体注入有信息量的梯度，从而能用一阶梯度直接做真实立方体参数辨识和高维肌肉骨骼系统的控制。

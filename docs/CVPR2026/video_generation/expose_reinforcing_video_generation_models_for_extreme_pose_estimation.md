@@ -12,6 +12,9 @@ tags:
   - "中间帧插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPose: Reinforcing Video Generation Models for Extreme Pose Estimation
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/yh-yoon/ExPose  
 **领域**: 视频生成 / 3D视觉  
 **关键词**: 极端视角位姿估计, 视频生成, Flow-GRPO, 3D基础模型, 中间帧插值  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/](https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/)  
 
 ## 一句话总结
 当两张图视角差异极大、几乎没有重叠时，直接做相对位姿估计会崩；ExPose 用 GRPO 强化学习把视频生成模型微调成「位姿奖励驱动」的生成器，让它在两帧之间补出**几何一致**的中间帧，再喂给 VGGT/MapAnything 这类 3D 基础模型，从而把极端视角下的位姿估计精度显著拉高（DL3DV AUC 48.1→53.6）。

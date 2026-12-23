@@ -13,13 +13,17 @@ tags:
   - "隐状态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery from Conditionally Stationary Time Series
 
 **会议**: ICML 2025  
 **arXiv**: [2110.06257](https://arxiv.org/abs/2110.06257)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: 因果发现, 非平稳时间序列, 条件平稳, 图神经网络, 隐状态
+**关键词**: 因果发现, 非平稳时间序列, 条件平稳, 图神经网络, 隐状态  
+**网页版**: [https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/](https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/)  
 
 ## 一句话总结
 提出 SDCI（State-Dependent Causal Inference）——处理条件平稳时间序列的因果发现方法，通过离散潜状态变量建模非平稳行为，实现状态依赖的因果结构恢复，在粒子交互、基因调控网络和 NBA 球员运动预测中验证有效性。

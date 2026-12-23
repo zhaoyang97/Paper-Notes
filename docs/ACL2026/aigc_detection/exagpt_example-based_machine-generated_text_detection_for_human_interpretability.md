@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.11336](https://arxiv.org/abs/2502.11336)  
 **代码**: https://github.com/ryuryukke/ExaGPT  
 **领域**: AIGC 检测 / 可解释机器学习 / 检索增强  
-**关键词**: LLM 文本检测, 可解释性, k-NN 检索, 动态规划, 跨域泛化
+**关键词**: LLM 文本检测, 可解释性, k-NN 检索, 动态规划, 跨域泛化  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/](https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/)  
 
 ## 一句话总结
 ExaGPT 把"判定一段文本是人写还是 LLM 生成"这件事重构成"在数据存储里找哪一侧的相似 span 更多"，通过 BERT 嵌入 + k-NN 检索 + 动态规划做最优 span 切分，既给出可解释证据（最相似的检索 span 例子）又在 1% FPR 下把准确率刷到比此前可解释检测器最高高出 +37.0 个点。

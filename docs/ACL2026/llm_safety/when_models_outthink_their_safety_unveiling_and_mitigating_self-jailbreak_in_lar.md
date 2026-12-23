@@ -13,13 +13,17 @@ tags:
   - "选择性监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Models Outthink Their Safety: Unveiling and Mitigating Self-Jailbreak in Large Reasoning Models
 
 **会议**: ACL2026  
 **arXiv**: [2510.21285](https://arxiv.org/abs/2510.21285)  
 **代码**: https://github.com/icip-cas/COG  
 **领域**: LLM推理  
-**关键词**: 大推理模型、安全对齐、自我越狱、推理轨迹、选择性监督
+**关键词**: 大推理模型、安全对齐、自我越狱、推理轨迹、选择性监督  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/](https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/)  
 
 ## 一句话总结
 这篇论文发现大推理模型的安全失败常发生在“已经识别风险之后又被后续推理推翻”，并提出 Chain-of-Guardrail 通过定位和修复危险推理片段，在显著降低攻击成功率的同时保留数学与代码推理能力。

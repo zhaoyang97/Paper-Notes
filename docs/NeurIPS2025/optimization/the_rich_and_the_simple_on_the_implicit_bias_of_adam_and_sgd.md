@@ -13,13 +13,17 @@ tags:
   - "特征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Rich and the Simple: On the Implicit Bias of Adam and SGD
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24022](https://arxiv.org/abs/2505.24022)  
 **代码**: 暂无  
 **领域**: 优化  
-**关键词**: 隐式偏置, Adam, SGD, 简单性偏置, 特征学习
+**关键词**: 隐式偏置, Adam, SGD, 简单性偏置, 特征学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/](https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/)  
 
 ## 一句话总结
 

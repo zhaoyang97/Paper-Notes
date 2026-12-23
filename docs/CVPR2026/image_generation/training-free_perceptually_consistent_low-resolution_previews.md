@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free, Perceptually Consistent Low-Resolution Previews with High-Resolution Image for Efficient Workflows of Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Training-free_Perceptually_Consistent_Low-Resolution_Previews_with_High-Resolution_Image_for_Efficient_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 预览生成, flow matching, 对易子条件, 训练免学, 推理加速
+**关键词**: 预览生成, flow matching, 对易子条件, 训练免学, 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/](https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/)  
 
 ## 一句话总结
 为了让用户在"撞种子/调 prompt"的反复试错阶段不必每次都付出高分辨率（HR）出图的算力，本文提出一种**免训练**的低分辨率（LR）"预览图"生成法：把"LR 要和 HR 在感知上一致"这一目标，重新表述成 flow matching 模型与下采样算子之间的**对易子为零（commutator-zero）条件**，并用"下采样矩阵择优 + 对易子归零引导"两步在采样中近似满足它，在最多省 33% 算力的同时保住 LR↔HR 的构图与色彩一致性，叠加时间轴加速后可达 3.05× 提速。

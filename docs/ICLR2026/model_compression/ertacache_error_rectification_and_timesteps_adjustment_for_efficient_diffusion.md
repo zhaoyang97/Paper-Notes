@@ -14,6 +14,9 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERTACache: Error Rectification and Timesteps Adjustment for Efficient Diffusion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散模型加速 / 特征缓存  
 **关键词**: 扩散模型, 特征缓存, 推理加速, 视频生成, 误差校正, Flow Matching  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/](https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/)  
 
 ## 一句话总结
 ERTACache 把"缓存加速带来的画质下降"形式化拆成**特征偏移误差**和**步长放大误差**两类，再用"离线策略标定 + 轨迹感知步长调整 + 闭式残差线性化校正"三件套同时压制这两类误差，在视频/图像扩散模型上做到 2× 以上加速且画质几乎无损。

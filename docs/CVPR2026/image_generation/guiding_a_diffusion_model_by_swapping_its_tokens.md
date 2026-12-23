@@ -13,13 +13,17 @@ tags:
   - "图像保真度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding a Diffusion Model by Swapping Its Tokens
 
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2604.08048](https://arxiv.org/abs/2604.08048)  
 **代码**: [https://github.com/VISION-SJTU/SSG](https://github.com/VISION-SJTU/SSG)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 采样引导, 无条件引导, Token交换, 自扰动, 图像保真度
+**关键词**: 采样引导, 无条件引导, Token交换, 自扰动, 图像保真度  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/)  
 
 ## 一句话总结
 本文提出 Self-Swap Guidance (SSG)，一种无需条件信息的扩散模型采样引导方法，通过在模型中间表示空间中选择性地交换语义最不相似的 token 对来构造扰动版本，相比 SAG/PAG/SEG 等方法在更宽的引导强度范围内稳定生成高保真图像，在条件和无条件生成上均取得最优 FID。

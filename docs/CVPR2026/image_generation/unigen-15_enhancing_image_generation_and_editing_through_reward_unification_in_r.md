@@ -13,13 +13,17 @@ tags:
   - "掩码token预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in RL
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_UniGen-1.5_Enhancing_Image_Generation_and_Editing_through_Reward_Unification_in_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 统一多模态模型  
-**关键词**: 统一MLLM, 图像编辑, GRPO, 奖励统一, 掩码token预测
+**关键词**: 统一MLLM, 图像编辑, GRPO, 奖励统一, 掩码token预测  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/](https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/)  
 
 ## 一句话总结
 UniGen-1.5 把图像理解、文生图和图像编辑塞进同一个 7B 多模态大模型，关键创新是把"图像编辑"重写成"普通图像生成"，从而让文生图和编辑共用同一套奖励模型做统一 RL（GRPO），再配一个轻量的 Edit Instruction Alignment 阶段补齐指令理解，最终在 GenEval（0.89）、DPG-Bench（86.83）和 ImgEdit（4.31）上超过 BAGEL 等开源模型、逼近 GPT-Image-1。

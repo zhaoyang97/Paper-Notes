@@ -13,13 +13,17 @@ tags:
   - "视觉锥体深度约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing A 3D World in A Grain of Sand
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.00260](https://arxiv.org/abs/2503.00260)  
 **代码**: [项目主页](https://miniature-3dgs.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 微缩场景重建, 折反射成像, 3D高斯泼溅, 稀疏视角, 视觉锥体深度约束
+**关键词**: 微缩场景重建, 折反射成像, 3D高斯泼溅, 稀疏视角, 视觉锥体深度约束  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/](https://papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/)  
 
 ## 一句话总结
 

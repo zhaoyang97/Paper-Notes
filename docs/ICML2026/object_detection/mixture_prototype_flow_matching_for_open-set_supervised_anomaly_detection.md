@@ -13,13 +13,17 @@ tags:
   - "OSAD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture Prototype Flow Matching for Open-Set Supervised Anomaly Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02438](https://arxiv.org/abs/2605.02438)  
 **代码**: https://github.com/fuyunwang/MPFM-OSAD  
 **领域**: 异常检测 / 流匹配 / 原型学习  
-**关键词**: 开放集监督异常检测, 流匹配, 高斯混合原型, 互信息正则, OSAD
+**关键词**: 开放集监督异常检测, 流匹配, 高斯混合原型, 互信息正则, OSAD  
+**网页版**: [https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/](https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/)  
 
 ## 一句话总结
 MPFM 把 OSAD 里传统的"单峰高斯原型"换成可学习的**高斯混合原型空间**, 用流匹配直接回归一个 GMM 形式的速度场, 再加一个互信息最大化正则防止原型崩塌, 在 9 个工业 / 医学 AD 数据集上以 10/1 个异常样本的设定打过 DRA / AHL / DPDL 等所有 SOTA.

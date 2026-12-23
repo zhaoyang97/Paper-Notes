@@ -13,13 +13,17 @@ tags:
   - "文本中心对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Scene Graph Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.15005](https://arxiv.org/abs/2503.15005)  
 **代码**: 无  
 **领域**: 图学习 / 场景图生成  
-**关键词**: 通用场景图, 跨模态对齐, 多模态场景理解, 场景图解析, 文本中心对比学习
+**关键词**: 通用场景图, 跨模态对齐, 多模态场景理解, 场景图解析, 文本中心对比学习  
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/](https://papernotes.org/CVPR2025/graph_learning/universal_scene_graph_generation/)  
 
 ## 一句话总结
 本文提出 Universal Scene Graph（USG）表示及其解析器 USG-Par，通过跨模态对象关联器和文本中心场景对比学习，从任意模态组合（图像、文本、视频、3D）输入中生成统一的场景图，同时刻画模态不变和模态特有的场景语义。

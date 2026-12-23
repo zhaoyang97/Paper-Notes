@@ -13,13 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/gaussianip_identity-preserving_realistic_3d_human_generation_via_human-centric_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gaussianip_identity-preserving_realistic_3d_human_generation_via_human-centric_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianIP: Identity-Preserving Realistic 3D Human Generation via Human-Centric Diffusion Prior
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.11143](https://arxiv.org/abs/2503.11143)  
 **代码**: [https://github.com/silence-tang/GaussianIP](https://github.com/silence-tang/GaussianIP)  
 **领域**: 人体理解 / 3D人体生成  
-**关键词**: 3D人体生成, 身份保持, 3D高斯溅射, 分数蒸馏, 多视角一致性
+**关键词**: 3D人体生成, 身份保持, 3D高斯溅射, 分数蒸馏, 多视角一致性  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gaussianip_identity-preserving_realistic_3d_human_generation_via_human-centric_d/](https://papernotes.org/CVPR2025/human_understanding/gaussianip_identity-preserving_realistic_3d_human_generation_via_human-centric_d/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Déjà Vu: Jailbreak Dictionary Learning for Stronger Generalization to Unseen Attacks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WFo8P1gQBh](https://openreview.net/forum?id=WFo8P1gQBh)  
 **代码**: [项目主页](https://mahavirdabas18.github.io/adversarial_deja_vu/)  
 **领域**: LLM 安全 / 越狱防御 / 对抗训练  
-**关键词**: 越狱、对抗技能、稀疏字典学习、组合泛化、对抗训练
+**关键词**: 越狱、对抗技能、稀疏字典学习、组合泛化、对抗训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/](https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/)  
 
 ## 一句话总结
 作者提出"对抗 Déjà Vu"假设——新越狱并非全新发明，而是旧攻击中对抗技能的重新组合；他们用稀疏字典学习把 32 篇攻击论文里抽出的 1.7 万条技能压成约 400 个可解释基元（越狱字典），既验证了"未见攻击能被旧技能稀疏重建"，又据此提出 ASCoT 训练法（在技能组合而非单条攻击上训练），把对未见越狱的有害率压到全场最低且不过度拒答。

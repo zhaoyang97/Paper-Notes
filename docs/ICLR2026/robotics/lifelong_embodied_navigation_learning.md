@@ -13,6 +13,9 @@ tags:
   - "导航推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Embodied Navigation Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/WangXudongSIA/Uni-Walker  
 **领域**: 机器人 / 具身导航 / 终身学习  
 **关键词**: 具身导航, 终身学习, 灾难性遗忘, LoRA专家, 导航推理  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/](https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/)  
 
 ## 一句话总结
 本文提出 Lifelong Embodied Navigation Learning 任务和 Uni-Walker 框架，让 LLM 驱动的具身导航代理按顺序学习 VLN、OLN、DUN 等多类导航任务时，既能吸收新场景和新指令风格，又能显著降低旧任务遗忘。

@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DReflecNet: A Large-Scale Dataset for 3D Reconstruction of Reflective, Transparent, and Low-Texture Objects
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.10204](https://arxiv.org/abs/2605.10204)  
 **代码**: 无（论文称将随数据集与基线一起发布，仓库地址未在正文给出）  
 **领域**: 重建与渲染  
-**关键词**: 3D重建, 反光透明物体, 物理渲染, 多视图基准, 数据集
+**关键词**: 3D重建, 反光透明物体, 物理渲染, 多视图基准, 数据集  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/](https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/)  
 
 ## 一句话总结
 3DReflecNet 构建了一个超过 22 TB、含 12 万+ 合成实例与 1000+ 真实扫描、共 700 万+ 多视图帧的混合数据集，专门针对反光 / 透明 / 弱纹理这三类「打破光度一致性假设」的难材质，并配套五大任务基准；实验系统性地暴露出当前 SOTA 重建方法在这些材质上的崩溃式失效。

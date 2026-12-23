@@ -14,13 +14,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?
 
 **会议**: ICLR2026  
 **arXiv**: [2506.19733](https://arxiv.org/abs/2506.19733)  
 **代码**: 待确认  
 **领域**: 强化学习  
-**关键词**: 强化后训练(RPT), RLVR, 跨域泛化, 结构化推理, 非结构化推理, LLM
+**关键词**: 强化后训练(RPT), RLVR, 跨域泛化, 结构化推理, 非结构化推理, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/)  
 
 ## 一句话总结
 通过观察性研究（18 个开源 RPT 模型）和干预性研究（单域 GRPO 训练），系统揭示了强化后训练（RPT/RLVR）的泛化局限：RPT 在训练域内提升显著，但跨域泛化不一致——结构化域（数学↔代码）可互相迁移，但无法泛化到非结构化域（法律/金融/医疗），且这一结论跨算法、模型规模和训练步数保持一致。

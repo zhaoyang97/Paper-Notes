@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Explanations on Robust Perceptual Geodesics
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.18678](https://arxiv.org/abs/2601.18678)  
 **代码**: 论文提供代码（匿名）  
 **领域**: 人类理解 / 可解释AI / 图像生成  
-**关键词**: 反事实解释, 测地线优化, 感知度量, 对抗鲁棒性, 可解释性
+**关键词**: 反事实解释, 测地线优化, 感知度量, 对抗鲁棒性, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/](https://papernotes.org/ICLR2026/causal_inference/counterfactual_explanations_on_robust_perceptual_geodesics/)  
 
 ## 一句话总结
 提出 PCG（Perceptual Counterfactual Geodesic）方法，在鲁棒感知流形上通过测地线优化生成语义忠实的反事实解释，两阶段优化确保路径既感知自然又达到目标类别，在 AFHQ 上 FID=8.3 远优于 RSGD 的 12.9。

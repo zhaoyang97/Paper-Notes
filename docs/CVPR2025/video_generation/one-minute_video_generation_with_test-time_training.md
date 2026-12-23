@@ -12,13 +12,17 @@ tags:
   - "RNN层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/one-minute_video_generation_with_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/one-minute_video_generation_with_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Minute Video Generation with Test-Time Training
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05298](https://arxiv.org/abs/2504.05298)  
 **代码**: [https://test-time-training.github.io/video-dit](https://test-time-training.github.io/video-dit)  
 **领域**: 视频生成  
-**关键词**: 视频生成, Test-Time Training, 长视频, Diffusion Transformer, RNN层
+**关键词**: 视频生成, Test-Time Training, 长视频, Diffusion Transformer, RNN层  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/one-minute_video_generation_with_test-time_training/](https://papernotes.org/CVPR2025/video_generation/one-minute_video_generation_with_test-time_training/)  
 
 ## 一句话总结
 

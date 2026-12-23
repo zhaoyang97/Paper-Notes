@@ -13,13 +13,17 @@ tags:
   - "视觉语言监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Motion from Large Vision Models with a Semantic and Kinematic Duality for Gait Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unlocking_Motion_from_Large_Vision_Models_with_a_Semantic_and_CVPR_2026_paper.html)  
 **代码**: https://zbhuang.com/gait-max  
 **领域**: 人体理解 / 步态识别  
-**关键词**: 步态识别, 运动建模, 大视觉模型, 解耦学习, 视觉语言监督
+**关键词**: 步态识别, 运动建模, 大视觉模型, 解耦学习, 视觉语言监督  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/](https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/)  
 
 ## 一句话总结
 GaitMax 在冻结的 DINOv3 大视觉模型上同时挂一条「语义分支」（捕捉全局、序不变的整体轮廓）和一条「运动学分支」（用可学习 query 跟踪各身体部位的时空轨迹），再用一个把步态嵌入与服饰/视角等干扰因素文本描述做二阶统计去相关的损失 CDLoss 抑制捷径，配套自建带自然语言标注的 GCaption 数据集，在多个跨域步态基准上刷新 SOTA。

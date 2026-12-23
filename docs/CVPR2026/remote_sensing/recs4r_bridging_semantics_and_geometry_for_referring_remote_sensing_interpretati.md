@@ -12,13 +12,17 @@ tags:
   - "多尺度融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECS4R: Bridging Semantics and Geometry for Referring Remote Sensing Interpretation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chai_RECS4R_Bridging_Semantics_and_Geometry_for_Referring_Remote_Sensing_Interpretation_CVPR_2026_paper.html)  
 **代码**: https://github.com/IPIU-XDU/RSFM （论文称将公开）  
 **领域**: 遥感 / 多模态VLM  
-**关键词**: 指代理解与分割, 遥感, 统一轮廓解码, 由粗到细, 多尺度融合
+**关键词**: 指代理解与分割, 遥感, 统一轮廓解码, 由粗到细, 多尺度融合  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/](https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/)  
 
 ## 一句话总结
 RECS4R 把遥感的指代检测（VG）和指代分割（RIS）统一成"解码一串语言条件下的多边形轮廓顶点"这一件事——轮廓的外接矩形当框、轮廓的填充区域当掩码——再叠加残差式由粗到细编码、通道隔离的多尺度融合和梯度域边界监督，在 RefDIOR、RRSIS-D、RefCOCO 系列等 6 个数据集上把 RECS 综合分数大幅刷到新高。

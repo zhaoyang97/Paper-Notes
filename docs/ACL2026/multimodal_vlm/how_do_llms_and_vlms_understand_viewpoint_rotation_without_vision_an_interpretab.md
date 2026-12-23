@@ -13,13 +13,17 @@ tags:
   - "选择性微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do LLMs and VLMs Understand Viewpoint Rotation Without Vision? An Interpretability Study
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15294](https://arxiv.org/abs/2604.15294)  
 **代码**: https://github.com/Young-Zhen/VRU_Interpret (有)  
 **领域**: 多模态VLM / 可解释性 / 空间智能  
-**关键词**: 视角旋转理解, 路径修补, probing, 注意力头, 选择性微调
+**关键词**: 视角旋转理解, 路径修补, probing, 注意力头, 选择性微调  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/](https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/)  
 
 ## 一句话总结
 本文提出文本视角旋转理解 (VRU) 基准 VRUBench，用 layer-wise probing 与 head-wise path patching 揭示 LLM/VLM 之所以在该任务上接近随机的根因 —— 中后层关键头未能把"已感知的朝向"与"该朝向对应的观测"绑定，并通过只微调 32 个关键头就以 50% GPU 时间达到全量微调的效果且不损通用能力。

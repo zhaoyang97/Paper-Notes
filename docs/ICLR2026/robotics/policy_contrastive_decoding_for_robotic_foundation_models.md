@@ -13,6 +13,9 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Policy Contrastive Decoding for Robotic Foundation Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://koorye.github.io/PCD](https://koorye.github.io/PCD)  
 **代码**: https://koorye.github.io/PCD （有）  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: 机器人基础模型, 虚假相关, 对比解码, 训练无关插件, 泛化
+**关键词**: 机器人基础模型, 虚假相关, 对比解码, 训练无关插件, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/](https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/)  
 
 ## 一句话总结
 针对通用机器人策略容易把背景/纹理等无关特征和动作虚假绑定、导致换场景就掉点的问题，本文提出训练无关、即插即用的 Policy Contrastive Decoding（PCD）：用「原始观测」和「物体被抹掉的观测」两套动作分布做对比解码，把策略的注意力强行拉回到目标物体上，对自回归（OpenVLA）和扩散（Octo、$\pi_0$）两类策略都有效，仿真提升最高 50.6%、真机最高 108%。

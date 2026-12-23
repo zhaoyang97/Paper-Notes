@@ -13,13 +13,17 @@ tags:
   - "图像伪造定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting AI-Generated Forgeries via Iterative Manifold Deviation Amplification
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.18842](https://arxiv.org/abs/2602.18842)  
 **代码**: 待确认  
 **领域**: 图像分割 / AI 伪造检测  
-**关键词**: AI 生成图像检测, 流形偏差, MAE 重建, 迭代放大, 图像伪造定位
+**关键词**: AI 生成图像检测, 流形偏差, MAE 重建, 迭代放大, 图像伪造定位  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/](https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/)  
 
 ## 一句话总结
 提出 IFA-Net，从"建模什么是真"而非"学什么是假"的角度检测 AI 伪造：利用冻结 MAE 重建输入产生残差暴露偏离自然图像流形的区域，再通过两阶段闭环——粗检测→任务自适应先验注入→放大残差→精细化——迭代放大流形偏差，在 diffusion inpainting 和传统篡改检测上均取得 SOTA。

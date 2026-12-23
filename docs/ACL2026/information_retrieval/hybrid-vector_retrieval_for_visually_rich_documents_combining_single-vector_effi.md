@@ -13,13 +13,17 @@ tags:
   - "查询token过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/hybrid-vector_retrieval_for_visually_rich_documents_combining_single-vector_effi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/hybrid-vector_retrieval_for_visually_rich_documents_combining_single-vector_effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid-Vector Retrieval for Visually Rich Documents: Combining Single-Vector Efficiency and Multi-Vector Accuracy
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.22215](https://arxiv.org/abs/2510.22215)  
 **代码**: [https://github.com/juyeonnn/HEAVEN](https://github.com/juyeonnn/HEAVEN)  
 **领域**: 信息检索  
-**关键词**: 视觉文档检索, 混合向量检索, 效率-精度权衡, 视觉摘要页, 查询token过滤
+**关键词**: 视觉文档检索, 混合向量检索, 效率-精度权衡, 视觉摘要页, 查询token过滤  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/hybrid-vector_retrieval_for_visually_rich_documents_combining_single-vector_effi/](https://papernotes.org/ACL2026/information_retrieval/hybrid-vector_retrieval_for_visually_rich_documents_combining_single-vector_effi/)  
 
 ## 一句话总结
 

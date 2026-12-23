@@ -14,6 +14,9 @@ tags:
   - "线性可分性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heads Collapse, Features Stay: Why Replay Needs Big Buffers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 持续学习理论 / Neural Collapse / OOD 检测  
 **关键词**: 持续学习, 经验回放, 灾难性遗忘, Neural Collapse, 线性可分性, OOD 检测  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/](https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/)  
 
 ## 一句话总结
 本文把"深层遗忘(特征空间)"与"浅层遗忘(分类头)"拆开,用 Neural Collapse 理论证明:任意非零回放比例都能渐近保住过去任务特征的线性可分性,但小缓冲区会让分类头落入"欠定优化",导致协方差秩亏、类均值膨胀,从而需要远大得多的缓冲区才能修复输出层对齐——这就是"回放效率鸿沟"。

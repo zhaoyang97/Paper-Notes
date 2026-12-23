@@ -13,13 +13,17 @@ tags:
   - "直方图匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Frequency Lens: Cross-Domain Generalisable Gaze Estimation with Adaptive Modulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Through_the_Frequency_Lens_Cross-Domain_Generalisable_Gaze_Estimation_with_Adaptive_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视线估计 / 域泛化  
-**关键词**: 视线估计, 域泛化, 频域分析, 自适应调制, 直方图匹配
+**关键词**: 视线估计, 域泛化, 频域分析, 自适应调制, 直方图匹配  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/](https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/)  
 
 ## 一句话总结
 本文从频域视角剖析视线估计的跨域退化，发现人脸图像里既有助泛化的「视线相关频段」也有害泛化的「干扰频段」、且二者分布随数据集漂移，据此提出 FGAL 框架——用一个轻量注意力网络给每张图生成可学习的频域调制图来自适应抑制干扰频段（AISM），再用同源直方图匹配扩充训练时见过的频谱分布（SDM），在四个跨域设置上比 baseline 最高降误差 28.2%、比 SOTA 最高降 19.5%。

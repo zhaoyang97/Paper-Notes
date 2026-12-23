@@ -13,13 +13,17 @@ tags:
   - "跨语言泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation, Found in Embeddings: Sign Language Translation and Alignment
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.08040](https://arxiv.org/abs/2512.08040)  
 **代码**: [https://www.robots.ox.ac.uk/~vgg/research/litfie/](https://www.robots.ox.ac.uk/~vgg/research/litfie/)  
 **领域**: 人体理解  
-**关键词**: 手语翻译, 手语字幕对齐, 姿态与唇动骨干网络, 滑窗感知器, 跨语言泛化
+**关键词**: 手语翻译, 手语字幕对齐, 姿态与唇动骨干网络, 滑窗感知器, 跨语言泛化  
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/](https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/)  
 
 ## 一句话总结
 本文提出统一手语理解框架，结合轻量级解耦姿态与唇动骨干网络、聚合局部手语词汇语义的 Sliding Perceiver 映射网络，以及联合多任务学习与软解码微调，在 BOBSL 和 How2Sign 上同时刷新手语翻译（SLT）与手语-字幕时间对齐（SSA）的 SOTA。

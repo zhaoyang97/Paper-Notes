@@ -13,13 +13,17 @@ tags:
   - "quantity awareness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16129](https://arxiv.org/abs/2603.16129)  
 **代码**: 即将开源  
 **领域**: 目标检测  
-**关键词**: zero-shot counting, vision-language model, prompt tuning, cost aggregation, quantity awareness
+**关键词**: zero-shot counting, vision-language model, prompt tuning, cost aggregation, quantity awareness  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/](https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/)  
 
 ## 一句话总结
 提出QICA框架解决零样本目标计数中的数量感知缺失和空间不敏感问题，通过数量条件化的协同提示策略（SPS）联合适配视觉-语言编码器，结合在相似度图上直接操作的代价聚合解码器（CAD）保持零样本迁移能力，在FSC-147上达到零样本SOTA（MAE 12.41）并展现强跨域泛化。

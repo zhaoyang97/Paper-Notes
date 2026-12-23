@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
 
 **会议**: ACL 2025  
 **arXiv**: [2506.21605](https://arxiv.org/abs/2506.21605)  
 **代码**: [https://github.com/import-myself/Membench](https://github.com/import-myself/Membench)  
 **领域**: LLM NLP / Agent 记忆  
-**关键词**: memory evaluation, LLM agent, reflective memory, factual memory, benchmark
+**关键词**: memory evaluation, LLM agent, reflective memory, factual memory, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/](https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/)  
 
 ## 一句话总结
 构建了首个同时覆盖参与/观察两种场景、事实/反思两种记忆层次、准确性/召回/容量/效率四种指标的 LLM Agent 记忆能力评估基准 MemBench，在 7 种记忆机制上的评测显示简单的 RetrievalMemory 在大规模记忆（100K token）下表现最佳（准确率 0.833），而复杂机制（MemGPT、GenerativeAgent）未展现优势。

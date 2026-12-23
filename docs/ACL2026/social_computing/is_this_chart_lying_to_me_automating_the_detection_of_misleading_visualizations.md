@@ -13,13 +13,17 @@ tags:
   - "多标签分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is this chart lying to me? Automating the detection of misleading visualizations
 
 **会议**: ACL 2026  
 **arXiv**: [2508.21675](https://arxiv.org/abs/2508.21675)  
 **代码**: [GitHub](https://github.com/UKPLab/acl2026-misviz)  
 **领域**: 可视化/错误信息检测  
-**关键词**: 误导性可视化, 图表检测, 多模态大模型, 数据可视化, 多标签分类
+**关键词**: 误导性可视化, 图表检测, 多模态大模型, 数据可视化, 多标签分类  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/](https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/)  
 
 ## 一句话总结
 

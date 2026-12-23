@@ -13,13 +13,17 @@ tags:
   - "混合精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaQuant: 4-bit Video Diffusion Models with Spatiotemporal Delta Smoothing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeltaQuant_4-bit_Video_Diffusion_Models_with_Spatiotemporal_Delta_Smoothing_CVPR_2026_paper.html)  
 **代码**: 待确认（基于 Nunchaku/SVDQuant 引擎实现自定义 CUDA kernel）  
 **领域**: 模型压缩 / 视频扩散量化  
-**关键词**: W4A4 量化、视频扩散、时空冗余、delta token、混合精度
+**关键词**: W4A4 量化、视频扩散、时空冗余、delta token、混合精度  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/](https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/)  
 
 ## 一句话总结
 DeltaQuant 利用视频相邻 token 在时空上高度相似这一特性，把激活按 3D 时空 cube 切块，每个 cube 只保留一个高精度（FP8）均值「核 token」、把各 token 相对核的「差值（delta token）」量化到 4 bit，从而在几乎不损画质的前提下，把视频扩散模型 Wan2.2 做到 W4A4 量化，显存降 2.3×、模型体积降 2.9×，叠加高效注意力与少步蒸馏后端到端加速 111.8×。

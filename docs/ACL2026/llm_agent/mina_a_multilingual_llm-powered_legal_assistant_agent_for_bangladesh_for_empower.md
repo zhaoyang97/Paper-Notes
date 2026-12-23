@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mina: A Multilingual LLM-Powered Legal Assistant Agent for Bangladesh
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.08605](https://arxiv.org/abs/2511.08605)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: LLM Agent / 法律NLP  
-**关键词**: 法律助手, 多语言Agent, RAG, 孟加拉国法律, 低资源语言
+**关键词**: 法律助手, 多语言Agent, RAG, 孟加拉国法律, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/](https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/)  
 
 ## 一句话总结
 开发 Mina——面向孟加拉国法律场景的多语言 LLM 法律助手，通过两阶段 RAG 流水线精准检索法案和条款，配合工具链和多语言嵌入，在孟加拉律师资格考试中取得 75-80% 的通过成绩，法律咨询成本仅为传统方式的 0.12-0.61%。

@@ -13,6 +13,9 @@ tags:
   - "ReaSyn"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Synthesizable Chemical Space with Iterative Pathway Refinements
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [NVIDIA-Digital-Bio/ReaSyn](https://github.com/NVIDIA-Digital-Bio/ReaSyn)  
 **领域**: 计算生物 / 药物发现 / 可合成分子生成  
 **关键词**: 可合成投影、合成路径生成、双向自回归、离散流编辑、ReaSyn  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/](https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/)  
 
 ## 一句话总结
 ReaSyn 把"给分子找可合成类似物"建模成一个搜索/推理问题：用单个自回归 Transformer 同时支持自底向上与自顶向下生成合成树，并叠加一个整体级的离散流编辑器（Edit Bridge），通过"自底向上解码→自顶向下解码→整体编辑"的迭代循环，大幅提升可合成化学空间的覆盖率与重构率。

@@ -13,6 +13,9 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Priors and the Direction of Ignorance
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2wtiLzDgGs](https://openreview.net/forum?id=2wtiLzDgGs)  
 **代码**: [https://github.com/AntonioLiu97/direction-of-ignorance](https://github.com/AntonioLiu97/direction-of-ignorance)  
 **领域**: 可解释性  
-**关键词**: 反嵌入几何, 词频先验, 回火贝叶斯推理, 机械可解释性, 推理时干预
+**关键词**: 反嵌入几何, 词频先验, 回火贝叶斯推理, 机械可解释性, 推理时干预  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/](https://papernotes.org/ICLR2027/interpretability/llm_priors_and_the_direction_of_ignorance/)  
 
 ## 一句话总结
 本文发现大语言模型在反嵌入矩阵中用单一方向（“无知方向”）线性编码了训练语料的 Unigram 先验，将最终隐状态投影到该方向可得到具有回火贝叶斯先验指数含义的跨模型可比标量 $\lambda$，在推理时削弱 $\lambda$ 即可在 GSM8K 上将 Llama-3.2-3B-Instruct 和 Gemma-3-12B-Instruct 的剩余错误率分别降低 14.3% 和 17.8%。

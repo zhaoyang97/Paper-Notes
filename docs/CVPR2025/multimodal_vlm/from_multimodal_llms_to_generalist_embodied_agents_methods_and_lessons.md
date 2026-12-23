@@ -13,13 +13,17 @@ tags:
   - "动作分词器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Multimodal LLMs to Generalist Embodied Agents: Methods and Lessons
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.08442](https://arxiv.org/abs/2412.08442)  
 **代码**: 待开源 (Apple)  
 **领域**: 多模态VLM / Agent / Embodied AI  
-**关键词**: 通用具身智能体、多模态LLM微调、强化学习、跨域迁移、动作分词器
+**关键词**: 通用具身智能体、多模态LLM微调、强化学习、跨域迁移、动作分词器  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/](https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/)  
 
 ## 一句话总结
 GEA 将预训练的多模态 LLM（LLaVA-OneVision）通过学习式多具身动作分词器适配到操控/导航/游戏/UI控制/规划五大领域，先用 220 万条跨域专家轨迹 SFT，再用在线 PPO 强化学习微调，单模型在多个基准上超越或接近领域专用模型。

@@ -13,13 +13,17 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operator Learning with Domain Decomposition for Geometry Generalization in PDE Solving
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IxAnL4PRsg](https://openreview.net/forum?id=IxAnL4PRsg)  
 **代码**: https://github.com/questionstorer/sni  
 **领域**: AI4Science / 偏微分方程求解  
-**关键词**: 神经算子, 区域分解, 几何泛化, Schwarz 方法, 数据效率
+**关键词**: 神经算子, 区域分解, 几何泛化, Schwarz 方法, 数据效率  
+**网页版**: [https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/](https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/)  
 
 ## 一句话总结
 本文把经典的区域分解方法（DDM）和神经算子结合，提出"局部到全局"框架：只在随机生成的基本形状（简单多边形）上训练一个局部神经算子，推理时把任意几何域切成小子域、逐域求解再用加性 Schwarz 迭代缝合（称为 Schwarz Neural Inference, SNI），从而在完全没见过的新几何上把相对误差从直接推理的 20%~167% 降到个位数。

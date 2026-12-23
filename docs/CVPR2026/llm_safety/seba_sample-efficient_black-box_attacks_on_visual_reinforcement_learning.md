@@ -13,13 +13,17 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SEBA_Sample-Efficient_Black-Box_Attacks_on_Visual_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/tairanhuang/seba  
 **领域**: 安全  
-**关键词**: 黑盒对抗攻击, 视觉强化学习, 连续控制, 影子 Q 模型, 世界模型
+**关键词**: 黑盒对抗攻击, 视觉强化学习, 连续控制, 影子 Q 模型, 世界模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/](https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/)  
 
 ## 一句话总结
 SEBA 用一个可微的"影子 Critic" + GAN 扰动生成器 + 世界模型三件套，在**不访问受害策略梯度**的黑盒条件下，对像素输入的连续控制 RL 智能体生成几乎不可感知的对抗扰动，把累计回报打到接近 0，同时把环境/受害查询量比 RL 类攻击降低一两个数量级。

@@ -13,13 +13,17 @@ tags:
   - "结构灵活性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S'MoRE: Structural Mixture of Residual Experts for Parameter-Efficient LLM Fine-tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06426](https://arxiv.org/abs/2504.06426)  
 **代码**: [GitHub](https://github.com/ZimpleX/SMoRE-LLM)  
 **领域**: 图学习  
-**关键词**: 参数高效微调, 混合专家, LoRA, 图神经网络, 结构灵活性
+**关键词**: 参数高效微调, 混合专家, LoRA, 图神经网络, 结构灵活性  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/](https://papernotes.org/NeurIPS2025/graph_learning/smore_structural_mixture_of_residual_experts_for_parameter-efficient_llm_fine-tu/)  
 
 ## 一句话总结
 

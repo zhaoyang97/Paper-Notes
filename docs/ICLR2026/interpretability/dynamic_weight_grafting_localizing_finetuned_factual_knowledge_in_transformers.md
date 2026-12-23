@@ -13,6 +13,9 @@ tags:
   - "关系补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Weight Grafting: Localizing Finetuned Factual Knowledge in Transformers
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/toddnief/dynamic-weight-grafting  
 **领域**: 可解释性 / 机制解释 / 知识定位  
 **关键词**: 动态权重嫁接、事实知识定位、微调知识、Transformer机制解释、关系补全  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/](https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/)  
 
 ## 一句话总结
 这篇论文提出 Dynamic Weight Grafting，通过在生成过程中按 token 位置和 Transformer 组件临时替换微调模型权重，定位 LLM 微调后事实关系知识的检索机制，并发现新知识主要通过实体位置的 enrichment 与最终 token 的 recall 两条路径被取出。

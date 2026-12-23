@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FDeID-Toolbox: Face De-Identification Toolbox
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13121](https://arxiv.org/abs/2603.13121)  
 **代码**: 有（Technical Report 附带代码库链接）  
 **领域**: 扩散模型  
-**关键词**: 人脸去标识, 隐私保护, 评测工具箱, 可复现性, 基准测试
+**关键词**: 人脸去标识, 隐私保护, 评测工具箱, 可复现性, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/](https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/)  
 
 ## 一句话总结
 本文提出 FDeID-Toolbox，一个面向人脸去标识化（Face De-Identification）研究的综合性工具箱，通过模块化架构统一了数据加载、方法实现、推理流程和评测协议四个核心组件，解决了该领域实现碎片化、评测标准不一致、结果不可比较的长期痛点。

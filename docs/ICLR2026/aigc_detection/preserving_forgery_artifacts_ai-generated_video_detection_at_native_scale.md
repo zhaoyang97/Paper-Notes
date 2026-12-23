@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving Forgery Artifacts: AI-Generated Video Detection at Native Scale
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XD43lfRCg6](https://openreview.net/forum?id=XD43lfRCg6)  
 **代码**: https://github.com/mgiant/Qwen2.5ViT-AIGVDetection  
 **领域**: AI 生成内容检测 / 视频理解  
-**关键词**: AI 生成视频检测、原生分辨率、伪造痕迹、Qwen2.5-ViT、数据集构建
+**关键词**: AI 生成视频检测、原生分辨率、伪造痕迹、Qwen2.5-ViT、数据集构建  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/](https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/)  
 
 ## 一句话总结
 针对现有 AI 生成视频检测器普遍把输入帧缩放/裁剪到固定低分辨率（如 224×224）从而破坏关键伪造痕迹的问题，本文提出一套"原生尺度"检测框架——基于 Qwen2.5-VL 的视觉 Transformer 直接以任意原始分辨率和时长处理视频，并配套构建了覆盖 15 个生成器的 14 万级训练集和高真实度的 Magic Videos 评测基准，在多个 benchmark 上刷新 SOTA。

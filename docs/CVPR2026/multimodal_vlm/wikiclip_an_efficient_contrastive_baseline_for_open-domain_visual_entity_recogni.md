@@ -13,13 +13,17 @@ tags:
   - "难负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiCLIP: An Efficient Contrastive Baseline for Open-domain Visual Entity Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_WikiCLIP_An_Efficient_Contrastive_Baseline_for_Open-domain_Visual_Entity_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/WikiCLIP (项目主页，有)  
 **领域**: 多模态VLM  
-**关键词**: 视觉实体识别, 对比学习, CLIP, LLM 知识表示, 难负样本
+**关键词**: 视觉实体识别, 对比学习, CLIP, LLM 知识表示, 难负样本  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/](https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/)  
 
 ## 一句话总结
 WikiCLIP 重新拾起被生成式方法压过的对比学习范式做开放域视觉实体识别——用 LLM 编码维基百科文本当知识表示、再用视觉特征在 patch 级别筛掉无关文字得到"知识感知实体向量"，配上合成难负样本训练，在 OVEN unseen 上反超 13B 生成式 SOTA（AutoVER）3.4 个点，推理却快了近 100 倍。

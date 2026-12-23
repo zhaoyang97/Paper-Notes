@@ -13,13 +13,17 @@ tags:
   - "高阶消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOPSE: Scalable Higher-Order Positional and Structural Encoder for Combinatorial Representations
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.15405](https://arxiv.org/abs/2505.15405)  
 **代码**: [https://github.com/geometric-intelligence/topobench.git](https://github.com/geometric-intelligence/topobench.git)  
 **领域**: 图学习 / Graph Learning  
-**关键词**: 拓扑深度学习, 位置与结构编码, 哈斯图分解, 组合复形, 高阶消息传递
+**关键词**: 拓扑深度学习, 位置与结构编码, 哈斯图分解, 组合复形, 高阶消息传递  
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/](https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/)  
 
 ## 一句话总结
 HOPSE 摒弃了计算昂贵的高阶消息传递（HOMP）层，通过哈斯图分解将任意组合复形解耦为图集合并抽取位置与结构编码，实现了计算复杂度随单元数线性扩展且表达能力超越 CCWL 的通用拓扑表征框架。

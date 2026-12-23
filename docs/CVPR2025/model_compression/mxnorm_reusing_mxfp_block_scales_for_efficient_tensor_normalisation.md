@@ -14,13 +14,17 @@ tags:
   - "归一化加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MXNorm: Reusing MXFP block scales for efficient tensor normalisation
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13180](https://arxiv.org/abs/2603.13180)  
 **代码**: 无公开代码（Graphcore 内部实现，附录含 PyTorch 伪代码）  
 **领域**: 高效训练 / 量化  
-**关键词**: RMSNorm, MXFP8, 低精度训练, 量化感知训练, LLM预训练, 归一化加速
+**关键词**: RMSNorm, MXFP8, 低精度训练, 量化感知训练, LLM预训练, 归一化加速  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/](https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/)  
 
 ## 一句话总结
 MXNorm 提出复用 MXFP 量化过程中已计算的 block absmax 来近似 RMS，将归一化与 MX 量化融合为单次统计收集操作，实现 RMSNorm 的 drop-in 替换，在 Llama 3 8B 预训练中保持训练精度的同时获得最高 2.4× 的 kernel 加速。

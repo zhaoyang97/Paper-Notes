@@ -13,13 +13,17 @@ tags:
   - "多模态评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLSBench: Unveiling Visual Leakage in Multimodal Safety
 
 **会议**: ACL 2025  
 **arXiv**: [2411.19939](https://arxiv.org/abs/2411.19939)  
 **代码**: [github](https://github.com/AI45Lab/VLSBench)  
 **领域**: 多模态VLM  
-**关键词**: 多模态安全, 视觉信息泄露, 安全基准, MLLM对齐, 多模态评估
+**关键词**: 多模态安全, 视觉信息泄露, 安全基准, MLLM对齐, 多模态评估  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/](https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/)  
 
 ## 一句话总结
 

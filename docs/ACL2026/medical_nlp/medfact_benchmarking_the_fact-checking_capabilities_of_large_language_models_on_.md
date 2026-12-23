@@ -13,13 +13,17 @@ tags:
   - "过度批判"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedFact: Benchmarking the Fact-Checking Capabilities of Large Language Models on Chinese Medical Texts
 
 **会议**: ACL2026  
 **arXiv**: [2509.12440](https://arxiv.org/abs/2509.12440)  
 **代码**: 项目页 https://iflytek-medical-southchina.github.io/MedFact/  
 **领域**: 医疗NLP  
-**关键词**: 中文医疗文本、事实核查、错误定位、医疗LLM评测、过度批判
+**关键词**: 中文医疗文本、事实核查、错误定位、医疗LLM评测、过度批判  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/](https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/)  
 
 ## 一句话总结
 MedFact 构建了一个覆盖真实中文医疗文本的专家标注事实核查 benchmark，并用 20 个 LLM 证明：当前模型较容易判断文本“有没有错”，但仍难以精确定位错误，RAG 有帮助，而多智能体和推理时扩展反而容易放大“过度批判”。

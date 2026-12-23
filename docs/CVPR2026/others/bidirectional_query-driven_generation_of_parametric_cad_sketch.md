@@ -12,6 +12,9 @@ tags:
   - "混合位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Query-Driven Generation of Parametric CAD Sketch
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 参数化CAD草图生成  
 **关键词**: 参数化CAD、草图补全、双向查询、置信度引导、混合位置编码  
+**网页版**: [https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/](https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/)  
 
 ## 一句话总结
 CADSketcher 把参数化 CAD 草图补全从"前缀→续写"的单向自回归改成"任意中间片段→向两侧外扩"的双向查询生成，靠双向查询学习 + 置信度门控 + 合法性编译器，在 SketchGraphs 上把草图级精度从 ~33% 拉到 45.6%、把非法率压到 0。

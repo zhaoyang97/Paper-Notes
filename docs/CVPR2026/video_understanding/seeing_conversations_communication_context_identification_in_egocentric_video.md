@@ -13,13 +13,17 @@ tags:
   - "助听增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Conversations: Communication Context Identification in Egocentric Video
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dorszewski_Seeing_Conversations_Communication_Context_Identification_in_Egocentric_Video_CVPR_2026_paper.html)  
 **代码**: https://github.com/dorszewski/cci （有）  
 **领域**: 视频理解  
-**关键词**: 第一视角视频, 社交场景理解, 对话上下文识别, 时序-关系建模, 助听增强
+**关键词**: 第一视角视频, 社交场景理解, 对话上下文识别, 时序-关系建模, 助听增强  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/](https://papernotes.org/CVPR2026/video_understanding/seeing_conversations_communication_context_identification_in_egocentric_video/)  
 
 ## 一句话总结
 本文提出"通信上下文识别（CCI）"这一新任务——从第一视角视频里判断画面中每个人是否属于佩戴者的对话组，配套放出 68.9 小时多人多对话数据集，并设计了仅用人脸结构化特征、跨人跨时联合推理的轻量模型 CoCoNet，在 CCI 上拿到 96% 平衡准确率。

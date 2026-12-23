@@ -13,13 +13,17 @@ tags:
   - "AI for Math"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machines and Mathematical Mutations: Using GNNs to Characterize Quiver Mutation Classes
 
 **会议**: ICML2025  
 **arXiv**: [2411.07467](https://arxiv.org/abs/2411.07467)  
 **代码**: 未公开  
 **领域**: 图学习  
-**关键词**: GNN, 可解释性, 箭图变异 (quiver mutation), 簇代数 (cluster algebra), AI for Math
+**关键词**: GNN, 可解释性, 箭图变异 (quiver mutation), 簇代数 (cluster algebra), AI for Math  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/](https://papernotes.org/ICML2025/graph_learning/machines_and_mathematical_mutations_using_gnns_to_characterize_quiver_mutation_c/)  
 
 ## 一句话总结
 

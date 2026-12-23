@@ -14,6 +14,9 @@ tags:
   - "MedEvidence"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Match the Conclusions of Systematic Reviews?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: MedEvidence 基准（论文承诺公开）  
 **领域**: 医学 NLP / LLM 评测基准  
 **关键词**: 系统综述, 医学循证, LLM 评测, 证据合成, 科学怀疑精神, MedEvidence  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/](https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/)  
 
 ## 一句话总结
 作者构建了 **MedEvidence** 基准——把 100 篇 Cochrane 系统综述（SR）的结论改写成 284 道封闭式问答，并配上综述所依据的原始研究，让 LLM 在"看到和专家相同材料"的受控条件下复现专家结论；评测 25 个 LLM 后发现：推理不一定更好、模型越大边际收益越小、医学微调反而掉点，模型普遍缺乏对低质量证据的"科学怀疑"，至少 37% 的题答不对专家结论。

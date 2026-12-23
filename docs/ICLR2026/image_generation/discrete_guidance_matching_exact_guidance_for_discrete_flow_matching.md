@@ -14,6 +14,9 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Guidance Matching: Exact Guidance for Discrete Flow Matching
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/WanZhengyan/Discrete-Guidance-Matching](https://github.com/WanZhengyan/Discrete-Guidance-Matching)  
 **领域**: image_generation（离散流匹配 / 离散扩散引导、后验采样、偏好对齐）  
 **关键词**: 离散流匹配, 引导采样, 连续时间马尔可夫链, 后验引导, 偏好对齐, 文生图  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/](https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/)  
 
 ## 一句话总结
 给定一个预训练的离散流匹配/扩散模型和目标-源分布的密度比，本文推导出**精确**的转移率引导公式，把每步采样从需要多次前向降到**单次前向**，并把能量引导、分类器引导、RLHF 偏好对齐统一为同一框架的特例。

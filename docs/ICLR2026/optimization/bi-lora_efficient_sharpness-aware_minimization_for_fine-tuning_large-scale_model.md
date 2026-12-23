@@ -14,6 +14,9 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-LoRA: Efficient Sharpness-Aware Minimization for Fine-Tuning Large-Scale Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/CrazyElements/Bi-LoRA](https://github.com/CrazyElements/Bi-LoRA)  
 **领域**: optimization  
 **关键词**: LoRA, Sharpness-Aware Minimization, 平坦极小, 参数高效微调, 对抗扰动, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/](https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/)  
 
 ## 一句话总结
 Bi-LoRA 用一个额外的"对抗 LoRA 模块"专门承载 SAM 的对抗扰动，把原本串行的"先算扰动再下降"两步合并成一次并行前反传，在几乎不增加成本的前提下让 SAM 真正能用于大模型 LoRA 微调，并跳出 LoRA-SAM 的受限子空间、找到更平坦的极小。

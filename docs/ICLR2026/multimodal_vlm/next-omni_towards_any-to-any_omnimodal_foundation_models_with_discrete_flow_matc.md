@@ -13,6 +13,9 @@ tags:
   - "跨模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NExT-OMNI: Towards Any-to-Any Omnimodal Foundation Models with Discrete Flow Matching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ritzz-ai/Next-OMNI](https://github.com/ritzz-ai/Next-OMNI)  
 **领域**: 多模态 / 全模态基础模型  
 **关键词**: 离散流匹配, 全模态, any-to-any, 统一表示, 跨模态检索  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/](https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/)  
 
 ## 一句话总结
 用离散流匹配（Discrete Flow Matching, DFM）取代自回归（AR）作为统一建模范式，搭出第一个完全基于 DFM 的开源全模态基础模型 NExT-OMNI，单编码器统一表示同时支撑文/图/视频/音的理解、生成与跨模态检索。

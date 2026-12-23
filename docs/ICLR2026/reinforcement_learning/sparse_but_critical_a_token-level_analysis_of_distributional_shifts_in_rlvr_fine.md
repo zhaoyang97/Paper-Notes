@@ -13,13 +13,17 @@ tags:
   - "稀疏性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse but Critical: A Token-Level Analysis of Distributional Shifts in RLVR Fine-Tuning of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8vWIXno8LW](https://openreview.net/forum?id=8vWIXno8LW)  
 **代码**: 待确认  
 **领域**: 强化学习 / LLM推理 / RLVR  
-**关键词**: RLVR、token级分布偏移、JS散度、交叉采样、稀疏性
+**关键词**: RLVR、token级分布偏移、JS散度、交叉采样、稀疏性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/](https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/)  
 
 ## 一句话总结
 这篇论文用 token 级的分布偏移视角系统解剖了 RLVR（可验证奖励强化学习）到底改了模型什么：发现 RL 微调只在极少数（DAPO 下约 17%、SimpleRL 下不到 2%）token 位置上显著改变了下一个 token 的预测分布，且通过"交叉采样"干预证明正是这一小撮 token 决定了几乎全部推理性能增益——RLVR 更像是在已有候选集里**重新分配概率质量**的精准手术，而非全局重写模型。

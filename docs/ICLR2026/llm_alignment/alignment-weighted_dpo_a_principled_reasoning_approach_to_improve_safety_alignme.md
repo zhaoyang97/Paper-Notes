@@ -14,6 +14,9 @@ tags:
   - "推理感知对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Weighted DPO: A Principled Reasoning Approach to Improve Safety Alignment
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全对齐 / 偏好优化  
 **关键词**: 安全对齐, 越狱攻击, 因果干预, Chain-of-Thought, DPO, 推理感知对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/](https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/)  
 
 ## 一句话总结
 作者先用因果干预证明"当前的安全对齐是浅层的、和深度推理无关"，再用一份开源的 CoT 安全微调数据让模型学会"讲道理地拒绝"，最后提出 **Alignment-Weighted DPO**：把回答拆成"推理段"和"答案段"分别赋权，对越狱失败中更有害的那一段做更重的偏好更新，从而在保住效用的同时显著提升对各类越狱攻击的鲁棒性。

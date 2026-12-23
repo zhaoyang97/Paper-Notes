@@ -13,13 +13,17 @@ tags:
   - "门控融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMoBlur: An Object Motion Blur Dataset and Benchmark for Real-World Local Motion Deblurring
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_OMoBlur_An_Object_Motion_Blur_Dataset_and_Benchmark_for_Real-World_CVPR_2026_paper.html)  
 **代码**: https://yudingchuan.github.io/OMoBlur_homepage/ (有)  
 **领域**: 图像恢复 / 运动去模糊  
-**关键词**: 局部运动去模糊、物体运动模糊、数据集、曝光累积、门控融合
+**关键词**: 局部运动去模糊、物体运动模糊、数据集、曝光累积、门控融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/](https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/)  
 
 ## 一句话总结
 针对静止场景中由运动物体造成的"局部、非均匀"模糊，作者用工业相机的可编程曝光控制做出一套物理保真的累积式合成数据集 OMoBlur（2 万对 blur–sharp–mask，有效曝光占比高达 98%），并配套提出能在不依赖像素级 mask 标注的情况下"只修模糊区、保住静止背景"的去模糊网络 OMDNet。

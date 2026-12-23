@@ -13,6 +13,9 @@ tags:
   - "DINOv2潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching for Multimodal Distributions
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://mm-flow.github.io  
 **领域**: 图像生成 / 流匹配  
 **关键词**: 流匹配, 多峰分布, 高斯混合源, 模式耦合, DINOv2潜空间  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/](https://papernotes.org/CVPR2026/image_generation/flow_matching_for_multimodal_distributions/)  
 
 ## 一句话总结
 当用视觉基础模型（DINOv2-B）当 tokenizer 时，潜空间天然呈"多个流形并集"的多峰结构；本文用拟合到目标分布的高斯混合（GMM）当源分布、再按"最近的模"做数据配对（mode coupling），让概率质量只在局部搬运，从而把流匹配训练收敛速度提了 30×、采样步数省到 1/5，在 ImageNet256 无条件生成上做到 FID=2.74（80 epoch）。

@@ -13,13 +13,17 @@ tags:
   - "VLM 蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProPhy: Progressive Physical Alignment for Dynamic World Simulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ProPhy_Progressive_Physical_Alignment_for_Dynamic_World_Simulation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://zijunwa.github.io/prophy/ ）  
 **领域**: 视频生成 / 世界模型  
-**关键词**: 物理感知视频生成, 世界模拟器, 混合物理专家, token 级对齐, VLM 蒸馏
+**关键词**: 物理感知视频生成, 世界模拟器, 混合物理专家, token 级对齐, VLM 蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/](https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/)  
 
 ## 一句话总结
 ProPhy 给视频扩散模型挂一条"物理分支"，用两阶段混合物理专家（视频级语义专家 + token 级精炼专家）把文本里的物理先验逐级注入到具体空间区域，并借 VLM 的注意力图蒸馏出细粒度对齐目标，让生成视频在燃烧、碰撞、流体等复杂动态场景下更符合物理规律。

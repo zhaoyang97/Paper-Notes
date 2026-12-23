@@ -13,13 +13,17 @@ tags:
   - "政策推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolicyLLM: Towards Excellent Comprehension of Public Policy for Large Language Models
 
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2604.12995](https://arxiv.org/abs/2604.12995)  
 **代码**: [https://github.com/wad3birch/PolicyLLM](https://github.com/wad3birch/PolicyLLM)  
 **领域**: 信号通信  
-**关键词**: 公共政策理解, 跨体制基准, Bloom认知层次, 混合专家模型, 政策推理
+**关键词**: 公共政策理解, 跨体制基准, Bloom认知层次, 混合专家模型, 政策推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/](https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/)  
 
 ## 一句话总结
 本文提出 PolicyBench（21K 题的中美跨体制政策理解基准）和 PolicyMoE（基于认知层次的混合专家模型），系统评估 11 个 SOTA LLM 在政策记忆/理解/应用三层次上的能力，发现模型在结构化推理上表现好但在抽象政策概念上仍然薄弱。

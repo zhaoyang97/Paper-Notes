@@ -13,13 +13,17 @@ tags:
   - "自一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RCsBoUr72G](https://openreview.net/forum?id=RCsBoUr72G)  
 **代码**: 待确认  
 **领域**: LLM推理 / 神经符号 / 溯因推理  
-**关键词**: 溯因推理, 常识推理, 神经符号, SAT 求解器, 自一致性
+**关键词**: 溯因推理, 常识推理, 神经符号, SAT 求解器, 自一致性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/](https://papernotes.org/ICLR2026/llm_reasoning/a_balanced_neuro-symbolic_approach_for_commonsense_abductive_logic/)  
 
 ## 一句话总结
 ARGOS 让 LLM 和 SAT 求解器互相喂信息：求解器先吐出"已确定为真的文字"（骨架），LLM 据此猜出缺失的常识子句并打分过滤，再丢回求解器，如此迭代补全那些"光看题面推不出答案、缺常识假设"的逻辑题，在多个数据集上比纯神经/纯符号方法最多高 13%。

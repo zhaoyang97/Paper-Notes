@@ -13,13 +13,17 @@ tags:
   - "不确定性校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Uncertainty-aware Unsupervised Domain Adaptation for Videos and Time-Series with Causal Optimal Transport
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mishra_Towards_Uncertainty-aware_Unsupervised_Domain_Adaptation_for_Videos_and_Time-Series_with_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称 CausalOT/README.md，未给出公开仓库）  
 **领域**: 时序 / 视频无监督域适应  
-**关键词**: 无监督域适应, 最优传输, Granger因果, 伪标签, 不确定性校准
+**关键词**: 无监督域适应, 最优传输, Granger因果, 伪标签, 不确定性校准  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/](https://papernotes.org/CVPR2026/time_series/towards_uncertainty-aware_unsupervised_domain_adaptation_for_videos_and_time-ser/)  
 
 ## 一句话总结
 本文提出 Causal-OT：把通道间的 Granger 因果图嵌进最优传输（OT）的代价矩阵里做跨域对齐，同时用基于熵的不确定性筛选伪标签，让时序与视频的无监督域适应既保住时间-因果结构、又不被过自信的伪标签带偏，在 6 个时序基准上平均涨 4.5% 准确率、4 个视频基准上涨 2.5%。

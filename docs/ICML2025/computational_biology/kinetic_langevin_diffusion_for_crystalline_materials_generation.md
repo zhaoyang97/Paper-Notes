@@ -13,13 +13,17 @@ tags:
   - "结构预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kinetic Langevin Diffusion for Crystalline Materials Generation
 
 **会议**: ICML 2025  
 **arXiv**: [2507.03602](https://arxiv.org/abs/2507.03602)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: 晶体材料生成, Langevin 扩散, 超环面, 等变性, 结构预测
+**关键词**: 晶体材料生成, Langevin 扩散, 超环面, 等变性, 结构预测  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/](https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/)  
 
 ## 一句话总结
 KLDM 提出用 Kinetic Langevin Diffusion 处理晶体材料生成中原子分数坐标位于超环面的问题，通过引入辅助速度变量将扩散偏移到平坦欧几里得空间，同时保持周期平移对称性，在晶体结构预测和从头生成任务上达到竞争力性能。

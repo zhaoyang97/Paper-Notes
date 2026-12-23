@@ -13,6 +13,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProMoS: Generalist Graph Anomaly Detection via Prototype-Based Distillation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/yimingxu24/ProMoS  
 **领域**: 图学习 / 异常检测 / 自监督  
 **关键词**: 通用图异常检测、原型蒸馏、Mixture-of-Students、零样本、自监督 GNN  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/](https://papernotes.org/ICML2026/graph_learning/generalist_graph_anomaly_detection_via_prototype-based_distillation/)  
 
 ## 一句话总结
 ProMoS 把一个冻结的自监督 GNN 当成"正态先验老师"，用一束共享 + 稀疏激活的轻量学生分支去蒸馏它，并通过可学习原型把师生对齐到一个跨图共享的语义空间，从而第一次实现了完全无标签、零样本、跨图迁移的通用图异常检测器。

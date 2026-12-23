@@ -14,6 +14,9 @@ tags:
   - "表征坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyper-SET: Designing Transformers via Hyperspherical Energy Minimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/huyunzhe/hyper-set](https://github.com/huyunzhe/hyper-set)  
 **领域**: 可解释性 / 白盒 Transformer 设计  
 **关键词**: 能量模型, Hopfield 能量, 超球面, 递归深度 Transformer, 白盒架构, 表征坍缩  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/](https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/)  
 
 ## 一句话总结
 把 Transformer 层重新理解为「超球面上 token 的最大似然估计」，并将其拆成**低维子空间的分布均匀性**与**高维空间的语义对齐**两个互补目标，用两个扩展 Hopfield 能量函数量化后做迭代能量最小化——对称注意力、前馈层、RMSNorm、残差连接全都自然"长出来"，得到一个参数共享、可解释、性能逼近原版 Transformer 的递归深度模型 HYPER-SET。

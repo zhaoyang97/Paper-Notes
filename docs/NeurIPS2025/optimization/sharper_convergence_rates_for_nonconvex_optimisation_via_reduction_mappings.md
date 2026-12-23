@@ -13,13 +13,17 @@ tags:
   - "over-parameterization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharper Convergence Rates for Nonconvex Optimisation via Reduction Mappings
 
 **会议**: NeurIPS 2025 (**Spotlight**)  
 **arXiv**: [2506.08428](https://arxiv.org/abs/2506.08428)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: nonconvex optimization, reduction mapping, convergence rate, manifold structure, over-parameterization
+**关键词**: nonconvex optimization, reduction mapping, convergence rate, manifold structure, over-parameterization  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/](https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/)  
 
 ## 一句话总结
 提出 Reduction Mapping 框架，利用最优解集的流形结构（由过参数化或对称性产生）重参数化优化问题，证明这能改善曲率性质并理论上加速基于梯度方法的收敛。

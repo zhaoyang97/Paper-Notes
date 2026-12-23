@@ -13,13 +13,17 @@ tags:
   - "一致性保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorCtrl: 基于多模态扩散 Transformer 的免训练文本引导颜色编辑
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N1DfzTVuUY](https://openreview.net/forum?id=N1DfzTVuUY)  
 **代码**: 项目主页见论文（有）  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 免训练编辑, 颜色编辑, MM-DiT, 注意力控制, 一致性保持
+**关键词**: 免训练编辑, 颜色编辑, MM-DiT, 注意力控制, 一致性保持  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/](https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/)  
 
 ## 一句话总结
 ColorCtrl 是一种免训练（training-free）的文本引导颜色编辑方法，通过直接操纵 MM-DiT 注意力图与 value token，把"结构"和"颜色"解耦开，在 SD3、FLUX.1-dev、CogVideoX 等多种模型上实现精确、且对几何/材质/光照一致性几乎零破坏的颜色编辑，并支持词级别的颜色强度调节。

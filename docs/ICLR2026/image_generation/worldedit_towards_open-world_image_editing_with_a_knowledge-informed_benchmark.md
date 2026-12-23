@@ -13,13 +13,17 @@ tags:
   - "强化学习奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldEdit: Towards Open-World Image Editing with a Knowledge-Informed Benchmark
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / Project Page](https://arxiv.org/abs/2026.worldedit)（⚠️ 缓存无 arXiv 号，以原文项目页为准）  
 **代码**: 见论文 Project Page（有）  
 **领域**: 扩散模型 / 图像编辑 / 多模态VLM  
-**关键词**: 开放世界编辑, 隐式指令, 因果推理, 数据集与基准, 强化学习奖励
+**关键词**: 开放世界编辑, 隐式指令, 因果推理, 数据集与基准, 强化学习奖励  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/](https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/)  
 
 ## 一句话总结
 针对"只给原因不给结果"的隐式编辑指令（如"把球扔向仙人掌"），本文构建了强调真实世界因果变换的 11k 高质量数据集 WorldEdit 与配套基准 WorldEdit-Test，并用"CoT 监督微调 + Flow-GRPO 强化学习（含逆向因果验证奖励）"两阶段微调 Bagel，把开源模型的因果编辑能力拉到接近 GPT-4o / Nano-Banana 的水平。

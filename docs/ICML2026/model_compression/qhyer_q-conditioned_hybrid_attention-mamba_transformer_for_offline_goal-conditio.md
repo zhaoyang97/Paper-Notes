@@ -13,13 +13,17 @@ tags:
   - "轨迹拼接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QHyer: Q-conditioned Hybrid Attention-mamba Transformer for Offline Goal-conditioned RL
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01862](https://arxiv.org/abs/2605.01862)  
 **代码**: 未公开  
 **领域**: 强化学习 / 序列建模 / 离线目标条件 RL  
-**关键词**: Offline GCRL, Decision Transformer, Normalizing Flows, Mamba, 轨迹拼接
+**关键词**: Offline GCRL, Decision Transformer, Normalizing Flows, Mamba, 轨迹拼接  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/](https://papernotes.org/ICML2026/model_compression/qhyer_q-conditioned_hybrid_attention-mamba_transformer_for_offline_goal-conditio/)  
 
 ## 一句话总结
 QHyer 用 Normalizing Flows 估计的状态依赖 Q 值取代 Decision Transformer 中的轨迹依赖 RTG，再叠加门控式 Attention-Mamba 混合骨干以实现内容自适应的历史压缩，在 OGBench/D4RL 的非马尔可夫与马尔可夫离线目标条件 RL 数据集上同时刷新 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent-to-Data Cascaded Diffusion Models for Unconditional Time Series Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列生成 / 扩散模型  
 **关键词**: 无条件时间序列生成, 级联扩散, 隐空间扩散, 数据空间扩散, 表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/](https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/)  
 
 ## 一句话总结
 提出 L2D-Diff——把无条件时间序列生成拆成"隐空间扩散先建模高层表示分布、再用该表示作为条件引导数据空间扩散精修局部细节"的级联（latent-to-data）双空间框架，从而同时兼顾表示一致性与局部保真度。

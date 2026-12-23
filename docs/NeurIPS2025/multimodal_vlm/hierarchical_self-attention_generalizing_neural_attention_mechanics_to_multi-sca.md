@@ -13,13 +13,17 @@ tags:
   - "动态规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Self-Attention: Generalizing Neural Attention Mechanics to Multi-Scale Problems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15448](https://arxiv.org/abs/2509.15448)  
 **代码**: 无（未公开提及）  
 **领域**: 多模态VLM  
-**关键词**: 层次化注意力, 嵌套信号, 多模态Transformer, 信息熵最小化, 动态规划
+**关键词**: 层次化注意力, 嵌套信号, 多模态Transformer, 信息熵最小化, 动态规划  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/](https://papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/)  
 
 ## 一句话总结
 

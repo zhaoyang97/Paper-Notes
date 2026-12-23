@@ -12,13 +12,17 @@ tags:
   - "常识推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Based Attention Masking for GPTs
 
 **会议**: ACL 2025  
 **arXiv**: [2412.18487](https://arxiv.org/abs/2412.18487)  
 **代码**: [shacharKZ/MAS-Segment-Based-Attention-Masking](https://github.com/shacharKZ/MAS-Segment-Based-Attention-Masking)  
 **领域**: 其他  
-**关键词**: 注意力掩码, 双向注意力, Prefill阶段, LoRA微调, 常识推理
+**关键词**: 注意力掩码, 双向注意力, Prefill阶段, LoRA微调, 常识推理  
+**网页版**: [https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/](https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/)  
 
 ## 一句话总结
 

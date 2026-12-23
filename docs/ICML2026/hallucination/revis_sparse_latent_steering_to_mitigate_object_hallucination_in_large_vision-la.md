@@ -13,13 +13,17 @@ tags:
   - "机制可解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11824](https://arxiv.org/abs/2602.11824)  
 **代码**: https://github.com/antgroup/Revis (有)  
 **领域**: 幻觉检测  
-**关键词**: 物体幻觉、潜空间引导、正交投影、稀疏干预、机制可解释
+**关键词**: 物体幻觉、潜空间引导、正交投影、稀疏干预、机制可解释  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/](https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/)  
 
 ## 一句话总结
 本文把 LVLM 幻觉重新定义为"被语言先验压制的视觉信息缺失"，用正交投影从原始视觉方向中剔除语言先验得到"纯视觉向量"，再用风险门控只在最优深度的单层做稀疏干预，免训练地把 CHAIRS 幻觉率降 ~19% 同时保住 MM-Vet 通用能力。

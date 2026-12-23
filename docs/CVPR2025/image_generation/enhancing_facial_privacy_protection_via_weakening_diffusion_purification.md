@@ -13,13 +13,17 @@ tags:
   - "自注意力引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Facial Privacy Protection via Weakening Diffusion Purification
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10350](https://arxiv.org/abs/2503.10350)  
 **代码**: [https://github.com/parham1998/Facial-Privacy-Protection](https://github.com/parham1998/Facial-Privacy-Protection)  
 **领域**: 扩散模型 / 人脸隐私保护  
-**关键词**: 人脸隐私保护, 扩散模型, 对抗样本, 扩散净化, 自注意力引导
+**关键词**: 人脸隐私保护, 扩散模型, 对抗样本, 扩散净化, 自注意力引导  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/](https://papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/)  
 
 ## 一句话总结
 本文通过学习逐时间步的无条件嵌入（unconditional embeddings）来削弱 LDM 反向扩散过程中的净化效应，并利用自注意力图引导保持结构一致性，在 CelebA-HQ 和 LADN 上平均 PSR 达 79.17%，同时 FID 优于所有竞争方法。

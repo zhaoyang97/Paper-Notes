@@ -13,13 +13,17 @@ tags:
   - "研究反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Arabic NLP from the Ground Up: Twenty Years of Lessons, Failures, and Open Problems
 
 **会议**: ACL2026  
 **arXiv**: [2605.20786](https://arxiv.org/abs/2605.20786)  
 **代码**: 无  
 **领域**: 阿拉伯语 NLP / 低资源语言 / 社会计算  
-**关键词**: Arabic NLP, 低资源语言, 数据集社区, shared task, 研究反思
+**关键词**: Arabic NLP, 低资源语言, 数据集社区, shared task, 研究反思  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/](https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/)  
 
 ## 一句话总结
 这是一篇完整缓存的反思型论文而非实验论文，作者回顾二十年阿拉伯语 NLP 建设，指出低资源语言最难的问题往往不是语言学或模型技术，而是社区、制度、部署治理和知识生产方式。

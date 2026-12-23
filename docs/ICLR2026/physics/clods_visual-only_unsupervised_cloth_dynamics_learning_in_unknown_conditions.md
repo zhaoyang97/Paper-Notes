@@ -13,13 +13,17 @@ tags:
   - "直觉物理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CloDS: Visual-Only Unsupervised Cloth Dynamics Learning in Unknown Conditions
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01844](https://arxiv.org/abs/2602.01844)  
 **代码**: [https://github.com/whynot-zyl/CloDS](https://github.com/whynot-zyl/CloDS)  
 **领域**: 物理/科学计算  
-**关键词**: 布料动力学, 无监督学习, 高斯溅射, 可微渲染, 直觉物理
+**关键词**: 布料动力学, 无监督学习, 高斯溅射, 可微渲染, 直觉物理  
+**网页版**: [https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/](https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/)  
 
 ## 一句话总结
 CloDS 提出首个从多视角视频中无监督学习布料动力学的框架，通过 Spatial Mapping Gaussian Splatting 建立 2D 图像到 3D 网格的可微映射，结合双位置不透明度调制解决自遮挡问题，使 GNN 在无物理参数监督下就能学到接近全监督水平的布料动力学。

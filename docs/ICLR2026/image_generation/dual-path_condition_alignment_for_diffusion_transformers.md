@@ -13,13 +13,17 @@ tags:
   - "解耦架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Path Condition Alignment for Diffusion Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ALpn1nQj5R](https://openreview.net/forum?id=ALpn1nQj5R)  
 **代码**: https://github.com/PCH-gg/DUPA  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散 Transformer, 表征对齐, 无监督, 自对齐, 解耦架构
+**关键词**: 扩散 Transformer, 表征对齐, 无监督, 自对齐, 解耦架构  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/)  
 
 ## 一句话总结
 DUPA 把 REPA 里"用外部视觉编码器给噪声图打标签"的表征对齐，改成"把同一张图独立加噪两次、让模型自己提取的两套条件特征互相对齐"的无监督自对齐，无需任何外部图像/参数/算力，在 ImageNet 256×256 上仅训练 400 epoch 就拿到 FID=1.46，超过所有不依赖外部监督的方法。

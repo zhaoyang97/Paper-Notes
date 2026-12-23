@@ -15,13 +15,17 @@ tags:
   - "DiffFit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implementing Adaptations for Vision AutoRegressive Model
 
 **会议**: ICML 2025  
 **arXiv**: [2507.11441](https://arxiv.org/abs/2507.11441)  
 **代码**: [https://github.com/sprintml/finetuning_var_dp](https://github.com/sprintml/finetuning_var_dp)  
 **领域**: 医学图像  
-**关键词**: Vision AutoRegressive, VAR微调, LoRA, 差分隐私, 参数高效微调, 图像生成, DiffFit
+**关键词**: Vision AutoRegressive, VAR微调, LoRA, 差分隐私, 参数高效微调, 图像生成, DiffFit  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/](https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "空间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Segment Any 3D Thing as Instance Tracking
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.07599](https://arxiv.org/abs/2512.07599)  
 **代码**: [https://github.com/AutoLab-SAI-SJTU/AutoSeg3D](https://github.com/AutoLab-SAI-SJTU/AutoSeg3D)  
 **领域**: 3D表示与场景理解  
-**关键词**: 在线3D实例分割, 实例跟踪, 视觉基础模型, 时序建模, 空间一致性
+**关键词**: 在线3D实例分割, 实例跟踪, 视觉基础模型, 时序建模, 空间一致性  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/](https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/)  
 
 ## 一句话总结
 

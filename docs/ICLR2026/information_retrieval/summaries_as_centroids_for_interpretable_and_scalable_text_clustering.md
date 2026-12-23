@@ -14,13 +14,17 @@ tags:
   - "LLM可选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Summaries as Centroids for Interpretable and Scalable Text Clustering
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.09667](https://arxiv.org/abs/2502.09667)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 文本聚类, k-means, 摘要即中心, 可解释性, 流式聚类, LLM可选
+**关键词**: 文本聚类, k-means, 摘要即中心, 可解释性, 流式聚类, LLM可选  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/](https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/)  
 
 ## 一句话总结
 

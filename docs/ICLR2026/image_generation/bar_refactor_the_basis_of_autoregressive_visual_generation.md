@@ -13,6 +13,9 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAR: Refactor the Basis of Autoregressive Visual Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 自回归视觉生成  
 **关键词**: Autoregressive Generation, Basis Transform, Next-Basis Prediction, Learnable Token Order, ImageNet  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/](https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/)  
 
 ## 一句话总结
 BAR 把自回归图像生成里"token 序列"这件事抽象成"图像向量在一组基向量上的投影"，用一个可端到端学习的线性变换矩阵 $A$ 统一了 VAR/xAR/RAR/PAR/FAR 等一众手工设计的预测单元与顺序，并让模型自己学出最优的基，在 ImageNet-256 上把 FID 刷到 1.15。

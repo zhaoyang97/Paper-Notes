@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIX: Cross-Lingual Explanations of Idiomatic Expressions
 
 **会议**: ACL 2025  
 **arXiv**: [2501.03191](https://arxiv.org/abs/2501.03191)  
 **代码**: [https://github.com/blast-cu/CLIX](https://github.com/blast-cu/CLIX)  
 **领域**: 多语言翻译  
-**关键词**: 跨语言解释, 习语理解, 定义生成, 语言学习, LLM
+**关键词**: 跨语言解释, 习语理解, 定义生成, 语言学习, LLM  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/](https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/)  
 
 ## 一句话总结
 

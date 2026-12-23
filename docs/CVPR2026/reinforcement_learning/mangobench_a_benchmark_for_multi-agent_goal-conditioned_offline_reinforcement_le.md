@@ -13,12 +13,16 @@ tags:
   - "CTDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MangoBench: A Benchmark for Multi-Agent Goal-Conditioned Offline Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MangoBench_A_Benchmark_for_Multi-Agent_Goal-Conditioned_Offline_Reinforcement_Learning_CVPR_2026_paper.html)  
 **领域**: 强化学习 / 多智能体 / 离线RL  
-**关键词**: 离线多智能体RL, 目标条件RL, 稀疏奖励, 基准测试, CTDE
+**关键词**: 离线多智能体RL, 目标条件RL, 稀疏奖励, 基准测试, CTDE  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/](https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/)  
 
 ## 一句话总结
 本文把单智能体的「离线目标条件 RL（OGCRL）」首次扩展到多智能体协作场景，提出基于目标重标注 + 机器人结构化分解的 goal-conditioned 离线 MARL 框架，并配套发布 MangoBench——首个面向该设定的全协作多目标基准（3 个环境、4 类智能体、47 个任务、6 个 baseline），实验显示分层策略的 IHIQL 在稀疏奖励下泛化最好但无方法通吃所有任务。

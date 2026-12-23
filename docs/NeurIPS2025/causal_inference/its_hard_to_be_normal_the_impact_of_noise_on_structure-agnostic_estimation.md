@@ -14,13 +14,17 @@ tags:
   - "部分线性模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's Hard to Be Normal: The Impact of Noise on Structure-agnostic Estimation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02275](https://arxiv.org/abs/2507.02275)  
 **代码**: 待确认  
 **领域**: 因果推断 / 统计理论  
-**关键词**: DML, 极小极大最优, 高斯障碍, 累积量估计器, ACE, 部分线性模型
+**关键词**: DML, 极小极大最优, 高斯障碍, 累积量估计器, ACE, 部分线性模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/](https://papernotes.org/NeurIPS2025/causal_inference/its_hard_to_be_normal_the_impact_of_noise_on_structure-agnostic_estimation/)  
 
 ## 一句话总结
 证明 Double Machine Learning (DML) 在高斯处理噪声下是极小极大最优的（$O(\epsilon^2 + n^{-1/2})$），但在非高斯噪声下变得次优；提出 Agnostic Cumulant-based Estimation (ACE) 利用高阶累积量达到 $r$ 阶不敏感性 $O(\epsilon^r + n^{-1/2})$。

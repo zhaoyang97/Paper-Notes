@@ -13,13 +13,17 @@ tags:
   - "Zero-shot"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Transformers as Open-World Spatiotemporal Foundation Models
 
 **会议**: NEURIPS2025  
 **arXiv**: [2411.12164](https://arxiv.org/abs/2411.12164)  
 **代码**: [tsinghua-fib-lab/UrbanDiT](https://github.com/tsinghua-fib-lab/UrbanDiT)  
 **领域**: 时间序列  
-**关键词**: Diffusion Transformer, Spatiotemporal Foundation Model, Urban Computing, Prompt Learning, Zero-shot
+**关键词**: Diffusion Transformer, Spatiotemporal Foundation Model, Urban Computing, Prompt Learning, Zero-shot  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/](https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/)  
 
 ## 一句话总结
 提出 UrbanDiT，首个基于 Diffusion Transformer 的开放世界城市时空基础模型，通过统一的 prompt learning 框架整合异构数据类型（grid/graph）和多种任务（预测/插值/外推/填补），在多城市多场景下实现 SOTA 性能并展现强大的 zero-shot 泛化能力。

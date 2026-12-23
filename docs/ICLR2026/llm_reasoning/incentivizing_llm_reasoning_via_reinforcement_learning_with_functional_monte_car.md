@@ -13,6 +13,9 @@ tags:
   - "learn-to-reason"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing LLM Reasoning via Reinforcement Learning with Functional Monte Carlo Tree Search
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sastpg/RFTT](https://github.com/sastpg/RFTT)  
 **领域**: LLM 推理 / 强化微调  
 **关键词**: 功能性 token、蒙特卡洛树搜索、强化学习、自我提升、learn-to-reason  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/](https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/)  
 
 ## 一句话总结
 RFTT 把 `<analyze>` `<verify>` `<refine>` 等一组可学习的"功能性 token"直接塞进模型词表，先用功能性提示引导的 MCTS 自造带标注的 SFT 数据热身，再让模型在 RL 阶段直接采样功能性 token 做树搜索探索，使 7B/8B 小模型无需任何提示就学会人类式多步推理。

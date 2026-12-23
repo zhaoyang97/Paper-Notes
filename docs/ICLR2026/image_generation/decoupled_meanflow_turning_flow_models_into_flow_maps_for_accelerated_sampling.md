@@ -13,13 +13,17 @@ tags:
   - "编码器-解码器解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled MeanFlow: Turning Flow Models into Flow Maps for Accelerated Sampling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=P4VsQexEPe](https://openreview.net/forum?id=P4VsQexEPe)  
 **代码**: https://github.com/kyungmnlee/dmf  
 **领域**: 扩散模型 / 流模型加速采样  
-**关键词**: 流图、MeanFlow、少步采样、扩散 Transformer、编码器-解码器解耦
+**关键词**: 流图、MeanFlow、少步采样、扩散 Transformer、编码器-解码器解耦  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/](https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/)  
 
 ## 一句话总结
 把一个**已经训好**的流模型（SiT/DiT）当成编码器-解码器：编码器只看当前时间步 $t$、解码器只看下一时间步 $r$，不改动任何架构就把它变成预测平均速度的「流图」，再微调几十个 epoch，就能在 1–4 步内生成出 ImageNet 256×256 上 FID=2.16（1 步）/ 1.51（4 步）的高质量图像，推理比原流模型快 100 倍以上。

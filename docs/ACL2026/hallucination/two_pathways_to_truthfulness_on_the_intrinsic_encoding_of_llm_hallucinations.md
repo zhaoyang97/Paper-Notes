@@ -12,13 +12,17 @@ tags:
   - "知识边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two Pathways to Truthfulness: On the Intrinsic Encoding of LLM Hallucinations
 
 **会议**: ACL 2026  
 **arXiv**: [2601.07422](https://arxiv.org/abs/2601.07422)  
 **代码**: [https://github.com/RowanWenLuo/llm-truthfulness-pathways](https://github.com/RowanWenLuo/llm-truthfulness-pathways)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 真实性编码, 注意力机制, 信息通路, 知识边界
+**关键词**: 幻觉检测, 真实性编码, 注意力机制, 信息通路, 知识边界  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/](https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/)  
 
 ## 一句话总结
 

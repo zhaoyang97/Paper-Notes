@@ -13,13 +13,17 @@ tags:
   - "多语言文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlyphMastero: A Glyph Encoder for High-Fidelity Scene Text Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.04915](https://arxiv.org/abs/2505.04915)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 场景文字编辑, 字形编码器, 扩散模型, 跨层次特征融合, 多语言文本生成
+**关键词**: 场景文字编辑, 字形编码器, 扩散模型, 跨层次特征融合, 多语言文本生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/](https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/)  
 
 ## 一句话总结
 提出GlyphMastero字形编码器，通过双流（局部字符级+全局文本行级）特征提取、跨层次注意力交互和多尺度FPN融合，为扩散模型提供笔画级精确的字形引导，在多语言场景文字编辑中句子准确率提升18.02%、FID降低53.28%。

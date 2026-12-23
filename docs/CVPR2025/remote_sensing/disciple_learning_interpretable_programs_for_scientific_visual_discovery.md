@@ -13,13 +13,17 @@ tags:
   - "遥感分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiSciPLE: Learning Interpretable Programs for Scientific Visual Discovery
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.10060](https://arxiv.org/abs/2502.10060)  
 **代码**: [https://disciple.cs.columbia.edu](https://disciple.cs.columbia.edu)  
 **领域**: 遥感 / 可解释AI  
-**关键词**: 可解释程序合成, 进化算法, LLM引导搜索, 科学发现, 遥感分析
+**关键词**: 可解释程序合成, 进化算法, LLM引导搜索, 科学发现, 遥感分析  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/](https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/)  
 
 ## 一句话总结
 提出 DiSciPLE 框架，利用 LLM 引导的进化算法自动合成可解释的 Python 程序来分析视觉数据，在人口密度估计等科学任务上以比最近基线低 35% 的误差实现了 SOTA，且程序完全可解释。

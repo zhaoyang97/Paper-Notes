@@ -13,13 +13,17 @@ tags:
   - "动作条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid2World: Crafting Video Diffusion Models to Interactive World Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pFyzqbUiF9](https://openreview.net/forum?id=pFyzqbUiF9)  
 **代码**: https://knightnemo.github.io/vid2world/ (有)  
 **领域**: 视频理解 / 扩散模型 / 世界模型  
-**关键词**: 世界模型, 视频扩散, 因果化, 自回归生成, 动作条件
+**关键词**: 世界模型, 视频扩散, 因果化, 自回归生成, 动作条件  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/](https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/)  
 
 ## 一句话总结
 本文提出 Vid2World，把一个在互联网规模视频上预训练的全序列、非因果视频扩散模型，通过"因果化改造 + 因果动作引导"两步系统性手术，转成可自回归滚动、可逐帧动作控制的交互式世界模型，在机器人操作、3D 游戏模拟、开放世界导航三个领域都超过了现有迁移方法和专用世界模型。

@@ -13,13 +13,17 @@ tags:
   - "评估指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team ACK at SemEval-2025 Task 2: Beyond Word-for-Word Machine Translation for English-Korean Pairs
 
 **会议**: ACL 2025  
 **arXiv**: [2504.20451](https://arxiv.org/abs/2504.20451)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 机器翻译, 英韩翻译, 实体翻译, 文化适应, 评估指标
+**关键词**: 机器翻译, 英韩翻译, 实体翻译, 文化适应, 评估指标  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/](https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/)  
 
 ## 一句话总结
 本文在 SemEval-2025 Task 2 中系统评估了 13 个模型（LLM + 传统 MT）在英韩实体密集文本翻译上的表现，通过自动指标和双语人工评估揭示了 LLM 虽优于传统 MT 但在需要文化适应的实体翻译上仍普遍失败，并构建了翻译错误分类体系。

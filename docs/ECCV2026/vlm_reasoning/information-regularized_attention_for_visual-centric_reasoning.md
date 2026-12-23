@@ -13,6 +13,9 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/information-regularized_attention_for_visual-centric_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/information-regularized_attention_for_visual-centric_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Regularized Attention for Visual-Centric Reasoning
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未见公开代码  
 **领域**: 多模态 VLM / 表示学习  
 **关键词**: 视觉语言模型, 信息瓶颈, 注意力正则化, 幻觉抑制, 变分推断  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/information-regularized_attention_for_visual-centric_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/information-regularized_attention_for_visual-centric_reasoning/)  
 
 ## 一句话总结
 

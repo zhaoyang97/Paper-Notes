@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Open-ended Segmentation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QSmwRnw8GP](https://openreview.net/forum?id=QSmwRnw8GP)  
 **代码**: https://github.com/BCV-Uniandes/open-ended_segmentation_benchmark  
 **领域**: 语义分割 / 开放式识别 / 评测基准  
-**关键词**: 开放式分割, 评测协议, 词法对齐, 全景分割, 对比学习
+**关键词**: 开放式分割, 评测协议, 词法对齐, 全景分割, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/](https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/)  
 
 ## 一句话总结
 针对"开放式分割"里模型生成自由文本描述、却被嵌入相似度强行映射回固定词表的评测漏洞，本文用基于词法关系（精确/同义/下义/部分）的映射函数 + 曲线下面积式的 LAC 协议把评测准确率从偏离人类 37.7% 拉到与人类判断对齐 90%+，并顺手训出第一个带对比损失的开放式分割 MLLM（OPAL），在开放式全景分割上刷到新 SOTA。

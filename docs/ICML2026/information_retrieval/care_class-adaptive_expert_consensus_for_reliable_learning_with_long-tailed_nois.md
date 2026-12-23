@@ -13,6 +13,9 @@ tags:
   - "标签矫正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/qwq123-study/CARE (有)  
 **领域**: 自监督/表示学习  
 **关键词**: 噪声标签学习, 长尾分布, 视觉语言模型, 专家共识, 标签矫正  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/](https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "混合策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Expert Guidance for Effective and Diverse Exploration in Reinforcement Learning of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=axlFycAkoL](https://openreview.net/forum?id=axlFycAkoL)  
 **代码**: https://github.com/Jiangzs1028/MENTOR (有)  
 **领域**: 强化学习 / LLM推理 / RLVR  
-**关键词**: RLVR, 探索多样性, 专家引导, 熵坍塌, 混合策略
+**关键词**: RLVR, 探索多样性, 专家引导, 熵坍塌, 混合策略  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/)  
 
 ## 一句话总结
 针对 RLVR 训练里弱模型既探不到正确解又容易熵坍塌的问题，本文提出 MENTOR——只在「关键决策点」（高熵 token）注入专家分布做混合策略采样，再配一个不对称优势的 Mixed-policy GRPO，让模型吸收专家推理的精髓而非表面照抄，在六个数学基准上把弱基座模型的平均分稳定拉高 3–4 个点、pass@32 平均提升 9.2%。

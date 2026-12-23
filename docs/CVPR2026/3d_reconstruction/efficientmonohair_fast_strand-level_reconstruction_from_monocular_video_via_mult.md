@@ -13,13 +13,17 @@ tags:
   - "隐式-显式混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientMonoHair: Fast Strand-Level Reconstruction from Monocular Video via Multi-View Direction Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EfficientMonoHair_Fast_Strand-Level_Reconstruction_from_Monocular_Video_via_Multi-View_Direction_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 头发丝级重建, 单目视频, 多视角方向融合, 并行生长, 隐式-显式混合
+**关键词**: 头发丝级重建, 单目视频, 多视角方向融合, 并行生长, 隐式-显式混合  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/](https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/)  
 
 ## 一句话总结
 EfficientMonoHair 在 MonoHair 的隐式-显式混合管线基础上，用「多视角方向融合」(FPMVO) 一次性聚合多视角候选方向、替代逐视角穷举搜索，再用「并行头发生长」(PHG) 放松体素占用约束让上万根发丝在 GPU 上同时生长，把单目视频的发丝级头发重建从 4–9 小时压到约 23–50 分钟（外层方向优化阶段提速约 28×、整体约 6–8×），同时保持与 SOTA 相当的几何精度。

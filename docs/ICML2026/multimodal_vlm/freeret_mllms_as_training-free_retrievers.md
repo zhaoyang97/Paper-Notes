@@ -13,13 +13,17 @@ tags:
   - "两阶段检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeRet: MLLMs as Training-Free Retrievers
 
 **会议**: ICML 2026  
 **arXiv**: [2509.24621](https://arxiv.org/abs/2509.24621)  
 **代码**: 无  
 **领域**: 多模态 VLM / 多模态检索  
-**关键词**: 训练-free 检索、MLLM embedding、词汇化压力、LLM framing effect、两阶段检索
+**关键词**: 训练-free 检索、MLLM embedding、词汇化压力、LLM framing effect、两阶段检索  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/](https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/)  
 
 ## 一句话总结
 FreeRet 提出一个完全不训练的两阶段多模态检索框架：第一阶段绕过 MLLM 最后一层 MLP 并配合受控生成 prompt 抽取语义忠实的 embedding 做候选检索，第二阶段把 reranking 改成多项选择题来规避 LLM 的 framing 偏置；在 MMEB 上比训练了千万级配对数据的检索模型还要强。

@@ -13,13 +13,17 @@ tags:
   - "DiT位置嵌入操纵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/see_and_fix_the_flaws_enabling_vlms_and_diffusion_models_to_comprehend_visual_ar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/see_and_fix_the_flaws_enabling_vlms_and_diffusion_models_to_comprehend_visual_ar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See and Fix the Flaws: Enabling VLMs and Diffusion Models to Comprehend Visual Artifacts via Agentic Data Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_See_and_Fix_the_Flaws_Enabling_VLMs_and_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/datasets/KRAFTON/ArtiBench  
 **领域**: 多模态VLM / 扩散模型  
-**关键词**: 视觉瑕疵, 智能体数据合成, 扩散瑕疵注入, VLM瑕疵理解, DiT位置嵌入操纵
+**关键词**: 视觉瑕疵, 智能体数据合成, 扩散瑕疵注入, VLM瑕疵理解, DiT位置嵌入操纵  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/see_and_fix_the_flaws_enabling_vlms_and_diffusion_models_to_comprehend_visual_ar/](https://papernotes.org/CVPR2026/multimodal_vlm/see_and_fix_the_flaws_enabling_vlms_and_diffusion_models_to_comprehend_visual_ar/)  
 
 ## 一句话总结
 针对"现代扩散模型生成的结构性瑕疵难以人工标注、VLM 又看不懂"的双重困境，本文提出 **ArtiAgent**——一个由感知/合成/校验三智能体组成的全自动流水线，通过在 DiT 自注意力里**操纵位置嵌入(PE)+ 值嵌入**把可信瑕疵注入真实图像，零人工合成 10 万张带框带解释的瑕疵数据，用它微调的开源 VLM 在检测/定位/解释三任务上反超 GPT-5。

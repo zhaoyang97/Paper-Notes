@@ -13,13 +13,17 @@ tags:
   - "临床训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompt: Fine-grained Simulation of Cognitively Impaired Standardized Patients via Stochastic Steering
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12210](https://arxiv.org/abs/2604.12210)  
 **代码**: 无  
 **领域**: 医学NLP  
-**关键词**: 标准化病人模拟, 认知障碍, 转向向量, 随机调制, 临床训练
+**关键词**: 标准化病人模拟, 认知障碍, 转向向量, 随机调制, 临床训练  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/](https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/)  
 
 ## 一句话总结
 提出 StsPatient，通过从对比指令/回复对中提取领域特定的转向向量（Steering Vector），配合随机 Token 调制（STM）机制控制注入概率来模拟不同认知障碍领域和严重程度的标准化病人，相比 prompt engineering 方法在临床真实性上平均提升 11.23%，在严重程度可控性上超越最佳基线 18.54%。

@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUEST: A Robust Attention Formulation Using Query-Modulated Spherical Attention
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HkztQWZfl2](https://openreview.net/forum?id=HkztQWZfl2)  
 **代码**: 待确认  
 **领域**: Transformer 架构 / 注意力机制 / 训练稳定性 / 鲁棒性  
-**关键词**: 注意力机制, 训练稳定性, 超球面归一化, 鲁棒性, Vision Transformer
+**关键词**: 注意力机制, 训练稳定性, 超球面归一化, 鲁棒性, Vision Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/](https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/)  
 
 ## 一句话总结
 QUEST 把标准缩放点积注意力中的 key 向量归一化到超球面、同时保留 query 的范数自由度（即 $A=\mathrm{softmax}(Q\bar{K}^\top)$），用一个不到一行的改动同时消除了注意力 logit 爆炸导致的训练不稳定、并让模型学到更分散、更鲁棒的注意力，在 ImageNet 分类、分割、对抗攻击等多个任务上稳定地优于标准注意力与 QKNorm。

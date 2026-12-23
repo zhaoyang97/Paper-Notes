@@ -13,13 +13,17 @@ tags:
   - "训练时超分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Target Detection Based on Mask-Enhanced Attention Fusion of Visible and Infrared Remote Sensing Images
 
 **会议**: CVPR2025  
 **arXiv**: [2603.06925](https://arxiv.org/abs/2603.06925)  
 **代码**: 待确认  
 **领域**: 目标检测  
-**关键词**: 可见光-红外融合, 小目标检测, 空间掩码, 轻量网络, 训练时超分
+**关键词**: 可见光-红外融合, 小目标检测, 空间掩码, 轻量网络, 训练时超分  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/](https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/)  
 
 ## 一句话总结
 提出 ESM-YOLO+，一种轻量级可见光-红外融合网络，通过 MEAF 模块（可学习空间掩码+空间注意力的像素级融合）和训练时结构表示增强（SR，推理时无开销的超分辅助监督），在 VEDAI 上达到 84.71% mAP 同时参数量仅 5.1M（减少 93.6%）。

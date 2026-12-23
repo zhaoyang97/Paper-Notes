@@ -13,13 +13,17 @@ tags:
   - "网页导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Browsing Like Human: A Multimodal Web Agent with Experiential Fast-and-Slow Thinking
 
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.697/)
 **代码**: 无  
 **领域**: LLM Agent / Web导航 / 多模态推理  
-**关键词**: Web Agent, 快思考慢思考, 经验学习, 多模态, 网页导航
+**关键词**: Web Agent, 快思考慢思考, 经验学习, 多模态, 网页导航  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/](https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/)  
 
 ## 一句话总结
 

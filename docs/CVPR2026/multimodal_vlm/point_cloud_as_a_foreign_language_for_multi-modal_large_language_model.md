@@ -13,13 +13,17 @@ tags:
   - "GRPO 偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point Cloud as a Foreign Language for Multi-modal Large Language Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Paul_Point_Cloud_as_a_Foreign_Language_for_Multi-modal_Large_Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/snehaputul/SAGE3D  
 **领域**: 多模态VLM / 3D视觉  
-**关键词**: 3D MLLM, 编码器无关, 点云 tokenizer, 向量量化, GRPO 偏好优化
+**关键词**: 3D MLLM, 编码器无关, 点云 tokenizer, 向量量化, GRPO 偏好优化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/](https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/)  
 
 ## 一句话总结
 SAGE 是首个**无需预训练 3D 编码器**的端到端 3D 多模态大模型：它用一个轻量「3D tokenizer」把原始点云通过几何采样 + 向量量化离散成 token，像「外语」一样直接扩进 LLM 词表，再配一套语义对齐奖励的 GRPO 偏好优化，在 3D 描述/分类/问答上超过依赖大编码器的 PointLLM、ShapeLLM，同时推理快 2.3 倍、对点云分辨率变化更鲁棒。

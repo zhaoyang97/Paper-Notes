@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoRL: Reinforcement Learning via Rollout Echoing
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文中提及但仓库链接未明示  
 **领域**: 强化学习 / LLM 推理 / RLVR / GRPO  
 **关键词**: RLVR, Advantage Degeneration, EchoClip, Step-Level Entropy, GRPO  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/](https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/)  
 
 ## 一句话总结
 本文指出 RLVR 训练后期 GRPO 类方法因为一组 rollout 全部成功导致优势归零、梯度消失（advantage degeneration），提出 EchoRL：从 verified-success rollout 里基于**步级熵峰值**挑出"最艰难却走通了的"前缀 EchoClip，作为辅助 SFT 项加到 loss 上，在 4 个 RLVR 框架、5 个 backbone、10 个 benchmark 上稳定带来最高 5.6%/5.0% 的 ID/OOD 提升。

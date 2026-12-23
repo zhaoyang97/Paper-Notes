@@ -13,6 +13,9 @@ tags:
   - "playbook"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ace-agent/ace](https://github.com/ace-agent/ace)  
 **领域**: Agent  
 **关键词**: context engineering, self-improving agent, prompt optimization, evolving memory, playbook  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/](https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/)  
 
 ## 一句话总结
 提出 ACE（Agentic Context Engineering）框架，将 context 视为不断演化的"策略手册"（playbook），通过 Generator-Reflector-Curator 三角色分工和增量式 delta 更新来持续积累和精炼策略，解决了现有 prompt 优化中的简洁偏差和上下文坍塌问题，在 agent 任务上平均提升 10.6%、金融任务提升 8.6%，且自适应延迟降低 86.9%。

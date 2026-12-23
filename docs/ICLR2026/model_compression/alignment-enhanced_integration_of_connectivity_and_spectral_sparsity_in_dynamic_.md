@@ -14,6 +14,9 @@ tags:
   - "对齐损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Enhanced Integration of Connectivity and Spectral Sparsity in Dynamic Sparse Training of LLM
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 补充材料中提供（未公开仓库链接）  
 **领域**: 模型压缩 / 参数高效预训练  
 **关键词**: 动态稀疏训练, 低秩分解, 连接稀疏, 谱稀疏, 抵消效应, 对齐损失  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/](https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/)  
 
 ## 一句话总结
 本文首次把**动态连接稀疏**（CHTs）与**动态低秩谱稀疏**真正融合到一个统一的稀疏预训练框架里，发现两个分支朴素相加会产生输出"互相抵消"的现象，并用一个简单的对齐损失把它们拉到同一方向协作，得到的 CHTsL 在 LLaMA-60M/130M 上仅保留 10%~30% 参数即逼近 dense 训练。

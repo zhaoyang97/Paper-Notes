@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-evaluating Continual VQA: Toward Fair and Robust Evaluation for Multimodal Continual Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Re-evaluating_Continual_VQA_Toward_Fair_and_Robust_Evaluation_for_Multimodal_CVPR_2026_paper.html)  
 **代码**: https://github.com/Zi-Jian-Gao/MaDQ  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, 视觉问答, 评测基准去偏, 知识蒸馏, 参数高效
+**关键词**: 持续学习, 视觉问答, 评测基准去偏, 知识蒸馏, 参数高效  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/](https://papernotes.org/CVPR2026/multimodal_vlm/re-evaluating_continual_vqa_toward_fair_and_robust_evaluation_for_multimodal_con/)  
 
 ## 一句话总结
 本文指出现有持续 VQA 基准存在"跨任务共享答案词表"和"任务内训练/测试答案分布相同"两个结构性缺陷，会高估抗遗忘能力，于是重建了强制答案空间逐 token 互斥、并引入任务内分布漂移的 UCo-VQA 基准；同时提出 MaDQ——只回放历史问题、配合双层蒸馏与图文匹配正则的参数高效方法，在去偏后的更难设定下取得 SOTA。

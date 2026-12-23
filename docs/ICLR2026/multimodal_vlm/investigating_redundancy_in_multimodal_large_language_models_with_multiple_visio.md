@@ -13,6 +13,9 @@ tags:
   - "信息差(IG)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Redundancy in Multimodal Large Language Models with Multiple Vision Encoders
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MaoSong2022/Encoder-Redundancy](https://github.com/MaoSong2022/Encoder-Redundancy)  
 **领域**: 多模态大模型 / 视觉编码器架构分析  
 **关键词**: 多视觉编码器, 编码器冗余, MLLM 效率, 条件利用率(CUR), 信息差(IG)  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/](https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/)  
 
 ## 一句话总结
 通过系统性地遮蔽（mask）多编码器 MLLM 中的各个视觉编码器，本文揭示「编码器越多越好」其实是个伪命题，并提出 CUR 与 IG 两个指标量化每个编码器的边际贡献与冗余程度，证明多数任务用 1–2 个编码器就能保住 90%+ 性能、同时大幅省训练与推理成本。

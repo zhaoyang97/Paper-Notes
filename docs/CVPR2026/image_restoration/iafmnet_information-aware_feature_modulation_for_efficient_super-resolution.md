@@ -13,6 +13,9 @@ tags:
   - "仿射调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IAFMNet: Information-Aware Feature Modulation for Efficient Super-Resolution
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（原文未提供）  
 **领域**: 图像恢复 / 高效超分辨率  
 **关键词**: 单图超分, 信息密度, 稀疏卷积, 自适应计算, 仿射调制  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/iafmnet_information-aware_feature_modulation_for_efficient_super-resolution/)  
 
 ## 一句话总结
 IAFMNet 把"图像不同区域信息量不均"这件事用信息论量化成一张**信息密度图（IDM）**，再用它驱动一个稀疏卷积 + 仿射调制的双分支网络，把算力集中投到纹理/边缘等"难重建、信息密集"的区域，在更低 FLOPs 下取得比同量级高效超分方法更好的重建质量。

@@ -15,13 +15,17 @@ tags:
   - "AI legislation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.01732](https://arxiv.org/abs/2506.01732)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/PleIAs/common_corpus)  
 **领域**: LLM 预训练数据 / 数据工程 / AI 合规  
-**关键词**: pre-training data, ethical data, open data, multilingual, data curation, copyright, AI legislation
+**关键词**: pre-training data, ethical data, open data, multilingual, data curation, copyright, AI legislation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/](https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/)  
 
 ## 一句话总结
 构建 Common Corpus——约 2 万亿 token 的最大规模合法授权 LLM 预训练数据集，覆盖 6 大集合（政府/文化/科学/代码/Web/语义），多语言（含低资源语言），所有数据均为无版权或宽松许可来源，配有完整数据溯源和多阶段过滤管道，已被 Anthropic 等行业领导者采用。

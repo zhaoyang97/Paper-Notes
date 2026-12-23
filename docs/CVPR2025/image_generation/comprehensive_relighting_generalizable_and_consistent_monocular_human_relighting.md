@@ -13,13 +13,17 @@ tags:
   - "视频重光照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensive Relighting: Generalizable and Consistent Monocular Human Relighting and Harmonization
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.03011](https://arxiv.org/abs/2504.03011)  
 **代码**: [https://junyingw.github.io/paper/relighting](https://junyingw.github.io/paper/relighting) (项目页)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 人体重光照, 背景协调, 粗到精扩散, 时间一致性, 视频重光照
+**关键词**: 人体重光照, 背景协调, 粗到精扩散, 时间一致性, 视频重光照  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/](https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/)  
 
 ## 一句话总结
 提出基于预训练扩散模型的人体重光照和背景协调统一框架，通过粗到精策略（球谐函数 ControlNet 提供粗光照 + 扩散模型学习精细残差）和无监督运动 ControlNet 实现静态和视频场景的光照一致重光照。

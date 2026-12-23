@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMHBench: Benchmarking Balanced and Grounded Omni-Modal Multi-Hop Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.16198](https://arxiv.org/abs/2508.16198)  
 **代码**: 无公开代码（数据集: https://huggingface.co/datasets/HYU-NLP/OMHBench）  
 **领域**: 多模态VLM  
-**关键词**: 全模态推理、多跳问答、语音理解、路径均衡、Benchmark
+**关键词**: 全模态推理、多跳问答、语音理解、路径均衡、Benchmark  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/](https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/)  
 
 ## 一句话总结
 OMHBench 构造了一个覆盖文本、图像、语音三种上下文的 6,144 题全模态三跳推理 benchmark，通过实体-属性链和 6 种均衡推理路径暴露出当前 MLLM 在语音落地、路径鲁棒性和跨模态 grounding 上的系统性短板。

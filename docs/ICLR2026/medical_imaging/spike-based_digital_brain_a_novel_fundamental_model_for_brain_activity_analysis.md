@@ -13,13 +13,17 @@ tags:
   - "有效连接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spike-based Digital Brain: A Novel Fundamental Model for Brain Activity Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Mkjcuo6PN4](https://openreview.net/forum?id=Mkjcuo6PN4)  
 **代码**: https://github.com/UAIBC-Brain/Spike-DB  
 **领域**: 医学图像 / 脉冲神经网络 / fMRI 脑活动建模  
-**关键词**: 数字脑, 脉冲神经网络, fMRI, 自监督预测, 有效连接
+**关键词**: 数字脑, 脉冲神经网络, fMRI, 自监督预测, 有效连接  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/](https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/)  
 
 ## 一句话总结
 本文提出 Spike-DB，把脉冲计算范式引入 fMRI 时序建模：先用 IIR 滤波模拟的脉冲神经元把 BOLD 信号编码成脉冲序列，再以「锚点脑区→目标脑区」的自监督预测框架学习脑区间的时序驱动关系，在癫痫与阿尔茨海默（ADNI）数据集上同时实现高精度脑活动预测、疾病分类、异常脑区识别与有效连接推断。

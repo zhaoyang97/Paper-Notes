@@ -13,13 +13,17 @@ tags:
   - "EEG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2M-Former: Spiking Symmetric Mixing Branchformer for Brain Auditory Attention Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.05164](https://arxiv.org/abs/2508.05164)  
 **代码**: [GitHub](https://github.com/JackieWang9811/S2M-Former)  
 **领域**: 模型压缩  
-**关键词**: 脉冲神经网络, 听觉注意力检测, 对称混合架构, 能效计算, EEG
+**关键词**: 脉冲神经网络, 听觉注意力检测, 对称混合架构, 能效计算, EEG  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/](https://papernotes.org/NeurIPS2025/model_compression/s2m-former_spiking_symmetric_mixing_branchformer_for_brain_auditory_attention_de/)  
 
 ## 一句话总结
 

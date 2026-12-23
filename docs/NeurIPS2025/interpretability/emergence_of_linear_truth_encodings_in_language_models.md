@@ -13,13 +13,17 @@ tags:
   - "LayerNorm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Linear Truth Encodings in Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15804](https://arxiv.org/abs/2510.15804)  
 **代码**: [https://github.com/shauli-ravfogel/truth-encoding-neurips](https://github.com/shauli-ravfogel/truth-encoding-neurips)  
 **领域**: 可解释性  
-**关键词**: 真值编码, 线性表示, 联想记忆, 训练动态, LayerNorm
+**关键词**: 真值编码, 线性表示, 联想记忆, 训练动态, LayerNorm  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/](https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/)  
 
 ## 一句话总结
 提出 **Truth Co-occurrence Hypothesis (TCH)**——真实陈述倾向于与其他真实陈述共现——并通过一个最简单的单层 Transformer 玩具模型，端到端地展示了线性真值子空间如何通过两阶段训练动态（先记忆 → 后编码真值）自然涌现，为理解 LLM 中广泛报告的线性真值表示提供了首个机制性解释。

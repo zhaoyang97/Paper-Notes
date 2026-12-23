@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEXTER: Diffusion-Guided EXplanations with TExtual Reasoning for Vision Models
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Simone Carnemolla, Matteo Pennisi, Sarinda Samarasinghe, Giovanni Bellitto, Simone Palazzo, Daniela Giordano, Mubarak Shah, Concetto Spampinato
 - **机构**: University of Catania, University of Central Florida
 - **代码**: https://github.com/perceivelab/dexter
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/](https://papernotes.org/NeurIPS2025/image_generation/dexter_diffusion-guided_explanations_with_textual_reasoning_for_vision_models/)
 
 ## 一句话总结
 提出 DEXTER，一个无需数据的框架，通过优化文本提示驱动扩散模型生成最大化目标分类器激活的图像，再用 LLM 对合成样本进行推理，生成全局性、可读的文本解释，实现模型行为的偏差发现和全局解释。

@@ -13,13 +13,17 @@ tags:
   - "汉明核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShaplEIG: Bayesian Experimental Design for Shapley Value Estimation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02247](https://arxiv.org/abs/2606.02247)  
 **代码**: 有（论文附 Appendix D.1.5 公开仓库）  
 **领域**: 可解释机器学习 / Shapley 值估计 / 贝叶斯实验设计  
-**关键词**: Shapley 值, 贝叶斯实验设计, EIG, 高斯过程, 汉明核
+**关键词**: Shapley 值, 贝叶斯实验设计, EIG, 高斯过程, 汉明核  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/](https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/)  
 
 ## 一句话总结
 在评估预算极度受限（如需要重训模型）的代价昂贵游戏上，用带 Hamming 核的 GP 作为价值函数代理、按"对 Shapley 值的期望信息增益（EIG）"自适应挑下一个 coalition，并把 EIG 计算从 $O(4^p t)$ 压到 $O(p^4 + t^3)$。

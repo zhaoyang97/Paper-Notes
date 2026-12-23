@@ -12,13 +12,17 @@ tags:
   - "缺陷复现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study on LLM-based Agents for Automated Bug Fixing
 
 **会议**: ACL 2025  
 **arXiv**: [2411.10213](https://arxiv.org/abs/2411.10213)  
 **代码**: [github](https://github.com/ResearchOpenRepos/bug_fixing_agent_empirical_study)  
 **领域**: LLM Agent  
-**关键词**: 自动缺陷修复、LLM Agent、SWE-bench、故障定位、缺陷复现
+**关键词**: 自动缺陷修复、LLM Agent、SWE-bench、故障定位、缺陷复现  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/](https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/)  
 
 ## 一句话总结
 本文对SWE-bench Verified上排名前六的LLM-based bug修复系统进行了系统性分析，从整体修复能力、故障定位准确率和缺陷复现有效性三个维度揭示了当前Agent系统的能力边界和改进方向。

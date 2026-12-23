@@ -14,6 +14,9 @@ tags:
   - "message-passing-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Graph Pattern Machine
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Zehong Wang, Zheyuan Zhang, Tianyi Ma, Chuxu Zhang, Yanfang Ye (University of Notre Dame, University of Connecticut)
 **代码**: [https://github.com/Zehong-Wang/G2PM](https://github.com/Zehong-Wang/G2PM)  
 **领域**: 图学习 / 图预训练 / Transformer  
-**关键词**: graph pre-training, generative Transformer, substructure tokenization, masked substructure modeling, random walk, message-passing-free
+**关键词**: graph pre-training, generative Transformer, substructure tokenization, masked substructure modeling, random walk, message-passing-free  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/](https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/)  
 
 ## 一句话总结
 

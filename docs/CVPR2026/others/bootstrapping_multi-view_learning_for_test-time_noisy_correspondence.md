@@ -12,13 +12,17 @@ tags:
   - "揭示监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping Multi-view Learning for Test-time Noisy Correspondence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Bootstrapping_Multi-view_Learning_for_Test-time_Noisy_Correspondence_CVPR_2026_paper.html)  
 **代码**: https://github.com/XLearning-SCU/2026-CVPR-BML  
 **领域**: 多视图学习 / 可信融合  
-**关键词**: 测试时噪声对应, 多视图融合, 可靠性估计, 自举增强, 揭示监督
+**关键词**: 测试时噪声对应, 多视图融合, 可靠性估计, 自举增强, 揭示监督  
+**网页版**: [https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/](https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/)  
 
 ## 一句话总结
 针对部署时才出现的"视图错配"（Test-time Noisy Correspondence, TNC），BML 在干净训练集上**就地自举注入可控错配并记录被污染的视图**，用这份已知答案监督一个轻量可靠性估计器（同时吃视图内不确定性 + 视图间预测分歧），推理时直接用估计的可靠性权重加权融合压制坏视图，在 11 个基准上稳定超过现有 SOTA。

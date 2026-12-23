@@ -13,13 +13,17 @@ tags:
   - "课程式 Top-K 退火"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aoorNQFpM6](https://openreview.net/forum?id=aoorNQFpM6)  
 **代码**: https://yixiaowang7.github.io/ver_page/  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉基础模型蒸馏, 混合专家 (MoE), 动态路由, 视觉运动策略, 课程式 Top-K 退火
+**关键词**: 视觉基础模型蒸馏, 混合专家 (MoE), 动态路由, 视觉运动策略, 课程式 Top-K 退火  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/](https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/)  
 
 ## 一句话总结
 VER 把多个视觉基础模型（DINOv2 / ViT / CLIP）蒸馏进一个 MoE 式的"视觉专家库"，下游机器人任务只微调一个不到 0.4% 参数的轻量路由器来按 patch 动态挑选任务相关专家，配合课程式 Top-K 退火避免路由早期坍缩，在 17 个机器人任务、多种策略头上达到 SOTA。

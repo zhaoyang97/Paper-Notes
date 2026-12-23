@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMT: Mid-Training for Efficient Learning of Consistency, Mean Flow, and Flow Map Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24526](https://arxiv.org/abs/2509.24526)  
 **代码**: [https://github.com/sony/cmt](https://github.com/sony/cmt)  
 **领域**: 扩散模型 / 少步生成  
-**关键词**: flow map, consistency model, mid-training, few-step generation, diffusion distillation
+**关键词**: flow map, consistency model, mid-training, few-step generation, diffusion distillation  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/](https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/)  
 
 ## 一句话总结
 提出 Consistency Mid-Training (CMT)，在预训练扩散模型和 flow map 后训练之间插入一个轻量级中间训练阶段，通过让模型学习将 ODE 轨迹上的任意点映射回干净样本来获得轨迹对齐的初始化，从而大幅降低训练成本（最多 98%）并达到 SOTA 两步生成质量。

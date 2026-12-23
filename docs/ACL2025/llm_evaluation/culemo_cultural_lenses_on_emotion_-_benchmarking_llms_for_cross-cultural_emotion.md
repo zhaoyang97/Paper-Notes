@@ -7,6 +7,9 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/culemo_cultural_lenses_on_emotion_-_benchmarking_llms_for_cross-cultural_emotion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/culemo_cultural_lenses_on_emotion_-_benchmarking_llms_for_cross-cultural_emotion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CuLEmo: Cultural Lenses on Emotion - Benchmarking LLMs for Cross-Cultural Emotion Understanding
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/llm-for-emotion/culemo](https://github.com/llm-for-emotion/culemo)
 - **领域**: LLM评测
 - **关键词**: 跨文化情感理解, 多语言LLM评估, 文化感知, 情感预测, 情感分析
+- **网页版**: [https://papernotes.org/ACL2025/llm_evaluation/culemo_cultural_lenses_on_emotion_-_benchmarking_llms_for_cross-cultural_emotion/](https://papernotes.org/ACL2025/llm_evaluation/culemo_cultural_lenses_on_emotion_-_benchmarking_llms_for_cross-cultural_emotion/)
 
 ## 一句话总结
 

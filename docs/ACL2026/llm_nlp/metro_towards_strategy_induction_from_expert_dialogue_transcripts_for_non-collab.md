@@ -13,13 +13,17 @@ tags:
   - "planning logic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metro: Towards Strategy Induction from Expert Dialogue Transcripts for Non-collaborative Dialogues
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11427](https://arxiv.org/abs/2604.11427)  
 **代码**: https://github.com/Humphrey-0125/METRO (有)  
 **领域**: LLM 其他  
-**关键词**: strategy induction、Strategy Forest、谈判、说服、planning logic
+**关键词**: strategy induction、Strategy Forest、谈判、说服、planning logic  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/](https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/)  
 
 ## 一句话总结
 Metro 把专家对话 transcript 自动归纳成一片 "Strategy Forest"——以 K-Means 聚类的对话状态为根节点的树，节点是 LLM 扩展的 micro-principle 动作、分支是按 Wilson 置信下界 + MCTS 风格价值回传打分剪枝后的完整动作轨迹，推理时直接 retrieve 一棵树、并行抽取 short-term（breadth）和 long-term（depth）建议，无需任何训练就在 P4G / CB 两个非合作对话任务上比 PRINCIPLES、PPDPP、GDP-Zero 等基线平均涨点约 10%。

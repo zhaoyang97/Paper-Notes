@@ -13,13 +13,17 @@ tags:
   - "检索式草稿生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM Decoding: Speculative Decoding via Suffix Automaton
 
 **会议**: ACL 2025  
 **arXiv**: [2411.10666](https://arxiv.org/abs/2411.10666)  
 **代码**: [GitHub仓库](https://github.com/hyx1999/SAM-Decoding)  
 **领域**: LLM效率  
-**关键词**: 推测解码, 后缀自动机, 无损加速, LLM推理优化, 检索式草稿生成
+**关键词**: 推测解码, 后缀自动机, 无损加速, LLM推理优化, 检索式草稿生成  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/](https://papernotes.org/ACL2025/llm_efficiency/sam_decoding_speculative_decoding_via_suffix_automaton/)  
 
 ## 一句话总结
 提出SAM-Decoding，利用后缀自动机（Suffix Automaton）对通用文本语料和当前文本序列进行最长后缀匹配来高效生成推测解码的草稿，平均O(1)时间复杂度，在Spec-Bench上比现有检索式方法快18%+，并可与EAGLE-2等方法互补组合进一步提速3.28%-11.13%。

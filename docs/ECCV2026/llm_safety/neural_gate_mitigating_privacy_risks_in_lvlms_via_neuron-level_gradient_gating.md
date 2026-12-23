@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Gate: Mitigating Privacy Risks in LVLMs via Neuron-Level Gradient Gating
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.12598](https://arxiv.org/abs/2603.12598)  
 **代码**: [https://github.com/Xiangkui-Cao/Neural-Gate](https://github.com/Xiangkui-Cao/Neural-Gate)  
 **领域**: LLM安全 / 多模态VLM  
-**关键词**: LVLM隐私保护, 神经元级模型编辑, 梯度门控, 隐私风险缓解, 多模态大模型
+**关键词**: LVLM隐私保护, 神经元级模型编辑, 梯度门控, 隐私风险缓解, 多模态大模型  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/](https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
 
 ## 一句话总结
 本文提出 Neural Gate，一种神经元级梯度门控的 LVLM 隐私风险缓解方法。核心思路是先通过可学习向量在隐私主体特征上测量各神经元对隐私目标的贡献一致性，将神经元分为强激活、弱激活、非激活三类，再在模型编辑时仅对强激活隐私神经元的梯度做参数更新，其余神经元梯度被截断。在 MiniGPT 和 LLaVA 上，Neural Gate 在敏感查询拒绝率超过 94% 的同时几乎不损失通用任务性能，且在分布外隐私类别上展现出强泛化能力。

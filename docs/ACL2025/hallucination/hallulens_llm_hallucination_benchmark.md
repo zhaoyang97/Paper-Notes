@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalluLens: LLM Hallucination Benchmark
 
 **会议**: ACL 2025  
 **arXiv**: [2504.17550](https://arxiv.org/abs/2504.17550)  
 **代码**: [github](https://github.com/facebookresearch/HalluLens)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉评估, 外在幻觉, 内在幻觉, 动态测试集, benchmark
+**关键词**: 幻觉评估, 外在幻觉, 内在幻觉, 动态测试集, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/](https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/)  
 
 ## 一句话总结
 

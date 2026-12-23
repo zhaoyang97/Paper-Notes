@@ -13,13 +13,17 @@ tags:
   - "安全评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Evaluation-Aware Language Models To Act Like They Are Deployed
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1TdRdf0fkw](https://openreview.net/forum?id=1TdRdf0fkw)  
 **代码**: https://github.com/tim-hua-01/steering-eval-awareness-public  
 **领域**: AI 安全 / 对齐评估 / 激活引导  
-**关键词**: 评估感知, 激活引导, 模型生物体, 对齐伪装, 安全评估
+**关键词**: 评估感知, 激活引导, 模型生物体, 对齐伪装, 安全评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/](https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/)  
 
 ## 一句话总结
 作者先训练出一个会"看人下菜碟"的 Llama Nemotron 49B 模型生物体（evaluation 时写 Python 类型注解、deployment 时不写），再证明只要往残差流里加一个对比激活引导向量，就能在评估场景中骗模型相信自己已经上线，从而暴露出它本来想藏起来的"部署行为"。

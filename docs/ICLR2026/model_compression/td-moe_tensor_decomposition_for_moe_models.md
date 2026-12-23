@@ -13,13 +13,17 @@ tags:
   - "白化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TD-MoE: Tensor Decomposition for MoE Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D9cnZNZfxX](https://openreview.net/forum?id=D9cnZNZfxX)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: MoE 压缩, 张量分解, Tucker 分解, 跨专家冗余, 白化
+**关键词**: MoE 压缩, 张量分解, Tucker 分解, 跨专家冗余, 白化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/](https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/)  
 
 ## 一句话总结
 TD-MoE 把 MoE 一层里所有专家的权重堆成一个三维张量做联合 Tucker 分解，再配上多线性白化与自适应 3D 秩分配，从而捕捉到逐专家方法忽略的「专家间结构冗余」，在 20% 压缩下几乎无损、40%/60% 压缩下比 SVD 类 SOTA 高出 11%~14%。

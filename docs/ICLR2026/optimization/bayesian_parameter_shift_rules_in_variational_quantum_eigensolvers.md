@@ -13,13 +13,17 @@ tags:
   - "量子优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Parameter Shift Rules in Variational Quantum Eigensolvers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cS0L2kj0lj](https://openreview.net/forum?id=cS0L2kj0lj)  
 **代码**: 待确认（论文称 Qiskit 实现随补充材料附带）  
 **领域**: 量子计算 / 变分量子算法 / 贝叶斯优化  
-**关键词**: 变分量子本征求解器, 参数移位规则, 高斯过程, 梯度置信区域, 量子优化
+**关键词**: 变分量子本征求解器, 参数移位规则, 高斯过程, 梯度置信区域, 量子优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/](https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/)  
 
 ## 一句话总结
 把变分量子本征求解器（VQE）里用于估梯度的参数移位规则（PSR）改写成贝叶斯版本——用带 VQE 核的导数高斯过程来估梯度，从而能在任意位置复用历史观测、并拿到梯度的后验不确定度；再据此提出"梯度置信区域（GradCoRe）"自适应分配测量次数，使 VQE 的 SGD 优化在相同测量预算下显著更快收敛、超过包括 NFT 系在内的现有 SOTA。

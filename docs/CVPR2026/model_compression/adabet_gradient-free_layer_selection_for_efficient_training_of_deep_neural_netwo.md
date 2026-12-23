@@ -14,13 +14,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaBet: Gradient-free Layer Selection for Efficient Training of Deep Neural Networks
 
 **会议**: CVPR2026  
 **arXiv**: [2510.03101](https://arxiv.org/abs/2510.03101)  
 **代码**: [https://github.com/Nokia-Bell-Labs/efficient_layer_selection](https://github.com/Nokia-Bell-Labs/efficient_layer_selection)  
 **领域**: 模型压缩  
-**关键词**: 层选择, Betti数, 拓扑数据分析, 无梯度微调, 边缘设备, 迁移学习
+**关键词**: 层选择, Betti数, 拓扑数据分析, 无梯度微调, 边缘设备, 迁移学习  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/](https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/)  
 
 ## 一句话总结
 提出 AdaBet，一种基于代数拓扑（第一 Betti 数 $b_1$）的无梯度层选择方法，仅通过前向传播计算每层激活空间的拓扑复杂度来决定哪些层需要微调，无需标签、梯度或反向传播，在 ResNet50/VGG16/MobileNetV2/ViT-B16 上以仅 10% 层微调达到优于全量训练的准确率，同时峰值内存降低约 40%。

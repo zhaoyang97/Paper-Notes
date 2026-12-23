@@ -13,6 +13,9 @@ tags:
   - "motif scaffolding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # La-Proteina: Atomistic Protein Generation via Partially Latent Flow Matching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://research.nvidia.com/labs/genair/la-proteina/](https://research.nvidia.com/labs/genair/la-proteina/)  
 **领域**: 计算生物学 / 蛋白质生成  
 **关键词**: 全原子蛋白质设计, 部分隐变量, 流匹配, 序列-结构联合生成, motif scaffolding  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/](https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/)  
 
 ## 一句话总结
 La-Proteina 用「α-碳坐标显式建模 + 其余原子细节与序列压进每残基固定维隐变量」的部分隐变量表示，把全原子蛋白质的混合离散-连续、变维难题转成纯连续定维问题，再用流匹配联合生成序列与全原子结构，在全原子可共设计性、多样性、结构合理性上达到 SOTA，并能扩展到 800 残基的长蛋白。

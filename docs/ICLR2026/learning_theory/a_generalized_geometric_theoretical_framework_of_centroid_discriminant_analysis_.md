@@ -15,13 +15,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalized Geometric Theoretical Framework of Centroid Discriminant Analysis for Linear Classification of Multi-dimensional Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bp9DOHb1mk](https://openreview.net/forum?id=bp9DOHb1mk)  
 **代码**: 待确认  
 **领域**: 学习理论 / 线性分类器 / 判别分析  
-**关键词**: 几何判别分析、质心判别基、线性分类、贝叶斯优化、可扩展性
+**关键词**: 几何判别分析、质心判别基、线性分类、贝叶斯优化、可扩展性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/](https://papernotes.org/ICLR2026/learning_theory/a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/)  
 
 ## 一句话总结
 本文提出几何判别分析（GDA）这一统一理论框架，把一类线性分类器都看成"两类质心连线 CDB0 + 不同约束下的几何修正"，证明 MDC、LDA 都是它的特例；并据此设计出新分类器 CDA——从 CDB0 出发、用贝叶斯优化在一系列 2D 平面上做"性能驱动的旋转"，把训练复杂度从 LDA/SVM 的立方级降到平方级，在 27 个真实数据集上同时取得了比 LDA/SVM/LR 更好的性能、可扩展性与稳定性。

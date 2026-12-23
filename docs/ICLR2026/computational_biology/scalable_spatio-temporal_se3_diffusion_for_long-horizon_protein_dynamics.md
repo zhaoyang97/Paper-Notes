@@ -13,13 +13,17 @@ tags:
   - "分子动力学加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.02128](https://arxiv.org/abs/2602.02128)  
 **代码**: [https://bytedance-seed.github.io/ConfRover/starmd](https://bytedance-seed.github.io/ConfRover/starmd)  
 **领域**: 计算生物  
-**关键词**: 蛋白质构象生成, SE(3)扩散模型, 时空注意力, 自回归轨迹生成, 分子动力学加速
+**关键词**: 蛋白质构象生成, SE(3)扩散模型, 时空注意力, 自回归轨迹生成, 分子动力学加速  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/](https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/)  
 
 ## 一句话总结
 提出 STAR-MD，一个 SE(3) 等变的因果扩散 Transformer，通过联合时空注意力和上下文噪声扰动实现微秒级蛋白质动力学轨迹生成，在 ATLAS 基准上所有指标达到 SOTA，且能稳定外推到训练中未见的微秒时间尺度。

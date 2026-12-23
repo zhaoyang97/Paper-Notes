@@ -13,13 +13,17 @@ tags:
   - "格式偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiasing Reward Models via Causally Motivated Inference-Time Intervention
 
 **会议**: ACL 2026  
 **arXiv**: [2604.27495](https://arxiv.org/abs/2604.27495)  
 **代码**: 论文未公开仓库链接（缓存中未给出）  
 **领域**: LLM 对齐 / RLHF / 因果干预 / 可解释性  
-**关键词**: reward model, 因果干预, 神经元编辑, 长度偏差, 格式偏差
+**关键词**: reward model, 因果干预, 神经元编辑, 长度偏差, 格式偏差  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/](https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/)  
 
 ## 一句话总结
 作者把 Bradley-Terry reward model 视作估计 total effect 的因果图，识别出与五类风格性偏差（长度 / 段落 / 词重叠 / 感叹号 / 粗体）激活高度相关的 bias-specific neurons（占总神经元 < 2%），在推理时把这些神经元激活替换为验证集中位数（估计 controlled direct effect），在 RewardBench / RM-Bench 上既不掉点又消除偏差，DPO 下游使用后让 8B 模型的对齐分数追平 70B SOTA reward model。

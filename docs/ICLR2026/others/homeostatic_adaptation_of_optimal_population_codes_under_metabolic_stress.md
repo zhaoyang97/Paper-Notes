@@ -13,6 +13,9 @@ tags:
   - "生物物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Homeostatic Adaptation of Optimal Population Codes under Metabolic Stress
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算神经科学 / 最优群体编码  
 **关键词**: 效率编码, 群体编码, Fisher 信息, 能量约束, 放电率稳态, 生物物理仿真  
+**网页版**: [https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/](https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/)  
 
 ## 一句话总结
 本文给经典的"最优群体编码"理论补上了两个被忽视的生物学约束——放电率稳态与直连 ATP 的能量预算，从而第一个在数学上正确预测出小鼠视皮层在代谢压力下"调谐曲线变平"的现象，并把前人互相矛盾的两类模型统一为自己的特例。

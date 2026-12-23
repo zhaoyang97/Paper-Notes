@@ -13,13 +13,17 @@ tags:
   - "自适应间隔"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-Guided Pseudo-Bias Learning for Robust Black-Box Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dwivedi_Rank-Guided_Pseudo-Bias_Learning_for_Robust_Black-Box_Adaptation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 黑盒适配 / 群体鲁棒性 / 公平性  
-**关键词**: 黑盒去偏, 最差群体准确率, 秩正则化, 伪偏置标签, 自适应间隔
+**关键词**: 黑盒去偏, 最差群体准确率, 秩正则化, 伪偏置标签, 自适应间隔  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/](https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/)  
 
 ## 一句话总结
 PLD-Debias 在完全冻结、参数不可见的预训练视觉编码器之上挂一个轻量 adapter，先用秩正则化把潜在的虚假相关方向"放大"出来、再聚类得到 90%+ 保真度的伪偏置标签，最后用对比对齐 + 聚类自适应间隔两路 loss 净化表示，在 CelebA / Waterbirds / CMNIST 上无需任何群体标注就把最差群体准确率刷到 SOTA。

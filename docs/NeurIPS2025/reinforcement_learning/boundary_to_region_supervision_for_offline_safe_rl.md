@@ -13,13 +13,17 @@ tags:
   - "安全区域监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boundary-to-Region Supervision for Offline Safe Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25727](https://arxiv.org/abs/2509.25727)  
 **代码**: [https://github.com/HuikangSu/B2R](https://github.com/HuikangSu/B2R)  
 **领域**: 强化学习  
-**关键词**: 离线安全强化学习, Decision Transformer, 代价约束, 非对称条件化, 安全区域监督
+**关键词**: 离线安全强化学习, Decision Transformer, 代价约束, 非对称条件化, 安全区域监督  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/](https://papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/)  
 
 ## 一句话总结
 提出 B2R（Boundary-to-Region）框架，通过代价信号重对齐(CTG Realignment)解决序列模型在离线安全RL中对回报和代价的对称条件化谬误，将稀疏的边界监督转化为密集的安全区域监督，在38个安全关键任务中35个满足安全约束。

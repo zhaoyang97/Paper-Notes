@@ -13,6 +13,9 @@ tags:
   - "汤普森采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/HZou9/PCBSchemaGen_v2](https://github.com/HZou9/PCBSchemaGen_v2)  
 **领域**: LLM 其他  
 **关键词**: PCB原理图生成, 代码合成, 过程奖励模型, 知识图谱, 汤普森采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/](https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/)  
 
 ## 一句话总结
 针对PCB原理图设计缺乏单元测试与单任务真实参考的验证瓶颈，PCBSchemaGen提出一种免训练的推理时优化框架，结合从器件手册自动构建的模式引导知识图谱、分层输出连续奖励的五层确定性验证器以及基于汤普森采样的多臂老虎机迭代修复，在真实商业芯片基准上将开源31B模型的Pass@1提升至81.3%，并实现向外源真实原理图零修改迁移。

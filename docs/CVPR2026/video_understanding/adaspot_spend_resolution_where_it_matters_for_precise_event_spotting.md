@@ -13,6 +13,9 @@ tags:
   - "无监督裁剪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSpot: Spend Resolution Where It Matters for Precise Event Spotting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/arturxe2/AdaSpot  
 **领域**: 视频理解 / 精确事件检测  
 **关键词**: 精确事件检测(PES)、空间冗余、自适应分辨率、显著图 RoI、无监督裁剪  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/](https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/)  
 
 ## 一句话总结
 AdaSpot 用低分辨率整帧抓全局语义、再借显著图无训练地圈出每帧最关键的一小块区域送进高分辨率分支补细节，从而在精确事件检测（PES）中只把算力花在"刀刃"上，在 Tennis、FineDiving 等最严格的 mAP@0 帧指标上拿到 SOTA（+3.98 / +2.26 mAP），而几乎不增加计算量。

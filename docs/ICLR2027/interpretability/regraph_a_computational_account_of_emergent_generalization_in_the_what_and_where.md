@@ -13,6 +13,9 @@ tags:
   - "关系基元分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=wYnpdJ6D4c](https://openreview.net/forum?id=wYnpdJ6D4c)  
 **代码**: [https://anonymous.4open.science/r/regraph-351D/README.md](https://anonymous.4open.science/r/regraph-351D/README.md)  
 **领域**: 可解释性  
-**关键词**: 双视觉通路, 网格状表征, 涌现泛化, 循环图网络, 关系基元分析
+**关键词**: 双视觉通路, 网格状表征, 涌现泛化, 循环图网络, 关系基元分析  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/](https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/)  
 
 ## 一句话总结
 本文提出受生物视觉双通路启发的循环图架构 ReGraph 与关系基元分析管线 RPA，在 Something-Something V2 动作识别任务上证明了网格状空间基与上下文不变性会沿扩展背侧通路协同涌现，且高层网格基可作为可复用的侧向连接路由模板直接支撑分布外泛化。

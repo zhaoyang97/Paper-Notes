@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Properties of Diffusion Models for Perceptual Tasks
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.08034](https://arxiv.org/abs/2411.08034)  
 **代码**: [https://scaling-diffusion-perception.github.io](https://scaling-diffusion-perception.github.io)  
 **领域**: 其他  
-**关键词**: 扩散模型缩放, 深度估计, 光流预测, 感知任务, 测试时计算
+**关键词**: 扩散模型缩放, 深度估计, 光流预测, 感知任务, 测试时计算  
+**网页版**: [https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/](https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/)  
 
 ## 一句话总结
 

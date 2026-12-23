@@ -17,6 +17,9 @@ tags:
   - "VGGT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fin3R: Fine-tuning Feed-forward 3D Reconstruction Models via Monocular Knowledge Distillation
 
 **会议**: NeurIPS 2025  
@@ -24,6 +27,7 @@ tags:
 **代码**: [visual-ai/fin3r](https://github.com/visual-ai/fin3r)  
 **领域**: 3D视觉  
 **关键词**: 3D重建, 前馈式重建, 知识蒸馏, LoRA微调, 单目深度估计, DUSt3R, MASt3R, CUT3R, VGGT  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/](https://papernotes.org/NeurIPS2025/model_compression/fin3r_fine-tuning_feed-forward_3d_reconstruction_models_via_monocular_knowledge_/)  
 
 ## 一句话总结
 

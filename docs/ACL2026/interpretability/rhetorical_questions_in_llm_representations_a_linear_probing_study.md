@@ -13,13 +13,17 @@ tags:
   - "修辞分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rhetorical Questions in LLM Representations: A Linear Probing Study
 
 **会议**: ACL 2026  
 **arXiv**: [2604.14128](https://arxiv.org/abs/2604.14128)  
 **代码**: [GitHub](https://github.com/ruyi101/rq-representation-probing)  
 **领域**: 可解释性  
-**关键词**: 反问句、线性探针、LLM表征、跨数据集迁移、修辞分析
+**关键词**: 反问句、线性探针、LLM表征、跨数据集迁移、修辞分析  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/](https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/)  
 
 ## 一句话总结
 通过线性探针分析 LLM 内部如何表征反问句，发现反问句在表征空间中是线性可分的且可跨数据集迁移，但不同数据集学到的探针方向并不一致——反问句由多个异构的线性方向编码，而非单一统一维度。

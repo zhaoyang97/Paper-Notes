@@ -13,6 +13,9 @@ tags:
   - "结构感知生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quartet of Diffusions: Structure-Aware Point Cloud Generation through Part and Symmetry Guidance
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 3D生成与编辑  
 **关键词**: 点云生成、部件组合、对称性约束、扩散模型、结构感知生成  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/](https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/)  
 
 ## 一句话总结
 这篇论文把点云生成拆成形状潜变量、对称群、语义部件和部件装配四个扩散过程，用显式部件与对称性先验生成更一致、更可控、且在 ShapeNetPart 上更接近真实分布的 3D 点云。

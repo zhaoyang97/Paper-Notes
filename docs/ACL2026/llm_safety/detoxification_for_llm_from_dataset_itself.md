@@ -13,13 +13,17 @@ tags:
   - "毒性缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detoxification for LLM from Dataset Itself
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19124](https://arxiv.org/abs/2604.19124)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: LLM/NLP  
-**关键词**: 数据级去毒, 对比解码, 语义保留, 预训练语料清洗, 毒性缓解
+**关键词**: 数据级去毒, 对比解码, 语义保留, 预训练语料清洗, 毒性缓解  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/](https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/)  
 
 ## 一句话总结
 

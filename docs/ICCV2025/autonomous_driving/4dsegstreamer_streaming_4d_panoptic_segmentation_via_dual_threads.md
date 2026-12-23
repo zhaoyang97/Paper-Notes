@@ -13,13 +13,17 @@ tags:
   - "点云序列"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DSegStreamer: Streaming 4D Panoptic Segmentation via Dual Threads
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.17664](https://arxiv.org/abs/2510.17664)  
 **代码**: [https://github.com/llada60/4DSegStreamer](https://github.com/llada60/4DSegStreamer)  
 **领域**: 自动驾驶  
-**关键词**: 4D全景分割, 流式感知, 双线程系统, 运动对齐, 点云序列
+**关键词**: 4D全景分割, 流式感知, 双线程系统, 运动对齐, 点云序列  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/](https://papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/)  
 
 ## 一句话总结
 

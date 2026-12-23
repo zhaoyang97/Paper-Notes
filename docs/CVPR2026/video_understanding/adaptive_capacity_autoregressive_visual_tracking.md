@@ -13,13 +13,17 @@ tags:
   - "并行推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Capacity Autoregressive Visual Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Adaptive_Capacity_Autoregressive_Visual_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/MIVXJTU/ARTrackAC  
 **领域**: 视频理解 / 视觉目标跟踪  
-**关键词**: 自回归跟踪, 自适应算力, 扩散轨迹预测, 难度感知调度, 并行推理
+**关键词**: 自回归跟踪, 自适应算力, 扩散轨迹预测, 难度感知调度, 并行推理  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/](https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/)  
 
 ## 一句话总结
 ARTrack-AC 把自回归跟踪从"固定算力逐帧预测"扩展成"系统级自回归"——用一个轻量扩散轨迹估计器预判未来一小段视频的稳定性，再让控制器在简单段切到低算力并行模式、在困难帧切到高算力顺序模式，从而在 LaSOT 上达到 66.7% AUC 的同时比前作快 2.9 倍。

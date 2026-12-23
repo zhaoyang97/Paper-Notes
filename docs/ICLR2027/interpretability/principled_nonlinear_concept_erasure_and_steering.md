@@ -13,13 +13,17 @@ tags:
   - "HSIC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Nonlinear Concept Erasure and Steering
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.32516](https://arxiv.org/abs/2610.32516)  
 **OpenReview**: [https://openreview.net/forum?id=rtwwv7iOPS](https://openreview.net/forum?id=rtwwv7iOPS)  
 **领域**: 可解释性  
-**关键词**: 概念擦除, 表示引导, 条件自编码器, 非线性防护, HSIC
+**关键词**: 概念擦除, 表示引导, 条件自编码器, 非线性防护, HSIC  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/](https://papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/)  
 
 ## 一句话总结
 提出一种结合条件重构与 RFF-HSIC 独立性约束的条件自编码器框架，在无需下游任务标签的条件下给出完备非线性防护与误差可控的信息保留理论保证，同时免费获得零额外训练的非线性表示引导与自回归去毒能力。

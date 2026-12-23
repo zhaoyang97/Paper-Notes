@@ -13,13 +13,17 @@ tags:
   - "控制补绘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COIN: Control-Inpainting Diffusion Prior for Human and Camera Motion Estimation
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.16426](https://arxiv.org/abs/2408.16426)  
 **代码**: [有](https://nvlabs.github.io/COIN/)  
 **领域**: 人体运动估计 / 扩散模型  
-**关键词**: 全局人体运动估计, 相机运动估计, Score Distillation Sampling, 运动扩散先验, 控制补绘
+**关键词**: 全局人体运动估计, 相机运动估计, Score Distillation Sampling, 运动扩散先验, 控制补绘  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)  
 
 ## 一句话总结
 

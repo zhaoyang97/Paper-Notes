@@ -13,6 +13,9 @@ tags:
   - "视觉 grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文称 RUDDER，缓存未给出完整 URL）  
 **领域**: 幻觉检测  
 **关键词**: LVLM幻觉, inference-time steering, residual stream, Beta Gate, 视觉 grounding  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/](https://papernotes.org/ICML2026/hallucination/adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/)  
 
 ## 一句话总结
 这篇论文提出 RUDDER，在 LVLM 的 prefill 阶段从残差更新中提取每样本视觉证据方向，并在解码时用 Beta Gate 自适应注入，从而以接近单次前向的开销降低物体幻觉。

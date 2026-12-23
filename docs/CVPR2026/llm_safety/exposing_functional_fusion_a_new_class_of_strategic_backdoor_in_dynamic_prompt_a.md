@@ -13,6 +13,9 @@ tags:
   - "ViT安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Functional Fusion: A New Class of Strategic Backdoor in Dynamic Prompt Architectures
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 后门攻击, 视觉提示微调, 动态提示生成, 参数高效微调, ViT安全  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/](https://papernotes.org/CVPR2026/llm_safety/exposing_functional_fusion_a_new_class_of_strategic_backdoor_in_dynamic_prompt_a/)  
 
 ## 一句话总结
 本文提出 VIPER——首个建立在动态视觉提示生成器（VPG）之上的 ViT 后门攻击框架，通过触发器与提示的联合优化诱导出一种新现象「Functional Fusion」（功能融合）：恶意逻辑与良性效用被压缩进同一个稀疏高幅值参数核，使得剪枝防御一旦移除攻击就必然摧毁良性精度，从而在保持近 100% ASR、最高 clean 精度和几乎可忽略推理开销（+0.06ms）的同时，形成防御者无法破解的「人质困境」。

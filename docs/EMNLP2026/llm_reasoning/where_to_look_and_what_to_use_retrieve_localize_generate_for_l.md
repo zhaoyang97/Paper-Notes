@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where to Look and What to Use: Retrieve–Localize–Generate for Long-Term Conversational Memory Question Answering
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1211/)  
 **代码**: [https://github.com/Nikol-coder/MemLoc](https://github.com/Nikol-coder/MemLoc)  
 **领域**: LLM 推理  
-**关键词**: 长期对话记忆, 多粒度检索, 证据定位, 自反思策略优化, RAG
+**关键词**: 长期对话记忆, 多粒度检索, 证据定位, 自反思策略优化, RAG  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/](https://papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/)  
 
 ## 一句话总结
 针对长期对话记忆中证据跨会话碎片化与检索会话内部噪声引起的“迷失中间”问题，MemLoc 提出了“检索-定位-生成”统一框架，通过多粒度熵路由与跨会话图传播召回粗候选，再经由自反思提示词策略优化（SHPO）训练的定位器提炼紧凑证据与轻量位置标签，实现高精度抗噪回答生成。

@@ -13,13 +13,17 @@ tags:
   - "特征稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Modal Image Fusion via Intervention-Stable Feature Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.23272](https://arxiv.org/abs/2603.23272)  
 **代码**: 即将公开  
 **领域**: 多模态VLM  
-**关键词**: 多模态图像融合, 因果推理, 干预学习, 红外可见光融合, 特征稳定性
+**关键词**: 多模态图像融合, 因果推理, 干预学习, 红外可见光融合, 特征稳定性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/)  
 
 ## 一句话总结
 

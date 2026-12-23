@@ -13,13 +13,17 @@ tags:
   - "用户画像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Personalized Deep Research: Benchmarks and Evaluations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=51LIRzF53v](https://openreview.net/forum?id=51LIRzF53v)  
 **代码**: https://github.com/OPPO-PersonalAI/PersonalizedDeepResearchBench (有)  
 **领域**: Agent / LLM 评测 / 深度研究  
-**关键词**: 深度研究智能体, 个性化评测, 基准构建, LLM-as-Judge, 用户画像
+**关键词**: 深度研究智能体, 个性化评测, 基准构建, LLM-as-Judge, 用户画像  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/](https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/)  
 
 ## 一句话总结
 作者提出 **PDR-Bench**——首个面向"个性化深度研究"的基准，用 50 个跨 10 领域的研究任务 × 25 个真实用户画像组合出 250 条个性化查询，并配套 **PQR 评估框架**（个性化对齐 P / 内容质量 Q / 事实可靠性 R），实测发现现有深度研究系统普遍"会写报告但不会因人而异"，且越多用户信息个性化越好、但隐式上下文远不如显式画像好用。

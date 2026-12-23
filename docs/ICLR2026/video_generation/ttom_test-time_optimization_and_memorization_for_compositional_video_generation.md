@@ -13,13 +13,17 @@ tags:
   - "注意力对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTOM: Test-Time Optimization and Memorization for Compositional Video Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.07940](https://arxiv.org/abs/2510.07940)  
 **代码**: [https://ttom-t2v.github.io/](https://ttom-t2v.github.io/)  
 **领域**: 视频生成 / 组合推理  
-**关键词**: 测试时优化, 组合视频生成, 参数记忆, 时空布局, 注意力对齐
+**关键词**: 测试时优化, 组合视频生成, 参数记忆, 时空布局, 注意力对齐  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/](https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/)  
 
 ## 一句话总结
 提出 TTOM 框架，在推理时通过优化新增参数将视频生成模型的注意力与 LLM 生成的时空布局对齐，并用参数记忆机制保存历史优化上下文支持复用，在 T2V-CompBench 上相对提升 34%（CogVideoX）和 14%（Wan2.1）。

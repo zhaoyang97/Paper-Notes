@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05477](https://arxiv.org/abs/2604.05477)  
 **代码**: 无  
 **领域**: 多模态VLM / LLM Agent  
-**关键词**: GUI自动化、动作验证、自我纠正、GRPO强化学习、鲁棒性
+**关键词**: GUI自动化、动作验证、自我纠正、GRPO强化学习、鲁棒性  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/](https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/)  
 
 ## 一句话总结
 本文提出VeriGUI框架，通过Thinking-Verification-Action-Expectation（TVAE）闭环推理机制和两阶段训练管线（Robust SFT + GRPO），让GUI Agent能够验证每步操作是否成功并在失败时自我纠正，在3B和7B规模上均显著优于基线。

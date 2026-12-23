@@ -13,6 +13,9 @@ tags:
   - "hash encoding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossSDF: 3D Reconstruction of Thin Structures From Cross-Sections
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [项目页面](https://iamsalvatore.io/cross_sdf)  
 **机构**: University of Edinburgh / University of British Columbia
 **领域**: 医学影像 / 3D 重建  
-**关键词**: SDF, cross-section reconstruction, thin structures, neural implicit fields, hash encoding, medical imaging
+**关键词**: SDF, cross-section reconstruction, thin structures, neural implicit fields, hash encoding, medical imaging  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/](https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/)  
 
 ## 一句话总结
 提出 CrossSDF，通过从 2D 截面符号距离场重建 3D SDF，结合混合编码（哈希网格 + 随机傅里叶特征）和对称差损失，首次实现对薄管状结构（如血管）的精确重建。

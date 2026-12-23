@@ -13,13 +13,17 @@ tags:
   - "train-then-fix"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Deployed Reinforcement Learning should be Continual
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04029](https://arxiv.org/abs/2606.04029)  
 **代码**: 无（position paper）  
 **领域**: 强化学习 / 持续学习 / 部署后适应  
-**关键词**: 持续强化学习, 可测量部署, 历史过程, 非平稳性, train-then-fix
+**关键词**: 持续强化学习, 可测量部署, 历史过程, 非平稳性, train-then-fix  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/](https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/)  
 
 ## 一句话总结
 本文是一篇立场论文：作者主张凡是部署后仍能拿到评价性奖励信号、且环境复杂度超出 agent 表征/计算能力的 RL 系统，本质都是一个持续强化学习（CRL）问题，应当抛弃"训练完就冻结"的范式，让 agent 在部署中持续更新策略。

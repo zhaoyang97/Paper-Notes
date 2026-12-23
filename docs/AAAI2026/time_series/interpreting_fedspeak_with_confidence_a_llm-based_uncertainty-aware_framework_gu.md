@@ -13,13 +13,17 @@ tags:
   - "financial sentiment analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting Fedspeak with Confidence: A LLM-Based Uncertainty-Aware Framework Guided by Monetary Policy Transmission Paths
 
 **会议**: AAAI2026 Oral  
 **arXiv**: [2508.08001](https://arxiv.org/abs/2508.08001)  
 **代码**: [yuuki20001/FOMC-sentiment-path](https://github.com/yuuki20001/FOMC-sentiment-path)  
 **领域**: 时间序列  
-**关键词**: Fedspeak, monetary policy stance, LLM, uncertainty quantification, financial sentiment analysis
+**关键词**: Fedspeak, monetary policy stance, LLM, uncertainty quantification, financial sentiment analysis  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/](https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/)  
 
 ## 一句话总结
 提出基于 LLM 的 uncertainty-aware 框架解读 Fedspeak（美联储语言）：通过货币政策传导路径的领域推理增强输入，引入 dynamic uncertainty decoding 模块量化预测置信度（Perceptual Uncertainty = Environmental Ambiguity × Cognitive Risk），在 FOMC 政策立场分析任务上达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "能力分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teach2Eval: An Interaction-Driven LLMs Evaluation Method via Teaching Effectiveness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HreYquZ5xs](https://openreview.net/forum?id=HreYquZ5xs)  
 **代码**: https://github.com/zhiqix/Teach2Eval  
 **领域**: LLM 评测  
-**关键词**: 模型评测, 教学有效性, 交互式评测, 数据污染鲁棒性, 能力分解
+**关键词**: 模型评测, 教学有效性, 交互式评测, 数据污染鲁棒性, 能力分解  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/](https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/)  
 
 ## 一句话总结
 Teach2Eval 把「评测一个 LLM」重新定义为「让它去教更弱的学生模型」——候选模型不直接答题，而是在不看选项和答案的前提下给学生反馈、纠错、多轮引导，用学生答对率的提升量作为分数；在 33 个模型、60 个数据集上与 Chatbot Arena / LiveBench 的 Spearman 相关性高达 0.94–0.975，且天然抗数据污染、能拆出四个正交的细粒度能力维度。

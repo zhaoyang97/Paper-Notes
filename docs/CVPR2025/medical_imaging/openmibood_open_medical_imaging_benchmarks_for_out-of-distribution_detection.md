@@ -13,13 +13,17 @@ tags:
   - "可信AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMIBOOD: Open Medical Imaging Benchmarks for Out-Of-Distribution Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16247](https://arxiv.org/abs/2503.16247)  
 **代码**: [https://github.com/remic-othr/OpenMIBOOD](https://github.com/remic-othr/OpenMIBOOD)  
 **领域**: 医学图像  
-**关键词**: 分布外检测, 医学影像, OOD基准, 后验方法, 可信AI
+**关键词**: 分布外检测, 医学影像, OOD基准, 后验方法, 可信AI  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/](https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/)  
 
 ## 一句话总结
 本文提出了 OpenMIBOOD，一个专为医学影像设计的 OOD 检测综合基准框架，包含来自组织病理、内窥镜和脑部 MRI 三个医学领域的 14 个数据集，评估了 24 种 post-hoc 方法，揭示了自然图像 OOD 基准的结论无法直接迁移到医学场景。

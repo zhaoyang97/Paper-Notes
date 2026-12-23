@@ -13,13 +13,17 @@ tags:
   - "无训练推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/selar_selective_latent_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/selar_selective_latent_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeLaR: Selective Latent Reasoning in Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08299](https://arxiv.org/abs/2604.08299)  
 **代码**: [GitHub](https://github.com/Parker-rfu/SeLaReasoning)  
 **领域**: 模型压缩  
-**关键词**: 潜在推理, 熵门控, 软嵌入, 对比正则化, 无训练推理增强
+**关键词**: 潜在推理, 熵门控, 软嵌入, 对比正则化, 无训练推理增强  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/selar_selective_latent_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/llm_reasoning/selar_selective_latent_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 

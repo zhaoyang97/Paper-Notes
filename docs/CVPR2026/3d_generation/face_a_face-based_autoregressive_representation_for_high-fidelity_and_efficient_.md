@@ -13,13 +13,17 @@ tags:
   - "序列压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACE: A Face-based Autoregressive Representation for High-Fidelity and Efficient Mesh Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FACE_A_Face-based_Autoregressive_Representation_for_High-Fidelity_and_Efficient_Mesh_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 网格生成, 自回归, 面级表示, VecSet, 序列压缩
+**关键词**: 网格生成, 自回归, 面级表示, VecSet, 序列压缩  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/](https://papernotes.org/CVPR2026/3d_generation/face_a_face-based_autoregressive_representation_for_high-fidelity_and_efficient_/)  
 
 ## 一句话总结
 FACE 把三角网格生成的"语义粒度"从顶点坐标抬到整个三角面，提出"一面一 token"策略，让自回归 Transformer 处理的序列长度直接缩短 9 倍、压缩比刷到 0.11（前 SOTA 的一半），同时配上 VecSet 编码器把重建质量也做到了 SOTA。

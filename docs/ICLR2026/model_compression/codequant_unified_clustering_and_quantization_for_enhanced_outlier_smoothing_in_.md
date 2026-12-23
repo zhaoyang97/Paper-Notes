@@ -13,13 +13,17 @@ tags:
   - "LUT 内核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeQuant: Unified Clustering and Quantization for Enhanced Outlier Smoothing in Low-Precision Mixture-of-Experts
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ATpchFiBQi](https://openreview.net/forum?id=ATpchFiBQi)  
 **代码**: https://github.com/SAI-Lab-NYU/CodeQuant  
 **领域**: 模型压缩 / 量化  
-**关键词**: MoE 量化、离群值平滑、权重聚类、可学习旋转、LUT 内核
+**关键词**: MoE 量化、离群值平滑、权重聚类、可学习旋转、LUT 内核  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/](https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/)  
 
 ## 一句话总结
 CodeQuant 把"可学习旋转把激活离群值挪到权重侧"和"用聚类质心吸收权重离群值"统一进一个针对 MoE 的后训练量化框架，再配一个 LUT 内核落地，在 A4W4 下把 Qwen3-30B-A3B 的平均精度比 QuaRot 提升 11.3%，并取得最高 4.15× 的推理加速。

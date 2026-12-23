@@ -13,13 +13,17 @@ tags:
   - "潜在质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing the Reliability of LLM-as-a-Judge via Item Response Theory
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00521](https://arxiv.org/abs/2602.00521)  
 **代码**: https://github.com/elu-lab/IRT-Judge  
 **领域**: LLM 评测 / LLM-as-a-Judge / 可靠性诊断  
-**关键词**: Item Response Theory, Graded Response Model, 评判一致性, 人类对齐, 潜在质量
+**关键词**: Item Response Theory, Graded Response Model, 评判一致性, 人类对齐, 潜在质量  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/](https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/)  
 
 ## 一句话总结
 本文把心理测量学里的 Item Response Theory (IRT) 中的 Graded Response Model (GRM) 搬到 LLM-as-a-Judge 上，把"评判分数"分解成评判者属性 $(\alpha, \beta)$ 与样本潜在质量 $\theta$，再用 4 个可解释指标分两阶段（内在一致性 + 人类对齐）系统诊断 7 个主流 LLM 在 11 类评判准则上"是不是一台稳定的测量仪器"。

@@ -13,13 +13,17 @@ tags:
   - "功率谱密度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSDNorm: Temporal Normalization for Deep Learning in Sleep Staging
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZMQotjBwW](https://openreview.net/forum?id=BZMQotjBwW)  
 **代码**: https://github.com/tgnassou/PSDNorm  
 **领域**: 计算神经科学 / 生理信号 / 领域泛化  
-**关键词**: 归一化层, 睡眠分期, EEG, 最优传输, 功率谱密度
+**关键词**: 归一化层, 睡眠分期, EEG, 最优传输, 功率谱密度  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/](https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/)  
 
 ## 一句话总结
 本文提出 PSDNorm——一种可直接替换 BatchNorm/InstanceNorm 的归一化层，它在网络内部用 Monge 映射把每个特征图的功率谱密度（PSD）对齐到一个滑动 Riemann 重心 PSD，从而在 10 个数据集、上万被试的睡眠分期任务上取得 SOTA，并且只需 1/4 的标注数据就能达到最强基线的精度。

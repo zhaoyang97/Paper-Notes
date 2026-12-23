@@ -13,13 +13,17 @@ tags:
   - "Text-to-SQL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODUTQA-MDC: A Task for Open-Domain Underspecified Tabular QA with Multi-turn Dialogue-based Clarification
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10159](https://arxiv.org/abs/2604.10159)  
 **代码**: [GitHub](https://github.com/jensenw1/ODUTQA-MDC)  
 **领域**: LLM Agent  
-**关键词**: 表格问答, 模糊查询澄清, 多轮对话, 多智能体框架, Text-to-SQL
+**关键词**: 表格问答, 模糊查询澄清, 多轮对话, 多智能体框架, Text-to-SQL  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/](https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/)  
 
 ## 一句话总结
 本文提出 ODUTQA-MDC 任务和基准，首次系统研究开放域场景下用户查询模糊性的检测与多轮对话澄清问题，构建了包含 25,105 个 QA 对的大规模数据集，并设计了 MAIC-TQA 多智能体框架来完成"检测-澄清-推理"的端到端表格问答。

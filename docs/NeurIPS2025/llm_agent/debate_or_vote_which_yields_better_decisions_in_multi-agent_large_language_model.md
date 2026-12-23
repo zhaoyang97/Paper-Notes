@@ -13,13 +13,17 @@ tags:
   - "LLM集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2508.17536](https://arxiv.org/abs/2508.17536)  
 **代码**: [https://github.com/deeplearning-wisc/debate-or-vote](https://github.com/deeplearning-wisc/debate-or-vote)  
 **领域**: LLM Agent  
-**关键词**: 多智能体辩论, 多数投票, Martingale, 贝叶斯信念更新, LLM集成
+**关键词**: 多智能体辩论, 多数投票, Martingale, 贝叶斯信念更新, LLM集成  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/](https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/)  
 
 ## 一句话总结
 通过理论和实验证明，多智能体辩论（MAD）的性能提升主要来自多数投票（ensembling）而非辩论本身——辩论过程构成 martingale（期望不变），即辩论不系统性地提升正确率，并基于此理论提出通过偏向正确信号来改进 MAD。

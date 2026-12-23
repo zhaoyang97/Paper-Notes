@@ -13,13 +13,17 @@ tags:
   - "SDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Implicit Function Generation via Equivariance
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.01601](https://arxiv.org/abs/2501.01601)  
 **代码**: 无  
 **领域**: 自监督学习  
-**关键词**: few-shot, implicit function, equivariance, NeRF, SDF
+**关键词**: few-shot, implicit function, equivariance, NeRF, SDF  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/](https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/)  
 
 ## 一句话总结
 通过等变性约束从少量样本生成隐式函数（NeRF/SDF），利用对称性先验减少对数据的需求

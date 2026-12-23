@@ -13,13 +13,17 @@ tags:
   - "局部判别线索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Effective Sign Features without Text for Gloss-free Sign Language Translation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gan_Learning_Effective_Sign_Features_without_Text_for_Gloss-free_Sign_Language_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解 / 手语翻译 / 自监督学习  
-**关键词**: 无文本预训练, 手语翻译, 自蒸馏, DINO, 局部判别线索
+**关键词**: 无文本预训练, 手语翻译, 自蒸馏, DINO, 局部判别线索  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/](https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/)  
 
 ## 一句话总结
 本文提出 SignDINO——一种把 DINO 自蒸馏改造成"手语感知"的预训练策略：让教师只看全局帧、学生只看保留手部/面部的局部掩码视图，逼着模型仅凭全局帧就能推断出手语的判别性局部线索，从而在**完全不用 gloss、也不用文本标注**的情况下预训练手语 tokenizer，在四个公开 GFSLT 数据集上达到甚至超过依赖文本预训练的 SOTA。

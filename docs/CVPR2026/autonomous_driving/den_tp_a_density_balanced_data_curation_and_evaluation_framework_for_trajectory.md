@@ -13,13 +13,17 @@ tags:
   - "长尾分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Den-TP: A Density-Balanced Data Curation and Evaluation Framework for Trajectory Prediction
 
 **会议**: CVPR 2026  
 **arXiv**: [2409.17385](https://arxiv.org/abs/2409.17385)  
 **代码**: 无  
 **领域**: 自动驾驶 / 轨迹预测  
-**关键词**: 轨迹预测, 数据中心, 密度平衡, 子模优化, 长尾分布
+**关键词**: 轨迹预测, 数据中心, 密度平衡, 子模优化, 长尾分布  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/](https://papernotes.org/CVPR2026/autonomous_driving/den_tp_a_density_balanced_data_curation_and_evaluation_framework_for_trajectory/)  
 
 ## 一句话总结
 

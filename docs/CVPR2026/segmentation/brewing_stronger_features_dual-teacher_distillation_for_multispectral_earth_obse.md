@@ -13,6 +13,9 @@ tags:
   - "双教师训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://wolfilip.github.io/DEO/)  
 **领域**: 图像分割  
 **关键词**: 遥感基础模型, 多光谱, 知识蒸馏, 对比学习, 双教师训练  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/](https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/)  
 
 ## 一句话总结
 

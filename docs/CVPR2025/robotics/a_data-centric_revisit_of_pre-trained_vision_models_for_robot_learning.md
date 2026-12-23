@@ -13,13 +13,17 @@ tags:
   - "数据类型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Data-Centric Revisit of Pre-Trained Vision Models for Robot Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06960](https://arxiv.org/abs/2503.06960)  
 **代码**: [https://github.com/CVMI-Lab/SlotMIM](https://github.com/CVMI-Lab/SlotMIM)  
 **领域**: 机器人学 / 视觉预训练  
-**关键词**: 预训练视觉模型, 机器人学习, 物体中心表示, 自监督学习, 数据类型
+**关键词**: 预训练视觉模型, 机器人学习, 物体中心表示, 自监督学习, 数据类型  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/](https://papernotes.org/CVPR2025/robotics/a_data-centric_revisit_of_pre-trained_vision_models_for_robot_learning/)  
 
 ## 一句话总结
 

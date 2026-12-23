@@ -14,6 +14,9 @@ tags:
   - "ERA5"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Extreme Wind Prediction with Frequency-Informed Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列 / 气象预测 / 物理信息机器学习  
 **关键词**: 极端风速预测, 频域分析, 梯度惩罚损失, Navier-Stokes 物理嵌入, 频率分离重加权, ERA5  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/](https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/)  
 
 ## 一句话总结
 本文从频域角度证明了"MSE 训练 + 模式偏移 → 高频振幅收缩"是数据驱动模型系统性低估极端风速的根因，并据此提出**梯度惩罚损失 + NS 物理嵌入结构 + 频率分离重加权**三件套，在不牺牲整体精度的前提下显著提升极端风速预测准确率。

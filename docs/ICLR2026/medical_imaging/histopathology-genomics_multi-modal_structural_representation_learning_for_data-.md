@@ -13,6 +13,9 @@ tags:
   - "数据高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Histopathology-Genomics Multi-modal Structural Representation Learning for Data-Efficient Precision Oncology
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/WkEEn/MSRL](https://github.com/WkEEn/MSRL)  
 **领域**: 医学图像 / 计算病理 / 多模态表征学习  
 **关键词**: 病理-基因组多模态、缺失模态、图结构学习(GSL)、生存预测、数据高效推理  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/](https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/)  
 
 ## 一句话总结
 MSRL 用图结构学习预训练一张「病理-基因组」跨病例关联图，并在微调阶段借助一个存了真实基因组特征的 buffer，让推理时只有病理切片(WSI)的病例也能"借"到诊断相关病例的真实基因信息，从而在基因组缺失场景下逼近完整多模态融合的精度。

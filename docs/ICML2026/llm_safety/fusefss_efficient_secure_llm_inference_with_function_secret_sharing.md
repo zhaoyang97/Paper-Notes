@@ -13,13 +13,17 @@ tags:
   - "两方计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing
 
 **会议**: ICML2026  
 **arXiv**: [2606.09551](https://arxiv.org/abs/2606.09551)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 安全推理, 函数秘密共享, 定点非线性算子, 编译器, 两方计算
+**关键词**: 安全推理, 函数秘密共享, 定点非线性算子, 编译器, 两方计算  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/](https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/)  
 
 ## 一句话总结
 FuseFSS 把"每个定点非线性算子都手写一套专用安全协议"换成一个统一编译器：给每个标量算子写一份紧凑规格（区间划分 + 低次多项式 + 谓词位），编译器自动生成"一次打包比较 + 一次区间查表"两次 FSS 调用，在 BERT/GPT 上相对当前最强 FSS 基线 Sigma 端到端提速 1.24×–1.50×、在线通信降 9%–16%，且密钥更小更快。

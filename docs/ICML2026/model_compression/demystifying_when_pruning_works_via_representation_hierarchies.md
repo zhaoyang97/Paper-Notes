@@ -13,13 +13,17 @@ tags:
   - "KL 散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying When Pruning Works via Representation Hierarchies
 
 **会议**: ICML 2026  
 **arXiv**: [2603.24652](https://arxiv.org/abs/2603.24652)  
 **代码**: 论文中提及"available in the project repository"但未给出公开链接  
 **领域**: LLM 模型压缩 / 网络剪枝 / 表征分析  
-**关键词**: 网络剪枝, 生成任务退化, softmax 放大, 表征层次, KL 散度
+**关键词**: 网络剪枝, 生成任务退化, softmax 放大, 表征层次, KL 散度  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/](https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/)  
 
 ## 一句话总结
 论文从"嵌入 → logit → 概率"三段表征层次出发，用 Taylor 局部展开理论证明：剪枝对嵌入空间和 logit 空间的扰动天生很小，但 softmax 这一非线性步骤会按 $\mathrm{Var}_r(\Delta z)/(2T^2)$ 把扰动放大到概率空间，再经过自回归解码的步间累积，最终导致生成任务崩溃；而非生成任务因为只依赖候选 token 子空间，对剪枝天然鲁棒——这统一解释了为什么剪枝在 MMLU、retrieval 上几乎无损但在 GSM8K、HumanEval 上骤降到 0。

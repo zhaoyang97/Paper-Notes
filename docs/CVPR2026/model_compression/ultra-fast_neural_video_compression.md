@@ -13,13 +13,17 @@ tags:
   - "率失真复杂度权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra-Fast Neural Video Compression
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.04410](https://arxiv.org/abs/2606.04410)  
 **代码**: https://github.com/microsoft/DCVC (有)  
 **领域**: 模型压缩 / 神经视频编码  
-**关键词**: 神经视频编解码、chunk 编码、帧专属解码器、熵编码加速、率失真复杂度权衡
+**关键词**: 神经视频编解码、chunk 编码、帧专属解码器、熵编码加速、率失真复杂度权衡  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/](https://papernotes.org/CVPR2026/model_compression/ultra-fast_neural_video_compression/)  
 
 ## 一句话总结
 本文提出 DCVC-UF，用"把一整段（chunk）多帧编码进单个紧凑 latent、再并行解码回所有帧"的 chunk 编码范式，彻底甩掉逐帧运动估计，配合帧专属解码器和单步熵解码，在 1080p、4090 GPU 上做到 371 编码 / 274 解码 FPS 的同时还把码率比 VTM(LD) 省了 42.2%，刷新神经视频编码的率-失真-复杂度 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "benchmark效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: AI Evaluation Should Learn from How We Test Humans
 
 **会议**: ICML 2025  
 **arXiv**: [2306.10512](https://arxiv.org/abs/2306.10512)  
 **代码**: 无  
 **领域**: AI评估 / 心理测量学  
-**关键词**: 自适应测试, IRT, 心理测量学, AI评估, benchmark效率
+**关键词**: 自适应测试, IRT, 心理测量学, AI评估, benchmark效率  
+**网页版**: [https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/](https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/)  
 
 ## 一句话总结
 提出将人类心理测量学中的自适应测试范式系统性引入AI评估，通过估计题目特征（难度/区分度/猜测因子）实现高效、可靠的模型能力评估，仅需3%的题目即可准确重建完整benchmark分数。

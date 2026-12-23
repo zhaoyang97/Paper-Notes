@@ -13,13 +13,17 @@ tags:
   - "遮挡补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoRF: Exploring Orthogonality in Object-Centric Representations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GjQ5JXpRQF](https://openreview.net/forum?id=GjQ5JXpRQF)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习 / 物体中心学习 / 无监督物体发现  
-**关键词**: 物体中心学习, 同步绑定, 旋转特征, 正交约束, 遮挡补全
+**关键词**: 物体中心学习, 同步绑定, 旋转特征, 正交约束, 遮挡补全  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/](https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/)  
 
 ## 一句话总结
 在 Rotating Features（旋转特征）这类"用相位同步来绑定物体"的无监督物体发现框架上，OrthoRF 通过一个 softmax 竞争绑定 + 一个内积正交损失，强制让不同物体在 n 维方向空间里彼此正交、各占一个维度，从而免去事后 k-means 聚类、在重叠/噪声/分布外场景下匹配或超过现有方法，并且额外能在中间表示里把被遮挡的物体部件补全出来。

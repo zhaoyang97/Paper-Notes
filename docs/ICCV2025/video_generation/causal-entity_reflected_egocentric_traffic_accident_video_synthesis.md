@@ -13,13 +13,17 @@ tags:
   - "自动驾驶安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-Entity Reflected Egocentric Traffic Accident Video Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.23263](https://arxiv.org/abs/2506.23263)  
 **代码**: [项目主页](http://lotvsmmau.net/Causal-VidSyn)  
 **领域**: 视频生成  
-**关键词**: 交通事故视频合成, 因果实体, 驾驶员注视, 扩散模型, 自动驾驶安全
+**关键词**: 交通事故视频合成, 因果实体, 驾驶员注视, 扩散模型, 自动驾驶安全  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/](https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/)  
 
 ## 一句话总结
 本文提出Causal-VidSyn扩散模型，通过事故原因问答（ArA）模块和驾驶员注视条件的视觉token选择机制实现因果实体定位，并构建了包含154万帧注视数据的Drive-Gaze数据集，在事故视频编辑、正常到事故视频扩散、文本到视频生成三个任务中超越SOTA。

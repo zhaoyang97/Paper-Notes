@@ -13,6 +13,9 @@ tags:
   - "编程抽象"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharing State Between Prompts and Programs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/psg-mit/nightjarpy](https://github.com/psg-mit/nightjarpy)  
 **领域**: 编程语言 / LLM编程  
 **关键词**: 共享程序状态, 自然语言编程, prompt-program互操作, Nightjar, 编程抽象  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/](https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/)  
 
 ## 一句话总结
 提出共享程序状态（shared program state）抽象，让 prompt 直接读写程序变量、操作堆对象和控制程序流程，实现为 Nightjar 系统（Python + prompt 混合编程），在保持或提升准确率（+4-19%）的同时减少 39.6% 代码量。

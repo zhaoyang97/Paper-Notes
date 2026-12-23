@@ -13,13 +13,17 @@ tags:
   - "结构注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Desired Graph for Relational Deep Learning?
 
 **会议**: ICML 2026  
 **arXiv**: [2606.08491](https://arxiv.org/abs/2606.08491)  
 **代码**: https://github.com/cy623/Structural_Optimizer_RDL.git  
 **领域**: 图学习 / GNN / 关系型深度学习  
-**关键词**: 关系型深度学习, 异构图, 图结构学习, 信息瓶颈, 结构注入
+**关键词**: 关系型深度学习, 异构图, 图结构学习, 信息瓶颈, 结构注入  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/](https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/)  
 
 ## 一句话总结
 这篇论文指出"把数据库 schema 机械转成图"并不是 GNN 想要的图，它系统性地存在**信息过载**和**语义碎片化**两大病灶；作者提出一个端到端的"结构优化器"，用可学习门控做**信息过滤**、用模板化的**结构注入**补回任务相关连边，在 RELBench 的 26 个任务上既提精度又常常降低推理开销。

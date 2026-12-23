@@ -15,6 +15,9 @@ tags:
   - "过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition-Grounded Data Synthesis for Visual Reasoning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://cogsynthesis.github.io](https://cogsynthesis.github.io)  
 **领域**: 多模态视觉推理 / 数据合成  
 **关键词**: MLLM, 视觉推理, 数据合成, 组合性, 图表问答, GRPO, 过程奖励  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/)  
 
 ## 一句话总结
 COGS 把少量种子问题拆解成"感知 + 推理"的原子因子，再把这些因子和新图像重新组合成大规模带子问题/中间答案的合成 QA，用因子级过程奖励做强化学习，让 MLLM 在图表、网页等"图像多但标注少"的人工图像域上获得可迁移的复杂推理能力。

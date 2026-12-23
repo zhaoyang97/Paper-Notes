@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l05DseqvuD](https://openreview.net/forum?id=l05DseqvuD)  
 **代码**: https://github.com/bingreeky/AgenTracer  
 **领域**: LLM Agent / 多智能体系统 / 失败归因  
-**关键词**: 失败归因, 多智能体系统, 反事实回放, 故障注入, 强化学习
+**关键词**: 失败归因, 多智能体系统, 反事实回放, 故障注入, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/](https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/)  
 
 ## 一句话总结
 AgenTracer 用"反事实回放 + 程序化故障注入"自动标注多智能体失败轨迹、造出 TracerTraj-2.5K 数据集，再用多粒度强化学习训出一个 8B 的轻量"失败追踪器"，在 Who&When 基准上把决定性错误定位到具体智能体和步骤，agent 级准确率反超 Gemini-2.5-Pro、Claude-4-Sonnet 等巨型模型最多 18.18%，并能给 MetaGPT、MaAS 等现成系统反馈、带来 4.8~14.2% 的性能提升。

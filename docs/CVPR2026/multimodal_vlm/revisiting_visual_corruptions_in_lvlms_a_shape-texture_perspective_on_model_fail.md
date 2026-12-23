@@ -13,13 +13,17 @@ tags:
   - "失效模式分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Visual Corruptions in LVLMs: A Shape-Texture Perspective on Model Failures
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/EdyQiu/ST-CD  
 **领域**: 多模态VLM  
-**关键词**: 视觉损坏鲁棒性, 形状-纹理, 对比解码, 训练无关推理, 失效模式分析
+**关键词**: 视觉损坏鲁棒性, 形状-纹理, 对比解码, 训练无关推理, 失效模式分析  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/)  
 
 ## 一句话总结
 本文从"损坏类型异质性"出发，发现图像损坏会沿**形状**和**纹理**两个互补维度破坏 LVLM 感知并诱发两种相反的误判模式，据此提出训练无关的双路对比解码 ST-CD——用边缘图和拼图图作探针放大各自的偏差、再按熵自适应融合校正信号，在多个 LVLM 和鲁棒性基准上一致提升了对异质损坏的鲁棒性。

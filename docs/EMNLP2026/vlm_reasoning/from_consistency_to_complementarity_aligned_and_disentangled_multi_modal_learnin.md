@@ -13,13 +13,17 @@ tags:
   - "关键 Token 突出"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Consistency to Complementarity: Aligned and Disentangled Multi-Modal Learning for Time Series Understanding and Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.713/)  
 **代码**: [https://github.com/usail-hkust/MADI](https://github.com/usail-hkust/MADI)  
 **领域**: VLM Reasoning  
-**关键词**: 时间序列理解与推理, 多模态大模型, Patch 级跨模态对齐, 离散解耦交互, 关键 Token 突出
+**关键词**: 时间序列理解与推理, 多模态大模型, Patch 级跨模态对齐, 离散解耦交互, 关键 Token 突出  
+**网页版**: [https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/](https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/)  
 
 ## 一句话总结
 针对时间序列多模态理解与推理中数值与视觉表征细粒度未对齐及共享与特有语义纠缠的瓶颈，本文提出 MADI 框架，通过 Patch 级对比对齐建立物理锚定、利用分层残差向量量化在离散隐空间解耦共性与互补特异语义，并结合查询引导的关键 Token 突出，显著提升了多模态时序感知与复杂归纳因果推理能力。

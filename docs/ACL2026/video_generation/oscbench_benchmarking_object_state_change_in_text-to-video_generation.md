@@ -13,13 +13,17 @@ tags:
   - "多模态评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSCBench: Benchmarking Object State Change in Text-to-Video Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2603.11698](https://arxiv.org/abs/2603.11698)  
 **代码**: [项目页面](https://hanxjing.github.io/OSCBench)  
 **领域**: 视频生成  
-**关键词**: 文生视频, 物体状态变化, 评估基准, 烹饪场景, 多模态评估
+**关键词**: 文生视频, 物体状态变化, 评估基准, 烹饪场景, 多模态评估  
+**网页版**: [https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/](https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/)  
 
 ## 一句话总结
 提出 OSCBench——首个专门评估文生视频模型中物体状态变化（OSC）能力的基准，基于烹饪场景构建 1,120 条提示覆盖常规/新颖/组合三类场景，揭示即使最强 T2V 模型在 OSC 准确率上也仅达 0.786。

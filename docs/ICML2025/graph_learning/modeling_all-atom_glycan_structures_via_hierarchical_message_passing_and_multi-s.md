@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlycanAA: Modeling All-Atom Glycan Structures via Hierarchical Message Passing and Multi-Scale Pre-training
 
 **会议**: ICML 2025  
 **arXiv**: [2506.01376](https://arxiv.org/abs/2506.01376)  
 **代码**: [https://github.com/kasawa1234/GlycanAA](https://github.com/kasawa1234/GlycanAA)  
 **领域**: 图学习  
-**关键词**: 糖链建模, 全原子图, 层次消息传递, 多尺度预训练, GNN
+**关键词**: 糖链建模, 全原子图, 层次消息传递, 多尺度预训练, GNN  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/](https://papernotes.org/ICML2025/graph_learning/modeling_all-atom_glycan_structures_via_hierarchical_message_passing_and_multi-s/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPEAR-1: Scaling Beyond Robot Demonstrations via 3D Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nikolov_SPEAR-1_Scaling_Beyond_Robot_Demonstrations_via_3D_Understanding_CVPR_2026_paper.html)  
 **代码**: spear.insait.ai（开放权重 + 3D 标注数据）  
 **领域**: 机器人 / 具身智能（3D-aware VLA）  
-**关键词**: 机器人基础模型, VLA, 3D 感知, 单目深度, 流匹配
+**关键词**: 机器人基础模型, VLA, 3D 感知, 单目深度, 流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/](https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/)  
 
 ## 一句话总结
 SPEAR-1 主张机器人基础模型泛化差的根因在于底座 VLM 只懂 2D，于是先用「易采集的非机器人 2D 图像 + 自动生成的 3D 标注」把 VLM 训练成会预测 3D 坐标的 SPEAR-VLM，再在它之上接动作专家训练 VLA，最终在未见过的 Franka(DROID) 环境零样本性能追平 π0.5、超过 π0-FAST，而所用机器人演示数据少 20×。

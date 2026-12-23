@@ -13,13 +13,17 @@ tags:
   - "Schema剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCTS-SQL: Light-Weight LLMs can Master the Text-to-SQL through Monte Carlo Tree Search
 
 **会议**: AAAI 2026  
 **arXiv**: [2501.16607](https://arxiv.org/abs/2501.16607)  
 **代码**: 有  
 **领域**: LLM评测  
-**关键词**: Text-to-SQL, 蒙特卡洛树搜索, 轻量模型, 前缀缓存, Schema剪枝
+**关键词**: Text-to-SQL, 蒙特卡洛树搜索, 轻量模型, 前缀缓存, Schema剪枝  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/](https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/)  
 
 ## 一句话总结
 提出MCTS-SQL，让轻量LLM（如Qwen-1.5B）通过蒙特卡洛树搜索实现强大的Text-to-SQL能力——三组件架构（Selector做Schema剪枝 + Direct Generator生成初始SQL + MCTS-Refiner迭代精化），配合前缀缓存机制减少53%推理时间，Qwen-1.5B在BIRD上达40.69%执行准确率（超ChatGPT-3.5）。

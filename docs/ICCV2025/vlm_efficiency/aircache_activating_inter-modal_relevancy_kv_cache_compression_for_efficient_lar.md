@@ -13,12 +13,16 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AirCache: Activating Inter-Modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference
 
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: KV Cache压缩, 大视觉语言模型, 跨模态注意力, 层级预算分配, 推理加速
+**关键词**: KV Cache压缩, 大视觉语言模型, 跨模态注意力, 层级预算分配, 推理加速  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/](https://papernotes.org/ICCV2025/vlm_efficiency/aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/)  
 
 ## 一句话总结
 

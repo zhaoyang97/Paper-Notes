@@ -13,13 +13,17 @@ tags:
   - "采样效用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Overhead Introspection for Adaptive Test-Time Compute
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GqZYGOYuF2](https://openreview.net/forum?id=GqZYGOYuF2)  
 **代码**: 待确认  
 **领域**: LLM推理 / 测试时计算  
-**关键词**: 内省预测、奖励-成本联合分布、自适应测试时计算、Best-of-N、采样效用
+**关键词**: 内省预测、奖励-成本联合分布、自适应测试时计算、Best-of-N、采样效用  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/](https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/)  
 
 ## 一句话总结
 ZIP-RC 让大模型在每一步解码时**复用输出头里没用上的预留 logits**，零额外开销地预测「最终奖励 × 剩余长度」的联合分布，再用这个分布在线优化一个权衡质量/算力/延迟的「采样效用」，自适应地决定该多采样、该剪枝还是该停手——在混合难度数学基准上以同等甚至更低成本把准确率最多提升 12%。

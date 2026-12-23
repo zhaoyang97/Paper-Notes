@@ -13,13 +13,17 @@ tags:
   - "闭式解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACE-Merging: Data-Free Model Merging with Adaptive Covariance Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02945](https://arxiv.org/abs/2603.02945)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 模型合并, 数据无关, 协方差估计, 谱精炼, 闭式解
+**关键词**: 模型合并, 数据无关, 协方差估计, 谱精炼, 闭式解  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/](https://papernotes.org/CVPR2026/optimization/ace-merging_data-free_model_merging_with_adaptive_covariance_estimation/)  
 
 ## 一句话总结
 本文从理论上证明了微调参数差蕴含输入协方差信息，据此提出 ACE-Merging，通过自适应协方差估计、集体结构先验和谱精炼三步实现无数据闭式模型合并，在 GPT-2 上比之前方法平均提升 4%，在 RoBERTa-Base 上提升 5%。

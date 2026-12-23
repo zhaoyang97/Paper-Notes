@@ -13,13 +13,17 @@ tags:
   - "Pareto optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Majority Voting: Towards Fine-grained and More Reliable Reward Signal for Test-Time Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2512.15146](https://arxiv.org/abs/2512.15146)  
 **代码**: <https://github.com/szu-tera/SCOPE>  
 **领域**: 强化学习 / LLM 推理 / 测试时训练 / 奖励模型  
-**关键词**: TTRL、majority voting、step-wise confidence、subgroup partition、Pareto optimization
+**关键词**: TTRL、majority voting、step-wise confidence、subgroup partition、Pareto optimization  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/](https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/)  
 
 ## 一句话总结
 针对 TTRL 用 majority voting 做伪标签带来的「确认偏差 + 稀疏奖励」两大痛点，SCOPE 提出步级置信度加权投票（不再唯频次是从）+ Pareto-optimal subgroup 动态划分（每子组独立 bootstrap 出局部共识），在 Qwen3-8B 上把 AIME 2024 从 47.13 → 52.70、AIME 2025 从 27.40 → 31.00。

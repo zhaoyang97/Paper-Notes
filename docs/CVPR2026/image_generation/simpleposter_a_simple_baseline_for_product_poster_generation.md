@@ -13,13 +13,17 @@ tags:
   - "字符级位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimplePoster: A Simple Baseline for Product Poster Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.08784](https://arxiv.org/abs/2605.08784)  
 **代码**: https://github.com/Alibaba-YuFeng/SIMPLEPOSTER (有)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 商品海报生成, inpainting, 全参数微调, 主体保真, 字符级位置编码
+**关键词**: 商品海报生成, inpainting, 全参数微调, 主体保真, 字符级位置编码  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/](https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/)  
 
 ## 一句话总结
 针对电商商品海报生成的两大刚需——主体不能变形、多行文字要落到指定位置，SimplePoster 把现有方法堆叠的 ControlNet / OCR 编码器全部砍掉，只靠「对 FLUX-Fill 做全参数微调」消除主体外延、靠「零成本的字符级位置编码」实现版面可控文字，主体保持率从 PosterMaker 的 85.3% 提到 98.7%，文字准确率也全面领先。

@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critic-V: VLM Critics Help Catch VLM Errors in Multimodal Reasoning
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18203](https://arxiv.org/abs/2411.18203)  
 **代码**: [GitHub](https://github.com/kyrieLei/Critic-V)  
 **领域**: 多模态VLM  
-**关键词**: VLM推理纠错, Actor-Critic, DPO偏好优化, 自然语言反馈, 多模态推理
+**关键词**: VLM推理纠错, Actor-Critic, DPO偏好优化, 自然语言反馈, 多模态推理  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/](https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/)  
 
 ## 一句话总结
 本文提出Critic-V框架，将VLM推理过程解耦为Reasoner（推理器）和Critic（评价器），通过DPO训练的Critic模型提供自然语言反馈迭代优化推理路径，在8个基准上的5个超越GPT-4V，数学推理任务提升尤为显著（MathVista +11.8%）。

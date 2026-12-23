@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.18075](https://arxiv.org/abs/2604.18075)  
 **代码**: https://github.com/YonseiML/dpw (有)  
 **领域**: 多模态VLM / 持续学习 / 参数高效微调  
-**关键词**: 持续学习, prefix-tuning, token 级加权, 适配器, CLIP
+**关键词**: 持续学习, prefix-tuning, token 级加权, 适配器, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/)  
 
 ## 一句话总结
 针对 VLM 持续学习中现有 PEFT 方法只在「样本级」给 prefix/adapter 加权、对一个样本内所有 token 一视同仁的问题，DPW 用一个 gating 模块（RePA + CondAct）为每个 token 算出细粒度 prefix 权重、并让 adapter 只在 prefix 权重不够用时以「残差」方式补足，在 MTIL / ODCL-CIL 两个 domain-class 增量基准上取得 SOTA。

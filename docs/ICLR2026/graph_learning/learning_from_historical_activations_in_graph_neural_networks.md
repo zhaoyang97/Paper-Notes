@@ -14,6 +14,9 @@ tags:
   - "自反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Historical Activations in Graph Neural Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/YanivDorGalron/HISTOGRAPH](https://github.com/YanivDorGalron/HISTOGRAPH)  
 **领域**: 图学习 / 图池化 (Graph Pooling)  
 **关键词**: GNN, 图池化, 历史激活, 层间注意力, 过平滑, 自反思  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/)  
 
 ## 一句话总结
 提出 HISTOGRAPH——一个两阶段注意力 readout 层，把 GNN 各层（而非仅最后一层）的"历史激活"当成一条轨迹序列来池化，先做层间注意力再做节点间注意力，在深层 GNN 上显著缓解过平滑并提升图分类性能。

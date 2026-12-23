@@ -13,12 +13,16 @@ tags:
   - "残差门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Vision Transformers: Path Dependency Analysis and a Simple Two-Stage Adversarial Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Towards_Robust_Vision_Transformers_Path_Dependency_Analysis_and_a_Simple_CVPR_2026_paper.html)  
 **领域**: 安全  
-**关键词**: 对抗训练, Vision Transformer, 梯度路径, 类注意力蒸馏, 残差门控
+**关键词**: 对抗训练, Vision Transformer, 梯度路径, 类注意力蒸馏, 残差门控  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/](https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/)  
 
 ## 一句话总结
 这篇论文先用一套「梯度路径掩码」诊断工具拆开 ViT 注意力的内部信息流，发现残差路径才是对抗攻击的主要漏洞、QK 路径反而承载鲁棒性，再据此设计一个简单的两阶段对抗训练（教师 ViT 提供类注意力图先验 + 学生蒸馏 + 残差门控），在五种 ViT 变体和三种 AT 框架上同时提升了干净精度与鲁棒性。

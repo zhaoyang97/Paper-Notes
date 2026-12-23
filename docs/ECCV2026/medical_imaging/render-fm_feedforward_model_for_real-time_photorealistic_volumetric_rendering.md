@@ -13,13 +13,17 @@ tags:
   - "解剖引导初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Render-FM: Feedforward Model for Real-time Photorealistic Volumetric Rendering
 
 **会议**: ECCV 2026  
 **arXiv**: [2505.17338](https://arxiv.org/abs/2505.17338)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 体积渲染, 6D高斯泼溅, 前馈模型, CT可视化, 解剖引导初始化
+**关键词**: 体积渲染, 6D高斯泼溅, 前馈模型, CT可视化, 解剖引导初始化  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/](https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/)  
 
 ## 一句话总结
 Render-FM 提出一个基于 nnU-Net 风格 3D U-Net 的前馈模型，在单次 2.8 秒前向传播中直接从 CT 体数据回归 6D 高斯泼溅（6DGS）参数，消除逐扫描优化瓶颈（约 500 倍加速），并通过解剖引导初始化（AGP）将分割掩码和传递函数作为结构与外观先验，桥接自然场景重建与医学体积渲染的领域鸿沟，支持实时交互渲染（328+ FPS）和零额外开销的器官组合可视化。

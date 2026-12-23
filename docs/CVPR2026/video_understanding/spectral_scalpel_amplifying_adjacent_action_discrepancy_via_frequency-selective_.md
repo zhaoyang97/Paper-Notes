@@ -13,13 +13,17 @@ tags:
   - "通道混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Scalpel: Amplifying Adjacent Action Discrepancy via Frequency-Selective Filtering for Skeleton-Based Action Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Spectral_Scalpel_Amplifying_Adjacent_Action_Discrepancy_via_Frequency-Selective_Filtering_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/HaoyuJi/SpecScalpel  
 **领域**: 视频理解 / 时序动作分割  
-**关键词**: 骨架动作分割, 频域滤波, 相邻动作判别, 谱编辑, 通道混合
+**关键词**: 骨架动作分割, 频域滤波, 相邻动作判别, 谱编辑, 通道混合  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/](https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/)  
 
 ## 一句话总结
 针对骨架时序动作分割（STAS）里"相邻相似动作分不清、边界糊"的痛点，本文把建模搬到频域：用一把可学习的"频谱手术刀"（多尺度自适应谱滤波 MASF）放大每个动作独有频率、压制相邻动作共享频率，再用"相邻动作差异损失"（AADL）当手术目标显式拉大相邻段的振幅谱差距，在五个数据集上取得 SOTA 且 FLOPs/参数更低。

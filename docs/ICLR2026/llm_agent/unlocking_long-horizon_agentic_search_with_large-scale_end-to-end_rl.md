@@ -13,13 +13,17 @@ tags:
   - "异步训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Long-Horizon Agentic Search with Large-Scale End-to-End RL
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MfPDdPUGKi](https://openreview.net/forum?id=MfPDdPUGKi)  
 **代码**: 匿名链接（模型评审后释放）  
 **领域**: Agent / 强化学习 / 搜索智能体  
-**关键词**: 搜索智能体, 端到端 RL, 长程探索, 数据合成, 异步训练
+**关键词**: 搜索智能体, 端到端 RL, 长程探索, 数据合成, 异步训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/](https://papernotes.org/ICLR2026/llm_agent/unlocking_long-horizon_agentic_search_with_large-scale_end-to-end_rl/)  
 
 ## 一句话总结
 不靠任何商用大模型蒸馏数据、不当外挂工具，仅用纯端到端 RL 在单个 QwQ-32B 上训练出搜索智能体 ASearcher：靠"自动合成高难 QA 数据 + 把每条轨迹的工具调用上限放到 128 步做长程探索"，让模型自发涌现出不确定性分析、冲突核查等专家级搜索行为，仅用基础搜索工具就在 GAIA/xBench/Frames 上逼平商用 Deep Research 系统。

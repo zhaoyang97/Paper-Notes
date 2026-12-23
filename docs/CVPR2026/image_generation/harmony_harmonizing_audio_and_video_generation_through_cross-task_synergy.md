@@ -13,6 +13,9 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://sjtuplayer.github.io/projects/Harmony)（暂未见开源代码）  
 **领域**: 扩散模型 / 视频生成 / 音视频联合生成  
 **关键词**: 音视频联合生成, 跨任务协同, 音画同步, 解耦注意力, Classifier-Free Guidance  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/](https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/)  
 
 ## 一句话总结
 Harmony 把"音频驱动视频 / 视频驱动音频"这两个**单向干净信号**的辅助任务和联合生成主任务一起训练，再配上一个把"时序对齐"和"全局风格"拆开处理的解耦交互模块、以及一个用"静音/静止"作负锚点专门放大同步信号的 SyncCFG，让开源音视频联合生成第一次在精细唇形/动作同步上稳定打过 Ovi、UniVerse-1。

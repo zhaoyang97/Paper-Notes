@@ -13,13 +13,17 @@ tags:
   - "推理大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuRL: Low-Precision Reinforcement Learning for Efficient Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eG0bpCwdKn](https://openreview.net/forum?id=eG0bpCwdKn)  
 **代码**: 待确认  
 **领域**: LLM推理 / 强化学习 / 模型压缩  
-**关键词**: RLVR, 量化 rollout, 解耦 PPO, 自适应裁剪, 推理大模型
+**关键词**: RLVR, 量化 rollout, 解耦 PPO, 自适应裁剪, 推理大模型  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/)  
 
 ## 一句话总结
 QuRL 在 RLVR 训练中用一个**量化后的 actor 做 rollout 解码**来打掉 70% 训练时间的瓶颈，并通过自适应裁剪范围（ACR）和更新感知量化（UAQ）两个改动稳住量化引入的 off-policy 偏差，在 INT8/FP8 下把 rollout 提速 20%–80%，同时几乎不掉点。

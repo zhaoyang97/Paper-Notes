@@ -13,13 +13,17 @@ tags:
   - "跨模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeBind: Decoupled Representation Learning for Multimodal Alignment with Unified Compositional Codebook
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.18257](https://arxiv.org/abs/2605.18257)  
 **代码**: https://visual-ai.github.io/codebind  
 **领域**: 多模态对齐 / 3D视觉  
-**关键词**: 多模态表征, 组合式向量量化, shared-specific解耦, 代码本, 跨模态检索
+**关键词**: 多模态表征, 组合式向量量化, shared-specific解耦, 代码本, 跨模态检索  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/](https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/)  
 
 ## 一句话总结
 CodeBind 用 shared-specific 表征解耦和组合式 VQ codebook 改造 ImageBind/ViT-Lens 式多模态对齐，在九种模态上同时提升跨模态分类/检索，并保留更强的模态特有细粒度信息。

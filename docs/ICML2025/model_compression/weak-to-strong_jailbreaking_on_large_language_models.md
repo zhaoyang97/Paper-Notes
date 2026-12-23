@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong Jailbreaking on Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2401.17256](https://arxiv.org/abs/2401.17256)  
 **代码**: [https://github.com/XuandongZhao/weak-to-strong](https://github.com/XuandongZhao/weak-to-strong)  
 **领域**: 模型压缩  
-**关键词**: 越狱攻击, 对齐安全, 解码分布, 对抗攻击, 大语言模型
+**关键词**: 越狱攻击, 对齐安全, 解码分布, 对抗攻击, 大语言模型  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/](https://papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/)  
 
 ## 一句话总结
 本文提出 weak-to-strong 越狱攻击：利用两个小模型（一个安全、一个不安全）在推理时通过对数概率代数修改大模型的解码分布，仅需一次前向传播即可将对齐大模型的恶意回复率提升至 99% 以上，揭示了 LLM 对齐中一个此前未被注意的高效攻击面。

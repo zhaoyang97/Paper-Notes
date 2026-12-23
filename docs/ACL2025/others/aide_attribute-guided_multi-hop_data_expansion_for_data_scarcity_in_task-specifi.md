@@ -12,13 +12,17 @@ tags:
   - "残差连接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIDE: Attribute-Guided Multi-Hop Data Expansion for Data Scarcity in Task-Specific Fine-tuning
 
 **会议**: ACL 2025  
 **arXiv**: [2412.06136](https://arxiv.org/abs/2412.06136)  
 **代码**: [GitHub](https://github.com/Code4Graph/AIDE)  
 **领域**: 数据合成 / 指令微调  
-**关键词**: 数据扩展, 多跳合成, 属性引导, Persona, 残差连接
+**关键词**: 数据扩展, 多跳合成, 属性引导, Persona, 残差连接  
+**网页版**: [https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/](https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/)  
 
 ## 一句话总结
 

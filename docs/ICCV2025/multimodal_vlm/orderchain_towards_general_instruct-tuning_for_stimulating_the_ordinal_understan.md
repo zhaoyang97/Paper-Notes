@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrderChain: Towards General Instruct-Tuning for Stimulating the Ordinal Understanding Ability of MLLM
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://order-chain.github.io/)
 - **领域**: 多模态VLM
 - **关键词**: 序数回归, 多模态大语言模型, 思维链, 渐进式推理, 统一模型
+- **网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/](https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/)
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "像素-波长映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM评测  
 **关键词**: 光谱灵敏度, 衍射光栅, 相机标定, 闭式解, 像素-波长映射  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/](https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/)  
 
 ## 一句话总结
 提出一种使用未标定衍射光栅片估计相机光谱灵敏度的实用方法，通过联合估计光谱灵敏度和光栅效率，仅需一次已知光谱光源拍摄即可获得准确的闭式解，性能显著优于传统色卡方法且设备成本不到5美元。

@@ -13,6 +13,9 @@ tags:
   - "检索重排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPE: Consistent Occlusion and Prompt Enhancement Network for Occluded Person Re-identification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Cecoming/COPE  
 **领域**: 行人重识别 / 遮挡 ReID  
 **关键词**: 遮挡行人重识别, 一致性遮挡, 提示增强, 视觉-语言对齐, 检索重排  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/](https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/)  
 
 ## 一句话总结
 COPE 用三个轻量模块解决遮挡 ReID 的"特征干扰"与"信息丢失"两大顽疾——跨身份施加**相同遮挡**并约束遮挡区特征一致(CICO)、用 CLIP 文本提示定位前景再随机填充背景(PBF)、推理时用前景完整度打分对检索做后处理重排(PSS)，在 Occluded-Duke 上达到 Rank-1 约 82%、mAP 约 75–76%，且几乎不增加推理开销。

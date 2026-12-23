@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linking Process to Outcome: Conditional Reward Modeling for LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://foundation-model-research.github.io/CRM](https://foundation-model-research.github.io/CRM)  
 **领域**: LLM 推理 / 过程奖励模型 (PRM)  
 **关键词**: Process Reward Model, 条件概率, 信用分配, Reward Hacking, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/)  
 
 ## 一句话总结
 CRM 把多步推理建模为「逐步逼近正确答案」的时序过程，用条件概率链式法则把每一步的过程奖励显式锚定到最终结果，从而解决步间依赖缺失与信用分配模糊两大顽疾，在 Best-of-N、beam search 和 RL 三类下游任务上都更稳、更抗 reward hacking。

@@ -13,13 +13,17 @@ tags:
   - "可解释取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Skyra_AI-Generated_Video_Detection_via_Grounded_Artifact_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://joeleelyf.github.io/Skyra  
 **领域**: 安全  
-**关键词**: AIGC视频检测, 伪影推理, 多模态大模型, 强化学习, 可解释取证
+**关键词**: AIGC视频检测, 伪影推理, 多模态大模型, 强化学习, 可解释取证  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/](https://papernotes.org/CVPR2026/llm_safety/skyra_ai-generated_video_detection_via_grounded_artifact_reasoning/)  
 
 ## 一句话总结
 Skyra 把"AI 生成视频检测"从黑盒二分类改造成可解释的伪影推理任务：先用人工精标的 ViF-CoT-4K 数据集做冷启动 SFT，让 MLLM 学会在时空上定位伪影并给出 grounded 解释，再用带非对称奖励的 GRPO 强化学习激发模型主动找伪影，最终在自建 ViF-Bench 上比次优方法绝对准确率高 26.73%。

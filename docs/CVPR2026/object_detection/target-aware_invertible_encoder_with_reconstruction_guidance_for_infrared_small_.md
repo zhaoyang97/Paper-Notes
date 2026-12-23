@@ -13,13 +13,17 @@ tags:
   - "梯度解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target-Aware Invertible Encoder with Reconstruction Guidance for Infrared Small Target Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Target-Aware_Invertible_Encoder_with_Reconstruction_Guidance_for_Infrared_Small_Target_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 目标检测 / 红外小目标检测  
-**关键词**: 红外小目标检测, 可逆编码器, 重建引导, 信息保持, 梯度解耦
+**关键词**: 红外小目标检测, 可逆编码器, 重建引导, 信息保持, 梯度解耦  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/](https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/)  
 
 ## 一句话总结
 InvDet 用一个可逆编码器把"下采样导致红外小目标信息丢失"这件事变成可观测、可优化的量——前向走检测、逆向重建输入，再用 TARM 把重建焦点收到目标上、用 GCTM 替代 IoU 生成像素级权重图监督重建，在 5 个红外基准上取得有竞争力的精度和很强的跨数据集泛化。

@@ -12,13 +12,17 @@ tags:
   - "reader calibration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metadata Predictability Is Not Evidence Dependence: An Intervention-Based Audit for Weak-Label Benchmarks
 
 **会议**: ICML 2026 Workshop on Hypothesis Testing  
 **arXiv**: [2605.23701](https://arxiv.org/abs/2605.23701)  
 **代码**: 待确认  
 **领域**: Benchmark 审计 / 弱标签评测 / 假设检验  
-**关键词**: MPDS、ΔEvi、shortcut detection、weak-label benchmark、reader calibration
+**关键词**: MPDS、ΔEvi、shortcut detection、weak-label benchmark、reader calibration  
+**网页版**: [https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/](https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/)  
 
 ## 一句话总结
 作者指出「输出能被元数据预测」≠「输出依赖证据」，提出双统计量审计协议：用 MPDS 测元数据可预测性、用证据洗牌 ΔEvi 测证据敏感性，再加 stronger-reader 校准层和输入消融，构成一个 4 步可复用的弱标签 benchmark 体检方案。

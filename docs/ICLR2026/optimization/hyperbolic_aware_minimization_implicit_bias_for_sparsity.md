@@ -15,6 +15,9 @@ tags:
   - "过参数化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Aware Minimization: Implicit Bias for Sparsity
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 随论文附带（附录 G）  
 **领域**: optimization  
 **关键词**: 隐式偏置, 稀疏训练, 镜像流, 黎曼梯度流, 双曲几何, 符号翻转, 过参数化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/](https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/)  
 
 ## 一句话总结
 HAM 用一个轻量的"双曲镜像步"和普通优化器步交替执行，在不增加任何参数/显存的前提下复现了 `m⊙w` 逐点过参数化带来的稀疏隐式偏置，同时修好了它在原点附近"逆度量塌缩、参数卡死无法翻符号"的老毛病，让稠密训练和稀疏训练都涨点。

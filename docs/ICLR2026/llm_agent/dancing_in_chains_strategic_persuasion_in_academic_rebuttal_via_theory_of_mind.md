@@ -13,13 +13,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dancing in Chains: Strategic Persuasion in Academic Rebuttal via Theory of Mind
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zkCZDdeS9s](https://openreview.net/forum?id=zkCZDdeS9s)  
 **代码**: https://github.com/Zhitao-He/RebuttalAgent  
 **领域**: LLM Agent / 说服与心智理论 / RLHF  
-**关键词**: 学术 rebuttal、心智理论（ToM）、策略性说服、自奖励 RL、奖励模型
+**关键词**: 学术 rebuttal、心智理论（ToM）、策略性说服、自奖励 RL、奖励模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/](https://papernotes.org/ICLR2026/llm_agent/dancing_in_chains_strategic_persuasion_in_academic_rebuttal_via_theory_of_mind/)  
 
 ## 一句话总结
 本文提出 RebuttalAgent，把学术 rebuttal 当成"信息不对称下的策略博弈"而非简单技术辩论，用心智理论（ToM）建模审稿人心理状态，经"ToM→策略→回复"（TSR）三阶段生成有据可依的回应，并用 SFT + 自奖励 RL 训练，相比基座模型平均提升 18.3%，超过 GPT-4.1、o3 等闭源强模型。

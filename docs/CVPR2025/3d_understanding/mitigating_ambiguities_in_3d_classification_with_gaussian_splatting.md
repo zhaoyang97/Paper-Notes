@@ -13,13 +13,17 @@ tags:
   - "局部几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Ambiguities in 3D Classification with Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.08352](https://arxiv.org/abs/2503.08352)  
 **代码**: [https://ruiqi-nju.github.io/MACGS](https://ruiqi-nju.github.io/MACGS)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D高斯泼溅, 点云分类, 歧义消除, 透明度表征, 局部几何
+**关键词**: 3D高斯泼溅, 点云分类, 歧义消除, 透明度表征, 局部几何  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/)  
 
 ## 一句话总结
 本文首次探索用 3D Gaussian Splatting (GS) 点云替代传统点云作为 3D 分类的输入表示，利用 GS 中的 scale/rotation 系数区分线状和平坦表面、利用 opacity 区分透明/反射物体，构建了首个真实世界 GS 点云数据集，在多种分类方法上均验证了 GS 点云消除歧义的有效性。

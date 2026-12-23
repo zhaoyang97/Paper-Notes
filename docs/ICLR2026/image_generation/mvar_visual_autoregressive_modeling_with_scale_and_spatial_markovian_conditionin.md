@@ -13,13 +13,17 @@ tags:
   - "内存效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVAR: Visual Autoregressive Modeling with Scale and Spatial Markovian Conditioning
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.12742](https://arxiv.org/abs/2505.12742)  
 **代码**: [Project Page](https://nuanbaobao.github.io/MVAR)  
 **领域**: LLM效率  
-**关键词**: 视觉自回归, Next-Scale Prediction, Markov假设, 注意力优化, 图像生成, 内存效率
+**关键词**: 视觉自回归, Next-Scale Prediction, Markov假设, 注意力优化, 图像生成, 内存效率  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/](https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/)  
 
 ## 一句话总结
 

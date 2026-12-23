@@ -13,13 +13,17 @@ tags:
   - "token efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.01422](https://arxiv.org/abs/2503.01422)  
 **代码**: [https://github.com/Alsace08/ST-BoN](https://github.com/Alsace08/ST-BoN)  
 **领域**: LLM推理 / 测试时计算  
-**关键词**: Best-of-N, test-time scaling, early truncation, latent consistency, token efficiency
+**关键词**: Best-of-N, test-time scaling, early truncation, latent consistency, token efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/](https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/)  
 
 ## 一句话总结
 提出 Self-Truncation Best-of-N (ST-BoN) 解码方法，通过理论证明早期隐状态一致性可预测最终一致性，在生成早期就识别并截断次优样本，实现降低80%+内存和50%延迟的同时保持BoN性能。

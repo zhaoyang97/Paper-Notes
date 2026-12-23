@@ -13,13 +13,17 @@ tags:
   - "掩码自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GreenHyperSpectra: A Multi-Source Hyperspectral Dataset for Global Vegetation Trait Prediction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06806](https://arxiv.org/abs/2507.06806)  
 **代码**: [https://huggingface.co/datasets/Avatarr05/GreenHyperSpectra](https://huggingface.co/datasets/Avatarr05/GreenHyperSpectra)  
 **领域**: 遥感 / 自监督学习  
-**关键词**: 高光谱数据集, 植被性状预测, 半监督学习, 跨传感器泛化, 掩码自编码器
+**关键词**: 高光谱数据集, 植被性状预测, 半监督学习, 跨传感器泛化, 掩码自编码器  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/](https://papernotes.org/NeurIPS2025/remote_sensing/greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/)  
 
 ## 一句话总结
 

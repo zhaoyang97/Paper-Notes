@@ -13,13 +13,17 @@ tags:
   - "continual learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Imbalance of Positive and Negative Supervision in Class-Incremental Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.02280](https://arxiv.org/abs/2603.02280)  
 **代码**: 待确认  
 **领域**: 自监督  
-**关键词**: Class-Incremental Learning, catastrophic forgetting, Temporal Imbalance, Loss Reweighting, continual learning
+**关键词**: Class-Incremental Learning, catastrophic forgetting, Temporal Imbalance, Loss Reweighting, continual learning  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/](https://papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/)  
 
 ## 一句话总结
 

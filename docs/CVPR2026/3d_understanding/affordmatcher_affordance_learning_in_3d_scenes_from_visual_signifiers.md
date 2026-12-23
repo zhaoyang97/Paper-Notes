@@ -13,13 +13,17 @@ tags:
   - "零样本分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffordMatcher: Affordance Learning in 3D Scenes from Visual Signifiers
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27970](https://arxiv.org/abs/2603.27970)  
 **代码**: [Project Page](https://aioz-ai.github.io/AffordMatcher/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 可供性学习, 3D 场景理解, 视觉信号, 跨模态对齐, 零样本分割
+**关键词**: 可供性学习, 3D 场景理解, 视觉信号, 跨模态对齐, 零样本分割  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/](https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/)  
 
 ## 一句话总结
 AffordMatcher 提出了一种从视觉信号（RGB 图像中的人物交互）定位 3D 场景中可供性区域的方法，通过大规模 AffordBridge 数据集和基于不相似度矩阵的 Match-to-Match 注意力机制，在零样本可供性分割上达到 53.4 mAP，超越次优方法 7.8 个点。

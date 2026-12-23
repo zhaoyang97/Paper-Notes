@@ -13,13 +13,17 @@ tags:
   - "代理梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Photon: Speedup Volume Understanding with Efficient Multimodal Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xsSJw6jJBL](https://openreview.net/forum?id=xsSJw6jJBL)  
 **代码**: 待确认  
 **领域**: 多模态VLM / LLM效率 / 医学图像  
-**关键词**: 3D 医学 MLLM, 视觉 token 剪枝, 变长 token, 指令感知, 代理梯度
+**关键词**: 3D 医学 MLLM, 视觉 token 剪枝, 变长 token, 指令感知, 代理梯度  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/](https://papernotes.org/ICLR2026/vlm_efficiency/photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/)  
 
 ## 一句话总结
 Photon 是一个直接吃整段 3D 医学体数据（CT/MRI）的多模态大模型，用「指令条件 Token 调度（ITS）」按每个问题自适应地决定保留多少视觉 token，再用「代理梯度传播（SGP）」让离散丢 token 这件事在训练时仍然可微，从而在医学视觉问答上同时拿到 SOTA 精度、约 5 倍训练加速和约三分之二的显存节省。

@@ -13,13 +13,17 @@ tags:
   - "知识密集型问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond RAG vs. Long-Context: Learning Distraction-Aware Retrieval for Efficient Knowledge Grounding
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21865](https://arxiv.org/abs/2509.21865)  
 **代码**: [https://github.com/ku-dmlab/LDAR](https://github.com/ku-dmlab/LDAR)  
 **领域**: LLM推理 / RAG / 信息检索  
-**关键词**: RAG, 长上下文, 干扰感知检索, 自适应段落选择, 知识密集型问答
+**关键词**: RAG, 长上下文, 干扰感知检索, 自适应段落选择, 知识密集型问答  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/](https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/)  
 
 ## 一句话总结
 提出 LDAR（Learning Distraction-Aware Retrieval），一个轻量级自适应检索器，通过学习基于查询-段落相似度分布选择段落的连续区间（band），在平衡信息覆盖与干扰段落影响的同时，以约一半的 token 用量超越长上下文方法的性能。

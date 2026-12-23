@@ -13,13 +13,17 @@ tags:
   - "重排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RRRA: Resampling and Reranking through a Retriever Adapter
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.11670](https://arxiv.org/abs/2508.11670)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 稠密检索, 负样本采样, 假阴性检测, 轻量适配器, 重排序
+**关键词**: 稠密检索, 负样本采样, 假阴性检测, 轻量适配器, 重排序  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/](https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/)  
 
 ## 一句话总结
 提出RRRA框架，通过在Bi-Encoder上添加轻量级可学习适配器来建模每个候选文档的假阴性概率，并将其同时用于训练时的负样本重采样和推理时的重排序，在NQ/TQ/MS MARCO上持续超越SimANS/TriSampler等强基线。

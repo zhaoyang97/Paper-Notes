@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTP: Test-Time Padding for Adversarial Detection and Robust Adaptation on Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TTP_Test-Time_Padding_for_Adversarial_Detection_and_Robust_Adaptation_on_CVPR_2026_paper.html)  
 **代码**: https://github.com/lizhiwei23/TTP  
 **领域**: 安全  
-**关键词**: 对抗防御, CLIP, 测试时适配, 对抗检测, 视觉语言模型
+**关键词**: 对抗防御, CLIP, 测试时适配, 对抗检测, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/](https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/)  
 
 ## 一句话总结
 TTP 给 CLIP 加了一套「先检测、再适配」的测试时防御：靠图像**加边（padding）前后特征余弦相似度的漂移**来判别一张图是干净还是被对抗扰动过，干净样本原样输出、对抗样本则用单步可训练 padding 配上相似度加权集成来恢复被攻击打乱的注意力，在不重训、不掉干净精度的前提下把对抗鲁棒性显著拉高。

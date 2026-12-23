@@ -13,13 +13,17 @@ tags:
   - "模仿学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAP: Action-Geometry Prediction with 3D Geometric Prior for Bimanual Manipulation
 
 **会议**: CVPR2026  
 **arXiv**: [2602.23814](https://arxiv.org/abs/2602.23814)  
 **代码**: [https://github.com/Chongyang-99/GAP.git](https://github.com/Chongyang-99/GAP.git)  
 **领域**: 机器人  
-**关键词**: 双臂操控, 3D几何先验, 扩散策略, 点云预测, 模仿学习
+**关键词**: 双臂操控, 3D几何先验, 扩散策略, 点云预测, 模仿学习  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/](https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/)  
 
 ## 一句话总结
 GAP利用预训练3D几何基础模型（π³）提取3D特征，融合2D语义和本体感知，通过条件扩散联合预测未来动作序列和未来3D pointmap，在RoboTwin 2.0和真实双臂实验中达到SOTA。

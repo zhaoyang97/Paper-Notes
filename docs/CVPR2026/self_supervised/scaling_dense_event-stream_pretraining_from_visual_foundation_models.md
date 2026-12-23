@@ -13,13 +13,17 @@ tags:
   - "稠密感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Dense Event-Stream Pretraining from Visual Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Scaling_Dense_Event-Stream_Pretraining_from_Visual_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhiwen-xdu/ScaleEvent  
 **领域**: 自监督表示学习 / 事件相机  
-**关键词**: 事件流预训练, 跨模态知识蒸馏, 视觉基础模型, 结构感知对齐, 稠密感知
+**关键词**: 事件流预训练, 跨模态知识蒸馏, 视觉基础模型, 结构感知对齐, 稠密感知  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/](https://papernotes.org/CVPR2026/self_supervised/scaling_dense_event-stream_pretraining_from_visual_foundation_models/)  
 
 ## 一句话总结
 ScaleEvent 把 DINOv3 这类视觉基础模型（VFM）当作冻结教师，在约 50 万对同步「图像-事件」上做大规模跨模态稠密蒸馏，并用「事件激活掩码 + 结构感知损失」修正图像/事件之间因稀疏度和粒度差异导致的语义坍塌，得到可迁移到分割/深度/光流的细粒度事件表征，下游 RMSE 最多直降约 58%。

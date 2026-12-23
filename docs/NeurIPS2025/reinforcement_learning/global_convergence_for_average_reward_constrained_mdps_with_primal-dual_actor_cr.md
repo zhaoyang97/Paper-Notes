@@ -13,13 +13,17 @@ tags:
   - "全局收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence for Average Reward Constrained MDPs with Primal-Dual Actor-Critic
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15138](https://arxiv.org/abs/2505.15138)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 约束MDP, 平均奖励, 原始-对偶, 自然策略梯度, 全局收敛
+**关键词**: 约束MDP, 平均奖励, 原始-对偶, 自然策略梯度, 全局收敛  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/](https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/)  
 
 ## 一句话总结
 

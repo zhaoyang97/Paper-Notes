@@ -13,13 +13,17 @@ tags:
   - "自参照评审"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyCritic: Multimodal Critic Models for Physical AI
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_PhyCritic_Multimodal_Critic_Models_for_Physical_AI_CVPR_2026_paper.html)  
 **代码**: 项目页 https://research.nvidia.com/labs/lpr/phycritic/  
 **领域**: 多模态VLM  
-**关键词**: 多模态评审模型, 物理AI, RLVR, GRPO, 自参照评审
+**关键词**: 多模态评审模型, 物理AI, RLVR, GRPO, 自参照评审  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/](https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/)  
 
 ## 一句话总结
 PhyCritic 用「物理技能预热 + 自参照评审微调」两阶段 RLVR 管线，把一个 7B 多模态模型训成专评物理 AI（感知/因果/规划）任务的评审模型——核心是让评审模型「先自己解题、再拿自解当参照去判两个回答谁更好」，在新建的 PhyCritic-Bench 上拿到开源 7B/8B 最佳，同时作为策略模型也提升了物理推理能力。

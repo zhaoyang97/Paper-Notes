@@ -12,13 +12,17 @@ tags:
   - "软件开发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Skills Gap: A Course Model for Modern Generative AI Education
 
 **会议**: AAAI 2026 (EAAI Symposium)  
 **arXiv**: [2511.11757](https://arxiv.org/abs/2511.11757)  
 **代码**: 无  
 **领域**: AI 教育  
-**关键词**: 生成式AI教育, 课程设计, 技能差距, 计算机科学教育, 软件开发
+**关键词**: 生成式AI教育, 课程设计, 技能差距, 计算机科学教育, 软件开发  
+**网页版**: [https://papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/](https://papernotes.org/AAAI2026/others/bridging_the_skills_gap_a_course_model_for_modern_generative_ai_education/)  
 
 ## 一句话总结
 

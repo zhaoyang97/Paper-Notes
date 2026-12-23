@@ -13,13 +13,17 @@ tags:
   - "安全评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.10262](https://arxiv.org/abs/2511.10262)  
 **代码**: [https://github.com/ZhangHe0918/MTR-DuplexBench](https://github.com/ZhangHe0918/MTR-DuplexBench)  
 **领域**: 语音语言模型 / 评测基准  
-**关键词**: 全双工语音模型, 多轮对话评估, 轮次分割, 对话质量, 安全评估
+**关键词**: 全双工语音模型, 多轮对话评估, 轮次分割, 对话质量, 安全评估  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/](https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/)  
 
 ## 一句话总结
 

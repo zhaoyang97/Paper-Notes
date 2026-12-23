@@ -13,12 +13,16 @@ tags:
   - "VLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: 推理迁移, 在线蒸馏, GRPO, 纯文本训练, VLM推理
+**关键词**: 推理迁移, 在线蒸馏, GRPO, 纯文本训练, VLM推理  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/](https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/)  
 
 ## 一句话总结
 VOLD 用一个纯文本的教师 LLM（Qwen3-8B）来训练视觉语言学生模型（Qwen2.5-VL-3B）的推理能力：先用教师生成的推理轨迹做 SFT 冷启动对齐分布，再把 GRPO 强化学习和"在线蒸馏"（reverse KL）合并到同一套 rollout 上联合优化，**全程不用任何图文推理数据**，却在 MMMU-Pro、MathVision、LogicVista 等四类视觉推理基准上超过了那些直接拿图文数据训练的方法。

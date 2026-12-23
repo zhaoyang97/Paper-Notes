@@ -13,13 +13,17 @@ tags:
   - "motion inbetweening"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Compositional Phase Diffusion for Long Motion Sequence Generation
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2510.14427](https://arxiv.org/abs/2510.14427)  
 **代码**: [GitHub](https://github.com/asdryau/TransPhase)  
 **领域**: LLM预训练  
-**关键词**: motion generation, diffusion model, phase representation, compositional generation, motion inbetweening
+**关键词**: motion generation, diffusion model, phase representation, compositional generation, motion inbetweening  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/](https://papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/)  
 
 ## 一句话总结
 提出 Compositional Phase Diffusion 框架，在 ACT-PAE 建立的频域相位空间中用 SPDM 和 TPDM 分别处理语义对齐和过渡连续性，实现长程组合式动作序列生成，在 BABEL-TEACH 上达到 SOTA。

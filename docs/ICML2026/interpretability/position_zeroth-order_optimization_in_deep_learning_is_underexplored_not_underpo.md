@@ -13,13 +13,17 @@ tags:
   - "前向梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Zeroth-Order Optimization in Deep Learning Is Underexplored, Not Underpowered
 
 **会议**: ICML2026 Spotlight  
 **arXiv**: [2605.15622](https://arxiv.org/abs/2605.15622)  
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: 零阶优化, 方差控制, 子空间优化, 分布式训练, 前向梯度
+**关键词**: 零阶优化, 方差控制, 子空间优化, 分布式训练, 前向梯度  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/](https://papernotes.org/ICML2026/interpretability/position_zeroth-order_optimization_in_deep_learning_is_underexplored_not_underpo/)  
 
 ## 一句话总结
 这是一篇 position paper，作者主张深度学习中的零阶（ZO）优化并非"无能"而是"未被充分探索"——他们沿算法/系统/评估三条主线给出 6 个论断（P1–P6），核心立场是：跳出"全空间逐元素估计器"的窠臼，转向子空间/谱域估计、前向单向流的系统级红利以及去混淆的评测协议，ZO 才能从内存高效微调的小众工具走向可扩展的训练范式。

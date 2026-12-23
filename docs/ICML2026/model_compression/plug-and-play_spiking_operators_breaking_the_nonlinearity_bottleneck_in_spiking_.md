@@ -13,13 +13,17 @@ tags:
   - "训练-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Spiking Operators: Breaking the Nonlinearity Bottleneck in Spiking Transformers
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20289](https://arxiv.org/abs/2605.20289)  
 **代码**: 暂未公开  
 **领域**: 模型压缩 / 脉冲神经网络 / ANN-to-SNN / 神经形态硬件  
-**关键词**: 脉冲神经网络、Transformer 非线性算子、ANN-to-SNN 转换、LIF 神经元、训练-free
+**关键词**: 脉冲神经网络、Transformer 非线性算子、ANN-to-SNN 转换、LIF 神经元、训练-free  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/](https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/)  
 
 ## 一句话总结
 作者把 Transformer 里最难脉冲化的三个非线性算子（Softmax、SiLU、RMSNorm）拆成"除法 / 指数 / $\ell_2$ 范数"三个公共原语，分别用 LIF 神经元群体计算 + 位移缩放实现成 spike-friendly 模块，再像积木一样拼回原算子，全程不需要任何微调就能即插即用到现有 ANN-to-SNN 流水线里，对 LLaMA-3-8B / Qwen3-8B / BERT 等模型的精度损失 <1%。

@@ -13,13 +13,17 @@ tags:
   - "gradient estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Straight-Through Estimator with Zeroth-Order Information
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23926](https://arxiv.org/abs/2510.23926)  
 **代码**: [GitHub](https://github.com/1733116199/fogzo)  
 **领域**: 优化  
-**关键词**: quantization-aware training, straight-through estimator, zeroth-order optimization, FOGZO, gradient estimation
+**关键词**: quantization-aware training, straight-through estimator, zeroth-order optimization, FOGZO, gradient estimation  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/](https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/)  
 
 ## 一句话总结
 本文提出 FOGZO（First-Order-Guided Zeroth-Order Gradient Descent），将 STE 梯度作为偏置源注入零阶梯度估计中，在保留 STE 的计算效率的同时利用零阶信息纠正 STE 的偶发错误方向，仅多 2 次前向传播即在 DeiT、ResNet、LLaMA 上实现 1-22 点的精度/困惑度改善。

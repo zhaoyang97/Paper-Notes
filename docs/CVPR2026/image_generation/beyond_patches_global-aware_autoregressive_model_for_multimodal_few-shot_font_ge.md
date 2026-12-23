@@ -13,13 +13,17 @@ tags:
   - "GRPO 后精修"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Patches: Global-aware Autoregressive Model for Multimodal Few-Shot Font Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.01593](https://arxiv.org/abs/2601.01593)  
 **代码**: https://xtryer-s.github.io/projects_pages/GAR_Font (项目主页)  
 **领域**: 图像生成 / 自回归生成 / 字体生成  
-**关键词**: 少样本字体生成、自回归模型、全局感知 tokenizer、多模态风格控制、GRPO 后精修
+**关键词**: 少样本字体生成、自回归模型、全局感知 tokenizer、多模态风格控制、GRPO 后精修  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/](https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/)  
 
 ## 一句话总结
 GAR-Font 用一个"全局感知 tokenizer + 自回归生成器 + 轻量语言适配器 + GRPO 后精修"的组合，把少样本汉字字体生成从只看图的 patch 级建模升级为兼顾局部笔画与全局风格、还能用一句文字描述补充风格意图的多模态自回归框架，用 4 张参考图 + 1 句文本就能匹配 8 张图的生成质量。

@@ -13,13 +13,17 @@ tags:
   - "注意力重分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reallocating Attention Across Layers to Reduce Multimodal Hallucination
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.10285](https://arxiv.org/abs/2510.10285)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉, 注意力头, 感知-推理分层, 训练无关插件, 注意力重分配
+**关键词**: 多模态幻觉, 注意力头, 感知-推理分层, 训练无关插件, 注意力重分配  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/](https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/)  
 
 ## 一句话总结
 

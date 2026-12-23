@@ -13,13 +13,17 @@ tags:
   - "语义一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/personalvideo_high_id-fidelity_video_customization_without_dynamic_and_semantic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/personalvideo_high_id-fidelity_video_customization_without_dynamic_and_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonalVideo: High ID-Fidelity Video Customization without Dynamic and Semantic Degradation
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.17048](https://arxiv.org/abs/2411.17048)  
 **代码**: [https://personalvideo.github.io/](https://personalvideo.github.io/)  
 **领域**: 图像生成  
-**关键词**: 视频定制化, 身份保持, 奖励监督, T2V生成, 语义一致性
+**关键词**: 视频定制化, 身份保持, 奖励监督, T2V生成, 语义一致性  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/personalvideo_high_id-fidelity_video_customization_without_dynamic_and_semantic_/](https://papernotes.org/ICCV2025/image_generation/personalvideo_high_id-fidelity_video_customization_without_dynamic_and_semantic_/)  
 
 ## 一句话总结
 

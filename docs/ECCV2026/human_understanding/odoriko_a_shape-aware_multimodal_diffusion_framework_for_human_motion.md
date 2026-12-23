@@ -13,13 +13,17 @@ tags:
   - "SMPL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Odoriko: A Shape-Aware Multimodal Diffusion Framework for Human Motion
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.21135](https://arxiv.org/abs/2606.21135)  
 **代码**: 待确认  
 **领域**: human_understanding  
-**关键词**: 人体运动生成, 体态感知, 多模态扩散, 形状条件, SMPL
+**关键词**: 人体运动生成, 体态感知, 多模态扩散, 形状条件, SMPL  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/](https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/)  
 
 ## 一句话总结
 Odoriko 提出首个统一的多模态人体运动生成框架，通过将性别和 SMPL 体形参数作为显式条件信号分层注入扩散骨干网络，使生成的运动能够反映主体的生物形态学特征，同时在文本到运动、音乐到舞蹈、视频到运动估计三个任务上以极少的参数量达到甚至超越当前专用方法的性能。

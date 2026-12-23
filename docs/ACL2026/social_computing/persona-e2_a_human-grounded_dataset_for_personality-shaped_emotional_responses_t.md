@@ -13,13 +13,17 @@ tags:
   - "大五人格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona-E2: A Human-Grounded Dataset for Personality-Shaped Emotional Responses to Textual Events
 
 **会议**: ACL 2026  
 **arXiv**: [2604.09162](https://arxiv.org/abs/2604.09162)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/CRIS-Yang/Persona-E2-Dataset)  
 **领域**: 社会计算 / 情感计算  
-**关键词**: 人格建模, 情感评估, 读者视角, MBTI, 大五人格
+**关键词**: 人格建模, 情感评估, 读者视角, MBTI, 大五人格  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/](https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/)  
 
 ## 一句话总结
 构建了首个将人格特质（MBTI + Big Five）与读者情感反应关联的大规模数据集 Persona-E2，包含 3111 个事件 × 36 名标注者共 11.2 万条标注，揭示 LLM 在模拟人格化情感反应时存在"人格幻觉"问题，且 Big Five 特征比 MBTI 更有效地缓解该问题。

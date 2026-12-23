@@ -13,13 +13,17 @@ tags:
   - "importance sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prosperity before Collapse: How Far Can Off-Policy RL Reach with Stale Data on LLMs?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IIgl5MWelz](https://openreview.net/forum?id=IIgl5MWelz)  
 **代码**: https://github.com/Infini-AI-Lab/M2PO/  
 **领域**: LLM 推理 / 强化学习 / 异步 off-policy RL  
-**关键词**: RLVR, 过期数据, 信赖域, 二阶矩, importance sampling
+**关键词**: RLVR, 过期数据, 信赖域, 二阶矩, importance sampling  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/](https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/)  
 
 ## 一句话总结
 针对异步 RL 训练 LLM 时 rollout 数据严重过期（stale）会导致性能退化或训练崩溃的问题，本文先揭示「先繁荣后崩溃」现象——过期数据其实和 on-policy 数据一样信息丰富，关键在于怎么用——再提出 M2PO，用 importance weight 的二阶矩 $M_2$ 替代 $\epsilon$-clipping 来约束信赖域，只屏蔽极端离群 token、保留绝大多数有用更新，在 1.7B~32B 六种模型上即便数据过期 256 次更新仍能稳定训练并追平 on-policy 性能。

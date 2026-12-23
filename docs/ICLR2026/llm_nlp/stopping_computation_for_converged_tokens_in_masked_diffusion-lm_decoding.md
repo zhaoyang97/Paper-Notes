@@ -13,13 +13,17 @@ tags:
   - "KV Cache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06412](https://arxiv.org/abs/2602.06412)  
 **代码**: [https://daioba.github.io/surelock](https://daioba.github.io/surelock)  
 **领域**: LLM/NLP  
-**关键词**: Masked Diffusion LM, 推理加速, Token Locking, KL散度, KV Cache
+**关键词**: Masked Diffusion LM, 推理加速, Token Locking, KL散度, KV Cache  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/](https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/)  
 
 ## 一句话总结
 提出 SureLock，当 Masked Diffusion LM 中已 unmask 的 token 后验分布稳定后永久锁定该位置（跳过 Q 投影和 FFN，缓存 KV），将每步注意力计算从 $O(N^2d)$ 降为 $O(MNd)$，在 LLaDA-8B 上减少 30-50% FLOPs 且不损生成质量。

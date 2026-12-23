@@ -13,13 +13,17 @@ tags:
   - "视频 grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symphony: A Cognitively-Inspired Multi-Agent System for Long-Video Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Symphony_A_Cognitively-Inspired_Multi-Agent_System_for_Long-Video_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/Haiyang0226/Symphony  
 **领域**: Agent / 视频理解 / 多模态VLM  
-**关键词**: 长视频理解, 多智能体系统, 认知能力解耦, 反思增强协作, 视频 grounding
+**关键词**: 长视频理解, 多智能体系统, 认知能力解耦, 反思增强协作, 视频 grounding  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/](https://papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/)  
 
 ## 一句话总结
 Symphony 模仿人类认知把长视频理解拆给"按能力维度分工"的多个专用智能体（规划、反思、grounding、字幕、视觉感知），用一个 Actor-Critic 式的反思增强动态协作机制反复纠偏推理，并为复杂问题设计了一个会"先扩写查询再用 VLM 打分"的 grounding 智能体，在 LVBench、LongVideoBench、Video-MME、MLVU 四个基准上达到 SOTA，LVBench 比前最优高 5.0%。

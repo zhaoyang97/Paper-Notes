@@ -13,13 +13,17 @@ tags:
   - "LLM智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BackTranslation2.0 -- A Linguistically Motivated Metric to Assess Sign Language Production
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28673](https://arxiv.org/abs/2606.28673)  
 **代码**: [cogvis-cvssp.github.io/BackTranslation2/](https://cogvis-cvssp.github.io/BackTranslation2/) (有)  
 **领域**: 人体理解  
-**关键词**: 手语生成评估, 反向翻译指标, 语言学驱动评估, 多维度评分, LLM智能体
+**关键词**: 手语生成评估, 反向翻译指标, 语言学驱动评估, 多维度评分, LLM智能体  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/](https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/)  
 
 ## 一句话总结
 提出 BackTranslation2.0，一个语言学驱动的文本到手语翻译评估指标，通过两阶段智能体框架（10 个专用工具提取证据 + 4 个 LLM 交叉比对模块）在语法正确性、音系准确性、运动流畅度和生成保真度四个维度上给出确定性评分，在已知损坏和合成数据上与人类判断达到 Pearson r=1.00 / Spearman ρ=1.00，远超现有反向翻译和运动相似度基线。

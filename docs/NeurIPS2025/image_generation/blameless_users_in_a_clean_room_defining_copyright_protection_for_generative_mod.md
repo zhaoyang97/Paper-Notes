@@ -13,13 +13,17 @@ tags:
   - "NAF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blameless Users in a Clean Room: Defining Copyright Protection for Generative Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.19881](https://arxiv.org/abs/2506.19881)  
 **代码**: 有  
 **领域**: AI伦理 / 版权理论  
-**关键词**: 版权保护, 净室原则, 生成模型, 差分隐私, NAF
+**关键词**: 版权保护, 净室原则, 生成模型, 差分隐私, NAF  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/](https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/)  
 
 ## 一句话总结
 重建生成模型可证明版权保护的理论基础——证明现有的 Near Access-Freeness (NAF) 定义不能防止逐字复制（"被污染"），提出"无辜用户"(blameless) 框架和净室版权保护 ($(\kappa,\beta)$-clean) 定义，其中用户在反事实"净室设置"中不会复制则在真实世界中也不太可能复制，并证明差分隐私训练在"黄金数据集"假设下蕴含净室版权保护。

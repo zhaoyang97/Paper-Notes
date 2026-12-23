@@ -13,13 +13,17 @@ tags:
   - "生活服务推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/open-set_living_need_prediction_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/open-set_living_need_prediction_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Set Living Need Prediction with Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02713](https://arxiv.org/abs/2506.02713)  
 **代码**: [https://github.com/tsinghua-fib-lab/PIGEON](https://github.com/tsinghua-fib-lab/PIGEON)  
 **领域**: LLM/NLP, 推荐系统  
-**关键词**: 开放集分类, 生活需求预测, LLM, 图神经网络, 生活服务推荐
+**关键词**: 开放集分类, 生活需求预测, LLM, 图神经网络, 生活服务推荐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/open-set_living_need_prediction_with_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/open-set_living_need_prediction_with_large_language_models/)  
 
 ## 一句话总结
 

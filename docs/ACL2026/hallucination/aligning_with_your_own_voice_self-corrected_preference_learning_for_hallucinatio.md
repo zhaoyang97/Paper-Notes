@@ -13,13 +13,17 @@ tags:
   - "分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24395](https://arxiv.org/abs/2604.24395)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: AVES-DPO, 自我校正, 偏好学习, LVLM 幻觉, 分布对齐
+**关键词**: AVES-DPO, 自我校正, 偏好学习, LVLM 幻觉, 分布对齐  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/](https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/)  
 
 ## 一句话总结
 提出 AVES-DPO 框架：用一致性多模型验证（YOLO/GroundingDINO/Qwen3-VL）在 object/attribute/relation 三层细粒度检测 LVLM 自己生成回复中的幻觉，再让同一个 LVLM 自我校正并丰富细节，得到的偏好对天然处于目标模型的"自身分布"内；仅 5.2K 样本即可在多个幻觉 benchmark 上超过依赖 GPT-4V 教师的 SOTA（数据效率约 25×）。

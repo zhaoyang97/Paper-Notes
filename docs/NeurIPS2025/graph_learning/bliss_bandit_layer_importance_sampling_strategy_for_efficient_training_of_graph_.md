@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLISS: Bandit Layer Importance Sampling Strategy for Efficient Training of Graph Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.22388](https://arxiv.org/abs/2512.22388)  
 **代码**: [https://github.com/linhthi/BLISS-GNN](https://github.com/linhthi/BLISS-GNN)  
 **领域**: 图神经网络 / 高效训练  
-**关键词**: 图采样, 层级重要性采样, 多臂老虎机, GNN训练, 可扩展性
+**关键词**: 图采样, 层级重要性采样, 多臂老虎机, GNN训练, 可扩展性  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/](https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/)  
 
 ## 一句话总结
 提出 BLISS，将 GNN 的层级邻居采样建模为多臂老虎机问题，用 EXP3 算法动态调整每条边的采样概率，根据邻居对节点表示的方差贡献作为奖励信号，在 GCN 和 GAT 上维持或超越全批次训练精度。

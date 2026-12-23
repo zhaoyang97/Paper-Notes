@@ -13,6 +13,9 @@ tags:
   - "时空表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页](https://gaozzzz.github.io/MedVCR/)（项目页）  
 **领域**: 医学图像  
 **关键词**: 反事实推理, 医学视频诊断, 扩散模型, 临床先验, 时空表示学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/)  
 
 ## 一句话总结
 MEDVCR 让医学视频诊断模型学会医生那种"假设这块组织如果是良性会长成什么样"的反事实推理：用扩散模型合成不同病理假设下的组织演化，用三条临床规则约束表示学习，再把"事实观察 vs 反事实假设"的对比融进预测，在宫腔镜活检定位和结肠镜息肉检测上分别把 Recall@1 / AP 提到 93.0%（+10.2%）和 94.8%（+2.6%）。

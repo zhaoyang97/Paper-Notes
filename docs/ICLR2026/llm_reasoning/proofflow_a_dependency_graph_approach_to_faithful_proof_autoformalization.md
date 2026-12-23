@@ -13,13 +13,17 @@ tags:
   - "评测指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s9t2FJVsBH](https://openreview.net/forum?id=s9t2FJVsBH)  
 **代码**: https://github.com/Huawei-AI4Math/ProofFlow  
 **领域**: LLM推理 / 自动形式化 / 定理证明  
-**关键词**: 证明自动形式化, 依赖图, Lean 4, 结构忠实度, 评测指标
+**关键词**: 证明自动形式化, 依赖图, Lean 4, 结构忠实度, 评测指标  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/](https://papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/)  
 
 ## 一句话总结
 ProofFlow 把自然语言证明先拆成一张刻画步骤依赖关系的有向无环图（DAG），再把每一步形式化成一条带显式依赖的高层 Lean 4 引理，从而在"语法正确"之外额外保住原始论证的逻辑结构，并配套提出综合评测指标 PROOFSCORE 和 184 题的大学级基准 PROOFFLOWBENCH，把自动形式化质量从基线的 0.279 推到 0.545。

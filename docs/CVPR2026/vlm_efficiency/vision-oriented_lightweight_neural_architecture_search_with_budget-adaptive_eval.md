@@ -13,13 +13,17 @@ tags:
   - "排序相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Oriented Lightweight Neural Architecture Search with Budget-Adaptive Evaluation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Vision-Oriented_Lightweight_Neural_Architecture_Search_with_Budget-Adaptive_Evaluation_CVPR_2026_paper.html)  
 **代码**: https://github.com/fanyi-plus/tf-nas  
 **领域**: 模型压缩 / 神经架构搜索  
-**关键词**: 神经架构搜索, 训练-free 代理, 视觉探测任务, 预算自适应, 排序相关性
+**关键词**: 神经架构搜索, 训练-free 代理, 视觉探测任务, 预算自适应, 排序相关性  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/](https://papernotes.org/CVPR2026/vlm_efficiency/vision-oriented_lightweight_neural_architecture_search_with_budget-adaptive_eval/)  
 
 ## 一句话总结
 针对神经架构搜索（NAS）"准确但慢的 training-based" 与 "快但不可靠且只认某一类骨干的 training-free" 之间的两难，本文设计六个训练成本几乎可忽略的"视觉专用微型任务"作为架构质量代理，再用一个二次响应面在给定时间预算内自动分配数据量和训练轮数，把排序相关性和搜出架构的精度同时拉到 SOTA，且在 CNN / Transformer / Mamba 三大家族上都通用。

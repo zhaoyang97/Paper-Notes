@@ -13,13 +13,17 @@ tags:
   - "即插即用适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tea-Adapter: Teacher Adapter for Efficient Conditional Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Tea-Adapter_Teacher_Adapter_for_Efficient_Conditional_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 可控生成  
-**关键词**: 视频扩散、可控生成、反向蒸馏、条件专家混合、即插即用适配器
+**关键词**: 视频扩散、可控生成、反向蒸馏、条件专家混合、即插即用适配器  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/](https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/)  
 
 ## 一句话总结
 Tea-Adapter 是一个即插即用的适配器，用「反向蒸馏」把一个小型、已高效微调出多条件控制能力的教师视频扩散模型的控制知识迁移进一个冻结的大型学生视频扩散模型，再用「条件专家混合（MCE）」层在统一架构里动态路由多种条件、并用「特征传播模块」保证跨帧时序一致，从而在低显存下实现高保真、可组合的多条件可控视频生成。

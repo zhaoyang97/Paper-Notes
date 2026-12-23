@@ -13,13 +13,17 @@ tags:
   - "信息操纵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.01728](https://arxiv.org/abs/2512.01728)  
 **代码**: [GitHub](https://github.com/ICTMCG/OmiGraph)  
 **领域**: 社会计算  
-**关键词**: 虚假信息检测, 遗漏感知, 图神经网络, 大语言模型, 信息操纵
+**关键词**: 虚假信息检测, 遗漏感知, 图神经网络, 大语言模型, 信息操纵  
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/](https://papernotes.org/AAAI2026/social_computing/reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Full-Path Evaluation of LLM Agents Beyond Final State
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20998](https://arxiv.org/abs/2509.20998)  
 **代码**: [https://github.com/Synkrasis-Labs/CORE](https://github.com/Synkrasis-Labs/CORE)  
 **领域**: Agent  
-**关键词**: Agent评估, 全路径评估, 确定有限自动机, 安全性, 工具调用
+**关键词**: Agent评估, 全路径评估, 确定有限自动机, 安全性, 工具调用  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/](https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/)  
 
 ## 一句话总结
 提出CORE框架：用确定有限自动机（DFA）编码Agent任务的合法工具调用路径，引入5个互补指标（路径正确性、顺序正确性、前缀危险性、有害调用率、效率）从全路径而非仅终态评估Agent行为，揭示了传统终态评估中不可见的安全和效率差异。

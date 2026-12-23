@@ -13,13 +13,17 @@ tags:
   - "场景认知图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Collaborative Cognition for Zero-Shot 3D Understanding
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24649](https://arxiv.org/abs/2606.24649)  
 **代码**: 未公开；项目页: [https://zhangbo135.github.io/agentic-collaborative-cognition/](https://zhangbo135.github.io/agentic-collaborative-cognition/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 零样本3D理解, 多智能体协作, 视角规划, 3D视觉定位, 场景认知图
+**关键词**: 零样本3D理解, 多智能体协作, 视角规划, 3D视觉定位, 场景认知图  
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/](https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/)  
 
 ## 一句话总结
 这篇论文把零样本 3D 场景理解改造成 Planning Agent 与 Perception Agent 围绕显式 holistic cognitive map 反复协作的过程，通过主动补关键视角、跨视角记录物体属性和反馈式候选过滤，在 ScanRefer / Nr3D / SQA3D / ScanQA 等 6 个基准上明显优于已有零样本方法。

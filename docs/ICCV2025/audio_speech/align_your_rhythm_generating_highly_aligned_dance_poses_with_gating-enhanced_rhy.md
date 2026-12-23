@@ -13,13 +13,17 @@ tags:
   - "人体动作生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17340](https://arxiv.org/abs/2503.17340)  
 **代码**: [https://danceba.github.io/](https://danceba.github.io/)  
 **领域**: 人体理解 / 音乐驱动舞蹈生成  
-**关键词**: 音乐驱动舞蹈生成, 节奏对齐, 门控注意力, Mamba, 人体动作生成
+**关键词**: 音乐驱动舞蹈生成, 节奏对齐, 门控注意力, Mamba, 人体动作生成  
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/](https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/)  
 
 ## 一句话总结
 提出Danceba框架，通过基于相位的节奏提取（PRE）、时序门控因果注意力（TGCA）和并行Mamba运动建模（PMMM）三个核心模块，实现音乐驱动的高节奏对齐、高多样性舞蹈生成，在AIST++数据集上FIDk提升48.68%、BAS提升12%。

@@ -13,13 +13,17 @@ tags:
   - "Grad-CAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Complete Merger Identification at Cosmic Noon with Deep Learning
 
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
 **arXiv**: [2511.15006](https://arxiv.org/abs/2511.15006)  
 **代码**: [https://github.com/alschechter/NeurIPSCosmicNoonMergerID](https://github.com/alschechter/NeurIPSCosmicNoonMergerID)  
 **领域**: 天体物理 / 深度学习  
-**关键词**: 星系合并识别, ResNet18, 宇宙正午, IllustrisTNG, Grad-CAM
+**关键词**: 星系合并识别, ResNet18, 宇宙正午, IllustrisTNG, Grad-CAM  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/](https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/)  
 
 ## 一句话总结
 在 IllustrisTNG50 模拟生成的模拟 HST CANDELS 图像上训练 ResNet18，首次证明深度学习可以在高红移 $1<z<1.5$ 下成功识别包括小质量比合并（minor merger, $\mu \geq 1/10$）和低质量星系（$M_\star > 10^8 M_\odot$）在内的星系合并，总体准确率约 73%，并通过 Grad-CAM 和 UMAP 深入分析了模型行为。

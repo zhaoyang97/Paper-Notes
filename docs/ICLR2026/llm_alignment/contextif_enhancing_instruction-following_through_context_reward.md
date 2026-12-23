@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextIF: Enhancing Instruction-Following through Context Reward
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuscGSmfEf](https://openreview.net/forum?id=IuscGSmfEf)  
 **代码**: https://github.com/ECNU-Text-Computing/ContextIF  
 **领域**: 对齐RLHF / 指令遵循 / 强化学习  
-**关键词**: 指令遵循、上下文学习、上下文奖励、GRPO、灾难性遗忘
+**关键词**: 指令遵循、上下文学习、上下文奖励、GRPO、灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/](https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/)  
 
 ## 一句话总结
 ContextIF 用强化学习训练一个"上下文生成器"，让它针对每条指令自动产出约束摘要 + 平行示范，再把这段上下文喂给参数冻结的目标模型做一次上下文学习；靠一套结构 + 语义复合的 Context Reward 引导生成，使开源 8B 模型在 IFEval 上从 77.11 涨到 83.35，且不损伤甚至提升通用能力。

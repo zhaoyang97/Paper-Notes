@@ -13,12 +13,16 @@ tags:
   - "结构学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaSIC: BayesNet Structure Learning for Computational Scalable Neural Image Compression
 
 **会议**: ECCV 2024  
 **代码**: [https://github.com/worldlife123/cbench_BaSIC](https://github.com/worldlife123/cbench_BaSIC)  
 **领域**: 模型压缩 / 图像压缩  
-**关键词**: 神经图像压缩, 贝叶斯网络, 计算可扩展性, 自回归模型, 结构学习
+**关键词**: 神经图像压缩, 贝叶斯网络, 计算可扩展性, 自回归模型, 结构学习  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/](https://papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)  
 
 ## 一句话总结
 

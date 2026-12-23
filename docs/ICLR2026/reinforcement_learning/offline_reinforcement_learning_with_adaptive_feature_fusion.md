@@ -13,13 +13,17 @@ tags:
   - "轨迹拼接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Reinforcement Learning with Adaptive Feature Fusion
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uD9UT0gHLH](https://openreview.net/forum?id=uD9UT0gHLH)  
 **代码**: https://github.com/wangtieru2/QDFFDT (有)  
 **领域**: 离线强化学习 / 序列建模 / Decision Transformer  
-**关键词**: 离线RL, RCSL, Decision Transformer, 特征融合, 轨迹拼接
+**关键词**: 离线RL, RCSL, Decision Transformer, 特征融合, 轨迹拼接  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/](https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/)  
 
 ## 一句话总结
 这篇论文针对 Decision Transformer 这类「把强化学习当序列建模」的方法容易过拟合历史次优子轨迹、拼不出更优轨迹的问题，提出 QDFFDT：用一个可学习的、随状态变化的融合系数，把「全局序列特征」和「局部单步马尔可夫特征」自适应地加权融合，再叠加 Q 学习模块做价值引导，在 D4RL 基准上达到 SOTA。

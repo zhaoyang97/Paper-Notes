@@ -13,13 +13,17 @@ tags:
   - "渐进训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Supernet Training for Efficient Visual Autoregressive Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Progressive_Supernet_Training_for_Efficient_Visual_Autoregressive_Modeling_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 高效推理 / 视觉自回归生成  
-**关键词**: 视觉自回归, supernet, 弹性深度, KV cache, 渐进训练
+**关键词**: 视觉自回归, supernet, 弹性深度, KV cache, 渐进训练  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/](https://papernotes.org/CVPR2026/model_compression/progressive_supernet_training_for_efficient_visual_autoregressive_modeling/)  
 
 ## 一句话总结
 VARiant 发现视觉自回归（VAR）模型存在"尺度-深度非对称依赖"——早期低分辨率尺度极度依赖网络深度、后期高分辨率尺度对深度很鲁棒，据此把一个 30 层 VAR 训成**共享权重的弹性深度 supernet**（早尺度走全网络、晚尺度走 2–16 层子网），再用三阶段动态比例渐进训练打破固定比例的 Pareto 前沿，在 ImageNet 上让 d16/d8 子网几乎不掉点（FID 2.05/2.15 vs 1.95）却省 40–65% 显存。

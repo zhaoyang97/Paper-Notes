@@ -14,13 +14,17 @@ tags:
   - "归一化流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ergodic Generative Flows
 
 **会议**: ICML2025  
 **arXiv**: [2505.03561](https://arxiv.org/abs/2505.03561)  
 **代码**: 待确认  
 **领域**: 生成流 / 强化学习 / 模仿学习  
-**关键词**: Generative Flow Networks, 遍历性, 微分同胚, flow-matching, 模仿学习, 归一化流
+**关键词**: Generative Flow Networks, 遍历性, 微分同胚, flow-matching, 模仿学习, 归一化流  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/](https://papernotes.org/ICML2025/reinforcement_learning/ergodic_generative_flows/)  
 
 ## 一句话总结
 

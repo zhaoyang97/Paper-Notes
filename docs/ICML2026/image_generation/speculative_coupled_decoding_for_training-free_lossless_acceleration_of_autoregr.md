@@ -13,13 +13,17 @@ tags:
   - "无损加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2510.24211](https://arxiv.org/abs/2510.24211)  
 **代码**: https://github.com/junhyukso/SCD (有)  
 **领域**: 图像生成 / 自回归视觉模型 / 推理加速  
-**关键词**: 投机解码, Jacobi 迭代, Coupling, 自回归图像生成, 无损加速
+**关键词**: 投机解码, Jacobi 迭代, Coupling, 自回归图像生成, 无损加速  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/](https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/)  
 
 ## 一句话总结
 本文发现 Speculative Jacobi Decoding (SJD) 在自回归视觉生成中加速有限的根因是连续迭代之间 draft token 的独立采样导致 collision 概率几乎为零；只需把独立采样换成 Maximal/Gumbel Coupling（一行修改、零额外训练），就能把图像生成最高加速到 $4.2\times$、视频生成 $13.6\times$，并严格保持输出分布与原 AR 解码一致。

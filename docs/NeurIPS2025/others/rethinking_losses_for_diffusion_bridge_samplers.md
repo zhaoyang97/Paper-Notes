@@ -12,13 +12,17 @@ tags:
   - "可学习扩散系数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Losses for Diffusion Bridge Samplers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10982](https://arxiv.org/abs/2506.10982)  
 **代码**: [GitHub](https://github.com/sanokows/RethinkingLossesForDiffusionBridgeSamplers)  
 **领域**: LLM评测  
-**关键词**: 扩散桥采样器, 损失函数, 反向KL散度, Log Variance损失, 可学习扩散系数
+**关键词**: 扩散桥采样器, 损失函数, 反向KL散度, Log Variance损失, 可学习扩散系数  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/](https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/)  
 
 ## 一句话总结
 

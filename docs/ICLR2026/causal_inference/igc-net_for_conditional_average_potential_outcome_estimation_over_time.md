@@ -14,6 +14,9 @@ tags:
   - "MIMIC-III"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGC-Net for Conditional Average Potential Outcome Estimation Over Time
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/konstantinhess/IGC_net](https://github.com/konstantinhess/IGC_net)  
 **领域**: 因果推断 / 时序潜在结果估计 / 医疗决策  
 **关键词**: 时变混杂, G-computation, 条件平均潜在结果(CAPO), 迭代回归, 反事实预测, MIMIC-III  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/](https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/)  
 
 ## 一句话总结
 提出 **IGC-Net**：第一个用纯回归式迭代 G-computation 端到端估计时序条件平均潜在结果(CAPO)的神经网络，既正确校正时变混杂、又绕开逆倾向权重的除零不稳定和 G-Net 对全分布的高维估计。

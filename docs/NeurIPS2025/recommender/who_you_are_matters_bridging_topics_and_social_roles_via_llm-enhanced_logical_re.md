@@ -12,13 +12,17 @@ tags:
   - "逻辑推理图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who You Are Matters: Bridging Topics and Social Roles via LLM-Enhanced Logical Recommendation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10940](https://arxiv.org/abs/2505.10940)  
 **代码**: [https://github.com/Code2Q/TagCF](https://github.com/Code2Q/TagCF)  
 **领域**: 推荐系统 / LLM增强  
-**关键词**: 推荐系统, 用户角色建模, LLM知识提取, 标签协同过滤, 逻辑推理图
+**关键词**: 推荐系统, 用户角色建模, LLM知识提取, 标签协同过滤, 逻辑推理图  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/](https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/)  
 
 ## 一句话总结
 提出 TagCF 框架，通过 MLLM 提取用户角色标签和物品话题标签，再用 LLM 推理构建 U2I/I2U 逻辑图（用户角色与物品类型的因果关联），辅以标签编码器、对比学习增强和逻辑推理评分三种集成策略增强推荐，在亿级用户的工业在线A/B测试中互动指标提升0.946%、多样性提升0.102%，离线实验NDCG@10提升8.06%。

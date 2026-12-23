@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/RedMediaTech/ODTSR  
 **领域**: 图像恢复 / 扩散模型  
-**关键词**: 真实图像超分, 一步扩散, 扩散Transformer, 可控生成, 对抗训练
+**关键词**: 真实图像超分, 一步扩散, 扩散Transformer, 可控生成, 对抗训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/](https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/)  
 
 ## 一句话总结
 基于 Qwen-Image 的一步式扩散 Transformer（ODTSR），用「噪声混合视觉流」让保真度和提示可控性可以同时拿到、并由一个保真度权重 $f$ 连续调节，再配合「保真度感知对抗训练」把多步去噪压成单步推理，在通用真实超分和中英文文字图超分上都达到 SOTA。

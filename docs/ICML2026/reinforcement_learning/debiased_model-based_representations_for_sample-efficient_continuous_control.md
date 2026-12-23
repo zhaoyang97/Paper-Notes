@@ -13,13 +13,17 @@ tags:
   - "primacy bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR.Q: Debiased Model-based Representations for Sample-efficient Continuous Control
 
 **会议**: ICML 2026  
 **arXiv**: [2605.11711](https://arxiv.org/abs/2605.11711)  
 **代码**: <https://github.com/dmksjfl/DR.Q>  
 **领域**: 强化学习 / off-policy actor-critic / 表示学习  
-**关键词**: 模型化表示, 互信息, InfoNCE, faded PER, primacy bias
+**关键词**: 模型化表示, 互信息, InfoNCE, faded PER, primacy bias  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/](https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/)  
 
 ## 一句话总结
 DR.Q 在 MR.Q 类"模型化表示 + actor-critic"骨架上加两件事——用 InfoNCE 显式最大化 $z_{sa}$ 与下一状态表示 $z_{s'}$ 的互信息，再用"PER × forget"融合的 faded prioritized replay 缓解早期经验过拟合——在 73 个连续控制任务上用单一超参组击败 SimBaV2 / MR.Q / TDMPC2 等强基线。

@@ -13,13 +13,17 @@ tags:
   - "个性化分区"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCA: Graph-Guided Deep Embedding Clustering for Brain Atlases
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01426](https://arxiv.org/abs/2509.01426)  
 **代码**: [https://github.com/ncclab-sustech/DCA](https://github.com/ncclab-sustech/DCA)  
 **领域**: 脑影像 / 脑图谱构建  
-**关键词**: 脑图谱, 深度聚类, Swin-UNETR, 图正则化, 个性化分区
+**关键词**: 脑图谱, 深度聚类, Swin-UNETR, 图正则化, 个性化分区  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/](https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/)  
 
 ## 一句话总结
 DCA（Deep Cluster Atlas）提出图引导深度嵌入聚类框架，结合预训练 Swin-UNETR 的体素级时空嵌入和 KNN 图空间正则化，通过 KL 散度对齐软分配与图谱聚类辅助标签，生成功能一致且空间连续的个性化脑图谱，在 HCP 数据集上同态性提升 98.8%、轮廓系数提升 29%，并在自闭症诊断、认知解码等下游任务中超越现有图谱。

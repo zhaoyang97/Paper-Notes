@@ -13,13 +13,17 @@ tags:
   - "Ranking Loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Large Language Models in Traffic Flow Forecasting
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12201](https://arxiv.org/abs/2412.12201)  
 **代码**: [https://github.com/YushengZhao/LEAF](https://github.com/YushengZhao/LEAF)  
 **领域**: 自动驾驶  
-**关键词**: 交通流预测, LLM判别能力, 图神经网络, 超图, Ranking Loss
+**关键词**: 交通流预测, LLM判别能力, 图神经网络, 超图, Ranking Loss  
+**网页版**: [https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/](https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/)  
 
 ## 一句话总结
 提出 LEAF 框架，用图分支（pair-wise关系）和超图分支（non-pair-wise关系）的双分支预测器生成候选预测，再用冻结的 LLM 作为选择器（判别而非生成）挑选最优预测，通过 ranking loss 反馈优化预测器，在 PEMS 数据集上取得 SOTA。

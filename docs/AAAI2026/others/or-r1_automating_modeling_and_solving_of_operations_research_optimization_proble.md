@@ -12,13 +12,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OR-R1: Automating Modeling and Solving of Operations Research Optimization Problems
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09092](https://arxiv.org/abs/2511.09092)  
 **代码**: [GitHub](https://github.com/SCUTE-ZZ/OR-R1)  
 **领域**: 其他  
-**关键词**: 运筹学, LLM微调, 强化学习, 测试时适应, 数据高效
+**关键词**: 运筹学, LLM微调, 强化学习, 测试时适应, 数据高效  
+**网页版**: [https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/](https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/)  
 
 ## 一句话总结
 

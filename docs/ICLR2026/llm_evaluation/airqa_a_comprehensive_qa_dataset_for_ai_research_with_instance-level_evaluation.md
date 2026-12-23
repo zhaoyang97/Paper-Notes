@@ -14,13 +14,17 @@ tags:
   - "轨迹合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AirQA: A Comprehensive QA Dataset for AI Research with Instance-Level Evaluation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RuUXnRyqcy](https://openreview.net/forum?id=RuUXnRyqcy)  
 **代码**: https://github.com/OpenDFM/AirQA  
 **领域**: LLM 评测 / 科研问答 Benchmark / Agent / 指令数据合成  
-**关键词**: 科研问答, 实例级评测, 多模态, 多任务, 工具调用 Agent, 轨迹合成
+**关键词**: 科研问答, 实例级评测, 多模态, 多任务, 工具调用 Agent, 轨迹合成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/airqa_a_comprehensive_qa_dataset_for_ai_research_with_instance-level_evaluation/)  
 
 ## 一句话总结
 AirQA 是一个人工标注的 AI 科研问答数据集（13,956 篇论文、1,246 道题），覆盖单文/多文/检索/综合四类问题与文本/表格/图像/公式/元数据五类元素，并首次用 19 个「逐题定制」的 Python 函数做实例级客观评测；同时提出三智能体框架 EXTRACTOR 自动合成问答对与交互轨迹，让 7B 小模型微调后达到 14B 模型的工具调用水平。

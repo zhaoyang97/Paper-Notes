@@ -13,13 +13,17 @@ tags:
   - "Truncated CLIP Entropy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring What Matters Beyond Text: Evaluating Multimodal Summaries by Quality, Alignment, and Diversity (MM-Eval)
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.11693](https://arxiv.org/abs/2605.11693)  
 **代码**: https://github.com/abidmeeraj/MM-Eval  
 **领域**: 多模态评测 / 摘要 / 可解释评测  
-**关键词**: 多模态摘要, 评测框架, OpenFActScore, MLLM-as-Judge, Truncated CLIP Entropy
+**关键词**: 多模态摘要, 评测框架, OpenFActScore, MLLM-as-Judge, Truncated CLIP Entropy  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/](https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/)  
 
 ## 一句话总结
 针对"多模态摘要带多模态输出 (MSMO)"任务，提出 MM-Eval 评测框架：把文本质量 (OpenFActScore + G-Eval)、跨模态对齐 (MLLM-as-Judge) 和视觉多样性 (Truncated CLIP Entropy) 三个分项分数用 Ridge 回归学到的权重聚合成单一打分，在 mLLM-EVAL 新闻基准上对人类偏好的 Kendall $\tau$ 从 equal-weight baseline 的 0.041 提升到 0.374。

@@ -13,13 +13,17 @@ tags:
   - "偏好学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleDoctor: Towards Specialist Reward Model for Style-centric Generation Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleDoctor_Towards_Specialist_Reward_Model_for_Style-centric_Generation_Tasks_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xilin-He/StyleDoctor （论文标注「Dataset and code are available」，仓库地址 ⚠️ 以原文为准）  
 **领域**: 图像生成 / 风格迁移 / 奖励模型  
-**关键词**: 风格奖励模型, 风格一致性, 强化微调, 多模态大模型, 偏好学习
+**关键词**: 风格奖励模型, 风格一致性, 强化微调, 多模态大模型, 偏好学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/](https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/)  
 
 ## 一句话总结
 StyleDoctor 用一个基于多模态大模型（Qwen2.5-VL-3B）的「风格专用奖励模型」替代通用的人类偏好奖励模型——先构建 40 万条「四元组」风格偏好数据集 SPRData，再三阶段训练让模型同时会读图像风格和文本风格语义，最终作为奖励信号去强化微调扩散模型，把风格生成/迁移的风格一致性显著拉高。

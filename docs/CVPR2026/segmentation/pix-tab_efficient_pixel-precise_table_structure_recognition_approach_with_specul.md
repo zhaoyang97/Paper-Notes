@@ -13,13 +13,17 @@ tags:
   - "端侧部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIX-TAB: Efficient PIXel-Precise TABle Structure Recognition Approach with Speculative Decoding and Region-Based Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zaytsev_PIX-TAB_Efficient_PIXel-Precise_TABle_Structure_Recognition_Approach_with_Speculative_Decoding_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 语义分割 / 文档智能  
-**关键词**: 表格结构识别, 像素级 token, 推测解码, 区域分割, 端侧部署
+**关键词**: 表格结构识别, 像素级 token, 推测解码, 区域分割, 端侧部署  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/](https://papernotes.org/CVPR2026/segmentation/pix-tab_efficient_pixel-precise_table_structure_recognition_approach_with_specul/)  
 
 ## 一句话总结
 PIX-TAB 用「直接把行列像素坐标编进序列」的 PAPP token 让一个轻量编码器-解码器在推理时不再需要独立的 bbox 头，再叠加一套纯解析的推测解码和基于洪水填充的区域分割兜底大表格，做出一个能在手机上跑、比全量版本快 3 倍多的表格结构识别模型。

@@ -13,13 +13,17 @@ tags:
   - "表格型 MDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-learning with Posterior Sampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4z7OlgSxC](https://openreview.net/forum?id=a4z7OlgSxC)  
 **代码**: 待确认  
 **领域**: 强化学习 / 探索理论  
-**关键词**: 后验采样, Q-learning, Thompson 采样, regret 上界, 表格型 MDP
+**关键词**: 后验采样, Q-learning, Thompson 采样, regret 上界, 表格型 MDP  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/)  
 
 ## 一句话总结
 本文提出 PSQL——第一个用「对 Q 值维护高斯后验、采样后取 argmax」来做探索的 Q-learning 算法，并通过把目标值（target）的计算改成「乐观的多样本采样」，首次为这种最自然的后验采样式 Q-learning 证明了 $\tilde{O}(H^2\sqrt{SAT})$ 的近最优 regret 上界。

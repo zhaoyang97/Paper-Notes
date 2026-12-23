@@ -14,6 +14,9 @@ tags:
   - "linear regression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Adapt: In-Context Learning Beyond Stationarity
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning_theory  
 **关键词**: in-context learning, gated linear attention, non-stationarity, recency bias, gradient flow, linear regression  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/](https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/)  
 
 ## 一句话总结
 本文给出了**非平稳（时变）回归**下 in-context learning 的首个理论刻画：证明门控线性注意力（GLA）通过一个可学习的遗忘因子 $\lambda$ 实现"可学习的近因偏置"，在回归权重随一阶自回归过程漂移时，训练/测试误差都严格低于标准线性注意力，且最优 $\lambda<1$。

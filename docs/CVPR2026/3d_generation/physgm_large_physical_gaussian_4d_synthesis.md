@@ -14,13 +14,17 @@ tags:
   - "MPM仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysGM: Large Physical Gaussian Model for Feed-Forward 4D Synthesis
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.13911](https://arxiv.org/abs/2508.13911)  
 **代码**: [项目页面](https://hihixiaolv.github.io/PhysGM.github.io/)  
 **领域**: 3D生成与编辑  
-**关键词**: 4D合成, 物理感知高斯, 前馈推理, DPO对齐, 单图到4D, MPM仿真
+**关键词**: 4D合成, 物理感知高斯, 前馈推理, DPO对齐, 单图到4D, MPM仿真  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/](https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/)  
 
 ## 一句话总结
 首个从单张图像前馈预测3DGS+物理属性（材质类别/杨氏模量/泊松比）的框架，两阶段训练（监督预训练+DPO偏好微调）完全绕过SDS和可微物理引擎，配合50K+ PhysAssets数据集，1分钟内生成高保真4D物理仿真，CLIP_sim和人类偏好率均超越逐场景优化方法。

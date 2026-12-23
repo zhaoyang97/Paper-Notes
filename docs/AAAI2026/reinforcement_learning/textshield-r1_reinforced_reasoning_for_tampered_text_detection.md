@@ -13,13 +13,17 @@ tags:
   - "文本取证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextShield-R1: Reinforced Reasoning for Tampered Text Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.19828](https://arxiv.org/abs/2602.19828)  
 **代码**: [github.com/qcf-568/TextShield](https://github.com/qcf-568/TextShield)  
 **领域**: 强化学习  
-**关键词**: 篡改文本检测, 多模态大模型, GRPO, 持续预训练, 文本取证
+**关键词**: 篡改文本检测, 多模态大模型, GRPO, 持续预训练, 文本取证  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/](https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/)  
 
 ## 一句话总结
 

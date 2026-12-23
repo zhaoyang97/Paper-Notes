@@ -13,13 +13,17 @@ tags:
   - "门控注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Attention Multiple-Instance Learning Enhanced by LLM Reasoning for Cognitive Distortion Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2509.17292](https://arxiv.org/abs/2509.17292)  
 **代码**: [GitHub](https://github.com/cocoboldongle/MVACD)  
 **领域**: 医学NLP  
-**关键词**: 认知扭曲检测, 多实例学习, LLM推理, 心理学分解, 门控注意力
+**关键词**: 认知扭曲检测, 多实例学习, LLM推理, 心理学分解, 门控注意力  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/](https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "风格化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Scale Space: A Framework for Controllable Image Abstraction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mishiba_Semantic_Scale_Space_A_Framework_for_Controllable_Image_Abstraction_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 非真实感渲染（NPR）  
-**关键词**: 图像抽象, 可控平滑, 语义边界, 各向异性扩散, 风格化
+**关键词**: 图像抽象, 可控平滑, 语义边界, 各向异性扩散, 风格化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/](https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/)  
 
 ## 一句话总结
 本文把"图像抽象"重新表述成一个由**平滑强度** $t$ 和**语义粒度** $g$ 张成的二维空间（Semantic Scale Space, SSS），用一个可控边界检测器把"该保留哪些结构"这件事从平滑过程里**外化**出来，并给出一个具体的遍历策略 AGSS（单边 donor-gated 扩散 + 细到粗粒度调度），在等量平滑下比经典基线保留更多语义边界、几何漂移更小，下游 NPR 风格化结果也被用户显著更偏好。

@@ -13,13 +13,17 @@ tags:
   - "sparse update"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiEdit: Lifelong Model Editing with Hierarchical Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11214](https://arxiv.org/abs/2604.11214)  
 **代码**: https://github.com/yangfanww/hiedit  
 **领域**: 安全  
-**关键词**: lifelong model editing, hierarchical RL, hypernetwork, layer selection, sparse update
+**关键词**: lifelong model editing, hierarchical RL, hypernetwork, layer selection, sparse update  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/](https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/)  
 
 ## 一句话总结
 HiEdit 用分层强化学习把"终身模型编辑"拆成 high-level 选层 + low-level 算梯度更新两个子任务，让 hypernetwork 按知识自适应地只动一半的层，把强基线 RLEdit 平均再提 8.48%。

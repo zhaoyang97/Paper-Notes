@@ -13,13 +13,17 @@ tags:
   - "SFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptimSyn: Influence-Guided Rubrics Optimization for Synthetic Data Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vFcm5sOitq](https://openreview.net/forum?id=vFcm5sOitq)  
 **代码**: 无  
 **领域**: LLM预训练 / 合成数据 / 强化学习  
-**关键词**: 合成数据, 影响力函数, rubric优化, GRPO, SFT
+**关键词**: 合成数据, 影响力函数, rubric优化, GRPO, SFT  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/](https://papernotes.org/ICLR2026/llm_pretraining/optimsyn_influence-guided_rubrics_optimization_for_synthetic_data_generation/)  
 
 ## 一句话总结
 OptimSyn 把"为合成数据写 rubric（生成规则）"从专家手工活变成一个可学习的策略：用基于梯度的影响力分数衡量每条合成 QA 对目标模型训练的真实贡献，再把这个分数当成奖励，用 GRPO 训练一个 rubric 生成器，在人文社科和医疗两类知识密集领域稳定刷出比主流开源 SFT 语料更好的下游精度。

@@ -13,13 +13,17 @@ tags:
   - "Texture Generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-Adapter: Multi-view Consistent Image Generation Made Easy
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.03632](https://arxiv.org/abs/2412.03632)  
 **代码**: [有](https://huanngzh.github.io/MV-Adapter-Page/)  
 **领域**: 图像生成  
-**关键词**: Multi-view Generation, Adapter, diffusion model, 3D Generation, Texture Generation
+**关键词**: Multi-view Generation, Adapter, diffusion model, 3D Generation, Texture Generation  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/](https://papernotes.org/ICCV2025/image_generation/mv-adapter_multi-view_consistent_image_generation_made_easy/)  
 
 ## 一句话总结
 

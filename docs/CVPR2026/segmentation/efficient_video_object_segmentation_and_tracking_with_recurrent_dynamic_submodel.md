@@ -13,6 +13,9 @@ tags:
   - "LoRA微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Video Object Segmentation and Tracking with Recurrent Dynamic Submodel
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频目标分割  
 **关键词**: 视频目标分割, 动态网络, SAM2加速, 块跳过, LoRA微调  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/](https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/)  
 
 ## 一句话总结
 针对 SAM2 这类视频分割大模型推理太慢的问题，本文用一个"预测感知路由器"（吃上一帧分割掩码 + 当前帧视觉特征）为每一帧只激活一个子模型块集合，再用"重要性感知 LoRA"只微调最关键的块，在 DAVIS 2017 上实现 1.3× 真实加速、性能仅掉 <0.4%，且只训练 3% 参数。

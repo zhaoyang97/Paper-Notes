@@ -13,13 +13,17 @@ tags:
   - "不变表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSTM: Temporal Segmentation for Task-relevant Mask in Visual Reinforcement Learning Generalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_TSTM_Temporal_Segmentation_for_Task-relevant_Mask_in_Visual_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/sduwcdd/tstm  
 **领域**: 强化学习 / 视觉泛化  
-**关键词**: 视觉强化学习, 泛化, 任务相关掩码, 时序分割, 不变表示学习
+**关键词**: 视觉强化学习, 泛化, 任务相关掩码, 时序分割, 不变表示学习  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/](https://papernotes.org/CVPR2026/reinforcement_learning/tstm_temporal_segmentation_for_task-relevant_mask_in_visual_reinforcement_learni/)  
 
 ## 一句话总结
 TSTM 用一个带 ConvLSTM 的「编码器-时序-解码器」分割网络从连续多帧观测里抠出任务相关区域（掩码），再配合 VICReg 式不变表示学习和策略一致性约束训练 SAC，在 DMC-GB 的 video easy/hard 上把视觉强化学习的泛化能力刷到 SOTA。

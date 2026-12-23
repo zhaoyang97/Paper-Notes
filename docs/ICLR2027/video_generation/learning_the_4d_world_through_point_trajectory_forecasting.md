@@ -12,13 +12,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the 4D World through Point Trajectory Forecasting
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.28594](https://arxiv.org/abs/2610.28594)  
 **OpenReview**: [https://openreview.net/forum?id=bzRZfhhWFl](https://openreview.net/forum?id=bzRZfhhWFl)  
 **领域**: 视频生成  
-**关键词**: 4D世界模型, 多视角视频预测, 3D点轨迹预测, 机器人操作
+**关键词**: 4D世界模型, 多视角视频预测, 3D点轨迹预测, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/](https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/)  
 
 ## 一句话总结
 本文提出多视角视频-点世界模型 VPM（Video-Point Model），在条件生成任意未来视角视频的同时联合预测场景中持久 3D 点的未来轨迹，并配套构建了 VPM-Data 数据集与 VP-WorldBench 评测基准；显式 3D 点运动监督在所有仿真与真实基准上同时提升了视频生成保真度、跨视角几何一致性以及动作扩展版的机器人操作成功率。

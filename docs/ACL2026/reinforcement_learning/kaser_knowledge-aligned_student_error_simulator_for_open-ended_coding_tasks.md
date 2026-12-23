@@ -13,6 +13,9 @@ tags:
   - "知识追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KASER: Knowledge-Aligned Student Error Simulator for Open-Ended Coding Tasks
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/umass-ml4ed/code_personalization  
 **领域**: 强化学习 / 教育AI / 代码生成  
 **关键词**: 学生建模, 编程教育, 错误模拟, GRPO, 知识追踪  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/](https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/)  
 
 ## 一句话总结
 KASER先估计学生对知识点的掌握度，再用GRPO和“代码相似度 + 错误匹配 + 多样性”混合奖励训练代码生成器，使其能模拟与学生知识状态一致的编程错误。

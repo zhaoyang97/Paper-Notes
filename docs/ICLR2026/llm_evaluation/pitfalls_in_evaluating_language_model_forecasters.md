@@ -13,13 +13,17 @@ tags:
   - "评测可信度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pitfalls in Evaluating Language Model Forecasters
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z85kARAoyD](https://openreview.net/forum?id=z85kARAoyD)  
 **代码**: 待确认  
 **领域**: LLM 评测 / 预测（forecasting）/ 时序泄漏  
-**关键词**: LLM 预测、回测、时间泄漏、基准博弈、评测可信度
+**关键词**: LLM 预测、回测、时间泄漏、基准博弈、评测可信度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/](https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/)  
 
 ## 一句话总结
 这是一篇立场/分析论文：作者系统梳理了「用 LLM 做未来事件预测」这个新方向在评测上独有的两大类陷阱——回测中的各种时间泄漏让结果不可信，以及基准分数难以外推到真实预测能力——并用大量来自已有工作的具体例子论证「LLM 已达到甚至超越人类预测水平」的结论需要被严肃质疑。

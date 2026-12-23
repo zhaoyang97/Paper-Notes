@@ -12,6 +12,9 @@ tags:
   - "多跳问答 (Multi-Hop QA)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiCA: Pivot-Based Credit Assignment for Search Agentic Reinforcement Learning
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=4CNCefRkpK](https://openreview.net/forum?id=4CNCefRkpK)  
 **代码**: [https://github.com/novdream/PiCA](https://github.com/novdream/PiCA)  
 **领域**: LLM Agent  
-**关键词**: 搜索智能体 (Search Agent)、强化学习 (Reinforcement Learning)、信用分配 (Credit Assignment)、势能奖励重塑 (PBRS)、多跳问答 (Multi-Hop QA)
+**关键词**: 搜索智能体 (Search Agent)、强化学习 (Reinforcement Learning)、信用分配 (Credit Assignment)、势能奖励重塑 (PBRS)、多跳问答 (Multi-Hop QA)  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/](https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/)  
 
 ## 一句话总结
 针对搜索智能体强化学习中长期信用分配面临的奖励稀疏、孤立步骤评估与分布偏移难题，提出基于势能奖励重塑的关键步骤信用分配框架（PiCA），将轨迹建模为基于历史上下文的累积搜索进展，在七大知识密集型问答基准上取得显著性能提升。

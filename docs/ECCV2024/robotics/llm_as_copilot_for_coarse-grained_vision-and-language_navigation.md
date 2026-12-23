@@ -13,12 +13,16 @@ tags:
   - "主动求助"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as Copilot for Coarse-Grained Vision-and-Language Navigation
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: LLM Agent / 机器人导航  
-**关键词**: 视觉语言导航, 大语言模型, 粗粒度指令, 困惑度评分, 主动求助
+**关键词**: 视觉语言导航, 大语言模型, 粗粒度指令, 困惑度评分, 主动求助  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/](https://papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)  
 
 ## 一句话总结
 本文提出VLN-Copilot框架，让视觉语言导航智能体在粗粒度（简短模糊）指令下遇到困惑时主动向LLM求助，LLM作为副驾驶实时生成细粒度导航指导，在两个粗粒度VLN数据集上显著提升导航成功率。

@@ -13,13 +13,17 @@ tags:
   - "定理证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whatever Remains Must Be True: Filtering Drives Reasoning in LLMs, Shaping Diversity
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.05962](https://arxiv.org/abs/2512.05962)  
 **代码**: [https://github.com/naver/alpha-dpg](https://github.com/naver/alpha-dpg)  
 **领域**: LLM NLP / 强化学习 / LLM推理  
-**关键词**: α-散度, 分布匹配, RLVR, 多样性保持, 定理证明
+**关键词**: α-散度, 分布匹配, RLVR, 多样性保持, 定理证明  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/](https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/)  
 
 ## 一句话总结
 提出 DMVR 框架和 α-DPG 算法，通过显式定义"过滤掉错误答案"的目标分布并用 α-散度族来逼近，统一了 RLVR（Reverse KL）和拒绝采样微调（Forward KL），在 Lean 定理证明上实现了精度-覆盖率 Pareto 前沿的最优表现。

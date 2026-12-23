@@ -13,13 +13,17 @@ tags:
   - "变分扩散采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPoser-X: Diffusion Model as Robust 3D Whole-Body Human Pose Prior
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00599](https://arxiv.org/abs/2508.00599)  
 **代码**: [https://dposer.github.io/](https://dposer.github.io/)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 人体姿态先验, 全身建模, 逆问题, 变分扩散采样
+**关键词**: 扩散模型, 人体姿态先验, 全身建模, 逆问题, 变分扩散采样  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/](https://papernotes.org/ICCV2025/image_generation/dposer-x_diffusion_model_as_robust_3d_whole-body_human_pose_prior/)  
 
 ## 一句话总结
 

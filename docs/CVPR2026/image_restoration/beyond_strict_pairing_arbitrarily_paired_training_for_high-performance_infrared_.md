@@ -13,13 +13,17 @@ tags:
   - "自适应加权损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Strict Pairing: Arbitrarily Paired Training for High-Performance Infrared and Visible Image Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Beyond_Strict_Pairing_Arbitrarily_Paired_Training_for_High-Performance_Infrared_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/yanglinDeng/IVIF_unpair （有）  
 **领域**: 图像恢复 / 红外可见光图像融合  
-**关键词**: 红外可见光融合, 任意配对训练, 无配对学习, 自监督融合, 自适应加权损失
+**关键词**: 红外可见光融合, 任意配对训练, 无配对学习, 自监督融合, 自适应加权损失  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/](https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/)  
 
 ## 一句话总结
 本文挑战红外可见光图像融合（IVIF）必须用"严格对齐配对数据"训练的惯例，提出**任意配对训练范式（APTP）**——把 $N$ 对基础数据自由重组成 $N^2$ 个跨模态对，配上一套自适应加权的像素级自监督损失，在仅 150 对、内容不一致的数据上训练，就能逼近用 100 倍数据严格配对训练的融合性能。

@@ -13,13 +13,17 @@ tags:
   - "位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.09673](https://arxiv.org/abs/2603.09673)  
 **代码**: [https://anhthuan1999.github.io/varsplat/](https://anhthuan1999.github.io/varsplat/)  
 **领域**: 几何匹配与定位  
-**关键词**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, 位姿估计
+**关键词**: 3D Gaussian Splatting, SLAM, uncertainty modeling, RGB-D, 位姿估计  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/](https://papernotes.org/CVPR2025/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
 
 ## 一句话总结
 VarSplat 在 3DGS-SLAM 框架中为每个 Gaussian splat 学习外观方差 $\sigma^2$，通过全方差定律推导出可微分的逐像素不确定性图 $V$，并将其用于 tracking、loop detection 和 registration，在 Replica/TUM/ScanNet/ScanNet++ 四个数据集上取得了更鲁棒的位姿估计和有竞争力的重建质量。

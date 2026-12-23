@@ -13,6 +13,9 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithmic Coding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://leililab.github.io/HardTests/](https://leililab.github.io/HardTests/)  
 **领域**: code_intelligence  
 **关键词**: 测试用例合成, 代码验证器, RLVR, 算法竞赛, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/](https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/)  
 
 ## 一句话总结
 针对算法竞赛代码题，提出 HARDTESTGEN 测试合成流水线——用 LLM 写"生成器程序"而非直接生成测试，配合多 oracle 共识过滤，造出一套精度高 11 个点的高质量测试用例数据集 HARDTESTS（2.66 万题），并证明验证器质量直接决定拒绝采样和 RL 后训练的效果。

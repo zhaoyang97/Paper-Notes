@@ -13,13 +13,17 @@ tags:
   - "无重训练压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Stage Regularization-Based Structured Pruning for LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2505.18232](https://arxiv.org/abs/2505.18232)  
 **代码**: https://github.com/fmk345/TRSP  
 **领域**: 模型压缩 / 结构化剪枝 / LLM效率  
-**关键词**: 结构化剪枝, 层剪枝, 两阶段正则, LLM加速, 无重训练压缩
+**关键词**: 结构化剪枝, 层剪枝, 两阶段正则, LLM加速, 无重训练压缩  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/](https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/)  
 
 ## 一句话总结
 TRSP 用第一阶段正则学习每个 Transformer 层的重要性，再用第二阶段正则把待删层的输入输出拉近，让知识转移到保留层中，从而在无需重训练的情况下实现 LLM 层级结构化剪枝和实际推理加速。

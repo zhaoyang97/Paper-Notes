@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Virtual Try-On with Synthetic Pairs and Error-Aware Noise Scheduling
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.04666](https://arxiv.org/abs/2501.04666)  
 **代码**: 有（论文中提到 code available）  
 **领域**: 医学图像  
-**关键词**: 虚拟试穿, 合成数据增强, Schrödinger Bridge, 错误感知精炼, 扩散模型
+**关键词**: 虚拟试穿, 合成数据增强, Schrödinger Bridge, 错误感知精炼, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/](https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/)  
 
 ## 一句话总结
 本文提出通过人体图像反向提取合成服装对来增强虚拟试穿训练数据，并设计了基于错误感知噪声调度的Schrödinger Bridge精炼模型（EARSB），对已有试穿模型的生成结果进行局部纠错，在VITON-HD和DressCode上取得了SOTA效果且用户更偏好本文结果（59%）。

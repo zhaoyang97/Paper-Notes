@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Reasoning in Document Ranking: Why Chain-of-Thought Falls Short
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txmqENuRcc](https://openreview.net/forum?id=txmqENuRcc)  
 **代码**: https://github.com/EIT-NLP/Direct-Rank  
 **领域**: 信息检索 / LLM 推理  
-**关键词**: 文档重排, 链式思维, 校准, Pointwise/Listwise, 强化学习
+**关键词**: 文档重排, 链式思维, 校准, Pointwise/Listwise, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/](https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/)  
 
 ## 一句话总结
 这篇论文做了首个系统、公平的对照实验，证明在 LLM 文档重排（reranking）任务里，显式的链式思维（CoT）推理**并不会带来收益**——无论 pointwise 还是 listwise、无论 SFT 还是 RL，直接输出排序的 direct reranker 都稳定地优于加了推理的 reasoning reranker，而且推理还要多花一大笔推理算力。

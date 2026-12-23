@@ -13,13 +13,17 @@ tags:
   - "无标签蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Once to Explain: Feature Alignment for Scalable B-cosification of Foundational Vision Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maser_Align_Once_to_Explain_Feature_Alignment_for_Scalable_B-cosification_of_CVPR_2026_paper.html)  
 **代码**: https://github.com/rmaser/aloe  
 **领域**: 可解释性 / 视觉基础模型  
-**关键词**: B-cos网络, 特征对齐, 内在可解释性, 视觉基础模型, 无标签蒸馏
+**关键词**: B-cos网络, 特征对齐, 内在可解释性, 视觉基础模型, 无标签蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/](https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/)  
 
 ## 一句话总结
 ALOE 用一次性、无标签的"师生特征对齐"把冻结的 ViT 基础模型（监督 / DINOv3 / SigLIP2）转成内在可解释的 B-cos 版本，对齐一次即可作为骨干 drop-in 复用到分类、零样本、稠密预测等任务，比原始 B-cosification 在 ViT 上提升 >4.9 个百分点的精度，同时给出忠实且定位准确的解释，数据效率高 100–1000×。

@@ -13,13 +13,17 @@ tags:
   - "美学评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through Words: Controlling Visual Retrieval Quality with Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yOEmEXmbV8](https://openreview.net/forum?id=yOEmEXmbV8)  
 **代码**: https://github.com/Jianglin954/QCQC  
 **领域**: 信息检索 / 多模态VLM  
-**关键词**: 文本到图像检索, 查询补全, 质量可控检索, 语言模型, 美学评分
+**关键词**: 文本到图像检索, 查询补全, 质量可控检索, 语言模型, 美学评分  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/](https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/)  
 
 ## 一句话总结
 针对短查询（如「a dog」）在文本到图像检索里语义模糊、无法控制画质的问题，本文提出 QCQC：用一个生成式语言模型把短查询补全成富含细节的描述，并以离散化的「相关性 + 美学」质量等级作为条件，让用户能把检索结果朝指定质量档位（低/中/高）引导，且对任意冻结 VLM 即插即用。

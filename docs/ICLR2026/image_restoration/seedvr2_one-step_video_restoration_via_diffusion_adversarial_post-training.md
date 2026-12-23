@@ -13,6 +13,9 @@ tags:
   - "视频超分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeedVR2: One-Step Video Restoration via Diffusion Adversarial Post-Training
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待发布  
 **领域**: 图像恢复 / 视频恢复  
 **关键词**: 一步视频恢复、扩散模型加速、对抗后训练、自适应窗口注意力、视频超分辨率  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/](https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/)  
 
 ## 一句话总结
 SeedVR2 把多步扩散式视频恢复模型通过扩散对抗后训练压缩成一步生成器，并用自适应窗口注意力、渐进蒸馏和判别器特征匹配损失支撑高分辨率视频恢复，在一步推理下达到接近甚至优于多步视频恢复模型的感知质量。

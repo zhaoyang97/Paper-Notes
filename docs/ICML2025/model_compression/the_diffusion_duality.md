@@ -13,13 +13,17 @@ tags:
   - "少步文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Diffusion Duality
 
 **会议**: ICML 2025  
 **arXiv**: [2506.10892](https://arxiv.org/abs/2506.10892)  
 **代码**: [https://s-sahoo.com/duo](https://s-sahoo.com/duo) (有，含 checkpoint)  
 **领域**: 离散扩散模型 / 语言建模  
-**关键词**: 离散扩散对偶性, Uniform-state 扩散, 课程学习, 离散一致性蒸馏, 少步文本生成
+**关键词**: 离散扩散对偶性, Uniform-state 扩散, 课程学习, 离散一致性蒸馏, 少步文本生成  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/](https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/)  
 
 ## 一句话总结
 揭示了 Uniform-state 离散扩散过程本质上从底层高斯扩散中涌现（通过 argmax 映射），利用这一对偶性将高斯扩散的课程学习策略和一致性蒸馏迁移到离散设置，实现训练速度翻倍和采样加速两个数量级（1024步→8步），在零样本困惑度上 3/7 数据集超越自回归模型。

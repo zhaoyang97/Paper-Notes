@@ -14,13 +14,17 @@ tags:
   - "近似消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q3yLIIkt7z](https://openreview.net/forum?id=Q3yLIIkt7z)  
 **代码**: 无  
 **领域**: 学习理论 / 神经标度律 / 特征学习  
-**关键词**: 标度律, 特征学习, 权重谱, 压缩感知, 近似消息传递
+**关键词**: 标度律, 特征学习, 权重谱, 压缩感知, 近似消息传递  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/](https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/)  
 
 ## 一句话总结
 这篇论文把两层神经网络（对角网络、二次网络）在带权重衰减训练下的经验风险最小化问题，**精确映射**到 LASSO 和低秩矩阵压缩感知，从而首次在"真正发生特征学习"的设定下解析地刻画出超额风险的完整相图（8 个相、含良性/有害过拟合与插值峰），并进一步把每个标度律相位与训练后权重谱（bulk / spike / 重尾）一一对应，从第一性原理解释了"重尾权重谱 ↔ 更好泛化"这一经验观察。

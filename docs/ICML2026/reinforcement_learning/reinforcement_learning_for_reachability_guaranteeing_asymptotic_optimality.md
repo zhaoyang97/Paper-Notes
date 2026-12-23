@@ -13,13 +13,17 @@ tags:
   - "Bounded Value Iteration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning for Reachability: Guaranteeing Asymptotic Optimality
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24740](https://arxiv.org/abs/2605.24740)  
 **代码**: https://github.com/amoghp214/asymptotic-ltl-reachability (有)  
 **领域**: 强化学习 / 形式化方法 / PAC 学习 / 时序逻辑  
-**关键词**: 可达性规约、PAC 学习、渐近最优、有界值迭代、Bounded Value Iteration
+**关键词**: 可达性规约、PAC 学习、渐近最优、有界值迭代、Bounded Value Iteration  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/](https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/)  
 
 ## 一句话总结
 本文针对未知 MDP 上的可达性规约学习问题，提出一个分阶段细化 PAC 参数的直接学习算法，证明以概率 1 存在有限阶段 $K_{\mathsf{opt}}$，此后只输出最优策略，并用内在 MDP 参数显式刻画该阶段，在量化验证基准上经验地证实最优策略可在极少阶段（中位数 $k=2$）内出现。

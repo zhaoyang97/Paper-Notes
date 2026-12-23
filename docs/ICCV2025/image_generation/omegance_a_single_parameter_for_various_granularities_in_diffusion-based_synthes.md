@@ -13,13 +13,17 @@ tags:
   - "细节增强/抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omegance: A Single Parameter for Various Granularities in Diffusion-Based Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.17769](https://arxiv.org/abs/2411.17769)  
 **代码**: [https://github.com/itsmag11/Omegance](https://github.com/itsmag11/Omegance)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散模型, 粒度控制, 噪声缩放, 无训练, 细节增强/抑制
+**关键词**: 扩散模型, 粒度控制, 噪声缩放, 无训练, 细节增强/抑制  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/](https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/)  
 
 ## 一句话总结
 Omegance 提出仅通过一个参数 $\omega$ 缩放扩散模型去噪步骤中的噪声预测，即可无需重训练地实现对生成图像/视频细节粒度的全局、空间和时序精细控制，方法与架构无关且兼容 SDXL、SD3、FLUX 等多种模型。

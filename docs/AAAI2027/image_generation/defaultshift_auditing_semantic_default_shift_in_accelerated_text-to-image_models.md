@@ -13,6 +13,9 @@ tags:
   - "离线筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefaultShift: Auditing Semantic Default Shift in Accelerated Text-to-Image Models
 
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/xuanhuayin/DefaultShift](https://github.com/xuanhuayin/DefaultShift)  
 **领域**: 图像生成  
 **关键词**: 文本到图像、少步生成、语义默认漂移、交叉拟合、离线筛选  
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/](https://papernotes.org/AAAI2027/image_generation/defaultshift_auditing_semantic_default_shift_in_accelerated_text-to-image_models/)  
 
 ## 一句话总结
 

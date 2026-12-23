@@ -13,13 +13,17 @@ tags:
   - "多标签分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge-driven Augmentation and Retrieval for Integrative Temporal Adaptation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.22098](https://arxiv.org/abs/2604.22098)  
 **代码**: https://github.com/trust-nlp/TemporalLearning-KARITA  
 **领域**: 信息检索/RAG  
-**关键词**: 时序偏移、本体知识、检索增强、合成同义词、多标签分类
+**关键词**: 时序偏移、本体知识、检索增强、合成同义词、多标签分类  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/](https://papernotes.org/ACL2026/information_retrieval/knowledge-driven_augmentation_and_retrieval_for_integrative_temporal_adaptation/)  
 
 ## 一句话总结
 KARITA 把"时序漂移"拆成不确定性、特征距离和本体术语稀有度三种互补信号，对每个被命中的目标样本回溯检索语义相近的源样本，再用 LLM + 领域本体（MeSH / EuroVoc / CSO）生成同义词改写做数据增强，从而以纯数据驱动的方式把源时段模型迁移到未来时段，在临床、法律、科学三类长跨度多标签分类数据上稳定优于强基线。

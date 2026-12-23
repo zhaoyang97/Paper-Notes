@@ -13,13 +13,17 @@ tags:
   - "跨域攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EquaCode: A Multi-Strategy Jailbreak Approach for Large Language Models via Equation Solving and Code Completion
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.23173](https://arxiv.org/abs/2512.23173)  
 **代码**: [GitHub](https://github.com/lzzzr123/Equacode)  
 **领域**: 代码智能  
-**关键词**: 越狱攻击, LLM安全, 方程求解, 代码补全, 跨域攻击
+**关键词**: 越狱攻击, LLM安全, 方程求解, 代码补全, 跨域攻击  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/](https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/)  
 
 ## 一句话总结
 提出EquaCode多策略越狱方法，将恶意查询分解为方程求解（B+C+x=A）和代码补全（补全Solver类的solve()方法）的跨域组合，在GPT系列上平均攻击成功率92.78%，在最新模型（Gemini/DeepSeek/Grok）上接近100%。

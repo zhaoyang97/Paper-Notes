@@ -14,6 +14,9 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Merging: Model Merging with Unsupervised Expert Alignment and Importance-Guided Layer Chunking
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/Littleor/ExpertMerging](https://github.com/Littleor/ExpertMerging)  
 **领域**: 模型合并 / 模型压缩  
 **关键词**: Model Merging, Task Arithmetic, 表示对齐, Logit 蒸馏, 层重要性, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/](https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/)  
 
 ## 一句话总结
 用 5–10 条**无标签**校准样本，学一组**逐层系数**把合并模型的隐藏状态与 logits 对齐到各领域专家，再按层重要性做**分块加权**（Expert Merging++），在 LLM/MLLM 上超越免训练与训练型合并基线，甚至胜过有监督混合训练。

@@ -13,13 +13,17 @@ tags:
   - "测试时噪声集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond VLM-Based Rewards: Diffusion-Native Latent Reward Modeling
 
 **会议**: ICML2026  
 **arXiv**: [2602.11146](https://arxiv.org/abs/2602.11146)  
 **代码**: https://github.com/HKUST-C4G/diffusion-rm  
 **领域**: 图像生成  
-**关键词**: 扩散模型奖励建模, 偏好对齐, 噪声校准Thurstone, 潜空间奖励, 测试时噪声集成
+**关键词**: 扩散模型奖励建模, 偏好对齐, 噪声校准Thurstone, 潜空间奖励, 测试时噪声集成  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/](https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/)  
 
 ## 一句话总结
 提出 DiNa-LRM，将偏好学习直接建立在扩散模型的噪声潜空间上，通过噪声校准的 Thurstone 似然和推理时多噪声集成，以远低于 VLM 奖励模型的计算开销实现接近 SOTA 的偏好预测精度。

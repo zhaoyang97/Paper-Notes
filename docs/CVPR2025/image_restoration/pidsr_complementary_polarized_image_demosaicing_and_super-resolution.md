@@ -13,13 +13,17 @@ tags:
   - "偏振度与偏振角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIDSR: Complementary Polarized Image Demosaicing and Super-Resolution
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.07758](https://arxiv.org/abs/2504.07758)  
 **代码**: [https://github.com/PRIS-CV/PIDSR](https://github.com/PRIS-CV/PIDSR)  
 **领域**: 图像复原 / 偏振成像  
-**关键词**: 偏振图像去马赛克, 超分辨率, Stokes参数, 两阶段循环, 偏振度与偏振角
+**关键词**: 偏振图像去马赛克, 超分辨率, Stokes参数, 两阶段循环, 偏振度与偏振角  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/](https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/)  
 
 ## 一句话总结
 

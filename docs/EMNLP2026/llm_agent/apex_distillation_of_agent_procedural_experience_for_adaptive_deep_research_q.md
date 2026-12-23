@@ -13,13 +13,17 @@ tags:
   - "分层记忆系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEx: Distillation of Agent Procedural Experience for Adaptive Deep Research Question Answering
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1105/)  
 **代码**: [https://github.com/J-Ding519/APEx](https://github.com/J-Ding519/APEx)  
 **领域**: LLM Agent  
-**关键词**: 深度科研智能体、过程经验蒸馏、三阶段交替GRPO、测试期强化学习、分层记忆系统
+**关键词**: 深度科研智能体、过程经验蒸馏、三阶段交替GRPO、测试期强化学习、分层记忆系统  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/](https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/)  
 
 ## 一句话总结
 APEx 构建了实例级执行轨迹与类别级规程技能的分层记忆体系，通过执行器-蒸馏器-规划器的三阶段交替 GRPO 训练及测试期自适应强化学习，以轻量开源模型实现了超越闭源大模型的高效深度科研问答。

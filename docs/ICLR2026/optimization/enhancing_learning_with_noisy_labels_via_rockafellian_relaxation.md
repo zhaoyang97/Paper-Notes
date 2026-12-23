@@ -13,6 +13,9 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Learning with Noisy Labels via Rockafellian Relaxation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化 / 噪声标签学习  
 **关键词**: 噪声标签, 损失重加权, Rockafellian Relaxation, 分布鲁棒优化, 对抗训练  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/](https://papernotes.org/ICLR2026/optimization/enhancing_learning_with_noisy_labels_via_rockafellian_relaxation/)  
 
 ## 一句话总结
 本文提出 Rockafellian Relaxation Method (RRM)，把任意监督训练损失包成一个可重加权的 min-min 优化问题，通过自动下调高损失可疑样本的权重，在真实噪声、合成噪声和部分对抗扰动场景下提升分类模型的鲁棒性。

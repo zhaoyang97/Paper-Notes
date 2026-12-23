@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot Forecasting by Simulation Alone
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOLUTSU5gk](https://openreview.net/forum?id=ZOLUTSU5gk)  
 **代码**: 待确认  
 **领域**: 时序预测 / 零样本学习 / 合成数据  
-**关键词**: 零样本预测, 时序仿真, SARIMA, 合成数据预训练, 基础模型
+**关键词**: 零样本预测, 时序仿真, SARIMA, 合成数据预训练, 基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/](https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/)  
 
 ## 一句话总结
 这篇论文提出 SarSim0——一个完全基于稳定 SARIMA 过程的快速时序仿真器，用它在线生成约 10 亿条纯合成序列来预训练通用预测骨干网络，使小模型在严格零样本协议下的预测精度追平甚至超过用真实数据训练的大型基础模型（Chronos、MOIRAI、TimesFM），并在 GiftEval 上出现"学生超过老师"（神经网络超过生成它训练数据的 AutoARIMA）的现象。

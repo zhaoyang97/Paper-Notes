@@ -14,13 +14,17 @@ tags:
   - "推理能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQL-R1: Training Natural Language to SQL Reasoning Model By Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.08600](https://arxiv.org/abs/2504.08600)  
 **代码**: [https://github.com/IDEA-FinAI/SQL-R1](https://github.com/IDEA-FinAI/SQL-R1)  
 **领域**: LLM推理  
-**关键词**: NL2SQL, 强化学习, GRPO, 冷启动, 合成数据, 推理能力
+**关键词**: NL2SQL, 强化学习, GRPO, 冷启动, 合成数据, 推理能力  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/)  
 
 ## 一句话总结
 首次系统地将 GRPO 强化学习应用于 NL2SQL 任务，通过四层递进式奖励函数和 200K 冷启动 + 5K 复杂样本 RL 训练策略，7B 模型在 Spider 和 BIRD 上分别达到 88.7% 和 66.6%，超越 GPT-4 同规模模型。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Distance Measure from the Information-Estimation Geometry of Data
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.02514](https://arxiv.org/abs/2510.02514)  
 **代码**: [GitHub](https://github.com/ohayonguy/information-estimation-metric)  
 **领域**: 度量学习 / 感知质量评估  
-**关键词**: 信息估计度量, 去噪误差, 概率密度几何, 感知距离, 扩散模型
+**关键词**: 信息估计度量, 去噪误差, 概率密度几何, 感知距离, 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/](https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/)  
 
 ## 一句话总结
 提出 Information-Estimation Metric (IEM)，一种由数据概率密度几何诱导的新型距离函数，通过比较不同噪声水平下的 score 向量场来度量信号间距离，无监督训练的 IEM 在预测人类感知判断上可媲美有监督方法。

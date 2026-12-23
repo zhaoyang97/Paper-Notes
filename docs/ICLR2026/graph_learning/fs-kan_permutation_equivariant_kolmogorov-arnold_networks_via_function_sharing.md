@@ -14,6 +14,9 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FS-KAN: Permutation Equivariant Kolmogorov-Arnold Networks via Function Sharing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 几何深度学习 / 等变网络 / Kolmogorov-Arnold Networks  
 **关键词**: 置换等变, Kolmogorov-Arnold Networks, 参数共享, 函数共享, DeepSets, 数据高效  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/](https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/)  
 
 ## 一句话总结
 把等变网络里经典的"参数共享"方案推广到 KAN 上，提出按群作用**共享可学习单变量函数**（而非标量权重）的 FS-KAN，统一了已有各种等变 KAN，并证明其表达力与参数共享 MLP 等价，从而在低数据场景下取得显著更高的样本效率。

@@ -13,13 +13,17 @@ tags:
   - "Feature Steering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering and Steering Interpretable Concepts in Large Generative Music Models
 
 **会议**: ICLR2026  
 **arXiv**: [2505.18186](https://arxiv.org/abs/2505.18186)  
 **代码**: [musicdiscovery.media.mit.edu](https://musicdiscovery.media.mit.edu)  
 **领域**: 音频语音  
-**关键词**: Sparse Autoencoder, Music Generation, interpretability, MusicGen, Feature Steering
+**关键词**: Sparse Autoencoder, Music Generation, interpretability, MusicGen, Feature Steering  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/](https://papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "数据高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training for Cross-lingual Speech Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11096](https://arxiv.org/abs/2604.11096)  
 **代码**: [https://github.com/ictnlp/CSLM](https://github.com/ictnlp/CSLM)  
 **领域**: 多语言/翻译 / 音频语音  
-**关键词**: 跨语言语音LLM、离散语音token、模态对齐、链式模态生成、数据高效训练
+**关键词**: 跨语言语音LLM、离散语音token、模态对齐、链式模态生成、数据高效训练  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/](https://papernotes.org/ACL2026/multilingual_mt/efficient_training_for_cross-lingual_speech_language_models/)  
 
 ## 一句话总结
 本文提出CSLM，一种高效训练跨语言语音LLM的方法，通过新颖的对齐策略实现跨模态和跨语言对齐，并引入语音-文本交织链式模态生成来提升质量和降低延迟，无需大规模语音数据即可扩展到新语言。

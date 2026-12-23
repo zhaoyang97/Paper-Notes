@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EarthDial: Turning Multi-sensory Earth Observations to Interactive Dialogues
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.15190](https://arxiv.org/abs/2412.15190)  
 **代码**: [https://github.com/hiyamdebary/EarthDial](https://github.com/hiyamdebary/EarthDial)  
 **领域**: 遥感 / 多模态VLM  
-**关键词**: 遥感VLM, 地球观测, 多光谱, 多时序, 指令微调
+**关键词**: 遥感VLM, 地球观测, 多光谱, 多时序, 指令微调  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/](https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/)  
 
 ## 一句话总结
 提出 EarthDial，一个专为地球观测 (EO) 数据设计的对话式视觉语言模型，支持多光谱 (SAR/NIR/红外)、多时序和多分辨率遥感影像的统一理解，基于 1111 万条指令微调数据集，在 44 个下游数据集上超越现有遥感 VLM。

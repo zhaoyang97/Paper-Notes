@@ -13,13 +13,17 @@ tags:
   - "VLM可信度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tri-Bench: Stress-Testing VLM Reliability on Spatial Reasoning under Camera Tilt and Object Interference
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.08860](https://arxiv.org/abs/2512.08860)  
 **代码**: [https://github.com/Amiton7/Tri-Bench](https://github.com/Amiton7/Tri-Bench)  
 **领域**: 多模态VLM  
-**关键词**: 空间推理基准, 几何推理, 相机姿态鲁棒性, 多数类偏见, VLM可信度
+**关键词**: 空间推理基准, 几何推理, 相机姿态鲁棒性, 多数类偏见, VLM可信度  
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/](https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/)  
 
 ## 一句话总结
 Tri-Bench 是一个包含400张实拍三角形图像的紧凑基准，通过控制相机姿态（平面/倾斜）和物体干扰两个因素，系统测试了四个领先VLM的空间几何推理能力，发现模型默认依赖2D图像平面线索而非3D真实几何（即使提供了明确的参考框架提示），在非多数类形状上准确率降至接近0%。

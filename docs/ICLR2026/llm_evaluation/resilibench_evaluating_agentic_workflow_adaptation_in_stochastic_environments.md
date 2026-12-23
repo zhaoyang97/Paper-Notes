@@ -13,13 +13,17 @@ tags:
   - "随机环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResiliBench: Evaluating Agentic Workflow Adaptation in Stochastic Environments
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KTZ56LG7jZ](https://openreview.net/forum?id=KTZ56LG7jZ)  
 **代码**: https://github.com/Archer222arc/ResiliBench  
 **领域**: Agent / LLM 评测  
-**关键词**: Agentic Workflow, 工具调用, 鲁棒性评测, MDP 最优工作流, 随机环境
+**关键词**: Agentic Workflow, 工具调用, 鲁棒性评测, MDP 最优工作流, 随机环境  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/](https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/)  
 
 ## 一句话总结
 ResiliBench 把"工具会概率性失败"和"用户给的工作流指令本身有缺陷"这两类真实部署不确定性当成评测的主角，用 30 个 API 的工具库自动生成 5040 个任务，并为每个任务配上 MDP 推导出的最优工作流和七类系统性扰动后的缺陷工作流，从而量化 LLM 在随机环境下的纠错与重规划能力。

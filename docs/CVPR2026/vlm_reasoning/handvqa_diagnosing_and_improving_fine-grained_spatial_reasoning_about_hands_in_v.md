@@ -13,13 +13,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandVQA: Diagnosing and Improving Fine-Grained Spatial Reasoning about Hands in Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26362](https://arxiv.org/abs/2603.26362)  
 **代码**: [https://kcsayem.github.io/handvqa/](https://kcsayem.github.io/handvqa/)  
 **领域**: 多模态VLM  
-**关键词**: 手部空间推理, VQA基准, 视觉语言模型, 细粒度理解, 零样本迁移
+**关键词**: 手部空间推理, VQA基准, 视觉语言模型, 细粒度理解, 零样本迁移  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/](https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/)  
 
 ## 一句话总结
 构建了 HandVQA——一个包含 160 万+选择题的大规模诊断性基准，基于 3D 手部关节标注自动生成关于关节角度、距离和相对位置的 VQA 问题，系统暴露了当前 VLM 在细粒度手部空间推理上的严重缺陷，并证明在 HandVQA 上微调后的模型可零样本迁移到手势识别（+10.33%）和手-物交互识别（+2.63%）等下游任务。

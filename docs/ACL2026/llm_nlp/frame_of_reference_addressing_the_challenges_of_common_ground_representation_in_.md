@@ -13,13 +13,17 @@ tags:
   - "对话记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frame of Reference: Addressing the Challenges of Common Ground Representation in Dialogue
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.09365](https://arxiv.org/abs/2601.09365)  
 **代码**: [GitHub](https://github.com/biswesh/IndiRef)  
 **领域**: LLM 其他  
-**关键词**: 共识建立, 关系指代, 情境对话, 强化学习, 对话记忆
+**关键词**: 共识建立, 关系指代, 情境对话, 强化学习, 对话记忆  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/](https://papernotes.org/ACL2026/llm_nlp/frame_of_reference_addressing_the_challenges_of_common_ground_representation_in_/)  
 
 ## 一句话总结
 

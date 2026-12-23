@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchor-Guided Gradient Alignment for Incomplete Multimodal Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "available at this repository"，未给出具体链接 ⚠️ 以原文为准）  
 **领域**: 多模态VLM / 不完整多模态学习  
-**关键词**: 不完整多模态学习, 梯度对齐, 优化锚点, 模态重建, 课程学习
+**关键词**: 不完整多模态学习, 梯度对齐, 优化锚点, 模态重建, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/)  
 
 ## 一句话总结
 针对高缺失率下"重建样本主导优化、压制完整样本表征"的学习失衡问题，ANGA 用完整样本构造优化锚点、把重建样本的梯度向锚点方向对齐（锥形区域三段式调制），再配一个用检索实例生成动态 prompt 的语义增强适配器，在三个数据集上稳定超过 RAGPT 等 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "全身交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAMotion: Physics-Aware Motion Generation for Full-Body Interaction with Multiple Objects
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Di_PAMotion_Physics-Aware_Motion_Generation_for_Full-Body_Interaction_with_Multiple_Objects_CVPR_2026_paper.html)  
 **代码**: https://github.com/liyuheng520/PAMotion  
 **领域**: 人体动作生成  
-**关键词**: 人物-物体交互, 动作生成, 扩散模型, 物理感知, 全身交互
+**关键词**: 人物-物体交互, 动作生成, 扩散模型, 物理感知, 全身交互  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/](https://papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/)  
 
 ## 一句话总结
 PAMotion 用「物体加速度暴露接触状态」这一物理直觉，设计了一个软性的物理感知交互损失，再配合粗到细的两阶段条件扩散，让文本驱动的全身多物体交互动作既贴合语义又不再出现手穿模、物体悬空，在 HIMO 和 ParaHome 上刷新 SOTA。

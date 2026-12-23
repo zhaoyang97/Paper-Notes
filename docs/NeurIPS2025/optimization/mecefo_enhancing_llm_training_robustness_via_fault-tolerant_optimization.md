@@ -13,13 +13,17 @@ tags:
   - "激活重计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeCeFO: Enhancing LLM Training Robustness via Fault-Tolerant Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16415](https://arxiv.org/abs/2510.16415)  
 **代码**: [GitHub](https://github.com/pkumelon/MeCeFO)  
 **领域**: 优化  
-**关键词**: 容错训练, 分布式优化, LLM预训练, 低秩梯度近似, 激活重计算
+**关键词**: 容错训练, 分布式优化, LLM预训练, 低秩梯度近似, 激活重计算  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/](https://papernotes.org/NeurIPS2025/optimization/mecefo_enhancing_llm_training_robustness_via_fault-tolerant_optimization/)  
 
 ## 一句话总结
 

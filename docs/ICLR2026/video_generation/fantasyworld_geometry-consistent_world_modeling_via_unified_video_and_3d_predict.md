@@ -13,6 +13,9 @@ tags:
   - "跨分支监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://fantasy-amap.github.io/fantasy-world/)  
 **代码**: 无（仅项目页）  
 **领域**: 视频生成  
-**关键词**: 世界模型, 几何一致, 视频扩散, 前馈三维重建, 跨分支监督
+**关键词**: 世界模型, 几何一致, 视频扩散, 前馈三维重建, 跨分支监督  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/](https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/)  
 
 ## 一句话总结
 FantasyWorld 在冻结的视频基础模型（Wan2.1）旁挂一条可训练的几何分支，让一次前向传播同时吐出相机条件下的视频帧和一个隐式 3D 场（深度/点图/相机位姿），并通过双向交叉注意力让几何约束视频、视频先验补全几何，在 WorldScore 的多视角一致性与风格一致性上超过近期几何一致基线。

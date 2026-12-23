@@ -13,13 +13,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptHub: Enhancing Multi-Prompt Visual In-Context Learning with Locality-Aware Fusion, Concentration and Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FBbO5I40VZ](https://openreview.net/forum?id=FBbO5I40VZ)  
 **代码**: https://github.com/luotc-why/ICLR26-PromptHub  
 **领域**: 自监督 / 视觉上下文学习  
-**关键词**: 视觉上下文学习, 多提示融合, 局部性先验, MAE-VQGAN, 交叉注意力
+**关键词**: 视觉上下文学习, 多提示融合, 局部性先验, MAE-VQGAN, 交叉注意力  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/](https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/)  
 
 ## 一句话总结
 PromptHub 把视觉上下文学习（VICL）的多提示融合从"逐 patch 拼接"升级为"嵌入空间里的局部性增强融合"，再配上预测/对齐/利用三个互补损失和针对 VICL 的数据增强，让骨干网络真正信任并用好融合提示，在分割、检测、上色三个任务上稳定超越前作 CONDENSER。

@@ -12,13 +12,17 @@ tags:
   - "可满足性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Change for Description Logic Concepts
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.05562](https://arxiv.org/abs/2603.05562)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 描述逻辑, 模型变更, 信念修正, EL/ALC, 可满足性
+**关键词**: 描述逻辑, 模型变更, 信念修正, EL/ALC, 可满足性  
+**网页版**: [https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/](https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/)  
 
 ## 一句话总结
 本文研究描述逻辑概念在面对以 pointed interpretation 表示的新模型时的修改问题，定义了驱逐(eviction)、接纳(reception)和修正(revision)三种操作，并为 EL 和 ALC 描述逻辑提供了兼容性的正面和负面理论结果。

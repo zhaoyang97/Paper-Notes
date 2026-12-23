@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery in the Wild: A Voting-Theoretic Ensemble Approach
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WtbPaWO8lH](https://openreview.net/forum?id=WtbPaWO8lH)  
 **代码**: https://github.com/isVy08/Causal-Bayes-Ensemble  
 **领域**: 因果发现 / 集成学习 / 投票理论 / 最优传输  
-**关键词**: 因果发现, 结构集成, 贝叶斯投票, 最优传输, 不确定性量化
+**关键词**: 因果发现, 结构集成, 贝叶斯投票, 最优传输, 不确定性量化  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/)  
 
 ## 一句话总结
 把若干个因果发现算法当成"会犯错的投票专家"，用投票理论给结构集成建立一套有理论保证的加权贝叶斯投票框架——通过把图拆成边级子结构、再用最优传输估计每个专家的"能力矩阵"，最终在合成与真实数据上比现有启发式集成方法更稳更准，并给出了集成规模/能力/多样性该怎么选的明确指导。

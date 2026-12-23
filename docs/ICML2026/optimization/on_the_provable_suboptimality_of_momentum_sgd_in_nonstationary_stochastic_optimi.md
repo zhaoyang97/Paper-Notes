@@ -13,13 +13,17 @@ tags:
   - "信息论下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Provable Suboptimality of Momentum SGD in Nonstationary Stochastic Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2601.12238](https://arxiv.org/abs/2601.12238)  
 **代码**: 待确认  
 **领域**: 优化理论  
-**关键词**: 动量方法, 非平稳优化, 跟踪误差, 分布漂移, 信息论下界
+**关键词**: 动量方法, 非平稳优化, 跟踪误差, 分布漂移, 信息论下界  
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/](https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/)  
 
 ## 一句话总结
 本文从理论上证明：在最优点随时间漂移的非平稳强凸随机优化中，动量 SGD 因"惯性滞后"系统性劣于普通 SGD，性能恶化的代价是 $(1 - \beta)^{-2}$ 量级的放大因子；并通过信息论下界论证这种代价不是分析的产物，而是任何方法不可避免的根本障碍。

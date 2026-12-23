@@ -13,13 +13,17 @@ tags:
   - "HunyuanVideo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCa: Accelerating Video Diffusion Transformers with Distillation-Compatible Learnable Feature Caching
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.05449](https://arxiv.org/abs/2602.05449)  
 **代码**: 即将公开  
 **领域**: 视频生成 / 扩散模型加速  
-**关键词**: 特征缓存, 步蒸馏, MeanFlow, 可学习预测器, HunyuanVideo
+**关键词**: 特征缓存, 步蒸馏, MeanFlow, 可学习预测器, HunyuanVideo  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/](https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/)  
 
 ## 一句话总结
 

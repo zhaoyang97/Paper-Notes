@@ -13,13 +13,17 @@ tags:
   - "运动估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EV-3DOD: Pushing the Temporal Boundaries of 3D Object Detection with Event Cameras
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.19630](https://arxiv.org/abs/2502.19630)  
 **代码**: [https://github.com/mickeykang16/Ev3DOD](https://github.com/mickeykang16/Ev3DOD)  
 **领域**: 自动驾驶 / 事件相机  
-**关键词**: 事件相机, 3D目标检测, 盲区时间, 虚拟3D事件融合, 运动估计
+**关键词**: 事件相机, 3D目标检测, 盲区时间, 虚拟3D事件融合, 运动估计  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/](https://papernotes.org/CVPR2025/autonomous_driving/ev-3dod_pushing_the_temporal_boundaries_of_3d_object_detection_with_event_camera/)  
 
 ## 一句话总结
 

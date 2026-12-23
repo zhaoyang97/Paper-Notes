@@ -13,13 +13,17 @@ tags:
   - "SVD微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Temporally Consistent Video Depth from Video Diffusion Priors
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.01493](https://arxiv.org/abs/2406.01493)  
 **代码**: [https://xdimlab.github.io/ChronoDepth](https://xdimlab.github.io/ChronoDepth)  
 **领域**: 视频生成  
-**关键词**: 视频深度估计, 时序一致性, 视频扩散模型, 上下文感知推理, SVD微调
+**关键词**: 视频深度估计, 时序一致性, 视频扩散模型, 上下文感知推理, SVD微调  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/](https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/)  
 
 ## 一句话总结
 提出 ChronoDepth——基于 Stable Video Diffusion (SVD) 的视频深度估计方法，通过在训练时为每帧独立采样噪声水平并在推理时使用无噪声前序帧作为上下文（Consistent Context-Aware Strategy），在保持空间精度的同时实现了 SOTA 的时序一致性，MFC 指标平均排名第一。

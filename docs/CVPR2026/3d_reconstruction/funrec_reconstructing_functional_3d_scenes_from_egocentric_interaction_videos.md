@@ -13,13 +13,17 @@ tags:
   - "运动估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FunREC: Reconstructing Functional 3D Scenes from Egocentric Interaction Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.05621](https://arxiv.org/abs/2604.05621)  
 **代码**: [https://functionalscenes.github.io/](https://functionalscenes.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 功能性3D重建, 自我中心视频, 关节物体重建, 数字孪生, 运动估计
+**关键词**: 功能性3D重建, 自我中心视频, 关节物体重建, 数字孪生, 运动估计  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/](https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/)  
 
 ## 一句话总结
 本文提出 FunREC，一个无需训练的优化式方法，直接从自我中心 RGB-D 交互视频中重建功能性的铰接式 3D 数字孪生场景——自动发现铰接部件、估计运动学参数、追踪 3D 运动并重建静态和运动几何，在所有基准上大幅超越先前方法（部件分割 mIoU 提升 50+，关节角度误差降低 5-10 倍），并支持仿真导出和机器人交互。

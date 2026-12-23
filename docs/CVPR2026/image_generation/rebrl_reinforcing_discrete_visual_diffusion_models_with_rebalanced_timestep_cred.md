@@ -13,6 +13,9 @@ tags:
   - "文本到图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RebRL: Reinforcing Discrete Visual Diffusion Models with Rebalanced Timestep Credits
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提及开源）  
 **领域**: 扩散模型 / 图像生成 / 强化学习  
 **关键词**: 离散扩散模型, 强化学习, GRPO, 信用分配, 文本到图像生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/](https://papernotes.org/CVPR2026/image_generation/rebrl_reinforcing_discrete_visual_diffusion_models_with_rebalanced_timestep_cred/)  
 
 ## 一句话总结
 针对离散扩散模型（DDM）用 GRPO 做强化学习时被忽视的「时间步信用分配严重失衡」问题，本文从策略梯度推导出失衡的数学根源，并提出即插即用的 RebRL——通过时间步级与 token 级两层重平衡因子拉平累积梯度，在 GenEval 上达到 SOTA，人类偏好分最高提升 3.40，同时训练步数减少约 40%。

@@ -13,13 +13,17 @@ tags:
   - "隐状态探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProSafePrune: Projected Safety Pruning for Mitigating Over-Refusal in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QkHKaPfRAB](https://openreview.net/forum?id=QkHKaPfRAB)  
 **代码**: https://github.com/hfutml/PROSAFEPRUNE  
 **领域**: LLM安全 / 对齐 / 过度拒绝  
-**关键词**: 过度拒绝, 子空间投影, 低秩剪枝, 安全对齐, 隐状态探针
+**关键词**: 过度拒绝, 子空间投影, 低秩剪枝, 安全对齐, 隐状态探针  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/](https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/)  
 
 ## 一句话总结
 本文把 LLM 的"过度拒绝"（把无害但带敏感词的指令也拒了）归因于参数里存在一小撮"过度放大有害特征"的低秩方向，于是用 SVD 拆出安全/有害/伪有害三类子空间、设计重叠算子精准定位伪有害指令里被放大的有害分量，再在最具判别力的中间层做行空间低秩剪枝，无需训练、不增推理开销，就把误拒率显著拉下来，同时还略微提升了通用任务表现。

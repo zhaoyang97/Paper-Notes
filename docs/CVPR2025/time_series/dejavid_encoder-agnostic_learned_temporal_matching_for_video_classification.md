@@ -13,13 +13,17 @@ tags:
   - "轻量级后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.12585](https://arxiv.org/abs/2506.12585)  
 **代码**: [https://github.com/darrylho/DejaVid](https://github.com/darrylho/DejaVid)  
 **领域**: 时间序列 / 视频理解  
-**关键词**: 视频分类, Dynamic Time Warping, 时序嵌入序列, 编码器无关, 轻量级后处理
+**关键词**: 视频分类, Dynamic Time Warping, 时序嵌入序列, 编码器无关, 轻量级后处理  
+**网页版**: [https://papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/](https://papernotes.org/CVPR2025/time_series/dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/)  
 
 ## 一句话总结
 提出 DejaVid，一种编码器无关的轻量级视频分类增强方法：将视频表示为变长时序嵌入序列 (TSE) 而非单个嵌入，通过学习每个时间步、每个特征维度的重要性权重，结合改进的可微分 DTW 算法做时序对齐分类，仅增加 <1.8% 参数就在 SSV2 达到 77.2%、K400 达到 89.1% 的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "检索式推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Efficient Item Representation via Images for LLM Recommender Systems
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.06238](https://arxiv.org/abs/2503.06238)  
 **代码**: [https://github.com/rlqja1107/torch-I-LLMRec](https://github.com/rlqja1107/torch-I-LLMRec)  
 **领域**: LLM NLP / 推荐系统  
-**关键词**: LLM推荐系统, 图像表示, Token效率, 多模态对齐, 检索式推荐
+**关键词**: LLM推荐系统, 图像表示, Token效率, 多模态对齐, 检索式推荐  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/](https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/)  
 
 ## 一句话总结
 提出 I-LLMRec，利用商品图像替代冗长文本描述来表示推荐系统中的物品语义，通过 RISA 对齐模块和 RERI 检索模块，在仅用单个token表示物品的同时保留丰富语义，推理速度提升约2.93倍且推荐性能超越文本描述方法。

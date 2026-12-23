@@ -13,13 +13,17 @@ tags:
   - "最优预条件器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preconditioned Langevin Dynamics with Score-Based Generative Models for Infinite-Dimensional Linear Bayesian Inverse Problems
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18276](https://arxiv.org/abs/2505.18276)  
 **代码**: 暂无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 预条件Langevin动力学, 分数生成模型, 无穷维贝叶斯反问题, 函数空间, 最优预条件器
+**关键词**: 预条件Langevin动力学, 分数生成模型, 无穷维贝叶斯反问题, 函数空间, 最优预条件器  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/](https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/)  
 
 ## 一句话总结
 在无穷维 Hilbert 空间中严格分析了分数生成模型 (SGM) 驱动的 Langevin 后验采样器，首次推导出依赖分数近似误差的收敛界，并发现了同时依赖前向算子和分数误差的最优预条件器形式，保证所有后验模态的均匀收敛速率。

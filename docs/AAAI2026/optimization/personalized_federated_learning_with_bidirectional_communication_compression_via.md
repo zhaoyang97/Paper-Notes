@@ -13,13 +13,17 @@ tags:
   - "random sketching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Federated Learning with Bidirectional Communication Compression via One-Bit Random Sketching
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13144](https://arxiv.org/abs/2511.13144)  
 **代码**: 待确认  
 **领域**: 优化 / 联邦学习  
-**关键词**: 联邦学习, 通信效率, 个性化, one-bit compression, random sketching
+**关键词**: 联邦学习, 通信效率, 个性化, one-bit compression, random sketching  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/](https://papernotes.org/AAAI2026/optimization/personalized_federated_learning_with_bidirectional_communication_compression_via/)  
 
 ## 一句话总结
 

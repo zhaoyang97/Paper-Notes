@@ -13,6 +13,9 @@ tags:
   - "排行榜攻防"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapBencher: Give Your LLM Benchmark a Built-in Alarm for Test-Set Overfitting
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TakashiIshida/capbencher  
 **领域**: LLM评估  
 **关键词**: LLM基准测试, 数据污染检测, Bayes准确率, 测试集过拟合, 排行榜攻防  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/](https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/)  
 
 ## 一句话总结
 CapBencher 通过为每道题注入随机性（生成多个逻辑正确答案并随机选一个作为标准答案），将 benchmark 的 Bayes 准确率降到可控水平（如 50%），从而在公开发布 benchmark 的同时实现数据污染的黑盒统计检测——任何准确率显著超过 Bayes 上界的模型都被判定为存在污染。

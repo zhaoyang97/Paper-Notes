@@ -14,6 +14,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Tree-Shu-Zhao/MoRA](https://github.com/Tree-Shu-Zhao/MoRA)  
 **领域**: 多模态 / 视觉语言模型 / 参数高效微调 / 缺失模态  
 **关键词**: Missing Modality, LoRA, PEFT, Cross-modal Interaction, Gram Matrix, CLIP  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/](https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/)  
 
 ## 一句话总结
 MoRA 用一组"模态共享 + 模态专属"的低秩参数，让视觉和文本编码器在微调时既能保持跨模态对齐、又能各自适应下游任务，从而在缺失模态场景下显著超越基于 prompt 的方法，且推理零额外开销。

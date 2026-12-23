@@ -13,6 +13,9 @@ tags:
   - "联合训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Stochastic Interpolants
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 生成模型  
 **关键词**: Stochastic Interpolants, 潜空间生成, 连续时间 ELBO, 扩散桥, 联合训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/](https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/)  
 
 ## 一句话总结
 本文提出 **Latent Stochastic Interpolants (LSI)**，用连续时间推导的单一 ELBO 目标，把 Stochastic Interpolants 框架第一次搬进端到端联合训练的潜空间，让编码器、解码器和潜空间 SI 生成模型一起优化，在 ImageNet 上以更省 FLOPs 的采样达到与像素空间 SI 相当的 FID。

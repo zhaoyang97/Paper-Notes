@@ -13,13 +13,17 @@ tags:
   - "思维链一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_GeoAgent_Learning_to_Geolocate_Everywhere_with_Reinforced_Geographic_Characteristics_CVPR_2026_paper.html)  
 **代码**: 有（论文称 Code and data are available，未给出具体 URL ⚠️ 以原文为准）  
 **领域**: 多模态VLM / 图像地理定位 / 强化学习  
-**关键词**: 图像地理定位, 视觉大模型, GRPO, 地理相似度奖励, 思维链一致性
+**关键词**: 图像地理定位, 视觉大模型, GRPO, 地理相似度奖励, 思维链一致性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/](https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/)  
 
 ## 一句话总结
 GeoAgent 把图像地理定位做成"像人一样逐级推理到精确地址"的任务：先用地理专家和职业玩家标注的 CoT 数据集 GeoSeek 冷启动一个 VLLM，再用两个为地理任务量身定制的 RL 奖励（衡量"答对没"的地理相似度奖励 + 衡量"推理过程站不站得住"的一致性奖励）做 GRPO 微调，在多个粒度上超过现有方法和一众通用 VLLM。

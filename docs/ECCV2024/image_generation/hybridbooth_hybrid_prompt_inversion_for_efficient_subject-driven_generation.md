@@ -13,13 +13,17 @@ tags:
   - "个性化生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2410.08192](https://arxiv.org/abs/2410.08192)  
 **代码**: [项目主页](https://sites.google.com/view/hybridbooth)  
 **领域**: 图像生成  
-**关键词**: 主体驱动生成, Prompt Inversion, 文本嵌入, 扩散模型, 个性化生成
+**关键词**: 主体驱动生成, Prompt Inversion, 文本嵌入, 扩散模型, 个性化生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)  
 
 ## 一句话总结
 

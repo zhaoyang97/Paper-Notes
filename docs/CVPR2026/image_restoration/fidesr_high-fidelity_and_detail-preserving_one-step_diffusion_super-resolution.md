@@ -13,13 +13,17 @@ tags:
   - "高保真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FiDeSR: High-Fidelity and Detail-Preserving One-Step Diffusion Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.02692](https://arxiv.org/abs/2603.02692)  
 **代码**: [GitHub](https://github.com/Ar0Kim/FiDeSR)  
 **领域**: 图像超分辨率  
-**关键词**: 单步扩散超分, 频率感知, 残差精炼, 细节加权, 高保真
+**关键词**: 单步扩散超分, 频率感知, 残差精炼, 细节加权, 高保真  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/)  
 
 ## 一句话总结
 

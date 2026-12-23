@@ -15,13 +15,17 @@ tags:
   - "BLT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Speech-Text Transformer
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.06195](https://arxiv.org/abs/2510.06195)  
 **代码**: [GitHub](https://github.com/facebookresearch/lst)  
 **领域**: 音频语音  
-**关键词**: speech-text modeling, latent patches, autoregressive, ASR, TTS, cross-modal alignment, BLT
+**关键词**: speech-text modeling, latent patches, autoregressive, ASR, TTS, cross-modal alignment, BLT  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/](https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/)  
 
 ## 一句话总结
 提出 Latent Speech-Text Transformer (LST)，将离散语音 token 聚合为更高层级的"潜在语音 patch"作为自回归单元（类似 BLT 对 bytes 的处理），对齐语音和文本的序列建模粒度（从 20× 缩小到 ~1:1），在 speech HellaSwag 上获得 +6.5% 绝对提升且增益从 420M→7B 持续增长，同时降低 ASR/TTS 推理计算成本。

@@ -12,13 +12,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Equation Structure Learning with Adaptive Refinement (RESTART)
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z9TKJhLVKj](https://openreview.net/forum?id=z9TKJhLVKj)  
 **代码**: https://github.com/Liyunlun/RESTART  
 **领域**: 符号回归 / AI for Science / LLM 科学发现  
-**关键词**: 符号回归, 方程发现, Boosting 残差, 结构库, LLM
+**关键词**: 符号回归, 方程发现, Boosting 残差, 结构库, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/](https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/)  
 
 ## 一句话总结
 RESTART 把科学发现的「假设—实验—分析」三段闭环完整地搬进符号回归：先用 Transformer 给出强初始方程，再用 boosting 式的"探索函数"显式建模当前方程"没解释清楚"的部分作为短期靶向反馈，并把每次成功的修正蒸馏成可复用的代码片段存进结构库做长期知识，从而在 LLM-SRBench 上以更低误差、更高恢复率超过现有 SOTA，且在 OOD 数据上能逼近真值函数形式。

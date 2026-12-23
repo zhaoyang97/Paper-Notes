@@ -13,13 +13,17 @@ tags:
   - "VAE隐空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splatent: Splatting Diffusion Latents for Novel View Synthesis
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.09923](https://arxiv.org/abs/2512.09923)  
 **代码**: https://orhir.github.io/Splatent (项目页)  
 **领域**: 重建与渲染  
-**关键词**: 隐空间辐射场, 3D高斯泼溅, 多视角注意力, 单步扩散, VAE隐空间
+**关键词**: 隐空间辐射场, 3D高斯泼溅, 多视角注意力, 单步扩散, VAE隐空间  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/)  
 
 ## 一句话总结
 Splatent 在冻结的扩散 VAE 隐空间里做 3DGS 重建后，用一个单步扩散模型 + 多视角自注意力，从邻近参考视角的隐编码里把被 3D 优化"平均掉"的高频细节补回到渲染出的新视角隐图上，在保持预训练 VAE 重建质量的同时刷新了隐空间辐射场新视角合成的 SOTA。

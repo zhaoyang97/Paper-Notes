@@ -13,13 +13,17 @@ tags:
   - "质心固定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-SCo: Dual-Stream Conditional Diffusion for Monocular Hand-Held Object Reconstruction
 
 **会议**: ECCV2024  
 **arXiv**: [2311.14189](https://arxiv.org/abs/2311.14189)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 手持物体重建, 扩散模型, 手-物交互, 双流去噪, 质心固定
+**关键词**: 手持物体重建, 扩散模型, 手-物交互, 双流去噪, 质心固定  
+**网页版**: [https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/](https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)  
 
 ## 一句话总结
 提出双流条件扩散模型 D-SCo 从单张 RGB 图像重建手持物体点云，通过统一手-物语义嵌入和手关节几何嵌入两个分支分别提供语义和几何先验，配合手约束质心固定策略稳定扩散过程，在 ObMan 上 F-5 达 0.61（超 DDF-HO 10.9%），真实数据集 HO3D/MOW 上也大幅领先。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecEdit-Drive: 3D Reconstruction-Guided Spatiotemporal Video Editing for Autonomous Driving Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RecEdit-Drive_3D_Reconstruction-Guided_Spatiotemporal_Video_Editing_for_Autonomous_Driving_Scenes_CVPR_2026_paper.html)  
 **代码**: https://github.com/TJU-IDVLab/RecEdit-Drive  
 **领域**: 视频编辑 / 自动驾驶 / 扩散模型  
-**关键词**: 视频编辑, 自动驾驶, 3D 重建先验, 时空一致性, 扩散模型
+**关键词**: 视频编辑, 自动驾驶, 3D 重建先验, 时空一致性, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/](https://papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/)  
 
 ## 一句话总结
 RecEdit-Drive 把一个 3D 重建模型（SV3D 多视角合成）塞进视频扩散编辑流程，用「空间特征 warping」从多个相关新视角构造前景目标视图、用「时空协同建模」的高斯跨帧注意力把编辑前景缝进背景，再配一个推理期的背景噪声替换策略，在 nuScenes 上对驾驶视频做删除/替换/插入/重定位四类编辑，FVD/FID 全面 SOTA 并能给下游 3D 检测做数据增强。

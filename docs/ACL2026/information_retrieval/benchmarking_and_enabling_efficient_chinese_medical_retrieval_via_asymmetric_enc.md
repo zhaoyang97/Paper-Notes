@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking and Enabling Efficient Chinese Medical Retrieval via Asymmetric Encoders
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10937](https://arxiv.org/abs/2604.10937)  
 **代码**: [GitHub](https://github.com/PhilipGAQ/CARE)  
 **领域**: 医学图像  
-**关键词**: 医学文本检索, 非对称编码器, 中文医学基准, 嵌入模型, RAG
+**关键词**: 医学文本检索, 非对称编码器, 中文医学基准, 嵌入模型, RAG  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/](https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/)  
 
 ## 一句话总结
 提出 CMedTEB（中文医学文本嵌入基准）和 CARE（非对称检索框架），前者通过多 LLM 投票+专家验证构建高质量的中文医学检索/重排/STS 基准，后者用轻量 BERT 编码查询+大型 LLM 编码文档的非对称架构，通过两阶段渐进对齐策略实现 LLM 级检索精度+BERT 级在线延迟。

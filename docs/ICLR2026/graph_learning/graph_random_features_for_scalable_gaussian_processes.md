@@ -15,6 +15,9 @@ tags:
   - "可扩展推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Random Features for Scalable Gaussian Processes
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/MatthewZhang473/Graph-Random-Features-for-Scalable-Gaussian-Processes](https://github.com/MatthewZhang473/Graph-Random-Features-for-Scalable-Gaussian-Processes)  
 **领域**: 图学习 / 概率方法（图上高斯过程）  
 **关键词**: Graph Random Features, Gaussian Process, Graph Node Kernel, 随机游走, 共轭梯度, 贝叶斯优化, 可扩展推断  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/](https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/)  
 
 ## 一句话总结
 用基于随机游走的图随机特征（GRF）构造稀疏、无偏的图节点核估计，把图上高斯过程的贝叶斯推断从 $\mathcal{O}(N^3)$ 降到 $\mathcal{O}(N^{3/2})$，并带概率精度保证，从而在单卡上跑通了超过 100 万节点的图贝叶斯优化。

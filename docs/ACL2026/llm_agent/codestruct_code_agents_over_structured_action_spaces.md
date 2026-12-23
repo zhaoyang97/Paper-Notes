@@ -13,13 +13,17 @@ tags:
   - "动作空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeStruct: Code Agents over Structured Action Spaces
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05407](https://arxiv.org/abs/2604.05407)  
 **代码**: [https://github.com/amazon-science/CodeStruct](https://github.com/amazon-science/CodeStruct)  
 **领域**: LLM Agent / 代码智能  
-**关键词**: 代码Agent、AST结构化操作、代码编辑、SWE-Bench、动作空间
+**关键词**: 代码Agent、AST结构化操作、代码编辑、SWE-Bench、动作空间  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/](https://papernotes.org/ACL2026/llm_agent/codestruct_code_agents_over_structured_action_spaces/)  
 
 ## 一句话总结
 本文提出CodeStruct框架，将代码仓库重新定义为基于AST的结构化动作空间，让LLM代码Agent通过命名的程序实体（而非文本片段）进行读取和编辑操作，在SWE-Bench Verified上提升1.2-5.0%准确率并减少12-38% token消耗。

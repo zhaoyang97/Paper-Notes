@@ -13,13 +13,17 @@ tags:
   - "code-based training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable End-to-End Tool-Use RL with Synthetic CodeGym
 
 **会议**: ICLR2026  
 **arXiv**: [2509.17325](https://arxiv.org/abs/2509.17325)  
 **代码**: [StigLidu/CodeGym](https://github.com/StigLidu/CodeGym)  
 **领域**: LLM推理  
-**关键词**: tool-use, reinforcement-learning, LLM agent, synthetic environment, code-based training
+**关键词**: tool-use, reinforcement-learning, LLM agent, synthetic environment, code-based training  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/](https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/)  
 
 ## 一句话总结
 

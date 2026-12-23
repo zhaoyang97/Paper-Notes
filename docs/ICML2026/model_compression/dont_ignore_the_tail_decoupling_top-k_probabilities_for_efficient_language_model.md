@@ -13,13 +13,17 @@ tags:
   - "因果语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.20816](https://arxiv.org/abs/2602.20816)  
 **代码**: 无  
 **领域**: 模型压缩 / LLM 蒸馏  
-**关键词**: 知识蒸馏, KL 散度, 尾部概率, 预训练蒸馏, 因果语言模型
+**关键词**: 知识蒸馏, KL 散度, 尾部概率, 预训练蒸馏, 因果语言模型  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/](https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/)  
 
 ## 一句话总结
 本文提出 TAD（Tail-Aware Distillation）：在标准 KD 的 KL 散度中显式把教师 top-$K$ 概率与"尾部"概率拆开并放大尾部贡献，从而在学术级算力（单卡 H100 + 1 周）内完成 LLM 预训练蒸馏，平均效果优于 MiniPLM 等数据中心方法。

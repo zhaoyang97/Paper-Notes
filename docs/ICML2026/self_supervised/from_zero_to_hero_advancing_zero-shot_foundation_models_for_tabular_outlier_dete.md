@@ -13,13 +13,17 @@ tags:
   - "多臂老虎机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03018](https://arxiv.org/abs/2602.03018)  
 **代码**: https://github.com/psorus/Outformer  
 **领域**: 表格基础模型 / 异常检测 / 上下文学习  
-**关键词**: 零样本异常检测, Prior-Fitted Networks, 合成数据先验混合, 自演化课程, 多臂老虎机
+**关键词**: 零样本异常检测, Prior-Fitted Networks, 合成数据先验混合, 自演化课程, 多臂老虎机  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/](https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/)  
 
 ## 一句话总结
 本文提出 OutFormer —— 一个用 GMM/SCM/Copula 三类合成先验混合预训练、靠多臂老虎机自演化课程稳定多任务训练的表格 PFN，做到零样本表格异常检测：上下文 (in-context) 吃训练数据、前向一步给标签，在 ADBench 与两个新 1500+ 数据集 benchmark 上同时拿到 SOTA 排名和接近 shallow 模型的推理延迟。

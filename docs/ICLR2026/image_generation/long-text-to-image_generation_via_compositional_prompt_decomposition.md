@@ -14,6 +14,9 @@ tags:
   - "训练无关泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Text-to-Image Generation via Compositional Prompt Decomposition
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [jy-joy.github.io/PRISM](https://jy-joy.github.io/PRISM)（项目主页）  
 **领域**: 图像生成 / 长文本到图像  
 **关键词**: 长文本到图像, 组合生成, 能量模型, 提示分解, 扩散模型, 训练无关泛化  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/](https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/)  
 
 ## 一句话总结
 PRISM 把一段冗长的描述性提示在文本表示空间里"折射"成若干语义组件，让冻结的预训练 T2I 模型对每个组件独立去噪、再用能量模型的概念合取（concept conjunction）把噪声预测加和成一步组合去噪，从而在不微调主干、不损失细节的前提下，让 T2I 模型能渲染 500+ token 的长段落。

@@ -13,12 +13,16 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRKV: Page Restructed KV Cache for High Accuracy and Efficiency LLM Generation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.100/)  
 **领域**: 模型压缩  
-**关键词**: KV缓存, 页面重组, 混合检索, 长上下文推理, 显存卸载
+**关键词**: KV缓存, 页面重组, 混合检索, 长上下文推理, 显存卸载  
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/](https://papernotes.org/EMNLP2026/model_compression/prkv_page_restructed_kv_cache_for_high_accuracy_and_efficiency_llm_generation/)  
 
 ## 一句话总结
 针对长上下文大语言模型在显存卸载场景下KV检索“页面粗粒度估计不准”与“数据搬运通信开销巨大”的核心矛盾，PRKV提出了算法与系统软硬件协同优化的页面重组框架，通过动静混合检索与在线自适应切分保证注意力召回率，结合HND连续内存索引与锁页内存批处理传输，实现了最高6.75倍的解码加速并维持无损精度。

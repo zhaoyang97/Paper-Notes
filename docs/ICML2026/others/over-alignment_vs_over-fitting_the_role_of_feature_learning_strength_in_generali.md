@@ -12,13 +12,17 @@ tags:
   - "过对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Over-Alignment vs Over-Fitting: The Role of Feature Learning Strength in Generalization
 
 **会议**: ICML2026  
 **arXiv**: [2602.00827](https://arxiv.org/abs/2602.00827)  
 **代码**: 待确认  
 **领域**: 深度学习理论 / 泛化与隐式偏置  
-**关键词**: 特征学习强度, 隐式偏置, 神经元对齐, 梯度流, 过对齐
+**关键词**: 特征学习强度, 隐式偏置, 神经元对齐, 梯度流, 过对齐  
+**网页版**: [https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/](https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/)  
 
 ## 一句话总结
 首次在标准分类任务里实证发现"特征学习强度（FLS）存在最优值"——既不是越大越好也不是越小越好——并用两层 ReLU 网络在 logistic loss 下的有限时间梯度流分析，把过大 FLS 引起的过拟合与过小 FLS 引起的"过对齐"分解为可量化的两个对立项，从而严格刻画最优 FLS 的存在性。

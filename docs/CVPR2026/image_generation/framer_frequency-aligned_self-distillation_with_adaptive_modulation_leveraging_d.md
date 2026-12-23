@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/framer_frequency-aligned_self-distillation_with_adaptive_modulation_leveraging_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/framer_frequency-aligned_self-distillation_with_adaptive_modulation_leveraging_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRAMER: Frequency-Aligned Self-Distillation with Adaptive Modulation Leveraging Diffusion Priors for Real-World Image Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.01390](https://arxiv.org/abs/2512.01390)  
 **代码**: [https://cmlab-korea.github.io/FRAMER/](https://cmlab-korea.github.io/FRAMER/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 真实图像超分辨率, 自蒸馏, 频率感知, 扩散先验, 即插即用
+**关键词**: 真实图像超分辨率, 自蒸馏, 频率感知, 扩散先验, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/framer_frequency-aligned_self-distillation_with_adaptive_modulation_leveraging_d/](https://papernotes.org/CVPR2026/image_generation/framer_frequency-aligned_self-distillation_with_adaptive_modulation_leveraging_d/)  
 
 ## 一句话总结
 FRAMER 提出频率对齐的自蒸馏训练框架，通过将最终层特征图作为教师监督中间层，并按低频/高频分别施加 IntraCL 和 InterCL 对比损失，配合自适应权重调节(FAW)和对齐门控(FAM)，在不改变网络结构和推理流程的情况下，显著提升扩散模型在真实图像超分辨率任务的高频细节恢复能力。

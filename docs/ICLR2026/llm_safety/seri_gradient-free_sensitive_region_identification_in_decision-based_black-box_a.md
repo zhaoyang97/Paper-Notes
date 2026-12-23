@@ -13,13 +13,17 @@ tags:
   - "扰动优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeRI: Gradient-Free Sensitive Region Identification in Decision-Based Black-Box Attacks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OQOmOIIX9F](https://openreview.net/forum?id=OQOmOIIX9F)  
 **代码**: https://github.com/BUPTAIOC/SeRI  
 **领域**: 安全  
-**关键词**: 决策型黑盒攻击, 敏感区域, 连续敏感度, 决策边界, 扰动优化
+**关键词**: 决策型黑盒攻击, 敏感区域, 连续敏感度, 决策边界, 扰动优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/](https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/)  
 
 ## 一句话总结
 在只能拿到 top-1 标签、查询预算极紧的决策型黑盒攻击场景下，SeRI 提出一种基于"决策边界"的连续像素敏感度定义，并用递归区域细分 + 局部扰动增减的方式给每个像素估出敏感度权重，作为即插即用的扰动优化器，让 HSJA / CGBA / RayS / ADBA 等主流攻击在相同查询下把 $\ell_2$ 扰动再压低约 15%~30%。

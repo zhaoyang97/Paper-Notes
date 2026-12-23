@@ -13,13 +13,17 @@ tags:
   - "跨被试建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIBE: Trimodal Brain Encoder for Whole-Brain fMRI Response Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=biegtqdqmg](https://openreview.net/forum?id=biegtqdqmg)  
 **代码**: https://github.com/facebookresearch/algonauts-2025  
 **领域**: 计算神经科学 / 脑编码 / 多模态  
-**关键词**: 脑编码, fMRI 响应预测, 多模态融合, Transformer, 跨被试建模
+**关键词**: 脑编码, fMRI 响应预测, 多模态融合, Transformer, 跨被试建模  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/](https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/)  
 
 ## 一句话总结
 TRIBE 把文本、音频、视频三个预训练基础模型的中间层表征喂给一个时序 Transformer，端到端地预测被试看视频时全脑 1000 个 parcel 的 fMRI 响应，凭借「非线性 + 跨被试 + 多模态」三位一体的设计在 Algonauts 2025 脑编码竞赛中以明显优势从 267 支队伍中夺冠。

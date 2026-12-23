@@ -12,13 +12,17 @@ tags:
   - "Warmup-Stable-Only"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training LLM without Learning Rate Decay Enhances Supervised Fine-Tuning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.16127](https://arxiv.org/abs/2603.16127)  
 **代码**: 未开源  
 **领域**: LLM预训练  
-**关键词**: 学习率调度, 预训练, 监督微调, 损失景观, Warmup-Stable-Only
+**关键词**: 学习率调度, 预训练, 监督微调, 损失景观, Warmup-Stable-Only  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/)  
 
 ## 一句话总结
 

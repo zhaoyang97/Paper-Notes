@@ -14,6 +14,9 @@ tags:
   - "归一化 Sigmoid"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASMIL: Attention-Stabilized Multiple Instance Learning for Whole-Slide Imaging
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Linfeng-Ye/ASMIL](https://github.com/Linfeng-Ye/ASMIL)  
 **领域**: 医学图像 / 计算病理 / 多示例学习  
 **关键词**: 全切片图像、多示例学习、注意力稳定、锚点模型、EMA、归一化 Sigmoid  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/](https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/)  
 
 ## 一句话总结
 本文首次识别出注意力 MIL 在全切片图像（WSI）训练中的"注意力动态不稳定"失败模式，提出 ASMIL：用 EMA 锚点模型蒸馏稳定注意力、用归一化 sigmoid 抑制注意力过度集中、用 token 随机丢弃缓解过拟合，三招合一在多个病理数据集上把 F1 提升最高 6.49%。

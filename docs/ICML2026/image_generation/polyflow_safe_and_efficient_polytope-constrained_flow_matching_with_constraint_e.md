@@ -13,6 +13,9 @@ tags:
   - "离散时间流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyFlow: Safe and Efficient Polytope-Constrained Flow Matching with Constraint Embedding and Projection-free Update
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散/流模型 · 安全约束生成 · 机器人规划与控制  
 **关键词**: 约束流匹配, 安全约束, 投影自由, Ray Shooting, 离散时间流  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/](https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/)  
 
 ## 一句话总结
 PolyFlow 把"满足多面体硬约束"直接焊进流匹配模型的网络结构和流定义里——用离散时间流消掉数值积分误差、用 Frank-Wolfe 式的"射线打到边界 + 可学步长"代替昂贵的投影求解器，从而在规划/控制任务上做到**零约束违反**的同时把推理延迟降低一到两个数量级。

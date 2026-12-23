@@ -12,13 +12,17 @@ tags:
   - "无超参"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Not Hyperparameter-Friendly Optimisation? A Monotonic Adaptive Norm Rescaling Approach For Long-Tailed Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Why_Not_Hyperparameter-Friendly_Optimisation_A_Monotonic_Adaptive_Norm_Rescaling_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/Zhangshuojackpot/SAMN  
 **领域**: 长尾识别 / 图像分类 / 表示学习  
-**关键词**: 长尾识别、权重范数重缩放、单调约束、PAVA等渗回归、无超参
+**关键词**: 长尾识别、权重范数重缩放、单调约束、PAVA等渗回归、无超参  
+**网页版**: [https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/](https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/)  
 
 ## 一句话总结
 针对长尾识别中"分类器范数重缩放严重依赖超参"的痛点，本文提出 SAMN——用 Pool Adjacent Violators 算法（PAVA）直接把各类权重范数强制成"从头类到尾类单调不减"，从而完全去掉正则化超参，在 CIFAR/ImageNet/iNaturalist 四个长尾基准上即插即用地把 CE/SLAS/GLMC 等方法刷到 SOTA。

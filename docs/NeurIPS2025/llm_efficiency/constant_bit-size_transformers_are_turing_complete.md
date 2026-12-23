@@ -13,13 +13,17 @@ tags:
   - "context window"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant Bit-Size Transformers Are Turing Complete
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12027](https://arxiv.org/abs/2506.12027)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: Turing completeness, transformer theory, computational complexity, Post machines, context window
+**关键词**: Turing completeness, transformer theory, computational complexity, Post machines, context window  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/](https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/)  
 
 ## 一句话总结
 首次证明常数 bit 精度、固定参数数量的 Transformer（仅允许上下文窗口增长）是图灵完备的，并建立了精确的复杂度等价关系 WINDOW[s(n)] = SPACE[s(n)]，表明扩展上下文窗口——而非模型尺寸——已足以实现通用计算。

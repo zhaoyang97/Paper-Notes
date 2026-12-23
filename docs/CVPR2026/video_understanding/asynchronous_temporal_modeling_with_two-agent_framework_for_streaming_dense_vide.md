@@ -13,6 +13,9 @@ tags:
   - "Silence Token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Temporal Modeling with Two-Agent Framework for Streaming Dense Video Captioning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频理解 / Agent / 多模态VLM  
 **关键词**: 流式稠密视频描述, 双智能体, 事件边界检测, 阈值-门控失配, Silence Token  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/](https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/)  
 
 ## 一句话总结
 针对流式稠密视频描述里"何时该说话"难以靠阈值控制的痛点，本文用一个小模型当"先知"（Oracle）抢跑检测事件边界、一个大模型当"听众"（Listener）收到信号才生成描述的双智能体异步框架 Takusen，从机制上消除阈值，在 ActivityNet Captions 和 YouCook2 上取得流式 SOTA。

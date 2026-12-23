@@ -13,6 +13,9 @@ tags:
   - "Toric 空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Storytelling Animations: Joint Synthesis of Human and Camera Motions
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 人体理解 / 运动生成  
 **关键词**: 角色运动生成, 虚拟摄影, 联合扩散模型, 交互建模, Toric 空间  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/](https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/)  
 
 ## 一句话总结
 本文提出首个把"两个交互角色的 3D 运动"和"摄像机运动"放进同一个扩散模型里联合生成的框架，用三路并行 backbone + 三个成对交互模块显式建模角色—角色、角色—摄像机之间的相互影响，并自建一个真实电影片段 + 合成数据混合的 7,228 段角色—摄像机数据集，在角色运动、摄像机运动、两者协调三个维度上都超过各自的专用方法。

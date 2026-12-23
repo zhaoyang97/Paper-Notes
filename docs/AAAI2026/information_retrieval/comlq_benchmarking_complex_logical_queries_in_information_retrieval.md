@@ -13,13 +13,17 @@ tags:
   - "一阶逻辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComLQ: Benchmarking Complex Logical Queries in Information Retrieval
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12004](https://arxiv.org/abs/2511.12004)  
 **代码**: [https://github.com/xgl-git/ComLQR-main](https://github.com/xgl-git/ComLQR-main)  
 **领域**: 信息检索 / 评测基准  
-**关键词**: 复杂逻辑查询, 否定处理, 子图引导提示, IR基准, 一阶逻辑
+**关键词**: 复杂逻辑查询, 否定处理, 子图引导提示, IR基准, 一阶逻辑  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/](https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/)  
 
 ## 一句话总结
 构建了首个面向复杂逻辑查询的信息检索基准 ComLQ（含合取、析取、否定等 14 种查询类型），并提出子图引导的 LLM 数据合成方法和否定一致性评估指标 LSNC，揭示现有检索器在逻辑推理尤其是否定建模上的严重不足。

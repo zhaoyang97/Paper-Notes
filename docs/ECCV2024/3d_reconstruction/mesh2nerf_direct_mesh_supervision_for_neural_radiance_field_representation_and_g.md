@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh2NeRF: Direct Mesh Supervision for Neural Radiance Field Representation and Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.19319](https://arxiv.org/abs/2403.19319)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: NeRF, 网格监督, 辐射场生成, 3D生成, 扩散模型
+**关键词**: NeRF, 网格监督, 辐射场生成, 3D生成, 扩散模型  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/](https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)  
 
 ## 一句话总结
 

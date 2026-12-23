@@ -13,13 +13,17 @@ tags:
   - "人工标注理据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.03194](https://arxiv.org/abs/2601.03194)  
 **代码**: [https://github.com/ziarehman30/X-MuTeST](https://github.com/ziarehman30/X-MuTeST)  
 **领域**: NLP理解 / 多语言  
-**关键词**: 仇恨言论检测, 可解释性, 多语言, LLM解释, 人工标注理据
+**关键词**: 仇恨言论检测, 可解释性, 多语言, LLM解释, 人工标注理据  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/](https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/)  
 
 ## 一句话总结
 本文提出X-MuTeST框架，结合LLM语义推理和n-gram attention增强的两阶段训练方法，用于可解释的多语言仇恨言论检测，并提供了印地语和泰卢固语的首个token级人工标注理据基准数据集。

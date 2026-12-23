@@ -13,13 +13,17 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System
 
 **会议**: ACL 2025  
 **arXiv**: [2410.09403](https://arxiv.org/abs/2410.09403)  
 **代码**: [https://github.com/open-sciencelab/Virtual-Scientists](https://github.com/open-sciencelab/Virtual-Scientists)  
 **领域**: LLM / NLP  
-**关键词**: 科学发现, 多agent系统, idea生成, 科学协作, LLM Agent
+**关键词**: 科学发现, 多agent系统, idea生成, 科学协作, LLM Agent  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/](https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/)  
 
 ## 一句话总结
 提出 VirSci 多 agent 系统，用真实科学家数据构建虚拟科研生态，通过 5 步协作流程和创新的组间+组内讨论机制生成科学 idea，在新颖性和潜在影响力上显著超越单 agent 系统。

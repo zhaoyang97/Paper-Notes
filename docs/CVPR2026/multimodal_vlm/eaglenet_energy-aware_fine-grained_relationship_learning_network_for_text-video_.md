@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25267](https://arxiv.org/abs/2603.25267)  
 **代码**: [https://github.com/draym28/EagleNet](https://github.com/draym28/EagleNet)  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 文本视频检索, 图注意力网络, 能量模型, 细粒度关系学习, 跨模态对齐
+**关键词**: 文本视频检索, 图注意力网络, 能量模型, 细粒度关系学习, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/](https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/)  
 
 ## 一句话总结
 EagleNet 通过构建文本-帧关系图并使用关系图注意力网络学习文本-帧和帧-帧之间的细粒度关系，生成融合视频上下文信息的增强文本嵌入，并引入基于能量模型的匹配机制捕获真实文本-视频对分布，在四个基准数据集上取得 SOTA。

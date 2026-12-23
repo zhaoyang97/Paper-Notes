@@ -13,13 +13,17 @@ tags:
   - "免训练模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CsoR8ztROC](https://openreview.net/forum?id=CsoR8ztROC)  
 **代码**: https://github.com/AdityaLab/TimeRecipe  
 **领域**: 时间序列预测 / 基准评测 / AutoML  
-**关键词**: 时序预测, 模块级基准, 标准架构, 设计空间搜索, 免训练模型选择
+**关键词**: 时序预测, 模块级基准, 标准架构, 设计空间搜索, 免训练模型选择  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/](https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/)  
 
 ## 一句话总结
 作者把现代时序预测模型拆成「预处理 / 嵌入 / 前馈建模 / 投影 / 后处理」五大组件的标准架构（Canonical Architecture），用超过 1 万次实验在模块粒度上系统评测每种设计在不同数据/任务下的效果，发现穷举设计空间得到的组合在 90% 以上场景能超过现有 SOTA，并据此训练了一个免训练的 LightGBM 工具包，根据数据特性直接推荐架构配置。

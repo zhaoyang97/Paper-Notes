@@ -13,6 +13,9 @@ tags:
   - "轻量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Foundational are Foundation Models for Time Series Forecasting?
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **机构**: Univ. Rennes / CNRS / Inria / IRISA; Univ. Grenoble Alpes / CEA
 **代码**: 数据集公开 (Zenodo)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 零样本预测, 微调, 领域迁移, 轻量模型
+**关键词**: 时间序列基础模型, 零样本预测, 微调, 领域迁移, 轻量模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/](https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "safety-utility 权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaAlign: Incentivizing Safety Alignment with Extremely Simplified Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2XNb1JUKW3](https://openreview.net/forum?id=2XNb1JUKW3)  
 **代码**: https://github.com/zy20031230/AlphaAlign  
 **领域**: 对齐RLHF / LLM安全  
-**关键词**: 安全对齐, 可验证奖励, 强化学习, 主动安全推理, safety-utility 权衡
+**关键词**: 安全对齐, 可验证奖励, 强化学习, 主动安全推理, safety-utility 权衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/](https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/)  
 
 ## 一句话总结
 AlphaAlign 用一套极简的纯强化学习框架——只需"是否有害"的二元标签 + 不到 200 步 RL——把大模型预训练时就潜藏的"安全自我意识"激发出来，让它先写一段安全推理再作答，靠"可验证安全奖励 + 归一化帮助性奖励"双奖励同时打破"越安全越没用"的权衡。

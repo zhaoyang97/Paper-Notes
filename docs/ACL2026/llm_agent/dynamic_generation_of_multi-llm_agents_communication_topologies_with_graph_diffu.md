@@ -13,13 +13,17 @@ tags:
   - "代理奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Generation of Multi-LLM Agents Communication Topologies with Graph Diffusion Models
 
 **会议**: ACL 2026  
 **arXiv**: [2510.07799](https://arxiv.org/abs/2510.07799)  
 **代码**: 缓存未提供具体 URL（正文仅写明 code is available）  
 **领域**: LLM Agent / 多智能体协作  
-**关键词**: 多智能体系统、通信拓扑、图扩散、零阶优化、代理奖励模型
+**关键词**: 多智能体系统、通信拓扑、图扩散、零阶优化、代理奖励模型  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/](https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/)  
 
 ## 一句话总结
 本文提出 Guided Topology Diffusion，将多 LLM agent 的通信拓扑生成建模为条件图扩散过程，并用代理奖励模型在每个去噪步骤做零阶引导，从而生成更稀疏、更省 token、更鲁棒的任务自适应协作网络。

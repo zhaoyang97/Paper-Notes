@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selecting Samples on Graphs: A Unified Dataset Pruning Framework for Lossless Training Acceleration
 
 **会议**: ICML2026  
 **arXiv**: [2606.12913](https://arxiv.org/abs/2606.12913)  
 **代码**: 待确认  
 **领域**: 数据剪枝 / 子集选择 / 优化  
-**关键词**: 数据集剪枝, 最大权团, 子模优化, 贪心算法, 训练加速
+**关键词**: 数据集剪枝, 最大权团, 子模优化, 贪心算法, 训练加速  
+**网页版**: [https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/](https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/)  
 
 ## 一句话总结
 把数据集剪枝重新建模成一张带权图上的「最大权团问题」（节点权 = 样本自身价值、边权 = 样本间冗余/多样性关系），证明在温和条件下该统一目标是子模的，于是用一个带逼近保证的贪心算法求解，在 ImageNet-1k + ResNet-50 上把训练时间砍掉 40%+ 而精度不掉。

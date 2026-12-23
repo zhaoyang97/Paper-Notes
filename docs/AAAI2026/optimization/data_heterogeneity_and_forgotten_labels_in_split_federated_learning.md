@@ -13,6 +13,9 @@ tags:
   - "处理顺序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Heterogeneity and Forgotten Labels in Split Federated Learning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/jtirana98/Hydra-CF-in-SFL)  
 **领域**: 优化  
 **关键词**: Split Federated Learning, 灾难性遗忘, 数据异构, multi-head, 处理顺序  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/](https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/)  
 
 ## 一句话总结
 系统研究了 Split Federated Learning 中数据异构导致的灾难性遗忘现象（尤其是 server 端处理顺序造成的 intra-round 遗忘），并提出基于 multi-head 的 Hydra 方法，将 part-2 的最后层分组训练再聚合，显著降低标签间性能差距（PG 最高降低 75.4%）。

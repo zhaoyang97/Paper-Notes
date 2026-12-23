@@ -13,13 +13,17 @@ tags:
   - "视觉感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.02117](https://arxiv.org/abs/2610.02117)  
 **OpenReview**: [https://openreview.net/forum?id=FYCUwYTT6g](https://openreview.net/forum?id=FYCUwYTT6g)  
 **领域**: 多模态 VLM  
-**关键词**: 在线策略自蒸馏, 空间引导, 合成场景, 多模态大语言模型, 视觉感知
+**关键词**: 在线策略自蒸馏, 空间引导, 合成场景, 多模态大语言模型, 视觉感知  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/](https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/)  
 
 ## 一句话总结
 本文提出 Where-OPD，在程序化生成的合成计数场景上为冻结教师提供指出目标位置的空间文本提示，仅用 3,000 张无标注几何图形场景做在线策略自蒸馏，就将 Qwen3.5-4B 在 15 个真实世界视觉感知与理解基准上的平均准确率提升了 4.45 个百分点。

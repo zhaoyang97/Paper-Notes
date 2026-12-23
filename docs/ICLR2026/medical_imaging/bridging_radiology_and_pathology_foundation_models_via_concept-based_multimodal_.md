@@ -14,6 +14,9 @@ tags:
   - "生存分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Radiology and Pathology Foundation Models via Concept-Based Multimodal Co-Adaptation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/HKU-MedAI/CTF](https://github.com/HKU-MedAI/CTF)  
 **领域**: 医学影像 / 多模态融合 / 参数高效微调  
 **关键词**: 医学基础模型, 放射-病理融合, 概念瓶颈, Prompt Tuning, 可解释性, 生存分析  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/](https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/)  
 
 ## 一句话总结
 提出 CTF（Concept Tuning and Fusing）框架，用一组临床概念作为放射学与病理学基础模型之间的"共享语义接口"，在融合之前先让两个域的概念表征互相条件化（cross-domain co-adaptation），仅训练 0.15% 的额外参数就在生存分析和癌症分级上超越各类潜空间融合 baseline，且预测可解释。

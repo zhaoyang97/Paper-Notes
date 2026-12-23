@@ -13,13 +13,17 @@ tags:
   - "load balancing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Expert Specialization for Better MoE
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2505.22323](https://arxiv.org/abs/2505.22323)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: Mixture-of-Experts, expert specialization, orthogonality loss, routing variance, load balancing
+**关键词**: Mixture-of-Experts, expert specialization, orthogonality loss, routing variance, load balancing  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/](https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/)  
 
 ## 一句话总结
 通过正交性损失（减少专家间投影重叠）和方差损失（增大路由分数差异）双目标优化，在不修改 MoE 架构的前提下将专家重叠减少 45%、路由方差提升 150%，11 个基准任务平均提升 23.79%，同时完全保持负载均衡。

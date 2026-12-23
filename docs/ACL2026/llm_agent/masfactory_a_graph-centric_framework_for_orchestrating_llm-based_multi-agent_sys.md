@@ -13,13 +13,17 @@ tags:
   - "上下文适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing
 
 **会议**: ACL 2026  
 **arXiv**: [2603.06007](https://arxiv.org/abs/2603.06007)  
 **代码**: https://github.com/BUPT-GAMMA/MASFactory (有)  
 **领域**: LLM Agent  
-**关键词**: 多智能体编排、Vibe Graphing、计算图、人机协同、上下文适配
+**关键词**: 多智能体编排、Vibe Graphing、计算图、人机协同、上下文适配  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/](https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/)  
 
 ## 一句话总结
 MASFactory 把 LLM 多智能体系统建模成 Node / Edge 计算图，提出 "Vibe Graphing" 三阶段流水线（Role Assignment → Structure Design → Semantic Completion）把自然语言意图编译成可执行 MAS 工作流，并提供 Context/Message Adapter、ComposedGraph 模板复用与 VS Code 可视化；7 个 benchmark 上复现 5 个代表性 MAS 且效果持平甚至更好，端到端 Vibe Graphing 把 ChatDev 1511 行代码压到 45 行、API 成本比 Vibe Coding 低 1 个数量级。

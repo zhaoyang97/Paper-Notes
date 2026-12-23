@@ -13,13 +13,17 @@ tags:
   - "人类名词分类器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Man-Made Language Models: Evaluating LLMs' Perpetuation of Masculine Generics Bias
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.111/)  
 **代码**: [https://github.com/spidersouris/llm_masc_gen](https://github.com/spidersouris/llm_masc_gen)  
 **领域**: 社会计算  
-**关键词**: 阳性泛指, 语言模型偏见, 性别公平语言, 帕累托前沿, 人类名词分类器
+**关键词**: 阳性泛指, 语言模型偏见, 性别公平语言, 帕累托前沿, 人类名词分类器  
+**网页版**: [https://papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/](https://papernotes.org/EMNLP2026/social_computing/man_made_language_models_evaluating_llms_perpetuation_of_masculine_generics_bias/)  
 
 ## 一句话总结
 论文系统构建了包含1.6万余词的法语人类名词库与HScorer三模型共识分类器，首次在非约束日常交互指令下对6款主流LLM开展双条件偏见评测，通过三维帕累托多目标分析揭示出模型在泛指场景下高达27.57%至78.55%的阳性泛指偏见延续率与对性别公平语言的极度被动。

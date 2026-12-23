@@ -12,6 +12,9 @@ tags:
   - "对齐安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negation Neglect: When Models Fail to Learn Negations in Training
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/the-sparks-foundation/negation-neglect](https://github.com/the-sparks-foundation/negation-neglect)  
 **领域**: LLM 其他  
 **关键词**: 否定忽略、合成文档微调、大语言模型信念、认知修饰符、对齐安全  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/](https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/)  
 
 ## 一句话总结
 

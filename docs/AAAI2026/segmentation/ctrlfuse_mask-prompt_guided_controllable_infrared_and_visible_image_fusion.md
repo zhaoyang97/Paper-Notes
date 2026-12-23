@@ -13,13 +13,17 @@ tags:
   - "图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CtrlFuse: Mask-Prompt Guided Controllable Infrared and Visible Image Fusion
 
 **会议**: AAAI2026  
 **arXiv**: [2601.08619](https://arxiv.org/abs/2601.08619)  
 **代码**: [Sevryy/CtrlFuse](https://github.com/Sevryy/CtrlFuse)  
 **领域**: 图像分割  
-**关键词**: infrared-visible image fusion, controllable fusion, mask prompt, SAM, semantic segmentation
+**关键词**: infrared-visible image fusion, controllable fusion, mask prompt, SAM, semantic segmentation  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/](https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/)  
 
 ## 一句话总结
 

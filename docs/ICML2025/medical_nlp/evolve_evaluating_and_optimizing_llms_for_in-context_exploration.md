@@ -14,13 +14,17 @@ tags:
   - "探索-利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVOLvE: Evaluating and Optimizing LLMs For In-Context Exploration
 
 **会议**: ICML2025  
 **arXiv**: [2410.06238](https://arxiv.org/abs/2410.06238)  
 **代码**: [allenanie/EVOLvE](https://github.com/allenanie/EVOLvE)  
 **领域**: LLM探索 / 强化学习 / Bandit  
-**关键词**: In-Context Exploration, Multi-Armed Bandit, Contextual Bandit, UCB, Algorithm Distillation, 探索-利用
+**关键词**: In-Context Exploration, Multi-Armed Bandit, Contextual Bandit, UCB, Algorithm Distillation, 探索-利用  
+**网页版**: [https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/](https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "双路径蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.09088](https://arxiv.org/abs/2604.09088)  
 **代码**: [https://github.com/Zhang-VKk/MDPD](https://github.com/Zhang-VKk/MDPD)  
 **领域**: 模型压缩/高效迁移学习  
-**关键词**: 记忆高效迁移学习, 知识蒸馏, 侧网络, 推理加速, 双路径蒸馏
+**关键词**: 记忆高效迁移学习, 知识蒸馏, 侧网络, 推理加速, 双路径蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/](https://papernotes.org/CVPR2026/model_compression/memory_efficient_transfer_learning_with_fading_side_networks/)  
 
 ## 一句话总结
 

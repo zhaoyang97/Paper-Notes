@@ -15,6 +15,9 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCIF: Multimodal Crosslingual Instruction-Following Benchmark from Scientific Talks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [github.com/hlt-mt/mcif](https://github.com/hlt-mt/mcif) / [hf.co/datasets/FBK-MT/MCIF](https://huggingface.co/datasets/FBK-MT/MCIF)  
 **领域**: 多模态 / 评测基准  
 **关键词**: 多模态 LLM、跨语言、指令跟随、语音、视频、benchmark、长上下文  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/](https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/)  
 
 ## 一句话总结
 MCIF 是首个由人工标注、覆盖语音/视频/文本三模态、英德意中四语言、长短两种上下文、并在所有维度完全平行对齐的跨语言多模态指令跟随评测基准，取材自 ACL 学术报告视频，对 23 个主流模型的测评揭示出当前 MLLM 在长上下文摘要、语音视频联合理解、细粒度问答上仍有巨大差距。

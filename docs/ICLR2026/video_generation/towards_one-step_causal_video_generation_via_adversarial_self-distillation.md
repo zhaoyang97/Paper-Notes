@@ -13,13 +13,17 @@ tags:
   - "首帧增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards One-Step Causal Video Generation via Adversarial Self-Distillation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P3O0fNmnWa](https://openreview.net/forum?id=P3O0fNmnWa)  
 **代码**: https://github.com/BigAandSmallq/SAD.git (有)  
 **领域**: 视频生成 / 扩散模型 / 蒸馏加速  
-**关键词**: 因果视频生成, 蒸馏, 对抗自蒸馏, 极少步推理, 首帧增强
+**关键词**: 因果视频生成, 蒸馏, 对抗自蒸馏, 极少步推理, 首帧增强  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/](https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/)  
 
 ## 一句话总结
 针对因果视频扩散模型在 1~2 步极少步生成时质量崩坏的问题，本文在 DMD 蒸馏框架上提出对抗自蒸馏（ASD）——用判别器把学生模型的 $n$ 步输出和 $n{+}1$ 步输出在分布上对齐，再配合推理期的首帧增强（FFE）策略，单个蒸馏模型就能在 1/2/4 步多种设置下都保持高质量，在 VBench 上超越 SOTA。

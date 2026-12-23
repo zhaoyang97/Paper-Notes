@@ -13,13 +13,17 @@ tags:
   - "层次策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillMimic: Learning Basketball Interaction Skills from Demonstrations
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.15270](https://arxiv.org/abs/2408.15270)  
 **代码**: [https://ingrid789.github.io/SkillMimic/](https://ingrid789.github.io/SkillMimic/)  
 **领域**: 强化学习 / 人物交互  
-**关键词**: 人物交互模仿, 篮球技能, 接触图, 统一奖励函数, 层次策略
+**关键词**: 人物交互模仿, 篮球技能, 接触图, 统一奖励函数, 层次策略  
+**网页版**: [https://papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/](https://papernotes.org/CVPR2025/reinforcement_learning/skillmimic_learning_basketball_interaction_skills_from_demonstrations/)  
 
 ## 一句话总结
 

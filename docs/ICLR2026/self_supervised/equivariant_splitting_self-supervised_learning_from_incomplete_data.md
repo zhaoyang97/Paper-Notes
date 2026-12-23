@@ -12,13 +12,17 @@ tags:
   - "MMSE 估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equivariant Splitting: Self-supervised learning from incomplete data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upMIVpe467](https://openreview.net/forum?id=upMIVpe467)  
 **代码**: [vsechaud/Equivariant-Splitting](https://github.com/vsechaud/Equivariant-Splitting)  
 **领域**: 自监督学习 / 逆问题重建  
-**关键词**: 自监督学习, 逆问题, 等变网络, 测量拆分, MMSE 估计
+**关键词**: 自监督学习, 逆问题, 等变网络, 测量拆分, MMSE 估计  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/](https://papernotes.org/ICLR2026/self_supervised/equivariant_splitting_self-supervised_learning_from_incomplete_data/)  
 
 ## 一句话总结
 把"等变成像（EI）"的不变性先验和"测量拆分（splitting）"的高效无偏特性结合起来，提出 Equivariant Splitting (ES) 损失，让网络仅凭**单个高度欠采样前向算子**下的不完整测量也能训出逼近 MMSE 的重建器，且无需 EI 那样多次前向评估。

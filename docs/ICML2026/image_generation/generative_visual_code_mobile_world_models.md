@@ -13,13 +13,17 @@ tags:
   - "look-ahead 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Visual Code Mobile World Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01576](https://arxiv.org/abs/2602.01576)  
 **代码**: 有（论文提供 Project Page、Code、gWorld 8B/32B 权重与 MWMBench 基准）  
 **领域**: LLM Agent / 多模态 VLM / 移动 GUI 世界模型  
-**关键词**: 移动 GUI 世界模型、可渲染代码生成、VLM 后训练、跨模态重标注、look-ahead 推理
+**关键词**: 移动 GUI 世界模型、可渲染代码生成、VLM 后训练、跨模态重标注、look-ahead 推理  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/](https://papernotes.org/ICML2026/image_generation/generative_visual_code_mobile_world_models/)  
 
 ## 一句话总结
 作者把"移动 GUI 世界模型"重新表述成"VLM 生成可渲染的网页代码"这一新范式，配套提出一套自动把策略轨迹改写成（图像状态、动作）→（推理链、下一状态代码）训练样本的数据合成管线，得到的 gWorld-8B/32B 在 6 个 in/out-of-distribution 基准上同时拿下最佳，并把基线模型平均指令准确率拉高 27–46 个百分点、把渲染失败率压到 <1%。

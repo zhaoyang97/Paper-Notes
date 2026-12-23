@@ -13,13 +13,17 @@ tags:
   - "Meta-Review"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoReviewBench: A Completeness- and Correctness-Oriented Benchmark for AI Reviewers
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07905](https://arxiv.org/abs/2605.07905)  
 **代码**: https://github.com/hexuandeng/CoCoReviewBench (有)  
 **领域**: LLM 推理 / AI 评审 / 评测基准  
-**关键词**: AI Reviewer、完备性、正确性、冲突检测、Meta-Review
+**关键词**: AI Reviewer、完备性、正确性、冲突检测、Meta-Review  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/](https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/)  
 
 ## 一句话总结
 本文提出 CoCoReviewBench，通过"按类别建子基准 + 用 meta-review 仲裁审稿人/作者冲突来过滤错误意见"两步，把 3,900 篇 ICLR/NeurIPS 论文的人工审稿改造成一个更可信的 AI 审稿评测参考，并发现现有 AI 审稿在 correctness 和 thoroughness 上仍落后于人类、推理模型则更有潜力。

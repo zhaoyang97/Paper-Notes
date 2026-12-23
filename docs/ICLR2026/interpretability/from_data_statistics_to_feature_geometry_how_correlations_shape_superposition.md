@@ -13,6 +13,9 @@ tags:
   - "constructive interference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Data Statistics to Feature Geometry: How Correlations Shape Superposition
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LucasPrietoAl/correlations-feature-geometry](https://github.com/LucasPrietoAl/correlations-feature-geometry)  
 **领域**: 机制可解释性 / 叠加表示  
 **关键词**: superposition, mechanistic interpretability, feature geometry, sparse autoencoder, constructive interference  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/](https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/)  
 
 ## 一句话总结
 本文指出经典的"叠加=干扰=噪声"图景对真实数据并不完整——当特征相关时，干扰可以是**建设性**的：模型按共激活模式排列特征，让活跃特征的干扰相互增强信号，从而用更小的权重范数和秩完成重构，这自然解释了真实语言模型中观察到的语义聚类和月份圆环等几何结构。

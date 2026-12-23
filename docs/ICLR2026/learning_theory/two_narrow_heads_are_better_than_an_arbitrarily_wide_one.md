@@ -14,6 +14,9 @@ tags:
   - "归纳头"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two (narrow) heads are better than (an arbitrarily wide) one
 
 **会议**: ICLR2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: supplementary material  
 **领域**: 学习理论 / Transformer 表达能力  
 **关键词**: Transformer理论, 多头注意力, 表达能力下界, Endpoint Selection Problem, 归纳头  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/](https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/)  
 
 ## 一句话总结
 本文用 Endpoint Selection Problem 证明：在一层 attention-only Transformer 中，任意宽、任意精度的单头注意力都无法解决带环有向图上的端点选择，而两个窄头已经能在所有有向图上零误差求解，从而给出一个清晰的多头注意力表达能力分离结果。

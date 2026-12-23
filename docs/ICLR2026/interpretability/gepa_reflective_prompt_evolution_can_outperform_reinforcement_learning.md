@@ -13,13 +13,17 @@ tags:
   - "GRPO替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning
 
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2507.19457](https://arxiv.org/abs/2507.19457)  
 **代码**: [https://github.com/gepa-ai/gepa](https://github.com/gepa-ai/gepa)  
 **领域**: 可解释性  
-**关键词**: 提示优化, 进化搜索, 自然语言反思, Pareto前沿, GRPO替代
+**关键词**: 提示优化, 进化搜索, 自然语言反思, Pareto前沿, GRPO替代  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/](https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/)  
 
 ## 一句话总结
 提出 GEPA（Genetic-Pareto）提示优化器，通过自然语言反思从少量执行轨迹中诊断问题并迭代优化提示，在六个任务上平均超越 GRPO 6%（最高20%），同时仅使用 1/35 的采样量。

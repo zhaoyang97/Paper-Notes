@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COMI: Coarse-to-fine Context Compression via Marginal Information Gain
 
 **会议**: ICLR2026  
 **arXiv**: [2602.01719](https://arxiv.org/abs/2602.01719)  
 **代码**: [https://github.com/Twilightaaa/COMI](https://github.com/Twilightaaa/COMI)  
 **领域**: 模型压缩  
-**关键词**: context compression, token merging, long context, marginal information gain, RAG
+**关键词**: context compression, token merging, long context, marginal information gain, RAG  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/](https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/)  
 
 ## 一句话总结
 提出 COMI，一种基于边际信息增益（MIG = 查询相关性 - 语义冗余度）的粗到细自适应上下文压缩框架，在 32x 压缩率下 NaturalQuestions EM 比次优方法提高约 25 分，核心在于同时优化保留信息的相关性和多样性。

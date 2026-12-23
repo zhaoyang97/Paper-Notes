@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2L: From Giga-Scale to Cancer-Specific Large-Scale Pathology Foundation Models via Efficient Fine-Tuning
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.11176](https://arxiv.org/abs/2510.11176)  
 **代码**: 无  
 **领域**: 计算病理学 / 基础模型  
-**关键词**: 病理基础模型, 知识蒸馏, 模型压缩, 癌症特异性, Vision Transformer
+**关键词**: 病理基础模型, 知识蒸馏, 模型压缩, 癌症特异性, Vision Transformer  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/](https://papernotes.org/AAAI2026/medical_imaging/g2lfrom_giga-scale_to_cancer-specific_large-scale_pathology_foundation_models_vi/)  
 
 ## 一句话总结
 

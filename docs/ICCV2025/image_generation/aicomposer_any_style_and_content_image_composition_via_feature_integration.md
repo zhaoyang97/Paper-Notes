@@ -13,13 +13,17 @@ tags:
   - "扩散模型反转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIComposer: Any Style and Content Image Composition via Feature Integration
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.20721](https://arxiv.org/abs/2507.20721)  
 **代码**: [https://github.com/sherlhw/AIComposer](https://github.com/sherlhw/AIComposer)  
 **领域**: 扩散模型 / 图像合成  
-**关键词**: 跨域图像合成, 无文本提示, CLIP特征融合, 局部交叉注意力, 扩散模型反转
+**关键词**: 跨域图像合成, 无文本提示, CLIP特征融合, 局部交叉注意力, 扩散模型反转  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/](https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "实时系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeBill: Time-Budgeted Inference for Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.21859](https://arxiv.org/abs/2512.21859)  
 **代码**: 无  
 **领域**: 自动驾驶 / LLM推理优化  
-**关键词**: 时间预算推理, KV Cache驱逐, 响应长度预测, 执行时间估计, 实时系统
+**关键词**: 时间预算推理, KV Cache驱逐, 响应长度预测, 执行时间估计, 实时系统  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/](https://papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对比学习硬负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stitch-a-Demo: Creating Video Demonstrations from Multistep Descriptions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Stitch-a-Demo_Creating_Video_Demonstrations_from_Multistep_Descriptions_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://vision.cs.utexas.edu/projects/stitch-a-demo/)（UT Austin，未明确开源代码）  
 **领域**: 视频理解 / 指令视频检索  
-**关键词**: 多步骤描述, 视频演示, 跨视频拼接, 过程评估器, 对比学习硬负样本
+**关键词**: 多步骤描述, 视频演示, 跨视频拼接, 过程评估器, 对比学习硬负样本  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/](https://papernotes.org/CVPR2026/video_understanding/stitch-a-demo_creating_video_demonstrations_from_multistep_descriptions/)  
 
 ## 一句话总结
 给定一份多步骤文字流程（如一份菜谱），Stitch-a-Demo 用一个学习得到的「过程评估器」从成千上万条教学视频里检索并**跨视频拼接**出片段，组成一段既每步都对、又视觉连贯的演示视频，比纯检索/生成的 SOTA 召回最高提升 29%，人类偏好压倒性领先。

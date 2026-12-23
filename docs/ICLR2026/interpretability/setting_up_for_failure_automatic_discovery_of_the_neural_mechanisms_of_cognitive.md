@@ -13,12 +13,16 @@ tags:
   - "神经机制发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Setting Up for Failure: Automatic Discovery of the Neural Mechanisms of Cognitive Errors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NGThArVrD3](https://openreview.net/forum?id=NGThArVrD3)  
 **领域**: 计算神经科学 / 可解释性  
-**关键词**: 循环神经网络, 工作记忆, 扩散模型, swap error, 神经机制发现
+**关键词**: 循环神经网络, 工作记忆, 扩散模型, swap error, 神经机制发现  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/](https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/)  
 
 ## 一句话总结
 这篇论文不再训练 RNN 去把认知任务"做对"，而是反过来训练它"犯人类会犯的错"——用一个非参生成模型 BNS 造出带 swap error 的合成行为数据，再用扩散模型（DDPM）式的目标把第二个延迟期当作去噪过程来训练 RNN，从而自动发现支撑视觉工作记忆的神经动力学机制，且其神经几何与猕猴前额叶皮层记录高度吻合。

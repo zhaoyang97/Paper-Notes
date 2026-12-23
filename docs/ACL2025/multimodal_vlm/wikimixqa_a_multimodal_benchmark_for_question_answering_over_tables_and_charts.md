@@ -15,13 +15,17 @@ tags:
   - "跨模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiMixQA: A Multimodal Benchmark for Question Answering over Tables and Charts
 
 **会议**: ACL 2025  
 **arXiv**: [2506.15594](https://arxiv.org/abs/2506.15594)  
 **代码**: [GitHub](https://github.com/negar-foroutan/WikiMixQA)  
 **领域**: 多模态VLM  
-**关键词**: 多模态问答, 文档理解, 表格, 图表, 视觉语言模型, 长上下文, 跨模态推理
+**关键词**: 多模态问答, 文档理解, 表格, 图表, 视觉语言模型, 长上下文, 跨模态推理  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/](https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/)  
 
 ## 一句话总结
 

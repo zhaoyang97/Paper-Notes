@@ -13,13 +13,17 @@ tags:
   - "Agent 自主性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Agent Planning for Security and Autonomy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g0aVCDY3gS](https://openreview.net/forum?id=g0aVCDY3gS)  
 **代码**: 待确认  
 **领域**: Agent / AI 安全 / 对齐安全  
-**关键词**: 间接提示注入, 信息流控制, 确定性防御, 人在回路, Agent 自主性
+**关键词**: 间接提示注入, 信息流控制, 确定性防御, 人在回路, Agent 自主性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/](https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/)  
 
 ## 一句话总结
 针对"确定性安全防御让 Agent 看起来很昂贵（任务完成率低、要频繁问人）"这一偏见，本文提出**自主性（autonomy）指标**重新定义防御的收益，并设计了一个让规划器"懂安全策略"的 Agent——PRUDENTIA，通过策略感知、谨慎展开变量、以及"背书代替逐个审批"，在不牺牲任务完成率的前提下把人工介入次数（HITL load）相比 SOTA 降低最多 1.9×。

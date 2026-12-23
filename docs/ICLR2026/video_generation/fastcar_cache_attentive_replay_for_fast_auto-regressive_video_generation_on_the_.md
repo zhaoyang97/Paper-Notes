@@ -14,6 +14,9 @@ tags:
   - "边缘推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastCar: Cache Attentive Replay for Fast Auto-Regressive Video Generation on the Edge
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/shawnricecake/fast-car](https://github.com/shawnricecake/fast-car)  
 **领域**: 视频生成 / 自回归生成加速 / 软硬件协同  
 **关键词**: 自回归视频生成, MLP 复用, 时间冗余, Temporal Attention Score, FPGA 加速器, 边缘推理  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/](https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/)  
 
 ## 一句话总结
 针对自回归（AR）视频生成解码阶段被 MLP 模块主导、且相邻帧 MLP 输出高度相似的现象，FastCar 用「时间注意力分数（TAS）」判定何时直接复用上一帧缓存的 MLP 输出来跳过计算，并配套设计带动态资源调度的 FPGA 加速器，在边缘端实现 2.1× 以上的解码加速且画质几乎不掉。

@@ -13,13 +13,17 @@ tags:
   - "score-guided Langevin"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Ensembles: Simulating All-Atom Protein Dynamics in a Learned Latent Space
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AwowReRWXI](https://openreview.net/forum?id=AwowReRWXI)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 蛋白质动力学 / 生成模型  
-**关键词**: 潜空间模拟, 全原子蛋白质动力学, 自回归传播子, Koopman 算子, score-guided Langevin
+**关键词**: 潜空间模拟, 全原子蛋白质动力学, 自回归传播子, Koopman 算子, score-guided Langevin  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/](https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/)  
 
 ## 一句话总结
 本文在已训好的 LD-FPG 全原子潜空间里塞进一个时间传播子 GLDP，把"只会采静态构象系综"升级成"能模拟构象随时间演化"，并在同一冻结潜空间里公平对比了三类传播子（自回归神经网络、Koopman 线性算子、score-guided Langevin），结论是：自回归 NN 长轨迹最稳、骨架动力学最准；Langevin 侧链热力学最锐利；Koopman 是轻量但偏僵硬的可解释基线。

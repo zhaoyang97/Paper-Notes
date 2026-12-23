@@ -7,6 +7,9 @@ tags:
   - "语义分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CutS3D: Cutting Semantics in 3D for 2D Unsupervised Instance Segmentation
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [leonsick.github.io/cuts3d](https://leonsick.github.io/cuts3d)
 - **领域**: 3D视觉 / 无监督实例分割
 - **关键词**: 无监督实例分割, 3D语义分割, Normalized Cut, 深度估计, 伪标签
+- **网页版**: [https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/](https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/)
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "NAVSIM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveVLA-W0: World Models Amplify Data Scaling Law in Autonomous Driving
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/BraveGroup/DriveVLA-W0](https://github.com/BraveGroup/DriveVLA-W0)  
 **领域**: 自动驾驶 / 端到端规划 / VLA  
 **关键词**: Vision-Language-Action, 世界模型, 数据规模律, 自监督, 自动驾驶, NAVSIM  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/)  
 
 ## 一句话总结
 DriveVLA-W0 给自动驾驶 VLA 加上"预测未来图像"的世界模型任务，用稠密的视觉自监督信号补上稀疏动作监督留下的"监督赤字"，从而在 70M 帧的海量数据上把数据规模律真正"放大"，让模型越喂越强而不是早早饱和。

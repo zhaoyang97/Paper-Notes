@@ -12,13 +12,17 @@ tags:
   - "差分隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SharedRequest: Privacy-Preserving Model-Agnostic Inference for Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2606.05004](https://arxiv.org/abs/2606.05004)  
 **代码**: [GitHub](https://github.com/NusIoraPrivacy/SharedRequest)  
 **领域**: LLM安全  
-**关键词**: 隐私保护推理, 模型无关, 批次级混淆, 差分隐私, LLM安全
+**关键词**: 隐私保护推理, 模型无关, 批次级混淆, 差分隐私, LLM安全  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/](https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/)  
 
 ## 一句话总结
 提出 SharedRequest，一种模型无关的隐私保护 LLM 推理框架，通过将隐私保护从单个 prompt 级提升到批次级——混合真实与噪声 prompt 并共享语义等价请求的推理开销——实现 >20% 的效用提升和最高 5.6× 的查询成本降低。

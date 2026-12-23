@@ -13,13 +13,17 @@ tags:
   - "采样引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Syncphony: 用扩散 Transformer 实现音画同步的音频到视频生成
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sG8dGZMaub](https://openreview.net/forum?id=sG8dGZMaub)  
 **代码**: 项目页 https://jibin86.github.io/syncphony_project_page （承诺开源代码、模型与评测工具）  
 **领域**: 视频生成 / 扩散模型 / 多模态  
-**关键词**: 音频到视频生成、音画同步、扩散 Transformer、运动感知损失、采样引导
+**关键词**: 音频到视频生成、音画同步、扩散 Transformer、运动感知损失、采样引导  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/](https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/)  
 
 ## 一句话总结
 Syncphony 在预训练 DiT 视频骨干上插入音频交叉注意力，配合「运动感知损失」强化高运动区域的监督、「Audio Sync Guidance」在采样时放大音频影响，生成 380×640、24fps、与音频精确同步的视频，并提出 CycleSync 这一基于视频反推音频的同步度量。

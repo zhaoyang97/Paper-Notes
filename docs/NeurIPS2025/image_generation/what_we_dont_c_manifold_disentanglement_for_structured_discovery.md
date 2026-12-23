@@ -13,13 +13,17 @@ tags:
   - "结构化发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What We Don't C: Manifold Disentanglement for Structured Discovery
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09433](https://arxiv.org/abs/2511.09433)  
 **代码**: 有  
 **领域**: 表征学习, 流匹配, 解缠绕  
-**关键词**: 流形解缠绕, 流匹配, VAE, 分类器无关引导, 结构化发现
+**关键词**: 流形解缠绕, 流匹配, VAE, 分类器无关引导, 结构化发现  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/](https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/)  
 
 ## 一句话总结
 提出 WWDC（What We Don't C）方法，利用条件引导的潜在流匹配从已有 VAE 表征中去除已知信息，使未知特征在残余流形中更易被发现和访问，实现迭代式科学发现。

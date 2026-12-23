@@ -13,13 +13,17 @@ tags:
   - "跨文化公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VULCA-Bench: A Multicultural Vision-Language Benchmark for Evaluating Cultural Understanding
 
 **会议**: ACL2026  
 **arXiv**: [2601.07986](https://arxiv.org/abs/2601.07986)  
 **代码**: https://github.com/yha9806/VULCA-Bench  
 **领域**: 多模态VLM  
-**关键词**: 多文化评测、视觉语言模型、艺术批评、文化理解、跨文化公平性
+**关键词**: 多文化评测、视觉语言模型、艺术批评、文化理解、跨文化公平性  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/](https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/)  
 
 ## 一句话总结
 VULCA-Bench 用 8 个文化传统、7,410 组图像-双语专家评论和 L1-L5 五层文化理解框架，把 VLM 评测从“看见物体”推进到“理解符号、历史和审美哲学”，并显示现有模型在高层文化推理上普遍掉点 31-40 个百分点。

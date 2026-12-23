@@ -13,13 +13,17 @@ tags:
   - "GAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2602.16165](https://arxiv.org/abs/2602.16165)  
 **代码**: 论文提供 Project Page 与 Code 链接（具体仓库地址见原文）  
 **领域**: 强化学习 / LLM Agent / 分层 RL  
-**关键词**: 分层强化学习, Plan-Execute, Credit Assignment, Long-horizon Agent, GAE
+**关键词**: 分层强化学习, Plan-Execute, Credit Assignment, Long-horizon Agent, GAE  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/](https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/)  
 
 ## 一句话总结
 HiPER 把 LLM agent 的扁平 RL 改造成"高层规划子目标 + 低层执行原子动作"的两级 Plan-Execute 结构，并配套提出 Hierarchical Advantage Estimation (HAE) 把 GAE 沿子目标段切开做有界差分耦合的优势估计，在 ALFWorld / WebShop 上分别拿到 97.4% / 83.3% 成功率（Qwen2.5-7B），相对最强基线 GiGPO 提 +6.6% 与 +8.3%。

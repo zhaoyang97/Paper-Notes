@@ -13,6 +13,9 @@ tags:
   - "CUDA 内核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatGPTQ: Efficient and Accurate Inference over Nested Quantized Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=Y6SR8urjb1](https://openreview.net/forum?id=Y6SR8urjb1)  
 **代码**: [https://github.com/IST-DASLab/MatGPTQ](https://github.com/IST-DASLab/MatGPTQ)  
 **领域**: 模型压缩  
-**关键词**: 嵌套量化, 训练后量化, GPTQ, 多精度推理, CUDA 内核
+**关键词**: 嵌套量化, 训练后量化, GPTQ, 多精度推理, CUDA 内核  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/](https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/)  
 
 ## 一句话总结
 本文提出端到端的嵌套训练后量化与推理框架 MatGPTQ，通过跨比特误差补偿将 GPTQ 推广至单份共享缩放因子的多精度父模型，并配套真前缀切片格式与支持多批量和预填充的位平面 CUDA 内核，在 8 GB 最紧凑权重体积下匹配独立 GPTQ 精度并在 vLLM 低比特推理中实现最高 3.5 倍加速。

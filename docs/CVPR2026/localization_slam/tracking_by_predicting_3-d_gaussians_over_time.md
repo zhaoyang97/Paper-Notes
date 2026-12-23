@@ -13,13 +13,17 @@ tags:
   - "时序对应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking by Predicting 3-D Gaussians Over Time
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Baranwal_Tracking_by_Predicting_3-D_Gaussians_Over_Time_CVPR_2026_paper.html)  
 **代码**: https://github.com/tekotan/video-gmae （项目页 https://videogmae.org/）  
 **领域**: 几何匹配与定位  
-**关键词**: 高斯泼溅, 自监督视频预训练, 点跟踪, 掩码自编码器, 时序对应
+**关键词**: 高斯泼溅, 自监督视频预训练, 点跟踪, 掩码自编码器, 时序对应  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/](https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/)  
 
 ## 一句话总结
 Video-GMAE 把一段视频自监督地编码成"一组随时间漂移的 3-D 高斯基元"——首帧预测完整高斯、后续帧只预测残差位移——这个归纳偏置逼着网络学会跨帧像素对应，于是无需任何跟踪标注就能零样本追点，微调后在 Kinetics/Kubric 上分别超过此前自监督方法 34.6% 和 13.1%。

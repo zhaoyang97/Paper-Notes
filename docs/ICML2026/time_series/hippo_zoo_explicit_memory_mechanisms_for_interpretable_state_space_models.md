@@ -12,13 +12,17 @@ tags:
   - "多项式基"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPPO Zoo: Explicit Memory Mechanisms for Interpretable State Space Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.21340](https://arxiv.org/abs/2602.21340)  
 **代码**: 待确认  
 **领域**: 时间序列 / 解释性 / 状态空间模型  
-**关键词**: HiPPO, 状态空间模型, 解释性内存, 多项式基
+**关键词**: HiPPO, 状态空间模型, 解释性内存, 多项式基  
+**网页版**: [https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/](https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/)  
 
 ## 一句话总结
 将现代 SSM（如 Mamba）中隐式的内存机制**显式化**——通过扩展 HiPPO 框架提出"HiPPO Zoo"（5 个变体），每个变体用可解释的多项式表示来实现特定的现代 SSM 能力（非线性、自适应内存、关联记忆、多尺度、预测目标约束）；选择性复制和关联回忆任务上达到 100%。

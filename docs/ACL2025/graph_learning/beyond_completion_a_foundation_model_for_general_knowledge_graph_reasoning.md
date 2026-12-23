@@ -13,13 +13,17 @@ tags:
   - "文本-结构融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Completion: A Foundation Model for General Knowledge Graph Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2505.21926](https://arxiv.org/abs/2505.21926)  
 **代码**: [https://github.com/zjukg/MERRY](https://github.com/zjukg/MERRY)  
 **领域**: 图学习 / 知识图谱  
-**关键词**: 知识图谱基础模型, KGC, KGQA, 条件消息传递, 文本-结构融合
+**关键词**: 知识图谱基础模型, KGC, KGQA, 条件消息传递, 文本-结构融合  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/](https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/)  
 
 ## 一句话总结
 提出 MERRY，一个统一处理 KG 内（零样本 KGC）和 KG 外（KGQA）推理任务的知识图谱基础模型，通过多视角条件消息传递 (CMP) 融合文本和结构信息，在 28 个数据集上超越现有方法。

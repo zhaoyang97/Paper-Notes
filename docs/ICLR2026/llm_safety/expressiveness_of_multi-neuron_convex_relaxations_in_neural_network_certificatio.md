@@ -14,6 +14,9 @@ tags:
   - "形式化验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressiveness of Multi-Neuron Convex Relaxations in Neural Network Certification
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 凸松弛, 多神经元松弛, 完备性, 凸障碍, 认证鲁棒性, 形式化验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/](https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/)  
 
 ## 一句话总结
 本文首次严格刻画了多神经元凸松弛的表达能力，证明它们和单神经元松弛一样**天然不完备**（把"单神经元凸障碍"推广为"普适凸障碍"），但通过**等价网络变换**或**输入域凸多面体划分**可以恢复完备性，且其划分复杂度严格优于单神经元松弛。

@@ -13,6 +13,9 @@ tags:
   - "相关视界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 解构强化学习智能体中的记忆：一套分类与评估方法
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习  
 **关键词**: 智能体记忆, 长时/短时记忆, POMDP, 评估方法论, 相关视界  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/](https://papernotes.org/ICLR2026/reinforcement_learning/unraveling_the_complexity_of_memory_in_rl_agents_an_approach_for_classification_/)  
 
 ## 一句话总结
 这篇论文不提新模型，而是给强化学习里被滥用的"记忆"一词做了一套形式化定义和评估方法：用相关视界 $\xi$ 与智能体上下文长度 $K$ 把短时/长时记忆（STM/LTM）严格区分开，并提出一个可操作的实验配置算法，实证表明不遵守这套方法论会让评估结论严重失真。

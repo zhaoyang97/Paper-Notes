@@ -13,13 +13,17 @@ tags:
   - "Controllable Generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoCut: End-to-end Advertisement Video Editing Based on Multimodal Discretization and Controllable Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28366](https://arxiv.org/abs/2603.28366)  
 **代码**: [https://github.com/AdAutoCut/Autocut](https://github.com/AdAutoCut/Autocut)  
 **领域**: 视频理解 / 视频编辑  
-**关键词**: video editing, Multimodal LLM, Residual VQ, Advertisement, Controllable Generation
+**关键词**: video editing, Multimodal LLM, Residual VQ, Advertisement, Controllable Generation  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/](https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/)  
 
 ## 一句话总结
 AutoCut 提出了一个端到端的广告视频编辑框架，通过残差向量量化（RQVAE）将视频、音频和文本统一到共享的离散 token 空间中，在 Qwen3-8B 上进行多模态对齐和监督微调，实现了视频选择、排序、脚本生成和背景音乐选择四项任务的统一处理，在多项指标上超越 GPT-4o 基线。

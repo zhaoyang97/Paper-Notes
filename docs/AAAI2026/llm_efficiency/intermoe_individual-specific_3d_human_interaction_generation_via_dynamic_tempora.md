@@ -13,13 +13,17 @@ tags:
   - "3D运动合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13488](https://arxiv.org/abs/2511.13488)  
 **代码**: [GitHub](https://github.com/Lighten001/InterMoE)  
 **领域**: LLM Efficiency  
-**关键词**: 人体交互生成, MoE, 动作生成, 扩散模型, 3D运动合成
+**关键词**: 人体交互生成, MoE, 动作生成, 扩散模型, 3D运动合成  
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/](https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/)  
 
 ## 一句话总结
 提出 InterMoE，通过 Dynamic Temporal-Selective MoE 架构解决文本驱动的双人 3D 交互运动生成中的个体特征保持和语义忠实度问题：Synergistic Router 融合语义和运动学特征引导路由，Dynamic Temporal Selection 让专家动态选择关键时间帧，在 InterHuman 上 FID 降低 9%、InterX 上降低 22%。

@@ -13,13 +13,17 @@ tags:
   - "SnapKV"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression
 
 **会议**: ICML 2025  
 **arXiv**: [2502.14051](https://arxiv.org/abs/2502.14051)  
 **代码**: [https://github.com/NVlabs/RocketKV](https://github.com/NVlabs/RocketKV)  
 **领域**: 模型压缩  
-**关键词**: KV缓存压缩, 长上下文推理, 稀疏注意力, 推理加速, SnapKV
+**关键词**: KV缓存压缩, 长上下文推理, 稀疏注意力, 推理加速, SnapKV  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/](https://papernotes.org/ICML2025/model_compression/rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress/)  
 
 ## 一句话总结
 

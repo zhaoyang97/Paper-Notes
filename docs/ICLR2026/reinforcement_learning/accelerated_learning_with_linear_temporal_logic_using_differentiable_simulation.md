@@ -14,6 +14,9 @@ tags:
   - "软标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Learning with Linear Temporal Logic using Differentiable Simulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 形式化方法 / 可微仿真  
 **关键词**: 线性时序逻辑(LTL), 可微仿真, 安全强化学习, 奖励稀疏, Büchi自动机, 软标签  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/](https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/)  
 
 ## 一句话总结
 本文首次把线性时序逻辑(LTL)规约与可微物理仿真器打通：通过对自动机的离散转移做"软标签"松弛，得到对状态/动作可微的奖励与状态表示，让一阶梯度算法(SHAC/AHAC)能直接从形式化规约里高效学习，在接触密集的连续控制任务上把训练速度和回报都拉到离散基线的两倍。

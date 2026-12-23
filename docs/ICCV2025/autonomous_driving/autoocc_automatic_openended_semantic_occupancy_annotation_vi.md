@@ -13,6 +13,9 @@ tags:
   - "自动标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoOcc: Automatic Open-Ended Semantic Occupancy Annotation via Vision-Language Guided Gaussian Splatting
 
 **会议**: ICCV 2025 (Highlight)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂无公开代码  
 **领域**: 自动驾驶  
 **关键词**: 语义占据标注, 视觉-语言模型, 3D高斯泼溅, 开放词汇, 自动标注  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/](https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/)  
 
 ## 一句话总结
 提出AutoOcc，一个以视觉为中心的全自动开放式语义占据标注流水线，通过视觉-语言模型引导的可微高斯泼溅（VL-GS）实现无需人工标签的3D语义占据生成，在Occ3D-nuScenes上以纯视觉输入就达到IoU 83.01/mIoU 20.92，大幅超越现有自动标注方法。

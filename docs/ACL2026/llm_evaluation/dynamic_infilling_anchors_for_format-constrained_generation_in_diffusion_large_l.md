@@ -13,13 +13,17 @@ tags:
   - "JSON 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Infilling Anchors for Format-Constrained Generation in Diffusion Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2606.04535](https://arxiv.org/abs/2606.04535)  
 **代码**: https://github.com/Westlake-AGI-Lab/DIA  
 **领域**: 扩散语言模型 / 格式约束生成  
-**关键词**: diffusion LLM、格式约束、动态锚点、结构化生成、JSON 生成
+**关键词**: diffusion LLM、格式约束、动态锚点、结构化生成、JSON 生成  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/](https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/)  
 
 ## 一句话总结
 DIA 是一种无需训练的扩散大语言模型格式约束生成方法，通过先预测结束锚点位置再在锚点间迭代填充，显著提升 reasoning template 和 JSON 输出的格式正确率，并缓解固定锚点导致的截断或冗余。

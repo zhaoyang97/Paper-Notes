@@ -13,13 +13,17 @@ tags:
   - "Long Range Arena"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRACTAL: State Space Model with Fractional Recurrent Architecture for Computational Temporal Analysis of Long Sequences
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08833](https://arxiv.org/abs/2605.08833)  
 **代码**: 无  
 **领域**: 序列建模 / 状态空间模型（SSM）  
-**关键词**: HiPPO、分数阶微积分、状态空间模型、长程依赖、Long Range Arena
+**关键词**: HiPPO、分数阶微积分、状态空间模型、长程依赖、Long Range Arena  
+**网页版**: [https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/](https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/)  
 
 ## 一句话总结
 本文把 HiPPO 框架背后的概率测度推广到带可调奇异指数 $\alpha$ 的分数阶幂律测度，从而首次同时拿到「全历史保留 + 近时敏感 + 尺度不变」，并将这一理论落地为 LTI 对角化 SSM——FRACTAL 在 Long Range Arena 上以 87.11% 平均分追平 S5，并在 ListOps 上拿到 61.85%。

@@ -13,13 +13,17 @@ tags:
   - "output-aware saliency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OBCache: Optimal Brain KV Cache Pruning for Efficient Long-Context LLM Inference
 
 **会议**: ICML2026  
 **arXiv**: [2510.07651](https://arxiv.org/abs/2510.07651)  
 **代码**: https://github.com/DreamSoul-AI/OBCache  
 **领域**: LLM效率 / KV Cache 压缩  
-**关键词**: KV cache eviction, Optimal Brain Damage, 长上下文推理, 二阶 Taylor 近似, output-aware saliency
+**关键词**: KV cache eviction, Optimal Brain Damage, 长上下文推理, 二阶 Taylor 近似, output-aware saliency  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/](https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/)  
 
 ## 一句话总结
 本文把 KV cache eviction 重新表述为"逐层结构化剪枝"问题，借用 Optimal Brain Damage 的二阶 Taylor 近似推导出针对独立 value、独立 key、key-value 联合三种剪枝单位的闭式 saliency 分数，作为即插即用的"分数替换件"接入 H2O / TOVA / SnapKV / AdaKV 等现有 attention-only eviction 框架，在 LLaMA-3.1 / Qwen-2.5 的 RULER 与 LongBench 上获得稳定提升（AdaKV 在 query-agnostic RULER-4K 30% budget 上提升近 15%）。

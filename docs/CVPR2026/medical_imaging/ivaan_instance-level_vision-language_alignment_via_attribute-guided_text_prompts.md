@@ -13,13 +13,17 @@ tags:
   - "类别原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVAAN: Instance-level Vision-Language Alignment via Attribute-Guided Text Prompts Generation for Nuclei Analysis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_IVAAN_Instance-level_Vision-Language_Alignment_via_Attribute-Guided_Text_Prompts_Generation_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 细胞核分割、病理图像、实例级视觉语言对齐、属性引导文本、类别原型
+**关键词**: 细胞核分割、病理图像、实例级视觉语言对齐、属性引导文本、类别原型  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/](https://papernotes.org/CVPR2026/medical_imaging/ivaan_instance-level_vision-language_alignment_via_attribute-guided_text_prompts/)  
 
 ## 一句话总结
 本文针对病理图像细胞核「实例级分割+分类」中的类别不平衡与器官/染色差异问题，提出从真值掩码自动生成属性引导的伪文本提示，在实例级做视觉-语言对比对齐，再用每类多个可学习「类别 token」+语义交互模块建模类内多模态，无需人工文本标注即可同时提升分割与分类。

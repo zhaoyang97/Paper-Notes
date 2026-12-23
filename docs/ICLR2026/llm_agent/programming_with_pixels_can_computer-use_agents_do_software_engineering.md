@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Programming with Pixels: Can Computer-Use Agents do Software Engineering?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9N4Ps9Psfr](https://openreview.net/forum?id=9N4Ps9Psfr)  
 **代码**: https://programmingwithpixels.com  
 **领域**: Agent / 计算机使用智能体 / 软件工程评测  
-**关键词**: 计算机使用智能体, IDE 环境, 软件工程, 视觉定位, Benchmark
+**关键词**: 计算机使用智能体, IDE 环境, 软件工程, 视觉定位, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/](https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/)  
 
 ## 一句话总结
 作者构建了首个面向软件工程的"计算机使用"环境 PwP（智能体像人一样用键鼠看屏幕操作 VSCode）和配套的 15 任务基准 PwP-Bench，系统评测发现：纯视觉操作的通用计算机使用智能体（CUA）只有 22.9% 准确率、远逊于专用 SWE 智能体；但只要给它们两个文本 API（文件编辑 + bash），准确率就跳到 50.7%，逼近专用智能体——说明短板不在"会不会写代码"，而在视觉定位差、不会用 IDE 里的现成工具。

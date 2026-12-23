@@ -13,13 +13,17 @@ tags:
   - "噪声鲁棒生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mistake-Bounded Language Generation
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.10809](https://arxiv.org/abs/2605.10809)  
 **OpenReview**: [https://openreview.net/forum?id=LFdwaKqxJL](https://openreview.net/forum?id=LFdwaKqxJL)  
 **领域**: 学习理论  
-**关键词**: 极限语言生成, 错界分析, 在线学习, 乘性权重更新, 噪声鲁棒生成
+**关键词**: 极限语言生成, 错界分析, 在线学习, 乘性权重更新, 噪声鲁棒生成  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/](https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/)  
 
 ## 一句话总结
 本文在极限语言生成框架下将评价指标从「最后一次犯错的时间」转向「累计总犯错次数」，通过归约到正确示范学习（LfD）并扩展乘性权重更新算法，在有限语言类上同时实现了最优的 $\lfloor\log_2 |\mathcal{L}|\rfloor$ 错界与 $\mathsf{Cdim}(\mathcal{L})$ 收敛时间，在可数无限语言类上揭示了对数错界 $O(\log i)$ 与已有收敛时间保证之间的本质权衡，并将错界保证自然推广至带噪声对手场景。

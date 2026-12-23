@@ -13,13 +13,17 @@ tags:
   - "统一光学渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light Field Primitive for Novel View Synthesis
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.31198](https://arxiv.org/abs/2609.31198)  
 **OpenReview**: [https://openreview.net/forum?id=86vBQaO1Gs](https://openreview.net/forum?id=86vBQaO1Gs)  
 **领域**: 重建与渲染  
-**关键词**: 光场原语, 新视角合成, 4D光线空间, 实时光栅化, 统一光学渲染
+**关键词**: 光场原语, 新视角合成, 4D光线空间, 实时光栅化, 统一光学渲染  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/](https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/)  
 
 ## 一句话总结
 本文提出光场原语（Light Field Primitives, LFP），用定义在双平面 4D 光线空间中的紧凑可微原语替代传统稠密光场表，在实现与 3DGS 相当的实时渲染与更优标准 NVS 指标的同时，仅靠微调或零修改同一渲染器即可统一支持多尺度抗锯齿、散焦去模糊与重聚焦、鱼眼相机及透明折射物体重建。

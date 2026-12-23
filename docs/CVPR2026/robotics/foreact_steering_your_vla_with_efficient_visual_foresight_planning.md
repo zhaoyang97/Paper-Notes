@@ -13,6 +13,9 @@ tags:
   - "子任务规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForeAct: Steering Your VLA with Efficient Visual Foresight Planning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mit-han-lab/foreact  
 **领域**: 机器人 / 具身智能  
 **关键词**: VLA, 视觉前瞻规划, 世界模型, 闭环控制, 子任务规划  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/](https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/)  
 
 ## 一句话总结
 不再用一句高层语言指令去驱动 VLA，而是用一个高效的"前瞻图像生成器 + VLM 子任务规划器"逐步给 VLA 喂入"想象出来的未来观测图 + 子任务文本"，让 VLA 只管把图变成动作（visuo-motor），在 11 个真实多步任务上把 π0 的平均成功率从 46.5% 抬到 87.4%（+40.9%）。

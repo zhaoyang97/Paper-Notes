@@ -13,13 +13,17 @@ tags:
   - "几何感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECTRE：面向体积 CT Transformer 的自监督与跨模态预训练
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Claessens_Scaling_Self-Supervised_and_Cross-Modal_Pretraining_for_Volumetric_CT_Transformers_CVPR_2026_paper.html)  
 **代码**: https://github.com/cclaess/SPECTRE  
 **领域**: 医学图像 / 3D视觉 / 自监督 / 多模态VLM  
-**关键词**: CT 基础模型, 3D Vision Transformer, 自监督, 视觉-语言对齐, 几何感知
+**关键词**: CT 基础模型, 3D Vision Transformer, 自监督, 视觉-语言对齐, 几何感知  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/](https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/)  
 
 ## 一句话总结
 SPECTRE 是一个**纯 Transformer 的体积 CT 基础模型**：用各向异性 3D tokenization + 局部/全局两级 ViT + 3D RoPE 解决体积 CT「token 立方爆炸、几何各向异性、临床监督弱噪」三大难题，再用「DINOv3 自监督 → SigLIP 视觉-语言对齐」两阶段预训练，**只用公开 CT 数据**就在生物标志物分类、分割、跨模态检索上超过既有 CT 基础模型。

@@ -14,6 +14,9 @@ tags:
   - "拒答校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Deep Search: A Holistic Evaluation with Hint-free Multi-Hop Questions and Factorised Metrics
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 信息检索 / Deep Search Agent 评测  
 **关键词**: 多跳问答, RAG 评测, Web Agent, 无提示问题, 因子化指标, 拒答校准  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/](https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/)  
 
 ## 一句话总结
 针对当前 deep search 评测"问题里泄露推理路径 + 只看一个 pass rate"两大顽疾，本文构建了**无提示（hint-free）多跳问答基准 WebDetective**（受控 Wikipedia 沙盒 + 全程可追溯）和一套把「搜索充分度 / 知识利用 / 拒答行为」拆开的因子化指标，评测 25 个前沿模型后揭示：今天的系统擅长**执行**给定推理路径，却普遍无法**自主发现**推理路径，且证据充足时合成能力差、证据缺失时几乎不会恰当拒答。

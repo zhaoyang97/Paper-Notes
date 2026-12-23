@@ -13,13 +13,17 @@ tags:
   - "DAPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-R1: Make Multi-modal LLMs Excel in Fine-Grained Visual Recognition by Chain-of-Thought Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07605](https://arxiv.org/abs/2602.07605)  
 **代码**: [https://github.com/PKU-ICST-MIPL/FineR1_ICLR2026](https://github.com/PKU-ICST-MIPL/FineR1_ICLR2026)  
 **领域**: LLM推理  
-**关键词**: 细粒度识别, CoT推理, 三元组策略优化, Few-shot FGVR, DAPO
+**关键词**: 细粒度识别, CoT推理, 三元组策略优化, Few-shot FGVR, DAPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/](https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/)  
 
 ## 一句话总结
 Fine-R1 通过 CoT 监督微调（"视觉分析→候选子类→对比→预测"结构化推理链）+ 三元组增强策略优化 TAPO（类内增强提升鲁棒性 + 类间增强提升判别力），仅用 4-shot 训练即在细粒度视觉识别上超越 CLIP 和通用/推理型 MLLM。

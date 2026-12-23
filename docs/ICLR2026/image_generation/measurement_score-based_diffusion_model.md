@@ -14,6 +14,9 @@ tags:
   - "后验采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measurement Score-based Diffusion Model (MSM)
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/wustl-cig/MSM](https://github.com/wustl-cig/MSM)  
 **领域**: 图像生成 / 扩散模型 / 逆问题  
 **关键词**: 扩散模型, 自监督, 测量域, 无干净数据训练, MRI 重建, 后验采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/)  
 
 ## 一句话总结
 不去硬学"干净图像的 score"，而是直接在**测量域**里学被子采样、带噪声的"局部测量 score"，再通过随机掩码聚合还原出完整测量——让扩散模型完全用退化观测就能训练，既能无条件生成又能解线性逆问题。

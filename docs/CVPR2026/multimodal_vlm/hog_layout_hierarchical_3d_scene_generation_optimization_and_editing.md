@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOG-Layout: Hierarchical 3D Scene Generation, Optimization and Editing via Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.10772](https://arxiv.org/abs/2604.10772)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 3D场景生成, 场景编辑, 视觉语言模型, 层次化优化, RAG
+**关键词**: 3D场景生成, 场景编辑, 视觉语言模型, 层次化优化, RAG  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/](https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/)  
 
 ## 一句话总结
 本文提出 HOG-Layout，一个基于 VLM 和 LLM 的层次化 3D 室内场景生成、优化和编辑框架，通过 RAG 增强语义一致性、力导向层次优化确保物理合理性，在 SceneEval 上以 4.5 倍更快的速度超越 LayoutVLM。

@@ -13,13 +13,17 @@ tags:
   - "自注意力选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISion On Request: Enhanced VLLM Efficiency with Sparse, Dynamically Selected, Vision-Language Interactions
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.23495](https://arxiv.org/abs/2603.23495)  
 **代码**: 无（基于 LLaVA-OV）  
 **领域**: 多模态VLM  
-**关键词**: 大视觉语言模型效率, 视觉token稀疏化, 动态计算分配, 交叉注意力, 自注意力选择
+**关键词**: 大视觉语言模型效率, 视觉token稀疏化, 动态计算分配, 交叉注意力, 自注意力选择  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/](https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/)  
 
 ## 一句话总结
 VISOR 提出了一种区别于视觉 token 压缩的新效率范式——通过稀疏化 LLM 内部视觉-语言交互层（少量交叉注意力 + 动态选择的自注意力层），在保留完整高分辨率视觉 token 的同时实现 8.6-18 倍 FLOPs 节省，尤其在需要细粒度理解的困难任务上大幅超越 token 压缩方法。

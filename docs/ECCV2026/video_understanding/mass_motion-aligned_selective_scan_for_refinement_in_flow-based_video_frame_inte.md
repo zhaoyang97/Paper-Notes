@@ -13,13 +13,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.27718](https://arxiv.org/abs/2606.27718)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频帧插值, 状态空间模型, 运动轨迹, 光流引导扫描, Mamba
+**关键词**: 视频帧插值, 状态空间模型, 运动轨迹, 光流引导扫描, Mamba  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/](https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/)  
 
 ## 一句话总结
 MASS 将视频帧插值中 SSM 的特征扫描从静态空间网格重新定义为沿光流轨迹的动态序列建模，通过可学习非线性路径积分和速度感知自适应扫描，在保持高效计算的同时显著提升大位移和复杂遮挡场景下的插值质量，在 SNU-FILM Extreme 子集上以 26.04 dB PSNR 超越此前最优方法 0.38 dB。

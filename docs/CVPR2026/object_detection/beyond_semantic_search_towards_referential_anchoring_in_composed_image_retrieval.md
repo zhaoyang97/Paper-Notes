@@ -13,13 +13,17 @@ tags:
   - "视觉锚定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Semantic Search: Towards Referential Anchoring in Composed Image Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.05393](https://arxiv.org/abs/2604.05393)  
 **代码**: [项目页](https://hahajun1101.github.io/OACIR/)  
 **领域**: 目标检测/图像检索  
-**关键词**: 组合图像检索, 实例级一致性, 注意力调制, 细粒度检索, 视觉锚定
+**关键词**: 组合图像检索, 实例级一致性, 注意力调制, 细粒度检索, 视觉锚定  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/](https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/)  
 
 ## 一句话总结
 提出Object-Anchored Composed Image Retrieval（OACIR）新任务和OACIRR大规模基准（160K+四元组），以及AdaFocal框架通过上下文感知注意力调制器自适应地增强对锚定实例区域的关注，在实例级检索保真度上大幅超越现有方法。

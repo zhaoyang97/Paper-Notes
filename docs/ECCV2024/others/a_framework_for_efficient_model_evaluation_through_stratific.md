@@ -12,6 +12,9 @@ tags:
   - "标注成本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Framework for Efficient Model Evaluation through Stratification, Sampling, and Estimation
 
 **会议**: ECCV 2024  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/amazon-science/ssepy](https://github.com/amazon-science/ssepy)  
 **领域**: 其他  
 **关键词**: 分层抽样, Horvitz-Thompson估计, 差分估计器, k-means聚类, 标注成本  
+**网页版**: [https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)  
 
 ## 一句话总结
 提出一个统计框架，通过分层（stratification）、采样设计（sampling）和估计器（estimation）三个组件的协同设计，在仅标注少量测试样本的情况下精确估计CV模型准确率，最高可实现10倍的效率增益（即用1/10的标注量达到同等精度）。

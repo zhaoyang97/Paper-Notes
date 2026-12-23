@@ -14,6 +14,9 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-dimensional Analysis of Synthetic Data Selection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 高维回归 / 合成数据增强  
 **关键词**: 合成数据选择, 高维回归, 协方差匹配, 随机矩阵理论, 数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/)  
 
 ## 一句话总结
 用高维岭回归（ridgeless regression）理论刻画"训练数据 + 合成数据"联合训练的测试误差，证明**只有协方差偏移会影响泛化、均值偏移惊人地不影响**，并由此导出一个极其简单的合成数据选择准则——协方差匹配（covariance matching），在真实图像/文本分类上打平甚至超过近年所有 CLIP-based 筛选方法。

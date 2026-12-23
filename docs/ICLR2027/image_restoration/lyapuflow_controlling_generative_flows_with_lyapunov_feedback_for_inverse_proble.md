@@ -13,13 +13,17 @@ tags:
   - "物理约束生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LyapuFlow: Controlling Generative Flows with Lyapunov Feedback for Inverse Problems
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.04326](https://arxiv.org/abs/2610.04326)  
 **OpenReview**: [https://openreview.net/forum?id=og3q6q0PxP](https://openreview.net/forum?id=og3q6q0PxP)  
 **领域**: 图像恢复  
-**关键词**: 流匹配, 逆问题, 李雅普诺夫反馈控制, 推理时约束生成, 物理约束生成
+**关键词**: 流匹配, 逆问题, 李雅普诺夫反馈控制, 推理时约束生成, 物理约束生成  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/](https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/)  
 
 ## 一句话总结
 本文提出基于李雅普诺夫反馈控制的测试时生成流控制器 LyapuFlow，通过在每个采样步对预测终端样本评估约束能量并施加受信任域约束的闭式最小范数反馈，在偏微分方程物理约束生成和潜空间图像逆问题上同时提升了样本保真度与约束满足度。

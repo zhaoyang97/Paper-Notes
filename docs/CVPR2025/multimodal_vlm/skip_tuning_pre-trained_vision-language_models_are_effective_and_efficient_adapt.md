@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.11509](https://arxiv.org/abs/2412.11509)  
 **代码**: [https://github.com/Koorye/SkipTuning](https://github.com/Koorye/SkipTuning)  
 **领域**: 多模态VLM  
-**关键词**: VLM微调、Skip连接、高效适配、prompt tuning替代、CLIP
+**关键词**: VLM微调、Skip连接、高效适配、prompt tuning替代、CLIP  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/](https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/)  
 
 ## 一句话总结
 揭示 prompt tuning 冻结 VLM 参数既不促进知识迁移也未显著提升效率（仅减 6% 内存/16% 时间），提出 Skip Tuning 通过层级跳过（LSkip）和类别跳过（CSkip）缩短全微调的梯度传播流，实现 15× 时间效率和 6.4× 内存效率提升的同时精度更优。

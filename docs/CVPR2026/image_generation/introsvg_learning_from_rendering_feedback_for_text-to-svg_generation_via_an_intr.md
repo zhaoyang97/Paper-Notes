@@ -13,13 +13,17 @@ tags:
   - "从错误中学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_IntroSVG_Learning_from_Rendering_Feedback_for_Text-to-SVG_Generation_via_an_CVPR_2026_paper.html)  
 **代码**: https://gitcat-404.github.io/IntroSVGProject/ （项目页）  
 **领域**: 图像生成 / 矢量图生成 / 多模态VLM  
-**关键词**: Text-to-SVG、视觉反馈、生成-评审-精修闭环、DPO、从错误中学习
+**关键词**: Text-to-SVG、视觉反馈、生成-评审-精修闭环、DPO、从错误中学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/](https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/)  
 
 ## 一句话总结
 IntroSVG 把一个统一 VLM 同时当作"生成器"和"评论家"，让它在推理时渲染自己写的 SVG 代码、用视觉反馈自评打分再修正，并配合"从错误样本中构造训练数据 + DPO 对齐"的训练流程，在多项 Text-to-SVG 指标上达到 SOTA（RSR 99.26%、FID 26.18、Aesthetic 4.89）。

@@ -14,6 +14,9 @@ tags:
   - "蛋白质设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Bayesian Optimization: Generative Models as Acquisition Functions
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化 / 贝叶斯优化 / 生成模型  
 **关键词**: Bayesian Optimization, 生成模型, DPO, 黑盒优化, 批量优化, 蛋白质设计  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/](https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/)  
 
 ## 一句话总结
 GenBO 把生成模型直接训练成「采样密度正比于采集函数」的提议分布，借鉴 DPO 的思路用噪声效用值一步训练，无需先拟合回归/分类代理模型，从而在高维、组合、大批量黑盒优化（如蛋白质设计）中既简单又可扩展。

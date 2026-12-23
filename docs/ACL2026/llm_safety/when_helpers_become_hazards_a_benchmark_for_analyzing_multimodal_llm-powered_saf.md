@@ -13,13 +13,17 @@ tags:
   - "MLLM对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Helpers Become Hazards: A Benchmark for Analyzing Multimodal LLM-Powered Safety in Daily Life
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.04043](https://arxiv.org/abs/2601.04043)  
 **代码**: [GitHub](https://github.com/xinyuelou/SaLAD)  
 **领域**: 多模态VLM  
-**关键词**: 多模态安全, 基准测试, 日常生活安全, 安全警告评估, MLLM对齐
+**关键词**: 多模态安全, 基准测试, 日常生活安全, 安全警告评估, MLLM对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/](https://papernotes.org/ACL2026/llm_safety/when_helpers_become_hazards_a_benchmark_for_analyzing_multimodal_llm-powered_saf/)  
 
 ## 一句话总结
 提出 SaLAD 基准，包含 2013 个真实图文样本覆盖 10 类日常场景，评估多模态大模型在日常辅助中识别隐性安全风险并提供安全警告的能力，揭示即使最强模型在不安全查询上准确率也仅 57.2%。

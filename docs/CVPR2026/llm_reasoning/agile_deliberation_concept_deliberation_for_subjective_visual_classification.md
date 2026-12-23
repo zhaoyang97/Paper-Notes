@@ -13,6 +13,9 @@ tags:
   - "边界样本检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agile Deliberation: Concept Deliberation for Subjective Visual Classification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/google-research/google-research/tree/master/agile_deliberation  
 **领域**: LLM推理 / 人在回路 / 多模态VLM  
 **关键词**: 主观视觉分类, 概念审议, 人在回路, 提示优化, 边界样本检索  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/](https://papernotes.org/CVPR2026/llm_reasoning/agile_deliberation_concept_deliberation_for_subjective_visual_classification/)  
 
 ## 一句话总结
 针对"健康食物""标题党"这类边界模糊的主观概念，提出 Agile Deliberation 人在回路框架：先把概念分解成正/负子概念层级，再迭代地检索"语义边界样本"让用户标注与反思、并自动把反馈编译成 VLM 提示，使图像分类器逐轮对齐用户不断演化的意图，18 场真人实验中 F1 比自动分解基线高 7.5%、比手动审议高 3%+。

@@ -13,13 +13,17 @@ tags:
   - "补偿感知误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Residual Errors in Compensation-based LLM Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LWYZ1nNkJl](https://openreview.net/forum?id=LWYZ1nNkJl)  
 **代码**: https://github.com/list0830/ResComp  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 权重补偿, GPTQ, 残差误差, 补偿感知误差
+**关键词**: 后训练量化, 权重补偿, GPTQ, 残差误差, 补偿感知误差  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/](https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/)  
 
 ## 一句话总结
 这篇论文重新审视了 GPTQ / GPTAQ 这类「逐列量化 + 补偿剩余权重」方法的列级校准目标，指出它们错误地把「已补偿权重的输出」当成对齐基准，并由此推导出一个被遗漏的残差项——补偿感知误差（Compensation-aware Error），用 GPTAQ 的神经元分解把它高效地塞进权重更新公式，几乎零改动地嵌入 GPTQ / GPTAQ 后在 2~3 bit 量化上一致提升困惑度与下游精度。

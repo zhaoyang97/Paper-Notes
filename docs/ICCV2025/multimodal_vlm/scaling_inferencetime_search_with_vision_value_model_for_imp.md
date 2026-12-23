@@ -13,13 +13,17 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Inference-Time Search with Vision Value Model for Improved Visual Comprehension
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.03704](https://arxiv.org/abs/2412.03704)  
 **代码**: 无  
 **领域**: 多模态VLM / 推理时搜索  
-**关键词**: inference-time scaling, value model, hallucination reduction, self-training, vision-language model
+**关键词**: inference-time scaling, value model, hallucination reduction, self-training, vision-language model  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/)  
 
 ## 一句话总结
 提出Vision Value Model（VisVM），用TD learning训练一个能预测VLM生成句子长期价值的价值网络，指导推理时逐句搜索生成更少幻觉、更丰富细节的图像描述，并进一步将VisVM生成的高质量caption用于自训练，在9个benchmark上平均提升LLaVA-Next 10.8%。

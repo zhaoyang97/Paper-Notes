@@ -13,6 +13,9 @@ tags:
   - "异质推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/WanyuGroup/AAAI2026_S-DAG](https://github.com/WanyuGroup/AAAI2026_S-DAG)  
 **领域**: 图学习  
 **关键词**: 学科级分析, 有向无环图, GNN推理, 专家模型组合, 异质推理  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/](https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/)  
 
 ## 一句话总结
 提出 S-DAG，通过 GNN 从问题中识别相关学科及其依赖关系构建有向无环图，将学科节点匹配到最擅长的专家 LLM（14 个 7-13B 领域模型），按 DAG 拓扑顺序协作推理（支撑学科→主导学科），用小模型池超越 GPT-4o-mini（59.73 vs 58.52）且接近 72B 模型。

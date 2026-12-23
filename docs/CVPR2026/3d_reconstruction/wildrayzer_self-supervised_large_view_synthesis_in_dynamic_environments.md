@@ -13,13 +13,17 @@ tags:
   - "残差分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildRayZer: Self-supervised Large View Synthesis in Dynamic Environments
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_WildRayZer_Self-supervised_Large_View_Synthesis_in_Dynamic_Environments_CVPR_2026_paper.html)  
 **代码**: 项目页 https://wild-rayzer.cs.virginia.edu/（数据集与代码承诺开源）  
 **领域**: 重建与渲染  
-**关键词**: 自监督新视图合成, 动态场景, 运动掩码, 前馈渲染, 残差分析
+**关键词**: 自监督新视图合成, 动态场景, 运动掩码, 前馈渲染, 残差分析  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/](https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/)  
 
 ## 一句话总结
 WildRayZer 把自监督、无位姿的大视图合成模型 RayZer 扩展到「相机和物体都在动」的真实场景：靠一个只解释刚性结构的静态渲染器，用它渲不出来的残差自动发现动态物体，蒸馏出一个运动掩码估计器，在场景编码前剔除动态 token、在渲染损失里屏蔽动态像素，从而一次前馈就能合成「去掉瞬态物体」的干净新视图，全程不需要任何位姿或掩码标注。

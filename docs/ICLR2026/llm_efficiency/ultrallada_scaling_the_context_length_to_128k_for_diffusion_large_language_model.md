@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraLLaDA: Scaling the Context Length to 128K for Diffusion Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=68DGlhlvD9](https://openreview.net/forum?id=68DGlhlvD9)  
 **代码**: 无  
 **领域**: LLM效率 / 扩散语言模型 / 长上下文  
-**关键词**: 扩散语言模型, 长上下文扩展, RoPE, NTK, 后训练
+**关键词**: 扩散语言模型, 长上下文扩展, RoPE, NTK, 后训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/](https://papernotes.org/ICLR2026/llm_efficiency/ultrallada_scaling_the_context_length_to_128k_for_diffusion_large_language_model/)  
 
 ## 一句话总结
 本文针对扩散语言模型（diffusion LLM）的长上下文扩展问题，提出一个考虑扩散双向注意力特性的 Diffusion-aware NTK 位置编码缩放方法，再配合抑制跨文档干扰的掩码后训练，把 LLaDA-8B 的上下文窗口从 4K 轻量扩展到 128K（仅 600 步训练），在 NIAH/PPL/LongBench/RULER 上大幅超过免训练基线 LongLLaDA。

@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.35429](https://arxiv.org/abs/2609.35429)  
 **OpenReview**: [https://openreview.net/forum?id=amp4csaVmS](https://openreview.net/forum?id=amp4csaVmS)  
 **领域**: 学习理论  
-**关键词**: 条件均值算子, 多任务学习, 迁移学习, 动力系统, 不确定性量化
+**关键词**: 条件均值算子, 多任务学习, 迁移学习, 动力系统, 不确定性量化  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/](https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/)  
 
 ## 一句话总结
 本文提出多任务条件均值算子学习框架 MTL-CMO 与闭式迁移估计器 T-CMO，在多个相关条件分布间联合学习共享的输入/输出神经函数空间并保留任务专属低秩算子，在不确定性量化、Langevin 势能动力系统谱恢复和湍流等离子体参数识别上显著优于单任务与领域专用基线。

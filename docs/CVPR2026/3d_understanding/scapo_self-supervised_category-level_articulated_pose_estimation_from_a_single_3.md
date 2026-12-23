@@ -13,6 +13,9 @@ tags:
   - "蒙皮形变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAPO: Self-Supervised Category-Level Articulated Pose Estimation from a Single 3D Observation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://lulusindazc.github.io/SCAPOproject/  
 **领域**: 3D表示与场景理解  
 **关键词**: 关节物体, 类别级位姿估计, 自监督, SE(3)等变, 蒙皮形变  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/](https://papernotes.org/CVPR2026/3d_understanding/scapo_self-supervised_category-level_articulated_pose_estimation_from_a_single_3/)  
 
 ## 一句话总结
 SCAPO 用一个 SE(3) 等变自编码器把任意位姿的关节物体（笔记本、抽屉、安全箱等）对齐到共享规范空间，再用"关节感知蒙皮形变"同时回归部件分割、关节轴/枢轴/关节状态，全程靠循环重建与跨空间对齐自监督训练，无需任何标注、CAD 模板或多帧输入，在合成与真实数据上超过所有自监督基线。

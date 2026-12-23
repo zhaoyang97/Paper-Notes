@@ -13,6 +13,9 @@ tags:
   - "温度缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Confidence Calibration for Misclassification Detection in VLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: Code Link（论文补充材料匿名链接）  
 **领域**: 多模态VLM / 置信度校准 / 误分类检测  
 **关键词**: VLM置信度校准、误分类检测、CLIP、后验校准、温度缩放  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/)  
 
 ## 一句话总结
 本文指出标准置信度校准即便达到完美校准也会限制 VLM 的误分类检测能力，并用 MisD 导向的可靠性曲线、可微 surrogate loss 和轻量后验 meta network 学习样本级温度系数，从而更好地区分正确预测与错误预测。

@@ -13,12 +13,16 @@ tags:
   - "CLIP+SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Open-Vocabulary Camouflaged Object Segmentation via Fine-Grained Object Binding and Adaptive Hybrid Prompt
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_Training-Free_Open-Vocabulary_Camouflaged_Object_Segmentation_via_Fine-Grained_Object_Binding_and_CVPR_2026_paper.html)  
 **领域**: 语义分割 / 开放词表 / 伪装目标分割  
-**关键词**: 伪装目标分割, 开放词表, 训练自由, 对象绑定, CLIP+SAM
+**关键词**: 伪装目标分割, 开放词表, 训练自由, 对象绑定, CLIP+SAM  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/](https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/)  
 
 ## 一句话总结
 本文提出一个**完全免训练**的开放词表伪装目标分割（OVCOS）框架：用 MLLM 为每张图生成细粒度的「对象描述 + 背景描述」补全稀疏文本语义，再用语义探针（Semantic Probe）解耦对象/背景特征、按 Spearman 排序一致性建模 patch 之间的类别相似度实现精确「对象绑定」，配合熵引导的文本嵌入调整（EGTEA）和自适应混合提示（AHPG）驱动 SAM，在 OVCamo 上大幅超过此前最强的免训练方法 ResCLIP（六指标平均 +16.8%）。

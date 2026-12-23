@@ -13,13 +13,17 @@ tags:
   - "可微渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ponymation: Learning Articulated 3D Animal Motions from Unlabeled Online Videos
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.13604](https://arxiv.org/abs/2312.13604)  
 **代码**: [https://keqiangsun.github.io/projects/ponymation](https://keqiangsun.github.io/projects/ponymation)  
 **领域**: 图像生成  
-**关键词**: 3D动物运动, 无标注学习, 视频自编码, 运动VAE, 可微渲染
+**关键词**: 3D动物运动, 无标注学习, 视频自编码, 运动VAE, 可微渲染  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)  
 
 ## 一句话总结
 本文提出一种从无标注互联网视频中学习关节式3D动物运动生成模型的方法，通过视频Photo-Geometric自编码框架将视频分解为静态形状、外观和运动隐编码，无需任何姿态标注或参数化形状模型即可在推理时从单张图像生成多样的4D动画。

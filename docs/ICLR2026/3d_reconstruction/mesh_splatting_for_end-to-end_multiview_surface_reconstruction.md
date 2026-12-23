@@ -14,6 +14,9 @@ tags:
   - "拓扑控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh Splatting for End-to-end Multiview Surface Reconstruction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 表面重建, 网格优化, 可微渲染, 体渲染, Mesh Splatting, 拓扑控制  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/](https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/)  
 
 ## 一句话总结
 把一张网格沿法线"软化"成多层半透明壳、并让这些层对底层网格可微，从而用体渲染端到端优化网格表面，20 分钟内重建出顶点最少、质量最高的网格。

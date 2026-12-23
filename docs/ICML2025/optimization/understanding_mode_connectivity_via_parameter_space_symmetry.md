@@ -13,13 +13,17 @@ tags:
   - "连通分量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Mode Connectivity via Parameter Space Symmetry
 
 **会议**: ICML2025  
 **arXiv**: [2505.23681](https://arxiv.org/abs/2505.23681)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: mode connectivity, 参数空间对称性, 损失景观, 线性网络, 连通分量
+**关键词**: mode connectivity, 参数空间对称性, 损失景观, 线性网络, 连通分量  
+**网页版**: [https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/](https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/)  
 
 ## 一句话总结
 通过参数空间的连续对称性（如 $GL_h(\mathbb{R})$）分析神经网络损失函数最小值集合的拓扑连通性，推导出线性网络最小值的连通分量数为 $2^{l-1}$，并证明 skip connection 可减少该数目，同时给出对称性诱导的显式低损失连接曲线及线性模式连通性近似成立的充分条件。

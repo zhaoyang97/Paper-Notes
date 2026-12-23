@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protecting NeRFs' Copyright via Plug-And-Play Watermarking Base Model
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.07735](https://arxiv.org/abs/2407.07735)  
 **代码**: [https://qsong2001.github.io/NeRFProtector](https://qsong2001.github.io/NeRFProtector)  
 **领域**: 安全  
-**关键词**: NeRF版权保护, 数字水印, 即插即用, 渐进式全局渲染, 知识蒸馏
+**关键词**: NeRF版权保护, 数字水印, 即插即用, 渐进式全局渲染, 知识蒸馏  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/](https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)  
 
 ## 一句话总结
 

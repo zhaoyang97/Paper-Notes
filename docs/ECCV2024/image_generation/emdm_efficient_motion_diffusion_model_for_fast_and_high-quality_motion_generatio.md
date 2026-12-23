@@ -13,13 +13,17 @@ tags:
   - "文本驱动运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMDM: Efficient Motion Diffusion Model for Fast and High-Quality Motion Generation
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.02256](https://arxiv.org/abs/2312.02256)  
 **代码**: [GitHub](https://github.com/Frank-ZY-Dou/EMDM)  
 **领域**: 图像生成  
-**关键词**: 人体动作生成, 扩散模型, GAN, 高效采样, 文本驱动运动
+**关键词**: 人体动作生成, 扩散模型, GAN, 高效采样, 文本驱动运动  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/](https://papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)  
 
 ## 一句话总结
 

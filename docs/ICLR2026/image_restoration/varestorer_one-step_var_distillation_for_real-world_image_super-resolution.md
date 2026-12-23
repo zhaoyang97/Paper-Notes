@@ -13,13 +13,17 @@ tags:
   - "跨尺度条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VARestorer: One-Step VAR Distillation for Real-World Image Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T2Oihh7zN8](https://openreview.net/forum?id=T2Oihh7zN8)  
 **代码**: https://github.com/EternalEvan/VARestorer  
 **领域**: 图像恢复 / 真实世界超分 / 视觉自回归模型 / 模型蒸馏  
-**关键词**: Real-ISR, VAR, 分布匹配蒸馏, 一步推理, 跨尺度条件
+**关键词**: Real-ISR, VAR, 分布匹配蒸馏, 一步推理, 跨尺度条件  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/)  
 
 ## 一句话总结
 把一个预训练的文生图视觉自回归模型（VAR）通过 token 级分布匹配蒸馏成一步式真实世界超分模型，再配上跨尺度金字塔条件让低质输入信息被充分利用，只微调 1.2% 参数就在 DIV2K-Val 上拿到 72.32 MUSIQ / 0.7669 CLIPIQA，同时把推理加速约 10 倍。

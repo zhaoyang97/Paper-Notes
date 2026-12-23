@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24214](https://arxiv.org/abs/2510.24214)  
 **代码**: [https://github.com/kinredon/SCOPE](https://github.com/kinredon/SCOPE)  
 **领域**: 多模态VLM  
-**关键词**: 视觉Token剪枝, 多模态大模型推理加速, 语义覆盖率, 子模函数, 训练无关
+**关键词**: 视觉Token剪枝, 多模态大模型推理加速, 语义覆盖率, 子模函数, 训练无关  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/](https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/)  
 
 ## 一句话总结
 提出 SCOPE，一种联合建模显著性和覆盖率的视觉 Token 剪枝策略，通过迭代选择 SCOPE 得分最高的 Token 来保持语义完整性，在 9 倍 Token 缩减下保留 LLaVA-1.5 96% 的性能。

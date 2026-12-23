@@ -13,13 +13,17 @@ tags:
   - "离群值保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Block-Wise LLM Quantization by 4-bit Block-Wise Optimal Float (BOF4): Analysis and Variations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpZ8YYdBmT](https://openreview.net/forum?id=VpZ8YYdBmT)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 块级量化, 4-bit 量化, QLoRA, 最优码本, 离群值保留
+**关键词**: 块级量化, 4-bit 量化, QLoRA, 最优码本, 离群值保留  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/](https://papernotes.org/ICLR2026/model_compression/improving_block-wise_llm_quantization_by_4-bit_block-wise_optimal_float_bof4_ana/)  
 
 ## 一句话总结
 本文重新审视 QLoRA 中常用的块级 absmax 量化（NF4 / AF4），用一个 Lloyd 式 EM 算法直接求解**端到端权重误差最优**的 4-bit 码本（BOF4），再配上「带符号归一化」（BOF4-S）和「离群值保留量化」（OPQ）两个简单改动，在三大 LLM 家族上把量化误差和困惑度都压到了 4-bit 块级量化方法里的最好水平。

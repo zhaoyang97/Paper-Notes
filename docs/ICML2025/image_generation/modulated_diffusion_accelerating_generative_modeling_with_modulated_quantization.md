@@ -13,13 +13,17 @@ tags:
   - "训练后量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modulated Diffusion: Accelerating Generative Modeling with Modulated Quantization
 
 **会议**: ICML 2025  
 **arXiv**: [2506.22463](https://arxiv.org/abs/2506.22463)  
 **代码**: [https://github.com/WeizhiGao/MoDiff](https://github.com/WeizhiGao/MoDiff)  
 **领域**: Image Generation  
-**关键词**: 扩散模型加速, 量化, 缓存, 误差补偿, 训练后量化
+**关键词**: 扩散模型加速, 量化, 缓存, 误差补偿, 训练后量化  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/](https://papernotes.org/ICML2025/image_generation/modulated_diffusion_accelerating_generative_modeling_with_modulated_quantization/)  
 
 ## 一句话总结
 MoDiff 提出了调制量化(Modulated Quantization)与误差补偿相结合的框架来加速扩散模型，将激活量化从 8-bit 降至 3-bit 且无性能损失，同时继承缓存和量化方法的双重优势。

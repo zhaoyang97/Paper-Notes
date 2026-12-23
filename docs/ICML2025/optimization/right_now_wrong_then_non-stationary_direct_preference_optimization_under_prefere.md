@@ -13,13 +13,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Right Now, Wrong Then: Non-Stationary Direct Preference Optimization under Preference Drift
 
 **会议**: ICML 2025  
 **arXiv**: [2407.18676](https://arxiv.org/abs/2407.18676)  
 **代码**: 有（论文中提及提供代码，具体链接见论文脚注）  
 **领域**: LLM对齐/RLHF  
-**关键词**: 偏好漂移, 非平稳优化, DPO, Bradley-Terry模型, 偏好对齐
+**关键词**: 偏好漂移, 非平稳优化, DPO, Bradley-Terry模型, 偏好对齐  
+**网页版**: [https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/](https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/)  
 
 ## 一句话总结
 

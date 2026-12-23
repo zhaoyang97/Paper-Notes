@@ -13,6 +13,9 @@ tags:
   - "师生蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factorized Context Aggregation for Robust Cancer Risk Estimation via Soft Re-Ranked Retrieval and Hierarchical Anchors
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/pazadimo/fca-robust-risk-estimation  
 **领域**: 医学图像  
 **关键词**: 癌症风险预测, 缺失模态, 软重排检索, 因子化上下文聚合, 师生蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/](https://papernotes.org/CVPR2026/medical_imaging/factorized_context_aggregation_for_robust_cancer_risk_estimation_via_soft_re-ran/)  
 
 ## 一句话总结
 这篇论文针对"训练时有基因/病理报告等多模态、但推理时只有病理切片(WSI)"的真实临床场景，提出以 WSI 为锚、从记忆库检索相似病人的多模态特征并做软重排，再用因子化交叉注意力把缺失模态的代理表征拆成"模态独有 + 与 WSI 共享 + 与其他模态共享"三路重建，最后用全模态教师做层级 anchor 蒸馏；在 8 种癌症 24 个缺失场景上把生存预测 C-index 推到 0.617，比纯组织学基线相对提升约 8.5%，离全模态上界仅差约 1.4%。

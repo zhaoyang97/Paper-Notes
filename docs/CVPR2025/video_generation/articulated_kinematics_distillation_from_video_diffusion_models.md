@@ -13,13 +13,17 @@ tags:
   - "物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulated Kinematics Distillation from Video Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.01204](https://arxiv.org/abs/2504.01204)  
 **代码**: [项目页](https://research.nvidia.com/labs/dir/akd/)  
 **领域**: 视频生成 / 3D动画  
-**关键词**: 关节动画, 运动蒸馏, 视频扩散模型, SDS优化, 物理仿真
+**关键词**: 关节动画, 运动蒸馏, 视频扩散模型, SDS优化, 物理仿真  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/)  
 
 ## 一句话总结
 本文提出AKD框架，通过骨骼关节参数化将3D资产的运动自由度从全空间降维到少量关节角度，再利用视频扩散模型（CogVideoX）的SDS梯度蒸馏出文本对齐的关节运动序列，并可通过物理仿真进一步确保物理合理性。

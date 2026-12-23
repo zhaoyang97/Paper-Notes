@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Model Merging Made Slim
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18904](https://arxiv.org/abs/2605.18904)  
 **代码**: [https://github.com/WanyuGroup/NeurIPS2026-DiDi-Merging](https://github.com/WanyuGroup/NeurIPS2026-DiDi-Merging)  
 **领域**: 模型压缩  
-**关键词**: 动态模型合并, 差异化秩选择, 低秩分解, 无数据重构, 参数高效
+**关键词**: 动态模型合并, 差异化秩选择, 低秩分解, 无数据重构, 参数高效  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/](https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/)  
 
 ## 一句话总结
 针对动态模型合并中参数在共享与专家组件间严重失衡的问题，提出 DiDi-Merging 框架，通过可微分秩选择联合分配共享与专家模块的低秩容量，并利用无数据参数空间优化重构任务向量，在多模态与多任务下以极低存储开销逼近独立微调精度。

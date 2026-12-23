@@ -13,13 +13,17 @@ tags:
   - "Cubemap监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT360: High-Fidelity Panoramic Image Generation via Hybrid Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_DiT360_High-Fidelity_Panoramic_Image_Generation_via_Hybrid_Training_CVPR_2026_paper.html)  
 **代码**: https://github.com/Insta360-Research-Team/DiT360  
 **领域**: 扩散模型 / 全景图像生成  
-**关键词**: 全景图生成, DiT/Flux, 混合训练, 等距柱状投影(ERP), Cubemap监督
+**关键词**: 全景图生成, DiT/Flux, 混合训练, 等距柱状投影(ERP), Cubemap监督  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/](https://papernotes.org/CVPR2026/image_generation/dit360_high-fidelity_panoramic_image_generation_via_hybrid_training/)  
 
 ## 一句话总结
 DiT360 不在模型结构上做文章，而是用「透视图 + 全景图混合训练」补足真实全景数据稀缺的短板：在 VAE 前的图像层用透视图引导和全景图精修注入跨域知识，在 VAE 后的 token 层用循环填充 + yaw loss + cube loss 强化几何一致性，最终在 Matterport3D 上 11 项指标多数第一（FID 42.88）。

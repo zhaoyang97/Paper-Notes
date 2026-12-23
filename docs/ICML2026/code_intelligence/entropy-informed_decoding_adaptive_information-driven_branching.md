@@ -13,13 +13,17 @@ tags:
   - "regret bound"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-informed Decoding: Adaptive Information-Driven Branching
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09745](https://arxiv.org/abs/2605.09745)  
 **代码**: 无  
 **领域**: LLM 解码 / 自适应推理 / 信息论  
-**关键词**: 熵自适应, 分支因子, beam search, 推理时算力分配, regret bound
+**关键词**: 熵自适应, 分支因子, beam search, 推理时算力分配, regret bound  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/](https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/)  
 
 ## 一句话总结
 EDEN（Entropy-informed DEcodiNg）把每一步的束宽 $B_t$ 设成与归一化熵 $\bar H_t$ 单调正比——高熵 fork 多分支、低熵步骤近贪心——用更少的总扩展近似更宽的 beam search；理论上证明熵单调的分支因子在期望累计 regret 上严格优于任何固定束宽，且能给出 $\mathbb{E}[R_T] \leq G P_\max \sum_t \exp(-c m_t \Delta_\min^2)$ 的显式 regret 率。

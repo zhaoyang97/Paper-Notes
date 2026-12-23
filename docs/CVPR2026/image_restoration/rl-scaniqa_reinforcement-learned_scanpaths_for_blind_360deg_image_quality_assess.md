@@ -13,13 +13,17 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-ScanIQA: Reinforcement-Learned Scanpaths for Blind 360deg Image Quality Assessment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RL-ScanIQA_Reinforcement-Learned_Scanpaths_for_Blind_360deg_Image_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像质量评估 / 低层视觉  
-**关键词**: 360°图像质量评估, 盲质量评估, 强化学习, scanpath, PPO
+**关键词**: 360°图像质量评估, 盲质量评估, 强化学习, scanpath, PPO  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/](https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/)  
 
 ## 一句话总结
 RL-ScanIQA 把 360° 全景图的盲质量评估（BIQA）重构成一个"主动感知"问题：用 PPO 训练一个 scanpath 策略去自主选择该看哪些视口，再用一个质量评估器给分，两者端到端联合优化、靠质量预测反馈直接驱动策略（不再需要人类眼动标注），配合多层奖励和失真空间增强，在三个 360° IQA 基准上取得 SOTA。

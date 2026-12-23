@@ -13,13 +13,17 @@ tags:
   - "隐私安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Efficient Inference Attacks: Shadow Model Sharing via Mixture-of-Experts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13451](https://arxiv.org/abs/2510.13451)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 推理攻击, 影子模型, 混合专家, 成员推理攻击, 隐私安全
+**关键词**: 推理攻击, 影子模型, 混合专家, 成员推理攻击, 隐私安全  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/](https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/)  
 
 ## 一句话总结
 提出基于 Mixture-of-Experts 的影子模型共享方案，通过在多种推理攻击任务间共享影子模型的特征提取层、仅训练任务特定的轻量专家模块来降低影子模型的整体训练成本，同时保持或提升攻击性能。

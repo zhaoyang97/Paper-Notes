@@ -13,6 +13,9 @@ tags:
   - "几何校验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Refiner: A Unified Framework for CAD Generation and Iterative Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: CAD 生成与编辑 / 多模态  
 **关键词**: CAD 序列生成, 拓扑结构图, 迭代编辑, 课程式掩码, 几何校验  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/](https://papernotes.org/CVPR2026/multimodal_vlm/cad-refiner_a_unified_framework_for_cad_generation_and_iterative_editing/)  
 
 ## 一句话总结
 CAD-Refiner 用一个 VLM 智能体把文本/图像/编辑指令解析成 CAD 模型的「拓扑结构图」作为统一条件，再配合「序列注入策略」把生成/补全/编辑三类任务对齐进同一个解码器，并用基于 OCCT 几何校验的自适应损失加权来修正几何错误，从而在单一模型里完成「先生成、后多轮迭代编辑」的完整 CAD 建模工作流。

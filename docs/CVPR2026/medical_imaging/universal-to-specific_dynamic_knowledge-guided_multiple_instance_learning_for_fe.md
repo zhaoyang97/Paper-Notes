@@ -13,13 +13,17 @@ tags:
   - "动态知识注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/universal-to-specific_dynamic_knowledge-guided_multiple_instance_learning_for_fe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/universal-to-specific_dynamic_knowledge-guided_multiple_instance_learning_for_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Universal-to-Specific_Dynamic_Knowledge-Guided_Multiple_Instance_Learning_for_Few-Shot_Whole_Slide_CVPR_2026_paper.html)  
 **代码**: https://github.com/junjianli106/DyKo  
 **领域**: 医学图像  
-**关键词**: 全切片图像分类, 多示例学习, 少样本学习, 病理视觉-语言模型, 动态知识注入
+**关键词**: 全切片图像分类, 多示例学习, 少样本学习, 病理视觉-语言模型, 动态知识注入  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/universal-to-specific_dynamic_knowledge-guided_multiple_instance_learning_for_fe/](https://papernotes.org/CVPR2026/medical_imaging/universal-to-specific_dynamic_knowledge-guided_multiple_instance_learning_for_fe/)  
 
 ## 一句话总结
 DyKo 把病理 VLM 的"静态通用文本描述"换成"针对每张切片动态实例化的知识"——先聚类出切片专属的视觉原型、再用原型去概念库检索并合成每个 patch 的知识特征，并用结构一致性损失把合成知识锚定回视觉证据，在四个真实癌症数据集的 4/8/16-shot 设置下全面超越现有 MIL 与 prompt 方法。

@@ -13,13 +13,17 @@ tags:
   - "数据自动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoSound: Benchmarking Sound Understanding in Egocentric Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.14122](https://arxiv.org/abs/2602.14122)  
 **代码**: https://groolegend.github.io/EgoSound/ (项目主页)  
 **领域**: 多模态VLM / 音视频理解 / Benchmark  
-**关键词**: 第一人称视角, 声音理解, 音视频问答, MLLM 评测, 数据自动生成
+**关键词**: 第一人称视角, 声音理解, 音视频问答, MLLM 评测, 数据自动生成  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/](https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/)  
 
 ## 一句话总结
 EgoSound 是第一个系统评测多模态大模型（MLLM）"第一人称声音理解"能力的基准：它合并 Ego4D 与 EgoBlind 两个数据源、定义涵盖固有声音感知与跨模态推理的 7 任务体系，用一条"交互标注→音频中心字幕→视觉校验 OpenQA"的三段式自动流水线产出 900 段视频上的 7315 条开放式问答，实测 9 个 SOTA omni 模型最高只有 56.7% 准确率（人类 83.9%），暴露了模型在细粒度空间/因果声音推理上的短板。

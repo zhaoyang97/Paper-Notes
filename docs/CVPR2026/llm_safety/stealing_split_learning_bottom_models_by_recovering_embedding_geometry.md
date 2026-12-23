@@ -13,13 +13,17 @@ tags:
   - "嵌入几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealing Split Learning Bottom Models by Recovering Embedding Geometry
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stealing_Split_Learning_Bottom_Models_by_Recovering_Embedding_Geometry_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 垂直联邦学习, 分割学习, 模型窃取, 对比学习, 嵌入几何
+**关键词**: 垂直联邦学习, 分割学习, 模型窃取, 对比学习, 嵌入几何  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/](https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/)  
 
 ## 一句话总结
 在垂直联邦学习（VFL）的分割学习场景里，作者提出 VENOM——一种"几何感知"的模型窃取攻击：它不再逐点拟合服务器看到的嵌入坐标，而是先用对比学习在这些嵌入上重建一个稳定的邻域几何空间，再让代理模型同时对齐坐标、对齐特征形状、并尊重"近邻该近、远邻该远"的局部结构，从而绕过当前主流的加噪/解耦防御，在 6 个数据集上把窃取准确率（尤其在强防御 Model Rake 下）拉回到可用水平。

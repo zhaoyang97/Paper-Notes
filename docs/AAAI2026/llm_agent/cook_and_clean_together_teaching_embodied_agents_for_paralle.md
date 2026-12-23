@@ -13,6 +13,9 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cook and Clean Together: Teaching Embodied Agents for Parallel Task Execution
 
 **会议**: AAAI 2026 (Oral)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/H-EmbodVis/GRANT](https://github.com/H-EmbodVis/GRANT)  
 **领域**: 具身AI / 3D场景理解 / 任务规划  
 **关键词**: 运筹学, 任务调度, 3D Grounding, 具身智能体, MLLM  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/](https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/)  
 
 ## 一句话总结
 提出ORS3D任务——将运筹学(OR)知识引入具身AI的任务调度，要求智能体利用可并行子任务的等待时间执行其他任务以最小化总完成时间，同时在3D场景中定位目标物体；构建60K级数据集ORS3D-60K，并提出GRANT模型通过调度token机制连接外部动态规划求解器，在时间效率上比baseline提升30.53%。

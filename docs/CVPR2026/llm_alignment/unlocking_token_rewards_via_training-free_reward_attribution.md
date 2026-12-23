@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Token Rewards via Training-Free Reward Attribution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlocking_Token_Rewards_via_Training-Free_Reward_Attribution_CVPR_2026_paper.html)  
 **代码**: https://github.com/JIA-Lab-research/P2T  
 **领域**: 对齐RLHF / LLM推理 / 多模态VLM  
-**关键词**: token级奖励, 奖励归因, 免训练, 信用分配, GRPO
+**关键词**: token级奖励, 奖励归因, 免训练, 信用分配, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/](https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/)  
 
 ## 一句话总结
 P2T 用一阶 Taylor 近似，把已有过程奖励模型（PRM）打出的「整段」奖励**免训练地**拆解到每个 token 上——只需一次前向+反向就能算出全序列的 token 级奖励，接到 GRPO 后让数学/多模态推理 RL 训练收敛快约 4×、且在 AIME24 上比 outcome reward 提升 +11.5%。

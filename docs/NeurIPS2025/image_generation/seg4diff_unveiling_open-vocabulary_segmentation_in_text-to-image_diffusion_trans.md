@@ -13,13 +13,17 @@ tags:
   - "语义对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seg4Diff: Unveiling Open-Vocabulary Segmentation in Text-to-Image Diffusion Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18096](https://arxiv.org/abs/2509.18096)  
 **代码**: [GitHub](https://cvlab-kaist.github.io/Seg4Diff)  
 **领域**: 图像分割  
-**关键词**: 扩散模型, 开放词汇分割, MM-DiT, 注意力分析, 语义对齐
+**关键词**: 扩散模型, 开放词汇分割, MM-DiT, 注意力分析, 语义对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/](https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/)  
 
 ## 一句话总结
 

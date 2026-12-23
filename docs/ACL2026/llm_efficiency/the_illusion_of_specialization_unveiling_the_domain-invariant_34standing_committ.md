@@ -13,13 +13,17 @@ tags:
   - "稀疏计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 专业化的幻觉：揭示混合专家模型中的"常设委员会"
 
 **会议**: ACL2026  
 **arXiv**: [2601.03425](https://arxiv.org/abs/2601.03425)  
 **代码**: https://github.com/The-FinAI/CommitteeAudit  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 混合专家模型, 路由分析, 专家专业化, 模型可解释性, 稀疏计算
+**关键词**: 混合专家模型, 路由分析, 专家专业化, 模型可解释性, 稀疏计算  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/](https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/)  
 
 ## 一句话总结
 通过引入 CommitteeAudit 框架，作者发现 MoE 模型中存在一个"常设委员会"——一个紧凑的、持久的专家组合，在不同领域始终被激活并占据大部分路由权重，这与广泛假设的领域特定专业化形成鲜明对比，揭示了稀疏计算内在的集中化结构。

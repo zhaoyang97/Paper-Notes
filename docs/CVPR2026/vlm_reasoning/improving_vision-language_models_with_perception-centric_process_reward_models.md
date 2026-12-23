@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Vision-language Models with Perception-centric Process Reward Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Improving_Vision-language_Models_with_Perception-centric_Process_Reward_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/RUCAIBox/Perceval （待开源）  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 过程奖励模型, 感知幻觉, RLVR, GRPO, 测试时扩展
+**关键词**: 过程奖励模型, 感知幻觉, RLVR, GRPO, 测试时扩展  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/](https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/)  
 
 ## 一句话总结
 针对 VLM 强化学习里"只有结果奖励、定位不到错在哪一步"的痛点，本文训练了一个感知中心的过程奖励模型 Perceval，逐条核查推理链里的图文一致性、标出幻觉 token，再把这个信号同时用于训练（token 级优势重分配改造 GRPO）和推理（截断-重生成），在多个视觉推理基准上稳定涨点，并意外地把"感知更准"泛化成了"整体推理更强"。

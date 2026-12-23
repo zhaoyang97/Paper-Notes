@@ -13,13 +13,17 @@ tags:
   - "体素对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HD2-SSC: High-Dimension High-Density Semantic Scene Completion for Autonomous Driving
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07925](https://arxiv.org/abs/2511.07925)  
 **代码**: [https://github.com/PKU-ICST-MIPL/HD2-AAAI2026](https://github.com/PKU-ICST-MIPL/HD2-AAAI2026)  
 **领域**: Autonomous Driving  
-**关键词**: Semantic Scene Completion, 维度间隙, 密度间隙, 语义解耦, 体素对齐
+**关键词**: Semantic Scene Completion, 维度间隙, 密度间隙, 语义解耦, 体素对齐  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/](https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/)  
 
 ## 一句话总结
 本文提出 HD2-SSC 框架，通过高维语义解耦（HSD）模块解决 2D→3D 的输入-输出维度间隙（将像素特征沿伪维度展开并正交解耦），以及高密度占用精炼（HOR）模块解决标注-现实密度间隙（"检测-精炼"范式对齐几何和语义关键体素），在 SemanticKITTI 和 SSCBench-KITTI-360 上达到 SOTA。

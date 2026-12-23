@@ -13,13 +13,17 @@ tags:
   - "domain gap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Continuity of Image Tokens for Cross-Domain Few-Shot Learning
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2506.03110](https://arxiv.org/abs/2506.03110)  
 **代码**: [github.com/shuaiyi308/ReCIT](https://github.com/shuaiyi308/ReCIT)  
 **领域**: LLM预训练  
-**关键词**: cross-domain few-shot, ViT, token continuity, spatial patterns, domain gap
+**关键词**: cross-domain few-shot, ViT, token continuity, spatial patterns, domain gap  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/](https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/)  
 
 ## 一句话总结
 发现破坏 ViT 图像 token 的连续性（使相邻 patch 像素不再平滑过渡）在源域性能显著下降但在目标域仅略降，揭示连续性帮助学习的大空间模式更难跨域迁移，据此提出简单有效的 ReCIT 方法来缩小域差距。

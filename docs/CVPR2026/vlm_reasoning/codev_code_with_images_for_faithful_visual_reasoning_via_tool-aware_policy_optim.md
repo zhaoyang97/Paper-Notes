@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeV: Code with Images for Faithful Visual Reasoning via Tool-Aware Policy Optimization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/RenlyH/CodeV  
 **领域**: 多模态VLM / Agent / 强化学习  
 **关键词**: 视觉智能体, 忠实推理, 工具调用奖励, 过程级RL, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/](https://papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/)  
 
 ## 一句话总结
 这篇论文发现"会用图思考"的视觉智能体常常**答对但工具用得不忠实**（裁错区域却蒙对答案），提出 CodeV——把视觉工具表示成可执行 Python 代码、并用 Tool-Aware Policy Optimization (TAPO) 在 GRPO 上加一个**只看工具输出、不看思维链**的过程级稠密奖励，结果在 10 个基准上保持甚至超越准确率的同时，把忠实工具调用率提升到基线的 1.3–2 倍。

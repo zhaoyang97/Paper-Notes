@@ -13,13 +13,17 @@ tags:
   - "测试时计算效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-Valve: Length-Compressible Chain-of-Thought Tuning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.09601](https://arxiv.org/abs/2502.09601)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought压缩, 推理长度控制, LoRA, 参数空间方向, 测试时计算效率
+**关键词**: Chain-of-Thought压缩, 推理长度控制, LoRA, 参数空间方向, 测试时计算效率  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/](https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/)  
 
 ## 一句话总结
 本文提出CoT-Valve，一种通过在参数空间中识别"长度控制方向"（以LoRA实现）来弹性控制推理链长度的方法，仅训练一次即可生成从长到短不同长度的推理路径，在QwQ-32B-Preview上将GSM8K推理链从741压缩至225 tokens且准确率仅降0.15%（95.07%→94.92%）。

@@ -13,13 +13,17 @@ tags:
   - "子空间对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRot-LoRA: Mitigating Rotational Misalignment in Federated LoRA
 
 **会议**: ICML 2026  
 **arXiv**: [2602.23638](https://arxiv.org/abs/2602.23638)  
 **代码**: https://github.com/haoran-zh/FedRot-LoRA (有)  
 **领域**: 联邦学习 / 参数高效微调 / LoRA  
-**关键词**: 联邦学习, LoRA, Procrustes 对齐, 旋转不变性, 子空间对齐
+**关键词**: 联邦学习, LoRA, Procrustes 对齐, 旋转不变性, 子空间对齐  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/](https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/)  
 
 ## 一句话总结
 本文指出联邦 LoRA 中朴素 factor-wise 平均的真正"敌人"是旋转不变性导致的潜在子空间错位，提出在客户端用正交 Procrustes 求解出旋转矩阵 $R_i^t$ 对齐 $A,B$ 因子后再聚合，理论与实验都证明能显著降低聚合误差且不增加通信开销。

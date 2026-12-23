@@ -13,13 +13,17 @@ tags:
   - "双阶段蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVER: Diving Deeper into Distilled Data via Expressive Semantic Recovery
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12649](https://arxiv.org/abs/2605.12649)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 数据集蒸馏  
-**关键词**: 数据集蒸馏、扩散模型先验、跨架构泛化、语义恢复、双阶段蒸馏
+**关键词**: 数据集蒸馏、扩散模型先验、跨架构泛化、语义恢复、双阶段蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/](https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/)  
 
 ## 一句话总结
 DIVER 把经典数据集蒸馏 (DD) 从"单阶段直接评估"改造成"先蒸馏再用预训练扩散模型救活语义"的双阶段范式，通过语义继承、语义引导、语义融合三步从 ConvNet 蒸馏出来的"乱码"图像中恢复被压抑的高层语义，让同一份蒸馏数据在 ResNet18/ViT 等异构架构上的精度普遍提升 3–10 个百分点，每张图只要 2.48s 和 4GB 显存。

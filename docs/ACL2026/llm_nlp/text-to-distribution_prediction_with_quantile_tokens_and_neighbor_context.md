@@ -13,13 +13,17 @@ tags:
   - "不确定性估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-Distribution Prediction with Quantile Tokens and Neighbor Context
 
 **会议**: ACL 2026  
 **arXiv**: [2604.20216](https://arxiv.org/abs/2604.20216)  
 **代码**: [github.com/yilunzhu/text2distribution](https://github.com/yilunzhu/text2distribution)  
 **领域**: LLM评测  
-**关键词**: 分位数回归、分布预测、检索增强、LLM微调、不确定性估计
+**关键词**: 分位数回归、分布预测、检索增强、LLM微调、不确定性估计  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/](https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/)  
 
 ## 一句话总结
 本文提出Quantile Token Regression方法，通过在输入序列中插入专用分位数token并结合检索到的邻居实例及其经验分布，使LLM能够预测完整的条件分布而非单一点估计，在Airbnb和StackSample数据集上相比基线降低约4个MAPE点并将预测区间收窄2倍以上。

@@ -13,6 +13,9 @@ tags:
   - "信号检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Dimensional Analysis of Single-Layer Attention for Sparse-Token Classification
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory  
 **关键词**: 注意力机制理论, 稀疏 token 分类, 高维渐近分析, 梯度下降可学习性, 信号检测  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/)  
 
 ## 一句话总结
 作者在一个"稀疏-弱-稀有"信号分类模型上给出单层注意力的精确高维理论：表示层面注意力只需 $\theta=\Theta(\log L)$ 信号强度即可完美分类（线性分类器需 $\sqrt{L}$），可学习层面证明**两步梯度**就足以让 query 权重 $q$ 对齐隐藏信号，并给出训练后测试误差与容量的精确渐近表达式。

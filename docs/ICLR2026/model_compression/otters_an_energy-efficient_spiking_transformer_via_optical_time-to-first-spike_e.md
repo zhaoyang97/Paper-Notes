@@ -13,13 +13,17 @@ tags:
   - "硬件软件协同设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Otters: An Energy-Efficient Spiking Transformer via Optical Time-to-First-Spike Encoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oK0ISeb5Dw](https://openreview.net/forum?id=oK0ISeb5Dw)  
 **代码**: https://github.com/zhangluyan9/ICLR26Otters  
 **领域**: 模型压缩 / 脉冲神经网络 / 能效优化  
-**关键词**: 脉冲Transformer, TTFS编码, 光电突触, QNN-to-SNN, 硬件软件协同设计
+**关键词**: 脉冲Transformer, TTFS编码, 光电突触, QNN-to-SNN, 硬件软件协同设计  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/](https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/)  
 
 ## 一句话总结
 这篇论文把光电器件"信号自然衰减"这个本来被当作缺陷的物理现象，直接当成 TTFS 编码所需的时间衰减函数来用，配上一套阶梯式动态阈值和 QNN→SNN 无损转换算法，造出一个 1-bit KV 的脉冲 Transformer，在 GLUE 七个任务上拿到 SNN 中的 SOTA，同时能效比此前最好的脉冲语言模型再提升 1.77 倍。

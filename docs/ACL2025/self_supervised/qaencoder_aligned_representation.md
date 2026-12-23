@@ -13,13 +13,17 @@ tags:
   - "dense retrieval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QAEncoder: Towards Aligned Representation Learning in Question Answering Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2409.20434](https://arxiv.org/abs/2409.20434)  
 **代码**: [https://github.com/IAAR-Shanghai/QAEncoder](https://github.com/IAAR-Shanghai/QAEncoder)  
 **领域**: 自监督  
-**关键词**: document-query alignment, training-free, conical distribution, document fingerprint, dense retrieval
+**关键词**: document-query alignment, training-free, conical distribution, document fingerprint, dense retrieval  
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/](https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/)  
 
 ## 一句话总结
 提出 QAEncoder，一种免训练方法通过蒙特卡洛采样估计文档对应查询的期望嵌入作为文档表示的代理，配合文档指纹保持区分性，在 BEIR 上将 bge-large 从 58.5 提升到 61.8 NDCG@10，零额外存储和延迟开销。

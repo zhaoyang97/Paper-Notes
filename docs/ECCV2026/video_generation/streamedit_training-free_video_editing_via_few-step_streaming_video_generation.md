@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamEdit: Training-Free Video Editing via Few-Step Streaming Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2605.21466](https://arxiv.org/abs/2605.21466)  
 **代码**: [https://dsl-lab.github.io/StreamEdit/](https://dsl-lab.github.io/StreamEdit/)  
 **领域**: 视频生成 / 视频编辑  
-**关键词**: 视频编辑, 少步采样, 流式生成, 注意力操控, 免训练
+**关键词**: 视频编辑, 少步采样, 流式生成, 注意力操控, 免训练  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/](https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/)  
 
 ## 一句话总结
 StreamEdit 把免训练视频编辑从主流的「数据到数据」范式重新表述成「源条件下的噪声到目标」生成问题，直接嫁接到预训练的流式视频生成器（Self Forcing / LongLive）上，用双分支少步采样 + 自注意力桥 + 交叉注意力接地/增强 + 源导向引导，在 5-15 步内实现比现有方法更快、结构保持更好、编辑更可靠的任意长度视频编辑。

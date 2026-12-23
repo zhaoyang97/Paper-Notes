@@ -13,6 +13,9 @@ tags:
   - "极低码率压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/CVL-UESTC/RDVQ  
 **领域**: 模型压缩 / 生成式图像压缩  
 **关键词**: 向量量化, 率失真优化, 可微松弛, 熵模型, 极低码率压缩  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/](https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/)  
 
 ## 一句话总结
 RDVQ 用一个"距离感知的软分布"代替向量量化里不可导的最近邻索引，让码率损失的梯度重新流回编码器，从而首次实现 VQ 压缩的端到端率失真联合优化；配合掩码自回归熵模型，在极低码率下用不到同类方法 20% 的参数量取得更优的感知质量（相比 RDEIC 在 DIV2K-val 上 DISTS 码率最多省 75.71%）。

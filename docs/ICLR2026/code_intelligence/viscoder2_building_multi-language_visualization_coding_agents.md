@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisCoder2: Building Multi-Language Visualization Coding Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4zoMnmZzh4](https://openreview.net/forum?id=4zoMnmZzh4)  
 **代码**: https://tiger-ai-lab.github.io/VisCoder2  
 **领域**: 代码智能 / 可视化代码生成 / 编程智能体  
-**关键词**: 可视化编程、多语言代码生成、自调试、执行反馈、指令微调
+**关键词**: 可视化编程、多语言代码生成、自调试、执行反馈、指令微调  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/](https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/)  
 
 ## 一句话总结
 针对现有可视化代码模型「语言覆盖窄、跑不通、不会迭代纠错」三大痛点，本文一次性给出数据集（VisCode-Multi-679K，12 种语言、67.9 万条可执行样本）、基准（VisPlotBench，8 种语言、888 个任务）和模型（VisCoder2，3B~32B），让开源模型在执行通过率上首次追平 GPT-4.1（32B 自调试后达 82.4%），尤其在 LilyPond/LaTeX/Asymptote 这类符号/编译型语言上大幅领先。

@@ -13,13 +13,17 @@ tags:
   - "LLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall
 
 **会议**: ACL2026  
 **arXiv**: [2604.26243](https://arxiv.org/abs/2604.26243)  
 **代码**: https://github.com/seucoin/StratMem-Bench.git  
 **领域**: LLM 评测 / 虚拟角色对话 / 长期记忆  
-**关键词**: strategic memory use、虚拟角色、长期对话、记忆选择、LLM 评测
+**关键词**: strategic memory use、虚拟角色、长期对话、记忆选择、LLM 评测  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/](https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/)  
 
 ## 一句话总结
 StratMem-Bench 将虚拟角色对话中的记忆分成 must、nice 和 irr 三类，评估模型是否能在保证事实需求的同时主动加入有益记忆并抑制无关记忆，揭示当前强 LLM 在“支持性记忆选择”上仍明显不稳。

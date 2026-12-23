@@ -14,13 +14,17 @@ tags:
   - "训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-Selector: Reinforcement Learning-Guided Data Selection via Redundancy Assessment
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21037](https://arxiv.org/abs/2506.21037)  
 **代码**: 待确认  
 **领域**: 强化学习 / 数据选择  
-**关键词**: 数据选择, 数据冗余, 强化学习, ε-sample cover, 核心集, A2C, 训练效率
+**关键词**: 数据选择, 数据冗余, 强化学习, ε-sample cover, 核心集, A2C, 训练效率  
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/](https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/)  
 
 ## 一句话总结
 

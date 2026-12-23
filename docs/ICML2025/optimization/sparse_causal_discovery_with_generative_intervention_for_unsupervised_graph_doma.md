@@ -7,6 +7,9 @@ tags:
   - "优化/理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Causal Discovery with Generative Intervention for Unsupervised Graph Domain Adaptation
 
 - **会议**: ICML 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: 未公开
 - **领域**: 图域自适应 / 因果发现 / 稳定学习
 - **关键词**: 无监督图域自适应, 稀疏因果建模, 生成式干预, 伪标签校准, 互信息瓶颈
+- **网页版**: [https://papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/](https://papernotes.org/ICML2025/optimization/sparse_causal_discovery_with_generative_intervention_for_unsupervised_graph_doma/)
 
 ## 一句话总结
 

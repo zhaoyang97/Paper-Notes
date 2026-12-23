@@ -12,13 +12,17 @@ tags:
   - "生物合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TDSNNs: Competitive Topographic Deep Spiking Neural Networks for Visual Cortex Modeling
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.04270](https://arxiv.org/abs/2508.04270)  
 **代码**: 无  
 **领域**: 脉冲神经网络 / 计算神经科学  
-**关键词**: 脉冲神经网络, 拓扑组织, 视觉皮层建模, 时空约束, 生物合理性
+**关键词**: 脉冲神经网络, 拓扑组织, 视觉皮层建模, 时空约束, 生物合理性  
+**网页版**: [https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/](https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多模态基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COUNTS: Benchmarking Object Detectors and Multimodal Large Language Models under Distribution Shifts
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.10158](https://arxiv.org/abs/2504.10158)  
 **代码**: [GitHub](https://github.com/jiansheng-li/COUNTS_benchmark)  
 **领域**: 多模态VLM  
-**关键词**: 分布偏移, 目标检测鲁棒性, 视觉定位, OOD泛化, 多模态基准
+**关键词**: 分布偏移, 目标检测鲁棒性, 视觉定位, OOD泛化, 多模态基准  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/](https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/)  
 
 ## 一句话总结
 本文构建了COUNTS——一个包含14种自然分布偏移、222K+样本和119万+标注框的大规模OOD数据集，并提出O(OD)²和OODG两个基准，系统评估了目标检测器和多模态大模型在分布偏移下的泛化能力，发现即使是GPT-4o也仅能达到56.7%的定位准确率。

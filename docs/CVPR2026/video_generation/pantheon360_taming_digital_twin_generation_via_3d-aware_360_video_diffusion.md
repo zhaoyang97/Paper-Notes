@@ -13,13 +13,17 @@ tags:
   - "视频扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pantheon360: Taming Digital Twin Generation via 3D-Aware 360° Video Diffusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.25449](https://arxiv.org/abs/2605.25449)  
 **代码**: https://koi953215.github.io/pantheon360_page/ (项目主页)  
 **领域**: 视频生成 / 3D视觉 / 扩散模型  
-**关键词**: 360°全景视频, 数字孪生, 相机轨迹控制, 3D Cache, 视频扩散
+**关键词**: 360°全景视频, 数字孪生, 相机轨迹控制, 3D Cache, 视频扩散  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/](https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/)  
 
 ## 一句话总结
 Pantheon360 用从稀疏 360° 输入重建出的显式 3D 点云（"3D Cache"）沿任意用户指定相机轨迹渲染出"只有几何、没有纹理"的全景视频，再让微调后的 SVD 扩散模型在这个几何骨架上"贴皮"补真实纹理，从而在 in-the-wild 全景场景上实现精确轨迹控制 + 全局几何一致的数字孪生视频生成，PSNR / MET3R 等指标全面超过 GEN3C 等透视基线。

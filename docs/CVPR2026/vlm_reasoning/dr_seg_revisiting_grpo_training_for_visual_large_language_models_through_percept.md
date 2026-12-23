@@ -13,6 +13,9 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/eVI-groupSCU/Dr-Seg  
 **领域**: 多模态VLM  
 **关键词**: GRPO, 视觉感知, 强化学习, 推理分割, 奖励设计  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/](https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/)  
 
 ## 一句话总结
 论文指出"把语言推理的 GRPO 训练范式直接搬到视觉感知任务"这个普遍假设并不成立，针对感知任务"需要更宽的输出空间 + 更细更稳的奖励"两个被忽视的特性，提出即插即用的 Dr. Seg：用 `<look>` 标签鼓励广度探索、用分布排名奖励把多个连续指标映射到经验分位数，无需改模型结构就在 6 个分割/检测/计数基准上 5/6 拿到 SOTA。

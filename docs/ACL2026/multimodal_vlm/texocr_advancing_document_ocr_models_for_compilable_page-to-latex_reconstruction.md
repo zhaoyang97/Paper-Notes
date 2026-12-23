@@ -13,13 +13,17 @@ tags:
   - "单元测试奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeXOCR: Advancing Document OCR Models for Compilable Page-to-LaTeX Reconstruction
 
 **会议**: ACL2026  
 **arXiv**: [2604.22880](https://arxiv.org/abs/2604.22880)  
 **代码**: 待确认（论文页面有 Data & Models / Code 锚点，但当前缓存与 arXiv abs 未保留具体链接）  
 **领域**: 文档OCR / 强化学习  
-**关键词**: Page-to-LaTeX、文档OCR、可编译LaTeX、RLVR、单元测试奖励
+**关键词**: Page-to-LaTeX、文档OCR、可编译LaTeX、RLVR、单元测试奖励  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/](https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/)  
 
 ## 一句话总结
 这篇论文把科学 PDF OCR 从“转成文本/Markdown”推进到“重建可零人工编译的页面级 LaTeX”，提出 TEXOCR-Bench、TEXOCR-Train 和 SFT+RLVR 两阶段训练，让一个 Qwen3-VL-2B 派生模型在结构一致性、引用有效性和编译成功率上显著优于同规模开源基线。

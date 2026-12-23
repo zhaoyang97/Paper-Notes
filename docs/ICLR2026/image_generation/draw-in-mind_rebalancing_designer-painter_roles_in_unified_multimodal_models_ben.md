@@ -13,13 +13,17 @@ tags:
   - "Data-Centric"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Draw-In-Mind: Rebalancing Designer-Painter Roles in Unified Multimodal Models Benefits Image Editing
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.01986](https://arxiv.org/abs/2509.01986)  
 **代码**: [GitHub](https://github.com/showlab/DIM)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: Unified Multimodal Model, Chain-of-Thought, image editing, Designer-Painter, Data-Centric
+**关键词**: Unified Multimodal Model, Chain-of-Thought, image editing, Designer-Painter, Data-Centric  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/](https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/)  
 
 ## 一句话总结
 指出当前统一多模态模型中理解模块仅作翻译器而生成模块被迫同时充当"设计师"和"画家"的职责失衡问题，通过构建 DIM 数据集（14M 长上下文文图对 + 233K CoT 编辑蓝图）将设计责任转移给理解模块，4.6B 参数即超越 5 倍大的模型。

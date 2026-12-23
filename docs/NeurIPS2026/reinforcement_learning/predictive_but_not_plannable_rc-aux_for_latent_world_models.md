@@ -13,6 +13,9 @@ tags:
   - "时间困难负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive but Not Plannable: RC-aux for Latent World Models
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Guang000/RC-aux](https://github.com/Guang000/RC-aux)  
 **领域**: 其他  
 **关键词**: 隐空间世界模型, 目标条件规划, 可达性修正, 多步开环预测, 时间困难负样本  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/](https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/)  
 
 ## 一句话总结
 针对无重建隐空间世界模型在短时预测精确但长程规划易走“几何近但动作预算不可达”虚假捷径的问题，提出轻量辅助目标 RC-aux，通过多步开环预测校准时间误差复合，并结合时间困难负样本学习预算条件可达性判定器，在保持骨干参数量仅增加 3.74% 的前提下显著提升基于像素的目标条件规划成功率。

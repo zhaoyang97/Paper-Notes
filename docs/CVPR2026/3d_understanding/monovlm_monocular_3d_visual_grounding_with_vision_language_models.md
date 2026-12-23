@@ -13,13 +13,17 @@ tags:
   - "3D 目标框预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoVLM: Monocular 3D Visual Grounding with Vision Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_MonoVLM_Monocular_3D_Visual_Grounding_with_Vision_Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 单目 3D grounding、视觉语言模型、GRPO、课程式强化学习、3D 目标框预测
+**关键词**: 单目 3D grounding、视觉语言模型、GRPO、课程式强化学习、3D 目标框预测  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/](https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/)  
 
 ## 一句话总结
 MonoVLM 用一个**三阶段课程式 GRPO 训练**框架，把"连 GPT-5 都几乎做不动"的单目 3D 视觉 grounding（看一张 RGB 图 + 一句文本描述，预测目标的 3D 包围框）从近零分拉到 SOTA——先教模型把 2D 定位做准，再借相机投影/反投影学 3D 中心，最后用复合奖励精修完整 3D 框，7B 模型在 Mono3DRefer 上反超专用纯视觉方法。

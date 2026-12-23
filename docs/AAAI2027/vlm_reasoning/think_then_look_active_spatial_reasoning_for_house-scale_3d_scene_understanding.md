@@ -13,12 +13,16 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think, Then Look: Active Spatial Reasoning for House-Scale 3D Scene Understanding
 
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2512.03284](https://arxiv.org/abs/2512.03284)  
 **领域**: VLM Reasoning  
 **关键词**: 空间推理、视觉问答、主动感知、工具使用、强化学习  
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/](https://papernotes.org/AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Jensen 间隙"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics vs Distributions: Pareto Optimal Flow Matching with Physics Constraints
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tAf1KI3d4X](https://openreview.net/forum?id=tAf1KI3d4X)  
 **代码**: https://github.com/tum-pbs/PBFM  
 **领域**: 扩散模型 / 科学机器学习 / 物理约束生成  
-**关键词**: 流匹配, 物理约束, 多目标优化, 无冲突梯度, Jensen 间隙
+**关键词**: 流匹配, 物理约束, 多目标优化, 无冲突梯度, Jensen 间隙  
+**网页版**: [https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/](https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/)  
 
 ## 一句话总结
 PBFM 把 PDE 残差约束作为训练时的第二个目标，用无冲突梯度（ConFIG）取代手工 loss 加权、用 unrolling 重建干净样本来消除 Jensen 间隙，从而在不增加推理开销的前提下让流匹配同时逼近物理一致性和分布准确性，并在三个 PDE 基准上把整条「物理 vs 分布」帕累托前沿往前推。

@@ -13,13 +13,17 @@ tags:
   - "序贯博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vc9Tj11LNE](https://openreview.net/forum?id=vc9Tj11LNE)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: 偏好优化, Stackelberg 博弈, 非传递偏好, 推理时精炼, 序贯博弈
+**关键词**: 偏好优化, Stackelberg 博弈, 非传递偏好, 推理时精炼, 序贯博弈  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/](https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/)  
 
 ## 一句话总结
 本文把 LLM 偏好对齐重新建模成一个"领导者—跟随者"的**序贯博弈**（SLHF）：领导者先承诺一个回答、跟随者在看到这个回答后再给出改进版，由此天然得到一个确定性、对非传递偏好鲁棒的均衡，并支持**推理时无需训练的迭代自我精炼**，在 0.5B–8B 模型上一致超过 RLHF（RLOO）与 NLHF（Nash-MD-PG）基线。

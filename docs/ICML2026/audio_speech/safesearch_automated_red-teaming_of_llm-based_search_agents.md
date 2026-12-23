@@ -13,13 +13,17 @@ tags:
   - "错误信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeSearch: Automated Red-Teaming of LLM-Based Search Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2509.23694](https://arxiv.org/abs/2509.23694)  
 **代码**: https://github.com/jianshuod/SafeSearch  
 **领域**: LLM 安全 / Agent 安全 / 红队评测  
-**关键词**: 搜索 Agent、不可靠搜索结果、红队评测、间接提示注入、错误信息
+**关键词**: 搜索 Agent、不可靠搜索结果、红队评测、间接提示注入、错误信息  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/](https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/)  
 
 ## 一句话总结
 本文提出 SafeSearch——一个全自动、沙箱化、可扩展的红队框架，通过在真实搜索结果中注入单个 LLM 生成的不可靠网页来评测搜索 Agent 的安全性，并用 300 个测试用例对 17 个 LLM × 3 种 Agent 脚手架进行系统评测，发现最高 ASR 高达 90.5%、且常用的 reminder 防御几乎无效。

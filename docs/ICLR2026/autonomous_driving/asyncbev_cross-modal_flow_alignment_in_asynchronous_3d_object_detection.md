@@ -14,6 +14,9 @@ tags:
   - "特征 warp"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsyncBEV: Cross-modal Flow Alignment in Asynchronous 3D Object Detection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/tudelft-iv/AsyncBEV](https://github.com/tudelft-iv/AsyncBEV)  
 **领域**: 自动驾驶 / 多模态 3D 目标检测 / 传感器异步  
 **关键词**: BEV 检测, 传感器异步, 跨模态对齐, 场景流, LiDAR-相机融合, 特征 warp  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/](https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/)  
 
 ## 一句话总结
 针对车载多传感器无法完美同步的现实问题，AsyncBEV 提出一个轻量、通用的即插即用模块——通过新任务 ∆-BEVFlow 直接从异步多模态 BEV 特征预测稠密 2D 流场，把延迟传感器的特征 warp 对齐到参考时刻，在 0.5s 极端异步下把动态目标的 NDS 相比 EMC 基线提升 16.6%（CMT）。

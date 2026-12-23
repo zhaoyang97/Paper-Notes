@@ -13,13 +13,17 @@ tags:
   - "锐度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway
 
 **会议**: ICML 2026  
 **arXiv**: [2606.05219](https://arxiv.org/abs/2606.05219)  
 **代码**: 待确认  
 **领域**: 优化理论 / 深度线性网络 / 隐式偏置 / Edge of Stability  
-**关键词**: 多路径深度线性网络、大学习率、对称破缺、Edge of Stability、锐度
+**关键词**: 多路径深度线性网络、大学习率、对称破缺、Edge of Stability、锐度  
+**网页版**: [https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/](https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/)  
 
 ## 一句话总结
 此前用梯度流（GF）分析多路径深度线性网络得出"赢者通吃"——信号会集中到单条路径、对称破缺；本文证明大步长的离散梯度下降（GD）讲的是另一个故事：单路径解是尖锐极小、把信号分摊到多条路径会按 $H^{2/L-1}$ 的因子降低锐度，于是训练在 Edge of Stability 的振荡会推翻早期的对称破缺、进入"路径再平衡"阶段，最终偏好共享而非单路径独占的表示。

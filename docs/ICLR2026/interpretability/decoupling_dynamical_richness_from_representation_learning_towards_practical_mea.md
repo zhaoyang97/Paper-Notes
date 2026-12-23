@@ -13,13 +13,17 @@ tags:
   - "CKA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Dynamical Richness from Representation Learning: Towards Practical Measurement
 
 **会议**: ICLR 2026  
 **arXiv**: [2410.04264](https://arxiv.org/abs/2410.04264)  
 **代码**: 有（附录提供）  
 **领域**: 可解释性  
-**关键词**: rich dynamics, lazy training, neural collapse, feature learning, CKA
+**关键词**: rich dynamics, lazy training, neural collapse, feature learning, CKA  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/](https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/)  
 
 ## 一句话总结
 提出一种计算高效、与性能无关的动态丰富度度量 $\mathcal{D}_{LR}$，通过比较最后一层前后的激活来衡量 rich/lazy 训练动态，并证明 neural collapse 是该度量的特殊情况。

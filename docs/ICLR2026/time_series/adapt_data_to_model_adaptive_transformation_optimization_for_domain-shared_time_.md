@@ -13,6 +13,9 @@ tags:
   - "贝叶斯优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/thulab/TATO](https://github.com/thulab/TATO)  
 **领域**: 自监督/时序预测  
 **关键词**: 时间序列基础模型, 数据变换优化, 零样本预测, 冻结模型推理, 贝叶斯优化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/](https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/)  
 
 ## 一句话总结
 提出TATO框架，通过自动优化数据预处理 pipeline（包括上下文裁切、尺度归一化、异常值校正），让冻结的大型时序模型（LTM）在不微调的情况下适配不同下游领域，平均降低MSE 13.6%，最高65.4%。

@@ -13,13 +13,17 @@ tags:
   - "概念移除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MacPrompt: Maraconic-guided Jailbreak against Text-to-Image Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.07141](https://arxiv.org/abs/2601.07141)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 文本到图像安全, 越狱攻击, 跨语言对抗, 通心粉词, 概念移除
+**关键词**: 文本到图像安全, 越狱攻击, 跨语言对抗, 通心粉词, 概念移除  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/](https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/)  
 
 ## 一句话总结
 

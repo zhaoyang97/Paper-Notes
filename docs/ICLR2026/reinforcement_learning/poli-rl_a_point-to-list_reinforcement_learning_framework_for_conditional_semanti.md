@@ -12,13 +12,17 @@ tags:
   - "cross-encoder"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoLi-RL: A Point-to-List Reinforcement Learning Framework for Conditional Semantic Textual Similarity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sLcRCH1U68](https://openreview.net/forum?id=sLcRCH1U68)  
 **代码**: https://github.com/ZBWpro/PoLi-RL  
 **领域**: 强化学习 / LLM 对齐 / 语义相似度  
-**关键词**: 条件语义相似度, 强化学习, 排序奖励, 课程学习, cross-encoder
+**关键词**: 条件语义相似度, 强化学习, 排序奖励, 课程学习, cross-encoder  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/](https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/)  
 
 ## 一句话总结
 本文首次把强化学习引入条件语义文本相似度（C-STS）任务，提出一个"从点到列表"的两阶段课程式 RL 框架 PoLi-RL，并设计并行切片排序奖励（PSRR）把粗粒度的批级排序信号拆成对每条补全都精确的奖励，让一个 8B 模型在官方 C-STS 上做到 Spearman 48.18，超过 GPT-4o 和 DeepSeek-R1，刷新 cross-encoder SOTA。

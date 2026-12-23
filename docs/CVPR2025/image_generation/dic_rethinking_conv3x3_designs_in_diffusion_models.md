@@ -13,13 +13,17 @@ tags:
   - "条件注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiC: Rethinking Conv3x3 Designs in Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.00603](https://arxiv.org/abs/2501.00603)  
 **代码**: [GitHub](https://github.com/YuchuanTian/DiC)  
 **领域**: 扩散模型 / 模型架构  
-**关键词**: 纯卷积扩散模型, 3x3卷积, U-Net架构, 稀疏跳连, 条件注入
+**关键词**: 纯卷积扩散模型, 3x3卷积, U-Net架构, 稀疏跳连, 条件注入  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/dic_rethinking_conv3x3_designs_in_diffusion_models/)  
 
 ## 一句话总结
 本文重新审视3x3卷积在扩散模型中的潜力，通过一系列架构改进（沙漏U-Net+稀疏跳连）和条件注入改进（阶段特定嵌入+中间块注入+条件门控），构建了纯3x3卷积的扩散模型DiC，在ImageNet生成上超越同规模DiT且推理速度显著更快。

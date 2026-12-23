@@ -13,13 +13,17 @@ tags:
   - "全球价值观"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4NtoAVqfhA](https://openreview.net/forum?id=4NtoAVqfhA)  
 **代码**: [facebook/community-alignment-dataset](https://huggingface.co/datasets/facebook/community-alignment-dataset)  
 **领域**: 对齐RLHF / 偏好数据集 / 多元对齐  
-**关键词**: 算法单一文化, 多元对齐, 负相关采样, 偏好数据集, 全球价值观
+**关键词**: 算法单一文化, 多元对齐, 负相关采样, 偏好数据集, 全球价值观  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/](https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/)  
 
 ## 一句话总结
 作者用 5 国 15,000 人的代表性人类调查证明：21 个 SOTA 大模型的回答只对齐了 41% 的人类偏好（"算法单一文化"），现有偏好数据集因候选回答太同质而学不出这种多样性；为此提出"负相关采样（NC sampling）"——用一句 prompt 让单个模型一次生成四个**刻意发散**的回答，使对齐方法学习异质偏好的能力大幅提升，并据此开源了迄今最大、最具代表性的多语言多轮偏好数据集 Community Alignment（233,319 条比较）。

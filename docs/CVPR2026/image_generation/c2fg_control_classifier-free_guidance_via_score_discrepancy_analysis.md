@@ -13,6 +13,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C$^2$FG: Control Classifier-Free Guidance via Score Discrepancy Analysis
 
 **会议**: CVPR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成  
 **关键词**: Classifier-Free Guidance, 扩散模型, score 差距, 时变引导权重, training-free  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/](https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/)  
 
 ## 一句话总结
 本文用严格的 score 差距上界证明"条件与无条件分布在前向扩散中以指数速率收敛"，据此把 CFG 里那个固定的引导权重 $\omega$ 换成一个指数衰减的时变控制函数 $\omega(t)$，无需训练、即插即用，在 DiT / SiT / Stable Diffusion / EDM2 等多种框架上把 FID/IS 都进一步刷到了 SOTA。

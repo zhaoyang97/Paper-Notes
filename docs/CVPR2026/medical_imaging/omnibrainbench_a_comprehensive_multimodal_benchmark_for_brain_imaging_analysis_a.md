@@ -13,13 +13,17 @@ tags:
   - "MLLM 评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/omnibrainbench_a_comprehensive_multimodal_benchmark_for_brain_imaging_analysis_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/omnibrainbench_a_comprehensive_multimodal_benchmark_for_brain_imaging_analysis_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniBrainBench: A Comprehensive Multimodal Benchmark for Brain Imaging Analysis Across Multi-stage Clinical Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_OmniBrainBench_A_Comprehensive_Multimodal_Benchmark_for_Brain_Imaging_Analysis_Across_CVPR_2026_paper.html)  
 **代码**: 已公开（论文称 release benchmark and code）  
 **领域**: 医学图像 / 多模态VLM / Benchmark  
-**关键词**: 脑影像、多模态VQA、临床工作流、基准评测、MLLM 评估
+**关键词**: 脑影像、多模态VQA、临床工作流、基准评测、MLLM 评估  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/omnibrainbench_a_comprehensive_multimodal_benchmark_for_brain_imaging_analysis_a/](https://papernotes.org/CVPR2026/medical_imaging/omnibrainbench_a_comprehensive_multimodal_benchmark_for_brain_imaging_analysis_a/)  
 
 ## 一句话总结
 OmniBrainBench 是首个覆盖脑影像分析完整临床流程的多模态 VQA 基准：从 30 个验证过的数据源采集 15 种成像模态、构建 9,527 条经放射科医生核验的问答对（31,706 张图），按"解剖识别→病灶定位→诊断推理→预后判断→治疗管理"五大临床阶段拆成 15 个多阶段任务，评测 24 个 SOTA 模型，揭示最强模型 Gemini-2.5-Pro（66.58%）仍远落后于医生（91.35%）。

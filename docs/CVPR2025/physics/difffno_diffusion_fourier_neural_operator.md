@@ -13,13 +13,17 @@ tags:
   - "高频重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffFNO: Diffusion Fourier Neural Operator
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.09911](https://arxiv.org/abs/2411.09911)  
 **代码**: 无  
 **领域**: 图像修复  
-**关键词**: 超分辨率, 傅里叶神经算子, 扩散模型, 任意尺度, 高频重建
+**关键词**: 超分辨率, 傅里叶神经算子, 扩散模型, 任意尺度, 高频重建  
+**网页版**: [https://papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/](https://papernotes.org/CVPR2025/physics/difffno_diffusion_fourier_neural_operator/)  
 
 ## 一句话总结
 提出 DiffFNO，将加权傅里叶神经算子（WFNO）与扩散框架结合用于任意尺度超分辨率，通过模式再平衡（Mode Rebalancing）保留关键高频分量，门控融合机制融合频域和空间域特征，自适应步长 ODE 求解器加速推理，在多个基准上超越现有方法 2-4 dB PSNR。

@@ -13,13 +13,17 @@ tags:
   - "条件强度函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Learning of Temporal Point Processes with Foundation Inference Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24762](https://arxiv.org/abs/2509.24762)  
 **代码**: [OpenFIM](https://fim4science.github.io/OpenFIM/intro.html)  
 **领域**: LLM评测  
-**关键词**: 时间点过程, 基础推断模型, 上下文学习, Hawkes 过程, 条件强度函数
+**关键词**: 时间点过程, 基础推断模型, 上下文学习, Hawkes 过程, 条件强度函数  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/)  
 
 ## 一句话总结
 

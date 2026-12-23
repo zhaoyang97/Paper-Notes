@@ -12,13 +12,17 @@ tags:
   - "VR/AR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2504.14396](https://arxiv.org/abs/2504.14396)  
 **代码**: [https://github.com/pmh9960/SphereDiff](https://github.com/pmh9960/SphereDiff)  
 **领域**: 视频生成  
-**关键词**: 全景生成, 球面隐空间, MultiDiffusion, 扩散模型, VR/AR
+**关键词**: 全景生成, 球面隐空间, MultiDiffusion, 扩散模型, VR/AR  
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/](https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/)  
 
 ## 一句话总结
 本文提出 SphereDiff，定义球面隐空间表示（Fibonacci Lattice 均匀分布）替代传统等距矩形投影，结合动态采样算法和畸变感知加权平均，无需微调即可利用 SANA/LTX Video 等预训练扩散模型生成无缝、低畸变的360度全景图像和视频。

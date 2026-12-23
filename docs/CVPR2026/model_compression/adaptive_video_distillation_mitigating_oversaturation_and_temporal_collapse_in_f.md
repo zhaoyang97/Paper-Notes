@@ -13,13 +13,17 @@ tags:
   - "少步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Video Distillation: Mitigating Oversaturation and Temporal Collapse in Few-Step Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_Adaptive_Video_Distillation_Mitigating_Oversaturation_and_Temporal_Collapse_in_Few-Step_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuyangyou/Adaptive-Video-Distillation  
 **领域**: 模型压缩 / 视频扩散蒸馏  
-**关键词**: 视频扩散、分布匹配蒸馏、过饱和、时序坍缩、少步生成
+**关键词**: 视频扩散、分布匹配蒸馏、过饱和、时序坍缩、少步生成  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/](https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/)  
 
 ## 一句话总结
 针对视频扩散模型做 DMD（分布匹配蒸馏）时普遍出现的「颜色过饱和 + 运动坍缩」两大顽疾，本文提出自适应回归损失（用 EMA 缓存动态降权那些偏差过大的真实样本）、时序正则损失（直接惩罚帧间方差过低），再配一个高噪声步降帧率、低噪声步插值补回的推理加速策略，在 Wan2.1-1.3B/14B 上做到 4 步生成，VBench/VBench2 总分超过所有蒸馏 baseline、用户偏好甚至超过 50 步教师。

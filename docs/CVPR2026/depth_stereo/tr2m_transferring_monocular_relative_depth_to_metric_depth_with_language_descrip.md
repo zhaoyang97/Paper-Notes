@@ -14,6 +14,9 @@ tags:
   - "像素级缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TR2M: Transferring Monocular Relative Depth to Metric Depth with Language Descriptions and Dual-Level Scale-Oriented Contrast
 
 **会议**: CVPR2026  
@@ -21,7 +24,8 @@ tags:
 **代码**: [GitHub](https://github.com/BeileiCui/TR2M)  
 **机构**: 香港中文大学
 **领域**: 深度、法线与立体  
-**关键词**: 单目深度估计, 相对深度转度量深度, 语言描述, 跨模态注意力, 对比学习, 像素级缩放
+**关键词**: 单目深度估计, 相对深度转度量深度, 语言描述, 跨模态注意力, 对比学习, 像素级缩放  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/](https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/)  
 
 ## 一句话总结
 

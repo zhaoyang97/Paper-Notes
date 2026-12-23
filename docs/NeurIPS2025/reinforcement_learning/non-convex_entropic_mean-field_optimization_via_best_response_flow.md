@@ -13,13 +13,17 @@ tags:
   - "Wasserstein距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-convex Entropic Mean-Field Optimization via Best Response Flow
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22760](https://arxiv.org/abs/2505.22760)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 平均场优化, Best Response Flow, 非凸优化, 熵正则化, Wasserstein距离
+**关键词**: 平均场优化, Best Response Flow, 非凸优化, 熵正则化, Wasserstein距离  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/](https://papernotes.org/NeurIPS2025/reinforcement_learning/non-convex_entropic_mean-field_optimization_via_best_response_flow/)  
 
 ## 一句话总结
 

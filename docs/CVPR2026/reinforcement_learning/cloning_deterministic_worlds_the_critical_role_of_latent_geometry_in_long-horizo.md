@@ -13,13 +13,17 @@ tags:
   - "确定性环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cloning Deterministic Worlds: The Critical Role of Latent Geometry in Long-Horizon World Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_Cloning_Deterministic_Worlds_The_Critical_Role_of_Latent_Geometry_in_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xiafire.github.io/grwm-project-page)  
 **领域**: 强化学习 / 世界模型  
-**关键词**: 世界模型, 长程预测, 对比学习, 潜在空间几何, 确定性环境
+**关键词**: 世界模型, 长程预测, 对比学习, 潜在空间几何, 确定性环境  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/](https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/)  
 
 ## 一句话总结
 作者用一个"oracle"诊断实验证明：在确定性环境里，世界模型长程崩溃的瓶颈不是动力学模型而是潜在表示的几何结构，进而提出 GRWM——把时序对比学习当作几何正则项，重塑自编码器潜在空间使其对齐环境真实状态流形，作为即插即用模块显著拉长各类世界模型的保真预测视野。

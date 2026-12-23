@@ -13,13 +13,17 @@ tags:
   - "合成配对数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Self-Distillation for Zero-Shot Customized Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18616](https://arxiv.org/abs/2411.18616)  
 **代码**: [https://primecai.github.io/dsd](https://primecai.github.io/dsd)  
 **领域**: 图像生成 / 个性化定制  
-**关键词**: 自蒸馏、零样本定制、身份保持生成、扩散模型、合成配对数据
+**关键词**: 自蒸馏、零样本定制、身份保持生成、扩散模型、合成配对数据  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/](https://papernotes.org/CVPR2025/image_generation/diffusion_self-distillation_for_zero-shot_customized_image_generation/)  
 
 ## 一句话总结
 本文提出 Diffusion Self-Distillation，利用预训练 T2I 模型的网格图生成能力来自动构建身份保持的配对数据集（LLM 生成 prompt + VLM 筛选），再微调同一模型实现零样本身份保持图像生成，无需测试时优化即达到接近 DreamBooth 的效果。

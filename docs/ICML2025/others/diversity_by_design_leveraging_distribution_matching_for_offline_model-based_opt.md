@@ -12,13 +12,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18768](https://arxiv.org/abs/2501.18768)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 离线优化, 模型基础优化, 设计多样性, 分布匹配, 对抗训练
+**关键词**: 离线优化, 模型基础优化, 设计多样性, 分布匹配, 对抗训练  
+**网页版**: [https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/](https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/)  
 
 ## 一句话总结
 提出 DynAMO，通过将设计多样性显式建模为分布匹配问题，在离线模型基础优化（MBO）中同时发现高质量和高多样性的候选设计方案。

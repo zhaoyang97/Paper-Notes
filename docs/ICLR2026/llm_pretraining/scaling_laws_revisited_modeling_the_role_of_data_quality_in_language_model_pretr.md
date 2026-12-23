@@ -12,12 +12,16 @@ tags:
   - "Chinchilla"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws Revisited: Modeling the Role of Data Quality in Language Model Pretraining
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x54wwB6QvL](https://openreview.net/forum?id=x54wwB6QvL)  
 **领域**: LLM 预训练 / Scaling Law  
-**关键词**: 数据质量, 缩放定律, 有效样本量, Chinchilla, 预训练
+**关键词**: 数据质量, 缩放定律, 有效样本量, Chinchilla, 预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/](https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/)  
 
 ## 一句话总结
 本文在经典 Chinchilla 缩放定律里塞进一个无量纲的数据质量参数 $Q \in (0,1]$，得到 $L(N,D,Q)=A/N^\alpha + B/(D^\beta Q^\gamma) + E$，并在机器翻译和因果语言建模上系统注入噪声做受控实验，证明损失随数据质量可预测地下降、且高质量数据能换取更小的模型与更少的算力。

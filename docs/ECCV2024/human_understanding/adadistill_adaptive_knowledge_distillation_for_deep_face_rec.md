@@ -13,6 +13,9 @@ tags:
   - "margin-based softmax"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDistill: Adaptive Knowledge Distillation for Deep Face Recognition
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩 / 知识蒸馏 / 人脸识别  
 **关键词**: 知识蒸馏, 人脸识别, 自适应类中心, 困难样本挖掘, margin-based softmax  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)  
 
 ## 一句话总结
 提出AdaDistill，将知识蒸馏概念嵌入margin penalty softmax loss中，通过基于EMA的自适应类中心（早期用sample-sample简单知识、后期用sample-center复杂知识）和困难样本感知机制，无需额外超参数即可提升轻量级人脸识别模型的判别能力，在IJB-B/C和ICCV21-MFR等挑战性基准上超越SOTA蒸馏方法。

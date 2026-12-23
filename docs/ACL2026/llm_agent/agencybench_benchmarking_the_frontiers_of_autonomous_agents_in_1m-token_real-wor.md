@@ -13,13 +13,17 @@ tags:
   - "Docker沙箱评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgencyBench: Benchmarking the Frontiers of Autonomous Agents in 1M-Token Real-World Contexts
 
 **会议**: ACL 2026  
 **arXiv**: [2601.11044](https://arxiv.org/abs/2601.11044)  
 **代码**: [GitHub](https://github.com/GAIR-NLP/AgencyBench)  
 **领域**: LLM Agent / Benchmark  
-**关键词**: 自主智能体, 长程任务, 真实世界基准, 用户模拟, Docker沙箱评估
+**关键词**: 自主智能体, 长程任务, 真实世界基准, 用户模拟, Docker沙箱评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/](https://papernotes.org/ACL2026/llm_agent/agencybench_benchmarking_the_frontiers_of_autonomous_agents_in_1m-token_real-wor/)  
 
 ## 一句话总结
 

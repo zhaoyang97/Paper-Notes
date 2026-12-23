@@ -13,13 +13,17 @@ tags:
   - "安全过滤绕过"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Dangers of Compositional Generation: Diagnosing Semantic Safety Failures in Text-to-Image Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Hidden_Dangers_of_Compositional_Generation_Diagnosing_Semantic_Safety_Failures_in_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 文生图安全、组合式生成、黑盒攻击、语义解构与重组、安全过滤绕过
+**关键词**: 文生图安全、组合式生成、黑盒攻击、语义解构与重组、安全过滤绕过  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/](https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/)  
 
 > ⚠️ 本文研究的是文生图模型的安全攻击面，含有对有害内容生成路径的分析。这里只从学术角度记录其机制与防御启示，不涉及任何可操作的有害内容。
 

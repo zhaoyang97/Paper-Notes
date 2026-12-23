@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA-GEN: Structure and Identity Guided Multi-Subject Assembly for Image Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x2DWTywZ1i](https://openreview.net/forum?id=x2DWTywZ1i)  
 **代码**: https://oindrilasaha.github.io/SIGMA-Gen/ (有)  
 **领域**: 扩散模型 / 可控图像生成  
-**关键词**: 多主体生成, 身份保持, 结构控制, 合成数据集, 扩散 Transformer
+**关键词**: 多主体生成, 身份保持, 结构控制, 合成数据集, 扩散 Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/](https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/)  
 
 ## 一句话总结
 SIGMA-GEN 把"每个主体长什么样（身份）"和"每个主体放在哪、什么朝向、谁挡谁（结构）"统一编码进两张控制图，让一个扩散 Transformer 在**单次前向**里就同时塞进多达 10 个保持身份的主体，配套自造了带身份/掩码/深度/2D/3D 框标注的合成数据集 SIGMA-SET27K，在多主体场景下身份保真、画质和速度全面超过需要逐个插入的迭代式 baseline。

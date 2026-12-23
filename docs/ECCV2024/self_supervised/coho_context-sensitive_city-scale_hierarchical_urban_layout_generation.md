@@ -13,13 +13,17 @@ tags:
   - "Scheduled Iterative Sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COHO: Context-Sensitive City-Scale Hierarchical Urban Layout Generation
 
 **会议**: ECCV2024  
 **arXiv**: [2407.11294](https://arxiv.org/abs/2407.11294)  
 **代码**: [Arking1995/COHO](https://github.com/Arking1995/COHO)  
 **领域**: 自监督  
-**关键词**: Urban Layout Generation, Graph Masked Autoencoder, Context Sensitivity, Vector Quantization, Scheduled Iterative Sampling
+**关键词**: Urban Layout Generation, Graph Masked Autoencoder, Context Sensitivity, Vector Quantization, Scheduled Iterative Sampling  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/](https://papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)  
 
 ## 一句话总结
 

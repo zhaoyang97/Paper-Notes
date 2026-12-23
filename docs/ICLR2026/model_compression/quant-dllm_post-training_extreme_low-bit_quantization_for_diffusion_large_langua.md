@@ -13,13 +13,17 @@ tags:
   - "混合精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HD7tuVakmR](https://openreview.net/forum?id=HD7tuVakmR)  
 **代码**: https://github.com/ZTA2785/Quant-dLLM (待开源)  
 **领域**: 模型压缩 / 量化  
-**关键词**: 扩散语言模型, 后训练量化, 2-bit, 多二值化, 混合精度
+**关键词**: 扩散语言模型, 后训练量化, 2-bit, 多二值化, 混合精度  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/](https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/)  
 
 ## 一句话总结
 本文提出 Quant-dLLM，一套专为扩散大语言模型（dLLM）设计的 2-bit 仅权重后训练量化框架：用掩码校准模拟（MCS）让校准数据对齐扩散去噪时的时间步—掩码分布，用数据感知任意阶量化器（DAQ）把权重表示成多个二值矩阵的叠加，再用自适应分块混合精度（ABMP）在严格 2-bit 平均预算下按重要性分配比特，使 2-bit 下的平均精度从 SOTA 的 40.9% 提升到 51.3%。

@@ -13,13 +13,17 @@ tags:
   - "训练后剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrunNet: Learning Compatible Multi-Prize Subnetworks for Asymmetric Retrieval
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.11879](https://arxiv.org/abs/2504.11879)  
 **代码**: [https://github.com/Bunny-Black/PrunNet](https://github.com/Bunny-Black/PrunNet)  
 **领域**: 模型压缩 / 非对称检索  
-**关键词**: 可剪枝网络, 非对称检索, 子网络兼容性, 冲突感知梯度, 训练后剪枝
+**关键词**: 可剪枝网络, 非对称检索, 子网络兼容性, 冲突感知梯度, 训练后剪枝  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/](https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/)  
 
 ## 一句话总结
 

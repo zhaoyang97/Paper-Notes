@@ -12,13 +12,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynMotion: Semantic-Visual Adaptation for Motion Customized Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_SynMotion_Semantic-Visual_Adaptation_for_Motion_Customized_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [lucariaacademy.github.io/SynMotion](https://lucariaacademy.github.io/SynMotion/)（项目页，权重待开源）  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 运动定制、视频生成、语义解耦、参数高效适配、扩散模型
+**关键词**: 运动定制、视频生成、语义解耦、参数高效适配、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/](https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/)  
 
 ## 一句话总结
 SynMotion 让"运动定制视频生成"同时在语义层（把文本嵌入拆成主体/运动两路、各加可学残差）和视觉层（在 MM-DiT 里插入轻量运动 LoRA 适配器）上做适配，再配一套交替优化主体/运动嵌入的训练策略，使得从几段示例视频学到的动作能迁移到"鳄鱼倒立""玛丽莲·梦露出拳"等任意主体上，在 T2V 与 I2V 双设定下都超过 SOTA。

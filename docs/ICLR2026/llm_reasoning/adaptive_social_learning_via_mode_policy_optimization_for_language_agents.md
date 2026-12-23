@@ -13,13 +13,17 @@ tags:
   - "token efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Social Learning via Mode Policy Optimization for Language Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.02156](https://arxiv.org/abs/2505.02156)  
 **代码**: [https://github.com/MozerWang/AMPO](https://github.com/MozerWang/AMPO)  
 **领域**: LLM推理  
-**关键词**: social intelligence, adaptive reasoning, mode selection, reinforcement-learning, token efficiency
+**关键词**: social intelligence, adaptive reasoning, mode selection, reinforcement-learning, token efficiency  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/)  
 
 ## 一句话总结
 提出 Adaptive Social Learning（ASL）框架，设计四种层次化推理模式（从直觉回应到深度推演），并通过 AMPO 算法（融合模式级和样本级优势估计）让 LLM agent 根据社交场景复杂度自适应切换推理深度，在社交智能任务上比 GPT-4o 高 15.6%，比 GRPO 高 7.0% 且 token 用量减少 32.8%。

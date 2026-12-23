@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L1FUfBCL0c](https://openreview.net/forum?id=L1FUfBCL0c)  
 **代码**: 待确认（原文称源码将开源）  
 **领域**: 可解释性 / LLM 推理机制  
-**关键词**: Chain-of-Thought, Task Vector, 激活干预, 推理机制探测, 参数高效
+**关键词**: Chain-of-Thought, Task Vector, 激活干预, 推理机制探测, 参数高效  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/](https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/)  
 
 ## 一句话总结
 把一段 Chain-of-Thought（CoT）推理过程压缩成一个可直接加到隐藏状态上的「CoT 向量」，既能在几乎零开销下提升 LLM 多步推理（媲美 LoRA 但可训练参数少 3 个数量级），又能当成探针揭示出 LLM 推理被组织成「感知—推理—表达」三阶段的内部机制。

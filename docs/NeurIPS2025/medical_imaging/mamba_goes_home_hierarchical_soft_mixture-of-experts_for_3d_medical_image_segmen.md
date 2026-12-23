@@ -13,13 +13,17 @@ tags:
   - "层次化路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mamba Goes HoME: Hierarchical Soft Mixture-of-Experts for 3D Medical Image Segmentation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06363](https://arxiv.org/abs/2507.06363)  
 **代码**: [github.com/gmum/MambaHoME](https://github.com/gmum/MambaHoME)  
 **领域**: 医学图像  
-**关键词**: 3D医学图像分割, Mamba, Mixture-of-Experts, 状态空间模型, 层次化路由
+**关键词**: 3D医学图像分割, Mamba, Mixture-of-Experts, 状态空间模型, 层次化路由  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/](https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/)  
 
 ## 一句话总结
 提出Mamba-HoME架构，将层次化Soft MoE（HoME）与Mamba SSM结合，通过两级token路由机制实现局部-全局特征建模，在CT/MRI/US三种模态的3D医学图像分割任务上超越现有SOTA方法，同时保持线性计算复杂度。

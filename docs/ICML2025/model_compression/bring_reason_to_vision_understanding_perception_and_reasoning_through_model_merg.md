@@ -13,13 +13,17 @@ tags:
   - "层级分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05464](https://arxiv.org/abs/2505.05464)  
 **代码**: [https://github.com/shiqichen17/VLM_Merging](https://github.com/shiqichen17/VLM_Merging)  
 **领域**: 多模态VLM  
-**关键词**: 模型融合, VLM推理, 感知与推理解耦, 跨模态迁移, 层级分析
+**关键词**: 模型融合, VLM推理, 感知与推理解耦, 跨模态迁移, 层级分析  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/](https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/)  
 
 ## 一句话总结
 通过将数学推理 LLM 的参数与 VLM 的文本部分直接加权平均（模型融合），在无需训练的情况下将推理能力迁移到 VLM，并发现感知能力集中在前层、推理能力集中在中后层的层级分布规律。

@@ -13,13 +13,17 @@ tags:
   - "误差累积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Theoretical Understanding of In-Context Learning: Stability and Non-i.i.d. Generalisation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y8oiuzaAxl](https://openreview.net/forum?id=Y8oiuzaAxl)  
 **代码**: 无  
 **领域**: 学习理论 / 上下文学习  
-**关键词**: 上下文学习, 算法稳定性, 分布偏移, 泛化界, 误差累积
+**关键词**: 上下文学习, 算法稳定性, 分布偏移, 泛化界, 误差累积  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/](https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/)  
 
 ## 一句话总结
 本文在不假设 token 正交、不假设 i.i.d. 采样的现实条件下，用「算法稳定性 + 分布差异度量」两把工具，为非线性 Transformer 在 ICL（in-context learning）下的下一 token 预测推导出泛化误差界，揭示了优化配置与损失平滑度如何共同决定稳定性、训练/测试分布对齐如何决定可泛化性，并证明自回归预测长度若不加约束会导致误差累积乃至泛化崩溃。

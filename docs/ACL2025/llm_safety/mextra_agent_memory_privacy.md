@@ -13,6 +13,9 @@ tags:
   - "Agent安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Privacy Risks in LLM Agent Memory
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wangbo9719/MEXTRA](https://github.com/wangbo9719/MEXTRA)  
 **领域**: LLM Agent  
 **关键词**: Agent隐私, 记忆模块攻击, 黑盒攻击, 隐私提取, Agent安全  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/](https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/)  
 
 ## 一句话总结
 本文系统研究了 LLM Agent 记忆模块的隐私风险，提出 MEXTRA 黑盒记忆提取攻击，通过精心设计的定位-对齐攻击 prompt 和自动化多样 prompt 生成方法，在医疗和网购两种 Agent 上成功提取大量私人查询记录。

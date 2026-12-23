@@ -13,6 +13,9 @@ tags:
   - "KL正则RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAR RL Done Right: Tackling Asynchronous Policy Conflicts in Visual Autoregressive Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ByteVisionLab/NextFlow  
 **领域**: 图像生成 / 强化学习对齐  
 **关键词**: 视觉自回归(VAR)、GRPO、文本渲染、信用分配、KL正则RL  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/](https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/)  
 
 ## 一句话总结
 针对视觉自回归（VAR）模型逐尺度生成时各步「query token 数量」剧烈波动、直接套 GRPO 会产生异步策略冲突的问题，本文用「中间回报分段（VMR）+ 按 token 数归一化加权（PANW）+ 时空掩码传播（MP）」三件套改造 GRPO，在文本渲染任务上把 Nextflow 的词准确率从 0.55 拉到 0.78，并在扩散类基线中拿到 HPSv3 SOTA。

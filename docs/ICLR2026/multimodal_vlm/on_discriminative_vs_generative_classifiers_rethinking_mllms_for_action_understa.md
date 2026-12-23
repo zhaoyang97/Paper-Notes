@@ -13,13 +13,17 @@ tags:
   - "语义重叠"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Discriminative vs. Generative Classifiers: Rethinking MLLMs for Action Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ppceQOZrAX](https://openreview.net/forum?id=ppceQOZrAX)  
 **代码**: https://github.com/pangzhan27/GAD  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: MLLM、时序动作理解、判别式分类器、生成式分类器、语义重叠
+**关键词**: MLLM、时序动作理解、判别式分类器、生成式分类器、语义重叠  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/](https://papernotes.org/ICLR2026/multimodal_vlm/on_discriminative_vs_generative_classifiers_rethinking_mllms_for_action_understa/)  
 
 ## 一句话总结
 作者重新审视了"把 MLLM 当生成式分类器、自回归吐出动作标签"的主流做法，指出动作标签子词共享造成的语义重叠是它精度低的根因，转而用一个可学习 [CLS] token 把 MLLM 改造成判别式分类器，再用生成式建模作为辅助正则，提出 GAD（Generation-Assisted Discriminative）框架，在 5 个数据集、4 类时序动作理解任务上同时拿到更高精度和最高 3× 的推理加速。

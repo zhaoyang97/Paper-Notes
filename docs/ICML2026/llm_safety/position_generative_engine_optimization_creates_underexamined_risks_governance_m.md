@@ -13,6 +13,9 @@ tags:
   - "RAG 操纵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（立场论文）  
 **领域**: 安全  
 **关键词**: 生成引擎优化, 答案级治理, 隐性商业影响, 黑盒审计, RAG 操纵  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/](https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/)  
 
 ## 一句话总结
 这是一篇立场论文：当用户从"看排序列表"转向"看 LLM 合成答案"，搜索引擎优化(SEO)随之演化成**生成引擎优化(GEO)**——它在 RAG 式答案引擎的证据池和生成环节里施加影响；作者形式化出一条通用 GEO 流水线，据此指出三类被忽视的风险（影响力集中、隐性商业影响、学术-工业盲区），并呼吁"答案级治理"：更强的可争议性、高精度披露、对实质影响的黑盒审计、以及与部署对齐的曝光持久性度量。

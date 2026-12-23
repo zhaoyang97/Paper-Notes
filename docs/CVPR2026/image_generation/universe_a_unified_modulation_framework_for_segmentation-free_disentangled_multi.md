@@ -13,13 +13,17 @@ tags:
   - "免分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVerse: A Unified Modulation Framework for Segmentation-Free, Disentangled Multi-Concept Personalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Phung_UniVerse_A_Unified_Modulation_Framework_for_Segmentation-Free_Disentangled_Multi-Concept_Personalization_CVPR_2026_paper.html)  
 **代码**: 待确认（作者承诺开源代码与预训练模型）  
 **领域**: 图像生成 / 多概念个性化  
-**关键词**: 主体驱动生成、多概念个性化、Diffusion Transformer、调制（modulation）、免分割
+**关键词**: 主体驱动生成、多概念个性化、Diffusion Transformer、调制（modulation）、免分割  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/](https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/)  
 
 ## 一句话总结
 UniVerse 用一个统一的「参考条件提取器（RCE）」从**未经分割的真实照片**里，依据参考 prompt 同时抽出视觉条件隐变量和文本调制偏移量，在 Diffusion Transformer 上实现免分割、可解耦、可组合的多概念个性化生成，在 XVerseBench 与新提出的 UniVerseBench 上全面超过现有方法。

@@ -13,13 +13,17 @@ tags:
   - "在线自迭代对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TangoFlux: 用流匹配与 CLAP 排序偏好优化实现超快且忠实的文本到音频生成
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qgNs5NmQB7](https://openreview.net/forum?id=qgNs5NmQB7)  
 **代码**: https://tangoflux.github.io/ (有，含生成样例)  
 **领域**: 音频生成 / 文本到音频 / 流匹配 / 偏好优化  
-**关键词**: 文本到音频、整流流匹配、偏好优化、CLAP、在线自迭代对齐
+**关键词**: 文本到音频、整流流匹配、偏好优化、CLAP、在线自迭代对齐  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/](https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/)  
 
 ## 一句话总结
 TangoFlux 用一个 515M 参数的整流流匹配（rectified flow matching）模型，在 A40 上 3.7 秒就能生成 30 秒 44.1kHz 音频；并提出 CRPO——用 CLAP 作代理奖励、每轮在线生成自己的偏好对来做对齐，让小模型在客观与主观指标上都拿到文本到音频生成的 SOTA。

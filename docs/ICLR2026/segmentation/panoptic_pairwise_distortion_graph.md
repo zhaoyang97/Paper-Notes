@@ -13,6 +13,9 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panoptic Pairwise Distortion Graph
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [aismartperception.github.io/distortion-graph](https://aismartperception.github.io/distortion-graph/)  
 **代码**: 待确认  
 **领域**: 全景分割 / 图像质量评估 / 多模态VLM  
-**关键词**: 失真图、区域级评估、成对比较、全景分割、MLLM
+**关键词**: 失真图、区域级评估、成对比较、全景分割、MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/](https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/)  
 
 ## 一句话总结
 本文把场景图从"单图内"推广到"图像对之间"，提出**失真图（Distortion Graph, DG）**这一以区域为原子节点的结构化表示，并配套了 50 万对图像的区域级失真数据集 PANDASET、三档难度的基准 PANDABENCH 和一个 DETR 风格的轻量架构 PANDA；实验表明前沿 MLLM 在区域级失真比较上几乎等于随机猜，而 PANDA 在各档难度上全面领先，且把预测出的 DG 喂给 MLLM 当思维链能再激发约 15% 的涌现提升。

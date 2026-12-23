@@ -13,13 +13,17 @@ tags:
   - "文化传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language and Experience: A Computational Model of Social Learning in Complex Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UxDu3RFuDV](https://openreview.net/forum?id=UxDu3RFuDV)  
 **代码**: https://github.com/ccolas/language_and_experience  
 **领域**: 社会计算 / 认知建模 / Agent  
-**关键词**: 社会学习, 贝叶斯推断, 程序化世界模型, 心智理论, 文化传递
+**关键词**: 社会学习, 贝叶斯推断, 程序化世界模型, 心智理论, 文化传递  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/](https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/)  
 
 ## 一句话总结
 作者把"从经验学"（theory-based RL，对可执行的程序化世界模型做贝叶斯推断）和"从别人的话学"（把预训练大模型当成"说话人模型"，用它的似然把一句自然语言建议变成贝叶斯证据）统一进同一个推断框架，在 10 个视频游戏上证明：语言指导能让人和模型都学得更快、更少送命，并支持跨代知识累积与人机互教。

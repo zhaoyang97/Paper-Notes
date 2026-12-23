@@ -13,13 +13,17 @@ tags:
   - "多目标编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALE: Attribute-Leakage-free Editing for Text-based Image Editing
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.04715](https://arxiv.org/abs/2412.04715)  
 **代码**: [https://mtablo.github.io/ALE_Edit_page/](https://mtablo.github.io/ALE_Edit_page/)  
 **领域**: 图像生成  
-**关键词**: 文本引导图像编辑, 属性泄漏, EOS嵌入, 跨注意力遮蔽, 多目标编辑
+**关键词**: 文本引导图像编辑, 属性泄漏, EOS嵌入, 跨注意力遮蔽, 多目标编辑  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/](https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/)  
 
 ## 一句话总结
 揭示文本引导图像编辑中属性泄漏的根本原因是自回归文本编码器中 EOS 嵌入的语义纠缠，提出 ALE 框架通过目标受限嵌入(ORE)、区域引导交叉注意力遮蔽(RGB-CAM)和背景融合(BB)三个组件消除属性泄漏，并构建了专门的 ALE-Bench 评测基准。

@@ -13,6 +13,9 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AccDiffusion: An Accurate Method for Higher-Resolution Image Generation
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/lzhxmu/AccDiffusion](https://github.com/lzhxmu/AccDiffusion)  
 **领域**: 图像生成 / 扩散模型 / 高分辨率生成  
 **关键词**: 高分辨率图像生成, Patch-wise去噪, Cross-Attention引导, 目标重复消除, 免训练  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/](https://papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)  
 
 ## 一句话总结
 提出AccDiffusion，通过将全局文本prompt解耦为patch级别的内容感知prompt（利用cross-attention map判断每个词汇是否属于某patch），并引入带窗口交互的膨胀采样来改善全局一致性，在无需额外训练的情况下有效解决patch-wise高分辨率图像生成中的目标重复问题，在SDXL上实现了从2K到4K分辨率的无重复高质量图像外推。

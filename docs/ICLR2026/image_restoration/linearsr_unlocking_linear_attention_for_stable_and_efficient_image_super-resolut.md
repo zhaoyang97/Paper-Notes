@@ -14,13 +14,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinearSR: Unlocking Linear Attention for Stable and Efficient Image Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=41Pdz4r5aB](https://openreview.net/forum?id=41Pdz4r5aB)  
 **代码**: 待确认  
 **领域**: 图像复原 / 超分辨率（生成式 SR、扩散模型、高效注意力）  
-**关键词**: Linear Attention, Image Super-Resolution, Diffusion Transformer, Flow Matching, Mixture-of-Experts, 训练稳定性
+**关键词**: Linear Attention, Image Super-Resolution, Diffusion Transformer, Flow Matching, Mixture-of-Experts, 训练稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/](https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/)  
 
 ## 一句话总结
 LinearSR 首次把 O(N) 的线性注意力成功用到照片级真实感的扩散超分上，靠"拐点早停微调（ESGF）+ 基于 SNR 的专家混合（MoE）+ 标签引导（TAG）"三件套同时解决了线性注意力 SR 的训练崩溃、感知-失真权衡与引导信号选择三大难题，把 1024×1024 的核心扩散前向压到 0.036s（1-NFE SOTA）的同时拿到 SOTA 级感知质量。

@@ -13,6 +13,9 @@ tags:
   - "all-in-one"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundIR-v2: Optimizing Pre-Training Data Mixtures for Image Restoration Foundation Model
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/cschenxiang/FoundIR-v2  
 **领域**: 图像恢复 / 扩散模型  
 **关键词**: 图像恢复基础模型, 数据混合比例, 动态数据调度, MoE 扩散先验, all-in-one  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/](https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/)  
 
 ## 一句话总结
 FoundIR-v2 发现「不同恢复任务的训练数据混合比例」本身就是决定 all-in-one 图像恢复性能的关键变量，于是用一套「数据均衡调度（动态调比例）+ MoE 驱动的扩散调度器（动态分配任务自适应生成先验）」的双调度方案在 SDXL 上做生成式预训练，单模型覆盖 50+ 子任务并在多基准上超过现有 SOTA。

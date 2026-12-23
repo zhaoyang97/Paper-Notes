@@ -13,13 +13,17 @@ tags:
   - "few-shot learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional-ARC: Assessing Systematic Generalization in Abstract Spatial Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.01445](https://arxiv.org/abs/2504.01445)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: systematic generalization, meta-learning for compositionality, ARC, abstract reasoning, few-shot learning
+**关键词**: systematic generalization, meta-learning for compositionality, ARC, abstract reasoning, few-shot learning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/](https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/)  
 
 ## 一句话总结
 提出 Compositional-ARC 数据集评估模型在抽象空间推理中的系统性泛化能力——从已知基础几何变换（如平移、旋转）泛化到未见过的变换组合。一个仅 5.7M 参数的 MLC 训练的 encoder-decoder 模型在系统性任务上达到 78.26%，与 ARC Prize 2024 冠军的 8B 模型+TTT 持平，远超 GPT-4o、o3-mini 等（<3%）。

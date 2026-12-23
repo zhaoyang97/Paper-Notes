@@ -13,13 +13,17 @@ tags:
   - "几何内点判别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training for LiDAR Semantic Segmentation under Corruption via Geometric Inlier Discrimination
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Test-Time_Training_for_LiDAR_Semantic_Segmentation_under_Corruption_via_Geometric_CVPR_2026_paper.html)  
 **代码**: https://github.com/hskim617/GeoID  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: LiDAR语义分割、测试时训练、损坏鲁棒性、自监督、几何内点判别
+**关键词**: LiDAR语义分割、测试时训练、损坏鲁棒性、自监督、几何内点判别  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/](https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/)  
 
 ## 一句话总结
 本文提出 GeoID，一个面向 LiDAR 语义分割损坏鲁棒性的测试时训练框架：通过往点云里注入"离流形"合成噪声点、让模型在线区分"几何一致的真实内点"和"被人为位移的合成离群点"这一自监督任务来适应目标域，再配合双向不可靠点过滤（BiUPF）剔除模糊区域，在 SemanticKITTI-C / nuScenes-C 上把 mIoU 分别从 42.33/51.25 提到 46.96/56.73，稳定超过现有 TTA 基线。

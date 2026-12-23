@@ -13,13 +13,17 @@ tags:
   - "树注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-MTP: Leap Multi-Token Prediction Beyond Adjacent Context for Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17505](https://arxiv.org/abs/2505.17505)  
 **代码**: [https://github.com/Xiaohao-Liu/L-MTP](https://github.com/Xiaohao-Liu/L-MTP)  
 **领域**: LLM 推理加速, 多token预测  
-**关键词**: 跳跃预测, 推理效率, 推测解码, 多头预测, 树注意力
+**关键词**: 跳跃预测, 推理效率, 推测解码, 多头预测, 树注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/](https://papernotes.org/NeurIPS2025/llm_efficiency/l-mtp_leap_multi-token_prediction_beyond_adjacent_context_for_large_language_mod/)  
 
 ## 一句话总结
 

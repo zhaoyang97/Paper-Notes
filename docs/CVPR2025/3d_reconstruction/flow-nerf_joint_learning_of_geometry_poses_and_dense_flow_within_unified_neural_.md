@@ -13,13 +13,17 @@ tags:
   - "新视角流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-NeRF: Joint Learning of Geometry, Poses, and Dense Flow within Unified Neural Representations
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10464](https://arxiv.org/abs/2503.10464)  
 **代码**: [https://zhengxunzhi.github.io/flownerf/](https://zhengxunzhi.github.io/flownerf/)  
 **领域**: 重建与渲染  
-**关键词**: 神经辐射场, 无位姿NeRF, 光流, 联合优化, 新视角流
+**关键词**: 神经辐射场, 无位姿NeRF, 光流, 联合优化, 新视角流  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/](https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/)  
 
 ## 一句话总结
 提出 Flow-NeRF，首次在无位姿 NeRF 框架中将场景几何、相机位姿和密集光流作为统一的联合优化目标，通过共享点采样、位姿条件化双射映射和特征消息传递机制，在新视角合成和深度估计上大幅超越先前方法，同时首次定义并实现了新视角光流估计。

@@ -13,13 +13,17 @@ tags:
   - "细粒度诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChemEval: A Multi-level and Fine-grained Chemical Capability Evaluation for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JrqjSkEPrX](https://openreview.net/forum?id=JrqjSkEPrX)  
 **代码**: https://github.com/USTC-StarTeam/ChemEval  
 **领域**: LLM 评测 / 化学 AI / 多模态  
-**关键词**: 化学评测、分层 benchmark、领域 LLM、多模态化学、细粒度诊断
+**关键词**: 化学评测、分层 benchmark、领域 LLM、多模态化学、细粒度诊断  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/](https://papernotes.org/ICLR2026/llm_evaluation/chemeval_a_multi-level_and_fine-grained_chemical_capability_evaluation_for_large/)  
 
 ## 一句话总结
 ChemEval 把 LLM 的化学能力拆成「概念 → 文献 → 分子 → 推理」四级递进、13 个维度、62 个任务（含文本与多模态），用化学专家手工构建的 3160 道题做细粒度诊断，发现通用大模型擅长读文献、做不了深层化学推理，而化学专用模型懂术语却几乎丧失指令跟随能力。

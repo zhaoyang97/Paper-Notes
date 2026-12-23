@@ -13,13 +13,17 @@ tags:
   - "搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/the_surprising_difficulty_of_search_in_model-based_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/the_surprising_difficulty_of_search_in_model-based_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Surprising Difficulty of Search in Model-Based Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21306](https://arxiv.org/abs/2601.21306)  
 **代码**: https://github.com/facebookresearch/MRSQ  
 **领域**: 强化学习 / Model-Based RL / Planning  
-**关键词**: 模型预测控制, 价值过估计, 集成最小值, 模型为表示, 搜索
+**关键词**: 模型预测控制, 价值过估计, 集成最小值, 模型为表示, 搜索  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/the_surprising_difficulty_of_search_in_model-based_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/the_surprising_difficulty_of_search_in_model-based_reinforcement_learning/)  
 
 ## 一句话总结
 作者反直觉地指出 model-based RL 中搜索失败的根因不是模型不准，而是 MPC 行为策略与价值函数训练策略不一致引发的过估计偏差，并提出在 10 个价值函数集成上"取最小"的 MRS.Q 算法，在 50+ 个连续控制任务上稳定超过 TD-MPC2、BMPC、BOOM、SimbaV2 等 SOTA。

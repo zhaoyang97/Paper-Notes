@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Creative Generation on Stable Diffusion-based Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.23538](https://arxiv.org/abs/2503.23538)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 创意生成, Stable Diffusion, 特征放大, 去噪过程, 免训练
+**关键词**: 创意生成, Stable Diffusion, 特征放大, 去噪过程, 免训练  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/](https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/)  
 
 ## 一句话总结
 本文提出 C3（Creative Concept Catalyst），一种免训练方法，通过在 Stable Diffusion 的去噪过程中选择性放大特征来增强创意生成能力，并提供基于创意两个主要维度的放大因子选择指南。

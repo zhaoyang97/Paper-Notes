@@ -13,6 +13,9 @@ tags:
   - "不确定性估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Vote: Improving Zero-Shot LLM Reliability by Aggregating Semantic Neighborhoods
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM 评估 / 校准 / 零样本分类  
 **关键词**: 语义软最大、校准误差、约束解码、语义邻居、不确定性估计  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/](https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/)  
 
 ## 一句话总结
 这篇论文指出零样本 LLM 分类中的 constrained softmax 会丢掉标签同义词附近的概率质量，提出无需训练的 Semantic Softmax，把 top-K 词表 token 的“沉默投票”聚合回目标标签，从而显著降低 ECE 和 Brier Score 并提升 AUROC/F1。

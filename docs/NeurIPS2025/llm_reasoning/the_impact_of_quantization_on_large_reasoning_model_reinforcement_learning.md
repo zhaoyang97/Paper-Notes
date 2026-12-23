@@ -13,13 +13,17 @@ tags:
   - "QLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Quantization on Large Reasoning Model Reinforcement Learning
 
 **会议**: NeurIPS 2025 (Workshop: Efficient Reasoning)  
 **arXiv**: [2511.15694](https://arxiv.org/abs/2511.15694)  
 **代码**: [https://github.com/d-matrix-ai/rlquant](https://github.com/d-matrix-ai/rlquant)  
 **领域**: LLM推理  
-**关键词**: 量化, 推理模型, 强化学习, GRPO, QLoRA
+**关键词**: 量化, 推理模型, 强化学习, GRPO, QLoRA  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_impact_of_quantization_on_large_reasoning_model_reinforcement_learning/)  
 
 ## 一句话总结
 系统实验发现在大推理模型的 RL 训练中，量化感知训练（QAFT/STE）会损害推理能力，而训练后量化（PTQ）和 QLoRA 即使在 4-bit 精度下也能很好地保持推理性能，为实践者提供了"先全精度 RL、再 PTQ 量化"的推荐路线。

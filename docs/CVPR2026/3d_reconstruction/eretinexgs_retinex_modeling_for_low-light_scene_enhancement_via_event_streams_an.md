@@ -13,6 +13,9 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # eRetinexGS: Retinex Modeling for Low-Light Scene Enhancement via Event Streams and 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://zju-bmi-lab.github.io/eRetinexGS-homepage/ （未见开源 code 仓库）  
 **领域**: 重建与渲染  
 **关键词**: 低光增强, 事件相机, Retinex分解, 3D高斯泼溅, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/](https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/)  
 
 ## 一句话总结
 eRetinexGS 把"事件流 + 低光帧 + 多视角一致性"三者塞进同一个 3DGS 框架，让每个高斯显式存反射率和光照两个属性，再用事件信号引导 Retinex 分解、按置信度自适应融合两种模态，在极暗场景下重建出细节清晰、颜色准确的正常光辐射场，PSNR 比之前最好的事件+帧方法高出 5 dB 以上，还能 83 FPS 实时渲染。

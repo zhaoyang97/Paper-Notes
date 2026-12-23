@@ -13,13 +13,17 @@ tags:
   - "双向注意力融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_Event-based_Motion_Deblurring_with_Unpaired_Data_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 事件相机去模糊  
-**关键词**: 运动去模糊, 事件相机, 3D 高斯事件表示, 自适应采样, 双向注意力融合
+**关键词**: 运动去模糊, 事件相机, 3D 高斯事件表示, 自适应采样, 双向注意力融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_with_unpaired_data/)  
 
 > ⚠️ 本笔记基于缓存全文撰写。缓存正文标题为 *"Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations"*（作者来自北京工业大学/东南大学/南开大学），与 stub 文件名/CVF 链接里的 "with Unpaired Data" 不符，且全文未涉及"无配对数据"主题。**以正文实际内容为准**；若 CVF 链接对应的是另一篇论文，需另行核对。
 

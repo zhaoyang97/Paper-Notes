@@ -13,13 +13,17 @@ tags:
   - "三角单调SCM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exogenous Isomorphism for Counterfactual Identifiability
 
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.02212](https://arxiv.org/abs/2505.02212)  
 **代码**: [cyisk/tmscm](https://github.com/cyisk/tmscm)  
 **领域**: 因果推断 (Causal Inference)  
-**关键词**: 反事实可辨识性, Pearl因果层级, 外生同构, 结构因果模型, 三角单调SCM
+**关键词**: 反事实可辨识性, Pearl因果层级, 外生同构, 结构因果模型, 三角单调SCM  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/](https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "ProxyCoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context Reasoning Through Proxy-Based Chain-of-Thought Tuning
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/oaimli/ProxyCoT  
 **领域**: LLM 推理 / 长上下文 / Chain-of-Thought  
 **关键词**: 长上下文推理、代理上下文、CoT 蒸馏、RLVR、ProxyCoT  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/](https://papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/)  
 
 ## 一句话总结
 ProxyCoT 利用短而充分的 proxy context 先获得高质量推理轨迹，再把这些轨迹蒸馏到完整长上下文输入上，使 4B 模型在 SciTrek、HotpotQA 和 Loong 上显著提升长上下文推理，同时减少推理时 CoT token。

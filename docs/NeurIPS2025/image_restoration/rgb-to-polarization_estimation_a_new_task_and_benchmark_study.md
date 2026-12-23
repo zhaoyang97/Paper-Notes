@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGB-to-Polarization Estimation: A New Task and Benchmark Study
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13050](https://arxiv.org/abs/2505.13050)  
 **代码**: 待发布  
 **领域**: 计算机视觉 / 偏振成像  
-**关键词**: 偏振估计, Stokes参数, RGB图像, benchmark, 扩散模型
+**关键词**: 偏振估计, Stokes参数, RGB图像, benchmark, 扩散模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/](https://papernotes.org/NeurIPS2025/image_restoration/rgb-to-polarization_estimation_a_new_task_and_benchmark_study/)  
 
 ## 一句话总结
 

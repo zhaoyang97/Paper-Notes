@@ -13,6 +13,9 @@ tags:
   - "ArTST"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dialectal Coverage and Generalization in Arabic Speech Recognition
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [mbzuai-nlp/ArTST](https://github.com/mbzuai-nlp/ArTST)  
 **领域**: Audio & Speech / 语音识别  
 **关键词**: Arabic ASR, Dialectal Speech, Multi-Dialectal Pre-Training, Code-Switching, ArTST  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/](https://papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/)  
 
 ## 一句话总结
 

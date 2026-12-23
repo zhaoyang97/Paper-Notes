@@ -13,6 +13,9 @@ tags:
   - "3D-to-2D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Prior is All You Need: Cross-Task Few-shot 2D Gaze Estimation
 
 **会议**: CVPR 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: www.yihua.zone/work/gaze322  
 **领域**: LLM预训练  
 **关键词**: Gaze Estimation, Cross-Task, Few-shot, Differentiable Projection, 3D-to-2D  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/](https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/)  
 
 ## 一句话总结
 提出跨任务少样本2D视线估计——利用预训练3D视线模型作为先验，通过**基于物理的可微投影模块**（6个可学习屏幕参数）将3D视线方向投影到2D屏幕坐标，仅需10张标注图像即可在未知设备上适配2D视线估计，在MPIIGaze/EVE/GazeCapture上比EFE和IVGaze提升超25%。

@@ -13,6 +13,9 @@ tags:
   - "自车位姿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVGT: Driving Visual Geometry Transformer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/wzzheng/DVGT  
 **领域**: 自动驾驶  
 **关键词**: 视觉几何, 稠密点云重建, 自驾感知, 时空注意力, 自车位姿  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/](https://papernotes.org/CVPR2026/autonomous_driving/dvgt_driving_visual_geometry_transformer/)  
 
 ## 一句话总结
 DVGT 是一个面向自动驾驶的视觉几何 Transformer，输入一段无位姿的多帧多视角图像，端到端直接预测以首帧自车坐标系为基准的**度量尺度**全局稠密 3D 点云图与每帧自车位姿，无需相机内外参、无需事后用 LiDAR 对齐尺度，在五个驾驶数据集上同时超越通用几何模型（VGGT、CUT3R、MapAnything）和驾驶专用模型（Driv3R）。

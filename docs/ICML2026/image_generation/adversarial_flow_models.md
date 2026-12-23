@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Flow Models
 
 **会议**: ICML 2026  
 **arXiv**: [2511.22475](https://arxiv.org/abs/2511.22475)  
 **代码**: 论文末提到 "The code is available at this repository"（有）  
 **领域**: 图像生成 / 扩散与流匹配 / GAN  
-**关键词**: Adversarial Training, Flow Matching, 一步生成, Optimal Transport, DiT
+**关键词**: Adversarial Training, Flow Matching, 一步生成, Optimal Transport, DiT  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/](https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/)  
 
 ## 一句话总结
 作者在 GAN 训练目标上加一个最优传输正则 $\|G(z)-z\|^2$，把 GAN 的"任意搬运图"约束成 Wasserstein-2 最优搬运图，让纯 transformer 上的对抗训练第一次能稳定收敛并端到端做单步生成，ImageNet-256 上 1NFE FID 刷到 2.38（XL/2）和 1.94（112 层）。

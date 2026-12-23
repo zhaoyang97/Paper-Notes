@@ -13,13 +13,17 @@ tags:
   - "低资源训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Slamming: Training a Speech Language Model on One GPU in a Day
 
 **会议**: ACL 2025  
 **arXiv**: [2502.15814](https://arxiv.org/abs/2502.15814)  
 **代码**: [https://pages.cs.huji.ac.il/adiyoss-lab/slamming](https://pages.cs.huji.ac.il/adiyoss-lab/slamming)  
 **领域**: 音频/语音  
-**关键词**: Speech Language Model, 高效训练, 合成数据, DPO, 低资源训练
+**关键词**: Speech Language Model, 高效训练, 合成数据, DPO, 低资源训练  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/](https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/)  
 
 ## 一句话总结
 提出 Slam 训练配方，通过系统化的模型初始化、架构选择、合成数据、偏好优化等环节优化，在单张 A5000 GPU 上 24 小时内训练出性能媲美大规模 SLM 的语音语言模型。

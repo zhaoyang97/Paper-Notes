@@ -13,13 +13,17 @@ tags:
   - "执行忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Well Can Modern LLMs Act as Agent Cores in Radiology Environments?
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1000/)  
 **代码**: [https://github.com/MAGIC-AI4Med/RadABench](https://github.com/MAGIC-AI4Med/RadABench)  
 **领域**: 医学自然语言处理  
-**关键词**: 放射学智能体, 大语言模型核心, 模拟与真实双层评测, 自动化工具合成, 执行忠实度
+**关键词**: 放射学智能体, 大语言模型核心, 模拟与真实双层评测, 自动化工具合成, 执行忠实度  
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/](https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/)  
 
 ## 一句话总结
 本文提出包含理想化合成层与真实执行层的双层评测基准 RadA-BenchPlat，系统揭示大语言模型在放射学多模态工具编排中存在高层规划合理但底层执行漂移的脱节瓶颈，并验证了工作流脚手架与按需工具生成机制的边界与局限。

@@ -13,13 +13,17 @@ tags:
   - "少步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Diffusion Model Distillation
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.08871](https://arxiv.org/abs/2412.08871)  
 **代码**: [GitHub](https://github.com/geon-yeong/Distillation-pp)  
 **领域**: 扩散模型/图像生成  
-**关键词**: 扩散蒸馏, 推理时蒸馏, Score Distillation Sampling, 教师引导采样, 少步生成
+**关键词**: 扩散蒸馏, 推理时蒸馏, Score Distillation Sampling, 教师引导采样, 少步生成  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/](https://papernotes.org/ICCV2025/image_generation/inference-time_diffusion_model_distillation/)  
 
 ## 一句话总结
 

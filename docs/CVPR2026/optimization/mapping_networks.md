@@ -13,13 +13,17 @@ tags:
   - "过拟合抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/mapping_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/mapping_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Networks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sen_Mapping_Networks_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 优化 / 参数高效训练  
-**关键词**: 超网络, 元参数化, 权重流形, 隐向量, 过拟合抑制
+**关键词**: 超网络, 元参数化, 权重流形, 隐向量, 过拟合抑制  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/mapping_networks/](https://papernotes.org/CVPR2026/optimization/mapping_networks/)  
 
 ## 一句话总结
 本文提出 Mapping Networks——一种"元参数化"方法，用一个低维可训练隐向量 $z$（配合固定的、被 $z$ 调制的映射权重）来生成目标网络的全部参数，从而把训练从高维权重空间搬到低维隐空间，在图像分类、deepfake 检测、分割等任务上以约 500× 更少的可训练参数达到甚至超过原网络的精度，同时显著抑制过拟合。

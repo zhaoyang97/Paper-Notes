@@ -14,6 +14,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Position Encoding in Diffusion U-Net for Training-free High-resolution Image Generation
 
 **会议**: ICML 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像生成  
 **关键词**: 高分辨率图像生成, 位置编码, U-Net, 零填充, 训练无关方法, 扩散模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/](https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/)  
 
 ## 一句话总结
 

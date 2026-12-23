@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UtilGen: Utility-Centric Generative Data Augmentation with Dual-Level Task Adaptation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24262](https://arxiv.org/abs/2510.24262)  
 **代码**: 暂无  
 **领域**: 扩散模型 / 图像生成 / 数据增强  
-**关键词**: 数据增强, 任务效用, 扩散模型, 双层优化, DPO
+**关键词**: 数据增强, 任务效用, 扩散模型, 双层优化, DPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/](https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Reinforcement Learning with Uncertainty-Guided Diffusional Subgoals
 
 **会议**: ICML 2025  
 **arXiv**: [2505.21750](https://arxiv.org/abs/2505.21750)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 分层强化学习, 扩散模型, 高斯过程, 子目标生成, 不确定性
+**关键词**: 分层强化学习, 扩散模型, 高斯过程, 子目标生成, 不确定性  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/](https://papernotes.org/ICML2025/image_generation/hierarchical_reinforcement_learning_with_uncertainty-guided_diffusional_subgoals/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multi-modal Large Language Models via Progressive Consistency Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00515](https://arxiv.org/abs/2510.00515)  
 **代码**: [有](https://github.com/ZichenWen1/EPIC)  
 **领域**: 多模态VLM  
-**关键词**: 多模态LLM, 视觉token压缩, 渐进式蒸馏, 一致性蒸馏, 推理效率
+**关键词**: 多模态LLM, 视觉token压缩, 渐进式蒸馏, 一致性蒸馏, 推理效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/](https://papernotes.org/NeurIPS2025/multimodal_vlm/efficient_multi-modal_large_language_models_via_progressive_consistency_distilla/)  
 
 ## 一句话总结
 

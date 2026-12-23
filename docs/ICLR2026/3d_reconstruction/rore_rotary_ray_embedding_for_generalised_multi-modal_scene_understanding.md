@@ -13,6 +13,9 @@ tags:
   - "RGB-热成像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoRE: Rotary Ray Embedding for Generalised Multi-Modal Scene Understanding
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目页](https://roboticimaging.github.io/RoRE)  
 **代码**: https://roboticimaging.github.io/RoRE (有)  
 **领域**: 重建与渲染  
-**关键词**: 射线编码, RoPE, 多模态场景理解, 相机几何泛化, RGB-热成像
+**关键词**: 射线编码, RoPE, 多模态场景理解, 相机几何泛化, RGB-热成像  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/](https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/)  
 
 ## 一句话总结
 RoRE 把图像 patch 直接编码成一条「射线」并通过可学习的旋转式位置编码（RoPE）注入 Transformer，再配合非对称旋转和模态共享的射线嵌入，让**同一个网络**能无重训练地处理透视、鱼眼、RGB-热成像等任意相机几何与模态，显著提升跨几何/跨模态的泛化与一致性。

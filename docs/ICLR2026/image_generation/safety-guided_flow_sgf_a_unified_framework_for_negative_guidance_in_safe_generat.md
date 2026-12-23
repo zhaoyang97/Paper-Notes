@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety-Guided Flow (SGF): A Unified Framework for Negative Guidance in Safe Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EA80Zib9UI](https://openreview.net/forum?id=EA80Zib9UI)  
 **代码**: 无  
 **领域**: 扩散模型 / 安全生成  
-**关键词**: 负向引导, MMD 势函数, 控制屏障函数, 临界时间窗口, 流匹配
+**关键词**: 负向引导, MMD 势函数, 控制屏障函数, 临界时间窗口, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/](https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/)  
 
 ## 一句话总结
 本文用一个基于最大均值差异（MMD）势函数的能量框架统一了两种"负向引导"安全生成方法（Shielded Diffusion 与 Safe Denoiser），并借助控制屏障函数（CBF）理论从数学上证明了：负向引导只需在去噪早期的"临界时间窗口"内施加、之后衰减到零，就能在保证安全的同时维持图像质量。

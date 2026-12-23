@@ -13,13 +13,17 @@ tags:
   - "long-to-short"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A*-Thought: Efficient Reasoning via Bidirectional Compression for Low-Resource Settings
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24550](https://arxiv.org/abs/2505.24550)  
 **代码**: [GitHub](https://github.com/AI9Stars/AStar-Thought)  
 **领域**: LLM推理 / 模型压缩  
-**关键词**: reasoning efficiency, CoT compression, A* search, bidirectional importance, long-to-short
+**关键词**: reasoning efficiency, CoT compression, A* search, bidirectional importance, long-to-short  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/](https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/)  
 
 ## 一句话总结
 提出 A*-Thought——基于 A* 搜索算法的 CoT 压缩框架，通过双向重要性评分（BIS）衡量每个推理步骤对问题和答案的相关性，结合路径级 A* 搜索在指数级搜索空间中高效找到最紧凑的推理路径，在 512 token 预算下将 QwQ-32B 准确率提升 2.39 倍，在 4096 token 预算下减少约 50% 输出 token 且几乎不损失准确率。

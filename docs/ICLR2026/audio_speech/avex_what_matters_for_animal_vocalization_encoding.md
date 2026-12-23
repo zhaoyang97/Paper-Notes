@@ -14,6 +14,9 @@ tags:
   - "跨物种泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVEX: What Matters for Animal Vocalization Encoding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/earthspecies/avex](https://github.com/earthspecies/avex)  
 **领域**: 音频与语音 / 生物声学表示学习  
 **关键词**: 生物声学、动物发声、自监督预训练、监督后训练、通用音频编码器、跨物种泛化  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/](https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/)  
 
 ## 一句话总结
 这是一篇大规模实证研究：作者系统性地拆解了"训练一个能泛化的生物声学编码器到底什么最重要"，结论是**在「多样化生物声学+通用音频」混合数据上先自监督预训练、再监督后训练**这一两阶段配方在分布内外都最强，并在 26 个数据集、四类任务上刷新了 SOTA。

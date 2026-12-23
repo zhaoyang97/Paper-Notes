@@ -13,13 +13,17 @@ tags:
   - "目标条件行为克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Predictive Representations for Combinatorial Generalization in Behavioral Cloning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FkeURAdA0h](https://openreview.net/forum?id=FkeURAdA0h)  
 **论文**: [Project Page](https://self-pred-bc.github.io/)  
 **领域**: 自监督表示学习 / 行为克隆 / 强化学习  
-**关键词**: 后继表示, 自预测表示, BYOL, 组合泛化, 目标条件行为克隆
+**关键词**: 后继表示, 自预测表示, BYOL, 组合泛化, 目标条件行为克隆  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/](https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/)  
 
 ## 一句话总结
 针对目标条件行为克隆（GCBC）无法"拼接"novel 状态-目标对的组合泛化缺陷，本文提出 BYOL-γ：一个用几何分布采样未来状态、从而逼近后继度量（successor measure）的自预测表示学习目标，作为 BC 的辅助损失既不需要 TD 学习也不需要负样本，在 OGBench 拼接任务上平均成功率超过所有对比方法。

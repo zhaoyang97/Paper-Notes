@@ -13,13 +13,17 @@ tags:
   - "动画过渡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Looking in the Mirror: A Faithful Counterfactual Explanation Method for Interpreting Deep Image Classification Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.16822](https://arxiv.org/abs/2509.16822)  
 **代码**: [https://github.com/AIML-MED/Mirror-CFE](https://github.com/AIML-MED/Mirror-CFE)  
 **领域**: 可解释AI/反事实解释  
-**关键词**: 反事实解释, 决策边界, 忠实性解释, 分类器可解释性, 动画过渡
+**关键词**: 反事实解释, 决策边界, 忠实性解释, 分类器可解释性, 动画过渡  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/](https://papernotes.org/ICCV2025/image_generation/looking_in_the_mirror_a_faithful_counterfactual_explanation_method_for_interpret/)  
 
 ## 一句话总结
 

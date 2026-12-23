@@ -13,13 +13,17 @@ tags:
   - "Grokking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quiet Feature Learning in Algorithmic Tasks
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.03997](https://arxiv.org/abs/2505.03997)  
 **代码**: [https://github.com/prudhvirajn/quiet-feature-learning-in-algorithmic-tasks](https://github.com/prudhvirajn/quiet-feature-learning-in-algorithmic-tasks)  
 **领域**: 深度学习理论 / 涌现  
-**关键词**: 相变, 隐式特征, 算法任务, 损失平台, Grokking
+**关键词**: 相变, 隐式特征, 算法任务, 损失平台, Grokking  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/](https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/)  
 
 ## 一句话总结
 在 10 个算法任务（18,544 次训练运行，$10^9$-$10^{16}$ FLOPs）上发现，Transformer 的损失平台期并非学习停滞——模型在此期间悄悄学习了"安静特征"（中间算法子程序），这些特征不直接降低输出损失但对最终性能因果必要（消融后准确率下降 41-75%）。这挑战了用损失曲线判断训练进展的常规做法。

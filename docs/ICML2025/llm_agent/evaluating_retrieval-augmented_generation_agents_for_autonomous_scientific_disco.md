@@ -13,13 +13,17 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics
 
 **会议**: ICML 2025  
 **arXiv**: [2507.07155](https://arxiv.org/abs/2507.07155)  
 **代码**: [https://github.com/CMBAgents/scirag](https://github.com/CMBAgents/scirag)  
 **领域**: LLM Agent  
-**关键词**: RAG, 科学发现, 天体物理, 基准评测, LLM-as-a-Judge
+**关键词**: RAG, 科学发现, 天体物理, 基准评测, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/](https://papernotes.org/ICML2025/llm_agent/evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/)  
 
 ## 一句话总结
 本文构建了宇宙学领域的 RAG 评测基准 CosmoPaperQA（105 个专家 QA 对），系统评估了 9 种 RAG agent 配置（涵盖商业 API、混合架构、学术工具），发现 OpenAI RAG 方案以 91.4% 准确率领先，并校准了可替代人工评审的 LLM-as-a-Judge 系统。

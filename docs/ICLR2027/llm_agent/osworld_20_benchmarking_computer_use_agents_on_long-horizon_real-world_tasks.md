@@ -13,6 +13,9 @@ tags:
   - "智能体安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ddJW429f5j](https://openreview.net/forum?id=ddJW429f5j)  
 **论文**: [Project Website](https://osworld-v2.xlang.ai)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体, 长程任务评测, 多应用工作流, 动态环境, 智能体安全
+**关键词**: 计算机使用智能体, 长程任务评测, 多应用工作流, 动态环境, 智能体安全  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/](https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/)  
 
 ## 一句话总结
 本文提出面向真实长程专业工作流的计算机使用评测基准 OSWorld 2.0（包含 108 个跨应用任务与 31 个自托管 Web 服务，人类操作中位耗时约 1.6 小时），在 500 步预算下即便最强的 Claude Opus 4.8（最大思考深度 + 批处理工具调用）严格二值完成率也仅为 20.6%（部分得分 54.8%），暴露出当前前沿智能体在隐式状态恢复、动态环境响应、自我纠错与执行安全上的深层瓶颈。

@@ -13,13 +13,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LC-QAT: Data-Efficient 2-Bit QAT for LLMs via Linear-Constrained Vector Quantization
 
 **会议**: ICML2026  
 **arXiv**: [2606.10531](https://arxiv.org/abs/2606.10531)  
 **代码**: 待确认  
 **领域**: 模型压缩 / LLM 量化  
-**关键词**: 2-bit 量化, 向量量化, QAT, 线性约束码本, 数据高效
+**关键词**: 2-bit 量化, 向量量化, QAT, 线性约束码本, 数据高效  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/](https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/)  
 
 ## 一句话总结
 LC-QAT 用一个"共享线性变换 + 离散整数向量"的参数化把向量量化（VQ）的码本查表改写成可微的取整-投影操作，从而让 2-bit VQ 第一次能端到端 QAT，并借助高质量的 PTQ 初始化只用 0.1%–10% 的训练数据就追平甚至超过现有 SOTA 量化方法。

@@ -13,13 +13,17 @@ tags:
   - "CuTeDSL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19269](https://arxiv.org/abs/2605.19269)  
 **代码**: [https://github.com/HanGuo97/coda-kernels](https://github.com/HanGuo97/coda-kernels)  
 **领域**: 模型压缩  
-**关键词**: GEMM-Epilogue, 算子融合, 显存带宽受限, Transformer加速, CuTeDSL
+**关键词**: GEMM-Epilogue, 算子融合, 显存带宽受限, Transformer加速, CuTeDSL  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/](https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/)  
 
 ## 一句话总结
 本文提出面向 Transformer 的 GPU 算子抽象 CODA，将非注意力计算通过代数重参数化重写为固定 GEMM 主循环与可组合 Epilogue 原语程序，消除中间张量的显存反复搬运。

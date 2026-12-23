@@ -13,13 +13,17 @@ tags:
   - "无人机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TDCNet: Spatio-Temporal Context Learning with Temporal Difference Convolution for Moving IRSTD
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09352](https://arxiv.org/abs/2511.09352)  
 **代码**: [https://github.com/IVPLaboratory/TDCNet](https://github.com/IVPLaboratory/TDCNet)  
 **领域**: 遥感 / 红外目标检测  
-**关键词**: 红外小目标检测, 时间差分卷积, 重参数化, 时空注意力, 无人机
+**关键词**: 红外小目标检测, 时间差分卷积, 重参数化, 时空注意力, 无人机  
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/](https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/)  
 
 ## 一句话总结
 提出 TDCNet，将时间差分和 3D 卷积融合为统一的时间差分卷积 (TDC)，通过重参数化实现推理零额外开销，配合 TDC 引导的时空注意力，在自建 IRSTD-UAV 数据集上 F1 达 97.12%（AP50 93.83%），同时发布 15,106 帧真实红外无人机数据集。

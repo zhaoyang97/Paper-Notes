@@ -13,13 +13,17 @@ tags:
   - "value alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cultural_learning-based_culture_adaptation_of_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cultural_learning-based_culture_adaptation_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultural Learning-Based Culture Adaptation of Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2504.02953](https://arxiv.org/abs/2504.02953)  
 **代码**: [https://github.com/UKPLab/CLCA](https://github.com/UKPLab/CLCA)  
 **领域**: LLM/NLP  
-**关键词**: cultural adaptation, cultural learning, role-playing, social interaction, value alignment
+**关键词**: cultural adaptation, cultural learning, role-playing, social interaction, value alignment  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cultural_learning-based_culture_adaptation_of_language_models/](https://papernotes.org/ACL2025/llm_nlp/cultural_learning-based_culture_adaptation_of_language_models/)  
 
 ## 一句话总结
 提出 CLCA 框架，借鉴文化学习理论，通过模拟社会交互生成文化适配对话数据，结合意图理解进行多任务训练，在 World Values Survey 上显著提升多种 LLM 的文化价值观对齐。

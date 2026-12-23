@@ -13,13 +13,17 @@ tags:
   - "跨模态冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-StanceDet: Retrieval-Augmented Multi-modal Multi-agent Stance Detection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.27934](https://arxiv.org/abs/2604.27934)  
 **代码**: https://github.com/luweihai/MM-StanceDet  
 **领域**: 多模态立场检测 / Multi-agent / RAG  
-**关键词**: 多模态立场检测、检索增强、多智能体辩论、自我反思、跨模态冲突
+**关键词**: 多模态立场检测、检索增强、多智能体辩论、自我反思、跨模态冲突  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/](https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/)  
 
 ## 一句话总结
 作者把多模态立场检测重构成一个 4 阶段 multi-agent pipeline——CLIP 检索相似样本提供 few-shot CoT、文本/图像/跨模态冲突 3 个专家 agent 各自分析、3 个立场（支持/反对/中立）的 debater agent 互相辩论、最后一个 adjudicator agent 做 self-reflection 出最终标签，5 个数据集上 in-target 和 zero-shot 都超过包括 GPT-4V、TMPT、MV-Debate 在内的强 baseline。

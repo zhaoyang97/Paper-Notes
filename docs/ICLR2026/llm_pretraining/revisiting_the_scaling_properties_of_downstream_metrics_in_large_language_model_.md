@@ -13,13 +13,17 @@ tags:
   - "pass@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YnJ2s4WeNF](https://openreview.net/forum?id=YnJ2s4WeNF)  
 **代码**: https://github.com/apple/ml-scaling-downstream-metrics  
 **领域**: LLM预训练 / Scaling Laws  
-**关键词**: 下游指标 scaling law、幂律、直接预测、两阶段法、pass@k
+**关键词**: 下游指标 scaling law、幂律、直接预测、两阶段法、pass@k  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/](https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/)  
 
 ## 一句话总结
 本文挑战「下游 benchmark 准确率不可预测」的成见，提出**直接**从训练 FLOPs 建模下游准确率的两参数幂律 $-\log Q = A/C^{\alpha}$，并扩展到不同 token-参数比与重复采样 pass@k；在最大 17B 参数、350B token 的网格实验上证明它比经典的「先预测代理指标再映射到准确率」的两阶段法外推更准、更稳。

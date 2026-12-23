@@ -13,13 +13,17 @@ tags:
   - "临床推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.17101](https://arxiv.org/abs/2605.17101)  
 **代码**: 无  
 **领域**: 医疗NLP  
-**关键词**: 医学问答, 多智能体RAG, 自演化检索, 证据链构建, 临床推理
+**关键词**: 医学问答, 多智能体RAG, 自演化检索, 证据链构建, 临床推理  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/](https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/)  
 
 ## 一句话总结
 提出 SEMA-RAG，一种自演化多智能体 RAG 框架，通过三个专职智能体（解释器、探索器、仲裁器）模拟临床推理的分阶段工作流，在 5 个医学 QA 基准上平均超越最强基线 +6.46 个准确率点。

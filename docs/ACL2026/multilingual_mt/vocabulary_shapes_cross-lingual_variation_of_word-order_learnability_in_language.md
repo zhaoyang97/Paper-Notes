@@ -13,13 +13,17 @@ tags:
   - "语言类型学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Shapes Cross-Lingual Variation of Word-Order Learnability in Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2603.19427](https://arxiv.org/abs/2603.19427)  
 **代码**: https://gitlab.gwdg.de/huds/projects/shuffle/-/tree/v1.0.2  
 **领域**: 多语言翻译  
-**关键词**: 词序可学习性, 多语言建模, 词表结构, Mallows排列, 语言类型学
+**关键词**: 词序可学习性, 多语言建模, 词表结构, Mallows排列, 语言类型学  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/](https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/)  
 
 ## 一句话总结
 本文用 Mallows 模型生成 10 种欧洲语言的连续词序扰动谱，训练小型自回归 LM 后发现：词序越不规则越难学，但跨语言差异主要由词表覆盖、句长和形态复杂度解释，而不是简单的自由/固定词序标签。

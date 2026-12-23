@@ -13,6 +13,9 @@ tags:
   - "开放域问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=BzSjz4MgZ3](https://openreview.net/forum?id=BzSjz4MgZ3)  
 **代码**: [https://github.com/gczhu/CoCA](https://github.com/gczhu/CoCA)  
 **领域**: LLM对齐  
-**关键词**: 评分细则强化学习、信用分配、GRPO、大语言模型后训练、开放域问答
+**关键词**: 评分细则强化学习、信用分配、GRPO、大语言模型后训练、开放域问答  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/)  
 
 ## 一句话总结
 针对开放域任务中基于评分细则（rubric）的强化学习将多维评判压缩为单一标量并均匀分配给所有 token 的问题，本文提出 CoCA 框架，先通过组内相对结果分解出带符号的细则级信用预算，再利用细则条件化的 next-token 分布偏移（JSD）将其定向分配到相关 token，在医学与科学 7 个基准上比标准方法平均提升 4.2%。

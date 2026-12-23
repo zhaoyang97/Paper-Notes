@@ -13,13 +13,17 @@ tags:
   - "Python"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Pretraining Code in LLMs: A Syntax-Aware Attribution Approach
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07033](https://arxiv.org/abs/2511.07033)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 成员推断攻击, 代码版权, 语法感知, 预训练数据检测, Python
+**关键词**: 成员推断攻击, 代码版权, 语法感知, 预训练数据检测, Python  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/](https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/)  
 
 ## 一句话总结
 提出SynPrune——首个语法感知的代码成员推断攻击方法，通过识别47种Python语法约定并在计算成员推断分数时剪除语法决定的token（仅保留反映作者特征的token），平均AUROC提升15.4%，可有效检测代码LLM的预训练数据归属。

@@ -13,6 +13,9 @@ tags:
   - "自相似性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASR: A Robust Cyclic Framework for Arbitrary Large-Scale Super-Resolution with Distribution Alignment and Self-Similarity Awareness
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提供）  
 **领域**: 图像恢复 / 超分辨率  
 **关键词**: 任意尺度超分, 循环放大, 分布漂移, 超像素对齐, 自相似性  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/](https://papernotes.org/CVPR2026/image_restoration/casr_a_robust_cyclic_framework_for_arbitrary_large-scale_super-resolution_with_d/)  
 
 ## 一句话总结
 CASR 把"任意大倍率超分"拆成一连串"始终落在训练分布内"的小倍率放大循环，用一个单模型反复迭代，并配两个模块（超像素结构对齐 SSAM 抑制循环中的分布漂移、自相似感知精修 SARM 保证分块重建的纹理一致），在 ×8~×30 极端放大下 LPIPS / MUSIQ 等感知指标大幅领先现有任意尺度方法。

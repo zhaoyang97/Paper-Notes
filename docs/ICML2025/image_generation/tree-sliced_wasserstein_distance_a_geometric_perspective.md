@@ -13,13 +13,17 @@ tags:
   - "生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-Sliced Wasserstein Distance: A Geometric Perspective
 
 **会议**: ICML2025  
 **arXiv**: [2406.13725](https://arxiv.org/abs/2406.13725)  
 **代码**: [GitHub](https://github.com/mint-vu/TSW-SL)  
 **领域**: 图像生成  
-**关键词**: Sliced Wasserstein, 树度量, Radon 变换, 最优传输, 生成模型
+**关键词**: Sliced Wasserstein, 树度量, Radon 变换, 最优传输, 生成模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/)  
 
 ## 一句话总结
 

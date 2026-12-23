@@ -15,6 +15,9 @@ tags:
   - "后训练优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spend Wisely: Maximizing Post-Training Gains in Iterative Synthetic Data Bootstrapping
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -23,6 +26,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像复原  
 **关键词**: 合成数据, 迭代自举, 预算分配策略, 指数增长策略, 扩散模型, 大语言模型, 后训练优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/](https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/)  
 
 ## 一句话总结
 

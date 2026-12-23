@@ -13,13 +13,17 @@ tags:
   - "gossip协议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Privacy Guarantees for Decentralized Learning via Matrix Factorization
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.17480](https://arxiv.org/abs/2510.17480)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 去中心化学习, 矩阵分解, 差分隐私, 相关噪声, gossip协议
+**关键词**: 去中心化学习, 矩阵分解, 差分隐私, 相关噪声, gossip协议  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/](https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/)  
 
 ## 一句话总结
 将去中心化学习（DL）中的多种算法和信任模型统一建模为矩阵分解（MF）机制，推广隐私保证到更一般的矩阵类型，并提出 MAFALDA-SGD 算法通过优化噪声相关性在合成和真实图拓扑上显著优于现有方法。

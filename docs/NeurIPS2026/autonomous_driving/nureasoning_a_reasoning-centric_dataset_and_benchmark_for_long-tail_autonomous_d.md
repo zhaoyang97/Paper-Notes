@@ -12,6 +12,9 @@ tags:
   - "轨迹规划评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.31572](https://arxiv.org/abs/2605.31572) [https://openreview.net/forum?id=WDTaPI01Fw](https://openreview.net/forum?id=WDTaPI01Fw)  
 **代码**: [https://nureasoning.github.io/](https://nureasoning.github.io/)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶、长尾场景、多模态推理、视觉语言动作模型 (VLA)、轨迹规划评测
+**关键词**: 自动驾驶、长尾场景、多模态推理、视觉语言动作模型 (VLA)、轨迹规划评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/](https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/)  
 
 ## 一句话总结
 针对端到端自动驾驶在长尾场景中泛化能力弱的问题，本文提出了首个覆盖2万个长尾真实驾驶片段、包含空间-决策-反事实三维密集推理标注的数据集 nuReasoning 与规划评测基准，并证明推理监督能显著提升 VLA 模型的下游规划安全性。

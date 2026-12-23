@@ -12,12 +12,16 @@ tags:
   - "熵优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Prototypes for Test-time Adaptive Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Mixture_of_Prototypes_for_Test-time_Adaptive_Segmentation_CVPR_2026_paper.html)  
 **领域**: 语义分割 / 测试时自适应  
-**关键词**: 测试时自适应, 语义分割, 混合专家(MoE), 原型聚类, 熵优化
+**关键词**: 测试时自适应, 语义分割, 混合专家(MoE), 原型聚类, 熵优化  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/](https://papernotes.org/CVPR2026/segmentation/mixture_of_prototypes_for_test-time_adaptive_segmentation/)  
 
 ## 一句话总结
 把传统 TTA-Seg 里"每类一个原型"的做法升级为"每类一簇专家"——用 K-means 把源域类内原型聚成多个专家、用门控网络按样本动态加权融合，并用 min-max 熵优化只更新门控，在 Cityscapes→ACDC、GTA5→真实 等基准上刷出 TTA / 持续 TTA 新 SOTA。

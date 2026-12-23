@@ -13,13 +13,17 @@ tags:
   - "Isotonic Regression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines
 
 **会议**: ECCV 2024 (Oral)  
 **arXiv**: [2405.20459](https://arxiv.org/abs/2405.20459)  
 **代码**: [https://github.com/fiveai/detection_calibration](https://github.com/fiveai/detection_calibration)  
 **领域**: 目标检测 / 模型校准  
-**关键词**: 目标检测校准, 后处理校准, D-ECE, Platt Scaling, Isotonic Regression
+**关键词**: 目标检测校准, 后处理校准, D-ECE, Platt Scaling, Isotonic Regression  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)  
 
 ## 一句话总结
 

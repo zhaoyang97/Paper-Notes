@@ -13,6 +13,9 @@ tags:
   - "查询驱动检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/DMiC-Lab-HFUT/Relink)  
 **领域**: NLP理解 / 知识图谱  
 **关键词**: GraphRAG, 动态知识图谱, 多跳推理, 证据图构建, 查询驱动检索  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/](https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/)  
 
 ## 一句话总结
 提出从"先构建再推理"到"边推理边构建"的GraphRAG范式转变，通过Relink框架动态构建查询特定的证据图——结合高精度KG骨架和高召回潜在关系池，用查询驱动的排序器统一评估、按需补全缺失路径并过滤干扰事实——在5个多跳QA基准上平均提升EM 5.4%和F1 5.2%。

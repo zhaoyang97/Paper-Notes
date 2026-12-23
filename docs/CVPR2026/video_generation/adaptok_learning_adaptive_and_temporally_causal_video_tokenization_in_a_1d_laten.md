@@ -13,6 +13,9 @@ tags:
   - "整数规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdapTok: Learning Adaptive and Temporally Causal Video Tokenization in a 1D Latent Space
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/VisionXLab/AdapTok  
 **领域**: 视频生成 / 视频 Tokenizer  
 **关键词**: 视频 tokenization, 1D 隐空间, 时序因果, 自适应 token 分配, 整数规划  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/](https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/)  
 
 ## 一句话总结
 AdapTok 把视频编码成一段**时序因果的 1D 离散 token 序列**，训练时按块随机丢弃尾部 token 学到"可变长度"表征，再用一个打分器预测"某块用 N 个 token 时的重建质量"，推理时用整数线性规划在固定总预算下把 token 按内容复杂度动态分配给不同帧/不同样本，从而在 UCF-101 上用更少 token 拿到 rFVD=28 的重建并显著提升自回归视频生成质量。

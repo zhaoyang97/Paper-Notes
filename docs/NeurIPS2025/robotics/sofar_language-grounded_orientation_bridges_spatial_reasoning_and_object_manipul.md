@@ -13,6 +13,9 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -20,7 +23,8 @@ tags:
 **作者**: Zekun Qi, Wenyao Zhang, Yufei Ding, Runpei Dong 等 (清华大学, 上海交大, Galbot, 北京大学, UIUC, 上海科技大学)
 **代码**: [SoFar](https://github.com/SoFar-LGO/SoFar)  
 **领域**: 机器人  
-**关键词**: semantic orientation, 6-DoF manipulation, spatial reasoning, 3D scene graph, point cloud
+**关键词**: semantic orientation, 6-DoF manipulation, spatial reasoning, 3D scene graph, point cloud  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/](https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/)  
 
 ## 一句话总结
 提出"语义朝向"(Semantic Orientation)概念，用自然语言描述物体方向（如 USB 的"插入方向"、杯子的"把手方向"），构建 OrienText300K 大规模数据集训练 PointSO 模型实现零样本朝向预测，并集成为 SoFar 系统实现 6-DoF 场景理解与机器人操作。

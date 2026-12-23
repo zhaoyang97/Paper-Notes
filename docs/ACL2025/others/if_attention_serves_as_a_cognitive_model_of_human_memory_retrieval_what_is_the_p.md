@@ -12,13 +12,17 @@ tags:
   - "阅读时间预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # If Attention Serves as a Cognitive Model of Human Memory Retrieval, What is the Plausible Memory Representation?
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11469](https://arxiv.org/abs/2502.11469)  
 **代码**: [有 (GitHub)](https://github.com/osekilab/TG-NAE)  
 **领域**: 计算心理语言学 / NLP  
-**关键词**: Attention, 人类记忆检索, Transformer Grammar, 句法结构, 阅读时间预测
+**关键词**: Attention, 人类记忆检索, Transformer Grammar, 句法结构, 阅读时间预测  
+**网页版**: [https://papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/](https://papernotes.org/ACL2025/others/if_attention_serves_as_a_cognitive_model_of_human_memory_retrieval_what_is_the_p/)  
 
 ## 一句话总结
 

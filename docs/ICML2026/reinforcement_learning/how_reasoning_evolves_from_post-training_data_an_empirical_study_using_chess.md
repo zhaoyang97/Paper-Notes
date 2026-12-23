@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Reasoning Evolves from Post-Training Data: An Empirical Study Using Chess
 
 **会议**: ICML 2026  
 **arXiv**: [2604.05134](https://arxiv.org/abs/2604.05134)  
 **代码**: https://github.com/(lang-chess) (有)  
 **领域**: 强化学习 / LLM 推理 / 可验证 RL  
-**关键词**: SFT-to-RL, 推理忠实性, 国象推理, 信息密度, GRPO
+**关键词**: SFT-to-RL, 推理忠实性, 国象推理, 信息密度, GRPO  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/](https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/)  
 
 ## 一句话总结
 作者把"训 LLM 学下国际象棋"当成可验证 RL 的干净实验台，系统比对 6 类自制 SFT 数据集对 RL 的影响，发现"直接预测最佳一步 (Best Move)"得最高分但 RL 后产生不忠实推理，"预测多步最佳走法 (Best Line)"性能相当但 RL 更稳、推理更忠实；并提炼出三条可用 SFT-checkpoint 预测 RL 终局性能的指标，最终用 7B 模型在多个国象 benchmark 上超过 gpt-oss-120b。

@@ -13,13 +13,17 @@ tags:
   - "LLM微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-Code Generation for Modular Building Layouts in Building Information Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23713](https://arxiv.org/abs/2509.23713)  
 **代码**: [GitHub](https://github.com/CI3LAB/Text2MBL)  
 **领域**: NLP理解 / 代码生成 / BIM自动化  
-**关键词**: Text-to-Code, BIM, 模块化建筑布局, 代码生成, LLM微调
+**关键词**: Text-to-Code, BIM, 模块化建筑布局, 代码生成, LLM微调  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/](https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/)  
 
 ## 一句话总结
 提出 Text2MBL 框架，将自然语言描述转化为可执行的 BIM 代码（而非坐标序列），通过面向对象的代码架构和 LLM 微调实现模块化建筑布局的自动生成，在几何一致性上比坐标驱动方法提升 10%+ IoU。

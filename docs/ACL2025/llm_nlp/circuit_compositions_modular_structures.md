@@ -13,13 +13,17 @@ tags:
   - "子网络组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Compositions: Exploring Modular Structures in Transformer-Based Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2410.01434](https://arxiv.org/abs/2410.01434)  
 **代码**: [https://github.com/mainlp/circuit-compositions](https://github.com/mainlp/circuit-compositions)  
 **领域**: LLM/NLP  
-**关键词**: 机械可解释性, 电路发现, 模块化结构, 连续稀疏化, 子网络组合
+**关键词**: 机械可解释性, 电路发现, 模块化结构, 连续稀疏化, 子网络组合  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/](https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/)  
 
 ## 一句话总结
 通过在 PCFG SET 数据集上识别 10 个组合性字符串编辑操作的电路（circuits），研究 Transformer 中功能相关电路之间的模块化关系，发现功能相似的电路具有显著的节点重叠和跨任务忠实度，且电路可以通过集合运算（并集）组合以表示超出单个电路能力的更复杂功能。

@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Theoretic Consistency for Robust and Topology-Aware Semi-Supervised Histopathology Segmentation
 
 **会议**: AAAI 2026 (Student Abstract)  
 **arXiv**: [2509.22689](https://arxiv.org/abs/2509.22689)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 半监督分割, 病理图像, 拓扑一致性, 图论约束, 伪标签
+**关键词**: 半监督分割, 病理图像, 拓扑一致性, 图论约束, 伪标签  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/](https://papernotes.org/AAAI2026/medical_imaging/graph-theoretic_consistency_for_robust_and_topology-aware_semi-supervised_histop/)  
 
 ## 一句话总结
 

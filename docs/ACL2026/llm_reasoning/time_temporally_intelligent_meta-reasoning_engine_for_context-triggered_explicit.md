@@ -13,6 +13,9 @@ tags:
   - "QLoRA 对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIME: Temporally Intelligent Meta-Reasoning Engine for Context-Triggered Explicit Reasoning
 
 **会议**: ACL 2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/The-Coherence-Initiative/TIME / https://github.com/The-Coherence-Initiative/TIMEBench  
 **领域**: LLM 推理 / 时间推理 / 行为对齐  
 **关键词**: 显式推理控制、时间上下文、元推理、TimeBench、QLoRA 对齐  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/](https://papernotes.org/ACL2026/llm_reasoning/time_temporally_intelligent_meta-reasoning_engine_for_context-triggered_explicit/)  
 
 ## 一句话总结
 TIME 把显式推理从“始终开启的长思维链”改造成由时间和语篇线索触发的局部控制策略，通过 `time` 标签、tick 事件、短 `think` 块和四阶段 QLoRA 课程训练，让 Qwen3 系列在 TimeBench 上显著超过 thinking/no-thinking 基线，同时把推理 token 压缩到原来的约十分之一量级。

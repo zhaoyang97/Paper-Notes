@@ -12,13 +12,17 @@ tags:
   - "异质数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 跨域离线强化学习中统一值对齐与值分配
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24862](https://arxiv.org/abs/2605.24862)  
 **代码**: https://github.com/zq2r/V2A.git  
 **领域**: 强化学习 / 跨域学习  
-**关键词**: 离线强化学习, 跨域迁移, 值对齐, 异质数据集
+**关键词**: 离线强化学习, 跨域迁移, 值对齐, 异质数据集  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/](https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/)  
 
 ## 一句话总结
 本文在异质跨域离线强化学习设定下揭示"值误分配"问题——源数据来自多个域和多个策略时，优势函数评估不准导致数据筛选失效。提出 V2A 框架通过时间一致的模态表示学习与模态感知的优势学习来统一解决值对齐和值分配问题，性能比 DVDF 提升 21.4%。

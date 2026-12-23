@@ -13,6 +13,9 @@ tags:
   - "数据异质性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Convergence Analysis for Semi-Decentralized Learning: Sampled-to-Sampled vs. Sampled-to-All Communication
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/arodio/SemiDec](https://github.com/arodio/SemiDec)  
 **领域**: 分布式优化 / 联邦学习  
 **关键词**: 半去中心化学习, Sampled-to-Sampled, Sampled-to-All, 收敛分析, 数据异质性  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/](https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/)  
 
 ## 一句话总结
 本文在统一的收敛分析框架下，首次系统比较了半去中心化联邦学习中两种服务器-设备通信原语（S2S仅返回被采样设备 vs. S2A广播给所有设备），揭示了S2S在高组间异质性下更优、S2A在低异质性下更优的不同regime，并给出了实用的系统配置指南。

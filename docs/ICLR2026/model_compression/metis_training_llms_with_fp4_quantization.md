@@ -13,13 +13,17 @@ tags:
   - "W4A4G4"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metis: Training LLMs with FP4 Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I2ZrCi5O84](https://openreview.net/forum?id=I2ZrCi5O84)  
 **代码**: https://github.com/sii-research/Metis  
 **领域**: 模型压缩 / 低比特训练  
-**关键词**: FP4训练, 谱域量化, 各向异性, 随机化SVD, W4A4G4
+**关键词**: FP4训练, 谱域量化, 各向异性, 随机化SVD, W4A4G4  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/](https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/)  
 
 ## 一句话总结
 Metis 把"权重/激活/梯度奇异谱的各向异性"识别为 FP4 训练失败的根因，提出在谱域把谱拆成"少数主导分量 + 长尾残差"分别量化，并用稀疏采样 + 随机投影把 SVD 开销压到可忽略，从而在 LLaMA-3 8B 上实现 W4A4G4 全 FP4 训练，训练损失仅比 BF16 差 0.4%、下游精度差 0.1%。

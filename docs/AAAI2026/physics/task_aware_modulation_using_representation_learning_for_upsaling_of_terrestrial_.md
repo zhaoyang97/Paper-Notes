@@ -13,13 +13,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Aware Modulation Using Representation Learning for Upscaling of Terrestrial Carbon Fluxes
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.09974](https://arxiv.org/abs/2603.09974)  
 **代码**: 待确认  
 **领域**: 物理/科学计算  
-**关键词**: 碳通量升尺度, 元学习, FiLM调制, 知识引导损失, 零样本迁移
+**关键词**: 碳通量升尺度, 元学习, FiLM调制, 知识引导损失, 零样本迁移  
+**网页版**: [https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/](https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/)  
 
 ## 一句话总结
 提出 TAM-RL 框架，将陆地碳通量升尺度问题建模为零样本回归迁移学习任务，用 BiLSTM 任务编码器+FiLM 调制结合碳平衡方程知识引导损失，在 150+ 通量塔站点上将 GPP RMSE 降低 9.6%、NEE R² 提升 43.8%（相较 FLUXCOM-X-BASE）。

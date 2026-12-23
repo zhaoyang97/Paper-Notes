@@ -12,13 +12,17 @@ tags:
   - "交互式模拟器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24282](https://arxiv.org/abs/2509.24282)  
 **代码**: [https://github.com/holi-lab/SimuHome/](https://github.com/holi-lab/SimuHome/)  
 **领域**: LLM Agent  
-**关键词**: 智能家居, LLM Agent, 工作流调度, 时间推理, 交互式模拟器
+**关键词**: 智能家居, LLM Agent, 工作流调度, 时间推理, 交互式模拟器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/)  
 
 ## 一句话总结
 提出 SimuHome，一个基于 Matter 协议的时间加速智能家居模拟器及 600 episode benchmark，首次模拟设备操作对环境变量的持续影响并评估工作流调度能力，发现工作流调度是当前 LLM agent（包括 GPT-5.1）最难突破的挑战。

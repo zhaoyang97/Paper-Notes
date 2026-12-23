@@ -15,9 +15,13 @@ tags:
   - "Bootstrap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Don't Use the CLT in LLM Evals with Fewer Than a Few Hundred Datapoints
 
-**会议**: ICML 2025 (Spotlight Position Paper)
+**会议**: ICML 2025 (Spotlight Position Paper)  
+**网页版**: [https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
 
 **arXiv**: [2503.01747](https://arxiv.org/abs/2503.01747)
 

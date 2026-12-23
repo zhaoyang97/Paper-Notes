@@ -13,13 +13,17 @@ tags:
   - "任务嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12577](https://arxiv.org/abs/2603.12577)  
 **代码**: [GitHub](https://anonymous.4open.science/r/EPT-B0E4)  
 **领域**: PEFT / 多任务学习  
-**关键词**: 参数高效微调, Mixture-of-Experts, LoRA, 多尺度特征金字塔, 任务嵌入
+**关键词**: 参数高效微调, Mixture-of-Experts, LoRA, 多尺度特征金字塔, 任务嵌入  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/](https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/)  
 
 ## 一句话总结
 提出 Expert Pyramid Tuning (EPT)，将计算机视觉中的多尺度特征金字塔思想引入 LoRA-based MoE，通过共享元知识子空间 + 反卷积金字塔投影机制构建不同粒度的专家，实现更高效的多任务参数微调。

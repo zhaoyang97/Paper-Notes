@@ -13,13 +13,17 @@ tags:
   - "生物医学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Scientific Reasoning for Bio-Experimental Protocol Generation via Structured Component-based Reward Mechanism
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5BRMteyNOp](https://openreview.net/forum?id=5BRMteyNOp)  
 **代码**: https://github.com/InternScience/Thoth  
 **领域**: LLM推理 / 科学推理 / 强化学习  
-**关键词**: 实验协议生成, 结构化推理, 组件化奖励, GRPO, 生物医学
+**关键词**: 实验协议生成, 结构化推理, 组件化奖励, GRPO, 生物医学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/](https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/)  
 
 ## 一句话总结
 本文把"生物实验协议生成"重构成一个可结构化、可验证的推理任务：用 Sketch-and-Fill 推理范式把自由文本拆成「思考→原子步骤→自然语言」三段输出，再用 SCORE 规则化组件奖励（步骤粒度 + 动作顺序 + 语义保真）替代昂贵的 LLM-as-judge 做 RL 信号，配合三阶段 Knowledge-to-Action 训练出 8B 模型 Thoth，在协议生成与多个生物医学基准上反超 GPT-5、DeepSeek-V3 等更大模型。

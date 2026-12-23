@@ -14,13 +14,17 @@ tags:
   - "Conditional Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Variance Reveals Failure Modes in Flow-Based Generative Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18118](https://arxiv.org/abs/2510.18118)  
 **代码**: 无  
 **领域**: 生成模型 / 流匹配理论  
-**关键词**: Rectified Flow, 梯度方差, 记忆化, 最优传输, 随机插值, Conditional Flow Matching
+**关键词**: Rectified Flow, 梯度方差, 记忆化, 最优传输, 随机插值, Conditional Flow Matching  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/](https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/)  
 
 ## 一句话总结
 本文通过分析 CFM 损失的梯度方差（gradient variance），揭示了 Rectified Flow 在确定性插值下会不可避免地记忆训练配对而非学习最优传输映射，并证明引入随机性（stochastic interpolant）可打破该记忆化通道、恢复泛化能力。

@@ -13,13 +13,17 @@ tags:
   - "定义-应用鸿沟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Concept-Oriented Reinforcement for Bridging the Definition–Application Gap in Mathematical Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pRSRiXdpkm](https://openreview.net/forum?id=pRSRiXdpkm)  
 **代码**: https://github.com/ARC-ASU/CORE  
 **领域**: LLM推理  
-**关键词**: 概念推理, 可验证奖励RL, GRPO, 数学推理, 定义-应用鸿沟
+**关键词**: 概念推理, 可验证奖励RL, GRPO, 数学推理, 定义-应用鸿沟  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/](https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/)  
 
 ## 一句话总结
 针对 LLM「能背定义却用不对概念」的问题，CORE 用一本干净的线性代数教材构造概念对齐的题目，在 RL（GRPO）训练中当一组采样全错时注入概念文本来纠偏——可以直接替换失败轨迹（CORE-CR），也可以用前向 KL 把「带概念」的推理分布蒸馏进「不带概念」的策略（CORE-KL），测试时不给概念也能稳定涨点。

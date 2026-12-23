@@ -13,6 +13,9 @@ tags:
   - "动作条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Markovian Drifts: Action-Biased Geometric Walks with Memory for Personalized Summarization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 个性化推荐 / 个性化摘要  
 **关键词**: 个性化摘要, 用户偏好建模, 几何随机游走, 双记忆通道, 动作条件化  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/](https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/)  
 
 ## 一句话总结
 本文提出"结构化游走假设"(SWH)质疑个性化摘要中通用的马尔可夫漂移假设(MDH)，并给出轻量编码-解码模型 Walk2Pers——把用户偏好演化建模成带双记忆通道、可分解为幅度与方向(连续 vs 新颖)的动作偏置几何游走，在三个基准上显著超越专用摘要器与大模型。

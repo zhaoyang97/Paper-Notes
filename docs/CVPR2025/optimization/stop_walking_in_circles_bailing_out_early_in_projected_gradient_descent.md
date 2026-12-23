@@ -13,13 +13,17 @@ tags:
   - "L∞约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Walking in Circles! Bailing Out Early in Projected Gradient Descent
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19347](https://arxiv.org/abs/2503.19347)  
 **代码**: 无  
 **领域**: 优化 / 对抗鲁棒性  
-**关键词**: PGD攻击, 循环检测, 对抗鲁棒性评估, 提前终止, L∞约束
+**关键词**: PGD攻击, 循环检测, 对抗鲁棒性评估, 提前终止, L∞约束  
+**网页版**: [https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/](https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/)  
 
 ## 一句话总结
 

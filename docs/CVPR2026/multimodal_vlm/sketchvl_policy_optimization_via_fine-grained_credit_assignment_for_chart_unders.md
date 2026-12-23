@@ -13,13 +13,17 @@ tags:
   - "Reasoning on Image"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchVL: Policy Optimization via Fine-Grained Credit Assignment for Chart Understanding and More
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SketchVL_Policy_Optimization_via_Fine-Grained_Credit_Assignment_for_Chart_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 图表理解, 强化学习, 过程奖励模型, 信用分配, Reasoning on Image
+**关键词**: 图表理解, 强化学习, 过程奖励模型, 信用分配, Reasoning on Image  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/](https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/)  
 
 ## 一句话总结
 SketchVL 让 MLLM 把每一步图表推理"画"成图像上的标注动作（框/线/点/圈），再用新提出的 FinePO 算法把整条轨迹的粗粒度优势，按一个过程奖励模型 FinePRM 给每个动作打的分**重新分配到每一步**，从而做到 step 级的细粒度信用分配，在图表/自然图像/数学多类基准上平均比基座模型提升 7.23%。

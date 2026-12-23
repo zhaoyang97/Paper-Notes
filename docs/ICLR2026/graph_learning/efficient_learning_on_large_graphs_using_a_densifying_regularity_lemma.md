@@ -14,6 +14,9 @@ tags:
   - "IBG-NN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learning on Large Graphs using a Densifying Regularity Lemma
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://anonymous.4open.science/r/IBGNN](https://anonymous.4open.science/r/IBGNN)  
 **领域**: 图学习 / 大规模图神经网络  
 **关键词**: 弱正则引理, 低秩图近似, 有向图, 稀疏图致密化, 加权 cut 范数, IBG-NN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/](https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/)  
 
 ## 一句话总结
 本文提出"相交块图"(IBG)——一种把有向稀疏大图用 $K\ll N$ 个相交二部块叠加表示的低秩分解，并证明了一个"致密化"版本的弱正则引理，使所需块数 $K$ 只依赖近似精度而与图规模/稀疏度无关，从而让基于 IBG 的神经网络以 $O(N)$（而非 $O(E)$）的时空复杂度在节点分类、时空预测和知识图谱补全上达到 SOTA。

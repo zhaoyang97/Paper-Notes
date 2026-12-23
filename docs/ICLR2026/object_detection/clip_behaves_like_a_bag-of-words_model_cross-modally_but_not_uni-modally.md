@@ -13,13 +13,17 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP Behaves like a Bag-of-Words Model Cross-modally but not Uni-modally
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.03566](https://arxiv.org/abs/2502.03566)  
 **代码**: [GitHub](https://github.com/kdariina/CLIP-not-BoW-unimodally)  
 **领域**: 目标检测  
-**关键词**: CLIP, compositionality, bag-of-words, attribute-object binding, cross-modal alignment
+**关键词**: CLIP, compositionality, bag-of-words, attribute-object binding, cross-modal alignment  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/](https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/)  
 
 ## 一句话总结
 通过线性探测实验证明 CLIP 的 BoW（词袋）行为并非源于编码器缺乏绑定信息，而是跨模态对齐的失败；提出 LABCLIP，仅训练一个轻量线性变换即可显著恢复属性-对象绑定能力。

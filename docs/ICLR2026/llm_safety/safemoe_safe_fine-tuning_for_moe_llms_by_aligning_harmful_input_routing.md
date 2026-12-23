@@ -13,6 +13,9 @@ tags:
   - "安全关键专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMoE: Safe Fine-Tuning for MoE LLMs by Aligning Harmful Input Routing
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jaehanwork/SafeMoE  
 **领域**: LLM 安全 / MoE 安全微调  
 **关键词**: MoE LLM, 安全微调, harmful fine-tuning, 路由漂移, 安全关键专家  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/](https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/)  
 
 ## 一句话总结
 SafeMoE 指出 MoE LLM 在微调后会把有害输入从原本的安全关键专家路由开，并通过对 harmful instructions 的 router 分布做 KL 正则，把微调模型的路由拉回 safety-aligned 初始模型，从而在几乎不损失下游任务效果的情况下显著降低 harmful fine-tuning 风险。

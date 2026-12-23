@@ -13,13 +13,17 @@ tags:
   - "回滚机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchEvo：用绘画动态过程提升草图引导图像生成
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tsfxd4jDwJ](https://openreview.net/forum?id=Tsfxd4jDwJ)  
 **代码**: GitHub page (论文称将公开)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 草图引导生成、人类偏好对齐、绘画序列、扩散模型、回滚机制
+**关键词**: 草图引导生成、人类偏好对齐、绘画序列、扩散模型、回滚机制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/](https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/)  
 
 ## 一句话总结
 SketchEvo 把"草图从第一笔到完成"的绘画动态序列当成偏好优化的多样性来源——训练时用不同完成度的草图作条件构造差异显著的正负样本对来对齐人类审美，推理时用初始草图笔画引导回滚机制强化语义增益，从而在保持草图保真度的同时显著提升生成图像的美学质量。

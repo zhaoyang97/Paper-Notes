@@ -13,13 +13,17 @@ tags:
   - "子空间去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERLIN: Building Low-SNR Robust Multimodal LLMs for Electromagnetic Signals
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_MERLIN_Building_Low-SNR_Robust_Multimodal_LLMs_for_Electromagnetic_Signals_CVPR_2026_paper.html)  
 **代码**: 项目页 https://em-merlin.github.io （代码待确认）  
 **领域**: 信号与通信 / 多模态VLM  
-**关键词**: 电磁信号, 多模态大模型, 低信噪比鲁棒性, 知识蒸馏, 子空间去噪
+**关键词**: 电磁信号, 多模态大模型, 低信噪比鲁棒性, 知识蒸馏, 子空间去噪  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/](https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/)  
 
 ## 一句话总结
 MERLIN 把"原生 MLLM"范式搬到电磁（IQ）信号领域：先构建 13.4 万对信号-文本数据（EM-134K）和覆盖感知/推理的 EM-Bench 基准，再用"高 SNR 教师→低 SNR 学生"的两阶段蒸馏框架（核心是把含噪特征投影回信号子空间的 DSM 模块），让模型在信噪比低于 0 dB 的噪声环境下仍保持鲁棒，在 EM-Bench 上全面超过 GPT-5 / Claude-4 等通用大模型。

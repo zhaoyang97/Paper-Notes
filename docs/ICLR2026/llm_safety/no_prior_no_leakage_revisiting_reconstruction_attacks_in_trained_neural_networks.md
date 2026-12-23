@@ -14,6 +14,9 @@ tags:
   - "同质 ReLU 网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Prior, No Leakage: Revisiting Reconstruction Attacks in Trained Neural Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 重构攻击, 隐私泄露, 隐式偏置, 最大间隔, KKT 条件, 同质 ReLU 网络  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/](https://papernotes.org/ICLR2026/llm_safety/no_prior_no_leakage_revisiting_reconstruction_attacks_in_trained_neural_networks/)  
 
 ## 一句话总结
 本文从"防守"视角重新审视基于隐式偏置的训练数据重构攻击，**严格证明在没有数据先验知识的情况下，攻击目标函数存在无穷多个彼此无法区分、且可任意远离真实训练集的全局最优解**，进而说明此类攻击的"成功"本质上依赖外部先验而非隐式偏置本身泄露的信息。

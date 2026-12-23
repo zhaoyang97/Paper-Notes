@@ -13,13 +13,17 @@ tags:
   - "结构化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRA: Empowering One-Touch AI Services on Smartphones with MLLM-based Instruction Recommendation
 
 **会议**: ACL 2025  
 **arXiv**: [2509.13773](https://arxiv.org/abs/2509.13773)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多模态推荐, 指令推荐, 智能手机AI服务, 前缀树约束解码, 结构化推理
+**关键词**: 多模态推荐, 指令推荐, 智能手机AI服务, 前缀树约束解码, 结构化推理  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/](https://papernotes.org/ACL2025/multimodal_vlm/mira_empowering_one-touch_ai_services_on_smartphones_with_mllm-based_instruction/)  
 
 ## 一句话总结
 

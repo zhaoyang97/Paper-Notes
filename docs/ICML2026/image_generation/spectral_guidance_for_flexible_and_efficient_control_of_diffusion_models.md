@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Guidance for Flexible and Efficient Control of Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28900](https://arxiv.org/abs/2605.28900)  
 **代码**: https://github.com/gabmoreira/spectralguidance  
 **领域**: 扩散模型 / 图像生成 / 可控生成  
-**关键词**: 谱引导, 训练免费引导, 条件期望算子, 奇异值分解, 自监督学习
+**关键词**: 谱引导, 训练免费引导, 条件期望算子, 奇异值分解, 自监督学习  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/](https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Spectral Guidance：通过自监督学习扩散过程条件期望算子的左奇异函数，把任意引导信号（标签 / CLIP / mask）投影到这组与扩散动力学对齐的谱基上，绕开 denoiser 反向传播，在 CIFAR-10 上较最强 training-free 基线提升 37 个百分点准确率且采样快 4 倍。

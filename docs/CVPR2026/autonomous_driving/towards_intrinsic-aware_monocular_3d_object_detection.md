@@ -13,13 +13,17 @@ tags:
   - "焦距泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Intrinsic-Aware Monocular 3D Object Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27059](https://arxiv.org/abs/2603.27059)  
 **代码**: [https://github.com/alanzhangcs/MonoIA](https://github.com/alanzhangcs/MonoIA)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 相机内参, 语言引导表征, 跨数据集训练, 焦距泛化
+**关键词**: 单目3D检测, 相机内参, 语言引导表征, 跨数据集训练, 焦距泛化  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/)  
 
 ## 一句话总结
 

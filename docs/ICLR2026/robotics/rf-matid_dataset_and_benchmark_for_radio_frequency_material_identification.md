@@ -13,13 +13,17 @@ tags:
   - "embodied AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RF-MatID: Dataset and Benchmark for Radio Frequency Material Identification
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20377](https://arxiv.org/abs/2601.20377)  
 **代码**: 有（项目页面提供）  
 **领域**: AI Safety / 具身智能 / RF 感知  
-**关键词**: RF sensing, material identification, UWB-mmWave, dataset benchmark, embodied AI
+**关键词**: RF sensing, material identification, UWB-mmWave, dataset benchmark, embodied AI  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/](https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/)  
 
 ## 一句话总结
 构建了首个开源的大规模、宽频段（4-43.5 GHz）、几何扰动多样的 RF 材料识别数据集 RF-MatID，包含 16 种细粒度材料类别（5 大类）/142K 样本，并建立了覆盖 9 个深度学习模型、5 种频率协议、7 种数据划分的系统基准。

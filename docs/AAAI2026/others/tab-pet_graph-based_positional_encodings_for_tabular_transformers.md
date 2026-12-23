@@ -12,13 +12,17 @@ tags:
   - "有效秩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tab-PET: Graph-Based Positional Encodings for Tabular Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13338](https://arxiv.org/abs/2511.13338)  
 **代码**: [https://github.com/kentridgeai/Tab-PET](https://github.com/kentridgeai/Tab-PET)  
 **领域**: 表格数据学习 / Transformer  
-**关键词**: 位置编码, 表格数据, 图拉普拉斯, Transformer, 有效秩
+**关键词**: 位置编码, 表格数据, 图拉普拉斯, Transformer, 有效秩  
+**网页版**: [https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/](https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对抗微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvChain: Adversarial Chain-of-Thought Tuning for Robust Safety Alignment of Large Reasoning Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mIe17L3kWn](https://openreview.net/forum?id=mIe17L3kWn)  
 **代码**: 待确认  
 **领域**: 对齐与安全 / 大推理模型安全对齐  
-**关键词**: 安全对齐, 大推理模型, 思维链, 自我纠错, 对抗微调
+**关键词**: 安全对齐, 大推理模型, 思维链, 自我纠错, 对抗微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/](https://papernotes.org/ICLR2026/llm_safety/advchain_adversarial_chain-of-thought_tuning_for_robust_safety_alignment_of_larg/)  
 
 ## 一句话总结
 针对大推理模型在思维链上"小偏差被逐步放大"的雪球效应（既会从安全分析滑向有害顺从，也会从乐于助人滑向过度拒答），本文提出 AdvChain：构造"诱惑-纠正 / 犹豫-纠正"两类故意带错再改回来的对抗 CoT 样本来微调模型，让它学会动态自我纠错；仅用 1k 数据就把越狱攻击和 CoT 劫持的成功率压到接近用 15× 数据训练的 RealSafe-R1，同时显著降低过度拒答、不损伤数学/代码推理能力。

@@ -13,13 +13,17 @@ tags:
   - "关系数据库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models are Good Relational Learners
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05725](https://arxiv.org/abs/2506.05725)  
 **代码**: [GitHub](https://github.com/smiles724/Rel-LLM)  
 **领域**: 关系型数据学习 / LLM与结构化数据  
-**关键词**: 关系深度学习, 图神经网络, RAG, 图提示微调, 关系数据库
+**关键词**: 关系深度学习, 图神经网络, RAG, 图提示微调, 关系数据库  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/](https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/)  
 
 ## 一句话总结
 

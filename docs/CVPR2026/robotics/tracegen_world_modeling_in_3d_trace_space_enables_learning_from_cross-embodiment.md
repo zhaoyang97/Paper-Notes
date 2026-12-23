@@ -13,12 +13,16 @@ tags:
   - "少样本操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TraceGen_World_Modeling_in_3D_Trace_Space_Enables_Learning_from_CVPR_2026_paper.html)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 世界模型, 跨形态学习, 3D 轨迹, 流匹配, 少样本操作
+**关键词**: 世界模型, 跨形态学习, 3D 轨迹, 流匹配, 少样本操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/](https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/)  
 
 ## 一句话总结
 TraceGen 把"世界模型"从像素空间搬到一个紧凑的场景级 3D 轨迹（trace）空间，配套用 TraceForge 数据引擎把 12.3 万段人类与机器人视频统一成一致的 3D trace，预训练出一个跨形态的运动先验，从而只用 5 段目标演示就能在新机器人/新任务上达到 80% 成功率，推理还比基于视频生成的世界模型快 50–600 倍。

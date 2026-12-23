@@ -13,13 +13,17 @@ tags:
   - "稠密时序引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/rethinking_diffusion_model-based_video_super-resolution_leveraging_dense_guidanc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rethinking_diffusion_model-based_video_super-resolution_leveraging_dense_guidanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Diffusion Model-Based Video Super-Resolution: Leveraging Dense Guidance from Aligned Features
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Rethinking_Diffusion_Model-Based_Video_Super-Resolution_Leveraging_Dense_Guidance_from_Aligned_CVPR_2026_paper.html)  
 **代码**: https://github.com/tszssong/DGAF-VSR  
 **领域**: 图像恢复 / 视频超分辨率  
-**关键词**: 视频超分、扩散模型、特征对齐、光流 warping、稠密时序引导
+**关键词**: 视频超分、扩散模型、特征对齐、光流 warping、稠密时序引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rethinking_diffusion_model-based_video_super-resolution_leveraging_dense_guidanc/](https://papernotes.org/CVPR2026/image_restoration/rethinking_diffusion_model-based_video_super-resolution_leveraging_dense_guidanc/)  
 
 ## 一句话总结
 DGAF-VSR 重新审视扩散视频超分里"对齐 + 补偿"的作用，先用量化实验得出两条观察——特征域比像素域时空相关性更强、在高分辨率上 warping 更能保住高频，再据此设计在特征域做"上采样-warp-下采样"对齐的 OGWM 模块和用完整 U-Net 做稠密时序引导的 FTCM 模块，在感知质量、保真度、时序一致性三方面同时刷过 SOTA（DISTS −35.82%、PSNR +0.20dB、tLPIPS −30.37%）。

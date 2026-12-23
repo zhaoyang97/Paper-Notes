@@ -13,13 +13,17 @@ tags:
   - "Dreamer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind Dreamer: Untethering Imagination via Active Causal Intervention on Latent Manifolds
 
 **会议**: ICML2026  
 **arXiv**: [2605.16030](https://arxiv.org/abs/2605.16030)  
 **代码**: 待确认  
 **领域**: 强化学习  
-**关键词**: 模型基RL, 隐空间想象, 主动因果干预, 自由能, Dreamer
+**关键词**: 模型基RL, 隐空间想象, 主动因果干预, 自由能, Dreamer  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/](https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/)  
 
 ## 一句话总结
 本文为模型基强化学习（MBRL）提出 Mind Dreamer，用一个对抗式生成器在世界模型已学到的隐空间流形上"跳跃"到非历史轨迹覆盖的关键锚点，并通过新设计的 Relay Value/Uncertainty 函数（含 $\gamma^2$ 折扣）解决跨断点的信用分配，在 DMC 上相对 DreamerV3 平均提速 $1.67\times$、稀疏奖励任务最高提速 $8.8\times$。

@@ -13,6 +13,9 @@ tags:
   - "表示增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion-based Reconstruction with Contrastive Signals for Balanced Visual Representation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/boyuh/DCR  
 **领域**: 多模态VLM / 表示学习 / 扩散模型  
 **关键词**: CLIP视觉编码器, 扩散重建, 对比学习, 梯度冲突, 表示增强  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/](https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/)  
 
 ## 一句话总结
 为了让 CLIP 视觉编码器同时具备"分得开类别"（判别力）和"看得清细节"（细粒度感知力），本文提出 DCR：不再让扩散模型去重建原图（只补细节、伤判别），而是把对比信号注入到扩散模型**预测的噪声**上构成一个统一损失，用单一目标同时优化两种能力、绕开了朴素组合两个 loss 时的梯度冲突，在 6 个 CLIP backbone 和下游 MLLM 上一致涨点。

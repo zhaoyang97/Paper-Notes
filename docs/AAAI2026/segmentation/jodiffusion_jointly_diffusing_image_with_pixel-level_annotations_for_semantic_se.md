@@ -13,6 +13,9 @@ tags:
   - "潜在空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JoDiffusion: Jointly Diffusing Image with Pixel-Level Annotations for Semantic Segmentation Promotion
 
 **会议**: AAAI 2026  
@@ -20,7 +23,8 @@ tags:
 **作者**: Haoyu Wang, Lei Zhang (通讯), Wenrui Liu, Dengyang Jiang, Wei Wei (西北工业大学), Chen Ding
 **代码**: [GitHub](https://github.com/00why00/JoDiffusion)  
 **领域**: 图像分割  
-**关键词**: 语义分割, 数据集生成, 扩散模型, 联合生成, 标注掩码, 潜在空间
+**关键词**: 语义分割, 数据集生成, 扩散模型, 联合生成, 标注掩码, 潜在空间  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/](https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/)  
 
 ## 一句话总结
 

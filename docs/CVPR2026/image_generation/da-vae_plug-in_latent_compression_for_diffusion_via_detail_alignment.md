@@ -13,13 +13,17 @@ tags:
   - "Token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-VAE: Plug-in Latent Compression for Diffusion via Detail Alignment
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22125](https://arxiv.org/abs/2603.22125)  
 **代码**: [caixin98.github.io/davae](https://caixin98.github.io/davae)  
 **领域**: Image Generation  
-**关键词**: VAE压缩, 扩散模型加速, 潜空间对齐, 高分辨率生成, Token效率
+**关键词**: VAE压缩, 扩散模型加速, 潜空间对齐, 高分辨率生成, Token效率  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/](https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/)  
 
 ## 一句话总结
 提出 Detail-Aligned VAE (DA-VAE)，通过在预训练 VAE 的潜空间中引入结构化的"细节通道"并施加对齐约束，在不重训扩散模型的前提下将 token 数压缩 4 倍，仅需 5 H100-days 微调即可实现 SD3.5 的 1024→2048 生成，加速 6 倍。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2603.07751](https://arxiv.org/abs/2603.07751)  
 **代码**: https://github.com/Jasaxion/3ViewSense  
 **领域**: 多模态VLM / 空间推理  
-**关键词**: 正交视图，空间推理，心理模拟，VLM，GRPO
+**关键词**: 正交视图，空间推理，心理模拟，VLM，GRPO  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/](https://papernotes.org/ICML2026/vlm_reasoning/3viewsense_spatial_and_mental_perspective_reasoning_from_orthographic_views_in_v/)  
 
 ## 一句话总结
 3ViewSense 认为 VLM 空间推理的瓶颈不是视觉特征不够或语言推理太弱，而是缺少稳定的三维中间表示，因此让模型先从单张图像诱导前视图、左视图、俯视图，再基于这些正交视图推理，在遮挡计数和视角一致空间推理上显著优于同规模 VLM。

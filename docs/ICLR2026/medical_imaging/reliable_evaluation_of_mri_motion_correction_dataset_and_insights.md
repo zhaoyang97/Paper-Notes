@@ -13,13 +13,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Evaluation of MRI Motion Correction: Dataset and Insights
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5PY8HR2Zz6](https://openreview.net/forum?id=5PY8HR2Zz6)  
 **代码**: https://github.com/MLI-lab/PMoC3D （数据集 https://huggingface.co/datasets/mli-lab/PMoC3D）  
 **领域**: 医学图像  
-**关键词**: MRI运动校正、评估基准、配对数据集、感知度量、自监督
+**关键词**: MRI运动校正、评估基准、配对数据集、感知度量、自监督  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/](https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/)  
 
 ## 一句话总结
 本文针对"3D MRI 运动校正方法没法可靠评估"这个根本困境，发布了配对真实运动数据集 PMoC3D、提出了自监督训练的特征空间度量 MoMRISim，并系统对比了真实配对评估 / 模拟运动评估 / 无参考评估三条路线，结论是"真实配对 + MoMRISim"虽不完美但最靠谱，而模拟运动会系统性高估算法、无参考度量则偏爱过度平滑的深度学习输出。

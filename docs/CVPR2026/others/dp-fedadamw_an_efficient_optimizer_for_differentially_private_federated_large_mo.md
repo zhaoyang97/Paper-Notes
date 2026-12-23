@@ -12,6 +12,9 @@ tags:
   - "大模型微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/junkangLiu0/DP-FedAdamW  
 **领域**: 优化器 / 联邦学习 / 差分隐私  
 **关键词**: 差分隐私联邦学习, AdamW, 二阶矩去偏, 客户端漂移, 大模型微调  
+**网页版**: [https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/](https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/)  
 
 ## 一句话总结
 这篇论文发现把 AdamW 直接搬到差分隐私联邦学习（DPFL）里会失灵，定位出"二阶矩方差放大、DP 引入的二阶矩偏置、客户端漂移加剧"三个病因，提出首个面向 DPFL 的 AdamW 优化器 DP-FedAdamW——用按块聚合二阶矩、显式扣掉 DP 噪声偏置、本地更新对齐全局方向三招对症下药，在 Tiny-ImageNet（Swin-Base, ε=1）上比 SOTA 高 5.83%。

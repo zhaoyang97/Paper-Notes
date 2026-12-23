@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Past: Data Unlearning with Model State History
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.20941](https://arxiv.org/abs/2506.20941)  
 **代码**: [https://github.com/mehrdadsaberi/MSA_unlearning](https://github.com/mehrdadsaberi/MSA_unlearning)  
 **领域**: LLM评测  
-**关键词**: 机器遗忘, 模型状态算术, 检查点, 遗忘向量, 大语言模型
+**关键词**: 机器遗忘, 模型状态算术, 检查点, 遗忘向量, 大语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/](https://papernotes.org/ICLR2026/llm_safety/revisiting_the_past_data_unlearning_with_model_state_history/)  
 
 ## 一句话总结
 

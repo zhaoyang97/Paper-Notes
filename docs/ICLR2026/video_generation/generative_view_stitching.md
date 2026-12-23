@@ -13,6 +13,9 @@ tags:
   - "免训练采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative View Stitching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://andrewsonga.github.io/gvs/](https://andrewsonga.github.io/gvs/)（项目主页，含视频结果）  
 **领域**: 视频生成 / 相机引导长视频 / 扩散采样  
 **关键词**: 视频扩散, 相机引导, 扩散拼接 (Diffusion Stitching), Diffusion Forcing, 闭环一致性, 免训练采样  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/](https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/)  
 
 ## 一句话总结
 GVS 把"机器人规划里的扩散拼接"搬到视频生成上：用一个免训练的并行采样算法，让任意 Diffusion Forcing 视频模型沿预定义相机轨迹生成长视频，同时让当前帧能"看到未来"，从而避免撞墙、保持一致并闭合回环。

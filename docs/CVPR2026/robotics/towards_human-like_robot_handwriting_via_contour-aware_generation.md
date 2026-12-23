@@ -13,13 +13,17 @@ tags:
   - "书法机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Human-Like Robot Handwriting via Contour-Aware Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Towards_Human-Like_Robot_Handwriting_via_Contour-Aware_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/RittoQin/CHTR  
 **领域**: 机器人 / 具身智能  
-**关键词**: 机器人书写, 轨迹重建, 笔画轮廓, 图神经网络, 书法机器人
+**关键词**: 机器人书写, 轨迹重建, 笔画轮廓, 图神经网络, 书法机器人  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/](https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/)  
 
 ## 一句话总结
 为了让书写机器人写出像人一样有笔锋粗细变化的字，本文提出"轮廓感知手写轨迹重建（CHTR）"新任务，配套构建了 11 万样本的 CHTR-110K 数据集，并用基于多尺度字符图的 G-HTR 方法把字符图像重建成"带笔宽的轨迹序列"，在多项指标上大幅超越 TrajFormer 等 SOTA，并成功部署到真实书法机器人上。

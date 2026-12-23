@@ -13,13 +13,17 @@ tags:
   - "训练无关推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEENA: Interpreting and Enhancing Emotional Circuits in Large Vision-Language Models via Cross-Modal Information Flow
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21980](https://arxiv.org/abs/2605.21980)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 机制可解释性 / 情感理解  
-**关键词**: 情感电路, steering vector, 因果干预, 注意力头定位, 训练无关推理时干预
+**关键词**: 情感电路, steering vector, 因果干预, 注意力头定位, 训练无关推理时干预  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/](https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/)  
 
 ## 一句话总结
 VEENA 用 steering-vector 因果归因框架定位 LVLM 的情感电路——发现其遵循"Adapt（浅层模态对齐）→Aggregate（中层 emotion-specific heads 聚合）→Execute（深层 emotion-general heads + neurons 生成）"三段式机制，进而用"视觉情感增强 + 情感神经元放大"做训练无关推理时干预，显著缓解情感幻觉。

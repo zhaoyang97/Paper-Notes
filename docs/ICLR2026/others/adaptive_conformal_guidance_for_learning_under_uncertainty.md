@@ -12,6 +12,9 @@ tags:
   - "模仿引导强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Conformal Guidance for Learning under Uncertainty
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 不确定性量化 / 共形预测 / 通用学习框架  
 **关键词**: 共形预测, 不确定性加权, 知识蒸馏, 半监督学习, 模仿引导强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/](https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/)  
 
 ## 一句话总结
 把分割共形预测（split CP）直接嵌进训练循环，用"预测集大小"量化引导信号（teacher 软标签 / 伪标签 / 专家策略）的不确定性，再据此自适应调低不可靠引导的权重——一套框架同时覆盖监督、半监督、模仿引导 RL 三类带引导的学习场景。

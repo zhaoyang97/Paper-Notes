@@ -13,13 +13,17 @@ tags:
   - "大多模态模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisRL: Intention-Driven Visual Perception via Reinforced Reasoning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07523](https://arxiv.org/abs/2503.07523)  
 **代码**: [https://github.com/zhangquanchen/VisRL](https://github.com/zhangquanchen/VisRL)  
 **领域**: 目标检测 / 多模态推理  
-**关键词**: 意图驱动视觉感知, 强化学习, Visual CoT, DPO, 大多模态模型
+**关键词**: 意图驱动视觉感知, 强化学习, Visual CoT, DPO, 大多模态模型  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/](https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/)  
 
 ## 一句话总结
 VisRL是首个将强化学习应用于意图驱动视觉感知的框架，通过迭代DPO训练让大多模态模型学会根据查询意图自主选择关注区域（预测bounding box），无需昂贵的中间bounding box标注即可实现比SFT更强的视觉推理能力。

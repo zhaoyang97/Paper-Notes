@@ -13,13 +13,17 @@ tags:
   - "事实性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as a Broken Telephone: Iterative Generation Distorts Information
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20258](https://arxiv.org/abs/2502.20258)  
 **代码**: [https://github.com/amr-mohamedd/LLM-as-a-Broken-Telephone](https://github.com/amr-mohamedd/LLM-as-a-Broken-Telephone)  
 **领域**: LLM / NLP  
-**关键词**: 信息失真, 迭代生成, 模型坍缩, 机器翻译, 事实性
+**关键词**: 信息失真, 迭代生成, 模型坍缩, 机器翻译, 事实性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/](https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/)  
 
 ## 一句话总结
 以翻译为测试床模拟 LLM 的"传话游戏"，发现信息在 100 次迭代翻译后严重失真——一辆卡车司机的罚款新闻经 100 轮英泰互译后变成"小汽车获得赔偿后发生爆炸"，而中间语言的选择、链条复杂度和解码温度是失真速度的关键调控因素。

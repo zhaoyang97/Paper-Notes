@@ -13,13 +13,17 @@ tags:
   - "自适应跳层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing on Demand: DSNet for Efficient Progressive Point Cloud Denoising
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Routing_on_Demand_DSNet_for_Efficient_Progressive_Point_Cloud_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/cz-61/DSNet  
 **领域**: 其他  
-**关键词**: 点云去噪, 渐进式去噪, 动态路由, 法向相似度, 自适应跳层
+**关键词**: 点云去噪, 渐进式去噪, 动态路由, 法向相似度, 自适应跳层  
+**网页版**: [https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/](https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/)  
 
 ## 一句话总结
 DSNet（Dynamic Skip Net）是一个「按需路由」的渐进式点云去噪框架：用基于法向相似度的噪声判别器量化每个局部 patch 的噪声强度，再用一个反单调的决策函数把它映射到合适的去噪模块入口，使干净区域跳过冗余去噪、噪声区域获得充分精修，从而在去噪质量与计算效率间取得更好平衡。

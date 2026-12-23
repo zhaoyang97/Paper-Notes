@@ -13,13 +13,17 @@ tags:
   - "稳定性仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability-Driven Motion Generation for Object-Guided Human-Human Co-Manipulation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.20336](https://arxiv.org/abs/2604.20336)  
 **代码**: https://github.com/boycehbz/StaCOM (有)  
 **领域**: 人体运动生成 / 人-物交互 / 物理仿真  
-**关键词**: 双人协同搬运, flow matching, 抓握 affordance, 对抗交互先验, 稳定性仿真
+**关键词**: 双人协同搬运, flow matching, 抓握 affordance, 对抗交互先验, 稳定性仿真  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/](https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/)  
 
 ## 一句话总结
 给定一个物体的网格和它的运动轨迹，本文用 flow matching 框架生成两个人协同搬运这个物体的全身动作，并通过「affordance 引导的接触策略 + 对抗交互先验 + 基于采样的稳定性仿真」三个模块，让生成动作同时满足意图正确（手抓对地方）、姿态自然、物理稳定（不漂浮、不穿模），在 Core4D 上接触准确率、穿模、分布保真度都显著超过现有 HOI 基线。

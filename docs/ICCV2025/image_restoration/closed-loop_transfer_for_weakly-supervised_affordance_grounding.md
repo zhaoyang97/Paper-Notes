@@ -13,13 +13,17 @@ tags:
   - "外中心-自中心迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-Loop Transfer for Weakly-supervised Affordance Grounding
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.17384](https://arxiv.org/abs/2510.17384)  
 **代码**: [https://github.com/nagara214/LoopTrans](https://github.com/nagara214/LoopTrans)  
 **领域**: 视觉理解 / Affordance  
-**关键词**: 弱监督affordance定位, 闭环知识迁移, 共享CAM, 去噪蒸馏, 外中心-自中心迁移
+**关键词**: 弱监督affordance定位, 闭环知识迁移, 共享CAM, 去噪蒸馏, 外中心-自中心迁移  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/](https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "困惑度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train-before-Test Harmonizes Language Model Rankings
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ORv3SAzus1](https://openreview.net/forum?id=ORv3SAzus1)  
 **代码**: https://github.com/socialfoundations/lm-harmony  
 **领域**: LLM 评估 / 模型排名 / Benchmark 方法学  
-**关键词**: 模型评估, 排名一致性, 微调, 外部效度, 困惑度
+**关键词**: 模型评估, 排名一致性, 微调, 外部效度, 困惑度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/](https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/)  
 
 ## 一句话总结
 论文提出 **train-before-test**——评估前先用 benchmark 自带的训练集给每个模型做一次统一的标准化微调，再去测试集打分排名；在 24 个 benchmark × 61 个模型上证明，这种"比潜力"的排名跨 benchmark 高度一致（平均 Kendall's τ 从 0.52 升到 0.76），并把原本被遗忘的困惑度与下游表现重新连上、把模型-分数矩阵压成近乎秩一。

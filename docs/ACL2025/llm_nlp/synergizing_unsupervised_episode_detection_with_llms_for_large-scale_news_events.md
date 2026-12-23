@@ -14,13 +14,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergizing Unsupervised Episode Detection with LLMs for Large-Scale News Events
 
 **会议**: ACL2025  
 **arXiv**: [2408.04873](https://arxiv.org/abs/2408.04873)  
 **代码**: [pkargupta/epimine](https://github.com/pkargupta/epimine)  
 **领域**: LLM/NLP  
-**关键词**: 事件检测, 片段检测, 无监督, 判别性共现, 新闻事件, LLM
+**关键词**: 事件检测, 片段检测, 无监督, 判别性共现, 新闻事件, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/](https://papernotes.org/ACL2025/llm_nlp/synergizing_unsupervised_episode_detection_with_llms_for_large-scale_news_events/)  
 
 ## 一句话总结
 

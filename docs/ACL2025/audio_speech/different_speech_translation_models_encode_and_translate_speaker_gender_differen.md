@@ -13,13 +13,17 @@ tags:
   - "翻译偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Different Speech Translation Models Encode and Translate Speaker Gender Differently
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02172](https://arxiv.org/abs/2506.02172)  
 **代码**: [https://github.com/hlt-mt/speech-translation-gender](https://github.com/hlt-mt/speech-translation-gender)  
 **领域**: 语音  
-**关键词**: 语音翻译, 性别编码, 可解释性, 探针分析, 翻译偏差
+**关键词**: 语音翻译, 性别编码, 可解释性, 探针分析, 翻译偏差  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/](https://papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/)  
 
 ## 一句话总结
 

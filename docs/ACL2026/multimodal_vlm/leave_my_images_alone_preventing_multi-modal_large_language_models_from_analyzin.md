@@ -13,13 +13,17 @@ tags:
   - "拒绝响应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leave My Images Alone: Preventing Multi-Modal Large Language Models from Analyzing Unauthorized Images
 
 **会议**: ACL 2026  
 **arXiv**: [2604.09024](https://arxiv.org/abs/2604.09024)  
 **代码**: 无  
 **领域**: AI安全 / 多模态隐私保护  
-**关键词**: 视觉提示注入, 图像隐私保护, 多模态大语言模型, 对抗扰动, 拒绝响应
+**关键词**: 视觉提示注入, 图像隐私保护, 多模态大语言模型, 对抗扰动, 拒绝响应  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/](https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/)  
 
 ## 一句话总结
 

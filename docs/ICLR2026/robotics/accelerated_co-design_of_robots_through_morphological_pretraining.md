@@ -13,13 +13,17 @@ tags:
   - "进化算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated co-design of robots through morphological pretraining
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WVliGyFwZv](https://openreview.net/forum?id=WVliGyFwZv)  
 **代码**: 项目网站提供视频与代码（论文末页链接）  
 **领域**: 机器人 / 形态-控制协同设计  
-**关键词**: 协同设计, 可微仿真, 形态预训练, 通用控制器, 进化算法
+**关键词**: 协同设计, 可微仿真, 形态预训练, 通用控制器, 进化算法  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/](https://papernotes.org/ICLR2026/robotics/accelerated_co-design_of_robots_through_morphological_pretraining/)  
 
 ## 一句话总结
 本文提出"形态预训练"：先用可微仿真把一个与形态无关的通用控制器在上千万个机器人身体上一次性训练好，再用这个冻结的控制器零样本（或少量微调）评估任意身体改动的好坏，从而把机器人"身体+大脑"协同设计的速度提升一个数量级，同时首次让进化里的"杂交重组"真正产出比父代更优的后代。

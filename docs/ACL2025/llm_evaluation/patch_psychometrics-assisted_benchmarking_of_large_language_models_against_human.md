@@ -13,13 +13,17 @@ tags:
   - "benchmarking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PATCH: Psychometrics-Assisted Benchmarking of LLMs Against Human Populations
 
 **会议**: ACL 2025  
 **arXiv**: [2404.01799](https://arxiv.org/abs/2404.01799)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: psychometrics, IRT, TIMSS, human-LLM comparison, benchmarking
+**关键词**: psychometrics, IRT, TIMSS, human-LLM comparison, benchmarking  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/](https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/)  
 
 ## 一句话总结
 提出 PATCH 框架，将心理测量学中的项目反应理论（IRT 3PL/2PL 模型）引入 LLM 基准测试，在 TIMSS 2011 八年级数学测试（88 道题、56 个国家/地区）上对比 GPT-4V、Gemini-Pro-Vision、Qwen-VL 与人类群体的能力值，发现 IRT 能力估计与简单准确率排名显著不同，GPT-4V 与韩国/新加坡/中国台北学生处于同一排名区间；同时发布 4 个高质量数据集（TIMSS 2011 & 2008 数学/科学/物理）。

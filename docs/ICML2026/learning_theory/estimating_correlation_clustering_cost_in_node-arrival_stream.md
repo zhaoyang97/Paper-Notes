@@ -13,13 +13,17 @@ tags:
   - "参考集采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Correlation Clustering Cost in Node-Arrival Stream
 
 **会议**: ICML 2026  
 **arXiv**: [2605.07091](https://arxiv.org/abs/2605.07091)  
 **代码**: 无  
 **领域**: 算法理论 / 数据流算法 / 图聚类  
-**关键词**: 关联聚类、节点到达流、亚线性空间、Pivot 算法、参考集采样
+**关键词**: 关联聚类、节点到达流、亚线性空间、Pivot 算法、参考集采样  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/](https://papernotes.org/ICML2026/learning_theory/estimating_correlation_clustering_cost_in_node-arrival_stream/)  
 
 ## 一句话总结
 本文研究「节点到达」数据流模型下相关聚类（correlation clustering）代价的近似估计问题：作者提出 C4Approx 算法，用 $O(n^{(3+\alpha)/4}\log n)$ 词的**亚线性**空间和常数遍数得到 $(O(1), n^{1-\alpha})$-近似，并配套两个匹配下界证明多遍与加性误差都不可避免；在真实数据上仅存 2% 节点即达 Pivot 同等效果。

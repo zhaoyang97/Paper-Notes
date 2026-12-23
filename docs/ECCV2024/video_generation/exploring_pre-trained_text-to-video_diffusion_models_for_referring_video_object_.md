@@ -13,13 +13,17 @@ tags:
   - "生成式预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.12042](https://arxiv.org/abs/2403.12042)  
 **代码**: [https://github.com/buxiangzhiren/VD-IT](https://github.com/buxiangzhiren/VD-IT)  
 **领域**: 视频生成  
-**关键词**: 文本到视频扩散模型, 指代视频目标分割, 时序一致性, 视觉特征提取, 生成式预训练
+**关键词**: 文本到视频扩散模型, 指代视频目标分割, 时序一致性, 视觉特征提取, 生成式预训练  
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)  
 
 ## 一句话总结
 本文首次探索预训练文本到视频（T2V）扩散模型的视觉特征用于视频理解任务，提出 VD-IT 框架，通过文本引导的图像投影和视频特定噪声预测两项关键设计，从固定的 T2V 扩散模型中提取具有优越时序语义一致性的视觉特征，在 R-VOS 四大基准上超越了使用判别式预训练视频骨干网络（如 Video Swin Transformer）的 SOTA 方法。

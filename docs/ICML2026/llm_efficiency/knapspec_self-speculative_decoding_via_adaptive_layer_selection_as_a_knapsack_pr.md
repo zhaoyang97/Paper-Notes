@@ -13,13 +13,17 @@ tags:
   - "动态规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnapSpec: Self-Speculative Decoding via Adaptive Layer Selection as a Knapsack Problem
 
 **会议**: ICML 2026  
 **arXiv**: [2602.20217](https://arxiv.org/abs/2602.20217)  
 **代码**: https://github.com/kaist-flexml-lab/knapspec (有)  
 **领域**: LLM效率  
-**关键词**: 自推测解码, 层选择, 背包问题, 长上下文推理, 动态规划
+**关键词**: 自推测解码, 层选择, 背包问题, 长上下文推理, 动态规划  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/](https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/)  
 
 ## 一句话总结
 KnapSpec 把自推测解码（SSD）的草稿层选择重新建模为 0/1 背包问题，把 Attention 与 MLP 解耦、用上下文长度依赖的硬件延迟作为"重量"、用 hidden state 余弦相似度（首次给出严格证明）作为"价值"，通过并行 DP 在每一步自适应找出最大化 Tokens-per-Time 的子网络，在 Qwen3 / Llama3 上长上下文场景拿到最高 1.47× 的真实墙钟加速且无需额外训练。

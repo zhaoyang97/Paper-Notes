@@ -13,6 +13,9 @@ tags:
   - "hallucination mitigation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fragments to Facts: A Curriculum-Driven DPO Approach for Generating Hindi News Veracity Explanations
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: Project Page: From Fragments to Facts（缓存未提供 URL）  
 **领域**: 多语言NLP / 事实核查 / 解释生成  
 **关键词**: Hindi fact-checking, DPO, curriculum learning, explanation generation, hallucination mitigation  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/](https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/)  
 
 ## 一句话总结
 本文提出 DeFactoX，用课程学习组织 Hindi 新闻偏好数据，并在 DPO 中加入 Actuality 和 Finesse 两个事实性/稳定性信号，使模型能同时预测新闻真伪并生成更接近人工事实核查解释的 Hindi rationale。

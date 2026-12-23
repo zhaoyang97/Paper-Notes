@@ -13,13 +13,17 @@ tags:
   - "3D姿态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kinoshita_Action_Motifs_Self-Supervised_Hierarchical_Representation_of_Human_Body_Movements_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://vision.ist.i.kyoto-u.ac.jp/ ）  
 **领域**: 人体理解 / 自监督表示学习 / 人体行为建模  
-**关键词**: 动作基元, 层级表示, 自监督, JEPA, 3D姿态
+**关键词**: 动作基元, 层级表示, 自监督, JEPA, 3D姿态  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/](https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/)  
 
 ## 一句话总结
 本文提出 A4Mer，一个嵌套的隐空间 Transformer，从 3D 姿态序列中**完全自监督**地学出「Action Atoms（原子动作）→ Action Motifs（动作母题）」两级层级表示——让语义有意义、可复用的变长动作片段自下而上"涌现"出来，并用它在动作识别、长时运动预测、运动插值三项任务上显著超越现有定长表示。

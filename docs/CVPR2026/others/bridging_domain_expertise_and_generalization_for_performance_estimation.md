@@ -12,6 +12,9 @@ tags:
   - "置信度融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Domain Expertise and Generalization for Performance Estimation
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 模型评估 / 性能估计  
 **关键词**: 性能估计, 分布偏移, 基础模型, 测试时校准, 置信度融合  
+**网页版**: [https://papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/](https://papernotes.org/CVPR2026/others/bridging_domain_expertise_and_generalization_for_performance_estimation/)  
 
 ## 一句话总结
 在没有标签的分布偏移测试集上估计模型精度时，本文不再只看被评估模型自己的输出，而是引入一个基础模型（CLIP/SigLIP）当"外部参照"，先用 JS 散度把它的预测校准到与被评估模型同一个置信度尺度，再按置信度加权融合成一个"伪真标签"分布，用被评估模型预测与这个分布的一致性来估计精度，平均 MAE 从次优的 6.72% 降到 6.53%。

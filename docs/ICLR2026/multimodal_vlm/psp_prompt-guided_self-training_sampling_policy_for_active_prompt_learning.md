@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSP: Prompt-Guided Self-Training Sampling Policy for Active Prompt Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7D7VLU9227](https://openreview.net/forum?id=7D7VLU9227)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 主动提示学习、CLIP、Soft Actor-Critic、自训练、伪标签
+**关键词**: 主动提示学习、CLIP、Soft Actor-Critic、自训练、伪标签  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/)  
 
 ## 一句话总结
 PSP 把"选哪些样本去标注"建模成一个强化学习问题：用 Soft Actor-Critic 配上一个由 prompt 学习反馈算出来的"真实-伪标签混合奖励"来端到端优化采样策略，同时用教师 CLIP 给未选中的样本打可靠伪标签，让被选样本真正服务于 prompt 模板的优化，在七个下游数据集上把平均准确率从 74.36% 提到 76.87%。

@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BrnlCSqO6n](https://openreview.net/forum?id=BrnlCSqO6n)  
 **代码**: https://github.com/Sylvan820/Specbranch  
 **领域**: LLM效率  
-**关键词**: 投机解码, 分支并行, 回滚感知, 自适应草稿长度, 推理加速
+**关键词**: 投机解码, 分支并行, 回滚感知, 自适应草稿长度, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/](https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/)  
 
 ## 一句话总结
 SpecBranch 借鉴 CPU 分支预测思想，让草稿模型在目标模型验证的同时并行生成多条"投机分支"以对冲拒绝，并用一个融合显式目标特征与隐式置信度的轻量三分类器（H-RAD）自适应决定草稿长度与分支点，在弱对齐模型上把回滚率从 66–90% 压到 40% 以下，相比自回归解码取得 1.8×∼4.5× 的端到端加速且保持采样分布无损。

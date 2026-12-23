@@ -14,6 +14,9 @@ tags:
   - "ReAct"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/xjzzzzzzzz/MCPSafety](https://github.com/xjzzzzzzzz/MCPSafety)  
 **领域**: LLM 安全 / Agent 安全 / 评测基准  
 **关键词**: Model Context Protocol, MCP 安全, LLM Agent, 工具投毒, 安全评测基准, ReAct  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/](https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/)  
 
 ## 一句话总结
 基于真实 MCP 服务器构建的安全评测基准，用统一的 20 类攻击分类法（覆盖 server/host/user 三侧）、跨 5 个真实领域的多轮 ReAct 任务，系统揭示了当前主流 LLM Agent 在 MCP 环境下普遍脆弱、且存在「能力越强越不安全」的安全-效用权衡。

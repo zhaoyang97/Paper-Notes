@@ -13,13 +13,17 @@ tags:
   - "竞赛编程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can We Further Elicit Reasoning in LLMs? Critic-Guided Planning with Retrieval-Augmentation for Solving Challenging Tasks
 
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.1244/)
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 批判引导规划, 检索增强, 蒙特卡洛树搜索, 子目标分解, 竞赛编程
+**关键词**: 批判引导规划, 检索增强, 蒙特卡洛树搜索, 子目标分解, 竞赛编程  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/](https://papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/)  
 
 ## 一句话总结
 

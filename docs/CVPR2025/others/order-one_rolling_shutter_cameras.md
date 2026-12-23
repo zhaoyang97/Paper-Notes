@@ -12,13 +12,17 @@ tags:
   - "代数几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Order-One Rolling Shutter Cameras
 
 **会议**: CVPR 2025  
 **arXiv**: [2403.11295](https://arxiv.org/abs/2403.11295)  
 **代码**: 无  
 **领域**: 计算机视觉 / 相机几何  
-**关键词**: 卷帘快门, 多视图几何, 相机模型, 最小问题, 代数几何
+**关键词**: 卷帘快门, 多视图几何, 相机模型, 最小问题, 代数几何  
+**网页版**: [https://papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/](https://papernotes.org/CVPR2025/others/order-one_rolling_shutter_cameras/)  
 
 ## 一句话总结
 提出 Order-One Rolling Shutter (RS1) 相机的统一理论，证明了将空间点映射到恰好一个图像点的卷帘快门相机类的数学特征，构建了显式参数化，并完整分类了线性 RS1 相机的 31 个相对位姿最小问题。

@@ -13,13 +13,17 @@ tags:
   - "能量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Conceptual Blindspots in Generative Image Models Using Sparse Autoencoders
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2sNrnTTEcv](https://openreview.net/forum?id=2sNrnTTEcv)  
 **代码**: https://conceptual-blindspots.github.io  
 **领域**: 可解释性 / 扩散模型 / 生成评测  
-**关键词**: 稀疏自编码器, 概念盲点, 生成图像模型, DINOv2, 能量模型
+**关键词**: 稀疏自编码器, 概念盲点, 生成图像模型, DINOv2, 能量模型  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/](https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/)  
 
 ## 一句话总结
 本文提出一套用稀疏自编码器（SAE）系统性诊断"概念盲点"的框架——把真实图像与模型生成图像都映射到 RA-SAE 学到的 32,000 个可解释概念上，用一个能量差指标 $\delta(k)$ 量化每个概念在生成分布里是被"压制"还是被"夸大"，从而把过去只能轶事性吐槽的生成失败（比如画不出鸟食器、手指数量错）变成可量化、可对比、可探索的结构化分析。

@@ -13,13 +13,17 @@ tags:
   - "模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Guided Model Selection for Tabular Foundation Models in Biomolecule Efficacy Prediction
 
 **会议**: NeurIPS 2025 (Workshop: Multi-modal Foundation Models for Life Sciences)  
 **arXiv**: [2510.02476](https://arxiv.org/abs/2510.02476)  
 **代码**: 无  
 **领域**: 生物信息学, 表格基础模型  
-**关键词**: TabPFN, siRNA功效预测, 不确定性引导, 后验集成, 模型选择
+**关键词**: TabPFN, siRNA功效预测, 不确定性引导, 后验集成, 模型选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/)  
 
 ## 一句话总结
 

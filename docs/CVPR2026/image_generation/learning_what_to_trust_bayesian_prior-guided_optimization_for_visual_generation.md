@@ -13,13 +13,17 @@ tags:
   - "后训练对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What to Trust: Bayesian Prior-Guided Optimization for Visual Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learning_What_to_Trust_Bayesian_Prior-Guided_Optimization_for_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像/视频生成 / 强化学习后训练  
-**关键词**: GRPO, 奖励不确定性, 贝叶斯先验, 视觉生成, 后训练对齐
+**关键词**: GRPO, 奖励不确定性, 贝叶斯先验, 视觉生成, 后训练对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/](https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/)  
 
 ## 一句话总结
 BPGO 给视觉生成的 GRPO 后训练加了一个"语义先验锚"，用观测奖励与先验的偏差当不确定性信号，在组间做贝叶斯信任分配（可靠组放大、模糊组压制）、在组内做先验锚定的奖励重归一化（拉开自信偏差、压缩模糊分数），在文/图、文/视频、图/视频生成上比标准 GRPO 和 DanceGRPO 收敛更快、语义对齐更强。

@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill Path: Unveiling Language Skills from Circuit Graphs
 
 **会议**: AAAI2026 Oral  
 **arXiv**: [2410.01334](https://arxiv.org/abs/2410.01334)  
 **代码**: [GitHub](https://github.com/Zodiark-ch/Language-Skill-of-LLMs)  
 **领域**: 因果推理  
-**关键词**: 机制可解释性, 电路发现, skill path, causal mediation, 语言模型
+**关键词**: 机制可解释性, 电路发现, skill path, causal mediation, 语言模型  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/](https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/)  
 
 ## 一句话总结
 

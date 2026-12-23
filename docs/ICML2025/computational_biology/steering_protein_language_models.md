@@ -13,13 +13,17 @@ tags:
   - "无训练控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/steering_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/steering_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Protein Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2509.07983](https://arxiv.org/abs/2509.07983)  
 **代码**: 无（Tencent AI Lab）  
 **领域**: 蛋白质工程 / 计算生物学  
-**关键词**: 蛋白质语言模型, Activation Steering, 蛋白质优化, 突变位点识别, 无训练控制
+**关键词**: 蛋白质语言模型, Activation Steering, 蛋白质优化, 突变位点识别, 无训练控制  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/steering_protein_language_models/](https://papernotes.org/ICML2025/computational_biology/steering_protein_language_models/)  
 
 ## 一句话总结
 

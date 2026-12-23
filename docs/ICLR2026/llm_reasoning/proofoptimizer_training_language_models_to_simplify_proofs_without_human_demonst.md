@@ -13,13 +13,17 @@ tags:
   - "自监督训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/proofoptimizer_training_language_models_to_simplify_proofs_without_human_demonst/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/proofoptimizer_training_language_models_to_simplify_proofs_without_human_demonst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=huptrb4JTa](https://openreview.net/forum?id=huptrb4JTa)  
 **代码**: 待确认（论文承诺开源评测集与模型生成的证明）  
 **领域**: LLM推理 / 形式化定理证明  
-**关键词**: 证明化简、Lean、专家迭代、强化学习、自监督训练
+**关键词**: 证明化简、Lean、专家迭代、强化学习、自监督训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/proofoptimizer_training_language_models_to_simplify_proofs_without_human_demonst/](https://papernotes.org/ICLR2026/llm_reasoning/proofoptimizer_training_language_models_to_simplify_proofs_without_human_demonst/)  
 
 ## 一句话总结
 ProofOptimizer 是第一个**不需要任何人工化简示范**就能学会缩短 Lean 证明的 7B 语言模型：它用「符号 linter + 7B 模型 + 迭代化简」三件套，靠 Lean 编译器自动验证、用专家迭代和 RL 自举训练，把 SOTA 神经证明器生成的冗长证明在 miniF2F 上平均压缩 87%、PutnamBench 上 57%、Seed-Prover 的 IMO 2025 证明上 50%，且化简后的证明编译更快、回流当训练数据还能反过来提升证明器性能。

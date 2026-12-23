@@ -12,6 +12,9 @@ tags:
   - "图稀疏化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Spectral Sparsification via Uniform Edge Sampling
 
 **会议**: NEURIPS2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 谱稀疏化, 均匀采样, 谱聚类, 有效电阻, 图稀疏化  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/](https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/)  
 
 ## 一句话总结
 本文证明在具有良好聚类结构的图上（结构比 Υ(k) 足够大），**均匀边采样**即可保留谱聚类所需的谱子空间结构，无需昂贵的有效电阻预计算——这是首个关于均匀采样保持结构的可证明保证。

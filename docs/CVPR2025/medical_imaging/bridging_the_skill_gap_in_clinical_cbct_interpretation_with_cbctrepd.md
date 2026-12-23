@@ -13,13 +13,17 @@ tags:
   - "多级评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Skill Gap in Clinical CBCT Interpretation with CBCTRepD
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10933](https://arxiv.org/abs/2603.10933)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: CBCT报告生成, 放射AI协作, 口腔颌面, 医学报告生成, 多级评估
+**关键词**: CBCT报告生成, 放射AI协作, 口腔颌面, 医学报告生成, 多级评估  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/](https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/)  
 
 ## 一句话总结
 

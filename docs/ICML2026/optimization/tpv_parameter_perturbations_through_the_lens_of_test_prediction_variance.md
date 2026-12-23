@@ -13,6 +13,9 @@ tags:
   - "训练集模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPV: Parameter Perturbations Through the Lens of Test Prediction Variance
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文文末标注 "Code Available Here"（具体仓库需查 arXiv 页面）  
 **领域**: 优化  
 **关键词**: 预测方差, 参数扰动, 良性过拟合, 宽极小, 训练集模型选择  
+**网页版**: [https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/](https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/)  
 
 ## 一句话总结
 作者把"训好模型对参数扰动的局部预测敏感度"形式化为 Test Prediction Variance（TPV），证明其在一阶近似下化为 $\mathrm{Tr}(H_{\mathrm{eff}}C)$ 的迹形式，从而把 SGD 噪声、标签噪声、量化、剪枝放进同一个曲率–协方差框架，并给出一个完全用训练集就能估计 TPV 的稳定性定理，落地为 label-free 剪枝准则 JBR 和无需测试标签的模型选择信号。

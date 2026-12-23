@@ -12,13 +12,17 @@ tags:
   - "多变量线性回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC-Bayes Bounds for Multivariate Linear Regression and Linear Autoencoders
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.12905](https://arxiv.org/abs/2512.12905)  
 **代码**: 无  
 **领域**: 统计学习理论 / 推荐系统  
-**关键词**: PAC-Bayes, 泛化界, 线性自编码器, 多变量线性回归, 推荐系统
+**关键词**: PAC-Bayes, 泛化界, 线性自编码器, 多变量线性回归, 推荐系统  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/](https://papernotes.org/NeurIPS2025/recommender/pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/)  
 
 ## 一句话总结
 

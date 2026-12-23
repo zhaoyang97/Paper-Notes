@@ -14,13 +14,17 @@ tags:
   - "普遍鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarially Pretrained Transformers May Be Universally Robust In-Context Learners
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=11eHIPnWDx](https://openreview.net/forum?id=11eHIPnWDx)  
 **代码**: https://github.com/s-kumano/universally-robust-in-context-learner  
 **领域**: 学习理论 / 对抗鲁棒性 / 上下文学习  
-**关键词**: 对抗训练, 上下文学习, 线性 Transformer, 鲁棒特征, 普遍鲁棒性
+**关键词**: 对抗训练, 上下文学习, 线性 Transformer, 鲁棒特征, 普遍鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/](https://papernotes.org/ICLR2026/learning_theory/adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/)  
 
 ## 一句话总结
 本文给出第一份理论分析：在多个分类任务上做过对抗预训练的单层线性 Transformer，可以仅凭干净示例的上下文学习（in-context learning），就对未见过的新分类任务获得对抗鲁棒性——无需任何额外的对抗训练或对抗样本，因为模型学会了自适应地聚焦"鲁棒特征"。

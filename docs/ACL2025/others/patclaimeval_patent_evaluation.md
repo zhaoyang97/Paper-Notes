@@ -12,6 +12,9 @@ tags:
   - "法律文本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Evaluation for Generated Patent Claims
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/scylj1/PatClaimEval](https://github.com/scylj1/PatClaimEval)  
 **领域**: 其他  
 **关键词**: 专利权利要求, 评估基准, 自动评估, 对比学习, 法律文本  
+**网页版**: [https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/](https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/)  
 
 ## 一句话总结
 提出首个专利权利要求评估基准 Patent-CE（1228 个专家标注的比较评估数据点）和专用评估方法 PatClaimEval（基于 Longformer + 对比学习变体），在特征完整性、概念清晰度、术语一致性、逻辑连接和整体质量五个维度上与人类专家评估的相关性全面超越 13 种现有指标（包括 G-Eval-4），整体质量维度的 Spearman 提升 58%。

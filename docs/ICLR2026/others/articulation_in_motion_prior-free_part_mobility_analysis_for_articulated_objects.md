@@ -14,6 +14,9 @@ tags:
   - "interaction video"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulation in Motion: Prior-Free Part Mobility Analysis for Articulated Objects
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [AiM](https://haoai-1997.github.io/AiM/)
 **领域**: 其他  
 **关键词**: articulated objects, Gaussian splatting, part segmentation, joint estimation, sequential RANSAC, prior-free, interaction video  
+**网页版**: [https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/](https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/)  
 
 ## 一句话总结
 

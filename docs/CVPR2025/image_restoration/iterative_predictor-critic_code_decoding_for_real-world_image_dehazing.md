@@ -13,13 +13,17 @@ tags:
   - "Predictor-Critic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Predictor-Critic Code Decoding for Real-World Image Dehazing
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.13147](https://arxiv.org/abs/2503.13147)  
 **代码**: 有（论文标注 [Code] [Website]）  
 **领域**: 图像复原 / 去雾  
-**关键词**: 真实世界去雾, 码本先验, 迭代解码, VQGAN, Predictor-Critic
+**关键词**: 真实世界去雾, 码本先验, 迭代解码, VQGAN, Predictor-Critic  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/](https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Agent 训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebClipper: Efficient Evolution of Web Agents with Graph-based Trajectory Pruning
 
 **会议**: ACL2026  
 **arXiv**: [2602.12852](https://arxiv.org/abs/2602.12852)  
 **代码**: https://github.com/AQ-MedAI/AntAFu-DeepResearch  
 **领域**: LLM Agent  
-**关键词**: Web Agent、轨迹剪枝、状态图、工具调用效率、Agent 训练
+**关键词**: Web Agent、轨迹剪枝、状态图、工具调用效率、Agent 训练  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/](https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/)  
 
 ## 一句话总结
 WebClipper 把 Web Agent 的长工具调用轨迹建模成“动作节点-信息节点”状态图，再挖掘最小必要 DAG 来剪掉循环搜索和无效分支，使 Deep Research 类 agent 平均减少约 21% 工具轮次和 19.4% token，同时保持甚至提升准确率。

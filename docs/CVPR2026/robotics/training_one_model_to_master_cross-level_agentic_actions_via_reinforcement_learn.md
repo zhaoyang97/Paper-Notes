@@ -13,13 +13,17 @@ tags:
   - "Minecraft"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training One Model to Master Cross-Level Agentic Actions via Reinforcement Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.09706](https://arxiv.org/abs/2512.09706)  
 **代码**: https://github.com/CraftJarvis/OpenHA (有)  
 **领域**: 具身智能 / Agent / 强化学习  
-**关键词**: 异构动作空间, 动作空间选择, 多轮GRPO, 具身游戏智能体, Minecraft
+**关键词**: 异构动作空间, 动作空间选择, 多轮GRPO, 具身游戏智能体, Minecraft  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/](https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/)  
 
 ## 一句话总结
 CrossHA 把"语言/grounding/motion/原子/latent"等异构动作空间统一进一个 VLM 智能体，用"混合 SFT → 单步 RL → 多轮 RL"的三阶段 GRPO 管线训练它**在轨迹每一步自主挑选最合适的动作空间**，仅用 30 个 Minecraft 任务训练就泛化到 800+ 任务并刷到 SOTA（全任务 ASR 54.6%）。

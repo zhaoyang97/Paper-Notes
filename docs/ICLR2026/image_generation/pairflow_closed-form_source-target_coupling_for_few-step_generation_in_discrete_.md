@@ -13,13 +13,17 @@ tags:
   - "免教师"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PairFlow: Closed-Form Source-Target Coupling for Few-Step Generation in Discrete Flow Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awEvtKliMC](https://openreview.net/forum?id=awEvtKliMC)  
 **代码**: 项目页 https://pair-flow.github.io  
 **领域**: 扩散模型 / 离散扩散 / 少步生成  
-**关键词**: 离散流模型, 少步采样, 闭式速度场, 源-目标配对, 免教师
+**关键词**: 离散流模型, 少步采样, 闭式速度场, 源-目标配对, 免教师  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/](https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/)  
 
 ## 一句话总结
 PairFlow 用闭式的离散流速度场（由 Hamming 距离决定），从数据出发反向反演出与之配对的源样本，仅花不到训练成本 1.7% 的预处理就能让离散流模型实现少步生成，效果追平甚至超过需要预训练教师 + 微调的蒸馏方法。

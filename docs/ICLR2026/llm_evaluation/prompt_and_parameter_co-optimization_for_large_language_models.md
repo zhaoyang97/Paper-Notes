@@ -13,13 +13,17 @@ tags:
   - "离散-连续优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt and Parameter Co-Optimization for Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24245](https://arxiv.org/abs/2509.24245)  
 **代码**: [https://github.com/BoXiaohe/MetaTuner](https://github.com/BoXiaohe/MetaTuner)  
 **领域**: LLM评测  
-**关键词**: prompt优化, 微调, 联合优化, LoRA, 离散-连续优化
+**关键词**: prompt优化, 微调, 联合优化, LoRA, 离散-连续优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/)  
 
 ## 一句话总结
 提出 MetaTuner 框架，通过共享 meta encoder 同时生成 prompt 和 LoRA 参数，将离散 prompt 优化与连续参数微调统一为端到端可优化的联合框架，在数学推理和问答任务上大幅超越单独优化的方法。

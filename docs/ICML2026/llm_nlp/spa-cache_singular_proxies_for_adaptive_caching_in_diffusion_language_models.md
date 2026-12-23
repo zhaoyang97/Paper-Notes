@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPA-Cache: Singular Proxies for Adaptive Caching in Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02544](https://arxiv.org/abs/2602.02544)  
 **代码**: https://github.com/wenhao728/spa-cache (有)  
 **领域**: LLM 效率 / 扩散语言模型 / 推理加速  
-**关键词**: Diffusion LM, KV Cache, 奇异值分解, 自适应预算, 推理加速
+**关键词**: Diffusion LM, KV Cache, 奇异值分解, 自适应预算, 推理加速  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/](https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/)  
 
 ## 一句话总结
 SPA-Cache 把扩散语言模型 (DLM) 中"哪些 token 需要更新"的判定，从原本在 $d=4096$ 维 Value 空间做余弦相似度，压缩到 $r=128$ 的奇异子空间，并按层动态分配更新预算，在不掉精度的前提下让 LLaDA-8B 在 GSM8K 上达到 $6.4\times$、在 MBPP 上达到 $8\times$ 的吞吐提升，叠加并行解码后总加速 $28\times$。

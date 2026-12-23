@@ -12,13 +12,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 工业缺陷分类 / 小样本学习 / 双曲表示学习  
-**关键词**: 双曲空间, 缺陷特征合成, 小样本分类, 原型建模, 对比学习
+**关键词**: 双曲空间, 缺陷特征合成, 小样本分类, 原型建模, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/](https://papernotes.org/CVPR2026/others/hyperbolic_defect_feature_synthesis_for_few-shot_defect_classification/)  
 
 ## 一句话总结
 本文提出 HypDFS，把工业缺陷的特征合成从欧氏空间搬到**双曲空间**——用少量双曲缺陷原型建模缺陷分布、采样出合成特征，再配残差适配器和分层缺陷对比损失，利用双曲空间天然适合表达"树状层级"的特性，在 MVTec-FS 和 MTD 小样本基准上大幅超越欧氏基线。

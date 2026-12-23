@@ -13,13 +13,17 @@ tags:
   - "指代分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Patch-as-Decodable-Token: Towards Unified Multi-Modal Vision Tasks in MLLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xF0Dcmvsl0](https://openreview.net/forum?id=xF0Dcmvsl0)  
 **代码**: https://github.com/Gorilla-Lab-SCUT/PaDT  
 **领域**: 多模态VLM  
-**关键词**: MLLM, 视觉参考token, 统一视觉任务, 目标检测, 指代分割
+**关键词**: MLLM, 视觉参考token, 统一视觉任务, 目标检测, 指代分割  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/)  
 
 ## 一句话总结
 PaDT 把查询图像自身的 patch 特征直接当成"可解码 token"（Visual Reference Token, VRT）插进 MLLM 的自回归输出里，让一个 MLLM 不再用文本坐标、而是用图像 patch 本身来表示被检测的物体，再用一个轻量解码器把这些 VRT 转成框/掩码/分数，从而在检测、指代理解、指代分割、指代图像描述四类任务上统一取得 SOTA——3B 模型在 RefCOCO REC 上超过 78B 的 InternVL3。

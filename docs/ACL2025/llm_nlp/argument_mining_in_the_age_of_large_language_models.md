@@ -13,12 +13,16 @@ tags:
   - "论证质量评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Argument Mining in the Age of Large Language Models
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 论辩挖掘, 大语言模型, 论证结构识别, 立场检测, 论证质量评估
+**关键词**: 论辩挖掘, 大语言模型, 论证结构识别, 立场检测, 论证质量评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/argument_mining_in_the_age_of_large_language_models/)  
 
 ## 一句话总结
 本文系统性地研究了大语言模型时代下论辩挖掘（Argument Mining）任务的现状与挑战，通过全面的实验评估了LLM在论证组件识别、论证关系分类、论证质量评估等子任务上的表现，并提出了针对性的改进策略，揭示了LLM在结构化论辩理解方面的优势与不足。

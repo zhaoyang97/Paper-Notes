@@ -13,6 +13,9 @@ tags:
   - "Post-hoc XAI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Distribution–Informed Shapley Values for Sparse Counterfactual Explanations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/youlei202/XAI-COLA](https://github.com/youlei202/XAI-COLA)（PyPI: `xai-cola`）  
 **领域**: 可解释 AI / 特征归因 / 反事实解释  
 **关键词**: Counterfactual Explanation, Shapley Value, Optimal Transport, Sparsity, Post-hoc XAI  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/](https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/)  
 
 ## 一句话总结
 提出 COLA 框架：用最优传输（OT）在事实集与反事实集之间求一个耦合矩阵，再用它驱动 Shapley 归因（p-SHAP）来精修任意现成的反事实解释，使其在保持目标翻转效果的前提下只改 26–45% 的原始特征。

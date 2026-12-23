@@ -13,12 +13,16 @@ tags:
   - "重构与任务显著性鸿沟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Interpretability: When, Why, and How Sparse Autoencoders Enable Label-Free Visual Steering
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.01247](https://arxiv.org/abs/2506.01247)  
 **领域**: 模型可解释性  
-**关键词**: 稀疏自编码器 (SAE)、视觉表征操控 (Visual Steering)、冻结视觉语言模型、无标签测试时干预、重构与任务显著性鸿沟
+**关键词**: 稀疏自编码器 (SAE)、视觉表征操控 (Visual Steering)、冻结视觉语言模型、无标签测试时干预、重构与任务显著性鸿沟  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/](https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/)  
 
 ## 一句话总结
 本文提出视觉稀疏操控方法 VS2，首次将稀疏自编码器（SAE）从被动的事后可解释性分析拓展为主动的下游表征干预空间，通过在冻结 CLIP 图像编码器激活上放大活跃稀疏特征并解码差值，以不足 0.1% 的推理计算开销实现无标签测试时零样本分类提升，并建立了质心偏差操控的闭式几何解释与基于未解释方差比（FVU）的可靠性门控机制。

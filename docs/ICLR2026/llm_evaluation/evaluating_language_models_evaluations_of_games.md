@@ -13,6 +13,9 @@ tags:
   - "资源理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Language Models' Evaluations of Games
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测 / 计算认知科学  
 **关键词**: 元推理, 游戏评估, 人类对齐, 推理模型, 资源理性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/](https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/)  
 
 ## 一句话总结
 本文提出一个全新评测范式——不再考核 AI「会不会玩游戏」，而是考核它「会不会评判一个游戏值不值得玩」，用 121 个全新棋类游戏 + 450 多份人类判断，系统比较语言/推理模型在「估算收益(公平性)」和「评估趣味性」两类查询上与人类、博弈论最优解、符号化博弈智能体的对齐程度。

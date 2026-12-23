@@ -14,6 +14,9 @@ tags:
   - "KV-Cache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Parallel: Accelerating Diffusion Large Language Models via Learnable Parallel Decoding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（项目页 + GitHub，论文 abstract 中给出）  
 **领域**: LLM 推理加速 / 扩散语言模型  
 **关键词**: diffusion LLM, 并行解码, 可学习 filter, 推理加速, LLaDA, KV-Cache  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/)  
 
 ## 一句话总结
 针对扩散语言模型（dLLM）并行解码依赖固定启发式（如置信度阈值）、对不同输入不自适应的痛点，本文用一个极轻量（2 层 MLP、约 2 千参数、6 分钟训练）的可学习 filter 去逼近"一旦预测正确就立即定稿"的 oracle 策略，再配合 End-of-Text 早停，在 LLaDA-8B 上实现最高 22.58× 加速且几乎不掉点，叠加 KV-Cache 后达 57.51×。

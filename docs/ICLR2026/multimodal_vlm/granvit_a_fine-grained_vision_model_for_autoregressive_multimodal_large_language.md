@@ -14,6 +14,9 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GranViT: A Fine-Grained Vision Model For Autoregressive Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态视觉编码器 / 细粒度感知  
 **关键词**: 视觉编码器, MLLM, 细粒度感知, 自回归预训练, 区域级标注, 自蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/](https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/)  
 
 ## 一句话总结
 通过构建 2951 万图像 / 1.83 亿区域级标注的 Gran-29M 数据集，并用「Bbox→Caption / Caption→Bbox」双向自回归任务 + 局部自蒸馏来预训练视觉编码器，GranViT 让 ViT 第一次具备了对齐 LLM 语义空间的细粒度局部感知能力，在视觉 grounding 与 OCR 理解上刷新 SOTA。

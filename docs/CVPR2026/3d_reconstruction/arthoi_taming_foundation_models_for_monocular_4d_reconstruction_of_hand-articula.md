@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtHOI: Taming Foundation Models for Monocular 4D Reconstruction of Hand-Articulated-Object Interactions
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25791](https://arxiv.org/abs/2603.25791)  
 **代码**: [https://arthoi-reconstruction.github.io](https://arthoi-reconstruction.github.io)  
 **领域**: 重建与渲染  
-**关键词**: Hand-Object Interaction, Articulated Object, 4D Reconstruction, Foundation Models, MLLM
+**关键词**: Hand-Object Interaction, Articulated Object, 4D Reconstruction, Foundation Models, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/](https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/)  
 
 ## 一句话总结
 ArtHOI 首次实现了从单目 RGB 视频重建手与铰接物体（如剪刀、眼镜、笔记本电脑）4D 交互的完整流水线，通过自适应采样精化（ASR）优化物体度量尺度和位姿、以及 MLLM 引导的手物对齐方法，在多个数据集上超越了需要预扫描物体几何的基线 RSRD。

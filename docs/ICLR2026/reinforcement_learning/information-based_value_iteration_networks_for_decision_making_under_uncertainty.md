@@ -14,6 +14,9 @@ tags:
   - "可微规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-based Value Iteration Networks for Decision Making Under Uncertainty
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement learning / POMDP planning  
 **关键词**: Value Iteration Network, POMDP, 部分可观测, Pairwise Heuristic, 价值of信息, 可微规划  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/](https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/)  
 
 ## 一句话总结
 本文提出 VI2N（Value Iteration with Value of Information Network），把"成对启发式"（Pairwise Heuristic）做成可微的卷积网络模块，让价值迭代网络第一次能在高感知歧义的部分可观测导航环境中学会"先消除不确定性、再去拿奖励"的策略。

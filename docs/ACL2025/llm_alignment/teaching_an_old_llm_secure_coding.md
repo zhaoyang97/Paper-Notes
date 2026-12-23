@@ -13,13 +13,17 @@ tags:
   - "code security"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching an Old LLM Secure Coding: Localized Preference Optimization on Distilled Preferences
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00419](https://arxiv.org/abs/2506.00419)  
 **代码**: [https://github.com/StonyBrookNLP/disco-lpo](https://github.com/StonyBrookNLP/disco-lpo)  
 **领域**: 对齐RLHF  
-**关键词**: secure code generation, preference optimization, localized alignment, CWE, code security
+**关键词**: secure code generation, preference optimization, localized alignment, CWE, code security  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/](https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/)  
 
 ## 一句话总结
 提出 DiSCo（从前沿 LLM 蒸馏的安全代码偏好数据集，10K 实例覆盖 431 种 CWE）和 LPO（局部偏好优化算法，仅在安全相关 token 上传播损失），在四个安全编码基准上减少 19-40% 的安全问题，同时提升 3-10% 的代码质量。

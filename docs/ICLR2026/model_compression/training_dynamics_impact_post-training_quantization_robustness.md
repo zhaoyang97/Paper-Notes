@@ -13,12 +13,16 @@ tags:
   - "平坦极小点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Dynamics Impact Post-Training Quantization Robustness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZXr3Xx7Z1O](https://openreview.net/forum?id=ZXr3Xx7Z1O)  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 学习率调度, 训练动态, 权重平均, 平坦极小点
+**关键词**: 后训练量化, 学习率调度, 训练动态, 权重平均, 平坦极小点  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/](https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/)  
 
 ## 一句话总结
 作者在最大 32B 参数、15T token 的开源大模型训练轨迹上系统测量了 GPTQ 后训练量化（PTQ）误差，发现量化误差的激增并非由"训练数据量变大"导致，而是由学习率衰减等训练动态主导；据此提出"保持更大学习率""沿轨迹做权重平均"两类干预，可在不损失精度的前提下显著改善量化鲁棒性，并用损失曲面的平坦度（曲率/Hessian）给出统一解释。

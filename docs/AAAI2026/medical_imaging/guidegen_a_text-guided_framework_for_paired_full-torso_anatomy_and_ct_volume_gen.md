@@ -7,6 +7,9 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideGen: A Text-Guided Framework for Paired Full-Torso Anatomy and CT Volume Generation
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/OvO1111/GuideGen](https://github.com/OvO1111/GuideGen)
 - **领域**: 医学图像
 - **关键词**: CT生成, 文本引导, 解剖掩码合成, 全躯干, 分类扩散模型, 高动态范围, 分割数据增强
+- **网页版**: [https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/](https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/)
 
 ## 一句话总结
 

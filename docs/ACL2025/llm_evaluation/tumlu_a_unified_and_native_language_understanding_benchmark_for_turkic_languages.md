@@ -13,13 +13,17 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TUMLU: A Unified and Native Language Understanding Benchmark for Turkic Languages
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11020](https://arxiv.org/abs/2502.11020)  
 **代码**: [ceferisbarov/TUMLU](https://github.com/ceferisbarov/TUMLU)  
 **领域**: NLP / 多语言NLU / 基准评测  
-**关键词**: MMLU, 突厥语系, 多语言基准, 原生语言评估, 低资源语言
+**关键词**: MMLU, 突厥语系, 多语言基准, 原生语言评估, 低资源语言  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/](https://papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/)  
 
 ## 一句话总结
 

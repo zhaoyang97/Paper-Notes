@@ -11,6 +11,9 @@ tags:
   - "机械可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of Factual (Mis)Alignment between LLMs’ Short- and Long-Form Answers
 
 **会议**: EMNLP 2026  
@@ -18,6 +21,7 @@ tags:
 **代码**: [https://github.com/WorldHellow/SLAQ](https://github.com/WorldHellow/SLAQ)  
 **领域**: LLM 其他  
 **关键词**: 事实一致性, 长短文本问答, 知识检索失效, 动量效应, 机械可解释性  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/)  
 
 ## 一句话总结
 本研究针对大语言模型在回答简单事实与复合长文本事实时的行为断层，构建了包含 600 个主题与 3,000 个事实的控制式评测框架 SLAQ，评估 16 种主流开源模型后发现模型表面呈现 73%-78% 的高对齐度实则由“双重答错”的负向对齐主导，并揭示了长文本生成中高达 7% 步进的误差累积动量效应；进一步通过 768 GPU 时的零消融神经机制分析证明，一致性回答高度共享底层计算回路，且利用注意力头重要度排序可达 80% 准确率（ROC-AUC 0.85）提前预判事实对齐状态。

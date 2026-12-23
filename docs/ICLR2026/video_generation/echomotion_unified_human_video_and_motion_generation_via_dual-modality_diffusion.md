@@ -13,6 +13,9 @@ tags:
   - "联合分布建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoMotion: Unified Human Video and Motion Generation via Dual-Modality Diffusion Transformer
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页](https://yuxiaoyang23.github.io/EchoMotion-webpage/)  
 **领域**: 视频生成 / 人体动作生成  
 **关键词**: 人体视频生成, SMPL 运动参数, 双模态扩散 Transformer, MVS-RoPE, 联合分布建模  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/](https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/)  
 
 ## 一句话总结
 EchoMotion 不再把人体视频生成当作纯像素回归问题，而是用双分支 DiT 显式联合建模「视频外观 + SMPL 参数化运动」的联合分布 $p(x, m \mid y)$，配合时序同步的 MVS-RoPE 和两阶段训练，把复杂人体动作视频的解剖合理性和运动连贯性显著提上去，并顺带获得视频↔运动双向跨模态生成能力。

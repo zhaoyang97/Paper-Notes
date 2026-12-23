@@ -14,6 +14,9 @@ tags:
   - "蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel Execution
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/OPPO-PersonalAI/Flash-Searcher](https://github.com/OPPO-PersonalAI/Flash-Searcher)  
 **领域**: LLM Agent / Web Agent / Deep Research  
 **关键词**: 并行推理, DAG, 工具增强 Agent, Deep Research, 工作流优化, 蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/](https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/)  
 
 ## 一句话总结
 把传统 web agent 的"串行思考链"重写成"DAG 并行执行图"，让相互独立的子任务同时检索同时推理，在 BrowseComp / xbench / GAIA / HLE 上拿到 SOTA 的同时把执行步数砍掉 35%、端到端时间缩短约 65%。

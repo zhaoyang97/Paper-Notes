@@ -13,13 +13,17 @@ tags:
   - "VLA 规划器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflectDrive-2: Reinforcement-Learning-Aligned Self-Editing for Discrete Diffusion Driving
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.04647](https://arxiv.org/abs/2605.04647)  
 **论文**: [https://arxiv.org/abs/2605.04647](https://arxiv.org/abs/2605.04647)  
 **领域**: 自动驾驶  
-**关键词**: 自动驾驶规划, 离散扩散模型, 自我编辑 (AutoEdit), 强化学习微调, VLA 规划器
+**关键词**: 自动驾驶规划, 离散扩散模型, 自我编辑 (AutoEdit), 强化学习微调, VLA 规划器  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/](https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/)  
 
 ## 一句话总结
 ReflectDrive-2 提出了一种基于掩码离散扩散与全轨迹强化学习的自动驾驶规划器，通过目标点假设、并行离散轨迹生成与同质空间原地自编辑（AutoEdit），在全流程端到端奖励对齐下将编辑增益从 +0.3 放大至 +1.9 PDMS，以纯视觉输入在 NAVSIM 上达到 91.0 PDMS。

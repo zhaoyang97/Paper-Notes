@@ -13,13 +13,17 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GECUTH82ze](https://openreview.net/forum?id=GECUTH82ze)  
 **代码**: https://github.com/Starrylay/StyliTruth  
 **领域**: LLM安全 / 表征编辑 / 可控生成  
-**关键词**: 激活编辑、风格迁移、真实性、子空间解耦、推理时干预
+**关键词**: 激活编辑、风格迁移、真实性、子空间解耦、推理时干预  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/](https://papernotes.org/ICLR2026/llm_safety/stylitruth_unlocking_stylized_yet_truthful_llm_generation_via_disentangled_steer/)  
 
 ## 一句话总结
 本文发现给 LLM 注入风格的表征编辑会顺带破坏其真实性（称为「风格化诱导的真实性崩塌」），根因是某些注意力头里风格方向与真相方向纠缠在一起；StyliTruth 用正交收缩把两者拆成互相正交的子空间，再在各自子空间里做自适应 token 级编辑，从而在保持风格的同时守住答案的正确性。

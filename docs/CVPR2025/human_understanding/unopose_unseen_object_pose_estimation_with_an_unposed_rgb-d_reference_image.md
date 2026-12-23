@@ -13,13 +13,17 @@ tags:
   - "重叠预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNOPose: Unseen Object Pose Estimation with an Unposed RGB-D Reference Image
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16106](https://arxiv.org/abs/2411.16106)  
 **代码**: [GitHub](https://github.com/shanice-l/UNOPose)  
 **领域**: 人体理解  
-**关键词**: 未知物体位姿估计, 单参考图像, SE(3)不变性, 点云配准, 重叠预测
+**关键词**: 未知物体位姿估计, 单参考图像, SE(3)不变性, 点云配准, 重叠预测  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/](https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/)  
 
 ## 一句话总结
 

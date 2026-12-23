@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q5QLu7XTWx](https://openreview.net/forum?id=Q5QLu7XTWx)  
 **代码**: https://github.com/digailab/PCB-Bench  
 **领域**: LLM评估 / 工程AI / 多模态Benchmark  
-**关键词**: PCB设计, EDA, 大模型评测, 多模态推理, 基准数据集
+**关键词**: PCB设计, EDA, 大模型评测, 多模态推理, 基准数据集  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/](https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/)  
 
 ## 一句话总结
 PCB-Bench 是第一个系统评测（多模态）大模型在印制电路板（PCB）布局布线任务上能力的综合基准，用「纯文本 QA/CQ + 图文多模态 + 真实设计理解」三类任务覆盖约 3700 道文本题、约 500 道图文题和 174 个真实工程项目，揭示出当前前沿模型在空间布局推理、规则约束遵循和工程图纸解读上仍有明显短板。

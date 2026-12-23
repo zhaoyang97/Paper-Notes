@@ -13,6 +13,9 @@ tags:
   - "计算公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Ideas Should be the Center of Machine Learning Research
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 立场论文 / ML 研究方法论 / 科学哲学  
 **关键词**: Ideas First, 信号 (signature), 定制化实验, 基准迷思, 计算公平  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/](https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/)  
 
 ## 一句话总结
 作者提出"Ideas First"立场：把"想法 → 可观察信号 → 定制化实验"作为机器学习研究的核心评价单位，反对把刷榜数字或理想化定理本身当作目的，从而既弥合理论—实践鸿沟，又降低小算力研究者的参与门槛。

@@ -13,13 +13,17 @@ tags:
   - "CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Multimodal Reasoning via Hierarchical Semantic Representation for Intent Recognition
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.03827](https://arxiv.org/abs/2603.03827)  
 **代码**: [GitHub](https://github.com/thuiar/HIER)  
 **领域**: 对话系统  
-**关键词**: 多模态意图识别, 层次语义表示, 自进化推理, 概念聚类, CoT
+**关键词**: 多模态意图识别, 层次语义表示, 自进化推理, 概念聚类, CoT  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/](https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "知识图谱推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFTQA: A Code-Driven Adaptive Framework for Complex Structured Data Reasoning
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未说明  
 **领域**: 结构化数据推理 / 知识图谱问答  
 **关键词**: 结构化数据问答, 代码推理, 动态函数生成, 表格问答, 知识图谱推理  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/](https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/)  
 
 ## 一句话总结
 CRAFTQA 用 CodeSTEP 生成可执行的逐步 Python 推理代码，并在预定义操作不够时由 CRAFT 动态生成自定义函数，从而显著提升表格、知识图谱和时序知识图谱上的复杂结构化数据问答能力，GPT-4o 版本在复杂推理 Overall 上达到 76.6%。

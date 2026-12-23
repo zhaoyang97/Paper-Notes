@@ -13,13 +13,17 @@ tags:
   - "embedding perturbation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00939](https://arxiv.org/abs/2605.00939)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: stubborn hallucination, loss landscape, Hessian, gradient sensitivity, embedding perturbation
+**关键词**: stubborn hallucination, loss landscape, Hessian, gradient sensitivity, embedding perturbation  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/](https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/)  
 
 ## 一句话总结
 本文把 LLM 幻觉检测从"看输出概率"切到"看 loss landscape 曲率"——在 embedding 加 Gaussian 噪声测量梯度方向与幅度的扰动，作为 Hessian 谱半径的廉价代理，在 12 个 model-dataset 组合上 AUROC 全面超越 entropy / Semantic Entropy / EigenScore 等基线。

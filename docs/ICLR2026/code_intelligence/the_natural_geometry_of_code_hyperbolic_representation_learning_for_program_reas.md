@@ -13,13 +13,17 @@ tags:
   - "程序推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Natural Geometry of Code: Hyperbolic Representation Learning for Program Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oq4jXWaFyH](https://openreview.net/forum?id=oq4jXWaFyH)  
 **代码**: 无  
 **领域**: 代码智能 / 图表示学习 / 双曲几何  
-**关键词**: 双曲表示学习, Lorentz 模型, 抽象语法树, 图神经网络, 程序推理
+**关键词**: 双曲表示学习, Lorentz 模型, 抽象语法树, 图神经网络, 程序推理  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/](https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/)  
 
 ## 一句话总结
 本文主张代码的「自然几何」是双曲空间，提出在数值稳定的 Lorentz 模型上原生运行的图神经网络 HypeCodeNet，用双曲嵌入层、tangent-space 消息传递和测地注意力为 AST 学习低失真的层次化表示，在克隆检测、代码补全、链接预测三类程序推理任务上全面超越欧氏模型，且只用 32 维就能追平 768 维的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "显存可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERG3R: A Divide-and-Conquer Approach to Large-Scale Neural Visual Geometry
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_MERG3R_A_Divide-and-Conquer_Approach_to_Large-Scale_Neural_Visual_Geometry_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 神经视觉几何, 大规模重建, 分治法, 全局束调整, 显存可扩展性
+**关键词**: 神经视觉几何, 大规模重建, 分治法, 全局束调整, 显存可扩展性  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/](https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/)  
 
 ## 一句话总结
 MERG3R 是一个**无需训练**的分治框架，把上千张无序图像先排序、再切成有重叠的子集分别用 VGGT/π³ 这类几何基础模型重建，最后通过全局对齐 + 置信度加权束调整拼成全局一致的点云，让原本受限于显存的前馈式重建模型能处理远超其原生上限的图像集。

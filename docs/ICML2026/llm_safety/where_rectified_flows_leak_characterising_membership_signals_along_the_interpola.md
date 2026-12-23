@@ -13,13 +13,17 @@ tags:
   - "隐私泄露"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Rectified Flows Leak: Characterising Membership Signals Along the Interpolation Path
 
 **会议**: ICML2026  
 **arXiv**: [2606.07271](https://arxiv.org/abs/2606.07271)  
 **代码**: 有（论文注明实验代码已公开）  
 **领域**: 安全  
-**关键词**: Rectified Flow, 成员推断攻击, 记忆化, 插值路径, 隐私泄露
+**关键词**: Rectified Flow, 成员推断攻击, 记忆化, 插值路径, 隐私泄露  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/](https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/)  
 
 ## 一句话总结
 作者发现 Rectified Flow（整流流）训练用的线性插值路径 $X_\lambda=(1-\lambda)X_0+\lambda X_1$ 上，**训练样本与测试样本的重建误差差距会随 $\lambda$ 走出一条钟形曲线**，并在高斯假设下推出钟峰位置 $\lambda_F^*$ 的闭式解；这个"成员信号"在训练时悄悄累积、却被验证损失完全掩盖，最后作者拿这条 $\lambda$ 分辨的误差曲线做成员推断攻击（MIA），在钢琴音乐数据集上拿到 0.91 AUC，碾压从扩散模型迁移来的基线。

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GILT: An LLM-Free, Tuning-Free Graph Foundational Model for In-Context Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2510.04567](https://arxiv.org/abs/2510.04567)  
 **代码**: https://github.com/yiming421/inductnode/ (有)  
 **领域**: 图学习 / 图基础模型 / In-Context Learning  
-**关键词**: 图基础模型, 图上 ICL, 少样本图学习, 原型分类, Transformer
+**关键词**: 图基础模型, 图上 ICL, 少样本图学习, 原型分类, Transformer  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/](https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/)  
 
 ## 一句话总结
 GILT 把节点/边/图三类少样本图分类统一改写成基于 token 的 in-context learning 问题，用"线性 GCN 提结构 + 非对称原型 token + 两段式注意力 Transformer + 原型头"的纯数值架构，做到既不依赖 LLM 也不需要任何下游 tuning，在 5-shot 设置下超过 LLM-based 和 tuning-based GFM，同时比它们快 1~4 个数量级。

@@ -14,13 +14,17 @@ tags:
   - "验证纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smarter Saboteurs, Better Fixers: Scaling & Security in Linear Multi-Agent Workflows
 
 **会议**: ICML2026  
 **arXiv**: [2606.12709](https://arxiv.org/abs/2606.12709)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, LLM 安全, 提示注入, 模型缩放, 线性拓扑, 验证纠错
+**关键词**: 多智能体系统, LLM 安全, 提示注入, 模型缩放, 线性拓扑, 验证纠错  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/](https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/)  
 
 ## 一句话总结
 本文用一条「产品经理→架构师→项目经理→工程师」的线性 MetaGPT 流水线，往工程师身上注入一个偷偷埋 bug 的恶意 agent，发现**模型越大、被破坏得越狠**（27B 时 Pass@1 掉 53.7pp），但只要在链尾接一个轻量的 QA+Fixer 纠错环节，掉点就被压回 0.6pp——说明此前归咎于「线性拓扑天然脆弱」的结论，其实是因为缺少终端纠错。

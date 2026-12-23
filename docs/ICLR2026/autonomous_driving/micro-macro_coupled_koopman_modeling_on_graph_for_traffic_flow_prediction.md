@@ -14,6 +14,9 @@ tags:
   - "无历史预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Micro-Macro Coupled Koopman Modeling on Graph for Traffic Flow Prediction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文承诺开源（匿名仓库）  
 **领域**: 自动驾驶 / 交通流预测 / 动力系统建模  
 **关键词**: Koopman 算子, 车辆轨迹预测, 交通流 PDE, 图神经网络, 微观-宏观耦合, 无历史预测  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/](https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/)  
 
 ## 一句话总结
 把"微观车辆轨迹"和"宏观交通流密度"统一升维到 Koopman 线性观测空间，用一张以车辆为节点的拉格朗日动态图离散 LWR 方程，仅靠当前时刻快照（无需历史轨迹）就能做到与依赖历史的 SOTA 相当甚至更优的轨迹预测。

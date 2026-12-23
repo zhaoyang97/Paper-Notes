@@ -13,13 +13,17 @@ tags:
   - "时空融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorRG: Prior-Guided Contrastive Pre-training and Coarse-to-Fine Decoding for Chest X-ray Report Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.05353](https://arxiv.org/abs/2508.05353)  
 **代码**: [GitHub](https://github.com/mk-runner/PriorRG)  
 **领域**: 医学影像 / 放射学报告生成  
-**关键词**: 胸部X光报告生成, 先验知识, 对比预训练, 粗到细解码, 时空融合
+**关键词**: 胸部X光报告生成, 先验知识, 对比预训练, 粗到细解码, 时空融合  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/](https://papernotes.org/AAAI2026/medical_imaging/priorrg_prior-guided_contrastive_pre-training_and_coarse-to-fine_decoding_for_ch/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRInTS: 面向长程信息检索的过程奖励建模
 
 **会议**: ACL 2026  
 **arXiv**: [2511.19314](https://arxiv.org/abs/2511.19314)  
 **代码**: https://github.com/G-JWLee/PRInTS  
 **领域**: Agent / 过程奖励建模 / 测试时扩展  
-**关键词**: 过程奖励模型, 信息检索 Agent, 信息增益, 轨迹摘要, GRPO
+**关键词**: 过程奖励模型, 信息检索 Agent, 信息增益, 轨迹摘要, GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/](https://papernotes.org/ACL2026/llm_agent/prints_reward_modeling_for_long-horizon_information_seeking/)  
 
 ## 一句话总结
 PRInTS 把"过程奖励模型（PRM）"从短数学推理搬到长程信息检索 Agent：用一个 4B 模型同时学会"按信息增益给每一步打稠密分"和"递归压缩不断膨胀的轨迹上下文"，靠测试时 best-of-$n$ 选步，就让 32B 量级 Agent 平均提升 9.3%、甚至让 30B+4B 的组合在 GAIA 上超过 671B 的 DeepSeek-V3.1。

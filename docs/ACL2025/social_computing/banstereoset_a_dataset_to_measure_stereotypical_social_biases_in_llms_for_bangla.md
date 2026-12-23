@@ -13,13 +13,17 @@ tags:
   - "bias benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla
 
 **会议**: ACL 2025  
 **arXiv**: [2409.11638](https://arxiv.org/abs/2409.11638)  
 **代码**: [https://github.com/kamruzzaman15/BanStereoSet](https://github.com/kamruzzaman15/BanStereoSet)  
 **领域**: 社会计算  
-**关键词**: 偏见检测, 孟加拉语, 刻板印象, 多语言LLM, bias benchmark
+**关键词**: 偏见检测, 孟加拉语, 刻板印象, 多语言LLM, bias benchmark  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/](https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/)  
 
 ## 一句话总结
 构建 BanStereoSet，一个包含 1194 条填空式样本、覆盖 9 类偏见（种族/性别/宗教/职业/美貌/年龄/种姓/地区等）的孟加拉语刻板印象偏见数据集，用于评估多语言 LLM 在孟加拉语中的社会偏见，发现 GPT-4o 偏见最高，Mistral 最低。

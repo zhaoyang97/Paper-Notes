@@ -15,13 +15,17 @@ tags:
   - "动态路径引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeautyGRPO: Aesthetic Alignment for Face Retouching via Dynamic Path Guidance and Fine-Grained Preference Modeling
 
 **会议**: CVPR2026  
 **arXiv**: [2603.01163](https://arxiv.org/abs/2603.01163)  
 **代码**: 待确认（有Project Page）  
 **领域**: 图像生成/人脸修复  
-**关键词**: 人脸修图, 强化学习, 美学对齐, 流匹配, 偏好建模, GRPO, 动态路径引导
+**关键词**: 人脸修图, 强化学习, 美学对齐, 流匹配, 偏好建模, GRPO, 动态路径引导  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/](https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/)  
 
 ## 一句话总结
 

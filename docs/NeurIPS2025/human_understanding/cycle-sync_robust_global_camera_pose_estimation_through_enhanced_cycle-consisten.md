@@ -13,13 +13,17 @@ tags:
   - "消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cycle-Sync: Robust Global Camera Pose Estimation through Enhanced Cycle-Consistent Synchronization
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.02329](https://arxiv.org/abs/2511.02329)  
 **代码**: [GitHub](https://github.com/sli743/Cycle-Sync)  
 **领域**: 人体理解  
-**关键词**: Structure-from-Motion, 相机位置估计, 环一致性, 鲁棒优化, 消息传递
+**关键词**: Structure-from-Motion, 相机位置估计, 环一致性, 鲁棒优化, 消息传递  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/](https://papernotes.org/NeurIPS2025/human_understanding/cycle-sync_robust_global_camera_pose_estimation_through_enhanced_cycle-consisten/)  
 
 ## 一句话总结
 提出 Cycle-Sync 全局相机位姿估计框架，通过将消息传递最小二乘 (MPLS) 扩展到相机位置估计、引入 Welsch 型鲁棒损失和环一致性加权，在无需 bundle adjustment 的情况下超越了包括完整 SfM pipeline（含 BA）在内的所有基线方法。

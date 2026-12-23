@@ -13,6 +13,9 @@ tags:
   - "程序合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEI: Diversity in Evolutionary Inference for Quality-Diversity Search
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 基于 SakanaAI/drq 开源实现扩展，论文承诺随论文发布  
 **领域**: 优化 / 演化算法 / Quality-Diversity / LLM 作为算子  
 **关键词**: Quality-Diversity, MAP-Elites, 异构 LLM 集成, 异步 gossip, 程序合成  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/](https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/)  
 
 ## 一句话总结
 本文提出 DEI，把多个**不同家族的 LLM**当作 Quality-Diversity 搜索里的异构变异算子分布到不同节点，用全异步 gossip 互相广播每轮 champion 形成跨模型对抗压力，在 Core War 程序合成任务上以等总算力换来比单节点 +124% 的 QD-Score 与 +28% 的 archive coverage。

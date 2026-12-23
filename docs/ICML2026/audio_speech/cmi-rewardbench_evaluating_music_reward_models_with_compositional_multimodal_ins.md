@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMI-RewardBench: Evaluating Music Reward Models with Compositional Multimodal Instruction
 
 **会议**: ICML2026  
 **arXiv**: [2603.00610](https://arxiv.org/abs/2603.00610)  
 **代码**: 有（GitHub，论文称 Code is available；模型权重 CMI-RM、数据集 CMI-Pref / CMI-Pref-Pseudo 均开源）  
 **领域**: 音频语音 / 音乐生成评估 / 奖励模型  
-**关键词**: 音乐奖励模型, 组合式多模态指令, 偏好数据集, 推理时缩放, RLHF
+**关键词**: 音乐奖励模型, 组合式多模态指令, 偏好数据集, 推理时缩放, RLHF  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/](https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/)  
 
 ## 一句话总结
 针对现代音乐生成模型已能同时吃「文本 + 歌词 + 参考音频」却没有统一评估手段的窘境，本文造了一套生态——110k 伪标注的 CMI-Pref-Pseudo、4,027 条人工标注的 CMI-Pref、统一基准 CMI-RewardBench，以及一个仅约 30M 参数、能在单一架构里处理所有模态组合的奖励模型族 CMI-RM，并证明它和人类判断高度相关、还能通过 top-k 过滤实现音乐生成的「推理时缩放」。

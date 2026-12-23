@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuidedBridge: Training-freely Improving Bridge Models with Prior Guidance
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03119](https://arxiv.org/abs/2606.03119)  
 **代码**: 待确认  
 **领域**: 图像生成 / Diffusion Bridge / Guidance  
-**关键词**: bridge model, prior guidance, frequency modulation, image translation, training-free
+**关键词**: bridge model, prior guidance, frequency modulation, image translation, training-free  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/](https://papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/)  
 
 ## 一句话总结
 针对 diffusion bridge 模型（data-to-data 生成），论文提出训练免费的 Prior Guidance (PG)：通过对干净 prior 加扰动构造"弱 prior"，再把强/弱 prior 的两个 denoising 结果做外推来放大模型对 prior 的利用，并进一步用 U 型频率调制（FMPG）和 CFG-FMPG 级联框架，在 Edges→Handbags、DIODE、ImageNet inpainting 等任务上不增训练、不增 NFE 地稳定提升 DDBM / DBIM 等预训练 bridge 模型的 FID。

@@ -13,13 +13,17 @@ tags:
   - "音色一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis
 
 **会议**: ACL2026  
 **arXiv**: [2601.03632](https://arxiv.org/abs/2601.03632)  
 **代码**: https://cucl-2.github.io/Restyle-TTS  
 **领域**: 音频语音  
-**关键词**: 零样本语音合成、风格控制、LoRA 融合、相对控制、音色一致性
+**关键词**: 零样本语音合成、风格控制、LoRA 融合、相对控制、音色一致性  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/](https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/)  
 
 ## 一句话总结
 ReStyle-TTS 通过解耦文本/参考音频 guidance、可连续缩放的风格 LoRA、正交 LoRA 融合和音色一致性优化，让零样本 TTS 不再被参考音频风格锁死，可以相对地调高/调低音高、能量和情绪，同时保持文本可懂度与说话人音色。

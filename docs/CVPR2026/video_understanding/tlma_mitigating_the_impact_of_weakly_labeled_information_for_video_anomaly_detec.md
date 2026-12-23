@@ -13,12 +13,16 @@ tags:
   - "弱标签信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TLMA: Mitigating the Impact of Weakly Labeled Information for Video Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_TLMA_Mitigating_the_Impact_of_Weakly_Labeled_Information_for_Video_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 弱监督视频异常检测, 三元组学习, 多示例学习, 运动感知, 弱标签信息
+**关键词**: 弱监督视频异常检测, 三元组学习, 多示例学习, 运动感知, 弱标签信息  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/](https://papernotes.org/CVPR2026/video_understanding/tlma_mitigating_the_impact_of_weakly_labeled_information_for_video_anomaly_detec/)  
 
 ## 一句话总结
 针对弱监督视频异常检测（WSVAD）中视频级标签带来的"弱标签信息（WLI）"干扰，TLMA 用一个从模型预测动态构造的三元组学习策略把 WLI 与真异常在特征空间里推开，再配一个基于帧间边缘差分的运动感知特征增强模块突出前景动态，在 UCF-Crime / XD-Violence / MSAD 三个基准上都刷到 SOTA 并显著降低误报率。

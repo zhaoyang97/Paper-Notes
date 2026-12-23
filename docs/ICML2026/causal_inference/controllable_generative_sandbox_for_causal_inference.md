@@ -13,13 +13,17 @@ tags:
   - "CATE benchmarking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Generative Sandbox for Causal Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2603.03587](https://arxiv.org/abs/2603.03587)  
 **代码**: https://github.com/zhangqiecho/causalmix  
 **领域**: 因果推断 / 医学统计；生成模型用于方法学验证；synthetic data benchmark  
-**关键词**: CausalMix、conditional VAE、Bayesian GMM prior、overlap regularizer、CATE benchmarking
+**关键词**: CausalMix、conditional VAE、Bayesian GMM prior、overlap regularizer、CATE benchmarking  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/](https://papernotes.org/ICML2026/causal_inference/controllable_generative_sandbox_for_causal_inference/)  
 
 ## 一句话总结
 本文提出 CausalMix：一个变分生成框架，把数据类型特定的 multi-head decoder + Bayesian Gaussian 混合潜在 prior 与三类可独立调控的因果"旋钮"（overlap $\alpha(X)$、CATE 函数 $\tau(X)$、未观测混杂 $\kappa(X,T)$）联合优化，从而在保持真实数据分布 fidelity 的前提下让用户自由设计 counterfactual benchmark，在 mCRPC（前列腺癌）真实病例上验证 CausalMix 既能高保真复现 mixed-type 表格，又能稳定地按需注入 overlap / confounding / 异质效应，用作 CATE 估计器的可控 stress test。

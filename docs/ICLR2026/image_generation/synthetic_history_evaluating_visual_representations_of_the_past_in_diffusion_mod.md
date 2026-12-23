@@ -13,6 +13,9 @@ tags:
   - "人口统计偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic History: Evaluating Visual Representations of the Past in Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文称公开评测脚本，缓存未保留具体 GitHub URL）  
 **领域**: 扩散模型评测 / 数据集与基准  
 **关键词**: 历史表示, 文生图评测, 风格偏差, 时代错置, 人口统计偏差  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/](https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/)  
 
 ## 一句话总结
 这篇论文提出 HistVis 历史视觉基准，用 3 个开源文生图扩散模型生成 3 万张跨时代活动图像，并从隐式风格联想、历史一致性和人口统计表示三个维度系统揭示模型如何把“过去”画成刻板、错位且人口分布失真的合成历史。

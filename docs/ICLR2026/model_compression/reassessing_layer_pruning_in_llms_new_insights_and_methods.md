@@ -13,13 +13,17 @@ tags:
   - "Pre-LN 梯度流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reassessing Layer Pruning in LLMs: New Insights and Methods
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=04Tfwy3LLC](https://openreview.net/forum?id=04Tfwy3LLC)  
 **代码**: https://github.com/yaolu-zjut/Navigation_LLM_layer_pruning  
 **领域**: 模型压缩  
-**关键词**: 层剪枝, LLM 压缩, 逆序剪枝, 部分层微调, Pre-LN 梯度流
+**关键词**: 层剪枝, LLM 压缩, 逆序剪枝, 部分层微调, Pre-LN 梯度流  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/](https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/)  
 
 ## 一句话总结
 这篇论文花了数千 GPU 小时把 LLM 层剪枝的"层选择指标"和"剪枝后微调方法"系统地重新测了一遍，得出两个反直觉结论——最朴素的"逆序剪掉最后几层"胜过一众复杂指标、用"只微调 lm head + 最后三层"的部分层微调胜过被奉为标配的 LoRA，并用 Pre-LN 梯度流理论解释了为什么，最终在 Llama-3.1-8B/Llama-3-8B/Llama-3-70B 上超过现有 SOTA 剪枝方法 2.36%–19.45%。

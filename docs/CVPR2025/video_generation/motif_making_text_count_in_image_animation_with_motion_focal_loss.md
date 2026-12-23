@@ -12,13 +12,17 @@ tags:
   - "光流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotiF: Making Text Count in Image Animation with Motion Focal Loss
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.16153](https://arxiv.org/abs/2412.16153)  
 **代码**: 无（项目页面有评测集）  
 **领域**: 视频生成  
-**关键词**: 文本引导图像动画, 运动焦点损失, 视频生成, 扩散模型, 光流
+**关键词**: 文本引导图像动画, 运动焦点损失, 视频生成, 扩散模型, 光流  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/](https://papernotes.org/CVPR2025/video_generation/motif_making_text_count_in_image_animation_with_motion_focal_loss/)  
 
 ## 一句话总结
 

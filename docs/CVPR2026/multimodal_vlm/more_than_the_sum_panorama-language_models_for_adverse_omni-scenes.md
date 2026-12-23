@@ -13,13 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More than the Sum: Panorama-Language Models for Adverse Omni-Scenes
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.09573](https://arxiv.org/abs/2603.09573)  
 **代码**: [https://github.com/InSAI-Lab/PanoVQA](https://github.com/InSAI-Lab/PanoVQA)  
 **领域**: 多模态VLM  
-**关键词**: 全景图理解, 360度视觉, VQA, 稀疏注意力, 自动驾驶
+**关键词**: 全景图理解, 360度视觉, VQA, 稀疏注意力, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/](https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/)  
 
 ## 一句话总结
 提出 Panorama-Language Modeling（PLM）范式和 PanoVQA 大规模全景 VQA 数据集（653K QA 对），设计即插即用的全景稀疏注意力模块让现有 VLM 无需重训练即可处理等距柱状投影全景图，在遮挡和事故等恶劣场景下实现优于多视角拼接方案的全局推理。

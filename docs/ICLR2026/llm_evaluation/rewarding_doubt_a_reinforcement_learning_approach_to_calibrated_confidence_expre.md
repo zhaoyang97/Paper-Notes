@@ -12,6 +12,9 @@ tags:
   - "不确定性表达"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewarding Doubt: A Reinforcement Learning Approach to Calibrated Confidence Expression of Large Language Models
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/pasta99/RewardingDoubt  
 **领域**: LLM评测 / 置信度校准 / 不确定性表达  
 **关键词**: 置信度校准、强化学习、对数评分规则、不确定性表达、LLM评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/](https://papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/)  
 
 ## 一句话总结
 本文把 LLM 的数值置信度表达建模成一个“下注式”的强化学习问题，用严格适当的对数评分规则奖励答对时的高置信、惩罚答错时的过度自信，从而在基本不改变答题准确率的情况下显著提升模型置信度校准和跨任务泛化能力。

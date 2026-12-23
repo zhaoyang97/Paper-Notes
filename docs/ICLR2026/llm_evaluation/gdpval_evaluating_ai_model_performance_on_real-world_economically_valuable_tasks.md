@@ -15,6 +15,9 @@ tags:
   - "自动评分器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码/数据**: [Hugging Face dataset: GDPval](https://huggingface.co/datasets/openai/gdpval) ；自动评分服务 evals.openai.com  
 **领域**: LLM 评估 / 真实世界经济价值任务基准  
 **关键词**: 经济价值任务, 知识工作, 人类专家对比, win rate, O*NET, 多模态 deliverable, 自动评分器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/](https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/)  
 
 ## 一句话总结
 GDPval 是 OpenAI 提出的一个面向"真实经济价值数字知识工作"的基准：覆盖美国 GDP 贡献最大的 9 个行业、44 个职业、1320 个由 14 年经验专业人士构造的真实任务，用"模型 vs 人类专家盲测胜率"为核心指标，发现前沿模型的交付质量正逐年线性逼近行业专家。

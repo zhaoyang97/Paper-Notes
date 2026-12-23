@@ -14,13 +14,17 @@ tags:
   - "代理校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepping Out of Similar Semantic Space for Open-Vocabulary Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.16058](https://arxiv.org/abs/2506.16058)  
 **代码**: 未公开  
 **领域**: 图像分割  
-**关键词**: 开放词汇分割, 基准评估, 语义空间, CLIP微调, 梯度无关聚合, 代理校准
+**关键词**: 开放词汇分割, 基准评估, 语义空间, CLIP微调, 梯度无关聚合, 代理校准  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/](https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "相机与物体运动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Video Motion Editing with 3D Point Tracks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Generative_Video_Motion_Editing_with_3D_Point_Tracks_CVPR_2026_paper.html)  
 **代码**: https://edit-by-track.github.io （项目页）  
 **领域**: 视频生成 / 视频编辑  
-**关键词**: 视频运动编辑, 3D点轨迹, 视频扩散, 视频到视频, 相机与物体运动
+**关键词**: 视频运动编辑, 3D点轨迹, 视频扩散, 视频到视频, 相机与物体运动  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/](https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/)  
 
 ## 一句话总结
 本文提出 **Edit-by-Track**：把"源视频 + 一对源/目标 3D 点轨迹"作为条件喂给一个 V2V 视频扩散模型，用 3D 轨迹建立源到目标的稀疏对应关系，从而同时编辑相机视角和物体运动（含遮挡、深度排序、非刚性形变），在 DyCheck 和野外视频上全面超过现有 I2V/inpaint 类方法。

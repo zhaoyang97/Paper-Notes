@@ -13,13 +13,17 @@ tags:
   - "对应感知注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CamFreeDiff: Camera-free Image to Panorama Generation with Diffusion Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.07174](https://arxiv.org/abs/2407.07174)  
 **代码**: 无（未提及）  
 **领域**: 扩散模型 / 3D视觉  
-**关键词**: 全景图生成, 无相机参数, 单应性估计, 多视图扩散, 对应感知注意力
+**关键词**: 全景图生成, 无相机参数, 单应性估计, 多视图扩散, 对应感知注意力  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/)  
 
 ## 一句话总结
 提出 CamFreeDiff，通过在多视图扩散框架中集成轻量级 3-DoF 单应性估计器，实现从无相机参数的单张图像生成 360° 全景图，FID 从 MVDiffusion 的 42.4 降至 27.0，且无需微调即可泛化到域外数据。

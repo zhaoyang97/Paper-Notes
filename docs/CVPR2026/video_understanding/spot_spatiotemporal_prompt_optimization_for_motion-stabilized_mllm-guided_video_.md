@@ -13,13 +13,17 @@ tags:
   - "MLLM+SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPOT: Spatiotemporal Prompt Optimization for Motion-Stabilized MLLM-Guided Video Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SPOT_Spatiotemporal_Prompt_Optimization_for_Motion-Stabilized_MLLM-Guided_Video_Segmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解 / 语义分割 / 多模态VLM  
-**关键词**: 指代视频分割, 推理视频分割, 布朗桥, 提示点优化, MLLM+SAM
+**关键词**: 指代视频分割, 推理视频分割, 布朗桥, 提示点优化, MLLM+SAM  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/](https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/)  
 
 ## 一句话总结
 SPOT 不改架构、不做视频预训练，只靠两个新损失约束「图像预训练 MLLM 给 SAM 生成的提示点」的时空行为——用布朗桥损失把目标中心轨迹建模成端点受约束的高斯过程逼出时间平滑、用提示质量损失逼出空间几何一致——就让静态训练的基础模型在 Ref-YouTube-VOS、MeViS、ReVOS 等 6 个指代/推理视频分割基准上全面刷到 SOTA。

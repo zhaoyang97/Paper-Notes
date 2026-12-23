@@ -13,6 +13,9 @@ tags:
   - "ICL 遗传搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OTora: A Unified Red Teaming Framework for Reasoning-Level Denial-of-Service in LLM Agents
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/llm2409/OTora  
 **领域**: LLM Agent 安全 / 红队攻击  
 **关键词**: Reasoning-Level DoS, 红队攻击, 工具调用劫持, 推理 payload 优化, ICL 遗传搜索  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/](https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/)  
 
 ## 一句话总结
 OTora 提出一种全新的攻击范式 Reasoning-Level Denial-of-Service（R-DoS）：不破坏任务正确性，而是通过两阶段红队管线（先用插入感知优化诱导 agent 主动访问攻击者控制的外部资源，再在该资源里投放经 ICL 遗传搜索优化的「思考型 payload」）让 LLM agent 进入持续多轮的过度推理状态，在 WebShop / Email / OS 三类 agent 上实现 10× 推理 token 膨胀和数量级延迟攻击，且最终任务准确率几乎不变。

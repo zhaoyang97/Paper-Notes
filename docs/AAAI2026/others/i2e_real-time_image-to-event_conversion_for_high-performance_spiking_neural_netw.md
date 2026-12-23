@@ -12,13 +12,17 @@ tags:
   - "仿真到现实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I2E: Real-Time Image-to-Event Conversion for High-Performance Spiking Neural Networks
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08065](https://arxiv.org/abs/2511.08065)  
 **代码**: [GitHub](https://github.com/Ruichen0424/I2E)  
 **领域**: 神经形态计算 / 脉冲神经网络  
-**关键词**: 脉冲神经网络, 事件流生成, 图像到事件转换, 数据增强, 仿真到现实
+**关键词**: 脉冲神经网络, 事件流生成, 图像到事件转换, 数据增强, 仿真到现实  
+**网页版**: [https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/](https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/)  
 
 ## 一句话总结
 

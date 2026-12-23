@@ -13,13 +13,17 @@ tags:
   - "后训练量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text Embedding Knows How to Quantize Text-Guided Diffusion Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.10340](https://arxiv.org/abs/2507.10340)  
 **代码**: [https://github.com/jimmy9704/QLIP](https://github.com/jimmy9704/QLIP)  
 **领域**: 扩散模型/模型量化  
-**关键词**: 扩散模型量化, 文本引导, 动态比特精度, 混合精度, 后训练量化
+**关键词**: 扩散模型量化, 文本引导, 动态比特精度, 混合精度, 后训练量化  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/](https://papernotes.org/ICCV2025/image_generation/text_embedding_knows_how_to_quantize_text-guided_diffusion_models/)  
 
 ## 一句话总结
 

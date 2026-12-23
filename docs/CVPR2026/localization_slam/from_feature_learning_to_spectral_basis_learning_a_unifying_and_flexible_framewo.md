@@ -13,13 +13,17 @@ tags:
   - "无监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Feature Learning to Spectral Basis Learning: A Unifying and Flexible Framework for Efficient and Robust Shape Matching
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_From_Feature_Learning_to_Spectral_Basis_Learning_A_Unifying_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/LuoFeifan77/Unsupervised-Spectral-Basis-Learning  
 **领域**: 几何匹配与定位  
-**关键词**: 形状匹配, 泛函图(Functional Maps), 谱基学习, 热扩散, 无监督学习
+**关键词**: 形状匹配, 泛函图(Functional Maps), 谱基学习, 热扩散, 无监督学习  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/](https://papernotes.org/CVPR2026/localization_slam/from_feature_learning_to_spectral_basis_learning_a_unifying_and_flexible_framewo/)  
 
 ## 一句话总结
 针对深度泛函图匹配长期只优化"特征"、却把"谱基"当成固定不变的盲点，本文提出 Advanced Functional Maps：用一组可学习的"抑制函数" $G$ 把固定的拉普拉斯特征基 $\Phi$ 变成可学习基 $\Psi=\Phi G$，并以一个轻量的多尺度热扩散网络端到端联合优化特征与谱基，在非等距、拓扑噪声等困难场景下显著超越只学特征的 SOTA，同时因抛掉了泛函图求解器而更快更稳。

@@ -13,6 +13,9 @@ tags:
   - "时空建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2FANet: Enhancing Video Object Detection with Dual-Domain Feature Aggregation Network
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 视频理解 / 目标检测  
 **关键词**: 视频目标检测, 频域特征聚合, 重要性引导, Deformable DETR, 时空建模  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/](https://papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/)  
 
 ## 一句话总结
 D2FANet 第一次把**频域特征聚合**引入视频目标检测，用一条频域分支（八度卷积分解高低频 + 跨尺度邻域融合 + 频域时序注意力）和一条时空分支（重要性图引导的自适应 token 聚合）分别强化 object query，再拼接送进检测头，在 ImageNet VID 上以 Swin-Base 达到 91.8% mAP 且推理最快。

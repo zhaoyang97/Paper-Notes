@@ -13,13 +13,17 @@ tags:
   - "beneficial noise"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pandora's Box or Aladdin's Lamp: A Comprehensive Analysis Revealing the Role of RAG Noise in Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2408.13533](https://arxiv.org/abs/2408.13533)  
 **代码**: [https://github.com/jinyangwu/NoiserBench](https://github.com/jinyangwu/NoiserBench)  
 **领域**: LLM Agent / RAG  
-**关键词**: RAG, noise, retrieval-augmented generation, benchmark, beneficial noise
+**关键词**: RAG, noise, retrieval-augmented generation, benchmark, beneficial noise  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/](https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/)  
 
 ## 一句话总结
 本文从语言学视角定义了 RAG 系统中的 7 种噪声类型，构建了 NoiserBench 综合评测框架，通过 8 个 LLM 的大规模实验发现噪声可分为有害噪声（反事实、支持性、拼写）和有益噪声（语义、数据类型、非法句子），其中有益噪声反而能提升模型准确率 1-3%。

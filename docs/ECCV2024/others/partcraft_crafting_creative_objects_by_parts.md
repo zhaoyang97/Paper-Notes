@@ -12,13 +12,17 @@ tags:
   - "创意生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartCraft: Crafting Creative Objects by Parts
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.04604](https://arxiv.org/abs/2407.04604)  
 **代码**: [https://github.com/kamwoh/partcraft](https://github.com/kamwoh/partcraft)  
 **领域**: 其他（生成式AI / 可控生成）  
-**关键词**: 部件级控制, 文本到图像生成, 文本反演, 注意力损失, 创意生成
+**关键词**: 部件级控制, 文本到图像生成, 文本反演, 注意力损失, 创意生成  
+**网页版**: [https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)  
 
 ## 一句话总结
 

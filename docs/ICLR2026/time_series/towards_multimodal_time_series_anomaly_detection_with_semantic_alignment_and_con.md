@@ -13,13 +13,17 @@ tags:
   - "内生/外生文本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multimodal Time Series Anomaly Detection with Semantic Alignment and Condensed Interaction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fNFbGqu6Rg](https://openreview.net/forum?id=fNFbGqu6Rg)  
 **代码**: https://github.com/decisionintelligence/MindTS  
 **领域**: 时间序列 / 多模态 / 异常检测  
-**关键词**: 时间序列异常检测, 多模态对齐, 对比学习, 信息瓶颈, 内生/外生文本
+**关键词**: 时间序列异常检测, 多模态对齐, 对比学习, 信息瓶颈, 内生/外生文本  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/](https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/)  
 
 ## 一句话总结
 MindTS 把时间序列异常检测从单模态数值数据推进到「时序 + 文本」多模态：先用跨视角融合把内生文本（从序列本身生成的统计描述）和外生文本（外部背景知识）对齐到时序表示，再用基于信息瓶颈的 content condenser 过滤冗余文本、并用压缩后的文本去重建被掩码的时序，从而在 6 个真实多模态数据集上全面超过 17 个单模态/多模态基线。

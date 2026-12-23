@@ -13,13 +13,17 @@ tags:
   - "SCALERL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Art of Scaling Reinforcement Learning Compute for LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FMjeC9Msws](https://openreview.net/forum?id=FMjeC9Msws)  
 **代码**: [www.devvrit.com/scalerl_curve_fitting](https://www.devvrit.com)（曲线拟合的最小复现脚本）  
 **领域**: 强化学习 / LLM 后训练 / Scaling Law  
-**关键词**: RL 标度律、可预测放大、计算效率、PipelineRL、SCALERL
+**关键词**: RL 标度律、可预测放大、计算效率、PipelineRL、SCALERL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/)  
 
 ## 一句话总结
 本文用一条 sigmoid 形状的「算力—性能」标度律把 LLM 的 RL 训练拆成「性能天花板 $A$」和「计算效率 $B$」两个可拟合参数，在 40 万 GPU-hours 的系统消融基础上挑出一套稳健配方 SCALERL，并用小算力曲线外推、在单次 10 万 GPU-hours 的训练里准确预测了最终验证性能，把 RL 训练带向了预训练那样的可预测性。

@@ -13,13 +13,17 @@ tags:
   - "置信度门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22709](https://arxiv.org/abs/2601.22709)  
 **代码**: 无  
 **领域**: 多模态 VLM / 模型压缩 / 量化感知训练  
-**关键词**: VLM 量化, 知识蒸馏, Information Bottleneck, CKA 关系对齐, 置信度门控
+**关键词**: VLM 量化, 知识蒸馏, Information Bottleneck, CKA 关系对齐, 置信度门控  
+**网页版**: [https://papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/](https://papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/)  
 
 ## 一句话总结
 本文用 Information Bottleneck 视角把量化感知训练 (QAT) 与知识蒸馏统一起来，提出 GRACE 框架（置信度门控解耦蒸馏 + 关系中心化核对齐 + 自适应 IB 控制器），让 INT4 量化的 LLaVA / Qwen-VL 不仅没掉点，反而在多个 benchmark 上超过 BF16 基线，同时实测 3× 吞吐 + 54% 显存节省。

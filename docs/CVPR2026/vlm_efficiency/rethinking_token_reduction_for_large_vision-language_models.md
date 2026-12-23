@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Token Reduction for Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Rethinking_Token_Reduction_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/MArSha1147/MetaCompress  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 视觉 token 压缩, 多轮 VQA, 可学习压缩矩阵, 推理加速, prompt-agnostic
+**关键词**: 视觉 token 压缩, 多轮 VQA, 可学习压缩矩阵, 推理加速, prompt-agnostic  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_token_reduction_for_large_vision-language_models/)  
 
 ## 一句话总结
 针对多轮视觉问答（MT-VQA）场景，本文把视觉 token 裁剪与合并统一成一个"可学习的压缩映射 $P$"，并训练一个仅依赖图像、能适配任意分辨率的元生成器 MetaCompress 来产出 $P$，在 90% 压缩率下持续超过 FastV / PruMerge 等启发式方法，且推理效率逼近最快的等距采样基线。

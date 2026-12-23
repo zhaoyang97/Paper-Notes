@@ -13,13 +13,17 @@ tags:
   - "轻量验证器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.22165](https://arxiv.org/abs/2503.22165)  
 **代码**: [GitHub](https://github.com/tmlr-group/landscape-of-thoughts)  
 **领域**: 模型压缩  
-**关键词**: LLM推理可视化, 推理轨迹分析, t-SNE, 测试时扩展, 轻量验证器
+**关键词**: LLM推理可视化, 推理轨迹分析, t-SNE, 测试时扩展, 轻量验证器  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/](https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/)  
 
 ## 一句话总结
 提出 Landscape of Thoughts (LoT)，首个将LLM推理轨迹可视化为二维地形图的工具，通过困惑度特征和t-SNE投影揭示推理行为模式，并可适配为轻量验证器提升推理准确率和测试时扩展效果。

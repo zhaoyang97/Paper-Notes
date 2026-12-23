@@ -13,13 +13,17 @@ tags:
   - "dynamic scenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Dispersed Structured Light for Hyperspectral 3D Imaging of Dynamic Scenes
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01140](https://arxiv.org/abs/2412.01140)  
 **代码**: —  
 **领域**: 遥感 / 计算成像  
-**关键词**: hyperspectral 3D imaging, structured light, diffraction grating, stereo cameras, dynamic scenes
+**关键词**: hyperspectral 3D imaging, structured light, diffraction grating, stereo cameras, dynamic scenes  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/](https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/)  
 
 ## 一句话总结
 提出 Dense Dispersed Structured Light（DDSL）方法，利用廉价衍射光栅薄膜（<\$20）+ 立体 RGB 相机 + RGB 投影仪，设计光谱复用 DDSL 图案大幅减少所需投影帧数，实现 6.6fps 实时高光谱 3D 成像，光谱分辨率 15.5nm FWHM，深度误差 4mm。

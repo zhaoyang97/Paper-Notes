@@ -13,6 +13,9 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiddenEcho: Mitigating Noise Amplification in Differentially Private LLMs with Hidden-State Correction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/liwh011/hidden-echo](https://github.com/liwh011/hidden-echo)  
 **领域**: LLM 隐私保护 / 差分隐私 / Model-as-a-Service  
 **关键词**: 差分隐私, 噪声放大, 隐藏状态去噪, 拆分学习, 信息瓶颈  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/](https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/)  
 
 ## 一句话总结
 针对差分隐私噪声在 LLM transformer 层间逐层放大、严重拖垮下游任务的问题，HiddenEcho 让服务器把中间隐藏状态回传给客户端，用一个轻量去噪模块基于干净 embedding 端到端地逐层校正噪声，免预训练，同时用梯度选层 + 信息瓶颈压缩把通信开销砍掉 85% 以上。

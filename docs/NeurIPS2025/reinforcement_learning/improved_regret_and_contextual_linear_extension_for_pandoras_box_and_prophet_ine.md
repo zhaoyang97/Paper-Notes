@@ -13,13 +13,17 @@ tags:
   - "contextual linear bandits"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Regret and Contextual Linear Extension for Pandora's Box and Prophet Inequality
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18828](https://arxiv.org/abs/2505.18828)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: Pandora's Box, prophet inequality, online learning, regret bound, contextual linear bandits
+**关键词**: Pandora's Box, prophet inequality, online learning, regret bound, contextual linear bandits  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/)  
 
 ## 一句话总结
 本文针对在线 Pandora's Box 问题提出新算法，将 regret 从 $\widetilde{O}(n\sqrt{T})$ 改进到 $\widetilde{O}(\sqrt{nT})$（匹配下界），并首次提出 contextual linear 扩展实现 $\widetilde{O}(nd\sqrt{T})$ regret。

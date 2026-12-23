@@ -13,13 +13,17 @@ tags:
   - "能量函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JointDreamer: Ensuring Geometry Consistency and Text Congruence in Text-to-3D Generation via Joint Score Distillation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.12291](https://arxiv.org/abs/2407.12291)  
 **代码**: [项目主页](https://jointdreamer.github.io)  
 **领域**: 3D生成与编辑  
-**关键词**: 文生3D, Score Distillation, Janus问题, 多视图一致性, 能量函数
+**关键词**: 文生3D, Score Distillation, Janus问题, 多视图一致性, 能量函数  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/](https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)  
 
 ## 一句话总结
 

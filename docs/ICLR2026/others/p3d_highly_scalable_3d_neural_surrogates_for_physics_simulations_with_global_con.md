@@ -12,6 +12,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P3D: Highly Scalable 3D Neural Surrogates for Physics Simulations with Global Context
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/tum-pbs/P3D  
 **领域**: 科学机器学习 / 物理仿真代理  
 **关键词**: 3D物理仿真, PDE代理模型, 湍流建模, 全局上下文, CNN-Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/](https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/)  
 
 ## 一句话总结
 P3D 用卷积-Transformer 混合骨干、crop 预训练和可选的全局上下文网络，把 3D PDE 与湍流仿真的神经代理模型扩展到 $512^3$ 级别，并在确定性预测和概率生成两类任务上同时取得更好的精度、速度和显存效率。

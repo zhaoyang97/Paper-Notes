@@ -13,13 +13,17 @@ tags:
   - "dataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behind Closed Words: Creating and Investigating the forePLay Annotated Dataset for Polish Erotic Discourse
 
 **会议**: ACL 2025  
 **arXiv**: [2412.17533](https://arxiv.org/abs/2412.17533)  
 **代码**: [GitHub](https://github.com/ZILiAT-NASK/ForePLay)  
 **领域**: 其他  
-**关键词**: content moderation, erotic content detection, Polish NLP, annotation, dataset
+**关键词**: content moderation, erotic content detection, Polish NLP, annotation, dataset  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/](https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/)  
 
 ## 一句话总结
 构建了首个波兰语色情内容检测数据集 forePLay（24,768 句，5 类标签），提出涵盖模糊性、暴力和社会不可接受行为的多维标注体系，评估发现专用波兰语模型显著优于多语言模型，且 Transformer 编码器模型在不平衡类别处理上表现最强。

@@ -13,13 +13,17 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Differentiable Resampling
 
 **会议**: ICML 2026  
 **arXiv**: [2512.10401](https://arxiv.org/abs/2512.10401)  
 **代码**: https://github.com/zgbkdlm/diffres (有)  
 **领域**: 科学计算 / 顺序蒙特卡洛 / 粒子滤波 / 可微采样  
-**关键词**: 扩散模型, 粒子滤波, SMC, 可微重采样, 状态空间模型
+**关键词**: 扩散模型, 粒子滤波, SMC, 可微重采样, 状态空间模型  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/](https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/)  
 
 ## 一句话总结
 本文提出 **diffusion resampling**：用一个**无需训练**的扩散过程为顺序蒙特卡洛 (SMC) 的重采样步骤提供天然可微的 reparametrisation 替代，证明其在 Wasserstein 距离下相对样本数 $N$ 一致收敛，并在多个粒子滤波与参数估计基准上超越 OT / Gumbel-Softmax / Soft 等现有可微重采样方法。

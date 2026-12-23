@@ -13,13 +13,17 @@ tags:
   - "推理部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Silent Tokens, Loud Effects: Padding in LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01238](https://arxiv.org/abs/2510.01238)  
 **代码**: 有（参考实现）  
 **领域**: LLM效率 / AI安全  
-**关键词**: Padding Token, 鲁棒性, 安全对齐, 社会偏见, 推理部署
+**关键词**: Padding Token, 鲁棒性, 安全对齐, 社会偏见, 推理部署  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/](https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/)  
 
 ## 一句话总结
 系统性研究了padding token在未被正确掩码时对LLM的影响，发现即使少量padding也会漂移隐层表示、降低生成质量、不可预测地改变偏见，而128个padding token可将Llama-3.1-8B的有害提示攻击成功率从8%飙升到77.5%，本质上实现了jailbreak。

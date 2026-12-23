@@ -13,6 +13,9 @@ tags:
   - "谱弦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching
 
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wenjie-cai-cdqg/rocfm](https://github.com/wenjie-cai-cdqg/rocfm)  
 **领域**: 优化/理论  
 **关键词**: 黎曼流匹配、最优传输、测地线、割迹、谱弦  
+**网页版**: [https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/](https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/)  
 
 ## 一句话总结
 

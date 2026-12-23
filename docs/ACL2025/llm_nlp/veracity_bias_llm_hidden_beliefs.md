@@ -13,6 +13,9 @@ tags:
   - "归因偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Veracity Bias and Beyond: Uncovering LLMs' Hidden Beliefs in Problem-Solving Reasoning
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM/NLP  
 **关键词**: Veracity Bias, 人口统计偏见, 推理公平性, LLM评估偏差, 归因偏差  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/](https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/)  
 
 ## 一句话总结
 揭示了 LLM 在推理任务中存在"真实性偏见"（Veracity Bias）——尽管显式对齐反对刻板印象，LLM 仍系统性地将正确答案归因于特定种族群体（归因偏差），并对相同解答因"作者"种族不同给出不同评价（评估偏差），在数学、编程、常识推理和写作任务中普遍存在。

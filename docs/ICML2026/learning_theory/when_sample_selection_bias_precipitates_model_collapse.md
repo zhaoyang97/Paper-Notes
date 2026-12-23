@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Sample Selection Bias Precipitates Model Collapse
 
 **会议**: ICML 2026  
 **arXiv**: [2606.13732](https://arxiv.org/abs/2606.13732)  
 **代码**: 待确认  
 **领域**: 学习理论 / 模型坍塌  
-**关键词**: 模型坍塌, 数据选择偏置, 数据孤岛, Wasserstein 几何, 合成数据
+**关键词**: 模型坍塌, 数据选择偏置, 数据孤岛, Wasserstein 几何, 合成数据  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/](https://papernotes.org/ICML2026/learning_theory/when_sample_selection_bias_precipitates_model_collapse/)  
 
 ## 一句话总结
 本文证明在低资源、数据孤岛场景下，被广泛当作「模型坍塌解药」的数据选择反而会加速坍塌——每个验证器只看到目标流形的局部偏置切片，会优先保留贴近本地参考的样本、剪掉全局相关的尾部模式，理论上把方差以幂律速率压成点质量；作者据此提出用多孤岛构造 Wasserstein 代理参考（测地插值 / 重心）在不共享原始数据的前提下做协作选择来缓解。

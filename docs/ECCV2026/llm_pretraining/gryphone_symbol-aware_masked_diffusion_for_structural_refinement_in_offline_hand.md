@@ -13,13 +13,17 @@ tags:
   - "迭代精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GryphOne: Symbol-Aware Masked Diffusion for Structural Refinement in Offline Handwritten Mathematical Expression Recognition
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.03370](https://arxiv.org/abs/2602.03370)  
 **代码**: 无  
 **领域**: OCR/文档理解  
-**关键词**: 手写数学表达式识别, 掩码扩散模型, 符号感知分词, 互学习, 迭代精炼
+**关键词**: 手写数学表达式识别, 掩码扩散模型, 符号感知分词, 互学习, 迭代精炼  
+**网页版**: [https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/](https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/)  
 
 ## 一句话总结
 GryphOne 将手写数学表达式识别（HMER）从自回归序列生成重新定义为离散掩码扩散的迭代符号精炼过程，通过符号感知分词（SAT）保持局部编辑的语法一致性，并用随机掩码互学习（RMML）提升精炼稳定性，在 MathWriting 上以 5.51% CER 和 59.9% ExpRate 全面超越重实现的自回归基线及商用 HMER 系统。

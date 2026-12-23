@@ -13,13 +13,17 @@ tags:
   - "零样本推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/train_once_reuse_everywhere_generalizable_implicit_in-context_learning_by_routin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/train_once_reuse_everywhere_generalizable_implicit_in-context_learning_by_routin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Routing (ICR): 一次训练、处处可用的 attention-level 隐式 ICL
 
 **会议**: ICML 2026  
 **arXiv**: [2509.22854](https://arxiv.org/abs/2509.22854)  
 **代码**: https://github.com/Lijiaqian1/In-Context-Routing.git  
 **领域**: LLM 高效推理 / 隐式 ICL / Attention 编辑  
-**关键词**: 隐式 ICL, 注意力路由, Principal ICL Directions, 跨域泛化, 零样本推理
+**关键词**: 隐式 ICL, 注意力路由, Principal ICL Directions, 跨域泛化, 零样本推理  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/train_once_reuse_everywhere_generalizable_implicit_in-context_learning_by_routin/](https://papernotes.org/ICML2026/llm_nlp/train_once_reuse_everywhere_generalizable_implicit_in-context_learning_by_routin/)  
 
 ## 一句话总结
 ICR 不在 residual stream 注入 shift vector，而是从多域 ICL 中用 PCA 抽出 Principal ICL Directions (PIDs) 作为 attention logits 的 low-rank 修正方向，配 query-conditioned router 自适应调制；一次训练后能在 12 个 in/out-of-domain 任务上零样本推理，无任务特定检索/再训练，在 OOD 上不像 vector-based 方法那样退化。

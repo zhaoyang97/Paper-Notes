@@ -13,13 +13,17 @@ tags:
   - "多模态评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLRMBench: A Comprehensive and Challenging Benchmark for Vision-Language Reward Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07478](https://arxiv.org/abs/2503.07478)  
 **代码**: [https://github.com/JCruan519/VLRMBench](https://github.com/JCruan519/VLRMBench)  
 **领域**: Time Series / Multimodal Evaluation  
-**关键词**: 奖励模型, 视觉语言理解, benchmark, 过程推理, 多模态评估
+**关键词**: 奖励模型, 视觉语言理解, benchmark, 过程推理, 多模态评估  
+**网页版**: [https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/](https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/)  
 
 ## 一句话总结
 

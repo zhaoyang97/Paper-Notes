@@ -13,6 +13,9 @@ tags:
   - "可见性偏差校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Instance Field for Dynamic Scene Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 3D表示与场景理解  
 **关键词**: 动态场景理解, 4D高斯泼溅, 实例分割, 占据概率场, 可见性偏差校准  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/](https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/)  
 
 ## 一句话总结
 把动态场景建模成一个连续的概率「实例场」——每个时空点同时携带「占据概率」和「条件身份分布」，并用带实例语义的可变形 3D 高斯去逼近这个场，从而把物体身份和它在某个视角下是否可见解耦开，在新视角全景分割和开放词汇 4D 查询上大幅超越此前 SOTA（HyperNeRF mIoU +11.4、Neu3D +5.8）。

@@ -13,6 +13,9 @@ tags:
   - "集合预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=rwXDHw7vxW](https://openreview.net/forum?id=rwXDHw7vxW)  
 **代码**: [https://anonymous.4open.science/r/AgroVG-5172/](https://anonymous.4open.science/r/AgroVG-5172/)  
 **领域**: 多模态 VLM  
-**关键词**: 农业视觉定位, 广义指代理解, 实例掩码定位, 多模态基准, 集合预测
+**关键词**: 农业视觉定位, 广义指代理解, 实例掩码定位, 多模态基准, 集合预测  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/](https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/)  
 
 ## 一句话总结
 本文提出面向农业视觉定位的大规模多源基准 AgroVG（10,071 个图文查询对、10 个数据源、6 大目标家族），将农业指代定位形式化为兼顾边界框（T1）与实例掩码（T2）及单目标、多目标、无目标三类场景的广义集合预测问题，并对 26 个代表性模型配置开展零样本评测，揭示了当前模型在多目标完整性、无目标拒答校准与精细掩码定位上的系统性短板。

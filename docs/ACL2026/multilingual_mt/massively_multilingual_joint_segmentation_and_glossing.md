@@ -13,13 +13,17 @@ tags:
   - "语言文档"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massively Multilingual Joint Segmentation and Glossing
 
 **会议**: ACL2026  
 **arXiv**: [2601.10925](https://arxiv.org/abs/2601.10925)  
 **代码**: https://github.com/lecs-lab/polygloss  
 **领域**: 多语言NLP / 低资源语言文档  
-**关键词**: 交线注解(IGT), 形态切分, 注解(glossing), 多语言, 语言文档
+**关键词**: 交线注解(IGT), 形态切分, 注解(glossing), 多语言, 语言文档  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/](https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/)  
 
 ## 一句话总结
 为濒危语言文档工作做的"形态切分 + 逐词素注解（glossing）"联合预测任务：作者把 GlossLM 语料扩到 34 万例、覆盖 2077 种语言，训练出一族基于 ByT5 的多语言 seq2seq 模型 PolyGloss，能从原始转写同时预测词素边界和对应注解标签，在注解上超过 GlossLM、在切分/注解/对齐三项上均胜过多个开源 LLM，并可用 LoRA 快速适配新语言。

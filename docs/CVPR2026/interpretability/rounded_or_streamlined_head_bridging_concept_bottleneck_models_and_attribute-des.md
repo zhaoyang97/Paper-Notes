@@ -13,13 +13,17 @@ tags:
   - "part-attribute"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rounded or Streamlined Head? Bridging Concept Bottleneck Models and Attribute-Described Object Parts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rounded_or_Streamlined_Head_Bridging_Concept_Bottleneck_Models_and_Attribute-Described_CVPR_2026_paper.html)  
 **代码**: 无（作者称数据集与代码将公开，截至成稿未见链接）  
 **领域**: 可解释性 / 概念瓶颈模型 / 视觉语言模型  
-**关键词**: 概念瓶颈模型、概念定位、对象一致性、语义一致性、part-attribute
+**关键词**: 概念瓶颈模型、概念定位、对象一致性、语义一致性、part-attribute  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/](https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/)  
 
 ## 一句话总结
 针对 VLM 驱动的概念瓶颈模型（CBM）"把概念定位错地方"和"把概念定位到无关物体上"两类不一致问题，本文提出 OA-CBM：用 LLM 把概念重写成"部件-属性"对并据此构建两个分割数据集、用层次聚类模块产出类无关的前景物体掩码压制背景、用代价聚合模块稳定视觉-概念对应，使概念定位 h-IoU 在最难的 Pred-All 设置下从 9.8 提到 35.7，分类精度同步提升约 2.9%。

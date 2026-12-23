@@ -13,13 +13,17 @@ tags:
   - "OmniBenchmark-1K"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03473](https://arxiv.org/abs/2602.03473)  
 **代码**: https://github.com/LMMMEng/CaRE (有)  
 **领域**: 持续学习 / 类增量学习 / MoE / 参数高效微调  
-**关键词**: 类增量学习、Bi-Level Routing、Mixture-of-Experts、长任务序列、OmniBenchmark-1K
+**关键词**: 类增量学习、Bi-Level Routing、Mixture-of-Experts、长任务序列、OmniBenchmark-1K  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/](https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/)  
 
 ## 一句话总结
 作者提出 CaRE：在 ViT 每个 block 里塞一个 **两级路由 MoE (BR-MoE)** ——先靠"类感知器"按熵选 Top-M 个相关任务路由，再由这些路由各自激活 Top-K 任务专家并叠加一个共享 EMA 专家，于是哪怕任务序列拉到 300+ 也能既保留旧知识又持续吸纳新类，并把"长序列 CIL"这块此前没人正经做的空白填上（顺便发布了 1000 类的 OmniBenchmark-1K 基准）。

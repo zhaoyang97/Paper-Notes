@@ -13,13 +13,17 @@ tags:
   - "lightweight model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XLinear: A Lightweight and Accurate MLP-Based Model for Long-Term Time Series Forecasting with Exogenous Inputs
 
 **会议**: AAAI2026  
 **arXiv**: [2601.09237](https://arxiv.org/abs/2601.09237)  
 **代码**: [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear)  
 **领域**: 时间序列  
-**关键词**: time series forecasting, MLP, exogenous inputs, gating mechanism, lightweight model
+**关键词**: time series forecasting, MLP, exogenous inputs, gating mechanism, lightweight model  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/](https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/)  
 
 ## 一句话总结
 提出 XLinear，一个基于 MLP + sigmoid gating 的轻量时间序列预测模型，通过 global token 机制高效融合 endogenous 与 exogenous 变量信息，在 12 个数据集上实现精度与效率的最优平衡。

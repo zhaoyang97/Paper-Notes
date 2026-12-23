@@ -13,13 +13,17 @@ tags:
   - "胸部X光"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20056](https://arxiv.org/abs/2502.20056)  
 **代码**: [https://github.com/mk-runner/MLRG](https://github.com/mk-runner/MLRG)  
 **领域**: 医学图像  
-**关键词**: 放射报告生成, 多视角纵向数据, 对比学习, 缺失数据处理, 胸部X光
+**关键词**: 放射报告生成, 多视角纵向数据, 对比学习, 缺失数据处理, 胸部X光  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/](https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/)  
 
 ## 一句话总结
 提出 MLRG 两阶段框架，通过多视角纵向对比学习融合当前多视角图像的空间信息和历史纵向数据的时间信息进行视觉-文本预训练，并用 tokenized absence encoding 灵活处理缺失的患者先验知识，在 MIMIC-CXR 上 BLEU-4 提升 2.3%，MIMIC-ABN 上 F1 提升 5.5%。

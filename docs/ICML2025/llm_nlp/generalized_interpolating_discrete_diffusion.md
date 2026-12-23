@@ -14,13 +14,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Interpolating Discrete Diffusion
 
 **会议**: ICML2025  
 **arXiv**: [2503.04482](https://arxiv.org/abs/2503.04482)  
 **代码**: [dvruette/gidd](https://github.com/dvruette/gidd/)  
 **领域**: 离散扩散模型 / 语言建模  
-**关键词**: 离散扩散, 掩码扩散, 均匀噪声, 自纠错, ELBO, 语言模型
+**关键词**: 离散扩散, 掩码扩散, 均匀噪声, 自纠错, ELBO, 语言模型  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/](https://papernotes.org/ICML2025/llm_nlp/generalized_interpolating_discrete_diffusion/)  
 
 ## 一句话总结
 

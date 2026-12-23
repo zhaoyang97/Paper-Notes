@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoAct: Co-Active LLM Preference Learning with Human-AI Synergy
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17501](https://arxiv.org/abs/2604.17501)  
 **代码**: https://github.com/rux001/CoAct (有)  
 **领域**: LLM 对齐 / RLHF  
-**关键词**: 偏好学习, 自奖励, 主动学习, 人机协同, DPO
+**关键词**: 偏好学习, 自奖励, 主动学习, 人机协同, DPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/](https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/)  
 
 ## 一句话总结
 CoAct 在偏好对齐中用自一致性把无标注样本切成"高一致 / 低一致"两堆，再用 k-NN 距离从高一致样本里挑出"自洽但可能错"的隐患样本送给 Oracle 标注，剩下的高一致样本直接当 AI 自标数据，最后用 oracle-verified 样本做 in-context demo 生成新指令，把人和 AI 的监督在一个 DPO 循环里捏成一团，在 GSM8K/MATH/WebInstruct 上比最强基线再涨 4–8 个点。

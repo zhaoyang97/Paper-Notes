@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6i1jVAYbHs](https://openreview.net/forum?id=6i1jVAYbHs)  
 **代码**: 待确认（论文提供 Source Code / Data and Models 链接）  
 **领域**: 知识增强 / 检索增强生成 / LLM 效率  
-**关键词**: 知识图谱增强、参数化知识注入、矩形注意力、层次剪枝、可扩展性
+**关键词**: 知识图谱增强、参数化知识注入、矩形注意力、层次剪枝、可扩展性  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/](https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/)  
 
 ## 一句话总结
 AtlasKV 把知识图谱里的每条三元组直接转成 Q-K-V 数据并以注意力的方式注入 LLM，再用层次化键值剪枝把复杂度从线性压到次线性，从而在 20GB 显存内为 LLM 接入十亿级（1B triples）知识图谱，无需外部检索器、无需长上下文、也无需为新知识重训。

@@ -13,13 +13,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Bayesian Sample Inference for Graph Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=py2NPbAdvH](https://openreview.net/forum?id=py2NPbAdvH)  
 **代码**: 待确认  
 **领域**: 图生成 / 生成模型  
-**关键词**: 图生成, 贝叶斯样本推断, 离散扩散, 随机微分方程, 分子生成
+**关键词**: 图生成, 贝叶斯样本推断, 离散扩散, 随机微分方程, 分子生成  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/](https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/)  
 
 ## 一句话总结
 本文提出 GraphBSI，把贝叶斯样本推断（BSI）从连续数据推广到离散类别数据，让模型在「概率单纯形上的分布参数空间」里迭代精化对图的信念而非直接演化离散图，并把这一过程写成一族可调噪声 $\gamma$ 的 SDE，在 Moses、GuacaMol 分子生成基准上以一次性（one-shot）方式取得 SOTA。

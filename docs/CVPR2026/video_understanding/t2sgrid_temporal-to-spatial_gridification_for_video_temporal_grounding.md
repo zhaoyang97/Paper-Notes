@@ -13,13 +13,17 @@ tags:
   - "滑动窗口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_T2SGrid_Temporal-to-Spatial_Gridification_for_Video_Temporal_Grounding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 视频时序定位, 网格化, 多模态LLM, 时序建模, 滑动窗口
+**关键词**: 视频时序定位, 网格化, 多模态LLM, 时序建模, 滑动窗口  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/](https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/)  
 
 ## 一句话总结
 T2SGrid 把视频时序定位（VTG）从"逐帧处理"改造成"逐片网格图处理"——用滑动窗口把若干连续帧按行主序拼成一张 2D 网格图喂给 Vision-LLM，让模型用它擅长的空间推理能力去读时序，再配一个"整段网格共用一个文本时间戳"补全绝对时间感知，在 Charades-STA / ActivityNet 上让没有时序编码的 Qwen2-VL-7B 的 mIoU 从 7.9 飙到 44.3。

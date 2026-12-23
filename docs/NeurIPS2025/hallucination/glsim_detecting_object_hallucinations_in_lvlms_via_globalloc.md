@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.19972](https://arxiv.org/abs/2508.19972)  
 **代码**: [https://github.com/deeplearning-wisc/glsim](https://github.com/deeplearning-wisc/glsim)  
 **领域**: 幻觉检测  
-**关键词**: object hallucination, hallucination detection, global-local similarity, visual logit lens, training-free
+**关键词**: object hallucination, hallucination detection, global-local similarity, visual logit lens, training-free  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/](https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/)  
 
 ## 一句话总结
 提出GLSim，一种无训练的LVLM物体幻觉检测方法，通过融合全局场景相似度（物体token与最后instruction token的余弦相似度）和局部视觉定位相似度（物体token与Visual Logit Lens定位的Top-K图像patch的余弦相似度），在MSCOCO上以83.7% AUROC超越SVAR 9%、Internal Confidence 10.8%。

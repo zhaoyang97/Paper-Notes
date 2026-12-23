@@ -13,13 +13,17 @@ tags:
   - "多视图一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoCo-Sim: Enhancing Roadside Collaborative Perception through Foreground Simulation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.10410](https://arxiv.org/abs/2503.10410)  
 **代码**: [https://github.com/duyuwen-duen/RoCo-Sim](https://github.com/duyuwen-duen/RoCo-Sim)  
 **领域**: 自动驾驶  
-**关键词**: 路侧协同感知, 仿真数据, 前景编辑, 3D检测, 多视图一致性
+**关键词**: 路侧协同感知, 仿真数据, 前景编辑, 3D检测, 多视图一致性  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/](https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/)  
 
 ## 一句话总结
 提出 RoCo-Sim，首个路侧协同感知仿真框架，通过外参优化、遮挡感知3D资产放置、DepthSAM深度建模和风格迁移后处理，从单张图像生成多视图一致的仿真数据，大幅（83%+）提升路侧 3D 检测性能。

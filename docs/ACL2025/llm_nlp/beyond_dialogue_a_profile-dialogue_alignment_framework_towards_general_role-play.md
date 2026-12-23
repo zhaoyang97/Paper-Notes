@@ -13,13 +13,17 @@ tags:
   - "自动评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Dialogue: A Profile-Dialogue Alignment Framework Towards General Role-Playing Language Model
 
 **会议**: ACL 2025  
 **arXiv**: [2408.10903](https://arxiv.org/abs/2408.10903)  
 **代码**: [github.com/yuyouyu32/BeyondDialogue](https://github.com/yuyouyu32/BeyondDialogue)  
 **领域**: LLM/NLP  
-**关键词**: 角色扮演, Profile-Dialogue对齐, 细粒度对齐, 混合任务训练, 自动评估
+**关键词**: 角色扮演, Profile-Dialogue对齐, 细粒度对齐, 混合任务训练, 自动评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/](https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/)  
 
 ## 一句话总结
 

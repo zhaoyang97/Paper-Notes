@@ -13,13 +13,17 @@ tags:
   - "switchback实验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Reinforcement Learning from Delayed Marketplace Feedback for Objective-Weight Adaptation in Three-Sided Dispatch
 
 **会议**: ICML2026  
 **arXiv**: [2606.13604](https://arxiv.org/abs/2606.13604)  
 **代码**: 待确认  
 **领域**: 强化学习 / 离线RL / 多智能体  
-**关键词**: 离线强化学习, 多智能体, 市场调度, 延迟奖励, switchback实验
+**关键词**: 离线强化学习, 多智能体, 市场调度, 延迟奖励, switchback实验  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/)  
 
 ## 一句话总结
 DoorDash 把外卖派单的"目标权重"调控做成一个离线多智能体强化学习问题：不替换原有的组合分派优化器，而是让每个门店级 agent 根据本地市场状态选一个离散乘子来微调优化器在"送达速度 vs 拼单效率"之间的权衡，用 Double DQN + 保守 Q 正则从带延迟、噪声、耦合的市场日志里离线训练，并在约 4000 个地理区域的生产 switchback 实验中做到"提高拼单率、降低骑手侧耗时，同时不损害顾客送达质量"。

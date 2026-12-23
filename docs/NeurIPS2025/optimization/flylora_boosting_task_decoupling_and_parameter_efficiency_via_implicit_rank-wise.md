@@ -13,13 +13,17 @@ tags:
   - "模型合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlyLoRA: Boosting Task Decoupling and Parameter Efficiency via Implicit Rank-Wise Mixture-of-Experts
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08396](https://arxiv.org/abs/2510.08396)  
 **代码**: [https://github.com/gfyddha/FlyLoRA](https://github.com/gfyddha/FlyLoRA)  
 **领域**: 代码智能  
-**关键词**: LoRA, MoE, 参数高效微调, 飞蝇嗅觉回路, 模型合并
+**关键词**: LoRA, MoE, 参数高效微调, 飞蝇嗅觉回路, 模型合并  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/](https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/)  
 
 ## 一句话总结
 FlyLoRA 受飞蝇嗅觉回路启发，将 LoRA 的下投影矩阵 $A$ 替换为冻结的稀疏随机投影，通过 top-$k$ 激活值选择实现隐式 rank-wise MoE 路由，在消除路由参数的同时减少任务内干扰，并利用随机投影的近正交性天然支持多任务模型合并。

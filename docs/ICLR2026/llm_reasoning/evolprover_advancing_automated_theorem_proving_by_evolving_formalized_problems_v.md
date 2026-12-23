@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cBoYkLG3EJ](https://openreview.net/forum?id=cBoYkLG3EJ)  
 **代码**: 待确认  
 **领域**: LLM推理 / 形式化定理证明 / 数据增强  
-**关键词**: 形式化定理证明, 数据增强, 抽象语法树, 难度演化, 鲁棒性
+**关键词**: 形式化定理证明, 数据增强, 抽象语法树, 难度演化, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/](https://papernotes.org/ICLR2026/llm_reasoning/evolprover_advancing_automated_theorem_proving_by_evolving_formalized_problems_v/)  
 
 ## 一句话总结
 EvolProver 提出一条"对称 + 难度"双视角的形式化语句数据增强流水线（EvolDomain 跨域翻译 + EvolDifficulty 难度演化 + EvolAST 基于 AST 的确定性句法重写），用增强数据训练出一个 7B 的非推理（non-CoT）定理证明器，在 FormalMATH-Lite 上以 53.8% pass@32 刷新同量级 SOTA，甚至超过推理模型。

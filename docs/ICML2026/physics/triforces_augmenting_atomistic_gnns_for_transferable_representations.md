@@ -13,6 +13,9 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriForces: Augmenting Atomistic GNNs for Transferable Representations
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Ramlaoui/triforces (有)  
 **领域**: 物理 / 原子级机器学习势 / 几何图神经网络  
 **关键词**: MLIP, 自监督预训练, 三流架构, SOAP 描述子, 迁移学习  
+**网页版**: [https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/](https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/)  
 
 ## 一句话总结
 TriForces 把原子级图神经网络拆成「组成-结构-交互」三条平行流，再叠加 LeJEPA + 去噪 + 掩码的多目标自监督预训练，让 MLIP 在小样本迁移、跨域微调和相似结构检索三种场景下都比单流基座更稳。

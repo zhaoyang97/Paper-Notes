@@ -13,13 +13,17 @@ tags:
   - "time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Harmonic Structure of Information Contours
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03902](https://arxiv.org/abs/2506.03902)  
 **代码**: [GitHub](https://github.com/rycolab/harmonic-surprisal)  
 **领域**: 计算语言学 / 信息论  
-**关键词**: uniform information density, surprisal, harmonic regression, discourse structure, periodicity, time scaling
+**关键词**: uniform information density, surprisal, harmonic regression, discourse structure, periodicity, time scaling  
+**网页版**: [https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/](https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/)  
 
 ## 一句话总结
 提出 Harmonic Surprisal (HS) 假说——文本中 surprisal 曲线呈周期性波动且周期与语篇结构（EDU/句子/段落）对齐，用带时间缩放的谐波回归检验，在 6 种语言上发现一致的周期模式，精化了经典的 Uniform Information Density 假说。

@@ -7,6 +7,9 @@ tags:
   - "多模态VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebDS: An End-to-End Benchmark for Web-based Data Science
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [WebDS Benchmark](https://webdsbenchmark.github.io/)
 - **领域**: 多模态大模型 / Web Agent / 数据科学
 - **关键词**: web agent, 数据科学, benchmark, 端到端评估, 多步推理
+- **网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/](https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/)
 
 ## 一句话总结
 

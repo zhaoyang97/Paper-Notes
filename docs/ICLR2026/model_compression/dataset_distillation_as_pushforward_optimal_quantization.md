@@ -13,6 +13,9 @@ tags:
   - "潜空间聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation as Pushforward Optimal Quantization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: 数据集蒸馏, 最优量化, Wasserstein 距离, 扩散模型, 潜空间聚类  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/](https://papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/)  
 
 ## 一句话总结
 将解耦式数据集蒸馏重新形式化为最优量化问题，证明通过扩散先验的潜空间聚类+权重可收敛逼近真实数据分布，提出 DDOQ 算法在 ImageNet-1K 上以极低额外计算量超越 D4M 等基线。

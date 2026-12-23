@@ -13,6 +13,9 @@ tags:
   - "噪声注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WinQ: Accelerating Quantization-Aware Training of Language Models Around Saddle Points
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/facebookresearch/WinQ  
 **领域**: 模型压缩 / 低比特量化 / LLM效率  
 **关键词**: 量化感知训练, 低比特LLM, Hessian谱, 鞍点优化, 噪声注入  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/](https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/)  
 
 ## 一句话总结
 WinQ 把低比特语言模型 QAT 的慢收敛解释为权重陷在低曲率鞍点附近，并用周期性权重量化插值重初始化加噪声扰动梯度，在几乎不增加训练开销的情况下把 1-2 bit QAT 加速到 1.5-4 倍，并在相同训练预算下提升多种 LLaMA/Qwen 量化配置的困惑度和零样本准确率。

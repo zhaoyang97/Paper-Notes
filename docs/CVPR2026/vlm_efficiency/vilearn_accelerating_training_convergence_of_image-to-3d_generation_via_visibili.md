@@ -13,11 +13,15 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViLearn: Accelerating Training Convergence of Image-to-3D Generation via Visibility Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ViLearn_Accelerating_Training_Convergence_of_Image-to-3D_Generation_via_Visibility_Learning_CVPR_2026_paper.html)  
-**关键词**: 单图到3D生成、VecSet潜在扩散、可见性学习、收敛加速、位置编码
+**关键词**: 单图到3D生成、VecSet潜在扩散、可见性学习、收敛加速、位置编码  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/](https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/)  
 
 ## 一句话总结
 ViLearn 把"单图到 3D"中**可见区域重建**和**不可见区域幻想**两个本质不同的子任务在训练阶段显式拆开：先用预训练 VecSet 解码器的交叉注意力把无序 shape token 分成可见 / 不可见两组（VG），再用可见性感知的位置编码（VAPE）强化"图像 token ↔ 可见 token"的对应、弱化与不可见 token 的纠缠，从而在不改主干、不加推理开销的情况下把 VecSet 扩散模型的训练收敛速度提升最多 4.4 倍，且最终质量超过 vanilla 基线。

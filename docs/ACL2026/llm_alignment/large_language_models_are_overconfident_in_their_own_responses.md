@@ -13,6 +13,9 @@ tags:
   - "inference-time mitigation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Are Overconfident in Their Own Responses
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存中看到公开代码链接  
 **领域**: LLM 对齐 / 校准  
 **关键词**: 置信度校准、instruction tuning、chat template、ownership bias、inference-time mitigation  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/](https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/)  
 
 ## 一句话总结
 这篇论文发现 instruction-tuned LLM 在评估“自己给出的答案”时存在显著 ownership bias，并提出把答案改写成用户输入再询问置信度的简单推理时策略，可在无需重训的情况下降低过度自信。

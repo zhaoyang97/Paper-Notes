@@ -14,6 +14,9 @@ tags:
   - "无标注训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEAL: Segment Any Events with Language
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://0nandon.github.io/SEAL](https://0nandon.github.io/SEAL)（即将公开）  
 **领域**: 自动驾驶  
 **关键词**: 事件相机, 开放词汇实例分割, SAM, CLIP, 多模态融合, 无标注训练  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/](https://papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/)  
 
 ## 一句话总结
 

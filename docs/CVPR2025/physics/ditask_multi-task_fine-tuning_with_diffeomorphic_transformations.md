@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiTASK: Multi-Task Fine-Tuning with Diffeomorphic Transformations
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.06029](https://arxiv.org/abs/2502.06029)  
 **代码**: 有（见论文）  
 **领域**: 物理/科学计算  
-**关键词**: 微分同胚变换, 奇异值保持, 多任务学习, PEFT, Vision Transformer
+**关键词**: 微分同胚变换, 奇异值保持, 多任务学习, PEFT, Vision Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/](https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/)  
 
 ## 一句话总结
 提出 DiTASK，利用连续分段仿射 (CPAB) 微分同胚变换对预训练权重矩阵的奇异值进行平滑变换而保持奇异向量不变，以每层仅约 32 个参数实现全秩更新的多任务微调，在 PASCAL MTL 上以 75% 更少的参数超越 MTLoRA 26.27%。

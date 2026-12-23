@@ -13,13 +13,17 @@ tags:
   - "多语言数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speech-to-LaTeX: New Models and Datasets for Converting Spoken Equations and Sentences
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gk8WMxzIQP](https://openreview.net/forum?id=gk8WMxzIQP)  
 **代码**: https://github.com/dkorzh10/speech2latex （有）  
 **领域**: 语音识别 / 多模态 / 数据集  
-**关键词**: 语音转LaTeX, 口语数学表达, ASR后纠错, 音频大模型, 多语言数据集
+**关键词**: 语音转LaTeX, 口语数学表达, ASR后纠错, 音频大模型, 多语言数据集  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/](https://papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/)  
 
 ## 一句话总结
 本文针对"把口头念出来的数学公式/句子转写成 LaTeX"这一被忽视的任务，构建了首个大规模开源数据集（英俄双语、6.6 万条人工标注 + 57.1 万条合成音频），并系统比较了"ASR 后纠错"和"端到端音频大模型"两条路线，其中 SALMONN 在自建 S2L-equations 上把字符错误率（CER）从 MathSpeech 的 64% 压到 17.5%。

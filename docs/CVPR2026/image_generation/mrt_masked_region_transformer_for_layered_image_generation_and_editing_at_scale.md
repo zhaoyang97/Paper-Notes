@@ -13,13 +13,17 @@ tags:
   - "扩散蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRT: Masked Region Transformer for Layered Image Generation and Editing at Scale
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.27235](https://arxiv.org/abs/2605.27235)  
 **代码**: 无（Canva Research，未公开）  
 **领域**: 扩散模型 / 图像生成 / 分层图像编辑  
-**关键词**: 分层图像生成、透明图层、掩码区域扩散、溢出图层、扩散蒸馏
+**关键词**: 分层图像生成、透明图层、掩码区域扩散、溢出图层、扩散蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/](https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/)  
 
 ## 一句话总结
 MRT 把「文生图层 / 图生图层 / 图层生图层」三类分层图像任务统一进同一个 20B 掩码区域扩散 Transformer，靠「自适应掩码」决定每个图层从干净 latent 还是噪声出发，再用一个「溢出感知画布层」生成越过画布边界的完整可复用 RGBA 图层；在 10M 设计数据上训练后，分层质量全面超过 ART 与并发的 Qwen-Image-Layered，且推理快 $10\sim100\times$、激活显存省 $50\%\sim90\%$。

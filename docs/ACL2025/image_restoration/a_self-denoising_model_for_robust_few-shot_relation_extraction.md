@@ -13,12 +13,16 @@ tags:
   - "自去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Denoising Model for Robust Few-Shot Relation Extraction
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 图像复原  
-**关键词**: 少样本关系抽取, 噪声标签, 原型网络, 标签校正, 自去噪
+**关键词**: 少样本关系抽取, 噪声标签, 原型网络, 标签校正, 自去噪  
+**网页版**: [https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/](https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/)  
 
 ## 一句话总结
 本文针对少样本关系抽取中支持集标签噪声问题，提出自去噪模型（SDM），通过标签校正模块和关系分类模块的协同训练，自动修正噪声标签并实现更鲁棒的关系预测，即使在无噪声场景下也显著超越基线。

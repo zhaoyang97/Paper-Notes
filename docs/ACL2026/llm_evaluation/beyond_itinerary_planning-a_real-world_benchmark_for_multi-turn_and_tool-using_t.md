@@ -13,13 +13,17 @@ tags:
   - "不可解任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Itinerary Planning: A Real-World Benchmark for Multi-Turn and Tool-Using Travel Tasks
 
 **会议**: ACL 2026  
 **arXiv**: [2512.22673](https://arxiv.org/abs/2512.22673)  
 **代码**: [GitHub](https://github.com/small-xiangcheng/TravelBench)  
 **领域**: 推荐系统  
-**关键词**: 旅行规划基准, 工具使用, 多轮对话, 隐式偏好, 不可解任务
+**关键词**: 旅行规划基准, 工具使用, 多轮对话, 隐式偏好, 不可解任务  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/](https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "后门调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Objects: Contextual Synthetic Data Generation for Fine-Grained Classification
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.24078](https://arxiv.org/abs/2510.24078)  
 **代码**: 无  
 **领域**: 扩散模型 / 合成数据 / 细粒度分类  
-**关键词**: 文生图微调, 合成训练数据, 细粒度分类, 上下文边缘化, 后门调整
+**关键词**: 文生图微调, 合成训练数据, 细粒度分类, 上下文边缘化, 后门调整  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/](https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/)  
 
 ## 一句话总结
 针对"用文生图模型造合成数据训分类器"在细粒度、少样本场景下容易过拟合的问题，BOB 把每张真实图的**类无关上下文**（背景、姿态）显式抽出来：微调时条件化进 prompt（保留多样性先验），生成时跨类随机配对采样（边缘化掉虚假关联），在 Aircraft 上把 CLIP 分类精度从 DataDream 的 50.0% 提到 57.4%。

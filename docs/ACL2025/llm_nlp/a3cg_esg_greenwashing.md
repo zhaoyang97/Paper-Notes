@@ -13,6 +13,9 @@ tags:
   - "可持续性报告"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust ESG Analysis Against Greenwashing Risks: A3CG
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/keanepotato/a3cg_greenwash](https://github.com/keanepotato/a3cg_greenwash)  
 **领域**: 其他  
 **关键词**: ESG分析, 漂绿检测, 方面-行动分析, 跨类别泛化, 可持续性报告  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/](https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/)  
 
 ## 一句话总结
 提出 A3CG 数据集和方面-行动分析任务（从可持续性声明中提取方面及其行动类型：已实施/计划中/不确定），通过跨类别泛化设置评估 NLP 方法抵御漂绿风险的鲁棒性，发现监督学习（GRACE F1=47.51）优于 LLM（Claude 3.5 F1=42.03）但泛化效率更差。

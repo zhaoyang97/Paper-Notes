@@ -13,13 +13,17 @@ tags:
   - "多视角渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen3DEval: Using vLLMs for Automatic Evaluation of Generated 3D Objects
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.08125](https://arxiv.org/abs/2504.08125)  
 **代码**: [https://shalini-maiti.github.io/gen3deval.github.io/](https://shalini-maiti.github.io/gen3deval.github.io/) (项目页面)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成评估, 视觉语言模型, 人类偏好对齐, ELO评分, 多视角渲染
+**关键词**: 3D生成评估, 视觉语言模型, 人类偏好对齐, ELO评分, 多视角渲染  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/](https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/)  
 
 ## 一句话总结
 本文提出Gen3DEval，一个基于vLLM微调的text-to-3D生成质量评估框架，通过对Llama3模型在合成+人工标注数据上微调，实现对3D物体外观、表面质量和文本一致性的自动评估，在与人类偏好对齐上显著超越GPT-4o等通用模型。

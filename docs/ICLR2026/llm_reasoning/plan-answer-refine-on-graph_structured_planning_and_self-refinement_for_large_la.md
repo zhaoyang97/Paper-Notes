@@ -13,13 +13,17 @@ tags:
   - "自精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan-Answer-Refine-on-Graph: Structured Planning and Self-Refinement for Large Language Model Reasoning on Knowledge Graphs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g6XnP7Sgui](https://openreview.net/forum?id=g6XnP7Sgui)  
 **代码**: https://github.com/shiyuxin2000/PARoG  
 **领域**: LLM推理 / 知识图谱问答  
-**关键词**: KGQA, 知识图谱增强, 结构化规划, SPARQL, 自精炼
+**关键词**: KGQA, 知识图谱增强, 结构化规划, SPARQL, 自精炼  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/](https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/)  
 
 ## 一句话总结
 PARoG 用 SPARQL 查询作监督信号训练一个小规划器把复杂问题拆成可组合的结构化子目标，再用「先答—检索—自精炼」的循环让 LLM 先凭参数知识试答、再用图谱证据纠错，在 WebQSP / CWQ / GrailQA 上显著超过 PoG 等 SOTA，尤其在合取、比较、最高级这类复杂逻辑查询上提升巨大。

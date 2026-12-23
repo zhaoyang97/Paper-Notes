@@ -14,6 +14,9 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Training of Strong Stochastic Flow Maps
 
 **会议**: ICLR 2027  
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=e972ELXH6t](https://openreview.net/forum?id=e972ELXH6t)  
 **代码**: [https://github.com/zblasingame/improved-strong-stochastic-flow-maps](https://github.com/zblasingame/improved-strong-stochastic-flow-maps)  
 **领域**: 图像生成  
-**关键词**: 强随机流映射, 流匹配, 移位勒让德多项式, Wong-Zakai 目标, 指数积分器, 少步采样
+**关键词**: 强随机流映射, 流匹配, 移位勒让德多项式, Wong-Zakai 目标, 指数积分器, 少步采样  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/](https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/)  
 
 ## 一句话总结
 本文提出改进的强随机流映射（iSSFM），通过移位勒让德多项式表示布朗路径、基于 Wong–Zakai 近似的导数型 Eulerian 蒸馏目标（iMF）以及指数提升微调参数化，将预训练流模型转化为强随机流映射，在 ImageNet-256 的 4 NFE 采样上将 $\text{FD}_{\text{DINOv2}}$ 相对基线 SSFM 降低了约 3 倍（475.1 → 143.0）。

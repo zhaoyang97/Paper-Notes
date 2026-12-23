@@ -13,13 +13,17 @@ tags:
   - "轻量防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.12359](https://arxiv.org/abs/2601.12359)  
 **代码**: [GitHub](https://github.com/AnirudhSekar/ZEDD)  
 **领域**: 机器人 / AI安全  
-**关键词**: 提示注入检测, 嵌入漂移, 零样本检测, LLM安全, 轻量防御
+**关键词**: 提示注入检测, 嵌入漂移, 零样本检测, LLM安全, 轻量防御  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/](https://papernotes.org/NeurIPS2025/model_compression/zero-shot_embedding_drift_detection_a_lightweight_defense_against_prompt_injecti/)  
 
 ## 一句话总结
 

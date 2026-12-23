@@ -13,6 +13,9 @@ tags:
   - "多模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Instruction Tuning: Conflict-Aware Splitting and Weight Merging
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/naver-ai/merit  
 **领域**: 多模态VLM / 模型合并 / 分布式训练  
 **关键词**: 指令微调, 权重合并, 梯度冲突, PCA 切分, 多模态对齐  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/](https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/)  
 
 ## 一句话总结
 作者从"merge-ready 平坦盆地"出发给权重合并写了一套局部二次理论：合并增益等于曲率加权的 checkpoint 方差，PCA 沿梯度冲突主方向切分能最大化这个增益，并据此提出 MERIT 流水线——按数据集梯度冲突做 PCA 切分、各分支零通讯独立微调、最后一次 token 加权平均，在 Qwen2.5-VL-3B + 136 个 Vision-FLAN 任务上把 8-benchmark 平均从 54.3 提到 57.0。

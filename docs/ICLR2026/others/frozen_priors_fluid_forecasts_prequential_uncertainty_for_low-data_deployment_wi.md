@@ -13,6 +13,9 @@ tags:
   - "Dirichlet 收缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frozen Priors, Fluid Forecasts: Prequential Uncertainty for Low-Data Deployment with Pretrained Generative Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Aalto-QuML/Prequential](https://github.com/Aalto-QuML/Prequential)  
 **领域**: 概率方法 / 不确定性量化（Probabilistic Methods, UQ）  
 **关键词**: 不确定性量化, 预测式推断, 鞅后验, 冻结生成模型, 小样本部署, Dirichlet 收缩  
+**网页版**: [https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/](https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/)  
 
 ## 一句话总结
 针对"只有几十个真实样本就要上线"的低数据部署场景，本文提出一套"预测优先（forecast-first）"的不确定性量化框架：用一个**唯一的 Dirichlet 混合时间表**把经验分布和冻结的预训练生成模型融合成时间一致（鞅）的预测流，再用**鞅后验重采样**给出运营指标长期值的校准区间——无需重训、无需算密度，在 GPT-2 / CIFAR-10 / SVHN 上 20 个样本即可达到约 90% 覆盖率（bootstrap 仅 37%）。

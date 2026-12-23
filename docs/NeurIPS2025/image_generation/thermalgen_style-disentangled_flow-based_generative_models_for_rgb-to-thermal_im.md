@@ -13,13 +13,17 @@ tags:
   - "热成像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThermalGen: Style-Disentangled Flow-Based Generative Models for RGB-to-Thermal Image Translation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24878](https://arxiv.org/abs/2509.24878)  
 **代码**: [项目页面](https://xjh19971.github.io/ThermalGen)  
 **领域**: 图像生成 / 跨模态翻译  
-**关键词**: RGB-热红外翻译, Flow-based 生成模型, 风格解耦, 多数据集联合训练, 热成像
+**关键词**: RGB-热红外翻译, Flow-based 生成模型, 风格解耦, 多数据集联合训练, 热成像  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/](https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/)  
 
 ## 一句话总结
 

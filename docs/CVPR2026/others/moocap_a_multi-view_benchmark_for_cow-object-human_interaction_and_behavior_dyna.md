@@ -12,13 +12,17 @@ tags:
   - "纵向表型推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MooCap: A Multi-View Benchmark for Cow-Object-Human Interaction and Behavior Dynamics
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Noronha_MooCap_A_Multi-View_Benchmark_for_Cow-Object-Human_Interaction_and_Behavior_Dynamics_CVPR_2026_paper.html)  
 **代码**: https://github.com/IannoIITR/MooCap （有）  
 **领域**: 动物行为理解 / 多视图视频基准 / 时序动作分割  
-**关键词**: 动物行为, 多视图基准, 时序动作分割, 骨架动作识别, 纵向表型推断
+**关键词**: 动物行为, 多视图基准, 时序动作分割, 骨架动作识别, 纵向表型推断  
+**网页版**: [https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/](https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/)  
 
 ## 一句话总结
 MooCap 把经典动物行为学的"受控刺激实验"搬进计算机视觉，用 43 头奶牛、7 种标准化交互场景、42 小时同步多视角视频，配上 23 类细粒度行为 + 39 个关键点 + 4 个空间区 + 三组早期养育标签的密集标注，建立时序动作分割、骨架行为识别、纵向表型分类三个 benchmark——而 SOTA 模型只跑到 66.4% 帧准确率、0.39 mean F1，暴露出动物行为理解的巨大空间。

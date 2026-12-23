@@ -13,13 +13,17 @@ tags:
   - "能量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/behavior_learning_bl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/behavior_learning_bl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavior Learning (BL)
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bbAN9PPcI1](https://openreview.net/forum?id=bbAN9PPcI1)  
 **代码**: https://github.com/MoonYLiang/Behavior-Learning （`pip install blnetwork`）  
 **领域**: 可解释机器学习  
-**关键词**: 内在可解释性, 可辨识性, 效用最大化, 逆优化, 能量模型
+**关键词**: 内在可解释性, 可辨识性, 效用最大化, 逆优化, 能量模型  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/behavior_learning_bl/](https://papernotes.org/ICLR2026/interpretability/behavior_learning_bl/)  
 
 ## 一句话总结
 受行为科学启发，把"观测结果是某个优化问题的解"这一假设直接做成可学习模块——每个模块是一个可写成符号形式的效用最大化问题（UMP），层级堆叠成复合效用函数并诱导一个 Gibbs 分布来做预测/生成，从而同时拿到强预测力、内在可解释性和（IBL 变体下的）参数可辨识性。

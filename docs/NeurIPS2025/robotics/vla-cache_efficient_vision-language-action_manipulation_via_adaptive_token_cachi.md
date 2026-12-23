@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.02175](https://arxiv.org/abs/2502.02175)  
 **代码**: [项目页面](https://vla-cache.github.io)  
 **领域**: 多模态VLM  
-**关键词**: VLA加速, Token缓存, 推理加速, 免训练, 机器人操作
+**关键词**: VLA加速, Token缓存, 推理加速, 免训练, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/](https://papernotes.org/NeurIPS2025/robotics/vla-cache_efficient_vision-language-action_manipulation_via_adaptive_token_cachi/)  
 
 ## 一句话总结
 

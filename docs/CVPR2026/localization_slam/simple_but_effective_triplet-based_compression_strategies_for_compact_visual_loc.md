@@ -13,13 +13,17 @@ tags:
   - "三元组采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple but Effective Triplet-Based Compression Strategies for Compact Visual Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sattler_Simple_but_Effective_Triplet-Based_Compression_Strategies_for_Compact_Visual_Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/tsattler/triplet-based-structure-compression  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉定位, 结构压缩, SfM 点云, P3P, 三元组采样
+**关键词**: 视觉定位, 结构压缩, SfM 点云, P3P, 三元组采样  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/](https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/)  
 
 ## 一句话总结
 针对视觉定位中"压缩 SfM 点云"这一长期靠求解复杂优化（集合覆盖 / 整数规划 / 二次规划）的问题，本文提出一个**几乎平凡**的策略：为每张数据库图随机采样三元组点、用 P3P 估位姿、保留能让数据库图位姿最准的三元组所含的点——以"位姿精度"为直接选点准则，配合标准描述子量化，效果却追平甚至超过当前 SOTA 压缩与学习型方法。

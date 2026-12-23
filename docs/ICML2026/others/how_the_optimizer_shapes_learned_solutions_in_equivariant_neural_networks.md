@@ -13,13 +13,17 @@ tags:
   - "ModelNet40"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How the Optimizer Shapes Learned Solutions in Equivariant Neural Networks
 
 **会议**: ICML2026 (Workshop on Weight-Space Symmetries)  
 **arXiv**: [2605.27662](https://arxiv.org/abs/2605.27662)  
 **代码**: 无  
 **领域**: 等变神经网络 / 优化器 / 损失景观分析  
-**关键词**: Muon, Adam, 等变性, Hessian, 谱秩, ModelNet40
+**关键词**: Muon, Adam, 等变性, Hessian, 谱秩, ModelNet40  
+**网页版**: [https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/](https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/)  
 
 ## 一句话总结
 本文系统比较 Muon 与 Adam 在等变/几何网络（EGNN、DGCNN、PointNet、GotenNet、GINE）上的训练效果，发现 Muon 在 3D 点云任务上稳定优于 Adam，且收敛到的解在 Hessian 曲率、损失景观局部光滑度、权重/表征谱秩三个维度上都呈现显著不同的结构性差异——把"优化器选择"重新定位为等变网络训练里被严重忽视的一个 inductive bias。

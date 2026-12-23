@@ -13,13 +13,17 @@ tags:
   - "NormalFloat"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Gradient Projection for Memory-Efficient Continual Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xJtxpJ6QdD](https://openreview.net/forum?id=xJtxpJ6QdD)  
 **代码**: 论文称已开源（"Our code is available here"，链接以原文为准）  
 **领域**: 模型压缩 / 持续学习  
-**关键词**: 持续学习, 梯度投影, 量化, 内存高效, NormalFloat
+**关键词**: 持续学习, 梯度投影, 量化, 内存高效, NormalFloat  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/](https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/)  
 
 ## 一句话总结
 本文提出 QGPM，把持续学习中用来防遗忘的"梯度投影记忆"（GPM）里的基向量量化压缩存储，并用一套抗异常值的量化（CINF）、误差感知的梯度投影（QEA）和稀疏草图加速三件套，把记忆开销压到原来的 1/4～1/6，同时几乎不掉精度（8-bit 相比全精度 GPM 掉点 <0.5%）。

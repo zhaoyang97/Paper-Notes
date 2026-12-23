@@ -13,6 +13,9 @@ tags:
   - "Level-of-Detail"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARTDECO：用分层高斯结构 + 前馈先验做高保真在线 3D 重建
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://city-super.github.io/artdeco/](https://city-super.github.io/artdeco/)（项目主页，承诺录用后开源）  
 **领域**: 重建与渲染  
 **关键词**: On-the-fly Reconstruction, Monocular SLAM, 3D Gaussian Splatting, Feed-forward Foundation Model, Level-of-Detail  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/](https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/)  
 
 ## 一句话总结
 ARTDECO 把前馈 3D 基础模型（MASt3R / π³）当作模块化的位姿与点云先验，接上一个能从多尺度特征解码出结构化高斯的 Gaussian decoder，再配上带 LoD 的分层半隐式高斯表示，从单目视频流里同时拿到 SLAM 级速度、前馈级鲁棒性和接近逐场景优化的渲染质量。

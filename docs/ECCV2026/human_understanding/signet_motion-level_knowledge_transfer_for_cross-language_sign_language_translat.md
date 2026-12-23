@@ -13,6 +13,9 @@ tags:
   - "骨架图卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/signet_motion-level_knowledge_transfer_for_cross-language_sign_language_translat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/signet_motion-level_knowledge_transfer_for_cross-language_sign_language_translat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGNET: Motion-Level Knowledge Transfer for Cross-Language Sign Language Translation
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（项目页 [https://cogvis-cvssp.github.io/papers/signet](https://cogvis-cvssp.github.io/papers/signet)）  
 **领域**: 人体理解  
 **关键词**: 手语翻译, 跨语言迁移, 运动知识迁移, 混合专家, 骨架图卷积  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/signet_motion-level_knowledge_transfer_for_cross-language_sign_language_translat/](https://papernotes.org/ECCV2026/human_understanding/signet_motion-level_knowledge_transfer_for_cross-language_sign_language_translat/)  
 
 ## 一句话总结
 

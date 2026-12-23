@@ -13,6 +13,9 @@ tags:
   - "LMM 预训练数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Descriptive Captions with Visual Attributes for Multimodal Perception
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/syp2ysy/CapWorkflow  
 **领域**: 多模态VLM / 图像描述  
 **关键词**: 描述性图像描述, 视觉专家模型, 细粒度属性, 3D空间关系, LMM 预训练数据  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/)  
 
 ## 一句话总结
 本文提出 Cap-Workflow，用一组现成的视觉专家模型（检测、深度、情绪、OCR、细粒度识别、HOI）从图像里抽出"通用 LMM 看不到"的细粒度属性与物体关系，再用 LLM 把这些属性两阶段融合成又准又细的图像描述，从而把 1.1M 张图重新标注成更优质的 LMM 预训练语料，在 14 个基准上提升 LLaVA-v1.5/NeXT 的感知与推理能力。

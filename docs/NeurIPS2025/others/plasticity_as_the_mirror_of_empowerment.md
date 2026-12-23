@@ -12,6 +12,9 @@ tags:
   - "智能体设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plasticity as the Mirror of Empowerment
 
 **会议**: NEURIPS2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 可塑性, 赋权, 信息论, 广义有向信息, 智能体设计  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/](https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/)  
 
 ## 一句话总结
 本文提出**广义有向信息（GDI）**作为度量智能体可塑性（plasticity）的信息论工具，揭示可塑性是赋权（empowerment）的"镜像"——两者使用相同度量、仅方向相反，并证明了两者之间存在严格的张力约束（tension bound）。

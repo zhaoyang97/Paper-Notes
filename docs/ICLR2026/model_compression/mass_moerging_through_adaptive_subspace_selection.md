@@ -13,6 +13,9 @@ tags:
   - "training-free routing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASS: MoErging through Adaptive Subspace Selection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/crisostomi/mass](https://github.com/crisostomi/mass)  
 **领域**: 模型融合 / 多任务模型合并  
 **关键词**: model merging, MoErging, task vectors, SVD, training-free routing  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/](https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/)  
 
 ## 一句话总结
 MASS 把每个任务更新的低秩奇异子空间存进一个共享模型，推理时用一个无需数据、无需训练的"投影残差"路由器，在不知道任务身份的情况下自动选出最匹配输入的任务子空间和分类头，把模型合并的精度推到单独微调模型的约 98%。

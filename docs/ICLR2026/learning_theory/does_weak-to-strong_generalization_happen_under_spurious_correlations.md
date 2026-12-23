@@ -14,6 +14,9 @@ tags:
   - "proportional asymptotics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Weak-to-strong Generalization Happen under Spurious Correlations?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory / weak-to-strong generalization  
 **关键词**: weak-to-strong generalization, superalignment, spurious correlations, group imbalance, ridgeless regression, proportional asymptotics  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/](https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/)  
 
 ## 一句话总结
 本文在带虚假相关的下游任务上首次给出弱到强（W2S）泛化的精确理论刻画：当弱教师标注数据与无标注数据的少数群体比例相等（$\eta_u=\eta_\ell$）时 W2S 必然发生，比例不等时 W2S 增益按 $(\eta_u-\eta_\ell)^2$ 衰减甚至失败；据此提出"高置信子集 + 广义交叉熵重训"这一无需群体标注的简单补救算法，在 10 组教师-学生对上稳定提升 W2S。

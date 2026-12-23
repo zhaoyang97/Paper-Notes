@@ -13,13 +13,17 @@ tags:
   - "VQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego4o: Egocentric Human Motion Capture and Understanding from Multi-Modal Input
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.08449](https://arxiv.org/abs/2504.08449)  
 **代码**: [https://jianwang-mpi.github.io/ego4o](https://jianwang-mpi.github.io/ego4o) (有项目页)  
 **领域**: 视频理解  
-**关键词**: 第一人称运动捕捉, 多模态融合, IMU传感器, 运动描述生成, VQ-VAE
+**关键词**: 第一人称运动捕捉, 多模态融合, IMU传感器, 运动描述生成, VQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/](https://papernotes.org/CVPR2025/human_understanding/ego4o_egocentric_human_motion_capture_and_understanding_from_multi-modal_input/)  
 
 ## 一句话总结
 

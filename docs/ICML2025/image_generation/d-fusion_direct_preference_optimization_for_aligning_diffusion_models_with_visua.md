@@ -13,13 +13,17 @@ tags:
   - "文本-图像对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-Fusion: Direct Preference Optimization for Aligning Diffusion Models with Visually Consistent Samples
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22002](https://arxiv.org/abs/2505.22002)  
 **代码**: [https://github.com/hu-zijing/D-Fusion](https://github.com/hu-zijing/D-Fusion)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, DPO, 视觉一致性, 自注意力融合, 文本-图像对齐
+**关键词**: 扩散模型, DPO, 视觉一致性, 自注意力融合, 文本-图像对齐  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/](https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/)  
 
 ## 一句话总结
 本文提出 D-Fusion 方法，通过 mask 引导的自注意力融合（Self-Attention Fusion）构建视觉一致的偏好数据对并保留去噪轨迹，解决了 DPO 训练扩散模型时因视觉不一致导致效果受限的问题，在多种 RL 算法和 prompt 类型上显著提升了 prompt-image 对齐质量。

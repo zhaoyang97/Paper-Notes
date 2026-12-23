@@ -13,13 +13,17 @@ tags:
   - "logit操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCoVec: Building Decoding Space based Task Vector for Large Language Models via In-Context Learning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11129](https://arxiv.org/abs/2604.11129)  
 **代码**: [GitHub](https://github.com/szu-tera/DeCoVec)  
 **领域**: 机器人  
-**关键词**: 任务向量, 解码空间, 上下文学习, 无训练LLM引导, logit操控
+**关键词**: 任务向量, 解码空间, 上下文学习, 无训练LLM引导, logit操控  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/](https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/)  
 
 ## 一句话总结
 提出 DeCoVec（Decoding Space based Task Vector），一个无训练、非侵入式的框架，通过对比 few-shot 和 zero-shot prompt 的输出 logit 分布差异构建解码空间中的任务向量，注入解码过程引导生成，在 TruthfulQA、Math-500 和 AQUA-RAT 上比标准 few-shot 基线平均提升高达 5.50 准确率。

@@ -13,13 +13,17 @@ tags:
   - "convergence analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unifying View of Linear Function Approximation in Off-Policy RL Through Matrix Splitting and Preconditioning
 
 **会议**: NeurIPS 2025 (Spotlight, top 3%)  
 **arXiv**: [2501.01774](https://arxiv.org/abs/2501.01774)  
 **代码**: 无  
 **领域**: 强化学习 / 策略评估 / 理论分析  
-**关键词**: temporal difference learning, fitted Q-iteration, matrix splitting, preconditioning, convergence analysis
+**关键词**: temporal difference learning, fitted Q-iteration, matrix splitting, preconditioning, convergence analysis  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/)  
 
 ## 一句话总结
 首次引入矩阵分裂理论，将线性函数逼近下的TD、FQI和PFQI统一为求解同一目标线性系统 $(\Sigma_{cov} - \gamma\Sigma_{cr})\theta = \theta_{\phi,r}$ 的迭代方法（仅预条件子不同），给出各算法收敛的充要条件，提出rank invariance新概念，并揭示target network的本质是预条件子从常数到数据自适应的连续变换。

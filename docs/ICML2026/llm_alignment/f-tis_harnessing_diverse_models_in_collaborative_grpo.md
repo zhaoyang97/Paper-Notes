@@ -13,13 +13,17 @@ tags:
   - "截断 + 过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F-TIS: Harnessing Diverse Models in Collaborative GRPO
 
 **会议**: ICML 2026  
 **arXiv**: [2605.22537](https://arxiv.org/abs/2605.22537)  
 **代码**: 无  
 **领域**: 强化学习 / LLM 后训练 / 去中心化训练  
-**关键词**: GRPO, 去中心化 RL, 异质模型协作, 重要性采样, 截断 + 过滤
+**关键词**: GRPO, 去中心化 RL, 异质模型协作, 重要性采样, 截断 + 过滤  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/](https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/)  
 
 ## 一句话总结
 F-TIS 把"截断重要性采样 (TIS)"与"按 KL 阈值过滤负优势 off-policy 样本"两件事拼到一个 GRPO 损失里，让大小不同、专长不同、甚至只有一部分参数可训的多个 LLM 在同一次去中心化 GRPO 训练中互相喂样本，最终收敛和纯 on-policy 持平，并在 OOD 数学任务上最高带来 +12% 的性能。

@@ -13,6 +13,9 @@ tags:
   - "无监督校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who can we trust? LLM-as-a-jury for Comparative Assessment
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: LLM 评估 / 比较式自动评价  
 **关键词**: LLM-as-a-jury, Bradley-Terry, 评审可靠性, 成对比较, 无监督校准  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/](https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/)  
 
 ## 一句话总结
 这篇论文指出多个 LLM 评审在成对比较中可靠性差异很大，提出带评审判别参数的 BT-σ 模型，在没有人工校准标签的情况下同时学习候选输出排名和每个 LLM judge 的可靠性，从而比简单平均和标准 Bradley-Terry 聚合更接近人类排序。

@@ -13,13 +13,17 @@ tags:
   - "跨曝光对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RawMetaDiff: Unlocking Extreme Darkness from Dual-Exposure RAW with Meta-Guided Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RawMetaDiff_Unlocking_Extreme_Darkness_from_Dual-Exposure_RAW_with_Meta-Guided_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 扩散模型 / 低光增强  
-**关键词**: 极暗 RAW 复原、双曝光、扩散模型、RAW 元数据、跨曝光对齐
+**关键词**: 极暗 RAW 复原、双曝光、扩散模型、RAW 元数据、跨曝光对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/](https://papernotes.org/CVPR2026/image_restoration/rawmetadiff_unlocking_extreme_darkness_from_dual-exposure_raw_with_meta-guided_d/)  
 
 ## 一句话总结
 RawMetaDiff 把"对齐短/长曝光帧"这个脆弱的显式配准问题重写成"条件生成"问题——以噪声短曝光 RAW 作为扩散初始化，用可能错位的长曝光 RAW 作参考、并由 RAW 元数据（ISO/CCM/曝光）引导一步式潜空间扩散，借 MACT 做全局颜色迁移、MNCA 做阴影细节注入，在合成与真实数据上 LPIPS 提升 33%、真实数据 DeQA 涨 15%。

@@ -14,13 +14,17 @@ tags:
   - "选择性分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Confidence Regularization for Multimodal Failure Detection
 
 **会议**: CVPR2026  
 **arXiv**: [2603.02200](https://arxiv.org/abs/2603.02200)  
 **代码**: [mona4399/ACR](https://github.com/mona4399/ACR)  
 **领域**: 医学图像 / 多模态可靠性  
-**关键词**: 多模态失败检测, 置信度退化, 自适应置信度正则化, 特征交换, 误分类检测, 选择性分类
+**关键词**: 多模态失败检测, 置信度退化, 自适应置信度正则化, 特征交换, 误分类检测, 选择性分类  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/](https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/)  
 
 ## 一句话总结
 

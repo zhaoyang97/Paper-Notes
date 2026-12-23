@@ -13,13 +13,17 @@ tags:
   - "上下文长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-LevelGauge: Investigating Contextual Positional Bias in Video Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0V0bQi24YC](https://openreview.net/forum?id=0V0bQi24YC)  
 **代码**: https://github.com/Cola-any/Video-LevelGauge (有)  
 **领域**: 视频理解 / 多模态VLM / 评测基准  
-**关键词**: 位置偏差、视频大模型、评测基准、标准化探针、上下文长度
+**关键词**: 位置偏差、视频大模型、评测基准、标准化探针、上下文长度  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/](https://papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/)  
 
 ## 一句话总结
 本文提出 Video-LevelGauge，一个专门评测视频大模型（LVLM）"上下文位置偏差"的基准——把标准化探针片段插入到上下文的不同位置，用相对分数 + 偏差模式识别来量化模型对同一内容在不同位置是否理解一致，并在 27 个 SOTA 模型上揭示了开源模型普遍存在的头部/邻近偏好。

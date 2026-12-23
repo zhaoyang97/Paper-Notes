@@ -13,13 +13,17 @@ tags:
   - "epistemic POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Horizon Model-Based Offline Reinforcement Learning Without Explicit Conservatism
 
 **会议**: ICML 2026  
 **arXiv**: [2512.04341](https://arxiv.org/abs/2512.04341)  
 **代码**: https://github.com/twni2016/neubay (有)  
 **领域**: 离线强化学习 / 基于模型的 RL / 贝叶斯 RL  
-**关键词**: offline RL, model-based RL, Bayesian RL, long-horizon rollout, epistemic POMDP
+**关键词**: offline RL, model-based RL, Bayesian RL, long-horizon rollout, epistemic POMDP  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/](https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/)  
 
 ## 一句话总结
 本文挑战“离线 RL 必须显式保守”的主流共识，提出 Neubay：用贝叶斯视角看后验上的模型集合、用**长 horizon rollout（数百步）**自然吸收价值高估、用 layer norm 与不确定度阈值控制 compounding error，从而在 D4RL/NeoRL 共 33 个数据集上不靠悲观惩罚就追平 SOTA 保守算法，并在 7 个数据集上刷新纪录。

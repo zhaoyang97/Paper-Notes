@@ -14,6 +14,9 @@ tags:
   - "Hadamard 旋转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVD-Quant: Data-free Video Diffusion Transformers Quantization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待开源（论文承诺 Code and models will be released）  
 **领域**: 模型压缩 / 训练后量化 / 视频扩散模型  
 **关键词**: Video DiT, 训练后量化(PTQ), 数据无关量化, W4A4, 混合精度, Hadamard 旋转  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/](https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/)  
 
 ## 一句话总结
 DVD-Quant 提出一套**完全免标定（data-free）**的视频扩散 Transformer 训练后量化框架，用权重网格细化（BGR）、自动缩放旋转量化（ARQ）和 δ 引导比特切换（δ-GBS）三件套，首次让 Video DiT 在 W4A4 下不掉画质，并在 HunyuanVideo 上实现约 2× 加速。

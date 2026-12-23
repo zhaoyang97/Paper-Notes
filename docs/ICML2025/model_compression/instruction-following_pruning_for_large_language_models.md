@@ -14,13 +14,17 @@ tags:
   - "端侧推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-Following Pruning for Large Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2501.02086](https://arxiv.org/abs/2501.02086)  
 **代码**: 未开源  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, 动态剪枝, 指令感知, 稀疏预测器, SoftTopK, 端侧推理
+**关键词**: 结构化剪枝, 动态剪枝, 指令感知, 稀疏预测器, SoftTopK, 端侧推理  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/](https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/)  
 
 ## 一句话总结
 

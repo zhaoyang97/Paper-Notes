@@ -13,13 +13,17 @@ tags:
   - "fMRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Soft-Matching Distance for Neural Representational Comparison with Partial Unit Correspondence
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=peMOI4RjmJ](https://openreview.net/forum?id=peMOI4RjmJ)  
 **代码**: https://github.com/NeuroML-Lab/partial-metric/  
 **领域**: 表示相似性 / 可解释性  
-**关键词**: 表示相似性, 最优传输, 部分匹配, 神经元对应, fMRI
+**关键词**: 表示相似性, 最优传输, 部分匹配, 神经元对应, fMRI  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/](https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/)  
 
 ## 一句话总结
 本文把"软匹配距离"(soft-matching distance)推广到**部分最优传输**，允许一部分神经元不被匹配，从而在含噪声/无对应单元的神经群体之间找到鲁棒的单神经元级对应，并用 L-curve 启发式自动选出该匹配多少质量；在仿真、fMRI 跨被试对齐与深度网络神经元排序上都明显优于强行全匹配的标准软匹配。

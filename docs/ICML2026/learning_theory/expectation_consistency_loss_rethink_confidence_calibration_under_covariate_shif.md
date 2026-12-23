@@ -13,13 +13,17 @@ tags:
   - "小批量可训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expectation Consistency Loss: Rethink Confidence Calibration under Covariate Shift
 
 **会议**: ICML2026  
 **arXiv**: [2605.21552](https://arxiv.org/abs/2605.21552)  
 **代码**: https://github.com/NeuroDong/ECL (有)  
 **领域**: AI 安全 / 置信度校准 / 协变量漂移  
-**关键词**: 置信度校准, 协变量漂移, 期望一致性, 无监督域适应, 小批量可训练
+**关键词**: 置信度校准, 协变量漂移, 期望一致性, 无监督域适应, 小批量可训练  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/](https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/)  
 
 ## 一句话总结
 ECL 证明在协变量漂移下完整对齐输入分布 $P_s(X) = P_t(X)$ 并非校准的必要条件，只要"在每个置信度水平集上 $P(Y_k=1|X)$ 的条件期望两域一致"即可，并据此构造一个对 canonical / class-wise / top-label 三类校准都通用、可微、且 mini-batch 梯度无偏的损失 ECL。

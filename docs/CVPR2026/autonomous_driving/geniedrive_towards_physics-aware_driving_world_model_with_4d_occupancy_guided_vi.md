@@ -13,13 +13,17 @@ tags:
   - "物理感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GenieDrive_Towards_Physics-Aware_Driving_World_Model_with_4D_Occupancy_Guided_CVPR_2026_paper.html)  
 **代码**: 待确认（项目主页有可视化）  
 **领域**: 自动驾驶 / 驾驶世界模型 / 视频生成  
-**关键词**: 驾驶世界模型, 4D 占据栅格, 三平面 VAE, 多视角视频生成, 物理感知
+**关键词**: 驾驶世界模型, 4D 占据栅格, 三平面 VAE, 多视角视频生成, 物理感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/](https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/)  
 
 ## 一句话总结
 GenieDrive 把"驾驶动作直接生成视频"的黑盒拆成两段——先用一个仅 3.47M 参数的轻量占据世界模型，从历史 4D occupancy 和驾驶控制预测未来 occupancy（物理约束），再把 occupancy 投影成语义图去引导预训练视频模型生成多视角驾驶视频——在占据预测上 mIoU 相对提升 7.2%、推理 41 FPS，在视频生成上 FVD 相对下降 20.7%，并能生成长达 241 帧（约 20s）的可编辑、多视角一致的物理感知驾驶视频。

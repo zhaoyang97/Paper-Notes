@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InEx: Hallucination Mitigation via Introspection and Cross-Modal Multi-Agent Collaboration
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.02981](https://arxiv.org/abs/2512.02981)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉, 不确定性估计, 跨模态验证, 多智能体协作, training-free
+**关键词**: 多模态幻觉, 不确定性估计, 跨模态验证, 多智能体协作, training-free  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/](https://papernotes.org/AAAI2026/hallucination/inex_hallucination_mitigation_via_introspection_and_cross-mo/)  
 
 ## 一句话总结
 提出 InEx 框架，通过内部自省推理（TVER 驱动的不确定性感知视觉增强）和外部跨模态多智能体协作（文本自反思 + 图像编辑验证 + 视觉自反思）迭代验证和修正 MLLM 输出，在 POPE 上提升 8.9%，在多个幻觉和通用 benchmark 上持续超越 OPERA/VCD/ICD。

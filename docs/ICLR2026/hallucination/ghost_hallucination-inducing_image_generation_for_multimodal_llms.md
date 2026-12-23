@@ -14,6 +14,9 @@ tags:
   - "transferability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/sudoparsa/GHOST](https://github.com/sudoparsa/GHOST)  
 **领域**: 多模态大模型 / 物体幻觉 / 对抗鲁棒性  
 **关键词**: object hallucination, MLLM, stress-test, CLIP embedding optimization, diffusion, transferability  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/](https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/)  
 
 ## 一句话总结
 GHOST 不再用固定的静态 benchmark 评测多模态大模型（MLLM）的物体幻觉，而是**主动生成**一批"看起来自然、人眼看不出有目标物、却能让模型坚信物体存在"的图片，把幻觉成功率从已有方法的约 1% 拉到 28% 以上，并发现这些图片在不同模型间高度可迁移。

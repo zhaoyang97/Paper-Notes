@@ -13,13 +13,17 @@ tags:
   - "字幕生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hlLXvyz5iP](https://openreview.net/forum?id=hlLXvyz5iP)  
 **代码**: https://github.com/gyhdog99/RAPID/  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, 感知-推理解耦, 强化学习, 推理时扩展, 字幕生成
+**关键词**: 多模态推理, 感知-推理解耦, 强化学习, 推理时扩展, 字幕生成  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/)  
 
 ## 一句话总结
 RAPID 把多模态大模型（MLLM）的角色重新定位成"感知器"——只负责把图像翻译成文字（查询相关字幕 + 试探性解答），再交给任意一个外部纯文本 LLM 去推理；并用一个名为 VPO 的强化学习算法，用"外部 LLM 最终答对没"来反向优化这些文字，从而让一次训练好的 MLLM 可以即插即用地搭配越来越强的 LLM 持续涨点，无需重做昂贵的视觉-语言对齐。

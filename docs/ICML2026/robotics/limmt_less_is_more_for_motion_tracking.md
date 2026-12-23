@@ -13,13 +13,17 @@ tags:
   - "Less-is-More"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIMMT: Less is More for Motion Tracking
 
 **会议**: ICML2026  
 **arXiv**: [2606.06953](https://arxiv.org/abs/2606.06953)  
 **代码**: https://giraffeguan.github.io/limmt/  
 **领域**: 机器人 / 人形机器人 / 数据中心  
-**关键词**: 人形机器人, 运动跟踪, 数据筛选, 物理可行性, Less-is-More
+**关键词**: 人形机器人, 运动跟踪, 数据筛选, 物理可行性, Less-is-More  
+**网页版**: [https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/](https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/)  
 
 ## 一句话总结
 本文从「数据中心」视角研究基于物理仿真的人形机器人运动跟踪，提出三阶段筛选框架 GQS（物理可行性过滤 → 语义运动嵌入 → 复杂度加权子集采样），证明**只用不到 3% 的 AMASS 数据训练，跟踪性能反而超过用全量数据**，且这套筛选可即插即用地迁移到 Any2Track、TWIST2 等多种跟踪器上。

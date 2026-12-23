@@ -13,13 +13,17 @@ tags:
   - "时空对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeLiVR: Differential Spatiotemporal Lie Bias for Efficient Video Deraining
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=W2eNfLmCHY](https://openreview.net/forum?id=W2eNfLmCHY)  
 **代码**: https://github.com/Shuning0312/ICLR-DeLiVR  
 **领域**: 视频复原 / 视频去雨  
-**关键词**: 视频去雨, Lie 群, 几何先验, 注意力偏置, 时空对齐
+**关键词**: 视频去雨, Lie 群, 几何先验, 注意力偏置, 时空对齐  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/](https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/)  
 
 ## 一句话总结
 DeLiVR 把 SO(2) Lie 群的"每帧旋转 + 帧间角速度差分"两类几何先验直接写成注意力偏置加进 Transformer 的打分项里，不依赖光流就实现几何一致的跨帧对齐与时序去雨，在真实雨天 WeatherBench 上以 2.64M 参数刷到 SOTA。

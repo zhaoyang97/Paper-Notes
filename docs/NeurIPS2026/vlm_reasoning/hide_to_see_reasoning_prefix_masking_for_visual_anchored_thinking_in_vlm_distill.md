@@ -13,13 +13,17 @@ tags:
   - "自适应蒸馏调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hide to See: Reasoning-Prefix Masking for Visual-Anchored Thinking in VLM Distillation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11651](https://arxiv.org/abs/2605.11651)  
 **代码**: [https://seonghoon-yu.github.io/Masking-KD-Page](https://seonghoon-yu.github.io/Masking-KD-Page)  
 **领域**: VLM Reasoning  
-**关键词**: VLM知识蒸馏, 视觉锚定思考, 推理前缀掩码, 视觉遗忘, 自适应蒸馏调度
+**关键词**: VLM知识蒸馏, 视觉锚定思考, 推理前缀掩码, 视觉遗忘, 自适应蒸馏调度  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/](https://papernotes.org/NeurIPS2026/vlm_reasoning/hide_to_see_reasoning_prefix_masking_for_visual_anchored_thinking_in_vlm_distill/)  
 
 ## 一句话总结
 针对长思维链多模态模型蒸馏过程中学生模型过度依赖前缀文本线索而导致视觉遗忘的问题，本文提出 Masking-KD 框架，通过在单次前向中自适应掩盖高影响力的推理前缀 token 并动态调度掩码预算，强迫学生模型利用视觉证据补偿丢失的文本线索，显著提升紧凑型 VLM 的视觉锚定推理能力。

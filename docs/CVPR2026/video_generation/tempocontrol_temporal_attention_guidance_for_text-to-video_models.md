@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempoControl: Temporal Attention Guidance for Text-to-Video Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Schiber_TempoControl_Temporal_Attention_Guidance_for_Text-to-Video_Models_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://shiraschiber.github.io/TempoControl/）  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 文本到视频、时序控制、交叉注意力、推理时优化、训练无关
+**关键词**: 文本到视频、时序控制、交叉注意力、推理时优化、训练无关  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/](https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/)  
 
 ## 一句话总结
 TempoControl 在文生视频扩散模型的去噪过程中，直接对交叉注意力图做几步梯度优化，用「相关性 + 幅度 + 熵」三项损失把某个词的注意力时序对齐到用户给定的掩码上，从而无需重训练、无需标注数据就实现「让某个物体/动作在第几秒出现」的细粒度时序控制。

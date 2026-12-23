@@ -13,6 +13,9 @@ tags:
   - "拒绝行为"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Granular Study of Safety Pretraining under Model Abliteration
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/shashankskagnihotri/safety_pretraining)  
 **领域**: AI Safety / 模型压缩  
 **关键词**: LLM安全, abliteration, 安全预训练, 激活空间编辑, 拒绝行为  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/](https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/)  
 
 ## 一句话总结
 本文系统地研究了 model abliteration（一种推理时激活空间编辑攻击）对不同数据驱动安全预训练阶段的影响，发现仅依赖 refusal 训练的安全机制极易被攻破，而 **组合多种安全信号**（safe-only 过滤 + 改写 + metatag + refusal）可使安全行为分散到更广泛的表征空间、从而更难被单一方向投影移除。

@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraveLLaMA: A Multimodal Travel Assistant with Large-Scale Dataset and Structured Reasoning
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2504.16505](https://arxiv.org/abs/2504.16505)  
 **代码**: [https://travellama-best.github.io/](https://travellama-best.github.io/)  
 **领域**: 推荐系统  
-**关键词**: 多模态旅行助手, 视觉语言模型, 链式推理, 旅行规划, 数据集
+**关键词**: 多模态旅行助手, 视觉语言模型, 链式推理, 旅行规划, 数据集  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/](https://papernotes.org/AAAI2026/recommender/travellama_a_multimodal_travel_assistant_with_large-scale_dataset_and_structured/)  
 
 ## 一句话总结
 

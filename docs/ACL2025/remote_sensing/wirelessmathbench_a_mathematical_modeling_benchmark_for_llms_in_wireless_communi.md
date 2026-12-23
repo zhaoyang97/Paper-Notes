@@ -13,13 +13,17 @@ tags:
   - "公式推导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WirelessMathBench: A Mathematical Modeling Benchmark for LLMs in Wireless Communications
 
 **会议**: ACL 2025  
 **arXiv**: [2505.14354](https://arxiv.org/abs/2505.14354)  
 **代码**: [https://lixin.ai/WirelessMathBench](https://lixin.ai/WirelessMathBench)  
 **领域**: 遥感  
-**关键词**: 无线通信, 数学推理, LLM评估基准, 领域特定推理, 公式推导
+**关键词**: 无线通信, 数学推理, LLM评估基准, 领域特定推理, 公式推导  
+**网页版**: [https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/](https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/)  
 
 ## 一句话总结
 

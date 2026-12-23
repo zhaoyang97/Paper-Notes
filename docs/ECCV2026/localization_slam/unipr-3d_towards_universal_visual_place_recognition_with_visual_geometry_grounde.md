@@ -13,13 +13,17 @@ tags:
   - "序列匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPR-3D: Towards Universal Visual Place Recognition with Visual Geometry Grounded Transformer
 
 **会议**: ECCV2026  
 **arXiv**: [2512.21078](https://arxiv.org/abs/2512.21078)  
 **代码**: [https://github.com/dtc111111/UniPR-3D](https://github.com/dtc111111/UniPR-3D) (将开源)  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉位置识别, 多视图检索, 3D Token, VGGT, 序列匹配
+**关键词**: 视觉位置识别, 多视图检索, 3D Token, VGGT, 序列匹配  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/](https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/)  
 
 ## 一句话总结
 

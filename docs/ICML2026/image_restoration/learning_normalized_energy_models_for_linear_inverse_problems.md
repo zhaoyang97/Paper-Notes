@@ -13,13 +13,17 @@ tags:
   - "盲逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Normalized Energy Models for Linear Inverse Problems
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15487](https://arxiv.org/abs/2605.15487)  
 **代码**: https://github.com/nzilberstein/Anisotropic-energy-Model (有)  
 **领域**: 图像恢复 / 能量模型 / 扩散模型 / 线性逆问题  
-**关键词**: 各向异性去噪, 协方差分数匹配, 归一化能量模型, 后验采样, 盲逆问题
+**关键词**: 各向异性去噪, 协方差分数匹配, 归一化能量模型, 后验采样, 盲逆问题  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/](https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/)  
 
 ## 一句话总结
 作者把"线性逆问题"重写为"各向异性去噪"，并提出 Anisotropic Covariance Score Matching (A-CSM) 训出一个**归一化**的能量模型 $U_\theta(\mathbf{y},\boldsymbol{\Sigma})\approx -\log p(\mathbf{y}|\boldsymbol{\Sigma})$，单个模型即可处理 inpainting、deblurring、super-resolution，并解锁能量引导自适应调度、MALA 无偏校正和盲逆问题三大新能力。

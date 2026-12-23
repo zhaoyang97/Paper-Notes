@@ -13,12 +13,16 @@ tags:
   - "研究伦理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NLP Meets the World: Toward Improving Conversations With News Media About Natural Language Processing Research
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1441/)  
 **领域**: LLM 推理  
-**关键词**: 科学传播, 大语言模型, 认知术语, 期望管理, 研究伦理
+**关键词**: 科学传播, 大语言模型, 认知术语, 期望管理, 研究伦理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/](https://papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/)  
 
 ## 一句话总结
 

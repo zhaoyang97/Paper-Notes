@@ -13,13 +13,17 @@ tags:
   - "Web Agent评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation
 
 **会议**: ACL 2026  
 **arXiv**: [2506.05606](https://arxiv.org/abs/2506.05606)  
 **代码**: 无公开代码；数据集: [HuggingFace](https://huggingface.co/datasets/NEU-HAI/OPeRA)  
 **领域**: LLM Agent / 用户行为模拟 / 数据集  
-**关键词**: 用户行为模拟, 在线购物, Persona, Rationale, Web Agent评测
+**关键词**: 用户行为模拟, 在线购物, Persona, Rationale, Web Agent评测  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/](https://papernotes.org/ACL2026/llm_agent/opera_a_dataset_of_observation_persona_rationale_and_action_for_evaluating_llms_/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "human preferences"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)
 
 **会议**: NeurIPS 2025 (D&B Oral)  
 **arXiv**: [2510.22954](https://arxiv.org/abs/2510.22954)  
 **代码**: 待确认  
 **领域**: AI 安全 / LLM 多样性  
-**关键词**: mode collapse, LM diversity, open-ended generation, Infinity-Chat, artificial hivemind, human preferences
+**关键词**: mode collapse, LM diversity, open-ended generation, Infinity-Chat, artificial hivemind, human preferences  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/](https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/)  
 
 ## 一句话总结
 构建了 Infinity-Chat 数据集（26K 开放式真实用户查询 + 31,250 条人类标注），揭示了 LM 在开放式生成中的"Artificial Hivemind"效应——模型内重复和模型间同质化严重，并发现 Reward Model 和 LM Judge 在个体偏好差异大的样本上校准失败。

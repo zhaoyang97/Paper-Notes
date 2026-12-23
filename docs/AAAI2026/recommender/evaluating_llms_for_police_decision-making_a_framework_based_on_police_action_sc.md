@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating LLMs for Police Decision-Making: A Framework Based on Police Action Scenarios
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.03553](https://arxiv.org/abs/2601.03553)  
 **代码**: [https://github.com/Heedou/PASFramework](https://github.com/Heedou/PASFramework)  
 **领域**: 推荐系统  
-**关键词**: LLM评估, 警务决策, 领域特定评估, 场景化评估, LLM-as-Judge
+**关键词**: LLM评估, 警务决策, 领域特定评估, 场景化评估, LLM-as-Judge  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/](https://papernotes.org/AAAI2026/recommender/evaluating_llms_for_police_decision-making_a_framework_based_on_police_action_sc/)  
 
 ## 一句话总结
 提出 PAS（Police Action Scenarios）评估框架，一个面向警务场景的 LLM 评估体系，涵盖场景定义、参考答案构建、LLM 响应生成、核心指标提取和性能解读五个阶段，基于 8000+ 韩国警察官方文件构建评估数据集，发现商用 LLM（GPT-4、Gemini、Claude）在警务任务上显著低于参考答案，尤其在事实性和逻辑正确性方面。

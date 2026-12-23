@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PGA: Prior-free Generative Attack for Practical No-box Scenario
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_PGA_Prior-free_Generative_Attack_for_Practical_No-box_Scenario_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 无盒攻击, 生成式对抗攻击, 迁移性, 自监督代理模型, 课程学习
+**关键词**: 无盒攻击, 生成式对抗攻击, 迁移性, 自监督代理模型, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/](https://papernotes.org/CVPR2026/llm_safety/pga_prior-free_generative_attack_for_practical_no-box_scenario/)  
 
 ## 一句话总结
 PGA 是第一个面向"实用无盒场景"（PNS，攻击者只有少量无标签图、没有预训练代理也没有标签）的**生成式**对抗攻击：它用课程式微鲁棒优化从零训出一个稳定的自监督代理，再用区域感知一致性扰动学习训出生成器，一步推理就能产出迁移性强的对抗样本，攻击成功率比现有 PNS 方法高十几个点，推理速度快上百倍。

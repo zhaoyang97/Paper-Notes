@@ -13,6 +13,9 @@ tags:
   - "LLM 训练曲率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Descent Under Generalized Smoothness
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化理论 / 镜像下降 / 广义光滑性  
 **关键词**: $\ell*$-smoothness、镜像下降、非欧几何、自界性、LLM 训练曲率  
+**网页版**: [https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/](https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/)  
 
 ## 一句话总结
 本文提出一种基于任意范数及其对偶范数的 $\ell*$-广义光滑性概念，并通过"广义自界引理"把梯度对偶范数控制在初始次最优间隙之内，从而首次为镜像下降及其加速、乐观、Mirror Prox、随机、复合等变体在非欧几何下建立了与经典 $L$-smooth 下匹配的收敛率。

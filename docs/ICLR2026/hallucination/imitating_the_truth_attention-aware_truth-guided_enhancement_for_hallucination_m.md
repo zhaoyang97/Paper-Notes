@@ -13,6 +13,9 @@ tags:
   - "解码时增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imitating the Truth: Attention-aware Truth-Guided Enhancement for Hallucination Mitigation in Large Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态大模型 / 幻觉缓解  
 **关键词**: LVLM, 幻觉缓解, 注意力干预, 训练无关, 解码时增强  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/](https://papernotes.org/ICLR2026/hallucination/imitating_the_truth_attention-aware_truth-guided_enhancement_for_hallucination_m/)  
 
 ## 一句话总结
 本文发现 LVLM 在生成"真实 token"和"幻觉 token"时存在**分阶段、模型特异**的注意力差异，提出训练无关的 AGE 框架——在推理时把视觉/文本注意力"校准"成真实 token 的注意力模式，从而无需重训、不损流畅度地缓解幻觉。

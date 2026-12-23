@@ -13,6 +13,9 @@ tags:
   - "语言先验诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Indoor to Open World: Revealing the Spatial Reasoning Gap in MLLMs
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://mingrui-wu.github.io/osi-bench/ （项目页，benchmark 待开源）  
 **领域**: 多模态VLM  
 **关键词**: 空间智能基准, MLLM, 度量推理, 开放世界, 语言先验诊断  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/](https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/)  
 
 ## 一句话总结
 作者用立体相机+LiDAR+IMU/GPS 采集行人视角户外视频，构建了首个三层（关系/度量/运动）、户外、带精确度量真值的空间智能基准 OSI-Bench（8736 条 QA），并通过盲测、异常场景、几何信息消融三组诊断实验证明：当前 MLLM 在室内基准上的"空间智能"主要靠语言先验撑着，一到开放世界就原形毕露、动态推理几乎全军覆没。

@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SECOS: Semantic Capture for Rigorous Classification in Open-World Semi-Supervised Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.27596](https://arxiv.org/abs/2604.27596)  
 **代码**: https://github.com/ganchi-huanggua/OSSL-Classification (有)  
 **领域**: 自监督 / 开放世界半监督 / 广义类别发现  
-**关键词**: 开放世界半监督, 广义类别发现, CLIP, 语义对齐, 伪标签
+**关键词**: 开放世界半监督, 广义类别发现, CLIP, 语义对齐, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/](https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/)  
 
 ## 一句话总结
 针对开放世界半监督学习（OWSSL）只会"聚类"、靠匈牙利匹配硬对齐才能算准确率的痛点，SECOS 用冻结的 CLIP 把新类样本的视觉特征"接地"到候选文本标签上，分两级（全局补偿 + 批内精捕）造出可信伪标签、再用 adapter 对齐视觉-语义空间，从而在测试时**不做任何后处理就能直接预测文本标签**，在 7 个数据集上即便对手用了匈牙利匹配仍领先最多 5.4%。

@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Denoising Diffusion Models for Aligning Text-to-Image Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.04504](https://arxiv.org/abs/2510.04504)  
 **代码**: [https://github.com/hu-zijing/AsynDM](https://github.com/hu-zijing/AsynDM)  
 **领域**: 扩散模型 / 文图对齐  
-**关键词**: 异步去噪, 像素级时间步, 文图对齐, cross-attention mask, 即插即用
+**关键词**: 异步去噪, 像素级时间步, 文图对齐, cross-attention mask, 即插即用  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/](https://papernotes.org/ICLR2026/image_generation/asynchronous_denoising_diffusion_models_for_aligning_text-to-image_generation/)  
 
 ## 一句话总结
 AsynDM 通过为不同像素分配不同的时间步调度（prompt 相关区域去噪更慢），使其能利用更清晰的上下文参考，从而在不需要微调的情况下显著提升文图生成的语义对齐。

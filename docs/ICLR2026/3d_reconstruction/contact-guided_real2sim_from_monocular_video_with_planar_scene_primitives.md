@@ -14,6 +14,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact-guided Real2Sim from Monocular Video with Planar Scene Primitives
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [crisp-real2sim.github.io/CRISP-Real2Sim](https://crisp-real2sim.github.io/CRISP-Real2Sim)  
 **领域**: 重建与渲染  
 **关键词**: 单目视频, 平面基元, 人体动作重建, 接触建模, 物理仿真, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/](https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/)  
 
 ## 一句话总结
 CRISP 从单目视频中重建"可仿真"的人体动作与场景几何——核心是把点云聚类成约 50 个干净凸的平面基元、并用人-场景接触线索补全被遮挡的支撑面，再用 RL 驱动人形控制器验证物理合理性，把动作跟踪失败率从 55.2% 降到 6.9%（8 倍）。

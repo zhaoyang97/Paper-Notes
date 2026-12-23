@@ -13,13 +13,17 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenDance: Multimodal Controllable 3D Dance Generation with Large-scale Internet Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_OpenDance_Multimodal_Controllable_3D_Dance_Generation_with_Large-scale_Internet_Data_CVPR_2026_paper.html)  
 **代码**: https://open-dance.github.io （项目页）  
 **领域**: 人体理解 / 3D舞蹈生成  
-**关键词**: 3D舞蹈生成, 多模态可控, 掩码建模, 运动数据集, 物理合理性
+**关键词**: 3D舞蹈生成, 多模态可控, 掩码建模, 运动数据集, 物理合理性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/](https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/)  
 
 ## 一句话总结
 OpenDance 一边从网络视频造了个 100 小时、14 个舞种、带音乐/文本/2D关键点/轨迹多模态标注的大规模 3D 舞蹈数据集 OpenDanceSet，一边用"解耦分词 + 多模态掩码联合预测 + 推理期重掩码细化"的统一框架 OpenDanceNet，实现以"音乐 + 任意条件组合"驱动、高保真又可精细控制的 3D 舞蹈生成。

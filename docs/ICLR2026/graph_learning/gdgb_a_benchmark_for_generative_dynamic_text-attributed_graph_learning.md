@@ -13,6 +13,9 @@ tags:
   - "动态图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDGB: A Benchmark for Generative Dynamic Text-Attributed Graph Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Lucas-PJ/GDGB-ALGO](https://github.com/Lucas-PJ/GDGB-ALGO)  
 **领域**: 图学习 / 动态文本属性图 / 生成式 benchmark  
 **关键词**: Dynamic Text-Attributed Graph, 图生成, LLM 多智能体, Benchmark, 动态图  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/](https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/)  
 
 ## 一句话总结
 针对"动态文本属性图（DyTAG）生成"这一空白，作者构建了 8 个高质量文本数据集的 GDGB 基准，定义了 TDGG（直推式）和 IDGG（归纳式）两个新生成任务及多维评测协议，并提出 LLM 多智能体框架 GAG-General 作为可复现的统一基线。

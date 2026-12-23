@@ -13,13 +13,17 @@ tags:
   - "组合性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What's Not There: Negation Understanding Needs More Than Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dd86hsSam5](https://openreview.net/forum?id=Dd86hsSam5)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 否定理解, CLIP, 训练无关, 嵌入修正, 组合性
+**关键词**: 否定理解, CLIP, 训练无关, 嵌入修正, 组合性  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/)  
 
 ## 一句话总结
 针对 CLIP 类视觉语言模型读不懂"否定"的顽疾，本文提出一个完全免训练的零样本方法：用规则抽出句子里被否定的概念，再在文本嵌入空间里用投影减去这部分语义并补回一个 anchor 偏置，使得原始 CLIP 在 NegBench MCQ 上从 25.5% 直接拉到 67.0%，反超那些专门在否定数据集上微调过的模型。

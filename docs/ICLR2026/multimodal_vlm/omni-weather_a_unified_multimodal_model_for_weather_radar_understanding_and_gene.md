@@ -13,13 +13,17 @@ tags:
   - "SEVIR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Weather: A Unified Multimodal Model for Weather Radar Understanding and Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3WnXsp72v6](https://openreview.net/forum?id=3WnXsp72v6)  
 **代码**: https://github.com/Zhouzone/OmniWeather  
 **领域**: 多模态VLM  
-**关键词**: 气象大模型, 统一生成与理解, 雷达临近预报, 思维链推理, SEVIR
+**关键词**: 气象大模型, 统一生成与理解, 雷达临近预报, 思维链推理, SEVIR  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/](https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/)  
 
 ## 一句话总结
 Omni-Weather 是首个把"气象生成"（雷达临近预报、卫星反演雷达）和"气象理解"（雷达图像/序列的诊断报告）统一进同一个多模态 backbone 的基础模型，通过共享自注意力 + 模态特定编码器把多种任务表达成统一的序列到序列形式，并配套一套针对气象因果推理的思维链（CoT）数据集，让生成任务也能"边想边画"，在两类任务上都超过各自的专用 SOTA，并验证了生成与理解可以互相增益。

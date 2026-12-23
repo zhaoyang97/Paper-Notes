@@ -13,13 +13,17 @@ tags:
   - "工作记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select, Read, and Write: A Multi-Agent Framework of Full-Text-based Related Work Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19647](https://arxiv.org/abs/2505.19647)  
 **代码**: [https://github.com/1190200817/Full_Text_RWG](https://github.com/1190200817/Full_Text_RWG)  
 **领域**: LLM Agent / 学术写作  
-**关键词**: 相关工作生成, 多Agent框架, 全文阅读, 图感知选择, 工作记忆
+**关键词**: 相关工作生成, 多Agent框架, 全文阅读, 图感知选择, 工作记忆  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/](https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/)  
 
 ## 一句话总结
 提出 Select-Read-Write 三 Agent 协同框架，通过图感知的阅读顺序决策和共享工作记忆机制，实现基于论文全文（而非摘要）的 Related Work 自动生成，在 Llama3-8B / Claude-3-Haiku / GPT-4o 三个基座模型上均取得一致提升，Citation Graph 策略效果最优。

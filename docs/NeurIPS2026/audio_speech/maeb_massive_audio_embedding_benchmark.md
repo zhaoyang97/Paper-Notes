@@ -13,6 +13,9 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAEB: Massive Audio Embedding Benchmark
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=nm06bgkKGH](https://openreview.net/forum?id=nm06bgkKGH)  
 **代码**: [https://github.com/embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb)  
 **领域**: 音频/语音  
-**关键词**: 音频表征评测, 多任务基准, 跨模态检索, 聚类分析, 鲁棒性
+**关键词**: 音频表征评测, 多任务基准, 跨模态检索, 聚类分析, 鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/](https://papernotes.org/NeurIPS2026/audio_speech/maeb_massive_audio_embedding_benchmark/)  
 
 ## 一句话总结
 构建全面且高效的音频通用表征评测基准 MAEB（精简至 30 项核心任务，全集 MAEB+ 达 98 项），通过对 53 款主流音频编码器的跨任务、跨语种深入评测，揭示出声学与语言学表征的内在权衡及无监督语义聚类的普遍失效。

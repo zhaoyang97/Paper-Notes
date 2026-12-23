@@ -13,13 +13,17 @@ tags:
   - "decoding strategy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Twice Before You Answer: Memory-Space Visual Retracing for Hallucination Mitigation in Multimodal Large Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2410.03577](https://arxiv.org/abs/2410.03577)  
 **代码**: [GitHub](https://github.com/1zhou-Wang/MemVR)  
 **领域**: 幻觉检测  
-**关键词**: MLLM, hallucination, visual retracing, FFN key-value memory, decoding strategy
+**关键词**: MLLM, hallucination, visual retracing, FFN key-value memory, decoding strategy  
+**网页版**: [https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/](https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/)  
 
 ## 一句话总结
 提出 MemVR 解码范式，将视觉 token 作为补充证据通过 FFN 的 key-value memory 机制重新注入到中间触发层，以"再看一次"的方式缓解 MLLM 幻觉问题，不引入额外推理开销。

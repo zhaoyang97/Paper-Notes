@@ -13,13 +13,17 @@ tags:
   - "对比检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counter-GEO-Bench: Evaluating Defenses Against Information-Distorting Generative Engine Optimization
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1472/)  
 **代码**: [https://huggingface.co/datasets/counter-geo/counter-geo-bench](https://huggingface.co/datasets/counter-geo/counter-geo-bench)  
 **领域**: 大模型安全  
-**关键词**: 生成引擎优化, 检索增强生成, 事实操纵, 安全防护基准, 对比检测
+**关键词**: 生成引擎优化, 检索增强生成, 事实操纵, 安全防护基准, 对比检测  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/](https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/)  
 
 ## 一句话总结
 本文提出了首个针对信息扭曲生成引擎优化（GEO）攻击的安全防御基准 COUNTER-GEO-BENCH，设计了信息保留（IP）与信息扭曲（ID）成对控制实验，揭示了现存主流护栏对流畅事实操纵几乎完全失效乃至恶化生成的困境，并提出了轻量级对比检测基准 C-GEO Guard（ASR 相对下降 47.6%）。

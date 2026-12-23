@@ -13,13 +13,17 @@ tags:
   - "自编码器一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGI: Member vs Generated Inference
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23872](https://arxiv.org/abs/2606.23872)  
 **代码**: 无  
 **领域**: 扩散模型 / AI安全  
-**关键词**: 成员推理攻击, 生成内容归属, 隐私审计, 数据溯源, 自编码器一致性
+**关键词**: 成员推理攻击, 生成内容归属, 隐私审计, 数据溯源, 自编码器一致性  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/](https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/)  
 
 ## 一句话总结
 本文提出一个新任务 MGI（Member vs Generated Inference）：给定一个样本和一个生成模型，判断该样本是模型的训练成员还是模型自己生成的输出；并设计了三阶段级联方法 DCB，利用自编码器重建/量化误差过滤生成样本、再用潜空间生成器做成员推理、最后跨生成器比较条件概率做溯源，在 IAR 和扩散模型上均显著超越现有 MIA 和归属方法。

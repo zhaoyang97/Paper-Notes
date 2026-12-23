@@ -13,13 +13,17 @@ tags:
   - "Sim-to-Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DemoFunGrasp: Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_DemoFunGrasp_Universal_Dexterous_Functional_Grasping_via_Demonstration-Editing_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: 项目页见论文（CVF 版未给出 GitHub，⚠️ 以官方项目页为准）  
 **领域**: 机器人 / 具身智能（灵巧手功能性抓取）  
-**关键词**: 功能性抓取, 灵巧手, 强化学习, 示范编辑, Sim-to-Real
+**关键词**: 功能性抓取, 灵巧手, 强化学习, 示范编辑, Sim-to-Real  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/](https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/)  
 
 ## 一句话总结
 把"功能性抓取"拆成 affordance（抓哪里）+ grasping style（怎么抓）两个条件，再用"单步示范编辑 RL"——只采集一条示范、让策略对它输出残差修正——绕开高自由度灵巧手的多步多任务探索难题，在 3,200 个物体上训出一个通用功能抓取策略，并零样本迁移到真机（VLM 引导下真实成功率 64.4%）。

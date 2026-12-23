@@ -13,13 +13,17 @@ tags:
   - "混杂变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.21550](https://arxiv.org/abs/2602.21550)  
 **代码**: [https://github.com/yangzhao1230/Prism](https://github.com/yangzhao1230/Prism)  
 **领域**: 计算生物  
-**关键词**: 基因表达预测, 表观基因组信号, 因果推断, 后门调整, 混杂变量
+**关键词**: 基因表达预测, 表观基因组信号, 因果推断, 后门调整, 混杂变量  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/](https://papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/)  
 
 ## 一句话总结
 挑战基因表达预测中"越长越好"的长序列建模范式，发现当前 SSM 模型本质上只利用近端信息；进而识别出背景染色质信号（DNase-seq/Hi-C）作为混杂变量引入虚假关联，提出 Prism 框架通过后门调整去混杂，仅用 2k 短序列即超越 200k 长序列的 SOTA。

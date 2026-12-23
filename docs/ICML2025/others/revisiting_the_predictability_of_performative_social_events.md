@@ -12,13 +12,17 @@ tags:
   - "online learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Predictability of Performative, Social Events
 
 **会议**: ICML2025  
 **arXiv**: [2503.11713](https://arxiv.org/abs/2503.11713)  
 **代码**: 无（理论工作）  
 **领域**: 社会预测 / 性能预测 / 学习理论  
-**关键词**: performative prediction, multicalibration, outcome indistinguishability, 社会预测, online learning
+**关键词**: performative prediction, multicalibration, outcome indistinguishability, 社会预测, online learning  
+**网页版**: [https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/](https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/)  
 
 ## 一句话总结
 

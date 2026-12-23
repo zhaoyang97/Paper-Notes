@@ -13,13 +13,17 @@ tags:
   - "测试时扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-RM: Execution-Free Feedback for Software Engineering Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H9wMe1G76j](https://openreview.net/forum?id=H9wMe1G76j)  
 **代码**: 无  
 **领域**: 代码智能 / Agent / 奖励模型 / 强化学习  
-**关键词**: SWE Agent, 奖励模型, 免执行反馈, 校准, 测试时扩展
+**关键词**: SWE Agent, 奖励模型, 免执行反馈, 校准, 测试时扩展  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/](https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/)  
 
 ## 一句话总结
 本文指出"测试时扩展（TTS）表现好"并不能保证一个奖励模型在强化学习（RL）里也好用，提出用 **TTS + 判别力（AUC）+ 校准（ECE）** 三个维度共同衡量奖励模型，并据此训练出 30B-A3B 的免执行奖励模型 SWE-RM，在 SWE-Bench Verified 的 TTS 上把 Qwen3-Coder-Max 从 67.0% 提到 74.6%（开源 SOTA），用作 RL 奖励时比纯执行反馈再涨 3 个点。

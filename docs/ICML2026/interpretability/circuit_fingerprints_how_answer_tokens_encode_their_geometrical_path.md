@@ -13,13 +13,17 @@ tags:
   - "Shapley 分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Fingerprints: How Answer Tokens Encode Their Geometrical Path
 
 **会议**: ICML 2026  
 **arXiv**: [2602.09784](https://arxiv.org/abs/2602.09784)  
 **代码**: 论文未明确公开  
 **领域**: 可解释性 / 机制可解释性 / 激活引导  
-**关键词**: 电路发现、激活引导、几何对齐、答案 token 指纹、Shapley 分解
+**关键词**: 电路发现、激活引导、几何对齐、答案 token 指纹、Shapley 分解  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/](https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/)  
 
 ## 一句话总结
 本文提出 Circuit Fingerprint 假说——单独把答案 token 喂进 Transformer，它在隐空间留下的方向恰好就是产生该答案所要走的电路路径——并据此用纯几何对齐（无需梯度/干预）完成 circuit discovery，同时同一组方向反过来可以做 activation steering，证明"读"和"写"是同一个几何对象的两面。

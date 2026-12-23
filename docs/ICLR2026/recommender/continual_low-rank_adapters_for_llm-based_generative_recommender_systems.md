@@ -13,13 +13,17 @@ tags:
   - "稳定性-可塑性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Low-Rank Adapters for LLM-based Generative Recommender Systems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DBCNTM7mot](https://openreview.net/forum?id=DBCNTM7mot)  
 **代码**: https://github.com/hsyoo32/peso  
 **领域**: 推荐系统 / 持续学习 / LoRA / LLM 生成式推荐  
-**关键词**: 持续学习, LoRA, 近端正则, 生成式推荐, 稳定性-可塑性
+**关键词**: 持续学习, LoRA, 近端正则, 生成式推荐, 稳定性-可塑性  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/](https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/)  
 
 ## 一句话总结
 PESO 把基于 LLM 的生成式推荐的持续学习从"堆叠多个冻结适配器"改成"单个不断演化的 LoRA + 一个近端正则项"，让适配器每次更新都被轻轻锚向上一阶段的状态，从而在保留长期偏好与吸收新偏好之间自动找平衡，在三个真实数据集上稳定超过累积式 LoRA 和单纯演化的 LoRA。

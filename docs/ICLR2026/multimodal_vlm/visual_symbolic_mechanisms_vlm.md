@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Symbolic Mechanisms: Emergent Symbol Processing in Vision Language Models
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.15871](https://arxiv.org/abs/2506.15871)  
 **代码**: 有（将开源数据集、分析和干预代码）  
 **领域**: 多模态VLM / 可解释性  
-**关键词**: visual binding, position IDs, mechanistic interpretability, causal mediation, VLM
+**关键词**: visual binding, position IDs, mechanistic interpretability, causal mediation, VLM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/)  
 
 ## 一句话总结
 发现 VLM 内部涌现了一套三阶段符号处理机制（ID retrieval → ID selection → feature retrieval），利用内容无关的空间位置索引（position IDs）来解决视觉绑定问题，并证明绑定错误可直接追溯到这些机制的失败。

@@ -13,13 +13,17 @@ tags:
   - "时序分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.12371](https://arxiv.org/abs/2407.12371)  
 **代码**: [项目主页](https://lvxintao.github.io/himo)  
 **领域**: 图像生成  
-**关键词**: 人物-物体交互, 多物体, 动作生成, 扩散模型, 时序分割
+**关键词**: 人物-物体交互, 多物体, 动作生成, 扩散模型, 时序分割  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)  
 
 ## 一句话总结
 

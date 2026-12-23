@@ -13,12 +13,16 @@ tags:
   - "几何先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Signal Structure-Aware Gaussian Splatting for Large-Scale Scene Reconstruction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DavFcTeTbK](https://openreview.net/forum?id=DavFcTeTbK)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 大规模场景重建, 频率对齐, 自适应调度, 几何先验
+**关键词**: 3D高斯泼溅, 大规模场景重建, 频率对齐, 自适应调度, 几何先验  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/](https://papernotes.org/ICLR2026/3d_reconstruction/signal_structure-aware_gaussian_splatting_for_large-scale_scene_reconstruction/)  
 
 ## 一句话总结
 本文把大规模 3DGS 场景重建重新看作"信号结构恢复"问题，推导出 3D 高斯表示的平均采样频率与场景带宽，提出按场景频率收敛自适应切换图像分辨率与致密化时机的调度器 SIG，再配合球约束高斯抑制悬浮物，最终在多个大规模基准上取得 +0.9 dB PSNR 提升并把单块训练加速约 1.5×。

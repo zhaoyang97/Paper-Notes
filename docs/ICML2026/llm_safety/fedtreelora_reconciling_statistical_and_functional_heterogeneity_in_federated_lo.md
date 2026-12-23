@@ -13,6 +13,9 @@ tags:
   - "异质性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 联邦学习, LoRA, 个性化微调, 层级聚类, 异质性  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/](https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/)  
 
 ## 一句话总结
 针对联邦 LoRA 微调里"客户端数据异质"和"LLM 各层功能异质"两个维度被现有方法割裂处理的问题，FedTreeLoRA 用一棵全局层次聚类树 + 逐层自适应深度搜索，让浅层尽量共享、深层逐步分化，在 GLUE 和 FLAN 上以最小参数代价把平均指标分别从 91.19 / 61.77 提到 92.36 / 63.19。

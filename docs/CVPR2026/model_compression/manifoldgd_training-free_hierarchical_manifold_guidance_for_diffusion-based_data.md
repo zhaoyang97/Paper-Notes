@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/manifoldgd_training-free_hierarchical_manifold_guidance_for_diffusion-based_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/manifoldgd_training-free_hierarchical_manifold_guidance_for_diffusion-based_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManifoldGD: Training-Free Hierarchical Manifold Guidance for Diffusion-Based Dataset Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Roy_ManifoldGD_Training-Free_Hierarchical_Manifold_Guidance_for_Diffusion-Based_Dataset_Distillation_CVPR_2026_paper.html)  
 **代码**: https://github.com/AyushRoy2001/ManifoldGD  
 **领域**: 数据集蒸馏 / 模型压缩  
-**关键词**: 数据集蒸馏, 扩散模型, 流形引导, 切空间投影, 免训练
+**关键词**: 数据集蒸馏, 扩散模型, 流形引导, 切空间投影, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/manifoldgd_training-free_hierarchical_manifold_guidance_for_diffusion-based_data/](https://papernotes.org/CVPR2026/model_compression/manifoldgd_training-free_hierarchical_manifold_guidance_for_diffusion-based_data/)  
 
 ## 一句话总结
 ManifoldGD 是一个免训练的扩散式数据集蒸馏框架，它把"朝类别质心吸引"的模式引导向量投影到扩散流形的局部切空间上，剔除会把样本带离数据流形的法向分量，从而在不微调任何模型的前提下让合成数据同时保住语义一致性和几何保真度，FID、ℓ2/MMD 距离与下游分类精度都稳定优于已有的免训练乃至部分训练式蒸馏方法。

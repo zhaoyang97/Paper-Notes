@@ -13,13 +13,17 @@ tags:
   - "Monte Carlo EM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatially-Variant Degradation Model for Dataset-free Super-resolution
 
 **会议**: ECCV 2024  
 **arXiv**: 2407.08252 (https://arxiv.org/abs/2407.08252)  
 **代码**: [https://github.com/shaojieguoECNU/SVDSR](https://github.com/shaojieguoECNU/SVDSR)  
 **领域**: 图像恢复  
-**关键词**: 盲图像超分辨率, 空间变化退化, 无数据集, 模糊核估计, Monte Carlo EM
+**关键词**: 盲图像超分辨率, 空间变化退化, 无数据集, 模糊核估计, Monte Carlo EM  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/](https://papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)  
 
 ## 一句话总结
 

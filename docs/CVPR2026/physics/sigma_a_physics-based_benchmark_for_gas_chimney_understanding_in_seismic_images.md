@@ -13,13 +13,17 @@ tags:
   - "图像增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: A Physics-Based Benchmark for Gas Chimney Understanding in Seismic Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Truong_SIGMA_A_Physics-Based_Benchmark_for_Gas_Chimney_Understanding_in_Seismic_CVPR_2026_paper.html)  
 **代码**: https://airvlab.github.io/sigma  
 **领域**: 物理/科学计算  
-**关键词**: 地震图像理解, 气烟囱检测, 物理合成数据集, 逆时偏移, 图像增强
+**关键词**: 地震图像理解, 气烟囱检测, 物理合成数据集, 逆时偏移, 图像增强  
+**网页版**: [https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/](https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/)  
 
 ## 一句话总结
 本文提出首个带真值标注的物理合成地震图像数据集 SIGMA——用波动方程正演+逆时偏移把含气烟囱的速度模型转成地震图像，同时给出像素级气烟囱掩码（用于检测）和"退化—干净"配对图（用于增强），并在两类任务上 benchmark 多个基线，揭示现有方法在该数据上集体吃力。

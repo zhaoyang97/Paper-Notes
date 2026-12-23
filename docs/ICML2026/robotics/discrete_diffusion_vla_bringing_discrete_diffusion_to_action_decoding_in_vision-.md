@@ -13,13 +13,17 @@ tags:
   - "视觉语言保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies
 
 **会议**: ICML 2026  
 **arXiv**: [2508.20072](https://arxiv.org/abs/2508.20072)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: VLA, 离散扩散, 动作解码, 自回归替代, 视觉语言保留
+**关键词**: VLA, 离散扩散, 动作解码, 自回归替代, 视觉语言保留  
+**网页版**: [https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/](https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/)  
 
 ## 一句话总结
 本文把 VLA 的动作解码从自回归（AR）或外挂连续扩散头改成"在统一 Transformer 内部对离散动作 token 做掩码扩散"，配合按置信度自适应排序的并行解码和二次重掩码纠错，在 LIBERO 上达到 96.4% 平均成功率、SimplerEnv-Fractal 64.1% 总均分，且在 OOD 语言/视觉扰动下退化仅 0.8% / 20.4%，显著优于连续扩散和并行解码 baseline，同时保留了预训练 VLM 的多模态先验。

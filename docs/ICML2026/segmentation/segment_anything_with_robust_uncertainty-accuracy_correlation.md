@@ -13,13 +13,17 @@ tags:
   - "域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment Anything with Robust Uncertainty-Accuracy Correlation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10603](https://arxiv.org/abs/2605.10603)  
 **代码**: https://github.com/HongyouZhou/ruac.git  
 **领域**: 分割 / SAM / 不确定性估计 / 鲁棒训练  
-**关键词**: SAM2、Mask Confidence Confusion、Bayesian decoder、对抗校准、域泛化
+**关键词**: SAM2、Mask Confidence Confusion、Bayesian decoder、对抗校准、域泛化  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/](https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/)  
 
 ## 一句话总结
 针对 SAM 系列只输出 mask-level 单一置信度、在域漂移下出现"Mask-level Confidence Confusion"的问题，本文给 SAM2 接上 Weibull 双粒度贝叶斯 mask decoder 做像素级 epistemic 估计，并配以受人类视觉启发的 style + deformation 协同对抗扰动 + 校准损失，让 uncertainty 在 23 个 zero-shot 目标域始终与误差对齐，平均 J&F 达 79.87 同时不确定性图变得显著可信。

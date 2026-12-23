@@ -13,13 +13,17 @@ tags:
   - "联盟博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepoShapley: Shapley-Enhanced Context Filtering for Repository-Level Code Completion
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.03378](https://arxiv.org/abs/2601.03378)  
 **代码**: [github](https://github.com/yuhuo03/RepoShapley)  
 **领域**: 信息检索 / 代码补全  
-**关键词**: Shapley 值, 上下文过滤, 仓库级代码补全, 检索增强生成, 联盟博弈
+**关键词**: Shapley 值, 上下文过滤, 仓库级代码补全, 检索增强生成, 联盟博弈  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/](https://papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/)  
 
 ## 一句话总结
 

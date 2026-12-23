@@ -13,13 +13,17 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operationalizing Data Minimization for Privacy-Preserving LLM Prompting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rpcnvW33EG](https://openreview.net/forum?id=rpcnvW33EG)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 隐私保护  
-**关键词**: 数据最小化, 隐私保护, Prompt 脱敏, 树搜索, LLM-as-a-Judge
+**关键词**: 数据最小化, 隐私保护, Prompt 脱敏, 树搜索, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/](https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/)  
 
 ## 一句话总结
 本文把隐私领域的"数据最小化"原则形式化为一个最优化问题——在不损失任务效用的前提下找出对每个敏感片段"保留/抽象/删除"的最强脱敏方案，并用一个由隐私比较器引导的"先冻结再搜索"优先队列树搜索算法求出这个最优点（oracle），进而揭示：越强的前沿模型能容忍越激进的脱敏（GPT-5 可删 85.7%，Qwen2.5-0.5B 只能删 19.3%），但模型自己直接预测最小化方案时却普遍偏向"抽象"而过度泄露。

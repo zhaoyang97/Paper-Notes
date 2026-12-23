@@ -13,13 +13,17 @@ tags:
   - "跨模型精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMARTER: A Data-efficient Framework to Improve Toxicity Detection with Explanation via Self-augmenting Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2509.15174](https://arxiv.org/abs/2509.15174)  
 **代码**: https://github.com/hnghiem-nlp/hate_dpo_public  
 **领域**: 社会计算 / 内容审核 / 可解释 NLP  
-**关键词**: 毒性检测, 可解释分类, 自增强训练, DPO, 跨模型精炼
+**关键词**: 毒性检测, 可解释分类, 自增强训练, DPO, 跨模型精炼  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/](https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/)  
 
 ## 一句话总结
 SMARTER 用少量标注样本让 LLM 为正确和错误标签分别生成解释，再用偏好优化和跨模型训练提升可解释毒性检测，在 3 个数据集上以 6%-57% 的训练数据达到全量训练 86%-100% 的性能。

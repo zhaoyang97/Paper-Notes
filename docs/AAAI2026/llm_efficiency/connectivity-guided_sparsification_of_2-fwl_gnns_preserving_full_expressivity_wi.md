@@ -13,13 +13,17 @@ tags:
   - "表达力保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12838](https://arxiv.org/abs/2511.12838)  
 **代码**: [有](https://github.com/RongqinChen/HOGNN-Sparsify)  
 **领域**: LLM效率  
-**关键词**: 高阶GNN, 2-FWL, 图稀疏化, 双连通分量, 表达力保持
+**关键词**: 高阶GNN, 2-FWL, 图稀疏化, 双连通分量, 表达力保持  
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/](https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/)  
 
 ## 一句话总结
 

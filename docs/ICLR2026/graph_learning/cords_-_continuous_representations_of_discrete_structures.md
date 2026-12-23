@@ -13,13 +13,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORDS - Continuous Representations of Discrete Structures
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RObkOKADBU](https://openreview.net/forum?id=RObkOKADBU)  
 **代码**: 待确认  
 **领域**: 表示学习 / 生成模型 / 集合预测  
-**关键词**: 可变基数、连续场、可逆表示、核叠加、分子生成
+**关键词**: 可变基数、连续场、可逆表示、核叠加、分子生成  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/](https://papernotes.org/ICLR2026/graph_learning/cords_-_continuous_representations_of_discrete_structures/)  
 
 ## 一句话总结
 把"预测数量未知的一组对象"这件事统一改写成连续场上的推断：CORDS 用一个**可逆**映射把离散对象集编码成一个密度场（编码位置与个数）加一个特征场（携带属性），模型全程在场空间里学习，需要时再精确解码回离散集合，从而在分子生成、目标检测、仿真推断等任务里无需 padding、也无需专门的计数头就能处理可变基数。

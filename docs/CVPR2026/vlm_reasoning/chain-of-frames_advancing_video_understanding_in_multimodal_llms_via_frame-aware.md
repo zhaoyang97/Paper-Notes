@@ -13,6 +13,9 @@ tags:
   - "InternVL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Frames: Advancing Video Understanding in Multimodal LLMs via Frame-Aware Reasoning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（⚠️ 论文未给出仓库链接）  
 **领域**: 多模态VLM / 视频理解  
 **关键词**: Chain-of-Frames, 视频推理, 时序定位, 合成数据, InternVL  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/)  
 
 ## 一句话总结
 本文提出 Chain-of-Frames（CoF），让视频 LLM 在单阶段推理里直接用「Frame-k」这样的帧编号去引用关键帧、把时序定位写进 CoT 文本本身，再用一条低成本数据管线造出 16.4 万条带帧引用的训练样本微调 InternVL，在 5 个视频理解 benchmark 上平均涨 3.8%~5.1%，且发现纯合成数据就能带来显著提升。

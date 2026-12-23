@@ -13,6 +13,9 @@ tags:
   - "构象生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Your Structures: Generating Trajectories with Structure Pretraining for Molecular Dynamics
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ani11452/Align_Your_Structures  
 **领域**: 计算生物学 / 分子动力学  
 **关键词**: 分子动力学生成、结构预训练、等变扩散模型、时间插值器、构象生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/](https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/)  
 
 ## 一句话总结
 这篇论文提出 EGINTERPOLATOR：先在大规模静态分子构象数据上训练等变扩散结构模型，再用时间插值器在少量 MD 轨迹上学习帧间相关性，从而在小分子、药物分子、四肽和蛋白单体上生成更接近真实分子动力学的轨迹。

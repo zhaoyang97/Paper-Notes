@@ -13,6 +13,9 @@ tags:
   - "多跳推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Structural Inductive Bias Helps Transformers Reason Over Knowledge Graphs? A Study with Tabula RASA
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 图学习 / 知识图谱推理  
 **关键词**: 知识图谱问答, 图 Transformer, 稀疏注意力, 结构归纳偏置, 多跳推理  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/](https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/)  
 
 ## 一句话总结
 这篇论文用一个可拆卸的最小图 Transformer 变体 RASA 做控制实验，发现知识图谱多跳问答中最有用的结构归纳偏置主要是邻接 mask 带来的拓扑约束，而不是关系类型 bias、query scaling 或 value gating 这类可学习关系参数。

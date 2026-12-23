@@ -13,13 +13,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IA2: Alignment with ICL Activations improves Supervised Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r99m9ziONQ](https://openreview.net/forum?id=r99m9ziONQ)  
 **代码**: 有（论文附代码，含答案解析函数）  
 **领域**: LLM / NLP · 微调与适配  
-**关键词**: 监督微调, 上下文学习, 激活对齐, 自蒸馏, 校准
+**关键词**: 监督微调, 上下文学习, 激活对齐, 自蒸馏, 校准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/](https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/)  
 
 ## 一句话总结
 本文发现监督微调（SFT）和上下文学习（ICL）虽然输出相似，但内部激活完全不同；据此提出 IA2——一个在 SFT 之前先用 MSE 把模型激活拉向「ICL 在场」时激活的自蒸馏 priming 步骤，在 12 个基准上同时显著提升了少样本适配的准确率和校准度。

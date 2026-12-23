@@ -13,13 +13,17 @@ tags:
   - "多传感器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOMO: Mars Orbital Model — Foundation Model for Mars Orbital Applications
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02719](https://arxiv.org/abs/2604.02719)  
 **代码**: [https://github.com/kerner-lab/MOMO](https://github.com/kerner-lab/MOMO)  
 **领域**: 自监督  
-**关键词**: 火星遥感, 基础模型, 模型融合, 检查点选择策略, 多传感器
+**关键词**: 火星遥感, 基础模型, 模型融合, 检查点选择策略, 多传感器  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/](https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/)  
 
 ## 一句话总结
 

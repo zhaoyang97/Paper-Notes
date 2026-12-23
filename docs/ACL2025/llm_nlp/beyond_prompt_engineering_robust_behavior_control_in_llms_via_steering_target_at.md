@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompt Engineering: Robust Behavior Control in LLMs via Steering Target Atoms
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20322](https://arxiv.org/abs/2505.20322)  
 **代码**: [https://github.com/zjunlp/steer-target-atoms](https://github.com/zjunlp/steer-target-atoms)  
 **领域**: LLM / 可解释性 / AI安全  
-**关键词**: 行为控制, steering vector, SAE, 稀疏自编码器, 安全对齐
+**关键词**: 行为控制, steering vector, SAE, 稀疏自编码器, 安全对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/](https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/)  
 
 ## 一句话总结
 提出 STA（Steering Target Atoms），利用稀疏自编码器 (SAE) 将 LLM 的表示解耦为原子知识组件，通过激活幅度和频率筛选目标原子并操控，实现比提示工程更鲁棒、更精细的行为控制，在安全解毒和推理控制任务上效果优于现有 steering 方法。

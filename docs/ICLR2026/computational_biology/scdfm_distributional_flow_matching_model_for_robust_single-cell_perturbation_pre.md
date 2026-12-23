@@ -13,13 +13,17 @@ tags:
   - "基因共表达图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scDFM: Distributional Flow Matching for Robust Single-Cell Perturbation Prediction
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07103](https://arxiv.org/abs/2602.07103)  
 **代码**: [GitHub](https://github.com/AI4Science-WestlakeU/scDFM)  
 **领域**: 计算生物  
-**关键词**: 单细胞扰动预测, 条件流匹配, MMD正则化, 差分注意力, 基因共表达图
+**关键词**: 单细胞扰动预测, 条件流匹配, MMD正则化, 差分注意力, 基因共表达图  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/](https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/)  
 
 ## 一句话总结
 提出 scDFM，基于条件流匹配（CFM）的生成式框架，通过 MMD 正则化保证分布级保真度，并设计 PAD-Transformer 骨干处理噪声稀疏的单细胞数据，在组合扰动预测上比最强基线 CellFlow 的 MSE 降低 19.6%。

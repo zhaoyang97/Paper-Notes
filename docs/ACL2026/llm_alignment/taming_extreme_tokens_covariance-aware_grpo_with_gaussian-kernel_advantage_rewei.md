@@ -13,13 +13,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Extreme Tokens: Covariance-Aware GRPO with Gaussian-Kernel Advantage Reweighting
 
 **会议**: ACL2026  
 **arXiv**: [2605.11538](https://arxiv.org/abs/2605.11538)  
 **代码**: 未公开  
 **领域**: LLM对齐 / 强化学习后训练  
-**关键词**: GRPO, 协方差重加权, 熵稳定, 数学推理, RLVR
+**关键词**: GRPO, 协方差重加权, 熵稳定, 数学推理, RLVR  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/](https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/)  
 
 ## 一句话总结
 这篇论文把 GRPO 训练中的熵不稳定归因于少量极端 token 的“log 概率-优势”协方差贡献，并用无额外超参的高斯核对这些 token 的 advantage 做软抑制，从而在 1.5B 和 7B 数学推理模型上稳定提升性能。

@@ -13,6 +13,9 @@ tags:
   - "进度奖励建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think&Cite: Improving Attributed Text Generation with Self-Guided Tree Search and Progress Reward Modeling
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/nusnlp/Think-Cite](https://github.com/nusnlp/Think-Cite)  
 **领域**: LLM对齐  
 **关键词**: 归因文本生成, 蒙特卡洛树搜索, 自反思, 引用生成, 进度奖励建模  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/](https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/)  
 
 ## 一句话总结
 将归因文本生成（带引用的文本生成）建模为多步推理问题，提出自引导蒙特卡洛树搜索（SG-MCTS）结合进度奖励建模（PRM），通过多路径搜索+中间状态反思+生成/归因双维度进度奖励，在 ALCE 基准三个数据集上显著超越所有基线。

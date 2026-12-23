@@ -13,13 +13,17 @@ tags:
   - "图文检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLAIR: VLM with Fine-grained Language-informed Image Representations
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.03561](https://arxiv.org/abs/2412.03561)  
 **代码**: [https://github.com/ExplainableML/flair](https://github.com/ExplainableML/flair)  
 **领域**: 多模态VLM  
-**关键词**: 细粒度对齐、文本条件注意力池化、CLIP改进、语义分割、图文检索
+**关键词**: 细粒度对齐、文本条件注意力池化、CLIP改进、语义分割、图文检索  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/](https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/)  
 
 ## 一句话总结
 提出文本条件注意力池化（text-conditioned attention pooling），用文本 embedding 作为 query 从局部图像 token 中自适应聚合相关视觉信息，仅用 30M 合成描述数据训练就在细粒度检索和零样本分割上大幅超越用数十亿数据训练的 SigLIP/OpenCLIP。

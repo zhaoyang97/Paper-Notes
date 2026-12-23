@@ -13,6 +13,9 @@ tags:
   - "次高价逆向拍卖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Compute Games
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=bS1tznbzuA](https://openreview.net/forum?id=bS1tznbzuA)  
 **代码**: [https://github.com/Human-Centric-Machine-Learning/strategic-ttc](https://github.com/Human-Centric-Machine-Learning/strategic-ttc)  
 **领域**: LLM 推理  
-**关键词**: 测试时计算, 大模型服务市场, 博弈论, 纳什均衡, 次高价逆向拍卖
+**关键词**: 测试时计算, 大模型服务市场, 博弈论, 纳什均衡, 次高价逆向拍卖  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/](https://papernotes.org/NeurIPS2026/llm_reasoning/test_time_compute_games/)  
 
 ## 一句话总结
 本文将大模型即服务（LLM-as-a-service）市场中服务商对测试时计算（TTC）的策略性配置形式化为正规型博弈，证明了基于 token 计费的现有市场必定收敛到牺牲社会福利的纯策略纳什均衡（无序代价 PoA 高达 1.19），并设计了一种基于质量与报价的多属性次高价逆向拍卖机制，从理论与经验上严格恢复社会福利最优。

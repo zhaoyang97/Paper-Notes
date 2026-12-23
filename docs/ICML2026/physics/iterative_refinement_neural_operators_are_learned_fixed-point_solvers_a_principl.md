@@ -13,13 +13,17 @@ tags:
   - "FNO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Refinement Neural Operators are Learned Fixed-Point Solvers: A Principled Approach to Spectral Bias Mitigation
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.24041](https://arxiv.org/abs/2605.24041)  
 **代码**: https://github.com/xiaotianliu-dartmouth/Iterative_Refinement_Neural_Operator (有)  
 **领域**: 科学计算 / 神经算子 / PDE 替代模型  
-**关键词**: 神经算子, 不动点迭代, 谱偏差, 推理时迭代, FNO
+**关键词**: 神经算子, 不动点迭代, 谱偏差, 推理时迭代, FNO  
+**网页版**: [https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/](https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/)  
 
 ## 一句话总结
 论文给已训练好的神经算子（FNO/TFNO/WDSR 等）外挂一个共享权重的 U-Net 修正模块 $\Phi_\theta$，在推理时按 $h_{k+1}=h_k+\alpha\Phi_\theta(x,h_k)$ 反复迭代，把单次前向的预测变成一个收敛到唯一不动点的"学习版残差求解器"，在湍流、活性物质、ERA5 超分等任务上把误差降低 34%–80%，并能稳定外推到训练步数的 2 倍。

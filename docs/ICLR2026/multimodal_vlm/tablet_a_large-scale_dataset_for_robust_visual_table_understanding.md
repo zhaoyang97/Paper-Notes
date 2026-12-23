@@ -13,6 +13,9 @@ tags:
   - "多模态训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TABLET: A Large-Scale Dataset for Robust Visual Table Understanding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/alonsoapp/TABLET  
 **领域**: 多模态VLM / 文档智能 / 视觉表格理解  
 **关键词**: 视觉表格理解、表格数据集、文档智能、视觉问答、多模态训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/)  
 
 ## 一句话总结
 TABLET 将 14 个表格理解种子数据集重新组织成 400 万条视觉表格指令样本，并尽量找回真实网页或文档中的原始表格截图，使 VLM 在合成渲染表格之外也能学习真实表格的版式、颜色、合并单元格和图像线索。

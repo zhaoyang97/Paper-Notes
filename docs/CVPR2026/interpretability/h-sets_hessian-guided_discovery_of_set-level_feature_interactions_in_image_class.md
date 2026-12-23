@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-Sets: Hessian-Guided Discovery of Set-Level Feature Interactions in Image Classifiers
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.22045](https://arxiv.org/abs/2604.22045)  
 **代码**: https://github.com/ayushimehrotra/H-Sets (有)  
 **领域**: 可解释性 / 特征归因 / Segmentation 先验  
-**关键词**: 特征交互, Hessian, 显著图, Harsanyi 红利, SAM
+**关键词**: 特征交互, Hessian, 显著图, Harsanyi 红利, SAM  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/](https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/)  
 
 ## 一句话总结
 H-Sets 用输入 Hessian 检测像素间的二阶（非可加）交互、递归合并成语义连贯的特征集合，再用集合级的 IDG-Vis（方向梯度积分 + Harsanyi 红利）给每个集合打分，最终产出比现有方法更稀疏、更忠实的显著图。

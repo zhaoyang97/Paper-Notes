@@ -13,13 +13,17 @@ tags:
   - "视觉-语言预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring CLIP's Dense Knowledge for Weakly Supervised Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20826](https://arxiv.org/abs/2503.20826)  
 **代码**: [https://github.com/zwyang6/ExCEL](https://github.com/zwyang6/ExCEL)  
 **领域**: 语义分割  
-**关键词**: 弱监督语义分割, CLIP, patch-text对齐, 类激活图, 视觉-语言预训练
+**关键词**: 弱监督语义分割, CLIP, patch-text对齐, 类激活图, 视觉-语言预训练  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/exploring_clips_dense_knowledge_for_weakly_supervised_semantic_segmentation/)  
 
 ## 一句话总结
 

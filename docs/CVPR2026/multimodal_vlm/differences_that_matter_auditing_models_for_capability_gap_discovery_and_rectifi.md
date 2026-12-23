@@ -13,6 +13,9 @@ tags:
   - "无标注数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://auditdm.github.io/ （未见开源代码）  
 **领域**: 模型审计 / 多模态VLM评测  
 **关键词**: 模型审计, 能力差距发现, 跨模型分歧, GRPO, 无标注数据生成  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/](https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/)  
 
 ## 一句话总结
 AuditDM 把一个 MLLM 微调成"审计员"，让它主动生成"能让目标模型答错、但参考模型集合却一致答对"的图文对，从而系统性挖出目标模型的能力盲点，再把这些盲点变成无标注训练数据回灌——结果让 PaliGemma2-3B 在多个 benchmark 上反超官方 28B 版本。

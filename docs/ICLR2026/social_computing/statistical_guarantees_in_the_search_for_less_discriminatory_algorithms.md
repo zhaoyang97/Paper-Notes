@@ -13,13 +13,17 @@ tags:
   - "差别影响"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Guarantees in the Search for Less Discriminatory Algorithms
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n8FKO0DIl8](https://openreview.net/forum?id=n8FKO0DIl8)  
 **代码**: https://github.com/johnchrishays/lda  
 **领域**: 算法公平 / 学习理论  
-**关键词**: 公平性, 歧视性更小的算法, 最优停止, anytime-valid 推断, 差别影响
+**关键词**: 公平性, 歧视性更小的算法, 最优停止, anytime-valid 推断, 差别影响  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/](https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/)  
 
 ## 一句话总结
 本文把"企业为满足反歧视法、寻找差别影响更小的替代模型（LDA）"这件事形式化成一个**最优停止问题**，并给出一套自适应停止算法：在不知道模型性能分布、只能用有限数据评估的现实条件下，对"继续重训能再降多少差别影响"给出一个高置信度上界，使企业可以在收益不再值得成本时停手，并向法院/合规团队**出具"搜索已充分"的统计证书**。

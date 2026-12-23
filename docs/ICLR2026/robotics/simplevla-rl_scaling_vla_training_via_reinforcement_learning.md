@@ -13,6 +13,9 @@ tags:
   - "稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/PRIME-RL/SimpleVLA-RL](https://github.com/PRIME-RL/SimpleVLA-RL)  
 **领域**: 机器人 / VLA 强化学习  
 **关键词**: VLA、机器人操作、在线强化学习、GRPO、稀疏奖励  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/)  
 
 ## 一句话总结
 SimpleVLA-RL 把 LLM 领域的 outcome-driven online RL 改造成适合 Vision-Language-Action 模型的闭环机器人训练框架，用交互式轨迹采样、二值成功奖励和探索增强的 GRPO，在 LIBERO、RoboTwin 与真实机器人任务上显著提升数据效率、泛化和长程操作成功率。

@@ -13,6 +13,9 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian-Mixture Latent Flow for Stochastic 3D Human Motion Prediction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 人体理解 / 随机人体运动预测  
 **关键词**: 随机运动预测, 标准化流, Flow Matching, 高斯混合先验, 不确定性量化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/](https://papernotes.org/CVPR2026/human_understanding/gaussian-mixture_latent_flow_for_stochastic_3d_human_motion_prediction/)  
 
 ## 一句话总结
 针对随机人体运动预测里"为了准确度和多样性牺牲合理性、且无法可靠量化不确定性"两个老问题，本文在隐空间里用 EM 学一个数据驱动的高斯混合先验把不同运动模式拆开，再用一个全可逆的隐空间 Flow Matching（配骨架感知 Transformer）做预测，从而既能拿到精确的对数似然作为不确定性度量，又在 Human3.6M / AMASS 上同时刷到 SOTA 的准确度与合理性。

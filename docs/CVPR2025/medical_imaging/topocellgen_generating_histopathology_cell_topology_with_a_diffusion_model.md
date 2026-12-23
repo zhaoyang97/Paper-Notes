@@ -13,13 +13,17 @@ tags:
   - "持久同调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06011](https://arxiv.org/abs/2412.06011)  
 **代码**: [GitHub](https://github.com/Melon-Xu/TopoCellGen)  
 **领域**: 医学影像  
-**关键词**: 数字病理学, 拓扑约束, 扩散模型, 细胞布局生成, 持久同调
+**关键词**: 数字病理学, 拓扑约束, 扩散模型, 细胞布局生成, 持久同调  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/](https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "布局引导生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Numbers Speak: Aligning Textual Numerals and Visual Instances in Text-to-Video Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.08546](https://arxiv.org/abs/2604.08546)  
 **代码**: [https://github.com/H-EmbodVis/NUMINA](https://github.com/H-EmbodVis/NUMINA)  
 **领域**: 视频生成  
-**关键词**: 数量对齐、文本到视频、训练免费、注意力头选择、布局引导生成
+**关键词**: 数量对齐、文本到视频、训练免费、注意力头选择、布局引导生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/](https://papernotes.org/CVPR2026/video_generation/when_numbers_speak_aligning_textual_numerals_and_visual_instances_in_text-to-vid/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "排行榜多重比较"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolution Diagnostics for Paired LLM Evaluation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30315](https://arxiv.org/abs/2605.30315)  
 **代码**: https://github.com/akotawala10/llm-power  
 **领域**: LLM 评测 / 假设检验 / 排行榜统计  
-**关键词**: 配对检验、McNemar、分辨率比、最小可检测效应、排行榜多重比较
+**关键词**: 配对检验、McNemar、分辨率比、最小可检测效应、排行榜多重比较  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/](https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/)  
 
 ## 一句话总结
 本文把 LLM 排行榜上"A 比 B 高 0.X pp"的排名当作配对假设检验问题,通过反演 level-α / power-(1-β) 检验定义"分辨率比" $q=N/N^\star$,并证明常用计算器把单臂 Cohen-$h$ 公式乘 $(1-\rho)$ 这种捷径在小效应下会系统性低估所需样本量一倍,实测发现 Open LLM Leaderboard v1 有 11/40 对、MMLU-Pro top-10 相邻对有 4/9 在 $(\alpha,1-\beta)=(0.05,0.8)$ 下根本"分辨不出来",再叠加多重比较、真实学科聚类、anytime-valid 后这个数还会涨到 6/9。

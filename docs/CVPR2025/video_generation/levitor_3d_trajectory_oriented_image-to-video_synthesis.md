@@ -13,13 +13,17 @@ tags:
   - "深度信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeviTor: 3D Trajectory Oriented Image-to-Video Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.15214](https://arxiv.org/abs/2412.15214)  
 **代码**: [https://github.com/ant-research/LeviTor](https://github.com/ant-research/LeviTor)  
 **领域**: 扩散模型/视频生成  
-**关键词**: 3D轨迹控制, 图像到视频, 视频扩散模型, K-means聚类点, 深度信息
+**关键词**: 3D轨迹控制, 图像到视频, 视频扩散模型, K-means聚类点, 深度信息  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/](https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/)  
 
 ## 一句话总结
 

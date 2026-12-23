@@ -13,13 +13,17 @@ tags:
   - "LLM内部表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2409.14507](https://arxiv.org/abs/2409.14507)  
 **代码**: [https://github.com/lasr-spelling/sae-spelling](https://github.com/lasr-spelling/sae-spelling)  
 **领域**: AI Safety / 可解释性 / 机械可解释性  
-**关键词**: Sparse Autoencoder, Feature Absorption, Feature Splitting, 机械可解释性, LLM内部表征
+**关键词**: Sparse Autoencoder, Feature Absorption, Feature Splitting, 机械可解释性, LLM内部表征  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/](https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/)  
 
 ## 一句话总结
 发现并系统研究了 SAE 中的"特征吸收"现象：看似单义的 SAE latent 会在特定 token 上不激活，其特征方向被更具体的子 latent "吸收"，这是层级特征+稀疏性损失的必然结果，对 SAE 用于可靠解释 LLM 构成根本挑战。

@@ -13,6 +13,9 @@ tags:
   - "服装数字化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GarmentGPT: Compositional Garment Pattern Generation via Discrete Latent Tokenization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ChimerAI-MMLab/Garment-GPT](https://github.com/ChimerAI-MMLab/Garment-GPT)  
 **领域**: 服装数字化 / 结构化生成 / 多模态生成  
 **关键词**: 缝纫纸样生成, RVQ-VAE, 离散 token 化, Vision-Language Model, 服装数字化  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/](https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/)  
 
 ## 一句话总结
 GarmentGPT 把缝纫纸样（sewing pattern）的连续边界曲线用 RVQ-VAE 量化成离散 codebook token，再让微调后的 VLM 自回归地"选词"生成这些 token，从而把纸样生成从低层坐标回归变成高层符号化的组合推理任务，并配套造出百万级真实人像-纸样数据集。

@@ -13,13 +13,17 @@ tags:
   - "表征崩塌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14026](https://arxiv.org/abs/2605.14026)  
 **代码**: 有（github.com/songsang7/R2R2）  
 **领域**: 强化学习 / 自预测表示学习 / 高 UTD 训练  
-**关键词**: Self-Predictive Learning, Redundancy Reduction, VICReg, 高 UTD, 表征崩塌
+**关键词**: Self-Predictive Learning, Redundancy Reduction, VICReg, 高 UTD, 表征崩塌  
+**网页版**: [https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/](https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/)  
 
 ## 一句话总结
 R2R2 把 VICReg 风格的冗余去除约束加进自预测学习（SPL）以稳定高 UTD 训练，但**关键改动是不做零中心化**——理论上证明 zero-centering 会消除 SPL 谱分解中的常数本征模（即全局动力学信息），实验在 TD7 上 UTD=20 时把分数从 1.02 提到 1.24（+22%），并以新提出的 SimbaV2-SPL 架构刷新连续控制 SOTA。

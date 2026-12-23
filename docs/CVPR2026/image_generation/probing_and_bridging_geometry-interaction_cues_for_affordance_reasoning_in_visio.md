@@ -13,13 +13,17 @@ tags:
   - "零样本融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing and Bridging Geometry–Interaction Cues for Affordance Reasoning in Vision Foundation Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20501](https://arxiv.org/abs/2602.20501)  
 **代码**: [https://github.com/Probing-and-Bridging-Affordance](https://github.com/Probing-and-Bridging-Affordance) （待公开）  
 **领域**: 图像生成  
-**关键词**: 可供性推理, 视觉基础模型, 几何感知, 交互先验, 零样本融合
+**关键词**: 可供性推理, 视觉基础模型, 几何感知, 交互先验, 零样本融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/](https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/)  
 
 ## 一句话总结
 系统性地探测视觉基础模型（VFM）中的可供性（affordance）能力，发现 DINO 编码了部件级几何结构、Flux 编码了动词条件化的交互先验，并通过 training-free 融合两者实现了可与弱监督方法竞争的零样本可供性估计。

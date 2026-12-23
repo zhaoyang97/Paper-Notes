@@ -13,13 +13,17 @@ tags:
   - "动态RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval Heads are Dynamic
 
 **会议**: ACL2026  
 **arXiv**: [2602.11162](https://arxiv.org/abs/2602.11162)  
 **代码**: 无公开代码  
 **领域**: 信息检索 / 机制可解释性 / Dynamic RAG  
-**关键词**: retrieval heads、动态注意力头、长上下文、HotpotQA、动态RAG
+**关键词**: retrieval heads、动态注意力头、长上下文、HotpotQA、动态RAG  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/](https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/)  
 
 ## 一句话总结
 本文证明 LLM 中负责从上下文取信息的 retrieval heads 并不是固定集合，而会随生成步动态变化、不可被静态 heads 替代，并可由 hidden states 预测，从而能提升动态 RAG 的检索效果。

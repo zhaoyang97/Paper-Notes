@@ -13,13 +13,17 @@ tags:
   - "Token合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11039](https://arxiv.org/abs/2511.11039)  
 **代码**: [github](https://github.com/lysanderism/TimeAudio)  
 **领域**: 视频理解 / 音频理解  
-**关键词**: 音频语言模型, 时间定位, 细粒度音频理解, 长音频, Token合并
+**关键词**: 音频语言模型, 时间定位, 细粒度音频理解, 长音频, Token合并  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/](https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/)  
 
 ## 一句话总结
 

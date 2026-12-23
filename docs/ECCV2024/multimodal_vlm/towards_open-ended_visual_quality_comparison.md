@@ -13,13 +13,17 @@ tags:
   - "视觉质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Open-ended Visual Quality Comparison
 
 **会议**: ECCV 2024  
 **arXiv**: [2402.16641](https://arxiv.org/abs/2402.16641)  
 **代码**: [https://huggingface.co/q-future/co-instruct](https://huggingface.co/q-future/co-instruct)  
 **领域**: 多模态VLM  
-**关键词**: 图像质量评估, 多图比较, 大型多模态模型, 指令微调, 视觉质量
+**关键词**: 图像质量评估, 多图比较, 大型多模态模型, 指令微调, 视觉质量  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)  
 
 ## 一句话总结
 

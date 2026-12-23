@@ -13,13 +13,17 @@ tags:
   - "持续预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Training Re-evaluation Curves Enables Effective Data Curriculums
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.25380](https://arxiv.org/abs/2509.25380)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 训练再评估曲线, 数据课程学习, AdamW时间尺度, 高质量数据放置, 持续预训练
+**关键词**: 训练再评估曲线, 数据课程学习, AdamW时间尺度, 高质量数据放置, 持续预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/](https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "虚拟视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Geometry-Appearance Consistency Optimization for Sparse-View Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Intrinsic_Geometry-Appearance_Consistency_Optimization_for_Sparse-View_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: [项目页 ICO-GS](https://KaiqiangXiong.github.io/ICO-GS/)  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视图, 3D高斯泼溅, 几何-外观一致性, 多视图光度一致性, 虚拟视图
+**关键词**: 稀疏视图, 3D高斯泼溅, 几何-外观一致性, 多视图光度一致性, 虚拟视图  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/)  
 
 ## 一句话总结
 ICO-GS 把稀疏视图 3DGS 的退化归因为"几何与外观失去内在一致性"，先用特征域多视图光度一致性（配逐像素 top-k 选择和边缘感知平滑）约束几何，再用循环一致性过滤出可靠深度去合成虚拟视图、反过来监督外观，在 LLFF/DTU/Blender 上稳定超过现有稀疏视图基线，尤其在弱纹理区域。

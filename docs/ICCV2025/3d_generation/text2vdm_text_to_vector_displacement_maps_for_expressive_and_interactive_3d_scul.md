@@ -13,13 +13,17 @@ tags:
   - "3D建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2VDM: Text to Vector Displacement Maps for Expressive and Interactive 3D Sculpting
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.20045](https://arxiv.org/abs/2502.20045)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: VDM笔刷生成, Score Distillation, 语义增强, 网格变形, 3D建模
+**关键词**: VDM笔刷生成, Score Distillation, 语义增强, 网格变形, 3D建模  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/](https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/)  
 
 ## 一句话总结
 

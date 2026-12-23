@@ -13,13 +13,17 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-GPT: Aligning Effective Tokens with Video Anomaly in Large Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.06350](https://arxiv.org/abs/2508.06350)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 视频异常检测, 多模态大模型, 空间有效token, 时间有效token, 跨域泛化
+**关键词**: 视频异常检测, 多模态大模型, 空间有效token, 时间有效token, 跨域泛化  
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/](https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/)  
 
 ## 一句话总结
 提出 VA-GPT，一个面向视频异常事件理解的多模态大模型，通过空间有效token选择(SETS)和时间有效token生成(TETG)两个模块，让MLLM在空间和时间维度上精准对齐异常相关信息，在域内和跨域异常检测基准上均达到SOTA。

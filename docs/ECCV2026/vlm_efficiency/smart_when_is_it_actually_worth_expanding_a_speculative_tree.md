@@ -13,13 +13,17 @@ tags:
   - "端到端加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMART: When is it Actually Worth Expanding a Speculative Tree?
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.09731](https://arxiv.org/abs/2604.09731)  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: 推测解码, 推测树, 硬件感知, 边际分析, 端到端加速
+**关键词**: 推测解码, 推测树, 硬件感知, 边际分析, 端到端加速  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/](https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/)  
 
 ## 一句话总结
 SMART 提出了一套硬件感知的边际分析框架，将推测解码中的推測树构建重写为最大化端到端加速比的序列决策问题——只有在节点的边际收益-成本比超过当前树的整体加速比时才扩展该节点，从而避免了大批量下验证开销超线性增长导致的"负加速"悖论，平均额外带来 20.0%（MLLM）和 15.4%（LLM）的加速提升且无需重新训练。

@@ -13,13 +13,17 @@ tags:
   - "低比特量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training Quantization for Video Matting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XAXT7A8EWh](https://openreview.net/forum?id=XAXT7A8EWh)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 视频抠图, 光流先验, BN统计校正, 低比特量化
+**关键词**: 后训练量化, 视频抠图, 光流先验, BN统计校正, 低比特量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/](https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/)  
 
 ## 一句话总结
 本文提出 PTQ4VM——首个专为视频抠图模型设计的后训练量化框架，用「分块初始量化 + 全局仿射校正 + 光流辅助」三件套，在 4-bit 下把误差比现有 PTQ 方法再降 10%–20%、逼近全精度，同时省下 8× 的计算量。

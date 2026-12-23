@@ -13,6 +13,9 @@ tags:
   - "中间变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicPro: Improving Complex Logical Reasoning via Program-Guided Learning
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jiangjin1999/LogicPro](https://github.com/jiangjin1999/LogicPro)  
 **领域**: LLM推理  
 **关键词**: 数据合成, 逻辑推理, 程序引导, LeetCode, 中间变量  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/)  
 
 ## 一句话总结
 提出 LogicPro 数据合成方法，利用 LeetCode 算法题和 Python 代码解作为逻辑源，通过"问题生成→代码中间变量提取→程序引导推理生成"三步流水线，从 2360 道算法题合成 540K 高质量文本推理数据，在 BBH27、LogicBench、DROP 等多个 OOD 基准上显著超越现有推理数据集。

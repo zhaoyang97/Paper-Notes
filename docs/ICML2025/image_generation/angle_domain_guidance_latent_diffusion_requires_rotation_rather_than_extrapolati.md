@@ -13,13 +13,17 @@ tags:
   - "潜空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angle Domain Guidance: Latent Diffusion Requires Rotation Rather Than Extrapolation
 
 **会议**: ICML 2025  
 **arXiv**: [2506.11039](https://arxiv.org/abs/2506.11039)  
 **代码**: [https://github.com/jinc7461/ADG](https://github.com/jinc7461/ADG)  
 **领域**: 图像生成  
-**关键词**: 分类器自由引导, 扩散模型, 颜色失真, 角度域, 潜空间
+**关键词**: 分类器自由引导, 扩散模型, 颜色失真, 角度域, 潜空间  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/](https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/)  
 
 ## 一句话总结
 发现 Classifier-Free Guidance (CFG) 导致颜色失真的根本原因是潜空间样本范数被放大，提出 Angle Domain Guidance (ADG) 算法——在角度域而非幅度域增强引导，约束范数变化的同时优化角度对齐，在高引导权重下消除颜色饱和度异常并保持甚至改善文本-图像对齐。

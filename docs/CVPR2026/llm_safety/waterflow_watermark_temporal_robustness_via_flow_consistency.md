@@ -13,13 +13,17 @@ tags:
   - "时序鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaTeRFlow: Watermark Temporal Robustness via Flow Consistency
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_WaTeRFlow_Watermark_Temporal_Robustness_via_Flow_Consistency_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 图像水印, 图像生成视频, 光流一致性, 溯源验证, 时序鲁棒性
+**关键词**: 图像水印, 图像生成视频, 光流一致性, 溯源验证, 时序鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/](https://papernotes.org/CVPR2026/llm_safety/waterflow_watermark_temporal_robustness_via_flow_consistency/)  
 
 ## 一句话总结
 WaTeRFlow 让图像水印在被「图生视频（I2V）」转写后仍能从生成的视频帧里高准确率地解码出来——靠一个把图像编辑代理 + 快速视频扩散代理 + 光流对齐塞进编解码训练回路的 FUSE 模块，配上时序一致性损失和语义保持损失，把 SVD-XT 上的平均比特准确率从 VINE 的 73.92% 抬到 84.96%、首帧达到 96.93%。

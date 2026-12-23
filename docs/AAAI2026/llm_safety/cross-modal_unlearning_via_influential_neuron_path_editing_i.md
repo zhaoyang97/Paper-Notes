@@ -13,6 +13,9 @@ tags:
   - "跨模态一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/PreckLi/MIP-Editor](https://github.com/PreckLi/MIP-Editor)  
 **领域**: AI安全 / 多模态VLM  
 **关键词**: 机器遗忘, 多模态大语言模型, 神经元路径编辑, 表示误导, 跨模态一致性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/](https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/)  
 
 ## 一句话总结
 提出 MIP-Editor，通过跨层梯度积分（文本）和 Fisher 积分（视觉）定位多模态大语言模型中编码待遗忘知识的**影响力神经元路径**，再用基于路径的表示误导（RMisU）编辑这些神经元，在 MLLMU-Bench 上实现最高 87.75% 的遗忘率和 54.26% 的通用知识保留提升。

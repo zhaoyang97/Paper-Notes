@@ -13,13 +13,17 @@ tags:
   - "safety-utility tradeoff"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-level Data Selection for Safe LLM Fine-tuning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01185](https://arxiv.org/abs/2603.01185)  
 **代码**: [github.com/Polly-LYP/TOSS](https://github.com/Polly-LYP/TOSS)  
 **领域**: LLM预训练  
-**关键词**: LLM safety, fine-tuning safety, token-level selection, data curation, safety-utility tradeoff
+**关键词**: LLM safety, fine-tuning safety, token-level selection, data curation, safety-utility tradeoff  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/token-level_data_selection_for_safe_llm_fine-tuning/)  
 
 ## 一句话总结
 

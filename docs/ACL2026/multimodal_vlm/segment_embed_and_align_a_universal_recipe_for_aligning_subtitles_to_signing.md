@@ -13,13 +13,17 @@ tags:
   - "subtitle alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing
 
 **会议**: ACL2026  
 **arXiv**: [2512.08094](https://arxiv.org/abs/2512.08094)  
 **代码**: https://github.com/J22Melody/SEA  
 **领域**: 人体理解 / 手语处理 / 视频文本对齐  
-**关键词**: 手语字幕对齐, SignCLIP, 动态规划, 跨语言迁移, subtitle alignment
+**关键词**: 手语字幕对齐, SignCLIP, 动态规划, 跨语言迁移, subtitle alignment  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/](https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/)  
 
 ## 一句话总结
 SEA 将连续手语视频的字幕对齐拆成 sign segmentation、text-sign embedding 和 episode-level dynamic programming 三步，在 BOBSL、How2Sign、WMT-SLT SRF、SwissSLi 四个数据集上取得 SOTA F1@0.50，并能在 CPU 上高效处理长视频。

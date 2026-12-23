@@ -13,13 +13,17 @@ tags:
   - "Qwen3-32B"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mdok-style at SemEval-2026 Task 10: Finetuning LLMs for Conspiracy Detection
 
 **会议**: ACL 2026 (SemEval-2026 Task 10)  
 **arXiv**: [2605.02712](https://arxiv.org/abs/2605.02712)  
 **代码**: https://github.com/kinit-sk/mdok-style-psycomark2026 (有)  
 **领域**: 阴谋论检测 / SemEval / LLM 微调  
-**关键词**: PsyCoMark、QLoRA、自训练、数据增强、Qwen3-32B
+**关键词**: PsyCoMark、QLoRA、自训练、数据增强、Qwen3-32B  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/](https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/)  
 
 ## 一句话总结
 作者把自己在 PAN@CLEF2025 拿冠军的 mdok（机器生成文本检测器）的 finetuning 范式平移到阴谋论检测：用四种数据增强（匿名化 / 大小写 / 同形字 / 去重）扩训练集，再做一轮自训练（只保留 ≥0.99 或 ≤0.01 的高置信伪标签），用 QLoRA 4-bit PEFT 微调 Qwen3-32B，最终在 SemEval-2026 Task 10 subtask 2 拿 Macro F1 = 0.78，排名 8/52（85 百分位）。

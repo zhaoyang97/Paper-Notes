@@ -13,13 +13,17 @@ tags:
   - "物理仿真环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoreaRL: A Multi-Objective Reinforcement Learning Environment for Climate-Adaptive Boreal Forest Management
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=750tza3sGf](https://openreview.net/forum?id=750tza3sGf)  
 **代码**: 已开源（论文声明 open-source BoreaRL，具体地址待确认）  
 **领域**: 强化学习 / 多目标 RL / 气候应用 benchmark  
-**关键词**: 多目标强化学习, 北方森林管理, 永冻土保护, 碳封存, 物理仿真环境
+**关键词**: 多目标强化学习, 北方森林管理, 永冻土保护, 碳封存, 物理仿真环境  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/](https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/)  
 
 ## 一句话总结
 BoreaRL 是首个面向气候自适应北方森林管理的多目标强化学习环境，用一个耦合能量-碳-水通量的物理仿真器，把"多固碳 vs 保永冻土"这对矛盾目标交给 MORL 智能体优化，结果发现两个目标的学习难度严重不对称——碳目标好学、永冻土目标几乎学不动，而最朴素的"挑站点"课程策略反而打败了标准的偏好条件化方法。

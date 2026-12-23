@@ -13,13 +13,17 @@ tags:
   - "4D物体问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D-Bench: Benchmarking Multi-modal Large Language Models for 4D Object Understanding
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17827](https://arxiv.org/abs/2503.17827)  
 **代码**: [https://4dbench.github.io/](https://4dbench.github.io/)  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 4D理解, 多模态大语言模型, benchmark, 多视角时序理解, 4D物体问答
+**关键词**: 4D理解, 多模态大语言模型, benchmark, 多视角时序理解, 4D物体问答  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/](https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/)  
 
 ## 一句话总结
 提出 4D-Bench，首个评估多模态大语言模型对4D物体（具有时间演化的3D物体）理解能力的基准，包含4D物体问答（751 QA对）和4D物体描述（580物体×5标注）两大任务，发现即使SOTA的GPT-4o也仅达63%准确率（人类91%），揭示了MLLM在多视角时空理解上的巨大差距。

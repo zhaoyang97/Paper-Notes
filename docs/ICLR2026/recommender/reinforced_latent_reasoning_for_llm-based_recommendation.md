@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforced Latent Reasoning for LLM-based Recommendation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUtIZT2ONS](https://openreview.net/forum?id=eUtIZT2ONS)  
 **代码**: [https://github.com/xuwenxinedu/R3](https://github.com/xuwenxinedu/R3)  
 **领域**: LLM推荐 / 潜在推理 / 强化学习  
-**关键词**: 潜在推理, LLM 推荐, GRPO, 强化学习, 推理效率
+**关键词**: 潜在推理, LLM 推荐, GRPO, 强化学习, 推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/](https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/)  
 
 ## 一句话总结
 针对 LLM 推荐中显式思维链（CoT）既难拿到监督数据、推理又慢的痛点，本文提出 LatentR3：在 LLM 顶层加一个注意力层把推理压进**连续潜在空间**（只需 1 个潜在 token），再用一套改造过的 GRPO（PPL 连续奖励 + batch 级优势）在完全没有 CoT 监督的情况下端到端学会推理，套在 BIGRec / D3 上分别带来 17.0% / 8.4% 的相对提升。

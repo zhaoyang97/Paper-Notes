@@ -13,13 +13,17 @@ tags:
   - "视觉条件偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31054](https://arxiv.org/abs/2606.31054)  
 **代码**: [https://github.com/yao-ustc/ADAPT](https://github.com/yao-ustc/ADAPT) (有)  
 **领域**: 多模态VLM  
-**关键词**: MLLM幻觉, 交叉注意力退化, 视觉锚点, 注意力监督解码, 视觉条件偏好优化
+**关键词**: MLLM幻觉, 交叉注意力退化, 视觉锚点, 注意力监督解码, 视觉条件偏好优化  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/](https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/)  
 
 ## 一句话总结
 

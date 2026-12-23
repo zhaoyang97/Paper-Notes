@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Perturbation Tuning with Delayed Feedback for Vision-Language-Action Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zang_Test-Time_Perturbation_Tuning_with_Delayed_Feedback_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhoujiahuan1991/CVPR2026-PDF  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: 视觉-语言-动作模型, 测试时自适应, 轨迹过拟合, 延迟反馈, 数据增强
+**关键词**: 视觉-语言-动作模型, 测试时自适应, 轨迹过拟合, 延迟反馈, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/](https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/)  
 
 ## 一句话总结
 针对 VLA 在物体微小位姿变化下就崩的"轨迹过拟合"问题，本文提出 PDF——一个无需 verifier、不更新主干参数的测试时自适应框架：用不确定性自适应分配的数据增强+多视角投票抑制虚假相关，再用 episode 结束后的延迟反馈训练一个轻量扰动头来纠正模型的过度自信，在 LIBERO 上成功率 +7.4%、Atari 上人类归一化分 +0.10。

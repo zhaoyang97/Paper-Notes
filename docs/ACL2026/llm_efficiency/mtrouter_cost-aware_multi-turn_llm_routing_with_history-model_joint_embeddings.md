@@ -13,13 +13,17 @@ tags:
   - "工具使用Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTRouter: Cost-Aware Multi-Turn LLM Routing with History-Model Joint Embeddings
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23530](https://arxiv.org/abs/2604.23530)  
 **代码**: https://github.com/ZhangYiqun018/MTRouter  
 **领域**: LLM路由 / Agent / NLP  
-**关键词**: 多轮LLM路由、成本感知推理、历史-模型联合嵌入、离线轨迹学习、工具使用Agent
+**关键词**: 多轮LLM路由、成本感知推理、历史-模型联合嵌入、离线轨迹学习、工具使用Agent  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/](https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/)  
 
 ## 一句话总结
 MTRouter把多轮Agent中的“每一轮该调用哪个LLM”建模为成本约束下的逐轮路由问题，通过历史-模型联合嵌入预测候选模型对最终任务结果的贡献，在ScienceWorld和HLE上同时提升任务表现并显著降低总调用成本。

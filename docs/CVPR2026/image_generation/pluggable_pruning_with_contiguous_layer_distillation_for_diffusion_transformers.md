@@ -13,13 +13,17 @@ tags:
   - "结构化剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pluggable Pruning with Contiguous Layer Distillation for Diffusion Transformers
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.16156](https://arxiv.org/abs/2511.16156)  
 **代码**: [https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning](https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning)  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: Diffusion Transformer 剪枝, MMDiT 压缩, 连续层蒸馏, 即插即用推理, 结构化剪枝
+**关键词**: Diffusion Transformer 剪枝, MMDiT 压缩, 连续层蒸馏, 即插即用推理, 结构化剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/)  
 
 ## 一句话总结
 

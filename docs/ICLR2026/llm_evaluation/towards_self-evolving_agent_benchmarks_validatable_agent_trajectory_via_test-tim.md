@@ -13,13 +13,17 @@ tags:
   - "任务演化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Self-Evolving Agent Benchmarks: Validatable Agent Trajectory via Test-Time Exploration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2H03gm4Rq6](https://openreview.net/forum?id=2H03gm4Rq6)  
 **代码**: https://github.com/titanwings/trace-benchmark-evolving  
 **领域**: Agent / 评测Benchmark  
-**关键词**: 自进化基准、智能体评测、执行轨迹验证、测试时探索、任务演化
+**关键词**: 自进化基准、智能体评测、执行轨迹验证、测试时探索、任务演化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/](https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/)  
 
 ## 一句话总结
 提出 TRACE 框架，让智能体把现有 benchmark 里的种子任务"自由探索 + 自我演化"成更难的新任务，并把演化过程中产生的执行轨迹当作一等公民记录下来、做多级验证，从而把静态人工标注的评测集变成可持续自我升级的动态评测系统。

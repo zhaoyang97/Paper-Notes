@@ -13,13 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSH: Unifying Scene and Human Reconstruction in a Feed-Forward Pass
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_UniSH_Unifying_Scene_and_Human_Reconstruction_in_a_Feed-Forward_Pass_CVPR_2026_paper.html)  
 **代码**: 项目页 https://murphylmf.github.io/UniSH/（代码待确认）  
 **领域**: 人体理解  
-**关键词**: 场景-人体联合重建, 前馈, SMPL, 度量尺度对齐, sim-to-real
+**关键词**: 场景-人体联合重建, 前馈, SMPL, 度量尺度对齐, sim-to-real  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/](https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/)  
 
 ## 一句话总结
 UniSH 用一个前馈网络从单目视频里同时吐出场景几何、相机参数和度量尺度的 SMPL 人体，靠"专家深度模型蒸馏 + 由粗到精的人-景对齐"把合成数据训练的先验迁移到真实野外视频，实现单次前向的场景+人体联合重建。

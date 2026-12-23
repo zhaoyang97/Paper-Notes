@@ -13,13 +13,17 @@ tags:
   - "流式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoL: Longer than Longer, Scaling Video Generation to Hour
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_LoL_Longer_than_Longer_Scaling_Video_Generation_to_Hour_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 自回归长视频、注意力 sink、RoPE、sink-collapse、流式生成
+**关键词**: 自回归长视频、注意力 sink、RoPE、sink-collapse、流式生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/](https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/)  
 
 ## 一句话总结
 针对自回归超长视频生成中"画面突然倒退回开头几帧"的 sink-collapse 现象，本文先把它的根因定位到 RoPE 周期性导致的"多维相位同步 + 多头注意力同质化"，再用一个**免训练**的 Multi-Head RoPE Jitter（逐头微扰 RoPE 基频）打散这种同步，配合因果 VAE 滑窗解码，首次实现实时、流式、近乎无质量衰减的**无限长**视频生成（演示出 12 小时连续视频）。

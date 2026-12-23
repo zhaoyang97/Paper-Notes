@@ -13,13 +13,17 @@ tags:
   - "上下文 bandit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPPO: Sequence-Level PPO for Long-Horizon Reasoning Tasks
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08865](https://arxiv.org/abs/2604.08865)  
 **代码**: https://github.com/sustech-nlp/SPPO  
 **领域**: LLM推理 / 强化学习 / RLVR  
-**关键词**: Sequence-Level PPO、长链推理、RLVR、标量价值函数、上下文 bandit
+**关键词**: Sequence-Level PPO、长链推理、RLVR、标量价值函数、上下文 bandit  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/](https://papernotes.org/ACL2026/llm_reasoning/sppo_sequence-level_ppo_for_long-horizon_reasoning_tasks/)  
 
 ## 一句话总结
 SPPO 把长链 CoT 推理中的 RLVR 从 token-level MDP 重写为 sequence-level contextual bandit，用只看 prompt 的标量 critic 估计题目可解性，从而用单样本 PPO 获得接近或超过 GRPO 的稳定性与性能，同时带来约 5.9 倍训练加速和更低显存占用。

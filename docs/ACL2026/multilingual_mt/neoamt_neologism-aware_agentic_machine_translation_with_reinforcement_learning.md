@@ -13,6 +13,9 @@ tags:
   - "Wiktionary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeoAMT: Neologism-Aware Agentic Machine Translation with Reinforcement Learning
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/gpgg/neoamt  
 **领域**: 多语言机器翻译 / Agent / 强化学习  
 **关键词**: 新词翻译、机器翻译、检索增强、强化学习、Wiktionary  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/](https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/)  
 
 ## 一句话总结
 NeoAMT 把新词翻译从单纯依赖模型参数知识的问题，改造成“先推理、再查词典、再翻译”的 agentic MT 问题，并用面向新词命中率、整体译文质量和翻译难度的 GRPO 训练，让 8B 模型在 Neko 新词翻译基准上显著超过 SFT、无检索 RL 和多种通用/翻译专用 LLM。

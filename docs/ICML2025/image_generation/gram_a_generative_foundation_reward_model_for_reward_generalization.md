@@ -13,13 +13,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAM: A Generative Foundation Reward Model for Reward Generalization
 
 **会议**: ICML 2025  
 **arXiv**: [2506.14175](https://arxiv.org/abs/2506.14175)  
 **代码**: 无  
 **领域**: Image Generation (LLM Alignment)  
-**关键词**: 奖励模型, 生成式模型, 基础模型, RLHF, 泛化
+**关键词**: 奖励模型, 生成式模型, 基础模型, RLHF, 泛化  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/](https://papernotes.org/ICML2025/image_generation/gram_a_generative_foundation_reward_model_for_reward_generalization/)  
 
 ## 一句话总结
 GRAM 提出用生成式（而非判别式）方法训练奖励模型——先通过大规模无监督学习预训练生成式奖励模型，再用监督数据微调，并证明 label smoothing 实际上等价于正则化的 pairwise ranking 损失，实现了跨任务的奖励泛化。

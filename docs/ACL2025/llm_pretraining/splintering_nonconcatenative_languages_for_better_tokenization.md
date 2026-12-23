@@ -13,13 +13,17 @@ tags:
   - "预分词"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splintering Nonconcatenative Languages for Better Tokenization
 
 **会议**: ACL 2025  
 **arXiv**: [2503.14433](https://arxiv.org/abs/2503.14433)  
 **代码**: https://github.com/MeLeLBGU/Splintering  
 **领域**: 预训练 / NLP  
-**关键词**: 子词分词, 非拼接形态, 希伯来语, 词根-模板, 预分词
+**关键词**: 子词分词, 非拼接形态, 希伯来语, 词根-模板, 预分词  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/](https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/)  
 
 ## 一句话总结
 本文提出 **Splinter**——一个加在 BPE/UnigramLM 之前的「预分词」步骤，通过迭代删字把希伯来语、阿拉伯语、马来语这类"词根藏在模板里"的词重排成线性可切的序列，让普通分词器也能把词根切成连续的 token，从而在内在指标与希伯来语下游任务上都拿到提升。

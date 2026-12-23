@@ -13,13 +13,17 @@ tags:
   - "Gradient-free Training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rapid Training of Hamiltonian Graph Networks using Random Features
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.06558](https://arxiv.org/abs/2506.06558)  
 **代码**: [GitLab](https://gitlab.com/fd-research/swimhgn)  
 **领域**: 物理模拟 / 图神经网络  
-**关键词**: Hamiltonian Graph Networks, Random Features, N-body Simulation, Zero-shot Generalization, Gradient-free Training
+**关键词**: Hamiltonian Graph Networks, Random Features, N-body Simulation, Zero-shot Generalization, Gradient-free Training  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/](https://papernotes.org/ICLR2026/optimization/rapid_training_of_hamiltonian_graph_networks_using_random_features/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments
 
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2506.02387](https://arxiv.org/abs/2506.02387)  
 **代码**: [GitHub](https://github.com/VS-Bench/VS-Bench)  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 多智能体评估, 博弈论, 策略推理, 基准测试
+**关键词**: 视觉语言模型, 多智能体评估, 博弈论, 策略推理, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/](https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/)  
 
 ## 一句话总结
 本文提出 VS-Bench，一个包含十个视觉化博弈环境的多模态基准，从感知、策略推理和决策三个维度系统评估 VLM 在多智能体环境中的策略能力，发现当前最强模型在推理和决策上仍与最优表现有显著差距。

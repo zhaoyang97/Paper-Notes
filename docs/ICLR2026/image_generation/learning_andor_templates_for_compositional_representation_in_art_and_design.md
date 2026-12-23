@@ -13,6 +13,9 @@ tags:
   - "AIGC结构控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning AND-OR Templates for Compositional Representation in Art and Design
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成 / 可解释视觉表示 / 艺术与设计  
 **关键词**: AND-OR模板, 组合表示, 可解释审美评分, 半监督结构学习, AIGC结构控制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/](https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/)  
 
 ## 一句话总结
 本文把 AND-OR Template 从物体识别扩展到艺术与设计中的场景构图，用最大熵 log-linear 模型给出可分解的一致性分数，并通过 EM 式 block-pursuit 与半监督结构扩展学习可解释模板，在审美分类、人类偏好对齐、摄影指导和 AIGC 构图约束上展示了轻量、可解释且数据高效的结构先验。

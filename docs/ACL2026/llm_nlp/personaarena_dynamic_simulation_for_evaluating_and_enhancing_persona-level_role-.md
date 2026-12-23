@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaArena: Dynamic Simulation for Evaluating and Enhancing Persona-Level Role-Playing in Large Language Models
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.17044](https://arxiv.org/abs/2605.17044)  
 **代码**: https://aka.ms/personaarena  
 **领域**: LLM 角色扮演评估 / Persona-level Simulation  
-**关键词**: 角色扮演、Persona 评估、多智能体仿真、LLM-as-Judge、DPO
+**关键词**: 角色扮演、Persona 评估、多智能体仿真、LLM-as-Judge、DPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/](https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/)  
 
 ## 一句话总结
 PersonaArena 用真实用户生成内容构造 1,000 个细粒度 persona，并通过动态社交仿真与多评委辩论来评估和增强 LLM 的 persona-level 角色扮演能力。

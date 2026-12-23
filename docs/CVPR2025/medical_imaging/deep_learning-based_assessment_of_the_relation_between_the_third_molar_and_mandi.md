@@ -13,13 +13,17 @@ tags:
   - "深度学习分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning-based Assessment of the Relation Between the Third Molar and Mandibular Canal on Panoramic Radiographs using Local, Centralized, and Federated Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.11850](https://arxiv.org/abs/2603.11850)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 第三磨牙, 下颌管, 联邦学习, 全景X光片, 深度学习分类
+**关键词**: 第三磨牙, 下颌管, 联邦学习, 全景X光片, 深度学习分类  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/](https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/)  
 
 ## 一句话总结
 

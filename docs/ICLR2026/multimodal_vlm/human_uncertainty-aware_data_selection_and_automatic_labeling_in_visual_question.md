@@ -14,6 +14,9 @@ tags:
   - "自动标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Uncertainty-Aware Data Selection and Automatic Labeling in Visual Question Answering
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/emsuno/hadola](https://github.com/emsuno/hadola)  
 **领域**: 多模态视觉语言模型 / VQA / 数据选择与标注  
 **关键词**: 人类不确定性(Human Uncertainty)、视觉问答、监督微调、数据高效、模型校准、自动标注  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/](https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/)  
 
 ## 一句话总结
 本文系统揭示了 VQA 中"人类不确定性(HU)"对监督微调的影响——高 HU 样本不仅无益甚至有害，并提出 HaDola 框架，通过"判别-自标注-错误触发-训练"四阶段流水线，仅用 5% 种子标注就在准确率和校准度上匹敌甚至超越用 100% 数据微调的强基线。

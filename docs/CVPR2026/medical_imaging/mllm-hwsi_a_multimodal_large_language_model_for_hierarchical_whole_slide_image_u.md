@@ -13,13 +13,17 @@ tags:
   - "病理 MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLLM-HWSI: A Multimodal Large Language Model for Hierarchical Whole Slide Image Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alawode_MLLM-HWSI_A_Multimodal_Large_Language_Model_for_Hierarchical_Whole_Slide_CVPR_2026_paper.html)  
 **代码**: 有（GitHub，论文未给完整链接）  
 **领域**: 医学图像 / 计算病理 / 多模态VLM  
-**关键词**: 全切片图像、计算病理、层级多尺度对齐、跨尺度一致性、病理 MLLM
+**关键词**: 全切片图像、计算病理、层级多尺度对齐、跨尺度一致性、病理 MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/](https://papernotes.org/CVPR2026/medical_imaging/mllm-hwsi_a_multimodal_large_language_model_for_hierarchical_whole_slide_image_u/)  
 
 ## 一句话总结
 针对现有计算病理 MLLM 把整张全切片图像（WSI）压成单个向量、丢掉细粒度空间语义的问题，本文提出 MLLM-HWSI，把 WSI 按「细胞=词、patch=短语、区域=句子、WSI=段落」分解成四个尺度的视觉 token，用层级对比对齐损失 + 跨尺度一致性损失把各尺度与病理报告对齐，再喂给指令微调的 LLM，在 6 类病理任务、13 个 WSI 级基准上刷新 SOTA。

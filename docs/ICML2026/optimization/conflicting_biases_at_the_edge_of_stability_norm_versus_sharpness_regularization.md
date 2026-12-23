@@ -13,13 +13,17 @@ tags:
   - "参数范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conflicting Biases at the Edge of Stability: Norm versus Sharpness Regularization
 
 **会议**: ICML2026  
 **arXiv**: [2505.21423](https://arxiv.org/abs/2505.21423)  
 **代码**: 论文附带研究代码（未给出独立仓库链接）  
 **领域**: 优化理论 / 隐式偏置 / 泛化  
-**关键词**: 梯度下降, 隐式偏置, Edge of Stability, 锐度正则化, 参数范数
+**关键词**: 梯度下降, 隐式偏置, Edge of Stability, 锐度正则化, 参数范数  
+**网页版**: [https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/](https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/)  
 
 ## 一句话总结
 这是一篇分析性论文：作者指出梯度下降同时存在两种**相互冲突**的隐式偏置——小学习率倾向于压低参数范数、大学习率（Edge of Stability）倾向于压低损失锐度——学习率在二者之间插值，并通过实验观测到一个由临界学习率 $\eta_c$ 划分的相变，再用对角线性网络的理论反例证明"任何单一隐式偏置都不足以解释泛化"。

@@ -13,6 +13,9 @@ tags:
   - "Boltzmann Generator"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusive Classification Loss for Learning Energy-based Generative Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/h2o64/diffclf  
 **领域**: 图像生成 / 扩散模型 / 能量模型  
 **关键词**: 扩散分类损失、能量模型、去噪分数匹配、模式盲区、Boltzmann Generator  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/](https://papernotes.org/ICML2026/image_generation/a_diffusive_classification_loss_for_learning_energy-based_generative_models/)  
 
 ## 一句话总结
 这篇论文提出 DiffCLF，把时间噪声层级之间的能量估计改写成分类问题，并与 DSM 联合训练，从而在不引入昂贵最大似然采样的情况下学习更可靠的能量函数，尤其改善了分数匹配在多模态权重上的模式盲区。

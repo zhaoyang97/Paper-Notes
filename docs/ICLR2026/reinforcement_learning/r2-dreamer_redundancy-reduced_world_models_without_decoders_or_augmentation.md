@@ -13,13 +13,17 @@ tags:
   - "Barlow Twins"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2-Dreamer: Redundancy-Reduced World Models without Decoders or Augmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Je2QqXrcQq](https://openreview.net/forum?id=Je2QqXrcQq)  
 **代码**: https://github.com/NM512/r2dreamer  
 **领域**: 强化学习 / 世界模型 / 自监督表示学习  
-**关键词**: 基于模型的强化学习, 世界模型, 无解码器, 冗余约简, Barlow Twins
+**关键词**: 基于模型的强化学习, 世界模型, 无解码器, 冗余约简, Barlow Twins  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/](https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/)  
 
 ## 一句话总结
 R2-Dreamer 在 DreamerV3 框架上把"重建解码器"换成一个受 Barlow Twins 启发的冗余约简自监督目标，既不用解码器也不用数据增强就能防止表示坍缩，在 DMC、Meta-World 上与 DreamerV3/TD-MPC2 持平、训练快 1.59×，并在小目标的 DMC-Subtle 上大幅领先。

@@ -13,12 +13,16 @@ tags:
   - "视频摘要"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 视频理解 / 无监督学习  
-**关键词**: 关键帧提取, 自注意力机制, 动态评分, 无监督方法, 视频摘要
+**关键词**: 关键帧提取, 自注意力机制, 动态评分, 无监督方法, 视频摘要  
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/](https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/)  
 
 ## 一句话总结
 本文提出Attention-Seeker方法，通过动态地分析Transformer模型中自注意力层的注意力得分分布，无需任何监督信号即可从视频中提取最具代表性的关键帧，在多个视频摘要基准数据集上超越了现有的无监督方法。

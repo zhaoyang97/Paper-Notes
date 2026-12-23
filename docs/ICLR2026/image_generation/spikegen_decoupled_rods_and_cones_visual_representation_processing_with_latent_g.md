@@ -13,13 +13,17 @@ tags:
   - "帧重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeGen：用隐空间生成框架解耦「视杆-视锥」视觉表征
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WEuc8D8sAM](https://openreview.net/forum?id=WEuc8D8sAM)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成 / 神经形态视觉  
-**关键词**: 脉冲相机, 隐空间生成, 多模态融合, 图像去模糊, 帧重建
+**关键词**: 脉冲相机, 隐空间生成, 多模态融合, 图像去模糊, 帧重建  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/](https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/)  
 
 ## 一句话总结
 SpikeGen 把脉冲相机（视杆，高时间分辨率）和 RGB 相机（视锥，高色彩/空间分辨率）的视觉信息分别编码进同一个 VAE 隐空间，再用一个改造过的 MAR + 逐 token 扩散框架在隐空间里做生成式融合，从而用一套预训练模型同时打通条件去模糊、脉冲流稠密帧重建、高速场景新视角合成三类任务，并在三者上都达到或超过 SOTA。

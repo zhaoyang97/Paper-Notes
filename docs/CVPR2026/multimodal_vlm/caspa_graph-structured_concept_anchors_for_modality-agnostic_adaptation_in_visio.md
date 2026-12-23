@@ -13,6 +13,9 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASPA: Graph-Structured Concept Anchors for Modality-Agnostic Adaptation in Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://abhiroopchatterjee123.github.io/CASPA-CVPR-2026/ (项目页)  
 **领域**: 多模态VLM  
 **关键词**: CLIP适配, 概念锚点, 组合泛化, 跨模态一致性, 参数高效微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/](https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/)  
 
 ## 一句话总结
 CASPA 把 CLIP 的下游适配从"每个类各学一套 prompt"改成"所有类共享一组语义锚点（anchor），每个类只学一个在锚点上的软分布"，再用跨模态一致性正则把文本锚点和视觉锚点对齐，在冻结 backbone、只引入 1.1M 参数（占 CLIP 0.73%）的前提下，于 Base-to-Novel、跨数据集迁移、few-shot 等四套设置、11 个数据集上达到或超过 SOTA。

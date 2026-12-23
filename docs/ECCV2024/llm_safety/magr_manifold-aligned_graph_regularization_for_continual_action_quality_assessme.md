@@ -13,13 +13,17 @@ tags:
   - "图正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.04398](https://arxiv.org/abs/2403.04398)  
 **代码**: [GitHub](https://github.com/ZhouKanglei/MAGR_CAQA)  
 **领域**: LLM安全  
-**关键词**: 持续学习, 动作质量评估, 特征回放, 流形对齐, 图正则化
+**关键词**: 持续学习, 动作质量评估, 特征回放, 流形对齐, 图正则化  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/](https://papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)  
 
 ## 一句话总结
 

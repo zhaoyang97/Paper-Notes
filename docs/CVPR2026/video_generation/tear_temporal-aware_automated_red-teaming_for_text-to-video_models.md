@@ -13,13 +13,17 @@ tags:
   - "AI安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEAR: Temporal-aware Automated Red-teaming for Text-to-Video Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.21145](https://arxiv.org/abs/2511.21145)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 文本到视频安全, 自动化红队测试, 时序感知, 对抗提示生成, AI安全
+**关键词**: 文本到视频安全, 自动化红队测试, 时序感知, 对抗提示生成, AI安全  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/](https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/)  
 
 ## 一句话总结
 提出 TEAR，首个针对 T2V 模型时序维度漏洞的自动化红队测试框架，通过两阶段优化的时序感知测试生成器和迭代精炼模型，生成文本上无害但能利用时序动态触发有害视频的提示，在开源和商业 T2V 模型上达到 80%+ 的攻击成功率。

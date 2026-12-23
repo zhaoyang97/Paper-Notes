@@ -13,13 +13,17 @@ tags:
   - "ReAct 解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scout: Active Information Foraging for Long-Text Understanding with Decoupled Epistemic States
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04496](https://arxiv.org/abs/2605.04496)  
 **代码**: 项目页公开（论文 Project Page）  
 **领域**: LLM 效率 / 长文本理解 / Agent  
-**关键词**: 长文本理解、信息觅食、Agent、Epistemic State、ReAct 解耦
+**关键词**: 长文本理解、信息觅食、Agent、Epistemic State、ReAct 解耦  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/](https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/)  
 
 ## 一句话总结
 Scout 把百万级 token 的长文本理解重新建模为"主动信息觅食"过程，引入与交互轨迹解耦的、带来源锚点的 epistemic state $\mathcal{E}_t$ 作为唯一推理底座，并通过 gap-diagnosed 自评估迭代收缩到查询充分子集，在 LooGLE-v2 和 $\infty$Bench 上既追平甚至超过 Gemini-3-Pro 等前沿模型，又把 token 成本降低到约 $1/8$。

@@ -13,13 +13,17 @@ tags:
   - "收缩性陷阱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating the Contractivity Trap in Diffusion ODEs via Stein Stabilization
 
 **会议**: ICML2026  
 **arXiv**: [2606.07835](https://arxiv.org/abs/2606.07835)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 概率流ODE, 少步采样, Stein修正, 收缩性陷阱
+**关键词**: 扩散模型, 概率流ODE, 少步采样, Stein修正, 收缩性陷阱  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/](https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/)  
 
 ## 一句话总结
 针对扩散模型概率流 ODE 大步采样时"高表达力去噪器 + 激进步长会破坏收缩性稳定性证书、导致误差被放大轨迹发散"的问题（作者命名为 contractivity trap），SteinDiff 用 Stein 恒等式把"对齐干净目标"这个不可计算的项转成可计算的散度项，推出一个闭式、无需参考样本、无需重训的逐步修正系数 $\gamma_k$，对求解器候选更新做几何感知的残差校正，在 CIFAR-10 / ImageNet-64 / LSUN-Bedrooms 上大步采样的 FID 显著下降（最高减 45.8%）。

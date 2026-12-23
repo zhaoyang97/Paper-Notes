@@ -13,13 +13,17 @@ tags:
   - "幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are LLMs Really Not Knowledgeable? Mining the Submerged Knowledge in LLMs' Memory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gvUufgeJvV](https://openreview.net/forum?id=gvUufgeJvV)  
 **代码**: https://github.com/taoxj2001/Hits_at_k  
 **领域**: LLM评估 / 知识探测 / 事实问答  
-**关键词**: 参数化知识, 知识存储-表达鸿沟, Hits@k, 解码抑制, 幻觉
+**关键词**: 参数化知识, 知识存储-表达鸿沟, Hits@k, 解码抑制, 幻觉  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/](https://papernotes.org/ICLR2026/llm_evaluation/are_llms_really_not_knowledgeable_mining_the_submerged_knowledge_in_llms_memory/)  
 
 ## 一句话总结
 这篇论文指出 LLM 在问答任务上答错或回答"不确定"，往往不是因为参数里没存相关知识，而是知识"沉在水面下没被表达出来"——它提出 Hits@k 指标证明：正确答案常常就排在 top-k logits 里只是没被选中（LLaMA3-8B 在 DBpedia 上 Hits@1 仅 17.2%，Hits@5 却到 57.9%），并进一步揭示主流"允许回答 unsure"的提示范式会主动压制低置信度的正确答案。

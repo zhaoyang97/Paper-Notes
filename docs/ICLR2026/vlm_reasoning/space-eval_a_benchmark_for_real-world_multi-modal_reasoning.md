@@ -13,6 +13,9 @@ tags:
   - "环境交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/xuyou-yang/SpaCE-Eval  
 **领域**: 多模态推理 / VLM评测  
 **关键词**: 真实世界推理, 空间推理, 多模态大模型, VQA基准, 环境交互  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/)  
 
 ## 一句话总结
 SpaCE-Eval 构建了一个由人类全新绘制图示组成的真实物理空间多模态推理 VQA 基准，用空间推理、常识知识和环境交互三类任务系统检验 MLLM，结果显示当前最强模型在总体准确率和空间推理上都仍远低于人类。

@@ -13,13 +13,17 @@ tags:
   - "细粒度知识迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Dense Logit Relations for Enhanced Knowledge Distillation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.15911](https://arxiv.org/abs/2507.15911)  
 **代码**: 无（论文承诺公开）  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, logit 蒸馏, 类别对关系, 自适应衰减权重, 细粒度知识迁移
+**关键词**: 知识蒸馏, logit 蒸馏, 类别对关系, 自适应衰减权重, 细粒度知识迁移  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/](https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/)  
 
 ## 一句话总结
 本文提出局部稠密关系 logit 蒸馏（LDRLD），通过递归解耦和重组 logit 知识来捕获细粒度的类间关系，结合自适应衰减权重（ADW）策略对关键类别对赋予更高权重，在 CIFAR-100、ImageNet-1K 和 Tiny-ImageNet 上持续优于现有 logit 蒸馏 SOTA。

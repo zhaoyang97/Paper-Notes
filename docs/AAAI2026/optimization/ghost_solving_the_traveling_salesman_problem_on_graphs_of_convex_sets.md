@@ -13,13 +13,17 @@ tags:
   - "机器人运动规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHOST: Solving the Traveling Salesman Problem on Graphs of Convex Sets
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06471](https://arxiv.org/abs/2511.06471)  
 **代码**: [https://github.com/reso1/ghost](https://github.com/reso1/ghost)  
 **领域**: 优化  
-**关键词**: 旅行商问题, 凸集图, 轨迹优化, 层次搜索, 机器人运动规划
+**关键词**: 旅行商问题, 凸集图, 轨迹优化, 层次搜索, 机器人运动规划  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/](https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/)  
 
 ## 一句话总结
 

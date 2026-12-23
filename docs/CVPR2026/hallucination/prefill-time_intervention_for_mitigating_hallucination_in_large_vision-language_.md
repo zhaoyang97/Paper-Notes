@@ -13,13 +13,17 @@ tags:
   - "模态解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.25642](https://arxiv.org/abs/2604.25642)  
 **代码**: https://github.com/huaiyi66/PTI  
 **领域**: 多模态VLM / 幻觉缓解  
-**关键词**: LVLM幻觉、KV cache、steering vector、prefill干预、模态解耦
+**关键词**: LVLM幻觉、KV cache、steering vector、prefill干预、模态解耦  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/](https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/)  
 
 ## 一句话总结
 PTI 把缓解 LVLM 幻觉的 steering 干预从「逐 token 的解码阶段」前移到「只做一次的 prefill 阶段」，对初始 KV cache 施加模态感知、key/value 解耦的方向向量，从源头修正易致幻表征，在三个 LVLM、五个 benchmark 上超过现有解码期方法，且能与它们即插即用叠加。

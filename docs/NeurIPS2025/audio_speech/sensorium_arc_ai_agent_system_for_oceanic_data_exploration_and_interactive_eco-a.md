@@ -14,13 +14,17 @@ tags:
   - "沉浸式媒体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sensorium Arc: AI Agent System for Oceanic Data Exploration and Interactive Eco-Art
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.15997](https://arxiv.org/abs/2511.15997)  
 **代码**: 无  
 **领域**: 人机交互 / 生态艺术 / 多智能体系统  
-**关键词**: 海洋数据可视化, RAG, 多智能体LLM, 交互式生态艺术, 对话式AI, 沉浸式媒体
+**关键词**: 海洋数据可视化, RAG, 多智能体LLM, 交互式生态艺术, 对话式AI, 沉浸式媒体  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/](https://papernotes.org/NeurIPS2025/audio_speech/sensorium_arc_ai_agent_system_for_oceanic_data_exploration_and_interactive_eco-a/)  
 
 ## 一句话总结
 

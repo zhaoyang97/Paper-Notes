@@ -13,13 +13,17 @@ tags:
   - "长程交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19952](https://arxiv.org/abs/2605.19952)  
 **代码**: [https://TMLR-TriMem.github.io](https://TMLR-TriMem.github.io)  
 **领域**: LLM Agent  
-**关键词**: 终身记忆系统、三粒度表征、实体画像、提示词演化、长程交互
+**关键词**: 终身记忆系统、三粒度表征、实体画像、提示词演化、长程交互  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/](https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/)  
 
 ## 一句话总结
 针对现有 LLM Agent 记忆系统依赖静态 Prompt 抽取原子事实导致的细节丢失与浅层推理缺陷，本文提出三粒度记忆系统 TriMem，通过原文溯源锚点保障存储保真度、实体画像实现高阶语义综合，并利用 TextGrad 实现提示词终身无参数演化。

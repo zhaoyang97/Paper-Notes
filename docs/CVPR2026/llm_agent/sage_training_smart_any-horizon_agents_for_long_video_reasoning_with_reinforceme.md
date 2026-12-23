@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Training Smart Any-Horizon Agents for Long Video Reasoning with Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jain_SAGE_Training_Smart_Any-Horizon_Agents_for_Long_Video_Reasoning_with_CVPR_2026_paper.html)  
 **代码**: https://github.com/allenai/SAGE  
 **领域**: Agent / 视频理解 / LLM推理  
-**关键词**: 长视频推理、任意视野智能体、工具调用、GRPO 强化学习、合成数据
+**关键词**: 长视频推理、任意视野智能体、工具调用、GRPO 强化学习、合成数据  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/](https://papernotes.org/CVPR2026/llm_agent/sage_training_smart_any-horizon_agents_for_long_video_reasoning_with_reinforceme/)  
 
 ## 一句话总结
 SAGE 把长视频推理从"一口气塞进上千帧、单轮直答"的 DIRECT 范式，改造成"像人一样按需多轮检索、简单题直接答"的 AGENT 范式：用一个会编排 6 种工具的 orchestrator VLM（SAGE-MM）+ 低成本合成数据 + 多奖励 GRPO 后训练，在自建的 SAGE-Bench 上开放式问答提升最高 6.1%、>10 分钟长视频最高提升 14.6%。

@@ -13,13 +13,17 @@ tags:
   - "一步生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpoCM: Exposure-Aware One-Step Generative Single-Image HDR Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ExpoCM_Exposure-Aware_One-Step_Generative_Single-Image_HDR_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/AoyuLiu01/ExpoCM  
 **领域**: 图像恢复 / HDR重建 / 一致性模型  
-**关键词**: 单图HDR重建, 一致性模型, 曝光感知, PF-ODE, 一步生成
+**关键词**: 单图HDR重建, 一致性模型, 曝光感知, PF-ODE, 一步生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/](https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/)  
 
 ## 一句话总结
 ExpoCM 把单图 HDR 重建建模成一个曝光感知的一致性模型轨迹：先用软曝光掩码把 LDR 分成过曝/欠曝/正常三类区域，对每类区域设计不同的 PF-ODE 一致性轨迹（过曝纯噪声幻想细节、欠曝注入低频先验、正常区直接用输入），再配一个在 CIE L\*a\*b\* 空间按曝光加权的亮度-色度损失，从而**无需蒸馏、单步推理**就拿到 SOTA 保真度，且比 DDPM 快 400 倍以上。

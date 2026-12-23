@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14119](https://arxiv.org/abs/2504.14119)  
 **代码**: [Website](https://cuhk-arise.github.io/CodeCrash/)  
 **领域**: 医学图像  
-**关键词**: LLM 鲁棒性, 代码推理, 自然语言扰动, 推理崩溃, benchmark
+**关键词**: LLM 鲁棒性, 代码推理, 自然语言扰动, 推理崩溃, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/](https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/)  
 
 ## 一句话总结
 提出 CodeCrash 压力测试框架，通过功能等价的结构扰动和误导性自然语言注入（注释/print/暗示），系统评估 17 个 LLM 的代码推理鲁棒性，揭示模型平均性能下降 23.2%，CoT 仅能挽回至 13.8%，并首次发现大推理模型（LRM）中的 "Reasoning Collapse" 现象。

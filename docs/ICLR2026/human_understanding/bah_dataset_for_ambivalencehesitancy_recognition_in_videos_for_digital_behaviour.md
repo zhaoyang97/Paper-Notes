@@ -13,13 +13,17 @@ tags:
   - "领域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAH Dataset for Ambivalence/Hesitancy Recognition in Videos for Digital Behaviour Analysis
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.19328](https://arxiv.org/abs/2505.19328)  
 **代码**: [github.com/sbelharbi/bah-dataset](https://github.com/sbelharbi/bah-dataset)  
 **领域**: 人类行为理解 / 情感计算  
-**关键词**: 矛盾犹豫识别, 多模态视频数据集, 行为变化, 情感计算, 领域自适应
+**关键词**: 矛盾犹豫识别, 多模态视频数据集, 行为变化, 情感计算, 领域自适应  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/](https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/)  
 
 ## 一句话总结
 

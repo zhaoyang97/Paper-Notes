@@ -13,13 +13,17 @@ tags:
   - "跨架构泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Distribution Matching for Vision-Language Dataset Distillation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.23482](https://arxiv.org/abs/2605.23482)  
 **代码**: 有（Project Page）  
 **领域**: 多模态VLM / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 分布匹配, 图文检索, 几何感知, 跨架构泛化
+**关键词**: 数据集蒸馏, 分布匹配, 图文检索, 几何感知, 跨架构泛化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/)  
 
 ## 一句话总结
 本文提出 MDM（Multimodal Distribution Matching），一个面向图文数据集蒸馏的几何感知分布匹配框架——在数据、模型、损失三个层面同时下手（联合空间聚类初始化 + 角度引导的权重插值初始化 + 单位超球面上的测地核能量匹配），用单层优化直接对齐真实与合成数据的联合分布，从而把蒸馏成本相比基于训练轨迹的 SOTA（LoRS）降低高达 98%，同时在跨架构泛化上反超基线。

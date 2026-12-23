@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Getting Space Right: Agentic Rewards for Image Generation
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.14852](https://arxiv.org/abs/2610.14852)  
 **OpenReview**: [https://openreview.net/forum?id=rDGEZVbqqc](https://openreview.net/forum?id=rDGEZVbqqc)  
 **领域**: 图像生成  
-**关键词**: 文本到图像生成, 空间推理, 智能体奖励模型, 强化学习, 课程学习
+**关键词**: 文本到图像生成, 空间推理, 智能体奖励模型, 强化学习, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/](https://papernotes.org/ICLR2027/image_generation/getting_space_right_agentic_rewards_for_image_generation/)  
 
 ## 一句话总结
 本文针对空间文本到图像生成（T2I）后训练中“域内提升但域外退化”的问题，提出了融合视觉感知工具脚手架与 RLVR 对齐的智能体奖励模型 SpatialCritic，以及基于组合能力图（CCG）的渐进课程强化学习框架，在 SpaRW-Eval 上用 8B 模型达到 95.1% 验证准确率（超过 320B 的 GLM-5.3-Flash），并将 SD3.5-Medium 与 BAGEL 的综合生成均分分别从 78.4 / 83.2 提升至 83.9 / 86.5。

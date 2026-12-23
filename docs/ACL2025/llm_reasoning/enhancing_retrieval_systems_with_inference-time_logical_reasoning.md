@@ -14,6 +14,9 @@ tags:
   - "否定处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Retrieval Systems with Inference-Time Logical Reasoning
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Felix Faltings, Wei Wei, Yujia Bao  
 **机构**: MIT, Accenture Center for Advanced AI  
 **领域**: LLM推理 / 信息检索  
-**关键词**: 逻辑推理, 推理时推理, 模糊逻辑, 组合查询, 稠密检索, 否定处理
+**关键词**: 逻辑推理, 推理时推理, 模糊逻辑, 组合查询, 稠密检索, 否定处理  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/)  
 
 ## 一句话总结
 

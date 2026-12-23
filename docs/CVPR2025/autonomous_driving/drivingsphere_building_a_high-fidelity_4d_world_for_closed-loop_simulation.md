@@ -12,13 +12,17 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrivingSphere: Building a High-fidelity 4D World for Closed-loop Simulation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.11252](https://arxiv.org/abs/2411.11252)  
 **代码**: [https://yanty123.github.io/DrivingSphere/](https://yanty123.github.io/DrivingSphere/)  
 **领域**: 自动驾驶  
-**关键词**: 闭环仿真、4D世界模型、占用网格扩散、视频生成、自动驾驶
+**关键词**: 闭环仿真、4D世界模型、占用网格扩散、视频生成、自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/](https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/)  
 
 ## 一句话总结
 构建基于 4D 占用网格的高保真闭环驾驶仿真框架——用 OccDreamer 从 BEV 生成静态场景占用、用 Actor Bank 组合动态物体、用 VideoDreamer 从占用条件生成多视角视频，FVD 降低 44%，物体检测 mAP 提升 33%。

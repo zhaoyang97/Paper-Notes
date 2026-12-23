@@ -12,13 +12,17 @@ tags:
   - "损失曲面"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupling Liquid Time-Constant Encoders with Modern Hopfield Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Swain_Coupling_Liquid_Time-Constant_Encoders_with_Modern_Hopfield_Memory_CVPR_2026_paper.html)  
 **代码**: 无（作者称将在发表后开源）  
 **领域**: 神经架构 / 时序建模  
-**关键词**: 液态神经网络, 连续时间, Modern Hopfield, 联想记忆, 损失曲面
+**关键词**: 液态神经网络, 连续时间, Modern Hopfield, 联想记忆, 损失曲面  
+**网页版**: [https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/](https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/)  
 
 ## 一句话总结
 给液态时间常数网络（LTC）外挂一个 Modern Hopfield 联想记忆模块，把"实时编码"和"长期记忆"从同一个隐状态里解耦出来，并从理论上证明这种耦合在保持有界稳定性的同时会收缩上游梯度、压低 Hessian 迹，从而让训练曲面更平滑，在 6 个时序基准上平均提升 2.3% 精度。

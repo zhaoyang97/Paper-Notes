@@ -13,13 +13,17 @@ tags:
   - "Hellinger 置信集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning Behavioral Cloning Policies with Preference-Based Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oIiQZfnSxP](https://openreview.net/forum?id=oIiQZfnSxP)  
 **代码**: https://github.com/pfriedric/bridge  
 **领域**: 强化学习 / 偏好学习 / 离线到在线  
-**关键词**: 行为克隆, 偏好强化学习, 离线到在线, 后悔界, Hellinger 置信集
+**关键词**: 行为克隆, 偏好强化学习, 离线到在线, 后悔界, Hellinger 置信集  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/](https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/)  
 
 ## 一句话总结
 这篇论文为"离线模仿 + 在线偏好微调"这一在 RLHF、机器人里被广泛使用却缺乏理论支撑的范式补上第一份严格分析：提出 BRIDGE 算法，先用专家示范在轨迹分布空间里构造一个半径以 $O(1/\sqrt{n})$ 收缩的 Hellinger 置信球，再把在线偏好探索约束在这个球内，证明在线后悔界随离线数据量 $n$ 增大而趋于零，并在离散/连续 MuJoCo 控制任务上验证后悔低于纯模仿和纯在线偏好 RL。

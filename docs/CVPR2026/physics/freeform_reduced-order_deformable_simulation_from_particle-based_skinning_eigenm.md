@@ -13,13 +13,17 @@ tags:
   - "高斯泼溅仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeForm: Reduced-Order Deformable Simulation from Particle-Based Skinning Eigenmodes
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.29318](https://arxiv.org/abs/2605.29318)  
 **代码**: 无（论文未提供）  
 **领域**: 物理/科学计算  
-**关键词**: 降阶仿真, 无网格方法, RKPM, Skinning Eigenmode, 高斯泼溅仿真
+**关键词**: 降阶仿真, 无网格方法, RKPM, Skinning Eigenmode, 高斯泼溅仿真  
+**网页版**: [https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/](https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/)  
 
 ## 一句话总结
 用再生核粒子法（RKPM）来参数化弹性体的蒙皮权重，再通过对弹性能量 Hessian 求广义特征值问题直接解出最优 skinning eigenmode，从而做无网格、降阶的弹性体仿真——相比用神经场逐物体优化的 Simplicits 训练快约 40×、精度还更接近 FEM 金标准。

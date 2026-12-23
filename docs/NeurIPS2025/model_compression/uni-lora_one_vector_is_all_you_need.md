@@ -13,13 +13,17 @@ tags:
   - "参数共享"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-LoRA: One Vector is All You Need
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.00799](https://arxiv.org/abs/2506.00799)  
 **代码**: [GitHub](https://github.com/KaiyangLi1992/Uni-LoRA)  
 **领域**: 模型压缩  
-**关键词**: 参数高效微调, LoRA, 投影矩阵, 等距映射, 参数共享
+**关键词**: 参数高效微调, LoRA, 投影矩阵, 等距映射, 参数共享  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/](https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/)  
 
 ## 一句话总结
 

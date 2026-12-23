@@ -13,13 +13,17 @@ tags:
   - "NP完全问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeyondBench: Contamination-Resistant Evaluation of Reasoning in Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24210](https://arxiv.org/abs/2509.24210)  
 **代码**: [GitHub](https://github.com/ctrl-gaurav/BeyondBench) / [PyPI](https://pypi.org/project/beyondbench/) / [排行榜](https://ctrl-gaurav.github.io/BeyondBench/)  
 **领域**: LLM Evaluation / Model Compression  
-**关键词**: 基准评估, 数据污染, 推理能力, 算法题生成, NP完全问题
+**关键词**: 基准评估, 数据污染, 推理能力, 算法题生成, NP完全问题  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/](https://papernotes.org/ICLR2026/model_compression/beyondbench_contamination-resistant_evaluation_of_reasoning_in_language_models/)  
 
 ## 一句话总结
 提出BeyondBench评估框架，通过算法化动态生成数学问题（44个任务/117个变体/3个难度级别），确保每次测试不被训练数据污染，评估了101个语言模型（0.5B-141B参数），发现即使最强模型在Hard Suite上也仅达56%准确率，且不使用工具时性能大幅下降。

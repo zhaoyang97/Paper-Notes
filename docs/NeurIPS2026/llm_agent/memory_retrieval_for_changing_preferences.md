@@ -13,13 +13,17 @@ tags:
   - "记忆门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory Retrieval for Changing Preferences
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02976](https://arxiv.org/abs/2606.02976)  
 **OpenReview**: [https://openreview.net/forum?id=9IKtbR4EmY](https://openreview.net/forum?id=9IKtbR4EmY)  
 **领域**: LLM Agent  
-**关键词**: 个性化记忆检索, 动态用户偏好, 贝叶斯因子, 效用估计, 记忆门控
+**关键词**: 个性化记忆检索, 动态用户偏好, 贝叶斯因子, 效用估计, 记忆门控  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/](https://papernotes.org/NeurIPS2026/llm_agent/memory_retrieval_for_changing_preferences/)  
 
 ## 一句话总结
 针对传统语义检索在个性化对话中容易召回过时或仅主题相关干扰项的缺陷，本文提出基于贝叶斯因子的证据效用框架，将记忆访问触发与上下文筛选统一定义为证据强度评估，并通过联合微调控制器与阅读器显著提升动态偏好下的推理准确率。

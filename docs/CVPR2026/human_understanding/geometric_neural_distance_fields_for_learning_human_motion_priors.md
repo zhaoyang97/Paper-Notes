@@ -13,6 +13,9 @@ tags:
   - "测试时优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Neural Distance Fields for Learning Human Motion Priors
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（作者承诺 publish 后释出）  
 **领域**: 3D 人体运动 / 人体理解  
 **关键词**: 人体运动先验, 神经距离场, 黎曼流形, 二阶动力学, 测试时优化  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/](https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/)  
 
 ## 一句话总结
 本文提出 NRMF（Neural Riemannian Motion Fields），把人体运动的「姿态、速度、加速度」三阶动力学分别建模成三个条件神经距离场的零水平集，并配套一个几何投影算法和一个几何积分器，使得用同一个无条件先验就能稳健地完成去噪、补全（in-betweening）、单目拟合和生成等多种任务，在 AMASS/3DPW/PROX 等多个 benchmark 上全面超过 VAE 和扩散类先验。

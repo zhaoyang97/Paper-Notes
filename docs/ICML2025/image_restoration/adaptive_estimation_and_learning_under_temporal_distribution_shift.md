@@ -13,6 +13,9 @@ tags:
   - "total_variation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Estimation and Learning under Temporal Distribution Shift
 
 **会议**: ICML 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 统计学习理论 / 分布偏移  
 **关键词**: distribution_shift, wavelet_denoising, nonstationary_estimation, binary_classification, total_variation  
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/](https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/)  
 
 ## 一句话总结
 

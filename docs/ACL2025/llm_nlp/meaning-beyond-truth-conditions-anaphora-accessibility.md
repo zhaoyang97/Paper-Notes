@@ -13,13 +13,17 @@ tags:
   - "LLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/meaning-beyond-truth-conditions-anaphora-accessibility/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/meaning-beyond-truth-conditions-anaphora-accessibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meaning Beyond Truth Conditions: Evaluating Discourse Level Understanding via Anaphora Accessibility
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14119](https://arxiv.org/abs/2502.14119)  
 **代码**: 无  
 **领域**: NLP理解  
-**关键词**: 篇章语义, 回指可及性, 动态语义学, 量化词作用域, LLM评估
+**关键词**: 篇章语义, 回指可及性, 动态语义学, 量化词作用域, LLM评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/meaning-beyond-truth-conditions-anaphora-accessibility/](https://papernotes.org/ACL2025/llm_nlp/meaning-beyond-truth-conditions-anaphora-accessibility/)  
 
 ## 一句话总结
 

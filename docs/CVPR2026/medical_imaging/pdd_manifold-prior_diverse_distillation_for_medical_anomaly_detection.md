@@ -13,13 +13,17 @@ tags:
   - "表示多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDD: Manifold-Prior Diverse Distillation for Medical Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_PDD_Manifold-Prior_Diverse_Distillation_for_Medical_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/OxygenLu/PDD （作者称将开源）  
 **领域**: 医学图像  
-**关键词**: 医学异常检测, 反向蒸馏, 双教师双学生, 流形统一, 表示多样性
+**关键词**: 医学异常检测, 反向蒸馏, 双教师双学生, 流形统一, 表示多样性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/](https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/)  
 
 ## 一句话总结
 本文用 Grad-CAM 分析揭示工业异常检测里好用的判别式激活图在医学图像上失效，进而提出 PDD：把冻结的 VMamba-Tiny（全局上下文先验）与 wide-ResNet50（局部结构先验）两个异构教师的特征统一到同一个高维流形，再蒸馏给两个行为互补的学生，靠多样性损失防止表示坍缩，在 HeadCT / BrainMRI / ZhangLab 上 AUROC 分别比最优基线高 11.8 / 8.5 / 2.9 个点。

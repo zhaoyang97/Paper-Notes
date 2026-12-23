@@ -13,6 +13,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifier-guided CLIP Distillation for Unsupervised Multi-label Classification
 
 **会议**: CVPR 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Dongseob Kim, Hyunjung Shim  
 **机构**: Samsung Electronics, KAIST  
 **领域**: 社会计算  
-**关键词**: CLIP, unsupervised multi-label classification, CAM, debiasing, pseudo-labels
+**关键词**: CLIP, unsupervised multi-label classification, CAM, debiasing, pseudo-labels  
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/](https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/)  
 
 ## 一句话总结
 提出 Classifier-guided CLIP Distillation（CCD），通过 CAM 引导的局部视图标签聚合和 CLIP 预测去偏两项核心技术，在完全无标注的条件下达到与全监督方法持平的多标签分类性能（VOC12 上 90.1% mAP）。

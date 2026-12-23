@@ -13,13 +13,17 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R²-Tuning: Efficient Image-to-Video Transfer Learning for Video Temporal Grounding
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.00801](https://arxiv.org/abs/2404.00801)  
 **代码**: [https://github.com/yeliudev/R2-Tuning](https://github.com/yeliudev/R2-Tuning)  
 **领域**: 视频理解  
-**关键词**: Video Temporal Grounding, CLIP, 迁移学习, 参数高效, 时序建模
+**关键词**: Video Temporal Grounding, CLIP, 迁移学习, 参数高效, 时序建模  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/](https://papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)  
 
 ## 一句话总结
 

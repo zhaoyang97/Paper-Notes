@@ -14,13 +14,17 @@ tags:
   - "标签独裁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bipartite Ranking From Multiple Labels: On Loss Versus Label Aggregation
 
 **会议**: ICML2025  
 **arXiv**: [2504.11284](https://arxiv.org/abs/2504.11284)  
 **代码**: 无  
 **领域**: 其他/学习理论  
-**关键词**: bipartite ranking, AUC, 多标签排序, loss aggregation, label aggregation, Pareto最优, 标签独裁
+**关键词**: bipartite ranking, AUC, 多标签排序, loss aggregation, label aggregation, Pareto最优, 标签独裁  
+**网页版**: [https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/](https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/)  
 
 ## 一句话总结
 

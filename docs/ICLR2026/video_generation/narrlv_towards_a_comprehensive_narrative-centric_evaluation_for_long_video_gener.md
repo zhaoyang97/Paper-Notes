@@ -13,6 +13,9 @@ tags:
   - "MLLM 问答评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NarrLV: Towards a Comprehensive Narrative-Centric Evaluation for Long Video Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **项目主页**: [https://amap-ml.github.io/NarrLV-Website/](https://amap-ml.github.io/NarrLV-Website/)  
 **领域**: 视频生成 / 评测基准  
 **关键词**: 长视频生成, 叙事评测, Benchmark, 时序叙事原子(TNA), MLLM 问答评估  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/](https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/)  
 
 ## 一句话总结
 NarrLV 提出"时序叙事原子(TNA)"作为量化叙事丰富度的基本单位，配合可任意扩展 TNA 数量的提示词套件和基于 MLLM 问答的三级渐进式评测指标，首次系统地衡量长视频生成模型"讲故事"的能力，并发现现有模型最多只能稳定表达约 2 个叙事单元。

@@ -13,6 +13,9 @@ tags:
   - "CFG-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionNFT: Online Diffusion Reinforcement with Forward Process
 
 **会议**: ICLR 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://research.nvidia.com/labs/dir/DiffusionNFT](https://research.nvidia.com/labs/dir/DiffusionNFT)  
 **领域**: 扩散模型 / 强化学习对齐  
 **关键词**: online RL, forward process, negative-aware finetuning, flow matching, CFG-free  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/](https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/)  
 
 ## 一句话总结
 提出 DiffusionNFT，一种全新的扩散模型在线 RL 范式：不在反向采样过程上做策略优化（如 GRPO），而是在前向过程上通过 flow matching 目标对正样本和负样本做对比式训练，定义隐式的策略改进方向，比 FlowGRPO 快 3-25×，且无需 CFG。

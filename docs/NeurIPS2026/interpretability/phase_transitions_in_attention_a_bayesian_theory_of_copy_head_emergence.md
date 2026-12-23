@@ -12,6 +12,9 @@ tags:
   - "贝叶斯特征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **论文**: [https://arxiv.org/abs/2606.12058](https://arxiv.org/abs/2606.12058)  
 **领域**: 其他  
 **关键词**: 注意力机制, 诱导头, 相变理论, 贝叶斯特征学习, 可解释性  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/](https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/)  
 
 ## 一句话总结
 本文提出了一种基于统计场论的注意力贝叶斯特征学习理论，将单层注意力网络在复制任务上的后验分布精确约化为低维序参量空间，从第一性原理证明了 Softmax 注意力经历一阶相变诱发复制头突现，而线性注意力则遵循二阶相变与平滑交叉的演化机制。

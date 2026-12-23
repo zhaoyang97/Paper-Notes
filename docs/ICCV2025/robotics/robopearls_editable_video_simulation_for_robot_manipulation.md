@@ -13,13 +13,17 @@ tags:
   - "仿真到现实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboPearls: Editable Video Simulation for Robot Manipulation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.22756](https://arxiv.org/abs/2506.22756)  
 **代码**: [Project Page](https://robopearls.github.io/)  
 **领域**: 机器人  
-**关键词**: 3D高斯溅射, 可编辑仿真, 机器人操作, LLM智能体, 仿真到现实
+**关键词**: 3D高斯溅射, 可编辑仿真, 机器人操作, LLM智能体, 仿真到现实  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/](https://papernotes.org/ICCV2025/robotics/robopearls_editable_video_simulation_for_robot_manipulation/)  
 
 ## 一句话总结
 

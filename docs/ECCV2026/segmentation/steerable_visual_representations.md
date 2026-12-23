@@ -13,13 +13,17 @@ tags:
   - "指代分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/steerable_visual_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/steerable_visual_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steerable Visual Representations
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.02327](https://arxiv.org/abs/2604.02327)  
 **代码**: [https://jonaruthardt.github.io/project/SteerViT](https://jonaruthardt.github.io/project/SteerViT) (项目主页)  
 **领域**: 多模态视觉表征 / 指代分割  
-**关键词**: 可操控视觉表征, 早融合, 门控交叉注意力, 冻结 ViT, 指代分割
+**关键词**: 可操控视觉表征, 早融合, 门控交叉注意力, 冻结 ViT, 指代分割  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/steerable_visual_representations/](https://papernotes.org/ECCV2026/segmentation/steerable_visual_representations/)  
 
 ## 一句话总结
 SteerViT 把轻量门控交叉注意力层交错插进冻结的 ViT（如 DINOv2）内部，让文本在视觉编码「过程中」就介入，用一个 patch 级指代分割代理任务训练，仅加 21M 参数就能让视觉特征被自然语言「操控」聚焦到任意物体，同时几乎不损失原 ViT 的表征质量，在文本条件检索、个性化物体判别、工业异常分割等任务上零样本追平甚至超过专用方法。

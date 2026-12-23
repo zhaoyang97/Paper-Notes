@@ -13,13 +13,17 @@ tags:
   - "Replay Buffer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL
 
 **会议**: ICML 2025  
 **arXiv**: [2506.13672](https://arxiv.org/abs/2506.13672)  
 **代码**: 无  
 **领域**: 强化学习 / 样本效率  
-**关键词**: 沉没成本谬误, 提前终止, Q值阈值, 梯度统计, Replay Buffer
+**关键词**: 沉没成本谬误, 提前终止, Q值阈值, 梯度统计, Replay Buffer  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/)  
 
 ## 一句话总结
 

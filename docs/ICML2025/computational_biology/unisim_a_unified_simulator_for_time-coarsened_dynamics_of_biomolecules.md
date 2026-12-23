@@ -14,13 +14,17 @@ tags:
   - "全原子模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSim: A Unified Simulator for Time-Coarsened Dynamics of Biomolecules
 
 **会议**: ICML 2025  
 **arXiv**: [2506.03157](https://arxiv.org/abs/2506.03157)  
 **代码**: [https://github.com/yaledeus/UniSim](https://github.com/yaledeus/UniSim)  
 **领域**: 分子动力学 / 计算生物学  
-**关键词**: 分子动力学, 时间粗化, 跨域预训练, 随机插值, 力引导, 全原子模拟
+**关键词**: 分子动力学, 时间粗化, 跨域预训练, 随机插值, 力引导, 全原子模拟  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/](https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/)  
 
 ## 一句话总结
 

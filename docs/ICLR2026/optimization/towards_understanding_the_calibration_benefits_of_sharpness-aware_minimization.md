@@ -13,13 +13,17 @@ tags:
   - "CSAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding the Calibration Benefits of Sharpness-Aware Minimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c0ERcCz6lD](https://openreview.net/forum?id=c0ERcCz6lD)  
 **代码**: 无  
 **领域**: 优化理论 / 模型校准 / SAM  
-**关键词**: 锐度感知最小化, 模型校准, 最大熵正则, 过自信, CSAM
+**关键词**: 锐度感知最小化, 模型校准, 最大熵正则, 过自信, CSAM  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/](https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/)  
 
 ## 一句话总结
 这篇论文从理论上证明了锐度感知最小化（SAM）之所以能缓解深度网络的"过自信"，本质是在隐式地对预测分布的负熵做正则（等价于隐式最大熵），并据此提出一个改进版 CSAM，专门压制过自信样本，在多个数据集（含 ImageNet-1K）上取得比 SAM 和各类校准方法更低的校准误差。

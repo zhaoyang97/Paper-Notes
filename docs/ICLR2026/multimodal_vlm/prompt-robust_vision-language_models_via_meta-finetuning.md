@@ -13,13 +13,17 @@ tags:
   - "Token 级学习率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Robust Vision-Language Models via Meta-Finetuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3wZ6IIwPJq](https://openreview.net/forum?id=3wZ6IIwPJq)  
 **代码**: 待确认（作者称代码将开源）  
 **领域**: 多模态VLM  
-**关键词**: 提示鲁棒性, 元学习, 双层循环, 提示加权, Token 级学习率
+**关键词**: 提示鲁棒性, 元学习, 双层循环, 提示加权, Token 级学习率  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/](https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/)  
 
 ## 一句话总结
 针对 CLIP 类视觉语言模型"换个说法 prompt 性能就大幅波动"的脆弱性，本文提出 Promise——把同一任务下语义等价的不同 prompt 模板当作元学习里的"任务"，用内外双层循环 + 自适应 prompt 加权 + Token 级学习率，学到一组对措辞不敏感的 prompt token，15 个 benchmark 上既降低了 prompt 敏感度又提升了泛化（11 数据集 base-to-new 调和均值 +1.13）。

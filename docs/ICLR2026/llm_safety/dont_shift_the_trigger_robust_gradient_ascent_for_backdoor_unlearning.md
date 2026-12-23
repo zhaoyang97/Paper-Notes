@@ -13,13 +13,17 @@ tags:
   - "文本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Shift the Trigger: Robust Gradient Ascent for Backdoor Unlearning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=voqtsqYS6j](https://openreview.net/forum?id=voqtsqYS6j)  
 **代码**: https://github.com/xingyizhao/RGA  
 **领域**: 安全  
-**关键词**: 后门遗忘, 梯度上升, 机器遗忘, 触发器漂移, 文本分类
+**关键词**: 后门遗忘, 梯度上升, 机器遗忘, 触发器漂移, 文本分类  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/](https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/)  
 
 ## 一句话总结
 作者发现用梯度上升（GA）做后门遗忘并没有真正"擦掉"触发器，而是把它的影响**搬到了另一个类别**（称为"触发器漂移"），并提出 Robust Gradient Ascent（RGA）——用一个基于 KL 散度的自适应权重在后门被中和时自动关闭梯度上升，再配 L2 锚定正则稳住优化，从而既去掉后门又不引入新的误分类。

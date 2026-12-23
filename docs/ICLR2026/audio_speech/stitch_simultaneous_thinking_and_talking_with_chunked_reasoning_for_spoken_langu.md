@@ -13,13 +13,17 @@ tags:
   - "延迟优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stitch: Simultaneous Thinking and Talking with Chunked Reasoning for Spoken Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.15375](https://arxiv.org/abs/2507.15375)  
 **代码**: [https://d223302.github.io/STITCH](https://d223302.github.io/STITCH)  
 **领域**: 音频语音  
-**关键词**: 口语模型, 思维链, 同步思考说话, 分块推理, 延迟优化
+**关键词**: 口语模型, 思维链, 同步思考说话, 分块推理, 延迟优化  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/](https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/)  
 
 ## 一句话总结
 提出 Stitch，在口语语言模型中实现"边想边说"——将无声推理 token 与语音 token 交替分块生成，利用音频播放期间的空闲算力完成推理。Stitch-S 首帧延迟与无推理基线一致，数学推理准确率提升约 15 个百分点。

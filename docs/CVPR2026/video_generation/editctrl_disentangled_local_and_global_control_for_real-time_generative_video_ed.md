@@ -13,13 +13,17 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditCtrl: Disentangled Local and Global Control for Real-Time Generative Video Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Litman_EditCtrl_Disentangled_Local_and_Global_Control_for_Real-Time_Generative_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 视频编辑 / 扩散模型  
-**关键词**: 生成式视频编辑、视频修复、局部计算、ControlNet、实时推理
+**关键词**: 生成式视频编辑、视频修复、局部计算、ControlNet、实时推理  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/](https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/)  
 
 ## 一句话总结
 EditCtrl 在冻结的文生视频扩散模型上挂两个轻量 adapter——只处理掩码内 token 的「局部上下文编码器」+ 只看降采样背景的「时序全局上下文嵌入器」，让计算量随编辑区域大小（而非视频分辨率）线性缩放，从而在 4K 视频上实现实时、多区域、可向未来帧传播的生成式编辑，比同类方法省约 10× 算力还略微提升质量。

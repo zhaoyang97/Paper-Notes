@@ -13,13 +13,17 @@ tags:
   - "动量迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1263/)  
 **代码**: [https://github.com/jins7/LatentEvolve](https://github.com/jins7/LatentEvolve)  
 **领域**: LLM Agent  
-**关键词**: 测试时扩展, 隐空间推理, 互补学习系统, 自进化智能体, 动量迁移
+**关键词**: 测试时扩展, 隐空间推理, 互补学习系统, 自进化智能体, 动量迁移  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/](https://papernotes.org/EMNLP2026/llm_agent/latentevolve_self_evolving_test_time_scaling_in_llms_via_latent_trajector/)  
 
 ## 一句话总结
 受认知科学互补学习系统（CLS）启发，LatentEvolve 通过海马体式的“白昼”情景检索与动量迁移、以及新皮层式的“黑夜”紧凑模型参数整合，构建了无需真实标签即可在测试时持续自进化的隐空间测试时扩展框架。

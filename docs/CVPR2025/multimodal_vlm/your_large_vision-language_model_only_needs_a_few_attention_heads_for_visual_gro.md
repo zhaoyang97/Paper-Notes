@@ -13,13 +13,17 @@ tags:
   - "LVLM可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Large Vision-Language Model Only Needs a Few Attention Heads for Visual Grounding
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.06287](https://arxiv.org/abs/2503.06287)  
 **代码**: 无（项目页待确认）  
 **领域**: 多模态VLM  
-**关键词**: 视觉定位、注意力头发现、无训练方法、定位头、LVLM可解释性
+**关键词**: 视觉定位、注意力头发现、无训练方法、定位头、LVLM可解释性  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/](https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/)  
 
 ## 一句话总结
 发现冻结 LVLM 中天然存在少量"定位头"（localization heads）持续捕捉文本语义对应的物体位置，仅用 3 个注意力头的注意力图即可实现超越微调 LISA-7B 的无训练视觉定位，RefCOCO val 达 86.5%。

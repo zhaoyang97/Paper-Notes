@@ -13,6 +13,9 @@ tags:
   - "表征基本单元"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Atoms of Large Language Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ChenhuiHu/towards_atoms  
 **领域**: 可解释性 / 机理解释  
 **关键词**: 原子理论, 稀疏自编码器, 表征几何, 单义性, 表征基本单元  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/](https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/)  
 
 ## 一句话总结
 论文为大语言模型的"基本表征单元"给出第一个形式定义——原子（atoms），用一种非欧几里得的"原子内积"刻画 LLM 隐藏表征的内蕴几何，证明阈值激活 SAE 在适当条件下可以精确恢复原子集合，并在 Gemma2 / Llama3.1 上实测出 $R^2\approx 99.9\%$、稳定性 $q^\*\approx 99.85\%$ 的近理想原子。

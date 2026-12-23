@@ -13,13 +13,17 @@ tags:
   - "复杂度类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07378](https://arxiv.org/abs/2511.07378)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: CoT理论, 长度泛化, 注意力集中, 状态追踪, 复杂度类
+**关键词**: CoT理论, 长度泛化, 注意力集中, 状态追踪, 复杂度类  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/](https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/)  
 
 ## 一句话总结
 从优化理论角度证明了一层 Transformer 通过梯度下降在合成状态追踪任务上能学会 CoT 推理并实现长度泛化，首次为常数深度 Transformer 学习 $\mathsf{NC}^1$-complete 问题（超越之前局限于 $\mathsf{TC}^0$ 的理论）提供了收敛保证。

@@ -14,6 +14,9 @@ tags:
   - "收敛性保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incomplete Data, Complete Dynamics: A Diffusion Approach
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 科学计算 / 物理动力学 / 扩散模型  
 **关键词**: 扩散模型, 缺失数据, 物理动力学, 数据补全, 条件生成, 收敛性保证  
+**网页版**: [https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/](https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/)  
 
 ## 一句话总结
 提出一个**只用不完整观测就能训练**的条件扩散框架：通过按观测分布结构设计的「上下文-查询」划分策略，让扩散模型在从未见过完整样本的情况下，逼近真实完整数据的条件期望，并给出渐近收敛的理论保证，在流体、气象等稀疏物理观测上显著优于现有补全方法。

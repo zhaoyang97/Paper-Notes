@@ -13,6 +13,9 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Memorization in Text-to-Image Diffusion via Region-Aware Prompt Augmentation and Multimodal Copy Detection
 
 **会议**: CVPR2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: 待确认  
 **领域**: 目标检测  
 **关键词**: 扩散模型, 记忆化缓解, Prompt增强, 复制检测, 多模态融合  
-**机构**: 西澳大利亚大学, 墨尔本大学, Curtin大学
+**机构**: 西澳大利亚大学, 墨尔本大学, Curtin大学  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/](https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/)  
 
 ## 一句话总结
 提出 RAPTA（训练时基于目标检测的区域感知 prompt 变体增强）和 ADMCD（推理时三流注意力融合的多模态复制检测），从缓解和检测两个角度端到端地应对文生图扩散模型的训练数据记忆化问题。

@@ -13,13 +13,17 @@ tags:
   - "safety primer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafePath: Preventing Harmful Reasoning in Chain-of-Thought via Early Alignment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14667](https://arxiv.org/abs/2505.14667)  
 **代码**: [GitHub](https://ai-isl.github.io/safepath)  
 **领域**: AI安全 / LLM推理  
-**关键词**: LRM safety, chain-of-thought, safety alignment, jailbreak defense, safety primer
+**关键词**: LRM safety, chain-of-thought, safety alignment, jailbreak defense, safety primer  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/](https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/)  
 
 ## 一句话总结
 提出 SafePath，仅在推理开始处微调 8 个 token 的"Safety Primer"（"Let's think about safety first"），即可有效引导 LRM 走向安全推理路径，在 DeepSeek-R1-Distill 上减少 90% 有害输出且仅需 Direct Refusal 1/296 的训练计算量。

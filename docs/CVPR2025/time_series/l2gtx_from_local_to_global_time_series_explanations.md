@@ -13,13 +13,17 @@ tags:
   - "event-based explanations"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2GTX: From Local to Global Time Series Explanations
 
 **会议**: CVPR2025 (xAI-2026 / Springer proceedings)  
 **arXiv**: [2603.13065](https://arxiv.org/abs/2603.13065)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: explainable AI, time series classification, global explanations, model-agnostic, event-based explanations
+**关键词**: explainable AI, time series classification, global explanations, model-agnostic, event-based explanations  
+**网页版**: [https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/](https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/)  
 
 ## 一句话总结
 L2GTX 提出一种完全模型无关的时间序列分类全局解释方法，通过聚合 LOMATCE 产生的参数化时间事件原语（PEPs）构建类级全局解释，在六个基准数据集上保持稳定的全局忠实度（R²）。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionPro: A Precise Motion Controller for Image-to-Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.20287](https://arxiv.org/abs/2505.20287)  
 **代码**: [https://github.com/zhw-zhang/MotionPro-page](https://github.com/zhw-zhang/MotionPro-page)  
 **领域**: 视频生成  
-**关键词**: 图像到视频生成, 运动控制, 区域轨迹, 运动掩码, 扩散模型
+**关键词**: 图像到视频生成, 运动控制, 区域轨迹, 运动掩码, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/](https://papernotes.org/CVPR2025/video_generation/motionpro_a_precise_motion_controller_for_image-to-video_generation/)  
 
 ## 一句话总结
 

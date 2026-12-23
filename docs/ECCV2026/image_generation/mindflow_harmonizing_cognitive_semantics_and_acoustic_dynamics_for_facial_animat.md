@@ -13,13 +13,17 @@ tags:
   - "选择性声学注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindFlow: Harmonizing Cognitive Semantics and Acoustic Dynamics for Facial Animation Generation in Dyadic Conversations
 
 **会议**: ECCV2026  
 **arXiv**: [2606.27779](https://arxiv.org/abs/2606.27779)  
 **代码**: [https://harryxd2018.github.io/MindFlow/](https://harryxd2018.github.io/MindFlow/) (项目页)  
 **领域**: 数字人 / 图像生成  
-**关键词**: 面部动画, 双人对话, 腹侧-背侧双通路, 流匹配, 选择性声学注入
+**关键词**: 面部动画, 双人对话, 腹侧-背侧双通路, 流匹配, 选择性声学注入  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/](https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/)  
 
 ## 一句话总结
 MindFlow 受神经科学腹侧-背侧双通路模型启发，将双人对话中的面部动画生成解耦为认知语义理解（Ventral 模块）与反射性运动生成（Dorsal 模块）两条协同通路，通过 Chunk-State 方法从音频块中提取细粒度情感状态并指导流匹配网络生成高保真面部动画。

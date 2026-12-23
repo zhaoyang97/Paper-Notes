@@ -13,6 +13,9 @@ tags:
   - "LLM标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrankenMotion: Part-level Human Motion Generation and Composition
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://coral79.github.io/frankenmotion/ （项目页，代码与数据称发表后开源）  
 **领域**: 人体理解 / 人体运动生成  
 **关键词**: 人体运动生成, 部位级控制, 时空组合, 扩散模型, LLM标注  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/](https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/)  
 
 ## 一句话总结
 针对文本到人体运动生成"只能整段或动作级控制、管不了单个身体部位"的痛点，本文先用 LLM 智能体（FrankenAgent）把已有 mocap 数据集自动标注成"序列 / 原子动作 / 身体部位"三级、且时间对齐的细粒度数据集 FrankenStein，再训练一个基于扩散模型的 FrankenMotion，让每个身体部位由各自的逐帧文本提示驱动，从而能组合出训练中没见过的复杂动作（如"坐着同时抬左臂"）。

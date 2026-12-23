@@ -13,13 +13,17 @@ tags:
   - "内存受限推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpiCache: Episodic KV Cache Management for Long-Term Conversation on Resource-Constrained Environments
 
 **会议**: ICML 2026  
 **arXiv**: [2509.17396](https://arxiv.org/abs/2509.17396)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: KV缓存压缩, 长对话, 情节式管理, 分块预填充, 内存受限推理
+**关键词**: KV缓存压缩, 长对话, 情节式管理, 分块预填充, 内存受限推理  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/](https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/)  
 
 ## 一句话总结
 提出 EpiCache，一个免训练的 KV 缓存管理框架，通过分块预填充控制内存上限、情节式聚类保留话题相关上下文、层级敏感度感知的预算分配优化层间缓存分配，在三个长对话 QA 基准上以 4-6 倍压缩率达到接近全缓存精度，并将峰值内存降低 3.7 倍。

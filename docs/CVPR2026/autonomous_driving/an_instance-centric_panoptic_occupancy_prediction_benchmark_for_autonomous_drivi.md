@@ -13,13 +13,17 @@ tags:
   - "占据数据集质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Instance-Centric Panoptic Occupancy Prediction Benchmark for Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27238](https://arxiv.org/abs/2603.27238)  
 **代码**: [https://mias.group/CarlaOcc](https://mias.group/CarlaOcc)  
 **领域**: 自动驾驶  
-**关键词**: 全景占据预测, 3D Mesh库, CARLA仿真, 实例级标注, 占据数据集质量
+**关键词**: 全景占据预测, 3D Mesh库, CARLA仿真, 实例级标注, 占据数据集质量  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/](https://papernotes.org/CVPR2026/autonomous_driving/an_instance-centric_panoptic_occupancy_prediction_benchmark_for_autonomous_drivi/)  
 
 ## 一句话总结
 提出ADMesh（15K+高质量3D模型库）和CarlaOcc（10万帧、0.05m精度的全景占据数据集），首次为自动驾驶3D全景占据预测提供实例级标注和物理一致的地面真值，并引入占据质量评估指标和系统基准测试。

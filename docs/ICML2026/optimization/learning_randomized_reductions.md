@@ -13,6 +13,9 @@ tags:
   - "LLM 智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Randomized Reductions
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ferhaterata/learning-randomized-reductions (有)  
 **领域**: 优化 / 神经符号学习 / 符号回归  
 **关键词**: 随机自归约, 自校正程序, 神经符号, 符号回归, LLM 智能体  
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/](https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/)  
 
 ## 一句话总结
 本文把"发现某个函数 $f$ 的随机自归约 (RSR)"这一沉寂四十年的人工任务，形式化成一个带相关采样的学习问题，并构建了 Bitween 框架：先用稀疏线性回归在固定查询集 $\{x+r, x-r, x \cdot r, x, r\}$ 内挖掘 RSR，再让 LLM 智能体在更大的查询函数空间里搜索，最终在 80 个数学/ML 函数构成的 RSR-Bench 上把 RSR 覆盖率从 54% 推到 80%，并首次给出 sigmoid 的 RSR 表达式。

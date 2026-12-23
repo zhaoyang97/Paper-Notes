@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softplus Attention with Re-weighting Boosts Length Extrapolation in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2501.13428](https://arxiv.org/abs/2501.13428)  
 **代码**: 论文未明确给出（实验基于 GPT-2 small + RoPE 复现）  
 **领域**: LLM 效率 / 注意力机制 / 长度外推  
-**关键词**: Softmax 替代, Softplus 注意力, 长度外推, 注意力锐化, attention sink
+**关键词**: Softmax 替代, Softplus 注意力, 长度外推, 注意力锐化, attention sink  
+**网页版**: [https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/](https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/)  
 
 ## 一句话总结
 作者把传统 Softmax attention 解构为"非负化 + L1 归一化"两个独立部件，证明真正关键的是 L1 归一化而非指数，于是用 Softplus + 动态长度尺度因子换掉指数得到 LSSA，再用一次幂函数式"重权"对注意力锐化，得到的 LSSAR 在 16× 训练长度上几乎保持 validation loss 不变，并能让 GPT-109M 从轨迹数据中"重新发现"牛顿万有引力定律。

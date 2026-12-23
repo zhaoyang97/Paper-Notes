@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12876](https://arxiv.org/abs/2605.12876)  
 **代码**: 论文未明确公开  
 **领域**: 多模态 VLM / 对抗鲁棒 / Certified Robustness  
-**关键词**: Randomized Smoothing、Neyman–Pearson、多模态安全过滤、混合扰动认证、prompt injection
+**关键词**: Randomized Smoothing、Neyman–Pearson、多模态安全过滤、混合扰动认证、prompt injection  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/](https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/)  
 
 ## 一句话总结
 本文把随机平滑（RS）从"只支持单一连续或离散输入"扩展到"离散 token + 连续图像"的混合扰动场景，通过一个混合 Neyman–Pearson 分析得到一个**一维、连续、可逆**的似然比 CDF，从而把原本组合爆炸的离散 knapsack 问题变成可解的根求解问题，并在 LLaVA-Guard 多模态安全过滤上给出首个针对"图文联合不安全"的 model-agnostic 证书。

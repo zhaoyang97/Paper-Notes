@@ -13,6 +13,9 @@ tags:
   - "状态空间模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gamba: Mamba-based Graph Convolutional Network with Dynamic Graph Topology Learning for Action Recognition
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/RCEricZhou/Gamba  
 **领域**: 视频理解  
 **关键词**: 骨架动作识别、Mamba、图卷积网络、动态图拓扑、状态空间模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/](https://papernotes.org/CVPR2026/video_understanding/gamba_mamba-based_graph_convolutional_network_with_dynamic_graph_topology_learni/)  
 
 ## 一句话总结
 针对"直接把 GCN 和 Mamba 堆在一起会让 Mamba 沿着物理上不相邻的关节顺序乱扫"这一问题，Gamba 先用一个节点分类模块把骨架关节按运动类别重排成对 Mamba 友好的序列，再用单向扫描的状态空间模型同时建模类内局部与类间全局关系，配合 Mamba-TCN 做时序建模，在 NTU RGB+D 60/120 与 NW-UCLA 上以更低的自注意力开销刷到 SOTA。

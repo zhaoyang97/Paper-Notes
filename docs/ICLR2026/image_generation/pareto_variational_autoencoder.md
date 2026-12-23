@@ -13,12 +13,16 @@ tags:
   - "VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto Variational Autoencoder
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s5a8zBPFfe](https://openreview.net/forum?id=s5a8zBPFfe)  
 **领域**: 生成模型 / 变分自编码器  
-**关键词**: 重尾分布、对称 Pareto、γ-power 散度、信息几何、VAE
+**关键词**: 重尾分布、对称 Pareto、γ-power 散度、信息几何、VAE  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/](https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/)  
 
 ## 一句话总结
 针对高斯 VAE 低估尾部概率、过度正则化潜空间的问题，本文提出一种基于 $\ell_1$ 范数的多元重尾分布——对称 Pareto（symPareto），并用信息几何里的 γ-power 散度替换 KL 散度，构造出有闭式损失的 ParetoVAE，在图度数重建、词频分析、图像去噪等重尾任务上显著优于高斯/Laplace/t 分布的 VAE。

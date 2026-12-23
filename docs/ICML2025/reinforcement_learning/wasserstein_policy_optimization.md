@@ -13,13 +13,17 @@ tags:
   - "连续动作空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wasserstein Policy Optimization
 
 **会议**: ICML2025  
 **arXiv**: [2505.00663](https://arxiv.org/abs/2505.00663)  
 **代码**: [google-deepmind/acme](https://github.com/google-deepmind/acme)  
 **领域**: 策略优化 / 强化学习 / 连续控制  
-**关键词**: Wasserstein梯度流, 策略梯度, 最优传输, Actor-Critic, 连续动作空间
+**关键词**: Wasserstein梯度流, 策略梯度, 最优传输, Actor-Critic, 连续动作空间  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/](https://papernotes.org/ICML2025/reinforcement_learning/wasserstein_policy_optimization/)  
 
 ## 一句话总结
 

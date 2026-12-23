@@ -14,6 +14,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion-R1: Enhancing Motion Generation with Decomposed Chain-of-Thought and RL Binding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [https://motion-r1.github.io/](https://motion-r1.github.io/)  
 **领域**: 人体理解 / 文本到动作生成（Text-to-Motion）  
 **关键词**: 文本到动作生成, 分解式思维链, 强化学习, GRPO, 多模态对齐, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/](https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/)  
 
 ## 一句话总结
 Motion-R1 把"分解式思维链（Decomposed CoT）数据引擎"和"RL Binding"两件事拼在一起：前者用 LLM 把一句高层指令拆成有时序/因果关系的子动作链条，喂给 LLM 做冷启动 SFT；后者用 GRPO 把"动作相似度 + 语义相似度 + 格式"直接做成奖励，不再依赖昂贵的人工偏好标注，从而生成既符合语义又流畅真实的 3D 人体动作。

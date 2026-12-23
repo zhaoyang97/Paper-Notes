@@ -13,13 +13,17 @@ tags:
   - "Newton-Schulz"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Transformers Implicitly Discover Unified Numerical Algorithms
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19702](https://arxiv.org/abs/2509.19702)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: in-context learning, linear transformer, numerical algorithm discovery, matrix completion, Newton-Schulz
+**关键词**: in-context learning, linear transformer, numerical algorithm discovery, matrix completion, Newton-Schulz  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/](https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/)  
 
 ## 一句话总结
 训练线性 Transformer 执行矩阵块补全任务后，通过权重代数分析发现模型在三种完全不同的计算约束（集中式、分布式、计算受限）下隐式收敛到同一个双行迭代更新规则 EAGLE，该规则具有二阶收敛性且依赖条件数仅为对数级别。

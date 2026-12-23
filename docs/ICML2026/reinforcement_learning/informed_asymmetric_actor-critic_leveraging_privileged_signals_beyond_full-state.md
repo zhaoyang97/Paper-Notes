@@ -13,13 +13,17 @@ tags:
   - "信息量准则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Informed Asymmetric Actor-Critic: Leveraging Privileged Signals Beyond Full-State Access
 
 **会议**: ICML2026  
 **arXiv**: [2509.26000](https://arxiv.org/abs/2509.26000)  
 **代码**: https://github.com/EbiDa/informed-asymmetric-a2c  
 **领域**: 强化学习 / 部分可观测 / Actor-Critic  
-**关键词**: 非对称 actor-critic, 特权信息, POMDP, 无偏策略梯度, 信息量准则
+**关键词**: 非对称 actor-critic, 特权信息, POMDP, 无偏策略梯度, 信息量准则  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/](https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/)  
 
 ## 一句话总结
 本文把"非对称 actor-critic"从"critic 必须看到完整环境状态"放宽为"critic 可以看任意状态相关的特权信号"，证明任何这类信号都给出无偏策略梯度，并进一步提出两个判断"哪个特权信号最有用"的信息量检验，实验证明精挑的部分特权信号能在用更少状态信息的前提下追平甚至超过用全状态的非对称基线。

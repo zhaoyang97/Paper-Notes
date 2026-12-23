@@ -13,12 +13,16 @@ tags:
   - "过拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve and Personalize: Personalized Text-to-Image Diffusion Models without Distributional Drift
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2ge1Y6DWPw](https://openreview.net/forum?id=2ge1Y6DWPw)  
 **领域**: 扩散模型 / 个性化生成  
-**关键词**: 个性化生成, 文本到图像扩散, 分布保持, Lipschitz 正则, 过拟合
+**关键词**: 个性化生成, 文本到图像扩散, 分布保持, Lipschitz 正则, 过拟合  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/](https://papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/)  
 
 ## 一句话总结
 针对个性化文生图微调时"模型只会复刻参考图、忽略 prompt"的过拟合问题，本文证明现有目标函数在原理上无法保住预训练分布，转而提出一个基于 Lipschitz 连续性的正则项——本质上是对参数偏移量做 L2 约束——既保住了原模型的生成能力，又把训练时间砍掉一半以上。

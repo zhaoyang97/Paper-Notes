@@ -13,13 +13,17 @@ tags:
   - "Gram 矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Gradient Volume to Shapley Fairness: Towards Fair Multi-Task Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2PdLKGdtqW](https://openreview.net/forum?id=2PdLKGdtqW)  
 **代码**: 见论文补充材料（supplementary material）  
 **领域**: 优化 / 多任务学习  
-**关键词**: 多任务学习, 梯度冲突, Shapley 值, 公平优化, Gram 矩阵
+**关键词**: 多任务学习, 梯度冲突, Shapley 值, 公平优化, Gram 矩阵  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/](https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/)  
 
 ## 一句话总结
 针对多任务学习里梯度冲突导致"强任务霸占更新方向、弱任务被反复牺牲"的不公平问题，本文提出 SVFair：用归一化梯度张成的平行多面体体积（Gram 行列式）当 Shapley 合作博弈的效用函数，单次前向就能算出每个任务梯度偏离整体的程度，并据此重新分配更新权重，在监督学习和强化学习多个基准上同时拿到最好的 MR 和 $\Delta m\%$。

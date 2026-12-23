@@ -13,13 +13,17 @@ tags:
   - "近端梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LRDUN: A Low-Rank Deep Unfolding Network for Efficient Spectral Compressive Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_LRDUN_A_Low-Rank_Deep_Unfolding_Network_for_Efficient_Spectral_Compressive_CVPR_2026_paper.html)  
 **代码**: https://github.com/huang-he99/LRDUN  
 **领域**: 图像恢复 / 光谱压缩成像 / 深度展开网络  
-**关键词**: 高光谱重建, CASSI, 低秩分解, 深度展开, 近端梯度下降
+**关键词**: 高光谱重建, CASSI, 低秩分解, 深度展开, 近端梯度下降  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/](https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/)  
 
 ## 一句话总结
 把高光谱图像（HSI）的低秩分解 $X=A\times_3 E$ 直接嵌进 CASSI 的成像（感知）模型，让网络不再去重建整块高维数据立方体，而是交替求解维度低得多的「光谱基 $E$」和「空间子空间图 $A$」两个子问题；据此把近端梯度下降（PGD）展开成 LRDUN，并用 GFUM 解耦物理秩与特征维度，在 KAIST 上以 30.58 GFLOPs 的代价拿到 40.96 dB 的 SOTA PSNR，算力比同档方法低一截。

@@ -13,13 +13,17 @@ tags:
   - "保真度-感知质量权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTI: Dynamic Trajectory Initialization for Generative Face Video Super-Resolution
 
 **会议**: ECCV2026  
 **arXiv**: [2606.29198](https://arxiv.org/abs/2606.29198)  
 **代码**: [https://github.com/MediaX-SJTU/DTI](https://github.com/MediaX-SJTU/DTI)  
 **领域**: 图像生成 / 人脸视频超分  
-**关键词**: 人脸视频超分辨率, 扩散模型, 动态轨迹初始化, 判别式引导, 保真度-感知质量权衡
+**关键词**: 人脸视频超分辨率, 扩散模型, 动态轨迹初始化, 判别式引导, 保真度-感知质量权衡  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/](https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/)  
 
 ## 一句话总结
 

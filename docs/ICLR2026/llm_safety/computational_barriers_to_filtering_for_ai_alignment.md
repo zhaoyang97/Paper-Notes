@@ -13,13 +13,17 @@ tags:
   - "不可能性结果"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computational Barriers to Filtering for AI Alignment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CwoM9T55lG](https://openreview.net/forum?id=CwoM9T55lG)  
 **代码**: 待确认  
 **领域**: AI 安全 / 对齐理论 / 密码学  
-**关键词**: 安全过滤器, 越狱攻击, 时间锁谜题, 计算不可区分性, 不可能性结果
+**关键词**: 安全过滤器, 越狱攻击, 时间锁谜题, 计算不可区分性, 不可能性结果  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/](https://papernotes.org/ICLR2026/llm_safety/computational_barriers_to_filtering_for_ai_alignment/)  
 
 ## 一句话总结
 这篇论文用密码学证明：当安全过滤器的算力严格弱于被监管的 LLM 时，无论过滤输入 prompt 还是过滤输出，都存在「可证明无法被高效过滤器识别、却能可靠诱发 LLM 有害行为」的对抗 prompt，因此**纯外部（黑盒）过滤无法保证对齐**，监管必须触及模型权重内部。

@@ -13,13 +13,17 @@ tags:
   - "NER"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Use XML: Revisiting Joint Translation and Label Projection
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.12021](https://arxiv.org/abs/2603.12021)  
 **代码**: [https://github.com/thennal10/LabelPigeon](https://github.com/thennal10/LabelPigeon)  
 **领域**: 多语言翻译 / 跨语言迁移  
-**关键词**: 标签投影, XML标记, 联合翻译, 跨语言迁移, NER
+**关键词**: 标签投影, XML标记, 联合翻译, 跨语言迁移, NER  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/](https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/)  
 
 ## 一句话总结
 

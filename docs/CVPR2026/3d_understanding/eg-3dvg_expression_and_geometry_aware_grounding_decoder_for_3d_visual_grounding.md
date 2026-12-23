@@ -13,6 +13,9 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EG-3DVG: Expression and Geometry Aware Grounding Decoder for 3D Visual Grounding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Gwan9Wook/EG3DVG  
 **领域**: 3D表示与场景理解  
 **关键词**: 3D视觉定位, 跨模态对齐, 几何感知注意力, 对比学习, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/)  
 
 ## 一句话总结
 EG-3DVG 在 3D 视觉定位的 grounding decoder 里塞进两个互补的注意力模块——把 3D 位置注进文本 token 的 PECA、按几何关系筛选视觉 token 的 GMA——再配一个区分同类干扰物的表达式对比学习 ECL，针对性修掉"文图错位 / 同类混淆 / 几何推理错误"三类失败，在 ScanRefer 和 SR3D/NR3D 的检测框定位与掩码预测上都刷到 SOTA。

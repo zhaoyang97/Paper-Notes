@@ -13,6 +13,9 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models
 
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/vnht/uncommit](https://github.com/vnht/uncommit)  
 **领域**: 安全  
 **关键词**: 事实幻觉、选择性作答、行为遗忘、表征子空间、LoRA  
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/](https://papernotes.org/AAAI2027/llm_safety/uncommit_unlearning_overcommitment_to_reduce_hallucinations_in_large_language_mo/)  
 
 ## 一句话总结
 

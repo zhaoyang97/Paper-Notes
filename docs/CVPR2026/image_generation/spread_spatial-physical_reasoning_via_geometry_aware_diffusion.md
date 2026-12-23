@@ -13,13 +13,17 @@ tags:
   - "几何感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPREAD: Spatial-Physical REasoning via geometry Aware Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SPREAD_Spatial-Physical_REasoning_via_geometry_Aware_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/L-avenir/SPREAD  
 **领域**: 扩散模型 / 3D视觉  
-**关键词**: 3D场景生成, 引导扩散, 图transformer, 物理合理性, 几何感知
+**关键词**: 3D场景生成, 引导扩散, 图transformer, 物理合理性, 几何感知  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/](https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/)  
 
 ## 一句话总结
 SPREAD 把"物体怎么摆才符合物理"做成一个引导扩散框架：用图 transformer 同时编码空间关系图和物理关系图，在每一步去噪时通过几何感知 Perceiver 直接"看"到带噪网格之间的碰撞与穿插，并在推理阶段用碰撞 / 重力 / 支撑三路可微引导把物体推到物理一致的位姿，从而生成在 Isaac Sim 里仿真也几乎不塌的、可直接用于具身 AI 的 3D 室内场景。

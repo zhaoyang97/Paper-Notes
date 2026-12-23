@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trie-Aware Transformers for Generative Recommendation
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=oxoJ8MqY3p](https://openreview.net/forum?id=oxoJ8MqY3p)  
 **论文**: [https://arxiv.org/abs/2602.21677](https://arxiv.org/abs/2602.21677)  
 **领域**: 推荐系统  
-**关键词**: 生成式推荐 / 前缀树 / 位置编码 / 自回归模型 / 层次量化
+**关键词**: 生成式推荐 / 前缀树 / 位置编码 / 自回归模型 / 层次量化  
+**网页版**: [https://papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/](https://papernotes.org/NeurIPS2026/recommender/trie-aware_transformers_for_generative_recommendation/)  
 
 ## 一句话总结
 针对现有生成式推荐模型将层次语义 ID 展平为一维序列而忽略前缀树拓扑的缺陷，本文提出模型无关且零超参的 TrieRec，通过结构感知绝对位置编码（TAE）聚合前缀路径消除语义歧义，并借助拓扑感知相对位置编码（TRE）注入基于最近公共祖先的注意力偏置，在三大主流骨干模型上取得平均 8.83% 的相对增益。

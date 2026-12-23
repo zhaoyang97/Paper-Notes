@@ -14,13 +14,17 @@ tags:
   - "布尔函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Testing Fourier Sparsity via Implicit Sensing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upsp6XeJpN](https://openreview.net/forum?id=upsp6XeJpN)  
 **代码**: 无  
 **领域**: 学习理论 / 稀疏傅里叶 / 性质测试  
-**关键词**: 傅里叶稀疏性, 性质测试, 压缩感知, 通信复杂度, 布尔函数
+**关键词**: 傅里叶稀疏性, 性质测试, 压缩感知, 通信复杂度, 布尔函数  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/](https://papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/)  
 
 ## 一句话总结
 本文研究"布尔函数是否傅里叶稀疏"的性质测试问题：给定对 $f:\mathbb{F}_2^n\to\{-1,+1\}$ 的查询访问，判断它到底是 $s$-傅里叶稀疏，还是在汉明距离下远离任何 $s$-稀疏函数。作者在算法侧给出查询复杂度 $\tilde O(s^4)$ 的非自适应 tester（与维度 $n$ 无关），在下界侧证明任何 tester 至少需要 $\Omega(s)$ 次查询，两端都大幅改进了 Gopalan 等人（2011）的 $\tilde O(s^{14})$ 上界与 $\Omega(\sqrt s)$ 下界。

@@ -13,13 +13,17 @@ tags:
   - "多时间尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.02425](https://arxiv.org/abs/2512.02425)  
 **代码**: [https://worldmm.github.io](https://worldmm.github.io)  
 **领域**: 视频理解 / LLM Agent / 长视频推理  
-**关键词**: 多模态记忆、长视频理解、自适应检索、知识图谱、多时间尺度
+**关键词**: 多模态记忆、长视频理解、自适应检索、知识图谱、多时间尺度  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/](https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/)  
 
 ## 一句话总结
 提出 WorldMM，一个基于多模态记忆的视频推理 agent，构建情景记忆（多时间尺度文本知识图）、语义记忆（持续更新的关系知识图）和视觉记忆（帧级检索库）三类互补记忆，通过自适应多轮检索 agent 动态选择最相关的记忆源和时间粒度，在五个长视频 QA 基准上平均超越前 SOTA 8.4%。

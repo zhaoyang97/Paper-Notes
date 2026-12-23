@@ -14,13 +14,17 @@ tags:
   - "能力分级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Face-Human-Bench: A Comprehensive Benchmark of Face and Human Understanding for Multi-modal Assistants
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.01243](https://arxiv.org/abs/2501.01243)  
 **代码**: [项目主页](https://face-human-bench.github.io/)  
 **领域**: 多模态基准 / 人脸人体理解  
-**关键词**: 多模态大模型, 基准评测, 人脸理解, 人体理解, MLLM, 能力分级
+**关键词**: 多模态大模型, 基准评测, 人脸理解, 人体理解, MLLM, 能力分级  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/](https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/)  
 
 ## 一句话总结
 提出 Face-Human-Bench，首个系统评估多模态大模型人脸与人体理解能力的基准，包含三级能力分类体系（2个L1 × 10个L2 × 18个L3），开发集与测试集各 1800 题，支持中英双语，评测 25 个主流 MLLM 并揭示其与专家模型的显著差距。

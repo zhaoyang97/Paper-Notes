@@ -12,13 +12,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2511.05541](https://arxiv.org/abs/2511.05541)  
 **代码**: [github.com/AI4LIFE-GROUP/temporal-saes](https://github.com/AI4LIFE-GROUP/temporal-saes)  
 **领域**: 模型压缩 / 可解释性  
-**关键词**: 稀疏自编码器, 时间一致性, 语义解耦, 对比学习, 可解释性
+**关键词**: 稀疏自编码器, 时间一致性, 语义解耦, 对比学习, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/](https://papernotes.org/ICLR2026/interpretability/temporal_sparse_autoencoders_leveraging_the_sequential_nature_of_language_for_in/)  
 
 ## 一句话总结
 

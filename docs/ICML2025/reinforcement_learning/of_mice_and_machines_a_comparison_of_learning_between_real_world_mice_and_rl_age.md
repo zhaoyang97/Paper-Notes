@@ -13,13 +13,17 @@ tags:
   - "经验回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/of_mice_and_machines_a_comparison_of_learning_between_real_world_mice_and_rl_age/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/of_mice_and_machines_a_comparison_of_learning_between_real_world_mice_and_rl_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Of Mice and Machines: A Comparison of Learning Between Real World Mice and RL Agents
 
 **会议**: ICML2025  
 **arXiv**: [2505.12204](https://arxiv.org/abs/2505.12204)  
 **代码**: 待确认  
 **领域**: 强化学习  
-**关键词**: 生物启发RL, 风险规避, 捕食者-猎物, Q值方差, 经验回放
+**关键词**: 生物启发RL, 风险规避, 捕食者-猎物, Q值方差, 经验回放  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/of_mice_and_machines_a_comparison_of_learning_between_real_world_mice_and_rl_age/](https://papernotes.org/ICML2025/reinforcement_learning/of_mice_and_machines_a_comparison_of_learning_between_real_world_mice_and_rl_age/)  
 
 ## 一句话总结
 

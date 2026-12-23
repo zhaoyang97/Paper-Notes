@@ -13,13 +13,17 @@ tags:
   - "验证机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Reasoning for Machine Translation: Synthetic Data Generation over Thinking Tokens
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1302/)  
 **代码**: [https://github.com/ArmelRandy/llm-reasoning-mt](https://github.com/ArmelRandy/llm-reasoning-mt)  
 **领域**: LLM安全  
-**关键词**: 大语言模型推理, 机器翻译, 思维链蒸馏, 合成数据增强, 验证机制
+**关键词**: 大语言模型推理, 机器翻译, 思维链蒸馏, 合成数据增强, 验证机制  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/](https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/)  
 
 ## 一句话总结
 本文系统评估了通用大推理模型在机器翻译中的思考 token 价值，证实通用思考过程不仅未提升翻译质量反而带来额外推理开销，并提出利用模块化翻译策略合成包含候选译文的高质量中间轨迹，揭示出性能增益源自中间翻译片段而非周围推理文本，最终证明利用教师模型清洗目标译文或扩充平行语料远胜于蒸馏思考过程。

@@ -13,6 +13,9 @@ tags:
   - "安全通信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Content-Preserving Secure Linguistic Steganography
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM/NLP  
 **关键词**: 语言隐写术, 内容保持, 掩码语言模型, 分布变换, 安全通信  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/](https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/)  
 
 ## 一句话总结
 提出首个内容保持型语言隐写术范式CLstega，通过微调掩码语言模型（MLM）来可控地变换预测分布，将秘密信息嵌入到不做任何修改的原始文本中，实现了100%提取成功率和近乎完美的安全性（隐写分析检测准确率接近随机猜测的0.5）。

@@ -13,6 +13,9 @@ tags:
   - "真实世界场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldSense: Evaluating Real-World Omnimodal Understanding for Multimodal LLMs
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://jaaackhongggg.github.io/WorldSense)  
 **代码**: https://github.com/jaaackhongggg/WorldSense (项目页)  
 **领域**: 多模态VLM / Omnimodal 评测基准  
-**关键词**: 全模态理解、音视频协同、视频问答基准、MLLM 评测、真实世界场景
+**关键词**: 全模态理解、音视频协同、视频问答基准、MLLM 评测、真实世界场景  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/](https://papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/)  
 
 ## 一句话总结
 WorldSense 是第一个**强制音频与视觉协同**的真实世界全模态视频理解基准——1662 段同步音视频、3172 道多选题，每道题都设计成"去掉音频或去掉视频就答不对"，结果连最强的 Gemini 2.5 Pro 也只有 65.1% 准确率，多数开源音视频模型甚至接近随机猜测。

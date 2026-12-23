@@ -13,13 +13,17 @@ tags:
   - "视频合成加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.18569](https://arxiv.org/abs/2507.18569)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 扩散模型蒸馏, 对抗分布匹配, 少步生成, 分数蒸馏, 视频合成加速
+**关键词**: 扩散模型蒸馏, 对抗分布匹配, 少步生成, 分数蒸馏, 视频合成加速  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/)  
 
 ## 一句话总结
 本文提出对抗分布匹配（ADM）框架，通过基于扩散模型的判别器以对抗方式对齐真假分数估计器的潜在预测，替代DMD中预定义的KL散度，结合对抗蒸馏预训练（ADP），在SDXL上实现一步生成超越DMD2，并在SD3和CogVideoX上刷新多步蒸馏基准。

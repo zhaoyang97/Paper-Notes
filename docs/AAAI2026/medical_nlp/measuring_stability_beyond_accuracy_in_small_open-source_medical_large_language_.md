@@ -15,13 +15,17 @@ tags:
   - "自我评估偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Stability Beyond Accuracy in Small Open-Source Medical Large Language Models for Pediatric Endocrinology
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.11567](https://arxiv.org/abs/2601.11567)  
 **代码**: [GitHub](https://github.com/vanessadamario/SmallMedLLMs-PedEndo)  
 **领域**: 医学AI / LLM评估  
-**关键词**: 医学LLM, 小模型评估, 稳定性, 可复现性, 提示敏感性, 儿科内分泌, 自我评估偏差
+**关键词**: 医学LLM, 小模型评估, 稳定性, 可复现性, 提示敏感性, 儿科内分泌, 自我评估偏差  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/](https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/)  
 
 ## 一句话总结
 系统评估了6个小型开源医学LLM（<10B参数）在儿科内分泌领域的表现，揭示仅靠准确率不足以衡量模型可靠性：语义无关的提示微调导致模型输出显著变化（Stuart-Maxwell p<10⁻⁴），高一致性不等于正确，甚至CUDA版本差异也能引发统计显著的输出偏移。

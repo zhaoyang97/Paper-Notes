@@ -13,13 +13,17 @@ tags:
   - "潜博弈综合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIANOIA: Diagnostic Decomposition and Joint Optimization for Multi-Agent Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1446/)  
 **代码**: [https://github.com/sachiel321/DIANOIA4MALLM](https://github.com/sachiel321/DIANOIA4MALLM)  
 **领域**: LLM推理  
-**关键词**: 多智能体系统, 推理增益分解, 角色多样性, 执行反馈, 潜博弈综合
+**关键词**: 多智能体系统, 推理增益分解, 角色多样性, 执行反馈, 潜博弈综合  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/](https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/)  
 
 ## 一句话总结
 DIANOIA 将多智能体推理增益形式化解耦为探索覆盖、信息保真度与综合聚合三个可测度通道，并据此构建了一个由角色多样性提议、执行/伪验证交叉审校、以及带闭环验证的势博弈综合构成的四阶段联合优化系统，在数学、代码与工具调用基准上以大幅削减的 token 预算刷新前沿表现。

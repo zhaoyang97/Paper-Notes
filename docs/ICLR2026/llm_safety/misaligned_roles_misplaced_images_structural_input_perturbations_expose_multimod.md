@@ -14,6 +14,9 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Misaligned Roles, Misplaced Images: Structural Input Perturbations Expose Multimodal Alignment Blind Spots
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/erfanshayegani/Multimodal-Alignment-BlindSpots](https://github.com/erfanshayegani/Multimodal-Alignment-BlindSpots)  
 **领域**: 多模态对齐 / AI 安全 / 红队评测  
 **关键词**: VLM 安全, 对齐盲点, 角色混淆, 模态位置, 拒答方向, 对抗训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/](https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/)  
 
 ## 一句话总结
 这篇论文指出多模态语言模型的安全对齐过度依赖固定的对话模板结构——只对齐 assistant 角色、把图像 token 固定在默认位置——于是仅靠**互换角色标记**或**移动图像 token 位置**这类不改查询内容的结构扰动，就能让模型在表征空间里偏离拒答方向、绕过安全防护，并提出用结构扰动的对抗训练把这种脆弱性补回去。

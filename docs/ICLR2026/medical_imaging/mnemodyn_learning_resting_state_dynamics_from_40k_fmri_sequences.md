@@ -15,6 +15,9 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MnemoDyn: Learning Resting State Dynamics from 40K fMRI Sequences
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/vsingh-group/mnemodyn](https://github.com/vsingh-group/mnemodyn)  
 **领域**: 医学影像 / 计算神经科学 / 基础模型  
 **关键词**: rs-fMRI、脑动力学、算子学习、小波、伪微分算子、受控微分方程、基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/](https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/)  
 
 ## 一句话总结
 把静息态 fMRI 看作隐空间里一条由「可学习演化算子」驱动的轨迹，用小波参数化的伪微分算子代替 Transformer 自注意力，在约 40K 条 rs-fMRI 序列上预训练出一个轻量、长序列友好、跨数据集泛化的脑影像基础模型。

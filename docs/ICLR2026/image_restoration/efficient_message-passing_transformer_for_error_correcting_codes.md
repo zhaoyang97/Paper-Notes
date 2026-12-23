@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Message-Passing Transformer for Error Correcting Codes
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xk8cwnwu2e](https://openreview.net/forum?id=Xk8cwnwu2e)  
 **代码**: https://github.com/iil-postech/efficientmpt  
 **领域**: 图像恢复  
-**关键词**: 纠错码、Transformer 解码器、线性复杂度注意力、奇偶校验矩阵、基础模型
+**关键词**: 纠错码、Transformer 解码器、线性复杂度注意力、奇偶校验矩阵、基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/](https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/)  
 
 ## 一句话总结
 EfficientMPT 把 Transformer 纠错码解码器里 $O(n^2)$ 的标准注意力换成一套只靠"全局 query 向量 + 逐元素乘"的线性复杂度 EEC 注意力，在保持与 SOTA（CrossMPT）相当的纠错性能的同时，对长 LDPC 码把显存和 FLOPs 砍掉数十倍，并且参数量与码长无关、能当一个可微调的纠错"基础模型"。

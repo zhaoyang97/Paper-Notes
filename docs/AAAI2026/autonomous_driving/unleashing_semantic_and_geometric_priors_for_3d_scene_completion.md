@@ -12,13 +12,17 @@ tags:
   - "stereo cost volume"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Semantic and Geometric Priors for 3D Scene Completion
 
 **会议**: AAAI2026  
 **arXiv**: [2508.13601](https://arxiv.org/abs/2508.13601)  
 **代码**: [D-Robotics-AI-Lab/FoundationSSC](https://github.com/D-Robotics-AI-Lab/FoundationSSC)  
 **领域**: 自动驾驶  
-**关键词**: 3D scene completion, vision foundation model, semantic-geometric decoupling, stereo cost volume, autonomous driving
+**关键词**: 3D scene completion, vision foundation model, semantic-geometric decoupling, stereo cost volume, autonomous driving  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/](https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/)  
 
 ## 一句话总结
 提出 FoundationSSC 框架，通过 source-level 和 pathway-level 双层解耦设计释放 Vision Foundation Model 的语义与几何先验，配合 Axis-Aware Fusion 模块融合互补 3D 特征，在 SemanticKITTI 上达到 19.32 mIoU / 48.12 IoU SOTA。

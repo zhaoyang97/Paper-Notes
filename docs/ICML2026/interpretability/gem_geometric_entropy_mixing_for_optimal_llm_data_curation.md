@@ -13,13 +13,17 @@ tags:
   - "平衡正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Geometric Entropy Mixing for Optimal LLM Data Curation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26121](https://arxiv.org/abs/2605.26121)  
 **代码**: 待确认  
 **领域**: LLM预训练 / 数据混合  
-**关键词**: 数据混合、超球聚类、von Mises-Fisher、MM算法、平衡正则
+**关键词**: 数据混合、超球聚类、von Mises-Fisher、MM算法、平衡正则  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/](https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/)  
 
 ## 一句话总结
 GEM 把 LLM 预训练数据划分问题重写成超球面上的 vMF 混合 + 平衡正则的变分目标，用可证明单调上升的 MM 算法求解，再通过 Teacher-Student 蒸馏到 FastText 上线，在 1.1B 模型上叠加 DoReMi/Perf/RegMix 三种 mixing 框架平均提升约 1.2%。

@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_OpenVoxel_Training-Free_Grouping_and_Captioning_Voxels_for_Open-Vocabulary_3D_Scene_CVPR_2026_paper.html)  
 **代码**: 无（论文称将开源，"The code will be open"）  
 **领域**: 3D表示与场景理解  
-**关键词**: 稀疏体素、免训练、开放词汇分割、指代表达分割、MLLM
+**关键词**: 稀疏体素、免训练、开放词汇分割、指代表达分割、MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/](https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/)  
 
 ## 一句话总结
 OpenVoxel 提出一个**完全免训练**的开放词汇 3D 场景理解流程：对预训练好的稀疏体素（SVR）模型，用 SAM2 的 2D 掩码通过空间投票把体素聚成物体级 group，再用 MLLM 给每个 group 生成结构化文字描述构成"场景地图"，最后把用户查询也改写成同样格式做**文本到文本检索**——彻底绕开 CLIP/BERT 嵌入对齐，在指代表达分割（RES）上比需要标注训练的 ReferSplat 高出 13 个点，且单场景只需约 3 分钟（快 10 倍以上）。

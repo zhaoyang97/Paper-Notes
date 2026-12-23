@@ -13,6 +13,9 @@ tags:
   - "RLHF 简化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/AMAP-ML/GPG](https://github.com/AMAP-ML/GPG)  
 **领域**: LLM 推理 / 强化学习后训练  
 **关键词**: Policy Gradient, GRPO, 推理强化学习, 梯度估计偏差, RLHF 简化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/)  
 
 ## 一句话总结
 GPG（Group Policy Gradient）回归最朴素的策略梯度，直接优化 RL 原始目标——砍掉 critic、reference 模型、KL 约束和 surrogate loss，只保留组内均值归一化加一个梯度去偏修正，就在数学与多模态推理任务上稳定超过 GRPO。

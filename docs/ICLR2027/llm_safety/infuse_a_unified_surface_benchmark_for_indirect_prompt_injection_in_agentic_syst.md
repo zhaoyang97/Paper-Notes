@@ -13,6 +13,9 @@ tags:
   - "防御机制评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TedbeCjpkV](https://openreview.net/forum?id=TedbeCjpkV)  
 **代码**: [https://github.com/judydnguyen/infuse](https://github.com/judydnguyen/infuse)  
 **领域**: 安全  
-**关键词**: 间接提示词注入, 智能体安全评测, 多表面攻击, 容器化沙箱, 防御机制评估
+**关键词**: 间接提示词注入, 智能体安全评测, 多表面攻击, 容器化沙箱, 防御机制评估  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/](https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/)  
 
 ## 一句话总结
 本文提出端到端长程终端智能体间接提示词注入（IPI）基准 INFUSE，将 40 个容器化真实工程任务与 5 类威胁下的 56 种多表面攻击结合，在 19 个主流 LLM（41,824 条攻击轨迹）与多类防御方案上系统揭示了模型能力、执行环境与安全鲁棒性之间的复杂关系。

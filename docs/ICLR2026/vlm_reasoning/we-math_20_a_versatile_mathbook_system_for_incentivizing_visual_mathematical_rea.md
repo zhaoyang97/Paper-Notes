@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # We-Math 2.0: A Versatile MathBook System for Incentivizing Visual Mathematical Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I7fTPLT8A9](https://openreview.net/forum?id=I7fTPLT8A9)  
 **代码**: https://we-math2.github.io/ (项目主页)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉数学推理, 知识体系, 难度建模, 课程式强化学习, GRPO
+**关键词**: 视觉数学推理, 知识体系, 难度建模, 课程式强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/](https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/)  
 
 ## 一句话总结
 We-Math 2.0 把一套五层、491 个知识点、1819 条原理的「数学知识体系」，和一套以模型为中心的三维难度数据空间（MathBook-Standard/Pro），以及两阶段强化学习（冷启动 SFT + 渐进对齐 RL）串成一个完整系统，只用约 9.8K 训练样本就让 Qwen2.5-VL-7B 在四个主流视觉数学基准上平均提升 6.1 分。

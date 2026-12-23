@@ -13,13 +13,17 @@ tags:
   - "模型归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Self-Recognition: Steering and Retrieving Activation Signatures
 
 **会议**: ICML 2026  
 **arXiv**: [2606.06315](https://arxiv.org/abs/2606.06315)  
 **代码**: https://github.com/Thibaud-Ardoin/LLM-Self-Recognition  
 **领域**: AIGC 检测 / 模型水印 / 激活工程  
-**关键词**: AI 文本检测、激活引导、自我识别、稀疏转向向量、模型归因
+**关键词**: AI 文本检测、激活引导、自我识别、稀疏转向向量、模型归因  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/](https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/)  
 
 ## 一句话总结
 这篇论文不在 token 层加水印，而是在生成时往 LLM 残差流注入一个随机稀疏的转向向量，让模型自带可检测的"激活签名"，之后把文本回喂同一模型、从激活里用余弦相似度或轻量分类器把签名捞回来，在多种检测设定下达到 98% 以上准确率且几乎不损文本质量。

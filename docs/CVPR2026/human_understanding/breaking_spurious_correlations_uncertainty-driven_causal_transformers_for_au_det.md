@@ -13,6 +13,9 @@ tags:
   - "后门调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Spurious Correlations: Uncertainty-Driven Causal Transformers for AU Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 人体理解 / 面部动作单元检测  
 **关键词**: AU检测, 不确定性建模, 因果干预, 概率注意力, 后门调整  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/](https://papernotes.org/CVPR2026/human_understanding/breaking_spurious_correlations_uncertainty-driven_causal_transformers_for_au_det/)  
 
 ## 一句话总结
 针对面部动作单元（AU）检测中数据少、类别不均衡、标签噪声和混杂偏差的问题，本文提出 UDCT 框架：把 Transformer 注意力权重建模成高斯分布以显式表达不确定性，用不确定性给样本损失重加权来抗噪声/不均衡，再用 per-AU 的因果后门调整切断混杂因子造成的虚假 AU 关联，在 BP4D / DISFA 上取得有竞争力且更鲁棒的结果（DISFA 平均 F1 67.36%）。

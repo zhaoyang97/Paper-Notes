@@ -13,13 +13,17 @@ tags:
   - "对象级推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayoutAD: Exploring Semantic-Geometric Misalignment Reasoning for Scene Layout Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_LayoutAD_Exploring_Semantic-Geometric_Misalignment_Reasoning_for_Scene_Layout_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 场景布局异常、语义-几何错配、图推理、无监督异常检测、对象级推理
+**关键词**: 场景布局异常、语义-几何错配、图推理、无监督异常检测、对象级推理  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/](https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/)  
 
 ## 一句话总结
 LayoutAD 提出"场景布局异常检测"这一新任务，用无监督方式给图像里每个物体打出对象级异常分——它把场景拆成语义图与几何图，通过跨图注意力推理两者之间的"错配"，从而发现诸如"五条腿的狗""停在湖面上的车"这类像素级检测器看不见的布局级幻觉。

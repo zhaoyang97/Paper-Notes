@@ -13,13 +13,17 @@ tags:
   - "评测生命周期"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation
 
 **会议**: ICML2026  
 **arXiv**: [2602.16763](https://arxiv.org/abs/2602.16763)  
 **代码**: 论文称提供数据与代码，缓存未给出明确 URL  
 **领域**: LLM评测  
-**关键词**: Benchmark 饱和, LLM 评测, Leaderboard, 不确定性, 评测生命周期
+**关键词**: Benchmark 饱和, LLM 评测, Leaderboard, 不确定性, 评测生命周期  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/](https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/)  
 
 ## 一句话总结
 这篇论文把 AI benchmark 饱和定义为前沿模型之间失去可靠区分度，提出基于 leaderboard 不确定性的 saturation index，并分析 60 个文本 LLM benchmark，发现近一半已高饱和，年龄和测试集规模比私有测试集、开放式输出或模板多样性更能解释饱和。

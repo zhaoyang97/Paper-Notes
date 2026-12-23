@@ -13,13 +13,17 @@ tags:
   - "隐私风险"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIA: Inferring the Communication Topology from LLM-based Multi-Agent Systems
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12461](https://arxiv.org/abs/2604.12461)  
 **代码**: https://github.com/aabbbcd/CIA  
 **领域**: LLM Agent  
-**关键词**: 通信拓扑推断, 黑盒攻击, 全局偏置解纠缠, LLM 弱监督, 隐私风险
+**关键词**: 通信拓扑推断, 黑盒攻击, 全局偏置解纠缠, LLM 弱监督, 隐私风险  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/](https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/)  
 
 ## 一句话总结
 本文提出 CIA（Communication Inference Attack），在严格黑盒只能观测最终输出的设定下，通过对抗性查询诱导多智能体系统暴露中间 agent 的推理输出，再用全局偏置解纠缠 + LLM 弱监督建模语义相关性，成功反演出 MAS 的通信拓扑，平均 AUC 0.87、峰值 0.99。

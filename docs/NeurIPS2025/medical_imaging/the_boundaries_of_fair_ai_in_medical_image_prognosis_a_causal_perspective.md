@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Boundaries of Fair AI in Medical Image Prognosis: A Causal Perspective
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08840](https://arxiv.org/abs/2510.08840)  
 **代码**: [https://github.com/pth1993/FairTTE](https://github.com/pth1993/FairTTE)  
 **领域**: 医学影像 / AI公平性  
-**关键词**: 公平性, 时间-事件预测, 因果分析, 医学影像, 分布偏移
+**关键词**: 公平性, 时间-事件预测, 因果分析, 医学影像, 分布偏移  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/](https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/)  
 
 ## 一句话总结
 FairTTE是首个系统研究医学影像中时间-事件(TTE)预测公平性的综合框架，利用因果分析量化五种偏差来源，通过训练超过20000个模型揭示了现有公平性方法的局限性，特别是在分布偏移下公平性难以维持的根本挑战。

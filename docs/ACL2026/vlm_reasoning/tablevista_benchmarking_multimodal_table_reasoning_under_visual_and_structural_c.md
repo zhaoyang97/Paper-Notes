@@ -13,13 +13,17 @@ tags:
   - "CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableVista: Benchmarking Multimodal Table Reasoning under Visual and Structural Complexity
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.05955](https://arxiv.org/abs/2605.05955)  
 **代码**: https://github.com/FlowRays/TableVista  
 **领域**: 多模态 VLM / 表格推理  
-**关键词**: 多模态表格推理, 视觉鲁棒性, 结构复杂度, Vision-only, CoT
+**关键词**: 多模态表格推理, 视觉鲁棒性, 结构复杂度, Vision-only, CoT  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/](https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/)  
 
 ## 一句话总结
 TableVista 构建了一个 3,000 道高质量表格推理题、扩展为 30,000 个视觉样本的多模态表格 benchmark，系统评测 29 个基础模型后发现：模型对风格变化相对稳定，但在复杂结构、跨表推理、视觉碎片化和纯视觉输入下明显退化。

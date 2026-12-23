@@ -13,12 +13,16 @@ tags:
   - "低比特量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ql30VWGyda](https://openreview.net/forum?id=ql30VWGyda)  
 **领域**: 多模态VLM / 端侧推理效率  
-**关键词**: 软硬件协同设计, 异构加速器, 零拷贝, 端侧多模态, 低比特量化
+**关键词**: 软硬件协同设计, 异构加速器, 零拷贝, 端侧多模态, 低比特量化  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/](https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/)  
 
 ## 一句话总结
 本文提出 NANOMIND，把大型多模态模型（LMM）拆成视觉、投影、语言、音频四个独立"积木"，按各加速器（NPU/GPU/CPU）所长分别调度，并在统一内存上用零拷贝缓冲管理器（TABM）传递 embedding，配合自研硬件、低比特融合 GEMM 内核和电量感知调度，让一台 2000 mAh 电池供电的小设备完全离线跑多模态推理，端到端能耗比主流边缘框架降低 42.3%，低功耗模式下可续航近 18.8 小时。

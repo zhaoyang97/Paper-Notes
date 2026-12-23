@@ -12,13 +12,17 @@ tags:
   - "hallucination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgilePruner: An Empirical Study of Attention and Diversity for Adaptive Visual Token Pruning in LVLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01236](https://arxiv.org/abs/2603.01236)  
 **代码**: [https://cvsp-lab.github.io/AgilePruner](https://cvsp-lab.github.io/AgilePruner)  
 **领域**: 模型压缩  
-**关键词**: visual token pruning, attention, diversity, hallucination, adaptive pruning
+**关键词**: visual token pruning, attention, diversity, hallucination, adaptive pruning  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/](https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/)  
 
 ## 一句话总结
 通过 erank（有效秩）和注意力熵的系统性实证分析，揭示了视觉 token 剪枝中注意力方法和多样性方法的互补特性——注意力方法抑制幻觉但覆盖有限，多样性方法覆盖全面但易引入幻觉——并据此提出基于图像复杂度自适应切换剪枝策略的 AgilePruner，在 9 个 benchmark 上表现稳健。

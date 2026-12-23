@@ -13,13 +13,17 @@ tags:
   - "Canonical Space"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnimatableDreamer: Text-Guided Non-rigid 3D Model Generation and Reconstruction with Canonical Score Distillation
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.03795](https://arxiv.org/abs/2312.03795)  
 **代码**: [https://zz7379.github.io/AnimatableDreamer/](https://zz7379.github.io/AnimatableDreamer/)  
 **领域**: 3D生成与编辑  
-**关键词**: Text-to-4D, Non-rigid 3D, Score Distillation, Skeleton Animation, Canonical Space
+**关键词**: Text-to-4D, Non-rigid 3D, Score Distillation, Skeleton Animation, Canonical Space  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/](https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)  
 
 ## 一句话总结
 提出 AnimatableDreamer，通过 Canonical Score Distillation (CSD) 技术，从单目视频提取骨骼和运动后生成文本引导的可动画化 3D 非刚体模型，在生成质量和时序一致性上全面超越现有方法。

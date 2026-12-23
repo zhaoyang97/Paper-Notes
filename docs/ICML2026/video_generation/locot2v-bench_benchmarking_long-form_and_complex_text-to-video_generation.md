@@ -12,13 +12,17 @@ tags:
   - "角色一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocoT2V-Bench: Benchmarking Long-form and Complex Text-to-Video Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2510.26412](https://arxiv.org/abs/2510.26412)  
 **代码**: 待确认  
 **领域**: 视频生成 / 多模态 VLM / 评估基准  
-**关键词**: 长视频生成基准, 复杂文本对齐, 分层元数据, 角色一致性
+**关键词**: 长视频生成基准, 复杂文本对齐, 分层元数据, 角色一致性  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/](https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/)  
 
 ## 一句话总结
 LocoT2V-Bench 是面向**长视频 + 复杂场景**生成的专业基准——234 段真实视频 × 18 主题 × 平均 249 字提示词，配套 LoCoT2V-Eval 5 维度 17 子维度评估框架（含分层 VQA + 条件门控 + Auditor-Evaluator 双代理 HERD），系统评估 17 个长视频生成模型，揭示了"感知质量强、细粒度对齐弱、角色一致性差"的普遍瓶颈。

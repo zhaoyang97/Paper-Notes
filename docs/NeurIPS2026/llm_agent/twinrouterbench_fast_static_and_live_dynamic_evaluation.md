@@ -12,13 +12,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18859](https://arxiv.org/abs/2605.18859)  
 **代码**: [https://github.com/CommonstackAI/TwinRouterBench](https://github.com/CommonstackAI/TwinRouterBench)  
 **领域**: LLM Agent  
-**关键词**: LLM 路由, 智能体评测, 静态评测, 动态执行, 成本效益
+**关键词**: LLM 路由, 智能体评测, 静态评测, 动态执行, 成本效益  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/)  
 
 ## 一句话总结
 TwinRouterBench 提出了首个针对真实 Agent 多轮调用场景的步骤级 LLM 路由基准，通过“快速静态评测”与“实时动态执行”双轨设计，在保证 SWE-bench 求解率的同时将 API 成本大幅降低 53.1%。

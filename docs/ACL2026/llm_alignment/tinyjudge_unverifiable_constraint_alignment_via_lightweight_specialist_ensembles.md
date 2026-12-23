@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TinyJudge: Unverifiable Constraint Alignment via Lightweight Specialist Ensembles
 
 **会议**: ACL 2026  
 **arXiv**: [2606.07520](https://arxiv.org/abs/2606.07520)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 指令跟随 / 奖励建模  
-**关键词**: 不可验证约束、LLM-as-a-judge、奖励黑客、专家蒸馏、GRPO
+**关键词**: 不可验证约束、LLM-as-a-judge、奖励黑客、专家蒸馏、GRPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/](https://papernotes.org/ACL2026/llm_alignment/tinyjudge_unverifiable_constraint_alignment_via_lightweight_specialist_ensembles/)  
 
 ## 一句话总结
 针对 RLVR 指令跟随中用大模型当裁判（LLM-as-a-judge）评判软约束时奖励精度低、训练慢的问题，TinyJudge 先发现"软约束里只有 style/structure/semantic 三类具备高泛化性"，再把前沿模型的判分能力蒸馏进若干个 0.6B 的专家小模型组成集成奖励，使奖励精度提升约 12%、判分提速 6×、总训练时间缩短 3×，同时下游指令满足率平均提升约 10%。

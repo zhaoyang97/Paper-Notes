@@ -13,13 +13,17 @@ tags:
   - "长时一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamActor-M1: Holistic, Expressive and Robust Human Image Animation with Hybrid Guidance
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.01724](https://arxiv.org/abs/2504.01724)  
 **代码**: 无（项目页面: [https://grisoon.github.io/DreamActor-M1/](https://grisoon.github.io/DreamActor-M1/)）  
 **领域**: 人体理解  
-**关键词**: 人体动画, 扩散变换器, 混合控制信号, 多尺度适应, 长时一致性
+**关键词**: 人体动画, 扩散变换器, 混合控制信号, 多尺度适应, 长时一致性  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/](https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/)  
 
 ## 一句话总结
 DreamActor-M1提出基于DiT架构的人体图像动画框架，通过隐式面部表征+3D头部球体+3D身体骨架的混合控制信号实现精细面部和身体控制，结合互补外观引导和渐进式训练策略支持肖像到全身的多尺度生成。

@@ -12,13 +12,17 @@ tags:
   - "长视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/generating_fast_and_slow_scalable_parallel_video_generation_with_video_interface/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/generating_fast_and_slow_scalable_parallel_video_generation_with_video_interface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating, Fast and Slow: Scalable Parallel Video Generation with Video Interface Networks
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17539](https://arxiv.org/abs/2503.17539)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 视频生成, 扩散 Transformer, 并行推理, 时序一致性, 长视频
+**关键词**: 视频生成, 扩散 Transformer, 并行推理, 时序一致性, 长视频  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/generating_fast_and_slow_scalable_parallel_video_generation_with_video_interface/](https://papernotes.org/ICCV2025/video_generation/generating_fast_and_slow_scalable_parallel_video_generation_with_video_interface/)  
 
 ## 一句话总结
 

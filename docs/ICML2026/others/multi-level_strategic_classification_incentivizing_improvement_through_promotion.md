@@ -12,6 +12,9 @@ tags:
   - "激励相容"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Level Strategic Classification: Incentivizing Improvement Through Promotion and Relegation Dynamics
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 策略性分类 / 机制设计 / 算法公平性  
 **关键词**: 策略性分类、多级机制、晋升-降级、马尔可夫决策过程、激励相容  
+**网页版**: [https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/](https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/)  
 
 ## 一句话总结
 本文把传统单次"策略性分类"扩展成一个由多级三元分类器（通过/弃判/不通过 = 晋升/留级/降级）构成的序贯机制，证明仅靠折现因子 $\beta$、技能保留率 $\gamma$ 与"高位增益"$\delta$ 这三种跨期效应，就能把不可激励区域从 $c^+>c^-$ 缩小到 $(1-\beta\gamma)c^+>c^-$；进一步给出 $\mu_l = \delta(l-1)/(1-\gamma)$ 的稳态阈值序列，证明在温和条件下可激励诚实努力把属性推到任意高水平。

@@ -13,13 +13,17 @@ tags:
   - "伪标签生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMIX: Reinforcing SAM2 with Semantic Adapter and Reference Selecting Policy for Mix-Supervised Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)  
 **代码**: https://github.com/Huster-Hq/SAMIX  
 **领域**: 语义分割  
-**关键词**: 混合监督分割, SAM2, 语义适配器, 强化学习, 伪标签生成
+**关键词**: 混合监督分割, SAM2, 语义适配器, 强化学习, 伪标签生成  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/](https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/)  
 
 ## 一句话总结
 SAMIX 把 SAM2 的视频"实例追踪"记忆机制改造成跨图像的"语义追踪"，用一个轻量语义适配器 + 强化学习训练的参考选择网络，为每张弱标注/无标注图像挑出一组同语义参考图作为密集上下文提示，生成高质量伪标签来统一监督混合标注（mask/box/scribble/point/class/无标注）训练，在 VOC、Cityscapes、伪装目标检测、息肉分割四个数据集上全面 SOTA。

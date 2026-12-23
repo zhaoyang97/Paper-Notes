@@ -13,13 +13,17 @@ tags:
   - "VAE tokenizer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Sampling Perturbations with Variance Expansion Loss for Latent Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21085](https://arxiv.org/abs/2603.21085)  
 **代码**: [https://github.com/CVL-UESTC/VE-Loss](https://github.com/CVL-UESTC/VE-Loss)  
 **领域**: 扩散模型  
-**关键词**: 潜在扩散模型、方差扩展损失、采样鲁棒性、方差坍缩、VAE tokenizer
+**关键词**: 潜在扩散模型、方差扩展损失、采样鲁棒性、方差坍缩、VAE tokenizer  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/](https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/)  
 
 ## 一句话总结
 揭示了潜在扩散模型中β-VAE tokenizer因方差坍缩导致潜空间过于紧凑、对扩散采样扰动极敏感的问题，提出Variance Expansion (VE) Loss通过重构与方差扩展的对抗式平衡来自适应学习鲁棒的潜空间方差，在多种扩散架构上一致提升生成质量（FID 1.18）。

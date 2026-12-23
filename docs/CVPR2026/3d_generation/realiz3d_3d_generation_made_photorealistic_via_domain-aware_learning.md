@@ -13,13 +13,17 @@ tags:
   - "域泄漏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realiz3D: 3D Generation Made Photorealistic via Domain-Aware Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.13852](https://arxiv.org/abs/2605.13852)  
 **代码**: 无（项目主页有可视化结果）  
 **领域**: 3D生成与编辑  
-**关键词**: 域适配、3D可控生成、多视图、Domain Shifter、域泄漏
+**关键词**: 域适配、3D可控生成、多视图、Domain Shifter、域泄漏  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/](https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/)  
 
 ## 一句话总结
 针对"用合成 3D 渲染图微调扩散模型获得 3D 可控性时会丢失真实感"这一痛点，本文用一个轻量的 Domain Shifter（低秩残差适配器）把"域身份（真实/合成）"从"3D 控制信号"里解耦出来，再配合层级感知训练与域重指派把控制力从合成域迁移到真实域，最终在多视图纹理生成与文生多视图任务上同时拿到强 3D 一致性与显著更高的真实感。

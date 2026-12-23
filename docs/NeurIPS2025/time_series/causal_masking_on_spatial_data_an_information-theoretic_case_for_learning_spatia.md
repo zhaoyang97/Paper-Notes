@@ -15,13 +15,17 @@ tags:
   - "unimodal LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Masking on Spatial Data: An Information-Theoretic Case for Learning Spatial Datasets with Unimodal Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27009](https://arxiv.org/abs/2510.27009)  
 **代码**: 未开源  
 **领域**: 时间序列/空间数据  
-**关键词**: causal masking, spatial data, chess, FEN encoding, bidirectional attention, information theory, unimodal LLM
+**关键词**: causal masking, spatial data, chess, FEN encoding, bidirectional attention, information theory, unimodal LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/](https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/)  
 
 ## 一句话总结
 证明在空间数据（国际象棋棋盘FEN状态）上直接应用因果掩蔽训练单模态LLM，其表现优于先将数据线性化为序列（PGN棋步）后再应用因果掩蔽——FEN+因果掩蔽的Llama 1.3B达到~2630 Elo，而PGN+因果仅~2130 Elo。

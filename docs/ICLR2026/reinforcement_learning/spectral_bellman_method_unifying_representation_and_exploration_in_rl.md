@@ -13,13 +13,17 @@ tags:
   - "Thompson 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/spectral_bellman_method_unifying_representation_and_exploration_in_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/spectral_bellman_method_unifying_representation_and_exploration_in_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Bellman Method: Unifying Representation and Exploration in RL
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.13181](https://arxiv.org/abs/2507.13181)  
 **代码**: 无  
 **领域**: Reinforcement Learning  
-**关键词**: 表示学习, 探索, Bellman 误差, 谱分解, Thompson 采样
+**关键词**: 表示学习, 探索, Bellman 误差, 谱分解, Thompson 采样  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/spectral_bellman_method_unifying_representation_and_exploration_in_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/spectral_bellman_method_unifying_representation_and_exploration_in_rl/)  
 
 ## 一句话总结
 

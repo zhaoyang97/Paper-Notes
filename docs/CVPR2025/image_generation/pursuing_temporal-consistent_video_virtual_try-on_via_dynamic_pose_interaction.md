@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pursuing Temporal-Consistent Video Virtual Try-On via Dynamic Pose Interaction
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.16980](https://arxiv.org/abs/2505.16980)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 视频虚拟试穿, 扩散模型, 姿态交互, 时序一致性, 注意力机制
+**关键词**: 视频虚拟试穿, 扩散模型, 姿态交互, 时序一致性, 注意力机制  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/](https://papernotes.org/CVPR2025/image_generation/pursuing_temporal-consistent_video_virtual_try-on_via_dynamic_pose_interaction/)  
 
 ## 一句话总结
 

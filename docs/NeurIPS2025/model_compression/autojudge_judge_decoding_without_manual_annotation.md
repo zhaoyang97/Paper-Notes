@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoJudge: Judge Decoding Without Manual Annotation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.20039](https://arxiv.org/abs/2504.20039)  
 **代码**: [https://github.com/garipovroma/autojudge](https://github.com/garipovroma/autojudge)  
 **领域**: 模型压缩  
-**关键词**: 投机解码, Judge Decoding, 重要token, 自动标注, 推理加速
+**关键词**: 投机解码, Judge Decoding, 重要token, 自动标注, 推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/](https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/)  
 
 ## 一句话总结
 AutoJudge 自动化了 Judge Decoding 中"重要 token"的标注——通过半贪心搜索替换不匹配 token 并检查答案是否改变来标注重要性，训练逻辑回归分类器预测 token 重要性，使投机解码每轮接受 40+ token（vs 标准 ~20），在 GSM8K 上加速 1.5× 且准确率损失 <1%。

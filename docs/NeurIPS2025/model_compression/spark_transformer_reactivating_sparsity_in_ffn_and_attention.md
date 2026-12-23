@@ -13,13 +13,17 @@ tags:
   - "注意力稀疏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spark Transformer: Reactivating Sparsity in FFN and Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06644](https://arxiv.org/abs/2506.06644)  
 **代码**: 无（Google 内部项目，使用 Gemma-2 和 gemma.cpp）  
 **领域**: Model Compression / Efficient Transformers  
-**关键词**: 激活稀疏性, Statistical Top-k, 推理加速, FFN稀疏, 注意力稀疏
+**关键词**: 激活稀疏性, Statistical Top-k, 推理加速, FFN稀疏, 注意力稀疏  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/](https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/)  
 
 ## 一句话总结
 提出 Spark Transformer 架构，通过 Statistical Top-k 算子在 FFN 和注意力机制中同时实现高水平激活稀疏性（FFN 仅 8% 神经元激活、每个 token 最多关注 256 个 token），在保持与 Gemma-2 相当质量的同时实现 2.5× FLOPs 降低和高达 1.79× 的推理加速。

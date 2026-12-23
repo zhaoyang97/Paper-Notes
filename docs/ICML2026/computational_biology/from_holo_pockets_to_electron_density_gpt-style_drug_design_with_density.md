@@ -13,13 +13,17 @@ tags:
   - "GPT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Holo Pockets to Electron Density: GPT-style Drug Design with Density
 
 **会议**: ICML 2026  
 **arXiv**: [2605.08767](https://arxiv.org/abs/2605.08767)  
 **代码**: https://jiahaochen1.github.io/EDMolGPT_Page/ (有项目页)  
 **领域**: 结构-based 药物设计 / 生成式分子建模  
-**关键词**: structure-based drug design, electron density, autoregressive, FSMILES, GPT
+**关键词**: structure-based drug design, electron density, autoregressive, FSMILES, GPT  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/](https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/)  
 
 ## 一句话总结
 本文把结构药物设计的 condition 从"刚性 empty pocket"换成"包含配体与溶剂的 filler 低分辨率电子云"，并提出第一个 decoder-only autoregressive 的 EDMolGPT，在 DUD-E 101 个靶点上 bioactive recovery 达 41%、远超先前 ED-based 方法。

@@ -13,13 +13,17 @@ tags:
   - "文本引导注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAWK: Head Importance-Aware Visual Token Pruning in Multimodal Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.07812](https://arxiv.org/abs/2604.07812)  
 **代码**: [https://github.com/peppery77/HAWK.git](https://github.com/peppery77/HAWK.git)  
 **领域**: 多模态VLM / LLM效率  
-**关键词**: 视觉token剪枝, 注意力头重要性, 多模态推理加速, 训练无关, 文本引导注意力
+**关键词**: 视觉token剪枝, 注意力头重要性, 多模态推理加速, 训练无关, 文本引导注意力  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/](https://papernotes.org/CVPR2026/vlm_efficiency/hawk_head_importance-aware_visual_token_pruning_in_multimodal_models/)  
 
 ## 一句话总结
 提出 HAWK，一种基于注意力头重要性感知的视觉 token 剪枝方法，通过离线计算各注意力头对视觉理解的贡献权重，并结合文本引导的注意力分数动态评估每个视觉 token 的重要性，在 Qwen2.5-VL 上剪枝 80.2% 视觉 token 后仍保留 96.0% 原始性能，同时减少 26% 推理延迟。

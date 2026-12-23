@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shape My Moves: Text-Driven Shape-Aware Synthesis of Human Motions
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.03639](https://arxiv.org/abs/2504.03639)  
 **代码**: [https://shape-move.github.io/](https://shape-move.github.io/)  
 **领域**: 人体理解  
-**关键词**: 人体动作生成, 体型感知, 文本驱动, 量化自编码器, 大语言模型
+**关键词**: 人体动作生成, 体型感知, 文本驱动, 量化自编码器, 大语言模型  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/](https://papernotes.org/CVPR2025/human_understanding/shape_my_moves_text-driven_shape-aware_synthesis_of_human_motions/)  
 
 ## 一句话总结
 

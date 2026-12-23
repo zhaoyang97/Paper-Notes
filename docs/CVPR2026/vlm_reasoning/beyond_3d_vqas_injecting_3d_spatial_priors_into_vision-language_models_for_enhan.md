@@ -13,13 +13,17 @@ tags:
   - "深监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond 3D VQAs: Injecting 3D Spatial Priors into Vision-Language Models for Enhanced Geometric Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.30231](https://arxiv.org/abs/2605.30231)  
 **代码**: https://danielchyeh.github.io/GASP/ (项目主页)  
 **领域**: 多模态VLM / 3D空间推理  
-**关键词**: 几何先验, 视觉对应, 深度监督, 空间推理, 深监督
+**关键词**: 几何先验, 视觉对应, 深度监督, 空间推理, 深监督  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/)  
 
 ## 一句话总结
 GASP 不再用 3D VQA 数据微调 VLM，而是往 LLM 的每一层 transformer 里塞一个轻量"对应头"，用真实视频场景的点对应和深度做深监督，把模型内部"换视图后跨帧匹配"的能力从 <5% 拉到 70%+，在 All-Angles / VSI-Bench 等空间推理 benchmark 上零 3D VQA 训练就涨 18~29%。

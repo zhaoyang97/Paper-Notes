@@ -13,13 +13,17 @@ tags:
   - "对称偏好学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucination Through Theory-Consistent Symmetric Multimodal Preference Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.11712](https://arxiv.org/abs/2506.11712)  
 **代码**: [https://github.com/Liuwq-bit/SymMPO](https://github.com/Liuwq-bit/SymMPO)  
 **领域**: 幻觉检测  
-**关键词**: DPO, 多模态幻觉, 偏好优化, 视觉理解, 对称偏好学习
+**关键词**: DPO, 多模态幻觉, 偏好优化, 视觉理解, 对称偏好学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/](https://papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/)  
 
 ## 一句话总结
 

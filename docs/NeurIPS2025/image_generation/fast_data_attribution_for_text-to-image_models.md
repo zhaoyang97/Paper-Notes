@@ -13,13 +13,17 @@ tags:
   - "高效检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Data Attribution for Text-to-Image Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10721](https://arxiv.org/abs/2511.10721)  
 **代码**: [https://peterwang512.github.io/FastGDA](https://peterwang512.github.io/FastGDA)  
 **领域**: 图像生成  
-**关键词**: 数据归因, 文生图模型, learning-to-rank, 特征蒸馏, 高效检索
+**关键词**: 数据归因, 文生图模型, learning-to-rank, 特征蒸馏, 高效检索  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/](https://papernotes.org/NeurIPS2025/image_generation/fast_data_attribution_for_text-to-image_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "locate-then-edit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Knowledge Editing via Minimal Precomputation
 
 **会议**: ACL 2025  
 **arXiv**: [2506.04226](https://arxiv.org/abs/2506.04226)  
 **代码**: [https://github.com/scalable-model-editing/efficient-model-editing](https://github.com/scalable-model-editing/efficient-model-editing)  
 **领域**: LLM 其他  
-**关键词**: knowledge editing, MEMIT, precomputation, covariance matrix, locate-then-edit
+**关键词**: knowledge editing, MEMIT, precomputation, covariance matrix, locate-then-edit  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/)  
 
 ## 一句话总结
 证明了 MEMIT/ROME/EMMET 等知识编辑方法的预计算步骤（缓存 4400 万隐向量）可以减少到理论最小值的 2-10 倍（不到原来的 0.3%），将预计算时间从数十小时降到几分钟，且编辑性能基本无损。

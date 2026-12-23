@@ -13,13 +13,17 @@ tags:
   - "破缺幂律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Dynamics Underlying Language Model Scaling Laws: Loss Deceleration and Zero-Sum Learning
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05447](https://arxiv.org/abs/2506.05447)  
 **代码**: [https://github.com/mirandrom/zsl](https://github.com/mirandrom/zsl)  
 **领域**: LLM预训练  
-**关键词**: Scaling Laws, 训练动力学, Loss Deceleration, Zero-Sum Learning, 破缺幂律
+**关键词**: Scaling Laws, 训练动力学, Loss Deceleration, Zero-Sum Learning, 破缺幂律  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/](https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/)  
 
 ## 一句话总结
 发现语言模型训练中存在 loss deceleration（损失减速）现象——损失曲线在 log-log 空间呈分段线性，根因是 zero-sum learning（ZSL）：per-token 梯度系统性对立导致破坏性干涉，将一部分样本的改善抵消另一部分的恶化；scale up 通过降低减速触发损失 $L_d$ 和提升减速后斜率 $r_d$ 来缓解 ZSL，为突破 scaling law 瓶颈提供了可直接干预的机制。

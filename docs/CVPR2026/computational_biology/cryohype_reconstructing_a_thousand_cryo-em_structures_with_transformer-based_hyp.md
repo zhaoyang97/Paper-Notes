@@ -13,13 +13,17 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.06332](https://arxiv.org/abs/2512.06332)  
 **代码**: [https://cryohype.cs.princeton.edu/](https://cryohype.cs.princeton.edu/)  
 **领域**: 计算生物  
-**关键词**: Cryo-EM, 异构重建, Hypernetwork, Transformer, 隐式神经表示
+**关键词**: Cryo-EM, 异构重建, Hypernetwork, Transformer, 隐式神经表示  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/](https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/)  
 
 ## 一句话总结
 提出 CryoHype，一种基于 Transformer 超网络的冷冻电镜重建方法，通过动态调整隐式神经表示（INR）的权重来减少参数共享，首次实现了从无标签冷冻电镜图像中同时重建 1000 种不同蛋白质结构。

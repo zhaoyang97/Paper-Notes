@@ -13,13 +13,17 @@ tags:
   - "有限自适应性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal and Practical Batched Linear Bandit Algorithm
 
 **会议**: ICML 2025  
 **arXiv**: [2507.08438](https://arxiv.org/abs/2507.08438)  
 **代码**: 待确认  
 **领域**: 强化学习 / Bandit  
-**关键词**: 批量线性 Bandit, 臂消除, 正则化 G-最优设计, 极小极大最优, 有限自适应性
+**关键词**: 批量线性 Bandit, 臂消除, 正则化 G-最优设计, 极小极大最优, 有限自适应性  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/](https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/)  
 
 ## 一句话总结
 

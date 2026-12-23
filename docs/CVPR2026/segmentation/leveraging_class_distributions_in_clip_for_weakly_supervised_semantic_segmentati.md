@@ -13,13 +13,17 @@ tags:
   - "JS散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Class Distributions in CLIP for Weakly Supervised Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Leveraging_Class_Distributions_in_CLIP_for_Weakly_Supervised_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code is available here"，未给具体地址）  
 **领域**: 语义分割 / 弱监督 / CLIP  
-**关键词**: 弱监督语义分割, CLIP, 类激活图CAM, 类别分布, JS散度
+**关键词**: 弱监督语义分割, CLIP, 类激活图CAM, 类别分布, JS散度  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/](https://papernotes.org/CVPR2026/segmentation/leveraging_class_distributions_in_clip_for_weakly_supervised_semantic_segmentati/)  
 
 ## 一句话总结
 针对 CLIP 生成的 CAM 因 MHSA 亲和力不准而"激活不全"的问题，CD-CLIP 发现"同类 patch 在全部类别上的概率分布高度相似"，用 JS 散度构造分布感知亲和力（CDA）来补全前景，再用 DINO 的超类原型 CAM 提供边界监督（SBE）抑制过激活，单阶段在 PASCAL VOC 拿到 82.5% mIoU、MS COCO 拿到 54.1% mIoU。

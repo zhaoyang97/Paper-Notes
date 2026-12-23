@@ -13,13 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inducing Overthink: Hierarchical Genetic Algorithm-based DoS Attack on Black-Box Large Language Reasoning Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13338](https://arxiv.org/abs/2605.13338)  
 **代码**: 无  
 **领域**: LLM推理 / AI安全 / 对抗攻击  
-**关键词**: 过度思考, DoS 攻击, 遗传算法, 推理模型, 黑盒攻击
+**关键词**: 过度思考, DoS 攻击, 遗传算法, 推理模型, 黑盒攻击  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/](https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/)  
 
 ## 一句话总结
 本文针对大型推理模型 (LRM) 易被"逻辑残缺输入"激发过度思考的弱点，提出一个层级化遗传算法 (HGA)，在纯黑盒条件下把结构化分解后的题目当成基因，通过句子级/问题级交叉和增删变异搜索逻辑断裂的对抗样本，最高可在 MATH 上把响应长度放大 26.1 倍，制造低成本 DoS 攻击。

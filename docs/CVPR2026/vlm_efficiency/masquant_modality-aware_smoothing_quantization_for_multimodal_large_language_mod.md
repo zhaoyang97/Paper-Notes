@@ -13,13 +13,17 @@ tags:
   - "低秩分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASQuant: Modality-Aware Smoothing Quantization for Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.04800](https://arxiv.org/abs/2603.04800)  
 **代码**: [https://github.com/alibaba/EfficientAI](https://github.com/alibaba/EfficientAI)  
 **领域**: 多模态VLM  
-**关键词**: 后训练量化, 多模态LLM, 平滑量化, 跨模态补偿, 低秩分解
+**关键词**: 后训练量化, 多模态LLM, 平滑量化, 跨模态补偿, 低秩分解  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/](https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/)  
 
 ## 一句话总结
 揭示了通道平滑量化（如 SmoothQuant）直接应用于 MLLM 时的"平滑失配"问题——不同模态激活幅度差异巨大导致非主导模态被过度平滑，提出 MASQuant 通过模态感知平滑因子和基于 SVD 白化的跨模态低秩补偿解决该问题。

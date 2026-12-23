@@ -13,13 +13,17 @@ tags:
   - "QMIX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Potentially Optimal Joint Actions Recognition for Cooperative Multi-Agent Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YQ1muQBDV4](https://openreview.net/forum?id=YQ1muQBDV4)  
 **代码**: 待确认  
 **领域**: 强化学习 / 多智能体  
-**关键词**: 合作式 MARL、价值分解、加权训练、最优联合动作、QMIX
+**关键词**: 合作式 MARL、价值分解、加权训练、最优联合动作、QMIX  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/](https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/)  
 
 ## 一句话总结
 本文提出 POW（Potentially Optimal Joint Actions Weighting），用一个显式条件于联合动作的识别模块 $Q_r$ 迭代地"认出"一组潜在最优联合动作并给它们更高训练权重，从理论上保证恢复真实最优策略，弥合了 WQMIX 系列"理论承诺"与"启发式近似"之间的鸿沟，在矩阵博弈、捕食者-猎物、SMAC/SMACv2、highway-env 等任务上稳定超越基于价值的 SOTA。

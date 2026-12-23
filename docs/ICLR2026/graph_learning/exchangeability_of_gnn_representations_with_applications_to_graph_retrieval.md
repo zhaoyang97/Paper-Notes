@@ -13,6 +13,9 @@ tags:
   - "图检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exchangeability of GNN Representations with Applications to Graph Retrieval
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://rebrand.ly/graphhash](https://rebrand.ly/graphhash)  
 **领域**: 图学习 / 图检索 / 概率对称性  
 **关键词**: 可交换性 (Exchangeability), GNN 表示, 局部敏感哈希 (LSH), 最优传输相似度, 图检索  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/](https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/)  
 
 ## 一句话总结
 本文发现并证明了一个全新的概率对称性——经标准训练的 GNN 节点嵌入在维度轴上是**可交换随机变量**，并利用这一性质把高维传输相似度近似成一维排序后的欧氏相似度，从而首次为非对称图相似度设计出统一的 LSH 检索框架 GraphHash。

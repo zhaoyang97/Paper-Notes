@@ -13,13 +13,17 @@ tags:
   - "testing-by-betting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Prediction-Powered AutoEval with Reliability and Efficiency Guarantees
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18659](https://arxiv.org/abs/2505.18659)  
 **代码**: [https://github.com/kclip/R_AutoEval_plus](https://github.com/kclip/R_AutoEval_plus)  
 **领域**: 模型压缩  
-**关键词**: LLM evaluation, prediction-powered inference, autoevaluator, e-value, testing-by-betting
+**关键词**: LLM evaluation, prediction-powered inference, autoevaluator, e-value, testing-by-betting  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/](https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/)  
 
 ## 一句话总结
 提出R-AutoEval+框架，通过在testing-by-betting框架中引入自适应权重机制动态调节对LLM评判器合成数据的依赖程度，首次在有限样本下同时保证评估可靠性和采样效率不低于仅用真实数据的方法，在LLM量化、prompt选择和推理预算分配三个场景中验证了理论优势。

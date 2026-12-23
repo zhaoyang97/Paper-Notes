@@ -13,13 +13,17 @@ tags:
   - "截断误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Sampling Correction via Approximately 10 Parameters
 
 **会议**: ICML 2025  
 **arXiv**: [2411.06503](https://arxiv.org/abs/2411.06503)  
 **代码**: [https://github.com/onefly123/PAS](https://github.com/onefly123/PAS)  
 **领域**: 扩散模型 / 采样加速  
-**关键词**: 扩散模型加速, PCA采样修正, 低参数训练, 即插即用, 截断误差
+**关键词**: 扩散模型加速, PCA采样修正, 低参数训练, 即插即用, 截断误差  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/](https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/)  
 
 ## 一句话总结
 

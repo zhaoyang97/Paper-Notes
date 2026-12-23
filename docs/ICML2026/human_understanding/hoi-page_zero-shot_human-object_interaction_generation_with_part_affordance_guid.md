@@ -13,13 +13,17 @@ tags:
   - "零样本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOI-PAGE: Zero-Shot Human-Object Interaction Generation with Part Affordance Guidance
 
 **会议**: ICML 2026  
 **arXiv**: [2506.07209](https://arxiv.org/abs/2506.07209)  
 **代码**: https://craigleili.github.io/projects/hoipage (项目主页)  
 **领域**: 人体理解  
-**关键词**: 4D HOI、部件级 affordance、affordance 图、视频扩散蒸馏、零样本生成
+**关键词**: 4D HOI、部件级 affordance、affordance 图、视频扩散蒸馏、零样本生成  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/](https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/)  
 
 ## 一句话总结
 HOI-PAGE 让 LLM 先"想清楚"身体哪个部位该接触物体哪个部件，把推理结果写成一张「部件 affordance 图」(PAG)，再用它去驱动 3D 部件分割、视频扩散和优化求解，从而在零样本、零 4D 训练数据的条件下生成可处理"多人单物 / 单人多物"等复杂场景的 4D 人-物交互序列。

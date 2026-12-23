@@ -13,13 +13,17 @@ tags:
   - "插件推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Interaction Paradigm for Complex EDA Software Leveraging GPT
 
 **会议**: ICML 2025  
 **arXiv**: [2307.14740](https://arxiv.org/abs/2307.14740)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: LLM辅助交互, 电子设计自动化(EDA), 检索增强生成(RAG), 任务分解, 插件推荐
+**关键词**: LLM辅助交互, 电子设计自动化(EDA), 检索增强生成(RAG), 任务分解, 插件推荐  
+**网页版**: [https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/](https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/)  
 
 ## 一句话总结
 

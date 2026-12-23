@@ -13,12 +13,16 @@ tags:
   - "后处理检测器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fisher-Rao Sensitivity for Out-of-Distribution Detection in Deep Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GEtOzC4MIi](https://openreview.net/forum?id=GEtOzC4MIi)  
 **领域**: 安全  
-**关键词**: 分布外检测, 信息几何, Fisher-Rao 度量, Fisher 信息矩阵, 后处理检测器
+**关键词**: 分布外检测, 信息几何, Fisher-Rao 度量, Fisher 信息矩阵, 后处理检测器  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/](https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/)  
 
 ## 一句话总结
 本文用黎曼信息几何重新审视分布外（OoD）检测，把网络对输入的预测看成统计流形，发现 OoD 输入在训练好的参数处具有**更高的局部 Fisher-Rao 敏感度**；用 Fisher 信息矩阵（FIM）的迹来量化这种敏感度，作者从理论上推出"特征幅度 × 输出不确定度"这一乘积形式统一了已有 OoD 信号，并进一步用乘积流形构造把它升级成更鲁棒的**加性分数**，无需重训、无需 OoD 数据、单次前向就能取得有竞争力的检测效果。

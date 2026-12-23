@@ -13,13 +13,17 @@ tags:
   - "Bayesian inverse problem"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Data-Driven Prism: Multi-View Source Separation with Diffusion Model Priors
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.05205](https://arxiv.org/abs/2510.05205)  
 **代码**: [GitHub](https://github.com/swagnercarena/DDPRISM)  
 **领域**: 扩散模型 / 科学计算 / 信号分离  
-**关键词**: source separation, diffusion model, multi-view, expectation-maximization, Bayesian inverse problem
+**关键词**: source separation, diffusion model, multi-view, expectation-maximization, Bayesian inverse problem  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/](https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/)  
 
 ## 一句话总结
 提出 DDPRISM 方法，利用多视图观测中不同线性变换的结构性差异，在 EM 框架下为每个未知源学习独立的扩散模型先验，无需预先获得任何单独的源样本即可完成源分离和后验采样，在合成问题和真实星系观测上超越现有方法。

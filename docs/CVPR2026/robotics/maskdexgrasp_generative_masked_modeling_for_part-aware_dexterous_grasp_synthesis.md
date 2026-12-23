@@ -13,12 +13,16 @@ tags:
   - "可控编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskDexGrasp: Generative Masked Modeling for Part-Aware Dexterous Grasp Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_MaskDexGrasp_Generative_Masked_Modeling_for_Part-Aware_Dexterous_Grasp_Synthesis_CVPR_2026_paper.html)  
 **领域**: 机器人 / 灵巧抓取合成  
-**关键词**: 灵巧抓取, 部件感知, VQ-VAE, 掩码生成, 可控编辑
+**关键词**: 灵巧抓取, 部件感知, VQ-VAE, 掩码生成, 可控编辑  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/](https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/)  
 
 ## 一句话总结
 MaskDexGrasp 把灵巧手抓取按手部解剖结构拆成「手掌 + 五指」六个部件、用 VQ-VAE 量化成离散 token，再用一个双向掩码 Transformer 在物体点云和任务文本条件下迭代采样这些 token，从而生成高质量、语义对齐且可逐指编辑的抓取，并在自建的 TDG 数据集（6.5 万抓取 / 26 万文本 / 11 类任务）上取得 SOTA。

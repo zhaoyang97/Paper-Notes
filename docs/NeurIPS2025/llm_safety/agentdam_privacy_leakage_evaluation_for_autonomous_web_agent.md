@@ -13,13 +13,17 @@ tags:
   - "inference-time leakage"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09780](https://arxiv.org/abs/2503.09780)  
 **代码**: [https://github.com/facebookresearch/ai-agent-privacy](https://github.com/facebookresearch/ai-agent-privacy)  
 **领域**: AI安全 / LLM Agent  
-**关键词**: AI agent privacy, data minimization, web navigation, privacy benchmark, inference-time leakage
+**关键词**: AI agent privacy, data minimization, web navigation, privacy benchmark, inference-time leakage  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/](https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/)  
 
 ## 一句话总结
 提出 AgentDAM，首个在真实 Web 环境中端到端评估 AI Agent 数据最小化能力的基准，包含 246 个跨 Reddit/GitLab/Shopping 的任务，发现 GPT-4o 等主流模型在无缓解措施时隐私泄露率高达 36-46%，而 CoT 隐私提示可将泄露率降至 6-8%。

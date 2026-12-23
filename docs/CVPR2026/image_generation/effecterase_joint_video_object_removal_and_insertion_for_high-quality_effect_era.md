@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffectErase: Joint Video Object Removal and Insertion for High-Quality Effect Erasing
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19224](https://arxiv.org/abs/2603.19224)  
 **代码**: [项目页面](https://henghuiding.com/EffectErase/)  
 **领域**: 图像生成  
-**关键词**: 视频物体移除, 视觉副效应, 扩散模型, 对偶学习, 数据集
+**关键词**: 视频物体移除, 视觉副效应, 扩散模型, 对偶学习, 数据集  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/](https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/)  
 
 ## 一句话总结
 

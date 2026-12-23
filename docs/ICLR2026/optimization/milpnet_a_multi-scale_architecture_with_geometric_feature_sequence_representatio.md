@@ -15,6 +15,9 @@ tags:
   - "可行性预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MILPnet: A Multi-Scale Architecture with Geometric Feature Sequence Representations for Advancing MILP Problems
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/ijklkjhggfajhhjkj/Seq_MILP](https://github.com/ijklkjhggfajhhjkj/Seq_MILP)  
 **领域**: 组合优化 / Learning to Optimize (MILP 表示学习)  
 **关键词**: 混合整数线性规划, MILP, 几何序列表示, 多尺度注意力, Foldable MILP, WL-test, 可行性预测  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/](https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/)  
 
 ## 一句话总结
 把 MILP 实例从「二部图」改写成「几何特征序列」，再用多尺度混合注意力建模，从根上绕开 GNN 受 Weisfeiler-Lehman 测试限制而无法区分 Foldable MILP 的表达力瓶颈，并给出可行性/最优解/最优值映射的逼近理论保证。

@@ -13,13 +13,17 @@ tags:
   - "开源 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team Anotheroption at SemEval-2025 Task 8: Bridging the Gap Between Open-Source and Proprietary LLMs in Table QA
 
 **会议**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2506.09657](https://arxiv.org/abs/2506.09657)  
 **代码**: [GitHub](https://github.com/Nickolas-option/QA_on_Tabular_Data_SemEval2025_Task8)  
 **领域**: LLM / NLP  
-**关键词**: 表格问答、Text-to-SQL、多模型编排、RAG、开源 LLM
+**关键词**: 表格问答、Text-to-SQL、多模型编排、RAG、开源 LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/](https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/)  
 
 ## 一句话总结
 

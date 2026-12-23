@@ -13,6 +13,9 @@ tags:
   - "稀疏路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAG-MoE: From Simple Mixture to Structural Aggregation in Mixture-of-Experts
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/JiaruiFeng/DAG-MoE  
 **领域**: 模型压缩 / MoE 架构  
 **关键词**: Mixture-of-Experts, 结构化聚合, DAG, 多步推理, 稀疏路由  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/](https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/)  
 
 ## 一句话总结
 把标准 MoE 中 top-$K$ 专家输出的"加权求和"替换为按一个动态学习出来的 DAG 进行结构化聚合，在几乎不增加路由与参数开销的前提下显著提升 MoE 表达能力与下游推理表现。

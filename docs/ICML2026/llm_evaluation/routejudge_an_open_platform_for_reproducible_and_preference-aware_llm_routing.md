@@ -13,13 +13,17 @@ tags:
   - "可复现工具箱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouteJudge: An Open Platform for Reproducible and Preference-Aware LLM Routing
 
 **会议**: ICML2026  
 **arXiv**: [2606.18774](https://arxiv.org/abs/2606.18774)  
 **代码**: https://github.com/AIGNLAI/LAMDA-ORBIT  
 **领域**: LLM评测 / LLM路由 / 偏好对齐  
-**关键词**: LLM路由, 在线偏好评测, 成对比较, Elo, 可复现工具箱
+**关键词**: LLM路由, 在线偏好评测, 成对比较, Elo, 可复现工具箱  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/](https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/)  
 
 ## 一句话总结
 RouteJudge 指出当前 LLM 路由器的评测都停在"离线、对标准答案、对自动分"的范式上、忽略了真实用户的多元偏好，于是提出一个**在线成对偏好评测平台**——同一个 query 让多个路由器在相同模型池与预算下各选一个模型、匿名两两对决、把用户偏好归因回路由器层面，并配套一个可复现的模块化工具箱 ORBIT 作为路由方法的开发与提交入口。

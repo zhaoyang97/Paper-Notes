@@ -13,13 +13,17 @@ tags:
   - "虚拟样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advantage Collapse in Group Relative Policy Optimization: Diagnosis and Mitigation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21125](https://arxiv.org/abs/2605.21125)  
 **代码**: https://github.com/hexixiang/Advantage-Collapse-Rate  
 **领域**: 强化学习 / LLM 推理  
-**关键词**: GRPO, RLVR, 优势坍塌, 训练诊断, 虚拟样本
+**关键词**: GRPO, RLVR, 优势坍塌, 训练诊断, 虚拟样本  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/](https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/)  
 
 ## 一句话总结
 这篇论文指出 GRPO 在二值可验证奖励下会因为组内奖励全同而失去梯度信号，提出 ACR 指标实时诊断这种“优势坍塌”，并用 AVSPO 注入虚拟奖励样本恢复组内方差，从而在多个 Qwen2.5 数学推理模型上稳定提升 4-6 个百分点。

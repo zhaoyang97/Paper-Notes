@@ -14,6 +14,9 @@ tags:
   - "ParaRL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMaDA-Parallel: Multimodal Large Diffusion Language Models for Thinking-Aware Editing and Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [MMaDA-Parallel (HuggingFace + GitHub)](https://huggingface.co/MMaDA-Parallel-Model)  
 **领域**: 图像生成 / 多模态扩散语言模型  
 **关键词**: thinking-aware generation, 离散扩散, 并行去噪, 跨模态对齐, 强化学习, ParaRL  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/](https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/)  
 
 ## 一句话总结
 针对"先推理后画图"的串行 thinking-aware 范式会因推理错误传播反而拉低图像质量的问题，本文提出纯离散扩散的并行多模态框架 MMaDA-Parallel——让文本与图像在整条去噪轨迹上双向交互、同步生成，再用沿轨迹打语义奖励的 Parallel RL（ParaRL）强化跨模态一致性，在自建 ParaBench 上把 Output Alignment 比 SOTA 开源模型 Bagel 提升 6.9%。

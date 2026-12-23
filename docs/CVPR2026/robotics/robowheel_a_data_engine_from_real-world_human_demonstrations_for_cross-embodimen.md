@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RoboWheel_A_Data_Engine_from_Real-World_Human_Demonstrations_for_Cross-Embodiment_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://zhangyuhong01.github.io/Robowheel）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 数据引擎, 手物交互重建, 跨形态重定向, 物理可信, VLA
+**关键词**: 数据引擎, 手物交互重建, 跨形态重定向, 物理可信, VLA  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/](https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/)  
 
 ## 一句话总结
 RoboWheel 把单目 RGB(D) 拍到的「人手操作物体」视频，经过高精度重建 + 物理可信优化 + 跨机器人形态重定向 + 仿真域增强，自动转换成可直接训练 VLA / 模仿学习策略的机器人监督数据，并据此造出了 15 万条轨迹的多模态数据集 HORA，首次定量证明 HOI 视频能当机器人学习的有效监督。

@@ -13,6 +13,9 @@ tags:
   - "不等差错保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROI-First Progressive Packetization and Transmission for Learned Image Codecs over Erasure Channels
 
 **会议**: AAAI 2027（录用仅作者自报）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/aalance/PASG](https://github.com/aalance/PASG)  
 **领域**: 图像恢复  
 **关键词**: 学习式图像压缩、感兴趣区域、渐进传输、确定性回放、不等差错保护  
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/](https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/)  
 
 ## 一句话总结
 

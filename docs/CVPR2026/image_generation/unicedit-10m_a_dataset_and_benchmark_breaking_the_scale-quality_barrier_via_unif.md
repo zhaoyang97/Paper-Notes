@@ -13,13 +13,17 @@ tags:
   - "推理编辑基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/unicedit-10m_a_dataset_and_benchmark_breaking_the_scale-quality_barrier_via_unif/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unicedit-10m_a_dataset_and_benchmark_breaking_the_scale-quality_barrier_via_unif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnicEdit-10M: A Dataset and Benchmark Breaking the Scale-Quality Barrier via Unified Verification for Reasoning-Enriched Edits
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_UnicEdit-10M_A_Dataset_and_Benchmark_Breaking_the_Scale-Quality_Barrier_via_CVPR_2026_paper.html)  
 **代码**: 有（论文给出 Project Page / GitHub，具体地址 ⚠️ 以原文为准）  
 **领域**: 图像生成 / 指令式图像编辑 / 数据集与基准  
-**关键词**: 指令式图像编辑、大规模数据集、后验证、专家验证模型、推理编辑基准
+**关键词**: 指令式图像编辑、大规模数据集、后验证、专家验证模型、推理编辑基准  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unicedit-10m_a_dataset_and_benchmark_breaking_the_scale-quality_barrier_via_unif/](https://papernotes.org/CVPR2026/image_generation/unicedit-10m_a_dataset_and_benchmark_breaking_the_scale-quality_barrier_via_unif/)  
 
 ## 一句话总结
 作者用「端到端编辑 + 统一后验证」的轻量管线造出 1000 万级（实际约 1158 万）指令式图像编辑数据集 UnicEdit-10M，并训练一个 7B 双任务专家模型 Qwen-Verify 在低成本下做失败过滤与指令重述，同时配套提出覆盖基础编辑与复杂推理编辑的基准 UnicBench 及一组细粒度指标，系统诊断主流编辑模型的短板。

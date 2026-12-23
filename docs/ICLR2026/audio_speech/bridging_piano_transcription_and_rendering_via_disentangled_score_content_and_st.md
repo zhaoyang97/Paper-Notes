@@ -13,6 +13,9 @@ tags:
   - "扩散风格推荐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Piano Transcription and Rendering via Disentangled Score Content and Style
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://wei-zeng98.github.io/joint-apt-epr/](https://wei-zeng98.github.io/joint-apt-epr/)（demo 页）  
 **领域**: 音乐信息检索 / 符号音乐生成与转录  
 **关键词**: 表演渲染(EPR), 钢琴转录(APT), 内容-风格解耦, Seq2Seq, 扩散风格推荐  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/](https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/)  
 
 ## 一句话总结
 本文把"乐谱→表演"的表情渲染(EPR)与"表演→乐谱"的钢琴转录(APT)这对互逆任务统一进一个 Transformer Seq2Seq 框架，通过解耦"音符级乐谱内容"和"全局表演风格"实现双向建模，并额外训练一个扩散模型从乐谱直接推荐合适风格，让渲染既可控又能自动化。

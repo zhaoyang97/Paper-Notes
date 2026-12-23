@@ -13,13 +13,17 @@ tags:
   - "泄露引导增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowComposer: Composable Flows for Compositional Zero-Shot Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.16641](https://arxiv.org/abs/2603.16641)  
 **代码**: [https://hkust-longgroup.github.io/FlowComposer/](https://hkust-longgroup.github.io/FlowComposer/)  
 **领域**: 多模态VLM / 组合零样本学习  
-**关键词**: 组合零样本学习, Flow Matching, CLIP, 速度场组合, 泄露引导增强
+**关键词**: 组合零样本学习, Flow Matching, CLIP, 速度场组合, 泄露引导增强  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/flowcomposer_composable_flows_for_compositional_zeroshot_learning/)  
 
 ## 一句话总结
 

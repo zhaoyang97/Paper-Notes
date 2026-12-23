@@ -13,13 +13,17 @@ tags:
   - "多模态预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapRL: Stimulating Dense Image Caption Capabilities via Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLelnhqXaC](https://openreview.net/forum?id=JLelnhqXaC)  
 **代码**: https://github.com/xxx (作者提供 CapRL Github Repository，具体地址以 OpenReview 页面为准)  
 **领域**: 多模态VLM / 图像描述 / 强化学习  
-**关键词**: 密集图像描述, RLVR, GRPO, 可验证奖励, 多模态预训练
+**关键词**: 密集图像描述, RLVR, GRPO, 可验证奖励, 多模态预训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/)  
 
 ## 一句话总结
 CapRL 把主观的图像描述质量改写成“纯文本 LLM 能否只凭 caption 答对图像相关选择题”的可验证奖励，用 GRPO 训练 Qwen2.5-VL-3B 生成更稠密、更准确的 caption，并进一步产出 CapRL-5M 数据集，在多模态预训练和 Prism caption 评测中都显著优于 SFT 式 caption 数据。

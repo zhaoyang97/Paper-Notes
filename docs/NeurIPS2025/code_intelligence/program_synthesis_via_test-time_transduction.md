@@ -14,13 +14,17 @@ tags:
   - "edge cases"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Program Synthesis via Test-Time Transduction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17393](https://arxiv.org/abs/2509.17393)  
 **代码**: [GitHub](https://github.com/klee972/SYNTRA)  
 **领域**: 程序合成 / LLM 推理  
-**关键词**: program synthesis, transductive inference, active learning, hypothesis elimination, LLM, edge cases
+**关键词**: program synthesis, transductive inference, active learning, hypothesis elimination, LLM, edge cases  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/](https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/)  
 
 ## 一句话总结
 提出 SYNTRA 框架，将程序合成重新定义为转导式学习——在测试时利用可见的 test inputs 和 LLM 的判断来迭代消除不一致的候选程序假设，通过 greedy maximin 算法最小化 LLM 查询次数，在 4 个 benchmark 上准确率提升最高达 196%。

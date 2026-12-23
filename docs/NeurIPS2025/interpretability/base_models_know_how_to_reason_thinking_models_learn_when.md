@@ -13,13 +13,17 @@ tags:
   - "基座模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Base Models Know How to Reason, Thinking Models Learn When
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07364](https://arxiv.org/abs/2510.07364)  
 **代码**: [https://github.com/cvenhoff/thinking-llms-interp](https://github.com/cvenhoff/thinking-llms-interp)  
 **领域**: LLM 推理 / 机械可解释性 / 表征工程  
-**关键词**: Thinking Models, Steering Vectors, SAE, 推理机制, 基座模型
+**关键词**: Thinking Models, Steering Vectors, SAE, 推理机制, 基座模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/](https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/)  
 
 ## 一句话总结
 通过无监督 SAE 聚类发现 thinking model 的推理机制分类，然后用 steering vector 在基座模型上激活这些潜在推理能力，混合模型恢复高达 91% 的 thinking-base 性能差距（无需权重更新），证明基座模型已具备推理能力，thinking model 只是学会了"何时"部署它们。

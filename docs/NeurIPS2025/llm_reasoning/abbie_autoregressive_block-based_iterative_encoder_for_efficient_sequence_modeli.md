@@ -13,13 +13,17 @@ tags:
   - "upward generalization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbbIE: Autoregressive Block-Based Iterative Encoder for Efficient Sequence Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.08567](https://arxiv.org/abs/2507.08567)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: recurrent Transformer, iterative encoder, test-time scaling, fixed point, upward generalization
+**关键词**: recurrent Transformer, iterative encoder, test-time scaling, fixed point, upward generalization  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/](https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/)  
 
 ## 一句话总结
 提出 AbbIE，一种将 decoder-only Transformer 的中间层（Body）进行递归迭代的架构，只需训练时用 2 次迭代，推理时即可通过增加迭代次数实现 upward generalization，在语言建模困惑度和 zero-shot ICL 任务上均超过标准 Transformer，且可作为标准 Transformer 的 drop-in 替代。

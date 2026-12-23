@@ -13,6 +13,9 @@ tags:
   - "多运行评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We Overconfident in Models and Results for Semi-Supervised 3D Medical Image Segmentation?
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/DirkLiii/TCSeg  
 **领域**: 医学图像 / 半监督 3D 分割  
 **关键词**: 半监督学习, 3D 医学图像分割, 伪标签校准, 不确定性估计, 多运行评测  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/](https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/)  
 
 ## 一句话总结
 这篇论文指出半监督 3D 医学图像分割同时存在模型伪标签过度自信和评测协议过度乐观两类问题，并提出 TCSeg 用置信度-不确定性双轴可靠性和概率、特征、图像三空间校准来抑制确认偏差，同时倡导多随机种子、best/last checkpoint 同时报喜报忧的评测方式。

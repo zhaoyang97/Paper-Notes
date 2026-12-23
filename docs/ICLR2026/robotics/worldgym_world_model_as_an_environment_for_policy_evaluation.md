@@ -13,13 +13,17 @@ tags:
   - "蒙特卡洛 rollout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldGym: World Model as an Environment for Policy Evaluation
 
 **会议**: ICLR 2026  
 **论文**: [项目页](https://world-model-eval.github.io)  
 **代码**: https://world-model-eval.github.io (有)  
 **领域**: 机器人 / 世界模型 / 策略评估  
-**关键词**: 世界模型, 离线策略评估, VLA 策略, 动作条件视频生成, 蒙特卡洛 rollout
+**关键词**: 世界模型, 离线策略评估, VLA 策略, 动作条件视频生成, 蒙特卡洛 rollout  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/](https://papernotes.org/ICLR2026/robotics/worldgym_world_model_as_an_environment_for_policy_evaluation/)  
 
 ## 一句话总结
 本文训练一个动作条件的自回归视频世界模型 WorldGym，把它当作"虚拟环境"让机器人策略在里面跑 rollout、用 VLM 打分，从而在真机部署前就估出策略成功率——实验证明世界模型里的成功率与真实世界成功率高度相关（Pearson r=0.78），且能保持不同版本/规模/训练步数策略之间的相对排名。

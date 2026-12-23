@@ -13,13 +13,17 @@ tags:
   - "Welsch 损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L3DR: 3D-aware LiDAR Diffusion and Rectification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_L3DR_3D-aware_LiDAR_Diffusion_and_Rectification_CVPR_2026_paper.html)  
 **代码**: https://github.com/liuQuan98/L3DR  
 **领域**: 自动驾驶 / 扩散模型 / 3D视觉  
-**关键词**: LiDAR 点云生成, 距离视图扩散, 残差回归, 几何真实感, Welsch 损失
+**关键词**: LiDAR 点云生成, 距离视图扩散, 残差回归, 几何真实感, Welsch 损失  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/](https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/)  
 
 ## 一句话总结
 L3DR 在距离视图（range-view, RV）LiDAR 扩散生成之后接一个 3D 残差回归网络，专门把反投影回 3D 的点云逐点偏移修正掉「深度溢出」「波浪面」等 RV 伪影，并用 Welsch 损失绕开训练对里的高偏差异常区，以极小的算力开销在 KITTI / KITTI360 / nuScenes / Waymo 上把生成几何真实感刷到 SOTA。

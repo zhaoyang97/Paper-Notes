@@ -13,13 +13,17 @@ tags:
   - "Evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoMind: An Interrelated Multi-level Benchmark for Evaluating Empathetic Speech Language Models
 
 **会议**: ICLR2026  
 **arXiv**: [2510.22758](https://arxiv.org/abs/2510.22758)  
 **代码**: [项目主页](https://hlt-cuhksz.github.io/EchoMind/)  
 **领域**: 音频语音  
-**关键词**: Speech Language Model, Empathetic Dialogue, benchmark, Vocal Cue, Evaluation
+**关键词**: Speech Language Model, Empathetic Dialogue, benchmark, Vocal Cue, Evaluation  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/](https://papernotes.org/ICLR2026/audio_speech/echomind_an_interrelated_multi-level_benchmark_for_evaluating_empathetic_speech_/)  
 
 ## 一句话总结
 

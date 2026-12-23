@@ -13,13 +13,17 @@ tags:
   - "查询引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Volume to Value: Preference-Aligned Memory Construction for On-Device RAG
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18271](https://arxiv.org/abs/2605.18271)  
 **代码**: https://github.com/UbiquitousAILab/EPIC (有)  
 **领域**: 安全  
-**关键词**: on-device RAG, 用户偏好, 内存约束, 指令式索引, 查询引导
+**关键词**: on-device RAG, 用户偏好, 内存约束, 指令式索引, 查询引导  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/](https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/)  
 
 ## 一句话总结
 EPIC 把端侧 RAG 的核心瓶颈从「检索时怎么用偏好」前移到「索引时存什么」，用「粗筛 + 细验证 + 查询偏移」三段式 pipeline 只保留与用户偏好对齐的数据并生成「指令-条目」对作为索引单元，在 4 个偏好基准上把存储减小 2404× 的同时偏好对齐准确率绝对提升 20.17 个百分点。

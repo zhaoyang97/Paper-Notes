@@ -7,6 +7,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Automated Interpretability with Output-Centric Feature Descriptions
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/yoavgur/Feature-Descriptions](https://github.com/yoavgur/Feature-Descriptions)
 - **领域**: 可解释性 / 自动化解释管线
 - **关键词**: 自动化可解释性, 特征描述, 输出导向, SAE特征, 模型转向
+- **网页版**: [https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/](https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/)
 
 ## 一句话总结
 

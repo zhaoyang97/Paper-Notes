@@ -13,13 +13,17 @@ tags:
   - "免训练解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Attention, Different Truths: Put Logit-Lens over Visual Attention to Detect and Mitigate LVLM Object Hallucination
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Same_Attention_Different_Truths_Put_Logit-Lens_over_Visual_Attention_to_CVPR_2026_paper.html)  
 **代码**: https://github.com/wzczc/SADT  
 **领域**: 多模态VLM  
-**关键词**: 物体幻觉, LVLM, Logit Lens, 注意力分析, 免训练解码
+**关键词**: 物体幻觉, LVLM, Logit Lens, 注意力分析, 免训练解码  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/](https://papernotes.org/CVPR2026/hallucination/same_attention_different_truths_put_logit-lens_over_visual_attention_to_detect_a/)  
 
 ## 一句话总结
 本文用 Logit-Lens 重新审视 LVLM 物体幻觉，发现真实物体与幻觉物体在中后层"注意力强度其实一样"，关键不在"看多少"而在"看的地方解码出来是不是同一个东西"，据此把幻觉分成"视觉不确定"与"上下文先验"两类，并提出免训练的"检测—缓解"框架（LLCC 检测 + HARM 掩码 + VEED 解码增强），在多个幻觉基准上取得 SOTA。

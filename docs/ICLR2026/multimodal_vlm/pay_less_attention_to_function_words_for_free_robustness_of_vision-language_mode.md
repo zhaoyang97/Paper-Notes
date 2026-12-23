@@ -13,13 +13,17 @@ tags:
   - "差分注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pay Less Attention to Function Words for Free Robustness of Vision-Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4K2NNr9W5C](https://openreview.net/forum?id=4K2NNr9W5C)  
 **代码**: https://github.com/michaeltian108/FDA  
 **领域**: 多模态VLM / 对抗鲁棒性  
-**关键词**: 视觉-语言模型, 对抗鲁棒性, 跨模态对齐, 功能词, 差分注意力
+**关键词**: 视觉-语言模型, 对抗鲁棒性, 跨模态对齐, 功能词, 差分注意力  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/](https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/)  
 
 ## 一句话总结
 作者发现"功能词"（the/a/of 这类几乎不携带语义的高频词）是视觉-语言模型在跨模态对抗攻击下的脆弱点，于是提出 **Function-word De-Attention (FDA)**：在融合编码器的注意力里并行算一份"功能词→图像"的跨注意力当作干扰，再从原始注意力中差分地减掉它，从而在几乎不掉干净性能（<1%）的前提下，把检索任务的攻击成功率平均降 18/13/53%、视觉定位降约 90%。

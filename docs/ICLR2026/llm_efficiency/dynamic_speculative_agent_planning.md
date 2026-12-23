@@ -13,13 +13,17 @@ tags:
   - "TD 学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Speculative Agent Planning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YZ5k2dVj6O](https://openreview.net/forum?id=YZ5k2dVj6O)  
 **代码**: https://github.com/guanyilin428/Dynamic-Speculative-Planning  
 **领域**: LLM效率 / Agent / 推测执行  
-**关键词**: 推测式规划, LLM 智能体加速, 在线强化学习, 延迟-成本权衡, TD 学习
+**关键词**: 推测式规划, LLM 智能体加速, 在线强化学习, 延迟-成本权衡, TD 学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/](https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/)  
 
 ## 一句话总结
 针对 LLM 智能体"边规划边推测执行"时固定推测步长 $k$ 要么省不了时间、要么烧掉大量冗余 token 的问题，本文提出 DSP：用一个轻量 DistilBERT 回归器在线（无需任何部署前准备）预测每一步该推测多远，并把预测建模成强化学习里的状态值函数用 TD 学习更新，在保持"无损加速"的同时把总成本降 30%、无效成本降最高 60%，还暴露一个旋钮让用户自由滑动延迟与成本的取舍。

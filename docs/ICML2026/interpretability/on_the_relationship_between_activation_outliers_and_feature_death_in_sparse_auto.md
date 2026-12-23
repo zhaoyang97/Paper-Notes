@@ -13,13 +13,17 @@ tags:
   - "TopK SAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Relationship Between Activation Outliers and Feature Death in Sparse Autoencoders
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31518](https://arxiv.org/abs/2605.31518)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 稀疏自编码器, feature death, 激活离群, mean-centering, TopK SAE
+**关键词**: 稀疏自编码器, feature death, 激活离群, mean-centering, TopK SAE  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/](https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/)  
 
 ## 一句话总结
 本文指出 SAE 中"死特征"问题的真正根源不是训练动力学而是激活分布的几何性质——用 $\gamma=\|\bm{\mu}\|/\|\bm{\sigma}\|$ 量化"维度级离群"严重程度，从初始化就解析地预测死率（454 个模型-层组合上 Spearman $\rho=0.82\sim0.89$），并证明仅用 mean-centering 就能把 AlphaFold3/ESM3 等高 $\gamma$ 模型的死率从 70%+ 降到接近零。

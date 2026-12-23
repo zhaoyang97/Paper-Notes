@@ -13,6 +13,9 @@ tags:
   - "DETR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heuristic-inspired Reasoning Priors Facilitate Data-Efficient Referring Object Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/xuzhang1199/HeROD  
 **领域**: 目标检测 / 多模态VLM  
 **关键词**: 指代目标检测, 数据高效, 推理先验, Grounding 检测, DETR  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/](https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/)  
 
 ## 一句话总结
 针对"标注稀缺时指代目标检测（ROD）模型性能骤降"的问题，本文先定义了低数据/少样本的 De-ROD 评测协议，再提出 HeROD：把从指代短语直接派生出的、可解释的**空间方位先验**和**视觉语义先验**像 A\* 的启发式代价一样，注入到 DETR 检测流水线的三个阶段（候选排序、最终预测、匈牙利匹配），在 RefCOCO/+/g 的极低数据（0.1%~5%）和少样本设置下相比 Grounding DINO / UNINEXT 普遍涨 3~16 个点。

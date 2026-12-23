@@ -15,13 +15,17 @@ tags:
   - "前门调整"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Certificate against Latent Variables with Partially Unidentifiable Dynamics
 
 **会议**: ICML2025  
 **arXiv**: [2506.17927](https://arxiv.org/abs/2506.17927)  
 **代码**: 无  
 **领域**: 安全RL / Safe Control  
-**关键词**: 安全证书, 潜变量, 部分可辨识动力学, 因果强化学习, 控制障碍函数, 分布偏移, 前门调整
+**关键词**: 安全证书, 潜变量, 部分可辨识动力学, 因果强化学习, 控制障碍函数, 分布偏移, 前门调整  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/](https://papernotes.org/ICML2025/reinforcement_learning/safety_certificate_against_latent_variables_with_partially_unidentifiable_dynami/)  
 
 ## 一句话总结
 

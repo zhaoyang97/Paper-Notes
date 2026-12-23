@@ -13,13 +13,17 @@ tags:
   - "立体内窥镜"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Surgical Robotic Manipulation with 3D Spatial Priors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Learning_Surgical_Robotic_Manipulation_with_3D_Spatial_Priors_CVPR_2026_paper.html)  
 **代码**: 待开源（作者声明 dataset 与 code 将公开）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 手术机器人、视觉运动策略、模仿学习、3D 几何先验、立体内窥镜
+**关键词**: 手术机器人、视觉运动策略、模仿学习、3D 几何先验、立体内窥镜  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/](https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/)  
 
 ## 一句话总结
 把一个前馈式 3D 几何重建模型（MASt3R）在自建的合成手术数据集上微调，端到端地从立体内窥镜图像里抽出 3D 隐式表征，再用轻量连接器把它对齐到机器人动作空间，让真实手术机器人在打结、离体胆囊解剖等精细任务上不靠腕部相机就能拿到 SOTA 成功率。

@@ -13,6 +13,9 @@ tags:
   - "KV-cache优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Related Token Compression in Multimodal Large Language Models from an Explainability Perspective
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态VLM / VLM效率 / 视觉Token压缩  
 **关键词**: 视觉token压缩、MLLM推理加速、可解释性、任务相关剪枝、KV-cache优化  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/](https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/)  
 
 ## 一句话总结
 这篇论文用 Transformer 可解释性方法估计视觉 token 对当前指令的任务相关性，并训练一个轻量卷积压缩器在 LLM 输入端提前剪掉低相关 token，从而在 Qwen2-VL、LLaVA-OneVision 和 VILA1.5 上显著减少 FLOPs、prefill 时间与 KV-cache，同时尽量保持图像和视频理解性能。

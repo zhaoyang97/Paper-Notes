@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiShotMaster: A Controllable Multi-Shot Video Generation Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MultiShotMaster_A_Controllable_Multi-Shot_Video_Generation_Framework_CVPR_2026_paper.html)  
 **代码**: 项目页 https://qinghew.github.io/MultiShotMaster （代码待确认）  
 **领域**: 视频生成 / 可控生成 / 扩散模型  
-**关键词**: 多镜头视频生成, RoPE, 参考注入, 叙事一致性, DiT
+**关键词**: 多镜头视频生成, RoPE, 参考注入, 叙事一致性, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/](https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/)  
 
 ## 一句话总结
 MultiShotMaster 在一个约 1B 参数的预训练单镜头 T2V 模型上，只靠改造两种 RoPE（叙事相移 + 时空定位）加一个注意力掩码，就实现了"镜头数/时长可变、每镜头独立文本、主体可指定位置与运动、背景可定制"的多镜头视频生成，且不引入额外 adapter，在文本对齐、跨镜头一致性、转场精度、叙事连贯性上全面超过 CineTrans / EchoShot / VACE / Phantom。

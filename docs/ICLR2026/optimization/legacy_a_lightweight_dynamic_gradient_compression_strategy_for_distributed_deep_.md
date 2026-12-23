@@ -14,6 +14,9 @@ tags:
   - "联邦学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEGACY: A Lightweight Dynamic Gradient Compression Strategy for Distributed Deep Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/LEGACY-compression/LEGACY](https://github.com/LEGACY-compression/LEGACY)  
 **领域**: optimization / 分布式训练 / 梯度压缩  
 **关键词**: 梯度压缩, 通信瓶颈, Top-k 稀疏化, 动态调度器, 分布式训练, 联邦学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/](https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/)  
 
 ## 一句话总结
 LEGACY 抛开需要调参或计算密集的自适应压缩器，仅凭"层大小"和"训练阶段"这两个免费可得的信号，为任意压缩器（Top-k、QSGD、PowerSGD 等）配上一个轻量动态调度器，在相同通信量下显著提升精度。

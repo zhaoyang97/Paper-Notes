@@ -13,13 +13,17 @@ tags:
   - "长短程信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Graph Spectral Wavelet Convolution via Chebyshev Order Decomposition
 
 **会议**: ICML 2025  
 **arXiv**: [2405.13806](https://arxiv.org/abs/2405.13806)  
 **代码**: [https://github.com/liun-online/WaveGC](https://github.com/liun-online/WaveGC)  
 **领域**: 图学习  
-**关键词**: 图小波, 谱卷积, Chebyshev多项式, 多分辨率, 长短程信息
+**关键词**: 图小波, 谱卷积, Chebyshev多项式, 多分辨率, 长短程信息  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/](https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/)  
 
 ## 一句话总结
 提出 WaveGC——通过分离 Chebyshev 多项式的奇偶项构建严格满足可容许性条件的可学习图小波，结合矩阵值滤波核的多分辨率图谱卷积网络，在短程和长程图任务上均实现一致改进（VOC 上提升 15.7%）。

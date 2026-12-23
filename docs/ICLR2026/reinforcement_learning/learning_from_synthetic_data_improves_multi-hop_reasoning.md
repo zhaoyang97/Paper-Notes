@@ -13,13 +13,17 @@ tags:
   - "虚拟世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Synthetic Data Improves Multi-hop Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.02091](https://arxiv.org/abs/2603.02091)  
 **代码**: [GitHub](https://github.com/kilian-group/phantom-reasoning)  
 **领域**: LLM推理/强化学习  
-**关键词**: 合成数据, 多跳推理, RLVR, 知识组合, 虚拟世界
+**关键词**: 合成数据, 多跳推理, RLVR, 知识组合, 虚拟世界  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_synthetic_data_improves_multi-hop_reasoning/)  
 
 ## 一句话总结
 发现在完全虚构的规则生成合成数据上做RLVR训练，能显著提升LLM在真实多跳推理任务上的表现（Qwen3-0.6B提升56%-131%），因为模型学到了知识组合这一通用推理技能而非记忆事实知识。

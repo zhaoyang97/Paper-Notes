@@ -13,13 +13,17 @@ tags:
   - "token效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Training Elicits Concise Reasoning in Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20122](https://arxiv.org/abs/2502.20122)  
 **代码**: [https://github.com/TergelMunkhbat/concise-reasoning](https://github.com/TergelMunkhbat/concise-reasoning)  
 **领域**: LLM/NLP  
-**关键词**: 简洁推理, 自训练, Best-of-N采样, Few-shot条件化, token效率
+**关键词**: 简洁推理, 自训练, Best-of-N采样, Few-shot条件化, token效率  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/self-training_elicits_concise_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 发现 LLM 输出分布中天然包含简洁推理路径，提出 FS-BoN（Few-shot 条件化 + Best-of-N 采样）自训练框架，从模型自身分布中筛选短且正确的推理样本进行微调，在 GSM8K 和 MATH 上跨 5 个模型族实现平均 30% token 缩减且不损准确率，效率为先前方法 Rational Metareasoning 的 2.4 倍。

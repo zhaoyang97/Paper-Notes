@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResCP: Reservoir Conformal Prediction for Time Series Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.05060](https://arxiv.org/abs/2510.05060)  
 **代码**: 无  
 **领域**: 时间序列/不确定性量化  
-**关键词**: conformal prediction, reservoir computing, echo state network, prediction interval, training-free
+**关键词**: conformal prediction, reservoir computing, echo state network, prediction interval, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/](https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/)  
 
 ## 一句话总结
 首次将储备计算（Echo State Network）引入保形预测，通过随机初始化ESN编码残差序列的时间动态，利用状态相似性自适应重加权历史残差构建局部预测区间，无需任何训练即在4个真实数据集上实现SOTA的Winkler分数，速度比HopCPT快20-80×。

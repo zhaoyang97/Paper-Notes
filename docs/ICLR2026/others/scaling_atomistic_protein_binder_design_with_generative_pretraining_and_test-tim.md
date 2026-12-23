@@ -12,6 +12,9 @@ tags:
   - "合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute
 
 **会议**: ICLR 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [Project page (NVIDIA GenAIR)](https://research.nvidia.com/labs/genair/proteina-complexa/)  
 **代码**: 将开源（源码 / 模型权重 / Teddymer 数据集）  
 **领域**: AI for Science / 蛋白质设计 / 生成式建模  
-**关键词**: 蛋白质 binder 设计、流匹配、推理时计算扩展、全原子生成、合成数据集
+**关键词**: 蛋白质 binder 设计、流匹配、推理时计算扩展、全原子生成、合成数据集  
+**网页版**: [https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/](https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/)  
 
 ## 一句话总结
 本文提出 **Proteína-Complexa（Complexa）**，把蛋白质 binder（结合蛋白）设计中长期割裂的"生成式建模"和"hallucination 序列优化"两条路线统一进同一框架：先用一个从 AFDB 结构域互作里造出来的大规模合成数据集 **Teddymer** 预训练一个全原子流匹配生成基座，再在推理时把扩散/流模型里的 test-time scaling 算法（Best-of-N、beam search、FKS、MCTS）搬过来，用结构预测器的界面置信度当奖励去"搜"出强 binder，在归一化算力预算下大幅超过 BindCraft 等 hallucination 方法。

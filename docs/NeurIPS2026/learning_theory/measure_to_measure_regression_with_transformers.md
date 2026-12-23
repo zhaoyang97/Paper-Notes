@@ -13,12 +13,16 @@ tags:
   - "单细胞摄动响应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # measure-to-measure regression with transformers
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.28075](https://arxiv.org/abs/2605.28075)  
 **领域**: 学习理论  
-**关键词**: 测度回归, 流匹配, Transformer, 均值场动力学, 单细胞摄动响应
+**关键词**: 测度回归, 流匹配, Transformer, 均值场动力学, 单细胞摄动响应  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/](https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/)  
 
 ## 一句话总结
 本文形式化了非线性测度到测度（M2M）回归问题，并利用 Transformer 天生的均值场与测度依赖结构，提出了静态推前映射（M2M-Static）与动态速度场流匹配（M2M-TFM）两种高表达力且可扩展的算子学习方法。

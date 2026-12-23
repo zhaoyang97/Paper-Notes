@@ -13,6 +13,9 @@ tags:
   - "Partial Observability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://tinyurl.com/membenchrobots](https://tinyurl.com/membenchrobots) (`pip install mikasa-robo-suite`, MIT)  
 **领域**: 机器人操作 / 记忆强化学习  
 **关键词**: Memory RL, POMDP, Tabletop Manipulation, Benchmark, Partial Observability  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/](https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/)  
 
 ## 一句话总结
 提出 MIKASA 记忆基准套件——用一套四类记忆任务分类框架统一了碎片化的记忆 RL 评测，并首次构建了 32 个桌面机器人操作记忆任务（MIKASA-Robo），系统暴露了主流 RL/VLA 智能体在部分可观测操作任务上的记忆短板。

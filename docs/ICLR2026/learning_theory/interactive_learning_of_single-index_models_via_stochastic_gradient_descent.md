@@ -17,6 +17,9 @@ tags:
   - "后悔界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Learning of Single-Index Models via Stochastic Gradient Descent
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 未公开  
 **领域**: 学习理论 / 老虎机理论  
 **关键词**: 单指标模型, SGD, 广义线性老虎机, ridge bandit, 特征学习, burn-in, 样本复杂度, 后悔界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/](https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/)  
 
 ## 一句话总结
 本文证明：在交互式（老虎机）环境下学习单指标模型时，最朴素的归一化 SGD 配上合适的学习率与探索强度调度，就能在"烧入期(burn-in)"和"学习期(learning)"两个阶段同时取得近乎最优的样本复杂度与后悔界，无需任何为特定 link 函数定制的零阶探索算法。

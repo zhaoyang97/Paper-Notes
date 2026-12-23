@@ -13,13 +13,17 @@ tags:
   - "去噪路径依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuGuard: How Intrinsic Safety is Lost and Found in Diffusion Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zBPzxhso8M](https://openreview.net/forum?id=zBPzxhso8M)  
 **代码**: https://github.com/niez233/DiffuGuard  
 **领域**: 扩散 LLM 安全 / 越狱防御  
-**关键词**: 扩散语言模型, 越狱攻击, 推理时防御, remask 策略, 去噪路径依赖
+**关键词**: 扩散语言模型, 越狱攻击, 推理时防御, remask 策略, 去噪路径依赖  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/](https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/)  
 
 ## 一句话总结
 本文首次从扩散大语言模型（dLLM）的迭代推理结构出发，揭示其越狱脆弱性来自「步内贪婪 remask 偏置」和「步间去噪路径依赖」两个机制，并据此提出免训练、即插即用的 DiffuGuard 框架（随机退火 remask + 块级审计修复），把六种越狱攻击的平均攻击成功率从 47.9% 压到 14.7%，同时几乎不损失通用能力与推理速度。

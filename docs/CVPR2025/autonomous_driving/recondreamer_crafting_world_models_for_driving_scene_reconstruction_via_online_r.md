@@ -13,13 +13,17 @@ tags:
   - "新轨迹渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReconDreamer: Crafting World Models for Driving Scene Reconstruction via Online Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.19548](https://arxiv.org/abs/2411.19548)  
 **代码**: [https://recondreamer.github.io](https://recondreamer.github.io)  
 **领域**: 自动驾驶 / 场景重建 / 世界模型  
-**关键词**: 驾驶场景重建, 世界模型, 3D高斯渲染, 在线修复, 新轨迹渲染
+**关键词**: 驾驶场景重建, 世界模型, 3D高斯渲染, 在线修复, 新轨迹渲染  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/](https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/)  
 
 ## 一句话总结
 

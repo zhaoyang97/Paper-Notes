@@ -13,13 +13,17 @@ tags:
   - "粒度感知检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniversalRAG: 多模态语料库的检索增强生成
 
 **会议**: ACL 2026  
 **arXiv**: [2504.20734](https://arxiv.org/abs/2504.20734)  
 **代码**: https://github.com/universalrag  
 **领域**: 多模态 VLM / 检索增强生成  
-**关键词**: 检索增强生成, 多模态, 路由机制, 模态间隙, 粒度感知检索
+**关键词**: 检索增强生成, 多模态, 路由机制, 模态间隙, 粒度感知检索  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/](https://papernotes.org/ACL2026/multimodal_vlm/universalrag_retrieval-augmented_generation_over_corpora_of_diverse_modalities_a/)  
 
 ## 一句话总结
 

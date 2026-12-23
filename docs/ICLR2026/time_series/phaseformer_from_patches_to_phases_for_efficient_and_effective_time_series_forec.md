@@ -13,13 +13,17 @@ tags:
   - "效率-效果权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaseFormer: From Patches to Phases for Efficient and Effective Time Series Forecasting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lk9SqMQzhX](https://openreview.net/forum?id=Lk9SqMQzhX)  
 **代码**: https://github.com/neumyor/PhaseFormer_TSL  
 **领域**: 时间序列预测  
-**关键词**: 周期建模、相位 token、轻量预测、路由注意力、效率-效果权衡
+**关键词**: 周期建模、相位 token、轻量预测、路由注意力、效率-效果权衡  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/](https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/)  
 
 ## 一句话总结
 针对长序列预测中 patch token 因周期模式漂移而导致参数量/算力暴涨的问题，本文换用"相位（phase）视角"——把跨周期同一偏移位置的值聚成 token，证明它比 patch 更平稳、更低维，并据此设计仅约 1k 参数的 PhaseFormer，在七个基准上达到 SOTA 精度的同时把 FLOPs 削减约 99.99%。

@@ -13,13 +13,17 @@ tags:
   - "单细胞轨迹推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delay Flow Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lH1XblLpo](https://openreview.net/forum?id=6lH1XblLpo)  
 **代码**: 待确认  
 **领域**: 生成模型 / 流匹配 / 分布迁移  
-**关键词**: Flow Matching, 时滞微分方程 (DDE), 轨迹交叉, 异质分布, 单细胞轨迹推断
+**关键词**: Flow Matching, 时滞微分方程 (DDE), 轨迹交叉, 异质分布, 单细胞轨迹推断  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/](https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/)  
 
 ## 一句话总结
 把流匹配（Flow Matching）背后的常微分方程（ODE）换成**时滞微分方程（DDE）**，让向量场依赖历史状态，从而天然支持轨迹交叉、异质分布间的精确迁移以及对时滞动力系统的建模，在合成数据、单细胞轨迹推断和图像生成上都优于 ODE 版 FM。

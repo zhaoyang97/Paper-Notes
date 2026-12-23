@@ -13,13 +13,17 @@ tags:
   - "防御评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARASITE: Conditional System Prompt Poisoning to Hijack LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2505.16888](https://arxiv.org/abs/2505.16888)  
 **代码**: https://github.com/vietph34/PARASITE  
 **领域**: LLM安全 / 提示词安全 / 系统提示供应链  
-**关键词**: 条件式提示词中毒, 系统提示安全, 黑盒攻击, 离散提示优化, 防御评估
+**关键词**: 条件式提示词中毒, 系统提示安全, 黑盒攻击, 离散提示优化, 防御评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/](https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/)  
 
 ## 一句话总结
 PARASITE 将“从公开市场下载的系统提示词可能被植入条件触发后门”形式化为新的供应链威胁，并用全局语义搜索加词级贪心扰动在黑盒条件下生成高隐蔽、只在目标问题上劫持回答的系统提示。

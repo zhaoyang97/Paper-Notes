@@ -13,6 +13,9 @@ tags:
   - "全身控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Mimicry: Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 类人机器人, 人-机器人交互, 动作重定向, 扩散策略, 全身控制  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/](https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/)  
 
 ## 一句话总结
 为了让类人机器人学会拥抱、握手、击掌这类全身物理交互，本文先用接触语义保留的重定向（PAIR）把海量"人-人交互"数据翻译成物理一致的"人-机器人交互"数据，再用一个把"何时动"与"何处动"解耦的分层扩散策略（D-STAR）学会同步交互，在 6 类交互任务上平均成功率达 75.4%，并在 Unitree G1 实机部署。

@@ -13,13 +13,17 @@ tags:
   - "agent exploration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynWorld: Virtual Scenario Synthesis for Agentic Action Knowledge Refinement
 
 **会议**: ACL 2025  
 **arXiv**: [2504.03561](https://arxiv.org/abs/2504.03561)  
 **代码**: [https://github.com/zjunlp/SynWorld](https://github.com/zjunlp/SynWorld)  
 **领域**: LLM Agent / 工具学习  
-**关键词**: action knowledge, MCTS, scenario synthesis, tool learning, agent exploration
+**关键词**: action knowledge, MCTS, scenario synthesis, tool learning, agent exploration  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/](https://papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/)  
 
 ## 一句话总结
 SynWorld 提出让 Agent 在合成的虚拟场景中通过蒙特卡洛树搜索（MCTS）来探索和优化动作知识（工具描述和工作流），使 Agent 能够自主适应新环境的工具使用，在 ToolBench 上比 ReAct 基线提升约 9 个百分点。

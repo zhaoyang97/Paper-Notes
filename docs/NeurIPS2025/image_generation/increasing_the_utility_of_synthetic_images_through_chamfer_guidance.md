@@ -14,12 +14,16 @@ tags:
   - "免训练推理引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Increasing the Utility of Synthetic Images through Chamfer Guidance
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.10631](https://arxiv.org/abs/2508.10631)  
 **领域**: 图像生成 / 合成数据  
 **关键词**: Chamfer Distance, 扩散模型引导, 合成训练数据, 图像多样性, 分布匹配, 免训练推理引导  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/](https://papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/)  
 
 ## 一句话总结
 

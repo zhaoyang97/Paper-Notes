@@ -14,6 +14,9 @@ tags:
   - "ICF-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Forget What They Should? Evaluating In-Context Forgetting in Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/qianyuli123/ICF-Bench](https://github.com/qianyuli123/ICF-Bench)  
 **领域**: LLM 安全 / 评测基准  
 **关键词**: 上下文遗忘, In-Context Forgetting, 选择性遗忘, 隐私保护, 多轮对话评测, ICF-Bench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/](https://papernotes.org/ICLR2026/llm_safety/do_llms_forget_what_they_should_evaluating_in-context_forgetting_in_large_langua/)  
 
 ## 一句话总结
 本文提出 ICF-Bench——首个系统评测 LLM「上下文内选择性遗忘」能力的基准，用配对的 NoForget/Forget 任务和 SFRR 指标揭示出一个反直觉的事实：模型记得住，却忘不掉，且记忆能力越强并不意味着遗忘能力越强。

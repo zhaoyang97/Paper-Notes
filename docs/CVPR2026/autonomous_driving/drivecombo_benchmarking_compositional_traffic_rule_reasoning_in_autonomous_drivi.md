@@ -13,6 +13,9 @@ tags:
   - "CARLA仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drivecombo_benchmarking_compositional_traffic_rule_reasoning_in_autonomous_drivi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivecombo_benchmarking_compositional_traffic_rule_reasoning_in_autonomous_drivi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveCombo: Benchmarking Compositional Traffic Rule Reasoning in Autonomous Driving
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自动驾驶 / 多模态VLM Benchmark  
 **关键词**: 交通规则推理, 自动驾驶基准, 多模态大模型, 规则组合, CARLA仿真  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivecombo_benchmarking_compositional_traffic_rule_reasoning_in_autonomous_drivi/](https://papernotes.org/CVPR2026/autonomous_driving/drivecombo_benchmarking_compositional_traffic_rule_reasoning_in_autonomous_drivi/)  
 
 ## 一句话总结
 DriveCombo 是首个面向"组合式交通规则推理"的多模态基准：用一个从单规则理解到规则冲突仲裁的五级认知阶梯组织 7 万道选择题，并用 Rule2Scene Agent 把文本法规自动转成 CARLA 中可执行的 3D 驾驶场景；评测 14 个主流 MLLM 发现它们在最高级冲突仲裁任务上准确率骤降到 41%–44%，远低于人类的 >98%。

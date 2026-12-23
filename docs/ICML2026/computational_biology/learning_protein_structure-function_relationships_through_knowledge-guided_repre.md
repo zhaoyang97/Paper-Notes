@@ -13,13 +13,17 @@ tags:
   - "冗余消除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Protein Structure-Function Relationships through Knowledge-guided Representation Decomposition
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23960](https://arxiv.org/abs/2605.23960)  
 **代码**: https://github.com/AI-HPC-Research-Team/ProtDiS (有)  
 **领域**: 科学计算 / 蛋白质表示学习 / 解耦表示  
-**关键词**: 蛋白质结构-功能、知识引导解耦、信息瓶颈、ESM-3、冗余消除
+**关键词**: 蛋白质结构-功能、知识引导解耦、信息瓶颈、ESM-3、冗余消除  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/](https://papernotes.org/ICML2026/computational_biology/learning_protein_structure-function_relationships_through_knowledge-guided_repre/)  
 
 ## 一句话总结
 ProtDiS 把预训练蛋白质微环境嵌入（如 ESM-3）通过信息瓶颈+冗余消除的方式拆解成 8 个生物物理可解释的"知识通道"和 1 个残差通道，让结构表示在十二个下游任务（尤其是结构相似但功能不同的情形）上一致提升。

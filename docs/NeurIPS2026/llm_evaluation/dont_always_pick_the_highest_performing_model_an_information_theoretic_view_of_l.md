@@ -13,12 +13,16 @@ tags:
   - "次模优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Always Pick the Highest-Performing Model: An Information Theoretic View of LLM Ensemble Selection
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08003](https://arxiv.org/abs/2602.08003)  
 **领域**: LLM评测  
-**关键词**: 大语言模型集成, 互信息, 高斯Copula, 误差相关性, 次模优化
+**关键词**: 大语言模型集成, 互信息, 高斯Copula, 误差相关性, 次模优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/](https://papernotes.org/NeurIPS2026/llm_evaluation/dont_always_pick_the_highest_performing_model_an_information_theoretic_view_of_l/)  
 
 ## 一句话总结
 针对大语言模型集成中同源模型误差高度相关导致直接挑选最高精度模型失效的问题，本文基于高斯Copula与信息论分解证明了集成饱和误差下界，并提出了贪心互信息（Greedy MI）模型子集选择算法，在相同查询预算下显著超越传统Top-k准确率基线。

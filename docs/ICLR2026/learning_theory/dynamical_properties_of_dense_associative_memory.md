@@ -14,13 +14,17 @@ tags:
   - "存储容量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamical properties of dense associative memory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TeDkzf34hs](https://openreview.net/forum?id=TeDkzf34hs)  
 **代码**: 无  
 **领域**: 学习理论 / 联想记忆动力学  
-**关键词**: 稠密联想记忆, 现代 Hopfield 网络, 生成泛函分析, 吸引域, 存储容量
+**关键词**: 稠密联想记忆, 现代 Hopfield 网络, 生成泛函分析, 吸引域, 存储容量  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/](https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/)  
 
 ## 一句话总结
 本文第一次用生成泛函分析（GFA）给出稠密联想记忆（现代 Hopfield 网络）在大系统极限下**动力学**的渐近精确解，定量刻画了召回过程的收敛时间与吸引域大小，并揭示出当激活非线性阶数 $n\ge 3$ 时召回不再给自己引入额外噪声——这正是现代 Hopfield 网络比经典模型更鲁棒的根源。

@@ -13,13 +13,17 @@ tags:
   - "记忆选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HawkesLLM: Semantic Uncertainty Propagation in Agentic Text Simulation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23043](https://arxiv.org/abs/2605.23043)  
 **代码**: 待确认  
 **领域**: LLM Agent / 文本模拟 / 不确定性  
-**关键词**: Hawkes 过程, 语义不确定性, 智能体文本模拟, 级联生成, 记忆选择
+**关键词**: Hawkes 过程, 语义不确定性, 智能体文本模拟, 级联生成, 记忆选择  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/](https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/)  
 
 ## 一句话总结
 HawkesLLM 把多变量 Hawkes 点过程嫁接到 LLM 智能体文本模拟循环中：Hawkes 负责安排"何时由哪个节点生成"以及"用哪些历史节点的输出作为压缩记忆"，LLM 只负责把被选中的记忆写成下一条事件，在 GDELT Artemis II 新闻级联上获得了在紧凑提示预算下仍随时间上升的后段语义对齐度。

@@ -13,13 +13,17 @@ tags:
   - "即时监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PropFly: Learning to Propagate via On-the-Fly Supervision from Pre-trained Video Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_PropFly_Learning_to_Propagate_via_On-the-Fly_Supervision_from_Pre-trained_Video_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://kaist-viclab.github.io/PropFly_site/）  
 **领域**: 视频生成  
-**关键词**: 传播式视频编辑, 视频扩散模型, Flow Matching, Classifier-Free Guidance, 即时监督
+**关键词**: 传播式视频编辑, 视频扩散模型, Flow Matching, Classifier-Free Guidance, 即时监督  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/](https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/)  
 
 ## 一句话总结
 PropFly 用冻结的预训练视频扩散模型（VDM）自己当"监督来源"：对同一个加噪 latent 用低/高两个 CFG 尺度做一步去噪估计，得到结构对齐、语义有差异的"源/目标"视频对，再用一个新的 GMFM 损失训练 adapter 学会把"编辑后的首帧"传播到整段视频——全程不需要任何成对的（原视频，编辑后视频）数据集，却在多个视频编辑 benchmark 上显著超过 SOTA。

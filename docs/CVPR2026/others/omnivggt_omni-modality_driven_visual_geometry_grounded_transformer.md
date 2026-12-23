@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVGGT: Omni-Modality Driven Visual Geometry Grounded Transformer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_OmniVGGT_Omni-Modality_Driven_Visual_Geometry_Grounded_Transformer_CVPR_2026_paper.html)  
 **代码**: https://livioni.github.io/OmniVGGT-official/ (项目页)  
 **领域**: 其他  
-**关键词**: 3D基础模型, 多模态几何先验, 零卷积注入, 随机模态融合, VLA
+**关键词**: 3D基础模型, 多模态几何先验, 零卷积注入, 随机模态融合, VLA  
+**网页版**: [https://papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/](https://papernotes.org/CVPR2026/others/omnivggt_omni-modality_driven_visual_geometry_grounded_transformer/)  
 
 ## 一句话总结
 OmniVGGT 在 VGGT 这类前馈 3D 基础模型上加了一个轻量 GeoAdapter，让模型能在训练和推理时灵活吸收**任意数量**的辅助几何模态（深度、相机内参/位姿），即便只给 RGB 也能超过 VGGT，给了辅助信息后还能进一步大幅提升，并把它接到 VLA 模型上改善了机器人操作。

@@ -13,13 +13,17 @@ tags:
   - "大规模数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildAvatar: Learning In-the-Wild 3D Avatars from the Web
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.02165](https://arxiv.org/abs/2407.02165)  
 **代码**: [https://wildavatar.github.io/](https://wildavatar.github.io/)  
 **领域**: 人体理解 / 3D 人体重建  
-**关键词**: 3D人体avatar, 野外数据集, 自动标注, SMPL估计, 大规模数据
+**关键词**: 3D人体avatar, 野外数据集, 自动标注, SMPL估计, 大规模数据  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/](https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/)  
 
 ## 一句话总结
 提出自动化标注管线和过滤协议，从 YouTube 视频中构建了 WildAvatar——一个包含 10,000+ 人体对象的大规模野外 3D avatar 创建数据集，规模比此前数据集大 10 倍以上，并在 EMDB 基准上超越现有 SMPL 标注方法。

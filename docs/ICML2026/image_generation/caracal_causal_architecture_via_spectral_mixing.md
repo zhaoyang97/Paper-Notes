@@ -13,13 +13,17 @@ tags:
   - "SSM 对比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Caracal: Causal Architecture via Spectral Mixing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00292](https://arxiv.org/abs/2605.00292)  
 **代码**: 见论文 Appendix E  
 **领域**: LLM效率 / 序列建模 / 长上下文  
-**关键词**: FFT、注意力替代、因果建模、长序列、SSM 对比
+**关键词**: FFT、注意力替代、因果建模、长序列、SSM 对比  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/](https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/)  
 
 ## 一句话总结
 Caracal 用 $\mathcal{O}(L \log L)$ 的多头傅立叶（MHF）模块替换 Transformer 的 $\mathcal{O}(L^2)$ 注意力，通过"pad-FFT-multiply-iFFT-truncate"实现频域内的严格因果掩码，并完全去掉位置编码，仅用标准 FFT 算子（不依赖 Mamba 那样的 CUDA kernel）就在 Tiny→Large 全尺度上与 Llama / Mamba / Mamba-2 / Jamba 性能相当。

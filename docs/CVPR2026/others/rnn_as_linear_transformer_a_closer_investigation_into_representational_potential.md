@@ -12,13 +12,17 @@ tags:
   - "特征图评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNN as Linear Transformer: A Closer Investigation into Representational Potentials of Visual Mamba Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RNN_as_Linear_Transformer_A_Closer_Investigation_into_Representational_Potentials_CVPR_2026_paper.html)  
 **代码**: https://github.com/yangtiming/Dino-Mamba  
 **领域**: 表征理论 / Vision Mamba  
-**关键词**: Vision Mamba, 秩分析, 线性注意力, 自监督DINO, 特征图评估
+**关键词**: Vision Mamba, 秩分析, 线性注意力, 自监督DINO, 特征图评估  
+**网页版**: [https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/](https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/)  
 
 ## 一句话总结
 本文把 Softmax 注意力、线性注意力、Mamba 统一写成同一个 token-mixing 矩阵 $Y=MX$，用秩分析证明 Mamba 是 Softmax 注意力的"低秩近似"、表达力严格夹在二者之间，并提出 Binary-AUC 指标把特征图质量从"肉眼看"变成可量化的 AUC，最终用 DINO 自监督训出的 Vision Mamba 在 ImageNet 线性探测达到 78.5%。

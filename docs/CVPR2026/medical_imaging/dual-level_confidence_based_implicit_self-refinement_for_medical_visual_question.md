@@ -13,13 +13,17 @@ tags:
   - "直推式学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Level Confidence based Implicit Self-Refinement for Medical Visual Question Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Dual-Level_Confidence_based_Implicit_Self-Refinement_for_Medical_Visual_Question_Answering_CVPR_2026_paper.html)  
 **代码**: https://github.com/pmhDL/DuCoR.git  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 医学VQA, 伪标签, 置信度估计, 跨域泛化, 直推式学习
+**关键词**: 医学VQA, 伪标签, 置信度估计, 跨域泛化, 直推式学习  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/](https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/)  
 
 ## 一句话总结
 针对医学 VQA 训练/测试分布漂移的问题，DuCoR 把测试样本的伪答案拉进训练，并用「损失层置信度（拟合干净/噪声损失分布）+ 特征层置信度（样本表征到伪答案原型的距离）」两路互补信号自适应融合出每样本可靠性权重，对伪监督加权优化，从而在多个医学 VQA 基准上既涨点又显著改善跨域泛化。

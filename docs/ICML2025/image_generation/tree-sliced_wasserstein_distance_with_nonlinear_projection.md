@@ -14,13 +14,17 @@ tags:
   - "球面度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-Sliced Wasserstein Distance with Nonlinear Projection
 
 **会议**: ICML2025  
 **arXiv**: [2505.00968](https://arxiv.org/abs/2505.00968)  
 **代码**: [thanhqt2002/NonlinearTSW](https://github.com/thanhqt2002/NonlinearTSW)  
 **领域**: 图像生成  
-**关键词**: 最优传输, Tree-Sliced Wasserstein距离, 非线性投影, Radon变换, 概率度量, 球面度量
+**关键词**: 最优传输, Tree-Sliced Wasserstein距离, 非线性投影, Radon变换, 概率度量, 球面度量  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_with_nonlinear_projection/)  
 
 ## 一句话总结
 提出非线性投影框架下的 Tree-Sliced Wasserstein（TSW）距离，通过 Circular/Spatial 两种非线性 Radon 变换替代原有线性投影，在保持度量良定义和单射性的同时，在梯度流、自监督学习和生成模型等任务上显著优于已有 SW 和 TSW 变体。

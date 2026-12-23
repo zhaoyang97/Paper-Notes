@@ -13,13 +13,17 @@ tags:
   - "高阶相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14867](https://arxiv.org/abs/2503.14867)  
 **代码**: 无（论文未提供）  
 **领域**: 图学习 / 视觉骨干网络  
-**关键词**: 超图神经网络, 多尺度膨胀超图, 视觉骨干, 动态超图卷积, 高阶相关性
+**关键词**: 超图神经网络, 多尺度膨胀超图, 视觉骨干, 动态超图卷积, 高阶相关性  
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/](https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/)  
 
 ## 一句话总结
 提出 DVHGNN，一种利用多尺度膨胀超图捕获图像 patch 间高阶相关性的视觉骨干网络，通过聚类+膨胀超图构造 (DHGC) 获取多尺度超边、动态超图卷积实现自适应特征交换，在 ImageNet-1K 上以 30.2M 参数达到 83.1% top-1 准确率，超越 ViG-S 1.0% 和 ViHGNN-S 0.6%。

@@ -13,13 +13,17 @@ tags:
   - "evaluation reliability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17100](https://arxiv.org/abs/2505.17100)  
 **代码**: [GitHub](https://github.com/Joyyang158/Reasoning-Bias-Detector)  
 **领域**: 社会计算  
-**关键词**: LLM-as-judge, bias detection, reasoning-based debiasing, self-correction, evaluation reliability
+**关键词**: LLM-as-judge, bias detection, reasoning-based debiasing, self-correction, evaluation reliability  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/](https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/)  
 
 ## 一句话总结
 提出 Reasoning-based Bias Detector（RBD）作为 LLM 评判器的即插即用去偏模块——通过外部检测 4 种评估偏见（冗长/位置/从众/情感），生成带推理链的结构化反馈引导评判器自我纠正，RBD-8B 在 8 个 LLM 评判器上平均提升准确率 18.5%、一致性 10.9%。

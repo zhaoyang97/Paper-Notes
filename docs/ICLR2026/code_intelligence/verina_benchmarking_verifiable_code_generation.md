@@ -13,13 +13,17 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERINA: Benchmarking Verifiable Code Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0A4Uf88pog](https://openreview.net/forum?id=0A4Uf88pog)  
 **代码**: https://github.com/sunblaze-ucb/verina （含 HuggingFace 数据集）  
 **领域**: 代码智能 / 可验证代码生成 / Benchmark  
-**关键词**: 可验证代码生成、Lean、形式化规约、定理证明、Benchmark
+**关键词**: 可验证代码生成、Lean、形式化规约、定理证明、Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/](https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/)  
 
 ## 一句话总结
 VERINA 用 189 道人工精修的 Lean 编程任务，把"可验证代码生成"拆成代码生成（CodeGen）、规约生成（SpecGen）、证明生成（ProofGen）三个可独立、可组合评测的基础任务，并给出一套"定理证明 + 全覆盖测试"的多阶段规约评估器，结果显示即便最强的 o3 也只有 72.6% 代码正确率、52.3% 规约合格率，证明成功率更是低到 4.9%。

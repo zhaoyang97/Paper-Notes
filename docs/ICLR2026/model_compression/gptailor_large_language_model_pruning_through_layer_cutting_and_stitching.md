@@ -13,13 +13,17 @@ tags:
   - "多保真搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPTailor: Large Language Model Pruning Through Layer Cutting and Stitching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yCTpYe3UOL](https://openreview.net/forum?id=yCTpYe3UOL)  
 **代码**: https://github.com/Guinan-Su/auto-merge-llm (有)  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, 层裁剪, 模型融合, 零阶优化, 多保真搜索
+**关键词**: 结构化剪枝, 层裁剪, 模型融合, 零阶优化, 多保真搜索  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/](https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/)  
 
 ## 一句话总结
 GPTailor 把 LLM 结构化剪枝重新定义为「在同一基座的一族微调变体上做层级裁剪与缝合」的零阶优化问题——支持删层、跨模型选层、层融合三种操作，用 ParEGO 多任务目标 + SMAC 多保真搜索自动找配置，在不做任何后训练修复的前提下，让 Llama2-13B 删掉约 25% 的层后仍保留 97.3% 的原始性能，显著超过此前 SOTA。

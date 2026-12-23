@@ -13,13 +13,17 @@ tags:
   - "MotionBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Motion-Aware Video MLLM
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.13016](https://arxiv.org/abs/2503.13016)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 视频多模态大模型, 运动感知, 压缩视频, GOP编码器, MotionBench
+**关键词**: 视频多模态大模型, 运动感知, 压缩视频, GOP编码器, MotionBench  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/](https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/)  
 
 ## 一句话总结
 本文提出 EMA（Efficient Motion-Aware video MLLM），利用压缩视频中的 GOP 结构融合空间与运动信息，以原生慢-快架构减少冗余并增强运动表示，同时引入 MotionBench 做运动理解基准，在多个视频 QA 和运动理解任务上取得 SOTA。

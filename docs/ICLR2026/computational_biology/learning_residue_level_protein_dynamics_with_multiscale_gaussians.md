@@ -14,6 +14,9 @@ tags:
   - "构象集成生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Residue Level Protein Dynamics with Multiscale Gaussians
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 蛋白质动力学预测  
 **关键词**: 蛋白质动力学, 多元高斯, RMSF, SE(3) 不变, 协方差预测, 构象集成生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/](https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/)  
 
 ## 一句话总结
 DYNAPROT 把蛋白质动力学建模成「对静态结构上 Cα 坐标的多元高斯分布」，用一个轻量 SE(3) 不变网络从单个静态结构直接预测每残基 3×3 边缘协方差和残基对 N×N 标量耦合，再用一个启发式拼出完整 3N×3N 联合协方差，从而以小三个数量级的参数量实现快速且可解释的柔性预测与构象集成采样。

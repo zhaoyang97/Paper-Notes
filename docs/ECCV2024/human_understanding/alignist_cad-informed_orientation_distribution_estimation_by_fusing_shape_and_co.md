@@ -13,13 +13,17 @@ tags:
   - "Symmetry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.06683](https://arxiv.org/abs/2409.06683)  
 **代码**: [https://github.com/Shishir-reddy/Alignist](https://github.com/Shishir-reddy/Alignist)  
 **领域**: 人体理解  
-**关键词**: Pose Distribution, SO(3), CAD Model, Product of Experts, Symmetry
+**关键词**: Pose Distribution, SO(3), CAD Model, Product of Experts, Symmetry  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)  
 
 ## 一句话总结
 提出 Alignist，首个利用 CAD 模型信息（SDF + SurfEmb 对应特征）训练隐式分布网络来推断 SO(3) 上姿态分布的方法，通过 product of experts 融合几何和特征对齐，在低数据场景下显著优于对比学习方法。

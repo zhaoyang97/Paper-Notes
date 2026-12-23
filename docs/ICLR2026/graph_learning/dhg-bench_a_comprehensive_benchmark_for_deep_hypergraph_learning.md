@@ -14,6 +14,9 @@ tags:
   - "高阶交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DHG-Bench: A Comprehensive Benchmark for Deep Hypergraph Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Coco-Hut/DHG-Bench](https://github.com/Coco-Hut/DHG-Bench)  
 **领域**: 图学习 / 超图神经网络 / Benchmark  
 **关键词**: 超图神经网络, Deep Hypergraph Learning, Benchmark, 鲁棒性, 公平性, 高阶交互  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/](https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/)  
 
 ## 一句话总结
 DHG-Bench 是首个面向超图神经网络（HNN）的综合性基准，在统一实验协议下从**有效性、效率、鲁棒性、公平性**四个维度系统评测了 17 个 SOTA HNN 算法 × 22 个数据集（覆盖节点/超边/超图三种粒度任务），用大量对照实验揭示了现有 HNN「换数据换任务就崩」「大图跑不动」「特征/标签噪声扛不住」「比 MLP 更不公平」等系统性短板。

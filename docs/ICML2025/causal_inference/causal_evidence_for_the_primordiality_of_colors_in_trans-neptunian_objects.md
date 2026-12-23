@@ -13,13 +13,17 @@ tags:
   - "天文数据分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Evidence for the Primordiality of Colors in Trans-Neptunian Objects
 
 **会议**: ICML 2025  
 **arXiv**: [2507.03760](https://arxiv.org/abs/2507.03760)  
 **代码**: 无（使用开源 causal-learn 库）  
 **领域**: 因果推断  
-**关键词**: 因果发现, 海王星外天体, FCI算法, 潜变量因果推断, 天文数据分析
+**关键词**: 因果发现, 海王星外天体, FCI算法, 潜变量因果推断, 天文数据分析  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/](https://papernotes.org/ICML2025/causal_inference/causal_evidence_for_the_primordiality_of_colors_in_trans-neptunian_objects/)  
 
 ## 一句话总结
 

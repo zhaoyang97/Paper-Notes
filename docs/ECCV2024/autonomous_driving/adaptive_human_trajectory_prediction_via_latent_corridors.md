@@ -13,6 +13,9 @@ tags:
   - "低秩表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Human Trajectory Prediction via Latent Corridors
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://neerja.me/atp_latent_corridors/](https://neerja.me/atp_latent_corridors/) (项目页)  
 **领域**: 自动驾驶  
 **关键词**: 行人轨迹预测, 自适应预测, 测试时训练, 图像prompt tuning, 低秩表示  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)  
 
 ## 一句话总结
 将prompt tuning思想引入行人轨迹预测，通过在预训练轨迹预测器的输入端添加可学习的低秩图像prompt（称为latent corridors），以不到0.1%的额外参数实现对部署场景特定行为模式的高效自适应，在合成和真实数据上分别取得最高23.9%和26.8%的ADE提升。

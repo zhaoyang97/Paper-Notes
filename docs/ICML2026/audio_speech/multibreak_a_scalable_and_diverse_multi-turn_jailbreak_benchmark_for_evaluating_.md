@@ -13,13 +13,17 @@ tags:
   - "LLM 红队"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01687](https://arxiv.org/abs/2605.01687)  
 **代码**: 无  
 **领域**: AI 安全 / LLM 评测  
-**关键词**: 多轮越狱, jailbreak benchmark, 主动学习, 不确定性引导, LLM 红队
+**关键词**: 多轮越狱, jailbreak benchmark, 主动学习, 不确定性引导, LLM 红队  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/](https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/)  
 
 ## 一句话总结
 MultiBreak 用"主动学习 + 不确定性引导改写"的迭代框架把多轮越狱数据集扩到 10,389 条对话、2,665 个独立有害意图，多样性 0.942 全面碾压前作，并在 DeepSeek-R1-7B / GPT-4.1-mini 上把 ASR 相比次优数据集分别提升 54% / 34.6%。

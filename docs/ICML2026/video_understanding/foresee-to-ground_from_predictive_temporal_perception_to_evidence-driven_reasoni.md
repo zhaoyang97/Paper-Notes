@@ -13,13 +13,17 @@ tags:
   - "边界检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresee-to-Ground: From Predictive Temporal Perception to Evidence-Driven Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21973](https://arxiv.org/abs/2605.21973)  
 **代码**: 待确认  
 **领域**: 视频理解 / 多模态 VLM / 视频时序定位  
-**关键词**: 视频时序定位, Video-LLM, 证据池, Identify-then-Measure, 边界检测
+**关键词**: 视频时序定位, Video-LLM, 证据池, Identify-then-Measure, 边界检测  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/](https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/)  
 
 ## 一句话总结
 Foresee-to-Ground (F2G) 把视频时序定位（VTG）从直接时间戳回归重构为「识别-测量」两阶段问题——先用预测性时序感知 + 跨度证据编码器构建候选事件证据池，再用 LLM 在选中事件的约束下精确生成边界，使 Charades-STA R@0.7 提升 4.1 个点、ActivityNet 提升 6.7 个点。

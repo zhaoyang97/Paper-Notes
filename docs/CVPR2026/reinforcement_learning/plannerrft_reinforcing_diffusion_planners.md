@@ -13,13 +13,17 @@ tags:
   - "闭环仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlannerRFT: Reinforcing Diffusion Planners through Closed-Loop and Sample-Efficient Fine-Tuning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PlannerRFT_Reinforcing_Diffusion_Planners_through_Closed-Loop_and_Sample-Efficient_Fine-Tuning_CVPR_2026_paper.html)  
 **代码**: 项目页 https://opendrivelab.com/PlannerRFT  
 **领域**: 强化学习 / 自动驾驶 / 扩散规划器  
-**关键词**: 扩散规划器, 强化微调, 引导去噪, GRPO, 闭环仿真
+**关键词**: 扩散规划器, 强化微调, 引导去噪, GRPO, 闭环仿真  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/](https://papernotes.org/CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners/)  
 
 ## 一句话总结
 PlannerRFT 给基于扩散的自动驾驶规划器做强化微调：用「策略引导去噪」把模态坍缩的扩散采样变成多样且场景自适应的轨迹群，再用 GRPO + PPO 双分支闭环优化，配合自研 10× 加速仿真器 nuMax，在 nuPlan 上拿到 SOTA 闭环规划性能。

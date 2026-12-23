@@ -13,13 +13,17 @@ tags:
   - "可理解性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing the Comprehensibility of Text Explanations via Unsupervised Concept Discovery
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.20293](https://arxiv.org/abs/2505.20293)  
 **代码**: [项目页面](https://vicki-sun.github.io/projects/ECO-Concept)  
 **领域**: 其他  
-**关键词**: 概念瓶颈模型, Slot Attention, LLM 作为人类代理, 自监督概念发现, 可理解性
+**关键词**: 概念瓶颈模型, Slot Attention, LLM 作为人类代理, 自监督概念发现, 可理解性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/](https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/)  
 
 ## 一句话总结
 

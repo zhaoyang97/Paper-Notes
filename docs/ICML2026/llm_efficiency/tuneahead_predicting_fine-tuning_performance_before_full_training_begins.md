@@ -13,13 +13,17 @@ tags:
   - "SHAP诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TuneAhead: Predicting Fine-tuning Performance Before Full Training Begins
 
 **会议**: ICML2026  
 **arXiv**: [2606.17660](https://arxiv.org/abs/2606.17660)  
 **代码**: 待确认  
 **领域**: LLM效率 / 性能预测 / 数据中心AI  
-**关键词**: 微调性能预测, 元特征, 探针, LightGBM, SHAP诊断
+**关键词**: 微调性能预测, 元特征, 探针, LightGBM, SHAP诊断  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/](https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/)  
 
 ## 一句话总结
 针对"微调跑完才知道翻车、白烧几百 GPU 小时"的痛点，TuneAhead 把每个候选微调任务编码成"静态数据集描述符 + 100 步探针动态特征"的元特征向量，用 LightGBM 在训练前就预测最终性能（370 个测试任务上 RMSE 1.47pp、95.1% 落在 ±3pp 内），并用 SHAP 给出"为什么会失败"的可诊断解释。

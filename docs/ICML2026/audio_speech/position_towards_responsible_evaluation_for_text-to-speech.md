@@ -13,13 +13,17 @@ tags:
   - "可溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Towards Responsible Evaluation for Text-to-Speech
 
 **会议**: ICML 2026  
 **arXiv**: [2510.06927](https://arxiv.org/abs/2510.06927)  
 **代码**: 无（立场论文）  
 **领域**: 语音合成 / TTS 评测 / 负责任 AI  
-**关键词**: TTS评测、Responsible AI、MOS、公平性、可溯源
+**关键词**: TTS评测、Responsible AI、MOS、公平性、可溯源  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/](https://papernotes.org/ICML2026/audio_speech/position_towards_responsible_evaluation_for_text-to-speech/)  
 
 ## 一句话总结
 这是一篇立场论文，提出 TTS 评测应从"只看技术指标"升级为三层递进的 **Responsible Evaluation**——保真度与准确性、可比性与标准化、治理-公平-安全——并系统性诊断了当前 WER/SIM/MOS/RTF 等指标的失效模式，给出 13 条可执行建议。

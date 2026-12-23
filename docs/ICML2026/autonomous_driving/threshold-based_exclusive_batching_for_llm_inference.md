@@ -13,13 +13,17 @@ tags:
   - "内存带宽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Threshold-Based Exclusive Batching for LLM Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00516](https://arxiv.org/abs/2606.00516)  
 **代码**: https://github.com/weifang231/eb-vllm  
 **领域**: LLM 效率 / 推理调度  
-**关键词**: LLM 推理, batching 调度, exclusive batching, mixed batching, 内存带宽
+**关键词**: LLM 推理, batching 调度, exclusive batching, mixed batching, 内存带宽  
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/](https://papernotes.org/ICML2026/autonomous_driving/threshold-based_exclusive_batching_for_llm_inference/)  
 
 ## 一句话总结
 本文系统刻画了 LLM 推理中 mixed batching (MB) 与 exclusive batching (EB) 的性能交叉条件，证明带宽受限 GPU 上 prefill–decode 同批会因带宽争抢拖慢 Attention，进而推导出基于 hazard rate 的最优相位切换阈值 $\theta^*$ 和内存安全的批大小，并设计在线自适应调度器 EB+，在带宽受限硬件上吞吐最多提升 41.9%，非平稳流量下相对 MB 最多提升 36.4%。

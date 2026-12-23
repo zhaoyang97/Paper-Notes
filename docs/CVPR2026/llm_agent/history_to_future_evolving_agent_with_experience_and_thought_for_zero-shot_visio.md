@@ -13,12 +13,16 @@ tags:
   - "未来思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # History to Future: Evolving Agent with Experience and Thought for Zero-shot Vision-and-Language Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_History_to_Future_Evolving_Agent_with_Experience_and_Thought_for_CVPR_2026_paper.html)  
 **领域**: Agent / 具身导航  
-**关键词**: 零样本VLN-CE, LLM导航, 反馈推理, 经验回放, 未来思维链
+**关键词**: 零样本VLN-CE, LLM导航, 反馈推理, 经验回放, 未来思维链  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/](https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/)  
 
 ## 一句话总结
 EVONAV 给零样本视觉语言导航（VLN-CE）的 LLM 智能体补上「回顾历史 + 预判未来」的反馈回路：用 Future Chain-of-Thought（F-CoT）预测未来动作与地标来估计导航进度、用 History Chain-of-Experience（H-CoE）把已完成轨迹和走过的场景在线总结成可检索经验，两者协同让决策从「一锤子直推」进化为「带反馈的连续纠错」，在 R2R-CE 上比同 LLM 的 Open-Nav 提升 +20% SR、+21% OSR、+17% SPL，且更省时省显存。

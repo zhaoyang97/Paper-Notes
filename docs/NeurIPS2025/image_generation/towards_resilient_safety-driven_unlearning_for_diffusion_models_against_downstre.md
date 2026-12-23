@@ -13,13 +13,17 @@ tags:
   - "Moreau包络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Resilient Safety-Driven Unlearning for Diffusion Models Against Downstream Fine-tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.16302](https://arxiv.org/abs/2507.16302)  
 **代码**: [https://github.com/](https://github.com/) (代码和预训练模型已公开)  
 **领域**: 图像生成 / AI安全  
-**关键词**: 扩散模型, 安全卸载, 微调韧性, 元学习, Moreau包络
+**关键词**: 扩散模型, 安全卸载, 微调韧性, 元学习, Moreau包络  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/](https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/)  
 
 ## 一句话总结
 

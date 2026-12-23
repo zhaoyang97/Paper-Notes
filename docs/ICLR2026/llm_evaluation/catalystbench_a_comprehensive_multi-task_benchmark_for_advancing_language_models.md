@@ -13,13 +13,17 @@ tags:
   - "结构-活性关系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CatalystBench: A Comprehensive Multi-Task Benchmark for Advancing Language Models in Catalysis Science
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tCFYwPdmT4](https://openreview.net/forum?id=tCFYwPdmT4)  
 **代码**: 待确认（论文承诺开源 CatalystBench 与 CatalystLLM）  
 **领域**: LLM 评测 / 科学大模型 / 催化材料  
-**关键词**: 催化科学、多任务 benchmark、领域微调、多头架构、结构-活性关系
+**关键词**: 催化科学、多任务 benchmark、领域微调、多头架构、结构-活性关系  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/catalystbench_a_comprehensive_multi-task_benchmark_for_advancing_language_models/)  
 
 ## 一句话总结
 这篇论文造了第一个面向催化科学的多任务 benchmark——CatalystBench，把理论计算数据和实验文献统一成覆盖"催化剂设计全流程"的 8 个任务，并提出多头全任务微调（MFT）把分类头、回归头、生成头解耦训练，得到的 CatalystLLM 在大多数任务上超过 GPT-4.1 等强基线，相对单任务基线平均提升 12.44%。

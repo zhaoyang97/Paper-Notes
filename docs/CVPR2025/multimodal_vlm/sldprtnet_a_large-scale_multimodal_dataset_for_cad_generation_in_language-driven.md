@@ -13,13 +13,17 @@ tags:
   - "SolidWorks"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SldprtNet: A Large-Scale Multimodal Dataset for CAD Generation in Language-Driven 3D Design
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13098](https://arxiv.org/abs/2603.13098)  
 **代码**: 未公开  
 **领域**: 其他  
-**关键词**: CAD数据集, 多模态, Text-to-CAD, 参数化建模, SolidWorks
+**关键词**: CAD数据集, 多模态, Text-to-CAD, 参数化建模, SolidWorks  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/](https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "时间幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Temporal Databases for Systematic Evaluation of Factual Time-Sensitive Question-Answering in LLMs
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/ssoy0701/tdbench](https://github.com/ssoy0701/tdbench)  
 **领域**: LLM 评测 / 时间敏感问答 (TSQA)  
 **关键词**: 时间敏感问答, 时态数据库, 时态函数依赖, Allen 区间代数, 时间幻觉  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/](https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/)  
 
 ## 一句话总结
 本文提出 TDBench，把"时态数据库 + 数据库技术（时态函数依赖、时态 SQL、时态连接）"当成 TSQA 题库的自动构造引擎，零人工地生成覆盖 13 种时间约束的题目，并引入 time accuracy 指标揭示出 LLM 即便答对答案也会在解释里幻觉出错误时间引用（平均 21.7%）。

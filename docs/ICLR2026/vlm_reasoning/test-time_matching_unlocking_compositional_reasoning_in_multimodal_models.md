@@ -13,13 +13,17 @@ tags:
   - "GroupMatch"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wWxdT6LB2D](https://openreview.net/forum?id=wWxdT6LB2D)  
 **代码**: https://github.com/yinglunz/test-time-matching （有）  
 **领域**: 多模态VLM / 组合推理 / 测试时自训练  
-**关键词**: 组合推理, 评估指标矫正, 测试时匹配, 伪标签自训练, GroupMatch
+**关键词**: 组合推理, 评估指标矫正, 测试时匹配, 伪标签自训练, GroupMatch  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/](https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/)  
 
 ## 一句话总结
 本文指出多模态模型在组合推理基准上"接近随机猜测"很大程度是**评估指标人为压低**造成的假象，提出更忠实的 GroupMatch 指标 + 把它翻译回标准指标的 SimpleMatch，再叠加一个无需外部监督、迭代自训练的 Test-Time Matching（TTM）算法，让 SigLIP-B16 在 MMVP-VLM 上反超 GPT-4.1、GPT-4.1 在 Winoground 上首次超过人类估计水平。

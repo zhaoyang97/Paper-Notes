@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting 2D Foundation Models for Scalable 3D Medical Image Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Revisiting_2D_Foundation_Models_for_Scalable_3D_Medical_Image_Classification_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 3D医学分类, 2D基础模型, LoRA适配, 切片注意力聚合, 可扩展性
+**关键词**: 3D医学分类, 2D基础模型, LoRA适配, 切片注意力聚合, 可扩展性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/](https://papernotes.org/CVPR2026/medical_imaging/revisiting_2d_foundation_models_for_scalable_3d_medical_image_classification/)  
 
 ## 一句话总结
 在冻结的 2D 基础模型上只加约 1M 参数的轻量任务插件（LoRA 适配 + 置换不变的切片注意力聚合），就能让单一框架在 12 个不同病灶/部位/模态的 3D 医学分类任务上达到 SOTA（含 VLM3D 挑战赛第一），并系统揭示了「2D 方法在 3D 分类上优于 3D 架构、通用 FM 适配后能追平医学 FM」等反直觉结论。

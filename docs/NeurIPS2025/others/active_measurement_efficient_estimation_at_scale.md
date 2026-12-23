@@ -12,13 +12,17 @@ tags:
   - "人机协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Measurement: Efficient Estimation at Scale
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01372](https://arxiv.org/abs/2507.01372)  
 **代码**: [GitHub](https://github.com/cvl-umass/active-measurement)  
 **领域**: 科学测量 / 统计估计  
-**关键词**: [Active Measurement, 自适应重要性采样, 无偏估计, 置信区间, 人机协作]
+**关键词**: [Active Measurement, 自适应重要性采样, 无偏估计, 置信区间, 人机协作]  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/](https://papernotes.org/NeurIPS2025/others/active_measurement_efficient_estimation_at_scale/)  
 
 ## 一句话总结
 

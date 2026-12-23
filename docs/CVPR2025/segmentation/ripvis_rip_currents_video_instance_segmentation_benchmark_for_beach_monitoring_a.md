@@ -13,13 +13,17 @@ tags:
   - "无定形物体检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RipVIS: Rip Currents Video Instance Segmentation Benchmark for Beach Monitoring
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.01128](https://arxiv.org/abs/2504.01128)  
 **代码**: [https://ripvis.ai](https://ripvis.ai)  
 **领域**: 分割  
-**关键词**: 离岸流分割, 视频实例分割, 海滩安全, 时序置信度聚合, 无定形物体检测
+**关键词**: 离岸流分割, 视频实例分割, 海滩安全, 时序置信度聚合, 无定形物体检测  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/](https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Scaffold-GS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Write Where It Matters: Policy-Guided Watermarks for 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Write_Where_It_Matters_Policy-Guided_Watermarks_for_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 3D高斯泼溅、数字水印、强化学习、版权保护、Scaffold-GS
+**关键词**: 3D高斯泼溅、数字水印、强化学习、版权保护、Scaffold-GS  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 把"往 3D 高斯场景里嵌入版权水印"重新建模成一个马尔可夫决策过程，用一个轻量策略网络逐锚点（per-anchor）地决定"写在哪、写多重"，再由不可见性 + 抗失真解码的联合奖励来训练策略，在 Blender / LLFF / Mip-NeRF 360 三个数据集上以约 9 分钟/场景的代价拿到 SOTA 的比特准确率和渲染保真度。

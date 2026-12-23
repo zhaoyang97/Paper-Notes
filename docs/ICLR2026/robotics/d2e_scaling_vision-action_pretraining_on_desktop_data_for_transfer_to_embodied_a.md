@@ -13,13 +13,17 @@ tags:
   - "robotics transfer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2E: Scaling Vision-Action Pretraining on Desktop Data for Transfer to Embodied AI
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.05684](https://arxiv.org/abs/2510.05684)  
 **代码**: [项目页](https://worv-ai.github.io/d2e/)  
 **领域**: 机器人  
-**关键词**: embodied AI, desktop pretraining, inverse dynamics model, vision-action pretraining, robotics transfer
+**关键词**: embodied AI, desktop pretraining, inverse dynamics model, vision-action pretraining, robotics transfer  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/](https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/)  
 
 ## 一句话总结
 提出 D2E 框架，证明桌面游戏交互数据可作为具身 AI 的有效预训练基底：通过 OWA 工具包收集 335h 人类演示 + Generalist-IDM 伪标注 1000+h YouTube 游戏视频 + VAPT 迁移训练，1B 参数模型在 LIBERO 操作达 96.6%、CANVAS 导航达 83.3%，匹敌或超越 7x 更大的模型。

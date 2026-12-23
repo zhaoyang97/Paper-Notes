@@ -13,13 +13,17 @@ tags:
   - "通道交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPiRi: Channel Permutation-Invariant Relational Interaction for Multivariate Time Series Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20318](https://arxiv.org/abs/2601.20318)  
 **代码**: [https://github.com/JasonStraka/CPiRi](https://github.com/JasonStraka/CPiRi)  
 **领域**: 时间序列  
-**关键词**: 多变量时间序列预测, 通道置换不变性, 时空解耦, 基础模型, 通道交互
+**关键词**: 多变量时间序列预测, 通道置换不变性, 时空解耦, 基础模型, 通道交互  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/](https://papernotes.org/ICLR2026/time_series/cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/)  
 
 ## 一句话总结
 提出 CPiRi 框架，通过冻结预训练时序编码器 + 可训练置换等变空间模块 + 通道打乱训练策略，在不牺牲跨通道建模能力的前提下实现通道排序不变性（CPI），在多个交通基准上达到 SOTA。

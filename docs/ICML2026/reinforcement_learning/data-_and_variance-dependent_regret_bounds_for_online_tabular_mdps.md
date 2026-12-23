@@ -14,6 +14,9 @@ tags:
   - "方差依赖 regret"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data- and Variance-dependent Regret Bounds for Online Tabular MDPs
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / 在线学习 / Bandits 理论  
 **关键词**: 在线 MDP, best-of-both-worlds, OFTRL, log-barrier, 数据依赖 regret, 方差依赖 regret  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/](https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/)  
 
 ## 一句话总结
 本文针对已知转移的在线 episodic tabular MDP，基于带 log-barrier 的乐观 follow-the-regularized-leader（OFTRL）设计了单一 best-of-both-worlds 算法，同时给出对抗 regime 下的一阶/二阶/路径长度三种数据依赖 regret 上界，以及随机 regime 下的方差感知 gap-无关和 gap-相关 polylog 界，并配套证明匹配的下界。

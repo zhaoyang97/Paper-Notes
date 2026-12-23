@@ -13,13 +13,17 @@ tags:
   - "reasoner-verifier gap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAPO: Self-Adaptive Process Optimization Makes Small Reasoners Stronger
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.20312](https://arxiv.org/abs/2601.20312)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: process supervision, self-evolution, first error detection, small language models, reasoner-verifier gap
+**关键词**: process supervision, self-evolution, first error detection, small language models, reasoner-verifier gap  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/](https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/)  
 
 ## 一句话总结
 受神经科学中Error-Related Negativity启发，提出自适应过程优化方法SAPO，通过首错检测+局部后验估计替代低效的逐步蒙特卡洛rollout，在降低2-3倍计算成本的同时实现推理器-验证器协同优化，使小语言模型（≤2B）在数学和代码推理任务上超越多数自演化方法。

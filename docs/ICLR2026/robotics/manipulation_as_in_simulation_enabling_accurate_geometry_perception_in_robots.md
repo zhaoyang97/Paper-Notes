@@ -13,6 +13,9 @@ tags:
   - "几何感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manipulation as in Simulation: Enabling Accurate Geometry Perception in Robots
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://manipulation-as-in-simulation.github.io/  
 **领域**: 机器人 / 具身智能  
 **关键词**: 机器人操作, 深度相机, 度量深度估计, sim-to-real, 几何感知  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/](https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/)  
 
 ## 一句话总结
 这篇论文提出相机专属的 Camera Depth Models，把真实深度相机的粗糙 RGB-D 输入校正成接近仿真的高质量度量深度，从而让只在仿真干净深度上训练的机器人操作策略可以零微调迁移到真实长程任务。

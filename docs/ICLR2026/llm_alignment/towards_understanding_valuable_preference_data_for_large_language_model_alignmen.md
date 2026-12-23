@@ -13,13 +13,17 @@ tags:
   - "模型依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Valuable Preference Data for Large Language Model Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13212](https://arxiv.org/abs/2510.13212)  
 **代码**: [GitHub](https://github.com/tmlr-group/TIF_LossDiff-IRM)  
 **领域**: LLM对齐  
-**关键词**: 偏好数据选择, 影响函数, DPO, 数据质量, 模型依赖
+**关键词**: 偏好数据选择, 影响函数, DPO, 数据质量, 模型依赖  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/](https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/)  
 
 ## 一句话总结
 从模型依赖视角研究偏好数据质量：提出截断影响函数(TIF)发现中等IF值的数据才是最有价值的(而非经典观点中的高IF) -> 设计LossDiff和IRM两个轻量代理指标近似TIF -> 两者组合的LossDiff-IRM选择器仅用50-64%数据即可平均提升WinRate 13.58%，在多个LLM家族和对齐benchmark上均有效。

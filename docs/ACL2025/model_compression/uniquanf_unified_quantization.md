@@ -12,13 +12,17 @@ tags:
   - "non-uniform levels"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniQuanF: Unifying Uniform and Binary-coding Quantization for Accurate Compression of Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03781](https://arxiv.org/abs/2506.03781)  
 **代码**: [https://github.com/snudm-starlab/UniQuanF](https://github.com/snudm-starlab/UniQuanF)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: quantization, binary-coding, uniform quantization, LLM compression, non-uniform levels
+**关键词**: quantization, binary-coding, uniform quantization, LLM compression, non-uniform levels  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/](https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/)  
 
 ## 一句话总结
 UniQuanF 统一了均匀量化（UQ,表现力弱但优化性强）和二进制编码量化（BCQ,表现力强但优化性差）的优势，通过统一初始化、局部周期映射和统一定理，实现无额外部署开销的高精度 LLM 量化，在 GSM8K 上提升最高 4.60%。

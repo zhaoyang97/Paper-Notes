@@ -13,6 +13,9 @@ tags:
   - "推理时调控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Kinetic Energy Perspective of Flow Matching
 
 **会议**: ICML2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未提供代码  
 **领域**: 图像生成 / Flow Matching / 生成模型诊断  
 **关键词**: Flow Matching、Kinetic Path Energy、记忆化、轨迹诊断、推理时调控  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/](https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/)  
 
 ## 一句话总结
 这篇论文把 flow matching 采样轨迹看成粒子运动，定义 Kinetic Path Energy（KPE）来度量每个样本生成过程的累积动能，并据此提出训练-free 的 Kinetic Trajectory Shaping，在提升生成质量的同时抑制末端能量尖峰导致的记忆化。

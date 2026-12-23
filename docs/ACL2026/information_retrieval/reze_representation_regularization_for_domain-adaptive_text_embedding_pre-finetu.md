@@ -13,13 +13,17 @@ tags:
   - "负迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning
 
 **会议**: ACL2026  
 **arXiv**: [2604.17257](https://arxiv.org/abs/2604.17257)  
 **代码**: 论文正文未给出公开仓库链接  
 **领域**: 信息检索  
-**关键词**: 文本向量、领域自适应、预微调、表示正则化、负迁移
+**关键词**: 文本向量、领域自适应、预微调、表示正则化、负迁移  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/](https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/)  
 
 ## 一句话总结
 REZE 在领域 embedding 预微调中对 anchor-positive 关系表示做 eigenspace 分解，用鲁棒统计识别任务特异偏移并软收缩，从而吸收共享领域知识、抑制异构任务带来的表示漂移。

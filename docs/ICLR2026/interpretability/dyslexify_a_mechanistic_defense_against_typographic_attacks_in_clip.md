@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dyslexify: A Mechanistic Defense Against Typographic Attacks in CLIP
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UI7mbsIZeN](https://openreview.net/forum?id=UI7mbsIZeN)  
 **代码**: https://github.com/lowlorenz/dyslexify  
 **领域**: 机制可解释性 / 多模态VLM / 对抗鲁棒性  
-**关键词**: CLIP、字体攻击、注意力头电路、电路消融、机制可解释性
+**关键词**: CLIP、字体攻击、注意力头电路、电路消融、机制可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/](https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/)  
 
 ## 一句话总结
 作者发现 CLIP 视觉编码器后半段有一小撮专门"读图中文字"的注意力头，它们把字体信息搬进 cls token 从而造成字体攻击；Dyslexify 不做任何梯度训练，只把这些头对 cls 的写入清零（电路消融），就在 ImageNet-100-typo 上把鲁棒性提升最多 22.06%，而标准精度掉幅 <1%。

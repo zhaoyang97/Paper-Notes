@@ -13,13 +13,17 @@ tags:
   - "副作用率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CorrSteer: Generation-Time LLM Steering via Correlated Sparse Autoencoder Features
 
 **会议**: ICML 2026  
 **arXiv**: [2508.12535](https://arxiv.org/abs/2508.12535)  
 **代码**: https://github.com/seonglae/CorrSteer  
 **领域**: 机制可解释性 / SAE / 行为引导  
-**关键词**: 稀疏自编码器, 表示引导, 特征选择, Pearson 相关, 副作用率
+**关键词**: 稀疏自编码器, 表示引导, 特征选择, Pearson 相关, 副作用率  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/](https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/)  
 
 ## 一句话总结
 通过把生成时 token 上的 SAE 激活与任务正确性做 Pearson 相关来挑选可解释的引导特征, 用正样本均值激活直接当系数, 不需对比数据集也不需反向传播, 就能在 Gemma-2 2B / LLaMA-3.1 8B 上把 MMLU 提 +3.3%、HarmBench 提 +27.1%, 且副作用率比微调更低。

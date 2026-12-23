@@ -13,13 +13,17 @@ tags:
   - "OCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mPLUG-DocOwl2: High-resolution Compressing for OCR-free Multi-page Document Understanding
 
 **会议**: ACL 2025  
 **arXiv**: [2409.03420](https://arxiv.org/abs/2409.03420)  
 **代码**: [GitHub](https://github.com/X-PLUG/mPLUG-DocOwl/tree/main/DocOwl2)  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 文档理解, 视觉token压缩, 布局感知, 多页文档, OCR-free
+**关键词**: 文档理解, 视觉token压缩, 布局感知, 多页文档, OCR-free  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/](https://papernotes.org/ACL2025/model_compression/mplug_docowl2_doc_compress/)  
 
 ## 一句话总结
 

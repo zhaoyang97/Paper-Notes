@@ -13,13 +13,17 @@ tags:
   - "RSSI/空间谱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAI-GS：用几何代数注意力把光线-物体交互注入 3DGS 的无线信道预测框架
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.19065](https://arxiv.org/abs/2605.19065)  
 **代码**: 数据集已开源 https://huggingface.co/datasets/NorahCS/GAT-series_Dataset （代码未明确放出）  
 **领域**: 时间序列  
-**关键词**: 几何代数, 3D Gaussian Splatting, 无线信道预测, 光线-物体交互, RSSI/空间谱
+**关键词**: 几何代数, 3D Gaussian Splatting, 无线信道预测, 光线-物体交互, RSSI/空间谱  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/](https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/)  
 
 ## 一句话总结
 GAI-GS 把 3D Gaussian Splatting 当作无线辐射场，用一个基于几何代数（Geometric Algebra, GA）的注意力 tokenizer 隐式建模电磁波在场景里的反射/衍射/透射等光线-物体交互，再通过双分支场景映射网络把交互信息残差注入高斯属性，最终在多个真实室内 RSSI/空间谱数据集上把 MAE 和 SSIM 都刷到 SOTA。

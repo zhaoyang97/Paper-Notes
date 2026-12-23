@@ -13,13 +13,17 @@ tags:
   - "JudgeBench-Pro"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.09383](https://arxiv.org/abs/2602.09383)  
 **代码**: [https://github.com](https://github.com) (有，含代码和JudgeBench-Pro数据)  
 **领域**: LLM评测  
-**关键词**: LLM-as-a-Judge, 偏差发现, 评估鲁棒性, 自动化偏差挖掘, JudgeBench-Pro
+**关键词**: LLM-as-a-Judge, 偏差发现, 评估鲁棒性, 自动化偏差挖掘, JudgeBench-Pro  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/)  
 
 ## 一句话总结
 提出 BiasScope，一个完全由 LLM 驱动的迭代式框架，能自动、大规模地发现 LLM-as-a-Judge 中的潜在未知偏差，并基于此构建了更具挑战性的 JudgeBench-Pro 基准，在其上即使强大的 LLM 评估器错误率也超过 50%。

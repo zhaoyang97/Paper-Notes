@@ -13,13 +13,17 @@ tags:
   - "连续层级学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Differentiable Hierarchies in 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Learning_Differentiable_Hierarchies_in_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, Level-of-Detail, 可微层级, 模型剪枝, 连续层级学习
+**关键词**: 3D高斯泼溅, Level-of-Detail, 可微层级, 模型剪枝, 连续层级学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/)  
 
 ## 一句话总结
 给每个高斯加一个可学习的「层级标量」，用一个可微的递减阶跃函数在单阶段训练里同时优化全模型渲染和层级排序，让 3DGS 无需多阶段训练就能按任意高斯数量做 LoD 渲染和剪枝，且训练时间只比标准 3DGS 多约 10%。

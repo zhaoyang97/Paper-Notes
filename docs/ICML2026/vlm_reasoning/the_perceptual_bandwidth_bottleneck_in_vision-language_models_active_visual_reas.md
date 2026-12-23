@@ -13,13 +13,17 @@ tags:
   - "训练免费"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Perceptual Bandwidth Bottleneck in Vision-Language Models: Active Visual Reasoning via Sequential Experimental Design
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01345](https://arxiv.org/abs/2605.01345)  
 **代码**: 无  
 **领域**: 多模态VLM / 主动视觉 / 视觉Agent  
-**关键词**: 感知带宽瓶颈, 贝叶斯实验设计, 主动视觉推理, 高分辨率, 训练免费
+**关键词**: 感知带宽瓶颈, 贝叶斯实验设计, 主动视觉推理, 高分辨率, 训练免费  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/](https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/)  
 
 ## 一句话总结
 本文把"VLM 看不清细节"形式化为一个序贯贝叶斯最优实验设计 (S-BOED) 问题,并基于"覆盖率 × 分辨率"的可计算代理目标提出训练免费的 FOVEA 模块,在高分辨率/遥感等基准上稳定超过 Direct 与 ReAct-style 基线。

@@ -12,13 +12,17 @@ tags:
   - "谱-空结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orthogonal Spatial-Aware Multi-View Anchor Graph Clustering for Incomplete Remote Sensing Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Orthogonal_Spatial-Aware_Multi-View_Anchor_Graph_Clustering_for_Incomplete_Remote_Sensing_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhangYongshan/OSMAGC  
 **领域**: 遥感 / 多视图聚类  
-**关键词**: 多视图聚类, 不完整数据, 锚图学习, 遥感, 谱-空结构
+**关键词**: 多视图聚类, 不完整数据, 锚图学习, 遥感, 谱-空结构  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/](https://papernotes.org/CVPR2026/remote_sensing/orthogonal_spatial-aware_multi-view_anchor_graph_clustering_for_incomplete_remot/)  
 
 ## 一句话总结
 针对"某些视图存在缺失像素"的不完整遥感多视图聚类这一全新场景，OSMAGC 用超像素初始化多尺度空间感知锚图，再把多尺度锚图学习、结构对齐共识特征学习、正交空间感知正则三者统一进一个目标函数交替优化，在四个遥感数据集、各缺失比例下全面超越 SOTA 且速度最快。

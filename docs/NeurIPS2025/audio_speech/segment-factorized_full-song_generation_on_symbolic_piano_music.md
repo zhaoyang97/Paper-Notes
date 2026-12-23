@@ -13,13 +13,17 @@ tags:
   - "人机协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Factorized Full-Song Generation on Symbolic Piano Music
 
 **会议**: NeurIPS 2025 (AI for Music Workshop)  
 **arXiv**: [2510.05881](https://arxiv.org/abs/2510.05881)  
 **代码**: [有](https://github.com/eri24816/segmented-full-song-gen)  
 **领域**: 音乐生成 / 目标检测（分类归属）  
-**关键词**: 符号音乐生成, 全曲生成, Transformer, 结构建模, 人机协作
+**关键词**: 符号音乐生成, 全曲生成, Transformer, 结构建模, 人机协作  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/](https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/)  
 
 ## 一句话总结
 提出Segmented Full-Song模型（SFS），将歌曲分解为片段，通过选择性注意结构相关上下文自回归生成各片段，实现比现有方法更快速、更结构化的钢琴全曲生成，并支持交互式人机共创。

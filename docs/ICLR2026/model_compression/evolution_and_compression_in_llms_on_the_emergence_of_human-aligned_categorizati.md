@@ -13,13 +13,17 @@ tags:
   - "LLM alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolution and compression in LLMs: On the emergence of human-aligned categorization
 
 **会议**: ICLR2026  
 **arXiv**: [2509.08093](https://arxiv.org/abs/2509.08093)  
 **代码**: [infocoglab/evolution-compression-llms](https://infocoglab.github.io/evolution-compression-llms)  
 **领域**: 模型压缩  
-**关键词**: information bottleneck, color naming, iterated learning, semantic categories, LLM alignment
+**关键词**: information bottleneck, color naming, iterated learning, semantic categories, LLM alignment  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/](https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/)  
 
 ## 一句话总结
 

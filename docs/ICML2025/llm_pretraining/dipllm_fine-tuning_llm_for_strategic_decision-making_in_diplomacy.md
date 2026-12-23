@@ -13,13 +13,17 @@ tags:
   - "Nash equilibrium"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DipLLM: Fine-Tuning LLM for Strategic Decision-Making in Diplomacy
 
 **会议**: ICML 2025  
 **arXiv**: [2506.09655](https://arxiv.org/abs/2506.09655)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: Diplomacy, LLM agent, fine-tuning, autoregressive factorization, Nash equilibrium
+**关键词**: Diplomacy, LLM agent, fine-tuning, autoregressive factorization, Nash equilibrium  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/](https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/)  
 
 ## 一句话总结
 提出 DipLLM，通过自回归分解框架将外交博弈的指数级组合动作空间分解为单元级决策序列，并微调 LLM 学习均衡策略，仅用 Cicero 1.5% 的训练数据即超越其性能。

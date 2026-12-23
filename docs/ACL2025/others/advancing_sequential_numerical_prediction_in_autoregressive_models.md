@@ -12,13 +12,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Sequential Numerical Prediction in Autoregressive Models
 
 **会议**: ACL 2025  
 **arXiv**: [2505.13077](https://arxiv.org/abs/2505.13077)  
 **代码**: [GitHub](https://github.com/xfey/NTIL)  
 **领域**: 其他  
-**关键词**: 数值预测, Earth Mover's Distance, 自回归模型, 损失函数, 多模态大语言模型
+**关键词**: 数值预测, Earth Mover's Distance, 自回归模型, 损失函数, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/](https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/)  
 
 ## 一句话总结
 

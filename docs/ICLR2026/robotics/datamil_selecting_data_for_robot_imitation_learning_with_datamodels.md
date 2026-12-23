@@ -13,13 +13,17 @@ tags:
   - "协同训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataMIL: Selecting Data for Robot Imitation Learning with Datamodels
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AcTsKglDdh](https://openreview.net/forum?id=AcTsKglDdh)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能  
-**关键词**: 模仿学习, 数据选择, datamodels, 数据归因, 协同训练
+**关键词**: 模仿学习, 数据选择, datamodels, 数据归因, 协同训练  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/](https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/)  
 
 ## 一句话总结
 DataMIL 把 NLP/CV 里的 datamodels（数据归因）框架搬到机器人模仿学习，用策略本身端到端地给每条先验数据打"对任务成功率的影响分"，再挑高分数据与目标数据协同训练；它用一个免 rollout 的代理损失替代昂贵的真机评测，在 60+ 仿真与真实操作任务上比相似度检索类基线平均高出约 10%，并能从 OXE 这类超大异构数据集里选出真正有用的跨本体数据。

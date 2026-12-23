@@ -12,12 +12,16 @@ tags:
   - "漂移子空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption
 
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.07640](https://arxiv.org/abs/2612.07640)  
 **领域**: 可解释性  
 **关键词**: 注意力头归因、音频管线退化、文本锚点、漂移子空间  
+**网页版**: [https://papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/](https://papernotes.org/AAAI2027/interpretability/the_corrupted_yardstick_clean_references_can_mislead_head_attribution_under_audi/)  
 
 ## 一句话总结
 

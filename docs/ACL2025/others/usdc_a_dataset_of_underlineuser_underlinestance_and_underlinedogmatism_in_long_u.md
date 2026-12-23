@@ -13,13 +13,17 @@ tags:
   - "opinion dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # USDC: A Dataset of User Stance and Dogmatism in Long Conversations
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2406.16833](https://arxiv.org/abs/2406.16833)  
 **代码**: [GitHub](https://github.com/mounikamarreddy/USDC)  
 **领域**: 其他  
-**关键词**: stance detection, dogmatism, conversation, Reddit, LLM annotation, opinion dynamics
+**关键词**: stance detection, dogmatism, conversation, Reddit, LLM annotation, opinion dynamics  
+**网页版**: [https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/](https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/)  
 
 ## 一句话总结
 构建 USDC——首个用户级长对话立场和教条主义数据集，764 个多用户 Reddit 对话（22 子版块），用 {Mistral Large, GPT-4} × {zero/one/few-shot} 共 6 设置多数投票标注立场(5级)+教条程度(4级)，并用 7 个 SLM 微调/指令微调建立基线。

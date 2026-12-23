@@ -13,13 +13,17 @@ tags:
   - "渐进式dropout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stratified Knowledge-Density Super-Network for Scalable Vision Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11683](https://arxiv.org/abs/2511.11683)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: Vision Transformer, 超网络, 知识密度分层, PCA, 渐进式dropout
+**关键词**: Vision Transformer, 超网络, 知识密度分层, PCA, 渐进式dropout  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/](https://papernotes.org/AAAI2026/model_compression/stratified_knowledge-density_super-network_for_scalable_vision_transformers/)  
 
 ## 一句话总结
 

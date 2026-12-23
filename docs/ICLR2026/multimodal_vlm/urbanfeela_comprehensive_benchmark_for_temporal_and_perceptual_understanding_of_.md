@@ -13,13 +13,17 @@ tags:
   - "主观环境评价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanFeel：A Comprehensive Benchmark for Temporal and Perceptual Understanding of City Scenes through Human Perspective
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OtLC2JNGZf](https://openreview.net/forum?id=OtLC2JNGZf)  
 **代码**: https://github.com/Hejun0915/UrbanFeel  
 **领域**: 多模态VLM  
-**关键词**: 城市街景理解、多模态基准、时序变化、人类感知、主观环境评价
+**关键词**: 城市街景理解、多模态基准、时序变化、人类感知、主观环境评价  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/](https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/)  
 
 ## 一句话总结
 UrbanFeel 构建了一个面向城市街景的多模态大模型评测基准，用 11 个任务、14.3K 个视觉问答样本同时考察静态场景识别、长期时序变化理解和安全/美观/富裕/活力等主观感知一致性，并发现当前 MLLM 在主观单帧判断上已接近人类，但在跨时间排序和城市演化推理上仍明显落后。

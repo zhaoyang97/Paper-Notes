@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiCLIP: Bidirectional and Consistent Language-Image Processing for Robust Medical Image Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.00156](https://arxiv.org/abs/2603.00156)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 医学图像分割, 视觉-语言模型, 双向融合, 半监督, 鲁棒性
+**关键词**: 医学图像分割, 视觉-语言模型, 双向融合, 半监督, 鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/](https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/)  
 
 ## 一句话总结
 BiCLIP 提出了一种双向一致性视觉-语言分割框架，通过双向多模态融合（BMF，让视觉特征反向精炼文本嵌入）和图像增强一致性（IAC，跨弱/强扰动正则化），在 COVID-19 CT 分割上以仅 1% 标注数据即可保持鲁棒性能，且对临床图像退化（噪声/模糊）具有容忍力。

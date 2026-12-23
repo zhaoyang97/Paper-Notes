@@ -13,13 +13,17 @@ tags:
   - "过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_SRPO_Self-Referential_Policy_Optimization_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能 / 强化学习  
-**关键词**: VLA、强化学习、奖励稀疏、世界模型、过程奖励
+**关键词**: VLA、强化学习、奖励稀疏、世界模型、过程奖励  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/](https://papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/)  
 
 ## 一句话总结
 SRPO 用同一训练 batch 里**自己跑出来的成功轨迹**当参照、用世界模型潜空间表征衡量失败轨迹"离成功有多近"，把 GRPO 那种 0/1 稀疏奖励变成稠密的过程奖励，不靠任何额外演示或人工奖励工程，就把 OpenVLA* 在 LIBERO 上从 48.9% 拉到 99.2%（200 步内）。

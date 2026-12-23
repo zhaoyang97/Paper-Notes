@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECAST: Expanding the Boundaries of LLMs' Complex Instruction Following with Multi-Constraint Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=90tCp2KszA](https://openreview.net/forum?id=90tCp2KszA)  
 **代码**: https://github.com/Thekey756/RECAST  
 **领域**: 对齐RLHF / 指令跟随  
-**关键词**: 复杂指令跟随、多约束、数据合成、可验证奖励、强化学习
+**关键词**: 复杂指令跟随、多约束、数据合成、可验证奖励、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/](https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/)  
 
 ## 一句话总结
 RECAST 从真实的「指令–回复」对里反向挖掘出大量可验证的约束，把它们重新拼装成单条指令含十几个约束的高复杂度训练数据（RECAST-30K，30K 条 / 19 类约束），再配上规则与模型双轨验证器；用它做 SFT 就能让小模型的复杂指令跟随能力超过大几个量级的模型，进一步用「约束满足率」当奖励做 RL（RLVC）还能再涨一截，同时不损伤通用能力。

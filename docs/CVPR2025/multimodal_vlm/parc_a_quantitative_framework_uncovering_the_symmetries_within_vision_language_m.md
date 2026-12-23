@@ -13,13 +13,17 @@ tags:
   - "提示变异"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARC: A Quantitative Framework Uncovering the Symmetries within Vision Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.14808](https://arxiv.org/abs/2506.14808)  
 **代码**: [https://github.com/NVlabs/PARC](https://github.com/NVlabs/PARC)  
 **领域**: 多模态VLM  
-**关键词**: 提示敏感性, VLM鲁棒性, 可靠性评分, 指标校准, 提示变异
+**关键词**: 提示敏感性, VLM鲁棒性, 可靠性评分, 指标校准, 提示变异  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/](https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/)  
 
 ## 一句话总结
 提出PARC框架，通过**11种语言/视觉提示变异**、**可靠性评分**和**指标校准**三大支柱，首次系统量化分析了22个VLM在7个数据集上的提示敏感性，发现VLM继承了LLM的语言敏感性并在视觉域呈现对称表现，InternVL2家族对提示变化最鲁棒。

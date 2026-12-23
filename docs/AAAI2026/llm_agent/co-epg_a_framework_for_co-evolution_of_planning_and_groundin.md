@@ -13,6 +13,9 @@ tags:
   - "奖励集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-EPG: A Framework for Co-Evolution of Planning and Grounding in Autonomous GUI Agents
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未开源  
 **领域**: Agent / LLM / GUI自动化  
 **关键词**: GUI Agent, Planning-Grounding协同进化, GRPO, 自迭代训练, 奖励集成  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/](https://papernotes.org/AAAI2026/llm_agent/co-epg_a_framework_for_co-evolution_of_planning_and_groundin/)  
 
 ## 一句话总结
 提出Co-EPG框架，将GUI Agent解耦为Planning和Grounding两个模型，通过GRPO协同训练和基于置信度的动态奖励集成机制（C-DREM）建立正反馈循环，使两个模型自迭代协同进化，仅用基准数据集（无需外部数据）即在Multimodal-Mind2Web（58.4%）和AndroidControl（83.1%）上达到SOTA。

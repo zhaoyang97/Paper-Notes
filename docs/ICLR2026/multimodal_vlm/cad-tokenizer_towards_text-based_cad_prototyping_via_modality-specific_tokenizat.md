@@ -14,6 +14,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Tokenizer: Towards Text-Based CAD Prototyping via Modality-Specific Tokenization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态 / LLM for CAD  
 **关键词**: Text-to-CAD, CAD 编辑, VQ-VAE 分词器, 原语级 token, 有限状态自动机解码, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/](https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/)  
 
 ## 一句话总结
 为 CAD 序列设计一套"原语级 VQ-VAE 分词器"替换 LLM 默认的字词分词，把草图—拉伸对压缩成与 LLM 词表对齐的离散 token，并用有限状态自动机约束解码，从而首次用单一模型统一完成 Text-to-CAD 生成与文本指令驱动的 CAD 编辑。

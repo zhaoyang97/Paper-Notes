@@ -13,13 +13,17 @@ tags:
   - "分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12845](https://arxiv.org/abs/2603.12845)  
 **代码**: 待确认  
 **领域**: 计算生物  
-**关键词**: 酶动力学预测, 蛋白质语言模型, 多模态融合, 混合专家, 分布对齐
+**关键词**: 酶动力学预测, 蛋白质语言模型, 多模态融合, 混合专家, 分布对齐  
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/](https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/)  
 
 ## 一句话总结
 

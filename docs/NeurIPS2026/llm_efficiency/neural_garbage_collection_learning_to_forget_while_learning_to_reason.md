@@ -13,6 +13,9 @@ tags:
   - "资源理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Neural Garbage Collection: Learning to Forget while Learning to Reason
 
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=WibVOPxZMf](https://openreview.net/forum?id=WibVOPxZMf)  
 **论文**: [https://arxiv.org/abs/2604.18002](https://arxiv.org/abs/2604.18002)  
 **领域**: LLM效率  
-**关键词**: KV Cache 驱逐, 强化学习, 思维链推理, 神经垃圾回收, 资源理性
+**关键词**: KV Cache 驱逐, 强化学习, 思维链推理, 神经垃圾回收, 资源理性  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/](https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/)  
 
 ## 一句话总结
 提出神经垃圾回收（NGC），将 KV 缓存驱逐建模为语言模型采样的离散动作，直接使用基于任务正确性的结果奖励通过策略梯度端到端联合优化推理生成与记忆遗忘，在 2-3 倍峰值缓存压缩下大幅超越启发式驱逐基线。

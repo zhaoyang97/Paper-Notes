@@ -13,13 +13,17 @@ tags:
   - "Lite PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tricks or Traps? A Deep Dive into RL for LLM Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R0JM3BWP7W](https://openreview.net/forum?id=R0JM3BWP7W)  
 **代码**: https://github.com/alibaba/ROLL （实验基于 ROLL 框架）  
 **领域**: LLM推理  
-**关键词**: RL4LLM, 优势归一化, Clip-Higher, 损失聚合, Lite PPO
+**关键词**: RL4LLM, 优势归一化, Clip-Higher, 损失聚合, Lite PPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/)  
 
 ## 一句话总结
 这篇论文在统一开源框架里把 RL4LLM 常用的归一化、裁剪、损失聚合、超长过滤等"技巧"逐个隔离做了 160+ 组对照实验，澄清了它们各自的适用场景，并发现只需把"group-mean + batch-std 优势归一化"和"token-level 损失聚合"两招组合（称为 Lite PPO），就能在 vanilla PPO loss、无 critic 的设置下稳定超过堆料更多的 GRPO 和 DAPO。

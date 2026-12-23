@@ -13,13 +13,17 @@ tags:
   - "GRMHD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Black Hole to Galaxy: Neural Operator Framework for Accretion and Feedback Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01576](https://arxiv.org/abs/2512.01576)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: Neural Operator, 黑洞吸积, 多尺度模拟, 子网格模型, GRMHD
+**关键词**: Neural Operator, 黑洞吸积, 多尺度模拟, 子网格模型, GRMHD  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/](https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/)  
 
 ## 一句话总结
 提出基于 Neural Operator 的「子网格黑洞」模型，学习小尺度 (GR)MHD 时间演化算子，替代手工闭合规则嵌入多层级直接数值模拟框架，首次实现吸积驱动反馈的内禀变异性捕获，加速比达 $\sim 10^5$ 倍。

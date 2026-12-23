@@ -13,13 +13,17 @@ tags:
   - "样本选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Matters: Prioritized Concept Learning via Relative Error-driven Sample Selection
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.01085](https://arxiv.org/abs/2506.01085)  
 **代码**: [https://mylittlechange.github.io/PROGRESS_web/](https://mylittlechange.github.io/PROGRESS_web/)  
 **领域**: 多模态VLM  
-**关键词**: 数据高效学习, 指令微调, 课程学习, VLM训练, 样本选择
+**关键词**: 数据高效学习, 指令微调, 课程学习, VLM训练, 样本选择  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/)  
 
 ## 一句话总结
 提出 PROGRESS 框架，通过追踪 VLM 在自动发现的多模态概念集群上的学习进度来动态选择最有信息量的训练样本，仅用 16-20% 的标注数据就达到全数据 99-100% 的性能，且总训练时间更短。

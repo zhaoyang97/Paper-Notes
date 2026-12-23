@@ -13,13 +13,17 @@ tags:
   - "Jupyter Notebook"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20538](https://arxiv.org/abs/2505.20538)  
 **代码**: [https://astrovisbench.github.io](https://astrovisbench.github.io)  
 **领域**: LLM 代码生成 / 天文学  
-**关键词**: 科学可视化, 天文代码生成, 领域特定基准, VLM评估, Jupyter Notebook
+**关键词**: 科学可视化, 天文代码生成, 领域特定基准, VLM评估, Jupyter Notebook  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/](https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/)  
 
 ## 一句话总结
 AstroVisBench 构建了首个评估 LLM 天文科学计算和可视化能力的代码基准——从 110 个 Jupyter Notebook 提取 864 个任务（处理+可视化），设计双重评估管线（执行式变量检查 + VLM-as-Judge 可视化评分，与专家 Spearman ρ=0.822），评测 8 个 SOTA 模型后发现 Gemini 2.5 Pro 最佳但无错误率仅 15.7%，FileNotFoundError 占 43% 错误。

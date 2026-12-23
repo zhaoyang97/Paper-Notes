@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Sharpness-Aware Fine-Tuning for Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Reward_Sharpness-Aware_Fine-Tuning_for_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成 / 对齐RLHF  
-**关键词**: 奖励黑客, 扩散模型微调, Sharpness-Aware, 对抗鲁棒性, 即插即用
+**关键词**: 奖励黑客, 扩散模型微调, Sharpness-Aware, 对抗鲁棒性, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/reward_sharpness-aware_fine-tuning_for_diffusion_models/)  
 
 ## 一句话总结
 本文把扩散模型奖励微调（RDRL）中的"奖励黑客"（reward hacking，奖励分涨但画质不升）诊断为一种"对抗攻击"——奖励模型在其损失面陡峭的方向上不鲁棒；据此提出 RSA-FT，不重训奖励模型，而是改用一个"被抹平"的奖励模型的梯度，做法是在**图像空间**（对抗式输入扰动）和**参数空间**（SAM 式权重扰动）同时施加扰动取局部最差奖励，二者联合即可显著缓解奖励黑客，且能即插即用地嵌进 ReFL / DRaFT-K / AlignProp / DRTune 等各种 RDRL 框架与多种扩散骨干。

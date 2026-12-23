@@ -13,13 +13,17 @@ tags:
   - "非补偿性聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Coherence-Based Measure of AGI
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.20784](https://arxiv.org/abs/2510.20784)  
 **代码**: 暂无  
 **领域**: 可解释性  
-**关键词**: AGI评估, 广义均值, 一致性度量, 认知能力平衡, 非补偿性聚合
+**关键词**: AGI评估, 广义均值, 一致性度量, 认知能力平衡, 非补偿性聚合  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/](https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/)  
 
 ## 一句话总结
 

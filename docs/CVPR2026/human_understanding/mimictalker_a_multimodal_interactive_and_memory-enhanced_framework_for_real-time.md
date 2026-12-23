@@ -13,13 +13,17 @@ tags:
   - "动作风格一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MimicTalker: A Multimodal Interactive and Memory-Enhanced Framework for Real-Time Dyadic 3D Head Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MimicTalker_A_Multimodal_Interactive_and_Memory-Enhanced_Framework_for_Real-Time_Dyadic_CVPR_2026_paper.html)  
 **代码**: 项目页 https://nuo1wang.github.io/MimicTalker （代码待确认）  
 **领域**: 人体理解 / 数字人 / 3D说话头生成  
-**关键词**: 双人交互头部生成, 实时, 多模态, 语义记忆, 动作风格一致性
+**关键词**: 双人交互头部生成, 实时, 多模态, 语义记忆, 动作风格一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/](https://papernotes.org/CVPR2026/human_understanding/mimictalker_a_multimodal_interactive_and_memory-enhanced_framework_for_real-time/)  
 
 ## 一句话总结
 MimicTalker 面向"双人实时对话"的 3D 头部动作生成：用逐帧因果处理 + 门控多尺度记忆（MICE）实现零延迟感知对方、用 LLM 抽取的意图/主题语义动态调制说话方特征（SDI）、再用"意图为键、风格为值"的外部记忆库（MSM）在长对话中保持动作风格一致，从而能在 25 秒短片段和 6 分钟长对话上都生成自然、连贯、风格一致的实时反应，比 DualTalk 等方法在多数指标上提升 10%–30%。

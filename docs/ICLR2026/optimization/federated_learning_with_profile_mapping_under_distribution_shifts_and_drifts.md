@@ -15,6 +15,9 @@ tags:
   - "Test-time Adaptation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Learning with Profile Mapping under Distribution Shifts and Drifts
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/dariofenoglio98/FEROMA](https://github.com/dariofenoglio98/FEROMA)  
 **领域**: 联邦学习 / 分布式优化 / 数据异质性  
 **关键词**: Federated Learning, Distribution Shift, Distribution Drift, Distribution Profile, Clustered FL, Personalized FL, Test-time Adaptation  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/](https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/)  
 
 ## 一句话总结
 FEROMA 把"模型该和谁聚合"这件事从"客户端/簇身份"解耦到"数据分布画像"上：每个客户端提取一个轻量、差分隐私的分布 profile，用 profile 间的相似度自动决定本轮该走聚类聚合、个性化还是全局聚合，从而在客户端间分布漂移（shift）和时间漂移（drift）同时存在时都能稳健工作，且开销与 FedAvg 相当。

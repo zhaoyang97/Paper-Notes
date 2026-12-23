@@ -7,6 +7,9 @@ tags:
   - "优化/理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Butterfly Effect: Neural Network Training Trajectories Are Highly Sensitive to Initial Conditions
 
 - **会议**: ICML 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: [gsaltintas/lmc](https://github.com/gsaltintas/lmc)
 - **领域**: 训练动力学 / 优化理论 / 损失景观
 - **关键词**: 蝴蝶效应, 训练稳定性, 损失屏障, 线性模式连通性, 模型合并, 扰动实验
+- **网页版**: [https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/](https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/)
 
 ## 一句话总结
 

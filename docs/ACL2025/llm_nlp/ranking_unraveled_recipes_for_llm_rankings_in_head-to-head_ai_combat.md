@@ -15,6 +15,9 @@ tags:
   - "Chatbot Arena"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat
 
 **会议**: ACL 2025  
@@ -23,7 +26,8 @@ tags:
 **作者**: Roland Daynauth, Christopher Clarke, Krisztian Flautner, Lingjia Tang, Jason Mars
 **机构**: University of Michigan
 **领域**: LLM评估 / 排名算法  
-**关键词**: LLM排名, Elo, Bradley-Terry, Glicko, Markov Chain, 头对头评估, Chatbot Arena
+**关键词**: LLM排名, Elo, Bradley-Terry, Glicko, Markov Chain, 头对头评估, Chatbot Arena  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/](https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/)  
 
 ## 一句话总结
 

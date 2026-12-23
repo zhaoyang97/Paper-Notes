@@ -13,6 +13,9 @@ tags:
   - "去噪训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Representation for Lane Topology Reasoning
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/GXmmm18/TopoFG)  
 **领域**: 自动驾驶  
 **关键词**: 车道拓扑推理, 细粒度查询, BEV感知, 边界点拓扑, 去噪训练  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/](https://papernotes.org/AAAI2026/autonomous_driving/fine-grained_representation_for_lane_topology_reasoning/)  
 
 ## 一句话总结
 

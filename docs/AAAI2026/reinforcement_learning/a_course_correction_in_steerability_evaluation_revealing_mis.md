@@ -13,6 +13,9 @@ tags:
   - "文本改写"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Course Correction in Steerability Evaluation: Revealing Miscalibration and Side Effects in LLMs
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MLD3/steerability](https://github.com/MLD3/steerability)  
 **领域**: 强化学习  
 **关键词**: 可操控性评估, 副作用, 校准偏差, 强化学习微调, 文本改写  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/](https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/)  
 
 ## 一句话总结
 本文提出了一个基于多维目标空间的 LLM 可操控性（steerability）评估框架，将 steering error 分解为校准偏差（miscalibration）和副作用（side effects/orthogonality），在文本改写任务上发现即使是最强的 LLM 也会产生严重副作用，prompt engineering 无效、best-of-N 采样代价高、RL 微调有改善但仍未彻底解决。

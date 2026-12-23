@@ -13,13 +13,17 @@ tags:
   - "分布式系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SysMoBench: Evaluating AI on Formally Specifying Complex Real-World Systems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SAeaTz8YoM](https://openreview.net/forum?id=SAeaTz8YoM)  
 **代码**: https://github.com/specula-org/SysMoBench  
 **领域**: LLM评测 / 形式化建模 / Agent  
-**关键词**: TLA+, 形式化规约, 系统建模, 自动化评测, 分布式系统
+**关键词**: TLA+, 形式化规约, 系统建模, 自动化评测, 分布式系统  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/](https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/)  
 
 ## 一句话总结
 本文提出 SysMoBench——首个评测 AI 为真实复杂系统（并发/分布式）自动写形式化模型（TLA+）能力的基准，用语法、运行时、代码一致性、不变量四个可自动核验的度量打分，发现 LLM 能搞定 spinlock 这类小系统、但在 Etcd Raft 这类大型协议实现上严重力不从心。

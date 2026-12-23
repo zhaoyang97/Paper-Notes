@@ -13,13 +13,17 @@ tags:
   - "并行解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RandAR: Decoder-only Autoregressive Visual Generation in Random Orders
 
 **会议**: CVPR 2025 (Oral)  
 **arXiv**: [2412.01827](https://arxiv.org/abs/2412.01827)  
 **代码**: [https://github.com/ziqipang/RandAR](https://github.com/ziqipang/RandAR)  
 **领域**: 其他  
-**关键词**: 自回归生成, 随机顺序, decoder-only, 位置指令token, 并行解码
+**关键词**: 自回归生成, 随机顺序, decoder-only, 位置指令token, 并行解码  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/](https://papernotes.org/CVPR2025/image_generation/randar_decoder-only_autoregressive_visual_generation_in_random_orders/)  
 
 ## 一句话总结
 

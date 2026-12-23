@@ -13,13 +13,17 @@ tags:
   - "收敛性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An analysis of Mirror-Descent Soft Actor-Critic
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.35466](https://arxiv.org/abs/2609.35466)  
 **OpenReview**: [https://openreview.net/forum?id=QIsLeS9PxV](https://openreview.net/forum?id=QIsLeS9PxV)  
 **领域**: 强化学习  
-**关键词**: Soft Actor-Critic, 策略镜像下降, 熵正则化, 压缩高斯策略, 收敛性分析
+**关键词**: Soft Actor-Critic, 策略镜像下降, 熵正则化, 压缩高斯策略, 收敛性分析  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/](https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/)  
 
 ## 一句话总结
 本文首次对连续有界动作空间中采用压缩高斯策略、且每步仅做单步投影梯度更新的种群级 Soft Actor-Critic（SAC）给出了有限时间收敛保证，证明当目标策略由策略镜像下降（PMD）而非经典 Gibbs 分布生成时，在由勒让德微分算子刻画的 Critic 曲率条件下可获得 $\mathcal{O}(N^{-1/5})$ 最佳迭代收敛率，且镜像下降步长 $\lambda$ 能直接压制 Actor 追踪误差。

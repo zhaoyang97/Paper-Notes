@@ -13,6 +13,9 @@ tags:
   - "AI 生成检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Watermarks for Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yepengliu/In-Context-Watermarks](https://github.com/yepengliu/In-Context-Watermarks)  
 **领域**: LLM 安全 / 文本水印 / 内容溯源  
 **关键词**: In-Context Watermark, 黑盒水印, 提示工程, 间接提示注入, AI 生成检测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/)  
 
 ## 一句话总结
 本文提出 In-Context Watermark (ICW)，**只靠精心设计的提示词**就能让任意黑盒 LLM 在输出中嵌入可检测的隐形水印，无需访问解码过程，并以"学术同行评审中检测 AI 代写评审"为典型场景展示其实用价值。

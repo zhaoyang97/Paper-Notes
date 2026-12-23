@@ -14,13 +14,17 @@ tags:
   - "视觉注意力衰减"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10360](https://arxiv.org/abs/2603.10360)  
 **代码**: 待确认  
 **领域**: 幻觉检测  
-**关键词**: MLLM幻觉, vision token, 对比解码, 训练无关, 隐表示校准, 视觉注意力衰减
+**关键词**: MLLM幻觉, vision token, 对比解码, 训练无关, 隐表示校准, 视觉注意力衰减  
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/](https://papernotes.org/CVPR2025/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "对比损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Multimodal Large Language Models Against Jailbreak Attacks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Towards_Robust_Multimodal_Large_Language_Models_Against_Jailbreak_Attacks_CVPR_2026_paper.html)  
 **代码**: https://github.com/ericyinyzy/SafeMLLM （论文称将开源）  
 **领域**: 安全  
-**关键词**: 越狱防御, 对抗训练, 多模态大模型, token 嵌入扰动, 对比损失
+**关键词**: 越狱防御, 对抗训练, 多模态大模型, token 嵌入扰动, 对比损失  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/](https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/)  
 
 ## 一句话总结
 SAFEMLLM 是第一个直接对多模态大模型（MLLM）做对抗训练的越狱防御框架：它在 token 嵌入层注入一对可学习扰动矩阵来高效模拟跨模态攻击（CoE-Attack），再交替更新模型参数去抵消这些扰动，从而在白盒场景下把六种越狱攻击的成功率压到接近 0，同时几乎不损失正常多模态问答能力。

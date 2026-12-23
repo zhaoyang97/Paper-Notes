@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-WorldModel: A Platform for Reproducible World Modeling Research and Evaluation
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=ApzyaGdg38](https://openreview.net/forum?id=ApzyaGdg38)  
 **代码**: [https://github.com/stable-worldmodel/stable-worldmodel](https://github.com/stable-worldmodel/stable-worldmodel)  
 **领域**: 强化学习  
-**关键词**: 世界模型, 模型预测控制, 零样本泛化, 可复现性评测, 高性能数据加载
+**关键词**: 世界模型, 模型预测控制, 零样本泛化, 可复现性评测, 高性能数据加载  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/)  
 
 ## 一句话总结
 针对世界模型研究中代码碎片化、多模态视频数据 I/O 瓶颈以及缺乏标准化泛化评测基准的核心痛点，本文构建了集成了基于 Lance 的高吞吐数据层、可插拔规划求解器与系统级可控扰动评测体系的开源可复现平台 stable-worldmodel。

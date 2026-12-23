@@ -13,13 +13,17 @@ tags:
   - "HD地图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T²SG: Traffic Topology Scene Graph for Topology Reasoning in Autonomous Driving
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18894](https://arxiv.org/abs/2411.18894)  
 **代码**: [https://github.com/MICLAB-BUPT/T2SG](https://github.com/MICLAB-BUPT/T2SG)  
 **领域**: 自动驾驶  
-**关键词**: 交通拓扑推理, 场景图, 车道检测, 反事实干预, HD地图
+**关键词**: 交通拓扑推理, 场景图, 车道检测, 反事实干预, HD地图  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/)  
 
 ## 一句话总结
 

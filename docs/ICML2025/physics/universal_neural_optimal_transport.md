@@ -14,13 +14,17 @@ tags:
   - "自举损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Neural Optimal Transport
 
 **会议**: ICML2025  
 **arXiv**: [2212.00133](https://arxiv.org/abs/2212.00133)  
 **代码**: [GregorKornhardt/UNOT](https://github.com/GregorKornhardt/UNOT)  
 **领域**: 最优传输 (Optimal Transport)  
-**关键词**: 最优传输, Fourier Neural Operator, Sinkhorn Algorithm, 对偶势函数, 对抗训练, 自举损失
+**关键词**: 最优传输, Fourier Neural Operator, Sinkhorn Algorithm, 对偶势函数, 对抗训练, 自举损失  
+**网页版**: [https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/](https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/)  
 
 ## 一句话总结
 

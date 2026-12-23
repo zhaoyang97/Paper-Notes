@@ -13,13 +13,17 @@ tags:
   - "分层采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anomaly-Preference Image Generation (APO)
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02439](https://arxiv.org/abs/2605.02439)  
 **代码**: 论文未明确公开  
 **领域**: 扩散模型 / 工业异常检测 / 偏好对齐  
-**关键词**: 少样本异常生成, DPO, 隐式偏好, 时间感知 LoRA, 分层采样
+**关键词**: 少样本异常生成, DPO, 隐式偏好, 时间感知 LoRA, 分层采样  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/](https://papernotes.org/ICML2026/image_generation/anomaly-preference_image_generation/)  
 
 ## 一句话总结
 作者把"少样本异常图像生成"重写为"无人工标注的偏好优化问题"：真实异常作为正样本，参考模型在同一时刻的去噪偏差作为隐式负样本，通过 DPO 风格 loss 让扩散模型对齐异常分布；再用按时间步调节 LoRA rank 的 TACA 保住结构多样性、用分层 CFG 调节文本-异常对齐强度，在 MVTec 等 benchmark 上同时刷新真实度和多样性。

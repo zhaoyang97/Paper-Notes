@@ -13,13 +13,17 @@ tags:
   - "multi-hop reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniEdit: A Unified Knowledge Editing Benchmark for Large Language Models
 
 **会议**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2505.12345](https://arxiv.org/abs/2505.12345)  
 **代码**: 有  
 **领域**: LLM 其他  
-**关键词**: knowledge editing, LLM benchmark, ripple effect, knowledge graph, multi-hop reasoning
+**关键词**: knowledge editing, LLM benchmark, ripple effect, knowledge graph, multi-hop reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/uniedit_a_unified_knowledge_editing_benchmark_for_large_language_models/)  
 
 ## 一句话总结
 构建 UniEdit——首个基于开放域知识图谱（Wikidata）的统一 LLM 知识编辑基准，覆盖 5 大类 25 个领域共 311K 条样本，通过邻域多跳链采样（NMCS）算法统一整合多种泛化性和局部性评估标准，系统揭示了现有编辑方法在复杂波纹效应评估下的不足。

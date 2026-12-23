@@ -13,13 +13,17 @@ tags:
   - "低熵 token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training
 
 **会议**: ICML2026  
 **arXiv**: [2606.15682](https://arxiv.org/abs/2606.15682)  
 **代码**: https://github.com/aiha-lab/ReQAT  
 **领域**: 模型压缩 / 量化  
-**关键词**: FP4 量化, 推理模型, QAT, KV cache, 低熵 token
+**关键词**: FP4 量化, 推理模型, QAT, KV cache, 低熵 token  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/](https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/)  
 
 ## 一句话总结
 这篇论文发现大推理模型 FP4 量化失败集中在「低熵 token」（数字、运算符这类确定性符号承诺）上，于是提出 ReQAT——用三件套（轨迹对齐 QAT + 选择性熵最小化 + KV cache 量化友好初始化）专攻这些 token，在 W4A4KV4 全量化下不仅追平、甚至**超过** BF16 微调精度，同时拿到最高 3.9× 吞吐加速。

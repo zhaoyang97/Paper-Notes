@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Factorize and Adapt: A Versatile Approach Toward Universal Spatio-Temporal Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.12083](https://arxiv.org/abs/2601.12083)  
 **代码**: [GitHub](https://github.com/CityMind-Lab/FactoST)  
 **领域**: 模型压缩  
-**关键词**: 时空基础模型, 时间序列预测, 因式分解范式, 时空适配, 零样本泛化
+**关键词**: 时空基础模型, 时间序列预测, 因式分解范式, 时空适配, 零样本泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/](https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/)  
 
 ## 一句话总结
 

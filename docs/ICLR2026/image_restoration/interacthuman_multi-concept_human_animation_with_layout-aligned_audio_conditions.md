@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.09984](https://arxiv.org/abs/2506.09984)  
 **代码**: 部分开源（基于 Wan2.1 的复现版本）  
 **领域**: 图像复原  
-**关键词**: 多人视频生成, 音频驱动动画, 掩码预测, 布局控制, DiT
+**关键词**: 多人视频生成, 音频驱动动画, 掩码预测, 布局控制, DiT  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/](https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/)  
 
 ## 一句话总结
 提出 InterActHuman，通过自动推断时空布局的掩码预测器和迭代掩码引导策略，实现多人/人物交互场景下的音频驱动视频生成，支持每个角色独立的语音驱动口型同步和身体动作。

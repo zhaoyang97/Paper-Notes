@@ -13,13 +13,17 @@ tags:
   - "加速采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Likelihood Maximization for Diffusion-based Versatile Content Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31323](https://arxiv.org/abs/2606.31323)  
 **代码**: [http://hleephilip.github.io/ALM](http://hleephilip.github.io/ALM) (项目网站，代码待发布)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散模型, 似然最大化, 训练无关, 内容补全, 加速采样
+**关键词**: 扩散模型, 似然最大化, 训练无关, 内容补全, 加速采样  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/](https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/)  
 
 ## 一句话总结
 ALM 提出一种完全无需额外训练的扩散模型采样策略，在逆扩散过程中对未观测区域进行显式似然最大化优化，并利用「相邻迭代更新近似相等」的性质将 N 轮迭代坍缩为单次更新，在图像补全/外扩、人体动作补全、3D 纹理生成和长视频生成等多模态任务上以零训练成本大幅超越此前最先进方法。

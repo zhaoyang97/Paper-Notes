@@ -13,13 +13,17 @@ tags:
   - "几何优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADDreamer: CAD Object Generation from Single-view Images
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20732](https://arxiv.org/abs/2502.20732)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: CAD重建, 单视图3D生成, 边界表示, 扩散模型, 几何优化
+**关键词**: CAD重建, 单视图3D生成, 边界表示, 扩散模型, 几何优化  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/](https://papernotes.org/CVPR2025/3d_generation/caddreamer_cad_object_generation_from_single-view_images/)  
 
 ## 一句话总结
 

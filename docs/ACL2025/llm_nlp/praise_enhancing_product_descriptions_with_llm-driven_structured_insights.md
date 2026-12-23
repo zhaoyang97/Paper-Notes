@@ -13,13 +13,17 @@ tags:
   - "Gemini"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRAISE: Enhancing Product Descriptions with LLM-Driven Structured Insights
 
 **会议**: ACL 2025  
 **arXiv**: [2506.17314](https://arxiv.org/abs/2506.17314)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: product description, attribute extraction, multi-step pipeline, e-commerce, Gemini
+**关键词**: product description, attribute extraction, multi-step pipeline, e-commerce, Gemini  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/](https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/)  
 
 ## 一句话总结
 提出 PRAISE，一个 4 步 LLM pipeline（属性提取 → 跨产品对比 → 语义分组 → 结构化呈现），使用 Gemini 2.0 Flash 从 Amazon 产品描述中自动生成结构化洞察。在 90 个产品 × 9 个类别上验证，多步 pipeline 显著优于单次生成；效果与产品主观性高度相关（Arts&Crafts F1=0.82 vs Books F1=0.36），每产品仅需 $2R+1$ 次 API 调用。

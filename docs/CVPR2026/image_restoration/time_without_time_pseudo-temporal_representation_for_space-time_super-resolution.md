@@ -13,13 +13,17 @@ tags:
   - "难度自适应损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Without Time: Pseudo-Temporal Representation for Space-Time Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Time_Without_Time_Pseudo-Temporal_Representation_for_Space-Time_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像恢复 / 视频超分辨率  
-**关键词**: 时空视频超分、预训练、伪时间、自监督、难度自适应损失
+**关键词**: 时空视频超分、预训练、伪时间、自监督、难度自适应损失  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/)  
 
 ## 一句话总结
 针对时空视频超分（STVSR）缺乏有效预训练策略的问题，本文提出把单张图片"复制成多帧 + 逐帧独立随机置零"伪造出一段没有真实时间的视频，让目标 STVSR 网络自己做"从退化的伪时间输入重建高时空分辨率干净输出"的预训练，并用难度自适应像素损失聚焦难生成区域；这套架构无关、只用图像就能跑的预训练在少样本微调下把多种 STVSR 网络的 PSNR 提升最多 +5dB。

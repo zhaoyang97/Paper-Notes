@@ -13,13 +13,17 @@ tags:
   - "层间协调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation
 
 **会议**: ACL 2026  
 **arXiv**: [2603.14228](https://arxiv.org/abs/2603.14228)  
 **代码**: https://xixiaouab.github.io/StructLoRA/  
 **领域**: 模型压缩 / 参数高效微调 / LoRA / 结构化适配  
-**关键词**: LoRA, 参数高效微调, 信息瓶颈, 图神经网络, 层间协调
+**关键词**: LoRA, 参数高效微调, 信息瓶颈, 图神经网络, 层间协调  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/](https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/)  
 
 ## 一句话总结
 本文提出 StructLoRA：先用信息瓶颈过滤掉低秩更新里与任务无关的方向，再用训练期图神经网络协调不同层的 LoRA 更新，在语言、视觉和多模态任务上稳定超过 LoRA / AdaLoRA / DoRA / Sensitivity-LoRA，同时保持推理零额外开销。

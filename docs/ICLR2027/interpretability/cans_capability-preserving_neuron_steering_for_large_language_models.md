@@ -13,6 +13,9 @@ tags:
   - "大语言模型可控性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CANS: Capability-Preserving Neuron Steering for Large Language Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=rWRwzoXjHw](https://openreview.net/forum?id=rWRwzoXjHw)  
 **代码**: [https://github.com/Eric-Arya/CANS-Steer](https://github.com/Eric-Arya/CANS-Steer)  
 **领域**: 可解释性  
-**关键词**: 激活引导, 神经元干预, 通用能力保持, Fisher信息矩阵, 大语言模型可控性
+**关键词**: 激活引导, 神经元干预, 通用能力保持, Fisher信息矩阵, 大语言模型可控性  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/](https://papernotes.org/ICLR2027/interpretability/cans_capability-preserving_neuron_steering_for_large_language_models/)  
 
 ## 一句话总结
 提出免训练的神经元级激活引导框架 CANS，将目标词元对数概率的一阶梯度与通用语料输出分布 KL 散度的对角 Fisher 局部近似联合建模，推导出闭式自适应缩放系数并折叠回 FFN 权重，在安全、去毒和幻觉控制上以极低能力损失实现零推理开销的跨领域行为调控。

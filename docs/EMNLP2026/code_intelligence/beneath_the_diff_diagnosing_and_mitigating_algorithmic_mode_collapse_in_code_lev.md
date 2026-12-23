@@ -12,12 +12,16 @@ tags:
   - "忠实度审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1029/)  
 **领域**: 代码智能  
-**关键词**: 自主研究循环、代码智能、算法模式坍塌、多样性评估、忠实度审计
+**关键词**: 自主研究循环、代码智能、算法模式坍塌、多样性评估、忠实度审计  
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/](https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/)  
 
 ## 一句话总结
 针对代码级自主研究循环（ARL）中表面代码修改多样但深层算法机制枯竭并导致验证指标严重虚高的“算法模式坍塌”，本文构建了四维诊断体系并提出了由类别覆盖重加权、持久编辑记忆和双重校验门控组成的 DAPS 缓解框架。

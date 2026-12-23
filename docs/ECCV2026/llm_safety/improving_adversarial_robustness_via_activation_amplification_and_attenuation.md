@@ -13,13 +13,17 @@ tags:
   - "排名损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Adversarial Robustness via Activation Amplification and Attenuation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.27784](https://arxiv.org/abs/2606.27784)  
 **代码**: [https://github.com/tgoncalv/A3](https://github.com/tgoncalv/A3)  
 **领域**: 安全  
-**关键词**: 对抗鲁棒性, 激活缩放, 插拔式防御, 对比学习, 排名损失
+**关键词**: 对抗鲁棒性, 激活缩放, 插拔式防御, 对比学习, 排名损失  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/](https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/)  
 
 ## 一句话总结
 

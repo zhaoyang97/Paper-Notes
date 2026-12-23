@@ -13,13 +13,17 @@ tags:
   - "空间关系"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Right Looks, Wrong Reasons: Compositional Fidelity in Text-to-Image Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10136](https://arxiv.org/abs/2511.10136)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 组合性生成, 文本到图像, 否定推理, 计数, 空间关系
+**关键词**: 组合性生成, 文本到图像, 否定推理, 计数, 空间关系  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/](https://papernotes.org/AAAI2026/image_generation/right_looks_wrong_reasons_compositional_fidelity_in_text-to-image_generation/)  
 
 ## 一句话总结
 

@@ -12,6 +12,9 @@ tags:
   - "冲突感知正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Deep Partial Label Learning to Quantify Disambiguation Uncertainty
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 弱监督学习  
 **关键词**: 部分标签学习, 证据深度学习, 消歧不确定性, Dirichlet分布, 冲突感知正则  
+**网页版**: [https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/](https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/)  
 
 ## 一句话总结
 把证据深度学习（EDL）引入部分标签学习（PLL），用 Dirichlet 分布把候选标签集当作"证据"来建模消歧的可信度，并配上非候选标签抑制与类内冲突感知两个正则项，做到既能从模糊候选里挑出真标签、又能给出每个预测的不确定性，是一个可插拔到任意深度网络的损失函数。

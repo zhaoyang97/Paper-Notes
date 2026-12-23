@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SouPLe: Enhancing Audio-Visual Localization and Segmentation with Learnable Prompt Contexts
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22732](https://arxiv.org/abs/2603.22732)  
 **代码**: 无  
 **领域**: 分割 / 音频-视觉定位  
-**关键词**: 音频视觉定位, 提示学习, CLIP适配, 声源分割, 对比学习
+**关键词**: 音频视觉定位, 提示学习, CLIP适配, 声源分割, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/](https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/)  
 
 ## 一句话总结
 

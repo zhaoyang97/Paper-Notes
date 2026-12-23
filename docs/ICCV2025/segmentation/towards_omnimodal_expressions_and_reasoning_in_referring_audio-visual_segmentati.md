@@ -13,13 +13,17 @@ tags:
   - "查询传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22886](https://arxiv.org/abs/2507.22886)  
 **代码**: [OmniAVS](https://henghuiding.com/OmniAVS/)  
 **领域**: 图像分割  
-**关键词**: 音频-视觉分割, 全模态指代, 推理分割, 多模态大语言模型, 查询传播
+**关键词**: 音频-视觉分割, 全模态指代, 推理分割, 多模态大语言模型, 查询传播  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/](https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/)  
 
 ## 一句话总结
 

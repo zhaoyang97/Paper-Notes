@@ -13,13 +13,17 @@ tags:
   - "跨模态蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventHub: Data Factory for Generalizable Event-Based Stereo Networks without Active Sensors
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02331](https://arxiv.org/abs/2604.02331)  
 **代码**: [https://bartn8.github.io/eventhub](https://bartn8.github.io/eventhub)  
 **领域**: 深度、法线与立体  
-**关键词**: 事件相机, 立体匹配, 数据工厂, 新视角合成, 跨模态蒸馏
+**关键词**: 事件相机, 立体匹配, 数据工厂, 新视角合成, 跨模态蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/](https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/)  
 
 ## 一句话总结
 本文提出 EventHub，一个无需 LiDAR 等主动传感器标注的事件相机立体匹配训练数据工厂，通过新视角合成生成代理事件+深度标签和跨模态蒸馏从 RGB 立体模型迁移知识，训练出的事件立体模型在跨域泛化上超越 LiDAR 监督模型（M3ED 和 MVSEC 上误差降低最高 50%）。

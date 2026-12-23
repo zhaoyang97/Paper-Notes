@@ -13,13 +13,17 @@ tags:
   - "版权归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARLoS: Retrieval via Concise Assessment Representation of LoRAs at Scale
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sarfaty_CARLoS_Retrieval_via_Concise_Assessment_Representation_of_LoRAs_at_Scale_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据集、prompts、生成图、CARLoS 表征、查询 benchmark 与代码将在录用后开源）  
 **领域**: 模型压缩 / LoRA 检索  
-**关键词**: LoRA 检索, 行为表征, CLIP-diff, 扩散模型, 版权归因
+**关键词**: LoRA 检索, 行为表征, CLIP-diff, 扩散模型, 版权归因  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/](https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/)  
 
 ## 一句话总结
 CARLoS 不靠 LoRA 作者填的名字/描述，而是把每个 LoRA 实际"用起来"——在大量 prompt × seed 上生成图、和无 LoRA 的原图做 CLIP 空间差，提炼成「方向 / 强度 / 一致性」三元表征，从而按生成效果而非文本元数据来检索 LoRA，在自动与人工评测中都超过四个强文本检索基线。

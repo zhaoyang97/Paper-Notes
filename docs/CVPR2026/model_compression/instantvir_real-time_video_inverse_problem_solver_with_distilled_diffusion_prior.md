@@ -13,13 +13,17 @@ tags:
   - "实时恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstantViR: Real-Time Video Inverse Problem Solver with Distilled Diffusion Prior
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_InstantViR_Real-Time_Video_Inverse_Problem_Solver_with_Distilled_Diffusion_Prior_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ai4scientificimaging.org/instantvir)（代码仓库待确认）  
 **领域**: 视频恢复 / 扩散模型 / 逆问题求解  
-**关键词**: 视频逆问题、扩散先验蒸馏、摊销推断、因果流式重建、实时恢复
+**关键词**: 视频逆问题、扩散先验蒸馏、摊销推断、因果流式重建、实时恢复  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/](https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/)  
 
 ## 一句话总结
 InstantViR 把一个强大的双向视频扩散模型（teacher）蒸馏成一个**单步、因果自回归**的学生求解器，无需成对干净/退化数据，就能把退化视频一次前向直接映射成高质量重建，并通过替换轻量 VAE 把吞吐推到 **35+ FPS**（相对迭代式视频扩散求解器加速达 100×），同时在去噪/去模糊/超分/补全任务上质量追平甚至超过迭代基线。

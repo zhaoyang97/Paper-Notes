@@ -13,6 +13,9 @@ tags:
   - "冗余剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection
 
 **会议**: ACL2026 Best Paper  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有，cache 未提供明确 URL  
 **领域**: 多模态VLM / 数据选择  
 **关键词**: 多模态数据选择, 视觉指令微调, 表征各向异性, 训练免筛选, 冗余剪枝  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/](https://papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)  
 
 ## 一句话总结
 PRISM 发现 MLLM 视觉特征的非零均值会造成 Global Semantic Drift，从而污染基于相似度的数据选择，并用训练免的均值重中心化和低相关样本筛选，在只保留约 30% 视觉样本的情况下达到 101.7% 相对性能，同时把端到端 GPU 时间降低约 70%。

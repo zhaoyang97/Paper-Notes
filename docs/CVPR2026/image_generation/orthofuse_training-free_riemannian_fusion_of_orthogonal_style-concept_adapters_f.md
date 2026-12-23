@@ -13,6 +13,9 @@ tags:
   - "风格-概念生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoFuse: Training-free Riemannian Fusion of Orthogonal Style-Concept Adapters for Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ControlGenAI/OrthoFuse （有）  
 **领域**: 图像生成 / 扩散模型 / 参数高效微调  
 **关键词**: 正交微调, 适配器融合, 黎曼流形, 测地线, 风格-概念生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/](https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/)  
 
 ## 一句话总结
 首个面向**乘性正交适配器**（OFT）的免训练融合方法：把 Group-and-Shuffle（GS）正交矩阵当成黎曼流形上的点，用块级测地线插值把"概念适配器"和"风格适配器"合成一个，再加一道谱恢复变换补回被插值压扁的特征值，从而在不重新训练的情况下把指定主体和指定艺术风格融到一张图里。

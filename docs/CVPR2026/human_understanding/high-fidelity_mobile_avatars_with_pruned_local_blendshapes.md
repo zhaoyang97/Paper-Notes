@@ -13,13 +13,17 @@ tags:
   - "WebGPU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Fidelity Mobile Avatars with Pruned Local Blendshapes
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01854](https://arxiv.org/abs/2605.01854)  
 **代码**: https://gapszju.github.io/webavatar/ (有)  
 **领域**: 人体理解  
-**关键词**: 3D高斯, 数字人, blendshape剪枝, 移动端渲染, WebGPU
+**关键词**: 3D高斯, 数字人, blendshape剪枝, 移动端渲染, WebGPU  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/](https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/)  
 
 ## 一句话总结
 用「局部线性 blendshapes + 90% blendshape 剪枝」把 3DGS 全身数字人的姿态相关外观解码压到极致，端到端训练（无需预训练大模型）就能在手机浏览器里跑到 2K 分辨率 120 FPS、模型仅 19.4 MB。

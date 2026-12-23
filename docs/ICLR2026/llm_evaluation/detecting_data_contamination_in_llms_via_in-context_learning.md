@@ -13,13 +13,17 @@ tags:
   - "模型审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Data Contamination in LLMs via In-Context Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YlpaaYxx4t](https://openreview.net/forum?id=YlpaaYxx4t)  
 **代码**: https://github.com/NVIDIA-NeMo/Evaluator （CoDeC demo notebook）  
 **领域**: LLM 评测 / 数据污染检测  
-**关键词**: 数据污染, 上下文学习, 成员推断, 基准泄漏, 模型审计
+**关键词**: 数据污染, 上下文学习, 成员推断, 基准泄漏, 模型审计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/)  
 
 ## 一句话总结
 提出 CoDeC（Contamination Detection via Context），靠"给同数据集的样本当上下文后模型置信度是涨还是跌"这一信号判断 LLM 是否在某数据集上训练过——见过的会跌、没见过的会涨，只需灰盒访问 token 概率、两次前向，就能在数据集级别把见过/没见过几乎完美分开（AUC 99.9%）。

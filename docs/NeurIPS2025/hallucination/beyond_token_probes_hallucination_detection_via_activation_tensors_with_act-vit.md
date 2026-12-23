@@ -12,13 +12,17 @@ tags:
   - "Probing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Token Probes: Hallucination Detection via Activation Tensors with ACT-ViT
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00296](https://arxiv.org/abs/2510.00296)  
 **代码**: [https://github.com/BarSGuy/ACT-ViT](https://github.com/BarSGuy/ACT-ViT)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 激活张量, Vision Transformer, 跨模型泛化, Probing
+**关键词**: 幻觉检测, 激活张量, Vision Transformer, 跨模型泛化, Probing  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/](https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/)  
 
 ## 一句话总结
 将LLM的全部隐层激活组织为"激活张量"（层×token×隐维度），类比图像用ViT处理，设计ACT-ViT架构支持跨LLM联合训练，在15个LLM-数据集组合上一致超越传统probing方法，并展现出对未见数据集和未见LLM的强零样本/少样本迁移能力。

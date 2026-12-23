@@ -13,6 +13,9 @@ tags:
   - "长句翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/K1sna/BoostSLT  
 **领域**: 人体理解 / 手语翻译  
 **关键词**: 手语翻译, 扩散语言模型, 无监督时序切分, 即插即用, 长句翻译  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/](https://papernotes.org/CVPR2026/human_understanding/boostslt_boosting_sign_language_translation_via_a_plug-and-play_diffusion-based_/)  
 
 ## 一句话总结
 BoostSLT 在任意手语翻译模型外面套一层「先按动作能量把长视频切成语义段、各段独立翻译、再用扩散语言模型把碎片译文重建成连贯长句」的即插即用模块，不依赖 gloss 标注就显著提升了长句、篇章级手语翻译的 BLEU 与 ROUGE。

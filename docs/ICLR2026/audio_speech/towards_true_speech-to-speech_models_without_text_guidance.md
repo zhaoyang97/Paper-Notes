@@ -13,13 +13,17 @@ tags:
   - "流式 tokenizer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards True Speech-to-Speech Models Without Text Guidance
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zjaV5zmlkl](https://openreview.net/forum?id=zjaV5zmlkl)  
 **代码**: 待开源（作者声明将释放 code 与 models）  
 **领域**: 语音对话 / 语音大模型 / 多模态对齐  
-**关键词**: 语音到语音、端到端语音 LLM、模态分层、冻结预训练、流式 tokenizer
+**关键词**: 语音到语音、端到端语音 LLM、模态分层、冻结预训练、流式 tokenizer  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/](https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/)  
 
 ## 一句话总结
 本文提出一个**真正的语音到语音大模型**：它从预训练文本 LLM（Qwen3-8B）出发，靠"模态分层（modality-based layer split）+ 冻结预训练（frozen pre-training）"两招，在不依赖任何中间文本的情况下直接听懂并说出语音，语音问答上达到 SOTA，同时把扩展新模态时常见的文本能力退化几乎补回来。

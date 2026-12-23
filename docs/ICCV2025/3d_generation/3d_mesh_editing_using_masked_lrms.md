@@ -13,6 +13,9 @@ tags:
   - "Multi-view Consistency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Mesh Editing using Masked LRMs
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://chocolatebiscuit.github.io/MaskedLRM/](https://chocolatebiscuit.github.io/MaskedLRM/)  
 **领域**: 3D生成与编辑  
 **关键词**: LRM, Masked Reconstruction, 3D Editing, Conditional Inpainting, Multi-view Consistency  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/](https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/)  
 
 ## 一句话总结
 提出MaskedLRM，将3D形状编辑重构为条件重建问题——训练时随机生成3D遮挡物遮盖多视角输入，用一张干净条件视图引导被遮挡区域的补全；推理时用户定义编辑区域并提供单张编辑图像，模型在**<3秒单次前传**中完成3D网格编辑，比优化方法快2-10倍，能执行拓扑变化编辑（加孔/加把手），重建质量与SOTA持平。

@@ -13,6 +13,9 @@ tags:
   - "可辨识性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Interpretability with Identifiable Temporal-Instantaneous Representation
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 因果推理  
 **关键词**: LLM可解释性, 因果表示学习, 稀疏自编码器, 时序因果关系, 可辨识性  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/](https://papernotes.org/NeurIPS2025/causal_inference/llm_interpretability_with_identifiable_temporal-instantaneous_representation/)  
 
 ## 一句话总结
 

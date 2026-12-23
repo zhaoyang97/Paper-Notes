@@ -12,6 +12,9 @@ tags:
   - "Token Mixer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convolutional Neural Networks Driven by Content Similarity
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/essenceoftheworld/ego  
 **领域**: CNN 架构 / Backbone  
 **关键词**: 卷积神经网络, 内容相似度, 门控卷积, 通道内排序, Token Mixer  
+**网页版**: [https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/](https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/)  
 
 ## 一句话总结
 通过对特征做"通道内排序"把相似度高的 token 排到位置上相邻，再用一维深度卷积聚合，让卷积获得类似自注意力的"按内容聚合"能力，得到的纯 CNN 模型 Ego 在分类/分割/检测上以更低算力超过同规模 Transformer 与先进 CNN。

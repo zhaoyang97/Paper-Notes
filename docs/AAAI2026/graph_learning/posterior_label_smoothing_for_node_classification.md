@@ -13,13 +13,17 @@ tags:
   - "伪标签迭代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Posterior Label Smoothing for Node Classification
 
 **会议**: AAAI 2026  
 **arXiv**: [2406.00410](https://arxiv.org/abs/2406.00410)  
 **代码**: [https://github.com/ml-postech/PosteL](https://github.com/ml-postech/PosteL)  
 **领域**: 图学习  
-**关键词**: Label Smoothing, 节点分类, 后验分布, 同质/异质图, 伪标签迭代
+**关键词**: Label Smoothing, 节点分类, 后验分布, 同质/异质图, 伪标签迭代  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/](https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/)  
 
 ## 一句话总结
 提出PosteL（Posterior Label Smoothing），通过贝叶斯后验分布从邻域标签中推导soft label用于节点分类，自然适应同质图和异质图，在8种backbone×10个数据集的80个组合中76个取得精度提升。

@@ -12,13 +12,17 @@ tags:
   - "多目标优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierUQ: Hierarchical Uncertainty Quantification with Adaptive Granularity Reconciliation for Degraded Image Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chu_HierUQ_Hierarchical_Uncertainty_Quantification_with_Adaptive_Granularity_Reconciliation_for_Degraded_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 不确定性量化 / 分层分类 / 退化图像识别  
-**关键词**: 不确定性量化、分层分类、置信度回退、自步学习、多目标优化
+**关键词**: 不确定性量化、分层分类、置信度回退、自步学习、多目标优化  
+**网页版**: [https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/](https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/)  
 
 ## 一句话总结
 HierUQ 针对退化（模糊/遮挡/噪声/低分辨率）图像的分层分类，用基于标签平滑 + 合理评分规则的分层不确定性量化（HUQ）给出可靠置信度，再用置信度感知的路径调整（CAPA）在不确定时自动从细粒度回退到更粗的层级，最后用自步多层联合优化（MLJO）协调多级目标，在退化遥感舰船与鸟类数据集上取得 SOTA。

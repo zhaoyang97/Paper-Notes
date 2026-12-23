@@ -13,13 +13,17 @@ tags:
   - "任务描述"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-LoRA: Instant Transformer Adaption
 
 **会议**: ICML 2025  
 **arXiv**: [2506.06105](https://arxiv.org/abs/2506.06105)  
 **代码**: [https://github.com/SakanaAI/text-to-lora](https://github.com/SakanaAI/text-to-lora)  
 **领域**: 模型压缩 / LLM高效适配  
-**关键词**: 超网络, LoRA生成, 文本驱动适配, 零样本泛化, 任务描述
+**关键词**: 超网络, LoRA生成, 文本驱动适配, 零样本泛化, 任务描述  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/](https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/)  
 
 ## 一句话总结
 Text-to-LoRA (T2L) 训练了一个超网络（hypernetwork），仅凭自然语言任务描述就能在单次前向传播中为 LLM 生成任务特定的 LoRA 适配器，在 9 个训练任务上匹配专门微调的 LoRA 性能，并能零样本泛化到未见过的任务，实现了语言驱动的即时模型适配。

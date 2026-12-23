@@ -13,12 +13,16 @@ tags:
   - "Token Mixer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMixer: Rethinking Efficient-Training and Event-Driven SNNs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=78glEsQB0v](https://openreview.net/forum?id=78glEsQB0v)  
 **领域**: 模型压缩 / 脉冲神经网络  
-**关键词**: 脉冲神经网络, 事件驱动, 高效训练, 特征剪枝, Token Mixer
+**关键词**: 脉冲神经网络, 事件驱动, 高效训练, 特征剪枝, Token Mixer  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/](https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）"高性能架构不是真·事件驱动、训练开销又大"的两难，本文以可在异步芯片上落地的 Spiking-token Mixer（SMixer）为骨干，再叠加一套零可训练参数的动态时空脉冲剪枝框架 DSTSP，在保持精度的同时把训练显存和能耗砍掉一半左右。

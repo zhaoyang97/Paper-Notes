@@ -13,6 +13,9 @@ tags:
   - "采样集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChangeFlow - Generative Remote Sensing Change Detection Using Latent Rectified Flow
 
 **会议**: AAAI 2027（录用仅作者自报，未获独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://blaz-r.github.io/changeflow_cd](https://blaz-r.github.io/changeflow_cd)  
 **领域**: 遥感  
 **关键词**: 遥感变化检测、整流流、潜空间、双时相特征、采样集成  
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/](https://papernotes.org/AAAI2027/remote_sensing/changeflow_-_generative_remote_sensing_change_detection_using_latent_rectified_f/)  
 
 ## 一句话总结
 

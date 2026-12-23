@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.08799](https://arxiv.org/abs/2605.08799)  
 **代码**: 待确认  
 **领域**: 具身智能 / 扩散策略 / 流匹配 / 机器人操作  
-**关键词**: 单步扩散、平均速度场、弹性时间、流匹配、VLA
+**关键词**: 单步扩散、平均速度场、弹性时间、流匹配、VLA  
+**网页版**: [https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/](https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/)  
 
 ## 一句话总结
 提出 ElasticFlow：用平均速度场 (MeanFlow) 取代瞬时速度场学习语言条件机器人动作，配合 "弹性时间区间 $\Delta t=t-r$" 显式编码控制粒度，实现 1-NFE 单步推理 (∼71Hz)，在 LIBERO-Long、CALVIN ABC-D 等长程任务上超过 OpenVLA 与 $\pi_0$。

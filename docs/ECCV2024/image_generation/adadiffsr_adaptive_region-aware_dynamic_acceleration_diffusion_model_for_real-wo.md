@@ -13,6 +13,9 @@ tags:
   - "区域感知加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDiffSR: Adaptive Region-Aware Dynamic Acceleration Diffusion Model for Real-World Image Super-Resolution
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成  
 **关键词**: 扩散模型, 图像超分辨率, 自适应推理, 动态时间步采样, 区域感知加速  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)  
 
 ## 一句话总结
 观察到扩散模型超分中不同图像区域所需去噪步数差异巨大（背景区域早已收敛而前景纹理仍需迭代），提出基于多指标潜在熵（MMLE）感知信息增益来动态跳步的策略，将子区域分为稳定/增长/饱和三类给予不同步长，并通过渐进特征注入（PFJ）平衡保真度与真实感，在DRealSR等数据集上取得与StableSR可比的质量但推理时间和FLOPs分别减少1.5×和2.7×。

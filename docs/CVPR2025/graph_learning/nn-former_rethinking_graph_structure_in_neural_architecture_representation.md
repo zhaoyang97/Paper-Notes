@@ -13,13 +13,17 @@ tags:
   - "延迟预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NN-Former: Rethinking Graph Structure in Neural Architecture Representation
 
 **会议**: CVPR 2025  
 **arXiv**: [2507.00880](https://arxiv.org/abs/2507.00880)  
 **代码**: [https://github.com/XuRuihan/NNFormer](https://github.com/XuRuihan/NNFormer)  
 **领域**: 图学习  
-**关键词**: 架构预测、NAS、图Transformer、兄弟节点、延迟预测
+**关键词**: 架构预测、NAS、图Transformer、兄弟节点、延迟预测  
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/](https://papernotes.org/CVPR2025/graph_learning/nn-former_rethinking_graph_structure_in_neural_architecture_representation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "学习型启发式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMIP: Joint Continuous-Integer Flow for Mixed-Integer Linear Programming
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kyvW6S0u3z](https://openreview.net/forum?id=kyvW6S0u3z)  
 **代码**: https://github.com/Lhongpei/FMIP  
 **领域**: 优化 / 生成模型 / Flow Matching  
-**关键词**: 混合整数线性规划, 流匹配, 联合分布建模, 引导采样, 学习型启发式
+**关键词**: 混合整数线性规划, 流匹配, 联合分布建模, 引导采样, 学习型启发式  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/](https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/)  
 
 ## 一句话总结
 针对现有生成式 MILP 启发式只建模整数变量、忽视整数-连续变量耦合的痛点，FMIP 用流匹配在「整数+连续」混合解空间上联合建模解的分布，并借助这一完整解候选设计 holistic 引导机制把生成轨迹推向"更优且更可行"的解，在 8 个标准基准上把 primal gap 平均压低 41.34%。

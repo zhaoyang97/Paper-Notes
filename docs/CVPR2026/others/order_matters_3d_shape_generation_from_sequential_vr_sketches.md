@@ -12,6 +12,9 @@ tags:
   - "sketch-to-shape"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Order Matters: 3D Shape Generation from Sequential VR Sketches
 
 **会议**: CVPR 2026  
@@ -19,7 +22,8 @@ tags:
 **作者**: Yizi Chen, Sidi Wu, Tianyi Xiao, Nina Wiedemann, Loic Landrieu (ETH Zurich, LIGM/ENPC/IP Paris)
 **代码**: [VRSketch2Shape](https://chenyizi086.github.io/VRSketch2Shape_website/)  
 **领域**: 其他  
-**关键词**: VR sketching, 3D shape generation, stroke order, diffusion model, sketch-to-shape
+**关键词**: VR sketching, 3D shape generation, stroke order, diffusion model, sketch-to-shape  
+**网页版**: [https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/](https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/)  
 
 ## 一句话总结
 提出 VRSketch2Shape 框架，首次建模 VR 草图的笔画时序信息，通过序列感知的 BERT 编码器与基于扩散的 3D 生成器（SDFusion），从有序 VR 草图生成高保真 3D 形状，同时贡献了包含 20k 合成 + 900 真实草图的多类别数据集。

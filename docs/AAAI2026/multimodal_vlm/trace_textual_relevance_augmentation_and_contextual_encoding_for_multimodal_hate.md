@@ -13,13 +13,17 @@ tags:
   - "caption生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMU: Context Augmentation for Meme Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.17902](https://arxiv.org/abs/2504.17902)  
 **代码**: 将公开  
 **领域**: 多模态VLM  
-**关键词**: 仇恨meme检测, 多模态融合, CLIP微调, 视觉grounding, caption生成
+**关键词**: 仇恨meme检测, 多模态融合, CLIP微调, 视觉grounding, caption生成  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/](https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/)  
 
 ## 一句话总结
 本文提出 CAMU 框架，通过视觉 grounding 增强的上下文 caption 生成、新颖的 caption 评分网络和 CLIP 文本编码器的参数高效 n-layer 微调，在 Hateful Memes 数据集上达到 0.807 准确率和 0.806 F1，与 55B 参数的 SOTA 方法持平但效率高得多。

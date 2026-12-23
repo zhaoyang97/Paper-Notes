@@ -13,13 +13,17 @@ tags:
   - "多模态空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BQASoLmREU](https://openreview.net/forum?id=BQASoLmREU)  
 **代码**: 无（论文正文未提供公开仓库链接）  
 **领域**: 多模态VLM / 空间推理 / 推理加速  
-**关键词**: 动态路由, 非对称剪枝, 多跳推理, KV-cache压缩, 多模态空间推理
+**关键词**: 动态路由, 非对称剪枝, 多跳推理, KV-cache压缩, 多模态空间推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/](https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/)  
 
 ## 一句话总结
 这篇论文提出 DARE，用“跨层+跨hop 的可微分动态路由”对视觉和文本 token 做非对称保留，在多模态空间推理任务上平均减少 40.37% FLOPs 和 46.07% KV-cache，同时多数任务精度不降反升。

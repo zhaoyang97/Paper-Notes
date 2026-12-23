@@ -13,13 +13,17 @@ tags:
   - "协作通信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C2: Scalable Rubric-Augmented Reward Modeling from Binary Preferences
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13618](https://arxiv.org/abs/2604.13618)  
 **代码**: https://github.com/asahi-research/C2 (有)  
 **领域**: LLM 推理 / RLHF / 奖励建模  
-**关键词**: 奖励模型, rubric, DPO, GRPO, 协作通信
+**关键词**: 奖励模型, rubric, DPO, GRPO, 协作通信  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/](https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/)  
 
 ## 一句话总结
 针对"自生成 rubric 经常误导 reward model"的两面性问题，作者用 LM 似然 margin 把自采样的 16 条 rubric 自动标注为"helpful / misleading"对，再用 DPO 训一个合作型 rubric generator + GRPO 训一个会先评估 rubric 可信度再下判断的"critical" verifier；只用二元偏好数据，C2 在 4 个偏好基准上比 GRPO 训的 reasoning RM 提升最多 6.5 点 (RM-Bench)，下游 DPO 的 LC win rate 涨 6 点，且 8B 模型靠自生 rubric 就能追平用 4× 大模型 (Qwen3-32B) 提供 rubric 的方案。

@@ -13,6 +13,9 @@ tags:
   - "Fake News Detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Risk of Evidence Pollution for Malicious Social Text Detection in the Era of LLMs
 
 **会议**: ACL2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/whr000001/EvidencePollution)  
 **领域**: LLM/NLP  
 **关键词**: Evidence Pollution, Malicious Social Text, LLM Misuse, Defense Strategy, Fake News Detection  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/](https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/)  
 
 ## 一句话总结
 

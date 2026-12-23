@@ -13,13 +13,17 @@ tags:
   - "Hilbert 曲线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-Focused Attention Meets Context-Scan State Space: Robust Biological Visual Perception for Point Cloud Representation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KQPoMbxInu](https://openreview.net/forum?id=KQPoMbxInu)  
 **代码**: https://github.com/Point-Cloud-Learning/PointLearner  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云, 中央凹视觉, 注意力, 状态空间模型, Hilbert 曲线
+**关键词**: 点云, 中央凹视觉, 注意力, 状态空间模型, Hilbert 曲线  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/](https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/)  
 
 ## 一句话总结
 PointLearner 用「先聚焦后扫视」的仿生设计——点聚焦注意力（模拟中央凹视觉）+ 上下文扫描状态空间（模拟眼跳推理）——在线性复杂度下同时建模点云的局部细粒度结构与全局长程依赖，在 ModelNet40/ScanObjectNN/ShapeNet/S3DIS 上拿到 SOTA 并展现出对噪声与稀疏采样的强鲁棒性。

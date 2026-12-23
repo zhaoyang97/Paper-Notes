@@ -13,13 +13,17 @@ tags:
   - "低比特量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compute-Optimal Quantization-Aware Training
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.22935](https://arxiv.org/abs/2509.22935)  
 **代码**: 无  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 量化感知训练, Scaling Law, 计算最优分配, tokens-per-parameter-byte, 低比特量化
+**关键词**: 量化感知训练, Scaling Law, 计算最优分配, tokens-per-parameter-byte, 低比特量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/](https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/)  
 
 ## 一句话总结
 本文通过 757 组 QAT 实验（86M-2.2B 参数，1-6 bit）发现：QAT 的最优训练比例随总计算量增长而增大（与先前认为固定 10% 的结论相反），并提出 tokens-per-parameter-byte 统计量和新的 loss scaling law 来精确预测最优 QAT 分配策略和最终损失。

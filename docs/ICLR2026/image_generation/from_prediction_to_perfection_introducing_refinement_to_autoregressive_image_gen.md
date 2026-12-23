@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Prediction to Perfection: Introducing Refinement to Autoregressive Image Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.16324](https://arxiv.org/abs/2505.16324)  
 **代码**: 无  
 **领域**: 图像生成 / 自回归模型  
-**关键词**: 自回归图像生成, next-tensor prediction, 离散扩散噪声, 迭代精修, 即插即用
+**关键词**: 自回归图像生成, next-tensor prediction, 离散扩散噪声, 迭代精修, 即插即用  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/](https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/)  
 
 ## 一句话总结
 

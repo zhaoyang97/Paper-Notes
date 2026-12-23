@@ -13,13 +13,17 @@ tags:
   - "失败模式分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Terminal-Bench：在命令行界面上对智能体进行困难、真实任务的基准测试
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a7Qa4CcHak](https://openreview.net/forum?id=a7Qa4CcHak)  
 **代码**: https://www.tbench.ai （数据与评测 harness 开源，实验配置见 github.com/laude-institute/terminal-bench-experiments）  
 **领域**: Agent  
-**关键词**: 智能体基准、命令行/终端、长程任务、Docker 沙箱、失败模式分析
+**关键词**: 智能体基准、命令行/终端、长程任务、Docker 沙箱、失败模式分析  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/](https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/)  
 
 ## 一句话总结
 Terminal-Bench 提出一个以"终端环境 + Docker 容器 + 测试验证 + oracle 解答"为单位的智能体评测框架，并发布经过数百人时人工审计的 89 道困难任务数据集 Terminal-Bench 2.0，结果显示即便最强的前沿模型/智能体（GPT-5.2 + Codex CLI）解决率也只有约 63%，小模型仅 15% 左右，并据此给出一套可指导后续改进的失败模式分类法。

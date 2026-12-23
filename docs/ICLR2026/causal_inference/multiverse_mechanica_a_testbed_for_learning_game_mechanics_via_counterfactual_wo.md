@@ -14,6 +14,9 @@ tags:
   - "Pearl 因果阶梯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiverse Mechanica: A Testbed for Learning Game Mechanics via Counterfactual Worlds
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ricardocannizzaro/multiverse-mechanica](https://github.com/ricardocannizzaro/multiverse-mechanica)  
 **领域**: 因果推断 / 生成式世界模型 / 反事实推理  
 **关键词**: 游戏机制学习, 反事实推理, 因果一致性, 世界模型, 平行世界对比, Pearl 因果阶梯  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/](https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/)  
 
 ## 一句话总结
 把"游戏世界模型是否真学会了游戏规则（机制）"这个原本只能事后肉眼判断的模糊问题，重新形式化为一个**因果反事实推断任务**，并发布了一个能原生吐出"平行世界对比数据 + 每条机制对应因果图"的可玩游戏测试床 Multiverse Mechanica，让"学机制"而非"学像素"第一次变得可定义、可监督、可复现地评测。

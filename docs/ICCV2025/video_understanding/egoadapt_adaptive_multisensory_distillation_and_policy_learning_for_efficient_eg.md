@@ -13,13 +13,17 @@ tags:
   - "多感官融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/egoadapt_adaptive_multisensory_distillation_and_policy_learning_for_efficient_eg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/egoadapt_adaptive_multisensory_distillation_and_policy_learning_for_efficient_eg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoAdapt: Adaptive Multisensory Distillation and Policy Learning for Efficient Egocentric Perception
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21080](https://arxiv.org/abs/2506.21080)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 自我中心感知, 多模态蒸馏, 策略学习, 高效推理, 多感官融合
+**关键词**: 自我中心感知, 多模态蒸馏, 策略学习, 高效推理, 多感官融合  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/egoadapt_adaptive_multisensory_distillation_and_policy_learning_for_efficient_eg/](https://papernotes.org/ICCV2025/video_understanding/egoadapt_adaptive_multisensory_distillation_and_policy_learning_for_efficient_eg/)  
 
 ## 一句话总结
 

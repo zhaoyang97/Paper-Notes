@@ -13,13 +13,17 @@ tags:
   - "步级优势"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Live The Balance: Information Bottleneck Driven Tree-based Policy Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28109](https://arxiv.org/abs/2605.28109)  
 **代码**: https://github.com/ (论文称已开源, 仓库地址未在正文给出)  
 **领域**: 对齐RLHF / LLM 推理 / 在线强化学习  
-**关键词**: 信息瓶颈, GRPO, 树搜索, 探索-利用平衡, 步级优势
+**关键词**: 信息瓶颈, GRPO, 树搜索, 探索-利用平衡, 步级优势  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/](https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/)  
 
 ## 一句话总结
 本文用信息瓶颈 (IB) 理论提出一个可量化"探索-利用平衡"的步级指标 IB-Score, 并据此设计 IB 引导的树采样 (IBTree) + 步级局部/全局优势, 在 Qwen3-1.7B/8B 上比 GRPO 平均提升 2.9–3.6%, 同时在同 token 预算下多采到 50% 轨迹.

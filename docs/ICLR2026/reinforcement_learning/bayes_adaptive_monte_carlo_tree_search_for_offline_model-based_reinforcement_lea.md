@@ -14,13 +14,17 @@ tags:
   - "deep ensemble"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BA-MCTS: Bayes Adaptive Monte Carlo Tree Search for Offline Model-based RL
 
 **会议**: ICLR 2026  
 **arXiv**: [2410.11234](https://arxiv.org/abs/2410.11234)  
 **代码**: 无  
 **领域**: 强化学习 / 离线 RL / 模型基方法  
-**关键词**: 离线 RL, 基于模型的强化学习, Bayes Adaptive MDP, MCTS, 不确定性量化, deep ensemble
+**关键词**: 离线 RL, 基于模型的强化学习, Bayes Adaptive MDP, MCTS, 不确定性量化, deep ensemble  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/](https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/)  
 
 ## 一句话总结
 首次将贝叶斯自适应 MDP（BAMDP）引入离线模型基 RL，提出 Continuous BAMCP 解决连续状态/动作空间的贝叶斯规划，结合悲观奖励惩罚和搜索基策略迭代（"RL + Search"范式），在 D4RL 12 个任务上显著超越 19 个基线（Cohen's $d > 1.8$），并成功应用于核聚变 tokamak 控制。

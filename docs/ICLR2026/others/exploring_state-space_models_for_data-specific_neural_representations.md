@@ -13,6 +13,9 @@ tags:
   - "拉普拉斯金字塔"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring State-Space Models for Data-Specific Neural Representations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 隐式神经表示 / 数据特定神经表示  
 **关键词**: 状态空间模型, 隐式神经表示, 神经压缩, S3K, NeRV, 拉普拉斯金字塔  
+**网页版**: [https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/](https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/)  
 
 ## 一句话总结
 本文首次把状态空间模型（SSM）引入"数据特定神经表示"（把单个图像/视频/3D 实例过拟合进一个紧凑网络），从理论上证明 SSM 的隐状态本质上编码了输入信号本身，并提出结构化状态空间核 S3K，把 SSM 蒸馏成卷积核以支持多维输入与下采样，在图像、视频、3D 重建上全面超越现有方法。

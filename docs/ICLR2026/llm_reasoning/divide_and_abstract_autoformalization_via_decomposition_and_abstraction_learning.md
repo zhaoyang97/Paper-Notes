@@ -13,13 +13,17 @@ tags:
   - "定理证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NjgaeXNit3](https://openreview.net/forum?id=NjgaeXNit3)  
 **代码**: https://github.com/marcusm117/DNA  
 **领域**: LLM推理 / 自动形式化 / 神经符号  
-**关键词**: 自动形式化, 抽象学习, 层级分解, 零训练, 定理证明
+**关键词**: 自动形式化, 抽象学习, 层级分解, 零训练, 定理证明  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/](https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/)  
 
 ## 一句话总结
 DNA 是一个无需训练的自动形式化框架，先从整个语料里抽取共性数学概念并把它们形式化成可复用的抽象、扩展目标形式语言，再把每条新命题层级分解成"量词+前提+结论"的子句逐条翻译再组合，在 LeanEuclidPlus 和 ProofNet-Hard 上相对基线最高取得 8.60× 的成功率提升。

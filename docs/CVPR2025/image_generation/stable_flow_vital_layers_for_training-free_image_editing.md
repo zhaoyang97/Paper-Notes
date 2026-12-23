@@ -13,13 +13,17 @@ tags:
   - "训练无关编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Flow: Vital Layers for Training-Free Image Editing
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14430](https://arxiv.org/abs/2411.14430)  
 **代码**: [项目主页](https://omriavrahami.com/stable-flow)  
 **领域**: 图像生成 / 图像编辑  
-**关键词**: 图像编辑, DiT, 流匹配, 注意力注入, 训练无关编辑
+**关键词**: 图像编辑, DiT, 流匹配, 注意力注入, 训练无关编辑  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/](https://papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/)  
 
 ## 一句话总结
 Stable Flow 提出自动检测 DiT（FLUX）中的"关键层"（vital layers）并仅在这些层注入参考图像的注意力特征，实现无需训练的多种图像编辑操作，同时引入 latent nudging 技术改善真实图像的流模型反演质量。

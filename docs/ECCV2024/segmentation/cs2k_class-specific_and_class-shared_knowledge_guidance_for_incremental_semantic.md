@@ -13,13 +13,17 @@ tags:
   - "catastrophic forgetting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cs2K: Class-Specific and Class-Shared Knowledge Guidance for Incremental Semantic Segmentation
 
 **会议**: ECCV2024  
 **arXiv**: [2407.09047](https://arxiv.org/abs/2407.09047)  
 **代码**: 待确认  
 **领域**: 图像分割  
-**关键词**: Incremental Semantic Segmentation, Class-specific Knowledge, Class-shared Knowledge, Prototype, catastrophic forgetting
+**关键词**: Incremental Semantic Segmentation, Class-specific Knowledge, Class-shared Knowledge, Prototype, catastrophic forgetting  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)  
 
 ## 一句话总结
 提出 Cs2K 框架，从类别特有知识（原型引导伪标签 + 原型引导类别适应）和类别共享知识（权重引导选择性整合）两个方面协同缓解增量语义分割中的灾难性遗忘与新类欠拟合问题。

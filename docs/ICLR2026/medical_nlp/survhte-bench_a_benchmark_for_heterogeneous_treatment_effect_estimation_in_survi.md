@@ -16,13 +16,17 @@ tags:
   - "precision medicine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SurvHTE-Bench: A Benchmark for Heterogeneous Treatment Effect Estimation in Survival Analysis
 
 **会议**: ICLR2026  
 **arXiv**: [2603.05483](https://arxiv.org/abs/2603.05483)  
 **代码**: [GitHub](https://github.com/Shahriarnz14/SurvHTE-Bench)  
 **领域**: 医学图像  
-**关键词**: heterogeneous treatment effects, survival analysis, right-censored data, causal inference, benchmark, CATE, meta-learners, precision medicine
+**关键词**: heterogeneous treatment effects, survival analysis, right-censored data, causal inference, benchmark, CATE, meta-learners, precision medicine  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/](https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/)  
 
 ## 一句话总结
 

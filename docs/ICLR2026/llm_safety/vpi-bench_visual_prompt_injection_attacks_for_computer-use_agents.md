@@ -13,13 +13,17 @@ tags:
   - "系统级威胁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPI-Bench: Visual Prompt Injection Attacks for Computer-Use Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.02456](https://arxiv.org/abs/2506.02456)  
 **代码**: [https://github.com/cua-framework/agents](https://github.com/cua-framework/agents)  
 **领域**: 安全  
-**关键词**: 视觉注入攻击, Computer-Use Agent, Browser-Use Agent, 安全基准, 系统级威胁
+**关键词**: 视觉注入攻击, Computer-Use Agent, Browser-Use Agent, 安全基准, 系统级威胁  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/](https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/)  
 
 ## 一句话总结
 构建首个完整的视觉prompt注入攻击基准VPI-Bench（306样本），系统评估Computer-Use和Browser-Use Agent在5个平台上的安全性。发现Browser-Use Agent极度脆弱（Amazon/Booking上100% AR），即使Anthropic的CUA也存在严重漏洞（最高59% AR），系统prompt防御无效。

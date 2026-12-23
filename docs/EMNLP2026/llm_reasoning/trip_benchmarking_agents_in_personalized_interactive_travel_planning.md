@@ -13,6 +13,9 @@ tags:
   - "个性化对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trip+: Benchmarking Agents in Personalized Interactive Travel Planning
 
 **会议**: EMNLP 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/junle-chen/trip-plus](https://github.com/junle-chen/trip-plus)  
 **领域**: LLM推理  
 **关键词**: 交互式规划, 具身智能代理, 敏捷重规划, 用户体验仿真, 个性化对齐  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/](https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/)  
 
 ## 一句话总结
 提出首个综合评估大模型代理在个性化与多轮交互演化下旅行规划能力的基准 Trip+，通过包含 40 座城市真实数据的沙盒环境、11 类精细化旅客画像和分层仿真评估，揭示出当前前沿模型普遍倾向于生成“技术可行但体能透支且画像错配”的行程缺陷。

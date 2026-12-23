@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_with_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_with_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedBioRAG: Semantic Search and Retrieval-Augmented Generation with Large Language Models for Medical and Biological QA
 
 **会议**: ACL 2025  
 **arXiv**: [2512.10996](https://arxiv.org/abs/2512.10996)  
 **代码**: 无  
 **领域**: 医学NLP  
-**关键词**: 检索增强生成, 生物医学问答, 语义搜索, GPT-4o微调, RAG
+**关键词**: 检索增强生成, 生物医学问答, 语义搜索, GPT-4o微调, RAG  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_with_large_language/](https://papernotes.org/ACL2025/medical_nlp/medbiorag_semantic_search_and_retrieval-augmented_generation_with_large_language/)  
 
 ## 一句话总结
 

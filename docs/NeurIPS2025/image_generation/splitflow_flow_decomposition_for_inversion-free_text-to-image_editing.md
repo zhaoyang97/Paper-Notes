@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplitFlow: Flow Decomposition for Inversion-Free Text-to-Image Editing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25970](https://arxiv.org/abs/2510.25970)  
 **代码**: [https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow](https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow)  
 **领域**: 图像编辑 / 扩散模型  
-**关键词**: 矫正流, 无反转编辑, 流分解, 梯度冲突, 多任务学习
+**关键词**: 矫正流, 无反转编辑, 流分解, 梯度冲突, 多任务学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/](https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/)  
 
 ## 一句话总结
 

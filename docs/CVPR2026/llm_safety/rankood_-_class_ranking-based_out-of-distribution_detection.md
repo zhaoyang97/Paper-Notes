@@ -13,6 +13,9 @@ tags:
   - "列表式学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RankOOD: Class Ranking-based Out-of-Distribution Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 安全  
 **关键词**: OOD检测、类别排序、Plackett-Luce、ListMLE、列表式学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/](https://papernotes.org/CVPR2026/llm_safety/rankood_-_class_ranking-based_out-of-distribution_detection/)  
 
 ## 一句话总结
 RankOOD 利用"分类器对每个 ID 类会自然诱导出一个类间排序模式、而 OOD 样本难以遵守这个排序"的洞察，先用 ILP 为每类抽出一个**规范排序（canonical rank）**、再用 **Plackett-Luce 的 ListMLE 损失**重训分类器去强化这个排序、最后按测试样本对规范排序的偏离打 OOD 分，在 TinyImageNet near-OOD 上把 FPR95 降了 4.3% 拿到 SOTA。

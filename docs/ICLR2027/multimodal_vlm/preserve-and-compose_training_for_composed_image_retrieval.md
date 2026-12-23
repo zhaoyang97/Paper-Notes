@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve-and-Compose Training for Composed Image Retrieval
 
 **会议**: ICLR 2027  
@@ -20,6 +23,7 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=uAL5VSL9fC](https://openreview.net/forum?id=uAL5VSL9fC)  
 **领域**: 多模态VLM  
 **关键词**: 组合图像检索, 零样本学习, 视觉保留, 对比学习, CLIP  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/](https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/)  
 
 ## 一句话总结
 本文提出 PACT（Preserve-and-Compose Training）框架和免训练的 Chord 评分规则，在无需目标图像监督和图库重编码的前提下，用目标描述监督修改、用源图像监督跨修改共享的视觉证据，在 CIRCO（ViT-L/14 test mAP@5 达 23.59）和 CIRR（R@1 达 31.24）等组合图像检索基准上取得 SOTA 或领先表现。

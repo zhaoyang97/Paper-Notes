@@ -15,6 +15,9 @@ tags:
   - "人在回路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS - A Foundational Map Auto-Regressor
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码/数据**: [MAP-3M 数据集](https://huggingface.co/datasets/bag-lab/MAP-3M) ／ [在线 Demo](https://huggingface.co/spaces/bag-lab/MARS)  
 **领域**: 遥感 / 矢量地图生成  
 **关键词**: 地图生成, 自回归, 矢量化, 道路提取, 建筑提取, 基础模型, 人在回路  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/](https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/)  
 
 ## 一句话总结
 把矢量地图（点 / 折线 / 多边形）当作一种"语言"，用一个统一的视觉编码器 + 自回归解码器端到端生成道路网络与建筑轮廓，无需任何分割后处理，配套发布了迄今最大的多类地图数据集 MAP-3M（约 3M 张图）。

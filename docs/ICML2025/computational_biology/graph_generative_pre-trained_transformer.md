@@ -13,13 +13,17 @@ tags:
   - "预训练微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Generative Pre-trained Transformer (G2PT)
 
 **会议**: ICML2025  
 **arXiv**: [2501.01073](https://arxiv.org/abs/2501.01073)  
 **代码**: [tufts-ml/G2PT](https://github.com/tufts-ml/G2PT)  
 **领域**: 图生成 / 分子设计  
-**关键词**: 图生成, 自回归Transformer, 边序列表示, 分子生成, 预训练微调
+**关键词**: 图生成, 自回归Transformer, 边序列表示, 分子生成, 预训练微调  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/](https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/)  
 
 ## 一句话总结
 

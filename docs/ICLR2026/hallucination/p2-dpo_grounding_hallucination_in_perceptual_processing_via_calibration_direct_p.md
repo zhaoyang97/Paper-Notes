@@ -13,13 +13,17 @@ tags:
   - "视觉鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2-DPO: Grounding Hallucination in Perceptual Processing via Calibration Direct Preference Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ekOwxTn65Y](https://openreview.net/forum?id=ekOwxTn65Y)  
 **代码**: https://github.com/ZrpChuang/P2-DPO  
 **领域**: 多模态VLM / 对齐RLHF  
-**关键词**: 幻觉抑制, DPO, 偏好优化, on-policy, 视觉鲁棒性
+**关键词**: 幻觉抑制, DPO, 偏好优化, on-policy, 视觉鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/](https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/)  
 
 ## 一句话总结
 P2-DPO 让大视觉语言模型（LVLM）针对自己的视觉短板自动生成 on-policy、视觉相关的偏好对（聚焦增强 + 抗噪），再用一个校准 DPO 损失把视觉信号和文本生成的因果关系对齐，在不依赖任何人工标注的前提下，幻觉基准上超过了靠昂贵人类反馈训练的强基线。

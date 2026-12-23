@@ -13,12 +13,16 @@ tags:
   - "风险证书"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC-Bayes Bounds for Cumulative Loss in Continual Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hWw269fPov](https://openreview.net/forum?id=hWw269fPov)  
 **领域**: 学习理论 / 持续学习 / PAC-Bayes  
-**关键词**: 持续学习, PAC-Bayes, 累积损失, 学习可塑性, 风险证书
+**关键词**: 持续学习, PAC-Bayes, 累积损失, 学习可塑性, 风险证书  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/](https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/)  
 
 ## 一句话总结
 这篇论文把现有的在线学习与 time-uniform 离线学习的 PAC-Bayes 上界推广到持续学习场景，给出了**第一个对任意任务分布、任意学习算法都成立的累积损失（学习可塑性）上界**，并在视觉持续学习任务上验证出非空（non-vacuous）的风险证书。

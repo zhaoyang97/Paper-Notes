@@ -13,13 +13,17 @@ tags:
   - "双域融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Demoiréing in RAW and sRGB Domains
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.09063](https://arxiv.org/abs/2312.09063)  
 **代码**: [https://github.com/rebeccaeexu/RRID](https://github.com/rebeccaeexu/RRID)  
 **领域**: 其他  
-**关键词**: 图像去摩尔纹, RAW域处理, ISP学习, 频域滤波, 双域融合
+**关键词**: 图像去摩尔纹, RAW域处理, ISP学习, 频域滤波, 双域融合  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)  
 
 ## 一句话总结
 提出RRID框架联合利用RAW和sRGB双域数据进行图像去摩尔纹，设计了带GFM（门控反馈）和FSM（频域选择）的SCDM去摩尔纹模块，以及RGISP实现设备相关ISP学习辅助颜色恢复，在PSNR上超越SOTA 0.62dB。

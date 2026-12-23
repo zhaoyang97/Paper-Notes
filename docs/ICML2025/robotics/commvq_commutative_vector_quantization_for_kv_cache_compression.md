@@ -13,13 +13,17 @@ tags:
   - "1-bit量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CommVQ: Commutative Vector Quantization for KV Cache Compression
 
 **会议**: ICML 2025  
 **arXiv**: [2506.18879](https://arxiv.org/abs/2506.18879)  
 **代码**: [https://github.com/UMass-Embodied-AGI/CommVQ](https://github.com/UMass-Embodied-AGI/CommVQ)  
 **领域**: 机器人/模型压缩  
-**关键词**: KV缓存压缩, 向量量化, RoPE交换性, 长上下文推理, 1-bit量化
+**关键词**: KV缓存压缩, 向量量化, RoPE交换性, 长上下文推理, 1-bit量化  
+**网页版**: [https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/](https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/)  
 
 ## 一句话总结
 提出 CommVQ——通过可加向量量化压缩 KV cache，创新性地设计与 RoPE 可交换的码本并用 EM 算法训练，在 2-bit 下几乎无损、1-bit 下仍保持可用精度，使 LLaMA-3.1 8B 在单张 RTX 4090 上支持 128K 上下文。

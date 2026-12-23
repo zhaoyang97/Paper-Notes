@@ -13,13 +13,17 @@ tags:
   - "Weight Sharing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVPT: Cross Visual Prompt Tuning
 
 **会议**: ICCV2025  
 **arXiv**: [2408.14961](https://arxiv.org/abs/2408.14961)  
 **代码**: [https://github.com/Lingyun0419/CVPT](https://github.com/Lingyun0419/CVPT)  
 **领域**: 多模态VLM / 参数高效微调  
-**关键词**: Visual Prompt Tuning, Cross-Attention, PEFT, parameter-efficient fine-tuning, Weight Sharing
+**关键词**: Visual Prompt Tuning, Cross-Attention, PEFT, parameter-efficient fine-tuning, Weight Sharing  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/](https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/)  
 
 ## 一句话总结
 针对 Visual Prompt Tuning (VPT) 中 prompt token 参与 self-attention 导致的计算冗余和注意力破坏问题，提出 CVPT，通过 cross-attention 解耦 prompt 与 image token 的交互，并利用权重共享机制初始化 cross-attention，在 25 个数据集上显著超越 VPT，性能媲美主流 adapter 方法。

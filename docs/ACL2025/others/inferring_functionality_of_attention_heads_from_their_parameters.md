@@ -12,6 +12,9 @@ tags:
   - "词汇空间投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring Functionality of Attention Heads from their Parameters
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/amitelhelo/MAPS](https://github.com/amitelhelo/MAPS)  
 **领域**: 其他  
 **关键词**: 注意力头, 可解释性, 参数分析, LLM内部机制, 词汇空间投影  
+**网页版**: [https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/](https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/)  
 
 ## 一句话总结
 

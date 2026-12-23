@@ -13,6 +13,9 @@ tags:
   - "负载均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaT-GS: Efficient 3DGS Rendering for Large-Scale Scenes with Inter-frame Caching and Tile Scheduling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（论文未给出仓库链接，UAV 数据集承诺后续开源）  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 实时渲染, 帧间缓存, 推测式预处理, 负载均衡  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/](https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/)  
 
 ## 一句话总结
 CaT-GS 把 3DGS 的渲染流水线从「逐帧从头算」改成「按帧组复用」：用推测式多帧预处理 + 帧间缓存把连续帧里重复的视锥剔除/排序/瓦片求交全部省掉，再用一个负载感知的 CUDA 核拆分重瓦片来均衡 GPU 占用，在大规模场景上相对原版 3DGS 提速最高 10×、相对此前 SOTA 最高再快 70%。

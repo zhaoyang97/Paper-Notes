@@ -13,13 +13,17 @@ tags:
   - "分层策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Representation Alignment for Offline Goal-Conditioned Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25740](https://arxiv.org/abs/2605.25740)  
 **代码**: https://github.com/oh-lab/LAVL.git (有)  
 **领域**: 强化学习 / 离线目标条件 RL / 表示学习  
-**关键词**: 离线 GCRL, 价值函数架构, 潜表示对齐, 准度量, 分层策略
+**关键词**: 离线 GCRL, 价值函数架构, 潜表示对齐, 准度量, 分层策略  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/](https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/)  
 
 ## 一句话总结
 通过把 goal-conditioned 价值函数显式参数化为 **非对称潜空间中的负欧氏距离** $V(s,g)=-\|\varphi_S(s)-\varphi_G(g)\|_2$ 并配合连续性正则与 HIQL 分层结构，LAVL 在 OGBench 22 个数据集里拿下 20 个 SOTA，把 giant 迷宫和 stitch 数据集这类长程任务的成功率从基线的几乎为零拉到 80%+。

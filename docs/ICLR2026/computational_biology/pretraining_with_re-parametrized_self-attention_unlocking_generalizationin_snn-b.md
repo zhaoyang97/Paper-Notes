@@ -13,13 +13,17 @@ tags:
   - "低功耗解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining with Re-parametrized Self-Attention: Unlocking Generalization in SNN-Based Neural Decoding Across Time, Brains, and Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZsvGCzpaVD](https://openreview.net/forum?id=ZsvGCzpaVD)  
 **代码**: https://github.com (论文称 "RAT SNN GitHub"，具体地址待确认 ⚠️ 以原文为准)  
 **领域**: 计算神经科学 / 脉冲神经网络 / 脑机接口神经解码  
-**关键词**: 脉冲神经网络, 重参数化自注意力, 脑机接口, 跨条件预训练, 低功耗解码
+**关键词**: 脉冲神经网络, 重参数化自注意力, 脑机接口, 跨条件预训练, 低功耗解码  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/](https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/)  
 
 ## 一句话总结
 本文提出 RAT SNN——一个把"重参数化脉冲自注意力 + 多时间尺度脉冲神经元 + 分阶段跨条件预训练"捏在一起的轻量脉冲神经网络，用来从皮层脉冲序列解码运动意图，在仅 60 万参数、推理只用加法（AC）操作的前提下，做到媲美主流 ANN 解码器的精度，并能跨时间、跨被试、跨任务快速泛化，瞄准全植入式脑机接口（fully iBMI）的严苛功耗约束。

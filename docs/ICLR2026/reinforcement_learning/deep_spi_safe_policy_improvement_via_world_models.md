@@ -13,12 +13,16 @@ tags:
   - "importance ratio"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep SPI: Safe Policy Improvement via World Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.12312](https://arxiv.org/abs/2510.12312)  
 **领域**: 强化学习 / 安全策略改进 / 世界模型  
-**关键词**: safe policy improvement, world model, representation learning, PPO, importance ratio
+**关键词**: safe policy improvement, world model, representation learning, PPO, importance ratio  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/](https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 通过边缘一致流实现不规则时间序列的可靠概率预测
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awWi4hJI7O](https://openreview.net/forum?id=awWi4hJI7O)  
 **代码**: https://github.com/yalavarthivk/separable_flows  
 **领域**: 概率时间序列预测 / 不规则时间序列 / 归一化流  
-**关键词**: 边缘一致性, 不规则时间序列, 归一化流, 高斯过程, 混合模型
+**关键词**: 边缘一致性, 不规则时间序列, 归一化流, 高斯过程, 混合模型  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/](https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/)  
 
 ## 一句话总结
 本文提出 MOSES（Mixtures of Separable Flows），用「多元高斯源分布 + 逐变量可分离样条变换」的混合归一化流来对不规则时间序列做概率预测，让模型天然满足"边缘一致性"——子集查询的预测和从联合分布积分出来的边缘完全自洽，从而在边缘预测上大幅超过此前最强的 ProFITi，同时联合预测仍保持接近 SOTA。

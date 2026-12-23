@@ -13,6 +13,9 @@ tags:
   - "顺序平滑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gap-K%: Measuring Top-1 Prediction Gap for Detecting Pretraining Data
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/meaoww/gap-k  
 **领域**: LLM安全 / 预训练数据检测 / 成员推断  
 **关键词**: 预训练数据检测, 成员推断, Top-1 gap, Min-K%, 顺序平滑  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/](https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/)  
 
 ## 一句话总结
 这篇论文提出 Gap-K%，用目标 token 与模型 top-1 预测之间的归一化 log probability gap 加上顺序滑窗平滑来检测文本是否出现在 LLM 预训练数据中，在 WikiMIA、MIMIR、近期模型和强 paraphrase 攻击下都超过 Min-K%++ 等基线。

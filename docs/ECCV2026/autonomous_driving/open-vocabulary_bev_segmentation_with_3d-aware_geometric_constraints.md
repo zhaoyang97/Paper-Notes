@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24353](https://arxiv.org/abs/2606.24353)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: 鸟瞰图分割、开放词汇、3D高斯泼溅、几何一致、知识蒸馏
+**关键词**: 鸟瞰图分割、开放词汇、3D高斯泼溅、几何一致、知识蒸馏  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/](https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/)  
 
 ## 一句话总结
 

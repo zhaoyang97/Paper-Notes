@@ -14,6 +14,9 @@ tags:
   - "策略博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARSHAL: Incentivizing Multi-Agent Reasoning via Self-Play with Strategic LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（Project Page + Code，见 OpenReview）  
 **领域**: LLM Agent  
 **关键词**: 多智能体推理, 自博弈, GRPO, 信用分配, 优势估计, 策略博弈  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/](https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/)  
 
 ## 一句话总结
 MARSHAL 用一套针对「多轮 + 多智能体」改造的 GRPO（**先求回报再归一化**的 turn-level 优势估计 + **按角色分组**的优势归一化），让 Qwen3-4B 在合作与竞争的策略博弈里自博弈训练，习得的策略能力能零样本迁移到 MAD/AutoGen 等多智能体系统并在数学/QA 推理基准上稳定涨点。

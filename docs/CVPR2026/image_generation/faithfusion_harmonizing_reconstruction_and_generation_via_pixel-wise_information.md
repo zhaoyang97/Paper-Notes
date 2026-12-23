@@ -13,6 +13,9 @@ tags:
   - "像素级编辑策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaithFusion: Harmonizing Reconstruction and Generation via Pixel-wise Information Gain
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布（原文称 "code will be released soon"）  
 **领域**: 图像生成 / 扩散模型 / 3D视觉 / 自动驾驶  
 **关键词**: 3DGS-扩散融合, 期望信息增益(EIG), 驾驶场景重建, 大视角变换, 像素级编辑策略  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/](https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/)  
 
 ## 一句话总结
 FaithFusion 把"该不该改、改多少"这个像素编辑决策重新表述成像素级**期望信息增益（EIG）**，用同一个 EIG 信号既引导扩散只在高不确定区域生成、又作为像素级 loss 权重把生成内容回灌进 3DGS，从而在变道等大视角偏移下同时拿到几何保真和外观可控，在 Waymo 上 NTA-IoU / NTL-IoU / FID 三项 SOTA（6 米变道仍保持 FID 107.47）。

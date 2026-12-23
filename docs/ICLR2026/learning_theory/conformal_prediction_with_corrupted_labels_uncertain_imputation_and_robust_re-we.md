@@ -14,13 +14,17 @@ tags:
   - "不确定填补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction with Corrupted Labels: Uncertain Imputation and Robust Re-weighting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ztEKLEUNKS](https://openreview.net/forum?id=ztEKLEUNKS)  
 **代码**: https://github.com/Shai128/ui  
 **领域**: 学习理论 / 保形预测 / 不确定性量化  
-**关键词**: 保形预测、损坏标签、特权信息、加权保形、不确定填补
+**关键词**: 保形预测、损坏标签、特权信息、加权保形、不确定填补  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/)  
 
 ## 一句话总结
 针对训练标签被噪声/缺失损坏、且关键特征在测试时不可得（特权信息）的场景，本文先证明了已有的特权保形预测（PCP）在权重估计不准时仍可能有效的精确条件，再提出一种不依赖权重、改靠"带不确定性地回填标签"的新方法 UI，最后把 Naive CP / PCP / UI 三者取并集得到只要有一个假设成立就有效的三重稳健（TriplyRobust）校准方案。

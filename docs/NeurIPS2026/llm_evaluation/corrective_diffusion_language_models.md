@@ -13,13 +13,17 @@ tags:
   - "混合掩码训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Corrective Diffusion Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.15596](https://arxiv.org/abs/2512.15596)  
 **代码**: [https://github.com/zhangshuibai/CDLM](https://github.com/zhangshuibai/CDLM)  
 **领域**: LLM 评测与基准  
-**关键词**: 扩散语言模型, 错误定位, 原地自修正, 代码修正基准, 混合掩码训练
+**关键词**: 扩散语言模型, 错误定位, 原地自修正, 代码修正基准, 混合掩码训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_evaluation/corrective_diffusion_language_models/)  
 
 ## 一句话总结
 针对掩码扩散语言模型（MDLM）在未掩码可见位置缺乏监督导致无法辨别错误 token 的缺陷，本文提出校正导向的混合掩码后训练准则（CDLM），结合吸收掩码与均匀替换噪声赋予模型误差感知置信度，并构建可执行的代码修正基准（CRB），实现了精准的局部重掩码原地迭代修正与更优的高不确定性并行解码。

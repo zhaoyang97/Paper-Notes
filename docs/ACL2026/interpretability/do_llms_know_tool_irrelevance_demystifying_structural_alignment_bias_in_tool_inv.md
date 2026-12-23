@@ -12,13 +12,17 @@ tags:
   - "注意力归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Know Tool Irrelevance? Demystifying Structural Alignment Bias in Tool Invocations
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11322](https://arxiv.org/abs/2604.11322)  
 **代码**: [GitHub](https://github.com/along-l/irrelevant-tool)  
 **领域**: 可解释性  
-**关键词**: 工具调用, 结构对齐偏差, 不相关工具拒绝, 可解释性, 注意力归因
+**关键词**: 工具调用, 结构对齐偏差, 不相关工具拒绝, 可解释性, 注意力归因  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/](https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/)  
 
 ## 一句话总结
 发现并形式化了 LLM 工具调用中的"结构对齐偏差"——当查询属性可以有效映射到工具参数时（即使工具功能与用户目标无关），LLM 仍倾向调用该工具。构建 SABEval 数据集解耦结构对齐和语义相关性，用对比注意力归因揭示内部存在语义检查和结构匹配两条竞争路径，提出再平衡策略实现 80% 的相对错误减少。

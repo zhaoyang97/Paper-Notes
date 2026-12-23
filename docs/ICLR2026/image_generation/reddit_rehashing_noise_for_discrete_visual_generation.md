@@ -13,13 +13,17 @@ tags:
   - "ImageNet 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReDDiT: Rehashing Noise for Discrete Visual Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7R8ohzWB4i](https://openreview.net/forum?id=7R8ohzWB4i)  
 **代码**: https://github.com/martian422/ReDDiT  
 **领域**: 扩散模型 / 图像生成 / 离散扩散  
-**关键词**: 离散扩散, 吸收态噪声, rehash 采样, 多索引腐蚀, ImageNet 生成
+**关键词**: 离散扩散, 吸收态噪声, rehash 采样, 多索引腐蚀, ImageNet 生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/](https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/)  
 
 ## 一句话总结
 ReDDiT 把离散扩散里单一的 `[mask]` 吸收态扩展成一组随机的多索引吸收态（rehashing noise），并配套一个用 `torch.multinomial` 做低差异采样的 rehash 采样器，取代 MVTM 那套靠 Gumbel-max 调出来的 remask 启发式，把 ImageNet-256 上的 gFID 从基线 6.18 压到 1.61，第一次让离散扩散在生成质量上追平连续扩散。

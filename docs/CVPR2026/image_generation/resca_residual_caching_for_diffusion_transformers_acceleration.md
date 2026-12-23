@@ -13,13 +13,17 @@ tags:
   - "训练免微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResCa: Residual Caching for Diffusion Transformers Acceleration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_ResCa_Residual_Caching_for_Diffusion_Transformers_Acceleration_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://fanghaipeng.github.io/ResCa）  
 **领域**: 扩散模型 / 推理加速  
-**关键词**: Diffusion Transformer, 特征缓存, Token 复用, 多阶残差, 训练免微调
+**关键词**: Diffusion Transformer, 特征缓存, Token 复用, 多阶残差, 训练免微调  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/](https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/)  
 
 ## 一句话总结
 ResCa 是一个免训练的扩散 Transformer 加速框架，把每个轨迹簇里只对一个"代理 token"做真去噪、再用它的多阶残差去"模拟"同簇其它 token 的去噪方向，从而在 FLUX 上做到 5.5× GFLOPs 加速且画质几乎无损。

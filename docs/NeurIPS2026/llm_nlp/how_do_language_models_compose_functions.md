@@ -13,13 +13,17 @@ tags:
   - "嵌入空间几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Language Models Compose Functions?
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.01685](https://arxiv.org/abs/2510.01685)  
 **代码**: [https://github.com/apoorvkh/composing-functions](https://github.com/apoorvkh/composing-functions)  
 **领域**: LLM 与 NLP  
-**关键词**: 复合推理, 组合性缺口, 机械可解释性, 词元透镜, 嵌入空间几何
+**关键词**: 复合推理, 组合性缺口, 机械可解释性, 词元透镜, 嵌入空间几何  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/](https://papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/)  
 
 ## 一句话总结
 本文探究了前馈大语言模型执行两跳事实与函数复合 $g(f(x))$ 的内在机制，发现模型在正确求解时并存“组合式逐步计算”与“惯用式直接映射”两种截然不同的表征机制，且任务在词嵌入与解嵌入空间之间是否构成线性平移直接决定了机制的选择。

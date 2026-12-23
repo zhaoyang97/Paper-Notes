@@ -13,13 +13,17 @@ tags:
   - "人工标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRECISE: Reducing the Bias of LLM Evaluations Using Prediction-Powered Ranking Estimation
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.18777](https://arxiv.org/abs/2601.18777)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: LLM评估, Prediction-Powered Inference, 排序指标, 偏差校正, 人工标注
+**关键词**: LLM评估, Prediction-Powered Inference, 排序指标, 偏差校正, 人工标注  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/](https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/)  
 
 ## 一句话总结
 将Prediction-Powered Inference（PPI）框架扩展到子实例级别的排序指标（如Precision@K），通过仅30-100条人工标注+大量LLM评判结果获得无偏的排序指标估计，计算复杂度从 $O(2^{|C|})$ 降至 $O(2^K)$，在印度电商搜索场景中成功指导LLM查询改写系统上线。

@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # π-Flow: Policy-Based Few-Step Generation via Imitation Distillation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.14974](https://arxiv.org/abs/2510.14974)  
 **代码**: 有（见论文 Comments）  
 **领域**: 图像生成 / 扩散模型蒸馏  
-**关键词**: 流匹配模型蒸馏, 少步生成, 策略学习, 模仿蒸馏, DiT
+**关键词**: 流匹配模型蒸馏, 少步生成, 策略学习, 模仿蒸馏, DiT  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/](https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "发明同质化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Combinatorial Creativity in LLMs
 
 **会议**: ICLR 2027  
 **arXiv**: [2509.21043](https://arxiv.org/abs/2509.21043)  
 **OpenReview**: [https://openreview.net/forum?id=pO7UlTVbOI](https://openreview.net/forum?id=pO7UlTVbOI)  
 **领域**: LLM 评测  
-**关键词**: 组合创造力, 基准评测, 概念融合, 类比推理, 发明同质化
+**关键词**: 组合创造力, 基准评测, 概念融合, 类比推理, 发明同质化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/](https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/)  
 
 ## 一句话总结
 本文提出面向大语言模型与人类的开放式组合创造力评测基准 **Kombine**，涵盖远距联想、结构类比与概念融合三项任务及基于结构映射的新概念发明，在 35 个 LLM 与 75 名人类受试者上揭示了模型的抽象瓶颈、发明同质化现象以及人机语义空间的显著互补性。

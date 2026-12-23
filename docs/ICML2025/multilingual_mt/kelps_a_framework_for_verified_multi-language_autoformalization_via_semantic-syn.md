@@ -16,13 +16,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KELPS: A Framework for Verified Multi-Language Autoformalization via Semantic-Syntactic Alignment
 
 **会议**: ICML2025  
 **arXiv**: [2507.08665](https://arxiv.org/abs/2507.08665)  
 **代码**: 补充材料中提供  
 **领域**: 自动形式化 (Autoformalization)  
-**关键词**: 自动形式化, 知识方程, 断言逻辑, Lean4, Coq, Isabelle, 多语言翻译, 数据合成
+**关键词**: 自动形式化, 知识方程, 断言逻辑, Lean4, Coq, Isabelle, 多语言翻译, 数据合成  
+**网页版**: [https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/](https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/)  
 
 ## 一句话总结
 

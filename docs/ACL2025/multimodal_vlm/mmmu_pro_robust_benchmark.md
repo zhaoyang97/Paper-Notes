@@ -13,13 +13,17 @@ tags:
   - "robust evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark
 
 **会议**: ACL 2025  
 **arXiv**: [2409.02813](https://arxiv.org/abs/2409.02813)  
 **代码**: [https://mmmu-benchmark.github.io/#leaderboard](https://mmmu-benchmark.github.io/#leaderboard)  
 **领域**: 多模态VLM / Benchmark  
-**关键词**: multimodal benchmark, MMMU, vision-only evaluation, shortcut exploitation, robust evaluation
+**关键词**: multimodal benchmark, MMMU, vision-only evaluation, shortcut exploitation, robust evaluation  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/](https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/)  
 
 ## 一句话总结
 在 MMMU 基础上通过三步加固（过滤纯文本可解题目、扩展选项至 10 个、引入 Vision-only 输入）构建更鲁棒的 MMMU-Pro 基准，所有模型性能下降 16.8%~26.9%，揭示当前多模态模型远未实现真正的跨模态理解。

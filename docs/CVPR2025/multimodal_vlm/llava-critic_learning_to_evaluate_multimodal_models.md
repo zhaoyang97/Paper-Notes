@@ -13,13 +13,17 @@ tags:
   - "奖励信号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-Critic: Learning to Evaluate Multimodal Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.02712](https://arxiv.org/abs/2410.02712)  
 **代码**: [https://github.com/LLaVA-VL/LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)  
 **领域**: 多模态VLM  
-**关键词**: 多模态评估器, LMM-as-a-Judge, 偏好学习, 评估指令数据, 奖励信号
+**关键词**: 多模态评估器, LMM-as-a-Judge, 偏好学习, 评估指令数据, 奖励信号  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/](https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Florence-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vlm4rsdet_collaborative_optimization_with_vision-language_model_for_enhancing_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm4rsdet_collaborative_optimization_with_vision-language_model_for_enhancing_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM4RSDet: Collaborative Optimization with Vision-Language Model for Enhancing Remote Sensing Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_VLM4RSDet_Collaborative_Optimization_with_Vision-Language_Model_for_Enhancing_Remote_Sensing_CVPR_2026_paper.html)  
 **代码**: https://github.com/cszzshi/VLM4RSDet （有）  
 **领域**: 遥感目标检测 / 多模态VLM  
-**关键词**: 遥感目标检测, 视觉语言模型, 协同训练, 密集小目标, Florence-2
+**关键词**: 遥感目标检测, 视觉语言模型, 协同训练, 密集小目标, Florence-2  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm4rsdet_collaborative_optimization_with_vision-language_model_for_enhancing_re/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm4rsdet_collaborative_optimization_with_vision-language_model_for_enhancing_re/)  
 
 ## 一句话总结
 VLM4RSDet 让一个常规闭集检测器和一个视觉语言模型（Florence-2）在训练阶段共享视觉骨干、联合反传，把 VLM 的先验知识"灌"进检测器的特征里；推理时直接扔掉 VLM、只留标准检测分支，因此**零额外开销**地把检测精度推到 SOTA（VisDrone2019 上 mAP$_{0.5:0.95}$ 比之前最好方法高 7.5%）。

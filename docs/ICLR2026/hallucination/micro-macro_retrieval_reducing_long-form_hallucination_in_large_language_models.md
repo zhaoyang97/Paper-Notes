@@ -14,6 +14,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/WoodScene/M2R](https://github.com/WoodScene/M2R)  
 **领域**: 幻觉缓解 / 检索增强生成  
 **关键词**: 长文本幻觉, 检索增强, retrieve-while-generate, 关键信息库, GRPO, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/](https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/)  
 
 ## 一句话总结
 M2R 提出"宏观检索 + 微观检索"双层框架：推理阶段从外部检索粗粒度证据并把答案对齐的关键信息存入键值库，回答阶段再用微观检索把这些关键信息**取出来贴到答案 token 旁边**，通过 GRPO + 课程学习训练，从根本上缓解长文本生成中的幻觉。

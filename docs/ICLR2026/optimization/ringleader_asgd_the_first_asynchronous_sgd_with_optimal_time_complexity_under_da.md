@@ -13,6 +13,9 @@ tags:
   - "延迟控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 异步 SGD 优化理论 / 数据异质联邦优化  
 **关键词**: 异步优化、随机梯度下降、数据异质性、时间复杂度、延迟控制  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/](https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/)  
 
 ## 一句话总结
 Ringleader ASGD 用“梯度表 + 分轮缓冲 + 每轮每个 worker 恰好更新一次”的异步机制，在非凸随机优化和任意数据异质场景下避免快设备主导训练，并在固定计算时间模型中达到并行一阶随机方法的最优时间复杂度。

@@ -13,6 +13,9 @@ tags:
   - "推理优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaGen: Learning Adaptive Policy for Image Synthesis
 
 **会议**: ECCV 2024 (AdaNAT的扩展版本)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LeapLabTHU/AdaGen](https://github.com/LeapLabTHU/AdaGen)  
 **领域**: 图像生成 / 生成模型优化  
 **关键词**: 强化学习, 自适应调度策略, 对抗奖励, 多范式生成模型, 推理优化  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/](https://papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)  
 
 ## 一句话总结
 

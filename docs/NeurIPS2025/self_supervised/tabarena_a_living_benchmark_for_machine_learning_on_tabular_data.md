@@ -13,13 +13,17 @@ tags:
   - "表格基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabArena: A Living Benchmark for Machine Learning on Tabular Data
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.16791](https://arxiv.org/abs/2506.16791)  
 **代码**: [有 (tabarena.ai)](https://tabarena.ai)  
 **领域**: 表格数据 / 基准测试 / AutoML  
-**关键词**: 表格数据基准, 活跃基准, 梯度提升树, 深度学习, 表格基础模型
+**关键词**: 表格数据基准, 活跃基准, 梯度提升树, 深度学习, 表格基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/](https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/)  
 
 ## 一句话总结
 提出 TabArena，首个持续维护的"活跃"表格数据基准系统，从 1053 个数据集中精选 51 个、纳入 16 个模型，通过大规模实验（约 2500 万次模型训练）发现：后验集成下深度学习模型已追平甚至超越 GBDT，表格基础模型在小数据上表现突出，跨模型集成可进一步推进 SOTA。

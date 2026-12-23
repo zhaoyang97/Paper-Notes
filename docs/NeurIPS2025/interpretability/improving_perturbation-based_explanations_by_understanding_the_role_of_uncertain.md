@@ -14,13 +14,17 @@ tags:
   - "温度缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Perturbation-based Explanations by Understanding the Role of Uncertainty Calibration
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10439](https://arxiv.org/abs/2511.10439)  
 **代码**: [GitHub](https://github.com/thomdeck/recalx)  
 **领域**: 可解释性  
-**关键词**: 可解释性, 扰动解释方法, 不确定性校准, ReCalX, Shapley值, LIME, 温度缩放
+**关键词**: 可解释性, 扰动解释方法, 不确定性校准, ReCalX, Shapley值, LIME, 温度缩放  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/](https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/)  
 
 ## 一句话总结
 

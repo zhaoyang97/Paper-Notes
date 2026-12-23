@@ -13,13 +13,17 @@ tags:
   - "无限宽极限"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantitative Convergence of Trained Single Layer Neural Networks to Gaussian Processes
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24544](https://arxiv.org/abs/2509.24544)  
 **代码**: 无  
 **领域**: 优化理论 / 神经网络理论  
-**关键词**: 神经正切核, 高斯过程, Wasserstein距离, 有限宽度, 无限宽极限
+**关键词**: 神经正切核, 高斯过程, Wasserstein距离, 有限宽度, 无限宽极限  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/](https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/)  
 
 ## 一句话总结
 

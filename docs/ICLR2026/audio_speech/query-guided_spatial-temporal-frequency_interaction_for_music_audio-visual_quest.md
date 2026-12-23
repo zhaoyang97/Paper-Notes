@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-Guided Spatial-Temporal-Frequency Interaction for Music Audio-Visual Question Answering
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19821](https://arxiv.org/abs/2601.19821)  
 **代码**: 发表后公开  
 **领域**: 音频语音  
-**关键词**: Audio-Visual QA, 频域交互, Query引导, 空间-时序感知, 多模态推理
+**关键词**: Audio-Visual QA, 频域交互, Query引导, 空间-时序感知, 多模态推理  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/](https://papernotes.org/ICLR2026/audio_speech/query-guided_spatial-temporal-frequency_interaction_for_music_audio-visual_quest/)  
 
 ## 一句话总结
 

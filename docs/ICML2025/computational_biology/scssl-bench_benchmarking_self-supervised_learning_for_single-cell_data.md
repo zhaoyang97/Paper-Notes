@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scSSL-Bench: Benchmarking Self-Supervised Learning for Single-Cell Data
 
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.10031](https://arxiv.org/abs/2506.10031)  
 **代码**: [BoevaLab/scSSL-Bench](https://github.com/BoevaLab/scSSL-Bench)  
 **领域**: 计算生物  
-**关键词**: self-supervised learning, single-cell genomics, benchmark, batch correction, contrastive learning
+**关键词**: self-supervised learning, single-cell genomics, benchmark, batch correction, contrastive learning  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/](https://papernotes.org/ICML2025/computational_biology/scssl-bench_benchmarking_self-supervised_learning_for_single-cell_data/)  
 
 ## 一句话总结
 

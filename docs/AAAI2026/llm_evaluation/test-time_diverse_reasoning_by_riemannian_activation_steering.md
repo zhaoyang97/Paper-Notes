@@ -15,6 +15,9 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-time Diverse Reasoning by Riemannian Activation Steering
 
 **会议**: AAAI 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/lythk88/SPREAD](https://github.com/lythk88/SPREAD)  
 **领域**: LLM评测  
 **关键词**: 激活引导, 推理多样性, 黎曼优化, Best-of-N 采样, 语言模型推理, 流形优化, 数学推理  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/](https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/)  
 
 ## 一句话总结
 

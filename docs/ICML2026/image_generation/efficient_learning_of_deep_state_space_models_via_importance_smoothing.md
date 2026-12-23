@@ -13,13 +13,17 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learning of Deep State Space Models via Importance Smoothing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21108](https://arxiv.org/abs/2605.21108)  
 **代码**: https://github.com/John-JoB/parallel-variational-sequential-monte-carlo (有)  
 **领域**: 时间序列 / 概率深度学习 / 状态空间模型  
-**关键词**: 深度状态空间模型, 序贯蒙特卡洛, 重要性平滑, 并行 prefix scan, 变分推断
+**关键词**: 深度状态空间模型, 序贯蒙特卡洛, 重要性平滑, 并行 prefix scan, 变分推断  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/](https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/)  
 
 ## 一句话总结
 本文提出 Parallel Variational Monte Carlo (PVMC)，用 prefix/suffix associative scan 把深度状态空间模型的重要性加权边际平滑分布在 $\mathcal{O}(\log N \times \log T)$ span 内并行算出来，同时支持监督式状态估计和生成式建模，比最快的可微 SMC 基线快约 10×，精度还更高。

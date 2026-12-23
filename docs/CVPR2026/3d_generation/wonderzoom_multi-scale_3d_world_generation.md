@@ -13,6 +13,9 @@ tags:
   - "实时渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WonderZoom: Multi-Scale 3D World Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [wonderzoom.github.io](https://wonderzoom.github.io/)（项目主页，承诺开源）  
 **领域**: 3D生成与编辑  
 **关键词**: 多尺度3D生成, 高斯面元, 世界生成, 渐进式合成, 实时渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/](https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/)  
 
 ## 一句话总结
 WonderZoom 从单张图像出发，让用户可以交互式地"放大"3D 场景的任意区域，自回归地合成原本不存在的更精细尺度内容（从大地景观一路到瓢虫趴在花瓣上的微观细节），靠一种可增量更新的尺度自适应高斯面元表示 + 一个渐进式细节合成器，在质量和文本对齐上大幅超过现有视频和 3D 世界生成模型。

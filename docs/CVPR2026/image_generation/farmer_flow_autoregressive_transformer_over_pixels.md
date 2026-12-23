@@ -13,13 +13,17 @@ tags:
   - "维度约简"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FARMER: Flow AutoRegressive Transformer over Pixels
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_FARMER_Flow_AutoRegressive_Transformer_over_Pixels_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / 自回归生成  
-**关键词**: 归一化流, 自回归生成, 像素级建模, 精确似然, 维度约简
+**关键词**: 归一化流, 自回归生成, 像素级建模, 精确似然, 维度约简  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/](https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/)  
 
 ## 一句话总结
 FARMER 把可逆的自回归流（AF）和自回归 Transformer（AR）端到端拼成一个框架，直接在原始像素上做生成与精确似然估计——用 AF 把图像变成隐序列、再让 AR 隐式建模这个序列的分布，并辅以自监督维度约简、一步蒸馏和重采样式 CFG，在 ImageNet 256×256 上把最可比的 JetFormer 的 FID 从 6.64 降到 3.60。

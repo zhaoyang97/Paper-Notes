@@ -15,13 +15,17 @@ tags:
   - "狭窄检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vascular Anatomy-aware Self-supervised Pre-training for X-ray Angiogram Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.11536](https://arxiv.org/abs/2602.11536)  
 **代码**: [GitHub](https://github.com/Dxhuang-CASIA/XA-SSL)  
 **领域**: 医学图像 / 自监督预训练  
-**关键词**: X射线血管造影, 自监督学习, 掩码图像建模, 血管解剖感知, 基础模型, 血管分割, 狭窄检测
+**关键词**: X射线血管造影, 自监督学习, 掩码图像建模, 血管解剖感知, 基础模型, 血管分割, 狭窄检测  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/](https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/)  
 
 ## 一句话总结
 提出 VasoMIM，一个针对X射线血管造影的领域特定自监督预训练框架：通过解剖引导的掩码策略优先遮挡血管区域 + 解剖一致性损失保持重建图像的血管拓扑结构，结合构建的最大规模XA-170K预训练数据集，在4个下游任务6个数据集上全面超越通用SSL方法和医学SSL方法（包括在16.9亿图像上预训练的DINOv3）。

@@ -13,13 +13,17 @@ tags:
   - "标注技巧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Logical Expressiveness in GNNs via Path-Neighbor Aggregation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07994](https://arxiv.org/abs/2511.07994)  
 **代码**: 无  
 **领域**: 图学习 / 知识图谱推理  
-**关键词**: 逻辑表达力, 知识图谱推理, 路径邻居聚合, 条件GNN, 标注技巧
+**关键词**: 逻辑表达力, 知识图谱推理, 路径邻居聚合, 条件GNN, 标注技巧  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/](https://papernotes.org/AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr/)  
 
 ## 一句话总结
 

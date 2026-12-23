@@ -13,6 +13,9 @@ tags:
   - "集成过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GneissWeb: Preparing High Quality Data for LLMs at Scale
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [IBM/data-prep-kit](https://github.com/IBM/data-prep-kit) · [数据集 ibm-granite/GneissWeb](https://huggingface.co/datasets/ibm-granite/GneissWeb)  
 **领域**: LLM 预训练 / 数据集构建  
 **关键词**: 预训练数据集, 数据质量过滤, 去重, 可读性评分, 集成过滤  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/](https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/)  
 
 ## 一句话总结
 GneissWeb 用「分片精确子串去重 + 一组互补的新颖质量过滤器集成」从 15T 的 FineWeb 蒸馏出约 10T 高质量 token，让 7B 模型在 11 个基准上平均超过 FineWeb 训练版 2.73 个百分点，填补了「<5T 小而精」和「>15T 大而糙」之间的空白。

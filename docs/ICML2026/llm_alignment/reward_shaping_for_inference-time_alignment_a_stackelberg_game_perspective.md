@@ -13,13 +13,17 @@ tags:
   - "KL 正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Shaping for (Inference-Time) Alignment: A Stackelberg Game Perspective
 
 **会议**: ICML2026  
 **arXiv**: [2602.02572](https://arxiv.org/abs/2602.02572)  
 **代码**: https://github.com/Haichuan23/Stackelberg-Reward-Shaping  
 **领域**: 对齐RLHF / 推理时对齐  
-**关键词**: 推理时对齐, 奖励塑形, Stackelberg 博弈, 阈值奖励, KL 正则
+**关键词**: 推理时对齐, 奖励塑形, Stackelberg 博弈, 阈值奖励, KL 正则  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/](https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/)  
 
 ## 一句话总结
 把"该用什么奖励模型来对齐 LLM"建模成一个 Stackelberg 博弈，证明最优奖励是一个**逐 prompt 的阈值奖励**（高于阈值给满分 $B$、低于给 0），并用从基座模型采样的蒙特卡洛估计高效求出阈值，最后用 sigmoid 软化后无缝插进 CD/ARGS 等推理时对齐方法，在几乎零额外开销下把平均奖励和对 baseline 的 Win-Tie 率提到 66% 以上。

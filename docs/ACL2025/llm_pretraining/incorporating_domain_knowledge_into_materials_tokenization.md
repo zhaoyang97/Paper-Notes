@@ -14,6 +14,9 @@ tags:
   - "MatDetector"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incorporating Domain Knowledge into Materials Tokenization
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Yerim Oh, Jun-Hyung Park, Junho Kim, SungHo Kim, SangKeun Lee  
 **机构**: Korea University, Hankuk University of Foreign Studies  
 **领域**: LLM预训练  
-**关键词**: 材料科学, 分词, 领域知识, BPE/WordPiece, 概念检测, MatDetector
+**关键词**: 材料科学, 分词, 领域知识, BPE/WordPiece, 概念检测, MatDetector  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/](https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "一致性投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Mixture-of-Experts for Continual Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Spectral_Mixture-of-Experts_for_Continual_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/ouycc/Spectral_MoE  
 **领域**: 持续学习 / Mixture-of-Experts / 参数高效微调  
-**关键词**: 持续学习, 谱域专家, 频域正交, 路由漂移, 一致性投影
+**关键词**: 持续学习, 谱域专家, 频域正交, 路由漂移, 一致性投影  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/](https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/)  
 
 ## 一句话总结
 针对 LoRA-MoE 做持续学习时的"结构性干扰"和"组合式遗忘"两大失效，本文提出 Spectral MoE：用互不重叠的频域掩码把每个专家约束到独立频率子空间从而天然正交，再配一套在线/离线双路由 + 动态一致性投影来锁住路由策略，在跨域任务无关增量学习上同时拿到更高的保留率和可塑性。

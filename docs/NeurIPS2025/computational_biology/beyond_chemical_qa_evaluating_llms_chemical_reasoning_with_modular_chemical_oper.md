@@ -13,13 +13,17 @@ tags:
   - "SMILES"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Chemical QA: Evaluating LLM's Chemical Reasoning with Modular Chemical Operations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21318](https://arxiv.org/abs/2505.21318)  
 **代码**: [https://github.com/IDEA-XL/ChemCoTBench/](https://github.com/IDEA-XL/ChemCoTBench/)  
 **领域**: 计算生物  
-**关键词**: chemical reasoning, Chain-of-Thought, benchmark, molecular operations, SMILES
+**关键词**: chemical reasoning, Chain-of-Thought, benchmark, molecular operations, SMILES  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/](https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/)  
 
 ## 一句话总结
 提出 ChemCoTBench，首个评估 LLM 化学推理能力的 CoT 基准，将复杂化学问题分解为模块化的化学操作（加/删/替换官能团），配合 22,000 条专家标注的 CoT 数据集（ChemCoTDataset），系统性评估了推理型和非推理型 LLM 在分子理解/编辑/优化/反应预测上的能力。

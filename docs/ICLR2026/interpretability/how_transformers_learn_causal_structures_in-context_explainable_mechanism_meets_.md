@@ -14,6 +14,9 @@ tags:
   - "Markov 链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Transformers Learn Causal Structures In-Context: Explainable Mechanism Meets Theoretical Guarantee
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / in-context learning 理论  
 **关键词**: in-context learning, 因果结构推断, Bayesian Model Averaging, 注意力机制可解释性, 信息论保证, Markov 链  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/](https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/)  
 
 ## 一句话总结
 本文证明并实证一个两层带相对位置编码的 Transformer 能在上下文中显式实现 Bayesian Model Averaging (BMA)——这一统计最优算法——来推断每个 token 的"父节点"因果结构，并用信息论 (DPI / 互信息) 给出可识别性与训练动力学保证。

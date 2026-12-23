@@ -13,13 +13,17 @@ tags:
   - "科学工作流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agents Making Agent Tools
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11705](https://arxiv.org/abs/2502.11705)  
 **代码**: [GitHub](https://github.com/KatherLab/ToolMaker)  
 **领域**: LLM Agent  
-**关键词**: 工具生成, 自主代理, 代码仓库转工具, 闭环调试, 科学工作流
+**关键词**: 工具生成, 自主代理, 代码仓库转工具, 闭环调试, 科学工作流  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/](https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/)  
 
 ## 一句话总结
 

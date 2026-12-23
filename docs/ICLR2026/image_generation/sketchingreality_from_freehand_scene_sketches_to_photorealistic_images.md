@@ -13,13 +13,17 @@ tags:
   - "潜空间扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchingReality: 从手绘场景草图到照片级真实图像
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g5QqkCLbog](https://openreview.net/forum?id=g5QqkCLbog)  
 **代码**: 项目主页提供（论文未给出仓库地址）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 手绘草图, 草图到图像, 噪声调制, 注意力监督, 潜空间扩散
+**关键词**: 手绘草图, 草图到图像, 噪声调制, 注意力监督, 潜空间扩散  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/](https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/)  
 
 ## 一句话总结
 这篇论文提出 SketchingReality，用一个"语义调制 + 注意力监督"的方案，把抽象、变形的**手绘**场景草图（而非整齐的边缘图）转成既忠于草图语义、又照片级真实的图像，并设计了一种无需像素对齐真值图的训练损失。

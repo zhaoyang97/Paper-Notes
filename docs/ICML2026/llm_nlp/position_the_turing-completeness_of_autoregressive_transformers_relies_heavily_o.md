@@ -13,13 +13,17 @@ tags:
   - "position paper"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The Turing-Completeness of Autoregressive Transformers Relies Heavily on Context Management
 
 **会议**: ICML2026  
 **arXiv**: [2605.19514](https://arxiv.org/abs/2605.19514)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: Transformer 图灵完备性, 自回归解码, 上下文管理, 计算复杂度, position paper
+**关键词**: Transformer 图灵完备性, 自回归解码, 上下文管理, 计算复杂度, position paper  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/](https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/)  
 
 ## 一句话总结
 作者指出"Transformer 是图灵完备"这一流行说法在大多数已有证明里其实悄悄换成了"一族不同的 Transformer 共同能模拟图灵机"，并形式化了贴近真实部署的固定系统 $(T,D,C)$，证明同一个固定 Transformer 在不同上下文管理策略下计算能力可以从仅识别正则语言一路跃迁到图灵完备，从而把研究重点从模型本身扭转到 context manager 上。

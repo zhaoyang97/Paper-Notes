@@ -12,13 +12,17 @@ tags:
   - "认识论伙伴"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing Isn't Understanding: Re-Grounding Generative Proactivity with Epistemic and Behavioral Insight
 
 **会议**: ICML2026 (Position Paper)  
 **arXiv**: [2602.15259](https://arxiv.org/abs/2602.15259)  
 **代码**: 无（立场论文）  
 **领域**: LLM 对齐 / 主动式智能体 / 认识论建模  
-**关键词**: 生成式主动性, 认识论-行为耦合, 未知的未知, 承诺校准, 认识论伙伴
+**关键词**: 生成式主动性, 认识论-行为耦合, 未知的未知, 承诺校准, 认识论伙伴  
+**网页版**: [https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/](https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/)  
 
 ## 一句话总结
 这是一篇 ICML2026 Position 论文，主张生成式智能体的"主动性"不能只看是否更早、更自主、更持续地行动，而必须由两条联合约束规制——认识论合法性（agent 是否真的"理解"了情境）与行为承诺度（介入是否可逆、是否被迫升级），并把幻觉、对齐失败、不安全自治重新解释成"知道 / 行动"之间的错耦合（mis-coupling）。

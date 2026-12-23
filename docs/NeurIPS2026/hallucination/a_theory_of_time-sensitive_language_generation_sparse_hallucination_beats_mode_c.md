@@ -13,13 +13,17 @@ tags:
   - "生成密度下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theory of Time-Sensitive Language Generation: Sparse Hallucination Beats Mode Collapse
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11302](https://arxiv.org/abs/2605.11302)  
 **OpenReview**: [https://openreview.net/forum?id=AAGGtvkuee](https://openreview.net/forum?id=AAGGtvkuee)  
 **领域**: 幻觉检测  
-**关键词**: 极限语言生成, 时间敏感语言生成, 稀疏幻觉, 模式坍塌, 生成密度下界
+**关键词**: 极限语言生成, 时间敏感语言生成, 稀疏幻觉, 模式坍塌, 生成密度下界  
+**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/](https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/)  
 
 ## 一句话总结
 本文在极限语言生成（Language Generation in the Limit）博弈框架中首次引入“时效性（Timeliness）”截止期限约束，从理论上证明了任何最终一致（无幻觉）的生成器在任意截止期限下都必然发生模式坍塌（密度下界为 0），并提出了一种带稀疏投机探索的黑盒归约算法（SBG），通过允许渐近趋零的稀疏幻觉，在任意超线性截止期限下恢复了 $1/2$ 的最优时效生成密度下界。

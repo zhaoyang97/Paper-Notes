@@ -14,6 +14,9 @@ tags:
   - "虚拟筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # h-MINT: Modeling Pocket-Ligand Binding with Hierarchical Molecular Interaction Network
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Atomu2014/hmint](https://github.com/Atomu2014/hmint)  
 **领域**: 计算生物学 / 药物发现 / 分子表示学习  
 **关键词**: 蛋白-配体结合、分子分词、片段化表示、层次图网络、SE(3) 等变、虚拟筛选  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/](https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/)  
 
 ## 一句话总结
 本文提出可重叠的分子分词算法 OverlapBPE 与配套的层次分子交互网络 h-MINT，用"片段可共享原子"的多对多映射保留芳香性/手性/电荷等化学语境，在结合亲和力预测、虚拟筛选与高通量筛选上全面超越现有最优。

@@ -15,13 +15,17 @@ tags:
   - "信息论下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVD Provably Denoises Nearest Neighbor Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N1kiOll2EN](https://openreview.net/forum?id=N1kiOll2EN)  
 **代码**: 无  
 **领域**: 学习理论 / 高维统计 / 谱方法  
-**关键词**: 最近邻搜索, SVD 去噪, 子空间扰动, 半随机模型, 信息论下界
+**关键词**: 最近邻搜索, SVD 去噪, 子空间扰动, 半随机模型, 信息论下界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/](https://papernotes.org/ICLR2026/learning_theory/svd_provably_denoises_nearest_neighbor_data/)  
 
 ## 一句话总结
 在「低维子空间信号 + 高维高斯噪声」的半随机模型下，本文证明只要对带噪数据做两次 SVD、把点投影到 top-$k$ 奇异子空间，就能在噪声水平 $\sigma = O(1/k^{1/4})$ 这一**比已有工作宽得多**的区间里准确恢复无噪数据的最近邻，并给出匹配的 $\sigma \gg 1/k^{1/4}$ 信息论不可能性下界。

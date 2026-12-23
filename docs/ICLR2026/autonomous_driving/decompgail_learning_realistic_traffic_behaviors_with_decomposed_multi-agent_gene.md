@@ -13,13 +13,17 @@ tags:
   - "WOMD Sim Agents"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecompGAIL: Learning Realistic Traffic Behaviors with Decomposed Multi-Agent Generative Adversarial Imitation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AcDx2tUZPb](https://openreview.net/forum?id=AcDx2tUZPb)  
 **代码**: 无  
 **领域**: 自动驾驶 / 交通仿真 / 多智能体模仿学习  
-**关键词**: 交通行为仿真, 多智能体 GAIL, 判别器分解, 社会化 PPO, WOMD Sim Agents
+**关键词**: 交通行为仿真, 多智能体 GAIL, 判别器分解, 社会化 PPO, WOMD Sim Agents  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/](https://papernotes.org/ICLR2026/autonomous_driving/decompgail_learning_realistic_traffic_behaviors_with_decomposed_multi-agent_gene/)  
 
 ## 一句话总结
 针对多智能体 GAIL 在交通仿真中训练不稳定的问题，本文指出根因是判别器被「邻居—邻居」这类与自车动作弱相关的交互误导（irrelevant interaction misguidance），提出把真实性显式拆成「自车—地图」与「自车—邻居」两路、并配以距离加权社会奖励的 DecompGAIL，在 WOMD Sim Agents 2025 榜单上取得 SOTA 真实性。

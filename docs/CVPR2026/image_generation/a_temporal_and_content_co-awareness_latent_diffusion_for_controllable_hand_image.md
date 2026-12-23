@@ -13,13 +13,17 @@ tags:
   - "SVD 正交分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Temporal and Content Co-Awareness Latent Diffusion for Controllable Hand Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_A_Temporal_and_Content_Co-Awareness_Latent_Diffusion_for_Controllable_Hand_CVPR_2026_paper.html)  
 **代码**: https://github.com/samukahs/TCCA  
 **领域**: 扩散模型 / 可控图像生成  
-**关键词**: 可控手部图像生成, 潜在扩散, 自适应调制, 位姿-外观解耦, SVD 正交分解
+**关键词**: 可控手部图像生成, 潜在扩散, 自适应调制, 位姿-外观解耦, SVD 正交分解  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/](https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/)  
 
 ## 一句话总结
 针对"可控手部图像生成里 pose/appearance 控制信号在所有去噪步用固定强度注入"这一痛点，本文提出 TCCA：用一组可学习 query 把噪声潜变量、3D 位姿、外观三类异构特征对齐到统一空间，据此**逐时间步动态调整**位姿与外观的注入强度，并配一个用 SVD 正交分解去掉位姿伪影的位姿不变外观编码器，在 InterHand2.6M 等数据上 FID/LPIPS/PCK 全面超过 FoundHand。

@@ -13,13 +13,17 @@ tags:
   - "规则约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching LLM to be Persuasive: Reward-Enhanced Policy Optimization for Alignment from Heterogeneous Rewards
 
 **会议**: ACL2026  
 **arXiv**: [2510.04214](https://arxiv.org/abs/2510.04214)  
 **代码**: 无  
 **领域**: 任务型对话 / 对齐RLHF / 工业智能体  
-**关键词**: 说服式对话, 多源奖励, PPO, 商务谈判, 规则约束
+**关键词**: 说服式对话, 多源奖励, PPO, 商务谈判, 规则约束  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/](https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/)  
 
 ## 一句话总结
 这篇论文面向在线旅游平台的酒店降价谈判场景，提出 REPO 用偏好奖励模型、LLM 评审和规则函数三类奖励共同训练 Qwen3-32B，使模型在专家评价和 9653 场真实 A/B 对话中同时提升说服力、SOP 合规和坏例修复质量。

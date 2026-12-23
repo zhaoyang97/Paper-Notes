@@ -13,13 +13,17 @@ tags:
   - "推理可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Hierarchical Thinking in Large Reasoning Models
 
 **会议**: ICML2026 Oral  
 **arXiv**: [2510.22437](https://arxiv.org/abs/2510.22437)  
 **代码**: https://github.com/shahariar-shibli/CoT-FSM (有)  
 **领域**: LLM推理  
-**关键词**: 有限状态机, 思维链, 激活引导, Q-Value 规划, 推理可解释性
+**关键词**: 有限状态机, 思维链, 激活引导, Q-Value 规划, 推理可解释性  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/](https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/)  
 
 ## 一句话总结
 作者把大推理模型（LRM）的长 CoT 抽象成一个 6 状态有限状态机（FSM），用「成功 vs 失败」的状态转移概率差构造 Transition Advantage Matrix，并基于 Q-Value 迭代得到长视野规划策略，仅在句子边界做稀疏的正交激活引导，就能用约 25× 更少的干预次数把 AIME25 等难题的准确率拉高最高 +13%。

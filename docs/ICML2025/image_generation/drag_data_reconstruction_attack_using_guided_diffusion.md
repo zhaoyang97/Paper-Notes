@@ -13,13 +13,17 @@ tags:
   - "潜在扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAG: Data Reconstruction Attack using Guided Diffusion
 
 **会议**: ICML 2025  
 **arXiv**: [2509.11724](https://arxiv.org/abs/2509.11724)  
 **代码**: [ntuaislab/DRAG](https://github.com/ntuaislab/DRAG)  
 **领域**: 图像生成  
-**关键词**: 数据重建攻击, 扩散模型引导, 分割推理隐私, 视觉基础模型, 潜在扩散模型
+**关键词**: 数据重建攻击, 扩散模型引导, 分割推理隐私, 视觉基础模型, 潜在扩散模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/](https://papernotes.org/ICML2025/image_generation/drag_data_reconstruction_attack_using_guided_diffusion/)  
 
 ## 一句话总结
 

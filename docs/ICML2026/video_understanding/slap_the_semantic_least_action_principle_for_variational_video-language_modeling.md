@@ -13,13 +13,17 @@ tags:
   - "物体持久性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAP: The Semantic Least Action Principle for Variational Video-Language Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30750](https://arxiv.org/abs/2605.30750)  
 **代码**: 待确认  
 **领域**: 多模态 VLM / 长视频理解  
-**关键词**: 视频语言模型, 时间插值, 最小作用量原理, 变分方法, 物体持久性
+**关键词**: 视频语言模型, 时间插值, 最小作用量原理, 变分方法, 物体持久性  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/](https://papernotes.org/ICML2026/video_understanding/slap_the_semantic_least_action_principle_for_variational_video-language_modeling/)  
 
 ## 一句话总结
 SLAP 把"经典力学的最小作用量原理"搬到视频语义流形上，把稀疏采样视频的缺帧补全建模为 Riemannian 流形上的两点边界值问题——用语义动力学替代概率生成来强制物体持久性，在隧道遮挡测试上准确率 83.9%（超扩散模型 12 个点）且推理加速 177×。

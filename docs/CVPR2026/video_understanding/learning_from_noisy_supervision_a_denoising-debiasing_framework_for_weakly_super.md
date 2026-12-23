@@ -13,12 +13,16 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Noisy Supervision: A Denoising-Debiasing Framework for Weakly Supervised Video Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 弱监督视频异常检测, 多示例学习, 噪声标签, VLM 去偏, 课程学习
+**关键词**: 弱监督视频异常检测, 多示例学习, 噪声标签, VLM 去偏, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/](https://papernotes.org/CVPR2026/video_understanding/learning_from_noisy_supervision_a_denoising-debiasing_framework_for_weakly_super/)  
 
 ## 一句话总结
 针对弱监督视频异常检测中 MIL 框架"把异常包里的正常片段错当异常"的噪声监督问题，本文提出即插即用的 D2MIL 框架：先用"噪声样本损失更高"这一规律动态丢弃高损失噪声，再用冻结 VLM 把被误删的难样本捞回来，在 ShanghaiTech / UCF-Crime / MSAD 上稳定提升五种主流 MIL 基线。

@@ -13,6 +13,9 @@ tags:
   - "预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Budget Allocation for Efficient Scaling Law Estimation via Surrogate-Guided Pruning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无明确仓库（论文称将公开代码）  
 **领域**: 优化 / Scaling Law / 预算分配  
 **关键词**: scaling law、Successive Halving、学习曲线、Gaussian Process、预算分配  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/](https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/)  
 
 ## 一句话总结
 本文把 scaling law 实验中的训练预算分配建模为多轮资源选择问题，用 Successive Halving 结合学习曲线 surrogate 预测未来潜力，在 synthetic 和 nanoGPT 学习曲线上以最高 98.7% 的训练成本节省近似完整 scaling law。

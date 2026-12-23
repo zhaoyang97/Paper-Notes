@@ -13,13 +13,17 @@ tags:
   - "自动数据标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoccerMaster: A Vision Foundation Model for Soccer Understanding
 
 **会议**: CVPR2026  
 **arXiv**: [2512.11016](https://arxiv.org/abs/2512.11016)  
 **代码**: https://haolinyang-hlyang.github.io/SoccerMaster (项目主页，数据/代码/模型承诺开源)  
 **领域**: 视频理解 / 视觉基础模型  
-**关键词**: 足球理解, 视觉基础模型, 多任务预训练, 时空注意力, 自动数据标注
+**关键词**: 足球理解, 视觉基础模型, 多任务预训练, 时空注意力, 自动数据标注  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/](https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/)  
 
 ## 一句话总结
 SoccerMaster 用一个共享的时空 ViT 编码器 + 五个轻量任务头，把球员检测识别、球场配准、事件分类、视觉-语言对齐这四类"空间感知 + 语义推理"任务塞进一次监督式多任务预训练，再配套一条自动标注流水线 SoccerFactory 量产稠密空间标签，最终在检测、跟踪、相机标定、解说生成等下游任务上全面超过通用视觉基础模型（SigLIP 2 / DINOv3）和足球专用模型 MatchVision。

@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATOM: A Pretrained Neural Operator for Multitask Molecular Dynamics
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=e9cV4xSjbR](https://openreview.net/forum?id=e9cV4xSjbR)  
 **代码**: 待确认（论文称已开源仓库）  
 **领域**: 分子动力学 / 神经算子 / 科学机器学习  
-**关键词**: 分子动力学, 神经算子, 准等变, Transformer, 零样本泛化
+**关键词**: 分子动力学, 神经算子, 准等变, Transformer, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/](https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/)  
 
 ## 一句话总结
 ATOM 把分子动力学预测重新表述为"学习轨迹算子"，用一个准等变（quasi-equivariant）Transformer 神经算子并行解码多个未来时刻的原子坐标，配合自建的多分子 MD 数据集 TG80 做多任务预训练，从而首次在分子动力学上实现对未见分子、未见时间跨度的零样本泛化。

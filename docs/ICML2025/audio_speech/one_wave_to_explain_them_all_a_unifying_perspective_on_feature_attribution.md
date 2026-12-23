@@ -14,13 +14,17 @@ tags:
   - "Integrated Gradients"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Wave To Explain Them All: A Unifying Perspective On Feature Attribution
 
 **会议**: ICML2025  
 **arXiv**: [2410.01482](https://arxiv.org/abs/2410.01482)  
 **代码**: [项目主页](https://gabrielkasmi.github.io/wam/)  
 **领域**: 音频语音  
-**关键词**: 小波变换, 特征归因, 可解释AI, 多模态, SmoothGrad, Integrated Gradients
+**关键词**: 小波变换, 特征归因, 可解释AI, 多模态, SmoothGrad, Integrated Gradients  
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/](https://papernotes.org/ICML2025/audio_speech/one_wave_to_explain_them_all_a_unifying_perspective_on_feature_attribution/)  
 
 ## 一句话总结
 

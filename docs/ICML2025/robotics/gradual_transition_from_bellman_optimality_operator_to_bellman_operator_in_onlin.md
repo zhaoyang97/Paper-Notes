@@ -14,6 +14,9 @@ tags:
   - "连续动作空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradual Transition from Bellman Optimality Operator to Bellman Operator in Online Reinforcement Learning
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Motoki Omura, Kazuki Ota, Takayuki Osa, Yusuke Mukuta, Tatsuya Harada (东京大学)
 **代码**: [GitHub](https://github.com/motokiomura/annealed-q-learning)  
 **领域**: 强化学习  
-**关键词**: Bellman算子, 过估计偏差, Actor-Critic, 退火策略, 期望分位损失, 连续动作空间
+**关键词**: Bellman算子, 过估计偏差, Actor-Critic, 退火策略, 期望分位损失, 连续动作空间  
+**网页版**: [https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/](https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/)  
 
 ## 一句话总结
 

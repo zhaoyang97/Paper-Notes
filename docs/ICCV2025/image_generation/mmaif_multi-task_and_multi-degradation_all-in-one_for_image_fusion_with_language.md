@@ -15,6 +15,9 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAIF: Multi-task and Multi-degradation All-in-One for Image Fusion with Language Guidance
 
 **会议**: ICCV 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/294coder/MMAIF)  
 **领域**: 扩散模型·图像融合  
 **关键词**: 图像融合, Diffusion Transformer, 多任务, 多退化, 语言引导, Flow Matching, MoE  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/](https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/)  
 
 ## 一句话总结
 

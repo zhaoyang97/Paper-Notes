@@ -15,13 +15,17 @@ tags:
   - "优化动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence Dynamics of Over-Parameterized Score Matching for a Single Gaussian
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VDIH6L8ANo](https://openreview.net/forum?id=VDIH6L8ANo)  
 **代码**: 补充材料中提供（论文未给公开仓库）  
 **领域**: 学习理论 / 扩散模型理论 / 优化收敛分析  
-**关键词**: 分数匹配, 过参数化, 梯度下降收敛, 高斯混合, 优化动态
+**关键词**: 分数匹配, 过参数化, 梯度下降收敛, 高斯混合, 优化动态  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/](https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/)  
 
 ## 一句话总结
 本文从理论上分析了用过参数化学生模型（$n\ge 2$ 个可学习均值）去学一个真高斯分布时、分数匹配目标上梯度下降的收敛动态：在大噪声尺度下证明全局收敛，在小噪声尺度下揭示出"全部参数收敛"与"只有一个参数收敛、其余发散到无穷但 loss 仍以 $O(1/\tau)$ 趋零"两种截然不同的相变行为，并给出近乎匹配的下界。

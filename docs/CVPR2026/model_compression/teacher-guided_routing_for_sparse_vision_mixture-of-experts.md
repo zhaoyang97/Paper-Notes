@@ -13,13 +13,17 @@ tags:
   - "教师引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teacher-Guided Routing for Sparse Vision Mixture-of-Experts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kada_Teacher-Guided_Routing_for_Sparse_Vision_Mixture-of-Experts_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩 / 稀疏混合专家  
-**关键词**: 稀疏MoE, 路由稳定性, 知识蒸馏, 视觉Transformer, 教师引导
+**关键词**: 稀疏MoE, 路由稳定性, 知识蒸馏, 视觉Transformer, 教师引导  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/](https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/)  
 
 ## 一句话总结
 用一个冻结稠密教师模型搭出的"教师路由器"产生稳定的专家分配分布，再用 KL 蒸馏去监督稀疏 MoE 学生的路由器，从训练早期就缓解了稀疏 MoE 路由器"只有被选中专家才有梯度"导致的路由抖动问题，在 ImageNet-1K / CIFAR-100 上稳定提点且推理零额外开销。

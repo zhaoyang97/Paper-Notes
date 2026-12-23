@@ -13,6 +13,9 @@ tags:
   - "偏见定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/multi-component_causal_tracing_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/multi-component_causal_tracing_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-component Causal Tracing in Large Language Models
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZiruiYan/multi-component-causal-tracing  
 **领域**: LLM 安全 / 可解释性  
 **关键词**: 因果追踪, 激活干预, 多组件交互, 机制可解释性, 偏见定位  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/multi-component_causal_tracing_in_large_language_models/](https://papernotes.org/ACL2026/llm_safety/multi-component_causal_tracing_in_large_language_models/)  
 
 ## 一句话总结
 这篇论文把 causal tracing 从单组件分析扩展到多组件子集搜索，并提出 PGB-CT 用软干预、指标变换和稀疏二值惩罚高效找到共同影响 LLM 行为的 attention heads 与 MLP neurons。

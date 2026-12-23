@@ -13,6 +13,9 @@ tags:
   - "粒子重采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Self-Rewarding Sequential Monte Carlo for Masked Diffusion Language Models
 
@@ -21,7 +24,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gFBldFk335](https://openreview.net/forum?id=gFBldFk335)  
 **代码**: [https://github.com/Algolzw/self-rewarding-smc](https://github.com/Algolzw/self-rewarding-smc)  
 **领域**: LLM 其他  
-**关键词**: 掩码扩散语言模型, 序贯蒙特卡洛, 自奖励, 推理阶段扩展, 粒子重采样
+**关键词**: 掩码扩散语言模型, 序贯蒙特卡洛, 自奖励, 推理阶段扩展, 粒子重采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/)  
 
 ## 一句话总结
 针对掩码扩散语言模型依赖贪婪置信度重掩码导致的短视局部最优与路径坍缩问题，本文提出自奖励序贯蒙特卡洛（SR-SMC）算法，将轨迹累积置信度严格推导为粒子重要性权重，无需额外训练或外部判别器即可在推理阶段引导扩散过程向全局高置信度解收敛。

@@ -13,13 +13,17 @@ tags:
   - "导航与交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Human Interaction Motions in Scenes with Text Control
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.10685](https://arxiv.org/abs/2404.10685)  
 **代码**: [有](https://research.nvidia.com/labs/toronto-ai/tesmo)  
 **领域**: 图像生成 / 人体运动生成  
-**关键词**: 场景感知运动生成, 文本控制, 扩散模型, 人物-场景交互, 导航与交互
+**关键词**: 场景感知运动生成, 文本控制, 扩散模型, 人物-场景交互, 导航与交互  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)  
 
 ## 一句话总结
 

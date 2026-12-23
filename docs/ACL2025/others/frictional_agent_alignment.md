@@ -12,13 +12,17 @@ tags:
   - "human-AI collaboration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/frictional_agent_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/frictional_agent_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frictional Agent Alignment Framework: Slow Down and Don't Break Things
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19428](https://arxiv.org/abs/2505.19428)  
 **代码**: [https://github.com/csu-signal/FAAF_ACL](https://github.com/csu-signal/FAAF_ACL)  
 **领域**: 其他  
-**关键词**: friction alignment, collaborative dialogue, belief misalignment, preference optimization, human-AI collaboration
+**关键词**: friction alignment, collaborative dialogue, belief misalignment, preference optimization, human-AI collaboration  
+**网页版**: [https://papernotes.org/ACL2025/others/frictional_agent_alignment/](https://papernotes.org/ACL2025/others/frictional_agent_alignment/)  
 
 ## 一句话总结
 提出摩擦对齐框架 FAAF（Frictional Agent Alignment Framework），通过双策略（frictive state policy + intervention policy）目标函数，训练 LLM 在协作对话中识别信念冲突并生成促进反思与审议的"摩擦"干预，超越 DPO/IPO/PPO 等对齐方法。

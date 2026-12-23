@@ -14,13 +14,17 @@ tags:
   - "联邦聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12912](https://arxiv.org/abs/2603.12912)  
 **代码**: [leavlong/FedBPrompt](https://github.com/leavlong/FedBPrompt)  
 **领域**: 自动驾驶  
-**关键词**: FedDG-ReID, 视觉提示, 身体部位对齐, 参数高效微调, ViT, 联邦聚合
+**关键词**: FedDG-ReID, 视觉提示, 身体部位对齐, 参数高效微调, ViT, 联邦聚合  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/](https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/)  
 
 ## 一句话总结
 

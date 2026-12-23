@@ -13,13 +13,17 @@ tags:
   - "Clock 算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Discrete-Log Clock: How a Transformer Learns Modular Multiplication
 
 **会议**: ICML 2026 (Mechanistic Interpretability Workshop)  
 **arXiv**: [2606.17399](https://arxiv.org/abs/2606.17399)  
 **代码**: https://github.com/danny-cpp/Discrete-Log-Clock (有)  
 **领域**: 可解释性 / 机制可解释性 / grokking  
-**关键词**: 模乘法, 离散对数, 乘性特征变换, Fourier 基, Clock 算法
+**关键词**: 模乘法, 离散对数, 乘性特征变换, Fourier 基, Clock 算法  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/](https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/)  
 
 ## 一句话总结
 之前的工作发现 Transformer 学会模乘法 $a\cdot b\bmod p$ 后，嵌入的 Fourier 谱是"稠密"的（要用上所有频率），看起来比模加法复杂得多、不可解释；本文指出**这只是分析基选错了**——模乘法的天然 Fourier 基不是加性 DFT 而是**乘性特征变换**（即乘法群 $(\mathbb{Z}/p\mathbb{Z})^*$ 上的 Fourier 变换），换到这个基下谱立刻变稀疏（Gini 从 0.07 升到 0.58、只剩 4 个关键频率，96.9% 的 MLP 神经元干净地调谐到单一频率），从而证明 Transformer 是**先用离散对数把乘法化成加法**，再套用和模加法一模一样的"Clock"三角恒等式机制，作者称之为"离散对数时钟"。

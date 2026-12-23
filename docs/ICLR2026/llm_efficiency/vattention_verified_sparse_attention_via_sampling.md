@@ -13,13 +13,17 @@ tags:
   - "长上下文解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # vAttention: Verified Sparse Attention via Sampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zzTDulLys0](https://openreview.net/forum?id=zzTDulLys0)  
 **代码**: 待确认  
 **领域**: LLM效率 / 稀疏注意力  
-**关键词**: 稀疏注意力, KV Cache, 采样估计, 近似保证, 长上下文解码
+**关键词**: 稀疏注意力, KV Cache, 采样估计, 近似保证, 长上下文解码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/](https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/)  
 
 ## 一句话总结
 vAttention 把"确定性 top-k 选关键 token"和"对长尾随机采样"统一进同一套注意力计算，并用中心极限定理自适应决定采样预算，让稀疏注意力第一次能对每个 head 给出用户指定的 $(\epsilon, \delta)$ 近似误差保证，在 RULER-HARD 上 10% 稀疏度下比 HashAttention 高出约 4.5 个百分点。

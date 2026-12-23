@@ -13,13 +13,17 @@ tags:
   - "扩散特征匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniPortrait: Fine-Grained Personalized Portrait Synthesis via Pivotal Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DVmR3Ij0ap](https://openreview.net/forum?id=DVmR3Ij0ap)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 人像定制, 身份保真, 枢轴优化, 测试时引导, 扩散特征匹配
+**关键词**: 人像定制, 身份保真, 枢轴优化, 测试时引导, 扩散特征匹配  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/](https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/)  
 
 ## 一句话总结
 OmniPortrait 把"身份定制"拆成粗到细两步：先用一个冻结去噪器、只训编码器的 Pivot ID Encoder 给出粗粒度身份"枢轴"，再在推理时用无需训练的 RB-Guidance 对扩散中间特征做参考图匹配并梯度优化，从而在不损害文本可编辑性的前提下精细还原参考人脸的细节，身份相似度 SIM 与文本对齐 CLIP-T 同时刷到新 SOTA。

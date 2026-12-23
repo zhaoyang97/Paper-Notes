@@ -13,13 +13,17 @@ tags:
   - "搜索算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Propose, Assess, Search: Harnessing LLMs for Goal-Oriented Planning in Instructional Videos
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.20557](https://arxiv.org/abs/2409.20557)  
 **代码**: [项目主页](https://sites.google.com/view/vidassist)  
 **领域**: NLP理解 / LLM规划  
-**关键词**: 目标导向规划, 教学视频, 大语言模型, 零样本/少样本, 搜索算法
+**关键词**: 目标导向规划, 教学视频, 大语言模型, 零样本/少样本, 搜索算法  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/](https://papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)  
 
 ## 一句话总结
 

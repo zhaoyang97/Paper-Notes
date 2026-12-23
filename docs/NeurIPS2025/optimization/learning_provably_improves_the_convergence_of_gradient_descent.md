@@ -13,6 +13,9 @@ tags:
   - "初始化策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Provably Improves the Convergence of Gradient Descent
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/NetX-lab/MathL2OProof-Official)  
 **领域**: 优化  
 **关键词**: Learn to Optimize, 梯度下降, Neural Tangent Kernel, 收敛性证明, 初始化策略  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/](https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/)  
 
 ## 一句话总结
 

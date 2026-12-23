@@ -12,13 +12,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Collaboration Over Competition: Condensing Multiple Prompts for Visual In-Context Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.21263](https://arxiv.org/abs/2504.21263)  
 **代码**: [https://github.com/gimpong/CVPR25-Condenser](https://github.com/gimpong/CVPR25-Condenser)  
 **领域**: 模型压缩  
-**关键词**: Visual ICL、prompt凝聚、跨注意力融合、MAE-VQGAN、多prompt协作
+**关键词**: Visual ICL、prompt凝聚、跨注意力融合、MAE-VQGAN、多prompt协作  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/](https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/)  
 
 ## 一句话总结
 提出 Condenser 将多个 Visual ICL 的 prompt 候选通过 Patch-wise 跨注意力凝聚为单一 prompt，实现多 prompt 协作而非竞争选择，在分割/检测/上色等任务上以 16 个 prompt 输入达到 46.63 mIoU（vs 单 prompt 44.14），推理速度比逐一评估快 15×。

@@ -13,13 +13,17 @@ tags:
   - "相机位姿预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unposed-to-3D: Learning Simulation-Ready Vehicles from Real-World Images
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19257](https://arxiv.org/abs/2604.19257)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D 重建  
-**关键词**: 自监督 3D 重建、无位姿、3D 高斯、仿真资产、相机位姿预测
+**关键词**: 自监督 3D 重建、无位姿、3D 高斯、仿真资产、相机位姿预测  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/](https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/)  
 
 ## 一句话总结
 Unposed-to-3D 用纯图像监督（无任何 3D 真值、无相机位姿标注）从真实驾驶图像里重建出"仿真即用"的 3D 车辆——靠一个相机预测头估出位姿、再用可微渲染把图像重建损失反传回几何，外加尺度预测和光照协调模块，让重建车辆能直接以正确朝向、真实尺寸、协调光照插进驾驶场景，下游 3D 检测的 AP 因此提升约 1 个点。

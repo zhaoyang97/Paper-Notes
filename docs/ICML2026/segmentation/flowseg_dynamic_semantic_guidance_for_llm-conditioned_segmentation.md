@@ -13,13 +13,17 @@ tags:
   - "边界细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSeg: Dynamic Semantic Guidance for LLM-Conditioned Segmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29461](https://arxiv.org/abs/2605.29461)  
 **代码**: https://zkzhang98.github.io/FlowSeg_page  
 **领域**: 分割 / LLM 条件分割 / 视觉-语言对齐  
-**关键词**: LLM-conditioned segmentation, 双向语义流, 指代分割, 推理分割, 边界细化
+**关键词**: LLM-conditioned segmentation, 双向语义流, 指代分割, 推理分割, 边界细化  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/](https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/)  
 
 ## 一句话总结
 本文指出当前基于 query 的 LLM-conditioned 分割是"propose-then-select"——候选 mask 往往已经够准，错就错在选不对；为此提出 FlowSeg，让 LLM 条件嵌入在 decoder 每一层都参与 query refinement 并被新的视觉证据持续更新，再叠一个轻量边界细化模块，在 RefCOCO/+/g 和 ReasonSeg 上一致刷点。

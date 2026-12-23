@@ -13,13 +13,17 @@ tags:
   - "位置偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R$^3$-SQL: Ranking Reward and Resampling for Text-to-SQL
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.25325](https://arxiv.org/abs/2604.25325)  
 **代码**: 未开源  
 **领域**: LLM Agent / Text-to-SQL  
-**关键词**: Text-to-SQL, 候选排序, 执行结果分组, agentic resampling, 位置偏置
+**关键词**: Text-to-SQL, 候选排序, 执行结果分组, agentic resampling, 位置偏置  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/](https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/)  
 
 ## 一句话总结
 R3-SQL 面向 generate-then-rank Text-to-SQL，先按执行结果把等价 SQL 分组并结合 pairwise/listwise 与 pointwise reward 排序，再用 LLM agent 判断候选池是否缺少正确 SQL 并选择性重采样，在 BIRD-dev 上达到 75.03 EX。

@@ -13,13 +13,17 @@ tags:
   - "无训练推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Video Models for 3D and 4D Generation via Zero-Shot Camera Control
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.15130](https://arxiv.org/abs/2509.15130)  
 **代码**: [https://worldforge-agi.github.io](https://worldforge-agi.github.io) (项目页)  
 **领域**: 扩散模型 / 3D视觉  
-**关键词**: 视频扩散模型, 3D生成, 4D生成, 相机控制, 无训练推理
+**关键词**: 视频扩散模型, 3D生成, 4D生成, 相机控制, 无训练推理  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/](https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/)  
 
 ## 一句话总结
 WorldForge 提出一个完全无训练的推理时引导框架，通过三个协同组件——步内递归精化（IRR）、光流门控潜变量融合（FLF）和双路径自校正引导（DSG）——将预训练视频扩散模型改造为精确相机轨迹可控的 3D/4D 生成工具，在轨迹精度和感知质量上同时超越训练式和推理式基线。

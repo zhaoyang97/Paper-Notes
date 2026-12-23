@@ -14,6 +14,9 @@ tags:
   - "CTDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negotiated Reasoning: On Provably Addressing Relative Over-Generalization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多智能体强化学习 / 合作博弈  
 **关键词**: relative over-generalization, MARL, negotiated reasoning, Stein variational gradient descent, maximum entropy RL, CTDE  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/](https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/)  
 
 ## 一句话总结
 本文首次给 MARL 中的"相对过度泛化（RO）"问题做了形式化定义，并证明只要满足"一致性推理"条件就能 provably 避免 RO，进而提出基于 Stein 变分梯度下降的协商式推理算法 SVNR——这是第一个可证明消除 RO 的 MARL 方法。

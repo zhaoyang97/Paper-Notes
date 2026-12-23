@@ -13,13 +13,17 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibration-Aware Policy Optimization for Reasoning LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12632](https://arxiv.org/abs/2604.12632)  
 **代码**: 待确认  
 **领域**: LLM 推理 / RL / 校准  
-**关键词**: GRPO, 校准, AUC consistency, advantage estimation, 推理时缩放
+**关键词**: GRPO, 校准, AUC consistency, advantage estimation, 推理时缩放  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/](https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/)  
 
 ## 一句话总结
 作者首先证明 GRPO 类算法的"奖励-only"advantage 估计等价于一个对 AUC 不一致的 surrogate（$\phi(t)=-t$，scale-不变性破坏），导致准确率上升的同时相对校准 (perplexity AUC) 持续退化；据此提出 CAPO：把 advantage 换成基于 logistic AUC consistent surrogate 的"成对、uncertainty-aware"形式，再用 reference-model PPL 做去噪 masking，在 Qwen2.5-Math 1.5B/7B 上实现校准 +15~25%、准确率持平或反超 GRPO，AIME 推理时缩放再涨 5%。

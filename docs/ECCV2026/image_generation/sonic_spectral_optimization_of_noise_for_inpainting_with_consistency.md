@@ -13,13 +13,17 @@ tags:
   - "线性近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONIC: Spectral Optimization of Noise for Inpainting with Consistency
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.19985](https://arxiv.org/abs/2511.19985)  
 **代码**: [https://ubc-vision.github.io/sonic/](https://ubc-vision.github.io/sonic/) (项目页)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 图像修复, 初始噪声优化, 频谱预条件, 免训练, 线性近似
+**关键词**: 图像修复, 初始噪声优化, 频谱预条件, 免训练, 线性近似  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/](https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/)  
 
 ## 一句话总结
 SONIC 提出一种免训练的扩散模型图像修复方法，核心思想是优化初始噪声样本使其经过去噪后能忠实重建未遮挡区域，通过去噪轨迹线性化绕过昂贵的反向传播，并在频谱域中用 Adam 做预条件优化以实现稳定收敛，在三个标准修复数据集上全面超越现有方法（包括需要专门训练的 BrushNet）。

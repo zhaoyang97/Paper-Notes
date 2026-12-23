@@ -13,13 +13,17 @@ tags:
   - "通道注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCAGD: Context-Aware Gated Decoder for Efficient Medical Image Segmentation
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00409](https://arxiv.org/abs/2607.00409)  
 **代码**: [https://github.com/saadwazir/MedCAGD](https://github.com/saadwazir/MedCAGD)  
 **领域**: 医学图像  
-**关键词**: 医学图像分割, 解码器设计, 门控跳跃连接, 上下文聚合, 通道注意力
+**关键词**: 医学图像分割, 解码器设计, 门控跳跃连接, 上下文聚合, 通道注意力  
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/](https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/)  
 
 ## 一句话总结
 MedCAGD 提出一种以解码器为中心的医学图像分割框架，通过上下文感知门控解码器系统性地调控跳跃连接融合和多尺度上下文聚合，在 11 个医学图像分割基准上以 30.60M 参数和 5.0 GFLOPs 的轻量计算代价，一致超越 CNN、Transformer、Mamba 及 SOTA 解码器方法。

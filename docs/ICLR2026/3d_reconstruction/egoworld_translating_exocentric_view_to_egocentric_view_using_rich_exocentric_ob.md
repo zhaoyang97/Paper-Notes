@@ -13,13 +13,17 @@ tags:
   - "点云投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoWorld: Translating Exocentric View to Egocentric View using Rich Exocentric Observations
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.17896](https://arxiv.org/abs/2506.17896)  
 **代码**: [有](https://redorangeyellowy.github.io/EgoWorld/)  
 **领域**: 重建与渲染  
-**关键词**: 视角转换, 第三人称到第一人称, 扩散模型, 手物交互, 点云投影
+**关键词**: 视角转换, 第三人称到第一人称, 扩散模型, 手物交互, 点云投影  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/](https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "推理-引用解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Fact-Level Attribution for Verifiable Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11509](https://arxiv.org/abs/2602.11509)  
 **代码**: [github.com/meetdavidwan/murgat](https://github.com/meetdavidwan/murgat)  
 **领域**: 多模态VLM / 可验证推理 / 评测  
-**关键词**: 多模态归因, 引用质量评测, 原子事实分解, MURGAT-SCORE, 推理-引用解耦
+**关键词**: 多模态归因, 引用质量评测, 原子事实分解, MURGAT-SCORE, 推理-引用解耦  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/](https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/)  
 
 ## 一句话总结
 MURGAT 是首个评测 MLLM 在多模态推理输出中"按事实粒度精确引用模态+时间段"能力的基准，搭配一个三步评估协议（可验证句识别 → 原子事实分解 → 归因质量）和高度与人工对齐的自动评测器 MURGAT-SCORE（Pearson 0.84），揭示了强模型即使答案对也常常胡乱引用，且强推理常以牺牲可验证引用为代价。

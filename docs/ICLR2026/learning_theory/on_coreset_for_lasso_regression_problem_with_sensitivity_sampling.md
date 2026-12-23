@@ -14,13 +14,17 @@ tags:
   - "leverage score"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Coreset for LASSO Regression Problem with Sensitivity Sampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aUlHK31TAz](https://openreview.net/forum?id=aUlHK31TAz)  
 **代码**: 待确认  
 **领域**: 学习理论 / coreset / 稀疏回归  
-**关键词**: LASSO、coreset、sensitivity sampling、经验过程、leverage score
+**关键词**: LASSO、coreset、sensitivity sampling、经验过程、leverage score  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/](https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/)  
 
 ## 一句话总结
 本文为**标准 LASSO 回归**（目标 $\|Ax-b\|_2^2+\lambda\|x\|_1$）给出了第一个基于 sensitivity sampling 的 coreset 构造方法，通过把 $\ell_1$ 惩罚诱导的复杂函数空间**局部化分解**成残差空间与 $\ell_1$ 罚空间两部分，把原本 $\tilde O(Gd/\epsilon^2)$ 的 coreset 规模收紧到 $\tilde O\!\big(\epsilon^{-2}d(\log^3 d\cdot\min\{1,\log d/\lambda^2\}+\log(1/\delta))\big)$，并给出近乎匹配的下界；实验上比直接求解 LASSO 快 4～18 倍，800 万样本的数据集只需 15 分钟。

@@ -13,13 +13,17 @@ tags:
   - "两层神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Networks Learn Generic Multi-Index Models Near Information-Theoretic Limit
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.15120](https://arxiv.org/abs/2511.15120)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: Multi-Index模型, 信息论下界, 特征学习, 幂迭代, 两层神经网络
+**关键词**: Multi-Index模型, 信息论下界, 特征学习, 幂迭代, 两层神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/](https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/)  
 
 ## 一句话总结
 证明在通用非退化假设下，标准两层神经网络通过分层梯度下降可以用 $\tilde{O}(d)$ 样本和 $\tilde{O}(d^2)$ 时间学习通用高斯 Multi-Index 模型 $f(\bm{x})=g(\bm{U}\bm{x})$，样本和时间复杂度都达到信息论最优，首次证明神经网络可以高效学习层次化函数。

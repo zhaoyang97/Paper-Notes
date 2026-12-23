@@ -13,13 +13,17 @@ tags:
   - "表达效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Hardness of Approximating Distributions with Tractable Probabilistic Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01281](https://arxiv.org/abs/2506.01281)  
 **代码**: 无  
 **领域**: 模型压缩 / 概率模型  
-**关键词**: 概率电路, 可处理概率模型, 近似建模, NP-hardness, 表达效率
+**关键词**: 概率电路, 可处理概率模型, 近似建模, NP-hardness, 表达效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/](https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/)  
 
 ## 一句话总结
 本文证明了用可处理概率模型（如分解概率电路）在有界f-散度下近似任意分布是NP-hard的，并证明了在近似建模条件下分解PC和（确定性+分解）PC之间存在指数级大小差距，揭示了近似放宽并不能缓解精确建模中的复杂度瓶颈。

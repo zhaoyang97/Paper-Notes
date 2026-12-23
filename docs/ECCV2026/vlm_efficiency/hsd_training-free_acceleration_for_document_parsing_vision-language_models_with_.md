@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSD: Training-Free Acceleration for Document Parsing Vision-Language Models with Hierarchical Speculative Decoding
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.12957](https://arxiv.org/abs/2602.12957)  
 **代码**: [https://github.com/whlscut/HSD](https://github.com/whlscut/HSD)  
 **领域**: 多模态VLM / LLM效率  
-**关键词**: 层次化推测解码, 文档解析, 视觉语言模型, 推理加速, 免训练
+**关键词**: 层次化推测解码, 文档解析, 视觉语言模型, 推理加速, 免训练  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/](https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/)  
 
 ## 一句话总结
 本文提出层次化推测解码（HSD），一种免训练的端到端文档解析加速方法：先用轻量级 pipeline 为每个区域生成粗草稿，再分两阶段验证——Stage 1 在裁切区域上并行做局部验证以获得高吞吐，Stage 2 在全页上做全局验证以恢复跨区域连贯性；在 HunyuanOCR 上实现 2.78 倍端到端加速且精度近乎无损，长文档场景最高加速 7.04 倍。

@@ -13,6 +13,9 @@ tags:
   - "伪标签融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Source-Free Object Detection
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Sairam13001/RT-SFOD/](https://github.com/Sairam13001/RT-SFOD/)  
 **领域**: 自动驾驶 / 无源域适应目标检测  
 **关键词**: 无源域适应, 实时目标检测, YOLO, 双头检测器, 伪标签融合  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/](https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/)  
 
 ## 一句话总结
 本文在 YOLOv10（首个 NMS-free 双头检测器）上构建了实时无源域适应目标检测框架 RT-SFOD，提出双头伪标签融合（DHF）恢复 O2O 头漏检物体同时保持高精度，以及多尺度自适应表征多样化损失（MARD）对抗域偏移导致的特征秩退化，在四个域偏移基准上以 1.3 倍推理速度、~2 倍参数压缩实现 1.4-3.5% mAP 提升。

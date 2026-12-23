@@ -13,13 +13,17 @@ tags:
   - "收敛速率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factorized AdaBoost.MH Achieves the Same Convergence Rate as AdaBoost.MH
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.01091](https://arxiv.org/abs/2608.01091)  
 **OpenReview**: [https://openreview.net/forum?id=a13x7esw55](https://openreview.net/forum?id=a13x7esw55)  
 **领域**: 学习理论  
-**关键词**: 多分类提升, AdaBoost.MH, 分解式弱分类器, 极小极大组合界, 收敛速率
+**关键词**: 多分类提升, AdaBoost.MH, 分解式弱分类器, 极小极大组合界, 收敛速率  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/](https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/)  
 
 ## 一句话总结
 本文精确刻画了决定 Factorized AdaBoost.MH 诱导二分类总权重下界的极小极大组合量 $\mathfrak{W}_{n,K}=C_{\min\{n+1,K\}}\in(1/3,1]$，从而证明分解式 AdaBoost.MH 在相同弱学习假设下仅需 $\lceil 18\log(nK)/\delta^2 \rceil + 1$ 轮即可收敛，与原始 AdaBoost.MH 具有同阶收敛速率，彻底消除了前人界中与样本数 $n$ 或类别数 $K$ 相关的额外退化因子。

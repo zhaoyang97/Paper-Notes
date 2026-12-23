@@ -13,13 +13,17 @@ tags:
   - "多模态医学影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Medical Image Segmentation: A Benchmark Dataset and Baseline
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.12814](https://arxiv.org/abs/2411.12814)  
 **代码**: [https://github.com/uni-medical/IMIS-Bench](https://github.com/uni-medical/IMIS-Bench)  
 **领域**: 医学图像 / 交互式分割  
-**关键词**: 交互式医学图像分割, 大规模数据集, SAM微调, 密集标注, 多模态医学影像
+**关键词**: 交互式医学图像分割, 大规模数据集, SAM微调, 密集标注, 多模态医学影像  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/)  
 
 ## 一句话总结
 本文提出 IMed-361M，一个包含 640 万张图像和 3.61 亿个 mask（平均每张 56 个）的大规模交互式医学图像分割基准数据集，覆盖 14 种成像模态和 204 个分割目标，并基于此开发了支持点击、边框、文本及组合交互的 IMIS 基线网络，在多个场景下超越现有视觉基础模型。

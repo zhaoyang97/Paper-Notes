@@ -13,13 +13,17 @@ tags:
   - "CDLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Diffusion Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00161](https://arxiv.org/abs/2605.00161)  
 **代码**: 无（论文中未公开仓库）  
 **领域**: 扩散语言模型 / 离散生成；few-step text generation；consistency training  
-**关键词**: Masked Diffusion、Multi-Path Discrete Consistency、posterior bridge、teacher-free distillation、CDLM
+**关键词**: Masked Diffusion、Multi-Path Discrete Consistency、posterior bridge、teacher-free distillation、CDLM  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/](https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/)  
 
 ## 一句话总结
 本文指出离散扩散没有连续域 probability-flow ODE 的对应物，因此无法直接做 consistency model；作者提出用**精确闭式 posterior bridge** 作为离散域的"随机版 PF-ODE 替代品"，构造 Multi-Path Discrete Consistency (MPDC) 训练目标，要求 denoiser 在多条 stochastic bridge 路径上的预测在期望上一致，从而单阶段、teacher-free 地训出可在 2-3 步生成高质量文本的 Consistent Diffusion Language Model (CDLM)，在 unconditional / conditional 文本生成上达到 SOTA、对 AR 模型最高 $32\times$ 加速。

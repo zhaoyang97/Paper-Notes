@@ -13,13 +13,17 @@ tags:
   - "危机式使用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Students Don't Use LLMs Like You Wish They Did
 
 **会议**: ACL2026  
 **arXiv**: [2604.23486](https://arxiv.org/abs/2604.23486)  
 **代码**: 无公开代码  
 **领域**: LLM 其他  
-**关键词**: 教育AI, 对话评估, 学习导向, 支架抵抗, 危机式使用
+**关键词**: 教育AI, 对话评估, 学习导向, 支架抵抗, 危机式使用  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/](https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/)  
 
 ## 一句话总结
 这篇论文提出 6 个面向教育 AI 对话的可计算行为指标，并在 500 段真实学生-AI 对话中发现：学生常把本应促进学习的 LLM 工具用成答案提取器，且部署方式比系统设计或学生偏好更能决定这种错位。

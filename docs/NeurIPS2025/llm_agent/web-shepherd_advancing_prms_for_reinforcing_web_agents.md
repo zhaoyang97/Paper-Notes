@@ -13,13 +13,17 @@ tags:
   - "网页导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web-Shepherd: Advancing PRMs for Reinforcing Web Agents
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.15277](https://arxiv.org/abs/2505.15277)  
 **代码**: 有  
 **领域**: Agent  
-**关键词**: process reward model, Web Agent, Checklist-based Evaluation, Step-level Reward, 网页导航
+**关键词**: process reward model, Web Agent, Checklist-based Evaluation, Step-level Reward, 网页导航  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/](https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/)  
 
 ## 一句话总结
 提出首个针对网页导航的过程奖励模型 Web-Shepherd，通过检查清单分解任务目标为可评估的子目标，3B/8B 模型在轨迹准确率上碾压 GPT-4o（85% vs 10%），同时成本仅为 1/10，使网页 Agent 的强化学习和推理时搜索变得实际可行。

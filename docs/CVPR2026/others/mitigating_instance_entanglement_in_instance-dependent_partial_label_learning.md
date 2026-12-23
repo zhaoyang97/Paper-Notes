@@ -12,13 +12,17 @@ tags:
   - "Weakly Supervised Classification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/mitigating_instance_entanglement_in_instance-dependent_partial_label_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mitigating_instance_entanglement_in_instance-dependent_partial_label_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Instance Entanglement in Instance-Dependent Partial Label Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2603.04825](https://arxiv.org/abs/2603.04825)  
 **代码**: [RyanZhaoIc/CAD](https://github.com/RyanZhaoIc/CAD)  
 **领域**: others (弱监督学习 / 偏标签学习)  
-**关键词**: Partial Label Learning, Instance Entanglement, Class-specific Augmentation, Contrastive Learning, Weakly Supervised Classification
+**关键词**: Partial Label Learning, Instance Entanglement, Class-specific Augmentation, Contrastive Learning, Weakly Supervised Classification  
+**网页版**: [https://papernotes.org/CVPR2026/others/mitigating_instance_entanglement_in_instance-dependent_partial_label_learning/](https://papernotes.org/CVPR2026/others/mitigating_instance_entanglement_in_instance-dependent_partial_label_learning/)  
 
 ## 一句话总结
 针对实例依赖偏标签学习 (ID-PLL) 中相似类别实例因特征和候选标签重叠导致的"实例纠缠"问题，提出 CAD 框架，通过类别特定增强的类内对齐和加权惩罚损失的类间分离，双管齐下缓解类混淆。

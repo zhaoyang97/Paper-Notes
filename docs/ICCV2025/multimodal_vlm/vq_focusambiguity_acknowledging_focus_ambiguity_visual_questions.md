@@ -13,13 +13,17 @@ tags:
   - "VQA基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-FocusAmbiguity: Acknowledging Focus Ambiguity in Visual Questions
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.02201](https://arxiv.org/abs/2501.02201)  
 **代码**: [https://vizwiz.org/tasks-and-datasets/focus-ambiguity-in-visual-questions/](https://vizwiz.org/tasks-and-datasets/focus-ambiguity-in-visual-questions/)  
 **领域**: 多模态VLM  
-**关键词**: 视觉问答, 焦点歧义, 视觉定位, 歧义检测, VQA基准
+**关键词**: 视觉问答, 焦点歧义, 视觉定位, 歧义检测, VQA基准  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/](https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/)  
 
 ## 一句话总结
 首次关注VQA中的"焦点歧义"问题——当问题中的语言可以指向图像中多个合理区域时，构建了5500个样本的VQ-FocusAmbiguity数据集，为歧义感知VQA系统的开发奠定基础。

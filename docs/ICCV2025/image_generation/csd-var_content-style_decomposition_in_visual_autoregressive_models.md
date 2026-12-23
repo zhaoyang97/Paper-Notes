@@ -13,13 +13,17 @@ tags:
   - "多尺度表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSD-VAR: Content-Style Decomposition in Visual Autoregressive Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.13984](https://arxiv.org/abs/2507.13984)  
 **代码**: 无  
 **领域**: Image Generation  
-**关键词**: 内容风格分解, 视觉自回归模型, 文本反演, 个性化生成, 多尺度表征
+**关键词**: 内容风格分解, 视觉自回归模型, 文本反演, 个性化生成, 多尺度表征  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/](https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/)  
 
 ## 一句话总结
 

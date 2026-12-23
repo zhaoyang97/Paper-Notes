@@ -13,6 +13,9 @@ tags:
   - "因果证据优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gcfRiRJYFa](https://openreview.net/forum?id=gcfRiRJYFa)  
 **代码**: [https://github.com/NL2G/VisExMEM](https://github.com/NL2G/VisExMEM)  
 **领域**: 多模态VLM  
-**关键词**: 图文对齐评测, 视觉证据定位, 原子声明验证, 可解释多模态指标, 因果证据优化
+**关键词**: 图文对齐评测, 视觉证据定位, 原子声明验证, 可解释多模态指标, 因果证据优化  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/](https://papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/)  
 
 ## 一句话总结
 提出无参考多模态图文对齐评测指标 VisExMEM，通过「原子声明分解→局部视觉证据定位→声明级验证聚合→事后绑定解释」与三阶段渐进训练（多任务 SFT + 反事实精炼 + 证据感知 GDPO），在 8 个基准上以 9B 开源模型超越 VQAScore 11.7 分并逼近 GPT-5.6 Sol，同时发布支持全局与声明级双层评测的 AGITA-Bench。

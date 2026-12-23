@@ -14,12 +14,16 @@ tags:
   - "自反思生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lavida-O: Elastic Large Masked Diffusion Models for Unified Multimodal Understanding and Generation
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/adobe-research/LaVida-O](https://github.com/adobe-research/LaVida-O)  
 **领域**: 统一多模态模型 / 掩码扩散模型  
 **关键词**: 掩码扩散模型, 统一多模态, Elastic-MoT, 图像编辑, 目标定位, 自反思生成  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/](https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/)  
 
 ## 一句话总结
 Lavida-O 用一个掩码扩散模型（MDM）同时打通图像理解、目标定位、图像编辑和 1024px 高清文生图，靠"弹性混合专家"架构把 8B 理解分支和 2.4B 轻量生成分支高效拼起来，再引入规划与自反思机制让"会理解"反哺"会生成"，在 RefCOCO、GenEval、ImgEdit 上全面超过 Qwen2.5-VL 和 FluxKontext。

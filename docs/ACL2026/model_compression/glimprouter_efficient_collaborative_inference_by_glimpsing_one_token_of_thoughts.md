@@ -13,13 +13,17 @@ tags:
   - "Aha Moment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlimpRouter: Efficient Collaborative Inference by Glimpsing One Token of Thoughts
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05110](https://arxiv.org/abs/2601.05110)  
 **代码**: https://github.com/Zengwh02/GlimpRouter  
 **领域**: 模型协同推理 / 大模型加速 / 推理效率  
-**关键词**: 协同推理, 推测解码, step-wise routing, 初始 token 熵, Aha Moment
+**关键词**: 协同推理, 推测解码, step-wise routing, 初始 token 熵, Aha Moment  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/](https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/)  
 
 ## 一句话总结
 本文提出 **GlimpRouter**：在 step 级 LRM 协同推理中，先让小模型只解码每个推理步的"第一个 token"，用它的熵 $\mathbf{H}_{\text{init}}$ 估计该步难度，低则小模型续写、高则切换到大模型；training-free，无需大模型 verifier，在 AIME25 上比独立大模型准确率 +10.7% 同时延迟 −25.9%，且与 token-level Speculative Decoding 正交叠加。

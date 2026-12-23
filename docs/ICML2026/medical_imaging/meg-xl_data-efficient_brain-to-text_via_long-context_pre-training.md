@@ -13,13 +13,17 @@ tags:
   - "masked token prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02494](https://arxiv.org/abs/2602.02494)  
 **代码**: 已开源（论文声明 release code + weights）  
 **领域**: 脑机接口 / 神经解码 / 基础模型  
-**关键词**: 脑到文本, 长上下文预训练, MEG, criss-cross attention, masked token prediction
+**关键词**: 脑到文本, 长上下文预训练, MEG, criss-cross attention, masked token prediction  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/](https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/)  
 
 ## 一句话总结
 MEG-XL 用 2.5 分钟（191k token）的 MEG 上下文做 mask token 预训练（比此前长 5–300×），再微调到 50 词的脑到文本任务上，仅用 1 小时数据就达到 SOTA 监督方法 50 小时的解码精度，并显著超过所有 brain foundation models。

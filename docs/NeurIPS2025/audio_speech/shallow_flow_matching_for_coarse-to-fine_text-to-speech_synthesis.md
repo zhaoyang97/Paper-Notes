@@ -13,13 +13,17 @@ tags:
   - "ODE求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shallow Flow Matching for Coarse-to-Fine Text-to-Speech Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12226](https://arxiv.org/abs/2505.12226)  
 **代码**: [有](https://ydqmkkx.github.io/SFMDemo/)  
 **领域**: 3D视觉  
-**关键词**: Flow Matching, TTS, 粗到细生成, 浅层推理, ODE求解
+**关键词**: Flow Matching, TTS, 粗到细生成, 浅层推理, ODE求解  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/](https://papernotes.org/NeurIPS2025/audio_speech/shallow_flow_matching_for_coarse-to-fine_text-to-speech_synthesis/)  
 
 ## 一句话总结
 

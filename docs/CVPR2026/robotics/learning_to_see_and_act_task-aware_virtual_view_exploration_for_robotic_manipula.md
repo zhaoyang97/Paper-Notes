@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.05186](https://arxiv.org/abs/2508.05186)  
 **代码**: [有](https://github.com/) (TAVP)  
 **领域**: 机器人/具身智能  
-**关键词**: 视角探索, 多任务操作, Mixture-of-Experts, 虚拟视图渲染, 强化学习
+**关键词**: 视角探索, 多任务操作, Mixture-of-Experts, 虚拟视图渲染, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/](https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/)  
 
 ## 一句话总结
 

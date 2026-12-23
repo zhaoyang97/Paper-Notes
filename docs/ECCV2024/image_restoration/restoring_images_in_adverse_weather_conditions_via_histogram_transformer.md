@@ -12,13 +12,17 @@ tags:
   - "Pearson correlation loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restoring Images in Adverse Weather Conditions via Histogram Transformer
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.10172](https://arxiv.org/abs/2407.10172)  
 **代码**: [GitHub（已开源）](https://github.com/sunshangquan/Histoformer)  
 **领域**: 图像恢复 / 恶劣天气去除  
-**关键词**: image restoration, adverse weather removal, histogram self-attention, dynamic-range convolution, Pearson correlation loss
+**关键词**: image restoration, adverse weather removal, histogram self-attention, dynamic-range convolution, Pearson correlation loss  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/](https://papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)  
 
 ## 一句话总结
 

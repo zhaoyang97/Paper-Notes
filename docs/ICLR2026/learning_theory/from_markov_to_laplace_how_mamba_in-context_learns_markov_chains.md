@@ -15,13 +15,17 @@ tags:
   - "表示能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Markov to Laplace: How Mamba In-Context Learns Markov Chains
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kmK3WSCOCT](https://openreview.net/forum?id=kmK3WSCOCT)  
 **代码**: https://github.com/Bond1995/Markov-Mamba  
 **领域**: 学习理论 / 状态空间模型 / 上下文学习  
-**关键词**: Mamba, 上下文学习, Markov 链, Laplacian 平滑, 卷积, 表示能力
+**关键词**: Mamba, 上下文学习, Markov 链, Laplacian 平滑, 卷积, 表示能力  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/](https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/)  
 
 ## 一句话总结
 本文用「随机 Markov 链上的上下文学习」当显微镜，证明并实证：哪怕只有单层、单头的 Mamba（Selective SSM），也能在上下文里学到 Bayes 与 minimax 双重最优的 add-$\beta$（Laplacian 平滑）计数估计器——而其中真正起决定性作用的不是门控或非线性，而是**卷积**；作者进一步给出可精确复现该估计器的构造性证明，以及任何递归架构都逃不掉的 $\Omega(2^k)$ 隐状态维度下界。

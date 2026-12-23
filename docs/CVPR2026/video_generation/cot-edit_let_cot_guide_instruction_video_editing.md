@@ -13,6 +13,9 @@ tags:
   - "扩散编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-Edit: Let CoT Guide Instruction Video Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/flying-sky999/CoTEdit  
 **领域**: 视频生成 / 指令视频编辑  
 **关键词**: 指令视频编辑, Chain-of-Thought, MLLM 规划器, 框引导掩码, 扩散编辑  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/](https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/)  
 
 ## 一句话总结
 针对纯文本指令视频编辑在复杂场景里"找不准目标、加物体不合物理"的问题，本文提出 Plan–Guide–Edit 三段式框架——先用带 CoT 的多模态大模型把指令"翻译"成一串关键帧边界框 + 增强指令，再用框约束的掩码分支把空间先验落成时序一致的掩码，最后由扩散编辑器融合掩码、增强指令和视频特征完成编辑，在物理合理性、空间关系等维度全面超过现有开源 baseline。

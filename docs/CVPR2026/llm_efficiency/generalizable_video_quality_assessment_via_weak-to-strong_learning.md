@@ -13,13 +13,17 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Video Quality Assessment via Weak-to-Strong Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2505.03631](https://arxiv.org/abs/2505.03631)  
 **代码**: https://github.com/clh124/W2S-VQA (有)  
 **领域**: LLM效率 / 视频质量评估 / 弱监督  
-**关键词**: 视频质量评估, 弱到强泛化, 学习排序, 伪标签, OOD 泛化
+**关键词**: 视频质量评估, 弱到强泛化, 学习排序, 伪标签, OOD 泛化  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/](https://papernotes.org/CVPR2026/llm_efficiency/generalizable_video_quality_assessment_via_weak-to-strong_learning/)  
 
 ## 一句话总结
 不依赖任何人工打分标签，用现成 VQA 模型当"弱老师"去监督一个高容量多模态大模型"强学生"，再把学生回收成下一轮老师做迭代，最终在域内持平、在 OOD 上大幅超越所有老师，把 VQA 的 OOD 整体 SRCC 从 0.59 推到 0.745。

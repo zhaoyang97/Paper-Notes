@@ -13,6 +13,9 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELV-Halluc: Benchmarking Semantic Aggregation Hallucinations in Video Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hlsv02/ELV-Halluc  
 **领域**: 视频理解 / 多模态VLM  
 **关键词**: 视频幻觉, 语义聚合幻觉, 评测基准, 对抗式问答, DPO  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/](https://papernotes.org/CVPR2026/video_understanding/elv-halluc_benchmarking_semantic_aggregation_hallucinations_in_video_understandi/)  
 
 ## 一句话总结
 本文提出"语义聚合幻觉（SAH）"这一被忽视的视频幻觉类型——模型每一帧都看对了，却在跨事件聚合时把语义张冠李戴——并构建首个针对它的基准 ELV-Halluc（348 个多事件视频、对抗三元组问答），系统评测 19 个 MLLM，证明 SAH 随语义复杂度上升，并用改进位置编码 + 8K 对抗对 DPO 把 SAH Ratio 最多降 27.7%。

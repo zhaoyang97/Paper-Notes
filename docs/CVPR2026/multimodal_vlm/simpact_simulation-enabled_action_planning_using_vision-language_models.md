@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.05955](https://arxiv.org/abs/2512.05955)  
 **代码**: 无（coming soon）  
 **领域**: 多模态VLM / 机器人操作  
-**关键词**: 仿真推理, 视觉语言模型, 动作规划, 物理推理, 机器人操作
+**关键词**: 仿真推理, 视觉语言模型, 动作规划, 物理推理, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/simpact_simulation-enabled_action_planning_using_vision-language_models/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LLM safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewrite to Jailbreak: Discover Learnable and Transferable Implicit Harmfulness Instruction
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11084](https://arxiv.org/abs/2502.11084)  
 **代码**: [GitHub](https://github.com/ythuang02/R2J/)  
 **领域**: AI安全 / LLM对齐  
-**关键词**: jailbreak attack, rewriting, transferable attack, black-box, LLM safety
+**关键词**: jailbreak attack, rewriting, transferable attack, black-box, LLM safety  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/](https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/)  
 
 ## 一句话总结
 提出 R2J（Rewrite to Jailbreak），一种可学习、可迁移的黑盒越狱方法——通过迭代训练 attacker LLM 学习改写有害指令（仅改措辞不改意图），相比 GCG/AutoDAN 等方法攻击成功率提高 20%+，且无额外前缀/后缀，更隐蔽且跨模型可迁移。

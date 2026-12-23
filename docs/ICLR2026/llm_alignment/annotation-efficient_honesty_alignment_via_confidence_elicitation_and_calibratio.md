@@ -13,13 +13,17 @@ tags:
   - "AUROC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annotation-Efficient Honesty Alignment via Confidence Elicitation and Calibration
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cW6oDsPobl](https://openreview.net/forum?id=cW6oDsPobl)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / LLM诚实性  
-**关键词**: 诚实对齐, 置信度校准, 自一致性, 标注高效, AUROC
+**关键词**: 诚实对齐, 置信度校准, 自一致性, 标注高效, AUROC  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/](https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/)  
 
 ## 一句话总结
 这篇论文把"诚实对齐"（让 LLM 在回答前就准确说出自己有多大把握）拆成"引出-再-校准"两阶段：先用免标注的自一致性信号教模型把内在置信"说出来"，再用极少量（~1k 条，约 0.18% 全量）正确性标注把这个置信校准到真实准确率上，配套发布了 56 万训练样本的 HonestyBench，使得只用 1k 标注就能达到全量监督 98% 的对齐效果。

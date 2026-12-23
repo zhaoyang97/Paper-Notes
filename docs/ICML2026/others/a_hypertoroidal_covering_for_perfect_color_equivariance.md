@@ -12,6 +12,9 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Hypertoroidal Covering for Perfect Color Equivariance
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 论文未提供代码  
 **领域**: 计算机视觉 / 颜色等变 / 鲁棒分类  
 **关键词**: 颜色等变、群卷积、拓扑覆盖、HSL 颜色空间、分布外泛化  
+**网页版**: [https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/](https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/)  
 
 ## 一句话总结
 这篇论文用双覆盖把 HSL 中本来是区间值的饱和度和亮度提升到圆群上，构造 $\mathbb{T}^3$CEN，使网络对 hue、saturation、luminance shift 都能实现精确颜色等变，并在颜色偏移和医学图像等任务上提升鲁棒性。

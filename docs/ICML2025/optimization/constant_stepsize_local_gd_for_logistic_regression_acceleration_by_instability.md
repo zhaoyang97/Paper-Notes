@@ -14,13 +14,17 @@ tags:
   - "联邦学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant Stepsize Local GD for Logistic Regression: Acceleration by Instability
 
 **会议**: ICML2025  
 **arXiv**: [2506.13974](https://arxiv.org/abs/2506.13974)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: Local GD, 逻辑回归, 分布式优化, 大步长, 稳定性边缘, 联邦学习
+**关键词**: Local GD, 逻辑回归, 分布式优化, 大步长, 稳定性边缘, 联邦学习  
+**网页版**: [https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/](https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/)  
 
 ## 一句话总结
 证明了 Local GD 在分布式逻辑回归问题上可以使用**任意正步长** $\eta > 0$ 收敛，且通过允许初始不稳定阶段的非单调目标下降，可实现比现有凸优化最坏情况下界更快的 $\widetilde{\mathcal{O}}(M/(\gamma^5 R^2))$ 收敛速率。

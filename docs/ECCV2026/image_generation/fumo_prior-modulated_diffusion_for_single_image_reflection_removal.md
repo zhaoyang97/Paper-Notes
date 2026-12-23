@@ -13,6 +13,9 @@ tags:
   - "门控机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/fumo_prior-modulated_diffusion_for_single_image_reflection_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/fumo_prior-modulated_diffusion_for_single_image_reflection_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FUMO: Prior-Modulated Diffusion for Single Image Reflection Removal
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Lucious-Desmon/FUMO](https://github.com/Lucious-Desmon/FUMO)  
 **领域**: 图像恢复 / 扩散模型  
 **关键词**: 单图像反射去除, 扩散模型, 先验调制, 粗到细恢复, 门控机制  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/fumo_prior-modulated_diffusion_for_single_image_reflection_removal/](https://papernotes.org/ECCV2026/image_generation/fumo_prior-modulated_diffusion_for_single_image_reflection_removal/)  
 
 ## 一句话总结
 

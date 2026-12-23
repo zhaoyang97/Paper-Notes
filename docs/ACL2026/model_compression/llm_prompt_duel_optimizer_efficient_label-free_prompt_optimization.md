@@ -13,13 +13,17 @@ tags:
   - "Thompson采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.13907](https://arxiv.org/abs/2510.13907)  
 **代码**: [GitHub](https://github.com/meta-llama/prompt-ops)  
 **领域**: 模型压缩  
-**关键词**: 自动提示优化、无标签优化、决斗老虎机、LLM评判、Thompson采样
+**关键词**: 自动提示优化、无标签优化、决斗老虎机、LLM评判、Thompson采样  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/](https://papernotes.org/ACL2026/model_compression/llm_prompt_duel_optimizer_efficient_label-free_prompt_optimization/)  
 
 ## 一句话总结
 将无标签提示优化形式化为决斗老虎机（dueling bandit）问题，提出 Prompt Duel Optimizer (PDO)，通过 Double Thompson Sampling 高效选择信息量最大的提示对进行比较，结合 top-performer 变异策略扩展搜索空间，在 BBH 和 MS MARCO 上以更少的 judge 调用次数找到更强提示。

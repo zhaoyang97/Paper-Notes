@@ -15,13 +15,17 @@ tags:
   - "SVD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Olica: Efficient Structured Pruning of Large Language Models without Retraining
 
 **会议**: ICML2025  
 **arXiv**: [2506.08436](https://arxiv.org/abs/2506.08436)  
 **代码**: [BetterTMrR/LLM-Olica](https://github.com/BetterTMrR/LLM-Olica)  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, LLM压缩, 正交分解, 线性校准, 无需重训练, PCA, SVD
+**关键词**: 结构化剪枝, LLM压缩, 正交分解, 线性校准, 无需重训练, PCA, SVD  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/](https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/)  
 
 ## 一句话总结
 提出 Olica 框架，通过对 MHA 层矩阵乘积做正交分解（PCA/SVD）并对 FFN 层做线性校准（岭回归闭式解 + 低秩近似），实现 LLM 结构化剪枝无需重训练，仅需 256 样本、3GB 显存、7 分钟即可完成 LLaMA-7B 剪枝且性能优于需要重训练的方法。

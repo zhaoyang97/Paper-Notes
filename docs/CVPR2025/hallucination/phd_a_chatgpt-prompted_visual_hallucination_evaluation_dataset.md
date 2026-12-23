@@ -13,13 +13,17 @@ tags:
   - "二值VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset
 
 **会议**: CVPR 2025  
 **arXiv**: [2403.11116](https://arxiv.org/abs/2403.11116)  
 **代码**: [https://github.com/jiazhen-code/PhD](https://github.com/jiazhen-code/PhD)  
 **领域**: 幻觉检测  
-**关键词**: 视觉幻觉, 多模态大语言模型, 评估基准, ChatGPT辅助构建, 二值VQA
+**关键词**: 视觉幻觉, 多模态大语言模型, 评估基准, ChatGPT辅助构建, 二值VQA  
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/](https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/)  
 
 ## 一句话总结
 

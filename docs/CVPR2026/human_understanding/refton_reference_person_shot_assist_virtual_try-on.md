@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefTon: Reference Person Shot Assist Virtual Try-on
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.00956](https://arxiv.org/abs/2511.00956)  
 **代码**: [https://github.com/360CVGroup/RefTon](https://github.com/360CVGroup/RefTon)  
 **领域**: 人体理解  
-**关键词**: 虚拟试穿, 参考图像引导, Flux-Kontext, 无遮罩试穿, 扩散模型
+**关键词**: 虚拟试穿, 参考图像引导, Flux-Kontext, 无遮罩试穿, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/](https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/)  
 
 ## 一句话总结
 本文提出 RefTon，一个基于 Flux-Kontext 的人对人虚拟试穿框架，通过引入额外参考图像（其他人穿着目标服装的照片）来提供更准确的服装细节信息，同时通过两阶段训练策略和缩放位置索引机制实现了无需辅助条件（如 DensePose、分割掩码）的端到端试穿，在 VITON-HD 和 DressCode 上达到 SOTA。

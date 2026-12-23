@@ -13,13 +13,17 @@ tags:
   - "开放语义场景合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayoutVLM: Differentiable Optimization of 3D Layout via Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02193](https://arxiv.org/abs/2412.02193)  
 **代码**: [Project Page](https://ai.stanford.edu/~sunfanyun/layoutvlm/)  
 **领域**: 多模态VLM  
-**关键词**: 3D布局生成、可微分优化、空间关系、VLM空间推理、开放语义场景合成
+**关键词**: 3D布局生成、可微分优化、空间关系、VLM空间推理、开放语义场景合成  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/)  
 
 ## 一句话总结
 

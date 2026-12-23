@@ -13,13 +13,17 @@ tags:
   - "解耦表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Instance-Adaptive Low-Rank Orthogonal Subspaces for Clothes-Changing Person Re-Identification
 
 **会议**: ICML2026  
 **arXiv**: [2606.11661](https://arxiv.org/abs/2606.11661)  
 **代码**: 未公开  
 **领域**: 人体理解 / 行人重识别  
-**关键词**: 换衣行人重识别, 低秩子空间, 视觉语言模型, 正交投影, 解耦表示
+**关键词**: 换衣行人重识别, 低秩子空间, 视觉语言模型, 正交投影, 解耦表示  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/](https://papernotes.org/ICML2026/human_understanding/learning_instance-adaptive_low-rank_orthogonal_subspaces_for_clothes-changing_pe/)  
 
 ## 一句话总结
 把"衣服"这个语义概念显式建模成一个 **实例自适应的低秩子空间**（用 CLIP 文本描述的 SVD 主成分初始化、再靠图像 patch 的 cross-attention 精修），然后用几何约束强制身份特征与该子空间严格正交，从而在不用对抗训练的情况下做到换衣行人重识别的 SOTA（PRCC +5.9% Rank-1）。

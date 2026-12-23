@@ -13,13 +13,17 @@ tags:
   - "任务干扰"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/tag-moe_task-aware_gating_for_unified_generative_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tag-moe_task-aware_gating_for_unified_generative_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAG-MoE: Task-Aware Gating for Unified Generative Mixture-of-Experts
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.08881](https://arxiv.org/abs/2601.08881)  
 **代码**: [项目主页](https://yuci-gpt.github.io/TAG-MoE/)  
 **领域**: 图像生成 / 扩散模型 / 图像编辑  
-**关键词**: 混合专家, 任务感知路由, 统一图像生成编辑, 扩散Transformer, 任务干扰
+**关键词**: 混合专家, 任务感知路由, 统一图像生成编辑, 扩散Transformer, 任务干扰  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/tag-moe_task-aware_gating_for_unified_generative_mixture-of-experts/](https://papernotes.org/CVPR2026/image_generation/tag-moe_task-aware_gating_for_unified_generative_mixture-of-experts/)  
 
 ## 一句话总结
 

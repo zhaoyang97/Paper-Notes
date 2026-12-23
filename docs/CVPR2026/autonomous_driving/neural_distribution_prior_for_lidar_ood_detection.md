@@ -13,13 +13,17 @@ tags:
   - "分布先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Distribution Prior for LiDAR Out-of-Distribution Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.09232](https://arxiv.org/abs/2604.09232)  
 **代码**: [https://cs-lzz.github.io/ndp-demo](https://cs-lzz.github.io/ndp-demo)  
 **领域**: 自动驾驶/安全感知  
-**关键词**: OOD检测, LiDAR感知, 类别不平衡, Perlin噪声, 分布先验
+**关键词**: OOD检测, LiDAR感知, 类别不平衡, Perlin噪声, 分布先验  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/](https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/)  
 
 ## 一句话总结
 

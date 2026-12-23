@@ -13,6 +13,9 @@ tags:
   - "对话模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Simulate Standardized Patients via Agent Coevolution
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ZJUMAI/EvoPatient](https://github.com/ZJUMAI/EvoPatient)  
 **领域**: 医疗NLP  
 **关键词**: 标准化病人, 多智能体协同进化, 医学教育, 角色扮演, 对话模拟  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/](https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/)  
 
 ## 一句话总结
 EvoPatient 提出了一个多智能体协同进化框架，通过患者 Agent 和医生 Agent 之间的自主模拟对话，让 LLM 无需人工监督即可学会模拟标准化病人（SP），在需求对齐度上超过现有推理方法 10%+。

@@ -13,13 +13,17 @@ tags:
   - "序贯蒙特卡洛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Estimation of Transduced Language Models
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.27428](https://arxiv.org/abs/2608.27428)  
 **OpenReview**: [https://openreview.net/forum?id=NFRnhbCokv](https://openreview.net/forum?id=NFRnhbCokv)  
 **领域**: LLM 其他  
-**关键词**: 转换语言模型, 无偏估计, 无放回采样, 束求和, 序贯蒙特卡洛
+**关键词**: 转换语言模型, 无偏估计, 无放回采样, 束求和, 序贯蒙特卡洛  
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/](https://papernotes.org/ICLR2027/llm_nlp/stochastic_estimation_of_transduced_language_models/)  
 
 ## 一句话总结
 本文用带 Horvitz–Thompson 重加权的自适应预算无放回采样（SWOR）替换转换语言模型（TLM）束求和中的确定性阈值剪枝，在理论上证明了目标前缀概率估计的无偏性与几乎必然停机性，在 WikiText-2 文本与 DNA 到氨基酸转换任务上显著改善了计算-方差前沿并将长序列计算时间压缩数个数量级。

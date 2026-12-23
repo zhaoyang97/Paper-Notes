@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sequential Tools: A Unified VLM Agent System for Photographic Post-Processing via Dynamic Multi-Expert Fusion
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM / Agent / 图像恢复  
 **关键词**: VLM Agent, 图像恢复, LoRA 融合, DPO, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/)  
 
 ## 一句话总结
 让一个 VLM 当"大脑"诊断图像里耦合的多种退化、给每种退化分配一个权重，再把对应的专家 LoRA 按权重一次性融进扩散骨干，**单次前向**就完成"去雨+去雾+去模糊"的协同修复——既避开 all-in-one 模型的泛化不足，又躲开 agentic 方法串行调用工具导致的误差累积。

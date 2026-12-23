@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do Unlearnable Examples Work: A Novel Perspective of Mutual Information
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.03725](https://arxiv.org/abs/2603.03725)  
 **代码**: [github.com/hala64/mi-ue](https://github.com/hala64/mi-ue)  
 **领域**: 安全  
-**关键词**: 不可学习样本, 互信息, 数据下毒, 协方差缩减, 隐私保护
+**关键词**: 不可学习样本, 互信息, 数据下毒, 协方差缩减, 隐私保护  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/](https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/)  
 
 ## 一句话总结
 

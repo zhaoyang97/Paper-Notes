@@ -13,13 +13,17 @@ tags:
   - "度量法检测器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Raw Detection Scores: Markov-Informed Calibration for Boosting Machine-Generated Text Detection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Lzwkeg2o2z](https://openreview.net/forum?id=Lzwkeg2o2z)  
 **代码**: https://github.com/tmlr-group/MRF_Calibration  
 **领域**: 机器生成文本检测 / AIGC 检测  
-**关键词**: MGT 检测, 分数校准, 马尔可夫随机场, 平均场近似, 度量法检测器
+**关键词**: MGT 检测, 分数校准, 马尔可夫随机场, 平均场近似, 度量法检测器  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/](https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/)  
 
 ## 一句话总结
 这篇论文指出主流"度量法"机器生成文本（MGT）检测器的 token 级分数会被 LLM 采样随机性污染，于是用马尔可夫随机场（MRF）刻画"相邻 token 分数相似、句首 token 分数不稳定"这两条规律，再通过平均场近似把它实现成一个只有 2×2 参数、可直接叠在任意现有检测器上的轻量迭代组件，在几乎不增加开销的前提下把各类基线检测器的 AUROC 大幅拉高（如 DetectGPT 在 Essay 上从 44% 提到 92%）。

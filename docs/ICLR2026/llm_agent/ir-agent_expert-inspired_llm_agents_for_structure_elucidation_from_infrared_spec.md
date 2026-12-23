@@ -14,6 +14,9 @@ tags:
   - "专家工作流模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IR-Agent: Expert-Inspired LLM Agents for Structure Elucidation from Infrared Spectra
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/HeewoongNoh/IR-Agent](https://github.com/HeewoongNoh/IR-Agent)  
 **领域**: LLM Agent / AI for Science（光谱分析）  
 **关键词**: 多智能体框架、红外光谱、分子结构解析、SMILES、检索增强、专家工作流模拟  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/](https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/)  
 
 ## 一句话总结
 把化学家解读红外光谱（IR）的专家流程拆成三个分工明确的 LLM 智能体——查吸收表抓局部官能团、检索相似谱图补全局骨架、最后整合推理排序候选结构，在真实实验 IR 谱上比单模型和单智能体都更准，且能零训练地吸收各种额外化学信息。

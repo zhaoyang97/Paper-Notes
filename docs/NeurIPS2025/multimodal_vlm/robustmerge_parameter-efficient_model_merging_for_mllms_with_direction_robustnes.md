@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobustMerge: Parameter-Efficient Model Merging for MLLMs with Direction Robustness
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.17159](https://arxiv.org/abs/2502.17159)  
 **代码**: [GitHub](https://github.com/AuroraZengfh/RobustMerge)  
 **领域**: 多模态VLM  
-**关键词**: 模型合并, LoRA, 参数高效微调, 方向鲁棒性, 多任务学习
+**关键词**: 模型合并, LoRA, 参数高效微调, 方向鲁棒性, 多任务学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/](https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/)  
 
 ## 一句话总结
 本文从低秩分解的角度揭示了参数高效模块合并中"方向鲁棒性"是关键因素（而非全参数合并中的符号冲突），提出RobustMerge通过互补参数自适应缩放和跨任务归一化维持奇异值方向稳定性，在多模态生成任务上平均提升3.4%（已见任务）和4.5%（未见任务）。

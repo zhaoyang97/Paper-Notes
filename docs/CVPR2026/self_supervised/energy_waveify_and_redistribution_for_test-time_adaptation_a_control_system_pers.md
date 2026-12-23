@@ -13,6 +13,9 @@ tags:
   - "概率流守恒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy Waveify and Redistribution for Test-Time Adaptation: A Control System Perspective
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/wongzbb/APT  
 **领域**: 自监督 / 测试时自适应（TTA）  
 **关键词**: 测试时自适应, 能量模型, 波动方程, 控制系统, 概率流守恒  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/](https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/)  
 
 ## 一句话总结
 把分类器输出的"能量"重新参数化为复值波（振幅=能量不确定性、相位=演化方向），用控制系统里的波动方程 + 概率流守恒来引导测试样本能量从高能区平滑流向低能区，从而在**不做任何 MCMC/Langevin 采样、也不访问源域数据**的前提下完成测试时自适应（TTA），自适应耗时只有 Top-3 基线的 1/3 ～ 1/7，且精度全面 SOTA。

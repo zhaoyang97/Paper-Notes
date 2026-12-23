@@ -13,13 +13,17 @@ tags:
   - "链式优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erase Diffusion: Empowering Object Removal Through Calibrating Diffusion Pathways (EraDiff)
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.07026](https://arxiv.org/abs/2503.07026)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 目标移除, 图像修复, 扩散路径校准, 自注意力修正, 链式优化
+**关键词**: 目标移除, 图像修复, 扩散路径校准, 自注意力修正, 链式优化  
+**网页版**: [https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/](https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/)  
 
 ## 一句话总结
 本文提出EraDiff，通过链式校正优化范式（CRO）建立从"含物体"到"纯背景"的渐进扩散路径，并用自校正注意力机制（SRA）在采样时抑制伪影，使扩散模型真正理解"擦除意图"，在OpenImages V5上取得SOTA的Local FID（3.799），在复杂真实场景中显著优于SD2-Inpaint和LaMa。

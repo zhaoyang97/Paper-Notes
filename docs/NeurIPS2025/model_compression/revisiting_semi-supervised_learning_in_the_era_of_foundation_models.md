@@ -13,13 +13,17 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Semi-Supervised Learning in the Era of Foundation Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09707](https://arxiv.org/abs/2503.09707)  
 **代码**: [https://github.com/OSU-MLB/SSL-Foundation-Models](https://github.com/OSU-MLB/SSL-Foundation-Models)  
 **领域**: 模型压缩  
-**关键词**: 半监督学习, 视觉基础模型, 参数高效微调, 伪标签集成, 自训练
+**关键词**: 半监督学习, 视觉基础模型, 参数高效微调, 伪标签集成, 自训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/](https://papernotes.org/NeurIPS2025/model_compression/revisiting_semi-supervised_learning_in_the_era_of_foundation_models/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "Energy-Efficient Vision"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Dynamics Self-Attention for Spiking Transformers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 脉冲神经网络 / 高能效视觉 Transformer  
 **关键词**: Spiking Neural Network, Spiking Transformer, Self-Attention, Local Receptive Field, Neuronal Dynamics, Energy-Efficient Vision  
+**网页版**: [https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/](https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/)  
 
 ## 一句话总结
 本文从「局部建模能力缺失」和「注意力矩阵存储开销大」两个角度剖析了脉冲自注意力（SSA）的瓶颈，提出 LRF-Dyn：先用局部感受野把局部偏置塞回 SSA 拉高精度，再借「充电-发放-复位」神经元动力学把注意力计算重写成只需存膜电位的递推形式，从而在显著降低推理显存的同时把脉冲 Transformer 的精度逼近 ANN。

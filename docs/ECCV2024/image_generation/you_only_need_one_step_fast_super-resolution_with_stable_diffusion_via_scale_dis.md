@@ -13,13 +13,17 @@ tags:
   - "快速推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Only Need One Step: Fast Super-Resolution with Stable Diffusion via Scale Distillation
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.17258](https://arxiv.org/abs/2401.17258)  
 **代码**: 无  
 **领域**: 图像复原  
-**关键词**: 单步超分辨率, 扩散模型蒸馏, 尺度蒸馏, Stable Diffusion, 快速推理
+**关键词**: 单步超分辨率, 扩散模型蒸馏, 尺度蒸馏, Stable Diffusion, 快速推理  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/](https://papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)  
 
 ## 一句话总结
 

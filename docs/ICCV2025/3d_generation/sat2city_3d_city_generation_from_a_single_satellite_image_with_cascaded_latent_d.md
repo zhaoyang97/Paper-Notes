@@ -13,13 +13,17 @@ tags:
   - "外观建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sat2City: 3D City Generation from A Single Satellite Image with Cascaded Latent Diffusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.04403](https://arxiv.org/abs/2507.04403)  
 **代码**: [ai4city-hkust/Sat2City](https://ai4city-hkust.github.io/Sat2City/)  
 **领域**: 3D生成与编辑  
-**关键词**: 城市级3D生成, 卫星图像, 稀疏体素网格, 级联潜扩散, 外观建模
+**关键词**: 城市级3D生成, 卫星图像, 稀疏体素网格, 级联潜扩散, 外观建模  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/](https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "CFG 增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAG: Tangential Amplifying Guidance for Hallucination-Resistant Sampling
 
 **会议**: ICML 2026  
 **arXiv**: [2510.04533](https://arxiv.org/abs/2510.04533)  
 **代码**: 有（论文中以 Project Page 形式给出）  
 **领域**: 幻觉检测  
-**关键词**: 切向放大、推理时引导、几何感知采样、幻觉抑制、CFG 增强
+**关键词**: 切向放大、推理时引导、几何感知采样、幻觉抑制、CFG 增强  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/](https://papernotes.org/ICML2026/hallucination/tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/)  
 
 ## 一句话总结
 TAG 把每一步扩散更新沿当前潜变量方向分解为"径向 + 切向"两个分量，只对切向分量额外乘一个 $\eta \ge 1$ 的放大系数，从一阶 Taylor 展开上证明这等价于单调提升对数似然增益，从而把样本拉向数据流形高密度区，几乎零额外算力地缓解扩散模型的语义幻觉。

@@ -13,13 +13,17 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distill on a Diet: Efficient Knowledge Distillation via Learnable Data Pruning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.25488](https://arxiv.org/abs/2606.25488)  
 **代码**: [https://github.com/yifanwu-victor/Distill-on-a-Diet](https://github.com/yifanwu-victor/Distill-on-a-Diet) (有)  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, 数据剪枝, 影响力函数, Beta 分布, 双层优化
+**关键词**: 知识蒸馏, 数据剪枝, 影响力函数, Beta 分布, 双层优化  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/](https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/)  
 
 ## 一句话总结
 本文提出 IF-Beta 框架, 用影响力函数(IF)作为无需重训的样本重要性评分器, 配合可学习的 Beta 分布采样策略, 通过特征空间双层优化高效搜索最优剪枝子集, 使学生在更少数据和算力下超越全量数据蒸馏的性能.

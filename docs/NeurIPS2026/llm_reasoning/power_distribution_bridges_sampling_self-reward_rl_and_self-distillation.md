@@ -13,6 +13,9 @@ tags:
   - "分布锐化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Power Distribution Bridges Sampling, Self-Reward RL, and Self-Distillation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.04542](https://arxiv.org/abs/2605.04542) [https://openreview.net/forum?id=AjW8i6kx9F](https://openreview.net/forum?id=AjW8i6kx9F)  
 **代码**: [https://github.com/tom4649/power-self-distillation](https://github.com/tom4649/power-self-distillation)  
 **领域**: 模型压缩  
-**关键词**: 幂分布, 自奖励强化学习, 自蒸馏, 幂采样, 分布锐化
+**关键词**: 幂分布, 自奖励强化学习, 自蒸馏, 幂采样, 分布锐化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/](https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/)  
 
 ## 一句话总结
 揭示幂分布是幂采样目标、自奖励 KL 正则化强化学习闭式最优解及离线自蒸馏教师分布的三者统一桥梁，提出将高代价推理采样摊销为离线监督微调的幂自蒸馏方法。

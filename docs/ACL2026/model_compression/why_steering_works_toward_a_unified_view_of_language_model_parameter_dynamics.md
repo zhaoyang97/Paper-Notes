@@ -13,13 +13,17 @@ tags:
   - "SPLIT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics
 
 **会议**: ACL2026  
 **arXiv**: [2602.02343](https://arxiv.org/abs/2602.02343)  
 **代码**: https://github.com/zjunlp/EasyEdit/blob/main/examples/SPLIT.md  
 **领域**: 模型控制 / 参数高效适配  
-**关键词**: Activation Steering、LoRA、动态权重、偏好-效用权衡、SPLIT
+**关键词**: Activation Steering、LoRA、动态权重、偏好-效用权衡、SPLIT  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/](https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/)  
 
 ## 一句话总结
 本文把局部权重微调、LoRA 和 activation steering 统一成“控制信号诱导的动态权重更新”，用 preference-utility log-odds 与 activation manifold 解释强控制会提升目标偏好但损害生成效用，并据此提出 SPLIT 训练目标，在三类干预形式上更好地兼顾偏好和效用。

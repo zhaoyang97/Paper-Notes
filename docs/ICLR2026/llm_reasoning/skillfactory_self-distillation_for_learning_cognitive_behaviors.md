@@ -13,13 +13,17 @@ tags:
   - "推理泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillFactory: Self-Distillation for Learning Cognitive Behaviors
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ttMLNXBWKY](https://openreview.net/forum?id=ttMLNXBWKY)  
 **代码**: https://github.com/Zayne-sprague/SkillFactory (有)  
 **领域**: LLM推理  
-**关键词**: 认知技能, 自蒸馏, 冷启动SFT, GRPO, 推理泛化
+**关键词**: 认知技能, 自蒸馏, 冷启动SFT, GRPO, 推理泛化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/](https://papernotes.org/ICLR2026/llm_reasoning/skillfactory_self-distillation_for_learning_cognitive_behaviors/)  
 
 ## 一句话总结
 SkillFactory 用基座模型自己采样的对错解 + 自我反思，重排成带 `<sample>`/`<reflect>`/`<verdict>` 标签的"银级"轨迹做 SFT，给模型预装"验证—重试"等认知技能，再用 GRPO 强化——不依赖更强教师模型，就能让 RL 后的模型在更难任务变体和跨域任务上更强、更抗遗忘。

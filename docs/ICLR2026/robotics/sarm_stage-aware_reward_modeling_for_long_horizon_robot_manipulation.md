@@ -13,6 +13,9 @@ tags:
   - "行为克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Website](https://qianzhong-chen.github.io/sarm.github.io/)  
 **代码**: 无（仅项目主页）  
 **领域**: 机器人 / 模仿学习 / 奖励建模  
-**关键词**: 阶段感知奖励模型, 长程操作, 可变形物体, 模仿学习, 行为克隆
+**关键词**: 阶段感知奖励模型, 长程操作, 可变形物体, 模仿学习, 行为克隆  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/](https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/)  
 
 ## 一句话总结
 针对长程、接触密集的可变形物体操作（以叠 T 恤为例），本文提出 SARM——用自然语言子任务标注把"帧索引进度标签"换成"语义对齐的进度标签"，训练一个"阶段估计 + 子任务进度估计"的双估计器奖励模型，再用它驱动奖励对齐的行为克隆（RA-BC）对示范做软筛选与重加权，最终在真实机器人上把叠 T 恤成功率从香草 BC 的 8%/0% 提到 83%/67%。

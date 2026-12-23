@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Image Captioning: Self-supervised Learning Agents for Spatially Coherent Image Descriptions
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.08531](https://arxiv.org/abs/2504.08531)  
 **代码**: [https://hsp-iit.github.io/embodied-captioning/](https://hsp-iit.github.io/embodied-captioning/)  
 **领域**: LLM Agent / 具身智能  
-**关键词**: 具身感知, 图像描述, 自监督学习, 伪标注, 对比学习
+**关键词**: 具身感知, 图像描述, 自监督学习, 伪标注, 对比学习  
+**网页版**: [https://papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/](https://papernotes.org/ICCV2025/llm_agent/embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/)  
 
 ## 一句话总结
 提出一个三阶段自监督框架，通过agent自主导航收集多视角观测、LLM共识机制生成伪标注、对比学习微调captioner，显著提升室内环境中同一物体跨视角描述的一致性和准确性。

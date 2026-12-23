@@ -13,13 +13,17 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding, Accelerating, and Improving MeanFlow Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Understanding_Accelerating_and_Improving_MeanFlow_Training_CVPR_2026_paper.html)  
 **代码**: https://github.com/seahl0119/ImprovedMeanFlow  
 **领域**: 图像生成 / 少步生成 / Flow Matching  
-**关键词**: MeanFlow, 少步生成, 瞬时速度, 平均速度, 训练动力学
+**关键词**: MeanFlow, 少步生成, 瞬时速度, 平均速度, 训练动力学  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/](https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/)  
 
 ## 一句话总结
 本文通过受控实验拆解 MeanFlow 同时学习"瞬时速度 $v$ 与平均速度 $u$"时的训练动力学，发现 $v$ 必须先建立、且小时间间隔 $\Delta t$ 的 $u$ 监督有利而大间隔有害，据此设计了"先加速 $v$ 形成 + 渐进式 $L_u$ 加权（小间隔优先逐步过渡到全间隔均衡）"的训练方案，在同样 DiT-XL 骨干上把 1-NFE ImageNet 256×256 的 FID 从 3.43 降到 2.87，并实现约 2.5× 的收敛加速。

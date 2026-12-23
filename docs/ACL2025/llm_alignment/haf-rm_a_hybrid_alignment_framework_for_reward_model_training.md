@@ -14,6 +14,9 @@ tags:
   - "Bradley-Terry模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAF-RM: A Hybrid Alignment Framework for Reward Model Training
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Shujun Liu, Xiaoyu Shen, Yuhang Lai, Siyuan Wang, Shengbin Yue, Zengfeng Huang, Xuanjing Huang, Zhongyu Wei
 **机构**: Fudan University, Eastern Institute of Technology (Ningbo), University of Southern California
 **领域**: LLM对齐 / 奖励模型  
-**关键词**: 奖励模型训练, 混合对齐框架, 策略损失正则化, DPO, RLHF, Bradley-Terry模型
+**关键词**: 奖励模型训练, 混合对齐框架, 策略损失正则化, DPO, RLHF, Bradley-Terry模型  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/](https://papernotes.org/ACL2025/llm_alignment/haf-rm_a_hybrid_alignment_framework_for_reward_model_training/)  
 
 ## 一句话总结
 

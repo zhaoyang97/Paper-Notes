@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPDMark: Selective Parameter Displacement for Robust Video Watermarking
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.12090](https://arxiv.org/abs/2512.12090)  
 **代码**: 有（论文中提及）  
 **领域**: 扩散模型 / 视频水印  
-**关键词**: 视频水印, 参数位移, LoRA, 扩散模型, 鲁棒性
+**关键词**: 视频水印, 参数位移, LoRA, 扩散模型, 鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/](https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/)  
 
 ## 一句话总结
 SPDMark 提出了一种基于选择性参数位移（SPD）的视频扩散模型内嵌水印框架，通过在解码器中学习低秩基 shift 字典并根据水印密钥选择组合，实现了逐帧水印嵌入、不可感知、高鲁棒性和低计算开销，同时支持时序篡改检测与定位。

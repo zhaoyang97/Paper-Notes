@@ -13,13 +13,17 @@ tags:
   - "半密集匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JamMa: Ultra-lightweight Local Feature Matching with Joint Mamba
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.03437](https://arxiv.org/abs/2503.03437)  
 **代码**: [https://leoluxxx.github.io/JamMa-page/](https://leoluxxx.github.io/JamMa-page/)  
 **领域**: 模型压缩  
-**关键词**: 特征匹配, Mamba, 状态空间模型, 轻量级, 半密集匹配
+**关键词**: 特征匹配, Mamba, 状态空间模型, 轻量级, 半密集匹配  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/](https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/)  
 
 ## 一句话总结
 JamMa提出了基于Joint Mamba的超轻量级半密集特征匹配器，通过JEGO扫描-合并策略实现跨视角联合扫描、高效四方向扫描、全局感受野和全方向特征表示，以不到50%的参数和FLOPs实现了优于Transformer-based匹配器的性能-效率平衡。

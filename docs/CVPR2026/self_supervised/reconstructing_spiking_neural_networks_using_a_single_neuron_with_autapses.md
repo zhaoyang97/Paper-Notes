@@ -13,13 +13,17 @@ tags:
   - "时空复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 用带自突触的单个神经元重构脉冲神经网络
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Reconstructing_Spiking_Neural_Networks_Using_a_Single_Neuron_with_Autapses_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 脉冲神经网络  
-**关键词**: 脉冲神经网络, 自突触, 时延反馈, 单神经元计算, 时空复用
+**关键词**: 脉冲神经网络, 自突触, 时延反馈, 单神经元计算, 时空复用  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/](https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/)  
 
 ## 一句话总结
 受小脑浦肯野细胞自突触自反馈启发，本文给 LIF 神经元加上一组「时延自突触」（TDA-LIF），让**单个**脉冲神经元在时间维度展开后，通过裁剪/共享自突触就能等价重构出储备池（RC）、多层感知机（MLP）和类卷积三种 SNN 结构；在 RC/MLP 上达到与同规模标准 SNN 相当的精度，同时把每层神经元数压到 1、状态显存从 8 KB 降到 4 Byte、单神经元信息密度提升几十倍，代价是极端单神经元设置下的时间延迟。

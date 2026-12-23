@@ -13,13 +13,17 @@ tags:
   - "natural distribution shift"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Know Their Vulnerabilities: Uncover Safety Gaps through Natural Distribution Shifts
 
 **会议**: ACL 2025  
 **arXiv**: [2410.10700](https://arxiv.org/abs/2410.10700)  
 **代码**: [https://github.com/AI45Lab/ActorAttack](https://github.com/AI45Lab/ActorAttack)  
 **领域**: LLM/NLP  
-**关键词**: jailbreak, actor-network theory, multi-turn attack, safety alignment, natural distribution shift
+**关键词**: jailbreak, actor-network theory, multi-turn attack, safety alignment, natural distribution shift  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/](https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/)  
 
 ## 一句话总结
 提出 ActorBreaker 多轮攻击方法，基于 Latour 的行动者网络理论，利用与有害内容语义相关的良性 prompt（自然分布偏移）绕过安全机制，在 HarmBench 上达到 SOTA 攻击成功率，揭示了预训练数据与安全训练数据之间的语义覆盖差距。

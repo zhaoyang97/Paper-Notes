@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoPlace3D: Learning 3D-Aware Object Placement for 3D Monocular Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.06801](https://arxiv.org/abs/2504.06801)  
 **代码**: [项目主页](https://monoplace3d.github.io/)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 数据增强, 目标放置, 场景感知, 合成数据
+**关键词**: 单目3D检测, 数据增强, 目标放置, 场景感知, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/](https://papernotes.org/CVPR2025/autonomous_driving/monoplace3d_learning_3d-aware_object_placement_for_3d_monocular_detection/)  
 
 ## 一句话总结
 

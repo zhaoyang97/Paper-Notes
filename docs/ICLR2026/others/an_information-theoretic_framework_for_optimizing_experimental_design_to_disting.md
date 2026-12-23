@@ -12,6 +12,9 @@ tags:
   - "最优实验设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information-Theoretic Framework For Optimizing Experimental Design To Distinguish Probabilistic Neural Codes
 
 **会议**: ICLR 2026  
@@ -19,7 +22,8 @@ tags:
 **代码**: [https://github.com/walkerlab/information-gap-probabilistic-neural-codes](https://github.com/walkerlab/information-gap-probabilistic-neural-codes)  
 **作者**: Po-Chen Kuo, Edgar Y. Walker (University of Washington)  
 **领域**: 计算神经科学 — 概率神经编码、贝叶斯感知、实验设计优化  
-**关键词**: Information Gap, 概率编码假说, 似然编码, 后验编码, 最优实验设计
+**关键词**: Information Gap, 概率编码假说, 似然编码, 后验编码, 最优实验设计  
+**网页版**: [https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/](https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/)  
 
 ## 一句话总结
 

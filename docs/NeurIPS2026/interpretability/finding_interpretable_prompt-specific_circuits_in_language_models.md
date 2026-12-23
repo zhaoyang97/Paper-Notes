@@ -13,12 +13,16 @@ tags:
   - "奇异值分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Interpretable Prompt-Specific Circuits in Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.13483](https://arxiv.org/abs/2602.13483)  
 **领域**: 可解释性  
-**关键词**: 机械可解释性, 注意力因果通信, 提示词特定回路, 间接宾语识别, 奇异值分解
+**关键词**: 机械可解释性, 注意力因果通信, 提示词特定回路, 间接宾语识别, 奇异值分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/](https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/)  
 
 ## 一句话总结
 提出了无需补丁或替换模型、单次前向即可抽取提示词特定紧凑回路的 ACC++，通过 QK 矩阵分解将注意力因果归因于可自然语言解释的低维信号，并揭示了语言模型在不同模板及跨语言下复用组件却使用相异信号的机制。

@@ -13,13 +13,17 @@ tags:
   - "人类偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10958](https://arxiv.org/abs/2512.10958)  
 **代码**: https://github.com/worldbench/WorldLens (有)  
 **领域**: 自动驾驶 / 世界模型 / 评测基准  
-**关键词**: 驾驶世界模型, 全谱评测, 4D重建, 闭环动作跟随, 人类偏好对齐
+**关键词**: 驾驶世界模型, 全谱评测, 4D重建, 闭环动作跟随, 人类偏好对齐  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/](https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/)  
 
 ## 一句话总结
 WorldLens 提出一个覆盖「生成 / 重建 / 动作跟随 / 下游任务 / 人类偏好」五个维度、共 24 个细粒度指标的驾驶世界模型全谱评测基准，并配套 26K 人工标注数据集 WorldLens-26K 与从中蒸馏出的可解释自动评测器 WorldLens-Agent，系统揭示出当前世界模型「看着真但行为不真」——没有任何一个模型能在所有维度上同时领先。

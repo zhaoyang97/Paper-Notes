@@ -13,13 +13,17 @@ tags:
   - "信息论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Chain of Thought Enables Parallel Exploration and Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.23648](https://arxiv.org/abs/2505.23648)  
 **代码**: [https://github.com/alperengozeten/CoT2](https://github.com/alperengozeten/CoT2)  
 **领域**: LLM推理 / 模型压缩  
-**关键词**: 连续思维链, 并行推理, 多轨迹追踪, GRPO, 信息论
+**关键词**: 连续思维链, 并行推理, 多轨迹追踪, GRPO, 信息论  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/)  
 
 ## 一句话总结
 CoT2 提出用连续值 token（词表 embedding 的凸组合）替代离散 token 进行链式推理，使模型能在单次推理中并行追踪多条推理路径，理论证明等价于 K 次 self-consistency/best-of-N 采样，并通过 GRPO 强化学习进一步提升性能。

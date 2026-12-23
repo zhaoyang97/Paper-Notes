@@ -14,13 +14,17 @@ tags:
   - "Infinite Width"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/the_graphon_limit_hypothesis_understanding_neural_network_pruning_via_infinite_w/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/the_graphon_limit_hypothesis_understanding_neural_network_pruning_via_infinite_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Graphon Limit Hypothesis: Understanding Neural Network Pruning via Infinite Width Analysis
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.17515](https://arxiv.org/abs/2510.17515)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: Neural Network Pruning, Graphon, Graph Limit Theory, Neural Tangent Kernel, Sparse Networks, Infinite Width
+**关键词**: Neural Network Pruning, Graphon, Graph Limit Theory, Neural Tangent Kernel, Sparse Networks, Infinite Width  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/the_graphon_limit_hypothesis_understanding_neural_network_pruning_via_infinite_w/](https://papernotes.org/NeurIPS2025/model_compression/the_graphon_limit_hypothesis_understanding_neural_network_pruning_via_infinite_w/)  
 
 ## 一句话总结
 

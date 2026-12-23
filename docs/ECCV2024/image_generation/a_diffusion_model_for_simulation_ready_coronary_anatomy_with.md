@@ -13,6 +13,9 @@ tags:
   - "虚拟介入仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusion Model for Simulation Ready Coronary Anatomy with Morpho-skeletal Control
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成  
 **关键词**: 冠状动脉生成, 潜在扩散模型, 拓扑正则化, 形态-骨架引导, 虚拟介入仿真  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)  
 
 ## 一句话总结
 用潜在扩散模型（LDM）可控生成3D多组织冠状动脉分割图，通过拓扑交互损失保证解剖合理性，通过形态-骨架双通道条件化实现对截面形态和分支结构的解耦控制，并提出自适应空条件引导（ANG）以非可微回归器高效增强条件保真度，最终支持面向有限元仿真的反事实解剖结构编辑。

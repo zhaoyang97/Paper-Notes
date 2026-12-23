@@ -13,6 +13,9 @@ tags:
   - "测试时对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARCANE: A Multi-Agent Framework for Interpretable and Configurable Alignment
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/DeepFlow-research/manager_agent_gym](https://github.com/DeepFlow-research/manager_agent_gym)  
 **领域**: LLM Agent  
 **关键词**: 可解释对齐, rubric学习, 多智能体协作, GSPO, 测试时对齐  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/](https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/)  
 
 ## 一句话总结
 提出ARCANE框架，将对齐建模为多智能体协作问题——manager agent通过与stakeholder对话学习生成自然语言rubric（加权可验证准则集），作为worker agent的可解释代理奖励函数，通过SFT+GSPO两阶段训练实现测试时可配置的对齐，在GDPVal基准上GSPO版本的mean return从0.58提升至0.74（N=8）。

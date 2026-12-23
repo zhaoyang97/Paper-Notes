@@ -13,13 +13,17 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVeal: 通过可靠自验证实现自进化的代码智能体
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q56ZI1Co43](https://openreview.net/forum?id=q56ZI1Co43)  
 **代码**: https://ReVeal.github.io/  
 **领域**: Agent / LLM推理 / 强化学习  
-**关键词**: 代码生成, 自验证, 多轮强化学习, 测试时扩展, 信用分配
+**关键词**: 代码生成, 自验证, 多轮强化学习, 测试时扩展, 信用分配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/](https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/)  
 
 ## 一句话总结
 ReVeal 把代码生成组织成「生成—验证」交替的多轮循环，并用一套 turn-level 强化学习算法（TAPO）显式优化自验证能力，让一个仅训练 3 轮的 32B 模型在推理时能持续自我修正 20+ 轮，在 LiveCodeBench V6 上 Pass@1 从 34.8% 一路爬到 38.7%。

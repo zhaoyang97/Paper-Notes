@@ -13,12 +13,16 @@ tags:
   - "跨模态嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Information Is Just Worth One Single Screenshot: Unifying Search With Visualized Information Retrieval
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11431](https://arxiv.org/abs/2502.11431)  
 **领域**: 多模态VLM / 信息检索  
-**关键词**: 可视化信息检索, 截图表示, 多模态检索, 统一搜索, 跨模态嵌入
+**关键词**: 可视化信息检索, 截图表示, 多模态检索, 统一搜索, 跨模态嵌入  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/](https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/)  
 
 ## 一句话总结
 本文正式定义了可视化信息检索（Vis-IR）范式——将多模态信息统一渲染为截图（Screenshot）进行检索，构建了包含1300万截图的VIRA数据集、UniSE检索模型家族和MVRB基准测试，为统一搜索引擎奠定基础。

@@ -13,6 +13,9 @@ tags:
   - "Education"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KTCF: Actionable Recourse in Knowledge Tracing via Counterfactual Explanations for Education
 
 **会议**: AAAI2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推理  
 **关键词**: Knowledge Tracing, Counterfactual Explanation, XAI, Actionable Recourse, Education  
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/](https://papernotes.org/AAAI2026/causal_inference/ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/)  
 
 ## 一句话总结
 提出 KTCF，一种面向知识追踪（KT）的反事实解释生成方法，通过考虑知识概念间关系生成稀疏且可操作的反事实解释，并将其后处理为顺序化的教学指令，在有效性、稀疏性和可操作性指标上全面超越基线方法。

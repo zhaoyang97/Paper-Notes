@@ -12,13 +12,17 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAI-Bench: A Comprehensive Benchmark For Physical AI
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_PAI-Bench_A_Comprehensive_Benchmark_For_Physical_AI_CVPR_2026_paper.html)  
 **代码**: https://github.com/SHI-Labs/physical-ai-bench (有)  
 **领域**: 物理AI / 视频生成评测 / 多模态理解 / Benchmark  
-**关键词**: Physical AI、视频生成、世界模型、条件视频生成、视频理解
+**关键词**: Physical AI、视频生成、世界模型、条件视频生成、视频理解  
+**网页版**: [https://papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/](https://papernotes.org/CVPR2026/others/pai-bench_a_comprehensive_benchmark_for_physical_ai/)  
 
 ## 一句话总结
 PAI-Bench 把"物理 AI"拆成感知和预测两条能力线、再落到视频生成 / 条件视频生成 / 视频理解三个赛道，用 2,808 个真实世界样例配上任务对齐的物理合理性指标，系统评测了 15 个视频生成模型、4 个可控生成模型和 16 个多模态大模型，发现它们画面好看却普遍学不会物理规律、理解能力也远落后于人类。

@@ -13,13 +13,17 @@ tags:
   - "spatial reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-the-wild Audio Spatialization with Flexible Text-guided Localization
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00927](https://arxiv.org/abs/2506.00927)  
 **代码**: [GitHub](https://github.com/Alice01010101/TASU)  
 **领域**: 音频语音  
-**关键词**: audio spatialization, binaural audio, text-guided, latent diffusion, spatial reasoning
+**关键词**: audio spatialization, binaural audio, text-guided, latent diffusion, spatial reasoning  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/](https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/)  
 
 ## 一句话总结
 提出 TAS（Text-guided Audio Spatialization）框架，用灵活的文本提示（3D 空间位置描述或声源间相对位置描述）引导潜在扩散模型将单声道音频转换为双耳音频，构建了 376K 样本的 SpatialTAS 数据集，在模拟和真实录制数据上均超越现有方法，并基于 Llama-3.1-8B 开发了空间语义一致性评估模型。

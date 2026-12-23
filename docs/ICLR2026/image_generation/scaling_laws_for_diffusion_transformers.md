@@ -13,13 +13,17 @@ tags:
   - "FID 预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws for Diffusion Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T985gm4sDA](https://openreview.net/forum?id=T985gm4sDA)  
 **代码**: 无  
 **领域**: 扩散模型 / 文本到图像生成 / Scaling Law  
-**关键词**: 扩散 Transformer, 缩放定律, 计算最优, isoFLOP, FID 预测
+**关键词**: 扩散 Transformer, 缩放定律, 计算最优, isoFLOP, FID 预测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/)  
 
 ## 一句话总结
 本文在 1e17 到 6e18 FLOPs 的计算预算范围内系统训练扩散 Transformer（DiT），首次拟合出 DiT 的显式缩放定律——预训练 loss 与计算量呈幂律关系，从而能在给定算力下精确预测最优模型规模、数据量乃至最终生成质量（FID），并验证这套幂律可外推到 1.5e21 FLOPs、可跨数据集迁移。

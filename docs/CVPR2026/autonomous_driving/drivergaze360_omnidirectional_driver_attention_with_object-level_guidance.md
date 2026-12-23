@@ -14,6 +14,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriverGaze360: OmniDirectional Driver Attention with Object-Level Guidance
 
 **会议**: CVPR2026  
@@ -21,7 +24,8 @@ tags:
 **代码**: [dfki-av/drivergaze360](https://github.com/dfki-av/drivergaze360)  
 **数据集**: [HuggingFace](https://huggingface.co/datasets/dfki-av/drivergaze360)
 **领域**: 自动驾驶 / 驾驶员注意力预测  
-**关键词**: 驾驶员注意力, 全景视角, 注视预测, 语义分割, 360°视野, Video Swin Transformer
+**关键词**: 驾驶员注意力, 全景视角, 注视预测, 语义分割, 360°视野, Video Swin Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/](https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/)  
 
 ## 一句话总结
 

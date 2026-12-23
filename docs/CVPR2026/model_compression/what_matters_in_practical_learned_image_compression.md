@@ -13,13 +13,17 @@ tags:
   - "跨平台确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters in Practical Learned Image Compression
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tatwawadi_What_Matters_in_Practical_Learned_Image_Compression_CVPR_2026_paper.html)  
 **代码**: 无（Apple，论文未公开实现）  
 **领域**: 模型压缩  
-**关键词**: 学习图像压缩、感知质量、端侧部署、神经架构搜索、跨平台确定性
+**关键词**: 学习图像压缩、感知质量、端侧部署、神经架构搜索、跨平台确定性  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/](https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/)  
 
 ## 一句话总结
 Apple 系统性消融了"既要感知质量好、又要端侧跑得快"的学习图像编解码器里每一个建模选择，再对上百万种主干配置做性能感知的 NAS，最终造出 PICO——在 iPhone 17 Pro Max 上 230ms 编码、150ms 解码 12MP 图像，主观用户研究里比 AV1/VVC/JPEG-AI 省 2.3–3 倍码率、比最强学习编解码器还省 20–40%。

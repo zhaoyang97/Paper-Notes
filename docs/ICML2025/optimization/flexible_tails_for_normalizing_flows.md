@@ -13,13 +13,17 @@ tags:
   - "variational inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexible Tails for Normalizing Flows
 
 **会议**: ICML 2025  
 **arXiv**: [2406.16971](https://arxiv.org/abs/2406.16971)  
 **代码**: [GitHub](https://github.com/Tennessee-Wallaceh/tailnflows)  
 **领域**: 优化  
-**关键词**: normalizing flows, heavy tails, extreme value theory, density estimation, variational inference
+**关键词**: normalizing flows, heavy tails, extreme value theory, density estimation, variational inference  
+**网页版**: [https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/](https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/)  
 
 ## 一句话总结
 

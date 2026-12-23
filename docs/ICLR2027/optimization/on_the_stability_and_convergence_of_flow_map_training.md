@@ -13,13 +13,17 @@ tags:
   - "自适应归一化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Stability and Convergence of Flow Map Training
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.20674](https://arxiv.org/abs/2610.20674)  
 **OpenReview**: [https://openreview.net/forum?id=YDa8hCw653](https://openreview.net/forum?id=YDa8hCw653)  
 **领域**: 优化/理论  
-**关键词**: 流映射, MeanFlow, 停止梯度, 泛函梯度流, 自适应归一化
+**关键词**: 流映射, MeanFlow, 停止梯度, 泛函梯度流, 自适应归一化  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/](https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/)  
 
 ## 一句话总结
 本文从泛函优化视角建立了 MeanFlow 与 Lagrangian 流映射训练的收敛与稳定性理论，证明停止梯度诱导的梯度流可解析收敛至真实流映射，并揭示离散梯度下降会因无界微分算子发散，而指数 $p \ge 0.5$ 的自适应归一化（尤其 $p=1$）能够约束更新量并保证在真实解邻域内收敛。

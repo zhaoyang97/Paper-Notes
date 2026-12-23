@@ -13,13 +13,17 @@ tags:
   - "retrieval cue"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Agent Memory in Contextual Intent
 
 **会议**: ACL 2026  
 **arXiv**: [2601.10702](https://arxiv.org/abs/2601.10702)  
 **代码**: https://contextual-intent.github.io/ (有)  
 **领域**: LLM Agent / 记忆系统  
-**关键词**: 长程记忆、agent、contextual intent、Event Structure Theory、retrieval cue
+**关键词**: 长程记忆、agent、contextual intent、Event Structure Theory、retrieval cue  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/](https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/)  
 
 ## 一句话总结
 STITCH 为 LLM agent 的长程记忆引入"contextual intent"（主题域 + 事件类型 + 关键实体类型）三元组作为结构化检索 cue，在每条 trajectory step 上在线归纳；推理时按"标签密度排序"先做结构匹配再做语义打分，在新构建的 CAME-Bench 上随 trajectory 增长不掉点，比最强 baseline 在 Large subset 上提升 35.6% 绝对（100% 相对）。

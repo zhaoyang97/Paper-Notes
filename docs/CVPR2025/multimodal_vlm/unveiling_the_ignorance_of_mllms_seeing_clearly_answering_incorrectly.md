@@ -14,13 +14,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Ignorance of MLLMs: Seeing Clearly, Answering Incorrectly
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.10638](https://arxiv.org/abs/2406.10638)  
 **代码**: [https://github.com/BAAI-DCAI/MMVU](https://github.com/BAAI-DCAI/MMVU)  
 **领域**: 多模态VLM  
-**关键词**: MLLM评估, 视觉理解, 误导性问题, 正负样本对, 注意力分析, 鲁棒性
+**关键词**: MLLM评估, 视觉理解, 误导性问题, 正负样本对, 注意力分析, 鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/](https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/)  
 
 ## 一句话总结
 揭示MLLM"**理解了视觉内容但仍给出错误回答**"的普遍现象，构建包含12类正负样本对的**MMVU基准**，发现根因在于训练数据正样本偏倚和视觉token注意力不足，提出**MMVU-Train数据集**（112K正负样本对）+ **内容引导精炼（CGR）**+ **视觉注意力精炼（VAR）**三管齐下的解决方案。

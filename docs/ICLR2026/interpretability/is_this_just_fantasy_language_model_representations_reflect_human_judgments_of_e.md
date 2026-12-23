@@ -14,6 +14,9 @@ tags:
   - "人类判断建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is This Just Fantasy? Language Model Representations Reflect Human Judgments of Event Plausibility
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文声明开源（"Code available here"，仓库链接见原文脚注）  
 **领域**: 机械可解释性 / 认知科学交叉  
 **关键词**: 模态范畴、线性表征、对比激活、差异向量、世界模型、人类判断建模  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/](https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/)  
 
 ## 一句话总结
 作者用对比激活（CAA）从多种 LM 的隐藏状态里抽出区分「可能 / 不可能 / 不可设想」等模态范畴的**线性差异向量（modal difference vectors）**，证明 LM 对句子模态的内部判断比此前研究认为的可靠得多，且这些向量随训练/层数/规模按由粗到细的顺序涌现，还能反过来建模人类的细粒度范畴判断行为。

@@ -14,13 +14,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASTLE: A Comprehensive Benchmark for Evaluating Student-Tailored Personalized Safety in Large Language Models
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1008/)  
 **代码**: [https://github.com/ECNU-RAIL/CASTLE-EMNLP2026](https://github.com/ECNU-RAIL/CASTLE-EMNLP2026)  
 **领域**: LLM评测  
-**关键词**: 大语言模型安全, 个性化安全, 教育评测, 学生画像, 基准测试
+**关键词**: 大语言模型安全, 个性化安全, 教育评测, 学生画像, 基准测试  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/](https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/)  
 
 ## 一句话总结
 针对教育场景中“千人一面”导致脆弱学生群体面临潜在诱导风险的问题，本文提出了“学生定制化个性安全”（Student-Tailored Personalized Safety）概念，构建了涵盖15个教育风险领域、14类学生认知/心理属性以及92,908个中英双语场景的大规模评测基准 CASTLE，并证实当前主流大模型在该场景下普遍表现欠佳。

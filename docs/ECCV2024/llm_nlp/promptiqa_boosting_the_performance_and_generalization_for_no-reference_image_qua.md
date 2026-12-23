@@ -13,13 +13,17 @@ tags:
   - "assessment requirement adaptation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptIQA: Boosting the Performance and Generalization for No-Reference Image Quality Assessment via Prompts
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.04993](https://arxiv.org/abs/2403.04993)  
 **代码**: 无（论文提到将公开但未给链接）  
 **领域**: LLM/NLP  
-**关键词**: no-reference IQA, image-score pairs prompt, mixed training, data augmentation, assessment requirement adaptation
+**关键词**: no-reference IQA, image-score pairs prompt, mixed training, data augmentation, assessment requirement adaptation  
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)  
 
 ## 一句话总结
 提出 PromptIQA，通过少量"图像-分数对"（ISP）作为 prompt 的方式，使 NR-IQA 模型训练完成后无需微调即可自适应适配新的质量评估需求，在 12 个数据集、5 类 IQA 任务上均达到 SOTA 性能和泛化能力。

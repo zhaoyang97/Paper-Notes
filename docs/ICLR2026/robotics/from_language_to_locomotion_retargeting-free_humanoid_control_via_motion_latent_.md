@@ -14,6 +14,9 @@ tags:
   - "MoE 教师策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目主页（论文中提及 Project Page，未给开源仓库）  
 **领域**: 机器人 / 具身智能（语言驱动人形全身控制）  
 **关键词**: 人形机器人、语言引导运动、retargeting-free、扩散策略、运动隐变量、MoE 教师策略  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/](https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/)  
 
 ## 一句话总结
 RoboGhost 提出一个**免重定向（retargeting-free）**的语言驱动人形控制框架：让文本生成的"运动隐变量"直接作为条件去驱动一个扩散策略从噪声中去噪出可执行动作，绕开"解码运动→重定向到机器人→物理跟踪"这条易累积误差、高延迟的多阶段流水线，把从文本到部署的耗时从 17.85s 砍到 5.84s。

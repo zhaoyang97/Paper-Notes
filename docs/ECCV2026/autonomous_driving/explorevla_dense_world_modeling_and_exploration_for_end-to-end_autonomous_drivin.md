@@ -14,13 +14,17 @@ tags:
   - "端到端驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExploreVLA: Dense World Modeling and Exploration for End-to-End Autonomous Driving
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.02714](https://arxiv.org/abs/2604.02714)  
 **代码**: [https://zihaosheng.github.io/ExploreVLA/](https://zihaosheng.github.io/ExploreVLA/)  
 **领域**: 自动驾驶  
-**关键词**: VLA, 世界模型, GRPO, 密集监督, 探索奖励, 端到端驾驶
+**关键词**: VLA, 世界模型, GRPO, 密集监督, 探索奖励, 端到端驾驶  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/](https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/)  
 
 ## 一句话总结
 

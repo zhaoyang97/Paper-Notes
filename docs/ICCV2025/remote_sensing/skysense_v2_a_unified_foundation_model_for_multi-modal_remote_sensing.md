@@ -13,13 +13,17 @@ tags:
   - "Mixture of Experts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkySense V2: A Unified Foundation Model for Multi-Modal Remote Sensing
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.13812](https://arxiv.org/abs/2507.13812)  
 **代码**: 无  
 **领域**: 3D视觉 / 遥感  
-**关键词**: 遥感基础模型, 多模态学习, 统一Transformer, 自监督学习, Mixture of Experts
+**关键词**: 遥感基础模型, 多模态学习, 统一Transformer, 自监督学习, Mixture of Experts  
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/](https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/)  
 
 ## 一句话总结
 本文提出SkySense V2，使用单一统一Transformer骨干网络处理高分辨率光学/多光谱/SAR三种遥感模态数据，通过自适应Patch合并、模态特异性Prompt Token和基于Query的语义聚合对比学习（QSACL）进行预训练，仅用665M参数（相比前作SkySense的1.26B）在16个数据集7种任务上平均提升1.8分。

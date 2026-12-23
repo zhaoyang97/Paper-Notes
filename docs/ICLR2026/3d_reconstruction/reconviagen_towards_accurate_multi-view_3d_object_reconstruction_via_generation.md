@@ -13,6 +13,9 @@ tags:
   - "位姿无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReconViaGen: Towards Accurate Multi-view 3D Object Reconstruction via Generation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [项目主页](https://jiahao620.github.io/reconviagen)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 多视图重建, 3D生成先验, 扩散模型, 重建先验, 位姿无关
+**关键词**: 多视图重建, 3D生成先验, 扩散模型, 重建先验, 位姿无关  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/](https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/)  
 
 ## 一句话总结
 ReconViaGen 把强重建先验（VGGT）当作多视图感知条件注入到扩散式 3D 生成器（TRELLIS）里，并在推理期用渲染对齐的速度补偿约束去噪轨迹，从而在保留生成"补全不可见部分"能力的同时，让重建结果在全局结构和局部细节上都与输入视图高度一致，在 Dora-bench 和 OmniObject3D 上取得 SOTA。

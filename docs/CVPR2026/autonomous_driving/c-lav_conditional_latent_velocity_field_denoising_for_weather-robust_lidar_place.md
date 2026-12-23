@@ -13,6 +13,9 @@ tags:
   - "BEV 检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-LaV: Conditional Latent Velocity Field Denoising for Weather-Robust LiDAR Place Recognition
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（论文未提供链接）  
 **领域**: 自动驾驶 / LiDAR 地点识别  
 **关键词**: LiDAR 地点识别, 天气鲁棒, Flow Matching, 潜空间去噪, BEV 检索  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/](https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/)  
 
 ## 一句话总结
 C-LaV 把雨雪雾导致的 LiDAR 退化放到冻结 DINOv2 的 BEV 潜空间里去补偿——用条件 Flow Matching 学一个速度场、再解概率流 ODE 把"含天气噪声的潜表示"确定性地搬回"晴天潜表示"，最后用 SALAD 聚类头出全局描述子做检索，在 NCLT 雪天和真实 Boreas 上 Recall@1 分别提升 17.5% 和 21.5%。

@@ -14,13 +14,17 @@ tags:
   - "实时推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integration of deep generative Anomaly Detection algorithm in high-speed industrial line
 
 **会议**: CVPR2025  
 **arXiv**: [2603.07577](https://arxiv.org/abs/2603.07577)  
 **代码**: 无（工业闭源）  
 **领域**: 其他  
-**关键词**: Anomaly Detection, GAN, 残差自编码器, 工业部署, BFS产线, 实时推理
+**关键词**: Anomaly Detection, GAN, 残差自编码器, 工业部署, BFS产线, 实时推理  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/](https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/)  
 
 ## 一句话总结
 基于 GAN + 残差自编码器（DRAE）的半监督异常检测框架，在制药 BFS 高速产线上实现了仅用正常样本训练、单 patch 推理 0.17ms 的实时在线质检部署，通过 Perlin 噪声增强和 Noise Loss 优化重建质量。

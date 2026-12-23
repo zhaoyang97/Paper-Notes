@@ -13,13 +13,17 @@ tags:
   - "视觉接地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit Logic Channel for Validation and Enhancement of MLLMs on Zero-Shot Tasks
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.11689](https://arxiv.org/abs/2603.11689)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 显式逻辑推理, MLLM验证, 零样本学习, 一致性检验, 视觉接地
+**关键词**: 显式逻辑推理, MLLM验证, 零样本学习, 一致性检验, 视觉接地  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/](https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/)  
 
 ## 一句话总结
 提出显式逻辑通道（ELC），与 MLLM 黑箱通道（ILC）并行运行，通过 LLM 提取语义事实、VFM 视觉接地、概率逻辑推理三步产生可解释的决策；定义一致性率 CR 作为无标注下的模型质量代理指标，并通过跨通道对齐融合提升零样本 VLC 任务性能，在 3 个 benchmark 上对 11 个 MLLM 验证有效。

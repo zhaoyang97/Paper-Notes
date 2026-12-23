@@ -12,13 +12,17 @@ tags:
   - "低秩近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Study on PAVE Specification for Learnware
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JkKkquv5lw](https://openreview.net/forum?id=JkKkquv5lw)  
 **代码**: 待确认  
 **领域**: 学件 / 模型选择  
-**关键词**: 学件, 参数向量规约, 模型识别, 神经正切核, 低秩近似
+**关键词**: 学件, 参数向量规约, 模型识别, 神经正切核, 低秩近似  
+**网页版**: [https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/](https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/)  
 
 ## 一句话总结
 针对"学件 = 模型 + 规约"范式中如何在不接触训练数据的前提下从海量模型里挑出对用户任务有用的模型，本文系统研究了参数向量规约（PAVE）——用微调引起的参数变化同时编码模型能力与任务需求，证明它与经典 RKME 规约在 NTK 视角下同源，并用 LoRA 式低秩近似把存储/计算压到原模型参数的 1% 以下，识别出的学件在小样本场景甚至能超过用户自己微调的预训练模型。

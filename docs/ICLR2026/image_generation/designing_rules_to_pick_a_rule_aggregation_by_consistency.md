@@ -13,13 +13,17 @@ tags:
   - "公理化分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Rules to Pick a Rule: Aggregation by Consistency
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xxsacQ3tdb](https://openreview.net/forum?id=xxsacQ3tdb)  
 **代码**: 待确认  
 **领域**: 学习理论 / 社会选择 / 排名聚合  
-**关键词**: 排名聚合, 社会选择, 规则选择, 一致性, 公理化分析
+**关键词**: 排名聚合, 社会选择, 规则选择, 一致性, 公理化分析  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/](https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/)  
 
 ## 一句话总结
 面对一大堆各有优劣的排名聚合规则（Borda、plurality、veto……）却不知道该用哪个的难题，本文提出"挑规则的规则"（RPR）这一全新框架，并给出一个具体方案 AbC——把投票者随机对半分两组，谁在两组上算出的排名最一致就选谁，从而无需事先承诺任何公理或生成模型，就能为每份数据自动挑出最合适的聚合规则。

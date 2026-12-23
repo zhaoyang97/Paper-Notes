@@ -13,6 +13,9 @@ tags:
   - "关键token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CER: Confidence Enhanced Reasoning in LLMs
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sharif-ml-lab/CER](https://github.com/sharif-ml-lab/CER)  
 **领域**: LLM 推理  
 **关键词**: 不确定性推理, 置信度聚合, 多步推理, 自一致性改进, 关键token  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/](https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/)  
 
 ## 一句话总结
 提出置信度增强推理框架 CER——在 CoT 推理的每个中间步骤中量化关键 token（数学任务的数值/开放域的专有名词）的置信度，用步间置信度乘积评估整条推理链的可靠性，用置信度加权聚合替代简单多数投票，在数学和开放域任务上比 self-consistency 分别提升最高 7.4% 和 5.8%。

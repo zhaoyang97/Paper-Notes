@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quest: Training Frontier Deep Research Agents with Fully Synthetic Tasks
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=eKFW4EIOJx](https://openreview.net/forum?id=eKFW4EIOJx)  
 **代码**: [https://github.com/OSU-NLP-Group/Quest](https://github.com/OSU-NLP-Group/Quest)  
 **领域**: LLM Agent  
-**关键词**: 深度研究智能体, 合成任务, 评分标准树, 上下文管理, 强化学习
+**关键词**: 深度研究智能体, 合成任务, 评分标准树, 上下文管理, 强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/)  
 
 ## 一句话总结
 提出了开源深度研究智能体全栈方案 Quest，仅依赖 8K 完全合成的评分标准树（Rubric Tree）任务与三阶段训练（MT+SFT+RL），配合结构化上下文压缩与异步验证基础设施，使 35B 开源模型在跨客观事实检索与开放式报告合成的 8 个基准测试中逼近并超越顶尖闭源系统。

@@ -15,13 +15,17 @@ tags:
   - "零样本分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAViS: Text-bridged Audio-Visual Segmentation with Foundation Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.11436](https://arxiv.org/abs/2506.11436)  
 **代码**: 未公开  
 **领域**: 图像分割  
-**关键词**: 音频-视觉分割, 基础模型, SAM2, ImageBind, 文本桥接, 跨模态对齐, 零样本分割
+**关键词**: 音频-视觉分割, 基础模型, SAM2, ImageBind, 文本桥接, 跨模态对齐, 零样本分割  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/](https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/)  
 
 ## 一句话总结
 

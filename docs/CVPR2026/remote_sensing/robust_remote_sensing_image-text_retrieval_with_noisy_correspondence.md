@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Remote Sensing Image–Text Retrieval with Noisy Correspondence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Robust_Remote_Sensing_Image-Text_Retrieval_with_Noisy_Correspondence_CVPR_2026_paper.html)  
 **代码**: https://github.com/MSFLabX/RRSITR  
 **领域**: 遥感图文检索 / 多模态VLM  
-**关键词**: 噪声对应, 遥感图文检索, 自步学习, 鲁棒三元组损失, CLIP
+**关键词**: 噪声对应, 遥感图文检索, 自步学习, 鲁棒三元组损失, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/](https://papernotes.org/CVPR2026/remote_sensing/robust_remote_sensing_image-text_retrieval_with_noisy_correspondence/)  
 
 ## 一句话总结
 本文首次在遥感图文检索（RSITR）中揭示并研究「噪声对应」（Noisy Correspondence，图文对本身就配错了）问题，提出 RRSITR 框架：按对比损失把训练对分成干净 / 模糊 / 噪声三类，用多模态自步学习从易到难调度训练，再对噪声对施加动态软边界的鲁棒三元组损失，在三个数据集、尤其高噪声率下显著超过现有 SOTA。

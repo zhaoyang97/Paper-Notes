@@ -13,13 +13,17 @@ tags:
   - "多模态情感建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Authentic Movie Dubbing with Retrieve-Augmented Director-Actor Interaction Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14249](https://arxiv.org/abs/2511.14249)  
 **代码**: [https://github.com/AI-S2-Lab/Authentic-Dubber](https://github.com/AI-S2-Lab/Authentic-Dubber)  
 **领域**: 音频语音  
-**关键词**: 电影配音, 情感表达, 检索增强生成, 图神经网络, 多模态情感建模
+**关键词**: 电影配音, 情感表达, 检索增强生成, 图神经网络, 多模态情感建模  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/](https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/)  
 
 ## 一句话总结
 Authentic-Dubber 模拟真实配音工作流程中导演与演员的交互过程，通过构建多模态参考素材库、基于情感相似度的检索增强策略和渐进式图语音生成方法，显著提升了自动电影配音的情感表现力，在V2C-Animation数据集上的情感准确率和MOS评分均达到SOTA。

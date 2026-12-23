@@ -13,13 +13,17 @@ tags:
   - "closed-form Stein score"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lookahead Sample Reward Guidance for Test-Time Scaling of Diffusion Models
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.03211](https://arxiv.org/abs/2602.03211)  
 **代码**: https://github.com/aailab-kaist/Diffusion-LiDAR-Sampling  
 **领域**: 扩散模型 / 测试时扩展 / 奖励引导  
-**关键词**: 扩散模型, test-time scaling, reward guidance, lookahead sampling, closed-form Stein score
+**关键词**: 扩散模型, test-time scaling, reward guidance, lookahead sampling, closed-form Stein score  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/](https://papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/)  
 
 ## 一句话总结
 LiDAR 用预先生成的几步 lookahead 样本和前向扰动核重写期望未来奖励（EFR），把 reward guidance 变成无需神经反传的闭式 softmax 权重，在 SDXL/GenEval 上匹配 DATE 的指标却快 9.5×。

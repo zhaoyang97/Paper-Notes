@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13626](https://arxiv.org/abs/2511.13626)  
 **代码**: [项目主页](https://kaixuewen.github.io/Crebench)  
 **领域**: 多模态VLM  
-**关键词**: 创造力评估, benchmark, 多模态指令微调, 人类对齐, LLaVA
+**关键词**: 创造力评估, benchmark, 多模态指令微调, 人类对齐, LLaVA  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/](https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/)  
 
 ## 一句话总结
 

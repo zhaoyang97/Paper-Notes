@@ -13,13 +13,17 @@ tags:
   - "噪声增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Flow for Image Super-Resolution with Tunable Fidelity-Realism Trade-offs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5iaeagjfjK](https://openreview.net/forum?id=5iaeagjfjK)  
 **代码**: [https://github.com/yuanzhi-zhu/OFTSR](https://github.com/yuanzhi-zhu/OFTSR)  
 **领域**: 图像超分辨率 / 图像恢复 / 扩散与流模型蒸馏  
-**关键词**: 一步超分, rectified flow, 扩散蒸馏, 感知-失真权衡, 噪声增强
+**关键词**: 一步超分, rectified flow, 扩散蒸馏, 感知-失真权衡, 噪声增强  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/](https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/)  
 
 ## 一句话总结
 OFTSR 把一个噪声增强的条件 rectified flow 教师蒸馏成单步学生，并要求学生在不同时刻 $t$ 的预测落在教师同一条 PF-ODE 轨迹上，从而在**一次前向**里就能通过调节单个参数 $t$ 连续滑动 fidelity（保真）与 realism（真实感）之间的权衡，在 FFHQ / DIV2K / ImageNet 及真实超分数据集上取得一步超分的 SOTA。

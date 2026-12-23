@@ -13,6 +13,9 @@ tags:
   - "Benchmark设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Endlinc/VP-Bench](https://github.com/Endlinc/VP-Bench)  
 **领域**: 多模态VLM / Benchmark  
 **关键词**: Visual Prompting, MLLM评测, 视觉提示感知, 区域指向, Benchmark设计  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/](https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/)  
 
 ## 一句话总结
 VP-Bench 提出了首个系统评估 MLLM 视觉提示（Visual Prompt）理解能力的两阶段 Benchmark：Stage 1 用 30K+ 图像覆盖 8 种 VP 形状×355 种属性组合评测 VP 感知能力，Stage 2 评测 VP 对 6 个下游任务的实际效果。在 28 个 MLLM 上的评测揭示了 VP 形状选择对性能的关键影响。

@@ -12,13 +12,17 @@ tags:
   - "突触耦合滤波器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Inference of Functional Neural Connectivity at Submillisecond Timescales
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20966](https://arxiv.org/abs/2510.20966)  
 **代码**: [有](https://github.com/macari216/poisson-process-glm.git)  
 **领域**: 计算神经科学  
-**关键词**: 功能连接, Poisson点过程, GLM, 蒙特卡洛估计, 突触耦合滤波器
+**关键词**: 功能连接, Poisson点过程, GLM, 蒙特卡洛估计, 突触耦合滤波器  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/](https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/)  
 
 ## 一句话总结
 将传统离散时间Poisson GLM推广到连续时间Poisson点过程，通过蒙特卡洛采样和二阶多项式近似两种方法绕过不可解的积分项，配合正交的广义Laguerre基函数，在数百神经元、数千秒记录的数据上实现分钟级训练和亚毫秒级突触连接识别。

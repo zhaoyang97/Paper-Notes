@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Action Chunking at Inference-time for Vision-Language-Action Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.04161](https://arxiv.org/abs/2604.04161)  
 **代码**: [https://lance-lot.github.io/adaptive-chunking.github.io/](https://lance-lot.github.io/adaptive-chunking.github.io/)  
 **领域**: 机器人 / VLA模型  
-**关键词**: 动作分块, VLA模型, 自适应推理, 动作熵, 机器人操作
+**关键词**: 动作分块, VLA模型, 自适应推理, 动作熵, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/](https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/)  
 
 ## 一句话总结
 提出自适应动作分块(AAC)策略，利用动作熵作为线索在推理时动态确定最优分块大小，无需额外训练或架构修改，在RoboCasa和LIBERO等基准上持续提升GR00T N1.5和π0.5的任务成功率。

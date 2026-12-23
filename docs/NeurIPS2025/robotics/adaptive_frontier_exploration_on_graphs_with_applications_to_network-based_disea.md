@@ -13,13 +13,17 @@ tags:
   - "Markov Random Field"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21671](https://arxiv.org/abs/2505.21671)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: Gittins Index, Branching Bandit, 图前沿探索, 疾病检测, Markov Random Field
+**关键词**: Gittins Index, Branching Bandit, 图前沿探索, 疾病检测, Markov Random Field  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/](https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/)  
 
 ## 一句话总结
 提出 Adaptive Frontier Exploration on Graphs (AFEG) 问题框架，设计基于 Gittins index 的策略，在图是森林时可证明最优，在实际性传播疾病检测网络上仅测试一半人口即可检出几乎全部 HIV 感染者，大幅超越贪心和 DQN 等基线。

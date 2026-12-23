@@ -13,13 +13,17 @@ tags:
   - "AWGN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/convexity-aware_noise_calibration_a_self-supervised_framework_for_noise-level-un/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/convexity-aware_noise_calibration_a_self-supervised_framework_for_noise-level-un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convexity-Aware Noise Calibration: A Self-Supervised Framework for Noise-Level-Unknown Image Denoising
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Convexity-Aware_Noise_Calibration_A_Self-Supervised_Framework_for_Noise-Level-Unknown_Image_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhanzhanblue/CANC  
 **领域**: 图像恢复 / 自监督去噪  
-**关键词**: 自监督去噪, 噪声估计, Noisier2Noise, 三分搜索, AWGN
+**关键词**: 自监督去噪, 噪声估计, Noisier2Noise, 三分搜索, AWGN  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/convexity-aware_noise_calibration_a_self-supervised_framework_for_noise-level-un/](https://papernotes.org/CVPR2026/image_restoration/convexity-aware_noise_calibration_a_self-supervised_framework_for_noise-level-un/)  
 
 ## 一句话总结
 本文（CANC）发现"对含噪图再加合成噪声、跑 Noisier2Noise 校正"后，去噪输出的方差关于"合成噪声/真实噪声方差比 $k$"是一条**凸曲线**、且在 $k=1$（合成噪声恰好等于真实噪声）处取最小，于是用一个以合成噪声方差为条件的网络 + 三分搜索把这个最小点找出来，从而在没有干净图、不知道噪声水平的前提下精确估计噪声 $\sigma_N$，再用估计值合成监督训练对，让自监督去噪逼平甚至略超"已知噪声水平"的监督模型。

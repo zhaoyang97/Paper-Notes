@@ -14,13 +14,17 @@ tags:
   - "Montezuma's Revenge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-Dependent Optimality-Preserving Reward Shaping (ADOPS)
 
 **会议**: ICML 2025  
 **arXiv**: [2505.12611](https://arxiv.org/abs/2505.12611)  
 **代码**: [https://github.com/alirezakazemipour/PPO-RND](https://github.com/alirezakazemipour/PPO-RND) (基于此实现)  
 **领域**: 强化学习  
-**关键词**: reward shaping, intrinsic motivation, optimality preservation, PBRS, exploration, Montezuma's Revenge
+**关键词**: reward shaping, intrinsic motivation, optimality preservation, PBRS, exploration, Montezuma's Revenge  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/](https://papernotes.org/ICML2025/reinforcement_learning/action-dependent_optimality-preserving_reward_shaping/)  
 
 ## 一句话总结
 

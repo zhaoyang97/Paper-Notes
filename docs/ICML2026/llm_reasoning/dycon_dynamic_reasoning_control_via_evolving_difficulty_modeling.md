@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling
 
 **会议**: ICML2026  
 **arXiv**: [2606.07108](https://arxiv.org/abs/2606.07108)  
 **代码**: https://github.com/yu-lin-li/DyCon  
 **领域**: LLM推理 / 高效推理  
-**关键词**: 过度思考, 难度建模, 步级表征, logit 干预, 免训练
+**关键词**: 过度思考, 难度建模, 步级表征, logit 干预, 免训练  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/](https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/)  
 
 ## 一句话总结
 DyCon 发现"题目难度"在推理过程中是动态变化的、且被线性编码在大推理模型每一步的隐藏表征里，于是用一个轻量线性回归器在线估计每步难度，再据此实时调整"反思类 token"的 logit，让简单题早点收敛、难题继续探索，从而在不掉精度的前提下大幅压缩冗余推理 token——整个过程免训练、不改模型参数。

@@ -13,13 +13,17 @@ tags:
   - "场景文字编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTranslator: A Unified Multi-modal Framework for End-to-end In-Image Machine Translation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24333](https://arxiv.org/abs/2606.24333)  
 **代码**: 待确认（论文摘要声称开源）  
 **领域**: 图像生成 / 多模态翻译  
-**关键词**: 图像内机器翻译, 统一多模态模型, 理解-生成对齐, 空间掩码解码, 场景文字编辑
+**关键词**: 图像内机器翻译, 统一多模态模型, 理解-生成对齐, 空间掩码解码, 场景文字编辑  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/](https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/)  
 
 ## 一句话总结
 UniTranslator 提出统一多模态框架解决图像内机器翻译（IIMT），用理解-生成对齐模块（UGAM）在表示层面缓解翻意预测与视觉渲染之间的监督冲突，并用空间掩码解码器（SMD）提供像素级文字区域定位，在 Translatotron-V、IIMT30k、PRIM 三个基准上均取得 SOTA。

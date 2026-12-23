@@ -13,13 +13,17 @@ tags:
   - "张量压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAC: Tensor-Train Based Across-Layer Compression for Parameter-Efficient Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tz5yPWZp9W](https://openreview.net/forum?id=tz5yPWZp9W)  
 **代码**: https://github.com/BangguoYe/TRAC  
 **领域**: 模型压缩 / 参数高效微调（PEFT）  
-**关键词**: Tensor-Train 分解, 跨层共享, LoRA, 参数高效微调, 张量压缩
+**关键词**: Tensor-Train 分解, 跨层共享, LoRA, 参数高效微调, 张量压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/](https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/)  
 
 ## 一句话总结
 TRAC 把 LoRA 的低秩增量矩阵 $A,B$ 改写成 Tensor-Train（TT）张量核序列，再在「跨层冻结/共享部分张量核 + 轻量向量控制器恢复层间灵活性」的策略下，把可训练参数压到比 LoRA 小一个数量级（LLaMA2-13B 上 20×、ViT-Large 上 14×），同时在 NLU / NLG / 常识与数学推理 / 图像分类上保持甚至超过 LoRA。

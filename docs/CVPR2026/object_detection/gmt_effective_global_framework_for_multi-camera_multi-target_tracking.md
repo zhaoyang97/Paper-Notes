@@ -13,6 +13,9 @@ tags:
   - "MCMT数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GMT: Effective Global Framework for Multi-Camera Multi-Target Tracking
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/FoxCanned/GMT  
 **领域**: 目标检测与跟踪  
 **关键词**: 多相机多目标跟踪, 全局轨迹关联, 跨视角特征一致性, DETR跟踪, MCMT数据集  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/](https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/)  
 
 ## 一句话总结
 GMT 把传统「单相机跟踪 + 跨相机关联」两阶段流程重构成统一的「全局轨迹—目标」关联：先用 CFCE 模块把同一目标在不同视角下的外观与空间特征对齐到一致空间，再用 DETR 式的 GTA 模块让新检测目标直接与编码了多视角历史信息的全局轨迹做匹配，在自建的大规模 VisionTrack 等 6 个数据集上 IDF1 / CVIDF1 等指标全面领先。

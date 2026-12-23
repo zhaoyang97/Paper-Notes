@@ -13,13 +13,17 @@ tags:
   - "正负归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21289](https://arxiv.org/abs/2601.21289)  
 **代码**: [GitHub](https://github.com/pandeyakash23/TimeSliver)  
 **领域**: 时间序列/可解释性  
-**关键词**: 时间归因, 符号抽象, 线性组合, 可解释分类, 正负归因
+**关键词**: 时间归因, 符号抽象, 线性组合, 可解释分类, 正负归因  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/](https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/)  
 
 ## 一句话总结
 提出TimeSliver——可解释性驱动的深度学习框架,联合利用原始时序数据和符号抽象(分箱)构建保持原始时间结构的表示,每个元素线性编码对应时间段对最终预测的贡献→赋予每个时间点正/负归因分数,在7个数据集上时间归因准确率超越其他方法11%,同时在26个UEA基准上预测性能持平SOTA。

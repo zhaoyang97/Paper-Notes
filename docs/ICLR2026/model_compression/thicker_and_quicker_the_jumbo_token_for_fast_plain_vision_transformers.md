@@ -13,13 +13,17 @@ tags:
   - "plain ViT 兼容"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thicker and Quicker: A Jumbo Token for Fast Plain Vision Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nxcevynv08](https://openreview.net/forum?id=nxcevynv08)  
 **代码**: https://github.com/antofuller/jumbo  
 **领域**: 模型压缩 / 高效 ViT / 视觉骨干网络  
-**关键词**: 高效 ViT、Jumbo token、token 宽度非对称、参数共享 FFN、plain ViT 兼容
+**关键词**: 高效 ViT、Jumbo token、token 宽度非对称、参数共享 FFN、plain ViT 兼容  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/](https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/)  
 
 ## 一句话总结
 为了让小尺寸 plain ViT 既快又准，本文用一个比 patch token 宽 $J$ 倍的 "Jumbo token" 替换原来的 CLS token，并给它配一个跨层共享、只处理单个 token 的专属宽 FFN，在几乎不增加计算/显存的前提下把全局表示容量补上去——在 ImageNet-1K Nano 尺度比 ViT+Registers 提升 13%，同时保持纯 ViT 的全部生态兼容性（MAE、SAR、分割头、多模态、时间序列）。

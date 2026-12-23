@@ -13,13 +13,17 @@ tags:
   - "印度语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LexGen: Domain-aware Multilingual Lexicon Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2405.11200](https://arxiv.org/abs/2405.11200)  
 **代码**: 无  
 **领域**: NLP理解 / 多语言翻译  
-**关键词**: 词典生成, 领域感知, 多语言翻译, 门控路由, 印度语言
+**关键词**: 词典生成, 领域感知, 多语言翻译, 门控路由, 印度语言  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/](https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/)  
 
 ## 一句话总结
 

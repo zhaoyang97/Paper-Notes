@@ -13,13 +13,17 @@ tags:
   - "长程工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.35532](https://arxiv.org/abs/2609.35532)  
 **OpenReview**: [https://openreview.net/forum?id=ALHjqZW9ak](https://openreview.net/forum?id=ALHjqZW9ak)  
 **领域**: LLM Agent  
-**关键词**: Agentic RL, 评分标准演化, 技能引导探索, 自适应任务采样, 长程工具调用
+**关键词**: Agentic RL, 评分标准演化, 技能引导探索, 自适应任务采样, 长程工具调用  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出面向长程智能体强化学习的自适应评分标准-技能协同演化框架 ARISE，从在线交互轨迹中持续提炼成对的评估标准与动作技能并动态采样薄弱任务类型，将 Qwen3.5-27B 在 SkillsBench v1.1 与 Terminal-Bench v2.1 上的通过率分别提升至 45.6%（+22.2pp）与 50.6%（+9.0pp）。

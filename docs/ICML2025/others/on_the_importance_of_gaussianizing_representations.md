@@ -13,13 +13,17 @@ tags:
   - "information theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Importance of Gaussianizing Representations
 
 **会议**: ICML2025  
 **arXiv**: [2505.00685](https://arxiv.org/abs/2505.00685)  
 **代码**: [GitHub](https://github.com/DanielEftekhari/normality-normalization)  
 **领域**: 表示学习 / 归一化  
-**关键词**: Gaussianization, Power Transform, Normalization Layer, Mutual Information, Noise Robustness, information theory
+**关键词**: Gaussianization, Power Transform, Normalization Layer, Mutual Information, Noise Robustness, information theory  
+**网页版**: [https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/](https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/)  
 
 ## 一句话总结
 

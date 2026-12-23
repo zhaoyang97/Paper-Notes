@@ -13,13 +13,17 @@ tags:
   - "反思评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLAGUE: 终身学习驱动的多轮越狱即插即用框架
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=05hNleYOcG](https://openreview.net/forum?id=05hNleYOcG)  
 **代码**: 论文承诺开源（攻击框架 / 提示词 / 评测代码），未给出具体仓库链接  
 **领域**: AI安全 / LLM红队 / 多轮越狱  
-**关键词**: 多轮越狱, 红队, 终身学习, 上下文构建, 反思评分
+**关键词**: 多轮越狱, 红队, 终身学习, 上下文构建, 反思评分  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/](https://papernotes.org/ICLR2026/llm_safety/plague_plug-and-play_framework_for_lifelong_adaptive_generation_of_multi-turn_ja/)  
 
 ## 一句话总结
 PLAGUE 把一次多轮越狱攻击的"生命周期"拆成 Planner / Primer / Finisher 三个可即插即用的阶段，配上 rubric 反思评分、回溯和基于目标嵌入检索的终身记忆，让红队智能体在相近或更少的查询预算下把攻击成功率（ASR）相对提升 30%+，在被认为极难越狱的 o3 和 Claude Opus 4.1 上分别打到 81.4% 和 67.3%。

@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Data Map for Efficient Preference Data Selection and Diagnosis
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.23114](https://arxiv.org/abs/2505.23114)  
 **代码**: [GitHub](https://github.com/01choco/Alignment-Data-Map)  
 **领域**: LLM Alignment / Data Selection  
-**关键词**: 偏好学习, 数据选择, 对齐数据地图, 标注质量诊断, DPO
+**关键词**: 偏好学习, 数据选择, 对齐数据地图, 标注质量诊断, DPO  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/](https://papernotes.org/ACL2026/llm_alignment/alignment_data_map_for_efficient_preference_data_selection_and_diagnosis/)  
 
 ## 一句话总结
 

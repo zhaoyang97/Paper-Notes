@@ -13,13 +13,17 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.11880](https://arxiv.org/abs/2503.11880)  
 **代码**: 无  
 **领域**: AI安全/联邦学习  
-**关键词**: 联邦学习, LoRA微调, 个性化, 跨客户端干扰, MoE
+**关键词**: 联邦学习, LoRA微调, 个性化, 跨客户端干扰, MoE  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/](https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/)  
 
 ## 一句话总结
 提出 FedALT，通过为每个客户端维护独立的 Individual LoRA（本地训练更新）和冻结的 Rest-of-World (RoW) LoRA（其他客户端平均），配合自适应 MoE 混合器动态平衡本地知识与全局知识，彻底避免 FedAvg 聚合导致的跨客户端干扰，在异构任务联邦 LLM 微调上显著优于 SOTA。

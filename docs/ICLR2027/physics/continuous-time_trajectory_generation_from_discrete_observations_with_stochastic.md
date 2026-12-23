@@ -13,6 +13,9 @@ tags:
   - "无得分变分目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous-Time Trajectory Generation from Discrete Observations with Stochasticity
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2xgXkok1NY](https://openreview.net/forum?id=2xgXkok1NY)  
 **代码**: [https://github.com/R1fe/PhiBE-Flow](https://github.com/R1fe/PhiBE-Flow)  
 **领域**: 物理/科学计算  
-**关键词**: 连续时间轨迹生成, 随机微分方程, 概率流, PhiBE, 无得分变分目标
+**关键词**: 连续时间轨迹生成, 随机微分方程, 概率流, PhiBE, 无得分变分目标  
+**网页版**: [https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/](https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/)  
 
 ## 一句话总结
 本文提出无模型、无得分的连续时间轨迹生成框架 PhiBE-Flow，利用离散观测的短时增量与 Fokker–Planck 方程分部积分直接估计未知 SDE 诱导的概率速度场，在给出时间离散与有限样本收敛界的同时，在随机动力系统、2D 随机 Navier–Stokes 涡量演化与 KTH 视频生成上均显著优于 MCVD 和 PFI（KTH 标准 FVD 从 280.1 降至 227.5）。

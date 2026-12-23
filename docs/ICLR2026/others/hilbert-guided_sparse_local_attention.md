@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert-Guided Sparse Local Attention
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.05832](https://arxiv.org/abs/2511.05832)  
 **代码**: [GitHub](https://github.com/Yunge6666/Hilbert-Local-Attention)  
 **领域**: 高效Transformer/注意力机制  
-**关键词**: Hilbert曲线, 局部注意力, 块稀疏, FlexAttention, 视觉Transformer
+**关键词**: Hilbert曲线, 局部注意力, 块稀疏, FlexAttention, 视觉Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/](https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/)  
 
 ## 一句话总结
 利用Hilbert空间填充曲线将2D图像token重排为保持空间邻近性的1D序列，大幅提升局部注意力的块稀疏率（空块比例从87.5%到96.9%），结合FlexAttention实现窗口注意力4倍和滑动注意力18倍加速，精度损失极小。

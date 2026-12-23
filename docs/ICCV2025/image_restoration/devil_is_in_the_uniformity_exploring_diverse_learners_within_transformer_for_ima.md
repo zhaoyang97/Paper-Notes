@@ -12,13 +12,17 @@ tags:
   - "去雾去雪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Devil is in the Uniformity: Exploring Diverse Learners within Transformer for Image Restoration
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.20174](https://arxiv.org/abs/2503.20174)  
 **代码**: [https://github.com/joshyZhou/HINT](https://github.com/joshyZhou/HINT)  
 **领域**: 图像恢复  
-**关键词**: 图像恢复, Multi-Head Attention, Transformer, 低光增强, 去雾去雪
+**关键词**: 图像恢复, Multi-Head Attention, Transformer, 低光增强, 去雾去雪  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/](https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/)  
 
 ## 一句话总结
 针对标准Multi-Head Attention (MHA)中各head使用均匀子空间导致的冗余问题，提出HINT模型，通过异构层级多头注意力(HMHA)和Query-Key缓存更新(QKCU)机制增强head间多样性与交互，在5类图像恢复任务的12个benchmark上取得SOTA结果。

@@ -13,13 +13,17 @@ tags:
   - "贝叶斯归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSF: Black-box Fingerprinting via Compositional Semantics for Text-to-Image Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.16363](https://arxiv.org/abs/2604.16363)  
 **代码**: 无  
 **领域**: 扩散模型 / 模型版权 / 黑盒指纹  
-**关键词**: 文生图、模型溯源、黑盒指纹、组合语义、贝叶斯归因
+**关键词**: 文生图、模型溯源、黑盒指纹、组合语义、贝叶斯归因  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/](https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/)  
 
 ## 一句话总结
 CSF 把文生图模型当成"语义类别生成器"，用一批在微调数据里**极其罕见的组合语义提示词**（如"一只危险的城市夜行动物"）反复采样，提取模型对模糊提示的类别分布作为指纹，再用 Wasserstein 距离 + 贝叶斯归因判定一个只能 API 访问的可疑模型属于哪个受保护基座家族——在 6 个基座家族、13 个微调变体上全部通过"主导性"判据。

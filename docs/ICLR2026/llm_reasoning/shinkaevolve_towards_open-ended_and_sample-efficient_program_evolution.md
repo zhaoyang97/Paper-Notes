@@ -13,13 +13,17 @@ tags:
   - "开放式发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lKEdGCoDNC](https://openreview.net/forum?id=lKEdGCoDNC)  
 **代码**: https://github.com/SakanaAI/ShinkaEvolve  
 **领域**: LLM推理 / 程序进化 / 自动科学发现  
-**关键词**: LLM 程序进化, 样本效率, 拒绝采样, Bandit 模型选择, 开放式发现
+**关键词**: LLM 程序进化, 样本效率, 拒绝采样, Bandit 模型选择, 开放式发现  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/](https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/)  
 
 ## 一句话总结
 ShinkaEvolve 用「父代加权采样 + 代码新颖性拒绝采样 + Bandit 式 LLM 集成选择」三件套，把 LLM 驱动的程序进化从动辄数千次评估压到 150 次，并在圆填充、AIME agent 脚手架、ALE-Bench 竞赛编程、MoE 负载均衡损失四个领域上做到 state-of-the-art。

@@ -13,13 +13,17 @@ tags:
   - "闭式解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Round Scalable Analytic Federated Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bacellar_Single-Round_Scalable_Analytic_Federated_Learning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 优化/理论  
-**关键词**: 解析联邦学习, 单轮通信, 非IID不变性, 稀疏嵌入, 闭式解
+**关键词**: 解析联邦学习, 单轮通信, 非IID不变性, 稀疏嵌入, 闭式解  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/](https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/)  
 
 ## 一句话总结
 SAFLe 用「特征分桶 + 打散分组 + 稀疏嵌入求和」搭出一个确定性的非线性分类头，并证明它在数学上等价于一个高维稀疏线性回归，从而能直接套用解析联邦学习（AFL）的单轮闭式聚合律——既拿到非线性的表达力，又保留 AFL「一轮通信 + 对数据异质性完全不变」的两大优势，在三个视觉联邦基准上同时超过线性 AFL 和多轮 DeepAFL。

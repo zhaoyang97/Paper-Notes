@@ -13,13 +13,17 @@ tags:
   - "交叉注意力门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneTransporter: Optimal Transport-Guided Compositional Latent Diffusion for Single-Image Structured 3D Scene Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.22785](https://arxiv.org/abs/2602.22785)  
 **代码**: [项目页面](https://2019epwl.github.io/SceneTransporter/)  
 **领域**: 3D生成与编辑  
-**关键词**: 结构化3D场景, 最优传输, 组合扩散, 实例分离, 交叉注意力门控
+**关键词**: 结构化3D场景, 最优传输, 组合扩散, 实例分离, 交叉注意力门控  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/](https://papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/)  
 
 ## 一句话总结
 

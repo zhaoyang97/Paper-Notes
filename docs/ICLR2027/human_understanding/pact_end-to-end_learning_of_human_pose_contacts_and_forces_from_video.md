@@ -13,6 +13,9 @@ tags:
   - "端到端视频学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=6zIhJuWxmV](https://openreview.net/forum?id=6zIhJuWxmV)  
 **论文**: [Project Page](https://rihat99.github.io/PACT/)  
 **领域**: 人体理解  
-**关键词**: 3D人体姿态估计, 接触力估计, 人体-场景接触, 物理动力学, 端到端视频学习
+**关键词**: 3D人体姿态估计, 接触力估计, 人体-场景接触, 物理动力学, 端到端视频学习  
+**网页版**: [https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/](https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/)  
 
 ## 一句话总结
 PACT 在冻结的 SAM 3D Body 基础模型上引入可学习的接触-力提示 Token、世界坐标系运动特征、时序 Transformer 迭代细化与基于牛顿-欧拉方程的物理监督，首次实现从单目视频端到端联合估计 3D 人体姿态、全身接触状态与接触力，在攀岩基准 ForceWall 上将力估计 MAE 降至 85.5 N（相关系数 0.725），并可零样本泛化至 Parkour、OpenCap、RICH 与野外视频。

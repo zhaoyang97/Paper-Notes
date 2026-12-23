@@ -13,13 +13,17 @@ tags:
   - "RL效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Effectiveness and Efficiency of Agentic Tool-calling and RL Training
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00135](https://arxiv.org/abs/2606.00135)  
 **代码**: 待确认  
 **领域**: LLM Agent / 工具调用 / 强化学习  
-**关键词**: 工具调用、BFCL、GRPO、评测复现性、RL效率
+**关键词**: 工具调用、BFCL、GRPO、评测复现性、RL效率  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/](https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/)  
 
 ## 一句话总结
 作者从「评测有效性」和「训练效率」两条主线系统审视 LLM 工具调用：一方面用 BFCL 作为案例证明随机种子、多轮模板、思考历史、系统提示等"小细节"能让排行榜分数大幅漂移，使跨论文比较不可靠；另一方面定位 RL（GRPO）训练中 rollout 和 policy update 两个阶段的浪费，提出"在线预 rollout 过滤 + 最大方差 rollout 下采样"两件套，在单轮/多轮工具调用上实现 1.7× 和 2.6× 端到端加速且性能不降。

@@ -13,13 +13,17 @@ tags:
   - "大规模预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/ggtalker_talking_head_systhesis_with_generalizable_gaussian_priors_and_identity-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/ggtalker_talking_head_systhesis_with_generalizable_gaussian_priors_and_identity-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GGTalker: Talking Head Synthesis with Generalizable Gaussian Priors and Identity-Specific Adaptation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21513](https://arxiv.org/abs/2506.21513)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 说话人头合成, 3D高斯溅射, 先验-适配, FLAME, 大规模预训练
+**关键词**: 说话人头合成, 3D高斯溅射, 先验-适配, FLAME, 大规模预训练  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/ggtalker_talking_head_systhesis_with_generalizable_gaussian_priors_and_identity-/](https://papernotes.org/ICCV2025/human_understanding/ggtalker_talking_head_systhesis_with_generalizable_gaussian_priors_and_identity-/)  
 
 ## 一句话总结
 

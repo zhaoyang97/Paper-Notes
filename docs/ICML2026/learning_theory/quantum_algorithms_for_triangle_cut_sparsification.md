@@ -15,13 +15,17 @@ tags:
   - "motif 稀疏化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Algorithms for Triangle Cut Sparsification
 
 **会议**: ICML2026  
 **arXiv**: [2606.06287](https://arxiv.org/abs/2606.06287)  
 **代码**: 无（纯理论论文）  
 **领域**: 学习理论 / 量子算法 / 图稀疏化  
-**关键词**: 三角形割稀疏化, 三角形枚举, 量子游走, Grover 搜索, motif 稀疏化
+**关键词**: 三角形割稀疏化, 三角形枚举, 量子游走, Grover 搜索, motif 稀疏化  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/](https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/)  
 
 ## 一句话总结
 为「三角形割稀疏化」设计量子算法：先给出第一个有可证明加速的量子三角形枚举算法（融合重轻顶点划分、量子游走、Grover 三套路并取最优），再把它嵌进 Kapralov 等人的 motif 稀疏化框架并对后处理采样也做量子加速，从而以 $\widetilde{O}(\sqrt{mn}/\varepsilon)$ 量级的额外开销构造出 $\widetilde{O}(n/\varepsilon^2)$ 大小的 $\varepsilon$-三角形割稀疏子图，并配上匹配的 $\Omega(n/\varepsilon^2)$ 大小下界。

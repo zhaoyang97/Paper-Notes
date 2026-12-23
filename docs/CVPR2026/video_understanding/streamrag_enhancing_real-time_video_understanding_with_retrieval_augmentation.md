@@ -13,13 +13,17 @@ tags:
   - "动态知识注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamRAG: Enhancing Real-Time Video Understanding with Retrieval Augmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_StreamRAG_Enhancing_Real-Time_Video_Understanding_with_Retrieval_Augmentation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 流式视频问答, 检索增强生成, 事件分割, 低延迟字幕, 动态知识注入
+**关键词**: 流式视频问答, 检索增强生成, 事件分割, 低延迟字幕, 动态知识注入  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/](https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/)  
 
 ## 一句话总结
 StreamRAG 把 RAG 第一次系统性地搬到流式视频问答上，用「实时事件分割 + 复用历史字幕 token 的低延迟知识提取 + 按查询时效性动态选检索范围」三个即插即用模块，在不改动底座 MLLM 架构的前提下，于 OVO-Bench / StreamingBench 上把 Qwen2-VL、ViSpeak 等模型的准确率最高拉高约 11%~20%，同时把字幕生成延迟降近一半。

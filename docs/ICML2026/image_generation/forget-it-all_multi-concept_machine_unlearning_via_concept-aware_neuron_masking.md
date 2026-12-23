@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget-It-All: Multi-Concept Machine Unlearning via Concept-Aware Neuron Masking
 
 **会议**: ICML 2026  
 **arXiv**: [2601.06163](https://arxiv.org/abs/2601.06163)  
 **代码**: https://github.com/kaiyuan02415/Forget-It-All (有)  
 **领域**: AI 安全 / 扩散模型遗忘 / 模型稀疏  
-**关键词**: 多概念机器遗忘, 文本到图像扩散, 概念敏感神经元, 神经元掩码, 训练无关
+**关键词**: 多概念机器遗忘, 文本到图像扩散, 概念敏感神经元, 神经元掩码, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/](https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/)  
 
 ## 一句话总结
 本文提出训练无关的多概念遗忘框架 FIA，通过"对比概念显著性 + 时空稀疏筛选"定位每个目标概念所对应的概念敏感神经元，并在融合多概念掩码时显式保留同时响应多个概念的"概念无关神经元"，仅剪掉真正概念专属的连接，在 SD v1.5/v1.4 上以 <0.3% 的总稀疏率同时遗忘十个 Imagenette 类（平均遗忘准确率 1.9%，整体得分 86%）以及多艺术家风格和不良内容。

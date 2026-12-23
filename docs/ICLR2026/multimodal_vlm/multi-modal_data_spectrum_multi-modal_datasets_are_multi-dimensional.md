@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Data Spectrum: Multi-modal Datasets are Multi-dimensional
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23499](https://arxiv.org/abs/2509.23499)  
 **代码**: [GitHub](https://github.com/divyam3897/multimodal-spectrum)  
 **领域**: 信号通信  
-**关键词**: 多模态学习, 基准评测, 模态依赖, VQA, MLLM
+**关键词**: 多模态学习, 基准评测, 模态依赖, VQA, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/](https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/)  
 
 ## 一句话总结
 

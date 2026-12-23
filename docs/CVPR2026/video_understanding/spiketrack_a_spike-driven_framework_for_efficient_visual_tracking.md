@@ -13,13 +13,17 @@ tags:
   - "记忆检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeTrack: A Spike-driven Framework for Efficient Visual Tracking
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23963](https://arxiv.org/abs/2602.23963)  
 **代码**: 有（论文中提及）  
 **领域**: 视频理解  
-**关键词**: 脉冲神经网络, 视觉跟踪, 能效, 非对称架构, 记忆检索
+**关键词**: 脉冲神经网络, 视觉跟踪, 能效, 非对称架构, 记忆检索  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/](https://papernotes.org/CVPR2026/video_understanding/spiketrack_a_spike-driven_framework_for_efficient_visual_tracking/)  
 
 ## 一句话总结
 提出 SpikeTrack，首个完全符合脉冲驱动范式的 RGB 视觉跟踪框架，通过非对称时间步扩展、单向信息流和脑启发记忆检索模块（MRM），在 SNN 跟踪器中达到 SOTA 并与 ANN 跟踪器持平，同时能耗仅为 TransT 的 1/26。

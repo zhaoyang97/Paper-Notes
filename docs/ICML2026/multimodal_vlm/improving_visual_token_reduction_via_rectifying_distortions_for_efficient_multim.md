@@ -13,6 +13,9 @@ tags:
   - "LLaVA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESTORE: 通过矫正失真改进视觉 Token 缩减以提升 MLLM 推理效率
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://cvlab.yonsei.ac.kr/projects/RESTORE (项目主页)  
 **领域**: 多模态VLM / LLM效率  
 **关键词**: 视觉 Token 缩减, MLLM 加速, RoPE 注意力校准, Anchor Token 选择, LLaVA  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/](https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/)  
 
 ## 一句话总结
 RESTORE 把现有视觉 Token 缩减(VTR)中被忽略的"位置失真"和"注意力衰减"两个问题摆到台面上,通过给 RoPE 衰减加一个距离感知的反向补偿项,再用兼顾代表性与判别性的 anchor 选择策略改进 token 合并,使得 LLaVA-1.5-7B 在 64 token(约 11% 保留率)下仍能逼近全 token 性能。

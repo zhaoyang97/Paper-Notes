@@ -13,13 +13,17 @@ tags:
   - "多奖励聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaCo-RL: Advancing Reinforcement Learning for Consistent Image Generation with Pairwise Reward Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ping_PaCo-RL_Advancing_Reinforcement_Learning_for_Consistent_Image_Generation_with_Pairwise_CVPR_2026_paper.html)  
 **代码**: 待确认（论文提供 Project page）  
 **领域**: 图像生成 / 一致性生成 / 强化学习 / 奖励建模  
-**关键词**: 一致图像生成, 成对奖励模型, GRPO, 分辨率解耦, 多奖励聚合
+**关键词**: 一致图像生成, 成对奖励模型, GRPO, 分辨率解耦, 多奖励聚合  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/](https://papernotes.org/CVPR2026/image_generation/paco-rl_advancing_reinforcement_learning_for_consistent_image_generation_with_pa/)  
 
 ## 一句话总结
 PaCo-RL 把一致图像生成（图像编辑 + 文生图集）当成一个 RL 问题来做：先用自动子图配对造一个大规模一致性排序数据集训出专门评判"两张图是否一致"的成对奖励模型 PaCo-Reward，再用一个低分辨率训练 + log 抑制多奖励的高效 RL 算法 PaCo-GRPO 去优化生成模型，在两类任务上把一致性指标提升 10.3%–11.7%、训练效率近乎翻倍且更稳定。

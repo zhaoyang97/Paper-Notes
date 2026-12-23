@@ -13,6 +13,9 @@ tags:
   - "视频分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric World Models from Few-Shot Annotations for Sample-Efficient Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://oc-storm.weipuzhang.com](https://oc-storm.weipuzhang.com)  
 **代码**: 见项目页  
 **领域**: 强化学习 / 世界模型 / 样本高效 RL  
-**关键词**: 物体中心表示, 世界模型, 模型驱动 RL, 少样本标注, 视频分割
+**关键词**: 物体中心表示, 世界模型, 模型驱动 RL, 少样本标注, 视频分割  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/](https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/)  
 
 ## 一句话总结
 OC-STORM 用冻结的视频分割基础模型（Cutie/SAM2）从极少量（6–12 帧）标注里抽出决策关键物体的紧凑向量特征，喂进世界模型让它把建模容量聚焦到小而关键的物体上，从而在 Atari 100k 和视觉复杂的《空洞骑士》Boss 战上显著超过 STORM 基线、取得 SOTA 级样本效率。

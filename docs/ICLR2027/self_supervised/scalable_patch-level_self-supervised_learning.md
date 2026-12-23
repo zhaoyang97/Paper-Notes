@@ -12,13 +12,17 @@ tags:
   - "稠密预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Patch-Level Self-Supervised Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.10013](https://arxiv.org/abs/2610.10013)  
 **OpenReview**: [https://openreview.net/forum?id=BA5DBUsGbS](https://openreview.net/forum?id=BA5DBUsGbS)  
 **领域**: 自监督/表示学习  
-**关键词**: 自监督学习, Patch 级表示学习, 多视角 InfoMax, 视觉基础模型, 稠密预测
+**关键词**: 自监督学习, Patch 级表示学习, 多视角 InfoMax, 视觉基础模型, 稠密预测  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/](https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/)  
 
 ## 一句话总结
 本文从多视角 InfoMax 信息论目标出发，提出纯 Patch 级学生-教师自监督方法 JEM，通过跨视角 KL 对齐与全局、结构两项显式防坍塌正则，首次将纯潜空间 Patch 级 SSL 稳定扩展至 7B 参数规模，在多项分割与稠密预测基准上超越 DINOv2，并在全景分割上以 12 倍更少数据超越 DINOv3。

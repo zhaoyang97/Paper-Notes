@@ -12,6 +12,9 @@ tags:
   - "参数化光源控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncLight: Single-Edit Multi-View Relighting
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2601.16981](https://arxiv.org/abs/2601.16981) [https://openreview.net/forum?id=zkf4gdBviG](https://openreview.net/forum?id=zkf4gdBviG)  
 **代码**: [https://color.cvc.uab.cat/synclight/](https://color.cvc.uab.cat/synclight/)  
 **领域**: 图像生成  
-**关键词**: 多视角重光照, 潜空间桥接匹配, 跨视角注意力, 单步推理, 参数化光源控制
+**关键词**: 多视角重光照, 潜空间桥接匹配, 跨视角注意力, 单步推理, 参数化光源控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/](https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/)  
 
 ## 一句话总结
 SyncLight 提出一种免相机位姿的多视角室内场景生成式重光照框架，用户仅需在单张参考图像上点击光源并设定强度与色度，模型通过多视角扩散变换器与潜空间桥接匹配（Latent Bridge Matching），即可在单次前向推理中将光照编辑零样本扩展并严格一致地传播至任意视角。

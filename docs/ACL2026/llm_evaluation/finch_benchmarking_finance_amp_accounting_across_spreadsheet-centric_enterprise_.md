@@ -13,13 +13,17 @@ tags:
   - "长时序任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.13168](https://arxiv.org/abs/2512.13168)  
 **代码**: [HuggingFace](https://huggingface.co/FinWorkBench)  
 **领域**: LLM评测  
-**关键词**: 金融会计, 电子表格, 企业工作流, Agent评估, 长时序任务
+**关键词**: 金融会计, 电子表格, 企业工作流, Agent评估, 长时序任务  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/](https://papernotes.org/ACL2026/llm_evaluation/finch_benchmarking_finance_amp_accounting_across_spreadsheet-centric_enterprise_/)  
 
 ## 一句话总结
 

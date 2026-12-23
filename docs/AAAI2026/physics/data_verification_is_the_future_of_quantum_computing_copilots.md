@@ -13,13 +13,17 @@ tags:
   - "验证优先架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Verification is the Future of Quantum Computing Copilots
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.04072](https://arxiv.org/abs/2602.04072)  
 **代码**: 无  
 **领域**: 量子计算 / AI4Science  
-**关键词**: 量子电路优化, LLM幻觉, 形式验证, 数据质量, 验证优先架构
+**关键词**: 量子电路优化, LLM幻觉, 形式验证, 数据质量, 验证优先架构  
+**网页版**: [https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/](https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/)  
 
 ## 一句话总结
 这是一篇 position paper，提出量子计算 AI 助手（Copilot）必须将数据验证从事后过滤提升为架构级基础——通过三个立场论证：(1) 验证数据是最低要求，(2) 先验约束优于后验过滤，(3) 受物理定律约束的科学领域需要验证感知架构。实验表明无验证数据的 LLM 在电路优化上最高仅达 79% 准确率。

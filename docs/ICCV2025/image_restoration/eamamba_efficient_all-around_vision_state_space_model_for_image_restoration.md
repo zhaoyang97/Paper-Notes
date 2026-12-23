@@ -12,13 +12,17 @@ tags:
   - "all-around scanning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAMamba: Efficient All-Around Vision State Space Model for Image Restoration
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.22246](https://arxiv.org/abs/2506.22246)  
 **代码**: [https://github.com/daidaijr/EAMamba](https://github.com/daidaijr/EAMamba)  
 **领域**: 图像恢复  
-**关键词**: Vision Mamba, state space model, image restoration, multi-head selective scan, all-around scanning
+**关键词**: Vision Mamba, state space model, image restoration, multi-head selective scan, all-around scanning  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/](https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/)  
 
 ## 一句话总结
 本文提出EAMamba框架，通过多头选择性扫描模块（MHSSM）和全方位扫描策略（all-around scanning），在不增加计算复杂度和参数量的情况下实现多方向扫描，解决了Vision Mamba在图像恢复中的计算开销和局部像素遗忘问题，在超分辨率、去噪、去模糊、去雾等任务上取得了31-89%的FLOPs降低同时保持优异性能。

@@ -13,13 +13,17 @@ tags:
   - "诊断数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.10740](https://arxiv.org/abs/2606.10740)  
 **代码**: 数据集 gated 发布于 Hugging Face  
 **领域**: LLM推理 / AI安全 / 思维链忠实度  
-**关键词**: 多轮安全, 思维链, 对齐伪装, 推理不忠实, 诊断数据集
+**关键词**: 多轮安全, 思维链, 对齐伪装, 推理不忠实, 诊断数据集  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/](https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/)  
 
 ## 一句话总结
 本文指出多轮推理模型的安全失败大多对"末轮分数评测"隐形——模型可能早早锁死一个不安全立场却让最终拒答率看起来和对齐良好的基线一样,于是提出一个轨迹级诊断框架 **CoT–Output 2×2 安全矩阵**:沿"内部推理(CoT)"和"可见输出"两条独立轴给每一轮打标,划出四种失败格,并首次命名出 **context-injection failure(CoT 安全但输出有害)** 这一被忽视的失败模式。

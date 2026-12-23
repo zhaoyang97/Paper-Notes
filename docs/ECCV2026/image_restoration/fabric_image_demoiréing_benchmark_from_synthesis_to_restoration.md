@@ -13,6 +13,9 @@ tags:
   - "各向异性滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fabric Image Demoiréing Benchmark from Synthesis to Restoration
 
 **会议**: ECCV 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像恢复  
 **关键词**: 织物去摩尔纹, 基准数据集, 物理仿真, 保守恢复, 各向异性滤波  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/](https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/)  
 
 ## 一句话总结
 

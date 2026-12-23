@@ -13,6 +13,9 @@ tags:
   - "学习图像压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaQuant: Dynamic Mixed-Precision Quantization for Learned Image Compression
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/baoyu2020/DynaQuant](https://github.com/baoyu2020/DynaQuant)  
 **领域**: 模型压缩  
 **关键词**: 图像压缩量化, 混合精度, 动态比特宽度分配, 量化感知训练, 学习图像压缩  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/](https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/)  
 
 ## 一句话总结
 针对学习图像压缩（LIC）模型部署效率低的痛点，提出DynaQuant框架，在参数层面通过可学习scale/zero-point + Distance-Aware Gradient Modulator实现内容自适应量化，在架构层面通过轻量Bit-Width Selector动态为每层分配最优比特宽度，在Cheng2020/ELIC/Ballé三个基线上实现接近FP32的R-D性能，同时获得最高5.17×加速和模型大小降至原来的~1/4。

@@ -13,13 +13,17 @@ tags:
   - "网格参数化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtUV: Artist-style UV Unwrapping
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LN7VQ3ed1t](https://openreview.net/forum?id=LN7VQ3ed1t)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: UV 展开, 艺术家风格, 表面切缝, 自编码器, 网格参数化
+**关键词**: UV 展开, 艺术家风格, 表面切缝, 自编码器, 网格参数化  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/](https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/)  
 
 ## 一句话总结
 ArtUV 把"专业美术师手工拆 UV"这件事自动化成端到端两阶段流程——先用 SeamGPT 预测语义切缝、再用一个图卷积+金字塔自编码器把传统软件拆出的"粗糙 UV"回归成偏移量、调成整洁低畸变的艺术家风格 UV 图，在畸变、利用率、速度上都超过 Blender/Maya 乃至人工手拆。

@@ -13,6 +13,9 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-Specific Prompt Fusion Discovery via Differentiable Search in Vision Foundation Models
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://xixiaouab.github.io/Prompt-Fusion-Discovery/](https://xixiaouab.github.io/Prompt-Fusion-Discovery/)  
 **代码**: 见项目页（论文未直接给 GitHub 链接）  
 **领域**: 多模态VLM / 视觉基础模型 / 参数高效微调  
-**关键词**: 视觉 prompt tuning、可微架构搜索、逐层融合、DARTS、信息瓶颈
+**关键词**: 视觉 prompt tuning、可微架构搜索、逐层融合、DARTS、信息瓶颈  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/](https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/)  
 
 ## 一句话总结
 本文把视觉 prompt tuning 里「prompt 与 image token 怎么融合」这件一直被写死为拼接/相加的事，重新表述成一个双层优化问题，用可微架构搜索（DARTS）为冻结 ViT 的**每一层各自挑选**一个融合算子（concat / add / affine / cross-attention），在只调 0.75% 参数的前提下把 VTAB-1k 均值刷到 77.01%，并揭示「融合方式本身」是 prompt tuning 里此前被忽视的一阶变量。

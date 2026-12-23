@@ -13,13 +13,17 @@ tags:
   - "沉浸式环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODI-Bench: Can MLLMs Understand Immersive Omnidirectional Environments?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fT8FrhGNo0](https://openreview.net/forum?id=fT8FrhGNo0)  
 **代码**: https://github.com/ylylyl-sjtu/ODI-Bench (有)  
 **领域**: 多模态VLM  
-**关键词**: 全景图像理解, MLLM评测基准, 空间推理, 链式思考, 沉浸式环境
+**关键词**: 全景图像理解, MLLM评测基准, 空间推理, 链式思考, 沉浸式环境  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/](https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/)  
 
 ## 一句话总结
 本文构建了首个系统评测 MLLM 全景图像（ODI）理解能力的基准 ODI-Bench（2,000 张真实全景图、4,254 个 QA、10 个细粒度任务、闭式+开放双格式），用 20 个主流模型证明现有 MLLM 在沉浸式空间理解上几乎只比盲猜略强，并提出免训练的链式思考框架 Omni-CoT，把 o3 等模型的总分平均提升 6~8 个百分点。

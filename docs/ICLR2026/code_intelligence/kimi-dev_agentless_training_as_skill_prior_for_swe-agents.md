@@ -14,6 +14,9 @@ tags:
   - "测试时自博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kimi-Dev: Agentless Training as Skill Prior for SWE-agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/MoonshotAI/Kimi-Dev](https://github.com/MoonshotAI/Kimi-Dev)（模型 [Kimi-Dev-72B](https://huggingface.co/moonshotai/Kimi-Dev-72B)）  
 **领域**: 代码智能 / SWE 编程智能体  
 **关键词**: SWE-bench, Agentless, SWE-Agent, 技能先验, 强化学习, 测试时自博弈  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/](https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/)  
 
 ## 一句话总结
 本文提出把 Agentless（工作流式）训练当作 SWE-Agent（多轮交互式）的"技能先验"，用一套 mid-training + cold-start + RL + 测试时自博弈的配方训出开源模型 Kimi-Dev，在 SWE-bench Verified 上取得工作流方案 SoTA 的 60.4%，再用 5k 条轨迹轻量 SFT 即把它升级成 48.6% pass@1 的智能体，与 Claude 3.5 Sonnet 持平。

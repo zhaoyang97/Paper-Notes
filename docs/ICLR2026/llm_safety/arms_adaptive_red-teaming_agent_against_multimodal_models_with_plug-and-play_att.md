@@ -13,13 +13,17 @@ tags:
   - "MCP 即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMS: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wQ4OykcxaV](https://openreview.net/forum?id=wQ4OykcxaV)  
 **代码**: 待确认（作者承诺开源到 GitHub + HuggingFace）  
 **领域**: 多模态安全 / 红队测试 / VLM 越狱  
-**关键词**: 多模态红队、VLM 安全、自适应攻击、分层记忆、MCP 即插即用
+**关键词**: 多模态红队、VLM 安全、自适应攻击、分层记忆、MCP 即插即用  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/](https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/)  
 
 ## 一句话总结
 ARMS 是首个针对视觉-语言模型（VLM）、能按"风险定义"可控生成攻击样本的自适应红队 agent：它把 17 种多模态攻击各封装成一个 MCP server 做即插即用编排，用"风险类别 × 攻击策略"二维分层记忆配合 ε-greedy 探索来对抗模式崩溃、最大化攻击多样性，在 6 个评测上平均把攻击成功率（ASR）较最强基线提升 52.1 个百分点，甚至把以稳健著称的 Claude-4-Sonnet 攻破到 90%+ ASR。

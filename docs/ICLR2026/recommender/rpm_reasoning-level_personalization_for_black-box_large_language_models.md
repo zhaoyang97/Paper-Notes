@@ -13,13 +13,17 @@ tags:
   - "推理路径检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPM: Reasoning-Level Personalization for Black-Box Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKKVLHFzZ8](https://openreview.net/forum?id=oKKVLHFzZ8)  
 **代码**: https://github.com/jieyong99/RPM  
 **领域**: LLM个性化 / 黑盒大模型 / 推荐与用户建模  
-**关键词**: 黑盒LLM个性化, 推理级个性化, 用户行为建模, 特征因子, 推理路径检索
+**关键词**: 黑盒LLM个性化, 推理级个性化, 用户行为建模, 特征因子, 推理路径检索  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/](https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/)  
 
 ## 一句话总结
 RPM 把黑盒 LLM 的个性化从"对齐最终回答"升级为"对齐底层推理过程"：它从原始用户历史里自动抽取「特征→因子→统计量」的结构化用户模型，为每条历史构造个性化推理路径，再用基于特征的检索把这些推理示例喂给模型，让 LLM 沿着用户自己的逻辑来推理，在四类任务上一致超过现有的回答级个性化方法且更可解释。

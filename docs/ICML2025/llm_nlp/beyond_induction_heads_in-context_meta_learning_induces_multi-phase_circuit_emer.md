@@ -13,6 +13,9 @@ tags:
   - "Mechanistic Interpretability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Induction Heads: In-Context Meta Learning Induces Multi-Phase Circuit Emergence
 
 **会议**: ICML 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [gouki510/In-Context-Meta-Learning](https://github.com/gouki510/In-Context-Meta-Learning)  
 **领域**: LLM/NLP · 机械可解释性 · In-Context Learning  
 **关键词**: In-Context Learning, Induction Head, Multi-Phase Circuit, Meta-Learning, Mechanistic Interpretability  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/](https://papernotes.org/ICML2025/llm_nlp/beyond_induction_heads_in-context_meta_learning_induces_multi-phase_circuit_emer/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "动态改进奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Alignment Waltz: Jointly Training Agents to Collaborate for Safety
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2NBS9ilNqM](https://openreview.net/forum?id=2NBS9ilNqM)  
 **代码**: 无  
 **领域**: 对齐RLHF / AI安全  
-**关键词**: 多智能体强化学习, 安全对齐, 过度拒答, 协作反馈, 动态改进奖励
+**关键词**: 多智能体强化学习, 安全对齐, 过度拒答, 协作反馈, 动态改进奖励  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/](https://papernotes.org/ICLR2026/llm_safety/the_alignment_waltz_jointly_training_agents_to_collaborate_for_safety/)  
 
 ## 一句话总结
 WALTZRL 把安全对齐重新表述成对话智能体与反馈智能体之间的「正和协作博弈」，用一个会随训练演化的动态改进奖励（DIR）联合训练两个智能体，让不安全回答和过度拒答都被「修好」而不是被「拦死」，在五个数据集上同时把攻击成功率（39.0%→4.6%）和过度拒答率（45.3%→9.9%）大幅压低，且几乎不损失通用能力。

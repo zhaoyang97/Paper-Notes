@@ -13,13 +13,17 @@ tags:
   - "E(3) 等变网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Transferable Acceleration Method for Density Functional Theory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JNuk3yGDKE](https://openreview.net/forum?id=JNuk3yGDKE)  
 **代码**: [SCFbench 数据集](https://huggingface.co/datasets/ByteDance-Seed/SCFbench)（含配套代码）  
 **领域**: AI for Science / 计算化学 / 等变神经网络  
-**关键词**: DFT 加速, SCF 初猜, 电子密度, 辅助基, E(3) 等变网络
+**关键词**: DFT 加速, SCF 初猜, 电子密度, 辅助基, E(3) 等变网络  
+**网页版**: [https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/](https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/)  
 
 ## 一句话总结
 针对密度泛函理论（DFT）的自洽场（SCF）迭代慢的痛点，本文不再像主流做法那样预测哈密顿矩阵，而是用 E(3) 等变网络预测**电子密度在紧凑辅助基下的展开系数**，并给出把这个密度真正转成 SCF 初猜的完整流程；仅用 20 原子以内的小分子训练，就能直接把 60 原子分子的 SCF 迭代平均减少 33.3%，且无需重训就能加速多达 900 原子的聚合物/多肽体系，而基于哈密顿的基线在大分子上往往不收敛。

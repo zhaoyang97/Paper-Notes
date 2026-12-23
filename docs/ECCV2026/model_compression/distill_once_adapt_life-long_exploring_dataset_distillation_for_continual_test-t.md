@@ -13,6 +13,9 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distill Once, Adapt Life-Long: Exploring Dataset Distillation for Continual Test-Time Adaptation
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/blue-531/DOALL](https://github.com/blue-531/DOALL)  
 **领域**: 模型压缩  
 **关键词**: 数据集蒸馏, 持续测试时适应, 灾难性遗忘, 源域锚点, 即插即用  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/](https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/)  
 
 ## 一句话总结
 DO-ALL 在部署前用数据集蒸馏（DD）将源域压缩为一小组合成锚点（每个锚点包含合成样本、源模型软标签和潜在特征），测试时通过特征空间余弦相似度为每个目标样本匹配语义最近的锚点，用锚点回放、目标-锚点 MixUp 正则化和多层 MMD 特征对齐稳定模型更新，并辅以有害自适应混合机制按参数组梯度有害程度选择性回退到源模型初始化，以即插即用方式一致提升 EATA、RMT、ROID、ASR 等多种 CTTA 方法在 ImageNet-C 和 CCC 基准上的长期鲁棒性。

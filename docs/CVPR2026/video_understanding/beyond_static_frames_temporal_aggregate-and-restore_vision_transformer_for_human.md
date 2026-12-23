@@ -13,6 +13,9 @@ tags:
   - "ViTPose"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Static Frames: Temporal Aggregate-and-Restore Vision Transformer for Human Pose Estimation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zgspose/TARViTPose  
 **领域**: 视频理解 / 人体姿态估计  
 **关键词**: 视频姿态估计, Vision Transformer, 时序聚合, 关节级注意力, ViTPose  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/](https://papernotes.org/CVPR2026/video_understanding/beyond_static_frames_temporal_aggregate-and-restore_vision_transformer_for_human/)  
 
 ## 一句话总结
 在不改动 ViTPose 朴素 ViT 主干和轻量解码器的前提下，TAR-ViTPose 用「关节为中心的时序聚合（JTA）+ 全局恢复注意力（GRA）」即插即用地把相邻帧的关节特征对齐聚合并注回当前帧，使视频 2D 姿态估计在 PoseTrack2017 上比单帧 ViTPose 提升 +2.3 mAP，同时跑得更快（ViT-S 达 413 fps）。

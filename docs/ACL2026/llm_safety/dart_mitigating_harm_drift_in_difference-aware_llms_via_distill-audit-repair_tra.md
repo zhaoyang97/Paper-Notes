@@ -13,13 +13,17 @@ tags:
   - "过度拒绝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DART: Mitigating Harm Drift in Difference-Aware LLMs via Distill-Audit-Repair Training
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16845](https://arxiv.org/abs/2604.16845)  
 **代码**: [GitHub](https://github.com/dart-framework)  
 **领域**: 医学图像  
-**关键词**: 差异感知, 危害漂移, 蒸馏-审计-修复, 安全对齐, 过度拒绝
+**关键词**: 差异感知, 危害漂移, 蒸馏-审计-修复, 安全对齐, 过度拒绝  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/](https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/)  
 
 ## 一句话总结
 DART 发现并解决了"危害漂移"问题——微调 LLM 提高差异感知分类准确率（如识别合法的人口统计差异）的同时，模型生成的解释变得更有害。通过蒸馏-审计-修复三阶段管线，DART 将 Llama-3-8B 准确率从 39.0% 提升到 68.8%，同时减少 72.6% 的危害漂移案例。

@@ -13,13 +13,17 @@ tags:
   - "累积误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PM-KVQ: Progressive Mixed-Precision KV Cache Quantization for Long-CoT LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vem6FQvRvq](https://openreview.net/forum?id=Vem6FQvRvq)  
 **代码**: https://github.com/thu-nics/PM-KVQ  
 **领域**: 模型压缩  
-**关键词**: KV Cache 量化、混合精度、长链思维、位置插值、累积误差
+**关键词**: KV Cache 量化、混合精度、长链思维、位置插值、累积误差  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/](https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/)  
 
 ## 一句话总结
 针对长链思维（long-CoT）推理大模型 KV Cache 显存爆炸的问题，PM-KVQ 用「渐进式降位宽 + 按 block 分配位宽」吃满显存预算来压低累积量化误差，再用「短数据 + 位置插值」的校准近似长序列分布，在相同显存下把推理 benchmark 准确率最多拉高 8%，同时相对 16-bit 原模型获得 2.73–5.18× 吞吐。

@@ -13,13 +13,17 @@ tags:
   - "共识误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAB: A First-Order AB-based Gradient Algorithm for Distributed Bilevel Optimization over Time-Varying Directed Graphs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.06328](https://arxiv.org/abs/2605.06328)  
 **代码**: https://anonymous.4open.science/r/FAB-HE66 (匿名)  
 **领域**: 分布式优化 / 双层优化 / 强化学习  
-**关键词**: Push-Pull/AB, 时变有向图, 双层优化, 一阶算法, 共识误差
+**关键词**: Push-Pull/AB, 时变有向图, 双层优化, 一阶算法, 共识误差  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/](https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/)  
 
 ## 一句话总结
 本文提出 FAB——首个面向时变有向图分布式双层优化的纯一阶算法，将 AB/Push-Pull 通信与值函数惩罚法相结合，给出非渐近 $\mathcal{O}(K^{-2/3})$ 收敛率，并顺带解决了 AB/Push-Pull 在时变有向图非凸场景下收敛率长期悬而未决的开放问题。

@@ -13,6 +13,9 @@ tags:
   - "黑盒审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMSurgeon: Diagnosing Data Mixture of Large Language Models
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文标注 Code & Data: LLMSurgeon，缓存未给出具体 URL  
 **领域**: LLM 透明性 / 训练数据审计 / 模型治理  
 **关键词**: 数据混合审计、训练语料组成、标签偏移、混淆矩阵、黑盒审计  
+**网页版**: [https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/](https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/)  
 
 ## 一句话总结
 LLMSurgeon 把“这个 LLM 到底训练在什么数据上”形式化为 Data Mixture Surgery，并用代理分类器的软混淆矩阵反演生成文本中的领域分布，从而在只访问模型输出的条件下估计预训练数据混合比例。

@@ -13,13 +13,17 @@ tags:
   - "异构数据统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Number-Free Text-to-Motion Generation Via Flow Matching
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unified_Number-Free_Text-to-Motion_Generation_Via_Flow_Matching_CVPR_2026_paper.html)  
 **代码**: https://githubhgh.github.io/umf/ （项目页）  
 **领域**: 文本到动作生成 / 人体理解  
-**关键词**: 多人动作生成、Flow Matching、金字塔流、误差累积、异构数据统一
+**关键词**: 多人动作生成、Flow Matching、金字塔流、误差累积、异构数据统一  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/](https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/)  
 
 ## 一句话总结
 UMF 用一个统一的多 token 隐空间把单人和多人动作数据集打通，再用「金字塔运动流（P-Flow）单次生成动作先验 + 半噪声运动流（S-Flow）多次自回归生成反应」的 1+N 范式，在文本驱动的「任意人数」多人动作生成上做到 SOTA（InterHuman FID 4.772），同时推理比 FreeMotion 快约 5 倍。

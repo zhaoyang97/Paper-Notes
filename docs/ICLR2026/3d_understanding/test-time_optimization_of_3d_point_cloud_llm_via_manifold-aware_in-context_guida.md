@@ -13,13 +13,17 @@ tags:
   - "OOD检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Optimization of 3D Point Cloud LLM via Manifold-Aware In-Context Guidance and Refinement
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qsra0EsUpe](https://openreview.net/forum?id=qsra0EsUpe)  
 **代码**: https://github.com/handsome999KK/PGLLM  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D点云LLM, 测试时优化, 上下文学习, 标签传播, OOD检测
+**关键词**: 3D点云LLM, 测试时优化, 上下文学习, 标签传播, OOD检测  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/](https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/)  
 
 ## 一句话总结
 本文提出 Point-Graph LLM（PGLLM），在不重训任何模型的前提下，于测试时把无标注支持集组织成一张 KNN 图，用近邻样本的 3D caption 作为上下文示例（in-context guidance）注入第二阶段 LLM，再用基于标签传播的置信度分数细化（score refinement）来纠正噪声预测，几乎零额外算力地提升了 3D 识别、OOD 检测和 captioning 的准确率与鲁棒性。

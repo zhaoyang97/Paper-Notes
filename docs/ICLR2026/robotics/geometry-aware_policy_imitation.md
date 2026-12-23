@@ -14,6 +14,9 @@ tags:
   - "动力系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Policy Imitation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目主页](https://yimingli1998.github.io/projects/GPI/)  
 **领域**: 机器人 / 模仿学习  
 **关键词**: 模仿学习, 距离场, 流场控制, 非参数策略, 多模态, 动力系统  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/](https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/)  
 
 ## 一句话总结
 GPI 把专家示范看作状态空间里的几何曲线而非状态-动作样本集，从曲线诱导出的距离场中导出"推进流 + 吸引流"两个互补的控制原语，组合成一个非参数、可解释的向量场直接驱动机器人，在比扩散策略成功率更高的同时推理快 20–100×、内存省两个数量级。

@@ -12,13 +12,17 @@ tags:
   - "运动预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DONUT: A Decoder-Only Model for Trajectory Prediction
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.06854](https://arxiv.org/abs/2506.06854)  
 **代码**: [https://vision.rwth-aachen.de/donut](https://vision.rwth-aachen.de/donut)  
 **领域**: 自动驾驶  
-**关键词**: 轨迹预测, decoder-only, 自回归模型, 运动预测, 自动驾驶
+**关键词**: 轨迹预测, decoder-only, 自回归模型, 运动预测, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/](https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/)  
 
 ## 一句话总结
 DONUT受LLM中decoder-only架构启发，提出用统一的自回归模型处理历史和未来轨迹，配合"过预测（overprediction）"策略让模型更好预判未来，在Argoverse 2基准上取得SOTA。

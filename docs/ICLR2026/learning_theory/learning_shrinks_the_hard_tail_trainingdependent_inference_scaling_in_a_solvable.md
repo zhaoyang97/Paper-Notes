@@ -14,6 +14,9 @@ tags:
   - "算力分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Shrinks the Hard Tail: Training-Dependent Inference Scaling in a Solvable Linear Model
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory  
 **关键词**: 神经标度律, inference-time compute, pass@k, 实例难度异质性, 可解线性模型, 算力分配  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/](https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/)  
 
 ## 一句话总结
 本文用一个可解析的"潜在实例难度（LID）"线性微调模型，证明 pass@k 失败率的幂律指数 $\beta_{\text{eff}}(N)$ 是**训练相关**的——它随训练样本量 $N$ 增大而上升，最终饱和到由难度分布尾部决定的内禀上限 $\beta$，从而把训练侧标度律和推理侧标度律在一个闭式框架里统一起来。

@@ -13,13 +13,17 @@ tags:
   - "遮挡补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MV2UV_Generating_High-quality_UV_Texture_Maps_with_Multiview_Prompts_CVPR_2026_paper.html)  
 **代码**: 未提及  
 **领域**: 3D生成与编辑  
-**关键词**: UV 纹理生成、多视图扩散、几何位置编码、参考注意力、遮挡补全
+**关键词**: UV 纹理生成、多视图扩散、几何位置编码、参考注意力、遮挡补全  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/](https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/)  
 
 ## 一句话总结
 MV2UV 把多视图扩散生成的图像当作"语义提示"，在 UV 空间用一个微调过的 SDXL 扩散模型直接生成纹理图，并用像素对齐的 3D 坐标（XYZ）作为跨注意力的位置编码，从而在补全遮挡区域的同时自动化解多视图不一致，在 GSO/DTC 上把 FID 大幅刷低。

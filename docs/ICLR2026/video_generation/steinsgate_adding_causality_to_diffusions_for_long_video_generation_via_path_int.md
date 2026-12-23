@@ -13,13 +13,17 @@ tags:
   - "推理时引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteinsGate: 用路径积分为扩散模型注入因果性以生成长视频
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8WS5nDWIWE](https://openreview.net/forum?id=8WS5nDWIWE)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型 / 长视频  
-**关键词**: 长视频生成, 时序因果, 路径积分, 自回归视频续写, 推理时引导
+**关键词**: 长视频生成, 时序因果, 路径积分, 自回归视频续写, 推理时引导  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/](https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/)  
 
 ## 一句话总结
 本文提出 InstructVC 框架与其推理时实例 SteinsGate，用 MLLM 把长提示拆成「动作—时长」序列做细粒度时序控制，再用一个全新的 **Video Path Integral**（视频路径积分）把预训练 TI2V 扩散模型在推理时改造成"历史感知"的自回归续写模型，从而生成动作连贯、过渡自然的多动作长视频。

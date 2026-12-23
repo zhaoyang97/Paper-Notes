@@ -15,13 +15,17 @@ tags:
   - "双线索一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-time Ego-Exo-centric Adaptation for Action Anticipation via Multi-Label Prototype Growing and Dual-Clue Consistency
 
 **会议**: CVPR2026  
 **arXiv**: [2603.09798](https://arxiv.org/abs/2603.09798)  
 **代码**: [ZhaofengSHI/DCPGN](https://github.com/ZhaofengSHI/DCPGN)  
 **领域**: 机器人 / Ego-Exo 视角适应  
-**关键词**: test-time adaptation, Ego-Exo, Action Anticipation, Multi-Label, Prototype Learning, CLIP, 双线索一致性
+**关键词**: test-time adaptation, Ego-Exo, Action Anticipation, Multi-Label, Prototype Learning, CLIP, 双线索一致性  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/](https://papernotes.org/CVPR2026/robotics/test-time_ego-exo-centric_adaptation_for_action_anticipation_via_multi-label_pro/)  
 
 ## 一句话总结
 

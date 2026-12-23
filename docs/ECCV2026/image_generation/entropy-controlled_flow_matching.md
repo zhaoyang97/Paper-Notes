@@ -13,12 +13,16 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Controlled Flow Matching
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.22265](https://arxiv.org/abs/2602.22265)  
 **领域**: 生成模型 / 最优传输理论  
-**关键词**: Flow Matching, 熵控制, 模式坍塌, Schrödinger Bridge, 最优传输
+**关键词**: Flow Matching, 熵控制, 模式坍塌, Schrödinger Bridge, 最优传输  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/](https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/)  
 
 ## 一句话总结
 ECFM（Entropy-Controlled Flow Matching）在标准 flow matching 目标上增加了一个熵率约束 $\frac{d}{dt}\mathcal{H}(\mu_t) \geq -\lambda$，从理论上证明了该约束等价于 Schrödinger Bridge，能提供可证明的模式覆盖保证（mode-coverage certificates），并在 $\lambda \to 0$ 时 $\Gamma$-收敛到经典最优传输。这是 flow matching 方向一篇纯理论论文，建立了约束变分原理与熵控传输的数学基础。

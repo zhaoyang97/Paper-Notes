@@ -13,6 +13,9 @@ tags:
   - "密集奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoVITA: Learning to Plan and Verify for Egocentric Video Reasoning
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://people-robots.github.io/EgoVITA/](https://people-robots.github.io/EgoVITA/)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 第一人称视频推理, 计划-验证框架, 跨视角对齐, GRPO, 密集奖励
+**关键词**: 第一人称视频推理, 计划-验证框架, 跨视角对齐, GRPO, 密集奖励  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/)  
 
 ## 一句话总结
 EgoVITA 将第一人称视频推理显式分解为"自我规划 + 外部视角验证"两阶段推理，用 GRPO 强化学习配合两个密集奖励信号（ACMG 预测性跨模态对齐 + 置信度验证偏好优化）训练，在仅 52k 样本下 EgoBlind 超 Qwen2.5-VL-7B +7.7 点，同时外部视角视频理解性能零退化。

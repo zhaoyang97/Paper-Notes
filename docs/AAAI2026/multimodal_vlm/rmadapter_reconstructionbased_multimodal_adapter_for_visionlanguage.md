@@ -13,13 +13,17 @@ tags:
   - "视觉语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMAdapter: Reconstruction-based Multi-Modal Adapter for Vision-Language Models (Oral)
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.06811](https://arxiv.org/abs/2512.06811)  
 **代码**: 未提及  
 **领域**: Vision-Language Model / Parameter-Efficient Fine-Tuning  
-**关键词**: CLIP, Adapter, Reconstruction, few-shot learning, Vision-Language Model
+**关键词**: CLIP, Adapter, Reconstruction, few-shot learning, Vision-Language Model  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/](https://papernotes.org/AAAI2026/multimodal_vlm/rmadapter_reconstructionbased_multimodal_adapter_for_visionlanguage/)  
 
 ## 一句话总结
 

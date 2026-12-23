@@ -12,13 +12,17 @@ tags:
   - "社会选择函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Free Neutrality for the River Method
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.14409](https://arxiv.org/abs/2512.14409)  
 **代码**: 无  
 **领域**: 其他（计算社会选择/投票理论）  
-**关键词**: River投票方法, 并行宇宙打破平局, 中立性, 多项式时间算法, 社会选择函数
+**关键词**: River投票方法, 并行宇宙打破平局, 中立性, 多项式时间算法, 社会选择函数  
+**网页版**: [https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/](https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/)  
 
 ## 一句话总结
 

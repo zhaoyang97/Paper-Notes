@@ -12,6 +12,9 @@ tags:
   - "信用分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verified Critical Step Optimization for LLM Agents
 
 **会议**: ACL2026 Findings  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/kiaia/CSO；https://github.com/Tencent/CognitiveKernel-Pro  
 **领域**: LLM Agent  
 **关键词**: LLM Agent, 关键步骤优化, DPO, 过程奖励模型, 信用分配  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/](https://papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/)  
 
 ## 一句话总结
 CSO 从 agent 自己失败的轨迹中找出“换一个动作就能让任务成功”的 verified critical steps，只在这些关键决策点构造 DPO 偏好对，从而用更少、更可靠的监督提升长程 LLM agent 的后训练效果。

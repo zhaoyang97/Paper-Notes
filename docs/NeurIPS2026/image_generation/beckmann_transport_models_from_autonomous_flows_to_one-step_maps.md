@@ -13,13 +13,17 @@ tags:
   - "特征线守恒律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beckmann Transport Models: From Autonomous Flows to One-Step Maps
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.01692](https://arxiv.org/abs/2608.01692)  
 **论文**: [https://arxiv.org/abs/2608.01692](https://arxiv.org/abs/2608.01692)  
 **领域**: 图像生成  
-**关键词**: 流匹配, 自治流, 贝克曼输运, 一步生成, 特征线守恒律
+**关键词**: 流匹配, 自治流, 贝克曼输运, 一步生成, 特征线守恒律  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/](https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/)  
 
 ## 一句话总结
 针对传统流匹配依赖时间条件网络与多步数值积分的问题，本文证明了当目标分布支撑在余维数至少为 2 的低维流形上时，无时间依赖的自治流可通过散度守恒实现精确测度输运，并利用特征线守恒方程推导出无需核函数的 stop-gradient 一步映射学习算法。

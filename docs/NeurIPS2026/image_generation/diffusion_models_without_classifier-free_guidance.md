@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models without Classifier-free Guidance
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.12154](https://arxiv.org/abs/2502.12154)  
 **代码**: [https://github.com/tzco/Diffusion-wo-CFG](https://github.com/tzco/Diffusion-wo-CFG)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, 无分类器引导, 模型引导, 生成加速, 流匹配
+**关键词**: 扩散模型, 无分类器引导, 模型引导, 生成加速, 流匹配  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/)  
 
 ## 一句话总结
 提出模型引导（Model-guidance, MG），将原本在推理阶段通过两阶段外推实现的无分类器引导（CFG）转化为训练期隐式贝叶斯后验分数的端到端学习，彻底移除推理阶段的无条件前向计算，将推理吞吐提升一倍并在 ImageNet 256×256 上创下 1.34 FID 的 SOTA 记录。

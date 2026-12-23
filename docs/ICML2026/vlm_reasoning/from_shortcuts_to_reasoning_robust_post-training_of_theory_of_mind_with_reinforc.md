@@ -13,13 +13,17 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Shortcuts to Reasoning: Robust Post-Training of Theory of Mind with Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.09092](https://arxiv.org/abs/2606.09092)  
 **代码**: https://github.com/jkz-338/Robust-ToM-RL  
 **领域**: LLM推理 / 心智理论(ToM) / 强化微调  
-**关键词**: Theory of Mind、RLVR、Thinking-RFT、数据捷径(shortcut)、可验证奖励
+**关键词**: Theory of Mind、RLVR、Thinking-RFT、数据捷径(shortcut)、可验证奖励  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/](https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/)  
 
 ## 一句话总结
 作者先揭示主流 ToM 数据集被"捷径"污染（不靠真正心智推理、靠虚假相关就能刷到 99%），提出一个轻量审计框架把这些数据集筛掉，再在四个无捷径数据集上系统证明：带显式推理链的强化微调（Thinking-RFT）比 SFT 平均高 6%、在高阶/多模态场景高 10% 左右，且泛化和反事实鲁棒性都更好——因为 RL 教会模型把推理锚定在真正的因果线索上。

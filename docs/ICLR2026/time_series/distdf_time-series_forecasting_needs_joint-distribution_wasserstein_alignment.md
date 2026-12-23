@@ -13,13 +13,17 @@ tags:
   - "分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistDF: Time-series Forecasting Needs Joint-distribution Wasserstein Alignment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VrdLwUmzBy](https://openreview.net/forum?id=VrdLwUmzBy)  
 **代码**: https://github.com/Master-PLC/DistDF  
 **领域**: 时序预测 / 学习目标设计  
-**关键词**: 时序预测, 学习目标, 自相关偏差, Wasserstein 距离, 分布对齐
+**关键词**: 时序预测, 学习目标, 自相关偏差, Wasserstein 距离, 分布对齐  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/](https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/)  
 
 ## 一句话总结
 针对时序预测中 MSE 损失在标签序列存在自相关时会产生"自相关偏差"的根本问题，DistDF 不再去估计条件似然，而是把预测序列和标签序列的**条件分布**直接对齐——用可证明上界的"联合分布 Wasserstein 距离"作为代理目标，配合 Gaussian 假设下的 Bures–Wasserstein 闭式解，作为即插即用的正则项叠加在 MSE 上，在多个数据集和多个骨干模型上稳定刷出最优。

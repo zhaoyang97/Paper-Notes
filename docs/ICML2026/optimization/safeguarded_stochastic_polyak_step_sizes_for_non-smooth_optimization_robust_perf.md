@@ -13,13 +13,17 @@ tags:
   - "鲁棒训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPSsafe: Safeguarded Stochastic Polyak Step Sizes for Non-smooth Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2512.02342](https://arxiv.org/abs/2512.02342)  
 **代码**: 待确认  
 **领域**: 优化 / 自适应步长 / 非光滑优化  
-**关键词**: Stochastic Polyak step size, 非光滑优化, 随机次梯度, 动量, 鲁棒训练
+**关键词**: Stochastic Polyak step size, 非光滑优化, 随机次梯度, 动量, 鲁棒训练  
+**网页版**: [https://papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/](https://papernotes.org/ICML2026/optimization/safeguarded_stochastic_polyak_step_sizes_for_non-smooth_optimization_robust_perf/)  
 
 ## 一句话总结
 SPSsafe 把 Stochastic Polyak Step Size (SPS) 扩展到非光滑随机优化——既不需要 interpolation 假设也不需要知道最优值，配合动量（IMA = SHB 等价形式）仍保有严格收敛保证；在 DNN 训练上比已有自适应方法（AdaGrad、Adam、DecSPS 等）更稳健，且梯度范数不塌缩到近零（抗梯度消失）。

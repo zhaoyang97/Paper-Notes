@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smoothing Slot Attention Iterations and Recurrences
 
 **会议**: ICML 2026  
 **arXiv**: [2508.05417](https://arxiv.org/abs/2508.05417)  
 **代码**: https://github.com/Genera1Z/SmoothSA (有)  
 **领域**: 多模态 VLM / 对象中心学习 / Slot Attention  
-**关键词**: Object-Centric Learning, Slot Attention, 查询预热, 视频 OCL, 自蒸馏
+**关键词**: Object-Centric Learning, Slot Attention, 查询预热, 视频 OCL, 自蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/](https://papernotes.org/ICML2026/multimodal_vlm/smoothing_slot_attention_iterations_and_recurrences/)  
 
 ## 一句话总结
 针对 Slot Attention 在图像与视频对象中心学习中"冷启动查询信息不足"和"首帧/非首帧聚合变换被强行统一"两个长期被忽视的痛点，作者提出 SmoothSA：用一个自蒸馏的小预热模块给查询注入样本信息，同时让首帧跑完整三次迭代、非首帧只跑一次，从而在图像和视频两个 OCL 基准上同时刷新 SOTA。

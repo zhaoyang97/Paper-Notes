@@ -13,13 +13,17 @@ tags:
   - "评估指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncTrack: Rhythmic Stability and Synchronization in Multi-Track Music Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01101](https://arxiv.org/abs/2603.01101)  
 **代码**: [https://synctrack-v1.github.io](https://synctrack-v1.github.io)  
 **领域**: 音乐生成 / 音频  
-**关键词**: 多轨音乐生成, 节奏同步, 扩散模型, 跨轨注意力, 评估指标
+**关键词**: 多轨音乐生成, 节奏同步, 扩散模型, 跨轨注意力, 评估指标  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/](https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/)  
 
 ## 一句话总结
 提出 SyncTrack，通过轨道共享模块（双跨轨注意力确保节奏同步）和轨道特定模块（可学习乐器先验保留音色差异）的统一架构，以及三个新的节奏一致性评估指标（IRS/CBS/CBD），显著提升多轨音乐生成质量（FAD 从 6.55→1.26，主观 MOS 3.42 vs 1.57）。

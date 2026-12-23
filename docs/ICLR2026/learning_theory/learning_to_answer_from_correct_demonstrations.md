@@ -14,6 +14,9 @@ tags:
   - "奖励类假设"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Answer from Correct Demonstrations
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 暂无（纯理论论文）  
 **领域**: 学习理论 / 模仿学习 / 上下文老虎机  
 **关键词**: 模仿学习, 学徒学习, 上下文老虎机, SFT, 极大似然, 奖励类假设  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/](https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/)  
 
 ## 一句话总结
 这篇论文把 LLM 的 SFT 形式化为"上下文老虎机里从最优演示做模仿学习"，证明只要**奖励模型**（哪些答案算对）属于低复杂度类（而非演示者策略属于低复杂度类）就够了——这是更弱的假设；并指出极大似然/SFT 在此假设下会失败，转而给出一个一遍在线算法，样本复杂度只与奖励类的对数基数有关、且在演示最优时享有 $1/\varepsilon$ 的"乐观速率"。

@@ -13,13 +13,17 @@ tags:
   - "高阶 ODE 求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DBMSolver: A Training-free Diffusion Bridge Sampler for High-Quality Image-to-Image Translation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05889](https://arxiv.org/abs/2605.05889)  
 **代码**: https://github.com/snumprlab/dbmsolver  
 **领域**: 扩散模型 / 图像生成 / Image-to-Image Translation  
-**关键词**: 扩散桥模型, 训练无关采样器, 指数积分器, 半线性结构, 高阶 ODE 求解
+**关键词**: 扩散桥模型, 训练无关采样器, 指数积分器, 半线性结构, 高阶 ODE 求解  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/](https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/)  
 
 ## 一句话总结
 针对扩散桥模型（DBM）做图像到图像翻译时采样慢（动辄几十上百次网络评估）的问题，DBMSolver 不改网络、不训练，仅靠揭示 Bridge SDE/ODE 的「半线性结构」并用指数积分器（EI）推出闭式解，把采样步数（NFE）压到 6 步就超过此前 SOTA，在 DIODE 上 20 NFE 时 FID 比二阶基线降 53%。

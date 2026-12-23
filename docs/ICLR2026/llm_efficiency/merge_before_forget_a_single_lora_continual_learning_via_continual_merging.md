@@ -14,6 +14,9 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merge before Forget: A Single LoRA Continual Learning via Continual Merging
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 参数高效持续学习 / LoRA 模型合并  
 **关键词**: LoRA, 持续学习, 灾难性遗忘, 模型合并, 正交初始化, 参数高效微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/](https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/)  
 
 ## 一句话总结
 把"持续学习"重新表述成"序贯模型合并"问题，全程只维护**一对** LoRA 矩阵 `{A, B}`：用前一任务的正交基初始化新任务的 `A`，并基于 LoRA 的不对称性只对 `B` 做 time-aware 缩放合并，从而把内存复杂度从随任务线性增长降到常数，同时缓解遗忘与僵化。

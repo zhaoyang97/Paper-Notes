@@ -14,6 +14,9 @@ tags:
   - "零样本分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Falcon: Fast Proximal Linearization of Normalized Cuts for Unsupervised Image Segmentation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ZhangXLaurence/Falcon-Seg](https://github.com/ZhangXLaurence/Falcon-Seg)  
 **领域**: 无监督图像分割 / 训练-free 零样本分割 / 图割  
 **关键词**: Normalized Cut, 近端梯度, 离散优化, KL 收敛, 视觉基础模型, 零样本分割  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/](https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/)  
 
 ## 一句话总结
 Falcon 把零样本无监督分割里经典的 Normalized Cut（NCut）从"谱松弛 + 递归二分 + 取整"的老套路，改写成一个**直接在离散 K-way one-hot 标签上做近端梯度（proximal linearization）的求解器**，既保证 KL 框架下的线性收敛，又把推理速度提了近一个数量级，在六个分割基准上刷新 SOTA。

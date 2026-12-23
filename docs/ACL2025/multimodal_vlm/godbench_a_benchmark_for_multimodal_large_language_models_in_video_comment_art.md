@@ -13,13 +13,17 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GODBench: A Benchmark for Multimodal Large Language Models in Video Comment Art
 
 **会议**: ACL 2025  
 **arXiv**: [2505.11436](https://arxiv.org/abs/2505.11436)  
 **代码**: [https://github.com/stan-lei/GODBench-ACL2025](https://github.com/stan-lei/GODBench-ACL2025)  
 **领域**: 多模态VLM / 创意生成  
-**关键词**: 视频弹幕艺术, 多模态大模型, 创意评测基准, 思维涟漪, 视频理解
+**关键词**: 视频弹幕艺术, 多模态大模型, 创意评测基准, 思维涟漪, 视频理解  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/](https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/)  
 
 ## 一句话总结
 

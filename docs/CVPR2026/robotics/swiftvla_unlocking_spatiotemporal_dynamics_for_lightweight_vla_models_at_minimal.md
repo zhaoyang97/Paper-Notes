@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiftVLA: Unlocking Spatiotemporal Dynamics for Lightweight VLA Models at Minimal Overhead
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SwiftVLA_Unlocking_Spatiotemporal_Dynamics_for_Lightweight_VLA_Models_at_Minimal_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://Swiftvla.github.io）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA, 轻量化, 4D 时空特征, 掩码重建, 边缘部署
+**关键词**: VLA, 轻量化, 4D 时空特征, 掩码重建, 边缘部署  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/](https://papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/)  
 
 ## 一句话总结
 SwiftVLA 让一个 0.45B 的小 VLA 在训练时"借用"4D 时空特征学会几何与动态推理，再用掩码重建把这份知识蒸馏进 2D 分支，从而在推理时直接丢掉 4D 模块——在边缘设备上比 π0 快 18×、省 12× 显存，成功率却追平参数量大 7× 的模型。

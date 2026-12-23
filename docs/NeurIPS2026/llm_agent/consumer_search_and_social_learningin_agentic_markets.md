@@ -13,12 +13,16 @@ tags:
   - "市场信息机制设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consumer Search and Social Learning in Agentic Markets
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.25893](https://arxiv.org/abs/2603.25893)  
 **领域**: 大模型智能体  
-**关键词**: 智能体市场, 消费者搜索, 社会学习, 潘多拉魔盒问题, 市场信息机制设计
+**关键词**: 智能体市场, 消费者搜索, 社会学习, 潘多拉魔盒问题, 市场信息机制设计  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/](https://papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/)  
 
 ## 一句话总结
 本文针对 AI 智能体代为搜索并促成交易的“智能体市场”，构建了一个结合潘多拉魔盒多级筛选与市场跨期社会学习的微观经济理论模型，严格刻画了消费者最优序贯搜索策略与长期稳态学习动态，揭示了降低搜索成本对福利的确定性提升，以及缺乏详细转录记录（聚合反馈）时提升搜索信息量可能反噬长期市场学习与消费者剩余的反直觉现象。

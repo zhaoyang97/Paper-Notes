@@ -15,13 +15,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Semantic Expert Routing Architecture with Mixture-of-Experts for Referring Image Segmentation
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12538](https://arxiv.org/abs/2603.12538)  
 **代码**: 待确认  
 **领域**: 图像分割  
-**关键词**: 参考图像分割, 混合专家, 专家路由, 参数高效微调, 视觉语言模型, DINOv2, CLIP
+**关键词**: 参考图像分割, 混合专家, 专家路由, 参数高效微调, 视觉语言模型, DINOv2, CLIP  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/](https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/)  
 
 ## 一句话总结
 提出 SERA 框架，在预训练视觉语言模型中引入轻量级表达感知的混合专家（MoE）精细化，分别在 backbone 层（SERA-Adapter）和融合层（SERA-Fusion）进行专家路由，仅更新 <1% 参数即在参考图像分割基准上达到 SOTA。

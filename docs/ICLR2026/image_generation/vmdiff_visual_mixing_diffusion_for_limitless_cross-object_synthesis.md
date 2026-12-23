@@ -13,12 +13,16 @@ tags:
   - "球面插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMDiff: Visual Mixing Diffusion for Limitless Cross-Object Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrXxoH2jgF](https://openreview.net/forum?id=rrXxoH2jgF)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 视觉混合, 跨物体融合, 扩散模型, 噪声反演, 球面插值
+**关键词**: 视觉混合, 跨物体融合, 扩散模型, 噪声反演, 球面插值  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/](https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/)  
 
 ## 一句话总结
 针对"把两张物体图融成一个全新混合物体"这件事，本文提出 VMDiff：在噪声层用引导去噪+反演构造携带双物体信息的语义噪声（拼接而非插值），在隐空间层用球面插值把两个嵌入融成单一连贯表示，并用一个相似度分数驱动的零阶搜索自动调参，从而同时解决"两物体只是并排没真融合"和"一个物体压倒另一个"两大顽疾。

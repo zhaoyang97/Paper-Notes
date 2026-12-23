@@ -13,13 +13,17 @@ tags:
   - "原型学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let the Void Be Void: Robust Open-Set Semi-Supervised Learning via Selective Non-Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.12569](https://arxiv.org/abs/2504.12569)  
 **代码**: 无  
 **领域**: 自监督 / 半监督学习 / OOD 检测  
-**关键词**: 开放集半监督学习, 对比学习, OOD检测, 选择性非对齐, 原型学习
+**关键词**: 开放集半监督学习, 对比学习, OOD检测, 选择性非对齐, 原型学习  
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/](https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/)  
 
 ## 一句话总结
 提出 SkipAlign 框架，在对比学习的传统 pull/push 操作之外引入第三种 "skip" 操作，对低置信度样本选择性跳过对齐（只做温和排斥），使 ID 类形成紧凑"星系"、OOD 样本自然散布于"星际虚空"，在未见过的 OOD 检测中平均 AUC 提升 +3.1，最高 +7.1。

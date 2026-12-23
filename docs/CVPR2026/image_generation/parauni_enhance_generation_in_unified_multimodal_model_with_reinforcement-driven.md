@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaUni: Enhance Generation in Unified Multimodal Model with Reinforcement-driven Hierarchical Parallel Information Interaction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_ParaUni_Enhance_Generation_in_Unified_Multimodal_Model_with_Reinforcement-driven_Hierarchical_CVPR_2026_paper.html)  
 **代码**: https://github.com/JosephTiTan/ParaUni  
 **领域**: 图像生成 / 多模态VLM  
-**关键词**: 统一多模态模型, 文生图, 扩散模型, VLM 层级特征, 强化学习
+**关键词**: 统一多模态模型, 文生图, 扩散模型, VLM 层级特征, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/](https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/)  
 
 ## 一句话总结
 在"理解-生成统一"多模态模型里，ParaUni 不再只拿 VLM 最后一层特征当扩散条件，而是把 VLM 所有层的视觉特征并行喂进一个层整合模块（LIM）做条件，再在 RL 阶段用层级动态调整机制（LDAM）按不同奖励有针对性地扰动不同层，从而既补全细节又对齐语义，GenEval 达 0.87、DPG-Bench 达 83.45。

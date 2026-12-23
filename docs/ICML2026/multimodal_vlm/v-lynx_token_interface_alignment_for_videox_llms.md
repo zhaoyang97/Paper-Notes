@@ -13,13 +13,17 @@ tags:
   - "多模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-LynX: Token Interface Alignment for VideoX LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00508](https://arxiv.org/abs/2606.00508)  
 **代码**: 待确认  
 **领域**: 多模态 VLM / 模态适配  
-**关键词**: Video LLM, 模态适配, 轻量级适配, Token Interface, 多模态对齐
+**关键词**: Video LLM, 模态适配, 轻量级适配, Token Interface, 多模态对齐  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/](https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/)  
 
 ## 一句话总结
 V-LynX 通过发现 Video LLM 内部的**连续 token interface（流形）**——视觉编码器 + 投影层雕刻出的与 LLM 内部操作空间兼容的几何先验——仅用轻量级 LoRA（68.7M 参数）和**未配对的单模态数据**就能将新模态（音频、3D、高帧率视频）高效集成到预训练 Video LLM 中，AVSD 上 CIDEr 145.7 vs PAVE 134.5（参数减少 46%）。

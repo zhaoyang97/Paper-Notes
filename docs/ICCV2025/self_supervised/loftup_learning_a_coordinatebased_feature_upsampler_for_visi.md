@@ -14,13 +14,17 @@ tags:
   - "密集预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.14032](https://arxiv.org/abs/2504.14032)  
 **代码**: [https://github.com/andrehuang/loftup](https://github.com/andrehuang/loftup)  
 **领域**: 自监督学习 / 视觉基础模型 / 特征上采样  
-**关键词**: feature upsampling, 视觉基础模型, coordinate-based, 自蒸馏, DINOv2, 密集预测
+**关键词**: feature upsampling, 视觉基础模型, coordinate-based, 自蒸馏, DINOv2, 密集预测  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/](https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/)  
 
 ## 一句话总结
 提出LoftUp，通过坐标-cross-attention架构直接将低分辨率VFM特征映射到任意高分辨率，并用class-agnostic mask精炼+自蒸馏构建全分辨率伪GT进行训练，在6个下游任务上平均提升10-20%且在视频目标分割上提升近50%。

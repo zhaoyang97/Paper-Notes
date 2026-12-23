@@ -13,6 +13,9 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/unveiling_transferability_in_trajectory_prediction_via_latent_scene_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/unveiling_transferability_in_trajectory_prediction_via_latent_scene_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Transferability in Trajectory Prediction via Latent Scene Embeddings
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/westny/transferatlas](https://github.com/westny/transferatlas)  
 **领域**: 自动驾驶  
 **关键词**: 轨迹预测, 迁移学习, 数据集嵌入, KL散度, 跨域泛化  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/unveiling_transferability_in_trajectory_prediction_via_latent_scene_embeddings/](https://papernotes.org/ECCV2026/autonomous_driving/unveiling_transferability_in_trajectory_prediction_via_latent_scene_embeddings/)  
 
 ## 一句话总结
 

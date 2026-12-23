@@ -12,13 +12,17 @@ tags:
   - "EgoExo4D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIction: 4D Future Interaction Prediction from Video
 
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2412.00932](https://arxiv.org/abs/2412.00932)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 4D交互预测, 未来预测, 人体姿态, 自我中心视频, EgoExo4D
+**关键词**: 4D交互预测, 未来预测, 人体姿态, 自我中心视频, EgoExo4D  
+**网页版**: [https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/](https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/)  
 
 ## 一句话总结
 本文提出 FIction，首个从视频中进行 4D 未来交互预测的模型，给定输入视频预测人将与环境中哪些物体在什么 3D 位置发生交互，以及如何执行该交互（3D 人体姿态），在 EgoExo4D 数据集上超越前方法 30%+ 相对增益。

@@ -13,13 +13,17 @@ tags:
   - "UV Gaussian"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeRA: Rethinking Text-guided Realistic 3D Avatar Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.02466](https://arxiv.org/abs/2509.02466)  
 **代码**: [有](https://yanwen-w.github.io/TeRA-Page/)  
 **领域**: Image Generation / 3D Avatar Generation  
-**关键词**: 3D Avatar, Latent Diffusion, Text-to-3D, SMPL-X, UV Gaussian
+**关键词**: 3D Avatar, Latent Diffusion, Text-to-3D, SMPL-X, UV Gaussian  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/](https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/)  
 
 ## 一句话总结
 

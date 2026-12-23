@@ -13,13 +13,17 @@ tags:
   - "地空配对"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossVL: Complexity-Aware Feature Routing and Paired Curriculum for Cross-View Vision-Language Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.09802](https://arxiv.org/abs/2605.09802)  
 **代码**: https://github.com/1nyourlife/Crossvl_cvpr2026 (有)  
 **领域**: 目标检测 / 多模态VLM / 跨视角检测  
-**关键词**: 跨视角检测、视觉语言模型、复杂度感知路由、课程学习、地空配对
+**关键词**: 跨视角检测、视觉语言模型、复杂度感知路由、课程学习、地空配对  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/](https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/)  
 
 ## 一句话总结
 针对视觉语言模型（VLM）在地面视角强、航拍视角弱的"跨视角鸿沟"，CrossVL 用一个**只在训练期生效、零推理开销**的复杂度感知通路聚合模块（CPA）按场景稀疏/密集程度路由视觉特征，再配一套**从配对采样渐变到随机采样**的课程学习（PCL）稳住优化，把 Florence-2 在 MAVREC 航拍 mAP 从 58.66% 提到 61.03%、地空差距从 8.63pp 缩到 6.65pp，并把跨随机种子的方差降了 3.3×。

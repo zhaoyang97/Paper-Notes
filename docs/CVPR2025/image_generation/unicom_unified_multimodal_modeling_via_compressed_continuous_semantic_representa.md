@@ -12,13 +12,17 @@ tags:
   - "transfusion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCom: Unified Multimodal Modeling via Compressed Continuous Semantic Representations
 
 **会议**: CVPR2025  
 **arXiv**: [2603.10702](https://arxiv.org/abs/2603.10702)  
 **代码**: [Project Page](https://miazhao7708.github.io/UniComPage/)  
 **领域**: 图像生成  
-**关键词**: unified multimodal model, continuous representation, semantic compression, transfusion, image generation
+**关键词**: unified multimodal model, continuous representation, semantic compression, transfusion, image generation  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/](https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/)  
 
 ## 一句话总结
 提出 UniCom，通过对 VLM 连续语义特征进行**通道维度压缩**（而非空间下采样），构建紧凑连续表示空间，用 Transfusion 架构统一多模态理解与生成，在统一模型中达到 SOTA 生成质量。

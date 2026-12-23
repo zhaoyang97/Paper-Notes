@@ -12,13 +12,17 @@ tags:
   - "诊断工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Tutor-Pupil Augmentation: Enhancing Learning and Interpretability via Input Corrections
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TvP90DWijM](https://openreview.net/forum?id=TvP90DWijM)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 模型增强, 可解释性, 输入修正, 残差建模, 诊断工具
+**关键词**: 模型增强, 可解释性, 输入修正, 残差建模, 诊断工具  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/](https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/)  
 
 ## 一句话总结
 本文提出 Tutor-Pupil 增强框架：让一个固定的、可解释的「学生」（Pupil）模型负责主任务，再训练一个灵活的「导师」（Tutor）模型在**输入空间**施加最小扰动 $\epsilon$ 把学生喂错的样本「掰正」；由于修正发生在输入端、且被约束得尽量小，这些修正本身就成了一张诊断图，能暴露学生在哪里、为什么会失败，从而同时拿到性能提升与可解释性。

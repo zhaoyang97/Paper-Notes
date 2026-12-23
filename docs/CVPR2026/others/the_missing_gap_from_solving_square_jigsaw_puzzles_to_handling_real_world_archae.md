@@ -12,13 +12,17 @@ tags:
   - "数据集基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Missing GAP: From Solving Square Jigsaw Puzzles to Handling Real World Archaeological Fragments
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shahar_The_Missing_GAP_From_Solving_Square_Jigsaw_Puzzles_to_Handling_CVPR_2026_paper.html)  
 **代码**: 无（论文称接收后公开数据集、VAE 模型与评测脚本）  
 **领域**: 拼图重组 / 文化遗产重建  
-**关键词**: 拼图重组、考古碎片、离散流匹配、ViT、数据集基准
+**关键词**: 拼图重组、考古碎片、离散流匹配、ViT、数据集基准  
+**网页版**: [https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/](https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/)  
 
 ## 一句话总结
 针对"现有拼图求解器只会拼方块碎片、一碰真实考古碎片就崩"的鸿沟，本文同时给出两件东西：用 VAE 学真实考古碎片形状分布造出的不规则碎片拼图基准 GAP，以及一个用 ViT + 离散流匹配做排列学习的求解框架 PuzzleFlow——靠全片整体视觉关系而非边界匹配来拼，在 GAP 上显著超过经典与近期 SOTA。

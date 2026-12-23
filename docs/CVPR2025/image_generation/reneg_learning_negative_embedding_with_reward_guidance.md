@@ -13,13 +13,17 @@ tags:
   - "人类偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReNeg: Learning Negative Embedding with Reward Guidance
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19637](https://arxiv.org/abs/2412.19637)  
 **代码**: 有（见论文 URL）  
 **领域**: 图像生成  
-**关键词**: 负面提示优化, 奖励引导, 扩散模型, 分类器无关引导, 人类偏好对齐
+**关键词**: 负面提示优化, 奖励引导, 扩散模型, 分类器无关引导, 人类偏好对齐  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/](https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/)  
 
 ## 一句话总结
 ReNeg 提出通过奖励模型引导在连续文本嵌入空间中直接学习负面嵌入（negative embedding），替代手工制作的负面提示，仅优化极少参数即可在 HPSv2 基准上媲美全模型微调方法的生成质量，且学到的嵌入可直接迁移到其他 T2I 和 T2V 模型。

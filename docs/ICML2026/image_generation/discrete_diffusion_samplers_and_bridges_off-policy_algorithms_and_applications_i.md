@@ -13,13 +13,17 @@ tags:
   - "VQ-VAE 后验采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion Samplers and Bridges: Off-Policy Algorithms and Applications in Latent Spaces
 
 **会议**: ICML2026  
 **arXiv**: [2602.05961](https://arxiv.org/abs/2602.05961)  
 **代码**: https://github.com/mmacosha/offpolicy-discrete-diffusion-samplers-and-bridges  
 **领域**: 图像生成 / 扩散采样 / 离散扩散 / 摊销采样 / off-policy RL  
-**关键词**: 离散扩散采样器、off-policy RL、轨迹平衡、Schrödinger 桥、VQ-VAE 后验采样
+**关键词**: 离散扩散采样器、off-policy RL、轨迹平衡、Schrödinger 桥、VQ-VAE 后验采样  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/](https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/)  
 
 ## 一句话总结
 本文把连续空间扩散采样里成熟的 off-policy RL 训练技巧（replay buffer、重要性加权、MCMC 探索）首次系统迁移到离散扩散采样器，并进一步推广到 data-to-energy 离散 Schrödinger 桥，在 Ising/Potts、离散化 GMM 等多模分布上显著缓解 mode collapse，最后用它在 VQ-VAE 的离散潜空间里做 data-free 的条件图像生成（后验采样）。

@@ -13,13 +13,17 @@ tags:
   - "推理可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profilers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JXFnCpXcnY](https://openreview.net/forum?id=JXFnCpXcnY)  
 **代码**: 待确认  
 **领域**: 社会计算 / 计算社会科学 / LLM 心理模拟  
-**关键词**: 大五人格, 心理结构重建, 结构放大, 理想化假说, 推理可解释性
+**关键词**: 大五人格, 心理结构重建, 结构放大, 理想化假说, 推理可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/](https://papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/)  
 
 ## 一句话总结
 只给 LLM 一个人的 20 道大五人格题答案，让它角色扮演去预测这个人在另外 9 个心理量表上的作答，结果 LLM 重建出的"量表间相关结构"与真实人类数据高度对齐（$R^2>0.88$），并且通过分析推理链发现 LLM 走的是"先把原始分压缩成自然语言人格摘要、再据此推理"的两阶段抽象过程——它不是语义模式匹配，而是在做真正的心理推理。

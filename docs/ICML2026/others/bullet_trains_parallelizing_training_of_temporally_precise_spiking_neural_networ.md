@@ -12,13 +12,17 @@ tags:
   - "神经形态计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bullet Trains: Parallelizing Training of Temporally Precise Spiking Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2603.13283](https://arxiv.org/abs/2603.13283)  
 **代码**: https://github.com/ToddMorrill/snn-bullet-trains  
 **领域**: 脉冲神经网络 / 并行训练  
-**关键词**: 脉冲神经网络, 并行关联扫描, 精确脉冲时间, 事件驱动, 神经形态计算
+**关键词**: 脉冲神经网络, 并行关联扫描, 精确脉冲时间, 事件驱动, 神经形态计算  
+**网页版**: [https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/](https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/)  
 
 ## 一句话总结
 

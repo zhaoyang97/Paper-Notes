@@ -13,13 +13,17 @@ tags:
   - "sample efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General Exploratory Bonus for Optimistic Exploration in RLHF
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.03269](https://arxiv.org/abs/2510.03269)  
 **代码**: 有（见论文链接）  
 **领域**: 对齐RLHF  
-**关键词**: exploratory bonus, optimistic exploration, RLHF, α-divergence, sample efficiency
+**关键词**: exploratory bonus, optimistic exploration, RLHF, α-divergence, sample efficiency  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/](https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/)  
 
 ## 一句话总结
 理论证明现有 RLHF 探索奖励（exploratory bonus）在 KL 和 α-散度正则化下实际上会引导策略向参考模型的高概率区域靠拢（与乐观原则相悖），提出 General Exploratory Bonus (GEB) 框架——通过参考模型依赖的奖励调节来抵消散度正则化的保守偏差，可证明满足乐观原则。

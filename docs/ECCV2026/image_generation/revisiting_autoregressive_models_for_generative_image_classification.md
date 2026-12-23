@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Autoregressive Models for Generative Image Classification
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yandex-research/ar-classifier](https://github.com/yandex-research/ar-classifier)  
 **领域**: 图像生成  
 **关键词**: 生成式分类器, 自回归模型, 任意序建模, 序边际化, 扩散模型  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/](https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/)  
 
 ## 一句话总结
 本文重新审视自回归（AR）模型在生成式图像分类中的潜力，发现固定token序是限制AR分类器性能的关键瓶颈，提出用任意序AR模型（RandAR）对多个随机token序的类别条件对数似然取Jensen下界平均（序边际化），在ImageNet及多个OOD基准上全面超越扩散分类器且推理快25倍，并首次使生成式分类器达到与DINOv2可竞争的水平。

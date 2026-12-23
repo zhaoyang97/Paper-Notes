@@ -13,13 +13,17 @@ tags:
   - "VGGT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Resolution Any Geometry: From Multi-View To Multi-Patch
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Any_Resolution_Any_Geometry_From_Multi-View_To_Multi-Patch_CVPR_2026_paper.html)  
 **代码**: https://dreamaker-mrc.github.io/Any-Resolution-Any-Geometry （项目页）  
 **领域**: 深度、法线与立体  
-**关键词**: 高分辨率深度估计, 表面法线, 多Patch Transformer, 跨Patch注意力, VGGT
+**关键词**: 高分辨率深度估计, 表面法线, 多Patch Transformer, 跨Patch注意力, VGGT  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/](https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/)  
 
 ## 一句话总结
 把单张超高清图像拆成一堆 patch、当作 VGGT 里的"虚拟多视角"来联合处理，配上跨 patch 注意力做全局一致性推理，从而在一次前向里同时输出锐利且全局连贯的高分辨率深度图和表面法线，在 UnrealStereo4K 上把 AbsRel 从 0.0582 降到 0.0291。

@@ -13,13 +13,17 @@ tags:
   - "degradation synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEAL: Data-Efficient Adversarial Learning for High-Quality Infrared Imaging
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.00905](https://arxiv.org/abs/2503.00905)  
 **代码**: [https://github.com/LiuZhu-CV/DEAL](https://github.com/LiuZhu-CV/DEAL)  
 **领域**: 安全  
-**关键词**: infrared imaging, adversarial learning, data-efficient, spiking neural network, degradation synthesis
+**关键词**: infrared imaging, adversarial learning, data-efficient, spiking neural network, degradation synthesis  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/](https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/)  
 
 ## 一句话总结
 提出 DEAL（Data-Efficient Adversarial Learning），一种仅需 50 张清晰红外图像训练的对抗学习框架，通过动态对抗退化合成和双通道交互网络（Scale Transform + Spiking Neurons），以 0.96M 超轻量参数同时处理条纹噪声、低分辨率和低对比度三种红外退化。

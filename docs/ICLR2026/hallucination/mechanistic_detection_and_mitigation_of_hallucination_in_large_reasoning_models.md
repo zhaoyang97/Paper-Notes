@@ -14,6 +14,9 @@ tags:
   - "Reward Shaping"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Jeryi-Sun/Reasoning_Hallucination](https://github.com/Jeryi-Sun/Reasoning_Hallucination)  
 **领域**: 幻觉检测 / 大推理模型 / 机制可解释性  
 **关键词**: Reasoning Hallucination, Large Reasoning Models, Mechanistic Interpretability, LogitLens, GRPO, Reward Shaping  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/](https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/)  
 
 ## 一句话总结
 本文提出基于机制可解释性的 **Reasoning Score**（用 LogitLens 度量后期层 logits 的分布漂移来刻画"推理深度"），据此揭示推理幻觉的三种内部模式，构建检测框架 RHD，并用势函数奖励塑形改造 GRPO 得到 GRPO-R 来缓解幻觉。

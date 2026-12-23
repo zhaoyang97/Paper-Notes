@@ -13,13 +13,17 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRoVe: Discovering Error-Inducing Static Feature Biases in Temporal Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01048](https://arxiv.org/abs/2512.01048)  
 **代码**: [GitHub](https://github.com/Stanford-AIMI/TRoVe)  
 **领域**: 多模态VLM  
-**关键词**: 时序VLM, 静态特征偏差, 模型鲁棒性, 偏差发现, 视频理解
+**关键词**: 时序VLM, 静态特征偏差, 模型鲁棒性, 偏差发现, 视频理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/](https://papernotes.org/NeurIPS2025/multimodal_vlm/trove_discovering_errorinducing_static_feature_biases_in_tem/)  
 
 ## 一句话总结
 TRoVe提出自动化方法发现时序VLM中导致系统性预测错误的静态特征偏差，通过结合"错误贡献分数"和"静态偏差分数"的双评分机制，在101个合成模型上以28.6%优势超越基线，并成功应用于7个真实VLM揭示新偏差。

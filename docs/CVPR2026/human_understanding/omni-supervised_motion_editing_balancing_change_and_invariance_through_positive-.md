@@ -13,13 +13,17 @@ tags:
   - "三元组对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Supervised Motion Editing: Balancing Change and Invariance through Positive-Negative Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Omni-Supervised_Motion_Editing_Balancing_Change_and_Invariance_through_Positive-Negative_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/rocket-ycyer/OmniME  
 **领域**: 人体理解 / 文本驱动运动编辑 / 扩散模型  
-**关键词**: 运动编辑, 正负监督, 回溯特征监督, 运动保持, 三元组对齐
+**关键词**: 运动编辑, 正负监督, 回溯特征监督, 运动保持, 三元组对齐  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/](https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/)  
 
 ## 一句话总结
 OmniME 针对文本驱动的人体运动编辑，把监督拆成"正监督"（回溯式中间层特征监督 + 基于相似度的运动保持）和"负监督"（三元组语义对齐）两条互补支路，在一个扩散框架里同时约束"该改的地方改、不该动的地方不动"，在 MotionFix 和 STANCE Adjustment 上把平均检索排名（AvgR）分别从 20.88 降到 13.06、29.05 降到 22.77。

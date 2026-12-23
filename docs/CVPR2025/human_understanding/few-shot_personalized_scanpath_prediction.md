@@ -13,13 +13,17 @@ tags:
   - "眼动追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Personalized Scanpath Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05499](https://arxiv.org/abs/2504.05499)  
 **代码**: [https://github.com/cvlab-stonybrook/few-shot-scanpath](https://github.com/cvlab-stonybrook/few-shot-scanpath)  
 **领域**: 视频理解  
-**关键词**: 扫视路径预测, 少样本学习, 个性化, 主体嵌入, 眼动追踪
+**关键词**: 扫视路径预测, 少样本学习, 个性化, 主体嵌入, 眼动追踪  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/](https://papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/)  
 
 ## 一句话总结
 

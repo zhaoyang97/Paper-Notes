@@ -13,13 +13,17 @@ tags:
   - "鬼影抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LRHDR: Learning Representation-enhanced HDR Video Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_LRHDR_Learning_Representation-enhanced_HDR_Video_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像恢复 / HDR 视频重建  
-**关键词**: HDR 视频, 多曝光融合, 跨曝光表征, 稀疏加权融合, 鬼影抑制
+**关键词**: HDR 视频, 多曝光融合, 跨曝光表征, 稀疏加权融合, 鬼影抑制  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/](https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/)  
 
 ## 一句话总结
 LRHDR 用交替曝光的 LDR 视频帧重建 HDR 视频，把"先对齐再融合"的传统范式换成"映射到统一表征再投票融合"：通过 ACCR 网络把不同曝光的特征经逐像素仿射调制对齐到一个曝光无关的统一表征域，再由 APSWF 把融合改写成逐像素稀疏候选选择，在两曝光/三曝光设置下都取得了 PSNR/SSIM 的 SOTA。

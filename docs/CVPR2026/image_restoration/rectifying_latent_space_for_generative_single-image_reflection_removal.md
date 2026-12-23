@@ -13,13 +13,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying Latent Space for Generative Single-Image Reflection Removal
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Rectifying_Latent_Space_for_Generative_Single-Image_Reflection_Removal_CVPR_2026_paper.html)  
 **代码**: https://gensirr.research.mingjia.li (项目页)  
 **领域**: 图像恢复 / 反射去除 / 扩散模型  
-**关键词**: 单图反射去除, 潜空间对齐, 等变VAE, 可学习任务嵌入, 测试时缩放
+**关键词**: 单图反射去除, 潜空间对齐, 等变VAE, 可学习任务嵌入, 测试时缩放  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/](https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/)  
 
 ## 一句话总结
 GenSIRR 把一个图像编辑扩散大模型（FLUX.1 Kontext）改造成单图反射去除器，核心是让 VAE 的潜空间"看懂"反射图是背景层和反射层的线性叠加（reflection-equivariant VAE），再配上可学习的任务嵌入替代含糊的语言提示、以及用深度图早期分支挑选最优采样轨迹，在 Real20/SIR2/Nature 等基准上刷到新 SOTA，并在真实野外照片上展现出强泛化。

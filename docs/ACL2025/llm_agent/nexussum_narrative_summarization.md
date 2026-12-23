@@ -13,6 +13,9 @@ tags:
   - "迭代压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NexusSum: Hierarchical LLM Agents for Long-Form Narrative Summarization
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent  
 **关键词**: 长文本摘要, 叙事理解, 多Agent框架, 对话转换, 迭代压缩  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/](https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/)  
 
 ## 一句话总结
 提出 NexusSum，一个三阶段多Agent LLM框架（对话转描述→层次摘要→迭代压缩），无需微调即可处理书籍/电影/电视剧等长叙事文本的摘要生成，在 BookSum 上 BERTScore 提升达 30%。

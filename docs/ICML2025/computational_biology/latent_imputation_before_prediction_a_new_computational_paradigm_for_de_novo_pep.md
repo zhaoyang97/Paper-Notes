@@ -13,13 +13,17 @@ tags:
   - "Mass Spectrometry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Imputation before Prediction: A New Computational Paradigm for De Novo Peptide Sequencing
 
 **会议**: ICML 2025  
 **arXiv**: [2505.17524](https://arxiv.org/abs/2505.17524)  
 **代码**: [https://github.com/usr922/LIPNovo](https://github.com/usr922/LIPNovo)  
 **领域**: 生物信息学 / 蛋白质组学  
-**关键词**: De Novo Peptide Sequencing, Missing Fragmentation, Latent Imputation, Bipartite Matching, Mass Spectrometry
+**关键词**: De Novo Peptide Sequencing, Missing Fragmentation, Latent Imputation, Bipartite Matching, Mass Spectrometry  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/](https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/)  
 
 ## 一句话总结
 LIPNovo 提出在肽段预测前，通过隐空间补全（latent imputation）来弥补质谱中碎片缺失信息的新范式，利用可学习peak queries和二部匹配补全理论peak隐表示，在三个基准上大幅超越 CasaNovo 等 SOTA（氨基酸精度提升 5.6%-20%）。

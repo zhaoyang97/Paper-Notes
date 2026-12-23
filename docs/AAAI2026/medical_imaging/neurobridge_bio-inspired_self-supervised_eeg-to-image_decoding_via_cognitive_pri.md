@@ -14,6 +14,9 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroBridge: Bio-Inspired Self-Supervised EEG-to-Image Decoding via Cognitive Priors and Bidirectional Semantic Alignment
 
 **会议**: AAAI 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/feroooooo/NeuroBridge)  
 **领域**: 自监督  
 **关键词**: EEG解码, 跨模态对比学习, 认知先验增强, 共享语义投影, 零样本检索, 脑机接口  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/](https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/)  
 
 ## 一句话总结
 

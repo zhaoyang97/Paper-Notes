@@ -13,13 +13,17 @@ tags:
   - "reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIFT the Veil for the Truth: Principal Weights Emerge after Rank Reduction for Reliable Model Merging
 
 **会议**: ICML 2025  
 **arXiv**: [2506.00772](https://arxiv.org/abs/2506.00772)  
 **代码**: [github.com/zihanghliu/LIFT](https://github.com/zihanghliu/LIFT)  
 **领域**: Model Compression / Fine-tuning  
-**关键词**: sparse fine-tuning, rank reduction, principal weights, LoRA, reasoning
+**关键词**: sparse fine-tuning, rank reduction, principal weights, LoRA, reasoning  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/](https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/)  
 
 ## 一句话总结
 发现低秩近似后幅值最大的权重（Principal Weights）是微调关键参数，提出 LIFT——仅更新 top 5% 的 Principal Weights 就在推理任务上超越全参数微调，同时保持 LoRA 级别的内存效率。

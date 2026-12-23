@@ -13,6 +13,9 @@ tags:
   - "激活引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emotions Where Art Thou: Understanding and Characterizing the Emotional Latent Space of Large Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 表示几何  
 **关键词**: 情感表示, 隐状态几何, SVD 子空间, 跨语言对齐, 激活引导  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/](https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/)  
 
 ## 一句话总结
 本文用 SVD 子空间、几何对齐、神经元选择性（ML-AURA）和学习式引导模块系统刻画了 LLM 隐状态中的"情感潜空间"，发现情感是**方向性编码、跨层分布、跨 8 数据集 5 语言通用**的低维流形，且可在保持语义的前提下被精确操控。

@@ -13,13 +13,17 @@ tags:
   - "扩散策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Expanding_Spatial_and_Temporal_Context_for_Robotic_Imitation_Learning_With_CVPR_2026_paper.html)  
 **代码**: https://sites.google.com/view/objgraph （项目页，含代码与视频）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 模仿学习, 场景图, 部分可观测, 长程任务, 扩散策略
+**关键词**: 模仿学习, 场景图, 部分可观测, 长程任务, 扩散策略  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/](https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/)  
 
 ## 一句话总结
 针对家庭/办公等大空间下机器人"看不全、记不住"的部分可观测难题，本文把**任务相关的动态场景图**当作模仿学习策略的显式结构化记忆——只跟踪和任务有关的物体、维护它们随时间演化的外观与三维位置，再把整张图编码成 token 喂给扩散策略，从而在需要长程推理的移动操作和桌面操作任务上显著提升成功率。

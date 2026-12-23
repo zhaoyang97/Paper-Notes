@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixFlow Training: Alleviating Exposure Bias with Slowed Interpolation Mixture
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MixFlow_Training_Alleviating_Exposure_Bias_with_Slowed_Interpolation_Mixture_CVPR_2026_paper.html)  
 **代码**: 项目页 https://mixflowgen.github.io/  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 扩散模型, 流匹配, 曝光偏差, 训练-测试不一致, 后训练
+**关键词**: 扩散模型, 流匹配, 曝光偏差, 训练-测试不一致, 后训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/](https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/)  
 
 ## 一句话总结
 针对扩散/流匹配模型「训练用真值插值、测试用自己生成的噪声数据」导致的曝光偏差，本文发现一个 Slow Flow 现象——采样时刻 $t$ 生成的噪声数据最接近的真值插值其实对应一个更高噪声（更慢）的时刻 $m_t \le t$，于是提出 MixFlow：训练时把输入插值换成「慢化时刻区间内的插值混合」，只改 5 行代码做后训练，就把 RAE 在 ImageNet 上做到 1.43 FID（无引导）/ 1.10 FID（有引导）。

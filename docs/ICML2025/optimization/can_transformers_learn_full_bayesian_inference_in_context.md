@@ -13,13 +13,17 @@ tags:
   - "归一化流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Transformers Learn Full Bayesian Inference In Context?
 
 **会议**: ICML 2025  
 **arXiv**: [2501.16825](https://arxiv.org/abs/2501.16825)  
 **代码**: [https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference](https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference)  
 **领域**: 优化/贝叶斯推断  
-**关键词**: 上下文学习, 贝叶斯推断, 后验采样, 扩散Transformer, 归一化流
+**关键词**: 上下文学习, 贝叶斯推断, 后验采样, 扩散Transformer, 归一化流  
+**网页版**: [https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/](https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/)  
 
 ## 一句话总结
 证明 Transformer 可以在上下文中执行完整的贝叶斯推断——通过在合成数据上预训练一个编码器-解码器架构（TabPFN 编码器 + 扩散 Transformer 解码器），模型在部署时无需参数更新即可为 GLM、混合高斯模型等统计模型生成与 HMC 质量媲美的后验样本。

@@ -13,13 +13,17 @@ tags:
   - "KL 散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Do Large Language Models Know About Opinions?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kHVzEjThKE](https://openreview.net/forum?id=kHVzEjThKE)  
 **代码**: https://github.com/schang-lab/llm-opinions  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: 探针 probing、稀疏自编码器 SAE、观点对齐、激活引导、KL 散度
+**关键词**: 探针 probing、稀疏自编码器 SAE、观点对齐、激活引导、KL 散度  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/](https://papernotes.org/ICLR2026/interpretability/what_do_large_language_models_know_about_opinions/)  
 
 ## 一句话总结
 这篇论文不看 LLM 输出、而是打开模型看内部激活，发现 LLM 对各人群观点的"内部知识"远超它输出表现出来的（KL 散度降 52–66%，效果接近微调但便宜约 300×），并定位出这份知识在中间层快速形成、被最后的 unembedding 层"卡住"没说出来，最后用稀疏自编码器把它追溯到能选择性编码各人群的注意力头特征、并能因果地引导模型输出。

@@ -14,6 +14,9 @@ tags:
   - "程序状态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Discrete Controller Modules for Symbolic Planning in Transformers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 神经符号 / 算法推理  
 **关键词**: 符号规划, 离散控制器, Gumbel-Softmax, 长度外推, 控制流, 程序状态  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/](https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/)  
 
 ## 一句话总结
 在 Transformer 块里嵌入一个由 Gumbel-Softmax 选择的离散控制器，让模型显式执行 `ASSIGN/ADD/COMPARE/BRANCH` 等程序原语并维护寄存器状态，从而获得可证明的控制流表达力、强长度外推和可读的执行轨迹，代价仅约 5–7% FLOPs。

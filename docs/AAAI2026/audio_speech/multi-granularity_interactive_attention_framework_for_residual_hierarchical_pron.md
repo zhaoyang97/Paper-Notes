@@ -14,6 +14,9 @@ tags:
   - "语音评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-granularity Interactive Attention Framework for Residual Hierarchical Pronunciation Assessment
 
 **会议**: AAAI2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 音频语音  
 **关键词**: 发音评估, 多粒度交互, 注意力机制, 残差层级结构, CAPT, 语音评分  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/](https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/)  
 
 ## 一句话总结
 

@@ -7,6 +7,9 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Diffusion Transformer for Conditional 4D fMRI Synthesis
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 暂无
 - **领域**: 3D视觉
 - **关键词**: 扩散模型, Transformer, fMRI生成, 条件生成, 脑影像
+- **网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/](https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/)
 
 ## 一句话总结
 提出首个用于体素级全脑4D fMRI条件生成的扩散Transformer，结合3D VQ-GAN潜空间压缩、CNN-Transformer混合骨干网络和AdaLN-Zero+交叉注意力的强条件注入，在HCP七种认知任务上实现任务激活图相关0.83、RSA达0.98和完美条件特异性。

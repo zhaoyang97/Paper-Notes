@@ -13,13 +13,17 @@ tags:
   - "岭回归分类器重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Shift Estimation via Dual-Projection and Classifier Reconstruction for Exemplar-Free Class-Incremental Learning
 
 **会议**: ICML2025  
 **arXiv**: [2503.05423](https://arxiv.org/abs/2503.05423)  
 **代码**: [RHe502/ICML25-DPCR](https://github.com/RHe502/ICML25-DPCR)  
 **领域**: 域适应 / 持续学习  
-**关键词**: 类增量学习, 无样例存储, 语义漂移估计, 双投影, 岭回归分类器重建
+**关键词**: 类增量学习, 无样例存储, 语义漂移估计, 双投影, 岭回归分类器重建  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/](https://papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/)  
 
 ## 一句话总结
 

@@ -15,13 +15,17 @@ tags:
   - "反向扩散采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity Analysis of Normalizing Constant Estimation: from Jarzynski Equality to Annealed Importance Sampling and Beyond
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96fJALwotm](https://openreview.net/forum?id=96fJALwotm)  
 **代码**: [https://github.com/AlexandreGUO2001/NormConstEst](https://github.com/AlexandreGUO2001/NormConstEst)  
 **领域**: 学习理论 / 采样复杂度（probabilistic methods, sampling）  
-**关键词**: 归一化常数估计, Jarzynski 等式, 退火重要性采样, 非渐近复杂度, 最优传输, 反向扩散采样
+**关键词**: 归一化常数估计, Jarzynski 等式, 退火重要性采样, 非渐近复杂度, 最优传输, 反向扩散采样  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/](https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/)  
 
 ## 一句话总结
 本文首次给出 Jarzynski 等式（JE）和退火重要性采样（AIS）估计归一化常数 $Z$ 的**非渐近 oracle 复杂度**界，用「曲线的 action」替代等周不等式刻画难度，并指出几何插值在多峰分布上 action 指数大、进而提出基于反向扩散采样的新算法。

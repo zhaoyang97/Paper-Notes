@@ -14,6 +14,9 @@ tags:
   - "KKT条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Data Augmentation for Learning to Solve Quadratic Programming Problems
 
 **会议**: NeurIPS 2025 Spotlight  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://github.com/chendiqian/Data-Augmentation-for-Learning-to-Optimize)  
 **领域**: 图学习  
 **关键词**: 数据增强, 二次规划, 图神经网络, 对比学习, 学习优化, KKT条件  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/](https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/)  
 
 ## 一句话总结
 

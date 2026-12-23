@@ -13,6 +13,9 @@ tags:
   - "极低码率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 模型压缩 / 图像压缩 / 扩散模型  
 **关键词**: 分布式图像压缩, 侧信息, 潜在扩散模型, 多模态对齐, 极低码率  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/](https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/)  
 
 ## 一句话总结
 针对多视图分布式图像压缩在极低码率（<0.1 bpp）下重建模糊、细节丢失的问题，本文提出 MDIC：首次把侧信息以「文本 + 视觉」多模态形式喂进预训练文本到图像扩散模型，用一个文本监督的视觉掩码门控地补回量化时丢掉的类别信息与对象级细节，在 KITTI Stereo / Cityscapes 上取得 SOTA 感知质量。

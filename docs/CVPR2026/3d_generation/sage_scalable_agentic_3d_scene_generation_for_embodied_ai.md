@@ -13,13 +13,17 @@ tags:
   - "自我修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Scalable Agentic 3D Scene Generation for Embodied AI
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_SAGE_Scalable_Agentic_3D_Scene_Generation_for_Embodied_AI_CVPR_2026_paper.html)  
 **代码**: 项目页（论文称已开源 Code/demo/SAGE-10k 数据集）  
 **领域**: 3D生成与编辑  
-**关键词**: 智能体生成、3D场景合成、具身智能、仿真就绪、自我修正
+**关键词**: 智能体生成、3D场景合成、具身智能、仿真就绪、自我修正  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/](https://papernotes.org/CVPR2026/3d_generation/sage_scalable_agentic_3d_scene_generation_for_embodied_ai/)  
 
 ## 一句话总结
 SAGE 把 3D 室内场景生成做成一个在 MCP 协议下运行的智能体：它按需调用布局/资产生成器，再用"视觉评审 + 物理评审（Isaac Sim 在环验证）"形成闭环自我修正，产出可直接放进仿真器训练机器人策略的、物理稳定的开放词表场景，并通过多层增强批量扩展数据。

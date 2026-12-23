@@ -14,13 +14,17 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context State-Space Video World Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.20171](https://arxiv.org/abs/2505.20171)  
 **代码**: 待确认  
 **领域**: 视频世界模型 / 状态空间模型  
-**关键词**: 世界模型, SSM, Mamba, 长期记忆, 视频扩散模型, 自回归生成
+**关键词**: 世界模型, SSM, Mamba, 长期记忆, 视频扩散模型, 自回归生成  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/](https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/)  
 
 ## 一句话总结
 本文提出将状态空间模型（SSM/Mamba）引入视频世界模型，通过 block-wise SSM 扫描方案在空间一致性和时序记忆之间权衡，配合局部帧注意力，实现了线性训练复杂度、常数推理开销下的长期空间记忆保持，在 Memory Maze 和 Minecraft 数据集上大幅超越有限上下文的 Transformer 基线。

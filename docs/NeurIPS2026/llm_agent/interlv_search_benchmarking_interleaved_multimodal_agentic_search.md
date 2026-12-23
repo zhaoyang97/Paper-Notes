@@ -13,6 +13,9 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=f8reCCiMzH](https://openreview.net/forum?id=f8reCCiMzH)  
 **代码**: [https://github.com/hbhalpha/InterLV-Search-Bench](https://github.com/hbhalpha/InterLV-Search-Bench)  
 **领域**: LLM Agent  
-**关键词**: 多模态智能体搜索, 交错图文检索, 视觉搜索枢纽, 多分支检索, 基准评测
+**关键词**: 多模态智能体搜索, 交错图文检索, 视觉搜索枢纽, 多分支检索, 基准评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/](https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/)  
 
 ## 一句话总结
 提出了首个针对交错图文智能体搜索的基准 InterLV-Search 及标准化框架 InterLV-Agent，涵盖主动视觉证据搜寻、受控离线交错检索与开放网络多分支搜索三级递进评测，揭示出当前前沿多模态智能体在视线控制与中间视觉证据枢纽推理上普遍低于 50% 准确率的严峻瓶颈。

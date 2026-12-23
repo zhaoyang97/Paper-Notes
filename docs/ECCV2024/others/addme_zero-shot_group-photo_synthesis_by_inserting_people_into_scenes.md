@@ -12,12 +12,16 @@ tags:
   - "零样本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AddMe: Zero-Shot Group-Photo Synthesis by Inserting People Into Scenes
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 人像插入, 群体照片合成, 扩散模型, 身份保持, 零样本生成
+**关键词**: 人像插入, 群体照片合成, 扩散模型, 身份保持, 零样本生成  
+**网页版**: [https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)  
 
 ## 一句话总结
 

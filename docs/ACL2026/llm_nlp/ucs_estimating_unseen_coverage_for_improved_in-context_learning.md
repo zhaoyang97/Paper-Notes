@@ -13,13 +13,17 @@ tags:
   - "聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCS: Estimating Unseen Coverage for Improved In-Context Learning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12015](https://arxiv.org/abs/2604.12015)  
 **代码**: [https://github.com/Raina-Xin/UCS](https://github.com/Raina-Xin/UCS)  
 **领域**: 上下文学习  
-**关键词**: In-Context Learning, 示例选择, 覆盖率估计, Good-Turing估计, 聚类
+**关键词**: In-Context Learning, 示例选择, 覆盖率估计, Good-Turing估计, 聚类  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/](https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/)  
 
 ## 一句话总结
 

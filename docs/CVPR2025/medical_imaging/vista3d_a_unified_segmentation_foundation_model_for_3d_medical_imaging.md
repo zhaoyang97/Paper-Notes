@@ -13,13 +13,17 @@ tags:
   - "超体素蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISTA3D: A Unified Segmentation Foundation Model For 3D Medical Imaging
 
 **会议**: CVPR 2025  
 **arXiv**: [2406.05285](https://arxiv.org/abs/2406.05285)  
 **代码**: [github](https://github.com/Project-MONAI/VISTA)  
 **领域**: 医学图像 / 分割  
-**关键词**: 3D医学分割, 基础模型, 交互分割, 零样本分割, 超体素蒸馏
+**关键词**: 3D医学分割, 基础模型, 交互分割, 零样本分割, 超体素蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/](https://papernotes.org/CVPR2025/medical_imaging/vista3d_a_unified_segmentation_foundation_model_for_3d_medical_imaging/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "D3.js"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartGalaxy: A Dataset for Infographic Chart Understanding and Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=P4lFbvZ4HH](https://openreview.net/forum?id=P4lFbvZ4HH)  
 **代码**: https://github.com/ChartGalaxy/ChartGalaxy  
 **领域**: 多模态VLM / 图表理解 / 数据可视化  
-**关键词**: 信息图表理解, 图表生成, 多模态数据集, LVLM, D3.js
+**关键词**: 信息图表理解, 图表生成, 多模态数据集, LVLM, D3.js  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/](https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/)  
 
 ## 一句话总结
 ChartGalaxy 构建了一个百万级信息图表数据集，通过从真实设计中归纳图表类型、视觉变体和布局模板，再程序化合成带表格监督的高质量信息图表，显著提升 LVLM 在信息图表问答、代码生成和示例驱动图表生成上的能力。

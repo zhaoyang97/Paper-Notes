@@ -13,6 +13,9 @@ tags:
   - "密集预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameters as Experts: Adapting Vision Models with Dynamic Parameter Routing
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LMMMEng/ParaX  
 **领域**: 模型压缩 / 参数高效微调  
 **关键词**: PEFT, MoE 适配器, 共享专家中心, 动态参数路由, 密集预测  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/](https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/)  
 
 ## 一句话总结
 作者把"参数本身当成专家"——在每个 stage 维护一个跨层共享的可训练参数矩阵池 (shared expert center)，让每一层的 ParaX 适配器通过一个轻量路由器为当前输入**动态合成**低秩投影和多尺度深度卷积的权重，从而同时解决传统 adapter 的"输入无关"和"跨层冗余"两大缺陷，在密集预测任务上以 <5% 可训练参数稳定超越 full fine-tuning。

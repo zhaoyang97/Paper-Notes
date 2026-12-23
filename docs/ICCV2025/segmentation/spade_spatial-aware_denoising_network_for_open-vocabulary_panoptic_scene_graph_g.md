@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPADE: Spatial-Aware Denoising Network for Open-vocabulary Panoptic Scene Graph Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.05798](https://arxiv.org/abs/2507.05798)  
 **代码**: 无（项目页面提及）  
 **领域**: 图像分割  
-**关键词**: 全景场景图生成, 开放词汇, 扩散模型, 空间关系推理, 图Transformer
+**关键词**: 全景场景图生成, 开放词汇, 扩散模型, 空间关系推理, 图Transformer  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/](https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/)  
 
 ## 一句话总结
 

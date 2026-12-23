@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCI-Verifier: Scientific Verifier with Thinking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kBzqPE8FTE](https://openreview.net/forum?id=kBzqPE8FTE)  
 **代码**: 无（项目页 SCI-Verifier）  
 **领域**: LLM推理 / 答案验证 / 科学推理  
-**关键词**: 答案验证器、等价性判断、思维链、跨学科基准、后训练
+**关键词**: 答案验证器、等价性判断、思维链、跨学科基准、后训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/](https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/)  
 
 ## 一句话总结
 针对科学推理答案"形式多样、等价表达难判"的痛点，本文同时从数据和模型两侧出手：构建覆盖数理化生与通用 QA 五大学科、带等价变换的跨学科验证基准 SCI-VerifyBench，并用 SFT+RL 两阶段后训练出一个"带简洁思考"的验证器 SCI-Verifier，8B 版本在科学验证任务上追平闭源 SOTA 模型 GPT-5。

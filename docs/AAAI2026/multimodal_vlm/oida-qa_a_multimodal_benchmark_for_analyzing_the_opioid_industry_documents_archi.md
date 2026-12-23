@@ -13,13 +13,17 @@ tags:
   - "阿片类药物危机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OIDA-QA: A Multimodal Benchmark for Analyzing the Opioid Industry Documents Archive
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09914](https://arxiv.org/abs/2511.09914)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/opioidarchive/oida-qa)  
 **领域**: 多模态VLM  
-**关键词**: 文档问答, 多模态基准, 长上下文, 页面定位, 阿片类药物危机
+**关键词**: 文档问答, 多模态基准, 长上下文, 页面定位, 阿片类药物危机  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/](https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/)  
 
 ## 一句话总结
 本文基于UCSF-JHU阿片类药物行业文档档案（OIDA），构建了包含400K训练文档和370K多跳QA对的多模态文档问答基准OIDA-QA，并开发了结合内容重述和页面查找器的领域特化LLM系统，有效处理超长文档的多轮问答和答案页面定位。

@@ -13,13 +13,17 @@ tags:
   - "元认知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Equitable Reflection Assessment in Education via Large Language Models and Role-Based Feedback Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11772](https://arxiv.org/abs/2511.11772)  
 **代码**: [GitHub](https://github.com/CharlieChenyuZhang/equitable-reflection-assessment)  
 **领域**: 教育AI / LLM应用  
-**关键词**: 多Agent系统, 形成性反馈, 自动评分, 公平性, 元认知
+**关键词**: 多Agent系统, 形成性反馈, 自动评分, 公平性, 元认知  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/](https://papernotes.org/AAAI2026/llm_nlp/scaling_equitable_reflection_assessment_in_education_via_large_language_models_a/)  
 
 ## 一句话总结
 

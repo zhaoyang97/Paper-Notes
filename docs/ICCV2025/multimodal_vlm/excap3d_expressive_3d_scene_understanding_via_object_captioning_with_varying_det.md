@@ -13,13 +13,17 @@ tags:
   - "3D高斯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/excap3d_expressive_3d_scene_understanding_via_object_captioning_with_varying_det/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/excap3d_expressive_3d_scene_understanding_via_object_captioning_with_varying_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExCap3D: Expressive 3D Scene Understanding via Object Captioning with Varying Detail
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17044](https://arxiv.org/abs/2503.17044)  
 **代码**: 即将公开  
 **领域**: 多模态VLM  
-**关键词**: 3D场景理解, 稠密标注, 多粒度描述, 物体-部件联合生成, 3D高斯
+**关键词**: 3D场景理解, 稠密标注, 多粒度描述, 物体-部件联合生成, 3D高斯  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/excap3d_expressive_3d_scene_understanding_via_object_captioning_with_varying_det/](https://papernotes.org/ICCV2025/multimodal_vlm/excap3d_expressive_3d_scene_understanding_via_object_captioning_with_varying_det/)  
 
 ## 一句话总结
 

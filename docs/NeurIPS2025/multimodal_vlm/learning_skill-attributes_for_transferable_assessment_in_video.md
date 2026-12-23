@@ -13,13 +13,17 @@ tags:
   - "可操作反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Skill-Attributes for Transferable Assessment in Video
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13993](https://arxiv.org/abs/2511.13993)  
 **代码**: [https://vision.cs.utexas.edu/projects/CrossTrainer/](https://vision.cs.utexas.edu/projects/CrossTrainer/)  
 **领域**: 多模态VLM  
-**关键词**: 技能评估, 跨运动迁移, 视频理解, 多模态LLM, 可操作反馈
+**关键词**: 技能评估, 跨运动迁移, 视频理解, 多模态LLM, 可操作反馈  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/)  
 
 ## 一句话总结
 提出CrossTrainer方法，通过发现跨运动通用的技能属性（如平衡、控制、手部定位）作为中间表示，训练多模态语言模型从视频中生成可操作反馈和水平评估，在跨运动零样本迁移中相对SOTA提升高达60%。

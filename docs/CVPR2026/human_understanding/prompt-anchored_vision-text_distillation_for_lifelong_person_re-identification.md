@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Anchored Vision–Text Distillation for Lifelong Person Re-identification
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.05027](https://arxiv.org/abs/2605.05027)  
 **代码**: https://github.com/zu-zi/PAD (有)  
 **领域**: 人体理解 / 行人重识别 / 持续学习  
-**关键词**: 终身行人重识别, 无样本回放, 视觉-文本蒸馏, 提示学习, CLIP
+**关键词**: 终身行人重识别, 无样本回放, 视觉-文本蒸馏, 提示学习, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/](https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/)  
 
 ## 一句话总结
 PAD 把 CLIP 冻结文本编码器当成跨域不变的"语义锚"，用一套**非对称的视觉-文本蒸馏**——文本侧弱蒸馏保语义稳定、视觉侧强 EMA 蒸馏保持塑性——在无样本回放的终身行人重识别上同时压住灾难遗忘和语义漂移，在已见域平均 mAP 70.7、未见域 78.6，全面超过此前 SOTA。

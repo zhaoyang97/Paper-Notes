@@ -13,13 +13,17 @@ tags:
   - "生成式AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demo: Generative AI helps Radiotherapy Planning with User Preference
 
 **会议**: NeurIPS 2025 (GenAI for Health Workshop) Best Paper  
 **arXiv**: [2512.08996](https://arxiv.org/abs/2512.08996)  
 **代码**: [Demo Video](https://huggingface.co/Jungle15/DoseProposerDemo)  
 **领域**: 医学图像  
-**关键词**: 放疗规划, 剂量预测, 用户偏好交互, VQ-VAE, 生成式AI
+**关键词**: 放疗规划, 剂量预测, 用户偏好交互, VQ-VAE, 生成式AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/](https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/)  
 
 ## 一句话总结
 提出 Flexible Dose Proposer (FDP)，通过两阶段训练框架（VQ-VAE 预训练 + 多条件编码）实现基于滑块的用户偏好交互式 3D 剂量分布预测，并集成到 Eclipse 临床治疗计划系统中，在头颈部癌症放疗场景中超越 Varian RapidPlan。

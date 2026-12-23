@@ -13,13 +13,17 @@ tags:
   - "威胁模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watch Your Steps: Dormant Adversarial Behaviors that Activate upon LLM Finetuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfM2e8Icsw](https://openreview.net/forum?id=yfM2e8Icsw)  
 **代码**: 有（论文脚注提供，匿名链接）  
 **领域**: LLM 安全 / 后门攻击 / 微调安全  
-**关键词**: 微调激活攻击, 休眠后门, 元学习, 开源权重 LLM, 威胁模型
+**关键词**: 微调激活攻击, 休眠后门, 元学习, 开源权重 LLM, 威胁模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/](https://papernotes.org/ICLR2026/llm_safety/watch_your_steps_dormant_adversarial_behaviors_that_activate_upon_llm_finetuning/)  
 
 ## 一句话总结
 这篇论文提出 FAB（Finetuning-activated Adversarial Behaviors）——攻击者用元学习方式预先污染一个开源 LLM，使其上传时在安全评测上完全无害，但**一旦被下游用户在任意常规数据集上微调，就会自动触发预埋的对抗行为**（投放广告、解除越狱护栏、过度拒答），在 PHI-2 上广告注入率最高可达 65.3%、越狱成功率提升约 8 倍。

@@ -13,13 +13,17 @@ tags:
   - "jailbreak defense"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeAL: Decoding-time Alignment for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2402.06147](https://arxiv.org/abs/2402.06147)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: decoding-time alignment, reward model, A* search, harmlessness-helpfulness, jailbreak defense
+**关键词**: decoding-time alignment, reward model, A* search, harmlessness-helpfulness, jailbreak defense  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/](https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/)  
 
 ## 一句话总结
 DeAL 将 LLM 对齐问题重新形式化为解码时的启发式搜索问题，在推理阶段利用可定制的奖励函数（包括程序化约束和参数化 reward model）引导 token 选择，实现了灵活的多目标对齐且可与 RLHF 互补叠加。

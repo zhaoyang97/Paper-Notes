@@ -13,13 +13,17 @@ tags:
   - "think-act-observe"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSeek: Long-Horizon Video Agent with Tool-Guided Seeking
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20185](https://arxiv.org/abs/2603.20185)  
 **代码**: [https://github.com/jylins/videoseek](https://github.com/jylins/videoseek)  
 **领域**: 视频理解 / Agent  
-**关键词**: 视频Agent, 长视频理解, 工具调用, 逻辑流, think-act-observe
+**关键词**: 视频Agent, 长视频理解, 工具调用, 逻辑流, think-act-observe  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/](https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/)  
 
 ## 一句话总结
 VideoSeek 提出一种长程视频 Agent，利用视频逻辑流主动"寻找"关键证据而非穷举解析所有帧，通过 think-act-observe 循环和多粒度工具包（overview/skim/focus），在 LVBench 上比基座模型 GPT-5 提升 10.2 个点的同时减少 93% 的帧使用量。

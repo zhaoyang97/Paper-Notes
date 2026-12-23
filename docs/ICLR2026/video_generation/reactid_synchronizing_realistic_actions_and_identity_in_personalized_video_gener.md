@@ -13,13 +13,17 @@ tags:
   - "RoPE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReactID: Synchronizing Realistic Actions and Identity in Personalized Video Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yn0Wu7NsTa](https://openreview.net/forum?id=yn0Wu7NsTa)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 个性化视频生成, 身份保持, 时间线条件, 课程学习, RoPE
+**关键词**: 个性化视频生成, 身份保持, 时间线条件, 课程学习, RoPE  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/](https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/)  
 
 ## 一句话总结
 ReactID 通过"高精度数据构建 + 难度感知课程学习 + 时间线结构化条件（含主体感知交叉注意力与时间自适应 RoPE）"三管齐下，在个性化视频生成中同时把主体身份一致性和动作真实性做上去，缓解了二者长期存在的此消彼长。

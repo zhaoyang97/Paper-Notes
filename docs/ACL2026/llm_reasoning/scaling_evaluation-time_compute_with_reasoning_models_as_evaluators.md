@@ -13,13 +13,17 @@ tags:
   - "Best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Evaluation-Time Compute with Reasoning Models as Evaluators
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2503.19877](https://arxiv.org/abs/2503.19877)  
 **代码**: 无（cache 未提供）  
 **领域**: LLM推理 / LLM评估 / Test-time Scaling  
-**关键词**: evaluation-time compute, reasoning evaluator, process evaluation, outcome evaluation, Best-of-N
+**关键词**: evaluation-time compute, reasoning evaluator, process evaluation, outcome evaluation, Best-of-N  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/](https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/)  
 
 ## 一句话总结
 这篇论文把 test-time scaling 从“生成答案”扩展到“评估答案”，发现让 reasoning model 在评估时生成更多推理 token、逐步检查过程并结合 outcome/process 分数，可以在 ProcessBench 和 Best-of-N 重排序中超过训练好的 PRM/ORM。

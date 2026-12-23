@@ -13,13 +13,17 @@ tags:
   - "CPU offload"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEM: Scaling Transformers with Embedding Modules
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gufRimweSQ](https://openreview.net/forum?id=gufRimweSQ)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 静态稀疏, token 索引, FFN, 参数记忆, CPU offload
+**关键词**: 静态稀疏, token 索引, FFN, 参数记忆, CPU offload  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/](https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/)  
 
 ## 一句话总结
 STEM 把 SwiGLU FFN 里的 up-projection 矩阵换成一张「按 token id 查表」的 layer-local embedding 表，用静态稀疏替代 MoE 的动态路由，从而在去掉约三分之一 FFN 参数、降低每 token FLOPs 的同时，训练更稳、知识容量更大，在 350M / 1B 规模上把下游平均分提升约 3–4%。

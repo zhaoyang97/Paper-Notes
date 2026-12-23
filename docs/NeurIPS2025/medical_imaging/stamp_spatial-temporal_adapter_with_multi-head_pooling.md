@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAMP: Spatial-Temporal Adapter with Multi-Head Pooling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10848](https://arxiv.org/abs/2511.10848)  
 **代码**: [https://github.com/autonlab/STAMP](https://github.com/autonlab/STAMP)  
 **领域**: 脑电信号 / 基础模型适配  
-**关键词**: EEG分类, TSFM适配器, 时空编码, 多头池化, 参数高效
+**关键词**: EEG分类, TSFM适配器, 时空编码, 多头池化, 参数高效  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/](https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/)  
 
 ## 一句话总结
 STAMP 为时间序列基础模型（TSFM）设计了仅 750K 参数的轻量空间-时间适配器，通过三组位置编码（token/空间/时间）+ 交叉 GMLP 混合 + 多头注意力池化，使冻结的 TSFM（如 MOMENT 385M）在 8 个 EEG 数据集上与 29M 参数的 EEG 专用模型（CBraMod）竞争或超越，在 BCIC-IV-2a 上 Kappa 比 CBraMod 高 193%。

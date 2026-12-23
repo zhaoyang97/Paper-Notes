@@ -12,13 +12,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Judging by the Rules: Compliance-Aligned Framework for Modern Slavery Statement Monitoring
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07803](https://arxiv.org/abs/2511.07803)  
 **代码**: [GitHub](https://github.com/mila-ai4h/aims-reasoning-alignment)  
 **领域**: 其他  
-**关键词**: 合规验证, 现代奴役法, LLM-as-Judge, 规则对齐, GRPO
+**关键词**: 合规验证, 现代奴役法, LLM-as-Judge, 规则对齐, GRPO  
+**网页版**: [https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/](https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/)  
 
 ## 一句话总结
 

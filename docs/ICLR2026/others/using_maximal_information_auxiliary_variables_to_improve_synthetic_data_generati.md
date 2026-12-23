@@ -12,13 +12,17 @@ tags:
   - "in-context learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using maximal information auxiliary variables to improve synthetic data generation based on TabPFN foundation models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6PkiUAcTWF](https://openreview.net/forum?id=6PkiUAcTWF)  
 **代码**: https://github.com/echaibub/MIAV  
 **领域**: 表格数据生成 / Tabular Synthetic Data Generation  
-**关键词**: TabPFN, 表格数据生成, 最大信息辅助变量, 隐私保护, in-context learning
+**关键词**: TabPFN, 表格数据生成, 最大信息辅助变量, 隐私保护, in-context learning  
+**网页版**: [https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/](https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/)  
 
 ## 一句话总结
 这篇论文指出直接用 TabPFN 做表格合成数据时会在弱相关变量上失效，并提出 maximal information auxiliary variables (MIAV)：通过把随机噪声按真实变量秩匹配成辅助变量，让 TabPFN 只需学习 $X_j$ 与 $M_j$ 的单变量关系，从而更稳定、更高效地生成保留边际分布和关联结构的合成表格数据。

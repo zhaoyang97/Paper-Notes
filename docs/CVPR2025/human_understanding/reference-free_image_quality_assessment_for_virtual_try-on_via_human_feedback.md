@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference-Free Image Quality Assessment for Virtual Try-On via Human Feedback
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13057](https://arxiv.org/abs/2603.13057)  
 **代码**: [GitHub](https://github.com/litelightlite/VTON-IQA)  
 **领域**: 人体理解  
-**关键词**: virtual try-on, image quality assessment, human feedback, cross-attention, benchmark
+**关键词**: virtual try-on, image quality assessment, human feedback, cross-attention, benchmark  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/](https://papernotes.org/CVPR2025/human_understanding/reference-free_image_quality_assessment_for_virtual_try-on_via_human_feedback/)  
 
 ## 一句话总结
 

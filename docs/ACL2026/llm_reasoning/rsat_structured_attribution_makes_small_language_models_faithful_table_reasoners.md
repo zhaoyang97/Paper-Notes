@@ -13,13 +13,17 @@ tags:
   - "小语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSAT: Structured Attribution Makes Small Language Models Faithful Table Reasoners
 
 **会议**: ACL2026  
 **arXiv**: [2605.00199](https://arxiv.org/abs/2605.00199)  
 **代码**: https://github.com/JugalGajjar/RSAT  
 **领域**: LLM推理 / 表格问答 / 可解释归因  
-**关键词**: 表格推理, 单元格级引用, GRPO, 忠实性, 小语言模型
+**关键词**: 表格推理, 单元格级引用, GRPO, 忠实性, 小语言模型  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/](https://papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/)  
 
 ## 一句话总结
 RSAT 用“结构化引用格式的 SFT + 以 NLI 忠实性为核心奖励的 GRPO”训练 1B-8B 小语言模型，让表格问答不只给答案，还能把每一步推理绑定到具体表格单元格，并把平均忠实性从 SFT 的 0.224 提升到 0.826。

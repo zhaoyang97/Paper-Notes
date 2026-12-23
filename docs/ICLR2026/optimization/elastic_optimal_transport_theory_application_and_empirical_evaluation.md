@@ -13,13 +13,17 @@ tags:
   - "部分域适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic Optimal Transport: Theory, Application, and Empirical Evaluation
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview: gG09r15HhQ](https://openreview.net/forum?id=gG09r15HhQ)  
 **代码**: 论文补充材料提供，未公开 GitHub 仓库  
 **领域**: 最优传输理论 / 域适应  
-**关键词**: 弹性最优传输, 自适应质量传输, 混合符号代价矩阵, 无监督域适应, 部分域适应
+**关键词**: 弹性最优传输, 自适应质量传输, 混合符号代价矩阵, 无监督域适应, 部分域适应  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/](https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/)  
 
 ## 一句话总结
 

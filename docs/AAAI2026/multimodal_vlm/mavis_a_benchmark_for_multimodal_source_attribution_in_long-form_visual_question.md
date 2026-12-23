@@ -13,13 +13,17 @@ tags:
   - "可靠性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVIS: A Benchmark for Multimodal Source Attribution in Long-form Visual Question Answering
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12142](https://arxiv.org/abs/2511.12142)  
 **代码**: 有  
 **领域**: 信息检索  
-**关键词**: 源归因, 多模态RAG, 视觉问答, 引用生成, 可靠性评估
+**关键词**: 源归因, 多模态RAG, 视觉问答, 引用生成, 可靠性评估  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/](https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/)  
 
 ## 一句话总结
 MAVIS是首个评估多模态源归因系统的benchmark，包含157K视觉QA实例（每个答案带有多模态文档的事实级引用），并提出了信息性、可靠性和流畅性三维度的自动评估指标。

@@ -13,13 +13,17 @@ tags:
   - "真实场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03916](https://arxiv.org/abs/2602.03916)  
 **代码**: [spatialab-reasoning.github.io](https://spatialab-reasoning.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: 空间推理, VLM基准, 多选题评估, 开放式评估, 真实场景
+**关键词**: 空间推理, VLM基准, 多选题评估, 开放式评估, 真实场景  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/](https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/)  
 
 ## 一句话总结
 提出SpatiaLab，一个包含1400个视觉QA对的真实场景空间推理基准，涵盖6大类30子类空间任务，支持多选和开放式双格式评估，揭示当前最强VLM（InternVL3.5-72B MCQ 54.93%）与人类（87.57%）之间存在巨大空间推理鸿沟，且开放式设置下差距更大。

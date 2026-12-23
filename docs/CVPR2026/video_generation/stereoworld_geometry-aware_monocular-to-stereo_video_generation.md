@@ -13,13 +13,17 @@ tags:
   - "XR立体视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StereoWorld: Geometry-Aware Monocular-to-Stereo Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_StereoWorld_Geometry-Aware_Monocular-to-Stereo_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://ke-xing.github.io/StereoWorld/)  
 **领域**: 视频生成  
-**关键词**: 单目转立体, 视频扩散, 几何感知正则, 视差/深度监督, XR立体视频
+**关键词**: 单目转立体, 视频扩散, 几何感知正则, 视差/深度监督, XR立体视频  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/](https://papernotes.org/CVPR2026/video_generation/stereoworld_geometry-aware_monocular-to-stereo_video_generation/)  
 
 ## 一句话总结
 把一个预训练的单目视频扩散模型直接「改装」成立体视频生成器：用沿帧维拼接左右视图的极简条件化注入单目引导，再用**视差 + 深度双重几何感知正则**逼出真实 3D 结构，配上时空分块做高分辨率长视频，并自建首个对齐人眼瞳距（IPD）的 1100 万帧立体视频数据集，端到端从任意单目视频生成几何一致的右眼视图（PSNR 25.98 vs StereoCrafter 23.04）。

@@ -13,13 +13,17 @@ tags:
   - "信息瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Reconstruction-Based Data Likelihood Estimation for Core-Set Selection
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.19274](https://arxiv.org/abs/2511.19274)  
 **代码**: [GitHub](https://github.com/mchen725/DRD)  
 **领域**: 图像生成  
-**关键词**: 核心集选择, 扩散模型, 数据似然, 重建偏差, 信息瓶颈
+**关键词**: 核心集选择, 扩散模型, 数据似然, 重建偏差, 信息瓶颈  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/](https://papernotes.org/AAAI2026/image_generation/diffusion_reconstruction-based_data_likelihood_estimation_for_core-set_selection/)  
 
 ## 一句话总结
 

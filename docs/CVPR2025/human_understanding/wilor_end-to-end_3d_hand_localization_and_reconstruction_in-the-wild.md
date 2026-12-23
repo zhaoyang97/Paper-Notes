@@ -13,13 +13,17 @@ tags:
   - "野外场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WiLoR: End-to-end 3D Hand Localization and Reconstruction in-the-wild
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.12259](https://arxiv.org/abs/2409.12259)  
 **代码**: 有（项目页面提供）  
 **领域**: 视频理解 / 手部重建  
-**关键词**: 手部检测, 3D手部重建, MANO, ViT, 野外场景
+**关键词**: 手部检测, 3D手部重建, MANO, ViT, 野外场景  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/](https://papernotes.org/CVPR2025/human_understanding/wilor_end-to-end_3d_hand_localization_and_reconstruction_in-the-wild/)  
 
 ## 一句话总结
 

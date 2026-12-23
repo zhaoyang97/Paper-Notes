@@ -13,6 +13,9 @@ tags:
   - "SAM2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conversational Image Segmentation: Grounding Abstract Concepts with Scalable Supervision
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://glab-caltech.github.io/converseg （项目页）  
 **领域**: 指代/对话式图像分割  
 **关键词**: 对话式分割, 可供性推理, VLM数据引擎, 课程学习, SAM2  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/](https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/)  
 
 ## 一句话总结
 本文提出"对话式图像分割（CIS）"任务——把可供性、物理稳定性、用户意图等抽象概念落到像素级 mask 上，配套构建了 CONVERSEG 基准、一套全自动 VLM 数据引擎（无需人工标注合成 61K prompt–mask 对）以及单遍模型 CONVERSEG-NET，在 CONVERSEG 上 gIoU 达 70.5%（3B）/73.3%（7B），同时在 RefCOCO/ReasonSeg 等传统基准保持竞争力。

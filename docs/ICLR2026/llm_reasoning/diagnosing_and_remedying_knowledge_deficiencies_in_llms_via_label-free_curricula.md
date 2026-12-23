@@ -13,13 +13,17 @@ tags:
   - "知识增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Remedying Knowledge Deficiencies in LLMs via Label-free Curricular Meaningful Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qVadFFSfrI](https://openreview.net/forum?id=qVadFFSfrI)  
 **代码**: https://github.com/Waste-Wood/LaMer  
 **领域**: LLM推理 / 知识缺陷诊断 / 数据合成 / 课程学习  
-**关键词**: 相对熵, 无标签诊断, 课程学习, 有意义学习, 知识增强
+**关键词**: 相对熵, 无标签诊断, 课程学习, 有意义学习, 知识增强  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/](https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/)  
 
 ## 一句话总结
 LaMer 用"加入外部知识前后模型输出分布的相对熵"在**无标签**条件下定位并量化 LLM 的知识缺陷，再按缺陷严重度自适应合成数据、由易到难地课程式微调来修复它们，只用 40% 训练数据就能追平甚至超过依赖标签的诊断方法。

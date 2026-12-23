@@ -13,13 +13,17 @@ tags:
   - "自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking Drift: Variation-Aware Entropy Scheduling for Non-Stationary Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2601.19624](https://arxiv.org/abs/2601.19624)  
 **代码**: 待确认  
 **领域**: 强化学习 / 非平稳学习  
-**关键词**: 非平稳强化学习, 熵调度, 变差预算, 探索-利用权衡, 自适应
+**关键词**: 非平稳强化学习, 熵调度, 变差预算, 探索-利用权衡, 自适应  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/](https://papernotes.org/ICML2026/reinforcement_learning/tracking_drift_variation-aware_entropy_scheduling_for_non-stationary_reinforceme/)  
 
 ## 一句话总结
 AES 把最大熵 RL 的探索强度调度问题投影到在线凸优化的动态遗憾框架，导出"熵权应与环境漂移幅度的平方根成正比"的硬理论结果，再用 TD 误差分位数作为可观测漂移代理实现完全在线的算法不可知熵调度——在 SAC / PPO / SQL / MEow 四种框架 + 12 个任务上，激变恢复时间普遍减半。

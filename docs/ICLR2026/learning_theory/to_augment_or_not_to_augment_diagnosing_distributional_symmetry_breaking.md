@@ -14,12 +14,16 @@ tags:
   - "岭回归泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZTb4YmHD9n](https://openreview.net/forum?id=ZTb4YmHD9n)  
 **领域**: 学习理论 / 等变学习 / 数据增强  
-**关键词**: 分布对称性破缺, 数据增强, 等变网络, 双样本分类器检验, 岭回归泛化
+**关键词**: 分布对称性破缺, 数据增强, 等变网络, 双样本分类器检验, 岭回归泛化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/](https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/)  
 
 ## 一句话总结
 本文提出用一个"双样本分类器检验"指标 $m(p_X)$ 来量化数据集的**分布对称性破缺**（即 $x$ 和它的变换 $gx$ 出现概率不相等的程度），并配上一个任务相关性指标 $t(p_{X,Y})$ 和一套岭回归理论，系统回答了"到底什么时候该用数据增强/等变方法、什么时候反而有害"，发现 QM9、ModelNet40 等常用点云基准其实高度"摆正过"，增强的收益强烈依赖数据集。

@@ -13,13 +13,17 @@ tags:
   - "层选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRUCTURE: With Limited Data for Multimodal Alignment, Let the Structure Guide You
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.16895](https://arxiv.org/abs/2506.16895)  
 **代码**: [https://brbiclab.epfl.ch/projects/structure](https://brbiclab.epfl.ch/projects/structure)  
 **领域**: 多模态VLM  
-**关键词**: 多模态对齐, 低数据学习, 结构正则化, 参数冻结对齐, 层选择
+**关键词**: 多模态对齐, 低数据学习, 结构正则化, 参数冻结对齐, 层选择  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/](https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/)  
 
 ## 一句话总结
 提出 STRUCTURE 正则化和基于表示相似度的层选择策略，仅用少量配对数据（数万对，不到常规方法的1%）即可实现冻结单模态基础模型的高质量跨模态对齐，在24个零样本分类和检索基准上平均提升51.6%和91.8%。

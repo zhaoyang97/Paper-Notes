@@ -13,6 +13,9 @@ tags:
   - "过程级优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPO: Learning from Critical Steps to Improve LLM Reasoning
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（随论文提供）  
 **领域**: LLM推理  
 **关键词**: 关键步骤识别, 强化学习, 推理优化, 优势函数, 过程级优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/)  
 
 ## 一句话总结
 GPO 通过蒙特卡洛模拟估计推理轨迹中每一步的优势函数，识别出"关键步骤"（模型犯错的转折点），然后从关键步骤重置并重新采样轨迹用于训练，可以即插即用地提升 PPO、DPO、KTO、SimPO、ORPO 等多种优化算法在推理任务上的表现。

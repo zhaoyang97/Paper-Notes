@@ -13,6 +13,9 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandWorld: Hand-Centric Unified Video Action Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://sunzhihao18.github.io/HandWorld （项目页，代码未明确开源）  
 **领域**: 视频生成 / 扩散模型  
 **关键词**: 手物交互、第一视角视频、动作-视频联合生成、跨域条件、流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/](https://papernotes.org/CVPR2026/video_generation/handworld_hand-centric_unified_video_action_generation/)  
 
 ## 一句话总结
 HandWorld 用一个共享的跨域条件网络把"手部动作"和"第一视角视频"两个域绑在一起，再各自接一个解耦的扩散 Transformer，配合 MANO 渲染手作为中间桥梁和灵活的多任务训练，从而能在同一个框架里同时做动作条件视频生成和未来手部动作预测，两项都超过现有专用基线。

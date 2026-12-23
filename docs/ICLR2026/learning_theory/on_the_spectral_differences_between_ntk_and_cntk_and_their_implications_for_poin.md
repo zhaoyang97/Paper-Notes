@@ -14,13 +14,17 @@ tags:
   - "点云识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Spectral Differences Between NTK and CNTK and Their Implications for Point Cloud Recognition
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U6SnDgI3gG](https://openreview.net/forum?id=U6SnDgI3gG)  
 **代码**: 待确认  
 **领域**: 学习理论 / 神经正切核  
-**关键词**: NTK, CNTK, 谱分析, 卷积适配度, 点云识别
+**关键词**: NTK, CNTK, 谱分析, 卷积适配度, 点云识别  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/](https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/)  
 
 ## 一句话总结
 本文在任意维度的张量数据假设下，给出 NTK 与 CNTK 两个**与数据分布无关**的谱差异定理（NTK 特征值均值更大、谱更集中），据此定义衡量数据"是否适合卷积"的指标"卷积适配度"，并由此推断点云比图像更依赖卷积结构，最终用 CNTK-NTK 混合核（PointNTK）在小样本点云识别上显著超过 NTK 基线。

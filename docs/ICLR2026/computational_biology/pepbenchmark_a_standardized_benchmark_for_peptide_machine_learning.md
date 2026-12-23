@@ -13,6 +13,9 @@ tags:
   - "数据划分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PepBenchmark: A Standardized Benchmark for Peptide Machine Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZGCI-AI4S-Pep/PepBenchmark/  
 **领域**: 计算生物学 / 肽机器学习 / 数据集与基准  
 **关键词**: 肽机器学习, 肽药物发现, 标准化基准, 负采样, 数据划分  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/](https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/)  
 
 ## 一句话总结
 PepBenchmark 把肽药物发现中的 35 个 canonical / non-canonical peptide 数据集、统一清洗采样划分流程和四类模型 leaderboard 放到同一套可复现实验框架里，并揭示了 PLM、fingerprint、GNN 与 SMILES 模型在不同肽任务上的真实优势边界。

@@ -13,13 +13,17 @@ tags:
   - "prior learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortising Inference and Meta-Learning Priors in Neural Networks (BNNP)
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.08782](https://arxiv.org/abs/2602.08782)  
 **代码**: 有  
 **领域**: 贝叶斯深度学习  
-**关键词**: Bayesian neural network, neural process, meta-learning, amortised inference, prior learning
+**关键词**: Bayesian neural network, neural process, meta-learning, amortised inference, prior learning  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/](https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/)  
 
 ## 一句话总结
 提出 BNNP（Bayesian Neural Network Process），一种将 BNN 权重作为隐变量、BNN 本身作为解码器的 neural process，通过逐层 amortised variational inference 在多数据集上联合学习 BNN 先验和推断网络，首次回答了"在良好先验下，近似推断方法还重要吗？"——答案是肯定的，没有免费午餐。

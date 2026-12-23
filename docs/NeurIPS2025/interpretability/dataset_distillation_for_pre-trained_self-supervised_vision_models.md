@@ -13,13 +13,17 @@ tags:
   - "CLIP/DINO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation for Pre-Trained Self-Supervised Vision Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16674](https://arxiv.org/abs/2511.16674)  
 **代码**: [https://georgecazenavette.github.io/linear-gm](https://georgecazenavette.github.io/linear-gm)  
 **领域**: 可解释性  
-**关键词**: dataset distillation, self-supervised learning, linear probing, gradient matching, CLIP/DINO
+**关键词**: dataset distillation, self-supervised learning, linear probing, gradient matching, CLIP/DINO  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/](https://papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/)  
 
 ## 一句话总结
 提出 Linear Gradient Matching 方法，为预训练自监督视觉模型蒸馏合成数据集：每类仅需一张合成图就能训练出接近全数据集表现的线性分类器，且蒸馏图像可跨模型架构迁移。

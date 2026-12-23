@@ -15,6 +15,9 @@ tags:
   - "挪威语"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fluent Alignment with Disfluent Judges: Post-training for Lower-Resource Languages
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码 / 数据**: [normistral-fluency-annotation 数据集](https://hf.co/datasets/ltg/normistral-fluency-annotation)  
 **领域**: LLM 对齐 / 低资源语言后训练  
 **关键词**: 偏好对齐, On-policy RL, RLAIF, 低资源语言, 流畅度, LLM-as-a-judge, 挪威语  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/](https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/)  
 
 ## 一句话总结
 本文提出一套面向低资源语言的后训练方法：完全不使用目标语言的指令数据，只靠 on-policy 强化学习从模型自身采样的回复中学习，从而即便用一个本身"说话不流畅"的裁判模型也能训出语言地道的对齐模型——核心是"训练阶段绝不让模型见到任何翻译腔文本"。

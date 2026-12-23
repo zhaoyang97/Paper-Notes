@@ -12,13 +12,17 @@ tags:
   - "结构化d-DNNF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variance Computation for Weighted Model Counting with Knowledge Compilation Approach
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.03523](https://arxiv.org/abs/2601.03523)  
 **代码**: [https://github.com/nttcslab/variance-wmc](https://github.com/nttcslab/variance-wmc)  
 **领域**: 知识编译 / 概率推理 / 加权模型计数  
-**关键词**: 加权模型计数, 知识编译, 方差计算, 贝叶斯网络, 结构化d-DNNF
+**关键词**: 加权模型计数, 知识编译, 方差计算, 贝叶斯网络, 结构化d-DNNF  
+**网页版**: [https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/](https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/)  
 
 ## 一句话总结
 

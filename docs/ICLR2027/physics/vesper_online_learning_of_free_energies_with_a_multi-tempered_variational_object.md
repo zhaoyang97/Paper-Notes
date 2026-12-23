@@ -13,6 +13,9 @@ tags:
   - "多温度回火"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective
 
 **会议**: ICLR 2027  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/JayLKap/vesper](https://github.com/JayLKap/vesper)  
 **领域**: 物理/科学计算  
 **关键词**: 自由能学习, 增强采样, 分子动力学, 变分目标, 多温度回火  
+**网页版**: [https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/](https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/)  
 
 ## 一句话总结
 本文提出 VESPER，通过一个对所有回火层级共享同一物理自由能极小值点的凸变分目标，将偏置分子动力学采样、持久辅助集体变量随机游走与神经网络自由能在线学习耦合为单一优化问题，在多肽、表面催化反应和 17 维 Chignolin 折叠探索上实现了高精度重建与高效越垒采样。

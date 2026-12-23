@@ -13,13 +13,17 @@ tags:
   - "动力学建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BHCast: Unlocking Black Hole Plasma Dynamics from a Single Blurry Image with Long-Term Forecasting
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26777](https://arxiv.org/abs/2603.26777)  
 **代码**: 无  
 **领域**: 图像修复/科学成像  
-**关键词**: 黑洞成像, 超分辨率, 长期时序预测, 物理推断, 动力学建模
+**关键词**: 黑洞成像, 超分辨率, 长期时序预测, 物理推断, 动力学建模  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/](https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/)  
 
 ## 一句话总结
 BHCast从单张模糊的EHT黑洞图像出发，通过U-Net动力学代理模型进行超分辨率+长期自回归预测（100步稳定），从预测的等离子体动力学中提取物理特征（旋转速度、螺旋角等），再通过XGBoost推断黑洞自旋和倾角，在真实M87*观测图像上也展示了有效性。

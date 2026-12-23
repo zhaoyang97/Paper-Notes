@@ -13,13 +13,17 @@ tags:
   - "合法性掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.19472](https://arxiv.org/abs/2511.19472)  
 **代码**: [https://github.com/Mightlaus/PrefixGPT-AAAI26](https://github.com/Mightlaus/PrefixGPT-AAAI26)  
 **领域**: LLM预训练  
-**关键词**: 前缀加法器优化, GPT生成模型, 硬件设计自动化, 强化学习微调, 合法性掩码
+**关键词**: 前缀加法器优化, GPT生成模型, 硬件设计自动化, 强化学习微调, 合法性掩码  
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/](https://papernotes.org/AAAI2026/llm_pretraining/prefixgpt_prefix_adder_optimization_by_a_generative_pre-trained_transformer/)  
 
 ## 一句话总结
 提出PrefixGPT，将前缀加法器优化建模为序列生成问题，通过定制的GPT模型预训练学习设计规则后用RL微调生成优化设计，在面积-延迟乘积(ADP)上取得SOTA且对初始化不敏感。

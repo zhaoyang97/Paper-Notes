@@ -16,6 +16,9 @@ tags:
   - "Rubik's Cube"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Admissible Heuristics for A*: Theory and Practice
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认（PDB 数据来自 HOG2 仓库 nathansttt/hog2）  
 **领域**: 学习理论 / 启发式搜索（A* 可学习启发式）  
 **关键词**: admissible heuristic, A* search, sample complexity, pseudo-dimension, generalization bound, pattern database, Rubik's Cube  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/](https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/)  
 
 ## 一句话总结
 把"学习 A* 启发式函数"形式化为约束优化问题，一方面提出 Cross-Entropy Admissibility (CEA) 损失在训练中强制可采纳性（never overestimate），另一方面用伪维度（pseudo-dimension）给出依赖网络规模而非图规模的泛化样本复杂度界，在 Rubik's Cube 上学到近乎完美可采纳、且强于同尺寸压缩 PDB 的启发式。

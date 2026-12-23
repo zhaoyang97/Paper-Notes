@@ -13,13 +13,17 @@ tags:
   - "混合专家"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StPR：面向无样本回放视频类增量学习的时空保持与路由
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAn2YVMuZC](https://openreview.net/forum?id=VAn2YVMuZC)  
 **代码**: 无  
 **领域**: 视频理解 / 类增量学习  
-**关键词**: 视频类增量学习, 灾难性遗忘, 无样本回放, 时序分解, 混合专家
+**关键词**: 视频类增量学习, 灾难性遗忘, 无样本回放, 时序分解, 混合专家  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/](https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/)  
 
 ## 一句话总结
 StPR 把视频特征显式拆成「帧间共享语义」和「时序动态」两路，用 FSSD 通道级蒸馏锁住重要的语义通道来抗遗忘、用基于时序分解的混合专家（TD-MoE）在推理时按时序动态给每个任务专家打权重，在完全不存旧样本的前提下做视频类增量学习，并在 UCF101 / HMDB51 / SSv2 / Kinetics400 上超过此前所有方法（含需要存样本的）。

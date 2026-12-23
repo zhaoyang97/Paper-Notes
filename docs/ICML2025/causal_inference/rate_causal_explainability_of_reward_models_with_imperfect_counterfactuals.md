@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RATE: Causal Explainability of Reward Models with Imperfect Counterfactuals
 
 **会议**: ICML2025  
 **arXiv**: [2410.11348](https://arxiv.org/abs/2410.11348)  
 **代码**: [toddnief/RATE](https://github.com/toddnief/RATE)  
 **领域**: 因果推理  
-**关键词**: 因果推断, 奖励模型可解释性, 平均处理效应, 反事实重写, RLHF
+**关键词**: 因果推断, 奖励模型可解释性, 平均处理效应, 反事实重写, RLHF  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/](https://papernotes.org/ICML2025/causal_inference/rate_causal_explainability_of_reward_models_with_imperfect_counterfactuals/)  
 
 ## 一句话总结
 

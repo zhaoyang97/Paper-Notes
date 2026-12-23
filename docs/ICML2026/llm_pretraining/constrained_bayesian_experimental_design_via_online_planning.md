@@ -13,13 +13,17 @@ tags:
   - "constrained planning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Bayesian Experimental Design via Online Planning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26990](https://arxiv.org/abs/2605.26990)  
 **代码**: https://github.com/yujiag21/COPEx  
 **领域**: 优化 / 贝叶斯实验设计 / 主动学习 / 序列决策  
-**关键词**: Bayesian experimental design, EIG, scenario tree, amortized inference, constrained planning
+**关键词**: Bayesian experimental design, EIG, scenario tree, amortized inference, constrained planning  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/](https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/)  
 
 ## 一句话总结
 本文提出 COPEx：通过"离线预训练 amortized 后验网络 + 设计策略 + 在线多步 lookahead 场景树"的半摊销方案，让贝叶斯实验设计在测试时能动态适应预算 / 成本 / 转移约束，在受约束的 location finding、CES、cost-aware AL 三类任务上 EIG / RMSE 一致超过 VPCE、ALINE、RL-BOED 等基线。

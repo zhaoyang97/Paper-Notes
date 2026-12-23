@@ -14,13 +14,17 @@ tags:
   - "梯度消失/爆炸"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Bias Meets Trainability: Connecting Theories of Initialization
 
 **会议**: ICLR 2026  
 **论文**: When Bias Meets Trainability: Connecting Theories of Initialization  
 **代码**: https://github.com/abassi98/igb_and_trainability  
 **领域**: 学习理论 / 神经网络初始化  
-**关键词**: 平均场理论, 初始猜测偏见(IGB), 混沌边缘(EOC), 可训练性, 梯度消失/爆炸
+**关键词**: 平均场理论, 初始猜测偏见(IGB), 混沌边缘(EOC), 可训练性, 梯度消失/爆炸  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/](https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/)  
 
 ## 一句话总结
 本文证明了刻画随机初始化宽网络的两套独立理论——分析梯度稳定性/可训练性的**平均场理论(Mean-Field, MF)**和分析初始预测偏好的**初始猜测偏见理论(Initial Guessing Bias, IGB)**——其核心量之间存在严格的数学等价，并由此推出一个反直觉结论：使网络最易训练的"混沌边缘"初始化恰恰是**最偏见（而非中立）**的状态，这种偏见会在训练初期被快速吸收。

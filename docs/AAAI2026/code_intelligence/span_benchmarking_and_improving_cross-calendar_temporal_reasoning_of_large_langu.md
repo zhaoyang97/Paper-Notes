@@ -13,13 +13,17 @@ tags:
   - "评估基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09993](https://arxiv.org/abs/2511.09993)  
 **代码**: [GitHub](https://github.com/miaozhongjian/span.git)  
 **领域**: 代码智能  
-**关键词**: 跨日历推理, 时间推理, 六种日历, 工具增强agent, 评估基准
+**关键词**: 跨日历推理, 时间推理, 六种日历, 工具增强agent, 评估基准  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/](https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/)  
 
 ## 一句话总结
 提出SPAN跨日历时间推理基准（6种日历×10推理方向×100年范围×37380实例），发现基础LLM平均仅34.5%准确率（无一超过80%），揭示Future-Date Degradation和Calendar Asymmetry Bias两种系统性失败模式，工具增强的Time Agent达95.31%——证明跨日历推理需要外部工具而非参数化知识。

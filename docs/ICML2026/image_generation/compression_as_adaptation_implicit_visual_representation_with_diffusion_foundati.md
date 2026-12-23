@@ -13,6 +13,9 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compression as Adaptation: Implicit Visual Representation with Diffusion Foundation Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有 (官方)  
 **领域**: 图像生成/视觉压缩  
 **关键词**: 隐式表示, 扩散模型, 视觉压缩, LoRA, 推理时缩放  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/](https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/)  
 
 ## 一句话总结
 将视觉信号编码为冻结扩散基础模型上的低秩适配参数（LoRA），并通过哈希映射压缩为单个紧凑向量，在极低码率下实现强感知质量的视频压缩，同时支持推理时缩放和生成式编辑。

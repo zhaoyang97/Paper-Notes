@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiMaCon: Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11321](https://arxiv.org/abs/2510.11321)  
 **代码**: [HiMaCon](https://github.com/zrllrz/HiMaCon)  
 **领域**: 机器人操作 / 表示学习 / 模仿学习  
-**关键词**: 操作概念, 层级表示, 跨模态相关性, 多时间尺度子目标, 自监督学习
+**关键词**: 操作概念, 层级表示, 跨模态相关性, 多时间尺度子目标, 自监督学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/](https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/)  
 
 ## 一句话总结
 提出自监督框架从无标注多模态机器人演示中学习层级操作概念，通过跨模态相关性网络和多时域子目标预测器组织表示，增强模仿学习策略在新物体、新障碍和新环境下的泛化能力。

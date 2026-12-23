@@ -12,6 +12,9 @@ tags:
   - "细胞类型解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know Thyself by Knowing Others: Learning Neuron Identity from Population Context
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/nerdslab/nuclr)  
 **领域**: 自监督  
 **关键词**: 神经元身份, 自监督学习, 对比学习, 时空Transformer, 细胞类型解码  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/](https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/)  
 
 ## 一句话总结
 提出NuCLR自监督框架，通过对比学习对群体神经活动中同一神经元的不同时间窗口拉近、不同神经元推远，学习包含群体上下文的神经元级表征，在细胞类型和脑区解码上达到新SOTA，并首次展示了跨动物零样本泛化和数据缩放规律。

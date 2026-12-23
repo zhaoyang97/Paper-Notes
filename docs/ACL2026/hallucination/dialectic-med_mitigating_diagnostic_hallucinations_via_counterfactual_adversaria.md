@@ -13,13 +13,17 @@ tags:
   - "确认偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dialectic-Med: Mitigating Diagnostic Hallucinations via Counterfactual Adversarial Multi-Agent Debate
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11258](https://arxiv.org/abs/2604.11258)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 医学幻觉, 多智能体辩论, 反事实推理, 视觉证伪, 确认偏差
+**关键词**: 医学幻觉, 多智能体辩论, 反事实推理, 视觉证伪, 确认偏差  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/](https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/)  
 
 ## 一句话总结
 提出 Dialectic-Med，一个受波普尔证伪主义启发的多智能体医学诊断框架，通过提议者（诊断假设）、反对者（视觉证伪模块主动检索矛盾视觉证据）和调解者（加权共识图决策）的对抗辩证推理，在 MIMIC-CXR-VQA、VQA-RAD 和 PathVQA 上取得 SOTA，解释忠实度提升 12.5%，显著缓解诊断幻觉。

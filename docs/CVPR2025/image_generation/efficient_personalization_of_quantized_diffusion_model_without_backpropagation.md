@@ -13,13 +13,17 @@ tags:
   - "边缘设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Personalization of Quantized Diffusion Model without Backpropagation (ZOODiP)
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14868](https://arxiv.org/abs/2503.14868)  
 **代码**: [https://github.com/ignoww/ZOODiP_project](https://github.com/ignoww/ZOODiP_project)  
 **领域**: 扩散模型  
-**关键词**: 扩散模型个性化, 量化模型, 零阶优化, 内存高效微调, 边缘设备
+**关键词**: 扩散模型个性化, 量化模型, 零阶优化, 内存高效微调, 边缘设备  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/](https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "NIAH 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoChat-Flash: Hierarchical Compression for Long-Context Video Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MUjdNcfNPv](https://openreview.net/forum?id=MUjdNcfNPv)  
 **代码**: https://github.com/OpenGVLab/VideoChat-Flash (有)  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 长视频理解, 视频 token 压缩, 多模态大模型, 层次化压缩, NIAH 评测
+**关键词**: 长视频理解, 视频 token 压缩, 多模态大模型, 层次化压缩, NIAH 评测  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/](https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/)  
 
 ## 一句话总结
 本文提出层次化视频 token 压缩方法 HiCo，把长视频上下文从 Clip 级到 Video 级两步压到约 $1/50$（平均每帧仅 16 token），再配上一套短到长的多阶段训练、114K 长视频的 LongVid 数据集和更难的多跳 NIAH 评测，造出 7B 量级就能在长短视频基准上同时超过 GPT-4o / Gemini-1.5-Pro 的 VideoChat-Flash，并在万帧 NIAH 上拿到 99.1% 的准确率。

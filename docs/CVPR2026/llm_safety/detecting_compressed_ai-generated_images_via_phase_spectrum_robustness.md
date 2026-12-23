@@ -13,6 +13,9 @@ tags:
   - "难度感知损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Compressed AI-Generated Images via Phase Spectrum Robustness
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 安全  
 **关键词**: AI生成图像检测, 相位谱鲁棒性, JPEG压缩, 跨模态交互, 难度感知损失  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/](https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/)  
 
 ## 一句话总结
 针对社交网络 JPEG 压缩会摧毁伪造痕迹、让 AI 生成图像检测器失效的问题，本文从"相位谱比幅度谱更抗压缩"这一信号学观察出发，提出 CPTFormer——用相位特征引导 RGB 表征做双向跨模态融合、再用空域+小波频域双分支适配器微调，并在仅有少量压缩标注时用难度感知损失聚焦难样本，在 GAN/扩散模型四个压缩测试基准上把准确率最高拉高 6.7%。

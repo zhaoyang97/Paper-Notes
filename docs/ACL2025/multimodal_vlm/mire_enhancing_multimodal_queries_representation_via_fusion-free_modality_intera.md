@@ -14,6 +14,9 @@ tags:
   - "知识检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRe: Enhancing Multimodal Queries Representation via Fusion-Free Modality Interaction
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Yeong-Joon Ju, Ho-Joong Kim, Seong-Whan Lee (Korea University)
 **代码**: [GitHub](https://github.com/yeongjoonJu/MIRe)  
 **领域**: 多模态VLM  
-**关键词**: 多模态检索, 模态交互, late interaction, 视觉-文本对齐, 文本主导问题, 知识检索
+**关键词**: 多模态检索, 模态交互, late interaction, 视觉-文本对齐, 文本主导问题, 知识检索  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/](https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/)  
 
 ## 一句话总结
 

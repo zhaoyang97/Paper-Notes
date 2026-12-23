@@ -13,6 +13,9 @@ tags:
   - "model-agnostic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Missingness Bias Calibration in Feature Attribution Explanations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 特征归因  
 **关键词**: missingness bias, feature attribution, post-hoc calibration, LIME/SHAP, model-agnostic  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/](https://papernotes.org/ICLR2026/interpretability/missingness_bias_calibration_in_feature_attribution_explanations/)  
 
 ## 一句话总结
 本文提出 **MCal**：只在冻结模型的输出 logits 上微调一个仿射变换头（矩阵缩放），就能廉价、模型无关地校正特征归因中的"缺失偏差"（missingness bias），效果反而能匹敌甚至超过重训练与改架构等重量级方案。

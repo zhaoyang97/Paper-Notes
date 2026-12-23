@@ -13,6 +13,9 @@ tags:
   - "细胞表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Robust Vision Encoders for Cross-Dataset Evaluation in Immunofluorescent Microscopy
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/umarikkar/C3R  
 **领域**: 医学图像 / 自监督表示学习  
 **关键词**: 免疫荧光显微、跨数据集泛化、通道自适应编码器、掩码蒸馏、细胞表征  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/](https://papernotes.org/CVPR2026/medical_imaging/building_robust_vision_encoders_for_cross-dataset_evaluation_in_immunofluorescen/)  
 
 ## 一句话总结
 针对免疫荧光（IF）显微图像各实验室通道数与配置不一致、现有模型无法迁移到「训练时没见过的通道组合」的问题，本文提出 C3R：先用生物学先验把通道分成「上下文」与「概念」两组，再用分组独立编码的 CCE 架构 + 掩码上下文蒸馏 MCD 学表征，使冻结编码器无需重训就能在未见通道配置的 OOD 数据集上达到 SOTA。

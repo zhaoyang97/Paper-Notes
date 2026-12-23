@@ -12,13 +12,17 @@ tags:
   - "材料参数估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPhy: Learning a Unified Constitutive Model for Inverse Physics Simulation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.16971](https://arxiv.org/abs/2505.16971)  
 **代码**: [https://himangim.github.io/UniPhy](https://himangim.github.io/UniPhy)  
 **领域**: 其他 / 物理仿真  
-**关键词**: 逆物理仿真, 本构模型, 潜变量优化, MPM仿真, 材料参数估计
+**关键词**: 逆物理仿真, 本构模型, 潜变量优化, MPM仿真, 材料参数估计  
+**网页版**: [https://papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/](https://papernotes.org/CVPR2025/others/uniphy_learning_a_unified_constitutive_model_for_inverse_physics_simulation/)  
 
 ## 一句话总结
 

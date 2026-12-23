@@ -13,13 +13,17 @@ tags:
   - "PPA 预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology Matters in RTL Circuit Representation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bn6bD7TowO](https://openreview.net/forum?id=bn6bD7TowO)  
 **代码**: https://github.com/BUPT-GAMMA/TopoRTL.git  
 **领域**: 图表示学习 / EDA 芯片设计  
-**关键词**: RTL 表示学习, 电路拓扑, 多模态对齐, 位置编码, PPA 预测
+**关键词**: RTL 表示学习, 电路拓扑, 多模态对齐, 位置编码, PPA 预测  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/](https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/)  
 
 ## 一句话总结
 针对现有 RTL 电路表示学习把 Verilog 当普通代码、忽略硬件拓扑的问题，TopoRTL 把电路拆成寄存器锥、构建「图 + 文本摘要」双模态，再用三种拓扑感知位置编码注入注意力、配合拓扑引导的跨模态对齐，用仅 29M 参数在 PPA 预测和电路检索上超过 7B 级文本大模型。

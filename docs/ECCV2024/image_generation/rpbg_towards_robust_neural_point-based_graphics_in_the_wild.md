@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPBG: Towards Robust Neural Point-based Graphics in the Wild
 
 **会议**: ECCV 2024  
 **arXiv**: [2405.05663](https://arxiv.org/abs/2405.05663)  
 **代码**: [https://github.com/QT-Zhu/RPBG](https://github.com/QT-Zhu/RPBG)  
 **领域**: 3D视觉 / 神经渲染  
-**关键词**: 点云渲染, 神经重渲染, 鲁棒性, 退化感知卷积, 新视角合成
+**关键词**: 点云渲染, 神经重渲染, 鲁棒性, 退化感知卷积, 新视角合成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)  
 
 ## 一句话总结
 本文针对Neural Point-based Graphics (NPBG)在真实场景中的鲁棒性不足问题，提出RPBG，通过退化感知卷积模块、注意力驱动的点可见性校正、轻量级背景建模和点云增强，在不修改点栅格化流程的前提下显著提升了点云神经重渲染在多种wild数据集上的质量和稳定性。

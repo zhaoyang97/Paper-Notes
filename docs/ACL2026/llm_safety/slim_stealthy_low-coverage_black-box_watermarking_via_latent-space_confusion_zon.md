@@ -13,13 +13,17 @@ tags:
   - "训练数据溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLIM: Stealthy Low-Coverage Black-Box Watermarking via Latent-Space Confusion Zones
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.03242](https://arxiv.org/abs/2601.03242)  
 **代码**: https://github.com/Henry-WWHHYY/SLIM/  
 **领域**: LLM安全 / 数据水印 / 训练数据归属验证  
-**关键词**: 数据水印, 黑盒验证, 低覆盖率, 潜在空间混淆, 训练数据溯源
+**关键词**: 数据水印, 黑盒验证, 低覆盖率, 潜在空间混淆, 训练数据溯源  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/](https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/)  
 
 ## 一句话总结
 SLIM 提出一种面向单个数据所有者的低覆盖数据水印思路：通过让模型在局部潜在空间学到相近前缀对应分歧续写的模式，最终在黑盒生成中表现出可统计检测的局部不稳定性。

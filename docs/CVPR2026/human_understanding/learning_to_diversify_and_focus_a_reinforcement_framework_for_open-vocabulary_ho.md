@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Diversify and Focus: A Reinforcement Framework for Open-Vocabulary HOI Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Learning_to_Diversify_and_Focus_A_Reinforcement_Framework_for_Open-Vocabulary_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 人体理解 / 开放词表HOI检测  
-**关键词**: 开放词表HOI检测, 强化学习, 语义多样化, Actor-Critic, CLIP
+**关键词**: 开放词表HOI检测, 强化学习, 语义多样化, Actor-Critic, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/](https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/)  
 
 ## 一句话总结
 针对开放词表人-物交互（OV-HOI）检测里"查询过拟合已见类、CLIP 注意力发散"两大顽疾，本文提出 SD-IF 框架：用强化学习驱动的语义扰动让查询主动"跳出"已见语义簇，再用 actor-critic 把注意力"聚焦"到真正发生交互的区域，在 HICO-DET 与 SWIG-HOI 上未见类 mAP 大幅领先此前 SOTA。

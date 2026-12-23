@@ -13,6 +13,9 @@ tags:
   - "闭环迭代精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目**: [https://27yw.github.io/E-TTS-Web/](https://27yw.github.io/E-TTS-Web/)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: 测试时缩放, 具身智能, VLA模型, 推理-动作联合采样, 闭环迭代精炼
+**关键词**: 测试时缩放, 具身智能, VLA模型, 推理-动作联合采样, 闭环迭代精炼  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/](https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/)  
 
 ## 一句话总结
 E-TTS 是一个即插即用的具身测试时缩放框架，在推理时对 VLA 模型的推理过程和动作进行联合采样、历史感知验证和反馈引导迭代精炼，无需额外训练或数据即可将多种基座模型在仿真和真实场景中的成功率最高提升 33.14%。

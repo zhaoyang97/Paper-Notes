@@ -13,13 +13,17 @@ tags:
   - "Needle-in-a-Haystack"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HRScene: How Far Are VLMs from Effective High-Resolution Image Understanding?
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.18406](https://arxiv.org/abs/2504.18406)  
 **代码**: [项目主页](https://yszh8.github.io/hrscene/)  
 **领域**: 多模态VLM  
-**关键词**: 高分辨率图像理解, VLM基准, 视觉语言模型, 多模态评估, Needle-in-a-Haystack
+**关键词**: 高分辨率图像理解, VLM基准, 视觉语言模型, 多模态评估, Needle-in-a-Haystack  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/](https://papernotes.org/ICCV2025/multimodal_vlm/hrscene_how_far_are_vlms_from_effective_high-resolution_image_understanding/)  
 
 ## 一句话总结
 

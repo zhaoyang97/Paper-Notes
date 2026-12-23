@@ -13,13 +13,17 @@ tags:
   - "工作流脚手架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multimodal Data-Driven Scientific Discovery Powered by LLM Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kZHSvETWdi](https://openreview.net/forum?id=kZHSvETWdi)  
 **代码**: https://github.com/usail-hkust/MoSciBench  
 **领域**: Agent / 科学发现 / 多模态  
-**关键词**: 科学发现智能体, 多模态对齐, 假设验证, Benchmark, 工作流脚手架
+**关键词**: 科学发现智能体, 多模态对齐, 假设验证, Benchmark, 工作流脚手架  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/towards_multimodal_data-driven_scientific_discovery_powered_by_llm_agents/)  
 
 ## 一句话总结
 本文提出 **MoSciBench**——首个面向「多模态、仓库级」数据驱动科学发现的基准，从同行评审论文出发用四阶段管线构造 88 个跨模态假设验证任务；系统评测发现即使最强智能体（o4-mini + ReAct）也只有 48.9% 准确率，超过 60% 的失败源于跨模态对齐，而轻量工作流脚手架能把准确率平均拉高 5.7%。

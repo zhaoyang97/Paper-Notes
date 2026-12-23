@@ -14,13 +14,17 @@ tags:
   - "小波卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23475](https://arxiv.org/abs/2505.23475)  
 **代码**: [https://github.com/BGU-CS-VIL/TimePoint](https://github.com/BGU-CS-VIL/TimePoint)  
 **领域**: 时间序列  
-**关键词**: 时间序列对齐, DTW加速, 关键点检测, 自监督学习, 微分同胚, 小波卷积
+**关键词**: 时间序列对齐, DTW加速, 关键点检测, 自监督学习, 微分同胚, 小波卷积  
+**网页版**: [https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/](https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/)  
 
 ## 一句话总结
 提出 TimePoint——受 2D 关键点检测启发但针对 1D 信号重新设计的自监督方法，通过学习时间序列的关键点和描述子实现稀疏表示，将 DTW 应用于稀疏关键点而非完整信号，在大幅加速对齐的同时通常提升对齐精度。

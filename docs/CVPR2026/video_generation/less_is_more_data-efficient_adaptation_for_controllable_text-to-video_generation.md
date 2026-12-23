@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Data-Efficient Adaptation for Controllable Text-to-Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Less_is_More_Data-Efficient_Adaptation_for_Controllable_Text-to-Video_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/csh-apprentice/Less_Is_More  
 **领域**: 视频生成 / 可控文生视频  
-**关键词**: 文生视频, 可控生成, 数据高效微调, 灾难性遗忘, LoRA
+**关键词**: 文生视频, 可控生成, 数据高效微调, 灾难性遗忘, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/)  
 
 ## 一句话总结
 给预训练文生视频模型（WAN 2.1）加上对快门速度、光圈、色温这类物理相机参数的连续控制时，本文发现用稀疏、低保真的合成数据微调，反而比用照片级真实数据效果更好——因为照片级数据会破坏 backbone 的预训练先验导致"内容崩塌"，而简单合成数据只让模型"挖出"已有先验，配合"解耦交叉注意力 + 联合 LoRA 训练 + 推理时剪枝"的设计实现高保真可控生成。

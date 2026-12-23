@@ -13,13 +13,17 @@ tags:
   - "聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Memory Matching for Unsupervised Visible-Infrared Person Re-Identification
 
 **会议**: ECCV 2024  
 **arXiv**: [2401.06825](https://arxiv.org/abs/2401.06825)  
 **代码**: [GitHub](https://github.com/shijiangming1/MMM)  
 **领域**: 人体理解  
-**关键词**: 无监督行人重识别, 可见光-红外跨模态, 多记忆匹配, 伪标签, 聚类
+**关键词**: 无监督行人重识别, 可见光-红外跨模态, 多记忆匹配, 伪标签, 聚类  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/](https://papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)  
 
 ## 一句话总结
 

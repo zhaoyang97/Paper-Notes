@@ -13,13 +13,17 @@ tags:
   - "亲和图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/global-graph_guided_and_local-graph_weighted_contrastive_learning_for_unified_cl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/global-graph_guided_and_local-graph_weighted_contrastive_learning_for_unified_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Graph Guided and Local-Graph Weighted Contrastive Learning for Unified Clustering on Incomplete and Noise Multi-View Data
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Global-Graph_Guided_and_Local-Graph_Weighted_Contrastive_Learning_for_Unified_Clustering_CVPR_2026_paper.html)  
 **代码**: https://github.com/hhq-sr/GLGC  
 **领域**: 多视图聚类 / 对比学习  
-**关键词**: 多视图聚类, 对比学习, 不完整数据, 噪声鲁棒, 亲和图
+**关键词**: 多视图聚类, 对比学习, 不完整数据, 噪声鲁棒, 亲和图  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/global-graph_guided_and_local-graph_weighted_contrastive_learning_for_unified_cl/](https://papernotes.org/CVPR2026/multimodal_vlm/global-graph_guided_and_local-graph_weighted_contrastive_learning_for_unified_cl/)  
 
 ## 一句话总结
 GLGC 在不依赖数据补全的前提下，用一张**全局亲和图**为不完整多视图数据补出新的正负样本对（治"稀配对"），再用一张**局部亲和图**给每个跨视图样本对打自适应权重（治"误配对"），把两者塞进统一的对比学习框架，在不完整 + 噪声多视图聚类上全面超过 SOTA。

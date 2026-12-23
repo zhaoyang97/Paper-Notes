@@ -14,13 +14,17 @@ tags:
   - "光流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D3: Training-Free AI-Generated Video Detection Using Second-Order Features
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00701](https://arxiv.org/abs/2508.00701)  
 **代码**: [https://github.com/Zig-HS/D3](https://github.com/Zig-HS/D3)  
 **领域**: 视频生成  
-**关键词**: AI-generated video detection, training-free, second-order features, temporal artifacts, Newtonian mechanics, optical flow
+**关键词**: AI-generated video detection, training-free, second-order features, temporal artifacts, Newtonian mechanics, optical flow  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/](https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/)  
 
 ## 一句话总结
 

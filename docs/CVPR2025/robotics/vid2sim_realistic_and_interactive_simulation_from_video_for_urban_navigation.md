@@ -13,13 +13,17 @@ tags:
   - "混合场景表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid2Sim: Realistic and Interactive Simulation from Video for Urban Navigation
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.06693](https://arxiv.org/abs/2501.06693)  
 **代码**: [https://metadriverse.github.io/vid2sim/](https://metadriverse.github.io/vid2sim/)  
 **领域**: 机器人  
-**关键词**: Sim2Real, 3D高斯溅射, 场景重建, 视觉导航, 混合场景表示
+**关键词**: Sim2Real, 3D高斯溅射, 场景重建, 视觉导航, 混合场景表示  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/](https://papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/)  
 
 ## 一句话总结
 Vid2Sim 提出一个从单目视频到真实感+可交互仿真环境的 real2sim 框架，通过几何一致的高斯溅射重建和混合场景表示（GS+Mesh），支持城市导航智能体的强化学习训练，在数字孪生和真实世界中分别提升 31.2% 和 68.3% 的成功率。

@@ -13,13 +13,17 @@ tags:
   - "表征相似性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Human Brain as a Dynamic Mixture of Expert Models in Video Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bSsNSfyj8m](https://openreview.net/forum?id=bSsNSfyj8m)  
 **代码**: https://github.com/cvai-roig-lab/Net2Brain （CT-RSA 已并入 Net2Brain 库）  
 **领域**: 计算神经科学 / 视频理解 / 表征对齐  
-**关键词**: EEG、模型-脑对齐、视频理解、时序整合、表征相似性分析
+**关键词**: EEG、模型-脑对齐、视频理解、时序整合、表征相似性分析  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/](https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/)  
 
 ## 一句话总结
 作者首次在大规模 EEG（脑电）动态记录上对 110 个视频/图像深度模型做"模型-脑表征对齐"基准，提出跨时间表征相似性分析（CT-RSA）把模型逐帧特征与脑响应逐毫秒匹配，发现大脑在看 3 秒短视频时的神经偏好随时间不断切换（从静态低级→静态高级物体→中级时序动作），不同脑区（后部 vs 额部）和不同时刻偏爱不同类型的模型，因此最佳"对齐模型"不存在于任何单一网络，而更像一个能动态切换的"专家混合体"。

@@ -13,6 +13,9 @@ tags:
   - "鲁棒训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [tmllab/2025_NeurIPS_MEE](https://github.com/tmllab/2025_NeurIPS_MEE)  
 **领域**: 鲁棒学习 / 噪声标签  
 **关键词**: 噪声标签, 样本选择, 误标注易学样本, Early Cutting, 鲁棒训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/)  
 
 ## 一句话总结
 

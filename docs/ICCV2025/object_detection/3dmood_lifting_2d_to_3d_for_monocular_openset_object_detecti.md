@@ -13,6 +13,9 @@ tags:
   - "canonical image space"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-MOOD: Lifting 2D to 3D for Monocular Open-Set Object Detection
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [royyang0714.github.io/3D-MOOD](https://royyang0714.github.io/3D-MOOD)  
 **领域**: 目标检测  
 **关键词**: 单目3D目标检测, 开放集检测, 2D-to-3D lifting, 几何感知query, canonical image space  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/](https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/)  
 
 ## 一句话总结
 提出首个端到端的单目开放集3D目标检测器3D-MOOD，通过将开放集2D检测"提升"到3D空间，结合几何感知3D query生成与canonical image space设计，在Omni3D闭集和Argoverse 2/ScanNet开集基准上均达到SOTA。

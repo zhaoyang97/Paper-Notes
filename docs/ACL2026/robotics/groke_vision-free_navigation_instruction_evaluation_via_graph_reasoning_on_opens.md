@@ -13,13 +13,17 @@ tags:
   - "agent-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap
 
 **会议**: ACL 2026  
 **arXiv**: [2601.07375](https://arxiv.org/abs/2601.07375)  
 **代码**: https://anonymous.4open.science/r/groke (匿名)  
 **领域**: 机器人 / VLN 导航指令评测  
-**关键词**: Map2Seq、OpenStreetMap、LLM agent、graph reasoning、agent-as-judge
+**关键词**: Map2Seq、OpenStreetMap、LLM agent、graph reasoning、agent-as-judge  
+**网页版**: [https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/](https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/)  
 
 ## 一句话总结
 GROKE 提出**完全不用视觉**就评测导航指令好不好——把 OSM 地图序列化成 JSON，让 Gemini-3 Pro 当 follower agent 沿图执行指令，用 Navigation Error / SR / SDTW 反过来当指令质量的 proxy；相比启发式 baseline 在 Map2Seq 上降低 navigation error 68.5%，且 NE 与人类对"指令清晰度"的判断显著相关 ($r = -0.31, p < 0.01$)。

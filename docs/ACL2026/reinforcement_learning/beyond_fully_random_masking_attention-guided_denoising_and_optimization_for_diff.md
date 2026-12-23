@@ -13,13 +13,17 @@ tags:
   - "推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fully Random Masking: Attention-Guided Denoising and Optimization for Diffusion Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2606.12273](https://arxiv.org/abs/2606.12273)  
 **代码**: 待确认  
 **领域**: 扩散语言模型 / 后训练（SFT+RL）  
-**关键词**: 扩散语言模型, 注意力引导去噪, 掩码策略, GRPO, 推理增强
+**关键词**: 扩散语言模型, 注意力引导去噪, 掩码策略, GRPO, 推理增强  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/](https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/)  
 
 ## 一句话总结
 这篇论文发现扩散语言模型（dLLM）里"更多看向已确定上下文的 token 生成更稳、对推理更关键"，于是提出 AGDO——用注意力推导出去噪顺序，并在监督微调和强化学习中加权强调这些注意力枢纽 token，从而在数学和代码推理上稳定超过依赖随机掩码的现有 dLLM 后训练方法。

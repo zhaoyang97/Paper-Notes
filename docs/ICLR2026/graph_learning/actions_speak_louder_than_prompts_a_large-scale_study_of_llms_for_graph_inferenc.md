@@ -13,13 +13,17 @@ tags:
   - "依赖性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MgJUj9Sk3C](https://openreview.net/forum?id=MgJUj9Sk3C)  
 **代码**: 待确认  
 **领域**: 图学习 / LLM 推理  
-**关键词**: LLM-图交互, 节点分类, Graph-as-Code, ReAct 工具调用, 依赖性分析
+**关键词**: LLM-图交互, 节点分类, Graph-as-Code, ReAct 工具调用, 依赖性分析  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/](https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/)  
 
 ## 一句话总结
 这是一篇大规模、可控的实证研究，系统对比 LLM 处理文本图的三种"交互模式"——直接 prompting、ReAct 式工具调用、以及让 LLM 写代码查图的 Graph-as-Code——发现**让 LLM 自己写代码操作图**（而不是把图塞进 prompt）在节点分类上整体最强，尤其在长文本、高度数的稠密图上优势巨大，并且它能在结构、特征、标签三种信号间自适应地切换依赖。

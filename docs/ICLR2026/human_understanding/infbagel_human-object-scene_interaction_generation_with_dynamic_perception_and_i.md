@@ -14,6 +14,9 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfBaGel: Human-Object-Scene Interaction Generation with Dynamic Perception and Iterative Refinement
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/主页**: [yudezou.github.io/InfBaGel-page](https://yudezou.github.io/InfBaGel-page)  
 **领域**: 人体理解 / 人物交互动作生成  
 **关键词**: HOSI 生成, 一致性模型, 动态感知, 碰撞避免, 混合数据训练, SMPL-X  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/](https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/)  
 
 ## 一句话总结
 InfBaGel 把"人-物-场景交互（HOSI）"动作生成对齐到一致性模型的少步去噪过程，用**动态感知**逐步更新场景占据状态、用**碰撞感知引导**抑制穿模、用**混合数据训练**绕开 HOSI 标注稀缺，从而在无 HOSI 标注的前提下实时生成既能搬运大物体又能避障落座的长程交互。

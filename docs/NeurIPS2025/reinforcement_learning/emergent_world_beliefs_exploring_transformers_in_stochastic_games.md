@@ -15,6 +15,9 @@ tags:
   - "GPT-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent World Beliefs: Exploring Transformers in Stochastic Games
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: [GitHub](https://anonymous.4open.science/r/poker-interp-4653/)  
 **领域**: 强化学习  
 **关键词**: 涌现世界模型, Transformer, 扑克, POMDP, 信念状态, 激活探针, GPT-2  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/](https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/)  
 
 ## 一句话总结
 将LLM涌现世界模型的研究从完全信息游戏（Othello、国际象棋）扩展到不完全信息领域（德州扑克），通过在PHH格式扑克数据上预训练GPT-2并探测其内部激活，证明模型不仅学习了确定性特征（牌型识别~98%准确率），还自发发展了对随机性特征（胜率/equity，相关系数0.59）的内部表示。

@@ -14,6 +14,9 @@ tags:
   - "CRISPR Screen"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioBO: Biology-informed Bayesian Optimization for Perturbation Design
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 贝叶斯优化 / 基因扰动实验设计  
 **关键词**: Bayesian Optimization, Perturbation Design, Multimodal Gene Embeddings, Enrichment Analysis, πBO, CRISPR Screen  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/](https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/)  
 
 ## 一句话总结
 BioBO 把多模态基因表征（Achilles + Gene2Vec + GenePT）塞进贝叶斯优化的代理模型、再用富集分析（enrichment analysis）结果当作 πBO 框架下的先验去增广采集函数，让 CRISPR 基因敲除筛选的标注效率提升 25–40%，同时给出通路级（pathway-level）的可解释设计依据。

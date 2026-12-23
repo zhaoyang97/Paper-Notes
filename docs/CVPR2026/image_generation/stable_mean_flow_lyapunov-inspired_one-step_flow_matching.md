@@ -13,13 +13,17 @@ tags:
   - "非膨胀正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Mean Flow: Lyapunov-Inspired One-Step Flow Matching
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stable_Mean_Flow_Lyapunov-Inspired_One-Step_Flow_Matching_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 流匹配 / 一步生成  
-**关键词**: 流匹配, Mean Flow, 一步生成, Lyapunov 稳定性, 非膨胀正则
+**关键词**: 流匹配, Mean Flow, 一步生成, Lyapunov 稳定性, 非膨胀正则  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/](https://papernotes.org/CVPR2026/image_generation/stable_mean_flow_lyapunov-inspired_one-step_flow_matching/)  
 
 ## 一句话总结
 给当前最强的一步生成方法 Mean Flow 加一项受 Lyapunov 稳定性启发的"非膨胀"正则，强制单步传输映射不放大邻域扰动，从而消除训练中 JVP 爆 NaN/Inf 的失稳问题，并在 CIFAR-10 上把单步 FID 从 2.92 压到 2.86、收敛明显更快。

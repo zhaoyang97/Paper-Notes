@@ -13,13 +13,17 @@ tags:
   - "医学图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMO: A Medical Vision Language Model with Visual Referring Multimodal Input and Pixel Grounding Multimodal Output
 
 **会议**: CVPR 2025  
 **arXiv**: [2510.10011](https://arxiv.org/abs/2510.10011)  
 **代码**: [https://github.com/pkusixspace/MIMO](https://github.com/pkusixspace/MIMO)  
 **领域**: 多模态VLM  
-**关键词**: 医学视觉问答, 视觉引用, 像素级定位, 多模态输入输出, 医学图像分割
+**关键词**: 医学视觉问答, 视觉引用, 像素级定位, 多模态输入输出, 医学图像分割  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/](https://papernotes.org/CVPR2025/multimodal_vlm/mimo_a_medical_vision_language_model_with_visual_referring_multimodal_input_and_/)  
 
 ## 一句话总结
 

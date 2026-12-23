@@ -13,12 +13,16 @@ tags:
   - "多动作组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionMaster: Generalizable Text-Driven Motion Generation and Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_MotionMaster_Generalizable_Text-Driven_Motion_Generation_and_Editing_CVPR_2026_paper.html)  
 **领域**: 人体理解 / 文本驱动人体动作生成与编辑  
-**关键词**: 人体动作生成, 动作编辑, MLLM 微调, FSQ 离散化, 多动作组合
+**关键词**: 人体动作生成, 动作编辑, MLLM 微调, FSQ 离散化, 多动作组合  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/](https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/)  
 
 ## 一句话总结
 MotionMaster 把人体动作当成一种新模态塞进预训练多模态大模型（Qwen2.5-VL）的共享词表里，配上一个 10,000 小时的标注动作数据集（MotionGB）和一个兼顾局部关节精度与全局轨迹一致性的 FSQ 离散化器，用一个端到端自回归模型同时做文本驱动的动作生成和动作编辑，在多动作语义一致性上比之前方法高 41.6%、身体部位组合上高 20.8%。

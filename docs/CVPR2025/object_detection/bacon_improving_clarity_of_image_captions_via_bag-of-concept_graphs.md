@@ -13,13 +13,17 @@ tags:
   - "开放词汇检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BACON: Improving Clarity of Image Captions via Bag-of-Concept Graphs
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.03314](https://arxiv.org/abs/2407.03314)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 图像描述, 视觉语言模型, 结构化表示, 概念图, 开放词汇检测
+**关键词**: 图像描述, 视觉语言模型, 结构化表示, 概念图, 开放词汇检测  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/](https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/)  
 
 ## 一句话总结
 提出BACON提示方法，将VLM生成的冗长图像描述解构为物体、关系、风格、主题等解耦结构化元素（JSON字典格式），使下游模型无需强文本编码能力即可高效利用描述信息，在开放词汇目标检测中帮助GroundingDINO实现1.51倍的召回率提升。

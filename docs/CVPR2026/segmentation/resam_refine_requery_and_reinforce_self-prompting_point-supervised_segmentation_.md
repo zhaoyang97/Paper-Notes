@@ -13,13 +13,17 @@ tags:
   - "语义对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSAM: Refine, Requery, and Reinforce: Self-Prompting Point-Supervised Segmentation for Remote Sensing Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Subhani_ReSAM_Refine_Requery_and_Reinforce_Self-Prompting_Point-Supervised_Segmentation_for_Remote_CVPR_2026_paper.html)  
 **代码**: https://github.com/MNaseerSubhani/ReSAM.git  
 **领域**: 遥感分割 / 弱监督  
-**关键词**: 点监督分割、SAM 自适应、自提示、遥感图像、语义对齐
+**关键词**: 点监督分割、SAM 自适应、自提示、遥感图像、语义对齐  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/](https://papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/)  
 
 ## 一句话总结
 ReSAM 把每个实例的稀疏点击通过 SAM 先得到粗掩码，再从掩码反推紧致框作为「自提示」重新查询 SAM，并用一个轻量的滚动队列做跨增广语义对齐，让 SAM 仅靠 1 个点标注就在三个遥感数据集上逼近全掩码监督（与全监督差距压到 1.3% / 4.9% / 8.5%），同时比原型对齐方法省 84% 显存。

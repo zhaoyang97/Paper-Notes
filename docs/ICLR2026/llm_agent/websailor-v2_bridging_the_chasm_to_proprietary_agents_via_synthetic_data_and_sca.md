@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 无（论文未给出明确链接，⚠️ 以原文为准）  
 **领域**: Agent / LLM 推理 / 合成数据 / 强化学习  
-**关键词**: Web Agent, Deep Research, 知识图谱合成数据, 双环境 RL, GRPO
+**关键词**: Web Agent, Deep Research, 知识图谱合成数据, 双环境 RL, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/](https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/)  
 
 ## 一句话总结
 WebSailor-V2 用一条「稠密环状知识图谱造数据 + 仿真/真实双环境 RL」的完整后训练管线，把一个只有 30B（激活 3B）的 MoE web agent 训到 BrowseComp-EN 35.3、HLE 30.6，反超 671B 的 DeepSeek-V3.1，把开源 deep research agent 拉到逼近闭源系统的水平。

@@ -13,13 +13,17 @@ tags:
   - "two-stage training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Knowledgeable Self-Awareness
 
 **会议**: ACL 2025  
 **arXiv**: [2504.03553](https://arxiv.org/abs/2504.03553)  
 **代码**: [https://github.com/zjunlp/KnowSelf](https://github.com/zjunlp/KnowSelf)  
 **领域**: LLM Agent / 智能体规划  
-**关键词**: agent planning, self-awareness, special tokens, knowledge utilization, two-stage training
+**关键词**: agent planning, self-awareness, special tokens, knowledge utilization, two-stage training  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/](https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/)  
 
 ## 一句话总结
 本文提出 KnowSelf，一种数据驱动方法，通过在 agent 自探索轨迹上标注特殊 token 来标识不同思维情境（快速思考/慢速思考/知识思考），经两阶段训练（SFT + RPO）使 agent 模型学会自主判断何时需要调用外部知识，以最小知识消耗代价达到最优规划效果。

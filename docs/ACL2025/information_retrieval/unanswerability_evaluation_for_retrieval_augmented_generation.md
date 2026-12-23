@@ -13,13 +13,17 @@ tags:
   - "评估框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unanswerability Evaluation for Retrieval Augmented Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12300](https://arxiv.org/abs/2412.12300)  
 **代码**: [https://github.com/SalesforceAIResearch/Unanswerability_RAGE](https://github.com/SalesforceAIResearch/Unanswerability_RAGE)  
 **领域**: 信息检索  
-**关键词**: RAG评估, 不可回答查询, 拒绝能力, 知识库定制, 评估框架
+**关键词**: RAG评估, 不可回答查询, 拒绝能力, 知识库定制, 评估框架  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/](https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/)  
 
 ## 一句话总结
 

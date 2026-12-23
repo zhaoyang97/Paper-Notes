@@ -13,13 +13,17 @@ tags:
   - "MMSE估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traversing Distortion-Perception Tradeoff Using a Single Score-Based Generative Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20297](https://arxiv.org/abs/2503.20297)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 失真-感知权衡, 扩散模型, 逆问题, 方差缩放, MMSE估计
+**关键词**: 失真-感知权衡, 扩散模型, 逆问题, 方差缩放, MMSE估计  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/](https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/)  
 
 ## 一句话总结
 

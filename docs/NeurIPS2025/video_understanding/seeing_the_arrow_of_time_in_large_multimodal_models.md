@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Arrow of Time in Large Multimodal Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03340](https://arxiv.org/abs/2506.03340)  
 **代码**: [项目主页](https://vision.cs.utexas.edu/projects/SeeAoT)  
 **领域**: 视频理解 / 多模态时间感知  
-**关键词**: 时间箭头, 大模型时间感知, 强化学习微调, 视频理解基准, GRPO
+**关键词**: 时间箭头, 大模型时间感知, 强化学习微调, 视频理解基准, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/](https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "confidence interval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Change Point Localization and Inference in Dynamic Multilayer Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 统计学习 / 变点检测 / 动态网络  
 **关键词**: change point detection, dynamic multilayer networks, D-MRDPG, seeded binary segmentation, low-rank tensor estimation, limiting distribution, confidence interval  
+**网页版**: [https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/](https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/)  
 
 ## 一句话总结
 针对"共享节点隐位置、各层连接权重随时间突变"的动态多层随机点积图（D-MRDPG），本文提出"种子二分分割 + 低秩张量精修"的两阶段离线变点定位算法，首次给出变点个数与位置的一致性保证、精修估计量的极限分布，并配套数据驱动的置信区间构造。

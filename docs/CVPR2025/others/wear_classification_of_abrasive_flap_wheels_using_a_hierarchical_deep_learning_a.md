@@ -12,13 +12,17 @@ tags:
   - "Grad-CAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wear Classification of Abrasive Flap Wheels using a Hierarchical Deep Learning Approach
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12852](https://arxiv.org/abs/2603.12852)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 砂轮磨损分类、层级分类、迁移学习、EfficientNetV2、Grad-CAM
+**关键词**: 砂轮磨损分类、层级分类、迁移学习、EfficientNetV2、Grad-CAM  
+**网页版**: [https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/](https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/)  
 
 ## 一句话总结
 本文提出一种基于 EfficientNetV2 的分层视觉分类框架，将砂布翼轮的磨损状态分解为三个层级（使用状态→磨损类型→严重程度），在各子任务上取得 93.8%~99.3% 的分类精度。

@@ -13,13 +13,17 @@ tags:
   - "接地综合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review
 
 **会议**: EMNLP 2026  
 **Anthology**: [2026.emnlp-main.1296](https://aclanthology.org/2026.emnlp-main.1296/)  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1296.pdf)  
 **领域**: Reasoning  
-**关键词**: 同行评审, 责任边界, 证据辅助, 评分校准, 接地综合
+**关键词**: 同行评审, 责任边界, 证据辅助, 评分校准, 接地综合  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/](https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/)  
 
 ## 一句话总结
 本文基于 600 篇 ICLR 2026 论文、2,231 篇人类审稿意见与 3,600 篇 AI 审稿意见系统量化同行评审中人机责任边界，揭示 AI 具备生成高质量接地批评与证据整理能力但在评分校准、评审团多样性及元级综合上存在固有缺陷，并据此构建人类主导的 Review Copilot 工作流。

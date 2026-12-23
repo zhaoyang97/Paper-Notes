@@ -13,13 +13,17 @@ tags:
   - "学习率调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws of SignSGD in Linear Regression: When Does It Outperform SGD?
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.02069](https://arxiv.org/abs/2603.02069)  
 **代码**: 无  
 **领域**: 优化理论  
-**关键词**: SignSGD, 缩放定律, 线性回归, 随机特征, 学习率调度
+**关键词**: SignSGD, 缩放定律, 线性回归, 随机特征, 学习率调度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/](https://papernotes.org/ICLR2026/optimization/scaling_laws_of_signsgd_in_linear_regression_when_does_it_outperform_sgd/)  
 
 ## 一句话总结
 

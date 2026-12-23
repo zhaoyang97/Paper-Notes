@@ -13,13 +13,17 @@ tags:
   - "Best-of-N"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Scaling of Test-Time Compute: A Bandit Learning Approach
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0mNnINd2z5](https://openreview.net/forum?id=0mNnINd2z5)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 测试时计算, 自适应分配, Bandit学习, 纯探索, Best-of-N
+**关键词**: 测试时计算, 自适应分配, Bandit学习, 纯探索, Best-of-N  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/](https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/)  
 
 ## 一句话总结
 把"给一批 query 分配测试时计算预算"建模成一个全自适应的纯探索式 bandit 问题，用"边采样边估难度 + 答对就淘汰"的消除算法，在固定预算下把算力优先投给最可能受益的难题，理论上证明比均匀分配高效得多，实测在 MATH-500 / AIME25 / LiveCodeBench 上最高提升约 11%。

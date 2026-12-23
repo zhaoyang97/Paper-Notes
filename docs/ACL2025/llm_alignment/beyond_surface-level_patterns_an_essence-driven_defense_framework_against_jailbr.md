@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Surface-Level Patterns: An Essence-Driven Defense Framework Against Jailbreak Attacks in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19041](https://arxiv.org/abs/2502.19041)  
 **代码**: [https://github.com/ShiyuXiang77/EDDF](https://github.com/ShiyuXiang77/EDDF)  
 **领域**: LLM对齐 / AI安全  
-**关键词**: 越狱防御, 攻击本质, 向量检索, 输入过滤, 即插即用
+**关键词**: 越狱防御, 攻击本质, 向量检索, 输入过滤, 即插即用  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/](https://papernotes.org/ACL2025/llm_alignment/beyond_surface-level_patterns_an_essence-driven_defense_framework_against_jailbr/)  
 
 ## 一句话总结
 提出 EDDF，一种基于"攻击本质"而非表面模式的越狱防御框架：离线提取已知攻击的本质策略存入向量数据库，在线时对新查询做本质抽象+检索+细粒度判断，将攻击成功率降低至少 20% 且误报率仅 2.18%。

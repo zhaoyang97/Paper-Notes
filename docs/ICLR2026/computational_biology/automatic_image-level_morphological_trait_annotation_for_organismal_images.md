@@ -14,6 +14,9 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Image-Level Morphological Trait Annotation for Organismal Images
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [osu-nlp-group.github.io/sae-trait-annotation](https://osu-nlp-group.github.io/sae-trait-annotation/)  
 **领域**: 计算生物学 / 形态学性状标注 / 稀疏自编码器  
 **关键词**: 稀疏自编码器, 单义神经元, 形态学性状, 多模态大模型, BIOSCAN, 数据集构建  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/](https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/)  
 
 ## 一句话总结
 用在基础模型特征上训练的稀疏自编码器（SAE）作为"可解释的部件检测器"，自动定位昆虫图像中有生物学意义的形态结构，再交给多模态大模型生成性状描述，从而免去专家手工标注，构建出 8 万条性状标注的 BIOSCAN-TRAITS 数据集。

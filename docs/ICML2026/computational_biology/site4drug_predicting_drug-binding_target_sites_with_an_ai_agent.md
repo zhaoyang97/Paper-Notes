@@ -13,6 +13,9 @@ tags:
   - "可审计性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Site4Drug: Predicting Drug-Binding Target Sites with an AI Agent
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/winterrykim/Site4Drug_Demo  
 **领域**: 科学计算 / 药物发现 / LLM Agent  
 **关键词**: 药物靶点, 表位发现, 口袋发现, LLM Agent, 可审计性  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/](https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/)  
 
 ## 一句话总结
 Site4Drug 把"在蛋白质上选哪里下药"这一上游瓶颈重构为一个约束优先的证据整合问题——LLM Agent 从序列推导拓扑、PTM、Motif、半胱氨酸等可行性信号，输出带分数、风险标签和可追溯日志的候选位点排序，并自动推荐应当采用抗体/多肽还是小分子模态。

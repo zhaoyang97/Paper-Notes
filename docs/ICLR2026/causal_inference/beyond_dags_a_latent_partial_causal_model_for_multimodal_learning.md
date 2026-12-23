@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://sites.google.com/view/yuhangliu/projects/bedags)  
 **代码**: 待确认（作者称发表后公开）  
 **领域**: 因果表示学习 / 多模态VLM  
-**关键词**: 潜在偏因果模型、多模态对比学习、可识别性、解耦表示、CLIP
+**关键词**: 潜在偏因果模型、多模态对比学习、可识别性、解耦表示、CLIP  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/](https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/)  
 
 ## 一句话总结
 本文指出大规模多模态数据并不服从单一有向无环图（DAG）的生成假设，提出一个用"无向边连接两组潜在耦合变量"的潜在偏因果模型，并在球面和凸体两种潜在空间上证明：CLIP 这类多模态对比学习（MMCL）学到的表示与真实潜变量分别相差一个线性正交变换 / 置换变换，从而第一次给出 MMCL 的"逐分量解耦"理论保证，并把它落到 FastICA / PCA+FastICA 这种即插即用的解耦流程上，在少样本学习和域泛化上拿到提升。

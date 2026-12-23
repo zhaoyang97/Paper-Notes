@@ -13,13 +13,17 @@ tags:
   - "可解释 summary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Equivariant Marks for Contrastive Cosmological Inference
 
 **会议**: ICML 2026  
 **arXiv**: [2606.11295](https://arxiv.org/abs/2606.11295)  
 **代码**: 论文中提供（"The code developed for this analysis can be found here"，链接以原文为准）  
 **领域**: 物理 / 宇宙学推断 / 等变表示学习 / 对比学习  
-**关键词**: 标记统计量、球谐等变滤波、对比学习、Fisher 信息、可解释 summary
+**关键词**: 标记统计量、球谐等变滤波、对比学习、Fisher 信息、可解释 summary  
+**网页版**: [https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/](https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/)  
 
 ## 一句话总结
 这篇论文把宇宙学里"标记统计量（marked statistics）"中手工设计的标记函数，换成一个**可解释、等变约束的神经标记**——用三个局部 SO(3) 等变的球谐滤波器抽出旋转不变的形态学描述子，再用对比学习（InfoNCE + 残差化）把标记后的两点谱和宇宙学参数对齐，在 Quijote N-body 模拟上把 $\sigma_8$ 的边缘约束收紧 $2.9\times$、$\Omega_m$ 收紧 $1.8\times$，并打破经典的 $\Omega_m$–$\sigma_8$ 简并。

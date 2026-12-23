@@ -13,13 +13,17 @@ tags:
   - "权重共享"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuadEnhancer: Leveraging Quadratic Transformations to Enhance Deep Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03276](https://arxiv.org/abs/2510.03276)  
 **代码**: [GitHub](https://github.com/chitar/QuadEnhancer)  
 **领域**: 模型压缩  
-**关键词**: 二次变换, 非线性增强, 轻量级模块, LoRA微调, 权重共享
+**关键词**: 二次变换, 非线性增强, 轻量级模块, LoRA微调, 权重共享  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/](https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/)  
 
 ## 一句话总结
 

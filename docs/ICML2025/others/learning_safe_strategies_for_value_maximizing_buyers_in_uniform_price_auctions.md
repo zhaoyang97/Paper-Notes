@@ -13,13 +13,17 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Safe Strategies for Value Maximizing Buyers in Uniform Price Auctions
 
 **会议**: ICML2025  
 **arXiv**: [2406.03674](https://arxiv.org/abs/2406.03674)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 统一价格拍卖, 安全竞标策略, 价值最大化, RoI约束, 在线学习, 遗憾界
+**关键词**: 统一价格拍卖, 安全竞标策略, 价值最大化, RoI约束, 在线学习, 遗憾界  
+**网页版**: [https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/](https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/)  
 
 ## 一句话总结
 针对重复统一价格多物品拍卖中带有RoI约束的价值最大化买家，提出"安全竞标策略"概念，证明其仅需满足温和的不超出竞价条件，并设计多项式时间在线学习算法实现 $\widetilde{O}(M\sqrt{mT})$ 的遗憾界。

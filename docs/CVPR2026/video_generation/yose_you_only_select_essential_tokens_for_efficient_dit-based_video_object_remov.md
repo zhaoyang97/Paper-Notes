@@ -13,6 +13,9 @@ tags:
   - "微调框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOSE: You Only Select Essential Tokens for Efficient DiT-based Video Object Removal
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Wucy0519/YOSE-CVPR26 (有)  
 **领域**: 视频生成 / 扩散模型 / 视频物体移除 / DiT 高效化  
 **关键词**: Diffusion Transformer, 视频物体移除, token 稀疏化, 掩码感知加速, 微调框架  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/](https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/)  
 
 ## 一句话总结
 YOSE 是一个即插即用的微调框架：它把基于 DiT 的视频物体移除（如 MiniMax Remover）从"对整段时空 token 做密集计算"改造成"只处理掩码区域内的 token、并用一个轻量模块模拟外部区域对自注意力的影响"，让推理耗时随掩码面积近似线性下降，在 70% 的真实场景中实现 2.5× 加速且画质几乎不掉。

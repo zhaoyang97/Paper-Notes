@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RespiraMFM: 用对比式音频-语言对齐做呼吸疾病识别的多模态基础模型
 
 **会议**: ACL 2026  
 **arXiv**: [2606.09966](https://arxiv.org/abs/2606.09966)  
 **代码**: 有（原文提供 Project Page + GitHub，缓存未给出确切 URL）  
 **领域**: 音频/语音 / 医学多模态 / 对比学习  
-**关键词**: 呼吸疾病识别, 音频-文本对齐, 对比学习, 多模态融合, 零样本
+**关键词**: 呼吸疾病识别, 音频-文本对齐, 对比学习, 多模态融合, 零样本  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/](https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/)  
 
 ## 一句话总结
 RespiraMFM 针对"咳嗽/喘鸣等非语言声学生物标记很难和症状文本对齐"这一痛点，提出**两阶段解耦**架构：先用对比学习把音频嵌入显式锚到 LLM 文本语义空间、再冻结这个对齐器去做指令微调分类，在五种呼吸疾病、九个任务上把有监督 AUROC 提升 9.15%、零样本提升 20.98%。

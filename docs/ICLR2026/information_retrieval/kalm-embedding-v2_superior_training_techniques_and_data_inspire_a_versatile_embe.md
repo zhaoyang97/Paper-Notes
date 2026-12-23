@@ -13,13 +13,17 @@ tags:
   - "多阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KaLM-Embedding-V2: Superior Training Techniques and Data Inspire A Versatile Embedding Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y7qzhvWhcz](https://openreview.net/forum?id=Y7qzhvWhcz)  
 **代码**: https://kalm-embedding.github.io/ (有)  
 **领域**: 文本嵌入 / 信息检索  
-**关键词**: 文本嵌入, 对比学习, 对比蒸馏, 难负样本, 多阶段训练
+**关键词**: 文本嵌入, 对比学习, 对比蒸馏, 难负样本, 多阶段训练  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/](https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/)  
 
 ## 一句话总结
 这篇论文把一个 0.5B 的 Qwen2 解码器改造成全双向编码器，配上「预训练→微调→对比蒸馏」三阶段管线、Focal 风格重加权、在线难负样本混合，以及覆盖 100+ 类别的高质量数据工程，让 KaLM-Embedding-V2.5 在 MTEB 中英榜上拿下 <1B 参数段的 SOTA，甚至能和 3–26 倍大的模型掰手腕。

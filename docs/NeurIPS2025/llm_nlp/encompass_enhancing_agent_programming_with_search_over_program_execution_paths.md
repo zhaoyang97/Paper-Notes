@@ -13,13 +13,17 @@ tags:
   - "程序执行路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnCompass: Enhancing Agent Programming with Search Over Program Execution Paths
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03571](https://arxiv.org/abs/2512.03571)  
 **代码**: 待确认  
 **领域**: LLM/NLP  
-**关键词**: Agent框架, 推理时搜索, 非确定性编程, Beam Search, 程序执行路径
+**关键词**: Agent框架, 推理时搜索, 非确定性编程, Beam Search, 程序执行路径  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/](https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/)  
 
 ## 一句话总结
 提出 Probabilistic Angelic Nondeterminism (PAN) 编程模型及 EnCompass Python 框架，将 agent 的核心工作流逻辑与推理时搜索策略解耦，程序员只需在 LLM 调用处加 `branchpoint()` 标记，即可用几行参数切换 best-of-N、beam search、tree search 等策略，代码修改量减少 3-6x。

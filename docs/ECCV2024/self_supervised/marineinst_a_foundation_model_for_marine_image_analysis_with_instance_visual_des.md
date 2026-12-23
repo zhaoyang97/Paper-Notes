@@ -13,12 +13,16 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarineInst: A Foundation Model for Marine Image Analysis with Instance Visual Description
 
 **会议**: ECCV 2024  
 **代码**: [https://marineinst.hkustvgd.com](https://marineinst.hkustvgd.com)  
 **领域**: 自监督学习 / 基础模型  
-**关键词**: 海洋图像分析, 基础模型, 实例分割, 视觉描述, 大规模数据集
+**关键词**: 海洋图像分析, 基础模型, 实例分割, 视觉描述, 大规模数据集  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)  
 
 ## 一句话总结
 本文提出MarineInst，一个面向海洋图像分析的基础模型，能够同时输出实例掩码和语义描述；并构建了MarineInst20M——迄今最大的海洋图像数据集（2000万张），支持从图像级场景理解到区域级实例理解的多层次海洋视觉分析任务。

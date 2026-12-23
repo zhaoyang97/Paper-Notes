@@ -14,13 +14,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Agent: Tri-Modal Multi-Agent Collaboration for Scalable 3D Object Annotation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.04404](https://arxiv.org/abs/2601.04404)  
 **代码**: 待发布  
 **领域**: LLM Agent  
-**关键词**: 3D物体标注, 多智能体协作, VLM, Multi-Armed Bandit, 点云验证, 跨模态对齐
+**关键词**: 3D物体标注, 多智能体协作, VLM, Multi-Armed Bandit, 点云验证, 跨模态对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/](https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/)  
 
 ## 一句话总结
 

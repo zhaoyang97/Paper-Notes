@@ -13,13 +13,17 @@ tags:
   - "消费行为"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Inference Under Threshold Manipulation: Bayesian Mixture Modeling and Heterogeneous Treatment Effects
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.19814](https://arxiv.org/abs/2509.19814)  
 **代码**: 暂无  
 **领域**: 机器人  
-**关键词**: 阈值操纵, 贝叶斯混合模型, 异质因果效应, 断点回归, 消费行为
+**关键词**: 阈值操纵, 贝叶斯混合模型, 异质因果效应, 断点回归, 消费行为  
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/](https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/)  
 
 ## 一句话总结
 

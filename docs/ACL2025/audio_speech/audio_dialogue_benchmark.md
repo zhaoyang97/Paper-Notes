@@ -13,13 +13,17 @@ tags:
   - "歧义处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Open-ended Audio Dialogue Understanding for Large Audio-Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2412.05167](https://arxiv.org/abs/2412.05167)  
 **代码**: [项目主页](https://adu-bench.github.io/)  
 **领域**: 音频语音 / 多模态评估  
-**关键词**: 大型音频语言模型, 音频对话, LALM, benchmark, 歧义处理
+**关键词**: 大型音频语言模型, 音频对话, LALM, benchmark, 歧义处理  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/](https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/)  
 
 ## 一句话总结
 

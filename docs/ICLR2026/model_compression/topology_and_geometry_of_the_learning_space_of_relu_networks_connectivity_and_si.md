@@ -14,13 +14,17 @@ tags:
   - "可微剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology and Geometry of the Learning Space of ReLU Networks: Connectivity and Size
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.00693](https://arxiv.org/abs/2602.00693)  
 **代码**: 无  
 **领域**: Model Theory / Neural Network Theory  
-**关键词**: ReLU 网络, 参数空间拓扑, 连通性, 奇异性, DAG 架构, 可微剪枝
+**关键词**: ReLU 网络, 参数空间拓扑, 连通性, 奇异性, DAG 架构, 可微剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/](https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/)  
 
 ## 一句话总结
 

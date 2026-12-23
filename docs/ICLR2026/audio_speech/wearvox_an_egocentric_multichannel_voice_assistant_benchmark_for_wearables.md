@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QpaNErg7ug](https://openreview.net/forum?id=QpaNErg7ug)  
 **代码**: https://github.com/facebookresearch/wearvox  
 **领域**: 语音 / 语音大模型 / 基准测试  
-**关键词**: 可穿戴语音助手, 第一人称音频, 多通道音频, 语音大模型, 基准测试
+**关键词**: 可穿戴语音助手, 第一人称音频, 多通道音频, 语音大模型, 基准测试  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/](https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/)  
 
 ## 一句话总结
 WearVox 用 AI 眼镜采集了 3842 段第一人称、多通道的真实佩戴场景音频，覆盖搜索问答、闭卷问答、侧语拒绝、工具调用、语音翻译五类任务，系统评测了主流语音大模型（SLLM），发现实时模型准确率只有 29%–59% 且在户外噪声下严重退化，并通过一个多通道 SLLM 案例研究证明空间音频线索能显著提升抗噪与设备定向语音判别能力。

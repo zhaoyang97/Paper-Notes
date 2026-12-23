@@ -13,13 +13,17 @@ tags:
   - "平衡分数交换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit Submodular Maximization under Matroid Constraints: Learning Compressed Exchange Policy
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.24627](https://arxiv.org/abs/2608.24627)  
 **OpenReview**: [https://openreview.net/forum?id=on0XUoz5mO](https://openreview.net/forum?id=on0XUoz5mO)  
 **领域**: 优化/理论  
-**关键词**: 次模最大化, 拟阵约束, 对抗多臂老虎机, 泊松基游走, 平衡分数交换
+**关键词**: 次模最大化, 拟阵约束, 对抗多臂老虎机, 泊松基游走, 平衡分数交换  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/](https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/)  
 
 ## 一句话总结
 本文提出首个在严格可行查询模型下解决一般拟阵约束对抗次模老虎机问题的多项式时间算法，通过「平衡分数交换」压缩泊松基游走的指数级交换策略混合并配合可行留一估计器，获得 $\widetilde{O}(n^{1/3}k^{2/3}T^{2/3})$ 的期望 $(1-1/e)$-遗憾。

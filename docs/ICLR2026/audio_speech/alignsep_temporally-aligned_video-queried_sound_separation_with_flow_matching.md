@@ -13,13 +13,17 @@ tags:
   - "视听一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignSep: Temporally-Aligned Video-Queried Sound Separation with Flow Matching
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DVDkFcxU1D](https://openreview.net/forum?id=DVDkFcxU1D)  
 **代码**: https://AlignSep.github.io （项目页，承诺录用后开源）  
 **领域**: 音频/语音 · 视听分离 · 流匹配生成  
-**关键词**: 视频查询声音分离, flow matching, 时间对齐, 生成式分离, 视听一致性
+**关键词**: 视频查询声音分离, flow matching, 时间对齐, 生成式分离, 视听一致性  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/](https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/)  
 
 ## 一句话总结
 AlignSep 把"视频查询声音分离（VQSS）"从主流的时频掩码判别范式换成基于 flow matching 的生成范式，靠一个用"时间拼接 + 无交叉注意力 Transformer"实现的时间对齐向量场估计器，强制音频与视频帧逐帧同步，从而在同类干扰、声轨重叠的难场景里干净地抠出在屏目标声音，并在自建的 VGGSound-Hard 基准上把时间对齐分数 $T_{A\text{-}V}$ 做到了 95.76%。

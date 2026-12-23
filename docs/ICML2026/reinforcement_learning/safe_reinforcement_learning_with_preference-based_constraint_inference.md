@@ -13,6 +13,9 @@ tags:
   - "信噪比正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe Reinforcement Learning with Preference-Based Constraint Inference
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / 安全 RL / 偏好学习  
 **关键词**: Safe RL, 偏好学习, Bradley-Terry, 死区损失, 信噪比正则  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/](https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/)  
 
 ## 一句话总结
 本文提出 PbCRL，用一个带"死区"的扩展 Bradley-Terry 偏好模型从轨迹比较中学安全约束，再叠加一个信噪比正则避免代价函数被压平，最后用两阶段（离线预训练 + 在线少量标注微调）训练打通 Safe RL 的完整流水线，在 Safety Gymnasium、自动驾驶与语言模型对齐三类任务上既显著降代价、又保住奖励。

@@ -13,13 +13,17 @@ tags:
   - "动态秩分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Swift-SVD: Theoretical Optimality Meets Practical Efficiency in Low-Rank LLM Compression
 
 **会议**: ICML 2026  
 **arXiv**: [2604.01609](https://arxiv.org/abs/2604.01609)  
 **代码**: https://github.com/hiahei/Swift-SVD  
 **领域**: 模型压缩 / 低秩压缩 / LLM 推理加速  
-**关键词**: SVD 压缩、激活感知、闭式谱解、KV cache、动态秩分配
+**关键词**: SVD 压缩、激活感知、闭式谱解、KV cache、动态秩分配  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/](https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/)  
 
 ## 一句话总结
 针对「现有 SVD 低秩压缩要么重构误差次优、要么虽最优但要 Cholesky + 多次 SVD 导致慢且数值不稳」的两难，本文证明了一个闭式谱解定理——对 $Y=XW$ 做一次特征分解即得最优激活感知压缩——并配上增量协方差聚合和「层重要性 ↔ 局部可压缩性负相关」驱动的动态秩分配，在 6 个 LLM、8 个数据集上达到最优压缩精度的同时把端到端压缩耗时加速 3–70×。

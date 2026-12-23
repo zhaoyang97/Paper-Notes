@@ -5,13 +5,17 @@ tags: [AI Research Agent, Search Dynamics, Benchmark, AutoML, NeurIPS 2026]
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17373](https://arxiv.org/abs/2605.17373)  
 **代码**: [https://github.com/qrzou/FML-bench](https://github.com/qrzou/FML-bench)  
 **领域**: LLM Agent  
-**关键词**: AI研究智能体, 搜索动态学, 基准评测, 贪心爬山, 过程级诊断
+**关键词**: AI研究智能体, 搜索动态学, 基准评测, 贪心爬山, 过程级诊断  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/](https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/)  
 
 ## 一句话总结
 FML-bench 提出了一个包含 10 个领域、18 项基础 ML 任务的基准，通过将智能体搜索策略与代码编辑等执行基础设施彻底解耦，并定义 12 个过程级行为指标，揭示了策略复杂度并不保证性能、贪心策略适应机会密集任务而分支探索适应机会稀疏任务的规律，并据此设计出自适应策略切换智能体。

@@ -13,13 +13,17 @@ tags:
   - "结构化标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LrmyW9JLYq](https://openreview.net/forum?id=LrmyW9JLYq)  
 **代码**: https://github.com/philip-mueller/mimic-ext-cxr-qba/  
 **领域**: 医学图像 / 多模态VQA数据集  
-**关键词**: 胸片VQA、场景图、报告信息抽取、边界框定位、结构化标注
+**关键词**: 胸片VQA、场景图、报告信息抽取、边界框定位、结构化标注  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/](https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/)  
 
 ## 一句话总结
 本文从 MIMIC-CXR 的放射学报告自动构建出 CXR-QBA——一个含 4220 万条问答对、每条答案都带完整句子、边界框和结构化标签（发现/区域/确定性等）的大规模胸片 VQA 数据集，通过"场景图构建 → 模板化问答生成 → LLM 自动质检"三段流水线产出，并给出 3120 万预训练级 + 750 万微调级两个子集和一个配套的 baseline 模型与评测指标。

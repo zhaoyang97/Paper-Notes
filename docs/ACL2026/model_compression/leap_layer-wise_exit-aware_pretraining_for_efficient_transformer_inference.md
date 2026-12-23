@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAP: Layer-wise Exit-Aware Pretraining for Efficient Transformer Inference
 
 **会议**: ACL 2026 (Industry Track · Emerging)  
 **arXiv**: [2605.01058](https://arxiv.org/abs/2605.01058)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 早退推理 / 知识蒸馏 / 句向量  
-**关键词**: 早退推理, 层级蒸馏, MiniLM, 句向量, 推理加速
+**关键词**: 早退推理, 层级蒸馏, MiniLM, 句向量, 推理加速  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/](https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/)  
 
 ## 一句话总结
 首先在理论 + 实证上指出"逐层对齐蒸馏"与"基于收敛的早退"在标准部署下**系统性不兼容**——蒸馏模型每一层都在干活、没有冗余可早退，然后提出 LEAP 这种零额外参数的辅助训练目标，让中间层提前逼近最终层表示，在 MiniLM-L12 上拿到 1.61× 实测墙钟加速（batch=1，91.9% 样本在 L7 退出）。

@@ -13,6 +13,9 @@ tags:
   - "动态参数更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LDT: Layer-Decomposition Training Makes Networks More Generalizable
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ZaizuoTang/LDT  
 **领域**: 优化 / 训练方法 / 域泛化  
 **关键词**: 层分解训练, 域泛化, 梯度方差, 参数稳定性, 动态参数更新  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/](https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/)  
 
 ## 一句话总结
 LDT 把网络层按梯度方差细分为稳定层和不稳定层，再用双分支交叉冻结与动态 EMA 更新切断不稳定层对稳定层的梯度扰动，从而在超分、分类、语义分割和 NLP 域泛化任务上提升跨域泛化能力。

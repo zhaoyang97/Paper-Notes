@@ -13,6 +13,9 @@ tags:
   - "多模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composite-Attribute Person Re-Identification via Pose-Guided Disentanglement
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 人体理解 / 行人重识别  
 **关键词**: 行人重识别, 组合属性检索, 姿态引导解耦, 部位感知表征, 多模态检索  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/](https://papernotes.org/CVPR2026/human_understanding/composite-attribute_person_re-identification_via_pose-guided_disentanglement/)  
 
 ## 一句话总结
 针对「参考图 + 短关键词属性」这种自然但模糊的查询，本文提出 CA-ReID 新任务，并用姿态引导的「部位感知表征（PAR）」把文本属性绑定到对应身体区域、再配合「稠密解耦损失（DDL）」把身份和属性维度拆开，在自建的组合属性基准上把 Hard 查询的 Recall@1 提了最多 +17%。

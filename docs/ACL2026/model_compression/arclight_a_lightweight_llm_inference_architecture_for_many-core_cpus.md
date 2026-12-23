@@ -13,13 +13,17 @@ tags:
   - "LLM 推理框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArcLight: A Lightweight LLM Inference Architecture for Many-Core CPUs
 
 **会议**: ACL 2026  
 **arXiv**: [2603.07770](https://arxiv.org/abs/2603.07770)  
 **代码**: https://github.com/OpenBMB/ArcLight  
 **领域**: 模型压缩 / 推理优化 / CPU 部署  
-**关键词**: Many-Core CPU, NUMA-aware, 张量并行, llama.cpp, LLM 推理框架
+**关键词**: Many-Core CPU, NUMA-aware, 张量并行, llama.cpp, LLM 推理框架  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/](https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/)  
 
 ## 一句话总结
 ArcLight 是一个从零写的轻量级 LLM 推理框架（约 10 个 C++ 文件），专为多 NUMA 节点的 many-core CPU 设计，通过 NUMA 局部内存池、多视图线程池、跨 NUMA 张量并行 + 异步子图同步打破"远程内存墙"，在 192 核 ARM 鲲鹏平台上把 Qwen3-4B Q4_0 的 decode 吞吐相对 llama.cpp 提高至多 46%。

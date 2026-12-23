@@ -13,6 +13,9 @@ tags:
   - "full-to-partial 蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Diffusion Prior Distillation for Long-Context Knowledge Transfer
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 知识蒸馏 / 模型压缩 / 时间序列分类  
 **关键词**: 知识蒸馏, 扩散先验, 后验采样, 早期时间序列分类, full-to-partial 蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/](https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/)  
 
 ## 一句话总结
 把"全序列教师 → 部分序列学生"的蒸馏重新建模成一个**逆问题**：学生的短上下文特征被视为目标长上下文特征的"退化观测"，用扩散模型作为教师特征的生成先验做后验采样，给每个学生特征供给一组"动态、多样、可聚合"的教师信号，从而让只能看到序列前缀的分类器获得近似全序列模型的泛化能力。

@@ -13,13 +13,17 @@ tags:
   - "元梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Canaries for Privacy Auditing with Metagradient Descent
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3xkYXuHDA6](https://openreview.net/forum?id=3xkYXuHDA6)  
 **代码**: 待确认（论文承诺最终版放出公开仓库）  
 **领域**: 安全  
-**关键词**: 差分隐私, DP-SGD, 隐私审计, canary 优化, 元梯度
+**关键词**: 差分隐私, DP-SGD, 隐私审计, canary 优化, 元梯度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/](https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/)  
 
 ## 一句话总结
 这篇论文用元梯度下降（metagradient descent）去直接优化隐私审计中使用的 canary（探针样本）集合，使得在黑盒、单次训练的差分隐私审计场景下，仅凭最终模型输出就能把经验隐私下界 $\varepsilon$ 提升到现有随机/错标 canary 的数倍。

@@ -13,13 +13,17 @@ tags:
   - "单元测试自动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Functional Correctness of Code Models with Selective Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2505.13553](https://arxiv.org/abs/2505.13553)  
 **代码**: https://github.com/trustml-lab/selective-code-generation  
 **领域**: 代码生成 / 可信机器学习  
-**关键词**: 选择性生成、代码幻觉、FDR 控制、模糊测试、单元测试自动生成
+**关键词**: 选择性生成、代码幻觉、FDR 控制、模糊测试、单元测试自动生成  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/](https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/)  
 
 ## 一句话总结
 用模糊测试自动生成大量单元测试来判定生成代码的功能正确性，并据此学一个会"主动弃权"的选择性代码生成器，在不弃权的回答里以 PAC 风格保证把代码幻觉率（FDR-CE）压到用户指定阈值以下。

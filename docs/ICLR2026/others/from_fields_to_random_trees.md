@@ -13,6 +13,9 @@ tags:
   - "Wilson 算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fields to Random Trees
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LOGO-CUHKSZ/From-fields-to-random-trees](https://github.com/LOGO-CUHKSZ/From-fields-to-random-trees)  
 **领域**: 概率图模型 / 组合优化  
 **关键词**: MRF, MAP 推断, 随机生成树, 置信传播, 有效电阻, Wilson 算法  
+**网页版**: [https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/](https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/)  
 
 ## 一句话总结
 本文提出 SPT 方法：通过从马尔可夫随机场（MRF）的底图上**均匀采样随机生成树**来打断环路，把原本 NP-hard 的 MAP 推断分解为一系列可精确求解的树上子问题，再用有效电阻校正边权后合并，在稀疏且局部连接的图上显著优于 LBP / TRBP。

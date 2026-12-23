@@ -12,13 +12,17 @@ tags:
   - "Pareto前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Runtime Guarantees for the SPEA2 Multi-Objective Optimizer
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.07150](https://arxiv.org/abs/2511.07150)  
 **代码**: 无  
 **领域**: 演化计算 / 多目标优化理论  
-**关键词**: SPEA2, 多目标进化算法, 运行时分析, 种群动态, Pareto前沿
+**关键词**: SPEA2, 多目标进化算法, 运行时分析, 种群动态, Pareto前沿  
+**网页版**: [https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/](https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/)  
 
 ## 一句话总结
 

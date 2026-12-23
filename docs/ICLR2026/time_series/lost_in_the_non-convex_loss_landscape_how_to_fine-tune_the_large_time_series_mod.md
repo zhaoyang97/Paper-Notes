@@ -13,6 +13,9 @@ tags:
   - "锐利极小值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in the Non-convex Loss Landscape: How to Fine-tune the Large Time Series Model?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Meteor-Stars/SFF](https://github.com/Meteor-Stars/SFF)  
 **领域**: 时间序列 / 大时序模型微调  
 **关键词**: 大时序模型(LTSM), 损失曲面平滑, 权重插值, 微调, 锐利极小值  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/](https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/)  
 
 ## 一句话总结
 把一个随机初始化的"陪练"模型权重和预训练大时序模型线性插值，用前者平滑的损失曲面去"抹平"后者陡峭非凸的损失曲面，从而在不增加任何显存/算力开销的前提下让全量微调真正吃到预训练红利。

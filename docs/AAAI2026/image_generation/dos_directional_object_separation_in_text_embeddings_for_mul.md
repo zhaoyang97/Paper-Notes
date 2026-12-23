@@ -13,13 +13,17 @@ tags:
   - "方向性分离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOS: Directional Object Separation in Text Embeddings for Multi-Object Image Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.14376](https://arxiv.org/abs/2510.14376)  
 **代码**: [https://github.com/dongnami/DOS](https://github.com/dongnami/DOS)  
 **领域**: 图像生成  
-**关键词**: 多物体图像生成, 文本嵌入分离, 对象融合, CLIP嵌入, 方向性分离
+**关键词**: 多物体图像生成, 文本嵌入分离, 对象融合, CLIP嵌入, 方向性分离  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/](https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/)  
 
 ## 一句话总结
 识别出多物体生成失败的四种场景（相似形状/纹理、不同背景偏好、多物体），通过构建方向性分离向量修改CLIP的三类文本嵌入（语义token/EOT/pooled），在SDXL上将成功率提升16-25%并将融合率降低3-12%，推理速度接近baseline（约4×快于Attend-and-Excite）。

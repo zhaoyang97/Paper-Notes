@@ -14,6 +14,9 @@ tags:
   - "置信度校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InclusiveVidPose: Bridging the Pose Estimation Gap for Individuals with Limb Deficiencies in Videos
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: 项目主页 InclusiveVidPose（数据集 CC BY-NC-SA 4.0）  
 **领域**: 人体理解 / 姿态估计 / 数据集与基准  
 **关键词**: 人体姿态估计, 肢体缺陷, 残肢端关键点, 视频数据集, 公平性, 置信度校准  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/](https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/)  
 
 ## 一句话总结
 本文构建了首个面向**肢体缺陷人群**（截肢、先天肢体差异、假肢使用者）的大规模视频人体姿态估计数据集 InclusiveVidPose，在 COCO 17 点基础上新增 8 个残肢端关键点，并提出 LiCC 指标量化模型区分"真实残肢/缺失肢体"与"完整肢体"的能力，揭示现有 SOTA 模型在这一人群上系统性失效。

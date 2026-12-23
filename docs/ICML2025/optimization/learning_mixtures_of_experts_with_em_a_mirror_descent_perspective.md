@@ -13,13 +13,17 @@ tags:
   - "指数族"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Mixtures of Experts with EM: A Mirror Descent Perspective
 
 **会议**: ICML 2025  
 **arXiv**: [2411.06056](https://arxiv.org/abs/2411.06056)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 混合专家模型, EM算法, 镜像下降, 收敛分析, 指数族
+**关键词**: 混合专家模型, EM算法, 镜像下降, 收敛分析, 指数族  
+**网页版**: [https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/](https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/)  
 
 ## 一句话总结
 本文从镜像下降的视角严格分析了 EM 算法训练混合专家（MoE）模型的收敛性，证明 EM 等价于以 KL 散度为正则项的投影镜像下降，并给出了局部线性收敛的条件，在合成数据和真实数据上验证 EM 优于梯度下降。

@@ -13,13 +13,17 @@ tags:
   - "Query Sharpness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightning Unified Video Editing via In-Context Sparse Attention
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04569](https://arxiv.org/abs/2605.04569)  
 **代码**: 暂未公开  
 **领域**: 视频生成 / 稀疏注意力 / 视频编辑  
-**关键词**: In-Context Learning、Sparse Attention、Video Editing、Taylor 近似、Query Sharpness
+**关键词**: In-Context Learning、Sparse Attention、Video Editing、Taylor 近似、Query Sharpness  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/](https://papernotes.org/ICML2026/video_generation/lightning_unified_video_editing_via_in-context_sparse_attention/)  
 
 ## 一句话总结
 针对 In-Context Learning 范式下视频编辑的二次注意力瓶颈，作者基于"context token 显著性低于 source token"以及"Query 锐度正比于 Taylor 近似误差"两条洞察设计了 In-context Sparse Attention（ISA），并训练出 LIVEditor，在多个 benchmark 上既加速 ~60% 又超越 SOTA 全注意力模型。

@@ -13,13 +13,17 @@ tags:
   - "自监督蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORSATR-X: A Foundation Model based on Differential-and-Excitation Networks for Optical Remote Sensing Object Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mo_ORSATR-X_A_Foundation_Model_based_on_Differential-and-Excitation_Networks_for_Optical_CVPR_2026_paper.html)  
 **代码**: https://github.com/Ayniiii/ORSATR-X  
 **领域**: 遥感基础模型 / 目标识别  
-**关键词**: 遥感基础模型, DINOv3, 韦伯局部对比, 多尺度聚合, 自监督蒸馏
+**关键词**: 遥感基础模型, DINOv3, 韦伯局部对比, 多尺度聚合, 自监督蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/](https://papernotes.org/CVPR2026/remote_sensing/orsatr-x_a_foundation_model_based_on_differential-and-excitation_networks_for_op/)  
 
 ## 一句话总结
 ORSATR-X 把冻结的 DINOv3 当骨干，在每个 Transformer block 旁挂一条侧适配器——用受韦伯定律启发的局部对比模块（WLA）放大低对比目标的边界、用多尺度聚合模块（MSAM）应对遥感物体的极端尺度差异，并用 DINOv3-L 蒸馏只训练这些适配器，在场景分类/检测/分割三类任务上达到单模态遥感基础模型 SOTA（DIOR-R 上 75.30% mAP50，超过用 21M 数据预训练的 SkySense V2）。

@@ -13,13 +13,17 @@ tags:
   - "consensus expert selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.20812](https://arxiv.org/abs/2510.20812)  
 **代码**: [https://github.com/Tinaliu0123/speculative-verdict](https://github.com/Tinaliu0123/speculative-verdict)  
 **领域**: 多模态VLM  
-**关键词**: speculative decoding, visual reasoning, information-intensive VQA, draft-verdict framework, consensus expert selection
+**关键词**: speculative decoding, visual reasoning, information-intensive VQA, draft-verdict framework, consensus expert selection  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/](https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/)  
 
 ## 一句话总结
 借鉴 Speculative Decoding 的 draft-then-verify 范式提出 Speculative Verdict (SV)，用多个轻量 VLM 生成多样推理路径作为 draft，大模型作为 verdict 综合验证并纠错，在信息密集型 VQA 上无需训练即超过 GPT-4o 达 11.9%，且能修复 47-53% 的少数正确案例。

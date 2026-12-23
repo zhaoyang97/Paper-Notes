@@ -14,6 +14,9 @@ tags:
   - "非人灵长类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BigMaQ: A Big Macaque Motion and Animation Dataset Bridging Image and 3D Pose Representations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/项目主页**: [https://martinivis.github.io/BigMaQ/](https://martinivis.github.io/BigMaQ/)  
 **领域**: 人体理解  
 **关键词**: 猕猴, 多视角动捕, 3D 表面网格, 关节旋转姿态, 动作识别, 非人灵长类  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/](https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/)  
 
 ## 一句话总结
 BigMaQ 用 16 路标定相机对真实猕猴做无标记多视角动捕，把"个体专属带纹理 3D 表面网格 + 逐帧关节旋转姿态"和"民族行为学动作标签"绑在一起，构成首个面向非人灵长类、能把生成式 3D 姿态向量直接喂进动作识别的大规模数据集，并证明加入该姿态描述能稳定抬高各视觉骨干的 mAP。

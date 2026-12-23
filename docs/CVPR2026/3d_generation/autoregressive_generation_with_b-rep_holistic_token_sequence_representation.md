@@ -13,6 +13,9 @@ tags:
   - "VQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoRegressive Generation with B-rep Holistic Token Sequence Representation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/123qiang06/BrepARG  
 **领域**: 3D生成与编辑  
 **关键词**: B-rep生成, CAD, 自回归生成, token序列化, VQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/](https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/)  
 
 ## 一句话总结
 BrepARG 首次把 CAD 的边界表示（B-rep）的几何与拓扑编码成**一条统一的 token 序列**，从而能用 decoder-only Transformer 做 next-token 自回归生成，在 DeepCAD/ABC 上拿到 SOTA，且训练只需 1.2 天、单张 4090 推理一个模型约 1.5 秒。

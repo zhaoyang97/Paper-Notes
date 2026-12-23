@@ -12,13 +12,17 @@ tags:
   - "端侧部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining with Hierarchical Memories: Separating Long-Tail and Common Knowledge
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XOu5z16cbY](https://openreview.net/forum?id=XOu5z16cbY)  
 **代码**: 待确认  
 **领域**: LLM预训练 / LLM效率  
-**关键词**: 参数化记忆、分层记忆库、长尾知识、端侧部署、预训练
+**关键词**: 参数化记忆、分层记忆库、长尾知识、端侧部署、预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/)  
 
 ## 一句话总结
 本文提出在预训练阶段给一个小的「锚模型」挂上一个超大的「分层参数化记忆库」：根据输入文档先做层次聚类路由，只取回约 10% 的记忆参数拼到锚模型上，让锚模型专注通用知识与推理、记忆库专门吸收长尾世界知识；万亿 token 实验显示，160M 锚模型 + 18M 取回记忆（从 4.6B 记忆库取）能追平参数量 2 倍以上的常规模型。

@@ -13,13 +13,17 @@ tags:
   - "Hilbert 扫描"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory-aware Shifted State Space Models for Online Video Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RygnSGcV49](https://openreview.net/forum?id=RygnSGcV49)  
 **代码**: https://github.com/QZ1-boy/TS-Mamba (有)  
 **领域**: 图像恢复 / 视频超分辨率  
-**关键词**: 在线视频超分、状态空间模型、Mamba、轨迹建模、Hilbert 扫描
+**关键词**: 在线视频超分、状态空间模型、Mamba、轨迹建模、Hilbert 扫描  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/)  
 
 ## 一句话总结
 本文提出 TS-Mamba，把"视频轨迹建模"和"低复杂度 Mamba"结合起来做在线视频超分：先沿轨迹从历史帧里挑出与当前 token 最相似的若干 token，再用一组带"移位"的状态空间模型块在时空维上聚合它们，从而在保持长程时序建模能力的同时，相比现有在线 VSR 方法把计算量（MACs）降低 22.7% 以上，并在多数测试集上取得 SOTA。

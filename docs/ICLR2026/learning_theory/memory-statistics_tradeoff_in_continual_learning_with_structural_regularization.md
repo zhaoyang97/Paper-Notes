@@ -15,6 +15,9 @@ tags:
   - "记忆-统计权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Statistics Tradeoff in Continual Learning with Structural Regularization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 持续学习  
 **关键词**: 持续学习, 灾难性遗忘, 结构正则化, 线性回归, 随机设计, 过量风险, 记忆-统计权衡  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/](https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/)  
 
 ## 一句话总结
 在两任务线性回归的随机设计下，本文为"基于前一任务 Hessian 的广义 $\ell_2$ 结构正则化"算法给出了匹配的过量风险上下界，首次从理论上揭示了持续学习中**记忆复杂度（正则化矩阵的秩/向量数）与统计效率之间存在可证明的权衡**：用更多向量记住旧任务曲率就能逼近联合训练的精度，用得越少则越容易灾难性遗忘。

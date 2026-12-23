@@ -13,13 +13,17 @@ tags:
   - "抓取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00807](https://arxiv.org/abs/2602.00807)  
 **代码**: https://xianzhefan.github.io/Any3D-VLA.github.io  
 **领域**: 机器人 / VLA / 多模态 3D 表示  
-**关键词**: 点云融合, sim-to-real, 域泛化, 数据增广, 抓取
+**关键词**: 点云融合, sim-to-real, 域泛化, 数据增广, 抓取  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/](https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/)  
 
 ## 一句话总结
 作者通过 pilot study 发现"显式把视觉提升到点云、再与 2D patch 融合"是 VLA 注入 3D 信息的最有效方式；为了解决 3D 数据稀缺和不同点云源（仿真/传感器/单目估计）的域差异，提出 Any3D-VLA：用 hybrid point cloud training 学到 source-agnostic 的几何表示，在真实抓取任务上 zero-shot 比最强 baseline 提升 29.2%（62.5% vs 33.3%）。

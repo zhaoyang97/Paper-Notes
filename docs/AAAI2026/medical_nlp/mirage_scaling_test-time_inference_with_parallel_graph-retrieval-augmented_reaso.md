@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRAGE: Scaling Test-Time Inference with Parallel Graph-Retrieval-Augmented Reasoning Chains
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.18260](https://arxiv.org/abs/2508.18260)  
 **代码**: [GitHub](https://github.com/Despacitobei/MIRAGE/)  
 **领域**: 医学NLP  
-**关键词**: 医学QA, 知识图谱, 多链推理, 测试时推理扩展, 检索增强生成
+**关键词**: 医学QA, 知识图谱, 多链推理, 测试时推理扩展, 检索增强生成  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/](https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/)  
 
 ## 一句话总结
 

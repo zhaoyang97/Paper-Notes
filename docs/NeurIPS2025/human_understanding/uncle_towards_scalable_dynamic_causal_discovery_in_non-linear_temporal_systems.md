@@ -13,13 +13,17 @@ tags:
   - "非线性系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnCLe: Towards Scalable Dynamic Causal Discovery in Non-Linear Temporal Systems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03168](https://arxiv.org/abs/2511.03168)  
 **代码**: [GitHub](https://github.com/etigerstudio/uncle-causal-discovery)  
 **领域**: Causal Discovery / Time Series Analysis  
-**关键词**: 动态因果发现, 时间序列, Granger 因果, 时序扰动, 非线性系统
+**关键词**: 动态因果发现, 时间序列, Granger 因果, 时序扰动, 非线性系统  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/](https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/)  
 
 ## 一句话总结
 

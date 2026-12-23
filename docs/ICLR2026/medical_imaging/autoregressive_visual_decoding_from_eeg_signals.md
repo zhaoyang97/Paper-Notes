@@ -14,6 +14,9 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Visual Decoding from EEG Signals
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ddicee/avde](https://github.com/ddicee/avde)  
 **领域**: 脑机接口 / EEG 视觉解码 / 自回归图像生成  
 **关键词**: EEG-to-Image, 视觉解码, LaBraM, 下一尺度预测(VAR), 对比学习, 脑机接口  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/](https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/)  
 
 ## 一句话总结
 AVDE 把"EEG 信号解码成图像"重写成一个**两阶段、自回归**的轻量流程：先用预训练 EEG 大模型 LaBraM 配合对比学习把脑电对齐到 CLIP 图像空间，再用 VAR 的"下一尺度预测"从 EEG 嵌入出发逐级生成图像，只用 10% 的参数就在检索和重建两项任务上超过了此前依赖大扩散模型的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "长视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data and Training Recipes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.html)  
 **代码**: 有（MiniCPM-V Code and Model，官方开源）  
 **领域**: 多模态VLM / MLLM效率  
-**关键词**: 高效MLLM、3D-Resampler、文档OCR统一学习、混合强化学习、长视频理解
+**关键词**: 高效MLLM、3D-Resampler、文档OCR统一学习、混合强化学习、长视频理解  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/](https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/)  
 
 ## 一句话总结
 MiniCPM-V 4.5 用「统一 3D-Resampler 压缩视觉 token + 动态损坏统一文档/OCR 学习 + 短长双模式混合 RL」三招把一个 8B MLLM 做到既高效又强，在 OpenCompass 上以 77.0 分超过 GPT-4o-latest 和 Qwen2.5-VL 72B，且 VideoMME 推理只用约 10% 的时间。

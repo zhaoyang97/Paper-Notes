@@ -14,6 +14,9 @@ tags:
   - "价值感知正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Flow Policy: Learning from High-Value Actions in Offline Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [simple-robotics.github.io/publications/guided-flow-policy](https://simple-robotics.github.io/publications/guided-flow-policy)（JAX 实现，rebuttal 后发布）  
 **领域**: reinforcement learning  
 **关键词**: 离线强化学习, 行为正则化, 流匹配, 加权行为克隆, BRAC, 价值感知正则  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/](https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/)  
 
 ## 一句话总结
 GFP 把"流匹配行为克隆 + 一步蒸馏 actor"的双策略 BRAC 框架升级为**价值感知**版本：用 critic 和 actor 给数据集动作打软分，让行为克隆只重点模仿高价值动作，而不是无差别地克隆所有 state-action 对，从而在 144 个离线 RL 任务上拿到 SOTA。

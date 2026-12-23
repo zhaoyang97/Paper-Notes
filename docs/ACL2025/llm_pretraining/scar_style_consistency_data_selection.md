@@ -13,6 +13,9 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAR: Data Selection via Style Consistency-Aware Response Ranking for Efficient Instruction-Tuning
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/zhuang-li/SCAR](https://github.com/zhuang-li/SCAR)  
 **领域**: LLM预训练  
 **关键词**: 数据选择, 指令微调, 风格一致性, 数据高效, LoRA  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/](https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/)  
 
 ## 一句话总结
 SCAR 识别出回复的"语言形式"和"指令惊奇度"是影响 LLM 指令微调效果的两个关键风格因素，并提出基于风格一致性的排序方法自动选择高质量训练数据，仅用 0.7% 的原始数据就能让微调后的 LLM 匹配甚至超越全数据集训练的性能。

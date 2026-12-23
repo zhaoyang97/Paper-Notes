@@ -14,6 +14,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 开源（论文声明 open-source codebase，链接待确认）  
 **领域**: 图学习 / 拓扑深度学习  
 **关键词**: 拓扑深度学习, 半单纯集, 有向高阶交互, 脑活动解码, 神经拓扑学, 图神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/](https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/)  
 
 ## 一句话总结
 本文提出 Semi-Simplicial Neural Networks (SSNs)——第一个直接在「半单纯集」上运行的拓扑深度学习模型，用面映射诱导的关系代数统一并超越了图、有向图与单纯复形上的各类网络，理论上严格更强表达力，并在生物真实皮层微回路的脑刺激解码任务上把第二名模型甩开最高 27%、把消息传递 GNN 甩开最高 50%。

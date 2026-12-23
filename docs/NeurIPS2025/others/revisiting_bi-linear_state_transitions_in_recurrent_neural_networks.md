@@ -12,13 +12,17 @@ tags:
   - "Parity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Bi-Linear State Transitions in Recurrent Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21749](https://arxiv.org/abs/2505.21749)  
 **代码**: 无  
 **领域**: 序列建模 / 循环神经网络  
-**关键词**: Bilinear RNN, State Tracking, Finite Automata, Multiplicative Interaction, Parity
+**关键词**: Bilinear RNN, State Tracking, Finite Automata, Multiplicative Interaction, Parity  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/](https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Aware VLA Pretraining through Visual-Physical Alignment from Human Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Spatial-Aware_VLA_Pretraining_through_Visual-Physical_Alignment_from_Human_Videos_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://beingbeyond.github.io/VIPA-VLA）  
 **领域**: 机器人 / 具身智能（VLA 预训练）  
-**关键词**: VLA、空间感知预训练、人类视频、视觉-物理对齐、机器人操作
+**关键词**: VLA、空间感知预训练、人类视频、视觉-物理对齐、机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/](https://papernotes.org/CVPR2026/robotics/spatial-aware_vla_pretraining_through_visual-physical_alignment_from_human_video/)  
 
 ## 一句话总结
 针对 VLA 模型「用 2D 视觉去驱动 3D 物理动作」这一感知-动作鸿沟，本文提出在学机器人策略之前先做一个「空间感知预训练」阶段——从大规模人类操作视频里抽出 3D 视觉标注和 3D 动作标注作为监督，训练双编码器模型 VIPA-VLA 把 2D 语义视觉对齐到 3D 空间，结果不用一帧机器人数据预训练就在 LIBERO 上做到 92.4% 平均成功率，real robot 上也明显超过强基线。

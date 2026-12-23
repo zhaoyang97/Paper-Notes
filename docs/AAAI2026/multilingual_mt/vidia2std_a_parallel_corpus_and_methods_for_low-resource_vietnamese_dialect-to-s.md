@@ -13,13 +13,17 @@ tags:
   - "序列到序列模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation
 
 **会议**: AAAI 2026  
 **arXiv**: [2603.10211](https://arxiv.org/abs/2603.10211)  
 **代码**: [GitHub](https://github.com/biuinvincible/ViDia2Std.git)  
 **领域**: 多语言翻译  
-**关键词**: 越南语方言、方言归一化、低资源语言、平行语料库、序列到序列模型
+**关键词**: 越南语方言、方言归一化、低资源语言、平行语料库、序列到序列模型  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/](https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/)  
 
 ## 一句话总结
 

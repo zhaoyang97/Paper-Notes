@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Multimodal Biomolecular Co-design with Intrinsic Geodesic Coupling
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01628](https://arxiv.org/abs/2606.01628)  
 **代码**: 待确认  
 **领域**: 科学计算 / 生物分子共设计 / 多模态生成 / 最优传输  
-**关键词**: 生物分子共设计、时序耦合、最优传输、贝叶斯优化、流匹配
+**关键词**: 生物分子共设计、时序耦合、最优传输、贝叶斯优化、流匹配  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/](https://papernotes.org/ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling/)  
 
 ## 一句话总结
 作者把"序列 + 三维结构"这种异质模态的共生成问题，重新建模为**时序最优传输 (Temporal Optimal Transport)** 问题，用双层优化 + 高斯过程代理 (GeoCoupling) 在训练过程中**自动学出非对角的时间耦合曲线**（即让结构和序列以各自适合的节奏被去噪），在 SBDD 和无条件蛋白质共设计两个任务上同时打败"同步耦合"和"随机耦合"两大类基线，并意外发现一条普适的"结构先行 (structure-leading)"几何先于语义的生成规律。

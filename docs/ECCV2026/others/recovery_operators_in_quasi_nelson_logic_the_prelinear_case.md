@@ -14,12 +14,16 @@ tags:
   - "形式未定逻辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovery operators in quasi-Nelson logic: the prelinear case
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31277](https://arxiv.org/abs/2606.31277)  
 **领域**: others  
-**关键词**: 准Nelson逻辑, 复原算子, 一致性算子, 未定性算子, 预线性条件, 形式不一致逻辑, 形式未定逻辑
+**关键词**: 准Nelson逻辑, 复原算子, 一致性算子, 未定性算子, 预线性条件, 形式不一致逻辑, 形式未定逻辑  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 本文将经典的一致性和未定性复原算子推广到准Nelson逻辑的预线性情形，证明在非对合条件下（预线性弱幂零极小代数）所有已有关于对合剩余格上的LFIs/LFUs的代数与逻辑结论均可重新建立。

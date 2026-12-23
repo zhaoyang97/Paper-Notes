@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA-FAS: Towards Interpretable and Generalizable Multimodal Face Anti-Spoofing via Path-Augmented Reinforcement Learning
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.17927](https://arxiv.org/abs/2511.17927)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 人脸反欺骗, 多模态融合, 域泛化, 强化学习, 可解释性
+**关键词**: 人脸反欺骗, 多模态融合, 域泛化, 强化学习, 可解释性  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/](https://papernotes.org/AAAI2026/human_understanding/pa-fas_towards_interpretable_and_generalizable_multimodal_face_anti-spoofing_via/)  
 
 ## 一句话总结
 

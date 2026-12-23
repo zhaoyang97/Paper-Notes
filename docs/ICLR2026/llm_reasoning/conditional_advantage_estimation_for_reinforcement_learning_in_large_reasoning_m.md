@@ -15,6 +15,9 @@ tags:
   - "推理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Advantage Estimation for Reinforcement Learning in Large Reasoning Models
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/the-secret-key/CANON](https://github.com/the-secret-key/CANON)（论文标注 §CANON，以仓库为准）  
 **领域**: LLM 推理 / RLVR  
 **关键词**: RLVR, GRPO, 优势估计, 条件分组, 熵, token 效率, 推理模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/](https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/)  
 
 ## 一句话总结
 CANON 不再人为规定「熵越高越好」或「越短越好」这类方向性先验，而是把同一 query 的采样回答按目标指标（熵 / 长度）排序切成两组，用**组间比较**自动发现「哪个指标趋势更有利于正确率」、用**组内比较**挑出同趋势里更优的回答，从而在不调惩罚项的前提下放大目标指标的有效影响。

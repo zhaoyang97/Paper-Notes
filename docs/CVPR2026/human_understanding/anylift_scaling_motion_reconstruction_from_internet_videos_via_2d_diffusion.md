@@ -13,13 +13,17 @@ tags:
   - "多视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyLift: Scaling Motion Reconstruction from Internet Videos via 2D Diffusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.17818](https://arxiv.org/abs/2604.17818)  
 **代码**: 项目页有视频结果（论文未给出明确仓库链接）  
 **领域**: 人体理解  
-**关键词**: 动作重建, 人物交互(HOI), 2D扩散先验, 动态相机, 多视角合成
+**关键词**: 动作重建, 人物交互(HOI), 2D扩散先验, 动态相机, 多视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/](https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/)  
 
 ## 一句话总结
 AnyLift 用「先合成多视角 2D 运动数据、再训相机条件多视角 2D 扩散模型」的两阶段框架，把互联网单目动态相机视频里的 2D 关键点抬升成世界坐标系下的 3D 人体动作与人-物交互（HOI），无需任何 3D 监督就能重建体操、武术等 MoCap 里罕见的动作。

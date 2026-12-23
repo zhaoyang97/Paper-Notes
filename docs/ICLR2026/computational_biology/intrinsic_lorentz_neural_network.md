@@ -13,6 +13,9 @@ tags:
   - "geometric deep learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Lorentz Neural Network
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物  
 **关键词**: hyperbolic neural network, Lorentz model, intrinsic operations, batch normalization, geometric deep learning  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/](https://papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/)  
 
 ## 一句话总结
 提出完全内禀（fully intrinsic）的双曲神经网络 ILNN，所有运算均在 Lorentz 模型内完成，消除了现有方法中混合欧几里得操作的几何不一致性，在图像分类、基因组学和图分类上取得 SOTA。

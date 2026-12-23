@@ -12,6 +12,9 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSSVH: Exploring Automated Frame Sampling for Efficient Self-Supervised Video Hashing
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **机构**: Harbin Institute of Technology (Shenzhen), Tsinghua University, Peng Cheng Laboratory
 **代码**: [https://github.com/EliSpectre/CVPR25-AutoSSVH](https://github.com/EliSpectre/CVPR25-AutoSSVH)  
 **领域**: 模型压缩  
-**关键词**: video hashing, self-supervised, adversarial frame sampling, contrastive learning
+**关键词**: video hashing, self-supervised, adversarial frame sampling, contrastive learning  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/](https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/)  
 
 ## 一句话总结
 提出AutoSSVH方法，通过对抗式自动帧采样网络（Grade-Net）选择最具挑战性的帧子集作为训练信号，并设计P2Set（Point-to-Set）哈希对比学习范式，实现了高效的自监督视频哈希检索，在UCF101和HMDB51上大幅超越现有方法。

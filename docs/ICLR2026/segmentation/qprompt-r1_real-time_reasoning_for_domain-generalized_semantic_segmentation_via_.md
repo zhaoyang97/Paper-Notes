@@ -13,13 +13,17 @@ tags:
   - "群组相对优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QPrompt-R1: Real-Time Reasoning for Domain-Generalized Semantic Segmentation via Group-Relative Query Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vttn6pCwut](https://openreview.net/forum?id=Vttn6pCwut)  
 **代码**: https://github.com/（论文标注 "QPrompt-R1"，具体地址以官方为准 ⚠️）  
 **领域**: 语义分割 / 域泛化 / 实时推理  
-**关键词**: 域泛化分割, 实时分割, 视觉基础模型, Query Prompt, 群组相对优化
+**关键词**: 域泛化分割, 实时分割, 视觉基础模型, Query Prompt, 群组相对优化  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/](https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/)  
 
 ## 一句话总结
 针对"既要实时、又要跨域鲁棒"的语义分割难题，本文发现 DGSS 慢的瓶颈不在 VFM 骨干而在笨重的分割头，于是把可学习 query 只注入 VFM 最后一层（QPrompt）实现近似 query-decoding 的轻量架构，再用仅训练期生效的 GRQA（群组相对 query 对齐）解锁泛化能力，最终在 54 FPS 下逼近重型 DGSS 方法。

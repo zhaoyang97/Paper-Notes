@@ -13,6 +13,9 @@ tags:
   - "扩散先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentanglement of Variations with Multimodal Generative Modeling
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自监督 / 多模态表示学习  
 **关键词**: 多模态 VAE, 共享-私有解耦, 互信息正则, 生成式数据增强, 扩散先验  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/](https://papernotes.org/ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling/)  
 
 ## 一句话总结
 IDMVAE 在多模态 VAE 框架上叠加两类互信息正则——跨视角 MI 最大化抽取共享变量、循环一致式生成增强去除冗余，再用扩散模型替换高斯先验，在似然模型不够强的困难数据集上实现共享/私有信息的干净分离。

@@ -13,6 +13,9 @@ tags:
   - "表示对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Show Pixels, Show Cues: Unlocking Visual Tool Reasoning in Language Models via Perception Programs
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AISmartPerception/perception-programs  
 **领域**: 多模态VLM  
 **关键词**: 视觉工具推理, Perception Program, 训练无关, 多模态LLM, 表示对齐  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/](https://papernotes.org/CVPR2026/vlm_reasoning/dont_show_pixels_show_cues_unlocking_visual_tool_reasoning_in_language_models_vi/)  
 
 ## 一句话总结
 给 MLLM 接深度/光流/匹配等视觉工具时，瓶颈不在工具调用次数或模型大小，而在"工具输出怎么喂"——本文提出 Perception Program（P2），把原始稠密像素级工具输出**改写成紧凑、结构化、语言原生的符号摘要**，免训练、免改架构地插进任意 MLLM，在 BLINK 六个感知任务上平均涨 19.66%，GPT-5 Mini 的多视角推理从 41.35% 飙到 86.47%。

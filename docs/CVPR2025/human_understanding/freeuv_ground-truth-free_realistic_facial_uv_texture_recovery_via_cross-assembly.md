@@ -13,13 +13,17 @@ tags:
   - "3DMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeUV: Ground-Truth-Free Realistic Facial UV Texture Recovery via Cross-Assembly
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17197](https://arxiv.org/abs/2503.17197)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 人脸UV纹理恢复, 无GT训练, 跨装配推理, Stable Diffusion, 3DMM
+**关键词**: 人脸UV纹理恢复, 无GT训练, 跨装配推理, Stable Diffusion, 3DMM  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/](https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/)  
 
 ## 一句话总结
 FreeUV 提出了一种不需要 ground-truth UV 纹理数据的面部 UV 纹理恢复框架，通过分别训练关注真实外观的 UV-to-2D 网络和关注结构一致性的 2D-to-UV 网络，在推理时将两者的 UV 相关模块跨装配（Cross-Assembly）到预训练 Stable Diffusion 中，实现高保真的 UV-to-UV 纹理生成。

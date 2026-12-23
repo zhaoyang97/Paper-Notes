@@ -13,13 +13,17 @@ tags:
   - "相机射线图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetricHMSR: Metric Human Mesh and Scene Recovery from Monocular Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MetricHMSR_Metric_Human_Mesh_and_Scene_Recovery_from_Monocular_Images_CVPR_2026_paper.html)  
 **代码**: [项目页](https://Metaverse-AI-Lab-THU.github.com/MetricHMSR)（论文给出，⚠️ 链接以原文为准）  
 **领域**: 人体理解  
-**关键词**: 人体网格恢复, 度量尺度, 单目深度, Mixture-of-Experts, 相机射线图
+**关键词**: 人体网格恢复, 度量尺度, 单目深度, Mixture-of-Experts, 相机射线图  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/](https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/)  
 
 ## 一句话总结
 MetricHMSR 用一张单目图像同时恢复带真实物理尺度（米制）的人体 SMPL 网格和 3D 场景：核心是用「边界相机射线图」把相机内参和裁剪信息显式编码进网络、用 HumanMoE 把局部姿态与全局位置解耦，再以恢复出的度量人体为几何锚点去校正单目深度，从而在人体网格恢复和度量人-场景重建两个任务上都达到 SOTA。

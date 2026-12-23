@@ -13,13 +13,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward-Aware Proto-Representations in Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16217](https://arxiv.org/abs/2505.16217)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 后继表示, 默认表示, 奖励感知表征, 期权发现, 迁移学习
+**关键词**: 后继表示, 默认表示, 奖励感知表征, 期权发现, 迁移学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reward-aware_proto-representations_in_reinforcement_learning/)  
 
 ## 一句话总结
 系统发展了默认表示（DR）的理论基础——推导了 DP 和 TD 学习算法、分析了特征空间结构、提出了默认特征进行函数逼近——并在奖励塑形、期权发现、探索和迁移学习四个场景中展示了 DR 相比后继表示（SR）的奖励感知优势。

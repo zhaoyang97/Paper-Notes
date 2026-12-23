@@ -13,13 +13,17 @@ tags:
   - "convergence rate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Algorithms with Sharp Convergence Rates for Stochastic Hierarchical Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15399](https://arxiv.org/abs/2509.15399)  
 **代码**: 有（随论文附录提交）  
 **领域**: 优化理论 / 层次化优化  
-**关键词**: minimax optimization, bilevel optimization, adaptive algorithm, momentum normalization, convergence rate
+**关键词**: minimax optimization, bilevel optimization, adaptive algorithm, momentum normalization, convergence rate  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/](https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/)  
 
 ## 一句话总结
 提出Ada-Minimax和Ada-BiO两个自适应算法，通过将动量归一化技术与新型在线噪声估计策略结合，首次在无需预知梯度噪声水平的情况下，为非凸-强凹极小极大和非凸-强凸双层优化达到sharp收敛率Õ(1/√T + √σ̄/T^{1/4})。

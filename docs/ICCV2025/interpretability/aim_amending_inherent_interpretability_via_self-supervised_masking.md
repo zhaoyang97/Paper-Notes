@@ -13,13 +13,17 @@ tags:
   - "Energy Pointing Game"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIM: Amending Inherent Interpretability via Self-Supervised Masking
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.11502](https://arxiv.org/abs/2508.11502)  
 **代码**: 暂无公开代码  
 **领域**: 自监督学习 / 可解释性 / 鲁棒表征学习  
-**关键词**: self-supervised masking, inherent interpretability, spurious features, feature pyramid, Energy Pointing Game
+**关键词**: self-supervised masking, inherent interpretability, spurious features, feature pyramid, Energy Pointing Game  
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/](https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "Fisher信息矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-Time Adaptation Framework
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 人体运动预测, 持续测试时自适应, 域漂移, 知识蒸馏, Fisher信息矩阵
+**关键词**: 人体运动预测, 持续测试时自适应, 域漂移, 知识蒸馏, Fisher信息矩阵  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)  
 
 ## 一句话总结
 提出HoCoTTA框架，通过多域稳态评估和隔离参数优化策略，在持续变化的目标域中实现人体运动预测的鲁棒自适应，有效缓解了灾难性遗忘和误差累积问题。

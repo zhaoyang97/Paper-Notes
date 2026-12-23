@@ -13,13 +13,17 @@ tags:
   - "自我反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Play2Prompt: Zero-shot Tool Instruction Optimization for LLM Agents via Tool Play
 
 **会议**: ACL 2025  
 **arXiv**: [2503.14432](https://arxiv.org/abs/2503.14432)  
 **代码**: [GitHub](https://github.com/wfangtw/play2prompt)  
 **领域**: Agent  
-**关键词**: tool learning, 零样本, prompt optimization, 束搜索, 自我反思
+**关键词**: tool learning, 零样本, prompt optimization, 束搜索, 自我反思  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/](https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/)  
 
 ## 一句话总结
 提出 Play2Prompt，通过让 LLM 自主"玩"工具（试探输入输出行为）来零样本地生成工具使用示例和优化工具文档，无需任何标注数据即可显著提升 LLM agent 的工具调用能力。

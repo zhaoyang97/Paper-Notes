@@ -13,13 +13,17 @@ tags:
   - "有效秩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking FID Through the Geometry of the Reference Dataset
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29335](https://arxiv.org/abs/2605.29335)  
 **代码**: 待确认  
 **领域**: 图像生成 / 生成模型评估  
-**关键词**: FID, 生成评估, 参考集几何, 分布密度, 有效秩
+**关键词**: FID, 生成评估, 参考集几何, 分布密度, 有效秩  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/](https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/)  
 
 ## 一句话总结
 本文指出 FID 的"越低越好"假设在不同参考数据集上系统性失效，并用分布密度 $\langle -\log d_k\rangle$ 和有效秩 $\mathrm{erank}(A)$ 两个几何描述子，通过分层线性模型证明它们能解释 ~70% 的"样本质量→FID"斜率跨数据集差异，从而把 FID 的脆弱性首次定量归因到参考集本身。

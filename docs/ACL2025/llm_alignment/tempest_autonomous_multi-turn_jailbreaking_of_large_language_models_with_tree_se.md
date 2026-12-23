@@ -13,13 +13,17 @@ tags:
   - "红队测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search
 
 **会议**: ACL 2025 Main  
 **arXiv**: [2503.10619](https://arxiv.org/abs/2503.10619)  
 **代码**: 无  
 **领域**: 对齐RLHF / AI安全  
-**关键词**: 多轮越狱攻击、树搜索、部分合规追踪、LLM安全、红队测试
+**关键词**: 多轮越狱攻击、树搜索、部分合规追踪、LLM安全、红队测试  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/](https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/)  
 
 ## 一句话总结
 

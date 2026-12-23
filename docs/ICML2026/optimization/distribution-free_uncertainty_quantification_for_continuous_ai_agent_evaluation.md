@@ -13,13 +13,17 @@ tags:
   - "Mondrian"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Free Uncertainty Quantification for Continuous AI Agent Evaluation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.19779](https://arxiv.org/abs/2605.19779)  
 **代码**: 待确认  
 **领域**: LLM 评测 / 不确定性量化  
-**关键词**: conformal prediction, ACI, agent evaluation, FDR, Mondrian
+**关键词**: conformal prediction, ACI, agent evaluation, FDR, Mondrian  
+**网页版**: [https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/](https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/)  
 
 ## 一句话总结
 本文提出 AgentPulse 框架，将 split conformal、adaptive conformal inference (ACI)、Mondrian conformal 与 BH-FDR 组合，为 50 个 AI agent 的连续打分提供分布无关的覆盖率保证、组合管线的不确定性边界以及带 FDR 控制的排名弃权机制，把"测量不确定性"作为评测的一等输出。

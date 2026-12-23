@@ -13,13 +13,17 @@ tags:
   - "极速采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiLaDiff: Distilled Latent-Augmented Diffusion for Language Modeling
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23605](https://arxiv.org/abs/2605.23605)  
 **代码**: [https://jmlemercier.github.io/diladiff/](https://jmlemercier.github.io/diladiff/)  
 **领域**: 模型压缩  
-**关键词**: 扩散语言模型, 连续隐空间, 掩码扩散, MeanFlow蒸馏, 极速采样
+**关键词**: 扩散语言模型, 连续隐空间, 掩码扩散, MeanFlow蒸馏, 极速采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/](https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/)  
 
 ## 一句话总结
 针对掩码离散扩散语言模型独立解码假设忽略Token间强相关性导致的多Token并行解码质量崩溃痛点，本文提出了结合语义正则化连续隐空间与MeanFlow轨迹自蒸馏的混合扩散框架DiLaDiff，仅需5步隐空间生成即达成200步教师模型性能，并在保持文本高质量的同时实现7倍推理加速。

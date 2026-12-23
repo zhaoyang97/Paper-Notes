@@ -13,13 +13,17 @@ tags:
   - "流形投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.04525](https://arxiv.org/abs/2605.04525)  
 **代码**: https://hdflow-page.github.io/ (项目页)  
 **领域**: 机器人 / 长程规划 / 生成式规划  
-**关键词**: 层级规划, 扩散模型, 整流流, 能量模型, 流形投影
+**关键词**: 层级规划, 扩散模型, 整流流, 能量模型, 流形投影  
+**网页版**: [https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/](https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/)  
 
 ## 一句话总结
 HDFlow 用扩散模型生成稀疏战略子目标、用整流流生成稠密轨迹，再叠加能量引导和流形投影，构建一套快慢分工的双层规划器，把家具组装等长程稀疏奖励任务的成功率拉高 20~30 个百分点。

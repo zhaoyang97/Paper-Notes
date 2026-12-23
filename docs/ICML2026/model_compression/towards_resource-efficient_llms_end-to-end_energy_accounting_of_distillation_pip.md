@@ -13,13 +13,17 @@ tags:
   - "教师复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Resource-Efficient LLMs: End-to-End Energy Accounting of Distillation Pipelines
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13981](https://arxiv.org/abs/2605.13981)  
 **代码**: https://github.com/StellarLuminosity/Energy (有)  
 **领域**: LLM 效率 / 绿色 AI / 知识蒸馏  
-**关键词**: 蒸馏能耗、端到端核算、教师侧成本、Pareto 前沿、教师复用
+**关键词**: 蒸馏能耗、端到端核算、教师侧成本、Pareto 前沿、教师复用  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/](https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/)  
 
 ## 一句话总结
 作者搭了一套基于 NVML 的分阶段 GPU 能耗采集框架，把蒸馏流水线拆成"教师侧 + 学生侧 + 评估"逐段计量，发现一次性运行时教师 logit 缓存 / 合成数据生成才是大头，让 KD 和 synthetic SFT 在 1B–13B OLMo-2 学生上反而比直接 SFT 多耗约 $2.4\times$ 能量，并给出闭式 break-even 公式说明只有当教师产物被复用 $N^*$ 次以上时蒸馏才真"省电"。

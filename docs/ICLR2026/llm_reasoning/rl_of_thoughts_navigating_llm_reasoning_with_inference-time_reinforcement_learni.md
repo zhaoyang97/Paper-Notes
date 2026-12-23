@@ -13,13 +13,17 @@ tags:
   - "可迁移性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL of Thoughts: Navigating LLM Reasoning with Inference-Time Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dw034qKrP5](https://openreview.net/forum?id=Dw034qKrP5)  
 **代码**: https://github.com/tsinghua-fib-lab/RL-LLM-Reasoning  
 **领域**: LLM推理  
-**关键词**: 推理时增强、逻辑结构、强化学习、过程奖励模型、可迁移性
+**关键词**: 推理时增强、逻辑结构、强化学习、过程奖励模型、可迁移性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/](https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/)  
 
 ## 一句话总结
 RLoT 把 LLM 的多步推理建模成一个马尔可夫决策过程，用强化学习训练一个不到 3K 参数的「导航器」，让它在推理过程中根据当前状态动态挑选并拼接五个认知启发的「基本逻辑块」，从而为每道题现场生成专属的逻辑结构——在 AIME/MATH/GPQA 等基准上最高提升 13.4%，并能让 sub-10B 模型逼近 10× 规模的大模型。

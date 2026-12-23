@@ -13,13 +13,17 @@ tags:
   - "后验近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models Meet Contextual Bandits
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2402.10028](https://arxiv.org/abs/2402.10028)  
 **代码**: 有 (GitHub)  
 **领域**: 图像生成 / 扩散模型 / 在线学习  
-**关键词**: 扩散模型, 上下文赌博机, Thompson 采样, 贝叶斯先验, 后验近似
+**关键词**: 扩散模型, 上下文赌博机, Thompson 采样, 贝叶斯先验, 后验近似  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/](https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/)  
 
 ## 一句话总结
 

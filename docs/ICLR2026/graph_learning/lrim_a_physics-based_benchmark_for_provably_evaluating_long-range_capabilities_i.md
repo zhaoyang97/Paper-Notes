@@ -14,6 +14,9 @@ tags:
   - "可证明基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LRIM: a Physics-Based Benchmark for Provably Evaluating Long-Range Capabilities in Graph Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/iJorl/lrim_graph_benchmark](https://github.com/iJorl/lrim_graph_benchmark)  
 **领域**: 图学习 / 长程依赖基准 / 物理建模  
 **关键词**: 长程依赖, Ising 模型, 图神经网络, 图 Transformer, 消息传递, 可证明基准  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/](https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/)  
 
 ## 一句话总结
 用统计物理里被研究透了的长程 Ising 模型造出一个**可证明、可控**的图学习长程基准（10 个数据集、256→65k 节点），任务是预测每个自旋翻转的能量变化 ∆E，其真值在数学上必然依赖远距离节点，从而第一次让"长程建模有提升"的论断有了靠得住的衡量标尺。

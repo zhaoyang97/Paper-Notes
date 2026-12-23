@@ -13,13 +13,17 @@ tags:
   - "长上下文建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Short Alignment for Effective Long-Context Modeling in LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2506.11769](https://arxiv.org/abs/2506.11769)  
 **代码**: [https://github.com/PKU-ML/LongShortAlignment](https://github.com/PKU-ML/LongShortAlignment)  
 **领域**: LLM效率  
-**关键词**: 长度泛化, 输出分布对齐, 长短对齐, 正则化, 长上下文建模
+**关键词**: 长度泛化, 输出分布对齐, 长短对齐, 正则化, 长上下文建模  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/](https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/)  
 
 ## 一句话总结
 本文从模型输出分布的角度提出长度泛化的新视角——长短对齐 (Long-Short Alignment)，指出不同长度输入的输出分布一致性是长度泛化的关键因素，提出 Long-Short Misalignment 度量并将其作为训练正则项，在合成任务和自然语言任务上均显著提升长上下文建模能力。

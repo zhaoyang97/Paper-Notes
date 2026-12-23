@@ -13,13 +13,17 @@ tags:
   - "内容溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watermarking Diffusion Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3aBWTYGcaT](https://openreview.net/forum?id=3aBWTYGcaT)  
 **代码**: 有（论文提供，OpenReview 链接内）  
 **领域**: AI安全 / 水印溯源 / 扩散语言模型  
-**关键词**: 扩散语言模型, 文本水印, Red-Green 水印, 约束优化, 内容溯源
+**关键词**: 扩散语言模型, 文本水印, Red-Green 水印, 约束优化, 内容溯源  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_safety/watermarking_diffusion_language_models/)  
 
 ## 一句话总结
 本文提出第一个为扩散语言模型（DLM）量身定制的文本水印：把"按上下文哈希染色加权"的 Red-Green 水印写成一个全序列约束优化问题，从而即使某个 token 的上下文尚未解掩码，也能"在上下文哈希的期望意义下"对它加水印，在保持检测器完全不变的前提下做到 >99% 真阳率、几乎不损质量。

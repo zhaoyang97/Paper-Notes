@@ -13,13 +13,17 @@ tags:
   - "零空间投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Semantic Tree Anchoring for CLIP-based Class-Incremental Learning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.15633](https://arxiv.org/abs/2511.15633)  
 **代码**: [https://github.com/LAMDA-CL/NeurIPS2026-HASTEN](https://github.com/LAMDA-CL/NeurIPS2026-HASTEN)  
 **领域**: 多模态 VLM  
-**关键词**: 类增量学习、视觉语言模型、双曲空间、语义层级树、零空间投影
+**关键词**: 类增量学习、视觉语言模型、双曲空间、语义层级树、零空间投影  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/](https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/)  
 
 ## 一句话总结
 针对基于 CLIP 的类增量学习缺乏显式语义层次建模导致细粒度特征漂移与灾难性遗忘的问题，Hasten 利用动态构建的语义层级树在双曲洛伦兹流形中建立偏序锥约束与对比锚定，并借助历史协方差特征近似零空间投影冻结共享映射层的旧任务响应，在九大基准上显著降低特征漂移与遗忘率。

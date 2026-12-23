@@ -13,6 +13,9 @@ tags:
   - "压力测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stress-Testing Emotional Support Models: Moving from Homogeneous to Diverse Help Seekers
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM 其他  
 **关键词**: 情感支持模型, 求助者模拟, 可控评测, MoE路由, 压力测试  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/](https://papernotes.org/ACL2026/llm_nlp/stress-testing_emotional_support_models_moving_from_homogeneous_to_diverse_help_/)  
 
 ## 一句话总结
 这篇论文用 Reddit 情感支持对话构造九维求助者画像，并用带行为路由的 LoRA-MoE 训练可控求助者模拟器，从而让情感支持模型在更真实、更困难、更多样的人群上接受交互式压力测试。

@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPRet: A Dataset, Benchmark, and Model for Retrieval in Competitive Programming
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12925](https://arxiv.org/abs/2505.12925)  
 **代码**: [https://github.com/coldchair/CPRet](https://github.com/coldchair/CPRet)  
 **领域**: AI安全  
-**关键词**: competitive programming retrieval, duplicate problem detection, embedding model, Group-InfoNCE, data contamination, benchmark
+**关键词**: competitive programming retrieval, duplicate problem detection, embedding model, Group-InfoNCE, data contamination, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/](https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/)  
 
 ## 一句话总结
 

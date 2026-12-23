@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRC: A Benchmark for Geolocation Reasoning Chains
 
 **会议**: ACL 2026  
 **arXiv**: [2601.21278](https://arxiv.org/abs/2601.21278)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: 多模态/地理定位  
-**关键词**: 地理定位, 推理链, VLM评估, GeoGuessr, 可解释性
+**关键词**: 地理定位, 推理链, VLM评估, GeoGuessr, 可解释性  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/](https://papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "3D高斯溅射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulat3D: Reconstructing Articulated Digital Twins From Monocular Videos with Geometric and Motion Constraints
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.11606](https://arxiv.org/abs/2603.11606)  
 **代码**: 未开源  
 **领域**: 3D视觉  
-**关键词**: 铰接物体重建, 数字孪生, 单目视频, 运动学约束, 3D高斯溅射
+**关键词**: 铰接物体重建, 数字孪生, 单目视频, 运动学约束, 3D高斯溅射  
+**网页版**: [https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/](https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/)  
 
 ## 一句话总结
 Articulat3D 提出一个两阶段优化框架，从单目随意拍摄视频中重建铰接物体的可交互数字孪生：第一阶段用低维运动基（motion bases）对 3D 点轨迹做结构化部分级运动分解，第二阶段用显式运动学基元（旋转/平移关节的轴、枢轴、逐帧标量）约束运动使其满足物理刚体规律，在合成和真实数据上均达到 SOTA 精度且无需静态预扫描。

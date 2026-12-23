@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Limits of Inference Scaling Through Resampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j8H84v6AZ1](https://openreview.net/forum?id=j8H84v6AZ1)  
 **代码**: https://github.com/benediktstroebl/inference-scaling-limits  
 **领域**: LLM推理  
-**关键词**: 推理扩展, 重采样, 不完美验证器, 假阳性, 测试时计算
+**关键词**: 推理扩展, 重采样, 不完美验证器, 假阳性, 测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/](https://papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/)  
 
 ## 一句话总结
 这篇论文从理论和实证两方面论证：当验证器不完美（单元测试覆盖不全、有非零假阳性率）时，靠"反复采样直到通过验证器"来扩展推理计算存在一个**无法逾越的准确率上限**——无论给弱模型多少计算预算，它都追不上一个足够强的模型的单次准确率，而且最优采样次数往往低到个位数。

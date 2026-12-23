@@ -13,13 +13,17 @@ tags:
   - "pretraining"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PonderLM: Pretraining Language Models to Ponder in Continuous Space
 
 **会议**: ICLR2026  
 **arXiv**: [2505.20674](https://arxiv.org/abs/2505.20674)  
 **代码**: 待确认  
 **领域**: 自监督  
-**关键词**: pondering, language model, continuous space, test-time compute, pretraining
+**关键词**: pondering, language model, continuous space, test-time compute, pretraining  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/](https://papernotes.org/ICLR2026/self_supervised/ponderlm_pretraining_language_models_to_ponder_in_continuous_space/)  
 
 ## 一句话总结
 提出 PonderLM，在预训练阶段引入"沉思"机制——将预测概率分布加权求和为连续嵌入后反复前向传播，无需标注数据或强化学习，使 2.8B 模型在 9 个下游任务上超越 6.9B 模型。

@@ -13,13 +13,17 @@ tags:
   - "特征归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing Relational Knowledge Recall in Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19934](https://arxiv.org/abs/2604.19934)  
 **代码**: [nicpopovic.com/publications/tracing](https://nicpopovic.com/publications/tracing)  
 **领域**: 可解释性 / 知识表示  
-**关键词**: 关系知识、注意力头归因、线性探针、知识回忆机制、特征归因
+**关键词**: 关系知识、注意力头归因、线性探针、知识回忆机制、特征归因  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/](https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/)  
 
 ## 一句话总结
 本文系统研究LLM在文本生成过程中回忆关系知识的内部机制，发现注意力头对残差流的逐头贡献（$\Delta_{att,h}$）是线性关系分类的最强特征（准确率达91%），并提出HeadScore和TokenScore两种探针归因方法来分解预测到注意力头和源token级别，揭示了探针精度与关系特异性、实体连通度及探针信号集中度之间的明确相关性。

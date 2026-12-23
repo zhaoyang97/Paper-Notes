@@ -13,13 +13,17 @@ tags:
   - "城市数字孪生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Olbedo: An Albedo and Shading Aerial Dataset for Large-Scale Outdoor Environments
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22025](https://arxiv.org/abs/2602.22025)  
 **代码**: [Project](https://gdaosu.github.io/olbedo/)  
 **领域**: 遥感  
-**关键词**: 内在图像分解, 反照率, 航拍数据集, 逆渲染, 城市数字孪生
+**关键词**: 内在图像分解, 反照率, 航拍数据集, 逆渲染, 城市数字孪生  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/](https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "mask decoder"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mosaic3D: Foundation Dataset and Model for Open-Vocabulary 3D Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.02548](https://arxiv.org/abs/2502.02548)  
 **代码**: [https://nvlabs.github.io/Mosaic3D/](https://nvlabs.github.io/Mosaic3D/)  
 **领域**: 3D表示与场景理解  
-**关键词**: open-vocabulary 3D segmentation, foundation model, contrastive learning, data engine, mask decoder
+**关键词**: open-vocabulary 3D segmentation, foundation model, contrastive learning, data engine, mask decoder  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/](https://papernotes.org/CVPR2025/3d_understanding/mosaic3d_foundation_dataset_and_model_for_open-vocabulary_3d_segmentation/)  
 
 ## 一句话总结
 

@@ -12,6 +12,9 @@ tags:
   - "上下文感知分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graphically Speaking: Unmasking Abuse in Social Media with Conversation Insights
 
 **会议**: ACL 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Célia Nouri, Jean-Philippe Cointet, Chloé Clavel
 **机构**: INRIA ALMAnaCH, Sciences Po médialab, Télécom Paris
 **领域**: 其他  
-**关键词**: 滥用语言检测, 图注意力网络, 对话上下文, Reddit, 上下文感知分类
+**关键词**: 滥用语言检测, 图注意力网络, 对话上下文, Reddit, 上下文感知分类  
+**网页版**: [https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/](https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator
 
 **会议**: ICML 2025  
 **arXiv**: [2412.12094](https://arxiv.org/abs/2412.12094)  
 **代码**: [项目主页](https://sepllm.github.io)  
 **领域**: 信号通信  
-**关键词**: 稀疏注意力, 分隔符压缩, KV缓存, 流式推理, 大语言模型
+**关键词**: 稀疏注意力, 分隔符压缩, KV缓存, 流式推理, 大语言模型  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/](https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/)  
 
 ## 一句话总结
 

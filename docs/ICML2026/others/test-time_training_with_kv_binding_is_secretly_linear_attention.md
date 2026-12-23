@@ -12,13 +12,17 @@ tags:
   - "架构简化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training with KV Binding Is Secretly Linear Attention
 
 **会议**: ICML 2026  
 **arXiv**: [2602.21204](https://arxiv.org/abs/2602.21204)  
 **代码**: https://research.nvidia.com/labs/sil/projects/tttla/ (有)  
 **领域**: 序列建模 / Transformer 替代 / 线性注意力  
-**关键词**: 测试时训练、TTT-KVB、线性注意力、并行化、架构简化
+**关键词**: 测试时训练、TTT-KVB、线性注意力、并行化、架构简化  
+**网页版**: [https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/](https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/)  
 
 ## 一句话总结
 本文用四个「记忆悖论」反例 + 一套严格的展开定理，证明带 KV-binding 内循环的 TTT（如 LaCT、ViTTT）即便用多层 MLP + 动量也只是「学到的线性注意力算子」，并据此把它简化、并行化为标准线性注意力，吞吐提升 4× 而性能几乎不掉。

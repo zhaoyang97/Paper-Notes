@@ -13,13 +13,17 @@ tags:
   - "反事实推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyEditBench: A Real-World Multi-Stage Benchmark for Physics-Aware Image Editing
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26551](https://arxiv.org/abs/2606.26551)  
 **代码**: [https://github.com/Previsior/PhyEditBench](https://github.com/Previsior/PhyEditBench) (有)  
 **领域**: 图像生成  
-**关键词**: 物理感知图像编辑, 基准测试, 视频生成模型, 测试时扩展, 反事实推理
+**关键词**: 物理感知图像编辑, 基准测试, 视频生成模型, 测试时扩展, 反事实推理  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/](https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/)  
 
 ## 一句话总结
 PhyEditBench 是首个专门评估指令式图像编辑模型物理推理能力的基准，包含 4 大类 12 子类的真实世界物理场景和反物理实例；同时提出训练无关的 PhyWorld 方法，将视频生成模型作为物理推理引擎，配合测试时扩展与 latent 压缩策略，在 5B 参数下超越多数开源编辑模型。

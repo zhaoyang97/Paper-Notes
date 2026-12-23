@@ -13,13 +13,17 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEEGNet: Hyperbolic Embeddings for EEG
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.03322](https://arxiv.org/abs/2601.03322)  
 **代码**: [GitHub](https://github.com/fightlesliefigt/HEEGNet)  
 **领域**: 脑机接口/几何深度学习  
-**关键词**: EEG, 双曲空间, 域适应, 层次结构, 脑机接口
+**关键词**: EEG, 双曲空间, 域适应, 层次结构, 脑机接口  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/](https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/)  
 
 ## 一句话总结
 首次系统验证EEG数据具有双曲性（层次结构），提出HEEGNet混合双曲网络架构，结合欧几里得编码器提取时空频谱特征和双曲编码器捕捉层次关系，配合创新的粗到细域适应策略(DSMDBN)，在视觉诱发电位、情感识别和颅内EEG多个跨域任务上达到SOTA。

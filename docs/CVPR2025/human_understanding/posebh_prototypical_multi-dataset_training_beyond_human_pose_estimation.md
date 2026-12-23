@@ -13,13 +13,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseBH: Prototypical Multi-Dataset Training Beyond Human Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.17475](https://arxiv.org/abs/2505.17475)  
 **代码**: [https://github.com/uyoung-jeong/PoseBH](https://github.com/uyoung-jeong/PoseBH)  
 **领域**: 人体理解 / 姿态估计  
-**关键词**: 多数据集训练, 关键点原型, 跨骨骼迁移, Sinkhorn聚类, 自监督
+**关键词**: 多数据集训练, 关键点原型, 跨骨骼迁移, Sinkhorn聚类, 自监督  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/)  
 
 ## 一句话总结
 

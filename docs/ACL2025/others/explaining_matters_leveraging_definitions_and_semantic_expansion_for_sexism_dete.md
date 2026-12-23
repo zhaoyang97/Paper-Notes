@@ -12,13 +12,17 @@ tags:
   - "集成学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Matters: Leveraging Definitions and Semantic Expansion for Sexism Detection
 
 **会议**: ACL 2025  
 **arXiv**: [2506.06238](https://arxiv.org/abs/2506.06238)  
 **代码**: 有 ([https://github.com/Sahrish42/explaining_matters_sexism_detection_acl2025](https://github.com/Sahrish42/explaining_matters_sexism_detection_acl2025))  
 **领域**: 其他  
-**关键词**: 性别歧视检测, 数据增强, 定义驱动, 语义扩展, 集成学习
+**关键词**: 性别歧视检测, 数据增强, 定义驱动, 语义扩展, 集成学习  
+**网页版**: [https://papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/](https://papernotes.org/ACL2025/others/explaining_matters_leveraging_definitions_and_semantic_expansion_for_sexism_dete/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "迷宫导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_Revisiting_the_Necessity_of_Lengthy_Chain-of-Thought_in_Vision-centric_Reasoning_Generalization_CVPR_2026_paper.html)  
 **代码**: https://github.com/RUCAIBox/Revisiting-Visual-CoT  
 **领域**: LLM推理 / 多模态VLM  
-**关键词**: 视觉链式推理, 视觉 CoT, 泛化, SFT-then-RL, 迷宫导航
+**关键词**: 视觉链式推理, 视觉 CoT, 泛化, SFT-then-RL, 迷宫导航  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/](https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/)  
 
 ## 一句话总结
 作者用可控的迷宫导航任务系统对比了语言 CoT、grounding CoT、视觉 CoT 三类「think with image」式监督格式，发现更长/更花哨的视觉 CoT 只能加快收敛、抬不高最终天花板，而**只保留最少 grounding 信息的极简 CoT（一条坐标路径）反而泛化最好**，提出「short is long」效应并给出构造可泛化视觉推理 SFT 数据的实操指南。

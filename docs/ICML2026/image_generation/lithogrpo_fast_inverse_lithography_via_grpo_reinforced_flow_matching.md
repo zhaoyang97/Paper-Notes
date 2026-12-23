@@ -13,13 +13,17 @@ tags:
   - "Shot Count"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LithoGRPO: Fast Inverse Lithography via GRPO Reinforced Flow Matching
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00228](https://arxiv.org/abs/2606.00228)  
 **代码**: https://github.com/laiyao1/LithoGRPO  
 **领域**: 科学计算 / 半导体制造 / Flow Matching / 强化学习  
-**关键词**: 逆光刻（ILT）、Rectified Flow、GRPO、不可微指标、Shot Count
+**关键词**: 逆光刻（ILT）、Rectified Flow、GRPO、不可微指标、Shot Count  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/](https://papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/)  
 
 ## 一句话总结
 LithoGRPO 把光刻掩模生成建模为以目标版图为条件的 rectified flow，并用 GRPO 强化学习微调，让一次前向就能同时优化 L2/PVB（可微）与 EPE/Shot（不可微）四类光刻指标，配合一个 130×–490× 加速的快速 shot-count 算法，在 LithoBench 上把综合排名从 5.6 拉到 4.3，单样本推理仅 0.1 s。

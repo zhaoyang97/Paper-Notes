@@ -13,13 +13,17 @@ tags:
   - "后验检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Provenance for Image Auto-Regressive Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qYu4wj7O3z](https://openreview.net/forum?id=qYu4wj7O3z)  
 **代码**: 待确认  
 **领域**: AIGC检测 / 数据溯源 / 图像自回归生成  
-**关键词**: 数据溯源, 图像自回归模型, 码本量化, 解码器逆映射, 后验检测
+**关键词**: 数据溯源, 图像自回归模型, 码本量化, 解码器逆映射, 后验检测  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/](https://papernotes.org/ICLR2026/aigc_detection/data_provenance_for_image_auto-regressive_generation/)  
 
 ## 一句话总结
 不改动生成过程、也不需要水印，仅凭"图像自回归模型（IAR）生成的图像在码本量化空间留下的特征"，本文用训练好的逆解码器 + QuantLoss/EncLoss 两个互补信号，对 VAR、RAR、LlamaGen、Infinity 等主流 IAR 实现近 100% TPR@1%FPR 的后验溯源检测。

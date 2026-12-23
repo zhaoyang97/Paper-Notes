@@ -13,13 +13,17 @@ tags:
   - "预训练退火"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WSM: Decay-free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（ICLR 2026 录用，缓存无 arXiv 号，⚠️ 链接以原文为准）  
 **代码**: 无（论文未公开）  
 **领域**: LLM效率 / 预训练优化  
-**关键词**: 学习率调度, checkpoint merging, 模型平均, decay-free, 预训练退火
+**关键词**: 学习率调度, checkpoint merging, 模型平均, decay-free, 预训练退火  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/](https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/)  
 
 ## 一句话总结
 WSM 把"学习率衰减"和"checkpoint 加权平均"从理论上画了等号——只要恒定学习率训练，再把最近若干个 checkpoint 按推导出的权重合并，就能模拟出余弦/线性/1-sqrt 等任意衰减曲线，从而彻底去掉训练中的 decay 阶段，并在 MATH/HumanEval/MMLU-Pro 等基准上稳定超过主流的 WSD 方案。

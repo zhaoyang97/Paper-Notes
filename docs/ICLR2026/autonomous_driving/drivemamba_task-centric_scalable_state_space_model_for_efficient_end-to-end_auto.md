@@ -13,6 +13,9 @@ tags:
   - "时空扫描"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveMamba: Task-Centric Scalable State Space Model for Efficient End-to-End Autonomous Driving
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / 端到端规划  
 **关键词**: 端到端自动驾驶, 状态空间模型, Mamba, 任务关系建模, 时空扫描  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/](https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/)  
 
 ## 一句话总结
 DriveMamba 抛弃传统端到端驾驶里"感知→预测→规划"的串行 Transformer 范式与昂贵的稠密 BEV 特征，把图像特征和各任务 query 全部稀疏化成 token，按 3D 空间位置排序后送进一个统一的 Mamba 解码器，用线性复杂度同时完成视图对应、任务关系建模与长时序融合，最小的 Tiny 版在 nuScenes 上把平均 L2 误差降到 0.44m、碰撞率 0.15%，并跑到 17.9 FPS（比 UniAD 快约 10 倍）。

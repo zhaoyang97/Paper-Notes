@@ -13,13 +13,17 @@ tags:
   - "数据混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildChat-50m: A Deep Dive Into the Role of Synthetic Data in Post-Training
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18511](https://arxiv.org/abs/2501.18511)  
 **代码**: [https://github.com/penfever/wildchat-50m](https://github.com/penfever/wildchat-50m)  
 **领域**: 模型压缩/LLM后训练  
-**关键词**: 合成数据, SFT, 数据生成模型, LLM后训练, 数据混合
+**关键词**: 合成数据, SFT, 数据生成模型, LLM后训练, 数据混合  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/](https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/)  
 
 ## 一句话总结
 

@@ -15,6 +15,9 @@ tags:
   - "universality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Algorithm Emulation in Fixed-Weight Transformers
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [MAGICS-LAB/algo_emu](https://github.com/MAGICS-LAB/algo_emu)  
 **领域**: 学习理论 / Transformer 表达力 / 上下文学习  
 **关键词**: in-context learning, softmax attention, algorithm emulation, prompt programming, universality  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/](https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/)  
 
 ## 一句话总结
 作者用构造性证明说明：**一个权重冻结的极简 softmax Transformer，仅靠改 prompt 就能模拟一大类算法**——单头单层注意力可逼近 $f(w^\top x-y)x$ 形式的算法（梯度下降、线性/岭回归等），而一个固定的两层注意力模块更进一步，能通过 prompt 把目标算法的权重编码进 token，从而"换 prompt 即换算法"，无需任何参数更新。

@@ -13,13 +13,17 @@ tags:
   - "模态偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeakerSleuth: Can Large Audio-Language Models Judge Speaker Consistency across Multi-turn Dialogues?
 
 **会议**: ACL 2026  
 **arXiv**: [2601.04029](https://arxiv.org/abs/2601.04029)  
 **代码**: [https://github.com/holi-lab/SpeakerSleuth](https://github.com/holi-lab/SpeakerSleuth)  
 **领域**: 音频语音  
-**关键词**: 大型音频语言模型, 说话人一致性, 多轮对话, 基准测试, 模态偏差
+**关键词**: 大型音频语言模型, 说话人一致性, 多轮对话, 基准测试, 模态偏差  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/](https://papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/)  
 
 ## 一句话总结
 

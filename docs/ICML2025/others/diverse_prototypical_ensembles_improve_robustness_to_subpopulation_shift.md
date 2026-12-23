@@ -13,13 +13,17 @@ tags:
   - "distribution robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Prototypical Ensembles Improve Robustness to Subpopulation Shift
 
 **会议**: ICML2025  
 **arXiv**: [2505.23027](https://arxiv.org/abs/2505.23027)  
 **代码**: [minhto2802/dpe4subpop](https://github.com/minhto2802/dpe4subpop)  
 **领域**: 其他  
-**关键词**: subpopulation shift, prototype classifier, ensemble diversity, worst-group accuracy, distribution robustness
+**关键词**: subpopulation shift, prototype classifier, ensemble diversity, worst-group accuracy, distribution robustness  
+**网页版**: [https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/](https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/)  
 
 ## 一句话总结
 

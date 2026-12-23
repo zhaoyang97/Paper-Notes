@@ -13,13 +13,17 @@ tags:
   - "共识聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Permutation-Consensus Listwise Judging for Robust Factuality Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2603.20562](https://arxiv.org/abs/2603.20562)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: LLM-as-a-Judge、事实性评估、位置偏差、排序鲁棒性、共识聚合
+**关键词**: LLM-as-a-Judge、事实性评估、位置偏差、排序鲁棒性、共识聚合  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/](https://papernotes.org/ACL2026/llm_safety/permutation-consensus_listwise_judging_for_robust_factuality_evaluation/)  
 
 ## 一句话总结
 PCFJudge 将候选答案顺序视为 listwise 事实性评估中的干扰变量，通过对同一候选集运行 7 种排列并聚合分数、排序、top-set 投票和校准不确定性，在 RewardBench 2 Factuality 上相对单次直接评审提升最高 7 个百分点。

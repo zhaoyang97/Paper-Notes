@@ -13,13 +13,17 @@ tags:
   - "块样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-Sample MAC-Bayes Generalization Bounds
 
 **会议**: ICLR2026  
 **arXiv**: [2602.12605](https://arxiv.org/abs/2602.12605)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: PAC-Bayes, MAC-Bayes, 泛化界, 信息论, 块样本
+**关键词**: PAC-Bayes, MAC-Bayes, 泛化界, 信息论, 块样本  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/](https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/)  
 
 ## 一句话总结
 提出块样本MAC-Bayes泛化界（mean approximately correct），将训练数据划分为J个块后用各块条件下的KL散度之和替代整体KL散度，在确定性学习算法（如均值估计）等原始PAC-Bayes界为空（vacuous）的场景下仍能给出有限、有意义的泛化误差界，并证明了该界的高概率版本在一般情况下不可行。

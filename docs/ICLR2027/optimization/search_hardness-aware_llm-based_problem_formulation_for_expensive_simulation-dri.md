@@ -13,12 +13,16 @@ tags:
   - "大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.21220](https://arxiv.org/abs/2607.21220)  
 **领域**: 优化/理论  
 **关键词**: 昂贵仿真优化, 自动问题建模, 搜索难度感知, 演化搜索, 大语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/](https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/)  
 
 ## 一句话总结
 本文提出搜索难度感知的 LLM 自动问题建模框架 SHA-PF，仅利用初始仿真数据识别稀有且具推进潜力的锚点状态，并通过 LLM 生成、语义修复与演化精炼离线搜索高搜索效率的优化建模，在多目标水文率定与五项昂贵天线设计任务上大幅减少了达到设计要求所需的仿真次数与耗时。

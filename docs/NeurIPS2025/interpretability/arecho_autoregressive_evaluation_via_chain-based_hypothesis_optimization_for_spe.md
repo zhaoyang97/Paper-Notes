@@ -13,13 +13,17 @@ tags:
   - "依赖建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARECHO: Autoregressive Evaluation via Chain-Based Hypothesis Optimization for Speech Multi-Metric Estimation
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24518](https://arxiv.org/abs/2505.24518)  
 **代码**: [https://github.com/ftshijt/espnet/tree/universa_plus](https://github.com/ftshijt/espnet/tree/universa_plus)  
 **领域**: 可解释性  
-**关键词**: 语音多指标评估, 自回归分类链, Token化, 置信度解码, 依赖建模
+**关键词**: 语音多指标评估, 自回归分类链, Token化, 置信度解码, 依赖建模  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/](https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/)  
 
 ## 一句话总结
 ARECHO 将语音多指标评估建模为链式自回归 token 预测任务——设计统一的语音信息 token 化管线处理 87 个异质指标（数值/类别/有界/无界），通过动态分类链显式捕捉指标间依赖关系（如可懂度-自然度相关性），配合两步置信度导向解码减少误差传播，在增强/生成/噪声三类语音评估中全面超越 UniVERSA 基线（Avg Test MSE 23.26 vs 96.99，-76%）。

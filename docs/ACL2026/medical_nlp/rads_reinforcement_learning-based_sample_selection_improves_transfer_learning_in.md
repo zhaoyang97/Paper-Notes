@@ -13,13 +13,17 @@ tags:
   - "临床NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADS: Reinforcement Learning-Based Sample Selection Improves Transfer Learning in Low-resource and Imbalanced Clinical Settings
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20256](https://arxiv.org/abs/2604.20256)  
 **代码**: [https://github.com/Wei-0808/RADS](https://github.com/Wei-0808/RADS)  
 **领域**: 医学NLP  
-**关键词**: 强化学习, 样本选择, 迁移学习, 类别不平衡, 临床NLP
+**关键词**: 强化学习, 样本选择, 迁移学习, 类别不平衡, 临床NLP  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/](https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/)  
 
 ## 一句话总结
 本文提出 RADS（Reinforcement Adaptive Domain Sampling），一种基于强化学习的样本选择策略，在极端低资源和类别不平衡的临床场景下，通过智能选择少量目标域样本进行标注和联合微调，显著提升跨域疾病检测的迁移效果。

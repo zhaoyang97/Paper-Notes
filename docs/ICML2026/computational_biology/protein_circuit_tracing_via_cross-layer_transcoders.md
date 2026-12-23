@@ -13,13 +13,17 @@ tags:
   - "steering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Circuit Tracing via Cross-layer Transcoders
 
 **会议**: ICML 2026  
 **arXiv**: [2602.12026](https://arxiv.org/abs/2602.12026)  
 **代码**: https://github.com/amirgroup-codes/ProtoMech  
 **领域**: 蛋白质语言模型 / 机械可解释性 / 电路发现 / 生物基础模型  
-**关键词**: pLM, ESM2, cross-layer transcoder, 电路追踪, steering
+**关键词**: pLM, ESM2, cross-layer transcoder, 电路追踪, steering  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/](https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/)  
 
 ## 一句话总结
 作者把 NLP 中的 cross-layer transcoder 搬到蛋白质语言模型 ESM2 上,提出 ProtoMech 框架以 < 1% 的稀疏潜变量电路恢复 79% 的下游性能,并能沿电路 steering 设计出高 fitness 的蛋白变体,在 70%+ 案例中击败基线。

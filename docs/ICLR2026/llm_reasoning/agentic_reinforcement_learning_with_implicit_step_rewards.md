@@ -13,13 +13,17 @@ tags:
   - "步骤级优势"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reinforcement Learning with Implicit Step Rewards
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ooROvpmxMV](https://openreview.net/forum?id=ooROvpmxMV)  
 **代码**: https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/CharacterRL-iStar  
 **领域**: LLM Agent / 强化学习 / 信用分配  
-**关键词**: agentic RL、隐式过程奖励、信用分配、多轮 DPO、步骤级优势
+**关键词**: agentic RL、隐式过程奖励、信用分配、多轮 DPO、步骤级优势  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/](https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/)  
 
 ## 一句话总结
 本文提出 iStar，一种面向 LLM 智能体多轮强化学习的通用信用分配策略：用一个**隐式过程奖励模型（PRM）**和策略模型交替优化，通过多轮 DPO 目标在线学出每一步动作的稠密奖励，再把步骤级优势和 episode 级优势相加去更新策略，在 WebShop、VisualSokoban 和开放式社交 SOTOPIA 上都拿到 SOTA，且样本效率与训练稳定性都更好。

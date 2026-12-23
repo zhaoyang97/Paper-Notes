@@ -13,13 +13,17 @@ tags:
   - "LLM自动评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuEst: Enhancing Estimates of Quantile-Based Distributional Measures Using Model Predictions
 
 **会议**: ICML 2025  
 **arXiv**: [2507.05220](https://arxiv.org/abs/2507.05220)  
 **代码**: [btleyre/quest](https://github.com/btleyre/quest)  
 **领域**: LLM/NLP  
-**关键词**: 分位数估计, 预测驱动推断, 置信区间, 分布度量, LLM自动评估
+**关键词**: 分位数估计, 预测驱动推断, 置信区间, 分布度量, LLM自动评估  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/](https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/)  
 
 ## 一句话总结
 

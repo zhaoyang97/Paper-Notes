@@ -13,13 +13,17 @@ tags:
   - "课程式采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAST: Topology-Aware Frequency-Domain Distribution Matching for Coreset Selection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_FAST_Topology-Aware_Frequency-Domain_Distribution_Matching_for_Coreset_Selection_CVPR_2026_paper.html)  
 **代码**: https://github.com/CAGResearch/FAST-Coreset-Selection  
 **领域**: 模型压缩 / 数据集压缩  
-**关键词**: coreset selection, 特征函数距离, 谱图论, 频域分布匹配, 课程式采样
+**关键词**: coreset selection, 特征函数距离, 谱图论, 频域分布匹配, 课程式采样  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/](https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/)  
 
 ## 一句话总结
 FAST 把"从大数据集挑出小核心子集"这件事重新表述为一个**谱图约束下的连续分布匹配优化**问题，用**特征函数距离（CFD）** 在频域逐阶匹配原数据集的全部矩信息，再靠拓扑约束把连续解拉回到真实离散样本上，不依赖任何代理 DNN，平均精度比 SOTA 高 9.12%，能耗降 96.57%、CPU 上 2.2× 加速。

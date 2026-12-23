@@ -13,13 +13,17 @@ tags:
   - "并行起草"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFlash: Block Diffusion for Flash Speculative Decoding
 
 **会议**: ICML 2026  
 **arXiv**: [2602.06036](https://arxiv.org/abs/2602.06036)  
 **代码**: https://dflash.z-lab.ai (有，含 GitHub + HuggingFace)  
 **领域**: LLM效率 / 推测解码 / 扩散语言模型  
-**关键词**: 推测解码, 块扩散, 草稿模型, KV 注入, 并行起草
+**关键词**: 推测解码, 块扩散, 草稿模型, KV 注入, 并行起草  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/](https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/)  
 
 ## 一句话总结
 DFlash 用一个轻量级的"块扩散"草稿模型替代 EAGLE-3 那种自回归草稿器，并通过把目标模型的多层 hidden features 作为 KV 注入到草稿模型每一层，在单次前向中并行起草整块 token，端到端最高拿到 6× 无损加速，比 EAGLE-3 再快 2.5× 左右。

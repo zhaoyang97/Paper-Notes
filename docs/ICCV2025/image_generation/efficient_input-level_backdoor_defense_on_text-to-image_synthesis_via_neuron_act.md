@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Input-Level Backdoor Defense on Text-to-Image Synthesis via Neuron Activation Variation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06453](https://arxiv.org/abs/2503.06453)  
 **代码**: [GitHub](https://github.com/zhaisf/NaviT2I)  
 **领域**: AI 安全/文生图后门防御  
-**关键词**: 后门防御, 文生图模型, 神经元激活变化, 输入级检测, Stable Diffusion
+**关键词**: 后门防御, 文生图模型, 神经元激活变化, 输入级检测, Stable Diffusion  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/](https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/)  
 
 ## 一句话总结
 NaviT2I 发现了文生图扩散模型中后门触发器导致的"早期步骤激活变化"（Early-step Activation Variation）现象，基于此提出了一种仅需分析第一步扩散迭代的高效输入级后门防御框架，在 8 种主流攻击上平均 AUROC 达 96.3%，耗时仅为已有方法的 3.8%~16.7%。

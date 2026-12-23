@@ -13,13 +13,17 @@ tags:
   - "贝叶斯校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Test-Time Adaptation via Dirichlet feature projection and GMM-Driven Inference for Motor Imagery EEG Decoding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VDg6Pv4S3v](https://openreview.net/forum?id=VDg6Pv4S3v)  
 **代码**: 待确认  
 **领域**: 测试时适应 / 自监督 / EEG 脑机接口  
-**关键词**: 测试时适应, EEG 运动想象, Dirichlet 分布, 高斯混合, 贝叶斯校准
+**关键词**: 测试时适应, EEG 运动想象, Dirichlet 分布, 高斯混合, 贝叶斯校准  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/](https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/)  
 
 ## 一句话总结
 BTTA-DG 把每条 EEG 试次的逐时刻预测序列压成一个 Dirichlet 参数向量，用历史试次拟合的 GMM 当似然、深度模型输出当先验，做一次无梯度的贝叶斯后验校准，在运动想象脑机接口的跨被试/跨 session 迁移上达到 SOTA 且实时（15.7 ms/试次）。

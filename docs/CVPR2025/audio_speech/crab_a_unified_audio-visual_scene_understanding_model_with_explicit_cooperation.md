@@ -13,6 +13,9 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Crab: A Unified Audio-Visual Scene Understanding Model with Explicit Cooperation
 
 **会议**: CVPR 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [GeWu-Lab/Crab](https://github.com/GeWu-Lab/Crab)  
 **机构**: 人民大学 / 清华大学 / 腾讯 PCG
 **领域**: 音频视觉理解 / 多模态学习  
-**关键词**: audio-visual understanding, 统一模型, interaction-aware LoRA, 指令微调, 多任务学习
+**关键词**: audio-visual understanding, 统一模型, interaction-aware LoRA, 指令微调, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/](https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/)  
 
 ## 一句话总结
 提出统一音视频场景理解模型 Crab，通过构建带显式推理过程的 AV-UIE 数据集（200K 样本）阐明跨任务协作关系，结合交互感知 LoRA（多头 LoRA）学习不同音视频交互模式，在多个任务上超越专用模型。

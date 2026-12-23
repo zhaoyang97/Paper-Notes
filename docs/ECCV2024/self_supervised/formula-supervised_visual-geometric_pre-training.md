@@ -13,13 +13,17 @@ tags:
   - "公式驱动监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formula-Supervised Visual-Geometric Pre-training (FSVGP)
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.13535](https://arxiv.org/abs/2409.13535)  
 **代码**: [https://ryosuke-yamada.github.io/fdsl-fsvgp/](https://ryosuke-yamada.github.io/fdsl-fsvgp/) (项目页面)  
 **领域**: 自监督学习  
-**关键词**: 视觉-几何表征学习, 合成数据预训练, 分形几何, 统一Transformer, 公式驱动监督学习
+**关键词**: 视觉-几何表征学习, 合成数据预训练, 分形几何, 统一Transformer, 公式驱动监督学习  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/](https://papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/)  
 
 ## 一句话总结
 

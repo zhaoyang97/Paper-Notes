@@ -13,13 +13,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Sinks Help or Hurt: Unified Framework for Attention Sink in Large Vision-Language Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.03316](https://arxiv.org/abs/2604.03316)  
 **代码**: [https://github.com/JH-GEECS/lsg_public](https://github.com/JH-GEECS/lsg_public) (待发布)  
 **领域**: 多模态VLM  
-**关键词**: 注意力汇聚 (attention sink)、视觉 token、可解释性、层级门控、LVLM
+**关键词**: 注意力汇聚 (attention sink)、视觉 token、可解释性、层级门控、LVLM  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/](https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/)  
 
 ## 一句话总结
 本文把大视觉语言模型里的"视觉注意力汇聚点"拆成来自视觉编码器的 V-sink 和在 LLM 深层新生的 L-sink 两类，揭示它们编码全局场景先验、有利于粗粒度推理却压制细粒度感知的双刃剑效应，并提出一个冻结主干、只训练轻量 MLP 的逐层门控 LSG，按输入和层深动态调整 sink 的 Key 缩放，在多模态 benchmark 上普遍涨点。

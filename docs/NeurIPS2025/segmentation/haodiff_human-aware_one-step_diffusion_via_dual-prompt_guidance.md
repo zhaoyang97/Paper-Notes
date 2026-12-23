@@ -13,13 +13,17 @@ tags:
   - "分类器自由引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAODiff: Human-Aware One-Step Diffusion via Dual-Prompt Guidance
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19742](https://arxiv.org/abs/2505.19742)  
 **代码**: [有](https://github.com/gobunu/HAODiff)  
 **领域**: 分割  
-**关键词**: 人体图像复原, 运动模糊, 单步扩散, 双提示引导, 分类器自由引导
+**关键词**: 人体图像复原, 运动模糊, 单步扩散, 双提示引导, 分类器自由引导  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/](https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/)  
 
 ## 一句话总结
 

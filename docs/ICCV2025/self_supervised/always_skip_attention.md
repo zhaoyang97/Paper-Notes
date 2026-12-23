@@ -14,13 +14,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/always_skip_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/always_skip_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Always Skip Attention
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.01996](https://arxiv.org/abs/2505.01996)  
 **代码**: 暂无公开代码  
 **领域**: 自监督学习 / Vision Transformer / 理论分析  
-**关键词**: self-attention, skip connection, condition number, ill-conditioning, token graying, Vision Transformer
+**关键词**: self-attention, skip connection, condition number, ill-conditioning, token graying, Vision Transformer  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/always_skip_attention/](https://papernotes.org/ICCV2025/self_supervised/always_skip_attention/)  
 
 ## 一句话总结
 

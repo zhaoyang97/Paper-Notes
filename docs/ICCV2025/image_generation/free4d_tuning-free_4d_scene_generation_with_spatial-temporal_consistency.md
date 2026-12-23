@@ -13,13 +13,17 @@ tags:
   - "多视角视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free4D: Tuning-free 4D Scene Generation with Spatial-Temporal Consistency
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.20785](https://arxiv.org/abs/2503.20785)  
 **代码**: [GitHub](https://free4d.github.io/)  
 **领域**: 4D场景生成/扩散模型  
-**关键词**: 4D生成, 免微调, 时空一致性, 4D高斯溅射, 多视角视频生成
+**关键词**: 4D生成, 免微调, 时空一致性, 4D高斯溅射, 多视角视频生成  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/](https://papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/)  
 
 ## 一句话总结
 

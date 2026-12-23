@@ -13,13 +13,17 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Fails Where Step Flow Breaks
 
 **会议**: ACL 2026  
 **arXiv**: [2604.06695](https://arxiv.org/abs/2604.06695)  
 **代码**: [GitHub](https://github.com/XiaoyuXu-Vincent/step-saliency)  
 **领域**: 可解释性  
-**关键词**: 推理模型可解释性, 信息流分析, 测试时干预, 注意力机制, 思维链
+**关键词**: 推理模型可解释性, 信息流分析, 测试时干预, 注意力机制, 思维链  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/](https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/)  
 
 ## 一句话总结
 提出 Step-Saliency 诊断工具发现大推理模型中两种深度相关的信息流失败模式（Shallow Lock-in 和 Deep Decay），并设计 StepFlow 测试时干预方法在不重训练的情况下修复信息传播、提升推理准确率。

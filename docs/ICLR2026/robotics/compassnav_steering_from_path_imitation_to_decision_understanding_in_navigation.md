@@ -14,6 +14,9 @@ tags:
   - "Object-Goal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompassNav: Steering From Path Imitation to Decision Understanding In Navigation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://linengcs.github.io/CompassNav](https://linengcs.github.io/CompassNav)  
 **领域**: 具身导航 / 视觉语言模型 / 强化微调  
 **关键词**: Goal Navigation, LVLM, Decision Understanding, GRPO, Reward Design, Object-Goal  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/](https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/)  
 
 ## 一句话总结
 CompassNav 把目标导航的训练范式从"模仿单条专家轨迹"转向"决策理解"——用 A\* 测地距离给每一步的所有候选动作打分构造稠密监督，再配一个 gap-aware 混合奖励做 GRPO 微调，让 7B 的 Qwen2.5-VL 学会评估"每个走法相对优劣"，在 HM3D/MP3D 上超过 GPT-4o 甚至 o4-mini。

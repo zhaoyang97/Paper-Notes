@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM4D: Segment Anything in Camera and LiDAR Streams
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21547](https://arxiv.org/abs/2506.21547)  
 **代码**: [SAM4D-Project.github.io](https://SAM4D-Project.github.io)  
 **领域**: 自动驾驶  
-**关键词**: 多模态分割, 基础模型, 相机-LiDAR融合, 时序分割, SAM
+**关键词**: 多模态分割, 基础模型, 相机-LiDAR融合, 时序分割, SAM  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/](https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/)  
 
 ## 一句话总结
 

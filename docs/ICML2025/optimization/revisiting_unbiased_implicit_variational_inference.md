@@ -13,13 +13,17 @@ tags:
   - "score gradient"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Unbiased Implicit Variational Inference
 
 **会议**: ICML2025  
 **arXiv**: [2506.03839](https://arxiv.org/abs/2506.03839)  
 **代码**: 待确认  
 **领域**: 变分推断 / 优化  
-**关键词**: 半隐式变分推断, 重要性采样, 条件归一化流, 路径梯度估计器, score gradient
+**关键词**: 半隐式变分推断, 重要性采样, 条件归一化流, 路径梯度估计器, score gradient  
+**网页版**: [https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/](https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/)  
 
 ## 一句话总结
 

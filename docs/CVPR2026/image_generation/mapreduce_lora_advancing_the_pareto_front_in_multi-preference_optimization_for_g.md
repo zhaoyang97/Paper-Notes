@@ -15,13 +15,17 @@ tags:
   - "text-to-video"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models
 
 **会议**: CVPR2026  
 **arXiv**: [2511.20629](https://arxiv.org/abs/2511.20629)  
 **代码**: [https://github.com/SHI-Labs/MapReduce-LoRA](https://github.com/SHI-Labs/MapReduce-LoRA)  
 **领域**:图像生成  
-**关键词**: multi-preference optimization, LoRA merging, Pareto front, alignment tax, RLHF, text-to-image, text-to-video
+**关键词**: multi-preference optimization, LoRA merging, Pareto front, alignment tax, RLHF, text-to-image, text-to-video  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/](https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/)  
 
 ## 一句话总结
 提出 MapReduce LoRA 和 RaTE 两种互补方法来推进多偏好优化的 Pareto 前沿：前者通过"Map（并行训偏好专家）+ Reduce（迭代合并）"的策略渐进推进 Pareto 前沿；后者通过学习奖励感知的 token embedding 实现推理时可组合的偏好控制。

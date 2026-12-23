@@ -13,13 +13,17 @@ tags:
   - "分布匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameterization-Based Dataset Distillation of 3D Point Clouds through Learnable Shape Morphing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qe7dKZOtWM](https://openreview.net/forum?id=Qe7dKZOtWM)  
 **代码**: https://github.com/yimjae0/3DDP  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、3D点云、参数化、形状变形、分布匹配
+**关键词**: 数据集蒸馏、3D点云、参数化、形状变形、分布匹配  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/](https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/)  
 
 ## 一句话总结
 本文首次把"蒸馏数据集参数化"（DDP）思想引入 3D 点云数据集蒸馏：用多个低分辨率锚点（anchor）加可学习权重的凸组合形状变形，在相同存储预算下生成数量更多、更多样的合成样本，并配上一致性感知（uniformity-aware）的匹配损失，在 5 个标准 3D 基准上大幅超过现有蒸馏方法。

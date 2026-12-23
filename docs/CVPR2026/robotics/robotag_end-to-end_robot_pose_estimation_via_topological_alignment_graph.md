@@ -13,13 +13,17 @@ tags:
   - "无标注对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboTAG: End-to-end Robot Pose Estimation via Topological Alignment Graph
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RoboTAG_End-to-end_Robot_Pose_Estimation_via_Topological_Alignment_Graph_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能  
-**关键词**: 机器人位姿估计, 3D先验, 拓扑对齐图, 跨维一致性监督, 无标注对齐
+**关键词**: 机器人位姿估计, 3D先验, 拓扑对齐图, 跨维一致性监督, 无标注对齐  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/](https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/)  
 
 ## 一句话总结
 针对单目 RGB 机器人位姿估计高度依赖标注、且把 3D 问题压成 2D 而丢掉空间先验的痛点，RoboTAG 把相机-机器人系统的各个状态变量组织成一张含 2D 分支与 3D 分支的"拓扑对齐图"，在图里找出若干"闭环"施加 2D-3D 一致性监督，使两条骨干网络协同进化，从而能利用无标注野外图像训练，在 DREAM 的 9 个基准上 5 个达到 SOTA、平均 AUC 76.9%。

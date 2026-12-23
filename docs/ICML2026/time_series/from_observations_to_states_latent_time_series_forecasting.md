@@ -13,13 +13,17 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Observations to States: Latent Time Series Forecasting
 
 **会议**: ICML 2026  
 **arXiv**: [2602.00297](https://arxiv.org/abs/2602.00297)  
 **代码**: https://github.com/Muyiiiii/LatentTSF (有)  
 **领域**: 时序预测 / 表示学习  
-**关键词**: 时序预测、潜状态空间、Latent Chaos、表示对齐、互信息
+**关键词**: 时序预测、潜状态空间、Latent Chaos、表示对齐、互信息  
+**网页版**: [https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/)  
 
 ## 一句话总结
 作者发现现有 TSF 模型即使预测精度高，其潜空间也常常是"时间错乱"的（Latent Chaos）；他们提出 LatentTSF——先用 AutoEncoder 把观察压到一个高维潜状态空间，然后让任何主流 backbone 在这个空间内做未来预测（Pred + Align 双损失），最后再解码回观察空间——在 6 个标准 benchmark 上稳定降 MSE/MAE，并恢复了潜表征的时间局部性和频谱结构。

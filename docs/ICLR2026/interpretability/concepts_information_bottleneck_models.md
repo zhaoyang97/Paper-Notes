@@ -12,13 +12,17 @@ tags:
   - "概念泄漏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concepts' Information Bottleneck Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.14626](https://arxiv.org/abs/2602.14626)  
 **代码**: 有（论文中提到）  
 **领域**: 可解释性  
-**关键词**: 概念瓶颈模型, 信息瓶颈, 可解释性, 正则化, 概念泄漏
+**关键词**: 概念瓶颈模型, 信息瓶颈, 可解释性, 正则化, 概念泄漏  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/](https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/)  
 
 ## 一句话总结
 在概念瓶颈模型(CBM)的概念层引入信息瓶颈(IB)正则化，通过惩罚 I(X;C) 同时保留 I(C;Y) 来学习最小充分概念表示，在六个CBM变体和三个基准上一致提升预测性能和概念干预可靠性。

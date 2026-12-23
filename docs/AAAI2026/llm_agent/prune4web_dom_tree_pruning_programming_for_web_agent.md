@@ -13,6 +13,9 @@ tags:
   - "评分函数生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune4Web: DOM Tree Pruning Programming for Web Agent
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent / Web Agent / DOM处理  
 **关键词**: DOM树剪枝, 编程式过滤, Web Agent, 元素定位, 评分函数生成  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/](https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/)  
 
 ## 一句话总结
 提出 Prune4Web，通过"LLM 生成评分函数参数 + 固定启发式模板执行"的编程式 DOM 剪枝方法实现 25-50 倍候选元素缩减：三阶段 pipeline（Planner 分解子任务 → Programmatic Filter 生成评分函数剪枝 DOM → Grounder 执行操作），3B 模型在 Multimodal-Mind2Web 上达到 52.4% Step SR（超越所有同参数量基线甚至部分 9.6B/32B 模型），低级 grounding 准确率从 46.8% 提升至 88.28%。

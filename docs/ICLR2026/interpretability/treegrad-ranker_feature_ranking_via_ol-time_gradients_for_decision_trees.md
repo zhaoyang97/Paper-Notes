@@ -13,13 +13,17 @@ tags:
   - "数值稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeGrad-Ranker: Feature Ranking via O(L)-Time Gradients for Decision Trees
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OcMeNbkN13](https://openreview.net/forum?id=OcMeNbkN13)  
 **代码**: https://github.com/watml/TreeGrad  
 **领域**: 可解释性 / 特征归因 / 决策树  
-**关键词**: 特征排序, Shapley 值, 概率值, 多线性扩展, 数值稳定性
+**关键词**: 特征排序, Shapley 值, 概率值, 多线性扩展, 数值稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/](https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/)  
 
 ## 一句话总结
 针对决策树的特征排序，作者先从理论上证明 Shapley/Banzhaf 这类"概率值"在优化 insertion/deletion 真正对应的联合目标时不比随机猜更好，进而提出在多线性扩展上做 $O(L)$ 时间梯度计算的 TreeGrad，并据此构造直接优化联合目标的 TreeGrad-Ranker，以及数值稳定的 TreeGrad-Shap，在 insertion/deletion 指标上显著超过概率值基线。

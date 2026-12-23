@@ -13,13 +13,17 @@ tags:
   - "knowledge sharing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients
 
 **会议**: ICLR2026  
 **arXiv**: [2506.11024](https://arxiv.org/abs/2506.11024)  
 **代码**: [https://github.com/snumprlab/fedmosaic](https://github.com/snumprlab/fedmosaic)  
 **领域**: 安全  
-**关键词**: personalized federated learning, LoRA, model heterogeneity, multimodal, knowledge sharing
+**关键词**: personalized federated learning, LoRA, model heterogeneity, multimodal, knowledge sharing  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/](https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/)  
 
 ## 一句话总结
 提出 FedMosaic 框架解决个性化联邦学习中的双重异构问题：RELA 通过梯度相似度度量任务相关性实现定制化聚合（解决数据异构），Co-LoRA 通过维度不变的 $P \in \mathbb{R}^{r \times r}, Q \in \mathbb{R}^r$ 模块实现跨异构架构（如 Llama vs Qwen）的知识共享（解决模型异构），在新提出的 40 任务多模态 PFL benchmark DRAKE 上大幅超越 SOTA。

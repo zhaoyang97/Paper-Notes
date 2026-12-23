@@ -13,13 +13,17 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.01570](https://arxiv.org/abs/2604.01570)  
 **代码**: 无  
 **领域**: 机器人操作 / VLA 微调  
-**关键词**: VLA微调, 可行动作邻域, 高斯正则化, 强化微调, 样本效率
+**关键词**: VLA微调, 可行动作邻域, 高斯正则化, 强化微调, 样本效率  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/](https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/)  
 
 ## 一句话总结
 提出可行动作邻域（FAN）正则化器，将 VLA 模型的输出分布塑造为与物理动作容差匹配的高斯形状，在 SFT 和 RFT 两种微调范式下均显著提升成功率、泛化性和样本效率（RFT 仅需 1/3 训练步数达到 90% 成功率）。

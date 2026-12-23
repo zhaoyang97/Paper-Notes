@@ -13,13 +13,17 @@ tags:
   - "label efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Up Active Testing to Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.09093](https://arxiv.org/abs/2508.09093)  
 **代码**: [GitHub](https://github.com/gabrielleberrada/scaling-up-active-testing)  
 **领域**: LLM/NLP  
-**关键词**: active testing, LLM evaluation, risk estimation, surrogate model, label efficiency
+**关键词**: active testing, LLM evaluation, risk estimation, surrogate model, label efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/)  
 
 ## 一句话总结
 通过三项关键简化——用 in-context learning 构建固定代理模型、使用小代理模型评估大目标模型、无需目标模型预测进行数据采集——将 active testing 扩展到 LLM，风险估计误差比随机采样降低 25%-80%。

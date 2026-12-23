@@ -14,6 +14,9 @@ tags:
   - "political bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algorithmic Fidelity of Large Language Models in Generating Synthetic German Public Opinions: A Case Study
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [soda-lmu/llm-opinion-german](https://github.com/soda-lmu/llm-opinion-german)  
 **机构**: LMU Munich, Munich Center for Machine Learning, University of Maryland
 **领域**: LLM/NLP  
-**关键词**: algorithmic fidelity, opinion simulation, persona prompting, German survey, Jensen-Shannon distance, political bias
+**关键词**: algorithmic fidelity, opinion simulation, persona prompting, German survey, Jensen-Shannon distance, political bias  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/](https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/)  
 
 ## 一句话总结
 

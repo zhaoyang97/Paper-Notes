@@ -13,6 +13,9 @@ tags:
   - "超点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Vocabulary 3D Scene Understanding via Geometry Guided Self-Distillation
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Wang-pengfei/GGSD)  
 **领域**: 3D表示与场景理解  
 **关键词**: 开放词汇3D场景理解, 自蒸馏, 几何先验, 知识蒸馏, 超点  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/](https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)  
 
 ## 一句话总结
 

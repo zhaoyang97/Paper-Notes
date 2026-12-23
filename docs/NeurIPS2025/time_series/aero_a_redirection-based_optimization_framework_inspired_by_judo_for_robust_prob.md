@@ -13,13 +13,17 @@ tags:
   - "分位数回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AERO: A Redirection-Based Optimization Framework Inspired by Judo for Robust Probabilistic Forecasting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02415](https://arxiv.org/abs/2506.02415)  
 **代码**: 无  
 **领域**: 优化 / 时间序列预测  
-**关键词**: 梯度重定向, 对抗优化, 能量守恒, 概率预测, 分位数回归
+**关键词**: 梯度重定向, 对抗优化, 能量守恒, 概率预测, 分位数回归  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/](https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/)  
 
 ## 一句话总结
 AERO提出受柔道"借力重定向"启发的优化范式，尝试将对抗扰动重定向为有利的优化信号而非直接抵抗，理论上通过15条公理和4个定理构建了基于能量守恒的梯度重定向系统，但实际实现大幅简化为带高斯噪声注入的动量SGD，仅在一个私有太阳能价格预测数据集上进行了无基线对比的验证。

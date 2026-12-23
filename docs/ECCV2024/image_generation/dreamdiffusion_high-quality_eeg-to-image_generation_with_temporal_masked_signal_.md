@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamDiffusion: High-Quality EEG-to-Image Generation with Temporal Masked Signal Modeling and CLIP Alignment
 
 **会议**: ECCV 2024  
 **arXiv**: [2306.16934](https://arxiv.org/abs/2306.16934)  
 **代码**: [https://github.com/bbaaii/DreamDiffusion](https://github.com/bbaaii/DreamDiffusion)  
 **领域**: 扩散模型 / 脑机接口  
-**关键词**: EEG信号生成图像、脑信号解码、时序掩码预训练、CLIP对齐、Stable Diffusion
+**关键词**: EEG信号生成图像、脑信号解码、时序掩码预训练、CLIP对齐、Stable Diffusion  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/](https://papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)  
 
 ## 一句话总结
 

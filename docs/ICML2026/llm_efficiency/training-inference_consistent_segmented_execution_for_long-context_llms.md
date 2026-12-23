@@ -13,13 +13,17 @@ tags:
   - "KV 缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Inference Consistent Segmented Execution for Long-Context LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.11744](https://arxiv.org/abs/2605.11744)  
 **代码**: 论文中提到「Our code is available at: link」，未给出明确仓库地址  
 **领域**: LLM 效率 / 长上下文建模  
-**关键词**: 长上下文、分段执行、训练-推理一致、TBPTT、KV 缓存
+**关键词**: 长上下文、分段执行、训练-推理一致、TBPTT、KV 缓存  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/](https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/)  
 
 ## 一句话总结
 本文提出一套训练与推理共享完全相同的分段前向执行语义的长上下文 LLM 框架：跨段只保留固定长度的可微分 KV 尾部 + 一条仅前向的检索旁路，在 LLaMA2-7B 32K/80K 上以约 $6\times$ 更低的 prefill 峰值显存达到与全注意力可比甚至更好的 LongBench/RULER 表现。

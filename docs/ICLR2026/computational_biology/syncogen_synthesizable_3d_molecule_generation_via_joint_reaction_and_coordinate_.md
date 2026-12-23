@@ -13,13 +13,17 @@ tags:
   - "药物发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.11818](https://arxiv.org/abs/2507.11818)  
 **代码**: [GitHub](https://github.com/andreirekesh/SynCoGen)  
 **领域**: 医学图像/分子生成  
-**关键词**: 可合成分子生成, 3D构象生成, 掩码图扩散, 流匹配, 药物发现
+**关键词**: 可合成分子生成, 3D构象生成, 掩码图扩散, 流匹配, 药物发现  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/](https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/)  
 
 ## 一句话总结
 

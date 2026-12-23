@@ -13,13 +13,17 @@ tags:
   - "摊销条件生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Diffusion-based Generation for Multi-channel Biological Data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=t7wIerUT2E](https://openreview.net/forum?id=t7wIerUT2E)  
 **代码**: https://github.com/tansey-lab/MCD  
 **领域**: 扩散模型 / 计算生物学  
-**关键词**: 多通道扩散、空间组学补全、随机通道掩码、通道注意力、摊销条件生成
+**关键词**: 多通道扩散、空间组学补全、随机通道掩码、通道注意力、摊销条件生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/](https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/)  
 
 ## 一句话总结
 本文提出多通道扩散框架 MCD，用"随机通道掩码训练 + 多分辨率空间条件注入 + 双重通道注意力"让单个扩散模型能在任意"已观测/缺失通道"组合下补全完整通道面板，在空间蛋白组学、单细胞基因到蛋白翻译、MRI 缺失模态合成上都拿到 SOTA。

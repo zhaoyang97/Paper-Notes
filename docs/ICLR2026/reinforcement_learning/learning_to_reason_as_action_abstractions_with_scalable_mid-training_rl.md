@@ -15,6 +15,9 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason as Action Abstractions with Scalable Mid-Training RL
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / LLM Mid-Training  
 **关键词**: mid-training, 动作抽象, 时间抽象 (options), 自监督 RL, EM, RLVR, 代码生成  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/)  
 
 ## 一句话总结
 本文首次从理论上刻画了"中训练 (mid-training) 如何塑造后训练 RL"，指出有效的中训练应在**时间动作抽象 (temporal action abstraction)** 而非原始 token 空间中学习，并据此提出 RA3——一个用自监督 RL 发现潜在推理结构、再 SFT 回灌的可扩展中训练算法。

@@ -14,6 +14,9 @@ tags:
   - "BFCL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-Research-Tool-N1: Exploring Tool-Using Language Models with Reinforced Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（NVIDIA）  
 **领域**: LLM Agent / 工具调用 / 强化学习  
 **关键词**: 工具调用, 规则化强化学习, GRPO, 推理, 二元奖励, BFCL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/](https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/)  
 
 ## 一句话总结
 用一个只看「格式是否合规 + 工具调用是否精确匹配」的二元奖励做 R1 风格 GRPO 训练，无需任何蒸馏推理轨迹，就把 Qwen2.5-7B/14B 训成超过 GPT-4o 的工具调用推理模型。

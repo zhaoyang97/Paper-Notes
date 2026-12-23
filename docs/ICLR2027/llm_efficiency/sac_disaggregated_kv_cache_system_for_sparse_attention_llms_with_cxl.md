@@ -13,13 +13,17 @@ tags:
   - "解耦架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.19746](https://arxiv.org/abs/2606.19746)  
 **OpenReview**: [https://openreview.net/forum?id=KIsuZ4ObE5](https://openreview.net/forum?id=KIsuZ4ObE5)  
 **领域**: LLM 效率  
-**关键词**: 稀疏注意力、KV 缓存、CXL 池化内存、长上下文推理、解耦架构
+**关键词**: 稀疏注意力、KV 缓存、CXL 池化内存、长上下文推理、解耦架构  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/](https://papernotes.org/ICLR2027/llm_efficiency/sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl/)  
 
 ## 一句话总结
 本文提出 SAC，首个面向稀疏注意力大语言模型的 CXL 解耦 KV 缓存系统，利用 CXL 缓存行粒度的 load/store 内存语义在解码阶段按需实时拉取每层 top-$k$ KV 条目，在 DeepSeek-V3.2 上相比 RDMA 内存池基线实现 2.1× 吞吐提升、9.7× TTFT 降低与 1.8× TBT 降低。

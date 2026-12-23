@@ -13,13 +13,17 @@ tags:
   - "USPTO-50K"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RETROSPECT: RETROsynthesis via Sequential Prediction, and Chemically Transformed-ranking
 
 **会议**: ICML2026  
 **arXiv**: [2606.07181](https://arxiv.org/abs/2606.07181)  
 **代码**: 待确认  
 **领域**: 计算生物 / 计算化学 / 逆合成预测  
-**关键词**: 单步逆合成, SMILES 增强, Transformer 生成器, LambdaMART 重排, USPTO-50K
+**关键词**: 单步逆合成, SMILES 增强, Transformer 生成器, LambdaMART 重排, USPTO-50K  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/](https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/)  
 
 ## 一句话总结
 把单步逆合成拆成"提议（proposal）+ 选择（selection）"两个独立模块——用一个强化训练的单模型 ChemAlign Transformer 生成候选前驱体，再用 LambdaMART 对合并去重后的候选池做学习排序重排，在 USPTO-50K 上单模型 top-1 达 55.00%、重排后 59.4%，并诚实地拆清了"重排增益主要来自哪些特征"。

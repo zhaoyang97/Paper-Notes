@@ -15,13 +15,17 @@ tags:
   - "regret 上界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Parametric Contextual Pricing with General Smoothness
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HhdNIrn7WJ](https://openreview.net/forum?id=HhdNIrn7WJ)  
 **代码**: 无  
 **领域**: 学习理论 / 在线学习 / 动态定价  
-**关键词**: 上下文定价, 半参数估计, β-Hölder 平滑, 局部多项式回归, regret 上界
+**关键词**: 上下文定价, 半参数估计, β-Hölder 平滑, 局部多项式回归, regret 上界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/](https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/)  
 
 ## 一句话总结
 针对"上下文 + 未知噪声分布"的动态定价问题，本文用「局部多项式回归 + 约束最小二乘 + 亚线性强制探索」拼出一个对任意平滑度 $\beta\ge 1$ 都成立的统一算法 LPSP，把 regret 上界做到 $\tilde O(T^{\frac{\beta+1}{2\beta+1}})$，一举统一并改进了此前 $\beta=1$ 的 $\tilde O(T^{2/3})$ 与 $\beta=2$ 的 $\tilde O(T^{3/5})$ 两个孤立结果。

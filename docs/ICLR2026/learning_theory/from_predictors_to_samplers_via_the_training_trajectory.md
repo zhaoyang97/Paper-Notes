@@ -18,6 +18,9 @@ tags:
   - "混合时间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Predictors to Samplers via the Training Trajectory
 
 **会议**: ICLR 2026  
@@ -25,6 +28,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 采样 / MCMC / 训练动力学  
 **关键词**: 训练轨迹退火, coarse-to-fine, 谱偏置, NTK, Boolean 函数, GWG, 混合时间  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/](https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/)  
 
 ## 一句话总结
 不训练任何额外生成模型，直接复用一个已训练预测器在**训练过程中留下的 checkpoint 序列**做"轨迹退火"MCMC——早期 checkpoint 自带 coarse-to-fine 的平滑、能快速混合，晚期 checkpoint 补细节，从而把崎岖 / needle 型 landscape 上原本指数级的采样混合时间压到近线性。

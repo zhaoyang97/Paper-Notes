@@ -13,13 +13,17 @@ tags:
   - "语义触发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATAAT: Adaptive Threat-Aware Adversarial Tuning Framework against Backdoor Attacks on Vision-Language-Action Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.08612](https://arxiv.org/abs/2605.08612)  
 **代码**: 无  
 **领域**: AI 安全 / 具身智能 / 后门攻击  
-**关键词**: VLA 后门, 梯度干涉, 正交解耦, 休眠神经元, 语义触发
+**关键词**: VLA 后门, 梯度干涉, 正交解耦, 休眠神经元, 语义触发  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/](https://papernotes.org/ACL2026/llm_safety/ataat_adaptive_threat-aware_adversarial_tuning_framework_against_backdoor_attack/)  
 
 ## 一句话总结
 ATAAT 首次系统揭示 VLA 后门难以注入的根因是「梯度干涉」（良性与后门梯度方向反向相消，相似度长期负相关 -0.4），并通过隐式正交扰动（数据投毒）和休眠神经元锚定（白盒微调）两条互补路径把目标攻击成功率推到 80%+，同时保持良性 SR 接近正常。

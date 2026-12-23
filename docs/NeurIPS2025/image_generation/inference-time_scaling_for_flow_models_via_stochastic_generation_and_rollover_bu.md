@@ -15,13 +15,17 @@ tags:
   - "FLUX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Scaling for Flow Models via Stochastic Generation and Rollover Budget Forcing
 
 **会议**: NeurIPS2025  
 **arXiv**: [2503.19385](https://arxiv.org/abs/2503.19385)  
 **代码**: [flow-inference-time-scaling](https://flow-inference-time-scaling.github.io/)  
 **领域**: 图像生成 / 推理时扩展  
-**关键词**: Flow Models, 推理时扩展, 粒子采样, SDE转换, 插值变换, Rollover Budget Forcing, FLUX
+**关键词**: Flow Models, 推理时扩展, 粒子采样, SDE转换, 插值变换, Rollover Budget Forcing, FLUX  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/](https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/)  
 
 ## 一句话总结
 

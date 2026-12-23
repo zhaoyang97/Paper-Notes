@@ -12,13 +12,17 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeRL: LLM Reinforcement Learning with On-Policy Tree Search
 
 **会议**: ACL 2025  
 **arXiv**: [2506.11902](https://arxiv.org/abs/2506.11902)  
 **代码**: [https://github.com/THUDM/TreeRL](https://github.com/THUDM/TreeRL)  
 **领域**: 强化学习  
-**关键词**: 树搜索, 强化学习, 过程监督, 熵引导分叉, LLM推理
+**关键词**: 树搜索, 强化学习, 过程监督, 熵引导分叉, LLM推理  
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/](https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/)  
 
 ## 一句话总结
 提出 TreeRL，将基于熵引导的树搜索（EPTree）直接集成到 LLM 的 on-policy 强化学习训练中，通过在高不确定性 token 处分叉来扩展推理路径多样性，并利用树结构提供的全局+局部优势作为过程监督信号，在数学和代码推理任务上超过传统的多链采样 RL。

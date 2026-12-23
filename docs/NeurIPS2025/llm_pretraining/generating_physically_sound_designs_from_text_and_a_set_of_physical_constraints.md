@@ -14,6 +14,9 @@ tags:
   - "3D printing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Physically Sound Designs from Text and a Set of Physical Constraints
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Gregory Barber, Todd C. Henry, Mulugeta A. Haile (DEVCOM Army Research Laboratory)
 **代码**: 无  
 **领域**: 生成式设计 / 拓扑优化 / 文本引导设计  
-**关键词**: topology optimization, CLIP, differentiable physics, text-informed design, structural optimization, 3D printing
+**关键词**: topology optimization, CLIP, differentiable physics, text-informed design, structural optimization, 3D printing  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/](https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/)  
 
 ## 一句话总结
 

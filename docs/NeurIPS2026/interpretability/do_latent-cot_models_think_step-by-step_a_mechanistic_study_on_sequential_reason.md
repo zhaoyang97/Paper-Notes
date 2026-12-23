@@ -13,13 +13,17 @@ tags:
   - "激活修补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00449](https://arxiv.org/abs/2602.00449)  
 **论文**: [arXiv](https://arxiv.org/abs/2602.00449)  
 **领域**: 大模型可解释性  
-**关键词**: 隐式思维链, 机械可解释性, 序列推理, 状态压缩, 激活修补
+**关键词**: 隐式思维链, 机械可解释性, 序列推理, 状态压缩, 激活修补  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/](https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/)  
 
 ## 一句话总结
 本文针对教师-学生自蒸馏隐式思维链模型（CODI），在具有严格基准真值中间态的序列多项式迭代任务上开展机械可解释性研究，揭示了短视野下的双流晚期融合机制与长视野下的晚期瓶颈压缩现象，并从任务代数可压缩性角度形式化解释了隐式逐步推理在素数模下崩溃的内在机理。

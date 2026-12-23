@@ -13,13 +13,17 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your ViT is Secretly an Image Segmentation Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19108](https://arxiv.org/abs/2503.19108)  
 **代码**: [https://www.tue-mps.org/eomt/](https://www.tue-mps.org/eomt/)  
 **领域**: 分割  
-**关键词**: Vision Transformer, 图像分割, 编码器唯一架构, 掩码退火, DINOv2
+**关键词**: Vision Transformer, 图像分割, 编码器唯一架构, 掩码退火, DINOv2  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/](https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/)  
 
 ## 一句话总结
 本文提出 Encoder-only Mask Transformer（EoMT），证明在大规模预训练与足够大的模型下，plain ViT 无需卷积适配器、像素解码器和 Transformer 解码器等任务特定组件即可完成高质量图像分割，同时速度快达 4 倍。

@@ -13,6 +13,9 @@ tags:
   - "模型多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-for-Many Personalized Federated Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/pgg3/FedFew  
 **领域**: 个性化联邦学习 / 多目标优化  
 **关键词**: 个性化联邦学习, 多目标优化, Pareto 最优, Tchebycheff 集合标量化, 模型多样性  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/](https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/)  
 
 ## 一句话总结
 把个性化联邦学习重构成"用 K 个共享模型服务 M 个客户端"（K≪M）的少对多多目标优化问题，并用可微的平滑 Tchebycheff 集合标量化（STCH-Set）联合训练这 K 个模型，只用 3 个模型就在视觉、NLP 和真实医学影像上稳定超过现有方法。

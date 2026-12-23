@@ -13,6 +13,9 @@ tags:
   - "biological foundation models"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TadA-Bench: A Million-Variant Benchmark for Future-Round Discovery Toward Agentic Protein Engineering
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（Hugging Face + GitHub）  
 **领域**: 蛋白工程 / AI for Science / 基准评测  
 **关键词**: protein engineering, directed evolution, future-round discovery, benchmark, biological foundation models  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/](https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/)  
 
 ## 一句话总结
 TadA-Bench 用 31 轮真实定向进化湿实验中的百万级 TadA 变体序列，把蛋白工程问题形式化为"用前若干轮排出后若干轮"的固定数据回放任务，并配套 Seq2Graph 图式标签统一管线，揭示了主流生物大模型在"未来轮发现"上严重失效。

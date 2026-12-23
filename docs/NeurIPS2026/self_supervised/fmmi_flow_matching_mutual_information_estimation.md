@@ -14,13 +14,17 @@ tags:
   - "高维统计依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMMI: Flow Matching Mutual Information Estimation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.08552](https://arxiv.org/abs/2511.08552)  
 **代码**: [https://github.com/pytorch-fmmi](https://github.com/pytorch-fmmi)  
 **领域**: 自监督学习  
-**关键词**: 互信息估计、流匹配、连续归一化流、O-信息、高维统计依赖
+**关键词**: 互信息估计、流匹配、连续归一化流、O-信息、高维统计依赖  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/](https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/)  
 
 ## 一句话总结
 FMMI 用流匹配学习联合分布与边缘分布乘积之间的速度场，再通过散度的期望估计互信息，无需逐条积分 ODE。论文另将同一思路用于多变量 O-信息估计。

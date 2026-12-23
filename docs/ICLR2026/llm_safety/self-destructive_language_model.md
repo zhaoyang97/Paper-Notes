@@ -13,13 +13,17 @@ tags:
   - "Hessian-free优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Destructive Language Model
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.12186](https://arxiv.org/abs/2505.12186)  
 **代码**: [https://github.com/ZJUWYH/seam](https://github.com/ZJUWYH/seam)  
 **领域**: LLM安全  
-**关键词**: 有害微调防御, 自毁模型, 梯度耦合, 对齐安全, Hessian-free优化
+**关键词**: 有害微调防御, 自毁模型, 梯度耦合, 对齐安全, Hessian-free优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_model/)  
 
 ## 一句话总结
 提出 Seam，通过耦合良性和有害数据的优化轨迹（使梯度方向相反），将 LLM 转变为"自毁模型"——在有害微调时自动触发灾难性性能崩溃，创造攻击者的两难困境：低强度攻击无效，高强度攻击导致模型报废。

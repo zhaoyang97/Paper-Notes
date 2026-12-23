@@ -13,6 +13,9 @@ tags:
   - "免排序渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Peeling for High-Fidelity Gaussian-Enhanced Surfel Rendering
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 重建与渲染  
 **关键词**: 新视角合成, 高斯泼溅, Surfel, Depth Peeling, 免排序渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/](https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/)  
 
 ## 一句话总结
 针对 Gaussian-Enhanced Surfels（GES）因硬深度测试导致的边界走样和 surfel/高斯无法联合优化两大问题，本文提出 DP-GES：给 surfel 加上半透明边界、用 3 层 depth peeling 求出每像素的精确遮挡顺序，从而让 3D 高斯仍能免排序泼溅却得到正确的透射率调制——既消除走样与 popping，又打通了 surfel 与高斯的可微联合优化，在多个数据集上以 472 FPS 取得与 SOTA 持平或更优的画质。

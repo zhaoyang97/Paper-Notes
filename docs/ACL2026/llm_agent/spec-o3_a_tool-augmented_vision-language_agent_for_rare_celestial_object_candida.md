@@ -13,13 +13,17 @@ tags:
   - "领域VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spec-o3: A Tool-Augmented Vision-Language Agent for Rare Celestial Object Candidate Identification
 
 **会议**: ACL 2026  
 **arXiv**: [2601.06498](https://arxiv.org/abs/2601.06498)  
 **代码**: [Project HomePage](https://github.com/jiaminghui/Spec-o3)  
 **领域**: LLM Agent  
-**关键词**: 工具增强智能体, 交错多模态思维链, 光谱检查, 强化学习, 领域VLM
+**关键词**: 工具增强智能体, 交错多模态思维链, 光谱检查, 强化学习, 领域VLM  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/](https://papernotes.org/ACL2026/llm_agent/spec-o3_a_tool-augmented_vision-language_agent_for_rare_celestial_object_candida/)  
 
 ## 一句话总结
 

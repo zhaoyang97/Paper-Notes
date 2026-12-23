@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOI-Dyn: Learning Interaction Dynamics for Human-Object Motion Diffusion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01737](https://arxiv.org/abs/2507.01737)  
 **代码**: [有](https://wulin97.github.io/hoi-dyn)  
 **领域**: 人体理解  
-**关键词**: 人体-物体交互, 运动扩散, 交互动力学, Driver-Responder, Transformer
+**关键词**: 人体-物体交互, 运动扩散, 交互动力学, Driver-Responder, Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/](https://papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/)  
 
 ## 一句话总结
 

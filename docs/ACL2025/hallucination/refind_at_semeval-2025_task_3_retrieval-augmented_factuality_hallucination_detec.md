@@ -12,13 +12,17 @@ tags:
   - "token级别分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REFIND at SemEval-2025 Task 3: Retrieval-Augmented Factuality Hallucination Detection in Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13622](https://arxiv.org/abs/2502.13622)  
 **代码**: [https://github.com/oneonlee/REFIND](https://github.com/oneonlee/REFIND)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉检测, 检索增强, 上下文敏感度, 多语言, token级别分析
+**关键词**: 幻觉检测, 检索增强, 上下文敏感度, 多语言, token级别分析  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/](https://papernotes.org/ACL2025/hallucination/refind_at_semeval-2025_task_3_retrieval-augmented_factuality_hallucination_detec/)  
 
 ## 一句话总结
 

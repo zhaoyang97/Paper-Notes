@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Perceptual Artifacts: A Fine-Grained Benchmark for Interpretable AI-Generated Image Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tk8ujiOgHM](https://openreview.net/forum?id=Tk8ujiOgHM)  
 **代码**: https://github.com/Coxy7/X-AIGD  
 **领域**: AIGC检测 / 可解释性 / 评测基准  
-**关键词**: AI生成图检测, 感知伪影, 像素级标注, 注意力对齐, 可解释性
+**关键词**: AI生成图检测, 感知伪影, 像素级标注, 注意力对齐, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/](https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/)  
 
 ## 一句话总结
 针对现有 AI 生成图（AIGI）检测器只会输出"真/假"二分类、给不出依据的问题，本文构建了带像素级、三层七类伪影标注的成对真假图基准 X-AIGD，系统诊断出现有检测器"几乎不看感知伪影"，并提出把分类注意力显式对齐到伪影区域的训练方法，在跨数据集泛化上明显涨点。

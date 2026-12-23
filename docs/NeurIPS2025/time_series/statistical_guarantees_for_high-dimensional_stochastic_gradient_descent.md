@@ -13,13 +13,17 @@ tags:
   - "集中不等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Guarantees for High-Dimensional Stochastic Gradient Descent
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12013](https://arxiv.org/abs/2510.12013)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: 随机梯度下降, 高维统计, 常数学习率, 几何矩收缩, 集中不等式
+**关键词**: 随机梯度下降, 高维统计, 常数学习率, 几何矩收缩, 集中不等式  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/](https://papernotes.org/NeurIPS2025/time_series/statistical_guarantees_for_high-dimensional_stochastic_gradient_descent/)  
 
 ## 一句话总结
 

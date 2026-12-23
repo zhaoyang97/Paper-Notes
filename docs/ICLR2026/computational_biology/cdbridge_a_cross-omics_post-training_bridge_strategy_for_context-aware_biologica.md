@@ -13,13 +13,17 @@ tags:
   - "自适应 token 合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDBridge: A Cross-omics Post-training Bridge Strategy for Context-aware Biological Modeling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Hk4Fb6kaYF](https://openreview.net/forum?id=Hk4Fb6kaYF)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 跨组学建模  
-**关键词**: 中心法则、跨组学桥接、后训练、组织感知表达预测、自适应 token 合并
+**关键词**: 中心法则、跨组学桥接、后训练、组织感知表达预测、自适应 token 合并  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/](https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/)  
 
 ## 一句话总结
 CDBridge 提出一种"后训练桥接"策略，把已经预训练好的冻结 DNA 模型和蛋白质模型在不重新训练的前提下拼到一起，通过"剪接启发的自适应 token 合并 + 组织条件解码器"两阶段对齐，首次让模型既能做 DNA→蛋白的定性功能对齐、又能在不同组织语境下做定量基因表达预测。

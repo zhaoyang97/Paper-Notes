@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2505.24688](https://arxiv.org/abs/2505.24688)  
 **代码**: [alickzhu/Soft-Reasoning](https://github.com/alickzhu/Soft-Reasoning)  
 **领域**: LLM推理  
-**关键词**: 嵌入扰动, 贝叶斯优化, 解码策略, 推理多样性, 测试时计算
+**关键词**: 嵌入扰动, 贝叶斯优化, 解码策略, 推理多样性, 测试时计算  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/](https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/)  
 
 ## 一句话总结
 

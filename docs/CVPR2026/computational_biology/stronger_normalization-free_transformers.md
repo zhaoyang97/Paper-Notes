@@ -13,13 +13,17 @@ tags:
   - "泛化性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stronger Normalization-Free Transformers
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10938](https://arxiv.org/abs/2512.10938)  
 **代码**: 有 (论文中提供链接)  
 **领域**:计算生物  
-**关键词**: 无归一化Transformer, 逐点函数, Derf, 归一化层替代, 泛化性
+**关键词**: 无归一化Transformer, 逐点函数, Derf, 归一化层替代, 泛化性  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/](https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/)  
 
 ## 一句话总结
 通过系统分析逐点函数替代归一化层所需的四个关键属性（零中心性、有界性、中心敏感性、单调性），在大规模搜索中发现 $\text{Derf}(x) = \text{erf}(\alpha x + s)$ 是最优的归一化层替代函数，在视觉识别、图像生成、语音表示和DNA序列建模等多个领域持续超越LayerNorm和DyT，且性能增益主要来自更强的泛化而非拟合能力。

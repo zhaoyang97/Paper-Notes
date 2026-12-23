@@ -13,13 +13,17 @@ tags:
   - "跨系统泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Language Model Embeddings Improve Generalization of Implicit Transfer Operators
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11216](https://arxiv.org/abs/2602.11216)  
 **代码**: https://github.com/PanosAntoniadis/platito (有)  
 **领域**: 科学计算 / 分子动力学 / 生成模型 / 蛋白质表征  
-**关键词**: 蛋白质语言模型, 隐式转移算子, 流匹配, 粗粒化MD, 跨系统泛化
+**关键词**: 蛋白质语言模型, 隐式转移算子, 流匹配, 粗粒化MD, 跨系统泛化  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/](https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/)  
 
 ## 一句话总结
 本文把预训练蛋白质语言模型（pLM）的残基嵌入直接灌进可迁移隐式转移算子（TITO），训出 PLaTITO 在 mdCATH 上仅用 56 ms 轨迹和 1100 GPU 小时就让小到 19 M 参数的粗粒化 $C_\alpha$ 模型在快折叠蛋白等离群系统的平衡采样上全面超过 BioEmu。

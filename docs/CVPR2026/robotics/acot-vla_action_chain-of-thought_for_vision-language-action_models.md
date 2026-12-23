@@ -13,13 +13,17 @@ tags:
   - "显式/隐式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_ACoT-VLA_Action_Chain-of-Thought_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/AgibotTech/ACoT-VLA  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA, 动作思维链, 机器人操作, 流匹配, 显式/隐式推理
+**关键词**: VLA, 动作思维链, 机器人操作, 流匹配, 显式/隐式推理  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/](https://papernotes.org/CVPR2026/robotics/acot-vla_action_chain-of-thought_for_vision-language-action_models/)  
 
 ## 一句话总结
 把 VLA 的"中间推理"从语言子任务或目标图像换成**动作空间里的粗粒度参考动作序列**（Action Chain-of-Thought），用一个显式动作推理器生成参考轨迹、一个隐式动作推理器从 VLM 的 KV cache 里抽动作先验，两路共同给动作头做条件，在 LIBERO/LIBERO-Plus/VLABench 三个仿真基准和真机上都刷到 SOTA。

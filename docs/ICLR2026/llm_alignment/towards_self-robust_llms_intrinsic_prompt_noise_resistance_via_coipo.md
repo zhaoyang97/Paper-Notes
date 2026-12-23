@@ -13,13 +13,17 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Self-Robust LLMs: Intrinsic Prompt Noise Resistance via CoIPO
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TUd3c7Vr1z](https://openreview.net/forum?id=TUd3c7Vr1z)  
 **代码**: https://github.com/vegetable-yx/CoIPO  
 **领域**: 对齐RLHF / LLM鲁棒性  
-**关键词**: 提示噪声鲁棒性, 逆向DPO, 对比学习, 偏好优化, 互信息
+**关键词**: 提示噪声鲁棒性, 逆向DPO, 对比学习, 偏好优化, 互信息  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/](https://papernotes.org/ICLR2026/llm_alignment/towards_self-robust_llms_intrinsic_prompt_noise_resistance_via_coipo/)  
 
 ## 一句话总结
 本文提出 CoIPO（对比学习 + 逆向 DPO），让 LLM 在脏提示（拼写错误、词替换、句式扰动）下输出与干净提示尽量一致，不依赖任何外部预处理工具就把内禀鲁棒性练进模型，在自建的 NoisyPromptBench 上比当前 SOTA（CoIN）平均准确率高 3.64%。

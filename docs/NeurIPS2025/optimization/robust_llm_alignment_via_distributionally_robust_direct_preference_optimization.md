@@ -13,13 +13,17 @@ tags:
   - "LLM对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust LLM Alignment via Distributionally Robust Direct Preference Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01930](https://arxiv.org/abs/2502.01930)  
 **代码**: [https://github.com/TheBlackCat22/distributionally_robust_dpo](https://github.com/TheBlackCat22/distributionally_robust_dpo)  
 **领域**: 对齐RLHF  
-**关键词**: DRO, DPO, 分布鲁棒优化, 偏好转移, LLM对齐
+**关键词**: DRO, DPO, 分布鲁棒优化, 偏好转移, LLM对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/](https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/)  
 
 ## 一句话总结
 通过分布鲁棒优化（DRO）框架提出 WDPO（Wasserstein）和 KLDPO（KL散度）两种鲁棒 DPO 变体，解决用户偏好分布转移导致的对齐失败问题，提供 $O(n^{-1/4})$ 收敛保证，在多维对齐任务和 OpenLLM 榜单上显著优于标准 DPO。

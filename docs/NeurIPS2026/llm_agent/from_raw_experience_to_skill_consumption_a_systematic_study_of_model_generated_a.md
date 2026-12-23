@@ -12,13 +12,17 @@ tags:
   - "In-Context Learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23899](https://arxiv.org/abs/2605.23899)  
 **代码**: [https://github.com/agentskills/agentskills](https://github.com/agentskills/agentskills)  
 **领域**: LLM Agent  
-**关键词**: 智能体技能、技能提取、经验蒸馏、负迁移、元技能指导
+**关键词**: 智能体技能、技能提取、经验蒸馏、负迁移、元技能指导  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/](https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/)  
 
 ## 一句话总结
 本文对大模型智能体技能的「经验生成-技能提取-技能消费」全生命周期展开系统性评测与机理剖析，提出解耦提取器能力与目标模型进化力的 EE/TE 评估指标，揭示了表面文本流畅度与下游效用严重倒挂的实证规律，并提出以失败机制编码、可执行具体性及高危操作黑名单为核心的元技能先验，在免改管线架构下实现下游评测全线增益。

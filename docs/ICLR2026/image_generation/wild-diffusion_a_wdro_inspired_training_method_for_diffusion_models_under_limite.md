@@ -13,13 +13,17 @@ tags:
   - "过拟合缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WILD-Diffusion：一种受 WDRO 启发的有限数据扩散模型训练方法
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OrCVuQAYzF](https://openreview.net/forum?id=OrCVuQAYzF)  
 **代码**: 有（论文声明开源，github repo）  
 **领域**: 扩散模型  
-**关键词**: 有限数据生成, 扩散模型, 分布鲁棒优化, WDRO, 过拟合缓解
+**关键词**: 有限数据生成, 扩散模型, 分布鲁棒优化, WDRO, 过拟合缓解  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/](https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/)  
 
 ## 一句话总结
 本文把 Wasserstein 分布鲁棒优化（WDRO）引入扩散模型训练，通过在以有限数据分布为中心的 Wasserstein 不确定集内迭代生成"最坏情况"样本来动态扩张训练支撑集，从而在仅用 20% 数据时把 FID 降低 10% 以上，并给出了带收敛保证的即插即用训练框架。

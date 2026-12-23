@@ -13,13 +13,17 @@ tags:
   - "位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ULF-Loc: Unbiased Landmark Feature for Robust Visual Localization with 3D Gaussian Splatting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_ULF-Loc_Unbiased_Landmark_Feature_for_Robust_Visual_Localization_with_3D_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接见 CVF 页面）  
 **领域**: 几何匹配与定位  
-**关键词**: 视觉定位、3D高斯泼溅、特征偏差、几何加权融合、位姿估计
+**关键词**: 视觉定位、3D高斯泼溅、特征偏差、几何加权融合、位姿估计  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/](https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/)  
 
 ## 一句话总结
 本文从理论上证明了「用 α-blending 优化 3DGS 特征场」会给 3D 点特征引入固有偏差，进而提出 ULF-Loc：用「几何加权多视角特征融合」替代有偏的特征优化、用「关键点共识采样」选可靠地标、用「局部几何一致性核验」剔除渲染伪影导致的误匹配，在 Cambridge Landmarks 上把平均中值平移误差比 SOTA 降低 17%，同时只需 STDLoc 1/10 的训练时间和 1/6 的显存。

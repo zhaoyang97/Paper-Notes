@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERM: Self-Evolving Relevance Model with Agent-Driven Learning from Massive Query Streams
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.09515](https://arxiv.org/abs/2601.09515)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 搜索相关性, 自进化模型, 多智能体标注, 查询流适应, 分布偏移
+**关键词**: 搜索相关性, 自进化模型, 多智能体标注, 查询流适应, 分布偏移  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/](https://papernotes.org/ACL2026/multilingual_mt/serm_self-evolving_relevance_model_with_agent-driven_learning_from_massive_query/)  
 
 ## 一句话总结
 

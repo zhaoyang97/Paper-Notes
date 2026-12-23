@@ -13,13 +13,17 @@ tags:
   - "注意力隧道"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The Systemic Lack of Agency in Visual Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.14795](https://arxiv.org/abs/2606.14795)  
 **代码**: [项目主页](https://haoychen.github.io/Implicit-Reasoning/)  
 **领域**: 多模态VLM / 视觉推理 / 立场文  
-**关键词**: 视觉能动性, 隐式推理, 立场文, V-IRD 基准, 注意力隧道
+**关键词**: 视觉能动性, 隐式推理, 立场文, V-IRD 基准, 注意力隧道  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/)  
 
 ## 一句话总结
 这是一篇立场文（position paper），主张当前 VLM 存在一种系统性的"视觉能动性（visual agency）缺失"——它们能在被明确指向时看清细节，却不会主动去搜寻问题没点名、但解题必需的隐式视觉线索；作者用形式化框架、四象限分类法和专门构造的 V-IRD 基准证明：即便最强的闭源模型，其失败也主要卡在"没去找证据"而非"算不出来"。

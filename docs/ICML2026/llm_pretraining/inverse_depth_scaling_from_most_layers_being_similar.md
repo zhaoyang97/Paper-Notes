@@ -13,13 +13,17 @@ tags:
   - "宽深权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Depth Scaling From Most Layers Being Similar
 
 **会议**: ICML2026  
 **arXiv**: [2602.05970](https://arxiv.org/abs/2602.05970)  
 **代码**: https://github.com/liuyz0/DepthScaling  
 **领域**: LLM 预训练 / Neural Scaling Laws  
-**关键词**: 深度 scaling、ensemble averaging、残差网络、Chinchilla、宽深权衡
+**关键词**: 深度 scaling、ensemble averaging、残差网络、Chinchilla、宽深权衡  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/](https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/)  
 
 ## 一句话总结
 本文通过对 LLM 隐藏态动力学的测量 + teacher-student toy model 的对照实验，证明 LLM 的 loss 与深度近似成反比（$\alpha_\ell \approx 1$），并将其归因于"绝大多数层在做功能相似的小步更新、通过 ensemble averaging 抵消误差"这一非高效但鲁棒的使用模式。

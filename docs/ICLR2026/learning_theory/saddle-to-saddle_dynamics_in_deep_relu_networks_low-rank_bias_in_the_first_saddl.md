@@ -14,6 +14,9 @@ tags:
   - "小初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saddle-To-Saddle Dynamics in Deep ReLU Networks: Low-Rank Bias in the First Saddle Escape
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 学习理论 / 深度网络训练动力学  
 **关键词**: 鞍点到鞍点动力学, ReLU 网络, 低秩偏置, 瓶颈秩, 小初始化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/](https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/)  
 
 ## 一句话总结
 本文从小初始化下深 ReLU 网络靠近原点鞍点的局部动力学出发，刻画梯度下降第一次逃逸的最优方向，证明深层权重和激活会出现随深度增强的近似 rank-one 偏置，并用反例说明 ReLU 网络的第一层不必像深线性网络那样严格 rank-one。

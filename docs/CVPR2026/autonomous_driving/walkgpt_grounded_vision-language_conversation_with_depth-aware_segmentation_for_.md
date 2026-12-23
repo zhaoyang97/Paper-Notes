@@ -14,13 +14,17 @@ tags:
   - "VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WalkGPT: Grounded Vision-Language Conversation with Depth-Aware Segmentation for Pedestrian Navigation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.10703](https://arxiv.org/abs/2603.10703)  
 **代码**: [项目主页](https://arxiv.org/abs/2603.10703)（代码与数据集已开放）  
 **领域**: 自动驾驶 / 行人导航 / 无障碍辅助  
-**关键词**: 视觉语言模型, 像素级定位, 深度感知分割, 行人导航, 无障碍推理, VQA
+**关键词**: 视觉语言模型, 像素级定位, 深度感知分割, 行人导航, 无障碍推理, VQA  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/](https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/)  
 
 ## 一句话总结
 

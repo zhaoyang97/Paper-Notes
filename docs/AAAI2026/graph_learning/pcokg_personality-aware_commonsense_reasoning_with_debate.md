@@ -13,13 +13,17 @@ tags:
   - "多智能体辩论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCoKG: Personality-aware Commonsense Reasoning with Debate
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.06234](https://arxiv.org/abs/2601.06234)  
 **代码**: [https://github.com/silverbeats/pcs_v2](https://github.com/silverbeats/pcs_v2)  
 **领域**: 图学习 / 常识推理  
-**关键词**: 常识知识图谱, 人格感知推理, MBTI, LLM角色扮演, 多智能体辩论
+**关键词**: 常识知识图谱, 人格感知推理, MBTI, LLM角色扮演, 多智能体辩论  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/](https://papernotes.org/AAAI2026/graph_learning/pcokg_personality-aware_commonsense_reasoning_with_debate/)  
 
 ## 一句话总结
 

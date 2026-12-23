@@ -14,13 +14,17 @@ tags:
   - "ImpForge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossGuard: Safeguarding MLLMs against Joint-Modal Implicit Malicious Attacks
 
 **会议**: ACL 2026  
 **arXiv**: [2510.17687](https://arxiv.org/abs/2510.17687)  
 **代码**: [github.com/ZhangXu0963/CrossGuard](https://github.com/ZhangXu0963/CrossGuard)  
 **领域**: 多模态 VLM / AI 安全 / Jailbreak 防御  
-**关键词**: implicit jailbreak, joint-modal attack, red-teaming, guardrail, LoRA SFT, ImpForge
+**关键词**: implicit jailbreak, joint-modal attack, red-teaming, guardrail, LoRA SFT, ImpForge  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/](https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/)  
 
 ## 一句话总结
 针对"图像和文本单独都安全、合起来才有害"的隐式跨模态攻击，提出基于 RL 红队的 ImpForge 自动批量生成此类样本（三种 reward：safety / semantic / overlap），再用这些数据 LoRA SFT 出 CrossGuard 守卫模型——把 SIUO 隐式攻击 ASR 从 GPT-4o 的 48.9% 降到 5.4%，同时在 5 个安全 benchmark 上平均 ASR 仅 2.79%（runner-up Claude-3.5 是 12.05%）。

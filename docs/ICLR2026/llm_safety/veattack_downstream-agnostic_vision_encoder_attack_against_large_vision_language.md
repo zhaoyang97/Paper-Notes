@@ -13,13 +13,17 @@ tags:
   - "任务无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEAttack: Downstream-Agnostic Vision Encoder Attack Against Large Vision Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KboFptAM8S](https://openreview.net/forum?id=KboFptAM8S)  
 **代码**: https://github.com/hefeimei06/VEAttack-LVLM  
 **领域**: 多模态VLM / AI安全 / 对抗攻击  
-**关键词**: 对抗攻击, 视觉编码器, LVLM, 灰盒攻击, 任务无关
+**关键词**: 对抗攻击, 视觉编码器, LVLM, 灰盒攻击, 任务无关  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/](https://papernotes.org/ICLR2026/llm_safety/veattack_downstream-agnostic_vision_encoder_attack_against_large_vision_language/)  
 
 ## 一句话总结
 本文提出 VEAttack，一种只攻击 LVLM 视觉编码器、不接触下游 LLM / 任务 / 标签的灰盒对抗攻击：通过最小化干净与扰动后 **patch token** 特征的余弦相似度生成对抗样本，在小扰动预算下让图像描述任务性能下降 94.5%、VQA 下降 75.7%，且对不同模型和任务天然可迁移。

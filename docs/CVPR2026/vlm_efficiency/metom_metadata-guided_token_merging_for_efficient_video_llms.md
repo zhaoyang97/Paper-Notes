@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeToM: Metadata-Guided Token Merging for Efficient Video LLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MeToM_Metadata-Guided_Token_Merging_for_Efficient_Video_LLMs_CVPR_2026_paper.html)  
 **代码**: 未公布  
 **领域**: 模型压缩 / 视频多模态  
-**关键词**: 视频大模型, 视觉 token 压缩, 编解码元数据, 训练免费, 推理加速
+**关键词**: 视频大模型, 视觉 token 压缩, 编解码元数据, 训练免费, 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/](https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/)  
 
 ## 一句话总结
 MeToM 把视频编解码器里"白送"的码流元数据（残差能量、GoP 包大小）当作时空信息密度的零成本代理，用 RPM / BTM / MATM 三个模块在「tokenization 时、进 LLM 前、LLM 内部」三处分级地按内容复杂度自适应合并视觉 token，无需任何训练就在多个 Video LLM 上取得 2.65× 端到端推理加速且精度不降反升。

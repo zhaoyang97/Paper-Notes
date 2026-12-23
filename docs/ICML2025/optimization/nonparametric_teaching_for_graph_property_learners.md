@@ -13,13 +13,17 @@ tags:
   - "贪心样本选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Teaching for Graph Property Learners
 
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.14170](https://arxiv.org/abs/2505.14170)  
 **代码**: [项目主页](https://chen2hang.github.io/_publications/nonparametric_teaching_for_graph_proerty_learners/grant.html)  
 **领域**: 优化 / 图学习  
-**关键词**: 非参数教学, 图卷积网络, 训练效率, 图神经切线核, 贪心样本选择
+**关键词**: 非参数教学, 图卷积网络, 训练效率, 图神经切线核, 贪心样本选择  
+**网页版**: [https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/](https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/)  
 
 ## 一句话总结
 提出 GraNT 范式，将非参数教学理论拓展到图属性学习场景，通过贪心选择"预测偏差最大"的图样本子集来加速 GCN 训练，在保持泛化性能的同时将训练时间缩减 30%–47%。

@@ -7,6 +7,9 @@ tags:
   - "重建与渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuraLeaf: Neural Parametric Leaf Models with Shape and Deformation Disentanglement
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [项目页面](https://neuraleaf-yang.github.io/)
 - **领域**: 3D视觉
 - **关键词**: 神经参数化模型, 叶片建模, 形状与变形解耦, 无骨架蒙皮, 3D重建
+- **网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/](https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/)
 
 ## 一句话总结
 NeuraLeaf 将叶片的 3D 几何解耦为 2D 基础形状和 3D 变形两个潜在空间，利用大量 2D 叶片图像数据集学习形状空间，提出无骨架蒙皮模型处理叶片的高度柔性变形，并构建了首个专注叶片变形建模的 3D 数据集 DeformLeaf。

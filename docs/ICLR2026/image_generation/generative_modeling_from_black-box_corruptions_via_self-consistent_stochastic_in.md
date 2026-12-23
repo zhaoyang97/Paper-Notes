@@ -13,6 +13,9 @@ tags:
   - "图像复原"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling from Black-Box Corruptions via Self-Consistent Stochastic Interpolants
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/modichirag/SCSI  
 **领域**: 生成建模 / 随机插值 / 图像逆问题  
 **关键词**: 黑盒退化, 随机插值, 逆生成建模, 自一致训练, 图像复原  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/](https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/)  
 
 ## 一句话总结
 本文提出 Self-Consistent Stochastic Interpolant（SCSI），在只有退化观测样本和黑盒退化模拟器、没有干净样本和显式似然的情况下，反复学习“观测分布 → 潜在干净分布 → 再退化回观测分布”的自一致传输，从而恢复干净数据分布并可进一步训练生成模型。

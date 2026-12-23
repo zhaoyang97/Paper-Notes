@@ -7,6 +7,9 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESCUE: Crowd Evacuation Simulation via Controlling SDM-United Characters
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [项目页面](http://cic.tju.edu.cn/faculty/likun/projects/RESCUE)
 - **领域**: 自动驾驶
 - **关键词**: 人群疏散模拟, 社会力模型, 物理引擎, 个性化步态, 3D角色控制
+- **网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/](https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/)
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "时空神经场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHAL: Causal-guided Hierarchical Anomaly-aware Learning for Moving Infrared Small Target Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html)  
 **代码**: https://github.com/UESTC-nnLab/CHAL  
 **领域**: 红外小目标检测 / 视频目标检测  
-**关键词**: 红外小目标, 异常检测, 因果学习, 背景建模, 时空神经场
+**关键词**: 红外小目标, 异常检测, 因果学习, 背景建模, 时空神经场  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/](https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/)  
 
 ## 一句话总结
 把"运动红外小目标检测"从"直接学微弱目标特征"反转为"学背景正常模式、把目标当成背景里的异常"，用时空神经场建模背景演化、分层异常感知（外观异常→运动一致性验证）、再用因果后门调整切断背景混淆路径，在三个红外数据集上刷新 SOTA。

@@ -12,13 +12,17 @@ tags:
   - "大规模语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeToNATION: Decoupled Torch Network-Aware Training on Interlinked Online Nodes
 
 **会议**: AAAI 2026  
 **arXiv**: [2502.06728](https://arxiv.org/abs/2502.06728)  
 **代码**: [github.com/schneiderkamplab/DeToNATION](https://github.com/schneiderkamplab/DeToNATION)  
 **领域**: 其他（分布式训练 / 系统优化）  
-**关键词**: 分布式训练, 解耦动量, FSDP, 梯度压缩, 大规模语言模型
+**关键词**: 分布式训练, 解耦动量, FSDP, 梯度压缩, 大规模语言模型  
+**网页版**: [https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/](https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/)  
 
 ## 一句话总结
 

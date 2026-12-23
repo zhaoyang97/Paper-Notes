@@ -13,13 +13,17 @@ tags:
   - "域偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8xTDnj39Ti](https://openreview.net/forum?id=8xTDnj39Ti)  
 **代码**: https://github.com/OpenGVLab/Vlaser/ (有)  
 **领域**: 具身智能 / 机器人 / 多模态VLM  
-**关键词**: 具身推理, 视觉-语言-动作模型, 数据引擎, 流匹配, 域偏移
+**关键词**: 具身推理, 视觉-语言-动作模型, 数据引擎, 流匹配, 域偏移  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/](https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/)  
 
 ## 一句话总结
 本文构建了具身视觉-语言模型 Vlaser（基于 InternVL3，2B/8B 两档），用自建的 600 万规模 Vlaser-6M 数据集把"高层具身推理"与"底层机器人控制"拼到同一个底座里，并系统地回答了一个被长期忽略的问题——**到底哪类预训练数据对下游 VLA 策略学习最有用**，结论是"在线推理 benchmark 涨分不等于下游操作涨分，真正管用的是与机器人本体同观测域的 in-domain 数据"。

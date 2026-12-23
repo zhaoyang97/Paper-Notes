@@ -13,13 +13,17 @@ tags:
   - "Pansharpening"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00543](https://arxiv.org/abs/2603.00543)  
 **代码**: [GitHub](https://github.com/caoke-963/ScaleFormer)  
 **领域**: 遥感  
-**关键词**: 遥感图像融合, 跨尺度泛化, Transformer, 旋转位置编码, Pansharpening
+**关键词**: 遥感图像融合, 跨尺度泛化, Transformer, 旋转位置编码, Pansharpening  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/](https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/)  
 
 ## 一句话总结
 提出首个跨尺度全色锐化数据集PanScale和评测基准PanScale-Bench，以及ScaleFormer框架——将分辨率变化重新解释为序列长度变化，通过Scale-Aware Patchify分桶采样+解耦空间-序列建模+RoPE实现跨尺度泛化。

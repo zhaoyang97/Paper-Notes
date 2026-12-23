@@ -14,13 +14,17 @@ tags:
   - "DinoV2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGiC-SLAM: Multi-Agent Gaussian Globally Consistent SLAM
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16785](https://arxiv.org/abs/2411.16785)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 多智能体SLAM, 3D Gaussian Splatting, 回环检测, 地图融合, 新视角合成, DinoV2
+**关键词**: 多智能体SLAM, 3D Gaussian Splatting, 回环检测, 地图融合, 新视角合成, DinoV2  
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/](https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/)  
 
 ## 一句话总结
 

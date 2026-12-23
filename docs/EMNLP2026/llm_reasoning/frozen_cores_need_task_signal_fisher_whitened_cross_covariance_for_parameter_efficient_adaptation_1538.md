@@ -14,12 +14,16 @@ tags:
   - "交叉协方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frozen Cores Need Task Signal: Fisher-Whitened Cross-Covariance for Parameter-Efficient Adaptation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1538/)  
 **领域**: LLM 推理  
-**关键词**: 参数高效微调, 低秩自适应, Fisher 白化, 冻结子空间, 交叉协方差
+**关键词**: 参数高效微调, 低秩自适应, Fisher 白化, 冻结子空间, 交叉协方差  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/](https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/)  
 
 ## 一句话总结
 针对低秩适配（PEFT）中可训练参数极少时子空间表征质量难以解耦评估的难题，提出 FCCA 算法，在校准阶段联合估计有符号输入-误差交叉协方差与对角 Fisher 矩，在局部曲率度量下截断并经 thin QR 正交化固定基底，微调时仅优化 $r \times r$ 核心矩阵，以仅 3.69 万参数（较 LoRA 减少约 200 倍）取得逼近全秩因子的泛化性能。

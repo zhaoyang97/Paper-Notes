@@ -13,13 +13,17 @@ tags:
   - "注意力剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # d²Cache: Accelerating Diffusion-Based LLMs via Dual Adaptive Caching
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23094](https://arxiv.org/abs/2509.23094)  
 **代码**: [https://github.com/Kamichanw/d2Cache](https://github.com/Kamichanw/d2Cache)  
 **领域**: LLM/NLP  
-**关键词**: Diffusion LLM, KV Cache, 推理加速, dLLM, 注意力剪枝
+**关键词**: Diffusion LLM, KV Cache, 推理加速, dLLM, 注意力剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/](https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/)  
 
 ## 一句话总结
 提出 d²Cache，一种面向 Diffusion-based LLM（dLLM）的无训练近似 KV 缓存框架，通过确定性先验引导的 masked token 选择 + 注意力感知的非 mask token 选择两阶段策略，实现 4.1× 推理加速同时提升生成质量。

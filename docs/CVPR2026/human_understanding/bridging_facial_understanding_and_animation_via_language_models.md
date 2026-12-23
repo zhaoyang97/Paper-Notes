@@ -13,13 +13,17 @@ tags:
   - "合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Facial Understanding and Animation via Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Bridging_Facial_Understanding_and_Animation_via_Language_Models_CVPR_2026_paper.html)  
 **代码**: [项目页 TDMM-LM](https://songluchuan.github.io/TDMM-LM/)（含数据集与可视化）  
 **领域**: 人体理解 / 3D 人脸动画 / 多模态  
-**关键词**: 3D 人脸参数, 几何 token, Motion2Language, Language2Motion, 合成数据集
+**关键词**: 3D 人脸参数, 几何 token, Motion2Language, Language2Motion, 合成数据集  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/](https://papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/)  
 
 ## 一句话总结
 这篇论文用 T2V 大模型合成了一个约 80 小时、情绪均衡的 3D 人脸语料 Open3DFaceVid，并把每帧人脸几何用 VQ-VAE 离散成"几何 token"喂给 LLM，从而第一次把 3D 人脸参数建模当成"语言问题"——同一套 LLM 既能把人脸运动 token 翻译成自然语言描述（Motion2Language），也能从文本 prompt 生成可控的 3D 人脸运动轨迹（Language2Motion）。

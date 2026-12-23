@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModuSeg: Decoupling Object Discovery and Semantic Retrieval for Training-Free Weakly Supervised Segmentation
 
 **会议**: ECCV2026  
 **arXiv**: [2604.07021](https://arxiv.org/abs/2604.07021)  
 **代码**: [https://github.com/Autumnair007/ModuSeg](https://github.com/Autumnair007/ModuSeg)  
 **领域**: 语义分割  
-**关键词**: 弱监督语义分割, 解耦, 无训练, 特征检索, 基础模型
+**关键词**: 弱监督语义分割, 解耦, 无训练, 特征检索, 基础模型  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/](https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "证据记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeepScan_A_Training-Free_Framework_for_Visually_Grounded_Reasoning_in_Large_CVPR_2026_paper.html)  
 **代码**: https://github.com/YChenL/DeepScan  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉接地推理、免训练、自底向上定位、视觉专家、证据记忆
+**关键词**: 视觉接地推理、免训练、自底向上定位、视觉专家、证据记忆  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/](https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/)  
 
 ## 一句话总结
 DeepScan 是一个免训练框架，模仿人类"先抓局部线索、再自底向上还原证据"的视觉搜证方式，用层级扫描（Hierarchical Scanning）+ 重聚焦（Refocusing）+ 证据增强推理（Evidence-Enhanced Reasoning）三段流水线把 LVLM 包起来，在 V\* bench 上用 Qwen2.5-VL-7B 拿到 90.6% 准确率（比原模型 +16.3%），且无需任何微调即可迁移到不同架构和参数规模。

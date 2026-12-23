@@ -13,13 +13,17 @@ tags:
   - "categorical value loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Hyperbolic Deep Reinforcement Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.14202](https://arxiv.org/abs/2512.14202)  
 **代码**: [GitHub](https://github.com/Probabilistic-and-Interactive-ML/hyper-rl)  
 **领域**: 强化学习  
-**关键词**: hyperbolic geometry, PPO, gradient analysis, RMSNorm, categorical value loss
+**关键词**: hyperbolic geometry, PPO, gradient analysis, RMSNorm, categorical value loss  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/)  
 
 ## 一句话总结
 通过闭式梯度分析揭示双曲深度 RL 中 Poincaré Ball 保角因子爆炸和大范数嵌入导致 PPO 信赖域失效的根源，提出 Hyper++（RMSNorm + 可学习缩放 + HL-Gauss + Hyperboloid）四组件方案，在 ProcGen 16 环境和 Atari-5 上全面超越先前基线。

@@ -13,13 +13,17 @@ tags:
   - "手术视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Surgical Smoke: A Smoke-Type-Aware Laparoscopic Video Desmoking Method and Dataset
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.02780](https://arxiv.org/abs/2512.02780)  
 **代码**: [GitHub (数据集)](https://simon-leong.github.io/STSVD/)  
 **领域**: 医学图像 / 视频修复  
-**关键词**: 腹腔镜视频去烟, 烟雾类型感知, 烟雾遮罩分割, 烟雾解耦, 手术视频
+**关键词**: 腹腔镜视频去烟, 烟雾类型感知, 烟雾遮罩分割, 烟雾解耦, 手术视频  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/](https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/)  
 
 ## 一句话总结
 

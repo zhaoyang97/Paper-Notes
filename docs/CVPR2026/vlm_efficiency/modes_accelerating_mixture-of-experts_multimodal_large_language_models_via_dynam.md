@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoDES: Accelerating Mixture-of-Experts Multimodal Large Language Models via Dynamic Expert Skipping
 
 **会议**: CVPR2026  
 **arXiv**: [2511.15690](https://arxiv.org/abs/2511.15690)  
 **代码**: [ModelTC/MoDES](https://github.com/ModelTC/MoDES)  
 **领域**: 多模态VLM  
-**关键词**: MoE加速, 专家跳过, 多模态大模型, 训练免调, 推理效率
+**关键词**: MoE加速, 专家跳过, 多模态大模型, 训练免调, 推理效率  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/](https://papernotes.org/CVPR2026/vlm_efficiency/modes_accelerating_mixture-of-experts_multimodal_large_language_models_via_dynam/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "自适应缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PureCC: Pure Learning for Text-to-Image Concept Customization
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07561](https://arxiv.org/abs/2603.07561)  
 **代码**: [https://github.com/lzc-sg/PureCC](https://github.com/lzc-sg/PureCC)  
 **领域**: 图像生成  
-**关键词**: 概念定制, 扩散模型微调, 隐式引导, 模型保持, 自适应缩放
+**关键词**: 概念定制, 扩散模型微调, 隐式引导, 模型保持, 自适应缩放  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/](https://papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/)  
 
 ## 一句话总结
 提出 PureCC 方法，通过分离"目标概念隐式引导"和"原始条件预测"的解耦学习目标，配合冻结表示提取器+可训练流模型的双分支训练管线和自适应引导缩放 $\lambda^{\star}$，实现高保真概念定制的同时最小化对原始模型行为和能力的影响。

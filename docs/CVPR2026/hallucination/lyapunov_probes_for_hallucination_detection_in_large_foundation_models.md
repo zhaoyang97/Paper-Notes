@@ -12,13 +12,17 @@ tags:
   - "知识边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyapunov Probes for Hallucination Detection in Large Foundation Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luan_Lyapunov_Probes_for_Hallucination_Detection_in_Large_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 幻觉检测  
-**关键词**: 幻觉检测, Lyapunov 稳定性, 动力系统, 探针网络, 知识边界
+**关键词**: 幻觉检测, Lyapunov 稳定性, 动力系统, 探针网络, 知识边界  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/](https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/)  
 
 ## 一句话总结
 把 (M)LLM 看成在表示空间里演化的高维动力系统、把"幻觉"重新定义为"输入落在稳定平衡点附近还是不稳定的知识边界区域"，用一个带 Lyapunov 单调衰减约束的轻量探针网络（吃多层隐状态 + 扰动信息）来判别，AUPRC 在多个 LLM/MLLM 上稳定超过普通探针 4–8%。

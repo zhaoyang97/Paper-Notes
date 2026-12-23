@@ -13,13 +13,17 @@ tags:
   - "长文档理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HGMem: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2512.23959](https://arxiv.org/abs/2512.23959)  
 **代码**: https://github.com/Encyclomen/HGMem (有)  
 **领域**: 信息检索 / RAG / 工作记忆 / 长上下文推理  
-**关键词**: 超图记忆, 多步RAG, 高阶关系建模, 全局意义构建, 长文档理解
+**关键词**: 超图记忆, 多步RAG, 高阶关系建模, 全局意义构建, 长文档理解  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/](https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/)  
 
 ## 一句话总结
 本文把多步 RAG 中的 working memory 从"扁平的事实列表"重构成一张**超图**——每条超边就是一个可被 update / insert / merge 的记忆点，借助超边天然连接 $n\geq 2$ 个实体的能力，让记忆能在交互过程中持续合并低阶事实成高阶概念，从而显著提升需要"全局意义构建"的长上下文问答性能。

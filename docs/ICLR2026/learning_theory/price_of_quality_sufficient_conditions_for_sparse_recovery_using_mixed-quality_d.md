@@ -15,13 +15,17 @@ tags:
   - "信息论阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Price of Quality: Sufficient Conditions for Sparse Recovery using Mixed-Quality Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1PIfB5w05x](https://openreview.net/forum?id=1PIfB5w05x)  
 **代码**: 待确认  
 **领域**: 学习理论 / 高维统计 / 压缩感知  
-**关键词**: 稀疏恢复, 混合质量数据, 异方差噪声, LASSO, 信息论阈值
+**关键词**: 稀疏恢复, 混合质量数据, 异方差噪声, LASSO, 信息论阈值  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/](https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/)  
 
 ## 一句话总结
 本文研究当观测数据来自"少量高质量+大量低质量"两类异方差噪声源时，稀疏信号支撑集恢复所需的样本量充分条件，提出"质量价格" $\gamma$（一个高质量样本相当于多少个低质量样本）这一量化指标，并揭示了一个反直觉的对照：信息论阈值会随数据质量结构敏感地变化，而 LASSO 算法阈值却只依赖平均噪声、对数据异质性出奇地鲁棒。

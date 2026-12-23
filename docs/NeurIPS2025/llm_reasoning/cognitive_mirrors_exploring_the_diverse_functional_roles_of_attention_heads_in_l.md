@@ -13,13 +13,17 @@ tags:
   - "功能特化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive Mirrors: Exploring the Diverse Functional Roles of Attention Heads in LLM Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.10978](https://arxiv.org/abs/2512.10978)  
 **代码**: [https://github.com/sihuo-design/CognitiveMirrors](https://github.com/sihuo-design/CognitiveMirrors)  
 **领域**: 可解释性  
-**关键词**: 注意力头, 认知功能, 可解释性, probing, 功能特化
+**关键词**: 注意力头, 认知功能, 可解释性, probing, 功能特化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/](https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/)  
 
 ## 一句话总结
 提出CogQA基准数据集和多类probing框架，系统分析LLM中注意力头的认知功能特化现象，发现认知头具有稀疏性、普遍性和层级化功能组织特征，去除认知头显著降低推理性能，增强则提升准确率。

@@ -13,6 +13,9 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMFlow: Refined Mean Flow by a Noise-Injection Step for Multimodal Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 单步生成 / Mean Flow 改进  
 **关键词**: mean flow, noise injection refinement, 1-NFE, likelihood maximization, multimodal generation  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/](https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/)  
 
 ## 一句话总结
 提出 RMFlow，在 1-NFE MeanFlow 传输后加入一步噪声注入精炼来弥补单步传输的误差，同时在训练中加入最大似然目标来最小化学习分布与目标分布间的 KL 散度，在 T2I、分子生成、时间序列生成上实现接近 SOTA 的 1-NFE 结果。

@@ -13,13 +13,17 @@ tags:
   - "医学图像分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoCL: Topological Contrastive Learning for Medical Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_TopoCL_Topological_Contrastive_Learning_for_Medical_Imaging_CVPR_2026_paper.html)  
 **代码**: https://github.com/gm3g11/TopoCL  
 **领域**: 医学图像 / 自监督表示学习  
-**关键词**: 对比学习、持续同调、拓扑感知增强、混合专家融合、医学图像分类
+**关键词**: 对比学习、持续同调、拓扑感知增强、混合专家融合、医学图像分类  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/](https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/)  
 
 ## 一句话总结
 TopoCL 给标准对比学习补上「拓扑」这一课——用相对瓶颈距离设计可控的拓扑感知增强、用分层拓扑编码器把持续同调图编码成特征、再用混合专家模块自适应融合视觉与拓扑表征，能即插即用地挂到 SimCLR/MoCo-v3/BYOL/DINO/Barlow Twins 上，在五个医学数据集上平均线性探测准确率涨 3.26%。

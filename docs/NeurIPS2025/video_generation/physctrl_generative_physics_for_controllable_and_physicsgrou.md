@@ -13,13 +13,17 @@ tags:
   - "力控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20358](https://arxiv.org/abs/2509.20358)  
 **代码**: [项目页](https://cwchenwang.github.io/physctrl)  
 **领域**: 图像/视频生成  
-**关键词**: 物理驱动视频生成, 扩散模型, 3D点轨迹, 材料仿真, 力控制
+**关键词**: 物理驱动视频生成, 扩散模型, 3D点轨迹, 材料仿真, 力控制  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/](https://papernotes.org/NeurIPS2025/video_generation/physctrl_generative_physics_for_controllable_and_physicsgrou/)  
 
 ## 一句话总结
 

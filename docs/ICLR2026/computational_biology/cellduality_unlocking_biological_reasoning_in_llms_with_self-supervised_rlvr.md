@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CellDuality: Unlocking Biological Reasoning in LLMs with Self-Supervised RLVR
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I4meJN28Ol](https://openreview.net/forum?id=I4meJN28Ol)  
 **代码**: 待确认  
 **领域**: LLM推理 / 计算生物学 / 自监督强化学习  
-**关键词**: 单细胞推理, RLVR, 任务对偶, 自监督奖励, GRPO
+**关键词**: 单细胞推理, RLVR, 任务对偶, 自监督奖励, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/](https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/)  
 
 ## 一句话总结
 CellDuality 把单细胞生物学的四类推理任务组织成一个统一框架，再用"互补任务对偶"——让模型正向预测一个生物结果、再逆向从结果重构出原始输入条件，用重构保真度当内在奖励——在完全没有 ground-truth 标签的情况下做 RLVR 对齐，使一个 3B 的 LLaMA 在细胞类型注释、药敏分类、扰动响应生成等任务上达到 SOTA，并在 OOD 扰动预测上把与"有监督 RLVR oracle"的差距缩小了 35–56%。

@@ -13,13 +13,17 @@ tags:
   - "伪视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Editing: Edit Multiple Images in One Go
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22883](https://arxiv.org/abs/2603.22883)  
 **代码**: [https://group-editing.github.io/](https://group-editing.github.io/)  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 多图一致编辑, 视频扩散先验, 几何对应, RoPE位置编码, 伪视频
+**关键词**: 多图一致编辑, 视频扩散先验, 几何对应, RoPE位置编码, 伪视频  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/](https://papernotes.org/CVPR2026/image_generation/group_editing_edit_multiple_images_in_one_go/)  
 
 ## 一句话总结
 本文提出 GroupEditing，将一组相关图像重构为伪视频帧，结合 VGGT 提供的显式几何对应和视频模型的隐式时序先验，通过 Ge-RoPE 和 Identity-RoPE 两种增强位置编码实现跨视角一致的群组图像编辑，在视觉质量、编辑一致性和语义对齐上显著优于现有方法。

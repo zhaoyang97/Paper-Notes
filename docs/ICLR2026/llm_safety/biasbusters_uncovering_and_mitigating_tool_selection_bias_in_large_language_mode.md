@@ -13,13 +13,17 @@ tags:
   - "debiasing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00307](https://arxiv.org/abs/2510.00307)  
 **代码**: [https://github.com/thierry123454/tool-selection-bias](https://github.com/thierry123454/tool-selection-bias)  
 **领域**: AI安全  
-**关键词**: tool selection bias, LLM agent, fairness, API marketplace, debiasing
+**关键词**: tool selection bias, LLM agent, fairness, API marketplace, debiasing  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/](https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/)  
 
 ## 一句话总结
 本文首次系统研究了 LLM 在工具选择中的偏差问题——当多个功能等价的 API 可选时，LLM 会因语义对齐、位置效应和预训练曝光等原因系统性地偏好某些工具，作者提出了基于 total variation 的偏差度量、10 类工具的评估基准，以及"先过滤再均匀采样"的轻量缓解策略。

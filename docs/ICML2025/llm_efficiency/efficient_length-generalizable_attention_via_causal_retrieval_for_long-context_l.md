@@ -13,13 +13,17 @@ tags:
   - "可微分检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Length-Generalizable Attention via Causal Retrieval for Long-Context Language Modeling
 
 **会议**: ICML 2025  
 **arXiv**: [2410.01651](https://arxiv.org/abs/2410.01651)  
 **代码**: [https://github.com/ant-research/long-context-modeling](https://github.com/ant-research/long-context-modeling)  
 **领域**: LLM效率  
-**关键词**: 长度泛化, 分组交叉注意力, 因果检索, 长上下文建模, 可微分检索
+**关键词**: 长度泛化, 分组交叉注意力, 因果检索, 长上下文建模, 可微分检索  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/](https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/)  
 
 ## 一句话总结
 本文提出 Grouped Cross-Attention (GCA) 机制，将 chunk 级别的因果检索（causal retrieval）集成到注意力中实现端到端可学习的检索器，构建的 Differentiable Retrieval-based Transformer (DRT) 在 16M 上下文的 passkey 检索测试中达到近乎完美的准确率，实现了训练长度 1000 倍的长度泛化。

@@ -13,13 +13,17 @@ tags:
   - "zero-shot detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSAIC: Multiple Observers Spotting AI Content
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2409.07615](https://arxiv.org/abs/2409.07615)  
 **代码**: [GitHub](https://github.com/BaggerOfWords/MOSAIC)  
 **领域**: 其他  
-**关键词**: AI-generated text detection, ensemble LLM, information theory, Binoculars, zero-shot detection
+**关键词**: AI-generated text detection, ensemble LLM, information theory, Binoculars, zero-shot detection  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/](https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/)  
 
 ## 一句话总结
 基于信息论中的通用压缩原理，提出 MOSAIC——多 LLM 集成的 AI 生成文本检测方法，通过 Blahut-Arimoto 算法为多个 detector LLM 计算最优组合权重，构建混合分布作为观察者，比较文本的实际 surprisal 与混合模型的期望交叉熵差异来判断是否为 AI 生成，在多个域/语言/生成器上鲁棒优于单模型和双模型（如 Binoculars）方法。

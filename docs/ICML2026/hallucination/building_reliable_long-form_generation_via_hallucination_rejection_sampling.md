@@ -13,6 +13,9 @@ tags:
   - "长文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Reliable Long-Form Generation via Hallucination Rejection Sampling
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TreeLLi/hallucination-rejection-sampling  
 **领域**: 幻觉检测  
 **关键词**: 幻觉缓解, 推理时计算, 语义熵, 拒绝采样, 长文本生成  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/](https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/)  
 
 ## 一句话总结
 

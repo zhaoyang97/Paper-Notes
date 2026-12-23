@@ -13,13 +13,17 @@ tags:
   - "TarFlow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Coupling Within: Flow Matching via Distilled Normalizing Flows
 
 **会议**: ICML 2026  
 **arXiv**: [2603.09014](https://arxiv.org/abs/2603.09014)  
 **代码**: https://github.com/apple/ml-nfm  
 **领域**: 扩散模型 / 生成模型 / 流匹配  
-**关键词**: Flow Matching、Normalizing Flow、coupling、蒸馏、TarFlow
+**关键词**: Flow Matching、Normalizing Flow、coupling、蒸馏、TarFlow  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/](https://papernotes.org/ICML2026/image_generation/the_coupling_within_flow_matching_via_distilled_normalizing_flows/)  
 
 ## 一句话总结
 本文提出 NFM（Normalized Flow Matching），用预训练 TarFlow 这种自回归归一化流（NF）产生的"准确定性 data→noise 双射"作为 Flow Matching 的噪声-数据配对，从而把 FM 收敛速度、少步数 FID 同时拉到新的水平，并反过来比当老师的 NF 推理快若干个数量级。

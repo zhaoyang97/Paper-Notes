@@ -13,6 +13,9 @@ tags:
   - "Algorithms with Predictions"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Sum-of-Squares: Certifying the Nonnegativity of Polynomials with Transformers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ZIB-IOL/Neural-Sum-of-Squares](https://github.com/ZIB-IOL/Neural-Sum-of-Squares)  
 **领域**: 学习增强优化 / Sum-of-Squares 编程 / 计算代数  
 **关键词**: SOS 证书, 半定规划(SDP), 单项式基, Transformer, Algorithms with Predictions  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/](https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/)  
 
 ## 一句话总结
 用 Transformer 预测多项式的「紧凑单项式基」来大幅缩小 SOS 证书对应的半定规划(SDP)规模，再配一套带正确性保证的修复+扩展回退机制，使非负性证明相比 SOTA 求解器加速 100×~2000×。

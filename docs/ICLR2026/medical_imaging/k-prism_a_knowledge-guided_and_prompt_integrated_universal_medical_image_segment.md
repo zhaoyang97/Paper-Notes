@@ -13,13 +13,17 @@ tags:
   - "Mixture-of-Experts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K-Prism: A Knowledge-Guided and Prompt Integrated Universal Medical Image Segmentation Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gvRf95K4im](https://openreview.net/forum?id=gvRf95K4im)  
 **代码**: https://github.com/bangwayne/K-Prism  
 **领域**: 医学图像  
-**关键词**: 医学图像分割、通用分割、上下文学习、交互式分割、Mixture-of-Experts
+**关键词**: 医学图像分割、通用分割、上下文学习、交互式分割、Mixture-of-Experts  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/](https://papernotes.org/ICLR2026/medical_imaging/k-prism_a_knowledge-guided_and_prompt_integrated_universal_medical_image_segment/)  
 
 ## 一句话总结
 K-Prism 把语义先验、少样本参考样例和用户交互反馈统一编码成 1-D 稀疏提示与 2-D 稠密提示，再用 MoE 解码器动态路由，在 18 个医学图像数据集上同时刷新语义分割、in-context 分割和交互式分割的综合表现。

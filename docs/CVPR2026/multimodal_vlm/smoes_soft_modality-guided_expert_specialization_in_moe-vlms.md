@@ -14,13 +14,17 @@ tags:
   - "专家并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMoES: Soft Modality-Guided Expert Specialization in MoE-VLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.23996](https://arxiv.org/abs/2604.23996)  
 **代码**: 无  
 **领域**: 多模态VLM / MoE路由 / 推理效率  
-**关键词**: MoE-VLM、模态专精、软模态分数、专家分箱、互信息正则、专家并行
+**关键词**: MoE-VLM、模态专精、软模态分数、专家分箱、互信息正则、专家并行  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/](https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/)  
 
 ## 一句话总结
 针对 MoE-VLM 里"该不该、怎么让专家按模态专精"这个被忽视的问题，本文提出 SMoES：用随层动态变化的**软模态分数**刻画 token 的真实视觉/文本融合程度，把专家**分箱（bin）**成对齐部署设备的组，再用**箱间互信息正则**驱动各箱专精到不同模态——在 4 个 MoE-VLM、16 个 benchmark 上多模态/纯语言任务平均涨 0.9%/4.2%，同时把专家并行通信开销砍掉 56.1%、吞吐提升 12.3%。

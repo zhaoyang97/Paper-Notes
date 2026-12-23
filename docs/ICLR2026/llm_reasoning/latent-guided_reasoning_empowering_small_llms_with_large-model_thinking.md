@@ -13,6 +13,9 @@ tags:
   - "信息论训练目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent-Guided Reasoning: Empowering Small LLMs with Large-Model Thinking
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 推理蒸馏 / 高效推理  
 **关键词**: Latent Guidance, Cognitive Distillation, 认知规划解耦, 小模型推理, 信息论训练目标  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/](https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/)  
 
 ## 一句话总结
 让大模型只做"认知规划"并把解题策略压成一小撮潜在向量（latent guidance），再交给小模型负责"语言实现"生成推理链，用大模型的思考能力武装小模型，把推理性能-成本权衡推到新平衡点。

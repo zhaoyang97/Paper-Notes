@@ -14,13 +14,17 @@ tags:
   - "评估基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1344/)  
 **代码**: [https://huggingface.co/datasets/epfl-nlp/include-2.0](https://huggingface.co/datasets/epfl-nlp/include-2.0)  
 **领域**: Reasoning  
-**关键词**: 多语言评测, 区域知识解耦, 知识暗区, 跨语言可达性, 评估基准
+**关键词**: 多语言评测, 区域知识解耦, 知识暗区, 跨语言可达性, 评估基准  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/](https://papernotes.org/EMNLP2026/llm_reasoning/include-20_disentangling_knowledge_gaps_in_multilingual_llm_evaluation/)  
 
 ## 一句话总结
 INCLUDE-2.0 构建了涵盖 91 种语言、86 个国家和 127 个语言-国家对的 22 万样本原生评测基准，提出了四分法区域知识分类学与英语平行对照分析框架，揭示了前沿大模型在本地深层嵌入知识上的显著退化与单一大一统排名的局部失效。

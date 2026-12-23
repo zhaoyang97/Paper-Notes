@@ -13,13 +13,17 @@ tags:
   - "失败归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0Sex2H5Jnn](https://openreview.net/forum?id=0Sex2H5Jnn)  
 **代码**: https://cogniload.dk.fo （项目主页，含生成代码）  
 **领域**: LLM评测 / 长上下文推理 / 合成 benchmark  
-**关键词**: 认知负载理论, 长上下文推理, 逻辑谜题, 可控合成数据, 失败归因
+**关键词**: 认知负载理论, 长上下文推理, 逻辑谜题, 可控合成数据, 失败归因  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/](https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/)  
 
 ## 一句话总结
 CogniLoad 是一个基于认知负载理论（Cognitive Load Theory, CLT）构建的合成自然语言推理 benchmark，用三个相互独立、可任意调节的参数——内在难度 $d$、干扰项密度 $\rho$、任务长度 $N$——分别操控推理任务的内在负载、外在负载和与"专注负载"对应的持续维护负担，从而把长上下文推理失败精确归因到具体维度；作者用它评测了 22 个 SotA 推理大模型，发现任务长度是最主导的瓶颈，模型对干扰项呈现 U 型响应。

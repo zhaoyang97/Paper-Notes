@@ -14,6 +14,9 @@ tags:
   - "机器遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Theoretic Membership Inference for Granular Quantification of Memorization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 将合入 ML Privacy Meter (privacytrustlab/ml_privacy_meter)  
 **领域**: LLM 安全 / 隐私审计 / 成员推断  
 **关键词**: 成员推断攻击, RMIA, 信息论, 记忆量化, Token 级隐私, 机器遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/](https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/)  
 
 ## 一句话总结
 本文把当前 SOTA 的成员推断攻击 RMIA 重新表述为一个信息论形式的 **InfoRMIA**——用"目标点相对群体数据能为模型节省多少比特"的连续统计量替代 RMIA 离散的"支配计数"，从而以更少的群体样本取得更强攻击；并进一步把序列级成员推断细化到 **Token 级**，精确定位 LLM 究竟记住了哪些（隐私）token。

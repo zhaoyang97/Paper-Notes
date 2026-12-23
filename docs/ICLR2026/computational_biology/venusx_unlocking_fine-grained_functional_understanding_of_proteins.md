@@ -13,13 +13,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VenusX: Unlocking Fine-Grained Functional Understanding of Proteins
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zcmL592XRG](https://openreview.net/forum?id=zcmL592XRG)  
 **代码**: https://github.com/（VenusX GitHub / HuggingFace 数据集 / Leaderboard，论文中给出）  
 **领域**: 计算生物学 / 蛋白质表示学习 / 基准测试  
-**关键词**: 蛋白质功能理解, 细粒度基准, 残基级预测, 跨家族泛化, 表示学习
+**关键词**: 蛋白质功能理解, 细粒度基准, 残基级预测, 跨家族泛化, 表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/](https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/)  
 
 ## 一句话总结
 VenusX 是首个面向**蛋白质内部细粒度功能理解**的大规模基准，把活性位点、结合位点、保守位点、motif、domain、表位这六类残基级注释整理成「残基级二分类 / 片段级多分类 / 成对功能相似度打分」三大任务（共 56 个数据集、87.8 万样本），并用混合家族 / 跨家族两种划分系统评测了一批主流蛋白质模型，揭示出「全局蛋白级表现强 ≠ 细粒度功能理解强」。

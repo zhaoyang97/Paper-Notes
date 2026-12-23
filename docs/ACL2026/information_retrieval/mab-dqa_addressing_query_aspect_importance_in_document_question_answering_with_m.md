@@ -13,13 +13,17 @@ tags:
   - "超图推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAB-DQA: Addressing Query Aspect Importance in Document Question Answering with Multi-Armed Bandits
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08952](https://arxiv.org/abs/2604.08952)  
 **代码**: [GitHub](https://github.com/ElephantOH/MAB-DQA)  
 **领域**: 文档问答与信息检索  
-**关键词**: 文档问答、多臂老虎机、查询分解、多模态RAG、超图推理
+**关键词**: 文档问答、多臂老虎机、查询分解、多模态RAG、超图推理  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/](https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/)  
 
 ## 一句话总结
 

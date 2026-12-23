@@ -13,13 +13,17 @@ tags:
   - "异质性奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-dLLM++: Fréchet Profile Decoding for Faster Diffusion LLM Inference
 
 **会议**: ICML 2026 (Workshop on Structured Probabilistic Inference & Generative Modeling)  
 **arXiv**: [2606.02955](https://arxiv.org/abs/2606.02955)  
 **代码**: https://github.com/Ringo-Star/FastdLLM_plusplus (有)  
 **领域**: LLM 效率 / 扩散语言模型 / 并行解码  
-**关键词**: 扩散 LLM, 并行解码, Fréchet 下界, 置信度画像, 异质性奖励
+**关键词**: 扩散 LLM, 并行解码, Fréchet 下界, 置信度画像, 异质性奖励  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/](https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/)  
 
 ## 一句话总结
 针对扩散语言模型（dLLM）的并行解码瓶颈，本文提出训练无关的 Fréchet 画像解码：用整条排序后的置信度画像而不是"最弱被选 token"那一项来决定本步并行 commit 多少 token，把 Fast-dLLM 的 factor 规则严格推广到异质置信度场景，在 LLaDA-8B 上四个基准平均吞吐 1.36×、NFE 降 29%，精度几乎不变。

@@ -13,13 +13,17 @@ tags:
   - "强化学习红队"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where You Inject Matters: The Trust Region Effect in LLM Agents
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.38867](https://arxiv.org/abs/2610.38867)  
 **OpenReview**: [https://openreview.net/forum?id=7aSYWuCuYK](https://openreview.net/forum?id=7aSYWuCuYK)  
 **领域**: 安全  
-**关键词**: 间接提示词注入, 信任区域效应, 注入位置优化, LLM Agent 安全, 强化学习红队
+**关键词**: 间接提示词注入, 信任区域效应, 注入位置优化, LLM Agent 安全, 强化学习红队  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/)  
 
 ## 一句话总结
 本文首次在跨领域长程智能体测试床上系统刻画了间接提示词注入中「注入位置」对攻击成功率的影响，揭示了不同环境表面存在显著信任差异的「信任区域效应」，并提出两阶段强化学习攻击框架以联合优化注入内容与注入位置，在未见风险和更强目标模型上均显著提升了攻击效果。

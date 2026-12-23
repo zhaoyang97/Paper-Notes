@@ -14,6 +14,9 @@ tags:
   - "最大流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理加速 / 投机采样  
 **关键词**: 投机采样, 多草稿, 最优传输, 凸优化, 多拟阵, 最大流  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/](https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/)  
 
 ## 一句话总结
 本文首次给出在多草稿投机采样中**精确求解最优传输（OT）验证准则**的高效算法：把指数规模的最优传输线性规划（OTLP）一步步化简为一个至多 $V$ 个变量的凸最小化问题，在 i.i.d. 草稿设定下实现 90% 接受率且每 token 开销低于 100 ms。

@@ -13,13 +13,17 @@ tags:
   - "多智能体跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/VjiaLi/V2U4Real  
 **领域**: 自动驾驶 / 协同感知 / 3D 目标检测  
-**关键词**: 车-无人机协同, V2U, 真实世界数据集, 3D 目标检测, 多智能体跟踪
+**关键词**: 车-无人机协同, V2U, 真实世界数据集, 3D 目标检测, 多智能体跟踪  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/](https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/)  
 
 ## 一句话总结
 V2U4Real 是首个面向「车-无人机（Vehicle-to-UAV, V2U）」协同感知的真实世界大规模多模态数据集，由一辆地面车和一架挂载多线 LiDAR + RGB 相机的无人机同步采集，提供 5.6 万帧 LiDAR、5.6 万张图像、70 万个手工标注 3D 框，并配套单体/协同 3D 检测与跟踪三类基准，实测证明引入无人机俯视视角能显著提升远距离与遮挡场景下的感知鲁棒性。

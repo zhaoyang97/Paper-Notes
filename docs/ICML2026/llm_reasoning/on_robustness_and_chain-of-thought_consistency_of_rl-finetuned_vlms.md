@@ -13,13 +13,17 @@ tags:
   - "文本扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2602.12506](https://arxiv.org/abs/2602.12506)  
 **代码**: 无  
 **领域**: LLM 推理 / 多模态 VLM / RL 后训练评估  
-**关键词**: RL 微调, 视觉语言模型, CoT 忠实性, 鲁棒性, 文本扰动
+**关键词**: RL 微调, 视觉语言模型, CoT 忠实性, 鲁棒性, 文本扰动  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/](https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/)  
 
 ## 一句话总结
 本文通过在视觉推理基准上注入"误导性 caption"与"错误 CoT 前缀"两类受控文本扰动，系统暴露 RL 微调后开源 VLM 在视觉接地与思维链忠实性上的脆弱，揭示出 RL 优化下"准确率↑ vs CoT 忠实性↓"的显式 trade-off，并表明数据增强与忠实性奖励都无法同时解决两端。

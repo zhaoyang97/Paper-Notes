@@ -13,6 +13,9 @@ tags:
   - "成员推断攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PateGAIL++: Utility Optimized Private Trajectory Generation with Imitation Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 安全  
 **关键词**: 差分隐私, 轨迹生成, 模仿学习, 联邦学习, 成员推断攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/](https://papernotes.org/ICLR2026/llm_safety/pategail_utility_optimized_private_trajectory_generation_with_imitation_learning/)  
 
 ## 一句话总结
 PateGAIL++ 在联邦式差分隐私模仿学习框架里，按"每个样本的隐私敏感度"动态分配隐私预算、自适应注入 Laplace 噪声，并用 WGAN-GP 稳定离散轨迹下的策略训练，从而在相同隐私预算下显著改善合成移动轨迹的"隐私—效用"折中、对成员推断攻击近乎随机。

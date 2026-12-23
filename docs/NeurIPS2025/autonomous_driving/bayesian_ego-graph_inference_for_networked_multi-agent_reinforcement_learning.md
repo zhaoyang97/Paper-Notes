@@ -13,13 +13,17 @@ tags:
   - "去中心化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BayesG: Bayesian Ego-Graph Inference for Networked Multi-Agent Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16606](https://arxiv.org/abs/2509.16606)  
 **代码**: [https://github.com/Wei9711/BayesG](https://github.com/Wei9711/BayesG)  
 **领域**: 自动驾驶  
-**关键词**: 贝叶斯推断, 自我图, 网络化MARL, 动态通信图, 去中心化
+**关键词**: 贝叶斯推断, 自我图, 网络化MARL, 动态通信图, 去中心化  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/](https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/)  
 
 ## 一句话总结
 BayesG 让网络化 MARL 中的每个 agent 通过贝叶斯变分推断学习其局部通信图的动态结构——用 Gumbel-Softmax 采样边掩码、ELBO 目标联合优化策略和图结构，在 167 agent 的纽约交通场景中奖励比最佳 baseline 高 50%+。

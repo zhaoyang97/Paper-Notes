@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building a Precise Video Language with Human-AI Oversight
 
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2604.21718](https://arxiv.org/abs/2604.21718)  
 **代码**: https://linzhiqiu.github.io/papers/chai/ (项目页，含数据与模型)  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 视频字幕、可扩展监督、人机协作标注、批评式反馈、后训练
+**关键词**: 视频字幕、可扩展监督、人机协作标注、批评式反馈、后训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/](https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/)  
 
 ## 一句话总结
 针对视频字幕"无规范、无监督、模型爱幻觉"的老问题，本文用一套**结构化规范（5 个维度 + 200+ 视觉基元）** 定义"该描述什么"，再用 **CHAI（批评式人机监督）** 让模型先写 pre-caption、人类只写"批评"指出错误、模型据此改成 post-caption，自然产出 (pre-caption, critique, post-caption) 三元组；用这些偏好和批评信号做 SFT/DPO 后训练，让开源 Qwen3-VL-8B 在字幕生成、奖励建模、批评生成三项任务上全面超过 Gemini-3.1-Pro，并能反哺 Wan2.2 文生视频跟随 400 词的长 prompt。

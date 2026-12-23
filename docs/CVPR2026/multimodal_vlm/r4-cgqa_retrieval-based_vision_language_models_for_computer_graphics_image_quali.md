@@ -13,13 +13,17 @@ tags:
   - "内容-质量双流检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4-CGQA: Retrieval-based Vision Language Models for Computer Graphics Image Quality Assessment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_R4-CGQA_Retrieval-based_Vision_Language_Models_for_Computer_Graphics_Image_Quality_CVPR_2026_paper.html)  
 **代码**: https://github.com/lizhuangzi/R4-CGQA  
 **领域**: 多模态VLM  
-**关键词**: 计算机图形, 图像质量评估, 检索增强生成, 视觉语言模型, 内容-质量双流检索
+**关键词**: 计算机图形, 图像质量评估, 检索增强生成, 视觉语言模型, 内容-质量双流检索  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/](https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/)  
 
 ## 一句话总结
 R4-CGQA 针对"计算机图形（CG）图像质量评估缺乏可解释文本描述、且 VLM 直接评判 CG 质量不够准"的问题，先构建首个带六维质量描述的 3.5K CG 数据集，再提出一个**内容相似 + 质量相似双流检索**框架——免微调地把视觉相似 CG 图的质量描述当作示例喂给 VLM，在 LLaVA、Llama 3.2-V、Qwen2.5-VL 等多个 VLM 上一致提升 CG 质量评估能力。

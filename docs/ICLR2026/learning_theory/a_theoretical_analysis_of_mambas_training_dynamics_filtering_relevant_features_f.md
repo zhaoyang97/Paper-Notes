@@ -14,6 +14,9 @@ tags:
   - "门控机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Analysis of Mamba's Training Dynamics: Filtering Relevant Features for Generalization in State Space Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory  
 **关键词**: Mamba, 选择性状态空间模型, 训练动态, 泛化分析, 特征学习, 门控机制  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/](https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/)  
 
 ## 一句话总结
 本文首次从特征学习视角刻画 Mamba（带输入相关门控的选择性 SSM）的梯度下降训练动态，证明在两类结构化数据下门控向量 $w_\Delta$ 会自动对齐类别相关特征、抑制无关特征，并给出非渐近的样本复杂度与收敛速率界，从理论上回答了"Mamba 何时、为何能高效学习并泛化"。

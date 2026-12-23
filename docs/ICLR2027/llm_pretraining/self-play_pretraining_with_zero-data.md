@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Play Pretraining with Zero Data
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.30063](https://arxiv.org/abs/2609.30063)  
 **OpenReview**: [https://openreview.net/forum?id=dUI1uFVvNt](https://openreview.net/forum?id=dUI1uFVvNt)  
 **领域**: 预训练  
-**关键词**: 零数据预训练, 自博弈, 通用图灵机, 缩放定律, 上下文学习
+**关键词**: 零数据预训练, 自博弈, 通用图灵机, 缩放定律, 上下文学习  
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/](https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/)  
 
 ## 一句话总结
 本文提出从随机初始化出发、完全不依赖自然数据的零数据自博弈预训练框架：让生成器在通用图灵机程序空间中通过学习进度奖励自适应搜索可执行程序，训练字节级学习器预测程序输出，在文本、图像、音频、乐谱、DNA 与代码等自然模态上实现了可预测的零样本算力缩放定律与上下文学习能力。

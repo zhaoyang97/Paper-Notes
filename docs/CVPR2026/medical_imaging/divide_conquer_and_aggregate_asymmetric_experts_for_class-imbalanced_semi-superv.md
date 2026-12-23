@@ -13,6 +13,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/divide_conquer_and_aggregate_asymmetric_experts_for_class-imbalanced_semi-superv/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/divide_conquer_and_aggregate_asymmetric_experts_for_class-imbalanced_semi-superv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide, Conquer, and Aggregate: Asymmetric Experts for Class-Imbalanced Semi-Supervised Medical Image Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/PHPJava666/DCA (有)  
 **领域**: 医学图像  
 **关键词**: 半监督分割, 类别不平衡, 多器官分割, 专家解码器, 伪标签  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/divide_conquer_and_aggregate_asymmetric_experts_for_class-imbalanced_semi-superv/](https://papernotes.org/CVPR2026/medical_imaging/divide_conquer_and_aggregate_asymmetric_experts_for_class-imbalanced_semi-superv/)  
 
 ## 一句话总结
 针对多器官半监督分割里"小器官被大器官淹没"的问题，DCA 用一个共享编码器 + 三个为头/中/尾类别量身定制的非对称专家解码器分而治之，再通过 logit 拼接和动态特征聚合模块把三个专家的预测/特征融合成无偏结果，在 Synapse 20% 标注上把平均 Dice 从 68.4 推到 73.2。

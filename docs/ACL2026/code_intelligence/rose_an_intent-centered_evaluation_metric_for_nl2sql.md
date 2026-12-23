@@ -13,13 +13,17 @@ tags:
   - "数据集诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROSE: An Intent-Centered Evaluation Metric for NL2SQL
 
 **会议**: ACL2026  
 **arXiv**: [2604.12988](https://arxiv.org/abs/2604.12988)  
 **代码**: https://github.com/CedricPei/ROSE  
 **领域**: NL2SQL / 评测指标 / 数据库问答  
-**关键词**: 意图中心评测, Text-to-SQL, Prover-Refuter, 执行准确率, 数据集诊断
+**关键词**: 意图中心评测, Text-to-SQL, Prover-Refuter, 执行准确率, 数据集诊断  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/](https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/)  
 
 ## 一句话总结
 ROSE 将 NL2SQL 评测从“预测 SQL 是否匹配单一参考 SQL”改为“预测 SQL 是否满足用户意图”，通过 SQL Prover 与 Adversarial Refuter 两阶段推理，在 ROSE-VEC 上比现有最佳指标高近 24 个百分点 Cohen's Kappa，并揭示 BIRD 等基准中参考 SQL 错误和问题歧义造成的评测危机。

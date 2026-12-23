@@ -13,13 +13,17 @@ tags:
   - "细粒度视频定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTrajEmbed: Aligning Text with Video Object Trajectories via Spatiotemporal Embeddings
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.22842](https://arxiv.org/abs/2610.22842)  
 **OpenReview**: [https://openreview.net/forum?id=7kbo1DjUvJ](https://openreview.net/forum?id=7kbo1DjUvJ)  
 **领域**: 视频理解  
-**关键词**: 视频目标轨迹嵌入, 跨模态检索, Slow-Fast 编码, 掩码引导对比学习, 细粒度视频定位
+**关键词**: 视频目标轨迹嵌入, 跨模态检索, Slow-Fast 编码, 掩码引导对比学习, 细粒度视频定位  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/](https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/)  
 
 ## 一句话总结
 本文提出以视频目标轨迹为基本对齐单元的多模态嵌入模型 VTrajEmbed，通过 Slow-Fast 双分支时空编码器与基于人工验证关系掩码的双向对比学习，在自建基准 Text2Traj-Bench 上将文本到轨迹和轨迹到文本检索的 R@1 分别较 Qwen3-VL-Embedding-8B 提升 15.48 和 18.05 个百分点，并可迁移至 5 个全局视频检索数据集取得 49.48% 的平均 R@1。

@@ -13,13 +13,17 @@ tags:
   - "过程奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaRubric: Task-Adaptive Rubrics for Reliable LLM Agent Evaluation and Reward Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2603.21362](https://arxiv.org/abs/2603.21362)  
 **代码**: https://github.com/alphadl/AdaRubrics  
 **领域**: LLM Agent / Evaluation / 强化学习  
-**关键词**: LLM-as-Judge, Agent 轨迹评估, 自适应 rubric, DPO 偏好对, 过程奖励
+**关键词**: LLM-as-Judge, Agent 轨迹评估, 自适应 rubric, DPO 偏好对, 过程奖励  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/](https://papernotes.org/ACL2026/llm_agent/adarubric_task-adaptive_rubrics_for_reliable_llm_agent_evaluation_and_reward_lea/)  
 
 ## 一句话总结
 本文指出 "LLM-as-Judge + 固定 rubric"（Helpfulness/Safety/Fluency）对评估目标导向的 agent 轨迹严重不匹配，提出 AdaRubric——由 LLM 根据任务描述自动生成任务专属的 N 维评估 rubric，再用置信度加权的逐步评估产出密集 reward 信号；并设计 DimensionAwareFilter 在 DPO 数据构建中防止"维度掩盖"，在 WebArena/ToolBench/AgentBench 上 Pearson r=0.79，DPO 训练带来 +6.8~+8.5% 任务成功率提升。

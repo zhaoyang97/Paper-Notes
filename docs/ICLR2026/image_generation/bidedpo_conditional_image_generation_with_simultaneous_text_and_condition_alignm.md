@@ -13,13 +13,17 @@ tags:
   - "偏好数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BideDPO: Conditional Image Generation with Simultaneous Text and Condition Alignment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DNBlGOsIxn](https://openreview.net/forum?id=DNBlGOsIxn)  
 **代码**: [项目页 limuloo.github.io/BideDPO](https://limuloo.github.io/BideDPO/)  
 **领域**: 扩散模型 / 条件图像生成 / 偏好优化  
-**关键词**: 条件图像生成, DPO, 梯度解耦, 自适应损失平衡, 偏好数据
+**关键词**: 条件图像生成, DPO, 梯度解耦, 自适应损失平衡, 偏好数据  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/](https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/)  
 
 ## 一句话总结
 当文本提示和条件图（深度图/边缘图等）相互冲突时，现有可控生成模型只能二选一；本文提出双向解耦的 DPO 框架 BideDPO，把"对齐文本"和"对齐条件"拆成两组独立偏好对、用自适应损失平衡动态加权、再配上一条全自动构造"冲突感知偏好数据"的流水线和迭代自增强循环，在自建的 DualAlign 基准上把文本成功率最多提升 35%+ 的同时还改善了条件保真度。

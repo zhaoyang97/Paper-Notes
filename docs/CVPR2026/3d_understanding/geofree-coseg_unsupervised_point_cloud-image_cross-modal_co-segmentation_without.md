@@ -13,6 +13,9 @@ tags:
   - "图稀疏化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoFree-CoSeg: Unsupervised Point Cloud-Image Cross-Modal Co-Segmentation Without Geometric Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 3D表示与场景理解  
 **关键词**: 跨模态协同分割, 点云-图像, 无监督, 语义一致性, 图稀疏化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/](https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/)  
 
 ## 一句话总结
 GeoFree-CoSeg 提出"无监督点云-图像跨模态协同分割"这一新任务，用粗到细的双分支框架——各模态先抽粗粒度共性语义，再用跨模态语义图把它们提纯成 Top-K 点-patch 对应、最后融合互增——在**完全不需要几何对齐和分割标注**的前提下，把两个标准点云基准与两个新建图像数据集上的无监督 SOTA 全面刷高（S3DIS 上 3D 平均 mIoU 比 LogoSP 高 6 个点）。

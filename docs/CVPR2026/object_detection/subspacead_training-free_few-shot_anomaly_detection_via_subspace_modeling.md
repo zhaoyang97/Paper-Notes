@@ -13,13 +13,17 @@ tags:
   - "子空间建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23013](https://arxiv.org/abs/2602.23013)  
 **代码**: [https://github.com/CLendering/SubspaceAD](https://github.com/CLendering/SubspaceAD)  
 **领域**:目标检测  
-**关键词**: 少样本异常检测, PCA, DINOv2, 无训练, 子空间建模
+**关键词**: 少样本异常检测, PCA, DINOv2, 无训练, 子空间建模  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/](https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/)  
 
 ## 一句话总结
 

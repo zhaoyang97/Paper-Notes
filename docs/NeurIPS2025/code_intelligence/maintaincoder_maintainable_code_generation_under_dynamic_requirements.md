@@ -14,13 +14,17 @@ tags:
   - "MaintainBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaintainCoder: Maintainable Code Generation Under Dynamic Requirements
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.24260](https://arxiv.org/abs/2503.24260)  
 **代码**: [https://github.com/IAAR-Shanghai/MaintainCoder](https://github.com/IAAR-Shanghai/MaintainCoder)  
 **领域**: LLM Agent / 代码生成 / 软件工程  
-**关键词**: maintainable code, design patterns, waterfall model, multi-agent, dynamic requirements, MaintainBench
+**关键词**: maintainable code, design patterns, waterfall model, multi-agent, dynamic requirements, MaintainBench  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/](https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/)  
 
 ## 一句话总结
 首次系统定义并解决 LLM 代码生成的**可维护性**问题，同时贡献基准和方法：MaintainBench 通过 4 种需求变化模式 + 动态指标评测代码在需求演化下的可维护性；MaintainCoder 将 Waterfall 模型、设计模式与 6 个专业化 Agent 结合，动态可维护性指标提升 60%+，且初始代码正确性也一并提高。

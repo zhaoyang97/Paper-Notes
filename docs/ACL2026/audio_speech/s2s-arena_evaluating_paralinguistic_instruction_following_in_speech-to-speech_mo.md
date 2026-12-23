@@ -13,13 +13,17 @@ tags:
   - "指令跟随"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models
 
 **会议**: ACL2026  
 **arXiv**: [2503.05085](https://arxiv.org/abs/2503.05085)  
 **代码**: https://github.com/FreedomIntelligence/S2S-Arena  
 **领域**: 语音交互 / Speech-to-Speech 模型 / 评测基准  
-**关键词**: 语音到语音, 副语言信息, Arena评测, Elo, 指令跟随
+**关键词**: 语音到语音, 副语言信息, Arena评测, Elo, 指令跟随  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/](https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/)  
 
 ## 一句话总结
 S2S-Arena 提出一个直接在语音模态评测 S2S 模型的 benchmark，用四级副语言交互协议、1,243 条语音样本和 1,001 次 pairwise comparison 揭示当前系统在复杂语气、情绪、说话风格和表达控制上的明显差距。

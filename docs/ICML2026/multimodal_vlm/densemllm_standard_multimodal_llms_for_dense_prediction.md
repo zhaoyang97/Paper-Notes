@@ -13,13 +13,17 @@ tags:
   - "统一架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseMLLM: Standard Multimodal LLMs for Dense Prediction
 
 **会议**: ICML 2026  
 **arXiv**: [2602.14134](https://arxiv.org/abs/2602.14134)  
 **代码**: https://github.com/Eli-YiLi/DenseMLLM (有)  
 **领域**: 多模态VLM  
-**关键词**: 密集预测、多模态LLM、视觉token监督、多标签NTP、统一架构
+**关键词**: 密集预测、多模态LLM、视觉token监督、多标签NTP、统一架构  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/](https://papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/)  
 
 ## 一句话总结
 作者把语义分割、深度估计、指代分割这些密集预测任务直接塞进一个 4B 标准 MLLM（ViT + Projector + LLM），不加任何任务专用 decoder，靠对视觉 token 引入"多标签下一 token 预测"（NTP-M）监督，在 ADE20K 取得 54.2 mIoU、DDAD 取得 87.6 δ1、RefCOCO val 取得 80.7 cIoU，同时通用 VL 指标与 Qwen3-VL-4B 持平。

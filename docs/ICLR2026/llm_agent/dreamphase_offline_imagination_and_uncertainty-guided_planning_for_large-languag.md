@@ -13,13 +13,17 @@ tags:
   - "语言反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=81PJ2KPnmK](https://openreview.net/forum?id=81PJ2KPnmK)  
 **代码**: https://anonymous.4open.science/r/DreamPhase-A8AD/README.md （匿名仓）  
 **领域**: LLM Agent / 世界模型 / 离线规划  
-**关键词**: LLM 智能体、潜空间世界模型、想象式规划、不确定性门控、语言反思
+**关键词**: LLM 智能体、潜空间世界模型、想象式规划、不确定性门控、语言反思  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/](https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/)  
 
 ## 一句话总结
 DreamPhase 让一个**冻结的策略 LLM** 不再靠真刀真枪地点网页来试错，而是先用一个学到的潜空间世界模型在脑子里「做梦」——模拟出 M 条多步未来轨迹，用「价值减不确定性」给每条打分并过一道安全门，把选中的那条蒸馏成一句自然语言反思塞回 prompt，从而在 WebShop 上把每回合真实 API 调用从 ARMAP-M 的约 40 次砍到 10 次以下（4× 降低），还把执行的不可逆动作减少约 5×，且无需微调 LLM。

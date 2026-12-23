@@ -13,13 +13,17 @@ tags:
   - "离散损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Premier: Personalized Preference Modulation with Learnable User Embedding in Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Premier_Personalized_Preference_Modulation_with_Learnable_User_Embedding_in_Text-to-Image_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 个性化图像生成  
-**关键词**: 个性化文生图、可学习用户嵌入、偏好调制、MM-DiT、离散损失
+**关键词**: 个性化文生图、可学习用户嵌入、偏好调制、MM-DiT、离散损失  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/](https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/)  
 
 ## 一句话总结
 Premier 把每个用户的偏好表示成一个**可学习嵌入**，再用偏好适配器把它和文本提示融合、输出 per-token 调制方向注入 MM-DiT 的调制机制，配合一个离散损失（dispersion loss）拉开不同用户的偏好方向，并用「老用户嵌入的线性组合」解决新用户数据稀缺的冷启动，从而在不需要任何文字偏好描述、只给偏好图的前提下生成更贴合个人口味的图像。

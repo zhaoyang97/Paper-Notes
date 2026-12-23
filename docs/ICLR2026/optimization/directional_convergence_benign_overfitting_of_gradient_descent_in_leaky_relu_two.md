@@ -14,13 +14,17 @@ tags:
   - "neural networks"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional Convergence, Benign Overfitting of Gradient Descent in leaky ReLU two-layer Neural Networks
 
 **会议**: ICLR2026  
 **arXiv**: [2505.16204](https://arxiv.org/abs/2505.16204)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: benign overfitting, directional convergence, leaky ReLU, implicit bias, gradient descent, neural networks
+**关键词**: benign overfitting, directional convergence, leaky ReLU, implicit bias, gradient descent, neural networks  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/](https://papernotes.org/ICLR2026/optimization/directional_convergence_benign_overfitting_of_gradient_descent_in_leaky_relu_two/)  
 
 ## 一句话总结
 

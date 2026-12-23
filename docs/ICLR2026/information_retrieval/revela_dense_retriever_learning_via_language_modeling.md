@@ -13,13 +13,17 @@ tags:
   - "retriever"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revela: Dense Retriever Learning via Language Modeling
 
 **会议**: ICLR2026 Oral  
 **arXiv**: [2506.16552](https://arxiv.org/abs/2506.16552)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: dense retrieval, self-supervised learning, language modeling, in-batch attention, retriever
+**关键词**: dense retrieval, self-supervised learning, language modeling, in-batch attention, retriever  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/](https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/)  
 
 ## 一句话总结
 提出 Revela，通过 in-batch attention 机制将检索器学习融入语言建模——NTP 不仅依赖本序列上下文，还依赖批内其他序列（由检索器相似度加权），无需标注 query-document 对即可训练强大的密集检索器。

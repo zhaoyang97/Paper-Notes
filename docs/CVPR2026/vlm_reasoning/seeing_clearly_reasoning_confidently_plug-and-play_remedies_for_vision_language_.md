@@ -13,13 +13,17 @@ tags:
   - "VLM鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Clearly, Reasoning Confidently: Plug-and-Play Remedies for Vision Language Model Blindness
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19615](https://arxiv.org/abs/2602.19615)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 稀有物体识别, 视觉token增强, 多模态类嵌入, 即插即用, VLM鲁棒性
+**关键词**: 稀有物体识别, 视觉token增强, 多模态类嵌入, 即插即用, VLM鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/)  
 
 ## 一句话总结
 提出一种高效的即插即用模块，通过学习多模态类嵌入来增强 VLM 对稀有物体的识别和推理能力：在视觉端用 cross-attention 适配器精化视觉 token，在文本端注入物体检测提示，无需微调 VLM 即可在 CODA-LM 上获得 72.8→75.4 的显著提升。

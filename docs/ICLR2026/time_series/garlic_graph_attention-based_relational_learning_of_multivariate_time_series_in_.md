@@ -14,6 +14,9 @@ tags:
   - "时间序列分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GARLIC: Graph Attention-based Relational Learning of Multivariate Time Series in Intensive Care
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 不规则多元时间序列 / 可解释医疗 AI  
 **关键词**: ICU 监护, 不规则采样, 缺失值填补, 图注意力, 自解释模型, 时间序列分类  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/](https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/)  
 
 ## 一句话总结
 GARLIC 把"指数衰减填补 + 时滞信号图消息传递 + 跨维序列注意力"串成一条端到端管线，在 ICU 不规则多元时间序列上既刷新预后预测 SOTA，又用学到的注意力权重和图边直接给出观测级/信号级/边级的内生解释。

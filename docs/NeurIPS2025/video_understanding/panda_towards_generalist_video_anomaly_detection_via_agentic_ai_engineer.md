@@ -13,13 +13,17 @@ tags:
   - "chain-of-memory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PANDA: Towards Generalist Video Anomaly Detection via Agentic AI Engineer
 
 **会议**: NEURIPS2025  
 **arXiv**: [2509.26386](https://arxiv.org/abs/2509.26386)  
 **代码**: [GitHub](https://github.com/showlab/PANDA)  
 **领域**: LLM Agent  
-**关键词**: video anomaly detection, agentic AI, RAG, self-reflection, chain-of-memory
+**关键词**: video anomaly detection, agentic AI, RAG, self-reflection, chain-of-memory  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/](https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/)  
 
 ## 一句话总结
 

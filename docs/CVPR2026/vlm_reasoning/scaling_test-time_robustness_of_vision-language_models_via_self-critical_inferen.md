@@ -13,13 +13,17 @@ tags:
   - "测试时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Test-Time Robustness of Vision-Language Models via Self-Critical Inference Framework
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07659](https://arxiv.org/abs/2603.07659)  
 **代码**: [https://github.com/KaihuaTang/Self-Critical-Inference-Framework](https://github.com/KaihuaTang/Self-Critical-Inference-Framework)  
 **领域**: 多模态VLM  
-**关键词**: LVLM鲁棒性, 反事实推理, 语言偏差, 语言敏感性, 测试时缩放
+**关键词**: LVLM鲁棒性, 反事实推理, 语言偏差, 语言敏感性, 测试时缩放  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/](https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/)  
 
 ## 一句话总结
 提出 Self-Critical Inference (SCI) 框架，通过多轮文本+视觉反事实推理的 logit 聚合来同时解决 LVLM 的语言偏差和语言敏感性问题，并提出 DRBench 动态鲁棒性基准来模型特异地评估鲁棒性。增加反事实推理轮次可持续提升鲁棒性，开辟了测试时缩放的新方向。

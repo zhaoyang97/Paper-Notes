@@ -13,6 +13,9 @@ tags:
   - "熵编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩 / 图像压缩 / 立体视觉  
 **关键词**: 立体图像压缩, 频域分解, 跨视角注意力, 棋盘格上下文, 熵编码  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/](https://papernotes.org/CVPR2026/model_compression/freqsic_frequency-aware_stereo_image_compression_with_bi-directional_checkerboar/)  
 
 ## 一句话总结
 针对学习式立体图像压缩"高频细节丢失 + 自回归熵模型太慢"两个痛点，FreqSIC 用频域立体上下文迁移（FSCT）模块在高/低频分量上分别建模左右视角冗余并自适应加权，再把笨重的空间自回归熵模型换成内嵌 FSCT 的双向棋盘格上下文模型，在 InStereo2K / Cityscapes 上取得 SOTA 率失真性能的同时把编解码延迟压到 1.62s（比 BiSIC 的 78.6s 快约 48 倍）。

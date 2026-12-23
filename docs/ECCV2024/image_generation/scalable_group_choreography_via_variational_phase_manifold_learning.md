@@ -13,13 +13,17 @@ tags:
   - "可扩展生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Group Choreography via Variational Phase Manifold Learning
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.18839](https://arxiv.org/abs/2407.18839)  
 **代码**: 无（AIOZ出品）  
 **领域**: 图像生成  
-**关键词**: 群舞生成, 相位流形, 变分自编码器, 音乐驱动舞蹈, 可扩展生成
+**关键词**: 群舞生成, 相位流形, 变分自编码器, 音乐驱动舞蹈, 可扩展生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)  
 
 ## 一句话总结
 本文提出 PDVAE（Phase-conditioned Dance VAE），一种基于相位参数的变分生成模型用于可扩展群舞生成——通过在频域学习舞蹈运动的相位流形（幅度、频率、偏移、相移），实现对**任意数量**舞者的高质量群舞生成，且内存消耗恒定不变，在AIOZ-GDance和AIST-M数据集上全面超越现有方法。

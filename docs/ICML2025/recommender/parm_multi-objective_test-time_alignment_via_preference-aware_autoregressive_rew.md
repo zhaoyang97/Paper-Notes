@@ -13,13 +13,17 @@ tags:
   - "PBLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARM: Multi-Objective Test-Time Alignment via Preference-Aware Autoregressive Reward Model
 
 **会议**: ICML 2025  
 **arXiv**: [2505.06274](https://arxiv.org/abs/2505.06274)  
 **代码**: 无  
 **领域**: 推荐系统 / LLM对齐  
-**关键词**: multi-objective alignment, test-time alignment, autoregressive reward model, preference-aware, PBLoRA
+**关键词**: multi-objective alignment, test-time alignment, autoregressive reward model, preference-aware, PBLoRA  
+**网页版**: [https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/](https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/)  
 
 ## 一句话总结
 提出 PARM 单一统一的偏好感知自回归奖励模型，通过 PBLoRA（Preference-Aware Bilinear Low-Rank Adaptation）将偏好向量条件化到 ARM 中，实现高效的多目标测试时对齐——用 1 个奖励模型替代 k 个独立 ARM，降低推理成本且支持弱到强引导（7B 引导 65B）。

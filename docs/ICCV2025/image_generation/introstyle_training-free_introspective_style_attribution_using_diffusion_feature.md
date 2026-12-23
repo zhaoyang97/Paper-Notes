@@ -14,13 +14,17 @@ tags:
   - "风格检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntroStyle: Training-Free Introspective Style Attribution using Diffusion Features
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.14432](https://arxiv.org/abs/2412.14432)  
 **代码**: [GitHub](https://anandk27.github.io/IntroStyle)  
 **领域**: 图像生成 / 风格归因  
-**关键词**: 风格归因, 扩散模型特征, 免训练, Wasserstein距离, 版权保护, 风格检索
+**关键词**: 风格归因, 扩散模型特征, 免训练, Wasserstein距离, 版权保护, 风格检索  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/](https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/)  
 
 ## 一句话总结
 

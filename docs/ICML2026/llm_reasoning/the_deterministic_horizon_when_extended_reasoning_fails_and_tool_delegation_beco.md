@@ -13,13 +13,17 @@ tags:
   - "状态追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Deterministic Horizon: When Extended Reasoning Fails and Tool Delegation Becomes Necessary
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00376](https://arxiv.org/abs/2606.00376)  
 **代码**: 待确认  
 **领域**: LLM 推理 / Agent  
-**关键词**: 推理失败, 链式思维, 注意力容量, 工具委托, 状态追踪
+**关键词**: 推理失败, 链式思维, 注意力容量, 工具委托, 状态追踪  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/](https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/)  
 
 ## 一句话总结
 本文发现解码器 Transformer 在确定性状态追踪任务上因注意力容量限制存在"**确定性地平线**"（约 19-31 步），超过此阈值扩展推理会导致性能崩溃；通过信息论 + 大规模实证（72 万次评估）证明这是**架构能力**失败而非"简洁性偏好"，并量化论证了工具委托（如符号求解器）的**必要性**——可将准确率从 24-42% 拉到 86-94%。

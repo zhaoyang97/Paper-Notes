@@ -13,13 +13,17 @@ tags:
   - "越狱攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness of Verbal Confidence of LLMs in Adversarial Attacks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06489](https://arxiv.org/abs/2507.06489)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: verbal confidence, 对抗攻击, LLM robustness, 置信度校准, 越狱攻击
+**关键词**: verbal confidence, 对抗攻击, LLM robustness, 置信度校准, 越狱攻击  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/](https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/)  
 
 ## 一句话总结
 首次系统研究 LLM 语言化置信度（verbal confidence）在对抗攻击下的鲁棒性，提出基于扰动和越狱的攻击框架，揭示攻击可导致置信度下降最高 30%、答案翻转率高达 100%，且现有防御策略基本无效。

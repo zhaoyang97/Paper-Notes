@@ -12,6 +12,9 @@ tags:
   - "特征重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Representation Modeling for Domain-Adaptive Segmentation
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 语义分割 / 域自适应 / 自监督学习  
 **关键词**: 无监督域自适应, 掩码表示建模, 语义分割, 辅助任务, 特征重建  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/](https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/)  
 
 ## 一句话总结
 提出在潜在空间而非输入空间做掩码建模的辅助任务MRM，通过轻量级Rebuilder模块对编码器特征做掩码-重建并用分割损失监督，在GTA→Cityscapes上为四种UDA基线平均带来+2.3 mIoU提升，推理时零额外开销。

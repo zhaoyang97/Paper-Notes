@@ -14,13 +14,17 @@ tags:
   - "视觉文本识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARTEN: Visual Question Answering with Mask Generation for Multi-Modal Document Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14140](https://arxiv.org/abs/2503.14140)  
 **代码**: [GitHub](https://github.com/PriNing/Marten)  
 **领域**: 多模态VLM  
-**关键词**: 文档理解、VQAMask、空间感知对齐、Mask生成、OCR-free、视觉文本识别
+**关键词**: 文档理解、VQAMask、空间感知对齐、Mask生成、OCR-free、视觉文本识别  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/](https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/)  
 
 ## 一句话总结
 

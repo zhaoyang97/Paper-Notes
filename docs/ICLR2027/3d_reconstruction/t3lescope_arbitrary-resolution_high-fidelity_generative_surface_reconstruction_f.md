@@ -13,6 +13,9 @@ tags:
   - "多尺度图像条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=LZfkjrtKUq](https://openreview.net/forum?id=LZfkjrtKUq)  
 **论文**: [Project Page](https://pfnet-research.github.io/t3lescope/)  
 **领域**: 重建与渲染  
-**关键词**: 3D重建, 生成式表面重建, 由粗到精级联, 流匹配, 多尺度图像条件化
+**关键词**: 3D重建, 生成式表面重建, 由粗到精级联, 流匹配, 多尺度图像条件化  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/](https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/)  
 
 ## 一句话总结
 T3lescope 通过在推理期将同一个固定分辨率 3D 网格流匹配生成器按「由粗到精」级联复用，并配合与单元解耦的多尺度图像特征库与体素查询注意力，无需逐场景优化即可从多视角带位姿图像重建出任意分辨率、从单物体到城市街区尺度的高保真 3D 表面网格。

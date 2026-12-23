@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12134](https://arxiv.org/abs/2502.12134)  
 **代码**: [https://github.com/xuyige/SoftCoT](https://github.com/xuyige/SoftCoT)  
 **领域**: LLM推理  
-**关键词**: 连续空间推理, 软思维token, 辅助小模型, 投影模块, 灾难性遗忘缓解
+**关键词**: 连续空间推理, 软思维token, 辅助小模型, 投影模块, 灾难性遗忘缓解  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/](https://papernotes.org/ACL2025/llm_reasoning/softcot_soft_chain_of_thought/)  
 
 ## 一句话总结
 提出 SoftCoT，用一个冻结的小型辅助模型（如 LLaMA-3.2-1B）生成实例特定的"软思维 token"（连续隐状态），通过可训练的投影模块映射到主 LLM 的表示空间作为推理前缀，实现参数高效的连续空间 CoT 推理，避免了全模型微调导致的灾难性遗忘问题。

@@ -13,13 +13,17 @@ tags:
   - "医学分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Text–Mask Consistency in Medical Image Segmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=riOevy2RwZ](https://openreview.net/forum?id=riOevy2RwZ)  
 **代码**: 无  
 **领域**: 医学图像 / 文本引导分割 / 多模态对齐  
-**关键词**: 文本-掩码一致性, 对比学习, 双向注意力, KAN, 医学分割
+**关键词**: 文本-掩码一致性, 对比学习, 双向注意力, KAN, 医学分割  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/](https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/)  
 
 ## 一句话总结
 针对文本引导的医学分割中"掩码和文本对不上"的问题，C2Seg 用两阶段方案——预训练阶段用基于文本相似度软标签的对比学习 CaCL 化解模板化临床描述带来的假负样本冲突，融合阶段用双向互补注意力 BCAM 显式构造"语言主导"的空间特征路径，再配 KAN 门控做细粒度选择，在四个公开医学数据集上同时提升文本-掩码一致性和分割精度。

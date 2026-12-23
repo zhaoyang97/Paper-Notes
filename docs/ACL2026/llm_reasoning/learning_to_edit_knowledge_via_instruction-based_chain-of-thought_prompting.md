@@ -13,13 +13,17 @@ tags:
   - "多跳推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Edit Knowledge via Instruction-based Chain-of-Thought Prompting
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05540](https://arxiv.org/abs/2604.05540)  
 **代码**: [https://github.com/FredJDean/CoT2Edit](https://github.com/FredJDean/CoT2Edit)  
 **领域**: LLM推理 / 知识编辑  
-**关键词**: 知识编辑, 思维链, GRPO, RAG, 多跳推理
+**关键词**: 知识编辑, 思维链, GRPO, RAG, 多跳推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/](https://papernotes.org/ACL2026/llm_reasoning/learning_to_edit_knowledge_via_instruction-based_chain-of-thought_prompting/)  
 
 ## 一句话总结
 

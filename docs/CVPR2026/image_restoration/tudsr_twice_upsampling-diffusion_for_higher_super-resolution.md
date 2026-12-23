@@ -13,13 +13,17 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TUDSR: Twice Upsampling-Diffusion for Higher Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_TUDSR_Twice_Upsampling-Diffusion_for_Higher_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/wuer5/TUDSR  
 **领域**: 图像恢复 / 扩散模型超分  
-**关键词**: 真实超分, 一步扩散, LoRA, 二次上采样, GAN
+**关键词**: 真实超分, 一步扩散, LoRA, 二次上采样, GAN  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/tudsr_twice_upsampling-diffusion_for_higher_super-resolution/)  
 
 ## 一句话总结
 针对 SD 这类原生分辨率只有 512² 的扩散模型在 ×8 高倍超分（如 256²→2048²）上崩坏的问题，TUDSR 把"一次性高倍上采样"拆成"两段各自落在模型原生能力内的上采样-扩散"，用两个串联的 LoRA + 一步 GAN 完成，在 4 张 RTX 4090 上训练就能产出 2048² 高质量图，多个真实数据集的感知指标刷到 SOTA，尤其在 ×8 任务上领先明显。

@@ -13,6 +13,9 @@ tags:
   - "间接校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INC: An Indirect Neural Corrector for Auto-Regressive Hybrid PDE Solvers
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 科学计算  
 **关键词**: PDE求解, 混合求解器, 神经网络校正, 自回归稳定性, 间接校正  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/](https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/)  
 
 ## 一句话总结
 提出间接神经校正器(INC)，将学习到的校正项嵌入PDE的右端项（而非直接修改状态），理论证明误差放大降低$\mathcal{O}(\Delta t^{-1}+L)$倍，在6个PDE系统（1D混沌到3D湍流）上大幅改善长期轨迹性能（R²提升达158.7%），实现最高330×加速。

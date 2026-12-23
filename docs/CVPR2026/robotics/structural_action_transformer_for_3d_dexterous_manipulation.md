@@ -13,13 +13,17 @@ tags:
   - "点云策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Action Transformer for 3D Dexterous Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Structural_Action_Transformer_for_3D_Dexterous_Manipulation_CVPR_2026_paper.html)  
 **代码**: 无（仅[项目页](https://xiaohanlei.github.io/projects/SAT)）  
 **领域**: 机器人 / 具身智能（3D 灵巧操作）  
-**关键词**: 灵巧手操作, 跨本体迁移, 动作表示, 流匹配, 点云策略
+**关键词**: 灵巧手操作, 跨本体迁移, 动作表示, 流匹配, 点云策略  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/](https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/)  
 
 ## 一句话总结
 SAT 把灵巧手的动作块从"按时间排列的动作向量序列 $(T,D_a)$"翻转成"按关节排列的轨迹序列 $(D_a,T)$"，让 Transformer 把关节数当成可变序列长度天然处理异构本体，再配一套描述关节功能/运动学角色的 Embodied Joint Codebook，用流匹配从 3D 点云生成整段动作，仅 19.36M 参数就在 11 个仿真任务和 6 个真机双手任务上全面超过 2D/3D baseline。

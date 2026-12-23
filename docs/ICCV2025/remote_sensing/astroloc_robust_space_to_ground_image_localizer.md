@@ -13,13 +13,17 @@ tags:
   - "太空对地观测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstroLoc: Robust Space to Ground Image Localizer
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.07003](https://arxiv.org/abs/2502.07003)  
 **代码**: 无（数据集可在 [https://eol.jsc.nasa.gov/](https://eol.jsc.nasa.gov/) 获取）  
 **领域**: 遥感 / 图像检索 / 地理定位  
-**关键词**: 宇航员照片定位, 跨域图像检索, 对比学习, 无监督挖掘, 太空对地观测
+**关键词**: 宇航员照片定位, 跨域图像检索, 对比学习, 无监督挖掘, 太空对地观测  
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/](https://papernotes.org/ICCV2025/remote_sensing/astroloc_robust_space_to_ground_image_localizer/)  
 
 ## 一句话总结
 提出AstroLoc，首个利用30万张人工标注宇航员照片进行训练的太空对地定位模型，通过查询-卫星配对损失和无监督挖掘技术学习鲁棒的地球表面特征表征，在recall@1上平均提升35%，recall@100持续超过99%，已在实际中完成50万+照片的定位。

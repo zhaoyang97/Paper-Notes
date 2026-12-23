@@ -13,6 +13,9 @@ tags:
   - "编辑保真度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2V-Bench: A Comprehensive Benchmark for Video-to-Video Generation Evaluation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 评测基准  
 **关键词**: 视频到视频生成、评测基准、帧级对应、时序一致性、编辑保真度  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/](https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/)  
 
 ## 一句话总结
 针对视频到视频（V2V）编辑「既要听指令改、又要逐帧对齐源视频」这一现有 T2V/I2V 指标测不出的核心难题，本文提出 V2V-Bench——一个分 5 大类、11 个解耦维度（其中 6 个为 V2V 专属）的评测基准，配合「先查合规、再细评」的四阶段流水线，在 6 个 V2V 核心维度上与人类判断的 Spearman 相关性达到 0.905。

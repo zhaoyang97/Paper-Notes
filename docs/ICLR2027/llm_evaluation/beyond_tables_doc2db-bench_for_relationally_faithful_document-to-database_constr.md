@@ -13,6 +13,9 @@ tags:
   - "长文档评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Tables: Doc2DB-Bench for Relationally Faithful Document-to-Database Construction
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=XOELT3GRtB](https://openreview.net/forum?id=XOELT3GRtB)  
 **代码**: [https://github.com/SetonLiang/Doc2DB-Bench](https://github.com/SetonLiang/Doc2DB-Bench)  
 **领域**: LLM评测  
-**关键词**: 文档到数据库构建, 关系型信息抽取, 逆向数据合成, 能力分类体系, 长文档评测基准
+**关键词**: 文档到数据库构建, 关系型信息抽取, 逆向数据合成, 能力分类体系, 长文档评测基准  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/](https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/)  
 
 ## 一句话总结
 本文提出面向文档到关系数据库构建（Doc2DB）的评测基准 Doc2DB-Bench，通过双支柱能力分类体系与可控的 DB2Doc 逆向合成管线生成 203 篇跨 7 大领域的长文档实例，系统揭示了当前前沿 LLM 在局部实体抽取之外仍难以胜任跨表关系对齐、多跳结构推理与完整性约束检验。

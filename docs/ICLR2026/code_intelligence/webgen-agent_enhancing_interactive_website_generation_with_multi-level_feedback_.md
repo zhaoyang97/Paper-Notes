@@ -13,13 +13,17 @@ tags:
   - "过程监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebGen-Agent: Enhancing Interactive Website Generation with Multi-Level Feedback and Step-Level Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fE14yWa68Z](https://openreview.net/forum?id=fE14yWa68Z)  
 **代码**: 论文未在正文给出公开仓库链接（以 OpenReview 页面为准）  
 **领域**: Agent / 代码生成 / 强化学习  
-**关键词**: 网站生成、视觉反馈、GUI agent、Step-GRPO、过程监督
+**关键词**: 网站生成、视觉反馈、GUI agent、Step-GRPO、过程监督  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/](https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/)  
 
 ## 一句话总结
 WebGen-Agent 让一个写代码的 LLM 在每一步迭代里都拿到「网页截图 + GUI agent 实测」的多层级视觉反馈来改网站代码，再把这两个反馈分数当成步级奖励做 Step-GRPO 强化训练，把 Claude-3.5-Sonnet 在 WebGen-Bench 上的准确率从 26.4% 拉到 51.9%、把 7B 小模型从 38.9% 训到 45.4%。

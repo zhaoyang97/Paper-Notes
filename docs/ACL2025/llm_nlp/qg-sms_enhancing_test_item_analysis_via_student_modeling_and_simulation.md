@@ -13,13 +13,17 @@ tags:
   - "题目难度与区分度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QG-SMS: Enhancing Test Item Analysis via Student Modeling and Simulation
 
 **会议**: ACL 2025  
 **arXiv**: [2503.05888](https://arxiv.org/abs/2503.05888)  
 **代码**: [有](https://github.com/bnguyen5/qg-sms)  
 **领域**: 其他  
-**关键词**: 题目生成评估, 测试项目分析, 学生建模与模拟, LLM评估器, 题目难度与区分度
+**关键词**: 题目生成评估, 测试项目分析, 学生建模与模拟, LLM评估器, 题目难度与区分度  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/](https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/)  
 
 ## 一句话总结
 

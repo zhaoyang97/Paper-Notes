@@ -13,12 +13,16 @@ tags:
   - "对抗负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SnaPhArd Contrast Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4cZvjp8Iwk](https://openreview.net/forum?id=4cZvjp8Iwk)  
 **领域**: 自监督 / 表示学习  
-**关键词**: 对比学习, 难样本, 最优性分析, 解坍缩, 对抗负样本
+**关键词**: 对比学习, 难样本, 最优性分析, 解坍缩, 对抗负样本  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/](https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/)  
 
 ## 一句话总结
 本文从最优性条件出发，理论证明了对比学习中"简单样本"会把最优解钉死、诱发解坍缩，进而提出 SPACL：用动态锚点+最远点迭代挑难正样本、用对抗生成器造难负样本、再用相对阈值筛掉平凡负样本，在图像分类、知识图谱链接预测和域外意图检测三类任务上一致超过或持平 SOTA。

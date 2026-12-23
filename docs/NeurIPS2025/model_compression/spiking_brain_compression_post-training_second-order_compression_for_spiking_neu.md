@@ -13,13 +13,17 @@ tags:
   - "量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Brain Compression: Post-Training Second-Order Compression for Spiking Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03996](https://arxiv.org/abs/2506.03996)  
 **代码**: 暂无  
 **领域**: 模型压缩  
-**关键词**: 脉冲神经网络, 后训练压缩, Hessian矩阵, 非结构化剪枝, 量化
+**关键词**: 脉冲神经网络, 后训练压缩, Hessian矩阵, 非结构化剪枝, 量化  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/](https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/)  
 
 ## 一句话总结
 

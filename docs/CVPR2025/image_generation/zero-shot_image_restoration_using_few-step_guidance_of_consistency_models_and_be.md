@@ -13,13 +13,17 @@ tags:
   - "少步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Image Restoration Using Few-Step Guidance of Consistency Models (and Beyond)
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.20596](https://arxiv.org/abs/2412.20596)  
 **代码**: [https://github.com/tirer-lab/CM4IR](https://github.com/tirer-lab/CM4IR)  
 **领域**: 图像生成  
-**关键词**: 零样本图像恢复, 一致性模型, 噪声注入, 反投影引导, 少步推理
+**关键词**: 零样本图像恢复, 一致性模型, 噪声注入, 反投影引导, 少步推理  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/](https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/)  
 
 ## 一句话总结
 CM4IR 提出一种基于一致性模型（Consistency Model）的零样本图像恢复方案，通过新颖的噪声注入机制（解耦去噪/注入噪声级别 + 随机/估计噪声分割）结合反投影引导和更好的初始化，仅用 4 次神经网络评估即超越需要 20-1000 次的现有扩散模型方法。

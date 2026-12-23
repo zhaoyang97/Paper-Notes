@@ -14,6 +14,9 @@ tags:
   - "AI-人协同标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveClin: A Live Clinical Benchmark without Leakage
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/AQ-MedAI/LiveClin](https://github.com/AQ-MedAI/LiveClin)  
 **领域**: LLM 评测 / 医疗大模型 / 动态基准  
 **关键词**: 数据污染, 知识过时, 医疗 LLM, 临床路径, 多模态评测, AI-人协同标注  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/](https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/)  
 
 ## 一句话总结
 LiveClin 用每半年更新一次、源自最新同行评议病例报告的"活基准"，把单题问答升级为模拟完整临床路径的多模态序列考试，从根上抵抗数据污染与知识过时——26 个模型里最强的 Case Accuracy 也仅 35.7%，且仍落后于主任医师。

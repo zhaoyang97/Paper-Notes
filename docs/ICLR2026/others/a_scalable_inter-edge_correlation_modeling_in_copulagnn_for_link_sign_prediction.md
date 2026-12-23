@@ -12,6 +12,9 @@ tags:
   - "Gramian矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Inter-edge Correlation Modeling in CopulaGNN for Link Sign Prediction
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: 签名图, 链接符号预测, 高斯Copula, 边间相关性, Gramian矩阵  
+**网页版**: [https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/](https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/)  
 
 ## 一句话总结
 将 CopulaGNN 从节点级扩展到边级，通过将相关矩阵构造为边嵌入的 Gramian 矩阵并利用 Woodbury 恒等式重构条件概率分布，实现了在签名图上对边间统计依赖的可扩展建模，用于链接符号预测任务。

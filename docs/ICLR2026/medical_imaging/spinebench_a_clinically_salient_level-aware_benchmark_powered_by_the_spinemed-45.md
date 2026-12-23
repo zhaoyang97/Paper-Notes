@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpineBench: 一个临床显著、椎体节段感知的脊柱诊疗评测基准与 SpineMed-450k 语料库
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sHeQG5aav8](https://openreview.net/forum?id=sHeQG5aav8)  
 **代码**: 无  
 **领域**: 医学图像 / 多模态VLM / 评测基准  
-**关键词**: 脊柱诊疗, 节段感知推理, 临床指令数据, 评测基准, 课程学习
+**关键词**: 脊柱诊疗, 节段感知推理, 临床指令数据, 评测基准, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/](https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/)  
 
 ## 一句话总结
 本文以脊柱外科医生全程参与（clinician-in-the-loop）的方式构建了 45 万条规模、可溯源的多模态脊柱诊疗指令语料 **SpineMed-450k** 与配套评测基准 **SpineBench**，揭示了当前大视觉语言模型在「定位到具体椎体节段」的精细推理上系统性薄弱，并用一个仅 7B 的微调模型 **SpineGPT** 证明专科指令数据能让小模型达到接近 Gemini-2.5-Pro 的临床效果。

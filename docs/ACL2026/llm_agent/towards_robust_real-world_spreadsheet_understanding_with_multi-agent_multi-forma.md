@@ -13,13 +13,17 @@ tags:
   - "渐进式阅读"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Real-World Spreadsheet Understanding with Multi-Agent Multi-Format Collaboration
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12282](https://arxiv.org/abs/2604.12282)  
 **代码**: [github](https://github.com/renhouxing/SpreadsheetAgent)  
 **领域**: LLM Agent  
-**关键词**: 电子表格理解, 多智能体框架, 多格式推理, 结构化信息提取, 渐进式阅读
+**关键词**: 电子表格理解, 多智能体框架, 多格式推理, 结构化信息提取, 渐进式阅读  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/](https://papernotes.org/ACL2026/llm_agent/towards_robust_real-world_spreadsheet_understanding_with_multi-agent_multi-forma/)  
 
 ## 一句话总结
 

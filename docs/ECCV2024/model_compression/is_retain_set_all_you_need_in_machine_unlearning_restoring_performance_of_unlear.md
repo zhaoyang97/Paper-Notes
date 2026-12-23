@@ -13,13 +13,17 @@ tags:
   - "OOD数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Retain Set All You Need in Machine Unlearning? Restoring Performance of Unlearned Models with Out-Of-Distribution Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.12922](https://arxiv.org/abs/2404.12922)  
 **代码**: [有](https://github.com/jbonato1/SCAR)  
 **领域**: 模型压缩 / 机器遗忘  
-**关键词**: 机器遗忘, 知识蒸馏, Mahalanobis距离, 无保留集, OOD数据
+**关键词**: 机器遗忘, 知识蒸馏, Mahalanobis距离, 无保留集, OOD数据  
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "多标签分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARC: Dual Adjustment Reasoning with Counterfactuals for Trustworthy Chest X-ray Classification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 医学图像  
 **关键词**: 胸片分类, 因果推断, 反事实推理, 后门调整, 多标签分类  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/](https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/)  
 
 ## 一句话总结
 DARC 把胸片多标签分类里的两类伪相关（非病理视觉混杂物的捷径学习、病理共现导致的特征纠缠）从因果机制上分开处理——用一条全局流做后门调整、一条局部流做反事实推理，再在 logit 层融合，使模型在分类性能、可解释性、鲁棒性上同时领先。

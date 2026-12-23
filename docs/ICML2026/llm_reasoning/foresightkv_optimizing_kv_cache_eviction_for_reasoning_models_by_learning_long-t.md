@@ -13,13 +13,17 @@ tags:
   - "长期贡献预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForesightKV: Optimizing KV Cache Eviction for Reasoning Models by Learning Long-Term Contribution
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03203](https://arxiv.org/abs/2602.03203)  
 **代码**: https://github.com/RUCAIBox/ForesightKV  
 **领域**: LLM效率 / KV Cache 压缩 / 长推理  
-**关键词**: KV cache eviction, 推理模型, Golden Eviction, GRPO, 长期贡献预测
+**关键词**: KV cache eviction, 推理模型, Golden Eviction, GRPO, 长期贡献预测  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/](https://papernotes.org/ICML2026/llm_reasoning/foresightkv_optimizing_kv_cache_eviction_for_reasoning_models_by_learning_long-t/)  
 
 ## 一句话总结
 ForesightKV 训练一个轻量打分模型，按"未来注意力贡献"动态淘汰 KV 对：先用 Golden Eviction 算法从完整 trace 中蒸馏出最优淘汰序列作监督信号，再用 GRPO 强化学习以"低熵 token 损失增量平方和"为奖励微调策略，在 AIME2024/2025 上用一半 KV 预算超过 SnapKV/H2O/R-KV，4K 预算可保留 99% 原模型性能。

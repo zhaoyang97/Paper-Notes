@@ -12,13 +12,17 @@ tags:
   - "agent security"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agents Are the Antidote to Walled Gardens
 
 **会议**: ICML 2026  
 **arXiv**: [2506.23978](https://arxiv.org/abs/2506.23978)  
 **代码**: 无（立场论文）  
 **领域**: LLM Agent / 互操作性 / AI 治理  
-**关键词**: LLM agent, universal interoperability, walled gardens, data portability, agent security
+**关键词**: LLM agent, universal interoperability, walled gardens, data portability, agent security  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/](https://papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/)  
 
 ## 一句话总结
 这是一篇 ICML 2026 立场论文，主张 LLM 智能体能够通过自动格式转换 + 拟人化 UI 交互"绕过"主流平台的 API 封闭策略，实现"通用互操作性"（universal interoperability），从而瓦解传统网络效应造成的"围墙花园"，但同时需要 ML 社区主动建立 agent-friendly 接口、安全机制和生态基础设施来管控随之而来的安全、法律与新一层 lock-in 风险。

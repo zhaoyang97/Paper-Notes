@@ -13,6 +13,9 @@ tags:
   - "representation geometry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI-Generated Video Detection via Perceptual Straightening
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/ChristianInterno/ReStraV)  
 **领域**: 模型压缩  
 **关键词**: AI-generated video detection, perceptual straightening, DINOv2, temporal curvature, representation geometry  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/](https://papernotes.org/NeurIPS2025/model_compression/ai-generated_video_detection_via_perceptual_straightening/)  
 
 ## 一句话总结
 提出 ReStraV 方法，基于"感知拉直"假说（真实视频在神经表示空间形成更直的轨迹），利用 DINOv2 特征空间中的时间曲率和步距统计量训练轻量分类器检测 AI 生成视频，在 VidProM 上达到 97.17% 准确率和 98.63% AUROC，推理仅需 ~48ms。

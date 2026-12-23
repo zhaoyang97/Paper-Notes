@@ -13,13 +13,17 @@ tags:
   - "cloze 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Captioner: Data Pipeline, Models, and Benchmark for Omni Detailed Perception
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z091XLyVkJ](https://openreview.net/forum?id=Z091XLyVkJ)  
 **代码**: https://github.com/ddlBoJack/Omni-Captioner  
 **领域**: 多模态VLM  
-**关键词**: 全模态感知, 详细描述, agentic 数据合成, 幻觉抑制, cloze 评测
+**关键词**: 全模态感知, 详细描述, agentic 数据合成, 幻觉抑制, cloze 评测  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/](https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/)  
 
 ## 一句话总结
 针对全模态语言模型「描述越详细、幻觉越多」的共生难题，本文用一个会调用工具的「侦探式」agentic 数据管线（Omni-Detective）自动产出高细节、低幻觉的音视频描述数据，两阶段课程训练出 Audio-Captioner / Omni-Captioner，并设计 cloze 完形填空式评测基准 Omni-Cloze，在 VDC、MMAU、Omni-Cloze 等多个基准上刷到开源 SOTA、逼平 Gemini 2.5 Pro。

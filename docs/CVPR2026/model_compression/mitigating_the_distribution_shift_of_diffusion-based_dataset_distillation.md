@@ -13,13 +13,17 @@ tags:
   - "行列式点过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating The Distribution Shift of Diffusion-based Dataset Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Mitigating_The_Distribution_Shift_of_Diffusion-based_Dataset_Distillation_CVPR_2026_paper.html)  
 **代码**: 未公布  
 **领域**: 模型压缩 / 数据集蒸馏 / 扩散模型  
-**关键词**: 数据集蒸馏, 扩散模型, 分布偏移, 稀疏正则, 行列式点过程
+**关键词**: 数据集蒸馏, 扩散模型, 分布偏移, 稀疏正则, 行列式点过程  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/](https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/)  
 
 ## 一句话总结
 本文指出"用扩散模型做数据集蒸馏"会同时遭遇训练期与采样期两类分布偏移，提出两阶段框架——训练时用 L1 稀疏正则（RSM）逼扩散模型学一个紧凑稀疏的"蒸馏感知"流形，采样时放弃逐个 i.i.d. 的贪心生成、改为同步去噪整批样本并加 DPP 多样性 + 分布匹配两个协同引导（CGS），在 ImageNet 子集与 ImageNet-1K 上以更低算力取得 SOTA。

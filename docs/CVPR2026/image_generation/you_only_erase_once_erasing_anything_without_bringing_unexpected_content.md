@@ -13,13 +13,17 @@ tags:
   - "实体一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Only Erase Once: Erasing Anything without Bringing Unexpected Content
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_You_Only_Erase_Once_Erasing_Anything_without_Bringing_Unexpected_Content_CVPR_2026_paper.html)  
 **代码**: https://zyxunh.github.io/YOEO-ProjectPage/ (有)  
 **领域**: 扩散模型 / 图像编辑 / 物体擦除  
-**关键词**: 物体擦除, 扩散蒸馏, 非配对监督, 杂物抑制, 实体一致性
+**关键词**: 物体擦除, 扩散蒸馏, 非配对监督, 杂物抑制, 实体一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/](https://papernotes.org/CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content/)  
 
 ## 一句话总结
 YOEO 用一个**仅靠真实图像、没有"擦除后真值"的非配对数据**训练出来的少步扩散擦除模型，靠"杂物检测器 + 实体一致性"两个无需配对的监督信号，把物体一次性干净擦掉而不冒出多余内容，参数只有 860M 却在杂物指标上把 12B 的 Flux 系方法甩开一大截。

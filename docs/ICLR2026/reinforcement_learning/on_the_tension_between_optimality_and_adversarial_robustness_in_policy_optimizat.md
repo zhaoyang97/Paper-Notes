@@ -13,13 +13,17 @@ tags:
   - "最优-鲁棒张力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Tension Between Optimality and Adversarial Robustness in Policy Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ion4VYJWvo](https://openreview.net/forum?id=ion4VYJWvo)  
 **代码**: https://github.com/RyanHaoranLi/BARPO  
 **领域**: 强化学习 / 对抗鲁棒性 / 策略优化  
-**关键词**: 对抗鲁棒强化学习, 策略梯度, 一阶稳定策略, 双层优化, 最优-鲁棒张力
+**关键词**: 对抗鲁棒强化学习, 策略梯度, 一阶稳定策略, 双层优化, 最优-鲁棒张力  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/)  
 
 ## 一句话总结
 这篇论文从优化视角揭示：尽管理论上"最优策略"与"鲁棒最优策略"可以一致，但在实际策略梯度训练里标准优化（SPO）与对抗鲁棒优化（ARPO）会收敛到不同的一阶稳定策略，从而产生"鲁棒性 vs 自然回报"的张力；其根因是最强对抗把优化地形重塑得崎岖、制造大量"黏滞"的次优稳定点，作者据此提出双层框架 BARPO 通过调制对抗强度抹平地形，在 MuJoCo 上同时拿到高自然回报和强鲁棒性。

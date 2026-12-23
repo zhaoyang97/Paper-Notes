@@ -14,6 +14,9 @@ tags:
   - "test-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mini-o3: Scaling Up Reasoning Patterns and Interaction Turns for Visual Search
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 将开源（论文承诺释放 code/data/model）  
 **领域**: 多模态视觉推理 / 工具增强 Agent  
 **关键词**: 视觉搜索、thinking-with-image、多轮工具调用、强化学习、GRPO、test-time scaling  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/](https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/)  
 
 ## 一句话总结
 Mini-o3 用「难样本数据集 + 多样化冷启动轨迹 + over-turn masking」三件套，把一个只训练到 6 轮交互的 VLM，在推理时自然扩展到数十轮 trial-and-error 探索，复现出 OpenAI o3 式的深度视觉搜索能力并刷新 SOTA。

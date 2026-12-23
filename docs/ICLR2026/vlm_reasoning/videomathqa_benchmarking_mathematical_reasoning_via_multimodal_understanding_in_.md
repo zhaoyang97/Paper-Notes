@@ -13,6 +13,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMathQA: Benchmarking Mathematical Reasoning via Multimodal Understanding in Video
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM / 视频推理 / 数学推理评测  
 **关键词**: 视频数学推理, 多模态理解, 长视频问答, 逐步推理标注, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/](https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/)  
 
 ## 一句话总结
 VideoMathQA 构建了一个面向真实教学视频的数学推理 benchmark，用 420 个视频问答、2,945 条专家步骤标注和多层评测协议检验模型能否在视频、字幕、语音与数学知识之间做长程、多步、可诊断的推理。

@@ -13,13 +13,17 @@ tags:
   - "反应-描述转换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChemActor: Enhancing Automated Extraction of Chemical Synthesis Actions with LLM-Generated Data
 
 **会议**: ACL 2025  
 **arXiv**: [2506.23520](https://arxiv.org/abs/2506.23520)  
 **代码**: [https://github.com/Zhanghahah/ChemActor](https://github.com/Zhanghahah/ChemActor)  
 **领域**: AIGC检测  
-**关键词**: 化学合成动作提取、LLM数据生成、分布散度数据筛选、循环审查指标、反应-描述转换
+**关键词**: 化学合成动作提取、LLM数据生成、分布散度数据筛选、循环审查指标、反应-描述转换  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/](https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/)  
 
 ## 一句话总结
 

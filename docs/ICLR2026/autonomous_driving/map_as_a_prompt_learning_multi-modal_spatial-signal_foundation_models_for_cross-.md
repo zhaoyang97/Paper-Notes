@@ -15,6 +15,9 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Map as a Prompt: Learning Multi-Modal Spatial-Signal Foundation Models for Cross-scenario Wireless Localization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 无线定位 / 多模态基础模型  
 **关键词**: 无线定位, 信道状态信息 (CSI), 自监督预训练, 掩码建模, 提示微调, 3D 地图, 基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/](https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/)  
 
 ## 一句话总结
 提出 **SigMap**：一个把 3D 地图当作"软提示"喂给无线信道基础模型的方法，用周期自适应掩码做自监督预训练、用地图条件化的图神经网络提示做参数高效微调，在跨场景无线定位上实现零样本/少样本的强泛化。

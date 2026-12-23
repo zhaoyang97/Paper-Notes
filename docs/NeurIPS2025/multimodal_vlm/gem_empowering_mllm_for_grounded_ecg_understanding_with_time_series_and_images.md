@@ -13,13 +13,17 @@ tags:
   - "心电图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Empowering MLLM for Grounded ECG Understanding with Time Series and Images
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.06073](https://arxiv.org/abs/2503.06073)  
 **代码**: [https://github.com/lanxiang1017/GEM](https://github.com/lanxiang1017/GEM)  
 **领域**: 多模态VLM  
-**关键词**: ECG理解, 多模态大模型, 时序信号, 接地诊断, 心电图
+**关键词**: ECG理解, 多模态大模型, 时序信号, 接地诊断, 心电图  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/](https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/)  
 
 ## 一句话总结
 提出 GEM，首个统一 ECG 时间序列、12 导联 ECG 图像和文本的多模态大语言模型，通过双编码器框架、跨模态对齐和知识引导的指令数据生成，实现了基于可量化生理特征的接地心电图诊断，诊断准确率提升 7.4%，可解释性提升 22.7%，接地能力提升 25.3%。

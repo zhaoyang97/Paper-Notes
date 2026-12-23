@@ -13,6 +13,9 @@ tags:
   - "多衰减调制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFR and HDR Video from Multi-Attenuated Spikes Using a Rapidly Rotating SpokeND Filter
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像恢复 / 视频重建  
 **关键词**: 脉冲相机, HDR视频重建, 高帧率, SpokeND滤光片, 多衰减调制  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/](https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/)  
 
 ## 一句话总结
 在脉冲（spike）相机前架一片高速旋转的镂空式中性密度滤光片（SpokeND），让每个像素周期性地以多档衰减采样光强，再用两阶段的 ReST-Net（ReGain 去空间衰减 + ReFine 去时间闪烁）从这些「多衰减脉冲」里重建出最高 2000 FPS 的高帧率（HFR）兼高动态范围（HDR）视频。

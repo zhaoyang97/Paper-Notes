@@ -14,6 +14,9 @@ tags:
   - "AI 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Planning Emerges with Scale
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/hannamw/model-planning-public](https://github.com/hannamw/model-planning-public)  
 **领域**: 可解释性 / 机制可解释性（Mechanistic Interpretability）  
 **关键词**: 隐式规划、特征电路、Transcoder、Qwen-3、规模效应、AI 安全  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/](https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/)  
 
 ## 一句话总结
 作者给"LLM 隐式规划"下了一个**可因果验证**的定义（前向规划 + 后向规划），用 transcoder 特征电路在 Qwen-3（0.6B–14B）家族上做实验，发现规划能力随模型规模涌现：简单语法一致任务（a/an）在 14B 才稳定成功，押韵对句任务里模型只会前向规划而几乎不会后向规划。

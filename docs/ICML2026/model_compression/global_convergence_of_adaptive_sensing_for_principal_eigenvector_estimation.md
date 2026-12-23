@@ -13,13 +13,17 @@ tags:
   - "收敛性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence of Adaptive Sensing for Principal Eigenvector Estimation
 
 **会议**: ICML 2026  
 **arXiv**: [2505.10882](https://arxiv.org/abs/2505.10882)  
 **代码**: 待确认  
 **领域**: 优化理论 / 流式 PCA  
-**关键词**: 主成分分析, 自适应感知, 流式学习, 压缩测量, 收敛性分析
+**关键词**: 主成分分析, 自适应感知, 流式学习, 压缩测量, 收敛性分析  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/](https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/)  
 
 ## 一句话总结
 本文建立压缩流式 PCA 的最优收敛率——使用每步两个**自适应**测量的 Oja 算法在有噪声观测下的误差上界与信息论下界匹配（均为 $\Theta(\lambda_1 \lambda_2 d^2 / (\Delta^2 t))$），首次揭示压缩相对完全观测的根本代价是额外的 $d$ 因子，而自适应相对非自适应又救回一个 $d$ 因子。

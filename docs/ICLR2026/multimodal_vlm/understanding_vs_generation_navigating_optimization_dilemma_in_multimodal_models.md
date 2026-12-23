@@ -13,13 +13,17 @@ tags:
   - "自我反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding vs. Generation: Navigating Optimization Dilemma in Multimodal Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1smez00sCm](https://openreview.net/forum?id=1smez00sCm)  
 **代码**: https://github.com/sen-ye/R3  
 **领域**: 多模态VLM / 统一理解生成模型  
-**关键词**: 统一多模态模型, 理解-生成权衡, 生成式思维链, 强化学习, 自我反思
+**关键词**: 统一多模态模型, 理解-生成权衡, 生成式思维链, 强化学习, 自我反思  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/](https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/)  
 
 ## 一句话总结
 针对统一多模态模型里"提升生成就掉理解、提升理解就掉生成"的优化困境，本文提出 Reason-Reflect-Refine（R3）框架，把单步图像生成改写成"推理→生成→反思→再生成"的多步链式过程，让生成内在依赖模型的理解能力，再用树状强化学习训练，最终在 BAGEL 上同时把生成（GenEval++ 0.371→0.689）和理解（ITA 60.6→73.4）都显著拉高。

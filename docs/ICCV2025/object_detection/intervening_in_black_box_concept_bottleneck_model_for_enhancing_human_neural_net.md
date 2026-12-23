@@ -13,13 +13,17 @@ tags:
   - "模型修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervening in Black Box: Concept Bottleneck Model for Enhancing Human-Neural Network Mutual Understanding
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.22803](https://arxiv.org/abs/2506.22803)  
 **代码**: [https://github.com/XiGuaBo/CBM-HNMU](https://github.com/XiGuaBo/CBM-HNMU)  
 **领域**: 目标检测  
-**关键词**: 可解释性, 概念瓶颈模型, 黑盒干预, 知识蒸馏, 模型修正
+**关键词**: 可解释性, 概念瓶颈模型, 黑盒干预, 知识蒸馏, 模型修正  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/](https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/)  
 
 ## 一句话总结
 

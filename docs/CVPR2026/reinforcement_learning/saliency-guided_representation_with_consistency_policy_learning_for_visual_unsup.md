@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saliency-Guided Representation with Consistency Policy Learning for Visual Unsupervised Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Saliency-Guided_Representation_with_Consistency_Policy_Learning_for_Visual_Unsupervised_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/bofusun/SRCP  
 **领域**: 强化学习 / 无监督强化学习 / 零样本泛化  
-**关键词**: 后继表征, 视觉URL, 显著性引导表征, 一致性策略, 零样本泛化
+**关键词**: 后继表征, 视觉URL, 显著性引导表征, 一致性策略, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/](https://papernotes.org/CVPR2026/reinforcement_learning/saliency-guided_representation_with_consistency_policy_learning_for_visual_unsup/)  
 
 ## 一句话总结
 针对后继表征（SR）方法在高维视觉无监督强化学习（URL）中失效的问题，SRCP 用显著性引导的动力学任务把表征学习从 SR 目标中解耦出来、让编码器专注于动力学相关区域，并用带分类器自由引导的一致性策略建模多模态技能，在 ExORL 的 16 个视觉控制任务上取得了 SOTA 零样本泛化。

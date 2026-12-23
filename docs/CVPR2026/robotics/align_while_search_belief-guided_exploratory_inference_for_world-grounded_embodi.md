@@ -13,6 +13,9 @@ tags:
   - "物体搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LGAI-Research/AWS-agent (有)  
 **领域**: 具身智能 / LLM Agent  
 **关键词**: 部分可观测, 信念推断, 信息增益, 测试时自适应, 物体搜索  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/](https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/)  
 
 ## 一句话总结
 针对 LLM 具身 agent 在部分可观测环境下「搜索物体时只会机械重放训练轨迹」的问题，AWS 把搜索建模成单状态的贝叶斯自适应控制——在测试时维护一个分层信念（全局语言假设 + 低层动作分布），用冻结 LLM 模拟观测来做「更新→投影」的信念刷新，并按预测信息增益选动作，**不更新任何梯度**就把搜索成功率和 token 开销同时压过了推理时扩展与训练时世界模型基线。

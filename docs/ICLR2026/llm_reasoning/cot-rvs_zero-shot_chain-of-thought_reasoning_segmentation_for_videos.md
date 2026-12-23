@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-RVS: Zero-Shot Chain-of-Thought Reasoning Segmentation for Videos
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.18561](https://arxiv.org/abs/2505.18561)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 推理视频分割, Chain-of-Thought, 零样本, 关键帧选择, 多模态大模型
+**关键词**: 推理视频分割, Chain-of-Thought, 零样本, 关键帧选择, 多模态大模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/](https://papernotes.org/ICLR2026/llm_reasoning/cot-rvs_zero-shot_chain-of-thought_reasoning_segmentation_for_videos/)  
 
 ## 一句话总结
 

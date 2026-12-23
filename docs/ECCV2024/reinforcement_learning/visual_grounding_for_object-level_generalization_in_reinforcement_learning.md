@@ -14,13 +14,17 @@ tags:
   - "intrinsic reward"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Grounding for Object-Level Generalization in Reinforcement Learning
 
 **会议**: ECCV2024  
 **arXiv**: [2408.01942](https://arxiv.org/abs/2408.01942)  
 **代码**: [PKU-RL/COPL](https://github.com/PKU-RL/COPL)  
 **领域**: 强化学习  
-**关键词**: visual grounding, zero-shot generalization, VLM, Minecraft, CLIP, intrinsic reward
+**关键词**: visual grounding, zero-shot generalization, VLM, Minecraft, CLIP, intrinsic reward  
+**网页版**: [https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)  
 
 ## 一句话总结
 利用视觉语言模型 (MineCLIP) 的 visual grounding 能力生成目标物体的 confidence map，通过奖励设计和任务表征两条路径将 VLM 知识迁移到强化学习中，实现对未见物体和指令的零样本泛化。

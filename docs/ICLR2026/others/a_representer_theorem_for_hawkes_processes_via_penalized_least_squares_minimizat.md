@@ -12,6 +12,9 @@ tags:
   - "非参数估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 点过程 / 核方法  
 **关键词**: Hawkes过程, 表示定理, RKHS, Fredholm积分方程, 非参数估计  
+**网页版**: [https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/](https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/)  
 
 ## 一句话总结
 为线性多元 Hawkes 过程在 RKHS 框架下的触发核估计建立了新型表示定理，证明最优估计器可用等价核在数据点上的线性组合表示且对偶系数全部解析地等于 1，无需求解对偶优化问题，从而实现高效可扩展的非参数估计。

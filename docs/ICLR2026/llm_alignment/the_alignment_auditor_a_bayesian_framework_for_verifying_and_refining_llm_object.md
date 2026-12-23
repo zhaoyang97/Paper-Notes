@@ -13,13 +13,17 @@ tags:
   - "对齐审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Alignment Auditor: A Bayesian Framework for Verifying and Refining LLM Objectives
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CH7TfRLqSF](https://openreview.net/forum?id=CH7TfRLqSF)  
 **代码**: https://github.com/ai4ai-lab/IRL-Alignment-Auditor  
 **领域**: 对齐RLHF / LLM 安全审计  
-**关键词**: 贝叶斯逆强化学习, 奖励推断, 非可辨识性, 不确定性量化, 对齐审计
+**关键词**: 贝叶斯逆强化学习, 奖励推断, 非可辨识性, 不确定性量化, 对齐审计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/](https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/)  
 
 ## 一句话总结
 把"逆强化学习恢复 LLM 隐式奖励"从一次性点估计，重构成一套贝叶斯审计流程——先用变分推断恢复奖励的**后验分布**而非单点，再用序贯贝叶斯更新让后验逐轮收缩、用认知不确定性诊断暴露捷径与分布外输入，最后把收缩后的低不确定性奖励直接喂回 RLHF，证明它能复现 oracle 奖励的对齐效果（毒性下降曲线几乎重合）。

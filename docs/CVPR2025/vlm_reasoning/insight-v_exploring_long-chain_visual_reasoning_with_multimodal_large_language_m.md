@@ -13,13 +13,17 @@ tags:
   - "数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Insight-V: Exploring Long-Chain Visual Reasoning with Multimodal Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14432](https://arxiv.org/abs/2411.14432)  
 **代码**: [https://github.com/dongyh20/Insight-V](https://github.com/dongyh20/Insight-V)  
 **领域**: 多模态VLM  
-**关键词**: 长链推理, 多智能体系统, 视觉推理, 偏好优化, 数据生成
+**关键词**: 长链推理, 多智能体系统, 视觉推理, 偏好优化, 数据生成  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/](https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/)  
 
 ## 一句话总结
 Insight-V 提出一个包含数据生成 pipeline 和多智能体推理系统的视觉推理增强方案：通过渐进式生成+多粒度评估构建高质量长链推理数据，设计推理Agent和总结Agent协作解题，配合迭代DPO进一步提升推理质量，在7个视觉推理基准上实现平均7%的提升。

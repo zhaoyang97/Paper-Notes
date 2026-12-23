@@ -13,6 +13,9 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs can Perform Multi-Dimensional Analytic Writing Assessments
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/jaaack-wang/multi-dimensional-analytic-writing-assessments)  
 **领域**: LLM/NLP  
 **关键词**: 自动写作评估, 多维分析评分, 反馈评论生成, L2学术写作, LLM-as-judge  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/](https://papernotes.org/ACL2025/llm_nlp/llm_writing_assessment/)  
 
 ## 一句话总结
 

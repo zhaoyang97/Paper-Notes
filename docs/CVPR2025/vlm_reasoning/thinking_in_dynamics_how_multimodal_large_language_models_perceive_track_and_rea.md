@@ -13,13 +13,17 @@ tags:
   - "基准评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12746](https://arxiv.org/abs/2603.12746)  
 **代码**: [https://dyn-bench.github.io/](https://dyn-bench.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大模型, 时空推理, 4D世界理解, 动态感知, 基准评测
+**关键词**: 多模态大模型, 时空推理, 4D世界理解, 动态感知, 基准评测  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
 
 ## 一句话总结
 本文提出 Dyn-Bench——首个系统评估多模态大模型（MLLMs）在物理4D世界中动态感知、追踪和推理能力的大规模基准，包含 1K 视频、7K VQA 对和 3K 动态目标定位对，发现现有模型无法同时在时空推理和动态定位上表现良好，并提出 Mask-Guided Fusion 和 ST-TCM 两种结构化增强方法显著提升表现。

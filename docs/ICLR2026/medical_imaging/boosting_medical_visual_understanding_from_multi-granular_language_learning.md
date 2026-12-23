@@ -13,13 +13,17 @@ tags:
   - "视觉-语言预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Medical Visual Understanding From Multi-Granular Language Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.15943](https://arxiv.org/abs/2511.15943)  
 **代码**: [https://github.com/HUANGLIZI/MGLL](https://github.com/HUANGLIZI/MGLL)  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 医学图像预训练, 多标签对比学习, 多粒度对齐, CLIP改进, 视觉-语言预训练
+**关键词**: 医学图像预训练, 多标签对比学习, 多粒度对齐, CLIP改进, 视觉-语言预训练  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/](https://papernotes.org/ICLR2026/medical_imaging/boosting_medical_visual_understanding_from_multi-granular_language_learning/)  
 
 ## 一句话总结
 提出 Multi-Granular Language Learning (MGLL)，一个即插即用的对比学习框架，通过 soft CLIP loss、point-wise loss 和 smooth KL 散度联合优化，实现医学图像与多标签多粒度文本描述的对齐，在眼底和 X 光数据集上全面超越 SOTA 方法，并可作为视觉编码器嵌入多模态大语言模型提升诊断准确率最高达 34.1%。

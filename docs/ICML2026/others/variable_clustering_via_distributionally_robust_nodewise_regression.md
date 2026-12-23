@@ -12,13 +12,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 通过分布式鲁棒逐节点回归的变量聚类
 
 **会议**: ICML 2026  
 **arXiv**: [2212.07944](https://arxiv.org/abs/2212.07944)  
 **代码**: https://github.com/xuxiao2695/dro-subspace-clustering  
 **领域**: 优化 / 变量聚类  
-**关键词**: 变量聚类, 子空间聚类, 逐节点回归, 分布式鲁棒优化, 不确定性量化
+**关键词**: 变量聚类, 子空间聚类, 逐节点回归, 分布式鲁棒优化, 不确定性量化  
+**网页版**: [https://papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/](https://papernotes.org/ICML2026/others/variable_clustering_via_distributionally_robust_nodewise_regression/)  
 
 ## 一句话总结
 利用分布式鲁棒优化框架将逐节点回归的参数调优问题转化为带谱范数正则化的凸优化问题——实现无参数聚类方法，在模拟、人脸和金融数据上显著超越 Lasso 稀疏聚类。

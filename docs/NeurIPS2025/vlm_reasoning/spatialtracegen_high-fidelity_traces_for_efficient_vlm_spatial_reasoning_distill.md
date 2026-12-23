@@ -13,13 +13,17 @@ tags:
   - "数据生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialTraceGen: High-Fidelity Traces for Efficient VLM Spatial Reasoning Distillation
 
 **会议**: NeurIPS 2025 (Workshop on Efficient Reasoning)  
 **arXiv**: [2511.00054](https://arxiv.org/abs/2511.00054)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: VLM, 空间推理, 知识蒸馏, 推理轨迹, 数据生成
+**关键词**: VLM, 空间推理, 知识蒸馏, 推理轨迹, 数据生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/)  
 
 ## 一句话总结
 

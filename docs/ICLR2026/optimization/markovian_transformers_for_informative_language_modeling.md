@@ -14,6 +14,9 @@ tags:
   - "信息论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Markovian Transformers for Informative Language Modeling
 
 **会议**: ICLR 2026  
@@ -21,7 +24,8 @@ tags:
 **作者**: Scott W. Viteri, Max Lamparth, Peter Chatain, Clark Barrett (Stanford University)
 **代码**: [GitHub](https://github.com/scottviteri/MarkovianTraining/)  
 **领域**: 优化  
-**关键词**: 马尔可夫约束, CoT忠实性, 推理瓶颈, 自编码器类比, GRPO训练, 信息论
+**关键词**: 马尔可夫约束, CoT忠实性, 推理瓶颈, 自编码器类比, GRPO训练, 信息论  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/](https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/)  
 
 ## 一句话总结
 

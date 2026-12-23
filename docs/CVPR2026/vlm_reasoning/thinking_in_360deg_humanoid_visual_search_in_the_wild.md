@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in 360°: Humanoid Visual Search in the Wild
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Thinking_in_360deg_Humanoid_Visual_Search_in_the_Wild_CVPR_2026_paper.html)  
 **代码**: https://humanoid-vstar.github.io  
 **领域**: 多模态VLM / LLM推理 / 具身视觉搜索  
-**关键词**: 人形视觉搜索, 360°全景, 视觉思维链, 具身推理, 后训练
+**关键词**: 人形视觉搜索, 360°全景, 视觉思维链, 具身推理, 后训练  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/)  
 
 ## 一句话总结
 论文把"视觉搜索"从静态 2D 图像里的裁剪缩放，升级成人形智能体在 360° 全景里**主动转头**找物体/找路的具身任务（HVS），用全景图当零硬件的轻量模拟器闭合"感知—动作"环路，配套提出 in-the-wild 基准 H\*Bench，并用 SFT+GRPO 两阶段后训练把 3B 开源模型的物体搜索成功率从 14.83% 拉到 47.38%、路径搜索从 6.44% 拉到 24.94%。

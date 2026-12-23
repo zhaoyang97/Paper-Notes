@@ -13,6 +13,9 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARC: Memory-Augmented RL Token Compression for Efficient Video Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有 (Project Web / Code / Model 均提供)  
 **领域**: 自动驾驶  
 **关键词**: 视频 token 压缩, 强化学习蒸馏, 视觉记忆检索, GRPO, 高效推理  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/](https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/)  
 
 ## 一句话总结
 

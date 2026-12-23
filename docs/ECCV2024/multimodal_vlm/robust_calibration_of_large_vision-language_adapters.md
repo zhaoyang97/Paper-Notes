@@ -13,13 +13,17 @@ tags:
   - "不确定性估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Calibration of Large Vision-Language Adapters
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13588](https://arxiv.org/abs/2407.13588)  
 **代码**: [https://github.com/Bala93/CLIPCalib](https://github.com/Bala93/CLIPCalib)  
 **领域**: 多模态VLM  
-**关键词**: CLIP适配, 模型校准, 分布外泛化, logit范围约束, 不确定性估计
+**关键词**: CLIP适配, 模型校准, 分布外泛化, logit范围约束, 不确定性估计  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/](https://papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)  
 
 ## 一句话总结
 本文发现CLIP适配方法（Adapter/Prompt Learning/TTA）在OOD场景下严重损害了零样本基线的校准能力，揭示logit范围增大（而非logit范数增大）是误校准的根本原因，并提出三种简单且模型无关的logit范围约束方案（ZS-Norm、Penalty、SaLS），有效缓解误校准同时保持判别性能。

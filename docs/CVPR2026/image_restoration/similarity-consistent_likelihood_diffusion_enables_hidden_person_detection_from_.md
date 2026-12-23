@@ -13,13 +13,17 @@ tags:
   - "角落相机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-Consistent Likelihood Diffusion enables Hidden Person Detection from Wall Reflections
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Similarity-Consistent_Likelihood_Diffusion_enables_Hidden_Person_Detection_from_Wall_Reflections_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 计算成像 / 非视距成像  
-**关键词**: 非视距成像(NLOS), 扩散先验, 似然引导, 异方差精度, 角落相机
+**关键词**: 非视距成像(NLOS), 扩散先验, 似然引导, 异方差精度, 角落相机  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/](https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/)  
 
 ## 一句话总结
 SLD-Net 把墙面漫反射里几乎看不见的差分光信号先回归成一个带逐像素精度的高斯伪似然 $(\mu_0,\Lambda_0)$，再以"精度加权能量项"注入确定性 DDIM 采样，让扩散先验既严格贴合物理测量又保证同一观测必得同一重建，从墙上反射"还原"出拐角后隐藏的人，在两个真实数据集上把 FID 从 264.91/177.05 降到 73.54/26.89。

@@ -13,13 +13,17 @@ tags:
   - "熵引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Guided Dynamic Tokens for Graph-LLM Alignment in Molecular Understanding
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.02742](https://arxiv.org/abs/2602.02742)  
 **代码**: 无  
 **领域**: 图学习 / 分子理解  
-**关键词**: Graph-LLM对齐, 动态Token, 分子图, Q-Former, 熵引导
+**关键词**: Graph-LLM对齐, 动态Token, 分子图, Q-Former, 熵引导  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/](https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/)  
 
 ## 一句话总结
 提出 EDT-Former（Entropy-guided Dynamic Token Transformer），通过熵引导的动态token生成机制，在冻结图编码器和LLM之间建立高效对齐，无需微调LLM主干网络即在分子问答、分子指令和属性预测等多个基准上达到SOTA。

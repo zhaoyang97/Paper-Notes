@@ -12,13 +12,17 @@ tags:
   - "模型鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do ImageNet-trained Models Learn Shortcuts? The Impact of Frequency Shortcuts on Generalization
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.03519](https://arxiv.org/abs/2503.03519)  
 **代码**: [https://github.com/nis-research/hfss](https://github.com/nis-research/hfss)  
 **领域**: LLM评测  
-**关键词**: 频率捷径、OOD泛化、傅里叶分析、纹理偏置、模型鲁棒性
+**关键词**: 频率捷径、OOD泛化、傅里叶分析、纹理偏置、模型鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/](https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/)  
 
 ## 一句话总结
 提出层次化频率捷径搜索方法（HFSS），首次在ImageNet-1K规模上高效发现CNN和Transformer学到的频率捷径（仅5%频率即可正确分类），揭示频率捷径在保留纹理的OOD测试中反而有益但在风格化测试（IN-R/IN-S）上有害，指出现有OOD评估框架忽视了频率捷径的影响。

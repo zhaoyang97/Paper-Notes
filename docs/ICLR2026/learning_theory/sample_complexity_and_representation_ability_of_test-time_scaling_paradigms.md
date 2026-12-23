@@ -15,13 +15,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Complexity and Representation Ability of Test-time Scaling Paradigms
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RJDIX75TEE](https://openreview.net/forum?id=RJDIX75TEE)  
 **代码**: https://github.com/LithiumDA/Representation-Ability-of-Test-time-Scaling  
 **领域**: 学习理论 / LLM推理 / Test-time Scaling  
-**关键词**: 样本复杂度, 自一致性, best-of-n, 自我纠错, Transformer 表达力
+**关键词**: 样本复杂度, 自一致性, best-of-n, 自我纠错, Transformer 表达力  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/](https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/)  
 
 ## 一句话总结
 这篇论文从理论上刻画了三种 test-time scaling 策略的效率：证明了 self-consistency 需要 $\Theta(1/\Delta^2)$ 个样本、best-of-n 只需 $\Theta(1/\Delta)$ 个样本（$\Delta$ 是正确答案与次优答案的概率间隙），并构造性地证明了带 verifier 反馈的自我纠错能让单个 Transformer 在测试时模拟"在多专家上做在线学习"，从而把 Transformer 的表达力理论从单任务推广到多任务。

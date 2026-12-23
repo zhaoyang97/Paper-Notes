@@ -13,13 +13,17 @@ tags:
   - "模型蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Story Frames: Contextual Reasoning about Narrative Intent and Reception
 
 **会议**: ACL2026  
 **arXiv**: [2512.15925](https://arxiv.org/abs/2512.15925)  
 **代码**: social-story-frames（论文给出项目名，未在正文中展开完整 URL）  
 **领域**: NLP理解 / 计算社会科学 / 叙事推理  
-**关键词**: 叙事理解、读者反应、社会媒体、上下文推理、模型蒸馏
+**关键词**: 叙事理解、读者反应、社会媒体、上下文推理、模型蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/](https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/)  
 
 ## 一句话总结
 这篇论文提出 SocialStoryFrames，用一个包含 10 个维度的读者反应 taxonomy 和两个蒸馏模型，把 Reddit 故事放回社区与对话上下文中推断其叙事意图、读者情感和价值判断，并在 6,140 条社交媒体故事上展示了比语义相似度更细的社区叙事实践分析。

@@ -13,13 +13,17 @@ tags:
   - "感知与推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3kouij8BWi](https://openreview.net/forum?id=3kouij8BWi)  
 **代码**: https://github.com/yuzeng0-0/AGILE  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉语言模型, 拼图代理, 交互式强化学习, GRPO, 感知与推理
+**关键词**: 视觉语言模型, 拼图代理, 交互式强化学习, GRPO, 感知与推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/](https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/)  
 
 ## 一句话总结
 AGILE 把"解拼图"重新定义成一个让模型一步步写代码、观察环境反馈的交互过程，再配上可任意扩展的程序化合成数据 + 冷启动 SFT + GRPO 强化学习，把 Qwen2.5-VL-7B 在 2×2 拼图上的准确率从 9.5% 拉到 82.8%，并迁移到 9 个通用视觉基准上平均涨 3.1%。

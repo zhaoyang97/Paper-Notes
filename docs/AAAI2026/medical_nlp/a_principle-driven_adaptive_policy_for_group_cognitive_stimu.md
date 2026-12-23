@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 对话系统 / 医疗AI / LLM应用  
 **关键词**: 认知刺激治疗, 多方对话, 动态用户建模, 原则驱动策略, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/](https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/)  
 
 ## 一句话总结
 针对老年认知障碍患者的群体认知刺激治疗（CST）场景，提出GCSD系统：通过多说话人上下文控制、动态参与者状态建模（soft prompt）、认知刺激注意力损失和多维奖励策略优化四个模块，基于Qwen-2.5-3B微调，在500+小时真实粤语CST对话和1万+模拟对话上训练，BLEU-4达27.93超越GPT-4o等大模型，A/B测试胜率50% vs GPT-4o的39%。

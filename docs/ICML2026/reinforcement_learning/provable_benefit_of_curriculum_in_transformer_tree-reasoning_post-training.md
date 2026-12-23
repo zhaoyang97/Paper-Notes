@@ -13,13 +13,17 @@ tags:
   - "拒绝采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Benefit of Curriculum in Transformer Tree-Reasoning Post-Training
 
 **会议**: ICML 2026  
 **arXiv**: [2511.07372](https://arxiv.org/abs/2511.07372)  
 **代码**: https://github.com/DakeBU/Curriculum-Post-training (有)  
 **领域**: LLM 推理 / 强化学习 / 学习理论  
-**关键词**: 课程学习, CoT 后训练, 样本复杂度, 覆盖系数, 拒绝采样
+**关键词**: 课程学习, CoT 后训练, 样本复杂度, 覆盖系数, 拒绝采样  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/](https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/)  
 
 ## 一句话总结
 本文为「先易后难」的课程式 RL 后训练给出第一份严格的样本复杂度证明：在 transformer 的状态条件自回归推理树上，若课程能让相邻阶段的难度比保持在目标难度的 $L/p$ 次根级别，则总样本数可从直接训练的指数级 $(C^\star)^L$ 降到课程版的多项式级 $L\cdot (C^\star)^{p_\max}$。

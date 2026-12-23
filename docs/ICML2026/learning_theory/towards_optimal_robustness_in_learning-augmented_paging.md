@@ -13,13 +13,17 @@ tags:
   - "robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Optimal Robustness in Learning-Augmented Paging
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01342](https://arxiv.org/abs/2606.01342)  
 **代码**: 无  
 **领域**: 在线算法 / 学习增强算法 / 缓存调页  
-**关键词**: learning-augmented paging, competitive ratio, OnlineMin, relative prediction budget, robustness
+**关键词**: learning-augmented paging, competitive ratio, OnlineMin, relative prediction budget, robustness  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/](https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/)  
 
 ## 一句话总结
 本文为带预测的随机化在线调页提出统一的「相对预测预算」(RPB) 视角，并基于 OnlineMin 设计 RPB-OnOPT 框架，把可证的鲁棒竞争比从既有的 $2H_k+O(1)$ 一举推到信息论下界附近的 $H_k+O(1)$，同时保持 1-一致性。

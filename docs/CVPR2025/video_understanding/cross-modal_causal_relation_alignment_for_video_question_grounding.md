@@ -13,13 +13,17 @@ tags:
   - "前门干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Causal Relation Alignment for Video Question Grounding
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.07635](https://arxiv.org/abs/2503.07635)  
 **代码**: [https://github.com/WissingChen/CRA-GQA](https://github.com/WissingChen/CRA-GQA)  
 **领域**: 视频理解  
-**关键词**: 视频问答定位、因果推断、跨模态对齐、高斯平滑、前门干预
+**关键词**: 视频问答定位、因果推断、跨模态对齐、高斯平滑、前门干预  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/](https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/)  
 
 ## 一句话总结
 通过因果干预消除视频问答定位（VideoQG）中的虚假跨模态关联，引入高斯平滑定位、跨模态对齐和显式因果干预三个模块，在 NextGQA 上同时提升定位（+2.2 Acc@GQA）和问答（+0.9 Acc@VQA）性能。

@@ -13,13 +13,17 @@ tags:
   - "合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseGAM: Robust Unseen Object Pose Estimation via Geometry-Aware Multi-View Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PoseGAM_Robust_Unseen_Object_Pose_Estimation_via_Geometry-Aware_Multi-View_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://windvchen.github.io/PoseGAM （项目页）  
 **领域**: 几何匹配与定位  
-**关键词**: 6D位姿估计, 未见物体, 多视图基础模型, 几何注入, 合成数据集
+**关键词**: 6D位姿估计, 未见物体, 多视图基础模型, 几何注入, 合成数据集  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/](https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/)  
 
 ## 一句话总结
 PoseGAM 把 VGGT 这类多视图几何基础模型搬到 6D 物体位姿估计上，让网络直接吃「查询图 + 一组已知位姿的模板渲染图」端到端回归位姿，彻底甩掉传统 match-then-localize 的显式特征匹配，再通过交叉注意力把物体的点图和点云几何特征以「视图图」形式注入，在 5 个 BOP 数据集上平均 AR 提升 5.1%（TUD-L 上 +17.6%）。

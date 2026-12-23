@@ -13,13 +13,17 @@ tags:
   - "概率匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fusion of Depth and Semantics for Probabilistic Floorplan Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Fusion_of_Depth_and_Semantics_for_Probabilistic_Floorplan_Localization_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 几何匹配与定位  
-**关键词**: 平面图定位, 室内定位, 射线匹配, 深度-语义融合, 概率匹配
+**关键词**: 平面图定位, 室内定位, 射线匹配, 深度-语义融合, 概率匹配  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/](https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/)  
 
 ## 一句话总结
 本文把"用一张 RGB 图在 2D 平面图上估计相机位姿"的射线匹配任务做成了一个**概率框架**：在共享表征上耦合预测深度射线与语义射线、用基于分布的置信度给每条深度射线打权重、再用 JSD 做软语义匹配，从而同时压制室内场景中的环境/几何/语义三类歧义，在 Structured3D 和 ZInD 上把 1m·30° 召回率显著推高（S3D-full 57.5%→71.4%）。

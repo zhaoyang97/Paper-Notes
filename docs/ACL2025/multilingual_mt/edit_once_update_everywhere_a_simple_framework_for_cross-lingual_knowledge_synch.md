@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit Once, Update Everywhere: A Simple Framework for Cross-Lingual Knowledge Synchronization in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14645](https://arxiv.org/abs/2502.14645)  
 **代码**: [https://github.com/YukinoshitaKaren/X_KDE](https://github.com/YukinoshitaKaren/X_KDE)  
 **领域**: 多语言翻译  
-**关键词**: 知识编辑, 跨语言, multilingual synchronization, 偏好优化, 指令微调
+**关键词**: 知识编辑, 跨语言, multilingual synchronization, 偏好优化, 指令微调  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/](https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/)  
 
 ## 一句话总结
 提出 X-KDE 框架，通过跨语言编辑指令微调（XE-IT）+ 目标语言偏好优化（TL-PO）实现"编辑一种语言、所有语言同步更新"的跨语言知识民主化，在 Bi-ZsRE 和 MzsRE 基准上平均提升 +8.19%，跨语言场景下显著超越所有现有方法。

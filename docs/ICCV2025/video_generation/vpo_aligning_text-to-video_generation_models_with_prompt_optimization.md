@@ -7,6 +7,9 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPO: Aligning Text-to-Video Generation Models with Prompt Optimization
 
 ## 元信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [GitHub](https://github.com/thu-coai/VPO)
 - **领域**: 视频理解 / 视频生成
 - **关键词**: Prompt Optimization, 视频生成, 文本对齐, RLHF, DPO, 安全性, CogVideoX
+- **网页版**: [https://papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/](https://papernotes.org/ICCV2025/video_generation/vpo_aligning_text-to-video_generation_models_with_prompt_optimization/)
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "实时低延迟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.00664](https://arxiv.org/abs/2601.00664)  
 **代码**: https://taekyungki.github.io/AvatarForcing （项目页）  
 **领域**: 人体理解 / 数字人 / 扩散模型  
-**关键词**: 交互式数字人、Diffusion Forcing、因果生成、偏好优化、实时低延迟
+**关键词**: 交互式数字人、Diffusion Forcing、因果生成、偏好优化、实时低延迟  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/](https://papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/)  
 
 ## 一句话总结
 把"说话人头像生成"从单向播报升级成真正的双向对话：用因果 diffusion forcing 在运动隐空间里边收用户音频/动作、边自回归生成 avatar 头部运动，配合 KV cache 把延迟压到约 500ms（比基线快 6.8×），再用"丢掉用户条件造负样本"的免标注 DPO 让 avatar 学会点头、跟笑等富有表现力的反应，人类评测中超 80% 偏好率胜过最强基线。

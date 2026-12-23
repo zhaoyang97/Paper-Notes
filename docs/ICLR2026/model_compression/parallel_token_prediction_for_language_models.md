@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/parallel_token_prediction_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/parallel_token_prediction_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Token Prediction for Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.21323](https://arxiv.org/abs/2512.21323)  
 **代码**: [GitHub](https://github.com/mandt-lab/ptp)  
 **领域**: 模型压缩  
-**关键词**: 并行解码, 推测解码, 辅助变量, 自回归模型, 推理加速
+**关键词**: 并行解码, 推测解码, 辅助变量, 自回归模型, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/parallel_token_prediction_for_language_models/](https://papernotes.org/ICLR2026/model_compression/parallel_token_prediction_for_language_models/)  
 
 ## 一句话总结
 

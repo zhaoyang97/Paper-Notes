@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajAgent: An LLM-Agent Framework for Trajectory Modeling via Large-and-Small Model Collaboration
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.20445](https://arxiv.org/abs/2410.20445)  
 **代码**: [GitHub](https://github.com/tsinghua-fib-lab/TrajAgent)  
 **领域**: LLM Agent  
-**关键词**: 轨迹建模, LLM代理, 大小模型协作, 自动化机器学习, 数据增强
+**关键词**: 轨迹建模, LLM代理, 大小模型协作, 自动化机器学习, 数据增强  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/](https://papernotes.org/NeurIPS2025/llm_agent/trajagent_an_llm-agent_framework_for_trajectory_modeling_via_large-and-small_mod/)  
 
 ## 一句话总结
 

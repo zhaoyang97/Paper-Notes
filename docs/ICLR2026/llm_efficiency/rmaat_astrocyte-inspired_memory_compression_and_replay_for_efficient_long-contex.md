@@ -13,13 +13,17 @@ tags:
   - "记忆压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMAAT: Astrocyte-Inspired Memory Compression and Replay for Efficient Long-Context Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sTkJdbVxsI](https://openreview.net/forum?id=sTkJdbVxsI)  
 **代码**: https://github.com/NeuroCompLab-psu/RMAAT.git  
 **领域**: LLM效率 / 长上下文 / 类脑计算  
-**关键词**: 长上下文, 线性注意力, 递归记忆, 星形胶质细胞, 记忆压缩
+**关键词**: 长上下文, 线性注意力, 递归记忆, 星形胶质细胞, 记忆压缩  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/](https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/)  
 
 ## 一句话总结
 RMAAT 把生物学里"星形胶质细胞"调控记忆的两类机制搬进 Transformer：用短时可塑性（STP）启发的线性复杂度注意力替换 $O(N^2)$ 自注意力、用长时可塑性（LTP）饱和曲线导出的"记忆保留因子"对跨段记忆令牌做自适应压缩，再配一套只缓存记忆令牌、反传时重算前向的 AMRB 训练算法，在 Long Range Arena 上把平均准确率从 RMT 的 63.6% 提到 68.0%，峰值显存却只有递归基线的约 1/4。

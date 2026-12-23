@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26016](https://arxiv.org/abs/2509.26016)  
 **代码**: [GitHub](https://github.com/bailubin/GeoLink_NeurIPS2025)  
 **领域**: 遥感  
-**关键词**: 遥感基础模型, OpenStreetMap, 多模态预训练, 异构图神经网络, 跨模态对齐
+**关键词**: 遥感基础模型, OpenStreetMap, 多模态预训练, 异构图神经网络, 跨模态对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/](https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/)  
 
 ## 一句话总结
 

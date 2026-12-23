@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOREAL: Mitigating Low-Resolution Challenges in Vision-Language Models with Attribute-driven Prompt Self-Distillation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://xuc865.github.io/loreal/index.html)  
 **领域**: 多模态VLM  
 **关键词**: 提示学习, 低分辨率鲁棒性, 自蒸馏, 属性引导, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/](https://papernotes.org/CVPR2026/multimodal_vlm/loreal_mitigating_low-resolution_challenges_in_vision-language_models_with_attri/)  
 
 ## 一句话总结
 针对 VLM 在边缘端被迫吃低分辨率输入时性能骤降的现实问题，LOREAL 用 LLM 挖掘"分辨率鲁棒的语义属性"来填充 prompt，并搭一个"标准分辨率学生 + 低分辨率学生"互蒸馏的框架，只训练少量 meta-net 就让 CoOp/MaPLe/MMA/MMRL 等主流方法在低分辨率下的调和均值显著回升（最高 +19.95%）。

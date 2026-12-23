@@ -13,13 +13,17 @@ tags:
   - "渐进式量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEMQ: Global Expert-Level Mixed-Precision Quantization for MoE LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23078](https://arxiv.org/abs/2605.23078)  
 **代码**: https://github.com/jndeng/GEMQ  
 **领域**: 模型压缩 / MoE 量化 / 大模型推理  
-**关键词**: MoE-LLM、混合精度量化、全局线性规划、Router 微调、渐进式量化
+**关键词**: MoE-LLM、混合精度量化、全局线性规划、Router 微调、渐进式量化  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/](https://papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/)  
 
 ## 一句话总结
 GEMQ 把 MoE 大模型的 expert 比特位分配从层内局部 LP 升级成跨层全局 LP，并配合"量化后微调 router 权重"来对齐被量化扭曲的路由分布，再用"渐进式降比特"的迭代框架反复修正重要性估计，在 Mixtral-8×7B 等 4 个 MoE 模型上把每 expert 平均 2.5 bit 的压缩下 MMLU 等 7 项 zero-shot 平均掉点压在 7% 以内，同 bit 预算下显著超过 PMQ / SpQR / MoEQuant / EAQuant。

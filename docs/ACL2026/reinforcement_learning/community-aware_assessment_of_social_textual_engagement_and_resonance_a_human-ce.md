@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Community-Aware Assessment of Social Textual Engagement and Resonance: A Human-Centric Perspective on User-Generated Content Evaluation
 
 **会议**: ACL2026  
 **arXiv**: [2606.01897](https://arxiv.org/abs/2606.01897)  
 **代码**: 待确认  
 **领域**: 多模态评估 / 强化学习对齐  
-**关键词**: UGC质量评估, Social-CoT, 社区共鸣, GRPO, 多模态推理
+**关键词**: UGC质量评估, Social-CoT, 社区共鸣, GRPO, 多模态推理  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/](https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/)  
 
 ## 一句话总结
 这篇论文提出 CASTER 任务与 CASTER-Bench，并用 MEDEA 通过 Social-CoT、SFT 和带 Social Alignment Reward 的过程监督强化学习来模拟社区反应，在 CASTER-Bench 上把 High-Quality F1 提升到 0.650、Macro-F1 提升到 0.749，显著优于传统 VQA 和通用 LMM 基线。

@@ -14,13 +14,17 @@ tags:
   - "自我/他者视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Capture Embodied Cognition and Cultural Variation? Cross-Linguistic Evidence from Demonstratives
 
 **会议**: ACL 2026  
 **arXiv**: [2604.25423](https://arxiv.org/abs/2604.25423)  
 **代码**: 待确认 (论文未直接给出)  
 **领域**: 跨文化 / LLM 评测 / 具身认知  
-**关键词**: 指示词、具身认知、跨文化、对称指数、proximal/distal、自我/他者视角
+**关键词**: 指示词、具身认知、跨文化、对称指数、proximal/distal、自我/他者视角  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/](https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/)  
 
 ## 一句话总结
 作者用「this/that」与「这/那」这类指示词（demonstrative）作为探针，构建中英双语对照数据集（80 题/语 × 4 cue × 4 perspective × 5 场景），用 320 名母语者的 6,400 条响应建立人类基线，发现英语者擅长 proximal–distal 区分但弱于他者视角，中文者反之；而 5 个 SOTA LLM 既无法稳定区分近–远，也无跨文化差异，普遍退回到 English-centric 推理或"All of the above"安全 fallback。

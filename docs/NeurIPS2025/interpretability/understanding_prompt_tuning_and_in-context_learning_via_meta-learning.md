@@ -13,13 +13,17 @@ tags:
   - "软提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Prompt Tuning and In-Context Learning via Meta-Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17010](https://arxiv.org/abs/2505.17010)  
 **代码**: [GitHub](https://github.com/google-deepmind/thunnini)  
 **领域**: 机器人  
-**关键词**: prompt tuning, 上下文学习, 元学习, 贝叶斯推断, 软提示
+**关键词**: prompt tuning, 上下文学习, 元学习, 贝叶斯推断, 软提示  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/](https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/)  
 
 ## 一句话总结
 

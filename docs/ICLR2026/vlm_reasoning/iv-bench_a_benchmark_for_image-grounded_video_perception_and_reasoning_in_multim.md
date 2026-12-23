@@ -13,6 +13,9 @@ tags:
   - "MLLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IV-Bench: A Benchmark for Image-Grounded Video Perception and Reasoning in Multimodal LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/multimodal-art-projection/IV-Bench](https://github.com/multimodal-art-projection/IV-Bench)  
 **领域**: 多模态评测 / 视频理解 / VLM 推理  
 **关键词**: 图像锚定视频理解, 多模态基准, 视频感知, 视频推理, MLLM 评测  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/](https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/)  
 
 ## 一句话总结
 IV-Bench 是首个"图像锚定视频感知与推理"基准——用一张**外部来源**的参考图作为视觉上下文去问视频里的问题，966 个视频配 2,560 条图文 query、13 类任务，结果发现最强 MLLM 也只拿到 28.9% 准确率（人类 88.8%），戳破了当前模型"看图理解视频"能力的虚胖。

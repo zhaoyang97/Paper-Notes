@@ -13,13 +13,17 @@ tags:
   - "市场拓扑基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06008](https://arxiv.org/abs/2602.06008)  
 **代码**: [https://github.com/SAIL-Research-Lab/AgenticPay](https://github.com/SAIL-Research-Lab/AgenticPay)  
 **领域**: 大模型智能体  
-**关键词**: 大模型智能体, 多智能体商业协商, 多模态契约博弈, 联合福利最大化, 市场拓扑基准
+**关键词**: 大模型智能体, 多智能体商业协商, 多模态契约博弈, 联合福利最大化, 市场拓扑基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/](https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/)  
 
 ## 一句话总结
 提出了首个面向多智能体商业协商的统一基准与评估框架 AgenticPay，覆盖 4 大真实多模态商业场景与 8 种市场拓扑结构，评测表明当前前沿大模型虽能高效达成口头协议，但在多维非零和价值创造与竞争性市场博弈上仍存在严重性能断层。

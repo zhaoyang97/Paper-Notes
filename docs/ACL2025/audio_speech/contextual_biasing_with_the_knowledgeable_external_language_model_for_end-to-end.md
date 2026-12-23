@@ -13,11 +13,15 @@ tags:
   - "知识增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Biasing with the Knowledgeable External Language Model for End-to-End Speech Recognition
 
 **会议**: ACL 2025  
 **领域**: 语音识别  
-**关键词**: 上下文偏置、外部语言模型、端到端语音识别、热词识别、知识增强
+**关键词**: 上下文偏置、外部语言模型、端到端语音识别、热词识别、知识增强  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/](https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/)  
 
 ## 一句话总结
 本文提出利用知识增强的外部语言模型（KELM）进行上下文偏置，在端到端语音识别中通过动态融合外部领域知识和偏置词表，大幅提升稀有词和专有名词的识别准确率。

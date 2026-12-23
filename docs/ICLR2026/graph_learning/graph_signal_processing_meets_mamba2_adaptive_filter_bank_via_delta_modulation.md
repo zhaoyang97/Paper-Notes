@@ -14,6 +14,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Signal Processing Meets Mamba2: Adaptive Filter Bank via Delta Modulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图信号处理 / 状态空间模型 / 高效序列建模  
 **关键词**: Mamba2, Graph Signal Processing, 滤波器组, Delta 调制, 专家路由, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/](https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/)  
 
 ## 一句话总结
 把 Mamba2 的多头递归重新解释成线图上的图滤波器组，用基于谱残差的 delta 调制把它分成"共享低通滤波器 + 专家高通滤波器"的层次结构 HADES，只用 58.9% 的参数就达到甚至超过 Mamba2 的性能。

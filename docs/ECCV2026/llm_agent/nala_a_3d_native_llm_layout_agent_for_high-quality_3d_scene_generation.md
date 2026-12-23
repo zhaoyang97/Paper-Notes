@@ -13,6 +13,9 @@ tags:
   - "粗到细预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaLA: A 3D Native LLM Layout Agent for High-quality 3D Scene Generation
 
 **会议**: ECCV2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://adamcwan.github.io/NaLA/  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 3D场景生成, 布局规划, 大语言模型, 点云编码, 粗到细预测
+**关键词**: 3D场景生成, 布局规划, 大语言模型, 点云编码, 粗到细预测  
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/](https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/)  
 
 ## 一句话总结
 NaLA 提出了一种直接编码 3D 点云的大语言模型布局智能体，通过粗到细的位姿预测机制实现高质量、高效率的 3D 场景生成，在物理合理性、语义一致性和美观度上全面超越现有方法。

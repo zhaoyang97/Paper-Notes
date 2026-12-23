@@ -13,6 +13,9 @@ tags:
   - "factuality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NDAD: Negative-Direction Aware Decoding for Large Language Models via Controllable Hallucination Signal Injection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 幻觉缓解 / 推理时干预解码  
 **关键词**: hallucination, intervention decoding, attention head masking, contrastive decoding, factuality  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/](https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/)  
 
 ## 一句话总结
 NDAD 反其道而行：不去从早层"捞"事实信号往上加，而是主动 mask 掉重要注意力头来**诱导出幻觉信号**，再把它作为"负方向"从最终输出分布里减掉，从而无需重训、无需外部知识就提升 LLM 的事实可靠性。

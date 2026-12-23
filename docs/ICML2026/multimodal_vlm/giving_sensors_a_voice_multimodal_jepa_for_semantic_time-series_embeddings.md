@@ -13,13 +13,17 @@ tags:
   - "sensor embedding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHARM: 用 Multimodal JEPA + 通道描述做时间序列 foundation embedding
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31580](https://arxiv.org/abs/2605.31580)  
 **代码**: 论文未提供  
 **领域**: 时间序列 / Self-Supervised / Multimodal  
-**关键词**: 时间序列基础模型, JEPA, 通道描述, equivariant attention, sensor embedding
+**关键词**: 时间序列基础模型, JEPA, 通道描述, equivariant attention, sensor embedding  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/](https://papernotes.org/ICML2026/multimodal_vlm/giving_sensors_a_voice_multimodal_jepa_for_semantic_time-series_embeddings/)  
 
 ## 一句话总结
 CHARM 把通道文本描述（如"温度传感器 °C"）作为 inductive bias 注入时间序列 Transformer，用 JEPA 目标（latent prediction 而非 raw signal reconstruction）训练；得到的 embedding 在 anomaly detection、classification、forecasting 上用 linear probe 就能与 PatchTST/MOMENT/Moirai 等专用模型匹敌，且 channel-permutation 严格等变。

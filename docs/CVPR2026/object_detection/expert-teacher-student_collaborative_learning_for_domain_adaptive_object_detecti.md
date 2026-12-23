@@ -13,6 +13,9 @@ tags:
   - "原型对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert-Teacher-Student Collaborative Learning for Domain Adaptive Object Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 目标检测 / 域适应目标检测  
 **关键词**: 域适应目标检测, 教师-学生框架, 视觉基础模型, 伪标签, 原型对齐  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/](https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/)  
 
 ## 一句话总结
 针对域适应目标检测中"视觉基础模型(VFM)知识太泛、教师模型知识太窄"的互补困境，本文提出 Expert-Teacher-Student(ETS)框架：把 VFM 当作"免费午餐"式的专家模型离线产出伪标签和原型，再通过 ETCT(标签级协同教学)和 ETJC(表征级联合巩固)双层机制让专家与教师协同监督学生，在三个 DAOD 基准上超越 SOTA(如 Cityscapes→BDD100k 达 49.8% mAP，比 DT 高 2.0%)。

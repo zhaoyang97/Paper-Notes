@@ -14,6 +14,9 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（承诺开源 MLE-Bench）  
 **领域**: 可解释性 / 多模态大模型分析  
 **关键词**: 视觉先验, 语言预训练, 多模态大模型, 数据配比, 感知-推理分离, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/](https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/)  
 
 ## 一句话总结
 通过 100+ 组受控实验（耗费 50 万 GPU 小时）系统拆解"只读文本的 LLM 为何会产生视觉能力"，发现视觉先验可分离为**推理先验**（来自代码/数学/学术等推理数据、随占比单调增长且跨视觉编码器通用）与**感知先验**（弥散地来自宽泛语料、更依赖视觉编码器和指令微调），并据此给出一份"重推理、少量视觉描述"的预训练数据配方，在 1T token 规模上验证可造出更强的 vision-aware LLM。

@@ -13,13 +13,17 @@ tags:
   - "频域"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Past and Future: Distribution-Aware Alignment for Time Series Forecasting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pQzQfslqlD](https://openreview.net/forum?id=pQzQfslqlD)  
 **代码**: https://github.com/TROUBADOUR000/TimeAlign  
 **领域**: 时间序列预测 / 表示学习  
-**关键词**: 时间序列预测、分布对齐、重建、表示学习、频域
+**关键词**: 时间序列预测、分布对齐、重建、表示学习、频域  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/](https://papernotes.org/ICLR2026/time_series/bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/)  
 
 ## 一句话总结
 针对时间序列预测里"用历史的统计规律去硬套未来分布"导致的分布失配，本文提出 TimeAlign——一个即插即用的双分支框架，用一个只在训练时存在的"重建未来"分支提供对齐的目标分布，再通过全局+局部对齐把预测分支的表示拉向未来真实分布，在 8 个基准上把 MSE/MAE 相对次优方法降低 3.27%/5.20%。

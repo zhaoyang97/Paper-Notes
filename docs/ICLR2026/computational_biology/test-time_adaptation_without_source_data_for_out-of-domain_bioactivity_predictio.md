@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation without Source Data for Out-of-Domain Bioactivity Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0R6HLWvWYk](https://openreview.net/forum?id=0R6HLWvWYk)  
 **代码**: 无  
 **领域**: 计算生物 / 药物发现 / 测试时自适应  
-**关键词**: 生物活性预测, 分布外泛化, 测试时自适应, 无源数据, 对比学习
+**关键词**: 生物活性预测, 分布外泛化, 测试时自适应, 无源数据, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/](https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/)  
 
 ## 一句话总结
 针对"拿不到源训练数据、只有一个预训练好的源模型"这种真实药物发现场景，本文提出 TAB——一个测试时自适应框架，用不确定性加权的一致性学习把模型注意力逼向真实结合区域、压制对捷径子结构的依赖，再用对比学习防止表征坍缩，从而在 scaffold / protein / assay 三类分布漂移下都稳定超过需要源数据的 SOTA 方法。

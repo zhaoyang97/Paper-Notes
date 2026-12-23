@@ -13,13 +13,17 @@ tags:
   - "对角Jacobian"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallelization of Non-linear State-Space Models: Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21717](https://arxiv.org/abs/2505.21717)  
 **代码**: [GitHub](https://github.com/MoniFarsang/LrcSSM)  
 **领域**: 时间序列  
-**关键词**: 状态空间模型, 非线性RNN, 并行化, 生物启发, 对角Jacobian
+**关键词**: 状态空间模型, 非线性RNN, 并行化, 生物启发, 对角Jacobian  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/](https://papernotes.org/NeurIPS2025/time_series/parallelization_of_non-linear_state-space_models_scaling_up_liquid-resistance_li/)  
 
 ## 一句话总结
 

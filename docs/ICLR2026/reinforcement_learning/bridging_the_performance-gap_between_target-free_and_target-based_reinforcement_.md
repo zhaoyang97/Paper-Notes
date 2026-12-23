@@ -13,6 +13,9 @@ tags:
   - "共享特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Performance-Gap Between Target-Free and Target-Based Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/theovincent/iS-DQN](https://github.com/theovincent/iS-DQN)  
 **领域**: reinforcement learning  
 **关键词**: 目标网络, 价值函数学习, 内存高效RL, iterated Q-learning, 共享特征  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/)  
 
 ## 一句话总结
 用在线网络最后一层线性头的旧副本充当目标网络、其余参数全部共享，再叠加 iterated Q-learning 并行学多步 Bellman 迭代，在几乎不增加显存的前提下补齐了 target-free 与 target-based 之间的性能差距。

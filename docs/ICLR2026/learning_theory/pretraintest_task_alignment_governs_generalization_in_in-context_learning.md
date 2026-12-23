@@ -13,13 +13,17 @@ tags:
   - "高维理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretrain–Test Task Alignment Governs Generalization in In-Context Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KZLeg0MQ2r](https://openreview.net/forum?id=KZLeg0MQ2r)  
 **代码**: 待确认  
 **领域**: 学习理论 / 上下文学习  
-**关键词**: 上下文学习, 泛化误差, 任务对齐, 线性注意力, 高维理论
+**关键词**: 上下文学习, 泛化误差, 任务对齐, 线性注意力, 高维理论  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/](https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/)  
 
 ## 一句话总结
 本文用一个可解的线性注意力做上下文线性回归的模型，推导出在预训练任务协方差 $C_{\text{train}}$ 与测试任务协方差 $C_{\text{test}}$ 任意错配下 ICL 泛化误差的精确高维公式，由此提炼出一个「任务对齐度量」，它不仅在可解模型里、连在非线性 Transformer 上都能精准预测 ICL 性能，并揭示「预训练任务越多样不一定越好」的专精-泛化权衡。

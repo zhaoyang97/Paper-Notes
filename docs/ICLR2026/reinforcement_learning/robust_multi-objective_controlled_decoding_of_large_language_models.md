@@ -13,13 +13,17 @@ tags:
   - "最小最大博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Multi-Objective Controlled Decoding of Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.08796](https://arxiv.org/abs/2503.08796)  
 **代码**: [GitHub](https://github.com/williambankes/robust-multi-objective-decoding)  
 **领域**: 强化学习  
-**关键词**: 多目标对齐, 推理时对齐, 控制解码, 鲁棒优化, 最小最大博弈
+**关键词**: 多目标对齐, 推理时对齐, 控制解码, 鲁棒优化, 最小最大博弈  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/)  
 
 ## 一句话总结
 

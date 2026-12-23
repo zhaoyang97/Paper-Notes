@@ -13,13 +13,17 @@ tags:
   - "文本嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Aware Privacy Mechanisms for Defending Embedding Inversion Attacks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bcOD0CLgBb](https://openreview.net/forum?id=bcOD0CLgBb)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 嵌入反演攻击、差分隐私、概念级隐私、马氏机制、文本嵌入
+**关键词**: 嵌入反演攻击、差分隐私、概念级隐私、马氏机制、文本嵌入  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/](https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/)  
 
 ## 一句话总结
 针对"差分隐私防御对所有嵌入维度无差别加噪、导致语义被破坏"的痛点，本文提出 SPARSE：先用可微神经元掩码学习定位与用户指定隐私概念相关的敏感维度，再用马氏机制（Mahalanobis mechanism）注入按维度敏感度校准的椭球噪声，从而只扰动敏感维度、保留非敏感语义，在六个数据集上同时降低隐私泄露并保住下游效用。

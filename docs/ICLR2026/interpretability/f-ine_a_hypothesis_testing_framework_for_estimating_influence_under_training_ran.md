@@ -14,6 +14,9 @@ tags:
   - "LLM 数据投毒检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # f-INE: A Hypothesis Testing Framework for Estimating Influence under Training Randomness
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 数据归因（Influence Estimation）  
 **关键词**: 数据归因, 影响估计, 假设检验, f-差分隐私, 训练随机性, LLM 数据投毒检测  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/](https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/)  
 
 ## 一句话总结
 把"某个样本到底有多重要"重新定义成"删掉它再训练、损失变化是否在统计上显著区别于训练随机性"，借用 f-差分隐私的假设检验框架提出 f-influence，并设计单次训练即可估计的 f-INE 算法，使影响分数在不同随机种子下保持一致，可扩展到 Llama-3.1-8B 上可靠识别投毒样本。

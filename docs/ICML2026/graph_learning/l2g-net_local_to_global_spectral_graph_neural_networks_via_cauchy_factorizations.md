@@ -13,13 +13,17 @@ tags:
   - "长程依赖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2G-Net: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18837](https://arxiv.org/abs/2602.18837)  
 **代码**: 待确认  
 **领域**: 图学习 / 谱图神经网络  
-**关键词**: 谱 GNN、图傅里叶变换、Cauchy 分解、层次化分块、长程依赖
+**关键词**: 谱 GNN、图傅里叶变换、Cauchy 分解、层次化分块、长程依赖  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/](https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/)  
 
 ## 一句话总结
 作者把图傅里叶变换（GFT）的特征基**精确分解**成"每个子图的局部 GFT × 一串 Cauchy 矩阵"，将 $O(n^3)$ 的特征分解降到 $O(kn^2)$（$k$ 为子图间的切边数），并在分解里穿插可学谱滤波器，得到一族能在 569k 节点大图上跑通、参数比 Transformer 少几个数量级却性能相当的局部-到-全局谱 GNN。

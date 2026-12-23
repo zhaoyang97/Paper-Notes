@@ -13,13 +13,17 @@ tags:
   - "实时感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVO-Bench: How Far is Your Video-LLMs from Real-World Online Video Understanding?
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.05510](https://arxiv.org/abs/2501.05510)  
 **代码**: [https://github.com/JoeLeelyf/OVO-Bench](https://github.com/JoeLeelyf/OVO-Bench)  
 **领域**: 视频理解  
-**关键词**: 在线视频理解, 视频大语言模型, 时序感知, 基准测试, 实时感知
+**关键词**: 在线视频理解, 视频大语言模型, 时序感知, 基准测试, 实时感知  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/ovo-bench_how_far_is_your_video-llms_from_real-world_online_video_understanding/)  
 
 ## 一句话总结
 OVO-Bench 是首个强调时间戳在视频理解中重要性的在线视频基准，将在线视频理解分为"回溯追踪"、"实时感知"和"前瞻主动响应"三种模式，通过 12 个任务、644 个视频和 2800+ 精细标注评估 Video-LLM 的在线理解能力。

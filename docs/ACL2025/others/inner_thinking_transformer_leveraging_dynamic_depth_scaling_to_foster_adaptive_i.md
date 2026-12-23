@@ -12,13 +12,17 @@ tags:
   - "token级路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking
 
 **会议**: ACL 2025  
 **arXiv**: [2502.13842](https://arxiv.org/abs/2502.13842)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 动态深度, 自适应计算, Transformer架构, 隐式推理, token级路由
+**关键词**: 动态深度, 自适应计算, Transformer架构, 隐式推理, token级路由  
+**网页版**: [https://papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/](https://papernotes.org/ACL2025/others/inner_thinking_transformer_leveraging_dynamic_depth_scaling_to_foster_adaptive_i/)  
 
 ## 一句话总结
 

@@ -12,6 +12,9 @@ tags:
   - "子群发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Mixture Models through Differentiable Rule Learning
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: <https://eda.group/prj/xmm/>  
 **领域**: 可解释 AI / 密度估计  
 **关键词**: 混合模型, 可解释性, 可微规则学习, 条件密度估计, 子群发现  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/](https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/)  
 
 ## 一句话总结
 把混合模型的每个组分与一条「在描述性特征上可读的合取规则」绑定，再用可微的规则学习把这些规则连同混合权重一起用梯度下降学出来，既能像 GMM 一样精准建模多峰分布，又能直接告诉你"每个峰在什么样的人群/条件下出现"。

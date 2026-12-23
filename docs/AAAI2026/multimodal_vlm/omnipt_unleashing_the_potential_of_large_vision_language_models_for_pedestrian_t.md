@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniPT: Unleashing the Potential of Large Vision Language Models for Pedestrian Tracking and Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.17053](https://arxiv.org/abs/2511.17053)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 行人跟踪, 大视觉语言模型, 多目标跟踪, 语义理解, 强化学习
+**关键词**: 行人跟踪, 大视觉语言模型, 多目标跟踪, 语义理解, 强化学习  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/](https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/)  
 
 ## 一句话总结
 本文提出OmniPT，一个基于大视觉语言模型（LVLM）的统一行人跟踪框架，通过RL-Mid Training-SFT-RL四阶段训练策略，同时支持传统MOT、基于语言引用的跟踪（RMOT/CRMOT）和语义理解（SMOT），在多个基准上取得SOTA结果，尤其在BenSMOT上HOTA达75.04，较前SOTA提升3.06。

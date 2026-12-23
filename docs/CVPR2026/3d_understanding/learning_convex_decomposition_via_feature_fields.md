@@ -13,13 +13,17 @@ tags:
   - "物理仿真加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Convex Decomposition via Feature Fields
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Convex_Decomposition_via_Feature_Fields_CVPR_2026_paper.html)  
 **代码**: 无（项目页 <https://research.nvidia.com/labs/sil/projects/learning-convex-decomp/>）  
 **领域**: 3D表示与场景理解  
-**关键词**: 凸分解, 特征场, 自监督对比学习, 三维形状, 物理仿真加速
+**关键词**: 凸分解, 特征场, 自监督对比学习, 三维形状, 物理仿真加速  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/](https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/)  
 
 ## 一句话总结
 把"把 3D 形状分解成若干凸体"这个 NP-hard 的组合搜索问题，重述成"在形状表面学一个连续特征场、再聚类"的特征学习问题，并设计了一个源自凸性几何定义的自监督对比损失，从而训出**首个前馈、开放世界**的凸分解模型，在凹度与重建误差上全面超越 V-HACD / CoACD 等经典方法，且能直接泛化到 mesh、CAD、点云、3D 高斯。

@@ -13,13 +13,17 @@ tags:
   - "privacy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.22263](https://arxiv.org/abs/2509.22263)  
 **代码**: 无  
 **领域**: AI安全 / 机器遗忘  
-**关键词**: machine unlearning, spurious neurons, shallow alignment, attribution, privacy
+**关键词**: machine unlearning, spurious neurons, shallow alignment, attribution, privacy  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/](https://papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/)  
 
 ## 一句话总结
 揭示主流 LLM 遗忘方法的"浅层对齐"问题——它们通过产生"虚假遗忘神经元"抑制目标知识的显示而非真正擦除，导致知识通过后续微调轻松恢复；提出 Ssiuu 方法通过归因引导的正则化防止负向影响膨胀，实现鲁棒遗忘。

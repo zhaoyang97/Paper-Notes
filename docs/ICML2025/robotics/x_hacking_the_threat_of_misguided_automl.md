@@ -13,13 +13,17 @@ tags:
   - "对抗安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Hacking: The Threat of Misguided AutoML
 
 **会议**: ICML2025  
 **arXiv**: [2401.08513](https://arxiv.org/abs/2401.08513)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: AutoML, X-hacking, 可解释AI, Rashomon集, 对抗安全
+**关键词**: AutoML, X-hacking, 可解释AI, Rashomon集, 对抗安全  
+**网页版**: [https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/](https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/)  
 
 ## 一句话总结
 揭示了XAI(可解释AI)领域的新安全威胁"X-hacking"：通过AutoML的管道搜索能力，对抗者可在Rashomon模型集中寻找支持预定结论的解释性结果，Bayesian优化比随机搜索快3倍。

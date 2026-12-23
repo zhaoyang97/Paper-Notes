@@ -13,13 +13,17 @@ tags:
   - "少样本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaxaDiffusion: Progressively Trained Diffusion Model for Fine-Grained Species Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.01923](https://arxiv.org/abs/2506.01923)  
 **代码**: [项目主页](https://amink8.github.io/TaxaDiffusion/)  
 **领域**: 细粒度图像生成/扩散模型  
-**关键词**: 分类学引导, 渐进式训练, 细粒度物种生成, 知识迁移, 少样本生成
+**关键词**: 分类学引导, 渐进式训练, 细粒度物种生成, 知识迁移, 少样本生成  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/](https://papernotes.org/ICCV2025/image_generation/taxadiffusion_progressively_trained_diffusion_model_for_fine-grained_species_gen/)  
 
 ## 一句话总结
 TaxaDiffusion 利用生物分类学的层级结构（Kingdom→Phylum→Class→Order→Family→Genus→Species）渐进式训练扩散模型，从高层共有特征逐步细化到物种级别的细微差异，实现了高精度的细粒度动物图像生成，在 FishNet 数据集上 FID 降至 31.87（vs LoRA 的 43.91），BioCLIP 对齐分数提升 37%，且对样本极少（甚至仅 1 张）的稀有物种同样有效。

@@ -14,6 +14,9 @@ tags:
   - "灵长类行为"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Guided Microstimulation Steers Primate Visual Behavior
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算神经科学 / 视觉假体 / 类脑模型  
 **关键词**: 拓扑深度神经网络, 微电刺激, 视觉假体, 高级视觉皮层, 因果干预, 灵长类行为  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/](https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/)  
 
 ## 一句话总结
 用带皮层拓扑结构的深度视觉模型在"硅内"预演微电刺激实验，挑出最能改变行为的刺激位点与图像，再把这些预测搬到活体猕猴的下颞叶皮层上验证——结果模型预测的行为偏移与猴子真实选择显著相关，并首次实现模型在环（model-in-the-loop）引导的高级视觉皮层刺激。

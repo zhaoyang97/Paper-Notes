@@ -13,6 +13,9 @@ tags:
   - "adaptive boundary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STCast: Adaptive Boundary Alignment for Global and Regional Weather Forecasting
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 时空预测 / 气象预报  
 **关键词**: weather forecasting, spatial-aligned attention, temporal MoE, global-regional coupling, adaptive boundary  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/](https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/)  
 
 ## 一句话总结
 

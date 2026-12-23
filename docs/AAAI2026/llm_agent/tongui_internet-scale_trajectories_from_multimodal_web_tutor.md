@@ -13,6 +13,9 @@ tags:
   - "跨平台泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TongUI: Internet-Scale Trajectories from Multimodal Web Tutorials for Generalized GUI Agents
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/TongUI-agent/TongUI-agent](https://github.com/TongUI-agent/TongUI-agent)  
 **领域**: GUI Agent / 多模态VLM  
 **关键词**: GUI Agent, 轨迹数据, 多模态教程, VLM微调, 跨平台泛化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/](https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/)  
 
 ## 一句话总结
 TongUI 提出从互联网上的多模态教程（视频+图文）自动转化为 GUI 操作轨迹数据的框架，构建了百万级的 GUI-Net-1M 数据集，用于微调 Qwen2.5-VL 模型，在多个 grounding 和 navigation 基准上超越或接近 UI-TARS 等 SOTA。

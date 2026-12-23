@@ -13,13 +13,17 @@ tags:
   - "importance sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortized Sampling with Transferable Normalizing Flows
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.18175](https://arxiv.org/abs/2508.18175)  
 **代码**: [GitHub](https://github.com/transferable-samplers/transferable-samplers) | [模型权重](https://huggingface.co/transferable-samplers/model-weights) | [数据集](https://huggingface.co/datasets/transferable-samplers/many-peptides-md)  
 **领域**: 分子生成 / 归一化流 / 统计采样  
-**关键词**: normalizing flow, Boltzmann generator, transferable sampler, peptide, importance sampling
+**关键词**: normalizing flow, Boltzmann generator, transferable sampler, peptide, importance sampling  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/](https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/)  
 
 ## 一句话总结
 提出 Prose——一个 285M 参数的全原子可迁移归一化流，基于 TarFlow 架构训练在 21,700 个短肽 MD 轨迹上（总计 4.3ms 模拟时长），实现对任意短肽系统的零样本无相关性提议采样，在能量评估预算相同时超越 MD 基线，生成速度比之前的可迁移玻尔兹曼生成器 (TBG) 快 4000 倍。

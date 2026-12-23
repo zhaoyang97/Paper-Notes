@@ -13,13 +13,17 @@ tags:
   - "LLM-HAS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.00753](https://arxiv.org/abs/2505.00753)  
 **代码**: https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems  
 **领域**: LLM Agent  
-**关键词**: human-in-the-loop、agent orchestration、human feedback、human agency scale、LLM-HAS
+**关键词**: human-in-the-loop、agent orchestration、human feedback、human agency scale、LLM-HAS  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/](https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/)  
 
 ## 一句话总结
 本文首次系统性梳理"LLM 基础的人-agent 协作系统（LLM-HAS）"——把人重新拉回 agent loop，从环境/画像、人类反馈、交互类型、编排范式、通信结构 5 个维度建立统一分类，并补充了一个 A1–A5 的 Human Agency Scale 量化"任务里到底该让人参与多深"。

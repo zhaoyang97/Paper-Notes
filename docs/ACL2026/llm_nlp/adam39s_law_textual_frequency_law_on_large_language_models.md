@@ -13,13 +13,17 @@ tags:
   - "微调策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adam's Law: Textual Frequency Law on Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.02176](https://arxiv.org/abs/2604.02176)  
 **代码**: [https://github.com/HongyuanLuke/frequencylaw](https://github.com/HongyuanLuke/frequencylaw)  
 **领域**: LLM/NLP  
-**关键词**: 文本频率、释义选择、课程学习、提示优化、微调策略
+**关键词**: 文本频率、释义选择、课程学习、提示优化、微调策略  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/)  
 
 ## 一句话总结
 本文提出"文本频率定律"（TFL），发现当语义相同时，使用更高频率的文本表达来提示或微调LLM能获得更好效果，并设计了频率蒸馏和课程训练策略来进一步利用该规律。

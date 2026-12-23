@@ -13,6 +13,9 @@ tags:
   - "训练数据重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Leak What They Learn? Adaptive Token-Weighted Model Inversion Attacks
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://ngoc-nguyen-0.github.io/SMI_AW/](https://ngoc-nguyen-0.github.io/SMI_AW/)  
 **领域**: 多模态VLM / AI安全  
 **关键词**: 模型反转攻击, VLM隐私泄露, 自适应token加权, 视觉注意力引导, 训练数据重建  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/)  
 
 ## 一句话总结
 首次系统研究 VLM 的模型反转（Model Inversion）攻击，提出一套面向 token 生成特性的反转策略（TMI/TMI-C/SMI），以及基于视觉注意力强度动态加权 token 梯度贡献的 SMI-AW 方法，在 4 种 VLM 和 3 个数据集上实现最高 61.21% 的人类评估攻击准确率，揭示了 VLM 严重的训练数据隐私泄露风险。

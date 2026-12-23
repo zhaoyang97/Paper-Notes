@@ -13,13 +13,17 @@ tags:
   - "系统复杂性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults
 
 **会议**: ACL2026  
 **arXiv**: [2505.19489](https://arxiv.org/abs/2505.19489)  
 **代码**: https://github.com/FudanSELab/LinuxFLBench  
 **领域**: 软件工程Agent / 代码智能  
-**关键词**: 故障定位、Linux内核、LLM Agent、代码定位、系统复杂性
+**关键词**: 故障定位、Linux内核、LLM Agent、代码定位、系统复杂性  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/](https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/)  
 
 ## 一句话总结
 通过建立大规模 Linux 内核故障定位基准 LinuxFLBench，揭示现有 LLM Agent 在复杂系统中的局限，并提出 LinuxFL+ 框架通过目录感知和潜在原因双维扩展，以低成本显著提升故障定位精度。

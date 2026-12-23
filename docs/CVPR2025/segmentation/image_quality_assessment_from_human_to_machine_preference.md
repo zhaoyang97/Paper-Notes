@@ -13,13 +13,17 @@ tags:
   - "数据库构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Quality Assessment: From Human to Machine Preference
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10078](https://arxiv.org/abs/2503.10078)  
 **代码**: [https://github.com/lcysyzxdxc/MPD](https://github.com/lcysyzxdxc/MPD)  
 **领域**: 图像分割  
-**关键词**: 图像质量评估, 机器偏好, 多模态大模型, 下游任务, 数据库构建
+**关键词**: 图像质量评估, 机器偏好, 多模态大模型, 下游任务, 数据库构建  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/](https://papernotes.org/CVPR2025/segmentation/image_quality_assessment_from_human_to_machine_preference/)  
 
 ## 一句话总结
 

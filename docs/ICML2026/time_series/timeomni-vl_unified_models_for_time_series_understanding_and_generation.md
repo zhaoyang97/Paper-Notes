@@ -13,13 +13,17 @@ tags:
   - "理解-生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeOmni-VL: Unified Models for Time Series Understanding and Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.17149](https://arxiv.org/abs/2602.17149)  
 **代码**: 待确认  
 **领域**: 时间序列 / 多模态统一模型  
-**关键词**: 时间序列预测, 时间序列插补, 统一多模态, 视觉表示, 理解-生成
+**关键词**: 时间序列预测, 时间序列插补, 统一多模态, 视觉表示, 理解-生成  
+**网页版**: [https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/](https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/)  
 
 ## 一句话总结
 TimeOmni-VL 通过把时间序列转换为**高保真图像**（Bi-TSI）+ 引入**理解引导的生成机制**（CoT 作为扩散条件），首次实现在统一多模态框架中同时达成时间序列**理解与生成**任务，预测和插补均达业界最优。

@@ -13,13 +13,17 @@ tags:
   - "元架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WAFT: Warping-Alone Field Transforms for Optical Flow
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HTqGE0KcuF](https://openreview.net/forum?id=HTqGE0KcuF)  
 **代码**: https://github.com/princeton-vl/WAFT  
 **领域**: 几何匹配与定位  
-**关键词**: 光流估计, 特征 warping, 代价体, 迭代更新, 元架构
+**关键词**: 光流估计, 特征 warping, 代价体, 迭代更新, 元架构  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/](https://papernotes.org/ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow/)  
 
 ## 一句话总结
 WAFT 用高分辨率的特征 warping 彻底替换掉光流方法里被奉为标配的代价体（cost volume），靠一个 DPT/ViT 的迭代更新模块隐式处理大位移，在 Spring、Sintel、KITTI 上拿下第一档精度的同时显存只用同类方法的 1/3、速度快 1.3–4.1 倍。

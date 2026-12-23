@@ -13,13 +13,17 @@ tags:
   - "行为迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIRD: Behavior Induction via Representation-structure Distillation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jbJGhHpwmJ](https://openreview.net/forum?id=jbJGhHpwmJ)  
 **代码**: https://github.com/gpogoncheff/bird  
 **领域**: 对齐 / 行为迁移 / 弱到强泛化  
-**关键词**: 表示结构蒸馏, CKA, 弱到强泛化, 安全对齐, 行为迁移
+**关键词**: 表示结构蒸馏, CKA, 弱到强泛化, 安全对齐, 行为迁移  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/](https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/)  
 
 ## 一句话总结
 BIRD 通过让学生模型的内部表示**结构**（batch 内成对相似度的几何，用 CKA 度量）去匹配一个已对齐教师的表示结构，把鲁棒性 / 安全性这类"对齐行为"从一个异构教师迁移到学生——教师和学生可以任务、数据、架构、输出空间全都不同；在图像 OOD 鲁棒迁移上比微调 / 迁移学习 / 持续学习最多高 18% 鲁棒精度，并能从一个比学生小 25× 的教师做弱到强迁移。

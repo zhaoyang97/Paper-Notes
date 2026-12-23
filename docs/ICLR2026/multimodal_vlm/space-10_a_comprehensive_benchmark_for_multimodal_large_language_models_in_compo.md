@@ -13,6 +13,9 @@ tags:
   - "多视角融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaCE-10: A Comprehensive Benchmark for Multimodal Large Language Models in Compositional Spatial Intelligence
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/VisionXLab/SpaCE-10  
 **领域**: 多模态VLM  
 **关键词**: 组合空间智能, 多模态大模型评测, 空间推理, 3D场景理解, 多视角融合  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/](https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/)  
 
 ## 一句话总结
 SpaCE-10 构建了一个面向 MLLM 的组合空间智能基准：先把真实室内场景中的空间能力拆成 10 个原子能力，再组合成 8 类 QA 任务，并用 811 个真实场景、5k+ 高质量问答系统揭示当前模型在多视角、计数、反向推理和具身视角理解上的明显短板。

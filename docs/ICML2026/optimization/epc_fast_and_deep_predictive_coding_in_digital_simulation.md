@@ -13,13 +13,17 @@ tags:
   - "能量最小化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ePC: Fast and Deep Predictive Coding in Digital Simulation
 
 **会议**: ICML2026  
 **arXiv**: [2505.20137](https://arxiv.org/abs/2505.20137)  
 **代码**: https://github.com/cgoemaere/error_based_PC  
 **领域**: 优化 / 类脑学习算法  
-**关键词**: 预测编码, 反向传播替代, 信号衰减, 深度可扩展, 能量最小化
+**关键词**: 预测编码, 反向传播替代, 信号衰减, 深度可扩展, 能量最小化  
+**网页版**: [https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/](https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/)  
 
 ## 一句话总结
 本文指出"状态版预测编码（sPC）在数字仿真里会随网络深度指数衰减训练信号、导致深层学不动且收敛极慢"这一被忽视的根因，并提出把优化变量从状态改成误差的等价重参数化 ePC——它能算出与 sPC 完全相同的状态平衡和权重梯度，却用 reverse-mode AD 让信号一步直达所有层，深网收敛快 100 倍以上、并在深层架构上追平反向传播。

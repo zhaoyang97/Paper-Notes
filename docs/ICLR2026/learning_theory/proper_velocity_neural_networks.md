@@ -14,13 +14,17 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proper Velocity Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UDIYU1X3vC](https://openreview.net/forum?id=UDIYU1X3vC)  
 **代码**: https://github.com/NickyoyoSu/PVNN  
 **领域**: 几何深度学习 / 双曲神经网络  
-**关键词**: 双曲几何, Proper Velocity, 黎曼算子, GyroBN, 表示学习
+**关键词**: 双曲几何, Proper Velocity, 黎曼算子, GyroBN, 表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/)  
 
 ## 一句话总结
 本文把源自狭义相对论的「固有速度（Proper Velocity, PV）」空间引入机器学习，先补齐它的完整黎曼工具箱（指数/对数映射、平行移动、测地距离的闭式解），再在其上搭出 MLR、全连接、卷积、激活、批归一化等核心层，得到一套数值稳定、且在强双曲数据上优于 Poincaré / 双曲面模型的 Proper Velocity 神经网络（PVNN）。

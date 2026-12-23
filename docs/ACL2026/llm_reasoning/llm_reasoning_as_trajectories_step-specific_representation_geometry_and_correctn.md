@@ -13,13 +13,17 @@ tags:
   - "激活引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Reasoning as Trajectories: Step-Specific Representation Geometry and Correctness Signals
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05655](https://arxiv.org/abs/2604.05655)  
 **代码**: https://github.com/slhleosun/reasoning-trajectory  
 **领域**: LLM 推理 / 可解释性 / 表征几何  
-**关键词**: chain-of-thought、表征轨迹、线性可分性、correctness 预测、激活引导
+**关键词**: chain-of-thought、表征轨迹、线性可分性、correctness 预测、激活引导  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/](https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/)  
 
 ## 一句话总结
 本文把 LLM 的 chain-of-thought 推理看成在表征空间里的一条几何轨迹，发现 (a) 每个推理步骤都占据一个线性可分的子空间且越深层越清晰、(b) 正确与错误解在早期重叠、在后期系统性分叉，由此能在尚未输出答案时以 ROC-AUC 0.87 预测最终对错，并据此提出"轨迹引导"做推理修正和长度控制。

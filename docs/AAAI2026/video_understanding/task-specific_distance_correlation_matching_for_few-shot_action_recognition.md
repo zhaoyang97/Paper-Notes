@@ -13,13 +13,17 @@ tags:
   - "侧网络调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Specific Distance Correlation Matching for Few-Shot Action Recognition
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11340](https://arxiv.org/abs/2512.11340)  
 **代码**: 无  
 **领域**: 视频理解 / 少样本学习  
-**关键词**: 少样本动作识别, 距离相关性, CLIP微调, 任务特定匹配, 侧网络调优
+**关键词**: 少样本动作识别, 距离相关性, CLIP微调, 任务特定匹配, 侧网络调优  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/](https://papernotes.org/AAAI2026/video_understanding/task-specific_distance_correlation_matching_for_few-shot_action_recognition/)  
 
 ## 一句话总结
 

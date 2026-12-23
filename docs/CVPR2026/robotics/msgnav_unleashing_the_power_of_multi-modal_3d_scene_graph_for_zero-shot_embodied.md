@@ -14,13 +14,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSGNav: Unleashing the Power of Multi-modal 3D Scene Graph for Zero-Shot Embodied Navigation
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.10376](https://arxiv.org/abs/2511.10376)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 具身导航, 3D场景图, 零样本导航, 多模态场景图, 视点决策, VLM
+**关键词**: 具身导航, 3D场景图, 零样本导航, 多模态场景图, 视点决策, VLM  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/](https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/)  
 
 ## 一句话总结
 

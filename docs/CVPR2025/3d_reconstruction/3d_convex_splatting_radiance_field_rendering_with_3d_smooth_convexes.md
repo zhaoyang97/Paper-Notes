@@ -13,6 +13,9 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Convex Splatting: Radiance Field Rendering with 3D Smooth Convexes
 
 **会议**: CVPR 2025 (Highlight)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://convexsplatting.github.io/](https://convexsplatting.github.io/)  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 凸形基元, Smooth Convex, 可微渲染, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/](https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/)  
 
 ## 一句话总结
 用3D光滑凸体（Smooth Convex）替代高斯基元进行辐射场渲染，通过点集定义凸包+LogSumExp平滑化+自定义CUDA光栅化器，在T&T和Deep Blending上超越3DGS，且所需基元更少。

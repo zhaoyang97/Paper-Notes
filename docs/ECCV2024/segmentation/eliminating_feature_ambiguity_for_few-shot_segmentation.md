@@ -13,13 +13,17 @@ tags:
   - "插件网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminating Feature Ambiguity for Few-Shot Segmentation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.09842](https://arxiv.org/abs/2407.09842)  
 **代码**: 有 ([https://github.com/Sam1224/AENet](https://github.com/Sam1224/AENet))  
 **领域**: 图像分割  
-**关键词**: 少样本分割, 特征歧义, 交叉注意力, 判别性先验掩码, 插件网络
+**关键词**: 少样本分割, 特征歧义, 交叉注意力, 判别性先验掩码, 插件网络  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)  
 
 ## 一句话总结
 

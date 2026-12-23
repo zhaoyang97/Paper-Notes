@@ -13,13 +13,17 @@ tags:
   - "ReAct"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnovatorBench: Evaluating Agents' Ability to Conduct Innovative AI Research
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w8rZ2Jd6Jo](https://openreview.net/forum?id=w8rZ2Jd6Jo)  
 **代码**: https://github.com/GAIR-NLP/InnovatorBench  
 **领域**: Agent / LLM 研究自动化 / Benchmark  
-**关键词**: AI 研究智能体, 端到端基准, 长时程执行, ResearchGym, ReAct
+**关键词**: AI 研究智能体, 端到端基准, 长时程执行, ResearchGym, ReAct  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/](https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/)  
 
 ## 一句话总结
 本文提出 InnovatorBench——首个从真实论文+代码库构造、覆盖数据/损失/奖励/脚手架等 6 类 LLM 研究子问题的端到端基准（20 个任务），配套可分布式、可异步、可快照的 ResearchGym 环境，并用 ReAct 智能体测试 Claude-4/GPT-5/GLM-4.5 等前沿模型，发现它们能啃下代码型研究任务但在脆弱的算法设计和长时程决策上频繁翻车（急躁、资源管理差、套模板）。

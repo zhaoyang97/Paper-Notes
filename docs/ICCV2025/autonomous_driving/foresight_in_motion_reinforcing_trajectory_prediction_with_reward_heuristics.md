@@ -12,13 +12,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresight in Motion: Reinforcing Trajectory Prediction with Reward Heuristics
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.12083](https://arxiv.org/abs/2507.12083)  
 **代码**: 无  
 **领域**: Autonomous Driving  
-**关键词**: 轨迹预测, 逆强化学习, 意图推理, 自动驾驶, Mamba
+**关键词**: 轨迹预测, 逆强化学习, 意图推理, 自动驾驶, Mamba  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/](https://papernotes.org/ICCV2025/autonomous_driving/foresight_in_motion_reinforcing_trajectory_prediction_with_reward_heuristics/)  
 
 ## 一句话总结
 

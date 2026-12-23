@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Skeleton-Based Action Representation Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.03481](https://arxiv.org/abs/2506.03481)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 骨架动作识别, 异构数据, 统一表示学习, 语义运动编码, 自监督学习
+**关键词**: 骨架动作识别, 异构数据, 统一表示学习, 语义运动编码, 自监督学习  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/](https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/)  
 
 ## 一句话总结
 

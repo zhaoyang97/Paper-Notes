@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04037](https://arxiv.org/abs/2412.04037)  
 **代码**: [https://grisoon.github.io/INFP/](https://grisoon.github.io/INFP/) (项目页)  
 **领域**: 图像复原  
-**关键词**: 交互式头部生成, 双人对话, 音频驱动, 运动潜空间, 扩散Transformer
+**关键词**: 交互式头部生成, 双人对话, 音频驱动, 运动潜空间, 扩散Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/](https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/)  
 
 ## 一句话总结
 

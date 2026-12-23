@@ -13,6 +13,9 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-World Models: Scaling Multi-Task Reinforcement Learning with Modular Latent Dynamics
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 世界模型 / 多任务学习  
 **关键词**: 多任务强化学习, 世界模型, Mixture-of-Experts, 模块化潜动力学, 样本效率  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/](https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/)  
 
 ## 一句话总结
 用一组任务专属 VAE + 混合 Transformer 专家 + 共享骨干构成「世界模型混合体」(MoW)，配合梯度聚类与和谐损失，把单个 agent 训成能同时玩 26 个 Atari 游戏、做 50 个 Meta-World 任务的多任务世界模型，性能逼近 26 个单任务模型集成而参数减半。

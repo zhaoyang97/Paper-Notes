@@ -15,13 +15,17 @@ tags:
   - "OOD 检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Guessing: Choosing the Optimization-Consistent Uncertainty Measurement for Evidential Deep Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rGoJxYibgj](https://openreview.net/forum?id=rGoJxYibgj)  
 **代码**: https://github.com/LinyeLi60/M-EDL  
 **领域**: 学习理论 / 不确定性估计 / 证据深度学习  
-**关键词**: Evidential Deep Learning, 不确定性度量, 最大间隔 SVM, 优化一致性, OOD 检测
+**关键词**: Evidential Deep Learning, 不确定性度量, 最大间隔 SVM, 优化一致性, OOD 检测  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/](https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/)  
 
 ## 一句话总结
 本文从优化视角重新审视证据深度学习（EDL），证明用 UCE 损失训练 EDL 等价于隐式地最大化类间间隔（与 Crammer–Singer 多类 SVM 同构），由此提出"优化一致性原则"作为筛选不确定性度量的判据，并据此设计了一个简单、可解释的新度量 MPU（间隔感知预测不确定性），在 OOD 检测与误分类检测上显著优于传统度量。

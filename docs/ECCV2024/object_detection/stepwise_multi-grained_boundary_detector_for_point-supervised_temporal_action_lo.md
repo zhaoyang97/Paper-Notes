@@ -13,13 +13,17 @@ tags:
   - "稀疏标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepwise Multi-grained Boundary Detector for Point-Supervised Temporal Action Localization
 
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1159_ECCV_2024_paper.php)
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 点监督时序动作定位, 边界检测, 背景锚点, 多粒度, 稀疏标注
+**关键词**: 点监督时序动作定位, 边界检测, 背景锚点, 多粒度, 稀疏标注  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)  
 
 ## 一句话总结
 针对点监督时序动作定位中稀疏标注导致的动作边界语义模糊问题，提出逐步多粒度边界检测器（SMBD），通过背景锚点生成器（BAG）和双边界检测器（DBD）为训练提供细粒度的边界监督信号，在THUMOS'14等数据集上达到SOTA。

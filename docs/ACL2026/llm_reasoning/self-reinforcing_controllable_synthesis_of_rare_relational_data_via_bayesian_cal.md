@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Reinforcing Controllable Synthesis of Rare Relational Data via Bayesian Calibration
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16817](https://arxiv.org/abs/2604.16817)  
 **代码**: [GitHub](https://github.com/cszhangLMU/RDDG)  
 **领域**: LLM推理 / 表格数据生成  
-**关键词**: 表格数据合成, 不平衡分类, 自强化反馈, 贝叶斯校准, 上下文学习
+**关键词**: 表格数据合成, 不平衡分类, 自强化反馈, 贝叶斯校准, 上下文学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/](https://papernotes.org/ACL2026/llm_reasoning/self-reinforcing_controllable_synthesis_of_rare_relational_data_via_bayesian_cal/)  
 
 ## 一句话总结
 

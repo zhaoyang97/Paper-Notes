@@ -13,13 +13,17 @@ tags:
   - "专家选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MESA: Improving MoE Safety Alignment via Decentralized Expertise
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00651](https://arxiv.org/abs/2606.00651)  
 **代码**: https://github.com/lorraine021/MESA (有)  
 **领域**: 对齐RLHF / LLM安全 / MoE  
-**关键词**: MoE安全, Safety Sparsity, 最优传输, 路由对齐, 专家选择
+**关键词**: MoE安全, Safety Sparsity, 最优传输, 路由对齐, 专家选择  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/](https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/)  
 
 ## 一句话总结
 MESA 把 MoE 安全对齐重塑为"在专家上分配安全责任"的资源分配问题，用 KL 正则化的 Sinkhorn 最优传输（OT）从中间档（shoulder region）专家中挑出代价最低的子集做 SFT，同时用 OT 约束的路由损失把安全 token 引到这些专家，从而在 DeepSeek-V2-Lite / Qwen3-30B-A3B 上把 Strata 安全分推到 95+%，并保住 GSM8K 等推理任务接近原始水平。

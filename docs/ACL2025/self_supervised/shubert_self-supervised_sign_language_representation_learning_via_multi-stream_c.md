@@ -13,13 +13,17 @@ tags:
   - "HuBERT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction
 
 **会议**: ACL 2025  
 **arXiv**: [2411.16765](https://arxiv.org/abs/2411.16765)  
 **代码**: [http://shubert.pals.ttic.edu](http://shubert.pals.ttic.edu)  
 **领域**: 自监督学习 / 手语处理  
-**关键词**: 手语表示学习, 自监督预训练, 多流聚类预测, masked prediction, HuBERT
+**关键词**: 手语表示学习, 自监督预训练, 多流聚类预测, masked prediction, HuBERT  
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/](https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/)  
 
 ## 一句话总结
 提出 SHuBERT（Sign Hidden-Unit BERT），将语音自监督学习模型 HuBERT 的 masked cluster prediction 范式迁移到手语视频——对手部、面部、身体姿态四个流分别聚类并同时预测 masked 帧的聚类标签，在约 984 小时 ASL 视频上预训练后，在翻译/孤立识别/指拼检测多任务上达到公开数据 SOTA。

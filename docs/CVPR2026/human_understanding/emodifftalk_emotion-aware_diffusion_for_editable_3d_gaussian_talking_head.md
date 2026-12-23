@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoDiffTalk: Emotion-aware Diffusion for Editable 3D Gaussian Talking Head
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://liuchang883.github.io/EmoDiffTalk/ (项目主页)  
 **领域**: 人体理解  
 **关键词**: 3D高斯泼溅, 说话人头, 情感编辑, Action Unit, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/](https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/)  
 
 ## 一句话总结
 EmoDiffTalk 把"情感→表情"的映射落到可解释的面部动作单元（Action Unit, AU）编码空间上，用一个 AU 提示的高斯扩散把语音驱动成细粒度的动态 3D 高斯说话人头，再用一个文本到 AU 的情感控制器实现"用一句话编辑表情"，在 EmoTalk3D 和 RenderMe-360 上的渲染保真度、唇形同步和情感可控性都超过此前 SOTA。

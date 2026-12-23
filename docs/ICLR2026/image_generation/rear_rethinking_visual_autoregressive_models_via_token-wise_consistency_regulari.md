@@ -13,6 +13,9 @@ tags:
   - "ImageNet 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # reAR: Rethinking Visual Autoregressive Models via Token-wise Consistency Regularization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布（论文提到匿名代码，录用后公开）  
 **领域**: 图像生成  
 **关键词**: 视觉自回归生成, 离散 tokenizer, 暴露偏差, 码本嵌入正则, ImageNet 生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/](https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/)  
 
 ## 一句话总结
 reAR 指出视觉自回归生成的核心瓶颈不是单个 token 预测精度本身，而是生成器产出的离散 token 序列与 tokenizer 解码器不一致，并用噪声上下文正则和码本嵌入正则在训练期约束每个 token 的隐藏表示，在不改 tokenizer、生成顺序和推理流程的情况下显著提升 ImageNet 图像生成质量。

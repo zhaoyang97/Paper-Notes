@@ -13,13 +13,17 @@ tags:
   - "幻觉检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating the Black-box LLM Uncertainty with Distribution-Aligned Adversarial Distillation
 
 **会议**: ACL 2026  
 **arXiv**: [2605.05777](https://arxiv.org/abs/2605.05777)  
 **代码**: https://github.com/huizi-Cui/DisAAD  
 **领域**: LLM 校准 / 不确定性 / 黑盒模型 / 蒸馏  
-**关键词**: 黑盒不确定性、对抗蒸馏、代理模型、证据深度学习、幻觉检测
+**关键词**: 黑盒不确定性、对抗蒸馏、代理模型、证据深度学习、幻觉检测  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/](https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/)  
 
 ## 一句话总结
 提出 DisAAD：用一个仅占目标模型 1% 体积的小代理模型，通过 "分布对齐 + 对抗蒸馏" 学到 "黑盒 LLM 知不知道这道题"，再借证据深度学习把代理模型 logits 拆成认知 / 偶然不确定性，单次响应即可估计 GPT-4/Claude 这类闭源模型的实时不确定性，平均 AUROC 比黑盒 baseline 高 18.2%、AUPR 高 22.9%。

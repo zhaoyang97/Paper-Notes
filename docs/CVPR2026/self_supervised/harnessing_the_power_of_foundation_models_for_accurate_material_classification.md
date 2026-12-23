@@ -13,13 +13,17 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing the Power of Foundation Models for Accurate Material Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Harnessing_the_Power_of_Foundation_Models_for_Accurate_Material_Classification_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自监督 / 表示学习  
-**关键词**: 材质分类, 视觉基础模型, 合成数据, 双流融合, DINOv2
+**关键词**: 材质分类, 视觉基础模型, 合成数据, 双流融合, DINOv2  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/](https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/)  
 
 ## 一句话总结
 针对材质分类标注稀缺的问题，本文用「扩散模型生成 + 语义接地自动打标」造了一个 21 类平衡合成数据集，再用「冻结的 DINOv2 视觉流 + GPT-4v/CLIP 语言流」双流融合做分类，在 FMD 上达到 89% 准确率，比专用 SOTA（MatSim）高出 33%。

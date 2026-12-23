@@ -13,13 +13,17 @@ tags:
   - "神经科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Hippocampal Explicit Memory Is the Cornerstone for AGI
 
 **会议**: ICML2026  
 **arXiv**: [2606.11245](https://arxiv.org/abs/2606.11245)  
 **代码**: 无（立场文，无代码）  
 **领域**: LLM / NLP（NeuroAI · AGI · 认知科学）  
-**关键词**: 显式记忆, 隐式记忆, 海马体, AGI, 神经科学
+**关键词**: 显式记忆, 隐式记忆, 海马体, AGI, 神经科学  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/](https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/)  
 
 ## 一句话总结
 这是一篇立场文（position paper），作者用神经科学证据论证：LLM 的底层学习机制本质上对应人脑的「隐式记忆」（基底神经节的习惯/程序性学习），而通往 AGI 所必需的高阶认知——长程规划、元认知、符号推理——依赖海马体的「显式记忆」，无法靠纯统计式隐式学习涌现出来，因此**给 LLM 补上一套显式记忆系统是迈向 AGI 的基石**，并进一步给出人工显式记忆系统需满足的 8 条计算要求。

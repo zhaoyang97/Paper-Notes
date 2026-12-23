@@ -14,6 +14,9 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-based Nearest Neighbors with Dynamic Updates via Random Walks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 信息检索 / 近似最近邻搜索 (ANN)  
 **关键词**: HNSW, 向量删除, 随机游走, 图稀疏化, 击中时间, RAG  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/](https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/)  
 
 ## 一句话总结
 本文为 HNSW 图索引提出一个基于随机游走的全新理论框架，并据此设计出 **SPatch** 删除算法——删点后在其邻域上"成团再稀疏化"，在召回、查询速度、删除耗时、内存占用四个指标上同时取得良好折中。

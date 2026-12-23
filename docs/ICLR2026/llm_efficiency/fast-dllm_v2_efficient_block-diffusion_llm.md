@@ -13,6 +13,9 @@ tags:
   - "互补掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-dLLM v2: Efficient Block-Diffusion LLM
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://nvlabs.github.io/Fast-dLLM/v2/](https://nvlabs.github.io/Fast-dLLM/v2/)  
 **领域**: LLM 推理加速 / 扩散语言模型  
 **关键词**: 块扩散、并行解码、AR 模型适配、层次化缓存、互补掩码  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/)  
 
 ## 一句话总结
 Fast-dLLM v2 用约 1B token 的轻量微调把预训练的自回归 Qwen2.5 模型改造成块扩散语言模型，配合层次化缓存与置信度并行解码，在不掉点的前提下相比 AR 解码取得最高 2.5× 的加速。

@@ -13,13 +13,17 @@ tags:
   - "前馈网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Concertormer for Image Deblurring and Beyond
 
 **会议**: ICCV 2025  
 **arXiv**: [2404.06135](https://arxiv.org/abs/2404.06135)  
 **代码**: 即将公开  
 **领域**: 图像复原  
-**关键词**: 图像去模糊, 自注意力, 线性复杂度, Transformer, 前馈网络
+**关键词**: 图像去模糊, 自注意力, 线性复杂度, Transformer, 前馈网络  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/](https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/)  
 
 ## 一句话总结
 

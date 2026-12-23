@@ -13,6 +13,9 @@ tags:
   - "optimal transport"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LS-Merge: Merging Language Models in Latent Space
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型合并 / 权重空间学习 / 模型压缩  
 **关键词**: model merging, latent space, weight-space VAE, heterogeneous merging, optimal transport  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/](https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/)  
 
 ## 一句话总结
 把 LLM 的权重张量编码进一个平滑的潜空间，在潜空间里做插值合并再解码回权重，从而支持「单模型自合并」与「跨架构（不同宽度/深度/模型家族）异构合并」——这两件事在传统权重空间合并里要么做不了、要么很脆弱。

@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modern Methods in Associative Memory
 
 **会议**: ICML2025  
 **arXiv**: [2507.06211](https://arxiv.org/abs/2507.06211)  
 **代码**: [教程网站](https://tutorial.amemory.net)  
 **领域**: 图像生成 / 能量模型  
-**关键词**: Associative Memory, Hopfield Network, Dense Associative Memory, Energy-based Model, Transformer
+**关键词**: Associative Memory, Hopfield Network, Dense Associative Memory, Energy-based Model, Transformer  
+**网页版**: [https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/](https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/)  
 
 ## 一句话总结
 IBM&MIT团队的系统性教程，将Dense Associative Memory (DenseAM)从经典Hopfield网络扩展到现代AI架构，通过能量函数统一框架揭示AM与Transformer注意力、扩散模型的深层联系，并附带数学推导和编程练习。

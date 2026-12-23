@@ -13,6 +13,9 @@ tags:
   - "负引导调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Distortions in High-Dimensional Guided Diffusion Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TxAk7QpMRk](https://openreview.net/forum?id=TxAk7QpMRk)  
 **论文**: [https://arxiv.org/abs/2602.00716](https://arxiv.org/abs/2602.00716)  
 **领域**: 图像生成  
-**关键词**: 分类器自由引导, 生成失真, 动态平均场理论, 随机能量模型, 负引导调度
+**关键词**: 分类器自由引导, 生成失真, 动态平均场理论, 随机能量模型, 负引导调度  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/](https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/)  
 
 ## 一句话总结
 本文运用统计物理学中的动态平均场理论（DMFT）与随机能量模型（REM），证明了高维高斯混合模型中分类器自由引导（CFG）的生成失真仅在类别数随维度呈指数增长或连续类别时必然涌现，并提出引入负引导时间窗的调度策略以同时增强类别分离度与生成多样性。

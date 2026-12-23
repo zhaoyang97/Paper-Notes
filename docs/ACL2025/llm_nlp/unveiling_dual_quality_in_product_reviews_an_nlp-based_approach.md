@@ -13,6 +13,9 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Dual Quality in Product Reviews: An NLP-Based Approach
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: NLP应用/消费者保护  
 **关键词**: dual quality, product review classification, SetFit, transformer, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/](https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "LLM embedding 分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（作者公开了数字化后的认知科学数据集）  
 **领域**: interpretability and explainable AI  
 **关键词**: 信息瓶颈, 率失真理论, 概念表示, 认知科学对齐, 压缩-语义权衡, LLM embedding 分析  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/](https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/)  
 
 ## 一句话总结
 用信息瓶颈/率失真框架把 40+ 个 LLM 的 embedding 和人类经典分类学认知数据放在同一把"压缩↔语义"的尺子下度量，发现 LLM 比人类更"信息论最优"地激进压缩，却以牺牲细粒度语义（典型性结构）为代价——人类那种看似"低效"的概念组织反而是适应性灵活性的来源。

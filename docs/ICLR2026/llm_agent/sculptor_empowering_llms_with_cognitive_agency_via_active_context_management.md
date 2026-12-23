@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HPeiH7da0Z](https://openreview.net/forum?id=HPeiH7da0Z)  
 **代码**: 待确认  
 **领域**: LLM Agent / 长上下文 / 工作记忆管理  
-**关键词**: 主动上下文管理, 前摄干扰, 长上下文, 工具调用, 强化学习
+**关键词**: 主动上下文管理, 前摄干扰, 长上下文, 工具调用, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/](https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/)  
 
 ## 一句话总结
 本文提出 Sculptor 框架，给 LLM 配上一套可逆的「主动上下文管理（ACM）」工具——切片、折叠/摘要/恢复、精确搜索，让模型像雕刻家一样主动剔除无关信息、聚焦关键内容，再配合一种针对动态上下文设计的 GSPO 强化学习方法，在多个长上下文 benchmark 上把 13B 模型的平均分从 39.4 拉到 73.8。

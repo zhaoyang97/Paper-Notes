@@ -13,13 +13,17 @@ tags:
   - "小时级视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-XL: Extra-Long Vision Language Model for Hour-Scale Video Understanding
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.14485](https://arxiv.org/abs/2409.14485)  
 **代码**: [https://github.com/VectorSpaceLab/Video-XL](https://github.com/VectorSpaceLab/Video-XL)  
 **领域**: 多模态VLM  
-**关键词**: 长视频理解、KV缓存压缩、视觉摘要token、课程学习、小时级视频
+**关键词**: 长视频理解、KV缓存压缩、视觉摘要token、课程学习、小时级视频  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/](https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/)  
 
 ## 一句话总结
 利用 LLM 内部的 KV 稀疏化能力实现长视频 token 压缩——引入视觉摘要 token（VST）将每段视频的视觉信息压缩到其 KV 中并卸载原始视觉 KV，配合动态压缩和课程学习，在单 A100 上处理 2048 帧，MLVU Dev 上超越 GPT-4o。

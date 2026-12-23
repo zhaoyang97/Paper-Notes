@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenEstimate: Evaluating LLMs on Reasoning Under Uncertainty with Real-World Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sAzUQkP47r](https://openreview.net/forum?id=sAzUQkP47r)  
 **代码**: https://github.com/alanarenda/openestimate  
 **领域**: LLM推理 / 不确定性推理 / 评测基准  
-**关键词**: 贝叶斯先验, 概率估计, 校准度, 不确定性推理, 评测基准
+**关键词**: 贝叶斯先验, 概率估计, 校准度, 不确定性推理, 评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/](https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/)  
 
 ## 一句话总结
 OpenEstimate 是一个让前沿大模型在真实世界数据上"凭脑子估概率分布"的评测基准：把公开观测数据集随机切片得到 178 个**派生条件统计量**作为真值，让模型把对这些量的信念表达成贝叶斯先验，再用准确度和校准度去衡量——结果发现六个前沿模型给出的先验大致只值"从真实分布里采 5 个样本"，且置信度与准确度几乎不相关。

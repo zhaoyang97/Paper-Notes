@@ -13,6 +13,9 @@ tags:
   - "无监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MMhankfnpV](https://openreview.net/forum?id=MMhankfnpV)  
 **代码**: [https://github.com/multimodal-art-projection/TACO.git](https://github.com/multimodal-art-projection/TACO.git)  
 **领域**: 模型压缩  
-**关键词**: 终端智能体、上下文压缩、自进化规则、测试期适应、无监督学习
+**关键词**: 终端智能体、上下文压缩、自进化规则、测试期适应、无监督学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/](https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/)  
 
 ## 一句话总结
 TACO 提出了首个面向终端 CLI Agent 的自进化观测上下文压缩框架，通过任务内隐式反馈与跨任务全局规则池的自监督演进，在不依赖人工规则或模型微调的前提下，过滤冗余终端输出并精准保留任务关键证据，在 6 个基准上显著降低 12%–27% 的 Token 消耗并提升决策准确率。

@@ -13,13 +13,17 @@ tags:
   - "伪异常合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards One-for-All Anomaly Detection for Tabular Data
 
 **会议**: ICML 2026  
 **arXiv**: [2603.14407](https://arxiv.org/abs/2603.14407)  
 **代码**: https://github.com/Shiy-Li/OFA-TAD  
 **领域**: 自监督 / 异常检测  
-**关键词**: 表格异常检测、One-for-All、多视图距离、专家混合、伪异常合成
+**关键词**: 表格异常检测、One-for-All、多视图距离、专家混合、伪异常合成  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/](https://papernotes.org/ICML2026/self_supervised/towards_one-for-all_anomaly_detection_for_tabular_data/)  
 
 ## 一句话总结
 提出 OFA-TAD：用"邻居距离"作为跨域通用的异常线索，在多种特征变换诱导的度量空间里抽多视图距离表示，再用专家混合（MoE）门控自适应融合，训练一次即可直接泛化到未见过的表格数据集做异常检测，无需任何目标域微调。

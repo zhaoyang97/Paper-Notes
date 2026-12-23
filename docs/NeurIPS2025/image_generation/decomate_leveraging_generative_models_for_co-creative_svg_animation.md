@@ -13,6 +13,9 @@ tags:
   - "natural language interaction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomate: Leveraging Generative Models for Co-Creative SVG Animation
 
 **会议**: NeurIPS 2025 (GenProAI Workshop)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [HuggingFace Demo](https://huggingface.co/spaces/PrompTartLAB/Decomate)  
 **领域**: 人机协作 / 创意计算 / SVG 动画  
 **关键词**: SVG animation, semantic decomposition, MLLM, co-creative design, natural language interaction  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/](https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/)  
 
 ## 一句话总结
 提出 Decomate 交互系统，利用多模态大语言模型 (MLLM) 将非结构化 SVG 图形自动分解为语义组件，设计师通过自然语言为各组件指定动画行为，系统生成可生产的 HTML/CSS/JS 动画代码，支持迭代协作创作。

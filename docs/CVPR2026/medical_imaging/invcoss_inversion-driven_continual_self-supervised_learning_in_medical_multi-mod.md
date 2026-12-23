@@ -13,13 +13,17 @@ tags:
   - "医学多模态预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_InvCoSS_Inversion-driven_Continual_Self-supervised_Learning_in_Medical_Multi-modal_Image_Pre-training_CVPR_2026_paper.html)  
 **代码**: https://zihaoluoh.github.io/InvCoSS （项目页）  
 **领域**: 医学图像 / 自监督 / 持续学习  
-**关键词**: 持续自监督学习, 模型逆向, 灾难性遗忘, 数据无关, 医学多模态预训练
+**关键词**: 持续自监督学习, 模型逆向, 灾难性遗忘, 数据无关, 医学多模态预训练  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/](https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/)  
 
 ## 一句话总结
 InvCoSS 用「模型逆向」从上一阶段的自监督模型里反演出合成图像，替代隐私敏感的真实数据回放缓冲，在不存任何原始数据的前提下做持续自监督预训练，九个医学下游任务上追平甚至超过数据回放方法，存储开销最多降低 590×。

@@ -13,13 +13,17 @@ tags:
   - "端侧部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoComp: Learning Visual Token Compression for Multimodal Large Language Models via Semantic-Guided Evolutionary Labeling
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.17087](https://arxiv.org/abs/2604.17087)  
 **代码**: 无（论文未提供）  
 **领域**: 多模态VLM / LLM效率 / 视觉Token压缩  
-**关键词**: 视觉token压缩、进化搜索标注、MLLM推理加速、GHM loss、端侧部署
+**关键词**: 视觉token压缩、进化搜索标注、MLLM推理加速、GHM loss、端侧部署  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/](https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/)  
 
 ## 一句话总结
 EvoComp 在 MLLM 的对齐模块和 LLM 之间插入一个轻量压缩器，用「进化算法搜出能让任务 loss 最小的 token 子集」当监督标签来训练它，从而在 3×～9× 压缩下保留 99.3%～94.9% 原始精度，并在手机 NPU 上实现最高 2.0× 加速。

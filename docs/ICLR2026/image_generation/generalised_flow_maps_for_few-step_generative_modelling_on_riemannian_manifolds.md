@@ -14,6 +14,9 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalised Flow Maps for Few-Step Generative Modelling on Riemannian Manifolds
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 生成模型 / 几何深度学习  
 **关键词**: 流映射(Flow Map)、黎曼流形、少步生成、自蒸馏、一致性模型、流匹配  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/](https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/)  
 
 ## 一句话总结
 把欧氏空间的「流映射」(Flow Map) 框架推广到任意黎曼流形，提出 Generalised Flow Maps (GFM)，用三种自蒸馏损失从零训练出能在流形上「一步/少步」采样的几何生成模型，统一并提升了一致性模型、shortcut 模型、MeanFlow 到流形设定。

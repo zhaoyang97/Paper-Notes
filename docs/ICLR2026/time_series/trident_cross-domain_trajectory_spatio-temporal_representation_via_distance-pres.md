@@ -13,12 +13,16 @@ tags:
   - "跨域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIDENT: Cross-Domain Trajectory Spatio-Temporal Representation via Distance-Preserving Triplet Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gOk3o4lMRD](https://openreview.net/forum?id=gOk3o4lMRD)  
 **领域**: 时空序列 / 轨迹表示学习 / 自监督度量学习  
-**关键词**: 轨迹相似度, 时空表示, 三元组学习, 距离保持, 跨域泛化
+**关键词**: 轨迹相似度, 时空表示, 三元组学习, 距离保持, 跨域泛化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/](https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/)  
 
 ## 一句话总结
 TRIDENT 用一套统一架构（GCN 空间嵌入 + Date2Vec 时间嵌入 + 双向交叉注意力编码器 + 非线性 tanh 投影池化）同时建模连续 GPS 轨迹和离散羽毛球落点轨迹，并提出"距离保持的多核三元组损失"让嵌入空间距离对齐原始轨迹空间距离，从而在检索精度、训练效率和跨域泛化上全面超越强基线。

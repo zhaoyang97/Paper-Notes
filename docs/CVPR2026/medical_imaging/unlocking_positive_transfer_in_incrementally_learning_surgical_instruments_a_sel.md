@@ -13,13 +13,17 @@ tags:
   - "反向迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02877](https://arxiv.org/abs/2604.02877)  
 **代码**: 未见公开代码  
 **领域**: 医学图像 / 手术视频解析  
-**关键词**: 类增量分割、手术器械、层级提示、正向迁移、反向迁移
+**关键词**: 类增量分割、手术器械、层级提示、正向迁移、反向迁移  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/](https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/)  
 
 ## 一句话总结
 

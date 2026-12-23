@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Domains through Subspace-Aware Model Merging
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/VirtualSpaceman/score_cvpr26 (有)  
 **领域**: 模型压缩 / 模型合并  
 **关键词**: 模型合并, 域泛化, 奇异值分解, 子空间冲突, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/](https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/)  
 
 ## 一句话总结
 本文发现"把不同域上微调的模型合并去泛化到未见域"会比常规多任务合并产生强得多的奇异子空间冲突，提出 SCORE：用所有模型主奇异向量拼接出的共享正交基做换基，把对角（一致方向）保留、非对角（冲突方向）裁掉离群项，从而在 8 个域泛化基准、3 个模型尺度上平均超过现有合并方法。

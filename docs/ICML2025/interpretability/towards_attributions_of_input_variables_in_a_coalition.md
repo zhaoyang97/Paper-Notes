@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Attributions of Input Variables in a Coalition
 
 **会议**: ICML 2025  
 **arXiv**: [2309.13411](https://arxiv.org/abs/2309.13411)  
 **代码**: 无  
 **领域**: 可解释性 / XAI  
-**关键词**: Shapley value, AND-OR interaction, coalition attribution, 归因冲突, 可解释AI
+**关键词**: Shapley value, AND-OR interaction, coalition attribution, 归因冲突, 可解释AI  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/](https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/)  
 
 ## 一句话总结
 

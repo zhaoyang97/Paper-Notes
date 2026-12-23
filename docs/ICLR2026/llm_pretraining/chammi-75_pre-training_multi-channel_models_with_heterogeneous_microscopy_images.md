@@ -13,13 +13,17 @@ tags:
   - "cell morphology"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHAMMI-75: Pre-training multi-channel models with heterogeneous microscopy images
 
 **会议**: ICLR2026  
 **arXiv**: [2512.20833](https://arxiv.org/abs/2512.20833)  
 **代码**: [https://github.com/CaicedoLab/CHAMMI-75](https://github.com/CaicedoLab/CHAMMI-75)  
 **领域**: LLM预训练  
-**关键词**: microscopy, multi-channel imaging, dataset curation, self-supervised learning, cell morphology
+**关键词**: microscopy, multi-channel imaging, dataset curation, self-supervised learning, cell morphology  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/](https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/)  
 
 ## 一句话总结
 构建 CHAMMI-75——最大的异构多通道显微镜图像预训练数据集（280 万图像，75 个来源，25 种通道类型，16 种物种），证明成像模态多样性是提升多通道模型泛化能力的关键因素，训练的 MorphEm 模型在 7 个 benchmark 中 6 个达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Chain-of-Thought"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEIE: MLLM-Based Hierarchical Explainable AIGC Image Implausibility Evaluator
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17261](https://arxiv.org/abs/2411.17261)  
 **代码**: [https://yfthu.github.io/HEIE/](https://yfthu.github.io/HEIE/) (项目页面)  
 **领域**: 多模态VLM  
-**关键词**: AIGC图像评估, 多模态大语言模型, 可解释性, 缺陷热力图, Chain-of-Thought
+**关键词**: AIGC图像评估, 多模态大语言模型, 可解释性, 缺陷热力图, Chain-of-Thought  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/](https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/)  
 
 ## 一句话总结
 

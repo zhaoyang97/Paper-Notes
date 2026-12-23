@@ -13,13 +13,17 @@ tags:
   - "MLLM-as-a-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Multimodal_RewardBench_2_Evaluating_Omni_Reward_Models_for_Interleaved_Text_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 奖励模型, omni 模型, 偏好评测基准, 图文交错生成, MLLM-as-a-judge
+**关键词**: 奖励模型, omni 模型, 偏好评测基准, 图文交错生成, MLLM-as-a-judge  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/)  
 
 ## 一句话总结
 MMRB2 是首个面向「omni 模型」（能在同一序列里任意交错读写文本与图像）的奖励模型评测基准，横跨文生图、图像编辑、交错生成、多模态推理四大任务，每任务 1000 对专家标注偏好对，揭示出当前最强裁判（Gemini 3 Pro 仅 76% 平均一致率）与人类（>90%）之间仍有显著差距。

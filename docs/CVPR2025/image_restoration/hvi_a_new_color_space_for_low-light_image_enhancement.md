@@ -13,13 +13,17 @@ tags:
   - "CIDNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HVI: A New Color Space for Low-light Image Enhancement
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20272](https://arxiv.org/abs/2502.20272)  
 **代码**: [https://github.com/Fediory/HVI-CIDNet](https://github.com/Fediory/HVI-CIDNet)  
 **领域**: 图像恢复 / 低光增强  
-**关键词**: 低光图像增强, 色彩空间, HVI色彩空间, 颜色解耦, CIDNet
+**关键词**: 低光图像增强, 色彩空间, HVI色彩空间, 颜色解耦, CIDNet  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/](https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/)  
 
 ## 一句话总结
 本文提出了一种新的色彩空间 HVI（Horizontal/Vertical-Intensity），通过极化的 HS 映射消除红色伪影、可学习的强度分量压缩暗区黑色伪影，并配合 CIDNet 解耦网络在 10 个数据集上超越了现有低光增强 SOTA。

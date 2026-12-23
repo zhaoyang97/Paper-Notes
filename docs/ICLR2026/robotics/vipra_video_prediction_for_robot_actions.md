@@ -13,6 +13,9 @@ tags:
   - "机器人策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViPRA: Video Prediction for Robot Actions
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [vipra-project.github.io](https://vipra-project.github.io)  
 **代码**: https://vipra-project.github.io (有)  
 **领域**: 机器人 / 具身智能 / 视频预测  
-**关键词**: 潜动作, 视频预测, 流匹配, 跨本体, 机器人策略
+**关键词**: 潜动作, 视频预测, 流匹配, 跨本体, 机器人策略  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/](https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/)  
 
 ## 一句话总结
 ViPRA 把一个视频预测模型改造成机器人策略：先从大量"无动作标签"的人类/机器人视频里自监督学出运动中心的离散潜动作，再用视频-语言模型联合预测"未来画面 + 潜动作序列"做预训练，最后用一个分块流匹配解码器把潜动作映射成具体机器人的连续动作，仅靠 100–200 条遥操作示教就能实现最高 22 Hz 的平滑高频控制，SIMPLER 上比最强基线高 16%、真实任务高 13%。

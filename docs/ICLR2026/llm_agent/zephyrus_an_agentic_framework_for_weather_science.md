@@ -13,13 +13,17 @@ tags:
   - "WeatherBench 2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zephyrus: An Agentic Framework for Weather Science
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aVeaNahsID](https://openreview.net/forum?id=aVeaNahsID)  
 **代码**: https://github.com/Rose-STL-Lab/Zephyrus  
 **领域**: Agent / 气象科学 / 工具调用 / 基准评测  
-**关键词**: 气象智能体, 代码生成, ReAct, 工具环境, WeatherBench 2
+**关键词**: 气象智能体, 代码生成, ReAct, 工具环境, WeatherBench 2  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/](https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/)  
 
 ## 一句话总结
 本文构建了首个面向气象科学的智能体框架：用一个统一的 Python 工具环境（ZephyrusWorld）让 LLM 通过写代码去调用气象数据、预报模型与气候模拟器，配套两种执行策略（一步式 Direct / 多轮反思 Reflective）和一个含 2230 道题、49 类任务的基准 ZephyrusBench，结果在正确率上比纯文本基线最多高 44 个百分点，但困难任务仍普遍做不好。

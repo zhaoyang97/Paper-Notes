@@ -13,13 +13,17 @@ tags:
   - "无回放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01379](https://arxiv.org/abs/2606.01379)  
 **代码**: https://github.com/OptMN-Lab/SABER-ICML-2026/  
 **领域**: LLM效率 / 持续学习 / 提示微调  
-**关键词**: 持续学习, 提示微调, 反向知识迁移, 梯度子空间, 无回放
+**关键词**: 持续学习, 提示微调, 反向知识迁移, 梯度子空间, 无回放  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/](https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/)  
 
 ## 一句话总结
 SABER 在 prompt-based 持续学习里第一次实现了"无回放的正向反向迁移"——用梯度几何 + 损失分布两套相关性判据决定"该不该回头改旧任务的 prompt"，再把更新约束到不干扰旧任务的正交子空间里去"安全地改"，让后学的任务真正反过来提升先学任务的精度。

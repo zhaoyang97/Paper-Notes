@@ -13,13 +13,17 @@ tags:
   - "图基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Neural Sheaf Diffusion
 
 **会议**: ICML2026  
 **arXiv**: [2605.19021](https://arxiv.org/abs/2605.19021)  
 **代码**: https://github.com/remibourgerie/deep-neural-sheaf-diffusion  
 **领域**: 图学习  
-**关键词**: 神经 sheaf 扩散, 深度 GNN, sheaf 邻接算子, 过平滑, 图基础模型
+**关键词**: 神经 sheaf 扩散, 深度 GNN, sheaf 邻接算子, 过平滑, 图基础模型  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/](https://papernotes.org/ICML2026/graph_learning/deep_neural_sheaf_diffusion/)  
 
 ## 一句话总结
 本文指出 Neural Sheaf Diffusion (NSD) 在深层会因 sheaf Laplacian 的"分歧信号"随扩散收敛而消失，从而失去理论上保证的抗坍缩能力；DNSD 用 **sheaf 邻接算子**替代 Laplacian，并配合 LayerNorm、奇函数激活与逐 stalk 门控，使 sheaf 架构第一次能稳定堆叠到 16 层，在合成长程任务上比 GNN/NSD 基线最多提升 30 pp，在真实异质图基准上也一致领先。

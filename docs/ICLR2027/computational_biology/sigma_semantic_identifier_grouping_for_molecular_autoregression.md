@@ -13,13 +13,17 @@ tags:
   - "SMILES/SELFIES"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Semantic Identifier Grouping for Molecular Autoregression
 
 **会议**: ICLR 2027  
 **arXiv**: [2603.25062](https://arxiv.org/abs/2603.25062)  
 **OpenReview**: [https://openreview.net/forum?id=LItgrMuRr8](https://openreview.net/forum?id=LItgrMuRr8)  
 **领域**: 计算生物  
-**关键词**: 分子自回归生成, 序列化等价性, 密集后缀对齐, 对比学习, SMILES/SELFIES
+**关键词**: 分子自回归生成, 序列化等价性, 密集后缀对齐, 对比学习, SMILES/SELFIES  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/](https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/)  
 
 ## 一句话总结
 SIGMA 通过构造经化学校验的同后缀三元组，在不改动语言模型结构与推理开销的前提下，对等价分子序列化历史在共享后缀的每一个预测位置施加密集隐状态对齐与有限边界负例分离，在 SMILES/SELFIES 生成分布保真度与分子性质预测任务上取得一致提升。

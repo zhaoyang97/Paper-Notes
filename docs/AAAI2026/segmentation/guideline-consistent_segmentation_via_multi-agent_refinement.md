@@ -13,13 +13,17 @@ tags:
   - "免训练框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guideline-Consistent Segmentation via Multi-Agent Refinement
 
 **会议**: AAAI 2026  
 **arXiv**: [2509.04687](https://arxiv.org/abs/2509.04687)  
 **代码**: [项目页面](https://guideline-seg.github.io/)  
 **领域**: 分割  
-**关键词**: 指南一致性分割, 多智能体, VLM, 强化学习, 免训练框架
+**关键词**: 指南一致性分割, 多智能体, VLM, 强化学习, 免训练框架  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/](https://papernotes.org/AAAI2026/segmentation/guideline-consistent_segmentation_via_multi-agent_refinement/)  
 
 ## 一句话总结
 

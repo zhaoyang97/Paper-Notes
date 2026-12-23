@@ -14,6 +14,9 @@ tags:
   - "Affordance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目主页（论文提及，待确认仓库）  
 **领域**: 机器人操作 / 具身智能 / VLA / 空间推理  
 **关键词**: Vision-Language-Action, 空间推理, Visual Chain-of-Thought, 视觉辅助物, 零样本操作, Affordance  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/)  
 
 ## 一句话总结
 FSD 把机器人操作里"预测抓取点/轨迹"的活儿改造成一个**显式空间推理过程**：先用空间关系图做视觉链式思考（SrCoT），再生成与具身无关的中间视觉辅助物（affordance 框/点 + 视觉轨迹），从而在不微调的情况下实现零样本操作，并在 8 个空间推理 benchmark 和真机任务上大幅超越 affordance 基线。

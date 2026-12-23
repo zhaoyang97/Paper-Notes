@@ -13,13 +13,17 @@ tags:
   - "参数初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient Fine-Tuning on Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QMN4ERDdp4](https://openreview.net/forum?id=QMN4ERDdp4)  
 **代码**: https://github.com/vantaa89/qwha  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: 量化感知 PEFT、Walsh-Hadamard 变换、稀疏适配器、量化误差补偿、参数初始化
+**关键词**: 量化感知 PEFT、Walsh-Hadamard 变换、稀疏适配器、量化误差补偿、参数初始化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/](https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/)  
 
 ## 一句话总结
 QWHA 把 Walsh-Hadamard 变换（WHT）当作适配器的变换核，配合一套"按通道分配预算 + 取最大幅值 + 数值精修"的量化感知初始化方案，让基于傅里叶类变换的稀疏适配器第一次真正适配低比特量化场景，在 2~4 bit 下精度稳定超过 LoRA 类与其它 FT 适配器，同时训练速度比现有 FT 适配器快数倍。

@@ -13,13 +13,17 @@ tags:
   - "token-level 路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Ensembling from the Perspective of Mixture Models
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00419](https://arxiv.org/abs/2605.00419)  
 **代码**: https://github.com/jialefu/Mixture-model-like-Ensemble (有)  
 **领域**: LLM 效率 / 解码与集成  
-**关键词**: LLM 集成、混合模型、采样等价、KV 缓存、token-level 路由
+**关键词**: LLM 集成、混合模型、采样等价、KV 缓存、token-level 路由  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/](https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/)  
 
 ## 一句话总结
 本文证明对 $n$ 个 LLM 做 token 级集成时无需每步都跑所有模型——按权重随机抽一个模型采下一个 token，输出分布与"先平均后采样"严格等价，从而把 $n$ 倍前向变回 1 倍前向，并配合"懒同步 KV 缓存"实现 1.78×–2.68× 的实际加速。

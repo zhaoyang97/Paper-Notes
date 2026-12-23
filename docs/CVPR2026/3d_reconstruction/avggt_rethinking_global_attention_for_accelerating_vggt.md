@@ -13,6 +13,9 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVGGT: Rethinking Global Attention for Accelerating VGGT
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开仓库）  
 **领域**: 重建与渲染  
 **关键词**: VGGT加速, 全局注意力, K/V下采样, 多视图3D重建, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/](https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/)  
 
 ## 一句话总结
 通过逐层剖析 VGGT/π³ 中全局注意力的真实作用（早期层无效、中间层做跨视图对齐、末层只微调），提出一个免训练的两步加速方案——把早期全局层换成帧内注意力、对剩余全局层只对 K/V 做网格下采样——在几乎不掉精度的前提下，把 800 帧输入的推理提速 8–10×。

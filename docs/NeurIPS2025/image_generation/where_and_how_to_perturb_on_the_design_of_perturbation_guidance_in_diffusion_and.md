@@ -13,13 +13,17 @@ tags:
   - "风格迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where and How to Perturb: On the Design of Perturbation Guidance in Diffusion and Flow Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10978](https://arxiv.org/abs/2506.10978)  
 **代码**: [项目页面](https://cvlab-kaist.github.io/HeadHunter/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 注意力扰动引导, 注意力头, 扩散 Transformer, 细粒度控制, 风格迁移
+**关键词**: 注意力扰动引导, 注意力头, 扩散 Transformer, 细粒度控制, 风格迁移  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/](https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "语义对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Cache Distillation: Efficient State Transfer via Reuse and Selective Patching
 
 **会议**: ICML2026  
 **arXiv**: [2606.07684](https://arxiv.org/abs/2606.07684)  
 **代码**: 待确认  
 **领域**: 模型压缩 / LLM 高效推理  
-**关键词**: KV Cache 压缩, 分离式推理, 跨模型缓存复用, 低秩重建, 语义对齐
+**关键词**: KV Cache 压缩, 分离式推理, 跨模型缓存复用, 低秩重建, 语义对齐  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/](https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/)  
 
 ## 一句话总结
 针对"基座模型当生产者、微调模型当消费者"的分离式 LLM 服务场景，本文提出 SCD：把跨设备传输的原始 KV Cache 换成离线学好的低秩语义码，大多数层用 Reuse 做低秩重建省带宽、少数关键层用 Patch 重算前置归一化输入截断误差累积，在 200 Gbps 带宽下相对 Oracle 拿到 2.65× 的 TTFT 加速、F1 仅掉 3% 以内。

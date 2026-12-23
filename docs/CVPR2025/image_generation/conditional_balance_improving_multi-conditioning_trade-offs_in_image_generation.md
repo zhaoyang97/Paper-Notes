@@ -13,13 +13,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Balance: Improving Multi-Conditioning Trade-Offs in Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19853](https://arxiv.org/abs/2412.19853)  
 **代码**: [https://nadavc220.github.io/conditional-balance.github.io/](https://nadavc220.github.io/conditional-balance.github.io/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 多条件生成, 风格-结构平衡, 层级敏感性分析, 选择性条件注入, 无训练
+**关键词**: 多条件生成, 风格-结构平衡, 层级敏感性分析, 选择性条件注入, 无训练  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/](https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/)  
 
 ## 一句话总结
 分析 SDXL 自注意力层对风格和结构的敏感度差异，发现仅在最敏感的子集层中注入条件信息即可显著改善多条件生成中的风格-内容 trade-off，无需额外训练。

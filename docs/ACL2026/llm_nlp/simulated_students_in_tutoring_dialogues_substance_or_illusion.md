@@ -13,13 +13,17 @@ tags:
   - "学习科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulated Students in Tutoring Dialogues: Substance or Illusion?
 
 **会议**: ACL2026  
 **arXiv**: [2601.04025](https://arxiv.org/abs/2601.04025)  
 **代码**: https://github.com/umass-ml4ed/sim-student-eval  
 **领域**: LLM 其他  
-**关键词**: 模拟学生, 智能辅导, 对话评测, DPO, 学习科学
+**关键词**: 模拟学生, 智能辅导, 对话评测, DPO, 学习科学  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/](https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/)  
 
 ## 一句话总结
 这篇论文提出了一套面向数学辅导对话的模拟学生评测框架，发现简单 prompting 往往只会生成“看似会答题的学生”，而 SFT 和 DPO 更接近真实学生行为，但在错误复现和个体差异建模上仍然远未解决。

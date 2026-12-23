@@ -12,13 +12,17 @@ tags:
   - "逆概率加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Sampling for Active Statistical Inference
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08991](https://arxiv.org/abs/2511.08991)  
 **代码**: [有](https://github.com/lphLeo/Robust-Active-Statistical-Inference)  
 **领域**: 统计推断 / 主动采样  
-**关键词**: 主动推断, 鲁棒采样, 预测增强推断, 不确定性估计, 逆概率加权
+**关键词**: 主动推断, 鲁棒采样, 预测增强推断, 不确定性估计, 逆概率加权  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/](https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/)  
 
 ## 一句话总结
 提出基于预算保持路径的鲁棒采样策略，通过在均匀采样和主动采样之间最优插值，确保估计器的方差永远不比两者中任何一个更差，解决了主动统计推断中不确定性估计不准确导致性能恶化的问题。

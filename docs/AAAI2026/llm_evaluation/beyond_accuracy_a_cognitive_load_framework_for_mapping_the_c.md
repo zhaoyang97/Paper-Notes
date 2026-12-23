@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.20412](https://arxiv.org/abs/2601.20412)  
 **代码**: 无  
 **领域**: LLM Agent / 工具使用评估  
-**关键词**: 认知负荷理论, 工具使用Agent, 能力边界, Tool Interaction Graph, benchmark
+**关键词**: 认知负荷理论, 工具使用Agent, 能力边界, Tool Interaction Graph, benchmark  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/](https://papernotes.org/AAAI2026/llm_evaluation/beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/)  
 
 ## 一句话总结
 借鉴心理学的认知负荷理论（CLT），将工具使用任务的复杂度分解为内在负荷（任务解题路径的结构复杂度）和外在负荷（问题表述的歧义性），构建可参数化调节认知负荷的 ToolLoad-Bench 基准，用指数衰减模型 $\text{Acc} \approx e^{-(k \cdot CL + b)}$ 精确刻画不同 Agent 的能力边界。

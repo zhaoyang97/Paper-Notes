@@ -12,13 +12,17 @@ tags:
   - "安全关键系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.07263](https://arxiv.org/abs/2403.07263)  
 **代码**: [https://github.com/alextimans/conformal-od](https://github.com/alextimans/conformal-od)  
 **领域**: 目标检测  
-**关键词**: 目标检测, 共形预测, 不确定性量化, 边界框回归, 安全关键系统
+**关键词**: 目标检测, 共形预测, 不确定性量化, 边界框回归, 安全关键系统  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)  
 
 ## 一句话总结
 本文提出一种两步共形预测框架用于多目标检测的不确定性量化：第一步生成类别标签的共形预测集合以处理分类错误，第二步基于集成和分位数回归生成自适应的边界框不确定性区间，在保证覆盖率的同时提供实际可用的紧致预测区间。

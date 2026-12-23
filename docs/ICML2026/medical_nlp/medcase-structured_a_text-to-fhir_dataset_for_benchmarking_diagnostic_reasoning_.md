@@ -13,13 +13,17 @@ tags:
   - "诊断推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings
 
 **会议**: ICML2026  
 **arXiv**: [2605.30295](https://arxiv.org/abs/2605.30295)  
 **代码**: https://github.com/SystemInternal/MedCase-Structured (有)  
 **领域**: 医疗NLP  
-**关键词**: FHIR、临床决策支持、术语接地、合成 EHR、诊断推理
+**关键词**: FHIR、临床决策支持、术语接地、合成 EHR、诊断推理  
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/](https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/)  
 
 ## 一句话总结
 作者提出一个把自由文本病例转成符合 HL7 FHIR R4 标准的"分阶段 LLM + 术语接地 + 修复循环"流水线，并据此从 MedCaseReasoning 构造出 1408 条结构化合成病例数据集 MedCase-Structured（成功率 82.5%），实验显示 GPT-5.4 / Gemini-3.1-Pro / Claude-Opus-4.6 在结构化 FHIR 输入上的诊断准确率比纯文本输入一致下降 4–23 个点。

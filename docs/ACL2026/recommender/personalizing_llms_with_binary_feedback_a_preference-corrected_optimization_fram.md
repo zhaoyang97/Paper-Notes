@@ -13,13 +13,17 @@ tags:
   - "用户差异"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalizing LLMs with Binary Feedback: A Preference-Corrected Optimization Framework
 
 **会议**: ACL2026  
 **arXiv**: [2605.10043](https://arxiv.org/abs/2605.10043)  
 **代码**: 未公开  
 **领域**: 个性化LLM / 偏好优化 / 推荐与用户建模  
-**关键词**: LLM个性化, 二元反馈, PU学习, 偏好重校准, 用户差异
+**关键词**: LLM个性化, 二元反馈, PU学习, 偏好重校准, 用户差异  
+**网页版**: [https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/](https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/)  
 
 ## 一句话总结
 这篇论文提出 C-BPO，把目标用户历史当作正反馈、其他用户历史当作带噪未标注负反馈，并用 PU 学习校正“偏好重叠”带来的误惩罚，从而让 LLM 学到用户独特偏好而不压制通用任务能力。

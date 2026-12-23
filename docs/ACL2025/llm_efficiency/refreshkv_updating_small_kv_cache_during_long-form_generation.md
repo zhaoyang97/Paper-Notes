@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefreshKV: Updating Small KV Cache During Long-form Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2411.05787](https://arxiv.org/abs/2411.05787)  
 **代码**: [https://github.com/carriex/refreshkv](https://github.com/carriex/refreshkv)  
 **领域**: LLM效率  
-**关键词**: KV缓存压缩, 长文本生成, 稀疏注意力, 动态缓存刷新, 推理加速
+**关键词**: KV缓存压缩, 长文本生成, 稀疏注意力, 动态缓存刷新, 推理加速  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/](https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/)  
 
 ## 一句话总结
 提出RefreshKV推理方法，通过在生成过程中周期性地在全KV缓存注意力和小KV缓存注意力之间交替，并基于全注意力步的注意力模式动态更新小KV缓存，在不永久丢弃任何token的前提下，实现与驱逐式方法相当的加速且大幅提升长文本生成任务性能。

@@ -13,13 +13,17 @@ tags:
   - "检测公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIA-HARM: Dialectal Disparities in Harmful Content Detection Across 50 English Dialects
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05318](https://arxiv.org/abs/2604.05318)  
 **代码**: [https://github.com/jsl5710/dia-harm](https://github.com/jsl5710/dia-harm)  
 **领域**: 内容安全 / 方言鲁棒性  
-**关键词**: 方言偏差, 虚假信息检测, 鲁棒性评估, 英语方言, 检测公平性
+**关键词**: 方言偏差, 虚假信息检测, 鲁棒性评估, 英语方言, 检测公平性  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/](https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/)  
 
 ## 一句话总结
 

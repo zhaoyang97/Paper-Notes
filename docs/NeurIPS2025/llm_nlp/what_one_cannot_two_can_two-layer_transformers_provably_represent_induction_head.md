@@ -13,13 +13,17 @@ tags:
   - "expressiveness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What One Cannot, Two Can: Two-Layer Transformers Provably Represent Induction Heads on Any-Order Markov Chains
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.07208](https://arxiv.org/abs/2508.07208)  
 **代码**: [GitHub](https://github.com/cekbote/two-layer-induction-heads)  
 **领域**: LLM NLP / Transformer理论 / 上下文学习  
-**关键词**: induction heads, in-context learning, Markov chains, transformer depth, expressiveness
+**关键词**: induction heads, in-context learning, Markov chains, transformer depth, expressiveness  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/](https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/)  
 
 ## 一句话总结
 理论证明两层单头 Transformer 足以表示任意 $k$ 阶马尔可夫过程的条件 $k$-gram 模型（即 $k$ 阶 induction head），给出了 Transformer 深度与马尔可夫阶数关系的最紧已知刻画，关键在于利用 MLP 中的 ReLU 和 LayerNorm 非线性来补偿减少的层数。

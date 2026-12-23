@@ -14,13 +14,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oyxExc7TEl](https://openreview.net/forum?id=oyxExc7TEl)  
 **代码**: https://github.com/junyilin559/SEINT  
 **领域**: 学习理论 / 最优传输 / 几何不变度量  
-**关键词**: 最优传输、SE(p) 不变性、度量学习、点云、分子生成
+**关键词**: 最优传输、SE(p) 不变性、度量学习、点云、分子生成  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/](https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/)  
 
 ## 一句话总结
 本文提出 SEINT —— 一个对平移+旋转（特殊欧氏群 SE(p)）严格不变、且被证明是真正度量（满足三角不等式）的分布距离：它先用免训练的「极传输差异（PTD）」把高维分布编码成一维标量特征，再用「距离卷积（DcPTD）」补回内在几何信息，最后在一维上算 Wasserstein 距离，把复杂度从 GW 的 $O(n^3)\sim O(n^4)$ 压到 $O(n\log n)\sim O(n^2)$，并在点云分类（100% 准确率）和 3D 分子生成（SOTA 稳定性）上验证有效。

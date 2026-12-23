@@ -13,6 +13,9 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Attention Calibration for LVLM Hallucination Mitigation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/lijm48/IMCCD  
 **领域**: 多模态VLM  
 **关键词**: LVLM幻觉, 对比解码, 跨模态注意力, 位置偏置, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/](https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/)  
 
 ## 一句话总结
 针对 LVLM 幻觉，本文提出免训练的跨模态注意力校准框架 CMAC：用 IMD 模块在注意力层"外科手术式"地遮蔽跨模态高权重的 value 向量来构造更精准的幻觉分布做对比解码，并用 CMPC 模块缩放图像 token 的位置索引来缓解 RoPE 带来的位置偏置，在 POPE/CHAIR/MME 上全面超过现有对比解码方法。

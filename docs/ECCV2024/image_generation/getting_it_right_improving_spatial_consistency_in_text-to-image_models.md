@@ -13,13 +13,17 @@ tags:
   - "高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Getting it Right: Improving Spatial Consistency in Text-to-Image Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.01197](https://arxiv.org/abs/2404.01197)  
 **代码**: [有](https://spright-t2i.github.io/)  
 **领域**: 图像生成 / 文本到图像  
-**关键词**: 文本到图像, 空间一致性, 数据集构建, 合成标注, 高效微调
+**关键词**: 文本到图像, 空间一致性, 数据集构建, 合成标注, 高效微调  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/](https://papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)  
 
 ## 一句话总结
 

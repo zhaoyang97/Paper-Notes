@@ -13,13 +13,17 @@ tags:
   - "物理一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeeU: Seeing the Unseen World via 4D Dynamics-aware Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.03350](https://arxiv.org/abs/2512.03350)  
 **代码**: [https://yuyuanspace.com/SeeU/](https://yuyuanspace.com/SeeU/) (数据和代码公开)  
 **领域**: 视频生成  
-**关键词**: 4D动态建模、连续动力学、时空生成、B样条、物理一致性
+**关键词**: 4D动态建模、连续动力学、时空生成、B样条、物理一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/](https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/)  
 
 ## 一句话总结
 提出 SeeU，一个 2D→4D→2D 的学习框架：从稀疏单目 2D 帧重建 4D 世界表示，在低秩表示上学习连续且物理一致的 4D 动力学（B 样条参数化 + 物理约束），最后将 4D 世界重投影回 2D 并用时空上下文感知的视频生成器补全未知区域，实现跨时间和空间的未见视觉内容生成。

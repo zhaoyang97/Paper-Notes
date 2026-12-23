@@ -14,13 +14,17 @@ tags:
   - "alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pairwise: Empowering LLM Alignment With Ranked Choice Modeling
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.23631](https://arxiv.org/abs/2510.23631)  
 **代码**: 无  
 **领域**: LLM对齐 / 偏好优化  
-**关键词**: preference optimization, ranked choice, DPO, Mallows model, multinomial logit, alignment
+**关键词**: preference optimization, ranked choice, DPO, Mallows model, multinomial logit, alignment  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/](https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/)  
 
 ## 一句话总结
 提出 RCPO 框架，将 LLM 对齐从成对偏好扩展到排名选择（ranked choice）建模，通过 MLE 统一了效用模型（MNL）和排名模型（Mallows-RMJ），在 single-best 和 top-k 反馈格式下都优于 DPO 及其变体。

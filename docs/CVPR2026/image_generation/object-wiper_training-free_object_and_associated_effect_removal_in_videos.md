@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-WIPER: Training-Free Object and Associated Effect Removal in Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.06391](https://arxiv.org/abs/2601.06391)  
 **代码**: 即将发布  
 **领域**: 图像生成 / 视频编辑  
-**关键词**: 视频物体移除, 关联效应, 训练免费, 注意力机制, 扩散模型
+**关键词**: 视频物体移除, 关联效应, 训练免费, 注意力机制, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/](https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/)  
 
 ## 一句话总结
 提出 Object-WIPER，首个无训练的视频物体及其关联效应（阴影、反射、镜像等）移除框架，利用 DiT 中的文本-视觉交叉注意力和视觉自注意力定位关联效应区域，通过前景重初始化和注意力缩放实现干净移除，并提出 TokSim 指标和 WIPER-Bench 真实世界基准。

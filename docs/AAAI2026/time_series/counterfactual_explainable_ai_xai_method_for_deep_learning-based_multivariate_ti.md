@@ -13,13 +13,17 @@ tags:
   - "NSGA-III"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Explainable AI (XAI) Method for Deep Learning-Based Multivariate Time Series Classification
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13237](https://arxiv.org/abs/2511.13237)  
 **代码**: [https://github.com/serval-uni-lu/confetti](https://github.com/serval-uni-lu/confetti)  
 **领域**: Time Series / Explainable AI  
-**关键词**: 反事实解释, 多变量时间序列, 多目标优化, 可解释AI, NSGA-III
+**关键词**: 反事实解释, 多变量时间序列, 多目标优化, 可解释AI, NSGA-III  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/](https://papernotes.org/AAAI2026/time_series/counterfactual_explainable_ai_xai_method_for_deep_learning-based_multivariate_ti/)  
 
 ## 一句话总结
 提出 CONFETTI，一种面向多变量时间序列（MTS）分类的多目标反事实解释方法，通过结合类激活图（CAM）引导的子序列提取与 NSGA-III 多目标优化，在预测置信度、稀疏性和接近度三个目标间实现最优平衡，在 7 个 UEA 数据集上全面超越现有方法。

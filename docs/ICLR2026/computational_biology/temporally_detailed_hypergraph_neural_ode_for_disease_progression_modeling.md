@@ -13,13 +13,17 @@ tags:
   - "患者亚型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporally Detailed Hypergraph Neural ODEs for Disease Progression Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3XRAkZtMPK](https://openreview.net/forum?id=3XRAkZtMPK)  
 **代码**: 随补充材料提供（论文未给独立仓库链接）  
 **领域**: 计算生物 / 临床时序建模 / 图神经网络  
-**关键词**: 疾病进展建模, 超图神经ODE, 电子病历, 连续时间动力学, 患者亚型
+**关键词**: 疾病进展建模, 超图神经ODE, 电子病历, 连续时间动力学, 患者亚型  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/](https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/)  
 
 ## 一句话总结
 把临床公认的疾病进展通路建模成"带逐标记时间戳"的时序细化超图（TD-Hypergraph），再用一个由可学习超图拉普拉斯算子驱动的 Neural ODE 来刻画不规则就诊数据下的连续时间进展动力学，在两个真实 EHR 数据集上预测下一次就诊的并发症标记，F1 显著超过 LSTM / Transformer / 时序图网络 / Neural ODE 等多类基线。

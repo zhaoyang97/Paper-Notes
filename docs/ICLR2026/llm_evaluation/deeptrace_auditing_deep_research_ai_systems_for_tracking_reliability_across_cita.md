@@ -13,13 +13,17 @@ tags:
   - "社会技术评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QkaeTea16Y](https://openreview.net/forum?id=QkaeTea16Y)  
 **代码**: https://github.com/SalesforceAIResearch/answer-engine-eval  
 **领域**: LLM 评测 / Agent 审计  
-**关键词**: 深度研究 Agent、生成式搜索引擎、引用可靠性、事实支撑、社会技术评测
+**关键词**: 深度研究 Agent、生成式搜索引擎、引用可靠性、事实支撑、社会技术评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/](https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/)  
 
 ## 一句话总结
 DeepTRACE 把社区在真实使用中归纳出的失败模式翻译成 8 个可计算指标，对生成式搜索引擎（GSE）和深度研究 Agent（DR）做端到端审计，发现这类系统普遍存在单边表达、过度自信、以及大量"自己列了来源却没有来源支撑"的陈述，引用准确率只有 40–80%。

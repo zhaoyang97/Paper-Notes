@@ -13,13 +13,17 @@ tags:
   - "特征缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Diffusion Large Language Models with SlowFast Sampling: The Three Golden Principles
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Uh17FiwF4q](https://openreview.net/forum?id=Uh17FiwF4q)  
 **代码**: https://github.com/LiangrunFlora/Slow-Fast-Sampling  
 **领域**: LLM效率 / 扩散语言模型 / 推理加速  
-**关键词**: 扩散语言模型, 并行解码, 采样加速, 置信度, 特征缓存
+**关键词**: 扩散语言模型, 并行解码, 采样加速, 置信度, 特征缓存  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/](https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/)  
 
 ## 一句话总结
 针对扩散语言模型（dLLM）现有采样策略"速度恒定、不会随生成状态调整"的问题，本文先总结出三条经验规律（确定性、收敛性、位置性），据此设计了在"慢相探索"与"快相加速"之间动态切换的 SlowFast Sampling，并可与 dLLM-Cache 正交叠加——在 GPQA 上对 LLaDA 实现最高 15.63× 加速、叠加缓存后达 34.22×，精度几乎无损。

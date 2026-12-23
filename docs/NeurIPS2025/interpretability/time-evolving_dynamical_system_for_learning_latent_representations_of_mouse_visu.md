@@ -13,13 +13,17 @@ tags:
   - "小鼠视觉皮层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Evolving Dynamical System for Learning Latent Representations of Mouse Visual Cortex
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.07908](https://arxiv.org/abs/2408.07908)  
 **代码**: [有](https://github.com/Grasshlw/Time-Evolving-Visual-Dynamical-System)  
 **领域**: 可解释性  
-**关键词**: 潜变量模型, 视觉神经活动, 时间演化动力系统, 对比学习, 小鼠视觉皮层
+**关键词**: 潜变量模型, 视觉神经活动, 时间演化动力系统, 对比学习, 小鼠视觉皮层  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/](https://papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/)  
 
 ## 一句话总结
 

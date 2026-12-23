@@ -13,13 +13,17 @@ tags:
   - "生成式合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ObjectMorpher: 3D-Aware Image Editing via Deformable 3DGS
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_ObjectMorpher_3D-Aware_Image_Editing_via_Deformable_3DGS_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 3D感知图像编辑, 3D高斯泼溅, ARAP非刚性形变, 拖拽编辑, 生成式合成
+**关键词**: 3D感知图像编辑, 3D高斯泼溅, ARAP非刚性形变, 拖拽编辑, 生成式合成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/](https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/)  
 
 ## 一句话总结
 ObjectMorpher 把图里的目标物体用 image-to-3D 生成器抬升成可编辑的 3D 高斯泼溅（3DGS），让用户拖拽稀疏控制点、配合 ARAP 刚性约束做物理合理的非刚性形变，再用一个 LoRA 微调的合成扩散模型把改完的物体无缝贴回原图，从而在 KID / LPIPS / SIFID 和用户主观偏好上同时拿到高可控性、高真实感和近实时（<10s 交互）的效果。

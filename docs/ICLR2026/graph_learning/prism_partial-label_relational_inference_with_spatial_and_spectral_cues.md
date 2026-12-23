@@ -13,13 +13,17 @@ tags:
   - "关系推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Partial-label Relational Inference with Spatial and Spectral Cues
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m2MeiYOJED](https://openreview.net/forum?id=m2MeiYOJED)  
 **代码**: 待确认  
 **领域**: 图学习 / 弱监督学习 / 图分类  
-**关键词**: 偏标记学习、图神经网络、谱图、标签传播、关系推理
+**关键词**: 偏标记学习、图神经网络、谱图、标签传播、关系推理  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/](https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/)  
 
 ## 一句话总结
 PRISM 针对「每张图只给了一个含真值的候选标签集」的偏标记图学习问题，用原型引导的子结构对齐抽空间线索、用多频带谱注意力抽频谱线索，把两类线索拼成一张混合关系图做候选约束下的迭代标签传播，从而在多种噪声水平下都显著超过现有弱监督图分类方法。

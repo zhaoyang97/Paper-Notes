@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/albertan017/LLM4Decompile  
 **领域**: 代码智能 / 二进制反编译  
 **关键词**: 二进制反编译、代码大模型、结构恢复、标识符命名、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/](https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/)  
 
 ## 一句话总结
 SK2Decompile 把二进制反编译拆成“先恢复可编译的程序骨架、再补回语义化标识符”的两阶段 LLM 流程，并分别用编译器反馈和语义相似度奖励做强化学习，从而同时提升反编译代码的可执行性与可读性。

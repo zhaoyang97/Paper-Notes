@@ -13,13 +13,17 @@ tags:
   - "MLP decomposition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21364](https://arxiv.org/abs/2505.21364)  
 **代码**: [GitHub](https://github.com/james-oldfield/MxD/)  
 **领域**: LLM效率 / 可解释性  
-**关键词**: mechanistic interpretability, sparse approximation, mixture of experts, tensor factorization, MLP decomposition
+**关键词**: mechanistic interpretability, sparse approximation, mixture of experts, tensor factorization, MLP decomposition  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/](https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/)  
 
 ## 一句话总结
 提出 Mixture of Decoders (MxD)，将 LLM 的 MLP 层分解为数万个稀疏激活的专家子层（layer-level sparsity），每个专家通过 Hadamard 乘积张量分解实现满秩线性变换，在稀疏性-准确性权衡上显著优于 Transcoders，同时保持可解释性。

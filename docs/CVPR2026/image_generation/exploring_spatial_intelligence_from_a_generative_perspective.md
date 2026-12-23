@@ -13,6 +13,9 @@ tags:
   - "统一多模态模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Spatial Intelligence from a Generative Perspective
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 图像编辑 / 多模态VLM / 空间智能  
 **关键词**: 生成式空间智能、空间编辑、3D 先验、合成基准、统一多模态模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/](https://papernotes.org/CVPR2026/image_generation/exploring_spatial_intelligence_from_a_generative_perspective/)  
 
 ## 一句话总结
 本文提出"生成式空间智能"(GSI)概念——统一多模态模型在生成图像时遵守并操控 3D 空间约束的能力，并构建首个量化基准 GSI-Bench（真实集 GSI-Real + 合成集 GSI-Syn），通过空间锚定的图像编辑任务来评测；进一步证明仅用合成编辑数据微调 BAGEL，不仅大幅提升生成侧空间编辑能力，还能反向迁移增强模型的空间"理解"能力。

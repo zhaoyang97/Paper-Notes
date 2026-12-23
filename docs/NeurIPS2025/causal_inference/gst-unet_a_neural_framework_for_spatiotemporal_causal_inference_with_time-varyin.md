@@ -13,13 +13,17 @@ tags:
   - "潜在结果"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GST-UNet: A Neural Framework for Spatiotemporal Causal Inference with Time-Varying Confounding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05295](https://arxiv.org/abs/2502.05295)  
 **代码**: [moprescu/GSTUNet](https://github.com/moprescu/GSTUNet)  
 **领域**: 因果推理  
-**关键词**: 时空因果推断, G-computation, UNet, 时变混杂, 潜在结果
+**关键词**: 时空因果推断, G-computation, UNet, 时变混杂, 潜在结果  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/](https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/)  
 
 ## 一句话总结
 提出 GST-UNet，将 U-Net 时空编码器与迭代 G-computation 相结合，从**单条时空观测轨迹**中估计位置特异性的条件平均潜在结果 (CAPO)，可同时处理干扰（interference）、空间混杂、时间延续和时变混杂，并在加州山火烟雾对呼吸系统住院率的因果分析中验证了实用价值。

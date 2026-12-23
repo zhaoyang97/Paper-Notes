@@ -13,6 +13,9 @@ tags:
   - "音频脱敏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedactX: An LLM-Powered Framework for Automatic Clinical Data De-Identification
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（Oracle 内部系统）  
 **领域**: 医学NLP  
 **关键词**: 去标识化、PHI/PII、LLM、临床数据、音频脱敏  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/](https://papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/)  
 
 ## 一句话总结
 

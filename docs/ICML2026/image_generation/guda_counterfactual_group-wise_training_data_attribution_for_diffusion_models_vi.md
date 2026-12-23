@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22651](https://arxiv.org/abs/2601.22651)  
 **代码**: https://github.com/sony/guda (有)  
 **领域**: 可解释性 / 训练数据归因 / 扩散模型 / 机器遗忘  
-**关键词**: 训练数据归因, 反事实, 群组级归因, 机器遗忘, 扩散模型
+**关键词**: 训练数据归因, 反事实, 群组级归因, 机器遗忘, 扩散模型  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/](https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/)  
 
 ## 一句话总结
 GUDA 把"群组级训练数据归因"重新表述成"如果训练时没有这个群组，模型对该样本的对数似然会掉多少"的反事实问题，用机器遗忘从全量模型上"擦掉某个群组"近似 Leave-One-Group-Out (LOGO) 重训得到的反事实模型，再用 ELBO 差作为归因分数，在 CIFAR-10 和 Stable Diffusion 艺术风格归因上比 CLIP 相似度和实例级梯度归因更准，且比 LOGO 重训快约 100 倍。

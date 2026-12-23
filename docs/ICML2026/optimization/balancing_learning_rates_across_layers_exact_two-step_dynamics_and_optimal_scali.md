@@ -13,6 +13,9 @@ tags:
   - "学习率平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Learning Rates Across Layers: Exact Two-Step Dynamics and Optimal Scaling in Linear Neural Networks
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/TDCSZ327/Layer-Balancing  
 **领域**: 优化理论  
 **关键词**: 逐层学习率, 线性网络, 梯度分解, 训练动力学, 学习率平衡  
+**网页版**: [https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/](https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "插值方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Limitations and Power of NP-Oracle-Based Functional Synthesis Techniques
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.20572](https://arxiv.org/abs/2512.20572)  
 **代码**: 无  
 **领域**: 理论计算机科学 / 形式化方法  
-**关键词**: 函数综合, Skolem函数, NP预言机, 计算复杂性, 插值方法
+**关键词**: 函数综合, Skolem函数, NP预言机, 计算复杂性, 插值方法  
+**网页版**: [https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/](https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/)  
 
 ## 一句话总结
 

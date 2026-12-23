@@ -16,6 +16,9 @@ tags:
   - "scaling law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\mathbf{Li_2}$：刻画特征涌现与延迟泛化动力学的理论框架
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: [github.com/yuandong-tian/understanding](https://github.com/yuandong-tian/understanding/tree/main/ssl/real-dataset/cogo)  
 **领域**: 学习理论 / 优化动力学  
 **关键词**: grokking, 延迟泛化, 特征学习, 梯度动力学, 能量函数, 群表示论, scaling law  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/](https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/)  
 
 ## 一句话总结
 本文提出 $\mathbf{Li_2}$ 框架，从两层非线性网络的梯度动力学第一性原理出发，把 grokking（延迟泛化）拆成"懒惰学习→独立特征学习→交互特征学习"三阶段，证明独立阶段恰好是一个能量函数 $E$ 的梯度上升、其局部极大值就是涌现的特征，并由此推出记忆/泛化边界的可证 scaling law。

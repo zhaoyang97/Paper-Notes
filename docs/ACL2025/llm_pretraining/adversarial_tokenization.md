@@ -13,13 +13,17 @@ tags:
   - "subword models"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Tokenization
 
 **会议**: ACL 2025  
 **arXiv**: [2503.02174](https://arxiv.org/abs/2503.02174)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: adversarial tokenization, BPE, jailbreak, LLM safety, subword models
+**关键词**: adversarial tokenization, BPE, jailbreak, LLM safety, subword models  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/](https://papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/)  
 
 ## 一句话总结
 本文发现 LLM 管线中 BPE tokenizer 只使用唯一一种分词方式，但同一字符串存在指数级多种合法分词；通过对抗性地选择非标准分词方案，可以在不改变原始文本的情况下绕过安全对齐，攻击成功率与现有 SOTA 文本级攻击方法相当。

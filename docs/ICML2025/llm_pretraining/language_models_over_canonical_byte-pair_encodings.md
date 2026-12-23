@@ -13,13 +13,17 @@ tags:
   - "FSA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models over Canonical Byte-Pair Encodings
 
 **会议**: ICML 2025  
 **arXiv**: [2506.07956](https://arxiv.org/abs/2506.07956)  
 **代码**: [GitHub](https://github.com/genlm/canonical-icml-2025)  
 **领域**: LLM Pretraining  
-**关键词**: BPE tokenization, canonical encoding, language modeling, probability mass, FSA
+**关键词**: BPE tokenization, canonical encoding, language modeling, probability mass, FSA  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/](https://papernotes.org/ICML2025/llm_pretraining/language_models_over_canonical_byte-pair_encodings/)  
 
 ## 一句话总结
 

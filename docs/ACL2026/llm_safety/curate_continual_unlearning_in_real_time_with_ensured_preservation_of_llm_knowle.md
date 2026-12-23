@@ -13,13 +13,17 @@ tags:
   - "知识保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURaTE: Continual Unlearning in Real Time with Ensured Preservation of LLM Knowledge
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14644](https://arxiv.org/abs/2604.14644)  
 **代码**: [GitHub](https://github.com/bsu1313/CURaTE)  
 **领域**: 信息检索  
-**关键词**: 持续遗忘, 实时遗忘, 行为遗忘, 句子嵌入, 知识保留
+**关键词**: 持续遗忘, 实时遗忘, 行为遗忘, 句子嵌入, 知识保留  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/](https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/)  
 
 ## 一句话总结
 CURaTE 提出一种基于句子嵌入匹配的行为遗忘框架：预部署时训练一个通用的遗忘嵌入器（不使用任何遗忘集），部署后实时将新遗忘请求嵌入存入数据库，推理时通过余弦相似度决定是回答还是拒绝，完全不修改 LLM 权重从而实现近乎完美的知识保留。

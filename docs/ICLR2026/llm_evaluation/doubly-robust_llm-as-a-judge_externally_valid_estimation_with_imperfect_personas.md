@@ -13,6 +13,9 @@ tags:
   - "Evaluation Sampling Bias"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly-Robust LLM-as-a-Judge: Externally Valid Estimation with Imperfect Personas
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [lguerdan/doubly-robust-llm-judge](https://github.com/lguerdan/doubly-robust-llm-judge)  
 **领域**: LLM评测  
 **关键词**: LLM-as-a-Judge, Doubly-Robust Estimation, External Validity, Persona Prompting, Evaluation Sampling Bias  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/](https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/)  
 
 ## 一句话总结
 提出一种 doubly-robust 估计框架，将不完美的 LLM persona 评分与存在采样偏差的人工评分相结合，在协变量偏移和选择偏差同时存在时仍能产生统计有效的 GenAI 系统质量估计。

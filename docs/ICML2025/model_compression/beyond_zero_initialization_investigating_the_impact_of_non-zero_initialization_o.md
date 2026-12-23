@@ -13,13 +13,17 @@ tags:
   - "无限宽度理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics
 
 **会议**: ICML2025  
 **arXiv**: [2505.23194](https://arxiv.org/abs/2505.23194)  
 **代码**: [Leopold1423/non_zero_lora-icml25](https://github.com/Leopold1423/non_zero_lora-icml25)  
 **领域**: 模型压缩  
-**关键词**: LoRA, 参数高效微调, 初始化策略, 学习率鲁棒性, 无限宽度理论
+**关键词**: LoRA, 参数高效微调, 初始化策略, 学习率鲁棒性, 无限宽度理论  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/](https://papernotes.org/ICML2025/model_compression/beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/)  
 
 ## 一句话总结
 

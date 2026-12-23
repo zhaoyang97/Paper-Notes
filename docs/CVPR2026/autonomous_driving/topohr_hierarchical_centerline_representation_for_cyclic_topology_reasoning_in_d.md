@@ -13,13 +13,17 @@ tags:
   - "OpenLane-V2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoHR: Hierarchical Centerline Representation for Cyclic Topology Reasoning in Driving Scenes with Point-to-Instance Relations
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.24119](https://arxiv.org/abs/2604.24119)  
 **代码**: https://github.com/Yifeng-Bai/TopoHR.git (有)  
 **领域**: 自动驾驶 / 车道拓扑推理  
-**关键词**: 中心线检测, 拓扑推理, 点到实例关系, 循环交互, OpenLane-V2
+**关键词**: 中心线检测, 拓扑推理, 点到实例关系, 循环交互, OpenLane-V2  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/](https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/)  
 
 ## 一句话总结
 TopoHR 把"中心线检测"和"拓扑推理"从串行级联改成**循环互增强**结构，并引入"点查询 + 实例查询"的分层中心线表示，让拓扑推理同时利用细粒度的点到实例（P2I）关系和全局实例到实例（I2I）关系，在 OpenLane-V2 上把 TOP$_{ll}$ 等指标大幅刷新（subset_A +5.4 TOP$_{ll}$、subset_B +7.9 TOP$_{ll}$）。

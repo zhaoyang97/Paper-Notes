@@ -14,6 +14,9 @@ tags:
   - "token 效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGO: Beyond Fixed Hyperparameters with Multi-Objective Pareto Optimization for Hybrid LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 高效推理  
 **关键词**: 混合推理, 多目标优化, Pareto 前沿, 自适应权重, GRPO, token 效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/](https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/)  
 
 ## 一句话总结
 MAGO 把"该不该开启长链推理"这一混合推理问题重写成多目标优化，用 Pareto 前沿维护 + 相关性感知的动态权重，在训练阶段自动平衡准确率、效率与决策校准三个目标，免去手动调超参，推理时零额外开销即可获得 2.2×–3× 的 token 节省。

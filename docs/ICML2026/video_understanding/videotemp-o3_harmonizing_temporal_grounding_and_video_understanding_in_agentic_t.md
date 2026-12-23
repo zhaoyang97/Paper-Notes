@@ -13,13 +13,17 @@ tags:
   - "可感知奖惩 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoTemp-o3: Harmonizing Temporal Grounding and Video Understanding in Agentic Thinking
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07801](https://arxiv.org/abs/2602.07801)  
 **代码**: 待确认  
 **领域**: 视频理解 / Agent / 多模态 VLM  
-**关键词**: 长视频理解, 时间定位, Agent 思维, 多轮工具调用, 可感知奖惩 RL
+**关键词**: 长视频理解, 时间定位, Agent 思维, 多轮工具调用, 可感知奖惩 RL  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/](https://papernotes.org/ICML2026/video_understanding/videotemp-o3_harmonizing_temporal_grounding_and_video_understanding_in_agentic_t/)  
 
 ## 一句话总结
 VideoTemp-o3 是统一的 Agent 视频理解框架——通过**冷启动 SFT 的统一掩码策略** + **可感知奖惩的 IoU 奖励**联合建模视频时间定位与问答，在长视频理解中实现高质量的多轮迭代定位与精准回答，超长视频（> 20 分钟）mIoU 15.6% 超过 Gemini-2.5-Pro 的 14.8%。

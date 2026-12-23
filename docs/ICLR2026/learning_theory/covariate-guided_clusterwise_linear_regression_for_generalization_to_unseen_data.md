@@ -15,13 +15,17 @@ tags:
   - "PAC 泛化界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Covariate-Guided Clusterwise Linear Regression for Generalization to Unseen Data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1XowCDuqSM](https://openreview.net/forum?id=1XowCDuqSM)  
 **代码**: 待确认  
 **领域**: 学习理论 / 表格回归 / 聚类线性回归  
-**关键词**: clusterwise 回归、协变量引导路由、向量量化、收敛性分析、PAC 泛化界
+**关键词**: clusterwise 回归、协变量引导路由、向量量化、收敛性分析、PAC 泛化界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/](https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/)  
 
 ## 一句话总结
 针对"表格数据只在局部呈线性"的回归任务，本文提出 CG-CLR：用一个代理网络（proxy network）为每个样本生成局部系数、再以**硬向量量化**把它路由到 $K$ 个共享线性回归器之一，从而在一个梯度循环里**同时学到"怎么分配新样本"和"每个簇的线性模型"**，并配套给出收敛性证明、PAC 泛化界和用 F-检验选簇数 $K$ 的方法。

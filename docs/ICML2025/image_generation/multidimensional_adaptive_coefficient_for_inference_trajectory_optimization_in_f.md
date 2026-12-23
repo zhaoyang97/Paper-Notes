@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multidimensional Adaptive Coefficient for Inference Trajectory Optimization in Flow and Diffusion
 
 **会议**: ICML2025  
 **arXiv**: [2404.14161](https://arxiv.org/abs/2404.14161)  
 **代码**: 待确认  
 **领域**: Flow模型加速 / image_generation  
-**关键词**: Flow Matching, Diffusion加速, 推理轨迹优化, 多维自适应系数, 对抗训练
+**关键词**: Flow Matching, Diffusion加速, 推理轨迹优化, 多维自适应系数, 对抗训练  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/](https://papernotes.org/ICML2025/image_generation/multidimensional_adaptive_coefficient_for_inference_trajectory_optimization_in_f/)  
 
 ## 一句话总结
 

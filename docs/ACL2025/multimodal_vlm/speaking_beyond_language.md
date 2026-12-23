@@ -13,12 +13,16 @@ tags:
   - "向量量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speaking Beyond Language: A Large-Scale Multimodal Dataset for Learning Nonverbal Cues from Video-Grounded Dialogues
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00958](https://arxiv.org/abs/2506.00958)  
 **领域**: 多模态VLM  
 **关键词**: 非语言沟通, 多模态对话, 面部表情, 肢体语言, 向量量化  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/](https://papernotes.org/ACL2025/multimodal_vlm/speaking_beyond_language/)  
 
 ## 一句话总结
 

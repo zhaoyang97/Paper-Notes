@@ -13,13 +13,17 @@ tags:
   - "机器人导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # pySpatial: Generating 3D Visual Programs for Zero-Shot Spatial Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00905](https://arxiv.org/abs/2603.00905)  
 **代码**: [项目页面](https://pySpatial.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 视觉编程, 3D重建, 空间推理, 零样本, 机器人导航
+**关键词**: 视觉编程, 3D重建, 空间推理, 零样本, 机器人导航  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/](https://papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/)  
 
 ## 一句话总结
 

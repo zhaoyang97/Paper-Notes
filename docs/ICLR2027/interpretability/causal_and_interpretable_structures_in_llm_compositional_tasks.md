@@ -13,12 +13,16 @@ tags:
   - "激活操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal and Interpretable Structures in LLM Compositional Tasks
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.35970](https://arxiv.org/abs/2609.35970)  
 **领域**: 可解释性  
-**关键词**: 机制可解释性, 函数 ANOVA 分解, 组合关系表示, 因果干预, 激活操控
+**关键词**: 机制可解释性, 函数 ANOVA 分解, 组合关系表示, 因果干预, 激活操控  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/](https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/)  
 
 ## 一句话总结
 本文通过函数 ANOVA 分解将大模型残差流激活精确拆分为单变量与高阶交互分量，在 4 个主流模型家族与 4 类循环概念组合任务上揭示了「中层编码隐式二元差值关系 $\gamma = B - A$、深层接力组合为三元答案表示 $D = C + \gamma$」的逐层几何与因果机制，并发现仅保留三元交互项反而能提升预测准确率且关系表示支持跨领域迁移。

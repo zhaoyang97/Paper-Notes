@@ -13,13 +13,17 @@ tags:
   - "波形检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CerebraGloss: Instruction-Tuning a Large Vision-Language Model for Fine-Grained Clinical EEG Interpretation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xi1jkajWi9](https://openreview.net/forum?id=Xi1jkajWi9)  
 **代码**: https://github.com/iewug/CerebraGloss  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 临床EEG解读, 视觉语言模型, 指令微调, 自动数据引擎, 波形检测
+**关键词**: 临床EEG解读, 视觉语言模型, 指令微调, 自动数据引擎, 波形检测  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/](https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/)  
 
 ## 一句话总结
 本文把临床脑电图（EEG）波形当成一种"专门的视觉语言"，用一条全自动数据引擎（含定制的 YOLO 波形检测器）合成 9.4 万条 EEG 图文指令数据，对 Qwen2.5-VL-3B 做两阶段指令微调，得到首个能做"描述 + 多选题 + 多轮对话"的生成式 EEG 解读模型 CerebraGloss，并在自建的开放式基准 CerebraGloss-Bench 上超过 GPT-5、在 TUSZ 癫痫检测上刷新 SOTA。

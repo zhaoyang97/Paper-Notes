@@ -13,6 +13,9 @@ tags:
   - "Adam优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Clustering Redefined: Robust Learning with the Median of Means Estimator
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://tinyurl.com/2v3dx75x](https://tinyurl.com/2v3dx75x)  
 **领域**: 聚类 / 鲁棒优化  
 **关键词**: 凸聚类, Median of Means, 鲁棒聚类, 离群点检测, Adam优化  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/](https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/)  
 
 ## 一句话总结
 本文将 Median of Means (MoM) 估计器融入凸聚类框架，提出 COMET 算法，通过随机分箱与中位数聚合实现对噪声和离群点的鲁棒性，同时无需预知簇数 $k$，理论上证明了弱一致性，实验在多个真实数据集上显著超越 k-means、MoM k-means、凸聚类等六种基线方法。

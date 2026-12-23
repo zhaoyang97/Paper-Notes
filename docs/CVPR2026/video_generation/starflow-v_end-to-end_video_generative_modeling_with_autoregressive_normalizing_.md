@@ -12,13 +12,17 @@ tags:
   - "流分数匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARFlow-V: End-to-End Video Generative Modeling with Autoregressive Normalizing Flows
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_STARFlow-V_End-to-End_Video_Generative_Modeling_with_Autoregressive_Normalizing_Flows_CVPR_2026_paper.html)  
 **代码**: https://github.com/apple/ml-starflow  
 **领域**: 视频生成  
-**关键词**: 归一化流, 自回归生成, 视频生成, 因果建模, 流分数匹配
+**关键词**: 归一化流, 自回归生成, 视频生成, 因果建模, 流分数匹配  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/](https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/)  
 
 ## 一句话总结
 STARFlow-V 把归一化流（NF）搬进视频生成领域，用「全局-局部」可逆结构做端到端最大似然训练 + 因果自回归推理，再配上轻量因果去噪器（flow-score matching）和视频感知 Jacobi 并行求解，首次证明归一化流能在 480p 视频上做出接近因果扩散基线的质量，并天然统一 T2V/I2V/V2V 三类任务。

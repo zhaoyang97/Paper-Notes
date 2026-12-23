@@ -13,12 +13,16 @@ tags:
   - "深度正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Stable Self-Supervised Object Representations in Unconstrained Egocentric Video
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Stable_Self-Supervised_Object_Representations_in_Unconstrained_Egocentric_Video_CVPR_2026_paper.html)  
 **领域**: 自监督 / 表示学习  
-**关键词**: 第一人称视频, 自监督, 物体发现, 时序一致性, 深度正则化
+**关键词**: 第一人称视频, 自监督, 物体发现, 时序一致性, 深度正则化  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/](https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/)  
 
 ## 一句话总结
 EgoViT 用一个师生 ViT 框架，从无标注的第一人称视频里联合优化「原型物体发现 + 深度几何正则 + 教师过滤的时序一致性」三个机制，让无监督物体发现 CorLoc 提升 +8.0%、语义分割 mIoU 提升 +4.8%。

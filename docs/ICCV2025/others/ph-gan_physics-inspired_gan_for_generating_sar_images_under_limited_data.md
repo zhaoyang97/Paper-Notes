@@ -12,13 +12,17 @@ tags:
   - "小样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Φ-GAN: Physics-Inspired GAN for Generating SAR Images Under Limited Data
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.02242](https://arxiv.org/abs/2503.02242)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: SAR图像生成, GAN正则化, 点散射中心模型, 物理约束, 小样本学习
+**关键词**: SAR图像生成, GAN正则化, 点散射中心模型, 物理约束, 小样本学习  
+**网页版**: [https://papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/](https://papernotes.org/ICCV2025/others/ph-gan_physics-inspired_gan_for_generating_sar_images_under_limited_data/)  
 
 ## 一句话总结
 

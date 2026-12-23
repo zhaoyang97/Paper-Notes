@@ -13,13 +13,17 @@ tags:
   - "symbolic reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-As-Act: Goal-Regressive Planning for Open-Vocabulary 3D Indoor Scene Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17583](https://arxiv.org/abs/2603.17583)  
 **代码**: [GitHub](https://seongraenoh.github.io/edit-as-act/)  
 **领域**: 可解释性  
-**关键词**: 3D scene editing, goal regression, PDDL, LLM planning, symbolic reasoning
+**关键词**: 3D scene editing, goal regression, PDDL, LLM planning, symbolic reasoning  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/](https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/)  
 
 ## 一句话总结
 将开放词汇的3D室内场景编辑重新定义为目标回归规划问题，设计PDDL风格的EditLang符号语言，通过LLM驱动的Planner-Validator循环从目标状态逆向推导最小编辑序列，在63个编辑任务上同时实现指令忠实度（69.1%）、语义一致性（86.6%）和物理合理性（91.7%）三个指标的最佳平衡。

@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuned LLMs Know They Don't Know: A Parameter-Efficient Approach to Recovering Honesty
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12991](https://arxiv.org/abs/2511.12991)  
 **代码**: 无  
 **领域**: 医学图像 / LLM 对齐  
-**关键词**: LLM 诚实性, 监督微调, 知识边界, 神经元恢复, 参数高效
+**关键词**: LLM 诚实性, 监督微调, 知识边界, 神经元恢复, 参数高效  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/](https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/)  
 
 ## 一句话总结
 

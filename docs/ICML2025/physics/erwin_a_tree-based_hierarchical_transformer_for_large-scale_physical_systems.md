@@ -13,13 +13,17 @@ tags:
   - "多尺度建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems
 
 **会议**: ICML 2025  
 **arXiv**: [2502.17019](https://arxiv.org/abs/2502.17019)  
 **代码**: 无  
 **领域**: 人类理解  
-**关键词**: 层次化Transformer, Ball Tree, 线性注意力, 大规模物理系统, 多尺度建模
+**关键词**: 层次化Transformer, Ball Tree, 线性注意力, 大规模物理系统, 多尺度建模  
+**网页版**: [https://papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/](https://papernotes.org/ICML2025/physics/erwin_a_tree-based_hierarchical_transformer_for_large-scale_physical_systems/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical and Empirical Analysis of Lehmer Codes to Search Permutation Spaces with Evolutionary Algorithms
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.19089](https://arxiv.org/abs/2511.19089)  
 **代码**: [https://github.com/TrendMYX/LehmerEA](https://github.com/TrendMYX/LehmerEA)  
 **领域**: 进化算法 / 组合优化  
-**关键词**: Lehmer编码, 排列空间, 进化算法, 运行时分析, 组合优化
+**关键词**: Lehmer编码, 排列空间, 进化算法, 运行时分析, 组合优化  
+**网页版**: [https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/](https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/)  
 
 ## 一句话总结
 

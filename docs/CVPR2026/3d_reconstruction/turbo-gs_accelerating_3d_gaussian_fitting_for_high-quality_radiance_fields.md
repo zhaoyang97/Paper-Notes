@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turbo-GS: Accelerating 3D Gaussian Fitting for High-Resolution Radiance Fields
 
 **会议**: CVPR 2026  
 **arXiv**: [2412.13547](https://arxiv.org/abs/2412.13547)  
 **代码**: https://ivl.cs.brown.edu/research/turbo-gs （项目主页）  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting、高分辨率、扩张渲染、致密化、训练加速
+**关键词**: 3D Gaussian Splatting、高分辨率、扩张渲染、致密化、训练加速  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/](https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/)  
 
 ## 一句话总结
 Turbo-GS 通过「只渲染稀疏子像素的扩张渲染 + 幂律收敛感知的高斯预算调度 + 颜色梯度辅助的致密化」三件套，把 4K 场景的 3DGS 拟合从数小时压到约 10 分钟（4K bicycle 仅 13 分钟，比 Taming 3DGS 快 3×、比 3DGS 快 14×），且渲染质量（尤其 LPIPS）不降反升。

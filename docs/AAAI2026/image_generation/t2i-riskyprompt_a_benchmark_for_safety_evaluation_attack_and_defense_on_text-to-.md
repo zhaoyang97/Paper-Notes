@@ -13,13 +13,17 @@ tags:
   - "安全过滤器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2I-RiskyPrompt: A Benchmark for Safety Evaluation, Attack, and Defense on Text-to-Image Model
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.22300](https://arxiv.org/abs/2510.22300)  
 **代码**: [https://github.com/datar001/T2I-RiskyPrompt](https://github.com/datar001/T2I-RiskyPrompt)  
 **领域**: 扩散模型  
-**关键词**: T2I安全, 风险评估, 层次化风险分类, Jailbreak攻击, 安全过滤器
+**关键词**: T2I安全, 风险评估, 层次化风险分类, Jailbreak攻击, 安全过滤器  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/](https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/)  
 
 ## 一句话总结
 构建T2I-RiskyPrompt——一个包含6,432条有效风险prompt的综合基准，涵盖6大类14细分风险类别，每条prompt带有层次化标注和详细风险原因，并提出reason-driven的MLLM风险检测方法（3B模型达91.8%准确率），系统评估了8个T2I模型、9种防御方法、5种安全过滤器和5种攻击策略。

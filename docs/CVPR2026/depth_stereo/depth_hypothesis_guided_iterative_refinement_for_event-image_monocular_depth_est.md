@@ -13,6 +13,9 @@ tags:
   - "迭代优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Hypothesis Guided Iterative Refinement for Event-Image Monocular Depth Estimation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 深度、法线与立体  
 **关键词**: 事件相机, 单目深度估计, 深度假设体, 代价体, 迭代优化  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/](https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/)  
 
 ## 一句话总结
 HypoDepth 把事件—图像单目深度估计从"直接回归连续深度"改成"在离散深度假设里做受约束的搜索"，靠一个轻量 3D 代价体 + GRU 迭代单元从低分辨率到高分辨率逐步精修残差深度，在 DSEC 和 MVSEC 上取得 SOTA，且 Tiny 版本能在受限设备上实时运行。

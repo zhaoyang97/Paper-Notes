@@ -13,13 +13,17 @@ tags:
   - "MetaGPT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI4Reading: Chinese Audiobook Interpretation System Based on Multi-Agent Collaboration
 
 **会议**: ACL 2025  
 **arXiv**: [2512.23300](https://arxiv.org/abs/2512.23300)  
 **代码**: [https://github.com/9624219/AI4reading](https://github.com/9624219/AI4reading)  
 **领域**: 语音 / LLM Agent  
-**关键词**: 有声书解读, 多智能体协作, LLM, 语音合成, MetaGPT
+**关键词**: 有声书解读, 多智能体协作, LLM, 语音合成, MetaGPT  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/](https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/)  
 
 ## 一句话总结
 提出 AI4Reading，一个基于 11 个专业化 LLM Agent 协作的中文有声书解读系统，通过主题分析、案例扩展、编辑润色、口语化改写和整合修订等阶段自动生成解读稿，并用 TTS 合成音频，在解读脚本质量（简洁性、完整性、准确性、连贯性）上超过专业人工解读平台樊登读书。

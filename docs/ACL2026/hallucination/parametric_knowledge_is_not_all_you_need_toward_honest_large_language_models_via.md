@@ -13,13 +13,17 @@ tags:
   - "幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parametric Knowledge is Not All You Need: Toward Honest Large Language Models via Retrieval of Pretraining Data
 
 **会议**: ACL 2026  
 **arXiv**: [2601.21218](https://arxiv.org/abs/2601.21218)  
 **代码**: https://github.com/nusnlp/RETAIN  
 **领域**: 幻觉 / LLM 诚实性 / 检索增强  
-**关键词**: LLM 诚实性, 知识边界, 预训练数据检索, 拒答, 幻觉
+**关键词**: LLM 诚实性, 知识边界, 预训练数据检索, 拒答, 幻觉  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/](https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/)  
 
 ## 一句话总结
 作者指出现有「LLM 诚实性」基准都没考虑模型在预训练中到底见过什么知识，于是借助训练数据完全公开的 Pythia，用「预训练数据里能否检索到答案」来精确划定知识边界、构建出更可靠的 TIP-TriviaQA 基准；并提出三智能体方法 RETAIN——直接检索模型自己的预训练语料来决定「该答还是该拒」，把诚实性 EM-F1 从基线最高的 ~40 提到 58.57。

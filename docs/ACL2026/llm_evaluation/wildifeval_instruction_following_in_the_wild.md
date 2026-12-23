@@ -13,13 +13,17 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildIFEval: Instruction Following in the Wild
 
 **会议**: ACL2026  
 **arXiv**: [2503.06573](https://arxiv.org/abs/2503.06573)  
 **代码**: https://github.com/gililior/wild-if-eval-code  
 **领域**: LLM 评测 / 指令遵循  
-**关键词**: 指令遵循, 约束生成, 真实用户数据, 约束分解, LLM-as-judge
+**关键词**: 指令遵循, 约束生成, 真实用户数据, 约束分解, LLM-as-judge  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/](https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/)  
 
 ## 一句话总结
 WildIFEval 是一个从真实用户对话里抽取、规模达 7,523 个任务 / 24,731 条约束的单轮约束生成基准：它把每个用户指令自动分解成细粒度约束、归入 8 大类别，并用 LLM 评委做"严格/柔性"双评分，从而首次大规模刻画真实指令里约束的分布与共现，并揭示出"约束数一多、模型整体成功率骤降但单约束成功率几乎不变"的容量瓶颈。

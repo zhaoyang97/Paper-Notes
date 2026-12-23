@@ -13,13 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.08949](https://arxiv.org/abs/2508.08949)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 故事生成, 布局控制, 扩散 Transformer, 主体一致性, 大规模数据集
+**关键词**: 故事生成, 布局控制, 扩散 Transformer, 主体一致性, 大规模数据集  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/](https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/)  
 
 ## 一句话总结
 

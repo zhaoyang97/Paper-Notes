@@ -13,13 +13,17 @@ tags:
   - "跨数据集泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repurposing Foundation Model for Generalizable Medical Time Series Classification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wNEzRYiyZM](https://openreview.net/forum?id=wNEzRYiyZM)  
 **代码**: https://github.com/DL4mHealth/FORMED  
 **领域**: 时间序列 / 医学信号 / 基础模型适配  
-**关键词**: 医学时间序列, 基础模型复用, 通道嵌入, 标签查询, 跨数据集泛化
+**关键词**: 医学时间序列, 基础模型复用, 通道嵌入, 标签查询, 跨数据集泛化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/](https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/)  
 
 ## 一句话总结
 FORMED 把一个在通用时间序列上预训练好的预测基础模型（TimesFM）冻住当特征提取器，外接一个由「通道嵌入 + 标签查询 + 共享解码注意力」组成的新分类头，通过在多个 MedTS 数据集上联合训练把医学领域知识沉淀进共享层，从而只用 0.1% 参数就能适配任意通道数 / 序列长度 / 类别数的新医学时序数据集，在 ADFTD 上 F1 绝对提升最高达 35%。

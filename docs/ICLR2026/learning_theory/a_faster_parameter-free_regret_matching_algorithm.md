@@ -15,13 +15,17 @@ tags:
   - "自适应步长"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Faster Parameter-Free Regret Matching Algorithm
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLllvi7dsg](https://openreview.net/forum?id=JLllvi7dsg)  
 **代码**: 待确认  
 **领域**: 学习理论 / 博弈求解 / 在线学习  
-**关键词**: 遗憾匹配, 纳什均衡, 收敛速率, 无参数算法, 自适应步长
+**关键词**: 遗憾匹配, 纳什均衡, 收敛速率, 无参数算法, 自适应步长  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/](https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/)  
 
 ## 一句话总结
 本文提出无参数的遗憾匹配变体 **MI-SPRM+**，通过一个叫"自适应遗憾域（ARD）"的技巧单调抬高累积遗憾 1-范数的下界，在两人零和博弈中**既保留无需调参的性质、又达到 $O(1/T)$ 的理论收敛率**——这是已知第一个同时做到这两点的 RM 类算法。

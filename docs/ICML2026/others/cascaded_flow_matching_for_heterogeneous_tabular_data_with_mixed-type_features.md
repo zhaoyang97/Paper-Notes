@@ -12,13 +12,17 @@ tags:
   - "缺失值生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cascaded Flow Matching for Heterogeneous Tabular Data with Mixed-Type Features
 
 **会议**: ICML 2026  
 **arXiv**: [2601.22816](https://arxiv.org/abs/2601.22816)  
 **代码**: https://github.com/muellermarkus/tabcascade  
 **领域**: 扩散模型 / 表格数据生成 / 生成式建模  
-**关键词**: Flow matching、级联扩散、表格数据、混合型特征、缺失值生成
+**关键词**: Flow matching、级联扩散、表格数据、混合型特征、缺失值生成  
+**网页版**: [https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/](https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/)  
 
 ## 一句话总结
 TabCascade 把表格行拆成"低分辨率（类别 + 数值的离散化版本）"与"高分辨率（连续数值）"两段级联：先用 CDTD 学低分辨率联合分布，再用 flow matching 在低分辨率引导下生成数值细节，并通过数据相关耦合 + 可学非线性时间表收紧 transport cost；天然支持缺失值、零膨胀等"混合型特征"的生成，在 12 个数据集上 detection score 比 SOTA 提升 51.9%。

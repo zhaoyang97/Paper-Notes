@@ -13,6 +13,9 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FFP-300K: Scaling First-Frame Propagation for Generalizable Video Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://ffp-300k.github.io （项目页）  
 **领域**: 视频生成 / 视频编辑  
 **关键词**: 首帧传播、视频编辑、数据集构造、旋转位置编码、自蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/](https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/)  
 
 ## 一句话总结
 针对"首帧传播（FFP）视频编辑离不开运行时引导"这一痛点，本文先用两轨流水线造出 29 万对 720p、81 帧的高保真视频编辑数据集 FFP-300K，再提出无需运行时引导的 FreeProp 框架——用 AST-RoPE 动态解耦"首帧外观"与"源视频运动"、用自蒸馏把模型自己对源视频的理想表征当作正则，在 EditVerseBench 上全面超过包括商用 Aleph 在内的所有方法。

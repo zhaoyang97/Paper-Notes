@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPQuant: Efficient and Private Model Training via Dynamic Quantization Scheduling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=neaxYXGYd5](https://openreview.net/forum?id=neaxYXGYd5)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 差分隐私, DP-SGD, 量化, 动态调度, 训练加速
+**关键词**: 差分隐私, DP-SGD, 量化, 动态调度, 训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/](https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/)  
 
 ## 一句话总结
 DPQuant 首次指出"低比特量化在差分隐私（DP）训练里会造成远比普通训练严重的精度崩塌"，并用"每个 epoch 概率性轮换被量化的层 + 用 DP 损失敏感度估计器优先量化低影响层"两招把量化方差压下去，在 ResNet/DenseNet/BERT 上做到掉点 <2%、理论加速最高 2.21×。

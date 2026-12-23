@@ -13,13 +13,17 @@ tags:
   - "随机特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Controlled Differential Equations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kHqt0ZSbKT](https://openreview.net/forum?id=kHqt0ZSbKT)  
 **代码**: https://github.com/FrancescoPiatti/RandomSigJax  
 **领域**: 时序建模 / 微分方程 / 储备池计算  
-**关键词**: 时序分类, 受控微分方程, 储备池计算, 签名核, 随机特征
+**关键词**: 时序分类, 受控微分方程, 储备池计算, 签名核, 随机特征  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/](https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/)  
 
 ## 一句话总结
 把一大批**随机参数**的受控微分方程（CDE）/粗糙微分方程当作连续时间储备池，只训练最后一层线性读出，就能得到一个快、可扩展、且在无限宽极限下严格收敛到"签名核"的时序分类器——既保留了路径签名方法的归纳偏置，又甩掉了显式签名计算和核矩阵求逆的开销。

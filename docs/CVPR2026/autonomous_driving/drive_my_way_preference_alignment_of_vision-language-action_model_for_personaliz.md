@@ -13,13 +13,17 @@ tags:
   - "用户嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drive My Way: Preference Alignment of Vision-Language-Action Model for Personalized Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25740](https://arxiv.org/abs/2603.25740)  
 **代码**: [https://dmw-cvpr.github.io/](https://dmw-cvpr.github.io/)  
 **领域**: Autonomous Driving  
-**关键词**: 个性化驾驶, VLA模型, 偏好对齐, 强化微调, 用户嵌入
+**关键词**: 个性化驾驶, VLA模型, 偏好对齐, 强化微调, 用户嵌入  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/](https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/)  
 
 ## 一句话总结
 

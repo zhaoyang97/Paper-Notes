@@ -13,13 +13,17 @@ tags:
   - "ColBERT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimized Text Embedding Models and Benchmarks for Amharic Passage Retrieval
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19356](https://arxiv.org/abs/2505.19356)  
 **代码**: [有](https://github.com/kidist-amde/amharic-ir-benchmarks)  
 **领域**: NLP / 信息检索  
-**关键词**: 低资源语言, 稠密检索, 文本嵌入, Amharic, ColBERT
+**关键词**: 低资源语言, 稠密检索, 文本嵌入, Amharic, ColBERT  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/](https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/)  
 
 ## 一句话总结
 

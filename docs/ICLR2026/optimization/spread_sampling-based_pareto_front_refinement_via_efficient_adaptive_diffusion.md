@@ -13,13 +13,17 @@ tags:
   - "多样性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPREAD：基于采样的高效自适应扩散 Pareto 前沿精化
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4731mIqv89](https://openreview.net/forum?id=4731mIqv89)  
 **代码**: https://github.com/safe-autonomous-systems/moo-spread  
 **领域**: 多目标优化 / 扩散模型 / Pareto 前沿  
-**关键词**: 多目标优化, 条件扩散模型, 多梯度下降, Pareto 前沿, 多样性
+**关键词**: 多目标优化, 条件扩散模型, 多梯度下降, Pareto 前沿, 多样性  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/](https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/)  
 
 ## 一句话总结
 SPREAD 把条件 DDPM 当作多目标优化（MOO）的求解器：先用 Diffusion Transformer 学一个以"目标值"为条件的扩散过程，再在每一步逆扩散里注入一个"多梯度下降方向 + 高斯 RBF 排斥力"的引导项，让一批候选点既快速收敛到 Pareto 最优、又均匀铺开覆盖整条 Pareto 前沿，在在线、离线、贝叶斯三种设定下都匹配或超过专用 SOTA。

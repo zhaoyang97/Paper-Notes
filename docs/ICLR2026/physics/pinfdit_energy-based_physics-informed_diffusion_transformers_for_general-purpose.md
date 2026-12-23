@@ -13,13 +13,17 @@ tags:
   - "零样本预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINFDiT: Energy-Based Physics-Informed Diffusion Transformers for General-purpose Time Series Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EphTlUJ4XN](https://openreview.net/forum?id=EphTlUJ4XN)  
 **代码**: 待确认  
 **领域**: 物理信息机器学习 / 扩散模型 / 时间序列 / PDE 求解  
-**关键词**: 扩散 Transformer、物理注入、Langevin 修正、玻尔兹曼能量、零样本预测
+**关键词**: 扩散 Transformer、物理注入、Langevin 修正、玻尔兹曼能量、零样本预测  
+**网页版**: [https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/](https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/)  
 
 ## 一句话总结
 PINFDiT 用一个带统一掩码策略的扩散 Transformer 当"统计通才"，再在**推理阶段**插入一个免重训、免改架构的物理修正步骤——把 PDE 残差当能量项、用校准 Langevin 动力学把生成样本拉向满足物理定律的解，从而在科学时间序列的预测、生成、插补、异常检测乃至零样本任务上统一拿到 SOTA。

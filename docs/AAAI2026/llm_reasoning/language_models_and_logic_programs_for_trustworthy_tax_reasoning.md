@@ -14,6 +14,9 @@ tags:
   - "LLM+符号求解器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models and Logic Programs for Trustworthy Tax Reasoning
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/wjurayj/legal_logic_programs)  
 **领域**: Reasoning  
 **关键词**: 法规推理, 税法计算, 神经符号系统, Prolog, 语义解析, LLM+符号求解器  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/](https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/)  
 
 ## 一句话总结
 将税法推理重新定义为语义解析任务，让LLM将法规文本和纳税案例翻译为Prolog逻辑程序，由符号求解器执行计算，通过金标准法规+智能检索案例示例+自一致性检查，在SARA数据集上实现86/100的正确率，并将预计部署成本降至15.78美元/人（低于美国人均报税成本的6%）。

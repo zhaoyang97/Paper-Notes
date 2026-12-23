@@ -13,13 +13,17 @@ tags:
   - "在线推理系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrimR：基于验证器、免训练的思维裁剪，用于高效测试时扩展
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ofEkphaqg7](https://openreview.net/forum?id=ofEkphaqg7)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 大推理模型, 测试时扩展, 思维裁剪, 过度思考, 在线推理系统
+**关键词**: 大推理模型, 测试时扩展, 思维裁剪, 过度思考, 在线推理系统  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/](https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/)  
 
 ## 一句话总结
 TrimR 用一个免微调的 7B 小验证器，在大推理模型（LRM）生成思维链的过程中实时检测「过度思考 / 思考不足 / 重复」三类冗余，并用引导提示**温和或强制**地让 LRM 提前收尾，在 MATH500、AIME24/25、GPQA 上把 QwQ-32B、R1-Distill-Qwen-32B、Pangu-R-38B 的推理运行时间最高砍掉 70%，而准确率几乎不掉（最多降 1.7%）。

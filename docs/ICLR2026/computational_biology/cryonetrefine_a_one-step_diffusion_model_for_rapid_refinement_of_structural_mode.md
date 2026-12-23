@@ -14,13 +14,17 @@ tags:
   - "蛋白质结构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoNet.Refine: A One-step Diffusion Model for Rapid Refinement of Structural Models with Cryo-EM Density Map Restraints
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.22263](https://arxiv.org/abs/2602.22263)  
 **代码**: [GitHub](https://github.com/kuixu/cryonet.refine)  
 **领域**: 结构生物学/冷冻电镜/扩散模型  
-**关键词**: cryo-EM, 原子模型精修, 单步扩散, 密度损失, 几何约束, 蛋白质结构
+**关键词**: cryo-EM, 原子模型精修, 单步扩散, 密度损失, 几何约束, 蛋白质结构  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/](https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/)  
 
 ## 一句话总结
 提出CryoNet.Refine——首个基于AI的冷冻电镜(cryo-EM)原子模型精修框架：设计单步扩散模型(初始化自Boltz-2权重)→创新可微分密度生成器(物理模拟合成密度图)→首次将密度图相关性作为可微损失函数(余弦相似度)→联合Ramachandran/Rotamer/键角等几何约束损失→测试时优化策略逐案定制→在120个蛋白质/DNA-RNA复合物上全面超越Phenix.real_space_refine(CC_mask 0.59 vs 0.54, Ramachandran favored 98.92%)。

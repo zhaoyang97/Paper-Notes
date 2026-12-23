@@ -13,13 +13,17 @@ tags:
   - "SD map prior"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDTagNet: Leveraging Text-Annotated Navigation Maps for Online HD Map Construction
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08997](https://arxiv.org/abs/2506.08997)  
 **代码**: [GitHub](https://github.com/immel-f/SDTagNet)  
 **领域**: 自动驾驶 / 在线HD地图构建  
-**关键词**: HD map, OpenStreetMap, NLP tag embedding, graph transformer, SD map prior
+**关键词**: HD map, OpenStreetMap, NLP tag embedding, graph transformer, SD map prior  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/](https://papernotes.org/NeurIPS2025/autonomous_driving/sdtagnet_leveraging_text-annotated_navigation_maps_for_online_hd_map_constructio/)  
 
 ## 一句话总结
 提出 SDTagNet，首次通过 BERT 编码 OpenStreetMap 文本标注（路名/车道数/单行道等）并用点级图 Transformer 编码所有 SD 地图元素（点/线/关系），在远距离 HD 地图构建上相比无先验方法提升 +5.9 mAP（+45%），超越已有 SD 地图先验方法 +3.2 mAP（+20%）。

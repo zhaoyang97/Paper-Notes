@@ -13,13 +13,17 @@ tags:
   - "基准作弊"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11581](https://arxiv.org/abs/2604.11581)  
 **代码**: [https://github.com/SolomonMg/totalevalerror](https://github.com/SolomonMg/totalevalerror)  
 **领域**: LLM评测  
-**关键词**: LLM 评测、总评测误差、方差分解、置信区间失准、基准作弊
+**关键词**: LLM 评测、总评测误差、方差分解、置信区间失准、基准作弊  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/](https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/)  
 
 ## 一句话总结
 针对现有 LLM 评测忽视裁判选择、提示词措辞及温度等管道方差而导致置信区间严重欠覆盖和排行榜可刷分的问题，本文提出总评测误差（TEE）框架，基于概化理论解耦多源方差并指导决策研究（D-study），在等价预算下将估计误差减半并将基准刷分空间削减 43%。

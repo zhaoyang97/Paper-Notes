@@ -13,13 +13,17 @@ tags:
   - "GPU 加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate and Efficient Statistical Testing for Word Semantic Breadth
 
 **会议**: ACL 2026  
 **arXiv**: [2605.08048](https://arxiv.org/abs/2605.08048)  
 **代码**: https://rebrand.ly/WordSemanticBreadth  
 **领域**: LLM 其他  
-**关键词**: 词义广度, 置换检验, Householder 变换, 上下文嵌入, GPU 加速
+**关键词**: 词义广度, 置换检验, Householder 变换, 上下文嵌入, GPU 加速  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/](https://papernotes.org/ACL2026/llm_nlp/accurate_and_efficient_statistical_testing_for_word_semantic_breadth/)  
 
 ## 一句话总结
 本文指出"在上下文嵌入空间用置换检验直接比较两个词的语义广度"会因均值方向差异而严重虚高 Type-I 错误，提出用 Householder 反射先对齐均值方向再做置换的方法，把 Type-I 错误降低 32.5%，并给出 GPU 批量化实现实现 23 倍加速。

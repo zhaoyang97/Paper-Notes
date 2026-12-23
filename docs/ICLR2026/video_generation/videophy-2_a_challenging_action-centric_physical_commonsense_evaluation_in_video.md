@@ -13,13 +13,17 @@ tags:
   - "人类标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HA8KSQW7SO](https://openreview.net/forum?id=HA8KSQW7SO)  
 **代码**: https://videophy2.github.io/  
 **领域**: 视频生成 / 评测基准  
-**关键词**: 物理常识、视频生成评测、动作中心、自动评估器、人类标注
+**关键词**: 物理常识、视频生成评测、动作中心、自动评估器、人类标注  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/](https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/)  
 
 ## 一句话总结
 VideoPhy-2 用 197 个真实世界动作派生出 3940 条多事件 prompt，让现代文生视频模型生成视频后由人类沿「语义遵从 / 物理常识 / 物理规则」三轴打分，揭示即便最强的 Wan2.2-27B-A14B 在 hard 子集上 joint 分也只有 47.7%，并训练了一个 7B 的 VideoPhy-2-AutoEval 自动评估器把人评成本压下来。

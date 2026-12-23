@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18240](https://arxiv.org/abs/2604.18240)  
 **代码**: [https://aj-bench.github.io/](https://aj-bench.github.io/)  
 **领域**: 强化学习  
-**关键词**: Agent评估, Agent-as-a-Judge, 环境交互验证, 轨迹评估, 基准测试
+**关键词**: Agent评估, Agent-as-a-Judge, 环境交互验证, 轨迹评估, 基准测试  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/)  
 
 ## 一句话总结
 提出 AJ-Bench，首个系统评估 Agent-as-a-Judge 能力的基准，覆盖搜索、数据系统和 GUI 三个领域共 155 个任务和 516 条标注轨迹，实验表明 Agent-as-a-Judge 比 LLM-as-a-Judge 平均 F1 提升约 13 个百分点。

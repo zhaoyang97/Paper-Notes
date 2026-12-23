@@ -13,13 +13,17 @@ tags:
   - "蒙特卡洛树搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Measuring Influence in Avoiding Undesired Future
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VHdF91MvJq](https://openreview.net/forum?id=VHdF91MvJq)  
 **代码**: 待确认  
 **领域**: 因果推断 / 决策  
-**关键词**: 影响力度量、避免坏未来(AUF)、最大期望效用、因果效应、蒙特卡洛树搜索
+**关键词**: 影响力度量、避免坏未来(AUF)、最大期望效用、因果效应、蒙特卡洛树搜索  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/](https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/)  
 
 ## 一句话总结
 本文为「避免坏未来」(AUF) 问题提出一个新的影响力度量 **influence power (InP)**——衡量「主动改动某个可操作变量」相比「让它自然发生」能把目标成功概率提高多少，并通过理论证明影响力与因果效应并不等价（弱因果甚至非因果变量也可能高度有用），最后用蒙特卡洛树搜索给出可从观测数据估计该量的实用算法。

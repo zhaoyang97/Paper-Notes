@@ -13,6 +13,9 @@ tags:
   - "生成式分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple Latent Diffusion Approach for Panoptic Segmentation and Mask Inpainting
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/segments-ai/latent-diffusion-segmentation](https://github.com/segments-ai/latent-diffusion-segmentation)  
 **领域**: 全景分割 / 扩散模型 / 密集预测  
 **关键词**: [潜在扩散模型, 全景分割, mask inpainting, 多任务学习, 生成式分割]  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/](https://papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)  
 
 ## 一句话总结
 基于Stable Diffusion构建了一个极简的潜在扩散分割框架LDMSeg，通过浅层自编码器将分割mask压缩到潜空间、再训练图像条件扩散模型来生成全景分割结果，避免了传统方法中的目标检测模块、匈牙利匹配和复杂后处理，并天然支持mask inpainting和多任务扩展。

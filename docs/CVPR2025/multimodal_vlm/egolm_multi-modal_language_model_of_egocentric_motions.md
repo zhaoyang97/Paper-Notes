@@ -13,13 +13,17 @@ tags:
   - "多模态统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoLM: Multi-Modal Language Model of Egocentric Motions
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.18127](https://arxiv.org/abs/2409.18127)  
 **代码**: [https://hongfz16.github.io/projects/EgoLM](https://hongfz16.github.io/projects/EgoLM)  
 **领域**: 多模态VLM  
-**关键词**: 自我中心动作、稀疏传感器追踪、动作-语言模型、VQ-VAE、多模态统一
+**关键词**: 自我中心动作、稀疏传感器追踪、动作-语言模型、VQ-VAE、多模态统一  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/](https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/)  
 
 ## 一句话总结
 提出统一自我中心动作追踪（稀疏传感器→全身动作）和动作理解（动作→语言描述）的多模态语言模型框架，通过 VQ-VAE 动作 tokenizer + GPT-2 骨干实现四种模态（文本、动作 token、传感器、视频）的联合建模，加入自我中心视频后追踪误差降低 10-20mm。

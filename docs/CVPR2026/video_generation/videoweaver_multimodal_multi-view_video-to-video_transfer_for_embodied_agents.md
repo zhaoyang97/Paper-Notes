@@ -13,12 +13,16 @@ tags:
   - "域随机化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoWeaver: Multimodal Multi-View Video-to-Video Transfer for Embodied Agents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 具身智能 / 视频到视频迁移  
-**关键词**: 多视角 V2V、流模型、4D 点云、异质时间步、域随机化
+**关键词**: 多视角 V2V、流模型、4D 点云、异质时间步、域随机化  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/](https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/)  
 
 ## 一句话总结
 VideoWeaver 把单视角的视频到视频（V2V）风格迁移扩展到多个同步相机，靠把 Pi3 预测的 4D 点云坐标注入流模型隐空间来统一各视角的外观，再用「各视角不同噪声时间步」的训练让模型同时学会联合分布和条件分布，从而能在保持机器人动作轨迹不变的前提下，对一整套多机位的具身演示视频做风格一致的批量重渲染。

@@ -13,13 +13,17 @@ tags:
   - "对称消歧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGSoft: Learning Fused Semantic-Geometric Features for 3D Shape Correspondence via Template-Guided Soft Signals
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yoon_SGSoft_Learning_Fused_Semantic-Geometric_Features_for_3D_Shape_Correspondence_via_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 3D稠密对应, 测地线, 多模态描述子, 模板监督, 对称消歧
+**关键词**: 3D稠密对应, 测地线, 多模态描述子, 模板监督, 对称消歧  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/](https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/)  
 
 ## 一句话总结
 SGSoft 把"在变形 3D 形状之间找稠密点对应"重新表述为"在一个规范模板上对齐测地线概率场"，用这个拓扑不变的软监督信号训练一个融合几何/语义/空间线索的逐顶点描述子，推理时单次前向 + 最近邻检索即可出对应，无需预对齐、逐对优化或后细化，在保持精度的同时把单对耗时压到 1.7 秒。

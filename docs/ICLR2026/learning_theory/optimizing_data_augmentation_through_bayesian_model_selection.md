@@ -15,13 +15,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Data Augmentation through Bayesian Model Selection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ofYuPZ0sK0](https://openreview.net/forum?id=ofYuPZ0sK0)  
 **代码**: 待确认  
 **领域**: 学习理论 / 贝叶斯方法 / 变分推断  
-**关键词**: 数据增强, 贝叶斯模型选择, 变分推断, ELBO, PAC-Bayes, 校准
+**关键词**: 数据增强, 贝叶斯模型选择, 变分推断, ELBO, PAC-Bayes, 校准  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/](https://papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/)  
 
 ## 一句话总结
 本文提出 OPTIMA，把数据增强参数当成模型超参数、把"选增强策略"重新表述为贝叶斯模型选择问题，再用一个可处理的增强 ELBO 把增强参数和模型参数放进同一个训练循环里联合优化，从而免去网格搜索/贝叶斯优化那种反复训练的代价，并在视觉和 NLP 任务上同时提升泛化、校准和 OOD 鲁棒性。

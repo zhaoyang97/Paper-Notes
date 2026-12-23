@@ -12,13 +12,17 @@ tags:
   - "rule-based system"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeNRe: A French Gender-Neutral Rewriting System Using Collective Nouns
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23630](https://arxiv.org/abs/2505.23630)  
 **代码**: [有](https://github.com/spidersouris/GeNRe)  
 **领域**: 其他  
-**关键词**: gender-neutral rewriting, collective nouns, French NLP, gender bias, rule-based system
+**关键词**: gender-neutral rewriting, collective nouns, French NLP, gender bias, rule-based system  
+**网页版**: [https://papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/](https://papernotes.org/ACL2025/others/genre_a_french_gender-neutral_rewriting_system_using_collective_nouns/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "数据高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Model Insights and a Multi-Model Approach for Superior Fine-Grained One-shot Subset Selection
 
 **会议**: ICML 2025  
 **arXiv**: [2506.14473](https://arxiv.org/abs/2506.14473)  
 **代码**: [GitHub](https://github.com/ZhijingWan/RAM-APL)  
 **领域**: 自监督学习  
-**关键词**: 子集选择, 基础模型, 细粒度分类, 多模型融合, 数据高效训练
+**关键词**: 子集选择, 基础模型, 细粒度分类, 多模型融合, 数据高效训练  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/](https://papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/)  
 
 ## 一句话总结
 

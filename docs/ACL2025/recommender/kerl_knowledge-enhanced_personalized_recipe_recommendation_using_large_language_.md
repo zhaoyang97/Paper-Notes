@@ -13,13 +13,17 @@ tags:
   - "营养生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2505.14629](https://arxiv.org/abs/2505.14629)  
 **代码**: [https://github.com/mohbattharani/KERL](https://github.com/mohbattharani/KERL)  
 **领域**: 推荐系统 / 知识图谱  
-**关键词**: 食谱推荐, 知识图谱, LLM微调, Multi-LoRA, 营养生成
+**关键词**: 食谱推荐, 知识图谱, LLM微调, Multi-LoRA, 营养生成  
+**网页版**: [https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/](https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/)  
 
 ## 一句话总结
 提出 KERL 统一食品推荐系统，结合 FoodKG 知识图谱和 Phi-3-mini 多 LoRA 微调，实现个性化食谱推荐（F1=0.973）、食谱生成和微量营养素估算三个功能，大幅超越基线 LLM 和传统嵌入方法。

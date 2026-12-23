@@ -13,13 +13,17 @@ tags:
   - "T2I 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAIGen: Rare Attribute Identification in Text-to-Image Generative Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.06806](https://arxiv.org/abs/2602.06806)  
 **代码**: https://vssilpa.github.io/RAIGen_webpage/ (项目主页)  
 **领域**: 扩散模型 / 图像生成 / 模型可解释性 / 偏见审计  
-**关键词**: 扩散模型, 稀疏自编码器, 少数属性发现, 偏见审计, T2I 生成
+**关键词**: 扩散模型, 稀疏自编码器, 少数属性发现, 偏见审计, T2I 生成  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/](https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/)  
 
 ## 一句话总结
 RAIGen 用 Matryoshka 稀疏自编码器把 T2I 扩散模型 bottleneck 表征分解成可解释 neuron，再用"激活稀有度 × CLIP 语义偏离度"组合分数从中挑出"模型内部已编码但生成时几乎不出现"的少数属性 neuron，从而把偏见审计从"已知公平类目"和"显著多数模式"扩展到 label-free 的稀有属性发现。

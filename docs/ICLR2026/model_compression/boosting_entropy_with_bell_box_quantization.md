@@ -13,13 +13,17 @@ tags:
   - "低精度推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Entropy with Bell Box Quantization
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01599](https://arxiv.org/abs/2603.01599)  
 **代码**: [https://github.com/1733116199/bbq](https://github.com/1733116199/bbq)  
 **领域**: 模型压缩 / 量化  
-**关键词**: 量化感知预训练, 信息论最优量化, 计算高效数据类型, 熵最大化, 低精度推理
+**关键词**: 量化感知预训练, 信息论最优量化, 计算高效数据类型, 熵最大化, 低精度推理  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/](https://papernotes.org/ICLR2026/model_compression/boosting_entropy_with_bell_box_quantization/)  
 
 ## 一句话总结
 提出 Bell Box Quantization (BBQ)，首个同时满足"信息论最优"(ITO) 和"计算高效"(compute-efficient) 的量化方法，核心洞察是学习的域无关性——量化器输出域不必与输入域相同，由此在输入域做 ITO 量化以最大化熵，在输出域映射到硬件可加速的数据类型，在 1-4 bit QAPT 场景下全面超越 QuEST 和 LSQ。

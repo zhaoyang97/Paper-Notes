@@ -13,13 +13,17 @@ tags:
   - "EU AI Act"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.26100](https://arxiv.org/abs/2509.26100)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: agentic evaluation, regulation-grounded, self-evolving red-teaming, multi-agent, EU AI Act
+**关键词**: agentic evaluation, regulation-grounded, self-evolving red-teaming, multi-agent, EU AI Act  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/](https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/)  
 
 ## 一句话总结
 AgenticEval 把 LLM 安全评估重新定义为「持续、自我演化的红队过程」：Specialist 把非结构化法规文本拆成原子规则知识库，Generator 围绕每条规则生成多模态多形式的 Question Group，Evaluator + Analyst 不断把当轮失败转化为下一轮更狠的攻击策略，三轮迭代后 GPT-5 对 EU AI Act 的合规率从 72.50% 暴跌到 36.36%，揭示静态 benchmark 严重高估了大模型的安全水位。

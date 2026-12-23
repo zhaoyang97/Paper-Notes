@@ -12,13 +12,17 @@ tags:
   - "稀疏矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeRS: Towards Extremely Efficient Upcycled Mixture-of-Experts Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01359](https://arxiv.org/abs/2503.01359)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: Mixture-of-Experts、模型压缩、参数高效、upcycling、稀疏矩阵
+**关键词**: Mixture-of-Experts、模型压缩、参数高效、upcycling、稀疏矩阵  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/](https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/)  
 
 ## 一句话总结
 提出DeRS（Decompose-Replace-Synthesis）范式，利用upcycled MoE专家间的极高相似性（余弦相似度>0.999），将N个专家分解为1个共享基础权重+N个轻量delta权重，通过稀疏化/量化/低秩表示压缩delta权重，在MoE层参数减少65%的同时性能不降，或训练时额外参数减少2270倍。

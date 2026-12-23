@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Visual Rearrangement from A Diffusion Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Rethinking_Visual_Rearrangement_from_A_Diffusion_Perspective_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉重排, 扩散桥, 高斯混合分布, 具身智能, 去噪Transformer
+**关键词**: 视觉重排, 扩散桥, 高斯混合分布, 具身智能, 去噪Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/](https://papernotes.org/CVPR2026/robotics/rethinking_visual_rearrangement_from_a_diffusion_perspective/)  
 
 ## 一句话总结
 把"把被打乱的房间恢复原样"这一具身重排任务重新理解成一个扩散桥过程——打乱是前向扩散、复原是反向去噪——并用高斯混合分布表示物体状态、用去噪 Transformer 逐步推断每个物体该往哪挪，在 RoomR 上把成功率从 14.2% 提到 17.8%。

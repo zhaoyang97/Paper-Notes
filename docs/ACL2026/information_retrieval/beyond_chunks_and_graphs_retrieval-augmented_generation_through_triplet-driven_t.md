@@ -13,13 +13,17 @@ tags:
   - "无图知识库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking
 
 **会议**: ACL2026  
 **arXiv**: [2508.02435](https://arxiv.org/abs/2508.02435)  
 **代码**: https://github.com/Emory-Melody/T2RAG  
 **领域**: 信息检索 / RAG  
-**关键词**: 检索增强生成、原子三元组、多跳问答、迭代检索、无图知识库
+**关键词**: 检索增强生成、原子三元组、多跳问答、迭代检索、无图知识库  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/](https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/)  
 
 ## 一句话总结
 T2RAG 把 RAG 的最小检索单元从"文本块/知识图谱节点"换成**原子三元组**：离线把语料抽成一堆三元组命题建索引，在线则让 LLM 把问题分解成带 `?` 占位符的可搜索三元组、迭代地从三元组库里检索证据填空，直到所有占位符解完再生成答案——在六个数据集上平均提升最多 11%，同时检索成本降低最多 45%。

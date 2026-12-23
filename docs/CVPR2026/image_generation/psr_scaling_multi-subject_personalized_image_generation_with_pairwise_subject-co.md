@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSR: Scaling Multi-Subject Personalized Image Generation with Pairwise Subject-Consistency Rewards
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.01236](https://arxiv.org/abs/2512.01236)  
 **代码**: [https://github.com/wang-shulei/PSR](https://github.com/wang-shulei/PSR)  
 **领域**: 扩散模型 / 个性化生成  
-**关键词**: 多主体个性化生成、主体一致性、强化学习、成对奖励、位置编码
+**关键词**: 多主体个性化生成、主体一致性、强化学习、成对奖励、位置编码  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/](https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/)  
 
 ## 一句话总结
 针对多主体个性化图像生成中主体一致性差和文本遵循不足的问题，提出可扩展的多主体数据构建管线和成对主体一致性奖励（PSR），通过两阶段训练（SFT + RL）在自建的 PSRBench 上全面超越现有 SOTA。

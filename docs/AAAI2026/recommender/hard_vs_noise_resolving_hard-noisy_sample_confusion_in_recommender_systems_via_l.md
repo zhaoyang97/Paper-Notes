@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard vs. Noise: Resolving Hard-Noisy Sample Confusion in Recommender Systems via Large Language Models
 
 **会议**: AAAI2026  
 **arXiv**: [2511.07295](https://arxiv.org/abs/2511.07295)  
 **代码**: [GitHub](https://github.com/TianRui-Song717/LLMHNI)  
 **领域**: 图像复原  
-**关键词**: recommender systems, denoising, hard sample, LLM, contrastive learning
+**关键词**: recommender systems, denoising, hard sample, LLM, contrastive learning  
+**网页版**: [https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/](https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/)  
 
 ## 一句话总结
 

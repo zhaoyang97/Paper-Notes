@@ -13,13 +13,17 @@ tags:
   - "气候仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Predictions in Scientific Emulators Without Controlled Experiments
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.02252](https://arxiv.org/abs/2610.02252)  
 **OpenReview**: [https://openreview.net/forum?id=4WswWFZt6y](https://openreview.net/forum?id=4WswWFZt6y)  
 **领域**: 因果推理  
-**关键词**: 反事实预测, 科学仿真器, 因果可识别性, 机制引导微调, 气候仿真
+**关键词**: 反事实预测, 科学仿真器, 因果可识别性, 机制引导微调, 气候仿真  
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/](https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/)  
 
 ## 一句话总结
 本文提出 ReRoute 框架，将预训练科学仿真器中被干预变量的输入钳位到固定参考值，仅通过已知的一阶物理机制通路重新注入该变量的变化，并仅用原始事实数据轻量微调，在无需受控干预实验数据的前提下将强分布偏移下的气候反事实误差降低 18.2%–31.8%。

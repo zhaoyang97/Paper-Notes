@@ -13,13 +13,17 @@ tags:
   - "表征对齐正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Versatile Transition Generation with Image-to-Video Diffusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.01698](https://arxiv.org/abs/2508.01698)  
 **代码**: [项目主页](https://mwxely.github.io/projects/yang2025vtg/index)  
 **领域**: 视频生成  
-**关键词**: 视频过渡生成, 图像变形, 双向运动预测, LoRA插值, 表征对齐正则化
+**关键词**: 视频过渡生成, 图像变形, 双向运动预测, LoRA插值, 表征对齐正则化  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/](https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/)  
 
 ## 一句话总结
 本文提出VTG统一过渡视频生成框架，基于图像到视频扩散模型，通过插值初始化（噪声SLERP+LoRA插值+文本SLERP）、双向运动微调和DINOv2表征对齐正则化，在物体变形、运动预测、概念融合、场景过渡四类任务上实现平滑高保真过渡。

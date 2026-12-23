@@ -13,6 +13,9 @@ tags:
   - "遥感影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文声明随数据集一起开源，仓库地址见论文）  
 **领域**: 遥感 / 矢量道路网络提取  
 **关键词**: 越野道路提取, 路径中心推理, 矢量化道路网络, 测地线特征, 遥感影像  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/](https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/)  
 
 ## 一句话总结
 针对城市道路模型在荒野/越野场景里频繁断裂、连错的问题，本文提出"路径中心"（path-centric）的连通性推理：不再只看两个端点的局部特征，而是沿候选边的整条测地线采样多尺度道路证据来判断该不该连边，并配套发布了首个跨洲际的矢量越野道路数据集 WildRoad，在越野基准上达到 SOTA，同时泛化到城市数据集。

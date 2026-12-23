@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.12139](https://arxiv.org/abs/2404.12139)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 视角不变性, CLIP, 参数高效微调, 多视角数据集, 对比学习
+**关键词**: 视角不变性, CLIP, 参数高效微调, 多视角数据集, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)  
 
 ## 一句话总结
 

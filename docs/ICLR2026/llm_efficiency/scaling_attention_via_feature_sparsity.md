@@ -13,13 +13,17 @@ tags:
   - "KV-cache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Attention via Feature Sparsity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UspMJlGusi](https://openreview.net/forum?id=UspMJlGusi)  
 **代码**: https://github.com/YannX1e/Sparse-Feature-Attention  
 **领域**: LLM效率  
-**关键词**: 高效注意力, 特征稀疏, 长上下文, FlashAttention, KV-cache
+**关键词**: 高效注意力, 特征稀疏, 长上下文, FlashAttention, KV-cache  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/)  
 
 ## 一句话总结
 本文换了一个被忽视的轴来给注意力提速——不再裁剪 token，而是把每个 query/key 的 $d$ 维向量做 Top-$k$ 特征稀疏化，让注意力分数只在 query 和 key 共同激活的少数坐标上精确计算，再配一个 IO-aware 的 FlashSFA kernel 避免物化 $n\times n$ 分数矩阵，使 $QK^\top$ 的算力从 $\Theta(n^2d)$ 降到 $\Theta(n^2k^2/d)$，在 GPT-2 / Qwen3 上做到匹配 dense 精度的同时提速最高 2.5×、FLOPs 与 KV-cache 各省近 50%。

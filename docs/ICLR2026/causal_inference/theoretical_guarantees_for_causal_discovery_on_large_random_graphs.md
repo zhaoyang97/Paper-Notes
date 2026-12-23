@@ -13,13 +13,17 @@ tags:
   - "干预实验设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Guarantees for Causal Discovery on Large Random Graphs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V7pT2ZRoTB](https://openreview.net/forum?id=V7pT2ZRoTB)  
 **代码**: 随论文附补充材料（DiffIntersort，无独立公开 repo 链接）  
 **领域**: 因果推断 / 因果发现理论  
-**关键词**: 因果发现, 假阴率(FNR), 偏差集中不等式, 随机图模型, 干预实验设计
+**关键词**: 因果发现, 假阴率(FNR), 偏差集中不等式, 随机图模型, 干预实验设计  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/](https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/)  
 
 ## 一句话总结
 这篇论文给"用随机单变量干预做因果定向"这件事，第一次推出了**有限维度的偏差集中界**（不是渐近一致性、也不是最坏情况界）：在稀疏 Erdős–Rényi 与广义 Barabási–Albert 随机图上，定向错误的假阴率（FNR）会随维度 $d$ 增大而**越来越集中、甚至消失**，从而证明"高维 + 度数重尾异质"这两个常被当作障碍的性质，反而能内在地正则化因果发现。

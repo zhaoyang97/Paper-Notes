@@ -13,6 +13,9 @@ tags:
   - "verifier guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Scaling of Diffusion Models Through Classical Search
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型推理时缩放 / 决策规划  
 **关键词**: inference-time scaling, diffusion models, tree search (BFS/DFS), Langevin MCMC, verifier guidance  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/)  
 
 ## 一句话总结
 把经典 AI 搜索（BFS/DFS 全局树搜索 + 退火 Langevin MCMC 局部搜索）系统性地搬到扩散模型推理阶段，首次将"局部搜索"与"全局搜索"两个维度联合缩放，在图像生成、长程规划、离线 RL 上同时刷新效率—性能的 Pareto 前沿。

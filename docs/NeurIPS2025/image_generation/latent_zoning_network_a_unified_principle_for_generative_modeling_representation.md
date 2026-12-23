@@ -13,13 +13,17 @@ tags:
   - "生成-分类联合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Zoning Network: A Unified Principle for Generative Modeling, Representation Learning, and Classification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15591](https://arxiv.org/abs/2509.15591)  
 **代码**: [GitHub](https://github.com/microsoft/latent-zoning-networks)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 统一框架, 潜在空间分区, 流匹配, 表征学习, 生成-分类联合
+**关键词**: 统一框架, 潜在空间分区, 流匹配, 表征学习, 生成-分类联合  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/](https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/)  
 
 ## 一句话总结
 提出 Latent Zoning Network (LZN)——一种通过共享高斯潜在空间将生成建模、表征学习和分类统一在同一框架下的方法，每种数据类型配备编码器-解码器对将样本映射到不相交的潜在区域，仅依赖"潜在计算"和"潜在对齐"两个原子操作即可支持多种 ML 任务，并在 CIFAR10 上将无条件生成 FID 从 2.76 降至 2.59，在 ImageNet 线性分类上超越 SimCLR。

@@ -14,6 +14,9 @@ tags:
   - "神经网络验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAME: Formal Abstract Minimal Explanation for Neural Networks
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: DECOMON (https://github.com/airbus/decomon)，论文未单独放出 FAME 仓库  
 **领域**: 形式化可解释性 / 可证明溯因解释  
 **关键词**: 溯因解释 (AXp)、形式化 XAI、抽象解释、LiRPA/CROWN、扰动域、神经网络验证  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/](https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/)  
 
 ## 一句话总结
 FAME 把"溯因解释"建立在抽象解释之上，用 LiRPA 边界一次性证明并剔除一整批无关特征，从而摆脱了传统形式化 XAI 必须依赖"特征遍历顺序"的瓶颈，首次把可证明的最小解释扩展到 ResNet 这类大网络。

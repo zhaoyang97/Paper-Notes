@@ -13,13 +13,17 @@ tags:
   - "Lean4"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BFS-Prover: Scalable Best-First Tree Search for LLM-Based Automatic Theorem Proving
 
 **会议**: ACL 2025  
 **arXiv**: [2502.03438](https://arxiv.org/abs/2502.03438)  
 **代码**: [https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B](https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B)  
 **领域**: LLM/NLP  
-**关键词**: 自动定理证明、最佳优先搜索、专家迭代、DPO、Lean4
+**关键词**: 自动定理证明、最佳优先搜索、专家迭代、DPO、Lean4  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/](https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/)  
 
 ## 一句话总结
 本文挑战了"自动定理证明需要复杂搜索方法（如MCTS或价值函数）"的传统认知，提出BFS-Prover系统，通过三项关键创新（数据过滤的专家迭代、基于编译器反馈的DPO、长度归一化）将简单的最佳优先搜索（BFS）扩展为高性能的定理证明器，在MiniF2F测试集上达到72.95%的SOTA成绩。

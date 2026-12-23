@@ -13,13 +13,17 @@ tags:
   - "有监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Underperform Graph-Based Parsers on Supervised Relation Extraction for Complex Graphs
 
 **会议**: ACL 2026  
 **arXiv**: [2604.08752](https://arxiv.org/abs/2604.08752)  
 **代码**: 无  
 **领域**: 信息抽取 / 关系抽取  
-**关键词**: 关系抽取, 图解析器, LLM局限性, 语言图复杂度, 有监督学习
+**关键词**: 关系抽取, 图解析器, LLM局限性, 语言图复杂度, 有监督学习  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/](https://papernotes.org/ACL2026/graph_learning/llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/)  
 
 ## 一句话总结
 

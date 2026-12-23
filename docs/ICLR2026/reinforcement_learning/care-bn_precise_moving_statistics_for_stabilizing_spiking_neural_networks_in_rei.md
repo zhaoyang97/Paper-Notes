@@ -13,13 +13,17 @@ tags:
   - "置信度自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaRe-BN: Precise Moving Statistics for Stabilizing Spiking Neural Networks in Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AaZVrbElhC](https://openreview.net/forum?id=AaZVrbElhC)  
 **代码**: https://github.com/xuzijie32/CaRe-BN  
 **领域**: 强化学习 / 脉冲神经网络 / 批归一化  
-**关键词**: 脉冲神经网络, 在线强化学习, 批归一化, 移动统计量, 置信度自适应
+**关键词**: 脉冲神经网络, 在线强化学习, 批归一化, 移动统计量, 置信度自适应  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/](https://papernotes.org/ICLR2026/reinforcement_learning/care-bn_precise_moving_statistics_for_stabilizing_spiking_neural_networks_in_rei/)  
 
 ## 一句话总结
 针对脉冲神经网络（SNN）在在线 RL 中因 BN 移动统计量估计不准而训练不稳的问题，本文提出 CaRe-BN：用「置信度自适应更新」（Kalman 式加权）实时低方差地估计 BN 统计量，再用「周期性重校准」（从 replay buffer 重采样大批量）纠偏，使 SNN 智能体在 Atari/MuJoCo 上性能提升最高 22.6%，甚至反超对应 ANN 5.9%，且推理零额外开销。

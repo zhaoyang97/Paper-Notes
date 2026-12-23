@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEdit: Iterative Draft Editing for Speculative Decoding
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38510](https://arxiv.org/abs/2609.38510)  
 **OpenReview**: [https://openreview.net/forum?id=eC6P6sHuT2](https://openreview.net/forum?id=eC6P6sHuT2)  
 **领域**: LLM效率  
-**关键词**: 推测解码, 扩散草稿模型, 迭代编辑, 双向注意力, 推理加速
+**关键词**: 推测解码, 扩散草稿模型, 迭代编辑, 双向注意力, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/](https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/)  
 
 ## 一句话总结
 DEdit 将并行扩散草稿模型改造为可迭代执行的双向编辑器，并通过置信度混合训练策略 ProposalMix 教会模型利用后续正确草稿上下文修复早期错误，在 Qwen3-4B 和 Qwen3-8B 上分别达到 5.72× 和 5.97× 的贪心解码加速比。

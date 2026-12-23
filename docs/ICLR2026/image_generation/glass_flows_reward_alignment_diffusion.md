@@ -15,13 +15,17 @@ tags:
   - "inference-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLASS Flows: Efficient Inference for Reward Alignment of Flow and Diffusion Models
 
 **会议**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=vH7OAPZ2dR](https://openreview.net/forum?id=vH7OAPZ2dR)  
 **代码**: 有  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: flow matching, diffusion models, reward alignment, Feynman-Kac steering, GLASS, stochastic transitions, inference-time scaling
+**关键词**: flow matching, diffusion models, reward alignment, Feynman-Kac steering, GLASS, stochastic transitions, inference-time scaling  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/](https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/)  
 
 ## 一句话总结
 提出 GLASS (Gaussian Latent Sufficient Statistic) Flows——一种"流模型中的流模型"新采样范式，通过高斯充分统计量重参数化将随机马尔可夫转移 $p_{t'|t}(x_{t'} | x_t)$ 重铸为内部 ODE 求解问题（复用预训练去噪器，无需重训），在无需权衡 ODE 效率和 SDE 随机性的条件下实现 Feynman-Kac Steering，在 FLUX 文生图模型上一致超越 Best-of-N ODE 基线，刷新推理时奖励对齐 SOTA。

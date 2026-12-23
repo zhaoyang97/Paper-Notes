@@ -13,13 +13,17 @@ tags:
   - "半球偏侧化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Large Language Models Think Like the Brain? Sentence-Level Evidences from Layer-Wise Embeddings and fMRI
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.22563](https://arxiv.org/abs/2505.22563)  
 **代码**: [https://github.com/Lucasuuu02/LLM4Brain](https://github.com/Lucasuuu02/LLM4Brain)  
 **领域**: Cognitive Neuroscience / NLP  
-**关键词**: LLM与大脑对齐, fMRI, 句子级语义理解, 层级表示, 半球偏侧化
+**关键词**: LLM与大脑对齐, fMRI, 句子级语义理解, 层级表示, 半球偏侧化  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/](https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/)  
 
 ## 一句话总结
 本文通过对比14个公开LLM的逐层表示与人类被试听自然叙事时的fMRI数据，在句子级别系统地研究了LLM与人脑语言处理的对齐程度，发现中间层最对齐、指令微调显著增强对齐、且存在与经典神经语言学理论一致的半球偏侧化模式。

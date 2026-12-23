@@ -13,13 +13,17 @@ tags:
   - "不受限攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-based Adversarial Attack: a Probabilistic Perspective
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SoVgrFEgWt](https://openreview.net/forum?id=SoVgrFEgWt)  
 **代码**: https://github.com/andiac/ConceptAdv  
 **领域**: 安全  
-**关键词**: 对抗攻击, 概率视角, 概念分布, 扩散模型, 不受限攻击
+**关键词**: 对抗攻击, 概率视角, 概念分布, 扩散模型, 不受限攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/](https://papernotes.org/ICLR2026/llm_safety/concept-based_adversarial_attack_a_probabilistic_perspective/)  
 
 ## 一句话总结
 把对抗攻击从"扰动单张图像"升级为"扰动整个概念分布"——用扩散生成模型把一只特定柯基的多姿态多视角图像拟合成一个概念分布，再从这个概念分布与受害分类器分布的乘积里采样，生成既保留原概念身份、又能高成功率骗过分类器的对抗样本（白盒定向攻击成功率从 ProbAttack 的 59% 提到 98%）。

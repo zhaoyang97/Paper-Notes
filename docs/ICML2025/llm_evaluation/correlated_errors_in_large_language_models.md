@@ -13,13 +13,17 @@ tags:
   - "劳动力市场"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correlated Errors in Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.07962](https://arxiv.org/abs/2506.07962)  
 **代码**: [https://github.com/nikhgarg/llm_correlated_errors_public/](https://github.com/nikhgarg/llm_correlated_errors_public/)  
 **领域**: LLM评测  
-**关键词**: LLM相关性, 算法同质化, 错误一致性, LLM-as-Judge, 劳动力市场
+**关键词**: LLM相关性, 算法同质化, 错误一致性, LLM-as-Judge, 劳动力市场  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/](https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/)  
 
 ## 一句话总结
 本文通过对超过350个LLM的大规模实证分析，发现不同LLM之间存在高度相关的错误模式——在两个模型都出错时约60%的情况下会选择同一个错误答案，且越准确的模型相关性越高；进而研究了这种相关性对LLM-as-Judge评估和招聘市场的下游影响。

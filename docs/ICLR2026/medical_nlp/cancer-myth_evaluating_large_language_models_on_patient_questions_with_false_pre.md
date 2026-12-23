@@ -13,13 +13,17 @@ tags:
   - "医疗基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cancer-Myth: Evaluating Large Language Models on Patient Questions with False Presuppositions
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fOXLhZIaUj](https://openreview.net/forum?id=fOXLhZIaUj)  
 **代码**: https://github.com/Bill1235813/cancer-myth  
 **领域**: 医疗 NLP / LLM 评测  
-**关键词**: 癌症患者问答, 错误前提, LLM 安全, 对抗数据集, 医疗基准
+**关键词**: 癌症患者问答, 错误前提, LLM 安全, 对抗数据集, 医疗基准  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/](https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/)  
 
 ## 一句话总结
 本文构建了 Cancer-Myth——一个由肿瘤血液科医生核验、含 585 个"带错误前提"癌症患者问题的对抗数据集，发现包括 GPT-5、Gemini-2.5-Pro、Claude-4-Sonnet 在内的所有前沿 LLM 纠正错误前提的成功率都不超过 43%，且加防范性提示等缓解手段会在"无错误前提"问题上引发大量误纠正、并拖累其他医疗基准，揭示了医疗 LLM 在患者沟通安全上的关键缺口。

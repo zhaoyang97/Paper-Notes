@@ -13,13 +13,17 @@ tags:
   - "数据中心 AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Tuning for Large Language Models: A Data-Centric Lens on Alignment Data Pipelines
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.26442](https://arxiv.org/abs/2605.26442)  
 **代码**: 无公开代码 / 不适用（综述论文）  
 **领域**: LLM 对齐 / 对齐数据管线  
-**关键词**: 对齐调优、偏好数据、RLHF、DPO、数据中心 AI
+**关键词**: 对齐调优、偏好数据、RLHF、DPO、数据中心 AI  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/](https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/)  
 
 ## 一句话总结
 这篇论文把 LLM alignment tuning 重新解释为一个动态的数据管线设计问题：模型最终学到什么，不只取决于 PPO、DPO、GRPO 这类优化算法，更取决于候选回答如何生成、偏好如何评估、偏好信号又如何实例化为训练目标。

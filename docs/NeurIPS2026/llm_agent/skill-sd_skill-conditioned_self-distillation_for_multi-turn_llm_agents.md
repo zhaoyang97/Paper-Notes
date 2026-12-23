@@ -13,13 +13,17 @@ tags:
   - "特权信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.10674](https://arxiv.org/abs/2604.10674)  
 **代码**: [https://skill-sd.github.io](https://skill-sd.github.io)  
 **领域**: 大语言模型智能体  
-**关键词**: 多轮智能体, 自我蒸馏, 强化学习, GRPO, 特权信息
+**关键词**: 多轮智能体, 自我蒸馏, 强化学习, GRPO, 特权信息  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/)  
 
 ## 一句话总结
 针对多轮大模型智能体在稀疏奖励下探索低效、多解任务难以提供固定特权监督的问题，Skill-SD 将智能体自身交互轨迹异步提炼为高层技能并仅提供给动态同步的教师模型，借助推导出的重要性加权反向 KL 散度损失实现无偏 token 级自蒸馏，在保持学生端零检索依赖的同时大幅提升规划与工具调用性能。

@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "My life is miserable, have to sign 500 autographs everyday": Exposing Humblebragging, the Brags in Disguise
 
 **会议**: ACL 2025  
 **arXiv**: [2412.20057](https://arxiv.org/abs/2412.20057)  
 **代码**: [有 (GitHub)](https://github.com/SharathHN/HB-24)  
 **领域**: 其他  
-**关键词**: Humblebragging, 文本分类, 讽刺检测, 合成数据, LLM
+**关键词**: Humblebragging, 文本分类, 讽刺检测, 合成数据, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/](https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/)  
 
 ## 一句话总结
 

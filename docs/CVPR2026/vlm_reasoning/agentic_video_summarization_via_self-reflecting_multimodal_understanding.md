@@ -13,13 +13,17 @@ tags:
   - "重要性打分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Video Summarization via Self-Reflecting Multimodal Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 视频摘要, 智能体工作流, MLLM, 自反思, 重要性打分
+**关键词**: 视频摘要, 智能体工作流, MLLM, 自反思, 重要性打分  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/](https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/)  
 
 ## 一句话总结
 把视频摘要从"一次性回归每帧重要性分数"改写成一个由 Summarizer / Verifier / Reflector 三个 MLLM 智能体组成的"预测—验证—反思"闭环工作流，让模型像人一样自我修正、找回被漏掉的关键帧，在 SumMe / TVSum 上的 Kendall's τ、Spearman's ρ 全面超过此前 SOTA。

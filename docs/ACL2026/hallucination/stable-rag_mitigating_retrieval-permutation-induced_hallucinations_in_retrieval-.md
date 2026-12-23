@@ -13,13 +13,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.02993](https://arxiv.org/abs/2601.02993)  
 **代码**: [GitHub](https://github.com/zqc1023/Stable-RAG)  
 **领域**: 幻觉检测  
-**关键词**: 检索增强生成, 排列敏感性, 幻觉, 隐状态聚类, 偏好对齐
+**关键词**: 检索增强生成, 排列敏感性, 幻觉, 隐状态聚类, 偏好对齐  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/](https://papernotes.org/ACL2026/hallucination/stable-rag_mitigating_retrieval-permutation-induced_hallucinations_in_retrieval-/)  
 
 ## 一句话总结
 

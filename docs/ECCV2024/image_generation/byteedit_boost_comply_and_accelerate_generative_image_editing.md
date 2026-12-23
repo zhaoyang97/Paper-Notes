@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ByteEdit: Boost, Comply and Accelerate Generative Image Editing
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.04860](https://arxiv.org/abs/2404.04860)  
 **代码**: 无（字节跳动内部系统）  
 **领域**: 图像生成  
-**关键词**: 图像编辑, 反馈学习, 奖励模型, 对抗训练, 推理加速
+**关键词**: 图像编辑, 反馈学习, 奖励模型, 对抗训练, 推理加速  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/](https://papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)  
 
 ## 一句话总结
 

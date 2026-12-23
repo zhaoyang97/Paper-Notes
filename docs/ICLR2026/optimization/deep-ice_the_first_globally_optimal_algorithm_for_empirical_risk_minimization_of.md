@@ -15,6 +15,9 @@ tags:
   - "精确训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep-ICE: The First Globally Optimal Algorithm for Minimizing 0–1 Loss in Two-Layer ReLU and Maxout Networks
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/XiHegrt/DeepICE-algorithm-artifacts](https://github.com/XiHegrt/DeepICE-algorithm-artifacts)  
 **领域**: 学习理论 / 组合优化 / 精确算法  
 **关键词**: 全局最优 ERM, 0-1 损失, 两层网络, ReLU/Maxout, 构造式算法, fusion law, 精确训练  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/](https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/)  
 
 ## 一句话总结
 本文用构造式算法学（list homomorphism + fusion law）推导出第一个对两层 ReLU/Maxout 网络在 **0-1 损失**下做经验风险最小化（ERM）的**全局最优算法 Deep-ICE**，最坏复杂度约 $O(N D^{K+1})$，并在 11 个 UCI 数据集上用配套的 coreset 启发式做到了比 SVM 和梯度下降训练的 MLP 更高的训练与测试精度。

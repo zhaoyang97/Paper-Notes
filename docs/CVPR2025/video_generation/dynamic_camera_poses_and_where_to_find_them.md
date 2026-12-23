@@ -13,13 +13,17 @@ tags:
   - "点跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Camera Poses and Where to Find Them
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.17788](https://arxiv.org/abs/2504.17788)  
 **代码**: [https://research.nvidia.com/labs/dir/dynpose-100k](https://research.nvidia.com/labs/dir/dynpose-100k)  
 **领域**: 视频生成  
-**关键词**: 动态相机位姿, 大规模数据集, 视频过滤, 结构光恢复, 点跟踪
+**关键词**: 动态相机位姿, 大规模数据集, 视频过滤, 结构光恢复, 点跟踪  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/](https://papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/)  
 
 ## 一句话总结
 

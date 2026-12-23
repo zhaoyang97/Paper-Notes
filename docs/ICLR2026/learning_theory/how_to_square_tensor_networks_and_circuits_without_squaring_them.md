@@ -15,6 +15,9 @@ tags:
   - "Born machine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Square Tensor Networks and Circuits Without Squaring Them
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 已开源（论文 Reproducibility Statement 中提供）  
 **领域**: 学习理论 / 概率电路 / 张量网络  
 **关键词**: 平方概率电路, 张量网络, 正交性, 酉参数化, 边缘化, Born machine  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/](https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/)  
 
 ## 一句话总结
 通过把张量网络规范形式（canonical form）中的"正交性"和电路中的"确定性"（determinism）统一成一族新的电路结构性质（正交性 / 酉性），让平方概率电路（squared PC）的归一化与边缘化从 $O(|c|^2)$ 降到 $O(|c|)$，并且首次让"非结构可分解"的平方电路也能高效边缘化——而无需真正把电路平方展开。

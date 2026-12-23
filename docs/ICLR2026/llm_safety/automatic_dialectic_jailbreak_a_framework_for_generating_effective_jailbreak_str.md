@@ -13,13 +13,17 @@ tags:
   - "Pareto-Nash 均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Dialectic Jailbreak: A Framework for Generating Effective Jailbreak Strategies
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ilnKzaQSCh](https://openreview.net/forum?id=ilnKzaQSCh)  
 **代码**: https://github.com/johnston1yu/ADJ  
 **领域**: LLM 安全 / 越狱攻击  
-**关键词**: 越狱攻击, 黑格尔辩证法, Stackelberg 多目标博弈, Haar 小波, Pareto-Nash 均衡
+**关键词**: 越狱攻击, 黑格尔辩证法, Stackelberg 多目标博弈, Haar 小波, Pareto-Nash 均衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/](https://papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/)  
 
 ## 一句话总结
 ADJ 把对大模型的越狱攻击建模成攻击者与防御者之间一场「黑格尔辩证式辩论」的 Stackelberg 多目标博弈，通过正题—反题—合题的迭代逼出多样且抗防御的越狱策略，并用 Haar 小波把梯度投到 Hilbert 空间里求公共下降方向、配 Armijo 线搜索收敛到 Pareto–Nash 均衡，在 AdvBench / HarmBench 上 ASR 与 Harmful Score 全面超过 GCG、PAIR、AutoDAN-turbo 等基线。

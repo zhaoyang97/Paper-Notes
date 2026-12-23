@@ -13,13 +13,17 @@ tags:
   - "HJB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direction-Conditioned Policies via Compositional Subgoal Scoring for Online Goal-Conditioned Reinforcement Learning
 
 **会议**: ICML2026  
 **arXiv**: [2606.16515](https://arxiv.org/abs/2606.16515)  
 **代码**: 基于 JaxGCRL（Bortkiewicz et al., 2024）实现  
 **领域**: 强化学习 / 目标条件 RL  
-**关键词**: 目标条件强化学习, 对比强化学习, 方向条件, 子目标打分, HJB
+**关键词**: 目标条件强化学习, 对比强化学习, 方向条件, 子目标打分, HJB  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/](https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/)  
 
 ## 一句话总结
 本文提出 DCP（Direction-Conditioned Policies），把在线目标条件 RL 里"actor 直接吃原始目标坐标"换成"actor 吃学到的表示空间里指向目标的单位方向 + 模长"，并用一个从历史访问状态里选子目标的打分规则在训练早期稳定这个方向，在九个导航/操作环境上多数指标超过对比 RL（CRL）。

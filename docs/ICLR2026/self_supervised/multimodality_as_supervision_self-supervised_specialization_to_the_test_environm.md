@@ -12,6 +12,9 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodality as Supervision: Self-Supervised Specialization to the Test Environment via Multimodality
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://tst-vision.epfl.ch](https://tst-vision.epfl.ch)  
 **领域**: 自监督表示学习 / 多模态学习  
 **关键词**: cross-modal learning, self-supervised pre-training, test-space specialization, multimodal masked modeling, knowledge distillation  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/](https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/)  
 
 ## 一句话总结
 把"预训练数据全部来自部署环境本身"当成一个沙盒，提出 Test-Space Training（TST）：只在单一测试空间里采集多模态数据并做跨模态自监督预训练，结果在该空间内的分割/检测/描述任务上反超用互联网级数据训练的通用模型（DINOv2、CLIP、4M-21）。

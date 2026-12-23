@@ -14,13 +14,17 @@ tags:
   - "CT-FlowBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CT-Flow: Orchestrating CT Interpretation Workflow with Model Context Protocol Servers
 
 **会议**: ACL 2026  
 **arXiv**: [2603.00123](https://arxiv.org/abs/2603.00123)  
 **代码**: 暂未公开（论文承诺将放出 CT-FlowBench）  
 **领域**: 医学NLP  
-**关键词**: CT 解释、MCP、Agentic LVLM、ReAct、工具编排、CT-FlowBench
+**关键词**: CT 解释、MCP、Agentic LVLM、ReAct、工具编排、CT-FlowBench  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/](https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/)  
 
 ## 一句话总结
 作者把 3D CT 解读重新建模成"放射科医生用工具迭代探查"的智能体任务，用 Model Context Protocol（MCP）暴露 Data Ingestion / Global Navigation / Detailed Observation / Advanced Analysis 四类工具，构造 2000+300 条可执行轨迹的 CT-FlowBench，并 SFT 出 CT-Flow-8B：在 3D-RAD 上达到 69.46% ACC，比纯切片基线提升 +22.46%，工具调用名称错误率仅 0.007/case。

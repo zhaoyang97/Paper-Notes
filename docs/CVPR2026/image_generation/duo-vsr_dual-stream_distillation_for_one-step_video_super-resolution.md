@@ -13,13 +13,17 @@ tags:
   - "分布匹配蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUO-VSR: Dual-Stream Distillation for One-Step Video Super-Resolution
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22271](https://arxiv.org/abs/2603.22271)  
 **代码**: [https://cszy98.github.io/DUO-VSR/](https://cszy98.github.io/DUO-VSR/)  
 **领域**: 图像生成 / 视频超分  
-**关键词**: 视频超分辨率, 扩散蒸馏, 单步生成, GAN, 分布匹配蒸馏
+**关键词**: 视频超分辨率, 扩散蒸馏, 单步生成, GAN, 分布匹配蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/](https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/)  
 
 ## 一句话总结
 提出 DUO-VSR 三阶段蒸馏框架，通过渐进引导蒸馏初始化 + 双流蒸馏（DMD + RFS-GAN 联合优化）+ 偏好引导精调，将多步视频超分模型压缩为单步生成器，实现约 50× 加速且超越先前单步 VSR 方法的视觉质量。

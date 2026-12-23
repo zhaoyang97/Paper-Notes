@@ -13,13 +13,17 @@ tags:
   - "DETR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuDETR: Rethinking Detection Transformers with Denoising Diffusion Process
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nkp4LdWDOr](https://openreview.net/forum?id=nkp4LdWDOr)  
 **代码**: https://mbadran2000.github.io/DiffuDETR  
 **领域**: 目标检测  
-**关键词**: 检测 Transformer、去噪扩散、查询初始化、参考点、DETR
+**关键词**: 检测 Transformer、去噪扩散、查询初始化、参考点、DETR  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/](https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/)  
 
 ## 一句话总结
 DiffuDETR 把目标检测重新表述为「以图像和一组带噪参考点为条件的物体查询生成任务」，用去噪扩散训练让 DETR 解码器学会从高斯噪声里把查询的参考点逐步去噪成精确目标位置，在 COCO / LVIS / V3Det 上一致超过 Deformable DETR、DINO 等基线，且推理只需多跑几次解码器、几乎不增加计算量。

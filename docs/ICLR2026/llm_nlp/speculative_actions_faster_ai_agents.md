@@ -13,6 +13,9 @@ tags:
   - "MDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Actions: A Lossless Framework for Faster AI Agents
 
 **会议**: ICLR 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 其他  
 **关键词**: speculative execution, AI agents, latency reduction, lossless acceleration, MDP  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/](https://papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/)  
 
 ## 一句话总结
 借鉴 CPU 推测执行和 LLM 推测解码的思想，提出 Speculative Actions 框架：在慢速 Actor（大模型）计算时用快速 Speculator（小模型）预测未来动作并预执行，匹配时跳过等待实现无损加速，在 Chess/电商/问答等场景实现 15-30% 延迟降低，置信度动态分支策略用 40% 更少 token 达到近似 3 条推测的加速效果。

@@ -13,13 +13,17 @@ tags:
   - "语义编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMGTex: One-stage Multi-style Facial Texture Reconstruction without Geometry Guidance
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.25778](https://arxiv.org/abs/2605.25778)  
 **代码**: https://github.com/xxx (待发布)  
 **领域**: 人体理解  
-**关键词**: 面部纹理重建, UV纹理, 无几何先验, 扩散Transformer, 语义编辑
+**关键词**: 面部纹理重建, UV纹理, 无几何先验, 扩散Transformer, 语义编辑  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/](https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/)  
 
 ## 一句话总结
 OMGTex 用一个 DiT 扩散模型把任意风格的人脸图像**直接**映射成可编辑的 UV 纹理，靠推理阶段的「梯度引导对齐」修正 UV 结构错位、靠对 attention 块的语义归因实现分区编辑，全程**不依赖 3D 几何先验**，对遮挡和风格化输入鲁棒，单图 7 秒重建并在 LPFF/CANVAS 上达到 SOTA。

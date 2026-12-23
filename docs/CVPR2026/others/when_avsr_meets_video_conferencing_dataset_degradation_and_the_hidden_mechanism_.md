@@ -12,13 +12,17 @@ tags:
   - "语音增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When AVSR Meets Video Conferencing: Dataset, Degradation, and the Hidden Mechanism Behind Performance Collapse
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_When_AVSR_Meets_Video_Conferencing_Dataset_Degradation_and_the_Hidden_CVPR_2026_paper.html)  
 **代码/数据**: https://huggingface.co/datasets/nccm2p2/MLD-VC  
 **领域**: 音视频语音识别 / 数据集与分析  
-**关键词**: AVSR、视频会议、Lombard 效应、共振峰漂移、语音增强
+**关键词**: AVSR、视频会议、Lombard 效应、共振峰漂移、语音增强  
+**网页版**: [https://papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/](https://papernotes.org/CVPR2026/others/when_avsr_meets_video_conferencing_dataset_degradation_and_the_hidden_mechanism_/)  
 
 ## 一句话总结
 作者第一次系统测了主流音视频语音识别（AVSR）模型在真实视频会议（VC）里的表现，发现错误率从 0.93%/0.56% 暴涨到 33% 级别，进而造了首个面向 VC 的多模态数据集 MLD-VC（31 人、22.79 小时、4 平台、显式注入 Lombard 效应），并通过解构传输流水线揪出"语音增强算法把 F1/F2 共振峰整体抬高"才是性能崩塌的隐藏元凶；在 MLD-VC 上微调可平均降 17.5% CER。

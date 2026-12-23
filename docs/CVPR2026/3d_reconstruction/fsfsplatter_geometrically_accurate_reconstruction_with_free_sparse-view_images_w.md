@@ -13,13 +13,17 @@ tags:
   - "前馈初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSFSplatter: Geometrically Accurate Reconstruction with Free Sparse-view Images within 2 minutes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FSFSplatter_Geometrically_Accurate_Reconstruction_with_Free_Sparse-view_Images_within_2_CVPR_2026_paper.html)  
 **代码**: https://github.com/Zhaoyibinn/FSFSplatter  
 **领域**: 重建与渲染  
-**关键词**: 稀疏视角重建, 3D高斯泼溅, 表面重建, 无位姿重建, 前馈初始化
+**关键词**: 稀疏视角重建, 3D高斯泼溅, 表面重建, 无位姿重建, 前馈初始化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/](https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/)  
 
 ## 一句话总结
 FSFSplatter 用一个大型多视角 Transformer 一次前馈就把 3 张无标定稀疏图像变成稠密、几何一致的 2D 高斯场景并同时估计相机参数，再用基于贡献度的剪枝 + 深度/多视角特征监督的几何增强优化，在 2 分钟内得到既准又能渲染的表面，DTU/Replica/BlendedMVS 上表面误差最少降 28%、NVS 误差最少降 46%。

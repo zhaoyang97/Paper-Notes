@@ -13,13 +13,17 @@ tags:
   - "Gromov-Wasserstein"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's a (Blind) Match! Towards Vision-Language Correspondence without Parallel Data
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.24129](https://arxiv.org/abs/2503.24129)  
 **代码**: [https://dominik-schnaus.github.io/itsamatch](https://dominik-schnaus.github.io/itsamatch) (有项目页)  
 **领域**: 多模态VLM  
-**关键词**: 无监督对齐、二次分配问题、视觉-语言匹配、Platonic表示假说、Gromov-Wasserstein
+**关键词**: 无监督对齐、二次分配问题、视觉-语言匹配、Platonic表示假说、Gromov-Wasserstein  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/](https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/)  
 
 ## 一句话总结
 

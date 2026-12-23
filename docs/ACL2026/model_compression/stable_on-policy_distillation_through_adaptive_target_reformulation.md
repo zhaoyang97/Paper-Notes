@@ -13,13 +13,17 @@ tags:
   - "目标重构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable On-Policy Distillation through Adaptive Target Reformulation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.07155](https://arxiv.org/abs/2601.07155)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 知识蒸馏, On-policy蒸馏, 梯度稳定性, KL散度, 目标重构
+**关键词**: 知识蒸馏, On-policy蒸馏, 梯度稳定性, KL散度, 目标重构  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/](https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/)  
 
 ## 一句话总结
 

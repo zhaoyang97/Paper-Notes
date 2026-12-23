@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAND-Math: Using LLMs to Generate Novel, Difficult and Useful Mathematics Questions and Answers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.20527](https://arxiv.org/abs/2507.20527)  
 **代码**: [HuggingFace Dataset](https://huggingface.co/datasets/amd/SAND-MATH)  
 **领域**: 音频/语音 (LLM数学推理)  
-**关键词**: 数学推理, 合成数据, Difficulty Hiking, 数据质量, 后训练
+**关键词**: 数学推理, 合成数据, Difficulty Hiking, 数据质量, 后训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/](https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/)  
 
 ## 一句话总结
 

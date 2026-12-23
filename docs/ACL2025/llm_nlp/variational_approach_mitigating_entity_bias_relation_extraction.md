@@ -13,13 +13,17 @@ tags:
   - "去偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Variational Approach for Mitigating Entity Bias in Relation Extraction
 
 **会议**: ACL 2025  
 **arXiv**: [2506.11381](https://arxiv.org/abs/2506.11381)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: 关系抽取, 实体偏差, 变分信息瓶颈, VIB, 去偏差
+**关键词**: 关系抽取, 实体偏差, 变分信息瓶颈, VIB, 去偏差  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/](https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/)  
 
 ## 一句话总结
 提出将变分信息瓶颈(VIB)应用于关系抽取中的实体去偏，通过将实体映射到概率分布 $\mathcal{N}(\mu, \sigma)$ 来压缩实体特定信息同时保留任务相关特征，方差 $\sigma^2$ 可量化模型对实体vs上下文的依赖程度，在TACRED、REFinD、BioRED三个域的ID和OOD设置上均达到SOTA。

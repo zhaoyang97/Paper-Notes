@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADAR: VQ-VAE Decoder of VAR is a Good Student for Restoring Against Degradation by Acceleration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RADAR_VQ-VAE_Decoder_of_VAR_is_a_Good_Student_for_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 视觉自回归生成 / 推理加速  
-**关键词**: VAR 加速, 注意力掩码, 知识蒸馏, VQ-VAE 解码器, LoRA
+**关键词**: VAR 加速, 注意力掩码, 知识蒸馏, VQ-VAE 解码器, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/](https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/)  
 
 ## 一句话总结
 针对视觉自回归（VAR）模型加速后隐表示退化、图像质量下降的问题，本文提出两段式框架 RADAR：先用语义代价感知掩码（SCA-Mask）把注意力剪枝转成"预算约束下保留最多语义信息"的优化问题，再用后加速适配（PAA）——只给 VQ-VAE 解码器挂一个 LoRA、用未加速分支做教师做内部知识蒸馏，把退化的隐表示重新还原成高保真图像；在 ImageNet-1K 上实现约 1.6–1.9× 提速且 FID 几乎无损（VAR-d20 从退化的 5.02 复原到 2.68，原始为 2.61）。

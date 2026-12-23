@@ -13,6 +13,9 @@ tags:
   - "强化学习调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARROW: An Adaptive Rollout and Routing Method for Global Weather Forecasting
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/decisionintelligence/ARROW  
 **领域**: 物理建模 / 全球天气预报 / 大气动力学  
 **关键词**: 全球天气预报, 自适应 rollout, 多时间尺度建模, Mixture-of-Experts, 强化学习调度  
+**网页版**: [https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/](https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/)  
 
 ## 一句话总结
 ARROW 把全球天气预报里的“下一步预测模型”和“长时 autoregressive rollout 策略”一起重新设计：用一个多间隔预测模型统一处理 6/12/24 小时尺度，再用 DQN 调度器根据当前天气状态自适应选择下一跳，从而在中长期预报中同时降低误差累积并保留细粒度大气变化。

@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models
 
 **会议**: ICLR2026  
 **arXiv**: [2512.08016](https://arxiv.org/abs/2512.08016)  
 **代码**: [knowledge-computing/FRIEDA](https://github.com/knowledge-computing/FRIEDA)  
 **领域**: 多模态VLM  
-**关键词**: cartographic reasoning, map VQA, spatial relations, multi-image reasoning, benchmark
+**关键词**: cartographic reasoning, map VQA, spatial relations, multi-image reasoning, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/](https://papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/)  
 
 ## 一句话总结
 

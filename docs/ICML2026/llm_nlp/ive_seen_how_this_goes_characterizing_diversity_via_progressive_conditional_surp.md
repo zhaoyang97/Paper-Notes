@@ -13,13 +13,17 @@ tags:
   - "RLHF 评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "I've Seen How This Goes"：用渐进条件惊奇度刻画 LLM 与人类写作的多样性
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01811](https://arxiv.org/abs/2606.01811)  
 **代码**: https://github.com/AMindToThink/icl-diversity (有)  
 **领域**: LLM 评估 / 多样性度量 / 信息论  
-**关键词**: 多样性度量, 条件惊奇度, 上下文学习, 模式坍缩, RLHF 评估
+**关键词**: 多样性度量, 条件惊奇度, 上下文学习, 模式坍缩, RLHF 评估  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/](https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/)  
 
 ## 一句话总结
 本文提出 $D_{Ca_n}=C\cdot a_n$ 这一无需 embedding、无需参考语料、无需人工标签的多样性度量：用一个基座模型 $\theta$ 在单次前向里读完所有响应，把"最后一条响应在已见过 $n-1$ 条之后还剩多少 per-byte 条件惊奇"乘上"响应整体的可读性"，在 McDiv 人评基准上逼近 SentBERT，并在 OLMo-2-7B 的 base→SFT→DPO→RLVR 上单调下降，准确捕捉后训练带来的模式坍缩。

@@ -14,13 +14,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interior-Point Vanishing Problem in Semidefinite Relaxations for Neural Network Verification
 
 **会议**: ICML2025  
 **arXiv**: [2506.10269](https://arxiv.org/abs/2506.10269)  
 **代码**: 未公开  
 **领域**: 神经网络验证 / 优化  
-**关键词**: SDP松弛, 神经网络验证, 内点法, 严格可行性, ReLU, 对抗鲁棒性
+**关键词**: SDP松弛, 神经网络验证, 内点法, 严格可行性, ReLU, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/](https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/)  
 
 ## 一句话总结
 

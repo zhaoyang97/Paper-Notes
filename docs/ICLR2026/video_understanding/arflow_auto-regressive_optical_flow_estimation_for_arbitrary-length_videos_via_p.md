@@ -13,6 +13,9 @@ tags:
   - "运动预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未确认  
 **领域**: 视频理解 / 光流估计  
 **关键词**: 自回归光流, 多帧光流, 长视频建模, 时序 Transformer, 运动预测  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/](https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/)  
 
 ## 一句话总结
 ARFlow 把多帧光流从“固定长度 clip 内一次性估计”改成“逐帧自回归预测下一帧光流”，用历史光流初始化当前估计、再用多步长时序预测融合短期与长期运动线索，在几乎恒定显存下提升了 Sintel、KITTI 和 Spring 等基准的光流精度。

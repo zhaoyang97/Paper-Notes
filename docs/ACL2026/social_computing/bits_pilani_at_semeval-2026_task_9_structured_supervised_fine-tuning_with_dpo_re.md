@@ -13,13 +13,17 @@ tags:
   - "Qwen2.5 / Mistral-Nemo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BITS Pilani at SemEval-2026 Task 9: Structured Supervised Fine-Tuning with DPO Refinement for Polarization Detection
 
 **会议**: ACL 2026 (SemEval workshop)  
 **arXiv**: [2604.11121](https://arxiv.org/abs/2604.11121)  
 **代码**: https://github.com/atharva7-g/POLAR-SemEval-Submission  
 **领域**: 多语言 NLP / SemEval shared task / 极化检测  
-**关键词**: 极化检测、结构化 SFT、DPO、SemEval-2026、Qwen2.5 / Mistral-Nemo
+**关键词**: 极化检测、结构化 SFT、DPO、SemEval-2026、Qwen2.5 / Mistral-Nemo  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/](https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/)  
 
 ## 一句话总结
 本文为 SemEval-2026 POLAR 极化检测任务（英文子集）提出「结构化 slot-filling SFT + DPO 偏好优化」两阶段流水线，赛中提交 Qwen2.5-7B 系统取得 0.7664 Macro-F1，赛后换 Mistral-Nemo-12B + LLM-judge 过滤的偏好对，Macro-F1 提升至 0.8162，超过 organiser baseline (0.7802)。

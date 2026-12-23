@@ -15,6 +15,9 @@ tags:
   - "紧界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Testing for Correlation Clustering: Improved Algorithms and Optimal Bounds
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 匿名 GitHub（论文中提供，正式版待确认）  
 **领域**: 学习理论 / 性质测试（Property Testing）/ 相关聚类  
 **关键词**: 相关聚类, 性质测试, 亚线性算法, 结构平衡, Janson 不等式, 紧界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/](https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/)  
 
 ## 一句话总结
 本文用「采样小子图 + Janson 不等式」的新分析框架，把判定一张带符号完全图能否（近似）完美聚类的查询复杂度从 $\tilde{O}(1/\varepsilon^7)$ 一举降到 $O(1/\varepsilon^2)$，并首次给出固定 $k$ 聚类的 $O(1/\varepsilon^4)$ 测试器和结构平衡（$k=2$）的 $\Theta(1/\varepsilon)$ 紧界。

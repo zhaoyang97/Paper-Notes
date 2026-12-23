@@ -13,13 +13,17 @@ tags:
   - "归一化层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixTTA: Low-Rank Cross-Channel Mixing for Reliable Test-Time Adaptation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.28142](https://arxiv.org/abs/2606.28142)  
 **代码**: [https://github.com/delta6189/MixTTA](https://github.com/delta6189/MixTTA)  
 **领域**: 模型压缩 / 测试时自适应  
-**关键词**: 测试时自适应, 低秩分解, 跨通道混合, 分布偏移, 归一化层
+**关键词**: 测试时自适应, 低秩分解, 跨通道混合, 分布偏移, 归一化层  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/](https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/)  
 
 ## 一句话总结
 MixTTA 在归一化层的逐通道仿射变换基础上，插入一个低秩残差跨通道混合模块，使测试时自适应（TTA）能够纠正分布偏移引起的通道间相关结构变化，配合解耦投影和谱投影两个正则手段防止对角泄露与秩一坍缩，在标准与 wild TTA 场景下即插即用地提升 Tent / EATA / SAR / DeYO / ReCAP 五大基线的精度和稳定性。

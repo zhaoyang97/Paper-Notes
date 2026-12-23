@@ -13,13 +13,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspLDP: Towards Generalizable Grasping Policy via Latent Diffusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22862](https://arxiv.org/abs/2602.22862)  
 **代码**: 有（Project Page）  
 **领域**: 机器人  
-**关键词**: 机器人抓取, 潜在扩散策略, 抓取先验, 模仿学习, 泛化
+**关键词**: 机器人抓取, 潜在扩散策略, 抓取先验, 模仿学习, 泛化  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/](https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/)  
 
 ## 一句话总结
 提出 GraspLDP，将预训练抓取检测器的 grasp pose 先验和 graspness map 视觉线索注入潜在扩散策略框架，通过 VAE 编码的动作潜空间引导和自监督重建目标，显著提升抓取精度和泛化能力。

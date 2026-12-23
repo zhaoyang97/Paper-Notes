@@ -14,13 +14,17 @@ tags:
   - "层级探测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watch Out Your Album! On the Inadvertent Privacy Memorization in Multi-Modal Large Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2503.01208](https://arxiv.org/abs/2503.01208)  
 **代码**: [https://github.com/illusionhi/ProbingPrivacy](https://github.com/illusionhi/ProbingPrivacy)  
 **领域**: AI安全  
-**关键词**: MLLM隐私, 无意记忆, 任务无关内容, 水印探测, mini-batch虚假相关, 层级探测
+**关键词**: MLLM隐私, 无意记忆, 任务无关内容, 水印探测, mini-batch虚假相关, 层级探测  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/](https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/)  
 
 ## 一句话总结
 揭示多模态大语言模型（MLLM）在微调过程中会不经意地记忆与训练任务完全无关的私密内容（如随机水印），这种记忆源于 mini-batch 内的虚假相关性，并提出基于层级探针的检测框架证明模型内部表示已编码此类信息，即使模型输出不直接显示。

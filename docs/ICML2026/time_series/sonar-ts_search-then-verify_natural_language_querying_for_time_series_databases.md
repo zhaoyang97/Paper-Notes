@@ -13,13 +13,17 @@ tags:
   - "形态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonar-TS: Search-Then-Verify Natural Language Querying for Time Series Databases
 
 **会议**: ICML 2026  
 **arXiv**: [2602.17001](https://arxiv.org/abs/2602.17001)  
 **代码**: https://github.com/Atlamtiz/Sonar-TS  
 **领域**: 时间序列 / 自然语言查询 / 神经符号系统  
-**关键词**: 时序数据库, 自然语言查询, 神经符号, Text-to-SQL, 形态检索
+**关键词**: 时序数据库, 自然语言查询, 神经符号, Text-to-SQL, 形态检索  
+**网页版**: [https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/](https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/)  
 
 ## 一句话总结
 面向"在海量时序数据库（TSDB）上用自然语言查询形态化意图"这一新问题，提出 **Sonar-TS** 神经符号框架：像主动声纳一样先用 SQL 在多尺度特征索引上"发射声波（ping）"粗筛候选窗口、再用 LLM 生成的 Python 程序"锁定（lock-on）"原始信号做精确验证（Search-Then-Verify），配套首个面向库级长历史的基准 **NLQTSBench**，在传统 Text-to-SQL 与时序大模型都失效的复杂时序查询上取得大幅领先（平均 0.61 vs 最强基线 0.16）。

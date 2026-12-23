@@ -13,13 +13,17 @@ tags:
   - "变分界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAT: Free Energy Estimators with Adaptive Transport
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.11516](https://arxiv.org/abs/2504.11516)  
 **代码**: [GitHub](https://github.com/jiajunhe98/FEAT)  
 **领域**: 计算物理 / 分子模拟  
-**关键词**: 自由能估计, 随机插值, Jarzynski 等式, Crooks 定理, 变分界
+**关键词**: 自由能估计, 随机插值, Jarzynski 等式, Crooks 定理, 变分界  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/](https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/)  
 
 ## 一句话总结
 

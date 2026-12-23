@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANGEL: Learning from Negative Samples in Biomedical Generative Entity Linking
 
 **会议**: ACL 2025  
 **arXiv**: [2408.16493](https://arxiv.org/abs/2408.16493)  
 **代码**: 无  
 **领域**: 医学NLP  
-**关键词**: biomedical entity linking, generative model, negative sampling, preference optimization, DPO
+**关键词**: biomedical entity linking, generative model, negative sampling, preference optimization, DPO  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/](https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DextER: Language-driven Dexterous Grasp Generation with Embodied Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.16046](https://arxiv.org/abs/2601.16046)  
 **代码**: https://junha-l.github.io/dexter (项目主页)  
 **领域**: 机器人 / 具身智能 / 灵巧抓取 / 视觉-语言-动作  
-**关键词**: 灵巧抓取, 具身推理, 接触预测, 自回归生成, 可控生成
+**关键词**: 灵巧抓取, 具身推理, 接触预测, 自回归生成, 可控生成  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/](https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/)  
 
 ## 一句话总结
 DextER 把"语言驱动的多指灵巧抓取"重新写成一条自回归序列——模型先生成**接触 token**（哪根手指链节碰物体表面的哪个 3D 位置），再生成抓取动作 token，用"接触推理"当作具身版的思维链中间步骤，在 DexGYS 上把成功率推到 67.14%（+3.83 p.p.），意图对齐指标 P-FID 相对前 SOTA 改善 96.4%。

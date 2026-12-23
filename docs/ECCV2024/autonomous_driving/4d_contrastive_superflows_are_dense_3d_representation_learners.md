@@ -13,6 +13,9 @@ tags:
   - "跨传感器蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D Contrastive Superflows are Dense 3D Representation Learners
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Xiangxu-0103/SuperFlow](https://github.com/Xiangxu-0103/SuperFlow)  
 **领域**: 3D视觉 / 自监督预训练 / 自动驾驶  
 **关键词**: LiDAR语义分割, 3D表示学习, 对比学习, 时空一致性, 跨传感器蒸馏  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)  
 
 ## 一句话总结
 提出SuperFlow框架，通过视图一致性对齐、稠密-稀疏一致性正则化、和基于流的时空对比学习三个模块，利用连续LiDAR-相机对建立4D预训练目标，在11个异构LiDAR数据集上全面超越了之前的Image-to-LiDAR预训练方法。

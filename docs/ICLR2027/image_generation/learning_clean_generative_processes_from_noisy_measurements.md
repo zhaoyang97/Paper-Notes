@@ -13,13 +13,17 @@ tags:
   - "跳跃过程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Clean Generative Processes from Noisy Measurements
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.42036](https://arxiv.org/abs/2610.42036)  
 **OpenReview**: [https://openreview.net/forum?id=9N6imeDiHG](https://openreview.net/forum?id=9N6imeDiHG)  
 **领域**: 图像生成  
-**关键词**: 非高斯噪声生成模型, Noise2Noise, 一致性损失, 随机定位, 跳跃过程
+**关键词**: 非高斯噪声生成模型, Noise2Noise, 一致性损失, 随机定位, 跳跃过程  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/](https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/)  
 
 ## 一句话总结
 本文直接以物理观测噪声律构造前向累积生成过程，结合 Noise2Noise 回归与沿模拟轨迹的一致性约束，在完全没有干净图像的条件下，将从含噪观测学习干净图像生成模型的能力从高斯噪声推广到泊松、二项、伽马和负二项等非高斯测量过程，并在 CIFAR-10、光子计数显微图像和合成孔径雷达数据上显著修复了超出训练信息水平后的采样退化。

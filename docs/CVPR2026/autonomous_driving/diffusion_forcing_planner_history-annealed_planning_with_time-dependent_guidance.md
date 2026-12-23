@@ -12,6 +12,9 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/diffusion_forcing_planner_history-annealed_planning_with_time-dependent_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/diffusion_forcing_planner_history-annealed_planning_with_time-dependent_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Forcing Planner: History-Annealed Planning with Time-Dependent Guidance for Autonomous Driving
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / 扩散模型  
 **关键词**: 运动规划, 扩散模型, Diffusion Forcing, 分类器无关引导, 时序一致性  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/diffusion_forcing_planner_history-annealed_planning_with_time-dependent_guidance/](https://papernotes.org/CVPR2026/autonomous_driving/diffusion_forcing_planner_history-annealed_planning_with_time-dependent_guidance/)  
 
 ## 一句话总结
 针对学习型规划器"逐帧抖动"和"照抄历史轨迹"两难，DFP 把整条轨迹切成历史/当前/未来若干 chunk、给每块独立加噪联合去噪，再在推理时用「历史退火 CFG」可控地调节历史影响强度，在 nuPlan 闭环上既稳又能随场景自适应，达到学习型基线里的 SOTA。

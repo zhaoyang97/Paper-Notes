@@ -13,13 +13,17 @@ tags:
   - "推理轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think in Parallel, Answer as One: Logit Averaging for Open-Ended Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hvit36Dyzl](https://openreview.net/forum?id=hvit36Dyzl)  
 **代码**: 无（论文承诺待上游 vLLM v1 支持稳定后开源 one-step 变体）  
 **领域**: LLM推理  
-**关键词**: 并行测试时扩展, logit 集成, 开放式推理, 多数投票, 推理轨迹
+**关键词**: 并行测试时扩展, logit 集成, 开放式推理, 多数投票, 推理轨迹  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/)  
 
 ## 一句话总结
 提出 THINKMERGE：让 LLM 并行跑 $K$ 条推理链、各自思考完后在「作答阶段」逐 token 把它们的 next-token logits 做算术平均再采样，从而把「多数投票」从封闭题扩展到代码生成、深度研究 agent 等无法定义「多数」的开放式任务，训练无关、即插即用。

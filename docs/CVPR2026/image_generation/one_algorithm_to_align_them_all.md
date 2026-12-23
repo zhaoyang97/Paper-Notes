@@ -13,13 +13,17 @@ tags:
   - "跨模态生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Algorithm to Align Them All
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pang_One_Algorithm_to_Align_Them_All_CVPR_2026_paper.html)  
 **代码**: [voyleg.github.io/atata](https://voyleg.github.io/atata/)（项目页）  
 **领域**: 图像生成 / 扩散与流模型  
-**关键词**: 结构对齐生成, Rectified Flow, 联合推理, 线段输运, 跨模态生成
+**关键词**: 结构对齐生成, Rectified Flow, 联合推理, 线段输运, 跨模态生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/](https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/)  
 
 ## 一句话总结
 提出一个只改采样循环、不改任何模型权重的通用算法，让任意在结构化隐空间上工作的 Rectified Flow 模型都能"成对联合生成"两个结构对齐的样本（同一姿态的不同物体），并在图像、视频、3D 三个模态上同时奏效，比基于 SDS 的 A3D 快一个数量级。

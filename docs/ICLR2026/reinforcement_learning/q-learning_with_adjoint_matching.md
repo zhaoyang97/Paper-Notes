@@ -13,13 +13,17 @@ tags:
   - "TD学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Learning with Adjoint Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vd4eNAdtO6](https://openreview.net/forum?id=vd4eNAdtO6)  
 **代码**: https://github.com/ColinQiyangLi/qam  
 **领域**: 强化学习 / 扩散与流策略 / 离线RL  
-**关键词**: 离线强化学习, 流策略, Adjoint Matching, 策略抽取, TD学习
+**关键词**: 离线强化学习, 流策略, Adjoint Matching, 策略抽取, TD学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/)  
 
 ## 一句话总结
 QAM 把生成建模里的 adjoint matching 技术搬进 Q-learning，用 critic 在「干净动作」上的梯度直接构造逐步监督目标来微调多步流策略，既保住流策略的表达力又避开了反传去噪链的数值不稳定，在 OGBench 50 个稀疏奖励任务上取得 44/46 的聚合分，超过所有现有基线。

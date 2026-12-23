@@ -13,13 +13,17 @@ tags:
   - "角色专业化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COACH: Collaborative Agents for Contextual Highlighting -- A Multi-Agent Framework for Sports Video Analysis
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.01853](https://arxiv.org/abs/2512.01853)  
 **代码**: [项目主页](https://aiden1020.github.io/COACH-project-page/)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、视频问答、视频摘要、结构化思维链、角色专业化
+**关键词**: 多智能体系统、视频问答、视频摘要、结构化思维链、角色专业化  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/](https://papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/)  
 
 ## 一句话总结
 

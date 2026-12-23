@@ -13,13 +13,17 @@ tags:
   - "测试时潜优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reflection Separation from a Single Image via Joint Latent Diffusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.04107](https://arxiv.org/abs/2606.04107)  
 **代码**: https://brian90709.github.io/diff-reflection-separation/ (项目页)  
 **领域**: 图像恢复 / 扩散模型 / 反射分离  
-**关键词**: 单图反射分离, 潜空间扩散, 跨层自注意力, 解耦采样, 测试时潜优化
+**关键词**: 单图反射分离, 潜空间扩散, 跨层自注意力, 解耦采样, 测试时潜优化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/](https://papernotes.org/CVPR2026/image_restoration/reflection_separation_from_a_single_image_via_joint_latent_diffusion/)  
 
 ## 一句话总结
 针对单张图在强眩光、弱反射等极端场景下难以同时还原透射层和反射层的问题，本文微调一个潜扩散模型，用统一模型加「Transmission / Reflection」提示词**同时**生成两层，配合跨层自注意力、解耦采样和测试时潜空间合成优化，在多个真实基准上把透射和反射的分离质量都刷到 SOTA（Real20 PSNR 25.32、反射层 LPIPS 从 0.52 降到 0.37）。

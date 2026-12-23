@@ -13,13 +13,17 @@ tags:
   - "高维 latent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Transformers with Representation Autoencoders
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0u1LigJaab](https://openreview.net/forum?id=0u1LigJaab)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 表示自编码器, 扩散 Transformer, 潜空间扩散, DINOv2, 高维 latent
+**关键词**: 表示自编码器, 扩散 Transformer, 潜空间扩散, DINOv2, 高维 latent  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/](https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/)  
 
 ## 一句话总结
 把潜空间扩散里沿用多年的 VAE 换成"冻结的预训练表示编码器（DINOv2 / SigLIP2 / MAE）+ 训练好的轻量 ViT 解码器"，再用三处针对高维 latent 的改造把扩散 Transformer 重新调通，最终在 ImageNet 256×256 上做到无引导 FID 1.51、带引导 1.13，收敛速度比 SiT 快 47×、比 REPA 快 16×。

@@ -14,13 +14,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAP: Segment Any 4K Panorama
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12759](https://arxiv.org/abs/2603.12759)  
 **代码**: 无  
 **领域**: 语义分割 / 全景图像  
-**关键词**: 全景图分割, SAM2, 等距柱状投影, 4K分割, 视频分割范式, 数据合成
+**关键词**: 全景图分割, SAM2, 等距柱状投影, 4K分割, 视频分割范式, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/](https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/)  
 
 ## 一句话总结
 

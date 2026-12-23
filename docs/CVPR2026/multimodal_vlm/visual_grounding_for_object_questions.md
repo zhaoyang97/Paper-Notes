@@ -13,13 +13,17 @@ tags:
   - "轻量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Grounding for Object Questions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Everaert_Visual_Grounding_for_Object_Questions_CVPR_2026_paper.html)  
 **代码**: 项目页 https://martin-ev.github.io/vgoq （EPFL × Amazon）  
 **领域**: 多模态VLM / 视觉定位  
-**关键词**: 视觉定位, 物体问题, 证据分割, 合成数据生成, 轻量模型
+**关键词**: 视觉定位, 物体问题, 证据分割, 合成数据生成, 轻量模型  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/](https://papernotes.org/CVPR2026/multimodal_vlm/visual_grounding_for_object_questions/)  
 
 ## 一句话总结
 本文提出**为物体问题做视觉定位（VGOQ）**这一新任务——不再去框"答案直接在哪"，而是定位"能支撑回答开放式抽象问题的视觉证据/上下文"；作者用两条自动数据生成流水线造出 VizWiz-VGOQ 与 ABO-VGOQ 两个基准，并训练了一个仅 1.77M 参数的轻量 CLIPSeg 风格模型，在 VGOQ 任务上超过 GLaMM/UnifiedIO/OFA 等大模型、可与同期的 Qwen3-VL 抗衡。

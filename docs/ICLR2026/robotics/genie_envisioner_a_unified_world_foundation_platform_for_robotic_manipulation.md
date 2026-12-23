@@ -14,6 +14,9 @@ tags:
   - "Cross-Embodiment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/主页**: [https://genie-envisioner.github.io](https://genie-envisioner.github.io)  
 **领域**: 机器人操作 / 世界模型 / 视频生成策略学习  
 **关键词**: World Model, Robotic Manipulation, Video Diffusion, VLA, Flow Matching, Cross-Embodiment  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/)  
 
 ## 一句话总结
 GE 把"多视角视频世界模型 (GE-Base)"和"轻量并行动作解码器 (GE-Act)"统一进一个视频生成框架，让动作分支逐块对齐地直接读取视频 DiT 的多尺度全分辨率潜表征，再配合慢-快异步推理，做到在单张 RTX 4090 上 200ms 内生成 54 步动作轨迹，并能用 1 小时遥操作数据迁移到全新机器人本体。

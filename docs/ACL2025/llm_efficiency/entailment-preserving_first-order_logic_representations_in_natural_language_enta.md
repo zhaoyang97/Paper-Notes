@@ -13,13 +13,17 @@ tags:
   - "定理证明"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entailment-Preserving First-order Logic Representations in Natural Language Entailment
 
 **会议**: ACL 2025  
 **arXiv**: [2502.16757](https://arxiv.org/abs/2502.16757)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 一阶逻辑, 自然语言蕴含, 语义解析, Learning-to-rank, 定理证明
+**关键词**: 一阶逻辑, 自然语言蕴含, 语义解析, Learning-to-rank, 定理证明  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/](https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/)  
 
 ## 一句话总结
 形式化定义了蕴含保持一阶逻辑表示（EPF）任务及无参考评价指标（EPR系列），提出迭代learning-to-rank训练方法，通过BRIO损失优化T5模型的NL→FOL翻译，使其生成的FOL表示能被自动定理证明器验证蕴含关系，在三个数据集上EPR提升1.8-2.7%、EPR@16提升17.4-20.6%。

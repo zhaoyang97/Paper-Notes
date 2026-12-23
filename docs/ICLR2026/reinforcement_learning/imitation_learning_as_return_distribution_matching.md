@@ -13,6 +13,9 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imitation Learning as Return Distribution Matching
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/filippolazzati/risk-IL  
 **领域**: 强化学习 / 模仿学习 / 风险敏感RL  
 **关键词**: 风险敏感模仿学习, 回报分布匹配, Wasserstein距离, 非Markov策略, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/](https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/)  
 
 ## 一句话总结
 

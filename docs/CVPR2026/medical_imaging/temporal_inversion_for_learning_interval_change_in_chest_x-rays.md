@@ -13,13 +13,17 @@ tags:
   - "方向一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Inversion for Learning Interval Change in Chest X-Rays
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Temporal_Inversion_for_Learning_Interval_Change_in_Chest_X-Rays_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: 胸片, 时序变化, 视觉语言预训练, 时间反转, 方向一致性
+**关键词**: 胸片, 时序变化, 视觉语言预训练, 时间反转, 方向一致性  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/](https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/)  
 
 ## 一句话总结
 TILA 用"把成对胸片前后调换顺序（时间反转）"作为监督信号，在预训练/微调/推理三个阶段都加上反转感知目标，让现有时序视觉语言模型真正学会判断病灶是"变好还是变坏"，而不是只识别有没有病灶。

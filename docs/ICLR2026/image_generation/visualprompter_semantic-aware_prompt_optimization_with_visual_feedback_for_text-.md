@@ -13,13 +13,17 @@ tags:
   - "原子语义"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualPrompter: Semantic-Aware Prompt Optimization with Visual Feedback for Text-to-Image Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hIwVFRLaFy](https://openreview.net/forum?id=hIwVFRLaFy)  
 **代码**: https://github.com/teheperinko541/VisualPrompter  
 **领域**: 扩散模型 / 图像生成 / 提示工程  
-**关键词**: 文生图, 提示优化, 视觉反馈, 自我反思, 原子语义
+**关键词**: 文生图, 提示优化, 视觉反馈, 自我反思, 原子语义  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/](https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/)  
 
 ## 一句话总结
 VisualPrompter 是一个免训练的文生图提示工程框架，它先用 LLM 把用户提示拆成原子概念、再让 VLM 对照生成图逐一核验找出"漏画"的概念，然后只针对这些缺失概念做原子级扩展与重组，在不破坏用户原意的前提下把提示改写成模型偏好的句子，在 DSG / TIFA 两个文图对齐基准上取得新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "接触力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21860](https://arxiv.org/abs/2503.21860)  
 **代码**: 待公开  
 **领域**: 强化学习  
-**关键词**: 双手灵巧操作, 残差学习, 动捕迁移, 课程学习, 接触力
+**关键词**: 双手灵巧操作, 残差学习, 动捕迁移, 课程学习, 接触力  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/](https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/)  
 
 ## 一句话总结
 

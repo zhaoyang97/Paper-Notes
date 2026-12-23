@@ -13,13 +13,17 @@ tags:
   - "预言近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Safety Controllers with Learned Prophecies
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11390](https://arxiv.org/abs/2511.11390)  
 **代码**: [UCLearn](https://github.com/) (uclearn 工具)  
 **领域**: 可解释性  
-**关键词**: 通用安全控制器, 时序逻辑, CTL学习, 反应式合成, 预言近似
+**关键词**: 通用安全控制器, 时序逻辑, CTL学习, 反应式合成, 预言近似  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/](https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/)  
 
 ## 一句话总结
 

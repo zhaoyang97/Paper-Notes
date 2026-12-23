@@ -13,13 +13,17 @@ tags:
   - "可学习缩放因子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Free Group-Wise Fully Quantized Winograd Convolution via Learnable Scales
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19867](https://arxiv.org/abs/2412.19867)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: Winograd卷积、组量化、无数据微调、扩散模型加速、可学习缩放因子
+**关键词**: Winograd卷积、组量化、无数据微调、扩散模型加速、可学习缩放因子  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/](https://papernotes.org/CVPR2025/image_generation/data-free_group-wise_fully_quantized_winograd_convolution_via_learnable_scales/)  
 
 ## 一句话总结
 本文提出用组级量化对 Winograd 卷积全流水线进行 8-bit 量化，并通过无数据微调 Winograd 变换矩阵的缩放参数来解决输出变换中的大动态范围问题，在扩散模型上实现近无损图像生成质量和 31.3% 的卷积加速。

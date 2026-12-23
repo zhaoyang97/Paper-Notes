@@ -14,6 +14,9 @@ tags:
   - "Pareto 前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiSS: Revisiting the Trade-off in LoRA with an Efficient Shard-Sharing Structure
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Joluck/MiSS](https://github.com/Joluck/MiSS)  
 **领域**: LLM 高效微调 (PEFT / LoRA)  
 **关键词**: LoRA, 参数高效微调, 单矩阵, 分片共享, 收敛性, Pareto 前沿  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/](https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/)  
 
 ## 一句话总结
 MiSS 把 LoRA 的双矩阵 $BA$ 更新换成由单个零初始化小矩阵 $D$ "扩展"出来的分片共享结构，既加快收敛又在显存和算力上同时占优，从而在性能–显存–效率三角中取得更好的折中。

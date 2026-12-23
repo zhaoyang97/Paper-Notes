@@ -13,13 +13,17 @@ tags:
   - "部件关节"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshArt: Generating Articulated Meshes with Structure-Guided Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.11596](https://arxiv.org/abs/2412.11596)  
 **代码**: [https://daoyig.github.io/Mesh_Art/](https://daoyig.github.io/Mesh_Art/)  
 **领域**: 3D生成与编辑  
-**关键词**: 铰接物体生成, 三角网格生成, 层次化Transformer, 结构引导, 部件关节
+**关键词**: 铰接物体生成, 三角网格生成, 层次化Transformer, 结构引导, 部件关节  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/](https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/)  
 
 ## 一句话总结
 MeshArt提出了一种层次化Transformer方法，通过将铰接物体分解为高层关节结构和低层部件网格两阶段生成，自回归地生成紧凑、清晰的三角网格铰接物体，在结构覆盖率上提升57.1%，网格FID提升209分。

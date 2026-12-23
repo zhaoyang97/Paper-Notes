@@ -13,13 +13,17 @@ tags:
   - "AI4Research"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future
 
 **会议**: ACL 2026  
 **arXiv**: [2604.27924](https://arxiv.org/abs/2604.27924)  
 **代码**: https://github.com/formula12/Awesome-Peer-Review (有, 论文清单)  
 **领域**: LLM NLP / 学术写作 / 综述  
-**关键词**: peer review, LLM agent, RL, 评测, AI4Research
+**关键词**: peer review, LLM agent, RL, 评测, AI4Research  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/](https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/)  
 
 ## 一句话总结
 作者系统综述了 LLM 时代 AI 辅助 peer review 全流程的方法：把"review 生成"分为 fine-tuning / agent / RL / 生成增强 四大范式，把"after-review"分为 rebuttal / meta-review / paper revision 三类，再给出"human / reference-based / LLM-based / aspect-oriented"四象限评测分类法，最后从 novelty、自动评测、跨域、多模态、伦理 6 个方向讨论未来。

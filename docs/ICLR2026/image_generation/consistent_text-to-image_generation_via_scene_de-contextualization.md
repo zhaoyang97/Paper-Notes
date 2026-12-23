@@ -14,13 +14,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Text-to-Image Generation via Scene De-Contextualization
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.14553](https://arxiv.org/abs/2510.14553)  
 **代码**: [https://github.com/tntek/SDeC](https://github.com/tntek/SDeC)  
 **领域**: 扩散模型 / 一致性生成  
-**关键词**: consistent T2I, identity preservation, scene contextualization, SVD, training-free, prompt embedding
+**关键词**: consistent T2I, identity preservation, scene contextualization, SVD, training-free, prompt embedding  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/](https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/)  
 
 ## 一句话总结
 揭示 T2I 模型中 ID 偏移的根本原因是"场景上下文化"（scene contextualization，场景 token 对 ID token 注入上下文信息），并提出 training-free 的 Scene De-Contextualization (SDeC) 方法，通过 SVD 特征值的方向稳定性分析识别并抑制 prompt embedding 中潜在的场景-ID 关联，实现逐场景的身份一致性生成。

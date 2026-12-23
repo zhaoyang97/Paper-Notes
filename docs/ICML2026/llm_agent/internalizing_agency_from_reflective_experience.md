@@ -13,13 +13,17 @@ tags:
   - "Pass@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internalizing Agency from Reflective Experience
 
 **会议**: ICML 2026  
 **arXiv**: [2603.16843](https://arxiv.org/abs/2603.16843)  
 **代码**: 未公开  
 **领域**: LLM Agent / 长程交互训练  
-**关键词**: agentic LLM, 反思经验, 回溯探索, 经验蒸馏, Pass@k
+**关键词**: agentic LLM, 反思经验, 回溯探索, 经验蒸馏, Pass@k  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/](https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/)  
 
 ## 一句话总结
 本文提出 LEAFE 框架，让 LLM agent 通过反思失败轨迹生成「失败→回滚→修正→成功」的经验数据，再用 SFT 蒸馏出 feedback-grounded 的恢复能力，在 CodeContests、WebShop、ALFWorld 等长程任务上把 Pass@128 拉高最多 14%，远胜 GRPO 等 outcome-driven RL。

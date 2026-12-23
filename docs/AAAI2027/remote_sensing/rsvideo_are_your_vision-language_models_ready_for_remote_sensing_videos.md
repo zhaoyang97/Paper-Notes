@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?
 
 **会议**: AAAI 2027（录用仅作者自报）  
@@ -20,6 +23,7 @@ tags:
 **论文**: [项目页](https://HongjieZhou0329.github.io/RSVideo)  
 **领域**: 遥感  
 **关键词**: 遥感视频，视觉问答，时空证据，背景压缩，强化学习  
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/](https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/)  
 
 ## 一句话总结
 RSVideo 用连续遥感视频五选一基准诊断视觉语言模型的证据缺失，再用证据监督与固定预算下的视觉压缩训练模型，在 RSVideo-Bench 的开源骨干对照中取得最高 40.64% 的准确率。

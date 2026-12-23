@@ -13,13 +13,17 @@ tags:
   - "关键点关联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAPE: A Simple and Strong Category-Agnostic Pose Estimator
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13483](https://arxiv.org/abs/2407.13483)  
 **代码**: [https://github.com/tiny-smart/SCAPE](https://github.com/tiny-smart/SCAPE)  
 **领域**: 人体理解  
-**关键词**: 类别无关姿态估计, 少样本学习, Transformer, 注意力机制, 关键点关联
+**关键词**: 类别无关姿态估计, 少样本学习, Transformer, 注意力机制, 关键点关联  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)  
 
 ## 一句话总结
 通过将类别无关姿态估计(CAPE)简化为纯自注意力特征匹配问题，抛弃显式相似度匹配和两阶段框架，引入全局关键点特征感知器(GKP)和关键点注意力精炼器(KAR)以提升注意力质量，在MP-100数据集上1-shot/5-shot设置下分别超越SOTA 2.2/1.3 PCK，同时减少参数量和提升推理速度。

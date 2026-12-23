@@ -13,13 +13,17 @@ tags:
   - "统一生成框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkGen: Generalized Thinking for Visual Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_ThinkGen_Generalized_Thinking_for_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/jiaosiyuu/ThinkGen  
 **领域**: 图像生成 / 多模态VLM  
-**关键词**: 思维链生成, MLLM, 扩散Transformer, GRPO, 统一生成框架
+**关键词**: 思维链生成, MLLM, 扩散Transformer, GRPO, 统一生成框架  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/](https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/)  
 
 ## 一句话总结
 ThinkGen 把 MLLM 的 `<think>` 思维链显式接进图像生成：用一个解耦的「MLLM 想 + DiT 画」架构，再配上交替强化 MLLM 与 DiT 的 SepGRPO 训练，让同一个模型在文生图、文字渲染、图像编辑、推理生成等多种场景里**自动**触发 CoT 推理，并在 GenEval (0.89)、CVTG (0.84)、ImgEdit (4.21) 等多个 benchmark 上达到 SOTA。

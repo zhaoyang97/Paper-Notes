@@ -13,13 +13,17 @@ tags:
   - "SFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Agent Training for Computer Use
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.13909](https://arxiv.org/abs/2505.13909)  
 **代码**: [https://github.com/GAIR-NLP/PC-Agent-E](https://github.com/GAIR-NLP/PC-Agent-E)  
 **领域**: Agent  
-**关键词**: computer use agent, trajectory augmentation, data efficiency, GUI agent, SFT
+**关键词**: computer use agent, trajectory augmentation, data efficiency, GUI agent, SFT  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/](https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/)  
 
 ## 一句话总结
 PC Agent-E 仅用 312 条人工标注的 Windows 操作轨迹，通过 Trajectory Boost 方法让 Claude 3.7 Sonnet 在每个时间步合成多样化的替代动作决策，训练后的 Qwen2.5-VL-72B 在 WindowsAgentArena-V2 上相对提升 141%，甚至超越教师模型 Claude 3.7 Sonnet 10%。

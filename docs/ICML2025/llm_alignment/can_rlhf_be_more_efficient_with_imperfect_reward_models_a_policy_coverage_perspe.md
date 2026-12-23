@@ -17,13 +17,17 @@ tags:
   - "win rate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can RLHF be More Efficient with Imperfect Reward Models? A Policy Coverage Perspective
 
 **会议**: ICML 2025  
 **arXiv**: [2502.19255](https://arxiv.org/abs/2502.19255)  
 **代码**: [https://github.com/jiaweihhuang/RLHF_RewardTransfer](https://github.com/jiaweihhuang/RLHF_RewardTransfer)  
 **领域**: 对齐RLHF  
-**关键词**: transfer learning, KL regularization, policy coverage, online RLHF, sample efficiency, DPO, IPO, XPO, win rate
+**关键词**: transfer learning, KL regularization, policy coverage, online RLHF, sample efficiency, DPO, IPO, XPO, win rate  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/](https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/)  
 
 ## 一句话总结
 

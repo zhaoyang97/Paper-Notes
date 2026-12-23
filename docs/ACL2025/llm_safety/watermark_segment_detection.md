@@ -13,13 +13,17 @@ tags:
   - "watermark localization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiently Identifying Watermarked Segments in Mixed-Source Texts
 
 **会议**: ACL 2025  
 **arXiv**: [2410.03600](https://arxiv.org/abs/2410.03600)  
 **代码**: [https://github.com/XuandongZhao/llm-watermark-location](https://github.com/XuandongZhao/llm-watermark-location)  
 **领域**: 安全  
-**关键词**: watermark detection, mixed-source text, geometric cover, online learning, watermark localization
+**关键词**: watermark detection, mixed-source text, geometric cover, online learning, watermark localization  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/](https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/)  
 
 ## 一句话总结
 提出两种高效方法（Geometric Cover Detector 和 Adaptive Online Locator）用于在长文混合来源文本中检测和精确定位水印片段，时间复杂度从 O(n²) 降至 O(n log n)，在三种主流水印技术上均显著优于 baseline。

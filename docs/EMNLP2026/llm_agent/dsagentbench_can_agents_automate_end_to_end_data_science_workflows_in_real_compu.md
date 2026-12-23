@@ -12,13 +12,17 @@ tags:
 date: 2026-11-08
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSAgentBench: Can Agents Automate End-to-End Data-Science Workflows in Real Computer Environments?
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.107/)  
 **代码**: [https://github.com/vis-nlp/DSAgentBench](https://github.com/vis-nlp/DSAgentBench)  
 **领域**: LLM Agent  
-**关键词**: 数据科学智能体, 计算机使用, 真实操作系统环境, 端到端工作流, 确定性评估器
+**关键词**: 数据科学智能体, 计算机使用, 真实操作系统环境, 端到端工作流, 确定性评估器  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/](https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/)  
 
 ## 一句话总结
 DSAgentBench 构建了首个基于真实 Ubuntu 操作系统的端到端数据科学智能体评测基准，包含 275 个覆盖完整生命周期的多阶段多工具任务，并通过无特权 GUI 交互与确定性执行评估器证明，当前前沿模型在跨工具编排与系统具身定位上仍面临巨大挑战。

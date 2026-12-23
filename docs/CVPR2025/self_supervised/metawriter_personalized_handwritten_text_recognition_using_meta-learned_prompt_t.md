@@ -13,13 +13,17 @@ tags:
   - "测试时适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaWriter: Personalized Handwritten Text Recognition Using Meta-Learned Prompt Tuning
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.20513](https://arxiv.org/abs/2505.20513)  
 **代码**: 无  
 **领域**: 自监督学习 / 手写文字识别  
-**关键词**: 手写文字识别, 元学习, 提示调优, 掩码自编码器, 测试时适应
+**关键词**: 手写文字识别, 元学习, 提示调优, 掩码自编码器, 测试时适应  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/](https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/)  
 
 ## 一句话总结
 MetaWriter 将手写文字识别的个性化适配形式化为 prompt tuning 问题，结合 MAE 自监督辅助任务实现无标签测试时适应，并用元学习优化 prompt 初始化使自监督损失与识别损失对齐，仅更新不到1%参数即在IAM和RIMES上达到SOTA。

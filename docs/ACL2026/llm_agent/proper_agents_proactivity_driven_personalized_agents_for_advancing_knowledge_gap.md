@@ -13,13 +13,17 @@ tags:
   - "校准式 proactivity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProPer Agents: Proactivity Driven Personalized Agents for Advancing Knowledge Gap Navigation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.09926](https://arxiv.org/abs/2601.09926)  
 **代码**: [GitHub](https://github.com/i-kiran/ProPer-Agent)  
 **领域**: LLM Agent / 个性化助手 / 主动性校准  
-**关键词**: 主动式助手, 知识缺口, 维度建模, 个性化 Agent, 校准式 proactivity
+**关键词**: 主动式助手, 知识缺口, 维度建模, 个性化 Agent, 校准式 proactivity  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/](https://papernotes.org/ACL2026/llm_agent/proper_agents_proactivity_driven_personalized_agents_for_advancing_knowledge_gap/)  
 
 ## 一句话总结
 ProPer 把主动式助手建模为“发现并校准用户未说出的任务维度”的问题，通过 Dimension Generating Agent、post-hoc reranker 和 Response Generating Agent 选择性补足知识缺口，在医疗、代码和购物推荐任务上显著提升回答质量与 win rate。

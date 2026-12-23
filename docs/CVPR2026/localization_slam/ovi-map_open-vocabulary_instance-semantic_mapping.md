@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVI-MAP: Open-Vocabulary Instance-Semantic Mapping
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_OVI-MAP_Open-Vocabulary_Instance-Semantic_Mapping_CVPR_2026_paper.html)  
 **代码**: https://ovi-map.github.io  
 **领域**: 几何匹配与定位  
-**关键词**: 开放词汇、实例-语义建图、TSDF、视角选择、VLM
+**关键词**: 开放词汇、实例-语义建图、TSDF、视角选择、VLM  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/](https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/)  
 
 ## 一句话总结
 OVI-MAP 把"建实例地图"和"贴语义标签"两件事彻底拆开：先只靠几何从 RGB-D 流里增量重建一张**类别无关**的 3D 实例地图，再用一个**物体中心的视角覆盖**策略挑出少量信息量大的视角喂给 VLM 提语义，从而在实时帧率下做到开放词汇的实例级语义理解，并在 ScanNet / Replica 上超过现有在线建图方法。

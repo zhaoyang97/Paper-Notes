@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicEval: A Systematic Framework for Evaluating Automated Repair Techniques for Logical Vulnerabilities in Real-World Software
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12994](https://arxiv.org/abs/2604.12994)  
 **代码**: [GitHub](https://github.com/LogicEval)  
 **领域**: 代码智能 / 漏洞修复评估  
-**关键词**: 逻辑漏洞, 自动修复评估, LLM代码修复, 补丁生成, 基准数据集
+**关键词**: 逻辑漏洞, 自动修复评估, LLM代码修复, 补丁生成, 基准数据集  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/](https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/)  
 
 ## 一句话总结
 

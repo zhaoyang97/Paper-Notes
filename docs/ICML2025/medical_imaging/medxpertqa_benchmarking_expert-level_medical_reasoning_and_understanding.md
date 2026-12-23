@@ -13,13 +13,17 @@ tags:
   - "o1 推理评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding
 
 **会议**: ICML 2025  
 **arXiv**: [2501.18362](https://arxiv.org/abs/2501.18362)  
 **代码**: [https://github.com/TsinghuaC3I/MedXpertQA](https://github.com/TsinghuaC3I/MedXpertQA)  
 **领域**: 医疗NLP  
-**关键词**: 医学 QA 基准, 专家级推理, 多模态评估, 数据泄漏防护, o1 推理评估
+**关键词**: 医学 QA 基准, 专家级推理, 多模态评估, 数据泄漏防护, o1 推理评估  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/](https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/)  
 
 ## 一句话总结
 MedXpertQA 构建了包含 4460 题、覆盖 17 个专科和 11 个身体系统的专家级医学 QA 基准，通过严格的筛选增强和数据合成防泄漏，评估了 18 个主流模型，并专门设计了推理子集用于评估 o1 类推理模型。

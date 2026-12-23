@@ -13,13 +13,17 @@ tags:
   - "知识图谱补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding the Minimal Parameter Budget for Implicit Reasoning: A Data Complexity Driven Scaling Law for Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2504.03635](https://arxiv.org/abs/2504.03635)  
 **代码**: https://github.com/WANGXinyiLinda/reasoning-scaling-law (有)  
 **领域**: LLM推理 / 预训练 Scaling Law  
-**关键词**: 隐式推理, 最小参数预算, 图搜索熵, U 形 scaling, 知识图谱补全
+**关键词**: 隐式推理, 最小参数预算, 图搜索熵, U 形 scaling, 知识图谱补全  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/](https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/)  
 
 ## 一句话总结
 本文从知识图谱补全任务出发，证明并测量了"隐式推理所需的最小参数量"满足一条以**图搜索熵**为复杂度度量的线性 scaling law，每个参数最多支持约 $0.008$ bit 推理信息，颠覆了"模型越大推理越强"的朴素直觉。

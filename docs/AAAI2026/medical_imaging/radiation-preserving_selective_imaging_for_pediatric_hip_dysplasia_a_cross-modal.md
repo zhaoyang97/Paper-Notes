@@ -13,13 +13,17 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radiation-Preserving Selective Imaging for Pediatric Hip Dysplasia: A Cross-Modal Approach
 
 **会议**: AAAI 2026 Best Paper Oral  
 **arXiv**: [2511.18457](https://arxiv.org/abs/2511.18457)  
 **代码**: 无  
 **领域**: 医学影像 / 跨模态学习 / 选择性成像  
-**关键词**: 发育性髋关节发育不良, 超声-X光跨模态, 共形预测, 选择性成像, 自监督学习
+**关键词**: 发育性髋关节发育不良, 超声-X光跨模态, 共形预测, 选择性成像, 自监督学习  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/](https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/)  
 
 ## 一句话总结
 

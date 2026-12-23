@@ -13,13 +13,17 @@ tags:
   - "可微渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lighting in Motion: Spatiotemporal HDR Lighting Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bolduc_Lighting_in_Motion_Spatiotemporal_HDR_Lighting_Estimation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: HDR光照估计, 时空光照, 扩散模型, 光探针, 可微渲染
+**关键词**: HDR光照估计, 时空光照, 扩散模型, 光探针, 可微渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/](https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/)  
 
 ## 一句话总结
 LIMO 把单张图像/视频里某个 3D 点的光照估计，转化为"用扩散模型在该点 inpaint 出不同曝光的镜面球和漫反射球"，再用可微渲染把这堆球融成一张 HDRI，从而同时做到空间定位准、随时间变化、全 HDR 量级准确、室内外通用、反射细节真实——五个能力首次在一个框架里全占齐。

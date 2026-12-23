@@ -13,13 +13,17 @@ tags:
   - "决策视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Principled Flexible Scaling for Self-Gated Neural Activation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XGODWn7HeJ](https://openreview.net/forum?id=XGODWn7HeJ)  
 **代码**: https://github.com/SudongCAI/FleS  
 **领域**: 优化 / 激活函数  
-**关键词**: 自门控激活, 非局部张力, 收敛限制, 灵活缩放, 决策视角
+**关键词**: 自门控激活, 非局部张力, 收敛限制, 灵活缩放, 决策视角  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/](https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/)  
 
 ## 一句话总结
 这篇论文从决策（多准则评分）视角揭示了自门控激活函数在 Transformer 等已经建模了细粒度上下文的层里"用不上劲"的根因——门控函数饱和导致重要特征拿到几乎一样的门控权重（trivially discriminative gating weights），并提出 FleS：用符号敏感的通道统计量经小 MLP 生成"垂直 + 水平"两个自适应缩放系数，动态调节门控曲线的上界与陡度，在 Swin/PoolFormer/ResNet 上一致刷过一众 SOTA 激活函数（如 Swin-Min 上 71.4% vs GELU 68.7%）。

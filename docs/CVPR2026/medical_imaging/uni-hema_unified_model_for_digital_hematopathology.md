@@ -13,13 +13,17 @@ tags:
   - "Hema-Former"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-Hema: Unified Model for Digital Hematopathology
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rehman_Uni-Hema_Unified_Model_for_Digital_Hematopathology_CVPR_2026_paper.html)  
 **代码**: https://github.com/intelligentMachines-ITU/UniHema  
 **领域**: 医学图像  
-**关键词**: 数字血液病理、统一多任务模型、视觉语言、单细胞分析、Hema-Former
+**关键词**: 数字血液病理、统一多任务模型、视觉语言、单细胞分析、Hema-Former  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/](https://papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/)  
 
 ## 一句话总结
 Uni-Hema 用一个统一架构（CNN+Transformer 视觉支路 + T5 文本支路 + 名为 Hema-Former 的多模态融合模块）一次性训练，就能在血液病理上同时做检测、分类、分割、形态学预测、视觉问答和掩码语言建模六类任务，跨白血病/疟疾/贫血/镰刀型细胞病等六种疾病，效果与逐任务逐数据集训练的单任务 SOTA 相当甚至更好。

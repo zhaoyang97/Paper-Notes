@@ -15,13 +15,17 @@ tags:
   - "水文预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2FMoE: Multi-Resolution Multi-View Frequency Mixture-of-Experts for Extreme-Adaptive Time Series Forecasting
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.08631](https://arxiv.org/abs/2601.08631)  
 **代码**: [https://github.com/Yaohui-Huang/M2FMoE](https://github.com/Yaohui-Huang/M2FMoE)  
 **领域**: 时间序列预测  
-**关键词**: 极端事件预测, 频域建模, 混合专家, 小波变换, 傅里叶变换, 多分辨率融合, 水文预测
+**关键词**: 极端事件预测, 频域建模, 混合专家, 小波变换, 傅里叶变换, 多分辨率融合, 水文预测  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/](https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/)  
 
 ## 一句话总结
 提出 M2FMoE，通过傅里叶和小波双视角的频域混合专家建模常规与极端模式，结合跨视角共享频段分割器对齐两域语义、多分辨率自适应融合捕获多尺度信息、时序门控整合长短期特征，在 5 个水文极端事件数据集上无需极端事件标签即超越所有 SotA（含使用标签的方法），平均 RMSE 提升 22.3%。

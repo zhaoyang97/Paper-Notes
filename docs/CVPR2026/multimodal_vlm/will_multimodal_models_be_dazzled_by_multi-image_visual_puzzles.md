@@ -13,13 +13,17 @@ tags:
   - "排序任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Will Multimodal Models Be Dazzled by Multi-Image Visual Puzzles?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Will_Multimodal_Models_Be_Dazzled_by_Multi-Image_Visual_Puzzles_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/datasets/queyuecanyang/MIRACLE （数据集）  
 **领域**: 多模态VLM  
-**关键词**: 多图推理、视觉谜题、Benchmark、跨图依赖、排序任务
+**关键词**: 多图推理、视觉谜题、Benchmark、跨图依赖、排序任务  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/](https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/)  
 
 ## 一句话总结
 这篇论文提出 **MIRACLE** 基准——一个含 4,000 道题、29,400 张图、平均每题 7.35 张图（最多 14 张）的多图复杂推理评测集，强制模型必须做跨图关系推理才能答对，结果显示连最强的 Gemini-2.5-Pro 也只拿到 55.91%，而拼图、数字约束推理这类高视觉密度任务上所有模型集体崩盘，暴露出当前 MLLM 在结构化、协同视觉推理上的能力短板。

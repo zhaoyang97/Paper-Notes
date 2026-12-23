@@ -13,13 +13,17 @@ tags:
   - "强化学习触发器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red-teaming Retrieval-Augmented Diffusion Models via Poisoning Knowledge Bases
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Red-teaming_Retrieval-Augmented_Diffusion_Models_via_Poisoning_Knowledge_Bases_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 后门攻击, 检索增强扩散模型, 知识库投毒, 黑盒攻击, 强化学习触发器
+**关键词**: 后门攻击, 检索增强扩散模型, 知识库投毒, 黑盒攻击, 强化学习触发器  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/](https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/)  
 
 ## 一句话总结
 针对检索增强扩散模型（RAG-DMs），本文提出首个面向**黑盒**场景的联合优化后门攻击 JOB：向知识库注入极少量目标类中毒图像，并用强化学习联合优化一个触发词，使带触发器的查询既能检索到中毒图像、又能驱动扩散模型生成目标类图像，同时保持对良性查询的正常表现。

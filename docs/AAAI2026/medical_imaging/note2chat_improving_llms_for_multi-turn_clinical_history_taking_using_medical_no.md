@@ -14,13 +14,17 @@ tags:
   - "鉴别诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Note2Chat: Improving LLMs for Multi-Turn Clinical History Taking Using Medical Notes
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.21551](https://arxiv.org/abs/2601.21551)  
 **代码**: [GitHub](https://github.com/zhentingsheng/Note2Chat)  
 **领域**: 医学AI / 临床对话  
-**关键词**: 临床问诊, 多轮对话, 大语言模型, 医学笔记, 偏好优化, 鉴别诊断
+**关键词**: 临床问诊, 多轮对话, 大语言模型, 医学笔记, 偏好优化, 鉴别诊断  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/](https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/)  
 
 ## 一句话总结
 

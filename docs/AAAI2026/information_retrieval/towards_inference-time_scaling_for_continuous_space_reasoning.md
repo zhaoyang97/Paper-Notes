@@ -13,13 +13,17 @@ tags:
   - "process reward model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Inference-Time Scaling for Continuous Space Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.12167](https://arxiv.org/abs/2510.12167)  
 **代码**: 待发布  
 **领域**: 信息检索  
-**关键词**: inference-time scaling, continuous reasoning, COCONUT, geometric homogeneity, process reward model
+**关键词**: inference-time scaling, continuous reasoning, COCONUT, geometric homogeneity, process reward model  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/](https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/)  
 
 ## 一句话总结
 首次系统研究离散文本推理中的inference-time scaling技术能否迁移到连续潜空间推理模型（COCONUT），发现dropout采样能生成多样推理路径（Pass@32达44.43%），但PRM/ORM仅带来不足2.3%提升，根因在于连续思维表示缺乏区分正误推理的几何归纳偏置。

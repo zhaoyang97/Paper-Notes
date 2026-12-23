@@ -13,6 +13,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gelato: Graph Edit Distance via Autoregressive Neural Combinatorial Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/BorgwardtLab/Gelato  
 **领域**: 图学习 / 图匹配 / 神经组合优化  
 **关键词**: 图编辑距离, 图匹配, 神经组合优化, 自回归决策, GNN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/](https://papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/)  
 
 ## 一句话总结
 GELATO 将图编辑距离的近似求解改写为逐步构造节点匹配的自回归决策过程，用带匹配历史的 GNN 反复选择下一个源图-目标图节点对，在多个 GED benchmark 上同时取得更高的精确命中率和更快的推理速度。

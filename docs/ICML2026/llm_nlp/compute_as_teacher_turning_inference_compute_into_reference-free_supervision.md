@@ -13,13 +13,17 @@ tags:
   - "HealthBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision
 
 **会议**: ICML 2026  
 **arXiv**: [2509.14234](https://arxiv.org/abs/2509.14234)  
 **代码**: 无（论文中未给出公开仓库）  
 **领域**: LLM / NLP；RLHF 替代方案；无参考监督 RL  
-**关键词**: GRPO、自合成参考、自提议 rubric、非可验证奖励、HealthBench
+**关键词**: GRPO、自合成参考、自提议 rubric、非可验证奖励、HealthBench  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/](https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/)  
 
 ## 一句话总结
 本文提出 Compute as Teacher（CaT）：把 GRPO 已经在采样的 G 条 rollouts 通过冻结锚模型"合成"出一个伪参考答案，再在非可验证领域用模型自己从该伪参考衍生的二元 rubric 给每条 rollout 打分作为 RL 奖励，从而在没有任何人工标注的情况下把推理算力直接变成监督信号，在 HealthBench 上相对基线最高提升 30%，并以 9× 更低的测试时算力匹配甚至超过 inference-time aggregation。

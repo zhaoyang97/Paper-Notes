@@ -13,6 +13,9 @@ tags:
   - "师生蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoopDiff: A Diffusion-Guided Approach for Cooperation under Corruptions
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / 协同感知  
 **关键词**: 协同感知, V2X, 扩散去噪, 鲁棒融合, 师生蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/](https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/)  
 
 ## 一句话总结
 CoopDiff 把多智能体协同感知里的"抗腐蚀"问题重写成一个**特征空间扩散去噪**任务：用一个质量感知教师生成干净的监督特征，再让一个双分支扩散学生在带噪输入下把它重建出来，从而在雾、运动模糊、EMI 等六类腐蚀下都稳定超过现有 SOTA。

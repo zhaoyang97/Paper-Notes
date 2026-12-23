@@ -13,12 +13,16 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Source-Guided Flow Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p56ZAQUCUr](https://openreview.net/forum?id=p56ZAQUCUr)  
 **领域**: 扩散模型 / 生成模型 / 流匹配引导  
 **关键词**: Flow Matching, 引导生成, 最优传输, 源分布采样, 逆问题  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/](https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/)  
 
 ## 一句话总结
 本文提出 SGFM 框架，把流匹配的「引导生成」问题等价转化为「从一个修改过的源分布采样」——只改源分布、完全不动预训练向量场，从而精确恢复目标分布，并保留最优传输向量场的直线轨迹（快推理），还能让用户按需挑选采样器（重要性采样 / HMC / 优化）。

@@ -13,13 +13,17 @@ tags:
   - "深度伪造"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos
 
 **会议**: ECCV 2024  
 **arXiv**: [2305.03713](https://arxiv.org/abs/2305.03713)  
 **代码**: [https://research.nvidia.com/labs/nxp/avatar-fingerprinting/](https://research.nvidia.com/labs/nxp/avatar-fingerprinting/)  
 **领域**: 人体理解 / 深度伪造检测  
-**关键词**: Avatar指纹识别, 面部运动签名, 说话头生成, 身份验证, 深度伪造
+**关键词**: Avatar指纹识别, 面部运动签名, 说话头生成, 身份验证, 深度伪造  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)  
 
 ## 一句话总结
 

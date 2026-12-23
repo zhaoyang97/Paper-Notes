@@ -13,13 +13,17 @@ tags:
   - "不确定性量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Aware Decision-Making with Ring Attractors in Reinforcement Learning Systems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.03119](https://arxiv.org/abs/2410.03119)  
 **代码**: [https://github.com/marcosaura/RA_RL](https://github.com/marcosaura/RA_RL)  
 **领域**: 强化学习  
-**关键词**: 环形吸引子, 生物启发RL, 空间感知, 动作空间编码, 不确定性量化
+**关键词**: 环形吸引子, 生物启发RL, 空间感知, 动作空间编码, 不确定性量化  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/](https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/)  
 
 ## 一句话总结
 将神经科学中的环形吸引子模型集成到 DRL 的动作选择中，通过将动作映射到环上的空间位置并利用高斯信号注入 Q 值和不确定性，在 Atari 100K 上比基线提升 53%。

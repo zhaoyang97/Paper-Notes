@@ -13,6 +13,9 @@ tags:
   - "语义融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConSensus: Multi-Agent Collaboration for Multimodal Sensing
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/nokia/multi-agent-collaboration-for-multimodal-sensing  
 **领域**: LLM Agent  
 **关键词**: 多智能体协作, 多模态传感, 传感器融合, 统计共识, 语义融合  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/](https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/)  
 
 ## 一句话总结
 ConSensus 是一个无需训练的多智能体传感器融合框架，它把不同传感模态交给专门 agent 独立解释，再用语义融合、统计共识和混合仲裁得到最终判断，在 5 个多模态传感 benchmark 上比单 agent 平均提升 7.1% accuracy，并把融合 token 成本降到多轮 debate 方法的约 1/12.7。

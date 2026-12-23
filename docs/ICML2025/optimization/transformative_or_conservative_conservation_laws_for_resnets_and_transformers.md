@@ -15,13 +15,17 @@ tags:
   - "Lie algebra"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformative or Conservative? Conservation Laws for ResNets and Transformers
 
 **会议**: ICML2025  
 **arXiv**: [2506.06194](https://arxiv.org/abs/2506.06194)  
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: conservation laws, 梯度流, ResNet, Transformer, 训练动态, 隐式偏差, Lie algebra
+**关键词**: conservation laws, 梯度流, ResNet, Transformer, 训练动态, 隐式偏差, Lie algebra  
+**网页版**: [https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/](https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/)  
 
 ## 一句话总结
 系统推导并证明了卷积 ResNet 和 Transformer 等现代架构在梯度流训练动态下的守恒律，揭示残差连接不改变守恒律、块级守恒律等价于孤立块的守恒律，并证明离散 SGD 下守恒误差为 $O(\text{step-size}^2)$。

@@ -12,13 +12,17 @@ tags:
   - "loss function"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Weak-to-Strong Generalization: Reverse KL vs. Forward KL
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.11107](https://arxiv.org/abs/2502.11107)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 弱到强泛化, reverse KL, 超级对齐, 知识蒸馏, loss function
+**关键词**: 弱到强泛化, reverse KL, 超级对齐, 知识蒸馏, loss function  
+**网页版**: [https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/](https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/)  
 
 ## 一句话总结
 在 Weak-to-Strong Generalization (W2SG) 框架中，提出用 reverse KL 替代 forward KL 作为损失函数——理论证明 reverse KL 的 mode-seeking 特性可保证强模型超过弱监督者至少"分歧量"的幅度，实验在 GPT-2/Pythia/Qwen2.5 系列上验证 reverse KL/CE 在 12/12 设置中超越 forward KL 且噪声鲁棒性更好。

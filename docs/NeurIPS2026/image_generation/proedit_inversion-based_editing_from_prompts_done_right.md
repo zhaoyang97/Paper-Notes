@@ -13,6 +13,9 @@ tags:
   - "注意力控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProEdit: Inversion-based Editing From Prompts Done Right
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://isee-laboratory.github.io/ProEdit/](https://isee-laboratory.github.io/ProEdit/)  
 **领域**: 图像生成  
 **关键词**: 图像编辑, 视频编辑, 扩散反演, 流匹配, 注意力控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/](https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/)  
 
 ## 一句话总结
 针对基于反演的免训练视觉编辑中源图像先验过度注入导致属性修改失效的顽疾，ProEdit 在隐空间通过 Latents-Shift 消除反演噪声偏差，在注意力空间通过区域自适应 KV-mix 解耦编辑区与背景，在完全无需挑选层或注意力头的前提下实现了高保真且提示词对齐的图像与视频编辑。

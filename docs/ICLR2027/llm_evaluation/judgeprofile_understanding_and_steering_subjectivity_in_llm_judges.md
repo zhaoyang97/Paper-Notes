@@ -13,13 +13,17 @@ tags:
   - "裁判对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JudgeProfile: Understanding and Steering Subjectivity in LLM Judges
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.36705](https://arxiv.org/abs/2609.36705)  
 **OpenReview**: [https://openreview.net/forum?id=AeTWiBS8XU](https://openreview.net/forum?id=AeTWiBS8XU)  
 **领域**: LLM 评测  
-**关键词**: LLM-as-a-Judge, 主观性分解, 属性感知, 优先级重加权, 裁判对齐
+**关键词**: LLM-as-a-Judge, 主观性分解, 属性感知, 优先级重加权, 裁判对齐  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/](https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/)  
 
 ## 一句话总结
 本文提出 JudgeProfile 框架，将 LLM 裁判的成对偏好分解为「属性感知」与「优先级加权」两个阶段，在涵盖 50,013 对回复、21 个模型与 87 个属性的 SubjectiveSet 上发现裁判分歧背后存在高达 85.9% 的「隐性感知共识」，并证明仅重加权固定属性判断即可将平均参考标签一致率从 66.48% 提升至 71.97%，在少样本下全面超越 LoRA 微调，在同属性预算下优于准则提示（rubric prompting）。

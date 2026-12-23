@@ -13,13 +13,17 @@ tags:
   - "局部纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TLPO: Token-Level Policy Optimization for Mitigating Language Confusion in Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2604.26553](https://arxiv.org/abs/2604.26553)  
 **代码**: https://github.com/samsungsds-research-papers/TLPO  
 **领域**: 多语言生成 / 机器翻译 / LLM对齐  
-**关键词**: 语言混淆, token级优化, 多语言对齐, PPO, 局部纠错
+**关键词**: 语言混淆, token级优化, 多语言对齐, PPO, 局部纠错  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/](https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/)  
 
 ## 一句话总结
 TLPO 将多语言 LLM 的语言混淆视为可定位的局部 token 错误，只在首次混淆位置的高概率候选 token 上做策略优化，从而在显著提高目标语言一致性的同时尽量保留模型原有推理和知识能力。

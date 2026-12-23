@@ -13,13 +13,17 @@ tags:
   - "文化依赖性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are They Lovers or Friends? Evaluating LLMs' Social Reasoning in English and Korean Dialogues
 
 **会议**: ACL 2026  
 **arXiv**: [2510.19028](https://arxiv.org/abs/2510.19028)  
 **代码**: [https://github.com/rladmstn1714/SCRIPTS](https://github.com/rladmstn1714/SCRIPTS)  
 **领域**: LLM评测  
-**关键词**: 社会关系推理, 大语言模型评测, 跨语言分析, 电影对话, 文化依赖性
+**关键词**: 社会关系推理, 大语言模型评测, 跨语言分析, 电影对话, 文化依赖性  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/](https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "视频扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarmoVid: Relightful Video Portrait Harmonization
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.28811](https://arxiv.org/abs/2605.28811)  
 **代码**: https://chedgekorea.github.io/HarmoVid (项目主页)  
 **领域**: 视频生成 / 扩散模型 / 视频协调(Harmonization)  
-**关键词**: 视频协调, 重光照, 时序一致性, 去闪烁, 视频扩散
+**关键词**: 视频协调, 重光照, 时序一致性, 去闪烁, 视频扩散  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/](https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/)  
 
 ## 一句话总结
 HarmoVid 用「逐帧协调 → 去闪烁 → 双路训练」的两阶段数据 + 模型方案，在没有真实配对数据的前提下，把前景人像视频的光照、阴影、色调协调到目标背景，做到时序稳定、边界干净、重光照表现力强。

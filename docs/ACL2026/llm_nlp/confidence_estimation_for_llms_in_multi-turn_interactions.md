@@ -13,13 +13,17 @@ tags:
   - "单调性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence Estimation for LLMs in Multi-turn Interactions
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02179](https://arxiv.org/abs/2601.02179)  
 **代码**: 论文提及 GitHub（有，链接见原文）  
 **领域**: LLM 校准 / 对话 / 置信度估计  
-**关键词**: 多轮对话, 置信度估计, P(SUFFICIENT), InfoECE, 单调性
+**关键词**: 多轮对话, 置信度估计, P(SUFFICIENT), InfoECE, 单调性  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/](https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/)  
 
 ## 一句话总结
 首次系统研究多轮对话场景下的 LLM 置信度估计，提出两个核心准则（per-turn 校准 + 信息增加时单调性）、对应的 InfoECE 指标和 Kendall's $\tau$ 评估、Hinter-Guesser 数据集构造范式，并提出新颖的 P(SUFFICIENT) logit 探针——结果发现现有方法（verbalized / SC / P(TRUE)）在多轮场景中校准和单调性都很差，而 P(SUFFICIENT) 在 GUESS 上 InfoECE 降到 5.27（vs P(TRUE) 79.97）、$\tau$ 达 81.51，但任务远未解决。

@@ -13,13 +13,17 @@ tags:
   - "遥感影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Adaptive Diffusion for Dynamic Spatiotemporal Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Semantic-Adaptive_Diffusion_for_Dynamic_Spatiotemporal_Fusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 遥感 / 时空融合 / 扩散模型  
-**关键词**: 时空融合, 残差扩散, 语义自适应, 时序对齐, 遥感影像
+**关键词**: 时空融合, 残差扩散, 语义自适应, 时序对齐, 遥感影像  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/](https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/)  
 
 ## 一句话总结
 SA-STF 用一个由低分辨率观测约束、并经 Taylor 展开解耦残差与噪声的残差扩散框架，配合时序特征对齐（TFA）和语义自适应融合（SAF）两个模块，把 MODIS/Landsat 等多源卫星影像融合成高时空分辨率影像，尤其能恢复传统/数据驱动方法做不好的动态地物语义变化。

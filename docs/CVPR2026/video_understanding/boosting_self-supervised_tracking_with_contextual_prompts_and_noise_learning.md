@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Self-Supervised Tracking with Contextual Prompts and Noise Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.06092](https://arxiv.org/abs/2605.06092)  
 **代码**: 无  
 **领域**: 视频理解 / 自监督学习 / 视觉目标跟踪  
-**关键词**: 自监督跟踪, 上下文关联, 语义提示, 特征扰动, 课程学习
+**关键词**: 自监督跟踪, 上下文关联, 语义提示, 特征扰动, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/](https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/)  
 
 ## 一句话总结
 PNTrack 给自监督跟踪器装上一套「双模态上下文关联（DCA）」机制——训练早期把语义 patch token 当提示喂给前/后向跟踪分支加速收敛，后期再注入随机背景 token 当噪声扰动特征空间逼模型学鲁棒表征，且整套机制只在训练时启用、推理时完全去掉，在 8 个跟踪基准上刷新了自监督 SOTA。

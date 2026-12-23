@@ -13,6 +13,9 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ASGO-MM/HIRE](https://github.com/ASGO-MM/HIRE)  
 **领域**: 多模态幻觉缓解 / LVLM  
 **关键词**: LVLM 幻觉, 表征编辑, 对比学习, DPO, 可控生成  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/](https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/)  
 
 ## 一句话总结
 HIRE 不重训也不做双前向，而是在 LVLM 中间表征层"就地编辑"——用对偶编码器把幻觉成分从语义里剥离出来、沿"减幻觉方向"做一次平移，再用轻量 Router 只对高风险 token 出手，在三个基准上以接近原始推理的开销刷到 SOTA，还能通过一个超参反向放大幻觉做可控生成。

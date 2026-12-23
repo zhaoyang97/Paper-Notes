@@ -13,13 +13,17 @@ tags:
   - "传感器无关表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMARTIES: Spectrum-Aware Multi-Sensor Auto-Encoder for Remote Sensing Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.19585](https://arxiv.org/abs/2506.19585)  
 **代码**: [https://gsumbul.github.io/SMARTIES](https://gsumbul.github.io/SMARTIES)  
 **领域**: 遥感  
-**关键词**: 遥感基础模型, 多传感器, 光谱感知, 掩码自编码器, 传感器无关表示
+**关键词**: 遥感基础模型, 多传感器, 光谱感知, 掩码自编码器, 传感器无关表示  
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/](https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/)  
 
 ## 一句话总结
 

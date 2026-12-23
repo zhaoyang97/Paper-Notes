@@ -13,13 +13,17 @@ tags:
   - "扩散规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGDrive: Scene-to-Goal Hierarchical World Cognition for Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SGDrive_Scene-to-Goal_Hierarchical_World_Cognition_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/LogosRoboticsGroup/SGDrive  
 **领域**: 自动驾驶 / 多模态VLM  
-**关键词**: 端到端驾驶, 视觉语言模型, 世界知识, 分层认知, 扩散规划
+**关键词**: 端到端驾驶, 视觉语言模型, 世界知识, 分层认知, 扩散规划  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/)  
 
 ## 一句话总结
 SGDrive 给视觉语言模型（VLM）显式注入一套「场景几何—关键智能体—短期目标」的分层世界知识，用一组可训练的 `<world>` 查询去预测当前与未来世界状态，再用 DiT 扩散规划器把这套知识翻译成轨迹，在 NAVSIM 仅相机赛道上拿到 SOTA（PDMS 87.4，加 RL 后 91.1）。

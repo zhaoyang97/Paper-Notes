@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEIRIA: Distilling Neuro-Symbolic Programs into 3D Multi-modal LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2606.01215](https://arxiv.org/abs/2606.01215)  
 **代码**: https://github.com/oceanflowlab/APEIRIA  
 **领域**: 3D表示与场景理解  
-**关键词**: 神经符号、3D 空间推理、链式思维、GRPO、课程学习
+**关键词**: 神经符号、3D 空间推理、链式思维、GRPO、课程学习  
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/](https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/)  
 
 ## 一句话总结
 本文提出 APEIRIA，把神经符号 3D 概念学习器的程序执行轨迹蒸馏成 3D MLLM 的自然语言 chain-of-thought，再通过 GRPO 强化学习把这种推理模式推广到开放词汇与深层嵌套指令，在 ScanRefer、Multi3DRefer、SQA3D、Scan2Cap 上同时超越传统 NS3D 方法和当前最强的 3D MLLM，并保留了符号系统的可解释性与模块可替换性。

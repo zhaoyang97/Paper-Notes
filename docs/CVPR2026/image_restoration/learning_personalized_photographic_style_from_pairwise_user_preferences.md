@@ -13,12 +13,16 @@ tags:
   - "偏好评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Personalized Photographic Style from Pairwise User Preferences
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Learning_Personalized_Photographic_Style_from_Pairwise_User_Preferences_CVPR_2026_paper.html)  
 **领域**: 图像修复 / 个性化润色  
-**关键词**: 个性化摄影风格、成对偏好、图像润色、隐式风格学习、偏好评估
+**关键词**: 个性化摄影风格、成对偏好、图像润色、隐式风格学习、偏好评估  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/](https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/)  
 
 ## 一句话总结
 这篇论文把「从用户的成对偏好判断中学个性化色调审美、再把它应用到任意新照片上」定义成一个新任务 PPS（Personalized Photographic Style），并配套交付了一个 767 人、约 6 万条偏好判断的大规模数据集 PPSD、三种可行的基线模型，以及一个专门衡量「保真度 + 偏好对齐」的评估指标 CQS，证明从纯比较信号里学个人审美是可行的。

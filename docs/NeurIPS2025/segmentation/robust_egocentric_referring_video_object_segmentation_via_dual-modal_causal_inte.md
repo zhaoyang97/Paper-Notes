@@ -13,13 +13,17 @@ tags:
   - "深度引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Egocentric Referring Video Object Segmentation via Dual-Modal Causal Intervention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.24323](https://arxiv.org/abs/2512.24323)  
 **代码**: 无  
 **领域**: 视频理解 / 分割  
-**关键词**: 第一人称视频分割, 因果推断, 后门调整, 前门调整, 深度引导
+**关键词**: 第一人称视频分割, 因果推断, 后门调整, 前门调整, 深度引导  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/](https://papernotes.org/NeurIPS2025/segmentation/robust_egocentric_referring_video_object_segmentation_via_dual-modal_causal_inte/)  
 
 ## 一句话总结
 

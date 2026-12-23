@@ -13,13 +13,17 @@ tags:
   - "轨迹蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval
 
 **会议**: ACL 2026  
 **arXiv**: [2601.13969](https://arxiv.org/abs/2601.13969)  
 **代码**: https://github.com/mims-harvard/ark  
 **领域**: 图学习 / 知识图谱检索 / RAG / LLM Agent  
-**关键词**: 知识图谱, 自适应检索, 广度深度权衡, 工具使用, 轨迹蒸馏
+**关键词**: 知识图谱, 自适应检索, 广度深度权衡, 工具使用, 轨迹蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/](https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/)  
 
 ## 一句话总结
 本文提出 ARK：一个 training-free 的知识图谱检索 agent，只暴露「全局词法搜索」和「单跳邻居展开」两个最小工具，让 LLM 自主在广度和深度之间切换，无需种子节点或固定跳数；在 STaRK 三图上把 Hit@1 平均推到 59.1%，最高比 training-free baseline 提升 31.4%，并可把策略 label-free 蒸馏进 Qwen3-8B。

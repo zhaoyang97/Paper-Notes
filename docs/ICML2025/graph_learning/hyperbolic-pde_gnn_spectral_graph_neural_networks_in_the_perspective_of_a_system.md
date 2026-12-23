@@ -13,13 +13,17 @@ tags:
   - "消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic-PDE GNN: Spectral Graph Neural Networks in the Perspective of A System of Hyperbolic Partial Differential Equations
 
 **会议**: ICML2025  
 **arXiv**: [2505.23014](https://arxiv.org/abs/2505.23014)  
 **代码**: [GitHub](https://github.com/YueAWu/Hyperbolic-GNN)  
 **领域**: 图学习  
-**关键词**: 图神经网络, 双曲偏微分方程, 谱图卷积, 多项式滤波器, 消息传递
+**关键词**: 图神经网络, 双曲偏微分方程, 谱图卷积, 多项式滤波器, 消息传递  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/](https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/)  
 
 ## 一句话总结
 

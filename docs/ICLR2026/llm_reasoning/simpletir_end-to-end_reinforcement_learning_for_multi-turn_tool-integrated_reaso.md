@@ -13,13 +13,17 @@ tags:
   - "轨迹过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EplNy91Xqh](https://openreview.net/forum?id=EplNy91Xqh)  
 **代码**: 待确认  
 **领域**: LLM推理 / 工具集成推理 / 强化学习  
-**关键词**: 工具集成推理, 多轮 RL, Zero RL, 梯度爆炸, 轨迹过滤
+**关键词**: 工具集成推理, 多轮 RL, Zero RL, 梯度爆炸, 轨迹过滤  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/](https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/)  
 
 ## 一句话总结
 SimpleTIR 发现多轮工具集成推理（TIR）的 RL 训练崩溃根源在于工具反馈引入的低概率 token 累积，并提出一个即插即用的轨迹过滤策略——丢弃含「空转轮（void turn）」的整条轨迹——从而稳住梯度，把 Qwen2.5-7B base 的 AIME24 从纯文本基线 22.1 拉到 50.5。

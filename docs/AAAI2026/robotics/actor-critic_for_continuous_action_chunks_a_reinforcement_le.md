@@ -13,6 +13,9 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/flyfaerss/ac3](https://github.com/flyfaerss/ac3)  
 **领域**: 机器人操作 / 强化学习  
 **关键词**: action chunking, actor-critic, sparse reward, long-horizon manipulation, self-supervised reward shaping  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/](https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/)  
 
 ## 一句话总结
 AC3 提出了一个直接学习连续动作序列（action chunk）的 actor-critic 框架，通过"仅从成功轨迹更新 actor"的非对称更新规则和基于自监督锚点的内在奖励来稳定稀疏奖励下的长时域机器人操作学习，在 BiGym 和 RLBench 的 25 个任务上取得优于现有方法的成功率。

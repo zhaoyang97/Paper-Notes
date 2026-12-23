@@ -13,13 +13,17 @@ tags:
   - "强化学习校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When More Is Less: Understanding Chain-of-Thought Length in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6QDFsYxtI1](https://openreview.net/forum?id=6QDFsYxtI1)  
 **代码**: https://github.com/PKU-ML/CoT-Length  
 **领域**: LLM推理  
-**关键词**: 思维链, CoT长度, 误差累积, 过度思考, 强化学习校准
+**关键词**: 思维链, CoT长度, 误差累积, 过度思考, 强化学习校准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/)  
 
 ## 一句话总结
 本文系统揭示了"思维链越长越好"是个误解——任务准确率随 CoT 长度呈**倒 U 型**曲线，存在一个随任务难度增大、随模型能力增强而缩短的**最优长度**；作者用一个误差累积理论模型解释了这一现象并推导出 scaling law，进而给出"按最优长度造训练数据 + 推理时按长度过滤投票"两个实用配方。

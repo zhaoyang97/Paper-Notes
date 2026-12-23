@@ -13,13 +13,17 @@ tags:
   - "可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing Video Object Segmentation to Think before it Segments
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Reinforcing_Video_Object_Segmentation_to_Think_before_it_Segments_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解 / 视频目标分割 / 强化学习  
-**关键词**: 视频推理分割, 关键帧选择, GRPO, 思维链, 可验证奖励
+**关键词**: 视频推理分割, 关键帧选择, GRPO, 思维链, 可验证奖励  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/](https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/)  
 
 ## 一句话总结
 Veason-R1 把"视频推理分割（VRS）"重新建模成「先选关键帧、再在该帧定位目标」的两步序列决策，用思维链 SFT 冷启动 + GRPO 强化学习（配套时序/空间/一致性三类可验证奖励）训练单一策略，仅用 ReVOS 一个数据集就在 ReVOS、ReasonVOS、MeViS 上刷到 SOTA，并显著提升抗幻觉鲁棒性。

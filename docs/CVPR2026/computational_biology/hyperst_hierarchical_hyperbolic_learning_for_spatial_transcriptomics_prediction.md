@@ -13,6 +13,9 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/liesgame/HyperST  
 **领域**: 计算生物学 / 病理图像 / 空间转录组  
 **关键词**: 空间转录组、基因表达预测、双曲几何、层级对齐、多模态  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/](https://papernotes.org/CVPR2026/computational_biology/hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/)  
 
 ## 一句话总结
 从 H&E 病理图像直接预测空间转录组（ST）的基因表达时，已有方法只做 spot 级的图-基因匹配、忽略 ST 数据本身的层级结构，本文提出 HyperST：用多层级表征抽取器同时捕捉 spot 级与 niche 级的图像/基因特征，并在**双曲空间**里做层级对齐（对比对齐 HCA + 蕴含对齐 HEA），把分子语义注入图像表征，在四个组织数据集上全面刷新 SOTA。

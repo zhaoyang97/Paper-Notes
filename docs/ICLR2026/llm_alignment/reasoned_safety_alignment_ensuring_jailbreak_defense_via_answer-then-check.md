@@ -13,13 +13,17 @@ tags:
   - "数据高效对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoned Safety Alignment: Ensuring Jailbreak Defense via Answer-Then-Check
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.11629](https://arxiv.org/abs/2509.11629)  
 **代码**: [https://huggingface.co/datasets/ByteDance-Seed/ReSA](https://huggingface.co/datasets/ByteDance-Seed/ReSA)  
 **领域**: AI安全 / LLM对齐  
-**关键词**: 越狱防御, Answer-Then-Check, 安全推理, 长链思维, 数据高效对齐
+**关键词**: 越狱防御, Answer-Then-Check, 安全推理, 长链思维, 数据高效对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/](https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/)  
 
 ## 一句话总结
 提出"先回答后检查"(Answer-Then-Check)策略：模型先在思维链中生成意图答案摘要，再依据安全策略进行安全分析，最后决定输出或拒绝。构建80K ReSA数据集训练后，在7种越狱攻击上防御率达到99.3%(RL版本)，仅500样本即可达全数据集效果。

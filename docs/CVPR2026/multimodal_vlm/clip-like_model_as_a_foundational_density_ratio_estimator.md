@@ -13,13 +13,17 @@ tags:
   - "数据筛选"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-like Model as a Foundational Density Ratio Estimator
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.22881](https://arxiv.org/abs/2506.22881)  
 **代码**: https://github.com/fumiyauchiyama/CLIP_Density_Ratio (有)  
 **领域**: 多模态VLM  
-**关键词**: 密度比估计, 对比学习, 重要性加权, KL散度, 数据筛选
+**关键词**: 密度比估计, 对比学习, 重要性加权, KL散度, 数据筛选  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/](https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/)  
 
 ## 一句话总结
 本文把 CLIP / SigLIP 这类对比训练的图文模型重新解读为"现成的密度比估计器"——对比目标隐式优化的相似度分数正比于对数密度比，由此免训练地导出两个新能力：单 prompt 的重要性加权预训练（F1 最高 +7 分）和图文 KL 散度估计（衡量语义多样性、并据此做数据筛选，效果与 LAION2B 过滤相当）。

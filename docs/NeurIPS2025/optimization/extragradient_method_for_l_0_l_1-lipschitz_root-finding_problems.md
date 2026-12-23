@@ -14,13 +14,17 @@ tags:
   - "min-max优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extragradient Method for $(L_0, L_1)$-Lipschitz Root-finding Problems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22421](https://arxiv.org/abs/2510.22421)  
 **代码**: [github.com/isayantan/L0L1extragradient](https://github.com/isayantan/L0L1extragradient)  
 **领域**: 优化理论 / 变分不等式  
-**关键词**: Extragradient方法, $(L_0,L_1)$-Lipschitz, 根问题, 自适应步长, min-max优化
+**关键词**: Extragradient方法, $(L_0,L_1)$-Lipschitz, 根问题, 自适应步长, min-max优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/](https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/)  
 
 ## 一句话总结
 本文在 $\alpha$-对称 $(L_0,L_1)$-Lipschitz 条件下（放松经典 $L$-Lipschitz 假设）为 extragradient (EG) 方法提出自适应步长策略 $\gamma_k = 1/(c_0 + c_1\|F(x_k)\|^\alpha)$，建立了强单调（线性收敛）、单调（次线性收敛）和 weak Minty（局部收敛）三类根问题的首个完整收敛保证。

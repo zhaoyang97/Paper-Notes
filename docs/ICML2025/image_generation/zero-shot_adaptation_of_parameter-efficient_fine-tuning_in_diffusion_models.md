@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Adaptation of Parameter-Efficient Fine-Tuning in Diffusion Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.04244](https://arxiv.org/abs/2506.04244)  
 **代码**: 无  
 **领域**: 扩散模型 / 模型压缩  
-**关键词**: LoRA迁移, 零样本适配, 子空间投影, 参数高效微调, 扩散模型
+**关键词**: LoRA迁移, 零样本适配, 子空间投影, 参数高效微调, 扩散模型  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/](https://papernotes.org/ICML2025/image_generation/zero-shot_adaptation_of_parameter-efficient_fine-tuning_in_diffusion_models/)  
 
 ## 一句话总结
 提出 ProLoRA，一种免训练的闭式 LoRA 跨模型迁移方法，通过将源 LoRA 在源模型权重子空间和零空间的投影分解重新投射到目标模型的对应空间，实现风格/概念/加速 LoRA 在不同扩散模型间的无损迁移。

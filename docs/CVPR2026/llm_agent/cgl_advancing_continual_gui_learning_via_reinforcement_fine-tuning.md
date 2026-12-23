@@ -13,6 +13,9 @@ tags:
   - "策略熵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称将开源（benchmark / code / model），尚未给出仓库地址  
 **领域**: Agent / 持续学习 / 强化微调  
 **关键词**: GUI Agent, 持续学习, GRPO, 梯度手术, 策略熵  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/](https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/)  
 
 ## 一句话总结
 针对 GUI agent 在 app 频繁更新下"学新忘旧"的问题，本文发现 SFT 学得快但会覆写旧知识、RL（GRPO）抗遗忘但学得慢，于是提出 CGL 框架——用"错误感知路由 + 熵调控加权 + 条件梯度手术"把 SFT 和 GRPO 拧成一股绳，在自建的 AndroidControl-CL 基准上同时拿到最高准确率和近乎为零的遗忘度。

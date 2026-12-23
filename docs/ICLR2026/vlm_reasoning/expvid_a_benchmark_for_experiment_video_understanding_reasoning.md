@@ -14,6 +14,9 @@ tags:
   - "程序理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpVid: A Benchmark for Experiment Video Understanding & Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/OpenGVLab/ExpVid](https://github.com/OpenGVLab/ExpVid)  
 **领域**: 多模态视频理解 / 科学实验 Benchmark  
 **关键词**: MLLM, 实验视频, 科学推理, wet-lab, 细粒度感知, 程序理解  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/)  
 
 ## 一句话总结
 ExpVid 是首个系统评测多模态大模型（MLLM）理解**真实湿实验室实验视频**能力的基准，用「细粒度感知→程序理解→科学推理」三级任务层次，揭示当前模型擅长粗粒度识别、却在细节辨识、状态跟踪和「从操作推到科学结论」上严重失分。

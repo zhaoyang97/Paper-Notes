@@ -13,13 +13,17 @@ tags:
   - "代码理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Lean on Priors, Not Programming Language Semantics
 
 **会议**: ICML 2026  
 **arXiv**: [2510.03415](https://arxiv.org/abs/2510.03415)  
 **代码**: https://EngineeringSoftware.github.io/PLSemanticsBench (有)  
 **领域**: 可解释性 / LLM 代码推理 / 形式语义评测  
-**关键词**: 形式语义, 程序执行, 规则条件化, 语义扰动, 代码理解
+**关键词**: 形式语义, 程序执行, 规则条件化, 语义扰动, 代码理解  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/](https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/)  
 
 ## 一句话总结
 作者构建 PLSemanticsBench——把一个 featherweight C 语言 $\text{C}^{\star}$ 配上 small-step 操作语义 $\mathbb{S}$ 与 K 语义 $\mathbb{K}$ 两套形式系统，并通过 KeywordSwap（互换 `+`/`-` 等运算符语义）与 KeywordObf（替换为 Caucasian-Albanian 罕用符号）系统性扰动语义，测了 11 个前沿 LLM 后发现：标准语义下最高 90% 的最终状态预测准确率，在语义扰动下骤降 40–60 个百分点，长程规则保持准确率最高只有 35%，说明当代 LLM 主要靠预训练词法先验、而不是真的在按显式形式规则做推理。

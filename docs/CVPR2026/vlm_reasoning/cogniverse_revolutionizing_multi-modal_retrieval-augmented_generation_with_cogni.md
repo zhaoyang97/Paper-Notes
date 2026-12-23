@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniVerse: Revolutionizing Multi-Modal Retrieval-Augmented Generation with Cognitive Reflection and Geometric Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.29602](https://arxiv.org/abs/2605.29602)  
 **代码**: 无（论文未提供）  
 **领域**: 多模态VLM / 检索增强生成（MMRAG） / 图学习  
-**关键词**: 多模态RAG, 自适应检索, 双曲嵌入, 谱图精化, 最优传输
+**关键词**: 多模态RAG, 自适应检索, 双曲嵌入, 谱图精化, 最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/](https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/)  
 
 ## 一句话总结
 CogniVerse 把"人脑式反思—检索—综合"三步搬进多模态 RAG：先用一个认知反思模块判断"这题要不要查外部知识、查回来的内容相不相关"，再把图文与知识图谱对齐到双曲空间并用谱图理论裁出查询相关子图，最后用最优传输损失生成兼顾局部准确与全局连贯的答案，在三个 MMQA 数据集上准确率、连贯度、检索精度全面超过 MuRAG/MMCoQA/GraphRAG，同时还降低了检索延迟。

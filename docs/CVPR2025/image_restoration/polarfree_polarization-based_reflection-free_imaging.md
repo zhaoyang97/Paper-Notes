@@ -13,13 +13,17 @@ tags:
   - "频域损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolarFree: Polarization-based Reflection-Free Imaging
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18055](https://arxiv.org/abs/2503.18055)  
 **代码**: [https://github.com/mdyao/PolarFree](https://github.com/mdyao/PolarFree)  
 **领域**: 图像复原  
-**关键词**: 反射去除, 偏振成像, 扩散模型, 大规模数据集, 频域损失
+**关键词**: 反射去除, 偏振成像, 扩散模型, 大规模数据集, 频域损失  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/](https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/)  
 
 ## 一句话总结
 构建 6500 对的大规模 RGB-偏振图像数据集 PolaRGB，并提出 PolarFree 两阶段网络——先用条件扩散模型生成无反射先验，再用去反射骨干网络分离透射层，在偏振引导的反射去除任务上超越先前方法约 2dB PSNR。

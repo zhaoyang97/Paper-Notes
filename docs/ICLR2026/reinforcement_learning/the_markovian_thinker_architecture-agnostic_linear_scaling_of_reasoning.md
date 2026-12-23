@@ -13,13 +13,17 @@ tags:
   - "KV cache"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Markovian Thinker: Architecture-Agnostic Linear Scaling of Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3As6AQ9ELI](https://openreview.net/forum?id=3As6AQ9ELI)  
 **代码**: 无（论文称基于 verl + sglang 实现，未明确放出仓库）  
 **领域**: LLM推理 / 强化学习 / LLM效率  
-**关键词**: 马尔可夫思考, 长链推理, RLVR, 线性计算, KV cache
+**关键词**: 马尔可夫思考, 长链推理, RLVR, 线性计算, KV cache  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/)  
 
 ## 一句话总结
 本文提出 **Delethink**：让推理大模型把一条超长思维链拆成若干固定长度的"块"，每一块只携带上一块末尾的少量 token 作为"马尔可夫状态"、删掉其余历史，从而在**不改动任何模型结构**的前提下，把推理的计算从二次降到线性、显存保持常数，并能直接用 RL 训练，效果追平甚至超过标准长链思考（LongCoT）。

@@ -13,13 +13,17 @@ tags:
   - "LLM可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translate Policy to Language: Flow Matching Generated Rewards for LLM Explanations
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.12530](https://arxiv.org/abs/2502.12530)  
 **代码**: 无  
 **领域**: 扩散模型/LLM对齐  
-**关键词**: 策略解释, Rectified Flow, 分布式奖励, RLAIF, LLM可解释性
+**关键词**: 策略解释, Rectified Flow, 分布式奖励, RLAIF, LLM可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/](https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/)  
 
 ## 一句话总结
 提出一个通用框架，利用Rectified Flow生成分布式奖励来训练解释生成LLM，通过连续归一化流（CNF）捕捉人类对解释评判的多元概率特性，并在理论上证明CNF能有效恢复真实人类奖励分布，在SMAC、MMLU、MathQA等任务上显著超越RLHF/RLAIF基线。

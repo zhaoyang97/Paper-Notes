@@ -13,13 +13,17 @@ tags:
   - "AI 伦理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentives Of EdTech: A Systematic Review Of EduNLP Research
 
 **会议**: ACL2026  
 **arXiv**: [2606.13691](https://arxiv.org/abs/2606.13691)  
 **代码**: 预注册于 OSF（无代码仓库）  
 **领域**: NLP / 教育 NLP（EduNLP）系统综述  
-**关键词**: 教育技术、系统文献综述、利益相关者、研究激励、AI 伦理
+**关键词**: 教育技术、系统文献综述、利益相关者、研究激励、AI 伦理  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/](https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/)  
 
 ## 一句话总结
 这是首个聚焦 ACL Anthology 的 EduNLP（教育自然语言处理）系统文献综述：作者手工标注 2024–2025 年 BEA/NLP4CALL workshop 与主会的 204 篇论文，从任务、动机、利益相关者纳入、激励结构、伦理风险五个维度盘点全领域，发现一个核心张力——研究被私营部门激励（商业自动评分等）牵着走，而教育基础设施真正的需求（尤其是教师）被系统性忽视：教师仅在 33.3% 论文中被当作受益者、真实部署仅占 9.8%、伦理参与多停留在"承认"而非"行动"。

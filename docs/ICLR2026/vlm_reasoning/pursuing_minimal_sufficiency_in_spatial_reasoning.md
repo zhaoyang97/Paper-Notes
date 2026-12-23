@@ -13,13 +13,17 @@ tags:
   - "朝向定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pursuing Minimal Sufficiency in Spatial Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bZAKJwyn1n](https://openreview.net/forum?id=bZAKJwyn1n)  
 **代码**: https://github.com/gyj155/mssr  
 **领域**: 多模态VLM / 空间推理 / Agent  
-**关键词**: 空间推理, 最小充分集, 双智能体, 视觉编程, 朝向定位
+**关键词**: 空间推理, 最小充分集, 双智能体, 视觉编程, 朝向定位  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/)  
 
 ## 一句话总结
 针对 VLM 在 3D 空间推理上既"看不准"又"被冗余信息带偏"的双重瓶颈，本文提出零样本双智能体框架 MSSR：感知智能体用视觉编程主动查询 3D 场景、推理智能体迭代地剪枝并按需补全，最终凑出一个"最小充分集（MSS）"再作答，在 MMSI-Bench 与 ViewSpatial-Bench 上分别比 GPT-4o backbone 提升 +19.2 和 +16.8 个百分点。

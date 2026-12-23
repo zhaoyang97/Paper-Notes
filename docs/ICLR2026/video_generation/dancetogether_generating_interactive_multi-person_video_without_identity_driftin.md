@@ -13,13 +13,17 @@ tags:
   - "交互一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DanceTogether: Generating Interactive Multi-Person Video without Identity Drifting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7VEECFBzmm](https://openreview.net/forum?id=7VEECFBzmm)  
 **代码**: 待确认  
 **领域**: 视频生成 / 可控人物动画 / 多人交互  
-**关键词**: 多人视频生成、身份保持、姿态控制、MaskPoseAdapter、交互一致性
+**关键词**: 多人视频生成、身份保持、姿态控制、MaskPoseAdapter、交互一致性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/](https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/)  
 
 ## 一句话总结
 DanceTogether 用单张参考图和每个演员各自的姿态-掩码序列生成长时多人交互视频，核心是把“这个人是谁”和“这个人怎么动”在扩散去噪过程中持续绑定，从而显著缓解双人换位、遮挡和肢体接触时的身份漂移。

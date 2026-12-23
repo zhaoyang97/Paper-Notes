@@ -13,13 +13,17 @@ tags:
   - "AdamW"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cautious Optimizers: Improving Training with One Line of Code
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zBPZeRjfgu](https://openreview.net/forum?id=zBPZeRjfgu)  
 **代码**: 待确认  
 **领域**: 优化器 / LLM 预训练  
-**关键词**: 动量优化器, 符号一致性掩码, 哈密顿动力学, 单调下降, AdamW
+**关键词**: 动量优化器, 符号一致性掩码, 哈密顿动力学, 单调下降, AdamW  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/](https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/)  
 
 ## 一句话总结
 给任意动量优化器加一行代码：只在「更新方向」与「当前梯度」符号一致的坐标上更新，否则把这些坐标的更新清零并按比例放大补偿，由此得到 C-AdamW / C-Lion 等"谨慎版"，在不动原超参的前提下持续加速 LLM 预训练和图像分类。

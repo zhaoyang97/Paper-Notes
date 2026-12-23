@@ -13,13 +13,17 @@ tags:
   - "query-agnostic 攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Poisoning Attacks on Medical Multi-Modal Retrieval-Augmented Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2605.10253](https://arxiv.org/abs/2605.10253)  
 **代码**: https://github.com/ypr17/M3Att  
 **领域**: LLM安全  
-**关键词**: 知识投毒、医学 RAG、PGD 扰动、临床歧义、query-agnostic 攻击
+**关键词**: 知识投毒、医学 RAG、PGD 扰动、临床歧义、query-agnostic 攻击  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/](https://papernotes.org/ACL2026/llm_safety/knowledge_poisoning_attacks_on_medical_multi-modal_retrieval-augmented_generatio/)  
 
 ## 一句话总结
 作者提出 M3Att——首个面向医学多模态 RAG 的 **query-agnostic** 知识投毒框架，用"分布引导的视觉 PGD 触发"做检索劫持 + "临床歧义引导的文本改写"绕过 LVLM 自纠错，在 5 个 LVLM × 5 数据集 × 4 个医学任务上以 <1% 的投毒率（无需查询知识、视觉扰动 $\epsilon=16/255$）平均把下游效用拉低 8.78%，且对图聚类 / 文本聚类 / 图文一致性等 3 种 pre-retrieval 防御鲁棒。

@@ -12,13 +12,17 @@ tags:
   - "Token剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Match-Any-Events: Zero-Shot Motion-Robust Feature Matching Across Wide Baselines for Event Cameras
 
 **会议**: ECCV2026  
 **arXiv**: [2604.18744](https://arxiv.org/abs/2604.18744)  
 **代码**: [https://github.com/spikelab-jhu/Match-Any-Events](https://github.com/spikelab-jhu/Match-Any-Events)  
 **领域**: 事件相机特征匹配  
-**关键词**: 事件相机, 宽基线匹配, 零样本泛化, 时空Transformer, Token剪枝
+**关键词**: 事件相机, 宽基线匹配, 零样本泛化, 时空Transformer, Token剪枝  
+**网页版**: [https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/)  
 
 ## 一句话总结
 

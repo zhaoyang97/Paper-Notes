@@ -13,13 +13,17 @@ tags:
   - "Thinking in Modality"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Archon: A Unified Multimodal Model for Holistic Digital Human Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.30311](https://arxiv.org/abs/2605.30311)  
 **代码**: 项目页 https://zju3dv.github.io/archon/ （未见开源代码）  
 **领域**: 视频生成 / 多模态VLM / 数字人  
-**关键词**: 数字人生成、统一多模态模型、自回归、语义视频、Thinking in Modality
+**关键词**: 数字人生成、统一多模态模型、自回归、语义视频、Thinking in Modality  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/](https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/)  
 
 ## 一句话总结
 Archon 把数字人涉及的 7 种模态（描述、文本脚本、语音、3DMM 动画、语义视频、图像、视频）各自离散化成 token，用一个自回归大模型在 72 个任务上预训练，实现任意模态到任意模态的生成/理解/编辑；并通过「语义视频 4× 压缩 token + 语义驱动扩散解码」解决高帧率说话视频的 token 爆炸，通过「Thinking in Modality」把语音→视频这类高歧义任务拆成逐模态中间步以稳住质量。

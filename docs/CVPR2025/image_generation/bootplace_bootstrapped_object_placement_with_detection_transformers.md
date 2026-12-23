@@ -13,13 +13,17 @@ tags:
   - "copy-paste"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BootPlace: Bootstrapped Object Placement with Detection Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.21991](https://arxiv.org/abs/2503.21991)  
 **代码**: [https://github.com/RyanHangZhou/BOOTPLACE](https://github.com/RyanHangZhou/BOOTPLACE)  
 **领域**: 扩散模型 / 目标检测  
-**关键词**: 物体放置, 图像合成, 检测变换器, 自举训练, copy-paste
+**关键词**: 物体放置, 图像合成, 检测变换器, 自举训练, copy-paste  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/](https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/)  
 
 ## 一句话总结
 提出 BootPlace，将物体放置问题重新定义为"放置即检测"问题，通过在物体减除背景上训练检测变换器识别候选区域，再用负相关语义互补将目标物体匹配到最佳区域，在 Cityscapes 上 top-5 IOU 比 SOTA 提升约 4×。

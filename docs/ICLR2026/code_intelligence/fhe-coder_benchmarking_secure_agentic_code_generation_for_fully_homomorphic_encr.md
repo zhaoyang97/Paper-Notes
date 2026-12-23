@@ -15,6 +15,9 @@ tags:
   - "Lattice Estimator"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码/主页**: [https://fhe-coder.github.io](https://fhe-coder.github.io)  
 **领域**: 智能体代码生成 / 隐私计算 / 全同态加密  
 **关键词**: FHE, TFHE, CKKS, LLM Agent, RAG, 安全验证, Lattice Estimator  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/](https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/)  
 
 ## 一句话总结
 针对"LLM 生成的 FHE 代码功能通过却密码学不安全"这一致命盲区，提出三阶段智能体框架 FHE-Coder（提示形式化器 + 专家增强 RAG + 安全验证器）并配套新指标 Pass@1(func sec) 与 10 任务基准，让多种 LLM 在 TFHE/CKKS 上稳定产出可编译、功能正确且可验证安全的同态加密代码。

@@ -13,13 +13,17 @@ tags:
   - "多智能体感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2603.24329](https://arxiv.org/abs/2603.24329)  
 **代码**: [项目主页](https://hats-ict.github.io/gameplayqa/)  
 **领域**: 视频理解  
-**关键词**: 视频问答, 多视角理解, 游戏AI, 幻觉诊断, 多智能体感知
+**关键词**: 视频问答, 多视角理解, 游戏AI, 幻觉诊断, 多智能体感知  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/](https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/)  
 
 ## 一句话总结
 

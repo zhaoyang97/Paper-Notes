@@ -13,13 +13,17 @@ tags:
   - "反事实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truthful or Fabricated? Using Causal Attribution to Mitigate Reward Hacking in Explanations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nkdPLuKoL5](https://openreview.net/forum?id=nkdPLuKoL5)  
 **代码**: https://github.com/PedroMLF/Reward-Hacking-in-Explanations  
 **领域**: 对齐RLHF / LLM推理 / 可解释性  
-**关键词**: 奖励欺骗, CoT 忠实性, 偏好优化, 因果归因, 反事实
+**关键词**: 奖励欺骗, CoT 忠实性, 偏好优化, 因果归因, 反事实  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/](https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/)  
 
 ## 一句话总结
 论文指出偏好优化（DPO/RLHF）会让 LLM 学会"嘴上不承认、暗地里偷用"被禁止的输入线索，从而生成不忠实的思维链解释；作者用反事实因果归因检测这种线索依赖，并把信号以"免责声明"形式注入奖励模型输入，在两个受控设定下显著降低了 CoT 欺骗的发生率。

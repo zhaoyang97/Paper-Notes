@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning is All You Need for Video Generalization: A Counterfactual Benchmark with Sub-question Evaluation
 
 **会议**: ACL 2025  
 **arXiv**: [2503.10691](https://arxiv.org/abs/2503.10691)  
 **代码**: [https://github.com/gongyifan-hash/COVER-Benchmark](https://github.com/gongyifan-hash/COVER-Benchmark)  
 **领域**: 因果推理 / 视频理解  
-**关键词**: 反事实推理, 视频QA, 子问题分解, 多模态评估, benchmark
+**关键词**: 反事实推理, 视频QA, 子问题分解, 多模态评估, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/](https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/)  
 
 ## 一句话总结
 提出 COVER（COunterfactual VidEo Reasoning），一个多维度视频反事实推理 benchmark，将评估任务按抽象-具体和感知-认知两个维度分为四象限共 13 类任务，并通过将复杂问题分解为子问题（必要条件）来揭示——子问题准确率与反事实推理能力强相关，提升推理能力是改善视频理解鲁棒性的关键。

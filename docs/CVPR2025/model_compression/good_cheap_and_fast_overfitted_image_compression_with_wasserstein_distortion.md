@@ -13,13 +13,17 @@ tags:
   - "纹理重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good, Cheap, and Fast: Overfitted Image Compression with Wasserstein Distortion
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00505](https://arxiv.org/abs/2412.00505)  
 **代码**: 无（提供了重建结果数据下载）  
 **领域**: 模型压缩  
-**关键词**: 图像压缩, Wasserstein失真, 感知质量, 过拟合编解码器, 纹理重建
+**关键词**: 图像压缩, Wasserstein失真, 感知质量, 过拟合编解码器, 纹理重建  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/](https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/)  
 
 ## 一句话总结
 本文将Wasserstein Distortion（WD）作为优化目标应用于过拟合图像编解码器C3，结合公共随机性实现纹理再采样，在保持极低解码复杂度（<1% MACs of HiFiC）的同时达到与生成式压缩方法相当的视觉质量-码率权衡。

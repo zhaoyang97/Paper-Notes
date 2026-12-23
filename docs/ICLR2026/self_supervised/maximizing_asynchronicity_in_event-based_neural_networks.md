@@ -13,13 +13,17 @@ tags:
   - "A2S"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximizing Asynchronicity in Event-based Neural Networks
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.11165](https://arxiv.org/abs/2505.11165)  
 **代码**: [github.com/haohq19/eva](https://github.com/haohq19/eva)  
 **领域**: 事件相机/高效推理  
-**关键词**: 事件相机, 异步处理, 线性注意力, 自监督学习, RWKV-6, A2S
+**关键词**: 事件相机, 异步处理, 线性注意力, 自监督学习, RWKV-6, A2S  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/](https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/)  
 
 ## 一句话总结
 提出EVA框架，将事件类比为语言token，用基于RWKV-6的线性注意力异步编码器实现逐事件特征更新，结合多表示预测(MRP)+下一表示预测(NRP)的自监督学习获得可泛化特征，首次在异步-同步(A2S)范式中成功完成高难度目标检测任务(Gen1数据集0.477 mAP)。

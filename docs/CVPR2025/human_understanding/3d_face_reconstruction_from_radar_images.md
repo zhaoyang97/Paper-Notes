@@ -13,13 +13,17 @@ tags:
   - "人脸重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Face Reconstruction From Radar Images
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02403](https://arxiv.org/abs/2412.02403)  
 **代码**: 无  
 **领域**: 人体理解 / 3D人脸重建 / 雷达成像  
-**关键词**: mmWave雷达, 3DMM, Analysis-by-Synthesis, 可学习渲染器, 人脸重建
+**关键词**: mmWave雷达, 3DMM, Analysis-by-Synthesis, 可学习渲染器, 人脸重建  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/](https://papernotes.org/CVPR2025/human_understanding/3d_face_reconstruction_from_radar_images/)  
 
 ## 一句话总结
 首次从毫米波雷达图像进行3D人脸重建：用物理雷达渲染器生成合成数据集训练CNN编码器估计BFM参数，再通过学习一个可微分雷达渲染器构建model-based autoencoder，在合成数据上实现2.56mm平均点距精度，并可在推理时无监督优化参数。

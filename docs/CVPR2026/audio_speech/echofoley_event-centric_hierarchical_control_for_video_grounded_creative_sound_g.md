@@ -13,13 +13,17 @@ tags:
   - "slow-fast thinking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EchoFoley_Event-Centric_Hierarchical_Control_for_Video_Grounded_Creative_Sound_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://echofoley.github.io/（代码未公开）  
 **领域**: 视频生成音频 / Foley 生成 / 多模态  
-**关键词**: video-to-audio、Foley 音效、事件级控制、agentic 框架、slow-fast thinking
+**关键词**: video-to-audio、Foley 音效、事件级控制、agentic 框架、slow-fast thinking  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/](https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/)  
 
 ## 一句话总结
 针对现有视频配音模型「视觉主导、听不懂文本指令、做不了细粒度编辑」的问题，本文提出 EchoFoley 任务（用符号化「发声事件」表示 + 三层控制粒度），配套 6k 规模密标注 benchmark，并设计了 training-free 的 agentic 框架 EchoVidia（slow-fast thinking + 动作池），在可控性上比最强 baseline 提升约 40.7%、感知质量提升 12.5%。

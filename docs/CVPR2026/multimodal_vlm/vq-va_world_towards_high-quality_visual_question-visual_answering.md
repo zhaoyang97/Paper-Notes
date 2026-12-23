@@ -13,13 +13,17 @@ tags:
   - "世界知识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-VA World: Towards High-Quality Visual Question-Visual Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gou_VQ-VA_World_Towards_High-Quality_Visual_Question-Visual_Answering_CVPR_2026_paper.html)  
 **代码**: https://github.com/chenhuigou/VQ-VA-World  
 **领域**: 多模态VLM  
-**关键词**: 视觉问答、图像生成、数据构建、Agent流水线、世界知识
+**关键词**: 视觉问答、图像生成、数据构建、Agent流水线、世界知识  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/](https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/)  
 
 ## 一句话总结
 这篇论文把"看图提问、用图回答"（Visual Question-Visual Answering, VQ-VA）这一原本只有 GPT-Image / NanoBanana 等闭源系统才有的能力带给开源模型：用一条五智能体流水线从网页图文交错文档里挖出约 180 万条"需要世界知识与推理才能完成图像变换"的训练样本，外加人工标注的 IntelligentBench 评测集；在这批数据上微调 LightFusion 后，IntelligentBench 得分从 7.78 飙到 53.06，超过所有开源模型并大幅缩小与闭源系统的差距。

@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19206](https://arxiv.org/abs/2602.19206)  
 **代码**: [GitHub](https://github.com/zhushengxinyue/GS-CLIP)  
 **领域**:目标检测  
-**关键词**: 零样本3D异常检测, CLIP, 几何感知提示, 多视图融合, 点云
+**关键词**: 零样本3D异常检测, CLIP, 几何感知提示, 多视图融合, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/](https://papernotes.org/CVPR2026/object_detection/gs-clip_zero-shot_3d_anomaly_detection_by_geometry-aware_prompt_and_synergistic_/)  
 
 ## 一句话总结
 

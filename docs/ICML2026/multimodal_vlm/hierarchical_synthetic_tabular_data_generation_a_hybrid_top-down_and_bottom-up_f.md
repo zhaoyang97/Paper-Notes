@@ -13,13 +13,17 @@ tags:
   - "XGBoost 条件生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Synthetic Tabular Data Generation: A Hybrid Top-Down and Bottom-Up Framework
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28198](https://arxiv.org/abs/2605.28198)  
 **代码**: 无  
 **领域**: 合成表格数据生成 / 多模态金融数据 / 弱多模态对齐 / 可控生成  
-**关键词**: 表格合成、Top-Down/Bottom-Up、规则约束、LLM 作为规则生成器、XGBoost 条件生成
+**关键词**: 表格合成、Top-Down/Bottom-Up、规则约束、LLM 作为规则生成器、XGBoost 条件生成  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/](https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/)  
 
 ## 一句话总结
 本文提出 H-TDBU 框架：用 LLM 或人工写的规则在 top-down 路径生成"逻辑骨架" $\mathcal{S}$，再用 RandomForest/XGBoost/CTGAN 等轻量 bottom-up 生成器学习"统计纹理" $z$，最后通过条件生成器 $G(z\in\mathcal{Z}\mid\mathcal{S})$ 把两者拼起来并用 TSTR + XModal 反馈循环迭代修正，在弱多模态金融基准上 TSTR AUROC 优于纯神经网络 baseline 同时保持跨模态一致性。

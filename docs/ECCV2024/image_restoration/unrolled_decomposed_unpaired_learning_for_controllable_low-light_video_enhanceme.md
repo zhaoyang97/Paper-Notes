@@ -13,13 +13,17 @@ tags:
   - "人类感知反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unrolled Decomposed Unpaired Learning for Controllable Low-Light Video Enhancement
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.12316](https://arxiv.org/abs/2408.12316)  
 **代码**: [有](https://github.com/lingyzhu0101/UDU.git)  
 **领域**: 图像恢复  
-**关键词**: 低光视频增强, 无配对学习, 深度展开, 时序一致性, 人类感知反馈
+**关键词**: 低光视频增强, 无配对学习, 深度展开, 时序一致性, 人类感知反馈  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/](https://papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)  
 
 ## 一句话总结
 

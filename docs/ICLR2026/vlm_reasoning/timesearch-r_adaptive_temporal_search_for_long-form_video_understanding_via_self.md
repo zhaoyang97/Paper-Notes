@@ -13,13 +13,17 @@ tags:
   - "交错文本-视频推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSearch-R: Adaptive Temporal Search for Long-Form Video Understanding via Self-Verification Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gqb1hvuGcj](https://openreview.net/forum?id=gqb1hvuGcj)  
 **代码**: https://github.com/Time-Search/TimeSearch-R  
 **领域**: 多模态VLM / 视频理解 / LLM推理  
-**关键词**: 时序搜索, 长视频理解, 强化学习, 自验证, 交错文本-视频推理
+**关键词**: 时序搜索, 长视频理解, 强化学习, 自验证, 交错文本-视频推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/](https://papernotes.org/ICLR2026/vlm_reasoning/timesearch-r_adaptive_temporal_search_for_long-form_video_understanding_via_self/)  
 
 ## 一句话总结
 TimeSearch-R 把长视频里的「时序搜索」重写成一个文本与视频检索交错进行的多轮推理过程，并用一种带「完整性自验证」的 GRPO（GRPO-CSV）做强化学习，让模型自己学会该看哪几帧、看够没看够，在时序搜索、长视频理解、复杂视频推理三类基准上全面超过手工搜索流程和纯文本推理模型。

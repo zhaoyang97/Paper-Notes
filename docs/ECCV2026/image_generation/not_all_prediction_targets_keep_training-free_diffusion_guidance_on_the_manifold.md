@@ -13,13 +13,17 @@ tags:
   - "流形保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Prediction Targets Keep Training-Free Diffusion Guidance on the Manifold
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00647](https://arxiv.org/abs/2607.00647)  
 **代码**: [https://github.com/ManLuML/on-manifold-tfg](https://github.com/ManLuML/on-manifold-tfg)  
 **领域**: 扩散模型  
-**关键词**: 训练免引导, 预测目标, 扩散模型, 流匹配, 流形保持
+**关键词**: 训练免引导, 预测目标, 扩散模型, 流匹配, 流形保持  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/](https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/)  
 
 ## 一句话总结
 本文从理论上证明扩散模型的预测目标（$\epsilon$-prediction / $v$-prediction / $x$-prediction）在训练免引导（training-free guidance）下形成严格的误差放大层级，$\epsilon$-prediction 因恢复公式中 $1/t$ 因子在高噪声步发散而导致样本脱离数据流形，而 $x$-prediction 直接输出干净图像、无误差放大；实验通过 crossed-lines 控制消融、143 种鸟类细粒度基准和风格迁移三个维度验证了该层级，并引入 Child FID 作为流形感知评估指标。

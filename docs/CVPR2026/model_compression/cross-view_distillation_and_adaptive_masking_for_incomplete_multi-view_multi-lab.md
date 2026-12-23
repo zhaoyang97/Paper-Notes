@@ -13,6 +13,9 @@ tags:
   - "自适应掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-View Distillation and Adaptive Masking for Incomplete Multi-View Multi-Label Classification
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多视图学习 / 多标签分类  
 **关键词**: 不完整多视图、多标签分类、视图不平衡、跨视图蒸馏、自适应掩码  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/](https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/)  
 
 ## 一句话总结
 针对"视图与标签双重缺失"的多标签分类，本文用一个强视图当 teacher 去蒸馏其余弱视图、再用一个可学习的二值门控把蒸馏后仍然不可靠的视图直接屏蔽掉，在六个数据集上稳定超过九个 SOTA。

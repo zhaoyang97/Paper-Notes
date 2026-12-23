@@ -13,6 +13,9 @@ tags:
   - "对象中心表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-JEPA: Learning World Models through Object-Level Latent Masking
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/galilai-group/cjepa  
 **领域**: 因果推理/世界模型  
 **关键词**: 世界模型, 对象级掩码, JEPA, 因果归纳偏置, 对象中心表示  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/](https://papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/)  
 
 ## 一句话总结
 

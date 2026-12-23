@@ -12,13 +12,17 @@ tags:
   - "Total Variation Mixing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local and Mixing-Based Algorithms for Gaussian Graphical Model Selection from Glauber Dynamics
 
 **会议**: ICML 2026  
 **arXiv**: [2412.18594](https://arxiv.org/abs/2412.18594)  
 **代码**: 暂未公开  
 **领域**: 概率图模型 / 结构学习 / Glauber 动力学  
-**关键词**: Gaussian Graphical Model、Glauber Dynamics、Dobrushin Condition、Burn-in/Thinning、Total Variation Mixing
+**关键词**: Gaussian Graphical Model、Glauber Dynamics、Dobrushin Condition、Burn-in/Thinning、Total Variation Mixing  
+**网页版**: [https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/](https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/)  
 
 ## 一句话总结
 作者首次研究"从单条 Gaussian Glauber 动力学轨迹"中学习高斯图模型结构的问题，提出两种互补算法：LET-GL（基于 i,i,j,i 窗口的局部边检测、完美并行）和 BTR-GL（在 Dobrushin 条件下用 burn-in/thinning 把轨迹"解相关"成近似 i.i.d. 样本再喂给现成 i.i.d. 学习器），并给出有限样本恢复保证 + 信息论下界 + 一个独立有用的随机扫描高斯 Gibbs sampler 的 TV mixing 上界。

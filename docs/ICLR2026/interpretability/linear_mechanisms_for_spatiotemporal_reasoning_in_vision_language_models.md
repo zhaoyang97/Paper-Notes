@@ -14,6 +14,9 @@ tags:
   - "视频时序推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Mechanisms for Spatiotemporal Reasoning in Vision Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Raphoo/linear-mech-vlms](https://github.com/Raphoo/linear-mech-vlms)  
 **领域**: 机制可解释性 / VLM 空间推理  
 **关键词**: 机制可解释性, 空间推理, 线性表示假设, 因果干预, 激活操控, 视频时序推理  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/](https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/)  
 
 ## 一句话总结
 本文发现 VLM 做空间推理时，会把视觉里物体的位置信息以**线性的"空间 ID"向量**绑定到对应物体词的文本激活上，再在语言空间里完成推理；通过因果干预证明只改这个空间 ID 就能系统性翻转模型对"左/右、远/近"的判断，并把同一机制扩展到视频模型的"时序 ID"。

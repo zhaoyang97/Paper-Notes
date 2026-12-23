@@ -13,13 +13,17 @@ tags:
   - "Masked Next-Token Prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Audio Language Modeling with Continuous-Valued Tokens and Masked Next-Token Prediction
 
 **会议**: ICML 2025  
 **arXiv**: [2507.09834](https://arxiv.org/abs/2507.09834)  
 **代码**: 有（项目页面）  
 **领域**: Image Generation (Audio Generation)  
-**关键词**: 音频生成, 连续值 Token, 语言模型, Token-wise Diffusion, Masked Next-Token Prediction
+**关键词**: 音频生成, 连续值 Token, 语言模型, Token-wise Diffusion, Masked Next-Token Prediction  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/](https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/)  
 
 ## 一句话总结
 本文研究不使用离散 Token 的因果语言模型进行音频生成，利用 token-wise diffusion 建模连续值 next-token 分布，并提出 masked next-token prediction 任务，以 193M 参数在 AudioCaps 上达到与 SOTA 扩散模型相当的性能。

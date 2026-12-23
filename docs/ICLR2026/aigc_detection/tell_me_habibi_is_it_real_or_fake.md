@@ -13,13 +13,17 @@ tags:
   - "多语种"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tell me Habibi, is it Real or Fake?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EbrPXZTVJ9](https://openreview.net/forum?id=EbrPXZTVJ9)  
 **代码**: 数据集公开（论文称 public，具体链接以原文为准）  
 **领域**: AIGC检测 / 音视频深度伪造 / 数据集与基准  
-**关键词**: 深度伪造检测、Arabic-English语码转换、音视频数据集、时序定位、多语种
+**关键词**: 深度伪造检测、Arabic-English语码转换、音视频数据集、时序定位、多语种  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/](https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/)  
 
 ## 一句话总结
 本文提出 **ArEnAV**——首个面向「阿拉伯语-英语句内语码转换（code-switching, CSW）」的大规模音视频深度伪造数据集（387k 视频、765+ 小时），用一条整合 4 个 TTS + 2 个唇形同步模型的生成流水线，把真实 YouTube 视频里说话内容做「内容驱动」的语义篡改，并系统证明现有 SOTA 检测/定位模型与人类在这种多语种、语码转换场景下几乎全部失效。

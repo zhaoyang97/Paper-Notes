@@ -12,13 +12,17 @@ tags:
   - "透视-全景匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HypeVPR: Exploring Hyperbolic Space for Perspective to Equirectangular Visual Place Recognition
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.04764](https://arxiv.org/abs/2506.04764)  
 **代码**: [https://suhan-woo.github.io/HypeVPR/](https://suhan-woo.github.io/HypeVPR/) (Project Page)  
 **领域**: 其他  
-**关键词**: 视觉位置识别, 双曲空间, 全景图像, 层次化嵌入, 透视-全景匹配
+**关键词**: 视觉位置识别, 双曲空间, 全景图像, 层次化嵌入, 透视-全景匹配  
+**网页版**: [https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/](https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/)  
 
 ## 一句话总结
 本文提出 HypeVPR，一个基于双曲空间层次化嵌入的视觉位置识别框架，专门解决透视图像（查询）与全景图像（数据库）之间的跨视场匹配问题，通过在 Poincaré 球中从局部到全局构建多级描述子，实现精度-效率-存储的灵活平衡，检索速度比滑窗基线快数倍且精度相当。

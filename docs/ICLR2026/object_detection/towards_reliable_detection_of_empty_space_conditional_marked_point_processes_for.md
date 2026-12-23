@@ -13,13 +13,17 @@ tags:
   - "似然训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Detection of Empty Space: Conditional Marked Point Processes for Object Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M2KLWLHzX0](https://openreview.net/forum?id=M2KLWLHzX0)  
 **代码**: https://github.com/CMPPP-CV/cmpppnet  
 **领域**: 目标检测 / 不确定性估计 / 自动驾驶感知  
-**关键词**: 标记点过程, 空间统计, 置信度校准, 空区检测, 似然训练
+**关键词**: 标记点过程, 空间统计, 置信度校准, 空区检测, 似然训练  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/](https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/)  
 
 ## 一句话总结
 把目标检测重新建模成"标记泊松点过程"（CMPPP）——目标中心是点、宽高与类别是标记，用极大似然端到端训练，从而能对"某个区域是否真的没有障碍物（可通行）"给出有良好校准的概率估计，且检测精度与常规检测器相当。

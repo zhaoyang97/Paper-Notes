@@ -13,13 +13,17 @@ tags:
   - "红队"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking Vision-Language Models Through the Visual Modality
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00583](https://arxiv.org/abs/2605.00583)  
 **代码**: 未公开  
 **领域**: 多模态VLM / AI 安全 / 越狱攻击  
-**关键词**: VLM 安全, 越狱攻击, 视觉密码, 跨模态对齐缺口, 红队
+**关键词**: VLM 安全, 越狱攻击, 视觉密码, 跨模态对齐缺口, 红队  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/](https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/)  
 
 ## 一句话总结
 作者提出 4 种只通过视觉输入就能越狱前沿 VLM 的攻击（视觉密码 / 物体替换 / 文本替换 / 视觉类比谜题），在 6 个前沿 VLM 上系统验证了"文本端的安全对齐不会自动迁移到视觉端"，并用 mechanistic 分析揭示了背后的层级机理。

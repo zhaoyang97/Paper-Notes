@@ -13,6 +13,9 @@ tags:
   - "捷径问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Flow Encoders
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/probabilityFLOW/zfe  
 **领域**: 自监督学习 / 表示学习 / 流模型  
 **关键词**: 整流流、零流判据、条件独立、马尔可夫毯、捷径问题  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/](https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/)  
 
 ## 一句话总结
 论文发现一个反直觉现象——用独立耦合训练的整流流（rectified flow）在 $t=0.5$ 处处为零当且仅当源/目标分布相同（"零流判据"），并把它推广到条件分布，证明 $\mathbf{v}_{t=0.5}=0$ 等价于编码器 $f(Y)$ 对预测 $X$ 充分（条件独立），由此设计出一个无需仿真、无需参数化密度假设的最小二乘损失，统一地学习图模型中的马尔可夫毯和自监督表示，并天然规避对比学习的"捷径问题"。

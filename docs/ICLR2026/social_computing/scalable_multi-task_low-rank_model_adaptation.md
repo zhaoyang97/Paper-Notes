@@ -13,13 +13,17 @@ tags:
   - "fine-grained routing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Multi-Task Low-Rank Model Adaptation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01526](https://arxiv.org/abs/2603.01526)  
 **代码**: [GitHub](https://github.com/doem97/ICLR26_mtLoRA)  
 **领域**: 社会计算  
-**关键词**: LoRA, multi-task learning, spectral-aware regularization, block-level adaptation, fine-grained routing
+**关键词**: LoRA, multi-task learning, spectral-aware regularization, block-level adaptation, fine-grained routing  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/](https://papernotes.org/ICLR2026/social_computing/scalable_multi-task_low-rank_model_adaptation/)  
 
 ## 一句话总结
 

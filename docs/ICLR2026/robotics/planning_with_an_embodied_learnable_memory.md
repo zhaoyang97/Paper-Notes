@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planning with an Embodied Learnable Memory
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=79BOATBal9](https://openreview.net/forum?id=79BOATBal9)  
 **代码**: 待确认  
 **领域**: 具身智能 / 机器人 / 长程任务规划  
-**关键词**: 具身记忆, 移动操作, VLM, 任务规划, 强化学习
+**关键词**: 具身记忆, 移动操作, VLM, 任务规划, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/](https://papernotes.org/ICLR2026/robotics/planning_with_an_embodied_learnable_memory/)  
 
 ## 一句话总结
 本文提出 EPM（Embodied Perception Memory）——一个用单个 VLM 从第一视角观测里增删改维护「文本化场景表示」的可学习记忆，再配上「人类示范模仿 + 难度感知在线 RL（DDAFT）」两套规划训练法，让 LLM 规划器在动态家庭环境的长程移动操作任务上，相比强基线在 PARTNR 上把成功率最高拉高 55%。

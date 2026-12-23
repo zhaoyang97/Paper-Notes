@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROADWork: A Dataset and Benchmark for Learning to Recognize, Observe, Analyze and Drive Through Work Zones
 
 **会议**: ICCV 2025  
 **arXiv**: [2406.07661](https://arxiv.org/abs/2406.07661)  
 **代码**: [https://www.cs.cmu.edu/~roadwork/](https://www.cs.cmu.edu/~roadwork/)  
 **领域**: 图像分割  
-**关键词**: 施工区域感知, 自动驾驶数据集, 实例分割, 长尾场景, 基础模型
+**关键词**: 施工区域感知, 自动驾驶数据集, 实例分割, 长尾场景, 基础模型  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/](https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/)  
 
 ## 一句话总结
 提出首个大规模施工区域（work zone）数据集ROADWork，涵盖4375段视频、9650张丰富标注图像和129K带路径图像，揭示基础模型在施工场景下严重失效（AP仅2.9-4.2），微调后性能大幅提升（+32.2 AP），并提出识别、观察、分析、驾驶四层认知框架。

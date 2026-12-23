@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Execution of Action Chunking Flow Policies
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07339](https://arxiv.org/abs/2506.07339)  
 **代码**: [项目页面](https://pi.website/research/real_time_chunking)  
 **领域**: 扩散/流模型 / 机器人控制  
-**关键词**: 实时推理, 动作分块, 流匹配, 修复引导, VLA
+**关键词**: 实时推理, 动作分块, 流匹配, 修复引导, VLA  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/](https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/)  
 
 ## 一句话总结
 

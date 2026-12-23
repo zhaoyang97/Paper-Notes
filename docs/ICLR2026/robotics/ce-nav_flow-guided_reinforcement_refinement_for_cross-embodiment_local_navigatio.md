@@ -13,13 +13,17 @@ tags:
   - "多模态决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=apaLoTumdO](https://openreview.net/forum?id=apaLoTumdO)
 **代码**: 待确认  
 **领域**: 机器人 / 跨形态导航  
-**关键词**: 跨形态导航, 归一化流, 模仿学习, 强化学习, 多模态决策
+**关键词**: 跨形态导航, 归一化流, 模仿学习, 强化学习, 多模态决策  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/](https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/)  
 
 ## 一句话总结
 CE-Nav 用「先离线模仿学一个不依赖任何机器人本体、只懂几何避障的归一化流专家（VelFlow），再冻结它当先验、用轻量在线 RL 精修器去适配每个新机器人具体动力学」的两阶段框架，在四足/双足/四旋翼上都拿到 SOTA 导航性能，且把适配新机器人的训练时间从 50 小时压到 6 小时。

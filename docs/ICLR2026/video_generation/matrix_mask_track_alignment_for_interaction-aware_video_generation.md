@@ -13,13 +13,17 @@ tags:
   - "语义传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATRIX: Mask Track Alignment for Interaction-aware Video Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lhVrFEssk5](https://openreview.net/forum?id=lhVrFEssk5)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: 交互感知视频生成, 视频扩散 Transformer, 注意力对齐, 实例 mask track, 语义传播
+**关键词**: 交互感知视频生成, 视频扩散 Transformer, 注意力对齐, 实例 mask track, 语义传播  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/](https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/)  
 
 ## 一句话总结
 MATRIX 发现视频 DiT 的主体、客体与动作关系主要编码在少数交互主导注意力层里，并用多实例 mask track 去正则这些层的 grounding 与 propagation attention，从而显著提升文本到视频生成中的交互保真度与时序一致性。

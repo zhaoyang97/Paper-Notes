@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Golden Data: Resolving the Motion-Vision Quality Dilemma via Timestep Selective Training
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25527](https://arxiv.org/abs/2603.25527)  
 **代码**: 无  
 **领域**: 图像生成/视频生成  
-**关键词**: 视频扩散模型, 数据质量困境, 时间步选择训练, 运动-视觉质量平衡, 流匹配
+**关键词**: 视频扩散模型, 数据质量困境, 时间步选择训练, 运动-视觉质量平衡, 流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/](https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/)  
 
 ## 一句话总结
 发现视频数据中运动质量（MQ）和视觉质量（VQ）呈负相关的"Motion-Vision Quality Dilemma"，通过梯度分析揭示不平衡数据在适当时间步可产生等效学习信号，提出TQD框架使仅用不平衡数据训练即可超越黄金数据训练。

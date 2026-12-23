@@ -14,12 +14,16 @@ tags:
   - "分布外泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code
 
 **会议**: ICLR 2026  
 **代码**: [AniketVashishtha/Executable_Counterfactuals](https://github.com/AniketVashishtha/Executable_Counterfactuals)  
 **领域**: LLM 推理 / 因果推理 / 后训练  
 **关键词**: 反事实推理, 溯因 (abduction), 可执行代码, RLVR, GRPO, 分布外泛化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/](https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/)  
 
 ## 一句话总结
 把"反事实推理"重新还原成"溯因→干预→预测"三步，用带隐变量的可执行 Python 函数（和等价的 GSM 数学题）构造必须做溯因才能答对的题目，发现 SOTA 模型从干预到反事实掉点 25–40%，而仅在代码上做 RLVR 能把这三步认知技能泛化到全新控制流和自然语言数学题，SFT 却只会记住浅层模式而无法泛化。

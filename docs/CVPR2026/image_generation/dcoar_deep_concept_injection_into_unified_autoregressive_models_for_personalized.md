@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCoAR: Deep Concept Injection into Unified Autoregressive Models for Personalized Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_DCoAR_Deep_Concept_Injection_into_Unified_Autoregressive_Models_for_Personalized_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 个性化定制  
-**关键词**: 个性化生成、统一自回归模型、概念注入、风格定制、参数高效
+**关键词**: 个性化生成、统一自回归模型、概念注入、风格定制、参数高效  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/](https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/)  
 
 ## 一句话总结
 DCoAR 把"概念注入"从只在输入层插一次 token，升级成在统一自回归模型的多层 Transformer 中逐层注入可学习的多模态 token，并配上双重先验保持（DPP）与上下文自正则（CASR）两个正则项；在完全冻结骨干、可训练参数不到 0.1M 的前提下，主体保真度逼近需要训上百兆参数的微调类方法，还能免训练地把任意主体渲染成任意风格。

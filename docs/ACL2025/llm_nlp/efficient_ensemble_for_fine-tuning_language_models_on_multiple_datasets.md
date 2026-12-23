@@ -14,6 +14,9 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Ensemble for Fine-tuning Language Models on Multiple Datasets
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **作者**: Dongyue Li, Ziniu Zhang, Lu Wang, Hongyang R. Zhang  
 **机构**: Northeastern University, University of Michigan  
 **领域**: NLP / 高效微调  
-**关键词**: 集成学习, LoRA, 多数据集微调, 任务亲和度, 梯度近似, 参数高效微调
+**关键词**: 集成学习, LoRA, 多数据集微调, 任务亲和度, 梯度近似, 参数高效微调  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/](https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/)  
 
 ## 一句话总结
 

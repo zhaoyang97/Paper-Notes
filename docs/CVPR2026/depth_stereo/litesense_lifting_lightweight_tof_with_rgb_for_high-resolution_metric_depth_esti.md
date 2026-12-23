@@ -13,13 +13,17 @@ tags:
   - "跨模态注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiteSense: Lifting Lightweight ToF with RGB for High-Resolution Metric Depth Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LiteSense_Lifting_Lightweight_ToF_with_RGB_for_High-Resolution_Metric_Depth_CVPR_2026_paper.html)  
 **代码**: 有（论文称源码与数据集开源于 GitHub，⚠️ 具体地址以原文为准）  
 **领域**: 深度、法线与立体  
-**关键词**: 米制深度估计、RGB-ToF 融合、紧凑归一化直方图、轻量化网络、跨模态注意力
+**关键词**: 米制深度估计、RGB-ToF 融合、紧凑归一化直方图、轻量化网络、跨模态注意力  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/](https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/)  
 
 ## 一句话总结
 LiteSense 把多区 ToF 传感器输出的紧凑归一化直方图（CNH）和 RGB 图像在一个 U-Net 里做分块交叉注意力融合，用仅 5.5M 参数就在室内米制深度估计上逼近大模型 SOTA，并大幅超越同类 RGB-ToF 方法 DELTAR。

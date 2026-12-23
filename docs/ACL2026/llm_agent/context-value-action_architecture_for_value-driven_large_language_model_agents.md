@@ -13,13 +13,17 @@ tags:
   - "验证器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Value-Action Architecture for Value-Driven Large Language Model Agents
 
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2604.05939](https://arxiv.org/abs/2604.05939)  
 **代码**: 无  
 **领域**: LLM Agent / 可解释性  
-**关键词**: 价值驱动智能体, 行为模拟, Schwartz价值理论, 行为极化, 验证器
+**关键词**: 价值驱动智能体, 行为模拟, Schwartz价值理论, 行为极化, 验证器  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/](https://papernotes.org/ACL2026/llm_agent/context-value-action_architecture_for_value-driven_large_language_model_agents/)  
 
 ## 一句话总结
 提出 CVA（Context-Value-Action）架构，基于 S-O-R 心理学模型和 Schwartz 价值理论，通过训练在真实人类数据上的 Value Verifier 解耦行为生成与认知推理，有效缓解 LLM 智能体的行为极化问题，在超过 110 万真实交互轨迹的 CVABench 上显著优于基线。

@@ -13,6 +13,9 @@ tags:
   - "扩散规划器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=19TafUAsz0](https://openreview.net/forum?id=19TafUAsz0)  
 **代码**: [https://github.com/AFARI-Research/CoWorld-VLA](https://github.com/AFARI-Research/CoWorld-VLA)  
 **领域**: 自动驾驶  
-**关键词**: 端到端自动驾驶、视觉语言动作模型 (VLA)、世界模型、潜空间思维链 (Latent CoT)、扩散规划器
+**关键词**: 端到端自动驾驶、视觉语言动作模型 (VLA)、世界模型、潜空间思维链 (Latent CoT)、扩散规划器  
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/](https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/)  
 
 ## 一句话总结
 CoWorld-VLA 构建了由语义交互、几何结构、动态演变与自车轨迹四类专家组成的潜空间世界模型思维链，并通过双流扩散分层融合规划器将多专家世界表征显式转化为连续轨迹生成的条件信号。

@@ -15,6 +15,9 @@ tags:
   - "MiniCPM4.1"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/OpenBMB/infllmv2_cuda_impl](https://github.com/OpenBMB/infllmv2_cuda_impl)  
 **领域**: 大模型高效推理 / 可训练稀疏注意力 / 长上下文  
 **关键词**: 可训练稀疏注意力, 长上下文, 短到长适配, 块稀疏注意力, GQA, FlashAttention, MiniCPM4.1  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/](https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/)  
 
 ## 一句话总结
 InfLLM-V2 用「零额外参数、复用稠密注意力权重」的可训练稀疏注意力，让模型按序列长度在稠密/稀疏模式间无缝切换，既贴合「短序列预训练→长序列微调」的主流范式，又通过硬件友好的块选择实现，比稠密注意力快 4× 而保留 98.1% / 99.7% 的长理解 / 长推理性能。

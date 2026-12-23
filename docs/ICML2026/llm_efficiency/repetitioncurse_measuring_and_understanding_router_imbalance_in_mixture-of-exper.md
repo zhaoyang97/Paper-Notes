@@ -13,13 +13,17 @@ tags:
   - "黑盒攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress
 
 **会议**: ICML 2026  
 **arXiv**: [2512.23995](https://arxiv.org/abs/2512.23995)  
 **代码**: 待确认  
 **领域**: LLM效率 / MoE系统 / 推理安全  
-**关键词**: MoE路由失衡, 专家并行, DoS攻击, TTFT, 黑盒攻击
+**关键词**: MoE路由失衡, 专家并行, DoS攻击, TTFT, 黑盒攻击  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/](https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/)  
 
 ## 一句话总结
 通过给 MoE 大模型喂"同一个 token 重复 N 遍"这种极简的 OOD 提示，作者发现 router 会把几乎所有 token 路由到固定的少数几个 top-$k$ 专家上，从而在专家并行（EP）部署下制造单卡瓶颈、把别的 GPU 全部 idle 住，在 8-GPU 集群上把 TTFT 拉高 20%–148%，把 MoE 的并行加速器反过来变成 DoS 攻击面。

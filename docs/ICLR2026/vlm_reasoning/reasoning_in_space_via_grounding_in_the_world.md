@@ -13,6 +13,9 @@ tags:
   - "Grounded CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning in Space via Grounding in the World
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（Project Page / GitHub / HuggingFace）  
 **领域**: 多模态VLM / 3D视觉 / 空间推理  
 **关键词**: 3D视觉定位, 空间推理, 3D大模型, 语义-几何融合, Grounded CoT  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/)  
 
 ## 一句话总结
 本文提出 GS-Reasoner，用一个"双路池化"机制把几何特征对齐到图像 patch 级的语义与位置特征上，构造统一的语义-几何混合 3D 表征，让 3D 大模型第一次能在**不依赖任何外部检测器/解码器**的情况下自回归地做 3D 视觉定位，并以定位结果作为思维链中间步骤来增强空间推理，在 VSI-Bench 等基准上取得 SOTA。

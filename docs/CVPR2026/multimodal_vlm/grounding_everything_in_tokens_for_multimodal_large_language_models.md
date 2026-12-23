@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Everything in Tokens for Multimodal Large Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://getokpage.github.io （项目页）  
 **领域**: 多模态VLM  
 **关键词**: 视觉定位, 空间token, MLLM, 网格-偏移token, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/grounding_everything_in_tokens_for_multimodal_large_language_models/)  
 
 ## 一句话总结
 GETok 给 MLLM 的词表加一组「网格 token + 偏移 token」，把图像平面离散成 2D 锚点格子、再用小步偏移迭代纠错，不改自回归架构就让模型用统一的 token 序列表示点/框/掩码/折线等各种定位，并在 SFT 和 RL 两种范式下都刷到 SOTA。

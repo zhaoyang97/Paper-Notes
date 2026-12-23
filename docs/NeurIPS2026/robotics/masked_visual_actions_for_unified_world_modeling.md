@@ -13,6 +13,9 @@ tags:
   - "视频生成控制接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Visual Actions for Unified World Modeling
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VHMcZoypoo](https://openreview.net/forum?id=VHMcZoypoo)  
 **代码**: [https://masked-visual-actions.github.io](https://masked-visual-actions.github.io)  
 **领域**: 机器人  
-**关键词**: 掩码视觉动作, 世界模型, 机器人具身操纵, 逆向动力学, 视频生成控制接口
+**关键词**: 掩码视觉动作, 世界模型, 机器人具身操纵, 逆向动力学, 视频生成控制接口  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/](https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/)  
 
 ## 一句话总结
 

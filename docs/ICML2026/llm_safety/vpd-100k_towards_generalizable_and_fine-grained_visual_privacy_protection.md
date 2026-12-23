@@ -13,13 +13,17 @@ tags:
   - "直播流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPD-100K: Towards Generalizable and Fine-grained Visual Privacy Protection
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10229](https://arxiv.org/abs/2605.10229)  
 **代码**: https://vpd-100k.github.io/  
 **领域**: 安全  
-**关键词**: 隐私检测, 数据集, 频域注意力, YOLO, 直播流
+**关键词**: 隐私检测, 数据集, 频域注意力, YOLO, 直播流  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/](https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/)  
 
 ## 一句话总结
 作者构造了 10 万张图、33 个细粒度类别、19 万+ 实例的大规模视觉隐私数据集 VPD-100K（覆盖人脸/屏上 PII/物理证件/位置标记四大域），并提出三件套频域增强模块（FDAF + 自适应频谱门控 + 频域一致性损失）插入 YOLOv10 的 Neck，使 YOLOv10-L 在 VPD-100K 上 AP 从 53.8 涨到 58.6（+4.8），同时在 7.51ms 延迟下稳定跑直播流。

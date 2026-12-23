@@ -13,6 +13,9 @@ tags:
   - "场景生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virtual Community: An Open World for Humans, Robots, and Society
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://virtual-community-ai.github.io/)  
 **代码**: 已开源（见项目页）  
 **领域**: 机器人 / 具身智能 / 多智能体仿真  
-**关键词**: 开放世界仿真, 具身多智能体, 人机共存, 物理引擎, 场景生成
+**关键词**: 开放世界仿真, 具身多智能体, 人机共存, 物理引擎, 场景生成  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/](https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/)  
 
 ## 一句话总结
 本文构建了 Virtual Community——一个基于 Genesis 物理引擎、用真实地理空间数据自动生成开放世界场景与智能体社群的具身多智能体仿真平台，让人形 avatar 与多种机器人在同一物理世界里共存交互，并配套提出"社区规划挑战"和"社区机器人挑战"两套基准来检验高层多智能体规划与底层物理协作能力。

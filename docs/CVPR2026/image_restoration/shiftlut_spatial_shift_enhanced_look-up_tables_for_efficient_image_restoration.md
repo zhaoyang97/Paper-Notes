@@ -13,13 +13,17 @@ tags:
   - "自适应采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShiftLUT: Spatial Shift Enhanced Look-Up Tables for Efficient Image Restoration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00906](https://arxiv.org/abs/2603.00906)  
 **代码**: [GitHub](https://github.com/Sailor-t/ShiftLUT)  
 **领域**: 高效图像修复  
-**关键词**: 查找表, 高效超分, 空间偏移, 非对称架构, 自适应采样
+**关键词**: 查找表, 高效超分, 空间偏移, 非对称架构, 自适应采样  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/shiftlut_spatial_shift_enhanced_look-up_tables_for_efficient_image_restoration/)  
 
 ## 一句话总结
 

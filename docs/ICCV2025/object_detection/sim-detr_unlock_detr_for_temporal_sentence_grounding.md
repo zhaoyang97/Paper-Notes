@@ -13,13 +13,17 @@ tags:
   - "全局-局部桥接"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sim-DETR: Unlock DETR for Temporal Sentence Grounding
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.23867](https://arxiv.org/abs/2509.23867)  
 **代码**: [github.com/SooLab/Sim-DETR](https://github.com/SooLab/Sim-DETR)  
 **领域**: 目标检测 / Temporal Sentence Grounding  
-**关键词**: 时序语句定位, DETR, 查询冲突, 自注意力调整, 全局-局部桥接
+**关键词**: 时序语句定位, DETR, 查询冲突, 自注意力调整, 全局-局部桥接  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/](https://papernotes.org/ICCV2025/object_detection/sim-detr_unlock_detr_for_temporal_sentence_grounding/)  
 
 ## 一句话总结
 

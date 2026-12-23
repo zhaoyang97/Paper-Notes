@@ -13,13 +13,17 @@ tags:
   - "模块化部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.03008](https://arxiv.org/abs/2503.03008)  
 **代码**: [HuggingFace](https://huggingface.co/modularStarEncoder)  
 **领域**: 代码智能  
-**关键词**: 自蒸馏, 多出口网络, 代码检索, 早期退出, 模块化部署
+**关键词**: 自蒸馏, 多出口网络, 代码检索, 早期退出, 模块化部署  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/](https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/)  
 
 ## 一句话总结
 提出 ModularStarEncoder（MoSE），一个 10 亿参数的多出口编码器，通过新颖的自蒸馏机制（高层引导低层训练）显著增强早期层表示，在 CodeSearchNet 等代码理解任务上超越所有开源模型，同时支持灵活的计算-精度权衡部署。

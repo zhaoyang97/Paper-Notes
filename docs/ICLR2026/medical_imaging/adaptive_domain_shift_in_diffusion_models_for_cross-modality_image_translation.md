@@ -13,6 +13,9 @@ tags:
   - "逆向SDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LaplaceCenter/CDTSDE](https://github.com/LaplaceCenter/CDTSDE)  
 **领域**: 医学图像 / 扩散模型  
 **关键词**: 跨模态图像翻译, 扩散SDE, 域迁移调度, 空间自适应混合, 逆向SDE  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/](https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/)  
 
 ## 一句话总结
 提出CDTSDE框架，在扩散模型的逆向SDE中嵌入可学习的空间自适应域混合场 $\Lambda_t$，使跨模态翻译路径沿低能量流形前进，在MRI模态转换、SAR→光学、工业缺陷语义映射任务上以更少去噪步数实现更高保真度。

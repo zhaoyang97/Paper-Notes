@@ -13,6 +13,9 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Brain-Inspired Gating Mechanism Unlocks Robust Computation in Spiking Neural Networks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 脉冲神经网络 / 类脑计算  
 **关键词**: 脉冲神经网络, 动态电导, 门控机制, 鲁棒性, LIF 神经元, 时序建模  
+**网页版**: [https://papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/](https://papernotes.org/ICLR2026/others/a_brain-inspired_gating_mechanism_unlocks_robust_computation_in_spiking_neural_n/)  
 
 ## 一句话总结
 把生物神经元里"随活动变化的膜电导"重新引入 LIF 模型，构造出一个会自适应门控信息流的脉冲神经元 DGN，理论上证明它对噪声有更强的抑制能力，实验上在语音/神经形态时序任务上又准又抗噪。

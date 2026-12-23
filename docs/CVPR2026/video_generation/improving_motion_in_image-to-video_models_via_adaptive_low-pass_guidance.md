@@ -13,13 +13,17 @@ tags:
   - "扩散采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Motion in Image-to-Video Models via Adaptive Low-Pass Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Improving_Motion_in_Image-to-Video_Models_via_Adaptive_Low-Pass_Guidance_CVPR_2026_paper.html)  
 **代码**: 项目页有源码（论文称见 project page），具体仓库待确认  
 **领域**: 视频生成 / 图生视频 / 扩散采样引导  
-**关键词**: 图生视频、运动抑制、低通滤波、无训练引导、扩散采样
+**关键词**: 图生视频、运动抑制、低通滤波、无训练引导、扩散采样  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/](https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/)  
 
 ## 一句话总结
 作者发现 I2V 模型生成的视频比同源 T2V 更"僵"，根因是参考图的高频细节在去噪极早期就把生成轨迹"锁死"成静态捷径；于是提出无需训练的自适应低通引导（ALG）——只在采样早期对条件图做低通滤波、后期换回原图，在 VBench 上把动态度平均提升 33% 而几乎不损画质。

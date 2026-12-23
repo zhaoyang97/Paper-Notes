@@ -13,13 +13,17 @@ tags:
   - "redundant features"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency
 
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.19980](https://arxiv.org/abs/2510.19980)  
 **代码**: [GitHub](https://github.com/MazelTovy/AMRC)  
 **领域**: 时间序列预测 / 信息瓶颈  
-**关键词**: time series forecasting, information bottleneck, adaptive masking, representation consistency, redundant features
+**关键词**: time series forecasting, information bottleneck, adaptive masking, representation consistency, redundant features  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/](https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/)  
 
 ## 一句话总结
 揭示了时间序列预测中"适当截断历史数据反而提升精度"的反直觉现象（冗余特征学习问题），基于信息瓶颈理论提出AMRC方法，通过自适应掩码损失和表征一致性约束来抑制冗余特征学习，作为模型无关的训练框架在多种架构上显著提升性能。

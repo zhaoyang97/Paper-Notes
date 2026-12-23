@@ -13,13 +13,17 @@ tags:
   - "两阶段预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Should We Still Pretrain Encoders with Masked Language Modeling?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jpz7e3jhRq](https://openreview.net/forum?id=jpz7e3jhRq)  
 **代码**: https://hf.co/MLMvsCLM ｜ https://github.com/Nicolas-BZRD/EuroBERT/tree/MLM_vs_CLM  
 **领域**: LLM预训练 / 文本表示  
-**关键词**: 编码器预训练, 掩码语言建模 (MLM), 因果语言建模 (CLM), 受控消融, 两阶段预训练
+**关键词**: 编码器预训练, 掩码语言建模 (MLM), 因果语言建模 (CLM), 受控消融, 两阶段预训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/](https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/)  
 
 ## 一句话总结
 作者用 38 个 210M~1B 的模型、超 1.5 万次微调跑了一场严格受控的对照实验，回答"还该不该用 MLM 预训练编码器"——结论是 MLM 在文本表示任务上整体仍更强，但 CLM 更省数据、微调更稳，因此**先 CLM 再 MLM 的两阶段策略**（尤其是直接拿现成 CLM 解码器继续 MLM）在固定算力下能拿到最优编码器。

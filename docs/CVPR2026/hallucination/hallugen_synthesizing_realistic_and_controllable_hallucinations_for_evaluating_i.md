@@ -13,13 +13,17 @@ tags:
   - "幻觉评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalluGen: Synthesizing Realistic and Controllable Hallucinations for Evaluating Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_HalluGen_Synthesizing_Realistic_and_Controllable_Hallucinations_for_Evaluating_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/edshkim98/HalluGen （有）  
 **领域**: 幻觉评测 / 扩散模型 / 图像复原  
-**关键词**: 幻觉合成, 扩散后验采样, 可控幻觉, 医学图像复原, 幻觉评测基准
+**关键词**: 幻觉合成, 扩散后验采样, 可控幻觉, 医学图像复原, 幻觉评测基准  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/](https://papernotes.org/CVPR2026/hallucination/hallugen_synthesizing_realistic_and_controllable_hallucinations_for_evaluating_i/)  
 
 ## 一句话总结
 HalluGen 用扩散后验采样 + 带掩码的梯度引导，把"类型/位置/严重度都可控"的真实感幻觉**主动注入**到图像复原结果里，从而第一次拿到带 ground-truth 标注的幻觉数据集（4350 张脑 MRI），并基于它建立幻觉评测基准、提出对幻觉敏感的 SHAFE 指标、训练出能泛化到真实复原失败的无参考检测器。

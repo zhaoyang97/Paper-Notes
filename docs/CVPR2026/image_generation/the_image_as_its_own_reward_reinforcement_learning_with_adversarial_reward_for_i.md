@@ -13,13 +13,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Image as Its Own Reward: Reinforcement Learning with Adversarial Reward for Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_The_Image_as_Its_Own_Reward_Reinforcement_Learning_with_Adversarial_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/Adv-GRPO  
 **领域**: 图像生成 / 扩散模型 / 强化学习对齐  
-**关键词**: 文生图、GRPO、对抗奖励、Reward Hacking、视觉基础模型
+**关键词**: 文生图、GRPO、对抗奖励、Reward Hacking、视觉基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/](https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/)  
 
 ## 一句话总结
 针对文生图 RL 里标量偏好奖励容易被「刷分」（reward hacking）的问题，本文提出 Adv-GRPO：把奖励模型当判别器、用高质量参考图当正样本与生成图对抗共训，并进一步把冻结的视觉基础模型（DINO）当作密集奖励，在不牺牲基准分的前提下显著提升画质、美学与文图对齐，人评胜率最高 85%+。

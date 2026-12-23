@@ -14,6 +14,9 @@ tags:
   - "互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E²LoRA: Efficient and Effective Low-Rank Adaptation with Entropy-Guided Adaptive Sharing
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 参数高效微调 / LoRA 参数共享  
 **关键词**: LoRA, PEFT, 参数共享, 秩分配, 代理熵, 互信息  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/](https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/)  
 
 ## 一句话总结
 用基于梯度的"代理熵"探测预训练模型的层间相似性与逐层信息异质性，据此**自适应地把相邻相似层划进同一个共享区间、并按信息量给每个区间分配 LoRA 秩**，在可训练参数减半的同时持平甚至超过 LoRA / ShareLoRA。

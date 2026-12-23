@@ -13,13 +13,17 @@ tags:
   - "流式视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POINTS-Long: Adaptive Dual-Mode Visual Reasoning in MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_POINTS-Long_Adaptive_Dual-Mode_Visual_Reasoning_in_MLLMs_CVPR_2026_paper.html)  
 **代码**: 论文称模型与代码将开源（原文 "available at Link"，⚠️ 具体地址以原文为准）  
 **领域**: 多模态VLM  
-**关键词**: 视觉 token 压缩、长视频理解、双模推理、可拆卸 KV Cache、流式视频
+**关键词**: 视觉 token 压缩、长视频理解、双模推理、可拆卸 KV Cache、流式视频  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/](https://papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/)  
 
 ## 一句话总结
 POINTS-Long 给一个训练好的多模态大模型（MLLM）加装一个"待机模式"：用一小撮可学习 token 把整段视觉序列蒸馏成 1/40–1/10 的长度，在长视频理解上保留 97.7%–99.7% 的原始精度，同时完全保留原模型的高保真"专注模式"，并借可拆卸 KV Cache 支持超长流式视频，端到端解码吞吐提升最高 6.2×。

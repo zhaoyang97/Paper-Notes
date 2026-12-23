@@ -15,6 +15,9 @@ tags:
   - "时间复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Birch SGD: A Tree Graph Framework for Local and Asynchronous SGD Methods
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 分布式优化, 异步 SGD, Local SGD, 联邦学习, 收敛性分析, 计算树, 时间复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/](https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/)  
 
 ## 一句话总结
 把每一种分布式/异步 SGD 方法都画成一棵带权有向"计算树"，再用一条几何化的主定理把收敛分析归约成"量树上的距离"，由此统一解释已有方法、批量设计出 8 个新方法（其中至少 6 个达到最优计算时间复杂度）。

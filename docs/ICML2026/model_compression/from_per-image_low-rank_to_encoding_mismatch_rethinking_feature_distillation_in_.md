@@ -13,13 +13,17 @@ tags:
   - "潜在容量瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Per-Image Low-Rank to Encoding Mismatch: Rethinking Feature Distillation in Vision Transformers
 
 **会议**: ICML 2026  
 **arXiv**: [2511.15572](https://arxiv.org/abs/2511.15572)  
 **代码**: 有（论文 supplementary）  
 **领域**: 模型压缩 / 知识蒸馏 / Vision Transformer  
-**关键词**: 特征蒸馏、ViT 压缩、子空间旋转、Spectral Energy Pattern、潜在容量瓶颈
+**关键词**: 特征蒸馏、ViT 压缩、子空间旋转、Spectral Energy Pattern、潜在容量瓶颈  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/](https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/)  
 
 ## 一句话总结
 作者用 sample-wise SVD + dataset-level PCA + token-level Spectral Energy Pattern (SEP) 三视角揭示了一个看似矛盾的 ViT 表征几何："每张图的特征矩阵都是低秩的，但跨图共享的子空间却几乎要满秩 + 单 token 的频谱带宽接近 100%"，进而提出 Lift（推理时保留 lifting projector）和 WideLast（只把最后一个 block 加宽到 teacher 宽度）两个极简补丁，让普通 MSE 特征蒸馏在 DeiT-Tiny ← CaiT-S24 上从 74.86% 一路涨到 78.23%。

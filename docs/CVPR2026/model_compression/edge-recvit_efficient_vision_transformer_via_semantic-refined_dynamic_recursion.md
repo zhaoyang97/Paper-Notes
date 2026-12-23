@@ -13,6 +13,9 @@ tags:
   - "token自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edge-RecViT: Efficient Vision Transformer via Semantic-Refined Dynamic Recursion
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/RicardoLee510520/Edge-RecViT  
 **领域**: 模型压缩  
 **关键词**: 高效ViT, 动态深度, 参数共享, 递归Transformer, token自适应  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/](https://papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/)  
 
 ## 一句话总结
 Edge-RecViT 用一个 token 级的「边缘感知排序器」给每个 patch 打分，让结构信息丰富的边缘 token 进入更深的递归计算、平滑的前景内部 token 早退，同时把 ViT 的隐藏层折叠成一个**全共享的递归块**（head + 共享中间层 ×10 + tail），从而在 ImageNet-1K 上以 DeiT-Base 约 27% 的参数（86M→23.2M）和约 69% 的 FLOPs（35.2G→24.39G）达到持平甚至略高的精度。

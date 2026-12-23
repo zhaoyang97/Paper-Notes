@@ -13,12 +13,16 @@ tags:
   - "图结构学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Graph Learning for Scene Graph Prediction in 3D Point Clouds
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D场景图, 异构图学习, 点云理解, 关系预测, 图结构学习
+**关键词**: 3D场景图, 异构图学习, 点云理解, 关系预测, 图结构学习  
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/](https://papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)  
 
 ## 一句话总结
 

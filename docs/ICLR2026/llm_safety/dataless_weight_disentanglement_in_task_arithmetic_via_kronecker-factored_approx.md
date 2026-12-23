@@ -8,12 +8,16 @@ tags:
   - "安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataless Weight Disentanglement in Task Arithmetic via Kronecker-Factored Approximate Curvature
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.17385](https://arxiv.org/abs/2602.17385)  
 **代码**: [https://github.com/aimagelab/mammoth](https://github.com/aimagelab/mammoth)  
 **领域**: 安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/](https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/)  
 
 ## 一句话总结
 该工作将曲率近似的经典理论（KFAC）与任务算术的实际需求巧妙结合，提出了一种无需外部数据的权重解缠正则化方法。理论推导清晰，从表征漂移正则化 → Jacobian Gramian → GGN → KFAC 的逻辑链条流畅。实验覆盖视觉和语言两个领域的多种模型规模，对 $\alpha$ 超参数的鲁棒性分析很实用。不足在于 KFAC 对大模型仍有 $O(d^2)$ 存储开销，且在文本领域与使用外部数

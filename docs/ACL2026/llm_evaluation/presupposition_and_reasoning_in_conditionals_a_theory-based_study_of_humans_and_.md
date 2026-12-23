@@ -13,6 +13,9 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Presupposition and Reasoning in Conditionals: A Theory-Based Study of Humans and LLMs
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/proviso-bench/Presupposition-and-Reasoning-in-Conditionals  
 **领域**: LLM评测 / 语义语用推理  
 **关键词**: 预设投射, 条件句推理, 语用能力评测, 人机对比, LLM-as-a-Judge  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/](https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/)  
 
 ## 一句话总结
 这篇论文用基于语言学理论的条件句预设投射任务对比人类和四个 LLM，发现人类会联合使用概率、前件-预设相关性和上下文线索，而 LLM 的评分相似性与理论化推理质量明显脱钩，很多看似贴近人类的判断可能来自表层模式匹配。

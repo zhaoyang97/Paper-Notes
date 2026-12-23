@@ -13,13 +13,17 @@ tags:
   - "拉普拉斯平滑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difference-Aware Retrieval Policies for Imitation Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9AA27en4go](https://openreview.net/forum?id=9AA27en4go)  
 **代码**: 待确认  
 **领域**: 机器人 / 模仿学习  
-**关键词**: 模仿学习, 行为克隆, 检索增强, 流形正则化, 拉普拉斯平滑
+**关键词**: 模仿学习, 行为克隆, 检索增强, 流形正则化, 拉普拉斯平滑  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/](https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/)  
 
 ## 一句话总结
 DARP 把模仿学习从"状态→动作"的全局映射，重参数化为"在专家数据里检索 k 个近邻、再基于每个近邻与查询状态的差异向量预测动作并做置换不变聚合"的半参数化检索策略，理论上等价于一个免调参的拉普拉斯平滑，在 MuJoCo / Robosuite / RoboCasa 上比标准行为克隆稳定提升 15–46%。

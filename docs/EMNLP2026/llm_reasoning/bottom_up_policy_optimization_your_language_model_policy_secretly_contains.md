@@ -14,6 +14,9 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies
 
 **会议**: EMNLP 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Trae1ounG](https://github.com/Trae1ounG)  
 **领域**: LLM推理  
 **关键词**: 强化学习, 内部策略, 残差流分解, 策略优化, 机制可解释性  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/)  
 
 ## 一句话总结
 本文通过 Transformer 残差流与反嵌入矩阵将大语言模型分解为内部层策略与模块策略，揭示了从早期高熵探索到顶层确定性收敛的认知机制差异，并提出自底向上策略优化（BuPO），在强化微调早期优先对齐关键边界层策略，以不到 0.5% 的诊断算力显著提升复杂数学推理性能。

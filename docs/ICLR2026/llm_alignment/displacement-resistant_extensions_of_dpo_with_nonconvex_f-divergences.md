@@ -13,13 +13,17 @@ tags:
   - "SquaredPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Displacement-Resistant Extensions of DPO with Nonconvex $f$-Divergences
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06788](https://arxiv.org/abs/2602.06788)  
 **代码**: 无  
 **领域**: LLM对齐 / 偏好优化  
-**关键词**: DPO, f-divergence, likelihood displacement, preference optimization, SquaredPO
+**关键词**: DPO, f-divergence, likelihood displacement, preference optimization, SquaredPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/](https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/)  
 
 ## 一句话总结
 发现 f-DPO 的可解性不需要 f 凸（仅需 $\lim_{t\to 0^+} f'(t) = -\infty$），进一步证明 $\arg\min f(t) \geq 1$ 是抵抗概率位移的必要条件，由此提出 SquaredPO（$f(t) = \frac{1}{2}(\log t)^2$，非凸），在保持性能的同时显著缓解 winner 概率下降问题。

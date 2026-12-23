@@ -13,13 +13,17 @@ tags:
   - "零推理开销"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InSPO: Unlocking Intrinsic Self-Reflection for LLM Preference Optimization
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.23126](https://arxiv.org/abs/2512.23126)  
 **代码**: [https://github.com/Skylanding/InSPO](https://github.com/Skylanding/InSPO)  
 **领域**: LLM 对齐  
-**关键词**: 偏好优化, 自我反思, 直接偏好优化, 特权信息学习, 零推理开销
+**关键词**: 偏好优化, 自我反思, 直接偏好优化, 特权信息学习, 零推理开销  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/](https://papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/)  
 
 ## 一句话总结
 提出了内生自我反思偏好优化（InSPO），通过将成对样本中的备选回答作为训练期特权信息构建对称交叉条件策略，彻底解决了传统 DPO 族方法对标量化函数与参考策略缺乏不变性及成对对比信息利用不足的问题，并在推理阶段保持零额外开销。

@@ -7,6 +7,9 @@ tags:
   - "计算生物"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics
 
 - **会议**: ICML 2025
@@ -14,6 +17,7 @@ tags:
 - **代码**: [GitHub](https://github.com/PharMolix/SToFM)
 - **领域**: 分割
 - **关键词**: 空间转录组学, 基础模型, 多尺度学习, SE(2) Transformer, 组织区域分割
+- **网页版**: [https://papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/](https://papernotes.org/ICML2025/computational_biology/stofm_a_multi-scale_foundation_model_for_spatial_transcriptomics/)
 
 ## 一句话总结
 

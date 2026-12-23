@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARIS: Marine Open-Vocabulary Instance Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MARIS_Marine_Open-Vocabulary_Instance_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiBingyu01/MARIS  
 **领域**: 语义分割 / 开放词汇 / 水下视觉  
-**关键词**: 水下实例分割, 开放词汇, 几何先验, 语义对齐, CLIP
+**关键词**: 水下实例分割, 开放词汇, 几何先验, 语义对齐, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/](https://papernotes.org/CVPR2026/segmentation/maris_marine_open-vocabulary_instance_segmentation/)  
 
 ## 一句话总结
 这篇论文一手做了第一个细粒度的水下开放词汇实例分割基准 MARIS（16K 图、158 个细类），一手提出由几何先验增强模块（GPEM）和语义对齐注入机制（SAIM）组成的统一框架，用深度图几何先验对抗水下视觉退化、用水下感知的文本提示对抗语义错位，在 in-domain 与 cross-domain 两种设置下都显著超过现有 OV 分割基线。

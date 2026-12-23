@@ -13,13 +13,17 @@ tags:
   - "注意力监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correspondence-Attention Alignment for Multi-View Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_Correspondence-Attention_Alignment_for_Multi-View_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/CAMEO/ （项目页）  
 **领域**: 扩散模型 / 新视角合成  
-**关键词**: 多视角扩散, 新视角合成, 3D自注意力, 几何对应, 注意力监督
+**关键词**: 多视角扩散, 新视角合成, 3D自注意力, 几何对应, 注意力监督  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/)  
 
 ## 一句话总结
 作者先揭示多视角扩散模型的 3D 自注意力在深层会自发学到「跨视角几何对应」，但这个信号在大视角变化下会退化；据此提出 CAMEO——只用几何对应图直接监督**单个深层注意力**，让收敛速度翻倍、新视角合成质量更高，且对任意多视角扩散模型通用。

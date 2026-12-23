@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Spectral Feature Forecasting for Diffusion Sampling Acceleration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.01623](https://arxiv.org/abs/2603.01623)  
 **代码**: [GitHub](https://hanjq17.github.io/Spectrum)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散采样加速, 特征缓存, 切比雪夫多项式, 谱方法, training-free
+**关键词**: 扩散采样加速, 特征缓存, 切比雪夫多项式, 谱方法, training-free  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/](https://papernotes.org/CVPR2026/image_generation/adaptive_spectral_feature_forecasting_for_diffusion_sampling_acceleration/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeAugment: Data Augmentation Search Across All Degrees of Freedom
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.04820](https://arxiv.org/abs/2409.04820)  
 **代码**: [https://tombekor.github.io/FreeAugment-web](https://tombekor.github.io/FreeAugment-web)  
 **领域**: 其他  
-**关键词**: 数据增强, AutoML, 可微优化, Gumbel-Sinkhorn, 双层优化
+**关键词**: 数据增强, AutoML, 可微优化, Gumbel-Sinkhorn, 双层优化  
+**网页版**: [https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)  
 
 ## 一句话总结
 

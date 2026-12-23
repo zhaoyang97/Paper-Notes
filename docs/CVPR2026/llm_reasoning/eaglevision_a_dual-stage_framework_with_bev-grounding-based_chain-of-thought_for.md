@@ -14,13 +14,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.15160](https://arxiv.org/abs/2512.15160)  
 **代码**: [https://wallelwan.github.io/EagleVision](https://wallelwan.github.io/EagleVision)  
 **领域**: LLM推理 / 空间智能  
-**关键词**: 空间推理, BEV, 主动视觉, Chain-of-Thought, DPP选帧, 强化学习
+**关键词**: 空间推理, BEV, 主动视觉, Chain-of-Thought, DPP选帧, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/](https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/)  
 
 ## 一句话总结
 提出EagleVision双阶段框架，宏观感知阶段用语义-视角融合DPP(SPF-DPP)在SE(3)空间联合优化语义相关性和视角多样性选择关键帧，微观验证阶段让模型在BEV平面上主动查询新视角帧进行迭代空间CoT推理（假设→查看→验证闭环），查询策略纯RL训练无需人工标注，在VSI-Bench和SQA3D上达开源SOTA。

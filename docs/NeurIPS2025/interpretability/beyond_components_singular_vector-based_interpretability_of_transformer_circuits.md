@@ -14,13 +14,17 @@ tags:
   - "low-rank subfunctions"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Components: Singular Vector-Based Interpretability of Transformer Circuits
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20273](https://arxiv.org/abs/2511.20273)  
 **代码**: [GitHub](https://github.com/Exploration-Lab/Beyond-Components)  
 **领域**: LLM可解释性 / Transformer电路分析  
-**关键词**: SVD interpretability, transformer circuits, singular vectors, mechanistic interpretability, directional masking
+**关键词**: SVD interpretability, transformer circuits, singular vectors, mechanistic interpretability, directional masking  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/](https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/)  
 
 ## 一句话总结
 提出基于SVD奇异向量的方向级可解释性框架，通过对注意力头和MLP的增广矩阵统一SVD分解+可学习对角掩码（KL+L₁），发现单组件内存在正交低秩子函数叠加——IOI任务仅需~9%方向即可KLD=0.21复现模型行为。

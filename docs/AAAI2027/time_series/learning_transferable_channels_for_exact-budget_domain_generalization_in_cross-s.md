@@ -13,6 +13,9 @@ tags:
   - "元学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition
 
 **会议**: AAAI 2027（录用仅据作者自报）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/qwangwl/TACL-DG](https://github.com/qwangwl/TACL-DG)  
 **领域**: 时间序列  
 **关键词**: 脑电信号、跨受试者泛化、通道选择、情绪识别、元学习  
+**网页版**: [https://papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/](https://papernotes.org/AAAI2027/time_series/learning_transferable_channels_for_exact-budget_domain_generalization_in_cross-s/)  
 
 ## 一句话总结
 

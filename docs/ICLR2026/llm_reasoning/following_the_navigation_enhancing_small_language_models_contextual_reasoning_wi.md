@@ -14,6 +14,9 @@ tags:
   - "知识库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Following the Navigation: Enhancing Small Language Models Contextual Reasoning with LLM Guidance
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 小模型增强  
 **关键词**: 小语言模型, 上下文推理, 免训练, LLM 蒸馏, 模板检索, 知识库  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/](https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/)  
 
 ## 一句话总结
 提出 **Navigation**——一个免训练框架，把大模型处理复杂上下文的"推理策略"蒸馏成可复用的导航模板存进数据库，用"生成—利用—更新"三阶段引导 3B 小模型定位关键信息，平均提升 10.7% 准确率并反超 GPT-3.5-Turbo。

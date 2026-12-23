@@ -14,13 +14,17 @@ tags:
   - "反向掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Design Space of Tri-Modal Masked Diffusion Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.21472](https://arxiv.org/abs/2602.21472)  
 **OpenReview**: [https://openreview.net/forum?id=NBUCuy2uaq](https://openreview.net/forum?id=NBUCuy2uaq)  
 **领域**: 多模态VLM  
-**关键词**: 掩码扩散模型, 三模态预训练, SDE重参数化, 多模态Scaling Law, 反向掩码
+**关键词**: 掩码扩散模型, 三模态预训练, SDE重参数化, 多模态Scaling Law, 反向掩码  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/)  
 
 ## 一句话总结
 本文从零预训练了统一的文本、图像与音频离散掩码扩散模型，在所测条件下用 SDE 重参数化放宽了物理批大小的选择，并量化了计算最优缩放与各模态的采样取舍。

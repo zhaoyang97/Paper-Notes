@@ -13,13 +13,17 @@ tags:
   - "几何重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Much 3D Do Video Foundation Models Encode?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_How_Much_3D_Do_Video_Foundation_Models_Encode_CVPR_2026_paper.html)  
 **代码**: https://vidfm-3d-probe.github.io/ (项目页)  
 **领域**: 自监督 / 表示分析（探针研究）  
-**关键词**: 视频基础模型, 3D 感知, 探针, 视频扩散模型, 几何重建
+**关键词**: 视频基础模型, 3D 感知, 探针, 视频扩散模型, 几何重建  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/](https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/)  
 
 ## 一句话总结
 作者提出第一个**模型无关**的探针框架，用「冻结视频基础模型特征 + 浅层前馈头预测 3D 点云/深度/相机位姿」来量化各类视频模型内部隐含了多少 3D 理解，结论是：只在 2D 视频上训练的前沿视频生成模型（如 WAN2.1-14B）涌现出强 3D 感知，在跨域场景上甚至超过专门用 3D 数据训练的专家模型 Fast3R。

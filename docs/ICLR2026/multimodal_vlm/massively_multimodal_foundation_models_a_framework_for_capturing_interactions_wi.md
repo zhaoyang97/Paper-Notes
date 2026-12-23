@@ -14,13 +14,17 @@ tags:
   - "交互感知路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massively Multimodal Foundation Models: A Framework for Capturing Interactions with Specialized Mixture-of-Experts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qF9WJxvHX8](https://openreview.net/forum?id=qF9WJxvHX8)  
 **代码**: 待确认  
 **领域**: 多模态学习 / Mixture-of-Experts / 海量模态融合  
-**关键词**: 海量多模态、时序多模态交互、Partial Information Decomposition、RUS、Mixture-of-Experts、交互感知路由
+**关键词**: 海量多模态、时序多模态交互、Partial Information Decomposition、RUS、Mixture-of-Experts、交互感知路由  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/](https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/)  
 
 ## 一句话总结
 本文提出 MERGE 框架，先用有向信息把多模态交互分解成随时间延迟变化的"冗余/独特/协同 (RUS)"信号，再用这些信号去引导 MoE 路由——让相似的模态走同一专家、独特的模态走不同专家、协同的模态走专门的跨模态专家，从而在传感器、影像、文本等几十路异构输入的"海量多模态"场景下显著提升性能并产生可解释的专家分工。

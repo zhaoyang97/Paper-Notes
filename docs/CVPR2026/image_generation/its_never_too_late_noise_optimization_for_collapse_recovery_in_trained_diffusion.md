@@ -13,13 +13,17 @@ tags:
   - "粉红噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.00090](https://arxiv.org/abs/2601.00090)  
 **代码**: https://github.com/anneharrington/divgen (有)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 模式坍缩, 噪声优化, 推理时扩展, 生成多样性, 粉红噪声
+**关键词**: 模式坍缩, 噪声优化, 推理时扩展, 生成多样性, 粉红噪声  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/](https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/)  
 
 ## 一句话总结
 针对文生图扩散模型"同一 prompt 反复采样却几乎一模一样"的模式坍缩问题，本文不改模型、不改 prompt，而是直接对初始噪声做端到端梯度优化、让一组样本互相推开，再配合一个把能量压向低频的"粉红噪声"初始化，在几乎不损失图像质量的前提下大幅提升生成多样性。

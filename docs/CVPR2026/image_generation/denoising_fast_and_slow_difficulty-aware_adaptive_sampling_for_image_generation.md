@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising, Fast and Slow: Difficulty-Aware Adaptive Sampling for Image Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19141](https://arxiv.org/abs/2604.19141)  
 **代码**: https://github.com/CompVis/patch-forcing (有)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Patch-level 去噪、Diffusion Forcing、不确定性预测、自适应采样、Flow Matching
+**关键词**: Patch-level 去噪、Diffusion Forcing、不确定性预测、自适应采样、Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/)  
 
 ## 一句话总结
 扩散/流匹配模型默认对所有 patch 用同一个时间步、均匀分配算力，本文提出 **Patch Forcing (PF)**：训练时给每个 patch 独立的噪声水平、并学一个轻量的「patch 难度头」，让置信(简单)区域先去噪、为不确定(困难)区域提供"未来"上下文，配合两个难度感知采样器在 ImageNet 256² 上把 SiT 的 FID 从 17.2 降到 9.8（XL/2，固定算力）。

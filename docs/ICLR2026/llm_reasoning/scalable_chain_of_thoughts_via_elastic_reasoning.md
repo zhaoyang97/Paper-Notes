@@ -13,13 +13,17 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic Reasoning：通过弹性推理实现可扩展的思维链
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E0Qfhma53J](https://openreview.net/forum?id=E0Qfhma53J)  
 **代码**: https://github.com/SalesforceAIResearch/Elastic-Reasoning  
 **领域**: LLM推理  
-**关键词**: 长度控制, 测试时预算, 高效推理, GRPO, 思维链
+**关键词**: 长度控制, 测试时预算, 高效推理, GRPO, 思维链  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/scalable_chain_of_thoughts_via_elastic_reasoning/)  
 
 ## 一句话总结
 本文提出 Elastic Reasoning：把推理输出显式拆成"思考段"和"解答段"并分别分配 token 预算，配合一个把"思考被截断后还能答对"练进模型的预算受限 rollout（集成进 GRPO），让大推理模型在严格的 token 预算下依然稳定给出完整解答——训练成本仅为 L1 的零头，且即使不限预算也能让推理变得更短更高效。

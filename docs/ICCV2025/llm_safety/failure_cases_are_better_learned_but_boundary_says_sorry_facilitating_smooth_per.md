@@ -13,13 +13,17 @@ tags:
   - "鲁棒感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Cases Are Better Learned But Boundary Says Sorry: Facilitating Smooth Perception Change for Accuracy-Robustness Trade-Off in Adversarial Training
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.02186](https://arxiv.org/abs/2508.02186)  
 **代码**: [https://github.com/FlaAI/RPAT](https://github.com/FlaAI/RPAT)  
 **领域**: 安全  
-**关键词**: 对抗训练, 准确率-鲁棒性权衡, 感知一致性, 决策边界, 鲁棒感知
+**关键词**: 对抗训练, 准确率-鲁棒性权衡, 感知一致性, 决策边界, 鲁棒感知  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/](https://papernotes.org/ICCV2025/llm_safety/failure_cases_are_better_learned_but_boundary_says_sorry_facilitating_smooth_per/)  
 
 ## 一句话总结
 

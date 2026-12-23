@@ -13,13 +13,17 @@ tags:
   - "抽象推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Modular Dataset to Demonstrate LLM Abstraction Capability
 
 **会议**: ACL 2025  
 **arXiv**: [2503.17645](https://arxiv.org/abs/2503.17645)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: LLM推理, 内部表征, 激活分类器, Transformer中间层, 抽象推理
+**关键词**: LLM推理, 内部表征, 激活分类器, Transformer中间层, 抽象推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/](https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/)  
 
 ## 一句话总结
 

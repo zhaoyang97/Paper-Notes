@@ -14,13 +14,17 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Genixer: Empowering Multimodal Large Language Model as a Powerful Data Generator
 
 **会议**: ECCV2024  
 **arXiv**: [2312.06731](https://arxiv.org/abs/2312.06731)  
 **代码**: [zhaohengyuan1/Genixer](https://github.com/zhaohengyuan1/Genixer)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型, 视觉指令微调, 数据生成, 数据过滤, VQA, 视觉定位
+**关键词**: 多模态大语言模型, 视觉指令微调, 数据生成, 数据过滤, VQA, 视觉定位  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/](https://papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)  
 
 ## 一句话总结
 

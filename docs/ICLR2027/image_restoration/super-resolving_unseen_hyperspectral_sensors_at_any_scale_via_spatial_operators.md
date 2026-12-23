@@ -13,13 +13,17 @@ tags:
   - "2D 高斯泼溅"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Super-Resolving Unseen Hyperspectral Sensors at Any Scale via Spatial Operators
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.39926](https://arxiv.org/abs/2609.39926)  
 **OpenReview**: [https://openreview.net/forum?id=7X5bkYR9dA](https://openreview.net/forum?id=7X5bkYR9dA)  
 **领域**: 图像恢复  
-**关键词**: 高光谱超分辨率, 跨传感器泛化, 任意尺度超分辨率, 空间算子, 2D 高斯泼溅
+**关键词**: 高光谱超分辨率, 跨传感器泛化, 任意尺度超分辨率, 空间算子, 2D 高斯泼溅  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/](https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/)  
 
 ## 一句话总结
 本文提出 OmniHSR，放弃直接预测高分辨率光谱值，转而利用跨光谱映射与连续算子场重建预测波段共享的局部空间算子，仅在 31 波段 ARAD 数据集上训练 0.538M 参数即可在 6 个未见传感器与 $\times 2$ 至 $\times 48$ 任意尺度上实现零样本 SOTA，推理速度最高提升 36.5 倍。

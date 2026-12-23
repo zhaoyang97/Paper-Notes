@@ -13,13 +13,17 @@ tags:
   - "DCT频域对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterEdit: Navigating Text-Guided 3D Dyadic Human Motion Editing
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.13082](https://arxiv.org/abs/2603.13082)  
 **代码**: [https://github.com/YNG916/InterEdit](https://github.com/YNG916/InterEdit)  
 **领域**: 人体理解 (Human Understanding)  
-**关键词**: 双人运动编辑, 文本引导, 条件扩散模型, 交互建模, DCT频域对齐
+**关键词**: 双人运动编辑, 文本引导, 条件扩散模型, 交互建模, DCT频域对齐  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/](https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/)  
 
 ## 一句话总结
 InterEdit 提出了文本引导双人3D运动编辑（TMME）这一新任务，构建了首个大规模双人运动编辑数据集 InterEdit3D（5161组源-目标-文本三元组），并设计了基于条件扩散模型的 InterEdit 方法——通过语义感知计划令牌对齐捕获高层编辑意图、交互感知频率令牌对齐利用DCT频段能量约束交互节奏——在编辑忠实度和运动真实性上显著超越四种基线方法。

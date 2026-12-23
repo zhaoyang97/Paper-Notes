@@ -13,13 +13,17 @@ tags:
   - "风险分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction in The Loop: A Feedback-Based Uncertainty Model for Trajectory Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16376](https://arxiv.org/abs/2510.16376)  
 **代码**: [github.com/DOCU-Lab/Feedback-based_Conformal_Prediction](https://github.com/DOCU-Lab/Feedback-based_Conformal_Prediction)  
 **领域**: LLM评测  
-**关键词**: 共形预测, 轨迹优化, 不确定性量化, 闭环反馈, 风险分配
+**关键词**: 共形预测, 轨迹优化, 不确定性量化, 闭环反馈, 风险分配  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/)  
 
 ## 一句话总结
 提出 Feedback-Based Conformal Prediction (Fb-CP) 框架，将已执行轨迹的信息反馈给 CP 以动态调整预测区域大小，在缩减时域轨迹优化中同时保证覆盖率和显著提升轨迹性能。

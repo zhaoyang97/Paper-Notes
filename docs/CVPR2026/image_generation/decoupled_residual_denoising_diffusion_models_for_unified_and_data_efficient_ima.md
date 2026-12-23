@@ -13,13 +13,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Residual Denoising Diffusion Models for Unified and Data Efficient Image-to-Image Translation
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.01048](https://arxiv.org/abs/2606.01048)  
 **代码**: https://github.com/HKU-HealthAI/DRDD (有)  
 **领域**: 扩散模型 / 图像生成 / 图像恢复  
-**关键词**: 图像到图像翻译, 残差扩散, 域对齐, 解耦扩散, 数据高效
+**关键词**: 图像到图像翻译, 残差扩散, 域对齐, 解耦扩散, 数据高效  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/](https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/)  
 
 ## 一句话总结
 DRDD 发现注入高斯噪声除了"流形抬升"还能隐式拉近不同域的特征分布（"域调和器"），于是把传统耦合扩散拆成"先加噪声做域调和 + 再做确定性残差映射"两个独立阶段，让核心 source→target 映射全程在固定噪声域里完成，从而在多任务统一恢复和少配对数据场景下又稳又省数据。

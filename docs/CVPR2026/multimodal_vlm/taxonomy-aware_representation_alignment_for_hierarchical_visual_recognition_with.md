@@ -13,13 +13,17 @@ tags:
   - "强化学习微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taxonomy-Aware Representation Alignment for Hierarchical Visual Recognition with Large Multimodal Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00431](https://arxiv.org/abs/2603.00431)  
 **代码**: [https://github.com/PKU-ICST-MIPL/TARA_CVPR2026](https://github.com/PKU-ICST-MIPL/TARA_CVPR2026)  
 **领域**: 多模态VLM  
-**关键词**: 层次化视觉识别, 生物分类学, 表示对齐, 生物基础模型, 强化学习微调
+**关键词**: 层次化视觉识别, 生物分类学, 表示对齐, 生物基础模型, 强化学习微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/](https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/)  
 
 ## 一句话总结
 提出TARA框架，通过将LMM的中间表示与生物基础模型(BFM)的分类学感知特征对齐，为大型多模态模型注入分类层次知识，显著提升已知和新颖类别的层次化视觉识别性能。

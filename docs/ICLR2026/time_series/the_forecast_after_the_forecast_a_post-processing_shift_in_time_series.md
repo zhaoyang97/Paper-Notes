@@ -13,6 +13,9 @@ tags:
   - "概念漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Forecast After the Forecast: A Post-Processing Shift in Time Series
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列预测  
 **关键词**: 后处理适配器, 时间序列预测, 分布校准, 特征选择, 概念漂移  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/](https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/)  
 
 ## 一句话总结
 这篇论文提出 δ-Adapter：在冻结时间序列预测骨干模型的前后各加一个受 $\delta$ 约束的轻量后处理模块，用输入微调、输出残差修正、稀疏特征选择和不确定性校准，在不改模型结构、不重训骨干的情况下稳定提升预测精度与区间覆盖质量。

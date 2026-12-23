@@ -14,13 +14,17 @@ tags:
   - "病理图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Path Knowledge-Augmented Contrastive Alignment Network for Spatially Resolved Transcriptomics
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.17685](https://arxiv.org/abs/2511.17685)  
 **代码**: [coffeeNtv/DKAN](https://github.com/coffeeNtv/DKAN)  
 **领域**: 医学图像 / 空间转录组学  
-**关键词**: 空间转录组学, 基因表达预测, 对比学习, 多模态对齐, 知识增强, 病理图像
+**关键词**: 空间转录组学, 基因表达预测, 对比学习, 多模态对齐, 知识增强, 病理图像  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/](https://papernotes.org/AAAI2026/computational_biology/dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/)  
 
 ## 一句话总结
 

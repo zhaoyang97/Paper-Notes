@@ -13,13 +13,17 @@ tags:
   - "安全-能力权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonious Parameter Adaptation in Continual Visual Instruction Tuning for Safety-Aligned MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Harmonious_Parameter_Adaptation_in_Continual_Visual_Instruction_Tuning_for_Safety-Aligned_CVPR_2026_paper.html)  
 **代码**: https://github.com/Minato-Zackie/HPA  
 **领域**: 多模态VLM  
-**关键词**: 持续视觉指令微调、安全对齐、灾难性遗忘、参数级后训练、安全-能力权衡
+**关键词**: 持续视觉指令微调、安全对齐、灾难性遗忘、参数级后训练、安全-能力权衡  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/](https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/)  
 
 ## 一句话总结
 针对"已做过安全对齐的多模态大模型在持续指令微调（CVIT）中既遗忘旧任务、又掉安全"的双重问题，本文提出 HPA：在每步微调**结束后**对权重做一次免训练的参数级编辑——先按 Hessian 重要性把参数分成"安全聚焦/任务聚焦"两类，再用一个可自适应的平衡分数挑选要保留的安全参数，最后对任务参数更新做正交投影来抗遗忘，从而在不动原训练流程的前提下同时守住安全和能力。

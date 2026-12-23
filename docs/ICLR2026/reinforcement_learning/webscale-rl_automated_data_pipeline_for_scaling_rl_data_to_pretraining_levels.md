@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: https://github.com/SalesforceAIResearch/PretrainRL-pipeline  
 **数据集**: https://huggingface.co/datasets/Salesforce/Webscale-RL  
 **领域**: 强化学习 / RL 数据合成 / LLM 训练  
-**关键词**: RL 数据扩展, 可验证 QA, 预训练语料转换, 数据多样性, GRPO
+**关键词**: RL 数据扩展, 可验证 QA, 预训练语料转换, 数据多样性, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/](https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/)  
 
 ## 一句话总结
 本文提出 Webscale-RL 自动化数据管线，把万亿级预训练语料系统地转换成上百万条「可验证问答对」用于 RL 训练，构建出含 120 万条、覆盖 9+ 领域的 RL 数据集，用它做 GRPO 训练在多项 benchmark 上显著超越继续预训练与各种数据精炼基线，并且用最多少 100× 的 token 就能达到继续预训练的效果。

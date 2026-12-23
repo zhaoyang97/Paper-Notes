@@ -14,13 +14,17 @@ tags:
   - "训练长度下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantitative Bounds for Length Generalization in Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TLSUIyBIfs](https://openreview.net/forum?id=TLSUIyBIfs)  
 **代码**: 待确认  
 **领域**: 学习理论 / Transformer 理论 / 长度泛化  
-**关键词**: 长度泛化, 极限 transformer, 模拟论证, 有限精度注意力, 训练长度下界
+**关键词**: 长度泛化, 极限 transformer, 模拟论证, 有限精度注意力, 训练长度下界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/](https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/)  
 
 ## 一句话总结
 本文给出 transformer "长度泛化"（在短序列上训练、在任意长序列上仍保持性能）所需**最小训练序列长度的首个定量上界**，核心论证是：只要 transformer 在长序列上的内部行为能被某个长度受限的短序列"模拟"出来，长度泛化就会发生，而这个"短序列上界 $N$"随参数范数、位置周期 $\Delta$、局部性 $\tau$、词表大小 $|\Sigma|$ 和逆误差 $\varepsilon^{-1}$ 多项式（或指数）增长。

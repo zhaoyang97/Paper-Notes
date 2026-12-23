@@ -13,13 +13,17 @@ tags:
   - "JVP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Terminal Velocity Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=plISxvVf6j](https://openreview.net/forum?id=plISxvVf6j)  
 **代码**: 无（文本到图像大规模结果见 lumalabs.ai/blog/engineering/tvm）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 流匹配, 一步生成, 终端速度, 2-Wasserstein 界, JVP
+**关键词**: 流匹配, 一步生成, 终端速度, 2-Wasserstein 界, JVP  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/](https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/)  
 
 ## 一句话总结
 本文提出 Terminal Velocity Matching（TVM），把流匹配从「在轨迹起点匹配速度」改成「在轨迹终点匹配速度」，从而用单阶段训练直接学到任意两时刻之间的位移映射，可证明地上界 2-Wasserstein 距离；配合半-Lipschitz 架构修正和支持反传的 Flash Attention JVP 核，在 ImageNet-256 上做到 1 步 3.29 FID、4 步 1.99 FID，刷新 from-scratch 少步生成的 SOTA。

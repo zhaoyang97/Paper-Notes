@@ -13,12 +13,16 @@ tags:
   - "非线性 TCR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Nonlinear Causal Reductions to Explain Reinforcement Learning Policies
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/akekic/targeted-causal-reduction.git](https://github.com/akekic/targeted-causal-reduction.git)  
 **领域**: 可解释性 / 因果推理 / 强化学习  
 **关键词**: 可解释强化学习, 策略级解释, 因果模型约简, 干预一致性, 非线性 TCR  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/](https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/)  
 
 ## 一句话总结
 把"为什么这个 RL 策略会成功或失败"建模成因果模型约简问题：通过对动作注入随机扰动作为干预，学一个只有"高层原因 Z→高层目标 Y"两个变量的简化因果模型，用**非线性扩展的 Targeted Causal Reduction (nTCR)** 提炼出真正影响累计奖励的状态/动作模式，从而给出全局、因果、可解释的策略行为解释。

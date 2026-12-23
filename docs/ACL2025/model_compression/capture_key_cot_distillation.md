@@ -13,6 +13,9 @@ tags:
   - "小模型推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capture the Key in Reasoning to Enhance CoT Distillation Generalization
 
 **会议**: ACL 2025 (Long Paper)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文称未来会开源）  
 **领域**: LLM / NLP — 知识蒸馏、Chain-of-Thought 推理  
 **关键词**: CoT Distillation, Key Reasoning Steps, Minimum Edit Distance, Dual CoTs, 小模型推理增强  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/](https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/)  
 
 ## 一句话总结
 

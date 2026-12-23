@@ -13,13 +13,17 @@ tags:
   - "奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linguistic Generalizability of Test-Time Scaling in Mathematical Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.17407](https://arxiv.org/abs/2502.17407)  
 **代码**: [https://github.com/gauss5930/MCLM](https://github.com/gauss5930/MCLM)  
 **领域**: LLM推理  
-**关键词**: Test-Time Scaling, 多语言推理, 数学推理, Budget Forcing, 奖励模型
+**关键词**: Test-Time Scaling, 多语言推理, 数学推理, Budget Forcing, 奖励模型  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/](https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/)  
 
 ## 一句话总结
 提出 MCLM（55 语言的竞赛级数学基准），发现三种 test-time scaling 方法（ORM/PRM/Budget Forcing）在英语上提升显著（如 AIME +20 分），但在其他语言上平均仅提升 1.94 分，表明 test-time scaling 的多语言泛化能力严重不足。

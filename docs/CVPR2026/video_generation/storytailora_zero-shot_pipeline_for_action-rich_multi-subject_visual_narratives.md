@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StoryTailor: A Zero-Shot Pipeline for Action-Rich Multi-Subject Visual Narratives
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21273](https://arxiv.org/abs/2602.21273)  
 **代码**: 即将开源  
 **领域**: 视频生成  
-**关键词**: visual storytelling, 零样本, multi-subject, 扩散模型, 注意力机制
+**关键词**: visual storytelling, 零样本, multi-subject, 扩散模型, 注意力机制  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/](https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/)  
 
 ## 一句话总结
 提出StoryTailor零样本视觉叙事生成管线，通过高斯中心注意力（GCA）缓解主体重叠和背景泄漏、动作增强奇异值重加权（AB-SVR）放大动作语义、选择性遗忘缓存（SFC）维护跨帧背景连续性，在单张RTX 4090上实现多主体、动作丰富的图像叙事生成，CLIP-T较基线提升10-15%。

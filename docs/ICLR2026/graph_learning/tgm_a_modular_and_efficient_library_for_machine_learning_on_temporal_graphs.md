@@ -13,13 +13,17 @@ tags:
   - "图离散化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGM: A Modular and Efficient Library for Machine Learning on Temporal Graphs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kFgsebdKje](https://openreview.net/forum?id=kFgsebdKje)  
 **代码**: https://github.com/tgm-team/tgm  
 **领域**: 图机器学习 / 时序图 / 研究框架  
-**关键词**: 时序图学习、CTDG、DTDG、Hook 机制、图离散化
+**关键词**: 时序图学习、CTDG、DTDG、Hook 机制、图离散化  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/](https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/)  
 
 ## 一句话总结
 TGM 是首个把连续时间动态图（CTDG）和离散时间动态图（DTDG）统一在同一套数据抽象下的时序图学习研究框架，用「事件流 + 时间粒度迭代」统一两种范式、用可组合的 Hook 机制标准化数据变换，端到端训练比常用库 DyGLib 平均快 7.8×、图离散化平均快 175×。

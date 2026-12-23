@@ -13,13 +13,17 @@ tags:
   - "主动响应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIVER: A Real-Time Interaction Benchmark for Video LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xmtvHH62Ic](https://openreview.net/forum?id=xmtvHH62Ic)  
 **代码**: https://github.com/OpenGVLab/RIVER  
 **领域**: 视频理解  
-**关键词**: 实时视频理解, Video LLM, 在线交互, 长短期记忆, 主动响应
+**关键词**: 实时视频理解, Video LLM, 在线交互, 长短期记忆, 主动响应  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/](https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/)  
 
 ## 一句话总结
 RIVER Bench 将视频大模型的在线交互能力拆成回忆过去、理解当前、等待未来事件后主动响应三类任务，并用带时间戳的问答与响应时机指标证明：传统离线 Video LLM 即使离线问答不错，在真实流式交互中仍明显缺记忆、缺时机判断，而长短期记忆与专门的 proactive 训练可以带来可观提升。

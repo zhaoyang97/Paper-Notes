@@ -14,6 +14,9 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Labels, No Problem: Training Visual Reasoners with Multimodal Verifiers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码 / 项目主页**: [https://glab-caltech.github.io/valor/](https://glab-caltech.github.io/valor/)  
 **领域**: 视觉推理 / 工具调用 / 无标注训练  
 **关键词**: 空间推理, 多模态验证器, 可验证奖励 RL, 视觉接地, 硬负样本挖掘, 工具调用  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/](https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/)  
 
 ## 一句话总结
 提出 VALOR：一个**完全无需真值标注**的视觉推理训练框架，用 LLM 验证器经 RL 提升程序化推理、用 VLM 验证器经硬负样本挖掘提升视觉接地，让一个小的 Qwen3-8B + 视觉专家工具在空间推理上超越开源与闭源大模型。

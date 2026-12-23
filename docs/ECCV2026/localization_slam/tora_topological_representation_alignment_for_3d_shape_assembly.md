@@ -13,13 +13,17 @@ tags:
   - "关系拓扑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TORA: Topological Representation Alignment for 3D Shape Assembly
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.04050](https://arxiv.org/abs/2604.04050)  
 **代码**: [https://nahyuklee.github.io/tora](https://nahyuklee.github.io/tora) （项目页）  
 **领域**: 几何匹配与定位  
-**关键词**: 3D 形状装配, 表征对齐, 知识蒸馏, Flow Matching, 关系拓扑
+**关键词**: 3D 形状装配, 表征对齐, 知识蒸馏, Flow Matching, 关系拓扑  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/](https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/)  
 
 ## 一句话总结
 TORA 在训练一个基于 flow-matching 的 3D 装配模型时，额外让它对齐一个冻结的预训练 3D 编码器的「点与点之间谁像谁」的关系结构（用 CKA 损失匹配 Gram 矩阵），从而把几何交互先验蒸馏进网络，收敛提速最高 6.9 倍、跨域鲁棒性显著提升，且推理时零额外开销。

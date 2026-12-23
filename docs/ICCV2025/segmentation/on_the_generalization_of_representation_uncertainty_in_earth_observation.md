@@ -12,13 +12,17 @@ tags:
   - "不确定性泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization of Representation Uncertainty in Earth Observation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.07082](https://arxiv.org/abs/2503.07082)  
 **代码**: [GitHub](https://github.com/Orion-AI-Lab/EOUncertaintyGeneralization)  
 **领域**: 图像分割  
-**关键词**: 地球观测, 表示不确定性, 零样本迁移, 语义分割, 不确定性泛化
+**关键词**: 地球观测, 表示不确定性, 零样本迁移, 语义分割, 不确定性泛化  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/](https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/)  
 
 ## 一句话总结
 

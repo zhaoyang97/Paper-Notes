@@ -13,6 +13,9 @@ tags:
   - "1D token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain Harmony: A Multimodal Foundation Model Unifying Morphology and Function into 1D Tokens
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [hzlab/Brain-Harmony](https://github.com/hzlab/Brain-Harmony)  
 **领域**: 医学图像  
 **关键词**: 脑影像基础模型, 多模态融合, fMRI, sMRI, 1D token  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/](https://papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/)  
 
 ## 一句话总结
 

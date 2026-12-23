@@ -13,13 +13,17 @@ tags:
   - "语音Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoxMind: An End-to-End Agentic Spoken Dialogue System
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15710](https://arxiv.org/abs/2604.15710)  
 **代码**: [GitHub](https://github.com/MM-Speech/VoxMind)  
 **领域**: 对话系统 / Agent  
-**关键词**: 端到端语音对话, 工具调用, 思考-说话机制, 多智能体动态工具管理, 语音Agent
+**关键词**: 端到端语音对话, 工具调用, 思考-说话机制, 多智能体动态工具管理, 语音Agent  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/](https://papernotes.org/ACL2026/audio_speech/voxmind_an_end-to-end_agentic_spoken_dialogue_system/)  
 
 ## 一句话总结
 

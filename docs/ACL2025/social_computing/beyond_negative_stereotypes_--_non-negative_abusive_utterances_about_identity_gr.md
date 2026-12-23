@@ -13,12 +13,16 @@ tags:
   - "滥用语言检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Negative Stereotypes -- Non-Negative Abusive Utterances about Identity Groups and Their Semantic Variants
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他（仇恨言论检测/计算社会语言学）  
-**关键词**: 仇恨言论、身份群体、非负面刻板印象、语义变体、滥用语言检测
+**关键词**: 仇恨言论、身份群体、非负面刻板印象、语义变体、滥用语言检测  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/](https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/)  
 
 ## 一句话总结
 本文研究了一种被忽视的仇恨言论类型——表面上不包含负面刻板印象但实际上针对身份群体的滥用性表达，系统分析了这类"非负面滥用话语"的语义变体，并评估了现有检测模型的处理能力。

@@ -12,13 +12,17 @@ tags:
   - "随机最优控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjoint Schrödinger Bridge Sampler
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.22565](https://arxiv.org/abs/2506.22565)  
 **代码**: [https://github.com/facebookresearch/adjoint_samplers](https://github.com/facebookresearch/adjoint_samplers)  
 **领域**: 扩散模型 / 采样方法 / 分子模拟  
-**关键词**: Schrödinger Bridge, Diffusion Sampler, Boltzmann分布, Adjoint Matching, 随机最优控制
+**关键词**: Schrödinger Bridge, Diffusion Sampler, Boltzmann分布, Adjoint Matching, 随机最优控制  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/](https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/)  
 
 ## 一句话总结
 提出 Adjoint Schrödinger Bridge Sampler (ASBS)，通过将 Schrödinger Bridge 问题重新解释为随机最优控制问题，消除了先前扩散采样器的 memoryless 条件限制，支持任意源分布（如高斯、谐波先验），使用可扩展的 matching 目标无需重要性权重估计，在多粒子能量函数和分子构象生成上全面超越先前方法。

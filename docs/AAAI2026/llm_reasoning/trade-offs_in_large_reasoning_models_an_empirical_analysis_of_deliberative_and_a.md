@@ -13,13 +13,17 @@ tags:
   - "安全性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trade-offs in Large Reasoning Models: An Empirical Analysis of Deliberative and Adaptive Reasoning over Foundational Capabilities
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.17979](https://arxiv.org/abs/2503.17979)  
 **代码**: [https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM](https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM)  
 **领域**: LLM推理  
-**关键词**: Large Reasoning Models, 推理-基础能力权衡, 自适应推理, Zero-Thinking, 安全性
+**关键词**: Large Reasoning Models, 推理-基础能力权衡, 自适应推理, Zero-Thinking, 安全性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/](https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/)  
 
 ## 一句话总结
 系统评估了LRM（如DeepSeek-R1、QwQ、OpenThinker等）在获取深度推理能力后对基础能力（helpfulness和harmlessness）的负面影响，发现deliberative reasoning显著降低指令遵循和安全性能力，并提出Zero-Thinking、Less-Thinking、Summary-Thinking等自适应推理模式可有效缓解这些缺陷。

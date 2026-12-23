@@ -13,13 +13,17 @@ tags:
   - "自我纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Rationality in the Reasoning Process of Language Models through Self-playing Game
 
 **会议**: ICML 2025  
 **arXiv**: [2506.22920](https://arxiv.org/abs/2506.22920)  
 **代码**: 有（论文中提到已开源）  
 **领域**: LLM推理  
-**关键词**: 自博弈, 推理理性, Critic-Discernment Game, 强化学习, 自我纠错
+**关键词**: 自博弈, 推理理性, Critic-Discernment Game, 强化学习, 自我纠错  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/](https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/)  
 
 ## 一句话总结
 本文提出 Critic-Discernment Game（CDG），通过自博弈语言游戏让 LLM 与"有帮助的批评者"和"误导性批评者"互动，用 ReST 强化学习联合优化三个角色，无需人类或更强模型的监督即可显著提升 LLM 对自身推理过程的理性理解，在数学推理、逐步错误检测、自我纠错和长链推理四个任务上均取得一致提升。

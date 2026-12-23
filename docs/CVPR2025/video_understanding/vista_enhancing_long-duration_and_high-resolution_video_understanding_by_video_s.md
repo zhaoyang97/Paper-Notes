@@ -13,13 +13,17 @@ tags:
   - "视频LMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISTA: Enhancing Long-Duration and High-Resolution Video Understanding by Video SpatioTemporal Augmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.00927](https://arxiv.org/abs/2412.00927)  
 **代码**: [项目主页](https://tiger-ai-lab.github.io/VISTA/)  
 **领域**: 视频理解  
-**关键词**: 长视频理解, 高分辨率视频, 数据增强, 大针小草堆, 视频LMM
+**关键词**: 长视频理解, 高分辨率视频, 数据增强, 大针小草堆, 视频LMM  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/](https://papernotes.org/CVPR2025/video_understanding/vista_enhancing_long-duration_and_high-resolution_video_understanding_by_video_s/)  
 
 ## 一句话总结
 

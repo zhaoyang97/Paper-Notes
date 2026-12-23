@@ -13,13 +13,17 @@ tags:
   - "反事实正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeneVAR: Causal MeanFlow for Autoregressive Gene-to-WSI Tile Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_GeneVAR_Causal_MeanFlow_for_Autoregressive_Gene-to-WSI_Tile_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://github.com/JWZhao-uestc/GeneVAR (有)  
 **领域**: 医学图像 / 扩散与自回归生成 / 计算病理  
-**关键词**: 基因到病理图像合成, 自回归生成, 因果建模, MeanFlow, 反事实正则
+**关键词**: 基因到病理图像合成, 自回归生成, 因果建模, MeanFlow, 反事实正则  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/](https://papernotes.org/CVPR2026/medical_imaging/genevar_causal_meanflow_for_autoregressive_gene-to-wsi_tile_synthesis/)  
 
 ## 一句话总结
 GeneVAR 把"用 RNA-Seq 表达谱生成 H&E 病理切片"重构成多尺度由粗到细的自回归过程，并在自回归轨迹里嵌入一个 RNA 条件化的 Causal MeanFlow 模块，用平均速度场 + 反事实干预把真正的基因驱动形态从染色/对比等非生物混杂因素里剥离出来，在 5 个 TCGA 队列上 FID 和下游分类全面 SOTA。

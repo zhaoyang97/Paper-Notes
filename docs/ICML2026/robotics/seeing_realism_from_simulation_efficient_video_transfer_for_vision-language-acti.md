@@ -13,13 +13,17 @@ tags:
   - "Coreset 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Realism from Simulation: Efficient Video Transfer for Vision-Language-Action Data Augmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02757](https://arxiv.org/abs/2605.02757)  
 **代码**: 公开（论文末附 CODE 链接）  
 **领域**: 机器人 / 具身智能 / VLA / 视频生成与数据增广  
-**关键词**: Sim-to-Real、VLA、视频扩散、Velocity Caching、Coreset 采样
+**关键词**: Sim-to-Real、VLA、视频扩散、Velocity Caching、Coreset 采样  
+**网页版**: [https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/](https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/)  
 
 ## 一句话总结
 针对 VLA（vision-language-action）模型在简单扰动下性能崩塌的问题，本文用"提取语义/几何条件 → 改写 caption → 条件视频扩散重渲染"的视频迁移流水线给仿真数据补上视觉与环境多样性，同时配以三段式 velocity caching 把生成时间砍掉 61% 以及 difficulty + diversity 双驱动的 coreset 采样仅选 10% 关键轨迹，最终在 Robotwin 2.0、LIBERO-Plus 和真机上让 RDT-1B / $\pi_0$ 涨 5–15%。

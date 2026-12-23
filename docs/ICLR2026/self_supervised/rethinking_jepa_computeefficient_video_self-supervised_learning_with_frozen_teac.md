@@ -13,13 +13,17 @@ tags:
   - "计算效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking JEPA: Compute-Efficient Video Self-Supervised Learning with Frozen Teachers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3cB9243E9i](https://openreview.net/forum?id=3cB9243E9i)  
 **代码**: 待确认  
 **领域**: 视频自监督表示学习  
-**关键词**: 视频自监督, JEPA, 掩码潜空间预测, 冻结教师, 计算效率
+**关键词**: 视频自监督, JEPA, 掩码潜空间预测, 冻结教师, 计算效率  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/](https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/)  
 
 ## 一句话总结
 这篇论文把 V-JEPA 里"在线 EMA 教师"换成"先用像素重建训好、然后冻住的静态教师"，得到一个两阶段、无需防坍缩正则的简化方案 SALT；在冻结骨干评测下不仅超过 V-JEPA 2，而且更省算力，还意外发现一个又小又弱的教师就能教出很强的学生。

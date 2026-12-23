@@ -13,13 +13,17 @@ tags:
   - "URDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAM: Language Articulated Object Modelers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_LAM_Language_Articulated_Object_Modelers_CVPR_2026_paper.html)  
 **代码**: https://gaoypeng.github.io/LAM （项目页）  
 **领域**: 3D生成与编辑  
-**关键词**: 铰接物体生成, 文本到3D, 代码生成, 多智能体协作, URDF
+**关键词**: 铰接物体生成, 文本到3D, 代码生成, 多智能体协作, URDF  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/](https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/)  
 
 ## 一句话总结
 LAM 把"从文本生成铰接物体"重新表述为统一的代码生成任务，让一队由 LLM 和 VLM 组成的专门模块协作——先规划层级结构，再写几何代码、写关节代码并各自跑 VLM 闭环纠错——直接从一句话造出几何与运动学都正确的铰接 3D 物体，无需任何视觉先验或预制 3D 资产，关节预测成功率达 77.1%，远超 Articulate Anything 的 40.3%。

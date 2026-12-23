@@ -13,13 +13,17 @@ tags:
   - "多模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How can embedding models bind concepts?
 
 **会议**: ICML2026  
 **arXiv**: [2605.31503](https://arxiv.org/abs/2605.31503)  
 **代码**: 有（论文文末公开仓库）  
 **领域**: 可解释性  
-**关键词**: 概念绑定, CLIP, 嵌入几何, 组合泛化, 多模态对齐
+**关键词**: 概念绑定, CLIP, 嵌入几何, 组合泛化, 多模态对齐  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/](https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/)  
 
 ## 一句话总结
 本文把 "embedding 模型为什么不会绑定概念" 形式化成 "binding function 的复杂度问题"：通过几何分析证明 CLIP 的场景嵌入可加性分解成对象与概念之和（解释了单模态可探测、跨模态却失败），并在受控 Transformer 上证明当数据覆盖足够时，模型会学到一个由概念间**乘性交互**主导的低复杂度 binding，从而实现对未见对象组合的系统性泛化。

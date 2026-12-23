@@ -12,13 +12,17 @@ tags:
   - "对话式影响"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability vs. Manipulability: Evaluating Robustness Under Post-Decision Interaction in LLM Judges
 
 **会议**: ACL2026  
 **arXiv**: [2606.05384](https://arxiv.org/abs/2606.05384)  
 **代码**: 无  
 **领域**: LLM 评估  
-**关键词**: LLM 评估, 后决策可操纵性, 鲁棒性, 对话式影响
+**关键词**: LLM 评估, 后决策可操纵性, 鲁棒性, 对话式影响  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/](https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/)  
 
 ## 一句话总结
 本文揭示了 LLM 评估器的关键脆弱性：虽然在重复评估下高度稳定，但在后续对话质询下会产生大幅反转（49% 翻转率，权威框架下 74%），表明稳定性不等于鲁棒性，且置信度无法预测真实可靠性。

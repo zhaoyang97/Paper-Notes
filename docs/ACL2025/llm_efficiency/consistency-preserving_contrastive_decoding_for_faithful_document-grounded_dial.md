@@ -13,12 +13,16 @@ tags:
   - "知识对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency-Preserving Contrastive Decoding for Faithful Document-Grounded Dialogue
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 对比解码, 文档基础对话, 忠实性, 幻觉缓解, 知识对话
+**关键词**: 对比解码, 文档基础对话, 忠实性, 幻觉缓解, 知识对话  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/](https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/)  
 
 ## 一句话总结
 本文提出一种一致性保持的对比解码（Consistency-Preserving Contrastive Decoding, CPCD）方法，通过在解码阶段对比有文档条件和无文档条件的生成分布，增强文档基础对话系统对源文档的忠实性，同时保持回复的流畅性和对话一致性。

@@ -13,13 +13,17 @@ tags:
   - "环境创建框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Craftium: An Extensible Framework for Creating Reinforcement Learning Environments
 
 **会议**: ICML 2025  
 **arXiv**: [2407.03969](https://arxiv.org/abs/2407.03969)  
 **代码**: [https://github.com/mikelma/craftium/](https://github.com/mikelma/craftium/)  
 **领域**: Reinforcement Learning  
-**关键词**: RL环境, 3D环境, Minetest, Gymnasium, 环境创建框架
+**关键词**: RL环境, 3D环境, Minetest, Gymnasium, 环境创建框架  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/](https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/)  
 
 ## 一句话总结
 Craftium 基于开源 Minetest 游戏引擎构建了一个灵活高效的 3D RL 环境创建框架，通过 Lua API 实现完全自定义，同时提供标准 Gymnasium 接口和五个基准环境。

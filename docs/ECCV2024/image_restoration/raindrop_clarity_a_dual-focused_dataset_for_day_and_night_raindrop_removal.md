@@ -12,13 +12,17 @@ tags:
   - "双焦点"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Raindrop Clarity: A Dual-Focused Dataset for Day and Night Raindrop Removal
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.16957](https://arxiv.org/abs/2407.16957)  
 **代码**: 有 ([https://github.com/jinyeying/RaindropClarity](https://github.com/jinyeying/RaindropClarity))  
 **领域**: 其他  
-**关键词**: 雨滴去除, 数据集, 夜间图像, 双焦点, 图像恢复
+**关键词**: 雨滴去除, 数据集, 夜间图像, 双焦点, 图像恢复  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/](https://papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)  
 
 ## 一句话总结
 

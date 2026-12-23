@@ -13,13 +13,17 @@ tags:
   - "模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Bias Mitigation Toward Fairness Without Harm from Vision to LVLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GLPmZhhCAE](https://openreview.net/forum?id=GLPmZhhCAE)  
 **代码**: https://github.com/osu-srml/NH-Fair  
 **领域**: 安全  
-**关键词**: 公平性评测、fairness without harm、偏见缓解、LVLM、模型选择
+**关键词**: 公平性评测、fairness without harm、偏见缓解、LVLM、模型选择  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/](https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/)  
 
 ## 一句话总结
 本文提出 NH-Fair，一个覆盖经典视觉模型与大型视觉语言模型（LVLM）、统一了数据/指标/训练协议的"无害公平"评测基准，并通过两阶段选模（DTO 选 ERM 基线 + FWH 四区选缓解方法）系统证明：很多专门的去偏算法并不能稳定超过精调的 ERM，数据增强反而是最实用的无害提升路径，而单纯把模型做大并不会让模型更公平。

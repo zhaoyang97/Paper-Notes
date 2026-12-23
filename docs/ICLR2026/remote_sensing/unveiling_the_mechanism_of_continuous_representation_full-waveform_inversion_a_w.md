@@ -13,12 +13,16 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 揭示连续表示全波形反演的机制：一个基于波的神经正切核框架
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=blqYa21WOv](https://openreview.net/forum?id=blqYa21WOv)  
 **领域**: 遥感  
-**关键词**: 全波形反演, 连续表示, 神经正切核, 特征值衰减, 隐式神经表示
+**关键词**: 全波形反演, 连续表示, 神经正切核, 特征值衰减, 隐式神经表示  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/](https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/)  
 
 ## 一句话总结
 本文把神经正切核（NTK）理论扩展到全波形反演（FWI），提出"基于波的 NTK"统一刻画传统 FWI 与连续表示 FWI（CR-FWI），用其特征值衰减速率解释了"为什么 INR 表示更鲁棒却高频收敛慢"，并据此设计出 INR 与多分辨率网格混合的 IG-FWI，在鲁棒性与收敛速度之间取得更优权衡。

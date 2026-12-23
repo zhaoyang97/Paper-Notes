@@ -13,13 +13,17 @@ tags:
   - "equidistribution"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UGM2N: An Unsupervised and Generalizable Mesh Movement Network via M-Uniform Loss
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08615](https://arxiv.org/abs/2508.08615)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: mesh movement, PDE solver, unsupervised learning, zero-shot generalization, equidistribution
+**关键词**: mesh movement, PDE solver, unsupervised learning, zero-shot generalization, equidistribution  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/](https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/)  
 
 ## 一句话总结
 提出 UGM2N 无监督网格移动网络，通过局部化 Node Patch 表示和 M-Uniform 损失函数实现无监督训练，在无需预适应网格数据的条件下实现跨 PDE 类型和跨网格几何的零样本泛化，且不产生网格缠绕。

@@ -13,6 +13,9 @@ tags:
   - "Wasserstein正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiverseGRPO: Mitigating Mode Collapse in Image Generation via Diversity-Aware GRPO
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文仅给出 Project Page，未公开明确仓库链接（待确认）  
 **领域**: 扩散模型 / 对齐RLHF  
 **关键词**: GRPO, 模式坍缩, 图像多样性, 谱聚类奖励, Wasserstein正则  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/](https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/)  
 
 ## 一句话总结
 针对用 GRPO 对扩散模型做 RLHF 后出现的「生成模式坍缩」（脸都一样、构图都一样），DiverseGRPO 从奖励建模和去噪动力学两个角度下手——用谱聚类给同一 caption 的样本分组、按簇大小反比发"探索奖励"，再把后期均匀的 KL 正则换成只压前期去噪步的 Wasserstein 约束，在质量持平的前提下把语义多样性提升 13%~18%，刷出新的质量-多样性 Pareto 前沿。

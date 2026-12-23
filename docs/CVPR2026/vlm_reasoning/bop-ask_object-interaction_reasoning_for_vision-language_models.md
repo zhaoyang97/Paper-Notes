@@ -13,13 +13,17 @@ tags:
   - "VQA 基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOP-Ask: Object-Interaction Reasoning for Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.16857](https://arxiv.org/abs/2511.16857)  
 **代码**: https://bop-ask.github.io/ (项目主页)  
 **领域**: 多模态VLM / 具身空间推理 / 机器人  
-**关键词**: 物体交互推理, 6D 位姿, 抓取, 运动规划, VQA 基准
+**关键词**: 物体交互推理, 6D 位姿, 抓取, 运动规划, VQA 基准  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/](https://papernotes.org/CVPR2026/vlm_reasoning/bop-ask_object-interaction_reasoning_for_vision-language_models/)  
 
 ## 一句话总结
 本文把 6D 物体位姿基准 BOP 自动改造成一个含 150K 图像、33.8M 问答对、覆盖六类技能（位姿/抓取/轨迹/重排/空间/深度）的大规模物体交互推理数据集 BOP-Ask，用它微调开源 VLM 后不仅在自建测试集上大幅超越 GPT-5、Gemini，还能迁移到域外空间推理基准并驱动真实 Franka 机器人完成 10/15 抓放任务。

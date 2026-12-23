@@ -14,13 +14,17 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGlyph: Unified Segmentation-Conditioned Diffusion for Precise Visual Text Synthesis
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.00992](https://arxiv.org/abs/2507.00992)  
 **代码**: 未公开  
 **领域**: 图像分割  
-**关键词**: 视觉文本生成, 分割掩码条件, 扩散模型, 中英文字形, 小字体生成, ControlNet
+**关键词**: 视觉文本生成, 分割掩码条件, 扩散模型, 中英文字形, 小字体生成, ControlNet  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/](https://papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/)  
 
 ## 一句话总结
 

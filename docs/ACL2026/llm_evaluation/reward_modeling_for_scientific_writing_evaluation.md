@@ -13,13 +13,17 @@ tags:
   - "推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Modeling for Scientific Writing Evaluation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.11374](https://arxiv.org/abs/2601.11374)  
 **代码**: [https://github.com/UKPLab/acl2026-expert-rm](https://github.com/UKPLab/acl2026-expert-rm)  
 **领域**: LLM对齐 / 科学写作评估  
-**关键词**: 奖励模型, 科学写作评估, GRPO, 多方面评估, 推理增强
+**关键词**: 奖励模型, 科学写作评估, GRPO, 多方面评估, 推理增强  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/)  
 
 ## 一句话总结
 

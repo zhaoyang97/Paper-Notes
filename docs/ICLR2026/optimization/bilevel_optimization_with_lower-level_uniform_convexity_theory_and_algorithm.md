@@ -13,13 +13,17 @@ tags:
   - "oracle 复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel Optimization with Lower-Level Uniform Convexity: Theory and Algorithm
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dJgb3ngAvT](https://openreview.net/forum?id=dJgb3ngAvT)  
 **代码**: https://github.com/MingruiLiu-ML-Lab/bilevel-optimization-lower-level-uniform-convexity  
 **领域**: optimization  
-**关键词**: 双层优化, 一致凸, 隐式微分, 超梯度, oracle 复杂度
+**关键词**: 双层优化, 一致凸, 隐式微分, 超梯度, oracle 复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/](https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/)  
 
 ## 一句话总结
 本文用"下层一致凸（LLUC，指数 $p\ge 2$）"在下层强凸（$p=2$）与一般凸之间架起一座可解的桥梁，建立了一致凸条件下的隐式微分定理（给出超梯度显式公式与 Hölder 光滑性），并设计随机算法 UniBiO，证明其找到 $\epsilon$-稳定点的 oracle 复杂度为 $\widetilde{O}(\epsilon^{-5p+6})$，当 $p=2$ 退化为最优的 $\widetilde{O}(\epsilon^{-4})$。

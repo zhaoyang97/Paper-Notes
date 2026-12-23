@@ -12,13 +12,17 @@ tags:
   - "nonlinear guardedness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obliviator Reveals the Cost of Nonlinear Guardedness in Concept Erasure
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2603.07529](https://arxiv.org/abs/2603.07529)  
 **代码**: 无  
 **领域**: Fairness / 概念擦除  
-**关键词**: concept erasure, HSIC, RKHS, fairness, nonlinear guardedness
+**关键词**: concept erasure, HSIC, RKHS, fairness, nonlinear guardedness  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/](https://papernotes.org/NeurIPS2025/others/obliviator_reveals_the_cost_of_nonlinear_guardedness_in_concept_erasure/)  
 
 ## 一句话总结
 提出Obliviator——一种基于RKHS中HSIC最小化的后处理概念擦除方法，通过两步迭代优化逐步变形特征空间，首次实现对非线性对抗者的完全防护，同时量化了非线性防护的效用-擦除代价（utility-erasure trade-off），在多个PLM和数据集上显著优于现有方法。

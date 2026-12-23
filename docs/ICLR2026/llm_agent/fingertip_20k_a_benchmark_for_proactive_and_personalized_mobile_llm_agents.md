@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.21071](https://arxiv.org/abs/2507.21071)  
 **代码**: [https://github.com/tsinghua-fib-lab/FingerTip-20K](https://github.com/tsinghua-fib-lab/FingerTip-20K)  
 **领域**: Agent  
-**关键词**: mobile agent, proactive suggestion, personalized execution, GUI agent, benchmark
+**关键词**: mobile agent, proactive suggestion, personalized execution, GUI agent, benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/)  
 
 ## 一句话总结
 FingerTip 20K 收集了 95 名用户在真实日常手机使用中的 21,437 条交互记录（含用户画像、时间、位置、历史意图），提出两个新赛道——主动任务建议（预测用户意图）和个性化任务执行（适配动作偏好），最强模型 Qwen-QVQ-Max 主动建议成功率仅 12.8%（人类 30.3%），UI-TARS 执行成功率仅 38.5%。

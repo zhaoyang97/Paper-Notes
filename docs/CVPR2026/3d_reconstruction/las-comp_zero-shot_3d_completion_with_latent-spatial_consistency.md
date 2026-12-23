@@ -13,13 +13,17 @@ tags:
   - "点云补全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaS-Comp: Zero-shot 3D Completion with Latent-Spatial Consistency
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.18735](https://arxiv.org/abs/2602.18735)  
 **代码**: [https://github.com/wylyan/LaS-Comp](https://github.com/wylyan/LaS-Comp)  
 **领域**:重建与渲染  
-**关键词**: 3D形状补全, 零样本, 3D基础模型, 隐空间-空间一致性, 点云补全
+**关键词**: 3D形状补全, 零样本, 3D基础模型, 隐空间-空间一致性, 点云补全  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/](https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/)  
 
 ## 一句话总结
 提出 LaS-Comp，一种零样本、类别无关的 3D 形状补全框架，通过 Explicit Replacement Stage 在空间域注入已知几何 + Implicit Alignment Stage 在隐空间梯度优化边界一致性，桥接了预训练 3D 基础模型的隐空间与空间域之间的 gap，在多种部分观测模式下达到 SOTA。

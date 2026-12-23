@@ -13,6 +13,9 @@ tags:
   - "图像编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction Alignment Improves Unified Multimodal Models
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://reconstruction-alignment.github.io/)  
 **代码**: 待发布  
 **领域**: 多模态VLM  
-**关键词**: 统一多模态模型, 重建对齐, 视觉理解编码器, 图像生成, 图像编辑
+**关键词**: 统一多模态模型, 重建对齐, 视觉理解编码器, 图像生成, 图像编辑  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/](https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/)  
 
 ## 一句话总结
 RECA 把统一多模态模型自己的视觉理解嵌入当作密集“视觉提示”，通过无标注图像重建后训练重新对齐理解侧和生成侧，使 1.5B UMM 在 GenEval、DPGBench 和图像编辑基准上显著提升，并且不需要额外 caption、GPT-4o 蒸馏或强化学习。

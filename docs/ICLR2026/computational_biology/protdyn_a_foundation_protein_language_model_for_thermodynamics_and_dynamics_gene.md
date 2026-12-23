@@ -13,13 +13,17 @@ tags:
   - "多时间尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProTDyn: A Foundation Protein Language Model for Thermodynamics and Dynamics Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvCHkWbdgX](https://openreview.net/forum?id=fvCHkWbdgX)  
 **代码**: https://github.com/Harrydirk41/ProTDyn  
 **领域**: 计算生物学 / 蛋白质语言模型 / 生成式分子动力学  
-**关键词**: 蛋白质语言模型, 构象系综, 分子动力学, 自回归生成, 多时间尺度
+**关键词**: 蛋白质语言模型, 构象系综, 分子动力学, 自回归生成, 多时间尺度  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/](https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/)  
 
 ## 一句话总结
 ProTDyn 把蛋白质构象离散成结构 token，用一个 14 亿参数的自回归 Transformer 在同一框架里同时学会"热力学"（采样平衡态构象系综）和"动力学"（生成多时间尺度轨迹），并通过 inpainting 把粗粒度轨迹补成细粒度，从而用一个模型替代昂贵的分子动力学（MD）模拟，且在训练集外的蛋白上仍能泛化。

@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERSE: Personalized 3D Generative Avatars from A Single Portrait
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.21206](https://arxiv.org/abs/2412.21206)  
 **代码**: 有（项目页面）  
 **领域**: 人体理解  
-**关键词**: 个性化头像, 3D高斯溅射, 面部属性编辑, 潜在空间解耦, 合成数据
+**关键词**: 个性化头像, 3D高斯溅射, 面部属性编辑, 潜在空间解耦, 合成数据  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/](https://papernotes.org/CVPR2025/human_understanding/perse_personalized_3d_generative_avatars_from_a_single_portrait/)  
 
 ## 一句话总结
 PERSE 从单张肖像照出发，通过合成大规模面部属性编辑视频数据集并训练基于 3DGS 的生成式头像模型，实现了在连续可解耦的潜在空间中对面部属性进行平滑插值编辑，同时保持个体身份一致性。

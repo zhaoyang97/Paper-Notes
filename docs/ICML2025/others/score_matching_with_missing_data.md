@@ -12,13 +12,17 @@ tags:
   - "graphical models"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/score_matching_with_missing_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/score_matching_with_missing_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score Matching with Missing Data
 
 **会议**: ICML 2025 (Spotlight)  
 **arXiv**: [2506.00557](https://arxiv.org/abs/2506.00557)  
 **代码**: 无  
 **领域**: 统计机器学习 / 生成模型  
-**关键词**: score matching, missing data, importance weighting, variational inference, graphical models
+**关键词**: score matching, missing data, importance weighting, variational inference, graphical models  
+**网页版**: [https://papernotes.org/ICML2025/others/score_matching_with_missing_data/](https://papernotes.org/ICML2025/others/score_matching_with_missing_data/)  
 
 ## 一句话总结
 本文将 score matching 及其主要扩展适配到缺失数据场景，提出两种变体——重要性加权（IW）方法和变分方法，在图模型估计等任务上展示了不同场景下各自的优势。

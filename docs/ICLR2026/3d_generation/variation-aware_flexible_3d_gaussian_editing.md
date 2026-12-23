@@ -13,13 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variation-Aware Flexible 3D Gaussian Editing
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N8PDzscNhg](https://openreview.net/forum?id=N8PDzscNhg)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 3D高斯编辑, 变分预测, 知识蒸馏, 前馈编辑, 多视角一致性
+**关键词**: 3D高斯编辑, 变分预测, 知识蒸馏, 前馈编辑, 多视角一致性  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/](https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/)  
 
 ## 一句话总结
 VF-Editor 把 3D 高斯编辑重新定义为「逐基元属性变分预测」问题，用一个从多源 2D 编辑知识蒸馏出来的前馈变分预测器，约 0.3 秒就能原生地编辑整个高斯场，既根除了「先 2D 编辑、再 3D 重建」范式的多视角不一致，又支持自由混合、强度调节等灵活编辑。

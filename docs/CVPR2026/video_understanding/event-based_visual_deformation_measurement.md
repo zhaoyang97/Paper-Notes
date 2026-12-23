@@ -13,13 +13,17 @@ tags:
   - "稠密光流追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-based Visual Deformation Measurement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Event-based_Visual_Deformation_Measurement_CVPR_2026_paper.html)  
 **代码**: https://wyl-ovo.github.io/EVDM/ (项目页)  
 **领域**: 视频理解  
-**关键词**: 事件相机, 视觉形变测量, 仿射不变, 对比度最大化, 稠密光流追踪
+**关键词**: 事件相机, 视觉形变测量, 仿射不变, 对比度最大化, 稠密光流追踪  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/](https://papernotes.org/CVPR2026/video_understanding/event-based_visual_deformation_measurement/)  
 
 ## 一句话总结
 本文提出一套事件—帧融合的视觉形变测量（VDM）系统，用事件相机提供时间稠密的运动线索、用普通帧提供空间稠密的精确约束，并通过仿射不变单纯形（AIS）框架把高维形变场切成低参数三角子区域、再配合邻域贪心优化抑制长程误差累积，在 100+ 像素大形变下把追踪存活率做到 SOTA 的 1.6 倍，而存储/算力只占高速相机方案的 18.9%。

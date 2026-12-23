@@ -13,13 +13,17 @@ tags:
   - "收敛加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/semantics_lead_the_way_harmonizing_semantic_and_texture_modeling_with_asynchrono/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantics_lead_the_way_harmonizing_semantic_and_texture_modeling_with_asynchrono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantics Lead the Way: Harmonizing Semantic and Texture Modeling with Asynchronous Latent Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Semantics_Lead_the_Way_Harmonizing_Semantic_and_Texture_Modeling_with_CVPR_2026_paper.html)  
 **代码**: https://yuemingpan.github.io/SFD.github.io/ (项目页)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 潜在扩散, 语义优先, 异步去噪, 语义VAE, 收敛加速
+**关键词**: 潜在扩散, 语义优先, 异步去噪, 语义VAE, 收敛加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantics_lead_the_way_harmonizing_semantic_and_texture_modeling_with_asynchrono/](https://papernotes.org/CVPR2026/image_generation/semantics_lead_the_way_harmonizing_semantic_and_texture_modeling_with_asynchrono/)  
 
 ## 一句话总结
 SFD 把潜在扩散里的语义和纹理拆成两路 latent，用各自独立的噪声调度让语义比纹理"早一步"去噪、充当结构蓝图来引导纹理细化，在 ImageNet 256×256 上把 FID 推到 1.04，并把训练收敛速度相比 DiT 加快约 100×。

@@ -13,13 +13,17 @@ tags:
   - "测试时任务路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18810](https://arxiv.org/abs/2511.18810)  
 **代码**: 无  
 **领域**: 机器人/具身智能  
-**关键词**: VLA模型合并, 多技能机器人, 稀疏LoRA掩码, 动作专家重设计, 测试时任务路由
+**关键词**: VLA模型合并, 多技能机器人, 稀疏LoRA掩码, 动作专家重设计, 测试时任务路由  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/](https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/)  
 
 ## 一句话总结
 

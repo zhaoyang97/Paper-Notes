@@ -13,12 +13,16 @@ tags:
   - "稀疏表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compact and Compressible Representations for LLMs Using Structured Sparse Decomposition
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 结构化稀疏分解, LLM压缩, 权重矩阵分解, 低秩近似, 稀疏表示
+**关键词**: 结构化稀疏分解, LLM压缩, 权重矩阵分解, 低秩近似, 稀疏表示  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/](https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/)  
 
 ## 一句话总结
 本文提出一种结构化稀疏分解方法，将LLM权重矩阵分解为低秩部分和结构化稀疏部分的组合，实现高压缩比的同时保持模型性能，使大模型在资源受限环境下高效部署成为可能。

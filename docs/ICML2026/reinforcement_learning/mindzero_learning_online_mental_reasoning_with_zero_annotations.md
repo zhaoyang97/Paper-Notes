@@ -13,13 +13,17 @@ tags:
   - "主动协助"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindZero: Learning Online Mental Reasoning with Zero Annotations
 
 **会议**: ICML2026  
 **arXiv**: [2606.00240](https://arxiv.org/abs/2606.00240)  
 **代码**: https://scai.cs.jhu.edu/MindZero  
 **领域**: 强化学习 / Theory of Mind / 多模态 LLM 后训练  
-**关键词**: 心智推理, GRPO, 自监督 RL, 变分推断, 主动协助
+**关键词**: 心智推理, GRPO, 自监督 RL, 变分推断, 主动协助  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/](https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/)  
 
 ## 一句话总结
 MindZero 把贝叶斯逆向规划改写成一个对多模态 LLM 的「自监督 RL」目标——奖励模型生成的心智假设使观察到的人类动作似然最大，再用 GRPO 训练，使小模型在不需要任何心智标注的前提下实现单次前向、快速且鲁棒的在线心智推理。

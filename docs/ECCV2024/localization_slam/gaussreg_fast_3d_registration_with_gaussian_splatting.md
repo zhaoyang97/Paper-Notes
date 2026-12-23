@@ -13,13 +13,17 @@ tags:
   - "场景重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussReg: Fast 3D Registration with Gaussian Splatting
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.05254](https://arxiv.org/abs/2407.05254)  
 **代码**: [https://jiahao620.github.io/gaussreg](https://jiahao620.github.io/gaussreg)  
 **领域**: 几何匹配与定位  
-**关键词**: Gaussian Splatting, 3D配准, 粗到精, 图像引导, 场景重建
+**关键词**: Gaussian Splatting, 3D配准, 粗到精, 图像引导, 场景重建  
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/](https://papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/)  
 
 ## 一句话总结
 

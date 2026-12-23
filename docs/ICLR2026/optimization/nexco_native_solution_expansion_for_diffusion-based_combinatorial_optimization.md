@@ -13,6 +13,9 @@ tags:
   - "Time-agnostic Denoiser"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NExCO: Native Solution Expansion for Diffusion-based Combinatorial Optimization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yuuuuwang/NExCO](https://github.com/yuuuuwang/NExCO)  
 **领域**: 神经组合优化 / 扩散模型 / 图神经网络  
 **关键词**: Neural Combinatorial Optimization, Masked Diffusion, Adaptive Expansion, TSP/MIS/CVRP, Time-agnostic Denoiser  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/](https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/)  
 
 ## 一句话总结
 NExCO 把「自适应扩展」从外挂在全局预测器上的包装器，重写成 CO 专用掩码扩散模型自身的内在解码机制：扩散的每一个中间态都是合法的部分解，模型通过逐步「解掩」高置信度变量并做可行性投影来构造完整解，在 TSP/MIS/CVRP 上同时拿到约 50% 的质量提升和最高 4× 的推理加速。

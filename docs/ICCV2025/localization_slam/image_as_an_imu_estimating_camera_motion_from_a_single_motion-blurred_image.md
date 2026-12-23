@@ -13,13 +13,17 @@ tags:
   - "IMU替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image as an IMU: Estimating Camera Motion from a Single Motion-Blurred Image
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17358](https://arxiv.org/abs/2503.17358)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 运动模糊, 相机运动估计, 6DoF速度估计, 单图像运动估计, IMU替代
+**关键词**: 运动模糊, 相机运动估计, 6DoF速度估计, 单图像运动估计, IMU替代  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/](https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/)  
 
 ## 一句话总结
 

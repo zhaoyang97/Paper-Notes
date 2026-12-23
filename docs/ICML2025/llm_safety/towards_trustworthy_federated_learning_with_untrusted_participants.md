@@ -13,13 +13,17 @@ tags:
   - "关联噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Trustworthy Federated Learning with Untrusted Participants
 
 **会议**: ICML 2025  
 **arXiv**: [2505.01874](https://arxiv.org/abs/2505.01874)  
 **代码**: 无（论文提及计划公开）  
 **领域**: 安全  
-**关键词**: 联邦学习, 差分隐私, 鲁棒聚合, 拜占庭容错, 关联噪声
+**关键词**: 联邦学习, 差分隐私, 鲁棒聚合, 拜占庭容错, 关联噪声  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/](https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/)  
 
 ## 一句话总结
 

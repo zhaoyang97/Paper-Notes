@@ -13,13 +13,17 @@ tags:
   - "ByT5"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20429](https://arxiv.org/abs/2505.20429)  
 **代码**: [https://github.com/NikoGuan/PreP-OCR](https://github.com/NikoGuan/PreP-OCR)  
 **领域**: 文档图像处理 / OCR  
-**关键词**: 文档图像修复, OCR后纠错, 合成数据, 历史文档数字化, ByT5
+**关键词**: 文档图像修复, OCR后纠错, 合成数据, 历史文档数字化, ByT5  
+**网页版**: [https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/](https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/)  
 
 ## 一句话总结
 提出 PreP-OCR 两阶段流水线：先用合成退化数据训练的 ResShift 模型修复历史文档图像（多方向 patch 提取+中值融合），再用 ByT5 做 OCR 后语义纠错，在 13,831 页真实历史文档上降低 CER 63.9-70.3%。

@@ -13,13 +13,17 @@ tags:
   - "类注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saliency-Driven Token Merging for Vision Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Saliency-Driven_Token_Merging_for_Vision_Transformers_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源）  
 **领域**: 模型压缩 / ViT 加速  
-**关键词**: Token Merging, Vision Transformer, 显著性, 免训练加速, 类注意力
+**关键词**: Token Merging, Vision Transformer, 显著性, 免训练加速, 类注意力  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/](https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/)  
 
 ## 一句话总结
 SAD-TM 指出现有 token merging 只看「当前层」的注意力参数、而这些参数逐层剧烈变化，于是它改用一个**跨层一致**的判据：通过反传梯度算每个输入 patch 的显著性、再用 Pearson 相关找出「偏离全局梯度方向」的显著性离群 token，与类注意力加权融合后免训练地合并 token，并配一个「前几层不合并」的延迟合并策略，在 DeiT/MAE/LV-ViT 上几乎无损地砍掉 23%~45% FLOPs。

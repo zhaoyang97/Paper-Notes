@@ -14,6 +14,9 @@ tags:
   - "LLM discovery"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Novel LLM Experts via Task-Capability Coevolution
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM / 开放式进化 / 模型合并  
 **关键词**: open-endedness, coevolution, model merging, quality-diversity, collective intelligence, LLM discovery  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/](https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/)  
 
 ## 一句话总结
 提出 AC/DC 框架，让一群 LLM（通过进化式模型合并演化）和一批合成任务（通过"科学家 LLM"生成）相互协同进化，在单次运行中自动发现一整套互补的小专家模型，其集体覆盖度（Coverage）能超过同族更大的模型乃至逼近/超过 GPT-4o，而总参数量却小得多。

@@ -13,13 +13,17 @@ tags:
   - "QMIX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Decision-Focused Learning via Value-Aware Sequential Communication
 
 **会议**: ICML 2026  
 **arXiv**: [2604.08944](https://arxiv.org/abs/2604.08944)  
 **代码**: 无  
 **领域**: 强化学习 / 多智能体  
-**关键词**: 多智能体通信, 决策聚焦学习, Stackelberg 序贯决策, 双层优化, QMIX
+**关键词**: 多智能体通信, 决策聚焦学习, Stackelberg 序贯决策, 双层优化, QMIX  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/)  
 
 ## 一句话总结
 SeqComm-DFL 把"多智能体通信"作为预测器、把"联合策略选择"作为下游优化器，用价值感知的消息生成 + Stackelberg 序贯条件 + 隐式微分双层优化把通信学习直接对齐到团队回报，在医院调度和 SMAC 上取得 4-6 倍的累积奖励提升与 >13 个百分点的胜率提高。

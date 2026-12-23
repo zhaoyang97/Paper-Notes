@@ -14,6 +14,9 @@ tags:
   - "优化理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Perspectives on Non-Contrastive Self-Supervised Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 自监督学习 / 表示学习理论  
 **关键词**: 非对比自监督, stop-gradient, EMA, 表示坍缩, 动力系统, 优化理论  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/)  
 
 ## 一句话总结
 本文从优化与动力系统两个视角严格证明：非对比自监督中常用的 stop-gradient（SG）与 EMA 训练过程并不最小化任何良定义的目标函数，但它们在收敛时确实避免坍缩，且在线性情形下其非平凡平衡点是渐近稳定的。

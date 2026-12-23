@@ -13,13 +13,17 @@ tags:
   - "Classifier-free Guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2D: Large Language Models to Diffusion Finetuning
 
 **会议**: ICML 2025  
 **arXiv**: [2501.15781](https://arxiv.org/abs/2501.15781)  
 **代码**: [github.com/SakanaAI/L2D](https://github.com/SakanaAI/L2D)  
 **领域**: 自监督  
-**关键词**: LLM微调, 扩散框架, 测试时缩放, LoRA, Classifier-free Guidance
+**关键词**: LLM微调, 扩散框架, 测试时缩放, LoRA, Classifier-free Guidance  
+**网页版**: [https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/](https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/)  
 
 ## 一句话总结
 提出L2D微调方法，将预训练LLM视为单步扩散模型，引入并行扩散路径实现多步推理缩放，不修改原始权重即可随推理步数增加获得单调递增的准确率，在4个LLM上的数学/编码/推理任务上取得一致提升。

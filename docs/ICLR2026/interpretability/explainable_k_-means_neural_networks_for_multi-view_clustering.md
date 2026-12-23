@@ -14,6 +14,9 @@ tags:
   - "三层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable K-means Neural Networks for Multi-view Clustering
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 多视图聚类 / 表示学习  
 **关键词**: 多视图聚类, K-means, 核 K-means, 可解释神经网络, 子空间学习, 三层优化  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/](https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/)  
 
 ## 一句话总结
 把多视图聚类拆成"线性聚类 → 非线性聚类 → 多视图融合"三层优化子问题，每层都由 K-means / 核 K-means 目标实现，组装成一个**每层作用都可解释**的 EKNN 网络，从而在效果、效率、完整性、一致性四个维度上同时取得平衡。

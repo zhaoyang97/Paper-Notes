@@ -12,13 +12,17 @@ tags:
   - "个体差异建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Images on Perceptual Boundaries of ANNs for Uncovering and Manipulating Human Perceptual Variability
 
 **会议**: ICML 2025  
 **arXiv**: [2505.03641](https://arxiv.org/abs/2505.03641)  
 **代码**: 无  
 **领域**: 认知科学 / 人工智能  
-**关键词**: 感知变异性, 决策边界采样, 扩散模型引导, 人类-AI对齐, 个体差异建模
+**关键词**: 感知变异性, 决策边界采样, 扩散模型引导, 人类-AI对齐, 个体差异建模  
+**网页版**: [https://papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/](https://papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/)  
 
 ## 一句话总结
 

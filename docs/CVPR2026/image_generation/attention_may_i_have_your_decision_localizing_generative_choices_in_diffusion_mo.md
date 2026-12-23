@@ -13,13 +13,17 @@ tags:
   - "Implicit Decision"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention, May I Have Your Decision? Localizing Generative Choices in Diffusion Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.06052](https://arxiv.org/abs/2604.06052)  
 **代码**: [https://github.com/kzaleskaa/icm](https://github.com/kzaleskaa/icm)  
 **领域**: 图像生成 / 扩散模型可解释性  
-**关键词**: Diffusion Model Interpretability, Self-Attention, Debiasing, Linear Probing, Implicit Decision
+**关键词**: Diffusion Model Interpretability, Self-Attention, Debiasing, Linear Probing, Implicit Decision  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/](https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/)  
 
 ## 一句话总结
 本文通过线性探针（linear probing）发现扩散模型中**隐式决策**（如未指定性别时默认生成男性）主要由自注意力层而非交叉注意力层控制，并基于此提出 ICM 方法，仅在少量关键自注意力层上进行干预即可实现 SOTA 的去偏见效果，同时最小化图像质量退化。

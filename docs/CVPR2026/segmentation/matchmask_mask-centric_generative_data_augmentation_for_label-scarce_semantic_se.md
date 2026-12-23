@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatchMask: Mask-Centric Generative Data Augmentation for Label-Scarce Semantic Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_MatchMask_Mask-Centric_Generative_Data_Augmentation_for_Label-Scarce_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接见原文）  
 **领域**: 语义分割 / 半监督  
-**关键词**: 生成式数据增强, mask-to-image, 标注稀缺, 扩散模型, LoRA
+**关键词**: 生成式数据增强, mask-to-image, 标注稀缺, 扩散模型, LoRA  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/](https://papernotes.org/CVPR2026/segmentation/matchmask_mask-centric_generative_data_augmentation_for_label-scarce_semantic_se/)  
 
 ## 一句话总结
 MatchMask 只用极少量带标注的 mask，先用「梯度探针」找出扩散模型里真正负责空间控制的少数关键层，再给这些层挂一个 0.7M 参数的 LoRA 适配器做 mask-to-image 合成，并用「相对过滤」剔除合成图里对不齐的噪声区域，从而在标注稀缺场景下把语义分割性能显著拉高（VOC 1/8 标注下 +6.8% mIoU）。

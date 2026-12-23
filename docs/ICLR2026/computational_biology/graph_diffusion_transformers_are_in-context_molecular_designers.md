@@ -14,6 +14,9 @@ tags:
   - "Node Pair Encoding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Diffusion Transformers are In-Context Molecular Designers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 分子设计 / 生成模型  
 **关键词**: 上下文学习, 图扩散模型, 分子设计, 分子基础模型, motif tokenizer, Node Pair Encoding  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/](https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/)  
 
 ## 一句话总结
 用「分子-分数」示例对替代文本 prompt 来定义任务上下文，把图扩散 Transformer 训成一个 0.7B 的分子基础模型 DemoDiff，仅靠几十个 in-context 示例就能在 33 个设计任务上匹敌甚至超过大 100–1000 倍的 LLM。

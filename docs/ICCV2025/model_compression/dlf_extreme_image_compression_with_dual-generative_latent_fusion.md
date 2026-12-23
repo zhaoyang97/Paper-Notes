@@ -13,13 +13,17 @@ tags:
   - "语义-细节分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLF: Extreme Image Compression with Dual-generative Latent Fusion
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.01428](https://arxiv.org/abs/2503.01428)  
 **代码**: [dlfcodec.github.io](https://dlfcodec.github.io/)  
 **领域**: 模型压缩/图像压缩  
-**关键词**: 极低码率图像压缩, 生成式编解码, 双分支编码, 向量量化, 语义-细节分解
+**关键词**: 极低码率图像压缩, 生成式编解码, 双分支编码, 向量量化, 语义-细节分解  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/](https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/)  
 
 ## 一句话总结
 

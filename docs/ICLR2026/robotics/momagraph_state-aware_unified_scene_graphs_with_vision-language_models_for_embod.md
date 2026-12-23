@@ -14,6 +14,9 @@ tags:
   - "Graph-then-Plan"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能、场景图、视觉语言模型  
 **关键词**: 场景图、具身任务规划、移动操作、空间-功能关系、强化学习、Graph-then-Plan  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/](https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/)  
 
 ## 一句话总结
 MomaGraph 把空间关系、功能关系和部件级交互节点统一进一张**任务导向**的场景图，并用强化学习训练一个 7B VLM 先"画图"再"规划"，在自建基准上以 71.6% 准确率超过最强基线 11.4 个点。

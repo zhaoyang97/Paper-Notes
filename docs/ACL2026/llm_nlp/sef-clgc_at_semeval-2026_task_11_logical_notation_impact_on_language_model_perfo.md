@@ -13,13 +13,17 @@ tags:
   - "内容偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEF-CLGC at SemEval-2026 Task 11: Logical Notation Impact on Language Model Performance
 
 **会议**: ACL 2026  
 **arXiv**: [2606.09157](https://arxiv.org/abs/2606.09157)  
 **代码**: 模型权重已开源（HuggingFace: HannaAbiAkl/LOGIC-NL-CLIF-Flan-T5-Large 等）  
 **领域**: NLP理解 / 神经符号推理  
-**关键词**: 三段论验证, 小语言模型, 形式逻辑记法, 神经符号, 内容偏置
+**关键词**: 三段论验证, 小语言模型, 形式逻辑记法, 神经符号, 内容偏置  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/](https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/)  
 
 ## 一句话总结
 这篇 SemEval-2026 Task 11 参赛系统论文把自然语言三段论翻译成多种形式逻辑记法（FOL、CLIF、CLINGO 等），再用参数量 <1B 的小语言模型（Flan-T5）做监督微调来判断三段论是否有效，证明给自然语言配上 FOL 这类"模型见过的"形式记法能在保持极低算力的同时显著压低推理中的内容偏置。

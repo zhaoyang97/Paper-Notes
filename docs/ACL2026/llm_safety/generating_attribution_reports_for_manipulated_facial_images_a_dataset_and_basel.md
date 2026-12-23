@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForgeryTalker: Generating Attribution Reports for Manipulated Facial Images
 
 **会议**: ACL 2026  
 **arXiv**: [2412.19685](https://arxiv.org/abs/2412.19685)  
 **代码**: [https://github.com/NattyLianJc/Generating-Attribution-Reports](https://github.com/NattyLianJc/Generating-Attribution-Reports)  
 **领域**: 人体理解  
-**关键词**: 面部伪造检测, 归因报告生成, 多模态取证, 图像篡改定位, 可解释AI
+**关键词**: 面部伪造检测, 归因报告生成, 多模态取证, 图像篡改定位, 可解释AI  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/](https://papernotes.org/ACL2026/llm_safety/generating_attribution_reports_for_manipulated_facial_images_a_dataset_and_basel/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LLM 检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying the Periodicity of Information in Natural Language
 
 **会议**: ACL 2026  
 **arXiv**: [2510.27241](https://arxiv.org/abs/2510.27241)  
 **代码**: <https://github.com/CLCS-SUSTech/APS>  
 **领域**: 信息论语言学 / 信息密度 / 机器生成检测  
-**关键词**: 信息周期性, surprisal, AutoPeriod, 谐波回归, LLM 检测
+**关键词**: 信息周期性, surprisal, AutoPeriod, 谐波回归, LLM 检测  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/](https://papernotes.org/ACL2026/llm_nlp/identifying_the_periodicity_of_information_in_natural_language/)  
 
 ## 一句话总结
 本文把信号处理领域的 AutoPeriod 周期检测算法搬到 token-surprisal 序列上，提出 APS（AutoPeriod of Surprisal）能在单文档级别**直接检测**出自然语言信息密度的周期（如 "每 53 个 token 一个周期"），发现人类文本中约 11% 的文档存在严格周期，且 LLM 生成文本的周期性比人类强 2 倍（30% vs 14.8%），为 UID 理论提供了直接证据并给 AI 文本检测提供了可解释特征。

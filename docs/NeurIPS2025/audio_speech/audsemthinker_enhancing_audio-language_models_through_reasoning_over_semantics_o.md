@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudSemThinker: Enhancing Audio-Language Models through Reasoning over Semantics of Sound
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14142](https://arxiv.org/abs/2505.14142)  
 **代码**: [https://github.com/GLJS/AudSemThinker](https://github.com/GLJS/AudSemThinker)  
 **领域**: 音频语音  
-**关键词**: 音频推理, 语义描述符, GRPO, Chain-of-Thought, 多模态
+**关键词**: 音频推理, 语义描述符, GRPO, Chain-of-Thought, 多模态  
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/](https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/)  
 
 ## 一句话总结
 AudSemThinker 为音频语言模型引入结构化语义推理框架——定义 9 类声音语义描述符（谁/什么/如何/何时/何地等），在 Qwen2.5-Omni-7B 上通过 SFT + GRPO（含可验证奖励和长度约束）训练产生 \<think\>\<semantic_elements\>\<answer\> 三阶段输出，MMAU 基准达 66.70%（超越 Audio-Reasoner 61.71% 和 Qwen2.5-Omni 65.60%）。

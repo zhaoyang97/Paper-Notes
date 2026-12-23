@@ -15,6 +15,9 @@ tags:
   - "one-shot guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Algorithm Feedback: One-Shot SAT Solver Guidance with GNNs
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: combinatorial optimization / SAT solving / GNN + RL  
 **关键词**: SAT solver, branching heuristic, GNN, reinforcement learning, GRPO, RLAF, one-shot guidance  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/](https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/)  
 
 ## 一句话总结
 用一次 GNN 前向给 SAT 公式里每个变量打出"权重+极性"，把它乘进求解器现有的分支打分函数里，再用求解器本身的求解代价当奖励、拿 GRPO 这种策略梯度方法端到端训练这个 GNN——作者把这套范式叫 RLAF（Reinforcement Learning from Algorithm Feedback），在多种 SAT 分布上把基础求解器加速最多 2 倍以上，且超过基于人工启发式（backbone / UNSAT core）的监督学习方案。

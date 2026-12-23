@@ -13,13 +13,17 @@ tags:
   - "智能体结合蛋白设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Protein Structures from Natural Language
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.13917](https://arxiv.org/abs/2610.13917)  
 **OpenReview**: [https://openreview.net/forum?id=25Brkn2TKR](https://openreview.net/forum?id=25Brkn2TKR)  
 **领域**: 计算生物  
-**关键词**: 蛋白质结构设计, 文本条件生成, 全原子流匹配, 文本-残基对齐, 智能体结合蛋白设计
+**关键词**: 蛋白质结构设计, 文本条件生成, 全原子流匹配, 文本-残基对齐, 智能体结合蛋白设计  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/](https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/)  
 
 ## 一句话总结
 本文构建了包含 180 万结构与 5240 万文本描述的配对数据集 Prompteina-Data，并提出首个以自然语言为统一条件接口的全原子蛋白质结构与序列联合生成模型 Prompteina，在 18 项结构可控任务中 15 项领先、在 20 个靶点的智能体结合蛋白设计中将界面置信度提升 14%，并通过湿实验成功为尚无从头设计先例的 GM2A 靶点筛选出 9 个结合蛋白（最强表观 $K_D$ 达 107 nM）。

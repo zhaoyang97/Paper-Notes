@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Resolution Editing is All You Need for High-Resolution Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.19945](https://arxiv.org/abs/2511.19945)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 高分辨率图像编辑, 测试时优化, 细节迁移函数, 分块同步, 扩散模型
+**关键词**: 高分辨率图像编辑, 测试时优化, 细节迁移函数, 分块同步, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/](https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/)  
 
 ## 一句话总结
 ScaleEdit 首次提出高分辨率图像编辑任务，通过在预训练生成模型的中间特征空间学习 1×1 卷积迁移函数来注入源图像的精细纹理细节，配合基于 Blended-Tweedie 的分块同步策略保证全局一致性，以测试时优化方式实现 2K 甚至 8K 分辨率的高质量编辑。

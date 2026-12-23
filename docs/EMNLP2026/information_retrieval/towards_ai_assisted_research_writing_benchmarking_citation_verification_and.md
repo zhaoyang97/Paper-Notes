@@ -13,13 +13,17 @@ tags:
   - "多维度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards AI-Assisted Research Writing: Benchmarking Citation Verification and Claim Grounding
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1288/)  
 **代码**: [https://kgarg8.github.io/emnlp26-sciig/](https://kgarg8.github.io/emnlp26-sciig/)  
 **领域**: 信息检索/RAG  
-**关键词**: 科学引文验证, 引言生成基准, 声明溯源与事实性, 检索增强生成, 多维度评估
+**关键词**: 科学引文验证, 引言生成基准, 声明溯源与事实性, 检索增强生成, 多维度评估  
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/](https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/)  
 
 ## 一句话总结
 本文构建了首个面向大语言模型科学引言生成（SciIG）的大规模基准数据集与评估框架，提出覆盖 3,900 篇顶会论文端到端数据流水线与 30 项多维度指标，揭示了当前前沿模型在多源文献引证、叙事连贯性与事实溯源上的真实边界。

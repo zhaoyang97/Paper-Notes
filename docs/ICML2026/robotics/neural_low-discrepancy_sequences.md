@@ -13,6 +13,9 @@ tags:
   - "路径规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Low-Discrepancy Sequences
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/camail-official/neuro-lds  
 **领域**: 科学计算 / 准蒙特卡洛 / 神经网络采样  
 **关键词**: 低差异序列, 准蒙特卡洛, MLP, Sobol, 路径规划  
+**网页版**: [https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/](https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/)  
 
 ## 一句话总结
 NeuroLDS 用一个把整数索引经正弦位置编码送入 MLP 的小网络，先回归 Sobol' 再用闭式 $L_2$ 差异损失在所有前缀上微调，得到第一个支持任意长度、可扩展的神经低差异序列，在 4 维差异指标、Borehole 积分、RRT 运动规划与 Black–Scholes PDE 求解上全面优于 Sobol'/Halton。

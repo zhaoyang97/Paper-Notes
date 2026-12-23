@@ -13,13 +13,17 @@ tags:
   - "分子识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChemVLR: Prioritizing Reasoning in Perception for Chemical Vision-Language Understanding
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06685](https://arxiv.org/abs/2604.06685)  
 **代码**: [https://github.com/xxlllz/ChemVLR](https://github.com/xxlllz/ChemVLR)  
 **领域**: 可解释性  
-**关键词**: 化学视觉理解, 推理VLM, 跨模态逆向工程, 三阶段训练, 分子识别
+**关键词**: 化学视觉理解, 推理VLM, 跨模态逆向工程, 三阶段训练, 分子识别  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/](https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/)  
 
 ## 一句话总结
 提出 ChemVLR，首个化学领域推理型 VLM，通过跨模态逆向工程策略构建 760K 推理数据集，结合持续预训练-SFT-RL 三阶段训练流程，在分子识别和反应预测任务上显著超越专有模型和领域专家 VLM。

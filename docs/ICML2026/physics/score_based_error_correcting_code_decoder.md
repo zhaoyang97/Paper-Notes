@@ -13,13 +13,17 @@ tags:
   - "DPM-Solver"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Based Error Correcting Code Decoder
 
 **会议**: ICML2026  
 **arXiv**: [2605.28358](https://arxiv.org/abs/2605.28358)  
 **代码**: https://github.com/alonhelvits/SB-ECC  
 **领域**: 信号与通信 / 神经译码 / 扩散模型  
-**关键词**: 纠错码, 分数模型, 概率流 ODE, 神经译码, DPM-Solver
+**关键词**: 纠错码, 分数模型, 概率流 ODE, 神经译码, DPM-Solver  
+**网页版**: [https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/](https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/)  
 
 ## 一句话总结
 本文提出 SB-ECC：把二进制线性分组码的软译码重新表述为方差爆炸 (VE) 扩散过程的反向去噪，用一个**无时间条件**、直接吃**带符号信道观测** $\mathbf{y}$ 的分数网络求解校验约束引导的概率流 ODE，在 42 种码-SNR 配置中拿下 39 项最优 BER，平均 SNR 增益 0.17 dB、最大 0.46 dB。

@@ -13,13 +13,17 @@ tags:
   - "推理能力边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning with Verifiable Rewards Implicitly Incentivizes Correct Reasoning in Base LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jGbRWwIidy](https://openreview.net/forum?id=jGbRWwIidy)  
 **代码**: 验证数据公开于 [HuggingFace: AIME24-25_CoT_Verification](https://huggingface.co/datasets/XumengWen/AIME24-25_CoT_Verification)  
 **领域**: LLM推理 / 强化学习 / RLVR  
-**关键词**: RLVR、GRPO、链式思维、Pass@K、推理能力边界
+**关键词**: RLVR、GRPO、链式思维、Pass@K、推理能力边界  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/)  
 
 ## 一句话总结
 针对"RLVR 到底是真提升了推理能力、还是只提高了采样效率"这场争论，本文提出新指标 CoT-Pass@K（要求答案对且推理过程也对），并用一个 GRPO 的理论框架证明：只要预训练模型具备"对的 CoT 更容易导出对答案"这一逻辑先验，仅靠答案正确性的奖励就会**隐式地**把生成正确推理的概率推上去，从而把基座模型的推理边界真正向外扩展。

@@ -13,13 +13,17 @@ tags:
   - "推理保真度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulating Society Requires Simulating Thought
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06958](https://arxiv.org/abs/2506.06958)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 社会模拟, 认知建模, 因果推理, 信念图, 推理保真度
+**关键词**: 社会模拟, 认知建模, 因果推理, 信念图, 推理保真度  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/](https://papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/)  
 
 ## 一句话总结
 本文提出从"行为主义"模式转向"认知建模"范式，通过 GenMinds 框架用因果信念图建模 LLM Agent 的内部推理过程，并设计 RECAP 基准从可追溯性、人口统计敏感性和干预一致性三维度评估推理保真度。

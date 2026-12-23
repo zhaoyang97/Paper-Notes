@@ -13,13 +13,17 @@ tags:
   - "零样本保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PI-CCA: Prompt-Invariant CCA Certificates for Replay-Free Continual Multimodal Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pn2H6YeOv2](https://openreview.net/forum?id=pn2H6YeOv2)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 视觉-语言持续学习, 无回放, 典型相关分析(CCA), 提示鲁棒性, 零样本保持
+**关键词**: 视觉-语言持续学习, 无回放, 典型相关分析(CCA), 提示鲁棒性, 零样本保持  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/](https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/)  
 
 ## 一句话总结
 PI-CCA 把视觉-语言模型(VLM)的「遗忘」重新定义为图文对齐几何的漂移，用一张紧凑的「CCA 证书」（top-k 典型相关谱 + 子空间草图）作为不变量，在无回放、常数显存下约束 LoRA 微调，并通过对提示扰动取平均获得提示不变性，在 MTIL / X-TAIL / VLCL / ConStruct-VL 四个基准上取得无回放方法的 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "matmul-free 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaBiT: Residual-Aware Binarization Training for Accurate and Efficient LLMs
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / LLM 量化 / 二值化  
 **关键词**: 残差二值化, 量化感知训练, LLM, 路径协同适应, matmul-free 推理  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/](https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/)  
 
 ## 一句话总结
 本文针对残差二值化 LLM 中"并行二值路径学到冗余特征"这一被作者命名为 inter-path adaptation 的失败模式，提出 RaBiT——用单一共享的全精度权重在线派生所有二值路径并配合函数感知初始化，从而结构性地强制残差层级，使 2-bit Llama2-7B 在 matmul-free 架构下首次反超 VQ 强基线（Wiki2 PPL 5.78 vs QTIP 5.86），同时获得 4.49× 推理加速。

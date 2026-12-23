@@ -13,13 +13,17 @@ tags:
   - "无监督评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VocSim：单源音频零样本内容身份识别的无训练基准
 
 **会议**: ICML 2026  
 **arXiv**: [2512.10120](https://arxiv.org/abs/2512.10120)  
 **代码**: 待确认  
 **领域**: 音频/语音处理  
-**关键词**: 音频表示学习, 零样本, 基准测试, 内容恒等性, 无监督评估
+**关键词**: 音频表示学习, 零样本, 基准测试, 内容恒等性, 无监督评估  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/](https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/)  
 
 ## 一句话总结
 VocSim 是涵盖 125k 单源音频的无训练基准，通过冻结特征加标签无关的 PCA 白化诊断音频基础模型的内在几何结构——揭示当前模型在低资源跨语言语音上的严重泛化缺陷。

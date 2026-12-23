@@ -13,13 +13,17 @@ tags:
   - "拒绝采样微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaMEM: Test-Time Adaptive Memory for Language Agents
 
 **会议**: ICML 2026  
 **arXiv**: [2606.05684](https://arxiv.org/abs/2606.05684)  
 **代码**: https://github.com/yunx-z/AdaMEM  
 **领域**: Agent  
-**关键词**: 语言智能体, 测试时自适应, 智能体记忆, 策略合成, 拒绝采样微调
+**关键词**: 语言智能体, 测试时自适应, 智能体记忆, 策略合成, 拒绝采样微调  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/](https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/)  
 
 ## 一句话总结
 AdaMEM 把智能体记忆拆成「离线存的长期轨迹记忆 + 在线现合成的短期策略记忆」两层，让智能体在长程任务执行到一半时还能随当前状态动态刷新指导策略，配合一个只保留「真正改变了动作」的策略的微调技术 Step-MFT，在 ALFWorld、WebShop、HotpotQA 上相对静态记忆基线最高拿到 13~17% 的相对提升。

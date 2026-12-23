@@ -13,13 +13,17 @@ tags:
   - "ACI-Sentinel"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACIArena: Toward Unified Evaluation for Agent Cascading Injection
 
 **会议**: ACL 2026  
 **arXiv**: [2604.07775](https://arxiv.org/abs/2604.07775)  
 **代码**: https://github.com/Greysahy/aciarena  
 **领域**: LLM 推理 / 多智能体安全  
-**关键词**: 多智能体系统, 级联注入, ACI 攻击, MAS 鲁棒性, ACI-Sentinel
+**关键词**: 多智能体系统, 级联注入, ACI 攻击, MAS 鲁棒性, ACI-Sentinel  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/](https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/)  
 
 ## 一句话总结
 本文构造了首个针对"代理级联注入 (Agent Cascading Injection, ACI)"攻击的统一评测框架 ACIArena，覆盖 6 个主流多智能体系统 (MAS)、3 大攻击面 (Adversarial Input / Malicious Agent / Message Poison)、3 大攻击目标 (Hijacking / Disruption / Exfiltration) 的 1356 个测试用例，并提出极简但有效的防御 ACI-Sentinel，把 Hijacking 攻击成功率从 92.78% 压到 8.06%。

@@ -12,12 +12,16 @@ tags:
   - "EDL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Possibilistic Predictive Uncertainty for Deep Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00600](https://arxiv.org/abs/2605.00600)  
 **代码**: https://github.com/MaxwellYaoNi/DAPPr  
-**关键词**: 认知不确定性、可能性理论、Dirichlet、second-order predictor、EDL
+**关键词**: 认知不确定性、可能性理论、Dirichlet、second-order predictor、EDL  
+**网页版**: [https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/](https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/)  
 
 ## 一句话总结
 本文用 possibility theory 替代 Bayes 概率框架，提出 DAPPr——把参数空间的 possibilistic 后验通过 supremum 投影到预测空间，再用可学习的 Dirichlet possibility function 拟合，最终得到一个仅 10 行代码、可直接替换交叉熵、且在 OOD 检测上超越 EDL 家族的认知不确定性建模方法。

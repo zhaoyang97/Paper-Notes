@@ -14,6 +14,9 @@ tags:
   - "时序距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter-Agent Relative Representations for Multi-Agent Option Discovery
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 多智能体 option 发现  
 **关键词**: 多智能体 RL, option discovery, 联合状态抽象, Fermat 状态, 图拉普拉斯 eigenoption, 时序距离  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/](https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/)  
 
 ## 一句话总结
 本文提出一种**面向智能体间相对关系**的联合状态抽象：先估计一个让全队对齐成本最小的"Fermat 状态"，再以各智能体到它的逐维时序距离作为新的状态表示，在此之上做图拉普拉斯 eigenoption 分解，从而发现数量更少、协调性更强的多智能体联合 option。

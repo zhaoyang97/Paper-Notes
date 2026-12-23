@@ -14,6 +14,9 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/lcqysl/FrameThinker](https://github.com/lcqysl/FrameThinker)  
 **领域**: 多模态 / 长视频推理 / 强化学习  
 **关键词**: 长视频推理, LVLM, 多轮交互, 主动帧选择, GRPO, 奖励设计  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/](https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/)  
 
 ## 一句话总结
 FrameThinker 让视觉语言模型像侦探一样"边想边看长视频"——先稀疏扫一遍，再根据推理需求多轮"放大"到关键片段选帧，用 SFT 学动作语法 + RL 学决策策略，在 LongVideo-Reason 上用平均 20.6 帧（对手 512 帧）达到 76.1% 的新 SOTA。

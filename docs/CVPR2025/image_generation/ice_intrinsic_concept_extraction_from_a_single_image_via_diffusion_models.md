@@ -13,13 +13,17 @@ tags:
   - "concept decomposition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICE: Intrinsic Concept Extraction from a Single Image via Diffusion Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19902](https://arxiv.org/abs/2503.19902)  
 **代码**: [https://visual-ai.github.io/ice](https://visual-ai.github.io/ice)  
 **领域**: 图像生成  
-**关键词**: concept learning, intrinsic concepts, diffusion model, Stable Diffusion, triplet loss, concept decomposition
+**关键词**: concept learning, intrinsic concepts, diffusion model, Stable Diffusion, triplet loss, concept decomposition  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/ice_intrinsic_concept_extraction_from_a_single_image_via_diffusion_models/)  
 
 ## 一句话总结
 

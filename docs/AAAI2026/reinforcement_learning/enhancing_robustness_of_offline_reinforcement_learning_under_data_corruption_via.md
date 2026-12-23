@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Robustness of Offline RL Under Data Corruption via SAM
 
 **会议**: AAAI 2026 (Student Abstract, Oral)  
 **arXiv**: [2511.17568](https://arxiv.org/abs/2511.17568)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 离线RL, 数据损坏, SAM优化器, 平坦极小值, 鲁棒性
+**关键词**: 离线RL, 数据损坏, SAM优化器, 平坦极小值, 鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/](https://papernotes.org/AAAI2026/reinforcement_learning/enhancing_robustness_of_offline_reinforcement_learning_under_data_corruption_via/)  
 
 ## 一句话总结
 首次将 Sharpness-Aware Minimization (SAM) 作为即插即用优化器应用于离线 RL，假设数据损坏导致损失景观中出现尖锐极小值从而泛化差，SAM 通过寻找平坦极小值提升鲁棒性，在 D4RL 基准上 IQL+SAM 平均得分从 34.47 提升到 44.40。

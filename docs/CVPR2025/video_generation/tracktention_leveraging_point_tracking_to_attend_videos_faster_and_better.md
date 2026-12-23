@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracktention: Leveraging Point Tracking to Attend Videos Faster and Better
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19904](https://arxiv.org/abs/2503.19904)  
 **代码**: [https://zlai0.github.io/TrackTention](https://zlai0.github.io/TrackTention)  
 **领域**: 视频生成  
-**关键词**: 点追踪, 时序一致性, 视频深度估计, 注意力机制, 即插即用
+**关键词**: 点追踪, 时序一致性, 视频深度估计, 注意力机制, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/](https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/)  
 
 ## 一句话总结
 

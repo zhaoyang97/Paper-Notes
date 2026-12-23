@@ -13,13 +13,17 @@ tags:
   - "表征坍缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing the learning dynamics of in-context learning and fine-tuning in language models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cJAtzOcAnd](https://openreview.net/forum?id=cJAtzOcAnd)
 **代码**: https://github.com/basile6/ICLvsSFT  
 **领域**: 可解释性 / 机理分析  
-**关键词**: 上下文学习, 监督微调, 学习动态, 归纳偏置, 表征坍缩
+**关键词**: 上下文学习, 监督微调, 学习动态, 归纳偏置, 表征坍缩  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/](https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/)  
 
 ## 一句话总结
 作者把上下文学习（ICL）和监督微调（SFT）当成两种"学习算法"，在一个可精确控制几何的二维线性分类玩具任务上逐 shot 对比它们的学习轨迹与内部表征，发现两者泛化精度相近但机理迥异：ICL 保留丰富的输入表征、但带着更强的预训练先验（数字比较、模式匹配），而 SFT 会把表征按标签轴压缩坍缩、置信度更高却更脆。

@@ -13,13 +13,17 @@ tags:
   - "视觉模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Asymmetric Quantization: Hidden Symmetry in Vision Model Weights
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mori_Rethinking_Asymmetric_Quantization_Hidden_Symmetry_in_Vision_Model_Weights_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: 训练后量化, 非对称量化, 稀疏分解, 零点开销, 视觉模型
+**关键词**: 训练后量化, 非对称量化, 稀疏分解, 零点开销, 视觉模型  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/)  
 
 ## 一句话总结
 作者发现视觉模型权重在剔除少数离群值后近似对称，据此提出 DASQ——把权重拆成「稠密对称核 + 稀疏离群」两个用对称量化（SymQ）表示的矩阵，从而去掉非对称量化（AsymQ）昂贵的零点，并在 ImageNet/COCO 上以更低 BOPs 超过现有 PTQ，还在 FPGA 上实现更高精度+更低功耗。

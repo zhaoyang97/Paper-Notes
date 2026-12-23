@@ -14,12 +14,16 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoEdit: Towards Temporal Reasoning for In-Context Image Editing and World Simulation
 
 **会议**: ICLR 2026  
 **代码**: [https://research.nvidia.com/labs/toronto-ai/chronoedit](https://research.nvidia.com/labs/toronto-ai/chronoedit)  
 **领域**: 图像生成 / 图像编辑  
 **关键词**: 图像编辑, 视频生成先验, 物理一致性, 时序推理, 世界模拟, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/](https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/)  
 
 ## 一句话总结
 把图像编辑重新表述为「两帧视频生成」问题，复用预训练视频大模型的时序先验来保证编辑的物理一致性，并在推理时插入可丢弃的「时序推理 token」来想象一段合理的编辑轨迹，从而在世界模拟类编辑任务上达到 SOTA。

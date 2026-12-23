@@ -13,13 +13,17 @@ tags:
   - "长程规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VULCAN: Tool-Augmented Multi Agents for Iterative 3D Object Arrangement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kuang_VULCAN_Tool-Augmented_Multi_Agents_for_Iterative_3D_Object_Arrangement_CVPR_2026_paper.html)  
 **代码**: [vulcan-3d.github.io](https://vulcan-3d.github.io)（项目页）  
 **领域**: Agent / 3D视觉  
-**关键词**: 多智能体, 工具增强, 3D 物体排列, MCP, 长程规划
+**关键词**: 多智能体, 工具增强, 3D 物体排列, MCP, 长程规划  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/](https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/)  
 
 ## 一句话总结
 VULCAN 把"按指令重新摆放 3D 场景里的物体"从一锤子单步编辑，升级成"规划—执行—评估"循环的多智能体长程任务：用 MCP 视觉 API + 约束求解器替代脆弱的原始脚本操作，用三类专职 agent 分担全局规划与局部执行，再加自适应回溯搜索从死局里恢复，在 25 个复杂场景上把碰撞率/悬浮率压到 0、显著超过所有基线。

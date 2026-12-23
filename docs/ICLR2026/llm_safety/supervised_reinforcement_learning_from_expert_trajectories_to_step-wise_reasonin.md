@@ -13,13 +13,17 @@ tags:
   - "难题学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supervised Reinforcement Learning: From Expert Trajectories to Step-wise Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.25992](https://arxiv.org/abs/2510.25992)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: 强化学习, 监督学习, 逐步推理, 序列相似度奖励, 难题学习
+**关键词**: 强化学习, 监督学习, 逐步推理, 序列相似度奖励, 难题学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/](https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/)  
 
 ## 一句话总结
 

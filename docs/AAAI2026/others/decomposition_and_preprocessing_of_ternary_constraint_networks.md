@@ -12,6 +12,9 @@ tags:
   - "MiniZinc"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposition and Preprocessing of Ternary Constraint Networks
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [Turbo solver](https://github.com/ptal/turbo)  
 **领域**: 其他  
 **关键词**: 约束编程, 三元约束网络, GPU求解, 预处理, MiniZinc  
+**网页版**: [https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/](https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/)  
 
 ## 一句话总结
 提出将任意离散约束网络形式化分解为三元约束网络(TCN)的完整理论框架，并通过七项预处理技术（传播、代数简化、公共子表达式消除等）将分解引入的变量/约束膨胀从中位数8x/6x降至4.8x/4.3x，为GPU硬件上的高效约束求解提供规则化数据布局。

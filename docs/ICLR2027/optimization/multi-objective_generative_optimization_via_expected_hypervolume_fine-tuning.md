@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning
 
 **会议**: ICLR 2027  
 **arXiv**: [2611.05207](https://arxiv.org/abs/2611.05207)  
 **OpenReview**: [https://openreview.net/forum?id=PZtabdsl7E](https://openreview.net/forum?id=PZtabdsl7E)  
 **领域**: 优化/理论  
-**关键词**: 多目标生成优化, 期望超体积, 分布微调, 扩散模型, 流匹配
+**关键词**: 多目标生成优化, 期望超体积, 分布微调, 扩散模型, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/](https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/)  
 
 ## 一句话总结
 本文提出 Hypervolume Fine-Tuning（HVFT），通过将集合级期望超体积的一阶变分转化为依赖当前采样分布的边际超体积奖励，以序列 KL 近端标量微调优化单个预训练生成模型，在多肽与小分子设计任务上同时取得最优的期望超体积与设计空间覆盖度。

@@ -14,6 +14,9 @@ tags:
   - "物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSIV：从视频中做多物体系统辨识
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（论文承诺开源代码与数据集）  
 **领域**: 物理/科学计算  
 **关键词**: 系统辨识, 可微 MPM, 4D 高斯泼溅, 连续本构参数, 多物体接触, 物理仿真  
+**网页版**: [https://papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/](https://papernotes.org/ICLR2026/physics/multi-object_system_identification_from_videos/)  
 
 ## 一句话总结
 MOSIV 首次把"多物体系统辨识"形式化为一个任务——从多视角视频里同时重建每个物体的 4D 几何并**逐物体优化连续的本构材料参数**（刚度、塑性、摩擦），用几何对齐损失驱动可微 MPM 仿真器，从而摆脱过去"从固定材料库里选类别"的离散建模，能在接触密集的多物体场景里复现观测并预测长程未来动力学。

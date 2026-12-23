@@ -13,13 +13,17 @@ tags:
   - "Sinkhorn 散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Generative Modeling via Unbalanced Optimal Transport
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.32708](https://arxiv.org/abs/2609.32708)  
 **OpenReview**: [https://openreview.net/forum?id=MfjkNRJYDT](https://openreview.net/forum?id=MfjkNRJYDT)  
 **领域**: 图像生成  
-**关键词**: 一步生成、非平衡最优传输、Wasserstein 梯度流、漂移模型、Sinkhorn 散度
+**关键词**: 一步生成、非平衡最优传输、Wasserstein 梯度流、漂移模型、Sinkhorn 散度  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/)  
 
 ## 一句话总结
 本文提出非平衡最优传输梯度流（UOT-GF），通过「固定源分布边缘、仅松弛目标数据边缘」的对称化源固定传输估计一步生成模型的漂移速度场，在 ImageNet 256x256 上以单步前向（1-NFE）将 DiT-XL/2 的 FID 推进至 1.22，并建立起连接动力学 Vlasov-Fokker-Planck 方程与漂移训练的统一理论框架。

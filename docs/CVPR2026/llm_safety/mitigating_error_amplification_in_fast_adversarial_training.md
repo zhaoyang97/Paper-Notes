@@ -13,13 +13,17 @@ tags:
   - "置信度自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Error Amplification in Fast Adversarial Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Mitigating_Error_Amplification_in_Fast_Adversarial_Training_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 快速对抗训练, 灾难性过拟合, 鲁棒性-精度权衡, 动态扰动预算, 置信度自适应
+**关键词**: 快速对抗训练, 灾难性过拟合, 鲁棒性-精度权衡, 动态扰动预算, 置信度自适应  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/](https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/)  
 
 ## 一句话总结
 本文发现快速对抗训练（FAT）中的低置信度/误分类样本是灾难性过拟合（CO）和鲁棒性-精度权衡的"罪魁祸首"，据此提出按样本置信度动态分配扰动预算、按预测状态动态调整监督信号、再配一个加权平滑正则的 DDG 策略，在 CIFAR-10/100 和 Tiny-ImageNet 上同时缓解 CO 并改善鲁棒性-精度权衡。

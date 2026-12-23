@@ -13,13 +13,17 @@ tags:
   - "构象预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TetraGT: Tetrahedral Geometry-Driven Explicit Token Interactions with Graph Transformer for Molecular Representation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3WVihbSW0i](https://openreview.net/forum?id=3WVihbSW0i)  
 **代码**: https://github.com/xkxxfyf/TetraGT  
 **领域**: 计算生物 / 分子表示学习 / 图 Transformer  
-**关键词**: 分子几何、键角与二面角、四面体注意力、手性判别、构象预训练
+**关键词**: 分子几何、键角与二面角、四面体注意力、手性判别、构象预训练  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/](https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/)  
 
 ## 一句话总结
 TetraGT 首次把分子的键角、二面角当成显式 token 喂进图 Transformer，用一套受四面体几何约束的"空间四面体注意力"让这些角度 token 直接互相通信，再配上能判别手性的有向循环角损失和层次化虚拟节点，在 PCQM4Mv2、OC20 IS2RE 等量子化学基准上刷到 SOTA，并在 QM9、PDBBind、Peptides、LIT-PCBA 等下游迁移任务上同样领先。

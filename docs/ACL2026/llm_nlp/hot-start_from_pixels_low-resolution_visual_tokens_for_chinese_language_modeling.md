@@ -13,13 +13,17 @@ tags:
   - "visual tokens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hot-Start from Pixels: Low-Resolution Visual Tokens for Chinese Language Modeling
 
 **会议**: ACL 2026  
 **arXiv**: [2601.09566](https://arxiv.org/abs/2601.09566)  
 **代码**: 待确认  
 **领域**: NLP / 中文语言建模 / 视觉表示  
-**关键词**: pixel-based LM, Chinese characters, hot-start, low-resolution, visual tokens
+**关键词**: pixel-based LM, Chinese characters, hot-start, low-resolution, visual tokens  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/](https://papernotes.org/ACL2026/llm_nlp/hot-start_from_pixels_low-resolution_visual_tokens_for_chinese_language_modeling/)  
 
 ## 一句话总结
 把中文字符渲染成 $8\times 8$ 灰度小图喂给 GPT-2 风格解码器做 next-character 预测，最终精度（39.21%）追平 index-based 基线（39.10%），并且在训练早期（0.4% 数据时）就把基线翻一倍以上——展示了"视觉结构"作为汉字建模的天然 hot-start 先验。

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AeroAgent: A Vision-Physics-Decision Framework for Aerodynamic Vehicle Design
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_AeroAgent_A_Vision-Physics-Decision_Framework_for_Aerodynamic_Vehicle_Design_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: Agent / 物理仿真 / 3D生成  
-**关键词**: 气动设计, AI agent, CFD代理模型, 闭环优化, Transformer surrogate
+**关键词**: 气动设计, AI agent, CFD代理模型, 闭环优化, Transformer surrogate  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/](https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/)  
 
 ## 一句话总结
 AeroAgent 把"文本/图像生成 3D 车形 → 用 Transformer 代理模型 AeroFormer 秒级预测阻力和流场 → 规划器在预算内做 propose-evaluate-refine 闭环编辑"串成一个统一框架，只在最后用少量高保真 CFD 确认 top-K 候选，5 步迭代即可平均降阻 2–12%、把高保真 CFD 调用减少 50–80%。

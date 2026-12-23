@@ -12,13 +12,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Shot Enhanced Grounding Network for Egocentric Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.04270](https://arxiv.org/abs/2505.04270)  
 **代码**: [https://github.com/Yisen-Feng/OSGNet](https://github.com/Yisen-Feng/OSGNet)  
 **领域**: 视频理解 / 第一人称 (egocentric) / 视频时间定位  
-**关键词**: Ego4D NLQ、Object-aware grounding、shot 对比学习、Mamba
+**关键词**: Ego4D NLQ、Object-aware grounding、shot 对比学习、Mamba  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/](https://papernotes.org/CVPR2025/video_understanding/object-shot_enhanced_grounding_network_for_egocentric_video/)  
 
 ## 一句话总结
 OSGNet 针对第一人称视频自然语言查询 (NLQ) 的两大短板——视觉特征缺细粒度物体信息、忽略头戴相机运动暗含的注意力切换——提出"object branch (Co-DETR + CLIP 文本编码) + shot branch (按头转分镜 + 镜头级对比)"双分支架构，在 Ego4D-NLQ / Goal-Step / TACoS 上刷新 SOTA。

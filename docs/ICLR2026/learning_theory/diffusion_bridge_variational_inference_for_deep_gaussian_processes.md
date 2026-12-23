@@ -13,13 +13,17 @@ tags:
   - "摊销推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Bridge Variational Inference for Deep Gaussian Processes
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zyRmy0Ch9a](https://openreview.net/forum?id=zyRmy0Ch9a)  
 **代码**: 待确认  
 **领域**: 概率方法 / 变分推断 / 深度高斯过程  
-**关键词**: 深度高斯过程, 变分推断, 扩散桥, Doob h-变换, 摊销推断
+**关键词**: 深度高斯过程, 变分推断, 扩散桥, Doob h-变换, 摊销推断  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/](https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/)  
 
 ## 一句话总结
 针对深度高斯过程（DGP）诱导变量的后验推断，本文把 DDVI（去噪扩散变分推断）那个"从固定高斯先验出发的逆向扩散"改造成"从一个可学习、依赖数据的初始分布出发的扩散桥"，用 Doob h-变换在保持 Girsanov-ELBO 数学框架不变的前提下缩短推断轨迹，从而在回归、分类、图像重建任务上比 DDVI 收敛更快、后验更准。

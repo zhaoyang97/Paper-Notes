@@ -13,13 +13,17 @@ tags:
   - "隐式表示安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13390](https://arxiv.org/abs/2407.13390)  
 **代码**: [https://kevinhuangxf.github.io/GeometrySticker](https://kevinhuangxf.github.io/GeometrySticker) (有，项目页)  
 **领域**: 安全  
-**关键词**: NeRF版权保护, 数字水印, 几何嵌入, 重着色鲁棒, 隐式表示安全
+**关键词**: NeRF版权保护, 数字水印, 几何嵌入, 重着色鲁棒, 隐式表示安全  
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/](https://papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "自动摄像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Switch-a-View: View Selection Learned from Unlabeled In-the-wild Videos
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.18386](https://arxiv.org/abs/2412.18386)  
 **代码**: [项目页面](https://vision.cs.utexas.edu/projects/switch_a_view/)  
 **领域**: 其他  
-**关键词**: 视角选择, 教学视频, 多视图视频, 弱监督学习, 自动摄像
+**关键词**: 视角选择, 教学视频, 多视图视频, 弱监督学习, 自动摄像  
+**网页版**: [https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/](https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/)  
 
 ## 一句话总结
 

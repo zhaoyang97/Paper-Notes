@@ -13,6 +13,9 @@ tags:
   - "AR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://snap-research.github.io/EgoEdit)（数据集与 benchmark 承诺公开，暂未见开源模型代码）  
 **领域**: 视频生成  
 **关键词**: 第一人称视频编辑, 实时流式生成, 指令式编辑, 自回归蒸馏, AR  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/](https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/)  
 
 ## 一句话总结
 针对增强现实里"第一人称、手物频繁交互、大幅自我运动"的视频编辑场景，作者一次性补齐了数据（EgoEditData，9.36 万编辑对）、模型（EgoEdit，通道拼接编辑器 + 两阶段蒸馏出的实时流式版 EgoEdit-RT，单卡 H100 达 38.1fps、首帧延迟 855ms）和评测（EgoEditBench，15 类任务 1700 条），在第一人称编辑上明显超过现有方法，同时在通用编辑上不掉队。

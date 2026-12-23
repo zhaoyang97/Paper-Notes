@@ -13,13 +13,17 @@ tags:
   - "样本选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Electromagnetic Structure Design Under Limited Evaluation Budgets
 
 **会议**: ICML 2025  
 **arXiv**: [2506.19384](https://arxiv.org/abs/2506.19384)  
 **代码**: 无  
 **领域**: 物理/科学计算  
-**关键词**: 电磁结构设计, 四叉树搜索, 代理模型, 有限评估预算, 样本选择
+**关键词**: 电磁结构设计, 四叉树搜索, 代理模型, 有限评估预算, 样本选择  
+**网页版**: [https://papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/](https://papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/)  
 
 ## 一句话总结
 

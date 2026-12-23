@@ -13,13 +13,17 @@ tags:
   - "information theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assessing LLMs for Serendipity Discovery in Knowledge Graphs: A Case for Drug Repurposing
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12472](https://arxiv.org/abs/2511.12472)  
 **代码**: [cwru-db-group/serenQA](https://cwru-db-group.github.io/serenQA)  
 **领域**: 图学习  
-**关键词**: Serendipity, Knowledge Graph Question Answering, LLM Evaluation, Drug Repurposing, information theory
+**关键词**: Serendipity, Knowledge Graph Question Answering, LLM Evaluation, Drug Repurposing, information theory  
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/](https://papernotes.org/AAAI2026/graph_learning/assessing_llms_for_serendipity_discovery_in_knowledge_graphs_a_case_for_drug_rep/)  
 
 ## 一句话总结
 

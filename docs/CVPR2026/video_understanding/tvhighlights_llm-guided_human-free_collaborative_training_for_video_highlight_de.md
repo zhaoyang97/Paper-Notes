@@ -13,12 +13,16 @@ tags:
   - "噪声标签学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TVHighlights: LLM-Guided Human-Free Collaborative Training for Video Highlight Detection in Movies and TV Dramas
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_TVHighlights_LLM-Guided_Human-Free_Collaborative_Training_for_Video_Highlight_Detection_in_CVPR_2026_paper.html)  
 **领域**: 视频理解  
-**关键词**: 视频高光检测, 影视剧, 弱监督, LLM伪标签, 噪声标签学习
+**关键词**: 视频高光检测, 影视剧, 弱监督, LLM伪标签, 噪声标签学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/](https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/)  
 
 ## 一句话总结
 针对影视剧高光片段「没有统一定义、人工标注又贵又主观」的难题，作者先用社区二创复用行为自动造出无人工标注的 TVHighlights 数据集，再提出 LTV-HD：用视频级弱标签预训练一个轻量多模态网络，然后让它和 LLM 在一个自改进闭环里互相纠错，最终在全无人工标注的情况下做到 92.74% AUC / 71.20% AP 的 SOTA。

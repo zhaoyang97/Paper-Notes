@@ -13,13 +13,17 @@ tags:
   - "last-iterate收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Objective Reinforcement Learning with Max-Min Criterion: A Game-Theoretic Approach
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20235](https://arxiv.org/abs/2510.20235)  
 **代码**: [GitHub](https://github.com/whbyeon/ERAM-ARAM)  
 **领域**: 强化学习  
-**关键词**: 多目标强化学习, 最大最小公平性, 博弈论, 镜像下降, last-iterate收敛
+**关键词**: 多目标强化学习, 最大最小公平性, 博弈论, 镜像下降, last-iterate收敛  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/](https://papernotes.org/NeurIPS2025/reinforcement_learning/multi-objective_reinforcement_learning_with_max-min_criterion_a_game-theoretic_a/)  
 
 ## 一句话总结
 

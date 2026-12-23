@@ -13,13 +13,17 @@ tags:
   - "伪梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UB-SMoE: Universally Balanced Sparse Mixture-of-Experts for Resource-Adaptive Federated Fine-tuning of Foundation Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.16690](https://arxiv.org/abs/2605.16690)  
 **代码**: 无  
 **领域**: 联邦学习 / 模型压缩 / Sparse MoE / LoRA 微调  
-**关键词**: 联邦微调, 稀疏 MoE, 异构客户端, 动态路由, 伪梯度
+**关键词**: 联邦微调, 稀疏 MoE, 异构客户端, 动态路由, 伪梯度  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/](https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/)  
 
 ## 一句话总结
 作者发现把 Sparse MoE 直接搬进异构联邦 LoRA 微调会出现「专家利用失衡」与「Top-K 不可导」两个致命问题，并通过 Dynamic Modulated Routing (DMR) 重平衡专家激活、Universal Pseudo-Gradient (PG) 给未激活专家补伪梯度，构成自强化循环，使低算力客户端在节省 45% 计算的同时性能提升 8.7×。

@@ -13,13 +13,17 @@ tags:
   - "辛几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PMRNet: Physics-informed Multi-scale Refinement Network for Medical Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_PMRNet_Physics-informed_Multi-scale_Refinement_Network_for_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/KangBoce/PMRNet  
 **领域**: 医学图像  
-**关键词**: 医学图像分割, 轻量化网络, 物理先验, 边界感知, 辛几何
+**关键词**: 医学图像分割, 轻量化网络, 物理先验, 边界感知, 辛几何  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/](https://papernotes.org/CVPR2026/medical_imaging/pmrnet_physics-informed_multi-scale_refinement_network_for_medical_image_segment/)  
 
 ## 一句话总结
 PMRNet 不靠堆参数，而是把辛几何、重整化群、热扩散三种物理先验编进网络结构，用 0.87M 参数 / 3.43 GFLOPs 在 12 个医学分割数据集上超过参数量大 10–100 倍的 SOTA，并保持 152 FPS 实时推理。

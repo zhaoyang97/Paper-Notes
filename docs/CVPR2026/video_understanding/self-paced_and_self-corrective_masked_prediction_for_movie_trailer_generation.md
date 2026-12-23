@@ -13,13 +13,17 @@ tags:
   - "双向上下文建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Paced and Self-Corrective Masked Prediction for Movie Trailer Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Self-Paced_and_Self-Corrective_Masked_Prediction_for_Movie_Trailer_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Dixin-Lab/SSMP （有）  
 **领域**: 视频理解  
-**关键词**: 电影预告片生成, 掩码预测, 自步学习, 自我纠错, 双向上下文建模
+**关键词**: 电影预告片生成, 掩码预测, 自步学习, 自我纠错, 双向上下文建模  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/](https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/)  
 
 ## 一句话总结
 把电影预告片生成重新表述成「以电影镜头为 prompt、对预告片镜头序列做掩码重建」的任务，用一个 Transformer 编码器配合自步调度的掩码率与迭代式重掩码（self-correction）生成预告片，在 F1 和排序准确率上显著超过 selection-then-ranking 与自回归方法。

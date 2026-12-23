@@ -13,13 +13,17 @@ tags:
   - "收敛保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimas: Optimizing Compound AI Systems with Globally Aligned Local Rewards
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.03041](https://arxiv.org/abs/2507.03041)  
 **代码**: [https://optimas.stanford.edu/](https://optimas.stanford.edu/)  
 **领域**: LLM NLP / 系统优化  
-**关键词**: 复合AI系统, 局部奖励函数, 全局对齐, 异构参数优化, 收敛保证
+**关键词**: 复合AI系统, 局部奖励函数, 全局对齐, 异构参数优化, 收敛保证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/](https://papernotes.org/ICLR2026/llm_nlp/optimas_optimizing_compound_ai_systems_with_globally_aligned_local_rewards/)  
 
 ## 一句话总结
 提出 Optimas 框架，为复合 AI 系统中每个组件维护一个与全局奖励对齐的局部奖励函数（LRF），使异构组件（prompt、模型参数、超参数、模型选择）可独立优化，在五个真实系统上平均提升 11.92%。

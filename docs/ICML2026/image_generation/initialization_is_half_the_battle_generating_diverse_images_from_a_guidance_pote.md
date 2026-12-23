@@ -13,13 +13,17 @@ tags:
   - "引导势能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Initialization is Half the Battle: Generating Diverse Images from a Guidance Potential Posterior
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2606.02453](https://arxiv.org/abs/2606.02453)  
 **代码**: https://github.com/South7X/divin (有)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 多样性增强, 初始噪声, Langevin 动力学, 模式坍塌, 引导势能
+**关键词**: 多样性增强, 初始噪声, Langevin 动力学, 模式坍塌, 引导势能  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/](https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/)  
 
 ## 一句话总结
 本文把"初始噪声"看作可以从一个由 conditional guidance 势能定义的后验中采样的随机变量，提出 DivIn：用一步 Langevin 动力学把标准高斯噪声往"低势能、平坦"的区域里推一推，在几乎不增加推理开销的前提下显著缓解扩散/flow matching 模型的 mode collapse，并和已有的 trajectory-based 多样性方法正交叠加。

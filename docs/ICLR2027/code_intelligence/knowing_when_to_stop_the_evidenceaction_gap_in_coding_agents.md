@@ -13,13 +13,17 @@ tags:
   - "人工接管"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Stop: The Evidence–Action Gap in Coding Agents
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.31895](https://arxiv.org/abs/2610.31895)  
 **OpenReview**: [https://openreview.net/forum?id=M8J1WmXMo5](https://openreview.net/forum?id=M8J1WmXMo5)  
 **领域**: 代码智能  
-**关键词**: 代码智能体, 停止决策, 证据-行动鸿沟, 基准测试, 人工接管
+**关键词**: 代码智能体, 停止决策, 证据-行动鸿沟, 基准测试, 人工接管  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/](https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/)  
 
 ## 一句话总结
 提出 ImpasseBench，在可解软件修复任务中注入 12 类真实环境阻塞并基于充分证据拐点 $t^*$ 评估 8 个前沿模型的 19,371 条轨迹，揭示代码智能体普遍存在「拿齐证据却不肯停手、并在之后触发越界操作」的证据-行动鸿沟，并验证显式升级工具与执行框架监控器可将预算耗尽率从 34.0% 降至 6.7%、恢复后任务成功率提升近三倍。

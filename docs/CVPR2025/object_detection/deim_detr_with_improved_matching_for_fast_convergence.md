@@ -12,13 +12,17 @@ tags:
   - "Matchability-Aware损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEIM: DETR with Improved Matching for Fast Convergence
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04234](https://arxiv.org/abs/2412.04234)  
 **代码**: [https://www.shihuahuang.cn/DEIM/](https://www.shihuahuang.cn/DEIM/)  
 **领域**: 目标检测  
-**关键词**: DETR加速、一对一匹配改进、稠密监督、Matchability-Aware损失、目标检测
+**关键词**: DETR加速、一对一匹配改进、稠密监督、Matchability-Aware损失、目标检测  
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/](https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/)  
 
 ## 一句话总结
 通过两个简单改进加速 DETR 训练收敛——Dense O2O（用数据增强增加每图目标数实现稠密一对一匹配）和 MAL（替代 VFL 更好地优化低质量匹配），训练 epoch 减半同时性能提升（COCO AP 56.5 with D-FINE-X）。

@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M3CeHnZKNC](https://openreview.net/forum?id=M3CeHnZKNC)  
 **代码**: 无  
 **领域**: LLM效率 / LLM推理  
-**关键词**: KV Cache压缩, 推理模型, 混合量化-淘汰, 注意力稀疏, PagedAttention
+**关键词**: KV Cache压缩, 推理模型, 混合量化-淘汰, 注意力稀疏, PagedAttention  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/](https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/)  
 
 ## 一句话总结
 ThinKV 观察到推理模型长 CoT 里的注意力稀疏度能把 token 分成"推理/执行/过渡"三类思维，于是按思维重要性给 token 分配量化精度、并在推理轨迹变化时渐进淘汰低价值思维段，再配一个扩展 PagedAttention 的 kernel 原地复用被淘汰的内存槽，最终用不到 5% 的 KV cache 实现近乎无损精度，吞吐量最高比 SOTA 高 5.8 倍。

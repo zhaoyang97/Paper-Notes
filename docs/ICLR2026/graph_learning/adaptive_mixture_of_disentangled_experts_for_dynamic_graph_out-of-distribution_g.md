@@ -13,13 +13,17 @@ tags:
   - "解耦原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Mixture of Disentangled Experts for Dynamic Graph Out-of-Distribution Generalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q0O5LO7X4I](https://openreview.net/forum?id=q0O5LO7X4I)  
 **代码**: https://github.com/haibo12/AdaMix （论文承诺开源）  
 **领域**: 图学习 / 动态图 / OOD 泛化 / 专家混合  
-**关键词**: 动态图、分布偏移、自适应架构、专家混合（MoE）、解耦原型
+**关键词**: 动态图、分布偏移、自适应架构、专家混合（MoE）、解耦原型  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/](https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/)  
 
 ## 一句话总结
 针对动态图上"分布偏移本身会随时间演化"这一现象，本文提出 AdaMix：用一个时空分布探测器实时感知每个时刻的偏移，再用原型引导的解耦专家混合（多种 GNN 架构当专家）按偏移自适应路由，最后用分布感知干预机制挖掘不变模式，在真实与合成动态图数据集上显著超过固定架构的 SOTA。

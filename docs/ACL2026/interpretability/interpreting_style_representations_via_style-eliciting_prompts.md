@@ -13,6 +13,9 @@ tags:
   - "synthetic supervision"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting Style Representations via Style-Eliciting Prompts
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/junghwanjkim/style-decoding  
 **领域**: 可解释性 / 风格控制  
 **关键词**: 风格表征, 风格提示词, 可解释表示, 文本风格控制, synthetic supervision  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/](https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/)  
 
 ## 一句话总结
 这篇论文把难解释的文本风格向量解码成可直接驱动 LLM 写作的 style-eliciting prompts，用“可控制性”作为解释标准，在风格恢复、合成文本风格控制和人类文本风格模仿上都优于直接让 LLM 描述目标文本风格的基线。

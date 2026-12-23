@@ -13,6 +13,9 @@ tags:
   - "进化档案搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta$^n$: Recursive Self-Improvement through Emergent Depth
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=dbmUO9RPNq](https://openreview.net/forum?id=dbmUO9RPNq)  
 **代码**: [https://github.com/minnesotanlp/meta-n](https://github.com/minnesotanlp/meta-n)  
 **领域**: LLM Agent  
-**关键词**: 自我改进智能体, 递归元优化, 涌现深度, 代码库注入, 进化档案搜索
+**关键词**: 自我改进智能体, 递归元优化, 涌现深度, 代码库注入, 进化档案搜索  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/)  
 
 ## 一句话总结
 通过固定单一通用元算子 $\Omega$ 并将其递归作用于自身产物（执行轨迹与累积代码库），Metan 打破了自我修改智能体为保稳定性而冻结驱动层导致元深度受限在 2 层的瓶颈，在 8 项跨领域基准及 ARC-AGI-2 上实现超越现有 SOTA 的递归深度与自适应分工涌现。

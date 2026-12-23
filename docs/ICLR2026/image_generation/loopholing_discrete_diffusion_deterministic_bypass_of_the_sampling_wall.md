@@ -13,13 +13,17 @@ tags:
   - "非自回归文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loopholing Discrete Diffusion: Deterministic Bypass of the Sampling Wall
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.19304](https://arxiv.org/abs/2510.19304)  
 **代码**: [GitHub](https://github.com/ahn-ml/lddm)  
 **领域**: 离散扩散模型 / 文本生成  
-**关键词**: 离散扩散, 采样壁, 确定性旁路, 自条件化, 非自回归文本生成
+**关键词**: 离散扩散, 采样壁, 确定性旁路, 自条件化, 非自回归文本生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/](https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/)  
 
 ## 一句话总结
 识别离散扩散模型中的"采样壁"问题（分类分布信息在采样后坍塌为 one-hot 向量），提出 Loopholing 机制引入确定性潜在路径传播丰富的分布信息，将生成困惑度降低最多 61%，大幅缩小与自回归模型的差距。

@@ -13,13 +13,17 @@ tags:
   - "电网仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/pfδ_a_benchmark_dataset_for_power_flow_under_load_generation_and_topology_variat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/pfδ_a_benchmark_dataset_for_power_flow_under_load_generation_and_topology_variat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PFΔ: A Benchmark Dataset for Power Flow under Load, Generation, and Topology Variations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22048](https://arxiv.org/abs/2510.22048)  
 **代码**: [GitHub](https://github.com/MOSSLab-MIT/pfdelta)  
 **领域**: 电力系统 / 图神经网络基准  
-**关键词**: 电力潮流, 基准数据集, 图神经网络, 拓扑扰动, 电网仿真
+**关键词**: 电力潮流, 基准数据集, 图神经网络, 拓扑扰动, 电网仿真  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/pfδ_a_benchmark_dataset_for_power_flow_under_load_generation_and_topology_variat/](https://papernotes.org/NeurIPS2025/llm_evaluation/pfδ_a_benchmark_dataset_for_power_flow_under_load_generation_and_topology_variat/)  
 
 ## 一句话总结
 

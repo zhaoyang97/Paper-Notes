@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Semantic Bias Mitigation for Diverse Text-To-3D Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Multimodal_Semantic_Bias_Mitigation_for_Diverse_Text-To-3D_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D生成, 偏差定位, 偏差缓解, 词级梯度, 数据增强
+**关键词**: 文本到3D生成, 偏差定位, 偏差缓解, 词级梯度, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/](https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/)  
 
 ## 一句话总结
 针对文本到 3D 大模型（如 TRELLIS）对提示词格式过度敏感、只盯住少数关键词、难懂复杂提示的「跨模态偏差」问题，本文提出一个「定位—量化—缓解」框架：用 3D 质量评估模型反传梯度在词级定位偏差，再据此用 GPT-4 和外部 3D 生成器构造语义更丰富、视觉更可靠的文本-3D 配对去微调大模型，从而生成更多样、更对齐文本的高质量 3D 内容，在 MATE-3D 与 T³Bench 上超过 8 个 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "多模态对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextualized Visual Personalization in Vision-Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2602.03454](https://arxiv.org/abs/2602.03454)  
 **代码**: https://oyt9306.github.io/covip.github.io/ (项目主页)  
 **领域**: 多模态VLM  
-**关键词**: 视觉个性化, 个性化字幕生成, 强化学习后训练, 上下文记忆, 多模态对话
+**关键词**: 视觉个性化, 个性化字幕生成, 强化学习后训练, 上下文记忆, 多模态对话  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/)  
 
 ## 一句话总结
 CoViP 把"基于用户历史经验做视觉个性化"这一开放任务，统一收敛到"个性化图像字幕"这个共享底层过程，通过可验证奖励的 RL 后训练 + 推理时的字幕增强生成（CAG），让 VLM 在交错图文上下文里真正"看图说人话"，并配套设计了能排除文本捷径的 MCQA 诊断基准。

@@ -13,13 +13,17 @@ tags:
   - "SQL 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClaimDB: A Fact Verification Benchmark over Large Structured Data
 
 **会议**: ACL 2026  
 **arXiv**: [2601.14698](https://arxiv.org/abs/2601.14698)  
 **代码**: https://claimdb.github.io  
 **领域**: 事实核查 / 结构化数据 / LLM 评测  
-**关键词**: 事实核查基准, 大规模结构化数据, 工具调用 agent, NEI 弃权能力, SQL 推理
+**关键词**: 事实核查基准, 大规模结构化数据, 工具调用 agent, NEI 弃权能力, SQL 推理  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/](https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/)  
 
 ## 一句话总结
 ClaimDB 是首个把事实核查 evidence 放大到 80 个真实数据库、平均每 claim 含 11 张表 / 460 万行 / 1.1 亿 token 的基准，强制方法必须用可执行程序（SQL）做组合推理；对 30 个 SOTA LLM 的工具调用 agent 评测显示，过半模型 accuracy 不到 55%，且封闭模型几乎不会"弃权"、开源模型又过度弃权——NEI 处理是最大短板。

@@ -13,13 +13,17 @@ tags:
   - "ANN 索引"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Dense Subset Index for Collective Query Coverage
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cUdODCFjUM](https://openreview.net/forum?id=cUdODCFjUM)  
 **代码**: https://github.com/structlearning/DISCo  
 **领域**: 信息检索 / 稠密检索 / 子模优化 / 近似最近邻  
-**关键词**: 集合覆盖检索, 子模最大化, 多向量检索, 随机投影, ANN 索引
+**关键词**: 集合覆盖检索, 子模最大化, 多向量检索, 随机投影, ANN 索引  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/](https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/)  
 
 ## 一句话总结
 DISCO 把"多个文档协作覆盖一个复杂查询"建模成一个单调子模的覆盖目标，再通过向量增广 + 随机投影把贪心算法每轮的边际增益改写成可索引的内积形式，从而用一个改造过的多向量 IVF 索引在亚线性时间里逼近贪心解，在覆盖度与延迟的权衡上比贪心快 100 倍以上、比传统 IR 索引覆盖度更高。

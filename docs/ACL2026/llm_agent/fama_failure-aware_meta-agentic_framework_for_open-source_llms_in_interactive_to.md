@@ -13,13 +13,17 @@ tags:
   - "开源 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.25135](https://arxiv.org/abs/2604.25135)  
 **代码**: 无（论文未明确公开）  
 **领域**: LLM Agent / 工具使用 / 多智能体编排  
-**关键词**: 失败感知、Meta-Agent、Tool-use、τ-bench、开源 LLM
+**关键词**: 失败感知、Meta-Agent、Tool-use、τ-bench、开源 LLM  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/](https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/)  
 
 ## 一句话总结
 FAMA 先用一套独立"失败分析 agent + 编排 agent"自动诊断基线 tool-use agent 在 τ-bench 这类多轮交互上的主要失败模式，再让一个 mitigation agent 按需挑选最小子集 helper agent 注入到上下文，从而在 Qwen 系列开源模型上把任务成功率最高拉高 27%。

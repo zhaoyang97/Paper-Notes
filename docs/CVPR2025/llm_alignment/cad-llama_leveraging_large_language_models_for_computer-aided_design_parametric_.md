@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.04481](https://arxiv.org/abs/2505.04481)  
 **代码**: 无  
 **领域**: 对齐RLHF / CAD生成  
-**关键词**: 参数化CAD生成, 大语言模型, 结构化CAD代码, 层次化标注, 指令微调
+**关键词**: 参数化CAD生成, 大语言模型, 结构化CAD代码, 层次化标注, 指令微调  
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/](https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/)  
 
 ## 一句话总结
 

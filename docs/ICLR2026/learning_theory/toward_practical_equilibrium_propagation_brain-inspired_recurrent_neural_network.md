@@ -14,12 +14,16 @@ tags:
   - "收敛性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Practical Equilibrium Propagation: Brain-Inspired Recurrent Neural Network with Feedback Regulation and Residual Connections
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e5l1sD0nk2](https://openreview.net/forum?id=e5l1sD0nk2)  
 **领域**: 类脑学习 / 生物可塑学习算法  
-**关键词**: Equilibrium Propagation, 生物可塑学习, 反馈调控, 残差连接, 收敛性
+**关键词**: Equilibrium Propagation, 生物可塑学习, 反馈调控, 残差连接, 收敛性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/](https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/)  
 
 ## 一句话总结
 针对平衡传播（Equilibrium Propagation, EP）训练慢、不稳定的老大难问题，本文提出一种受大脑启发的反馈调控残差递归网络 FRE-RNN——只把反馈通路的强度乘上一个小系数 $\beta_i$ 来加速 RNN 收敛、用残差跳连补救由此带来的梯度消失，使 EP 的训练时间相比已有实现快了一到两个数量级，同时在 MNIST/CIFAR-10 上达到与反向传播（BP）相当的精度。

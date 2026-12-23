@@ -13,12 +13,16 @@ tags:
   - "机器人探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HQC-NBV: A Hybrid Quantum-Classical View Planning Approach
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_HQC-NBV_A_Hybrid_Quantum-Classical_View_Planning_Approach_CVPR_2026_paper.html)  
 **领域**: 机器人 / 主动感知（Next-Best-View 视点规划）  
-**关键词**: Next-Best-View、视点规划、量子-经典混合、变分量子线路、机器人探索
+**关键词**: Next-Best-View、视点规划、量子-经典混合、变分量子线路、机器人探索  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/](https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/)  
 
 ## 一句话总结
 把机器人探索里的"下一最佳视点"（NBV）问题改写成一个量子哈密顿量的求基态问题，用 10 量子比特的变分线路 + VQE/SPSA 同时评估多个移动方向，借助量子叠加与纠缠跳出经典启发式/采样方法的局部最优，在 2D 探索场景里把探索效率相比经典方法提升 7.9–49.2%。

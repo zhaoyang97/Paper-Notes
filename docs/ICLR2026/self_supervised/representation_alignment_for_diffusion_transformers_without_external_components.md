@@ -13,13 +13,17 @@ tags:
   - "生成加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Alignment for Diffusion Transformers without External Components
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ds5w2xth93](https://openreview.net/forum?id=ds5w2xth93)  
 **代码**: https://github.com/vvvvvjdy/SRA  
 **领域**: 自监督 / 表示学习 / 扩散模型  
-**关键词**: 表示对齐, 扩散 Transformer, 自表示对齐, EMA 教师, 生成加速
+**关键词**: 表示对齐, 扩散 Transformer, 自表示对齐, EMA 教师, 生成加速  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/](https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/)  
 
 ## 一句话总结
 本文发现扩散 Transformer 内部本身就存在「从坏到好」的判别表示演化，于是提出 SRA（Self-Representation Alignment）：把学生模型在「较浅层 + 较高噪声」处的表示对齐到 EMA 教师在「较深层 + 较低噪声」处的表示，从而在不引入任何外部表示任务或预训练编码器的前提下加速 DiT/SiT 的生成训练，效果显著优于依赖外部表示任务的方法、并能逼近依赖 DINOv2 等外部编码器的 REPA。

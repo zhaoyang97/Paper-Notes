@@ -13,6 +13,9 @@ tags:
   - "级联生成框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BuildAnyPoint: 3D Building Structured Abstraction from Diverse Point Clouds
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://ai4city-hkust.github.io/BuildAnyPoint/)  
 **领域**: Autonomous Driving / 3D Vision / 城市重建  
 **关键词**: 建筑抽象重建, 点云补全, 潜在扩散, 自回归Mesh生成, 级联生成框架  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/](https://papernotes.org/CVPR2026/autonomous_driving/buildanypoint_3d_building_structured_abstraction_from_diverse_point_clouds/)  
 
 ## 一句话总结
 

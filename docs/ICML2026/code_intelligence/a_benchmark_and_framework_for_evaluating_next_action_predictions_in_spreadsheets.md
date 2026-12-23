@@ -13,6 +13,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Benchmark and Framework for Evaluating Next Action Predictions in Spreadsheets
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Tej-55/NAPE  
 **领域**: 代码智能 / 自动补全  
 **关键词**: 表格自动补全, 动作预测, 在线评估, 用户行为建模, benchmark  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/](https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/)  
 
 ## 一句话总结
 针对"电子表格没有像代码补全那样的下一步动作预测"这一空白，本文构造了首个表格动作预测基准 NAPE（52 条人工校验的建表轨迹、共 11,907 个低层动作），并提出一种**在线评估**框架——每个动作后让系统预测、模拟用户接受/拒绝、动态改写剩余真值，最终用"为用户省下的动作比例（uas）"来衡量真实收益；实验显示微调的 360M 小模型就能追平 GPT-5（都省 27% 动作）。

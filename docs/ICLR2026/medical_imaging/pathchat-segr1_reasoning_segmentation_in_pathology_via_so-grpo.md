@@ -13,13 +13,17 @@ tags:
   - "SEG token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathChat-SegR1: Reasoning Segmentation in Pathology via SO-GRPO
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DQESI75YrD](https://openreview.net/forum?id=DQESI75YrD)  
 **代码**: https://github.com/yul945562-bit/Pathseg  
 **领域**: 医学图像 / 多模态VLM / 强化学习  
-**关键词**: 病理图像分割、推理分割、GRPO、染色不变、SEG token
+**关键词**: 病理图像分割、推理分割、GRPO、染色不变、SEG token  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/](https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/)  
 
 ## 一句话总结
 针对病理图像里"罕见/未见形态学难以分割"的痛点，本文造了一个病理专用的推理分割模型 PathChat-SegR1：用染色不变自蒸馏训练病理视觉编码器，再用 SO-GRPO 强化学习让 VLM 自主决定"何时该输出 `<SEG>` token 触发分割"，在未见病理上零样本 Dice 比此前 SOTA 提升 61%。

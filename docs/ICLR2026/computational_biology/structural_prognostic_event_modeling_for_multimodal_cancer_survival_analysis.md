@@ -13,6 +13,9 @@ tags:
   - "结构化预后事件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Prognostic Event Modeling for Multimodal Cancer Survival Analysis
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/zylvemvet/SlotSPE  
 **领域**: 计算生物学 / 多模态癌症预后  
 **关键词**: 癌症生存分析, 多模态学习, 病理组学融合, Slot Attention, 结构化预后事件  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/](https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/)  
 
 ## 一句话总结
 SlotSPE 将病理 WSI 与转录组通路特征压缩成患者自适应的少量 prognostic event slots，再用选择性激活、跨模态重建和迭代 slot 交互完成生存风险预测，在 10 个 TCGA 癌种上取得平均 C-index 0.721，并在基因组缺失时仍保持 0.704 的整体表现。

@@ -13,13 +13,17 @@ tags:
   - "贝叶斯建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lock-in Hypothesis: Stagnation by Algorithm
 
 **会议**: ICML 2025  
 **arXiv**: [2506.06166](https://arxiv.org/abs/2506.06166)  
 **代码**: 无（网站: thelockinhypothesis.com）  
 **领域**: LLM/NLP  
-**关键词**: 反馈循环, 信念锁定, 多样性损失, 人机交互, 贝叶斯建模
+**关键词**: 反馈循环, 信念锁定, 多样性损失, 人机交互, 贝叶斯建模  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/](https://papernotes.org/ICML2025/llm_nlp/the_lock-in_hypothesis_stagnation_by_algorithm/)  
 
 ## 一句话总结
 

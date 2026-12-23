@@ -13,13 +13,17 @@ tags:
   - "TreeOfLife"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23883](https://arxiv.org/abs/2505.23883)  
 **代码**: 待确认  
 **领域**: 生物视觉 / 多模态  
-**关键词**: 生物分类, 层级对比学习, 涌现性质, 物种识别, TreeOfLife
+**关键词**: 生物分类, 层级对比学习, 涌现性质, 物种识别, TreeOfLife  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/)  
 
 ## 一句话总结
 BioCLIP 2 在 TreeOfLife-200M（2.14 亿图像/95.2 万物种）上用层级对比学习训练 ViT-L，零样本物种识别比 BioCLIP 提升 18%，并发现规模化带来的涌现性质——嵌入自动编码生态关系（如达尔文雀喙大小排列）且种内变异与种间差异正交。

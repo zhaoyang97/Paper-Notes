@@ -13,13 +13,17 @@ tags:
   - "接受长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative Decoding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dwPdYFqVWO](https://openreview.net/forum?id=dwPdYFqVWO)  
 **代码**: https://github.com/hsj576/GTO  
 **领域**: LLM效率 / 投机解码  
-**关键词**: 投机解码, 草稿策略错配, 树形草稿, 群组优化, 接受长度
+**关键词**: 投机解码, 草稿策略错配, 树形草稿, 群组优化, 接受长度  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/](https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/)  
 
 ## 一句话总结
 投机解码训练时只优化一条贪心草稿路径、解码时却用整棵草稿树做重排和验证，二者错配限制了加速；本文提出 Group Tree Optimization（GTO），用「草稿树奖励 + 群组式草稿策略训练」直接对齐解码时的树策略，在多个 LLM 上把接受长度平均提升 7.4%、相对 EAGLE-3 再提速 7.7%。

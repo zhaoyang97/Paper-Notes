@@ -13,13 +13,17 @@ tags:
   - "移动端交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.05429](https://arxiv.org/abs/2602.05429)  
 **代码**: 即将开源  
 **领域**: LLM Agent  
-**关键词**: GUI Agent, MCTS, 数据挖掘, 多智能体协作, 移动端交互
+**关键词**: GUI Agent, MCTS, 数据挖掘, 多智能体协作, 移动端交互  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/](https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/)  
 
 ## 一句话总结
 提出 M²-Miner，首个基于 MCTS 的移动端 GUI agent 自动数据挖掘框架，通过 InferAgent/OrchestraAgent/JudgeAgent 三智能体协作将挖掘效率提升 64 倍，结合 intent recycling 策略丰富意图多样性，训练的 GUI agent 在多个 benchmark 上达到 SOTA。

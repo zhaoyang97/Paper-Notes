@@ -13,13 +13,17 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-Net: MRI Brain Tumor Sequential Segmentation Network via Mesh-Cast
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.20582](https://arxiv.org/abs/2507.20582)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: MRI脑肿瘤分割、序列建模、Mesh-Cast机制、时空相关性、两阶段训练
+**关键词**: MRI脑肿瘤分割、序列建模、Mesh-Cast机制、时空相关性、两阶段训练  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/](https://papernotes.org/ICCV2025/medical_imaging/m-net_mri_brain_tumor_sequential_segmentation_network_via_mesh-cast/)  
 
 ## 一句话总结
 

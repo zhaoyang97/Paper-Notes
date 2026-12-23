@@ -13,13 +13,17 @@ tags:
   - "内蕴分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PI-Light: Physics-Inspired Diffusion for Full-Image Relighting
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.22135](https://arxiv.org/abs/2601.22135)  
 **代码**: 无  
 **领域**: 图像生成 / 图像重光照  
-**关键词**: 扩散模型, 图像重光照, 逆渲染, 物理引导, 内蕴分解
+**关键词**: 扩散模型, 图像重光照, 逆渲染, 物理引导, 内蕴分解  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/](https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/)  
 
 ## 一句话总结
 

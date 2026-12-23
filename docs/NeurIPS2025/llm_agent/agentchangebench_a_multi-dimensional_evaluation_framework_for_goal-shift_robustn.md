@@ -13,13 +13,17 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentChangeBench: A Multi-Dimensional Evaluation Framework for Goal-Shift Robustness
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18170](https://arxiv.org/abs/2510.18170)  
 **代码**: 有（随论文发布）  
 **领域**: LLM Agent  
-**关键词**: benchmark, 目标切换, 多轮对话, agent鲁棒性, 工具调用
+**关键词**: benchmark, 目标切换, 多轮对话, agent鲁棒性, 工具调用  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/](https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/)  
 
 ## 一句话总结
 AgentChangeBench 是首个系统评估 LLM agent 在对话中途目标切换时适应能力的 benchmark：315 基础任务 × 9 变体 = 2835 序列，覆盖 3 个企业领域（银行/零售/航空）和 5 种 user persona，引入 GSRT（目标切换恢复时间）等 4 个互补指标，揭示高 pass@k 掩盖的效率和鲁棒性差距——如 GPT-4o 航空恢复率 92.2% 但零售冗余率达 89.1%。

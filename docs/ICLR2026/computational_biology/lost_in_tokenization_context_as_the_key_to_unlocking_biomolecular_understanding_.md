@@ -14,6 +14,9 @@ tags:
   - "生物信息学工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Tokenization: Context as the Key to Unlocking Biomolecular Understanding in Scientific LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 科学大模型  
 **关键词**: Scientific LLM, 生物分子理解, Tokenization, 上下文驱动, 蛋白质功能预测, 生物信息学工具  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/](https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/)  
 
 ## 一句话总结
 本文系统验证了一个反直觉结论：与其逼科学大模型（Sci-LLM）去直接"读懂"原始生物分子序列，不如用 BLAST/Pfam/GO 等成熟生物信息学工具把序列预处理成高层、人类可读的文本上下文喂给模型——"只给上下文"在蛋白质 QA 上大幅超越"只给序列"，而且**把原始序列和上下文一起喂反而会拖累性能**，说明现有 Sci-LLM 的真正价值是"知识推理引擎"而非"序列解码器"。

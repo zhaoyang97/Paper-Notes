@@ -13,12 +13,16 @@ tags:
   - "容量控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_dense_states_sparse_transcoders_as_causally_testable_operators_for_llm_la/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_dense_states_sparse_transcoders_as_causally_testable_operators_for_llm_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Dense States: Sparse Transcoders as Causally Testable Operators for LLM Latent Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1027/)  
 **领域**: 大模型推理  
-**关键词**: 隐空间推理, 稀疏转码器, 机械可解释性, 因果干预, 容量控制
+**关键词**: 隐空间推理, 稀疏转码器, 机械可解释性, 因果干预, 容量控制  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/beyond_dense_states_sparse_transcoders_as_causally_testable_operators_for_llm_la/](https://papernotes.org/EMNLP2026/llm_reasoning/beyond_dense_states_sparse_transcoders_as_causally_testable_operators_for_llm_la/)  
 
 ## 一句话总结
 

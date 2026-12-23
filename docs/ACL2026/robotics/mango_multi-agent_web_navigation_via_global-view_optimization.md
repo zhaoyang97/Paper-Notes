@@ -13,13 +13,17 @@ tags:
   - "情节记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mango: Multi-Agent Web Navigation via Global-View Optimization
 
 **会议**: ACL2026  
 **arXiv**: [2604.18779](https://arxiv.org/abs/2604.18779)  
 **代码**: https://github.com/VichyTong/Mango  
 **领域**: Web Agent / LLM Agent / 网页导航  
-**关键词**: 网页导航, 全局结构分析, 多臂老虎机, Thompson Sampling, 情节记忆
+**关键词**: 网页导航, 全局结构分析, 多臂老虎机, Thompson Sampling, 情节记忆  
+**网页版**: [https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/](https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/)  
 
 ## 一句话总结
 Mango 在网页导航前先构建网站的全局近似结构，再用 Thompson Sampling 在候选 URL 间动态分配有限导航预算，使 LLM web agent 不必总从首页盲目探索，并在 WebVoyager 和 WebWalkerQA 上显著超过 AgentOccam、WebWalker 等基线。

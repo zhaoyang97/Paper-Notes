@@ -13,13 +13,17 @@ tags:
   - "数据集基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ILIAS: Instance-Level Image Retrieval At Scale
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.11748](https://arxiv.org/abs/2502.11748)  
 **代码**: [https://github.com/ilias-vrg/ilias](https://github.com/ilias-vrg/ilias)  
 **领域**: 图像检索 / 基准数据集  
-**关键词**: 实例级检索, 大规模评测, 基础模型, 视觉语言模型, 数据集基准
+**关键词**: 实例级检索, 大规模评测, 基础模型, 视觉语言模型, 数据集基准  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/](https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/)  
 
 ## 一句话总结
 ILIAS 是一个包含 1000 个实例对象、1 亿干扰图像的大规模实例级图像检索测试基准，通过全面 benchmarking 揭示了当前基础模型在特定物体识别上的能力与不足，为该领域提供了一个远未饱和的评测标准。

@@ -13,13 +13,17 @@ tags:
   - "过程监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Utterance to Vividity: Training Expressive Subtitle Translation LLM via Adaptive Local Preference Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01068](https://arxiv.org/abs/2602.01068)  
 **代码**: [GitHub](https://github.com/CcQunResearch/ALPO)  
 **领域**: LLM对齐/NLP  
-**关键词**: 字幕翻译, 偏好优化, LLM-as-Judge, 意译, 过程监督
+**关键词**: 字幕翻译, 偏好优化, LLM-as-Judge, 意译, 过程监督  
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/](https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/)  
 
 ## 一句话总结
 提出ALPO(自适应局部偏好优化)用于训练表达力强的字幕翻译LLM：通过实证发现字幕翻译偏好意译且推理型LLM意译能力优于对话型LLM -> 验证LLM作为翻译评估器与人类高度一致 -> 提出逐句段的细粒度过程监督偏好对齐方法(自适应权重+动态beta+前缀混合) -> 14B模型在多方向字幕翻译的鲜活度上超越GPT-4o/DeepSeek-R1等SOTA。

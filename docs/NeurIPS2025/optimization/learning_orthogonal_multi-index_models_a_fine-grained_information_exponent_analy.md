@@ -13,13 +13,17 @@ tags:
   - "子空间恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Orthogonal Multi-Index Models: A Fine-Grained Information Exponent Analysis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.09678](https://arxiv.org/abs/2410.09678)  
 **代码**: 待确认  
 **领域**: 学习理论 / 优化  
-**关键词**: 多索引模型, 信息指数, Hermite展开, SGD样本复杂度, 子空间恢复
+**关键词**: 多索引模型, 信息指数, Hermite展开, SGD样本复杂度, 子空间恢复  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/](https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/)  
 
 ## 一句话总结
 证明正交多索引模型 $f_*(\mathbf{x}) = \sum_{k=1}^P \phi(\mathbf{v}_k^* \cdot \mathbf{x})$ 可通过两阶段在线 SGD 以 $\tilde{O}(dP^{L-1})$ 样本复杂度学习（$L$ 为链接函数最低高阶 Hermite 阶），远优于仅用最低阶信息的 $\tilde{O}(Pd^{L-1})$——关键在于先用 2 阶项恢复子空间，再用 $L$ 阶项恢复方向，联合利用不同阶的 Hermite 分量。

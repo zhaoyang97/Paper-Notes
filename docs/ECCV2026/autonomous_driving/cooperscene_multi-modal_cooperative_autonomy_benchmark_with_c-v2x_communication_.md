@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CooperScene: Multi-Modal Cooperative Autonomy Benchmark with C-V2X Communication Characterization
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31219](https://arxiv.org/abs/2606.31219)  
 **代码**: [https://cisl.ucr.edu/CooperScene](https://cisl.ucr.edu/CooperScene) (项目网站)  
 **领域**: autonomous_driving  
-**关键词**: 协同感知, C-V2X通信, 自动驾驶数据集, 多智能体协同, 基准测试
+**关键词**: 协同感知, C-V2X通信, 自动驾驶数据集, 多智能体协同, 基准测试  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/](https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/)  
 
 ## 一句话总结
 CooperScene 是首个在真实道路场景中同步采集 C-V2X 通信特征（吞吐量、延迟、丢包率、抖动）与多模态传感器数据（LiDAR、相机、GNSS/IMU）的协同自动驾驶数据集，覆盖 3 辆智能车和 1 个路侧单元在路口、高速匝道、停车场等多样场景的交互，基于该数据集的基准评测表明，现有协同感知方法在真实 C-V2X 带宽约束下的 mAP 相比理想网络假设最多下降 49%，揭示了理想化评测与可部署性能之间的巨大鸿沟。

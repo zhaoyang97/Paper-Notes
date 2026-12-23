@@ -13,13 +13,17 @@ tags:
   - "reward collapse"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Entropy Minimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03256](https://arxiv.org/abs/2511.03256)  
 **代码**: [https://github.com/HAIV-Lab/DEM](https://github.com/HAIV-Lab/DEM)  
 **领域**: LLM评测  
-**关键词**: entropy minimization, 域适应, 测试时自适应, 自监督学习, reward collapse
+**关键词**: entropy minimization, 域适应, 测试时自适应, 自监督学习, reward collapse  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/](https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/)  
 
 ## 一句话总结
 将经典熵最小化（EM）解耦为两个对立部分——Cluster Aggregation Driving Factor (CADF，奖励主导类别)和 Gradient Mitigation Calibrator (GMC，惩罚高置信类别)，揭示了经典 EM 的两个固有缺陷（reward collapse 和 easy-class bias），提出 AdaDEM 通过归一化奖励和边际熵校准来修复这些问题，在半监督学习、域适应、强化学习等多任务上显著提升。

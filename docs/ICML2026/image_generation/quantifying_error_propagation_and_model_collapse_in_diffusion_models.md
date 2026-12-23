@@ -13,13 +13,17 @@ tags:
   - "误差累积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Error Propagation and Model Collapse in Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.16601](https://arxiv.org/abs/2602.16601)  
 **代码**: 无  
 **领域**: 扩散模型 / 生成模型理论  
-**关键词**: 扩散模型, 模型坍塌, 递归训练, score matching, 误差累积
+**关键词**: 扩散模型, 模型坍塌, 递归训练, score matching, 误差累积  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/](https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/)  
 
 ## 一句话总结
 本文在 score-based 扩散模型上对"用合成数据递归训练导致 model collapse"这一现象给出第一套配对的上下界：单代散度 $\chi^2(\hat p^{i+1}\|q_i)\asymp \varepsilon_{\star,i}^2$，多代累积散度 $D_N$ 是过去各代 score 误差能量按 $(1-\alpha)^{2m}$ 几何衰减的加权和，从而把"加新鲜数据能缓解坍塌"这一经验事实化成了精确的衰减律。

@@ -13,13 +13,17 @@ tags:
   - "规划策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # m&m's: A Benchmark to Evaluate Tool-Use for Multi-step Multi-modal Tasks
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.11085](https://arxiv.org/abs/2403.11085)  
 **代码**: [GitHub](https://github.com/RAIVNLab/mms)  
 **领域**: 多模态VLM  
-**关键词**: 工具使用, LLM规划, 多步骤多模态, 基准评测, 规划策略
+**关键词**: 工具使用, LLM规划, 多步骤多模态, 基准评测, 规划策略  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/](https://papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)  
 
 ## 一句话总结
 

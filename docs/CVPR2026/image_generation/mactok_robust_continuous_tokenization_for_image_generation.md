@@ -13,13 +13,17 @@ tags:
   - "KL-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MacTok: Robust Continuous Tokenization for Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_MacTok_Robust_Continuous_Tokenization_for_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 视觉 tokenizer  
-**关键词**: 连续 tokenizer, 后验坍塌, 图像掩码, 表征对齐, KL-VAE
+**关键词**: 连续 tokenizer, 后验坍塌, 图像掩码, 表征对齐, KL-VAE  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/)  
 
 ## 一句话总结
 MacTok 用「在图像 token 上做掩码 + DINOv2 引导的语义掩码 + 全局/局部表征对齐」三招，治住了强压缩下 KL-VAE 连续 tokenizer 的后验坍塌问题，在 ImageNet 上只用 64/128 个 1D token 就拿到了 256→256 gFID 1.44、512→512 gFID 1.52 的（接近）SOTA 生成质量。

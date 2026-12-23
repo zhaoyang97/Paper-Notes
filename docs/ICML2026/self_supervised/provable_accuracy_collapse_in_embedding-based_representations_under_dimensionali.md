@@ -13,13 +13,17 @@ tags:
   - "近似不可逼近性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Accuracy Collapse in Embedding-Based Representations under Dimensionality Mismatch
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03346](https://arxiv.org/abs/2605.03346)  
 **代码**: 无  
 **领域**: 表征学习理论 / 对比学习 / 嵌入维度  
-**关键词**: triplet embedding, 维度坍缩, VC 维, Unique Games 假设, 近似不可逼近性
+**关键词**: triplet embedding, 维度坍缩, VC 维, Unique Games 假设, 近似不可逼近性  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/](https://papernotes.org/ICML2026/self_supervised/provable_accuracy_collapse_in_embedding-based_representations_under_dimensionali/)  
 
 ## 一句话总结
 作者证明:对比学习里典型的三元组任务,只要嵌入维度 $d$ 小于真维度 $D$ 的某个常数倍,无论用什么优化器,准确率都会"坍缩"到 1 维随机嵌入的 50% baseline,而且在算法层面这件事在 Unique Games 假设下也无法被多项式时间逼近。

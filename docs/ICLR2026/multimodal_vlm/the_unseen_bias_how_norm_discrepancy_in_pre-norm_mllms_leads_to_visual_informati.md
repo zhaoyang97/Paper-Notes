@@ -13,12 +13,16 @@ tags:
   - "梯度补偿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Unseen Bias: How Norm Discrepancy in Pre-Norm MLLMs Leads to Visual Information Loss
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GVVNG2EMQv](https://openreview.net/forum?id=GVVNG2EMQv)  
 **领域**: 多模态VLM  
-**关键词**: Pre-Norm 架构, 范数失配, 跨模态融合, LayerNorm 对齐, 梯度补偿
+**关键词**: Pre-Norm 架构, 范数失配, 跨模态融合, LayerNorm 对齐, 梯度补偿  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/](https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/)  
 
 ## 一句话总结
 本文指出主流 MLLM 普遍采用的 Pre-Norm 架构会让高范数的视觉 token 和低范数的文本 token 之间产生严重的范数失配，进而导致视觉 token 更新缓慢（"表征惯性"）、跨模态注意力坍塌；作者在视觉投影器后插入一个**精心初始化的 LayerNorm** 强制范数对齐，并配套 Global Weight Compensation 解决随之而来的梯度消失，在 LLaVA-1.5 上不仅多模态 benchmark 涨点，连纯文本的 MMLU 都提升。

@@ -13,13 +13,17 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S²Q-VDiT: Accurate Quantized Video Diffusion Transformer with Salient Data and Sparse Token Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.04016](https://arxiv.org/abs/2508.04016)  
 **代码**: [GitHub](https://github.com/wlfeng0509/s2q-vdit)  
 **领域**: 扩散模型 / 视频生成 / 模型压缩  
-**关键词**: 训练后量化, 视频扩散模型, 校准数据选择, 稀疏注意力, 模型压缩
+**关键词**: 训练后量化, 视频扩散模型, 校准数据选择, 稀疏注意力, 模型压缩  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/](https://papernotes.org/NeurIPS2025/video_generation/s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/)  
 
 ## 一句话总结
 

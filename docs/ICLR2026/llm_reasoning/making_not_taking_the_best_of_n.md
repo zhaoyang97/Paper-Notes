@@ -14,6 +14,9 @@ tags:
   - "LLM-as-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making, Not Taking, the Best of N
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / 测试时扩展  
 **关键词**: Best-of-N, 生成融合, 测试时扩展, 合成数据生成, 多语言, LLM-as-judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/](https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/)  
 
 ## 一句话总结
 把 LLM 输出聚合从"从 N 个候选里挑一个最好的"（Best-of-N 选择范式）改成"用一个 fusor 模型把 N 个候选各自的精华合成一个更好的答案"（Fusion-of-N 合成范式），在测试时扩展和合成数据生成两个场景下都稳定超越 BON，甚至能超过 oracle 上界。

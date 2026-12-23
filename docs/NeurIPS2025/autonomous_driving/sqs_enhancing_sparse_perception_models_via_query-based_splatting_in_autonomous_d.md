@@ -12,13 +12,17 @@ tags:
   - "查询交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQS: Enhancing Sparse Perception Models via Query-based Splatting in Autonomous Driving
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.16588](https://arxiv.org/abs/2509.16588)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 稀疏感知模型, 3D高斯泼溅, 预训练, 查询交互, 自动驾驶
+**关键词**: 稀疏感知模型, 3D高斯泼溅, 预训练, 查询交互, 自动驾驶  
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/](https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/)  
 
 ## 一句话总结
 

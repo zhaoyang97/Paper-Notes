@@ -12,13 +12,17 @@ tags:
   - "奖励引导采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-time Physics Alignment of Video Generative Models with Latent World Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Inference-time_Physics_Alignment_of_Video_Generative_Models_with_Latent_World_CVPR_2026_paper.html)  
 **代码**: https://github.com/facebookresearch/WMReward  
 **领域**: 视频生成 / 扩散模型 / 推理时对齐  
-**关键词**: 视频生成, 物理合理性, 隐式世界模型, 推理时对齐, 奖励引导采样
+**关键词**: 视频生成, 物理合理性, 隐式世界模型, 推理时对齐, 奖励引导采样  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/](https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/)  
 
 ## 一句话总结
 用一个预训练的隐式世界模型（VJEPA-2）的"惊讶度"当奖励，在推理时对视频扩散模型的去噪轨迹做搜索与引导，让生成视频更符合真实物理，在 PhysicsIQ 挑战赛上拿到 62.64% 的第一名、比此前 SOTA 高 7.42%。

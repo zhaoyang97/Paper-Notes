@@ -13,6 +13,9 @@ tags:
   - "False Negatives"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Diffusion-Guided Graph Learning with Power-Smoothing Random Walk Contrast for Multi-View Clustering
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 多视图聚类 / 对比学习  
 **关键词**: Multi-View Clustering, Graph Diffusion, Contrastive Learning, Random Walk, False Negatives  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/](https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/)  
 
 ## 一句话总结
 提出 MANGO 框架，用「熵引导的多尺度图扩散」动态融合不同步长的相似度矩阵以兼顾局部与全局结构，再用「随机游走 + β 幂平滑」纠正对比学习中的假负样本，并通过共享结构嵌入的视图一致性模块缓和一致性与特异性的矛盾，在 12 个数据集上刷新多视图聚类 SOTA。

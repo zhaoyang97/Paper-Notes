@@ -14,13 +14,17 @@ tags:
   - "rule-based evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.06134](https://arxiv.org/abs/2507.06134)  
 **代码**: [GitHub](https://github.com/Open-Agent-Safety/OpenAgentSafety)  
 **领域**: LLM Agent  
-**关键词**: AI agent safety, benchmark, multi-turn evaluation, tool-use safety, LLM agent, red teaming, rule-based evaluation
+**关键词**: AI agent safety, benchmark, multi-turn evaluation, tool-use safety, LLM agent, red teaming, rule-based evaluation  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/](https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/)  
 
 ## 一句话总结
 

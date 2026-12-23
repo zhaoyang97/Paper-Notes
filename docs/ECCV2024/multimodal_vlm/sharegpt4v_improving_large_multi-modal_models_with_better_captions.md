@@ -13,13 +13,17 @@ tags:
   - "预训练数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShareGPT4V: Improving Large Multi-Modal Models with Better Captions
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.12793](https://arxiv.org/abs/2311.12793)  
 **代码**: [https://ShareGPT4V.github.io](https://ShareGPT4V.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 高质量caption, 数据增强, 多模态对齐, GPT4-Vision, 预训练数据
+**关键词**: 高质量caption, 数据增强, 多模态对齐, GPT4-Vision, 预训练数据  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/](https://papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)  
 
 ## 一句话总结
 

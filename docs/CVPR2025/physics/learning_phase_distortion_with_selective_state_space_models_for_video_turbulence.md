@@ -13,13 +13,17 @@ tags:
   - "退化感知恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Phase Distortion with Selective State Space Models for Video Turbulence Mitigation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02697](https://arxiv.org/abs/2504.02697)  
 **代码**: [https://xg416.github.io/MambaTM](https://xg416.github.io/MambaTM)  
 **领域**: 图像/视频恢复 / 大气湍流消除  
-**关键词**: 大气湍流消除, Mamba, 状态空间模型, 潜在相位畸变, 退化感知恢复
+**关键词**: 大气湍流消除, Mamba, 状态空间模型, 潜在相位畸变, 退化感知恢复  
+**网页版**: [https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/](https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/)  
 
 ## 一句话总结
 提出 MambaTM——首个基于 Mamba 的视频大气湍流消除网络，通过 VAE 将传统 Zernike 多项式表示的相位畸变重参数化为潜在相位畸变（LPD），用 LPD 引导 SSM 的状态转移；在保持线性复杂度和全局感受野的同时，实现了 SOTA 恢复质量和接近 2× 的推理加速（55.4 FPS vs 32.7 FPS）。

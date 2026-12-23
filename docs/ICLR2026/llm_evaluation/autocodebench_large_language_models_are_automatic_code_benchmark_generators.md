@@ -13,6 +13,9 @@ tags:
   - "AutoCodeBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoCodeBench: Large Language Models are Automatic Code Benchmark Generators
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目页待公开  
 **领域**: LLM评测 / 代码生成基准 / 多语言代码评测  
 **关键词**: 自动基准生成, 代码生成评测, 多语言代码, LLM-Sandbox交互, AutoCodeBench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/](https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/)  
 
 ## 一句话总结
 AutoCodeBench 用 AutoCodeGen 自动合成高难度、多语言、可执行验证的代码生成题目，把 LLM 生成测试输入、沙箱执行得到测试输出、反向生成题面和多阶段过滤串成一条流水线，并由此构建出覆盖 20 种编程语言、3,920 道题的代码生成评测集，实验显示当前最强模型平均 Pass@1 仍不超过 55.4%。

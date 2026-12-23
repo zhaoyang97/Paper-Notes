@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisMem: Latent Vision Memory Unlocks Potential of Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_VisMem_Latent_Vision_Memory_Unlocks_Potential_of_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/YU-deep/VisMem.git  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 潜空间记忆, 长短时记忆, 视觉处理瓶颈, 强化学习
+**关键词**: 视觉语言模型, 潜空间记忆, 长短时记忆, 视觉处理瓶颈, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/vismem_latent_vision_memory_unlocks_potential_of_vision-language_models/)  
 
 
 ## 一句话总结

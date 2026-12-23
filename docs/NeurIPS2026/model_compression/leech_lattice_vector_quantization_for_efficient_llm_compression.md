@@ -13,13 +13,17 @@ tags:
   - "训练后量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leech Lattice Vector Quantization for Efficient LLM Compression
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.11021](https://arxiv.org/abs/2603.11021)  
 **OpenReview**: [https://openreview.net/forum?id=tRi401SBRQ](https://openreview.net/forum?id=tRi401SBRQ)  
 **领域**: 模型压缩  
-**关键词**: 大模型量化, 矢量量化, Leech 格点, 球面编码, 训练后量化
+**关键词**: 大模型量化, 矢量量化, Leech 格点, 球面编码, 训练后量化  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/](https://papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/)  
 
 ## 一句话总结
 本文提出基于 24 维 Leech 格点的无码本矢量量化框架 LLVQ，结合多壳层球面搜索、层次化双射编解码与保模长 Spherical GPTQ，在超低 2-bit 权重量化下显著超越现有 SOTA 并实现免旋转预处理。

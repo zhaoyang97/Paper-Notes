@@ -14,13 +14,17 @@ tags:
   - "拟等变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quasi-Equivariant Metanetworks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XMiDpi2mWY](https://openreview.net/forum?id=XMiDpi2mWY)  
 **代码**: 待确认  
 **领域**: 学习理论 / 权重空间学习 / 等变网络  
-**关键词**: 元网络, 函数等价, 极大对称群, 拟等变, 权重空间学习
+**关键词**: 元网络, 函数等价, 极大对称群, 拟等变, 权重空间学习  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/](https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/)  
 
 ## 一句话总结
 针对"元网络（metanetwork）若强制严格等变会变得稀疏、表达力受限"的问题，本文提出**拟等变（quasi-equivariance）**：把"输入做群变换、输出跟着做同一个群变换"放松成"输出跟着做一个**依赖输入**的群变换"，在仍然严格保住函数等价性的前提下解放表达力；落地为一层可学的群值缩放 $\alpha(\theta)$ 叠在现有等变骨干 $\beta(\theta)$ 上，只多 3–5% 参数，就在 CNN/Transformer 泛化预测、INR 分类等基准上稳定涨点。

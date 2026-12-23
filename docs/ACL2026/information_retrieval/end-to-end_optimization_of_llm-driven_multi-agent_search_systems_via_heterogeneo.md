@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Optimization of LLM-Driven Multi-Agent Search Systems via Heterogeneous-Group-Based Reinforcement Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2506.02718](https://arxiv.org/abs/2506.02718)  
 **代码**: 无  
 **领域**: 信息检索 / 多智能体 RL  
-**关键词**: 多智能体搜索, MARL, 组优化, 端到端优化, RAG
+**关键词**: 多智能体搜索, MARL, 组优化, 端到端优化, RAG  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/](https://papernotes.org/ACL2026/information_retrieval/end-to-end_optimization_of_llm-driven_multi-agent_search_systems_via_heterogeneo/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "VR渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hardware-Rasterized Ray-Based Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18682](https://arxiv.org/abs/2503.18682)  
 **代码**: [https://github.com/facebookresearch/vkraygs](https://github.com/facebookresearch/vkraygs)  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 硬件光栅化, 射线追踪, 新视角合成, VR渲染
+**关键词**: 3D高斯泼溅, 硬件光栅化, 射线追踪, 新视角合成, VR渲染  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出了首个基于硬件光栅化的射线型3D高斯泼溅（RayGS）渲染方案 VKRayGS，通过严谨的数学推导在3D空间中构建最小包围四边形，实现了约40倍的渲染加速，同时保持了RayGS的高质量渲染效果，并额外提出了RayGS的MIP抗锯齿方案。

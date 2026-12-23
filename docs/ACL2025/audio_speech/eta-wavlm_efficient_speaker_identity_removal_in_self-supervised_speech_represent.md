@@ -13,13 +13,17 @@ tags:
   - "WavLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eta-WavLM: Efficient Speaker Identity Removal in Self-Supervised Speech Representations Using a Simple Linear Equation
 
 **会议**: ACL 2025  
 **arXiv**: [2505.19273](https://arxiv.org/abs/2505.19273)  
 **代码**: [https://giuseppe-ruggiero.github.io/eta-wavlm-vc-demo/](https://giuseppe-ruggiero.github.io/eta-wavlm-vc-demo/) (有，含音频样例)  
 **领域**: 语音  
-**关键词**: 自监督语音表示, 说话人解耦, 线性分解, 语音转换, WavLM
+**关键词**: 自监督语音表示, 说话人解耦, 线性分解, 语音转换, WavLM  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/](https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/)  
 
 ## 一句话总结
 

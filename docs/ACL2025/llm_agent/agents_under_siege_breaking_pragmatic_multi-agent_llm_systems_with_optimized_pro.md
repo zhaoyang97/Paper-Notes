@@ -13,13 +13,17 @@ tags:
   - "对抗提示传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Prompt Attacks
 
 **会议**: ACL 2025  
 **arXiv**: [2504.00218](https://arxiv.org/abs/2504.00218)  
 **代码**: 无  
 **领域**: LLM Agent / LLM安全  
-**关键词**: 多智能体安全、越狱攻击、排列不变性、最大流最小费用、对抗提示传播
+**关键词**: 多智能体安全、越狱攻击、排列不变性、最大流最小费用、对抗提示传播  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/](https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/)  
 
 ## 一句话总结
 本文首次系统研究了在带宽约束、延迟和安全机制的现实多智能体LLM系统中的对抗攻击问题，提出基于最大流最小费用的拓扑优化和排列不变蒙骗损失（PIEL）的攻击方法，在多个LLM架构上实现了高达7倍于传统攻击的成功率。

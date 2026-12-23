@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathFimer: Enhancing Mathematical Reasoning by Expanding Reasoning Steps through Fill-in-the-Middle Task
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.11684](https://arxiv.org/abs/2502.11684)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: 数学推理, Fill-in-the-Middle, 推理步骤扩展, Chain-of-Thought, 数据增强
+**关键词**: 数学推理, Fill-in-the-Middle, 推理步骤扩展, Chain-of-Thought, 数据增强  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/](https://papernotes.org/ICLR2026/llm_reasoning/mathfimer_enhancing_mathematical_reasoning_by_expanding_reasoning_steps_through_/)  
 
 ## 一句话总结
 

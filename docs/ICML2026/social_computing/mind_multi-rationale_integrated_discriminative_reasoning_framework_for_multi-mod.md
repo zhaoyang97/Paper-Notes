@@ -12,13 +12,17 @@ tags:
   - "LLM 集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29117](https://arxiv.org/abs/2605.29117)  
 **代码**: 待确认  
 **领域**: 社会计算 / 多模态学习 / 可解释假新闻检测  
-**关键词**: 多视角推理, 假新闻检测, 可解释推理, LLM 集成
+**关键词**: 多视角推理, 假新闻检测, 可解释推理, LLM 集成  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/](https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/)  
 
 ## 一句话总结
 MIND 通过**多视角理由生成 + 跨理由判别推理**为假新闻检测提供可解释 + 鲁棒的判别框架——同时利用 LLM 生成的事实核查、模态一致性、语义合理性 3 类理由，在 Weibo / Twitter / Fakeddit 上 F1 较 SOTA 提升 4-8%。

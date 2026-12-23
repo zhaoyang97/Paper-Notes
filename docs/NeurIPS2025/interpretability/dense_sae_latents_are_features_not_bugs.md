@@ -13,13 +13,17 @@ tags:
   - "Gemma 2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense SAE Latents Are Features, Not Bugs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15679](https://arxiv.org/abs/2506.15679)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: SAE, dense latents, antipodal pairs, mechanistic interpretability, Gemma 2
+**关键词**: SAE, dense latents, antipodal pairs, mechanistic interpretability, Gemma 2  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/](https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/)  
 
 ## 一句话总结
 本文系统研究了稀疏自编码器(SAE)中频繁激活的"dense latents"，证明它们不是训练噪声，而是语言模型残差流中固有的密集子空间的反映，并提出了一套包含位置追踪、上下文绑定、零空间、字母、词性和PCA等六类dense latent的分类体系。

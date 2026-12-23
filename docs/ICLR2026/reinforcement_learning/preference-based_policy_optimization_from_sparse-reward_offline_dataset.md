@@ -13,13 +13,17 @@ tags:
   - "数据退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference-based Policy Optimization from Sparse-reward Offline Dataset
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyLI9LEmry](https://openreview.net/forum?id=zyLI9LEmry)  
 **代码**: 待确认  
 **领域**: 强化学习 / 离线RL / 偏好学习  
-**关键词**: 离线强化学习, 稀疏奖励, 对比偏好学习, 价值高估, 数据退化
+**关键词**: 离线强化学习, 稀疏奖励, 对比偏好学习, 价值高估, 数据退化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/](https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/)  
 
 ## 一句话总结
 PREFORL 把稀疏奖励离线 RL 改写成对比偏好学习问题——绕开价值函数估计，用成功轨迹去对比「数据集内的失败行为」和「合成出的、落在数据分布之外的失败行为」，从而抑制价值高估、提升鲁棒性，在 Adroit / Sparse-MuJoCo / Maze2D / MetaWorld 等稀疏奖励基准上稳定超过 CQL、IQL、CPL、ReBRAC 等 SOTA。

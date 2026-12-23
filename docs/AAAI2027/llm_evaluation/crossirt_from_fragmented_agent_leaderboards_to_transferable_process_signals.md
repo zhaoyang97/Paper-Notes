@@ -12,6 +12,9 @@ tags:
   - "跨基准迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals
 
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/Mckysse/CrossIRT](https://github.com/Mckysse/CrossIRT)  
 **领域**: LLM评测  
 **关键词**: 智能体评测、项目反应理论、过程信号、跨基准迁移  
+**网页版**: [https://papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/](https://papernotes.org/AAAI2027/llm_evaluation/crossirt_from_fragmented_agent_leaderboards_to_transferable_process_signals/)  
 
 ## 一句话总结
 

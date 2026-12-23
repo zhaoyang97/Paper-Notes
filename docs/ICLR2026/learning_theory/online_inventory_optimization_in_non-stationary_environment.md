@@ -13,13 +13,17 @@ tags:
   - "切换代价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Inventory Optimization in Non-Stationary Environment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mkl9iIXIr2](https://openreview.net/forum?id=mkl9iIXIr2)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线凸优化  
-**关键词**: 在线库存优化, 动态遗憾, 在线凸优化, 平滑在线优化, 切换代价
+**关键词**: 在线库存优化, 动态遗憾, 在线凸优化, 平滑在线优化, 切换代价  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/](https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/)  
 
 ## 一句话总结
 本文为非平稳需求下的在线库存优化（OIO）提出了一个"两阶段投影 + 倍增技巧"的算法，把携带库存约束转化为与售罄周期成比例的切换代价，从而把 OIO 归约到平滑在线凸优化（SOCO），首次给出近最优的动态遗憾界 $\tilde{O}(\sqrt{L_{\max}T(1+P_T)})$，并配上匹配下界 $\Omega(\sqrt{L_{\max}T})$。

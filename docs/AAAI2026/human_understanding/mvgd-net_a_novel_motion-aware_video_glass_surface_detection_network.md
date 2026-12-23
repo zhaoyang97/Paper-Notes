@@ -13,13 +13,17 @@ tags:
   - "时序注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVGD-Net: A Novel Motion-aware Video Glass Surface Detection Network
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.13715](https://arxiv.org/abs/2601.13715)  
 **代码**: [github](https://github.com/YT3DVision/MVGDNet)  
 **领域**: 人体理解  
-**关键词**: 玻璃表面检测, 视频分割, 光流运动线索, 跨模态融合, 时序注意力
+**关键词**: 玻璃表面检测, 视频分割, 光流运动线索, 跨模态融合, 时序注意力  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/](https://papernotes.org/AAAI2026/human_understanding/mvgd-net_a_novel_motion-aware_video_glass_surface_detection_network/)  
 
 ## 一句话总结
 

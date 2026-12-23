@@ -13,6 +13,9 @@ tags:
   - "唇读"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LipsFlow：神经形态 OT-CFM 在多说话人视觉语音识别中的首次探索
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: audio_speech  
 **关键词**: 视觉语音识别, 神经形态事件流, 最优传输流匹配, 多说话人, 唇读  
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/](https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/)  
 
 ## 一句话总结
 LipsFlow 首次将神经形态事件相机感知与最优传输条件流匹配（OT-CFM）引入多说话人视觉语音识别，通过可学习事件表示捕捉毫秒级唇部动态、OT-CFM 实现 2 步 ODE 确定性解码、以及双层语义监督解决同形异义词歧义，在 DVS-Lip 上以 22.3% WER 和 240ms 延迟取得 SOTA。

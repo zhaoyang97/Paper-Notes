@@ -13,12 +13,16 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.html)  
 **领域**: 安全  
-**关键词**: 人脸隐私、主动防御、个性化生成、对抗扰动、扩散模型
+**关键词**: 人脸隐私、主动防御、个性化生成、对抗扰动、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/](https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/)  
 
 ## 一句话总结
 针对扩散模型"个性化人脸生成"被滥用盗脸的问题，本文提出 IDGuardian——把个性化流程抽象成"身份提取 + 身份注入"两个阶段，同时用跨编码器身份场混淆和引导流身份偏转两套对抗扰动把两阶段都打掉，从而第一次做到对**训练式**和**免训练**两类个性化方法都通用、且模型无关的人脸身份保护。

@@ -13,13 +13,17 @@ tags:
   - "LLM 微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Federated Framework for Trajectory Data Preparation via LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MIelckWrEK](https://openreview.net/forum?id=MIelckWrEK)  
 **代码**: https://github.com/ZJU-DAILY/FedTDP  
 **领域**: 时序/时空 / 联邦学习 / LLM 应用  
-**关键词**: 轨迹数据准备、联邦学习、垂直划分、隐私保护、LLM 微调
+**关键词**: 轨迹数据准备、联邦学习、垂直划分、隐私保护、LLM 微调  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/](https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/)  
 
 ## 一句话总结
 FedTDP 把"轨迹数据准备"（去噪、补全、地图匹配等十类任务）统一成一个跨区域、不共享原始数据的联邦学习问题，用一个轻量隐私自编码器保护数据、一个轨迹知识增强器把通用 LLM 改造成懂时空模式的"轨迹清洗大脑"、再用并行优化压通信成本，在 6 个数据集 10 类任务上全面超过 13 个 SOTA。

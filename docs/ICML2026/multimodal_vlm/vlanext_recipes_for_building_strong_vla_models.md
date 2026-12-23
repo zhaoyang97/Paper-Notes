@@ -13,13 +13,17 @@ tags:
   - "指令条件控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLANeXt：构建强大 VLA 模型的配方
 
 **会议**: ICML 2026  
 **arXiv**: [2602.18532](https://arxiv.org/abs/2602.18532)  
 **代码**: https://github.com/DravenALG/VLANeXt  
 **领域**: 具身智能 / VLA / 机器人学习  
-**关键词**: 视觉语言动作模型, 机器人学习, VLA 设计空间, 多模态融合, 指令条件控制
+**关键词**: 视觉语言动作模型, 机器人学习, VLA 设计空间, 多模态融合, 指令条件控制  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/](https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/)  
 
 ## 一句话总结
 本文系统探索 VLA 模型的设计空间，通过 500+ 对照实验提炼出 12 条关键设计原则——构建高效强大的 VLANeXt 模型，在 LIBERO 基准上超越 SOTA，并在真实机器人任务中验证了设计原则的有效性。

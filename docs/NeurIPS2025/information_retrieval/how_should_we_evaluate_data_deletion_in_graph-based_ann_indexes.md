@@ -13,13 +13,17 @@ tags:
   - "评估框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/how_should_we_evaluate_data_deletion_in_graph-based_ann_indexes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/how_should_we_evaluate_data_deletion_in_graph-based_ann_indexes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Should We Evaluate Data Deletion in Graph-Based ANN Indexes?
 
 **会议**: NeurIPS 2025 (Workshop on ML for Systems)  
 **arXiv**: [2512.06200](https://arxiv.org/abs/2512.06200)  
 **代码**: 无  
 **领域**: 信息检索 / 近似最近邻搜索  
-**关键词**: ANNS, HNSW, 数据删除, 向量数据库, 评估框架
+**关键词**: ANNS, HNSW, 数据删除, 向量数据库, 评估框架  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/how_should_we_evaluate_data_deletion_in_graph-based_ann_indexes/](https://papernotes.org/NeurIPS2025/information_retrieval/how_should_we_evaluate_data_deletion_in_graph-based_ann_indexes/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "域随机化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VIRAL_Visual_Sim-to-Real_at_Scale_for_Humanoid_Loco-Manipulation_CVPR_2026_paper.html)  
 **代码**: [viral-humanoid.github.io](https://viral-humanoid.github.io)（项目页，未注明开源代码）  
 **领域**: 机器人 / 具身智能  
-**关键词**: 人形机器人, Sim-to-Real, 视觉运动操控, 师生蒸馏, 域随机化
+**关键词**: 人形机器人, Sim-to-Real, 视觉运动操控, 师生蒸馏, 域随机化  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/](https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/)  
 
 ## 一句话总结
 VIRAL 完全在仿真里训练人形机器人「边走边操作」（loco-manipulation）的视觉策略，靠「特权教师 → RGB 学生」蒸馏 + 大规模视觉域随机化 + 真到仿对齐，把只看 RGB 图像的策略零样本部署到 Unitree G1，能连续 54 个循环在两张桌子间走动、抓取、放置物体，接近专家级遥操作水平。

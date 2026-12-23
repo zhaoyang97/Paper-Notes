@@ -13,13 +13,17 @@ tags:
   - "DeepSpeed-Ulysses"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSP: Unlocking Long-Context LLM Training Via Compiler-Based Sequence Parallelism
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0fgsHvmBBI](https://openreview.net/forum?id=0fgsHvmBBI)  
 **代码**: 承诺开源（论文称代码与 benchmark 将公开，暂未给出链接），实现集成进 DeepSpeed 项目  
 **领域**: LLM效率 / 长上下文训练 / 编译器  
-**关键词**: 序列并行, 长上下文训练, PyTorch-2.0 编译器, 激活检查点, DeepSpeed-Ulysses
+**关键词**: 序列并行, 长上下文训练, PyTorch-2.0 编译器, 激活检查点, DeepSpeed-Ulysses  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/](https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/)  
 
 ## 一句话总结
 AutoSP 把序列并行（SP）从手写、与框架强耦合的算子，抬升成 PyTorch-2.0 编译栈里的两个编译 pass——在 Torch-IR 上自动插通信、resize 激活 buffer 的 SP-Pass，以及在 Aten-IR 联合图上松开 min-cut 约束、重算计算密集算子的序列感知激活检查点 SAC-Pass——让用户几行代码就能把单卡模型编译成分布式长上下文训练管线，在 NVIDIA / AMD 上把可训练序列长度拉长最高 2.7× / 2.5×，而吞吐几乎无损。

@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealix: Model Stealing via Prompt Evolution
 
 **会议**: ICML2025  
 **arXiv**: [2506.05867](https://arxiv.org/abs/2506.05867)  
 **代码**: [https://zhixiongzh.github.io/stealix/](https://zhixiongzh.github.io/stealix/) (项目页面)  
 **领域**: 扩散模型 / AI安全  
-**关键词**: 模型窃取, Prompt优化, 遗传算法, 扩散模型, 对比学习
+**关键词**: 模型窃取, Prompt优化, 遗传算法, 扩散模型, 对比学习  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/](https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/)  
 
 ## 一句话总结
 

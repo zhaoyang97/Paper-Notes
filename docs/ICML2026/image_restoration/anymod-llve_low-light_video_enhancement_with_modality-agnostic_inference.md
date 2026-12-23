@@ -13,13 +13,17 @@ tags:
   - "多模态预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference
 
 **会议**: ICML2026  
 **arXiv**: [2606.11186](https://arxiv.org/abs/2606.11186)  
 **代码**: 项目页（论文称 Code and models available，未给确切链接）  
 **领域**: 图像/视频恢复  
-**关键词**: 低光视频增强, 模态缺失, 隐式模态生成, 频域门控, 多模态预训练
+**关键词**: 低光视频增强, 模态缺失, 隐式模态生成, 频域门控, 多模态预训练  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/](https://papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/)  
 
 ## 一句话总结
 针对"多模态低光视频增强在推理时拿不到事件流/红外辅助模态就崩"的痛点，AMNet 用一个 Spatial-Spectral Dual-Gated（S2DG）Translator 从退化的低光 RGB 里"凭空生成"辅助模态的隐式表示，再配合大规模合成多模态预训练，使得测试时无论给不给辅助模态都能稳定增强——RGB-only 推理就已达到 SOTA，给了辅助模态还能再涨一点。

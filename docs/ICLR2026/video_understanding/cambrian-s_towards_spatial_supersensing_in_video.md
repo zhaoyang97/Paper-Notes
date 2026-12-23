@@ -13,13 +13,17 @@ tags:
   - "流式记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cambrian-S: Towards Spatial Supersensing in Video
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rBFDvZu6pb](https://openreview.net/forum?id=rBFDvZu6pb)  
 **代码**: 待确认  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 空间超感知, 视频MLLM, 预测式感知, 惊讶信号, 流式记忆
+**关键词**: 空间超感知, 视频MLLM, 预测式感知, 惊讶信号, 流式记忆  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/](https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/)  
 
 ## 一句话总结
 本文提出"空间超感知（spatial supersensing）"这一从被动任务驱动转向主动世界建模的范式：先用 VSI-SUPER 基准证明暴力扩长上下文（包括 Gemini-2.5 和自训的 Cambrian-S）在任意长视频上的空间回忆与计数任务上彻底失效，再用一个自监督的"潜帧预测"头把预测误差（"惊讶"）当作控制信号去驱动记忆管理与事件分割，从而在长视频空间任务上大幅超过强商业基线。

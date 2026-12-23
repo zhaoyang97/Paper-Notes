@@ -13,13 +13,17 @@ tags:
   - "CLIP 适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidPrism: Heterogeneous Mixture of Experts for Image-to-Video Transfer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VidPrism_Heterogeneous_Mixture_of_Experts_for_Image-to-Video_Transfer_CVPR_2026_paper.html)  
 **代码**: https://github.com/Lrrrr549/VidPrism.git  
 **领域**: 视频理解 / 图像到视频迁移  
-**关键词**: 图像到视频迁移, 异构专家混合, 多速率采样, 时序建模, CLIP 适配
+**关键词**: 图像到视频迁移, 异构专家混合, 多速率采样, 时序建模, CLIP 适配  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/](https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/)  
 
 ## 一句话总结
 VidPrism 把图像-视频迁移里的 Mixture-of-Experts 从"一群同质通才专家"改造成"按时间分辨率分工的异构专家"：用内容感知的多速率采样给每个专家喂不同节奏的视频流、用动态双向交互让快慢通路互通信息，在 K400/UCF-101/HMDB-51/SSv2 上以更低算力刷新 SOTA。

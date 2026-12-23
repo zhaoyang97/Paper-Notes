@@ -13,13 +13,17 @@ tags:
   - "雾天检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.16448](https://arxiv.org/abs/2407.16448)  
 **代码**: [有](https://github.com/VisualAIKHU/MonoWAD)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 天气自适应, 扩散模型, 天气码本, 雾天检测
+**关键词**: 单目3D检测, 天气自适应, 扩散模型, 天气码本, 雾天检测  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/](https://papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)  
 
 ## 一句话总结
 

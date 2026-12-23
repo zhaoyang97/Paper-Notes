@@ -13,13 +13,17 @@ tags:
   - "contraction rate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Benefit of Random Permutations over Uniform Sampling in Stochastic Coordinate Descent
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23152](https://arxiv.org/abs/2505.23152)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: coordinate descent, random permutation, convergence rate, quadratic optimization, contraction rate
+**关键词**: coordinate descent, random permutation, convergence rate, quadratic optimization, contraction rate  
+**网页版**: [https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/](https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/)  
 
 ## 一句话总结
 本文首次理论证明了在正定二次函数的坐标下降中，随机排列坐标下降（RPCD）的收缩率严格优于均匀随机坐标下降（RCD），从而解决了一个长期悬而未决的理论问题。

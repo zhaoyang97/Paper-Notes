@@ -13,6 +13,9 @@ tags:
   - "图像自修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Universal Verifier as Multimodal Meta-Reasoner
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://omniverifier.github.io/)  
 **代码**: 有（补充材料中提供，项目页未在缓存中给出具体仓库链接）  
 **领域**: 多模态VLM / VLM推理 / 视觉验证 / 测试时扩展  
-**关键词**: 多模态元推理, 视觉结果验证, 生成式验证器, 顺序测试时扩展, 图像自修正
+**关键词**: 多模态元推理, 视觉结果验证, 生成式验证器, 顺序测试时扩展, 图像自修正  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/](https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/)  
 
 ## 一句话总结
 

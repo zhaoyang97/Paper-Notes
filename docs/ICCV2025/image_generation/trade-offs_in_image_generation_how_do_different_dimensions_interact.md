@@ -13,13 +13,17 @@ tags:
   - "文本到图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trade-offs in Image Generation: How Do Different Dimensions Interact?
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.22100](https://arxiv.org/abs/2507.22100)  
 **代码**: [https://github.com/fesvhtr/TRIG](https://github.com/fesvhtr/TRIG)  
 **领域**: 图像生成  
-**关键词**: 图像生成评估, 权衡分析, 多维度基准, VLM-as-Judge, 文本到图像
+**关键词**: 图像生成评估, 权衡分析, 多维度基准, VLM-as-Judge, 文本到图像  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/](https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/)  
 
 ## 一句话总结
 

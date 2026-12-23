@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching for Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WAM-Flow_Parallel_Coarse-to-Fine_Motion_Planning_via_Discrete_Flow_Matching_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/fudan-generative-vision/WAM-Flow （有）  
 **领域**: 自动驾驶 / 运动规划  
-**关键词**: 离散流匹配, 视觉-语言-动作模型, 轨迹规划, 数值 tokenizer, GRPO
+**关键词**: 离散流匹配, 视觉-语言-动作模型, 轨迹规划, 数值 tokenizer, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/](https://papernotes.org/CVPR2026/autonomous_driving/wam-flow_parallel_coarse-to-fine_motion_planning_via_discrete_flow_matching_for_/)  
 
 ## 一句话总结
 WAM-Flow 把端到端自动驾驶的轨迹规划重新表述成「在离散 token 空间上的离散流匹配（Discrete Flow Matching）」，用全并行、双向去噪取代自回归逐 token 解码，从而实现可调步数的「粗到精」规划——1 步去噪就拿到 89.1 PDMS（比自回归基线快约 4.67×），5 步精修到 90.3 PDMS，在 NAVSIM-v1 上超过自回归和扩散类 VLA 基线。

@@ -14,13 +14,17 @@ tags:
   - "Merlin"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CT-FineBench: A Diagnostic Fidelity Benchmark for Fine-Grained Evaluation of CT Report Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24001](https://arxiv.org/abs/2604.24001)  
 **代码**: 暂未公布  
 **领域**: 医学NLP  
-**关键词**: CT 报告生成、细粒度评测、QA-based metric、临床属性、CT-RATE、Merlin
+**关键词**: CT 报告生成、细粒度评测、QA-based metric、临床属性、CT-RATE、Merlin  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/](https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/)  
 
 ## 一句话总结
 作者把"CT 报告好不好"这个模糊问题，拆成"每个 finding 的每条细粒度属性是否对得上"的 QA 检查清单，构建出 44k 题的 CT-FineBench 基准，对临床错误的敏感度和与人类专家打分的相关性都显著超过 BLEU/BERTScore/RadGraph/RaTEScore/GREEN 等已有指标。

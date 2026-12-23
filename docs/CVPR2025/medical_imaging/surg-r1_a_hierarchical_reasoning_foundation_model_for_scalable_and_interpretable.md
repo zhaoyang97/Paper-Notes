@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surg-R1: A Hierarchical Reasoning Foundation Model for Scalable and Interpretable Surgical Decision Support
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12430](https://arxiv.org/abs/2603.12430)  
 **代码**: [https://jianjiangkcl.github.io/Surg-R1/](https://jianjiangkcl.github.io/Surg-R1/)  
 **领域**: 医学图像  
-**关键词**: 手术场景理解, 视觉语言模型, 链式推理, 层次推理, 强化学习
+**关键词**: 手术场景理解, 视觉语言模型, 链式推理, 层次推理, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/](https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/)  
 
 ## 一句话总结
 Surg-R1 提出了面向手术场景的层次化推理视觉语言模型（VLM），通过三级推理层次（感知-关系-上下文）和四阶段训练流水线（SFT→GRPO→自我迭代），在包含 320K 推理对的最大手术CoT数据集上训练，在 SurgBench 上以 64.9% Arena Score 大幅超越 Gemini 3.0 Pro（46.1%）和 GPT-5.1（37.9%）。

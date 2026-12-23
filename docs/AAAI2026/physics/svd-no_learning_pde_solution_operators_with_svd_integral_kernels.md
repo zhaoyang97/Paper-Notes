@@ -13,13 +13,17 @@ tags:
   - "低秩近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVD-NO: Learning PDE Solution Operators with SVD Integral Kernels
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10025](https://arxiv.org/abs/2511.10025)  
 **代码**: [GitHub](https://github.com/2noamk/SVDNO.git)  
 **领域**: 其他  
-**关键词**: 神经算子, 奇异值分解, 偏微分方程, 积分核, 低秩近似
+**关键词**: 神经算子, 奇异值分解, 偏微分方程, 积分核, 低秩近似  
+**网页版**: [https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/](https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/)  
 
 ## 一句话总结
 

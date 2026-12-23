@@ -13,13 +13,17 @@ tags:
   - "跨架构蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORPO-Distill: Mixed-Policy Preference Optimization for Cross-Architecture LLM Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25100](https://arxiv.org/abs/2509.25100)  
 **代码**: 未公开  
 **领域**: LLM对齐  
-**关键词**: 知识蒸馏, 偏好优化, ORPO, 混合策略, 跨架构蒸馏
+**关键词**: 知识蒸馏, 偏好优化, ORPO, 混合策略, 跨架构蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/](https://papernotes.org/NeurIPS2025/model_compression/orpo-distill_mixed-policy_preference_optimization_for_cross-architecture_llm_dis/)  
 
 ## 一句话总结
 

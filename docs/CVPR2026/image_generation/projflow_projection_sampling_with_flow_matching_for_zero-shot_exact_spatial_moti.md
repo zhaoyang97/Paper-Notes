@@ -13,13 +13,17 @@ tags:
   - "运动学度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProjFlow: Projection Sampling with Flow Matching for Zero-Shot Exact Spatial Motion Control
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Watanabe_ProjFlow_Projection_Sampling_with_Flow_Matching_for_Zero-Shot_Exact_Spatial_CVPR_2026_paper.html)  
 **代码**: 未提供（论文未给出公开链接）⚠️ 以原文为准  
 **领域**: 人体运动生成 / 3D视觉 / 扩散与流匹配  
-**关键词**: 流匹配, 空间运动控制, 线性逆问题, 投影采样, 运动学度量
+**关键词**: 流匹配, 空间运动控制, 线性逆问题, 投影采样, 运动学度量  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/](https://papernotes.org/CVPR2026/image_generation/projflow_projection_sampling_with_flow_matching_for_zero-shot_exact_spatial_moti/)  
 
 ## 一句话总结
 把一大类人体运动控制任务（轨迹跟随、2D→3D 抬升、运动补全、循环动作等）统一成线性逆问题，提出 ProjFlow——一个无需训练的流匹配采样器，在每一步去噪时用闭式投影把"干净运动估计"拉到约束集上，并用一个编码骨架拓扑的"运动学感知度量"让校正沿骨骼协调扩散，从而在零样本、无内层优化的条件下**精确**满足硬约束、同时保持运动自然度。

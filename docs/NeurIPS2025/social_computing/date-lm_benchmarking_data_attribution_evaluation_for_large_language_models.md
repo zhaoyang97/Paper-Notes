@@ -13,13 +13,17 @@ tags:
   - "事实溯源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.09424](https://arxiv.org/abs/2507.09424)  
 **代码**: [GitHub](https://github.com/DataAttributionEval/DATE-LM)  
 **领域**: 社会计算 / 数据归因  
-**关键词**: 数据归因, benchmark, LLM, 数据选择, 事实溯源
+**关键词**: 数据归因, benchmark, LLM, 数据选择, 事实溯源  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/](https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/)  
 
 ## 一句话总结
 DATE-LM构建了首个面向LLM的统一数据归因评估基准，通过训练数据选择、毒性过滤和事实归因三大应用驱动任务系统评估多种归因方法，发现无单一方法全面占优且简单基线在某些场景可媲美归因方法。

@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computational Narrative Understanding for Expressive Text-to-Speech
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.04072](https://arxiv.org/abs/2509.04072)  
 **代码**: [GitHub](https://github.com/deezer/libriquote)  
 **领域**: 语音合成 / 表达性TTS  
-**关键词**: 有声书, 表达性语音, 叙事理解, 角色对话, 数据集
+**关键词**: 有声书, 表达性语音, 叙事理解, 角色对话, 数据集  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/](https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/)  
 
 ## 一句话总结
 

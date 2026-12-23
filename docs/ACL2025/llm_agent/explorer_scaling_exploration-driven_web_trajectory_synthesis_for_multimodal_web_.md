@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explorer: Scaling Exploration-Driven Web Trajectory Synthesis for Multimodal Web Agents
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11357](https://arxiv.org/abs/2502.11357)  
 **代码**: [https://osu-nlp-group.github.io/Explorer/](https://osu-nlp-group.github.io/Explorer/)  
 **领域**: LLM Agent  
-**关键词**: Web Agent, 轨迹合成, 多模态, 数据扩展, 多智能体
+**关键词**: Web Agent, 轨迹合成, 多模态, 数据扩展, 多智能体  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/](https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/)  
 
 ## 一句话总结
 提出 Explorer——一个可扩展的多智能体 pipeline，通过自主网页探索和逐步精炼来合成大规模多模态 web 轨迹数据集（94K 成功轨迹，49K+ URL，720K 截图），训练的 Explorer-7B 在 Mind2Web-Live、MiniWob++ 等 benchmark 上达到甚至超过 GPT-4 水平。

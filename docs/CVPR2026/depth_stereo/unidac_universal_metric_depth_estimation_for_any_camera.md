@@ -13,13 +13,17 @@ tags:
   - "旋转位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDAC: Universal Metric Depth Estimation for Any Camera
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ganesan_UniDAC_Universal_Metric_Depth_Estimation_for_Any_Camera_CVPR_2026_paper.html)  
 **代码**: https://girish1511.github.io/UniDAC （项目页）  
 **领域**: 深度、法线与立体  
-**关键词**: 单目度量深度、跨相机泛化、ERP、尺度估计、旋转位置编码
+**关键词**: 单目度量深度、跨相机泛化、ERP、尺度估计、旋转位置编码  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/](https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/)  
 
 ## 一句话总结
 UniDAC 把单目度量深度拆成「相对深度 + 空间变化的尺度图」两部分，用一个仅靠透视图训练的统一模型，在鱼眼/360° 等大视场相机上实现零样本度量深度估计，并靠一个深度引导的尺度上采样模块和一个适配 ERP 几何的位置编码 RoPE-ϕ，在跨相机泛化上全面超过此前 SOTA。

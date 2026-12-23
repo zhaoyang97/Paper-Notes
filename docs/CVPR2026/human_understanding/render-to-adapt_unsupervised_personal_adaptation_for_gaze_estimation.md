@@ -13,13 +13,17 @@ tags:
   - "测试时适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Render-to-Adapt: Unsupervised Personal Adaptation for Gaze Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Render-to-Adapt_Unsupervised_Personal_Adaptation_for_Gaze_Estimation_CVPR_2026_paper.html)  
 **代码**: 未提及  
 **领域**: 人体理解 / 视线估计  
-**关键词**: 视线估计, 无监督个性化适配, 可微渲染, 自监督, 测试时适配
+**关键词**: 视线估计, 无监督个性化适配, 可微渲染, 自监督, 测试时适配  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/](https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/)  
 
 ## 一句话总结
 本文指出主流"无监督域适配（UDA）"的群体级假设与"系统每次只服务单个新用户"的真实场景脱节，提出**无监督个性化适配（UPA）**新范式，并用一个固定参数的可微渲染器构造 **Render-Cycle 一致性**自监督信号——把模型预测的视线渲染成新图、再让模型读回虹膜位置，用前后虹膜是否一致来反传校正视线偏差，在跨数据集的逐人适配上对**每一个用户都稳定提升**，整体显著超过现有 SOTA。

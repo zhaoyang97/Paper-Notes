@@ -13,13 +13,17 @@ tags:
   - "Byzantine robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Poisoning Attacks to Federated Learning via Multi-Round Consistency
 
 **会议**: CVPR 2025  
 **arXiv**: [2404.15611](https://arxiv.org/abs/2404.15611)  
 **代码**: [xyq7/PoisonedFL](https://github.com/xyq7/PoisonedFL/)  
 **领域**: 优化  
-**关键词**: federated learning, model poisoning, multi-round consistency, untargeted attack, Byzantine robustness
+**关键词**: federated learning, model poisoning, multi-round consistency, untargeted attack, Byzantine robustness  
+**网页版**: [https://papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/](https://papernotes.org/CVPR2025/optimization/model_poisoning_attacks_to_federated_learning_via_multi-round_consistency/)  
 
 ## 一句话总结
 

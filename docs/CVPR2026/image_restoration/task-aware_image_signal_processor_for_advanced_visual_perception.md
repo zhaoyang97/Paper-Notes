@@ -13,13 +13,17 @@ tags:
   - "目标检测与分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Image Signal Processor for Advanced Visual Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Task-Aware_Image_Signal_Processor_for_Advanced_Visual_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/CVL-UESTC/TA-ISP  
 **领域**: 图像恢复 / ISP / RAW 视觉感知  
-**关键词**: 任务感知ISP, RAW-to-RGB, 多粒度调制, 轻量化, 目标检测与分割
+**关键词**: 任务感知ISP, RAW-to-RGB, 多粒度调制, 轻量化, 目标检测与分割  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/](https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/)  
 
 ## 一句话总结
 TA-ISP 把 RAW→RGB 这一步从"重网络/或只调几个传统 ISP 参数"换成"预测一小撮全局/区域/像素三级的调制算子"，用仅 3K 参数、亚 27ms 的代价产出对下游检测/分割友好的图像表示，在多个 RAW 检测/分割基准上同时刷高精度并大幅压参降时延。

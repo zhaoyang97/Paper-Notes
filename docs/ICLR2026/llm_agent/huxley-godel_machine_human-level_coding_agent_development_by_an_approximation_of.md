@@ -13,13 +13,17 @@ tags:
   - "Gödel Machine"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T0EiEuhOOL](https://openreview.net/forum?id=T0EiEuhOOL)  
 **代码**: https://github.com/metauto-ai/HGM  
 **领域**: Agent / 自我改进 / 编程智能体  
-**关键词**: 自我改进智能体, 编程智能体, 树搜索, Thompson 采样, Gödel Machine
+**关键词**: 自我改进智能体, 编程智能体, 树搜索, Thompson 采样, Gödel Machine  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/](https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/)  
 
 ## 一句话总结
 针对"让编程智能体改写自己代码不断变强"这件事，本文指出现有方法用单步基准分当扩展指引并不靠谱（高分父代未必生出好后代），提出用**整个后代谱系（clade）的聚合表现** CMP 作为自我改进潜力的指标，并证明拿到真 CMP 就足以模拟最优的 Gödel Machine；据此实现的 Huxley-Gödel Machine（HGM）用 Thompson 采样按 CMP 估计来选节点扩展，在 SWE-bench Verified 和 Polyglot 上用更少 CPU 时数超过 DGM/SICA，并在 SWE-bench Lite 上达到人类工程师设计的编程智能体水平。

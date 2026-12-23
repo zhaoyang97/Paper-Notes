@@ -13,13 +13,17 @@ tags:
   - "物理守恒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strictly Constrained Generative Modeling via Split Augmented Langevin Sampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aDJcWNmfce](https://openreview.net/forum?id=aDJcWNmfce)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 约束采样 / 科学生成建模  
-**关键词**: 约束 Langevin、变量分裂、原始-对偶、扩散后验采样、物理守恒
+**关键词**: 约束 Langevin、变量分裂、原始-对偶、扩散后验采样、物理守恒  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/](https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/)  
 
 ## 一句话总结
 针对"生成模型给科学问题采样时无法严格满足物理约束"的痛点，本文借鉴 Langevin 动力学的变分视角与拉格朗日对偶，提出 **CASAL（Constrained Alternated Split Augmented Langevin）**——用变量分裂把"探索"和"满足约束"拆给两个变量、再用对偶变量纠偏，从而在**严格满足非凸约束**的同时保留 Langevin 的探索能力，可零样本套到预训练扩散模型上，在受约束的场生成、数据同化、最优控制可行性问题上都显著优于投影法和惩罚法。

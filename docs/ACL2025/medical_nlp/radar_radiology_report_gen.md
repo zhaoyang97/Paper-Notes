@@ -13,6 +13,9 @@ tags:
   - "chest X-ray"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radar: Enhancing Radiology Report Generation with Supplementary Knowledge Injection
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wjhou/Radar](https://github.com/wjhou/Radar)  
 **领域**: 医学NLP  
 **关键词**: radiology report generation, knowledge injection, supplementary knowledge, LLM, chest X-ray  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/](https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Auto-Regressive Variational Acceleration: Fast Inference Makes Practical Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_Masked_Auto-Regressive_Variational_Acceleration_Fast_Inference_Makes_Practical_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: 待确认（项目页 https://ai4scientificimaging.org/MARVAL-RL/）  
 **领域**: 强化学习 / 扩散模型 / 自回归生成  
-**关键词**: MAR、扩散蒸馏、单步生成、分数蒸馏、RLHF
+**关键词**: MAR、扩散蒸馏、单步生成、分数蒸馏、RLHF  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/](https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/)  
 
 ## 一句话总结
 MARVAL 用一种带 CFG 引导的分数隐式匹配（GSIM）把 Masked Auto-Regressive 扩散模型内部那条几十上百步的扩散去噪链压成"一步生成"，在 ImageNet 256×256 上做到 FID=2.00、比 MAR 快 30 倍以上，并借助这次提速第一次让 MAR 类模型能跑可验证奖励的强化学习后训练，把 CLIP / ImageReward 这类人类偏好分数显著提上去。

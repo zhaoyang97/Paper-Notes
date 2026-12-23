@@ -13,13 +13,17 @@ tags:
   - "noise robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnHiPPO: Uncertainty-Aware Initialization for State Space Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.05065](https://arxiv.org/abs/2506.05065)  
 **代码**: [https://cs.cit.tum.de/daml/unhippo](https://cs.cit.tum.de/daml/unhippo)  
 **领域**: 序列模型 / 状态空间模型  
-**关键词**: state space models, HiPPO, initialization, uncertainty, Kalman filter, noise robustness
+**关键词**: state space models, HiPPO, initialization, uncertainty, Kalman filter, noise robustness  
+**网页版**: [https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/](https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/)  
 
 ## 一句话总结
 本文扩展了 HiPPO 理论以处理带噪声的测量数据，将 SSM 的初始化问题重新表述为线性随机控制问题，推导出不确定性感知的动力学初始化方案，在不增加运行时间的前提下显著提升 SSM 的噪声鲁棒性。

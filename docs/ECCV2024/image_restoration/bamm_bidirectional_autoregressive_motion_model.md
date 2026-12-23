@@ -13,13 +13,17 @@ tags:
   - "VQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAMM: Bidirectional Autoregressive Motion Model
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.19435](https://arxiv.org/abs/2403.19435)  
 **代码**: [https://exitudio.github.io/BAMM-page](https://exitudio.github.io/BAMM-page)  
 **领域**: 图像修复 / 人体动作生成  
-**关键词**: 文本到动作生成, 双向自回归, 掩码自注意力, 运动编辑, VQ-VAE
+**关键词**: 文本到动作生成, 双向自回归, 掩码自注意力, 运动编辑, VQ-VAE  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)  
 
 ## 一句话总结
 

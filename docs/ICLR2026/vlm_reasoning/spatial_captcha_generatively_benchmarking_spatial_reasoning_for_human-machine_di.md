@@ -13,13 +13,17 @@ tags:
   - "程序化生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.03863](https://arxiv.org/abs/2510.03863)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: CAPTCHA, 空间推理, 多模态大模型, 人机区分, 程序化生成
+**关键词**: CAPTCHA, 空间推理, 多模态大模型, 人机区分, 程序化生成  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "分布外鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pay Attention to CTC: Fast and Robust Pseudo-Labelling for Unified Speech Recognition
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.19316](https://arxiv.org/abs/2602.19316)  
 **代码**: 无（基于 USR 框架扩展）  
 **领域**: 音频语音  
-**关键词**: 统一语音识别, CTC, 伪标签, 音视频语音识别, 分布外鲁棒性
+**关键词**: 统一语音识别, CTC, 伪标签, 音视频语音识别, 分布外鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/](https://papernotes.org/ICLR2026/audio_speech/pay_attention_to_ctc_fast_and_robust_pseudo-labelling_for_unified_speech_recogni/)  
 
 ## 一句话总结
 

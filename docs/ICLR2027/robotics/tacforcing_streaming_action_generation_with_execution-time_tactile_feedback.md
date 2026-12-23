@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.25798](https://arxiv.org/abs/2608.25798)  
 **OpenReview**: [https://openreview.net/forum?id=DjKdO0glqv](https://openreview.net/forum?id=DjKdO0glqv)  
 **领域**: 机器人/具身智能  
-**关键词**: 触觉反馈, 流式动作生成, 视觉-语言-动作模型, 接触丰富操作, 流匹配
+**关键词**: 触觉反馈, 流式动作生成, 视觉-语言-动作模型, 接触丰富操作, 流匹配  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/](https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/)  
 
 ## 一句话总结
 TacForcing 用分块渐进生成的流式动作专家与执行感知触觉注意力（EATA）替代传统整块同步生成的动作专家，无需独立高频反应控制器即可在动作块执行期间持续注入最新触觉反馈，在 UniVTAC 仿真和双平台真机接触丰富操作任务上分别达到 65% 和 66% 的平均成功率（较最强基线提升 6 和 15 个百分点）。

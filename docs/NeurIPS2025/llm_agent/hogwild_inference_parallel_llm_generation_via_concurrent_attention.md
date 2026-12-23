@@ -13,13 +13,17 @@ tags:
   - "LLM加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hogwild! Inference: Parallel LLM Generation via Concurrent Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06261](https://arxiv.org/abs/2504.06261)  
 **代码**: [https://github.com/eqimp/hogwild_llm](https://github.com/eqimp/hogwild_llm)  
 **领域**: LLM Agent  
-**关键词**: 并行推理, 共享KV缓存, 协作推理, RoPE位置编码, LLM加速
+**关键词**: 并行推理, 共享KV缓存, 协作推理, RoPE位置编码, LLM加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/](https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/)  
 
 ## 一句话总结
 提出 Hogwild! Inference——一种无需预定义协作框架的并行 LLM 推理协议，多个 LLM 实例通过共享的并发 KV 缓存实时同步，利用 RoPE 位置编码避免重计算，在数学推理和编程任务上以更少的串行步骤达到更高精度。

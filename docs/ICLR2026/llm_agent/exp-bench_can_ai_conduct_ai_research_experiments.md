@@ -13,12 +13,16 @@ tags:
   - "可执行性验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXP-Bench: Can AI Conduct AI Research Experiments?
 
 **会议**: ICLR 2026  
 **代码**: [Just-Curieous/Curie/benchmark/exp_bench](https://github.com/Just-Curieous/Curie/tree/main/benchmark/exp_bench)  
 **领域**: LLM Agent / AI 科研自动化 / Benchmark  
 **关键词**: 端到端实验、研究 Agent、半自动数据构建、合取评测、可执行性验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/](https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/)  
 
 ## 一句话总结
 EXP-Bench 从 51 篇 NeurIPS/ICLR 2024 顶会论文及其开源代码里半自动抽取出 461 个"完整 AI 研究实验"任务，逼着 Agent 走完"提假设→设计实验→写代码→真跑→下结论"全流程，结果发现当下最强 Agent 完整跑通可执行实验的成功率仅 **0.5%**。

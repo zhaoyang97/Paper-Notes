@@ -13,13 +13,17 @@ tags:
   - "代数几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLMP -- Point-Line Minimal Problems for Projective SfM
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.04351](https://arxiv.org/abs/2503.04351)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 最小问题, SfM, 点线配置, 射影重建, 代数几何
+**关键词**: 最小问题, SfM, 点线配置, 射影重建, 代数几何  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/](https://papernotes.org/ICCV2025/localization_slam/plmp_-_point-line_minimal_problems_for_projective_sfm/)  
 
 ## 一句话总结
 

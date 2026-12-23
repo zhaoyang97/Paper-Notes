@@ -13,12 +13,16 @@ tags:
   - "跨粒度一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MG-RWKV: Multi-Grained Context-Aware RWKV for Temporal Forgery Localization
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00902](https://arxiv.org/abs/2607.00902)  
 **领域**: 多媒体安全 / 视频理解  
-**关键词**: 时序伪造定位、RWKV、多粒度混合专家、双向递归建模、跨粒度一致性
+**关键词**: 时序伪造定位、RWKV、多粒度混合专家、双向递归建模、跨粒度一致性  
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/](https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/)  
 
 ## 一句话总结
 MG-RWKV 提出基于 RWKV 线性复杂度递归架构的时序伪造定位（TFL）框架，通过双向 RWKV 捕获全局时序上下文、多粒度混合专家（MG-MoE）自适应选择显式时间感受野、以及跨粒度一致性约束（CGC）消除多尺度特征间的矛盾预测，在 Lav-DF、TVIL、Psynd、AV-Deepfake1M 四个基准上全面超越此前 SOTA，同时保持 O(T) 线性复杂度，推理仅需 73.4ms。

@@ -13,13 +13,17 @@ tags:
   - "双路径编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobustVisRAG: Causality-Aware Vision-Based Retrieval-Augmented Generation under Visual Degradations
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22013](https://arxiv.org/abs/2602.22013)  
 **代码**: [https://robustvisrag.github.io/](https://robustvisrag.github.io/)  
 **领域**: 信息检索  
-**关键词**: VisRAG, 鲁棒性, 因果推理, 视觉退化, 双路径编码
+**关键词**: VisRAG, 鲁棒性, 因果推理, 视觉退化, 双路径编码  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/](https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/)  
 
 ## 一句话总结
 提出 RobustVisRAG，一个因果引导的双路径框架，通过非因果路径捕获退化信号、因果路径学习纯净语义来解耦 VisRAG 中的语义-退化纠缠，在真实世界退化条件下检索、生成和端到端性能分别提升 7.35%、6.35% 和 12.40%，同时保持干净数据上的性能。

@@ -13,13 +13,17 @@ tags:
   - "模型合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composable Sparse Subnetworks via Maximum-Entropy Principle
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IHwx5ioIP2](https://openreview.net/forum?id=IHwx5ioIP2)  
 **代码**: https://github.com/FrancescoCaso/Composable-Sparse-Subnetworks-MaxEnt  
 **领域**: 机制可解释性 / 模块化网络 / 模型合并  
-**关键词**: 最大熵原理, 功能模块, 稀疏子网络, 迭代幅值剪枝, 模型合并
+**关键词**: 最大熵原理, 功能模块, 稀疏子网络, 迭代幅值剪枝, 模型合并  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/](https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/)  
 
 ## 一句话总结
 作者用一个基于 KL 散度的"最大熵损失"把神经网络训练成只认识指定类别、对其他类别故意保持均匀不确定的稀疏子网络（功能模块），再通过权重相加或 logit 平均把这些专家模块组合回一个通才模型，从而把"先学纠缠表示、再事后探针解释"的范式反过来，做成"按设计就模块化、按设计就可解释"。

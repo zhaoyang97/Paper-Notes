@@ -13,13 +13,17 @@ tags:
   - "vision foundation model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy-FDA: Proxy-based Feature Distribution Alignment for Fine-tuning Vision Foundation Models without Forgetting
 
 **会议**: ICML 2025  
 **arXiv**: [2505.24088](https://arxiv.org/abs/2505.24088)  
 **代码**: 待确认  
 **领域**: 自监督学习  
-**关键词**: robust fine-tuning, concept forgetting, feature distribution alignment, proxy learning, vision foundation model
+**关键词**: robust fine-tuning, concept forgetting, feature distribution alignment, proxy learning, vision foundation model  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/](https://papernotes.org/ICML2025/self_supervised/proxy-fda_proxy-based_feature_distribution_alignment_for_fine-tuning_vision_foun/)  
 
 ## 一句话总结
 

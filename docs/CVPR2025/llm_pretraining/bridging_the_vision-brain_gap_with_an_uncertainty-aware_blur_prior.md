@@ -13,13 +13,17 @@ tags:
   - "视觉-脑域差距"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.04207](https://arxiv.org/abs/2503.04207)  
 **代码**: [https://github.com/](https://github.com/) (待公开)  
 **领域**: LLM预训练  
-**关键词**: 脑信号解码, EEG, 不确定性感知, 模糊先验, 视觉-脑域差距
+**关键词**: 脑信号解码, EEG, 不确定性感知, 模糊先验, 视觉-脑域差距  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/](https://papernotes.org/CVPR2025/llm_pretraining/bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/)  
 
 ## 一句话总结
 

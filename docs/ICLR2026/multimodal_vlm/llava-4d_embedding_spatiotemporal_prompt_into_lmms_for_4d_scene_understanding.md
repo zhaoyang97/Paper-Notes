@@ -14,6 +14,9 @@ tags:
   - "动态物体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-4D: Embedding SpatioTemporal Prompt into LMMs for 4D Scene Understanding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/hyzhouboy/LLaVA-4D](https://github.com/hyzhouboy/LLaVA-4D)  
 **领域**: 多模态大模型 / 4D 场景理解  
 **关键词**: LMM, 4D 场景理解, 时空 prompt, 时空解耦, 多视角视频, 动态物体  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/)  
 
 ## 一句话总结
 LLaVA-4D 把"3D 位置 + 1D 时间"编码成动态感知的 4D 坐标作为时空 prompt，并把视觉特征解耦成空间/时间分量后与之交叉注意力融合，让大多模态模型第一次能同时理解静态背景和随时间运动的动态物体。

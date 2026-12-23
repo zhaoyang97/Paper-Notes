@@ -13,6 +13,9 @@ tags:
   - "LLM对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Reasoning for Steerable Pluralistic Value Alignment of Large Language Models
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果推理  
 **关键词**: 价值对齐, 反事实推理, 结构因果模型, 多元价值观, LLM对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/](https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/)  
 
 ## 一句话总结
 

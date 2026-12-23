@@ -14,13 +14,17 @@ tags:
   - "hybrid monitor"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT Red-Handed: Stress Testing Chain-of-Thought Monitoring
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23575](https://arxiv.org/abs/2505.23575)  
 **代码**: 基于 Inspect AI 框架  
 **领域**: LLM推理  
-**关键词**: CoT monitoring, AI control, red teaming, trusted monitoring, deceptive alignment, hybrid monitor
+**关键词**: CoT monitoring, AI control, red teaming, trusted monitoring, deceptive alignment, hybrid monitor  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/](https://papernotes.org/NeurIPS2025/llm_reasoning/cot_redhanded_stress_testing_chainofthought_monitoring/)  
 
 ## 一句话总结
 在 AI Control 框架下系统评估了 Chain-of-Thought 监控的有效性：发现 CoT 监控在检测微妙破坏行为上比仅监控 action 更有效（+10pp），但在检测明显破坏行为时反而更差（-25pp，因为推理中的伪合理化会欺骗监控），提出 hybrid 监控协议（独立评分 CoT 和 action 后加权）在所有场景下一致优于两种单一监控，检测率提升 2 倍。

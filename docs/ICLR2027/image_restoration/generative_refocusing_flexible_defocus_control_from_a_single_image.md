@@ -13,6 +13,9 @@ tags:
   - "光圈形状控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Refocusing: Flexible Defocus Control from a Single Image
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=zEc0veD3LJ](https://openreview.net/forum?id=zEc0veD3LJ)  
 **论文**: [Project Page](https://generative-refocusing.github.io/)  
 **领域**: 图像恢复  
-**关键词**: 单图重对焦, 离焦去模糊, 散景合成, 扩散模型, 光圈形状控制
+**关键词**: 单图重对焦, 离焦去模糊, 散景合成, 扩散模型, 光圈形状控制  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/](https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/)  
 
 ## 一句话总结
 本文提出两阶段扩散框架 Generative Refocusing（GenRefocus），将单图重对焦解耦为全清晰去模糊（DeblurNet）与可控散景合成（BokehNet），并通过补全真实散景数据集的缺失监督信号，在去模糊、散景合成和重对焦基准上全面领先，同时支持自定义光圈形状编辑。

@@ -13,6 +13,9 @@ tags:
   - "软件工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=hjaYclWRk0](https://openreview.net/forum?id=hjaYclWRk0)  
 **代码**: 待开源  
 **领域**: 代码智能  
-**关键词**: 代码智能体, 激活引导, 智能体漂移, 表征工程, 软件工程
+**关键词**: 代码智能体, 激活引导, 智能体漂移, 表征工程, 软件工程  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/](https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/)  
 
 ## 一句话总结
 针对长轨迹代码智能体易陷入“重复推导已知信息（过度思考）”与“盲目调用工具检索多余信息（过度行动）”的漂移失效，TACT在测试期将推理-动作边界处的隐层激活投影至正交化的漂移表征轴，无需重训练或提示词修改即可自适应拉回校准区域，在SWE-bench Verified上取得最高+5.8个百分点的修复率提升并减少最多26%的执行步数。

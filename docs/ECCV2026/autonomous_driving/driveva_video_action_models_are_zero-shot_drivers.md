@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveVA: Video Action Models are Zero-Shot Drivers
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.04198](https://arxiv.org/abs/2604.04198)  
 **代码**: 无  
 **领域**: 自动驾驶 / 世界模型  
-**关键词**: 视频动作模型, 端到端自动驾驶, 世界模型, 零样本泛化, 流匹配
+**关键词**: 视频动作模型, 端到端自动驾驶, 世界模型, 零样本泛化, 流匹配  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/](https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/)  
 
 ## 一句话总结
 DriveVA 提出一种统一的视频-动作世界模型，将未来视频预测与轨迹规划放在同一个 DiT 扩散生成过程中联合解码，利用大规模视频生成模型（Wan2.2-TI2V-5B）的时空先验实现强零样本跨域泛化，在 NAVSIM 上达到 90.9 PDMS，并在 nuScenes 和 Bench2Drive 上分别降低 78.9% 和 52.5% 的平均 L2 误差与 83.3% 和 52.4% 的碰撞率。

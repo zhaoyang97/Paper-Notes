@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoGazeVQA: Egocentric Gaze-Guided Video Question Answering Benchmark
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.07447](https://arxiv.org/abs/2509.07447)  
 **代码**: [https://taiyi98.github.io/projects/EgoGazeVQA](https://taiyi98.github.io/projects/EgoGazeVQA)  
 **领域**: 视频理解  
-**关键词**: 第一人称视频, 注视引导, 视频问答, 用户意图理解, 多模态大模型
+**关键词**: 第一人称视频, 注视引导, 视频问答, 用户意图理解, 多模态大模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/](https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/)  
 
 ## 一句话总结
 提出 EgoGazeVQA，首个融合用户眼动注视数据的第一人称视频问答基准，通过注视引导的提示策略（文本/视觉/显著性图）显著提升 MLLM 对用户意图的理解能力，Gaze Salience Map 策略最高可将 MiniCPM-o 的准确率从35.9%提升至53.7%。

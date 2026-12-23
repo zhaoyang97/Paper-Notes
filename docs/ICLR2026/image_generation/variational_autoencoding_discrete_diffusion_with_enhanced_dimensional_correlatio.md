@@ -13,13 +13,17 @@ tags:
   - "维度相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Autoencoding Discrete Diffusion with Enhanced Dimensional Correlations Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yh7MV2V0ba](https://openreview.net/forum?id=yh7MV2V0ba)  
 **代码**: https://github.com/tyuxie/VADD  
 **领域**: 扩散模型 / 离散生成  
-**关键词**: 离散扩散, 掩码扩散模型, 变分自编码, 隐变量, 维度相关性
+**关键词**: 离散扩散, 掩码扩散模型, 变分自编码, 隐变量, 维度相关性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/](https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/)  
 
 ## 一句话总结
 针对掩码扩散模型（MDM）在少步采样时"各维度独立预测"导致样本崩坏的问题，本文提出 VADD：给去噪分布加一个高斯隐变量 $z$，用变分自编码（VAE）的方式联合训练去噪模型与识别模型，从而隐式建模维度间相关性——在保持 MDM 采样开销不变的前提下，把"几步出图/出文"的样本质量大幅拉高。

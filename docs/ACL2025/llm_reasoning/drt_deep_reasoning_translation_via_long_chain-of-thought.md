@@ -13,13 +13,17 @@ tags:
   - "隐喻翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRT: Deep Reasoning Translation via Long Chain-of-Thought
 
 **会议**: ACL 2025  
 **arXiv**: [2412.17498](https://arxiv.org/abs/2412.17498)  
 **代码**: [https://github.com/krystalan/DRT](https://github.com/krystalan/DRT) (有，含数据和模型)  
 **领域**: LLM推理  
-**关键词**: 机器翻译, Chain-of-Thought, 文学翻译, 多智能体, 隐喻翻译
+**关键词**: 机器翻译, Chain-of-Thought, 文学翻译, 多智能体, 隐喻翻译  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/](https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/)  
 
 ## 一句话总结
 将长 CoT 推理引入机器翻译，构建多智能体框架（翻译器→顾问→评估器）迭代精炼含比喻/隐喻的文学翻译，合成 22K 长思维翻译训练样本，训练的 DRT-14B 在文学翻译上超越 QwQ-32B 和 DeepSeek-R1-Distill-32B 等大模型。

@@ -13,13 +13,17 @@ tags:
   - "波动方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-Spectral Architectures for Causal Physics-Informed Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.04966](https://arxiv.org/abs/2509.04966)  
 **代码**: [https://github.com/arthur-bizzi/neusa](https://github.com/arthur-bizzi/neusa)  
 **领域**: 科学计算 / PDE求解  
-**关键词**: PINN, 谱方法, Neural ODE, 因果性, 波动方程
+**关键词**: PINN, 谱方法, Neural ODE, 因果性, 波动方程  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/](https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/)  
 
 ## 一句话总结
 NeuSA 将经典谱方法与 Neural ODE 结合，先将 PDE 投影到谱基（Fourier）上得到 ODE 系统，再用 NODE 学习动力学演化，从架构层面解决了传统 PINN 的谱偏差和因果性问题，在波动方程/Burgers方程/sine-Gordon方程上误差比 baseline 低 1-2 个数量级且训练更快。

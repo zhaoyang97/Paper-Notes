@@ -13,13 +13,17 @@ tags:
   - "时间步解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple-Then-Merge: Finetune Diffusion Models as Multi-Task Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.06664](https://arxiv.org/abs/2410.06664)  
 **代码**: [GitHub](https://github.com/qianli-ma/deme)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散模型微调, 多任务学习, 模型合并, 梯度冲突, 时间步解耦
+**关键词**: 扩散模型微调, 多任务学习, 模型合并, 梯度冲突, 时间步解耦  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/](https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/)  
 
 ## 一句话总结
 本文将扩散模型训练视为多任务学习问题，提出Decouple-then-Merge（DeMe）框架——先将时间步分组微调多个专用模型以消除梯度冲突，再通过参数空间合并回单一模型，在不增加推理开销的情况下显著提升生成质量。

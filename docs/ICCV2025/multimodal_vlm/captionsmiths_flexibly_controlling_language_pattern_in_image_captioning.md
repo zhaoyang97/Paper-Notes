@@ -13,13 +13,17 @@ tags:
   - "语言模式控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.01409](https://arxiv.org/abs/2507.01409)  
 **代码**: [https://github.com/omron-sinicx/captionsmiths](https://github.com/omron-sinicx/captionsmiths)  
 **领域**: Multimodal / VLM  
-**关键词**: 图像描述, 可控生成, 连续条件化, 视觉语言模型, 语言模式控制
+**关键词**: 图像描述, 可控生成, 连续条件化, 视觉语言模型, 语言模式控制  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/](https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/)  
 
 ## 一句话总结
 提出CaptionSmiths框架，通过连续标量插值（而非离散聚类）对图像描述的长度、描述性和词汇独特性三个属性进行滑块式灵活控制，在多数据集联合训练下实现比基线更精确的属性控制和更高的词汇对齐质量。

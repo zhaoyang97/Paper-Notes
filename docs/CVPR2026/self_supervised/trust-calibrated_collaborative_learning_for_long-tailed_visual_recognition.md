@@ -13,12 +13,16 @@ tags:
   - "共识纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust-calibrated Collaborative Learning for Long-Tailed Visual Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trust-calibrated_Collaborative_Learning_for_Long-Tailed_Visual_Recognition_CVPR_2026_paper.html)  
 **领域**: 长尾视觉识别 / 多专家协同学习  
-**关键词**: 长尾识别, 多专家模型, 互蒸馏, 信任校准, 共识纠错
+**关键词**: 长尾识别, 多专家模型, 互蒸馏, 信任校准, 共识纠错  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/](https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/)  
 
 ## 一句话总结
 针对长尾识别中多专家「互蒸馏」会把单个专家的错误扩散到全员（偏差传播）、甚至全员一起高置信度认错（错误固化）的问题，本文提出 TCL：用「知识质量门 + 尾类知识补偿」只让预测对的专家传播知识、并放大稀有正确知识，再用「共识纠错模块」检测并压制全员一致看错的高置信负类，把 CIFAR100-LT 的 Top-1 从 57.2% 提到 58.7%。

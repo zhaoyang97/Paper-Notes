@@ -13,13 +13,17 @@ tags:
   - "adversarial robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matrix-Free Two-to-Infinity and One-to-Two Norms Estimation
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04444](https://arxiv.org/abs/2508.04444)  
 **代码**: [github](https://github.com/fallnlove/TwoToInfinity)  
 **领域**: 安全  
-**关键词**: matrix norm estimation, two-to-infinity norm, Hutchinson estimator, Jacobian regularization, adversarial robustness
+**关键词**: matrix norm estimation, two-to-infinity norm, Hutchinson estimator, Jacobian regularization, adversarial robustness  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/](https://papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/)  
 
 ## 一句话总结
 

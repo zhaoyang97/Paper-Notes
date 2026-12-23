@@ -13,6 +13,9 @@ tags:
   - "语义-结构对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clustering as Reasoning: A $k$-Means Interpretation of Chain-of-Thought Graph Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Uncnbb/KCoT  
 **领域**: LLM推理  
 **关键词**: Chain-of-Thought, 图学习, $k$-means聚类, 文本属性图, 语义-结构对齐  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/](https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/)  
 
 ## 一句话总结
 本文揭示 Transformer 自注意力与 $k$-means 聚类的数学等价性，据此设计 KCoT 框架，将 CoT 推理显式拆解为"赋值-更新"两步语义过滤提示，并用 Condition-Net 动态融合拓扑先验与演化思维表示，在节点分类和链接预测上持续超越 SOTA。

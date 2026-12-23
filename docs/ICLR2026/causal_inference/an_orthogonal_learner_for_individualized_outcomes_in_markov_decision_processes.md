@@ -13,13 +13,17 @@ tags:
   - "离线策略评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.26429](https://arxiv.org/abs/2509.26429)  
 **代码**: [EmilJavurek/Orthogonal-Q-in-MDPs](https://github.com/EmilJavurek/Orthogonal-Q-in-MDPs)  
 **领域**: 因果推断  
-**关键词**: Q函数估计, 双重鲁棒, Neyman正交, 因果推断, 离线策略评估
+**关键词**: Q函数估计, 双重鲁棒, Neyman正交, 因果推断, 离线策略评估  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/](https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/)  
 
 ## 一句话总结
 

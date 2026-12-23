@@ -13,13 +13,17 @@ tags:
   - "运动能量引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Adaptive Masked Reconstruction for Self-Supervised Skeleton-Based Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Exploring_Adaptive_Masked_Reconstruction_for_Self-Supervised_Skeleton-Based_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/AshenOne1005/AMR  
 **领域**: 视频理解 / 自监督学习  
-**关键词**: 骨架动作识别, 掩码重建, 自监督预训练, 交叉注意力解码器, 运动能量引导
+**关键词**: 骨架动作识别, 掩码重建, 自监督预训练, 交叉注意力解码器, 运动能量引导  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/](https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/)  
 
 ## 一句话总结
 针对骨架掩码自编码器（MAE）训练慢、且对所有时空区域一视同仁的问题，AMR 用「解耦的交叉注意力解码器」实现「预测更少更大 patch」来大幅加速，再用「运动能量引导的焦点重建」把大 patch 重建的注意力压到高运动区域，在 NTU-60/120、PKU-II 上既快 8 倍又涨点，超过现有 SOTA。

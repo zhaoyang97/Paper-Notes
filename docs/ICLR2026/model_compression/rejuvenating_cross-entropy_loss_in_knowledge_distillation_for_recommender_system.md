@@ -14,13 +14,17 @@ tags:
   - "partial NDCG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rejuvenating Cross-Entropy Loss in Knowledge Distillation for Recommender Systems
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.20989](https://arxiv.org/abs/2509.20989)  
 **代码**: [GitHub](https://github.com/BDML-lab/RCE-KD)  
 **领域**: 推荐系统 / 知识蒸馏 / 模型压缩  
-**关键词**: knowledge distillation, cross-entropy, NDCG, recommender system, ranking, partial NDCG
+**关键词**: knowledge distillation, cross-entropy, NDCG, recommender system, ranking, partial NDCG  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/](https://papernotes.org/ICLR2026/model_compression/rejuvenating_cross-entropy_loss_in_knowledge_distillation_for_recommender_system/)  
 
 ## 一句话总结
 理论证明 CE 损失在推荐系统 KD 中最大化 NDCG 下界需满足"闭合性假设"（子集需包含学生 top 项目），但实际目标是蒸馏教师 top 项目的排序——两者冲突导致 vanilla CE 表现差。据此提出 RCE-KD：将教师 top-K 项目按是否在学生 top-K 中分两组，分别用精确 CE 和采样近似闭合性 CE，自适应融合权重随训练动态调整。

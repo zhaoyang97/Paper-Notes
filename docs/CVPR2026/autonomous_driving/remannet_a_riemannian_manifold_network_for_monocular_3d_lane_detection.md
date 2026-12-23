@@ -13,13 +13,17 @@ tags:
   - "几何一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReManNet: A Riemannian Manifold Network for Monocular 3D Lane Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hong_ReManNet_A_Riemannian_Manifold_Network_for_Monocular_3D_Lane_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/changehome717/ReManNet  
 **领域**: 自动驾驶 / 3D 车道线检测  
-**关键词**: 单目3D车道检测, 黎曼流形, SPD矩阵, 流形学习, 几何一致性
+**关键词**: 单目3D车道检测, 黎曼流形, SPD矩阵, 流形学习, 几何一致性  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/](https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/)  
 
 ## 一句话总结
 针对单目 3D 车道线检测中"2D→3D 抬升因缺乏几何不变量而崩塌（凹陷、鼓包、扭曲）"的痛点，提出"道路是 $\mathbb{R}^3$ 中光滑 2D 流形、车道是嵌入其上的 1D 子流形"的道路流形假设，把车道几何编码为对称正定（SPD）流形上的黎曼高斯描述子并门控融合进视觉特征，再配一个切片式 3D 隧道车道 IoU 损失，在 OpenLane 上 F1 比基线提升 +8.2%、比此前最优 +1.8%。

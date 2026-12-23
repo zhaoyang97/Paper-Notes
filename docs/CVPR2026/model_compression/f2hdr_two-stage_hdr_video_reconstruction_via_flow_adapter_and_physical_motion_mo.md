@@ -13,13 +13,17 @@ tags:
   - "两阶段重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F²HDR: Two-Stage HDR Video Reconstruction via Flow Adapter and Physical Motion Modeling
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.14920](https://arxiv.org/abs/2603.14920)  
 **代码**: [https://github.com/wei1895/F2HDR](https://github.com/wei1895/F2HDR)  
 **领域**: 模型压缩  
-**关键词**: HDR视频重建, 光流适配器, 物理运动建模, 交替曝光, 两阶段重建
+**关键词**: HDR视频重建, 光流适配器, 物理运动建模, 交替曝光, 两阶段重建  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/](https://papernotes.org/CVPR2026/model_compression/f2hdr_two-stage_hdr_video_reconstruction_via_flow_adapter_and_physical_motion_mo/)  
 
 ## 一句话总结
 提出 F²HDR，一个两阶段 HDR 视频重建框架，通过 Flow Adapter 将通用预训练光流适配到交替曝光场景以实现鲁棒对齐，并利用物理运动建模从光流中提取连续运动掩码来引导第二阶段的伪影消除，在真实 HDR 视频基准上达到 SOTA。

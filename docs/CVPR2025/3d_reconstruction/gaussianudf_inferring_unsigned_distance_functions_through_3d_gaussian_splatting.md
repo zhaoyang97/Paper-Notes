@@ -13,13 +13,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianUDF: Inferring Unsigned Distance Functions through 3D Gaussian Splatting
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19458](https://arxiv.org/abs/2503.19458)  
 **代码**: [https://lisj575.github.io/GaussianUDF/](https://lisj575.github.io/GaussianUDF/)  
 **领域**: 重建与渲染  
-**关键词**: 无符号距离函数, 3D高斯溅射, 开放曲面重建, 2D高斯, 自监督
+**关键词**: 无符号距离函数, 3D高斯溅射, 开放曲面重建, 2D高斯, 自监督  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/)  
 
 ## 一句话总结
 本文提出 GaussianUDF，通过将 2D 高斯平面贴合到曲面上，利用自监督和梯度推断为近场和远场分别提供无符号距离监督，首次在 3DGS 框架内高效推断连续 UDF，实现高质量开放曲面重建。

@@ -13,13 +13,17 @@ tags:
   - "MLLM诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Multi-Image Object Hallucination Benchmark
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Fine-Grained_Multi_Image_Object_Hallucination_Benchmark_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 幻觉评测  
-**关键词**: 物体幻觉, 多图推理, 评测基准, 对抗压力, MLLM诊断
+**关键词**: 物体幻觉, 多图推理, 评测基准, 对抗压力, MLLM诊断  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/](https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/)  
 
 ## 一句话总结
 MIOH 是首个面向**多图场景**的细粒度物体幻觉诊断基准，把"4 类物体任务 × 3 种多图推理模式"交叉出 26 种题型，再叠加"图像数量 / 感知难度 / 上下文偏置"三种可控对抗压力，对 29 个模型评测后发现即便 GPT-5、Gemini-2.5-Pro 的整体准确率也分别只有 63.1% / 64.4%，全场平均仅 36.1%，并定位出幻觉主要来自**跨图整合阶段**而非单纯感知失败。

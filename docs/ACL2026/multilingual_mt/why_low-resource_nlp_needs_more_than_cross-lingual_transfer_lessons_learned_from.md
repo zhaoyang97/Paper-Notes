@@ -13,13 +13,17 @@ tags:
   - "语言特定资源"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Low-Resource NLP Needs More Than Cross-Lingual Transfer: Lessons Learned from Luxembourgish
 
 **会议**: ACL2026  
 **arXiv**: [2605.10714](https://arxiv.org/abs/2605.10714)  
 **代码**: 无公开代码（观点与案例综合论文）  
 **领域**: 低资源多语种 NLP / 跨语言迁移  
-**关键词**: 低资源语言、跨语言迁移、卢森堡语、数据质量、语言特定资源
+**关键词**: 低资源语言、跨语言迁移、卢森堡语、数据质量、语言特定资源  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/](https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/)  
 
 ## 一句话总结
 本文以理论上很适合跨语言迁移的卢森堡语为“最好情况”案例，论证低资源 NLP 不能只依赖多语模型的自发迁移，而必须把跨语言脚手架和目标语言特定的数据清洗、资源建设、任务设计结合起来。

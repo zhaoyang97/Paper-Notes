@@ -13,13 +13,17 @@ tags:
   - "关联噪声"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Privacy-Utility Trade-off in Decentralized Federated Learning via f-Differential Privacy
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19934](https://arxiv.org/abs/2510.19934)  
 **代码**: [https://github.com/lx10077/PN-f-DP](https://github.com/lx10077/PN-f-DP)  
 **领域**: 安全  
-**关键词**: 去中心化联邦学习, f-差分隐私, 隐私放大, 随机游走, 关联噪声
+**关键词**: 去中心化联邦学习, f-差分隐私, 隐私放大, 随机游走, 关联噪声  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/)  
 
 ## 一句话总结
 提出基于 f-DP 框架的两种去中心化联邦学习隐私记账方法——PN-f-DP 和 Sec-f-LDP，通过更精细的假设检验隐私度量，一致性地获得比 Rényi DP 更紧的隐私界，从而在相同隐私保证下减少噪声注入、提升模型效用。

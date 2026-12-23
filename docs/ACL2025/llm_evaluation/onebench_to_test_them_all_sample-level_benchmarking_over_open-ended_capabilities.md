@@ -13,13 +13,17 @@ tags:
   - "个性化评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ONEBench to Test Them All: Sample-Level Benchmarking Over Open-Ended Capabilities
 
 **会议**: ACL 2025  
 **arXiv**: [2412.06745](https://arxiv.org/abs/2412.06745)  
 **代码**: [GitHub](https://github.com/open-psi/ONEBench)  
 **领域**: LLM评测  
-**关键词**: 基准评测, 模型排名, Plackett-Luce, 样本级评估, 个性化评测
+**关键词**: 基准评测, 模型排名, Plackett-Luce, 样本级评估, 个性化评测  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/](https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/)  
 
 ## 一句话总结
 

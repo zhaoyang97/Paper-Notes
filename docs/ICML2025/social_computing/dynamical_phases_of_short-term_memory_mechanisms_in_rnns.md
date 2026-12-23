@@ -13,13 +13,17 @@ tags:
   - "极限环"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamical Phases of Short-Term Memory Mechanisms in RNNs
 
 **会议**: ICML 2025  
 **arXiv**: [2502.17433](https://arxiv.org/abs/2502.17433)  
 **代码**: [https://github.com/fatihdinc/dynamical-phases-stm](https://github.com/fatihdinc/dynamical-phases-stm)  
 **领域**: 社会计算  
-**关键词**: 短时记忆, RNN, 动力学相变, 慢点流形, 极限环
+**关键词**: 短时记忆, RNN, 动力学相变, 慢点流形, 极限环  
+**网页版**: [https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/](https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/)  
 
 ## 一句话总结
 本文发现了支持RNN短时记忆的两种不同潜在动力学机制——慢点流形（slow-point manifolds）和极限环（limit cycles），通过解析 toy 模型推导出各自最大可学习率的幂律缩放定律（SP: beta 约4-5 vs LC: beta 约2-3），并通过训练约80,000个RNN进行了大规模实证验证。

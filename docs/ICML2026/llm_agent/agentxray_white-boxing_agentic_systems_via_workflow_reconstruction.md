@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentXRay: White-Boxing Agentic Systems via Workflow Reconstruction
 
 **会议**: ICML 2026  
 **arXiv**: [2602.05353](https://arxiv.org/abs/2602.05353)  
 **代码**: 论文未明确标注（无明确链接）  
 **领域**: LLM Agent / 可解释性 / 组合优化  
-**关键词**: Agentic Workflow Reconstruction, MCTS, Red-Black Pruning, 黑盒解释, 多智能体
+**关键词**: Agentic Workflow Reconstruction, MCTS, Red-Black Pruning, 黑盒解释, 多智能体  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/](https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/)  
 
 ## 一句话总结
 作者把"对黑盒 agent 系统反推一个等价白盒 workflow"作为新任务 AWR，用 MCTS 在 agent 原语序列空间中搜索，再配上一种基于评分动态着色的 Red-Black 剪枝来平衡深度与宽度，在五个真实领域上实现可解释的白盒重建。

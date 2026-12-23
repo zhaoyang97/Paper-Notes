@@ -14,13 +14,17 @@ tags:
   - "情境问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # g3D-LF: Generalizable 3D-Language Feature Fields for Embodied Tasks
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.17030](https://arxiv.org/abs/2411.17030)  
 **代码**: [MrZihan/g3D-LF](https://github.com/MrZihan/g3D-LF)  
 **领域**: 自动驾驶 / 具身智能  
-**关键词**: 3D特征场, 视觉-语言导航, 对比学习, BEV地图, 零样本物体导航, 情境问答
+**关键词**: 3D特征场, 视觉-语言导航, 对比学习, BEV地图, 零样本物体导航, 情境问答  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/](https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/)  
 
 ## 一句话总结
 

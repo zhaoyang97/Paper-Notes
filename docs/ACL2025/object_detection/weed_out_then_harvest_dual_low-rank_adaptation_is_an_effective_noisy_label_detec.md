@@ -13,13 +13,17 @@ tags:
   - "LLM fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weed Out, Then Harvest: Dual Low-Rank Adaptation is an Effective Noisy Label Detector for Noise-Robust Learning
 
 **会议**: ACL 2025  
 **arXiv**: [2510.10208](https://arxiv.org/abs/2510.10208)  
 **代码**: 无（论文未提供公开链接）  
 **领域**: 噪声标签学习/参数高效微调  
-**关键词**: noisy label learning, LoRA, sample selection, parameter-efficient fine-tuning, LLM fine-tuning
+**关键词**: noisy label learning, LoRA, sample selection, parameter-efficient fine-tuning, LLM fine-tuning  
+**网页版**: [https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/](https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/)  
 
 ## 一句话总结
 提出Delora框架，通过引入clean LoRA和noisy LoRA双模块构建噪声标签检测器，将样本选择与模型训练解耦，打破传统"小损失"方法中样本选择与训练互相影响的恶性循环。

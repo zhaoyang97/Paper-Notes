@@ -13,13 +13,17 @@ tags:
   - "高清大灯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDAS: Lighting-driven Dynamic Active Sensing for Nighttime Perception
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/de_Moreau_LiDAS_Lighting-driven_Dynamic_Active_Sensing_for_Nighttime_Perception_CVPR_2026_paper.html)  
 **代码**: 项目页 https://simondemoreau.github.io/LiDAS/  
 **领域**: 自动驾驶 / 夜间感知  
-**关键词**: 主动照明、夜间感知、闭环控制、可微重照明、高清大灯
+**关键词**: 主动照明、夜间感知、闭环控制、可微重照明、高清大灯  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/](https://papernotes.org/CVPR2026/autonomous_driving/lidas_lighting-driven_dynamic_active_sensing_for_nighttime_perception/)  
 
 ## 一句话总结
 LiDAS 把车辆的高清大灯当成一个"视觉执行器"，用一个学习到的照明策略网络在闭环里动态决定"把光打到哪里"，从而在不重训下游感知模型、甚至省电 40% 的前提下，让白天训练的检测/分割模型在夜间零样本可用（合成场景 +10.4% mAP50 / +6.8% mIoU，真车闭环 +18.7% mAP50 / +5.0% mIoU）。

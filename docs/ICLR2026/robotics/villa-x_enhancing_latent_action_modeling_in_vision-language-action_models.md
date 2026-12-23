@@ -13,13 +13,17 @@ tags:
   - "跨具身泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y5CaJb17Fn](https://openreview.net/forum?id=y5CaJb17Fn)  
 **代码**: 无（补充材料含源码）  
 **领域**: 机器人 / 具身智能 / Vision-Language-Action  
-**关键词**: 潜在动作, VLA 预训练, 本体接地, 联合扩散, 跨具身泛化
+**关键词**: 潜在动作, VLA 预训练, 本体接地, 联合扩散, 跨具身泛化  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/)  
 
 ## 一句话总结
 villa-X 给"潜在动作"建模做了两处升级——用一个本体前向动力学模型（proprio-FDM）把潜在动作接地到机器人物理状态，再用"潜在专家 + 机器人专家"的联合扩散把潜在动作真正喂给低层控制，让模型在 SIMPLER 仿真和两套真机（夹爪 + 灵巧手）上都拿到 SOTA，并能零样本迁移到没见过的具身与开放词汇符号。

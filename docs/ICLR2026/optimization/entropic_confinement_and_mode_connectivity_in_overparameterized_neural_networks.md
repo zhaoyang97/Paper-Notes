@@ -13,13 +13,17 @@ tags:
   - "过参数化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropic Confinement and Mode Connectivity in Overparameterized Neural Networks
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.06297](https://arxiv.org/abs/2512.06297)  
 **代码**: 无（论文承诺解盲后公开）  
 **领域**: 深度学习理论 / 优化  
-**关键词**: 损失景观, 模式连通性, 熵力, SGD动力学, 过参数化
+**关键词**: 损失景观, 模式连通性, 熵力, SGD动力学, 过参数化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/](https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/)  
 
 ## 一句话总结
 揭示了低损失路径上曲率的系统性增长会产生熵力屏障，即使路径能量平坦，SGD噪声也会将优化动力学约束在最小值附近的平坦区域，从而解释了"模式连通但动力学受限"的悖论。

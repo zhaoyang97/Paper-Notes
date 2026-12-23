@@ -13,6 +13,9 @@ tags:
   - "可控文本生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Paraphrasing: A Universal Attack for Humanizing AI-Generated Text
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **作者**: Yize Cheng, Vinu Sankar Sadasivan, Mehrdad Saberi, Shoumik Saha, Soheil Feizi (UMD)  
 **领域**: AI安全  
 **关键词**: AI文本检测, 对抗攻击, 文本改写, 水印绕过, 可控文本生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/](https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/)  
 
 ## 一句话总结
 

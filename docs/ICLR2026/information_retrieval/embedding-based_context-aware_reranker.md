@@ -13,13 +13,17 @@ tags:
   - "混合注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embedding-Based Context-Aware Reranker
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.13329](https://arxiv.org/abs/2510.13329)  
 **代码**: [GitHub](https://github.com/BorealisAI/EBCAR)  
 **领域**: 信息检索 / RAG 效率  
-**关键词**: 重排序, RAG, 嵌入检索, 跨段落推理, 混合注意力
+**关键词**: 重排序, RAG, 嵌入检索, 跨段落推理, 混合注意力  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/](https://papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/)  
 
 ## 一句话总结
 

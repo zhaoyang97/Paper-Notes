@@ -14,12 +14,16 @@ tags:
   - "credit assignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/GuoqingWang1/IGPO](https://github.com/GuoqingWang1/IGPO)  
 **领域**: 强化学习 / Agentic RL / 多轮搜索智能体  
 **关键词**: 信息增益、过程奖励、GRPO、多轮搜索智能体、稠密奖励、credit assignment  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/](https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/)  
 
 ## 一句话总结
 IGPO 把每一轮 agent-环境交互看作"逐步逼近真值"的过程，用模型自身对 ground-truth 的置信度增量当作轮级稠密奖励，无需外部奖励模型或蒙特卡洛估计，就缓解了多轮 RL 里 outcome 奖励稀疏导致的优势塌缩问题。

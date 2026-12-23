@@ -13,13 +13,17 @@ tags:
   - "消息传递"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdS-GNN - a Conformally Equivariant Graph Neural Network
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EIyvsL5Cue](https://openreview.net/forum?id=EIyvsL5Cue)  
 **代码**: 待确认  
 **领域**: 图学习 / 等变神经网络 / 几何深度学习  
-**关键词**: 共形对称性、等变 GNN、Anti-de Sitter 空间、AdS/CFT、消息传递
+**关键词**: 共形对称性、等变 GNN、Anti-de Sitter 空间、AdS/CFT、消息传递  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/](https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/)  
 
 ## 一句话总结
 这篇论文把点云从平直欧氏空间"抬升"到高一维的反德西特（AdS）空间，借助物理里 AdS 等距变换 ⇔ 边界共形变换的对应关系，构造出第一个对**完整共形群**（含平移、旋转、缩放，乃至非仿射的特殊共形变换）等变的图神经网络 AdS-GNN，并在超像素 MNIST、形状分割和 Ising 模型关联函数等任务上展现出更强的尺度泛化能力，还能从训练好的网络里直接读出共形维数这种物理上有意义的普适量。

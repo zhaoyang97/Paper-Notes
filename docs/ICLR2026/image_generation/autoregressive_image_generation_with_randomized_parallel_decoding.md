@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Image Generation with Randomized Parallel Decoding
 
 **会议**: ICLR 2026  
 **arXiv**: [2503.10568](https://arxiv.org/abs/2503.10568)  
 **代码**: [https://github.com/hp-l33/ARPG](https://github.com/hp-l33/ARPG)  
 **领域**: Image Generation  
-**关键词**: 自回归图像生成, 随机顺序建模, 并行解码, KV缓存, 可控生成
+**关键词**: 自回归图像生成, 随机顺序建模, 并行解码, KV缓存, 可控生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/](https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/)  
 
 ## 一句话总结
 本文提出 ARPG，一种基于"引导解码"框架的视觉自回归模型，通过将位置引导（query）与内容表示（key-value）解耦，实现了完全随机顺序的训练与生成，并支持高效并行解码——在ImageNet-1K 256×256上以64步达到1.94 FID，吞吐量提升20倍以上，内存消耗降低75%以上。

@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality in Video Diffusers is Separable from Denoising
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_Causality_in_Video_Diffusers_is_Separable_from_Denoising_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 自回归视频扩散, 因果注意力, 时序推理解耦, 编码器-解码器, 推理加速
+**关键词**: 自回归视频扩散, 因果注意力, 时序推理解耦, 编码器-解码器, 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/](https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/)  
 
 ## 一句话总结
 作者通过探针实验发现自回归视频扩散模型里的"时序因果推理"和"逐步去噪"其实是可分离的——浅层在去噪步间高度冗余、深层几乎只做帧内渲染，据此提出 SCD 架构：用一个每帧只跑一次的因果 Transformer 编码器做时序推理、用一个轻量逐帧扩散解码器做多步渲染，在保持生成质量的同时把每帧延迟降低 2–4×。

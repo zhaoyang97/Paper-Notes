@@ -13,13 +13,17 @@ tags:
   - "POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Action Transformer with Memory
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kByN4v0M3e](https://openreview.net/forum?id=kByN4v0M3e)  
 **代码**: https://sites.google.com/view/rate-model/  
 **领域**: 强化学习 / 离线RL  
-**关键词**: 离线强化学习, 决策 Transformer, 记忆机制, 段级循环, POMDP
+**关键词**: 离线强化学习, 决策 Transformer, 记忆机制, 段级循环, POMDP  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/](https://papernotes.org/ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory/)  
 
 ## 一句话总结
 RATE（带记忆的循环动作 Transformer）把轨迹切成定长段、用一组可学习的记忆嵌入在段间循环传递历史信息，并新增一个基于交叉注意力的「记忆保留阀」(MRV) 来控制每次更新该保留还是覆写哪些记忆，从而在 ViZDoom、T-Maze、Memory Maze、POPGym 等记忆密集型离线 RL 任务上大幅超越 Decision Transformer，同时在 Atari/MuJoCo 标准任务上保持竞争力。

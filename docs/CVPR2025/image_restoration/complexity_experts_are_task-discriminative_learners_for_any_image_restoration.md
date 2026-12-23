@@ -13,13 +13,17 @@ tags:
   - "稀疏计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity Experts are Task-Discriminative Learners for Any Image Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18466](https://arxiv.org/abs/2411.18466)  
 **代码**: [https://eduardzamfir.github.io/MoCE-IR/](https://eduardzamfir.github.io/MoCE-IR/)  
 **领域**: 图像修复 / 模型压缩  
-**关键词**: 全合一图像修复, 混合专家, 复杂度感知路由, 任务判别学习, 稀疏计算
+**关键词**: 全合一图像修复, 混合专家, 复杂度感知路由, 任务判别学习, 稀疏计算  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/](https://papernotes.org/CVPR2025/image_restoration/complexity_experts_are_task-discriminative_learners_for_any_image_restoration/)  
 
 ## 一句话总结
 提出 MoCE-IR，用具有不同计算复杂度和感受野大小的"复杂度专家"替代传统均匀 MoE 的统一架构，配合偏向低复杂度的弹簧式路由机制，意外地实现了任务判别性分配——不同退化类型自动路由到适当复杂度的专家，可在推理时跳过无关专家。

@@ -13,13 +13,17 @@ tags:
   - "分布混合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-Fusion: Token-Level Differentially Private Inference for Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WLK37mn0El](https://openreview.net/forum?id=WLK37mn0El)  
 **代码**: 有（GitHub 仓库 + PyPI 包 + 在线部署应用，论文中给出但未列具体 URL）  
 **领域**: LLM 安全 / 差分隐私推理  
-**关键词**: 差分隐私推理、token 级隐私、文档脱敏、Rényi 散度、分布混合
+**关键词**: 差分隐私推理、token 级隐私、文档脱敏、Rényi 散度、分布混合  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/)  
 
 ## 一句话总结
 DP-Fusion 在 LLM 推理时对每一个生成 token 提供可证明的 token 级差分隐私：把上下文拆成"公共版"和"逐组揭露敏感信息的私有版"分别前向，再用二分搜索找到一个混合权重 λ，让混合分布与公共分布的 Rényi 散度被卡在隐私预算内，从而在改写含 PII 的文档时既保证隐私又把困惑度做到比同类 DPI 方法低 6 倍。

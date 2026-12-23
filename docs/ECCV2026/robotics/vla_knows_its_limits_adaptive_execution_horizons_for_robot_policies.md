@@ -13,13 +13,17 @@ tags:
   - "测试时自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA Knows Its Limits: Adaptive Execution Horizons for Robot Policies
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.21445](https://arxiv.org/abs/2602.21445)  
 **代码**: 项目页有 video demo（论文未直接给出 GitHub）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、动作分块、执行步长、注意力汇聚、测试时自适应
+**关键词**: VLA、动作分块、执行步长、注意力汇聚、测试时自适应  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/](https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/)  
 
 ## 一句话总结
 本文发现 flow-based VLA 的执行步长（每个动作块里真正执行几步）存在一个「先升后降」的最优点，并揭示动作 self-attention 里的「首尾动作汇聚点」编码了模型的预测极限，据此提出 AutoHorizon——一种零训练、几乎零开销的测试时方法，为每个动作块动态估计执行步长。

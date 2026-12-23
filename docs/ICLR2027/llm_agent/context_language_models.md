@@ -13,6 +13,9 @@ tags:
   - "后缀缓存复用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/context_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/context_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Language Models
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=U1ObEVC4A7](https://openreview.net/forum?id=U1ObEVC4A7)  
 **代码**: [https://github.com/facebookresearch/context-language-models](https://github.com/facebookresearch/context-language-models)  
 **领域**: LLM Agent  
-**关键词**: 上下文管理, 长程智能体, 强化学习, 技能进化, 后缀缓存复用
+**关键词**: 上下文管理, 长程智能体, 强化学习, 技能进化, 后缀缓存复用  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/context_language_models/](https://papernotes.org/ICLR2027/llm_agent/context_language_models/)  
 
 ## 一句话总结
 本文提出 Context Language Models（CLM），将语言模型的实时上下文镜像为可由模型自由编辑的文件，并结合上下文技能进化、成功门控分步 GRPO 与后缀缓存复用（SCR），在深度研究、长程代码优化与多智能体协同任务上以更低计算开销超越人工设计的上下文管理框架。

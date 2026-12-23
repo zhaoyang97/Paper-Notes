@@ -13,13 +13,17 @@ tags:
   - "接触一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Physically Plausible Human-Object Interactions from Monocular Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.05359](https://arxiv.org/abs/2606.05359)  
 **代码**: https://dingbang777.github.io/RePHO/ (项目页)  
 **领域**: 人体理解  
-**关键词**: HOI重建, 单目视频, 物理仿真, 强化学习, 接触一致性
+**关键词**: HOI重建, 单目视频, 物理仿真, 强化学习, 接触一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/](https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/)  
 
 ## 一句话总结
 RePHO 把单目视频估出来的「视觉上还行、物理上漏洞百出」的人-物交互（HOI）序列，丢进物理仿真器里用强化学习策略重演一遍，靠「自适应采样 + 前后向双向传播 + 在线更新运动学目标」从极噪的初值里识别可靠帧并逐步扩散，最终输出无穿模、无漂浮、接触合理的物理一致 HOI 序列，在 BEHAVE / InterCap 上物理指标大幅领先。

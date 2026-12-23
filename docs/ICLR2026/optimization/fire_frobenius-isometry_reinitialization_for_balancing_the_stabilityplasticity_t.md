@@ -14,6 +14,9 @@ tags:
   - "continual learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://isaac7778.github.io/fire/](https://isaac7778.github.io/fire/)  
 **领域**: 持续学习 / 可塑性损失 / 权重重初始化  
 **关键词**: stability-plasticity tradeoff, loss of plasticity, reinitialization, dynamical isometry, Newton–Schulz, continual learning  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/](https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/)  
 
 ## 一句话总结
 FIRE 把"该把权重往回重置多少"这个长期靠手调的难题，重写成一个有闭式解的约束优化问题——在保持与旧权重最接近（最小化 Frobenius 误差）的前提下，把权重投影到正交（等距）流形上恢复可塑性，用 Newton–Schulz 迭代高效近似，几乎零调参地在视觉/语言/RL 三类持续学习任务上同时压过 naive 训练和标准重初始化方法。

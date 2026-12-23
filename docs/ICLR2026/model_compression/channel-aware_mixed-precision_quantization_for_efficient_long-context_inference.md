@@ -14,6 +14,9 @@ tags:
   - "Triton Kernel"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel-Aware Mixed-Precision Quantization for Efficient Long-Context Inference
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/cxiliao/ChanMix](https://github.com/cxiliao/ChanMix)  
 **领域**: 模型压缩 / KV Cache 量化 / 长上下文推理  
 **关键词**: KV Cache 压缩, 混合精度量化, 通道敏感度, 检索通道, 长上下文, Triton Kernel  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/](https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/)  
 
 ## 一句话总结
 ChanMix 发现 KV cache 不同**通道**的量化敏感度差异巨大——检索通道和离群通道脆弱、亚正常通道鲁棒，据此把比特按通道敏感度非均匀分配（检索 4 bit / 离群 3 bit / 正常 2 bit / 亚正常 1 bit），用自定义 Triton kernel 实现 8-bit 对齐打包，在 2-bit 平均预算下显著缓解长上下文检索的精度崩塌。

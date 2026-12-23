@@ -13,6 +13,9 @@ tags:
   - "自适应优化器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subliminal Learning Is Steering Vector Distillation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=HTU3jyiPs0](https://openreview.net/forum?id=HTU3jyiPs0)  
 **代码**: [https://github.com/agu18dec/steering-vector-distillation](https://github.com/agu18dec/steering-vector-distillation)  
 **领域**: 模型压缩  
-**关键词**: 潜意识学习, 转向向量蒸馏, 激活工程, 知识蒸馏, 自适应优化器
+**关键词**: 潜意识学习, 转向向量蒸馏, 激活工程, 知识蒸馏, 自适应优化器  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/](https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/)  
 
 ## 一句话总结
 本文揭示了大语言模型中“潜意识学习”（在语义无关数据上微调却继承教师偏好）的底层机理本质上是转向向量蒸馏，证明自适应优化器通过抑制离群梯度将残差流中的偏置方向刻印到了学生参数中。

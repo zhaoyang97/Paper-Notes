@@ -13,13 +13,17 @@ tags:
   - "剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Dataset Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24623](https://arxiv.org/abs/2505.24623)  
 **代码**: [https://github.com/Guang000/HDD](https://github.com/Guang000/HDD)  
 **领域**: 模型压缩  
-**关键词**: dataset distillation, hyperbolic space, distribution matching, Lorentz model, hierarchical pruning
+**关键词**: dataset distillation, hyperbolic space, distribution matching, Lorentz model, hierarchical pruning  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/](https://papernotes.org/NeurIPS2025/model_compression/hyperbolic_dataset_distillation/)  
 
 ## 一句话总结
 提出 HDD 方法，首次将双曲空间引入数据集蒸馏，通过在 Lorentz 双曲空间中匹配原始和合成数据的 Riemannian 质心来替代欧氏空间的分布匹配，利用双曲几何的层级加权特性让"更具代表性"的底层样本获得更高权重，在多个数据集上持续提升 DM/IDM 基线准确率。

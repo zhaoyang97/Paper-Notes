@@ -13,12 +13,16 @@ tags:
   - "代谢表型分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlucoFM: A Dual-Stream Foundation Model for Continuous Glucose Monitoring
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30865](https://arxiv.org/abs/2605.30865)  
 **领域**: 时间序列  
-**关键词**: 连续血糖监测 (CGM), 基础模型, 双流架构, 联合嵌入预测架构 (JEPA), 代谢表型分类
+**关键词**: 连续血糖监测 (CGM), 基础模型, 双流架构, 联合嵌入预测架构 (JEPA), 代谢表型分类  
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/](https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/)  
 
 ## 一句话总结
 GlucoFM 是一个面向连续血糖监测 (CGM) 的轻量化自监督基础模型，通过保留观测掩码将不规则数据对齐至 24 小时昼夜网格，采用可学习因果高斯滤波将血糖动态解耦为状态（慢变化趋势）与事件（短程波动）双流，并基于联合嵌入预测架构（JEPA）进行掩码上下文隐空间预测与时序动力学预测，在代谢表型分类与餐后血糖响应预测上全面超越现有通用时序模型及专用 CGM 基线。

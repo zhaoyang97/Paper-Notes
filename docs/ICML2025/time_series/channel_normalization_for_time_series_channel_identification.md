@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel Normalization for Time Series Channel Identification
 
 **会议**: ICML 2025  
 **arXiv**: [2506.00432](https://arxiv.org/abs/2506.00432)  
 **代码**: [https://github.com/seunghan96/CN](https://github.com/seunghan96/CN)  
 **领域**: 时间序列  
-**关键词**: 通道归一化, 通道可辨识性, 多变量时间序列预测, 仿射变换, 基础模型
+**关键词**: 通道归一化, 通道可辨识性, 多变量时间序列预测, 仿射变换, 基础模型  
+**网页版**: [https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/](https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/)  
 
 ## 一句话总结
 提出通道归一化（Channel Normalization, CN），通过为每个通道分配独立的仿射变换参数来增强时间序列模型的通道可辨识性（CID），并扩展出自适应版本 ACN（动态调整参数）和原型版本 PCN（支持未知/可变通道数），在多种时间序列模型上实现显著性能提升。

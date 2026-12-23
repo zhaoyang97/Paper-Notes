@@ -14,13 +14,17 @@ tags:
   - "归一化核回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINGS-X: Physics-Informed Normalized Gaussian Splatting with Axes Alignment for Efficient Super-Resolution of 4D Flow MRI
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11048](https://arxiv.org/abs/2511.11048)  
 **代码**: [GitHub](https://github.com/SpatialAILab/PINGS-X)  
 **领域**: 医学图像/4D流MRI超分辨率  
-**关键词**: 4D Flow MRI, 高斯溅射, 物理信息学习, 超分辨率, Navier-Stokes方程, 归一化核回归
+**关键词**: 4D Flow MRI, 高斯溅射, 物理信息学习, 超分辨率, Navier-Stokes方程, 归一化核回归  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/](https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/)  
 
 ## 一句话总结
 

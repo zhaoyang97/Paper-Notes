@@ -13,12 +13,16 @@ tags:
   - "Q-Former"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMBridge: Enhancing Gesture Generalization from EMG Signals Through Cross-modal Representation Learning
 
 **会议**: ICLR 2026  
 **代码**: 无  
 **领域**: 人体理解 / 手势识别 / 可穿戴设备  
-**关键词**: 表面肌电信号、跨模态表示学习、手势识别、零样本泛化、Q-Former
+**关键词**: 表面肌电信号、跨模态表示学习、手势识别、零样本泛化、Q-Former  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/](https://papernotes.org/ICLR2026/human_understanding/embridge_enhancing_gesture_generalization_from_emg_signals_through_cross-modal_r/)  
 
 ## 一句话总结
 EMBridge 提出以手部姿态作为高质量锚点，通过 Q-Former + 掩码姿态重建损失 + 社区感知软对比学习三重机制，将噪声 sEMG 信号的表示空间向语义结构化的姿态空间对齐，首次在可穿戴设备上实现 EMG 零样本手势分类。

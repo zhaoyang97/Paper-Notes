@@ -13,13 +13,17 @@ tags:
   - "高概率收敛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed
 
 **会议**: ICML 2025  
 **arXiv**: [2406.04443](https://arxiv.org/abs/2406.04443)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 梯度裁剪, Adam, AdaGrad, 重尾噪声, 高概率收敛
+**关键词**: 梯度裁剪, Adam, AdaGrad, 重尾噪声, 高概率收敛  
+**网页版**: [https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/](https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/)  
 
 ## 一句话总结
 证明了 AdaGrad/Adam 在重尾噪声下的高概率收敛可能很差（依赖置信水平的多项式），并证明梯度裁剪可以修复这个问题——Clip-AdaGrad-Norm 和 Clip-Adam-Norm 在重尾噪声下实现了对置信水平的对数多项式依赖的高概率收敛界，扩展到延迟步长版本。

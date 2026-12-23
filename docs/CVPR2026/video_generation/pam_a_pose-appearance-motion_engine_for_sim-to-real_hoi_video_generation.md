@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAM: A Pose-Appearance-Motion Engine for Sim-to-Real HOI Video Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22193](https://arxiv.org/abs/2603.22193)  
 **代码**: [https://gasaiyu.github.io/PAM.github.io/](https://gasaiyu.github.io/PAM.github.io/)  
 **领域**: 视频生成  
-**关键词**: 手物交互, sim-to-real, 可控视频生成, 扩散模型, 数据增强
+**关键词**: 手物交互, sim-to-real, 可控视频生成, 扩散模型, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/](https://papernotes.org/CVPR2026/video_generation/pam_a_pose-appearance-motion_engine_for_sim-to-real_hoi_video_generation/)  
 
 ## 一句话总结
 提出PAM——首个仅需初始/目标手部姿态和物体几何即可生成逼真手物交互视频的引擎，通过解耦姿态生成、外观生成和运动生成三阶段，在DexYCB上FVD 29.13（vs InterDyn 38.83）、MPJPE 19.37mm（vs CosHand 30.05mm），生成的合成数据还能有效增强下游手部姿态估计任务。

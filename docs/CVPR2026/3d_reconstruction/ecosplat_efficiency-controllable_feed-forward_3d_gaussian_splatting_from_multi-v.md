@@ -13,6 +13,9 @@ tags:
   - "多视图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoSplat: Efficiency-controllable Feed-forward 3D Gaussian Splatting from Multi-view Images
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目页](https://kaist-viclab.github.io/ecosplat-site/)（代码待发布）  
 **领域**: 重建与渲染  
 **关键词**: 前馈式3DGS, 新视角合成, 高斯数量可控, 重要性排序, 多视图重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/](https://papernotes.org/CVPR2026/3d_reconstruction/ecosplat_efficiency-controllable_feed-forward_3d_gaussian_splatting_from_multi-v/)  
 
 ## 一句话总结
 EcoSplat 是首个"数量可控"的前馈式 3D 高斯泼溅框架：推理时给定任意目标基元数 K，它就能一次前馈地从多视图图像里挑出最重要的 K 个高斯来渲染，在 RE10K 24 视图、压到 5% 基元的极端约束下仍拿到 24.7 PSNR，远超只能靠阈值剪枝的现有前馈方法。

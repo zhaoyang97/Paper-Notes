@@ -13,13 +13,17 @@ tags:
   - "算力自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overtone: Cyclic Patch Modulation for Clean, Efficient, and Flexible Physics Emulators
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=itUo64aUeK](https://openreview.net/forum?id=itUo64aUeK)  
 **代码**: https://github.com/payelmuk150/patch-modulator  
 **领域**: 神经 PDE 代理 / 科学机器学习 / Vision Transformer  
-**关键词**: PDE 代理模型, patch 分块, 自回归 rollout, 谐波伪影, 算力自适应
+**关键词**: PDE 代理模型, patch 分块, 自回归 rollout, 谐波伪影, 算力自适应  
+**网页版**: [https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/](https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/)  
 
 ## 一句话总结
 针对 ViT 类 PDE 代理模型「固定 patch 尺寸导致谐波误差累积、且算力一旦训完就锁死」的两个老问题，本文提出 Overtone：在自回归推理时**周期性地切换 patch/stride 尺寸**，把误差从单一谐波频率打散到整个频谱，从而在不重训的前提下让长程 rollout 误差最多降低 40%，并让同一个模型在推理时自由权衡精度与速度。

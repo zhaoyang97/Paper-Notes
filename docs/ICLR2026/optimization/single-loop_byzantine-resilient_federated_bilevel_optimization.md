@@ -13,13 +13,17 @@ tags:
   - "鲁棒聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Loop Byzantine-Resilient Federated Bilevel Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzaE6Dcz1C](https://openreview.net/forum?id=AzaE6Dcz1C)  
 **代码**: 无  
 **领域**: 联邦双层优化 / 拜占庭鲁棒优化  
-**关键词**: 联邦双层优化, 拜占庭鲁棒性, 单循环算法, 超梯度估计, 鲁棒聚合
+**关键词**: 联邦双层优化, 拜占庭鲁棒性, 单循环算法, 超梯度估计, 鲁棒聚合  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/](https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/)  
 
 ## 一句话总结
 这篇论文研究有拜占庭客户端时的联邦双层优化，先给出由上下层异质性共同决定的渐近误差下界，再提出单循环算法 BR-FedBi 及 Momentum/PAGE 变体，用辅助变量估计超梯度并结合鲁棒聚合，在理论上达到最优拜占庭鲁棒性或最优样本复杂度，实验上明显优于需要子循环的 BILANTINE。

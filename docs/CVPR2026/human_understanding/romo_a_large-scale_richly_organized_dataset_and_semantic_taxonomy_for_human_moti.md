@@ -13,13 +13,17 @@ tags:
   - "文本到动作生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoMo: A Large-Scale, Richly Organized Dataset and Semantic Taxonomy for Human Motion Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RoMo_A_Large-Scale_Richly_Organized_Dataset_and_Semantic_Taxonomy_for_CVPR_2026_paper.html)  
 **代码**: https://davidzhang73.github.io/romo-website （项目页）  
 **领域**: 人体理解 / 人体动作生成  
-**关键词**: 人体动作数据集, 语义分类体系, 动态分数, 自适应过滤, 文本到动作生成
+**关键词**: 人体动作数据集, 语义分类体系, 动态分数, 自适应过滤, 文本到动作生成  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/](https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/)  
 
 ## 一句话总结
 针对 3D 人体动作生成长期受困于"小而干净的动捕集"与"大而嘈杂的野外集"二选一的窘境，RoMo 用一套**分类体系感知的自适应过滤管线**从 12.5 万小时网络视频里只蒸馏出约 1% 的高质量动作，构建出 82 万段、约 1238 小时、每段 5 条富文本描述并按"类别→子类别→原子动作"三级分类体系组织的大规模数据集，并配套 Motion Toolbox 统一评测，使训练模型在保真度、多样性和细粒度文本理解上达到 SOTA。

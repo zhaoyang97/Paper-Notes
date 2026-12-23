@@ -13,13 +13,17 @@ tags:
   - "事件定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIL: Similarity-Aware Guidance and Inter-Caption Augmentation-based Learning for Weakly-Supervised Dense Video Captioning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.05437](https://arxiv.org/abs/2603.05437)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 弱监督密集视频描述, 跨模态对齐, LLM数据增强, 高斯掩码, 事件定位
+**关键词**: 弱监督密集视频描述, 跨模态对齐, LLM数据增强, 高斯掩码, 事件定位  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/](https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/)  
 
 ## 一句话总结
 提出 SAIL，通过跨模态相似度引导的语义感知掩码生成和 LLM 合成字幕的辅助监督，在仅有字幕标注（无时间边界）的弱监督设置下，在 ActivityNet 和 YouCook2 上实现密集视频描述和事件定位的双 SOTA。

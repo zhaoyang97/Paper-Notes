@@ -14,6 +14,9 @@ tags:
   - "AI 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidence for Limited Metacognition in LLMs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 公开（论文称 source code publicly available on GitHub）  
 **领域**: 可解释性 / LLM 自我认知（metacognition / introspection）  
 **关键词**: 元认知, 内省, 自我建模, 置信度信号, 模型自我意识, AI 安全  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/](https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/)  
 
 ## 一句话总结
 作者借鉴动物行为学中"不靠自述、只看行为"的元认知测量范式，设计了 Delegate Game（委托游戏，测"知道自己会不会"）和 Second Chance Game（二次机会游戏，测"知道自己会答什么"）两套实验，证明 2024 年以来的前沿 LLM 确实具备**有限的、依赖语境的、与人类不同质**的元认知能力——能感知并利用内部置信度信号，但用得既弱又不稳。

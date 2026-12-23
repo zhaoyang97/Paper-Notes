@@ -14,13 +14,17 @@ tags:
   - "形式语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability Distributions Computed by Autoregressive Transformers
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gZIcyx1tQY](https://openreview.net/forum?id=gZIcyx1tQY)  
 **代码**: 待确认  
 **领域**: 学习理论 / Transformer 表达力  
-**关键词**: Transformer 表达力, 自回归语言模型, 加权自动机, 线性时序逻辑, 形式语言
+**关键词**: Transformer 表达力, 自回归语言模型, 加权自动机, 线性时序逻辑, 形式语言  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/](https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/)  
 
 ## 一句话总结
 这篇论文把 Transformer 表达力研究从"分类器"（接受/拒绝整串）的传统设定，扩展到它实际被使用的"自回归概率语言模型"设定，证明了「自回归」与「实数权重（概率）」这两个改动会改变甚至打破已有的等价结论——有时让 Transformer 变强，有时让分类器与自回归彼此不可比。

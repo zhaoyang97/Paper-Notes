@@ -13,6 +13,9 @@ tags:
   - "自适应对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGO: Adaptive Grounding for Open World 3D Occupancy Prediction
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/EdwardLeeLPZ/AGO](https://github.com/EdwardLeeLPZ/AGO)  
 **领域**: 自动驾驶 / 3D占位预测 / 开放世界  
 **关键词**: 3D占位预测, 开放世界, VLM知识蒸馏, 自监督, 自适应对齐  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/](https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/)  
 
 ## 一句话总结
 提出AGO框架，通过噪声增强的接地训练(grounding training)处理已知类别 + 模态适配器的自适应对齐处理未知类别，并用基于信息熵的开放世界识别器在推理时动态选择最佳特征，在Occ3D-nuScenes自监督基准上超越VEON 4.09 mIoU，同时具备开放世界零样本/少样本迁移能力。

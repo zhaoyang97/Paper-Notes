@@ -13,13 +13,17 @@ tags:
   - "诊断驱动精化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefineStat: Efficient Exploration for Probabilistic Program Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SAl337ZX5d](https://openreview.net/forum?id=SAl337ZX5d)  
 **代码**: https://github.com/structuredllm/RefineStat  
 **领域**: 代码智能 / 程序合成  
-**关键词**: 概率程序合成、约束解码、贝叶斯工作流、小语言模型、诊断驱动精化
+**关键词**: 概率程序合成、约束解码、贝叶斯工作流、小语言模型、诊断驱动精化  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/](https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/)  
 
 ## 一句话总结
 RefineStat 让 7~8B 的小语言模型也能可靠地合成概率程序（PyMC/NumPyro）：它在生成阶段用语义约束解码逐片段剪掉非法分布/参数，在精化阶段用贝叶斯诊断指标回溯重采样先验或似然，使得单个开源小模型产出的程序在统计可靠性上能追平甚至超过 GPT-4 / OpenAI o3 等闭源大模型。

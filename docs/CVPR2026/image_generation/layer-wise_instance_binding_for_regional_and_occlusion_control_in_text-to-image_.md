@@ -13,13 +13,17 @@ tags:
   - "联合注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-wise Instance Binding for Regional and Occlusion Control in Text-to-Image Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Layer-wise_Instance_Binding_for_Regional_and_Occlusion_Control_in_Text-to-Image_CVPR_2026_paper.html)  
 **代码**: 项目页 https://littlefatshiba.github.io/layerbind-page  
 **领域**: 扩散模型 / 文生图 / 区域布局控制  
-**关键词**: 区域布局控制, 遮挡控制, Diffusion Transformer, 免训练, 联合注意力
+**关键词**: 区域布局控制, 遮挡控制, Diffusion Transformer, 免训练, 联合注意力  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/](https://papernotes.org/CVPR2026/image_generation/layer-wise_instance_binding_for_regional_and_occlusion_control_in_text-to-image_/)  
 
 ## 一句话总结
 LayerBind 提出一种**免训练、即插即用**的策略，把文生图 DiT（FLUX、SD3.5）的每个区域实例当作独立"图层"，先在去噪早期利用联合注意力的上下文共享机制并行初始化各实例分支、再按图层顺序融合确立布局与遮挡，随后用逐层注意力增强和"层透明度调度器"精修细节，从而在不损画质的前提下实现精确的区域控制和遮挡顺序控制，并天然支持可编辑生成。

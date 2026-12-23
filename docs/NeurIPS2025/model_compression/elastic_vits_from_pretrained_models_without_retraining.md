@@ -13,13 +13,17 @@ tags:
   - "自监督重要性评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic ViTs from Pretrained Models without Retraining
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17700](https://arxiv.org/abs/2510.17700)  
 **代码**: [elastic.ashita.nl](https://elastic.ashita.nl/)  
 **领域**: 模型压缩 / 结构化剪枝  
-**关键词**: Vision Transformer剪枝, 弹性推理, Hessian近似, 进化算法, 自监督重要性评分
+**关键词**: Vision Transformer剪枝, 弹性推理, Hessian近似, 进化算法, 自监督重要性评分  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/](https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/)  
 
 ## 一句话总结
 SnapViT 提出一种后训练结构化剪枝方法：结合自监督梯度的局部 Hessian 和进化算法估计的全局跨模块相关性，无需重训练或标签即可在一次运行中生成连续稀疏度的弹性 ViT 子网络，在 A100 上仅需不到 5 分钟。

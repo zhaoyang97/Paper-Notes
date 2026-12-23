@@ -13,13 +13,17 @@ tags:
   - "Bradley-Terry"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoliReward: Mitigating Susceptibility to Reward Hacking and Annotation Noise in Video Generation Reward Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lian_SoliReward_Mitigating_Susceptibility_to_Reward_Hacking_and_Annotation_Noise_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/lian700/SoliReward  
 **领域**: 视频生成 / 奖励模型  
-**关键词**: 视频奖励模型, RLHF, 奖励黑客, 标注噪声, Bradley-Terry
+**关键词**: 视频奖励模型, RLHF, 奖励黑客, 标注噪声, Bradley-Terry  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/](https://papernotes.org/CVPR2026/video_generation/solireward_mitigating_susceptibility_to_reward_hacking_and_annotation_noise_in_v/)  
 
 ## 一句话总结
 SoliReward 从「数据标注 + 训练损失 + 模型架构」三处系统性改造视频生成奖励模型：用单项二元标注（Pass/Fail）+ 跨提示词配对降低标注噪声，用带平局的 Bradley-Terry（BT-WT）损失把正样本压到紧凑区间以抑制奖励黑客，用分层渐进式查询注意力（HPQA）聚合 VLM 多层特征，在 RM 准确率和下游 GRPO 后训练上都超过现有基线。

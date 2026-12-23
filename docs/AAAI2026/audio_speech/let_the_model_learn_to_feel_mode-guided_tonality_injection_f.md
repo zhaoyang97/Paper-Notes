@@ -13,13 +13,17 @@ tags:
   - "music psychology"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let the Model Learn to Feel: Mode-Guided Tonality Injection for Symbolic Music Emotion Recognition
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.17946](https://arxiv.org/abs/2512.17946)  
 **代码**: [https://github.com/ZoeyHuang-paper/MoFi](https://github.com/ZoeyHuang-paper/MoFi)  
 **领域**: 音乐情感识别 / 符号音乐理解  
-**关键词**: symbolic music emotion recognition, MIDIBERT, mode injection, FiLM, music psychology
+**关键词**: symbolic music emotion recognition, MIDIBERT, mode injection, FiLM, music psychology  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/](https://papernotes.org/AAAI2026/audio_speech/let_the_model_learn_to_feel_mode-guided_tonality_injection_f/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.14171](https://arxiv.org/abs/2412.14171)  
 **代码**: [https://github.com/vision-x-nyu/thinking-in-space](https://github.com/vision-x-nyu/thinking-in-space)  
 **领域**: 多模态VLM  
-**关键词**: 视觉空间智能, 认知地图, 视频理解, 空间推理, 基准测试
+**关键词**: 视觉空间智能, 认知地图, 视频理解, 空间推理, 基准测试  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/)  
 
 ## 一句话总结
 本文提出 VSI-Bench，一个基于视频的视觉空间智能基准（5000+ QA对），系统评估了 MLLM 的空间推理能力，发现空间推理是主要瓶颈，传统语言推理技术（CoT等）无法提升性能，但显式生成认知地图可改善空间距离推理。

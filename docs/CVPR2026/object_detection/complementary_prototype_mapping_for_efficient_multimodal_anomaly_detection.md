@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complementary Prototype Mapping for Efficient Multimodal Anomaly Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Complementary_Prototype_Mapping_for_Efficient_Multimodal_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuanzhao-CVLAB/CPMAD  
 **领域**: 多模态异常检测 / 工业缺陷检测  
-**关键词**: 多模态异常检测, 跨模态映射, 原型学习, 残差注意力, 高效推理
+**关键词**: 多模态异常检测, 跨模态映射, 原型学习, 残差注意力, 高效推理  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/)  
 
 ## 一句话总结
 针对 RGB-3D 多模态异常检测中"无条件跨模态映射"会把正常的多样变化（如同一几何下不同颜色）误判为异常的问题，CPMAD 动态提取"共识原型"（跨模态一致、无异常的子空间）和"补充原型"（捕捉被共识忽略的模态特异线索），用两类互补原型引导跨模态重建，在 MVTec-3D 上达到 97.8% I-AUROC 的同时，轻量版推理快 5×、显存降 2.6×。

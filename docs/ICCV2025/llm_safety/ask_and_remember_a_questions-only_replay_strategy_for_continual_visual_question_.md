@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions-only_replay_strategy_for_continual_visual_question_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions-only_replay_strategy_for_continual_visual_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ask and Remember: A Questions-Only Replay Strategy for Continual Visual Question Answering
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.04469](https://arxiv.org/abs/2502.04469)  
 **代码**: [https://github.com/IemProg/QUAD](https://github.com/IemProg/QUAD)  
 **领域**: 安全  
-**关键词**: 持续学习, 视觉问答, 问题重放, 注意力蒸馏, 隐私保护
+**关键词**: 持续学习, 视觉问答, 问题重放, 注意力蒸馏, 隐私保护  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions-only_replay_strategy_for_continual_visual_question_/](https://papernotes.org/ICCV2025/llm_safety/ask_and_remember_a_questions-only_replay_strategy_for_continual_visual_question_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "资源高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Economic Framework for 6-DoF Grasp Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08366](https://arxiv.org/abs/2407.08366)  
 **代码**: [https://github.com/iSEE-Laboratory/EconomicGrasp](https://github.com/iSEE-Laboratory/EconomicGrasp)  
 **领域**: 机器人  
-**关键词**: 6自由度抓取检测, 经济监督, 歧义问题, 焦点表示, 资源高效
+**关键词**: 6自由度抓取检测, 经济监督, 歧义问题, 焦点表示, 资源高效  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/](https://papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)  
 
 ## 一句话总结
 

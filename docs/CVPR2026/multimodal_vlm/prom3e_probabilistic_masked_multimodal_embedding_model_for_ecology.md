@@ -13,13 +13,17 @@ tags:
   - "生态学多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProM3E: Probabilistic Masked MultiModal Embedding Model for Ecology
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sastry_ProM3E_Probabilistic_Masked_MultiModal_Embedding_Model_for_Ecology_CVPR_2026_paper.html)  
 **代码**: https://vishu26.github.io/prom3e （论文承诺开源）  
 **领域**: 信息检索 / 多模态表示学习  
-**关键词**: 任意到任意生成, 掩码模态重建, 概率嵌入, 模态反演检索, 生态学多模态
+**关键词**: 任意到任意生成, 掩码模态重建, 概率嵌入, 模态反演检索, 生态学多模态  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/](https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/)  
 
 ## 一句话总结
 ProM3E 用一个"先对齐再融合"的两阶段框架，在嵌入空间里训练一个掩码变分自编码器（MVAE），从少量可见模态推断缺失模态的高斯分布表示，从而支持任意到任意的模态生成、模态反演检索，以及"该融合哪些模态"的不确定性分析，在生态学多模态任务上全面超越 TaxaBind。

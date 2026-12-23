@@ -12,13 +12,17 @@ tags:
   - "即插即用模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased Sample Selection for Learning with Noisy Labels
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Debiased_Sample_Selection_for_Learning_with_Noisy_Labels_CVPR_2026_paper.html)  
 **代码**: https://github.com/Aliinton/DSS  
 **领域**: 噪声标签学习  
-**关键词**: 噪声标签学习, 样本选择, small-loss trick, 确认偏差, 即插即用模块
+**关键词**: 噪声标签学习, 样本选择, small-loss trick, 确认偏差, 即插即用模块  
+**网页版**: [https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/](https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/)  
 
 ## 一句话总结
 本文指出主流噪声标签学习里"小损失即干净"(small-loss trick)的样本选择策略暗藏两类确认偏差——类级偏差（易学类被过度选中、难学类被忽略）和实例级偏差（伪低损失的错标样本被当作干净样本记忆），并提出两个即插即用模块 MDA（边缘分布调整）与 CCS（候选类别选择）分别消除这两类偏差，组合成 DSS，在 CIFAR-10/100 合成噪声及 CIFAR-N、Clothing1M、WebVision 真实噪声上稳定提升各类选择器与 SOTA 流水线。

@@ -13,13 +13,17 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-RFT: Visual Reinforcement Fine-Tuning
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.01785](https://arxiv.org/abs/2503.01785)  
 **代码**: [https://github.com/Liuziyu77/Visual-RFT](https://github.com/Liuziyu77/Visual-RFT)  
 **领域**: 目标检测 / 多模态推理  
-**关键词**: 强化微调, GRPO, 可验证奖励, 视觉感知, 少样本学习
+**关键词**: 强化微调, GRPO, 可验证奖励, 视觉感知, 少样本学习  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/](https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/)  
 
 ## 一句话总结
 Visual-RFT将DeepSeek R1的强化学习+可验证奖励(RLVR)范式从数学/代码领域扩展到视觉感知任务，设计了IoU奖励（目标检测）和CLS奖励（分类）等任务特异的可验证奖励函数，在细粒度分类、少样本检测、推理定位等任务上以极少数据大幅超越SFT。

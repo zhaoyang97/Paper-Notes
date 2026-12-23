@@ -13,13 +13,17 @@ tags:
   - "数据清洗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision Boundary-aware Generation for Long-tailed Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01468](https://arxiv.org/abs/2605.01468)  
 **代码**: https://github.com/keepdigitalabc-svg/DBG (有)  
 **领域**: 长尾学习 / 生成式数据增广 / 扩散模型  
-**关键词**: 长尾识别, 决策边界, 扩散生成增广, 对抗样本, 数据清洗
+**关键词**: 长尾识别, 决策边界, 扩散生成增广, 对抗样本, 数据清洗  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/](https://papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/)  
 
 ## 一句话总结
 针对"用扩散模型 + 头→尾特征迁移补长尾数据"会暗中把头类特征泄漏到尾类、模糊决策边界的问题，本文先用三个指标把这种"边界模糊"量化出来，再提出 DBG：用对抗去类化噪声把样本推到决策边界附近、重标成 $k$ 个最易混淆类，并用分类器驱动的双路清洗丢掉有害样本，在 CIFAR-LT 上对所有生成式 baseline 都能降低类间重叠、提升尾类与整体精度。

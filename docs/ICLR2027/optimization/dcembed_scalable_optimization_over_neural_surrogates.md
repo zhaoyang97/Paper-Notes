@@ -13,13 +13,17 @@ tags:
   - "代理嵌入式优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCEmbed: Scalable Optimization over Neural Surrogates
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.33879](https://arxiv.org/abs/2609.33879)  
 **OpenReview**: [https://openreview.net/forum?id=UYTo08D2eN](https://openreview.net/forum?id=UYTo08D2eN)  
 **领域**: 优化/理论  
-**关键词**: 神经代理模型, 凸差规划, 凸凹过程, 混合整数优化, 代理嵌入式优化
+**关键词**: 神经代理模型, 凸差规划, 凸凹过程, 混合整数优化, 代理嵌入式优化  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/](https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/)  
 
 ## 一句话总结
 DCEmbed 为嵌入优化问题的 ReLU 神经代理推导出每个隐藏神经元仅需 1 个连续变量和 2 条线性不等式的精确凸差上图表示，并结合惩罚凸凹过程在不引入任何激活二元变量的前提下联合优化宿主模型与神经代理，在水处理资源分配上将归一化原始积分降低逾 4 倍，在两阶段随机规划中比 Gurobi ML 快约 5 倍达到代理全局最优。

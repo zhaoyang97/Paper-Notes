@@ -13,13 +13,17 @@ tags:
   - "GPT-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Teacher to Student: Tracking Memorization Through Model Distillation
 
 **会议**: ACL 2025  
 **arXiv**: [2506.16170](https://arxiv.org/abs/2506.16170)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 知识蒸馏, 记忆化, 隐私保护, 模型压缩, GPT-2
+**关键词**: 知识蒸馏, 记忆化, 隐私保护, 模型压缩, GPT-2  
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/](https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/)  
 
 ## 一句话总结
 系统研究了知识蒸馏（KD）对大语言模型记忆化行为的影响，发现蒸馏不仅能压缩模型，还能显著降低对训练数据的逐字记忆风险——其中反向 KL 蒸馏（RKLD/MiniLLM）将记忆化比例从 SFT 的 65.4% 降至最低 6.0%。

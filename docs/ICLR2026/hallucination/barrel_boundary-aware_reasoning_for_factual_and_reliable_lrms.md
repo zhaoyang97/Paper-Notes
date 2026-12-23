@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BARREL: Boundary-Aware Reasoning for Factual and Reliable LRMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lUEedsO2RO](https://openreview.net/forum?id=lUEedsO2RO)  
 **代码**: 待确认  
 **领域**: LLM推理 / 事实可靠性 / 幻觉缓解  
-**关键词**: 大推理模型、知识边界、不确定性拒答、过度思考、GRPO
+**关键词**: 大推理模型、知识边界、不确定性拒答、过度思考、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/](https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/)  
 
 ## 一句话总结
 针对大推理模型（LRM）在事实问答上"宁可编也不说不知道"的毛病，本文先定位出两种由"事实性过度思考"引发的病态推理模式，再用"知识边界标注 → 边界感知 SFT → 基于可靠性奖励的 GRPO"三段式训练框架 BARREL，把 DeepSeek-R1-Distill-Llama-8B 的可靠性从 39.33% 拉到 61.48%，且准确率不降反升。

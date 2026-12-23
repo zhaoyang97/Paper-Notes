@@ -13,13 +13,17 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Level Contextual Bandits for Individualized Resource Allocation under Delayed Feedback
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10572](https://arxiv.org/abs/2511.10572)  
 **代码**: [GitHub](https://github.com/sinatorrr/MAB)  
 **领域**: 强化学习  
-**关键词**: 上下文赌博机, 资源分配, 延迟反馈, 公平性, 双层优化
+**关键词**: 上下文赌博机, 资源分配, 延迟反馈, 公平性, 双层优化  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/](https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/)  
 
 ## 一句话总结
 

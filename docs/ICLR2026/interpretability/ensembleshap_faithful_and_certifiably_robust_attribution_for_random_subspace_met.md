@@ -13,13 +13,17 @@ tags:
   - "解释保持攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnsembleSHAP: Faithful and Certifiably Robust Attribution for Random Subspace Method
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u0UjdCMPLc](https://openreview.net/forum?id=u0UjdCMPLc)  
 **代码**: https://github.com/Wang-Yanting/EnsembleSHAP  
 **领域**: 可解释性 / 特征归因 / AI 安全  
-**关键词**: 随机子空间方法, Shapley 值, 特征归因, 可认证鲁棒性, 解释保持攻击
+**关键词**: 随机子空间方法, Shapley 值, 特征归因, 可认证鲁棒性, 解释保持攻击  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/](https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/)  
 
 ## 一句话总结
 本文提出 EnsembleSHAP，一种专为随机子空间方法（random subspace method）设计的特征归因方法，它直接复用集成模型已经算好的子采样预测结果、几乎零额外开销地给出 Shapley 风格的特征重要性，并首次给出针对"解释保持攻击"的可证明鲁棒性保证。

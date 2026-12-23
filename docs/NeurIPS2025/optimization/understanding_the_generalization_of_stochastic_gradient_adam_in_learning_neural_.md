@@ -14,13 +14,17 @@ tags:
   - "feature learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Generalization of Stochastic Gradient Adam in Learning Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11354](https://arxiv.org/abs/2510.11354)  
 **代码**: 无  
 **领域**: 优化理论 / 深度学习理论  
-**关键词**: Adam, AdamW, batch size, weight decay, generalization, feature learning
+**关键词**: Adam, AdamW, batch size, weight decay, generalization, feature learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/](https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/)  
 
 ## 一句话总结
 首次理论分析 mini-batch Adam 的泛化行为，证明大 batch Adam/AdamW 即使带 weight decay 也收敛到高测试误差的解，而小 batch 版本通过随机梯度的隐式正则化 + weight decay 的显式正则化可实现近零测试误差，且 Adam 的有效 weight decay 上界严格小于 AdamW。

@@ -13,6 +13,9 @@ tags:
   - "注意力转换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: Covariance-Aware and Rank-Enhanced Decomposition for Enabling Multi-Head Latent Attention
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [FutureMLS-Lab/CARE](https://github.com/FutureMLS-Lab/CARE)  
 **领域**: model_compression  
 **关键词**: KV-cache 压缩, Multi-Head Latent Attention, 低秩分解, 激活感知 SVD, 注意力转换  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/](https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/)  
 
 ## 一句话总结
 CARE 用"激活协方差加权 SVD + 逐层自适应秩分配"把预训练的 GQA/MHA 一次性转换成同等 KV 预算的 MLA，把误差最小化目标从"权重空间"换到"激活空间"，one-shot 困惑度最多降低 215×，平均准确率最高提升 1.70×。

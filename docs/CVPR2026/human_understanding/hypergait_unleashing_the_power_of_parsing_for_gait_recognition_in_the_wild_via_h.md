@@ -13,13 +13,17 @@ tags:
   - "单模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperGait: Unleashing the Power of Parsing for Gait Recognition in the Wild via Hypergraph
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_HyperGait_Unleashing_the_Power_of_Parsing_for_Gait_Recognition_in_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  
 **领域**: 人体理解 / 步态识别  
-**关键词**: 步态识别、人体解析、超图卷积、高阶关联、单模态
+**关键词**: 步态识别、人体解析、超图卷积、高阶关联、单模态  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/](https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/)  
 
 ## 一句话总结
 HyperGait 用**超图卷积**把人体解析序列（gait parsing sequence）里身体部件之间、以及时间帧段之间的"高阶非线性关联"挖出来，仅以单一解析模态为输入，就在真实场景步态数据集 Gait3D 上拿到 80.5% Rank-1，超过此前同样只用解析的 SOTA（MultiGaitP）4.1 个百分点。

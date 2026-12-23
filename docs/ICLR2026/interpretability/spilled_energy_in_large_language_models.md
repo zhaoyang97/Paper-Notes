@@ -13,13 +13,17 @@ tags:
   - "自回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/spilled_energy_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/spilled_energy_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spilled Energy in Large Language Models
 
 **会议**: ICLR 2026 (Poster)  
 **OpenReview**: [https://openreview.net/forum?id=EXFKk4Y3yc](https://openreview.net/forum?id=EXFKk4Y3yc)  
 **代码**: https://github.com/OmnAI-Lab/spilled-energy/ (有)  
 **领域**: LLM可解释性 / 机制分析 / 幻觉检测  
-**关键词**: 能量模型(EBM)、幻觉检测、训练无关、softmax、自回归
+**关键词**: 能量模型(EBM)、幻觉检测、训练无关、softmax、自回归  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/spilled_energy_in_large_language_models/](https://papernotes.org/ICLR2026/interpretability/spilled_energy_in_large_language_models/)  
 
 ## 一句话总结
 本文把 LLM 最后那层 softmax 分类器重新解释成一个能量模型(EBM)，发现"按概率链式法则本应相等、却分别在相邻两个解码步被读出"的两路能量之间存在差值——称之为"溢出能量(spilled energy)"，并证明这个**完全训练无关、直接从 logits 读出**的差值与模型出错强相关，在 9 个基准、多个 SOTA 模型上做幻觉检测，跨任务泛化能力显著强于需要逐任务训练的探针分类器。

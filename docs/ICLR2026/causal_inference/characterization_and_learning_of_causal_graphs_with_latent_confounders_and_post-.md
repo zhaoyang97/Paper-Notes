@@ -13,6 +13,9 @@ tags:
   - "F-PAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/GongxuLuo/F-FCI  
 **领域**: 因果发现 / 干预因果学习  
 **关键词**: 后处理选择偏差、潜在混杂、干预因果发现、Markov 等价类、F-PAG  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/](https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/)  
 
 ## 一句话总结
 本文指出干预因果发现中一个长期被忽视的难题——**后处理选择**（intervention 后才按质控标准筛样本，如单细胞实验只保留高活性细胞），它会伪装成因果响应使现有方法把"有无直接因果边"误判为同一等价类；作者用增广 DAG 显式建模选择变量，提出比传统等价类更细的 **FI-Markov 等价**与新图表示 **F-PAG**，并给出可证明 sound & complete 的 **F-FCI** 算法，能从观测+干预数据中同时辨认因果关系、潜在混杂与后处理选择。

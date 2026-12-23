@@ -13,13 +13,17 @@ tags:
   - "不确定性加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.22948](https://arxiv.org/abs/2511.22948)  
 **代码**: [有](https://github.com/VisualScienceLab-KHU/FLEX-Seg)  
 **领域**: 分割  
-**关键词**: 域泛化语义分割, 边界不对齐, 扩散模型合成数据, 自适应原型, 不确定性加权
+**关键词**: 域泛化语义分割, 边界不对齐, 扩散模型合成数据, 自适应原型, 不确定性加权  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/](https://papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/)  
 
 ## 一句话总结
 

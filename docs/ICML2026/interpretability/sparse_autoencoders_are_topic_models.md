@@ -13,13 +13,17 @@ tags:
   - "嵌入解释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Autoencoders are Topic Models
 
 **会议**: ICML 2026  
 **arXiv**: [2511.16309](https://arxiv.org/abs/2511.16309)  
 **代码**: https://github.com/ExplainableML/SAE-TM (有)  
 **领域**: 可解释性 / 表示学习  
-**关键词**: 稀疏自编码器, 主题模型, LDA, 连续主题模型, 嵌入解释
+**关键词**: 稀疏自编码器, 主题模型, LDA, 连续主题模型, 嵌入解释  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/](https://papernotes.org/ICML2026/interpretability/sparse_autoencoders_are_topic_models/)  
 
 ## 一句话总结
 本文证明稀疏自编码器（SAE）的 $L_1$ 目标恰好是一个 LDA 风格的"连续主题模型"（CTM）在高活动度、小贡献极限下的 MAP 估计，并据此提出 SAE-TM 框架：预训练 SAE 得到可复用的主题原子，事后学习词分布并通过聚类合并到任意主题数，在文本和图像数据集上的主题连贯性显著超过当前主流神经主题模型。

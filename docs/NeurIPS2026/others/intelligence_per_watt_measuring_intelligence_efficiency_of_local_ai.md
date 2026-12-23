@@ -12,12 +12,16 @@ tags:
   - "边缘推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intelligence per Watt: Measuring Intelligence Efficiency of Local AI
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.07885](https://arxiv.org/abs/2511.07885)  
 **领域**: 其他  
-**关键词**: 本地AI, 能效比, 每瓦智能, 混合协同路由, 边缘推理
+**关键词**: 本地AI, 能效比, 每瓦智能, 混合协同路由, 边缘推理  
+**网页版**: [https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/](https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/)  
 
 ## 一句话总结
 提出了统一的“每瓦智能”（IPW）与“每焦耳智能”（IPJ）能效评测基准与跨平台测试框架，对20+本地大模型与8类加速芯片展开超百万级真实查询的纵向能效测算，揭示了端云混合协同路由降低60%~80%能耗成本的可行路径。

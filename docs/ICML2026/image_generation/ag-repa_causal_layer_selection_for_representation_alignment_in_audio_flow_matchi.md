@@ -13,6 +13,9 @@ tags:
   - "层选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AG-REPA: Causal Layer Selection for Representation Alignment in Audio Flow Matching
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zpforlove/AG-REPA  
 **领域**: 音频生成 / Flow Matching  
 **关键词**: REPA, 音频生成, Flow Matching, 因果归因, 层选择  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/](https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/)  
 
 ## 一句话总结
 AG-REPA 发现音频 Flow Matching 中“存储语义信息的层”和“真正驱动速度场的层”并不重合，提出用 forward-only gate ablation 选择因果贡献最高的层做表示对齐，在语音和通用音频生成上比固定层 REPA 更快收敛、更低 FAD。

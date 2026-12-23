@@ -15,13 +15,17 @@ tags:
   - "谱偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning with Learnable Product-Structured Activations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EB2Qgp5Vb0](https://openreview.net/forum?id=EB2Qgp5Vb0)  
 **代码**: https://github.com/dacelab/lrnn  
 **领域**: 神经网络架构 / 表示学习 / 学习理论  
-**关键词**: 可学习激活函数, 低秩分离, 乘性交互, 隐式神经表示, 谱偏置
+**关键词**: 可学习激活函数, 低秩分离, 乘性交互, 隐式神经表示, 谱偏置  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/](https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/)  
 
 ## 一句话总结
 本文提出 LRNN（deep low-rank separated neural networks），把每个神经元的激活从"固定的标量非线性"换成"若干可学习一元函数的乘积"，让神经元天然捕捉高阶乘性交互、并能自适应调节谱偏置，从而在图像/音频/PDE/稀疏视角 CT 等表示任务上用更少参数刷新精度。

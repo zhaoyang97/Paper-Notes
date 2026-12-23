@@ -13,13 +13,17 @@ tags:
   - "GMM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction
 
 **会议**: ICML 2026  
 **arXiv**: [2601.17469](https://arxiv.org/abs/2601.17469)  
 **代码**: https://github.com/wayc04/ICGNN  
 **领域**: 图学习 / GNN鲁棒性 / 噪声标签  
-**关键词**: 图神经网络, 噪声标签, 影响矛盾, 图扩散, GMM
+**关键词**: 图神经网络, 噪声标签, 影响矛盾, 图扩散, GMM  
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/](https://papernotes.org/ICML2026/graph_learning/identifying_and_correcting_label_noise_for_robust_gnns_via_influence_contradicti/)  
 
 ## 一句话总结
 ICGNN 在图扩散矩阵上定义"影响矛盾分数"(ICS) 从结构和属性两个层面度量节点标签的可疑程度，再用 GMM 软阈值挑出脏标签，并以邻居预测做凸组合式软纠正，在 6 个图基准上跑赢 NRGNN / RTGNN / CGNN / ProCon 等专门方法。

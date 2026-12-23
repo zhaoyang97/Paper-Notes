@@ -13,6 +13,9 @@ tags:
   - "防遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affordance-First Decomposition for Continual Learning in Video–Language Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频理解  
 **关键词**: 持续学习, 视频问答, affordance, 参数高效路由, 防遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/](https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/)  
 
 ## 一句话总结
 针对视频-语言持续学习中"什么该稳定、什么该可塑"边界模糊的问题，本文提出 Affordance-First Decomposition（AFD）：把视频映射成缓变的 affordance token 作为跨任务共享、稳定的"证据底座"，把可塑性集中到一个按 query 路由、按冲突长秩的 LoRA 调度器里，并用仅存储问题（不存视频）的回放蒸馏来防遗忘，在 ViLCo-Bench、domain/time-incremental VideoQA 上同时拿到更高准确率与更低遗忘。

@@ -13,13 +13,17 @@ tags:
   - "VLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zebra-CoT: A Dataset for Interleaved Vision-Language Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c6XIVI3TiQ](https://openreview.net/forum?id=c6XIVI3TiQ)  
 **代码**: https://github.com/multimodal-reasoning-lab/Bagel-Zebra-CoT  
 **领域**: 多模态VLM  
-**关键词**: 视觉思维链、交错文本图像推理、多模态数据集、视觉CoT、VLM推理
+**关键词**: 视觉思维链、交错文本图像推理、多模态数据集、视觉CoT、VLM推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/)  
 
 ## 一句话总结
 构建了首个大规模多样化交错文本-图像推理数据集 ZEBRA-COT（182K 条推理轨迹，覆盖 18 个领域），通过脚手架实验证明视觉 CoT 对前沿模型有高达 +43% 的提升潜力，并通过微调让 Anole-7B 和 Bagel-7B 获得内生视觉推理能力。

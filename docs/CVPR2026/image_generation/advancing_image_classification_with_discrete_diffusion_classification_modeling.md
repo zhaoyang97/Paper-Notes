@@ -13,6 +13,9 @@ tags:
   - "不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Image Classification with Discrete Diffusion Classification Modeling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/omerb01/didicm  
 **领域**: 扩散模型 / 图像分类  
 **关键词**: 离散扩散, 图像分类, Concrete Score, 后验建模, 不确定性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/](https://papernotes.org/CVPR2026/image_generation/advancing_image_classification_with_discrete_diffusion_classification_modeling/)  
 
 ## 一句话总结
 把图像分类从"一次性预测标签"改造成"在离散类标签空间里跑一个扩散过程来逼近后验 $P(c\mid y)$"，用预测 Concrete Score 的方式迭代去噪，几步扩散就能在 ImageNet 上超过同等 ResNet，且输入越退化（低分辨率 / 少数据）领先越多。

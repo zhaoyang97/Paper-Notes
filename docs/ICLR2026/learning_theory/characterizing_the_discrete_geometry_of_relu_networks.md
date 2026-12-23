@@ -14,13 +14,17 @@ tags:
   - "图直径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Discrete Geometry of ReLU Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TgLW2DiRDG](https://openreview.net/forum?id=TgLW2DiRDG)  
 **代码**: https://github.com/bl-ake/ICLR-2026  
 **领域**: 学习理论 / 神经网络几何  
-**关键词**: ReLU 网络、多面体复形、连通图、平均度、图直径
+**关键词**: ReLU 网络、多面体复形、连通图、平均度、图直径  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/](https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/)  
 
 ## 一句话总结
 本文把全连接 ReLU 网络在输入空间切出的多面体复形抽象成一张"连通图"（区域当节点、相邻区域连边），并证明这张图的**平均度恒被 $2d$（两倍输入维度）上界约束、与网络宽度深度无关**，同时给出图直径不依赖输入维度的上界 $O(m^\ell)$，再用合成数据与 MNIST/CIFAR10 等实验验证这些理论界并揭示"训练数据更爱落在连通度高的区域"。

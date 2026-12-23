@@ -13,13 +13,17 @@ tags:
   - "长程对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Agent: Dynamic Discourse Trees for Non-Linear Dialogue
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05552](https://arxiv.org/abs/2604.05552)  
 **代码**: 见 GitHub（论文摘要承诺开源数据集与代码）  
 **领域**: LLM Agent  
-**关键词**: 多轮对话、动态树、话题切换、上下文压缩、长程对话
+**关键词**: 多轮对话、动态树、话题切换、上下文压缩、长程对话  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/](https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/)  
 
 ## 一句话总结
 作者提出 Context-Agent，把多轮对话历史建模为"话题树森林"（每棵树代表一个独立话题、每条分支代表一次指令细化/分叉），按导航意图而非语义相似度组织节点，并配套提出 NTM 基准评测非线性长程对话，在多种 LLM 上同时提升任务完成率并降低 token 消耗。

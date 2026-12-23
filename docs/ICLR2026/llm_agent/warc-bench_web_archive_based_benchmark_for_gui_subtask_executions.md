@@ -13,13 +13,17 @@ tags:
   - "RLVR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WARC-Bench: Web Archive based Benchmark for GUI Subtask Executions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hgw56DUFzD](https://openreview.net/forum?id=Hgw56DUFzD)  
 **代码**: https://sanjari-orb.github.io/warc-bench/ (项目页)  
 **领域**: Agent / 多模态VLM  
-**关键词**: GUI Agent, 子任务执行, Web Archive, 可验证奖励, RLVR
+**关键词**: GUI Agent, 子任务执行, Web Archive, 可验证奖励, RLVR  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/](https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/)  
 
 ## 一句话总结
 本文提出 WARC-Bench——用 Web Archive 文件把真实网页"冻结"成可沙盒重放的交互环境，构建 438 个聚焦"中等粒度子任务"（选日期、拖滑块、滚容器抽信息等）的 GUI Agent 评测集，并用程序化可验证奖励自动判分；实验显示最强闭源模型也只有 64.8% 成功率，而作者用 SFT + RLVR 训练的开源 72B 模型达到 52.3%，超过多数前沿模型。

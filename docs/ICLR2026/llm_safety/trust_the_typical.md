@@ -13,12 +13,16 @@ tags:
   - "单类建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/trust_the_typical/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/trust_the_typical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust The Typical：把 LLM 安全护栏当作分布外检测来做
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vfbeleLBWv](https://openreview.net/forum?id=vfbeleLBWv)  
 **领域**: LLM安全 / 对齐  
-**关键词**: LLM 安全护栏, 分布外检测, 典型集, PRDC 几何特征, 单类建模
+**关键词**: LLM 安全护栏, 分布外检测, 典型集, PRDC 几何特征, 单类建模  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/trust_the_typical/](https://papernotes.org/ICLR2026/llm_safety/trust_the_typical/)  
 
 ## 一句话总结
 本文提出 T3（Trust The Typical），把 LLM 安全护栏从"枚举有害模式"翻转为"刻画安全分布"——只在安全英文文本上建模语义空间里的"典型集"，把任何显著偏离都判为潜在威胁；它不需要任何有害样本训练，却在 18 个基准上拿到 SOTA，把误报率最多降低 40 倍，并能零样本迁移到 14+ 语言和多个专业领域。

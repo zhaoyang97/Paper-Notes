@@ -13,13 +13,17 @@ tags:
   - "光学-软件协同设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/latent_space_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/latent_space_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Space Imaging
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.07052](https://arxiv.org/abs/2407.07052)  
 **代码**: [https://github.com/vccimaging/latent-imaging](https://github.com/vccimaging/latent-imaging)  
 **领域**: 图像生成 / 计算成像  
-**关键词**: 隐空间成像, 单像素相机, 生成模型, 极端压缩, 光学-软件协同设计
+**关键词**: 隐空间成像, 单像素相机, 生成模型, 极端压缩, 光学-软件协同设计  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/latent_space_imaging/](https://papernotes.org/CVPR2025/image_generation/latent_space_imaging/)  
 
 ## 一句话总结
 Latent Space Imaging (LSI) 提出了一种将光学编码与生成模型解码结合的新成像范式，通过将图像信息直接编码到 StyleGAN 的语义隐空间中，实现 1:100 到 1:16384 的极端压缩比，同时仍能完成人脸重建、属性分类、分割和关键点检测等下游任务。

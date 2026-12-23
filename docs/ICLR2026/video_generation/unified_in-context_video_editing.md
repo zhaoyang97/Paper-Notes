@@ -13,6 +13,9 @@ tags:
   - "条件控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified In-Context Video Editing
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目页 https://zixuan-ye.github.io/UNIC  
 **领域**: 视频生成 / 视频编辑 / 扩散模型  
 **关键词**: in-context video editing, 视频编辑, 多任务统一, DiT, 条件控制  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/](https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/)  
 
 ## 一句话总结
 UNIC 把源视频、多模态编辑条件和目标视频噪声 latent 都表示成同一条 token 序列，让视频 DiT 直接用原生全注意力在 context 里完成 ID 插入/替换/删除、风格化、首帧传播和重相机控制，并通过 Task-aware RoPE 与 Condition Bias 缓解多任务混淆。

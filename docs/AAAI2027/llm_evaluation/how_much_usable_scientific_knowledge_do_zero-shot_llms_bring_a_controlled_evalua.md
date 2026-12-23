@@ -13,6 +13,9 @@ tags:
   - "等效性检验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones
 
 **会议**: AAAI 2027（录用仅作者自报）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/USTC-AI4EEE/StormDesk](https://github.com/USTC-AI4EEE/StormDesk)  
 **领域**: LLM评测  
 **关键词**: 大语言模型评测、零样本推理、热带气旋、预报融合、等效性检验  
+**网页版**: [https://papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/](https://papernotes.org/AAAI2027/llm_evaluation/how_much_usable_scientific_knowledge_do_zero-shot_llms_bring_a_controlled_evalua/)  
 
 ## 一句话总结
 

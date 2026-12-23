@@ -12,13 +12,17 @@ tags:
   - "个体理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deviation Dynamics in Cardinal Hedonic Games
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11531](https://arxiv.org/abs/2511.11531)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 享乐博弈, 偏离动态, 稳定分区, 计算复杂度, 个体理性
+**关键词**: 享乐博弈, 偏离动态, 稳定分区, 计算复杂度, 个体理性  
+**网页版**: [https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/](https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "指令服从"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2509.24319](https://arxiv.org/abs/2509.24319)  
 **代码**: https://github.com/holi-lab/ValueMechanism (有)  
 **领域**: 可解释性 / 机制可解释性 / 价值对齐  
-**关键词**: 价值向量, 价值神经元, Schwartz 基本价值, 残差流方向, 指令服从
+**关键词**: 价值向量, 价值神经元, Schwartz 基本价值, 残差流方向, 指令服从  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/](https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/)  
 
 ## 一句话总结
 本文用 difference-in-means 在残差流里抽出 LLM 表达 10 个 Schwartz 价值时的 "intrinsic"（无系统提示）与 "prompted"（带价值系统提示）两类方向，再用 SVD 把两者拆成共享轴与各自独有轴，在向量层与 MLP 神经元层同时给出因果证据：共享分量承载真正的价值语义并能跨语言泛化、复现 Schwartz 圆环结构；intrinsic 独有分量带来词汇/语义多样性；prompted 独有分量编码的是与价值无关的"通用指令服从"通道，能直接把越狱攻击成功率从 13%–27% 推到 83%–97%。

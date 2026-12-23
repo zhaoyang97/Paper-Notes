@@ -13,13 +13,17 @@ tags:
   - "公平评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accessible, Realistic, and Fair Evaluation of Positive-Unlabeled Learning Algorithms
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24228](https://arxiv.org/abs/2509.24228)  
 **代码**: 有 (benchmark)  
 **领域**: 弱监督学习  
-**关键词**: 正无标签学习, benchmark, 模型选择, 标签偏移, 公平评估
+**关键词**: 正无标签学习, benchmark, 模型选择, 标签偏移, 公平评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/](https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/)  
 
 ## 一句话总结
 提出首个 PU 学习统一基准，系统解决两个关键问题：(1) 用代理准确率和代理 AUC 实现无负样本的模型选择；(2) 发现并通过将正样本并入无标签集的简单校准方法解决单样本设置下的内部标签偏移问题，使双样本算法在单样本评估中得到公平比较。

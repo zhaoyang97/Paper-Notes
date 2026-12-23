@@ -13,6 +13,9 @@ tags:
   - "ImperfectiveNLI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Imperfective Paradox in Large Language Models
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/boleima/ImperfectiveParadox  
 **领域**: LLM 其他  
 **关键词**: 未完成体悖论、事件语义、目的论偏置、自然语言推理、ImperfectiveNLI  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/)  
 
 ## 一句话总结
 这篇论文用新构造的 ImperfectiveNLI 诊断集检验 LLM 是否理解“正在做某事”不一定意味着“已经完成某事”，发现开源 LLM 普遍会把有目标事件误判为已完成，提示工程只能在减少完成幻觉和保留合法蕴含之间摇摆，真正问题在于推理阶段被目的论先验主导。

@@ -13,13 +13,17 @@ tags:
   - "离线到在线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Peng's Q($\lambda$) for Conservative Value Estimation in Offline Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ml4AtrrfQT](https://openreview.net/forum?id=Ml4AtrrfQT)  
 **代码**: https://github.com/oh-lab/CPQL  
 **领域**: 强化学习 / 离线RL  
-**关键词**: 离线强化学习, 多步算子, 保守价值估计, Peng's Q(λ), 离线到在线
+**关键词**: 离线强化学习, 多步算子, 保守价值估计, Peng's Q(λ), 离线到在线  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/](https://papernotes.org/ICLR2026/reinforcement_learning/pengs_qlambda_for_conservative_value_estimation_in_offline_reinforcement_learnin/)  
 
 ## 一句话总结
 CPQL 把在线 RL 里的多步算子 Peng's Q($\lambda$) 首次搬进离线 RL，用它替换 CQL 里的单步 Bellman 算子做保守价值估计，靠"PQL 不动点天然贴近行为策略价值"这一性质缓解过度悲观，在 D4RL 上稳定超过一众单步基线，并能无缝迁移到离线到在线微调。

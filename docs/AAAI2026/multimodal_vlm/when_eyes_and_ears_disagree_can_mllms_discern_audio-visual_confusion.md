@@ -13,13 +13,17 @@ tags:
   - "协作式多模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Eyes and Ears Disagree: Can MLLMs Discern Audio-Visual Confusion?
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10059](https://arxiv.org/abs/2511.10059)  
 **代码**: [https://github.com/rikeilong/AVConfusion](https://github.com/rikeilong/AVConfusion)  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型, 音视觉混淆, 幻觉, 强化学习, 协作式多模型
+**关键词**: 多模态大语言模型, 音视觉混淆, 幻觉, 强化学习, 协作式多模型  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/](https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/)  
 
 ## 一句话总结
 

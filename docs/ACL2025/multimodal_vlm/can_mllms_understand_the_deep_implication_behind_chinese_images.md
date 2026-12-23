@@ -13,6 +13,9 @@ tags:
   - "高阶感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can MLLMs Understand the Deep Implication Behind Chinese Images?
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Chenhao Zhang, Xi Feng, Yuelin Bai, Xinrun Du 等
 **机构**: 华中科技大学, 中科院深圳先进技术研究院, 中国科技大学, M-A-P, 01.ai 等
 **领域**: 多模态VLM  
-**关键词**: MLLM评测, 中文图像隐含语义, 中国传统文化, CII-Bench, 高阶感知
+**关键词**: MLLM评测, 中文图像隐含语义, 中国传统文化, CII-Bench, 高阶感知  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/](https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/)  
 
 ## 一句话总结
 

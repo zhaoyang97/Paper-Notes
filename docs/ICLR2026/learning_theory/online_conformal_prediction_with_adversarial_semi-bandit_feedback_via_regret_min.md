@@ -15,13 +15,17 @@ tags:
   - "长程覆盖保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Conformal Prediction with Adversarial Semi-bandit Feedback via Regret Minimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RMWcdp5IUy](https://openreview.net/forum?id=RMWcdp5IUy)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线学习 / Conformal Prediction  
-**关键词**: 在线 conformal prediction, 对抗半老虎机反馈, EXP3.P, regret 最小化, 长程覆盖保证
+**关键词**: 在线 conformal prediction, 对抗半老虎机反馈, EXP3.P, regret 最小化, 长程覆盖保证  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/](https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/)  
 
 ## 一句话总结
 本文把"只在真实标签落进预测集时才能看到标签"的在线 conformal prediction 问题，重构成一个对抗多臂老虎机问题（每个阈值候选当作一只臂），通过设计专属损失函数把 regret 与 miscoverage 率显式挂钩，并改造 EXP3.P 得到 OCP-Unlock+ 算法，在不依赖 i.i.d. 假设的对抗数据流下首次给出长程覆盖保证。

@@ -13,13 +13,17 @@ tags:
   - "MLLM 指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoAVU: Egocentric Audio-Visual Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seth_EgoAVU_Egocentric_Audio-Visual_Understanding_CVPR_2026_paper.html)  
 **代码**: 项目页 https://cs20s030.github.io/EgoAVU/ （未见独立代码仓）  
 **领域**: 多模态VLM / 第一人称视频 / 音视频理解  
-**关键词**: 第一人称视频, 音视频理解, 数据引擎, 多模态上下文图, MLLM 指令微调
+**关键词**: 第一人称视频, 音视频理解, 数据引擎, 多模态上下文图, MLLM 指令微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/)  
 
 ## 一句话总结
 针对"现有 MLLM 在第一人称视频里只看不听、把声音和错误视觉源乱配"的问题，本文提出一个全自动数据引擎 EgoAVU，用模块化开源模型分模态生成音视频叙述、用图结构（MCG）显式建模声-源关系，造出 300 万训练样本（EgoAVU-Instruct）和 3000 条人工核验评测集（EgoAVU-Bench），微调后在自家 benchmark 上最高拿到 113% 的相对提升，并能迁移到其他第一人称基准。

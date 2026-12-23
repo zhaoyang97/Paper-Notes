@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01725](https://arxiv.org/abs/2603.01725)  
 **代码**: [GitHub](https://github.com/GuangluDong0728/DATPRL-IR)  
 **领域**: 图像修复  
-**关键词**: 全能图像复原, 多域复原, 提示学习, 双提示池, 跨模态对齐
+**关键词**: 全能图像复原, 多域复原, 提示学习, 双提示池, 跨模态对齐  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/](https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/)  
 
 ## 一句话总结
 提出首个多域全能图像复原方法DATPRL-IR，通过双提示池（任务提示池+域提示池）学习域感知的任务提示表征，利用MLLM蒸馏域先验并通过自适应门控融合指导复原，在自然/医学/遥感三域9任务上显著超越SOTA。

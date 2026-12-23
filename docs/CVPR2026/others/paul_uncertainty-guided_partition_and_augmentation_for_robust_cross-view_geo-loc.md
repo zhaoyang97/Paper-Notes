@@ -12,13 +12,17 @@ tags:
   - "协同训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAUL: Uncertainty-Guided Partition and Augmentation for Robust Cross-View Geo-Localization under Noisy Correspondence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PAUL_Uncertainty-Guided_Partition_and_Augmentation_for_Robust_Cross-View_Geo-Localization_under_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 跨视角地理定位 / 遥感  
-**关键词**: 噪声对应、跨视角地理定位、证据深度学习、不确定性、协同训练
+**关键词**: 噪声对应、跨视角地理定位、证据深度学习、不确定性、协同训练  
+**网页版**: [https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/](https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/)  
 
 ## 一句话总结
 针对无人机-卫星跨视角定位中 GPS 漂移导致的"半正样本"对齐噪声，PAUL 用 GMM 软划分干净/噪声对、证据深度学习做不确定性引导的区域掩码增强、再用双网络协同训练吸收噪声样本的有效信号，在不同噪声比下稳定超过现有噪声对应方法。

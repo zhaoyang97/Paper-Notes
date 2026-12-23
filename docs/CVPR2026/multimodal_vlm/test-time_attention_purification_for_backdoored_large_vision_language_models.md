@@ -13,13 +13,17 @@ tags:
   - "视觉token剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Attention Purification for Backdoored Large Vision Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12989](https://arxiv.org/abs/2603.12989)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 后门攻击防御, 注意力净化, LVLM安全, 测试时防御, 视觉token剪枝
+**关键词**: 后门攻击防御, 注意力净化, LVLM安全, 测试时防御, 视觉token剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
 
 ## 一句话总结
 发现LVLM后门行为的本质是跨模态注意力窃取（trigger视觉token抢夺文本token的注意力），提出CleanSight——首个无需训练的测试时后门防御框架，通过检测和剪枝高注意力trigger token来消除后门效应。

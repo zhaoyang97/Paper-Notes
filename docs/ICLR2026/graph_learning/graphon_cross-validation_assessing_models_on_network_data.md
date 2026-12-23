@@ -14,6 +14,9 @@ tags:
   - "超参数调优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graphon Cross-Validation: Assessing Models on Network Data
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图学习 / 网络统计推断  
 **关键词**: graphon, 交叉验证, 模型选择, 网络数据, 链接预测, 超参数调优  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/](https://papernotes.org/ICLR2026/graph_learning/graphon_cross-validation_assessing_models_on_network_data/)  
 
 ## 一句话总结
 针对网络数据"边不独立"导致传统交叉验证失效的难题，本文提出 **CV-imputation**：把验证集的边当作缺失值用固定概率的 Bernoulli 随机填补来构造训练图，再用仿射变换还原概率矩阵，从而在保持图拓扑不被破坏的前提下，为 graphon 估计方法做超参数调优和模型选择，且理论上验证分数与真实估计误差渐近平行。

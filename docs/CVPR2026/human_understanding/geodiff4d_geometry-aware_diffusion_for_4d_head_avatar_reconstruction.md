@@ -13,13 +13,17 @@ tags:
   - "单图驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDiff4D: Geometry-Aware Diffusion for 4D Head Avatar Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_GeoDiff4D_Geometry-Aware_Diffusion_for_4D_Head_Avatar_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 项目页 https://lyxcc127.github.io/geodiff4d/ （未见正式代码仓库）  
 **领域**: 人体理解  
-**关键词**: 4D头像重建, 几何感知扩散, 表面法线, 3D高斯泼溅, 单图驱动
+**关键词**: 4D头像重建, 几何感知扩散, 表面法线, 3D高斯泼溅, 单图驱动  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/)  
 
 ## 一句话总结
 GeoDiff4D 从单张人像出发，让扩散模型在生成肖像帧的同时联合生成对应的表面法线，再把"图像 + 法线 + 表情隐变量"一起喂给 3D 高斯重建，从而把扩散模型里隐含的 3D 几何先验真正蒸馏进可动画的 4D 头像，在身份保持、表情还原和跨视角一致性上显著超过现有方法。

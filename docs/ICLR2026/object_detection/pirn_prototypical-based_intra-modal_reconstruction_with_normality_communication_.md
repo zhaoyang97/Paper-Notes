@@ -13,13 +13,17 @@ tags:
   - "RGB-3D融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIRN: Prototypical-based Intra-modal Reconstruction with Normality Communication for Multi-modal Anomaly Detection.
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7L7kmHHfgf](https://openreview.net/forum?id=7L7kmHHfgf)  
 **代码**: 未公开（缓存内容未提供代码链接）  
 **领域**: 目标检测  
-**关键词**: 多模态异常检测、少样本学习、原型重建、最优传输、RGB-3D融合
+**关键词**: 多模态异常检测、少样本学习、原型重建、最优传输、RGB-3D融合  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/](https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/)  
 
 ## 一句话总结
 PIRN 面向 RGB 图像与 3D surface normal 的少样本多模态工业异常检测，用自适应原型码本重建每个模态的正常特征，再通过跨模态正常性通信互补纹理和几何线索，在 MVTec 3D-AD、Eyecandies 和 Real-IAD D3 上取得更强的检测与定位表现。

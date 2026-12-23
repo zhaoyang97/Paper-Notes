@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intention-Guided Cognitive Reasoning for Egocentric Long-Term Action Anticipation
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.01742](https://arxiv.org/abs/2508.01742)  
 **代码**: [github.com/CorrineQiu/INSIGHT](https://github.com/CorrineQiu/INSIGHT)  
 **领域**: 强化学习  
-**关键词**: 长期动作预测, 第一人称视频, 手-物交互, 认知推理, GRPO
+**关键词**: 长期动作预测, 第一人称视频, 手-物交互, 认知推理, GRPO  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/](https://papernotes.org/AAAI2026/reinforcement_learning/intention-guided_cognitive_reasoning_for_egocentric_long-term_action_anticipatio/)  
 
 ## 一句话总结
 

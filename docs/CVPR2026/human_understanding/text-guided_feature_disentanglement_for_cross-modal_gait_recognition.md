@@ -13,13 +13,17 @@ tags:
   - "文本先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-guided Feature Disentanglement for Cross-modal Gait Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Text-guided_Feature_Disentanglement_for_Cross-modal_Gait_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 跨模态步态识别  
-**关键词**: 步态识别, LiDAR-相机跨模态, 特征解耦, CLIP, 文本先验
+**关键词**: 步态识别, LiDAR-相机跨模态, 特征解耦, CLIP, 文本先验  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/](https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/)  
 
 ## 一句话总结
 用 LLM 生成「模态+视角」感知的步态文本字典，借 CLIP 把文本当语义锚点引导视觉特征解耦，从而把 LiDAR 与相机两种模态的步态特征拆成「模态专属 + 模态共享」两部分、仅用共享特征做检索，在 SUSTech1K、FreeGait 两个跨模态步态基准上刷到新 SOTA（FreeGait 上 3D→2D Rank-1 从 43.3 涨到 57.9）。

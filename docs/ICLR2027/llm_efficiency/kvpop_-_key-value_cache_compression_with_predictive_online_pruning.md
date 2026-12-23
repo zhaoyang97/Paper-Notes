@@ -13,13 +13,17 @@ tags:
   - "mLSTM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVpop - Key-Value Cache Compression with Predictive Online Pruning
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.05061](https://arxiv.org/abs/2607.05061)  
 **OpenReview**: [https://openreview.net/forum?id=QbNnbiHvpL](https://openreview.net/forum?id=QbNnbiHvpL)  
 **领域**: LLM 效率  
-**关键词**: KV 缓存压缩, 稀疏注意力, 在线驱逐策略, 未来注意力监督, mLSTM
+**关键词**: KV 缓存压缩, 稀疏注意力, 在线驱逐策略, 未来注意力监督, mLSTM  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/](https://papernotes.org/ICLR2027/llm_efficiency/kvpop_-_key-value_cache_compression_with_predictive_online_pruning/)  
 
 ## 一句话总结
 本文提出 KVpop，通过训练期转置注意力计算 token 离开滑动窗口后的未来注意力质量作为监督信号，并在驱逐边界结合支持延迟打分的轻量级 mLSTM 评分器做固定预算在线剪枝，在 88% KV 缓存压缩率下仍能在 Qwen3-4B 和 Qwen3-8B 的数学推理基准上保留 97% 与 100% 的全注意力性能。

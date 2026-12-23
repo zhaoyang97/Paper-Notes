@@ -12,13 +12,17 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Anchors with Low-rank Decorrelated Learning: A Minimalist Pipeline for Class-Incremental Medical Image Classification
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mduCc7XKXH](https://openreview.net/forum?id=mduCc7XKXH)  
 **代码**: [https://github.com/CUHK-BMEAI/RA-LDL](https://github.com/CUHK-BMEAI/RA-LDL)  
 **领域**: 持续学习 / 医学图像 / 类增量学习  
-**关键词**: 类增量学习, 预训练模型, 表征校准, 解析分类器, 医学图像
+**关键词**: 类增量学习, 预训练模型, 表征校准, 解析分类器, 医学图像  
+**网页版**: [https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/](https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/)  
 
 ## 一句话总结
 针对医学影像类增量学习，本文提出 RA-LDL：用「冻结随机锚点 + 首会话低秩残差」把预训练特征校准得更可分，再用闭式岭回归构造一组「去相关」的解析分类器，全程只在第一个会话需要梯度训练，后续任务只靠递推累积的统计量更新，结构极简却在四个医学数据集上超过一众复杂 SOTA。

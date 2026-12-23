@@ -13,13 +13,17 @@ tags:
   - "流形学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Eigenstructures of Unstructured Data Manifolds
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Velich_Learning_Eigenstructures_of_Unstructured_Data_Manifolds_CVPR_2026_paper.html)  
 **代码**: https://github.com/royvelich/learning-eigenstructures  
 **领域**: 自监督 / 几何处理 / 流形学习 / 谱方法  
-**关键词**: 谱基, 拉普拉斯算子, 最优逼近理论, 点云, 流形学习
+**关键词**: 谱基, 拉普拉斯算子, 最优逼近理论, 点云, 流形学习  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/](https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/)  
 
 ## 一句话总结
 本文不再"先选算子、再离散化、再做特征分解"，而是用一个神经网络直接从任意维度的非结构化数据（点云、图像流形）里学出谱基——以最优逼近理论为根基，让网络通过最小化探针函数在所学基上的重建误差，一次性同时拿到谱基、隐式度量（采样密度）和特征值，在 3D 曲面上逼近 cotangent 拉普拉斯 oracle、又能扩展到高维图像流形。

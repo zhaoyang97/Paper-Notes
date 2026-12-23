@@ -13,13 +13,17 @@ tags:
   - "奖励方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Group Policy Optimization: Adaptive Sampling for Unleashing the Potential of Text-to-Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Curriculum_Group_Policy_Optimization_Adaptive_Sampling_for_Unleashing_the_Potential_CVPR_2026_paper.html)  
 **代码**: https://github.com/PRIS-CV/CGPO  
 **领域**: 文生图 / 强化学习 / GRPO  
-**关键词**: GRPO, 文生图, 课程学习, 自适应采样, 奖励方差
+**关键词**: GRPO, 文生图, 课程学习, 自适应采样, 奖励方差  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/](https://papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/)  
 
 ## 一句话总结
 针对 GRPO 训练文生图时"均匀采样让一半 prompt 学不动也没增益"的问题，CGPO 用每个 prompt 一组图像的**奖励方差**当作"模型部分掌握但未稳定掌握"的在线信号，自适应地多采样这些处于学习甜区的 prompt，再配一个比例公平的类别校准，在 GenEval/T2I-CompBench++/DPG Bench 上既涨点又把训练速度提到 2 倍。

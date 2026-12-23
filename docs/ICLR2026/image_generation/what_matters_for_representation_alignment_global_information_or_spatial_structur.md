@@ -13,6 +13,9 @@ tags:
   - "视觉编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters for Representation Alignment: Global Information or Spatial Structure?
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://end2end-diffusion.github.io/irepa)  
 **代码**: 见项目页 (有)  
 **领域**: 扩散模型 / 表示对齐 / 生成模型训练加速  
-**关键词**: 表示对齐(REPA), 扩散 Transformer, 空间结构, 收敛加速, 视觉编码器
+**关键词**: 表示对齐(REPA), 扩散 Transformer, 空间结构, 收敛加速, 视觉编码器  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/](https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/)  
 
 ## 一句话总结
 本文系统证明：表示对齐(REPA)能加速扩散模型训练，靠的**不是**目标表示的全局语义信息(ImageNet 线性探针精度)，而是其 **patch token 之间的空间自相似结构**；据此提出仅 4 行代码的 iREPA（卷积投影 + 空间归一化），在 27 个编码器、多种模型尺寸和训练配方上一致加速 REPA 收敛。

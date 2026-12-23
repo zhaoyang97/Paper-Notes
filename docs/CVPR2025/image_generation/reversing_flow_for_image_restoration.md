@@ -13,13 +13,17 @@ tags:
   - "熵守恒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reversing Flow for Image Restoration
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.16961](https://arxiv.org/abs/2506.16961)  
 **代码**: 无（有 Project Page）  
 **领域**: 图像复原 / 生成模型  
-**关键词**: 连续归一化流, 图像复原, 确定性退化路径, 辅助过程, 熵守恒
+**关键词**: 连续归一化流, 图像复原, 确定性退化路径, 辅助过程, 熵守恒  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/](https://papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGround: Improving Textual and Spatial Grounding at No Cost
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.13589](https://arxiv.org/abs/2403.13589)  
 **代码**: [https://re-ground.github.io](https://re-ground.github.io)  
 **领域**: 视觉-语言 / 布局引导图像生成  
-**关键词**: textual grounding, spatial grounding, network rewiring, GLIGEN, diffusion model
+**关键词**: textual grounding, spatial grounding, network rewiring, GLIGEN, diffusion model  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/](https://papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)  
 
 ## 一句话总结
 通过将 GLIGEN 中 Gated Self-Attention (GSA) 与 Cross-Attention (CA) 的串行连接改为并行连接（网络重连），在不引入任何新参数、不需要微调、不增加计算开销的前提下，显著缓解了文本定位与空间定位之间的权衡问题。

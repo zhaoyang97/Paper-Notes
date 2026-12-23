@@ -14,13 +14,17 @@ tags:
   - "VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Optimization Latent Variable Models for Learning Costs Applied to Route Problems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15999](https://arxiv.org/abs/2509.15999)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: inverse optimization, latent variable model, Fenchel-Young loss, route planning, TSP, VAE
+**关键词**: inverse optimization, latent variable model, Fenchel-Young loss, route planning, TSP, VAE  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/)  
 
 ## 一句话总结
 提出 IO-LVM（Inverse Optimization Latent Variable Model），用 VAE 式编码器映射观测的 COP 解到潜在成本空间，通过 Fenchel-Young 损失和黑盒求解器（Dijkstra/TSP solver）在解码端保证可行性，无需 agent 标签即可从路径数据中学到成本函数的分布，成功不可监督地分离不同 agent 的导航偏好。

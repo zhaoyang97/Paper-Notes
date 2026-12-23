@@ -13,13 +13,17 @@ tags:
   - "温度排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFT-RAG: An Entity Tree Based Retrieval Augmented Generation Algorithm With Cuckoo Filter
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4y25Ifytn8](https://openreview.net/forum?id=4y25Ifytn8)  
 **代码**: https://github.com/TUPYP7180/CFT-RAG-2025  
 **领域**: 信息检索 / RAG  
-**关键词**: Tree-RAG、布谷鸟过滤器、实体树、检索加速、温度排序
+**关键词**: Tree-RAG、布谷鸟过滤器、实体树、检索加速、温度排序  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/](https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/)  
 
 ## 一句话总结
 CFT-RAG 把布谷鸟过滤器（Cuckoo Filter）塞进 Tree-RAG 的实体定位环节，用指纹 + 块链表 + 温度排序把"在森林里查实体"从 $O(n)$ 的广度优先搜索降到近似 $O(1)$，在 DART 上比朴素 Tree-RAG 检索快 800%+，且生成准确率不降反升。

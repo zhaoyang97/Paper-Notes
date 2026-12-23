@@ -13,13 +13,17 @@ tags:
   - "生成式分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenMask: Adapting DiT for Segmentation via Direct Mask Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.23906](https://arxiv.org/abs/2603.23906)  
 **代码**: 无  
 **领域**: 分割  
-**关键词**: 扩散变换器, 分割掩码生成, 时间步采样策略, 单步推理, 生成式分割
+**关键词**: 扩散变换器, 分割掩码生成, 时间步采样策略, 单步推理, 生成式分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/](https://papernotes.org/CVPR2026/segmentation/genmask_adapting_dit_for_segmentation_via_direct_mask_generation/)  
 
 ## 一句话总结
 

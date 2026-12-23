@@ -13,13 +13,17 @@ tags:
   - "组合推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aurelius: Relation Aware Text-to-Audio Generation At Scale
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LAYCYiIgZ1](https://openreview.net/forum?id=LAYCYiIgZ1)  
 **代码**: https://github.com/yuhanghe01/Aurelius  
 **领域**: 文本到音频生成 / 数据集与基准  
-**关键词**: 文本到音频, 关系感知生成, 音频事件语料库, 基准评测, 组合推理
+**关键词**: 文本到音频, 关系感知生成, 音频事件语料库, 基准评测, 组合推理  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/](https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/)  
 
 ## 一句话总结
 Aurelius 构建了两个大规模解耦语料库（110 类音频事件的 AudioEventSet + 100 种关系的 AudioRelSet）和一套文本-音频配对生成策略，把"关系感知的文本到音频生成"从小规模探索推到可规模化研究的程度，并系统基准了 9 个主流 TTA 模型，揭示它们在多事件关系建模上几乎全线失效（关系准确率普遍 <10%）。

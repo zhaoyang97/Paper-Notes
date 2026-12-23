@@ -13,13 +13,17 @@ tags:
   - "MRI 重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PnP-CM: Consistency Models as Plug-and-Play Priors for Inverse Problems
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gulle_PnP-CM_Consistency_Models_as_Plug-and-Play_Priors_for_Inverse_Problems_CVPR_2026_paper.html)  
 **代码**: https://github.com/MerveGulle/PnP-CM  
 **领域**: 图像恢复 / 逆问题  
-**关键词**: 一致性模型, 逆问题, 即插即用先验, ADMM, MRI 重建
+**关键词**: 一致性模型, 逆问题, 即插即用先验, ADMM, MRI 重建  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/pnp-cm_consistency_models_as_plug-and-play_priors_for_inverse_problems/)  
 
 ## 一句话总结
 把一致性模型（consistency model, CM）重新解释成"先验的近端算子"，塞进 ADMM 形式的即插即用（PnP）框架，再用噪声注入和动量两招把迭代压到 2–4 个神经网络评估（NFE），就能统一求解线性/非线性逆问题，并首次把 CM 训练应用到 MRI 重建。

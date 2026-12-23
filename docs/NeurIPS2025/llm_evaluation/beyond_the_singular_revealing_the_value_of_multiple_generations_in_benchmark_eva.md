@@ -14,13 +14,17 @@ tags:
   - "数据地图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Singular: Revealing the Value of Multiple Generations in Benchmark Evaluation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.08943](https://arxiv.org/abs/2502.08943)  
 **作者**: Wenbo Zhang, Hengrui Cai (UC Irvine), Wenyu Chen (Meta)
 **领域**: LLM评测  
-**关键词**: 层级统计模型, 多次生成, 基准方差分析, prompt难度量化, 标签错误检测, 数据地图
+**关键词**: 层级统计模型, 多次生成, 基准方差分析, prompt难度量化, 标签错误检测, 数据地图  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
 
 ## 一句话总结
 将LLM基准评测形式化为层级统计模型，理论证明多次随机生成（k>1）能降低benchmark分数估计方差，并引入prompt级难度指标$\mathbb{P}(\text{correct})$和数据地图用于基准质量控制。

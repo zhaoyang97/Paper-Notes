@@ -13,6 +13,9 @@ tags:
   - "零样本定制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoGen: Generating Visual Echoes in Any Scene via Feed-Forward Subject-Driven Auto-Regressive Model
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 主体驱动生成  
 **关键词**: 视觉自回归(VAR), 主体驱动生成, 前馈式, 双路注入, 零样本定制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/](https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/)  
 
 ## 一句话总结
 EchoGen 把"主体驱动生成"第一次搬到视觉自回归(VAR/Infinity)框架上，用一条语义路 + 一条内容路的双路注入解耦主体的"身份"与"细节"，在 DreamBench 上做到与扩散方法相当甚至更优的保真度，而采样延迟从 10s+ 压到 0.5–5.2s。

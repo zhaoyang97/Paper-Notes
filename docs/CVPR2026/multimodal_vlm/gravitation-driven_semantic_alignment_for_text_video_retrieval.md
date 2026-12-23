@@ -13,6 +13,9 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gravitation-Driven Semantic Alignment for Text Video Retrieval
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态VLM  
 **关键词**: 文本-视频检索, 概率嵌入, 高斯分布, 语义引力, 不确定性建模  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/)  
 
 ## 一句话总结
 GraviAlign 把跨模态语义对齐类比成万有引力，将文本/视频的高斯嵌入对齐分数拆成"语义引力（吸引）"和"几何重叠（重叠度）"两个正交、闭式可解的因子，每个因子都有独立否决权，在三个文本-视频检索基准上稳定超过 CLIP-ViP 基线 1.6%~2.6% R@1。

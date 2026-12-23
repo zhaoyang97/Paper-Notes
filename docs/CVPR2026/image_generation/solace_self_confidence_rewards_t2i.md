@@ -13,6 +13,9 @@ tags:
   - "后训练对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLACE: Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **作者**: Seungwook Kim, Minsu Cho (POSTECH / RLWRLD)  
 **领域**: 扩散模型 / 图像生成 / 后训练  
 **关键词**: 文本到图像, 自信心奖励, Flow-GRPO, 免外部奖励, 后训练对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/](https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/)  
 
 ## 一句话总结
 用T2I模型自身的去噪自信心（对注入噪声的恢复精度）作为内在奖励替代外部奖励模型做后训练，在组合生成、文字渲染、文图对齐上获一致提升，且与外部奖励互补可缓解reward hacking。

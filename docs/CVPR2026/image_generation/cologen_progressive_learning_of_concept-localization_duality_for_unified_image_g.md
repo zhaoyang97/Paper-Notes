@@ -13,13 +13,17 @@ tags:
   - "FLUX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLoGen: Progressive Learning of Concept-Localization Duality for Unified Image Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.22150](https://arxiv.org/abs/2602.22150)  
 **代码**: 暂无  
 **领域**: 统一图像生成 / 扩散模型  
-**关键词**: 统一生成框架, 概念-定位对偶性, 渐进式训练, 专家路由, FLUX
+**关键词**: 统一生成框架, 概念-定位对偶性, 渐进式训练, 专家路由, FLUX  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/](https://papernotes.org/CVPR2026/image_generation/cologen_progressive_learning_of_concept-localization_duality_for_unified_image_g/)  
 
 ## 一句话总结
 

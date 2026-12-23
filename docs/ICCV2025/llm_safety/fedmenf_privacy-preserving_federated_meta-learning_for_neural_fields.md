@@ -13,13 +13,17 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMeNF: Privacy-Preserving Federated Meta-Learning for Neural Fields
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.06301](https://arxiv.org/abs/2508.06301)  
 **代码**: [GitHub](https://github.com/junhyeog/FedMeNF)  
 **领域**: 安全  
-**关键词**: 联邦学习, 元学习, 神经场, 隐私保护, 隐式神经表示
+**关键词**: 联邦学习, 元学习, 神经场, 隐私保护, 隐式神经表示  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/](https://papernotes.org/ICCV2025/llm_safety/fedmenf_privacy-preserving_federated_meta-learning_for_neural_fields/)  
 
 ## 一句话总结
 本文首次研究在私有数据场景下的联邦神经场（Neural Fields）元学习问题，揭示了现有联邦元学习方法在神经场任务中的严重隐私泄露机制，并提出FedMeNF，通过隐私保护损失函数正则化局部元梯度中的隐私信息，在保持快速优化能力的同时有效保护客户端数据隐私。

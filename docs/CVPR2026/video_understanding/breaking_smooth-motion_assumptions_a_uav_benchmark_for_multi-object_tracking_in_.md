@@ -13,13 +13,17 @@ tags:
   - "轨迹断裂"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Smooth-Motion Assumptions: A UAV Benchmark for Multi-Object Tracking in Complex and Adverse Conditions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Breaking_Smooth-Motion_Assumptions_A_UAV_Benchmark_for_Multi-Object_Tracking_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/kxzhang-lab/DynUAV  
 **领域**: 视频理解 / 无人机感知 / 多目标跟踪  
-**关键词**: UAV-MOT、ego-motion、跟踪基准、运动模糊、轨迹断裂
+**关键词**: UAV-MOT、ego-motion、跟踪基准、运动模糊、轨迹断裂  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/](https://papernotes.org/CVPR2026/video_understanding/breaking_smooth-motion_assumptions_a_uav_benchmark_for_multi-object_tracking_in_/)  
 
 ## 一句话总结
 作者提出 DynUAV——一个故意用激进无人机机动制造强烈自运动（ego-motion）的多目标跟踪基准（42 段视频、170 万+ 标注框、8 类目标），打破现有 UAV-MOT 数据集"平滑近线性运动"的隐含假设，并用 11 个 SOTA 跟踪器证明：在剧烈视角/尺度突变下，现有方法的检测和关联会同时崩盘。

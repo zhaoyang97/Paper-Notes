@@ -13,13 +13,17 @@ tags:
   - "临床问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demo: Guide-RAG: Evidence-Driven Corpus Curation for Retrieval-Augmented Generation in Long COVID
 
 **会议**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2510.15782](https://arxiv.org/abs/2510.15782)  
 **代码**: 无  
 **领域**: 医学NLP  
-**关键词**: RAG, 长新冠, 语料库策展, LLM-as-a-judge, 临床问答
+**关键词**: RAG, 长新冠, 语料库策展, LLM-as-a-judge, 临床问答  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/](https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/)  
 
 ## 一句话总结
 系统评估了六种 RAG 语料库配置用于长新冠（Long COVID）临床问答，发现将临床指南与高质量系统综述结合的 GS-4 配置在 faithfulness、relevance 和 comprehensiveness 三维度上一致优于单指南和大规模文献库方案，并提出 Guide-RAG 框架和 LongCOVID-CQ 评估数据集。

@@ -13,13 +13,17 @@ tags:
   - "spontaneous alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.21505](https://arxiv.org/abs/2505.21505)  
 **代码**: [https://github.com/NJUNLP/Language-Neurons-Alignment](https://github.com/NJUNLP/Language-Neurons-Alignment)  
 **领域**: 多语言翻译  
-**关键词**: multilingual LLM, language neurons, alignment mechanism, ternary classification, spontaneous alignment
+**关键词**: multilingual LLM, language neurons, alignment mechanism, ternary classification, spontaneous alignment  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/](https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/)  
 
 ## 一句话总结
 提出三元神经元分类（语言特定/语言相关/通用），将 LLM 多语言推理分为四阶段分析，发现多语言对齐通过增加语言相关神经元（减少语言特定神经元）来提升性能，且在未训练语言上也产生"自发多语言对齐"效应。

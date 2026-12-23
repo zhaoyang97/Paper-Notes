@@ -13,13 +13,17 @@ tags:
   - "文本驱动注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeteorPred: A Meteorological Multimodal Large Model and Dataset for Severe Weather Event Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_MeteorPred_A_Meteorological_Multimodal_Large_Model_and_Dataset_for_Severe_CVPR_2026_paper.html)  
 **代码**: https://github.com/tsluvjk/MeteorPred  
 **领域**: 多模态VLM / 气象遥感  
-**关键词**: 灾害天气预警, 多模态大模型, 4D气象数据, 即插即用融合模块, 文本驱动注意力
+**关键词**: 灾害天气预警, 多模态大模型, 4D气象数据, 即插即用融合模块, 文本驱动注意力  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/](https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/)  
 
 ## 一句话总结
 本文构建了首个大规模灾害天气预警多模态数据集 MP-Bench（42 万对 ERA5 气象场+预警文本），并提出能直接吃 4D 气象张量的多模态大模型 MMLM——通过三个分别作用于时间、空间、垂直气压层的即插即用融合模块，把高维气象数据对齐到 LLM 生成自然语言预警。

@@ -13,13 +13,17 @@ tags:
   - "强制提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FA: Forced Prompt Learning of Vision-Language Models for Out-of-Distribution Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.04511](https://arxiv.org/abs/2507.04511)  
 **代码**: [https://github.com/0xFAFA/FA](https://github.com/0xFAFA/FA)  
 **领域**: 多模态VLM  
-**关键词**: OOD检测, CLIP提示学习, 少样本学习, 分布外检测, 强制提示
+**关键词**: OOD检测, CLIP提示学习, 少样本学习, 分布外检测, 强制提示  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/](https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/)  
 
 ## 一句话总结
 提出FA（Forced prompt leArning），通过引入一个可学习的"强制提示"并迫使其产生比冻结原始提示更高的ID类别匹配度，使提示学到超越标签文本语义的丰富ID类别描述，在无需外部辅助数据和额外参数的条件下显著提升基于CLIP的少样本OOD检测性能。

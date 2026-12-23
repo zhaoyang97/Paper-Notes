@@ -13,13 +13,17 @@ tags:
   - "abstention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: How Elicitation Protocols Shape the Stated-Revealed Preference Gap in Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2601.21975](https://arxiv.org/abs/2601.21975)  
 **代码**: https://github.com/SPAR-SvR/Mind-the-Gap (有)  
 **领域**: LLM 评测 / AI alignment / 偏好建模  
-**关键词**: stated-revealed preference、价值对齐、elicitation protocol、neutrality、abstention
+**关键词**: stated-revealed preference、价值对齐、elicitation protocol、neutrality、abstention  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/](https://papernotes.org/ACL2026/llm_nlp/mind_the_gap_how_elicitation_protocols_shape_the_stated-revealed_preference_gap_/)  
 
 ## 一句话总结
 作者在 LitmusValues / AIRiskDilemmas 框架上把 forced-choice 升级为 expanded-choice（允许 "Equal Preference" 和 "Depends" 中立选项），系统评测 24 个 LLM 发现：在 stated 侧允许中立可以把 SvR Spearman 相关 ρ 从 ~0.2 大幅提升到 ~0.7（因为过滤掉了模型本来就没立场的弱信号），但 revealed 侧也允许中立反而把 ρ 打到接近 0 甚至负值（很多模型在情境化场景里几乎全选 Depends/Equal），同时验证基于 stated ranking 的 system prompt steering 在 16-value 大集合下普遍不可靠——结论是 **SvR gap 高度依赖 elicitation protocol，偏好评测必须显式建模"无定见"状态**。

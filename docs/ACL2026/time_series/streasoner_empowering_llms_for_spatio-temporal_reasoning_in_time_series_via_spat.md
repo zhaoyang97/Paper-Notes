@@ -13,6 +13,9 @@ tags:
   - "多模态LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STReasoner: Empowering LLMs for Spatio-Temporal Reasoning in Time Series via Spatial-Aware Reinforcement Learning
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LingFengGold/STReasoner  
 **领域**: 时空推理 / 自动驾驶  
 **关键词**: 时空时间序列, 空间感知强化学习, S-GRPO, 合成数据, 多模态LLM  
+**网页版**: [https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/](https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/)  
 
 ## 一句话总结
 STReasoner 用网络 SDE 合成带图结构和文本语义的时空时间序列数据，再通过时间序列编码器、三阶段训练和空间感知 S-GRPO，让 LLM 学会基于时间动态与空间依赖做显式推理。

@@ -13,13 +13,17 @@ tags:
   - "矢量图形理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM4SVG: Empowering LLMs to Understand and Generate Complex Vector Graphics
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.11102](https://arxiv.org/abs/2412.11102)  
 **代码**: [https://ximinng.github.io/LLM4SVGProject/](https://ximinng.github.io/LLM4SVGProject/)  
 **领域**: LLM / NLP / 矢量图形生成  
-**关键词**: SVG生成, 语义token, LLM微调, 指令跟随, 矢量图形理解
+**关键词**: SVG生成, 语义token, LLM微调, 指令跟随, 矢量图形理解  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/](https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/)  
 
 ## 一句话总结
 提出 LLM4SVG 框架，通过定义 55 个可学习的 SVG 语义 token 替代原始 XML 标签，结合 250K 高质量 SVG 和 580K 指令数据的 SVGX-SFT 数据集进行两阶段指令微调，使 GPT-2、Phi-2、Falcon 等开源 LLM 能高质量理解和生成复杂矢量图形，GPT-2 XL 版本达 FID 64.11、CLIPScore 0.3496，大幅超越 GPT-4o（127.78 FID）和所有现有 SVG 生成方法。

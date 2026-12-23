@@ -13,13 +13,17 @@ tags:
   - "布局优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAT3D: Physics-Augmented Text-to-3D Scene Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iIRxFkeCuY](https://openreview.net/forum?id=iIRxFkeCuY)  
 **代码**: https://github.com/Simulation-Intelligence/PAT3D  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D场景、物理仿真、可微刚体仿真、场景树、布局优化
+**关键词**: 文本到3D场景、物理仿真、可微刚体仿真、场景树、布局优化  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/](https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/)  
 
 ## 一句话总结
 PAT3D 把视觉语言模型推理和可微刚体接触仿真接进文本到 3D 场景生成流水线，先用参考图抽出物体间的支撑依赖搭成场景树、再生成一个无穿插的初始布局，最后用「仿真在环」的可微优化让场景在重力下收敛到既稳定又不穿插、还贴合文本语义的静态平衡，成为第一个能直接拿去做编辑和机器人操作的「仿真就绪」场景生成方法。

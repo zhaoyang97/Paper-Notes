@@ -13,13 +13,17 @@ tags:
   - "线性探测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model
 
 **会议**: ICLR2026  
 **arXiv**: [2512.11582](https://arxiv.org/abs/2512.11582)  
 **代码**: [https://github.com/SamGijsen/Brain-Semantoks](https://github.com/SamGijsen/Brain-Semantoks)  
 **领域**: 时间序列  
-**关键词**: fMRI基础模型, 自蒸馏, 语义分词器, 脑动态表征学习, 线性探测
+**关键词**: fMRI基础模型, 自蒸馏, 语义分词器, 脑动态表征学习, 线性探测  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/](https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/)  
 
 ## 一句话总结
 提出 Brain-Semantoks，一种基于语义分词器和自蒸馏目标的 fMRI 基础模型，将大脑功能网络聚合为鲁棒的语义 token，并通过跨时间视角的一致性学习抽象的脑动态表征，在线性探测设置下即可达到 SOTA 性能。

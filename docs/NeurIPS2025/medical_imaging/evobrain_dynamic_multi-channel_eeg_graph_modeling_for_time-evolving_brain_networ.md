@@ -15,13 +15,17 @@ tags:
   - "表达力分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoBrain: Dynamic Multi-Channel EEG Graph Modeling for Time-Evolving Brain Networks
 
 **会议**: NeurIPS2025 Spotlight  
 **arXiv**: [2509.15857](https://arxiv.org/abs/2509.15857)  
 **代码**: [GitHub](https://github.com/Kotoge/EvoBrain)  
 **领域**: 脑电信号分析 / 动态图神经网络  
-**关键词**: EEG, 动态图, 癫痫检测, Mamba, 时空建模, GCN, 表达力分析
+**关键词**: EEG, 动态图, 癫痫检测, Mamba, 时空建模, GCN, 表达力分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/](https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/)  
 
 ## 一句话总结
 

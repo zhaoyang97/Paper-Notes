@@ -13,13 +13,17 @@ tags:
   - "MLLM 策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptLoop: Plug-and-Play Prompt Refinement via Latent Feedback for Diffusion Model Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_PromptLoop_Plug-and-Play_Prompt_Refinement_via_Latent_Feedback_for_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 奖励对齐 / 强化学习  
-**关键词**: 扩散模型对齐, prompt refinement, 闭环强化学习, latent feedback, MLLM 策略
+**关键词**: 扩散模型对齐, prompt refinement, 闭环强化学习, latent feedback, MLLM 策略  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/](https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/)  
 
 ## 一句话总结
 PromptLoop 用一个 RL 训练的多模态大模型作策略，在扩散采样过程中**逐步**读取中间潜变量、迭代改写 prompt，让"只改 prompt 不改权重"的对齐方式获得与直接微调扩散模型权重同构的闭环结构，从而即插即用地提升奖励对齐、跨模型泛化并抑制 reward hacking，推理开销仅增加约 20%。

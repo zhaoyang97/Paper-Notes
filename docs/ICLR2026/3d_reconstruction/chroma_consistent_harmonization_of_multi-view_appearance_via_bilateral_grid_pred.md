@@ -14,6 +14,9 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHROMA: Consistent Harmonization of Multi-View Appearance via Bilateral Grid Prediction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 外观协调, 双边网格, 多视角一致性, 3D 高斯泼溅, 前馈 Transformer, 自监督  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/](https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/)  
 
 ## 一句话总结
 CHROMA 用一个多视角感知的 Transformer 一次性为整段图像序列预测逐帧 3D 双边网格仿射变换，把因相机 ISP/曝光差异造成的外观不一致前馈式地校正到同一参考帧，从而在不拖慢 3DGS 训练的前提下显著提升新视角合成质量。

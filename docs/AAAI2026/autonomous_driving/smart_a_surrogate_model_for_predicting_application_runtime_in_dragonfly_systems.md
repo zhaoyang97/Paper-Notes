@@ -14,13 +14,17 @@ tags:
   - "运行时预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smart: A Surrogate Model for Predicting Application Runtime in Dragonfly Systems
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11111](https://arxiv.org/abs/2511.11111)  
 **代码**: [https://github.com/SPEAR-UIC/SMART](https://github.com/SPEAR-UIC/SMART)  
 **领域**: 高性能计算 / 网络模拟 / 代理模型  
-**关键词**: Dragonfly 网络, 图神经网络, 大语言模型, 代理模型, 混合仿真, 运行时预测
+**关键词**: Dragonfly 网络, 图神经网络, 大语言模型, 代理模型, 混合仿真, 运行时预测  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/](https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/)  
 
 ## 一句话总结
 

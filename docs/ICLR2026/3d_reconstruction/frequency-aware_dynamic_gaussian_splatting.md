@@ -14,6 +14,9 @@ tags:
   - "傅里叶嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Aware Dynamic Gaussian Splatting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 动态高斯泼溅, 4D 重建, 运动模糊, 频率感知, 形变场, 傅里叶嵌入  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/)  
 
 ## 一句话总结
 本文从频率视角揭示动态 3DGS 运动模糊的根因——"高频渲染细节"与"高频运动"在固定高斯核上互相争抢表达力，提出频率分化高斯核（FDGK）+ 傅里叶形变网络（FDN），把细节表达与运动建模解耦，在合成/真实 4D 基准上显著减少模糊并刷新 SOTA。

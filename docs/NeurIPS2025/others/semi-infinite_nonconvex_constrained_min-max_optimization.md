@@ -12,13 +12,17 @@ tags:
   - "收敛复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-infinite Nonconvex Constrained Min-Max Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12007](https://arxiv.org/abs/2510.12007)  
 **代码**: 暂无  
 **领域**: 其他  
-**关键词**: 半无穷规划, 非凸约束, Min-Max优化, 动态障碍法, 收敛复杂度
+**关键词**: 半无穷规划, 非凸约束, Min-Max优化, 动态障碍法, 收敛复杂度  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/](https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/)  
 
 ## 一句话总结
 

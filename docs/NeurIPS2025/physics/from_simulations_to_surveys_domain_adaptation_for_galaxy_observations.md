@@ -13,13 +13,17 @@ tags:
   - "GeomLoss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Simulations to Surveys: Domain Adaptation for Galaxy Observations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18590](https://arxiv.org/abs/2511.18590)  
 **代码**: [GitHub](https://github.com/ahmedsalim3/galaxy-da)  
 **领域**: 天体物理 / 域适应  
-**关键词**: domain adaptation, galaxy morphology, optimal transport, simulation-to-survey, GeomLoss
+**关键词**: domain adaptation, galaxy morphology, optimal transport, simulation-to-survey, GeomLoss  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/](https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/)  
 
 ## 一句话总结
 构建从模拟星系（TNG50）到真实巡天观测（SDSS）的域适应 pipeline，通过特征级对齐（欧几里得距离 + 最优传输 + top-$k$ 软匹配损失）和可训练权重调度，将星系形态分类的目标域准确率从 46.8%（无适应）提升到 87.3%，Macro F1 从 0.298 提升到 0.626。

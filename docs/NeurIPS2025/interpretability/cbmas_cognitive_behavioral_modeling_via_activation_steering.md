@@ -13,13 +13,17 @@ tags:
   - "层敏感性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CBMAS: Cognitive Behavioral Modeling via Activation Steering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.06109](https://arxiv.org/abs/2601.06109)  
 **代码**: [有](https://github.com/shimamooo/CBMAS)  
 **领域**: 可解释性 / LLM行为分析  
-**关键词**: 激活引导, 认知偏差, 偏差响应曲线, logit lens, 层敏感性分析
+**关键词**: 激活引导, 认知偏差, 偏差响应曲线, logit lens, 层敏感性分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/](https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "Twisted Sequential Monte Carlo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Language Model Reasoning with Structured Multi-Level Modeling
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/xiongsiheng/MLR](https://github.com/xiongsiheng/MLR)  
 **领域**: LLM 推理 / 推理时扩展 / 过程级偏好优化  
 **关键词**: Multi-Level Reasoning, 长 CoT, 分层强化学习, Step-DPO, Twisted Sequential Monte Carlo  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/)  
 
 ## 一句话总结
 把单策略的长 CoT 生成重构成"高层规划器出步骤描述符 + 低层执行器写细节"的两层随机过程（MLR），并用 Twisted SMC 构造过程级偏好喂给迭代 Step-DPO，让小模型在有限数据预算下也能稳定做长程推理。

@@ -14,13 +14,17 @@ tags:
   - "多模态表征学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainWorld: A Structural-Prior-Conditioned Generative Model for Whole-Brain 4D fMRI Dynamics
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.17742](https://arxiv.org/abs/2606.17742)  
 **代码**: [https://github.com/braindynamics-lab/BrainWorld](https://github.com/braindynamics-lab/BrainWorld)  
 **领域**: 医学图像  
-**关键词**: 4D fMRI生成, 结构先验条件, 扩散Transformer, 基础模型, 多模态表征学习
+**关键词**: 4D fMRI生成, 结构先验条件, 扩散Transformer, 基础模型, 多模态表征学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/](https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/)  
 
 ## 一句话总结
 BrainWorld 将 4D 全脑 fMRI 动态序列生成形式化为结构先验条件引导的时空生成扩散任务，利用冻结的 sMRI 编码作为解耦的解剖背景，在两阶段潜空间扩散架构下实现 400 帧自回归推演，并评估脑区级预测表现与下游表征迁移。

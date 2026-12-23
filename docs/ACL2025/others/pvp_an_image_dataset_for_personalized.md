@@ -12,13 +12,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PVP: An Image Dataset for Personalized Visual Persuasion with Persuasion Strategies, Viewer Characteristics, and Persuasiveness Ratings
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00481](https://arxiv.org/abs/2506.00481)  
 **代码**: [https://github.com/holi-lab/PVP_Personalized_Visual_Persuasion](https://github.com/holi-lab/PVP_Personalized_Visual_Persuasion)  
 **领域**: 其他  
-**关键词**: 视觉说服, 个性化, 说服策略, 心理特征, 数据集
+**关键词**: 视觉说服, 个性化, 说服策略, 心理特征, 数据集  
+**网页版**: [https://papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/](https://papernotes.org/ACL2025/others/pvp_an_image_dataset_for_personalized/)  
 
 ## 一句话总结
 

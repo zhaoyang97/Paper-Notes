@@ -14,6 +14,9 @@ tags:
   - "model-vs-human"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Pass Filtering Improves Behavioral Alignment of Vision Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 基于 [model-vs-human](https://github.com/bethgelab/model-vs-human) 与 OpenCLIP  
 **领域**: 视觉模型可解释性 / 人机行为对齐 / 认知科学  
 **关键词**: 行为对齐, 低通滤波, 错误一致性, 形状偏好, 对比敏感度函数(CSF), model-vs-human  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/](https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/)  
 
 ## 一句话总结
 作者发现，此前被归功于"生成式目标"的 Imagen 类模型的高度人类化视觉行为，其实主要来自一个不起眼的降采样操作（等效低通滤波）；只要在**测试时**对输入图像做高斯模糊，普通判别式 CLIP 就能在 model-vs-human 基准上刷新 SOTA，把人机行为对齐的差距砍掉一半。

@@ -13,6 +13,9 @@ tags:
   - "Sequential Monte Carlo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURGE: Approximation and Training Free Particle Filter for Diffusion Surrogate
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 科学计算 / 数据同化 / 扩散模型推理  
 **关键词**: 数据同化, 粒子滤波, 扩散代理模型, Girsanov 测度变换, Sequential Monte Carlo  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/](https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/)  
 
 ## 一句话总结
 SURGE 把扩散代理模型的引导采样视为路径测度上的有偏分布，用 Girsanov 公式计算重要性权重做 SMC 重采样，从而在不重新训练、不近似 Doob $h$-变换的前提下，得到无近似偏差的扩散代理数据同化滤波器，在 Lorenz、Navier-Stokes 和 SEVIR 天气预报上一致超越 BPF/EnKF/SDA/FlowDAS。

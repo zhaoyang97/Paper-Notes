@@ -13,13 +13,17 @@ tags:
   - "范数保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spherical Steering: Geometry-Aware Activation Rotation for Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08169](https://arxiv.org/abs/2602.08169)  
 **代码**: https://github.com/chili-lab/Spherical-Steering (有)  
 **领域**: 可解释性 / 激活编辑 / Inference-time Intervention / LLM 对齐  
-**关键词**: 激活转向、超球面几何、Slerp 测地线、vMF 置信门控、范数保持
+**关键词**: 激活转向、超球面几何、Slerp 测地线、vMF 置信门控、范数保持  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/](https://papernotes.org/ICML2026/llm_evaluation/spherical_steering_geometry-aware_activation_rotation_for_language_models/)  
 
 ## 一句话总结
 本文提出 Spherical Steering：在 LLM 隐藏状态的单位超球面上，沿测地线把激活向量旋转到由对比样本估计出的"真实性方向"，而不是像传统 activation addition 那样做线性加法，从而在保持激活幅值（norm）的同时显著提升 TruthfulQA / COPA / StoryCloze 等基准的多选准确率（+10% 量级），且不损伤开放式生成质量。

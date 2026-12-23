@@ -13,13 +13,17 @@ tags:
   - "自监督音频模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wav2Sem: Plug-and-Play Audio Semantic Decoupling for 3D Speech-Driven Facial Animation
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.23290](https://arxiv.org/abs/2505.23290)  
 **代码**: [https://github.com/wslh852/Wav2Sem.git](https://github.com/wslh852/Wav2Sem.git)  
 **领域**: 人体理解  
-**关键词**: 语音驱动面部动画, 近同音词解耦, 语义特征, 即插即用模块, 自监督音频模型
+**关键词**: 语音驱动面部动画, 近同音词解耦, 语义特征, 即插即用模块, 自监督音频模型  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/](https://papernotes.org/CVPR2025/video_generation/wav2sem_plug-and-play_audio_semantic_decoupling_for_3d_speech-driven_facial_anim/)  
 
 ## 一句话总结
 

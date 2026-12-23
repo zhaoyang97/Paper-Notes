@@ -13,13 +13,17 @@ tags:
   - "分布式奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverging Preferences: When do Annotators Disagree and do Models Know?
 
 **会议**: ICML 2025  
 **arXiv**: [2410.14632](https://arxiv.org/abs/2410.14632)  
 **代码**: 无  
 **领域**: LLM对齐/RLHF  
-**关键词**: 偏好分歧, 奖励建模, 多元化对齐, LLM-as-Judge, 分布式奖励模型
+**关键词**: 偏好分歧, 奖励建模, 多元化对齐, LLM-as-Judge, 分布式奖励模型  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/](https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/)  
 
 ## 一句话总结
 本文系统分析了 RLHF 偏好数据集中标注者分歧的原因（建立了包含 10 个类别的分类法），发现超过 75% 的分歧源于个人偏好而非标注噪声，提出了分布式奖励模型（Mean-Var Reward Model）来有效区分分歧偏好与高一致偏好，并揭示了 LLM-as-Judge 评估方法在分歧情况下的系统性偏见。

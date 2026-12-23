@@ -13,13 +13,17 @@ tags:
   - "类别无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCUS: Forcing In-Context Object Localization through Visual Support Constraints and Policy Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31145](https://arxiv.org/abs/2605.31145)  
 **代码**: 待确认  
 **领域**: 目标检测 / 多模态VLM / 上下文学习  
-**关键词**: 上下文目标定位, 视觉支持约束, 注意力优化, GRPO, 类别无关
+**关键词**: 上下文目标定位, 视觉支持约束, 注意力优化, GRPO, 类别无关  
+**网页版**: [https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/](https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/)  
 
 ## 一句话总结
 FOCUS 通过"完全去除类别名 + 注意力 mask 优化 + GRPO IoU 奖励"两阶段训练，让 VLM 真正按视觉支持示例（而非语义先验）做 in-context 目标定位；7B 参数模型超 72B 模型，证明任务对齐的 inductive bias 比单纯 scaling 更重要。

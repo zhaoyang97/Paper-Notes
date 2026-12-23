@@ -14,6 +14,9 @@ tags:
   - "disaster modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Score Conditioning for Multi-Resolution Latent Systems
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/PaperSubmissionFinal/ICLR2026](https://github.com/PaperSubmissionFinal/ICLR2026)  
 **领域**: 因果推断 / 概率方法（基于分数的扩散 + 概率图模型）  
 **关键词**: causal graphical model, score-based diffusion, multi-resolution inference, variational inference, Markov blanket, disaster modeling  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/](https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/)  
 
 ## 一句话总结
 本文提出 SVGDM，把基于分数的扩散嵌进因果有向图，用「因果分数分解」让信息沿因果边在不同分辨率、不同噪声水平的观测之间传播，从而在异质、不完整观测下联合反演多个相互依赖的隐变量（如地震→滑坡→建筑损毁）。

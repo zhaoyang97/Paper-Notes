@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Select Visual Tools from Experience
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Learning_to_Select_Visual_Tools_from_Experience_CVPR_2026_paper.html)  
 **代码**: https://oodbag.github.io/vista_web/ （项目页）  
 **领域**: Agent / 多模态VLM  
-**关键词**: 工具选择, 强化学习, 可验证奖励, 视觉推理, GRPO
+**关键词**: 工具选择, 强化学习, 可验证奖励, 视觉推理, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/](https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/)  
 
 ## 一句话总结
 本文提出 VisTA（VisualToolAgent），用强化学习训练一个 agent，让它仅凭"任务做对没做对"的反馈，就自主学会从 23 个异构视觉工具里挑出对当前 query 最有用的组合，喂给一个**冻结的** VLM 推理器，在 ChartQA/Geometry3K/MathVerse/BlindTest 上显著超过免训练和微调基线，且学到的策略能直接迁移到更强的推理器（如 GPT-4o）而无需重训。

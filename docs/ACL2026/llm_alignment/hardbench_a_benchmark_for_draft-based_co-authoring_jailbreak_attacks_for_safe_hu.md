@@ -13,13 +13,17 @@ tags:
   - "红队基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarDBench: A Benchmark for Draft-Based Co-Authoring Jailbreak Attacks for Safe Human–LLM Collaborative Writing
 
 **会议**: ACL2026  
 **arXiv**: [2604.19274](https://arxiv.org/abs/2604.19274)  
 **代码**: https://github.com/untae0122/HarDBench  
 **领域**: 对齐RLHF / LLM安全  
-**关键词**: 越狱攻击, 协同写作, 偏好优化, 安全-效用平衡, 红队基准
+**关键词**: 越狱攻击, 协同写作, 偏好优化, 安全-效用平衡, 红队基准  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/](https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/)  
 
 ## 一句话总结
 论文指出"草稿协同写作"是一种被忽视的越狱面——恶意用户把残缺的危险草稿丢给 LLM 让它"润色补全"，模型的"补全本能"会压过安全护栏吐出可执行的危险细节；作者构造了 HarDBench 基准量化这一漏洞（CoJP 攻击下八个模型 ASR 全部 >80%），并提出 SUBA 偏好优化对齐，把有害草稿的拒答和良性草稿的配合同时学进去，将 ASR 压到个位数而效用几乎不掉。

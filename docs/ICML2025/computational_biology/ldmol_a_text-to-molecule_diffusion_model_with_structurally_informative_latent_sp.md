@@ -13,13 +13,17 @@ tags:
   - "结构感知表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LDMol: A Text-to-Molecule Diffusion Model with Structurally Informative Latent Space Surpasses AR Models
 
 **会议**: ICML2025  
 **arXiv**: [2405.17829](https://arxiv.org/abs/2405.17829)  
 **代码**: [jinhojsk515/LDMol](https://github.com/jinhojsk515/LDMol)  
 **领域**: 分子生成 / 药物发现  
-**关键词**: 潜在扩散模型, 文本到分子生成, 对比学习, SMILES, 结构感知表示
+**关键词**: 潜在扩散模型, 文本到分子生成, 对比学习, SMILES, 结构感知表示  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/](https://papernotes.org/ICML2025/computational_biology/ldmol_a_text-to-molecule_diffusion_model_with_structurally_informative_latent_sp/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "跨语言对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuRating: A High Quality Data Selecting Approach to Multilingual Large Language Model Pretraining
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01785](https://arxiv.org/abs/2507.01785)  
 **代码**: [https://github.com/aialt/MuRater](https://github.com/aialt/MuRater)  
 **领域**: 信息检索  
-**关键词**: 多语言数据选择, 预训练数据质量, Bradley-Terry模型, 配对比较, 跨语言对齐
+**关键词**: 多语言数据选择, 预训练数据质量, Bradley-Terry模型, 配对比较, 跨语言对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/](https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/)  
 
 ## 一句话总结
 

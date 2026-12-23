@@ -13,13 +13,17 @@ tags:
   - "域感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.06795](https://arxiv.org/abs/2604.06795)  
 **代码**: [GitHub](https://github.com/quanghuy6997/FedDAP)  
 **领域**: 安全  
-**关键词**: 联邦学习, 域偏移, 原型学习, 对比学习, 域感知
+**关键词**: 联邦学习, 域偏移, 原型学习, 对比学习, 域感知  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/](https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "忠实性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Copy-Paste to Mitigate Large Language Model Hallucinations
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00508](https://arxiv.org/abs/2510.00508)  
 **代码**: [https://github.com/longyongchao/CopyPasteLLM](https://github.com/longyongchao/CopyPasteLLM)  
 **领域**: 幻觉检测  
-**关键词**: 幻觉缓解, RAG, 复制粘贴, DPO, 忠实性
+**关键词**: 幻觉缓解, RAG, 复制粘贴, DPO, 忠实性  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/](https://papernotes.org/ICLR2026/hallucination/copy-paste_to_mitigate_large_language_model_hallucinations/)  
 
 ## 一句话总结
 提出 Copy-Paste 生成范式，通过训练 LLM 优先直接复制检索上下文中的片段来生成回答，而非自由改写，配合高复制偏好的 DPO 训练，在反事实 RAG 基准上将忠实度从 80.2% 提升到 92.8%。

@@ -13,13 +13,17 @@ tags:
   - "SpeechLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=17DNmdQ9aU](https://openreview.net/forum?id=17DNmdQ9aU)  
 **代码**: https://github.com/Tencent/StableToken  
 **领域**: 语音 / 音频  
-**关键词**: 语义语音 tokenizer、噪声鲁棒性、比特级投票、共识训练、SpeechLLM
+**关键词**: 语义语音 tokenizer、噪声鲁棒性、比特级投票、共识训练、SpeechLLM  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/](https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/)  
 
 ## 一句话总结
 针对语义语音 tokenizer「对人耳听不出来的微小噪声极其脆弱、token 序列会剧烈跳变」这一痛点，StableToken 用「多分支量化 + 可微比特级多数投票」的 Voting-LFQ 架构加上「噪声感知共识训练」，把噪声下的 Unit Edit Distance 从 26.17% 降到 10.17%（相对降 60%+），并直接带动下游 SpeechLLM 在 ASR/SER/TTS 上的鲁棒性大涨。

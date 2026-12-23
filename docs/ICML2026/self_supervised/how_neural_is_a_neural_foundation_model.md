@@ -13,13 +13,17 @@ tags:
   - "数字孪生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How 'Neural' is a Neural Foundation Model?
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21508](https://arxiv.org/abs/2601.21508)  
 **代码**: 无（基于已公开 FNN + 已公开 manifolds pipeline 复用）  
 **领域**: 神经科学基础模型 / 可解释性 / 表示学习  
-**关键词**: Neural Foundation Model, 解码流形, 编码流形, tubularity 指标, 数字孪生
+**关键词**: Neural Foundation Model, 解码流形, 编码流形, tubularity 指标, 数字孪生  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/](https://papernotes.org/ICML2026/self_supervised/how_neural_is_a_neural_foundation_model/)  
 
 ## 一句话总结
 作者把一只"小白鼠视觉皮层的 SOTA 基础模型（FNN）"当成生理学实验对象，用解码流形 / 编码流形 / 解码轨迹三件套挨个分析它的 encoder / recurrent / readout，发现 FNN 的拟合精度主要靠 readout 那一堆同质 feature map 撑起来，而真正"像大脑"的只有 recurrent 模块；并用新提出的 tubularity 指标定量地说"早期编码层缺少生物级时间结构"，给未来神经基础模型给出"早期加 recurrence、readout 减少 feature 维度"的明确建议。

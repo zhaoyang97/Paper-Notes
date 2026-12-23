@@ -12,13 +12,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Deflection and Hallucination in Large Vision-Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12033](https://arxiv.org/abs/2604.12033)  
 **代码**: 有（发表后公开）  
 **领域**: 幻觉检测  
-**关键词**: 视觉语言模型, 幻觉检测, 拒答评估, 知识问答, 检索增强生成
+**关键词**: 视觉语言模型, 幻觉检测, 拒答评估, 知识问答, 检索增强生成  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/](https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/)  
 
 ## 一句话总结
 提出 VLM-DeflectionBench，一个包含 2775 个样本的多模态基准，通过四种评估场景（参数化/Oracle/现实/对抗）系统性地评估大型视觉语言模型在证据不足或误导时的拒答（deflection）vs 幻觉（hallucination）行为，实验覆盖 20 个 SOTA LVLM，发现几乎所有模型都无法在噪声证据下可靠拒答。

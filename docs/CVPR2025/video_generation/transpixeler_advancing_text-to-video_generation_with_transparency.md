@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransPixeler: Advancing Text-to-Video Generation with Transparency
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.03006](https://arxiv.org/abs/2501.03006)  
 **代码**: [https://wileewang.github.io/TransPixeler/](https://wileewang.github.io/TransPixeler/)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: RGBA视频生成, 透明通道, 扩散Transformer, LoRA微调, 注意力机制
+**关键词**: RGBA视频生成, 透明通道, 扩散Transformer, LoRA微调, 注意力机制  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/](https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/)  
 
 ## 一句话总结
 TransPixeler 提出在预训练的 DiT 视频生成模型中引入 alpha 通道 token，通过位置编码共享、域嵌入、部分 LoRA 微调和注意力掩码设计，在极少 RGBA 训练数据下实现高质量的 RGB 与 alpha 通道联合生成。

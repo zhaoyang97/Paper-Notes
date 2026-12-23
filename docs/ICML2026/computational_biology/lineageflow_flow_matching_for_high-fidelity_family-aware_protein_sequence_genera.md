@@ -13,13 +13,17 @@ tags:
   - "定向进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LineageFlow: Flow Matching for High-Fidelity Family-Aware Protein Sequence Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.22252](https://arxiv.org/abs/2605.22252)  
 **代码**: https://github.com/Jinx-byebye/LineageFlow (有)  
 **领域**: 蛋白质生成 / 流匹配 / 系统发育先验  
-**关键词**: 流匹配、Dirichlet 先验、祖先序列重建、蛋白家族、定向进化
+**关键词**: 流匹配、Dirichlet 先验、祖先序列重建、蛋白家族、定向进化  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/](https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/)  
 
 ## 一句话总结
 把通用的均匀/掩码噪声先验换成由祖先序列重建（ASR）得到的家族特异 Dirichlet 先验，让 Dirichlet flow matching 从"已经进化好的脚手架"出发去做结构化突变，再在中间时刻插入一次 mutate–select–amplify 的 rerouting，从而在 Pfam 8886 个家族上把家族识别准确率推到接近自然序列（95.3% vs 96.6%）、同时保持高新颖度和折叠置信度。

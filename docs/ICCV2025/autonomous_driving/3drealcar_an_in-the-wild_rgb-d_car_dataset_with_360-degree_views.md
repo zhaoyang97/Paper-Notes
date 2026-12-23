@@ -12,13 +12,17 @@ tags:
   - "3D重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DRealCar: An In-the-wild RGB-D Car Dataset with 360-degree Views
 
 **会议**: ICCV 2025  
 **arXiv**: [2406.04875](https://arxiv.org/abs/2406.04875)  
 **代码**: 无（数据集项目）  
 **领域**: 自动驾驶  
-**关键词**: 3D车辆数据集, RGB-D, 360度视角, 3D重建, 自动驾驶
+**关键词**: 3D车辆数据集, RGB-D, 360度视角, 3D重建, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/](https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/)  
 
 ## 一句话总结
 本文提出首个大规模真实3D车辆数据集3DRealCar，包含2500辆来自100+品牌的真实车辆，每辆车约200张高分辨率360度RGB-D视图，覆盖反光/标准/暗光三种光照条件，并提供13类车辆解析标注，支持3D重建、检测、生成等多种任务。

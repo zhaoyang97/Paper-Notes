@@ -13,13 +13,17 @@ tags:
   - "伪影缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Earth-Adapter: Bridge Geospatial Domain Gaps with Mixture of Frequency Adaptation
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.06220](https://arxiv.org/abs/2504.06220)  
 **代码**: [有](https://github.com/VisionXLab/Earth-Adapter)  
 **领域**: 模型压缩  
-**关键词**: 遥感语义分割, 参数高效微调, 频域分解, 混合适配器, 伪影缓解
+**关键词**: 遥感语义分割, 参数高效微调, 频域分解, 混合适配器, 伪影缓解  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/](https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/)  
 
 ## 一句话总结
 

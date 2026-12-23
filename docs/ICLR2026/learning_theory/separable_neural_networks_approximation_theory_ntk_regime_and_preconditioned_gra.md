@@ -15,6 +15,9 @@ tags:
   - "预条件梯度下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Separable Neural Networks: Approximation Theory, NTK Regime, and Preconditioned Gradient Descent
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: https://github.com/YisiLuo/SepPGD  
 **领域**: 学习理论 / NTK / 优化  
 **关键词**: 可分神经网络, 普适逼近, 神经切线核, 谱偏置, 预条件梯度下降  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/](https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/)  
 
 ## 一句话总结
 这篇论文系统补齐了可分神经网络（SepNN）的理论底座：证明 CP/TT/Tucker 型 SepNN 具备普适逼近能力，推导其无限宽/无限秩与固定秩下的 NTK regime，并提出 SepPGD 用低维可分预条件矩阵调节 NTK 谱，从而加速 INR、PINN 等网格坐标任务中的训练收敛。

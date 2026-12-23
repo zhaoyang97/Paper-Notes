@@ -14,13 +14,17 @@ tags:
   - "EXPSPACE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Are Inherently Succinct
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Yxz92UuPLQ](https://openreview.net/forum?id=Yxz92UuPLQ)  
 **代码**: 无（纯理论）  
 **领域**: 学习理论 / Transformer 表达力  
-**关键词**: Transformer 表达力, 简洁性(succinctness), 形式语言, UHAT, EXPSPACE
+**关键词**: Transformer 表达力, 简洁性(succinctness), 形式语言, UHAT, EXPSPACE  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/](https://papernotes.org/ICLR2026/learning_theory/transformers_are_inherently_succinct/)  
 
 ## 一句话总结
 这篇论文换了一把尺子看 Transformer 的能力：不问"它能识别哪些语言"，而问"它描述一个语言要多省"——结果证明固定精度 Transformer（UHAT）极其"简洁"，描述某些语言可以比 LTL 和 RNN 指数级地省、比有限自动机双指数级地省，代价是它的空性/等价性验证问题是 EXPSPACE-完全（最坏情况下不可能高效求解）。

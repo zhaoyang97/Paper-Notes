@@ -14,6 +14,9 @@ tags:
   - "XGBoost"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HLD: Approximate Hierarchical Linguistic Distribution Modeling for LLM-Generated Text Detection
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/nefugr/HLD-Detector](https://github.com/nefugr/HLD-Detector)  
 **领域**: AIGC 检测 / LLM 生成文本检测  
 **关键词**: LLM 生成文本检测, 分层语言学分布, n-gram, 贝叶斯似然比, 零样本检测, XGBoost  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/](https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/)  
 
 ## 一句话总结
 HLD 用 n-gram 在词、句法、语义三个语言学层级上分别估计人写文本(HWT)与机器文本(MGT)的分布，靠贝叶斯对数似然比把多层级差异喂给 XGBoost 做分类，既不依赖代理大模型逼近黑盒源模型的 token 分布，又比单层级方法更鲁棒，在 DetectRL 上刷到 SOTA。

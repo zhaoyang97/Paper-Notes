@@ -13,13 +13,17 @@ tags:
   - "多视图图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Graph and State-Space Modeling for Intensive Care Unit Length of Stay Prediction
 
 **会议**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2508.17554](https://arxiv.org/abs/2508.17554)  
 **代码**: [GitHub](https://github.com/ShuqiZi1/S2G-Net)  
 **领域**: 医学图像  
-**关键词**: ICU 住院时长预测, 图神经网络, 状态空间模型, Mamba, 多视图图
+**关键词**: ICU 住院时长预测, 图神经网络, 状态空间模型, Mamba, 多视图图  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/](https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/)  
 
 ## 一句话总结
 提出 S2G-Net，将 Mamba 状态空间模型的时序编码与多视图图神经网络（GraphGPS）进行双路融合，用于 ICU 住院时长（LOS）预测，在 MIMIC-IV 数据集上全面超越序列模型、图模型和混合基线。

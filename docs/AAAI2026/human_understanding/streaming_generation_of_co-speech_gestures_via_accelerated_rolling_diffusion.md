@@ -14,13 +14,17 @@ tags:
   - "motion synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Generation of Co-Speech Gestures via Accelerated Rolling Diffusion
 
 **会议**: AAAI2026  
 **arXiv**: [2503.10488](https://arxiv.org/abs/2503.10488)  
 **代码**: [GitHub](https://github.com/andrewbo29/co-speech-gestures-rolling-diffusion)  
 **领域**: 人体理解  
-**关键词**: co-speech gestures, rolling diffusion, streaming generation, real-time, noise scheduling, motion synthesis
+**关键词**: co-speech gestures, rolling diffusion, streaming generation, real-time, noise scheduling, motion synthesis  
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/](https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/)  
 
 ## 一句话总结
 提出基于 Rolling Diffusion 的流式共语手势生成框架，通过结构化渐进噪声调度将任意扩散模型转化为流式手势生成器，并引入 Rolling Diffusion Ladder Acceleration (RDLA) 实现最高 4× 加速（200 FPS），在 ZEGGS 和 BEAT 基准上全面超越基线。

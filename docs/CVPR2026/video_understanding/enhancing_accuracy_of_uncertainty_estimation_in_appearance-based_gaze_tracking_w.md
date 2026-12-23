@@ -13,13 +13,17 @@ tags:
   - "覆盖概率误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Accuracy of Uncertainty Estimation in Appearance-based Gaze Tracking with Probabilistic Evaluation and Calibration
 
 **会议**: CVPR 2026  
 **arXiv**: [2501.14894](https://arxiv.org/abs/2501.14894)  
 **代码**: 有（项目主页提供）  
 **领域**: 视频理解  
-**关键词**: 视线追踪, 不确定性估计, 后验校准, 域偏移, 覆盖概率误差
+**关键词**: 视线追踪, 不确定性估计, 后验校准, 域偏移, 覆盖概率误差  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/](https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/)  
 
 ## 一句话总结
 提出一种数据高效的后验校准方法，通过等保序回归将不确定性感知视线追踪模型的预测分布与真实观测分布对齐，并引入 Coverage Probability Error (CPE) 指标替代不可靠的误差-不确定性相关性(EUC)来评估不确定性质量。

@@ -13,13 +13,17 @@ tags:
   - "自动评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22529](https://arxiv.org/abs/2603.22529)  
 **代码**: [https://github.com/Yui010206/Ego2Web](https://github.com/Yui010206/Ego2Web)  
 **领域**: Agent  
-**关键词**: Web Agent, 第一人称视频, 多模态基准, 跨模态迁移, 自动评测
+**关键词**: Web Agent, 第一人称视频, 多模态基准, 跨模态迁移, 自动评测  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/](https://papernotes.org/CVPR2026/llm_agent/ego2web_a_web_agent_benchmark_grounded_in_egocentric_videos/)  
 
 ## 一句话总结
 

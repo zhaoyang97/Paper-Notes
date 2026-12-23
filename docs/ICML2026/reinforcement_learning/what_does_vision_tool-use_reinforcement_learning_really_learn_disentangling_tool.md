@@ -12,13 +12,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 视觉工具使用强化学习究竟学到了什么？
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01334](https://arxiv.org/abs/2602.01334)  
 **代码**: https://github.com/GAIR-NLP/Med  
 **领域**: 多模态 VLM / 强化学习 / Agent 工具使用  
-**关键词**: 视觉工具使用, 强化学习解释, 裁剪-放大工具, 多模态推理
+**关键词**: 视觉工具使用, 强化学习解释, 裁剪-放大工具, 多模态推理  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/](https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/)  
 
 ## 一句话总结
 本文提出 MED 框架系统分析视觉工具使用 RL 在裁剪-放大场景中的实际学习效果——发现 RL 训练所带来的性能提升主要源于**内在能力提升**而非工具掌握能力提升，模型主要学会了如何与工具安全共存而非真正掌握工具。

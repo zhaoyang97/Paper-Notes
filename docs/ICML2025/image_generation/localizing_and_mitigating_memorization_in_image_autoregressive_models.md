@@ -13,6 +13,9 @@ tags:
   - "数据提取攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing and Mitigating Memorization in Image Autoregressive Models
 
 **会议**: ICML2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 图像生成  
 **关键词**: 图像自回归模型, 记忆化定位, 隐私保护, UnitMem, 数据提取攻击  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/](https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/)  
 
 ## 一句话总结
 

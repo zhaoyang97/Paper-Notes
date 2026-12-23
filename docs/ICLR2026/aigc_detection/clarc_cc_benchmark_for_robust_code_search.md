@@ -14,13 +14,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARC: C/C++ Benchmark for Robust Code Search
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.04484](https://arxiv.org/abs/2603.04484)  
 **代码**: [GitHub](https://github.com/ClarcTeam/CLARC) / [HuggingFace](https://huggingface.co/datasets/ClarcTeam/CLARC)  
 **领域**: AIGC检测  
-**关键词**: 代码检索, C/C++ 基准, 编译验证, 代码嵌入, 汇编语言, 鲁棒性
+**关键词**: 代码检索, C/C++ 基准, 编译验证, 代码嵌入, 汇编语言, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/](https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/)  
 
 ## 一句话总结
 构建首个可编译的 C/C++ 代码检索基准 CLARC（6717 查询-代码对），自动化 pipeline 从 GitHub 提取代码并用 LLM+假设检验生成/验证查询；覆盖标准/匿名化/汇编/WebAssembly 四种检索场景，揭示现有代码嵌入模型过度依赖词汇特征（匿名化后 NDCG@10 从 0.89 降至 0.67）且在二进制级别检索上严重不足。

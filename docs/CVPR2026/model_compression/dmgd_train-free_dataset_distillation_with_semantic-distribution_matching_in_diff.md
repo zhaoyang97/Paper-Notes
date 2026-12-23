@@ -13,13 +13,17 @@ tags:
   - "动态软标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMGD: Train-Free Dataset Distillation with Semantic-Distribution Matching in Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DMGD_Train-Free_Dataset_Distillation_with_Semantic-Distribution_Matching_in_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 无（论文未公布）  
 **领域**: 模型压缩 / 数据集蒸馏  
-**关键词**: 数据集蒸馏, 扩散模型, 无训练引导, 最优传输, 动态软标签
+**关键词**: 数据集蒸馏, 扩散模型, 无训练引导, 最优传输, 动态软标签  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/](https://papernotes.org/CVPR2026/model_compression/dmgd_train-free_dataset_distillation_with_semantic-distribution_matching_in_diff/)  
 
 ## 一句话总结
 DMGD 把"扩散模型做数据集蒸馏"这件事拆成语义匹配和分布匹配两个解耦目标，全程只在**采样阶段**注入无训练（train-free）引导，用动态软标签提升合成样本多样性、用最优传输（OT）损失对齐目标分布结构，在 ImageNet-Woof/Nette/1K 上比需要额外微调的 SOTA 平均高 2.1%/5.4%/2.4%。

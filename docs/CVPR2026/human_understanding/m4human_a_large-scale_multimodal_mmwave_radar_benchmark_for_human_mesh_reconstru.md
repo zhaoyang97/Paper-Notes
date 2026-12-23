@@ -13,13 +13,17 @@ tags:
   - "隐私保护感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M4Human: A Large-Scale Multimodal mmWave Radar Benchmark for Human Mesh Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_M4Human_A_Large-Scale_Multimodal_mmWave_Radar_Benchmark_for_Human_Mesh_CVPR_2026_paper.html)  
 **代码/项目页**: https://fanjunqiao.github.io/M4Human-site/  
 **领域**: 人体理解 / 人体网格重建 / 毫米波雷达感知 / 多模态基准  
-**关键词**: 毫米波雷达, 人体网格重建, 多模态数据集, 原始雷达张量, 隐私保护感知
+**关键词**: 毫米波雷达, 人体网格重建, 多模态数据集, 原始雷达张量, 隐私保护感知  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/](https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/)  
 
 ## 一句话总结
 M4Human 是迄今规模最大的毫米波雷达人体网格重建（HMR）多模态基准——66.1 万帧、50 个动作、20 个被试，同步提供 RGB/深度/原始雷达张量（RT）/雷达点云（RPC）四模态与基于光学动捕的高保真 3D 网格标注，并首次给出直接在 RT 上做 HMR 的轻量基线 RT-Mesh。

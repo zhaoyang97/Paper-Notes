@@ -13,13 +13,17 @@ tags:
   - "优势加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Reinforcement Learning with Generative Trajectory Policies
 
 **会议**: ICML2026  
 **arXiv**: [2510.11499](https://arxiv.org/abs/2510.11499)  
 **代码**: https://github.com/wmd3i/gtp  
 **领域**: 强化学习 / 离线 RL / 生成式策略  
-**关键词**: 离线强化学习, ODE 流图, 一致性轨迹, Flow Matching, 优势加权
+**关键词**: 离线强化学习, ODE 流图, 一致性轨迹, Flow Matching, 优势加权  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/)  
 
 ## 一句话总结
 本文用「连续时间 ODE 解映射」把扩散策略、Flow Matching、一致性策略统一为同一族「生成轨迹策略 (GTP)」，再加上一个对齐离线样本的闭式 score 近似与一个优势加权的训练目标，使策略在 D4RL 上既能少步采样、又能在 AntMaze 等硬任务上拿到接近满分的成绩。

@@ -13,13 +13,17 @@ tags:
   - "闭环纠错"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人操作 / 具身智能  
-**关键词**: VLA, 失败恢复, 数据增强, MLLM 监控, 闭环纠错
+**关键词**: VLA, 失败恢复, 数据增强, MLLM 监控, 闭环纠错  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/](https://papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/)  
 
 ## 一句话总结
 FLARE 把机器人 VLA 的失败按"机器人姿态出错(ID)"和"环境被破坏(OOD)"分成两类，用扰动-桥接数据增强让模型自带"重试"能力、用 MLLM 离线挖掘失败视频自动学一套物体级"复位"技能，再由在线 MLLM 监控器闭环切换两种技能，把 RoboMimic 9 个接触密集任务的平均成功率从 π0.5 的 72.2% 提到 84.0%。

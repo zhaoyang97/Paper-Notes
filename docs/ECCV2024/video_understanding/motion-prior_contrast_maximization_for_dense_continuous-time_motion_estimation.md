@@ -13,13 +13,17 @@ tags:
   - "光流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion-prior Contrast Maximization for Dense Continuous-Time Motion Estimation
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.10802](https://arxiv.org/abs/2407.10802)  
 **代码**: [GitHub](https://github.com/tub-rip/MotionPriorCMax)  
 **领域**: 视频理解  
-**关键词**: 事件相机, contrast maximization, motion estimation, 自监督学习, 光流
+**关键词**: 事件相机, contrast maximization, motion estimation, 自监督学习, 光流  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/](https://papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)  
 
 ## 一句话总结
 

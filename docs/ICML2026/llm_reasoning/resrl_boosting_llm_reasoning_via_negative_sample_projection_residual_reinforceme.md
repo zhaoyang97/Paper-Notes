@@ -13,13 +13,17 @@ tags:
   - "Pass@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResRL: Boosting LLM Reasoning via Negative Sample Projection Residual Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00380](https://arxiv.org/abs/2605.00380)  
 **代码**: https://github.com/1229095296/ResRL.git (有)  
 **领域**: 强化学习 / LLM 推理 / RLVR  
-**关键词**: GRPO, 负样本投影, SVD 子空间, Lazy Likelihood Displacement, Pass@k
+**关键词**: GRPO, 负样本投影, SVD 子空间, Lazy Likelihood Displacement, Pass@k  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/](https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/)  
 
 ## 一句话总结
 ResRL 从理论上把 RLVR 中 "负样本梯度污染正样本"现象 (Lazy Likelihood Displacement) 分解成"logit × 表征"两个分量,然后在表征层用正样本的 SVD 低秩子空间做投影残差,根据每个负 token 的"正交分量能量"给它一个 [ξ,1] 区间的梯度权重——表征越像正样本(残差越小)就罚得越轻,纯错误成分才被重罚,既保住 Pass@1 又不丢 Pass@k 多样性;在 Qwen3-4B 数学任务上 Avg@16 比 NSR 提升 9.4%,Pass@128 提升 7.0%。

@@ -13,13 +13,17 @@ tags:
   - "选择模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Data Game: Characterizing the Model Competition Across Multiple Data Sources
 
 **会议**: ICML 2025  
 **arXiv**: [2505.07688](https://arxiv.org/abs/2505.07688)  
 **代码**: 无  
 **领域**: 强化学习 / 博弈论  
-**关键词**: 数据异构性, 纳什均衡, 博弈论, ML市场竞争, 选择模型
+**关键词**: 数据异构性, 纳什均衡, 博弈论, ML市场竞争, 选择模型  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/](https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/)  
 
 ## 一句话总结
 本文提出了异构数据博弈（HD-Game）框架，用博弈论分析多个ML模型提供商在异构数据源上的竞争行为，揭示了三种纯策略纳什均衡（PNE）模式——不存在、同质化和异质化——并给出了各类均衡存在的充分/必要条件。

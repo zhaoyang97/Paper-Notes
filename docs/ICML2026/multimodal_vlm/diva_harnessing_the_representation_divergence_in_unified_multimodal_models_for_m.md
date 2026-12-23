@@ -13,13 +13,17 @@ tags:
   - "后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVA: Harnessing the Representation Divergence in Unified Multimodal Models for Mutual Reinforcement
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25328](https://arxiv.org/abs/2605.25328)  
 **代码**: https://github.com/Jayyy-H/DIVA  
 **领域**: 多模态VLM / 统一多模态模型 / 表示学习  
-**关键词**: 统一多模态模型、表示分歧、互信息、共享/独有分解、后训练
+**关键词**: 统一多模态模型、表示分歧、互信息、共享/独有分解、后训练  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/](https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/)  
 
 ## 一句话总结
 DIVA 发现统一多模态模型 (UMM) 在中间层会自发把"理解"与"生成"两条信息流解耦，于是显式地把表示因子化为共享与独有两部分，用对比/CLUB 互信息约束实现"共享对齐 + 独有解耦"，在 Show-o/Liquid/Nexus-Gen 上同时提升理解 +7.82% 与生成 +8.46%，无需改架构。

@@ -13,13 +13,17 @@ tags:
   - "时间解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTG-Restore: Training-Free Diffusion Refinement for Generative Video Super-Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yesiltepe_DTG-Restore_Training-Free_Diffusion_Refinement_for_Generative_Video_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像/视频恢复  
-**关键词**: 视频超分, 扩散先验, 免训练, 无分类器引导, 时间解耦
+**关键词**: 视频超分, 扩散先验, 免训练, 无分类器引导, 时间解耦  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/](https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/)  
 
 ## 一句话总结
 DTG-Restore 提出一种**免训练、模型无关**的视频超分框架：在扩散采样时把无条件分支挪到一个更干净（噪声更小）的时间步去评估，给当前步注入一个"前瞻先验"，从而在修复低分/失真视频时既能抑制对扭曲几何的复制、又能保留外观细节，并可后接任意现成超分模块补高频，在感知质量与几何稳定性上显著优于近期扩散式视频恢复方法。

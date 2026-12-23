@@ -13,13 +13,17 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stratagem: Learning Transferable Reasoning via Trajectory-Modulated Game Self-Play
 
 **会议**: ACL2026  
 **arXiv**: [2604.17696](https://arxiv.org/abs/2604.17696)  
 **代码**: https://github.com/ydyyyy/Stratagem  
 **领域**: 代码智能 / LLM 推理 / 自博弈强化学习  
-**关键词**: self-play、迁移推理、轨迹优势调制、数学推理、代码生成
+**关键词**: self-play、迁移推理、轨迹优势调制、数学推理、代码生成  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/](https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/)  
 
 ## 一句话总结
 Stratagem 在文本游戏自博弈中不再只按输赢强化模型，而是用“抽象可迁移性”和“推理演化”两个轨迹级信号调制 advantage，使从游戏中学到的策略更能迁移到数学、通用推理和代码生成任务。

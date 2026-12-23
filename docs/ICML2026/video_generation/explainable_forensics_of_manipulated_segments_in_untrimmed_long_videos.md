@@ -13,13 +13,17 @@ tags:
   - "边界感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Forensics of Manipulated Segments in Untrimmed Long Videos
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02402](https://arxiv.org/abs/2606.02402)  
 **代码**: 待确认  
 **领域**: AIGC 检测 / AI 安全 / 视频取证  
-**关键词**: AI 生成视频检测, 时序定位, 可解释性, 长视频取证, 边界感知
+**关键词**: AI 生成视频检测, 时序定位, 可解释性, 长视频取证, 边界感知  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/](https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/)  
 
 ## 一句话总结
 本文提出了**长视频中 AI 生成片段的时序定位与可解释分析**任务，引入 **TASLE 大规模数据集**和**两阶段 MSLoc 基线方法**——通过边界感知提议生成和 MLLM 精化实现对混合真伪视频中篡改片段的精确定位和可解释推理。

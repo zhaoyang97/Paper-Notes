@@ -13,13 +13,17 @@ tags:
   - "分部积分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unbiased Gradient Estimation for Event Binning via Functional Backpropagation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BRj3HvQnSZ](https://openreview.net/forum?id=BRj3HvQnSZ)  
 **代码**: https://github.com/chjz1024/EventFBP  
 **领域**: 优化 / 梯度估计 / 事件相机视觉  
-**关键词**: 事件相机, 分箱函数, 无偏梯度, 弱导数, 分部积分
+**关键词**: 事件相机, 分箱函数, 无偏梯度, 弱导数, 分部积分  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/](https://papernotes.org/ICLR2026/optimization/unbiased_gradient_estimation_for_event_binning_via_functional_backpropagation/)  
 
 ## 一句话总结
 针对事件相机把事件「分箱」成帧时分箱函数不连续、导致直接从原始事件学习时梯度有偏的问题，本文提出**泛函反向传播（FBP）**：把分箱函数提升到泛函空间，借助分部积分让 cotangent 函数自然浮现，再从采样到的 cotangent 向量重建它，从而合成**可证明无偏**、且能逼近长程有限差分的弱导数——前向输出完全不变，只改反向传播，就让 egomotion、光流、SLAM 等任务一致受益。

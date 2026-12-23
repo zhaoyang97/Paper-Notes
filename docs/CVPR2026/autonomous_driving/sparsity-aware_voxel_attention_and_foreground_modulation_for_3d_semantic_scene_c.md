@@ -13,13 +13,17 @@ tags:
   - "长尾分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity-Aware Voxel Attention and Foreground Modulation for 3D Semantic Scene Completion
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.05780](https://arxiv.org/abs/2604.05780)  
 **代码**: [https://github.com/xyandtyh/VoxSAMNet](https://github.com/xyandtyh/VoxSAMNet)  
 **领域**: 自动驾驶 / 语义场景补全  
-**关键词**: 语义场景补全, 体素稀疏性, 前景调制, 可变形注意力, 长尾分布
+**关键词**: 语义场景补全, 体素稀疏性, 前景调制, 可变形注意力, 长尾分布  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/](https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/)  
 
 ## 一句话总结
 

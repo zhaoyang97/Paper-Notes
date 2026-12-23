@@ -12,13 +12,17 @@ tags:
   - "早期训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Guided Annealing for Domain Generalization
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.20162](https://arxiv.org/abs/2502.20162)  
 **代码**: [https://github.com/aristotelisballas/GGA](https://github.com/aristotelisballas/GGA)  
 **领域**: LLM评测  
-**关键词**: 域泛化、梯度对齐、模拟退火、域偏移、早期训练
+**关键词**: 域泛化、梯度对齐、模拟退火、域偏移、早期训练  
+**网页版**: [https://papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/](https://papernotes.org/CVPR2025/others/gradient-guided_annealing_for_domain_generalization/)  
 
 ## 一句话总结
 提出GGA方法，在训练早期通过模拟退火搜索参数空间中梯度跨域对齐的点（最小化域间梯度余弦相似度的最小值），引导模型在优化初期找到域不变特征的起始点，从而在无需数据增强的情况下提升域泛化性，可与现有DG方法组合获得显著提升。

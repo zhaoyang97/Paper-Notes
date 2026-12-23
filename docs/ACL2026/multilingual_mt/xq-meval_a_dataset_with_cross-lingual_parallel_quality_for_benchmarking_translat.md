@@ -13,13 +13,17 @@ tags:
   - "指标校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XQ-MEval: A Dataset with Cross-lingual Parallel Quality for Benchmarking Translation Metrics
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14934](https://arxiv.org/abs/2604.14934)  
 **代码**: [GitHub](https://github.com/zhiqu22/XQ-MEval)  
 **领域**: AI安全  
-**关键词**: 翻译评估指标, 跨语言评分偏差, MQM错误注入, 多语言基准, 指标校准
+**关键词**: 翻译评估指标, 跨语言评分偏差, MQM错误注入, 多语言基准, 指标校准  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/](https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/)  
 
 ## 一句话总结
 构建首个具有跨语言平行质量的翻译评估基准 XQ-MEval，通过半自动注入 MQM 错误生成可控质量的伪翻译，首次实证揭示自动评估指标的跨语言评分偏差，并提出 LGN 归一化策略有效校准多语言指标评估。

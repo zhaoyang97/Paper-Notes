@@ -13,13 +13,17 @@ tags:
   - "反物理场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rlZeILv3fm](https://openreview.net/forum?id=rlZeILv3fm)  
 **代码**: 待确认  
 **领域**: 视频生成 / 物理真实性评测  
-**关键词**: 文本到视频生成, 物理真实性, Benchmark, 多模态评测, 反物理场景
+**关键词**: 文本到视频生成, 物理真实性, Benchmark, 多模态评测, 反物理场景  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/](https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/)  
 
 ## 一句话总结
 PhyWorldBench 构建了一个覆盖 50 类物理子现象、1,050 个提示词和 12 个主流文本到视频模型的大规模 benchmark，用人工评测与 context-aware MLLM 评估器系统揭示了当前视频生成模型在真实物理、复杂交互和反物理指令遵循上的明显短板。

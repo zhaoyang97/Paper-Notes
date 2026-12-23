@@ -13,6 +13,9 @@ tags:
   - "Pareto 前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Multi-Objective Optimization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/xinyuzc/in-context-moo  
 **领域**: 优化 / 多目标黑盒优化  
 **关键词**: 多目标优化, 贝叶斯优化, 摊销优化, Transformer, Pareto 前沿  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/](https://papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/)  
 
 ## 一句话总结
 TAMO 把多目标黑盒优化从“每个新任务重新拟合 surrogate + 优化 acquisition”的 MOBO 流程，改成一个离线训练好的维度无关 Transformer policy，在测试时只靠历史观测和候选池做一次前向传播就给出下一次查询，并在多个合成与真实任务上保持接近或更好的 Pareto 质量，同时把提案时间降低约 $50\times$ 到 $1000\times$。

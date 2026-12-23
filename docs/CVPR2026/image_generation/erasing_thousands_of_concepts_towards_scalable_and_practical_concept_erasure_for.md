@@ -13,6 +13,9 @@ tags:
   - "白盒鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erasing Thousands of Concepts: Towards Scalable and Practical Concept Erasure for Text-to-Image Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 扩散模型 / AI安全  
 **关键词**: 概念擦除, 文生图扩散, 最优传输, 混合专家, 白盒鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/](https://papernotes.org/CVPR2026/image_generation/erasing_thousands_of_concepts_towards_scalable_and_practical_concept_erasure_for/)  
 
 ## 一句话总结
 ETC 把每个概念建模成文本嵌入上的 Student-t 混合分布，用仿射最优传输把目标概念映射到一个"匿名"分布、并从分布边界自动采样锚点（免去人工挑锚点），再用一个 MoE 擦除模块 MoEraser 配合"噪声注入-恢复"训练，在 SDv1.4 / SDv3.5-L 上一次性擦除 2000+ 个跨域概念且能抵抗"删模块"的白盒攻击，规模和精度都刷到 SOTA。

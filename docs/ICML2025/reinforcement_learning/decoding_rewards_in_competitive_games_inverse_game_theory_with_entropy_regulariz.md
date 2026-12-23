@@ -15,13 +15,17 @@ tags:
   - "可辨识性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Rewards in Competitive Games: Inverse Game Theory with Entropy Regularization
 
 **会议**: ICML2025  
 **arXiv**: [2601.12707](https://arxiv.org/abs/2601.12707)  
 **代码**: 无  
 **领域**: 逆博弈论 / 逆强化学习  
-**关键词**: 逆博弈论, 零和博弈, 熵正则化, Quantal Response Equilibrium, Markov博弈, 奖励恢复, 可辨识性
+**关键词**: 逆博弈论, 零和博弈, 熵正则化, Quantal Response Equilibrium, Markov博弈, 奖励恢复, 可辨识性  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/](https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/)  
 
 ## 一句话总结
 提出基于熵正则化的零和博弈逆问题统一框架，利用 Quantal Response Equilibrium (QRE) 在线性假设下建立奖励函数的可辨识性条件，并给出从观测动作恢复奖励函数的置信集构造算法，附带 $\mathcal{O}(T^{-1/2})$ 收敛速率保证。

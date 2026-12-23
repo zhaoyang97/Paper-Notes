@@ -13,13 +13,17 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAFT: Geometric Refinement and Fitting Transformer for Human Scene Reconstruction
 
 **会议**: ECCV 2026  
 **arXiv**: [2604.19624](https://arxiv.org/abs/2604.19624)  
 **项目页**: https://pradyumnaym.github.io/graft (有代码/视频)    
 **领域**: 人体理解  
-**关键词**: 人体-场景交互重建, 几何探针, 迭代细化, Transformer, 物理合理性
+**关键词**: 人体-场景交互重建, 几何探针, 迭代细化, Transformer, 物理合理性  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/](https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/)  
 
 ## 一句话总结
 GRAFT 是一个学习到的"人体-场景交互先验"，它将基于优化的物理合理性拟合过程"摊销"进一个前馈 Transformer 中——通过几何探针将人体-场景的相对关系编码为 24 个紧凑 token，在循环迭代中预测"交互梯度"纠正漂浮和穿透，最终以 0.2s 的前馈速度达到优化方法级别的交互质量，且可作为即插即用先验提升任何前馈方法。

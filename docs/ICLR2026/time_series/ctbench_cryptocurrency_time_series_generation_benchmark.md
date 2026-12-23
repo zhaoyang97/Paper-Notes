@@ -13,13 +13,17 @@ tags:
   - "金融指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTBench: Cryptocurrency Time Series Generation Benchmark
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RzT2sombPD](https://openreview.net/forum?id=RzT2sombPD)  
 **代码**: https://github.com/MilleXi/CTBench/  
 **领域**: 时序生成 / 量化金融 / Benchmark  
-**关键词**: 加密货币、时序生成、双任务评测、统计套利、金融指标
+**关键词**: 加密货币、时序生成、双任务评测、统计套利、金融指标  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/](https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/)  
 
 ## 一句话总结
 CTBench 是第一个专门面向加密货币市场的时序生成（TSG）基准，用 452 个币种的小时级数据、13 个金融指标和"预测效用 + 统计套利"双任务评测框架，系统横评了 5 大家族 8 个 SOTA 生成模型，揭示出"统计保真度高 ≠ 真能赚钱"这一核心权衡，并给出按市场行情选模型的实操指南。

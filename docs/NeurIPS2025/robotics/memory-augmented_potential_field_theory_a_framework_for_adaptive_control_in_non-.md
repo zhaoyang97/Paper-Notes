@@ -13,13 +13,17 @@ tags:
   - "stochastic optimal control"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Augmented Potential Field Theory: A Framework for Adaptive Control in Non-Convex Domains
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19672](https://arxiv.org/abs/2509.19672)  
 **代码**: [GitHub](https://anonymous.4open.science/r/MA_MPPI-6555)  
 **领域**: 控制理论 / 机器人控制 / 优化  
-**关键词**: potential field, memory augmentation, MPPI, non-convex optimization, stochastic optimal control
+**关键词**: potential field, memory augmentation, MPPI, non-convex optimization, stochastic optimal control  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/](https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/)  
 
 ## 一句话总结
 提出记忆增强势场理论（MAPFT），在随机最优控制中维护一个动态记忆模块来检测并编码状态空间的拓扑特征（局部最小值、低梯度区等），通过动态修改价值函数景观实现非凸环境下的自适应控制，在 Humanoid-v4 等任务上比最优 RL 方法（SAC）提升 27% 累积奖励，且局部最优逃逸率从 ~30% 提升到 ~72%。

@@ -13,13 +13,17 @@ tags:
   - "模糊覆盖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cover Learning for Large-Scale Topology Representation
 
 **会议**: ICML2025  
 **arXiv**: [2503.09767](https://arxiv.org/abs/2503.09767)  
 **代码**: [github.com/luisscoccola/shapediscover](https://github.com/luisscoccola/shapediscover)  
 **领域**: LLM 其他  
-**关键词**: Cover Learning, 拓扑数据分析, 单纯复形, Nerve 构造, 模糊覆盖
+**关键词**: Cover Learning, 拓扑数据分析, 单纯复形, Nerve 构造, 模糊覆盖  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/](https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/)  
 
 ## 一句话总结
 

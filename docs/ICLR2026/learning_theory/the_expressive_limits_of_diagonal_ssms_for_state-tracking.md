@@ -15,12 +15,16 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Expressive Limits of Diagonal SSMs for State-Tracking
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01959](https://arxiv.org/abs/2603.01959)  
 **领域**: 序列建模 / 理论  
-**关键词**: 状态空间模型, 表达能力, 群状态追踪, 对角SSM, 可解群, Mamba
+**关键词**: 状态空间模型, 表达能力, 群状态追踪, 对角SSM, 可解群, Mamba  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/](https://papernotes.org/ICLR2026/learning_theory/the_expressive_limits_of_diagonal_ssms_for_state-tracking/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Native Adversarial Synthesis for Enhanced Medical Segmentation Generalization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 医学图像  
 **关键词**: 扩散增强, 对抗性合成, 噪声重选, 医学分割, 泛化  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/](https://papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/)  
 
 ## 一句话总结
 这篇论文指出扩散模型用于医学分割数据增强时，真正驱动泛化的不是视觉逼真度而是"合成对抗性"（合成样本诱导的经验损失），且只有落在流形上的**原生对抗性**有效；据此提出一个轻量插件 Adversariality Miner，仅通过重选初始噪声、不改动也不重训冻结扩散模型，就能放大原生对抗性，在多个医学分割基准上把下游 Dice 增益再提升 4~5 个点。

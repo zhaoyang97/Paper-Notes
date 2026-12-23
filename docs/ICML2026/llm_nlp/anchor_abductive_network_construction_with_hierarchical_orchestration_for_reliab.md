@@ -13,13 +13,17 @@ tags:
   - "hierarchical factor space"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANCHOR: Abductive Network Construction with Hierarchical Orchestration for Reliable Probability Inference in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.10328](https://arxiv.org/abs/2605.10328)  
 **代码**: 未公开  
 **领域**: LLM 推理 / 概率推断 / 因果贝叶斯网络  
-**关键词**: abductive reasoning, Bayesian inference, LLM uncertainty, causal Bayesian network, hierarchical factor space
+**关键词**: abductive reasoning, Bayesian inference, LLM uncertainty, causal Bayesian network, hierarchical factor space  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/](https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/)  
 
 ## 一句话总结
 ANCHOR 用"自底向上溯因 + 层级聚类" 构造稠密因子空间，对下游条件做粗到细检索得到稀疏相关因子集，再联合 Naïve Bayes 与一个 LLM 现场构造的潜变量因果贝叶斯网络做后验聚合，在 LLM 高风险决策场景中显著减少 "unknown" 预测并提升概率校准。

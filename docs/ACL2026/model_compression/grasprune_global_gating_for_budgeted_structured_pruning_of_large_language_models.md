@@ -13,13 +13,17 @@ tags:
   - "投影STE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRASPrune: Global Gating for Budgeted Structured Pruning of Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.19398](https://arxiv.org/abs/2604.19398)  
 **代码**: [GitHub](https://github.com/ZiY-Wang/GRASPrune)  
 **领域**: 机器人  
-**关键词**: 结构化剪枝, 全局预算, 门控学习, KV头剪枝, 投影STE
+**关键词**: 结构化剪枝, 全局预算, 门控学习, KV头剪枝, 投影STE  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/](https://papernotes.org/ACL2026/model_compression/grasprune_global_gating_for_budgeted_structured_pruning_of_large_language_models/)  
 
 ## 一句话总结
 GRASPrune 提出了一种全局预算约束的结构化剪枝框架，通过投影直通估计器（Projected STE）在每步训练中强制满足硬掩码预算约束，联合剪枝 FFN 通道和 KV 头组，在 LLaMA-2-7B 上以 50% 参数保留达到 12.18 PPL，仅需单卡 A100 训练 6 分钟。

@@ -13,13 +13,17 @@ tags:
   - "训练目标函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Probabilistic U-Net Approach to Downscaling Climate Simulations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03197](https://arxiv.org/abs/2511.03197)  
 **代码**: [https://github.com/MaryamAlipourH/prob-unet-climate-downscaling](https://github.com/MaryamAlipourH/prob-unet-climate-downscaling)  
 **领域**: 物理/科学计算  
-**关键词**: 概率U-Net, 气候降尺度, 变分推断, 极端事件, 训练目标函数
+**关键词**: 概率U-Net, 气候降尺度, 变分推断, 极端事件, 训练目标函数  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/](https://papernotes.org/NeurIPS2025/physics/a_probabilistic_unet_approach_to_downscaling_climate_simulat/)  
 
 ## 一句话总结
 

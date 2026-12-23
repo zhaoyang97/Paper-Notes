@@ -13,13 +13,17 @@ tags:
   - "多模态安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failures to Surface Harmful Contents in Video Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.10974](https://arxiv.org/abs/2508.10974)  
 **代码**: [https://github.com/yuxincao22/VideoLLM-Failures](https://github.com/yuxincao22/VideoLLM-Failures)  
 **领域**: 模型压缩  
-**关键词**: VideoLLM, 有害内容检测, 安全漏洞, 黑盒攻击, 多模态安全
+**关键词**: VideoLLM, 有害内容检测, 安全漏洞, 黑盒攻击, 多模态安全  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/](https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/)  
 
 ## 一句话总结
 本文首次系统分析了 VideoLLM 的安全性，揭示了三种结构性设计缺陷（稀疏时间采样、空间 token 下采样、模态融合不平衡），使得视频中清晰可见的有害内容在模型生成的文本摘要中被遗漏（omission rate 超 90%），并设计了三种零查询黑盒攻击来验证漏洞严重性。

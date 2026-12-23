@@ -13,13 +13,17 @@ tags:
   - "4DGS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniGS: Animatable Gaussian Avatar from a Single Image with Inconsistent Gaussian Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.02684](https://arxiv.org/abs/2412.02684)  
 **代码**: [https://lingtengqiu.github.io/2024/AniGS/](https://lingtengqiu.github.io/2024/AniGS/)  
 **领域**: 人体理解  
-**关键词**: 3D人体重建、高斯溅射、单图生成、视频扩散、4DGS
+**关键词**: 3D人体重建、高斯溅射、单图生成、视频扩散、4DGS  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/](https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/)  
 
 ## 一句话总结
 从单张图像生成可动画 3D 人体——先用适配的 CogVideo 生成多视角标准姿态图像（含法线），再将多视角不一致性建模为 4DGS 中的时序变化来提取一致的 canonical 空间高斯模型，最后通过 SMPL-X 蒙皮驱动动画。

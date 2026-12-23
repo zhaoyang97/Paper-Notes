@@ -13,13 +13,17 @@ tags:
   - "ViT 特征注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23069](https://arxiv.org/abs/2606.23069)  
 **代码**: [https://github.com/VisualScienceLab-KHU/ReSet](https://github.com/VisualScienceLab-KHU/ReSet) (有)  
 **领域**: 目标检测  
-**关键词**: 小样本目标检测, 原型相似度学习, 文本锚定语义掩码, 分层自回归回归, ViT 特征注入
+**关键词**: 小样本目标检测, 原型相似度学习, 文本锚定语义掩码, 分层自回归回归, ViT 特征注入  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/](https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/)  
 
 ## 一句话总结
 针对原型相似度学习在小样本目标检测中的两个根本瓶颈——类间相似度margin塌缩导致类别混淆、相似度嵌入缺乏空间几何线索导致定位不准——本文提出文本锚定语义掩码（TSMa）利用文本特征抑制风格驱动的虚假相似度以扩大类间margin，同时提出阶段对齐分层自回归回归（SHARe）按ViT深度逆序注入多层级视觉特征实现渐进式边界框精修，在COCO上以+10.1 nAP大幅刷新SOTA。

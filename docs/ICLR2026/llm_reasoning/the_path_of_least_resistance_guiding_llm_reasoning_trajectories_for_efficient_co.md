@@ -12,13 +12,17 @@ tags:
   - "token reduction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Path of Least Resistance: Guiding LLM Reasoning Trajectories for Efficient Consistency
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21494](https://arxiv.org/abs/2601.21494)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: self-consistency, inference efficiency, prefix clustering, reasoning, token reduction
+**关键词**: self-consistency, inference efficiency, prefix clustering, reasoning, token reduction  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "反思数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Policy-Induced Errors: Benchmarking and Trajectory Synthesis for Robust GUI Agents
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.29447](https://arxiv.org/abs/2605.29447)  
 **代码**: https://github.com/AlibabaResearch/RoTS (有)  
 **领域**: Agent / GUI Agent / 鲁棒性 / 数据合成  
-**关键词**: GUI智能体, 策略诱发错误, 错误恢复, 轨迹树合成, 反思数据
+**关键词**: GUI智能体, 策略诱发错误, 错误恢复, 轨迹树合成, 反思数据  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/](https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/)  
 
 ## 一句话总结
 针对 GUI 智能体在真实部署中容易陷入"自己造的错误"无法恢复这一痛点，作者一边搭出 GUI-RobustEval（1216 个可执行测试，覆盖 11 种策略诱发错误 + 4 档错误深度）做细粒度评测，一边提出 RoTS——一种基于轨迹树的在线数据合成框架：在成功子树上用脆弱度 UCB 主动暴露新错误，在失败子树上用邻居经验做长程恢复回滚，最终合成 800k 反思数据，使 RoTS-32B 在 OSWorld 上拿到 47.4% SR / 33.8% All-Pass@4 的开源 SOTA。

@@ -14,6 +14,9 @@ tags:
   - "KL 散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Estimation with Discrete Diffusion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/AlbertoForesti/mutinfo-diffusion](https://github.com/AlbertoForesti/mutinfo-diffusion)  
 **领域**: 学习理论 / 信息论估计 / 离散扩散  
 **关键词**: 互信息估计, 熵估计, 离散扩散, 连续时间马尔可夫链, KL 散度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/](https://papernotes.org/ICLR2026/learning_theory/information_estimation_with_discrete_diffusion/)  
 
 ## 一句话总结
 提出 INFO-SEDD：把离散扩散（连续时间马尔可夫链）的 score 函数接到 Dynkin 公式上，直接在离散数据上估计 KL 散度、互信息与熵，绕开了"先嵌入到连续空间再估计"的老套路，在高维高互信息场景下显著更准、更稳。

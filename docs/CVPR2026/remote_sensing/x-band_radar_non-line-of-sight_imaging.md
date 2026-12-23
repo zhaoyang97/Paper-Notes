@@ -13,13 +13,17 @@ tags:
   - "自动驾驶感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-band Radar Non-Line-of-Sight Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_X-band_Radar_Non-Line-of-Sight_Imaging_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 遥感  
-**关键词**: 非视距成像, X 波段雷达, 镜面反射, 几何感知重建, 自动驾驶感知
+**关键词**: 非视距成像, X 波段雷达, 镜面反射, 几何感知重建, 自动驾驶感知  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/](https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/)  
 
 ## 一句话总结
 用 10 GHz 的 X 波段雷达取代光学/毫米波传感器做非视距（NLOS）成像，借助长波长把粗糙墙面的"漫反射"变成"镜面反射"，再配一套"稠密预测 + 几何感知残差重建"的神经网络对抗长波带来的低角分辨率，把"拐角成像"的可用距离从光学的几米一举拉到真实场景 40 m。

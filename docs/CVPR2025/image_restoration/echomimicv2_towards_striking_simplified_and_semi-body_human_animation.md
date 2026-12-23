@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.10061](https://arxiv.org/abs/2411.10061)  
 **代码**: [https://github.com/antgroup/echomimic_v2](https://github.com/antgroup/echomimic_v2)  
 **领域**: 图像修复  
-**关键词**: 人体动画、音频驱动、半身动画、姿态简化、扩散模型
+**关键词**: 人体动画、音频驱动、半身动画、姿态简化、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/](https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/)  
 
 ## 一句话总结
 提出 Audio-Pose Dynamic Harmonization（APDH）策略渐进式将控制权从全身姿态转移到音频——逐步移除关键点（保留手部）同时扩大音频控制范围（从唇部到全身），实现仅需音频+参考图+手部姿态的高质量半身动画。

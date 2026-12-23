@@ -13,13 +13,17 @@ tags:
   - "虚拟特征正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINO Eats CLIP: Adapting Beyond Knowns for Open-set 3D Object Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19432](https://arxiv.org/abs/2604.19432)  
 **代码**: 待确认  
 **领域**: 3D表示与场景理解  
-**关键词**: 开集 3D 物体检索, DINO 自监督, 多视图聚合, CLIP 语义迁移, 虚拟特征正则
+**关键词**: 开集 3D 物体检索, DINO 自监督, 多视图聚合, CLIP 语义迁移, 虚拟特征正则  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/](https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/)  
 
 ## 一句话总结
 把开集 3D 物体检索（open-set 3DOR）的视图编码器从 CLIP 换成自监督的 DINO，再用一个"分块聚合"的轻量 adapter（CAM）整合多视图局部关系、用 CLIP 文本-视觉对齐合成未见类虚拟特征（VFS）做正则，仅靠单模态视觉特征就在 4 个标准 benchmark 上全面超过依赖图文双模态的 CLIP 方法。

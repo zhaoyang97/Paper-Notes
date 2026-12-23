@@ -13,6 +13,9 @@ tags:
   - "空间智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Pursuit of Pixel Supervision for Visual Pre-training
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/facebookresearch/pixio  
 **领域**: 自监督 / 表示学习  
 **关键词**: 掩码自编码器, 数据自筛选, 稠密表示, 视觉预训练, 空间智能  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/](https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/)  
 
 ## 一句话总结
 作者把 MAE 重新拉回 web 级数据规模，提出基于重建损失的"空间数据自筛选"策略 MetaCLIP-S，再配合四处极简的算法改造（更深解码器、更大掩码块、多 CLS token），训出名为 Pixio 的模型，在深度估计、前馈 3D 重建、分割等稠密预测任务上追平甚至超过经过大量 benchmark 定制筛选的 DINOv2/v3。

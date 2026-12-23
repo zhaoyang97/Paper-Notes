@@ -13,6 +13,9 @@ tags:
   - "结构一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EI-Part: Explode for Completion and Implode for Refinement
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无开源（项目页 https://cvhadessun.github.io/EI-Part/）  
 **领域**: 3D生成与编辑  
 **关键词**: 部件级3D生成, 爆炸-收拢策略, 稀疏体素, 结构化扩散, 结构一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/](https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/)  
 
 ## 一句话总结
 EI-Part 提出"先爆炸后收拢"（Explode-Implode）的部件级 3D 生成框架：把分割出的不完整部件**炸开**到分散状态以腾出空间补全结构，再**收拢**回紧凑状态把全部分辨率留给细节精修，并在两个状态都用自注意力维持部件间结构一致，最终在 Voxel IoU / CD / F-Score 上全面超过 HoloPart、X-Part、OmniPart 等 SOTA。

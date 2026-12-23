@@ -12,13 +12,17 @@ tags:
   - "混合策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.23008](https://arxiv.org/abs/2602.23008)  
 **代码**: [https://github.com/agent-lightning/empo2](https://github.com/agent-lightning/empo2)  
 **领域**: Agent  
-**关键词**: LLM Agent, 强化学习, 探索, 外部记忆, 混合策略优化
+**关键词**: LLM Agent, 强化学习, 探索, 外部记忆, 混合策略优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/](https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/)  
 
 ## 一句话总结
 提出 EMPO2，一种结合外部记忆模块与混合 on-policy/off-policy 更新的 RL 框架，通过记忆引导探索和知识蒸馏将探索收益内化到模型参数中，在 ScienceWorld 和 WebShop 上分别比 GRPO 提升 128.6% 和 11.3%。

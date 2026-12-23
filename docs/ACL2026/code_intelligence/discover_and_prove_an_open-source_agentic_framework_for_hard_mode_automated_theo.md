@@ -13,13 +13,17 @@ tags:
   - "形式化验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discover and Prove: An Open-source Agentic Framework for Hard Mode Automated Theorem Proving in Lean 4
 
 **会议**: ACL 2026  
 **arXiv**: [2604.15839](https://arxiv.org/abs/2604.15839)  
 **代码**: [GitHub](https://github.com/liuchengwucn/discover-and-prove)  
 **领域**: LLM Agent  
-**关键词**: 自动定理证明, Hard Mode, Lean 4, 答案发现, 形式化验证
+**关键词**: 自动定理证明, Hard Mode, Lean 4, 答案发现, 形式化验证  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/](https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/)  
 
 ## 一句话总结
 DAP 提出了 Hard Mode ATP 的概念（AI 必须自行发现答案再构造证明，而非使用嵌入答案的 Easy Mode 声明），发布了 MiniF2F-Hard 和 FIMO-Hard 基准，并设计了"发现+证明"两阶段框架——用 LLM 自然语言推理发现答案后改写为 Easy Mode 声明交给形式化证明器，在 CombiBench 上将解题数从 7 提升到 10，首次在 PutnamBench Hard Mode 上证明 36 个定理。

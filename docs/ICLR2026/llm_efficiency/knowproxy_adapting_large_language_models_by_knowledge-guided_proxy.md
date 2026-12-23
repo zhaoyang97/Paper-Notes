@@ -13,6 +13,9 @@ tags:
   - "uncertainty"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowProxy: Adapting Large Language Models by Knowledge-guided Proxy
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/2gukhyeon/KnowProxy](https://github.com/2gukhyeon/KnowProxy)  
 **领域**: LLM 高效适配 / 代理微调 / 黑盒大模型  
 **关键词**: proxy-tuning, knowledge-guided, black-box LLM, adaptive routing, uncertainty  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/](https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/)  
 
 ## 一句话总结
 KnowProxy 用一个小代理模型「学会消化」冻结大模型生成的文本知识来适配下游任务，从而摆脱了传统代理微调对大模型概率分布的依赖，让黑盒 LLM 也能被高效微调，并用动态路由只在大模型不确定时才调用代理。

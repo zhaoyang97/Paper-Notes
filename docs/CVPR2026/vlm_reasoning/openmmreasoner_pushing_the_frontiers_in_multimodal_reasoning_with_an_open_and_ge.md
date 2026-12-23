@@ -13,13 +13,17 @@ tags:
   - "GSPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMMReasoner: Pushing the Frontiers in Multimodal Reasoning with an Open and General Recipe
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_OpenMMReasoner_Pushing_the_Frontiers_in_Multimodal_Reasoning_with_an_Open_CVPR_2026_paper.html)  
 **代码**: https://github.com/EvolvingLMMsLab/OpenMMReasoner  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, SFT冷启动, 强化学习, 数据蒸馏, GSPO
+**关键词**: 多模态推理, SFT冷启动, 强化学习, 数据蒸馏, GSPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/](https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/)  
 
 ## 一句话总结
 OpenMMReasoner 给"如何把开源多模态大模型训成强推理模型"提供了一套**全透明、可复现的两阶段配方**：先用 874k 高质量蒸馏数据做 SFT 冷启动，再用 74k 数据做 RL（GSPO）打磨，在 Qwen2.5-VL-7B 基础上九个多模态推理基准平均提升 11.6%。

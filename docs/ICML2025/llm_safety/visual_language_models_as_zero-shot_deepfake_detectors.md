@@ -13,13 +13,17 @@ tags:
   - "InstructBLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Language Models as Zero-Shot Deepfake Detectors
 
 **会议**: ICML 2025  
 **arXiv**: [2507.22469](https://arxiv.org/abs/2507.22469)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: Deepfake检测, 视觉语言模型, 零样本分类, VLM概率校准, InstructBLIP
+**关键词**: Deepfake检测, 视觉语言模型, 零样本分类, VLM概率校准, InstructBLIP  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/](https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/)  
 
 ## 一句话总结
 提出基于 VLM token 概率归一化的图像分类框架，将 deepfake 检测从二元判断升级为概率估计，在零样本设置下用 InstructBLIP 超越多数专用 deepfake 检测器，微调后在 DFDC-P 上接近完美。

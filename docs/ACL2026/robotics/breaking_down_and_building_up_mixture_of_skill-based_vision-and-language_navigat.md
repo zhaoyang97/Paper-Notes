@@ -13,13 +13,17 @@ tags:
   - "GSA-R2R 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents
 
 **会议**: ACL 2026  
 **arXiv**: [2508.07642](https://arxiv.org/abs/2508.07642)  
 **代码**: https://github.com/HLR/SkillNav  
 **领域**: 机器人 / 视觉语言导航 / 模块化 agent  
-**关键词**: VLN、技能分解、VLM router、合成数据、GSA-R2R 泛化
+**关键词**: VLN、技能分解、VLM router、合成数据、GSA-R2R 泛化  
+**网页版**: [https://papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/](https://papernotes.org/ACL2026/robotics/breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/)  
 
 ## 一句话总结
 SkillNav 把视觉语言导航任务拆解成 5 个原子技能（方向调整、垂直移动、停顿、地标识别、区域识别）+ 1 个时序规划技能，每个技能用合成数据微调一个 DUET 子 agent，再用 training-free 的 VLM router 做时序重排 + 子目标定位 + 技能选择，在 GSA-R2R 上取得 SOTA 泛化能力（Test-N-Scene SPL 48% vs. 之前最高 43%）。

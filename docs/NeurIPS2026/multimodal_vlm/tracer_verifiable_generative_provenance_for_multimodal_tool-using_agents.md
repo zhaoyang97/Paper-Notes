@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACER: Verifiable Generative Provenance for Multimodal Tool-Using Agents
 
 **会议**: NeurIPS 2026  
@@ -19,6 +22,7 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=I2bqIi1pI6](https://openreview.net/forum?id=I2bqIi1pI6)  
 **领域**: 多模态 VLM  
 **关键词**: 多模态智能体、工具使用、生成式溯源、过程监督、强化学习  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/tracer_verifiable_generative_provenance_for_multimodal_tool-using_agents/)  
 
 ## 一句话总结
 针对多模态工具智能体中回答主张缺乏观测证据支持关系的“溯源断层”，TRACER 在生成每个回答句子的同时产出结构化溯源记录，并通过严格的多维可验证性检验与局部信用引导的组相对强化学习，在将测试集工具调用量削减 29.56% 的同时使回答准确率提升至 78.23%。

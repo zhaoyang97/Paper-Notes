@@ -13,13 +13,17 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Yo'Chameleon: Personalized Vision and Language Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.20998](https://arxiv.org/abs/2504.20998)  
 **代码**: [https://thaoshibe.github.io/YoChameleon](https://thaoshibe.github.io/YoChameleon)  
 **领域**: 多模态VLM / 图像生成  
-**关键词**: 个性化生成, 大型多模态模型, soft prompt, 图文统一生成, 少样本学习
+**关键词**: 个性化生成, 大型多模态模型, soft prompt, 图文统一生成, 少样本学习  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/](https://papernotes.org/CVPR2025/image_generation/yochameleon_personalized_vision_and_language_generation/)  
 
 ## 一句话总结
 

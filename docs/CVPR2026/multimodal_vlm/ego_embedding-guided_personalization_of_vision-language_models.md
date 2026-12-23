@@ -13,6 +13,9 @@ tags:
   - "概念记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego: Embedding-Guided Personalization of Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（作者称实现将公开，暂未给出链接）  
 **领域**: 多模态VLM  
 **关键词**: VLM个性化, 免训练, 视觉token选择, 跨模态注意力, 概念记忆  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/)  
 
 ## 一句话总结
 Ego 直接从 LVLM 自身的跨模态注意力里挑出最能代表某个个性化概念（如"我的杯子""我的狗"）的少量视觉 token，把它们当作"概念记忆"在推理时以软提示注入上下文，从而做到完全免训练、不依赖外部视觉模块，并在单概念/多概念/视频三种个性化场景下都取得 SOTA。

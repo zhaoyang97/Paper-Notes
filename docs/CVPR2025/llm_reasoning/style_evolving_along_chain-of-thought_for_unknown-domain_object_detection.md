@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection
 
 **会议**: CVPR 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Zihao Zhang, Aming Wu, Yahong Han  
 **机构**: Tianjin University, Xidian University  
 **领域**: LLM推理  
-**关键词**: 域泛化, 目标检测, Chain-of-Thought, 风格迁移, CLIP
+**关键词**: 域泛化, 目标检测, Chain-of-Thought, 风格迁移, CLIP  
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/](https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/)  
 
 ## 一句话总结
 提出 Chain-of-Thought 引导的风格演化方法（CGSE），通过词→短语→句子三级渐进式风格描述生成，结合特征解耦和类别原型聚类，在五种恶劣天气场景和 Real-to-Art 基准上实现了显著的域泛化检测性能提升。

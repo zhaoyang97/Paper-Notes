@@ -13,13 +13,17 @@ tags:
   - "可识别性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Independent Component Analysis for Estimating Causal Structure with Latent Variables
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TAOpnCPnjg](https://openreview.net/forum?id=TAOpnCPnjg)  
 **代码**: 待确认  
 **领域**: 因果发现 / 隐变量结构学习  
-**关键词**: 因果发现, 隐变量, 条件独立成分分析, 非高斯线性模型, 可识别性
+**关键词**: 因果发现, 隐变量, 条件独立成分分析, 非高斯线性模型, 可识别性  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/](https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/)  
 
 ## 一句话总结
 本文提出条件独立成分分析（CICA）这一新原则——在给定若干隐变量的条件下分离出互相条件独立的成分——并证明只要取它最稀疏的解再做一次行置换，就能在含隐混淆的线性非高斯无环模型中识别出隐变量位置与全部因果边，从而突破了 GIN/TIN 等方法对"纯净结构"假设的依赖。

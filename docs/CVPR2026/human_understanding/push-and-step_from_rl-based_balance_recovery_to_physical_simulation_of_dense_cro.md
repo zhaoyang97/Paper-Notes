@@ -13,13 +13,17 @@ tags:
   - "社交感知接触"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Push-and-Step: From RL-Based Balance Recovery to Physical Simulation of Dense Crowds
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jensen_Push-and-Step_From_RL-Based_Balance_Recovery_to_Physical_Simulation_of_Dense_CVPR_2026_paper.html)  
 **代码**: https://github.com/alexis-jensen/Push-and-Step  
 **领域**: 人体理解 / 物理仿真 / 强化学习  
-**关键词**: 密集人群仿真, 平衡恢复, 物理人形仿真, 两阶段强化学习, 社交感知接触
+**关键词**: 密集人群仿真, 平衡恢复, 物理人形仿真, 两阶段强化学习, 社交感知接触  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/](https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/)  
 
 ## 一句话总结
 用两阶段深度强化学习训练全身物理人形 agent：第一阶段靠动作模仿 + 物理平衡奖励学会被推后"迈步恢复平衡"，第二阶段用 AdaptNet 微调并引入"手-肩接触"启发式，让 agent 在密集人群里通过推扶邻居来社交化地耗散冲击，从而首次用纯物理仿真复现真实密集人群中推力传播、跌倒和拥挤踩踏等现象。

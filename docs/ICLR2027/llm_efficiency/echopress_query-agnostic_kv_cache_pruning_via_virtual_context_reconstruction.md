@@ -13,6 +13,9 @@ tags:
   - "长上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoPress: Query-Agnostic KV Cache Pruning via Virtual Context Reconstruction
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=kmxFD1i4br](https://openreview.net/forum?id=kmxFD1i4br)  
 **代码**: [https://github.com/ljwljwljwljw/kvpress](https://github.com/ljwljwljwljw/kvpress)  
 **领域**: LLM效率  
-**关键词**: KV 缓存剪枝, 查询无关压缩, 虚拟上下文重构, 旋转位置编码, 长上下文推理
+**关键词**: KV 缓存剪枝, 查询无关压缩, 虚拟上下文重构, 旋转位置编码, 长上下文推理  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/](https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/)  
 
 ## 一句话总结
 EchoPress 是一种免训练的查询无关 KV 缓存剪枝方法，它通过复用 Prefill 阶段的查询与键状态并校正 RoPE 位置偏移来近似上下文重构打分，再仅对首个上下文块做一次精确重构以完成分请求的分层分头分位数校准，在 50%–90% 驱逐率下匹配甚至超过 KVzip 精度，同时将 4K–128K 长度的压缩额外开销降低 1.7–19.6 倍。

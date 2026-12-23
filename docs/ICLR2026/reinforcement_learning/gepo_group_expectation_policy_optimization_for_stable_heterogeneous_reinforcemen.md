@@ -13,6 +13,9 @@ tags:
   - "策略陈旧性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEPO: Group Expectation Policy Optimization for Stable Heterogeneous Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HanlardResearch/Hetero-RL](https://github.com/HanlardResearch/Hetero-RL)  
 **领域**: 强化学习 / LLM 后训练  
 **关键词**: 异步 RL, 重要性采样, 方差缩减, 去中心化训练, 策略陈旧性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/)  
 
 ## 一句话总结
 针对去中心化、高网络延迟环境下 LLM 强化学习训练易崩溃的问题，本文提出把重要性权重的粒度从 token / sequence 级粗化到 **group 级**（用组内期望概率作分母），在理论上对高 KL 散度指数级压低重要性权重方差，从而在 1800 秒延迟下仍只掉 3% 性能。

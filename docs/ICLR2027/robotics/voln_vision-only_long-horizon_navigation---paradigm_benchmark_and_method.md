@@ -13,6 +13,9 @@ tags:
   - "闭环轨迹规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=zExAi2JK6f](https://openreview.net/forum?id=zExAi2JK6f)  
 **论文**: [Project Page](https://admire-ljb.github.io/VoLN-UAV/)  
 **领域**: 机器人/具身智能  
-**关键词**: 纯视觉导航, 长程无人机导航, 语义信标, 多模态大语言模型, 闭环轨迹规划
+**关键词**: 纯视觉导航, 长程无人机导航, 语义信标, 多模态大语言模型, 闭环轨迹规划  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/](https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/)  
 
 ## 一句话总结
 本文提出完全剥离外部路线指令与全局定位信号的纯视觉长程导航范式 VoLN，构建了包含 7,210 条轨迹及主/被动语义信标的无人机基准 VoLN-UAV，并给出两阶段视觉–语义规划基线 VoLN-MLLM，在未见测试集上取得 Easy 7.4%、Normal 4.5%、Hard 1.8% 的成功率，暴露了开放三维空间中纯视觉长程导航的巨大挑战。

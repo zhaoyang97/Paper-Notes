@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Vision-Language Reasoning via Adaptive Token Pruning
 
 **会议**: NeurIPS 2025 (Workshop on VLM4RWD)  
 **arXiv**: [2512.12701](https://arxiv.org/abs/2512.12701)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: 视觉token剪枝, 推理加速, 多模态效率, 免训练压缩, 边缘部署
+**关键词**: 视觉token剪枝, 推理加速, 多模态效率, 免训练压缩, 边缘部署  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/](https://papernotes.org/NeurIPS2025/interpretability/efficient_vision-language_reasoning_via_adaptive_token_pruning/)  
 
 ## 一句话总结
 

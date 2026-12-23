@@ -13,13 +13,17 @@ tags:
   - "去偏校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multilingual RAG Systems with Debiased Language Preference-Guided Query Fusion
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02956](https://arxiv.org/abs/2601.02956)  
 **代码**: [GitHub](https://github.com/jeonghyunpark2002/DELTA)  
 **领域**: 信息检索 / 多语言RAG  
-**关键词**: 多语言RAG, 英语中心偏差, 语言偏好, 查询融合, 去偏校准
+**关键词**: 多语言RAG, 英语中心偏差, 语言偏好, 查询融合, 去偏校准  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/](https://papernotes.org/ACL2026/information_retrieval/enhancing_multilingual_rag_systems_with_debiased_language_preference-guided_quer/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "场景合规"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # W2W: Language-Model-Based Trajectory Prediction with Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_W2W_Language-Model-Based_Trajectory_Prediction_with_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/VoyagerXu21/W2W  
 **领域**: 自动驾驶 / 行人轨迹预测  
-**关键词**: 轨迹预测, 语言模型, 强化学习, PPO, 场景合规
+**关键词**: 轨迹预测, 语言模型, 强化学习, PPO, 场景合规  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/](https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/)  
 
 
 ## 一句话总结

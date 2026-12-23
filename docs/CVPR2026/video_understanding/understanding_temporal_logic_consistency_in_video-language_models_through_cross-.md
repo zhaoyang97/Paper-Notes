@@ -13,13 +13,17 @@ tags:
   - "视频时序定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Temporal Logic Consistency in Video-Language Models through Cross-Modal Attention Discriminability
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.08138](https://arxiv.org/abs/2510.08138)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 时间逻辑一致性, 视频语言模型, 注意力可解释性, 跨模态注意力, 视频时序定位
+**关键词**: 时间逻辑一致性, 视频语言模型, 注意力可解释性, 跨模态注意力, 视频时序定位  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/](https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/)  
 
 ## 一句话总结
 本文从可解释性角度分析了视频语言模型（Video-LLMs）时间理解逻辑不一致的根本原因——跨模态注意力头无法有效区分不同时间戳的视频token——并提出 TCAS（Temporally Conditioned Attention Sharpening）方法通过优化注意力分布显著提升了时间逻辑一致性和通用时序定位性能。

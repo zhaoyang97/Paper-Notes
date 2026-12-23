@@ -13,13 +13,17 @@ tags:
   - "双分支架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Styl3R: Instant 3D Stylized Reconstruction for Arbitrary Scenes and Styles
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21060](https://arxiv.org/abs/2505.21060)  
 **代码**: [Project Page](https://styl3r.github.io/)  
 **领域**: 重建与渲染  
-**关键词**: 3D风格化, 高斯溅射, 前馈重建, 多视角一致性, 双分支架构
+**关键词**: 3D风格化, 高斯溅射, 前馈重建, 多视角一致性, 双分支架构  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/](https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/)  
 
 ## 一句话总结
 

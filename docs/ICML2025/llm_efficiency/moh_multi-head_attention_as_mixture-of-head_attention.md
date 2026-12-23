@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoH: Multi-Head Attention as Mixture-of-Head Attention
 
 **会议**: ICML 2025  
 **arXiv**: [2410.11842](https://arxiv.org/abs/2410.11842)  
 **代码**: [https://github.com/SkyworkAI/MoH](https://github.com/SkyworkAI/MoH)  
 **领域**: LLM效率 / 注意力机制  
-**关键词**: Mixture-of-Experts, 注意力头路由, 稀疏激活, 多头注意力, 推理加速
+**关键词**: Mixture-of-Experts, 注意力头路由, 稀疏激活, 多头注意力, 推理加速  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/](https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/)  
 
 ## 一句话总结
 

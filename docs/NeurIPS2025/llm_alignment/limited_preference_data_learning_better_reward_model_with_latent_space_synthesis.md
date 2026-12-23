@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limited Preference Data? Learning Better Reward Model with Latent Space Synthesis
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26074](https://arxiv.org/abs/2509.26074)  
 **代码**: [https://github.com/deeplearning-wisc/lens](https://github.com/deeplearning-wisc/lens)  
 **领域**: LLM对齐  
-**关键词**: reward modeling, latent space synthesis, VAE, preference data augmentation, RLHF
+**关键词**: reward modeling, latent space synthesis, VAE, preference data augmentation, RLHF  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/](https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/)  
 
 ## 一句话总结
 提出 LENS 框架，通过在 LLM 嵌入的潜在空间中利用 VAE 合成偏好数据对，绕过昂贵的文本生成过程，以极低计算成本（模型缩小 16000 倍、生成速度提升 18 倍）显著提升 reward model 性能。

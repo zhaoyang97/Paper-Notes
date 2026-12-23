@@ -13,13 +13,17 @@ tags:
   - "表征偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual-Guided Expert Specialization for Incomplete Multimodal Learning
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30355](https://arxiv.org/abs/2606.30355)  
 **代码**: [https://github.com/seunghub/MARS](https://github.com/seunghub/MARS)  
 **领域**: 多模态VLM / 语义分割  
-**关键词**: 不完备多模态学习, 混合专家模型, 残差路由, 模态缺失, 表征偏移
+**关键词**: 不完备多模态学习, 混合专家模型, 残差路由, 模态缺失, 表征偏移  
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/](https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/)  
 
 ## 一句话总结
 MARS 提出一种混合专家（MoE）框架，通过计算完整模态与缺失模态表征之间的残差来捕获模态缺失导致的表征偏移模式，以此引导专家特化；同时引入双路由器蒸馏和差异感知噪声正则化解决训练-推理路由不一致问题，在不完备多模态分类和分割四个数据集上全面超越 SOTA。

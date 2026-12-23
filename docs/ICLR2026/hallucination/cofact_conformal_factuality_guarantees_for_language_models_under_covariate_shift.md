@@ -14,6 +14,9 @@ tags:
   - "Hallucination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/huzr1999/CoFact](https://github.com/huzr1999/CoFact)  
 **领域**: 幻觉缓解 / 共形预测 / 在线学习  
 **关键词**: Conformal Prediction, Factuality Guarantee, Covariate Shift, Density Ratio Estimation, Online Learning, Hallucination  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/](https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/)  
 
 ## 一句话总结
 把 LLM 事实性控制中固定不变的"共形阈值"换成随测试分布在线漂移而自适应调整的阈值，用在线密度比估计动态对校准集重加权，从而在 prompt 流持续协变量漂移、且拿不到测试标签的现实场景下，依然保证幻觉率不超过用户设定的 α。

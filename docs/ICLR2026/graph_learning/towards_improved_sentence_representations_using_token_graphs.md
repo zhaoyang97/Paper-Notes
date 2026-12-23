@@ -13,13 +13,17 @@ tags:
   - "冻结LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Improved Sentence Representations using Token Graphs
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.03389](https://arxiv.org/abs/2603.03389)  
 **代码**: [https://github.com/ipsitmantri/GLOT](https://github.com/ipsitmantri/GLOT)  
 **领域**: NLP / 图学习  
-**关键词**: 句子表征, 图神经网络, Token图, 池化, 冻结LLM
+**关键词**: 句子表征, 图神经网络, Token图, 池化, 冻结LLM  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/](https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/)  
 
 ## 一句话总结
 提出 Glot，一种轻量结构感知池化模块，将冻结 LLM 的 token 级隐状态构建为潜在相似性图，通过 GNN 细化后聚合为句子表征，在 GLUE/MTEB 上与微调方法竞争力相当但仅需 20× 更少参数和 100× 更快训练。

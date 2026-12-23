@@ -13,13 +13,17 @@ tags:
   - "SVD求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Correspondence Learning for Relative Pose Estimation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18671](https://arxiv.org/abs/2503.18671)  
 **代码**: [https://github.com/Cyhhzo02/SAC-Pose-code](https://github.com/Cyhhzo02/SAC-Pose-code)  
 **领域**: 人体姿态/3D视觉  
-**关键词**: 相对位姿估计, 结构感知关键点, 3D对应, 无特征匹配, SVD求解
+**关键词**: 相对位姿估计, 结构感知关键点, 3D对应, 无特征匹配, SVD求解  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/)  
 
 ## 一句话总结
 

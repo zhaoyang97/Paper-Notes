@@ -15,13 +15,17 @@ tags:
   - "Fréchet/Gumbel 分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Testing Most Influential Sets
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1a9daUteZn](https://openreview.net/forum?id=1a9daUteZn)  
 **代码**: https://github.com/konradld/testingMIS  
 **领域**: 统计学习理论 / 鲁棒性 / 可解释性  
-**关键词**: 最有影响力子集、极值理论、影响力检验、最小二乘、Fréchet/Gumbel 分布
+**关键词**: 最有影响力子集、极值理论、影响力检验、最小二乘、Fréchet/Gumbel 分布  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/](https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/)  
 
 ## 一句话总结
 针对「少数几个样本就能颠覆模型结论」这一现象，本文为线性最小二乘推导出子集影响力的精确闭式公式，并用极值理论刻画「最大影响力」的渐近分布（定长子集为重尾 Fréchet、增长子集为轻尾 Gumbel），从而把过去靠经验拍脑袋的「这点影响力是不是太离谱」变成一个有 p 值的严格假设检验。

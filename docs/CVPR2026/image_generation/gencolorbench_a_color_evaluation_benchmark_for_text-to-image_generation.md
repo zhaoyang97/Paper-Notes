@@ -13,6 +13,9 @@ tags:
   - "色彩科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://moatifbutt.github.io/gencolorbench/ (项目页)  
 **领域**: 扩散模型 / 文本生成图像评测  
 **关键词**: 颜色生成评测, T2I Benchmark, ISCC-NBS, 主导色, 色彩科学  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/)  
 
 ## 一句话总结
 GenColorBench 是首个系统评测文生图（T2I）模型「颜色精确度」的基准，用 ISCC-NBS / CSS3-X11 色系和 RGB/hex 数值色构造了 4.4 万条提示词、5 类颜色任务，并用一条「不依赖 VLM、基于色彩科学主导色 + ΔE」的评测流水线，揭示出当前 SOTA 模型在精确控色上普遍很弱（多数任务 <50%）。

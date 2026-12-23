@@ -13,13 +13,17 @@ tags:
   - "混合奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaskForce: Cooperative Multi-agent Reinforcement Learning for Multi-task Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_TaskForce_Cooperative_Multi-agent_Reinforcement_Learning_for_Multi-task_Optimization_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 强化学习 / 多任务优化  
-**关键词**: 多任务学习, 梯度冲突, 多智能体强化学习, 梯度聚合, 混合奖励
+**关键词**: 多任务学习, 梯度冲突, 多智能体强化学习, 梯度聚合, 混合奖励  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/](https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/)  
 
 ## 一句话总结
 把多任务优化里"怎么把各任务梯度加权合成一个更新方向"这件事，建模成一个合作式多智能体强化学习问题：每个任务配一个 agent，观察一份用 Gram 矩阵压缩过的梯度摘要，输出自己梯度的权重，并由一个同时编码"梯度对齐"和"loss 下降"的混合奖励来驱动学习；在 NYU-v2、Cityscapes、QM9 上一致超过现有 SOTA 多任务优化方法。

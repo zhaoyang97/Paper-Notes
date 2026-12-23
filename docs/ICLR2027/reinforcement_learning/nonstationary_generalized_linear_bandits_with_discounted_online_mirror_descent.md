@@ -13,13 +13,17 @@ tags:
   - "常数时间更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonstationary Generalized Linear Bandits with Discounted Online Mirror Descent
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.25590](https://arxiv.org/abs/2605.25590)  
 **OpenReview**: [https://openreview.net/forum?id=qw8TdVXsvc](https://openreview.net/forum?id=qw8TdVXsvc)  
 **领域**: 强化学习  
-**关键词**: 非平稳广义线性老虎机, 折扣在线镜像下降, 动态遗憾界, 置信集, 常数时间更新
+**关键词**: 非平稳广义线性老虎机, 折扣在线镜像下降, 动态遗憾界, 置信集, 常数时间更新  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/](https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/)  
 
 ## 一句话总结
 本文提出面向非平稳广义线性老虎机（GLB）的折扣在线镜像下降算法 DOMD-GLB，首次在每轮仅需 $\mathcal{O}(d^3)$ 计算与 $\mathcal{O}(d^2)$ 内存（与轮次 $t$ 无关）的单遍更新下，在漂移与分段平稳环境中分别达到 $\widetilde{\mathcal{O}}(c_{\mu}^{-1/2}d^{3/4}P_T^{1/4}T^{3/4})$ 与 $\widetilde{\mathcal{O}}(c_{\mu}^{-1/3}d^{2/3}\Gamma_T^{1/3}T^{2/3})$ 动态遗憾界。

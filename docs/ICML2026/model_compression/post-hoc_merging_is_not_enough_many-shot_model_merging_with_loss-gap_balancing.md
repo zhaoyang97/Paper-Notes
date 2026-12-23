@@ -13,13 +13,17 @@ tags:
   - "共识掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Hoc Merging is Not Enough: Many-Shot Model Merging with Loss-Gap Balancing
 
 **会议**: ICML 2026  
 **arXiv**: [2606.16501](https://arxiv.org/abs/2606.16501)  
 **代码**: [项目主页 METIS](https://imkyungjin.github.io/METIS/)  
 **领域**: 模型压缩 / 模型合并 / 多任务 LLM  
-**关键词**: 模型合并, 多轮合并, 任务干扰, loss-gap 加权, 共识掩码
+**关键词**: 模型合并, 多轮合并, 任务干扰, loss-gap 加权, 共识掩码  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/](https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/)  
 
 ## 一句话总结
 本文指出主流模型合并都是"训练完只合一次"的 post-hoc 合并、易因任务干扰造成信息擦除，转而提出**多轮（many-shot）迭代合并**框架，并在其上设计 METIS——用任务级 loss-gap 加权补偿被擦除的任务、用共识掩码定位兼容更新，从而在保住单任务知识的同时显著提升多任务能力，尤其救回了"最差任务"。

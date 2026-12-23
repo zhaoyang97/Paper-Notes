@@ -13,6 +13,9 @@ tags:
   - "Minecraft"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Experience Transfer for Multimodal LLM Agents in Minecraft Game
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: Agent / 多模态VLM  
 **关键词**: 经验迁移, 多模态具身智能体, 上下文类比学习, 结构化记忆, Minecraft  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/](https://papernotes.org/CVPR2026/llm_agent/experience_transfer_for_multimodal_llm_agents_in_minecraft_game/)  
 
 ## 一句话总结
 本文提出 Echo——一个面向"迁移"的记忆框架，把可复用知识显式拆成结构/属性/过程/功能/交互五个迁移维度，封装进统一的上下文状态描述符（CSD），再用上下文类比学习（ICAL）主动地从记忆库里推断并验证新任务，在 Minecraft 从零学习场景里把物品解锁速度提升 1.3×–1.7×，并出现"链式爆发解锁"现象。

@@ -13,13 +13,17 @@ tags:
   - "expected improvement per cost"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Aware Stopping for Bayesian Optimization
 
 **会议**: ICML2026  
 **arXiv**: [2507.12453](https://arxiv.org/abs/2507.12453)  
 **代码**: https://github.com/QianJaneXie/CostAwareStoppingBayesOpt  
 **领域**: 贝叶斯优化 / AutoML / 决策理论  
-**关键词**: Bayesian optimization, cost-aware stopping, Pandora's Box, Gittins index, expected improvement per cost
+**关键词**: Bayesian optimization, cost-aware stopping, Pandora's Box, Gittins index, expected improvement per cost  
+**网页版**: [https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/](https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/)  
 
 ## 一句话总结
 作者把 Weitzman 的 Pandora's Box 停下原则推广到带相关性的贝叶斯优化场景，证明 PBGI/LogEIPC 这两个 cost-aware 采集函数在共同的"采集函数值越过当前最优"停下规则下，期望代价调整 simple regret 不会比"采一次就停"更差，从而给出首个对 cost-adjusted simple regret 有理论保证的自适应停下规则。

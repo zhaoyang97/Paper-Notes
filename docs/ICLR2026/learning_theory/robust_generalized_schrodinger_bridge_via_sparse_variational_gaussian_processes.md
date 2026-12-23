@@ -15,13 +15,17 @@ tags:
   - "贝叶斯推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Generalized Schrödinger Bridge via Sparse Variational Gaussian Processes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3a2QuEzveq](https://openreview.net/forum?id=3a2QuEzveq)  
 **代码**: 无  
 **领域**: 生成建模 / 概率推断 / Schrödinger Bridge  
-**关键词**: 广义 Schrödinger 桥, 稀疏变分高斯过程, 条件随机最优控制, 鲁棒路径建模, 贝叶斯推断
+**关键词**: 广义 Schrödinger 桥, 稀疏变分高斯过程, 条件随机最优控制, 鲁棒路径建模, 贝叶斯推断  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/](https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/)  
 
 ## 一句话总结
 针对广义 Schrödinger 桥（GSB）里 stage cost 可能带噪声的问题，本文把 GSBM 中确定性的「钉住边际路径」优化改造成贝叶斯推断——给路径的均值/标准差函数加高斯过程先验、把 CondSOC 目标当作（带噪）似然，用稀疏变分自由能推断后验路径，在带噪的人群导航与图像翻译任务上得到比 GSBM 更鲁棒的解。

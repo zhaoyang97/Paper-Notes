@@ -13,13 +13,17 @@ tags:
   - "通用适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAR-LoRA: Training Compression-Aware and Robust LoRA Adapters for Evolving LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5GimteSrgW](https://openreview.net/forum?id=5GimteSrgW)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: LoRA, 量化感知训练, 边缘部署, 模型演化, 通用适配器
+**关键词**: LoRA, 量化感知训练, 边缘部署, 模型演化, 通用适配器  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/](https://papernotes.org/ICLR2026/model_compression/car-lora_training_compression-aware_and_robust_lora_adapters_for_evolving_llms/)  
 
 ## 一句话总结
 CAR-LoRA 通过在训练时随机注入量化 / 剪枝 / 跳层等压缩扰动（前向用压缩权重、反向用全精度梯度），训练出一个「压缩感知 + 时间鲁棒」的通用 LoRA 适配器，让单个适配器无需重训就能直接部署到各种压缩格式的边缘设备以及未来演化的基座模型上，性能逼近为每种配置单独重训的 QLoRA。

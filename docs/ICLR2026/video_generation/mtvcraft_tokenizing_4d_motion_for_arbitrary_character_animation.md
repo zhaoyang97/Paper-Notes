@@ -14,6 +14,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTVCraft: Tokenizing 4D Motion for Arbitrary Character Animation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/DINGYANB/MTVCrafter](https://github.com/DINGYANB/MTVCrafter)  
 **领域**: 角色动画 / 姿态引导视频生成  
 **关键词**: 4D 运动 token、SMPL、VQVAE、Diffusion Transformer、运动注意力、零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/](https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/)  
 
 ## 一句话总结
 MTVCraft 把驱动视频里的 3D 关节坐标序列（4D 运动）直接量化成离散 token，配合带 4D 位置编码的运动注意力 DiT，绕开了传统 2D 渲染姿态图的像素对齐束缚，实现可任意角色（含非人物体）的高质量姿态引导动画。

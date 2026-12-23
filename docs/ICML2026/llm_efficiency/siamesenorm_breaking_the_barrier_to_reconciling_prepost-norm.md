@@ -13,13 +13,17 @@ tags:
   - "训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiameseNorm: Breaking the Barrier to Reconciling Pre/Post-Norm
 
 **会议**: ICML 2026  
 **arXiv**: [2602.08064](https://arxiv.org/abs/2602.08064)  
 **代码**: https://github.com/Qwen-Applications/SiameseNorm  
 **领域**: LLM效率 / Transformer架构 / 归一化  
-**关键词**: SiameseNorm, Pre-Norm, Post-Norm, 双流残差, 训练稳定性
+**关键词**: SiameseNorm, Pre-Norm, Post-Norm, 双流残差, 训练稳定性  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/](https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/)  
 
 ## 一句话总结
 针对 Pre-Norm 与 Post-Norm 在单流架构内无法共存的结构性矛盾，作者提出双流残差架构 SiameseNorm，让一条未归一化流保留 Pre-Norm 的恒等梯度高速路、一条归一化流保留 Post-Norm 的主路径表征控制，通过共享残差块耦合两条流，在 400M~15B 稠密/MoE 语言模型、ViT、DiT 上均稳定优于 Pre-Norm 基线，开销可忽略。

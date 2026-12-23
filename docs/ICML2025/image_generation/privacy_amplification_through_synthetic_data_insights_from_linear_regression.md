@@ -14,13 +14,17 @@ tags:
   - "Rényi散度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy Amplification Through Synthetic Data: Insights from Linear Regression
 
 **会议**: ICML 2025  
 **arXiv**: [2506.05101](https://arxiv.org/abs/2506.05101)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 差分隐私, 隐私放大, 合成数据, 线性回归, f-DP, Rényi散度
+**关键词**: 差分隐私, 隐私放大, 合成数据, 线性回归, f-DP, Rényi散度  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/](https://papernotes.org/ICML2025/image_generation/privacy_amplification_through_synthetic_data_insights_from_linear_regression/)  
 
 ## 一句话总结
 

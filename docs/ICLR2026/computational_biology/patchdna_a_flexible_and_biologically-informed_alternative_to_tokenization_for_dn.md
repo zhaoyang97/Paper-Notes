@@ -13,13 +13,17 @@ tags:
   - "长序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchDNA: A Flexible and Biologically-Informed Alternative to Tokenization for DNA
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AFZeojzjoG](https://openreview.net/forum?id=AFZeojzjoG)  
 **代码**: 待确认  
 **领域**: 计算生物学 / DNA 语言模型  
-**关键词**: DNA 语言模型, 动态 patching, 进化保守性, 重新 patching, 长序列建模
+**关键词**: DNA 语言模型, 动态 patching, 进化保守性, 重新 patching, 长序列建模  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/](https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/)  
 
 ## 一句话总结
 PatchDNA 把自然语言里的 Byte Latent Transformer「分块（patching）」机制搬到 DNA 上，用进化保守性分数（PhyloP）而非固定词表来决定可变长度的 patch 边界，并支持训练后「重新 patching」，让参数量小一个数量级的模型在多个基因组 benchmark 上超过现有 SOTA，还能在不重训的情况下按下游任务/细胞类型调整切块策略。

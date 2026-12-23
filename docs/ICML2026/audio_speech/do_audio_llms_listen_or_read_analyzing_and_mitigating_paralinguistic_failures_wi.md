@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Audio LLMs Listen or Read? Analyzing and Mitigating Paralinguistic Failures with VoxParadox
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27772](https://arxiv.org/abs/2605.27772)  
 **代码**: https://voxparadox.github.io/ (项目主页)  
 **领域**: 音频语音 / Audio LLM / 副语言理解  
-**关键词**: Audio LLM, 副语言, 对抗性基准, 层间混合, DPO
+**关键词**: Audio LLM, 副语言, 对抗性基准, 层间混合, DPO  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/](https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/)  
 
 ## 一句话总结
 作者构造了一个让"文字说的"和"声音听的"故意打架的 2000 题 MCQ 基准 VoxParadox，证明当前 Audio LLM 在副语言任务上几乎只"读不听"；再用一个按 prompt 自适应混合音频编码器中间层特征的轻量模块 PCLM 加上 DPO 偏好优化，把 Audio Flamingo 3 在 VoxParadox 上从 17.40% 拉到 65.20%。

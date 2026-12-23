@@ -14,6 +14,9 @@ tags:
   - "自演化数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on Efficient Large Language Model Training: From Data-centric Perspectives
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [GitHub](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM)  
 **领域**: LLM 训练 / 数据效率  
 **关键词**: 数据高效训练, 后训练, 数据选择, 合成数据, 知识蒸馏, 自演化数据  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/](https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/)  
 
 ## 一句话总结
 

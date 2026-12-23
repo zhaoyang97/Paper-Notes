@@ -13,13 +13,17 @@ tags:
   - "交叉注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Unregistered Hyperspectral Image Super-Resolution via Unmixing-based Abundance Fusion Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Enhancing_Unregistered_Hyperspectral_Image_Super-Resolution_via_Unmixing-based_Abundance_Fusion_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/yingkai-zhang/UAFL （论文承诺开源，待发布）  
 **领域**: 图像恢复 / 高光谱超分辨率  
-**关键词**: 高光谱超分, 非配准融合, 光谱解混, 可变形聚合, 交叉注意力
+**关键词**: 高光谱超分, 非配准融合, 光谱解混, 可变形聚合, 交叉注意力  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/](https://papernotes.org/CVPR2026/image_restoration/enhancing_unregistered_hyperspectral_image_super-resolution_via_unmixing-based_a/)  
 
 ## 一句话总结
 针对"低分辨率高光谱图 + 一张未配准高分辨率参考图"的超分任务，本文用光谱解混把空间和光谱信息解耦，让网络只去增强解混出的丰度图（而非直接做易受错位干扰的空谱耦合融合），再配合由粗到细的可变形聚合、空间-通道丰度交叉注意力和调制融合模块，在 ICVL/REAL 数据集上以约一半参数量刷出 SOTA（×4 上 PSNR 41.84/42.05 dB）。

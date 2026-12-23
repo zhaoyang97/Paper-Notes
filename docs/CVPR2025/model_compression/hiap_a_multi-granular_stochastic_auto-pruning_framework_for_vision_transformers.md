@@ -13,13 +13,17 @@ tags:
   - "自动架构搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiAP: A Multi-Granular Stochastic Auto-Pruning Framework for Vision Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12222](https://arxiv.org/abs/2603.12222)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: Vision Transformer, 结构化剪枝, Gumbel-Sigmoid, 多粒度, 自动架构搜索
+**关键词**: Vision Transformer, 结构化剪枝, Gumbel-Sigmoid, 多粒度, 自动架构搜索  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/](https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/)  
 
 ## 一句话总结
 HiAP 提出了一种多粒度自动剪枝框架，通过在宏观（attention heads、FFN blocks）和微观（intra-head dimensions、FFN neurons）两级部署可学习 Gumbel-Sigmoid 门控，在单阶段端到端训练中自动发现最优子网络，无需手工重要性排序或后处理阈值。

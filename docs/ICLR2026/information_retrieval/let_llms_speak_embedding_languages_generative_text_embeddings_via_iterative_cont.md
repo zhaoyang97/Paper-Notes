@@ -14,6 +14,9 @@ tags:
   - "MTEB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let LLMs Speak Embedding Languages: Generative Text Embeddings via Iterative Contrastive Refinement
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Roytsai27/GIRCSE](https://github.com/Roytsai27/GIRCSE)  
 **领域**: 信息检索 / 文本表示学习  
 **关键词**: 文本嵌入, 生成式嵌入, 对比学习, 软 token, 测试时扩展, MTEB  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/](https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/)  
 
 ## 一句话总结
 GIRCSE 让 LLM 在推理时自回归地生成一串"软 token"来逐步精炼句向量，并用逐步对比损失监督每一步，从而把 LLM 的生成能力首次真正用进 embedding 里，还意外解锁了"生成越多 token、向量质量越高"的测试时扩展特性。

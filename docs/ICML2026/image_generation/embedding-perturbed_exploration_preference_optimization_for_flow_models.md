@@ -13,13 +13,17 @@ tags:
   - "组内方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E²PO: Embedding-perturbed Exploration Preference Optimization for Flow Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15803](https://arxiv.org/abs/2605.15803)  
 **代码**: 待确认  
 **领域**: 图像生成 / Flow Matching / RL 对齐  
-**关键词**: GRPO、Flow Matching、文本嵌入扰动、Reward Hacking、组内方差
+**关键词**: GRPO、Flow Matching、文本嵌入扰动、Reward Hacking、组内方差  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/](https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/)  
 
 ## 一句话总结
 针对 GRPO/DiffusionNFT 等基于组的 RL 在 flow 模型对齐中组内方差崩塌、信号消失的问题，E²PO 在文本嵌入空间注入一组可学习的结构化扰动以维持组内判别方差，并配合噪声感知调度与参考锚定批策略，在 SD3.5-M 上把 GenEval 从 0.917 抬到 0.932 且显著提升多样性。

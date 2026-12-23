@@ -13,13 +13,17 @@ tags:
   - "LLM微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Demographics: Fine-tuning Large Language Models to Predict Individuals' Subjective Text Perceptions
 
 **会议**: ACL 2025  
 **arXiv**: [2502.20897](https://arxiv.org/abs/2502.20897)  
 **代码**: [https://github.com/morlikowski/beyond-demographics](https://github.com/morlikowski/beyond-demographics)  
 **领域**: LLM/NLP  
-**关键词**: 社会人口学提示、标注者建模、主观文本感知、个体差异、LLM微调
+**关键词**: 社会人口学提示、标注者建模、主观文本感知、个体差异、LLM微调  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/](https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/)  
 
 ## 一句话总结
 本文系统研究了 LLM 能否通过社会人口学属性（年龄、性别、种族、教育）来预测个体标注者的主观文本感知，发现微调后的改进主要来自学习个体标注者行为而非社会人口学模式，质疑了用 LLM 模拟社会人口学差异的可行性。

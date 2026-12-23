@@ -13,7 +13,12 @@ categories:
 description: "Kairos 针对时间序列固有的多尺度时序异质性与现有基础模型依赖静态 tokenization 导致的参数记忆问题，提出了 Mixture-of-Size 编码器、结合动态旋转位置编码（DRoPE）的 Heterogeneity-Aware Transformer 以及 Multi-Patch 并行解码器，在参数量仅为 53M 的情况下刷新了零样本时间序列预测 SOTA。"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter-efficient_time_series_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter-efficient_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models
+
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter-efficient_time_series_foundation_models/](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter-efficient_time_series_foundation_models/)  
 
 ## 论文基本信息
 

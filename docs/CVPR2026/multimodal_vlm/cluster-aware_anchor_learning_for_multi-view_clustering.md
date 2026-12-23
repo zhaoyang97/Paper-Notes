@@ -14,6 +14,9 @@ tags:
   - "正交去相关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cluster-aware Anchor Learning for Multi-View Clustering
 
 **会议**: CVPR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多视图聚类  
 **关键词**: anchor learning, 多视图子空间聚类, ℓ2,1 列稀疏, 簇感知锚点, 正交去相关  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_anchor_learning_for_multi-view_clustering/)  
 
 ## 一句话总结
 针对锚点式多视图聚类"全局固定锚点数、对每个簇一视同仁"的弊病，CAL 把共识锚点矩阵按簇切成 k 组，对每组施加列稀疏惩罚自动决定该簇保留几个锚点，再用簇间正交正则拉开不同簇的锚点，在 8 个 benchmark 上 ACC/NMI 全面超越 10 个 SOTA。

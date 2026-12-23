@@ -13,13 +13,17 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisReflect: Latent Visual Reflection for Fine-Grained Perception in Long Visual Context
 
 **会议**: ECCV2026  
 **arXiv**: [2606.30288](https://arxiv.org/abs/2606.30288)  
 **代码**: 无  
 **领域**: 多模态 VLM  
-**关键词**: 视觉反射, 注意力汇聚, 细粒度感知, 长视觉上下文, LVLM
+**关键词**: 视觉反射, 注意力汇聚, 细粒度感知, 长视觉上下文, LVLM  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/](https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/)  
 
 ## 一句话总结
 VisReflect 提出潜空间视觉反射机制，让 LVLM 在生成 `<VR>` 特殊令牌时用其隐状态直接召回图像/视频中与查询相关的视觉特征，从而在单次前向传播内实现注意力重聚焦，避免现有"缩放-重编码"范式中的坐标预测误差与多次前向开销，在图像和视频细粒度感知任务上分别提升 4.1% 和 1.8%，推理速度比多轮缩放方法快 44%。

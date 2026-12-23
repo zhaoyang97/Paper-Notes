@@ -13,13 +13,17 @@ tags:
   - "滑动窗口注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smooth Reading: Bridging the Gap of Recurrent LLM to Self-Attention LLM on Long-Context Understanding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GoaWSQWtOE](https://openreview.net/forum?id=GoaWSQWtOE)  
 **代码**: 待确认  
 **领域**: LLM效率  
-**关键词**: 循环LLM, 长上下文, 多轮推理, 架构-推理协同设计, 滑动窗口注意力
+**关键词**: 循环LLM, 长上下文, 多轮推理, 架构-推理协同设计, 滑动窗口注意力  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/](https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/)  
 
 ## 一句话总结
 针对循环 LLM（线性复杂度但固定内存）在长上下文任务上打不过自注意力 LLM 的问题，本文提出 Smooth Reading——把"一口气读完整段上下文"改成"分块多轮、边读边总结、隐状态跨轮累积"的端到端多轮推理（EMR），并配套指出该推理范式更偏爱长度外推强的滑窗架构，最终在 LongBench 上把循环模型从落后自注意力 5.68% 反超 3.61%，同时保持训练 2.5×、推理 2× 的效率优势。

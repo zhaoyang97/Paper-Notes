@@ -13,13 +13,17 @@ tags:
   - "量化误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFTA: Breaking the Weight Reconstruction Bottleneck in Tensorized Parameter-Efficient Fine-Tuning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_ReFTA_Breaking_the_Weight_Reconstruction_Bottleneck_in_Tensorized_Parameter-Efficient_Fine-Tuning_CVPR_2026_paper.html)  
 **代码**: https://github.com/jzheng20/ReFTA  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: 参数高效微调、张量分解、T-SVD、低秩适配、量化误差
+**关键词**: 参数高效微调、张量分解、T-SVD、低秩适配、量化误差  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/](https://papernotes.org/CVPR2026/model_compression/refta_breaking_the_weight_reconstruction_bottleneck_in_tensorized_parameter-effi/)  
 
 ## 一句话总结
 ReFTA 把跨层权重堆成三阶张量、用 T-SVD 拆出主成分张量并只微调其主成分，再借张量代数的算子可交换性把"乘 $U_0^\top$"和"乘输入 $X$"换序，从而在前向/反向中彻底免去对张量权重的重复重构，用比 LoRA 少 96% 的可训练参数拿到更高的图像分类与 NLU 平均精度。

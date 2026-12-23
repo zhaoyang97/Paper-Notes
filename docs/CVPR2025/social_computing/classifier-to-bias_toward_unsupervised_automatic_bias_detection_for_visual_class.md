@@ -13,13 +13,17 @@ tags:
   - "模型公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifier-to-Bias: Toward Unsupervised Automatic Bias Detection for Visual Classifiers
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.20902](https://arxiv.org/abs/2504.20902)  
 **代码**: [https://github.com/mardgui/C2B](https://github.com/mardgui/C2B)  
 **领域**: 社会计算  
-**关键词**: 偏差检测, 无监督, LLM, 检索增强, 模型公平性
+**关键词**: 偏差检测, 无监督, LLM, 检索增强, 模型公平性  
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/](https://papernotes.org/CVPR2025/social_computing/classifier-to-bias_toward_unsupervised_automatic_bias_detection_for_visual_class/)  
 
 ## 一句话总结
 

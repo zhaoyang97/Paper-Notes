@@ -13,13 +13,17 @@ tags:
   - "少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.28428](https://arxiv.org/abs/2605.28428)  
 **代码**: 无（截至笔记时未公开）  
 **领域**: 工业异常检测 / 少样本异常检测 / 训练无关方法  
-**关键词**: 异常检测, 图 Laplacian, 非一致性, 训练无关, 少样本
+**关键词**: 异常检测, 图 Laplacian, 非一致性, 训练无关, 少样本  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/](https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/)  
 
 ## 一句话总结
 ANoCo 把异常检测从"这个 patch 像不像正常的"重新定义成"把这个 patch 拉回正常流形要花多大代价"，用一个锚定的二部图 Laplacian 能量最小化把每个查询 patch 往正常流形上拉，**拉动的位移幅度本身**就是异常分——无需训练、无消息传递、闭式解，在 MVTec-AD / VisA 的 1/2/4-shot 上全面刷新 SOTA。

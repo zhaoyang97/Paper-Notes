@@ -13,6 +13,9 @@ tags:
   - "材料与蛋白质生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Variational Flow Matching for Material and Protein Design
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 生成模型 / AI4Science / 流形上的流匹配  
 **关键词**: 变分流匹配, 黎曼流形, 端点预测, Jacobi 场, 材料与蛋白质生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/](https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/)  
 
 ## 一句话总结
 本文提出 Riemannian Gaussian Variational Flow Matching（RG-VFM），用黎曼高斯分布把"预测端点"的变分流匹配（VFM）搬到曲面流形上，并用 Jacobi 场证明：相比预测速度的黎曼流匹配（RFM），RG-VFM 的损失天然多了一项曲率相关惩罚，从而提供更强的监督信号；在合成球面/双曲数据以及 MOF 材料、蛋白质骨架生成任务上都稳定优于欧氏和速度型基线。

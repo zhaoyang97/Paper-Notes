@@ -12,6 +12,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes Synthetic Data Effective in Image Segmentation
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/zhang0jhon/SENSE  
 **领域**: 语义分割 / 合成数据  
 **关键词**: 语义分割, 合成数据, 扩散模型, 最优传输, 伪标签  
+**网页版**: [https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/](https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/)  
 
 ## 一句话总结
 这篇论文系统分析了合成图像对语义分割有效的两个关键因素：复杂场景组合和高实例保真度，并提出 SENSE 用最优传输稳定合成图像的伪标签分配，从而在 Cityscapes、COCO、ADE20K 上稳定提升 DPT 和 Mask2Former。

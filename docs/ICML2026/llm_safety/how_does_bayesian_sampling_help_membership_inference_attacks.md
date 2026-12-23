@@ -13,13 +13,17 @@ tags:
   - "方差分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Bayesian Sampling Help Membership Inference Attacks?
 
 **会议**: ICML 2026  
 **arXiv**: [2503.07482](https://arxiv.org/abs/2503.07482)  
 **代码**: https://github.com/zhenlong-liu/BMIA (有)  
 **领域**: 安全  
-**关键词**: 成员推断攻击, 贝叶斯采样, Laplace 近似, 条件分布, 方差分解
+**关键词**: 成员推断攻击, 贝叶斯采样, Laplace 近似, 条件分布, 方差分解  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/](https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/)  
 
 ## 一句话总结
 本文提出 BMIA，把单个参考模型用 Laplace 后验展开成"虚拟模型族"，靠贝叶斯采样估计每个样本的条件 score 分布，在只训 1 个参考模型的预算下，在 CIFAR-100 等数据集上把低 FPR 区域 TPR 拉到比训 8 个参考模型的 LiRA 还高 54%。

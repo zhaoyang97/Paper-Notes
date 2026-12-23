@@ -13,6 +13,9 @@ tags:
   - "双分支"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spe-BEVHead: Rethinking the Detection Head Design for Bird's-Eye-View Object Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶 / 3D 目标检测  
 **关键词**: BEV 检测、检测头、旋转框核、端到端检测、双分支  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/](https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/)  
 
 ## 一句话总结
 针对自动驾驶 BEV 3D 检测长期沿用 2D center-based 检测头带来的「高斯核几何错配 / 去 NMS 后性能崩 / 监督信号稀疏」三大问题，本文提出 Spe-BEVHead，用旋转框核（RBK）+ 局部响应精炼模块（LRRM）+ 双分支结构作为可即插即用的检测头，在 nuScenes 上换头即涨点，并在端到端（无 NMS）设定下仍保持竞争力。

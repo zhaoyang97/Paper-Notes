@@ -13,13 +13,17 @@ tags:
   - "AdaIN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text to Sketch Generation with Multi-Styles
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04123](https://arxiv.org/abs/2511.04123)  
 **代码**: [GitHub](https://github.com/CMACH508/M3S)  
 **领域**: 图像生成, 风格迁移, 草图合成  
-**关键词**: 草图生成, 多风格合成, 扩散模型, K/V注入, AdaIN
+**关键词**: 草图生成, 多风格合成, 扩散模型, K/V注入, AdaIN  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/](https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/)  
 
 ## 一句话总结
 提出M3S（Multi-Style Sketch Synthesis），一个无训练框架，通过线性平滑的K/V特征注入、联合AdaIN风格倾向控制和风格-内容分离引导，实现基于文本提示和参考风格草图的单/多风格草图生成。

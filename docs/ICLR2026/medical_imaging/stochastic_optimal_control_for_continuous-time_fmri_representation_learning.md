@@ -13,6 +13,9 @@ tags:
   - "脑动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Optimal Control for Continuous-Time fMRI Representation Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 补充材料提供，公开仓库待确认  
 **领域**: 医学图像 / fMRI 表征学习  
 **关键词**: fMRI表征学习, 连续时间建模, 随机最优控制, 自监督学习, 脑动力学  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/](https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/)  
 
 ## 一句话总结
 BDO 把异构 fMRI 时间序列看成连续时间潜在随机动力系统，用随机最优控制把 MAE 重建和 JEPA 潜变量预测统一起来，从而在多数据集下学习对 TR 差异更稳健、计算更高效的脑动力学表征。

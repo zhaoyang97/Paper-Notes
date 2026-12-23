@@ -13,6 +13,9 @@ tags:
   - "Beam Search引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Hidden Cognition Facilitates Reliable Chain-of-Thought Reasoning
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/hfutml/cog-cot](https://github.com/hfutml/cog-cot)  
 **领域**: LLM推理 / 可解释性  
 **关键词**: CoT推理可靠性, 内部认知, 注意力头探测, 置信度预测器, Beam Search引导  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/](https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/)  
 
 ## 一句话总结
 本文发现 LLM 在 CoT 推理过程中，中间层的注意力头激活值隐式编码了推理步骤的真实性信息（最高 85% 探测准确率），据此训练置信度预测器引导 Beam Search 动态选择高置信度推理路径，在数学/符号/常识推理任务上超越 Self-Consistency 和 PRM Guided Search。

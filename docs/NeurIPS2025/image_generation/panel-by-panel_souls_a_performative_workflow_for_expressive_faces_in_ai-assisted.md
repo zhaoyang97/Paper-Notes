@@ -14,13 +14,17 @@ tags:
   - "双混合流水线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panel-by-Panel Souls: A Performative Workflow for Expressive Faces in AI-Assisted Manga Creation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16038](https://arxiv.org/abs/2511.16038)  
 **代码**: 无  
 **领域**: Image Generation / Human-AI Co-Creation  
-**关键词**: 漫画创作, 表情映射, 面部重演, 人机协作, LivePortrait, 双混合流水线
+**关键词**: 漫画创作, 表情映射, 面部重演, 人机协作, LivePortrait, 双混合流水线  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/](https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/)  
 
 ## 一句话总结
 

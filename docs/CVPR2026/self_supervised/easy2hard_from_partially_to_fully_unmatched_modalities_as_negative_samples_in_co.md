@@ -13,6 +13,9 @@ tags:
   - "total correlation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easy2Hard: From Partially to Fully Unmatched Modalities as Negative Samples in Contrastive Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 对比学习 / 多模态表示  
 **关键词**: 多模态对比学习, 负样本分级, 课程学习, 跨模态检索, total correlation  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/](https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/)  
 
 ## 一句话总结
 当模态数 $M>2$ 时，批内负样本天然按「和正样本共享了几个非锚模态」分出难易；Easy2Hard 把负样本显式拆成「部分不匹配（易）」与「完全不匹配（难）」两类，再用一条 sigmoid 课程曲线随训练把权重从易负样本平滑挪到难负样本，在 5 个多模态数据集上的零样本检索都稳超 Symile / CLIP-Pairwise。

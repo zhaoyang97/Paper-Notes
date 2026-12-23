@@ -13,13 +13,17 @@ tags:
   - "多粒度缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkelHCC: A Hyperbolic CLIP-Driven Cache Adaptation Framework for Skeleton-based One-Shot Action Recognition
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03610](https://arxiv.org/abs/2606.03610)  
 **代码**: 待确认  
 **领域**: 视频理解 / 骨骼动作识别 / 单样本学习  
-**关键词**: 骨骼动作识别, 单样本学习, Hyperbolic CLIP, LLM 引导, 多粒度缓存
+**关键词**: 骨骼动作识别, 单样本学习, Hyperbolic CLIP, LLM 引导, 多粒度缓存  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/](https://papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/)  
 
 ## 一句话总结
 SkelHCC 把 CLIP 搬到 Hyperbolic 空间，显式按"关节 → 身体部分 → 全身"三粒度对齐骨骼-语言表示，并用 LLM 生成的身体部位重要性掩码做无训练的多粒度投票缓存推理，在 NTU120 单样本动作识别上比 SOTA 提升 9%，可训参数只有 0.5M。

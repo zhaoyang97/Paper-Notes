@@ -13,13 +13,17 @@ tags:
   - "自洽性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reusing Pre-training Data at Test Time is a Compute Multiplier
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xUS8SBL5iM](https://openreview.net/forum?id=xUS8SBL5iM)  
 **代码**: 无  
 **领域**: 信息检索 / 检索增强 / 测试时算力  
-**关键词**: 检索增强生成, 预训练数据复用, 测试时算力, 算力倍增器, 自洽性
+**关键词**: 检索增强生成, 预训练数据复用, 测试时算力, 算力倍增器, 自洽性  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/](https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/)  
 
 ## 一句话总结
 作者把"预训练用过的同一份语料"在测试时再拿来做检索增强，发现这能让 MMLU 上的等效预训练算力翻约 5 倍，说明今天的预训练根本没把数据里的知识榨干；再叠加自洽性、重排、方差缩减等测试时算力，LLaMA 3.1 8B 在 MMLU 上能再涨 10 个点。

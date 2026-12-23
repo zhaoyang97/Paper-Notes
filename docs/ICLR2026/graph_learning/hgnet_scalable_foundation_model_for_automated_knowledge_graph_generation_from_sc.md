@@ -13,6 +13,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HGNet: Scalable Foundation Model for Automated Knowledge Graph Generation from Scientific Literature
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/basiralab/HGNet](https://github.com/basiralab/HGNet)（数据集 [SPHERE](https://github.com/basiralab/SPHERE)）  
 **领域**: 图学习 / 科学知识图谱构建  
 **关键词**: 知识图谱构建, 命名实体识别, 关系抽取, 层级感知 GNN, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/](https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/)  
 
 ## 一句话总结
 提出一个约 3 亿参数的两阶段框架：Z-NERD 用「正交语义分解 + 多尺度 TCQK 注意力」做域无关的多词实体识别，HGNet 用「父/子/同辈三通道消息传递 + 可微层级损失 + 连续抽象场损失」把关系抽取约束成一张逻辑自洽、几何有序的有向无环知识图谱，在 SciERC/SciER/SPHERE 上刷新 SOTA。

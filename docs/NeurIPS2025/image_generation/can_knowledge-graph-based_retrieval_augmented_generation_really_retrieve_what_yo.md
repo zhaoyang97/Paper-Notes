@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Knowledge-Graph-based Retrieval Augmented Generation Really Retrieve What You Need?
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16582](https://arxiv.org/abs/2510.16582)  
 **代码**: [GitHub](https://github.com/Samyu0304/GraphFlow)  
 **领域**: 图像生成  
-**关键词**: 知识图谱, 检索增强生成, GFlowNet, 过程奖励模型, 最优传输
+**关键词**: 知识图谱, 检索增强生成, GFlowNet, 过程奖励模型, 最优传输  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/](https://papernotes.org/NeurIPS2025/image_generation/can_knowledge-graph-based_retrieval_augmented_generation_really_retrieve_what_yo/)  
 
 ## 一句话总结
 

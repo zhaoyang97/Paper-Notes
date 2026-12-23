@@ -13,13 +13,17 @@ tags:
   - "隐空间漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Drag-Oriented Interactive Video Manipulation: Drag Anything, Anytime!
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UtL0hIjENO](https://openreview.net/forum?id=UtL0hIjENO)  
 **代码**: https://github.com/junbao-zhou/DragStream  
 **领域**: 视频生成 / 交互式视频编辑 / 扩散模型  
-**关键词**: 流式视频生成, 拖拽操作, 自回归扩散, 免训练, 隐空间漂移
+**关键词**: 流式视频生成, 拖拽操作, 自回归扩散, 免训练, 隐空间漂移  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/](https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/)  
 
 ## 一句话总结
 本文提出 REVEL 任务——让用户在自回归视频扩散模型流式生成的过程中"随时拖、拖任意物体"，并给出一个免训练方法 DragStream，用"自适应分布自校正"压住拖拽累积导致的隐空间漂移、用"空间-频率选择性优化"压住上文帧的干扰，在不微调模型的前提下实现高质量的流式拖拽式编辑与动画。

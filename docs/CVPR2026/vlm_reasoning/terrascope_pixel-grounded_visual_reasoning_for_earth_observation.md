@@ -13,13 +13,17 @@ tags:
   - "分割接地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TerraScope: Pixel-Grounded Visual Reasoning for Earth Observation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_TerraScope_Pixel-Grounded_Visual_Reasoning_for_Earth_Observation_CVPR_2026_paper.html)  
 **代码**: https://shuyansy.github.io/terrascope/  
 **领域**: 多模态VLM  
-**关键词**: 遥感VLM, 像素级推理, 交错式CoT, 多模态融合, 分割接地
+**关键词**: 遥感VLM, 像素级推理, 交错式CoT, 多模态融合, 分割接地  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/](https://papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/)  
 
 ## 一句话总结
 TerraScope 让遥感 VLM 在推理的每一步都生成分割掩码、并把被掩码区域的视觉特征回注到推理链里（"用像素思考"），配套 100 万条带像素掩码的 CoT 数据集 Terra-CoT 和首个评估"答案+掩码质量"双指标的 TerraScope-Bench，在地表覆盖率估计、面积排序、变化检测等细粒度地理空间任务上大幅超过现有 VLM。

@@ -13,6 +13,9 @@ tags:
   - "PEFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableLoRA: Low-rank Adaptation on Table Structure Understanding for Large Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/microsoft/TableLoRA](https://github.com/microsoft/TableLoRA)  
 **领域**: LLM/NLP  
 **关键词**: LoRA, 表格理解, 结构化数据, 2D位置编码, PEFT  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/](https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/)  
 
 ## 一句话总结
 TableLoRA 提出面向表格任务的专用 LoRA 模块，通过特殊 token 编码器改善表格序列化，并用 2D LoRA 编码单元格的行列位置信息，在参数高效微调设置下相比 vanilla LoRA 在 HiTab 上提升 5.9%，弥合了 LoRA 与全量微调之间 40.56% 的性能差距。

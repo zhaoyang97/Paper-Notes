@@ -15,6 +15,9 @@ tags:
   - "Bregman 投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Best-of-Both-Worlds Algorithms for Contextual Combinatorial Semi-Bandits
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 无  
 **领域**: 学习理论 / 在线学习 / Bandit  
 **关键词**: 上下文组合半老虎机、best-of-both-worlds、FTRL、后悔界、Bregman 投影  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/](https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/)  
 
 ## 一句话总结
 本文提出首个面向上下文组合半老虎机的 best-of-both-worlds 算法，用熵正则 FTRL 加矩阵几何重采样同时获得对抗环境下的 $\tilde O(\sqrt T)$ regret 和污染随机环境下的 $\tilde O(\ln T)$ regret，并用 KKT 条件把每轮高维投影加速成一维二分求根。

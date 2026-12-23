@@ -13,13 +13,17 @@ tags:
   - "数据污染评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSeek: A Self-Correcting Framework for Search Agents with Instructive Rewards
 
 **会议**: ICML 2026  
 **arXiv**: [2510.00568](https://arxiv.org/abs/2510.00568)  
 **代码**: https://github.com/TencentBAC/ReSeek (有)  
 **领域**: 信息检索 / 搜索 Agent / 强化学习  
-**关键词**: 搜索 Agent, 自纠错, JUDGE action, 过程奖励, 数据污染评测
+**关键词**: 搜索 Agent, 自纠错, JUDGE action, 过程奖励, 数据污染评测  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/](https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/)  
 
 ## 一句话总结
 ReSeek 给 RL-trained 搜索 agent 增加一个 JUDGE 动作 + 用 BGE-reranker 计算"理想判断"作为过程奖励,使 agent 能在每次检索后软性"屏蔽"无效信息并重新查询;同时提出 FictionalHot 这一基于虚构实体的抗污染评测,Qwen2.5-7B 上平均 EM 达到 0.377,比 ZeroSearch 高 +3.1。

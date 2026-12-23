@@ -13,12 +13,16 @@ tags:
   - "涌现行为"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Dexterity via Diverse Resets and Large-Scale Reinforcement Learning
 
 **会议**: ICLR 2026  
 **代码**: https://omnireset.github.io  
 **领域**: 机器人灵巧操作 / 强化学习  
-**关键词**: 灵巧操作、多样化重置、大规模强化学习、sim-to-real、涌现行为
+**关键词**: 灵巧操作、多样化重置、大规模强化学习、sim-to-real、涌现行为  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/emergent_dexterity_via_diverse_resets_and_large-scale_reinforcement_learning/)  
 
 ## 一句话总结
 OmniReset 通过自动生成四类多样化初始状态分布，让 PPO 在大规模并行仿真中无需任何人工演示、课程或任务特定奖励，即可涌现出复杂多阶段灵巧操作策略，并零样本迁移到真实机器人。

@@ -13,6 +13,9 @@ tags:
   - "GPT-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Linear Mode Connectivity for Transformers
 
 **会议**: NeurIPS 2025 Oral  
@@ -20,7 +23,8 @@ tags:
 **代码**: 有（论文中提供链接）  
 **领域**: 模型融合 / Transformer 理论  
 **关键词**: linear mode connectivity, model merging, permutation symmetry, orthogonal symmetry, ViT, GPT-2  
-**作者**: Alexander Theus, Alessandro Cabodi, Sotiris Anagnostidis, Antonio Orvieto, Sidak Pal Singh, Valentina Boeva (ETH Zürich, MPI 等)
+**作者**: Alexander Theus, Alessandro Cabodi, Sotiris Anagnostidis, Antonio Orvieto, Sidak Pal Singh, Valentina Boeva (ETH Zürich, MPI 等)  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/](https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LLM推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TestNUC: Enhancing Test-Time Computing Approaches and Scaling through Neighboring Unlabeled Data Consistency
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19163](https://arxiv.org/abs/2502.19163)  
 **代码**: 有 ([https://github.com/HenryPengZou/TestNUC](https://github.com/HenryPengZou/TestNUC))  
 **领域**: 其他  
-**关键词**: 测试时计算, 邻域一致性, 无标注数据, 多数投票, LLM推理增强
+**关键词**: 测试时计算, 邻域一致性, 无标注数据, 多数投票, LLM推理增强  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/](https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/)  
 
 ## 一句话总结
 

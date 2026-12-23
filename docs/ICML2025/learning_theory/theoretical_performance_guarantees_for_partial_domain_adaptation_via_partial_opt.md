@@ -13,13 +13,17 @@ tags:
   - "WARMPOT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Performance Guarantees for Partial Domain Adaptation via Partial Optimal Transport
 
 **会议**: ICML 2025  
 **arXiv**: [2506.02712](https://arxiv.org/abs/2506.02712)  
 **代码**: 无  
 **领域**: 迁移学习 / 最优传输  
-**关键词**: partial domain adaptation, partial optimal transport, Wasserstein distance, generalization bounds, WARMPOT
+**关键词**: partial domain adaptation, partial optimal transport, Wasserstein distance, generalization bounds, WARMPOT  
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/](https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/)  
 
 ## 一句话总结
 本文基于部分最优传输理论推导了部分领域自适应（PDA）的泛化界，证明了部分 Wasserstein 距离作为领域对齐项和提出的理论驱动权重方案的合理性，并据此开发了实用算法 WARMPOT。

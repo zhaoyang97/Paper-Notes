@@ -15,13 +15,17 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-Zero: Self-Play for Open-Ended Generation from Zero Data
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09959](https://arxiv.org/abs/2605.09959)  
 **代码**: [https://github.com/Chengsong-Huang/G-Zero](https://github.com/Chengsong-Huang/G-Zero)  
 **领域**: 强化学习  
-**关键词**: 自演化LLM, 无验证器强化学习, 协同演化博弈, Hint-δ, 偏好优化
+**关键词**: 自演化LLM, 无验证器强化学习, 协同演化博弈, Hint-δ, 偏好优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/](https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/)  
 
 ## 一句话总结
 G-Zero 用提示对原答案似然的影响来训练提议者，再用有提示和无提示的回答构造偏好对，让生成者练习独立作答；在两个已有预训练模型上，两轮后的七项评测均值均有提升。

@@ -13,13 +13,17 @@ tags:
   - "聚类原型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoFair: Fair Self-Supervised Contrastive Learning via Pseudo-Counterfactual Pairs
 
 **会议**: ECCV 2026  
 **arXiv**: [2605.01971](https://arxiv.org/abs/2605.01971)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 自监督学习, 对比学习, 公平性表征, 伪反事实对, 聚类原型
+**关键词**: 自监督学习, 对比学习, 公平性表征, 伪反事实对, 聚类原型  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/](https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/)  
 
 ## 一句话总结
 ProtoFair 提出一种即插即用的公平性正则项，在不修改现有自监督对比学习目标的前提下，通过动量更新的无监督聚类原型发现「同语义内容但不同敏感组」的伪反事实对，在嵌入空间中拉近这些跨组样本，迫使编码器学习对敏感属性不变的表征；在 CelebA、UTKFace 和 NIH Chest X-rays 上搭配 SimCLR / SupCon / BarlowTwins / BYOL 均能显著降低 Equalized Odds 同时保持竞争力准确率。

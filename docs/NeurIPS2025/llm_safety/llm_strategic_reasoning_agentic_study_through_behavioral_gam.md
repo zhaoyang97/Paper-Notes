@@ -13,13 +13,17 @@ tags:
   - "人口统计偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.20432](https://arxiv.org/abs/2502.20432)  
 **代码**: 无  
 **领域**: AI安全 / LLM评估  
-**关键词**: 战略推理, 行为博弈论, TQRE, 推理深度, 人口统计偏差
+**关键词**: 战略推理, 行为博弈论, TQRE, 推理深度, 人口统计偏差  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/](https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/)  
 
 ## 一句话总结
 

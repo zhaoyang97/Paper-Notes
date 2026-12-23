@@ -13,13 +13,17 @@ tags:
   - "debugging"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAB: Transformer Attention Bottlenecks enable User Intervention and Debugging in Vision-Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.18675](https://arxiv.org/abs/2412.18675)  
 **代码**: [GitHub](https://github.com/visual-xai-for-vlm/TAB)  
 **领域**: 多模态VLM / 可解释性 / 注意力干预  
-**关键词**: attention bottleneck, interpretability, change captioning, co-attention, user intervention, debugging
+**关键词**: attention bottleneck, interpretability, change captioning, co-attention, user intervention, debugging  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/](https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/)  
 
 ## 一句话总结
 提出TAB（Transformer Attention Bottleneck），一个插入标准MHSA之后的单头co-attention瓶颈层，通过移除skip connection并将注意力约束到[0,1]区间，实现VLM注意力的精确可视化、真值监督训练、以及测试时用户编辑干预，在变化描述任务上首次建立了注意力值与VLM输出之间的因果关系。

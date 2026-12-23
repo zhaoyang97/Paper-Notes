@@ -12,6 +12,9 @@ tags:
   - "结构对比正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Sensitive Federated Learning with Fisher-Informed Pruning
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: 联邦学习, 域偏移, Fisher 信息剪枝, 个性化稀疏模型, 结构对比正则  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/](https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/)  
 
 ## 一句话总结
 FEDFIP 用每个域的 Fisher 信息估计通道重要性，在服务器端拼出一个全局共享剪枝掩码、客户端再「重新激活」少量本地关键通道，配合域原型结构对比正则和「只聚合共享通道」的聚合策略，在多域联邦场景里既显著压小模型、又比一众 FL baseline 更准更稳。

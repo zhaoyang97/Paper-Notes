@@ -13,13 +13,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25690](https://arxiv.org/abs/2605.25690)  
 **代码**: https://github.com/akajinchen/GCIB  
 **领域**: 推荐系统 / 信息检索  
-**关键词**: 多行为推荐, 图信息瓶颈, 对比学习, HSIC, 去噪
+**关键词**: 多行为推荐, 图信息瓶颈, 对比学习, HSIC, 去噪  
+**网页版**: [https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/](https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/)  
 
 ## 一句话总结
 GCIB 用"图信息瓶颈 + 跨行为对比学习"双管齐下，先在结构层把辅助行为图里与目标任务无关的边剪掉（最大化与目标行为的互信息、用 HSIC 替代项最小化与原始辅助图的互信息），再在特征层把去噪后的辅助表示和稀疏的目标表示做 InfoNCE 对齐，从而在四个多行为推荐基准上把 HR@10 / NDCG@10 相对最佳 baseline 再推高 7%–40%。

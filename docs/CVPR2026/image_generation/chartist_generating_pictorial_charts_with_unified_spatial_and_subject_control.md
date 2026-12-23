@@ -13,6 +13,9 @@ tags:
   - "注意力门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChArtist: Generating Pictorial Charts with Unified Spatial and Subject Control
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://chartist-ai.github.io/ （代码未明确开源，⚠️ 以项目页为准）  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 象形图表生成, 可控扩散, 骨架表征, 主体驱动生成, 注意力门控  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/](https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/)  
 
 ## 一句话总结
 ChArtist 把"柱/线/饼"的数据结构抽象成极简的**骨架（skeleton）**作为空间条件、再叠加参考图的**主体（subject）**条件，用两个独立 LoRA 分别学这两种控制，并在推理时用**空间门控注意力**让主体服从于空间结构，从而自动生成既忠于数据又有视觉表现力的象形图表。

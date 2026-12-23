@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Lose Inherent Counterfactuality in Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2kutK2Y8Sv](https://openreview.net/forum?id=2kutK2Y8Sv)  
 **代码**: 无  
 **领域**: 强化学习 / 鲁棒强化学习  
-**关键词**: 反事实价值, 鲁棒强化学习, 局部不变性, Q 值估计, 对抗训练
+**关键词**: 反事实价值, 鲁棒强化学习, 局部不变性, Q 值估计, 对抗训练  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/how_to_lose_inherent_counterfactuality_in_reinforcement_learning/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "token级加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving LLM Safety Alignment with Dual-Objective Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2503.03710](https://arxiv.org/abs/2503.03710)  
 **代码**: [https://github.com/wicai24/DOOR-Alignment](https://github.com/wicai24/DOOR-Alignment)  
 **领域**: LLM对齐/RLHF  
-**关键词**: 安全对齐, 越狱攻击防御, DPO局限性, 双目标优化, token级加权
+**关键词**: 安全对齐, 越狱攻击防御, DPO局限性, 双目标优化, token级加权  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/](https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/)  
 
 ## 一句话总结
 通过梯度分析揭示DPO在安全对齐中的两大缺陷（学习率饱和与OOD泛化差），提出DOOR/W-DOOR双目标优化框架（鲁棒拒绝训练+有害知识遗忘+token级加权），在Llama-3-8B和Gemma-2-2B上显著降低了prefilling/suffix/multi-turn等多种越狱攻击的成功率，同时保持通用能力。

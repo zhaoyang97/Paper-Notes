@@ -13,13 +13,17 @@ tags:
   - "Prospect Theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDP-GRPO: Stabilized Group Relative Policy Optimization for Multi-Constraint Instruction Following
 
 **会议**: ACL2026  
 **arXiv**: [2606.06058](https://arxiv.org/abs/2606.06058)  
 **代码**: https://github.com/m-salmani78/MDP-GRPO  
 **领域**: LLM 对齐 / RLVR / 多约束指令遵循  
-**关键词**: GRPO, 可验证奖励, 多约束指令, Advantage 稳定化, Prospect Theory
+**关键词**: GRPO, 可验证奖励, 多约束指令, Advantage 稳定化, Prospect Theory  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/](https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/)  
 
 ## 一句话总结
 MDP-GRPO 针对多约束指令遵循中 GRPO 在离散低方差奖励下的不稳定问题，结合多温度采样、双锚点 advantage、prospect-theoretic shaping 和非对称 KL，使小模型在 IFEval、FollowBench 和自建多约束测试集上获得更稳的软/硬约束满足率。

@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2504.17192](https://arxiv.org/abs/2504.17192)  
 **代码**: [github.com/going-doer/Paper2Code](https://github.com/going-doer/Paper2Code)  
 **领域**: 代码智能  
-**关键词**: 论文转代码, 多智能体框架, 仓库级代码生成, 科学可复现性, LLM
+**关键词**: 论文转代码, 多智能体框架, 仓库级代码生成, 科学可复现性, LLM  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/](https://papernotes.org/ICLR2026/code_intelligence/paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/)  
 
 ## 一句话总结
 

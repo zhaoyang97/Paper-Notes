@@ -13,13 +13,17 @@ tags:
   - "GPT-4o"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Agentic AI for Spatial Reasoning with a Dynamic API
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.06787](https://arxiv.org/abs/2502.06787)  
 **代码**: [https://github.com/damianomarsili/VADAR](https://github.com/damianomarsili/VADAR)  
 **领域**: LLM Agent  
-**关键词**: 3D空间推理, 程序合成, 动态API, LLM多Agent协作, GPT-4o
+**关键词**: 3D空间推理, 程序合成, 动态API, LLM多Agent协作, GPT-4o  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/](https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/)  
 
 ## 一句话总结
 提出 VADAR，一种 agentic 程序合成方法用于 3D 空间推理。多个 LLM agent 协作生成 Pythonic API 并在求解过程中动态扩展新函数来解决常见子问题，克服了 VisProg/ViperGPT 等先前方法依赖静态人工定义 API 的局限。同时引入涉及多步空间定位和推理的新 benchmark，在 3D 理解任务上超越现有零样本方法。

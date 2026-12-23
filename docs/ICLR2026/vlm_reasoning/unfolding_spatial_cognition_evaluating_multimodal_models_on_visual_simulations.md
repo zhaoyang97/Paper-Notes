@@ -13,12 +13,16 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unfolding Spatial Cognition: Evaluating Multimodal Models on Visual Simulations
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fbGmSV6tUw](https://openreview.net/forum?id=fbGmSV6tUw)  
 **领域**: 多模态VLM / 空间推理评测  
-**关键词**: 空间认知, 视觉模拟, 多模态评测基准, 心理旋转, MLLM
+**关键词**: 空间认知, 视觉模拟, 多模态评测基准, 心理旋转, MLLM  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/](https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/)  
 
 ## 一句话总结
 作者提出 STARE 基准，用约 4000 道需要"多步视觉模拟"才能解的空间题（2D/3D 变换、立方体折叠、七巧板、视角与时序推理）系统检验多模态大模型，发现模型在简单 2D 变换上接近人类、但在折叠/七巧板等需要逐步在脑中"想象空间"的任务上掉到接近随机，且无法稳定利用中间视觉步骤——揭示了当前 MLLM 在非语言、序列化视觉模拟能力上的根本缺口。

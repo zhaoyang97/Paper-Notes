@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefAV: Towards Planning-Centric Scenario Mining
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Davidson_RefAV_Towards_Planning-Centric_Scenario_Mining_CVPR_2026_paper.html)  
 **代码**: 有（论文称已在 GitHub 与 Argoverse 开源，原文未给具体 URL）  
 **领域**: 自动驾驶 / 场景挖掘 / 指代追踪  
-**关键词**: 场景挖掘、指代多目标追踪、程序合成、Argoverse 2、VLM
+**关键词**: 场景挖掘、指代多目标追踪、程序合成、Argoverse 2、VLM  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/](https://papernotes.org/CVPR2026/autonomous_driving/refav_towards_planning-centric_scenario_mining/)  
 
 ## 一句话总结
 本文把"从海量自动驾驶日志里捞出安全攸关场景"这件事重新表述为**时空场景挖掘**任务：给定一句自然语言描述，判断它是否出现在某段 20 秒驾驶日志里、并在 3D 时空中精确定位被指代的目标；为此作者构建了 RefAV 数据集（基于 Argoverse 2 的 10,000 条多智能体交互查询），并提出 RefProg——用 LLM 把复杂查询合成为可执行程序、再去过滤现成 3D 轨迹的双路方法，在零样本设置下大幅超过直接套用 VLM 的各种基线。

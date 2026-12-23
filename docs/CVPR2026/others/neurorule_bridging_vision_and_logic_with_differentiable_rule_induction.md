@@ -12,12 +12,16 @@ tags:
   - "组合推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroRule: Bridging Vision and Logic with Differentiable Rule Induction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zarar_NeuroRule_Bridging_Vision_and_Logic_with_Differentiable_Rule_Induction_CVPR_2026_paper.html)  
 **领域**: 神经符号 / 可解释性 / 场景图生成  
-**关键词**: 场景图生成, 神经符号, 可微规则归纳, 一阶逻辑, 组合推理
+**关键词**: 场景图生成, 神经符号, 可微规则归纳, 一阶逻辑, 组合推理  
+**网页版**: [https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/](https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/)  
 
 ## 一句话总结
 NeuroRule 把 Mask2Former 的像素级感知和一个可微的一阶逻辑规则归纳引擎接在一起，端到端地从图像里**自动学出可解释的组合逻辑规则**（如 `riding(x,y) ∧ on(y,z) → travel-on(x,z)`），既在 VG / PSG / Open-PSG 三个场景图基准上刷到 SOTA，又能给每条关系预测附上一条可审计的推理链。

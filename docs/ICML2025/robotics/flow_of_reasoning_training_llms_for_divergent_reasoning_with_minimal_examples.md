@@ -14,13 +14,17 @@ tags:
   - "轨迹平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow of Reasoning: Training LLMs for Divergent Reasoning with Minimal Examples
 
 **会议**: ICML2025  
 **arXiv**: [2406.05673](https://arxiv.org/abs/2406.05673)  
 **代码**: [Yu-Fangxu/FoR](https://github.com/Yu-Fangxu/FoR)  
 **领域**: 强化学习  
-**关键词**: GFlowNet, 发散性推理, 多样化采样, 少样本微调, 马尔可夫流, 轨迹平衡
+**关键词**: GFlowNet, 发散性推理, 多样化采样, 少样本微调, 马尔可夫流, 轨迹平衡  
+**网页版**: [https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/](https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "跨数据集泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Classification: A Cough Regression Benchmark for Respiratory Acoustic Foundation Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 音频语音 / 呼吸声学 / 基础模型评测  
 **关键词**: 咳嗽声学, 呼吸基础模型, 回归基准, 线性探针, 跨数据集泛化  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/](https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/)  
 
 ## 一句话总结
 现有呼吸声学基础模型（FM）几乎只在咳嗽**分类**上被评过，本文首次系统地把它们放到**连续值回归**任务上（从咳嗽音频被动估计年龄、BMI、疾病概率），用统一的冻结编码器 + 三种回归头、5 个 FM × 6 个目标 × 3 个数据集的协议做了一个多模型多目标基准，揭示了"数据规模 × 头部容量"权衡、生成式预训练优势、以及强烈不对称的跨数据集迁移等一系列被分类评测掩盖的结论。

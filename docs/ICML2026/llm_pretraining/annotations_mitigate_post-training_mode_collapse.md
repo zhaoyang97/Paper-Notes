@@ -13,13 +13,17 @@ tags:
   - "多样性-质量权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annotations Mitigate Post-Training Mode Collapse
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09995](https://arxiv.org/abs/2605.09995)  
 **代码**: 论文未明确公开  
 **领域**: LLM 预训练 / 后训练对齐 / 生成多样性  
-**关键词**: 模式坍塌, SFT, 语义熵, 标注锚定, 多样性-质量权衡
+**关键词**: 模式坍塌, SFT, 语义熵, 标注锚定, 多样性-质量权衡  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/](https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/)  
 
 ## 一句话总结
 作者发现 SFT 把模型对齐到一个低熵语义先验上、导致"指令模型越大越无聊"的反向 scaling，于是提出"标注锚定训练"——预训练阶段给文档配语义 tag、SFT 阶段对 tag 部分 mask loss，让推理时先采样语义再生成响应，从而在保持指令跟随能力的同时把语义多样性差距缩小 85%。

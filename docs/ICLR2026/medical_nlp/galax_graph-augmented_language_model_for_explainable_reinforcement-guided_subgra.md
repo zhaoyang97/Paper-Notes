@@ -13,6 +13,9 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GALAX: Graph-Augmented Language Model for Explainable Reinforcement-Guided Subgraph Reasoning in Precision Medicine
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 精准医疗 / 图增强 LLM / 强化学习  
 **关键词**: 子图推理, 过程奖励模型, 多组学, CRISPR 靶点发现, GNN-LLM 融合  
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/](https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/)  
 
 ## 一句话总结
 GALAX 把预训练 GNN 当作"过程裁判"，用强化学习引导 LLM 一步步搭建疾病相关子图，从而在没有逐步标注的前提下，为精准医疗做出可解释、患者特异的癌症靶点预测。

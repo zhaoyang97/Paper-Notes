@@ -14,13 +14,17 @@ tags:
   - "premature satisfaction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Mismatch within Reference-based Preference Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11902](https://arxiv.org/abs/2602.11902)  
 **代码**: 无  
 **领域**: LLM 对齐 / 偏好优化  
-**关键词**: DPO, reference policy, pessimistic bias, preference optimization, HyPO, premature satisfaction
+**关键词**: DPO, reference policy, pessimistic bias, preference optimization, HyPO, premature satisfaction  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/](https://papernotes.org/ICLR2026/social_computing/mitigating_mismatch_within_reference-based_preference_optimization/)  
 
 ## 一句话总结
 揭示 DPO 的"过早满足"问题——当 reference 策略对 chosen 的概率低于 rejected 时（~45% pairs），DPO 的梯度被 reference 的悲观信号不必要地衰减（即使策略仍然错误即 $\Delta_\theta < 0$）；提出 HyPO（一行代码修改：$\max(0, \Delta_{ref})$ 裁剪 reference margin），在 AlpacaEval 2.0 上相对 DPO 提升 41.2%。

@@ -13,6 +13,9 @@ tags:
   - "祖先闭包打分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://open-prism.github.io/PRISM-Physics/](https://open-prism.github.io/PRISM-Physics/)  
 **代码**: 待确认（项目页有公开计划）  
 **领域**: LLM 评测 / 物理推理 / 过程级打分 / Benchmark  
-**关键词**: 物理推理、过程级评测、有向无环图、公式等价匹配、祖先闭包打分
+**关键词**: 物理推理、过程级评测、有向无环图、公式等价匹配、祖先闭包打分  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/](https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/)  
 
 ## 一句话总结
 PRISM-Physics 把竞赛物理题的参考解答建模成"公式 DAG"（节点是公式、边是因果依赖），配上一套纯规则的物理公式等价匹配器和有理论最优性证明的"祖先闭包打分"，做出第一个对物理推理过程逐步打分的 benchmark，比 LLM-as-judge 和现有线性过程打分更贴近物理专家评分。

@@ -13,13 +13,17 @@ tags:
   - "weight tying"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Transformers Need Three Projections？三选一/二的 QKV 共享系统研究
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04032](https://arxiv.org/abs/2606.04032)  
 **代码**: https://github.com/anushamadan02/Do-Transformers-Need-3-Projections  
 **领域**: LLM 高效推理 / Attention 架构 / KV cache 优化  
-**关键词**: QKV 共享, KV cache, GQA/MQA, attention 共享, weight tying
+**关键词**: QKV 共享, KV cache, GQA/MQA, attention 共享, weight tying  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/](https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/)  
 
 ## 一句话总结
 论文系统比较三种 QKV 投影共享方案——Q=K-V（共享 query 和 key）、Q-K=V（共享 key 和 value）、Q=K=V（三者共享），发现 Q-K=V 在 LM 上 PPL 仅升 3.1% 但 KV cache 减 50%，与 GQA/MQA 正交可叠加得 87.5%-96.9% cache 减少；为 edge inference 提供 quantifiable memory benefit。

@@ -14,13 +14,17 @@ tags:
   - "g-factor"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Noise Calculation in Deep Learning-based MRI Reconstructions
 
 **会议**: ICML2025  
 **arXiv**: [2505.02007](https://arxiv.org/abs/2505.02007)  
 **代码**: 待发布  
 **领域**: 医学影像 / 不确定性量化  
-**关键词**: MRI 重建, 噪声传播, Jacobian Sketching, 体素方差, 不确定性量化, g-factor
+**关键词**: MRI 重建, 噪声传播, Jacobian Sketching, 体素方差, 不确定性量化, g-factor  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/](https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/)  
 
 ## 一句话总结
 

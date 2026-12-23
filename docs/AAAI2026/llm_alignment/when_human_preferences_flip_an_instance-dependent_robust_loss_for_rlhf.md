@@ -13,13 +13,17 @@ tags:
   - "噪声标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Human Preferences Flip: An Instance-Dependent Robust Loss for RLHF
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.00709](https://arxiv.org/abs/2512.00709)  
 **代码**: 无  
 **领域**: LLM Alignment  
-**关键词**: RLHF, DPO, 偏好翻转, 鲁棒对齐, 噪声标注
+**关键词**: RLHF, DPO, 偏好翻转, 鲁棒对齐, 噪声标注  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/](https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/)  
 
 ## 一句话总结
 针对人类偏好标注中普遍存在的"偏好翻转"问题，提出 FA-DPO（Flipping-Aware DPO），将标注过程建模为"真实意图 + 实例依赖翻转概率"两阶段，通过修正 BT 模型损失和迭代优化翻转估计模块，在多种噪声场景下显著提升对齐鲁棒性，实例依赖翻转率高时比 DPO 提升 16.7%。

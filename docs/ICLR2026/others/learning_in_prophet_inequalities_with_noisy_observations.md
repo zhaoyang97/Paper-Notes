@@ -13,6 +13,9 @@ tags:
   - "竞争比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning in Prophet Inequalities with Noisy Observations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/junghunkim7786/LearningProphetInequalityNoisyObservation](https://github.com/junghunkim7786/LearningProphetInequalityNoisyObservation)  
 **领域**: 学习理论 / 在线决策 / 最优停止  
 **关键词**: prophet inequality, 最优停止, 在线学习, 噪声观测, LCB 阈值, 竞争比  
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/](https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/)  
 
 ## 一句话总结
 在分布未知、且每步只能看到带噪声观测的「特征线性奖励」prophet 不等式里，作者用"边学边停"的 LCB 阈值策略，无需任何离线样本就在 i.i.d. 情形拿到最优竞争比 $1-1/e$、在非同分布情形拿到 $1/2$。

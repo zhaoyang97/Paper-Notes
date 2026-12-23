@@ -14,6 +14,9 @@ tags:
   - "隐藏状态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models are Injective and Hence Invertible
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/giorgosnikolaou/SIPIT](https://github.com/giorgosnikolaou/SIPIT)  
 **领域**: 可解释性 / Transformer 理论  
 **关键词**: 单射性, 可逆性, 实解析函数, 提示词反演, SIPIT, 隐藏状态  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/](https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/)  
 
 ## 一句话总结
 本文从数学上证明了 decoder-only Transformer 语言模型几乎必然是**单射**（不同提示词产生不同的末位 token 表征），并据此提出 SIPIT 算法，能在线性时间内从隐藏状态**精确**重建输入文本。

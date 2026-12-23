@@ -13,13 +13,17 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Worse is Better: Navigating the Compression-Generation Trade-off in Visual Tokenization
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2412.16326](https://arxiv.org/abs/2412.16326)  
 **代码**: 无  
 **领域**: 模型压缩 / 图像生成  
-**关键词**: 视觉Tokenizer, 压缩-生成权衡, 因果正则化, Scaling Law, 自回归生成
+**关键词**: 视觉Tokenizer, 压缩-生成权衡, 因果正则化, Scaling Law, 自回归生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/](https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/)  
 
 ## 一句话总结
 

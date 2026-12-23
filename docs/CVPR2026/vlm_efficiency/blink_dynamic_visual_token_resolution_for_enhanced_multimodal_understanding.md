@@ -13,13 +13,17 @@ tags:
   - "token超分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blink: Dynamic Visual Token Resolution for Enhanced Multimodal Understanding
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10548](https://arxiv.org/abs/2512.10548)  
 **代码**: 无  
 **领域**: 多模态大语言模型 / 图像修复（视觉感知增强）  
-**关键词**: 视觉token分辨率, 动态注意力, 多模态大语言模型, 显著性引导, token超分辨率
+**关键词**: 视觉token分辨率, 动态注意力, 多模态大语言模型, 显著性引导, token超分辨率  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/](https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/)  
 
 ## 一句话总结
 提出 Blink 框架，通过在 MLLM 不同 Transformer 层动态扩展和丢弃视觉 token（模拟人类"快速眨眼"式扫描），在单次前向传播中自适应增强视觉感知能力，在多个多模态基准上提升 LLaVA-1.5 性能。

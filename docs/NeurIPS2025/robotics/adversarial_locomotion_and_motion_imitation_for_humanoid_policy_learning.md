@@ -13,13 +13,17 @@ tags:
   - "仿真到现实"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14305](https://arxiv.org/abs/2504.14305)  
 **代码**: [项目页面](https://almi-humanoid.github.io)  
 **领域**: 视频理解  
-**关键词**: 人形机器人, 对抗学习, 运动模仿, 全身控制, 仿真到现实
+**关键词**: 人形机器人, 对抗学习, 运动模仿, 全身控制, 仿真到现实  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/](https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/)  
 
 ## 一句话总结
 ALMI提出上下半身对抗训练框架：下半身策略在上半身动作干扰下学习鲁棒运动，上半身策略在下半身运动干扰下学习精确动作模仿，通过迭代对抗训练收敛到Nash均衡，实现Unitree H1-2真实机器人的稳定全身协调控制。

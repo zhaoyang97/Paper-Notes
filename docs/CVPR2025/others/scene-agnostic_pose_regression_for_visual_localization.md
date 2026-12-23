@@ -12,13 +12,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene-Agnostic Pose Regression for Visual Localization
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19543](https://arxiv.org/abs/2503.19543)  
 **代码**: [https://github.com/junweizheng93/SPR](https://github.com/junweizheng93/SPR)  
 **领域**: LLM评测  
-**关键词**: 视觉定位, 位姿回归, 场景无关, 全景图, Mamba
+**关键词**: 视觉定位, 位姿回归, 场景无关, 全景图, Mamba  
+**网页版**: [https://papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/](https://papernotes.org/CVPR2025/others/scene-agnostic_pose_regression_for_visual_localization/)  
 
 ## 一句话总结
 

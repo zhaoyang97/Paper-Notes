@@ -13,12 +13,16 @@ tags:
   - "可证明误差界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Differentiation in Deep Networks: A Theoretical Framework for Expressivity and Representational Diversity
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Neural_Differentiation_in_Deep_Networks_A_Theoretical_Framework_for_Expressivity_CVPR_2026_paper.html)  
 **领域**: 模型压缩 / 网络剪枝 / 表达力理论  
-**关键词**: 神经分化、通道重要性、结构化剪枝、表达多样性、可证明误差界
+**关键词**: 神经分化、通道重要性、结构化剪枝、表达多样性、可证明误差界  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/](https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/)  
 
 ## 一句话总结
 本文提出"神经分化"的数学框架，用一个统一的**神经分化指数 NDI**（融合谱多样性、熵信息量、二阶曲率敏感度）来量化每个神经元/通道的功能独特性，并据此给出剪枝的可证明误差界；其落地算法 NDP 在 MNIST/CIFAR-10/Tiny-ImageNet/ImageNet 上以更高稀疏率取得与 SOTA 相当甚至更优的精度。

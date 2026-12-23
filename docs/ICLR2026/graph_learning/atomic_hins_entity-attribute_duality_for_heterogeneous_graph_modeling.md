@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atomic HINs: Entity-Attribute Duality for Heterogeneous Graph Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AG7fjg5azU](https://openreview.net/forum?id=AG7fjg5azU)  
 **代码**: https://github.com/ntuidssplab/AtomHIN  
 **领域**: 图学习 / 异构图神经网络  
-**关键词**: 异构信息网络, Schema 设计, 实体-属性对偶, 图结构学习, HGNN
+**关键词**: 异构信息网络, Schema 设计, 实体-属性对偶, 图结构学习, HGNN  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/](https://papernotes.org/ICLR2026/graph_learning/atomic_hins_entity-attribute_duality_for_heterogeneous_graph_modeling/)  
 
 ## 一句话总结
 本文提出"实体-属性对偶"原理，把异构信息网络（HIN）里所有属性原子化为实体节点得到一个"原子 HIN"作为表达力最大的标准形，再用遗传算法在节点/边类型上做二元选择（schema refinement），让一个极简版 RGCN（sRGCN）就能在 8 个数据集的节点分类和链接预测上达到 SOTA。

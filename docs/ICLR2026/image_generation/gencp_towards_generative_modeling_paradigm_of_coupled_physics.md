@@ -13,13 +13,17 @@ tags:
   - "decoupled training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCP: Towards Generative Modeling Paradigm of Coupled Physics
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.19541](https://arxiv.org/abs/2601.19541)  
 **代码**: [GitHub](https://github.com/AI4Science-WestlakeU/GenCP)  
 **领域**: 生成式物理仿真 / 流匹配  
-**关键词**: coupled physics simulation, flow matching, operator splitting, multiphysics, decoupled training
+**关键词**: coupled physics simulation, flow matching, operator splitting, multiphysics, decoupled training  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/](https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/)  
 
 ## 一句话总结
 

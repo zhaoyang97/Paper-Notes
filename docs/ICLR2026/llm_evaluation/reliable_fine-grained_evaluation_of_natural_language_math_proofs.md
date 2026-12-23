@@ -13,13 +13,17 @@ tags:
   - "best-of-n"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Fine-Grained Evaluation of Natural Language Math Proofs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ky5iqwZSXI](https://openreview.net/forum?id=ky5iqwZSXI)  
 **代码**: 数据集 [huggingface.co/datasets/wenjiema02/ProofBench](https://huggingface.co/datasets/wenjiema02/ProofBench)  
 **领域**: LLM评测 / 数学推理 / LLM-as-a-judge  
-**关键词**: 自然语言证明、细粒度打分、评测基准、奖励模型、best-of-n
+**关键词**: 自然语言证明、细粒度打分、评测基准、奖励模型、best-of-n  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/](https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/)  
 
 ## 一句话总结
 针对"LLM 生成的自然语言数学证明无法可靠打分"这一空白，本文先构建首个细粒度专家标注集 PROOFBENCH（145 题 / 435 份证明 / 0–7 分），再系统搜索评估器设计空间（骨干模型、上下文、指令、工作流），得到 PROOFGRADER（O3 + 参考解与评分细则 + 简单集成），对专家分数的平均绝对误差低至 0.926，并在 best-of-n 选择中逼近人类上限。

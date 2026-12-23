@@ -13,13 +13,17 @@ tags:
   - "混合分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple Choice Learning of Low-Rank Adapters for Language Modeling
 
 **会议**: ICML 2026  
 **arXiv**: [2507.10419](https://arxiv.org/abs/2507.10419)  
 **代码**: https://github.com/Victorletzelter/LoRA-MCL (有)  
 **领域**: LLM效率 / PEFT / 多样性解码  
-**关键词**: LoRA、Multiple Choice Learning、Winner-Takes-All、多样性生成、混合分布
+**关键词**: LoRA、Multiple Choice Learning、Winner-Takes-All、多样性生成、混合分布  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/](https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/)  
 
 ## 一句话总结
 本文提出 LoRA-MCL，把 Multiple Choice Learning 的"赢者通吃"训练范式搬进 LoRA 微调：把 $K$ 组低秩 adapter 当作 $K$ 个相互竞争的假设，让每条训练样本只更新最合适的那组 adapter，从而让单一基座模型在一次前向里就能产生多条覆盖条件分布不同模态的多样合理文本，在音频/图像描述与机器翻译上同时刷新质量–多样性帕累托前沿。

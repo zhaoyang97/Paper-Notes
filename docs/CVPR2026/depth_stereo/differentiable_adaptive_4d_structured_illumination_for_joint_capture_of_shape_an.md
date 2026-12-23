@@ -13,13 +13,17 @@ tags:
   - "GGX SVBRDF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Adaptive 4D Structured Illumination for Joint Capture of Shape and Reflectance
 
 **会议**: CVPR2026  
 **arXiv**: [2605.06214](https://arxiv.org/abs/2605.06214)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 4D 结构光, 可微采集, 自适应照明, 深度不确定性, GGX SVBRDF
+**关键词**: 4D 结构光, 可微采集, 自适应照明, 深度不确定性, GGX SVBRDF  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/](https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/)  
 
 ## 一句话总结
 用一套统一的"空间-角度 4D 结构光"硬件（LED 阵列 + LCD 掩模 + 单相机），在采集过程中**可微地实时优化下一组光/掩模图案**，以最小化逐像素深度不确定性，从而在单视角下高效联合重建物体的形状（深度图）和反射率（GGX SVBRDF），曝光时间最多降低 100×、总采集时间缩短 2×。

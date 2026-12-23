@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deliberation on Priors: Trustworthy Reasoning of Large Language Models on Knowledge Graphs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15210](https://arxiv.org/abs/2505.15210)  
 **代码**: [GitHub](https://github.com/mira-ai-lab/Deliberation-on-Priors)  
 **领域**: 图学习 / KGQA  
-**关键词**: 知识图谱问答, 可信推理, 结构先验, 约束推理, 知识蒸馏
+**关键词**: 知识图谱问答, 可信推理, 结构先验, 约束推理, 知识蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/](https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/)  
 
 ## 一句话总结
 

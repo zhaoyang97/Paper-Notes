@@ -13,6 +13,9 @@ tags:
   - "临床推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gastric-X: A Multimodal Multi-Phase Benchmark Dataset for Advancing Vision-Language Models in Gastric Cancer Analysis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://huggingface.co/datasets/HaoChen2/Gastric-X （数据集，论文称将随发表开放完整版）  
 **领域**: 医学图像  
 **关键词**: 胃癌诊断, 多模态benchmark, 多相CT, 医学VLM, 临床推理  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/](https://papernotes.org/CVPR2026/medical_imaging/gastric-x_a_multimodal_multi-phase_benchmark_dataset_for_advancing_vision-langua/)  
 
 ## 一句话总结
 Gastric-X 构建了一个以真实胃癌诊疗流程为蓝本、把四相 3D CT + 内镜图 + 结构化生化指标 + 临床报告在患者级别对齐的 1.7K 例多模态 benchmark，并定义 VQA、报告生成、跨模态检索、分期分类、病灶检测五大任务，系统评测了 6 个通用/医学 VLM，揭示当前模型在「让多模态证据真正互相印证」上仍有明显差距。

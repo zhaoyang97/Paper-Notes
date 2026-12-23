@@ -13,13 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Community Forensics: Using Thousands of Generators to Train Fake Image Detectors
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.04125](https://arxiv.org/abs/2411.04125)  
 **代码**: [https://jespark.net/projects/2024/community_forensics](https://jespark.net/projects/2024/community_forensics) (数据集)  
 **领域**: 图像生成  
-**关键词**: AI生成图像检测, 数据多样性, 社区模型, 泛化检测, 大规模数据集
+**关键词**: AI生成图像检测, 数据多样性, 社区模型, 泛化检测, 大规模数据集  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/](https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/)  
 
 ## 一句话总结
 构建包含 4803 个生成模型、270 万张图像的 Community Forensics 数据集，发现即使架构相似的模型也能通过增加数量显著提升假图检测泛化性，在多个基准上达到最优平均 mAP 0.966。

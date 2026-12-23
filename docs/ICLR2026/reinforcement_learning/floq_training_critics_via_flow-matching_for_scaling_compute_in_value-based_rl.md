@@ -14,6 +14,9 @@ tags:
   - "算力扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/CMU-AIRe/floq](https://github.com/CMU-AIRe/floq)  
 **领域**: reinforcement learning  
 **关键词**: 离线强化学习, 价值函数, TD-learning, flow-matching, 迭代计算, 算力扩展  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/)  
 
 ## 一句话总结
 把 Q 函数从"单个网络一次性映射出标量"改写成"一个速度场经多步数值积分流向 Q 值"，用 flow-matching 给值学习引入逐步密集监督，从而能靠增加积分步数（而非单纯加深加宽）来扩展 critic 的容量，在离线 RL 难任务上把成功率拉到约 1.8 倍。

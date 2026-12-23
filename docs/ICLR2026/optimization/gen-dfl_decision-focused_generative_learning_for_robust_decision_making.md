@@ -13,13 +13,17 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen-DFL: Decision-Focused Generative Learning for Robust Decision Making
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GU2197a3Lm](https://openreview.net/forum?id=GU2197a3Lm)  
 **代码**: https://github.com/kingofspace0wzz/gen_dfl  
 **领域**: 决策聚焦学习 / 随机优化  
-**关键词**: 决策聚焦学习, 鲁棒优化, 生成模型, CVaR, 不确定性建模
+**关键词**: 决策聚焦学习, 鲁棒优化, 生成模型, CVaR, 不确定性建模  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/](https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/)  
 
 ## 一句话总结
 Gen-DFL 把传统决策聚焦学习（DFL）里的"单点预测"换成一个条件生成模型，让模型直接学出优化参数的完整条件分布并从尾部高风险区域采样，再用 CVaR 目标做端到端训练，从而在高维、风险敏感的决策问题上显著降低决策后悔（regret）。

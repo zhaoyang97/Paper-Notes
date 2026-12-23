@@ -13,13 +13,17 @@ tags:
   - "物理仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAGSM: Disentangled Avatar Generation with GS-enhanced Mesh
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15205](https://arxiv.org/abs/2411.15205)  
 **代码**: [项目页面](https://dagsm.github.io/)  
 **领域**: 人体理解  
-**关键词**: 虚拟人生成, 解耦衣物, 3D高斯网格, 文本驱动, 物理仿真
+**关键词**: 虚拟人生成, 解耦衣物, 3D高斯网格, 文本驱动, 物理仿真  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/](https://papernotes.org/CVPR2025/human_understanding/dagsm_disentangled_avatar_generation_with_gs-enhanced_mesh/)  
 
 ## 一句话总结
 

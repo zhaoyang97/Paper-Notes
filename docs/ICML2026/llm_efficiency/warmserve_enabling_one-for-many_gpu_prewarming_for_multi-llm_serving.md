@@ -13,13 +13,17 @@ tags:
   - "资源效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WarmServe：一次加载多模型的 GPU 预热机制
 
 **会议**: ICML 2026  
 **arXiv**: [2512.09472](https://arxiv.org/abs/2512.09472)  
 **代码**: https://github.com/LLMServe/WarmServe  
 **领域**: LLM 效率 / 多模型服务  
-**关键词**: GPU 预热, 多 LLM 服务, 工作负载预测, 冷启动, 资源效率
+**关键词**: GPU 预热, 多 LLM 服务, 工作负载预测, 冷启动, 资源效率  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/](https://papernotes.org/ICML2026/llm_efficiency/warmserve_enabling_one-for-many_gpu_prewarming_for_multi-llm_serving/)  
 
 ## 一句话总结
 WarmServe 通过分析 LLM 服务工作负载的长期周期性规律，主动将多个模型参数预加载到 GPU，配合优化的放置算法和动态 KV 缓存预留策略，使系统能在请求突发时快速启动新实例——尾部 TTFT 相比现有系统降低 50.8 倍。

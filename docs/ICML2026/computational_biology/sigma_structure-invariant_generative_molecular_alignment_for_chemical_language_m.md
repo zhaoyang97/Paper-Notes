@@ -13,13 +13,17 @@ tags:
   - "分子生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Structure-Invariant Generative Molecular Alignment for Chemical Language Models via Autoregressive Contrastive Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2603.25062](https://arxiv.org/abs/2603.25062)  
 **代码**: 无  
 **领域**: 图学习 / 化学语言模型 / 自回归生成  
-**关键词**: SMILES, 对比学习, 轨迹对齐, 同构波束搜索, 分子生成
+**关键词**: SMILES, 对比学习, 轨迹对齐, 同构波束搜索, 分子生成  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/](https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/)  
 
 ## 一句话总结
 SIGMA 用 token 级对比损失把同一分子不同 SMILES 排列的隐状态强制对齐到同一条轨迹，并配套提出 IsoBeam 在解码阶段剪掉同构冗余路径，让序列模型在化学空间中真正"按图而非按字符串"思考。

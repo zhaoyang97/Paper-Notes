@@ -13,13 +13,17 @@ tags:
   - "感知蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSparse: Accelerating Diffusion Transformers with Learned Token Sparsity
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=V3eUas3VCL](https://openreview.net/forum?id=V3eUas3VCL)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 生成模型加速  
-**关键词**: 扩散 Transformer, Token 缓存, 层级稀疏, 动态规划, 感知蒸馏
+**关键词**: 扩散 Transformer, Token 缓存, 层级稀疏, 动态规划, 感知蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/](https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/)  
 
 ## 一句话总结
 DiffSparse 把扩散 Transformer 的 token 缓存加速重新表述成"在固定压缩率下，逐层逐时间步分配稀疏率"的可微优化问题：用一个可学习的稀疏代价预测器吐出代价矩阵、再用动态规划求全局最优分配，并配合两阶段训练去掉传统方法必须保留的"满步计算"，在 PixArt-α 上省 54% 算力的同时 FID 反超原模型。

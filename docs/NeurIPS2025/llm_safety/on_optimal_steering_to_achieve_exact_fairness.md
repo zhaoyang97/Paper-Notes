@@ -13,13 +13,17 @@ tags:
   - "Bayes-optimal"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Optimal Steering to Achieve Exact Fairness
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15759](https://arxiv.org/abs/2509.15759)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: fairness, optimal-transport, distribution-steering, LLM-representation, Bayes-optimal
+**关键词**: fairness, optimal-transport, distribution-steering, LLM-representation, Bayes-optimal  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/](https://papernotes.org/NeurIPS2025/llm_safety/on_optimal_steering_to_achieve_exact_fairness/)  
 
 ## 一句话总结
 

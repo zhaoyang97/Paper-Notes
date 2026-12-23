@@ -13,13 +13,17 @@ tags:
   - "注意力分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Backdoors Speak: Understanding LLM Backdoor Attacks Through Model-Generated Explanations
 
 **会议**: ACL 2025  
 **arXiv**: [2411.12701](https://arxiv.org/abs/2411.12701)  
 **代码**: 无  
 **领域**: AI安全 / LLM后门攻击  
-**关键词**: 后门攻击, 自然语言解释, 可解释性, Tuned Lens, 注意力分析
+**关键词**: 后门攻击, 自然语言解释, 可解释性, Tuned Lens, 注意力分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/](https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/)  
 
 ## 一句话总结
 

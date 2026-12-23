@@ -13,6 +13,9 @@ tags:
   - "backdoor trigger"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SudoLM: Learning Access Control of Parametric Knowledge with Authorization Alignment
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/luka-group/SudoLM](https://github.com/luka-group/SudoLM)  
 **领域**: 其他  
 **关键词**: access control, authorization alignment, SUDO key, parametric knowledge, backdoor trigger  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/](https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/)  
 
 ## 一句话总结
 SudoLM 提出了一种 LLM 参数化知识访问控制框架，通过"SUDO key"机制让授权用户解锁受限知识（如医学领域知识），未授权用户则只能访问公开知识，用 DPO 的 authorization alignment 在一个模型内实现了传统需要多版本模型才能完成的分级访问控制。

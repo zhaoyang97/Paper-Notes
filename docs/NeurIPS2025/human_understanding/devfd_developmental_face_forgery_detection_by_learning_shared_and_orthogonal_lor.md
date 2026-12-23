@@ -13,13 +13,17 @@ tags:
   - "orthogonal subspace"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DevFD: Developmental Face Forgery Detection by Learning Shared and Orthogonal LoRA Subspaces
 
 **会议**: NEURIPS2025  
 **arXiv**: [2509.19230](https://arxiv.org/abs/2509.19230)  
 **代码**: 待确认  
 **领域**: 人体理解  
-**关键词**: face forgery detection, continual learning, mixture of experts, LoRA, orthogonal subspace
+**关键词**: face forgery detection, continual learning, mixture of experts, LoRA, orthogonal subspace  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/](https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/)  
 
 ## 一句话总结
 提出 DevFD——一种发展式 MoE 架构，用共享 Real-LoRA 建模真实人脸共性、正交 Fake-LoRA 序列逐步建模新伪造类型，并通过将正交梯度集成到正交损失中缓解灾难性遗忘，在持续学习人脸伪造检测中达到最高准确率和最低遗忘率。

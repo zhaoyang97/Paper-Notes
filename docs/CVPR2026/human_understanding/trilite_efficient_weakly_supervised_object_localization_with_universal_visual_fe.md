@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriLite: Efficient WSOL with Universal Visual Features and Tri-Region Disentanglement
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.23120](https://arxiv.org/abs/2602.23120)  
 **代码**: 即将发布  
 **领域**: 人体理解  
-**关键词**: 弱监督目标定位, ViT, DINOv2, 三区域解耦, 参数高效
+**关键词**: 弱监督目标定位, ViT, DINOv2, 三区域解耦, 参数高效  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/](https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/)  
 
 ## 一句话总结
 

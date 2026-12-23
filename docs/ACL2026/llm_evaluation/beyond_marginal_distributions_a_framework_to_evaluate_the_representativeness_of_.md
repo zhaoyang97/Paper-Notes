@@ -13,13 +13,17 @@ tags:
   - "代表性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Marginal Distributions: A Framework to Evaluate the Representativeness of Demographic-Aligned LLMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.15755](https://arxiv.org/abs/2601.15755)  
 **代码**: [https://github.com/tdw75/beyond-marginal-distributions](https://github.com/tdw75/beyond-marginal-distributions)  
 **领域**: LLM对齐  
-**关键词**: 人口统计对齐, 相关结构, 边际分布, 价值观调查, 代表性评估
+**关键词**: 人口统计对齐, 相关结构, 边际分布, 价值观调查, 代表性评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/](https://papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/)  
 
 ## 一句话总结
 

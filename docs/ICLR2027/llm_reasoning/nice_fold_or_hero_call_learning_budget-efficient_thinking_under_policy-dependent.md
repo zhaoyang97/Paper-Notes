@@ -13,13 +13,17 @@ tags:
   - "早停弃权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nice Fold or Hero Call: Learning Budget-Efficient Thinking under Policy-Dependent Solvability
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.11625](https://arxiv.org/abs/2605.11625)  
 **代码**: [https://github.com/houqiii/BET](https://github.com/houqiii/BET)  
 **领域**: Reasoning  
-**关键词**: 自适应推理, 预算高效思考, 策略依赖可解性, 强化学习, 早停弃权
+**关键词**: 自适应推理, 预算高效思考, 策略依赖可解性, 强化学习, 早停弃权  
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/](https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/)  
 
 ## 一句话总结
 提出预算高效思考框架 Bet，将大推理模型的测试时计算分配建模为不确定性下的计算投资问题，通过行为冷启动与基于在线组采样可解性的投资成本感知 GRPO，诱导模型学会简单题简答（short solve）、难题深思（hero call）与无解题早弃（nice fold），在 7 个基准与 3 个基座模型上平均削减 54% 思考 token 并提升最高 3.2% 准确率。

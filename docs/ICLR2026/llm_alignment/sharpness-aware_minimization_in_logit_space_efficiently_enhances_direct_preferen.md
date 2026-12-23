@@ -13,13 +13,17 @@ tags:
   - "曲率正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharpness-Aware Minimization in Logit Space Efficiently Enhances Direct Preference Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4mE2FlL66E](https://openreview.net/forum?id=4mE2FlL66E)  
 **代码**: https://github.com/RitianLuo/logits-sam-dpo  
 **领域**: 对齐RLHF  
-**关键词**: DPO, squeezing effect, Sharpness-Aware Minimization, logit 空间, 曲率正则
+**关键词**: DPO, squeezing effect, Sharpness-Aware Minimization, logit 空间, 曲率正则  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/](https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/)  
 
 ## 一句话总结
 本文从 logit 空间动力学出发解释了 DPO 训练中"偏好回答概率反而下降"的 squeezing effect（负梯度让残差沿高曲率方向疯狂膨胀），证明 SAM 的曲率正则恰好能压住这种膨胀，并落地为只扰动输出层、几乎零开销的 logits-SAM，在 Pythia-2.8B / Mistral-7B / Gemma-2B-IT 上稳定提升 DPO 及其变体。

@@ -12,13 +12,17 @@ tags:
   - "梯度能量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDF-Net: Structure-Aware Disentangled Feature Learning for Optical–SAR Ship Re-Identification
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12588](https://arxiv.org/abs/2603.12588)  
 **代码**: [GitHub](https://github.com/cfrfree/SDF-Net)  
 **领域**: 跨模态检索 / 遥感  
-**关键词**: 光学-SAR, 船舶重识别, 结构一致性, 特征解耦, 梯度能量
+**关键词**: 光学-SAR, 船舶重识别, 结构一致性, 特征解耦, 梯度能量  
+**网页版**: [https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/](https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/)  
 
 ## 一句话总结
 提出 SDF-Net，利用船舶作为刚体的物理先验，在 ViT 中间层提取尺度不变的梯度能量统计量作为跨模态几何锚点，并在终端层将特征解耦为模态不变共享特征和模态特定特征后通过加性残差融合，实现光学-SAR 船舶重识别 SOTA。

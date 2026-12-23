@@ -13,13 +13,17 @@ tags:
   - "扩散模型安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Roots Beneath the Cut: Uncovering the Risk of Concept Revival in Pruning-Based Unlearning for Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Roots_Beneath_the_Cut_Uncovering_the_Risk_of_Concept_Revival_CVPR_2026_paper.html)  
 **代码**: https://github.com/Brankozz/Roots-Beneath-the-Cut  
 **领域**: 安全  
-**关键词**: 机器遗忘, 概念擦除, 剪枝, 侧信道攻击, 扩散模型安全
+**关键词**: 机器遗忘, 概念擦除, 剪枝, 侧信道攻击, 扩散模型安全  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/](https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/)  
 
 ## 一句话总结
 本文揭示「剪枝式概念遗忘」存在一个被忽视的安全漏洞——被剪掉（置零）的权重位置本身泄露了概念信息，并设计了一套完全无数据、无训练的攻击框架，仅靠恢复权重的符号就能在 7 分钟内把已擦除概念的识别准确率从平均 8% 拉回到 54%。

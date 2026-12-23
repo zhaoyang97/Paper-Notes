@@ -13,6 +13,9 @@ tags:
   - "ICU决策支持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Safe Mechanical Ventilation Using Offline RL With Hybrid Actions and Clinically Aligned Rewards
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [有](https://github.com/NIMI-research/intellilung-advancing-mechanical-ventilation)  
 **领域**: 医学AI / 离线强化学习  
 **关键词**: 离线强化学习, 机械通气, 混合动作空间, 临床奖励设计, ICU决策支持  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/](https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/)  
 
 ## 一句话总结
 针对ICU机械通气（MV）设置优化问题，提出混合动作空间的离线RL方法（HybridIQL/HybridEDAC），避免传统离散化导致的分布偏移，同时引入基于无通气天数（VFD）和生理参数安全范围的临床对齐奖励函数，通过多目标优化选择最优奖励，将可优化的通气参数从2-3个扩展到6个，HybridIQL在性能和策略覆盖率间取得最佳平衡。

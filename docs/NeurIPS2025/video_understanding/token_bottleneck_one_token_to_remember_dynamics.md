@@ -13,13 +13,17 @@ tags:
   - "连续场景理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Bottleneck: One Token to Remember Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06543](https://arxiv.org/abs/2507.06543)  
 **代码**: [GitHub](https://github.com/naver-ai/tobo)  
 **领域**: 视频理解  
-**关键词**: 自监督学习, 视觉表征, 机器人操控, token瓶颈, 连续场景理解
+**关键词**: 自监督学习, 视觉表征, 机器人操控, token瓶颈, 连续场景理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/](https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/)  
 
 ## 一句话总结
 

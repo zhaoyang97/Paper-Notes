@@ -12,13 +12,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation
 
 **会议**: CVPR2026  
 **arXiv**: [2603.12918](https://arxiv.org/abs/2603.12918)  
 **代码**: 待确认  
 **领域**: 自动驾驶  
-**关键词**: cross-view pose estimation, view-invariant representation, polar transformation, positional attention, autonomous driving localization
+**关键词**: cross-view pose estimation, view-invariant representation, polar transformation, positional attention, autonomous driving localization  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/](https://papernotes.org/CVPR2026/autonomous_driving/vird_view-invariant_representation_through_dual-axis_transformation_for_cross-vi/)  
 
 ## 一句话总结
 

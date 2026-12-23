@@ -13,6 +13,9 @@ tags:
   - "双教师蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://chenhaijier.github.io/Vid-LLM/  
 **代码**: 暂未公开（论文承诺开源）  
 **领域**: 多模态VLM / 3D视觉  
-**关键词**: 3D多模态大模型, 视频输入, 三维重建, 几何-语义对齐, 双教师蒸馏
+**关键词**: 3D多模态大模型, 视频输入, 三维重建, 几何-语义对齐, 双教师蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/](https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/)  
 
 ## 一句话总结
 Vid-LLM 只用单目视频作为输入，通过一个让"重建"和"推理"互相增强的 Cross-Task Adapter，把视频里直接重建出的几何先验注入到大语言模型中，在 3D 问答、稠密描述、视觉定位三类任务上达到了接近"吃 3D 点云"模型的水平，却不再需要任何外部点云、深度或位姿输入。

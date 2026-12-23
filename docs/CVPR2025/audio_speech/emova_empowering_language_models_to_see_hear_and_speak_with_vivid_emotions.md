@@ -13,13 +13,17 @@ tags:
   - "端到端对话"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMoVA: Empowering Language Models to See, Hear and Speak with Vivid Emotions
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.18042](https://arxiv.org/abs/2409.18042)  
 **代码**: [https://emova-ollm.github.io/](https://emova-ollm.github.io/)  
 **领域**: 音频语音 / 多模态LLM  
-**关键词**: 全模态LLM, 语义-声学解耦, 情感语音生成, 语音理解, 端到端对话
+**关键词**: 全模态LLM, 语义-声学解耦, 情感语音生成, 语音理解, 端到端对话  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/](https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "自动化红队测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00950](https://arxiv.org/abs/2602.00950)  
 **代码**: [https://huggingface.co/collections/swordhealth](https://huggingface.co/collections/swordhealth)  
 **领域**: 安全  
-**关键词**: 心理健康支持, 对话安全护栏, 风险分类法, 多轮人机对话, 自动化红队测试
+**关键词**: 心理健康支持, 对话安全护栏, 风险分类法, 多轮人机对话, 自动化红队测试  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/](https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/)  
 
 ## 一句话总结
 针对通用大模型安全护栏无法区分治疗性情感宣泄与真实临床危机导致高误报和漏报的问题，本文联合临床心理学博士制定临床风险分类法，构建首个多轮心理对话专家标注基准 MindGuard-testset，并通过受控双智能体仿真训练出 4B/8B 轻量级护栏分类器 MindGuard，在实现 0.982 AUROC 的同时大幅降低高召回下的假阳率与端到端恶意攻击成功率。

@@ -13,13 +13,17 @@ tags:
   - "失真-码率界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboQuant: Online Vector Quantization with Near-Optimal Distortion Rate
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tO3ASKZlok](https://openreview.net/forum?id=tO3ASKZlok)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 向量量化, KV Cache 压缩, 近似最近邻, 无偏内积估计, 失真-码率界
+**关键词**: 向量量化, KV Cache 压缩, 近似最近邻, 无偏内积估计, 失真-码率界  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/](https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/)  
 
 ## 一句话总结
 TurboQuant 是一个 data-oblivious（无需数据校准、可在线即时使用）的向量量化算法：先随机旋转把任意输入向量的坐标"洗"成近独立的 Beta 分布，再对每个坐标套用预先解出的 Max-Lloyd 最优标量量化器，从而在所有码率/维度下都把 MSE 失真压到信息论下界的常数倍（≈2.7）以内；针对内积估计的偏差，再叠一层 1-bit QJL 处理残差得到无偏估计，在 KV cache 压缩与 ANN 检索上都超过现有 product quantization。

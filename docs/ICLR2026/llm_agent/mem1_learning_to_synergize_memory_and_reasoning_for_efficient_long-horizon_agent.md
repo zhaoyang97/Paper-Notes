@@ -13,6 +13,9 @@ tags:
   - "多目标任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MIT-MI/MEM1](https://github.com/MIT-MI/MEM1)  
 **领域**: LLM Agent / 长程推理 / 强化学习  
 **关键词**: 长程智能体, 记忆整合, 强化学习, 上下文压缩, 多目标任务  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/](https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/)  
 
 ## 一句话总结
 MEM1 用端到端强化学习训练 LLM 智能体把"记忆整合"嵌进"推理"本身——每一轮只保留一个不断被改写的紧凑内部状态，旧观测用完即丢，从而在任意长的多轮任务里维持近乎常数的上下文，做到性能更高、显存更省、推理更快。

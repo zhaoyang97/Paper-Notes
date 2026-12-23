@@ -13,13 +13,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Knowledge Transfer in Image Quality Assessment: A Perceptual Preference Structure Alignment Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Rethinking_Knowledge_Transfer_in_Image_Quality_Assessment_A_Perceptual_Preference_CVPR_2026_paper.html)  
 **代码**: https://github.com/Li-aobo/PreSTA  
 **领域**: 图像质量评估 / 知识迁移 / 低层视觉  
-**关键词**: 图像质量评估, 知识迁移, 感知偏好结构, 条件分布对齐, 数据高效
+**关键词**: 图像质量评估, 知识迁移, 感知偏好结构, 条件分布对齐, 数据高效  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/](https://papernotes.org/CVPR2026/image_restoration/rethinking_knowledge_transfer_in_image_quality_assessment_a_perceptual_preferenc/)  
 
 ## 一句话总结
 作者把 IQA 跨数据集迁移失败的根因归结为「感知偏好结构」错配（即不同数据集的条件分布 $P(Y|X)$ 不同），提出用特征-分数相关向量 PPR 量化这种偏好、用余弦相似度 PPC 衡量数据集间兼容性，再用贪心剔除策略 PreSTA 只挑出与目标域偏好一致的源样本——仅用 20% 源数据就反超全量基线。

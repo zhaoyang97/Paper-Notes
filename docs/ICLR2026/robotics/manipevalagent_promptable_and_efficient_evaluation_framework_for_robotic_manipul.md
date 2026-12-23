@@ -13,6 +13,9 @@ tags:
   - "仿真评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManipEvalAgent: Promptable and Efficient Evaluation Framework for Robotic Manipulation Policies
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人操作 / 策略评估 / LLM Agent  
 **关键词**: 机器人操作策略, 评估框架, VLM Agent, 代码生成, 仿真评估  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/](https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/)  
 
 ## 一句话总结
 ManipEvalAgent 用一组协作的 VLM Agent 模仿人类专家"少量上手试几次就形成判断"的方式，对机器人操作策略做可提示、多轮、动态规划的评估——通过代码生成在仿真器里现造任务与评测工具，用远少于全量基准的采样得到与之相当的结论，同时给出可解释的诊断文本而非一个冷冰冰的成功率。

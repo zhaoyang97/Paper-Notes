@@ -12,13 +12,17 @@ tags:
   - "Fama-French 因子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NumLeak: Public Numeric Benchmarks as Latent Labels in Foundation Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30393](https://arxiv.org/abs/2605.30393)  
 **代码**: 待确认  
 **领域**: LLM 评估 / 模型安全 / 数据污染  
-**关键词**: 数值基准记忆化, 基础模型污染, 评估可信度, Fama-French 因子
+**关键词**: 数值基准记忆化, 基础模型污染, 评估可信度, Fama-French 因子  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/](https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/)  
 
 ## 一句话总结
 NumLeak 通过**四层诊断协议**检测和量化基础模型对公开数值基准（金融因子、宏观经济数据、气候数据）的记忆化程度——揭示这类污染如何渗漏到下游金融信号中，并通过系统提示防御减缓风险；Opus 4.7 在 Mkt-RF 因子上的 within-25 bps 精度达 0.60、Pearson r = 0.99。

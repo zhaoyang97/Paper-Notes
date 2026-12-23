@@ -13,13 +13,17 @@ tags:
   - "游戏模拟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration-Driven Generative Interactive Environments
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.02515](https://arxiv.org/abs/2504.02515)  
 **代码**: [https://github.com/insait-institute/GenieRedux](https://github.com/insait-institute/GenieRedux)  
 **领域**: LLM预训练  
-**关键词**: 世界模型、交互式环境、探索智能体、视频生成、游戏模拟
+**关键词**: 世界模型、交互式环境、探索智能体、视频生成、游戏模拟  
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/](https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/)  
 
 ## 一句话总结
 开源实现 Genie 世界模型（GenieRedux），增加真实动作条件、Token 距离交叉熵（TDCE）损失和 token 跳连得到 GenieRedux-G，并提出 AutoExplore 探索智能体用世界模型的 token 预测不确定性作为内在奖励驱动多样数据收集，将仿真质量提升高达 7.4 PSNR。

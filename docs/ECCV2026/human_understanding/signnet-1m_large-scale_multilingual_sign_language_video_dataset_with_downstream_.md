@@ -13,13 +13,17 @@ tags:
   - "分布偏移鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignNet-1M: Large-Scale Multilingual Sign Language Video Dataset with Downstream Benchmarks
 
 **会议**: ECCV2026  
 **arXiv**: [2606.24361](https://arxiv.org/abs/2606.24361)  
 **代码**: [https://signnet.chatsign.ai/](https://signnet.chatsign.ai/)  
 **领域**: 人体理解  
-**关键词**: 手语翻译, 数据增强, 三维高斯泼溅, 新视角渲染, 分布偏移鲁棒性
+**关键词**: 手语翻译, 数据增强, 三维高斯泼溅, 新视角渲染, 分布偏移鲁棒性  
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/](https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/)  
 
 ## 一句话总结
 SignNet-1M 利用 3DGS 新视角渲染、扩散模型场景/身份编辑和后渲染增强，将 7 个公开手语语料库扩充为约 100 万条多语言手语视频片段（ASL/CSL/DGS），并配套一套统一评估协议（Orig/Zero-shot/Trained）揭示并弥补现有模型在视角、背景、身份变化下的鲁棒性漏洞。

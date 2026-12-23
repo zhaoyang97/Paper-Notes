@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Speak, When to Abstain: Contrastive Decoding with Abstention
 
 **会议**: ACL 2025  
 **arXiv**: [2412.12527](https://arxiv.org/abs/2412.12527)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: contrastive decoding, abstention, knowledge conflict, parametric vs contextual, training-free
+**关键词**: contrastive decoding, abstention, knowledge conflict, parametric vs contextual, training-free  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/](https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/)  
 
 ## 一句话总结
 提出 CDA（Contrastive Decoding with Abstention），一种免训练解码方法，通过熵校准的不确定性估计让 LLM 在参数/上下文知识可用时生成正确回答、在两者都不可靠时主动弃权，覆盖全部四种知识可用性场景。

@@ -13,13 +13,17 @@ tags:
   - "手部估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Body and Hand Motion in an Ego-sensed World
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.03665](https://arxiv.org/abs/2410.03665)  
 **代码**: 有（项目主页提供代码和模型）  
 **领域**: 人体理解  
-**关键词**: 自中心人体运动估计, 扩散模型, SLAM位姿, 不变性表示, 手部估计
+**关键词**: 自中心人体运动估计, 扩散模型, SLAM位姿, 不变性表示, 手部估计  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/](https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/)  
 
 ## 一句话总结
 EgoAllo 提出了一种从头戴设备的自中心 SLAM 位姿和图像估计佩戴者全身姿态、身高和手部参数的系统，通过设计满足空间和时间不变性的头部运动条件化参数，将人体运动估计误差降低高达 18%，并利用运动学约束将手部世界坐标误差降低 40%。

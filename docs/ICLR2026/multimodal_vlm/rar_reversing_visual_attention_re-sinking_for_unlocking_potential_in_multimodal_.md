@@ -13,13 +13,17 @@ tags:
   - "无参数稀疏化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAR: Reversing Visual Attention Re-Sinking for Unlocking Potential in Multimodal Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xTbFeDhdRG](https://openreview.net/forum?id=xTbFeDhdRG)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: MLLM, 视觉注意力, attention sink, 次优输出层, 无参数稀疏化
+**关键词**: MLLM, 视觉注意力, attention sink, 次优输出层, 无参数稀疏化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/](https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/)  
 
 ## 一句话总结
 本文发现 MLLM 的最终层往往不如中间层（"次优输出层"），把根因追溯到「视觉注意力再下沉（visual attention re-sinking）」——纯文本监督导致视觉 token 的注意力梯度逐渐稀疏，后段层的注意力又退回到低语义背景；并提出无参数的 SADS 框架，在推理时保留全部视觉头、只留极少数 sink 头（含一个共享头），在 20 个 benchmark 上超过标准 SFT 且推理提速 10.3%。

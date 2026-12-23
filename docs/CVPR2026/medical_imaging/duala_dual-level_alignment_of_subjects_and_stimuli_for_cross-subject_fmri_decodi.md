@@ -13,13 +13,17 @@ tags:
   - "数据受限微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Duala: Dual-Level Alignment of Subjects and Stimuli for Cross-Subject fMRI Decoding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Duala_Dual-Level_Alignment_of_Subjects_and_Stimuli_for_Cross-Subject_fMRI_CVPR_2026_paper.html)  
 **代码**: https://github.com/ShumengLI/Duala  
 **领域**: 医学图像 / 脑机接口 / 跨被试 fMRI 解码  
-**关键词**: fMRI 视觉解码, 跨被试, 语义对齐, 分布扰动, 数据受限微调
+**关键词**: fMRI 视觉解码, 跨被试, 语义对齐, 分布扰动, 数据受限微调  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/](https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/)  
 
 ## 一句话总结
 针对"把预训练的 fMRI-to-image 解码模型迁移到只有约 1 小时数据的新被试时性能暴跌"这一痛点，Duala 在微调阶段同时做**刺激级语义保持**（用三元组对齐损失 + 关系一致性损失守住类别边界）和**被试级分布扰动**（用源被试的协方差给新被试表征加扰动），仅引入 4.68M 可训练参数就把跨被试图像/脑信号检索准确率分别推到 84.5% / 81.1%，超过此前 SOTA MindTuner 1.4% / 5.1%。

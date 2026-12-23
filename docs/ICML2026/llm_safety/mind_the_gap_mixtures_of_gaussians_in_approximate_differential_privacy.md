@@ -13,13 +13,17 @@ tags:
   - "zCDP 组合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Mixtures of Gaussians in Approximate Differential Privacy
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28078](https://arxiv.org/abs/2605.28078)  
 **代码**: https://github.com/selvi-aras/MindTheGap  
 **领域**: 安全  
-**关键词**: 近似差分隐私, 高斯混合机制, 加性噪声, 中低隐私域, zCDP 组合
+**关键词**: 近似差分隐私, 高斯混合机制, 加性噪声, 中低隐私域, zCDP 组合  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/](https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/)  
 
 ## 一句话总结
 本文为 $(\varepsilon,\delta)$-DP 设计了一类高斯混合加性噪声机制（multi-Gaussian mixture 与无超参的 quasi-Gaussian mixture），在中低隐私域将解析高斯机制的次优间隙关闭高达 99%，同时保留高斯的 zCDP 紧组合性质。

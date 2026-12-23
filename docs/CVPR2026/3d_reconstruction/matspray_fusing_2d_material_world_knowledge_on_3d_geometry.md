@@ -13,13 +13,17 @@ tags:
   - "可重光照"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatSpray: Fusing 2D Material World Knowledge on 3D Geometry
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Langsteiner_MatSpray_Fusing_2D_Material_World_Knowledge_on_3D_Geometry_CVPR_2026_paper.html)  
 **代码**: 项目页 https://matspray.jdihlmann.com/  
 **领域**: 重建与渲染  
-**关键词**: PBR 材质, 高斯光线追踪, 多视一致, 神经合并器, 可重光照
+**关键词**: PBR 材质, 高斯光线追踪, 多视一致, 神经合并器, 可重光照  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/](https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/)  
 
 ## 一句话总结
 MatSpray 把任意 2D 扩散材质预测器对每个视角估出的 PBR 贴图（basecolor/roughness/metallic），通过高斯光线追踪"喷"到 3D 高斯几何上，再用一个 softmax 神经合并器跨视角融合 + PBR 渲染损失监督，得到去除烘焙光照、多视一致、可重光照的 3D 材质资产，重建时间比 IRGS 快约 3.5×。

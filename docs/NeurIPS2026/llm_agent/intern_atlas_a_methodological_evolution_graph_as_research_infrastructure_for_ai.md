@@ -13,13 +13,17 @@ tags:
   - "结构化演进拓扑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.28158](https://arxiv.org/abs/2604.28158)  
 **代码**: [https://github.com/Intern-Atlas/Intern-Atlas](https://github.com/Intern-Atlas/Intern-Atlas)  
 **领域**: LLM Agent  
-**关键词**: 方法演进图谱, 科学智能体, 演化链重构, 想法评估与生成, 结构化演进拓扑
+**关键词**: 方法演进图谱, 科学智能体, 演化链重构, 想法评估与生成, 结构化演进拓扑  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/](https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/)  
 
 ## 一句话总结
 本文提出了首个面向 AI 科学家的学术方法级演进图谱 Intern-Atlas，基于超百万篇论文抽取并验证了包含精准瓶颈引用证据的 941 万条因果关系边，并配合自引导时序树搜索算法实现了方法演进脉络的忠实重构与下游想法的图引导评估与生成。

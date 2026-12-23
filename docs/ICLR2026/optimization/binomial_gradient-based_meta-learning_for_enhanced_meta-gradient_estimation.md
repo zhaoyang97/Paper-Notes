@@ -13,13 +13,17 @@ tags:
   - "截断反向传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binomial Gradient-Based Meta-Learning for Enhanced Meta-Gradient Estimation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mKgUAO41zf](https://openreview.net/forum?id=mKgUAO41zf)  
 **代码**: 待确认  
 **领域**: 优化 / 元学习 / 双层优化  
-**关键词**: 元学习, 元梯度估计, MAML, 二项式展开, 截断反向传播
+**关键词**: 元学习, 元梯度估计, MAML, 二项式展开, 截断反向传播  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/](https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/)  
 
 ## 一句话总结
 针对 MAML 这类基于梯度的元学习中"元梯度反向传播随适应步数 K 线性变贵"的痛点，本文把元梯度的连乘式 $\prod_{k}(I-\alpha H_k)$ 做**截断二项式展开**而不是简单截断尾部，得到的估计器 BinomMAML 在相同截断阶数 $L$ 下保留更多二阶信息、误差以**超指数速度**随 $L$ 衰减，且可用并行 HVP 计算，在 miniImageNet/tieredImageNet 上以略增开销换来明显更接近完整 MAML 的精度。

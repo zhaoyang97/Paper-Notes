@@ -14,6 +14,9 @@ tags:
   - "安全可靠工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Science of AI Agent Reliability
 
 **会议**: ICML2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://hal.cs.princeton.edu/reliability/ (交互式 dashboard)  
 **领域**: LLM Agent / 评测  
 **关键词**: AI agent, 可靠性评测, 一致性, 鲁棒性, 校准, 安全可靠工程  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/](https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/)  
 
 ## 一句话总结
 论文借鉴航空 / 核能 / 汽车等安全关键工程的成熟做法，把 AI agent 的"可靠性"分解为一致性、鲁棒性、可预测性、安全四个维度共 12 个与准确率无关的指标，在 GAIA 和 $\tau$-bench 两个基准上系统评测 15 个前沿模型，得出"过去 24 个月准确率猛涨、可靠性几乎没动"这一行业级结论。

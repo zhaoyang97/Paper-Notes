@@ -13,13 +13,17 @@ tags:
   - "动力系统建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Scanpaths: Graph-Based Gaze Simulation in Dynamic Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Palmer_Beyond_Scanpaths_Graph-Based_Gaze_Simulation_in_Dynamic_Scenes_CVPR_2026_paper.html)  
 **代码**: 项目页 [glimpse.ml/beyond-scanpaths](https://glimpse.ml/beyond-scanpaths)（未见公开代码仓库）  
 **领域**: 人体理解 / 驾驶注意力建模  
-**关键词**: 注视模拟, 异构图Transformer, 驾驶员注意力, 混合密度网络, 动力系统建模
+**关键词**: 注视模拟, 异构图Transformer, 驾驶员注意力, 混合密度网络, 动力系统建模  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/](https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/)  
 
 ## 一句话总结
 把驾驶员注视建模成一个自回归动力系统：将每一帧交通场景编码成「以注视为中心」的异构时空图，用关系亲和力 Transformer（ART）建模注视与交通物体的交互，再用对象级混合密度网络（ODN）预测下一步注视分布并自回归地展开成连续注视轨迹，从而用同一个模型同时生成 SOTA 级别的注视时间序列、扫视路径与显著图。

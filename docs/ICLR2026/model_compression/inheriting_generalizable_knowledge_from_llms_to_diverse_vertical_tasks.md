@@ -13,13 +13,17 @@ tags:
   - "轻量模型初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m38vyzeoO0](https://openreview.net/forum?id=m38vyzeoO0)  
 **代码**: 无  
 **领域**: 模型压缩 / 知识迁移 / 高效预训练  
-**关键词**: 知识继承, 基因矩阵, 谱对齐, 自适应缩放, 轻量模型初始化
+**关键词**: 知识继承, 基因矩阵, 谱对齐, 自适应缩放, 轻量模型初始化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/](https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/)  
 
 ## 一句话总结
 本文提出 MASA（Matrix-level Alignment and Scalable Adaptation），用一组极小的"基因矩阵"对齐 LLM 的 FFN 权重以抽取其中的通用知识（输出对齐 + 谱对齐），再通过 SVD 自适应缩放把这些矩阵重塑成任意尺寸去初始化轻量模型的 FFN 层，使得 877M 的小模型在多个垂直任务上达到 7B 源模型 85%+ 的性能，且比随机初始化/蒸馏/剪枝需要更少预训练数据、收敛更快。

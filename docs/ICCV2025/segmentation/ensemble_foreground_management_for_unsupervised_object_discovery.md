@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensemble Foreground Management for Unsupervised Object Discovery
 
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2507.20860](https://arxiv.org/abs/2507.20860)  
 **代码**: [UnionCut](https://github.com/YFaris/UnionCut)  
 **领域**: 分割 / 无监督目标发现  
-**关键词**: 无监督目标发现, 前景先验, 集成方法, 最小割, 知识蒸馏
+**关键词**: 无监督目标发现, 前景先验, 集成方法, 最小割, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/](https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiDx: A Multi-Source Knowledge Integration Framework towards Diagnostic Reasoning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.24186](https://arxiv.org/abs/2604.24186)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026-MultiDx  
 **领域**: 医学NLP  
-**关键词**: 多源知识整合, 鉴别诊断, 医疗推理, RAG, Agent
+**关键词**: 多源知识整合, 鉴别诊断, 医疗推理, RAG, Agent  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/](https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/)  
 
 ## 一句话总结
 MultiDx 将网页检索、SOAP 结构化病例、相似病例库和细粒度推理片段检索合成一个两阶段诊断推理框架，先从多路证据生成候选疾病，再通过疾病匹配、投票和鉴别诊断重排，最终在 MedCaseReasoning 与 DiReCT 上同时提升诊断命中率和推理召回。

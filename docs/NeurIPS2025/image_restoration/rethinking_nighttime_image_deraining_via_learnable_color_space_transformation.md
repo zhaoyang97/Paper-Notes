@@ -13,6 +13,9 @@ tags:
   - "HQ-NightRain数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Nighttime Image Deraining via Learnable Color Space Transformation
 
 **会议**: NeurIPS 2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [guanqiyuan/CST-Net](https://github.com/guanqiyuan/CST-Net)  
 **机构**: 大连工业大学 / 南京理工大学 / 大连海事大学
 **领域**: 图像复原  
-**关键词**: 夜间图像去雨, 可学习颜色空间变换, YCbCr, 隐式光照引导, HQ-NightRain数据集
+**关键词**: 夜间图像去雨, 可学习颜色空间变换, YCbCr, 隐式光照引导, HQ-NightRain数据集  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/](https://papernotes.org/NeurIPS2025/image_restoration/rethinking_nighttime_image_deraining_via_learnable_color_space_transformation/)  
 
 ## 一句话总结
 

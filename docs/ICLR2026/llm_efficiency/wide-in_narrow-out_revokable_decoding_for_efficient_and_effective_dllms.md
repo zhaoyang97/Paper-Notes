@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 会议版](https://github.com/Feng-Hong/WINO-DLLM)  
 **代码**: https://github.com/Feng-Hong/WINO-DLLM (有)  
 **领域**: 扩散语言模型 / LLM效率  
-**关键词**: 扩散大语言模型, 并行解码, 可撤销解码, draft-and-verify, 推理加速
+**关键词**: 扩散大语言模型, 并行解码, 可撤销解码, draft-and-verify, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/](https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/)  
 
 ## 一句话总结
 针对扩散大语言模型（DLLM）"并行解码必掉点"的质量-速度困境，本文提出训练无关的 WINO 解码算法：用一个低阈值"激进起草（Wide-In）"+ 一个高阈值"严格验证、把可疑 token 重新打回 mask（Narrow-Out）"的并行 draft-and-verify 机制，让早期错误可被后续更丰富的上下文撤销重写，在 LLaDA / MMaDA 上做到 6×～10× 加速的同时精度还涨。

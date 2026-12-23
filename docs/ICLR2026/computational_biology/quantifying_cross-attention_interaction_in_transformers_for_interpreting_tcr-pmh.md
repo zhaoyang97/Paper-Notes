@@ -13,6 +13,9 @@ tags:
   - "免疫学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Cross-Attention Interaction in Transformers for Interpreting TCR-pMHC Binding
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://qcai.jiarui.li/](https://qcai.jiarui.li/)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 可解释AI / Transformer  
-**关键词**: TCR-pMHC 结合, 跨注意力, 后验可解释性, 编码器-解码器, 免疫学
+**关键词**: TCR-pMHC 结合, 跨注意力, 后验可解释性, 编码器-解码器, 免疫学  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/](https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/)  
 
 ## 一句话总结
 针对 TCR-pMHC 结合预测模型普遍采用「编码器-解码器」架构、而现有可解释方法只会处理自注意力的盲区，本文提出 QCAI：把解码器里非对称的跨注意力矩阵拆解成 query 和 key 两侧残基的重要性分数，并配套构建了带结构真值的 TCR-XAI 基准，在可解释性和预测一致性上都取得 SOTA。

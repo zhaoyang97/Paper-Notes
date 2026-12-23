@@ -14,6 +14,9 @@ tags:
   - "密集奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageDoctor: Diagnosing Text-to-Image Generation via Grounded Image Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [https://image-doctor.github.io/](https://image-doctor.github.io/)  
 **领域**: 图像生成 / T2I 评估 / 偏好建模  
 **关键词**: 文生图评估, 人类偏好模型, 多维度打分, 缺陷热力图, GRPO, 密集奖励  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/](https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/)  
 
 ## 一句话总结
 ImageDoctor 把文生图质量评估从"打一个分"升级为"像医生看病"——以多模态大模型为底座，按"看-想-判（look-think-predict）"流程先定位缺陷区域、再推理、最后给出语义对齐/美学/合理性/总体四维分数与像素级缺陷热力图，并把这份密集反馈接入 DenseFlow-GRPO 作为奖励，让 T2I 模型的偏好对齐比标量奖励高约 10%。

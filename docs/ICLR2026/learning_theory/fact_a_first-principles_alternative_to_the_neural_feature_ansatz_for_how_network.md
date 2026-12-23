@@ -14,6 +14,9 @@ tags:
   - "grokking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACT: a first-principles alternative to the Neural Feature Ansatz for how networks learn representations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 深度学习理论 / 特征学习  
 **关键词**: Neural Feature Ansatz, 特征学习, 一阶最优性, AGOP, Recursive Feature Machine, grokking  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/](https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/)  
 
 ## 一句话总结
 本文用训练收敛时的一阶最优性条件推出 **FACT（Features at Convergence Theorem）**——一个权重衰减网络在收敛点必然满足的自洽公式 $W^\top W = -\frac{1}{n\lambda}\sum_i (\nabla_h \ell_i) h(x_i)^\top$，它替代了纯经验猜测的 Neural Feature Ansatz（NFA），不仅与收敛特征吻合更好，还能解释 NFA 为何通常成立、以及在哪些退化场景下会失效。

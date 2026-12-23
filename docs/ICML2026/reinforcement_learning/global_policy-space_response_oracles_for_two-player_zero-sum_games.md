@@ -13,13 +13,17 @@ tags:
   - "DRL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Policy-Space Response Oracles for Two-Player Zero-Sum Games
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28273](https://arxiv.org/abs/2605.28273)  
 **代码**: https://github.com/Zhangjy1997/GlobalPSRO (有)  
 **领域**: 强化学习 / 博弈论RL  
-**关键词**: PSRO、Nash均衡、Population Exploitability、零和博弈、DRL
+**关键词**: PSRO、Nash均衡、Population Exploitability、零和博弈、DRL  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/](https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/)  
 
 ## 一句话总结
 本文指出主流 PSRO 在扩展策略种群时只看"受限博弈"的局部信息会导致最坏情况下要加入近 $N$ 个纯策略才能收敛，因此提出一个先采样多条候选最优响应、再用 *post-expansion Population Exploitability (PE)* 直接打分挑选最佳扩展的两阶段探索-选择框架 Global PSRO，并通过参数共享的条件策略网络把多候选训练和评估的代价压到可接受范围。

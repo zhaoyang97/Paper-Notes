@@ -12,13 +12,17 @@ tags:
   - "evidence synthesis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Completing A Systematic Review in Hours instead of Months with Interactive AI Agents
 
 **会议**: ACL 2025  
 **arXiv**: [2504.14822](https://arxiv.org/abs/2504.14822)  
 **代码**: [https://github.com/OSU-NLP-Group/InsightAgent](https://github.com/OSU-NLP-Group/InsightAgent)  
 **领域**: 其他  
-**关键词**: systematic review, multi-agent, interactive AI, human-in-the-loop, evidence synthesis
+**关键词**: systematic review, multi-agent, interactive AI, human-in-the-loop, evidence synthesis  
+**网页版**: [https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/](https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/)  
 
 ## 一句话总结
 提出 InsightAgent，一个以人为中心的交互式多 Agent 系统，通过语义聚类分区、多 agent 并行阅读和实时用户交互，将医学系统综述的撰写时间从数月缩短到约 1.5 小时，达到人类撰写质量的 79.7%。

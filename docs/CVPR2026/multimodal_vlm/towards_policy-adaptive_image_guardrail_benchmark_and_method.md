@@ -13,13 +13,17 @@ tags:
   - "安全基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Policy-Adaptive Image Guardrail: Benchmark and Method
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Piao_Towards_Policy-Adaptive_Image_Guardrail_Benchmark_and_Method_CVPR_2026_paper.html)  
 **代码**: 有（论文称 release code & data at GitHub，具体仓库地址未给，⚠️ 以原文为准）  
 **领域**: 多模态VLM安全 / 有害图像护栏 / 内容审核  
-**关键词**: 图像护栏, 跨策略泛化, 可验证奖励RL, VLM安全, 安全基准
+**关键词**: 图像护栏, 跨策略泛化, 可验证奖励RL, VLM安全, 安全基准  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/)  
 
 ## 一句话总结
 针对"现有 VLM 图像护栏只会拟合单一固定安全策略、换策略就崩"的问题，本文一方面造了一个用图像编辑生成"安全/不安全成对图、5 档策略"的跨策略评测基准 SafeEditBench，另一方面提出两阶段方法 SafeGuard-VL（先用"自配文重述"做描述式 SFT 注入有害语义，再用策略感知的可验证奖励 RL 对齐策略），把 UnsafeBench 总分从 41.7 提到 72.2，同时保住了通用多模态能力。

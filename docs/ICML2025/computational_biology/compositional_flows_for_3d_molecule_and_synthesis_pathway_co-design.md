@@ -13,13 +13,17 @@ tags:
   - "药物设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Flows for 3D Molecule and Synthesis Pathway Co-design
 
 **会议**: ICML 2025  
 **arXiv**: [2504.08051](https://arxiv.org/abs/2504.08051)  
 **代码**: 无  
 **领域**: 图像生成/分子设计  
-**关键词**: 组合生成流, 3D分子设计, 合成路径, GFlowNet, 药物设计
+**关键词**: 组合生成流, 3D分子设计, 合成路径, GFlowNet, 药物设计  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/](https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/)  
 
 ## 一句话总结
 提出 CGFlow（Compositional Generative Flows）——将 flow matching 扩展到组合对象的逐步生成，交织组合结构采样（合成路径）和连续状态传输（3D 构象），作为 3DSynthFlow 应用于可合成药物设计，在 LIT-PCBA 15个靶标上首次同时达到结合亲和力和可合成性的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OD-RASE: Ontology-Driven Risk Assessment and Safety Enhancement for Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2603.05936](https://arxiv.org/abs/2603.05936)  
 **代码**: [https://kotashimomura.github.io/odrase/](https://kotashimomura.github.io/odrase/)  
 **领域**: 自动驾驶安全  
-**关键词**: 本体驱动, 风险评估, 基础设施改善, 大规模视觉语言模型, 扩散模型
+**关键词**: 本体驱动, 风险评估, 基础设施改善, 大规模视觉语言模型, 扩散模型  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/](https://papernotes.org/ICCV2025/autonomous_driving/od-rase_ontology-driven_risk_assessment_and_safety_enhancement_for_autonomous_dr/)  
 
 ## 一句话总结
 

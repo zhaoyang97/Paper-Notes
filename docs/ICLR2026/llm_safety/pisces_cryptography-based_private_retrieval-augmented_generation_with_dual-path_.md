@@ -13,13 +13,17 @@ tags:
   - "BM25"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pisces: Cryptography-based Private Retrieval-Augmented Generation with Dual-Path Retrieval
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Re3A6vzCTC](https://openreview.net/forum?id=Re3A6vzCTC)  
 **代码**: https://github.com/liang-xiaojian/Pisces  
 **领域**: LLM安全 / 隐私保护 / 密码学  
-**关键词**: 私密RAG, 安全多方计算, Labeled PSI, 双路检索, BM25
+**关键词**: 私密RAG, 安全多方计算, Labeled PSI, 双路检索, BM25  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/](https://papernotes.org/ICLR2026/llm_safety/pisces_cryptography-based_private_retrieval-augmented_generation_with_dual-path_/)  
 
 ## 一句话总结
 Pisces 是首个**基于密码学**、且同时支持「语义 + 词法」双路检索的私密 RAG 检索框架：用 SimHash + oblivious filter 做语义粗筛、用多实例 labeled PSI 一次性算出 BM25 所需的全部词频，在同时保护用户查询和知识库的前提下，把检索精度做到与明文基线相差不超过 1.87%。

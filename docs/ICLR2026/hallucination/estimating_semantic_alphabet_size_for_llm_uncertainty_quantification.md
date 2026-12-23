@@ -14,6 +14,9 @@ tags:
   - "覆盖率校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Semantic Alphabet Size for LLM Uncertainty Quantification
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 不确定性量化 / 幻觉检测  
 **关键词**: 语义熵、不确定性量化、幻觉检测、黑盒方法、unseen species、Good-Turing、覆盖率校正  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/](https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/)  
 
 ## 一句话总结
 本文指出经典「离散语义熵」(DSE) 在小样本下会系统性低估真实语义熵，借鉴种群生态学的「未见物种」问题提出一个混合语义字母表大小估计器，并据此对 DSE 做样本覆盖率校正，让黑盒不确定性估计在更可解释的前提下追平甚至超过 KLE、SNNE 等复杂 SOTA 方法。

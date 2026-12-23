@@ -13,13 +13,17 @@ tags:
   - "谱滤波"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on VLMs Beyond Accuracy
 
 **会议**: ICML 2026  
 **arXiv**: [2509.21173](https://arxiv.org/abs/2509.21173)  
 **代码**: 无  
 **领域**: 多模态 VLM / 模型量化 / 可靠性评估  
-**关键词**: CLIP, W8A8, 校准, OOD, 谱滤波
+**关键词**: CLIP, W8A8, 校准, OOD, 谱滤波  
+**网页版**: [https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/](https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/)  
 
 ## 一句话总结
 这篇用 70 万次实验跑遍了 16 种量化方法 × 10 种 VLM × 多项可靠性指标，发现量化不是单纯破坏者——它会通过抑制高 rank 低方差的频谱分量，同时提升 calibration、OOD 检测和噪声鲁棒性，但也会放大对协变量偏移和虚假相关的依赖。

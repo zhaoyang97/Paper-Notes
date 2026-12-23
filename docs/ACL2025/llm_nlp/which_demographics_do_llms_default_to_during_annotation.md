@@ -14,13 +14,17 @@ tags:
   - "politeness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Demographics Do LLMs Default to During Annotation?
 
 **会议**: ACL2025  
 **arXiv**: [2410.08820](https://arxiv.org/abs/2410.08820)  
 **代码**: [uni-bamberg.de/nlproc/resources/llms-default-demographics](https://www.uni-bamberg.de/en/nlproc/resources/llms-default-demographics/)  
 **领域**: LLM/NLP  
-**关键词**: LLM annotation, demographic bias, socio-demographic prompting, perspectivism, placebo prompting, offensiveness, politeness
+**关键词**: LLM annotation, demographic bias, socio-demographic prompting, perspectivism, placebo prompting, offensiveness, politeness  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/](https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "组合控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CardioComposer: Leveraging Differentiable Geometry for Compositional Control of Anatomical Diffusion Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JyboUMeEUi](https://openreview.net/forum?id=JyboUMeEUi)  
 **代码**: https://github.com/kkadry/CardioComposer  
 **领域**: 医学图像 / 扩散模型  
-**关键词**: 解剖生成, 几何引导, 可微几何矩, 能量引导, 组合控制
+**关键词**: 解剖生成, 几何引导, 可微几何矩, 能量引导, 组合控制  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/](https://papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/)  
 
 ## 一句话总结
 CardioComposer 把"大小/位置/形状"写成基于体素几何矩的可微损失，在无条件 3D 解剖扩散模型采样过程中做能量引导（梯度修正），无需重训就能对心脏等多类别解剖分割的各个子结构做解耦、可组合的几何控制。

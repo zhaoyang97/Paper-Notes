@@ -13,12 +13,16 @@ tags:
   - "跨视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Multi-agent and Single-agent Perception from Cooperative Views
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html)  
 **领域**: 自动驾驶 / 车路协同感知 / 无监督 3D 检测  
-**关键词**: V2V 协同感知、无监督 3D 目标检测、伪标签、点云密度、跨视角一致性
+**关键词**: V2V 协同感知、无监督 3D 目标检测、伪标签、点云密度、跨视角一致性  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/](https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/)  
 
 ## 一句话总结
 UMS 利用车车（V2V）通信带来的协同视角，不用任何人工标注，把"多车密集点云能让分类更易"和"协同视角能监督单车检测"两个观察做成一套伪标签精炼框架（PPF 过滤 + PPS 稳定 + CCL 跨视一致），首次同时把多车和单车两种 3D 检测都训到显著超越现有无监督方法。

@@ -12,6 +12,9 @@ tags:
   - "束搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guaranteed Optimal Compositional Explanations for Neurons
 
 **会议**: ICML 2026 Oral  
@@ -19,6 +22,7 @@ tags:
 **代码**: 论文中给出（"We release the code at the following repository"，具体链接见原文）  
 **领域**: 可解释性 / 神经元解释 / 组合解释  
 **关键词**: 神经元解释、IoU 分解、最优组合解释、启发式搜索、束搜索  
+**网页版**: [https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/](https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/)  
 
 ## 一句话总结
 组合解释通常用束搜索找"和神经元激活对齐最好的逻辑公式"，但束搜索没有最优性保证；本文提出 IoU 的精确分解 (dIoU) + 一个 admissible 启发式 + 一个 best-first 最优算法，在与束搜索相当的运行时间内**首次保证给出全局最优解**，并据此揭示过去文献中 10–40% 的解释其实是次优的。

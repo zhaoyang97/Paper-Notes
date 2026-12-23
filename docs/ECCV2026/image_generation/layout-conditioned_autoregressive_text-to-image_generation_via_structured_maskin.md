@@ -13,13 +13,17 @@ tags:
   - "文本到图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layout-Conditioned Autoregressive Text-to-Image Generation via Structured Masking
 
 **会议**: ECCV 2026  
 **arXiv**: [2509.12046](https://arxiv.org/abs/2509.12046)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 自回归图像生成, 布局可控生成, 结构化掩码, GRPO 后训练, 文本到图像
+**关键词**: 自回归图像生成, 布局可控生成, 结构化掩码, GRPO 后训练, 文本到图像  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/](https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/)  
 
 ## 一句话总结
 SMARLI 提出结构化掩码策略，通过显式控制自回归 Transformer 中文本提示词、布局和图像三类 token 之间的注意力交互，在无需修改模型架构的前提下实现 AR 模型的布局可控图像生成；并首次将 GRPO 后训练引入 AR 布局到图像生成，设计包含 VQA、mIoU、precision 的复合布局奖励，在 LayoutSAM-Eval 和 OverLayBench 上以 1.3B 参数超越多数扩散模型 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "轻量级模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDF: Iterative Dynamic Filtering Networks for Generalizable Image Denoising
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.19649](https://arxiv.org/abs/2508.19649)  
 **代码**: [dongjinkim9.github.io/projects/idf](https://dongjinkim9.github.io/projects/idf)  
 **领域**: 医学图像  
-**关键词**: 图像去噪, 动态滤波, 泛化能力, 迭代精炼, 轻量级模型
+**关键词**: 图像去噪, 动态滤波, 泛化能力, 迭代精炼, 轻量级模型  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/](https://papernotes.org/ICCV2025/image_restoration/idf_iterative_dynamic_filtering_networks_for_generalizable_image_denoising/)  
 
 ## 一句话总结
 

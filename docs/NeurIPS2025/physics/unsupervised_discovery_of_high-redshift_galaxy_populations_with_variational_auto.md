@@ -13,6 +13,9 @@ tags:
   - "光谱聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Discovery of High-Redshift Galaxy Populations with Variational Autoencoders
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/aayush3009/learnspec](https://github.com/aayush3009/learnspec)  
 **领域**: 物理学  
 **关键词**: 高红移星系, VAE, JWST, 无监督发现, 光谱聚类  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/](https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/)  
 
 ## 一句话总结
 用变分自编码器(VAE)对 2743 条 JWST 高红移($z>4$)星系光谱进行无监督聚类，发现 12 个不同的天体物理类别，使已知的后星暴星系、Lyman-α 发射星系、极端发射线星系、Little Red Dots 等稀有种群数量翻倍。

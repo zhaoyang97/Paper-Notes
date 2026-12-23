@@ -14,13 +14,17 @@ tags:
   - "归因分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Chain-of-Thought: A Reflection on Effectiveness and Faithfulness
 
 **会议**: ICML 2025  
 **arXiv**: [2405.18915](https://arxiv.org/abs/2405.18915)  
 **代码**: [BugMakerzzz/better_cot](https://github.com/BugMakerzzz/better_cot)  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought, 推理有效性, 推理忠实性, 信息增益, 信息流, 归因分析
+**关键词**: Chain-of-Thought, 推理有效性, 推理忠实性, 信息增益, 信息流, 归因分析  
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/](https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
 
 ## 一句话总结
 本文从有效性（effectiveness）和忠实性（faithfulness）两个维度系统分析了 CoT 的性能影响因素，发现问题难度、信息增益和信息流是影响 CoT 有效性的关键因子，而不忠实 CoT 的根因在于模型在预测答案时绕过 CoT 直接从问题中召回了正确信息，并据此提出 QUIRE 方法同时提升 CoT 的有效性和忠实性。

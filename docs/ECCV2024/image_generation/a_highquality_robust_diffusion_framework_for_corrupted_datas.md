@@ -13,6 +13,9 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A High-Quality Robust Diffusion Framework for Corrupted Dataset
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成 / 鲁棒生成  
 **关键词**: 扩散模型, 非平衡最优传输(UOT), 鲁棒生成, 离群值过滤, DDGAN  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)  
 
 ## 一句话总结
 提出 RDUOT 框架，首次将非平衡最优传输(UOT)融入扩散模型(DDGAN)中，通过学习 $q(x_0|x_t)$ 而非 $q(x_{t-1}|x_t)$ 来有效过滤训练数据中的离群值，在污染数据集上实现鲁棒生成的同时，在干净数据集上也超越了 DDGAN 基线。

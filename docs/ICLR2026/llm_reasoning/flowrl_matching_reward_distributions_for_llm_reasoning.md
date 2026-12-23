@@ -14,6 +14,9 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowRL: Matching Reward Distributions for LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Xuekai-Zhu/FlowRL](https://github.com/Xuekai-Zhu/FlowRL)  
 **领域**: LLM 推理 / 强化学习  
 **关键词**: 奖励分布匹配, GFlowNets, 轨迹平衡, 模式坍塌, 探索多样性, RLHF  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/)  
 
 ## 一句话总结
 FlowRL 把 LLM 推理 RL 从"最大化标量奖励"改成"匹配完整奖励分布"——用可学习配分函数把标量奖励归一化成目标分布，再借 GFlowNets 的轨迹平衡损失最小化策略与目标分布的反向 KL，从而保留多个有效推理模式、缓解模式坍塌，在数学上比 GRPO/PPO 平均高 10.0%/5.1%。

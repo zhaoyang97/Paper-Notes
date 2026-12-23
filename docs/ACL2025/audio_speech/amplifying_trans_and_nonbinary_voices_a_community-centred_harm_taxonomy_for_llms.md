@@ -13,12 +13,16 @@ tags:
   - "LLM偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amplifying Trans and Nonbinary Voices: A Community-Centred Harm Taxonomy for LLMs
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 音频语音  
-**关键词**: 跨性别群体、非二元性别、伤害分类法、社区导向、LLM偏见
+**关键词**: 跨性别群体、非二元性别、伤害分类法、社区导向、LLM偏见  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/](https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/)  
 
 ## 一句话总结
 本文采用社区导向（community-centred）的研究方法，通过与跨性别和非二元性别（Trans and Nonbinary, TNB）群体的深入合作，构建了一套专门针对LLM输出中对TNB群体伤害的分类体系（harm taxonomy），揭示了现有LLM安全评估未覆盖的TNB特有伤害类型。

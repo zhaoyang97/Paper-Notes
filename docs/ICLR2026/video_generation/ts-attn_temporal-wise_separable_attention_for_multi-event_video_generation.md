@@ -13,6 +13,9 @@ tags:
   - "文生视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TS-Attn: Temporal-wise Separable Attention for Multi-Event Video Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Hong-yu-Zhang/TS-Attn  
 **领域**: 视频生成 / 多事件视频生成  
 **关键词**: 多事件视频生成, 时间对齐, 交叉注意力, 训练无关控制, 文生视频  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/](https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/)  
 
 ## 一句话总结
 TS-Attn 提出一种训练无关的时序可分离交叉注意力机制，在预训练视频生成模型的早期去噪阶段重新分配动作区域与事件词之间的注意力，从而在单次复杂提示词推理中同时提升多事件完成度、时间顺序和视频一致性。

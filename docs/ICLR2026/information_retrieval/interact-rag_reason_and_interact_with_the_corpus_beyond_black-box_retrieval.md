@@ -13,12 +13,16 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interact-RAG: Reason and Interact with the Corpus, Beyond Black-Box Retrieval
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yHUjWb6eMe](https://openreview.net/forum?id=yHUjWb6eMe)  
 **领域**: Agent / 检索增强生成（RAG）  
-**关键词**: Agentic RAG, 语料交互, 细粒度检索, SFT+RL, GRPO
+**关键词**: Agentic RAG, 语料交互, 细粒度检索, SFT+RL, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/)  
 
 ## 一句话总结
 针对现有 agentic RAG 把检索当成"黑盒查询"、智能体只能反复换措辞的问题，本文提出 Interact-RAG，用一套"语料交互引擎"把检索过程拆开，给智能体多面检索、实体锚定、上下文塑形三类细粒度动作原语，再配合"规划-推理-执行"三模块工作流合成轨迹，经 SFT+RL 训出端到端自治智能体，在六个 RAG benchmark 上相对次优方法平均提升 22.5%。

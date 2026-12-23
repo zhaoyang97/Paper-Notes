@@ -13,13 +13,17 @@ tags:
   - "quark/gluon discrimination"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Pareto Frontier of Resilient Jet Tagging
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19431](https://arxiv.org/abs/2509.19431)  
 **代码**: [Zenodo](https://zenodo.org/) (数据集公开)  
 **领域**: 物理学  
-**关键词**: jet tagging, Pareto frontier, resilience, model dependence, quark/gluon discrimination
+**关键词**: jet tagging, Pareto frontier, resilience, model dependence, quark/gluon discrimination  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/](https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/)  
 
 ## 一句话总结
 系统评估LHC射流标记任务中多种架构（DNN/PFN/EFN/ParT）的AUC-鲁棒性权衡，揭示更复杂模型虽AUC更高但对蒙特卡洛模型依赖性更强，构建Pareto前沿并通过案例研究证明低鲁棒性分类器即使校准后仍在下游参数估计中产生偏差。

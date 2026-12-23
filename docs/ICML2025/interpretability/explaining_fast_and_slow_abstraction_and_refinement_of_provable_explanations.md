@@ -13,13 +13,17 @@ tags:
   - "scalability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining, Fast and Slow: Abstraction and Refinement of Provable Explanations
 
 **会议**: ICML 2025  
 **arXiv**: [2506.08505](https://arxiv.org/abs/2506.08505)  
 **代码**: 无  
 **领域**: 可解释性 / 神经网络验证  
-**关键词**: provable explanations, abstraction-refinement, neural network verification, sufficient explanations, scalability
+**关键词**: provable explanations, abstraction-refinement, neural network verification, sufficient explanations, scalability  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/](https://papernotes.org/ICML2025/interpretability/explaining_fast_and_slow_abstraction_and_refinement_of_provable_explanations/)  
 
 ## 一句话总结
 本文提出了一种基于抽象-细化的方法来高效计算神经网络预测的可证明充分解释（provably sufficient explanations），通过将大网络抽象为小网络来加速验证过程，解释质量有形式化保证。

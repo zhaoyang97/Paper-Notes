@@ -13,6 +13,9 @@ tags:
   - "心智理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner
 
 **会议**: ICML2025 Spotlight  
@@ -20,7 +23,8 @@ tags:
 **作者**: Chunhui Zhang, Zhongyu Ouyang, Kwonjoon Lee, Nakul Agarwal, Sean Dae Houlihan, Soroush Vosoughi, Shao-Yuan Lo
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: Theory-of-Mind, Bayesian Inverse Planning, Weak-to-Strong Control, 多模态推理, 心智理论
+**关键词**: Theory-of-Mind, Bayesian Inverse Planning, Weak-to-Strong Control, 多模态推理, 心智理论  
+**网页版**: [https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/](https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Multi-Scale Hypergraph for High-Order Brain Connectivity Analysis
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03310](https://arxiv.org/abs/2606.03310)  
 **代码**: 无  
 **领域**: 医学图像 / 脑网络分析  
-**关键词**: 脑网络、超图学习、图小波、神经退行性疾病、多尺度
+**关键词**: 脑网络、超图学习、图小波、神经退行性疾病、多尺度  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/](https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/)  
 
 ## 一句话总结
 MuHL 用可学习尺度的图小波把脑 ROI 特征分解成多分辨率表征，再以"节点嵌入 × 共享投影矩阵"动态生成 soft 超边，让 AD/PD 多阶段分类在 ADNI 上做到 93.2% Acc、PPMI 上做到 76.8% Acc，同时给出可解释的关键 ROI 与超边。

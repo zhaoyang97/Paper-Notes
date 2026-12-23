@@ -13,6 +13,9 @@ tags:
   - "知识冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing the Unseen: The Hidden Influence of Intrinsic Knowledge in Long-Context Language Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/FYYFU/Hybrid-NIAH)  
 **领域**: LLM效率 / 长上下文评估  
 **关键词**: 长上下文语言模型, 参数知识, 外部检索能力, Needle-in-a-Haystack, 知识冲突  
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/](https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/)  
 
 ## 一句话总结
 首次系统研究长上下文语言模型中参数知识(parametric knowledge)对生成的影响，发现其影响随上下文长度增长而增强，且现有方法提升外部检索能力会抑制参数召回能力，据此提出Hybrid Needle-in-a-Haystack测试来同时评估两种能力。

@@ -13,13 +13,17 @@ tags:
   - "Patch Shuffling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MangaNinja: Line Art Colorization with Precise Reference Following
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.08332](https://arxiv.org/abs/2501.08332)  
 **代码**: 暂未公开  
 **领域**: 图像生成 / 动漫上色  
-**关键词**: 线稿上色, 扩散模型, 参考图引导, 点控制, Patch Shuffling
+**关键词**: 线稿上色, 扩散模型, 参考图引导, 点控制, Patch Shuffling  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/](https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/)  
 
 ## 一句话总结
 MangaNinja 是一个基于扩散模型的参考图引导线稿上色方法，通过渐进式 Patch Shuffling 策略训练模型学会局部语义匹配能力，并引入 PointNet 驱动的点控制机制实现精细颜色对应，在大姿态差异、多参考图、跨角色上色等挑战场景中显著超越现有方法。

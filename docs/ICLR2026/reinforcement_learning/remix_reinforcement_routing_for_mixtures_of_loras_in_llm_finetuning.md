@@ -14,13 +14,17 @@ tags:
   - "深度剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pruning as a Cooperative Game: Surrogate-Assisted Layer Contribution Estimation for Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07804](https://arxiv.org/abs/2602.07804)  
 **代码**: [GitHub](https://github.com/920927/Pruning_As_A_Cooperative_Game)  
 **领域**: 强化学习  
-**关键词**: 层剪枝, 合作博弈, Shapley值, 代理网络, 蒙特卡洛采样, 深度剪枝
+**关键词**: 层剪枝, 合作博弈, Shapley值, 代理网络, 蒙特卡洛采样, 深度剪枝  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/](https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/)  
 
 ## 一句话总结
 将LLM层剪枝建模为合作博弈（每层=玩家，模型性能=效用）→精确Shapley值计算不可行（$2^L$种组合）→提出两阶段近似：(1)分层蒙特卡洛采样生成mask+评估PPL作为监督信号→(2)训练轻量代理网络预测任意mask的性能→高效估算每层Shapley值→捕获层间依赖→显著优于静态启发式剪枝基线。

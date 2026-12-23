@@ -14,6 +14,9 @@ tags:
   - "双向传输映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Hamilton–Jacobi Characteristic Flows for Optimal Transport
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: 最优传输, Hamilton–Jacobi 方程, 特征线法, 黏性解, 神经网络求解 PDE, 双向传输映射  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/](https://papernotes.org/ICLR2026/optimization/neural_hamilton--jacobi_characteristic_flows_for_optimal_transport/)  
 
 ## 一句话总结
 本文把最优传输（OT）映射重写成 Hamilton–Jacobi（HJ）方程黏性解的梯度，借助"特征线法"把动力学积分塌缩成一条直线，于是只用**单个网络、纯极小化损失**就能得到**闭式、双向、且保证最优**的传输映射，彻底甩掉了对抗训练和 ODE 数值积分。

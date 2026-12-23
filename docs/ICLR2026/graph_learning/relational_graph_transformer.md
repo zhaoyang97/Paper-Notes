@@ -13,13 +13,17 @@ tags:
   - "位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relational Graph Transformer
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.10960](https://arxiv.org/abs/2505.10960)  
 **代码**: [GitHub](https://github.com/snap-stanford/relgt)  
 **领域**: 图学习  
-**关键词**: 图Transformer, 关系型深度学习, 多元素Token化, 异构时序图, 位置编码
+**关键词**: 图Transformer, 关系型深度学习, 多元素Token化, 异构时序图, 位置编码  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/](https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/)  
 
 ## 一句话总结
 

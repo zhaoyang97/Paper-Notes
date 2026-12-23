@@ -14,6 +14,9 @@ tags:
   - "推理时方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring LLM Novelty as the Frontier of Original and High-Quality Output
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（作者承诺发布 5000+ 条生成数据、质量分与复制 n-gram）  
 **领域**: LLM 评测 / 创造力与新颖性度量  
 **关键词**: 新颖性度量, n-gram 原创性, LLM-as-judge, 创造力评测, 后训练, 推理时方法  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/](https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/)  
 
 ## 一句话总结
 本文提出把 LLM 的"新颖性"定义为**原创性（训练数据中未见 n-gram 比例）与质量（任务专属打分）的调和平均**，用这把统一的尺子在三个开放数据模型家族、三个创意任务上系统刻画了什么因素能真正推动新颖性前沿。

@@ -12,6 +12,9 @@ tags:
   - "CAD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrepVGAE: Variational Graph Autoencoder with Unified Latent Representation for B-rep
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: B-rep / CAD 表示学习  
 **关键词**: B-rep生成, 变分图自编码器, 集合解码, 拓扑-几何耦合, CAD  
+**网页版**: [https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/](https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/)  
 
 ## 一句话总结
 BrepVGAE 把 CAD 的 B-rep 模型里异质的「面」和「边」统一表示成同一张稀疏同构图的节点，用变分图自编码器压成一个全局 latent 向量，再用集合并行解码器一次性重建出全图的拓扑邻接和连续几何特征，在重建精度、拓扑有效率和生成多样性上都明显超过 BrepGen 等方法。

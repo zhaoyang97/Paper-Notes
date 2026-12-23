@@ -13,13 +13,17 @@ tags:
   - "dataset difficulty"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Sharpness Dynamics in NN Training with a Minimalist Example: The Effects of Dataset Difficulty, Depth, Stochasticity, and More
 
 **会议**: ICML2025  
 **arXiv**: [2506.06940](https://arxiv.org/abs/2506.06940)  
 **代码**: 未提供  
 **领域**: 优化  
-**关键词**: sharpness dynamics, progressive sharpening, edge of stability, deep linear networks, dataset difficulty
+**关键词**: sharpness dynamics, progressive sharpening, edge of stability, deep linear networks, dataset difficulty  
+**网页版**: [https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/](https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/)  
 
 ## 一句话总结
 

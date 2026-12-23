@@ -13,13 +13,17 @@ tags:
   - "LlamaGen"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holistic Tokenizer for Autoregressive Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.02358](https://arxiv.org/abs/2507.02358)  
 **代码**: [https://github.com/CVMI-Lab/Hita](https://github.com/CVMI-Lab/Hita)  
 **领域**: 图像生成 / 自回归模型 / 图像Tokenization  
-**关键词**: Image Tokenizer, Autoregressive Generation, Holistic Tokens, VQGAN, LlamaGen
+**关键词**: Image Tokenizer, Autoregressive Generation, Holistic Tokens, VQGAN, LlamaGen  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/](https://papernotes.org/ICCV2025/image_generation/holistic_tokenizer_for_autoregressive_image_generation/)  
 
 ## 一句话总结
 提出 Hita，一种全局-局部（holistic-to-local）图像 tokenizer，通过可学习全局查询捕获纹理/材质/形状等全局属性，结合双码本量化和因果注意力融合模块，在不修改 AR 模型架构的前提下，将 ImageNet 256×256 生成 FID 降至 2.59、训练收敛加速 2.1 倍，并支持零样本风格迁移和图像补全。

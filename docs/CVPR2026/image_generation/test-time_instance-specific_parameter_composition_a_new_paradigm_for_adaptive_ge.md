@@ -13,13 +13,17 @@ tags:
   - "元生成器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Instance-Specific Parameter Composition: A New Paradigm for Adaptive Generative Modeling
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27665](https://arxiv.org/abs/2603.27665)  
 **代码**: [https://github.com/tmtuan1307/Composer](https://github.com/tmtuan1307/Composer)  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 自适应生成模型、测试时参数组合、低秩更新、动态权重、元生成器
+**关键词**: 自适应生成模型、测试时参数组合、低秩更新、动态权重、元生成器  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/](https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "视觉引导路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptMoE: Generalizable Zero-Shot Anomaly Detection via Visually-Guided Prompt Mixing of Experts
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.18116](https://arxiv.org/abs/2511.18116)  
 **代码**: 无  
 **领域**: 异常检测 / 视觉-语言模型  
-**关键词**: 零样本异常检测, CLIP, 混合专家, 组合式提示学习, 视觉引导路由
+**关键词**: 零样本异常检测, CLIP, 混合专家, 组合式提示学习, 视觉引导路由  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/](https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/)  
 
 ## 一句话总结
 

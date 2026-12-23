@@ -13,13 +13,17 @@ tags:
   - "协同进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem²Evolve: Towards Self-Evolving Agents via Co-Evolutionary Capability Expansion and Experience Distillation
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10923](https://arxiv.org/abs/2604.10923)  
 **代码**: [https://buaa-irip-llm.github.io/Mem2Evolve](https://buaa-irip-llm.github.io/Mem2Evolve)  
 **领域**: 模型压缩  
-**关键词**: 自进化Agent、双记忆机制、能力扩展、经验蒸馏、协同进化
+**关键词**: 自进化Agent、双记忆机制、能力扩展、经验蒸馏、协同进化  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/](https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/)  
 
 ## 一句话总结
 本文提出 Mem²Evolve，一种通过双记忆机制（资产记忆 + 经验记忆）实现能力扩展与经验蒸馏协同进化的自进化 Agent 框架，在 6 类任务 8 个基准上平均 Pass@1 达 70.24%，分别超过纯经验进化和纯能力进化的最强基线 11.80% 和 6.46%。

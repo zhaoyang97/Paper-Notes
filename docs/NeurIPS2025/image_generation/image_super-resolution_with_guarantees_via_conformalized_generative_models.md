@@ -13,13 +13,17 @@ tags:
   - "置信度掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Super-Resolution with Guarantees via Conformalized Generative Models
 
 **会议**: NEURIPS2025  
 **arXiv**: [2502.09664](https://arxiv.org/abs/2502.09664)  
 **代码**: [adamesalles/experiments-conformal-superres](https://github.com/adamesalles/experiments-conformal-superres)  
 **领域**: 图像生成  
-**关键词**: 超分辨率, 不确定性量化, 共形预测, 扩散模型, 置信度掩码
+**关键词**: 超分辨率, 不确定性量化, 共形预测, 扩散模型, 置信度掩码  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/](https://papernotes.org/NeurIPS2025/image_generation/image_super-resolution_with_guarantees_via_conformalized_generative_models/)  
 
 ## 一句话总结
 

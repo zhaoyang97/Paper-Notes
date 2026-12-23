@@ -13,6 +13,9 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2Cache: Second-Order Delta Caching for Higher Video Diffusion Acceleration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/VG-Huai/D2Cache  
 **领域**: 视频扩散加速  
 **关键词**: 视频扩散, 缓存加速, 二阶残差, 免训练, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/](https://papernotes.org/CVPR2026/video_generation/d2cache_second-order_delta_caching_for_higher_video_diffusion_acceleration/)  
 
 ## 一句话总结
 D2Cache 是一个免训练、即插即用的视频扩散缓存加速方法：它发现相邻时间步输出的"二阶差分"（一阶残差的残差）比一阶残差光滑得多，于是在复用一阶残差的基础上再加一个二阶修正项，把缓存预测误差从 $O((\Delta t)^2)$ 降到 $O((\Delta t)^3)$，并用时间步嵌入估出的缩放因子适配非均匀跳步，在相同加速比下 VBench 比 SOTA 的 TeaCache 高 0.4%–2.5%。

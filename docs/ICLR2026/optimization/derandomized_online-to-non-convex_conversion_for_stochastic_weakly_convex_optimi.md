@@ -13,6 +13,9 @@ tags:
   - "动量重启"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Derandomized Online-to-Non-convex Conversion for Stochastic Weakly Convex Optimization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 随机弱凸优化 / 非光滑非凸优化  
 **关键词**: 弱凸优化, Goldstein stationarity, O2NC, SGDM, 动量重启  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/](https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/)  
 
 ## 一句话总结
 这篇论文证明在随机弱凸优化中，可以去掉 O2NC 依赖的随机插值或随机缩放，直接在当前迭代点取随机次梯度，并通过带二次正则的在线增量学习得到最优的 Goldstein stationarity 复杂度，同时导出一个几乎等价于周期性重启动量的 SGDM 变体。

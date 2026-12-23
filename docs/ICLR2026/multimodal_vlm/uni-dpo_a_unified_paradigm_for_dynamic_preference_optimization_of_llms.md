@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-DPO: A Unified Paradigm for Dynamic Preference Optimization of LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.10054](https://arxiv.org/abs/2506.10054)  
 **代码**: [https://github.com/pspdada/Uni-DPO](https://github.com/pspdada/Uni-DPO)  
 **领域**: 对齐RLHF / DPO  
-**关键词**: DPO改进, 动态权重, 质量感知, focal loss, 偏好优化
+**关键词**: DPO改进, 动态权重, 质量感知, focal loss, 偏好优化  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/](https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/)  
 
 ## 一句话总结
 提出Uni-DPO，通过质量感知加权（高分差偏好对优先）+性能感知加权（focal loss聚焦欠拟合样本）+校准NLL损失三个组件统一动态调整DPO偏好对权重，在文本理解和数学推理基准上一致超越DPO/SimPO，Gemma-2-9B在Arena-Hard达67.1%超过Claude 3 Opus(60.4%)。

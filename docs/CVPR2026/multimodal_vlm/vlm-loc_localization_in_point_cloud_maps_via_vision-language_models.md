@@ -13,13 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.09826](https://arxiv.org/abs/2603.09826)  
 **代码**: 有（见论文仓库）  
 **领域**: 多模态VLM  
-**关键词**: 文本到点云定位, BEV, 场景图, VLM空间推理, 自动驾驶
+**关键词**: 文本到点云定位, BEV, 场景图, VLM空间推理, 自动驾驶  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/)  
 
 ## 一句话总结
 提出VLM-Loc框架，将3D点云地图转换为BEV图像和场景图供VLM进行结构化空间推理，结合部分节点分配（PNA）机制实现文本-点云精细定位，在自建的CityLoc基准上以Recall@5m提升14.20%大幅超越先前SOTA。

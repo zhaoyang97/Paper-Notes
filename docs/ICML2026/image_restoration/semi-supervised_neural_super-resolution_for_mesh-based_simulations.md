@@ -13,13 +13,17 @@ tags:
   - "偏微分方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09284](https://arxiv.org/abs/2605.09284)  
 **代码**: <https://github.com/jykim-git/SuperMeshNet.git>  
 **领域**: 3D 视觉 / 物理仿真 / 图神经网络  
-**关键词**: mesh 超分辨、半监督回归、互补学习、消息传递归纳偏置、PDE 仿真加速
+**关键词**: mesh 超分辨、半监督回归、互补学习、消息传递归纳偏置、PDE 仿真加速  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/](https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/)  
 
 ## 一句话总结
 SuperMeshNet 用两个互补 MPNN——主模型预测 LR→HR，辅助模型预测 LR-LR 对应的 HR-HR 差分——在无配对 HR 的样本上互相生成伪标签，并配合节点级 / 消息级 centering 两个轻量归纳偏置，使得 PDE mesh 超分仅用 10% HR 数据就能超过 100% HR 全监督基线，跨 6 种 MPNN 架构一致下降 RMSE。

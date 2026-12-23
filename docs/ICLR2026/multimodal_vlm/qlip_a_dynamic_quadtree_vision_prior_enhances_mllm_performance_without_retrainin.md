@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QLIP: A Dynamic Quadtree Vision Prior Enhances MLLM Performance Without Retraining
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DSq3r8PjpQ](https://openreview.net/forum?id=DSq3r8PjpQ)  
 **代码**: https://github.com/KyroChi/qlip  
 **领域**: 多模态VLM  
-**关键词**: CLIP视觉编码器, 四叉树切块, 内容感知patch, 位置编码插值, 免训练
+**关键词**: CLIP视觉编码器, 四叉树切块, 内容感知patch, 位置编码插值, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/](https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/)  
 
 ## 一句话总结
 本文指出 CLIP 视觉编码器存在「介观偏置（mesoscopic bias）」和「插值偏置（interpolation bias）」两大缺陷，提出 QLIP——用内容自适应的四叉树切块替换均匀网格切块、再用一个小 MLP 重新插值位置编码，作为可一键替换的「drop-in」改造，**不重训练视觉编码器和 LLM** 就让 LLaVA-1.5 在细粒度 VQA 基准 V* 上提升最高 13.6%。

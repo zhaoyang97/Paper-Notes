@@ -14,6 +14,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/NJUDeepEngine/LongCA-bench](https://github.com/NJUDeepEngine/LongCA-bench)  
 **领域**: LLM 高效训练 / 长上下文 / 注意力系统  
 **关键词**: 长上下文注意力, 注意力算子, 上下文并行, 稀疏注意力, 分布式训练, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/](https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/)  
 
 ## 一句话总结
 本文提出 **LongCA-bench**——一个把 7 个稠密算子、5 个稀疏算子、5 种上下文并行机制统一到同一数据接口下的长上下文注意力基准，用最多 96 张 H100、768K 序列长度系统评测了「掩码模式 × 序列长度 × 分布式规模」三维空间下各方法的速度/显存权衡。

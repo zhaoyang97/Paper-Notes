@@ -12,13 +12,17 @@ tags:
   - "步进式约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Neural Architecture Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Progressive_Neural_Architecture_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 神经架构搜索 / AutoML  
-**关键词**: 神经架构生成, 自回归生成, 向量量化, 由粗到精, 步进式约束
+**关键词**: 神经架构生成, 自回归生成, 向量量化, 由粗到精, 步进式约束  
+**网页版**: [https://papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/](https://papernotes.org/CVPR2026/others/progressive_neural_architecture_generation/)  
 
 ## 一句话总结
 PNAG 把神经架构"生成"重新建模成一个由简到繁的自回归过程——每一步用向量量化解码出一个**完整可用的子架构**，再逐步增加规模直到目标架构，并在每一步加一致性约束保证有效性，从而把单次生成时间相比扩散式方法压缩了 1300×，同时生成的架构精度还更高。

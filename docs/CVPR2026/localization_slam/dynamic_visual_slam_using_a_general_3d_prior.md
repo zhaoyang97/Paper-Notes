@@ -13,6 +13,9 @@ tags:
   - "尺度对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Visual SLAM using a General 3D Prior
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/PRBonn/Pi3MOS-SLAM  
 **领域**: 几何匹配与定位  
 **关键词**: 动态SLAM, 前馈重建模型, 运动物体分割, 单目位姿估计, 尺度对齐  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/](https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/)  
 
 ## 一句话总结
 把经典的 patch-based 光流 SLAM（DPV-SLAM）和前馈三维重建大模型（π³）紧耦合：用前馈模型预测的运动掩膜剔除动态像素、用它的深度先验稳住 bundle adjustment，并通过和 SLAM 稀疏点云做尺度对齐解决前馈模型的跨 batch 尺度漂移，从而在动态场景下同时得到准确位姿、干净的运动分割和尺度一致的稠密深度。

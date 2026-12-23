@@ -13,13 +13,17 @@ tags:
   - "controllable generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/latent_fourier_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/latent_fourier_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Fourier Transform
 
 **会议**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=ogMxCjdCCq](https://openreview.net/forum?id=ogMxCjdCCq)  
 **代码**: 有  
 **领域**: 其他  
-**关键词**: diffusion autoencoder, Fourier transform, music generation, latent frequency, timescale control, controllable generation
+**关键词**: diffusion autoencoder, Fourier transform, music generation, latent frequency, timescale control, controllable generation  
+**网页版**: [https://papernotes.org/ICLR2026/others/latent_fourier_transform/](https://papernotes.org/ICLR2026/others/latent_fourier_transform/)  
 
 ## 一句话总结
 提出 LatentFT 框架，在扩散自编码器的潜在时间序列表征上应用离散傅里叶变换按时间尺度分离音乐模式，训练时使用随机相关对数频率掩码让解码器学习从部分频谱重建，推理时用户通过指定频率掩码选择性保留/混合不同时间尺度的音乐元素，在条件生成和音乐融合任务上全面超越 ILVR/Guidance/Codec Filtering/RAVE 等基线，29 名音乐家听力测试统计显著确认其音质和融合能力优越。

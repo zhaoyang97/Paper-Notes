@@ -13,6 +13,9 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tyh2XeFgOJ](https://openreview.net/forum?id=tyh2XeFgOJ)  
 **代码**: [https://github.com/wc-huang/memory-harness](https://github.com/wc-huang/memory-harness)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆、记忆基底评测、记忆路由、注意力稀释、评测基准
+**关键词**: 智能体记忆、记忆基底评测、记忆路由、注意力稀释、评测基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/](https://papernotes.org/NeurIPS2026/llm_agent/harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents/)  
 
 ## 一句话总结
 本文构建了首个统一隔离记忆基底的评测框架，跨 3 个基座模型与 4 个基准系统评测了 7 大类 11 种记忆基底在 26 项软硬件指标上的表现，揭示了长文本问答与序贯决策在检索深度与帕累托前沿上的完全对立，并提出了按运行工况动态路由记忆基底的设计准则。

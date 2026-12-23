@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiCache: A Plug-in Scaled-Hermite Upgrade for Taylor-Style Cache-then-Forecast Diffusion Acceleration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/fenglang918/HiCache](https://github.com/fenglang918/HiCache)  
 **领域**: 扩散模型加速 / 特征缓存  
 **关键词**: 扩散加速, 特征缓存, Hermite 多项式, 免训练, Diffusion Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/](https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/)  
 
 ## 一句话总结
 HiCache 发现 DiT 特征的有限差分近似服从多元高斯分布，据此用「缩放 Hermite 多项式」替换 TaylorSeer 中的单项式 Taylor 基，配合双重缩放保证数值稳定，在 FLUX.1-dev 上实现 5.55× 加速且画质反超原始模型，并能零额外 FLOPs 即插即用地升级现有缓存方法。

@@ -13,13 +13,17 @@ tags:
   - "语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Accumulation Is Wasteful
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07101](https://arxiv.org/abs/2507.07101)  
 **代码**: [https://github.com/martin-marek/batch-size](https://github.com/martin-marek/batch-size)  
 **领域**: 优化  
-**关键词**: 小批量训练, SGD, Adam, 梯度累积, 语言模型
+**关键词**: 小批量训练, SGD, Adam, 梯度累积, 语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/](https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/)  
 
 ## 一句话总结
 本文系统研究了小批量（甚至batch size=1）在语言模型预训练和微调中的表现，提出了基于"token半衰期"固定的Adam β₂缩放规则，发现小批量不仅训练稳定，还使vanilla SGD具备与自适应优化器相当的竞争力，并建议避免使用梯度累积。

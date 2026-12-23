@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mDP3: A Training-free Approach for List-wise Frame Selection in Video-LLMs
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.02885](https://arxiv.org/abs/2501.02885)  
 **代码**: [github.com/sunh-23/MDP3](https://github.com/sunh-23/MDP3)  
 **领域**: 强化学习  
-**关键词**: 帧选择, 行列式点过程, 马尔可夫决策过程, 视频问答, 免训练
+**关键词**: 帧选择, 行列式点过程, 马尔可夫决策过程, 视频问答, 免训练  
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/](https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/)  
 
 ## 一句话总结
 

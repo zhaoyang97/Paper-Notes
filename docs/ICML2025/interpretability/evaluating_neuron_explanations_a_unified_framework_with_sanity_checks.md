@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Neuron Explanations: A Unified Framework with Sanity Checks
 
 **会议**: ICML2025  
 **arXiv**: [2506.05774](https://arxiv.org/abs/2506.05774)  
 **代码**: [GitHub](https://github.com/Trustworthy-ML-Lab/Neuron_Eval)  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: 神经元解释, 评估指标, 统一框架, 合理性检验, 机制可解释性
+**关键词**: 神经元解释, 评估指标, 统一框架, 合理性检验, 机制可解释性  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/](https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/)  
 
 ## 一句话总结
 提出 NeuronEval 统一框架，将 19 种现有神经元解释评估方法形式化为同一数学范式，并设计 Missing Labels / Extra Labels 两项合理性检验，揭示大多数常用指标（如 Recall、AUC、top-and-random 采样下的 Correlation）不可靠，仅 Correlation(Pearson)、Cosine、AUPRC、F1 和 IoU 通过测试。

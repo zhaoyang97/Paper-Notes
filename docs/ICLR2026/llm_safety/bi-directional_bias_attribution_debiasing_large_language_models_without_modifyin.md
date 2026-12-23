@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-directional Bias Attribution: Debiasing Large Language Models without Modifying Prompts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mUTN9VIaSy](https://openreview.net/forum?id=mUTN9VIaSy)  
 **代码**: https://github.com/XMUDeepLIT/Bi-directional-Bias-Attribution  
 **领域**: AI安全 / LLM公平性  
-**关键词**: 社会偏见, 神经元归因, 积分梯度, 去偏, 可解释性
+**关键词**: 社会偏见, 神经元归因, 积分梯度, 去偏, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/](https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/)  
 
 ## 一句话总结
 本文提出一个不微调、不改 prompt 的 LLM 去偏框架：先用熵最小化自动挑出最容易诱发偏见的刻板印象线索词，再用 Forward-IG / Backward-IG 两个双向积分梯度策略把偏见归因到投影层的具体神经元，最后直接钉住这些神经元的激活值，在三个常用 LLM 上显著降低社会偏见且几乎不损失语言建模能力。

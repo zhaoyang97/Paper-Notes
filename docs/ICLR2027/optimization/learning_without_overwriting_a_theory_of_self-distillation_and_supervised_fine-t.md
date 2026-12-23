@@ -13,6 +13,9 @@ tags:
   - "推理图理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=zQnQL2xLJ9](https://openreview.net/forum?id=zQnQL2xLJ9)  
 **代码**: [https://github.com/yuukiizayoi/continual-reasoning-experiments](https://github.com/yuukiizayoi/continual-reasoning-experiments)  
 **领域**: 优化/理论  
-**关键词**: 在线自蒸馏, 监督微调, 持续推理, 灾难性遗忘, 推理图理论
+**关键词**: 在线自蒸馏, 监督微调, 持续推理, 灾难性遗忘, 推理图理论  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/](https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/)  
 
 ## 一句话总结
 本文将大语言模型的思维链（CoT）推理建模为有向无环图（DAG）上的马尔可夫搜索，从理论上证明在线自蒸馏（OPSD）借助提示诱导的稀疏梯度更新实现无遗忘持续学习，而监督微调（SFT）因沿完整示范路径做稠密更新会覆写旧路径导致灾难性遗忘，同时揭示预训练策略的多样性覆盖决定了模型从中间状态续推的成败。

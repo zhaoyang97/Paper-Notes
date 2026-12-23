@@ -14,13 +14,17 @@ tags:
   - "位置编码压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CC-VQA: Conflict- and Correlation-Aware Method for Mitigating Knowledge Conflict in Knowledge-Based Visual Question Answering
 
 **会议**: CVPR2026  
 **arXiv**: [2602.23952](https://arxiv.org/abs/2602.23952)  
 **代码**: [github.com/cqu-student/CC-VQA](https://github.com/cqu-student/CC-VQA)  
 **领域**: 信息检索  
-**关键词**: 知识冲突, 检索增强生成, KB-VQA, 视觉推理, 对比解码, 位置编码压缩
+**关键词**: 知识冲突, 检索增强生成, KB-VQA, 视觉推理, 对比解码, 位置编码压缩  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/](https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/)  
 
 ## 一句话总结
 提出 CC-VQA，一种 training-free 的知识冲突缓解方法，通过视觉中心的上下文冲突推理和相关度引导的编码/解码两阶段策略，在 E-VQA、InfoSeek、OK-VQA 三个基准上取得 3.3%-6.4% 的绝对精度提升。

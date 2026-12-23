@@ -12,13 +12,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZgCCDwcGwn](https://openreview.net/forum?id=ZgCCDwcGwn)  
 **代码**: https://github.com/WooooDyy/AgentGym-RL  
 **领域**: Agent / 强化学习 / LLM 训练  
-**关键词**: LLM Agent、多轮强化学习、长程决策、交互式环境、课程学习
+**关键词**: LLM Agent、多轮强化学习、长程决策、交互式环境、课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/](https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/)  
 
 ## 一句话总结
 本文开源了一个解耦的多轮强化学习框架 AgentGym-RL，能在 Web 导航、深度搜索、数字游戏、具身控制、科学任务五大真实场景里从零训练 LLM agent，并提出 ScalingInter-RL——一种"先短程后长程"逐步放大交互轮数的分阶段训练法，让 7B 模型在 27 个任务上追平甚至超过 OpenAI o3、Gemini-2.5-Pro。

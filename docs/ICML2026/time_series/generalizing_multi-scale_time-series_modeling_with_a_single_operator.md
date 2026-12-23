@@ -12,13 +12,17 @@ tags:
   - "尺度空间理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Multi-scale Time-Series Modeling with a Single Operator
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31129](https://arxiv.org/abs/2605.31129)  
 **代码**: 待确认  
 **领域**: 时间序列预测 / 多尺度建模  
-**关键词**: 时间序列预测, 多尺度建模, 高斯核, 尺度空间理论
+**关键词**: 时间序列预测, 多尺度建模, 高斯核, 尺度空间理论  
+**网页版**: [https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/](https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/)  
 
 ## 一句话总结
 Sigma 框架通过学习**离散高斯（LDG）核**实现**连续、距离感知的尺度参数**，统一了现有的离散多尺度算子——在长期和短期预测任务上达到 SOTA，同时大幅降低计算成本（训练快 5.3×、显存少 3.8×）。

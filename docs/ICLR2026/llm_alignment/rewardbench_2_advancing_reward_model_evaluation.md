@@ -13,13 +13,17 @@ tags:
   - "下游相关性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RewardBench 2: Advancing Reward Model Evaluation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fb0G86Dewb](https://openreview.net/forum?id=fb0G86Dewb)  
 **代码**: 接收后开源（代码 Apache 2.0，数据 ODC-By）  
 **领域**: 对齐RLHF  
-**关键词**: 奖励模型, 评测基准, best-of-N, RLHF, 下游相关性
+**关键词**: 奖励模型, 评测基准, best-of-N, RLHF, 下游相关性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/](https://papernotes.org/ICLR2026/llm_alignment/rewardbench_2_advancing_reward_model_evaluation/)  
 
 ## 一句话总结
 本文提出 RewardBench 2——一个用全新未见人类 prompt、把"1 选 1"改成"4 选 1（1 正 3 负）"、覆盖 6 大领域（含新增的 Ties / Precise IF / Factuality）的奖励模型评测基准；它比初代 RewardBench 平均难 20 分，且与 best-of-N 采样、PPO 训练等下游用法的相关性显著更强。

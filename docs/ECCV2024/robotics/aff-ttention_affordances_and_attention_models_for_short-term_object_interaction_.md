@@ -13,13 +13,17 @@ tags:
   - "Object Interaction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFF-ttention! Affordances and Attention models for Short-Term Object Interaction Anticipation
 
 **会议**: ECCV 2024  
 **arXiv**: [2406.01194](https://arxiv.org/abs/2406.01194)  
 **代码**: [https://github.com/lmur98/AFFttention](https://github.com/lmur98/AFFttention)  
 **领域**: 机器人  
-**关键词**: Short-Term Anticipation, Affordances, Egocentric Video, Attention, Object Interaction
+**关键词**: Short-Term Anticipation, Affordances, Egocentric Video, Attention, Object Interaction  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)  
 
 ## 一句话总结
 提出 STAformer 架构和两个基于 affordance 的模块（环境 affordance 数据库 + 交互热点），将第一人称视频中的短期物体交互预测（STA）在 Ego4D 和 EPIC-Kitchens 上提升了 30-45% 的相对性能。

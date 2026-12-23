@@ -13,13 +13,17 @@ tags:
   - "细粒度评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verb Mirage: Unveiling and Assessing Verb Concept Hallucinations in Multimodal Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2412.04939](https://arxiv.org/abs/2412.04939)  
 **代码**: [github](https://github.com/davidwang200099/Verb_Mirage)  
 **领域**: 幻觉检测  
-**关键词**: 动词幻觉, MLLM, 幻觉评测, 动作理解, 细粒度评估
+**关键词**: 动词幻觉, MLLM, 幻觉评测, 动作理解, 细粒度评估  
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/](https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/)  
 
 ## 一句话总结
 首次系统研究多模态大语言模型（MLLM）中的动词概念幻觉问题，构建了多维度基准测试，发现现有幻觉缓解方法对动词幻觉无效，并提出基于丰富动词知识微调的基线方法，显著缓解动词幻觉。

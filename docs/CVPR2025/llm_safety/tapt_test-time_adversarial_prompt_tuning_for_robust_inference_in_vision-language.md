@@ -13,13 +13,17 @@ tags:
   - "零样本推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPT: Test-Time Adversarial Prompt Tuning for Robust Inference in Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.13136](https://arxiv.org/abs/2411.13136)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 对抗鲁棒性、测试时防御、prompt tuning、VLM安全、零样本推理
+**关键词**: 对抗鲁棒性、测试时防御、prompt tuning、VLM安全、零样本推理  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/](https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/)  
 
 ## 一句话总结
 首个 VLM 测试时对抗防御方法，通过最小化多视图增强的熵一致性 + 对抗-干净 embedding 统计对齐来学习每个测试样本的防御性 prompt，仅需一步优化即可将 CLIP 对 AutoAttack 的鲁棒性从 0.1% 提升到 48.9%。

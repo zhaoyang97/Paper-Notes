@@ -13,6 +13,9 @@ tags:
   - "推理时引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Visual Planning via Inference-Time Diffusion Scaling
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://comp-visual-planning.github.io/  
 **代码**: 承诺开源（论文 Reproducibility 声明，含算法与 benchmark）  
 **领域**: 机器人 / 扩散规划 / 推理时缩放  
-**关键词**: 视觉规划, 组合式扩散, 因子图, 消息传递, 推理时引导
+**关键词**: 视觉规划, 组合式扩散, 因子图, 消息传递, 推理时引导  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/](https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/)  
 
 ## 一句话总结
 只训练一个短时程视频扩散模型并冻结，在**推理时**把长时程规划重写成一条由重叠视频片段构成的链式因子图，通过在 **Tweedie 干净估计**（而非含噪中间态）上做同步+异步消息传递来强制片段间边界一致，从而无需任何额外训练就把短片段拼成全局连贯的长时程机器人操作计划，并能泛化到训练中没出现过的起点-终点组合。

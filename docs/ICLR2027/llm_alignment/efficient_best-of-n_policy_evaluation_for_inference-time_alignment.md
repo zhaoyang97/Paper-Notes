@@ -13,6 +13,9 @@ tags:
   - "奖励过度优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Best-of-N Policy Evaluation for Inference-Time Alignment
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=S2wu8zXYWH](https://openreview.net/forum?id=S2wu8zXYWH)  
 **代码**: [https://github.com/JSchweisthal/Efficient-BoN](https://github.com/JSchweisthal/Efficient-BoN)  
 **领域**: 对齐/RLHF  
-**关键词**: Best-of-N 采样, 推理时对齐, 离线策略评估, 双重稳健估计, 奖励过度优化
+**关键词**: Best-of-N 采样, 推理时对齐, 离线策略评估, 双重稳健估计, 奖励过度优化  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/](https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/)  
 
 ## 一句话总结
 本文提出仅依赖黑盒采样的 Best-of-N（BoN）双重稳健离线策略评估框架 BoN-DR 与带无害保证的采样预算选择规则，在不访问模型响应似然的情况下，实现了无偏、渐近高效的策略价值估计，并显著降低了奖励过度优化下的有害预算选择率。

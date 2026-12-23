@@ -13,13 +13,17 @@ tags:
   - "正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regulating Rather than Constraining: Adaptive Guidance for Complex Spectral Reconstruction in Pansharpening
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Regulating_Rather_than_Constraining_Adaptive_Guidance_for_Complex_Spectral_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/Geo-Tell/DANet  
 **领域**: 遥感 / 全色锐化 (Pansharpening)  
-**关键词**: 全色锐化, 光谱重建, 数据增广, 梯度重加权, 正则化
+**关键词**: 全色锐化, 光谱重建, 数据增广, 梯度重加权, 正则化  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/](https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/)  
 
 ## 一句话总结
 针对全色锐化中"光谱混合区"（地物边界、内部纹理）重建效果差的问题，本文提出一套**架构无关的正则化框架**：数据侧用 MixShuffle 跨样本+跨光谱通道做凸组合制造"难样本"，损失侧用 HAL 在样本/通道/像素三级自适应放大难区梯度，并配套一个双尺度注意力网络 DANet 作骨干，在 WV3/GF2/QB 上取得 SOTA 且能即插即用地涨各类 baseline。

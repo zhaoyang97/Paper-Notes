@@ -13,13 +13,17 @@ tags:
   - "语义层级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html)  
 **代码**: https://kang-wu.github.io/SkySense-VITA （项目页）  
 **领域**: 遥感 / 通用分割  
-**关键词**: 遥感分割, In-context 分割, 多模态提示, 光学-SAR, 语义层级
+**关键词**: 遥感分割, In-context 分割, 多模态提示, 光学-SAR, 语义层级  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/](https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/)  
 
 ## 一句话总结
 SkySense-VITA 用一套「提示-预测解耦」架构把视觉提示、文本提示及二者融合统一进同一个免微调的 in-context 分割模型，同时原生支持光学和 SAR 影像，配合由粗到细的语义粒度退火预训练，在 18 个遥感数据集上平均 mIoU 领先 10% 以上。

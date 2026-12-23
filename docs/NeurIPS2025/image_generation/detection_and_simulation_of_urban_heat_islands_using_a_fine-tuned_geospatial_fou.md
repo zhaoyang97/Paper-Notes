@@ -13,13 +13,17 @@ tags:
   - "图像修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection and Simulation of Urban Heat Islands Using a Fine-Tuned Geospatial Foundation Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18773](https://arxiv.org/abs/2510.18773)  
 **代码**: 基于 Granite-Geospatial-LST 模型（HuggingFace 可获取）  
 **领域**: 地理空间 / 气候科学  
-**关键词**: 城市热岛, 地理空间基础模型, LST预测, 气候外推, inpainting模拟
+**关键词**: 城市热岛, 地理空间基础模型, LST预测, 气候外推, inpainting模拟  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/](https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/)  
 
 ## 一句话总结
 

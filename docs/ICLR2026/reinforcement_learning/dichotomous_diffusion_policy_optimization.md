@@ -15,6 +15,9 @@ tags:
   - "VLA 自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dichotomous Diffusion Policy Optimization
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码/主页**: [https://lrmbbj.github.io/DIPOLE/](https://lrmbbj.github.io/DIPOLE/)  
 **领域**: 强化学习 / 扩散策略优化  
 **关键词**: 扩散策略, KL 正则化 RL, 加权回归, 二分策略分解, classifier-free guidance, 离线/离线到在线 RL, VLA 自动驾驶  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/)  
 
 ## 一句话总结
 DIPOLE 把 KL 正则化 RL 的最优策略指数权重项拆成一对有界的"二分策略"（一个追求高回报、一个追求低回报），用 sigmoid 加权稳定训练，再像 classifier-free guidance 那样在推理时线性组合二者的 score，实现可控贪婪度的稳定扩散策略优化。

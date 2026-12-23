@@ -13,6 +13,9 @@ tags:
   - "能效AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Meets Attention: Efficient Remote Sensing Image Super-Resolution with Attention Spiking Neural Networks
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/XY-boy/SpikeSR](https://github.com/XY-boy/SpikeSR)  
 **领域**: 图像复原  
 **关键词**: 脉冲神经网络, 遥感超分辨率, 注意力机制, 可变形相似度注意力, 能效AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/](https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/)  
 
 ## 一句话总结
 提出 SpikeSR，首个基于注意力脉冲神经网络(SNN)的遥感图像超分辨率框架，通过脉冲注意力块(SAB)结合混合维度注意力(HDA)和可变形相似度注意力(DSA)，在 AID/DOTA/DIOR 上达到 SOTA 性能同时保持高计算效率。

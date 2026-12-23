@@ -13,13 +13,17 @@ tags:
   - "路径增广"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Geometry to Dynamics: Learning Overdamped Langevin Dynamics from Sparse Observations with Geometric Constraints
 
 **会议**: ICML2026  
 **arXiv**: [2512.23566](https://arxiv.org/abs/2512.23566)  
 **代码**: 待确认  
 **领域**: 物理 / 随机动力学 / 系统辨识  
-**关键词**: 朗之万动力学, 稀疏观测, 随机控制, 黎曼几何, 路径增广
+**关键词**: 朗之万动力学, 稀疏观测, 随机控制, 黎曼几何, 路径增广  
+**网页版**: [https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/](https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/)  
 
 ## 一句话总结
 针对"只能稀疏采样轨迹时无法准确反推随机动力学"的难题，本文把推断重写成一个随机控制问题，用系统不变密度的几何（黎曼度量 + 测地线）来引导重建未观测路径，从而在极度欠采样的过摆朗之万系统上把漂移函数 $\mathbf{f}$ 估得比现有方法准得多。

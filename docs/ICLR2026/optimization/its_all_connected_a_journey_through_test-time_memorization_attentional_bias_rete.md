@@ -13,6 +13,9 @@ tags:
   - "线性RNN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's All Connected: A Journey Through Test-Time Memorization, Attentional Bias, Retention, and Online Optimization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化 / 序列模型 / Test-Time Memorization  
 **关键词**: 在线优化, 关联记忆, 注意力偏置, 记忆保持, 线性RNN  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/](https://papernotes.org/ICLR2026/optimization/its_all_connected_a_journey_through_test-time_memorization_attentional_bias_rete/)  
 
 ## 一句话总结
 

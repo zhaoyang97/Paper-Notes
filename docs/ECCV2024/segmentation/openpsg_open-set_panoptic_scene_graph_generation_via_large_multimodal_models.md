@@ -13,13 +13,17 @@ tags:
   - "BLIP-2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenPSG: Open-set Panoptic Scene Graph Generation via Large Multimodal Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.11213](https://arxiv.org/abs/2407.11213)  
 **代码**: [https://github.com/franciszzj/OpenPSG](https://github.com/franciszzj/OpenPSG)  
 **领域**: 场景图生成 / 视觉-语言  
-**关键词**: panoptic scene graph, open-set, relation prediction, large multimodal model, BLIP-2
+**关键词**: panoptic scene graph, open-set, relation prediction, large multimodal model, BLIP-2  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/](https://papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)  
 
 ## 一句话总结
 首次定义开放集全景场景图生成（OpenPSG）任务，利用 BLIP-2 作为多模态关系解码器，结合关系查询 Transformer（RelQ-Former）实现开放集关系预测，在 PSG 数据集 PredCls R@100 达到 79.3%，闭集场景超越先前 SOTA 26.6%。

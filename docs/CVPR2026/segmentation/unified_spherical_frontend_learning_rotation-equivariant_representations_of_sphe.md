@@ -13,13 +13,17 @@ tags:
   - "镜头无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Spherical Frontend: Learning Rotation-Equivariant Representations of Spherical Images from Any Camera
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18174](https://arxiv.org/abs/2511.18174)  
 **代码**: [https://tomnotch.com/USF](https://tomnotch.com/USF) (项目页面)  
 **领域**: 图像分割  
-**关键词**: 球面卷积, 旋转等变性, 广角相机, 全景图像, 镜头无关
+**关键词**: 球面卷积, 旋转等变性, 广角相机, 全景图像, 镜头无关  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/](https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/)  
 
 ## 一句话总结
 USF 提出了一个模块化、镜头无关的球面视觉前端，通过将任意标定相机图像投影到单位球面上执行空间域球面重采样、卷积和池化操作，仅用距离加权核就能天然保证旋转等变性，在分类、检测和分割任务上展现了对随机旋转和跨镜头的零样本泛化鲁棒性。

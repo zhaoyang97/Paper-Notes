@@ -13,6 +13,9 @@ tags:
   - "Offline RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAS²: Self-Generative, Self-Configuring, Self-Rectifying Multi-Agent Systems
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yeyeyeah2/MAS2](https://github.com/yeyeyeah2/MAS2)  
 **领域**: LLM Agent  
 **关键词**: Multi-Agent System, Meta-Agent, Self-Generation, Self-Rectification, Offline RL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/mas2_self-generative_self-configuring_self-rectifying_multi-agent_systems/)  
 
 ## 一句话总结
 MAS² 让一个"元多智能体系统"（生成器–实现器–校正器三元组）为每个任务现场架构、配置并在运行时动态纠错另一个多智能体系统，用协同树优化（CTO）离线 RL 专业化这三个元智能体，在 8 个 benchmark 上比 SOTA MAS 最高提升 19.6%，并稳居成本–性能 Pareto 前沿。

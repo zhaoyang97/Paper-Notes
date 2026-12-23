@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence and Evolution of Interpretable Concepts in Diffusion Models
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Berk Tinaz, Zalan Fabian, Mahdi Soltanolkotabi (USC)
 - **机构**: University of Southern California
 - **代码**: 未开源
+- **网页版**: [https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/](https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/)
 
 ## 一句话总结
 首次将 Sparse Autoencoders (SAEs) 系统性地应用于多步扩散模型 (Stable Diffusion v1.4)，揭示了图像构图在第一步反向扩散就已涌现、风格概念在中期阶段形成的时间演化规律，并据此设计了时间自适应的因果干预技术。

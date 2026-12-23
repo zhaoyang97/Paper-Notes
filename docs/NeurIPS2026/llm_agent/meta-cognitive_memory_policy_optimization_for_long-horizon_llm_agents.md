@@ -13,12 +13,16 @@ tags:
   - "POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30159](https://arxiv.org/abs/2605.30159)  
 **领域**: 大模型智能体  
-**关键词**: 长程大模型智能体, 记忆策略优化, 信念熵, 过程监督, POMDP
+**关键词**: 长程大模型智能体, 记忆策略优化, 信念熵, 过程监督, POMDP  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents/)  
 
 ## 一句话总结
 针对长上下文大模型智能体递归摘要中语义噪声累积与信用分配稀疏导致的信念漂移问题，提出基于元认知信念熵惩罚的策略优化方法 MMPO，为中间记忆状态引入细粒度过程奖励，在多目标交互及超长上下文（高达 3.5M tokens）下显著提升长程推理鲁棒性。

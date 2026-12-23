@@ -12,6 +12,9 @@ tags:
   - "图抽取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Struggle to Balance Reasoning and World Knowledge in Causal Narrative Understanding
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 论文随附（narratives 与 prompt 模板见附录与 linked code）  
 **领域**: 因果推理 / LLM 评测  
 **关键词**: 因果推理, 叙事理解, 世界知识冲突, 捷径学习, 图抽取  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/](https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/)  
 
 ## 一句话总结
 通过在「世界知识冲突」和「图推理复杂度」两个轴上可控生成因果叙事，作者发现 SOTA LLM 在因果叙事理解中依赖两条捷径（事件出场顺序 = 因果顺序、套用参数化常识），而 CoT/ICL 都救不了，唯有「先让模型抽出整张因果图、再用图遍历回答」能绕开捷径。

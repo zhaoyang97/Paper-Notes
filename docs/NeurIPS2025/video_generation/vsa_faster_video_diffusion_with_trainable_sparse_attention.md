@@ -13,13 +13,17 @@ tags:
   - "硬件对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSA: Faster Video Diffusion with Trainable Sparse Attention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13389](https://arxiv.org/abs/2505.13389)  
 **代码**: [https://github.com/hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo)  
 **领域**: 视频生成 / 注意力加速  
-**关键词**: 稀疏注意力, 视频扩散Transformer, 端到端训练, 关键token预测, 硬件对齐
+**关键词**: 稀疏注意力, 视频扩散Transformer, 端到端训练, 关键token预测, 硬件对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/](https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/)  
 
 ## 一句话总结
 

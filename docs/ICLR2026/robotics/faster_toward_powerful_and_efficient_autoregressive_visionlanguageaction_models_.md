@@ -13,6 +13,9 @@ tags:
   - "机器人泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FASTer: Toward Powerful and Efficient Autoregressive Vision-Language-Action Models with Learnable Action Tokenizer and Block-wise Decoding
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 机器人 / 具身智能 / 高效 VLA  
 **关键词**: 视觉语言动作模型, 动作 tokenizer, 残差向量量化, block-wise decoding, 机器人泛化  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/](https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/)  
 
 ## 一句话总结
 FASTer 把连续机器人动作先压缩成结构化离散 action code，再用 block-wise 自回归 VLA 一次生成一块 action token，在保持高精度控制的同时显著降低自回归推理延迟，并在多种模拟和真实机器人上超过现有 VLA 基线。

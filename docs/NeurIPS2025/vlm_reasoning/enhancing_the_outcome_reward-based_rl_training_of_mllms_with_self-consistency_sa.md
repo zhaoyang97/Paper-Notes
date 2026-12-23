@@ -13,13 +13,17 @@ tags:
   - "结果奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Outcome Reward-Based RL Training of MLLMs with Self-Consistency Sampling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10648](https://arxiv.org/abs/2511.10648)  
 **代码**: [GitHub](https://github.com/GenuineWWD/SCS)  
 **领域**: 多模态VLM  
-**关键词**: 强化学习, 自一致性采样, 推理忠实性, 多模态推理, 结果奖励
+**关键词**: 强化学习, 自一致性采样, 推理忠实性, 多模态推理, 结果奖励  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_the_outcome_reward-based_rl_training_of_mllms_with_self-consistency_sa/)  
 
 ## 一句话总结
 

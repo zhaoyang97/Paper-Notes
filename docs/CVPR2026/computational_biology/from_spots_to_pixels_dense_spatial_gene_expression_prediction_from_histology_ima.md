@@ -13,13 +13,17 @@ tags:
   - "多尺度解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Spots_to_Pixels_Dense_Spatial_Gene_Expression_Prediction_from_CVPR_2026_paper.html)  
 **代码**: https://github.com/wangzrk/From-Spots-to-Pixels  
 **领域**: 计算生物 / 医学图像  
-**关键词**: 空间转录组, 基因表达预测, 稠密预测, 病理切片, 多尺度解码
+**关键词**: 空间转录组, 基因表达预测, 稠密预测, 病理切片, 多尺度解码  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/](https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/)  
 
 ## 一句话总结
 本文把"从病理切片预测空间基因表达"从逐 spot 回归任务改写成稠密预测任务，提出 PixNet：先用病理基础模型抽金字塔特征，再 U-Net 式逐层解码出一张全图的稠密基因表达图，最后对任意位置/任意半径的 spot 做圆形区域聚合得到表达值，从而在多个空间尺度（2µm 单细胞级到 100µm）上都超过现有 SOTA。

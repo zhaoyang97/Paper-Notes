@@ -13,13 +13,17 @@ tags:
   - "通信效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/beyond_communication_overhead_a_multilevel_monte_carlo_approach_for_mitigating_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/beyond_communication_overhead_a_multilevel_monte_carlo_approach_for_mitigating_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Communication Overhead: A Multilevel Monte Carlo Approach for Mitigating Compression Bias in Distributed Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2507.05508](https://arxiv.org/abs/2507.05508)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 分布式学习, 梯度压缩, 多级蒙特卡洛, 无偏估计, 通信效率
+**关键词**: 分布式学习, 梯度压缩, 多级蒙特卡洛, 无偏估计, 通信效率  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/beyond_communication_overhead_a_multilevel_monte_carlo_approach_for_mitigating_c/](https://papernotes.org/ICML2025/model_compression/beyond_communication_overhead_a_multilevel_monte_carlo_approach_for_mitigating_c/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "缩放律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Outliers: A Study of Optimizers Under Quantization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mVldAuDAn5](https://openreview.net/forum?id=mVldAuDAn5)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: 量化, 优化器, 误差传播, 离群值, 缩放律
+**关键词**: 量化, 优化器, 误差传播, 离群值, 缩放律  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/](https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/)  
 
 ## 一句话总结
 作者第一次系统地把"优化器选择"和"量化鲁棒性"放到一起研究：在 50M–1.5B 的 LLM 上用 6 种优化器训练，发现传统的离群值指标（MMR、Kurtosis）根本预测不了量化后的精度，转而提出一套可解析的 ABC 误差传播分解和新指标 $R_L$，并得出反直觉结论——离群值最严重的 Shampoo 反而在 PTQ/QAT 下掉点最少、参数效率最高。

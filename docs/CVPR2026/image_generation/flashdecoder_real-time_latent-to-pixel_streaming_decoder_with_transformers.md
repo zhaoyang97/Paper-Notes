@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 视频解码器, latent-to-pixel, 流式生成, 滚动KV cache, Transformer VAE  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/](https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/)  
 
 ## 一句话总结
 针对实时视频生成中"去噪已经够快、但卷积解码器把潜变量解回像素这一步反而成了瓶颈"的问题，FlashDecoder 用一个纯 Transformer 解码器**逐帧**把 latent 解码成像素，每帧只通过定长滚动 KV cache 看最近 $W_{\text{frm}}$ 帧，从而做到恒定延迟、显存不随视频长度增长，在 1080p 上重建质量追平卷积解码器（41.55 vs. 41.49 dB PSNR）的同时吞吐快 3.6×–4.7×、显存省最多 11×。

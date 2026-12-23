@@ -13,13 +13,17 @@ tags:
   - "层级推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disrupting Hierarchical Reasoning: Adversarial Protection for Geographic Privacy in Multimodal Reasoning Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5S6YTG9dL0](https://openreview.net/forum?id=5S6YTG9dL0)  
 **代码**: 无（仅有 Project Page）  
 **领域**: AI安全 / 隐私保护 / 多模态对抗  
-**关键词**: 地理隐私、多模态推理模型、对抗扰动、概念感知、层级推理
+**关键词**: 地理隐私、多模态推理模型、对抗扰动、概念感知、层级推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/](https://papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/)  
 
 ## 一句话总结
 针对 GPT-o3、GPT-5、Gemini 2.5 Pro 等多模态推理模型能从个人照片"层层推理"出精确地理位置的隐私威胁，本文提出 ReasonBreak——一个用"概念感知"对抗扰动去破坏推理链的防御框架，并发布 GeoPrivacy-6K 数据集，在 7 个顶级模型上把街区级隐私保护率近乎翻倍（33.5% vs 16.8%）。

@@ -13,6 +13,9 @@ tags:
   - "FLUX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynFusion: Rethinking Condition Fusion for Adaptive Multi-Conditional Text-to-Image Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开仓库）  
 **领域**: 扩散模型 / 可控生成  
 **关键词**: 多条件可控生成, 条件融合, 动态门控, DiT, FLUX  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/](https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/)  
 
 ## 一句话总结
 DynFusion 给 DiT 的每个 MMDiT block 插一个轻量门控模块 CAM，让模型按"当前去噪步、任务、注入位置"自己决定激活哪几个视觉条件（深度/边缘/主体/背景…），把静态"无脑堆叠所有条件"换成动态稀疏融合，在多条件生成上同时把 FID、可控性和推理 FLOPs 都做得更好（Subject-Insertion FID 5.14→4.53，FLOPs 16.21T→7.76T）。

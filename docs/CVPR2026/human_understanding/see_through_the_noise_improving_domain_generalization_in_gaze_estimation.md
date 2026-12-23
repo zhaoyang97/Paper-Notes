@@ -13,13 +13,17 @@ tags:
   - "噪声鲁棒正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See Through the Noise: Improving Domain Generalization in Gaze Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.16562](https://arxiv.org/abs/2604.16562)  
 **代码**: 待确认  
 **领域**: 人体理解 / 视线估计 / 域泛化  
-**关键词**: 视线估计, 域泛化, 标签噪声, 语义流形, 噪声鲁棒正则
+**关键词**: 视线估计, 域泛化, 标签噪声, 语义流形, 噪声鲁棒正则  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/](https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/)  
 
 ## 一句话总结
 SeeTN 首次把"视线估计跨域泛化差"归因到源域标签噪声，通过原型构造的语义流形对齐特征与连续标签的亲和关系来识别噪声样本，再对干净/噪声样本分别施加正则把干净监督迁移给噪声样本，在四个跨域设置上把角度误差降低 12–18% 且不牺牲源域精度。

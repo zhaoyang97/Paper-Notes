@@ -13,13 +13,17 @@ tags:
   - "耗散区"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectrally Regularized Latent Flow Matching for Turbulence Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.11691](https://arxiv.org/abs/2606.11691)  
 **代码**: 待确认  
 **领域**: 科学计算 / 生成模型 / 湍流生成  
-**关键词**: 湍流生成, 潜空间流匹配, 谱正则化, 变分自编码器, 耗散区
+**关键词**: 湍流生成, 潜空间流匹配, 谱正则化, 变分自编码器, 耗散区  
+**网页版**: [https://papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/](https://papernotes.org/ICML2026/physics/spectrally_regularized_latent_flow_matching_for_turbulence_generation/)  
 
 ## 一句话总结
 把潜空间流匹配生成湍流时常用的 MSE 压缩 VAE 换成"分区加权对数谱"目标，专治高波数耗散区幅值被系统性压低的顽疾——重建时深耗散区保留谱功率从 25% 拉到 94%，无条件生成时从 20% 拉到 79%，且只用 20 步积分就突破了 MSE 潜空间无法逾越的质量天花板。

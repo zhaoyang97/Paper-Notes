@@ -13,6 +13,9 @@ tags:
   - "成本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecMem: Recurrence-based Memory Consolidation for Efficient and Effective Long-Running LLM Agents
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/CaiusDai/RecMem  
 **领域**: LLM Agent / 长期记忆 / Memory System  
 **关键词**: 长程Agent, 记忆固化, 递归触发, 语义记忆, 成本效率  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/](https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/)  
 
 ## 一句话总结
 RecMem 借鉴人类记忆中的“重复出现才固化”原则，把原始交互先放入轻量 subconscious memory，只有检测到语义复现时才调用 LLM 生成 episodic 与 semantic memory，从而在 LoCoMo 和 LongMemEval-S 上以显著更低构建 token 成本达到或超过主流记忆系统的问答准确率。

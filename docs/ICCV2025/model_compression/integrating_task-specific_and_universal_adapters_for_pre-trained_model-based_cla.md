@@ -13,13 +13,17 @@ tags:
   - "持续学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integrating Task-Specific and Universal Adapters for Pre-Trained Model-based Class-Incremental Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.08165](https://arxiv.org/abs/2508.08165)  
 **代码**: [https://github.com/LAMDA-CL/ICCV2025-TUNA](https://github.com/LAMDA-CL/ICCV2025-TUNA)  
 **领域**: 模型压缩  
-**关键词**: 类增量学习, 适配器, 预训练模型, 模型融合, 持续学习
+**关键词**: 类增量学习, 适配器, 预训练模型, 模型融合, 持续学习  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/](https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/)  
 
 ## 一句话总结
 

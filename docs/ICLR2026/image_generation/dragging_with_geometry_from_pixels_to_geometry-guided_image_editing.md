@@ -13,13 +13,17 @@ tags:
   - "一步编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dragging with Geometry: From Pixels to Geometry-Guided Image Editing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MBiMt3wp8M](https://openreview.net/forum?id=MBiMt3wp8M)  
 **代码**: https://github.com/xinyu-pu/GeoDrag  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 拖拽编辑, 几何感知, 位移场, 多点编辑, 一步编辑
+**关键词**: 拖拽编辑, 几何感知, 位移场, 多点编辑, 一步编辑  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/](https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/)  
 
 ## 一句话总结
 GeoDrag 把"近的像素动得多、远的像素动得少"这条 3D 透视规律塞进拖拽式图像编辑：用一个同时编码 3D 几何（深度）和 2D 平面先验的统一位移场，在潜空间一步前向就完成结构一致的拖拽，并用 Voronoi 分区解决多点拖拽互相抵消的问题，在 DragBench 上把拖拽精度（DAI）相对次优方法提升 1.4 倍、平均距离（MD）提升 1.1 倍，且无需 LoRA 预热。

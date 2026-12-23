@@ -13,13 +13,17 @@ tags:
   - "电影音频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Highlight Audio by Watching Movies
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.12154](https://arxiv.org/abs/2505.12154)  
 **代码**: [https://wikichao.github.io/VisAH/](https://wikichao.github.io/VisAH/) (项目页)  
 **领域**: 音频/多模态  
-**关键词**: 视觉引导音频增强, 声学高亮, 多模态融合, 音频混音, 电影音频
+**关键词**: 视觉引导音频增强, 声学高亮, 多模态融合, 音频混音, 电影音频  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/](https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/)  
 
 ## 一句话总结
 提出视觉引导的声学高亮任务(visually-guided acoustic highlighting)，利用电影中精心制作的音视频数据作为免费监督，通过基于Transformer的多模态框架VisAH，将"混音不佳"的音频转换为视觉语义对齐的高亮音频，在所有指标上显著超越基线方法。

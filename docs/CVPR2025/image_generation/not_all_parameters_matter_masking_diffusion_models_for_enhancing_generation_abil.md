@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Parameters Matter: Masking Diffusion Models for Enhancing Generation Ability
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.03097](https://arxiv.org/abs/2505.03097)  
 **代码**: [https://gudaochangsheng.github.io/MaskUnet-Page/](https://gudaochangsheng.github.io/MaskUnet-Page/)  
 **领域**: 图像生成  
-**关键词**: 参数掩码、扩散模型、Gumbel-Sigmoid、语义绑定、即插即用
+**关键词**: 参数掩码、扩散模型、Gumbel-Sigmoid、语义绑定、即插即用  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/](https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/)  
 
 ## 一句话总结
 

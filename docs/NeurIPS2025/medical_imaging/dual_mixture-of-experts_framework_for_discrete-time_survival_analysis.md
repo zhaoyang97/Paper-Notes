@@ -13,13 +13,17 @@ tags:
   - "乳腺癌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Mixture-of-Experts Framework for Discrete-Time Survival Analysis
 
 **会议**: NeurIPS 2025 (TS4H Workshop)  
 **arXiv**: [2510.26014](https://arxiv.org/abs/2510.26014)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 生存分析, 混合专家, 离散时间, 患者异质性, 乳腺癌
+**关键词**: 生存分析, 混合专家, 离散时间, 患者异质性, 乳腺癌  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/](https://papernotes.org/NeurIPS2025/medical_imaging/dual_mixture-of-experts_framework_for_discrete-time_survival_analysis/)  
 
 ## 一句话总结
 提出双混合专家（Dual MoE）框架用于离散时间生存分析，结合特征编码器 MoE（建模患者亚组异质性）与风险网络 MoE（捕获时间动态），在 METABRIC 和 GBSG 乳腺癌数据集上提升 time-dependent C-index 最高 0.04。

@@ -13,13 +13,17 @@ tags:
   - "原始对偶优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classification with Abstention under Class-Conditional Error Constraints: Minimax Rate and Algorithm
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.22632](https://arxiv.org/abs/2609.22632)  
 **OpenReview**: [https://openreview.net/forum?id=sRFfu07zKr](https://openreview.net/forum?id=sRFfu07zKr)  
 **领域**: 学习理论  
-**关键词**: 拒识分类, 类条件误差约束, 极小极大速率, 代理损失, 原始对偶优化
+**关键词**: 拒识分类, 类条件误差约束, 极小极大速率, 代理损失, 原始对偶优化  
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/](https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/)  
 
 ## 一句话总结
 本文在有限假设类与无分布假设设定下，研究了同时约束两类条件误差并最小化拒识概率的二分类问题，刻画了超额拒识风险的 $\tilde{\Theta}(\sqrt{d_{\mathcal{H}}/n})$ 极小极大速率，并提出基于加法/乘法代理损失与单次投影随机原始对偶算法的可计算训练框架，在 6 个真实与合成数据集上显著降低了拒识率。

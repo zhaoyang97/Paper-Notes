@@ -13,13 +13,17 @@ tags:
   - "几何关系一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComPose: A Unified Completion-Pose Framework for Robust Category-Level Object Pose Estimation
 
 **会议**: CVPR2026  
 **arXiv**: [2605.25553](https://arxiv.org/abs/2605.25553)  
 **代码**: https://renhuan1999.github.io/ComPose （项目主页）  
 **领域**: 3D表示与场景理解  
-**关键词**: 类别级位姿估计、点云补全、关键点、NOCS、几何关系一致性
+**关键词**: 类别级位姿估计、点云补全、关键点、NOCS、几何关系一致性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/](https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/)  
 
 ## 一句话总结
 ComPose 把"点云补全"作为一个任务驱动的内部模块塞进类别级 6D 位姿估计网络，用基于关键点的渐进式补全在观测空间直接恢复完整物体几何，配合几何关系编码与几何关系一致性损失，在不依赖类别形状先验的前提下把 REAL275 depth-only 的 $10°2\text{cm}$ 精度从 68.5% 提到 77.8%，且推理速度反而更快（38.4 FPS）。

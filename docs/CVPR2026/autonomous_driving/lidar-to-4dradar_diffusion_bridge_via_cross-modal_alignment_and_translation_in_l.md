@@ -13,6 +13,9 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/lidar-to-4dradar_diffusion_bridge_via_cross-modal_alignment_and_translation_in_l/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lidar-to-4dradar_diffusion_bridge_via_cross-modal_alignment_and_translation_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDAR-to-4DRadar Diffusion Bridge via Cross-Modal Alignment and Translation in Latent Space
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未公开）  
 **领域**: 自动驾驶 / 扩散模型 / 跨模态生成  
 **关键词**: 4D 毫米波雷达, LiDAR-to-Radar, 扩散桥, 潜空间对齐, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lidar-to-4dradar_diffusion_bridge_via_cross-modal_alignment_and_translation_in_l/](https://papernotes.org/CVPR2026/autonomous_driving/lidar-to-4dradar_diffusion_bridge_via_cross-modal_alignment_and_translation_in_l/)  
 
 ## 一句话总结
 L2RLDB 首次把稀疏 3D LiDAR 翻译成带 Doppler 维度的完整 4D 雷达张量——先用「关键体素感知 VAE」把高维含噪雷达压进低维潜空间，再用 patch 级对比学习把 LiDAR 潜码对齐到雷达潜空间，最后用布朗扩散桥在对齐潜空间里完成跨模态翻译，生成的合成雷达能显著提升下游 3D 检测精度。

@@ -13,13 +13,17 @@ tags:
   - "类别不均衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSK@EEUCA 2026: Fine-Tuning Large Language Models with Synthetic Data Augmentation for Multi-Class Toxicity Detection in Gaming Chat
 
 **会议**: ACL2026  
 **arXiv**: [2605.07201](https://arxiv.org/abs/2605.07201)  
 **代码**: 未开源  
 **领域**: 社会计算 / 游戏社区毒性检测  
-**关键词**: 游戏聊天审核, 毒性分类, 合成数据增强, LoRA微调, 类别不均衡
+**关键词**: 游戏聊天审核, 毒性分类, 合成数据增强, LoRA微调, 类别不均衡  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/](https://papernotes.org/ACL2026/social_computing/pskeeuca_2026_fine-tuning_large_language_models_with_synthetic_data_augmentation/)  
 
 ## 一句话总结
 这篇系统论文面向 EEUCA 2026 游戏聊天毒性识别任务，用 Llama 3.1 8B + LoRA + 经过严格过滤的 5% 少数类合成改写数据，在六分类 macro-F1 上达到 0.6234，并揭示了验证集高分但测试集迁移差的“验证陷阱”。

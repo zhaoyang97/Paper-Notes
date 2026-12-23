@@ -13,13 +13,17 @@ tags:
   - "QLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point of Order: Action-Aware LLM Persona Modeling for Realistic Civic Simulation
 
 **会议**: ACL2026  
 **arXiv**: [2511.17813](https://arxiv.org/abs/2511.17813)  
 **代码**: 未公开  
 **领域**: 音频语音  
-**关键词**: 说话人归因、行动标签、角色建模、市政协商仿真、QLoRA
+**关键词**: 说话人归因、行动标签、角色建模、市政协商仿真、QLoRA  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/](https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/)  
 
 ## 一句话总结
 这篇论文把公开 Zoom 会议视频转成跨视频说话人可追踪、带行动标签和 persona 元数据的政府协商语料，并用 QLoRA 微调 LLM 生成特定参与者发言，使困惑度最多降低 67%，人类在图灵式测试中也很难区分模拟对话和真实会议片段。

@@ -13,13 +13,17 @@ tags:
   - "重建攻击鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-domain Manipulation for Face Obfuscation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Frequency-domain_Manipulation_for_Face_Obfuscation_CVPR_2026_paper.html)  
 **代码**: https://github.com/mcljtkim/FreM  
 **领域**: 安全  
-**关键词**: 人脸混淆, 频域操作, DCT 子带, 隐私保护, 重建攻击鲁棒性
+**关键词**: 人脸混淆, 频域操作, DCT 子带, 隐私保护, 重建攻击鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/](https://papernotes.org/CVPR2026/llm_safety/frequency-domain_manipulation_for_face_obfuscation/)  
 
 ## 一句话总结
 FreM 把人脸混淆从空域搬到频域：先分块 DCT 把人脸拆成 LL/LH/HL/HH 四个子带，对每个子带用专门模块做"中和 / 微扰 / 抑制"差异化处理，再用反向传播逐图细化参数，在"人看不出 + 机器认得出"之间取得平衡的同时，对重建攻击表现出明显更强的鲁棒性（PSNR 最低）。

@@ -13,13 +13,17 @@ tags:
   - "因果推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How LLMs Comprehend Temporal Meaning in Narratives: A Case Study in Cognitive Evaluation of LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2507.14307](https://arxiv.org/abs/2507.14307)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 时态理解, 语法体貌, 认知评估, 叙事理解, 因果推理
+**关键词**: 时态理解, 语法体貌, 认知评估, 叙事理解, 因果推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/](https://papernotes.org/ACL2025/llm_nlp/how_llms_comprehend_temporal_meaning_in_narratives_a_case_study_in_cognitive_eva/)  
 
 ## 一句话总结
 

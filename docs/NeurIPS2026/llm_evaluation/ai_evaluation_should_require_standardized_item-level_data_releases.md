@@ -13,6 +13,9 @@ tags:
   - "OpenEval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Evaluation Should Require Standardized Item-Level Data Releases
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MTjR4BxEXy](https://openreview.net/forum?id=MTjR4BxEXy)  
 **代码**: [https://open-eval.com/](https://open-eval.com/)  
 **领域**: LLM评测  
-**关键词**: AI评估, 题目级数据, 构念效度, 经典测验理论, OpenEval
+**关键词**: AI评估, 题目级数据, 构念效度, 经典测验理论, OpenEval  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/)  
 
 ## 一句话总结
 针对现有AI基准测试过度依赖总体聚合分数、掩盖构念错配与题目退化的问题，本文提出将标准化题目级数据发布确立为评估基础设施，并构建了涵盖444个模型、10.7M+响应的OpenEval评测库。

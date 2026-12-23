@@ -13,13 +13,17 @@ tags:
   - "Cheeger不等式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpEx: A Spectral Approach to Explainable Clustering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00885](https://arxiv.org/abs/2511.00885)  
 **代码**: [GitHub](https://github.com/talargv/SpEx)  
 **领域**: 可解释聚类, 谱方法, 图划分  
-**关键词**: 可解释聚类, 谱图划分, 坐标切割, 决策树, Cheeger不等式
+**关键词**: 可解释聚类, 谱图划分, 坐标切割, 决策树, Cheeger不等式  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/](https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/)  
 
 ## 一句话总结
 提出SpEx，基于谱图划分的通用可解释聚类方法，可将任意参考聚类（无需质心）通过坐标切割决策树"圆化"为可解释聚类，或直接在kNN图上进行无参考聚类。

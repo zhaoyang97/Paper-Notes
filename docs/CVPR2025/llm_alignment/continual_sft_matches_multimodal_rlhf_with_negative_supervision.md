@@ -15,13 +15,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual SFT Matches Multimodal RLHF with Negative Supervision
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.14797](https://arxiv.org/abs/2411.14797)  
 **代码**: [https://github.com/Kevinz-code/nSFT/](https://github.com/Kevinz-code/nSFT/)  
 **领域**: 对齐RLHF  
-**关键词**: RLHF, DPO, SFT, 偏好对齐, 多模态大模型, 负监督信号, VLM
+**关键词**: RLHF, DPO, SFT, 偏好对齐, 多模态大模型, 负监督信号, VLM  
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/](https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/)  
 
 ## 一句话总结
 通过梯度分析发现多模态 RLHF 相比持续 SFT 的核心优势在于 rejected response 中的负监督信号，据此提出 nSFT 方法，用 LLM 从拒绝回复中提取错误信息并构造纠正性对话数据，仅用 SFT loss 就能匹配甚至超越 DPO/PPO 等 RLHF 方法，且只需 1 个模型，显存效率大幅提升。

@@ -13,13 +13,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Reward for Multi-View 3D Reasoning with Global Maps and Local Views
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.23557](https://arxiv.org/abs/2606.23557)  
 **代码**: [https://github.com/kaist-cvml/dr-mv3d](https://github.com/kaist-cvml/dr-mv3d)  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多视角3D问答, 密集奖励, 认知地图, GRPO, 视觉基础模型
+**关键词**: 多视角3D问答, 密集奖励, 认知地图, GRPO, 视觉基础模型  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/](https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/)  
 
 ## 一句话总结
 针对多视角 3D 视觉问答里 MLLM「只拿最终答案对错做稀疏监督、跨视角推理不一致、视角选择乱跳」的顽疾，本文把任务显式拆成「建全局俯视认知地图 → 按问题规划看图顺序 → 转成自我中心视角作答」三段，用冻结的 3D 视觉基础模型（VGGT+SAM3）生成的几何一致伪地图当全局奖励、用基准元数据推出的参考轨迹当局部奖励，在 GRPO 下做轨迹级优化，让一个 3B 模型在 MindCube 上从 37.8 提到 66.5。

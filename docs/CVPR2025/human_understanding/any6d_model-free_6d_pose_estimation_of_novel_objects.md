@@ -14,13 +14,17 @@ tags:
   - "render-and-compare"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any6D: Model-free 6D Pose Estimation of Novel Objects
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18673](https://arxiv.org/abs/2503.18673)  
 **代码**: [项目页面](https://taeyeop.com/any6d)  
 **领域**: 人体理解  
-**关键词**: 6D pose estimation, model-free, single anchor, InstantMesh, FoundationPose, render-and-compare
+**关键词**: 6D pose estimation, model-free, single anchor, InstantMesh, FoundationPose, render-and-compare  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/](https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/)  
 
 ## 一句话总结
 提出 Any6D 框架，仅从单张 RGB-D 锚点图像即可估计未知物体的 6D 位姿和尺寸，通过 InstantMesh 3D 重建 + 朝向包围盒粗对齐 + 联合尺寸-位姿精细化，在 HO3D 上 ADD-S 达 98.7% 远超 GEDI 的 71.9%。

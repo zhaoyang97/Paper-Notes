@@ -13,13 +13,17 @@ tags:
   - "上下文学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffectMaker: Unifying Reasoning and Generation for Customized Visual Effect Creation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_EffectMaker_Unifying_Reasoning_and_Generation_for_Customized_Visual_Effect_Creation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://effectmaker.github.io)  
 **领域**: 视频生成  
-**关键词**: 视觉特效生成, 参考驱动, MLLM推理, 扩散Transformer, 上下文学习
+**关键词**: 视觉特效生成, 参考驱动, MLLM推理, 扩散Transformer, 上下文学习  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/](https://papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/)  
 
 ## 一句话总结
 EffectMaker 把"视觉特效（VFX）生成"重新定义成一个**参考驱动**的任务：给一段带特效的参考视频和一张用户目标图，先用 MLLM 理解并推理这个特效该怎么适配到新主体，再用视频 DiT 通过上下文学习抠出参考视频的细粒度视觉线索，二者组成"语义-视觉双路引导"，**无需为每个特效单独微调 LoRA** 就能把特效迁移到目标图上，生成效果一致的视频。

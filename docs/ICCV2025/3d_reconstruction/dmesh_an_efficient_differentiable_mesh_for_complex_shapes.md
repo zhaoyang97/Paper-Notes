@@ -13,13 +13,17 @@ tags:
   - "Minimum-Ball算法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMesh++: An Efficient Differentiable Mesh for Complex Shapes
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.16776](https://arxiv.org/abs/2412.16776)  
 **代码**: 项目页面提供  
 **领域**: 重建与渲染  
-**关键词**: 可微网格, 三角剖分, 点云重建, 多视图重建, Minimum-Ball算法
+**关键词**: 可微网格, 三角剖分, 点云重建, 多视图重建, Minimum-Ball算法  
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/](https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/)  
 
 ## 一句话总结
 本文提出DMesh++，通过Minimum-Ball算法替代加权Delaunay三角剖分实现可微网格的tessellation函数，将计算复杂度从 $O(N)$ 降至 $O(\log N)$，在处理复杂形状时速度提升最高32倍，同时保持无自交叉和少薄三角形的优良特性。

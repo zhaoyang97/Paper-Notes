@@ -13,13 +13,17 @@ tags:
   - "注意力替换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Vision-Language Models Get Lost in Attention
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05668](https://arxiv.org/abs/2605.05668)  
 **代码**: 公开  
 **领域**: 多模态 VLM / 可解释性  
-**关键词**: LVLM 可解释性、Attention 冗余、信息论、子空间分析、注意力替换
+**关键词**: LVLM 可解释性、Attention 冗余、信息论、子空间分析、注意力替换  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/](https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/)  
 
 ## 一句话总结
 本文用"信息复杂度 (eRank) + 子空间支持"的几何信息论框架定量诊断 LVLM 的残差流，发现 Attention 几乎只做子空间内重配置而 FFN 才注入新语义维度；更惊人的是把学习到的 attention 权重换成高斯噪声后多数视觉任务性能不降反升，揭示当代 LVLM 在 visual attention 上严重错配冗余。

@@ -13,13 +13,17 @@ tags:
   - "标签分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zina: Multimodal Fine-grained Hallucination Detection and Editing
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.13130](https://arxiv.org/abs/2506.13130)  
 **代码**: [https://yuiga.dev/zina](https://yuiga.dev/zina)  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉检测、细粒度编辑、VLM评估、合成数据、标签分类
+**关键词**: 多模态幻觉检测、细粒度编辑、VLM评估、合成数据、标签分类  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/](https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/)  
 
 ## 一句话总结
 Zina 提出了多模态细粒度幻觉检测与编辑任务，设计了两阶段系统（detector MLLM + reviewer MLLM）将 token 复制委托给确定性函数以简化模型负担，同时构建了 VisionHall 数据集（6.9K 人工标注 + 20K 图结构合成数据），在检测 F1 上超过 GPT-4o 达 15.8 个点。

@@ -13,13 +13,17 @@ tags:
   - "深度学习公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Some Optimizers are More Equal: Understanding the Role of Optimizers in Group Fairness
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14882](https://arxiv.org/abs/2504.14882)  
 **代码**: [GitHub](https://github.com/Mkolahdoozi/Some-Optimizers-Are-More-Equal)  
 **领域**: 人体理解  
-**关键词**: 群体公平性, 优化器, 自适应梯度, 随机微分方程, 深度学习公平
+**关键词**: 群体公平性, 优化器, 自适应梯度, 随机微分方程, 深度学习公平  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/](https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/)  
 
 ## 一句话总结
 

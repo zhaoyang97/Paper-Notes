@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Multimodal Challenges in Toxic Chinese Detection: Taxonomy, Benchmark, and Findings
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24341](https://arxiv.org/abs/2505.24341)  
 **代码**: [https://github.com/thomasyyyoung/ToxiBenchCN](https://github.com/thomasyyyoung/ToxiBenchCN)  
 **领域**: 社会计算  
-**关键词**: 中文毒性检测, 多模态扰动, 鲁棒性评测, LLM安全, 基准数据集
+**关键词**: 中文毒性检测, 多模态扰动, 鲁棒性评测, LLM安全, 基准数据集  
+**网页版**: [https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/](https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/)  
 
 ## 一句话总结
 

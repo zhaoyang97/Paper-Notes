@@ -12,13 +12,17 @@ tags:
   - "熵最大化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Uncertainty Quantification of Hallucinations in LLMs: A Quantum Tensor Network Based Method
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=11kPIEkj75](https://openreview.net/forum?id=11kPIEkj75)  
 **代码**: https://github.com/pragasv/semantic-entropy-UQ-  
 **领域**: LLM幻觉检测 / 不确定性量化  
-**关键词**: 幻觉检测, 语义熵, 不确定性量化, 量子张量网络, 熵最大化
+**关键词**: 幻觉检测, 语义熵, 不确定性量化, 量子张量网络, 熵最大化  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/](https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/)  
 
 ## 一句话总结
 针对语义熵检测幻觉时忽略「token 序列概率本身有多大随机波动」这一盲区，本文把序列概率的核均值嵌入看成一个量子张量网络（QTN）的波函数，用微扰理论一次性算出每条概率的局部不确定度，再用「熵最大化 + 按不确定度反比加权的 KL 惩罚」校准概率，得到对混淆（confabulation）更敏感、且可解释的语义 Rényi 熵；在 4 个数据集、8 个模型、3 档量化的 116 组实验里 AUROC/AURAC 稳定超过 SOTA。

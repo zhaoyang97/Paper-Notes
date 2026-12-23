@@ -12,6 +12,9 @@ tags:
   - "曝光融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveAE: An Adaptive Exposure Strategy for HDR Capturing in Dynamic Scenes
 
 **会议**: ICCV 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 其他  
 **关键词**: HDR成像, 自动曝光, 强化学习, 运动模糊, 曝光融合  
+**网页版**: [https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/](https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/)  
 
 ## 一句话总结
 本文提出AdaptiveAE，利用深度强化学习将HDR曝光包围拍摄建模为马尔可夫决策过程（MDP），同时优化ISO和快门速度的组合，在用户定义的时间预算内自适应地为动态场景选择最优曝光参数，在HDRV数据集上达到PSNR 39.70，比之前最好的方法Hasinoff et al. (37.59) 高出2.1 dB。

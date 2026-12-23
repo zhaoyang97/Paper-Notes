@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple and Track: Benchmarking and Improving Video Diffusion Transformers for Motion Transfer
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.17350](https://arxiv.org/abs/2503.17350)  
 **代码**: [项目页面](https://shi-qingyu.github.io/DeT.github.io)  
 **领域**: Video Generation / Motion Transfer  
-**关键词**: 扩散 Transformer, 运动迁移, 时序核, 轨迹跟踪, benchmark
+**关键词**: 扩散 Transformer, 运动迁移, 时序核, 轨迹跟踪, benchmark  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/](https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/)  
 
 ## 一句话总结
 

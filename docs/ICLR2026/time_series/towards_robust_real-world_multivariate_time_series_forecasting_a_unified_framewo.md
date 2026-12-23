@@ -13,13 +13,17 @@ tags:
   - "ChannelTokenFormer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.08660](https://arxiv.org/abs/2506.08660)  
 **代码**: 有  
 **领域**: 时间序列 / 鲁棒预测  
-**关键词**: multivariate time series, asynchronous sampling, block-wise missingness, channel dependency, ChannelTokenFormer
+**关键词**: multivariate time series, asynchronous sampling, block-wise missingness, channel dependency, ChannelTokenFormer  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/](https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/)  
 
 ## 一句话总结
 

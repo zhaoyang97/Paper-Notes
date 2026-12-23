@@ -13,13 +13,17 @@ tags:
   - "层次化奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skin-R1：教材知识引导的皮肤病诊断视觉语言模型
 
 **会议**: ECCV 2026  
 **arXiv**: [2511.14900](https://arxiv.org/abs/2511.14900)  
 **代码**: [https://github.com/l593191569/Skin-R1](https://github.com/l593191569/Skin-R1)  
 **领域**: 医学图像  
-**关键词**: 皮肤病诊断, 视觉语言模型, 教材知识蒸馏, 强化学习, 层次化奖励
+**关键词**: 皮肤病诊断, 视觉语言模型, 教材知识蒸馏, 强化学习, 层次化奖励  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 Skin-R1 提出 SFT + RL 两阶段训练范式，先从权威皮肤病学教材中合成层次化诊断推理轨迹进行 SFT 预热，再通过带层次感知奖励的 GRPO 强化学习将推理能力泛化到大规模稀疏标注数据集，在多基准上显著超越 SOTA 医学 VLM。

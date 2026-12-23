@@ -13,13 +13,17 @@ tags:
   - "Wasserstein gradient flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.07022](https://arxiv.org/abs/2602.07022)  
 **代码**: 无  
 **领域**: 扩散模型 / 自回归图像生成  
-**关键词**: autoregressive generation, diffusion loss, condition refinement, optimal transport, Wasserstein gradient flow
+**关键词**: autoregressive generation, diffusion loss, condition refinement, optimal transport, Wasserstein gradient flow  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/](https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/)  
 
 ## 一句话总结
 理论分析了自回归扩散损失模型相比条件扩散模型在条件误差修正上的优势（梯度范数指数衰减），并提出基于最优传输（Wasserstein Gradient Flow）的条件精炼方法来解决自回归过程中的"条件不一致性"问题，在 ImageNet 上达到 FID 1.31（基于 MAR）。

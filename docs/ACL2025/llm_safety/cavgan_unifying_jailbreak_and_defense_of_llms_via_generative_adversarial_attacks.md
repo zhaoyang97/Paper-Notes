@@ -14,6 +14,9 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAVGAN: Unifying Jailbreak and Defense of LLMs via Generative Adversarial Attacks
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [GitHub](https://github.com/NLPGM/CAVGAN)  
 **机构**: 武汉大学计算机学院, 中关村学院
 **领域**: AI 安全  
-**关键词**: 越狱攻击, defense, GAN, concept activation vector, LLM 安全, 对抗训练
+**关键词**: 越狱攻击, defense, GAN, concept activation vector, LLM 安全, 对抗训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/](https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/)  
 
 ## 一句话总结
 

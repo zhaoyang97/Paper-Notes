@@ -13,6 +13,9 @@ tags:
   - "具身规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoT: Teaching 3D-LLMs to Think Spatially with Million-scale CoT Annotations
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/WHU-USI3DV/SCoT  
 **领域**: VLM推理 / 3D-LLM空间推理  
 **关键词**: 3D-LLM, 空间推理, Chain-of-Thought, 场景理解, 具身规划  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/](https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/)  
 
 ## 一句话总结
 SCoT 构建了一个 110 万规模的 3D 场景 Chain-of-Thought 数据集，把任务分成感知、分析、规划三个层级，并用场景证据标记 `<SI>` 约束推理链，让 3D-LLM 在复杂空间分析和规划上更可解释、更忠实，但也提醒简单感知任务不应滥用 CoT。

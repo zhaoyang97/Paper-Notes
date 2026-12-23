@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.22065](https://arxiv.org/abs/2512.22065)  
 **代码**: [https://streamavatar.github.io](https://streamavatar.github.io)  
 **领域**: 图像生成  
-**关键词**: 实时数字人, 流式视频生成, 自回归蒸馏, 说听交互, 扩散模型
+**关键词**: 实时数字人, 流式视频生成, 自回归蒸馏, 说听交互, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/](https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/)  
 
 ## 一句话总结
 提出两阶段自回归适配加速框架（自回归蒸馏 + 对抗精炼），将双向人体视频扩散模型转化为实时流式生成器，通过 Reference Sink、RAPR 位置重编码和一致性感知判别器保证长视频稳定性，实现首个支持说话和倾听交互的全身实时数字人。

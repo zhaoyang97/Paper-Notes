@@ -13,13 +13,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective
 
 **会议**: ICCV 2025  
 **arXiv**: [2211.13723](https://arxiv.org/abs/2211.13723)  
 **代码**: 无  
 **领域**: 多任务学习 / 优化  
-**关键词**: 多任务学习, 平坦极小值, 锐度感知最小化, 梯度冲突, 泛化
+**关键词**: 多任务学习, 平坦极小值, 锐度感知最小化, 梯度冲突, 泛化  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/](https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/)  
 
 ## 一句话总结
 

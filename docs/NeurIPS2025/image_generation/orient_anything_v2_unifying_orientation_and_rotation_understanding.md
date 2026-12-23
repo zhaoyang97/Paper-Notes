@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orient Anything V2: Unifying Orientation and Rotation Understanding
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2601.05573](https://arxiv.org/abs/2601.05573)  
 **代码**: 有 ([https://orient-anythingv2.github.io/](https://orient-anythingv2.github.io/))  
 **领域**: 计算机视觉 / 3D理解  
-**关键词**: 方向估计, 旋转对称性, 6DoF位姿估计, 合成数据, 基础模型
+**关键词**: 方向估计, 旋转对称性, 6DoF位姿估计, 合成数据, 基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/](https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/)  
 
 ## 一句话总结
 

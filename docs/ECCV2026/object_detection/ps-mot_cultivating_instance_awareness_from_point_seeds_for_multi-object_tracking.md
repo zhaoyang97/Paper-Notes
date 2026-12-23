@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-MOT: Cultivating Instance Awareness from Point Seeds for Multi-Object Tracking
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30476](https://arxiv.org/abs/2606.30476)  ⚠️ 疑似占位/未来日期（2026-06），以原文为准  
 **代码**: [https://github.com/xifen523/PS-MOT](https://github.com/xifen523/PS-MOT)  
 **领域**: 多目标跟踪 / 弱监督 / 点监督 / 目标检测  
-**关键词**: 点监督跟踪, 伪标签演化, 小波频域, 不确定性建模, SAM
+**关键词**: 点监督跟踪, 伪标签演化, 小波频域, 不确定性建模, SAM  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/](https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/)  
 
 ## 一句话总结
 把多目标跟踪的每帧密集框标注换成"每个目标一个点"的点标注，用 SAM 闭环 + 频域边界幻化 + 不确定性高斯损失三层设计，把无尺度的点种子逐步"养成"尺度准确、身份连续的实例表示，在 DanceTrack 上以纯点监督拿到 52.3 HOTA、标注成本约省 64%。

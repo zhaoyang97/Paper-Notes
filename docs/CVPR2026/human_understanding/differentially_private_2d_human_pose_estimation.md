@@ -13,13 +13,17 @@ tags:
   - "特征级隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private 2D Human Pose Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bhairava2898.github.io/DP2DHPE/)  
 **领域**: 人体理解  
-**关键词**: 差分隐私, 2D人体姿态估计, DP-SGD, 子空间投影, 特征级隐私
+**关键词**: 差分隐私, 2D人体姿态估计, DP-SGD, 子空间投影, 特征级隐私  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/](https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/)  
 
 ## 一句话总结
 首个面向 2D 人体姿态估计的差分隐私统一框架：把"梯度子空间投影"和"特征级差分隐私（只给原图私有特征加噪）"两种降噪机制拼成 Feature-Projective DP，在形式化隐私保证下大幅缩小与非隐私模型的精度差距（ε=0.8 时 MPII 达 82.61% PCKh@0.5，恢复了 73% 的隐私损失）。

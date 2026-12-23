@@ -13,6 +13,9 @@ tags:
   - "低秩适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToonComposer: Streamlining Cartoon Production with Generative Post-Keyframing
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://lg-li.github.io/project/tooncomposer)  
 **代码**: 见项目页（暂未公开仓库）  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 卡通生成, 后关键帧, 稀疏草图注入, DiT 适配, 低秩适配器
+**关键词**: 卡通生成, 后关键帧, 稀疏草图注入, DiT 适配, 低秩适配器  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/](https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/)  
 
 ## 一句话总结
 ToonComposer 把传统卡通制作里割裂的「补间（inbetweening）」和「上色（colorization）」两个阶段合并成一个统一的生成式「后关键帧（post-keyframing）」阶段，只需一张彩色参考帧 + 极少量关键帧草图，就能用一个 DiT 视频基础模型直接生成完整的高质量卡通视频，质量、运动一致性和效率都超过此前的两阶段方法。

@@ -13,6 +13,9 @@ tags:
   - "Information Bottleneck"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Encodings for Active Feature Acquisition
 
 **会议**: ICML 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [a-norcliffe/SEFA](https://github.com/a-norcliffe/SEFA)  
 **领域**: 主动特征获取 / 序贯决策  
 **关键词**: Active Feature Acquisition, Dynamic Feature Selection, Stochastic Encoder, Latent Space, Information Bottleneck  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/](https://papernotes.org/ICML2025/reinforcement_learning/stochastic_encodings_for_active_feature_acquisition/)  
 
 ## 一句话总结
 

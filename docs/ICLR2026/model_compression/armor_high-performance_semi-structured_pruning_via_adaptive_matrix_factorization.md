@@ -13,13 +13,17 @@ tags:
   - "一次性后训练压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMOR: High-Performance Semi-Structured Pruning via Adaptive Matrix Factorization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8NE554wv0m](https://openreview.net/forum?id=8NE554wv0m)  
 **代码**: https://github.com/LawrenceRLiu/ARMOR  
 **领域**: 模型压缩  
-**关键词**: 半结构化剪枝, 2:4 稀疏, 矩阵分解, 块坐标下降, 一次性后训练压缩
+**关键词**: 半结构化剪枝, 2:4 稀疏, 矩阵分解, 块坐标下降, 一次性后训练压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/](https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/)  
 
 ## 一句话总结
 ARMOR 把 2:4 半结构化剪枝重新表述成「分解」问题——不直接删权重，而是把每个权重矩阵分解成一个 2:4 稀疏核外加两个轻量级块对角「包裹矩阵」当误差校正器，用块坐标下降联合优化，理论上保证代理损失不差于 SOTA，实验里在 Llama / Qwen 上把 2:4 剪枝与稠密模型的困惑度差距缩小近 50%，同时几乎保住了 2:4 的加速和省显存收益。

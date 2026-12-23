@@ -13,13 +13,17 @@ tags:
   - "链接预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyG-Mamba: Continuous State Space Modeling on Dynamic Graphs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.06966](https://arxiv.org/abs/2408.06966)  
 **代码**: [https://github.com/Clearloveyuan/DyG-Mamba](https://github.com/Clearloveyuan/DyG-Mamba)  
 **领域**: 医学图像  
-**关键词**: 状态空间模型, 动态图, 时间跨度感知, Mamba, 链接预测
+**关键词**: 状态空间模型, 动态图, 时间跨度感知, Mamba, 链接预测  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/](https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/)  
 
 ## 一句话总结
 DyG-Mamba 将连续状态空间模型（SSM）引入动态图学习，设计时间跨度感知的连续 SSM——用 Ebbinghaus 遗忘曲线启发的指数衰减函数建模不规则时间间隔，配合谱范数约束的输入依赖参数实现 Lipschitz 鲁棒性，在 12 个动态图基准上平均排名 2.42（vs DyGFormer 2.92），且保持 $O(bdL)$ 线性复杂度。

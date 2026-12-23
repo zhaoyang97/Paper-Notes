@@ -13,13 +13,17 @@ tags:
   - "蒸馏迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/off-trajectory_reasoning_can_llms_collaborate_on_reasoning_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/off-trajectory_reasoning_can_llms_collaborate_on_reasoning_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Off-Trajectory Reasoning: Can LLMs Collaborate on Reasoning Trajectories?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hVUIguIm14](https://openreview.net/forum?id=hVUIguIm14)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 离轨推理, 多模型协同, 可恢复性, 可引导性, 蒸馏迁移
+**关键词**: 离轨推理, 多模型协同, 可恢复性, 可引导性, 蒸馏迁移  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/off-trajectory_reasoning_can_llms_collaborate_on_reasoning_trajectories/](https://papernotes.org/ICLR2026/llm_reasoning/off-trajectory_reasoning_can_llms_collaborate_on_reasoning_trajectories/)  
 
 ## 一句话总结
 这篇论文提出"离轨推理"（off-trajectory reasoning）这一新问题——多个推理模型能否在同一条思维链上接力协作——并设计 Recoverability / Guidability 这对"双生测试"系统评估了 15 个开源推理 LLM，发现 benchmark 越强的模型反而越容易被干扰跑偏，且几乎所有模型都无法利用更强模型给出的正确引导突破自身能力上限。

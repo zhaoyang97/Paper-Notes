@@ -12,13 +12,17 @@ tags:
   - "平滑性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Transformer 微调中的非光滑分量优势
 
 **会议**: ICML 2026  
 **arXiv**: [2602.06883](https://arxiv.org/abs/2602.06883)  
 **代码**: https://github.com/ambroiseodt/vit-plasticity  
 **领域**: 模型压缩 / 迁移学习 / 参数高效微调  
-**关键词**: 可塑性, Vision Transformer, 微调, 参数高效, 平滑性
+**关键词**: 可塑性, Vision Transformer, 微调, 参数高效, 平滑性  
+**网页版**: [https://papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/](https://papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/)  
 
 ## 一句话总结
 通过定义"可塑性"度量，本文证明 ViT 中的非光滑分量（注意力和前馈层）具有更高可塑性——在微调时能提供更大梯度范数，实现更好且稳定的迁移学习性能。

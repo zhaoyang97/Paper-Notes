@@ -14,13 +14,17 @@ tags:
   - "鹅卵石博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Logical Expressiveness of Topological Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8w8jzJXjhj](https://openreview.net/forum?id=8w8jzJXjhj)  
 **代码**: 未提供  
 **领域**: 学习理论 / 图与拓扑表示学习  
-**关键词**: 拓扑神经网络, 表达能力, Weisfeiler-Leman, 计数逻辑, 鹅卵石博弈
+**关键词**: 拓扑神经网络, 表达能力, Weisfeiler-Leman, 计数逻辑, 鹅卵石博弈  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/)  
 
 ## 一句话总结
 本文为拓扑神经网络（TNN）建立了第一套「算法–逻辑–博弈」三方刻画：提出组合复形上的高阶 WL 检验 $k$-CCWL、带成对计数量词的拓扑计数逻辑 $\text{TC}_k$、以及拓扑 $(k{+}2)$-鹅卵石博弈，并严格证明三者等价——$k\text{-CCWL} \equiv \text{TC}_{k+2} \equiv$ 拓扑 $(k{+}2)$-鹅卵石博弈，从而精确界定了 TNN 能表示哪些二元分类器。

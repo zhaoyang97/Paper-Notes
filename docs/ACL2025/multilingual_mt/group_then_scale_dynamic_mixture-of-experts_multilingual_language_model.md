@@ -13,13 +13,17 @@ tags:
   - "parameter deviation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group then Scale: Dynamic Mixture-of-Experts Multilingual Language Model
 
 **会议**: ACL 2025  
 **arXiv**: [2506.12388](https://arxiv.org/abs/2506.12388)  
 **代码**: [GitHub](https://github.com/ZNLP/DMoE)  
 **领域**: LLM效率/多语言  
-**关键词**: multilingual LLM, mixture of experts, curse of multilinguality, language grouping, parameter deviation
+**关键词**: multilingual LLM, mixture of experts, curse of multilinguality, language grouping, parameter deviation  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/](https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/)  
 
 ## 一句话总结
 提出 DMoE——基于参数偏差的动态语言分组 + 选择性 MoE 层扩展方法，通过仅 10 步微调量化语言间相似性，将相似语言分组共享同一 expert，只在参数偏差大的层（语言特定层）扩展为 MoE 层，在 18~128 种语言上 PPL 比持续预训练降低 11.4%，用 3.6 倍少的参数超越 X-ELM 9.6%。

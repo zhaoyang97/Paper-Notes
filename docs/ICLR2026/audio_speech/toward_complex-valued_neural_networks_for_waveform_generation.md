@@ -13,13 +13,17 @@ tags:
   - "波形生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Complex-Valued Neural Networks for Waveform Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.11589](https://arxiv.org/abs/2603.11589)  
 **代码**: [https://hs-oh-prml.github.io/ComVo/](https://hs-oh-prml.github.io/ComVo/)  
 **领域**: 语音合成 / 声码器  
-**关键词**: 复值神经网络, iSTFT声码器, 相位量化, GAN, 波形生成
+**关键词**: 复值神经网络, iSTFT声码器, 相位量化, GAN, 波形生成  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/](https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/)  
 
 ## 一句话总结
 提出 ComVo，首个在生成器和判别器中均使用复值神经网络（CVNN）的 iSTFT 声码器，通过相位量化层稳定训练，并引入块矩阵计算方案将训练时间减少 25%，在 LibriTTS 上合成质量超过 Vocos 等实值基线。

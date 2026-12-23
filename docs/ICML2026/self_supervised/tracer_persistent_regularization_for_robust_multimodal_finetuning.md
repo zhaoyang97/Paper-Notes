@@ -13,13 +13,17 @@ tags:
   - "WMA teacher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACER: 用 WMA teacher + 几何分解证明的鲁棒多模态微调
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29380](https://arxiv.org/abs/2605.29380)  
 **代码**: https://github.com/HesamAsad/TRACER  
 **领域**: CLIP 微调 / 鲁棒性 / 自蒸馏  
-**关键词**: CLIP 微调, OOD 鲁棒性, 自蒸馏, EMA teacher, WMA teacher
+**关键词**: CLIP 微调, OOD 鲁棒性, 自蒸馏, EMA teacher, WMA teacher  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/](https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/)  
 
 ## 一句话总结
 TRACER 用闭式解理论把对比微调的几何分解为"任务子空间"+"正交保留"两部分，证明 EMA teacher 会坍缩失去正则化力，提出 Weighted Moving Average (WMA) teacher 保持 finite-horizon 持续约束力且对任务子空间无偏收敛；在 CLIP ViT-B/16 上 ImageNet 分布偏移平均提升至 64.07% vs CaRot 62.54%。

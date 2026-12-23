@@ -13,13 +13,17 @@ tags:
   - "解离路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioMD: All-atom Generative Model for Biomolecular Dynamics Simulation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LQDeJk6NOr](https://openreview.net/forum?id=LQDeJk6NOr)  
 **代码**: 待确认  
 **领域**: 计算生物 / 分子动力学 / 生成模型 / 流匹配  
-**关键词**: 分子动力学, 全原子生成, 流匹配, 蛋白-配体, 解离路径
+**关键词**: 分子动力学, 全原子生成, 流匹配, 蛋白-配体, 解离路径  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/](https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/)  
 
 ## 一句话总结
 BioMD 是首个面向蛋白-配体体系的全原子生成式分子动力学模型，用"粗粒度预测 + 细粒度插值"的分层流匹配框架，把传统 MD 需要数小时的长时程轨迹（含配体解离路径）压缩到几十秒生成，并在 DD-13M 上对 97.1% 的体系成功重建出解离路径。

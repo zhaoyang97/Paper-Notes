@@ -13,13 +13,17 @@ tags:
   - "上下文老虎机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Model Routing in Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i3OKIHSsHC](https://openreview.net/forum?id=i3OKIHSsHC)  
 **代码**: https://github.com/XinleWu/BayesianRouter  
 **领域**: 对齐RLHF  
-**关键词**: 奖励模型路由, RLHF, 在线DPO, Thompson采样, 上下文老虎机
+**关键词**: 奖励模型路由, RLHF, 在线DPO, Thompson采样, 上下文老虎机  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/](https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/)  
 
 ## 一句话总结
 本文提出 **BayesianRouter**，一个在 RLHF/在线 DPO 训练中为每条偏好对**逐条挑选最合适奖励模型**的混合路由框架：离线阶段用偏好数据训练一个多任务路由器学习各奖励模型的擅长领域，在线阶段用贝叶斯 Thompson 采样按 query 选模型，并把离线学到的强度当作高斯先验注入，在线性更新中边对齐边适应策略分布，最终在指令跟随与推理基准上稳定超过单一 RM、RM 集成和已有路由方法 LASER。

@@ -14,13 +14,17 @@ tags:
   - "进化训练策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.19229](https://arxiv.org/abs/2507.19229)  
 **代码**: 未公开  
 **领域**: AI for Science / 基因组学  
-**关键词**: DNA基础模型, 长序列建模, 反向互补, 沟槽融合, 多窗口注意力, 进化训练策略
+**关键词**: DNA基础模型, 长序列建模, 反向互补, 沟槽融合, 多窗口注意力, 进化训练策略  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/](https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/)  
 
 ## 一句话总结
 提出 TrinityDNA，一个生物启发的DNA基础模型，整合三大创新：Groove Fusion模块捕获DNA大小沟槽结构特征、Gated Reverse Complement机制处理双链互补对称性、Sliding Multi-Window Attention实现多尺度长程依赖建模，配合从原核到真核的进化训练策略（ETS），在GUE基准15个任务上平均MCC达0.708（超越2.5B参数的NT），在19个零样本任务上的原核/真核表现均领先，并提出新的CDS标注基准供长序列推理评估。

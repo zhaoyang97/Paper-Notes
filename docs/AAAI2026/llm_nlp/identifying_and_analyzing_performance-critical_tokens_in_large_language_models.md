@@ -13,13 +13,17 @@ tags:
   - "信息聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Analyzing Performance-Critical Tokens in Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2401.11323](https://arxiv.org/abs/2401.11323)  
 **代码**: [https://github.com/ybai-nlp/PCT_ICL](https://github.com/ybai-nlp/PCT_ICL)  
 **领域**: LLM/NLP  
-**关键词**: 上下文学习, 性能关键token, 注意力消融, 模板token, 信息聚合
+**关键词**: 上下文学习, 性能关键token, 注意力消融, 模板token, 信息聚合  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/identifying_and_analyzing_performance-critical_tokens_in_large_language_models/)  
 
 ## 一句话总结
 通过representation-level和token-level两种消融实验，发现LLM在ICL中直接依赖的"性能关键token"是模板和停用词token（如"Answer:"），而非人类会关注的内容token（如实际文本），并揭示了LLM通过将内容信息聚合到这些关键token的表示中来间接利用内容。

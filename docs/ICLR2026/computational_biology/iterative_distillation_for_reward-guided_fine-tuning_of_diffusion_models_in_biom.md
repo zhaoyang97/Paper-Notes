@@ -15,6 +15,9 @@ tags:
   - "软最优策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Distillation for Reward-Guided Fine-Tuning of Diffusion Models in Biomolecular Design
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://divelab.github.io/VIDD/](https://divelab.github.io/VIDD/)  
 **领域**: 计算生物学 / 扩散模型微调 / 强化学习  
 **关键词**: 扩散模型, 奖励引导微调, 策略蒸馏, 不可微奖励, 蛋白质设计, 分子生成, 软最优策略  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/](https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/)  
 
 ## 一句话总结
 VIDD 把"用奖励微调扩散模型"重新表述为**离线策略蒸馏**：用软最优策略当 teacher，通过最小化前向 KL（值加权 MLE）把它蒸馏进 student 模型，从而在蛋白质、DNA、小分子等存在**不可微奖励**的生物分子设计任务上获得比 PPO 类 RL 方法更稳定、更高效的奖励优化。

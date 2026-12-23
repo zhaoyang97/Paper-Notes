@@ -14,13 +14,17 @@ tags:
   - "representation separation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Safety Alignment is Divergence Estimation in Disguise
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00657](https://arxiv.org/abs/2502.00657)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: safety alignment, divergence estimation, DPO, KTO, KLDO, representation separation
+**关键词**: safety alignment, divergence estimation, DPO, KTO, KLDO, representation separation  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/](https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/)  
 
 ## 一句话总结
 建立统一理论框架证明 RLHF/DPO/KTO/BCO 等对齐方法本质上是在估计安全分布 $\mathcal{D}^+$ 与不安全分布 $\mathcal{D}^-$ 之间的散度，由此解释了对齐后隐空间分离现象，并提出基于 KL 散度的 KLDO 对齐方法，在 5 个模型上实现最佳鲁棒性。

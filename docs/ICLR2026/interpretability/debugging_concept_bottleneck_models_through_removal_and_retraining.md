@@ -13,6 +13,9 @@ tags:
   - "人在回路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debugging Concept Bottleneck Models through Removal and Retraining
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ericenouen/cbdebug  
 **领域**: interpretability and explainable AI  
 **关键词**: 概念瓶颈模型, 可解释性调试, 虚假相关, 偏差缓解, 人在回路  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/](https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/)  
 
 ## 一句话总结
 针对概念瓶颈模型（CBM）学到虚假概念、与专家推理系统性不一致的问题，本文提出"移除 + 重训练"两步调试框架，并设计 CBDebug——把专家在概念层面的反馈转成样本级辅助标签，再用置换加权和定向增强消除模型对虚假概念的依赖，在 Waterbirds、MetaShift 等带已知虚假相关的基准上把最差组准确率最高提升 26%。

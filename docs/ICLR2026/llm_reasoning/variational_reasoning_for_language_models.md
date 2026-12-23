@@ -13,13 +13,17 @@ tags:
   - "Forward-KL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Reasoning for Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fGGcovg6oW](https://openreview.net/forum?id=fGGcovg6oW)  
 **代码**: 有（论文提供 Code Link）  
 **领域**: LLM推理  
-**关键词**: 变分推理, 隐变量思维链, ELBO, IWAE, Forward-KL
+**关键词**: 变分推理, 隐变量思维链, ELBO, IWAE, Forward-KL  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/variational_reasoning_for_language_models/)  
 
 ## 一句话总结
 本文把语言模型的"思维链"当成隐变量、把"答对"当成观测，用变分推理从 ELBO 出发推出训练目标：引入一个带"答案提示"的变分后验来采样更可能答对的思维链，用 IWAE 多轨迹紧界 + 准确率权重更新模型、用 forward-KL 更新后验防坍缩，并顺手证明 RFT 与 GRPO 都是"按准确率加权的局部 forward-KL"、因而隐含偏向简单题；在 Qwen2.5/Qwen3 多个尺度上稳定超过强基线。

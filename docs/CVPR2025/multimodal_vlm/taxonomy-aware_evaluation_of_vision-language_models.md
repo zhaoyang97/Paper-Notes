@@ -13,13 +13,17 @@ tags:
   - "文本-分类学对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taxonomy-Aware Evaluation of Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05457](https://arxiv.org/abs/2504.05457)  
 **代码**: [https://github.com/vesteinn/vlm-eval](https://github.com/vesteinn/vlm-eval)  
 **领域**: 多模态VLM  
-**关键词**: VLM评估, 细粒度视觉分类, 层次度量, 分类学映射, 文本-分类学对齐
+**关键词**: VLM评估, 细粒度视觉分类, 层次度量, 分类学映射, 文本-分类学对齐  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/)  
 
 ## 一句话总结
 提出taxonomy-aware VLM评估框架，通过将VLM的自由文本输出映射到分类学树上，利用**层次精度(hP)**和**层次召回(hR)**来量化预测的正确性和具体性，解决了传统精确匹配/文本相似度无法给"部分正确"答案打分的问题。

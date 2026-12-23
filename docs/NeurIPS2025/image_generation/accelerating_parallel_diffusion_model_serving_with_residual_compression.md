@@ -13,6 +13,9 @@ tags:
   - "sequence parallelism"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Parallel Diffusion Model Serving with Residual Compression
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/Cobalt-27/CompactFusion)  
 **领域**: 扩散模型 / 系统优化 / 模型服务  
 **关键词**: parallel inference, communication compression, residual compression, diffusion model serving, sequence parallelism  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/](https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/)  
 
 ## 一句话总结
 提出 CompactFusion 框架，通过残差压缩（仅传输相邻去噪步骤间的激活差异而非完整激活）来消除并行扩散推理中的通信冗余，在 4×L20 上实现 3.0× 加速且生成质量远优于 DistriFusion，在模拟以太网带宽下实现 6.7× 加速，甚至在 100× 压缩下仍优于 DistriFusion。

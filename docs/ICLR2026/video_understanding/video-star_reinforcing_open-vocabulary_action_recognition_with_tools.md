@@ -13,12 +13,16 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-STAR: Reinforcing Open-Vocabulary Action Recognition with Tools
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NBOHB6aYZh](https://openreview.net/forum?id=NBOHB6aYZh)  
 **领域**: 视频理解 / 多模态VLM / 强化学习  
-**关键词**: 开放词表动作识别, 子动作分解, 工具增强, 智能体强化学习, GRPO
+**关键词**: 开放词表动作识别, 子动作分解, 工具增强, 智能体强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/](https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/)  
 
 ## 一句话总结
 Video-STAR 把开放词表动作识别（OVAR）重新表述成一个「先选工具、再分解子动作」的序贯决策过程：在推理时让多模态大模型按需调用姿态估计、人体检测、在线检索等领域工具补充视觉证据，并把整体动作拆成可区分的子动作原语逐一打分匹配；再配合一个同时奖励准确率、工具效率与子动作相关性的分层奖励，用 GRPO 把模型从「依赖文本先验」训练成「视觉落地推理」，在 HMDB-51、UCF-101、K-400/600、SSv2 五个基准上大幅刷新 SOTA。

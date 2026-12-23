@@ -13,13 +13,17 @@ tags:
   - "高分辨率扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Level Residual Diffusion Transformer: Scalable 3D CT Volume Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bWtRZQ1rm2](https://openreview.net/forum?id=bWtRZQ1rm2)  
 **代码**: https://github.com/Fredy-Zhang/PRDiT  
 **领域**: 医学图像 / 扩散模型 / 3D生成  
-**关键词**: 3D CT生成, 残差扩散, Diffusion Transformer, 体素级生成, 高分辨率扩展
+**关键词**: 3D CT生成, 残差扩散, Diffusion Transformer, 体素级生成, 高分辨率扩展  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/](https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/)  
 
 ## 一句话总结
 PRDiT 提出一种**直接在体素级**生成高分辨率 3D CT 体的两阶段残差扩散框架：先用轻量 MLP「局部去噪器」从重叠 3D patch 里估出低频粗结构，再用「全局残差 DiT」用全卷积视野补回高频残差，配合 hot 预测-校正采样和「复用低分辨率主干」的扩展策略，在 LIDC-IDRI / RAD-ChestCT 上 3D FID、MMD、Wasserstein 全面超过 HA-GAN、3D LDM、WDM-3D，且 256³ 训练成本仅为对手的 1/4 ~ 1/6。

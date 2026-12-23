@@ -13,6 +13,9 @@ tags:
   - "跨模态注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forecasting 3D Scanpaths in Egocentric Video
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 人体理解 / 第一视角视觉 / 注视预测  
 **关键词**: 第一视角视频, 3D 扫视路径预测, 注视预测, 标准参照系, 跨模态注意力  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/](https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/)  
 
 ## 一句话总结
 本文首次把"预测人接下来往哪看"从 2D 图像扩展到第一视角视频，定义了**在 3D 世界坐标系下预测未来注视点序列（3D scanpath）**这一新任务，并提出一个以"最后一帧相机位姿"为标准参照系、融合视频/头部位姿/历史注视的 Transformer 架构，在 Aria Digital Twin 上建立了首个 baseline。

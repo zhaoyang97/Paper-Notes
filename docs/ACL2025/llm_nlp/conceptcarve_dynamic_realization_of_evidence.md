@@ -13,13 +13,17 @@ tags:
   - "道德基础理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptCarve: Dynamic Realization of Evidence
 
 **会议**: ACL 2025  
 **arXiv**: [2504.07228](https://arxiv.org/abs/2504.07228)  
 **代码**: 有 (数据集发布于 HuggingFace: ecaplan/conceptcarve)  
 **领域**: 信息检索 / 社会计算  
-**关键词**: 证据检索, 概念树, LLM推理, 领域自适应, 道德基础理论
+**关键词**: 证据检索, 概念树, LLM推理, 领域自适应, 道德基础理论  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/](https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/)  
 
 ## 一句话总结
 

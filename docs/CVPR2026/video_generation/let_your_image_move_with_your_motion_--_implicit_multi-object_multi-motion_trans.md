@@ -13,13 +13,17 @@ tags:
   - "I2V生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Your Image Move with Your Motion! – Implicit Multi-Object Multi-Motion Transfer
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.01000](https://arxiv.org/abs/2603.01000)  
 **代码**: [项目页](https://ethan-li123.github.io/FlexiMMT_page/)  
 **领域**: 视频生成  
-**关键词**: 运动迁移、多目标多运动、注意力掩码、视频扩散模型、I2V生成
+**关键词**: 运动迁移、多目标多运动、注意力掩码、视频扩散模型、I2V生成  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/](https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/)  
 
 ## 一句话总结
 

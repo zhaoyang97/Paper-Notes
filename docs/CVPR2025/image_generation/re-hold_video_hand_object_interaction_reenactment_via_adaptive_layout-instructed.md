@@ -13,13 +13,17 @@ tags:
   - "纹理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-HOLD: Video Hand Object Interaction Reenactment via Adaptive Layout-instructed Diffusion Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16942](https://arxiv.org/abs/2503.16942)  
 **代码**: [项目页面](https://fyycs.github.io/Re-HOLD)  
 **领域**: 图像生成  
-**关键词**: 手物交互, 视频重演, 布局引导, 扩散模型, 纹理增强
+**关键词**: 手物交互, 视频重演, 布局引导, 扩散模型, 纹理增强  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/](https://papernotes.org/CVPR2025/image_generation/re-hold_video_hand_object_interaction_reenactment_via_adaptive_layout-instructed/)  
 
 ## 一句话总结
 

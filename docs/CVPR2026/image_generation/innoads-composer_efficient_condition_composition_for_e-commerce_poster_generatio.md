@@ -13,13 +13,17 @@ tags:
   - "条件重要性分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnoAds-Composer: Efficient Condition Composition for E-Commerce Poster Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.05898](https://arxiv.org/abs/2603.05898)  
 **代码**: 无  
 **领域**: 图像生成 / 可控生成  
-**关键词**: 电商海报生成, 多条件合成, MM-DiT, 文字渲染, 条件重要性分析
+**关键词**: 电商海报生成, 多条件合成, MM-DiT, 文字渲染, 条件重要性分析  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/](https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/)  
 
 ## 一句话总结
 

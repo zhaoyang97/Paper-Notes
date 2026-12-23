@@ -13,13 +13,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Models Pre-Training: Rethinking Training Acceleration of Vision Foundation Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.12391](https://arxiv.org/abs/2604.12391)  
 **代码**: [https://github.com/deep-optimization/CoM-PT](https://github.com/deep-optimization/CoM-PT)  
 **领域**: 自监督学习 / 训练加速  
-**关键词**: 模型链, 预训练加速, 逆向知识转移, CLIP, 视觉基础模型
+**关键词**: 模型链, 预训练加速, 逆向知识转移, CLIP, 视觉基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/](https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/)  
 
 ## 一句话总结
 

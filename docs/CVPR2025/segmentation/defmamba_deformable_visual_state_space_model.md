@@ -12,13 +12,17 @@ tags:
   - "图像分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefMamba: Deformable Visual State Space Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05794](https://arxiv.org/abs/2504.05794)  
 **代码**: [https://github.com/leiyeliu/DefMamba](https://github.com/leiyeliu/DefMamba)  
 **领域**: 图像分割  
-**关键词**: 状态空间模型, Mamba, 可变形扫描, 图像分类, 语义分割
+**关键词**: 状态空间模型, Mamba, 可变形扫描, 图像分类, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/](https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/)  
 
 ## 一句话总结
 DefMamba 提出了一种基于可变形机制的视觉状态空间模型，通过可变形扫描策略动态调整扫描路径（参考点偏移 + 扫描顺序偏移），克服了现有 Visual Mamba 方法使用固定扫描顺序导致的空间结构信息丢失问题，在 ImageNet 分类、COCO 检测和 ADE20K 分割上达到 SOTA。

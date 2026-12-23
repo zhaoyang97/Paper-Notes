@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyReview: A Dataset for Uncovering Lazy Thinking in NLP Peer Reviews
 
 **会议**: ACL 2025  
 **arXiv**: [2504.11042](https://arxiv.org/abs/2504.11042)  
 **代码**: [UKPLab/acl2025-lazy-review](https://github.com/UKPLab/acl2025-lazy-review)  
 **领域**: LLM/NLP  
-**关键词**: 同行评审质量, 懒惰思维, 启发式偏误, 指令微调, 数据集构建
+**关键词**: 同行评审质量, 懒惰思维, 启发式偏误, 指令微调, 数据集构建  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/](https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/)  
 
 ## 一句话总结
 

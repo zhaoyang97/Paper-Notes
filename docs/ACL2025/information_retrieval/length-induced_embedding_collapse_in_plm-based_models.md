@@ -13,13 +13,17 @@ tags:
   - "temperature scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Length-Induced Embedding Collapse in PLM-based Models
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2410.24200](https://arxiv.org/abs/2410.24200)  
 **代码**: [GitHub](https://github.com/Yuqi-Zhou/Length_Collapse)  
 **领域**: 其他  
-**关键词**: text embedding, length collapse, self-attention, low-pass filter, temperature scaling
+**关键词**: text embedding, length collapse, self-attention, low-pass filter, temperature scaling  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/](https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/)  
 
 ## 一句话总结
 发现并严格证明了 PLM 文本嵌入模型中的"长度坍缩"现象——长文本嵌入趋于聚集，源于 self-attention 作为低通滤波器随文本长度增加而滤波率增强，高频信息被过度抑制；提出 TempScale 方法通过降低 attention 温度来缓解长短文本嵌入分布差异，在 MTEB 上提升 0.94%、LongEmbed 上提升 1.10%。

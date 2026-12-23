@@ -13,13 +13,17 @@ tags:
   - "外推预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Large Model Test Losses with a Noisy Quadratic System
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09154](https://arxiv.org/abs/2605.09154)  
 **代码**: 论文承诺 GitHub release  
 **领域**: LLM 预训练 / scaling law / 训练动力学  
-**关键词**: 噪声二次系统、Chinchilla、scaling law、batch size 建模、外推预测
+**关键词**: 噪声二次系统、Chinchilla、scaling law、batch size 建模、外推预测  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/](https://papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/)  
 
 ## 一句话总结
 本文提出 Noisy Quadratic System (NQS)——一个把 LLM 测试损失建模为 $L(N, B, K)$（模型大小 / 批大小 / 更新步数）的 mechanistic 损失模型，首次在 scaling law 中显式建模 batch size，并在 Pythia + OWT2 上把外推预测能力从 Chinchilla 的 ~20× 算力提升到 ~4000× 算力。

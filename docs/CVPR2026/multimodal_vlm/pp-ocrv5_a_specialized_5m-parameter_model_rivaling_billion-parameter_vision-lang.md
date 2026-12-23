@@ -13,13 +13,17 @@ tags:
   - "数据质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PP-OCRv5: A Specialized 5M-Parameter Model Rivaling Billion-Parameter Vision-Language Models on OCR Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_PP-OCRv5_A_Specialized_5M-Parameter_Model_Rivaling_Billion-Parameter_Vision-Language_Models_on_CVPR_2026_paper.html)  
 **代码**: https://github.com/PaddlePaddle/PaddleOCR  
 **领域**: 多模态VLM / OCR文字识别  
-**关键词**: OCR, 数据为中心, 轻量模型, 文字识别, 数据质量
+**关键词**: OCR, 数据为中心, 轻量模型, 文字识别, 数据质量  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/](https://papernotes.org/CVPR2026/multimodal_vlm/pp-ocrv5_a_specialized_5m-parameter_model_rivaling_billion-parameter_vision-lang/)  
 
 ## 一句话总结
 PP-OCRv5 不靠堆参数，而是用一套"数据为中心"的方法论——沿难度、准确度、多样性三个维度系统筛选并扩展训练数据——把一个仅 5M 参数的两阶段 OCR 系统训到能与百亿乃至千亿参数 VLM 在标准 OCR 基准上掰手腕，同时在定位精度、幻觉抑制和算力成本上全面占优。

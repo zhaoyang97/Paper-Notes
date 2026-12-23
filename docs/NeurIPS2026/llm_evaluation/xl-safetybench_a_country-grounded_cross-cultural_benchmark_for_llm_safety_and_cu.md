@@ -13,6 +13,9 @@ tags:
   - "本地化基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5Q6CzgDnkF](https://openreview.net/forum?id=5Q6CzgDnkF)  
 **代码**: [https://github.com/AIM-Intelligence/XL-SafetyBench](https://github.com/AIM-Intelligence/XL-SafetyBench)  
 **领域**: LLM 评测  
-**关键词**: 大语言模型安全, 跨文化评测, 越狱鲁棒性, 文化敏感度, 本地化基准
+**关键词**: 大语言模型安全, 跨文化评测, 越狱鲁棒性, 文化敏感度, 本地化基准  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/)  
 
 ## 一句话总结
 提出了覆盖 10 个国家-语言对、包含 5,500 个测试用例的双轨跨文化安全评测基准 XL-SafetyBench，通过越狱基准（对抗性攻击）与文化敏感度基准（良性任务中潜入敏感禁忌）全面揭示了前沿及本地大语言模型在区域安全与文化感知上的能力割裂。

@@ -13,13 +13,17 @@ tags:
   - "提示分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoGEM: Training-Free Action Grounding in Videos
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.20348](https://arxiv.org/abs/2503.20348)  
 **代码**: [https://github.com/felixVogel02/VideoGEM](https://github.com/felixVogel02/VideoGEM)  
 **领域**: 视频理解  
-**关键词**: 动作定位, 视觉语言模型, 免训练, 注意力机制, 提示分解
+**关键词**: 动作定位, 视觉语言模型, 免训练, 注意力机制, 提示分解  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/](https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/)  
 
 ## 一句话总结
 

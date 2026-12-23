@@ -13,13 +13,17 @@ tags:
   - "零阶优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComPO: Preference Alignment via Comparison Oracles
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.05465](https://arxiv.org/abs/2505.05465)  
 **代码**: [https://github.com/PeterLauLukChen/ComparisonPO](https://github.com/PeterLauLukChen/ComparisonPO)  
 **领域**: LLM评测  
-**关键词**: 偏好对齐, DPO, 比较oracle, 似然位移, 零阶优化
+**关键词**: 偏好对齐, DPO, 比较oracle, 似然位移, 零阶优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/](https://papernotes.org/NeurIPS2025/llm_evaluation/compo_preference_alignment_via_comparison_oracles/)  
 
 ## 一句话总结
 针对DPO中噪声偏好对（preferred和dispreferred响应相似）导致的似然位移和冗长问题，提出基于比较oracle的零阶偏好对齐方法ComPO，将数据分为干净/噪声子集，用DPO处理干净数据、用ComPO提取噪声数据中的信号，在AlpacaEval 2等benchmark上持续提升LC win rate。

@@ -13,13 +13,17 @@ tags:
   - "脑-视觉对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UMBRAE: Unified Multimodal Brain Decoding
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.07202](https://arxiv.org/abs/2404.07202)  
 **代码**: [https://weihaox.github.io/UMBRAE](https://weihaox.github.io/UMBRAE)  
 **领域**: 多模态VLM  
-**关键词**: 脑信号解码, fMRI, 跨被试训练, 多模态LLM, 脑-视觉对齐
+**关键词**: 脑信号解码, fMRI, 跨被试训练, 多模态LLM, 脑-视觉对齐  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/](https://papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)  
 
 ## 一句话总结
 

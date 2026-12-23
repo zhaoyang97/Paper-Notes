@@ -13,13 +13,17 @@ tags:
   - "缺失锥"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Multi-layered Transmission Matrices
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.23864](https://arxiv.org/abs/2410.23864)  
 **代码**: 无  
 **领域**: 计算光学 / 波前整形  
-**关键词**: 传输矩阵、多层校正、波前整形、散射成像、缺失锥
+**关键词**: 传输矩阵、多层校正、波前整形、散射成像、缺失锥  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/](https://papernotes.org/CVPR2025/model_compression/understanding_multi-layered_transmission_matrices/)  
 
 ## 一句话总结
 本文从频域角度分析了多层传输矩阵逼近的理论基础，揭示了显微镜中的"缺失锥"问题在波前整形场景下反而成为优势，证明少量 SLM 层即可在有限视场内实现有效散射校正。

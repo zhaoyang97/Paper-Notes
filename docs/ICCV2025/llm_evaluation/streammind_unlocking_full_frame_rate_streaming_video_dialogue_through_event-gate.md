@@ -14,13 +14,17 @@ tags:
   - "实时视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamMind: Unlocking Full Frame Rate Streaming Video Dialogue through Event-Gated Cognition
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06220](https://arxiv.org/abs/2503.06220)  
 **代码**: [https://aka.ms/StreamMind](https://aka.ms/StreamMind)  
 **领域**: LLM评测  
-**关键词**: 流式视频对话, 事件门控, 状态空间模型, 感知-认知分离, LLM调用, 实时视频理解
+**关键词**: 流式视频对话, 事件门控, 状态空间模型, 感知-认知分离, LLM调用, 实时视频理解  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/](https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/)  
 
 ## 一句话总结
 

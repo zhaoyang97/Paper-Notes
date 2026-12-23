@@ -13,13 +13,17 @@ tags:
   - "环路干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Pathway Circuits of Object Hallucination in Vision-Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13156](https://arxiv.org/abs/2605.13156)  
 **代码**: [https://github.com/jiaxin26/DualPath-VLM](https://github.com/jiaxin26/DualPath-VLM)  
 **领域**: 幻觉  
-**关键词**: 视觉语言模型, 物体幻觉, 机制可解释性, 激活修补, 环路干预
+**关键词**: 视觉语言模型, 物体幻觉, 机制可解释性, 激活修补, 环路干预  
+**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/](https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/)  
 
 ## 一句话总结
 通过跨5种主流VLM架构的激活修补与条件通路分析，揭示了物体幻觉背后的视觉扎根与幻觉双通路环路机制，证实扎根通路在错误样本上发生极性反转，并通过微调抑制幻觉通路实现高达76%的幻觉率相对降幅。

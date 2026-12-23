@@ -13,13 +13,17 @@ tags:
   - "SMPL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose-RFT: Aligning MLLMs for 3D Pose Generation via Hybrid Action Reinforcement Fine-Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ea1U1MgbdT](https://openreview.net/forum?id=ea1U1MgbdT)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 3D人体姿态 / 强化微调  
-**关键词**: 3D人体姿态生成, MLLM, 强化微调, 混合动作空间, SMPL
+**关键词**: 3D人体姿态生成, MLLM, 强化微调, 混合动作空间, SMPL  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/](https://papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/)  
 
 ## 一句话总结
 针对位姿专用 MLLM 在监督微调下被一对多歧义逼成"平均解"的对齐缺口，本文提出 Pose-RFT，把 3D 人体姿态生成重新表述为「离散文本 + 连续位姿」的混合动作强化学习问题，用 HyGRPO 算法分头优化两类输出、再配 4 个任务特定奖励，在多个姿态基准上显著超过现有位姿 MLLM。

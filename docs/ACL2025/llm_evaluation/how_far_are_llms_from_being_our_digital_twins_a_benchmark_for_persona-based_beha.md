@@ -13,13 +13,17 @@ tags:
   - "LLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.14642](https://arxiv.org/abs/2502.14642)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 数字孪生, 人格驱动行为模拟, 行为链, 基准测试, LLM评估
+**关键词**: 数字孪生, 人格驱动行为模拟, 行为链, 基准测试, LLM评估  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/](https://papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeR: Robust Conditional 3D Shape Generation from Casual Captures
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Siddiqui_ShapeR_Robust_Conditional_3D_Shape_Generation_from_Casual_Captures_CVPR_2026_paper.html)  
 **代码**: facebookresearch.github.io/ShapeR（项目页，承诺开源代码/权重/数据集）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D形状生成, 整流流, 多模态条件, 随手拍重建, 课程学习
+**关键词**: 3D形状生成, 整流流, 多模态条件, 随手拍重建, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/](https://papernotes.org/CVPR2026/3d_generation/shaper_robust_conditional_3d_shape_generation_from_casual_captures/)  
 
 ## 一句话总结
 ShapeR 把随手拍的图像序列经过 SLAM + 3D 检测 + VLM 描述，转成"稀疏点云 + 多视角带位姿图像 + 文字"三路多模态条件，喂给一个 FLUX 风格的整流流（rectified flow）Transformer 去噪 VecSet 隐码，在真实遮挡/杂乱场景下生成度量准确、完整的单物体网格，Chamfer 距离比 SOTA 提升 2.7×。

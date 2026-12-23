@@ -13,13 +13,17 @@ tags:
   - "分层专家轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManiSoft: Towards Vision-Language Manipulation for Soft Continuum Robotics
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18617](https://arxiv.org/abs/2605.18617)  
 **代码**: https://buaa-colalab.github.io/ManiSoft （项目页）  
 **领域**: 机器人 / 软体连续体机械臂 / VLA Benchmark  
-**关键词**: 软体机械臂, vision-language manipulation, benchmark, 混合仿真, 分层专家轨迹
+**关键词**: 软体机械臂, vision-language manipulation, benchmark, 混合仿真, 分层专家轨迹  
+**网页版**: [https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/](https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/)  
 
 ## 一句话总结
 本文针对"视觉-语言操作研究几乎只覆盖刚性臂、忽视软体连续体臂"这一空白，构建了 ManiSoft 基准：用"Cosserat 杆软体动力学 + MuJoCo 刚体接触 + 弹性力约束耦合"的混合仿真器，定义 4 类反映软臂控制难点的任务，并通过"高层规则规划器 + 低层 RL 力矩执行器"自动生成 6300 个场景与专家轨迹，系统揭示 DP/RDT/OpenVLA-OFT 在干净场景下中等可解（30% 左右），在随机化场景下断崖式下跌（最高跌 29.4 个点），失败根因在于无法从视觉估计本体感知态、也不会利用软体可形变性绕障。

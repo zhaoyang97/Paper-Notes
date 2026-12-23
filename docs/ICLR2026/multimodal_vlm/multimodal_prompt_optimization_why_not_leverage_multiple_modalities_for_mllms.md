@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Prompt Optimization: Why Not Leverage Multiple Modalities for MLLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.09201](https://arxiv.org/abs/2510.09201)  
 **代码**: [GitHub](https://github.com/Dozi01/MPO)  
 **领域**: 多模态VLM/提示优化  
-**关键词**: 多模态提示, 自动提示优化, 贝叶斯选择, MLLM, 跨模态对齐
+**关键词**: 多模态提示, 自动提示优化, 贝叶斯选择, MLLM, 跨模态对齐  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/)  
 
 ## 一句话总结
 首次将自动提示优化（APO）从纯文本空间扩展到多模态空间，提出 MPO 框架：通过对齐保持的联合探索（统一语义梯度同步驱动文本+非文本提示更新，配合 Generation/Edit/Mix 三种算子多样化搜索）和先验继承的贝叶斯 UCB 候选选择（利用父提示性能 warm-start 子提示的 Beta 先验），在图像/视频/分子共 10 个数据集上平均准确率达 65.1%，超越最强文本 APO 基线 ProTeGi 的 60.0%。

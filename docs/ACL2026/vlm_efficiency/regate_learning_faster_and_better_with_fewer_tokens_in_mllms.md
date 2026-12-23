@@ -13,13 +13,17 @@ tags:
   - "稀疏计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGATE: Learning Faster and Better with Fewer Tokens in MLLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2507.21420](https://arxiv.org/abs/2507.21420)  
 **代码**: https://people-robots.github.io/regate (项目页)  
 **领域**: 多模态VLM / 训练加速 / Token剪枝  
-**关键词**: 多模态大模型、训练加速、Token Elision、教师-学生、稀疏计算
+**关键词**: 多模态大模型、训练加速、Token Elision、教师-学生、稀疏计算  
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/](https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/)  
 
 ## 一句话总结
 ReGATE 用冻结的 text-only teacher 估计哪些输出 token 需要视觉信息，再结合 student 的历史学习难度动态选择训练 token，让 MLLM 在不改架构、不加参数的情况下用更少 token 更快训练，并在多个图像和视频 benchmark 上达到或超过标准微调。

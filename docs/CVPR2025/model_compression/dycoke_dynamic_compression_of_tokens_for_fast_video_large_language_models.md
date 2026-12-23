@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15024](https://arxiv.org/abs/2411.15024)  
 **代码**: [https://github.com/KD-TAO/DyCoke](https://github.com/KD-TAO/DyCoke)  
 **领域**: 模型压缩  
-**关键词**: 视频大语言模型、Token压缩、时序合并、KV Cache剪枝、免训练
+**关键词**: 视频大语言模型、Token压缩、时序合并、KV Cache剪枝、免训练  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/](https://papernotes.org/CVPR2025/model_compression/dycoke_dynamic_compression_of_tokens_for_fast_video_large_language_models/)  
 
 ## 一句话总结
 提出DyCoke，一种免训练的动态视觉Token压缩方法，通过两阶段策略——时序Token合并（消除跨帧冗余50-60%）和KV Cache动态剪枝（在每个解码步动态保留最相关的token，进一步减少70-90%），将视频LLM的每帧平均token数降至15个，实现1.5倍加速且性能不降反微升。

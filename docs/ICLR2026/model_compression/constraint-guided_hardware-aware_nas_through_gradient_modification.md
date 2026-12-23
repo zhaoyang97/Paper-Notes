@@ -13,13 +13,17 @@ tags:
   - "边缘 ML"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constraint-guided Hardware-aware NAS through Gradient Modification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fcKMFIiNFQ](https://openreview.net/forum?id=fcKMFIiNFQ)  
 **代码**: https://gitlab.kuleuven.be/m-group-campus-brugge/distrinet_public/connas  
 **领域**: 模型压缩 / 神经架构搜索 / 硬件感知 / 边缘部署  
-**关键词**: 硬件感知 NAS、梯度修正、约束优化、可行域、边缘 ML
+**关键词**: 硬件感知 NAS、梯度修正、约束优化、可行域、边缘 ML  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/](https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/)  
 
 ## 一句话总结
 CONNAS 把硬件约束从"加在 loss 里的正则项"换成"直接改架构权重的梯度方向"，让梯度搜索过程自动绕开不可行架构，从而省掉可微硬件指标与正则权重调参，在 NATS-Bench 上找到的架构与最优可行解的差距最小仅 0.14%。

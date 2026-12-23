@@ -13,13 +13,17 @@ tags:
   - "层次化精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMA-Net++: Motion- and Exposure-Aware Joint Video Super-Resolution and Deblurring
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.04390](https://arxiv.org/abs/2512.04390)  
 **代码**: 未开源  
 **领域**: 图像恢复  
-**关键词**: 视频超分辨率, 视频去模糊, 曝光感知, 时序建模, 层次化精炼
+**关键词**: 视频超分辨率, 视频去模糊, 曝光感知, 时序建模, 层次化精炼  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/](https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/)  
 
 ## 一句话总结
 FMA-Net++ 提出基于 HRBA 层次化双向聚合块的非循环序列级框架，通过曝光时间感知调控模块（ETM）将帧级曝光信息注入特征，配合曝光感知的流引导动态滤波（FGDF）联合建模运动与曝光时变退化，在 VSRDB 任务上达到 SOTA 精度和推理速度。

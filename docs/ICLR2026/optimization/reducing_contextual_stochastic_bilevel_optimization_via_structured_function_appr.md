@@ -13,13 +13,17 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Contextual Stochastic Bilevel Optimization via Structured Function Approximation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3qzgB7QIDl](https://openreview.net/forum?id=3qzgB7QIDl)  
 **代码**: https://github.com/mbscry/CSBO-reduction  
 **领域**: 优化理论 / 双层优化  
-**关键词**: 上下文随机双层优化、双层优化、函数逼近、Chebyshev 多项式、样本复杂度
+**关键词**: 上下文随机双层优化、双层优化、函数逼近、Chebyshev 多项式、样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/](https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/)  
 
 ## 一句话总结
 本文用一组表达力足够的基函数把上下文相关的下层解 $y^\star(x,\xi)$ 参数化成 $W(x)\Phi(\xi)$，从而把难解的上下文随机双层优化（CSBO）化归为一个标准随机双层优化（SBO）问题，既摆脱了对条件采样 oracle 的依赖，又把 CSBO 的样本复杂度从 $\tilde O(\epsilon^{-4})$ 一举改进到与 SBO 持平的近最优 $\tilde O(\epsilon^{-3})$。

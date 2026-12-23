@@ -15,6 +15,9 @@ tags:
   - "优势重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Magnitude: Leveraging Direction of RLVR Updates for LLM Reasoning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/Hesse73/RLVR-Directions](https://github.com/Hesse73/RLVR-Directions)  
 **领域**: LLM 推理 / 强化学习 (RLVR)  
 **关键词**: RLVR, GRPO/DAPO, 更新方向, log-prob 差, 低概率 token, 测试时外推, 优势重加权  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/)  
 
 ## 一句话总结
 本文指出过去分析 RLVR 只看更新「幅度」(熵、KL)，而真正的关键是更新「方向」——用带符号的逐 token 对数概率差 $\Delta\log p$ 就能精准定位稀疏但决定推理的 token，并据此提出测试时外推与训练时低概率 token 重加权两种即插即用的增强方法。

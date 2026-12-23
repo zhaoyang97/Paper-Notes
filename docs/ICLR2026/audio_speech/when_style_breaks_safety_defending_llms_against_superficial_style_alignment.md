@@ -13,13 +13,17 @@ tags:
   - "安全防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Style Breaks Safety: Defending LLMs Against Superficial Style Alignment
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.07452](https://arxiv.org/abs/2506.07452)  
 **代码**: [https://github.com/xiaoyuxin1002/SafeStyle](https://github.com/xiaoyuxin1002/SafeStyle)  
 **领域**: 音频语音  
-**关键词**: LLM安全, 越狱攻击, 风格对齐, ASR膨胀, 安全防御
+**关键词**: LLM安全, 越狱攻击, 风格对齐, ASR膨胀, 安全防御  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/](https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/)  
 
 ## 一句话总结
 发现 LLM 越狱 benchmark 中的 ASR 被语义无关的风格模式（如"创建列表"）人为膨胀，36 个 LLM 中几乎都存在此现象；表面风格对齐微调进一步加剧此风险；提出 SafeStyle——用风格增强的安全训练数据缓解风险。

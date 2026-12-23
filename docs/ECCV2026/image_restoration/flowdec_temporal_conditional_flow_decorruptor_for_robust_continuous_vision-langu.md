@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDec: Temporal Conditional Flow Decorruptor for Robust Continuous Vision-Language Navigation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22424](https://arxiv.org/abs/2606.22424)  
 **代码**: 无  
 **领域**: 具身智能 / 图像恢复  
-**关键词**: 视觉语言导航, 图像去损坏, 条件流匹配, 时序一致性, 具身智能
+**关键词**: 视觉语言导航, 图像去损坏, 条件流匹配, 时序一致性, 具身智能  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/](https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/)  
 
 ## 一句话总结
 FlowDec 提出一种基于条件流匹配的图像去损坏框架，通过混合时序条件策略和动作质心引导过滤，在不修改 VLN 导航骨架的前提下增强其对多种视觉损坏的鲁棒性，在 R2R-CE 和 RxR-CE 上相对导航成功率分别提升 25.33% 和 9.38%，推理速度比扩散类 TTA 方法快 3-8 倍。

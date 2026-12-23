@@ -13,13 +13,17 @@ tags:
   - "语言知识催化假说"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Graph Representations of Logical Forms for Language Modeling
 
 **会议**: ACL 2025  
 **arXiv**: [2505.14523](https://arxiv.org/abs/2505.14523)  
 **代码**: [https://github.com/mjs227/GFoLDS](https://github.com/mjs227/GFoLDS)  
 **领域**: LLM/NLP  
-**关键词**: 图Transformer, 逻辑形式, DMRS, 语言模型预训练, 语言知识催化假说
+**关键词**: 图Transformer, 逻辑形式, DMRS, 语言模型预训练, 语言知识催化假说  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/](https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "实时解说"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamingVLM: Real-Time Understanding for Infinite Video Streams
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mit-han-lab/streaming-vlm  
 **领域**: 多模态VLM / 流式视频理解  
 **关键词**: 流式VLM, 无限视频, KV缓存, 连续RoPE, 实时解说  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/](https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/)  
 
 ## 一句话总结
 StreamingVLM 用“训练时重叠短片段、推理时复用紧凑 KV cache”的统一框架，让 7B 级 VLM 能在数小时视频流上保持低延迟、长程记忆和逐秒级实时解说能力。

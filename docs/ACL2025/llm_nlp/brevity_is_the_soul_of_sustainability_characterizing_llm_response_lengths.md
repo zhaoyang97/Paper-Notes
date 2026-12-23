@@ -13,13 +13,17 @@ tags:
   - "绿色AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brevity is the soul of sustainability: Characterizing LLM response lengths
 
 **会议**: ACL 2025  
 **arXiv**: [2506.08686](https://arxiv.org/abs/2506.08686)  
 **代码**: [https://github.com/sohampoddar26/LLM-brevity](https://github.com/sohampoddar26/LLM-brevity)  
 **领域**: LLM / 效率与可持续性  
-**关键词**: 响应长度, 能源效率, 提示工程, 输出压缩, 绿色AI
+**关键词**: 响应长度, 能源效率, 提示工程, 输出压缩, 绿色AI  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/](https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/)  
 
 ## 一句话总结
 系统研究 12 个 LLM 在 5 个数据集上的响应长度行为，发现 LLM 普遍生成远超必要的冗长回复（核心答案仅占 42%），并提出多种提示策略将响应长度缩短 25-88%、推理能耗降低 25-60%，同时保持甚至提升 ROUGE-L F1 质量。

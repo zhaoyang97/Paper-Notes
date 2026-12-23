@@ -15,13 +15,17 @@ tags:
   - "深度搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Parallel Tree Search for Efficient LLM Reasoning
 
 **会议**: ACL 2025  
 **arXiv**: [2502.16235](https://arxiv.org/abs/2502.16235)  
 **代码**: 未公开  
 **领域**: LLM/NLP  
-**关键词**: 思维树, 树搜索, 并行推理, MCTS, LLM推理加速, 早停机制, 深度搜索
+**关键词**: 思维树, 树搜索, 并行推理, MCTS, LLM推理加速, 早停机制, 深度搜索  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/](https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/)  
 
 ## 一句话总结
 

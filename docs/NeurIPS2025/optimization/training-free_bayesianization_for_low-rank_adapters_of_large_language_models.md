@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Bayesianization for Low-Rank Adapters of Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.05723](https://arxiv.org/abs/2412.05723)  
 **代码**: [https://github.com/Wang-ML-Lab/bayesian-peft](https://github.com/Wang-ML-Lab/bayesian-peft)  
 **领域**: 优化  
-**关键词**: Bayesian inference, LoRA, uncertainty estimation, LLM, training-free
+**关键词**: Bayesian inference, LoRA, uncertainty estimation, LLM, training-free  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/)  
 
 ## 一句话总结
 

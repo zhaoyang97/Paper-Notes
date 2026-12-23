@@ -15,6 +15,9 @@ tags:
   - "多态蛋白"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-state Protein Sequence Design with DynamicMPNN
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 计算生物学 / 蛋白质设计（逆折叠）  
 **关键词**: 多构象设计, 逆折叠, ProteinMPNN, 几何深度学习, GVP-GNN, AlphaFold3, 多态蛋白  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/](https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/)  
 
 ## 一句话总结
 DynamicMPNN 是首个"显式"多态逆折叠模型，直接学习一条序列对多个构象的联合条件分布 $p(Y|X_1,\dots,X_m)$，在多态蛋白基准上把 ProteinMPNN 的序列恢复率提高 12%、decoy-归一化 RMSD 自洽性提高 31%。

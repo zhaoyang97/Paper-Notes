@@ -13,6 +13,9 @@ tags:
   - "宽度外推"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\mu$LO: Compute-Efficient Meta-Generalization of Learned Optimizers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/bentherien/mu_learned_optimization](https://github.com/bentherien/mu_learned_optimization)  
 **领域**: 优化 / 学习优化器 / 元学习  
 **关键词**: 学习优化器(Learned Optimizer)、最大更新参数化($\mu$P)、元泛化、超参数迁移、宽度外推  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/](https://papernotes.org/ICLR2026/optimization/mulo_compute-efficient_meta-generalization_of_learned_optimizers/)  
 
 ## 一句话总结
 本文为两种 SOTA 学习优化器（small_fc_lopt 与 VeLO）推导了最大更新参数化（$\mu$P），并配上一套低成本的"多宽度单任务"元训练配方，使得只在小 MLP 上元训练的优化器，能在零额外算力开销下泛化到远超训练规模的更宽、更深、训练更久的未见任务。

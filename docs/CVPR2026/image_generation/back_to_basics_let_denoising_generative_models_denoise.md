@@ -13,6 +13,9 @@ tags:
   - "高维去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Basics: Let Denoising Generative Models Denoise
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: x-prediction, 流形假设, 像素空间扩散, Vision Transformer, 高维去噪  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/](https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/)  
 
 ## 一句话总结
 作者（Tianhong Li、Kaiming He）指出今天的扩散模型其实不"去噪"——它们预测的是噪声 $\epsilon$ 或速度 $v$ 这些"离流形"的量；本文回到第一性原理，让网络直接预测干净图像 $x$，于是一个朴素的 ViT 直接吃大 patch 像素（无 tokenizer、无预训练、无额外 loss）就能在 ImageNet 256/512/1024 上做出有竞争力的生成（JiT-G/16 256 分辨率 FID 1.82），而同样网络用 $\epsilon$/$v$-prediction 会灾难性崩溃。

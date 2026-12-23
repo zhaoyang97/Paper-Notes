@@ -13,13 +13,17 @@ tags:
   - "功能统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni3DL: Unified Model for 3D and Language Understanding
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.03026](https://arxiv.org/abs/2312.03026)  
 **代码**: [https://uni3dl.github.io/](https://uni3dl.github.io/)  
 **领域**: 多模态VLM / 3D视觉  
-**关键词**: 3D视觉-语言统一模型, 点云理解, Query Transformer, 多任务学习, 功能统一
+**关键词**: 3D视觉-语言统一模型, 点云理解, Query Transformer, 多任务学习, 功能统一  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/](https://papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)  
 
 ## 一句话总结
 

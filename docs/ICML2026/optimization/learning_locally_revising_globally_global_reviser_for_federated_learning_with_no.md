@@ -13,6 +13,9 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Locally, Revising Globally: Global Reviser for Federated Learning with Noisy Labels
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/cs-yuxintian/FedGR-ICML26 (有)  
 **领域**: 联邦学习 / 噪声标签学习 / 优化  
 **关键词**: 联邦学习, 标签噪声, EMA 蒸馏, GMM 样本筛选, 隐私保护  
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/](https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/)  
 
 ## 一句话总结
 本文观察到 FL 的全局模型对噪声标签存在"延迟记忆"现象（CIFAR-10 上记忆率 ≤30%，显著低于集中式训练），据此提出 FedGR——用服务器端 GMM 在所有客户端聚合损失代理上联合筛选并估计每个客户端的噪声比例，再用全局参数定期"修正"本地 EMA 教师以做蒸馏，并加入全局-本地表征一致性正则。三模块协同，在双重异质 (label noise × non-IID) 设定下相比 8 个 SOTA 基线在 CIFAR-10/100 + Clothing1M 上稳定取得显著增益。

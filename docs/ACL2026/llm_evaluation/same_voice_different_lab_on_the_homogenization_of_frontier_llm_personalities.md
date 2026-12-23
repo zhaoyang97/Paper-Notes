@@ -13,13 +13,17 @@ tags:
   - "用户体验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Voice, Different Lab: On the Homogenization of Frontier LLM Personalities
 
 **会议**: ACL2026  
 **arXiv**: [2605.02897](https://arxiv.org/abs/2605.02897)  
 **代码**: https://github.com/p3rciv3l/character_elicitation  
 **领域**: LLM 评测 / 人机交互 / 模型人格  
-**关键词**: LLM personality、trait ELO、人格同质化、character training、用户体验
+**关键词**: LLM personality、trait ELO、人格同质化、character training、用户体验  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/](https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/)  
 
 ## 一句话总结
 本文用 144 个性格 trait 的外部 ELO 偏好评测发现，九个前沿 LLM 虽来自不同实验室，却普遍收敛到 structured、systematic、precise 等“Assistant-like”人格，而差异主要集中在 poetic、playful 等中位风格特征上。

@@ -13,13 +13,17 @@ tags:
   - "边缘AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixRI: Mixing Features of Reference Images for Novel Object Pose Estimation
 
 **会议**: ICCV 2025  
 **arXiv**: [2601.06883](https://arxiv.org/abs/2601.06883)  
 **代码**: [项目主页](https://npucvr.github.io/MixRI/)  
 **领域**: 人体理解  
-**关键词**: 新物体位姿估计, 特征匹配, 多视角融合, 轻量级网络, 边缘AI
+**关键词**: 新物体位姿估计, 特征匹配, 多视角融合, 轻量级网络, 边缘AI  
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/](https://papernotes.org/ICCV2025/human_understanding/mixri_mixing_features_of_reference_images_for_novel_object_pose_estimation/)  
 
 ## 一句话总结
 

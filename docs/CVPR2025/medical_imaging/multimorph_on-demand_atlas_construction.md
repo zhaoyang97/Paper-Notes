@@ -13,13 +13,17 @@ tags:
   - "脑MRI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiMorph: On-demand Atlas Construction
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.00247](https://arxiv.org/abs/2504.00247)  
 **代码**: [https://github.com/mabulnaga/multimorph](https://github.com/mabulnaga/multimorph)  
 **领域**: 医学影像/脑图谱构建  
-**关键词**: atlas construction, 群组配准, 前馈网络, 合成数据, 脑MRI
+**关键词**: atlas construction, 群组配准, 前馈网络, 合成数据, 脑MRI  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/](https://papernotes.org/CVPR2025/medical_imaging/multimorph_on-demand_atlas_construction/)  
 
 ## 一句话总结
 

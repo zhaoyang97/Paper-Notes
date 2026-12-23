@@ -13,13 +13,17 @@ tags:
   - "快速适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capturing Individual Human Preferences with Reward Features
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.17338](https://arxiv.org/abs/2503.17338)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: 奖励建模, 个性化偏好, 特征分解, 多评价者学习, 快速适应
+**关键词**: 奖励建模, 个性化偏好, 特征分解, 多评价者学习, 快速适应  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/](https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/)  
 
 ## 一句话总结
 提出奖励特征模型（RFM）：学习共享奖励特征 $\phi_\theta(x,y)$，每个用户通过线性权重 $\mathbf{w}_h$ 组合这些特征得到个性化奖励 $r_h = \langle \phi_\theta, \mathbf{w}_h \rangle$，并首次给出多评价者偏好学习的PAC泛化界，证明增加评价者数 $m$ 比增加每人样本数 $n$ 更有效，仅30个样本即可快速适应新用户。

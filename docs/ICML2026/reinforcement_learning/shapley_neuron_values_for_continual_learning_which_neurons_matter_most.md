@@ -13,13 +13,17 @@ tags:
   - "Buffer-Free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shapley Neuron Values for Continual Learning: Which Neurons Matter Most?
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15877](https://arxiv.org/abs/2605.15877)  
 **代码**: GitHub（论文正文标注有 "GitHub Code" 链接，URL 待补）  
 **领域**: 可解释性 / 持续学习 / Shapley Value 神经元归因  
-**关键词**: 持续学习、Shapley 值、神经元重要度、灾难性遗忘、Buffer-Free
+**关键词**: 持续学习、Shapley 值、神经元重要度、灾难性遗忘、Buffer-Free  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/](https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/)  
 
 ## 一句话总结
 作者把合作博弈论里的 Shapley 值搬到卷积神经网络的"滤波器"级别，用 Monte Carlo + 截断 + 多臂老虎机三重近似估计每个 Neuron 的连续重要度排名，然后冻结 Top-$r\%$ 的"专家"Neuron、留下其余继续可塑训练，从而在不存储样本、不扩展架构的前提下把 ImageNet-1k 上类增量学习的精度比第二名 buffer-free 方法再提升 $+2.88\%$、任务增量提升 $+6.46\%$。

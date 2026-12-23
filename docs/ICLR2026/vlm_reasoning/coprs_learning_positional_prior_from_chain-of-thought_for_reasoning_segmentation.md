@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoPRS: Learning Positional Prior from Chain-of-Thought for Reasoning Segmentation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fcsop01h40](https://openreview.net/forum?id=Fcsop01h40)  
 **代码**: https://github.com/ZhenyuLU-Heliodore/CoPRS  
 **领域**: 多模态VLM / 推理分割  
-**关键词**: 推理分割、思维链、位置先验、热力图、GRPO
+**关键词**: 推理分割、思维链、位置先验、热力图、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/](https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/)  
 
 ## 一句话总结
 CoPRS 让多模态大模型先用思维链推理、再吐出一个「聚焦 token」，把它转成一张稠密可微的热力图当作位置先验，再用一个轻量解码器把先验细化成分割掩码，从而在 RefCOCO 系列和 ReasonSeg 上做到推理与分割可解释地对齐，并刷出 SOTA。

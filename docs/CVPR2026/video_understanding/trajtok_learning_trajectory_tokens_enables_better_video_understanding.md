@@ -15,13 +15,17 @@ tags:
   - "目标轨迹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajTok: Learning Trajectory Tokens Enhances Video Understanding
 
 **会议**: CVPR2026  
 **arXiv**: [2602.22779](https://arxiv.org/abs/2602.22779)  
 **代码**: 待确认  
 **领域**: 视频分割 / 视频理解  
-**关键词**: 视频 tokenization, 轨迹 token, 端到端分割, 视频 CLIP, VLM 连接器, token 压缩, 目标轨迹
+**关键词**: 视频 tokenization, 轨迹 token, 端到端分割, 视频 CLIP, VLM 连接器, token 压缩, 目标轨迹  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/)  
 
 ## 一句话总结
 

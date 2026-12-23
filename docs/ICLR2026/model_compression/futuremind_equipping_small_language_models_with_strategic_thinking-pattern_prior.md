@@ -13,13 +13,17 @@ tags:
   - "模块化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureMind: Equipping Small Language Models with Strategic Thinking-Pattern Priors via Adaptive Knowledge Distillation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01222](https://arxiv.org/abs/2602.01222)  
 **代码**: 无  
 **领域**: 知识蒸馏/RAG  
-**关键词**: 小语言模型, 思维模式蒸馏, 检索策略, 多跳问答, 模块化推理
+**关键词**: 小语言模型, 思维模式蒸馏, 检索策略, 多跳问答, 模块化推理  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/](https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/)  
 
 ## 一句话总结
 提出FutureMind无训练框架，将LLM的结构化推理和检索策略蒸馏为可复用的思维模式先验，通过四阶段pipeline（问题分析→逻辑推理→策略规划→检索指导）和三种检索范式，使SLM在多跳QA上达到SOTA。

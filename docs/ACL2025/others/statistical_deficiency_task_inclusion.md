@@ -13,6 +13,9 @@ tags:
   - "Mutual Information"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Deficiency for Task Inclusion Estimation
 
 **会议**: ACL 2025 (Long Paper, acl-long.18)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 任务关系建模 / 信息论 / NLP Pipeline  
 **关键词**: Task Inclusion, Statistical Deficiency, Information Sufficiency, Task Relationship, NLP Pipeline, Mutual Information  
+**网页版**: [https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/](https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/)  
 
 ## 一句话总结
 基于统计缺陷性（statistical deficiency）理论，提出一种理论驱动的任务包含关系（task inclusion）定义与度量框架，以信息充分性（information sufficiency, IS）作为可计算代理指标，通过比较微调模型的中间层表征来估计任务间的包含程度，并在合成数据和真实NLP任务上成功重建了经典NLP pipeline的层次关系。

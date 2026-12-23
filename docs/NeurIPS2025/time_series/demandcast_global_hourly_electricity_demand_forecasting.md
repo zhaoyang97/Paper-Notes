@@ -13,13 +13,17 @@ tags:
   - "归一化目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DemandCast: Global hourly electricity demand forecasting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08000](https://arxiv.org/abs/2510.08000)  
 **代码**: [GitHub](https://github.com/open-energy-transition/demandcast)  
 **领域**: 时间序列预测 / 能源  
-**关键词**: 电力需求预测, XGBoost, 全球尺度, ERA5 气象, 归一化目标
+**关键词**: 电力需求预测, XGBoost, 全球尺度, ERA5 气象, 归一化目标  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/](https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/)  
 
 ## 一句话总结
 

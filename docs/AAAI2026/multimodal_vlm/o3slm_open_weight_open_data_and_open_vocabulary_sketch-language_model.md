@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # O3SLM: Open Weight, Open Data, and Open Vocabulary Sketch-Language Model
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14368](https://arxiv.org/abs/2511.14368)  
 **代码**: [项目主页](https://vcl-iisc.github.io/O3SLM/)  
 **领域**: 多模态VLM  
-**关键词**: 草图理解, 大视觉语言模型, 草图-图像-文本对齐, 开放词汇, 指令微调
+**关键词**: 草图理解, 大视觉语言模型, 草图-图像-文本对齐, 开放词汇, 指令微调  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/](https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/)  
 
 ## 一句话总结
 本文构建了大规模草图-图像-指令三元组数据集SketchVCL（包含600K预训练 + 215K微调数据），并训练了O3SLM——首个能够流畅理解手绘草图并完成检测、计数、检索和VQA四大任务的开源大视觉语言模型，在所有任务上大幅超越现有LVLM。

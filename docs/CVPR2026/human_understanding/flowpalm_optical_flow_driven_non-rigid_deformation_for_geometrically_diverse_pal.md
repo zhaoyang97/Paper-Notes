@@ -13,6 +13,9 @@ tags:
   - "身份一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowPalm: Optical Flow Driven Non-Rigid Deformation for Geometrically Diverse Palmprint Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://yuchenzou.github.io/FlowPalm/ (项目主页)  
 **领域**: 人体理解 / 生物特征识别 / 扩散模型  
 **关键词**: 掌纹生成, 光流, 非刚性形变, 扩散模型, 身份一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/](https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/)  
 
 ## 一句话总结
 FlowPalm 用 RAFT 光流从真实掌纹对里统计出非刚性形变场、过滤成"形变库"，再在扩散采样里分三阶段把形变注入主线（crease warp）和纹理（warped noise），生成几何多样且身份一致的合成掌纹——只用合成数据训练的识别模型（85.20% TAR）反超真实数据（73.59%）。

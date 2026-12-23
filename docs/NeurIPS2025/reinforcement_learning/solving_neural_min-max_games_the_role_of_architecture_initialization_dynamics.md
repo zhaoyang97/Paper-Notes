@@ -13,13 +13,17 @@ tags:
   - "AltGDA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Neural Min-Max Games: The Role of Architecture, Initialization & Dynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00389](https://arxiv.org/abs/2512.00389)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 神经网络博弈, Min-Max优化, 过参数化, 隐凸性, AltGDA
+**关键词**: 神经网络博弈, Min-Max优化, 过参数化, 隐凸性, AltGDA  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/](https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_neural_min-max_games_the_role_of_architecture_initialization_dynamics/)  
 
 ## 一句话总结
 

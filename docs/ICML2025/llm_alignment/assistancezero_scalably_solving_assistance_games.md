@@ -15,13 +15,17 @@ tags:
   - "POMDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssistanceZero: Scalably Solving Assistance Games
 
 **会议**: ICML 2025  
 **arXiv**: [2504.07091](https://arxiv.org/abs/2504.07091)  
 **代码**: [https://github.com/cassidylaidlaw/minecraft-building-assistance-game](https://github.com/cassidylaidlaw/minecraft-building-assistance-game)  
 **领域**: 对齐RLHF  
-**关键词**: assistance game, AlphaZero, MCTS, human modeling, Minecraft, cooperative AI, POMDP
+**关键词**: assistance game, AlphaZero, MCTS, human modeling, Minecraft, cooperative AI, POMDP  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/](https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/)  
 
 ## 一句话总结
 

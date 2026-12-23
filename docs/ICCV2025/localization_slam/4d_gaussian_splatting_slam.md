@@ -13,13 +13,17 @@ tags:
   - "RGB-D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D Gaussian Splatting SLAM
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.16710](https://arxiv.org/abs/2503.16710)  
 **代码**: [https://github.com/yanyan-li/4DGS-SLAM](https://github.com/yanyan-li/4DGS-SLAM)  
 **领域**: 几何匹配与定位  
-**关键词**: 4D高斯, 动态场景SLAM, 光流渲染, 稀疏控制点, RGB-D
+**关键词**: 4D高斯, 动态场景SLAM, 光流渲染, 稀疏控制点, RGB-D  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/](https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/)  
 
 ## 一句话总结
 提出首个完整的4D Gaussian Splatting SLAM系统，在动态场景中同时进行相机位姿跟踪和4D高斯辐射场重建——将高斯原语分为静态/动态集合，通过稀疏控制点+MLP建模动态物体运动，并创新性地设计2D光流图渲染算法来监督动态高斯的运动学习。

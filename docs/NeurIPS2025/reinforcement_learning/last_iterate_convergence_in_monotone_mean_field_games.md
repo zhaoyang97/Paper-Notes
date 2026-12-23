@@ -13,6 +13,9 @@ tags:
   - "monotone games"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Last Iterate Convergence in Monotone Mean Field Games
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习  
 **关键词**: mean field games, last iterate convergence, proximal point, mirror descent, monotone games  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/](https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/)  
 
 ## 一句话总结
 在非严格单调平均场博弈(MFG)中，提出基于 KL 散度的近端点(PP)方法实现渐近最后迭代收敛(LIC)，并证明正则化镜像下降(RMD)以指数速率收敛到正则化均衡，两者结合的 APP 算法在标准基准上可靠收敛到非正则化均衡。

@@ -13,13 +13,17 @@ tags:
   - "KV缓存压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Twilight: Adaptive Attention Sparsity with Hierarchical Top-p Pruning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.02770](https://arxiv.org/abs/2502.02770)  
 **代码**: [https://github.com/tsinghua-ideal/Twilight](https://github.com/tsinghua-ideal/Twilight)  
 **领域**: 模型压缩  
-**关键词**: 注意力稀疏, 自适应预算, Top-p采样, 长上下文加速, KV缓存压缩
+**关键词**: 注意力稀疏, 自适应预算, Top-p采样, 长上下文加速, KV缓存压缩  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/](https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/)  
 
 ## 一句话总结
 提出 Twilight，借鉴 top-p 采样（nucleus sampling）的思想替代固定预算 top-k 做注意力稀疏——动态选择注意力权重累积达 p% 的最少 Token，自适应不同注意力头的分布特征，在保持精度的同时比 SOTA 稀疏注意力再提速 1.4x。

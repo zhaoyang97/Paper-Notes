@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel
 
 **会议**: ACL 2025  
 **arXiv**: [2406.02536](https://arxiv.org/abs/2406.02536)  
 **代码**: [https://aka.ms/PositionalHidden](https://aka.ms/PositionalHidden)  
 **领域**: LLM/NLP  
-**关键词**: position bias, lost in the middle, hidden states, positional channel, attention
+**关键词**: position bias, lost in the middle, hidden states, positional channel, attention  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/](https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/)  
 
 ## 一句话总结
 发现 LLM 隐状态中存在编码绝对位置信息的特定通道（positional hidden states），通过缩放这单一通道即可缓解"lost in the middle"位置偏差，在多文档 QA 基准上提升高达 15.2%，且不影响模型其他能力。

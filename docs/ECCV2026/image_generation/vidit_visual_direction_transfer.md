@@ -13,13 +13,17 @@ tags:
   - "解耦属性控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViDiT：从图像编辑对中学习可迁移的连续视觉方向
 
 **会议**: ECCV 2026  
 **arXiv**: [2403.19645](https://arxiv.org/abs/2403.19645)  
 **代码**: 有（项目页 [http://vidit-edit.github.io](http://vidit-edit.github.io)）  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 扩散模型编辑、方向迁移、连续编辑方向、零样本编辑、解耦属性控制
+**关键词**: 扩散模型编辑、方向迁移、连续编辑方向、零样本编辑、解耦属性控制  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 

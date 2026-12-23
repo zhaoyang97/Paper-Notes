@@ -13,13 +13,17 @@ tags:
   - "推荐系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content Fuzzing for Escaping Information Cocoons on Social Media
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05461](https://arxiv.org/abs/2604.05461)  
 **代码**: 无  
 **领域**: 社交计算 / 对抗学习  
-**关键词**: 信息茧房, 立场检测, 模糊测试, 内容改写, 推荐系统
+**关键词**: 信息茧房, 立场检测, 模糊测试, 内容改写, 推荐系统  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/](https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/)  
 
 ## 一句话总结
 提出 ContentFuzz，一个从内容创作者视角出发的置信度引导模糊测试框架，通过 LLM 改写帖子使其在保持人类解读含义不变的前提下改变机器推断的立场标签，从而突破社交媒体信息茧房。

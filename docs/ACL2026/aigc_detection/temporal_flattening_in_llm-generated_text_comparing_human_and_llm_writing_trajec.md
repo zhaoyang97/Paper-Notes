@@ -13,13 +13,17 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Flattening in LLM-Generated Text: Comparing Human and LLM Writing Trajectories
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12097](https://arxiv.org/abs/2604.12097)  
 **代码**: [GitHub](https://github.com/yjkim717/Cognitive-Emotional-Trajectories)  
 **领域**: AIGC检测  
-**关键词**: 时间扁平化, LLM生成文本检测, 纵向写作分析, 认知情感特征, 合成数据
+**关键词**: 时间扁平化, LLM生成文本检测, 纵向写作分析, 认知情感特征, 合成数据  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/](https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/)  
 
 ## 一句话总结
 

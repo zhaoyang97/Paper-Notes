@@ -13,6 +13,9 @@ tags:
   - "轻量训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BézierFlow: Learning Bézier Stochastic Interpolant Schedulers for Few-Step Generation
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://bezierflow.github.io  
 **代码**: 待确认  
 **领域**: 扩散模型 / 少步生成  
-**关键词**: 少步采样, 随机插值, 贝塞尔曲线, 调度器学习, 轻量训练
+**关键词**: 少步采样, 随机插值, 贝塞尔曲线, 调度器学习, 轻量训练  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/](https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/)  
 
 ## 一句话总结
 BézierFlow 把"少步生成要优化什么"从离散的 ODE 时间步换成连续的随机插值（SI）调度器，并用贝塞尔曲线的控制点来参数化这个调度器，只花 15 分钟轻量训练就让预训练扩散/流模型在 ≤10 步采样下 FID 提升 2–3 倍。

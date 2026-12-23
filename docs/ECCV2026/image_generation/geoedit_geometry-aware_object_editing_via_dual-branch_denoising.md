@@ -13,13 +13,17 @@ tags:
   - "单图物体操纵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoEdit: Geometry-Aware Object Editing via Dual-Branch Denoising
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30003](https://arxiv.org/abs/2606.30003)  
 **代码**: [https://github.com/Heey731/GeoEdit](https://github.com/Heey731/GeoEdit)  
 **领域**: 扩散模型 / 图像编辑 / 3D视觉  
-**关键词**: 几何感知编辑, 双分支去噪, 方差齐性注入, 免训练, 单图物体操纵
+**关键词**: 几何感知编辑, 双分支去噪, 方差齐性注入, 免训练, 单图物体操纵  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/](https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/)  
 
 ## 一句话总结
 GeoEdit 用一条免训练的「抬升-操纵-渲染-去噪」流水线，先把单张照片解耦重建到 3D、按用户指定的 3D 变换（平移/旋转/缩放）渲染出一张几何对齐的粗代理图，再用「双分支去噪」在去噪窗口内以方差齐性的方式把 3D 约束只注入前景、让背景自由生成，从而在遵守透视/遮挡等物理约束的同时兼顾前景刚性与背景真实感。

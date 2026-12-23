@@ -12,13 +12,17 @@ tags:
   - "不确定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond In-Domain Detection: SpikeScore for Cross-Domain Hallucination Detection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Y16qXOaylp](https://openreview.net/forum?id=Y16qXOaylp)  
 **代码**: 待确认  
 **领域**: 幻觉检测 / LLM 可靠性  
-**关键词**: 幻觉检测, 跨域泛化, 多轮自对话, 二阶差分, 不确定性
+**关键词**: 幻觉检测, 跨域泛化, 多轮自对话, 二阶差分, 不确定性  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/](https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/)  
 
 ## 一句话总结
 作者发现「由幻觉答案引出的多轮自对话，其不确定性分数会出现远比真实答案剧烈的尖峰抖动」，于是把这种抖动量化成 **SpikeScore**（分数序列的最大二阶差分），用一个阈值就能做到只在单个领域训练、却能跨多个领域稳定检测幻觉，在四个 LLM、六个 benchmark 上的跨域 AUROC 全面超过 PRISM、ICR Probe 等专门的跨域方法。

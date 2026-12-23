@@ -13,6 +13,9 @@ tags:
   - "静态排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How NOT to benchmark your SITE metric: Beyond Static Leaderboards and Towards Realistic Evaluation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 随补充材料提供（含复现脚本与 Jupyter notebook）  
 **领域**: 迁移性评估 / 模型选择 / 基准方法学  
 **关键词**: 可迁移性估计, SITE, 模型选择, 基准批判, 加权 Kendall's Tau, 静态排序  
+**网页版**: [https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/](https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/)  
 
 ## 一句话总结
 本文用实证方法揭穿了"源无关可迁移性估计（SITE）"领域所依赖的标准基准的三大根本缺陷——不真实的模型空间、被静态排序就能刷爆的榜单、以及与真实精度差无关的分数刻度——并证明一个完全不看数据的静态启发式排序就能碾压所有精巧的 SITE 指标，进而给出构建更真实基准的最佳实践与一套新基准。

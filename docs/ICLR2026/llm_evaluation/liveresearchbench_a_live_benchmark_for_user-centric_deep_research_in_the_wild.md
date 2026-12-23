@@ -13,6 +13,9 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SalesforceAIResearch/LiveResearchBench](https://github.com/SalesforceAIResearch/LiveResearchBench)  
 **领域**: LLM 评测 / Deep Research / Agentic Benchmark  
 **关键词**: deep research, live benchmark, long-form report, citation grounding, LLM-as-a-judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/](https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/)  
 
 ## 一句话总结
 LiveResearchBench 用 100 道专家精修、带 checklist 的"动态实时网络检索"任务，配上拆成六个维度、各用专属评测协议的 DeepEval 评测套件，第一次把单 agent / 多 agent 深度研究系统放在统一、不可作弊、与人类高度对齐的标尺上比较，揭示出当前系统"会搜集不会深析、引用错漏频发"的系统性短板。

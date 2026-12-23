@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Multimodal LLMs via Reward-guided Decoding
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.11616](https://arxiv.org/abs/2508.11616)  
 **代码**: 无  
 **领域**: 多模态VLM / 幻觉缓解 / 推理时对齐  
-**关键词**: reward-guided decoding, hallucination mitigation, visual grounding, controllable generation, multimodal reward model
+**关键词**: reward-guided decoding, hallucination mitigation, visual grounding, controllable generation, multimodal reward model  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/](https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/)  
 
 ## 一句话总结
 提出MRGD（Multimodal Reward-Guided Decoding），通过训练一个基于PaliGemma的物体幻觉奖励模型和一个基于OWLv2的物体召回奖励模型，在MLLM推理时通过线性加权组合两个奖励来逐句搜索最优候选输出，在CHAIR上将LLaVA-1.5的CHAIRi从15.05降至4.53（降70%）且支持精度-召回率的动态可控权衡。

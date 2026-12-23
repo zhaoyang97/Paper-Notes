@@ -13,13 +13,17 @@ tags:
   - "模型降阶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of In-Training Compression of State Space Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LtzmeSMBTW](https://openreview.net/forum?id=LtzmeSMBTW)  
 **代码**: https://github.com/camail-official/compressm  
 **领域**: 模型压缩  
-**关键词**: 状态空间模型, 平衡截断, Hankel奇异值, 训练中压缩, 模型降阶
+**关键词**: 状态空间模型, 平衡截断, Hankel奇异值, 训练中压缩, 模型降阶  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/](https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/)  
 
 ## 一句话总结
 本文提出 COMPRESSM，把控制论里的「平衡截断 + Hankel 奇异值分析」搬到 SSM 的训练过程中，在训练早期就识别并砍掉对输入输出贡献低的状态维度，让模型「从大开始、训练中变小」，既加速训练又保留了直接训小模型会丢掉的关键结构。

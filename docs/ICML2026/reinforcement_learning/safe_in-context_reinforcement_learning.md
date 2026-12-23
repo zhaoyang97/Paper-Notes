@@ -13,13 +13,17 @@ tags:
   - "cost-to-go"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe In-Context Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2509.25582](https://arxiv.org/abs/2509.25582)  
 **代码**: 暂未公开  
 **领域**: 强化学习 / 安全RL / In-context Learning  
-**关键词**: 安全RL, In-context RL, CMDP, exact penalty, cost-to-go
+**关键词**: 安全RL, In-context RL, CMDP, exact penalty, cost-to-go  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/)  
 
 ## 一句话总结
 本文首次把"安全约束"引入 in-context 强化学习（ICRL），提出 SCARED：在预训练阶段用一个**单乘子 + 取正号 hinge** 的精确罚 Lagrangian 让 Transformer 策略学会在测试时**不更新任何参数**地依靠 cost-to-go 上下文做 CMDP 适应，在 OOD 网格 / MuJoCo / Velocity 基准上 reward 单调上升、cost 单调下降，并能随用户给的预算 $\delta$ 在保守与激进之间平滑切换。

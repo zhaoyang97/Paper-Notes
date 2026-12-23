@@ -13,6 +13,9 @@ tags:
   - "结构化检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASTRA: Adaptive Semantic Tree Reasoning Architecture for Complex Table Question Answering
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zjukg/ASTRA  
 **领域**: Reasoning  
 **关键词**: 复杂表格问答, 语义树, 表格序列化, 符号推理, 结构化检索  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/](https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/)  
 
 ## 一句话总结
 ASTRA 把复杂表格自适应重构为语义树，再用文本树导航和符号代码执行双模式推理回答问题，在 AIT-QA、SSTQA 和 HiTab 上分别达到 91.6%、81.9% 和 90.1% 准确率，超过强 LLM 和已有表格结构化方法。

@@ -13,13 +13,17 @@ tags:
   - "概念向量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Cylindrical Representation Hypothesis for Language Model Steering
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01844](https://arxiv.org/abs/2605.01844)  
 **代码**: https://github.com/mbzuai-nlp/CRH  
 **领域**: LLM/NLP / 表示几何 / 可解释性  
-**关键词**: Activation Steering、Linear Representation Hypothesis、表征几何、可控性、概念向量
+**关键词**: Activation Steering、Linear Representation Hypothesis、表征几何、可控性、概念向量  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/](https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/)  
 
 ## 一句话总结
 本文提出 Cylindrical Representation Hypothesis（CRH），在保留"概念线性"的前提下放弃 LRH 的正交性，证明概念向量的叠加会自然诱导出"轴 + 法平面 + 敏感扇区"的圆柱几何，从而首次几何化地解释了 activation steering 为什么在样本层面不可预测但在群体层面可观测。

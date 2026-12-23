@@ -12,13 +12,17 @@ tags:
   - "跨任务表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ObjEmbed: Towards Universal Multimodal Object Embeddings
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29118](https://arxiv.org/abs/2605.29118)  
 **代码**: 待确认  
 **领域**: 多模态 / 视觉语言 / 对象表示学习  
-**关键词**: 通用对象嵌入, 多模态学习, 对象检索, 跨任务表示
+**关键词**: 通用对象嵌入, 多模态学习, 对象检索, 跨任务表示  
+**网页版**: [https://papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/](https://papernotes.org/ICML2026/social_computing/objembed_towards_universal_multimodal_object_embeddings/)  
 
 ## 一句话总结
 ObjEmbed 训练一个**通用的对象嵌入模型**——通过结合检测、分割、检索、描述、分类等任务对齐多模态对象表示，在 OVD / OVS / Text2Image-Object / Open-Caption-Eval 等 11 项任务上单一嵌入超越或匹配任务特定 SOTA。

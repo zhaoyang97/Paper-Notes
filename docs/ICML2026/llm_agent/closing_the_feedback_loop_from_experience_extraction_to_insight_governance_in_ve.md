@@ -13,13 +13,17 @@ tags:
   - "非平稳环境"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.17591](https://arxiv.org/abs/2606.17591)  
 **代码**: 待确认  
 **领域**: LLM Agent / Agent Memory  
-**关键词**: 言语强化学习, 世界反馈, 知识治理, Agent 记忆, 非平稳环境
+**关键词**: 言语强化学习, 世界反馈, 知识治理, Agent 记忆, 非平稳环境  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/](https://papernotes.org/ICML2026/llm_agent/closing_the_feedback_loop_from_experience_extraction_to_insight_governance_in_ve/)  
 
 ## 一句话总结
 这篇论文指出训练自由的「言语强化学习」（不更新参数、把经验提炼成规则塞进上下文）在非平稳环境里有个被忽视的「保留-遗忘困境」，提出一套「规则 / 证据 / 技能」三层架构 + critic-proposer-curator 治理回环，让同一批积累的经验从「拉低到零样本基线以下」翻转成「方向准确率 +5.3pp、Sharpe 翻倍」。

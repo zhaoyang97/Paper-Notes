@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/m2sformer_multi-spectral_and_multi-scale_attention_with_edge-aware_difficulty_gu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/m2sformer_multi-spectral_and_multi-scale_attention_with_edge-aware_difficulty_gu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2SFormer: Multi-Spectral and Multi-Scale Attention with Edge-Aware Difficulty Guidance for Image Forgery Localization
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.20922](https://arxiv.org/abs/2506.20922)  
 **代码**: 无  
 **领域**: 图像篡改检测/图像生成  
-**关键词**: 图像篡改定位, 多光谱注意力, 多尺度注意力, 难度引导, Transformer
+**关键词**: 图像篡改定位, 多光谱注意力, 多尺度注意力, 难度引导, Transformer  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/m2sformer_multi-spectral_and_multi-scale_attention_with_edge-aware_difficulty_gu/](https://papernotes.org/ICCV2025/image_generation/m2sformer_multi-spectral_and_multi-scale_attention_with_edge-aware_difficulty_gu/)  
 
 ## 一句话总结
 

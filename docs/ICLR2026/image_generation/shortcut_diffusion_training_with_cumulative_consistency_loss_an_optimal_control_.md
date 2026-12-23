@@ -13,6 +13,9 @@ tags:
   - "最优控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/paribeshregmi/Shortcut-CSL  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: 少步生成、Shortcut Model、Flow Matching、累积一致性损失、最优控制  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/](https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/)  
 
 ## 一句话总结
 这篇论文把 shortcut diffusion 的少步生成训练解释为一个受控 flow-matching 过程，指出原始 self-consistency loss 只惩罚当前一步误差，进而提出沿轨迹累计未来错位的 Cumulative Self-Consistency Loss，在几乎相同训练预算下显著提升一到四步图像生成质量。

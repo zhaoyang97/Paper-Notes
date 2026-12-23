@@ -13,12 +13,16 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Models Have Thought Enough: Training Large Reasoning Models to Stop Overthinking
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/JinyiHan99/Just-Enough-Think/ (有)  
 **领域**: LLM推理  
-**关键词**: 高效推理, overthinking, 轨迹截断, 长度奖励, 强化学习
+**关键词**: 高效推理, overthinking, 轨迹截断, 长度奖励, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/](https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/)  
 
 ## 一句话总结
 针对大推理模型「想太多」的问题，本文提出 JET（Just-Enough Thinking）：在 RL rollout 阶段把模型自己生成的长推理链**渐进截断**并补一句 stop-thinking 提示，构造出与模型自身分布一致的短推理样本，再配一个「先对后短」的质量受控长度奖励，让模型学会在信息够用时主动停止思考——在 Olympiad 上用 1.5B 模型实现 +4.6% 准确率的同时把输出长度压掉 46.3%。

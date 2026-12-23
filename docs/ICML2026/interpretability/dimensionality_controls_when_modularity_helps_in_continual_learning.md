@@ -14,13 +14,17 @@ tags:
   - "稳定-可塑性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dimensionality Controls When Modularity Helps in Continual Learning
 
 **会议**: ICML2026  
 **arXiv**: [2606.17889](https://arxiv.org/abs/2606.17889)  
 **代码**: 待确认  
 **领域**: 可解释性 / 表示几何 / 持续学习  
-**关键词**: 持续学习, 灾难性遗忘, 组合性, 表示维度, 模块化, 稳定-可塑性
+**关键词**: 持续学习, 灾难性遗忘, 组合性, 表示维度, 模块化, 稳定-可塑性  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/](https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/)  
 
 ## 一句话总结
 这篇论文用一个 A→B→A 的序列学习范式系统比较"任务分块模块化循环网络"与"单网络"，发现模块化并非总有用——只有当初始化尺度 $\gamma$ 把表示压进**低维"rich"区**时，模块化才会带来更低的干扰，并自发组织出"相似任务子空间重叠、相异任务子空间正交"的渐变几何；在高维"lazy"区两种架构几乎没差别。

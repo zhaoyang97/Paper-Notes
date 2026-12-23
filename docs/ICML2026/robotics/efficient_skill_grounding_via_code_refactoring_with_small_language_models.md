@@ -13,13 +13,17 @@ tags:
   - "本体推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Skill Grounding via Code Refactoring with Small Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2606.07999](https://arxiv.org/abs/2606.07999)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 / 代码即策略  
-**关键词**: 技能落地, 代码重构, 小语言模型, 具身控制, 本体推理
+**关键词**: 技能落地, 代码重构, 小语言模型, 具身控制, 本体推理  
+**网页版**: [https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/](https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/)  
 
 ## 一句话总结
 RECENT 让机器人换一具身体（不同臂、不同夹爪）或换一个动态环境时，不再用大模型从零重写技能代码，而是把技能写成"语义意图与执行绑定分离"的可执行代码，再用一个 7B 小模型只对执行绑定那几行做局部重构（FIM 填空）——部署前用本体推理修身体差异、运行中用 in-situ 补丁修环境差异，从而在端侧用小模型就拿到接近 GPT-5.2-Codex 的成功率。

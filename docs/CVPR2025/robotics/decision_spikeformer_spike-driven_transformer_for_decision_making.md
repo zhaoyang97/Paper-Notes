@@ -13,13 +13,17 @@ tags:
   - "序列决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision SpikeFormer: Spike-Driven Transformer for Decision Making
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.03800](https://arxiv.org/abs/2504.03800)  
 **代码**: 项目主页提供（见论文）  
 **领域**: 强化学习 / 脉冲神经网络  
-**关键词**: 脉冲神经网络, 离线强化学习, Spike-driven Transformer, 能效AI, 序列决策
+**关键词**: 脉冲神经网络, 离线强化学习, Spike-driven Transformer, 能效AI, 序列决策  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/](https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/)  
 
 ## 一句话总结
 提出 DSFormer，首个用于离线强化学习的脉冲驱动 Transformer，设计了时序脉冲自注意力 (TSSA) 和位置脉冲自注意力 (PSSA) 来捕获 RL 中的时序/位置依赖，并引入渐进式阈值依赖批归一化 (PTBN) 解决归一化与脉冲特性的冲突，在 D4RL 基准上超越 ANN 对手且节省 78.4% 能耗。

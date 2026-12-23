@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEC-Diff: Noise-Robust Event–RAW Complementary Diffusion for Seeing Motion in Extreme Darkness
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20005](https://arxiv.org/abs/2603.20005)  
 **代码**: [https://github.com/jinghan-xu/NEC-Diff](https://github.com/jinghan-xu/NEC-Diff)  
 **领域**: 图像复原 / 低光照增强  
-**关键词**: 极暗成像, 事件相机, RAW图像, 协同去噪, 扩散模型
+**关键词**: 极暗成像, 事件相机, RAW图像, 协同去噪, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/](https://papernotes.org/CVPR2026/image_restoration/nec-diff_noise-robust_event-raw_complementary_diffusion_for_seeing_motion_in_ext/)  
 
 ## 一句话总结
 

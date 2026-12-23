@@ -13,13 +13,17 @@ tags:
   - "边端微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HO-SFL: Hybrid-Order Split Federated Learning with Backprop-Free Clients and Dimension-Free Aggregation
 
 **会议**: ICML 2026  
 **arXiv**: [2603.14773](https://arxiv.org/abs/2603.14773)  
 **代码**: 未公开  
 **领域**: 优化 / 联邦学习 / 分布式训练  
-**关键词**: 拆分联邦学习, 零阶优化, 反向传播免除, 维度无关聚合, 边端微调
+**关键词**: 拆分联邦学习, 零阶优化, 反向传播免除, 维度无关聚合, 边端微调  
+**网页版**: [https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/](https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/)  
 
 ## 一句话总结
 HO-SFL 通过拉格朗日变量提升把 split federated learning (SFL) 的客户端和服务端解耦——服务端继续做一阶反向传播 (BP)，客户端只做零阶 (ZO) 扰动前向，再借共享随机种子把每轮上行通信压到 $\mathcal{O}(P)$ 个标量，从而在端侧把大模型微调的显存降到推理级、收敛率仍可达 $\mathcal{O}(\sqrt{d_c/PT})$。

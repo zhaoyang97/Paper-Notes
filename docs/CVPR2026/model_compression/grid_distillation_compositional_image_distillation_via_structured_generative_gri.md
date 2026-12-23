@@ -13,13 +13,17 @@ tags:
   - "网格构图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grid Distillation: Compositional Image Distillation via Structured Generative Grids
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Das_Grid_Distillation_Compositional_Image_Distillation_via_Structured_Generative_Grids_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 数据集蒸馏 / 模型压缩  
-**关键词**: 数据集蒸馏, 子模优化, 谱分解, 扩散反演, 网格构图
+**关键词**: 数据集蒸馏, 子模优化, 谱分解, 扩散反演, 网格构图  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/](https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/)  
 
 ## 一句话总结
 Grid Distillation 把一整类图像压成"一张结构化网格图"：先用谱-子模优化（SSDIM）从 CLIP 嵌入里挑出既有覆盖度又多样、还贴合类流形几何的 $L^2$ 张代表图拼成网格并下采样，再用单步扩散反演（基于 SD Turbo）把下采样丢掉的高频细节补回来，最后用网格感知裁剪做训练增强——在 ImageWoof/ImageNette/ImageIDC/ImageNet-1K 上多个 IPC 设置全面超越现有数据集蒸馏方法，ImageWoof IPC=10 上 ResNet-18 达 65.5%（VLCP 仅 39.9%）。

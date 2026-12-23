@@ -14,6 +14,9 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Vision Language Model Chain-of-thought Reasoning
 
 **会议**: ACL 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/RifleZhang/LLaVA-Reasoner-DPO](https://github.com/RifleZhang/LLaVA-Reasoner-DPO)  
 **领域**: LLM推理  
 **关键词**: Chain-of-thought, CoT推理, 知识蒸馏, DPO, 强化学习, VLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/)  
 
 ## 一句话总结
 通过(1)从GPT-4o蒸馏193K多任务CoT推理数据进行SFT，(2)利用模型自生成的推理链构建正负样本对进行DPO强化学习，显著提升VLM的链式推理能力，CoT预测平均+11.7%，同时直接回答也提升+7.3%。

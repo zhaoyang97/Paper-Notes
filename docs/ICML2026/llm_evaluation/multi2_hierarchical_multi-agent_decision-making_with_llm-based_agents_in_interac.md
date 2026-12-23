@@ -13,13 +13,17 @@ tags:
   - "长时序交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi$^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03698](https://arxiv.org/abs/2606.03698)  
 **代码**: https://park-sangeun.github.io/Multi-Square/ (项目主页)  
 **领域**: LLM Agent / 多智能体 / 离线-在线 RL  
-**关键词**: 分层智能体, 目标漂移, 子目标规划, 离线到在线 RL, 长时序交互
+**关键词**: 分层智能体, 目标漂移, 子目标规划, 离线到在线 RL, 长时序交互  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/](https://papernotes.org/ICML2026/llm_evaluation/multi2_hierarchical_multi-agent_decision-making_with_llm-based_agents_in_interac/)  
 
 ## 一句话总结
 本文提出 Multi$^2$ 框架，把 LLM agent 的"规划"与"执行"显式拆成 System 1（SFT 训练的子目标规划器）和 System 2（offline-to-online RL 训练的原子动作执行器），通过角色专属 LoRA 适配器和带策略锚定/KL 正则的训练目标，在 ScienceWorld、ALFWorld、TextCraft 三个长时序交互环境中显著缓解了 objective drift 并提升了 token 效率。

@@ -13,13 +13,17 @@ tags:
   - "收敛速率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Algorithm Design via Nevanlinna-Pick Interpolation
 
 **会议**: NeurIPS 2025 (DynaFront Workshop)  
 **arXiv**: [2509.21416](https://arxiv.org/abs/2509.21416)  
 **代码**: 无  
 **领域**: 优化与控制  
-**关键词**: 算法自动设计, Nevanlinna-Pick 插值, 鲁棒控制, 等式约束优化, 收敛速率
+**关键词**: 算法自动设计, Nevanlinna-Pick 插值, 鲁棒控制, 等式约束优化, 收敛速率  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/](https://papernotes.org/NeurIPS2025/optimization/automated_algorithm_design_via_nevanlinna-pick_interpolation/)  
 
 ## 一句话总结
 

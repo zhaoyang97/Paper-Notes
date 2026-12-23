@@ -13,12 +13,16 @@ tags:
   - "图文检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Dataset Distillation via Phased Teacher Models
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Previsior/PTM-ST](https://github.com/Previsior/PTM-ST)  
 **领域**: 多模态 / 数据集蒸馏  
 **关键词**: 多模态数据集蒸馏, 轨迹匹配 (MTT), 阶段化教师, Shortcut Trajectory, 图文检索  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/)  
 
 ## 一句话总结
 针对多模态数据集蒸馏中"教师只在前 20–30% 训练阶段有用、后期轨迹不稳定"的现象，本文提出 PTM-ST，用**分阶段教师 + 捷径插值轨迹**把蒸馏拆成多个子任务并稳定梯度方向，在 Flickr30k/COCO 图文检索上大幅超越 SOTA（Flickr30k 平均 +9.53%，最高 +13.5%）。

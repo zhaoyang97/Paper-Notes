@@ -13,13 +13,17 @@ tags:
   - "Sim-to-Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SO(3)-Equivariant ViT-Adapter for Data-Efficient Zero-Shot Sim-to-Real Indoor Panoramic Depth Estimation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SO3-Equivariant_ViT-Adapter_for_Data-Efficient_Zero-Shot_Sim-to-Real_Indoor_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 深度、法线与立体  
-**关键词**: 全景深度估计, SO(3)等变, ViT-Adapter, 零样本, Sim-to-Real
+**关键词**: 全景深度估计, SO(3)等变, ViT-Adapter, 零样本, Sim-to-Real  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/](https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/)  
 
 ## 一句话总结
 给冻结的透视预训练 ViT（Depth Anything V2）外挂一个 **SO(3)-等变适配器**，只用 6.5K 张合成全景图、零真实数据训练，就把透视零样本深度模型的泛化能力迁移到 360° 全景上，在 Matterport3D / Stanford2D3D 上零样本 sim-to-real 超过依赖真实数据的 PanDA。

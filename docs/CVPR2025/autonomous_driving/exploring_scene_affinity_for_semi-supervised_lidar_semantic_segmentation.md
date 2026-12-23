@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Scene Affinity for Semi-Supervised LiDAR Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2408.11280](https://arxiv.org/abs/2408.11280)  
 **代码**: [https://github.com/azhuantou/AIScene](https://github.com/azhuantou/AIScene)  
 **领域**: 自动驾驶  
-**关键词**: 半监督学习、LiDAR分割、点云擦除、跨场景增强、伪标签
+**关键词**: 半监督学习、LiDAR分割、点云擦除、跨场景增强、伪标签  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/](https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/)  
 
 ## 一句话总结
 提出 AIScene 框架利用场景内一致性（点擦除策略）和场景间关联（MixPatch + InsFill 跨场景增强），在仅 1% 标注的 SemanticKITTI 上将半监督 LiDAR 分割提升 1.9 mIoU。

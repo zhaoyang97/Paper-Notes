@@ -13,13 +13,17 @@ tags:
   - "语义一致性奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoRFT: Incentivizing Video Reasoning Capability in MLLMs via Reinforced Fine-Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12434](https://arxiv.org/abs/2505.12434)  
 **代码**: [GitHub](https://github.com/QiWang98/VideoRFT)  
 **领域**: 多模态VLM  
-**关键词**: 视频推理, 强化微调, 思维链, 多模态大模型, 语义一致性奖励
+**关键词**: 视频推理, 强化微调, 思维链, 多模态大模型, 语义一致性奖励  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/](https://papernotes.org/NeurIPS2025/llm_reasoning/videorft_incentivizing_video_reasoning_capability_in_mllms_via_reinforced_fine-t/)  
 
 ## 一句话总结
 

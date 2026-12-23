@@ -12,13 +12,17 @@ tags:
   - "子空间聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_HiLoRA_Hierarchical_Low-Rank_Adaptation_for_Personalized_Federated_Learning_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 优化/理论  
-**关键词**: 联邦学习, LoRA, 个性化, 层次化适配, 子空间聚类
+**关键词**: 联邦学习, LoRA, 个性化, 层次化适配, 子空间聚类  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/](https://papernotes.org/CVPR2026/optimization/hilora_hierarchical_low-rank_adaptation_for_personalized_federated_learning/)  
 
 ## 一句话总结
 HiLoRA 把每个客户端的 LoRA 更新拆成"根—簇—叶"三层正交子空间，分别承载全局共识、子群共性与客户端个性，再配上一个基于 LoRA 子空间相似度的自适应聚类，在 CIFAR-100 与 DomainNet 上同时把个性化和对新客户端的泛化都做到 SOTA。

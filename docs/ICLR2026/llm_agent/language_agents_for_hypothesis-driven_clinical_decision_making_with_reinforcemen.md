@@ -14,6 +14,9 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Agents for Hypothesis-driven Clinical Decision Making with Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/dharouni/LA-CDM](https://github.com/dharouni/LA-CDM)  
 **领域**: LLM Agent / 临床决策  
 **关键词**: 临床决策, 鉴别诊断, 假设驱动, 不确定性校准, GRPO, 多智能体  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/](https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/)  
 
 ## 一句话总结
 把临床鉴别诊断建模成"假设智能体 + 决策智能体"的两体循环系统，用监督 + 强化学习的混合范式同时训练准确假设生成、置信度校准与高效检验选择，让 LLM 像医生一样边查边推、在最低检验成本下逼近正确诊断。

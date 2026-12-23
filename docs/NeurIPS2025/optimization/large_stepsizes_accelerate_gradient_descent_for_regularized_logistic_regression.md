@@ -14,13 +14,17 @@ tags:
   - "condition number"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Stepsizes Accelerate Gradient Descent for Regularized Logistic Regression
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02336](https://arxiv.org/abs/2506.02336)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: gradient descent, large stepsizes, edge of stability, logistic regression, acceleration, condition number
+**关键词**: gradient descent, large stepsizes, edge of stability, logistic regression, acceleration, condition number  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/](https://papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/)  
 
 ## 一句话总结
 证明了在线性可分数据上对 $\ell_2$ 正则化逻辑回归使用大步长 GD（进入 Edge of Stability 区间），可将步复杂度从经典的 $\widetilde{O}(\kappa)$ 加速到 $\widetilde{O}(\sqrt{\kappa})$，在小正则化下匹配 Nesterov 动量的加速率。

@@ -13,13 +13,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Knowledge Integrated Multi-modal Learning for Single Source Domain Generalization
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12369](https://arxiv.org/abs/2603.12369)  
 **代码**: [GitHub](https://github.com/IMPACTLabASU/GenEval)  
 **领域**: 医学图像  
-**关键词**: domain generalization, vision-language model, diabetic retinopathy, conformal inference, LoRA
+**关键词**: domain generalization, vision-language model, diabetic retinopathy, conformal inference, LoRA  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/](https://papernotes.org/CVPR2025/medical_imaging/human_knowledge_integrated_multi-modal_learning_for_single_source_domain_general/)  
 
 ## 一句话总结
 

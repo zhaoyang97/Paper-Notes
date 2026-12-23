@@ -13,13 +13,17 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alpha-SQL: Zero-Shot Text-to-SQL using Monte Carlo Tree Search
 
 **会议**: ICML 2025  
 **arXiv**: [2502.17248](https://arxiv.org/abs/2502.17248)  
 **代码**: [HKUSTDial/Alpha-SQL](https://github.com/HKUSTDial/Alpha-SQL)  
 **领域**: 自监督学习  
-**关键词**: Text-to-SQL, 蒙特卡洛树搜索 (MCTS), 大语言模型, 零样本推理, 测试时计算
+**关键词**: Text-to-SQL, 蒙特卡洛树搜索 (MCTS), 大语言模型, 零样本推理, 测试时计算  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/](https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/)  
 
 ## 一句话总结
 

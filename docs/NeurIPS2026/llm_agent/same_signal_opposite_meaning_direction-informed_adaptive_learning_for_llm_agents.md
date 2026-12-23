@@ -13,12 +13,16 @@ tags:
   - "辛普森悖论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Signal, Opposite Meaning: Direction-Informed Adaptive Learning for LLM Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06908](https://arxiv.org/abs/2605.06908)  
 **领域**: LLM智能体  
 **关键词**: LLM智能体, 测试期计算, 自适应门控, 效用校准, 辛普森悖论  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/)  
 
 ## 一句话总结
 揭示了 LLM 智能体测试期计算中不确定性信号与优化器效用的方向在不同环境与模型底座间会发生反转，提出通过无偏反事实探索学习环境专属效用方向与稀疏线性门的 DIAL 框架。

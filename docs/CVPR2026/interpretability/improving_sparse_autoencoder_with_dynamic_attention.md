@@ -13,13 +13,17 @@ tags:
   - "概念解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sparse Autoencoder with Dynamic Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Improving_Sparse_Autoencoder_with_Dynamic_Attention_CVPR_2026_paper.html)  
 **代码**: https://github.com/qyj-bkjx/Sparsemax-SAE  
 **领域**: 可解释性 / 机制可解释性 / 稀疏自编码器  
-**关键词**: 稀疏自编码器, sparsemax, 交叉注意力, 动态稀疏, 概念解耦
+**关键词**: 稀疏自编码器, sparsemax, 交叉注意力, 动态稀疏, 概念解耦  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/](https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/)  
 
 ## 一句话总结
 这篇论文把稀疏自编码器（SAE）重写成一个共享概念向量的交叉注意力结构，并用 sparsemax 取代 softmax，让每个样本**按自身复杂度自动决定激活几个概念**，从而摆脱 TopK 里"K 该设多少"的老问题，在图像和文本上都拿到更低重构误差和更清晰的概念。

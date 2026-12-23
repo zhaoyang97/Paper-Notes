@@ -13,13 +13,17 @@ tags:
   - "分层检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuKV: Multi-Grained KV Cache Compression for Long Streaming Video Question-Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_MuKV_Multi-Grained_KV_Cache_Compression_for_Long_Streaming_Video_Question-Answering_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频理解  
-**关键词**: 流式视频QA, KV缓存压缩, 多粒度表示, 频域信号, 分层检索
+**关键词**: 流式视频QA, KV缓存压缩, 多粒度表示, 频域信号, 分层检索  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/](https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/)  
 
 ## 一句话总结
 MuKV 把流式长视频的历史 KV 缓存按 patch/frame/segment 三种粒度同时存储，再用「自注意力 + 频率」双信号剪枝压缩冗余、用「半分层检索」在线召回相关缓存，在不增加显存和在线延迟的前提下显著提升长流视频问答准确率。

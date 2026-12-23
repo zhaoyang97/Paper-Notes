@@ -13,13 +13,17 @@ tags:
   - "contextual blindness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2S: Multi-turn to Single-turn jailbreak in Red Teaming for LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2503.04856](https://arxiv.org/abs/2503.04856)  
 **代码**: [https://github.com/Junuha/M2S_DATA](https://github.com/Junuha/M2S_DATA)  
 **领域**: LLM对齐  
-**关键词**: jailbreak, red teaming, multi-turn, single-turn conversion, contextual blindness
+**关键词**: jailbreak, red teaming, multi-turn, single-turn conversion, contextual blindness  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/](https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/)  
 
 ## 一句话总结
 提出 M2S 框架，通过三种简单的格式转换方法（Hyphenize/Numberize/Pythonize）将多轮人类越狱对话压缩为单轮 prompt，不仅保持甚至超越原始多轮攻击效果（ASR 高达 95.9%，比多轮提升最多 17.5%），同时 token 使用量减半以上。

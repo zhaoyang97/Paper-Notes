@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCA-Ctrl: Multi-party Collaborative Attention Control for Image Customization
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.01428](https://arxiv.org/abs/2505.01428)  
 **代码**: [https://github.com/yanghan-yh/MCA-Ctrl](https://github.com/yanghan-yh/MCA-Ctrl)  
 **领域**: 图像生成 / 图像定制  
-**关键词**: 图像定制, 注意力控制, 免微调, 主体生成, 扩散模型
+**关键词**: 图像定制, 注意力控制, 免微调, 主体生成, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/](https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/)  
 
 ## 一句话总结
 

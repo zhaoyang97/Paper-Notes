@@ -13,13 +13,17 @@ tags:
   - "数据高效指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focusing Where Vision Matters: Selective Training for Large Vision Language Models via Visual Information Gain
 
 **会议**: ICML 2026  
 **arXiv**: [2602.17186](https://arxiv.org/abs/2602.17186)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 视觉信息增益、选择性训练、语言偏差、token 级损失掩码、数据高效指令微调
+**关键词**: 视觉信息增益、选择性训练、语言偏差、token 级损失掩码、数据高效指令微调  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/](https://papernotes.org/ICML2026/multimodal_vlm/focusing_where_vision_matters_selective_training_for_large_vision_language_model/)  
 
 ## 一句话总结
 本文提出 **Visual Information Gain (VIG)**——一个基于"有图 vs 无图（用模糊图代替）"困惑度对数比的视觉依赖度指标，从样本和 token 两个粒度量化"这条数据/这个 token 到底用没用到图"，并据此做选择性指令微调：只在高 VIG 的样本和 token 上算 loss，让 LLaVA-1.5-13B 仅用 21% 的有效 token 就全面超过 vanilla 训练，并显著缓解语言偏差与幻觉。

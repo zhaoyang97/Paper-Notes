@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR: Strategy-driven Automatic Jailbreak Red-teaming for Large Language Model
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c2BygWVqag](https://openreview.net/forum?id=c2BygWVqag)  
 **代码**: 无  
 **领域**: 对齐RLHF / LLM安全  
-**关键词**: 越狱攻击, 自动化红队, 激活空间, 策略多样性, GRPO
+**关键词**: 越狱攻击, 自动化红队, 激活空间, 策略多样性, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/](https://papernotes.org/ICLR2026/llm_safety/star_strategy-driven_automatic_jailbreak_red-teaming_for_large_language_model/)  
 
 ## 一句话总结
 STAR 把越狱"策略"的探索从文本空间搬到模型的激活空间——用引导向量（steering vector）表示每条已知策略、对它们做 PCA 提取正交的"策略基元"再随机线性组合采样出大量全新且语义互异的策略，再用 GRPO 训练一个开源 LLM 当"编译器"把抽象策略翻译成高成功率的越狱 prompt，在攻击成功率和策略多样性上同时大幅超过 AutoDAN-Turbo 等 SOTA。

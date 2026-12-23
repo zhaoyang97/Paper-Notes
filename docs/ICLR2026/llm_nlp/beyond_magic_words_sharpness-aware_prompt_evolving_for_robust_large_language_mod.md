@@ -13,13 +13,17 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YEBDvqsniH](https://openreview.net/forum?id=YEBDvqsniH)  
 **代码**: https://github.com/GuanchengWan/TARE  
 **领域**: LLM / NLP（提示优化）  
-**关键词**: 提示优化, 文本锐度, 锐度感知最小化, 进化搜索, 鲁棒性
+**关键词**: 提示优化, 文本锐度, 锐度感知最小化, 进化搜索, 鲁棒性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/](https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/)  
 
 ## 一句话总结
 把图像/权重空间里的"锐度感知最小化（SAM）"搬到离散的文本提示空间，提出 TARE/ATARE：用"内层找最坏 paraphrase、外层选邻域最稳"的无梯度进化框架，让优化出来的 prompt 在同义改写下不掉点，在 4 个推理基准、5 种被测模型上稳定超过 TextGrad / Revolve。

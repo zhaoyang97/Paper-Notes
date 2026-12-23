@@ -13,6 +13,9 @@ tags:
   - "端到端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Language-Action Model for Humanoid Whole Body Control
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 机器人 / 具身智能  
 **关键词**: 人形全身控制, 语言-动作模型, Flow Matching, 残差强化学习, 端到端  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/](https://papernotes.org/CVPR2026/robotics/end-to-end_language-action_model_for_humanoid_whole_body_control/)  
 
 ## 一句话总结
 SENTINEL 是首个完全端到端的"语言→人形全身底层动作"模型——它在仿真里用预训练全身控制器追踪人体动作、配上文本标注造出大规模语言-动作数据集，再用 flow matching 动作专家直接把语言指令和本体感受映射成 29 维关节目标，最后用残差强化学习头修补开环漂移，在仿真和真机 Unitree G1 上都拿到了显著优于"文本生成动作 + 控制器"两段式 baseline 的语义对齐和执行成功率（仿真成功率 99.45%）。

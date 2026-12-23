@@ -13,13 +13,17 @@ tags:
   - "选择性推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PostAlign: Multimodal Grounding as a Corrective Lens for MLLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zJnPyb2xrp](https://openreview.net/forum?id=zJnPyb2xrp)  
 **代码**: 无  
 **领域**: 多模态VLM / 幻觉抑制  
-**关键词**: 多模态对齐, 幻觉抑制, 视觉grounding, 负样本拒绝, 选择性推理
+**关键词**: 多模态对齐, 幻觉抑制, 视觉grounding, 负样本拒绝, 选择性推理  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/](https://papernotes.org/ICLR2026/hallucination/postalign_multimodal_grounding_as_a_corrective_lens_for_mllms/)  
 
 ## 一句话总结
 PostAlign 把"视觉 grounding（定位框/掩码）+ 文本 grounding（推理 rationale）"作为一副**矫正眼镜**后置在 MLLM 上，用一个 `<REJ>` 拒绝 token 让模型敢于拒绝不存在的物体、再用 `<SIMPLE>/<COMPLEX>` 路由信号按问题难度决定要不要生成中间推理，从而在 POPE、HaloQuest 等基准上显著压低幻觉、同时保住通用推理能力。

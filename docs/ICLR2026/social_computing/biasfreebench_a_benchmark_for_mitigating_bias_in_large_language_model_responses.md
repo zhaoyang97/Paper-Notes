@@ -13,13 +13,17 @@ tags:
   - "Bias-Free Score"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model Responses
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.00232](https://arxiv.org/abs/2510.00232)  
 **代码**: [https://github.com/xxupiano/BiasFreeBench](https://github.com/xxupiano/BiasFreeBench)  
 **领域**: 社会计算  
-**关键词**: bias mitigation, debiasing, LLM fairness, benchmark, Bias-Free Score
+**关键词**: bias mitigation, debiasing, LLM fairness, benchmark, Bias-Free Score  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/](https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/)  
 
 ## 一句话总结
 本文构建了 BiasFreeBench 基准，首次在统一框架下系统比较 8 种主流去偏方法（4 种 prompting + 4 种 training），聚焦于 LLM 响应层面的偏差评估，并提出了 Bias-Free Score 指标，发现 prompting 方法（尤其是 CoT）整体优于 training 方法，而 DPO 在跨偏差类型泛化上表现突出。

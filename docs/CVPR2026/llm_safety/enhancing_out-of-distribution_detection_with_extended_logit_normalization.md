@@ -13,13 +13,17 @@ tags:
   - "模型校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Out-of-Distribution Detection with Extended Logit Normalization
 
 **会议**: CVPR 2026  
 **arXiv**: [2504.11434](https://arxiv.org/abs/2504.11434)  
 **代码**: [https://github.com/limchaos/ElogitNorm](https://github.com/limchaos/ElogitNorm)  
 **领域**: 安全  
-**关键词**: OOD检测, Logit归一化, 特征坍塌, 决策边界, 模型校准
+**关键词**: OOD检测, Logit归一化, 特征坍塌, 决策边界, 模型校准  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/](https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/)  
 
 ## 一句话总结
 本文发现 LogitNorm 在训练中会导致两种特征坍塌（维度坍塌和原点坍塌），提出了一种无超参数的 Extended Logit Normalization（ELogitNorm），用特征到决策边界的距离替代到原点的距离作为缩放因子，在不损失分类精度的前提下显著提升各种 post-hoc OOD 检测方法的性能和置信度校准。

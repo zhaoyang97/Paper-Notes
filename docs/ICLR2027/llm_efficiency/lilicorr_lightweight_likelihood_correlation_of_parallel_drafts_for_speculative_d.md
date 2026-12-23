@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.20530](https://arxiv.org/abs/2608.20530)  
 **OpenReview**: [https://openreview.net/forum?id=Ahc6GUSVu3](https://openreview.net/forum?id=Ahc6GUSVu3)  
 **领域**: LLM效率  
-**关键词**: 推测解码, 并行草稿生成, 扩散式草稿器, 候选重排序, 推理加速
+**关键词**: 推测解码, 并行草稿生成, 扩散式草稿器, 候选重排序, 推理加速  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/](https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/)  
 
 ## 一句话总结
 针对扩散式并行草稿器（如 DFlash）只拟合逐位置边际分布而导致生成块内部不连贯的问题，本文提出轻量级单次前向重排序模型 LiLiCorr，通过为各槽位 Top-$K$ 候选学习上下文感知的 `out`/`in` 向量并用并行矩阵乘法计算相邻余弦兼容性，在不引入逐槽位自回归网络开销的前提下，将接受长度提升 7%–19%，并在 72 项基准与高并发吞吐评测中的 63 项取得最高吞吐。

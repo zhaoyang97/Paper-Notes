@@ -13,13 +13,17 @@ tags:
   - "频域损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Image Denoising via Hybrid Prior-Guided Pseudo Sample Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Zero-Shot_Image_Denoising_via_Hybrid_Prior-Guided_Pseudo_Sample_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源）  
 **领域**: 图像恢复 / 零样本去噪  
-**关键词**: 零样本去噪、伪样本生成、空间局部性、非局部自相似性、频域损失
+**关键词**: 零样本去噪、伪样本生成、空间局部性、非局部自相似性、频域损失  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/](https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/)  
 
 ## 一句话总结
 ZS-HPD 只用一张噪声图自己造训练对来训去噪网络：用「梯度排序分组」的下采样器抓局部先验、用「高斯约束的全局随机采样器」抓非局部自相似先验，再配一个在傅里叶域给高频加权的损失，让零样本去噪在性能和开销上同时压过 Pixel2Pixel 等现有方法。

@@ -13,13 +13,17 @@ tags:
   - "相机陷阱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reimagining Parameter Space Exploration with Diffusion Models
 
 **会议**: ICML 2025  
 **arXiv**: [2506.17807](https://arxiv.org/abs/2506.17807)  
 **代码**: 无  
 **领域**: 扩散模型 / 元学习  
-**关键词**: 参数生成, 扩散模型, LoRA, 任务特定适配, 相机陷阱
+**关键词**: 参数生成, 扩散模型, LoRA, 任务特定适配, 相机陷阱  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/](https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/)  
 
 ## 一句话总结
 探索用扩散模型学习任务特定参数（LoRA adapter）的分布并直接生成新参数，在野生动物分类场景中验证了其在已知任务上可匹配微调性能，但在跨任务泛化上仍面临挑战。

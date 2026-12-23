@@ -14,6 +14,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Multi-Table Time Series EHR from Latent Space with Minimal Preprocessing
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **作者**: Eunbyeol Cho, Jiyoun Kim, Minjae Lee, Sungjin Park, Edward Choi (KAIST, FuriosaAI)  
 **领域**: 安全  
 **关键词**: EHR 合成, 时序数据生成, Residual Quantization, 隐私保护, 多表关系数据库, 自回归 Transformer  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/](https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/)  
 
 ---
 

@@ -13,13 +13,17 @@ tags:
   - "跨语言分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Internal Sleuthing: Finding Lexical Identity and Inflectional Features in Modern Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2506.02132](https://arxiv.org/abs/2506.02132)  
 **代码**: [https://github.com/ml5885/model_internal_sleuthing](https://github.com/ml5885/model_internal_sleuthing)  
 **领域**: 模型压缩 / NLP理解  
-**关键词**: 语言探针, 词汇同一性, 屈折特征, 表示几何, 跨语言分析
+**关键词**: 语言探针, 词汇同一性, 屈折特征, 表示几何, 跨语言分析  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/](https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/)  
 
 ## 一句话总结
 本文系统地对 25 个 Transformer 语言模型（从 BERT Base 到 Qwen2.5-7B）进行探针分析，发现词汇同一性（lexeme）在早期层线性可解码但随深度衰减，而屈折特征（inflection）在所有层中保持稳定可读，且占据紧凑可控的子空间。

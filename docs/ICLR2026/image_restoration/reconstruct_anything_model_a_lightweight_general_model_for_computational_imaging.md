@@ -13,6 +13,9 @@ tags:
   - "多任务重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruct Anything Model: A Lightweight General Model for Computational Imaging
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/matthieutrs/ram  
 **领域**: 图像恢复 / 计算成像  
 **关键词**: 计算成像, 逆问题重建, Krylov 子空间, 自监督微调, 多任务重建  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/](https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/)  
 
 ## 一句话总结
 本文提出 Reconstruct Anything Model (RAM)，用一个 36M 参数的非迭代 DRUNet 系重建网络把成像算子、测量值和噪声参数直接注入特征层，在去模糊、MRI、CT、超分、补全和低光子成像等任务上实现强零样本重建，并能只用少量无真值测量进行自监督微调。

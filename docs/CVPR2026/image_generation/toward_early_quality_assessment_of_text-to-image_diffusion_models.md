@@ -13,13 +13,17 @@ tags:
   - "采样加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Early Quality Assessment of Text-to-Image Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Toward_Early_Quality_Assessment_of_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/Guhuary/ProbeSelect （有）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 早期质量评估, 文生图扩散, 中间激活探针, 选择式生成, 采样加速
+**关键词**: 早期质量评估, 文生图扩散, 中间激活探针, 选择式生成, 采样加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/)  
 
 ## 一句话总结
 本文提出 Probe-Select，一个挂在扩散去噪器中间激活上的轻量探针：只跑到生成轨迹的 20% 就能预测一张图最终的质量分，从而提前砍掉没希望的随机种子，把"先生成一堆再挑"流程的采样开销砍掉约 64%，同时被保留图像的质量反而更高。

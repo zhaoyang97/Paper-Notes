@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceive What Matters: Relevance-Driven Scheduling for Multimodal Streaming Perception
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13176](https://arxiv.org/abs/2603.13176)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: perception scheduling, human-robot collaboration, streaming perception, information theory, multimodal perception
+**关键词**: perception scheduling, human-robot collaboration, streaming perception, information theory, multimodal perception  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/](https://papernotes.org/CVPR2025/robotics/perceive_what_matters_relevance-driven_scheduling_for_multimodal_streaming_perce/)  
 
 ## 一句话总结
 提出一种面向人机协作的感知调度框架，基于信息增益和计算代价的权衡来选择性激活感知模块（目标检测/姿态估计），在流式感知场景下将计算延迟降低最多 27.52%，同时 MMPose 激活召回提升 72.73%。

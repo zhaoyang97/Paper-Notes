@@ -13,13 +13,17 @@ tags:
   - "空间推理 benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.03577](https://arxiv.org/abs/2606.03577)  
 **代码**: 无（论文未提供）  
 **领域**: 多模态VLM / 空间推理  
-**关键词**: 宽基线匹配, 跨视角对应, 可验证奖励强化学习, 课程学习, 空间推理 benchmark
+**关键词**: 宽基线匹配, 跨视角对应, 可验证奖励强化学习, 课程学习, 空间推理 benchmark  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/](https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/)  
 
 ## 一句话总结
 把"宽基线匹配"(wide-baseline matching, WBM) 当作探测和训练 MLLM 空间推理的试金石：先造出按视角差和匹配粒度分层的 ReasonMatch-Bench（发现最强基线只有 37.2 F1，人类 84.0），再用一条从视频-3D 语料自动抽取可验证对应关系的数据流水线 + DCRL（双层动态课程的可验证奖励 RL），把 Qwen3-VL-8B 在该 benchmark 上从 27.5 拉到 70.5 F1，并迁移到多个空间智能 benchmark 而不损害通用视觉能力。

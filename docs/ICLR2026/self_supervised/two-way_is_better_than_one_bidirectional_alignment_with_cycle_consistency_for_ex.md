@@ -13,13 +13,17 @@ tags:
   - "高斯贝叶斯分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Way is Better Than One: Bidirectional Alignment with Cycle Consistency for Exemplar-Free Class-Incremental Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7UfZAxKo5K](https://openreview.net/forum?id=7UfZAxKo5K)  
 **代码**: https://github.com/HXuSz11/BiCyc_ICLR2026  
 **领域**: 持续学习 / 表示学习  
-**关键词**: 免样本类增量学习, 原型漂移补偿, 双向对齐, 循环一致性, 高斯贝叶斯分类
+**关键词**: 免样本类增量学习, 原型漂移补偿, 双向对齐, 循环一致性, 高斯贝叶斯分类  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/](https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/)  
 
 ## 一句话总结
 针对免样本类增量学习中"骨干网络更新导致旧类原型漂移"的难题，本文提出 BiCyc：在训练阶段同时学习「旧→新」适配器 $A$ 和「新→旧」蒸馏器 $D$，用停梯度门控和循环一致性损失把二者逼成互逆映射，从而把旧类高斯原型精确搬运到新特征空间；在 CIFAR-100 / TinyImageNet 等 from-scratch 基准上把遗忘率压到最低、准确率超过 AdaGauss 与 DPCR 等 SOTA。

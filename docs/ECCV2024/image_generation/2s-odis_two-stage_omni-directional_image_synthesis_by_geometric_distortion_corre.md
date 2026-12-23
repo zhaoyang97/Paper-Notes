@@ -13,6 +13,9 @@ tags:
   - "几何畸变校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2S-ODIS: Two-Stage Omni-Directional Image Synthesis by Geometric Distortion Correction
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码仓库（论文附录提供了核心网络架构源码）  
 **领域**: 图像生成  
 **关键词**: 全景图像生成, VQGAN, MaskGIT, 等矩投影, 几何畸变校正  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)  
 
 ## 一句话总结
 2S-ODIS通过两阶段结构利用预训练VQGAN（无需微调）合成全景图像：第一阶段生成低分辨率粗略ERP图，第二阶段通过生成26个NFoV局部图像并融合来校正几何畸变，训练时间从14天缩短到4天且图像质量更优。

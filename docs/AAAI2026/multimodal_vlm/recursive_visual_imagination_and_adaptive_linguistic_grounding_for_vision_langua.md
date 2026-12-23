@@ -14,13 +14,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recursive Visual Imagination and Adaptive Linguistic Grounding for Vision Language Navigation
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.21450](https://arxiv.org/abs/2507.21450)  
 **代码**: 无（论文提及匿名审查后公开，暂未发布）  
 **领域**: 具身智能 / 视觉语言导航  
-**关键词**: VLN, 场景表征, 语言对齐, 视觉想象, 神经网格, 对比学习
+**关键词**: VLN, 场景表征, 语言对齐, 视觉想象, 神经网格, 对比学习  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/](https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/)  
 
 ## 一句话总结
 

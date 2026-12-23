@@ -13,12 +13,16 @@ tags:
   - "tokenization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on Foundation Language Models for Single-cell Biology
 
 **会议**: ACL 2025 (Long Paper)  
 **代码**: 无  
 **领域**: 计算生物学 / NLP交叉  
 **关键词**: single-cell biology, foundation language model, pre-trained language model, gene expression, tokenization  
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/](https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/)  
 
 ## 一句话总结
 首篇从语言建模视角系统综述单细胞生物学基础语言模型，将现有工作划分为PLM（从头预训练）和LLM（利用已有大模型）两大类，全面分析tokenization策略、预训练/微调范式以及下游任务体系，并指出当前领域在数据质量、统一评测和scaling law方面的核心挑战。

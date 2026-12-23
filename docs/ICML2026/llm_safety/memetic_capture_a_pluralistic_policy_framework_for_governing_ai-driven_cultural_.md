@@ -13,13 +13,17 @@ tags:
   - "前瞻性监管"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memetic Capture: A Pluralistic Policy Framework for Governing AI-Driven Cultural Disempowerment
 
 **会议**: ICML2026  
 **arXiv**: [2606.07802](https://arxiv.org/abs/2606.07802)  
 **代码**: 无（政策立场文，无代码）  
 **领域**: 安全  
-**关键词**: 文化失权、模因俘获、多元对齐、AI 治理框架、前瞻性监管
+**关键词**: 文化失权、模因俘获、多元对齐、AI 治理框架、前瞻性监管  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/](https://papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/)  
 
 ## 一句话总结
 这是一篇 AI 治理立场文：作者提出"模因俘获（memetic capture）"概念来刻画 AI 如何渐进式剥夺人类的文化能动性，并设计了一套四层政策架构 CPGF（含可量化的文化影响指数、民主价值议会、多元部署标准、跨国协调机制），核心论点是**多元主义不是道德选项而是结构必需**——单一文化的 AI 治理本身就会加速它声称要防止的失权。

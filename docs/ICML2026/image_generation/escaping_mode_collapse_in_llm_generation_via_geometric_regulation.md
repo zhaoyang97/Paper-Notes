@@ -13,13 +13,17 @@ tags:
   - "低秩阻尼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Mode Collapse in LLM Generation via Geometric Regulation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00435](https://arxiv.org/abs/2605.00435)  
 **代码**: 无  
 **领域**: LLM 生成 / 动力系统 / 解码控制  
-**关键词**: 模式崩溃、几何坍缩、关联维数、KV 缓存干预、低秩阻尼
+**关键词**: 模式崩溃、几何坍缩、关联维数、KV 缓存干预、低秩阻尼  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/](https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/)  
 
 ## 一句话总结
 本文从动力系统视角把 LLM 长文本生成中的「模式崩溃」（重复、循环、单调）重新解释为隐藏状态轨迹在表示空间里的「几何坍缩」，并提出 RMR — 在 Transformer value cache 上做轻量低秩阻尼来抑制最具持续性的自我强化方向，从而在极低熵的解码区间（0.8 nats/step）依然保持稳定高质量生成。

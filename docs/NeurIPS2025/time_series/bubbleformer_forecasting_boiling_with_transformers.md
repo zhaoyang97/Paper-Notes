@@ -13,13 +13,17 @@ tags:
   - "自主成核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BubbleFormer: Forecasting Boiling with Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.21244](https://arxiv.org/abs/2507.21244)  
 **代码**: 有  
 **领域**: 时间序列  
-**关键词**: 沸腾预测, Transformer, BubbleML, 时空分解注意力, 自主成核
+**关键词**: 沸腾预测, Transformer, BubbleML, 时空分解注意力, 自主成核  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/](https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/)  
 
 ## 一句话总结
 提出 BubbleFormer，基于分解时空轴注意力的 Transformer 架构用于预测沸腾动力学——包括难以预测的自主气泡成核事件，配合 BubbleML 2.0 数据集（160+ 高保真仿真），在多种流体、几何和壁面条件下实现准确的沸腾时空过程预测。

@@ -13,13 +13,17 @@ tags:
   - "两阶段微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_nlp/concise_and_sufficient_sub-sentence_citations_for_retrieval-augmented_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/concise_and_sufficient_sub-sentence_citations_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # [论文解读] Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1082/)  
 **代码**: [https://github.com/chen-kkk/cs-citation](https://github.com/chen-kkk/cs-citation)  
 **领域**: LLM / NLP  
-**关键词**: 检索增强生成, 细粒度引文生成, 子句级引用, 伪标签评估与过滤, 两阶段微调
+**关键词**: 检索增强生成, 细粒度引文生成, 子句级引用, 伪标签评估与过滤, 两阶段微调  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/concise_and_sufficient_sub-sentence_citations_for_retrieval-augmented_generation/](https://papernotes.org/EMNLP2026/llm_nlp/concise_and_sufficient_sub-sentence_citations_for_retrieval-augmented_generation/)  
 
 ## 一句话总结
 针对检索增强生成（RAG）中文档或句子级引文冗余信息多、孤立词跨度又缺乏充分指代的问题，本文提出子句级（sub-sentence）引文生成任务，构建包含 2,000 条双标注高一致性基准，并通过结合规则校验与评估器打分的数据增广框架及两阶段微调，使开源大模型在保证自包含语义的同时显著压缩引文长度并削减人工核验用时。

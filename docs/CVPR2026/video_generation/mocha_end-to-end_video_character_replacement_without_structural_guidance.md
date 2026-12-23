@@ -13,12 +13,16 @@ tags:
   - "RL 后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCha: End-to-End Video Character Replacement without Structural Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MoCha_End-to-End_Video_Character_Replacement_without_Structural_Guidance_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 视频编辑  
-**关键词**: 视频角色替换、视频扩散模型、in-context 条件训练、condition-aware RoPE、RL 后训练
+**关键词**: 视频角色替换、视频扩散模型、in-context 条件训练、condition-aware RoPE、RL 后训练  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/](https://papernotes.org/CVPR2026/video_generation/mocha_end-to-end_video_character_replacement_without_structural_guidance/)  
 
 ## 一句话总结
 MoCha 把视频角色替换从"逐帧 mask + 骨架/深度结构引导的重建范式"换成端到端的非重建范式：只给一张任意单帧 mask、不给任何结构引导，靠视频扩散模型自带的跟踪能力把源角色的运动与表情迁移到参考身份上，再用 condition-aware RoPE 融合多模态条件、RL 后训练强化面部一致性，在合成与真实 benchmark 上全面超过 VACE / HunyuanCustom / Wan-Animate。

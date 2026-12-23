@@ -13,13 +13,17 @@ tags:
   - "优势归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reinforced Policy Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TX4k7BF6aO](https://openreview.net/forum?id=TX4k7BF6aO)  
 **代码**: https://github.com/RUC-NLPIR/ARPO  
 **领域**: 强化学习 / Agentic RL  
-**关键词**: Agentic RL、工具调用、token 熵、自适应 rollout、优势归因
+**关键词**: Agentic RL、工具调用、token 熵、自适应 rollout、优势归因  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/](https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/)  
 
 ## 一句话总结
 ARPO 是一种为多轮工具调用智能体量身定制的强化学习算法：它发现 LLM 在每次工具返回结果后 token 熵会骤升，于是在这些高熵步上自适应地"分叉"采样、再用优势归因把分叉路径的好坏差异传回去学习，结果在 13 个推理/深搜基准上全面超过轨迹级 RL，且只用一半的工具调用预算。

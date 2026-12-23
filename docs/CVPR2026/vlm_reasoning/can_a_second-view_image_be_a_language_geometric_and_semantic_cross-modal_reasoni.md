@@ -13,6 +13,9 @@ tags:
   - "违禁品检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can a Second-View Image Be a Language? Geometric and Semantic Cross-Modal Reasoning for X-ray Prohibited Item Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/pengc-bjtu/GSR  
 **领域**: 多模态VLM / 跨模态推理 / X光安检  
 **关键词**: 双视图X光、跨视图推理、类语言模态、思维链监督、违禁品检测  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/](https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/)  
 
 ## 一句话总结
 这篇论文提出"把第二张视图（侧视图）当成一种语言模态来用"的范式，配套构建了首个双视图+多模态的安检基准 DualXrayBench 和带 `<top>/<side>/<conclusion>` 思维链监督的 GSXray 数据集，训练出的 GSR 模型在八个跨视图推理任务上整体准确率从 53.5 提到 65.4、mIoU 几乎翻倍。

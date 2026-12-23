@@ -13,13 +13,17 @@ tags:
   - "身份保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Perfect Puppetry: Precision-Guided Enhancement for Face Image and Video Editing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8mHZWTeF3z](https://openreview.net/forum?id=8mHZWTeF3z)  
 **代码**: https://github.com/yl4467/flow_edit  
 **领域**: 视频生成  
-**关键词**: 人脸编辑、视频编辑、扩散模型、潜空间几何、身份保持
+**关键词**: 人脸编辑、视频编辑、扩散模型、潜空间几何、身份保持  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/](https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/)  
 
 ## 一句话总结
 FlowGuide 把扩散 UNet bottleneck 中由编辑条件诱导的语义方向显式抽成正交基，再用原始路径与编辑路径的基向量几何对齐度动态修正去噪噪声，从而在人脸图像和视频编辑中更精确地改目标属性，同时尽量保留身份、背景和帧间一致性。

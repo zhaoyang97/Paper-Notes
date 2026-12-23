@@ -13,13 +13,17 @@ tags:
   - "阴影生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Floating No More: Object-Ground Reconstruction from a Single Image
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.18914](https://arxiv.org/abs/2407.18914)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 单图3D重建, 物体-地面关系, 像素高度, 透视场, 阴影生成
+**关键词**: 单图3D重建, 物体-地面关系, 像素高度, 透视场, 阴影生成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/](https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/)  
 
 ## 一句话总结
 提出 ORG 框架，首次从单张图像联合建模物体3D几何、相机参数和物体-地面关系，通过预测像素高度图和透视场两个紧凑的密集表示，解决了重建物体"悬浮/倾斜"的问题，显著提升阴影生成和姿态操控的真实感。

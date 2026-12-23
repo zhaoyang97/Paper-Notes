@@ -13,13 +13,17 @@ tags:
   - "自监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointMAC: Meta-Learned Adaptation for Robust Test-Time Point Cloud Completion
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10365](https://arxiv.org/abs/2510.10365)  
 **代码**: 项目页面  
 **领域**: 3D生成与编辑  
-**关键词**: 点云补全, 测试时适应, 元学习, MAML, 自监督
+**关键词**: 点云补全, 测试时适应, 元学习, MAML, 自监督  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/](https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/)  
 
 ## 一句话总结
 提出 PointMAC，首个将元辅助学习和测试时适应（TTA）引入点云补全的框架：通过 Bi-Aux Units（随机掩码重建+噪声去除）提供自监督信号，MAML 对齐辅助目标与主任务，推理时仅更新共享编码器实现样本级精化，在合成/模拟/真实数据上达到 SOTA。

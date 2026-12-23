@@ -13,13 +13,17 @@ tags:
   - "大规模语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score2Instruct: Scaling Up Video Quality-Centric Instructions via Automated Dimension Scoring
 
 **会议**: CVPR 2026  
 **arXiv**: [2506.21011](https://arxiv.org/abs/2506.21011)  
 **代码**: [https://github.com/KeiChiTse/S2I](https://github.com/KeiChiTse/S2I)  
 **领域**: 图像生成  
-**关键词**: 视频质量评估、指令微调、自动化评分、质量推理、大规模语言模型
+**关键词**: 视频质量评估、指令微调、自动化评分、质量推理、大规模语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/](https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/)  
 
 ## 一句话总结
 Score2Instruct 提出了一个无需人工标注和闭源 API 的自动化视频质量指令生成管线 SIG，通过自动评估 14 个质量维度并用层级 CoT 聚合为完整质量推理文本，构建了 320K+ 条指令数据集 S2I，配合两阶段渐进式微调策略，使多个视频 LMM 同时获得质量评分和质量推理能力，在 5 个 VQA 数据集上 SRCC 平均提升 26-31%。

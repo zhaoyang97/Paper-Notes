@@ -13,13 +13,17 @@ tags:
   - "logit lens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG
 
 **会议**: ICML 2026  
 **arXiv**: [2509.13930](https://arxiv.org/abs/2509.13930)  
 **代码**: https://github.com/dayeonki/lang_preference  
 **领域**: 信息检索 / 多语言 RAG / 模型可解释性分析  
-**关键词**: 多语言 RAG、引用偏好、语言偏见、下一 token 预测、logit lens
+**关键词**: 多语言 RAG、引用偏好、语言偏见、下一 token 预测、logit lens  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/](https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/)  
 
 ## 一句话总结
 这篇论文设计了一套用模型内部信号（下一 token 引用预测概率）来测量多语言 RAG 中"语言偏好"的可控方法，发现六个开源大模型在长文生成时系统性地偏爱引用英文文档，并且在英文文档不相关时也照引不误——语言本身比文档相关性更能左右模型的引用选择。

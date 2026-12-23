@@ -14,13 +14,17 @@ tags:
   - "3D世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # City-RAG: Stepping into a City via Spatially-Grounded Video Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.19741](https://arxiv.org/abs/2604.19741)  
 **代码**: [https://city-rag.github.io/](https://city-rag.github.io/)  
 **领域**: 视频生成  
-**关键词**: 空间可定位视频生成, 检索增强生成, 街景仿真, 扩散Transformer, 3D世界模型
+**关键词**: 空间可定位视频生成, 检索增强生成, 街景仿真, 扩散Transformer, 3D世界模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/)  
 
 ## 一句话总结
 CityRAG 将街景数据库的地理配准全景序列作为外部记忆进行检索增强，通过时空不对齐训练在 Wan 2.1 DiT 中解耦静态几何与瞬态环境属性，实现了遵循用户轨迹且保留真实物理城市地貌的分钟级 3D 一致漫游视频生成。

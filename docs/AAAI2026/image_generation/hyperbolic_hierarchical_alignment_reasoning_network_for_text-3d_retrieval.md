@@ -13,13 +13,17 @@ tags:
   - "贡献感知聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/hyperbolic_hierarchical_alignment_reasoning_network_for_text-3d_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/hyperbolic_hierarchical_alignment_reasoning_network_for_text-3d_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Hierarchical Alignment Reasoning Network for Text-3D Retrieval
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.11045](https://arxiv.org/abs/2511.11045)  
 **代码**: [https://github.com/liwrui/H2ARN](https://github.com/liwrui/H2ARN)  
 **领域**: 图像生成  
-**关键词**: 文本-3D检索, 双曲空间, 层次对齐, 蕴含锥, 贡献感知聚合
+**关键词**: 文本-3D检索, 双曲空间, 层次对齐, 蕴含锥, 贡献感知聚合  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/hyperbolic_hierarchical_alignment_reasoning_network_for_text-3d_retrieval/](https://papernotes.org/AAAI2026/image_generation/hyperbolic_hierarchical_alignment_reasoning_network_for_text-3d_retrieval/)  
 
 ## 一句话总结
 

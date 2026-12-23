@@ -13,13 +13,17 @@ tags:
   - "场景文字识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeCromCL: Weakly Supervised Cross-Modality Contrastive Learning for Transcription-only Supervised Text Spotting
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.19507](https://arxiv.org/abs/2407.19507)  
 **代码**: 有 ([https://github.com/ZhengyaoFang/WeCromCL](https://github.com/ZhengyaoFang/WeCromCL))  
 **领域**: 自监督  
-**关键词**: 文字检测, 弱监督学习, 跨模态对比学习, 转录监督, 场景文字识别
+**关键词**: 文字检测, 弱监督学习, 跨模态对比学习, 转录监督, 场景文字识别  
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/](https://papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)  
 
 ## 一句话总结
 

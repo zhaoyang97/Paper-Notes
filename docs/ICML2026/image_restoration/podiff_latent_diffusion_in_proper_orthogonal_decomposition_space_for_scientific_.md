@@ -13,13 +13,17 @@ tags:
   - "集成生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03399](https://arxiv.org/abs/2605.03399)  
 **代码**: 无  
 **领域**: 扩散模型 / 科学机器学习 / 概率超分辨率  
-**关键词**: POD 潜空间, 条件扩散, 不确定性量化, 海表温度降尺度, 集成生成
+**关键词**: POD 潜空间, 条件扩散, 不确定性量化, 海表温度降尺度, 集成生成  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/](https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/)  
 
 ## 一句话总结
 PODiff 把扩散模型从像素空间搬到固定的、按方差排序的 POD 系数空间里跑，用极小的 MLP 就能在 $640\times 480$ SST 降尺度任务上拿到与像素级扩散相当的精度，同时因为重构是线性的，集成方差可以通过 $\Sigma_u=\Phi\Sigma_a\Phi^\top$ 解析回传到物理空间，得到空间上可解释、且校准良好的不确定性。

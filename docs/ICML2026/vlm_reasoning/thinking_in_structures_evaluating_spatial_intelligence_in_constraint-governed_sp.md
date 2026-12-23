@@ -13,13 +13,17 @@ tags:
   - "三维约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in Structures: Evaluating Spatial Intelligence in Constraint-Governed Spaces
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07864](https://arxiv.org/abs/2602.07864)  
 **代码**: https://ssi-bench.github.io  
 **领域**: 多模态VLM  
-**关键词**: 空间智能, 结构化推理, 排序问答, VLM 基准, 三维约束
+**关键词**: 空间智能, 结构化推理, 排序问答, VLM 基准, 三维约束  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/](https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/)  
 
 ## 一句话总结
 作者构造了 SSI-Bench，一个由 1,000 道排序型 VQA 组成、聚焦"受约束的结构化空间"（屋顶、桥梁、塔架等真实 3D 结构）的基准，要求 VLM 对 3-4 个候选构件按几何或拓扑准则给出完整排列；评测 31 个 VLM 后发现最强闭源模型 Gemini-3-Flash 仅 33.6%、最佳开源 GLM-4.6V 22.2%，而人类 91.6%，揭示当前 VLM 在受几何/连接/物理可行性共同约束的真实 3D 场景下缺乏一致的空间推理能力。

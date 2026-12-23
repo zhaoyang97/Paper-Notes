@@ -13,13 +13,17 @@ tags:
   - "Mixture-of-Experts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRA: Medical Time Series Foundation Model for Real-World Health Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07584](https://arxiv.org/abs/2506.07584)  
 **代码**: [GitHub](https://github.com/Microsoft/MIRA)  
 **领域**: 时间序列  
-**关键词**: 时间序列基础模型, 不规则采样, 医学信号, Neural ODE, Mixture-of-Experts
+**关键词**: 时间序列基础模型, 不规则采样, 医学信号, Neural ODE, Mixture-of-Experts  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/](https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/)  
 
 ## 一句话总结
 

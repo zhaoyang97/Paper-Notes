@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group-in-Group Policy Optimization for LLM Agent Training
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/langfengQ/verl-agent](https://github.com/langfengQ/verl-agent)  
 **领域**: LLM Agent / 强化学习  
 **关键词**: GiGPO, credit assignment, anchor state grouping, multi-turn agent, GRPO  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/](https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/)  
 
 ## 一句话总结
 GiGPO 通过在 GRPO 的 episode 级分组内嵌套 step 级分组（利用跨轨迹的重复环境状态作为 anchor state），实现了无需额外 rollout 和 critic 模型的细粒度 credit assignment，在 ALFWorld 上比 GRPO 提升 >12%，WebShop 上提升 >9%。

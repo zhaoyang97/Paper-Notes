@@ -13,13 +13,17 @@ tags:
   - "渐进训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Reasoning: Towards Unified Mathematical Reasoning in Large Language Models via a Multi-Paradigm Perspective
 
 **会议**: ACL 2025  
 **arXiv**: [2501.11110](https://arxiv.org/abs/2501.11110)  
 **代码**: [https://github.com/microsoft/CoR](https://github.com/microsoft/CoR)  
 **领域**: LLM推理  
-**关键词**: 数学推理, 多范式推理, 定理证明, 算术计算, 渐进训练
+**关键词**: 数学推理, 多范式推理, 定理证明, 算术计算, 渐进训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/](https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/)  
 
 ## 一句话总结
 提出 Chain-of-Reasoning（CoR）框架，将自然语言推理（NLR）、算法推理（AR）和符号推理（SR）三种范式统一在一个推理链中，通过渐进范式训练（PPT）策略让 7B 模型（CoR-Math-7B）在零样本下超越 GPT-4o 41% 的定理证明准确率，在 MATH 基准上超过 RL 方法 15%。

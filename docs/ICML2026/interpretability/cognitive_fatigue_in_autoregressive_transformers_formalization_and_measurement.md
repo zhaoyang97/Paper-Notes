@@ -13,6 +13,9 @@ tags:
   - "长序列退化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive Fatigue in Autoregressive Transformers: Formalization and Measurement
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 可解释性/模型诊断  
 **关键词**: 认知疲劳, 自回归Transformer, 运行时监控, 疲劳指数, 长序列退化  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/](https://papernotes.org/ICML2026/interpretability/cognitive_fatigue_in_autoregressive_transformers_formalization_and_measurement/)  
 
 ## 一句话总结
 本文将自回归语言模型在长序列生成中的退化现象形式化为"认知疲劳"，提出 Fatigue Index (FI) 这一轻量级、模型无关的在线诊断指标，聚合 prompt 注意力衰减、表示漂移和熵失调三个信号，在 9 个模型上验证了 FI 对退化的预测能力（AUROC=0.976）并揭示了非单调的规模缩放行为。

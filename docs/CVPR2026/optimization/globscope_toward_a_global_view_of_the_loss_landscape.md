@@ -13,6 +13,9 @@ tags:
   - "mode connectivity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Globscope: Toward a Global View of the Loss Landscape
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提供）  
 **领域**: 优化 / 损失景观分析 / 可视化  
 **关键词**: 损失景观、全局可视化、自编码器、merge tree、mode connectivity  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/](https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/)  
 
 ## 一句话总结
 用一个**可逆的自编码器**把一堆独立训练好的网络（每个模型展平成参数向量）压进二维潜空间，再在这个潜空间上把"loss"当作标量场做拓扑分析（merge tree），第一次给出能同时容纳**多个极小值/盆地及其连通关系**的全局损失景观可视化，并用它复现 mode connectivity 与置换对称（re-basin）等理论现象。

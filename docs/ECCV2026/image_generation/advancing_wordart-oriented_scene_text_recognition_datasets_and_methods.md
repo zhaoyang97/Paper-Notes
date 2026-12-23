@@ -13,13 +13,17 @@ tags:
   - "自回归解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24484](https://arxiv.org/abs/2606.24484)  
 **代码**: [https://github.com/YesianRohn/WATER](https://github.com/YesianRohn/WATER)  
 **领域**: 场景文本识别 / 图像生成  
-**关键词**: 艺术字识别, 场景文本识别, 合成数据, 任意形状编码, 自回归解码
+**关键词**: 艺术字识别, 场景文本识别, 合成数据, 任意形状编码, 自回归解码  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/](https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/)  
 
 ## 一句话总结
 本文从数据和模型两个维度系统推进艺术字场景文本识别（WATER）：数据侧构建了 2M 规模的合成艺术字数据集 WATER-S（渲染子集 WATER-T + 生成模型子集 WATER-Z），模型侧提出支持任意形状输入 + 自回归解码的 WATERec，首次在 WordArt-Bench 上突破 90% 准确率（90.40%），显著超越通用 VLM 和 OCR 专用 VLM。

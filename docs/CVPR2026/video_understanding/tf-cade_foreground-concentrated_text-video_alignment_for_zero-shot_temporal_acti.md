@@ -13,13 +13,17 @@ tags:
   - "ZSTAD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TF-CADE: Foreground-Concentrated Text-Video Alignment for Zero-Shot Temporal Action Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TF-CADE_Foreground-Concentrated_Text-Video_Alignment_for_Zero-Shot_Temporal_Action_Detection_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 零样本时序动作检测, 文本-视频对齐, 前景聚合, 置信度重加权, ZSTAD
+**关键词**: 零样本时序动作检测, 文本-视频对齐, 前景聚合, 置信度重加权, ZSTAD  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/](https://papernotes.org/CVPR2026/video_understanding/tf-cade_foreground-concentrated_text-video_alignment_for_zero-shot_temporal_acti/)  
 
 ## 一句话总结
 针对零样本时序动作检测中"文本不影响预测"的痛点，本文用一个动作集中聚合模块（ACA）把视频特征按时序前景显著度加权聚出一个前景视频嵌入、专门和文本对齐，再用一个基于确定性的置信度重加权（CCR）把视频级先验注回逐片段分类分，从而压住语义不相关的动作类，在 THUMOS14/ActivityNet 的同分布与跨数据集零样本设定上都刷到 SOTA。

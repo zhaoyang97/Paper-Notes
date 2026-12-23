@@ -14,6 +14,9 @@ tags:
   - "低资源语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JQBench: 一个从自然语言和/或示例读写 JSON 的基准
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/PidgeyUsedGust/jqBench](https://github.com/PidgeyUsedGust/jqBench)  
 **领域**: LLM 评测 / 代码生成基准  
 **关键词**: jq、JSON 转换、自然语言到代码、programming-by-example、agentic 评测、低资源语言  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/](https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/)  
 
 ## 一句话总结
 本文构建了 **JQBench**——一个评测 LLM 把自然语言和/或输入输出示例转写成 `jq` 表达式（查询、过滤、变换 JSON）的基准，由 Stack Overflow（JQSTACK，1496 题）和 Spider（JQSPIDER，859 题）两条全自动流水线生成，并通过大量基线实验揭示了「文档陷阱」「jq 落后于 Python」「示例反馈至关重要」三大反直觉发现。

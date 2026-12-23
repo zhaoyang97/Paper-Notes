@@ -13,13 +13,17 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-As-Prompt: Unified Semantic Control for Video Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8FihPljvWf](https://openreview.net/forum?id=8FihPljvWf)  
 **代码**: https://bytedance.github.io/Video-As-Prompt/ (项目页)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 语义可控视频生成, 上下文生成, Mixture-of-Transformers, 参考视频提示, 零样本泛化
+**关键词**: 语义可控视频生成, 上下文生成, Mixture-of-Transformers, 参考视频提示, 零样本泛化  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/](https://papernotes.org/ICLR2026/video_generation/video-as-prompt_unified_semantic_control_for_video_generation/)  
 
 ## 一句话总结
 本文把"语义可控视频生成"重新表述成**上下文生成（in-context generation）**：直接拿一段带目标语义的参考视频当作"视频提示词"，通过一个即插即用、与冻结骨干并行的 Mixture-of-Transformers 专家来引导生成，配合带时间偏置的 RoPE 消除虚假的像素对齐先验，让**单一模型**统一处理概念/风格/运动/镜头四类语义控制，并对未见语义做零样本迁移，开源方法中拿到 38.7% 的人类偏好率、逼近商用闭源模型。

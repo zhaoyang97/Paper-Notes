@@ -13,13 +13,17 @@ tags:
   - "广义ICP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGAD-SLAM: Splatting Gaussians at Adjusted Depth for Better Radiance Fields in RGBD SLAM
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21055](https://arxiv.org/abs/2603.21055)  
 **代码**: [https://machineperceptionlab.github.io/SGAD-SLAM-Project](https://machineperceptionlab.github.io/SGAD-SLAM-Project)  
 **领域**: 几何匹配与定位  
-**关键词**: 3DGS、RGBD SLAM、像素对齐高斯、深度偏移、广义ICP
+**关键词**: 3DGS、RGBD SLAM、像素对齐高斯、深度偏移、广义ICP  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/](https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/)  
 
 ## 一句话总结
 提出SGAD-SLAM，采用像素对齐的简化高斯表示并允许高斯沿射线调整深度偏移以提升渲染质量和可扩展性，同时引入基于几何相似度的GICP跟踪策略加速相机位姿估计，在Replica、TUM、ScanNet和ScanNet++上全面超越最新方法。

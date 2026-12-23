@@ -13,13 +13,17 @@ tags:
   - "难度可控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaskCraft: Automated Generation of Agentic Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UJFCyrYM1V](https://openreview.net/forum?id=UJFCyrYM1V)  
 **代码**: https://github.com/OPPO-PersonalAI/TaskCraft  
 **领域**: Agent  
-**关键词**: agentic 任务生成, 工具调用, 多跳推理, 拒绝采样, 难度可控
+**关键词**: agentic 任务生成, 工具调用, 多跳推理, 拒绝采样, 难度可控  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/](https://papernotes.org/ICLR2026/llm_agent/taskcraft_automated_generation_of_agentic_tasks/)  
 
 ## 一句话总结
 TaskCraft 提出首个全自动生成可扩展、多工具、可验证 agentic 任务的工作流：先造单工具"原子任务"，再用深度（递归找超集）和宽度（合并子任务）两种扩展逐步加难，配合只验证增量改动的高效验证，最终产出 41k 工具密集型任务，用它做 SFT/RL 训练在四个 agent benchmark 上刷到 SOTA。

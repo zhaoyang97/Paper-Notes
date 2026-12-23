@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WavePolyp: Video Polyp Segmentation via Hierarchical Wavelet-based Feature Aggregation and Inter-frame Divergence Perception
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Sm3Y0TMnDv](https://openreview.net/forum?id=Sm3Y0TMnDv)  
 **代码**: https://github.com/FishballZhang/WavePolyp  
 **领域**: 医学图像 / 视频分割  
-**关键词**: 视频息肉分割, 小波变换, 频域特征, 帧间差异, 时序一致性
+**关键词**: 视频息肉分割, 小波变换, 频域特征, 帧间差异, 时序一致性  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/](https://papernotes.org/ICLR2026/medical_imaging/wavepolyp_video_polyp_segmentation_via_hierarchical_wavelet-based_feature_aggreg/)  
 
 ## 一句话总结
 WavePolyp 用小波把每帧特征拆成高/低频再分头增强聚合（HWFA），又用一个沿时间维度做差分注意力的模块（IDP）显式建模相邻帧的息肉差异，从而在结肠镜视频里既能抠出高度伪装的息肉、又能稳定地跨帧追踪，在 SUN-SEG 和 CVC-612 上全指标超过此前 SOTA 且接近实时（23 FPS）。

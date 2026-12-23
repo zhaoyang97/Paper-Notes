@@ -13,13 +13,17 @@ tags:
   - "类别无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cubify Anything: Scaling Indoor 3D Object Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.04458](https://arxiv.org/abs/2412.04458)  
 **代码**: 数据集和模型将公开  
 **领域**: 自动驾驶  
-**关键词**: 室内3D物体检测, 大规模数据集, Transformer, 像素级3D标注, 类别无关
+**关键词**: 室内3D物体检测, 大规模数据集, Transformer, 像素级3D标注, 类别无关  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/](https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/)  
 
 ## 一句话总结
 本文提出 Cubify Anything 1M (CA-1M) 数据集——首个在激光扫描上穷尽标注所有物体的大规模室内3D检测数据集（440K物体/1K场景/3.5K采集/13M帧/像素完美投影），并提出全 Transformer 检测器 CuTR，证明在数据充沛时无需3D归纳偏置（点云/体素）即可超越点云方法。

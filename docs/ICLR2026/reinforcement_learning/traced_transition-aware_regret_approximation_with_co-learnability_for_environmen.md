@@ -14,13 +14,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACED: Transition-aware Regret Approximation with Co-learnability for Environment Design
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.19997](https://arxiv.org/abs/2506.19997)  
 **代码**: [https://github.com/Cho-Geonwoo/TRACED](https://github.com/Cho-Geonwoo/TRACED)  
 **领域**: 强化学习  
-**关键词**: 无监督环境设计, 课程学习, regret近似, 转移预测误差, Co-Learnability, 零样本迁移
+**关键词**: 无监督环境设计, 课程学习, regret近似, 转移预测误差, Co-Learnability, 零样本迁移  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/](https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/)  
 
 ## 一句话总结
 TRACED改进无监督环境设计（UED）中的regret近似——在传统PVL基础上加入转移预测误差（ATPL）捕获动力学模型失配，并引入Co-Learnability度量任务间迁移效益，在MiniGrid和BipedalWalker上以10k更新超越所有baseline的20k更新性能。

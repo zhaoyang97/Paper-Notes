@@ -13,13 +13,17 @@ tags:
   - "单图生成3D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compress3D: a Compressed Latent Space for 3D Generation from a Single Image
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.13524](https://arxiv.org/abs/2403.13524)  
 **代码**: 有 ([https://compress3d.github.io/](https://compress3d.github.io/))  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 扩散模型, Triplane, 潜空间压缩, 单图生成3D
+**关键词**: 3D生成, 扩散模型, Triplane, 潜空间压缩, 单图生成3D  
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/](https://papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)  
 
 ## 一句话总结
 

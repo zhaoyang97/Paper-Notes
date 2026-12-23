@@ -13,13 +13,17 @@ tags:
   - "隐式知识"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Norms and References Collide: Evaluating LLMs on Normative Reasoning
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.02975](https://arxiv.org/abs/2602.02975)  
 **代码**: [https://github.com/TheSittingCat/SNIC](https://github.com/TheSittingCat/SNIC)  
 **领域**: LLM评测  
-**关键词**: 社会规范推理, 参考消解, 具身Agent, 诊断测试台, 隐式知识
+**关键词**: 社会规范推理, 参考消解, 具身Agent, 诊断测试台, 隐式知识  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/](https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/)  
 
 ## 一句话总结
 提出 SNIC 诊断测试台（9,000 实例/51 场景），评估 LLM 能否利用隐式社会规范来解决歧义参考消解（如"递给我杯子"时存在多个杯子）。发现 LLM 在仅看场景描述时平均准确率仅 44%，加上 Prolog 形式逻辑无显著改善（44.2%），但显式提供规范列表后猛升到 70.5%（GPT-4.1 达 99.6%），证明 LLM 缺乏隐式物理规范知识但能有效利用显式规范。

@@ -14,12 +14,16 @@ tags:
   - "MoC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Contexts for Long Video Generation
 
 **会议**: ICLR 2026  
 **代码**: [https://primecai.github.io/moc/](https://primecai.github.io/moc/)  
 **领域**: 视频生成 / 长视频 / 稀疏注意力  
 **关键词**: 长视频生成, Diffusion Transformer, 稀疏注意力, 可学习路由, 长程记忆, MoC  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/](https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/)  
 
 ## 一句话总结
 把长视频生成重新表述为"内部信息检索"问题，提出一个无参数但可训练的稀疏注意力路由模块 MoC——让每个 query 动态选取少量相关 chunk 加上强制 anchor（文本 + 本地窗口），并用因果掩码避免回路，从而在剪掉 85% token 对、注意力 FLOPs 降 7× 的同时，把分钟级视频的身份/动作/场景一致性维持住甚至做得更好。

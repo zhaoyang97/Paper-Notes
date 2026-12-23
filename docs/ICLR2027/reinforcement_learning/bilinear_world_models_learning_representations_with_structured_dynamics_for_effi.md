@@ -13,13 +13,17 @@ tags:
   - "高斯-牛顿规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilinear World Models: Learning Representations with Structured Dynamics for Efficient Control
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.36305](https://arxiv.org/abs/2609.36305)  
 **OpenReview**: [https://openreview.net/forum?id=EKdVFcc2Vm](https://openreview.net/forum?id=EKdVFcc2Vm)  
 **领域**: 强化学习  
-**关键词**: 世界模型, JEPA, 双线性动力学, Koopman 表示, 高斯-牛顿规划
+**关键词**: 世界模型, JEPA, 双线性动力学, Koopman 表示, 高斯-牛顿规划  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/](https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/)  
 
 ## 一句话总结
 本文提出双线性世界模型（Bilinear World Models），在 JEPA 架构中将潜在动力学显式约束为经 Cholesky-QR 归一化的双线性形式，从而在结构上强制动作可恢复以防止表示坍缩，并结合高斯-牛顿规划器在 2D/3D 视觉控制基准上保持或超越现有 SOTA 成功率的同时将规划耗时降低近三个数量级，使世界模型得以扩展到长时域与 20 Hz 实时移动目标控制。

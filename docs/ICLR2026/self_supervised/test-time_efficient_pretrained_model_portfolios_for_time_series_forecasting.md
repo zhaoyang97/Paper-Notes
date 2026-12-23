@@ -13,13 +13,17 @@ tags:
   - "Chronos-Bolt"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.06419](https://arxiv.org/abs/2510.06419)  
 **代码**: 无  
 **领域**: 时间序列 / 基础模型  
-**关键词**: 模型组合, 专家组合, 测试时选择, 时序基础模型, Chronos-Bolt
+**关键词**: 模型组合, 专家组合, 测试时选择, 时序基础模型, Chronos-Bolt  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/](https://papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/)  
 
 ## 一句话总结
 

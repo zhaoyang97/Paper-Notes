@@ -13,6 +13,9 @@ tags:
   - "视频问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study on How Video-LLMs Answer Video Questions
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频理解  
 **关键词**: Video-LLM, 可解释性, 注意力 knockout, 两阶段处理, 视频问答  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/](https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/)  
 
 ## 一句话总结
 这篇论文用"注意力 knockout"系统性地解剖了 Video-LLM 回答视频问题的内部机制，发现它们存在清晰的"前层感知、后层推理"两阶段模式、时空建模主要靠语言→视频的检索而非帧内/帧间视频自注意力、且只有少数中间层是关键层，并据此设计了一个简单的视觉 token 早退 + 时序注意力裁剪策略大幅省算力而几乎不掉点。

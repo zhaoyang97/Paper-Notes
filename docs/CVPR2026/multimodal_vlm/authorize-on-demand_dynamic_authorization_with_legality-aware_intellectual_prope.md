@@ -13,13 +13,17 @@ tags:
   - "不可迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authorize-on-Demand: Dynamic Authorization with Legality-Aware Intellectual Property Protection for VLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Authorize-on-Demand_Dynamic_Authorization_with_Legality-Aware_Intellectual_Property_Protection_for_VLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/LyWang12/AoD-IP  
 **领域**: 多模态VLM / 模型IP保护 / 可用性授权  
-**关键词**: 模型IP保护, VLM, 动态授权, 凭证token, 不可迁移学习
+**关键词**: 模型IP保护, VLM, 动态授权, 凭证token, 不可迁移学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/](https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/)  
 
 ## 一句话总结
 AoD-IP 给冻结的 CLIP 加三个轻量投影器，用一枚"凭证 token"把授权域锁成只能凭钥匙激活，既能在部署后按需热插拔新的授权域而不重训主干，又能在每次推理时多输出一路"合法性信号"判定输入是否越权，在多个跨域基准上做到授权域几乎零损失、未授权域准确率大幅塌陷。

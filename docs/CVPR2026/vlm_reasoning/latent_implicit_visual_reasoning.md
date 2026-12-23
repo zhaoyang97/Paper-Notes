@@ -13,13 +13,17 @@ tags:
   - "无监督中间表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Implicit Visual Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Latent_Implicit_Visual_Reasoning_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 视觉推理  
-**关键词**: 隐式视觉推理, latent token, 视觉瓶颈, LMM, 无监督中间表示
+**关键词**: 隐式视觉推理, latent token, 视觉瓶颈, LMM, 无监督中间表示  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning/)  
 
 ## 一句话总结
 LIVR 给大型多模态模型（LMM）加上一组可学习的 latent token，并用一种「视觉瓶颈」注意力掩码强迫答案只能通过这些 token 看图，从而在**无需任何中间步骤监督**的情况下，让模型自己学出对任务有用的视觉抽象，在 9 个视觉密集任务上稳定超过直接微调（SFT），并在多任务与跨数据集泛化上达到 SOTA。

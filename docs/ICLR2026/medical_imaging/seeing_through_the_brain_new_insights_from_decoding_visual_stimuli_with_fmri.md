@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=88ZLp7xYxw](https://openreview.net/forum?id=88ZLp7xYxw)  
 **代码**: https://github.com/GraphmindDartmouth/PRISM  
 **领域**: 医学图像 / 脑信号解码 / 扩散模型  
-**关键词**: fMRI 视觉解码, 文本中间空间, 物体中心生成, 提示词搜索, 扩散模型
+**关键词**: fMRI 视觉解码, 文本中间空间, 物体中心生成, 提示词搜索, 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/](https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/)  
 
 ## 一句话总结
 PRISM 颠覆了「重建视觉图像就要用视觉表征」的惯例：作者先用对齐度量证明 fMRI 信号其实和语言模型的**文本空间**最像，于是把 fMRI 投到结构化文本空间作为中间桥梁，再用「自动搜索脑对齐关键词 + 物体中心扩散」把文本组合成图像，在 NSD/BOLD5000/GOD 三个数据集上把感知损失 LPIPS 最多压低约 6%。

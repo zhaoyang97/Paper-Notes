@@ -13,13 +13,17 @@ tags:
   - "computational efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Efficient Online RLHF with One-Pass Reward Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07193](https://arxiv.org/abs/2502.07193)  
 **代码**: [github.com/ZinYY/Online_RLHF](https://github.com/ZinYY/Online_RLHF)  
 **领域**: LLM对齐  
-**关键词**: online RLHF, reward modeling, online mirror descent, contextual dueling bandit, computational efficiency
+**关键词**: online RLHF, reward modeling, online mirror descent, contextual dueling bandit, computational efficiency  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/](https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "局部形状编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blended Point Cloud Diffusion for Localized Text-guided Shape Editing
 
 **会议**: ICCV 2025 (Highlight)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/TAU-VAILab/BlendedPC](https://github.com/TAU-VAILab/BlendedPC) (有，MIT License)  
 **领域**: 3D生成与编辑  
 **关键词**: 点云编辑, 文本引导3D编辑, 扩散模型inpainting, 坐标混合, 局部形状编辑  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/](https://papernotes.org/ICCV2025/3d_generation/blended_point_cloud_diffusion_for_localized_textguided_shape/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "SSIM 质量控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompBench: Benchmarking Complex Instruction-guided Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CompBench_Benchmarking_Complex_Instruction-guided_Image_Editing_CVPR_2026_paper.html)  
 **项目主页**: https://comp-bench.github.io/  
 **领域**: 图像生成  
-**关键词**: 指令引导图像编辑, 评测基准, 复杂场景, MLLM-人类协作, 指令解耦, SSIM 质量控制
+**关键词**: 指令引导图像编辑, 评测基准, 复杂场景, MLLM-人类协作, 指令解耦, SSIM 质量控制  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/](https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/)  
 
 ## 一句话总结
 CompBench 是首个面向**复杂真实场景**的指令引导图像编辑评测基准，从视频对象分割数据集 MOSE 取高密度遮挡场景，用 MLLM-人类协作框架 + 指令解耦策略造出 3K+ 高保真编辑样本、覆盖 5 大类 9 项任务，系统揭示了当前编辑模型在多对象、空间推理和隐式推理上的根本性短板。

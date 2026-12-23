@@ -12,13 +12,17 @@ tags:
   - "策略梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Helps: Task-Aligned Context Selection for Vision Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Learning_What_Helps_Task-Aligned_Context_Selection_for_Vision_Tasks_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 检索增强 / 判别式视觉 / 上下文选择  
-**关键词**: 任务对齐检索, 上下文选择, ViT, Gumbel-Softmax, 策略梯度
+**关键词**: 任务对齐检索, 上下文选择, ViT, Gumbel-Softmax, 策略梯度  
+**网页版**: [https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/](https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/)  
 
 ## 一句话总结
 TACS 让判别式视觉模型（ViT）学会从候选池里挑出"真正能提升任务表现"的配对样本，而非"看起来最像"的近邻——通过可微采样路径 + 奖励驱动的策略优化路径联合训练一个选择器，把检索从静态预处理变成可学习的、由下游任务损失反向监督的环节，在 18 个数据集上稳定超越相似度检索。

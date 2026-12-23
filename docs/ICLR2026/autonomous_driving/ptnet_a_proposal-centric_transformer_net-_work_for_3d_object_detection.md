@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PTN：面向 3D 目标检测的提案中心化 Transformer 网络
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOREAbteO5](https://openreview.net/forum?id=ZOREAbteO5)  
 **代码**: https://github.com/ZhongJianPing1/ptnet.git  
 **领域**: 3D视觉 / 自动驾驶感知  
-**关键词**: LiDAR 3D检测, 两阶段检测器, 提案精修, 可变形注意力, Transformer
+**关键词**: LiDAR 3D检测, 两阶段检测器, 提案精修, 可变形注意力, Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/](https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/)  
 
 ## 一句话总结
 PTN 把两阶段 LiDAR 检测器的瓶颈归结为"提案质量差"——几何细节在池化中丢失、提案各自精修彼此孤立，于是用双流分层特征对齐（HAFA）补回精细几何、用协同提案精修模块（CPRM）让提案之间通过可变形注意力互相交换上下文，在 Waymo、KITTI 上取得 SOTA，尤其大幅提升稀疏点和遮挡场景下的行人、骑行者检测。

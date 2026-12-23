@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eyes Closed, Safety On: Protecting Multimodal LLMs via Image-to-Text Transformation
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.09572](https://arxiv.org/abs/2403.09572)  
 **代码**: [Project Page](https://gyhdog99.github.io/projects/ecso/)  
 **领域**: 多模态VLM  
-**关键词**: MLLM安全, 越狱攻击防御, 图像到文本转换, 训练无关方法, 安全对齐
+**关键词**: MLLM安全, 越狱攻击防御, 图像到文本转换, 训练无关方法, 安全对齐  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/](https://papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)  
 
 ## 一句话总结
 

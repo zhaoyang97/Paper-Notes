@@ -13,13 +13,17 @@ tags:
   - "符号回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.15977](https://arxiv.org/abs/2511.15977)  
 **代码**: 无（商业产品StrataRisk™相关）  
 **领域**: 生物信息学 / 精准医学  
-**关键词**: 基因组工作流, 染色体并行化, RAM预测, 调度优化, 符号回归
+**关键词**: 基因组工作流, 染色体并行化, RAM预测, 调度优化, 符号回归  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/](https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/)  
 
 ## 一句话总结
 

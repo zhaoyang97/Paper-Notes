@@ -13,13 +13,17 @@ tags:
   - "偏置分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.08362](https://arxiv.org/abs/2604.08362)  
 **代码**: [https://github.com/OmniBehavior/OmniBehavior](https://github.com/OmniBehavior/OmniBehavior)  
 **领域**: LLM评测  
-**关键词**: 用户行为模拟, 大语言模型评测, 跨场景长序列, 行为异构性, 偏置分析
+**关键词**: 用户行为模拟, 大语言模型评测, 跨场景长序列, 行为异构性, 偏置分析  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/)  
 
 ## 一句话总结
 基于快手平台 200 名用户连续 3 个月、超 212 万条真实交互轨迹构建首个全域真实用户模拟基准 OmniBehavior，系统评测揭示当前前沿大模型存在严重的“积极平庸人”结构性偏差与长上下文收益瓶颈。

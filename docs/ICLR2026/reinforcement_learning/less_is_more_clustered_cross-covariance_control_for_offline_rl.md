@@ -13,13 +13,17 @@ tags:
   - "保守性控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/less_is_more_clustered_cross-covariance_control_for_offline_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/less_is_more_clustered_cross-covariance_control_for_offline_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Clustered Cross-Covariance Control for Offline RL
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20765](https://arxiv.org/abs/2601.20765)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 离线强化学习, 分布偏移, TD交叉协方差, 缓冲区分区, 保守性控制
+**关键词**: 离线强化学习, 分布偏移, TD交叉协方差, 缓冲区分区, 保守性控制  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/less_is_more_clustered_cross-covariance_control_for_offline_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/less_is_more_clustered_cross-covariance_control_for_offline_rl/)  
 
 ## 一句话总结
 

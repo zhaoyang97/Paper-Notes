@@ -13,13 +13,17 @@ tags:
   - "贪婪最佳优先搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Evolved Domain-Independent Heuristics for Symbolic AI Planning
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.29649](https://arxiv.org/abs/2605.29649)  
 **OpenReview**: [https://openreview.net/forum?id=1UMm9d7raH](https://openreview.net/forum?id=1UMm9d7raH)  
 **领域**: 代码智能  
-**关键词**: 符号 AI 规划、领域无关启发式、LLM 演化搜索、MAP-Elites、贪婪最佳优先搜索
+**关键词**: 符号 AI 规划、领域无关启发式、LLM 演化搜索、MAP-Elites、贪婪最佳优先搜索  
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/](https://papernotes.org/ICLR2027/code_intelligence/llm-evolved_domain-independent_heuristics_for_symbolic_ai_planning/)  
 
 ## 一句话总结
 本文通过基于 LLM 与 MAP-Elites 的演化代码搜索，首次自动发现超越人工设计 SOTA 的领域无关 C++ 符号规划启发式函数，在未见过的 2023 IPC Learning Track 测试集上解出 368/720 题（超过最强基线 `add` 的 352 题）并覆盖信息量-速度帕累托前沿。

@@ -13,13 +13,17 @@ tags:
   - "ensemble forecasting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-based Neural Space Weather Forecasting
 
 **会议**: NEURIPS2025  
 **arXiv**: [2509.19605](https://arxiv.org/abs/2509.19605)  
 **代码**: [fmihpc/spacecast](https://github.com/fmihpc/spacecast)  
 **领域**: 图像生成  
-**关键词**: space weather, graph neural network, probabilistic forecasting, hybrid-Vlasov, ensemble forecasting
+**关键词**: space weather, graph neural network, probabilistic forecasting, hybrid-Vlasov, ensemble forecasting  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/](https://papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/)  
 
 ## 一句话总结
 

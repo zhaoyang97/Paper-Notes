@@ -13,13 +13,17 @@ tags:
   - "Next-Token 对齐目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Place Test-Time Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dTWfCLSoyl](https://openreview.net/forum?id=dTWfCLSoyl)  
 **代码**: 无  
 **领域**: LLM效率 / 长上下文 / 测试时训练  
-**关键词**: 测试时训练, 快权重, 长上下文, MLP 复用, Next-Token 对齐目标
+**关键词**: 测试时训练, 快权重, 长上下文, MLP 复用, Next-Token 对齐目标  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/](https://papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/)  
 
 ## 一句话总结
 本文把 Transformer 里 MLP 块的下投影矩阵 $W_{down}$ 当作可在推理时更新的「快权重」，配上一个对齐 Next-Token Prediction 的训练目标和分块更新机制，让现成的预训练 LLM 不改架构、不从头训就「即插即用」获得测试时训练（TTT）能力，在 128k 乃至 256k 长上下文上稳定超过原模型与 GLA / DeltaNet / LaCT 等竞品。

@@ -13,13 +13,17 @@ tags:
   - "扩散模型后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionEdit: Benchmarking and Learning Motion-Centric Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wan_MotionEdit_Benchmarking_and_Learning_Motion-Centric_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/elainew728/motion-edit  
 **领域**: 图像生成 / 指令图像编辑  
-**关键词**: 运动编辑, 图像编辑基准, 光流奖励, 负感知微调, 扩散模型后训练
+**关键词**: 运动编辑, 图像编辑基准, 光流奖励, 负感知微调, 扩散模型后训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/](https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/)  
 
 ## 一句话总结
 这篇论文把"改主体动作/姿态/交互而不改外观"的**运动图像编辑**正式立成一个独立任务，从真实视频里挖出 10,157 对高质量"前后帧"三元组构建了 MotionEdit 数据集与基准，并提出 MotionNFT——一种用**光流运动对齐分**当奖励、扩展 DiffusionNFT 的后训练框架，让 FLUX.1 Kontext 和 Qwen-Image-Edit 在不损失通用编辑能力的前提下显著提升运动编辑保真度。

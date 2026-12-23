@@ -14,13 +14,17 @@ tags:
   - "ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClimaOoD: Improving Anomaly Segmentation via Physically Realistic Synthetic Data
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.02686](https://arxiv.org/abs/2512.02686)  
 **代码**: 暂无  
 **领域**: 自动驾驶  
-**关键词**: 异常分割, OoD检测, 合成数据, 天气增强, 扩散模型, ControlNet
+**关键词**: 异常分割, OoD检测, 合成数据, 天气增强, 扩散模型, ControlNet  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/](https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/)  
 
 ## 一句话总结
 

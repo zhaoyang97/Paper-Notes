@@ -13,13 +13,17 @@ tags:
   - "多教师蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.33791](https://arxiv.org/abs/2609.33791)  
 **OpenReview**: [https://openreview.net/forum?id=kK5dgC2n6K](https://openreview.net/forum?id=kK5dgC2n6K)  
 **领域**: 模型压缩  
-**关键词**: 在线策略蒸馏, KL 散度, 二值方向奖励, 高分歧词元, 多教师蒸馏
+**关键词**: 在线策略蒸馏, KL 散度, 二值方向奖励, 高分歧词元, 多教师蒸馏  
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/](https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/)  
 
 ## 一句话总结
 本文证明大语言模型在线策略蒸馏（OPD）并不需要精确的逆向 KL 散度幅度，仅保留极少数高分歧 token 朝向教师的二值更新方向即可复现甚至超越标准 OPD，并据此提出共识多教师在线蒸馏（C-MOPD），在数学与代码多领域融合上全面优于传统 MOPD。

@@ -13,13 +13,17 @@ tags:
   - "LLM后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Does Reinforcement Learning Generalize? A Feature-Level Mechanistic Study of Post-Training in Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2604.25011](https://arxiv.org/abs/2604.25011)  
 **代码**: https://github.com/danshi777/RL-generalization  
 **领域**: 强化学习后训练 / 机制可解释性  
-**关键词**: 强化学习泛化、SFT遗忘、Sparse Crosscoder、特征干预、LLM后训练
+**关键词**: 强化学习泛化、SFT遗忘、Sparse Crosscoder、特征干预、LLM后训练  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/](https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/)  
 
 ## 一句话总结
 本文用严格受控的 SFT/RL 后训练对比和 Sparse Crosscoder 特征对齐发现：SFT 会快速形成大量专门化特征，而 RL 更像是在保留基座表示的同时逐步增强少量跨任务泛化特征，且这些特征被置零会显著伤害 RL 泛化、被放大则能提升基座模型表现。

@@ -13,6 +13,9 @@ tags:
   - "attack success rate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuidedBench: Measuring and Mitigating the Evaluation Discrepancies of In-the-wild LLM Jailbreak Methods
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SproutNan/AI-Safety_Benchmark](https://github.com/SproutNan/AI-Safety_Benchmark)  
 **领域**: AI 安全 / 越狱攻击评测  
 **关键词**: jailbreak evaluation, LLM safety, benchmark, LLM-as-a-judge, attack success rate  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/](https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/)  
 
 ## 一句话总结
 通过系统测量 37 篇越狱研究，本文揭示现有越狱评测因"缺乏逐案标准"而严重失真，并提出 GuidedBench——一个带逐题打分指南（scoring guidelines）的评测系统，把主观的"是否成功越狱"判断转化为客观的"指南要点是否命中"检查，使评测者间方差至少降低 76.03%。

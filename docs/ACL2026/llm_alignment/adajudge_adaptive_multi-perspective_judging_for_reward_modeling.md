@@ -13,13 +13,17 @@ tags:
   - "偏好学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaJudge: Adaptive Multi-Perspective Judging for Reward Modeling
 
 **会议**: ACL 2026  
 **arXiv**: [2601.08097](https://arxiv.org/abs/2601.08097)  
 **代码**: 待确认  
 **领域**: 对齐RLHF  
-**关键词**: 奖励模型, 自适应池化, Mixture-of-Pooling, 表示精炼, 偏好学习
+**关键词**: 奖励模型, 自适应池化, Mixture-of-Pooling, 表示精炼, 偏好学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/](https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/)  
 
 ## 一句话总结
 针对奖励模型普遍用「固定池化（如 last-token）把整条序列压成一个标量」带来的两个结构性缺陷——固定的空间归纳偏置与生成式 backbone 表示不适配判别——AdaJudge 先用门控精炼块把 backbone 表示重塑到判别空间，再用「域感知门控的多视角池化」按 prompt 动态融合 last-token / mean / attention 三种池化证据，在 RM-Bench 和 JudgeBench 上让 4B/8B 模型超过 27B 的 off-the-shelf 强奖励模型。

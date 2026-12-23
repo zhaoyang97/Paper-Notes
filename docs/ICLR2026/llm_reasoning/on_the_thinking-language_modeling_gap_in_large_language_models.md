@@ -13,13 +13,17 @@ tags:
   - "推理偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Thinking-Language Modeling Gap in Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lSWIzMX2Ie](https://openreview.net/forum?id=lSWIzMX2Ie)  
 **代码**: https://causalcoat.github.io/lot  
 **领域**: LLM推理  
-**关键词**: 结构因果模型, 隐式表达, 语言-思维差距, prompt 干预, 推理偏差
+**关键词**: 结构因果模型, 隐式表达, 语言-思维差距, prompt 干预, 推理偏差  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/)  
 
 ## 一句话总结
 本文用结构因果模型刻画"LLM 从人类语言学思考"这一过程，指出语言只是知识的载体而非思维本身，因此训练数据里的表达习惯会把偏差注入模型——当关键信息以"隐式表达"出现时 LLM 会忽略它，并提出一个 prompt 级干预 LoT（observe / expand / echo）在 11 个任务、4 个代表性 LLM 上缓解这种偏差。

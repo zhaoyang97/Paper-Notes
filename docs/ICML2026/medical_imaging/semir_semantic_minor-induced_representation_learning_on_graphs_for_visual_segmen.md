@@ -13,13 +13,17 @@ tags:
   - "精确 lifting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMIR: Semantic Minor-Induced Representation Learning on Graphs for Visual Segmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12389](https://arxiv.org/abs/2605.12389)  
 **代码**: 无（论文未提供仓库链接）  
 **领域**: 医学图像分割 / 图神经网络  
-**关键词**: 图 minor、少样本边界对齐、超像素、肿瘤分割、精确 lifting
+**关键词**: 图 minor、少样本边界对齐、超像素、肿瘤分割、精确 lifting  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/](https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/)  
 
 ## 一句话总结
 SEMIR 把体素栅格当作母图 $G$，通过参数化的边收缩 / 节点删除 / 边删除把它压成一张「边界对齐」的图 minor $H$（节点数从 $\sim10^7$ 降到 $\sim10^3$），用 5–20 张少样本黑盒优化 $\Theta$ 最大化边界 Dice，再在 minor 上用 GNN 做超节点分类，最后通过 minor 与体素之间的双射 exact lifting 回到原栅格——在 BraTS / KiTS / LiTS 三大肿瘤分割任务的少数类 Dice 上稳定超过 nnU-Net，且仅需 16GB T4 GPU。

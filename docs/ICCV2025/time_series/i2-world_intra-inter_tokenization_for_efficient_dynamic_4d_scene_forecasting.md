@@ -13,13 +13,17 @@ tags:
   - "自动驾驶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.09144](https://arxiv.org/abs/2507.09144)  
 **代码**: [GitHub](https://github.com/lzzzzzm/II-World)  
 **领域**: 时间序列  
-**关键词**: 4D occupancy forecasting, scene tokenization, 世界模型, 自回归生成, 自动驾驶
+**关键词**: 4D occupancy forecasting, scene tokenization, 世界模型, 自回归生成, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/](https://papernotes.org/ICCV2025/time_series/i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/)  
 
 ## 一句话总结
 

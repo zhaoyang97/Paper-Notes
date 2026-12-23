@@ -13,13 +13,17 @@ tags:
   - "AgentEvol"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentGym: Evolving Large Language Model-based Agents across Diverse Environments
 
 **会议**: ACL 2025  
 **arXiv**: [2406.04151](https://arxiv.org/abs/2406.04151)  
 **代码**: [https://github.com/WooooDyy/AgentGym](https://github.com/WooooDyy/AgentGym)  
 **领域**: LLM/NLP  
-**关键词**: 通用Agent、自我进化、多环境训练、行为克隆、AgentEvol
+**关键词**: 通用Agent、自我进化、多环境训练、行为克隆、AgentEvol  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/](https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/)  
 
 ## 一句话总结
 本文提出AgentGym框架，包含14种交互环境、89类任务、标准化轨迹数据集和评测基准，并提出AgentEvol自我进化算法，让LLM Agent通过跨环境探索和学习实现从模仿到自主进化，性能可达到SOTA模型水平。

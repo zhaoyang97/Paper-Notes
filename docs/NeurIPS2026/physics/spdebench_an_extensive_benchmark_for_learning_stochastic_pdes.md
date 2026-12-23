@@ -13,12 +13,16 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.18511](https://arxiv.org/abs/2505.18511)  
 **领域**: 物理驱动与仿真  
-**关键词**: 随机偏微分方程, 算子学习, 奇性SPDE, 重整化, 基准测试
+**关键词**: 随机偏微分方程, 算子学习, 奇性SPDE, 重整化, 基准测试  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/](https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/)  
 
 ## 一句话总结
 针对随机偏微分方程（SPDE）学习缺乏可控数据生成与多维度评估的空白，SPDEBench 构建了涵盖正则与奇性 SPDE（含严谨重整化方案）的跨维度统一基准，并引入 Sobolev 及路径空间分布等 7 大评估指标与物理感知基线模型 NSPDE-S。

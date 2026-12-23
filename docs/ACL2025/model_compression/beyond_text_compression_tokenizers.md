@@ -13,13 +13,17 @@ tags:
   - "text compression"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text Compression: Evaluating Tokenizers Across Scales
 
 **会议**: ACL 2025  
 **arXiv**: [2506.03101](https://arxiv.org/abs/2506.03101)  
 **代码**: 无  
 **领域**: LLM效率 / 模型压缩 / Tokenizer评估  
-**关键词**: tokenizer evaluation, scaling consistency, Zipf's law, multilingual, text compression
+**关键词**: tokenizer evaluation, scaling consistency, Zipf's law, multilingual, text compression  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/](https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/)  
 
 ## 一句话总结
 本文系统评估了 6 种 tokenizer 在 350M 和 2.7B 参数模型上的影响，发现 tokenizer 选择对英文任务影响极小但对多语言任务（如机器翻译）有显著且跨尺度一致的影响，并提出了基于 Zipf 定律的新型内在评估指标，比文本压缩率能更好地预测多语言场景下的下游性能。

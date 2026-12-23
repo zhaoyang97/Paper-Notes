@@ -13,13 +13,17 @@ tags:
   - "价值涂抹"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Memory in Model-Free RL with POPGym Arcade
 
 **会议**: ICML2026 Spotlight  
 **arXiv**: [2503.01450](https://arxiv.org/abs/2503.01450)  
 **代码**: https://github.com/bolt-research/popgym-arcade  
 **领域**: 强化学习 / POMDP / 记忆模型  
-**关键词**: model-free RL, POMDP, 记忆模型, recurrent state, 价值涂抹
+**关键词**: model-free RL, POMDP, 记忆模型, recurrent state, 价值涂抹  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/](https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/)  
 
 ## 一句话总结
 本文指出仅用回报来比较 RL 记忆模型并不可靠，作者构建了一个 GPU 加速的 MDP/POMDP "孪生"基准 POPGym Arcade，并提出 Observability Gap、Memory Bias、像素显著性和 Recall Density 四个工具，借此揭示了一种"价值涂抹（value smearing）"病理：记忆模型会把价值信用错误地分摊到无关的历史观测上，进而导致单个 OOD 观测就能通过 recurrent state 长期污染策略。

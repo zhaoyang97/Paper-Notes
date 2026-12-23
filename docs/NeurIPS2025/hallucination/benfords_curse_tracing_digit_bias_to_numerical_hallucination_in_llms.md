@@ -13,13 +13,17 @@ tags:
   - "选择性剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benford's Curse: Tracing Digit Bias to Numerical Hallucination in LLMs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01734](https://arxiv.org/abs/2506.01734)  
 **代码**: [https://github.com/shamy28/Benford-Curse](https://github.com/shamy28/Benford-Curse)  
 **领域**: 幻觉检测  
-**关键词**: Benford定律, 数字偏差, 数值幻觉, FFN神经元, 选择性剪枝
+**关键词**: Benford定律, 数字偏差, 数值幻觉, FFN神经元, 选择性剪枝  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/](https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/)  
 
 ## 一句话总结
 本文发现 LLM 的数值幻觉根源于预训练语料中符合 Benford 定律的数字频率分布——数字 1 出现概率 ~30% 而数字 9 仅 ~5%，这种偏差被 FFN 后期层的特定"数字选择性神经元"内化，提出数字选择性分数（DSC）定位偏差神经元并通过剪枝 0.01% 的神经元修正 1.36-3.49% 的错误预测。

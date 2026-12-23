@@ -13,13 +13,17 @@ tags:
   - "教师模型选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenThoughts: Data Recipes for Reasoning Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7xjoTuaNmN](https://openreview.net/forum?id=7xjoTuaNmN)  
 **代码**: https://openthoughts.ai (数据与模型开源)  
 **领域**: LLM推理  
-**关键词**: 推理蒸馏, SFT数据配方, 数据筛选, 多答案采样, 教师模型选择
+**关键词**: 推理蒸馏, SFT数据配方, 数据筛选, 多答案采样, 教师模型选择  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/)  
 
 ## 一句话总结
 作者用 1000+ 组受控实验把"推理模型 SFT 数据该怎么造"这件事拆成六个流水线阶段逐个消融，得出一套简单却反直觉的数据配方（少而精的题源 + LLM 难度/长度筛题 + 每题采 16 次答案 + 跳过答案验证 + 用更弱的 QwQ-32B 当教师），据此造出 OpenThoughts3-1.2M 数据集并训出 OpenThinker3-7B，在 AIME25/LiveCodeBench/GPQA 上分别比 R1-Distill-7B 高出 15.3/17.2/20.5 个百分点，成为同规模开源数据 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "WEIRD 偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culture in Action: Evaluating Text-to-Image Models through Social Activities
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: https://sinamalakouti.github.io/AHEaD/  
 **代码**: 待确认  
 **领域**: 生成模型评测 / 文本到图像 / 文化忠实度 / Benchmark  
-**关键词**: T2I 评测、文化忠实度、社会活动、可解释指标、WEIRD 偏见
+**关键词**: T2I 评测、文化忠实度、社会活动、可解释指标、WEIRD 偏见  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/)  
 
 ## 一句话总结
 这篇论文指出现有文本到图像（T2I）评测只关注"食物/地标/服饰"这类静态物件、忽视了真正承载文化的社会活动，于是构建了 CULTIVate 基准（16 国 × 576 项社会活动 × 1.9 万张生成图）并提出 AHEaD 框架——用 LLM 生成的"文化描述子"把图像分解成可解释维度，从对齐/幻觉/夸张/多样性四个角度量化文化忠实度，其复合指标 FAITH 与人类判断的相关性比基线高 27%，并揭示出 T2I 模型对全球北方文化系统性地比全球南方更忠实。

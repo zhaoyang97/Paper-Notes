@@ -13,6 +13,9 @@ tags:
   - "持续学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Finetuning of Vision-Language-Action Robot Policies via Parameter Merging
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Page](https://retain.yajatyadav.com)  
 **代码**: 待开源（作者承诺评审期分享并公开）  
 **领域**: 机器人 / 具身智能 / VLA / 模型合并  
-**关键词**: VLA策略, 鲁棒微调, 权重插值, 模型合并, 持续学习
+**关键词**: VLA策略, 鲁棒微调, 权重插值, 模型合并, 持续学习  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/](https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/)  
 
 ## 一句话总结
 针对通用机器人策略在小样本微调时既丢失泛化能力又过拟合的问题，本文提出 RETAIN——直接在**权重空间**对微调前后的策略做线性插值，无需额外训练或推理开销，就能让单个策略既稳健完成新技能的各种变体（OOD），又保留预训练通用能力，真机 OOD 平均成功率比此前最好方法高约 40%。

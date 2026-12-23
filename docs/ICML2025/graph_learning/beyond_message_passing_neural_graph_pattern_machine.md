@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Message Passing: Neural Graph Pattern Machine
 
 **会议**: ICML2025  
 **arXiv**: [2501.18739](https://arxiv.org/abs/2501.18739)  
 **代码**: [GitHub - GPM](https://github.com/Zehong-Wang/GPM)  
 **领域**: 图学习  
-**关键词**: 图模式, 随机游走, 消息传递, 子结构编码, Graph Transformer
+**关键词**: 图模式, 随机游走, 消息传递, 子结构编码, Graph Transformer  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/](https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/)  
 
 ## 一句话总结
 提出 Neural Graph Pattern Machine (GPM)，用随机游走采样图模式，通过语义路径与匿名路径的双编码器捕捉节点特征和拓扑结构，再用 Transformer 识别任务相关的关键模式，彻底绕过消息传递范式，在节点/边/图级任务上全面超越 SOTA。

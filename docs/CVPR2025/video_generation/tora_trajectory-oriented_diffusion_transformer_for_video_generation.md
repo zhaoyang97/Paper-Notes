@@ -12,13 +12,17 @@ tags:
   - "光流编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tora: Trajectory-Oriented Diffusion Transformer for Video Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2407.21705](https://arxiv.org/abs/2407.21705)  
 **代码**: [https://github.com/alibaba/Tora](https://github.com/alibaba/Tora)  
 **领域**: 图像生成 / 视频生成  
-**关键词**: 视频生成, 运动控制, Diffusion Transformer, 轨迹引导, 光流编码
+**关键词**: 视频生成, 运动控制, Diffusion Transformer, 轨迹引导, 光流编码  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/](https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/)  
 
 ## 一句话总结
 提出 Tora，首个面向轨迹控制的 Diffusion Transformer（DiT）视频生成框架，通过轨迹提取器（3D VAE 编码运动轨迹为时空 patch）和运动引导融合器（自适应归一化注入 DiT 块），实现了可扩展的、支持多分辨率/多时长/多宽高比的轨迹控制视频生成，在 128 帧测试中轨迹精度比 UNet 方法高 3-5 倍。

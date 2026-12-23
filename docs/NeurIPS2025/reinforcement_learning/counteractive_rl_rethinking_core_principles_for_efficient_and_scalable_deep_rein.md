@@ -13,13 +13,17 @@ tags:
   - "零额外开销"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counteractive RL: Rethinking Core Principles for Efficient and Scalable Deep Reinforcement Learning
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2603.15871](https://arxiv.org/abs/2603.15871)  
 **代码**: 待确认  
 **领域**: 强化学习 / 样本效率  
-**关键词**: Counteractive TD, 最小化Q值, 时间差分, Atari 100K, 零额外开销
+**关键词**: Counteractive TD, 最小化Q值, 时间差分, Atari 100K, 零额外开销  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/](https://papernotes.org/NeurIPS2025/reinforcement_learning/counteractive_rl_rethinking_core_principles_for_efficient_and_scalable_deep_rein/)  
 
 ## 一句话总结
 CoAct TD Learning 颠覆 ε-greedy 的随机探索范式——以概率 ε 选择最小化 $Q(s,a)$ 的动作（而非随机动作）来获取高时间差分信号，理论证明其产生更大 TD 误差，在 Atari 100K 上实现 248% 性能提升，仅需改动 2 行代码且零额外计算。

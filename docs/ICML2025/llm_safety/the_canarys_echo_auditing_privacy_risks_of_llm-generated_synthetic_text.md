@@ -13,13 +13,17 @@ tags:
   - "差分隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Canary's Echo: Auditing Privacy Risks of LLM-Generated Synthetic Text
 
 **会议**: ICML 2025  
 **arXiv**: [2502.14921](https://arxiv.org/abs/2502.14921)  
 **代码**: 无公开代码  
 **领域**: AI Safety / 隐私安全  
-**关键词**: 成员推断攻击, 合成数据隐私, LLM 隐私审计, 金丝雀攻击, 差分隐私
+**关键词**: 成员推断攻击, 合成数据隐私, LLM 隐私审计, 金丝雀攻击, 差分隐私  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/](https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/)  
 
 ## 一句话总结
 本文设计了针对 LLM 生成的合成数据的成员推断攻击（MIA），揭示合成数据会泄露训练数据信息；进一步发现针对模型的金丝雀（canary）在合成数据发布场景下效果不佳，提出利用自回归模型特性设计的新型金丝雀——拥有同分布前缀和高困惑度后缀，能在合成数据中留下可检测的痕迹，显著提升隐私审计能力。

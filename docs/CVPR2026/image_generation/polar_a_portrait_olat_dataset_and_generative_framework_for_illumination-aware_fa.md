@@ -13,13 +13,17 @@ tags:
   - "HDR 环境光"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POLAR: A Portrait OLAT Dataset and Generative Framework for Illumination-Aware Face Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_POLAR_A_Portrait_OLAT_Dataset_and_Generative_Framework_for_Illumination-Aware_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://rex0191.github.io/POLAR/）  
 **领域**: 图像生成 / 人像重光照  
-**关键词**: OLAT、人脸重光照、光台、Flow/Bridge Matching、HDR 环境光
+**关键词**: OLAT、人脸重光照、光台、Flow/Bridge Matching、HDR 环境光  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/](https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/)  
 
 ## 一句话总结
 作者一边采集了目前开源规模最大的人脸 OLAT（单光源逐一点亮）数据集 POLAR（220 人、156 个光源方向、32 视角、16 表情、4K），一边训练一个基于「latent bridge matching」的生成模型 POLARNet，从一张均匀打光的人像直接一步生成各方向的单光响应，再线性叠加成任意 HDR 环境光下的重光照，物理一致且能跨身份泛化。

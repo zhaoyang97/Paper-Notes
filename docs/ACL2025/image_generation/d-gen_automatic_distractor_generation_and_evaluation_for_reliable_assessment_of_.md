@@ -13,13 +13,17 @@ tags:
   - "entropy analysis"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-GEN: Automatic Distractor Generation and Evaluation for Reliable Assessment of Generative Models
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.13439](https://arxiv.org/abs/2504.13439)  
 **代码**: [GitHub](https://github.com/emorynlp/D-Gen)  
 **领域**: 图像生成  
-**关键词**: distractor generation, multiple-choice evaluation, LLM benchmark, ranking alignment, entropy analysis
+**关键词**: distractor generation, multiple-choice evaluation, LLM benchmark, ranking alignment, entropy analysis  
+**网页版**: [https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/](https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/)  
 
 ## 一句话总结
 提出 D-GEN——首个开源干扰项生成模型（LLaMA微调，8B/70B），自动将开放式评测题转为多选题格式，配套排名对齐+熵分析两种评估方法验证干扰项质量，在 MMLU 上 Spearman's ρ=0.99 保持模型排名一致性。

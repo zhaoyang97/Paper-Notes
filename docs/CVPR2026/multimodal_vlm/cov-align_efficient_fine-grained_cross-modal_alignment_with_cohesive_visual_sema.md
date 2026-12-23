@@ -13,6 +13,9 @@ tags:
   - "可变形注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoV-Align: Efficient Fine-grained Cross-Modal Alignment with Cohesive Visual Semantics Priority
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态VLM  
 **关键词**: 跨模态对齐, 细粒度图文检索, 无文本引导聚合, 视觉语义区域, 可变形注意力  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/](https://papernotes.org/CVPR2026/multimodal_vlm/cov-align_efficient_fine-grained_cross-modal_alignment_with_cohesive_visual_sema/)  
 
 ## 一句话总结
 CoV-Align 提出"先把图像 patch 在**没有文本参与**的情况下聚合成语义区域、再做区域-词对齐"的细粒度图文检索框架，用可变形注意力 + 一致性分配注意力生成区域、再用空间集中损失和视觉对比损失收紧区域质量，在 Flickr30K / MS-COCO 上刷新 SOTA 的同时比文本引导方法快 3–5 倍。

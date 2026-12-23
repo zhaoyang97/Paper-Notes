@@ -13,13 +13,17 @@ tags:
   - "AIGC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComfyUI-Copilot: An Intelligent Assistant for Automated Workflow Development
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05010](https://arxiv.org/abs/2506.05010)  
 **代码**: [https://github.com/AIDC-AI/ComfyUI-Copilot](https://github.com/AIDC-AI/ComfyUI-Copilot)  
 **领域**: 其他  
-**关键词**: ComfyUI, Multi-Agent Framework, Workflow Generation, LLM Agent, AIGC
+**关键词**: ComfyUI, Multi-Agent Framework, Workflow Generation, LLM Agent, AIGC  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/](https://papernotes.org/ACL2025/llm_nlp/comfyui-copilot_an_intelligent_assistant_for_automated_workflow_development/)  
 
 ## 一句话总结
 

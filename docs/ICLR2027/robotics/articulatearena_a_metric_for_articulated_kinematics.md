@@ -13,6 +13,9 @@ tags:
   - "树编辑距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArticulateArena: A Metric for Articulated Kinematics
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=uXMvBKVv3M](https://openreview.net/forum?id=uXMvBKVv3M)  
 **论文**: [Project Page](https://heyumeng.com/ArticulateArena-web/)  
 **领域**: 机器人  
-**关键词**: 铰接物体, 运动学评测指标, 螺旋理论, 李代数, 树编辑距离
+**关键词**: 铰接物体, 运动学评测指标, 螺旋理论, 李代数, 树编辑距离  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/](https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/)  
 
 ## 一句话总结
 本文提出表示不变的铰接运动学度量 ArticulateArena（基于李代数端点旋量商距离、径向紧化与运动感知树编辑距离）并构建包含 19,977 个物体的基准 ArticulateArena-20K，解决了现有分参数评测协议违背度量公理、病态奇异和无法处理连续关节的问题，并在 200 个物体上重新排序了 8 个主流重建与生成方法。

@@ -13,12 +13,16 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Progressive Robust Learning for Open-World Continual Category Discovery
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5JwUWsewWH](https://openreview.net/forum?id=5JwUWsewWH)  
 **领域**: 自监督 / 类别发现  
-**关键词**: 持续类别发现, 开放世界, 域偏移, 高频谱, 最优传输
+**关键词**: 持续类别发现, 开放世界, 域偏移, 高频谱, 最优传输  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/](https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/)  
 
 ## 一句话总结
 PRISM 提出"开放世界持续类别发现"（OW-CCD）这一更现实的设定——数据流里既冒出新类别又夹带域偏移，并用"高频分流 + 稀疏最优传输匹配 + 不变知识迁移"三件套，在 SSB-C 与 DomainNet 上稳定刷新 CCD SOTA（CUB-C 干净域涨 15.1%）。

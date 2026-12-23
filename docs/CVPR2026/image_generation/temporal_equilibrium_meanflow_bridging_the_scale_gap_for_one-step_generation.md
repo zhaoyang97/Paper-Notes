@@ -13,13 +13,17 @@ tags:
   - "边界调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Equilibrium MeanFlow: Bridging the Scale Gap for One-Step Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Temporal_Equilibrium_MeanFlow_Bridging_the_Scale_Gap_for_One-Step_Generation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://temf.github.io）  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 一步生成, MeanFlow, Flow Matching, 梯度方差均衡, 边界调度
+**关键词**: 一步生成, MeanFlow, Flow Matching, 梯度方差均衡, 边界调度  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/](https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/)  
 
 ## 一句话总结
 针对 MeanFlow 一步生成在加大"轨迹样本"比例时训练崩坏的问题，本文诊断出根因是不同时间尺度的梯度方差严重失衡，提出"时间均衡加权 + 动态边界调度"两个零额外推理开销的改动，把 ImageNet 256×256 的 1-NFE FID 刷到 2.62，超过所有扩散/流式一步方法。

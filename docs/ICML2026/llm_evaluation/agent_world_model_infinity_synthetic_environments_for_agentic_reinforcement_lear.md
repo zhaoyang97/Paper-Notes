@@ -13,6 +13,9 @@ tags:
   - "可执行世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Snowflake-Labs/agent-world-model  
 **领域**: LLM Agent / 强化学习  
 **关键词**: Agent 环境合成, 工具调用, MCP, 强化学习, 可执行世界模型  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/](https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/)  
 
 ## 一句话总结
 本文提出 Agent World Model，一条从场景、任务、数据库、MCP 工具接口到验证器的全合成流水线，生成 1000 个可执行数据库驱动环境，并用它们训练工具调用 Agent，在 BFCLv3、$\tau^2$-bench 和 MCP-Universe 上取得更强的域外泛化。

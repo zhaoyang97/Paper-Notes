@@ -13,13 +13,17 @@ tags:
   - "心理语言学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Existence Proof for Neural Language Models That Can Explain Garden-Path Effects via Surprisal
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18293](https://arxiv.org/abs/2604.18293)  
 **代码**: [github](https://github.com/osekilab/RE-GPE)  
 **领域**: LLM/NLP  
-**关键词**: 惊奇度理论, 花园路径效应, 人类阅读时间, 语言模型微调, 心理语言学
+**关键词**: 惊奇度理论, 花园路径效应, 人类阅读时间, 语言模型微调, 心理语言学  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/](https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/)  
 
 ## 一句话总结
 

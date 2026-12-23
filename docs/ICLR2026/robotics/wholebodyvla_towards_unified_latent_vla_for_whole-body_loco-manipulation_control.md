@@ -13,13 +13,17 @@ tags:
   - "全身控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control
 
 **会议**: ICLR 2026  
 **论文**: [OpenReview / 项目页](https://opendrivelab.com/WholeBodyVLA)  
 **代码**: 项目页 https://opendrivelab.com/WholeBodyVLA （未明确开源仓库）  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: 人形机器人, loco-manipulation, 潜在动作模型, VLA, 全身控制
+**关键词**: 人形机器人, loco-manipulation, 潜在动作模型, VLA, 全身控制  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/](https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/)  
 
 ## 一句话总结
 WholeBodyVLA 让双足人形机器人第一次在大空间里端到端地完成「边走边操作」的任务：靠两个分开训练的潜在动作模型（LAM）从大量「无动作标签」的第一视角人类视频里学到行走+操作先验，再配一个专为 loco-manipulation 定制的离散指令 RL 底层控制器，在 AgiBot X2 上比之前的 baseline 平均成功率高 21.3%。

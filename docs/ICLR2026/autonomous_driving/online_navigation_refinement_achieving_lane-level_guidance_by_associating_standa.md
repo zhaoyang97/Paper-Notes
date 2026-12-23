@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Navigation Refinement: Achieving Lane-Level Guidance by Associating Standard-Definition and Online Perception Maps
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=epbzV3FLcI](https://openreview.net/forum?id=epbzV3FLcI)  
 **代码**: https://github.com/WallelWan/OMA-MAT  
 **领域**: 自动驾驶 / 高精地图 / 车道级导航  
-**关键词**: 车道级导航, SD地图, 在线感知地图, 地图关联, Transformer
+**关键词**: 车道级导航, SD地图, 在线感知地图, 地图关联, Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/](https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/)  
 
 ## 一句话总结
 本文提出"在线导航精化"(ONR)这一新任务——把基于 SD 地图的道路级路线精化成车道级导航，做法是用一个带路径感知注意力与空间注意力的轻量 Transformer(MAT)，把异构的 SD 地图与车端在线感知地图做"图到图"关联，在自建的 OMA 数据集上以 34ms 延迟超过所有地图匹配基线。

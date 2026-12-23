@@ -12,6 +12,9 @@ tags:
   - "组合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无（基于 PyTorch 实现）  
 **领域**: 其他  
 **关键词**: 0-1损失, 线性分类, 精确算法, 超平面排列, 组合优化  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/](https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/)  
 
 ## 一句话总结
 提出增量单元枚举算法（ICE），首个具有严格证明的独立算法，可以在 $O(N^{D+1})$ 时间内精确求解0-1损失线性分类问题的全局最优解，并扩展到多项式超曲面分类。

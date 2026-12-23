@@ -13,6 +13,9 @@ tags:
   - "上下文影响"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Reliability of Large Language Models for Causal Discovery
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/WilliamsToTo/causality_llm](https://github.com/WilliamsToTo/causality_llm)  
 **领域**: 因果推理  
 **关键词**: 因果发现, LLM可靠性, 记忆化, 预训练数据, 上下文影响  
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/](https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/)  
 
 ## 一句话总结
 利用开源 LLM（OLMo、BLOOM）可访问的预训练语料库，实证验证了"因果鹦鹉"假说——LLM 识别因果关系的能力与预训练数据中该关系的出现频率高度相关（Spearman r=0.9），且错误因果关系的存在和上下文变化都会显著影响预测可靠性。

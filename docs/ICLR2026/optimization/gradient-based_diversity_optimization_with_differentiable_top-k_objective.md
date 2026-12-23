@@ -13,13 +13,17 @@ tags:
   - "推荐系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Based Diversity Optimization with Differentiable Top-$k$ Objective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cuzWopwoZG](https://openreview.net/forum?id=cuzWopwoZG)  
 **代码**: 待确认  
 **领域**: 优化 / 多目标学习 / 可微排序  
-**关键词**: 可微排序, top-k 多样性, 多目标优化, MGDA, 推荐系统
+**关键词**: 可微排序, top-k 多样性, 多目标优化, MGDA, 推荐系统  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/](https://papernotes.org/ICLR2026/optimization/gradient-based_diversity_optimization_with_differentiable_top-k_objective/)  
 
 ## 一句话总结
 把"top-$k$ 集合的多样性"这个本来不可导的目标，用可微排序（soft-rank）松弛成可以直接塞进梯度训练的损失，再用 MGDA 自适应地平衡"相关性 vs 多样性"两个对立梯度，从而无需改模型结构、无需后处理就能在训练里同时优化两者；在五个推荐数据集上以几乎不掉精度的代价显著提升多样性。

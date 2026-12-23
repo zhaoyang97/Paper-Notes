@@ -13,13 +13,17 @@ tags:
   - "VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoDet: A Dataset for Infographic Element Detection
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.17473](https://arxiv.org/abs/2505.17473)  
 **代码**: [https://github.com/InfoDet2025/InfoDet](https://github.com/InfoDet2025/InfoDet)  
 **领域**: 目标检测 / 文档理解  
-**关键词**: 信息图检测, 图表理解, 数据集, Grounded CoT, VLM
+**关键词**: 信息图检测, 图表理解, 数据集, Grounded CoT, VLM  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/](https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/)  
 
 ## 一句话总结
 构建了一个大规模信息图元素检测数据集（101,264 张信息图、1420 万标注），涵盖图表和人类可识别对象两大类，并提出 Grounded CoT 方法利用检测结果提升 VLM 的图表理解能力。

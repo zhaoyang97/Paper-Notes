@@ -13,13 +13,17 @@ tags:
   - "无阈值检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping the Homophily Trap: A Threshold-free Graph Outlier Detection Framework via Clustering-guided Edge Reweighting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z8f0whjttd](https://openreview.net/forum?id=Z8f0whjttd)  
 **代码**: 暂未开源  
 **领域**: 图学习 / 图异常检测  
-**关键词**: 图离群检测, 同质性陷阱, 边重加权, 聚类伪标签, 无阈值检测
+**关键词**: 图离群检测, 同质性陷阱, 边重加权, 聚类伪标签, 无阈值检测  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/](https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/)  
 
 ## 一句话总结
 针对图卷积在异常检测中因"邻居聚合"把正常节点表征污染成异常的"同质性陷阱"，本文提出 CER-GOD：用一个可学习掩码自适应削弱异质邻居之间的边权，再用一个二聚类检测器在无监督下生成伪标签来反过来指导掩码、并直接给出无需阈值的异常分数，配上一个多样性损失防止聚类塌缩，在 8 个基准上刷出新 SOTA（Email 数据集 AUC 96.98%，比次优高 12% 以上）。

@@ -13,6 +13,9 @@ tags:
   - "形式化验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Veri-Sure: Multi-Agent RTL Code Generation with Temporal Tracing, Slicing and Formal Verification
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=b570WrnLlN](https://openreview.net/forum?id=b570WrnLlN)  
 **代码**: [https://github.com/Veri-Sure/Veri-Sure](https://github.com/Veri-Sure/Veri-Sure)  
 **领域**: 代码智能  
-**关键词**: RTL代码生成, 多智能体系统, 时序波形追踪, 静态程序切片, 形式化验证
+**关键词**: RTL代码生成, 多智能体系统, 时序波形追踪, 静态程序切片, 形式化验证  
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/](https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/)  
 
 ## 一句话总结
 针对大模型在硬件RTL生成中仿真反馈稀疏、全文件重写易引入回归以及跨轮次语义漂移等痛点，Veri-Sure提出了包含设计契约、基于波形的时序追踪、静态依赖切片局部补丁与形式化验证的多智能体闭环框架，并在工业级基准VerilogEval-v2-EXT上取得了93.30%的最高功能正确率。

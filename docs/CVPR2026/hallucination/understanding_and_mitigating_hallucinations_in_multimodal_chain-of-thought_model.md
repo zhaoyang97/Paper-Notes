@@ -13,13 +13,17 @@ tags:
   - "解码干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Hallucinations in Multimodal Chain-of-Thought Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.27201](https://arxiv.org/abs/2603.27201)  
 **代码**: [https://github.com/ASGO-MM/MCoT-hallucination](https://github.com/ASGO-MM/MCoT-hallucination)  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉、链式思维推理、发散思维、视觉熵、解码干预
+**关键词**: 多模态幻觉、链式思维推理、发散思维、视觉熵、解码干预  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/](https://papernotes.org/CVPR2026/hallucination/understanding_and_mitigating_hallucinations_in_multimodal_chain-of-thought_model/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Weisfeiler-Leman"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Persistence goes Spectral
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06571](https://arxiv.org/abs/2506.06571)  
 **代码**: [GitHub](https://github.com/Aalto-QuML/SpectRe/)  
 **领域**: 图学习 / 拓扑数据分析 / 图表示学习  
-**关键词**: 持续同调, 图拉普拉斯谱, GNN表达力, SpectRe, Weisfeiler-Leman
+**关键词**: 持续同调, 图拉普拉斯谱, GNN表达力, SpectRe, Weisfeiler-Leman  
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/](https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/)  
 
 ## 一句话总结
 提出 SpectRe——将图拉普拉斯谱信息融入持续同调（PH）图的新拓扑描述符，证明其表达力严格强于 PH 和谱信息单独使用，建立了局部稳定性理论，在合成和真实数据集上提升 GNN 的图分类能力。

@@ -13,13 +13,17 @@ tags:
   - "缓解策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifier-Free Guidance inside the Attraction Basin May Cause Memorization
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16738](https://arxiv.org/abs/2411.16738)  
 **代码**: [https://github.com/SonyResearch/mitigating_memorization](https://github.com/SonyResearch/mitigating_memorization)  
 **领域**: 扩散模型 / AI安全  
-**关键词**: 扩散模型记忆化, 吸引盆地, 分类器无关引导, 隐私泄露, 缓解策略
+**关键词**: 扩散模型记忆化, 吸引盆地, 分类器无关引导, 隐私泄露, 缓解策略  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/](https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/)  
 
 ## 一句话总结
 从动力系统视角提出"吸引盆地"概念解释扩散模型记忆化现象——CFG 在吸引盆地内施加会导致轨迹收敛到记忆化训练图像，通过检测转折点延迟 CFG 启动（配合反向引导 OG）可零额外开销地缓解记忆化。

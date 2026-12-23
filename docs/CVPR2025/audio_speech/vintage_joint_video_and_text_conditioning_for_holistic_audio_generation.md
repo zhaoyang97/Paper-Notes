@@ -13,13 +13,17 @@ tags:
   - "画外音"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinTAGe: Joint Video and Text Conditioning for Holistic Audio Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.10768](https://arxiv.org/abs/2412.10768)  
 **代码**: 待公开  
 **领域**: 音频语音 / 生成模型  
-**关键词**: 视频文本联合音频生成, Flow Transformer, 模态偏置, 教师引导, 画外音
+**关键词**: 视频文本联合音频生成, Flow Transformer, 模态偏置, 教师引导, 画外音  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/](https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/)  
 
 ## 一句话总结
 

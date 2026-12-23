@@ -13,6 +13,9 @@ tags:
   - "字典学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilinear autoencoders find interpretable manifolds
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=8DjmmLUDAy](https://openreview.net/forum?id=8DjmmLUDAy)  
 **代码**: [https://github.com/tdooms/bae](https://github.com/tdooms/bae)  
 **领域**: 可解释性  
-**关键词**: 双线性自编码器, 机制可解释性, 概念流形, 二次表示假设, 字典学习
+**关键词**: 双线性自编码器, 机制可解释性, 概念流形, 二次表示假设, 字典学习  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/](https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/)  
 
 ## 一句话总结
 本文提出双线性自编码器（Bilinear Autoencoder），在提升后的二阶乘积空间中学习低秩二次潜变量，使模型无需事后聚类即可直接从权重谱分解中发现大语言模型激活中的多维可解释概念流形，并系统性降低重构误差。

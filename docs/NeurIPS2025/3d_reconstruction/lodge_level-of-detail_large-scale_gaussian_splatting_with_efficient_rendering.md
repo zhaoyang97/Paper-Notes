@@ -13,13 +13,17 @@ tags:
   - "LOD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/lodge_level-of-detail_large-scale_gaussian_splatting_with_efficient_rendering/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/lodge_level-of-detail_large-scale_gaussian_splatting_with_efficient_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LODGE: Level-of-Detail Large-Scale Gaussian Splatting with Efficient Rendering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23158](https://arxiv.org/abs/2505.23158)  
 **代码**: 有  
 **领域**: 重建与渲染  
-**关键词**: Gaussian Splatting, Level-of-Detail, 大规模场景, 高效渲染, LOD
+**关键词**: Gaussian Splatting, Level-of-Detail, 大规模场景, 高效渲染, LOD  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/lodge_level-of-detail_large-scale_gaussian_splatting_with_efficient_rendering/](https://papernotes.org/NeurIPS2025/3d_reconstruction/lodge_level-of-detail_large-scale_gaussian_splatting_with_efficient_rendering/)  
 
 ## 一句话总结
 

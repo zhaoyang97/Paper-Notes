@@ -13,6 +13,9 @@ tags:
   - "CTDE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Diffusion Model for Multi-Agent Dynamic Task Decomposition
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（基于 PyMARL）  
 **领域**: 图像生成  
 **关键词**: 任务分解, 条件扩散模型, 动作语义表示, 值分解, CTDE  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/](https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/)  
 
 ## 一句话总结
 提出 CD3T，一个两层层次化 MARL 框架：用条件扩散模型学习动作语义表示（以观测和他人动作为条件，预测下一观测和奖励），通过 k-means 聚类得到子任务划分，高层选择子任务、低层在受限动作空间执行策略，在 SMAC 的 Super Hard 场景上显著超越所有基线。

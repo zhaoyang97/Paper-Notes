@@ -13,13 +13,17 @@ tags:
   - "programmatic verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-CondChain: A Programmatically Verified Benchmark for Visually Grounded Deep Compositional Reasoning
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12266](https://arxiv.org/abs/2603.12266)  
 **代码**: [GitHub](https://github.com/Accio-Lab/MM-CondChain)  
 **领域**: 多模态VLM  
-**关键词**: MLLM 基准, 组合推理, conditional chain, 困难负样本, programmatic verification
+**关键词**: MLLM 基准, 组合推理, conditional chain, 困难负样本, programmatic verification  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/](https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/)  
 
 ## 一句话总结
 MM-CondChain 是首个针对视觉基础深层组合推理的 MLLM 基准，通过可验证程序中间表示（VPIR）自动构建多层条件链和链式硬负样本，最强模型仅获 53.33 Path F1，揭示深层组合推理是根本挑战。

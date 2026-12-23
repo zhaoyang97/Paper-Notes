@@ -13,6 +13,9 @@ tags:
   - "离散扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixed-Point Masked Generative Modeling
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=7Ox69QdIwT](https://openreview.net/forum?id=7Ox69QdIwT)  
 **代码**: [https://github.com/andreamiele/fp-mgm/](https://github.com/andreamiele/fp-mgm/)  
 **领域**: 图像生成  
-**关键词**: 掩码生成模型, 不动点求解器, 跨步一致性正则, 三状态重用, 离散扩散
+**关键词**: 掩码生成模型, 不动点求解器, 跨步一致性正则, 三状态重用, 离散扩散  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/](https://papernotes.org/NeurIPS2026/image_generation/fixed-point_masked_generative_modeling/)  
 
 ## 一句话总结
 本文提出面向掩码生成模型的不动点去噪框架 CoFRe，利用参数共享的不动点层替代中间固定深度的 Transformer 堆叠以支持自适应深度，并结合跨步一致性损失与 token 级三状态重用规则，在显著降低参数量和显存的同时大幅提升低前向预算下的生成质量。

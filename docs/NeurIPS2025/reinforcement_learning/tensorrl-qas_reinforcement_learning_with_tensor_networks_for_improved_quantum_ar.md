@@ -12,13 +12,17 @@ tags:
   - "Variational Quantum Algorithms"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TensorRL-QAS: Reinforcement Learning with Tensor Networks for Improved Quantum Architecture Search
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.09371](https://arxiv.org/abs/2505.09371)  
 **代码**: [https://github.com/Aqasch/TensorRL-QAS](https://github.com/Aqasch/TensorRL-QAS)  
 **领域**: 量子计算 / 强化学习  
-**关键词**: Quantum Architecture Search, Reinforcement Learning, Tensor Networks, DMRG, Variational Quantum Algorithms
+**关键词**: Quantum Architecture Search, Reinforcement Learning, Tensor Networks, DMRG, Variational Quantum Algorithms  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/](https://papernotes.org/NeurIPS2025/reinforcement_learning/tensorrl-qas_reinforcement_learning_with_tensor_networks_for_improved_quantum_ar/)  
 
 ## 一句话总结
 

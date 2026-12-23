@@ -13,13 +13,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Steering with a Feedback Controller
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vzkEX2SwFD](https://openreview.net/forum?id=vzkEX2SwFD)  
 **代码**: https://github.com/dungnvnus/pid-steering  
 **领域**: 可解释性 / 激活引导（Activation Steering）  
-**关键词**: 激活引导, 控制理论, PID 控制器, 稳态误差, 安全对齐
+**关键词**: 激活引导, 控制理论, PID 控制器, 稳态误差, 安全对齐  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/](https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/)  
 
 ## 一句话总结
 本文把 LLM 激活引导（activation steering）重新解释成控制理论里的反馈控制问题，证明 ActAdd / DirAblate / Mean-AcT 这些主流方法本质上都是只有比例项的 P 控制器、因而带有消不掉的稳态误差，进而提出用完整的 PID 控制器来计算引导向量（PID Steering），在去毒、越狱、图像风格控制等任务上稳定超过原方法。

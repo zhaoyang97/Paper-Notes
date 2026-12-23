@@ -13,13 +13,17 @@ tags:
   - "领域基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSeriesExamAgent: Creating Time Series Reasoning Benchmarks at Scale
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DewXWSvQPH](https://openreview.net/forum?id=DewXWSvQPH)  
 **代码**: https://github.com/magwiazda/TimeSeriesExamAgent  
 **领域**: 时间序列 / 评测基准 / LLM推理 / Agent  
-**关键词**: 时间序列推理、自动出题、多智能体、LLM-as-Judge、领域基准
+**关键词**: 时间序列推理、自动出题、多智能体、LLM-as-Judge、领域基准  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/](https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/)  
 
 ## 一句话总结
 本文提出一套"可扩展造题"方法：先用人工模板 + 合成时间序列搭出域无关的 TimeSeriesExam 选择题基准，再用多智能体框架 TimeSeriesExamAgent 把这套思路推广到任意真实数据集——让生成器 LLM 写"出题模板"（Python 函数）、再经三级验证过滤，最终自动生成与人工基准多样性相当的领域专属推理题；实验发现即便最强 VLM 在这些题上平均准确率也只有 51.5%。

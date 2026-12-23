@@ -14,13 +14,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interleaved-Modal Chain-of-Thought
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.19488](https://arxiv.org/abs/2411.19488)  
 **代码**: [https://github.com/jungao1106/ICoT](https://github.com/jungao1106/ICoT)  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought, 多模态推理, VLM, 交错模态, 注意力选择, 即插即用
+**关键词**: Chain-of-Thought, 多模态推理, VLM, 交错模态, 注意力选择, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/](https://papernotes.org/CVPR2025/llm_reasoning/interleaved-modal_chain-of-thought/)  
 
 ## 一句话总结
 提出交错模态思维链（ICoT），在推理步骤中穿插图像区域 crop 作为视觉 rationale，通过无参数的 Attention-driven Selection（ADS）从输入图像中智能选取关键区域插入生成序列，在 Chameleon 和 Qwen2-VL 上相比现有多模态 CoT 提升高达 14%。

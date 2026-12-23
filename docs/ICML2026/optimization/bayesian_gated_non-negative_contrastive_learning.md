@@ -13,6 +13,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Gated Non-Negative Contrastive Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Cui-Peng-624/BayesNCL  
 **领域**: 自监督/表示学习  
 **关键词**: 对比学习, 非负表示, 贝叶斯门控, 语义解耦, 可解释性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/](https://papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/)  
 
 ## 一句话总结
 针对非负对比学习（NCL）中共享背景特征导致的优化冲突（梯度振荡），提出 BayesNCL，通过贝叶斯门控头为每个特征维度学习 Bernoulli 分布来动态过滤高频公共特征，在 ImageNet-100 上语义一致性提升 142.1% 且不牺牲下游准确率。

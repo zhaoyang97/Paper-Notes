@@ -13,6 +13,9 @@ tags:
   - "农业AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench](https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench)  
 **领域**: 目标检测  
 **关键词**: 作物病害诊断, 多模态数据集, 视觉语言模型, LoRA微调, 农业AI  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)  
 
 ## 一句话总结
 构建了包含13.7万张作物病害图像和100万问答对的CDDM数据集，并提出同时对视觉编码器、adapter和语言模型施加LoRA微调的策略，使Qwen-VL-Chat和LLaVA在作物病害诊断准确率上从个位数跃升至90%以上。

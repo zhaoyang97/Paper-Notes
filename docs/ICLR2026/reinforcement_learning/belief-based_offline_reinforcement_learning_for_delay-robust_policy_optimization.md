@@ -13,6 +13,9 @@ tags:
   - "D4RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Belief-Based Offline Reinforcement Learning for Delay-Robust Policy Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/SimonZhan-code/DT-CORL  
 **领域**: 强化学习  
 **关键词**: 离线强化学习, 延迟鲁棒控制, belief state, Transformer, D4RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/)  
 
 ## 一句话总结
 DT-CORL 用 Transformer belief model 从延迟观测和历史动作中预测当前潜在状态，并把这个 belief 表示直接嵌入保守离线策略迭代，使只在无延迟离线数据上训练的策略也能在部署时面对确定或随机延迟保持较稳的控制性能。

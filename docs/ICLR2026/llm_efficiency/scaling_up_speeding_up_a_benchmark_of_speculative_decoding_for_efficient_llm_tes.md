@@ -13,13 +13,17 @@ tags:
   - "多轮思考"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Up, Speeding Up: A Benchmark of Speculative Decoding for Efficient LLM Test-Time Scaling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DjOmnwX4wJ](https://openreview.net/forum?id=DjOmnwX4wJ)  
 **代码**: https://github.com/sunshy-1/SpecTTS-Bench (有)  
 **领域**: LLM效率 / 推测解码 / 测试时扩展  
-**关键词**: 推测解码, 测试时扩展, N-gram, Best-of-N, 多轮思考
+**关键词**: 推测解码, 测试时扩展, N-gram, Best-of-N, 多轮思考  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/)  
 
 ## 一句话总结
 这篇论文构建了首个专门评测「推测解码（speculative decoding）加速 LLM 测试时扩展（test-time scaling）」的基准，在 BoN 与多轮思考两种范式下统一协议对比了 9 种推测解码方法，核心发现是：测试时扩展产生的推理轨迹高度重复，连最简单的 N-gram 类方法（尤其 SAM）都能逼近甚至超过需要训练的 EAGLE-3，而把二者杂交的混合方法能拿到全场最高加速。

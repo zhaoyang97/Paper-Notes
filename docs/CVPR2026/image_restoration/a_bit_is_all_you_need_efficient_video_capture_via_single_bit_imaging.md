@@ -13,13 +13,17 @@ tags:
   - "低功耗传感器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bit is All You Need! Efficient Video Capture via Single Bit Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gandikota_A_Bit_is_All_You_Need_Efficient_Video_Capture_via_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 计算成像  
-**关键词**: 单比特成像, 计算视频, 时变阈值, 视频重建, 低功耗传感器
+**关键词**: 单比特成像, 计算视频, 时变阈值, 视频重建, 低功耗传感器  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/](https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/)  
 
 ## 一句话总结
 传感器端每个像素只采 1 比特、靠逐帧变化的阈值把强度信息"编码"进二值流，再用不含光流的视频重建网络把全比特深度视频恢复回来——既砍掉了功耗最大的高精度 ADC，又在 GoPro 上拿到 32.77 dB PSNR 的高保真重建。

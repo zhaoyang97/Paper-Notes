@@ -13,13 +13,17 @@ tags:
   - "得分函数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Perturbation Robustness to Enhance Out-of-Distribution Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18784](https://arxiv.org/abs/2503.18784)  
 **代码**: [https://github.com/wenxichen2746/Perturbation-Rectified-OOD-Detection](https://github.com/wenxichen2746/Perturbation-Rectified-OOD-Detection)  
 **领域**: 安全  
-**关键词**: 分布外检测, 扰动鲁棒性, 对抗训练, 后处理方法, 得分函数
+**关键词**: 分布外检测, 扰动鲁棒性, 对抗训练, 后处理方法, 得分函数  
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/](https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/)  
 
 ## 一句话总结
 

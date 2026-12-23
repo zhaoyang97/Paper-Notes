@@ -12,6 +12,9 @@ tags:
   - "density-connectivity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Evaluation of Density-Based Clusterings with Noise
 
 **会议**: ICLR2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/pasiweber/DISCO  
 **领域**: 聚类评估 / 数据挖掘 / 其他  
 **关键词**: 密度聚类, 内部聚类评价, 噪声标签, DISCO, density-connectivity  
+**网页版**: [https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/](https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "LLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Implicit Bias in Large Language Models by Attacking from a Psychometric Perspective
 
 **会议**: ACL 2025  
 **arXiv**: [2406.14023](https://arxiv.org/abs/2406.14023)  
 **代码**: [https://yuchenwen1.github.io/ImplicitBiasEvaluation](https://yuchenwen1.github.io/ImplicitBiasEvaluation)  
 **领域**: LLM/NLP - AI 安全与公平性  
-**关键词**: 隐式偏差, psychometrics, attack methodology, 公平性, LLM 评测
+**关键词**: 隐式偏差, psychometrics, attack methodology, 公平性, LLM 评测  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/](https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/)  
 
 ## 一句话总结
 借鉴认知与社会心理学中的三种心理测量学原理（目标转移、认知协调、模仿学习），设计 Disguise/Deception/Teaching 三类攻击方法来诱发 LLM 的隐式偏见，构建了双语基准 BUMBLE（12.7K 条目覆盖 9 类偏见），揭示所有主流 LLM 均存在可被激发的系统性隐式偏见。

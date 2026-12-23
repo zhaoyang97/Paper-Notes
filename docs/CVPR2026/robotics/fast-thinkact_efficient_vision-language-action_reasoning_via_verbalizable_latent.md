@@ -14,13 +14,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-ThinkAct: Efficient Vision-Language-Action Reasoning via Verbalizable Latent Planning
 
 **会议**: CVPR2026  
 **arXiv**: [2601.09708](https://arxiv.org/abs/2601.09708)  
 **代码**: [项目主页](https://jasper0314-huang.github.io/fast-thinkact/)  
 **领域**: 机器人  
-**关键词**: VLA, 推理, latent CoT, 知识蒸馏, 偏好学习, 机器人操作
+**关键词**: VLA, 推理, latent CoT, 知识蒸馏, 偏好学习, 机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/](https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/)  
 
 ## 一句话总结
 

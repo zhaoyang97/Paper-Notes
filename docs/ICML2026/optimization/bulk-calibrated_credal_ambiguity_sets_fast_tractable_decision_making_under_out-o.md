@@ -13,13 +13,17 @@ tags:
   - "决策鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bulk-Calibrated Credal Ambiguity Sets: Fast, Tractable Decision Making under Out-of-Sample Contamination
 
 **会议**: ICML2026  
 **arXiv**: [2601.21324](https://arxiv.org/abs/2601.21324)  
 **代码**: https://github.com/MengqiChenMC/credal-ambiguity-sets-code-repo  
 **领域**: 分布鲁棒优化 / 不精确概率 / 鲁棒统计  
-**关键词**: 分布鲁棒优化, Huber污染, 不精确概率, credal set, 决策鲁棒性
+**关键词**: 分布鲁棒优化, Huber污染, 不精确概率, credal set, 决策鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/](https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/)  
 
 ## 一句话总结
 针对"Huber（线性-vacuous）污染集放进无界空间会让最坏风险变成 $+\infty$、DRO 目标失效"这一老问题，本文提出**bulk-calibrated credal 模糊集**——从数据学一个高概率质量的"主体集"$\Xi_0$、把污染预算只放进 $\Xi_0$ 内、再用矩条件单独控住尾部，从而得到一个 **闭式 $\text{mean}+\sup$** 鲁棒目标，可化为常见损失下的 LP/SOCP 求解，又快又有限。

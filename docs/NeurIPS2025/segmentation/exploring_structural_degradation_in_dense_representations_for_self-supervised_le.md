@@ -13,13 +13,17 @@ tags:
   - "正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Structural Degradation in Dense Representations for Self-supervised Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17299](https://arxiv.org/abs/2510.17299)  
 **代码**: [GitHub](https://github.com/EldercatSAM/SSL-Degradation)  
 **领域**: 图像分割  
-**关键词**: 自监督学习, 稠密表示, 性能退化, 模型选择, 正则化
+**关键词**: 自监督学习, 稠密表示, 性能退化, 模型选择, 正则化  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/](https://papernotes.org/NeurIPS2025/segmentation/exploring_structural_degradation_in_dense_representations_for_self-supervised_le/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "大语言模型后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong On-Policy Distillation
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.26246](https://arxiv.org/abs/2607.26246)  
 **代码**: [https://github.com/Yu-Fangxu/W2S-OPD](https://github.com/Yu-Fangxu/W2S-OPD)  
 **领域**: LLM对齐  
-**关键词**: 弱到强泛化, 在策略蒸馏, 代理教师合成, 推理能力迁移, 大语言模型后训练
+**关键词**: 弱到强泛化, 在策略蒸馏, 代理教师合成, 推理能力迁移, 大语言模型后训练  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/](https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/)  
 
 ## 一句话总结
 本文提出弱到强在策略蒸馏框架 W2S-OPD，通过在 logit 空间提取一对弱模型的能力差方向并叠加到强学生自身的基座模型上合成代理教师，使强学生仅凭更弱、更廉价的模型监督即可超越直接蒸馏甚至超越领域教师本身。

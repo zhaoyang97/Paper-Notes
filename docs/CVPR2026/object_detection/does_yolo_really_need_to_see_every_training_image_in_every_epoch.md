@@ -13,13 +13,17 @@ tags:
   - "数据高效学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does YOLO Really Need to See Every Training Image in Every Epoch?
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17684](https://arxiv.org/abs/2603.17684)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: YOLO, 训练加速, 自适应采样, 抗遗忘, 数据高效学习
+**关键词**: YOLO, 训练加速, 自适应采样, 抗遗忘, 数据高效学习  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/](https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/)  
 
 ## 一句话总结
 

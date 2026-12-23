@@ -14,13 +14,17 @@ tags:
   - "黑盒追踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echoes of Ownership: Adversarial-Guided Dual Injection for Copyright Protection in MLLMs
 
 **会议**: CVPR2026  
 **arXiv**: [2602.18845](https://arxiv.org/abs/2602.18845)  
 **代码**: [GitHub](https://github.com/kunzhan/AGDI)  
 **领域**: 多模态大模型安全  
-**关键词**: MLLM版权保护, 对抗攻击, 触发图像, 双注入, CLIP语义对齐, 黑盒追踪
+**关键词**: MLLM版权保护, 对抗攻击, 触发图像, 双注入, CLIP语义对齐, 黑盒追踪  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/](https://papernotes.org/CVPR2026/multimodal_vlm/echoes_of_ownership_adversarial-guided_dual_injection_for_copyright_protection_i/)  
 
 ## 一句话总结
 

@@ -12,6 +12,9 @@ tags:
   - "SNIS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortized Simulation-Based Inference in Generalized Bayes via Neural Posterior Estimation
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/Komorebiww/amortized-generalized-bayes  
 **领域**: 科学计算 / 仿真推断  
 **关键词**: simulation-based inference, generalized Bayes, power posterior, neural posterior estimation, SNIS  
+**网页版**: [https://papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/](https://papernotes.org/ICML2026/others/amortized_simulation-based_inference_in_generalized_bayes_via_neural_posterior_e/)  
 
 ## 一句话总结
 这篇论文把 generalized Bayes 中的 power posterior 家族直接摊销到一个同时以观测 $x$ 和温度 $\beta$ 为条件的 neural posterior estimator 上，使不同观测和不同 $\beta$ 下的后验采样可通过一次前向传播完成，而不再需要每次运行 MCMC。

@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cell-Aware Hierarchical Multi-Modal Representations for Robust Molecular Modeling
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.21120](https://arxiv.org/abs/2511.21120)  
 **代码**: [https://github.com/limengran98/CHMR](https://github.com/limengran98/CHMR)  
 **领域**: 计算生物  
-**关键词**: 分子性质预测, 细胞感知表征, 层次化向量量化, 模态缺失, 多模态融合
+**关键词**: 分子性质预测, 细胞感知表征, 层次化向量量化, 模态缺失, 多模态融合  
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/](https://papernotes.org/AAAI2026/medical_nlp/learning_cell-aware_hierarchical_multi-modal_representations/)  
 
 ## 一句话总结
 

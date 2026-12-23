@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoNav: Mapless Zero-Shot Object Navigation with Panoramic Scene Parsing and Dynamic Memory
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06840](https://arxiv.org/abs/2511.06840)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 零样本目标导航, 全景场景解析, 动态记忆, 无地图导航, MLLM
+**关键词**: 零样本目标导航, 全景场景解析, 动态记忆, 无地图导航, MLLM  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/](https://papernotes.org/AAAI2026/robotics/panonav_mapless_zero-shot_object_navigation_with_panoramic_scene_parsing_and_dyn/)  
 
 ## 一句话总结
 

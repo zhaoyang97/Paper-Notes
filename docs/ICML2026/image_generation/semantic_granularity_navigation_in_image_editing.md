@@ -13,13 +13,17 @@ tags:
   - "语义粒度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Granularity Navigation in Image Editing
 
 **会议**: ICML 2026  
 **arXiv**: [2605.21190](https://arxiv.org/abs/2605.21190)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 真实图像编辑, 流匹配, 训练无关推理控制器, 尺度-进度解耦, 语义粒度
+**关键词**: 真实图像编辑, 流匹配, 训练无关推理控制器, 尺度-进度解耦, 语义粒度  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/](https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/)  
 
 ## 一句话总结
 NaviEdit 把 diffusion/flow 编辑器中"模型尺度坐标 = 编辑进度时钟"的隐式耦合拆开，在固定 step budget 下用一个训练无关的推理时控制器把算力集中在一个有效尺度窗口的密度上而非把范围扩到高噪声区，从而在 PIE-Bench / ImgEdit-Bench / 多种 flow backbone 上同时改善背景保真和语义一致性。

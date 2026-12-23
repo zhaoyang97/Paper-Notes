@@ -13,13 +13,17 @@ tags:
   - "偏好建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Preference: Redefining Training Paradigm of Human Preference Model for Text-to-Image Synthesis
 
 **会议**: ECCV 2024  
 **机构**: 中国科学技术大学
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 人类偏好模型, 文本到图像生成, 训练范式, 抗干扰损失, 偏好建模
+**关键词**: 人类偏好模型, 文本到图像生成, 训练范式, 抗干扰损失, 偏好建模  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/](https://papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)  
 
 ## 一句话总结
 

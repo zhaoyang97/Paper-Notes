@@ -14,12 +14,16 @@ tags:
   - "群表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 为什么高秩神经网络也能泛化？：基于 RKHS 的代数框架
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nCE7Sli461](https://openreview.net/forum?id=nCE7Sli461)  
 **领域**: 学习理论 / 泛化理论  
-**关键词**: 泛化界, Rademacher 复杂度, Koopman 算子, 再生核希尔伯特空间, 群表示
+**关键词**: 泛化界, Rademacher 复杂度, Koopman 算子, 再生核希尔伯特空间, 群表示  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/](https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/)  
 
 ## 一句话总结
 本文用 Koopman 算子、群表示和再生核希尔伯特空间（RKHS）把深层网络写成"算子乘积"的代数形式，推导出一个新的 Rademacher 复杂度界——其分母里出现权重矩阵的行列式 $\det(W_l^*W_l)^{1/4}$，从而在理论上解释了"高秩、大奇异值的权重矩阵反而泛化得好"这一经验现象，并且首次把这套 Koopman 理论扩展到 tanh、sigmoid、Leaky ReLU 等非光滑激活和有界数据空间上。

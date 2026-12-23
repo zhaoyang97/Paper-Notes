@@ -13,13 +13,17 @@ tags:
   - "身份保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsistCompose: Unified Multimodal Layout Control for Image Composition
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.18333](https://arxiv.org/abs/2511.18333)  
 **代码**: 无  
 **领域**: 图像生成 / 布局控制  
-**关键词**: 布局控制生成, 多实例图像合成, LELG, 坐标嵌入prompt, 身份保持
+**关键词**: 布局控制生成, 多实例图像合成, LELG, 坐标嵌入prompt, 身份保持  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/](https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/)  
 
 ## 一句话总结
 提出 ConsistCompose，通过将布局坐标直接嵌入语言prompt（LELG范式），在统一多模态框架中实现布局可控的多实例图像生成；构建340万样本的ConsistCompose3M数据集提供布局+身份监督；配合坐标感知CFG机制，在COCO-Position上实现布局IoU 7.2%提升和AP 13.7%提升，同时保持通用理解能力。

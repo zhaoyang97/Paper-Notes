@@ -13,6 +13,9 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Vehicle Routing Solver via Mixture of Specialized Experts under State-Decomposable MDP
 
 **会议**: NeurIPS 2025  
@@ -23,6 +26,7 @@ tags:
 **arXiv**: [2510.21453](https://arxiv.org/abs/2510.21453)  
 **代码**: 无  
 **领域**: 模型压缩  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/](https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "测试期计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Inference with Guided Reasoning: Stochastic Exploration for Recursive Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25230](https://arxiv.org/abs/2605.25230)  
 **OpenReview**: [https://openreview.net/forum?id=nZD0FHMUmR](https://openreview.net/forum?id=nZD0FHMUmR)  
 **领域**: Reasoning  
-**关键词**: 递归模型、隐空间推理、序列蒙特卡洛、费曼-卡茨倾斜、测试期计算
+**关键词**: 递归模型、隐空间推理、序列蒙特卡洛、费曼-卡茨倾斜、测试期计算  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/](https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/)  
 
 ## 一句话总结
 针对微型递归模型在测试期仅依赖单条确定性隐式推理轨迹容易陷入局部解的问题，本文将递归推理形式化为隐式轨迹上的近似贝叶斯推断，引入随机扰动生成粒子云并复用预训练 Q-head 实施在线重加权（SMC 框架），在无需重新训练的情况下大幅提升 Sudoku-Extreme 等任务的求解率，并提出了三项无需标签即可预先诊断引导有效性与不确定性的理论准则。

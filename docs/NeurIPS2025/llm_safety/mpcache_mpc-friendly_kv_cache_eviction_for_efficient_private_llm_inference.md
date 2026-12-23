@@ -13,13 +13,17 @@ tags:
   - "稀疏注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.06807](https://arxiv.org/abs/2501.06807)  
 **代码**: [GitHub](https://github.com/zengwenxuan/MPCache)  
 **领域**: AI安全  
-**关键词**: 隐私推理, 安全多方计算, KV缓存淘汰, LLM效率, 稀疏注意力
+**关键词**: 隐私推理, 安全多方计算, KV缓存淘汰, LLM效率, 稀疏注意力  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/](https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/)  
 
 ## 一句话总结
 

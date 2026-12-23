@@ -13,13 +13,17 @@ tags:
   - "MMDiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://armanzarei.github.io/SliderEdit ）  
 **领域**: 图像生成 / 指令式图像编辑  
-**关键词**: 指令式图像编辑, 连续控制, LoRA, 提示词抑制, MMDiT
+**关键词**: 指令式图像编辑, 连续控制, LoRA, 提示词抑制, MMDiT  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/](https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/)  
 
 ## 一句话总结
 SliderEdit 给指令式图像编辑模型（FLUX-Kontext、Qwen-Image-Edit）的每条子指令配一个"滑块"，通过一组共享低秩适配器加部分提示抑制损失，让用户连续、解耦地调节每个编辑的强度——从完全不施加到加倍夸张，而无需为每个属性单独训练。

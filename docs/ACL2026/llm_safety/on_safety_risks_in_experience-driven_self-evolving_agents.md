@@ -13,13 +13,17 @@ tags:
   - "安全效用权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Safety Risks in Experience-Driven Self-Evolving Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16968](https://arxiv.org/abs/2604.16968)  
 **代码**: 无  
 **领域**: 机器人/Agent安全  
-**关键词**: 自进化Agent, 经验驱动, 安全退化, 执行偏差, 安全效用权衡
+**关键词**: 自进化Agent, 经验驱动, 安全退化, 执行偏差, 安全效用权衡  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/](https://papernotes.org/ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents/)  
 
 ## 一句话总结
 

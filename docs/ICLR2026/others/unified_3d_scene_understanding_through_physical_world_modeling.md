@@ -13,13 +13,17 @@ tags:
   - "深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified 3D Scene Understanding Through Physical World Modeling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NQq9JLMfNN](https://openreview.net/forum?id=NQq9JLMfNN)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 3D场景理解, 物理世界模型, 光流控制, 新视角合成, 深度估计
+**关键词**: 3D场景理解, 物理世界模型, 光流控制, 新视角合成, 深度估计  
+**网页版**: [https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/](https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/)  
 
 ## 一句话总结
 3WM 把 RGB 图像块、光流块和相机位姿统一成一个可随机访问的概率图模型，用 GPT 式自回归预测在同一套提示接口下零样本完成新视角合成、3D 物体操控和自监督深度估计，并在多个真实场景基准上超过专门模型。

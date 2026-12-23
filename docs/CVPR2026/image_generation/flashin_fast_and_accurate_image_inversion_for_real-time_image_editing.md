@@ -13,13 +13,17 @@ tags:
   - "Flux"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FlashIn_Fast_and_Accurate_Image_Inversion_for_Real-time_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 图像反演、实时编辑、循环一致、对抗训练、Flux
+**关键词**: 图像反演、实时编辑、循环一致、对抗训练、Flux  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/](https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/)  
 
 ## 一句话总结
 FlashIn 用一个可学习的神经网络把图像**直接一步映射回它的种子噪声**，配合"生成数据 + 循环一致损失"提供显式监督、再用对抗训练补回细节，从而把扩散图像反演从 30~50 步压到 1~4 步，在 PIE-Bench 上以约 1 秒/张的代价拿到 SOTA 的背景保持与编辑保真度。

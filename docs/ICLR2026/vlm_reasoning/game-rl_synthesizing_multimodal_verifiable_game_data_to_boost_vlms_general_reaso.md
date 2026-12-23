@@ -14,12 +14,16 @@ tags:
   - "泛化推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/tongjingqi/Game-RL](https://github.com/tongjingqi/Game-RL)  
 **领域**: 多模态视觉语言模型 / 强化学习 / 推理数据合成  
 **关键词**: VLM, GRPO, 可验证奖励, 游戏数据, Code2Logic, 泛化推理  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/](https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/)  
 
 ## 一句话总结
 把电子游戏的代码反向"蒸馏"成带步骤解析的可验证 VQA 数据（GameQA，30 个游戏 / 158 个任务 / 14 万题），只用游戏数据做 GRPO 强化学习，就能让多个 VLM 在 7 个完全 out-of-domain 的通用视觉推理基准上一致涨点。

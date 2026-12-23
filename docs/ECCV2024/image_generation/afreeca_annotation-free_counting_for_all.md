@@ -13,13 +13,17 @@ tags:
   - "Density Estimation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFreeCA: Annotation-Free Counting for All
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.04943](https://arxiv.org/abs/2403.04943)  
 **代码**: [https://github.com/adrian-dalessandro/AFreeCA](https://github.com/adrian-dalessandro/AFreeCA)  
 **领域**: 目标检测 / 计数  
-**关键词**: Object Counting, Unsupervised, diffusion model, synthetic data, Density Estimation
+**关键词**: Object Counting, Unsupervised, diffusion model, synthetic data, Density Estimation  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)  
 
 ## 一句话总结
 利用 Stable Diffusion 生成合成排序/计数数据，通过先学排序再学计数的两阶段策略 + 密度引导的图像分块，实现了首个适用于任意类别物体的无标注计数方法，在人群计数上超越已有无监督方法。

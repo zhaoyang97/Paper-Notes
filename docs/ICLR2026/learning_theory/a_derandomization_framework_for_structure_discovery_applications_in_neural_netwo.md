@@ -13,13 +13,17 @@ tags:
   - "Johnson-Lindenstrauss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dtIf5HsOIn](https://openreview.net/forum?id=dtIf5HsOIn)  
 **代码**: https://github.com/TPMT26/StructureDiscovery  
 **领域**: learning theory  
-**关键词**: 结构发现, 去随机化, 二阶驻点, 隐式正则化, Johnson-Lindenstrauss
+**关键词**: 结构发现, 去随机化, 二阶驻点, 隐式正则化, Johnson-Lindenstrauss  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/](https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/)  
 
 ## 一句话总结
 这篇论文提出一个基于 $\rho$-SOSP 的通用去随机化引理，证明在高斯输入、光滑目标和极小权重正则下，二阶驻点会自动压低随机线性部分，从而解释神经网络第一层权重的低秩结构发现，并推广到 MAXCUT 舍入和 Johnson-Lindenstrauss 嵌入的确定性构造。

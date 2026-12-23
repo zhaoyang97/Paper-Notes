@@ -13,13 +13,17 @@ tags:
   - "SGD 样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Information to Generative Exponent: Learning Rate Induces Phase Transitions in SGD
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21020](https://arxiv.org/abs/2510.21020)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: 单指标模型, 学习率相变, 信息指数, 生成指数, SGD 样本复杂度
+**关键词**: 单指标模型, 学习率相变, 信息指数, 生成指数, SGD 样本复杂度  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/](https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/)  
 
 ## 一句话总结
 系统刻画了在学习高斯单指标模型时，学习率如何在"information exponent 主导"和"generative exponent 主导"两个样本复杂度体制之间引发相变，并提出了一种新的逐层交替 SGD 算法，无需复用样本即可突破 CSQ 下界。

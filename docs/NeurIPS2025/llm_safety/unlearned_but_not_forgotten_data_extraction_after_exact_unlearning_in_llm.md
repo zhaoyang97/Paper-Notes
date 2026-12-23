@@ -13,13 +13,17 @@ tags:
   - "精确遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearned but Not Forgotten: Data Extraction after Exact Unlearning in LLM
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24379](https://arxiv.org/abs/2505.24379)  
 **代码**: [GitHub](https://github.com/Nicholas0228/unlearned_data_extraction_llm)  
 **领域**: 医学图像  
-**关键词**: 数据提取攻击, 机器遗忘, LLM隐私, 逆向模型引导, 精确遗忘
+**关键词**: 数据提取攻击, 机器遗忘, LLM隐私, 逆向模型引导, 精确遗忘  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/](https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/)  
 
 ## 一句话总结
 

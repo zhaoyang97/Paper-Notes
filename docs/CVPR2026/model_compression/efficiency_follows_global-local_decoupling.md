@@ -13,13 +13,17 @@ tags:
   - "高效骨干"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiency Follows Global-Local Decoupling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Efficiency_Follows_Global-Local_Decoupling_CVPR_2026_paper.html)  
 **代码**: https://github.com/NUST-Machine-Intelligence-Laboratory/ConvNeur  
 **领域**: 模型压缩 / 高效视觉骨干网络  
-**关键词**: 全局-局部解耦, 神经记忆, 分块聚合, 门控调制, 高效骨干
+**关键词**: 全局-局部解耦, 神经记忆, 分块聚合, 门控调制, 高效骨干  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/](https://papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/)  
 
 ## 一句话总结
 ConvNeur 把"看全局"和"留细节"两件事拆到两条独立分支：一条卷积分支专心保留局部纹理细节，一条压缩后的"神经记忆"分支用分块（chunk）方式以次二次复杂度聚合图像级上下文，再用一个学出来的门控让全局信号去**调制**而不是覆盖局部特征；在 ImageNet/COCO/ADE20K 上以更少 FLOPs 和参数取得了更好的精度-效率折中。

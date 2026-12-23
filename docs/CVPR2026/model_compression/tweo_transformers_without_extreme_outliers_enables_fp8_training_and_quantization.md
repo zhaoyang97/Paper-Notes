@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_TWEO_Transformers_Without_Extreme_Outliers_Enables_FP8_Training_And_Quantization_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: FP8训练, 激活离群值, 静态量化, 正则损失, Transformer
+**关键词**: FP8训练, 激活离群值, 静态量化, 正则损失, Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/](https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/)  
 
 ## 一句话总结
 本文提出 TWEO，一个仅靠一项正则损失项就能把 Transformer 激活极端离群值从 10000+ 压到 20 以下的"非侵入式"方法：它先用对照实验和 SVD 分析证明极端离群值并非数据驱动、而是权重共线性导致的"机械产物"，再据此设计一个直接惩罚激活幅值的 $L_p$ 损失，从而让全模型 FP8 预训练（不靠任何混精度工程和架构改动）稳定收敛、达到 BF16 水平并提速 36%，同时让最简单的 per-tensor 静态量化（含残差流）首次可用。

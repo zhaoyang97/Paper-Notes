@@ -13,13 +13,17 @@ tags:
   - "人类偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoRealBench: A Chain-of-Thought Realism Evaluation Benchmark for Generated Human-Centric Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VideoRealBench_A_Chain-of-Thought_Realism_Evaluation_Benchmark_for_Generated_Human-Centric_Videos_CVPR_2026_paper.html)  
 **代码**: https://github.com/MCGNJU/VideoRealBench (有)  
 **领域**: 视频生成 / 评测基准  
-**关键词**: 视频真实性评估、人体中心视频、思维链评测、MLLM 评估器、人类偏好对齐
+**关键词**: 视频真实性评估、人体中心视频、思维链评测、MLLM 评估器、人类偏好对齐  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/](https://papernotes.org/CVPR2026/video_generation/videorealbench_a_chain-of-thought_realism_evaluation_benchmark_for_generated_hum/)  
 
 ## 一句话总结
 针对生成视频"真实性"无法被现有评测器可靠打分这一问题，作者重新人工标注了一个 3,297 条人体中心生成视频的数据集 VideoRealDataset（含三步思维链理由），并用它 LoRA 微调出评估器 VideoRealEval，在与人类偏好的相关性上（PLCC 57.07% / SROCC 56.78%）显著超过 Gemini-2.5-pro、InternVL3.5-241B 等通用大模型和此前的专用评测器。

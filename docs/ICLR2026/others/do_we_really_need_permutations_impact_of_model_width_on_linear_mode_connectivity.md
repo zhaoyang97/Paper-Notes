@@ -12,13 +12,17 @@ tags:
   - "损失景观"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Really Need Permutations? Impact of Model Width on Linear Mode Connectivity
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.08023](https://arxiv.org/abs/2510.08023)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 线性模式连通性, 模型合并, 参数置换对称性, 模型宽度, 损失景观
+**关键词**: 线性模式连通性, 模型合并, 参数置换对称性, 模型宽度, 损失景观  
+**网页版**: [https://papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/](https://papernotes.org/ICLR2026/others/do_we_really_need_permutations_impact_of_model_width_on_linear_mode_connectivity/)  
 
 ## 一句话总结
 

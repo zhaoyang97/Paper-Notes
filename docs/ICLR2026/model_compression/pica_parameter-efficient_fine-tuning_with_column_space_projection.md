@@ -13,13 +13,17 @@ tags:
   - "权重共享"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiCa: Parameter-Efficient Fine-Tuning with Column Space Projection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=32G5SjCAMV](https://openreview.net/forum?id=32G5SjCAMV)  
 **代码**: https://github.com/hjunseoh/PiCa  
 **领域**: 模型压缩 / 参数高效微调（PEFT）  
-**关键词**: PEFT, LoRA, 奇异值分解, 列空间投影, 权重共享
+**关键词**: PEFT, LoRA, 奇异值分解, 列空间投影, 权重共享  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/](https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/)  
 
 ## 一句话总结
 PiCa 证明了把微调更新量 $\Delta W$ 投影到预训练权重的主列空间（top-$r$ 左奇异向量张成的子空间）是一种有理论支撑的有效归纳偏置，并在此基础上让同一功能组的各层共享一份可训练矩阵，从而用比 rank-1 LoRA 还少的参数，在 NLP 与视觉任务上稳定超过 SVFT 等 SOTA。

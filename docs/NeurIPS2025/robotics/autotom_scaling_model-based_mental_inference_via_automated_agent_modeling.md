@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoToM: Scaling Model-based Mental Inference via Automated Agent Modeling
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.15676](https://arxiv.org/abs/2502.15676)  
 **代码**: 有  
 **领域**: 心智理论 / LLM Agent  
-**关键词**: Theory of Mind, Bayesian inverse planning, automated agent modeling, mental inference, LLM
+**关键词**: Theory of Mind, Bayesian inverse planning, automated agent modeling, mental inference, LLM  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/](https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/)  
 
 ## 一句话总结
 AutoToM 实现完全自动化的基于模型的心智理论推理——无需人工指定 agent 模型，自动提出贝叶斯网络结构并执行贝叶斯逆规划，通过推理不确定性驱动的迭代模型调整（添加心智变量或扩展时间步），在5个ToM benchmark上以82.43%平均准确率超越GPT-4o(63.39%)、o3-mini(73.94%)等SOTA模型。

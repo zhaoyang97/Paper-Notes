@@ -13,13 +13,17 @@ tags:
   - "industry deployment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transforming Podcast Preview Generation: From Expert Models to LLM-Based Systems
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23908](https://arxiv.org/abs/2505.23908)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: podcast preview, LLM application, content understanding, A/B testing, industry deployment
+**关键词**: podcast preview, LLM application, content understanding, A/B testing, industry deployment  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/](https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/)  
 
 ## 一句话总结
 Spotify 提出用 LLM（Gemini 1.5 Pro）替代传统多模型特征工程流水线来生成播客预览片段，在离线人工评估和线上 A/B 测试中均显著优于传统系统，用户互动时长提升 4.6%，处理效率提升 5 倍。

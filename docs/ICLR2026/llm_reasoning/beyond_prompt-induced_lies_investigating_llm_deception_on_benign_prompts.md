@@ -13,13 +13,17 @@ tags:
   - "认知心理学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts
 
 **会议**: ICLR2026 Oral  
 **arXiv**: [2508.06361](https://arxiv.org/abs/2508.06361)  
 **代码**: [Xtra-Computing/LLM-Deception](https://github.com/Xtra-Computing/LLM-Deception)  
 **领域**: LLM推理  
-**关键词**: LLM 欺骗检测, 自发欺骗, 可信度评估, Contact Searching Question, 认知心理学
+**关键词**: LLM 欺骗检测, 自发欺骗, 可信度评估, Contact Searching Question, 认知心理学  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_prompt-induced_lies_investigating_llm_deception_on_benign_prompts/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "自监督蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-$\Omega$
 
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2605.15195](https://arxiv.org/abs/2605.15195)  
 **代码**: 项目页 http://vggt-omega.github.io/ （代码待确认）  
 **领域**: 重建与渲染  
-**关键词**: 前馈重建, 寄存器注意力, scene tokens, 动态场景, 数据规模化, 自监督蒸馏
+**关键词**: 前馈重建, 寄存器注意力, scene tokens, 动态场景, 数据规模化, 自监督蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/](https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/)  
 
 ## 一句话总结
 把 VGGT 这类前馈三维重建模型系统性地"做大做强"：通过寄存器注意力 + 轻量稠密头 + 单头多任务监督把训练显存压到原来的约 30%，再配一条能标注动态视频的大规模数据流水线和 DINO 式自监督蒸馏，用 15× 的数据把模型从 0.2B 扩到 10B，在静态/动态六大基准上全面刷新 SOTA（如 Sintel 相机位姿 AUC@3° 22.5→40.0，相对提升 77%，且比 MegaSaM 快 50×）。

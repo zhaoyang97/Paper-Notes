@@ -13,13 +13,17 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Direct Preference Optimization for Diffusion and Consistency Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.13637](https://arxiv.org/abs/2405.13637)  
 **代码**: [https://github.com/CroitoruAlin/Curriculum-DPO](https://github.com/CroitoruAlin/Curriculum-DPO)  
 **领域**: LLM对齐/RLHF  
-**关键词**: DPO, 课程学习, 扩散模型, consistency model, 偏好优化
+**关键词**: DPO, 课程学习, 扩散模型, consistency model, 偏好优化  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/](https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/)  
 
 ## 一句话总结
 首次将课程学习引入 DPO 并首次将 DPO 适配到一致性模型，通过从"容易区分的偏好对"到"难以区分的偏好对"渐进训练，在文本对齐、美学和人类偏好上全面超越标准 DPO 和 DDPO，且仅需 1/10 训练数据量。

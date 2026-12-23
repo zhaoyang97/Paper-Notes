@@ -13,13 +13,17 @@ tags:
   - "无3D监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifting Motion to the 3D World via 2D Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.18808](https://arxiv.org/abs/2411.18808)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 3D运动估计, 2D扩散模型, 多视角一致性, 全局轨迹, 无3D监督
+**关键词**: 3D运动估计, 2D扩散模型, 多视角一致性, 全局轨迹, 无3D监督  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/](https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMP: One-step Meanflow Policy with Directional Alignment
 
 **会议**: ICML2026  
 **arXiv**: [2512.19347](https://arxiv.org/abs/2512.19347)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 / 生成式策略  
-**关键词**: MeanFlow, 单步策略, 方向对齐, JVP 有限差分, 机器人操作
+**关键词**: MeanFlow, 单步策略, 方向对齐, JVP 有限差分, 机器人操作  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/](https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/)  
 
 ## 一句话总结
 本文针对将 MeanFlow 范式直接搬到机器人操作时暴露出的三个理论病灶（频谱偏差、低速区梯度饥饿、嵌套 JVP 内存爆炸），提出 OMP：用一项 cosine-style 方向对齐损失把预测平均速度与真实平均速度方向"锁死"，再用有限差分 DDE 近似 Jacobian-Vector Product 解耦前后向，让单步（NFE=1）生成策略在 Adroit/Meta-World 上以 6.8ms 级延迟做到比 MP1 平均高 3.4%、在 Meta-World Very Hard 任务高 10.6% 的成功率。

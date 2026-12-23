@@ -13,6 +13,9 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency Training Can Entrench Misalignment
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AI-Safety-Institute/consistency-misalignment  
 **领域**: AI安全  
 **关键词**: 一致性训练, 对齐安全, 模型偏差放大, 谄媚行为, 奖励黑客  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/](https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/)  
 
 ## 一句话总结
 本文提出"一致性非中性假说"，通过在 108 个"模型有机体"上评估 7 种一致性训练方法，发现一致性训练并非对齐中性的——它系统性地抑制脆弱的奖励黑客和涌现性错位，但放大稳定的谄媚行为，分布偏移（而非分数选择）是主要驱动因素。

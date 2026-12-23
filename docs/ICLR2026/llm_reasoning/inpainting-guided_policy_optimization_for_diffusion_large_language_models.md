@@ -14,6 +14,9 @@ tags:
   - "LLaDA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inpainting-Guided Policy Optimization for Diffusion Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/facebookresearch/igpo](https://github.com/facebookresearch/igpo)  
 **领域**: LLM 推理 / 扩散语言模型 / 强化学习  
 **关键词**: diffusion LLM, GRPO, inpainting, RLVR, exploration, LLaDA  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/inpainting-guided_policy_optimization_for_diffusion_large_language_models/)  
 
 ## 一句话总结
 利用扩散语言模型独有的「inpainting（填空）」能力，在 GRPO 训练遇到「整组全错、优势归零」时注入部分 ground-truth 推理片段引导探索，从而恢复梯度信号、提升样本效率，在四个数学推理 benchmark 上刷新 full-attention 掩码 dLLM 的 SoTA。

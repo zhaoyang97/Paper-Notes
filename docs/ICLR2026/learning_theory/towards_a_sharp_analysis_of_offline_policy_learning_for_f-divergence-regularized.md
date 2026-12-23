@@ -15,13 +15,17 @@ tags:
   - "悲观估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Sharp Analysis of Offline Policy Learning for f-Divergence-Regularized Contextual Bandits
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ly6MB2Cfx2](https://openreview.net/forum?id=ly6MB2Cfx2)  
 **代码**: 无  
 **领域**: 学习理论 / 离线强化学习 / 上下文老虎机  
-**关键词**: 离线策略学习, f-散度正则, 样本复杂度, 集中性条件, 悲观估计
+**关键词**: 离线策略学习, f-散度正则, 样本复杂度, 集中性条件, 悲观估计  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/](https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/)  
 
 ## 一句话总结
 本文给出离线 $f$-散度正则上下文老虎机在正则化目标下达到 $\widetilde{\Theta}(\epsilon^{-1})$ 样本复杂度所需的**最弱数据覆盖条件**：对最常用的逆 KL 正则，首次用一套新的悲观估计分析在**单策略集中性**下做到 $\widetilde{O}(\epsilon^{-1})$ 并配上近乎匹配的下界；对强凸 $f$ 的散度，则证明**完全不需要悲观估计、也不需要任何覆盖条件**就能达到 $\widetilde{\Theta}(\epsilon^{-1})$。

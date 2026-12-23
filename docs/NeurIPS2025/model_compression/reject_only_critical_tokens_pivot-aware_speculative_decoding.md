@@ -13,13 +13,17 @@ tags:
   - "acceptance rate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reject Only Critical Tokens: Pivot-Aware Speculative Decoding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00351](https://arxiv.org/abs/2511.00351)  
 **代码**: [https://github.com/amir-zsh/PAD](https://github.com/amir-zsh/PAD)  
 **领域**: 模型压缩  
-**关键词**: speculative decoding, pivot token, utility preservation, LLM inference, acceptance rate
+**关键词**: speculative decoding, pivot token, utility preservation, LLM inference, acceptance rate  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/](https://papernotes.org/NeurIPS2025/model_compression/reject_only_critical_tokens_pivot-aware_speculative_decoding/)  
 
 ## 一句话总结
 

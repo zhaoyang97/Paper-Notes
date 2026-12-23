@@ -13,13 +13,17 @@ tags:
   - "气体动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Physical-Neural Simulator for Fast Cosmological Hydrodynamics
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26593](https://arxiv.org/abs/2510.26593)  
 **代码**: 基于 JaxPM（开源），神经压力模型代码待确认  
 **领域**: 物理/科学计算  
-**关键词**: 宇宙学模拟, 混合物理-神经方法, 粒子网格, 可微分模拟, 气体动力学
+**关键词**: 宇宙学模拟, 混合物理-神经方法, 粒子网格, 可微分模拟, 气体动力学  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/](https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/)  
 
 ## 一句话总结
 提出一种混合物理-神经宇宙学模拟器，用可微分粒子网格（PM）方法处理引力动力学，用物理约束的神经网络参数化气体的有效压力场，仅需单次参考模拟即可训练，在场级别和统计量级别均优于 EGD 基线。

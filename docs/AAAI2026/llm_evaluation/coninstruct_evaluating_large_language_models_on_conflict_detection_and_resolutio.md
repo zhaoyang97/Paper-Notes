@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.14342](https://arxiv.org/abs/2511.14342)  
 **代码**: [GitHub](https://github.com/NLPCode/ConInstruct)  
 **领域**: LLM评测  
-**关键词**: 指令冲突检测, 冲突解决, 约束满足, 指令遵循, 评测基准
+**关键词**: 指令冲突检测, 冲突解决, 约束满足, 指令遵循, 评测基准  
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/](https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "选择性编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.03956](https://arxiv.org/abs/2604.03956)  
 **代码**: [GitHub](https://github.com/raviranjan-ai/VLA-Forget)  
 **领域**: 多模态VLM  
-**关键词**: 机器遗忘, VLA模型, 具身智能, 多模态遗忘, 选择性编辑
+**关键词**: 机器遗忘, VLA模型, 具身智能, 多模态遗忘, 选择性编辑  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/](https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/)  
 
 ## 一句话总结
 提出 VLA-Forget，首个面向视觉-语言-动作（VLA）模型的混合遗忘框架，通过 ratio-aware 选择性编辑处理感知/跨模态层、significance-based 选择性编辑处理推理/动作层，实现目标行为移除同时保持感知精确性（+22%）和任务成功率（+9%）。

@@ -13,13 +13,17 @@ tags:
   - "结构熵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELSPR: Evaluator LLM Training Data Self-Purification on Non-Transitive Preferences
 
 **会议**: AAAI 2026  
 **arXiv**: [2505.17691](https://arxiv.org/abs/2505.17691)  
 **代码**: [https://github.com/yy0525/ELSPR](https://github.com/yy0525/ELSPR)  
 **领域**: LLM预训练  
-**关键词**: LLM评估, 非传递偏好, 锦标赛图, 数据清洗, 结构熵
+**关键词**: LLM评估, 非传递偏好, 锦标赛图, 数据清洗, 结构熵  
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/](https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/)  
 
 ## 一句话总结
 ELSPR 将 LLM 评估器的成对偏好建模为锦标赛图，通过强连通分量 (SCC) 识别非传递偏好，提出归一化有向图结构熵指标，并基于图重构过滤有问题的训练数据——过滤后的评估器非传递性降低 13.8%、结构熵降低 0.088，且丢弃数据的人类一致性仅 34.4%（vs 保留数据 52.6%）。

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17312](https://arxiv.org/abs/2603.17312)  
 **代码**: [HuggingFace](https://huggingface.co/)  
 **领域**:机器人  
-**关键词**: 任务进度估计, 具身智能, 循环推理, Chain-of-Thought, 强化学习
+**关键词**: 任务进度估计, 具身智能, 循环推理, Chain-of-Thought, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/](https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/)  
 
 ## 一句话总结
 提出 R²VLM，通过循环推理框架逐步处理本地视频片段，维护动态更新的 CoT 记录任务分解和完成状态，结合多维 RL 奖励实现长时域具身任务进度估计的 SOTA，并支持策略学习、奖励建模、主动辅助等下游应用。

@@ -15,6 +15,9 @@ tags:
   - "大批量训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jackpot: Align Actor-Policy Distribution for Scalable and Stable RL for LLM
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://infini-ai-lab.github.io/jpt_website/](https://infini-ai-lab.github.io/jpt_website/)  
 **领域**: 强化学习 / LLM 后训练  
 **关键词**: off-policy RL, 分布失配, 拒绝采样, OBRS, 重要性采样, PPO, 大批量训练  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/](https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/)  
 
 ## 一句话总结
 Jackpot 用「最优预算拒绝采样（OBRS）」直接把 actor（推理 rollout）分布拉近到 policy（训练）分布，配合 Top-K 概率估计与稳定化的 Jackpot-PPO 损失，让 LLM 的强化学习能在大批量、异步乃至「两个不同模型分别 rollout/训练」的极端 off-policy 设定下保持稳定收敛。

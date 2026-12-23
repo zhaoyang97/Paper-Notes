@@ -14,13 +14,17 @@ tags:
   - "minimax 率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Spurious Correlation Removal Always Learnable?
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12930](https://arxiv.org/abs/2606.12930)  
 **代码**: 待确认  
 **领域**: 学习理论 / 不变学习 / 计算复杂性  
-**关键词**: 不变学习, 谬误相关, 计算-统计鸿沟, 环境多样性, minimax 率
+**关键词**: 不变学习, 谬误相关, 计算-统计鸿沟, 环境多样性, minimax 率  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/](https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/)  
 
 ## 一句话总结
 这篇论文证明：去除谬误相关（spurious correlation）即使在不变结构"统计上可识别"的理想情形下，也可能"计算上不可学习"——存在一族多环境实例，穷举搜索用多项式样本就能恢复不变方向，但任何多项式时间算法要达到常数精度都会反推出一个被广泛相信困难的稀疏恢复问题；同时论文用一个"环境多样性"参数 $\gamma$ 刻画了可识别性、minimax 率与样本复杂度相变。

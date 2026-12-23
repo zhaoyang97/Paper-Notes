@@ -13,13 +13,17 @@ tags:
   - "特征提取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Diffusion Transformers for Visual Correspondence by Modulating Massive Activations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18584](https://arxiv.org/abs/2505.18584)  
 **代码**: [GitHub](https://github.com/ganchaofan0000/DiTF)  
 **领域**: 视觉对应, 扩散模型, 特征提取  
-**关键词**: 扩散 Transformer, Massive Activations, AdaLN, 视觉对应, 特征提取
+**关键词**: 扩散 Transformer, Massive Activations, AdaLN, 视觉对应, 特征提取  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/](https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/)  
 
 ## 一句话总结
 发现 Diffusion Transformers (DiTs) 中存在 massive activations 现象导致特征不可区分，揭示其与 AdaLN 的内在联系，提出无需训练的 DiTF 框架来提取语义判别性特征，在视觉对应任务上超越 DINO 和 SD 模型。

@@ -13,13 +13,17 @@ tags:
   - "轻量级仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenApps: Simulating Environment Variations to Measure UI Agent Reliability
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cj1MAx7lKs](https://openreview.net/forum?id=cj1MAx7lKs)  
 **代码**: https://facebookresearch.github.io/OpenApps/  
 **领域**: Agent / 多模态VLM  
-**关键词**: UI Agent、可靠性评测、环境变体、多模态评测、轻量级仿真
+**关键词**: UI Agent、可靠性评测、环境变体、多模态评测、轻量级仿真  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/](https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/)  
 
 ## 一句话总结
 本文提出 OpenApps——一个纯 Python、单 CPU 即可运行的轻量级 UI Agent 仿真生态（含日历、地图、商店等六个可配置 App），通过把同一个 App 的外观和内容批量变形成上千个版本，开辟"跨 App 变体的可靠性"这一被现有固定克隆环境忽略的评测维度；在七个主流多模态 Agent、超过 1 万次评测上发现：固定环境里看起来稳定的 Agent，一旦换 App 变体成功率可波动 50% 以上（Kimi-VL 从 63% 跌到 4%）。

@@ -13,13 +13,17 @@ tags:
   - "rejection sampling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATTS: Asynchronous Test-Time Scaling via Conformal Prediction
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.15148](https://arxiv.org/abs/2509.15148)  
 **代码**: [https://github.com/menik1126/Asynchronous-Test-Time-Scaling](https://github.com/menik1126/Asynchronous-Test-Time-Scaling)  
 **领域**: LLM推理  
-**关键词**: 测试时缩放, 推测解码, 共形预测, asynchronous inference, rejection sampling
+**关键词**: 测试时缩放, 推测解码, 共形预测, asynchronous inference, rejection sampling  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/](https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/)  
 
 ## 一句话总结
 提出 ATTS，一个基于 conformal prediction 的异步 test-time scaling 框架，通过将 rejection sampling 重构为假设检验过程来消除同步开销，在 MATH/AIME 等数学推理任务上实现最高 56.7x 加速和 4.14x 吞吐量提升，且无精度损失；1.5B/70B 的 draft/target 组合可达到 o3-mini (high) 的 AIME 水平。

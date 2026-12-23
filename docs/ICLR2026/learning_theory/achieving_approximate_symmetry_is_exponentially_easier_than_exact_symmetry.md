@@ -14,13 +14,17 @@ tags:
   - "傅里叶分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving Approximate Symmetry Is Exponentially Easier than Exact Symmetry
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ncOJYFcleS](https://openreview.net/forum?id=ncOJYFcleS)  
 **代码**: 待确认  
 **领域**: 学习理论 / 几何机器学习  
-**关键词**: 近似对称性, 平均复杂度, 群表示论, 等变学习, 傅里叶分析
+**关键词**: 近似对称性, 平均复杂度, 群表示论, 等变学习, 傅里叶分析  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/](https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/)  
 
 ## 一句话总结
 这篇论文给"强制模型对称"这件事定义了一个可量化的代价——**平均复杂度（averaging complexity）**，并证明了一个指数级分离：在标准条件下，强制**精确对称**需要线性于群大小 $|G|$ 的查询次数，而强制**近似对称**只需对数级 $O(\log|G|/\varepsilon)$，从理论上首次解释了"为什么实践中近似对称往往比精确对称更划算"。

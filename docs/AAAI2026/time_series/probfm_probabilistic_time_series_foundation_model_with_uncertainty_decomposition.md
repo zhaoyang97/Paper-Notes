@@ -13,13 +13,17 @@ tags:
   - "financial forecasting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbFM: Probabilistic Time Series Foundation Model with Uncertainty Decomposition
 
 **会议**: AAAI2026  
 **arXiv**: [2601.10591](https://arxiv.org/abs/2601.10591)  
 **代码**: 待确认  
 **领域**: 时间序列  
-**关键词**: time series, foundation model, uncertainty quantification, deep evidential regression, financial forecasting
+**关键词**: time series, foundation model, uncertainty quantification, deep evidential regression, financial forecasting  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/](https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/)  
 
 ## 一句话总结
 首次将 Deep Evidential Regression (DER) 与 Normal-Inverse-Gamma 先验引入时序基础模型架构，实现单次前向传播即可进行 epistemic-aleatoric 不确定性分解，并在加密货币预测中验证了不确定性感知交易策略的实用价值。

@@ -17,13 +17,17 @@ tags:
   - "扩散估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Optimal Diffusion Approach to Quadratic Rate-Distortion Problems: New Solution and Approximation Methods
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=upReXsENIl](https://openreview.net/forum?id=upReXsENIl)  
 **代码**: https://github.com/ML-group-il/r2d2  
 **领域**: 学习理论 / 信息论 / 率失真 / 随机控制 / 扩散过程  
-**关键词**: 率失真函数、熵正则最优传输、Schrödinger 桥、倒向热方程、扩散估计
+**关键词**: 率失真函数、熵正则最优传输、Schrödinger 桥、倒向热方程、扩散估计  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/](https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/)  
 
 ## 一句话总结
 本文把连续信源在 MSE 失真下的率失真（RD）函数计算重写成一个"终端熵正则随机控制"问题，证明率-失真的权衡等价于控制能量-终端熵的权衡，并指出在正则条件下最优控制恰是倒向热方程解的 Stein score；由此给出高斯混合等信源的全新闭式解，以及一个不受码率上界限制的扩散神经估计器 R2D2。

@@ -14,6 +14,9 @@ tags:
   - "随机博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Computable Game-Theoretic Framework for Multi-Agent Theory of Mind
 
 **会议**: AAAI 2026  
@@ -21,7 +24,8 @@ tags:
 **作者**: Fengming Zhu, Yuxin Pan, Xiaomeng Zhu, Fangzhen Lin
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: Theory of Mind, 认知层次, 博弈论, 贝叶斯推理, Gamma-Poisson 共轭, 随机博弈
+**关键词**: Theory of Mind, 认知层次, 博弈论, 贝叶斯推理, Gamma-Poisson 共轭, 随机博弈  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/](https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/)  
 
 ## 一句话总结
 

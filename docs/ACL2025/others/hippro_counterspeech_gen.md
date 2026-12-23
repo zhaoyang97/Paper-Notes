@@ -12,6 +12,9 @@ tags:
   - "有害内容对抗"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterspeech the Ultimate Shield! Multi-Conditioned Counterspeech Generation through Attributed Prefix Learning
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: GitHub 开源  
 **领域**: 其他  
 **关键词**: 反仇恨言论, 前缀学习, 多属性条件生成, 偏好优化, 有害内容对抗  
+**网页版**: [https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/](https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/)  
 
 ## 一句话总结
 提出 HiPPrO 两阶段框架用于多条件反仇恨言论生成——第一阶段通过层次化前缀学习在多个属性（策略+情感）空间中优化反言论生成，第二阶段用无参考无奖励的偏好优化提升建设性，策略一致性提升 ~38%，ROUGE 指标提升 2-3%。

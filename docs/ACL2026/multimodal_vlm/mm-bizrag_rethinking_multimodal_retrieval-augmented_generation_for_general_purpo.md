@@ -13,13 +13,17 @@ tags:
   - "FastRAGEval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&A
 
 **会议**: ACL2026  
 **arXiv**: [2606.04231](https://arxiv.org/abs/2606.04231)  
 **代码**: 无（cache 未给出开源仓库）  
 **领域**: 多模态检索增强生成 / 企业问答  
-**关键词**: MM-RAG、企业文档、结构感知解析、多模态检索、FastRAGEval
+**关键词**: MM-RAG、企业文档、结构感知解析、多模态检索、FastRAGEval  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/](https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/)  
 
 ## 一句话总结
 MM-BizRAG 证明企业多模态 RAG 不能只依赖页面截图和视觉 embedding，而应先按文档结构区分报告与幻灯片，再显式解析文本、表格和图片，并在推理时组装多模态上下文，从而在 SlideVQA、FinRAGBench-V 和内部企业数据上显著超过视觉中心 baseline。

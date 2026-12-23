@@ -13,13 +13,17 @@ tags:
   - "虚假相关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPO: Causal-Oriented Policy Optimization for Hallucinations of MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_COPO_Causal-Oriented_Policy_Optimization_for_Hallucinations_of_MLLMs_CVPR_2026_paper.html)  
 **代码**: 待开源（原文称 "The code will be available at COPO"，未给出实际链接）  
 **领域**: 多模态VLM / 幻觉抑制 / 强化学习后训练  
-**关键词**: 多模态幻觉, GRPO, 因果充分性与必要性, token级奖励, 虚假相关
+**关键词**: 多模态幻觉, GRPO, 因果充分性与必要性, token级奖励, 虚假相关  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/](https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/)  
 
 ## 一句话总结
 作者发现 MLLM 用 GRPO（只看最终答案对错的 outcome reward）后训练时会过度关注图像背景、形成"背景→答案"的虚假相关进而产生幻觉，于是提出 COPO：给每个推理 token 算一个"因果完备性"奖励（充分性 + 必要性），把它注入 GRPO 的优势函数，逼模型只奖励真正决定答案对错的 token，从而在 CHAIR/POPE 等多个幻觉基准上稳定降低幻觉率。

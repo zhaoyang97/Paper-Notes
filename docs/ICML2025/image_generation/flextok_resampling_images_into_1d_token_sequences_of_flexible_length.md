@@ -13,13 +13,17 @@ tags:
   - "粗到细生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexTok: Resampling Images into 1D Token Sequences of Flexible Length
 
 **会议**: ICML 2025  
 **arXiv**: [2502.13967](https://arxiv.org/abs/2502.13967)  
 **代码**: [https://flextok.epfl.ch/](https://flextok.epfl.ch/) (项目页面)  
 **领域**: 图像 Tokenizer / 自回归图像生成  
-**关键词**: 可变长度 Tokenizer, 1D Token 序列, Nested Dropout, Rectified Flow 解码器, 粗到细生成
+**关键词**: 可变长度 Tokenizer, 1D Token 序列, Nested Dropout, Rectified Flow 解码器, 粗到细生成  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/](https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/)  
 
 ## 一句话总结
 提出 FlexTok——一种将 2D 图像重采样为可变长度、有序的 1D 离散 token 序列的 tokenizer，通过 nested dropout 学习层次化编码，配合 rectified flow 解码器在任意 token 数量下生成高质量重建，在 ImageNet 上用 8~128 个 token 即可实现 FID<2 的自回归图像生成。

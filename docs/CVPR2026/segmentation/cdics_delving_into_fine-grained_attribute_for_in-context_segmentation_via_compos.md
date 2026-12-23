@@ -13,6 +13,9 @@ tags:
   - "颜色提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: in-context 分割 / 语义分割  
 **关键词**: in-context 分割, 组合提示, 细粒度属性, 两阶段解耦, 颜色提示  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/](https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/)  
 
 ## 一句话总结
 CDICS 把传统 in-context segmentation 从"一张参考图定义一个目标"升级为"语义+部件+颜色三类参考图组合定义目标"，并用一个解耦的两阶段解码器（先粗粒度语义定位、再用外观约束精修）把"是什么"和"长什么样"两个子问题拆开学，在组合提示分割任务上把 IoU 从 42.9% 提到 57.6%、误分率（FPR）从 8.3% 砍到 3.9%。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think with 3D: Geometric Imagination Grounded Spatial Reasoning from Limited Views
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Think_with_3D_Geometric_Imagination_Grounded_Spatial_Reasoning_from_Limited_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhangquanchen/3DThinker  
 **领域**: 多模态VLM  
-**关键词**: 空间推理, 3D心智表征, VGGT蒸馏, 隐空间推理, GRPO
+**关键词**: 空间推理, 3D心智表征, VGGT蒸馏, 隐空间推理, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/](https://papernotes.org/CVPR2026/vlm_reasoning/think_with_3d_geometric_imagination_grounded_spatial_reasoning_from_limited_view/)  
 
 ## 一句话总结
 3DThinker 让 VLM 在推理链里直接吐出一段「3D 隐 token」、并把它对齐到 3D 基础模型 VGGT 的几何特征，从而在不输入任何 3D 先验、不依赖稠密标注的前提下，仅凭有限的几张 2D 视图就能「在脑子里想象 3D 场景」做空间推理；在 8 个空间理解 benchmark 上稳定超越强基线，最大模型甚至压过 o3。

@@ -13,13 +13,17 @@ tags:
   - "后处理校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/linguiutics_at_psydefdetect_iterative_imbalance-aware_fine-tuning_of_qwen3-8b_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/linguiutics_at_psydefdetect_iterative_imbalance-aware_fine-tuning_of_qwen3-8b_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinguIUTics at PsyDefDetect: Iterative Imbalance-Aware Fine-tuning of Qwen3-8B for Psychological Defense Mechanism Classification
 
 **会议**: ACL 2026 / BioNLP 2026  
 **arXiv**: [2606.00647](https://arxiv.org/abs/2606.00647)  
 **代码**: https://github.com/Shefwef/LingIUTics-PsyDefDetect-BIONLP26  
 **领域**: 临床 NLP / 心理健康文本分类 / 类别不均衡学习  
-**关键词**: 心理防御机制, 类别不均衡, QLoRA, 分组交叉验证, 后处理校准
+**关键词**: 心理防御机制, 类别不均衡, QLoRA, 分组交叉验证, 后处理校准  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/linguiutics_at_psydefdetect_iterative_imbalance-aware_fine-tuning_of_qwen3-8b_fo/](https://papernotes.org/ACL2026/medical_nlp/linguiutics_at_psydefdetect_iterative_imbalance-aware_fine-tuning_of_qwen3-8b_fo/)  
 
 ## 一句话总结
 这篇 PsyDefDetect 参赛系统通过 Qwen3-8B QLoRA、少数类词法增强、分组 5-fold 交叉验证、OOF logit bias 和多种子融合，把心理防御机制 9 分类的官方 macro F1 提升到 0.3917，排名 21 支队伍中的第 4。

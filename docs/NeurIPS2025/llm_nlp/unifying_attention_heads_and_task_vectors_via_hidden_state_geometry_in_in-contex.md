@@ -14,13 +14,17 @@ tags:
   - "alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Attention Heads and Task Vectors via Hidden State Geometry in In-Context Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18752](https://arxiv.org/abs/2505.18752)  
 **代码**: [https://github.com/HLYang2001/ICL_Hidden_Geometry](https://github.com/HLYang2001/ICL_Hidden_Geometry)  
 **领域**: LLM/NLP  
-**关键词**: in-context learning, attention heads, task vectors, hidden state geometry, separability, alignment
+**关键词**: in-context learning, attention heads, task vectors, hidden state geometry, separability, alignment  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/](https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/)  
 
 ## 一句话总结
 本文提出基于隐状态几何（可分离性+对齐性）的统一框架，将ICL的两大解释路线——注意力头（PTH/IH）和任务向量——联系起来，揭示ICL在分类任务中的两阶段机制：早期层通过PTH建立可分离性，后期层通过IH改善与标签unembedding方向的对齐性。

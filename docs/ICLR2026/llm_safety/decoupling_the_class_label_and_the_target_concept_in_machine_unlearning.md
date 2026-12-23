@@ -13,13 +13,17 @@ tags:
   - "退火遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling the Class Label and the Target Concept in Machine Unlearning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xpj0yeMhpz](https://openreview.net/forum?id=Xpj0yeMhpz)  
 **代码**: https://github.com/tmlr-group/TARF  
 **领域**: 安全  
-**关键词**: 机器遗忘, 类别遗忘, 目标概念解耦, 表示引力, 退火遗忘
+**关键词**: 机器遗忘, 类别遗忘, 目标概念解耦, 表示引力, 退火遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/](https://papernotes.org/ICLR2026/llm_safety/decoupling_the_class_label_and_the_target_concept_in_machine_unlearning/)  
 
 ## 一句话总结
 本文指出传统类别遗忘默认"类别标签 = 想抹掉的目标概念"，而真实的删除请求往往二者错配；为此作者把遗忘数据、模型输出、目标概念拆成三个标签域，定义出 target/model/data 三类错配任务，并提出 TARF 框架——用"表示引力"识别藏在剩余集里的同概念数据，再用退火梯度上升 + 目标感知梯度下降的三阶段动态目标，把目标概念精确剥离、逼近重训模型。

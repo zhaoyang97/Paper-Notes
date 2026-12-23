@@ -13,6 +13,9 @@ tags:
   - "人类对等"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Has Machine Translation Evaluation Achieved Human Parity?
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SapienzaNLP/human-parity-mt-eval](https://github.com/SapienzaNLP/human-parity-mt-eval)  
 **领域**: 多语言翻译  
 **关键词**: 机器翻译评估, 人类基线, 元评估, 自动指标, 人类对等  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/](https://papernotes.org/ACL2025/multilingual_mt/mt_eval_human_parity/)  
 
 ## 一句话总结
 首次将人类基线引入 WMT Metrics Shared Task 的排名，发现最先进的自动指标经常与人类评估者排名持平甚至更高，但论证了现在声称"人类对等"为时尚早，并讨论了衡量 MT 评估进步的根本困难。

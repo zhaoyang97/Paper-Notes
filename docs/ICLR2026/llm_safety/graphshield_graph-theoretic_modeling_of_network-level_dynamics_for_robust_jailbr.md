@@ -13,6 +13,9 @@ tags:
   - "LLM safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphShield: Graph-Theoretic Modeling of Network-Level Dynamics for Robust Jailbreak Detection
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 安全 / 越狱检测  
 **关键词**: jailbreak detection, token-layer graph, attention rollout, graph-theoretic features, LLM safety  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/](https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/)  
 
 ## 一句话总结
 GraphShield 把 LLM 内部的信息路由建模成「token–层」有向图，用 refusal 锚点（如 "cannot"）量化「拒绝语义是否被真正传导到输出」，再从图上抽取多尺度结构/语义特征喂给轻量 SVM 检测越狱，只需单次前向就把 LLaMA-2 / Vicuna 的攻击成功率压到 1.9% / 7.8%。

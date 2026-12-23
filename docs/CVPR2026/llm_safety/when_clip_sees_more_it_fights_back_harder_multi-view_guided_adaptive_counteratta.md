@@ -13,13 +13,17 @@ tags:
   - "腐蚀感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi-View_Guided_CVPR_2026_paper.html)  
 **代码**: https://github.com/sunoh-kim/MAC  
 **领域**: 安全  
-**关键词**: 测试时防御, 对抗反击, CLIP, 多视图集成, 腐蚀感知
+**关键词**: 测试时防御, 对抗反击, CLIP, 多视图集成, 腐蚀感知  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/](https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/)  
 
 ## 一句话总结
 针对 CLIP 在测试时的对抗鲁棒性，MAC 用多个增强视图联合做"反击"摆脱单一被攻击原图的误导，并用一个新定义的"腐蚀程度"指标给每个视图自适应调整反击强度，在 20 个数据集、强 PGD-100 攻击下把鲁棒精度从前代 TTC 的 6.8% 拉到 45.2%，且保持 tuning-free 的高速低显存。

@@ -13,6 +13,9 @@ tags:
   - "可变形卷积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatioTemporal Difference Network for Video Depth Super-Resolution
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [yanzq95/STDNet](https://github.com/yanzq95/STDNet)  
 **领域**: 图像复原  
 **关键词**: 视频深度超分辨率, 长尾分布, 空间差异, 时间差异, 可变形卷积  
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/](https://papernotes.org/AAAI2026/image_restoration/spatiotemporal_difference_network_for_video_depth_super-resolution/)  
 
 ## 一句话总结
 

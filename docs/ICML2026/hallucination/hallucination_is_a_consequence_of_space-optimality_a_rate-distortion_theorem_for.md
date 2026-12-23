@@ -14,6 +14,9 @@ tags:
   - "记忆容量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 暂未公开  
 **领域**: 幻觉检测  
 **关键词**: 幻觉、率失真定理、Bloom filter、KL 散度、成员测试、记忆容量  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/](https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/)  
 
 ## 一句话总结
 本文把"LLM 记住随机事实"形式化为带连续置信分数的**成员测试**问题，证明在事实稀疏极限下最优记忆开销恰好等于事实/非事实输出分布之间的最小 KL 散度——即"率失真定理"——并由此推出：在 log-loss 目标下，给定有限记忆，最优策略**不是弃答也不是遗忘**，而是把一定比例的非事实和事实压在同一个高置信点上，幻觉是信息论意义下的最优误差形态。

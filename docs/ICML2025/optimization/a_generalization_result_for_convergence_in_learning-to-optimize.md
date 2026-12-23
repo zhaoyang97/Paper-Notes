@@ -13,13 +13,17 @@ tags:
   - "非光滑非凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalization Result for Convergence in Learning-to-Optimize
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2410.07704](https://arxiv.org/abs/2410.07704)  
 **代码**: [GitHub](https://github.com/MichiSucker/COLA_2024)  
 **领域**: 优化  
-**关键词**: Learning-to-Optimize, PAC-Bayesian, 收敛性保证, Kurdyka-Łojasiewicz, 非光滑非凸优化
+**关键词**: Learning-to-Optimize, PAC-Bayesian, 收敛性保证, Kurdyka-Łojasiewicz, 非光滑非凸优化  
+**网页版**: [https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/](https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/)  
 
 ## 一句话总结
 

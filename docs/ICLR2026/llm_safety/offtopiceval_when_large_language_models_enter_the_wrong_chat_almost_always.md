@@ -13,13 +13,17 @@ tags:
   - "多语言评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OffTopicEval: When Large Language Models Enter the Wrong Chat, Almost Always!
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EcIyiJrajc](https://openreview.net/forum?id=EcIyiJrajc)  
 **代码**: https://github.com/declare-lab/OffTopicEval  
 **领域**: LLM 安全 / Agent 安全 / 评测基准  
-**关键词**: 操作安全, 越界拒答, 对抗性 OOD, 提示词锚定, 多语言评测
+**关键词**: 操作安全, 越界拒答, 对抗性 OOD, 提示词锚定, 多语言评测  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/](https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/)  
 
 ## 一句话总结
 针对"把 LLM 改造成专用 agent 后，它能不能拒绝超出职责范围（OOD）的查询"这一被忽视的企业级安全问题，本文提出"操作安全（operational safety）"概念与 OffTopicEval 基准，在 6 大模型家族 20 个开源模型上发现几乎所有模型都极度不安全——尤其当 OOD 查询被"伪装"成像内域查询时，平均拒答率从 ~88% 暴跌到 ~29%，并提出两个轻量提示词锚定方法（P-ground / Q-ground）把拒答率最多拉回 41%。

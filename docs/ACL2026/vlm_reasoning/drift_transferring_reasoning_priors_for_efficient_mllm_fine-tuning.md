@@ -13,13 +13,17 @@ tags:
   - "模型合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT: Transferring Reasoning Priors for Efficient MLLM Fine-Tuning
 
 **会议**: ACL 2026  
 **arXiv**: [2510.15050](https://arxiv.org/abs/2510.15050)  
 **代码**: https://wikichao.github.io/DRIFT/ （Project Page，有）  
 **领域**: 多模态 VLM / 微调 / 推理迁移  
-**关键词**: MLLM、推理迁移、梯度先验、SFT、模型合并
+**关键词**: MLLM、推理迁移、梯度先验、SFT、模型合并  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/](https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/)  
 
 ## 一句话总结
 DRIFT 把"文本推理专家与多模态模型的参数差"当成方向先验，在多模态 SFT 反向传播时只对梯度做轻量偏置（不动权重），用 4K 多模态 CoT 数据、约 2 小时训练就能把 Qwen2.5-VL-7B 在 MathVista/MathVerse/WeMath 等基准上稳定推过参数合并基线和重型 SFT/RL 方法。

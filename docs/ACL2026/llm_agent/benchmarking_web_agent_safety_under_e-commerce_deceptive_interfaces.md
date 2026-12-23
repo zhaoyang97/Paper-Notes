@@ -13,6 +13,9 @@ tags:
   - "多模态 agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页 webdecept.github.io](https://webdecept.github.io)  
 **领域**: LLM Agent / AI 安全  
 **关键词**: Web agent 安全、欺骗界面、dark pattern、电商购物、多模态 agent  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/](https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/)  
 
 ## 一句话总结
 作者做了 **WebDecept**——一个轻量可插拔的"欺骗界面注入层"，能在 VisualWebArena 电商环境里按触发时机塞进七种现实常见的欺骗模式（弹窗、横幅、域名跳转、偷加购物车、改总价等），用来测多模态 web agent 的安全性；结果发现 GPT-5.1、Claude 4.5、Gemini 2.5 等先进 agent 普遍扛不住，尤其对"偷改购物车/总价"几乎全军覆没，且加安全提示词也救不回来。

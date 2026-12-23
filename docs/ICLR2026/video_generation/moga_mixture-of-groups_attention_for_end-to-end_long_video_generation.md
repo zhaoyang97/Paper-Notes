@@ -13,6 +13,9 @@ tags:
   - "Multi-Shot"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoGA: Mixture-of-Groups Attention for End-to-End Long Video Generation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页](https://jiawn-creator.github.io/mixture-of-groups-attention/)  
 **领域**: 视频生成 / 长视频生成 / 稀疏注意力  
 **关键词**: Long Video Generation, Sparse Attention, Diffusion Transformer, Token Routing, Multi-Shot  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/](https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/)  
 
 ## 一句话总结
 MoGA 用一个轻量可学习的 token router 把 token 按语义分组、组内做全注意力，省掉了块稀疏注意力的"粗估块得分"环节，从而以约 58 万的上下文长度端到端生成分钟级、多镜头、480p/24fps 的长视频。

@@ -13,13 +13,17 @@ tags:
   - "样本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Reversal Symmetry for Efficient Robotic Manipulations in Deep Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13925](https://arxiv.org/abs/2505.13925)  
 **代码**: [https://github.com/jyp9961/TR-DRL](https://github.com/jyp9961/TR-DRL)  
 **领域**: 强化学习  
-**关键词**: 时间反转对称, 数据增强, 奖励塑形, 机器人操作, 样本效率
+**关键词**: 时间反转对称, 数据增强, 奖励塑形, 机器人操作, 样本效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/](https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/)  
 
 ## 一句话总结
 提出 TR-DRL 框架，利用机器人操作任务中的时间反转对称性——通过轨迹反转增强（完全可逆的转移）和时间反转引导的势函数奖励塑形（部分可逆的转移）——显著提升 DRL 在成对任务（如开门/关门）中的样本效率和最终性能。

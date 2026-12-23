@@ -13,13 +13,17 @@ tags:
   - "语义近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alleviating Textual Reliance in Medical Language-guided Segmentation via Prototype-driven Semantic Approximation
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.11055](https://arxiv.org/abs/2507.11055)  
 **代码**: [https://github.com/ShuchangYe-bib/ProLearn](https://github.com/ShuchangYe-bib/ProLearn)  
 **领域**: 医学图像分割 / 多模态学习  
-**关键词**: 医学图像分割, 语言引导分割, 原型学习, 文本依赖, 语义近似
+**关键词**: 医学图像分割, 语言引导分割, 原型学习, 文本依赖, 语义近似  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/](https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/)  
 
 ## 一句话总结
 提出ProLearn框架，首次通过原型驱动的语义近似（PSA）模块从根本上缓解医学语言引导分割对文本的依赖——仅需少量图文配对数据初始化原型空间，训练和推理均可无文本输入，在1%文本可用性下仍保持强劲性能（QaTa-COV19 Dice=0.857），且参数量比LLM方案减少1000倍，推理速度快100倍。

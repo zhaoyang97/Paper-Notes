@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraPHFormer: A Multimodal Graph Persistent Homology Transformer for the Analysis of Neuroscience Morphologies
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shah_GraPHFormer_A_Multimodal_Graph_Persistent_Homology_Transformer_for_the_Analysis_CVPR_2026_paper.html)  
 **代码**: https://github.com/Uzshah/GraPHFormer  
 **领域**: 医学图像  
-**关键词**: 神经元形态学, 持续同调, 拓扑数据分析, 多模态对比学习, CLIP
+**关键词**: 神经元形态学, 持续同调, 拓扑数据分析, 多模态对比学习, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/](https://papernotes.org/CVPR2026/medical_imaging/graphformer_a_multimodal_graph_persistent_homology_transformer_for_the_analysis_/)  
 
 ## 一句话总结
 把神经元骨架树的「图结构」和「拓扑持续同调」两套互补视图，用 CLIP 式对称 InfoNCE 对齐到同一嵌入空间——图编码器（TreeLSTM）抓局部几何、视觉编码器（DINOv2 处理三通道持续图像）抓全局分支拓扑——在 6 个神经元形态学基准中的 5 个上刷到 SOTA，自监督设定最高比上一代高 4.9 个点。

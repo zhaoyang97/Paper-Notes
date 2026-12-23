@@ -13,6 +13,9 @@ tags:
   - "latent representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Collaborative View Recovery and Tensorial Subspace Learning via Latent Representation for Incomplete Multi-View Clustering
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/caoyu110/ARSL-IMVC](https://github.com/caoyu110/ARSL-IMVC)  
 **领域**: 不完整多视图聚类 / 张量子空间学习  
 **关键词**: incomplete multi-view clustering, view recovery, tensor subspace, low-rank tensor, HSIC, latent representation  
+**网页版**: [https://papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/](https://papernotes.org/ICLR2026/others/aligning_collaborative_view_recovery_and_tensorial_subspace_learning_via_latent_/)  
 
 ## 一句话总结
 ARSL-IMVC 用一个共享潜在表示 $H$ 作"桥梁"，把缺失视图恢复（CVR）和张量子空间学习（TSL）显式对齐到同一框架里互相促进，从而在视图大量缺失的场景下做出更鲁棒的多视图聚类。

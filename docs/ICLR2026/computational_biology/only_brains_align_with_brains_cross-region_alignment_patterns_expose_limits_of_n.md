@@ -13,13 +13,17 @@ tags:
   - "判别力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Only Brains Align with Brains: Cross-Region Alignment Patterns Expose Limits of Normative Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cMGJcHHI7d](https://openreview.net/forum?id=cMGJcHHI7d)  
 **代码**: https://github.com/bethgelab/alignment-pattern-analysis  
 **领域**: 计算神经科学 / NeuroAI / 模型-脑对齐  
-**关键词**: 脑对齐基准, 视觉皮层, fMRI, 表征相似性, 判别力
+**关键词**: 脑对齐基准, 视觉皮层, fMRI, 表征相似性, 判别力  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/](https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/)  
 
 ## 一句话总结
 作者指出现有"模型-脑对齐"基准只做单点（ROI-层）打分、判别力极低（一大堆架构迥异的视觉模型分数难分伯仲），于是提出**对齐模式分析（APA）**——把每个脑区相对所有其他脑区的对齐关系画成一条"指纹"曲线，要求模型不仅在单个 ROI 上分数高、还要复现这条跨脑区关系曲线，结果发现连排名最高的 V-JEPA 2 等模型都对不上，从而揭示出"高对齐分 ≠ 真正像脑"。

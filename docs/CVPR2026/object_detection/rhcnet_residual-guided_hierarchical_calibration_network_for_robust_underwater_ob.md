@@ -13,13 +13,17 @@ tags:
   - "质量焦点损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RHCNet: Residual-Guided Hierarchical Calibration Network for Robust Underwater Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RHCNet_Residual-Guided_Hierarchical_Calibration_Network_for_Robust_Underwater_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/YitengGuo/RHCNet  
 **领域**: 目标检测 / 水下视觉  
-**关键词**: 水下目标检测、残差引导、特征校准、聚类原型、质量焦点损失
+**关键词**: 水下目标检测、残差引导、特征校准、聚类原型、质量焦点损失  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/](https://papernotes.org/CVPR2026/object_detection/rhcnet_residual-guided_hierarchical_calibration_network_for_robust_underwater_ob/)  
 
 ## 一句话总结
 针对水下图像"前景背景难分、结构细节丢失、对比度低"三大顽疾，本文在 ResNet-50 上嵌入残差引导增强模块（RGFE）找回模糊区的边缘纹理，再用分层特征校准金字塔（HFCP）以"先校准再融合"的方式做跨尺度对齐，并用 K-means 聚类原型把前景从混乱背景里抠出来，最终在 DUO / UTDAC 两个水下基准上把 AP 刷到 70.53% / 53.35%，全面超过此前最好方法。

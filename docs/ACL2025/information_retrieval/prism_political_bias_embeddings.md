@@ -13,13 +13,17 @@ tags:
   - "多样化检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: A Framework for Producing Interpretable Political Bias Embeddings with Political-Aware Cross-Encoder
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24646](https://arxiv.org/abs/2505.24646)  
 **代码**: [https://github.com/dukesun99/ACL-PRISM](https://github.com/dukesun99/ACL-PRISM)  
 **领域**: 信息检索  
-**关键词**: 政治偏见嵌入、可解释嵌入、交叉编码器、偏见分类、多样化检索
+**关键词**: 政治偏见嵌入、可解释嵌入、交叉编码器、偏见分类、多样化检索  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/](https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/)  
 
 ## 一句话总结
 

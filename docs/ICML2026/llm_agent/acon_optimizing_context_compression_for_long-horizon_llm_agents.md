@@ -12,6 +12,9 @@ tags:
   - "压缩蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACON: Optimizing Context Compression for Long-horizon LLM Agents
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/microsoft/acon  
 **领域**: LLM Agent / 上下文压缩 / 长程任务  
 **关键词**: LLM Agent、上下文压缩、Prompt优化、轨迹对比、压缩蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/](https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/)  
 
 ## 一句话总结
 Acon 用失败轨迹对比来优化自然语言压缩指南，同时压缩 agent 的历史和观察上下文，在 AppWorld、OfficeBench 和多目标 QA 上把峰值 token 降低 26% 到 54%，并保持或提升长程任务成功率。

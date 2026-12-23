@@ -13,13 +13,17 @@ tags:
   - "端到端"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Chunking for End-to-End Hierarchical Sequence Modeling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZbfLR9NbNF](https://openreview.net/forum?id=ZbfLR9NbNF)  
 **代码**: 待确认  
 **领域**: LLM预训练 / 基础模型架构  
-**关键词**: 动态分块, tokenizer-free, 层级序列建模, H-Net, 端到端
+**关键词**: 动态分块, tokenizer-free, 层级序列建模, H-Net, 端到端  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/](https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/)  
 
 ## 一句话总结
 本文提出 H-Net，一个用可学习的「动态分块（Dynamic Chunking, DC）」机制取代 BPE 分词的层级序列模型：网络在 byte 级输入上自动学会在哪里切 chunk、压缩到什么粒度，全程端到端可微，单级 H-Net 在算力/数据对齐下就超过了基于 BPE 的强 Transformer，两级 H-Net 还能匹敌两倍大小的 token 级模型。

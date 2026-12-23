@@ -13,12 +13,16 @@ tags:
   - "细粒度图表理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartREG++: Benchmarking and Improving Chart Referring Expression Grounding under Diverse referring clues and Multi-Target Referring
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1485/)  
 **领域**: 多模态VLM  
-**关键词**: 图表指称表达定位, 多模态大模型, 实例分割, Set-of-Mark提示, 细粒度图表理解
+**关键词**: 图表指称表达定位, 多模态大模型, 实例分割, Set-of-Mark提示, 细粒度图表理解  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/](https://papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/)  
 
 ## 一句话总结
 针对现有图表指称定位基准受限于粗糙边界框、单一目标及狭隘提示线索的缺陷，本文提出了首个支持点/框/掩码多定位格式、多目标与13类多源线索的ChartREG++评测基准，并设计了无需LLM的Matplotlib内部Artist层级掩码合成管线，通过两阶段Set-of-Mark框架显著提升了图表指称分割定位性能。

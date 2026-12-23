@@ -13,13 +13,17 @@ tags:
   - "频域可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Mamba Neural Operators
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OenyzvFZPs](https://openreview.net/forum?id=OenyzvFZPs)  
 **代码**: https://github.com/checlams/AMO  
 **领域**: applications to physical sciences (physics, chemistry, biology, etc.)  
-**关键词**: 神经算子, 偏微分方程, 状态空间模型, 自适应傅里叶分解, 频域可解释性
+**关键词**: 神经算子, 偏微分方程, 状态空间模型, 自适应傅里叶分解, 频域可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/](https://papernotes.org/ICLR2026/physics/adaptive_mamba_neural_operators/)  
 
 ## 一句话总结
 AMO 把 Mamba/SSM 的传递函数显式参数化成 Takenaka-Malmquist（TM）系统在再生核 Hilbert 空间里的正交核，让整个网络等价于一次"自适应傅里叶分解"（AFD），从而在规则网格、点云、不规则域和带奇异性的金融 PDE 上都把相对 L2 误差平均压低约 28%。

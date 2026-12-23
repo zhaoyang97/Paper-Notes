@@ -13,13 +13,17 @@ tags:
   - "深度伪造检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection
 
 **会议**: AAAI 2026  
 **arXiv**: [2501.11340](https://arxiv.org/abs/2501.11340)  
 **代码**: [项目页](https://genvidbench.github.io/)  
 **领域**: 视频生成  
-**关键词**: AI生成视频检测, 基准数据集, 跨源跨生成器, 视频取证, 深度伪造检测
+**关键词**: AI生成视频检测, 基准数据集, 跨源跨生成器, 视频取证, 深度伪造检测  
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/](https://papernotes.org/AAAI2026/video_generation/genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/)  
 
 ## 一句话总结
 

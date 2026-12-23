@@ -12,6 +12,9 @@ tags:
   - "生成式验证器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Tango: Reinforcing Generator and Verifier Together for Language Reasoning
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [github.com/kaiwenzha/rl-tango](https://github.com/kaiwenzha/rl-tango)  
 **领域**: 强化学习  
 **关键词**: 生成器-验证器协同训练, 过程奖励, 强化学习, 共进化, 生成式验证器  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/](https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/)  
 
 ## 一句话总结
 Tango 提出一种交替 RL 训练生成器和验证器的框架——验证器是生成式过程级 LLM（用自然语言逐步评判），仅用结果级正确性奖励训练（无需步骤标注），通过与生成器的共进化相互增强——在 7B/8B 级别模型上达到SOTA，AIME 2025 准确率相对 vanilla GRPO 提升 100%。

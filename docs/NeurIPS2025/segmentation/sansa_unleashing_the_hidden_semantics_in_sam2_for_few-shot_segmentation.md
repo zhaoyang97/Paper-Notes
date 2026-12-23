@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANSA: Unleashing the Hidden Semantics in SAM2 for Few-Shot Segmentation
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.21795](https://arxiv.org/abs/2505.21795)  
 **代码**: [GitHub](https://github.com/ClaudiaCuttano/SANSA)  
 **领域**: 图像分割  
-**关键词**: Few-Shot Segmentation, SAM2, semantic alignment, 特征适配, Memory Attention
+**关键词**: Few-Shot Segmentation, SAM2, semantic alignment, 特征适配, Memory Attention  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/](https://papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/)  
 
 ## 一句话总结
 

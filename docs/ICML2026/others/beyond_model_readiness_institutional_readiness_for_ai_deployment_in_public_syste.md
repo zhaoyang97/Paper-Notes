@@ -12,6 +12,9 @@ tags:
   - "部署治理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Model Readiness: Institutional Readiness for AI Deployment in Public Systems
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: AI治理/部署政策  
 **关键词**: 机构就绪度, AI部署, 公共部门, 负责任AI, 部署治理  
+**网页版**: [https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/](https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/)  
 
 ## 一句话总结
 针对公共部门AI系统"技术上可行但部署上失败"的普遍现象，提出**机构对齐就绪度 (Institutional Alignment Readiness, IAR)** 五维评估框架，从制度兼容性、数据生态成熟度、人工监督能力、财政可持续性和法规对齐五个维度评估接收机构是否具备负责任部署AI系统的条件。

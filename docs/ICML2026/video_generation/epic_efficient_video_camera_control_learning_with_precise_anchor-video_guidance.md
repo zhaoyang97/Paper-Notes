@@ -13,13 +13,17 @@ tags:
   - "轻量化适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPiC: Efficient Video Camera Control Learning with Precise Anchor-Video Guidance
 
 **会议**: ICML 2026  
 **arXiv**: [2505.21876](https://arxiv.org/abs/2505.21876)  
 **代码**: https://zunwang1.github.io/Epic (项目主页)  
 **领域**: 视频生成  
-**关键词**: anchor video、可见性掩码、Anchor-ControlNet、I2V/V2V 相机控制、轻量化适配
+**关键词**: anchor video、可见性掩码、Anchor-ControlNet、I2V/V2V 相机控制、轻量化适配  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/](https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/)  
 
 ## 一句话总结
 EPiC 用"基于第一帧可见性掩码"的方式从任意 in-the-wild 视频直接构造像素级对齐的 anchor 视频，再配一个仅 26M 参数（<1% backbone）、且只在可见区域生效的 Anchor-ControlNet，在冻结 CogVideoX-5B-I2V 主干、5K 视频、500 步训练的条件下，把 I2V 相机控制误差刷到 SoTA，并零样本泛化到 V2V。

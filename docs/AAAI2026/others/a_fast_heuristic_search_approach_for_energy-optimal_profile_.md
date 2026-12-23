@@ -12,6 +12,9 @@ tags:
   - "多目标搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Fast Heuristic Search Approach for Energy-Optimal Profile Routing for Electric Vehicles
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 论文称代码已公开（脚注3），arXiv页面未附链接  
 **领域**: 其他  
 **关键词**: 电动车路径规划, 能耗最优搜索, A*搜索, 能量profile, 多目标搜索  
+**网页版**: [https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/](https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/)  
 
 ## 一句话总结
 提出基于多目标A*搜索的label-setting方法（Pr-A*），在初始电量未知时高效求解电动车能耗最优路径（profile搜索），通过profile支配关系剪枝避免传统方法中复杂的profile合并操作，在大规模路网上性能接近已知初始电量的标准A*搜索。

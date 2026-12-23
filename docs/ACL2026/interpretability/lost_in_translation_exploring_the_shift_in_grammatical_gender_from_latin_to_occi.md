@@ -13,13 +13,17 @@ tags:
   - "混合分词"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation? Exploring the Shift in Grammatical Gender from Latin to Occitan
 
 **会议**: ACL 2026  
 **arXiv**: [2605.09156](https://arxiv.org/abs/2605.09156)  
 **代码**: https://github.com/ahan-2000/Lost-in-Translation- (有)  
 **领域**: 计算语言学 / 历史语言学 / 低资源 NLP  
-**关键词**: 中世纪奥克语、语法性别、拉丁中性词、可解释 NLP、混合分词
+**关键词**: 中世纪奥克语、语法性别、拉丁中性词、可解释 NLP、混合分词  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/](https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/)  
 
 ## 一句话总结
 针对中世纪奥克语这种低资源历史语言，作者搭了一套 mBERT + 混合分词 + 域适应 MLM 的可解释框架，把"原拉丁中性名词在奥克语里到底是男性还是女性"这个问题拆成词形线索 vs. 句法上下文两路证据来量化，发现后缀形态贡献最大单一信号、上下文（尤其冠词与形容词）能把宏 F1 从 0.665 推到 0.929。

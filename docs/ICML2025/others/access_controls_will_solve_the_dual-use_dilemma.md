@@ -13,13 +13,17 @@ tags:
   - "技术AI治理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Access Controls Will Solve the Dual-Use Dilemma
 
 **会议**: ICML 2025  
 **arXiv**: [2505.09341](https://arxiv.org/abs/2505.09341)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 双用途困境, 访问控制, AI安全, 过度拒绝, 梯度路由, 技术AI治理
+**关键词**: 双用途困境, 访问控制, AI安全, 过度拒绝, 梯度路由, 技术AI治理  
+**网页版**: [https://papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/](https://papernotes.org/ICML2025/others/access_controls_will_solve_the_dual-use_dilemma/)  
 
 ## 一句话总结
 

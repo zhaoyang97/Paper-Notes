@@ -13,6 +13,9 @@ tags:
   - "置信度加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFT: Guided Fine-Tuning and Transfer for Enhancing Instruction-Tuned Language Models
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/sustech-nlp/gift  
 **领域**: LLM适配 / 参数高效微调 / 模型合并  
 **关键词**: Guided Fine-Tuning, LoRA, Instruction Model, Adapter Merge, 置信度加权  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/](https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/)  
 
 ## 一句话总结
 GIFT 让 instruction-tuned 模型不再只是最终 merge 的被动目标，而是先用它给训练 token 标注置信度，再用这些置信度指导 base model 的 LoRA 微调，最后把 adapter 合并回 instruction model，在数学、医学和指令任务上稳定超过直接微调与 Shadow-FT 等迁移基线。

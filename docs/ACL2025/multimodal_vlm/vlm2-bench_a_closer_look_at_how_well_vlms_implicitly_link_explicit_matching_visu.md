@@ -13,13 +13,17 @@ tags:
   - "跨图像关联"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM2-Bench: A Closer Look at How Well VLMs Implicitly Link Explicit Matching Visual Cues
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12084](https://arxiv.org/abs/2502.12084)  
 **代码**: [VLM2-Bench项目页](https://vlm2-bench.github.io/)  
 **领域**: 多模态VLM  
-**关键词**: 视觉线索匹配, 视觉语言模型, 多图像理解, benchmark, 跨图像关联
+**关键词**: 视觉线索匹配, 视觉语言模型, 多图像理解, benchmark, 跨图像关联  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/](https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/)  
 
 ## 一句话总结
 本文提出VLM2-Bench，一个专门评估视觉语言模型（VLM）跨图像/帧"视觉线索关联"能力的基准，涵盖通用线索、物体中心线索和人物中心线索3大类9个子任务共3000+测试样本，发现即使最先进的商业模型在该任务上也落后人类30%以上，揭示了VLM在基础视觉匹配能力上的重大差距。

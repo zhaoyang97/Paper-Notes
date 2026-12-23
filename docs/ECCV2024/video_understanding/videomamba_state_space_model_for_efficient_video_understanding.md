@@ -12,13 +12,17 @@ tags:
   - "长视频建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMamba: State Space Model for Efficient Video Understanding
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.06977](https://arxiv.org/abs/2403.06977)  
 **代码**: [https://github.com/OpenGVLab/VideoMamba](https://github.com/OpenGVLab/VideoMamba)  
 **领域**: 视频理解  
-**关键词**: State Space Model, Mamba, 视频理解, 线性复杂度, 长视频建模
+**关键词**: State Space Model, Mamba, 视频理解, 线性复杂度, 长视频建模  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/](https://papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "inference-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Diffusion with Guided Search for Long-Horizon Planning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **项目主页**: [https://cdgsearch.github.io/](https://cdgsearch.github.io/)  
 **领域**: 机器人长程规划 / 组合式扩散 / 推理时搜索  
 **关键词**: compositional diffusion, long-horizon planning, mode averaging, guided search, TAMP, inference-time scaling  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/](https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/)  
 
 ## 一句话总结
 把"种群式搜索"直接嵌进扩散去噪过程，用迭代重采样做局部到全局的消息传递、用 DDIM 反演的似然做剪枝，从而让短程扩散模型组合出既局部可行又全局连贯的长程计划，在机器人规划、全景图、长视频上一套方法通吃。

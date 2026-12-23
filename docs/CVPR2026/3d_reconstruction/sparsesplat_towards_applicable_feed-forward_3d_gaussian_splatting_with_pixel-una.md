@@ -13,13 +13,17 @@ tags:
   - "点云网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseSplat: Towards Applicable Feed-Forward 3D Gaussian Splatting with Pixel-Unaligned Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SparseSplat_Towards_Applicable_Feed-Forward_3D_Gaussian_Splatting_with_Pixel-Unaligned_Prediction_CVPR_2026_paper.html)  
 **代码**: [项目页](https://victkk.github.io/SparseSplat-page/)（暂未见公开 GitHub）  
 **领域**: 重建与渲染  
-**关键词**: 前馈式3DGS, 新视图合成, 自适应采样, 信息熵, 点云网络
+**关键词**: 前馈式3DGS, 新视图合成, 自适应采样, 信息熵, 点云网络  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/](https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/)  
 
 ## 一句话总结
 SparseSplat 是首个能根据场景结构和局部信息丰富度**自适应分配高斯密度**的前馈式 3DGS 模型：用基于香农熵的概率采样替代"每像素一个高斯"的范式生成稀疏锚点，再用一个工作在 3D 局部邻域上的 KNN 预测头回归高斯属性，最终用 DepthSplat 22% 的高斯数（150k vs 688k）达到同等渲染质量，并能用单一模型在 10k~150k 高斯间无缝调节稀疏度。

@@ -13,13 +13,17 @@ tags:
   - "基准数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTVQA: Benchmarking Multilingual Text-Centric Visual Question Answering
 
 **会议**: ACL 2025  
 **arXiv**: [2405.11985](https://arxiv.org/abs/2405.11985)  
 **代码**: [有](https://github.com/bytedance/MTVQA)  
 **领域**: 多语言翻译  
-**关键词**: 多语言VQA, 文本中心视觉问答, MLLM评估, 低资源语言, 基准数据集
+**关键词**: 多语言VQA, 文本中心视觉问答, MLLM评估, 低资源语言, 基准数据集  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/](https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/)  
 
 ## 一句话总结
 

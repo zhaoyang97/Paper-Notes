@@ -13,13 +13,17 @@ tags:
   - "文本-参考解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consis-GCPO: Consistency-Preserving Group Causal Preference Optimization for Vision Customization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OswqOlTYR2](https://openreview.net/forum?id=OswqOlTYR2)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / 强化学习对齐  
-**关键词**: 主体定制生成, GRPO, 因果干预, 时间步重加权, 文本-参考解耦
+**关键词**: 主体定制生成, GRPO, 因果干预, 时间步重加权, 文本-参考解耦  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/](https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/)  
 
 ## 一句话总结
 Consis-GCPO 把主体定制生成（reference-to-image/video）里的 GRPO 强化学习重写成一个"离散时间因果优化"问题：在去噪的每一步分别"屏蔽文本"和"屏蔽参考图"做反事实干预，量化每个时间步上文本/视觉条件各自的因果贡献，再把它转成时间步加权的 advantage 去针对性地优化，从而在多主体复杂场景下同时拿到更高的主体一致性和更强的文本跟随。

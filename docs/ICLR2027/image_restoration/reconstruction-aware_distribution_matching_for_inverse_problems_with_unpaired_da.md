@@ -13,6 +13,9 @@ tags:
   - "即插即用图像恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=XSUChuUG9R](https://openreview.net/forum?id=XSUChuUG9R)  
 **代码**: [https://github.com/inria-thoth/reco-aware-ddm](https://github.com/inria-thoth/reco-aware-ddm)  
 **领域**: 图像恢复  
-**关键词**: 图像逆问题, 非配对数据, 分布匹配, 前向算子估计, 即插即用图像恢复
+**关键词**: 图像逆问题, 非配对数据, 分布匹配, 前向算子估计, 即插即用图像恢复  
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/](https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/)  
 
 ## 一句话总结
 本文在非配对数据的显式前向算子学习中引入基于可微即插即用重建器（DPIR）的干净侧分布匹配损失，弥补了纯退化侧匹配对强衰减频率不敏感的理论缺陷，在空间均匀模糊、实测色差 PSF 场标定、盲超分辨率和真实镜头标定上显著提升了算子估计与重建质量。

@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GGBall: Graph Generative Model on Poincaré Ball
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.07198](https://arxiv.org/abs/2506.07198)  
 **代码**: [GitHub](https://github.com/AI4Science-WestlakeU/GGBall)  
 **领域**: 图生成 / 双曲几何  
-**关键词**: 双曲空间, 图生成, Poincaré球模型, 向量量化, Flow Matching
+**关键词**: 双曲空间, 图生成, Poincaré球模型, 向量量化, Flow Matching  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/](https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/)  
 
 ## 一句话总结
 提出 GGBall，首个完全基于 Poincaré 球模型的图生成框架，通过双曲向量量化自编码器（HVQVAE）和黎曼流匹配先验，在层次图和分子图生成上达到 SOTA，在层次图数据集上平均生成误差降低 18%。

@@ -13,13 +13,17 @@ tags:
   - "联合特征编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Inverse Reinforcement Learning
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.42104](https://arxiv.org/abs/2610.42104)  
 **OpenReview**: [https://openreview.net/forum?id=V7TOJEo6ZT](https://openreview.net/forum?id=V7TOJEo6ZT)  
 **领域**: 强化学习  
-**关键词**: 逆强化学习, 双曲几何, 最大熵 IRL, 黎曼优化, 联合特征编码
+**关键词**: 逆强化学习, 双曲几何, 最大熵 IRL, 黎曼优化, 联合特征编码  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 Hyperbolic IRL，在最大熵逆强化学习框架下将奖励函数参数化为特征向量与可学习参数向量在洛伦兹双曲空间中的负平方测地距离，仅用与线性模型相同的极少参数就在低数据与高密度目标场景中超越线性和神经网络 IRL 基线，并在真实博物馆人类导航数据中揭示出与访客共访行为显著对齐的非可分特征耦合结构。

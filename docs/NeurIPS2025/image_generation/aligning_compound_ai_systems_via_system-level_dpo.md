@@ -13,6 +13,9 @@ tags:
   - "multi-component optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Compound AI Systems via System-level DPO
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/xwx84768/SysDPO/)  
 **领域**: 图像生成  
 **关键词**: compound AI system, DPO, system alignment, DAG, multi-component optimization  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/](https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/)  
 
 ## 一句话总结
 将复合 AI 系统建模为 DAG，提出 SysDPO 框架将 DPO 扩展到多组件联合对齐，通过 DAG 分解将系统级偏好转化为可端到端优化的损失函数，理论证明了 β-完美对齐保证，在 LLM+扩散模型和 LLM+LLM 系统上显著提升协作质量。

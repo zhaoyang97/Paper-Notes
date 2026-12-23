@@ -14,13 +14,17 @@ tags:
   - "纯探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Learning with Recency: Algorithms for Sliding-window Streaming Multi-armed Bandits
 
 **会议**: ICML 2026  
 **arXiv**: [2606.08977](https://arxiv.org/abs/2606.08977)  
 **代码**: https://github.com/jhwjhw0123/sliding-window-streaming-MABs  
 **领域**: 学习理论 / 在线学习 / 流式算法  
-**关键词**: 多臂赌博机, 滑动窗口, 流式算法, 内存-遗憾权衡, 纯探索
+**关键词**: 多臂赌博机, 滑动窗口, 流式算法, 内存-遗憾权衡, 纯探索  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/](https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/)  
 
 ## 一句话总结
 本文把"近因效应"引入流式多臂赌博机，提出**滑动窗口流式 MAB** 模型——只有最近 $W$ 个臂有效——并系统刻画了纯探索与遗憾最小化在该模型下的内存复杂度边界：精确找最优臂需要 $\Omega(W)$ 内存（几乎得存下整个窗口），但找 $\varepsilon$-近似最优臂只需 $O(1/\varepsilon)$ 内存，且遗憾最小化在 $\Theta(W)$ 内存处出现尖锐相变。

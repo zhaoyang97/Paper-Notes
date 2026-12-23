@@ -13,6 +13,9 @@ tags:
   - "注意力打分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Token-level Noise Filtering for LLM Fine-tuning Datasets
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: llm_efficiency  
 **关键词**: 微调数据优化, token 级噪声, 梯度掩码, 可解释性, 注意力打分  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/](https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/)  
 
 ## 一句话总结
 针对"微调数据是句子级、但 LLM 优化是 token 级"的错配，本文提出 XTF：把每个 token 对微调的贡献拆解为「推理重要性 / 知识新颖性 / 任务相关性」三个可解释属性分别打分，凡完全缺失任一属性的 token 即判为噪声，并在训练时对其梯度做掩码，在数学/代码/医学三类任务、7 个主流 LLM 上把微调精度最高提升 13.7%。

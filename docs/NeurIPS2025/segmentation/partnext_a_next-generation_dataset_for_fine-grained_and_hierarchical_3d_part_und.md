@@ -13,13 +13,17 @@ tags:
   - "3D视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartNeXt: A Next-Generation Dataset for Fine-Grained and Hierarchical 3D Part Understanding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20155](https://arxiv.org/abs/2510.20155)  
 **代码**: [GitHub](https://authoritywang.github.io/partnext)  
 **领域**: 图像分割  
-**关键词**: 3D部件分割, 数据集, 层级标注, 众包标注, 3D视觉语言模型
+**关键词**: 3D部件分割, 数据集, 层级标注, 众包标注, 3D视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/](https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "opponent comprehension"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Counterfactual Strategic Reasoning in Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2603.19167](https://arxiv.org/abs/2603.19167)  
 **代码**: https://github.com/dimjimitris/llm_gm_thesis  
 **领域**: LLM推理 / 博弈评测 / 反事实鲁棒性  
-**关键词**: 反事实博弈, 策略推理, Prisoner's Dilemma, Rock-Paper-Scissors, opponent comprehension
+**关键词**: 反事实博弈, 策略推理, Prisoner's Dilemma, Rock-Paper-Scissors, opponent comprehension  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/causal_inference/evaluating_counterfactual_strategic_reasoning_in_large_language_models/)  
 
 ## 一句话总结
 本文用重复囚徒困境和石头剪刀布的标签扰动、收益扰动与联合反事实版本评测 LLM 的策略适应能力，发现很多模型在熟悉博弈中看似会玩，但在收益结构改变后仍沿用模板化策略。

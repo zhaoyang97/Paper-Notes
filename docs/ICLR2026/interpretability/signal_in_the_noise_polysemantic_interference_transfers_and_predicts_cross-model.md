@@ -13,6 +13,9 @@ tags:
   - "跨模型迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Signal in the Noise: Polysemantic Interference Transfers and Predicts Cross-Model Influence
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 作者称已公开代码与数据，仓库链接以论文页面为准  
 **领域**: 可解释性 / 机制解释  
 **关键词**: 多义性干扰、稀疏自编码器、表示空间、模型干预、跨模型迁移  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/](https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/)  
 
 ## 一句话总结
 本文用 SAE 描出小语言模型中的多义性干扰结构，发现一些语义上看似无关但在激活空间相互干扰的特征可以稳定改变目标语义的 next-token 分布，并且这些干预信号还能迁移到更大的指令模型上，说明 polysemanticity 不是纯随机噪声，而可能包含跨模型共享的潜在结构。

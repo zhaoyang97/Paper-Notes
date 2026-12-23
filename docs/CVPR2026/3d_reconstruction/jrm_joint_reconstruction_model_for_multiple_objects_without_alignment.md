@@ -13,6 +13,9 @@ tags:
   - "关节物体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JRM: Joint Reconstruction Model for Multiple Objects without Alignment
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://qiruiw.github.io/jrm  
 **领域**: 重建与渲染  
 **关键词**: 物体级重建, 流匹配生成, 重复物体, 隐式聚合, 关节物体  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/](https://papernotes.org/CVPR2026/3d_reconstruction/jrm_joint_reconstruction_model_for_multiple_objects_without_alignment/)  
 
 ## 一句话总结
 JRM 把"同一物体在场景中被重复观测"的重建问题重新表述为**个性化生成**——用一个 3D 流匹配生成模型在 latent 空间里隐式聚合多份未对齐的观测，无需显式匹配/刚性配准就能联合重建一组物体，对关联错误和关节形变都更鲁棒，重建质量超过独立重建和基于对齐的基线。

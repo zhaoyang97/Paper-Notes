@@ -13,6 +13,9 @@ tags:
   - "premise utilization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 已开源（Codebase + Dataset，论文内提供链接）  
 **领域**: LLM 评测 / 形式化定理证明 / Benchmark  
 **关键词**: subgoal completion, Lean 4, theorem proving, ML theory, premise utilization  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/](https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/)  
 
 ## 一句话总结
 本文提出 **FormalML**——首个面向「子目标补全（subgoal completion）」的 Lean 4 基准，用一个自研的 `to_theorem` 翻译策略从机器学习理论（优化 + 概率）的形式化库中自动抽取 4,937 道证明片段题，系统性地暴露了当前 LLM 证明器在复杂上下文、前提利用与效率上的真实短板。

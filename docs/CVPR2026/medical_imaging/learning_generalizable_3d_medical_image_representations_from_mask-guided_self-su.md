@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Generalizable 3D Medical Image Representations from Mask-Guided Self-Supervision
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.13660](https://arxiv.org/abs/2603.13660)  
 **代码**: 有（论文中提到 Code is available）  
 **领域**: 医学图像  
-**关键词**: 自监督学习, 3D医学图像, mask引导预训练, in-context分割, 基础模型
+**关键词**: 自监督学习, 3D医学图像, mask引导预训练, in-context分割, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/](https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/)  
 
 ## 一句话总结
 

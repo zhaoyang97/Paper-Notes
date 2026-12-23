@@ -13,13 +13,17 @@ tags:
   - "虚警抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the Noise: Improving Infrared Small Target Detection and Segmentation from Noise Suppression Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Seeing_Through_the_Noise_Improving_Infrared_Small_Target_Detection_and_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 目标检测 / 红外小目标  
-**关键词**: 红外小目标, 噪声抑制, 频域分析, 特征金字塔, 虚警抑制
+**关键词**: 红外小目标, 噪声抑制, 频域分析, 特征金字塔, 虚警抑制  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/](https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/)  
 
 ## 一句话总结
 针对红外小目标检测中"增强高频特征会同步抬高虚警率"的痛点，本文从频域视角提出噪声抑制型特征金字塔 NS-FPN，用低频引导的特征净化模块（LFP）和螺旋感知的特征采样模块（SFS）替换 FPN 里的 1×1 卷积与上采样，在几乎不增加计算量的前提下大幅压低虚警并提升定位精度。

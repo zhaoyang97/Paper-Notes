@@ -14,13 +14,17 @@ tags:
   - "嵌入范数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bounds of Chain-of-Thought Robustness: Reasoning Steps, Embed Norms, and Beyond
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cusZbViSLd](https://openreview.net/forum?id=cusZbViSLd)  
 **代码**: 待确认  
 **领域**: 学习理论 / LLM推理  
-**关键词**: 思维链鲁棒性, 输入扰动, Lipschitz 连续, 线性自注意力, 嵌入范数
+**关键词**: 思维链鲁棒性, 输入扰动, Lipschitz 连续, 线性自注意力, 嵌入范数  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/](https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/)  
 
 ## 一句话总结
 本文给思维链（CoT）对输入扰动的鲁棒性建立了第一套理论上界：在 Lipschitz 连续假设下证明"推理步数越多、输出波动上界越小，但无论推到无穷步都消不掉扰动"，再以线性自注意力（LSA）为案例证明"可容忍的输入扰动半径与输入嵌入、隐状态向量的范数成负相关"，并在 4 个主流 LLM × 3 个推理数据集上得到与理论一致的实验曲线。

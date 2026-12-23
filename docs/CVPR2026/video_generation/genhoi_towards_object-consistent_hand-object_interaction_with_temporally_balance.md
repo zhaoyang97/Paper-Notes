@@ -13,13 +13,17 @@ tags:
   - "物体一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenHOI: Towards Object-Consistent Hand-Object Interaction with Temporally Balanced and Spatially Selective Object Injection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_GenHOI_Towards_Object-Consistent_Hand-Object_Interaction_with_Temporally_Balanced_and_Spatially_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xuanhuang0.github.io/GenHOI/)（未开源代码）  
 **领域**: 视频生成 / 数字人 / 手物交互  
-**关键词**: 手物交互, 视频重演, Head-Sliding RoPE, 空间注意力门控, 物体一致性
+**关键词**: 手物交互, 视频重演, Head-Sliding RoPE, 空间注意力门控, 物体一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/](https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/)  
 
 ## 一句话总结
 GenHOI 给预训练视频生成大模型（Wan-14B-I2V）外挂一个仅 157M 参数（约 0.95%）的轻量模块，用 **Head-Sliding RoPE**（时间上把参考物体 token 的影响均摊到每一帧）+ **空间注意力门控**（空间上把物体条件注意力聚焦到手物交互区），在不破坏底模泛化能力的前提下，让野外场景下的手-物交互视频既动作自然又跨帧保持物体外观一致，在自重演/跨重演各指标上显著超过 VACE、HOI-Swap 等 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "轨迹优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResWorld: Temporal Residual World Model for End-to-End Autonomous Driving
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/mengtan00/ResWorld](https://github.com/mengtan00/ResWorld)  
 **领域**: 自动驾驶 / 世界模型  
 **关键词**: 时序残差, 世界模型, 端到端自动驾驶, BEV特征, 轨迹优化  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 ResWorld 提出时序残差世界模型（TR-World），通过计算 BEV 场景表征的时序残差来提取动态物体信息（无需检测/跟踪），避免对静态区域的冗余建模，结合未来引导轨迹优化（FGTR）模块利用预测的未来 BEV 特征修正规划轨迹，在 nuScenes 和 NAVSIM 上达到 SOTA 规划性能。

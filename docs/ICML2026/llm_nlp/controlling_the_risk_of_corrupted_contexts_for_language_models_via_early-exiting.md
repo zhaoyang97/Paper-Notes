@@ -13,13 +13,17 @@ tags:
   - "Learn-then-Test"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling the Risk of Corrupted Contexts for Language Models via Early-Exiting
 
 **会议**: ICML 2026  
 **arXiv**: [2510.02480](https://arxiv.org/abs/2510.02480)  
 **代码**: https://github.com/andreawynn/controlling-corrupted-context-risk  
 **领域**: LLM 其他  
-**关键词**: 损坏上下文, 早退, 分布无关风险控制, 过思考, Learn-then-Test
+**关键词**: 损坏上下文, 早退, 分布无关风险控制, 过思考, Learn-then-Test  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/](https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/)  
 
 ## 一句话总结
 本文把"用户提供的损坏上下文会降低 LLM 性能"这个问题形式化为风险控制——以 zero-shot 表现作"安全基线"，结合动态 early-exit（在中间层就出预测避免后层 overthink 有害上下文）+ context-aware 损失 + 改进的 Learn-then-Test 框架（保留负损失值用风险变换而非裁剪），在 9 个任务上既保证风险 ≤ user-specified $\epsilon$，又获得 > 50% 的算力加速。

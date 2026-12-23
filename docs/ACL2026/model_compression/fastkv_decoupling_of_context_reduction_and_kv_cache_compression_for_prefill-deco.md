@@ -13,13 +13,17 @@ tags:
   - "解码加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastKV: Decoupling of Context Reduction and KV Cache Compression for Prefill-Decoding Acceleration
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.01068](https://arxiv.org/abs/2502.01068)  
 **代码**: [GitHub](https://github.com/dongwonjo/FastKV)  
 **领域**: 模型压缩 / 推理加速  
-**关键词**: KV缓存压缩, Prefill加速, Token选择性传播, 层间上下文动态, 解码加速
+**关键词**: KV缓存压缩, Prefill加速, Token选择性传播, 层间上下文动态, 解码加速  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/](https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/)  
 
 ## 一句话总结
 

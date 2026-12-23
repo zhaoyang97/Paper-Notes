@@ -13,13 +13,17 @@ tags:
   - "VLM 架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Pre-Alignment for VLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15300](https://arxiv.org/abs/2605.15300)  
 **代码**: 待确认（论文中标注 "DPA Code and Model" 将公开）  
 **领域**: 多模态VLM  
-**关键词**: 视觉编码器、模态对齐、感知模型、灾难性遗忘、VLM 架构
+**关键词**: 视觉编码器、模态对齐、感知模型、灾难性遗忘、VLM 架构  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/](https://papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/)  
 
 ## 一句话总结
 作者把标准 VLM 里"ViT + 轻量 projector"的视觉编码模块整体替换为一个小 VLM（perceiver），让模态对齐这件耗深度的脏活在 upstream 的小 VLM 内部就完成，使下游大 LLM 不必在浅层浪费深度去做模态对齐——4B 模型在 8 个多模态基准上提升 +1.9 点、32B 上提升 +3.0 点，并把语言能力遗忘减少 32.9%，且推理吞吐只下降 2–6%。

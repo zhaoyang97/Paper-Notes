@@ -13,13 +13,17 @@ tags:
   - "条件独立"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Modeling of Selection in Evolution
 
 **会议**: ICML2026  
 **arXiv**: [2606.05689](https://arxiv.org/abs/2606.05689)  
 **代码**: 待确认  
 **领域**: 因果推断 / 因果发现  
-**关键词**: 选择偏差, 演化选择, 因果发现, 图模型, 条件独立
+**关键词**: 选择偏差, 演化选择, 因果发现, 图模型, 条件独立  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/](https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/)  
 
 ## 一句话总结
 论文指出"选择"其实分**静态选择**（一次性过滤）和**演化选择**（多代差异繁殖累积）两种，现有图模型把二者混为一谈、在演化数据上会得出错误的因果发现；作者定义了显式刻画演化的因果图模型，并证明它的条件独立约束可以用一个"团扩张 DAG"无损表示，从而能直接套用标准 PC/GES/CDNOD 算法、只需重新解释输出。

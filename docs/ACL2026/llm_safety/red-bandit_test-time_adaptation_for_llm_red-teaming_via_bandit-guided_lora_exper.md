@@ -13,6 +13,9 @@ tags:
   - "安全评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存中提供  
 **领域**: LLM 安全 / 自动化红队 / 测试时自适应  
 **关键词**: LLM红队, Multi-Armed Bandit, LoRA专家, GRPO, 安全评测  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/](https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/)  
 
 ## 一句话总结
 Red-Bandit 将自动化 LLM 红队建模为“多个攻击风格 LoRA 专家 + 测试时 bandit 路由”的在线适应问题，在多个开源和闭源目标模型上用更高 ASR@10 和更低困惑度展示了风格级自适应红队的有效性。

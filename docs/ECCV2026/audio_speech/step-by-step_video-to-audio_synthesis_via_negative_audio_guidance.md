@@ -13,13 +13,17 @@ tags:
   - "Foley"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance
 
 **会议**: ECCV 2026  
 **arXiv**: [2506.20995](https://arxiv.org/abs/2506.20995)  
 **代码**: 项目页 [https://ahykw.github.io/sbsv2a/](https://ahykw.github.io/sbsv2a/)  
 **领域**: 音频语音 / 视频生成 / 扩散模型  
-**关键词**: 视频到音频生成、负向引导、Flow Matching、可控生成、Foley
+**关键词**: 视频到音频生成、负向引导、Flow Matching、可控生成、Foley  
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/](https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/)  
 
 ## 一句话总结
 针对现有视频到音频（V2A）模型只能一次性生成整段声音、无法像 Foley 艺术家那样逐层补声的痛点，本文提出 Negative Audio Guidance（NAG）：训练一个以「已生成音轨」为条件的分支，采样时把它反向使用，把当前生成推离已有声音，从而只用普通单参考音视频数据集就实现了分步生成互补音轨、混合成高质量合成音。

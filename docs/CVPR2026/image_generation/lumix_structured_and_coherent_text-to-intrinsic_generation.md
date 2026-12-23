@@ -13,13 +13,17 @@ tags:
   - "跨图一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumiX: Structured and Coherent Text-to-Intrinsic Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_LumiX_Structured_and_Coherent_Text-to-Intrinsic_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/xhanxu/LumiX  
 **领域**: 图像生成 / 扩散模型 / 内在分解  
-**关键词**: 文生内在图, 扩散模型, Query 广播注意力, 张量 LoRA, 跨图一致性
+**关键词**: 文生内在图, 扩散模型, Query 广播注意力, 张量 LoRA, 跨图一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/](https://papernotes.org/CVPR2026/image_generation/lumix_structured_and_coherent_text-to-intrinsic_generation/)  
 
 ## 一句话总结
 LumiX 在 FLUX 扩散模型上提出"文本→内在图"（text-to-intrinsic）这一新任务：只给一句文本，就联合生成一整套像素对齐的内在图（颜色、反照率、辐照度、深度、法线）；它靠两个设计——把颜色分支的 query 广播给所有内在图来保证结构一致的 **Query-Broadcast Attention**，以及用张量分解高效建模跨图关系的 **Tensor LoRA**——在对齐度上比 SOTA 高 23%、偏好分从 -0.41 提升到 0.19，且同一框架还能反过来做图像条件下的内在分解。

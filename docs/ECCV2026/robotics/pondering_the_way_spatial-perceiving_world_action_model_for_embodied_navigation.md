@@ -13,6 +13,9 @@ tags:
   - "行动规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pondering the Way: Spatial-perceiving World Action Model for Embodied Navigation
 
 **会议**: ECCV2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能  
 **关键词**: 视觉导航, 世界模型, 联合生成, 扩散Transformer, 行动规划  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/](https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/)  
 
 ## 一句话总结
 SWAM 提出将视觉导航中的轨迹规划与未来观测生成合二为一，用单次扩散推理从起始/目标 RGB 图像直接联合生成中间 RGB-D 帧序列和对应的行动轨迹，摒弃了传统"采样-验证"两阶段范式，在精度、效率和零样本泛化上全面超越基线。

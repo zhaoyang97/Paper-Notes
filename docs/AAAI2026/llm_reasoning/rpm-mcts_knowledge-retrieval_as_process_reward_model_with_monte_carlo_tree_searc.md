@@ -13,13 +13,17 @@ tags:
   - "算法步骤评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPM-MCTS: Knowledge-Retrieval as Process Reward Model with Monte Carlo Tree Search for Code Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.19895](https://arxiv.org/abs/2511.19895)  
 **代码**: 有  
 **领域**: LLM推理 / 代码生成  
-**关键词**: 过程奖励模型, MCTS, 知识库检索, 代码生成, 算法步骤评估
+**关键词**: 过程奖励模型, MCTS, 知识库检索, 代码生成, 算法步骤评估  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/](https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/)  
 
 ## 一句话总结
 提出 RPM-MCTS——用知识库检索替代训练的过程奖励模型（PRM）来指导代码生成的 MCTS 搜索。利用同类算法实现的同质性，从知识库中检索正确算法步骤作为评估信号，配合相似度过滤去除冗余扩展节点和沙箱执行定位错误，实现 ~15% token 减少同时超越 SOTA。

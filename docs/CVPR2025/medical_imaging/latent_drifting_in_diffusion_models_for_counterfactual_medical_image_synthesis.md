@@ -13,13 +13,17 @@ tags:
   - "分布迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Drifting in Diffusion Models for Counterfactual Medical Image Synthesis
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.20651](https://arxiv.org/abs/2412.20651)  
 **代码**: [https://latentdrifting.github.io/](https://latentdrifting.github.io/) (项目页)  
 **领域**: 医学图像 / 扩散模型  
-**关键词**: 反事实图像生成, 扩散模型微调, 隐空间漂移, 医学影像合成, 分布迁移
+**关键词**: 反事实图像生成, 扩散模型微调, 隐空间漂移, 医学影像合成, 分布迁移  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/](https://papernotes.org/CVPR2025/medical_imaging/latent_drifting_in_diffusion_models_for_counterfactual_medical_image_synthesis/)  
 
 ## 一句话总结
 本文提出 Latent Drifting (LD)，通过在扩散模型的前向和反向过程中引入一个标量偏移参数 δ 来弥合预训练自然图像模型与医学图像目标分布之间的差距，显著提升了多种微调方案下的医学图像生成和反事实图像合成效果。

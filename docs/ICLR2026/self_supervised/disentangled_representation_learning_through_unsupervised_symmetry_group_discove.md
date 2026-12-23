@@ -13,13 +13,17 @@ tags:
   - "具身智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled representation learning through unsupervised symmetry group discovery
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I6xjMoLY3j](https://openreview.net/forum?id=I6xjMoLY3j)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习  
-**关键词**: 解耦表示, 对称群, LSBD, 群分解发现, 具身智能体
+**关键词**: 解耦表示, 对称群, LSBD, 群分解发现, 具身智能体  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/](https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/)  
 
 ## 一句话总结
 让一个具身智能体通过与环境的无监督交互，自动发现自己动作空间背后的对称群分解结构，再据此学到「线性对称解耦表示」（LSBD），从而摆脱以往方法必须人为预知群结构的限制，在三类不同群结构的环境上都超过现有 LSBD 方法。

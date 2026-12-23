@@ -13,12 +13,16 @@ tags:
   - "多指标质量评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Routing of Text-to-Image Generation Requests Between Large Cloud Models and Small Edge Models
 
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 文本到图像生成, 模型路由, 边缘-云协同, 混合专家, 多指标质量评估
+**关键词**: 文本到图像生成, 模型路由, 边缘-云协同, 混合专家, 多指标质量评估  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/](https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/)  
 
 ## 一句话总结
 

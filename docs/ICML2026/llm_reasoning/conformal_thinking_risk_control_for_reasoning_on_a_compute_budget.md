@@ -13,13 +13,17 @@ tags:
   - "Qwen3 / DeepSeek-R1"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Thinking: Risk Control for Reasoning on a Compute Budget
 
 **会议**: ICML 2026  
 **arXiv**: [2602.03814](https://arxiv.org/abs/2602.03814)  
 **代码**: https://github.com/xidulu/reasoning_risk_control/  
 **领域**: LLM 推理 / 自适应早停；conformal prediction；test-time scaling  
-**关键词**: 双阈值早停、conformal risk control、参数化下阈值、UCB 校准、Qwen3 / DeepSeek-R1
+**关键词**: 双阈值早停、conformal risk control、参数化下阈值、UCB 校准、Qwen3 / DeepSeek-R1  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/](https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/)  
 
 ## 一句话总结
 本文把"reasoning LLM 何时停止思考"从一个不可解释的阈值调参问题，重构为一个**用户可指定 risk 容忍度**的 conformal 风险控制问题：用两个阈值——上阈值在模型自信时停（控 false positive），新提出的**参数化下阈值**在模型在不可解题上"想不动"时强行停（控 false negative）——并通过 UCB 算法从校准集自动求出满足风险约束的阈值，在 AIME / GPQA / MathVision 上实现"准确率几乎不掉、token 大幅省"。

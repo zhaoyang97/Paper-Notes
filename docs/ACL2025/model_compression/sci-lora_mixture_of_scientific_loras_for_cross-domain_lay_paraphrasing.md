@@ -8,12 +8,16 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sci-LoRA: Mixture of Scientific LoRAs for Cross-Domain Lay Paraphrasing
 
 **会议**: ACL 2025  
 **arXiv**: [2505.18867](https://arxiv.org/abs/2505.18867)  
 **代码**: 无  
 **领域**: 模型压缩  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/](https://papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/)  
 
 ## 一句话总结
 

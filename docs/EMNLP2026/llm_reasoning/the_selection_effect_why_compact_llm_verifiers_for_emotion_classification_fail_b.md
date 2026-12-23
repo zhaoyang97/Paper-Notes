@@ -13,13 +13,17 @@ tags:
   - "Conformal Prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Selection Effect: Why Compact LLM Verifiers for Emotion Classification Fail Behind Encoder Confidence Gates
 
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1049/](https://aclanthology.org/2026.emnlp-main.1049/)  
 **代码**: [https://github.com/tikhomirovd/selective-emotion-classification](https://github.com/tikhomirovd/selective-emotion-classification)  
 **领域**: Reasoning  
-**关键词**: Selective Prediction, LLM Verifiers, Emotion Classification, Confidence Gating, Conformal Prediction
+**关键词**: Selective Prediction, LLM Verifiers, Emotion Classification, Confidence Gating, Conformal Prediction  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/](https://papernotes.org/EMNLP2026/llm_reasoning/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_b/)  
 
 ## 一句话总结
 本文揭示了在已有领域判别式编码器时，级联紧凑型LLM验证器无法提升帕累托边界的根本原因——不确定性门控诱发的“选择效应”将模型推向人类高分歧与罕见类样本，导致紧凑LLM在条件分流切片上完全丧失独立优势。

@@ -13,13 +13,17 @@ tags:
   - "蛋白质设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triangle Multiplication is All You Need for Biomolecular Structure Representations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CrXcfMLR9q](https://openreview.net/forum?id=CrXcfMLR9q)  
 **代码**: https://github.com/genesistherapeutics/pairmixer  
 **领域**: 计算生物学 / 生物分子结构表示  
-**关键词**: 生物分子结构预测, Pairmixer, triangle multiplication, Pairformer, 蛋白质设计
+**关键词**: 生物分子结构预测, Pairmixer, triangle multiplication, Pairformer, 蛋白质设计  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/](https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/)  
 
 ## 一句话总结
 这篇论文提出 Pairmixer：在 AlphaFold3/Boltz-1 风格的共折叠模型中去掉昂贵的 triangle attention 和 sequence update，只保留 pair representation 上的 triangle multiplication 与 FFN，就能接近 Pairformer 的结构预测精度，同时显著降低训练、推理和蛋白质设计中的计算开销。

@@ -13,6 +13,9 @@ tags:
   - "Radiance Field"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Novel View Synthesis in High Dynamic Range
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [prinasi/HDR-4DGS](https://github.com/prinasi/HDR-4DGS)  
 **领域**: 重建与渲染  
 **关键词**: HDR, Dynamic Novel View Synthesis, 4D Gaussian Splatting, Tone Mapping, Radiance Field  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/](https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/)  
 
 ## 一句话总结
 

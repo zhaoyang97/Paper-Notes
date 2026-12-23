@@ -13,13 +13,17 @@ tags:
   - "门控评测指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMGR: Multi-Modal Generative Reasoning Benchmark and Evaluation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1166/)  
 **代码**: [https://github.com/Zefan-Cai/MMGR](https://github.com/Zefan-Cai/MMGR)  
 **领域**: 多模态VLM  
-**关键词**: 多模态生成式推理, 视频生成评测, 具身导航生成, 过程可验证性, 门控评测指标
+**关键词**: 多模态生成式推理, 视频生成评测, 具身导航生成, 过程可验证性, 门控评测指标  
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/](https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/)  
 
 ## 一句话总结
 MMGR 是首个统一评测视频、图像与语言生成模型推理能力的全流程基准，涵盖抽象推理、具身导航与物理常识三大领域 10 项任务（1,853 个样本），提出基于“帧链”过程感知的门控验证机制，系统揭示了当前顶尖视频模型“视觉逼真但逻辑脆弱”的本质缺陷。

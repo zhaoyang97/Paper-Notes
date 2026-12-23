@@ -13,13 +13,17 @@ tags:
   - "多标签分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRNet: Integrating Constrained Graph-Based Reasoning with Pre-training for Diagnostic Medical Imaging
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10013](https://arxiv.org/abs/2511.10013)  
 **代码**: [GitHub](https://github.com/zijie8247/MIRNet)  
 **领域**: 医学图像分析 / 舌象诊断  
-**关键词**: 舌象诊断, 图注意力网络, 自监督预训练, 临床约束优化, 多标签分类
+**关键词**: 舌象诊断, 图注意力网络, 自监督预训练, 临床约束优化, 多标签分类  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/](https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/)  
 
 ## 一句话总结
 

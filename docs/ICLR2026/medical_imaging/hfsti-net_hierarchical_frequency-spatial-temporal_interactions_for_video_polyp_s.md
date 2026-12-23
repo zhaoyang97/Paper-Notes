@@ -13,6 +13,9 @@ tags:
   - "Colonoscopy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFSTI-Net: Hierarchical Frequency-spatial-temporal Interactions for Video Polyp Segmentation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Yuanqin-He/HFSTI-Net](https://github.com/Yuanqin-He/HFSTI-Net)  
 **领域**: 医学图像分割 / 视频息肉分割  
 **关键词**: Video Polyp Segmentation, Frequency Learning, Spatiotemporal Modeling, Memory Bank, Colonoscopy  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/](https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/)  
 
 ## 一句话总结
 HFSTI-Net 把"频率—空间"双路交互和"掩码引导的循环记忆传播"拼到一个网络里，分别治结肠镜视频里息肉分割的两大顽疾——单帧低对比导致的**形状坍塌**和长序列里目标忽隐忽现的**情景遗忘**，在 SUN-SEG / CVC-612 上既刷到 SOTA 又跑到 31 FPS 实时。

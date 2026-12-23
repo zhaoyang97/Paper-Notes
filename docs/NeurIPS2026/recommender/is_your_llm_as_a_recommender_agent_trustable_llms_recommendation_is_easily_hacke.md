@@ -13,6 +13,9 @@ tags:
   - "鲁棒性评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your LLM-as-a-Recommender Agent Trustable? LLMs’ Recommendation is Easily Hacked by Biases (Preferences)
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2603.17417](https://arxiv.org/abs/2603.17417)  
 **代码**: [https://github.com/trl730109/LLM-as-a-Recommender](https://github.com/trl730109/LLM-as-a-Recommender)  
 **领域**: 推荐系统  
-**关键词**: LLM智能体推荐, 偏差脆弱性, 质量校准边界, 偏见合成管线, 鲁棒性评估
+**关键词**: LLM智能体推荐, 偏差脆弱性, 质量校准边界, 偏见合成管线, 鲁棒性评估  
+**网页版**: [https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/](https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/)  
 
 ## 一句话总结
 本文提出面向智能体推荐范式（LLM-as-a-Recommender）的偏见基准 BiasRecBench，通过质量裕度校准管线严格控制候选选项间客观质量差距 $\epsilon$，揭示了前沿大语言模型即便具备充足推理能力也极易被权威偏见、羊群效应及指令偏见误导的脆弱性。

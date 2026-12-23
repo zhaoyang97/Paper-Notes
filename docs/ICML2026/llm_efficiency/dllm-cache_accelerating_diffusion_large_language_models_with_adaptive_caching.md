@@ -13,13 +13,17 @@ tags:
   - "LLaDA / Dream"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dLLM-Cache: Accelerating Diffusion Large Language Models with Adaptive Caching
 
 **会议**: ICML 2026  
 **arXiv**: [2506.06295](https://arxiv.org/abs/2506.06295)  
 **代码**: https://github.com/maomaocun/dLLM-cache (有)  
 **领域**: LLM效率  
-**关键词**: 扩散语言模型, 推理加速, 自适应缓存, V-verify, LLaDA / Dream
+**关键词**: 扩散语言模型, 推理加速, 自适应缓存, V-verify, LLaDA / Dream  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/](https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/)  
 
 ## 一句话总结
 针对扩散式大语言模型 (dLLM) 因双向注意力无法复用 KV cache 而推理极慢的问题，本文提出训练无关的 dLLM-Cache，对静态 prompt 用长间隔缓存、对动态 response 用短间隔刷新+按 Value 余弦相似度选 25% 最"变化"的 token 做局部重算，在 LLaDA 8B / Dream 7B 上获得最高 9.1× FLOPs 加速且分数基本不掉。

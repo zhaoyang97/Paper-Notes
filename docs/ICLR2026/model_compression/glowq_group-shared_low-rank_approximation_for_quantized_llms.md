@@ -13,6 +13,9 @@ tags:
   - "选择性恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlowQ: Group-Shared Low-Rank Approximation for Quantized LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ahnselim/GlowQ](https://github.com/ahnselim/GlowQ)  
 **领域**: 模型压缩 / 量化误差补偿  
 **关键词**: 低秩补偿, 后训练量化, 共享右因子, 协方差对齐, 选择性恢复  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/](https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/)  
 
 ## 一句话总结
 GlowQ 把"给每一层都挂独立低秩误差校正模块"改成"同输入分组共享一个右因子 B、只缓存一次投影 BX 再各模块复用"，并按收益挑选性恢复部分组/层，从而在几乎不掉精度的前提下把量化 LLM 的首字延迟降一截、吞吐拉一截。

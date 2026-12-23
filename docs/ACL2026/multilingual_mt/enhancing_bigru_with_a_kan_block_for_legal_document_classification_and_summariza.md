@@ -13,13 +13,17 @@ tags:
   - "legal summarization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing BiGRU with a KAN Block for Legal Document Classification and Summarization
 
 **会议**: ACL2026  
 **arXiv**: [2606.00116](https://arxiv.org/abs/2606.00116)  
 **代码**: 无  
 **领域**: 法律NLP / 多语言文本分类与摘要  
-**关键词**: BiGRU, Kolmogorov-Arnold Network, legal NLP, document classification, legal summarization
+**关键词**: BiGRU, Kolmogorov-Arnold Network, legal NLP, document classification, legal summarization  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/](https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/)  
 
 ## 一句话总结
 本文在低资源多语言孟加拉法律文档上，把 KAN block 加到 BiGRU 分类器和 attention-based GRU 摘要模型中，使分类准确率达到 67.96%、ROUGE-1/2/L 达到 0.38/0.23/0.31，并在消融中把 BiGRU 准确率从 57.34% 提升到 67.96%。

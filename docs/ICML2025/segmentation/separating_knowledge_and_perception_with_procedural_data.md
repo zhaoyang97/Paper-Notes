@@ -14,6 +14,9 @@ tags:
   - "自监督学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Separating Knowledge and Perception with Procedural Data
 
 **会议**: ICML2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: 待确认  
 **领域**: 图像分割  
 **关键词**: procedural data, visual memory, KNN classification, 语义分割, data privacy, 差分隐私, 自监督学习  
-**作者**: Adrián Rodríguez-Muñoz, Manel Baradad, Phillip Isola, Antonio Torralba (MIT)
+**作者**: Adrián Rodríguez-Muñoz, Manel Baradad, Phillip Isola, Antonio Torralba (MIT)  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/](https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/)  
 
 ## 一句话总结
 

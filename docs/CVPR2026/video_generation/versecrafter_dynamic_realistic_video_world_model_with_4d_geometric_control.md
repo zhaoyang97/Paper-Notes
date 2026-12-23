@@ -13,13 +13,17 @@ tags:
   - "视频扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.05138](https://arxiv.org/abs/2601.05138)  
 **代码**: [https://sixiaozheng.github.io/VerseCrafter_page/](https://sixiaozheng.github.io/VerseCrafter_page/)  
 **领域**:视频生成  
-**关键词**: 视频世界模型、4D几何控制、3D高斯轨迹、相机与物体运动、视频扩散模型
+**关键词**: 视频世界模型、4D几何控制、3D高斯轨迹、相机与物体运动、视频扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/](https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/)  
 
 ## 一句话总结
 提出 VerseCrafter，一个基于4D几何控制表示（静态背景点云 + 逐物体3D高斯轨迹）的视频世界模型，通过轻量 GeoAdapter 将4D控制信号注入冻结的 Wan2.1-14B 视频扩散模型，实现了对相机和多物体运动的精确、解耦控制，同时构建了包含 35K 样本的真实世界数据集 VerseControl4D。

@@ -13,6 +13,9 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envision, Attend, Then Respond: Counterfactual Hallucination Mitigation in Large Vision-Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Lyxxx1211/CVPR2026-EnAR  
 **领域**: 多模态VLM / 幻觉抑制  
 **关键词**: 反事实幻觉, 对比解码, 扩散先验, 视觉印象, 训练无关  
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/](https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/)  
 
 ## 一句话总结
 EnAR 是一个训练无关框架，用扩散模型为输入图像生成一张"它本该长什么样"的视觉印象，再通过比对原图与印象的视觉注意力差异定位出违反常识的反事实元素（如五条腿的羊驼），把这些 token 屏蔽掉做对比解码，从而让 LVLM 把回答锚定在真实像素而非语言先验上——在反事实基准 VLMBias 上提升 10.82%、在通用幻觉 POPE 上平均提升 6.9%。

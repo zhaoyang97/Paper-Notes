@@ -13,13 +13,17 @@ tags:
   - "纹理优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easy3E: Feed-Forward 3D Asset Editing via Rectified Voxel Flow
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21499](https://arxiv.org/abs/2602.21499)  
 **代码**: 待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 3D编辑, 前馈式生成, 体素流, Flow Matching, 纹理优化
+**关键词**: 3D编辑, 前馈式生成, 体素流, Flow Matching, 纹理优化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/](https://papernotes.org/CVPR2026/3d_generation/easy3e_feed-forward_3d_asset_editing_via_rectified_voxel_flow/)  
 
 ## 一句话总结
 

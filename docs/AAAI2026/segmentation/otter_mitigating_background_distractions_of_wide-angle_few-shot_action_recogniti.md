@@ -13,6 +13,9 @@ tags:
   - "temporal reconstruction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV
 
 **会议**: AAAI 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/wenbohuang1002/Otter)  
 **领域**: 图像分割  
 **关键词**: few-shot action recognition, wide-angle video, RWKV, background distraction, temporal reconstruction  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/](https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/)  
 
 ## 一句话总结
 针对广角视频中小样本动作识别的背景干扰问题（主体占比小、时序关系退化），提出基于增强 RWKV 的 Otter 框架，通过复合分割模块（CSM）突出主体和时序重建模块（TRM）恢复时序关系，在 SSv2/Kinetics/UCF101/HMDB51 等基准上达到 SOTA。

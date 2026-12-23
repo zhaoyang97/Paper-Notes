@@ -13,13 +13,17 @@ tags:
   - "免验证集评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient, Validation-Free Intrinsic Quality Estimation for Large-Scale Face Recognition Datasets
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29720](https://arxiv.org/abs/2605.29720)  
 **代码**: 无  
 **领域**: 人脸识别 / 数据集质量评估 / 表示学习诊断  
-**关键词**: 内在质量、有效秩、邻域一致性、人脸识别数据集、免验证集评估
+**关键词**: 内在质量、有效秩、邻域一致性、人脸识别数据集、免验证集评估  
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/](https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/)  
 
 ## 一句话总结
 提出 Intrinsic Quality (IQ)：用代理模型抽出嵌入后，把"邻域标签一致性 Consis"和"归一化谱熵有效秩 $\tilde{r}_{\mathrm{ent}}$" 加权融合，在不做完整训练、不要干净验证集的前提下给百万级人脸识别数据集打"可训练性"分数，在 WebFace4/12/42M 和注入噪声的设定上与下游 MFR-ALL 验证准确率排名一致性达到 Spearman = 1.0。

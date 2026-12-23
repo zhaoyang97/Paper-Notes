@@ -13,13 +13,17 @@ tags:
   - "个性化机器人助手"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COOPERA: Continual Open-Ended Human-Robot Assistance
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.23495](https://arxiv.org/abs/2510.23495)  
 **代码**: 无  
 **领域**: 机器人  
-**关键词**: 人机协作, 持续学习, 开放式任务, LLM驱动人类模拟, 个性化机器人助手
+**关键词**: 人机协作, 持续学习, 开放式任务, LLM驱动人类模拟, 个性化机器人助手  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/](https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/)  
 
 ## 一句话总结
 提出 COOPERA 框架，首次实现持续、开放式的人机协作研究，通过LLM驱动具有心理特征和长期意图的模拟人类与机器人在3D环境中多天交互，机器人通过学习人类特征和上下文意图逐步提升个性化协作能力。

@@ -13,13 +13,17 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/avey-b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/avey-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avey-B：把无注意力架构改造成双向编码器
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kQ9j5RY8ff](https://openreview.net/forum?id=kQ9j5RY8ff)  
 **代码**: 待确认（论文称已开源全部实现与预训练 checkpoint）  
 **领域**: LLM 预训练 / 编码器架构 / 无注意力架构  
-**关键词**: 双向编码器, 无注意力, 检索式上下文, 动态参数化, 长上下文
+**关键词**: 双向编码器, 无注意力, 检索式上下文, 动态参数化, 长上下文  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/avey-b/](https://papernotes.org/ICLR2026/llm_pretraining/avey-b/)  
 
 ## 一句话总结
 Avey-B 把原本自回归的无注意力架构 Avey 改造成 BERT 式双向编码器：去掉因果掩码、把静态权重和动态相似度解耦成交替层、给动态层加行归一化、再在 ranker 里塞一个神经压缩器，结果在 token 分类和信息检索上稳超 BERT/RoBERTa/ModernBERT/NeoBERT，且预训练 token 量比 ModernBERT 少约 11×、在 96K 长度上吞吐快 ModernBERT 3.38×。

@@ -13,13 +13,17 @@ tags:
   - "隐式码本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Dimensional Quantization for Geometry-Aware Audio Coding
 
 **会议**: ICML 2026  
 **arXiv**: [2512.01537](https://arxiv.org/abs/2512.01537)  
 **代码**: https://github.com/tashQ/Q2D2 (有)  
 **领域**: 神经音频编码 / 量化方法 / 语音表征  
-**关键词**: 二维量化, 几何感知, 神经音频 codec, FSQ, 隐式码本
+**关键词**: 二维量化, 几何感知, 神经音频 codec, FSQ, 隐式码本  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/](https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/)  
 
 ## 一句话总结
 作者把神经音频 codec 中的标量量化器换成"成对通道 + 结构化二维网格"的几何量化器 Q2D2，用固定的六边形 / 矩形 / 菱形格点替代可学习码本，在单一 quantizer + 极低 token rate 下追平甚至超越 RVQ / VQ / FSQ 的语音重建质量。

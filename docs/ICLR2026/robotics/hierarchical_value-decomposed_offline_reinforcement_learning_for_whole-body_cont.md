@@ -15,6 +15,9 @@ tags:
   - "不完美数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Value-Decomposed Offline Reinforcement Learning for Whole-Body Control
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/LAMDA-RL/HVD](https://github.com/LAMDA-RL/HVD)  
 **领域**: 机器人 / 具身智能、离线强化学习  
 **关键词**: 全身控制、高自由度、离线 RL、价值分解、模仿学习、Galaxea R1、不完美数据  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/](https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/)  
 
 ## 一句话总结
 针对高自由度全身机器人专家数据稀缺的问题，HVD 把离线 RL 的价值函数沿机器人运动学结构（base/torso/arm）做分层分解，从大量不完美数据中做价值筛选，配合时序 chunking 实现细粒度信用分配，在真实 21-DoF 人形机器人五项任务上显著超过模仿学习基线。

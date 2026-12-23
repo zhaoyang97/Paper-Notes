@@ -13,13 +13,17 @@ tags:
   - "游戏解说"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProAct-VL: A Proactive VideoLLM for Real-Time AI Companions
 
 **会议**: ICML 2026  
 **arXiv**: [2603.03447](https://arxiv.org/abs/2603.03447)  
 **代码**: 待确认  
 **领域**: 视频理解 / 实时多模态交互  
-**关键词**: 视频大语言模型, 流式推理, 主动响应, 实时交互, 游戏解说
+**关键词**: 视频大语言模型, 流式推理, 主动响应, 实时交互, 游戏解说  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/](https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/)  
 
 ## 一句话总结
 ProAct-VL 通过分块输入-输出范式 + 轻量级 FLAG 决策头 + 过渡感知损失函数，使视频大语言模型在流式输入下能自主决定**何时响应**并生成短片段评论，同时实现 ~1 秒低延迟与强主动性——在游戏解说任务上响应时机 TimeDiff 仅 1.20 秒、触发 F1 = 63.25%，全面超越 GPT-4o 等离线模型。

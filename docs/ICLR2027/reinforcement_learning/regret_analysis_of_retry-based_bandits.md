@@ -13,13 +13,17 @@ tags:
   - "渐近最优性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret Analysis of Retry-Based Bandits
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.20854](https://arxiv.org/abs/2605.20854)  
 **OpenReview**: [https://openreview.net/forum?id=sj9rADnnRU](https://openreview.net/forum?id=sj9rADnnRU)  
 **领域**: 强化学习  
-**关键词**: 多臂老虎机, 重试探索, ReMax, 后悔分析, 渐近最优性
+**关键词**: 多臂老虎机, 重试探索, ReMax, 后悔分析, 渐近最优性  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/](https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/)  
 
 ## 一句话总结
 本文首次对基于重试目标的多臂老虎机算法 ReMax 给出了频率学派后悔分析，通过期望改进平衡条件刻画了其最优采样分布，证明了任意固定重试预算 $M \ge 2$ 下 $O(\sqrt{(M-1)KT\log T})$ 的有限时间后悔界，并在各臂均值两两互异时证明了系数至多为 Lai–Robbins 最优常数 $M-1$ 倍的渐近对数界（在 $M=2$ 时严格达到渐近最优）。

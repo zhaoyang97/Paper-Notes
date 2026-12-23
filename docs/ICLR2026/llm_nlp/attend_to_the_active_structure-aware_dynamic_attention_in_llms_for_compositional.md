@@ -14,6 +14,9 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attend to the Active: Structure-Aware Dynamic Attention in LLMs for Compositional Instruction Following
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM / NLP（指令遵循、注意力引导）  
 **关键词**: 组合指令遵循、注意力引导、结构感知、免训练、互斥子任务、推理时干预  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/](https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/)  
 
 ## 一句话总结
 ATA 在一次前向传播内、不更新任何参数，先识别组合指令的结构类型（链式/分支/并行）并拆出互斥子任务，再在生成的每一步动态找出当前"激活"的子任务、用注意力偏置屏蔽掉其余"休眠"子任务，从而消除子任务之间的干扰、显著提升 LLM 对复杂组合指令的遵循忠实度。

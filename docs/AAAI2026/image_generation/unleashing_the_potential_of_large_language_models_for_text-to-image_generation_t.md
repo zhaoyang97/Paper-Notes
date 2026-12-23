@@ -13,13 +13,17 @@ tags:
   - "全局一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Potential of Large Language Models for Text-to-Image Generation through Autoregressive Representation Alignment
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2503.07334](https://arxiv.org/abs/2503.07334)  
 **代码**: [https://github.com/HKU-HealthAI/ARRA](https://github.com/HKU-HealthAI/ARRA)  
 **领域**: 医学影像 / 图像生成  
-**关键词**: 自回归图像生成, 表征对齐, 大语言模型, 文本到图像, 全局一致性
+**关键词**: 自回归图像生成, 表征对齐, 大语言模型, 文本到图像, 全局一致性  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/](https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/)  
 
 ## 一句话总结
 

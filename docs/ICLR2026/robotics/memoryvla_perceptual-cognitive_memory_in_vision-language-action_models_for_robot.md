@@ -13,13 +13,17 @@ tags:
   - "认知科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.19236](https://arxiv.org/abs/2508.19236)  
 **代码**: [项目页面](https://shihao1895.github.io/MemoryVLA)  
 **领域**: 机器人/VLA  
-**关键词**: VLA, 记忆机制, 长时序操作, 扩散策略, 认知科学
+**关键词**: VLA, 记忆机制, 长时序操作, 扩散策略, 认知科学  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/](https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/)  
 
 ## 一句话总结
 受认知科学双重记忆系统启发，提出MemoryVLA框架，在VLA模型中引入感知-认知记忆库（PCMB），通过记忆检索、门控融合和整合机制捕捉长时序依赖，在SimplerEnv/LIBERO/真实世界150+任务上全面超越CogACT和π₀。

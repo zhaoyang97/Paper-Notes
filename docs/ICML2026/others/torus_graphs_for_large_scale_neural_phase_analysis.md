@@ -12,13 +12,17 @@ tags:
   - "transfer entropy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Torus Graphs for Large-Scale Neural Phase Analysis
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00496](https://arxiv.org/abs/2606.00496)  
 **代码**: https://github.com/jackgoffinet/torus-graphs  
 **领域**: 神经科学 / 概率图模型 / 圆形统计  
-**关键词**: torus graph, score matching, phase coupling, hidden Markov model, transfer entropy
+**关键词**: torus graph, score matching, phase coupling, hidden Markov model, transfer entropy  
+**网页版**: [https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/](https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/)  
 
 ## 一句话总结
 作者把 Torus Graph (TG)——定义在 $d$-环面 $\mathbb{T}^d$ 上的指数族相位图模型——用随机化分数匹配把每步推断复杂度从 $\mathcal{O}(d^6)$ 砍到 $\mathcal{O}(d^2)$，由此首次支持上千个相位变量，并据此搭出 TG-HMM 与自回归 TG 两套动态/有向扩展，应用到小鼠 LFP 数据上揭示了清醒-NREM 之间的频率特异性相位重组。

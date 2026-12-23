@@ -13,13 +13,17 @@ tags:
   - "信息论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Patterns Dictate Learnability in Sequential Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10744](https://arxiv.org/abs/2510.10744)  
 **代码**: [https://github.com/EkMeasurable/Learnability_Ipred](https://github.com/EkMeasurable/Learnability_Ipred)  
 **领域**: 时间序列  
-**关键词**: 预测信息, 互信息, 可学习性, 序列数据, 信息论
+**关键词**: 预测信息, 互信息, 可学习性, 序列数据, 信息论  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/](https://papernotes.org/NeurIPS2025/time_series/how_patterns_dictate_learnability_in_sequential_data/)  
 
 ## 一句话总结
 

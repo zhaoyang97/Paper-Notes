@@ -13,13 +13,17 @@ tags:
   - "IOI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Circuits Lead to Rome: Rethinking Functional Anisotropy in Circuit and Sheaf Discovery for LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12671](https://arxiv.org/abs/2605.12671)  
 **代码**: <https://github.com/TonyXiChen/OASR>  
 **领域**: LLM 可解释性 / 机理可解释性 (Mechanistic Interpretability) / Circuit & Sheaf Discovery  
-**关键词**: circuit discovery, sheaf discovery, functional anisotropy, superposition, IOI
+**关键词**: circuit discovery, sheaf discovery, functional anisotropy, superposition, IOI  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/](https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/)  
 
 ## 一句话总结
 这篇论文用 Overlap-Aware Sheaf Repulsion (OASR) 算法系统性地证伪了机理可解释性领域的隐含假设——"一个 LLM 能力对应一个独特的电路"——发现同一任务可被多个几乎不重叠 (IoU ~4–11%) 但都满足 faithful/sparse/complete 的电路或 sheaf 支撑，并给出"分布式稠密电路假设"作为理论解释。

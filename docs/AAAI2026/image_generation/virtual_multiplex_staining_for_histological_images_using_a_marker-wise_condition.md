@@ -13,13 +13,17 @@ tags:
   - "潜在扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virtual Multiplex Staining for Histological Images Using a Marker-wise Conditioned Diffusion Model
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.14681](https://arxiv.org/abs/2508.14681)  
 **代码**: 无  
 **领域**: 医学图像 / 病理学  
-**关键词**: 虚拟多重染色, 条件扩散模型, H&E转免疫荧光, 标记物条件生成, 潜在扩散模型
+**关键词**: 虚拟多重染色, 条件扩散模型, H&E转免疫荧光, 标记物条件生成, 潜在扩散模型  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/](https://papernotes.org/AAAI2026/image_generation/virtual_multiplex_staining_for_histological_images_using_a_marker-wise_condition/)  
 
 ## 一句话总结
 

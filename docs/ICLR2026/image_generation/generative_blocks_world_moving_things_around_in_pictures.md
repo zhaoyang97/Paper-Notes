@@ -14,6 +14,9 @@ tags:
   - "相机移动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Blocks World: Moving Things Around in Pictures
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 3D 感知图像编辑  
 **关键词**: 凸原语分解, 3D 可编辑表示, Rectified Flow, 深度条件生成, 纹理 hint, 相机移动  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/](https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/)  
 
 ## 一句话总结
 把图像场景分解成一小堆可拖动的 3D 凸多面体（blocks world），用户直接在 3D 里挪动/缩放/旋转这些原语或移动相机，再由深度+纹理 hint 条件化的 FLUX 流模型重新渲染，实现几何一致、保身份的 3D 感知图像编辑。

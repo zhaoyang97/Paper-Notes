@@ -13,13 +13,17 @@ tags:
   - "代理模型鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROSPERO: Active Learning for Robust Protein Design Beyond Wild-Type Neighborhood
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22494](https://arxiv.org/abs/2505.22494)  
 **代码**: [GitHub](https://github.com/szczurek-lab/ProSpero)  
 **领域**: 计算生物  
-**关键词**: 蛋白质设计, 主动学习, 序列蒙特卡洛, 预训练生成模型引导, 代理模型鲁棒性
+**关键词**: 蛋白质设计, 主动学习, 序列蒙特卡洛, 预训练生成模型引导, 代理模型鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/](https://papernotes.org/NeurIPS2025/computational_biology/prospero_active_learning_for_robust_protein_design_beyond_wild-type_neighborhood/)  
 
 ## 一句话总结
 

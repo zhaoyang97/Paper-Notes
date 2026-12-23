@@ -13,6 +13,9 @@ tags:
   - "动态任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Children's Intelligence Tests Pose Challenges for MLLMs? KidGym: A 2D Grid-Based Reasoning Benchmark for MLLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码/项目主页**: [https://kidgym.github.io/KidGym-Website/](https://kidgym.github.io/KidGym-Website/)  
 **领域**: MLLM 评测 / 认知能力基准 / 交互式推理  
 **关键词**: MLLM Benchmark, Wechsler 智力量表, 2D 网格交互, 认知能力评估, 动态任务  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/](https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/)  
 
 ## 一句话总结
 受儿童韦氏智力量表启发，把"通用智能"拆成执行、感知推理、学习、记忆、规划五项可测能力，构建了一个含 12 个 2D 网格交互任务、三档难度、可自定义扩展的动态基准 KidGym，系统揭示了当前顶尖 MLLM 在非语义抽象视觉、数量感知、复合能力任务上的明显短板。

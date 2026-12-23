@@ -13,13 +13,17 @@ tags:
   - "机制可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counting in Small Transformers: The Delicate Interplay between Attention and Feed-Forward Layers
 
 **会议**: ICML2025  
 **arXiv**: [2407.11542](https://arxiv.org/abs/2407.11542)  
 **代码**: [GitHub](https://github.com/SPOC-group/counting-attention)  
 **领域**: Transformer理论  
-**关键词**: Transformer机制分析, 计数任务, Attention与FFN交互, 嵌入正交性, 机制可解释性
+**关键词**: Transformer机制分析, 计数任务, Attention与FFN交互, 嵌入正交性, 机制可解释性  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/](https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/)  
 
 ## 一句话总结
 

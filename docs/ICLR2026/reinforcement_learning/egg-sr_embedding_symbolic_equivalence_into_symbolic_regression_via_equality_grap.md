@@ -13,13 +13,17 @@ tags:
   - "深度强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.05849](https://arxiv.org/abs/2511.05849)  
 **代码**: [项目页面](https://nan-jiang-group.github.io/egg-sr)  
 **领域**: 强化学习  
-**关键词**: 符号回归, 符号等价, 等价图, 蒙特卡洛树搜索, 深度强化学习
+**关键词**: 符号回归, 符号等价, 等价图, 蒙特卡洛树搜索, 深度强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/](https://papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/)  
 
 ## 一句话总结
 

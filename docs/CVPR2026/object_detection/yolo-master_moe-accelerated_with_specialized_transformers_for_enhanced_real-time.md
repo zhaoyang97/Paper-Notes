@@ -13,13 +13,17 @@ tags:
   - "YOLO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLO-Master: MOE-Accelerated with Specialized Transformers for Enhanced Real-time Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_YOLO-Master_MOE-Accelerated_with_Specialized_Transformers_for_Enhanced_Real-time_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tencent/YOLO-Master  
 **领域**: 目标检测  
-**关键词**: 实时检测、稀疏专家混合(MoE)、条件计算、动态路由、YOLO
+**关键词**: 实时检测、稀疏专家混合(MoE)、条件计算、动态路由、YOLO  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/](https://papernotes.org/CVPR2026/object_detection/yolo-master_moe-accelerated_with_specialized_transformers_for_enhanced_real-time/)  
 
 ## 一句话总结
 YOLO-Master 把稀疏 MoE（ES-MoE 块）塞进 YOLO 的 backbone，让网络按图像复杂度动态激活不同专家，在 MS COCO 上以 1.62ms 延迟拿到 42.4% AP，比 YOLOv13-N 高 0.8% mAP 且快 18%。

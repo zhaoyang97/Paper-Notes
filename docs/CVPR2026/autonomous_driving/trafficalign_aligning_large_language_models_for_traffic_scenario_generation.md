@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/TrafficComposer/TrafficAlign  
 **领域**: 自动驾驶 / LLM 对齐  
-**关键词**: 交通场景生成, LLM 对齐, 自动驾驶测试, 领域特定语言, 数据合成
+**关键词**: 交通场景生成, LLM 对齐, 自动驾驶测试, 领域特定语言, 数据合成  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/](https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/)  
 
 ## 一句话总结
 TrafficAlign 从真实驾驶视频里自动合成交通场景描述、用领域特定语言（DSL）做语义校验并自精炼，再用这批数据微调（对齐）LLM，让 LLM 生成贴合特定地区真实交通分布的场景，在三种自动驾驶模型上比 SOTA 多诱发 10.8% 的碰撞，用这些场景反过来微调驾驶模型又能把碰撞率降低 36.1%。

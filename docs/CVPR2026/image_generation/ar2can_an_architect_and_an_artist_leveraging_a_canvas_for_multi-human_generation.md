@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ar2Can: An Architect and an Artist Leveraging a Canvas for Multi-Human Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.22690](https://arxiv.org/abs/2511.22690)  
 **代码**: [https://qualcomm-ai-research.github.io/ar2can/](https://qualcomm-ai-research.github.io/ar2can/)  
 **领域**: 图像生成 / 多人图像生成  
-**关键词**: Multi-Human Generation, Identity Preservation, Spatial Planning, GRPO, Reinforcement Learning
+**关键词**: Multi-Human Generation, Identity Preservation, Spatial Planning, GRPO, Reinforcement Learning  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/](https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/)  
 
 ## 一句话总结
 Ar2Can 提出将多人图像生成分解为空间规划（Architect）和身份保留渲染（Artist）两阶段，通过 GRPO 强化学习配合基于匈牙利匹配的空间锚定人脸奖励函数训练 Artist 模型，在 MultiHuman-Testbench 上实现了 68.2 的身份保留分数和 90.2 的计数准确率，大幅超越所有基线。

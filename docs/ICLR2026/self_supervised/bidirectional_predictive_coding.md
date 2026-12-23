@@ -13,13 +13,17 @@ tags:
   - "类脑视觉推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Predictive Coding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HbRihpurRr](https://openreview.net/forum?id=HbRihpurRr)  
 **代码**: 待确认  
 **领域**: 自监督 / 表示学习（类脑计算）  
-**关键词**: 预测编码, 生成-判别统一, 能量函数, 局部 Hebbian 学习, 类脑视觉推断
+**关键词**: 预测编码, 生成-判别统一, 能量函数, 局部 Hebbian 学习, 类脑视觉推断  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/](https://papernotes.org/ICLR2026/self_supervised/bidirectional_predictive_coding/)  
 
 ## 一句话总结
 本文提出双向预测编码（bPC），用一个能量函数同时容纳「自上而下生成」和「自下而上判别」两种推断，让同一套生物可实现的局部电路既能像 discPC 那样准确分类、又能像 genPC 那样生成与重建，并在跨模态联想、遮挡补全等类脑任务上超过现有的单向 / 混合 PC 模型。

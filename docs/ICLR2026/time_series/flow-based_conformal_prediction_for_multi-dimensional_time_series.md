@@ -13,6 +13,9 @@ tags:
   - "classifier-free guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-based Conformal Prediction for Multi-dimensional Time Series
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [OpenReview](https://openreview.net/forum?id=Uv3efQiPBZ)  
 **代码**: https://github.com/Jayaos/flow_cp  
 **领域**: 时间序列  
-**关键词**: 多维时间序列、保形预测、不确定性量化、guided flow、classifier-free guidance
+**关键词**: 多维时间序列、保形预测、不确定性量化、guided flow、classifier-free guidance  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/](https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/)  
 
 ## 一句话总结
 这篇论文提出 FCP，用带 classifier-free guidance 的 flow 学习由历史上下文条件化的多维预测残差分布，并把高斯源空间中的概率球映射成灵活形状的预测集，在风电、交通和太阳辐射数据上维持目标覆盖率的同时显著缩小集合体积。

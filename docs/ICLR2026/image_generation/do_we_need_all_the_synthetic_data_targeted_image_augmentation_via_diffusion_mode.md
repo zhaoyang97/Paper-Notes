@@ -13,13 +13,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Need All the Synthetic Data? Targeted Image Augmentation via Diffusion Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VaGvbAgBmd](https://openreview.net/forum?id=VaGvbAgBmd)  
 **代码**: https://github.com/BigML-CS-UCLA/TADA  
 **领域**: 扩散模型 / 数据增强 / 图像分类  
-**关键词**: 定向数据增强, 扩散模型, 慢学特征, SAM, 泛化
+**关键词**: 定向数据增强, 扩散模型, 慢学特征, SAM, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/](https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/)  
 
 ## 一句话总结
 TADA 不再用扩散模型把整个训练集翻 10–30 倍，而是只挑出"早期训练学不会"的那 30–40% 慢学样本，用真实图像引导扩散生成"保留语义特征、只替换噪声"的合成图去定向放大它们；理论与实验都证明，只增强这一小撮样本反而比全量增强更强，并能让 SGD 在 CIFAR-100/TinyImageNet 上超过 SAM。

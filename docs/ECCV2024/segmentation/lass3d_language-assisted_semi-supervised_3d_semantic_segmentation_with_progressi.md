@@ -13,12 +13,16 @@ tags:
   - "负学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASS3D: Language-Assisted Semi-Supervised 3D Semantic Segmentation with Progressive Unreliable Data Exploitation
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 3D视觉 / 语义分割  
-**关键词**: 半监督学习, 3D点云分割, 大语言视觉模型, 伪标签, 负学习
+**关键词**: 半监督学习, 3D点云分割, 大语言视觉模型, 伪标签, 负学习  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anatomica: Localized Control over Geometric and Topological Properties for Anatomical Diffusion Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kadry_Anatomica_Localized_Control_over_Geometric_and_Topological_Properties_for_Anatomical_CVPR_2026_paper.html)  
 **代码**: https://github.com/kkadry/Anatomica  
 **领域**: 医学图像 / 扩散模型  
-**关键词**: 解剖结构生成, 扩散引导, 持续同调, 神经场解码器, 可控生成
+**关键词**: 解剖结构生成, 扩散引导, 持续同调, 神经场解码器, 可控生成  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/](https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/)  
 
 ## 一句话总结
 Anatomica 是一个**推理期（training-free）扩散引导框架**，用可任意摆放的「立方体控制域」从 3D 多类解剖分割中可微地切出子结构，再分别用**几何矩**和**持续同调**度量其几何（大小/形状/位置/朝向）与拓扑（连通分量/环/空腔）属性，把偏差当势函数梯度反传回去引导无条件扩散采样——无需为每个任务重训模型，就在心脏/主动脉/脊椎/冠脉等多个解剖系统上实现了 SOTA 的几何与拓扑可控生成。

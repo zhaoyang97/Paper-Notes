@@ -13,6 +13,9 @@ tags:
   - "密集奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align to Structure: Aligning Large Language Models with Structural Information
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/minnesotanlp/struct_align](https://github.com/minnesotanlp/struct_align)  
 **领域**: LLM对齐  
 **关键词**: 结构对齐, 篇章结构, PPO强化学习, 长文本生成, 密集奖励  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
 
 ## 一句话总结
 提出 Structural Alignment 方法，通过将语言学篇章结构框架（表层文本结构评分 + 基于RST的篇章motif分类器）融入PPO强化学习训练，并设计基于篇章motif的密集奖励机制，使LLM生成更连贯、更具人类写作风格的长文本，在论文写作和长文档摘要任务上均优于标准RLHF模型。

@@ -13,13 +13,17 @@ tags:
   - "可学习几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Normalize on the SPD Manifold under Bures-Wasserstein Geometry
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.00660](https://arxiv.org/abs/2504.00660)  
 **代码**: [https://github.com/jjscc/GBWBN](https://github.com/jjscc/GBWBN)  
 **领域**: 流形学习 / SPD网络  
-**关键词**: SPD流形、Bures-Wasserstein度量、黎曼批归一化、病态矩阵、可学习几何
+**关键词**: SPD流形、Bures-Wasserstein度量、黎曼批归一化、病态矩阵、可学习几何  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/](https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/)  
 
 ## 一句话总结
 本文提出 GBWBN，首个基于广义 Bures-Wasserstein 几何的 SPD 流形批归一化方法，引入可学习的度量参数和矩阵幂非线性变形来有效处理病态协方差矩阵，在骨骼动作识别和脑电分类上取得 SOTA。

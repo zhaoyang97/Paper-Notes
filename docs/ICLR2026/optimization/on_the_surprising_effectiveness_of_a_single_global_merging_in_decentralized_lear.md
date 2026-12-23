@@ -13,13 +13,17 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Surprising Effectiveness of a Single Global Merging in Decentralized Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrFnwRHuQo](https://openreview.net/forum?id=zrFnwRHuQo)  
 **代码**: https://github.com/Raiden-Zhu/ICLR-2026-Grokking-in-Decentralized-Learning  
 **领域**: 分布式优化 / 去中心化学习 / 模型合并  
-**关键词**: 去中心化 SGD, 全局合并, 通信调度, 数据异质性, 收敛分析
+**关键词**: 去中心化 SGD, 全局合并, 通信调度, 数据异质性, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/](https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/)  
 
 ## 一句话总结
 在通信极度受限、数据高度异质的去中心化训练里，作者发现训练末期来一次「全局合并」（把所有节点模型平均一下）就能把全局测试性能拉到接近联邦学习的水平，并首次从理论上证明：去中心化 SGD 的全局合并模型可以达到并行 SGD 的收敛速率——关键在于把过去被当成「有害噪声」的节点间差异，重新解读为匹配该速率所必需的「建设性成分」。

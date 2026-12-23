@@ -13,13 +13,17 @@ tags:
   - "OGBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value Flows
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.07650](https://arxiv.org/abs/2510.07650)  
 **代码**: [GitHub](https://github.com/chongyi-zheng/value-flows)  
 **领域**: 强化学习 / 分布式 RL / 生成模型  
-**关键词**: distributional RL, flow matching, return distribution, uncertainty quantification, OGBench
+**关键词**: distributional RL, flow matching, return distribution, uncertainty quantification, OGBench  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/](https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/)  
 
 ## 一句话总结
 Value Flows 首次将流匹配（flow matching）引入分布式 RL——学习一个向量场使生成的概率密度路径自动满足分布式 Bellman 方程，通过 flow derivative ODE 高效估计回报方差实现置信度加权优先学习，在 OGBench 62 个任务上平均 1.3× 成功率提升，回报分布估计精度比 C51/CODAC 好 3×+。

@@ -13,13 +13,17 @@ tags:
   - "不可行性下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barriers to Counterfactual Credit Attribution for Autoregressive Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01425](https://arxiv.org/abs/2605.01425)  
 **代码**: 暂未公开（理论论文）  
 **领域**: AI 安全 / 理论 / 生成式模型版权  
-**关键词**: 反事实信用归因, 差分隐私, 自回归模型, RAG, 不可行性下界
+**关键词**: 反事实信用归因, 差分隐私, 自回归模型, RAG, 不可行性下界  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/](https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/)  
 
 ## 一句话总结
 本文形式化研究生成式模型在 RAG/in-context 部署时的"反事实信用归因（CCA）"问题，证明两条令人惊讶的负面结果：(1) 即便底层 next-token 预测器是 (0,0)-CCA，自回归 rollout 也并非 CCA——CCA 不像 DP 那样在自回归下天然 compose；(2) 对一个已部署的非归因模型做 black-box "CCA retrofitting" 至少需要在输出长度 $\ell$ 上指数级查询次数。

@@ -13,6 +13,9 @@ tags:
   - "多模型协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Projected Coupled Diffusion for Test-Time Constrained Joint Generation
 
 **会议**: ICLR2026  
@@ -22,6 +25,7 @@ tags:
 **关键词**: 测试时约束生成、联合生成、投影扩散、耦合扩散、多模型协同
 **代码**: 待确认  
 **领域**: generative models  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/](https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/)  
 这篇论文提出 Projected Coupled Diffusion（PCD），在不重新训练扩散模型的前提下，把多个预训练边际扩散模型通过耦合代价联合采样，并在每个扩散步做投影来严格满足测试时硬约束，在机器人轨迹、人脸配对生成和物体操作任务上同时改善相关性与约束满足。
 
 ## 一句话总结

@@ -13,13 +13,17 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolHop: A Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use
 
 **会议**: ACL 2025  
 **arXiv**: [2501.02506](https://arxiv.org/abs/2501.02506)  
 **代码**: [https://huggingface.co/datasets/bytedance-research/ToolHop](https://huggingface.co/datasets/bytedance-research/ToolHop)  
 **领域**: LLM Agent  
-**关键词**: 工具使用, 多跳推理, benchmark, 函数调用, LLM评测
+**关键词**: 工具使用, 多跳推理, benchmark, 函数调用, LLM评测  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/](https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/)  
 
 ## 一句话总结
 提出 ToolHop——一个包含 995 个多跳查询和 3912 个本地可执行工具的基准数据集，通过"查询驱动"的数据构建方式（先有查询再造工具）确保工具间有真实依赖关系和可验证答案，评测 14 个 LLM 发现最强的 GPT-4o 准确率仅 49%，揭示了不同模型家族在工具使用上的显著策略差异。

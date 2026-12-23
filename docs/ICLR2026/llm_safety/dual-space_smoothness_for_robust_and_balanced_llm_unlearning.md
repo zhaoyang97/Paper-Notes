@@ -14,13 +14,17 @@ tags:
   - "梯度冲突解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Space Smoothness for Robust and Balanced LLM Unlearning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VIMW3eys6x](https://openreview.net/forum?id=VIMW3eys6x)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 机器遗忘 / 鲁棒性  
-**关键词**: 机器遗忘, 双空间平滑, 鲁棒性, 越狱攻击, 重学习攻击, 梯度冲突解耦
+**关键词**: 机器遗忘, 双空间平滑, 鲁棒性, 越狱攻击, 重学习攻击, 梯度冲突解耦  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/](https://papernotes.org/ICLR2026/llm_safety/dual-space_smoothness_for_robust_and_balanced_llm_unlearning/)  
 
 ## 一句话总结
 PRISM 把 LLM 遗忘（unlearning）建模成一个 min–max 博弈，分别在**表征空间**（用对抗训练出的鲁棒探针把遗忘样本推进"无害区"）和**参数空间**（用 SAM 式平滑展平遗忘损失面）扩大攻击者必须跨越的"边界"，再叠加梯度冲突解耦缓解灾难性遗忘，从而在 WMDP / MUSE 上同时做到抗越狱、抗重学习、且不牺牲模型效用。

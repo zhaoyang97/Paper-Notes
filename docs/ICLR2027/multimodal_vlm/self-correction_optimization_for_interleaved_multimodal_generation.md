@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-correction Optimization for Interleaved Multimodal Generation
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.10400](https://arxiv.org/abs/2610.10400)  
 **OpenReview**: [https://openreview.net/forum?id=MiA5ItRJ3E](https://openreview.net/forum?id=MiA5ItRJ3E)  
 **领域**: 多模态 VLM  
-**关键词**: 交错多模态生成, 无分类器引导, 测试时优化, 自校正约束, 时序一致性
+**关键词**: 交错多模态生成, 无分类器引导, 测试时优化, 自校正约束, 时序一致性  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/](https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/)  
 
 ## 一句话总结
 本文提出一种无需训练的测试时自校正优化方法 SCO，通过构造互补的新事件约束与状态保持约束，在原始 CFG 更新空间中求解有界二维最小投影，从而在交错图文生成与长时程视频生成中同时提升事件实现度、主体一致性和物理合理性。

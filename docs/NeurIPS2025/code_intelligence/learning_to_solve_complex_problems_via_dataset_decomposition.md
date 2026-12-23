@@ -13,6 +13,9 @@ tags:
   - "技能图谱"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Solve Complex Problems via Dataset Decomposition
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 代码智能  
 **关键词**: 数据集分解, 课程学习, 数学推理, 子问题生成, 技能图谱  
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/](https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/)  
 
 ## 一句话总结
 提出Decomp方法，利用教师模型将复杂数学题按推理步骤递归分解为更简单的子问题，构建概念依赖图量化难度，再按从易到难的课程顺序训练学生模型——Qwen2.5-1.5B在MATH-500上达51.6%（超MuggleMath用147K数据的50.4%），Qwen3-4B在AIME2025仅用385样本达16.7%（超Qwen2.5-72B的15%）。

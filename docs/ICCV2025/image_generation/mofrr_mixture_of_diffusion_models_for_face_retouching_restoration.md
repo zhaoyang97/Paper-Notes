@@ -13,13 +13,17 @@ tags:
   - "频域分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoFRR: Mixture of Diffusion Models for Face Retouching Restoration
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.19770](https://arxiv.org/abs/2507.19770)  
 **代码**: 暂无  
 **领域**: 图像生成 / 人脸修复  
-**关键词**: 人脸修图还原, 混合专家, 小波变换, 扩散模型, 频域分解
+**关键词**: 人脸修图还原, 混合专家, 小波变换, 扩散模型, 频域分解  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/](https://papernotes.org/ICCV2025/image_generation/mofrr_mixture_of_diffusion_models_for_face_retouching_restoration/)  
 
 ## 一句话总结
 

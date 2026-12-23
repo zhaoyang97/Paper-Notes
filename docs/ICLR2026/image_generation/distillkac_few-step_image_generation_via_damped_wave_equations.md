@@ -13,13 +13,17 @@ tags:
   - "few-step generation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistillKac: Few-Step Image Generation via Damped Wave Equations
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21513](https://arxiv.org/abs/2509.21513)  
 **代码**: 无  
 **领域**: 扩散模型 / 少步生成 / 新PDE框架  
-**关键词**: damped wave equation, Kac process, finite-speed flow, endpoint distillation, few-step generation
+**关键词**: damped wave equation, Kac process, finite-speed flow, endpoint distillation, few-step generation  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/](https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/)  
 
 ## 一句话总结
 用阻尼波方程（telegrapher equation）及其随机 Kac 表示替代 Fokker-Planck 方程作为生成模型的概率流基础，实现有限速度传播的概率流，并提出端点蒸馏（endpoint distillation）方法实现少步生成，在 CIFAR-10 上 4 步 FID=4.14、1 步 FID=5.66。

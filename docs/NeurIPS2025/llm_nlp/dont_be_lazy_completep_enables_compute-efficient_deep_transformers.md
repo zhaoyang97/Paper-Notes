@@ -14,13 +14,17 @@ tags:
   - "μP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Be Lazy: CompleteP Enables Compute-Efficient Deep Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.01618](https://arxiv.org/abs/2505.01618)  
 **代码**: [https://github.com/EleutherAI/nanoGPT-mup/tree/completep](https://github.com/EleutherAI/nanoGPT-mup/tree/completep)  
 **领域**: LLM 扩展律, 超参优化  
-**关键词**: 参数化, 深度缩放, 超参转移, 计算效率, CompleteP, μP
+**关键词**: 参数化, 深度缩放, 超参转移, 计算效率, CompleteP, μP  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/](https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/)  
 
 ## 一句话总结
 CompleteP 参数化（α=1）是唯一同时实现深度方向超参转移和完全特征学习的方案，在深模型上相比 μP 节省 12-34% FLOPs。

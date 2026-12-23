@@ -12,13 +12,17 @@ tags:
   - "可信集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabMGP: Martingale Posterior with TabPFN
 
 **会议**: ICML 2026  
 **arXiv**: [2510.25154](https://arxiv.org/abs/2510.25154)  
 **代码**: 暂未公开  
 **领域**: 自监督 / 表格基础模型 / 贝叶斯不确定性  
-**关键词**: 鞅后验、TabPFN、表格基础模型、广义贝叶斯、可信集
+**关键词**: 鞅后验、TabPFN、表格基础模型、广义贝叶斯、可信集  
+**网页版**: [https://papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/](https://papernotes.org/ICML2026/others/tabmgp_martingale_posterior_with_tabpfn/)  
 
 ## 一句话总结
 把 TabPFN 这种预训练表格 Transformer 直接当作鞅后验（MGP）的预测规则，通过 in-context 前向滚动采样得到任意损失函数下参数 $\theta$ 的可信集，避免了手工设计先验/似然和拷贝拉超参，且在 30 个真实/合成场景下覆盖率与可信集面积同时优于手工 MGP 与经典贝叶斯。

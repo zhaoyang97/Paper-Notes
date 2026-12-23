@@ -13,6 +13,9 @@ tags:
   - "VLM 评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FPS-Bench: A Benchmark for High Frame-Rate Video Understanding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文称将发布数据与代码，地址以官方为准）  
 **领域**: 视频理解  
 **关键词**: 高帧率视频理解, 视频问答基准, minFPS, 时序推理, VLM 评测  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/)  
 
 ## 一句话总结
 针对当下视频大模型几乎都把视频降采样到 <1 FPS 这一盲点，作者构建了 FPS-Bench——一个全部由"必须看高帧率才能答对"的问题组成的视频问答基准（1000 题 / 554 段视频），并提出 minFPS 指标量化每道题的最低帧率需求；结果显示 SOTA VLM 准确率仅约 30%（随机 25%），而人类超过 70%，暴露出模型在快速时序事件感知上的根本缺陷。

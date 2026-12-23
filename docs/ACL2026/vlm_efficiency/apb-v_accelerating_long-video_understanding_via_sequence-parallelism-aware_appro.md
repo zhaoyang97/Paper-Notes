@@ -13,6 +13,9 @@ tags:
   - "KV压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APB-V: Accelerating Long-Video Understanding via Sequence-Parallelism-aware Approximate Attention
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/thunlp/APB  
 **领域**: 视频理解 / 多模态推理加速  
 **关键词**: 长视频理解, 序列并行, 近似注意力, 多GPU推理, KV压缩  
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/](https://papernotes.org/ACL2026/vlm_efficiency/apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/)  
 
 ## 一句话总结
 APB-V 用面向序列并行的近似注意力和系统级负载均衡加速长视频 LMM 推理，在保留完整视觉 embedding 的同时，在 64 帧 1440p 设置下相对 FlashAttn、ZigZagRing 和 APB 分别达到 12.72×、1.70× 和 1.18× 加速，且没有显著性能损失。

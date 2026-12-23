@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://damon-demon.github.io/shop-r1.html](https://damon-demon.github.io/shop-r1.html)
 - **领域**: 强化学习
 - **关键词**: LLM, reinforcement learning, human behavior simulation, online shopping, hierarchical reward, GRPO
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/](https://papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/)
 
 ## 一句话总结
 提出 Shop-R1 框架，通过分层奖励机制和难度感知缩放的强化学习方法，显著提升 LLM 模拟真实人类在线购物行为的能力，相比 SFT 基线精确匹配提升超过 65%。

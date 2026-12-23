@@ -12,13 +12,17 @@ tags:
   - "Markov核"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimation of Stochastic Optimal Transport Maps
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.09499](https://arxiv.org/abs/2512.09499)  
 **代码**: 无  
 **领域**: 最优传输 / 统计学习理论  
-**关键词**: 随机OT映射, 传输误差, 有限样本估计, 鲁棒统计, Markov核
+**关键词**: 随机OT映射, 传输误差, 有限样本估计, 鲁棒统计, Markov核  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/](https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/)  
 
 ## 一句话总结
 提出适用于随机OT映射的传输误差指标 $\mathcal{E}_p$（由优化间隙与可行性间隙组成），在无需Brenier映射存在或唯一性的最小假设下，构造了计算高效的rounding估计器达到近最优收敛率 $\tilde{O}(n^{-1/(d+2p)})$，并推广至Hölder连续核与对抗污染场景，建立了首个通用OT映射估计理论。

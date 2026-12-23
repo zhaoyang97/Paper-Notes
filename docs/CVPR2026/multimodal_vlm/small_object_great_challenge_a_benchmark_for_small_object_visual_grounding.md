@@ -13,13 +13,17 @@ tags:
   - "MLLM 自动标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Object, Great Challenge: A Benchmark for Small Object Visual Grounding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Small_Object_Great_Challenge_A_Benchmark_for_Small_Object_Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/lemonskyer/sovg  
 **领域**: 多模态VLM  
-**关键词**: 视觉定位, 小目标, RefCOCO, 指代表达, MLLM 自动标注
+**关键词**: 视觉定位, 小目标, RefCOCO, 指代表达, MLLM 自动标注  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/)  
 
 ## 一句话总结
 针对现有视觉定位（VG）基准只标大目标的偏差，本文用 MLLM 自动流水线在 COCO 上构建了平均目标面积仅占全图 1.60% 的 RefCOCOs 基准（32 万条指代表达），并提出带分层文本注入（HTI）模块的强基线 SoVG-Net，在小目标定位/分割上 Acc@0.5 与 mIoU 全面领先。

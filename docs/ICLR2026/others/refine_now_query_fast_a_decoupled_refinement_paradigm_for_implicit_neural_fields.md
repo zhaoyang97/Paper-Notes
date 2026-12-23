@@ -12,13 +12,17 @@ tags:
   - "Feature Grid"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refine Now, Query Fast: A Decoupled Refinement Paradigm for Implicit Neural Fields
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.15155](https://arxiv.org/abs/2602.15155)  
 **代码**: [GitHub](https://github.com/xtyinzz/DRR-INR)  
 **领域**: 神经场 / 代理建模  
-**关键词**: Implicit Neural Representation, Decoupled Refinement, Ensemble Surrogate, Variational Pairs, Feature Grid
+**关键词**: Implicit Neural Representation, Decoupled Refinement, Ensemble Surrogate, Variational Pairs, Feature Grid  
+**网页版**: [https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/](https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/)  
 
 ## 一句话总结
 

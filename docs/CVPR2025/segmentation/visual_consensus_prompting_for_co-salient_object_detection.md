@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Consensus Prompting for Co-Salient Object Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.14254](https://arxiv.org/abs/2504.14254)  
 **代码**: [https://github.com/WJ-CV/VCP](https://github.com/WJ-CV/VCP)  
 **领域**: 分割 / 显著性检测  
-**关键词**: 共显著物体检测, 视觉提示学习, 参数高效微调, 共识提示, Transformer
+**关键词**: 共显著物体检测, 视觉提示学习, 参数高效微调, 共识提示, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/](https://papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/)  
 
 ## 一句话总结
 

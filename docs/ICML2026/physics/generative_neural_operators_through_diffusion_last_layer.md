@@ -13,6 +13,9 @@ tags:
   - "Probabilistic Surrogate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Neural Operators Through Diffusion Last Layer
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/sungwpark/dll-no  
 **领域**: 科学计算 / 神经算子 / 扩散模型 / 不确定性量化  
 **关键词**: Neural Operator, Diffusion Model, Karhunen–Loève, Flow Matching, Probabilistic Surrogate  
+**网页版**: [https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/](https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/)  
 
 ## 一句话总结
 在任何神经算子骨干（FNO/DeepONet）后挂一个"扩散末层"（DLL）：用一个输入相关基 $\Phi_a$ 把目标场压成 $r$ 维系数向量，再用一个小 MLP 速度场在系数空间做条件流匹配，从而把确定性算子升级成既能采样随机解又能给出滚动不确定性的生成式算子。

@@ -13,13 +13,17 @@ tags:
   - "Exposure 度量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Before Forgetting, Learn to Remember: Revisiting Foundational Learning Failures in LVLM Unlearning Benchmarks
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.03759](https://arxiv.org/abs/2605.03759)  
 **代码**: https://huggingface.co/datasets/herbwood27/Remem  
 **领域**: LLM 安全 / 隐私 / 多模态 unlearning  
-**关键词**: LVLM unlearning, 记忆失败, multi-hop curse, 多视角合成, Exposure 度量
+**关键词**: LVLM unlearning, 记忆失败, multi-hop curse, 多视角合成, Exposure 度量  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/](https://papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/)  
 
 ## 一句话总结
 作者指出现有 LVLM unlearning benchmark（FIUBench / MLLMU-Bench / CLEAR）在 stage 1 fine-tune 阶段就没把虚构身份真的记住，导致 stage 2 的「遗忘」评估全部失效；他们诊断出根因是「数据重复不够 + multi-hop curse」，由此提出 ReMem——每个身份 100 QA × 100 张多视角图、70%∶30% 的单跳/多跳混合、新增 Exposure 内部概率度量，把 unlearning 评测重新建立在「真的学会了」的基础上。

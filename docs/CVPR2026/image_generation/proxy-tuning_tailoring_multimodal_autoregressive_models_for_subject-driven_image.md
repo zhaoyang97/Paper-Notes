@@ -13,13 +13,17 @@ tags:
   - "DreamBooth"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy-Tuning: Tailoring Multimodal Autoregressive Models for Subject-Driven Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Proxy-Tuning_Tailoring_Multimodal_Autoregressive_Models_for_Subject-Driven_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 多模态自回归 / 主体定制  
-**关键词**: 主体驱动生成, 自回归模型, 弱到强泛化, 代理调优, DreamBooth
+**关键词**: 主体驱动生成, 自回归模型, 弱到强泛化, 代理调优, DreamBooth  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/](https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/)  
 
 ## 一句话总结
 针对多模态自回归（AR）模型直接做 DreamBooth 式主体微调会"学不像 + 丢语义"的问题，本文提出 Proxy-Tuning：先用一个较弱的扩散模型在少量参考图上学会主体，再让它批量合成代理数据来监督 AR 学生模型，结果学生在主体保真度上反超教师，揭示了图像生成中的"弱到强泛化"现象。

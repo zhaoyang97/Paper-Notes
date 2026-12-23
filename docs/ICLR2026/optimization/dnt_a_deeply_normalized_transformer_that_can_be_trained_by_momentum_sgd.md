@@ -13,6 +13,9 @@ tags:
   - "Jacobian 分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNT: a Deeply Normalized Transformer that can be trained by Momentum SGD
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: optimization  
 **关键词**: Transformer 优化, 动量 SGD, 归一化, 重尾梯度, Jacobian 分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/](https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/)  
 
 ## 一句话总结
 本文从 Jacobian 矩阵分析出发，弄清了 Transformer 训练时"重尾梯度"的来源，并通过在合适位置加 / 调归一化算子（InputNorm + PreNorm + QKNorm + MidNorm）重新设计出 DNT 架构，使得用最朴素的动量 SGDW 就能训练，效果与 AdamW 持平（ImageNet 81.5% vs 82.1%，OpenWebText val loss 2.849 vs 2.863），同时省下优化器一半的显存。

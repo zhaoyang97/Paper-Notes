@@ -13,13 +13,17 @@ tags:
   - "自动标注"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # milliFlow: Scene Flow Estimation on mmWave Radar Point Cloud for Human Motion Sensing
 
 **会议**: ECCV2024  
 **arXiv**: [2306.17010](https://arxiv.org/abs/2306.17010)  
 **代码**: [https://github.com/Toytiny/milliFlow](https://github.com/Toytiny/milliFlow)  
 **领域**: 人体理解  
-**关键词**: 毫米波雷达, 场景流, 人体运动感知, 点云, 自动标注
+**关键词**: 毫米波雷达, 场景流, 人体运动感知, 点云, 自动标注  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/](https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)  
 
 ## 一句话总结
 提出首个毫米波雷达点云场景流估计方法 milliFlow，通过多尺度特征提取、全局聚合、GRU 时序传播和约束回归，在自建数据集上将 EPE3D 从次优 0.107m 降至 0.046m（cm 级精度），并展示场景流特征对人体活动识别（+7.9%）、人体部位解析（+3.6%）、人体追踪等下游任务的增强效果。

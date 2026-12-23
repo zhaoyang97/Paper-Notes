@@ -13,13 +13,17 @@ tags:
   - "多智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00407](https://arxiv.org/abs/2607.00407)  
 **代码**: 无  
 **领域**: Agent / 幻灯片生成  
-**关键词**: 幻灯片个性化, 逆规划, 结构去噪, 强化学习, 多智能体
+**关键词**: 幻灯片个性化, 逆规划, 结构去噪, 强化学习, 多智能体  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/](https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/)  
 
 ## 一句话总结
 Spire 将页面级幻灯片个性化（PSP）建模为逆规划问题，通过对黄金幻灯片施加离散结构扰动构建自监督"去噪"信号，训练 Critic 和 Planner 两个 7B 级智能体在 RL 下协同迭代修正设计方案，无需依赖特定执行器即可推断用户的隐式设计意图，在视觉相似度和 VLM-as-Judge 评分上均显著优于基于 GPT 的强基线。

@@ -13,6 +13,9 @@ tags:
   - "混合动作空间RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/vlm_reasoning/hylar_hybrid_latent_reasoning_with_decoupled_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/hylar_hybrid_latent_reasoning_with_decoupled_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyLaR: Hybrid Latent Reasoning with Decoupled Policy Optimization
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/EthenCheng/HyLaR](https://github.com/EthenCheng/HyLaR)  
 **领域**: 多模态VLM / LLM推理  
 **关键词**: 混合潜在推理, 解耦策略优化, vMF分布, 视觉潜在表征, 混合动作空间RL  
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/hylar_hybrid_latent_reasoning_with_decoupled_policy_optimization/](https://papernotes.org/ECCV2026/vlm_reasoning/hylar_hybrid_latent_reasoning_with_decoupled_policy_optimization/)  
 
 ## 一句话总结
 HyLaR 通过引入控制 token 在文本离散 token 和连续视觉潜在向量之间无缝切换，实现混合离散-连续推理；针对混合动作空间的高效强化学习，提出 DePO（解耦策略优化），利用 vMF 球面建模和解耦信任域裁剪解决标准 RL 的几何与方差不匹配问题，在细粒度感知和通用多模态理解基准上显著超越现有方法。

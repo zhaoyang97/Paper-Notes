@@ -13,13 +13,17 @@ tags:
   - "Mamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.25778](https://arxiv.org/abs/2603.25778)  
 **代码**: [有](https://github.com/MLMIP/FPRL)  
 **领域**: Medical Imaging / 内窥镜视频分析  
-**关键词**: 自监督学习, 内窥镜视频, 层次化语义建模, 掩码重建, Mamba
+**关键词**: 自监督学习, 内窥镜视频, 层次化语义建模, 掩码重建, Mamba  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/](https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/)  
 
 ## 一句话总结
 

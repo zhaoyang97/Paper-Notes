@@ -13,13 +13,17 @@ tags:
   - "噪声对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backdooring Self-Supervised Contrastive Learning by Noisy Alignment
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.14015](https://arxiv.org/abs/2508.14015)  
 **代码**: [https://github.com/jsrdcht/Noisy-Alignment](https://github.com/jsrdcht/Noisy-Alignment)  
 **领域**: 安全  
-**关键词**: 自监督学习, 对比学习, backdoor attack, 数据投毒, 噪声对齐
+**关键词**: 自监督学习, 对比学习, backdoor attack, 数据投毒, 噪声对齐  
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/](https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/)  
 
 ## 一句话总结
 提出Noisy Alignment（NA）方法，通过显式压缩投毒图像中的噪声成分来增强自监督对比学习的后门攻击效果，将攻击建模为二维图像布局优化问题，并推导出理论最优参数，在ImageNet-100上ASR提升最高达45.9%。

@@ -13,13 +13,17 @@ tags:
   - "低误报率检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MELD: Multi-Task Equilibrated Learning Detector for AI-Generated Text
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.06903](https://arxiv.org/abs/2605.06903)  
 **OpenReview**: [https://openreview.net/forum?id=U8T1slG6DL](https://openreview.net/forum?id=U8T1slG6DL)  
 **领域**: AIGC 检测  
-**关键词**: AI 生成文本检测, 多任务学习, 生成器家族归因, 格式不变性, 低误报率检测
+**关键词**: AI 生成文本检测, 多任务学习, 生成器家族归因, 格式不变性, 低误报率检测  
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/](https://papernotes.org/ICLR2027/aigc_detection/meld_multi-task_equilibrated_learning_detector_for_ai-generated_text/)  
 
 ## 一句话总结
 MELD 在共享多锚点人类风格空间上为每个生成器家族构建类别均衡的独立检测任务，在单次前向传播中同时输出文档检测、家族归因、改写任务识别与 AI 片段定位，在 RAID 公开榜单开源榜排名第一，并在未见前沿模型基准 MELD-eval 上零样本达到 99.7% TPR@1%FPR。

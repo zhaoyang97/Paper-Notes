@@ -13,13 +13,17 @@ tags:
   - "对比超额分数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiTok: Transfer Token-level Knowledge via Contrastive Excess to Transplant LoRA
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.04682](https://arxiv.org/abs/2510.04682)  
 **代码**: [https://github.com/NaughtyMaltiz16/TiTok](https://github.com/NaughtyMaltiz16/TiTok)  
 **领域**: 模型压缩  
-**关键词**: LoRA 迁移, 知识蒸馏, Token 级选择, 参数高效微调, 对比超额分数
+**关键词**: LoRA 迁移, 知识蒸馏, Token 级选择, 参数高效微调, 对比超额分数  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/](https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/)  
 
 ## 一句话总结
 

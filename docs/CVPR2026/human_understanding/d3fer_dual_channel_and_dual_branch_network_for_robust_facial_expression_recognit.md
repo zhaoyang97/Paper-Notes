@@ -13,6 +13,9 @@ tags:
   - "鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D³FER: Dual Channel and Dual Branch Network for Robust Facial Expression Recognition under Dual Challenges
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/D3FER/D3FER  
 **领域**: 人体理解 / 面部表情识别  
 **关键词**: 面部表情识别, 标签噪声, 动量对比学习, 动态队列, 鲁棒性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/](https://papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/)  
 
 ## 一句话总结
 针对野外面部表情识别同时遭遇「视觉扰动（遮挡/姿态）+ 标签噪声」的复合难题，D³FER 用弱/强双通道增强喂一个 Query-Key 动量双分支，并在一个跨批次的动态队列里既缓存置信度做自适应阈值的样本过滤与标签校正、又缓存特征做监督对比学习，推理时用更平滑的 Key 分支，在 RAF-DB/FERPlus/AffectNet 及其遮挡/姿态/噪声子集上全面刷新 SOTA。

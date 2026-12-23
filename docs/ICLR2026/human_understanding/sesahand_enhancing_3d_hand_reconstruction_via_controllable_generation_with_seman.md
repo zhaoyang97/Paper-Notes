@@ -13,12 +13,16 @@ tags:
   - "合成数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SesaHand: Enhancing 3D Hand Reconstruction via Controllable Generation with Semantic and Structural Alignment
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sKMgGQQy7g](https://openreview.net/forum?id=sKMgGQQy7g)  
 **领域**: 人体理解 / 3D手部重建 / 可控生成  
-**关键词**: 3D手部重建, 可控图像生成, 思维链, 自注意力结构, 合成数据
+**关键词**: 3D手部重建, 可控图像生成, 思维链, 自注意力结构, 合成数据  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/](https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/)  
 
 ## 一句话总结
 SesaHand 用一个"语义对齐 + 结构对齐"双管齐下的可控扩散框架来合成带手部网格标注的真实手部图像：语义侧用思维链（CoT）从 VLM 描述里提炼"人体行为语义"压掉无关细节，结构侧用分层自注意力融合让手与人体对齐、再用一个偏置项高效增强手部跨注意力；生成的图像反过来把野外 3D 手部重建（MPVPE 等）显著刷上去。

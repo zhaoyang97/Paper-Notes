@@ -14,13 +14,17 @@ tags:
   - "近似界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Criteria Metric Distortion
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QBgHVmvN5S](https://openreview.net/forum?id=QBgHVmvN5S)  
 **代码**: 待确认  
 **领域**: 学习理论 / 计算社会选择  
-**关键词**: 度量扭曲、社会选择理论、投票机制、委员会选举、近似界
+**关键词**: 度量扭曲、社会选择理论、投票机制、委员会选举、近似界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/](https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/)  
 
 ## 一句话总结
 这篇论文把"度量扭曲（metric distortion）"框架从"只选一个赢家"推广到"允许选 k 个候选人的委员会、但仍和最优单一候选人比"，证明在一维直线上只要 2 个（求和目标）或 4 个（最大值目标）候选人就能完全消除扭曲（1-distortion = 1），而在二维欧氏 / 树度量下即使选 $m-1$ 个候选人也无法做到，从而揭示出直线度量与高维度量之间一条干净利落的分界线。

@@ -12,13 +12,17 @@ tags:
   - "应用导向评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHIRP dataset: towards long-term, individual-level, behavioral monitoring of bird populations in the wild
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chan_CHIRP_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_populations_CVPR_2026_paper.html)  
 **代码**: https://github.com/alexhang212/CHIRP_Dataset  
 **领域**: 数据集 / 动物行为监测 / 个体重识别  
-**关键词**: 野生鸟类监测, 个体重识别, 行为识别, 彩色脚环, 应用导向评测
+**关键词**: 野生鸟类监测, 个体重识别, 行为识别, 彩色脚环, 应用导向评测  
+**网页版**: [https://papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/](https://papernotes.org/CVPR2026/others/chirp_dataset_towards_long-term_individual-level_behavioral_monitoring_of_bird_p/)  
 
 ## 一句话总结
 为了让计算机视觉真正服务于野外鸟类的长期个体级行为监测，本文用瑞典拉普兰一个跨 9 年（2014–2022）的西伯利亚松鸦野生种群构建了 CHIRP 数据集（同时覆盖重识别、动作识别、2D 关键点、检测、实例分割五类任务），提出了一套以「喂食率 / 共现率」等生物学指标为核心的「应用导向评测」范式，并给出基线方法 CORVID——一条靠识别鸟腿彩色脚环来做个体识别的流水线，在「territory 约束」下重识别 Top-1 超过动物重识别基础模型 MegaDescriptor。

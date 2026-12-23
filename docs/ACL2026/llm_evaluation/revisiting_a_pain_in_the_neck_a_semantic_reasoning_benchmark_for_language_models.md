@@ -13,13 +13,17 @@ tags:
   - "task composition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/revisiting_a_pain_in_the_neck_a_semantic_reasoning_benchmark_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/revisiting_a_pain_in_the_neck_a_semantic_reasoning_benchmark_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting a Pain in the Neck: A Semantic Reasoning Benchmark for Language Models
 
 **会议**: ACL2026 Oral  
 **arXiv**: [2604.16593](https://arxiv.org/abs/2604.16593)  
 **代码**: https://github.com/jacklanda/SemanticQA  
 **领域**: LLM评测 / 语义推理 / 短语语义  
-**关键词**: SEMANTICQA, semantic phrase, multiword expression, benchmark, task composition
+**关键词**: SEMANTICQA, semantic phrase, multiword expression, benchmark, task composition  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/revisiting_a_pain_in_the_neck_a_semantic_reasoning_benchmark_for_language_models/](https://papernotes.org/ACL2026/llm_evaluation/revisiting_a_pain_in_the_neck_a_semantic_reasoning_benchmark_for_language_models/)  
 
 ## 一句话总结
 这篇论文提出 SEMANTICQA，把习语、词汇搭配、名词复合词和动词多词表达统一到分类、抽取、解释及顺序组合任务中，发现强 LLM 在开放解释上看似不错，但在结构化抽取、细粒度语义分类和级联工作流中仍明显不稳。

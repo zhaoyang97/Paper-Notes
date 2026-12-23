@@ -12,6 +12,9 @@ tags:
   - "迷宫导航"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoEmpirBench: Dynamic Spatial Reasoning with Agent-ExpVer
 
 **会议**: AAAI 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://anonymous.4open.science/r/EvoEmpirBench-143C/](https://anonymous.4open.science/r/EvoEmpirBench-143C/)  
 **领域**: 机器人  
 **关键词**: 动态空间推理, 部分可观测, 在线学习, 经验验证, 迷宫导航  
+**网页版**: [https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/](https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/)  
 
 ## 一句话总结
 提出 EvoEmpirBench（EEB），包含两个动态交互式 benchmark（局部可观测迷宫导航 + 消消乐），以及 Agent-ExpVer 三智能体在线学习框架（GeoLink 交互 + InsightForce 经验抽象 + TruthWeaver 知识管理），通过"经验→验证→真理归纳"的认知循环实现无参数更新的持续策略进化，使 GPT-4.1 成功率提升 5.6%、Qwen-32B 提升 29%。

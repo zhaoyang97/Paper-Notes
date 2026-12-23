@@ -13,13 +13,17 @@ tags:
   - "Pun-CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "I See What You Did There": Can Large Vision-Language Models Understand Multimodal Puns?
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05930](https://arxiv.org/abs/2604.05930)  
 **代码**: 待确认（论文未明确给出）  
 **领域**: 多模态 VLM 评测 / 幽默理解 / 双关语  
-**关键词**: 多模态双关, 同音/同形双关, VLM 评测, MultiPun benchmark, Pun-CoT
+**关键词**: 多模态双关, 同音/同形双关, VLM 评测, MultiPun benchmark, Pun-CoT  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/](https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/)  
 
 ## 一句话总结
 本文提出 MultiPun——首个带"对抗性 non-pun 干扰项"的多模态双关语 benchmark（445 个 pun + 890 个 non-pun，覆盖同音/同形两类），系统评测了 11 个 VLM 在双关检测/定位/解释三类任务上的表现，发现**所有模型都倾向于把 non-pun 也当作 pun**（TNR 普遍 < 0.4），并提出 Pun-CoT 提示策略 + Pun-Tuning 微调策略，平均 F1 提升 16.5%。

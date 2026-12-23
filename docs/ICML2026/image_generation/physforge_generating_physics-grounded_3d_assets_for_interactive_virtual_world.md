@@ -13,13 +13,17 @@ tags:
   - "可交互资产"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
 
 **会议**: ICML 2026  
 **arXiv**: [2605.05163](https://arxiv.org/abs/2605.05163)  
 **代码**: [hku-mmlab.github.io/PhysForge](https://hku-mmlab.github.io/PhysForge/)  
 **领域**: 3D 视觉 / 生成模型 / 具身智能  
-**关键词**: 物理感知 3D 生成, VLM 规划, KineVoxel 注入, 分层物理蓝图, 可交互资产
+**关键词**: 物理感知 3D 生成, VLM 规划, KineVoxel 注入, 分层物理蓝图, 可交互资产  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/](https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/)  
 
 ## 一句话总结
 把"造可交互 3D 物体"重新理解成"先做物理规划、再做物理生成"的两阶段问题——VLM 充当物理建筑师生成包含层级关系、材料、运动学约束的 "Hierarchical Physical Blueprint"，扩散模型再用 KineVoxel Injection 把铰接参数和几何 voxel 协同去噪，配合 150k 资产、四层标注的 PhysDB 数据集，首次实现单视图到"可在物理引擎里抓握、推动、铰接"的 3D 资产生成。

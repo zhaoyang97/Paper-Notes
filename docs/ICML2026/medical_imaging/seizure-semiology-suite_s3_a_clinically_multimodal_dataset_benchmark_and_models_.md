@@ -13,13 +13,17 @@ tags:
   - "神经符号分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seizure-Semiology-Suite (S³): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.21852](https://arxiv.org/abs/2605.21852)  
 **代码**: 有（GitHub: SeizureSemiologySuite）  
 **领域**: 医学图像 / 多模态VLM / 视频理解  
-**关键词**: 癫痫语义学、临床视频理解、多模态大模型、报告质量评估、神经符号分类
+**关键词**: 癫痫语义学、临床视频理解、多模态大模型、报告质量评估、神经符号分类  
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/](https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/)  
 
 ## 一句话总结
 本文构建了首个大规模专家标注的癫痫发作视频数据集 S³（438 段视频、35,000+ 密集标签、20 项 ILAE 语义学特征），配套设计了七级层次化任务基准与临床对齐的 Seizure-RQI 报告质量指标，系统暴露了 11 个开源 MLLM 在时序定位、空间偏侧化和临床忠实性上的失败模式，并通过领域微调 + 两阶段神经符号框架将癫痫 vs 非癫痫分类 F1 提升到 0.96。

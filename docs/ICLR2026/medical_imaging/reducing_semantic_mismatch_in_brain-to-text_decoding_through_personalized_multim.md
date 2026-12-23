@@ -13,13 +13,17 @@ tags:
   - "多模态语义遮蔽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Semantic Mismatch in Brain-to-Text Decoding Through Personalized Multimodal Masking
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ya00JrKTjp](https://openreview.net/forum?id=ya00JrKTjp)  
 **代码**: 无  
 **领域**: 医学图像 / 神经影像解码  
-**关键词**: fMRI脑解码, 脑到文本生成, 语义错配, 最优传输, 多模态语义遮蔽
+**关键词**: fMRI脑解码, 脑到文本生成, 语义错配, 最优传输, 多模态语义遮蔽  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/](https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/)  
 
 ## 一句话总结
 这篇论文提出 Yo'Mind，用最优传输驱动的个性化多模态语义遮蔽，把每个被试看图时真正被脑信号编码的视觉/文本语义挑出来，再用于脑到文本解码，从而缓解脑表征与机器表征之间的语义错配，并在 NSD 跨被试脑到文本重建上取得更好的结果。

@@ -14,6 +14,9 @@ tags:
   - "PAC-Bayes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM评测  
 **关键词**: 二次规划, 深度展开, ADMM, 序列二次规划, LSTM策略, PAC-Bayes  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/](https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/)  
 
 ## 一句话总结
 提出 FlexQP——基于 $\ell_1$ 弹性松弛的"永远可行"凸二次规划（QP）求解器，结合深度展开（deep unfolding）学习 LSTM 反馈策略加速收敛得到 Deep FlexQP；在 SQP 框架中作为子模块，解非线性轨迹优化比 OSQP 快 4-16 倍，预测安全滤波器的安全违规减少 70%+、任务完成率提升 43%。

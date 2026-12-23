@@ -13,6 +13,9 @@ tags:
   - "SVG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GVIS: Generative Vector Image Steganography
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 安全  
 **关键词**: 生成式隐写, 矢量图隐写, 贝塞尔曲线, 扩散模型, SVG  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/](https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/)  
 
 ## 一句话总结
 GVIS 把"先用扩散模型确定性地生成栅格图、再矢量化成 SVG"当作隐写载体，通过微扰立方贝塞尔曲线控制点来嵌入密文，无需训练即可在不改变文件大小与统计分布的前提下，在单张 256×256 图上塞进约 8.8 万比特并实现 100% 无损提取，是第一个面向矢量图的生成式隐写框架。

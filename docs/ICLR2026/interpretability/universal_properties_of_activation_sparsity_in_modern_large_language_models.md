@@ -14,13 +14,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Properties of Activation Sparsity in Modern Large Language Models
 
 **会议**: ICLR2026  
 **arXiv**: [2509.00454](https://arxiv.org/abs/2509.00454)  
 **代码**: [GitHub](https://github.com/fszatkowski/activation-sparsity-benchmarking)  
 **领域**: 可解释性  
-**关键词**: activation sparsity, LLM acceleration, GLU architecture, critical sparsity, top-p sparsification, diffusion LLM
+**关键词**: activation sparsity, LLM acceleration, GLU architecture, critical sparsity, top-p sparsification, diffusion LLM  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/](https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/)  
 
 ## 一句话总结
 对现代 LLM（GLU 架构 + SiLU/GELU）的激活稀疏性进行系统性研究，提出通用的 top-p 稀疏化框架和临界稀疏度（critical sparsity）指标，发现激活稀疏度随模型规模单调递增、输入稀疏化是最实用的免训练加速方案，并首次证明扩散型 LLM 也具有显著的激活稀疏性。

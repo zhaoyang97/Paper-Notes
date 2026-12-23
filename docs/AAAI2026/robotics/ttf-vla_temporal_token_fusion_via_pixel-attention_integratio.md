@@ -13,6 +13,9 @@ tags:
   - "关键帧机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/PKU-XLab/TTF-VLA](https://github.com/PKU-XLab/TTF-VLA)  
 **领域**: 机器人操作 / VLA模型  
 **关键词**: VLA, 时序Token融合, 免训练推理增强, 双维度检测, 关键帧机制  
+**网页版**: [https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/](https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/)  
 
 ## 一句话总结
 TTF-VLA 提出了一种免训练的时序 Token 融合方法，通过灰度像素差异+注意力语义检测的双维度机制选择性地复用历史帧的视觉 Token，提升 VLA 模型在机器人操作任务中的推理质量，在 LIBERO 上平均提升 4.0 个百分点。

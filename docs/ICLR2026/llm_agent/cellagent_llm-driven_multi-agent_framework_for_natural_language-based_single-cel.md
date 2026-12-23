@@ -12,6 +12,9 @@ tags:
   - "工具调用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CellAgent: LLM-Driven Multi-Agent Framework for Natural Language-Based Single-Cell Analysis
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent  
 **关键词**: 多智能体、scRNA-seq、空间转录组、自反思优化、工具调用  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/](https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/)  
 
 ## 一句话总结
 CellAgent 用 Planner-Executor-Evaluator 三级智能体架构，配合专家工具箱 sc-Omni 和自反思优化机制，让研究者只用自然语言就能端到端跑完单细胞 RNA 测序与空间转录组分析，多项下游任务质量与人类专家相当甚至更优。

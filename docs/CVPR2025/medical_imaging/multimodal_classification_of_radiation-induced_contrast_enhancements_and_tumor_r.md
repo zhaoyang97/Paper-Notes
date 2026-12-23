@@ -13,13 +13,17 @@ tags:
   - "3D ResNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Classification of Radiation-Induced Contrast Enhancements and Tumor Recurrence Using Deep Learning
 
 **会议**: CVPR2025  
 **arXiv**: [2603.11827](https://arxiv.org/abs/2603.11827)  
 **代码**: 待确认  
 **领域**: 医学图像  
-**关键词**: glioblastoma, radiation-induced contrast enhancement, tumor recurrence, multimodal classification, 3D ResNet
+**关键词**: glioblastoma, radiation-induced contrast enhancement, tumor recurrence, multimodal classification, 3D ResNet  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/](https://papernotes.org/CVPR2025/medical_imaging/multimodal_classification_of_radiation-induced_contrast_enhancements_and_tumor_r/)  
 
 ## 一句话总结
 

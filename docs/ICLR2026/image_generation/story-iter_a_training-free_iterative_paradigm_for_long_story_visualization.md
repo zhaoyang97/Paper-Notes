@@ -13,6 +13,9 @@ tags:
   - "文生图扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Story-Iter: A Training-free Iterative Paradigm for Long Story Visualization
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/UCSC-VLAA/story-iter  
 **领域**: 图像生成 / 长故事可视化  
 **关键词**: 长故事可视化, 训练免迭代生成, 全局参考交叉注意力, 角色一致性, 文生图扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/](https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/)  
 
 ## 一句话总结
 Story-Iter 把长故事可视化从“一次性依赖固定参考图”改成训练免的外部迭代过程：先用文本生成整条故事，再反复把上一轮的全长帧作为全局参考，通过 GRCA 注意力模块同时保持角色一致性和细粒度文本交互，在 100 帧长故事上显著优于已有故事生成范式。

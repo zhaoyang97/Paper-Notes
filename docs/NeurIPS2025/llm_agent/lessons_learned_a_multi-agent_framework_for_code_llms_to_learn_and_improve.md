@@ -13,13 +13,17 @@ tags:
   - "性能优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lessons Learned: A Multi-Agent Framework for Code LLMs to Learn and Improve
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23946](https://arxiv.org/abs/2505.23946)  
 **代码**: [https://github.com/MITIBM-FastCoder/LessonL](https://github.com/MITIBM-FastCoder/LessonL)  
 **领域**: LLM Agent  
-**关键词**: 多智能体协作, 代码优化, Lesson机制, 互相学习, 性能优化
+**关键词**: 多智能体协作, 代码优化, Lesson机制, 互相学习, 性能优化  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/](https://papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/)  
 
 ## 一句话总结
 提出 LessonL 框架，使多个小 LLM 智能体通过相互学习的"课程"(lesson)对成功和失败案例进行反思，协同优化代码性能，3 个 7B-14B 模型组合达到 GPT-4o 甚至接近 o3 的代码优化效果。

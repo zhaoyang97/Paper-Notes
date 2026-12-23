@@ -13,13 +13,17 @@ tags:
   - "大多模态模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning to Attend: Try to Understand How \<SEG\> Token Works
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.17741](https://arxiv.org/abs/2412.17741)  
 **代码**: [https://github.com/rui-qian/READ](https://github.com/rui-qian/READ)  
 **领域**: 多模态VLM  
-**关键词**: 推理分割, SEG token分析, 相似度引导点提示, 语义对齐, 大多模态模型
+**关键词**: 推理分割, SEG token分析, 相似度引导点提示, 语义对齐, 大多模态模型  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/](https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/)  
 
 ## 一句话总结
 

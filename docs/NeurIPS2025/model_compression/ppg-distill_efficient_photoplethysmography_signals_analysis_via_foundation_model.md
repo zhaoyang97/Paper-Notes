@@ -13,13 +13,17 @@ tags:
   - "节律蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPG-Distill: Efficient Photoplethysmography Signals Analysis via Foundation Model Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19215](https://arxiv.org/abs/2509.19215)  
 **代码**: [GitHub](https://github.com/LingFengGold/PPG-Distill)  
 **领域**: 模型压缩 / 知识蒸馏 / 健康信号处理  
-**关键词**: 知识蒸馏, PPG信号, 基础模型压缩, 波形形态蒸馏, 节律蒸馏
+**关键词**: 知识蒸馏, PPG信号, 基础模型压缩, 波形形态蒸馏, 节律蒸馏  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/](https://papernotes.org/NeurIPS2025/model_compression/ppg-distill_efficient_photoplethysmography_signals_analysis_via_foundation_model/)  
 
 ## 一句话总结
 

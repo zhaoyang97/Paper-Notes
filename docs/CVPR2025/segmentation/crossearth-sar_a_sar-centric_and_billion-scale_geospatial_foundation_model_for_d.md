@@ -13,13 +13,17 @@ tags:
   - "十亿参数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12008](https://arxiv.org/abs/2603.12008)  
 **代码**: [VisionXLab/CrossEarth-SAR](https://github.com/VisionXLab/CrossEarth-SAR)  
 **领域**: 图像分割 / SAR遥感 / 基础模型  
-**关键词**: SAR 基础模型, 域泛化语义分割, 稀疏混合专家, 物理引导路由, 十亿参数
+**关键词**: SAR 基础模型, 域泛化语义分割, 稀疏混合专家, 物理引导路由, 十亿参数  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/](https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/)  
 
 ## 一句话总结
 提出首个十亿参数级 SAR 视觉基础模型 CrossEarth-SAR，基于物理引导的稀疏混合专家 (MoE) 架构，构建了包含 200K 图像的训练集和 22 个子基准的评估体系，在 20/22 个跨域语义分割基准上达到 SOTA。

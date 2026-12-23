@@ -14,13 +14,17 @@ tags:
   - "sample complexity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive and Hybrid Imitation Learning: Provably Beating Behavior Cloning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.07057](https://arxiv.org/abs/2412.07057)  
 **代码**: 无  
 **领域**: 模仿学习 / 学习理论  
-**关键词**: imitation learning, interactive learning, behavior cloning, DAgger, hybrid IL, sample complexity
+**关键词**: imitation learning, interactive learning, behavior cloning, DAgger, hybrid IL, sample complexity  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/)  
 
 ## 一句话总结
 当标注成本按**状态**而非轨迹计量时，证明交互式方法 Stagger 在 $\mu$-可恢复条件下可证明地超越 Behavior Cloning（次优性 $O(\mu H \log B / N)$ vs $O(RH \log B / CN)$，$\mu \ll R$ 时优势显著）；进一步提出混合 IL 算法 Warm-Stagger，结合离线数据和交互标注，在特定 MDP 上实现两种数据源的严格互补优势。

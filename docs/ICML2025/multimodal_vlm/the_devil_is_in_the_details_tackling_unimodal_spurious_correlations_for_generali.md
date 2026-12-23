@@ -13,13 +13,17 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil Is in the Details: Tackling Unimodal Spurious Correlations for Generalizable Multimodal Reward Models
 
 **会议**: ICML 2025  
 **arXiv**: [2503.03122](https://arxiv.org/abs/2503.03122)  
 **代码**: [github.com/alignrm/Generalizable-MM-RM](https://github.com/alignrm/Generalizable-MM-RM)  
 **领域**: 多模态奖励模型, LLM对齐, 鲁棒学习  
-**关键词**: Multimodal Reward Model, Spurious Correlations, Shortcut Learning, Generalization, 偏好对齐
+**关键词**: Multimodal Reward Model, Spurious Correlations, Shortcut Learning, Generalization, 偏好对齐  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/](https://papernotes.org/ICML2025/multimodal_vlm/the_devil_is_in_the_details_tackling_unimodal_spurious_correlations_for_generali/)  
 
 ## 一句话总结
 

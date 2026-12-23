@@ -13,13 +13,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving Vision-Language-Action Models with Data Generation via Residual RL
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUGoqrZ6Ea](https://openreview.net/forum?id=eUGoqrZ6Ea)  
 **代码**: 项目页 https://www.wenlixiao.com/self-improve-VLA-PLD  
 **领域**: 机器人 / 具身智能 / VLA / 强化学习  
-**关键词**: 视觉-语言-动作模型, 残差强化学习, 自改进, 数据生成, 监督微调
+**关键词**: 视觉-语言-动作模型, 残差强化学习, 自改进, 数据生成, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/](https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/)  
 
 ## 一句话总结
 本文提出 **PLD（Probe-Learn-Distill）** 三阶段后训练框架：冻结 VLA 主干、用轻量残差 RL 在基础策略失败的状态上"接管"练出专家，再用"先让基础策略走几步、再让残差专家接管"的混合 rollout 自动采集与部署分布对齐的恢复数据，最后用标准 SFT 蒸馏回基础模型；无需任何额外人类示教，就在 LIBERO 上逼近 99% 成功率、SimplerEnv 提升 50%+，真机 Franka/YAM 任务 100% 成功并连续自主运行 1 小时。

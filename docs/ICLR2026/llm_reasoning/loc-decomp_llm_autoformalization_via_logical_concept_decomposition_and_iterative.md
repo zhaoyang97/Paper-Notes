@@ -13,6 +13,9 @@ tags:
   - "迭代反馈修正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/jzshischolar/auto-Formalization](https://github.com/jzshischolar/auto-Formalization)  
 **领域**: LLM 推理 / 自动形式化（Autoformalization）/ 神经符号系统  
 **关键词**: Autoformalization, Lean 4, 语义一致性检查, 逻辑概念分解, 迭代反馈修正  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/](https://papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/)  
 
 ## 一句话总结
 LoC-Decomp 用一个类 CoT 的"逻辑概念分解"模板把自然语言数学命题拆成模块化的 Lean 4 组件，再用"分而治之—回译"做细粒度语义一致性自检，并把语义错误与编译器语法错误统一进一个交替迭代修正循环，在 PutnamBench 上把形式化成功率从 SOTA 的 75% 拉到 93.09%。

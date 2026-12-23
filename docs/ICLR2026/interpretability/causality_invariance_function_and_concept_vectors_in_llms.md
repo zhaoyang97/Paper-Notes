@@ -13,13 +13,17 @@ tags:
   - "激活补丁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality ≠ Invariance: Function and Concept Vectors in LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LmLmhb6GEL](https://openreview.net/forum?id=LmLmhb6GEL)  
 **代码**: 待确认  
 **领域**: 机制可解释性  
-**关键词**: 函数向量, 概念向量, 表示相似性分析, 上下文学习, 激活补丁
+**关键词**: 函数向量, 概念向量, 表示相似性分析, 上下文学习, 激活补丁  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/](https://papernotes.org/ICLR2026/interpretability/causality_invariance_function_and_concept_vectors_in_llms/)  
 
 ## 一句话总结
 这篇论文区分了 LLM 里两类截然不同的注意力头——用激活补丁找到的"因果头"（组成 Function Vectors，真正驱动上下文学习行为）和用表示相似性分析找到的"不变头"（组成 Concept Vectors，跨输入格式/语言稳定地编码抽象关系概念），证明二者几乎不重叠，从而揭示"是什么驱动了任务表现"和"什么编码了抽象概念"在 LLM 中由不同机制承担。

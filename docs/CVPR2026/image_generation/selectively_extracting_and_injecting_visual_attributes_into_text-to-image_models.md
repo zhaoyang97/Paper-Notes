@@ -13,13 +13,17 @@ tags:
   - "蒸馏嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selectively Extracting and Injecting Visual Attributes into Text-to-Image Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Selectively_Extracting_and_Injecting_Visual_Attributes_into_Text-to-Image_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 文生图 / 概念学习  
-**关键词**: 文生图、视觉属性提取、概念注入、Textual Inversion、蒸馏嵌入
+**关键词**: 文生图、视觉属性提取、概念注入、Textual Inversion、蒸馏嵌入  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/](https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/)  
 
 ## 一句话总结
 这篇论文提出从**单张参考图**里只把「指定的某一种视觉属性」（如颜色、材质、姿态、拍摄角度）抽出来、再注入文生图模型的方法：通过 VLM 自动构造「描述非目标属性」的训练 prompt，配合两个新嵌入——**蒸馏嵌入**（借文本 Transformer 把目标特征从 token 里隔离出来）和**残差嵌入**（吸收剩余属性、稳定优化），让优化出的文本 token 只代表目标概念，在自建数据集上的属性选择性优于 TokenVerse、U-VAP、ProSpect 等方法。

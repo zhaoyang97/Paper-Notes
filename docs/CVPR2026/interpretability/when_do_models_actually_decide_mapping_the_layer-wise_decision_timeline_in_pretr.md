@@ -13,13 +13,17 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Models Actually Decide? Mapping the Layer-Wise Decision Timeline in Pretrained Neural Networks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_When_Do_Models_Actually_Decide_Mapping_the_Layer-Wise_Decision_Timeline_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 可解释性 / 表示分析  
-**关键词**: 决策时间线, 线性探针, 早退出, 语义相变, ImageNet
+**关键词**: 决策时间线, 线性探针, 早退出, 语义相变, ImageNet  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/](https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/)  
 
 ## 一句话总结
 作者在 ResNet-18/50/101（外加 ViT-B/16、ConvNeXt-Tiny）的每个锚点层训练线性探针，追踪每张 ImageNet 图像的预测在第几层"定下来"，发现网络存在强烈的双峰决策分布和集中在最后残差阶段的"语义相变"，并据此泼了一盆冷水：基于稳定性的早退出几乎换不到真实的加速—精度收益。

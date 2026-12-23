@@ -13,13 +13,17 @@ tags:
   - "显存优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyTune: Efficient Step-Aware Fine-Tuning for Diffusion-Based Motion Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fy1EoIaAzQ](https://openreview.net/forum?id=Fy1EoIaAzQ)  
 **代码**: 项目页（论文 abstract 中给出，具体地址待确认）  
 **领域**: 人体动作生成 / 扩散模型 / RLHF 对齐  
-**关键词**: 文本到动作生成、可微奖励、步级微调、偏好学习、显存优化
+**关键词**: 文本到动作生成、可微奖励、步级微调、偏好学习、显存优化  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/](https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/)  
 
 ## 一句话总结
 EasyTune 把扩散模型「跑完整条去噪轨迹再算一次奖励梯度」的微调方式，改成**每一步去噪都独立优化一次**，从而打断了梯度在去噪步之间的递归依赖，让显存从 $O(T)$ 降到 $O(1)$、优化更密集；再配一个无需人工标注的自精炼偏好学习（SPL）把检索模型改造成动作奖励模型，最终在 HumanML3D 上比 DRaFT-50 的对齐指标（MM-Dist）好 7.7%，显存只占其额外开销的 31.16%，训练提速 7.3×。

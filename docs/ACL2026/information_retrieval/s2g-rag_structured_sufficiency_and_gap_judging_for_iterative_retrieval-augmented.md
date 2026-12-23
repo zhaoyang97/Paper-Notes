@@ -13,13 +13,17 @@ tags:
   - "多跳问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA
 
 **会议**: ACL2026  
 **arXiv**: [2604.23783](https://arxiv.org/abs/2604.23783)  
 **代码**: 未在论文中声明  
 **领域**: 信息检索 / RAG / 多跳问答  
-**关键词**: 迭代检索, 充分性判断, 信息缺口, 证据压缩, 多跳问答
+**关键词**: 迭代检索, 充分性判断, 信息缺口, 证据压缩, 多跳问答  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/](https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/)  
 
 ## 一句话总结
 S2G-RAG 把迭代 RAG 中“证据够不够”和“下一步缺什么”显式建模成结构化控制器 S2G-Judge，再用 gap-guided query 和句子级证据抽取减少噪声，在 HotpotQA BM25 设置下把 F1 从 SIM-RAG 的 43.3 提升到 56.5。

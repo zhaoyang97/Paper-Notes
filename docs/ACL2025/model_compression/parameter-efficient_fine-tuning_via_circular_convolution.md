@@ -13,13 +13,17 @@ tags:
   - "参数高效微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3A: Parameter-Efficient Fine-Tuning via Circular Convolution
 
 **会议**: ACL 2025  
 **arXiv**: [2407.19342](https://arxiv.org/abs/2407.19342)  
 **代码**: [https://huggingface.co/docs/peft](https://huggingface.co/docs/peft) (集成到 HuggingFace PEFT)  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: circular convolution, LoRA, PEFT, FFT, 参数高效微调
+**关键词**: circular convolution, LoRA, PEFT, FFT, 参数高效微调  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/](https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/)  
 
 ## 一句话总结
 提出 C3A 方法用循环卷积算子替代 LoRA 的低秩矩阵分解实现参数高效微调，核心优势是矩阵秩与参数量解耦——可用少量参数实现高秩适配，同时通过 FFT 保持与 LoRA 相当的计算和内存效率，在多种微调任务上一致超越 LoRA 及其变体。

@@ -13,6 +13,9 @@ tags:
   - "时序动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=veADXfstkO](https://openreview.net/forum?id=veADXfstkO)  
 **代码**: [https://anya-ji.github.io/animation2code-website](https://anya-ji.github.io/animation2code-website)  
 **领域**: 多模态VLM  
-**关键词**: 动态视觉推理, 视频转代码, Web动画反渲染, 多模态评估, 时序动态
+**关键词**: 动态视觉推理, 视频转代码, Web动画反渲染, 多模态评估, 时序动态  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/](https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/)  
 
 ## 一句话总结
 本文提出首个评估视频到可执行Web动画代码（HTML/CSS/JS）反渲染基准 Animation2Code（含 1,069 个样本），并设计外观与时序解耦的双重评测指标，揭示了前沿多模态大模型在静态外观重建出色（达 0.84）但时序动态推理严重不足（仅约 0.31）的本质瓶颈。

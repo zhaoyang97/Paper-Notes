@@ -14,6 +14,9 @@ tags:
   - "Benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Theorem Proving for Verification Conditions: A Real-World Benchmark
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（论文声明 open-sourced，链接待确认）  
 **领域**: LLM 推理 / 神经定理证明 / 程序验证 / Benchmark  
 **关键词**: Neural Theorem Proving, Verification Condition, Program Verification, Isabelle/Lean/Rocq, Why3/Frama-C, Benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/](https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/)  
 
 ## 一句话总结
 本文提出 NTP4VC——首个面向"验证条件（VC）证明"这一程序验证核心瓶颈的真实世界、多语言（Isabelle/Lean/Rocq）神经定理证明 benchmark，用工业级流水线（Why3/Frama-C）从 Linux/Contiki-OS 等真实项目抽取 600 条 VC，并揭示当前最强 LLM/证明器 pass@8 不足 12%、甚至打不过经典 hammer 的巨大差距。

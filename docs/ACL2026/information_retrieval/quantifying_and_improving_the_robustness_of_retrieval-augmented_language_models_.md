@@ -13,13 +13,17 @@ tags:
   - "SFT与DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying and Improving the Robustness of Retrieval-Augmented Language Models Against Spurious Features in Grounding Data
 
 **会议**: ACL2026  
 **arXiv**: [2503.05587](https://arxiv.org/abs/2503.05587)  
 **代码**: https://github.com/maybenotime/RAG-SpuriousFeatures  
 **领域**: 信息检索 / RAG鲁棒性  
-**关键词**: RAG, 虚假特征, 鲁棒性评估, 扰动基准, SFT与DPO
+**关键词**: RAG, 虚假特征, 鲁棒性评估, 扰动基准, SFT与DPO  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/](https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/)  
 
 ## 一句话总结
 本文提出 SURE 框架，系统评估 RAG 生成端对检索文档中风格、来源、逻辑、格式、元数据等语义无关虚假特征的敏感性，并用 SURE 生成的合成数据通过 SFT/DPO 显著提升 RALM 鲁棒性。

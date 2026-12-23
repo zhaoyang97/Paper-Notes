@@ -13,13 +13,17 @@ tags:
   - "自主系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection of Unknown Unknowns in Autonomous Systems
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GrsofC2FqF](https://openreview.net/forum?id=GrsofC2FqF)  
 **代码**: https://github.com/ImpactLabASU/U2Recognition  
 **领域**: 多变量时序异常检测 / 自主系统安全  
-**关键词**: 未知未知(U2)、零样本异常检测、稀疏动力学建模、共形推断、自主系统
+**关键词**: 未知未知(U2)、零样本异常检测、稀疏动力学建模、共形推断、自主系统  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/](https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/)  
 
 ## 一句话总结
 针对无人机/自动驾驶/自动给药等自主系统部署后才暴露的"未知未知"(unknown unknowns, U2)场景，本文指出这类风险**不会引起边缘分布漂移**、因此现有依赖"分布偏移"的多变量时序异常检测(MTAD)方法集体失效；作者提出 SPIE-AD，通过持续从信号中恢复底层稀疏动力学模型、再用共形推断判定模型是否偏离正常区间，实现真正零样本的 U2 检测，在 8 个 U2 基准与 6 个真实数据集上不靠任何作弊技巧就超过所有基线。

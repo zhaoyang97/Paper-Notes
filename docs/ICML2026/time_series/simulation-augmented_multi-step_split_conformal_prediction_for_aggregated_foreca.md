@@ -13,13 +13,17 @@ tags:
   - "同比增长率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulation-Augmented Multi-Step Split Conformal Prediction for Aggregated Forecasts
 
 **会议**: ICML2026  
 **arXiv**: [2606.16356](https://arxiv.org/abs/2606.16356)  
 **代码**: 待确认  
 **领域**: 时间序列 / 保形预测 / 不确定性量化  
-**关键词**: 保形预测, 聚合预测, 区块自助法, 多步预测区间, 同比增长率
+**关键词**: 保形预测, 聚合预测, 区块自助法, 多步预测区间, 同比增长率  
+**网页版**: [https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/](https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/)  
 
 ## 一句话总结
 针对"年度总量""同比增长率"这类聚合预测目标，本文提出 SA-MSCP——用扩展窗口交叉验证收集残差、再用区块自助法（block bootstrap）模拟大量未来路径，最后从聚合轨迹的经验分位数构造预测区间，在 M4 和一份私有数据上把聚合目标的经验覆盖率显著拉高（但区间也明显变宽）。

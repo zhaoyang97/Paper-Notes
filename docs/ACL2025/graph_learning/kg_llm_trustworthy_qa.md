@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study Over Open-ended Question Answering
 
 **会议**: ACL 2025  
 **arXiv**: [2410.08085](https://arxiv.org/abs/2410.08085)  
 **代码**: [https://github.com/Y-Sui/OKGQA](https://github.com/Y-Sui/OKGQA)  
 **领域**: 图学习  
-**关键词**: 知识图谱, 大语言模型幻觉, 开放域问答, 检索增强生成, 子图检索, benchmark
+**关键词**: 知识图谱, 大语言模型幻觉, 开放域问答, 检索增强生成, 子图检索, benchmark  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/](https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/)  
 
 ## 一句话总结
 

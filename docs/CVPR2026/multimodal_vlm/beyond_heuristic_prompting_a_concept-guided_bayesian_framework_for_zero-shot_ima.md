@@ -14,13 +14,17 @@ tags:
   - "鲁棒估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition
 
 **会议**: CVPR2026  
 **arXiv**: [2603.07911](https://arxiv.org/abs/2603.07911)  
 **代码**: [github.com/less-and-less-bugs/CGBC](https://github.com/less-and-less-bugs/CGBC)  
 **领域**: 多模态VLM  
-**关键词**: 零样本分类, CLIP, 贝叶斯推理, 概念引导, prompt工程, 鲁棒估计
+**关键词**: 零样本分类, CLIP, 贝叶斯推理, 概念引导, prompt工程, 鲁棒估计  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/)  
 
 ## 一句话总结
 将 VLM 零样本图像识别重构为贝叶斯框架，通过 LLM 驱动的多阶段概念合成流水线构建概念提案分布，并用自适应 soft-trim 似然函数抑制离群概念影响，在 11 个分类基准上优于 SOTA 方法。

@@ -12,12 +12,16 @@ tags:
   - "checkpoint 选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Learning Phases in Self-Supervised Learning via Critical Periods
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UxIRc97ecL](https://openreview.net/forum?id=UxIRc97ecL)  
 **领域**: 自监督学习 / 表示学习  
-**关键词**: 自监督学习, 临界期, Fisher 信息, 迁移性权衡, checkpoint 选择
+**关键词**: 自监督学习, 临界期, Fisher 信息, 迁移性权衡, checkpoint 选择  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/](https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/)  
 
 ## 一句话总结
 本文发现自监督预训练存在「迁移性权衡」——中间 checkpoint 的域外（OOD）泛化反而比最终 checkpoint 更强，并借「临界期（critical period）」这一生物/监督学习概念，用缺陷注入和 Fisher 信息两个探针刻画出 SSL 的塑性→巩固→过度专化三阶段，进而提出基于临界期闭合点的 checkpoint 选择与自蒸馏两个轻量策略来兼顾 ID 与 OOD 性能。

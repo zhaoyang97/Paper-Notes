@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Predictability of Reinforcement Learning Dynamics for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SdHmA6BYVJ](https://openreview.net/forum?id=SdHmA6BYVJ)  
 **代码**: https://github.com/caiyuchenustc/Alpha-RL  
 **领域**: LLM推理 / 强化学习 / 可解释性  
-**关键词**: RL训练动力学, 参数更新, 低秩结构, SVD, 训练加速
+**关键词**: RL训练动力学, 参数更新, 低秩结构, SVD, 训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/)  
 
 ## 一句话总结
 本文发现 LLM 在 RL 训练中的参数更新矩阵 $\Delta W$ 几乎被它的 Rank-1 子空间所主导（单一方向就能恢复 99% 以上的推理增益），且这个子空间随训练近似线性演化、可从早期 checkpoint 外推；据此提出免调参的加速框架 AlphaRL，用前 40% 训练步外推出最终更新，最高 2.5× 加速且保留 >96% 推理性能。

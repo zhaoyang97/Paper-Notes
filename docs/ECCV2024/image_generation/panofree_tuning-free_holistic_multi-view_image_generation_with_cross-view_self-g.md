@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoFree: Tuning-Free Holistic Multi-view Image Generation with Cross-view Self-Guidance
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.02157](https://arxiv.org/abs/2408.02157)  
 **代码**: 有 (项目页面)  
 **领域**: Image Generation  
-**关键词**: 全景生成, 多视图生成, 无微调, 跨视图自引导, 扩散模型
+**关键词**: 全景生成, 多视图生成, 无微调, 跨视图自引导, 扩散模型  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/](https://papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)  
 
 ## 一句话总结
 

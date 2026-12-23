@@ -13,13 +13,17 @@ tags:
   - "自适应路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consensus Entropy: Harnessing Multi-VLM Agreement for Self-Verifying and Self-Improving OCR
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Consensus_Entropy_Harnessing_Multi-VLM_Agreement_for_Self-Verifying_and_Self-Improving_OCR_CVPR_2026_paper.html)  
 **代码**: https://github.com/Aslanyulong/consensus-entropy  
 **领域**: 多模态VLM  
-**关键词**: OCR质量验证, 多模型共识, 熵, 无监督, 自适应路由
+**关键词**: OCR质量验证, 多模型共识, 熵, 无监督, 自适应路由  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/](https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/)  
 
 ## 一句话总结
 本文提出 Consensus Entropy（CE）——一个免训练、模型无关的指标，用"多个 VLM 对同一张图的 OCR 结果是否收敛"来无监督地判断输出可靠性，并基于它搭出 CE-OCR 框架（共识熵加权集成 + 熵阈值路由到更强模型重写），在 OCRBench 等数据集上把质量验证 F1 比 VLM-as-Judge 提升 42.1%、OCR 准确率提升 8.2% 且只路由 7.3% 样本。

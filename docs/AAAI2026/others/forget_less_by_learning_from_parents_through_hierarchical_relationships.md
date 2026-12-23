@@ -12,13 +12,17 @@ tags:
   - "概念学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget Less by Learning from Parents Through Hierarchical Relationships
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.01892](https://arxiv.org/abs/2601.01892)  
 **代码**: 无  
 **领域**: 持续学习 / 图像生成  
-**关键词**: 定制扩散模型, 灾难性遗忘, 双曲空间, 层次关系, 概念学习
+**关键词**: 定制扩散模型, 灾难性遗忘, 双曲空间, 层次关系, 概念学习  
+**网页版**: [https://papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/](https://papernotes.org/AAAI2026/others/forget_less_by_learning_from_parents_through_hierarchical_relationships/)  
 
 ## 一句话总结
 

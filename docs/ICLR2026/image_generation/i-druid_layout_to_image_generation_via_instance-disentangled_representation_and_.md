@@ -14,6 +14,9 @@ tags:
   - "MM-DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I-DRUID: Layout to Image Generation via Instance-Disentangled Representation and Unpaired Data
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 布局可控生成 (Layout-to-Image)  
 **关键词**: Layout-to-Image, 属性泄漏, 实例解耦, 强化学习, AI 反馈, MM-DiT  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/](https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/)  
 
 ## 一句话总结
 针对布局生成（L2I）的两大顽疾——注意力里实例特征纠缠导致的"属性泄漏"和成对数据不足导致的"跨场景泛化差"——I-DRUID 用一个**实例解耦模块 + 解耦约束**抽出干净的语义特征，再用一套**只靠 prompt、不要配对图像的强化学习**借 AI 反馈把模型适配到新场景，两者协同在 UNet 和 MM-DiT 架构上都拿到 SOTA。

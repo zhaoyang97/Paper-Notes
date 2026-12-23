@@ -13,13 +13,17 @@ tags:
   - "多智能体控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taylor Representations for Model-Free RL in Networked MDPs
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.05456](https://arxiv.org/abs/2610.05456)  
 **OpenReview**: [https://openreview.net/forum?id=XZVJs2x43N](https://openreview.net/forum?id=XZVJs2x43N)  
 **领域**: 强化学习  
-**关键词**: 网络化 MDP, 无模型强化学习, 泰勒表示, Actor-Critic, 多智能体控制
+**关键词**: 网络化 MDP, 无模型强化学习, 泰勒表示, Actor-Critic, 多智能体控制  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/](https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/)  
 
 ## 一句话总结
 本文证明了网络化 MDP 中局部 $Q$ 函数的泰勒导数系数会随图距离指数衰减，据此构建出仅依赖局部邻域与全局状态质心的无模型线性/神经泰勒评论家（LTC/NTC）及可扩展 Actor-Critic 算法，在不依赖转移模型先验的情况下在 LQR、隐藏模态切换 LQR 和非线性 Kuramoto 控制基准上追平或超越谱表示基线，并可线性扩展至 $N=1000$ 智能体。

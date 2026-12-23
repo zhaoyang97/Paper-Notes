@@ -13,13 +13,17 @@ tags:
   - "多层纹理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOATex: Geometry & Occlusion-Aware Texturing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.23051](https://arxiv.org/abs/2511.23051)  
 **代码**: 项目主页有展示，代码待确认  
 **领域**: 3D生成与编辑  
-**关键词**: 3D纹理生成, 遮挡感知, 扩散模型, UV纹理融合, 多层纹理
+**关键词**: 3D纹理生成, 遮挡感知, 扩散模型, UV纹理融合, 多层纹理  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/](https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/)  
 
 ## 一句话总结
 GOATex 提出首个遮挡感知的 3D 网格纹理生成框架，通过基于光线投射的 hit level 分层机制将网格分解为由外到内的可见性层，配合法线翻转和残差面聚类的两阶段可见性控制策略以及基于可见性权重的 UV 空间融合，实现了对外表面和被遮挡内表面的高质量纹理生成。

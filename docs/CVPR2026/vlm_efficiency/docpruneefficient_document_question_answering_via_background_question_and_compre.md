@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocPrune: Efficient Document Question Answering via Background, Question, and Comprehension-aware Token Pruning
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.22281](https://arxiv.org/abs/2604.22281)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 文档理解 / 视觉token剪枝  
-**关键词**: 文档VQA, 训练-free token剪枝, 长文档理解, RAG, 推理加速
+**关键词**: 文档VQA, 训练-free token剪枝, 长文档理解, RAG, 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/](https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/)  
 
 ## 一句话总结
 DocPrune 针对"文档图像里大片背景 + 稀疏证据"的结构特性，提出一个免训练、渐进式的三阶段视觉 token 剪枝框架（去背景 → 去问题无关区域 → 按模型理解度自适应剪枝），在 M3DocRAG 上把编码器/解码器吞吐分别提升 3.0× / 3.3× 的同时 F1 还涨 1.0。

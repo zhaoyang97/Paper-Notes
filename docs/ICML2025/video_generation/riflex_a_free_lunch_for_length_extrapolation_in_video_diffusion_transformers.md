@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIFLEx: A Free Lunch for Length Extrapolation in Video Diffusion Transformers
 
 **会议**: ICML 2025  
 **arXiv**: [2502.15894](https://arxiv.org/abs/2502.15894)  
 **代码**: [riflex-video.github.io](https://riflex-video.github.io/)  
 **领域**: 视频生成 / 长度外推  
-**关键词**: 视频扩散Transformer, RoPE, 频率分析, 长度外推, training-free
+**关键词**: 视频扩散Transformer, RoPE, 频率分析, 长度外推, training-free  
+**网页版**: [https://papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/](https://papernotes.org/ICML2025/video_generation/riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/)  
 
 ## 一句话总结
 通过系统分析RoPE位置编码中各频率分量的角色，发现存在一个"固有频率"主导外推时的时间重复行为，提出仅降低该频率使其在外推后保持单周期的最小化方案RIFLEx，在CogVideoX-5B和HunyuanVideo上实现无训练2×高质量视频外推。

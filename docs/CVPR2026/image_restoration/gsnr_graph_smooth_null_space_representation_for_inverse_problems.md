@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSNR: Graph Smooth Null-Space Representation for Inverse Problems
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20328](https://arxiv.org/abs/2602.20328)  
 **代码**: 无  
 **领域**: 图像修复 / 逆问题  
-**关键词**: 逆问题, 零空间表示, 图平滑, 谱图理论, 即插即用
+**关键词**: 逆问题, 零空间表示, 图平滑, 谱图理论, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/)  
 
 ## 一句话总结
 

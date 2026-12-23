@@ -13,13 +13,17 @@ tags:
   - "一般函数逼近"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actor-Critics Can Achieve Optimal Sample Efficiency
 
 **会议**: ICML 2025  
 **arXiv**: [2505.03710](https://arxiv.org/abs/2505.03710)  
 **代码**: 无  
 **领域**: 强化学习理论  
-**关键词**: Actor-Critic, 样本复杂度, Bellman Eluder维度, 混合RL, 一般函数逼近
+**关键词**: Actor-Critic, 样本复杂度, Bellman Eluder维度, 混合RL, 一般函数逼近  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/](https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/)  
 
 ## 一句话总结
 

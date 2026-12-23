@@ -13,13 +13,17 @@ tags:
   - "级联解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-Form Spatio-Temporal Video Grounding
 
 **会议**: ECCV 2026  
 **arXiv**: [2602.23294](https://arxiv.org/abs/2602.23294)  
 **代码**: [https://github.com/HengLan/ART-STVG](https://github.com/HengLan/ART-STVG)  
 **领域**: 视频理解  
-**关键词**: 时空视频定位, 长视频理解, 自回归Transformer, 记忆选择, 级联解码
+**关键词**: 时空视频定位, 长视频理解, 自回归Transformer, 记忆选择, 级联解码  
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/](https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/)  
 
 ## 一句话总结
 本文定义并首次探索长视频时空定位（LF-STVG）问题，提出 ART-STVG——一种记忆增强的自回归Transformer架构，将视频视为流式输入逐帧处理，通过空间/时间记忆库加选择性检索策略和级联时空解码设计，在不依赖额外长视频训练数据的前提下，在 1-5 分钟级别的长视频定位任务上大幅超越现有方法。

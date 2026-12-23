@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeScene: Mixed Graph Diffusion for 3D Scene Synthesis from Free Prompts
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.02781](https://arxiv.org/abs/2506.02781)  
 **代码**: [https://cangmushui.github.io/FreeScene-io/](https://cangmushui.github.io/FreeScene-io/) (项目页)  
 **领域**: 3D生成与编辑  
-**关键词**: 室内场景合成, 图扩散模型, 场景图, VLM, 可控生成
+**关键词**: 室内场景合成, 图扩散模型, 场景图, VLM, 可控生成  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/](https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/)  
 
 ## 一句话总结
 FreeScene 提出了一个用户友好的室内场景合成框架，通过 VLM 驱动的 Graph Designer 将自由形式的文本/图像输入转化为场景图，再用 Mixed Graph Diffusion Transformer (MG-DiT) 在混合连续-离散空间上进行图感知去噪，统一支持 text-to-scene、graph-to-scene 等多种任务，在生成质量和可控性上均超越现有方法。

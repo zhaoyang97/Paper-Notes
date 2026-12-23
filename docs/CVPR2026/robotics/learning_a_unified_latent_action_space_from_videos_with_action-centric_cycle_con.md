@@ -13,6 +13,9 @@ tags:
   - "跨本体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Unified Latent Action Space from Videos with Action-centric Cycle Consistency
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能  
 **关键词**: 潜在动作, 视频预训练, 循环一致性, VLA, 跨本体  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/](https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/)  
 
 ## 一句话总结
 提出 CycleMimic，用"动作中心循环一致性（AC3）"约束从无标注视频里学习潜在动作 tokenizer——靠"采样潜在动作→生成未来帧→再从原帧和生成帧预测回该动作"的闭环，逼出语义一致且跨本体统一的潜在动作空间，在 LIBERO 上比 OpenVLA 提升 20.1%、CALVIN 平均完成任务数从 3.27 升到 3.93。

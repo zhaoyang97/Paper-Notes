@@ -13,6 +13,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RotVLA: Rotational Latent Action for Vision-Language-Action Model
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://qiweili00.github.io/rotvla-page/](https://qiweili00.github.io/rotvla-page/)  
 **领域**: 机器人/具身智能  
 **关键词**: 视觉语言动作模型, 潜在动作模型, 连续旋转群, 流匹配, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/](https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/)  
 
 ## 一句话总结
 RotVLA 构建了基于连续旋转群 $\mathrm{SO}(n)$ 的潜在动作表示与三帧动力学一致性目标，并将其作为高层规划器融入统一的流匹配动作专家中，以 1.7B 参数在 LIBERO 与双臂仿真及真机操作任务上刷新最优表现。

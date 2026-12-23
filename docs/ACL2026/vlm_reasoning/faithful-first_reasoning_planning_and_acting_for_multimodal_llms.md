@@ -13,13 +13,17 @@ tags:
   - "逐步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful-First Reasoning, Planning, and Acting for Multimodal LLMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.08409](https://arxiv.org/abs/2511.08409)  
 **代码**: [GitHub](https://github.com/lijunxian111/Faithful-First-RPA)  
 **领域**: 多模态 VLM / 推理忠实性  
-**关键词**: 感知忠实性, 推理规划与执行, 多模态幻觉, 视觉证据验证, 逐步推理
+**关键词**: 感知忠实性, 推理规划与执行, 多模态幻觉, 视觉证据验证, 逐步推理  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/](https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/)  
 
 ## 一句话总结
 

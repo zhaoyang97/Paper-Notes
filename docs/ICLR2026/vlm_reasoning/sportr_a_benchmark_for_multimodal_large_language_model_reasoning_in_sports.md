@@ -13,13 +13,17 @@ tags:
   - "跨模态泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPCGB402ff](https://openreview.net/forum?id=cPCGB402ff)  
 **代码**: https://github.com/chili-lab/SportR  
 **领域**: 多模态VLM / LLM推理 / 评测基准  
-**关键词**: 体育理解、规则推理、视觉定位、思维链标注、跨模态泛化
+**关键词**: 体育理解、规则推理、视觉定位、思维链标注、跨模态泛化  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/](https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/)  
 
 ## 一句话总结
 SportR 是首个面向"体育规则推理"的多运动大规模多模态基准：用 4,789 张图 + 2,052 段视频、覆盖 5 项球类运动的 50 类犯规与 12 类战术，配上 6,841 条**纯人工撰写**的思维链（CoT）和精确边界框标注，按"从识别犯规到预测判罚到定位证据"的递进 QA 层级评测 MLLM，结果显示即便 GPT-5 也只能拿到很低的分数，视觉定位 IoU 普遍 <7%。

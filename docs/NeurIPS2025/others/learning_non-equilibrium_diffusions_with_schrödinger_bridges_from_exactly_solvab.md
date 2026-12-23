@@ -12,13 +12,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning non-equilibrium diffusions with Schrödinger bridges: from exactly solvable to simulation-free
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16644](https://arxiv.org/abs/2505.16644)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Schrödinger桥, 非平衡扩散, Ornstein-Uhlenbeck过程, Flow Matching, 最优传输
+**关键词**: Schrödinger桥, 非平衡扩散, Ornstein-Uhlenbeck过程, Flow Matching, 最优传输  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/](https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFAct: Empowering Multimodal Web Agents with Visual and Context Focusing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ReFAct_Empowering_Multimodal_Web_Agents_with_Visual_and_Context_Focusing_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: Agent  
-**关键词**: 多模态网页智能体, 视觉聚焦, Grounding, 外部记忆, GRPO
+**关键词**: 多模态网页智能体, 视觉聚焦, Grounding, 外部记忆, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/](https://papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/)  
 
 ## 一句话总结
 ReFAct 让多模态网页搜索 agent 学会**主动管理跨模态上下文**：用 Grounding 工具裁出高相关图像区域去对抗"视觉噪声"、用 Defocus/Refocus 外部记忆操作压缩并按需取回长文本去对抗"检索噪声"，再配上专为高噪声场景构建的 GroundedVQA 数据集做 GRPO 强化学习，训出的 ReFAct-7B 在高噪声基准上显著超过同量级 RL 智能体。

@@ -13,13 +13,17 @@ tags:
   - "参考模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ssToken: Self-modulated and Semantic-aware Token Selection for LLM Fine-tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wZ4UoRKDNa](https://openreview.net/forum?id=wZ4UoRKDNa)  
 **代码**: https://github.com/jianke0604/ssToken  
 **领域**: LLM 数据选择 / 监督微调 / Token 级筛选  
-**关键词**: token 级数据选择, SFT, 自调制, 注意力语义, 参考模型
+**关键词**: token 级数据选择, SFT, 自调制, 注意力语义, 参考模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/)  
 
 ## 一句话总结
 ssToken 在 LLM 监督微调中做 token 级数据筛选：用模型自己的历史 checkpoint 替代外部参考模型算「回顾式超额损失」（自调制信号），再叠加一个基于注意力的语义重要性指标，两路正交信号加权融合后只对 top-ρ 的 token 计损失，在 3B–14B 模型上比全量微调最高提升 4.3%、比已有 token 选择方法最高提升 2.8%，且几乎不增加训练开销。

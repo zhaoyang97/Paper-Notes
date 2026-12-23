@@ -13,13 +13,17 @@ tags:
   - "散斑保留"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anatomy-aware Representation Learning for Medical Ultrasound
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5ThIWuDkEf](https://openreview.net/forum?id=5ThIWuDkEf)  
 **代码**: 待确认  
 **领域**: 医学图像 / 自监督学习 / 超声  
-**关键词**: 医学超声、自监督表示学习、解剖感知、可变形 Transformer、散斑保留
+**关键词**: 医学超声、自监督表示学习、解剖感知、可变形 Transformer、散斑保留  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/](https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/)  
 
 ## 一句话总结
 针对医学超声「散斑纹理重、灰度色彩单一、特征因器官而异」三大特性，本文构建了一个 520 万张图的大规模超声数据集，并提出解剖感知的 A-ViT（核心是「解剖条件可变形 Transformer」ACDT）配合「掩码重建 + 对抗 + 自蒸馏」三重自监督目标，在乳腺/甲状腺/胆囊/新冠肺/心脏等多种超声诊断任务上显著超过通用与医学领域的 SSL 基线。

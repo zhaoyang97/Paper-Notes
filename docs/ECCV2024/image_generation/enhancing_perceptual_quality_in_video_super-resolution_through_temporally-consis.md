@@ -13,13 +13,17 @@ tags:
   - "纹理引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Perceptual Quality in Video Super-Resolution through Temporally-Consistent Detail Synthesis using Diffusion Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.15908](https://arxiv.org/abs/2311.15908)  
 **代码**: [GitHub](https://github.com/claudiom4sir/StableVSR)  
 **领域**: 图像生成  
-**关键词**: 视频超分辨率, 扩散模型, 时间一致性, 感知质量, 纹理引导
+**关键词**: 视频超分辨率, 扩散模型, 时间一致性, 感知质量, 纹理引导  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/](https://papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)  
 
 ## 一句话总结
 

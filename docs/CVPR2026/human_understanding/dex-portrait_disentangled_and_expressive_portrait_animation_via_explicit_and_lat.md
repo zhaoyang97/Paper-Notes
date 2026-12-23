@@ -13,13 +13,17 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeX-Portrait: Disentangled and Expressive Portrait Animation via Explicit and Latent Motion Representations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_DeX-Portrait_Disentangled_and_Expressive_Portrait_Animation_via_Explicit_and_Latent_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://syx132.github.io/DeX-Portrait/)（代码状态待确认）  
 **领域**: 人体理解 / 肖像动画  
-**关键词**: 肖像动画, 姿态-表情解耦, 扩散模型, 显式运动表示, Classifier-Free Guidance
+**关键词**: 肖像动画, 姿态-表情解耦, 扩散模型, 显式运动表示, Classifier-Free Guidance  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/](https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/)  
 
 ## 一句话总结
 用「显式全局变换表示头部姿态 + 隐式 latent code 表示面部表情」的混合运动表示，配合双分支姿态注入与渐进式混合 CFG，让单图肖像动画首次做到姿态与表情**高保真解耦控制**，支持只改姿态或只改表情的精细编辑。

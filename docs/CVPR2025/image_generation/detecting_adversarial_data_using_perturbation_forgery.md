@@ -13,13 +13,17 @@ tags:
   - "泛化检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Adversarial Data Using Perturbation Forgery
 
 **会议**: CVPR 2025  
 **arXiv**: [2405.16226](https://arxiv.org/abs/2405.16226)  
 **代码**: [https://github.com/cc13qq/PFD](https://github.com/cc13qq/PFD)  
 **领域**: 图像生成  
-**关键词**: 对抗检测、扰动伪造、噪声分布、开覆盖、泛化检测
+**关键词**: 对抗检测、扰动伪造、噪声分布、开覆盖、泛化检测  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/](https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/)  
 
 ## 一句话总结
 通过建模对抗噪声的高斯分布并证明其近邻性，提出 Perturbation Forgery 方法在训练时持续扰动噪声分布形成开覆盖，配合稀疏掩码生成伪对抗数据训练二分类器，仅需 FGSM 一种攻击的噪声分布就能泛化检测梯度、GAN、扩散和物理等各类未见攻击，AUROC 达 0.99+ 且推理开销极低。

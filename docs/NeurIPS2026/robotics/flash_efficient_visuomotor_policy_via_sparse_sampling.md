@@ -11,6 +11,9 @@ tags:
   - 机器人控制
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLASH: Efficient Visuomotor Policy via Sparse Sampling
 
 **会议**: NeurIPS 2026  
@@ -18,7 +21,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.15492](https://arxiv.org/abs/2605.15492)  
 **项目主页**: [https://b1ue-jay.github.io/FLASH](https://b1ue-jay.github.io/FLASH)  
 **领域**: 机器人  
-**关键词**: 视觉运动策略, 勒让德多项式, 稀疏采样, 历史锚定流匹配, 力矩前馈控制
+**关键词**: 视觉运动策略, 勒让德多项式, 稀疏采样, 历史锚定流匹配, 力矩前馈控制  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/](https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/)  
 
 ## 一句话总结
 FLASH 将机器人动作轨迹重构为紧凑的勒让德多项式系数空间，利用时间稀疏采样大幅扩展预测视界，并以历史多项式为先验实现极速单步 Flow Matching，同时通过多项式解析微分直接输出平滑速度前馈信号以大幅降低底层力矩跟踪误差。

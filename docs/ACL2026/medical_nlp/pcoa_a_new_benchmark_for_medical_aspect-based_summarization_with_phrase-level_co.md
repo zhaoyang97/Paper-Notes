@@ -13,13 +13,17 @@ tags:
   - "LLM评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCoA: A New Benchmark for Medical Aspect-Based Summarization With Phrase-Level Context Attribution
 
 **会议**: ACL2026  
 **arXiv**: [2601.03418](https://arxiv.org/abs/2601.03418)  
 **代码**: https://github.com/chubohao/PCoA  
 **领域**: 医学NLP / 医学摘要 / 可溯源生成  
-**关键词**: 医学方面摘要, 短语级归因, RCT摘要, 可验证摘要, LLM评测
+**关键词**: 医学方面摘要, 短语级归因, RCT摘要, 可验证摘要, LLM评测  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/](https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/)  
 
 ## 一句话总结
 PCoA 构建了一个面向随机对照试验摘要的医学方面级摘要基准，把每条方面摘要同时对齐到支撑句子和贡献短语，并用 claim、citation、phrase 三层指标系统评测 LLM 在可验证医学摘要上的能力。

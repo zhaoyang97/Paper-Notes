@@ -13,13 +13,17 @@ tags:
   - "streaming VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Vision-Language Models Answer Face to Face Questions in the Real-World?
 
 **会议**: ICLR2026  
 **arXiv**: [2503.19356](https://arxiv.org/abs/2503.19356)  
 **代码**: [https://www.qualcomm.com/developer/software/qualcomm-interactive-video-dataset-qivd](https://www.qualcomm.com/developer/software/qualcomm-interactive-video-dataset-qivd)  
 **领域**: 多模态VLM  
-**关键词**: situated understanding, real-time interaction, video QA, multimodal benchmark, streaming VLM
+**关键词**: situated understanding, real-time interaction, video QA, multimodal benchmark, streaming VLM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/](https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/)  
 
 ## 一句话总结
 提出 QIVD（Qualcomm Interactive Video Dataset），一个面对面实时问答 benchmark（2900 个视频+音频+时间戳标注），揭示现有 VLM 在实时情境理解上远落后人类（最佳模型 60% vs 人类 87%），主要瓶颈在指代消歧、回答时机判断和情境常识，微调可显著缩小差距。

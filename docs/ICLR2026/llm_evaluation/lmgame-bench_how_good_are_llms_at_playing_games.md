@@ -13,6 +13,9 @@ tags:
   - "能力解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LMGame-Bench: How Good are LLMs at Playing Games?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测 / 游戏智能体基准  
 **关键词**: 游戏基准, LLM/VLM 评测, 智能体脚手架, 数据污染, 能力解耦  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/](https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/)  
 
 ## 一句话总结
 LMGame-Bench 用统一 Gym 风格 API 把 6 款经典游戏做成一个**可插拔模块化**的评测基准，通过感知/记忆/推理三类脚手架（harness）按需开关来**单独探测**视觉感知、长程规划、反思等能力，并配套数据污染检测与提示词标准化，让 13 个前沿模型在不饱和的前提下被清晰区分。

@@ -13,13 +13,17 @@ tags:
   - "备用回路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pathways of Visual Information Flow in Vision-Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.03358](https://arxiv.org/abs/2607.03358)  
 **代码**: [https://github.com/israfelsr/vlm-pathways](https://github.com/israfelsr/vlm-pathways)  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 机制可解释性, 因果修补, 信息流路径, 备用回路
+**关键词**: 视觉语言模型, 机制可解释性, 因果修补, 信息流路径, 备用回路  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/)  
 
 ## 一句话总结
 通过因果干预与注意力敲除分析，揭示视觉语言模型中并存的“直接读取”与“文本中介”两条视觉信息流路径，证明路径选择由任务与数据分布调控，且文本中介可在直接路径受阻时作为弹性备用回路。

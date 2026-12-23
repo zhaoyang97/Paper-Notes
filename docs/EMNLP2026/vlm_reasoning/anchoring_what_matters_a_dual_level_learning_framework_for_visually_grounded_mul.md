@@ -13,13 +13,17 @@ tags:
   - "优势分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1051/](https://aclanthology.org/2026.emnlp-main.1051/)  
 **代码**: [https://github.com/simon-sxx/PIVOT](https://github.com/simon-sxx/PIVOT)  
 **领域**: VLM Reasoning  
-**关键词**: 强化学习; 多模态推理; RLVR; 经验回放; 优势分配
+**关键词**: 强化学习; 多模态推理; RLVR; 经验回放; 优势分配  
+**网页版**: [https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/](https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/)  
 
 ## 一句话总结
 针对多模态可验证强化学习（RLVR）中轨迹被单次抛弃及标量优势均匀分配导致视觉信号稀释的问题，本文提出双层学习框架 PIVOT，在轨迹级利用自校准经验回放作为参考锚点，在 token 级结合局部反事实支持度与熵门控未来影响力调制优势分配，显著提升了大视觉语言模型的视觉扎根推理能力。

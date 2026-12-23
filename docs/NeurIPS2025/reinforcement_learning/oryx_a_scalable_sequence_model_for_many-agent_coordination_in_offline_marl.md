@@ -13,13 +13,17 @@ tags:
   - "Retention机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22151](https://arxiv.org/abs/2505.22151)  
 **代码**: [https://github.com/instadeepai/og-marl](https://github.com/instadeepai/og-marl)  
 **领域**: 强化学习  
-**关键词**: 离线多智能体强化学习, 序列建模, 自回归策略, 多智能体协调, Retention机制
+**关键词**: 离线多智能体强化学习, 序列建模, 自回归策略, 多智能体协调, Retention机制  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/](https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/)  
 
 ## 一句话总结
 本文提出 Oryx，一种面向离线合作 MARL 的可扩展序列模型算法，将基于 Retention 的 Sable 架构与自回归形式的 ICQ 离线正则化结合，通过双解码器输出策略和 Q 值并利用反事实优势估计，在 65 个数据集上超过 80% 达到 SOTA，并展示了在 50 智能体规模下的稳健扩展能力。

@@ -12,13 +12,17 @@ tags:
   - "局部化微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning Done Right in Model Editing
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.22072](https://arxiv.org/abs/2509.22072)  
 **代码**: [https://github.com/ICT-STAR/LocFT](https://github.com/ICT-STAR/LocFT)  
 **领域**: LLM 其他  
-**关键词**: Model Editing, Fine-tuning, 知识编辑, 灾难性遗忘, 局部化微调
+**关键词**: Model Editing, Fine-tuning, 知识编辑, 灾难性遗忘, 局部化微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/](https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/)  
 
 ## 一句话总结
 揭示模型编辑中 fine-tuning 被低估的根因是错误的训练 pipeline（深度优先逐样本优化），修正为标准的广度优先 mini-batch 训练后，配合局部化参数调优形成 LocFT-BF，首次支持 10 万次连续编辑和 72B 模型规模。

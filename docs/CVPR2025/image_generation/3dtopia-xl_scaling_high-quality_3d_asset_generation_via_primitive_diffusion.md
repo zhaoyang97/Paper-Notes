@@ -13,13 +13,17 @@ tags:
   - "纹理网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DTopia-XL: Scaling High-Quality 3D Asset Generation via Primitive Diffusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.12957](https://arxiv.org/abs/2409.12957)  
 **代码**: [https://github.com/3DTopia/3DTopia-XL](https://github.com/3DTopia/3DTopia-XL)  
 **领域**: 3D生成 / 图像生成  
-**关键词**: 3D生成, PBR材质, 原语表示, 扩散Transformer, 纹理网格
+**关键词**: 3D生成, PBR材质, 原语表示, 扩散Transformer, 纹理网格  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/](https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/)  
 
 ## 一句话总结
 提出基于新型原语表示PrimX和Diffusion Transformer的原生3D生成模型3DTopia-XL，能从文本或图像输入生成带有高分辨率几何、纹理和PBR材质的高质量3D资产，在质量和效率上显著超越现有方法。

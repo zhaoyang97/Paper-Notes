@@ -13,12 +13,16 @@ tags:
   - "视觉重定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HopChain: Multi-Hop Data Synthesis for Generalizable Vision-Language Reasoning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17024](https://arxiv.org/abs/2603.17024)  
 **领域**: VLM Reasoning  
-**关键词**: 视觉语言推理, 多跳数据合成, 可验证奖励强化学习, 长思维链, 视觉重定位
+**关键词**: 视觉语言推理, 多跳数据合成, 可验证奖励强化学习, 长思维链, 视觉重定位  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/)  
 
 ## 一句话总结
 本文提出 HopChain，一个针对视觉语言模型强化学习的可扩展多跳数据合成框架，通过将单目标属性与跨目标关系严密串联成依赖链并输出确定数值，迫使长思维链推理在每一步持续进行视觉重定位，在 24 个跨领域基准上全面提升泛化能力。

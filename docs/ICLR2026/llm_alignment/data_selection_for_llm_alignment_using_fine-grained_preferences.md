@@ -13,13 +13,17 @@ tags:
   - "偏好冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Selection for LLM Alignment Using Fine-Grained Preferences
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nRS87hbAqU](https://openreview.net/forum?id=nRS87hbAqU)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / LLM对齐  
-**关键词**: 细粒度偏好, 数据选择, 偏好散度, DPO, 偏好冲突
+**关键词**: 细粒度偏好, 数据选择, 偏好散度, DPO, 偏好冲突  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/](https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/)  
 
 ## 一句话总结
 针对"把多个细粒度（aspect-specific）偏好聚合后训练 DPO 会被偏好冲突拖垮"的问题，本文提出偏好散度（Preference Divergence, PD）来量化某条样本与其它偏好的冲突程度，并证明"只挑 PD 最负的那部分样本做标准 DPO"具有损失上下界最优性——结果在 UltraFeedback / HelpSteer 上只用 30% 数据就稳定超过全量对齐。

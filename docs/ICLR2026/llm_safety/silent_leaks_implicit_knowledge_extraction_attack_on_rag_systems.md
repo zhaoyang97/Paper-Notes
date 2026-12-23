@@ -13,12 +13,16 @@ tags:
   - "黑盒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems through Benign Queries
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zfVICPB5Sv](https://openreview.net/forum?id=zfVICPB5Sv)  
 **领域**: AI安全 / RAG / 知识抽取攻击  
-**关键词**: RAG, 知识抽取, 锚点概念, 隐蔽攻击, 黑盒
+**关键词**: RAG, 知识抽取, 锚点概念, 隐蔽攻击, 黑盒  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/](https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/)  
 
 ## 一句话总结
 本文提出 IKEA（Implicit Knowledge Extraction Attack），用一批看起来完全正常的良性查询，借助「锚点概念」+ 经验反思采样 + 信任域定向变异两套机制，在黑盒、带输入/输出防御的 RAG 系统上隐蔽地把内部知识库「问」出来，抽取效率比基线高 80%+、成功率高 90%+，且基于抽取知识重建的替身 RAG 性能逼近原系统。

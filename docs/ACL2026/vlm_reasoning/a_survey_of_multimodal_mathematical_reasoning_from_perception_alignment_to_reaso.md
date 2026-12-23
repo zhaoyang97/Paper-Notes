@@ -13,13 +13,17 @@ tags:
   - "executable intermediate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Multimodal Mathematical Reasoning: From Perception, Alignment to Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2603.08291](https://arxiv.org/abs/2603.08291)  
 **代码**: Awesome Multimodal Mathematical Reasoning（GitHub 仓库，论文中给出链接）  
 **领域**: 多模态 VLM / 多模态数学推理 / 综述  
-**关键词**: PAR 框架, APE 评估, 几何推理, 图表/表格推理, executable intermediate
+**关键词**: PAR 框架, APE 评估, 几何推理, 图表/表格推理, executable intermediate  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/](https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/)  
 
 ## 一句话总结
 本综述提出 Perception–Alignment–Reasoning (PAR) 过程框架 + Answer–Process–Executable (APE) 评估框架两个互补视角，系统地组织几何/图表表格/视觉应用题三大任务族，把现有方法和 benchmark 都映射到这两个十字坐标上，是首篇 process-centric 多模态数学推理综述。

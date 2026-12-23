@@ -13,13 +13,17 @@ tags:
   - "ASR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Transcription: Unified Audio Schema for Perception-Aware AudioLLMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12506](https://arxiv.org/abs/2604.12506)  
 **代码**: [GitHub](https://github.com/Tencent/Unified_Audio_Schema)  
 **领域**: 语音处理  
-**关键词**: 音频大语言模型, 感知增强, 统一音频模式, 副语言信息, ASR
+**关键词**: 音频大语言模型, 感知增强, 统一音频模式, 副语言信息, ASR  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/](https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/)  
 
 ## 一句话总结
 揭示当前 AudioLLM 的感知弱点源于 ASR 中心的训练范式（系统性抑制副语言和非语言信息），提出 Unified Audio Schema（UAS）将音频信息结构化为转录、副语言和非语言事件三个维度的 JSON 格式，在 MMSU 基准上感知精度提升 10.9% 同时保持推理能力。

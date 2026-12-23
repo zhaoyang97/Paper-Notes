@@ -12,13 +12,17 @@ tags:
   - "教育技术"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Qayyem: A Real-time Platform for Scoring Proficiency of Arabic Essays
 
 **会议**: ACL 2026  
 **arXiv**: [2603.01009](https://arxiv.org/abs/2603.01009)  
 **代码**: [https://qayyem.qu.edu.qa/](https://qayyem.qu.edu.qa/)  
 **领域**: 其他  
-**关键词**: 自动作文评分, 阿拉伯语NLP, 多维度评分, 跨题目泛化, 教育技术
+**关键词**: 自动作文评分, 阿拉伯语NLP, 多维度评分, 跨题目泛化, 教育技术  
+**网页版**: [https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/](https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/)  
 
 ## 一句话总结
 Qayyem 是首个支持跨题目（cross-prompt）多维度（multi-trait）阿拉伯语自动作文评分的 Web 平台，集成了从特征工程到 SOTA 神经模型的多种评分方案，支持端到端的学术写作评估工作流。

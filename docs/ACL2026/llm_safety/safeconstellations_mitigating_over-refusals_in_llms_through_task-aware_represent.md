@@ -13,13 +13,17 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering
 
 **会议**: ACL2026  
 **arXiv**: [2508.11290](https://arxiv.org/abs/2508.11290)  
 **代码**: https://github.com/Sakonii/SafeConstellations/  
 **领域**: 可解释性 / LLM 安全 / 表示干预  
-**关键词**: 过度拒答、任务感知 steering、表示轨迹、安全对齐、推理时干预
+**关键词**: 过度拒答、任务感知 steering、表示轨迹、安全对齐、推理时干预  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/](https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/)  
 
 ## 一句话总结
 SafeConstellations 发现 LLM 的中后层表示会按任务形成稳定的“星座轨迹”，并在高置信 benign 任务上把表示从拒答轨迹轻量推向非拒答轨迹，从而显著降低过度拒答且基本不损害通用能力。

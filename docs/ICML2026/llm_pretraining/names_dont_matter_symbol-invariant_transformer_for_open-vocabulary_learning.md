@@ -13,13 +13,17 @@ tags:
   - "LTL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Names Don't Matter: Symbol-Invariant Transformer for Open-Vocabulary Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2601.23169](https://arxiv.org/abs/2601.23169)  
 **代码**: https://bu-depend-lab.github.io/Symbol-Invariant-Transformer/ (项目页)  
 **领域**: LLM 预训练 / Transformer 架构 / 符号推理 / 开放词表  
-**关键词**: 符号不变性、alpha 等价、并行嵌入流、开放词表泛化、LTL
+**关键词**: 符号不变性、alpha 等价、并行嵌入流、开放词表泛化、LTL  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/](https://papernotes.org/ICML2026/llm_pretraining/names_dont_matter_symbol-invariant_transformer_for_open-vocabulary_learning/)  
 
 ## 一句话总结
 作者把 Transformer 改成"对每个可互换符号开一条共享权重的并行嵌入流 + 跨流聚合注意力"的结构，从架构层面保证对变量重命名（alpha 等价）的输出完全不变，并且允许测试期向词表里塞训练时没见过的新符号，在命题逻辑与 LTL 见证生成任务上超过同类基线甚至 GPT-5.2。

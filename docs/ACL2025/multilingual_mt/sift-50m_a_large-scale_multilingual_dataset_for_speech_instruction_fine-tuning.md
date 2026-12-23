@@ -13,13 +13,17 @@ tags:
   - "数据构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIFT-50M: A Large-Scale Multilingual Dataset for Speech Instruction Fine-Tuning
 
 **会议**: ACL 2025  
 **arXiv**: [2504.09081](https://arxiv.org/abs/2504.09081)  
 **代码**: 无  
 **领域**: 多语言翻译  
-**关键词**: 语音指令微调、多语言数据集、语音文本LLM、指令跟随、数据构建
+**关键词**: 语音指令微调、多语言数据集、语音文本LLM、指令跟随、数据构建  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/](https://papernotes.org/ACL2025/multilingual_mt/sift-50m_a_large-scale_multilingual_dataset_for_speech_instruction_fine-tuning/)  
 
 ## 一句话总结
 

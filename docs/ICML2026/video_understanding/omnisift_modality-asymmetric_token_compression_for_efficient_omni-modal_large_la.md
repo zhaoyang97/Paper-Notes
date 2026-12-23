@@ -13,13 +13,17 @@ tags:
   - "视觉引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSIFT: Modality-Asymmetric Token Compression for Efficient Omni-modal Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04804](https://arxiv.org/abs/2602.04804)  
 **代码**: https://github.com/dingyue772/OmniSIFT  
 **领域**: 多模态 VLM / 视频理解 / 模型压缩  
-**关键词**: Omni-LLM、Token 压缩、视频-音频理解、时空剪枝、视觉引导
+**关键词**: Omni-LLM、Token 压缩、视频-音频理解、时空剪枝、视觉引导  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/](https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/)  
 
 ## 一句话总结
 本文指出现有 Omni-LLM token 压缩方法对音频和视频"对称"处理是次优的，提出 OmniSIFT——先用时空显著性剪掉视频冗余得到"视觉锚点"，再用这些锚点引导音频选择的两阶段非对称压缩框架，仅引入 4.85M 额外参数就在 Qwen2.5-Omni-7B 上保留 25% token 时一致超过现有压缩基线甚至原模型。

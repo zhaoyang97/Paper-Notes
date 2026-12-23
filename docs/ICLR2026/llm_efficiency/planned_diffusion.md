@@ -13,6 +13,9 @@ tags:
   - "质量-延迟权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planned Diffusion
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM效率 / 文本生成 / 扩散模型  
 **关键词**: 离散扩散语言模型, 并行生成, 去噪顺序, 语义并行, 质量-延迟权衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/](https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/)  
 
 ## 一句话总结
 让同一个模型先用自回归方式生成一份"规划"把回答切成若干语义独立的块、再对所有块并行扩散去噪，从而由模型自己决定去噪顺序，在 AlpacaEval 上相对自回归取得 1.27×～1.81× 加速、胜率仅掉 0.87%～5.4%，刷新了离散扩散并行生成的质量-延迟帕累托前沿。

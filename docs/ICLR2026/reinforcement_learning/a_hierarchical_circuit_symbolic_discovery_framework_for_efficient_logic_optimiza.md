@@ -13,13 +13,17 @@ tags:
   - "图神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YaXSEbRrHP](https://openreview.net/forum?id=YaXSEbRrHP)  
 **代码**: https://github.com/MIRALab-USTC/HIS  
 **领域**: 强化学习 / 符号发现 / 逻辑优化(EDA)  
-**关键词**: 逻辑优化, 符号回归, 分层符号树, PPO, 可解释 GNN 蒸馏
+**关键词**: 逻辑优化, 符号回归, 分层符号树, PPO, 可解释 GNN 蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/](https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/)  
 
 ## 一句话总结
 HIS 用一棵「分层符号树」把 GNN 的逐层消息传递蒸馏成一个轻量、可解释的符号打分函数，并用结构感知 Transformer + 组优势 PPO 端到端地把这棵树「生成」出来，从而在芯片设计的逻辑优化（LO）里又快又准地识别无效变换——相比 SOTA 的 GNN 推理快约 296×，接入 Mfs2 启发式后平均运行时间降 27.22%、电路规模再减 6.95%。

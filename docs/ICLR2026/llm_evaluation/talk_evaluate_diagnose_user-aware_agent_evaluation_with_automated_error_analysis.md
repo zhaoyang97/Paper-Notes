@@ -13,6 +13,9 @@ tags:
   - "效率指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/SAP-samples/agent-quality-inspect)  
 **领域**: LLM评测  
 **关键词**: Agent评估, 用户感知, LLM-as-judge, 错误分析, 效率指标  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/](https://papernotes.org/ICLR2026/llm_evaluation/talk_evaluate_diagnose_user-aware_agent_evaluation_with_automated_error_analysis/)  
 
 ## 一句话总结
 

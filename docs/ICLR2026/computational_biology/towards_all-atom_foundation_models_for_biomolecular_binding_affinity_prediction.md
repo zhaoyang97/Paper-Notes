@@ -13,13 +13,17 @@ tags:
   - "去噪预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards All-atom Foundation Models for Biomolecular Binding Affinity Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=o0Qfsq1fK8](https://openreview.net/forum?id=o0Qfsq1fK8)  
 **代码**: https://github.com/VectorShi/ADiT  
 **领域**: 计算生物 / 全原子表征学习 / 结合亲和力预测  
-**关键词**: 结合亲和力, AlphaFold 3, 扩散 Transformer, 全原子建模, 去噪预训练
+**关键词**: 结合亲和力, AlphaFold 3, 扩散 Transformer, 全原子建模, 去噪预训练  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/](https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/)  
 
 ## 一句话总结
 本文把 AlphaFold 3 的架构从"生成式结构预测"改造成"表征学习器"，提出全原子扩散 Transformer ADiT：用统一 tokenization 同时编码蛋白质与小分子、砍掉重条件 trunk 与 MSA/模板依赖、在 PDB 上做去噪预训练，单一模型就在蛋白-配体、药物-靶点、蛋白-蛋白、抗体-抗原四类亲和力任务上达到或逼近 SOTA，并随模型增大稳定提升。

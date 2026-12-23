@@ -13,6 +13,9 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Data Poisoning in LLM Post-Training
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ZbDn4z3C2B](https://openreview.net/forum?id=ZbDn4z3C2B)  
 **代码**: [https://github.com/jcksanderson/sequential-poisoning](https://github.com/jcksanderson/sequential-poisoning)  
 **领域**: LLM 安全  
-**关键词**: 数据投毒, 后门攻击, 大语言模型后训练, DPO, RLHF
+**关键词**: 数据投毒, 后门攻击, 大语言模型后训练, DPO, RLHF  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/](https://papernotes.org/ICLR2027/llm_safety/sequential_data_poisoning_in_llm_post-training/)  
 
 ## 一句话总结
 本文提出面向大语言模型多阶段后训练的序贯数据投毒威胁模型，揭示了单阶段评估下的「单攻击者错觉」，并证明跨阶段投毒在 SFT→DPO 管线中呈加性协同、在 SFT→PPO 管线中呈互补协同。

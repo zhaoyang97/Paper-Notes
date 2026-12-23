@@ -13,13 +13,17 @@ tags:
   - "生产力压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Mathematical Framework for AI-Human Integration in Work
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23432](https://arxiv.org/abs/2505.23432)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: AI-人类协作, 数学框架, 技能分解, 相变效应, 生产力压缩
+**关键词**: AI-人类协作, 数学框架, 技能分解, 相变效应, 生产力压缩  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/](https://papernotes.org/ICML2025/model_compression/a_mathematical_framework_for_ai-human_integration_in_work/)  
 
 ## 一句话总结
 

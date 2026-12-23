@@ -13,6 +13,9 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARD: Accelerating LLM Inference with Low-Cost Parallel Draft Model Adaptation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/AMD-AGI/PARD  
 **领域**: LLM效率 / 推测解码  
 **关键词**: 推测解码、并行草稿、目标无关、掩码 token、训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/](https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/)  
 
 ## 一句话总结
 PARD 把一个现成的小语言模型改造成「一次前向就并行吐 $K$ 个 token」的目标无关草稿模型，再用条件丢弃 token（COD）把这种改造的训练成本砍到 $O(N)$，在 vLLM 上让 LLaMA3.1-8B 达到 264.88 tokens/s，比自回归快 $3.67\times$、比 EAGLE-3 快 $1.15\times$。

@@ -13,13 +13,17 @@ tags:
   - "VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiningBench: A Hierarchical Multi-view Benchmark for Perception and Reasoning in the Dietary Domain
 
 **会议**: ACL 2026  
 **arXiv**: [2604.10425](https://arxiv.org/abs/2604.10425)  
 **代码**: https://huggingface.co/datasets/meituan/DiningBench (有)  
 **领域**: 多模态 VLM / 评测基准 / 食品视觉理解  
-**关键词**: 食品 benchmark、多视图、细粒度分类、营养估计、VQA
+**关键词**: 食品 benchmark、多视图、细粒度分类、营养估计、VQA  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/](https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/)  
 
 ## 一句话总结
 作者构建了首个层级化的多视图食品 benchmark DiningBench（3,021 道菜 / 15,928 张图 / 平均 5.27 视图/菜），覆盖「细粒度分类（同店硬负样本）→ 营养估计（4 维回归）→ VQA（推理）」三层认知任务，对 29 个 SOTA VLM 系统评测后发现：现有模型在精细视觉判别和营养量化上严重不足，且 CoT 反而损害纯视觉感知。

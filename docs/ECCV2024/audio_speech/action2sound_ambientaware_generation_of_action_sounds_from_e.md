@@ -13,6 +13,9 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ChanganVR/action2sound](https://github.com/ChanganVR/action2sound)  
 **领域**: 视频理解 / 音频生成  
 **关键词**: 视频到音频生成, 环境音解耦, 第一人称视频, 潜在扩散模型, 检索增强生成  
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)  
 
 ## 一句话总结
 提出 AV-LDM，通过在训练时引入同一视频不同时间段的音频作为环境音条件，隐式解耦前景动作声和背景环境音，结合检索增强生成(RAG)在推理时选择合适的环境音条件，在 Ego4D 和 EPIC-KITCHENS 上大幅超越已有方法。

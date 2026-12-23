@@ -14,6 +14,9 @@ tags:
   - "CUDA 加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaplacianFormer：用拉普拉斯核重新思考线性注意力
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文称已开源（LaplacianFormer，链接见原文）  
 **领域**: 高效注意力 / 视觉 Transformer 骨干  
 **关键词**: 线性注意力, 拉普拉斯核, Nyström 近似, Newton–Schulz 迭代, 单射特征映射, CUDA 加速  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/](https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/)  
 
 ## 一句话总结
 LaplacianFormer 指出现有线性注意力默认采用高斯核缺乏理论依据且会过度抑制中等相关的 token，改用衰减更慢、梯度不消失的拉普拉斯核（基于 $\ell_1$ 距离），再配合单射归一化、Nyström 低秩近似与 Newton–Schulz 求逆，在 ImageNet 上以线性复杂度取得更优的精度-效率权衡。

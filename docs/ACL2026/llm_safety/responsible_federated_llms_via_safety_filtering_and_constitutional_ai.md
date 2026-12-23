@@ -13,13 +13,17 @@ tags:
   - "责任式AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Responsible Federated LLMs via Safety Filtering and Constitutional AI
 
 **会议**: ACL2026  
 **arXiv**: [2502.16691](https://arxiv.org/abs/2502.16691)  
 **代码**: 无  
 **领域**: LLM安全 / 联邦学习  
-**关键词**: Federated LLM, 安全过滤, Constitutional AI, LoRA, 责任式AI
+**关键词**: Federated LLM, 安全过滤, Constitutional AI, LoRA, 责任式AI  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/](https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/)  
 
 ## 一句话总结
 这篇论文把安全过滤器和 Constitutional AI 接入 FedLLM 流程，证明有害客户端数据会显著损害全局模型安全，而在客户端过滤数据、在服务器端低成本 CAI 微调可以把 AdvBench 安全分数从约 72% 拉回到 96% 以上。

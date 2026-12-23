@@ -13,13 +13,17 @@ tags:
   - "泛化界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-Graph vs. Mini-Batch Training: Comprehensive Analysis from a Batch Size and Fan-Out Size Perspective
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZSfgsh43vT](https://openreview.net/forum?id=ZSfgsh43vT)  
 **代码**: https://github.com/LIUMENGFAN-gif/GNN_fullgraph_minibatch_training (有)  
 **领域**: 图学习 / GNN 训练分析  
-**关键词**: 全图训练, mini-batch 训练, batch size, fan-out size, 泛化界
+**关键词**: 全图训练, mini-batch 训练, batch size, fan-out size, 泛化界  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/](https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/)  
 
 ## 一句话总结
 这篇论文把 GNN 的全图训练（full-graph）看作 batch size 与 fan-out size 都取到最大的 mini-batch 训练特例，从这两个超参数的视角同时做收敛、泛化、计算效率的理论与实证分析，得出一个反直觉结论：全图训练并不总是优于精心调参的小 batch mini-batch 训练。

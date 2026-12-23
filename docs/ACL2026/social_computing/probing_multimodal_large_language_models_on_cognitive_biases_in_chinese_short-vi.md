@@ -13,13 +13,17 @@ tags:
   - "权威偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Multimodal Large Language Models on Cognitive Biases in Chinese Short-Video Misinformation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.06600](https://arxiv.org/abs/2601.06600)  
 **代码**: [GitHub](https://github.com/penguinnnnn/Fine-VDK)  
 **领域**: 多模态 VLM / 视频谣言检测 / 模型认知偏差评测  
-**关键词**: 短视频谣言, 多模态大模型, 中文健康信息, 认知偏差, 权威偏差
+**关键词**: 短视频谣言, 多模态大模型, 中文健康信息, 认知偏差, 权威偏差  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/](https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/)  
 
 ## 一句话总结
 这篇论文构建了一个 200 条中文健康短视频的高质量谣言评测集，用证据链、错误类型和社交线索系统评估 8 个前沿 MLLM，发现 Gemini-2.5-Pro 最稳，但多数模型在多模态谣言判断中仍受标签偏置、权威账号和流量指标影响。

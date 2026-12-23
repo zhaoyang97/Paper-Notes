@@ -13,13 +13,17 @@ tags:
   - "公平性审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Gets Which Message? Auditing Demographic Bias in LLM-Generated Targeted Text
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.17172](https://arxiv.org/abs/2601.17172)  
 **代码**: [GitHub](https://github.com/tunazislam/llms-bias-audit-microtarget-climate)  
 **领域**: 人类理解 / 偏见审计  
-**关键词**: 人口统计偏见, 说服偏差, 微定向, LLM生成文本, 公平性审计
+**关键词**: 人口统计偏见, 说服偏差, 微定向, LLM生成文本, 公平性审计  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/](https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/)  
 
 ## 一句话总结
 

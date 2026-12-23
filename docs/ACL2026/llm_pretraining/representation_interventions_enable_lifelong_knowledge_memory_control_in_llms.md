@@ -12,13 +12,17 @@ tags:
   - "低秩子空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Interventions Enable Lifelong Knowledge Memory Control in LLMs
 
 **会议**: ACL2026  
 **arXiv**: [2511.20892](https://arxiv.org/abs/2511.20892)  
 **代码**: 未公开  
 **领域**: 预训练  
-**关键词**: 知识编辑、表示干预、终身记忆控制、路由器、低秩子空间
+**关键词**: 知识编辑、表示干预、终身记忆控制、路由器、低秩子空间  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/](https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/)  
 
 ## 一句话总结
 这篇论文提出 RILKE，把终身知识编辑从“改模型权重”转成“在隐藏表示空间施加低秩干预”，通过鲁棒训练、查询自适应路由和共享子空间模块，在 1,000 次非结构化知识编辑后仍保持接近满分的编辑成功率和较好的泛化能力，同时显著降低存储开销。

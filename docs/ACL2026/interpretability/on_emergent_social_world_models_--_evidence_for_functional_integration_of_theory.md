@@ -13,13 +13,17 @@ tags:
   - "社会世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Emergent Social World Models -- Evidence for Functional Integration of Theory of Mind and Pragmatic Reasoning in Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2602.10298](https://arxiv.org/abs/2602.10298)  
 **代码**: https://github.com/polina-tsvilodub/lm-emergent-social-world-models  
 **领域**: 可解释性 / 社会认知评测  
-**关键词**: Theory of Mind, 语用推理, 功能定位, 因果消融, 社会世界模型
+**关键词**: Theory of Mind, 语用推理, 功能定位, 因果消融, 社会世界模型  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/](https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/)  
 
 ## 一句话总结
 这篇论文用大规模行为评测和受认知神经科学启发的功能定位/消融实验，给出语言模型的 Theory of Mind 与语用推理可能共享内部计算机制的证据，因此把“社会世界模型”从单纯能力得分推进到可检验的功能整合假说。

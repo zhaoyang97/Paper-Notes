@@ -13,13 +13,17 @@ tags:
   - "跨模态建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.15333](https://arxiv.org/abs/2505.15333)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 无文本语音翻译, 单元语言, 多任务学习, 任务提示, 跨模态建模
+**关键词**: 无文本语音翻译, 单元语言, 多任务学习, 任务提示, 跨模态建模  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/](https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/)  
 
 ## 一句话总结
 

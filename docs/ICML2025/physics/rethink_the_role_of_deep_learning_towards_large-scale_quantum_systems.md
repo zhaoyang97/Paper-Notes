@@ -14,13 +14,17 @@ tags:
   - "大规模量子系统"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethink the Role of Deep Learning towards Large-scale Quantum Systems
 
 **会议**: ICML2025  
 **arXiv**: [2505.13852](https://arxiv.org/abs/2505.13852)  
 **代码**: [GitHub](https://github.com/) (部分数据集生成代码已开源)  
 **领域**: 物理 / 量子系统学习  
-**关键词**: 量子系统学习, 基态性质估计, 量子相分类, 深度学习 vs 机器学习, classical shadow, 大规模量子系统
+**关键词**: 量子系统学习, 基态性质估计, 量子相分类, 深度学习 vs 机器学习, classical shadow, 大规模量子系统  
+**网页版**: [https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/](https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/)  
 
 ## 一句话总结
 

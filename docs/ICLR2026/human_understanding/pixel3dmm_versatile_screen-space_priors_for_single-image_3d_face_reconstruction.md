@@ -13,13 +13,17 @@ tags:
   - "UV坐标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UmOdd5KQ8K](https://openreview.net/forum?id=UmOdd5KQ8K)  
 **代码**: 待公开  
 **领域**: 人体理解  
-**关键词**: 3D人脸重建, 3DMM, FLAME, 表面法线, UV坐标
+**关键词**: 3D人脸重建, 3DMM, FLAME, 表面法线, UV坐标  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/](https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/)  
 
 ## 一句话总结
 Pixel3DMM 用 DINOv2 驱动的像素级法线与 UV 坐标先验约束 FLAME 优化，在单张图像尤其是夸张表情场景下显著提升 3D 人脸重建精度，并提出同时评测 posed 与 neutral 几何的新基准。

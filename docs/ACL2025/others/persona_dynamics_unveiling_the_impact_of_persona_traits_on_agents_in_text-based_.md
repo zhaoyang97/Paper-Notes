@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona Dynamics: Unveiling the Impact of Personality Traits on Agents in Text-Based Games
 
 ## 基本信息
@@ -22,6 +25,7 @@ tags:
 **模型**: [mirlab/PersonalityClassifier](https://huggingface.co/mirlab/PersonalityClassifier)  
 **领域**: 其他  
 **关键词**: personality traits, text-based games, Big Five, Dark Triad, DRRN, reinforcement learning  
+**网页版**: [https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/](https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/)  
 
 ## 一句话总结
 

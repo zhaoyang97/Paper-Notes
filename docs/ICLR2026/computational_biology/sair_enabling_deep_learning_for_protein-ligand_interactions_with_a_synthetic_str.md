@@ -13,13 +13,17 @@ tags:
   - "IC50"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIR: Enabling Deep Learning for Protein-Ligand Interactions with a Synthetic Structural Dataset
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qgk2F6jxH4](https://openreview.net/forum?id=qgk2F6jxH4)  
 **代码**: 数据将于论文录用后公开（为匿名评审暂未给出链接）  
 **领域**: 计算生物学 / 药物发现 / 蛋白-配体相互作用 / 结构数据集  
-**关键词**: 结合亲和力预测, 蛋白-配体复合物, 合成结构数据, cofolding, IC50
+**关键词**: 结合亲和力预测, 蛋白-配体复合物, 合成结构数据, cofolding, IC50  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/](https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/)  
 
 ## 一句话总结
 SAIR 用 Boltz-1x cofolding 模型对从 ChEMBL/BindingDB 整理出的 104.9 万个蛋白-配体复合物批量折叠，构建出迄今最大的、带实测活性标注的 3D 蛋白-配体结构数据集（524 万个结构），并基于它系统评测了多类结合亲和力预测方法，揭示出现有模型在合成结构上泛化能力不足、亟需针对性微调的现实。

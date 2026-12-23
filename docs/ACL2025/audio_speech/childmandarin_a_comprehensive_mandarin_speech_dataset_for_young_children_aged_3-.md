@@ -7,6 +7,9 @@ tags:
   - "音频/语音"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChildMandarin: A Comprehensive Mandarin Speech Dataset for Young Children Aged 3-5
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/flageval-baai/ChildMandarin](https://github.com/flageval-baai/ChildMandarin)
 - **领域**: Others (语音)
 - **关键词**: 儿童语音识别, 普通话语音数据集, 3-5岁儿童, ASR, 说话人验证
+- **网页版**: [https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/](https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/)
 
 ## 一句话总结
 

@@ -7,6 +7,9 @@ tags:
   - "计算生物"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码/数据**: HuggingFace 公开（MolParser-7M 数据集）
 - **领域**: 多模态VLM
 - **关键词**: OCSR, molecular recognition, SMILES, end-to-end, active learning, Markush structure
+- **网页版**: [https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/](https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/)
 
 ## 一句话总结
 

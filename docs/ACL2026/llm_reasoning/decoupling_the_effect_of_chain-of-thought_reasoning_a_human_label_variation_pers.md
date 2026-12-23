@@ -13,13 +13,17 @@ tags:
   - "模型先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling the Effect of Chain-of-Thought Reasoning: A Human Label Variation Perspective
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.03154](https://arxiv.org/abs/2601.03154)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought, 人类标签变异, 分布对齐, 推理解耦, 模型先验
+**关键词**: Chain-of-Thought, 人类标签变异, 分布对齐, 推理解耦, 模型先验  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/](https://papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/)  
 
 ## 一句话总结
 

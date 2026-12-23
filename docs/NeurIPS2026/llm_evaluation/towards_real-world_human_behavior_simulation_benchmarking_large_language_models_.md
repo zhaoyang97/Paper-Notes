@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ date: 2026-10-30
 **代码**: [https://OmniBehavior.github.io](https://OmniBehavior.github.io)  
 **领域**: LLM 评测  
 **关键词**: 用户行为模拟, 大语言模型评测, 跨场景因果链, 偏置分析, 真实交互轨迹  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_models_/)  
 
 ## 一句话总结
 基于快手平台 3 个月内 200 名代表性用户的 212 万条真实交互日志，构建了首个涵盖长时序、跨场景与异构动作的用户模拟评测基准 OmniBehavior，系统评估了 11 款主流大语言模型并揭示了其普遍存在的“过度活跃、人设同质化、乌托邦倾向”三大结构性偏置。

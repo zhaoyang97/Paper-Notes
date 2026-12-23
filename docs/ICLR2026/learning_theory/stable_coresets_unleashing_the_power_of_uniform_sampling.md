@@ -14,13 +14,17 @@ tags:
   - "VC 维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Coresets: Unleashing the Power of Uniform Sampling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sOpAa8iR0A](https://openreview.net/forum?id=sOpAa8iR0A)  
 **代码**: https://github.com/amircarmel-lab/StableCoresets  
 **领域**: 学习理论 / Coreset 理论  
-**关键词**: coreset、均匀采样、1-median、$\ell_1$ 度量、VC 维
+**关键词**: coreset、均匀采样、1-median、$\ell_1$ 度量、VC 维  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/](https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/)  
 
 ## 一句话总结
 本文提出介于 weak coreset 与 strong coreset 之间的"stable coreset"新概念，证明了**仅靠均匀采样**（一个大小为 $O(\epsilon^{-2}\log d)$ 的均匀样本）就能为 $\ell_1$ 度量下的 1-median 问题构造出 stable coreset，从而把"廉价、与数据无关、可流式/分布式"的均匀采样从启发式提升为有严格保证、且能传递到所有可嵌入 $\ell_1$ 的子度量（Kendall-tau、Jaccard 等）的工具。

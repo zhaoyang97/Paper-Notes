@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qYDObsHldZ](https://openreview.net/forum?id=qYDObsHldZ)  
 **代码**: https://github.com/christianbelardi/adam-guidance  
 **领域**: 扩散模型 / 图像恢复  
-**关键词**: 即插即用引导, 扩散采样, 似然分数, Adam, 逆问题
+**关键词**: 即插即用引导, 扩散采样, 似然分数, Adam, 逆问题  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/](https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/)  
 
 ## 一句话总结
 把优化器里的 Adam 自适应矩估计直接搬到扩散采样的引导梯度上——对跨采样步的似然分数估计维护一阶/二阶矩的指数滑动平均，几乎零额外成本就把 DPS、CG 这类即插即用引导方法的噪声梯度稳住，在图像恢复（超分/去模糊/补全）和类别条件生成上反超一众更复杂、更慢的方法。

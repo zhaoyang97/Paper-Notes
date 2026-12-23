@@ -13,13 +13,17 @@ tags:
   - "异步预取"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeteroCache: A Dynamic Retrieval Approach to Heterogeneous KV Cache Compression for Long-Context LLM Inference
 
 **会议**: ACL 2026  
 **arXiv**: [2601.13684](https://arxiv.org/abs/2601.13684)  
 **代码**: [GitHub](https://github.com/ponytaill/HeteroCache)  
 **领域**: 模型压缩  
-**关键词**: KV缓存压缩, 注意力头异质性, 动态检索, 层内冗余, 异步预取
+**关键词**: KV缓存压缩, 注意力头异质性, 动态检索, 层内冗余, 异步预取  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/](https://papernotes.org/ACL2026/model_compression/heterocache_a_dynamic_retrieval_approach_to_heterogeneous_kv_cache_compression_f/)  
 
 ## 一句话总结
 

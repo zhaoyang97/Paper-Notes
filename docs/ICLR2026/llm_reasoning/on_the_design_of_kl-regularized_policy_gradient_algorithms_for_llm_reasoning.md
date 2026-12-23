@@ -13,13 +13,17 @@ tags:
   - "REINFORCE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.17508](https://arxiv.org/abs/2505.17508)  
 **代码**: [https://github.com/complex-reasoning/RPG](https://github.com/complex-reasoning/RPG)  
 **领域**: LLM Reasoning / Reinforcement Learning  
-**关键词**: KL正则化, 策略梯度, LLM推理, GRPO, REINFORCE
+**关键词**: KL正则化, 策略梯度, LLM推理, GRPO, REINFORCE  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/)  
 
 ## 一句话总结
 

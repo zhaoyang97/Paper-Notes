@@ -13,13 +13,17 @@ tags:
   - "参数无关模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.06853](https://arxiv.org/abs/2606.06853)  
 **代码**: https://motion-enhancer.github.io/ (项目主页)  
 **领域**: 视频理解 / 多模态VLM / 扩散模型  
-**关键词**: 视频运动理解、视频扩散模型、注意力对齐、知识蒸馏、参数无关模块
+**关键词**: 视频运动理解、视频扩散模型、注意力对齐、知识蒸馏、参数无关模块  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/](https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/)  
 
 ## 一句话总结
 把视频扩散模型（VDM）里天然编码的「运动先验」蒸馏出来，作为辅助监督去对齐 VLM 的文本-视觉注意力，从而在不加任何可训练参数、不改架构的前提下显著提升 VLM 对细粒度运动的理解能力。

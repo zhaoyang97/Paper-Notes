@@ -13,13 +13,17 @@ tags:
   - "参数冗余"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseLoRA: Dense Low-Rank Adaptation of Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2505.23808](https://arxiv.org/abs/2505.23808)  
 **代码**: [https://github.com/mulin-ahu/DenseLoRA](https://github.com/mulin-ahu/DenseLoRA)  
 **领域**: LLM/NLP  
-**关键词**: 参数高效微调, LoRA, 低秩适配, 表示微调, 参数冗余
+**关键词**: 参数高效微调, LoRA, 低秩适配, 表示微调, 参数冗余  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/)  
 
 ## 一句话总结
 本文提出DenseLoRA，通过引入跨层共享的Encoder-Decoder进行隐藏表示的压缩与重建，用一个稠密的小型低秩矩阵替代LoRA中两个冗余的低秩矩阵来进行适配，仅用0.01%可训练参数在LLaMA3-8B上达到83.8%准确率，超越了LoRA用0.70%参数达到的80.8%。

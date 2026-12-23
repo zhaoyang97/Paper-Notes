@@ -12,13 +12,17 @@ tags:
   - "语义预测偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Processing and Acquisition Traces in Visual Encoders: What Does CLIP Know About Your Camera?
 
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2508.10637](https://arxiv.org/abs/2508.10637)  
 **代码**: [https://github.com/ryan-caesar-ramos/visual-encoder-traces](https://github.com/ryan-caesar-ramos/visual-encoder-traces)  
 **领域**: 视觉编码器分析  
-**关键词**: CLIP, 图像采集参数, 视觉表征分析, 分布偏移, 语义预测偏差
+**关键词**: CLIP, 图像采集参数, 视觉表征分析, 分布偏移, 语义预测偏差  
+**网页版**: [https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/](https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/)  
 
 ## 一句话总结
 

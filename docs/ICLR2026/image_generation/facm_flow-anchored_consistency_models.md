@@ -15,6 +15,9 @@ tags:
   - "FSDP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACM: Flow-Anchored Consistency Models
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/ali-vilab/FACM](https://github.com/ali-vilab/FACM)  
 **领域**: 图像生成 / 少步采样 / 一致性模型  
 **关键词**: Consistency Models, Flow Matching, 少步生成, 蒸馏, 训练稳定性, JVP, FSDP  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/](https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/)  
 
 ## 一句话总结
 把 Flow Matching 当作"锚"和 Consistency Model 的"捷径"目标混在一个模型里联合训练，用一个"扩展时间区间"技巧把两个任务解耦到不同时间域，从根上治好了连续时间一致性模型的训练崩溃问题，在 ImageNet 256×256 上 NFE=1/2 分别刷到 FID 1.70/1.32，并能扩展到 14B 文生图模型。

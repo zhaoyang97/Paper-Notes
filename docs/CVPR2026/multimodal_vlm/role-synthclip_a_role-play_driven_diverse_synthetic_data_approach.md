@@ -13,6 +13,9 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Role-SynthCLIP: A Role-Play Driven Diverse Synthetic Data Approach
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/huangfu170/Role-SynthCLIP  
 **领域**: 多模态VLM  
 **关键词**: CLIP预训练, 合成数据, 角色扮演提示, 多视角caption, 数据高效  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/](https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/)  
 
 ## 一句话总结
 用「多专家角色扮演提示」驱动 MLLM 从构图、叙事、情感等不同认知视角为同一张图生成多条互补 caption，再用蒸馏出的角色感知过滤器去噪，只用 1M 张图就把 CLIP-B/16 在 MS-COCO 的 Recall@1 推到 64.1%，反超用了 5M 对的最强合成数据基线。

@@ -14,13 +14,17 @@ tags:
   - "多任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Versatile Video Reasoning in MLLMs via Data-Efficient Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Incentivizing_Versatile_Video_Reasoning_in_MLLMs_via_Data-Efficient_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wang-Xiaodong1899/VideoReasoner  
 **领域**: 视频理解  
-**关键词**: 视频推理, 多模态大模型, 强化学习, GRPO, 数据高效, 多任务
+**关键词**: 视频推理, 多模态大模型, 强化学习, GRPO, 数据高效, 多任务  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/](https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/)  
 
 ## 一句话总结
 本文提出 VideoReasoner：直接在 Base MLLM（Qwen2-VL-7B-Base）上用 3K 冷启动 + 5K 强化学习共 8K 数据，训练出"事件推理 / 关键帧推理 / 直接回答"三种视频推理能力，再在推理阶段把它们组合成"先定位关键事件与关键帧、再密集采样回灌生成答案"的流水线，在 7 个视频基准上大幅超过 Base 模型，并在多个基准上追平甚至超越用大规模数据训练的 Qwen2.5-VL-7B-Instruct。

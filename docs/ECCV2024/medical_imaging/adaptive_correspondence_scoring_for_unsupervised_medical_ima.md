@@ -13,6 +13,9 @@ tags:
   - "心脏图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Correspondence Scoring for Unsupervised Medical Image Registration
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://voldemort108x.github.io/AdaCS/](https://voldemort108x.github.io/AdaCS/)  
 **领域**: 医学图像配准  
 **关键词**: 无监督配准, 对应关系评分, 自适应加权, 形变估计, 心脏图像  
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)  
 
 ## 一句话总结
 针对医学图像无监督配准中噪声、遮挡等干扰因素导致的虚假重建误差问题，提出了一个自适应对应关系评分框架（AdaCS），通过学习像素级的对应置信度图来重新加权误差残差，以即插即用方式一致提升三种主流配准架构在三个数据集上的性能。

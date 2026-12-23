@@ -13,6 +13,9 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [NVIDIA Research 项目页](https://research.nvidia.com/labs/dir/scenethesis/)  
 **代码**: 待发布（论文承诺 release）  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D场景、Agent框架、物理合理性、布局优化、视觉基础模型
+**关键词**: 文本到3D场景、Agent框架、物理合理性、布局优化、视觉基础模型  
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/](https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/)  
 
 ## 一句话总结
 Scenethesis 是一个免训练的智能体框架，用 LLM 起草粗布局、视觉基础模型做视觉接地与场景图提取、物理感知优化器（语义对应 + SDF 接触/支撑约束）逐物体校正位姿，再用 GPT-5 裁判验证空间一致性并触发重规划，从而生成室内外通吃、碰撞少、稳定性高的可交互 3D 场景。

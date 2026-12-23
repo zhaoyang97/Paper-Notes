@@ -13,13 +13,17 @@ tags:
   - "score Jacobian"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contractive Diffusion Policies
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iKJbmx1iuQ](https://openreview.net/forum?id=iKJbmx1iuQ)  
 **代码**: contractive-diffusion.github.io（项目页）  
 **领域**: 机器人 / 离线策略学习 / 扩散策略  
-**关键词**: 扩散策略, 收缩理论, 离线强化学习, 模仿学习, score Jacobian
+**关键词**: 扩散策略, 收缩理论, 离线强化学习, 模仿学习, score Jacobian  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/](https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/)  
 
 ## 一句话总结
 针对扩散策略在离线控制中"采样器误差 + score 估计误差会逐步累积、把动作推离数据支撑"的痛点，本文用收缩理论（contraction theory）把"让相邻去噪轨迹相互靠拢"这件事，转化成对 score 网络 Jacobian 最大特征值的可微惩罚，只加一个超参数和一项轻量损失就能塞进已有扩散策略，在数据稀缺时增益尤其明显。

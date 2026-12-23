@@ -12,13 +12,17 @@ tags:
   - "deployment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoA: Towards Real Image Dehazing via Compression-and-Adaptation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.05590](https://arxiv.org/abs/2504.05590)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: image dehazing, model compression, domain adaptation, real-world, deployment
+**关键词**: image dehazing, model compression, domain adaptation, real-world, deployment  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/](https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/)  
 
 ## 一句话总结
 提出压缩-适应（CoA）框架实现实际图像去雾：先在合成数据上训练大模型，然后压缩+适应到真实域，平衡性能和部署效率

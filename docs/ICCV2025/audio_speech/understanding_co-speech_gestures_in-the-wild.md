@@ -13,13 +13,17 @@ tags:
   - "活跃说话人检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Co-speech Gestures in-the-wild
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.22668](https://arxiv.org/abs/2503.22668)  
 **代码**: [项目主页](https://www.robots.ox.ac.uk/~vgg/research/jegal)  
 **领域**: 音频语音  
-**关键词**: 共语手势, 三模态表征学习, 手势检索, 手势词定位, 活跃说话人检测
+**关键词**: 共语手势, 三模态表征学习, 手势检索, 手势词定位, 活跃说话人检测  
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/](https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/)  
 
 ## 一句话总结
 

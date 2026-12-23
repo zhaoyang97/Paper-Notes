@@ -13,13 +13,17 @@ tags:
   - "零样本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchically Robust Zero-shot Vision-language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Hierarchically_Robust_Zero-shot_Vision-language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 对抗微调, CLIP 鲁棒性, 双曲嵌入, 类别层次, 零样本分类
+**关键词**: 对抗微调, CLIP 鲁棒性, 双曲嵌入, 类别层次, 零样本分类  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/](https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/)  
 
 ## 一句话总结
 把 CLIP 的对抗微调从"只对齐叶子类（base class）的扁平方案"改造成"沿 WordNet 类别树多层级对齐"的层次方案，借助双曲（Poincaré 球）几何让不同层级天然拥有不同大小的间隔（margin），从而生成更通用的对抗扰动，在 15 个数据集上同时提升干净精度（62.5%）和鲁棒精度（45.4%）。

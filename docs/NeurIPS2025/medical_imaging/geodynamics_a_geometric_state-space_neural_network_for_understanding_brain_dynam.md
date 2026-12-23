@@ -13,13 +13,17 @@ tags:
   - "functional connectivity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDynamics: A Geometric State-Space Neural Network for Understanding Brain Dynamics on Riemannian Manifolds
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.13570](https://arxiv.org/abs/2601.13570)  
 **代码**: 无  
 **领域**: 脑动力学 / 状态空间模型 / 黎曼几何  
-**关键词**: state-space model, SPD manifold, Riemannian geometry, brain dynamics, functional connectivity
+**关键词**: state-space model, SPD manifold, Riemannian geometry, brain dynamics, functional connectivity  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/](https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/)  
 
 ## 一句话总结
 提出GeoDynamics，将经典状态空间模型(SSM)从欧几里得空间推广到对称正定(SPD)流形，通过加权Frechet均值聚合和正交群平移实现流形上的状态演化，在脑连接组（AD/PD/ASD早期诊断）和人体动作识别上均取得SOTA。

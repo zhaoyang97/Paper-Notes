@@ -13,6 +13,9 @@ tags:
   - "硬件设计自动化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Tokens: Enhancing RTL Quality Estimation via Structural Graph Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/cure-lab/StructRTL  
 **领域**: 图学习 / 自监督学习 / EDA  
 **关键词**: RTL质量估计, 图自监督学习, 控制数据流图, 知识蒸馏, 硬件设计自动化  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/](https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/)  
 
 ## 一句话总结
 提出 StructRTL，在 RTL 设计的控制数据流图（CDFG）上做结构感知的图自监督预训练（掩码节点建模 + 边预测），再配合从后映射网表到 CDFG 的知识蒸馏，大幅超越 LLM 和手工特征方法在面积/延迟预测任务上的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Weibull 分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.10623](https://arxiv.org/abs/2602.10623)  
 **代码**: https://github.com/GuoweiRong/Bayesian-Non-negative-Reward-Model (有)  
 **领域**: 对齐RLHF  
-**关键词**: 奖励建模, 奖励黑客, 贝叶斯非负因子分析, 变分推断, Weibull 分布
+**关键词**: 奖励建模, 奖励黑客, 贝叶斯非负因子分析, 变分推断, Weibull 分布  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/](https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/)  
 
 ## 一句话总结
 本文把 Bradley–Terry 奖励模型重写成一个贝叶斯非负因子分析（NFA）的生成过程——局部稀疏的实例隐变量 $\bm{\theta}$ 与全局稀疏的奖励字典 $\Phi$ 同时建模，以"先解耦再去偏"抑制 RLHF 中由长度/风格等捷径特征引起的 reward hacking，并通过 Weibull 重参数化的摊销变分推断把整个框架塞进现代 LLM 主干，在 Unified-Feedback、RewardBench、HHH、MT-Bench 上一致超过 BT、Ensemble、InfoRM 等强基线。

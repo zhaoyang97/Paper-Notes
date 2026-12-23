@@ -13,6 +13,9 @@ tags:
   - "跨视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fresco: Frequency-Spatial Consistent Optimization for Fine-Grained Head Avatar Modeling
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/saralkun/Fresco  
 **领域**: 人体理解  
 **关键词**: 头部Avatar, 频率课程学习, UV空间一致性, 拉普拉斯金字塔, 跨视角一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/](https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/)  
 
 ## 一句话总结
 Fresco 不改头部 avatar 的底层表示，而是在训练动态上做文章：用拉普拉斯金字塔做"先低频后高频"的频率课程，再加一个可微 UV-baking 把多视角渲染对齐到共享纹理图集，从而压住早期的伪高频伪影、消除跨视角漂移，在 NeRSemble 上把 novel-view 和 self-reenactment 的 PSNR/LPIPS 都刷到 SOTA。

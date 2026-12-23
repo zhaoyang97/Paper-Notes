@@ -13,13 +13,17 @@ tags:
   - "3D重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGen: Scalable Data Generation for Robot Learning from Open-World Images
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.01773](https://arxiv.org/abs/2512.01773)  
 **代码**: [https://chenghaogu.github.io/IGen/](https://chenghaogu.github.io/IGen/)  
 **领域**: 机器人  
-**关键词**: 机器人学习, 数据生成, 开放世界图像, 视觉运动策略, 3D重建
+**关键词**: 机器人学习, 数据生成, 开放世界图像, 视觉运动策略, 3D重建  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/](https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/)  
 
 ## 一句话总结
 IGen 从单张开放世界图像出发，通过3D场景重建→VLM任务规划→SE(3)动作生成→点云合成→帧渲染，自动生成大规模视觉-动作训练数据，仅用生成数据训练的策略即可完成真实世界操作。

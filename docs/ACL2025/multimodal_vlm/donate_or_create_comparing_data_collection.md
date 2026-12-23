@@ -13,13 +13,17 @@ tags:
   - "author annotation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Donate or Create? Comparing Data Collection Strategies for Emotion-labeled Multimodal Social Media Posts
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24427](https://arxiv.org/abs/2505.24427)  
 **代码**: [https://www.uni-bamberg.de/en/nlproc/projects/item/](https://www.uni-bamberg.de/en/nlproc/projects/item/)  
 **领域**: 多模态VLM  
-**关键词**: emotion detection, data collection, multimodal, social media, author annotation
+**关键词**: emotion detection, data collection, multimodal, social media, author annotation  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/](https://papernotes.org/ACL2025/multimodal_vlm/donate_or_create_comparing_data_collection/)  
 
 ## 一句话总结
 本文系统比较了三种收集作者标注情感数据的策略（创建、捐赠、近期帖子），发现研究创建的数据在文本长度、情感原型性和图文关系上与真实数据存在显著差异，但创建数据仍可有效训练泛化模型，不过真实数据对准确评估模型效果不可或缺。

@@ -13,13 +13,17 @@ tags:
   - "难度感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intention Chain-of-Thought Prompting with Dynamic Routing for Code Generation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.14048](https://arxiv.org/abs/2512.14048)  
 **代码**: [https://github.com/Guai001/RoutingGen](https://github.com/Guai001/RoutingGen)  
 **领域**: LLM推理 / 代码生成  
-**关键词**: 意图链, 动态路由, 代码生成, 认知经济, 难度感知
+**关键词**: 意图链, 动态路由, 代码生成, 认知经济, 难度感知  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/](https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/)  
 
 ## 一句话总结
 提出 RoutingGen——基于认知经济原则的难度感知代码生成框架：用 Qwen3-8B 分类器动态路由任务到简单路径（few-shot 直接生成）或复杂路径（Intention CoT = 规格约束 + 算法意图 + 复杂度分析），在 McEval 上提升 +45.15% 同时平均减少 46.37% token 消耗。

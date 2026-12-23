@@ -13,13 +13,17 @@ tags:
   - "3D场景编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.16410](https://arxiv.org/abs/2510.16410)  
 **代码**: [https://ChangyueShi.github.io/REALM](https://ChangyueShi.github.io/REALM)  
 **领域**: LLM Agent / 3D视觉  
-**关键词**: 3D推理分割, MLLM-Agent, 3D高斯溅射, 全局到局部空间定位, 3D场景编辑
+**关键词**: 3D推理分割, MLLM-Agent, 3D高斯溅射, 全局到局部空间定位, 3D场景编辑  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/](https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/)  
 
 ## 一句话总结
 提出 REALM 框架，利用 MLLM 的推理能力通过全局到局部空间定位策略在 3DGS 上进行开放世界 3D 推理分割，无需 3D 后训练即可处理隐式指令，在 LERF 上 mIoU 达 92.88%，远超基线方法 40+ 个百分点，并支持物体移除、替换和风格迁移等编辑任务。

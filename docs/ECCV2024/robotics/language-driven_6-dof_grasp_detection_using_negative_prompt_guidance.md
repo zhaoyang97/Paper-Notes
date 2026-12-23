@@ -13,13 +13,17 @@ tags:
   - "机器人操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Driven 6-DoF Grasp Detection Using Negative Prompt Guidance
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13842](https://arxiv.org/abs/2407.13842)  
 **代码**: [https://airvlab.github.io/grasp-anything](https://airvlab.github.io/grasp-anything)  
 **领域**: 机器人  
-**关键词**: 6-DoF抓取检测, 语言引导, 扩散模型, 负提示引导, 机器人操控
+**关键词**: 6-DoF抓取检测, 语言引导, 扩散模型, 负提示引导, 机器人操控  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/](https://papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "量能器图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skipping the Zeros in Diffusion Models for Sparse Data Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01817](https://arxiv.org/abs/2605.01817)  
 **代码**: <https://github.com/PhilSid/sparsity-exploiting-diffusion>  
 **领域**: 扩散模型 / 稀疏数据生成 / 科学计算 / 生成式建模  
-**关键词**: 稀疏扩散, 隐扩散, 自回归解码, 单细胞测序, 量能器图像
+**关键词**: 稀疏扩散, 隐扩散, 自回归解码, 单细胞测序, 量能器图像  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/](https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/)  
 
 ## 一句话总结
 SED 把扩散模型从"对所有维度做全密集去噪"改成"只在非零维度上跑扩散+自回归解码维度-值对"，让计算量从随维度线性增长变成几乎随非零数恒定，同时严格保留科学数据中"显式零"这一语义信息。

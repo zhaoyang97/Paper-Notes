@@ -13,13 +13,17 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-RAG: Long Context Multi‑Step Retrieval via Value‑Based Embedder Training
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MS9nWFY7LG](https://openreview.net/forum?id=MS9nWFY7LG)  
 **代码**: https://github.com/griver/Q-RAG  
 **领域**: 信息检索 / RAG  
-**关键词**: 多步检索, RAG, 强化学习, 嵌入器微调, 长上下文
+**关键词**: 多步检索, RAG, 强化学习, 嵌入器微调, 长上下文  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/](https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/)  
 
 ## 一句话总结
 Q-RAG 把多步检索建模成一个 MDP，用基于价值的强化学习只微调嵌入器（不动 LLM），让检索智能体直接在 chunk 嵌入的潜空间里一步步挑选支撑事实，在 BabiLong、RULER 等长上下文基准（最长 1000 万 token）上拿到 SOTA，且只用单张 A100 就能训练。

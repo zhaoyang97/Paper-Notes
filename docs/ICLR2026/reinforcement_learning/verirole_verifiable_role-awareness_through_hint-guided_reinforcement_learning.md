@@ -13,13 +13,17 @@ tags:
   - "role-awareness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriRole: Verifiable Role-Awareness through Hint-Guided Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lW7kMpMj9K](https://openreview.net/forum?id=lW7kMpMj9K)  
 **代码**: https://github.com/FrontierLabs/VeriRole  
 **领域**: 对齐RLHF / 强化学习 / 角色扮演  
-**关键词**: 角色扮演对话、可验证奖励、Hint 机制、GRPO、role-awareness
+**关键词**: 角色扮演对话、可验证奖励、Hint 机制、GRPO、role-awareness  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/)  
 
 ## 一句话总结
 针对角色扮演这种"没有标准答案、难以设计可验证奖励"的开放式任务，本文用一个 **Hint 机制**先从角色档案/对话历史/扮演要求中抽取确定性线索，再以此为锚设计 **可验证角色意识奖励（VRAR）** 做 GRPO 训练，让 Qwen2.5-32B 在 RAIDEN 上平均分提升 18.9%、CharacterEval 提升 4.55%，同时保住角色扮演的创造性与文风多样性。

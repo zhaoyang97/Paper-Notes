@@ -13,13 +13,17 @@ tags:
   - "场景驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Post-Training Data for LLMs through Multi-Agent Simulation
 
 **会议**: ACL 2025  
 **arXiv**: [2410.14251](https://arxiv.org/abs/2410.14251)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 多智能体模拟, 后训练数据合成, 社会模拟, 指令调优, 场景驱动
+**关键词**: 多智能体模拟, 后训练数据合成, 社会模拟, 指令调优, 场景驱动  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/](https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/)  
 
 ## 一句话总结
 

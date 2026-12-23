@@ -13,6 +13,9 @@ tags:
   - "时域融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamOcc: Streaming Dense Voxel Representations for 3D Occupancy Prediction
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 自动驾驶  
 **关键词**: 3D占用预测, 流式处理, 稠密体素, 动态目标建模, 时域融合  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/](https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/)  
 
 ## 一句话总结
 StreamOcc首次将流式更新范式与稠密3D体素表示结合起来用于占用预测，通过矫正体素流式聚合（StreamAgg）和查询引导聚合（QueryAgg）分别解决warping畸变和动态目标特征退化两大难题，在83.3ms/帧的实时延迟和2.8GB显存占用下达到SurroundOcc和Occ3D-nuScenes上的SOTA性能。

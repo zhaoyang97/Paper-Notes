@@ -13,13 +13,17 @@ tags:
   - "变分自编码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroFlow: Toward Unified Visual Encoding and Decoding from Neural Activity
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.09817](https://arxiv.org/abs/2604.09817)  
 **代码**: https://michaelmaiii.github.io/NeuroFlow-S (项目页)  
 **领域**: 医学图像 / 脑机接口 / fMRI 视觉解码  
-**关键词**: 视觉编码解码、fMRI、流匹配、跨模态对齐、变分自编码器
+**关键词**: 视觉编码解码、fMRI、流匹配、跨模态对齐、变分自编码器  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/](https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/)  
 
 ## 一句话总结
 NeuroFlow 把"看图→脑信号"（编码）和"脑信号→看图"（解码）统一进同一个流模型：先用变分骨干 NeuroVAE 把 fMRI 压进一个语义结构化的隐空间，再用跨模态流匹配 XFM 在视觉隐分布与神经隐分布之间学一条可逆的连续流，正向积分做编码、反向积分做解码，仅用 MindEye2 约 25% 的参数就同时拿下两个任务的 SOTA 或可比表现。

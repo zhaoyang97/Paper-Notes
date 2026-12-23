@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamVLO: Streaming Visual-LiDAR Odometry with Cumulative Drift Compensation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_StreamVLO_Streaming_Visual-LiDAR_Odometry_with_Cumulative_Drift_Compensation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / 视觉-LiDAR 里程计  
-**关键词**: 视觉-LiDAR里程计, 累积漂移补偿, Mamba时序建模, 流式估计, 多模态融合
+**关键词**: 视觉-LiDAR里程计, 累积漂移补偿, Mamba时序建模, 流式估计, 多模态融合  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/](https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/)  
 
 ## 一句话总结
 StreamVLO 把视觉与 LiDAR 的空间融合和多帧时序建模统一进一个基于 Mamba 的 MMG 模块，并用一个可微的「累积漂移补偿」(CDC) 在线回溯历史帧、学习残差修正，从而在不依赖建图/回环的前提下显著压低长程漂移，在 KITTI 上 $t_{rel}/r_{rel}$ 各降 19%/22%、Argoverse 上 ATE/RPE 各降 18%/16%，且单帧推理仅 74 ms。

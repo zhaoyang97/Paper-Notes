@@ -13,13 +13,17 @@ tags:
   - "微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disambiguation-Centric Finetuning Makes Enterprise Tool-Calling LLMs More Realistic and Less Risky
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.03336](https://arxiv.org/abs/2507.03336)  
 **代码**: [HuggingFace](https://huggingface.co/SAP/diaforge-utc-r-0725)  
 **领域**: LLM Agent  
-**关键词**: 工具调用, 消歧, 多轮对话, 企业API, 微调
+**关键词**: 工具调用, 消歧, 多轮对话, 企业API, 微调  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/](https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/)  
 
 ## 一句话总结
 

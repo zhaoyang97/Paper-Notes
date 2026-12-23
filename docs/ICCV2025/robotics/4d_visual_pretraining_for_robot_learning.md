@@ -13,6 +13,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D Visual Pre-training for Robot Learning
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/JackHck/FVP](https://github.com/JackHck/FVP)  
 **领域**: 机器人  
 **关键词**: 点云预训练, 扩散模型, 模仿学习, 3D表示学习, 机器人操作  
+**网页版**: [https://papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/](https://papernotes.org/ICCV2025/robotics/4d_visual_pretraining_for_robot_learning/)  
 
 ## 一句话总结
 FVP提出将3D视觉预训练建模为"下一帧点云预测"问题，用条件扩散模型从历史帧点云预测未来帧点云来学习3D视觉表示，在12个真实世界操作任务中将DP3的平均成功率提升28%，达到SOTA水平。

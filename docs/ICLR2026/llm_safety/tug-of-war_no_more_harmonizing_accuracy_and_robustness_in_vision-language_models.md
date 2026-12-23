@@ -13,12 +13,16 @@ tags:
   - "梯度稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tug-of-War No More: Harmonizing Accuracy and Robustness in Vision-Language Models via Stability-Aware Task Vector Merging
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KOO1cDm2bt](https://openreview.net/forum?id=KOO1cDm2bt)  
 **领域**: 安全  
 **关键词**: 任务向量合并, 对抗鲁棒性, CLIP, 干净-鲁棒权衡, 梯度稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/](https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/)  
 
 ## 一句话总结
 针对「让 VLM 变鲁棒就一定掉干净精度」这个老大难权衡，本文提出 PISTOLE——不重训，而是把现成的「自然微调」和「对抗微调」CLIP 的任务向量按**预测稳定性**有选择地合并：用互补的梯度稳定性掩码压住会互相打架的坐标、用曲率敏感的指标加权对抗参数轨迹，从而把原本接近直线的干净-鲁棒前沿「掰弯」出更好的甜点，在 14 个数据集上同时把干净和鲁棒精度抬高约 5%。

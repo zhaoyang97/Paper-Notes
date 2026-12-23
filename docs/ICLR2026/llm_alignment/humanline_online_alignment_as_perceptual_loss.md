@@ -17,6 +17,9 @@ tags:
   - "剪裁"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Humanline: Online Alignment as Perceptual Loss
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 对齐 / 偏好优化  
 **关键词**: 在线对齐, 离线对齐, 前景理论, 感知损失, GRPO, DPO, KTO, 拒绝采样, 剪裁  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/](https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/)  
 
 ## 一句话总结
 本文用行为经济学的**前景理论**解释"在线对齐为何强于离线对齐"——在线 on-policy 采样更接近人类对模型输出的主观感知分布，而 PPO/GRPO 的剪裁恰好隐式恢复了这种感知偏差，因此它们本质上已是"感知损失"；据此提出一个把感知失真显式注入 DPO/KTO/GRPO 的设计范式（humanline 变体），让离线 off-policy 数据也能匹配在线性能，同时训练快达 6×。

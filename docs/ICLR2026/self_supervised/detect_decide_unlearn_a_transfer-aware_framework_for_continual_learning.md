@@ -13,13 +13,17 @@ tags:
   - "可迁移性界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lej4WvdpFE](https://openreview.net/forum?id=Lej4WvdpFE)  
 **代码**: 无  
 **领域**: 持续学习 / 自监督表示学习  
-**关键词**: 持续学习, 负迁移, 机器遗忘, 梯度冲突, 可迁移性界
+**关键词**: 持续学习, 负迁移, 机器遗忘, 梯度冲突, 可迁移性界  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/](https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/)  
 
 ## 一句话总结
 针对持续学习里"记住过时知识反而拖累新任务"的负迁移问题，本文提出 DEDUCE 框架，先用可迁移性界或梯度冲突分析**检测**负迁移、再**决定**是否触发遗忘，最后用 batch 级的局部遗忘（LUM）+ 网络级的全局遗忘（GUM）**选择性地擦掉干扰性旧知识**，作为即插即用增强能挂在 9 种 CL 基线上、平均涨点最高 4.55%。

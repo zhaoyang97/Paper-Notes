@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Natural Language-Guided Drones: GeoText-1652 Benchmark with Spatial Relation Matching
 
 **会议**: ECCV 2024  
 **arXiv**: [2311.12751](https://arxiv.org/abs/2311.12751)  
 **代码**: [https://multimodalgeo.github.io/GeoText/](https://multimodalgeo.github.io/GeoText/)  
 **领域**: 目标检测 / 视觉-语言 / 无人机导航  
-**关键词**: drone navigation, geolocalization, spatial relation matching, vision-language, benchmark
+**关键词**: drone navigation, geolocalization, spatial relation matching, vision-language, benchmark  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)  
 
 ## 一句话总结
 构建了首个自然语言引导的无人机地理定位基准 GeoText-1652（276K bbox-text 对，316K 描述），并提出 blending spatial matching 方法通过 grounding loss + spatial relation loss 实现区域级空间关系匹配，文本检索 Recall@10 达到 31.2%。

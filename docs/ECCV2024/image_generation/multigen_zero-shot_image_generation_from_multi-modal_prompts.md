@@ -13,13 +13,17 @@ tags:
   - "多物体可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiGen: Zero-Shot Image Generation from Multi-modal Prompts
 
 **会议**: ECCV 2024  
 **作者**: Zhi-Fan Wu, Lianghua Huang, Wei Wang, Yanheng Wei, Yu Liu
 **代码**: 无  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 多模态提示, 零样本图像生成, 增广token, 扩散模型, 多物体可控生成
+**关键词**: 多模态提示, 零样本图像生成, 增广token, 扩散模型, 多物体可控生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/](https://papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)  
 
 ## 一句话总结
 

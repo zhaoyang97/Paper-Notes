@@ -13,13 +13,17 @@ tags:
   - "后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Disparate Benefits of Deep Ensembles
 
 **会议**: ICML 2025  
 **arXiv**: [2410.13831](https://arxiv.org/abs/2410.13831)  
 **代码**: 无  
 **领域**: AI安全 / 算法公平  
-**关键词**: 深度集成, 算法公平, 预测多样性, 模型校准, 后处理
+**关键词**: 深度集成, 算法公平, 预测多样性, 模型校准, 后处理  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/](https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/)  
 
 ## 一句话总结
 这篇论文通过对人脸分析与医学影像数据集的大规模实证研究，揭示了一个被忽视的现象——"差异化收益效应"（disparate benefits effect）：深度集成（Deep Ensembles）在提升整体性能的同时，会**不均衡地**惠及不同受保护群体（往往偏向本就占优势的群体），从而损害群体公平；作者进一步指出其根因是**群体间预测多样性的差异**，并证明经典的 Hardt 后处理（HPP）能在保住性能增益的前提下有效修复公平。

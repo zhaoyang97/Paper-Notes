@@ -13,13 +13,17 @@ tags:
   - "情感分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning
 
 **会议**: ACL 2025  
 **arXiv**: [2501.16344](https://arxiv.org/abs/2501.16344)  
 **代码**: [https://github.com/humanlab/WhiSPA](https://github.com/humanlab/WhiSPA)  
 **领域**: 自监督学习 / 语音理解  
-**关键词**: 语音-文本对齐, Whisper, 对比学习, 心理学表征, 情感分析
+**关键词**: 语音-文本对齐, Whisper, 对比学习, 心理学表征, 情感分析  
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/](https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/)  
 
 ## 一句话总结
 提出 WhiSPA，通过对比学习将 Whisper 音频编码器的潜在空间与 SBERT 语义表征和心理学维度（情感、人格）对齐，消除语音处理中对额外文本 LM 的依赖，在心理学评估任务上误差降低 73-84%。

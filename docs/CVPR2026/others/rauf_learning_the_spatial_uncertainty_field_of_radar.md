@@ -12,13 +12,17 @@ tags:
   - "点云重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaUF: Learning the Spatial Uncertainty Field of Radar
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RaUF_Learning_the_Spatial_Uncertainty_Field_of_Radar_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://shengpeng.wang/rauf ）  
 **领域**: 自动驾驶感知 / 毫米波雷达 / 不确定性建模  
-**关键词**: 毫米波雷达, 空间不确定性, 各向异性高斯, 多普勒一致性, 点云重建
+**关键词**: 毫米波雷达, 空间不确定性, 各向异性高斯, 多普勒一致性, 点云重建  
+**网页版**: [https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/](https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/)  
 
 ## 一句话总结
 RaUF 把"低保真雷达点云重建"重新表述成一个学习**空间不确定性场**的贝叶斯问题：用各向异性高斯刻画雷达"新月形"的方位/距离不确定性，把原本相互冲突的"特征→标签"监督转成可学习的置信度信号；同时用双向域注意力把多普勒一致性注入空间特征以压制鬼影，在 Coloradar / RaDelft / 自采数据上重建精度与下游任务可靠性都显著领先。

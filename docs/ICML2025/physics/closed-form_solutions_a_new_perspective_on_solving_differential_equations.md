@@ -13,13 +13,17 @@ tags:
   - "PINNs"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-form Symbolic Solutions: A New Perspective on Solving Partial Differential Equations
 
 **会议**: ICML 2025  
 **arXiv**: [2405.14620](https://arxiv.org/abs/2405.14620)  
 **代码**: 无  
 **领域**: Reinforcement Learning / Scientific Computing  
-**关键词**: 符号回归, 偏微分方程, 深度强化学习, 闭式解, PINNs
+**关键词**: 符号回归, 偏微分方程, 深度强化学习, 闭式解, PINNs  
+**网页版**: [https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/](https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/)  
 
 ## 一句话总结
 本文提出 SymPDE 框架，利用深度强化学习直接搜索 PDE 的闭式符号解，绕过了 PINNs 数值解精度不足和可解释性差的问题，在 Poisson 方程和热方程上达到 90% 的恢复率。

@@ -13,13 +13,17 @@ tags:
   - "采样率鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Novel Approach to Classification of ECG Arrhythmia Types with Latent ODEs
 
 **会议**: NeurIPS 2025 (Workshop: Learning from Time Series for Health)  
 **arXiv**: [2511.16933](https://arxiv.org/abs/2511.16933)  
 **代码**: 无  
 **领域**: 医学图像 / 时间序列 / 心电分类  
-**关键词**: Latent ODE, ECG分类, 心律失常, 可穿戴设备, 采样率鲁棒性
+**关键词**: Latent ODE, ECG分类, 心律失常, 可穿戴设备, 采样率鲁棒性  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/](https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/)  
 
 ## 一句话总结
 

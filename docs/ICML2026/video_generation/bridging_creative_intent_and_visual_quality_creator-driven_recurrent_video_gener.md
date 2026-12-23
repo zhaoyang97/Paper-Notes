@@ -12,6 +12,9 @@ tags:
   - "迭代精修"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Creative Intent and Visual Quality: Creator-Driven Recurrent Video Generation with Agentic Feedback Loops
 
 **会议**: ICML 2026（Workshop on Human-AI Co-Creativity）  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成  
 **关键词**: 人机协作, 视频生成, 多智能体反馈, 人格化模拟, 迭代精修  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/](https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/)  
 
 ## 一句话总结
 CHIEF 把创作者放在视频生成迭代循环的中心，用"人格化的多模态 LLM 观众智能体"自动给生成视频写主观影评、再由翻译器把杂乱反馈结构化成可执行的提示词改动，让没有任何拍片经验的中学生也能从 1 分钟短片做到一部 10 分钟有完整剧情的短片。

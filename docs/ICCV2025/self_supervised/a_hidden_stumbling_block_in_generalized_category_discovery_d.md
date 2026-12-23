@@ -13,6 +13,9 @@ tags:
   - "即插即用模块"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention
 
 **会议**: ICCV 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Afleve/AFGCD](https://github.com/Afleve/AFGCD)  
 **领域**: 其他  
 **关键词**: 广义类别发现, 注意力聚焦, Token剪枝, ViT, 细粒度识别  
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/](https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/)  
 
 ## 一句话总结
 本文发现GCD任务中ViT模型在处理无标签数据时存在注意力分散（关注背景而非前景目标）的隐患，提出Attention Focusing (AF)机制，通过Token重要性评估 (TIME) + Token自适应剪枝 (TAP) 级联去除无关token，在SimGCD上取得最高15.4%的提升，且计算开销极小。

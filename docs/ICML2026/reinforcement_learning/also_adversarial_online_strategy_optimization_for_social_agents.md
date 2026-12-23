@@ -13,6 +13,9 @@ tags:
   - "Sotopia"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALSO: Adversarial Online Strategy Optimization for Social Agents
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Babylonehy/ALSO  
 **领域**: 多智能体 / 社会智能  
 **关键词**: LLM社会智能, 多智能体模拟, 在线策略优化, 对抗多臂老虎机, Sotopia  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/](https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/)  
 
 ## 一句话总结
 ALSO 把 LLM 社会智能模拟中的动态策略选择建模为对抗在线 bandit，并用轻量级奖励代理模型从对话历史中泛化稀疏反馈，在 Sotopia-Hard 上把整体分数从 3.02 提升到 3.53，尤其显著改善关系维度。

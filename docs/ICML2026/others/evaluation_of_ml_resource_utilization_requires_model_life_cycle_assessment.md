@@ -12,13 +12,17 @@ tags:
   - "可持续 AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Evaluation of ML Resource Utilization Requires Model Life Cycle Assessment
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07632](https://arxiv.org/abs/2606.07632)  
 **代码**: 无（立场论文）  
 **领域**: Green AI / ML 资源与环境影响评估  
-**关键词**: 生命周期评估, 能耗与碳排, 嵌入式成本, 功能单元, 可持续 AI
+**关键词**: 生命周期评估, 能耗与碳排, 嵌入式成本, 功能单元, 可持续 AI  
+**网页版**: [https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/](https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/)  
 
 ## 一句话总结
 这是一篇立场（Position）论文，主张评估 ML 模型的资源消耗与环境影响不能再只盯"单次训练"或"单次推理"的边际成本，而应借鉴工业生态学成熟的**生命周期评估（LCA）**，把硬件制造的嵌入式成本到训练/推理的运营成本在整条研发-部署生命周期上聚合归因，并给出了一套 LCA-for-ML 的四阶段方法、成本归因公式与 OLMo2 案例。

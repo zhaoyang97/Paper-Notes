@@ -13,13 +13,17 @@ tags:
   - "推理期适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/transducing_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/transducing_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transducing Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qOyF214xmg](https://openreview.net/forum?id=qOyF214xmg)  
 **代码**: https://github.com/rycolab/transducing-language-models  
 **领域**: NLP理解 / LLM效率  
-**关键词**: 有限状态转录器, 字符串变换, 子词到字节, 前缀概率, 推理期适配
+**关键词**: 有限状态转录器, 字符串变换, 子词到字节, 前缀概率, 推理期适配  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/transducing_language_models/](https://papernotes.org/ICLR2026/llm_nlp/transducing_language_models/)  
 
 ## 一句话总结
 这篇论文把"对语言模型输出做确定性字符串变换"这件工程上的小事，正式抬升为一类全新的语言模型——用有限状态转录器（FST）编码变换、再与预训练 LM 组合，配上一套能在有限时间内对所有"映射到目标串的源串"求和的算法，从而**不改任何模型参数**就给变换后的模型补上自回归接口（逐符号下一符号分布、前缀概率、条件化），在"子词→字节""子词→词""DNA→氨基酸"三个场景上验证了推理期适配。

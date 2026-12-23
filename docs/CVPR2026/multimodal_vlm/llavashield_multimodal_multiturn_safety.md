@@ -13,13 +13,17 @@ tags:
   - "风险分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVAShield: Safeguarding Multimodal Multi-Turn Dialogues in Vision-Language Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.25896](https://arxiv.org/abs/2509.25896)  
 **代码**: [项目主页](https://leost123456.github.io/LLaVAShield/)  
 **领域**: 多模态VLM / AI安全  
-**关键词**: 多模态多轮对话安全, 内容审核, 红队测试, MCTS, 风险分类
+**关键词**: 多模态多轮对话安全, 内容审核, 红队测试, MCTS, 风险分类  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/](https://papernotes.org/CVPR2026/multimodal_vlm/llavashield_multimodal_multiturn_safety/)  
 
 ## 一句话总结
 针对VLM多模态多轮对话中的恶意意图隐蔽性、上下文风险累积和跨模态联合风险三大挑战，构建4,484个标注对话的MMDS数据集和基于MCTS的MMRT红队框架，提出LLaVAShield审计模型，在用户/助手两侧分别达到F1 95.71%/92.24%，大幅超越GPT-5-mini等基线。

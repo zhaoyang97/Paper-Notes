@@ -13,6 +13,9 @@ tags:
   - "在线聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routers Learn the Geometry of Their Experts: Geometric Coupling in Sparse Mixture-of-Experts
 
 **会议**: NeurIPS 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/sagearc/router-expert-geometry](https://github.com/sagearc/router-expert-geometry)  
 **领域**: 其他  
 **关键词**: 稀疏混合专家, 路由机制, 几何耦合, 负载均衡, 在线聚类  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/](https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/)  
 
 ## 一句话总结
 论文揭示了稀疏混合专家（SMoE）中路由器与对应专家之间由反向传播链式法则内生诱导的「几何耦合」机制，指明传统辅助负载均衡损失会引入全局干扰梯度并导致路由器几何坍缩，并基于此设计了无需可学习参数的在线 K-Means 质心路由器。

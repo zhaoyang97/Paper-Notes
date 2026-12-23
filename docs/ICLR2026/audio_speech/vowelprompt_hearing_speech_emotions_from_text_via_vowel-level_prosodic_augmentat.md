@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VowelPrompt: Hearing Speech Emotions from Text via Vowel-level Prosodic Augmentation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06270](https://arxiv.org/abs/2602.06270)  
 **代码**: 无  
 **领域**: 语音情感识别  
-**关键词**: 语音情感识别, 韵律特征, 元音级, LLM推理, GRPO
+**关键词**: 语音情感识别, 韵律特征, 元音级, LLM推理, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/](https://papernotes.org/ICLR2026/audio_speech/vowelprompt_hearing_speech_emotions_from_text_via_vowel-level_prosodic_augmentat/)  
 
 ## 一句话总结
 提出 VowelPrompt，基于语音学证据提取元音级韵律描述符（音高/能量/时长），转为自然语言增强 LLM 的情感识别 prompt，配合 SFT+GRPO 两阶段训练，在零样本/微调/跨域/跨语言条件下一致超越 SOTA，同时生成可解释的情感推理。

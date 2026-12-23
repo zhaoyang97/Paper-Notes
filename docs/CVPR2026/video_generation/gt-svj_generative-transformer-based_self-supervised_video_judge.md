@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-SVJ: Generative-Transformer-Based Self-Supervised Video Judge For Efficient Video Reward Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Shekhar_GT-SVJ_Generative-Transformer-Based_Self-Supervised_Video_Judge_For_Efficient_Video_Reward_Modeling_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/sasuke-ss1/GT-SVJ (有)  
 **领域**: 视频生成 / 奖励建模 / 自监督  
-**关键词**: 视频奖励模型, 能量模型, 对比学习, 时序对齐, RLHF
+**关键词**: 视频奖励模型, 能量模型, 对比学习, 时序对齐, RLHF  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/](https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/)  
 
 ## 一句话总结
 这篇论文把一个现成的视频生成模型（CogVideoX）改造成视频奖励模型——通过能量模型 + 对比学习先训出一个能区分"真实/退化"视频的判别器，再两步对齐人类偏好，仅用 30K 人工标注就在 GenAI-Bench、MonteBench 上超过用几十万到两百万标注的 VLM 奖励模型。

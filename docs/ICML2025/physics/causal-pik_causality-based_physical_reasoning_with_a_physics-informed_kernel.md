@@ -13,13 +13,17 @@ tags:
   - "主动探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-PIK: Causality-based Physical Reasoning with a Physics-Informed Kernel
 
 **会议**: ICML 2025  
 **arXiv**: [2505.22861](https://arxiv.org/abs/2505.22861)  
 **代码**: 无  
 **领域**: 科学计算  
-**关键词**: 物理推理, 因果推理, 贝叶斯优化, 物理信息核函数, 主动探索
+**关键词**: 物理推理, 因果推理, 贝叶斯优化, 物理信息核函数, 主动探索  
+**网页版**: [https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
 
 ## 一句话总结
 

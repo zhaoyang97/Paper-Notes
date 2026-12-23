@@ -13,13 +13,17 @@ tags:
   - "probabilistic scoring"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICE: Discrete Interpretable Comparative Evaluation with Probabilistic Scoring for RAG
 
 **会议**: NeurIPS 2025 (ResponsibleFM Workshop)  
 **arXiv**: [2512.22629](https://arxiv.org/abs/2512.22629)  
 **代码**: [GitHub](https://github.com/shiyan-liu/DICE)  
 **领域**: LLM效率 / RAG评估  
-**关键词**: RAG evaluation, LLM-as-judge, pairwise comparison, Swiss tournament, probabilistic scoring
+**关键词**: RAG evaluation, LLM-as-judge, pairwise comparison, Swiss tournament, probabilistic scoring  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/](https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/)  
 
 ## 一句话总结
 提出 DICE 框架，通过两阶段评估（证据耦合深度分析 + 概率化 {A,B,Tie} 打分）和瑞士赛制锦标赛实现 RAG 系统的可解释、鲁棒、高效评估，在中文金融 QA 数据集上达到 85.7% 人类专家一致率，远超 RAGAS（45.7%）。

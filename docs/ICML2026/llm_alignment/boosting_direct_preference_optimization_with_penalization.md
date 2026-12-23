@@ -13,13 +13,17 @@ tags:
   - "SimNPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Direct Preference Optimization with Penalization
 
 **会议**: ICML2026  
 **arXiv**: [2606.12505](https://arxiv.org/abs/2606.12505)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 偏好优化  
-**关键词**: DPO、偏好优化、参考贪婪响应、门控惩罚、SimNPO
+**关键词**: DPO、偏好优化、参考贪婪响应、门控惩罚、SimNPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/](https://papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/)  
 
 ## 一句话总结
 本文提出 DPOP（Direct Preference Optimization with Penalization），在标准 DPO 偏好损失之外，额外**惩罚"参考模型自己对同一 prompt 贪婪解码出的响应" $y_g$**，并用一个 detached 门控只在"策略当前仍把被拒响应排在被选响应之上"时才激活这个惩罚，从而把 DPO 一直没用上的参考-贪婪信号变成有效的离线对齐信号，在 AlpacaEval 2.0 上以长度控制胜率超过 DPO/SimPO/AlphaDPO。

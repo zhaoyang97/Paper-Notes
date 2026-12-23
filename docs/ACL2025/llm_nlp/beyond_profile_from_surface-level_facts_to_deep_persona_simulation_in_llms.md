@@ -13,13 +13,17 @@ tags:
   - "多任务微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Profile: From Surface-Level Facts to Deep Persona Simulation in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12988](https://arxiv.org/abs/2502.12988)  
 **代码**: [https://github.com/CharacterBot](https://github.com/CharacterBot)  
 **领域**: LLM / 角色扮演  
-**关键词**: 深度人格模拟, CharLoRA, 鲁迅, 风格迁移, 多任务微调
+**关键词**: 深度人格模拟, CharLoRA, 鲁迅, 风格迁移, 多任务微调  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/](https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/)  
 
 ## 一句话总结
 提出 CharacterBot，通过 4 个训练任务（视角重建预训练 + 选择题/生成式QA/风格迁移微调）和 CharLoRA 参数更新机制，从鲁迅 17 部杂文集中学习其语言风格和深层思想模式，在语言准确性和观点理解上显著超越各基线。

@@ -13,13 +13,17 @@ tags:
   - "模型无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptMoE: A Segmentation Refinement Framework Leveraging Mixture of Experts for Improved Prompting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Price_PromptMoE_A_Segmentation_Refinement_Framework_Leveraging_Mixture_of_Experts_for_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 分割精修 / Segmentation Refinement  
-**关键词**: 分割精修, 混合专家, SAM, prompt 生成, 模型无关
+**关键词**: 分割精修, 混合专家, SAM, prompt 生成, 模型无关  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/](https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/)  
 
 ## 一句话总结
 PromptMoE 把"给 SAM 出 prompt 来精修粗糙掩码"这件事，从固定启发式规则改成一个混合专家（MoE）问题：用 10 个互补的逐像素视觉线索当专家、一个稀疏路由器只挑出最相关的两个专家融合成引导图、再用一个空间多样化的采点模块在引导图上放置 prompt，在 5 个 benchmark 上相对最强基线平均提升 +6.24 IoU / +8.99 BIoU。

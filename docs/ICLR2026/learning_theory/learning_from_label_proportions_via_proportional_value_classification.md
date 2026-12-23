@@ -14,6 +14,9 @@ tags:
   - "FFT聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Label Proportions via Proportional Value Classification
 
 **会议**: ICLR2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: OpenReview conference paper  
 **代码**: https://github.com/TianhaoMa5/ICLR2026_LLP-PVC  
 **领域**: 弱监督学习 / Learning from Label Proportions / 学习理论  
-**关键词**: 标签比例学习, 弱监督学习, 比例值分类, 过平滑, FFT聚合
+**关键词**: 标签比例学习, 弱监督学习, 比例值分类, 过平滑, FFT聚合  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/](https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/)  
 
 ## 一句话总结
 本文把 Learning from Label Proportions 中的“匹配袋内平均预测”改写成一个袋级比例值分类任务，通过可逆的实例后验聚合与 FFT 加速计算，让模型在只看标签比例的情况下学到更尖锐的实例级分类器，并在多种袋构造策略上显著优于现有 LLP 方法。

@@ -13,13 +13,17 @@ tags:
   - "自蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Logit-based Knowledge Distillation of Deep Spiking Neural Networks for Full-Range Timestep Deployment
 
 **会议**: ICML 2025  
 **arXiv**: [2501.15925](https://arxiv.org/abs/2501.15925)  
 **代码**: [GitHub](https://github.com/Intelli-Chip-Lab/snn_temporal_decoupling_distillation)  
 **领域**: 人类理解  
-**关键词**: 脉冲神经网络, 知识蒸馏, 时间解耦, 全范围时间步部署, 自蒸馏
+**关键词**: 脉冲神经网络, 知识蒸馏, 时间解耦, 全范围时间步部署, 自蒸馏  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/](https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/)  
 
 ## 一句话总结
 

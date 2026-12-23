@@ -13,13 +13,17 @@ tags:
   - "迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mamba-Adaptor: State Space Model Adaptor for Visual Recognition
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.12685](https://arxiv.org/abs/2505.12685)  
 **代码**: 无  
 **领域**: 模型压缩 / 高效适配  
-**关键词**: Mamba适配器, 状态空间模型, 可学习记忆选择, 多尺度空间卷积, 迁移学习
+**关键词**: Mamba适配器, 状态空间模型, 可学习记忆选择, 多尺度空间卷积, 迁移学习  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/](https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/)  
 
 ## 一句话总结
 

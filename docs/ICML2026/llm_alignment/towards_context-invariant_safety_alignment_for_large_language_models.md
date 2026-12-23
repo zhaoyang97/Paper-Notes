@@ -13,13 +13,17 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Context-Invariant Safety Alignment for Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20994](https://arxiv.org/abs/2605.20994)  
 **代码**: 未公开  
 **领域**: 对齐RLHF  
-**关键词**: 上下文不变性、安全对齐、GRPO、不变风险最小化、奖励黑客
+**关键词**: 上下文不变性、安全对齐、GRPO、不变风险最小化、奖励黑客  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/](https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/)  
 
 ## 一句话总结
 作者提出 AIR（Anchor Invariance Regularization），把可验证 prompt 当作"锚"、用 stop-gradient 只把开放式变体往锚的表现上拉，作为辅助损失插入 GRPO，在安全/道德/数学三域把 OOD 组级一致性平均提升 33.49%、ID 提升 12.71%。

@@ -13,13 +13,17 @@ tags:
   - "时序融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseLaneSTP: Leveraging Spatio-Temporal Priors with Sparse Transformers for 3D Lane Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2601.04968](https://arxiv.org/abs/2601.04968)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 3D车道线检测, 稀疏Transformer, 时空先验, Catmull-Rom样条, 时序融合
+**关键词**: 3D车道线检测, 稀疏Transformer, 时空先验, Catmull-Rom样条, 时序融合  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/](https://papernotes.org/ICCV2025/autonomous_driving/sparselanestp_leveraging_spatio-temporal_priors_with_sparse_transformers_for_3d_/)  
 
 ## 一句话总结
 

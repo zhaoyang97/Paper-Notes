@@ -13,6 +13,9 @@ tags:
   - "离线RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/universal_value-function_uncertainties/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/universal_value-function_uncertainties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Value-Function Uncertainties
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/anyboby/universal-value-function-uncertainties  
 **领域**: 强化学习  
 **关键词**: 认识不确定性, 价值函数, 随机网络蒸馏, 神经正切核, 离线RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/universal_value-function_uncertainties/](https://papernotes.org/ICLR2026/reinforcement_learning/universal_value-function_uncertainties/)  
 
 ## 一句话总结
 本文提出 UVU（Universal Value-Function Uncertainties），用一个在线网络与一个固定随机目标网络之间的预测误差来度量价值函数的认识不确定性——关键在于在线网络不是直接回归目标输出（那只能得到 RND 式的"近视"不确定性），而是用目标网络生成的合成奖励做 TD 学习，从而让预测误差自动累积"未来轨迹上的不确定性"；理论上在无限宽度极限下该误差严格等于一个 universal Q 函数集成的方差，实验上在离线多任务任务拒绝场景里以单模型达到大集成的性能且大幅省算力。

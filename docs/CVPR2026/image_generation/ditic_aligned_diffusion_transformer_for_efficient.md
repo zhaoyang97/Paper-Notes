@@ -14,13 +14,17 @@ tags:
   - "variance-guided"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT-IC: Aligned Diffusion Transformer for Efficient Image Compression
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.13162](https://arxiv.org/abs/2603.13162)  
 **代码**: [项目页](https://njuvision.github.io/DiT-IC/)  
 **领域**: 图像压缩 / 生成模型  
-**关键词**: diffusion transformer, image compression, one-step diffusion, flow matching, latent alignment, variance-guided
+**关键词**: diffusion transformer, image compression, one-step diffusion, flow matching, latent alignment, variance-guided  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/](https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/)  
 
 ## 一句话总结
 

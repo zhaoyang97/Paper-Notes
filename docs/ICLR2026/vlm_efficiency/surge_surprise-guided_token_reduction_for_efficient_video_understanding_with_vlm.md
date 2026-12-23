@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURGE: Surprise-Guided Token Reduction for Efficient Video Understanding with VLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rCFPSIjqMf](https://openreview.net/forum?id=rCFPSIjqMf)  
 **代码**: https://github.com/BarryTang22/SURGE  
 **领域**: 多模态VLM / 视频理解 / VLM效率  
-**关键词**: token 裁剪, 视频 VLM, 时间预测, 惊奇度, 免训练
+**关键词**: token 裁剪, 视频 VLM, 时间预测, 惊奇度, 免训练  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/](https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/)  
 
 ## 一句话总结
 SURGE 用「token 在时间上是否可预测」来度量惊奇度（surprise）——可预测的冗余 token 被裁掉、不可预测的新信息 token 被保留，免训练、不挑骨干网络，在五个视频理解基准上把 token 数压到原来的 1/7、prefill 成本砍掉 86–98%，精度却与全 token 基线相差不超过 ±1 分。

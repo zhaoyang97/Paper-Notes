@@ -13,6 +13,9 @@ tags:
   - "思维链"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **数据集**: [https://huggingface.co/datasets/JokerJan/MMR-VBench](https://huggingface.co/datasets/JokerJan/MMR-VBench)  
 **领域**: 多模态视频推理 / Benchmark  
 **关键词**: 视频推理, 多帧推理, 隐式推理, MLLM 评测, 思维链  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/)  
 
 ## 一句话总结
 MMR-V 是一个面向"视频深度推理"的评测基准，强调跨长程多帧的证据挖掘与"言外之意"的隐式推理，揭示出当前最强的 Gemini-2.5-pro 也只有 64.3% 准确率，且 CoT 与 test-time scaling 几乎无效。

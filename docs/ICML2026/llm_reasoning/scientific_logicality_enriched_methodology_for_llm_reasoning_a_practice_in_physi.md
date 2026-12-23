@@ -13,13 +13,17 @@ tags:
   - "PhysLogic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scientific Logicality Enriched Methodology for LLM Reasoning: A Practice in Physics
 
 **会议**: ICML2026  
 **arXiv**: [2605.17104](https://arxiv.org/abs/2605.17104)  
 **代码**: https://github.com/ScienceOne-AI/PhysLogic  
 **领域**: LLM 推理 / 科学推理 / 物理 QA  
-**关键词**: 科学逻辑性、逻辑性评估、SFT 数据筛选、物理推理、PhysLogic
+**关键词**: 科学逻辑性、逻辑性评估、SFT 数据筛选、物理推理、PhysLogic  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/](https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/)  
 
 ## 一句话总结
 本文首次系统研究 LLM 科学推理中的"逻辑性"，提出"逻辑保真度 / 因果连接 / 推理进展" 三维评估指标，并基于该指标构造两种 SFT 数据采样方法（风格迁移 RST、逻辑蒸馏 Logic-Distill），在自建的 PhysLogic 基准与三个公开物理 benchmark 上把 7B 模型的逻辑性与答题准确率同时提了一大截。

@@ -14,13 +14,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARTONOMY: Large Multimodal Models with Part-Level Visual Understanding
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.20759](https://arxiv.org/abs/2505.20759)  
 **代码**: [GitHub](https://github.com/AnselBlume/partonomy)  
 **领域**: 分割 / 多模态  
-**关键词**: 部件级理解, LMM, 解释性部件分割, span标记, mask反馈, benchmark
+**关键词**: 部件级理解, LMM, 解释性部件分割, span标记, mask反馈, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/](https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/)  
 
 ## 一句话总结
 提出 Partonomy 部件级分割 benchmark（862 部件标签/534 物体标签）和 Plum 模型（用 span 标记替代 [SEG] token + mask 反馈循环），发现 SOTA 分割 LMM 在部件理解上仅 5.9% gIoU，Plum 通过避免分布偏移和利用历史预测显著提升。

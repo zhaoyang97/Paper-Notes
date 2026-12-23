@@ -13,13 +13,17 @@ tags:
   - "逆事实效用奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20616](https://arxiv.org/abs/2605.20616)  
 **OpenReview**: [https://openreview.net/forum?id=SR1n2zkaBO](https://openreview.net/forum?id=SR1n2zkaBO)  
 **领域**: LLM Agent  
-**关键词**: 语言智能体, 离线记忆整合, 区域重写, 强化学习, 逆事实效用奖励
+**关键词**: 语言智能体, 离线记忆整合, 区域重写, 强化学习, 逆事实效用奖励  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/](https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/)  
 
 ## 一句话总结
 受互补学习系统理论启发，Auto-Dreamer 将智能体快速单轮记忆写入与慢速离线区域重写解耦，利用带有逆事实效用奖励的 GRPO 训练整合策略，在显著压缩记忆库体积（最高缩减 12 倍）的同时显著提升下游多轮任务成功率。

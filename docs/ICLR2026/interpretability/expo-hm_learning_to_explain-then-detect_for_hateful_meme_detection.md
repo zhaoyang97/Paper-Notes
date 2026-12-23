@@ -13,13 +13,17 @@ tags:
   - "条件决策熵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPO-HM: Learning to Explain-then-Detect for Hateful Meme Detection
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.08630](https://arxiv.org/abs/2510.08630)  
 **代码**: [GitHub](https://github.com/JingbiaoMei/ExPO-HM)  
 **领域**: 可解释性  
-**关键词**: 仇恨言论检测, 多模态, GRPO, 课程学习, 条件决策熵, 可解释性
+**关键词**: 仇恨言论检测, 多模态, GRPO, 课程学习, 条件决策熵, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/](https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "频率偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoNE: Precise Single-Token Number Embeddings via Fourier Features
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g0vtWmwDDh](https://openreview.net/forum?id=g0vtWmwDDh)  
 **领域**: LLM预训练 / 数字表征 / Tokenization  
-**关键词**: 数字嵌入, Fourier 特征, 单 token, 算术任务, 频率偏差
+**关键词**: 数字嵌入, Fourier 特征, 单 token, 算术任务, 频率偏差  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/](https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/)  
 
 ## 一句话总结
 FoNE 用一组不同周期的正余弦（Fourier 特征）把任意数字直接映射成**单个 token** 的嵌入，每位数字只占 2 维，从而绕过分词碎片化与频率偏差；一个 38M 的从零训练 Transformer 在加减乘上就能超过微调的 Llama-3.2-1B，并且是唯一在十万级测试样本上达到 100% 准确率的方法。

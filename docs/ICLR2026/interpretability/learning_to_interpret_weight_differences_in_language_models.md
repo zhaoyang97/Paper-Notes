@@ -14,6 +14,9 @@ tags:
   - "Diff Interpretation Tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Interpret Weight Differences in Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Aviously/diff-interpretation-tuning](https://github.com/Aviously/diff-interpretation-tuning)  
 **领域**: 可解释性 / 模型自省 / AI 安全  
 **关键词**: weight diff, 微调可解释性, LoRA, 模型自省, 后门检测, Diff Interpretation Tuning  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/](https://papernotes.org/ICLR2026/interpretability/learning_to_interpret_weight_differences_in_language_models/)  
 
 ## 一句话总结
 通过用「合成的、带标注的权重差」训练一个 LoRA 适配器（DIT-adapter），让任意微调过的语言模型能够**用自然语言描述自己被微调改变了什么**，从而把不可读的权重差（weight diff）转成可读的行为说明。

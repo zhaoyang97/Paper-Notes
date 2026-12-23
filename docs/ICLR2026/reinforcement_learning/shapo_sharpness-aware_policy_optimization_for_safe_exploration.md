@@ -13,13 +13,17 @@ tags:
   - "Fisher 信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAPO: Sharpness-Aware Policy Optimization for Safe Exploration
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7cUxi8LbKD](https://openreview.net/forum?id=7cUxi8LbKD)  
 **代码**: https://anonymous.4open.science/r/Safe-Policy-Optimization-813E (有)  
 **领域**: 强化学习 / 安全强化学习  
-**关键词**: 安全探索, 锐度感知优化, 认识不确定性, 策略优化, Fisher 信息
+**关键词**: 安全探索, 锐度感知优化, 认识不确定性, 策略优化, Fisher 信息  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/](https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/)  
 
 ## 一句话总结
 SHAPO 把锐度感知优化（SAM）搬到策略更新上：不在当前参数 $\theta_0$ 处取梯度，而是先在 Fisher/KL 几何下找到一个让目标"变差"的邻近参数 $\theta_0+\epsilon_{\text{Down}}$，再用那里的梯度去更新策略，从而对 actor 的认识不确定性保持悲观，在多个连续控制任务上同时改善安全性与回报、显著拓宽安全-效率 Pareto 前沿。

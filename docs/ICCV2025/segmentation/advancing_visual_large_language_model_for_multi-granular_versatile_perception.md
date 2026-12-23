@@ -13,13 +13,17 @@ tags:
   - "全景分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Visual Large Language Model for Multi-granular Versatile Perception
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.16213](https://arxiv.org/abs/2507.16213)  
 **代码**: 无（论文提到 "The code will be available here" 但未给出链接）  
 **领域**: 分割/目标检测  
-**关键词**: VLLM, 多粒度感知, 统一框架, CoT数据策划, 全景分割
+**关键词**: VLLM, 多粒度感知, 统一框架, CoT数据策划, 全景分割  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/](https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/)  
 
 ## 一句话总结
 本文提出 MVP-LM，一个基于视觉大语言模型的多粒度通用感知框架，通过创新的多粒度解码器和 CoT 启发的数据统一策略，首次在单一模型中同时支持词级/句级指令下的框/掩膜预测四种感知组合，在全景分割、目标检测、视觉定位和指示表达分割等任务上取得有竞争力的性能。

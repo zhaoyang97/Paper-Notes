@@ -13,13 +13,17 @@ tags:
   - "区域引导奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZoomEarth: Active Perception for Ultra-High-Resolution Geospatial Vision-Language Tasks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ZoomEarth_Active_Perception_for_Ultra-High-Resolution_Geospatial_Vision-Language_Tasks_CVPR_2026_paper.html)  
 **代码**: https://earth-insights.github.io/ZoomEarth (有，承诺开源数据与代码)  
 **领域**: 遥感 / 多模态VLM  
-**关键词**: 超高分辨率遥感, 主动感知, 裁剪-放大, GRPO, 区域引导奖励
+**关键词**: 超高分辨率遥感, 主动感知, 裁剪-放大, GRPO, 区域引导奖励  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/](https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/)  
 
 ## 一句话总结
 针对超高分辨率（UHR）遥感影像「整张喂进去信息冗余、缩小又丢细节」的死结，ZoomEarth 让一个 3B 的 VLM 像人一样先看全局再「放大」感兴趣区域：模型自己预测 ROI 框、从原始高清图裁出局部回喂细看，靠 SFT + GRPO 两阶段训练，并用一个新的「区域引导奖励」缓解 IoU 奖励在 UHR 上恒为零的稀疏问题，在自建基准 LRS-GRO 和三个公开 UHR 遥感基准上零样本拿下 SOTA。

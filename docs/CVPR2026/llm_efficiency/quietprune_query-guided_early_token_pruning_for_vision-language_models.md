@@ -13,13 +13,17 @@ tags:
   - "投影器逆变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuietPrune: Query-Guided Early Token Pruning for Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_QuietPrune_Query-Guided_Early_Token_Pruning_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 视觉 token 剪枝、VLM 加速、早剪枝、查询引导、投影器逆变换
+**关键词**: 视觉 token 剪枝、VLM 加速、早剪枝、查询引导、投影器逆变换  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/](https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/)  
 
 ## 一句话总结
 QuietPrune 提出**查询引导的早剪枝**：在 ViT 前向过程中、而非传统的 ViT 之后，就把与文本查询无关的视觉 token 剪掉——通过把 VLM 投影器做**逆变换**得到的轻量适配器，把文本查询转成一个视觉域的 `[Q-CLS]` token 来提供文本指导，再以 2×2 分组的半结构化方式剪枝并聚合冗余 token，在 Qwen3-VL / InternVL3 上把 prefill 延迟最多降 19.0%、同时比现有晚剪枝方法精度高 4.2%。

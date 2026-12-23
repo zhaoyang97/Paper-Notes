@@ -13,13 +13,17 @@ tags:
   - "实时渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Recon: Harnessing Image-Based Rendering for General-Purpose Neural Radiance Fields
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.11131](https://arxiv.org/abs/2403.11131)  
 **代码**: [有](https://github.com/GATECH-EIC/Omni-Recon)  
 **领域**: 重建与渲染  
-**关键词**: NeRF, 通用3D重建, 图像基渲染, 零样本场景理解, 实时渲染
+**关键词**: NeRF, 通用3D重建, 图像基渲染, 零样本场景理解, 实时渲染  
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/](https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "局部最优逃逸"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDBA Revisited: Unleashing the Power of Guided Local Search for Distributed Constraint Optimization
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.06899](https://arxiv.org/abs/2508.06899)  
 **代码**: [GitHub](https://github.com/ycdeng-ntu/DGLS)  
 **领域**: LLM评测  
-**关键词**: DCOP, 引导式局部搜索, 惩罚蒸发, 势博弈, 局部最优逃逸
+**关键词**: DCOP, 引导式局部搜索, 惩罚蒸发, 势博弈, 局部最优逃逸  
+**网页版**: [https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/](https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/)  
 
 ## 一句话总结
 

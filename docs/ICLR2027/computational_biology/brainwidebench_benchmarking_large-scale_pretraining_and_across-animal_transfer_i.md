@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.22064](https://arxiv.org/abs/2609.22064)  
 **OpenReview**: [https://openreview.net/forum?id=n4jJegAcQz](https://openreview.net/forum?id=n4jJegAcQz)  
 **领域**: 计算生物  
-**关键词**: 神经基础模型, 跨个体迁移, 多脑区电生理, 神经解码, 基准测试
+**关键词**: 神经基础模型, 跨个体迁移, 多脑区电生理, 神经解码, 基准测试  
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/](https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/)  
 
 ## 一句话总结
 本文基于国际大脑实验室（IBL）覆盖 139 只小鼠、276 个脑区、超 600 小时的 Brainwide Map 单脉冲电生理数据，提出面向多脑区跨个体迁移的统一评测基准 BrainWideBench，涵盖行为解码、神经活动预测与脑区身份识别三大任务套件，并系统评测了主流单会话模型与大规模预训练模型的迁移能力与局限。

@@ -13,6 +13,9 @@ tags:
   - "多尺度表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPATIA: Multimodal Generation and Prediction of Spatial Cell Phenotypes
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mims-harvard/SPATIA  
 **领域**: 计算生物学 / 空间转录组 / 多模态生成  
 **关键词**: 空间转录组、细胞表型、流匹配、最优传输、多尺度表示  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/](https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/)  
 
 ## 一句话总结
 面向"细胞形态 + 基因表达 + 空间位置"三模态联合建模的空间转录组难题，SPATIA 用 **细胞→niche→组织** 的层级注意力学统一表示，并配一个**空间条件的形态生成模块**（弱配对 + 置信度感知的最优传输重加权 + 形态-profile 对齐流匹配），在 25.9M 细胞、12 个任务上同时刷新生成与预测 SOTA。

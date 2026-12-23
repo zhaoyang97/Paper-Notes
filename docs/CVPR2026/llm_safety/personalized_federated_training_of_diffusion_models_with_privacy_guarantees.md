@@ -12,13 +12,17 @@ tags:
   - "隐私攻击防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Federated Training of Diffusion Models with Privacy Guarantees
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 联邦学习, 扩散模型, 差分隐私, 个性化, 隐私攻击防御
+**关键词**: 联邦学习, 扩散模型, 差分隐私, 个性化, 隐私攻击防御  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/](https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/)  
 
 ## 一句话总结
 PFDM 把扩散模型的反向去噪过程拆成"客户端私有去噪器 + 服务器共享去噪器"两块，客户端只上传经裁剪并前向加噪后的数据，从而对每个数据点给出形式化的本地差分隐私（LDP）保证；共享模型只见加噪数据、单独无法复现任何客户端样本，而协同又能显著提升少数类/欠表示类的生成质量。

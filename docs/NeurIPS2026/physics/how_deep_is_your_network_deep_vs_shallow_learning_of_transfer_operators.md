@@ -13,12 +13,16 @@ tags:
   - "谱分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How deep is your network? Deep vs. shallow learning of transfer operators
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.19930](https://arxiv.org/abs/2509.19930)  
 **领域**: 物理与科学计算  
-**关键词**: 转移算子, Koopman算子, 随机神经网络, 变分原理, 谱分解
+**关键词**: 转移算子, Koopman算子, 随机神经网络, 变分原理, 谱分解  
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/](https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/)  
 
 ## 一句话总结
 本文提出了基于随机神经网络与变分原理的动力系统转移算子学习框架 RaNNDy，固定隐层随机特征权重并仅训练输出层，将谱分解与本征函数学习转化为解析特征值求解，在保持与深度 VAMPnets 相当精度的同时实现了两到三个数量级的训练加速。

@@ -13,13 +13,17 @@ tags:
   - "幻觉抑制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Radiology Report Generation: From Narrative Flow to Topic-Guided Findings
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nV3SAjFlyv](https://openreview.net/forum?id=nV3SAjFlyv)  
 **代码**: 待确认  
 **领域**: 医学图像 / 多模态VLM  
-**关键词**: 放射报告生成、视觉接地、主题分解、解剖分割、幻觉抑制
+**关键词**: 放射报告生成、视觉接地、主题分解、解剖分割、幻觉抑制  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/](https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/)  
 
 ## 一句话总结
 本文指出"模仿放射科医生叙事流"的报告生成范式会让 VLM 过度依赖语言先验、削弱视觉接地，于是提出 LLaVA-TA：把整篇报告拆成按解剖区域组织的独立主题、每个主题只看全图+对应解剖 mask 单独生成一句话发现，在 MIMIC-CXR 上把 RadGraph F1（report 级 29.4→34.3、topic 级最高 44.0）和 CheXpert F1 大幅刷新。

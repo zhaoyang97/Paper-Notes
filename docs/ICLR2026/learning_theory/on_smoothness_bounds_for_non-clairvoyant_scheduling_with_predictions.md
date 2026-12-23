@@ -14,13 +14,17 @@ tags:
   - "对抗下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Smoothness Bounds for Non-Clairvoyant Scheduling with Predictions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zcn4n57lHg](https://openreview.net/forum?id=Zcn4n57lHg)  
 **代码**: 无  
 **领域**: 学习增强算法理论 / 在线调度  
-**关键词**: 带预测算法, 平滑性, 非透视调度, 竞争比, 对抗下界
+**关键词**: 带预测算法, 平滑性, 非透视调度, 竞争比, 对抗下界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/](https://papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/)  
 
 ## 一句话总结
 本文重新定义了「带预测算法」里的平滑性（smoothness）指标——只在「预测确实提供了额外信息」的实例子集上度量竞争比，从而避免旧定义被无信息实例污染；并在此新指标下为三类非透视调度问题给出了更紧的下界与匹配算法（单机总完成时间 $\eta$ 下界 + $\eta^2$ 算法、并行同速机 makespan $2-O(\eta^{-2})$ 下界 + $O(\eta^2)$ 算法、相关速度机 makespan 紧的 $\lceil\log\eta\rceil$ 界）。

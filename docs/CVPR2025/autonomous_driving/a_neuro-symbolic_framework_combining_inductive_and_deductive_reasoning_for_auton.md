@@ -13,13 +13,17 @@ tags:
   - "可解释规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Neuro-Symbolic Framework Combining Inductive and Deductive Reasoning for Autonomous Driving Planning
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12421](https://arxiv.org/abs/2603.12421)  
 **代码**: 无  
 **领域**: 自动驾驶 / 神经符号系统  
-**关键词**: 神经符号系统, LLM推理, ASP逻辑编程, 运动学自行车模型, 可解释规划
+**关键词**: 神经符号系统, LLM推理, ASP逻辑编程, 运动学自行车模型, 可解释规划  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/](https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/)  
 
 ## 一句话总结
 本文提出首个将 ASP 符号推理决策以可学习嵌入形式直接嵌入端到端规划器轨迹解码的神经-符号框架，用 LLM 动态提取场景规则、Clingo 求解器进行逻辑仲裁、可微 KBM 生成物理可行轨迹并配合神经残差修正，在 nuScenes 上 L₂ 误差 0.57m、碰撞率 0.075%、TPC 0.47m 全面超越 MomAD。

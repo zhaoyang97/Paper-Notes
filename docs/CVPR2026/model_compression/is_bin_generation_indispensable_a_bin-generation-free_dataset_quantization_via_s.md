@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Bin Generation Indispensable? A Bin-Generation-Free Dataset Quantization via Semantic Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Is_Bin_Generation_Indispensable_A_Bin-Generation-Free_Dataset_Quantization_via_Semantic_CVPR_2026_paper.html)  
 **代码**: https://github.com/MaijieDeng/BGFDQ  
 **领域**: 模型压缩 / 数据集量化 / 核心集选择  
-**关键词**: 数据集量化, 核心集选择, KNN 近邻, 自适应 patch dropping, 可扩展性
+**关键词**: 数据集量化, 核心集选择, KNN 近邻, 自适应 patch dropping, 可扩展性  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/](https://papernotes.org/CVPR2026/model_compression/is_bin_generation_indispensable_a_bin-generation-free_dataset_quantization_via_s/)  
 
 ## 一句话总结
 针对数据集量化里「bin 生成」步骤随同类样本数立方增长、大规模数据集跑不动，以及固定 patch 丢弃比例无法适配样本冗余差异的两大痛点，BGFDQ 用轻量 KNN 近邻识别替代昂贵的 bin 生成、用近邻感知的核心集选择保覆盖去冗余、再用语义偏移自适应地为每张图选丢弃比例，把复杂度从 $O(CM^3)$ 降到 $O(CM^2)$，在四个分类基准上稳定超过 SOTA（CIFAR-100 最高 +5%），还能扩展到单类 20 万样本（bin 生成法直接 OOM）。

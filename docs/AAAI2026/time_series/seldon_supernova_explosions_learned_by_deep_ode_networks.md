@@ -13,6 +13,9 @@ tags:
   - "不规则时序预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SELDON: Supernova Explosions Learned by Deep ODE Networks
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/skai-institute/seldon)  
 **领域**: 时间序列 / 天体物理  
 **关键词**: 连续时间建模, Neural ODE, 变分自编码器, 超新星光变曲线, 不规则时序预测  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/](https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/)  
 
 ## 一句话总结
 提出SELDON，一种结合masked GRU-ODE编码器、隐式Neural ODE传播器和可解释高斯基函数解码器的连续时间VAE，用于稀疏、不规则采样的天文光变曲线预测，在仅观测20%数据时即可超越基线方法做出准确的多波段通量预测。

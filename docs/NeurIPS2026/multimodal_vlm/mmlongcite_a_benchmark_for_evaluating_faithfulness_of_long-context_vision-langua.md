@@ -13,13 +13,17 @@ tags:
   - "视觉幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMLongCite: A Benchmark for Evaluating Faithfulness of Long-Context Vision-Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.13276](https://arxiv.org/abs/2510.13276)  
 **代码**: [https://github.com/bytedance/MMLongCite](https://github.com/bytedance/MMLongCite)  
 **领域**: 多模态大模型  
-**关键词**: 长上下文多模态、引用生成、忠实度评测、视觉定位、视觉幻觉
+**关键词**: 长上下文多模态、引用生成、忠实度评测、视觉定位、视觉幻觉  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/)  
 
 ## 一句话总结
 MMLongCite 是首个针对长上下文多模态大模型（16K~128K tokens）细粒度引用忠实度评测的基准，通过跨 4 大任务体系与高分辨率空间重排测试（MMLongCite-HR），系统揭示了当前 28 个前沿模型在“回答正确率”与“引用忠实度”之间的严重脱节现象。

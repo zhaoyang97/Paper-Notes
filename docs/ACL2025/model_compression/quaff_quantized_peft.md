@@ -12,13 +12,17 @@ tags:
   - "fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/quaff_quantized_peft/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/quaff_quantized_peft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quaff: Quantized Parameter-Efficient Fine-Tuning under Outlier Spatial Stability Hypothesis
 
 **会议**: ACL 2025  
 **arXiv**: [2505.14742](https://arxiv.org/abs/2505.14742)  
 **代码**: [https://github.com/Little0o0/Quaff.git](https://github.com/Little0o0/Quaff.git)  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: quantization, PEFT, activation outlier, weight-activation quantization, fine-tuning
+**关键词**: quantization, PEFT, activation outlier, weight-activation quantization, fine-tuning  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/quaff_quantized_peft/](https://papernotes.org/ACL2025/model_compression/quaff_quantized_peft/)  
 
 ## 一句话总结
 本文提出 Outlier Spatial Stability Hypothesis (OSSH)——微调期间激活异常通道的空间位置保持稳定——并基于此设计了 Quaff 框架，通过目标动量缩放仅处理少量不变的异常通道，实现 1.73× 延迟降低和 30% 内存节省，同时在 GPQA 上精度还提升了 0.6%。

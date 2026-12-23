@@ -12,6 +12,9 @@ tags:
   - "AI for Science"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite
 
 **会议**: ICLR 2026 Oral  
@@ -19,6 +22,7 @@ tags:
 **代码**: [allenai/asta-bench](https://github.com/allenai/asta-bench)  
 **领域**: LLM评测  
 **关键词**: Agent 基准, 科学研究自动化, 可复现评估, AI for Science  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/](https://papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/)  
 
 ## 一句话总结
 

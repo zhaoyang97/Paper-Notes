@@ -13,13 +13,17 @@ tags:
   - "鲁棒边界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\mathbb{R}^{2k}$ is Theoretically Large Enough for Embedding-based Top-$k$ Retrieval
 
 **会议**: ICML 2026  
 **arXiv**: [2601.20844](https://arxiv.org/abs/2601.20844)  
 **代码**: https://github.com/zihao-wang/med  
 **领域**: 信息检索 / 嵌入维度理论 / 学习理论  
-**关键词**: 最小可嵌入维度, top-k 检索, 循环多面体, VC 维, 鲁棒边界
+**关键词**: 最小可嵌入维度, top-k 检索, 循环多面体, VC 维, 鲁棒边界  
+**网页版**: [https://papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/](https://papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/)  
 
 ## 一句话总结
 本文证明对于内积、欧式距离与余弦三种打分函数，能够把 $m$ 个对象的全部 size $\le k$ 子集都用 score-thresholding 精确召回所需的最小嵌入维度（MED）是 $\Theta(k)$，与 $m$ 无关；在加上单位归一化与正向 score margin $\epsilon$ 之后，鲁棒 MED 的可行 margin 被 $\epsilon_\star(m,k)=m/\sqrt{k(m-1)(m-k)}\sim 1/\sqrt{k}$ 上限锁死，而 Gaussian centroid 构造则给出 $O(k^2\log m)$ 维的可行上界。

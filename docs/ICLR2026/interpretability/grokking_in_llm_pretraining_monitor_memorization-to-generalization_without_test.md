@@ -13,13 +13,17 @@ tags:
   - "pretraining dynamics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.21551](https://arxiv.org/abs/2506.21551)  
 **代码**: 无  
 **领域**: 可解释性  
-**关键词**: grokking, memorization, generalization, MoE pathway, pretraining dynamics
+**关键词**: grokking, memorization, generalization, MoE pathway, pretraining dynamics  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/](https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/)  
 
 ## 一句话总结
 首次在实际规模 LLM（7B MoE）的近单遍预训练中验证 grokking 现象——不同数据组异步记忆、延迟泛化；通过分析 MoE routing pathway 的演化（从 instance-specific 到 structured/shared），提出两个零成本指标来监控泛化进度，无需 instruction tuning 和 benchmark 评估。

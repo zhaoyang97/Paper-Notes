@@ -13,6 +13,9 @@ tags:
   - "时序周期建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Dependency-Aware Adaptation of a Frozen Vision Backbone for Multivariate Time Series Forecasting
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TwkBJRhg4H](https://openreview.net/forum?id=TwkBJRhg4H)  
 **代码**: [https://github.com/decisionintelligence/MUSE](https://github.com/decisionintelligence/MUSE)  
 **领域**: 时间序列  
-**关键词**: 多变量时间序列预测, 冻结视觉主干, 掩码自编码器, 跨变量依赖, 时序周期建模
+**关键词**: 多变量时间序列预测, 冻结视觉主干, 掩码自编码器, 跨变量依赖, 时序周期建模  
+**网页版**: [https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/](https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/)  
 
 ## 一句话总结
 本文提出完全冻结预训练 MAE 视觉主干的依赖感知适配框架 MUSE，通过并行的变量上下文精炼模块（VCR）与时序-周期精炼模块（TPR）分别补齐跨变量交互和周期化图像的双向时序语义，经预测级门控融合后在 10 个真实数据集上取得 9 项 MSE 与 8 项 MAE 第一。

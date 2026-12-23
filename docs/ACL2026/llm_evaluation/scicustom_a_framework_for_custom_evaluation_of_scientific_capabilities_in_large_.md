@@ -13,13 +13,17 @@ tags:
   - "ranking consistency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciCustom: A Framework for Custom Evaluation of Scientific Capabilities in Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2605.19357](https://arxiv.org/abs/2605.19357)  
 **代码**: https://github.com/yjwtheonly/SciCustom  
 **领域**: LLM评估 / 科学能力评测 / 自动化Benchmark构建  
-**关键词**: 科学LLM评估, 自定义benchmark, ontology, knowledge units, ranking consistency
+**关键词**: 科学LLM评估, 自定义benchmark, ontology, knowledge units, ranking consistency  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/](https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/)  
 
 ## 一句话总结
 SciCustom 将科学评测需求拆成可复用的本体知识单元，并通过 tagger、multi-model voting、binary-search relevance filtering 和 proxy subset selection 自动构建领域定制 benchmark，在 10/11 个化学与医疗子任务上取得最高 Spearman 排名一致性。

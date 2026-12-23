@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Bridging Thought Leap for Improved Chain-of-Thought Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14684](https://arxiv.org/abs/2505.14684)  
 **代码**: [项目页面](https://zju-real.github.io/CoT-Bridge)  
 **领域**: LLM推理  
-**关键词**: Chain-of-Thought, Thought Leap, 推理完整性, 数据增强, 数学推理
+**关键词**: Chain-of-Thought, Thought Leap, 推理完整性, 数据增强, 数学推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/](https://papernotes.org/NeurIPS2025/llm_reasoning/mind_the_gap_bridging_thought_leap_for_improved_chain-of-thought_tuning/)  
 
 ## 一句话总结
 本文首次系统性地定义了 CoT 推理链中的"思维跳跃"(Thought Leap)现象，提出 CoT-Bridge 模型自动检测并补全推理链中被省略的中间步骤，在 NuminaMath 上最高提升 +5.87%，并可作为即插即用模块增强蒸馏和 RL 流程。

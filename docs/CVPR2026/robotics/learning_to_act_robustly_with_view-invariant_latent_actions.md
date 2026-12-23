@@ -13,13 +13,17 @@ tags:
   - "机器人预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Act Robustly with View-Invariant Latent Actions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Learning_to_Act_Robustly_with_View-Invariant_Latent_Actions_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 机器人/具身智能  
-**关键词**: 视角不变, 隐动作, 视觉运动策略, 对比学习, 机器人预训练
+**关键词**: 视角不变, 隐动作, 视觉运动策略, 对比学习, 机器人预训练  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/](https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/)  
 
 ## 一句话总结
 VILA 提出：视角不变性不该强加在「整张场景的视觉表征」上，而该只加在「与动作相关的动态变化」上——用 IDM/FDM 学一个编码相邻帧变化的紧凑隐动作，再用真值动作序列做动作引导的加权对比+结构对齐，把不同视角下同一段运动的隐动作拉齐，最后把这个隐策略当视角不变编码器去 condition 下游策略，在仿真与真机上对未见视角和新任务都显著更鲁棒。

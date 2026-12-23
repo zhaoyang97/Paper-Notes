@@ -13,13 +13,17 @@ tags:
   - "双层优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiDRA: Hierarchical Degradation Representation and Adaptation with Generative Priors for Enhancing Infrared Vision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_HiDRA_Hierarchical_Degradation_Representation_and_Adaptation_with_Generative_Priors_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZihangChen/HiDRA  
 **领域**: 图像恢复 / 热红外增强  
-**关键词**: 热红外增强、退化表示、生成先验、LoRA微调、双层优化
+**关键词**: 热红外增强、退化表示、生成先验、LoRA微调、双层优化  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/](https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/)  
 
 ## 一句话总结
 HiDRA 把热红外（TIR）图像增强拆成「退化表示估计 + 生成模型微调」两层任务：用一个退化估计模块（DEM）从退化图像里反推出热红外特有的退化向量，再让这个向量去调制一步式 Stable Diffusion 的 LoRA 参数，并用双层（bi-level）优化在多种退化等级上联合训练，从而在 FPN 噪声、盲超分、复合退化和真实跨设备退化上都显著超过现有 SOTA。

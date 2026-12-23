@@ -13,13 +13,17 @@ tags:
   - "证据冲突解决"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Fact-Checking for Large Language Models via Argumentative Reasoning
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1207/)  
 **代码**: [https://github.com/ZyraChen/ArgCheck](https://github.com/ZyraChen/ArgCheck)  
 **领域**: LLM推理 / 事实核查 / 神经符号推理  
-**关键词**: 事实核查, 论证推理, 抽象论证框架, 对抗式检索, 证据冲突解决
+**关键词**: 事实核查, 论证推理, 抽象论证框架, 对抗式检索, 证据冲突解决  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/](https://papernotes.org/EMNLP2026/llm_reasoning/advancing_fact_checking_for_large_language_models_via_argument/)  
 
 ## 一句话总结
 本文针对真实网络证据冲突与单智能体检索确认偏误的痛点，提出了涵盖多源冲突与细粒度解释标注的基准数据集 MAVEN，并构建了结合正反智能体对抗式检索与 Dung 抽象论证框架接纳语义判决的 ArgCheck 框架，在 MAVEN 和 AVeriTeC 上将 Macro-F1 相对最强基线分别提升 5.39 和 11.10。

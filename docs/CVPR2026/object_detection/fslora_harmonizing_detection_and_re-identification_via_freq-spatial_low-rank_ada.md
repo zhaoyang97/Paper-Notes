@@ -13,13 +13,17 @@ tags:
   - "频域解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSLoRA: Harmonizing Detection and Re-Identification via Freq-Spatial Low-Rank Adapter for One-Stage Person Search
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_FSLoRA_Harmonizing_Detection_and_Re-Identification_via_Freq-Spatial_Low-Rank_Adapter_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/personsearch/FSLoRA.git  
 **领域**: 目标检测 / 行人搜索  
-**关键词**: 行人搜索, 检测-ReID冲突, LoRA适配器, 混合专家, 频域解耦
+**关键词**: 行人搜索, 检测-ReID冲突, LoRA适配器, 混合专家, 频域解耦  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/](https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/)  
 
 ## 一句话总结
 FSLoRA 把 LoRA 当成"逐层特征解耦器"插进整个骨干网络，用空间域的 MoE 路由（SLM）和频域的高低频分解（FLM）在底层就把检测共享特征和 ReID 身份特征分开，以 <2% 额外参数即插即用地把多个一阶段行人搜索框架推上了新 SOTA。

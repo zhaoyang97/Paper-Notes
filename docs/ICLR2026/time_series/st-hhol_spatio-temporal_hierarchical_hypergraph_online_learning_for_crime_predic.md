@@ -13,13 +13,17 @@ tags:
   - "部分冻结 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nc3dl43s5Z](https://openreview.net/forum?id=Nc3dl43s5Z)  
 **代码**: https://github.com/777Rebecca/ST-HHOL  
 **领域**: 时空预测 / 时间序列 / 超图神经网络  
-**关键词**: 犯罪预测、层次超图、概念漂移、在线学习、部分冻结 LLM
+**关键词**: 犯罪预测、层次超图、概念漂移、在线学习、部分冻结 LLM  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/](https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/)  
 
 ## 一句话总结
 ST-HHOL 用「异质超图建模犯罪模式 + 同质超图建模共现关系」的层次超图刻画稀疏犯罪数据背后的高阶语境因素，再配上「频繁微调适应短期波动 + 周期重训练应对长期漂移」的在线学习策略和一个部分冻结的 GPT-2，在四个真实城市犯罪数据集上把 MAE/MAPE 一致压过所有离线与在线 baseline。

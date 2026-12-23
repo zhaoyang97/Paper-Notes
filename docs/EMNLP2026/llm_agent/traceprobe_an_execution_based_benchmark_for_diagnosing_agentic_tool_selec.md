@@ -13,6 +13,9 @@ tags:
   - "内部权威篡夺"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceProbe: 基于可执行沙箱与动作重放的大模型智能体安全故障诊断基准
 
 **会议**: EMNLP 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Herrieson/TraceProbe](https://github.com/Herrieson/TraceProbe)  
 **领域**: LLM Agent  
 **关键词**: 智能体安全、可执行基准、工具调用诊断、动作重放、内部权威篡夺  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/](https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/)  
 
 ## 一句话总结
 TraceProbe 构建了包含 155 个可执行沙箱场景的智能体安全诊断基准，将风险源划分为非对抗越权、内部权威篡夺与外部攻击三大类，通过规范化轨迹、结构化证据包与无模型调用的全新沙箱动作重放，实现了对终态安全但过程违规（隐式违规）的步级精确定位与防御阻断点归因。

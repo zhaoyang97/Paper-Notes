@@ -13,13 +13,17 @@ tags:
   - "指数移动平均"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Set AdamW's Weight Decay as You Scale Model and Dataset Size
 
 **会议**: ICML 2025  
 **arXiv**: [2405.13698](https://arxiv.org/abs/2405.13698)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: AdamW, weight decay, 超参数迁移, µP, 指数移动平均
+**关键词**: AdamW, weight decay, 超参数迁移, µP, 指数移动平均  
+**网页版**: [https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/](https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/)  
 
 ## 一句话总结
 

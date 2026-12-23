@@ -12,13 +12,17 @@ tags:
   - "模型压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZO-SAM: Zero-Order Sharpness-Aware Minimization for Efficient Sparse Training
 
 **会议**: CVPR2025  
 **arXiv**: [2603.13115](https://arxiv.org/abs/2603.13115)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 稀疏训练, 零阶优化, Sharpness-Aware Minimization, 梯度方差, 模型压缩
+**关键词**: 稀疏训练, 零阶优化, Sharpness-Aware Minimization, 梯度方差, 模型压缩  
+**网页版**: [https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/](https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/)  
 
 ## 一句话总结
 

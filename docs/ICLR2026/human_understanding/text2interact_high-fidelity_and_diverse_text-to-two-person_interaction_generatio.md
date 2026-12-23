@@ -13,6 +13,9 @@ tags:
   - "合成数据扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2Interact: High-Fidelity and Diverse Text-to-Two-Person Interaction Generation
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Qingxuan-Wu/Text2Interact  
 **领域**: 人体理解 / 双人交互动作生成  
 **关键词**: 文本到动作生成, 双人交互, 人体动作合成, 细粒度文本条件, 合成数据扩展  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/](https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/)  
 
 ## 一句话总结
 Text2Interact 面向文本驱动的双人 3D 交互动作生成，先用 InterCompose 从 LLM 文本和单人动作先验合成高质量交互数据，再用 InterActor 的词级文本条件、双人动作交互注意力和自适应交互损失提升动作真实性、文本对齐和跨分布泛化。

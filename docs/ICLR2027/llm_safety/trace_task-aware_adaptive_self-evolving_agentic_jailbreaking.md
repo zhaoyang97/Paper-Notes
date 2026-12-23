@@ -13,13 +13,17 @@ tags:
   - "LLM 安全评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.30883](https://arxiv.org/abs/2605.30883)  
 **代码**: [https://github.com/ZJU-LLM-Safety/TRACE](https://github.com/ZJU-LLM-Safety/TRACE)  
 **领域**: 安全  
-**关键词**: 智能体越狱, 任务分解, 多轮交互策略, 自演化策略库, LLM 安全评测
+**关键词**: 智能体越狱, 任务分解, 多轮交互策略, 自演化策略库, LLM 安全评测  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/](https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/)  
 
 ## 一句话总结
 提出面向执行层的智能体越狱框架 TRACE，通过流程方案分解有害任务、结合面向执行的多轮交互策略与状态保留续跑机制，并利用反馈自演化策略库，在 Codex 与 Claude Code 上将端到端攻击成功率较强基线提升超 100%。

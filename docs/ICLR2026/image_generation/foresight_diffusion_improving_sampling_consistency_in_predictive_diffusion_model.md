@@ -13,12 +13,16 @@ tags:
   - "视频预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresight Diffusion: Improving Sampling Consistency in Predictive Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9WJoD0iDig](https://openreview.net/forum?id=9WJoD0iDig)  
 **领域**: 扩散模型  
-**关键词**: 预测式扩散、采样一致性、条件解耦、确定性预测器、视频预测
+**关键词**: 预测式扩散、采样一致性、条件解耦、确定性预测器、视频预测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/)  
 
 ## 一句话总结
 针对扩散模型用于预测学习时"样本之间方差太大、不够贴合真值轨迹"的问题，ForeDiff 把"理解条件"和"对目标去噪"两件事拆成两条独立的流，并用一个预训练好的确定性预测器提取表征来引导生成，从而在机器人视频预测和科学时空预报上同时提升了预测精度与采样一致性。

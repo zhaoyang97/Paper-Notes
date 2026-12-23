@@ -14,6 +14,9 @@ tags:
   - "Prefill-Decode"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference
 
 **会议**: ICCV 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未开源（基于TinyChat + AWQ推理框架）  
 **领域**: 多模态大模型 / 推理加速 / Token剪枝  
 **关键词**: VLM, Token Pruning, KV-Cache, Decoupled Sparsity, Multi-turn Conversation, Prefill-Decode  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/](https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/)  
 
 ## 一句话总结
 提出SparseVILA——首个解耦prefill和decode阶段视觉稀疏性的VLM推理加速框架：prefill阶段进行query-agnostic的冗余token剪枝，decode阶段进行query-aware的相关token检索，实现最高4.0×prefill加速、2.5×decode吞吐提升、2.6×端到端加速，同时在多轮对话场景中保持精度（现有方法因永久删除token而在多轮中急剧退化）。

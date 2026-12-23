@@ -13,13 +13,17 @@ tags:
   - "连续隐嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monet: Reasoning in Latent Visual Space Beyond Image and Language
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Monet_Reasoning_in_Latent_Visual_Space_Beyond_Image_and_Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/NOVAglow646/Monet  
 **领域**: 多模态VLM  
-**关键词**: 隐视觉推理, 多模态大模型, 蒸馏式SFT, 强化学习, 连续隐嵌入
+**关键词**: 隐视觉推理, 多模态大模型, 蒸馏式SFT, 强化学习, 连续隐嵌入  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/](https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/)  
 
 ## 一句话总结
 Monet 让多模态大模型不再靠裁剪/调外部工具来"看图思考"，而是直接在连续的隐视觉空间里生成一串隐嵌入当作"中间视觉想法"，用三阶段蒸馏式 SFT 把这种能力教会模型、再用专为隐推理设计的 VLPO 强化学习把隐嵌入也纳入策略梯度，最终 7B 模型在真实感知/推理和分布外抽象视觉推理上都稳定涨点。

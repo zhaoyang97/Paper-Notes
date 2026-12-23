@@ -13,13 +13,17 @@ tags:
   - "Adversarial Robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Safety Constraints for Large Language Models
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2505.24445](https://arxiv.org/abs/2505.24445)  
 **代码**: [https://github.com/lasgroup/SafetyPolytope](https://github.com/lasgroup/SafetyPolytope)  
 **领域**: ai_safety（LLM 安全控制 / 推理时对齐）  
-**关键词**: LLM safety, Safety Polytope, CMDP, Representation Steering, Adversarial Robustness
+**关键词**: LLM safety, Safety Polytope, CMDP, Representation Steering, Adversarial Robustness  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/](https://papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/)  
 
 ## 一句话总结
 论文提出 SaP（Safety Polytope）：在 LLM 表征空间中学习一个“安全多面体”，并在推理时把不安全生成轨迹几何地拉回安全区域，以在不改模型权重的前提下实现可解释的安全约束。

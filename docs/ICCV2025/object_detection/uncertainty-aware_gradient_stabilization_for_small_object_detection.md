@@ -13,13 +13,17 @@ tags:
   - "对抗扰动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Gradient Stabilization for Small Object Detection
 
 **会议**: ICCV 2025  
 **arXiv**: [2303.01803](https://arxiv.org/abs/2303.01803)  
 **代码**: 无  
 **领域**: 目标检测  
-**关键词**: 小目标检测, 梯度稳定性, 不确定性感知, 分类式定位, 对抗扰动
+**关键词**: 小目标检测, 梯度稳定性, 不确定性感知, 分类式定位, 对抗扰动  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/](https://papernotes.org/ICCV2025/object_detection/uncertainty-aware_gradient_stabilization_for_small_object_detection/)  
 
 ## 一句话总结
 

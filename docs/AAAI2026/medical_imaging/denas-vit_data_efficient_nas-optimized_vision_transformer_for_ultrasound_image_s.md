@@ -13,13 +13,17 @@ tags:
   - "Token级搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeNAS-ViT: Data Efficient NAS-Optimized Vision Transformer for Ultrasound Image Segmentation
 
 **会议**: AAAI 2026  
 **arXiv**: [2407.04203](https://arxiv.org/abs/2407.04203)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 神经架构搜索, Vision Transformer, 超声分割, 半监督学习, Token级搜索
+**关键词**: 神经架构搜索, Vision Transformer, 超声分割, 半监督学习, Token级搜索  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/](https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/)  
 
 ## 一句话总结
 提出 DeNAS-ViT，首次将 NAS 应用于 ViT 的 Token 级搜索实现超声图像分割的多尺度特征提取优化，并设计基于 NAS 约束的半监督学习框架（网络独立性损失+层次对比损失+阶段式优化），在有限标注数据下达到 SOTA。

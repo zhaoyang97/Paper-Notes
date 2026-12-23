@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cutting the Skip: Training Residual-Free Transformers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iJl3L059s6](https://openreview.net/forum?id=iJl3L059s6)  
 **代码**: 无（论文称接收后发布）  
 **领域**: 网络优化 / Transformer 初始化  
-**关键词**: 残差连接, 网络初始化, Jacobian 条件数, 二阶优化, Vision Transformer
+**关键词**: 残差连接, 网络初始化, Jacobian 条件数, 二阶优化, Vision Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/](https://papernotes.org/ICLR2026/optimization/cutting_the_skip_training_residual-free_transformers/)  
 
 ## 一句话总结
 本文从 Transformer Jacobian 的条件数出发，揭示残差（skip）连接的本质作用是改善网络条件数，并据此提出一套**只改初始化、不改架构**的方案，让完全去掉残差连接的 ViT 第一次能和带残差的模型一样快地训练，同时在密集预测任务上学到更抽象、层级更清晰的表征、反超带残差的基线。

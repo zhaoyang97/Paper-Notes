@@ -13,13 +13,17 @@ tags:
   - "lossless acceleration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaSp: In-Context Layer Skip for Self-Speculative Decoding
 
 **会议**: ACL 2025  
 **arXiv**: [2505.24196](https://arxiv.org/abs/2505.24196)  
 **代码**: 无  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: speculative decoding, layer skipping, self-speculative, dynamic programming, lossless acceleration
+**关键词**: speculative decoding, layer skipping, self-speculative, dynamic programming, lossless acceleration  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/](https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/)  
 
 ## 一句话总结
 CLaSp 提出一种无需训练的自推测解码方法，通过动态规划算法在每个验证步骤后根据上下文动态调整跳层策略，利用上一次验证的完整隐状态作为目标来选择最优跳层集合，在 LLaMA3 系列上实现 1.3-1.7× 加速且不改变生成分布。

@@ -13,13 +13,17 @@ tags:
   - "计算最优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Behavior of Discrete Diffusion Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GDYaNzxt9T](https://openreview.net/forum?id=GDYaNzxt9T)  
 **代码**: [https://github.com/dvruette/gidd-easydel](https://github.com/dvruette/gidd-easydel)  
 **领域**: 预训练 / 扩散语言模型 / 标度律  
-**关键词**: 离散扩散, 标度律, 均匀扩散, 掩码扩散, 计算最优
+**关键词**: 离散扩散, 标度律, 均匀扩散, 掩码扩散, 计算最优  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/)  
 
 ## 一句话总结
 这篇论文系统研究了离散扩散语言模型（DLM）在不同噪声类型下的标度律：通过一套用信噪比（SNR）参数化、可在掩码扩散与均匀扩散之间平滑插值的统一扩散框架，并仔细调好 batch size 与学习率，作者发现 DLM 的标度行为强依赖噪声类型——均匀扩散在数据受限场景下更"省数据、吃参数"，最终把均匀扩散模型扩到 10B 参数 / $10^{22}$ FLOPs，验证其标度律可与自回归模型（ALM）竞争。

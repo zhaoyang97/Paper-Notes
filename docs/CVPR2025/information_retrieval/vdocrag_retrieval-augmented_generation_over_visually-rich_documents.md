@@ -13,13 +13,17 @@ tags:
   - "OpenDocVQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.09795](https://arxiv.org/abs/2504.09795)  
 **代码**: [https://vdocrag.github.io](https://vdocrag.github.io)  
 **领域**: 信息检索  
-**关键词**: 文档RAG、视觉检索、LVLM检索器、自监督预训练、OpenDocVQA
+**关键词**: 文档RAG、视觉检索、LVLM检索器、自监督预训练、OpenDocVQA  
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/](https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/)  
 
 ## 一句话总结
 构建首个直接以文档图像（而非解析文本）为输入的 RAG 框架，用 LVLM 作为双编码器检索器 + 两种自监督预训练任务（对比+生成）实现文档图像检索，在 ChartQA 上比文本 RAG 高 24 个点。

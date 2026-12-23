@@ -12,13 +12,17 @@ tags:
   - "可解释 AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoCons: Identifying Interpretable Critical Concepts in Point Clouds via Information Theory
 
 **会议**: ICML 2025  
 **arXiv**: [2505.19820](https://arxiv.org/abs/2505.19820)  
 **代码**: [infocons-pc](https://github.com/llffff/infocons-pc)  
 **领域**: 自动驾驶 / 3D 可解释性  
-**关键词**: 点云解释, 信息瓶颈, 关键概念, 可解释 AI, 自动驾驶
+**关键词**: 点云解释, 信息瓶颈, 关键概念, 可解释 AI, 自动驾驶  
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/](https://papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/)  
 
 ## 一句话总结
 

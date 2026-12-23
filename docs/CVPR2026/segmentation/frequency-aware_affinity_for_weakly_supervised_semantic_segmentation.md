@@ -13,6 +13,9 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Aware Affinity for Weakly Supervised Semantic Segmentation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（原文标注 "Code is available here"，未给明确仓库链接）  
 **领域**: 弱监督语义分割  
 **关键词**: 弱监督语义分割, CAM 精修, 频域亲和力, 最优传输, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/](https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/)  
 
 ## 一句话总结
 针对 ViT 自注意力作为低通滤波器导致亲和力（affinity）只能扩散物体内部、丢失边界的问题，本文提出双频感知框架 DFA：用低频亲和力对齐物体内部语义、用高频（逆）亲和力矫正物体边界，再用基于最优传输的频率引导 CAM 生成把"生成 + 精修"合并成一步，在 PASCAL VOC（val 79.3% mIoU）和 MS COCO（val 51.5%）上刷新单阶段弱监督分割 SOTA。

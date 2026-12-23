@@ -14,6 +14,9 @@ tags:
   - "工业 CT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAB: Neural Adaptive Binning for Sparse-View CT Reconstruction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Wangduo-Xie/NAB_CT_reconstruction](https://github.com/Wangduo-Xie/NAB_CT_reconstruction)  
 **领域**: 自监督 CT 重建 / 隐式神经表示 / 坐标编码  
 **关键词**: 稀疏视角 CT、形状先验、自适应分箱、坐标编码、隐式神经表示、工业 CT  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/](https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/)  
 
 ## 一句话总结
 用一组可微的"自适应矩形分箱"取代隐式神经表示里随机傅里叶编码，把工业物体常见的矩形形状先验显式塞进坐标编码里，让每个 bin 的位置/大小/旋转/陡度都能从投影数据端到端学出来，在稀疏视角 CT 重建上大幅超越 INR 基线。

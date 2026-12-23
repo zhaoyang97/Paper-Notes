@@ -13,13 +13,17 @@ tags:
   - "几何一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.31124](https://arxiv.org/abs/2605.31124)  
 **代码**: https://ddsacu.github.io/QVGGT/ (项目主页)  
 **领域**: 模型压缩 / 3D视觉  
-**关键词**: 后训练量化, VGGT, 混合精度, 相机 token, 几何一致性
+**关键词**: 后训练量化, VGGT, 混合精度, 相机 token, 几何一致性  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/](https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/)  
 
 ## 一句话总结
 针对 1.26B 参数的前馈 3D 重建模型 VGGT，本文提出一套几何感知的后训练量化框架 QVGGT，用"逐块敏感度混合精度 + 相机 token 过滤补偿 + 任务感知尺度搜索"三步，在 W4A16 下做到几乎无损（CO3Dv2 相机位姿 AUC@30 89.4 vs FP16 89.5），同时内存降 3∼4.9×、最高 2.8× 硬件加速。

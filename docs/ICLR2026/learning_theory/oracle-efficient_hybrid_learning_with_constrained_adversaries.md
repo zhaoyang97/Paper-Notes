@@ -14,13 +14,17 @@ tags:
   - "随机零和博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oracle-Efficient Hybrid Online Learning with Constrained Adversaries
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AKUSUkWj6p](https://openreview.net/forum?id=AKUSUkWj6p)  
 **代码**: 待确认  
 **领域**: 学习理论 / 在线学习  
-**关键词**: 混合在线学习, oracle 高效, Rademacher 复杂度, Frank-Wolfe, 随机零和博弈
+**关键词**: 混合在线学习, oracle 高效, Rademacher 复杂度, Frank-Wolfe, 随机零和博弈  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/](https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/)  
 
 ## 一句话总结
 本文研究"特征 i.i.d.、标签对抗"的混合在线学习问题，通过给对抗者加上"标签函数必须取自固定函数类 $R$"的结构性约束，设计出一个只需调用线性优化 oracle 就能运行、且 regret 随复合类 $\ell\circ(H\times R)$ 的 Rademacher 复杂度缩放的算法，首次在该设定下同时逼近统计最优与计算高效。

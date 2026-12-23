@@ -13,6 +13,9 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTok: Taming Mean Flows for One-Dimensional Causal Image Tokenization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://sharelab-sii.github.io/catok-web (项目主页)  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 因果图像 tokenizer, 1D token, MeanFlow, 扩散自编码器, 自回归生成  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/](https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/)  
 
 ## 一句话总结
 CaTok 用「在时间区间 $[r,t]$ 内选 1D token + 绑定 MeanFlow 平均速度场目标」训练一个扩散自编码器，让压缩出来的 1D 视觉 token 同时具备因果性和均衡性，既支持一步快速生成又支持多步高保真重建，在 ImageNet 重建上拿到 0.75 rFID / 22.53 PSNR / 0.674 SSIM，且训练 epoch 更少。

@@ -13,13 +13,17 @@ tags:
   - "人口画像路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CuMA: Aligning LLMs with Sparse Cultural Values via Demographic-Aware Mixture of Adapters
 
 **会议**: ACL 2026  
 **arXiv**: [2601.04885](https://arxiv.org/abs/2601.04885)  
 **代码**: https://github.com/Throll/CuMA  
 **领域**: 对齐RLHF / 文化多元对齐  
-**关键词**: 文化对齐, 价值多元, 混合专家, LoRA, 人口画像路由
+**关键词**: 文化对齐, 价值多元, 混合专家, LoRA, 人口画像路由  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/](https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/)  
 
 ## 一句话总结
 CuMA 指出稠密模型在拟合相互冲突的文化价值时会"均值坍塌"成谁都不像的稀泥，于是用"人口画像 + 语义"联合路由的 LoRA 专家混合，把冲突梯度拆进各自的专家子空间，从而在多个文化对齐基准上既提精度又保留价值多样性。

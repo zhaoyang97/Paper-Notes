@@ -13,6 +13,9 @@ tags:
   - "模态变量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Training for Vision-Language-Action Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 (VLA)  
 **关键词**: Vision-Language-Action, Embodied Chain-of-Thought, 混合训练, 推理加速, 模态变量  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/)  
 
 ## 一句话总结
 本文提出 **Hybrid Training (HyT)**：让 VLA 在训练时同时从「思维链(CoT)」和「动作」数据中学习，但在推理时通过一个「模态变量」直接输出动作、跳过费时的思维生成，从而既拿到 CoT 带来的性能增益，又保持标准 VLA 的高控制频率。

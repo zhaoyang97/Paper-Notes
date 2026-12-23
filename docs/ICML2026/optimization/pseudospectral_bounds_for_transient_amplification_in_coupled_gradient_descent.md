@@ -13,13 +13,17 @@ tags:
   - "双时间尺度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pseudospectral Bounds for Transient Amplification in Coupled Gradient Descent
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04031](https://arxiv.org/abs/2606.04031)  
 **代码**: 待确认  
 **领域**: 优化 / 学习动力学 / 双层优化  
-**关键词**: 伪谱, Kreiss 常数, 耦合梯度下降, 双层优化, 双时间尺度
+**关键词**: 伪谱, Kreiss 常数, 耦合梯度下降, 双层优化, 双时间尺度  
+**网页版**: [https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/](https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/)  
 
 ## 一句话总结
 本文为 block-triangular Jacobian $J = \begin{bmatrix} A & 0 \\ C & D \end{bmatrix}$ 的耦合梯度下降建立尖锐的 Kreiss 常数界 $K(J) \leq 2/(1-\gamma) + \|C\|/(4(1-\gamma))$，并给出匹配下界——揭示了即使谱半径 < 1，瞬态放大也可能任意大；这套理论作为高维学习动力学的 scaling law，给出 $O(K(J)^2 \log(1/\delta))$ 的有限时迭代复杂度，并扩展到 nearly self-referential 系统。

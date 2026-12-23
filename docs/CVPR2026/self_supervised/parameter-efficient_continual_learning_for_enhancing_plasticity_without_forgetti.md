@@ -13,13 +13,17 @@ tags:
   - "强化学习剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-efficient Continual Learning for Enhancing Plasticity without Forgetting under Limited Model Capacity
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Parameter-efficient_Continual_Learning_for_Enhancing_Plasticity_without_Forgetting_under_Limited_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 持续学习 / 参数隔离  
-**关键词**: 持续学习, 参数隔离, 灾难性遗忘, 梯度一致性, 强化学习剪枝
+**关键词**: 持续学习, 参数隔离, 灾难性遗忘, 梯度一致性, 强化学习剪枝  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/](https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/)  
 
 ## 一句话总结
 GRAPA 是一种面向"模型容量受限"场景的参数高效持续学习方法，先用梯度方向一致性挑出可安全复用的旧任务冻结参数、再用 A2C 强化学习为每个新任务自适应找出"刚好够用"的剪枝率，从而在不牺牲稳定性（不遗忘）的前提下显著提升可塑性（学新任务），在六条异构任务序列上平均精度最高提升 7.67%、后续复杂任务最高提升 14.92%。

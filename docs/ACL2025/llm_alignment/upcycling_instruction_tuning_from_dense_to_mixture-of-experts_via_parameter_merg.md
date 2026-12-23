@@ -13,13 +13,17 @@ tags:
   - "路由初始化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Upcycling Instruction Tuning from Dense to Mixture-of-Experts via Parameter Merging
 
 **会议**: ACL 2025  
 **arXiv**: [2410.01610](https://arxiv.org/abs/2410.01610)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: Mixture-of-Experts、Upcycling、参数合并、专家多样性、路由初始化
+**关键词**: Mixture-of-Experts、Upcycling、参数合并、专家多样性、路由初始化  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/](https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/)  
 
 ## 一句话总结
 本文提出UpIT (Upcycling Instruction Tuning)，利用密集模型指令微调过程中的中间checkpoint作为专业化专家，通过遗传算法扩展专家数量和路由预优化，实现数据高效且灵活的dense-to-MoE转换。

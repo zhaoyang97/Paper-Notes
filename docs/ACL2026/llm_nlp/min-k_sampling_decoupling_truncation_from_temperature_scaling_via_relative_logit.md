@@ -13,13 +13,17 @@ tags:
   - "logit空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Min-k Sampling: Decoupling Truncation from Temperature Scaling via Relative Logit Dynamics
 
 **会议**: ACL 2026  
 **arXiv**: [2604.11012](https://arxiv.org/abs/2604.11012)  
 **代码**: [https://github.com/YecanLee/Mink](https://github.com/YecanLee/Mink)  
 **领域**: LLM评测  
-**关键词**: 采样策略, 温度不变性, 语义悬崖检测, 动态截断, logit空间
+**关键词**: 采样策略, 温度不变性, 语义悬崖检测, 动态截断, logit空间  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/](https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/)  
 
 ## 一句话总结
 

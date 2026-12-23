@@ -13,13 +13,17 @@ tags:
   - "全局虚拟状态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Node Affinity Prediction in Temporal Graphs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6UvkemEgK3](https://openreview.net/forum?id=6UvkemEgK3)  
 **代码**: https://github.com/orfeld415/NAVIS  
 **领域**: 时序图学习  
-**关键词**: 时序图神经网络, 节点亲和度预测, 状态空间模型, 排序损失, 全局虚拟状态
+**关键词**: 时序图神经网络, 节点亲和度预测, 状态空间模型, 排序损失, 全局虚拟状态  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/](https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/)  
 
 ## 一句话总结
 本文指出现有时序图神经网络（TGNN）在"节点亲和度预测"上居然打不过 Moving Average 这种朴素启发式，根因是它们既表达不出移动平均、又用了不适配排序的交叉熵损失；据此提出 NAVIS——一个把启发式当作线性状态空间模型特例来推广的可学习线性 SSM，配上排序损失，在 TGB 上全面超过启发式与所有 TGNN。

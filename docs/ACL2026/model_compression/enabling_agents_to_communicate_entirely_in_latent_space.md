@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Agents to Communicate Entirely in Latent Space
 
 **会议**: ACL 2026  
 **arXiv**: [2511.09149](https://arxiv.org/abs/2511.09149)  
 **代码**: [GitHub](https://github.com/XiaoDu-flying/Interlat)  
 **领域**: 模型压缩  
-**关键词**: 潜空间通信, 多智能体, 隐状态传递, 信息压缩, 推理加速
+**关键词**: 潜空间通信, 多智能体, 隐状态传递, 信息压缩, 推理加速  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/](https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/)  
 
 ## 一句话总结
 

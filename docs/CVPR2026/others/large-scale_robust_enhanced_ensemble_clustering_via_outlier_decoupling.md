@@ -12,13 +12,17 @@ tags:
   - "离群检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large-scale Robust Enhanced Ensemble Clustering via Outlier Decoupling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Large-scale_Robust_Enhanced_Ensemble_Clustering_via_Outlier_Decoupling_CVPR_2026_paper.html)  
 **代码**: https://github.com/middle258/RANGE  
 **领域**: 集成聚类 / 无监督学习  
-**关键词**: 集成聚类、锚点、离群解耦、二部图增强、离群检测
+**关键词**: 集成聚类、锚点、离群解耦、二部图增强、离群检测  
+**网页版**: [https://papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/](https://papernotes.org/CVPR2026/others/large-scale_robust_enhanced_ensemble_clustering_via_outlier_decoupling/)  
 
 ## 一句话总结
 针对锚点式集成聚类在数据含离群点时"重建被污染的基聚类→锚点有偏→相似度矩阵质量下降"的痛点，本文提出 RANGE：先用高阶模糊增强策略提升二部图可靠性，再在锚点空间把相似度矩阵显式拆成"干净结构 + 残差离群结构"并用正交惩罚和 $\ell_{2,1}$ 范数约束把污染压到极少数锚点方向，从而得到无偏锚点；该残差结构还能顺手用于离群检测，做成线性复杂度、可扩到百万级样本的跨任务框架。

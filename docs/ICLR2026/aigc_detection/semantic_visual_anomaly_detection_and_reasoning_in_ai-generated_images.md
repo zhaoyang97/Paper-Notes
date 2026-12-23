@@ -13,13 +13,17 @@ tags:
   - "可解释 Deepfake"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Visual Anomaly Detection and Reasoning in AI-Generated Images
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0iN4UKZwgn](https://openreview.net/forum?id=0iN4UKZwgn)  
 **代码**: https://github.com/chuangchuangtan/Semantic-Visual-Anomaly-Detection-and-Reasoning  
 **领域**: AIGC 检测 / 多模态VLM / 可解释 Deepfake  
-**关键词**: 语义异常检测, AIGC 取证, 多智能体标注, 结构化推理, 可解释 Deepfake
+**关键词**: 语义异常检测, AIGC 取证, 多智能体标注, 结构化推理, 可解释 Deepfake  
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/](https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/)  
 
 ## 一句话总结
 针对 AI 生成图像里那些"看着真、细想假"的语义级异常（违反物理、常识、解剖逻辑），本文把它形式化成一个"检测 + 解释 + 评分"的任务，用多智能体流水线 AnomAgent 加轻量人工校验造出 21.5K 图、十几万条结构化四元组标注的 AnomReason 基准，并提出语义匹配指标 SemAP/SemF1；在此微调出的 AnomReasonor-7B 在语义检测上超过所有开源 VLM、逼近 GPT-4o。

@@ -14,6 +14,9 @@ tags:
   - "Stability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contraction and Hourglass Persistence for Learning on Graphs, Simplices, and Cells
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Aalto-QuML/Hourglass](https://github.com/Aalto-QuML/Hourglass)  
 **领域**: 图学习 / 拓扑数据分析 / 持续同调  
 **关键词**: Persistent Homology, Graph Neural Networks, Contraction, Hourglass Persistence, Expressivity, Stability  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/](https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/)  
 
 ## 一句话总结
 本文指出主流 GNN 里基于"只往里加子图"(inclusion-based forward PH)的持续同调存在表达力与度量缺陷，提出用"收缩"(contraction)反向杀死永生拓扑特征，并把包含与收缩交错排列成 **Hourglass Persistence**，在严格证明表达力更强、可度量、稳定的同时给出可微算法，插进 GNN 后在多个图数据集上稳定超越已有 PH 方法。

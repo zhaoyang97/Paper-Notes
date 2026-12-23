@@ -14,13 +14,17 @@ tags:
   - "生成式解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planning in 8 Tokens: A Compact Discrete Tokenizer for Latent World Model
 
 **会议**: CVPR2026  
 **arXiv**: [2603.05438](https://arxiv.org/abs/2603.05438)  
 **代码**: [kdwonn/CompACT](https://kdwonn.github.io/CompACT)  
 **领域**: 模型压缩 / 世界模型 / 表征学习  
-**关键词**: 紧凑离散tokenizer, 世界模型, 潜空间规划, 极端压缩, 语义编码, 生成式解码
+**关键词**: 紧凑离散tokenizer, 世界模型, 潜空间规划, 极端压缩, 语义编码, 生成式解码  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/](https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding
 
 **会议**: ICML2025  
 **arXiv**: [2505.12453](https://arxiv.org/abs/2505.12453)  
 **代码**: [NusIoraPrivacy/SecEmb](https://github.com/NusIoraPrivacy/SecEmb)  
 **领域**: 安全  
-**关键词**: 联邦学习, 推荐系统, 安全聚合, 稀疏嵌入, 函数秘密共享, 隐私保护
+**关键词**: 联邦学习, 推荐系统, 安全聚合, 稀疏嵌入, 函数秘密共享, 隐私保护  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/](https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/)  
 
 ## 一句话总结
 

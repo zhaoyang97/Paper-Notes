@@ -13,13 +13,17 @@ tags:
   - "Gaussian process"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Regret Bounds for GP-UCB in Bayesian Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01393](https://arxiv.org/abs/2506.01393)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: Bayesian optimization, GP-UCB, regret bound, information gain, Gaussian process
+**关键词**: Bayesian optimization, GP-UCB, regret bound, information gain, Gaussian process  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_bounds_for_gaussian_process_upper_confidence_bound_in_bayesian_o/)  
 
 ## 一句话总结
 本文证明 GP-UCB 在贝叶斯设定下可达 $\widetilde{O}(\sqrt{T})$ 高概率 regret（Matern 核满足光滑条件时）和 $O(\sqrt{T \ln^2 T})$（SE 核），弥合了 GP-UCB 已有上界与最优上界间的差距。

@@ -13,13 +13,17 @@ tags:
   - "两阶段扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mask2IV: Interaction-Centric Video Generation via Mask Trajectories
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.03135](https://arxiv.org/abs/2510.03135)  
 **代码**: [项目页面](https://reagan1311.github.io/mask2iv)  
 **领域**: 视频理解 / 视频生成  
-**关键词**: 交互视频生成, mask轨迹, 人物交互, 机器人操作, 两阶段扩散
+**关键词**: 交互视频生成, mask轨迹, 人物交互, 机器人操作, 两阶段扩散  
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/](https://papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/)  
 
 ## 一句话总结
 

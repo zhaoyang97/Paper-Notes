@@ -13,13 +13,17 @@ tags:
   - "highlight detection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Number it: Temporal Grounding Videos like Flipping Manga
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.10332](https://arxiv.org/abs/2411.10332)  
 **代码**: [https://github.com/yongliang-wu/NumPro](https://github.com/yongliang-wu/NumPro)  
 **领域**: 视频理解 / Vid-LLM / 视觉提示  
-**关键词**: 视频时间定位、帧号叠加、Vid-LLM、moment retrieval、highlight detection
+**关键词**: 视频时间定位、帧号叠加、Vid-LLM、moment retrieval、highlight detection  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/](https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/)  
 
 ## 一句话总结
 本文提出 NumPro，把每一帧的序号直接画在视频帧的右下角，使 Vid-LLM 把"看到事件"和"说出对应帧号"绑成同一个 OCR 任务，从而在零训练或轻量 LoRA 微调下显著提升视频时间定位 (VTG) 的 mIoU 与 mAP。

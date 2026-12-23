@@ -13,6 +13,9 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/Elvin-Yiming-Du/Memory-T1/  
 **领域**: LLM Agent / 长期记忆 / 强化学习  
 **关键词**: 多会话智能体, 时间推理, 记忆检索, GRPO, 奖励设计  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/](https://papernotes.org/ICLR2026/llm_agent/memory-t1_reinforcement_learning_for_temporal_reasoning_in_multi-session_agents/)  
 
 ## 一句话总结
 Memory-T1 把多会话对话里的“找哪段记忆”建模成时间感知的证据选择问题，先用时间窗口和相关性检索粗筛，再用 GRPO 训练的策略模型在候选会话中选择证据并回答，从而让 3B/7B 开源模型在 Time-Dialog 时间推理 benchmark 上达到约 67% 的整体分数。

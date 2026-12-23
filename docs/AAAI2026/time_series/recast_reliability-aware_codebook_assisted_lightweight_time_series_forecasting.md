@@ -13,13 +13,17 @@ tags:
   - "分布鲁棒优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCast: Reliability-aware Codebook Assisted Lightweight Time Series Forecasting
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11991](https://arxiv.org/abs/2511.11991)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: 码本量化, 轻量级预测, 双路径架构, 可靠性感知更新, 分布鲁棒优化
+**关键词**: 码本量化, 轻量级预测, 双路径架构, 可靠性感知更新, 分布鲁棒优化  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/](https://papernotes.org/AAAI2026/time_series/recast_reliability-aware_codebook_assisted_lightweight_time_series_forecasting/)  
 
 ## 一句话总结
 

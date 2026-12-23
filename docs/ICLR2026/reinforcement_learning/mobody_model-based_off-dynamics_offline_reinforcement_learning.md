@@ -13,6 +13,9 @@ tags:
   - "行为克隆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOBODY: Model-Based Off-Dynamics Offline Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 离线 RL / 域适应  
 **关键词**: 离线强化学习, 动力学失配, 模型化 RL, 表示学习, 行为克隆  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/)  
 
 ## 一句话总结
 MOBODY 把"动力学失配下的离线 RL"从"过滤/惩罚高偏移源数据"转向"直接学一个准确的目标域动力学模型并 rollout 探索"，用双动作编码器 + 共享状态/转移函数学到目标动力学，再配合目标 Q 加权的行为克隆做策略优化，在 MuJoCo/Adroit 上平均提升 25%–44%。

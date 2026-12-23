@@ -13,13 +13,17 @@ tags:
   - "robustness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FREST: Feature Restoration for Semantic Segmentation under Multiple Adverse Conditions
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13437](https://arxiv.org/abs/2407.13437)  
 **代码**: [https://sohyun-l.github.io/frest](https://sohyun-l.github.io/frest)  
 **领域**: 图像分割  
-**关键词**: semantic segmentation, feature restoration, source-free domain adaptation, adverse conditions, robustness
+**关键词**: semantic segmentation, feature restoration, source-free domain adaptation, adverse conditions, robustness  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/](https://papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "复杂地形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoFAR: Geography-Informed Frequency-Aware Super-Resolution for Climate Data
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://eceo-epfl.github.io/GeoFAR/  
 **领域**: 物理/科学计算  
 **关键词**: 气候降尺度、超分辨率、频率感知表示、地理隐式表示、复杂地形  
+**网页版**: [https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/](https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/)  
 
 ## 一句话总结
 GeoFAR 将气候超分辨率中的低频偏置拆成“频率表达不足”和“地理条件缺失”两个问题，用 DCT 频率卷积核提取细粒度频带表示，再用经纬度与高程构成的地理隐式表示逐像素调制这些表示，从而在 ERA5、PRISM、CERRA 等多尺度气候降尺度任务上显著降低高频误差和复杂地形区域的预测偏差。

@@ -13,13 +13,17 @@ tags:
   - "统一模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N4BB09TXad](https://openreview.net/forum?id=N4BB09TXad)  
 **代码**: 有（论文宣称开源 Code / Checkpoints / JanusCode-800K，详见 OpenReview 项目页）  
 **领域**: 代码智能 / 多模态 / 数据合成  
-**关键词**: 视觉-程序接口, 多模态代码, 数据合成, 奖励建模, 统一模型
+**关键词**: 视觉-程序接口, 多模态代码, 数据合成, 奖励建模, 统一模型  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/](https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/)  
 
 ## 一句话总结
 针对"代码 + 视觉"多模态语料稀缺的瓶颈，本文造了一套数据合成工具箱，合成出迄今最大的多模态代码语料 JanusCode-800K，并训出统一模型 JanusCoder / JanusCoderV，用一个模型同时覆盖图表生成、网页 UI、动画、科学演示等文本侧与视觉侧任务，7B–14B 规模即逼近甚至超过 GPT-4o。

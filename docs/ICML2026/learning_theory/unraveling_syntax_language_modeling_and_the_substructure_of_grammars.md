@@ -15,13 +15,17 @@ tags:
   - "并行学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unraveling Syntax: Language Modeling and the Substructure of Grammars
 
 **会议**: ICML 2026  
 **arXiv**: [2510.02524](https://arxiv.org/abs/2510.02524)  
 **代码**: https://github.com/laschulz/pcfg-transformer-learning  
 **领域**: 学习理论 / 语言模型学习动力学 / 形式语言  
-**关键词**: 上下文无关文法, PCFG, 子文法, 损失分解, 并行学习
+**关键词**: 上下文无关文法, PCFG, 子文法, 损失分解, 并行学习  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/](https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/)  
 
 ## 一句话总结
 本文为「语言模型损失」和「上下文无关文法（CFG）的子结构」建立了一套基础定理，证明语言建模的 KL 散度可以沿子文法层级递归地线性分解；并通过在合成 PCFG 上训练小 transformer 发现：模型是**并行**地学习所有子文法的（不像儿童先掌握简单结构），而 PCFG 子文法预训练只对相对文法很小的模型有帮助，但能稳定地让内部表示更贴合文法的子结构。

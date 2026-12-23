@@ -13,13 +13,17 @@ tags:
   - "推理时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Path of Least Resistance: Guiding LLM Reasoning Trajectories with Prefix Consensus
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.21494](https://arxiv.org/abs/2601.21494)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 自一致性解码, 前缀共识, 推理效率, 聚类剪枝, 推理时计算
+**关键词**: 自一致性解码, 前缀共识, 推理效率, 聚类剪枝, 推理时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_with_prefix_cons/)  
 
 ## 一句话总结
 提出 PoLR（Path of Least Resistance），首个利用推理前缀一致性的推理时方法，通过聚类短前缀并仅展开主导簇来替代标准 Self-Consistency，在 GSM8K/Math500/AIME/GPQA 等基准上保持甚至提升准确率的同时减少 40%–60% 的 token 用量和最高 50% 的延迟。

@@ -13,13 +13,17 @@ tags:
   - "低秩分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Merging in the Essential Subspace
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20208](https://arxiv.org/abs/2602.20208)  
 **代码**: 无  
 **领域**:优化  
-**关键词**: 模型合并, 主成分分析, 本质子空间, 极化缩放, 低秩分解
+**关键词**: 模型合并, 主成分分析, 本质子空间, 极化缩放, 低秩分解  
+**网页版**: [https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/](https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/)  
 
 ## 一句话总结
 提出 ESM 框架，通过对参数更新引起的激活偏移做 PCA 构建"本质子空间"（而非直接对参数做 SVD），并用三级极化缩放增强关键参数、抑制噪声，在 ViT-B/32 的 20 任务合并中比 Iso-CTS 提升 3.2%（绝对准确率）。

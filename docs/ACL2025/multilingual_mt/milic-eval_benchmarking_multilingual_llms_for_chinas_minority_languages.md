@@ -7,6 +7,9 @@ tags:
   - "多语言/翻译"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiLiC-Eval: Benchmarking Multilingual LLMs for China's Minority Languages
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/luciusssss/MiLiC-Eval](https://github.com/luciusssss/MiLiC-Eval)
 - **领域**: 多语言 / 低资源语言评估
 - **关键词**: 低资源语言, 少数民族语言, 多语言LLM, 评测基准, 书写系统
+- **网页版**: [https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/](https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/)
 
 ## 一句话总结
 

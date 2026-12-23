@@ -13,13 +13,17 @@ tags:
   - "物理渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Inverse Rendering from Propagating Light
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.05347](https://arxiv.org/abs/2506.05347)  
 **代码**: [https://anaghmalik.com/InvProp](https://anaghmalik.com/InvProp)  
 **领域**: 自动驾驶  
-**关键词**: 时间分辨逆渲染、LiDAR、间接光照、辐射缓存、物理渲染
+**关键词**: 时间分辨逆渲染、LiDAR、间接光照、辐射缓存、物理渲染  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/](https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "线性探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Systematic Study of Behavioral Cloning for Scientific Data Annotation
 
 **会议**: ICML2026  
 **arXiv**: [2606.07568](https://arxiv.org/abs/2606.07568)  
 **代码**: 待确认  
 **领域**: LLM Agent / 行为克隆 / GUI 智能体  
-**关键词**: 行为克隆, 科学数据标注, GUI 智能体, 合成基准, 线性探针
+**关键词**: 行为克隆, 科学数据标注, GUI 智能体, 合成基准, 线性探针  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/](https://papernotes.org/ICML2026/llm_agent/a_systematic_study_of_behavioral_cloning_for_scientific_data_annotation/)  
 
 ## 一句话总结
 这篇论文搭了一个由 9 个程序化合成标注任务 + 虚拟标注员组成的受控框架，系统研究「行为克隆」（让 VLM 直接模仿人类在标注界面里点击、导航、撤销的完整操作轨迹）能否替代「直接预测标签」，并通过训练动态、缩放规律、迁移能力和线性探针四个维度，揭示了技能分层涌现、模型比训练数据更少犯错却仍会纠错、多任务预训练才能迁移、以及跨任务共享的「出错」内部表征等一系列发现。

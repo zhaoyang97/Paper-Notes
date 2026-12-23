@@ -15,6 +15,9 @@ tags:
   - "偏好优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magnet: Multi-turn Tool-use Data Synthesis and Distillation via Graph Translation
 
 **会议**: ACL 2025  
@@ -23,7 +26,8 @@ tags:
 **作者**: Fan Yin, Zifeng Wang, I-Hung Hsu, Jun Yan, Ke Jiang, Yanfei Chen, Jindong Gu, Long T. Le, Kai-Wei Chang, Chen-Yu Lee, Hamid Palangi, Tomas Pfister
 **机构**: Google, UCLA
 **领域**: 模型蒸馏 / 工具使用 Agent  
-**关键词**: Function Calling, 多轮对话, 图翻译, 数据合成, 上下文蒸馏, DPO, 偏好优化
+**关键词**: Function Calling, 多轮对话, 图翻译, 数据合成, 上下文蒸馏, DPO, 偏好优化  
+**网页版**: [https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/](https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/)  
 
 ## 一句话总结
 

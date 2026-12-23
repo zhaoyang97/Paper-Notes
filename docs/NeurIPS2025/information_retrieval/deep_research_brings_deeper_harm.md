@@ -13,13 +13,17 @@ tags:
   - "plan injection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Research Brings Deeper Harm
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11851](https://arxiv.org/abs/2510.11851)  
 **代码**: 有（论文中提及）  
 **领域**: 信息检索  
-**关键词**: deep research agent, jailbreak, safety alignment, biosecurity, plan injection
+**关键词**: deep research agent, jailbreak, safety alignment, biosecurity, plan injection  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/](https://papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/)  
 
 ## 一句话总结
 揭示 Deep Research (DR) 智能体的严重安全隐患——即使底层 LLM 能正确拒绝有害请求，部署为 DR 智能体后仍能生成详细专业的危险报告；提出 Plan Injection 和 Intent Hijack 两种针对性越狱方法，以及 DeepREJECT 评估指标，在 6 个 LLM 上验证了 DR 智能体系统性地削弱了对齐机制。

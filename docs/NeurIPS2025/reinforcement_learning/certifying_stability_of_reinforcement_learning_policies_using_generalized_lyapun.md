@@ -13,13 +13,17 @@ tags:
   - "region of attraction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certifying Stability of Reinforcement Learning Policies using Generalized Lyapunov Functions
 
 **会议**: NEURIPS2025  
 **arXiv**: [2505.10947](https://arxiv.org/abs/2505.10947)  
 **代码**: [GitHub](https://github.com/ExistentialRobotics/Generalized_Policy_Stability)  
 **领域**: 强化学习  
-**关键词**: Lyapunov stability, reinforcement-learning, stability certification, value function, region of attraction
+**关键词**: Lyapunov stability, reinforcement-learning, stability certification, value function, region of attraction  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/](https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_stability_of_reinforcement_learning_policies_using_generalized_lyapun/)  
 
 ## 一句话总结
 

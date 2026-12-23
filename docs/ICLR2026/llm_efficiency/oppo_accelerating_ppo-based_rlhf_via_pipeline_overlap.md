@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPPO: Accelerating PPO-based RLHF via Pipeline Overlap
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=31Mr6wLBeF](https://openreview.net/forum?id=31Mr6wLBeF)  
 **代码**: 待确认  
 **领域**: LLM效率 / RLHF系统  
-**关键词**: PPO, RLHF, 流水线重叠, 长尾延迟, 训练加速
+**关键词**: PPO, RLHF, 流水线重叠, 长尾延迟, 训练加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/](https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/)  
 
 ## 一句话总结
 OPPO 是一个轻量、模型无关的 PPO-RLHF 训练加速框架：它在「单步内」把 actor 生成与 reward 打分用分块流式重叠起来，在「跨步间」用超额提交（overcommit）几个 prompt 把长尾响应推迟到后续 step 完成，从而在不改变 PPO 更新、不损失收敛质量的前提下把训练加速 1.8×–2.8×、GPU 利用率提升 1.4×–2.1×。

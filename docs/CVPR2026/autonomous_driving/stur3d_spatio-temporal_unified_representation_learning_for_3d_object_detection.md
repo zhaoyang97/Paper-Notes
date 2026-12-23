@@ -13,13 +13,17 @@ tags:
   - "深度几何编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STUR3D: Spatio-Temporal Unified Representation Learning for 3D Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_STUR3D_Spatio-Temporal_Unified_Representation_Learning_for_3D_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/snowindog/STUR3D  
 **领域**: 自动驾驶 / 3D视觉  
-**关键词**: 环视3D目标检测, 时空对齐, 2D-to-3D, 历史先验传播, 深度几何编码
+**关键词**: 环视3D目标检测, 时空对齐, 2D-to-3D, 历史先验传播, 深度几何编码  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/)  
 
 ## 一句话总结
 STUR3D 针对相机环视 3D 检测中"过度依赖当前 2D 线索、忽视历史 3D 信息"导致的时空不一致问题，把上一帧的 2D/3D 检测结果显式重投影回当前图像平面作为时空先验，再用深度感知的几何注意力把这些先验注入 2D 检测头，最后用带伪深度的位置编码把精修后的 2D 框抬升为 3D query，在 nuScenes test 集上达到 57.9% mAP / 64.6% NDS 的 SOTA。

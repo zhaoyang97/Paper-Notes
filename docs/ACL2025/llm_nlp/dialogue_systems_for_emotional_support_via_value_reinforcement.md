@@ -13,13 +13,17 @@ tags:
   - "seeker simulator"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dialogue Systems for Emotional Support via Value Reinforcement
 
 **会议**: ACL 2025  
 **arXiv**: [2501.17182](https://arxiv.org/abs/2501.17182)  
 **代码**: [GitHub](https://github.com/holi-lab/ES-Value)  
 **领域**: LLM 其他  
-**关键词**: emotional support, value reinforcement, dialogue system, DPO, seeker simulator
+**关键词**: emotional support, value reinforcement, dialogue system, DPO, seeker simulator  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/](https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/)  
 
 ## 一句话总结
 

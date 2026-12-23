@@ -13,13 +13,17 @@ tags:
   - "能效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAA-SNN: Spatial-Temporal Attention Aggregator for Spiking Neural Networks
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.02689](https://arxiv.org/abs/2503.02689)  
 **代码**: 无  
 **领域**: 脉冲神经网络 / 网络架构设计  
-**关键词**: 脉冲神经网络、空间-时间注意力、自适应LIF、步骤注意、能效推理
+**关键词**: 脉冲神经网络、空间-时间注意力、自适应LIF、步骤注意、能效推理  
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/](https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/)  
 
 ## 一句话总结
 通过在SNN中集成全局上下文自注意(GC)、位置编码(PE)、步骤注意(SA)和时间步随机退出(TSRD)四大模块，STAA-SNN在CIFAR-10/100和ImageNet上达到97.14%/82.05%/70.40%的SNN SOTA性能。

@@ -12,13 +12,17 @@ tags:
   - "检测器无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Portable Active Learning for Object Detection
 
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2605.10349](https://arxiv.org/abs/2605.10349)  
 **代码**: 无  
 **领域**: 目标检测 / 主动学习  
-**关键词**: 主动学习, 目标检测, 实例不确定性, 类别不平衡, 检测器无关
+**关键词**: 主动学习, 目标检测, 实例不确定性, 类别不平衡, 检测器无关  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/](https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/)  
 
 ## 一句话总结
 PAL 提出一个**只读检测器推理输出、不动模型内部和训练流程**的主动学习框架：用轻量逻辑回归分类器从「pre-NMS 框数 + 置信度」两个特征估计每个检测是真/假阳性、再取熵作为实例不确定性（LIUS），叠加三路图像级信号（GUIDE）做多样性与类别均衡筛选，在 COCO / VOC / BDD100K 上比 PPAL 等基线用更少标注达到更高检测精度。

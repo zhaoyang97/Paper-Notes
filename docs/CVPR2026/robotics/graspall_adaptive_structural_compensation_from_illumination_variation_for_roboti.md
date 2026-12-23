@@ -13,6 +13,9 @@ tags:
   - "服务机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspALL: Adaptive Structural Compensation from Illumination Variation for Robotic Garment Grasping in Any Low-Light Conditions
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Zhonghaifeng6/GraspALL （有）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 衣物抓取, 光照自适应, 多模态融合, RGB-D, 服务机器人  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/](https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/)  
 
 ## 一句话总结
 GraspALL 把连续变化的光照编码成一组可学习的"亮度曲线"，用估计出的光照等级去**动态调控** RGB 与深度（非 RGB）特征的融合权重，从而在任意低光条件下生成光照一致的衣物抓取表征，在自建的多光照衣物抓取数据集上把抓取成功率相对基线提升了 32–44%。

@@ -15,6 +15,9 @@ tags:
   - "查询复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metric $k$-Clustering using only Weak Comparison Oracles
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory  
 **关键词**: 聚类, k-median/k-means, coreset, 四元组比较 oracle, 含噪比较, doubling dimension, 查询复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/](https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/)  
 
 ## 一句话总结
 仅靠一个会出错的"四元组比较 oracle"（回答"A 到 B 近，还是 C 到 D 近"），无需任何真实距离，就能用 $O(nk\,\mathrm{polylog}\,n)$ 次查询为 $k$-median/$k$-means 构造常数近似的 Coreset+，并在低维（bounded doubling dimension）下进一步把近似比改进到 $1+\varepsilon$。

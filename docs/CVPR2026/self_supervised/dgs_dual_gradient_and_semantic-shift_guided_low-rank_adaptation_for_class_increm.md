@@ -13,6 +13,9 @@ tags:
   - "语义漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公开（论文称 "Code will be available"）  
 **领域**: 持续学习 / 类增量学习  
 **关键词**: 类增量学习, LoRA, 梯度投影, 稳定性-可塑性, 语义漂移  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/](https://papernotes.org/CVPR2026/self_supervised/dgs_dual_gradient_and_semantic-shift_guided_low-rank_adaptation_for_class_increm/)  
 
 ## 一句话总结
 针对预训练模型 + LoRA 做类增量学习时正交梯度约束"太死、压可塑性"的问题，DGS 用一条**插值融合梯度**（原始梯度 ⊕ 投影到预训练子空间的梯度）替代硬正交约束，再配上**语义漂移校准的统一分类器对齐**和**patch-token 对齐损失**，在六个标准 benchmark 上全面超过现有 PEFT-CIL 方法。

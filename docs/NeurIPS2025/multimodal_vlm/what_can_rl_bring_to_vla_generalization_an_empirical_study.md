@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Can RL Bring to VLA Generalization? An Empirical Study
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19789](https://arxiv.org/abs/2505.19789)  
 **代码**: [项目页](https://rlvla.github.io)  
 **领域**: 多模态VLM  
-**关键词**: VLA模型, 强化学习, PPO, 泛化性, 机器人操作
+**关键词**: VLA模型, 强化学习, PPO, 泛化性, 机器人操作  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/](https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/)  
 
 ## 一句话总结
 本文系统研究了RL微调对VLA（视觉-语言-动作）模型泛化能力的影响，发现PPO是最有效的RL算法且显著优于DPO和GRPO，RL在语义理解和执行鲁棒性方面的OOD泛化远超SFT，同时在视觉鲁棒性上与SFT持平。

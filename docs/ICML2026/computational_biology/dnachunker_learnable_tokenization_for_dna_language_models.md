@@ -13,13 +13,17 @@ tags:
   - "BiMamba"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNAChunker: Learnable Tokenization for DNA Language Models
 
 **会议**: ICML2026  
 **arXiv**: [2601.03019](https://arxiv.org/abs/2601.03019)  
 **代码**: 暂未公开  
 **领域**: 科学计算 / 基因组语言模型  
-**关键词**: DNA 语言模型, 可学习分词, 自适应分块, 掩码语言建模, BiMamba
+**关键词**: DNA 语言模型, 可学习分词, 自适应分块, 掩码语言建模, BiMamba  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/](https://papernotes.org/ICML2026/computational_biology/dnachunker_learnable_tokenization_for_dna_language_models/)  
 
 ## 一句话总结
 DNAChunker 在掩码 DNA 语言模型中嵌入一个端到端可学习的"动态分块器"，通过双向 Mamba 编码 + 余弦相似度边界预测把 base-pair 序列压成变长 chunk，并配合 mask 保护与残差门控防止信息泄露，仅用人类参考基因组、172M 参数就在五个基因组 benchmark 上全面超越 2.5B 级别的多物种预训练基线。

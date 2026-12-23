@@ -13,13 +13,17 @@ tags:
   - "PEFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAAR: Efficient Frequency-Aware Multi-Task Fine-Tuning via Automatic Rank Selection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20403](https://arxiv.org/abs/2603.20403)  
 **代码**: 有（论文中提到）  
 **领域**: 参数高效微调 / 多任务学习  
-**关键词**: LoRA, 自动秩选择, FFT, multi-task learning, PEFT
+**关键词**: LoRA, 自动秩选择, FFT, multi-task learning, PEFT  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/](https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/)  
 
 ## 一句话总结
 

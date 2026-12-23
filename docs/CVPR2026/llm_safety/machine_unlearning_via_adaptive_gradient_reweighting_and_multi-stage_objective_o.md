@@ -13,13 +13,17 @@ tags:
   - "遗忘-保留权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Unlearning via Adaptive Gradient Reweighting and Multi-stage Objective Optimization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Machine_Unlearning_via_Adaptive_Gradient_Reweighting_and_Multi-stage_Objective_Optimization_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器遗忘 / AI 安全与隐私  
-**关键词**: Machine Unlearning, 自适应梯度重加权, 多目标优化, 梯度冲突, 遗忘-保留权衡
+**关键词**: Machine Unlearning, 自适应梯度重加权, 多目标优化, 梯度冲突, 遗忘-保留权衡  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/](https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/)  
 
 ## 一句话总结
 针对机器遗忘里"对所有样本/类别一视同仁"和"遗忘目标与保留目标梯度互相打架"两大问题，本文提出**自适应梯度重加权**（按样本记忆深度/类别脆弱度给不同权重）+ **三阶段目标优化**（方向纠偏 → 时间平滑 → 自适应组合），在 CIFAR-10/100、Tiny-ImageNet 上把随机遗忘的 Avg Gap 从 SOTA 的 0.85 压到 0.19。

@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnityVideo: Unified Multi-Modal Multi-Task Learning for Enhancing World-Aware Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UnityVideo_Unified_Multi-Modal_Multi-Task_Learning_for_Enhancing_World-Aware_Video_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/JIA-Lab-research/UnityVideo （项目页 https://jackailab.github.io/Projects/UnityVideo）  
 **领域**: 视频生成  
-**关键词**: 统一多模态、多任务联合训练、视频生成、世界感知、扩散 Transformer
+**关键词**: 统一多模态、多任务联合训练、视频生成、世界感知、扩散 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/](https://papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/)  
 
 ## 一句话总结
 UnityVideo 把"文生视频 / 可控生成 / 模态估计"三类任务和"深度、光流、DensePose、骨架、分割"五种辅助模态全部塞进一个 10B 的扩散 Transformer，靠动态噪声调度统一任务、靠 Modality-Aware AdaLN 表 + In-Context Learner 统一模态，在 1.3M 多模态数据上联合训练后既加速收敛又显著提升零样本泛化，多任务上同时打过或追平各自的专用 SOTA。

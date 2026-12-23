@@ -15,13 +15,17 @@ tags:
   - "朗之万采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alternating Diffusion for Proximal Sampling with Zeroth Order Queries
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NjjRuJuMTd](https://openreview.net/forum?id=NjjRuJuMTd)  
 **代码**: 待确认  
 **领域**: 采样理论 / 概率方法 / MCMC  
-**关键词**: 近端采样, 零阶查询, 交替扩散, 高斯混合, 朗之万采样
+**关键词**: 近端采样, 零阶查询, 交替扩散, 高斯混合, 朗之万采样  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/](https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/)  
 
 ## 一句话总结
 把近端采样（proximal sampling）里那一步靠拒绝采样实现的"逆向去噪"换成直接模拟 SDE——用当前粒子构成的高斯混合当替身分布、只靠 $f$ 的函数值（零阶）做蒙特卡洛分数估计，于是得到一个无需梯度、无需拒绝采样、无需训练模型、运行时间固定的采样器，理论上继承了近端采样在等周条件下的指数收敛，实验上比基于 RGO 的近端采样快近一个量级。

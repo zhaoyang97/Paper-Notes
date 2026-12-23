@@ -14,13 +14,17 @@ tags:
   - "CARLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLMDriver: LLM-based Negotiation Benefits Cooperative Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08683](https://arxiv.org/abs/2503.08683)  
 **代码**: [cxliu0314/CoLMDriver](https://github.com/cxliu0314/CoLMDriver)  
 **领域**: 自动驾驶  
-**关键词**: cooperative driving, V2V, LLM negotiation, actor-critic, waypoint planning, CARLA
+**关键词**: cooperative driving, V2V, LLM negotiation, actor-critic, waypoint planning, CARLA  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
 
 ## 一句话总结
 

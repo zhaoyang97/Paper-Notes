@@ -13,13 +13,17 @@ tags:
   - "SDRT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DraDDP: A Multimodal Multi-Party Dialogue Discourse Parsing Dataset
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2606.00012](https://arxiv.org/abs/2606.00012)  
 **代码**: https://github.com/DraDDP  
 **领域**: 多模态对话理解 / 话语解析  
-**关键词**: 多方对话、话语解析、多模态数据集、音视频线索、SDRT
+**关键词**: 多方对话、话语解析、多模态数据集、音视频线索、SDRT  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/](https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/)  
 
 ## 一句话总结
 DraDDP 构建了首个公开的英文多模态多方对话话语解析数据集，并用传统解析器、LLM 与多模态 LLM 系统评测了文本、音频、视频线索对依存边和话语关系识别的不同贡献。

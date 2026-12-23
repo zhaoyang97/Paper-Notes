@@ -13,6 +13,9 @@ tags:
   - "Langevin 动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithfulness Under the Distribution: A New Look at Attribution Evaluation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LMBTough/FUD](https://github.com/LMBTough/FUD)  
 **领域**: 可解释性 / 归因评估 (Attribution Evaluation)  
 **关键词**: 归因方法, 忠实度评估, 分布外问题 (OOD), 得分扩散模型, Langevin 动力学  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/](https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/)  
 
 ## 一句话总结
 现有归因评估指标（Insertion/Deletion、Infidelity）靠"置零/遮挡"来删特征，会把样本推出数据分布、引入虚假信息；本文提出 **FUD**，用得分扩散模型把被遮挡区域重建回数据流形上的"分布内"样本，给出更可信的归因忠实度评估。

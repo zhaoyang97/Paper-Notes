@@ -13,13 +13,17 @@ tags:
   - "探索利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fleet of Agents: Coordinated Problem Solving with Large Language Models
 
 **会议**: ICML2025  
 **arXiv**: [2405.06691](https://arxiv.org/abs/2405.06691)  
 **代码**: [GitHub - FoA](https://github.com/au-clan/FoA)  
 **领域**: LLM评测  
-**关键词**: LLM推理, 遗传粒子滤波, 树搜索, 成本效率, 探索利用
+**关键词**: LLM推理, 遗传粒子滤波, 树搜索, 成本效率, 探索利用  
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/](https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/)  
 
 ## 一句话总结
 提出Fleet of Agents(FoA)——用遗传粒子滤波思想协调多Agent的LLM推理：生成多个Agent各自探索→基于启发式价值函数重采样→动态分支适应发现的方案，平均比SOTA方法提升5%质量同时仅需40%的成本。

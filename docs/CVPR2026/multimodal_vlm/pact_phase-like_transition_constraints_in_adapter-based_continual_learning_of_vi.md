@@ -13,13 +13,17 @@ tags:
   - "相变约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACT: Phase-Like Transition Constraints in Adapter-Based Continual Learning of Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PACT_Phase-Like_Transition_Constraints_in_Adapter-Based_Continual_Learning_of_Vision-Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/xwangrs/PACTCVPR2026.git  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 持续学习, PAC-Bayes, adapter, 稳定性-塑性权衡, 相变约束
+**关键词**: 持续学习, PAC-Bayes, adapter, 稳定性-塑性权衡, 相变约束  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/)  
 
 ## 一句话总结
 针对"用正交约束隔离各任务 adapter 会压制跨任务知识共享"的痛点，作者从 PAC-Bayes 理论推导出一个**后收敛阶段**应满足的"相像转变约束（PACT）"：让 adapter 像水的相变一样在"冻结（保历史）"与"融化（适应新任务）"两个状态间**平滑过渡而非硬阈值切换**，通过双分支 ViT + 稳定 adapter 初始化（SAI）+ 先验锚定（PA）落地，在多种持续学习设定上超过 SOTA，且可训练参数比标准 adapter 基线少 36.96%。

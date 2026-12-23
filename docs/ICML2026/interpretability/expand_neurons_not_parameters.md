@@ -13,13 +13,17 @@ tags:
   - "特征干扰"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expand Neurons, Not Parameters
 
 **会议**: ICML 2026  
 **arXiv**: [2510.04500](https://arxiv.org/abs/2510.04500)  
 **代码**: 未公开  
 **领域**: 可解释性 / 叠加假设 / 稀疏网络  
-**关键词**: 神经元扩张, 叠加假设, 多义性, 固定参数, 特征干扰
+**关键词**: 神经元扩张, 叠加假设, 多义性, 固定参数, 特征干扰  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/](https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/)  
 
 ## 一句话总结
 在保持非零参数总数不变的前提下，把每个神经元"切"成 $\alpha$ 个稀疏子神经元、让它们瓜分原来的输入边，就能显著降低神经元之间的特征干扰（多义性），从而在 Boolean 任务和 CLIP/CNN/ImageNet 等真实视觉任务上一致提升精度。

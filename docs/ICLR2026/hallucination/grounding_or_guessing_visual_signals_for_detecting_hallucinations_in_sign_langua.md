@@ -12,6 +12,9 @@ tags:
   - "可靠性评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态幻觉检测 / 手语翻译  
 **关键词**: 手语翻译, 幻觉检测, 视觉接地, 反事实扰动, 可靠性评分  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/](https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/)  
 
 ## 一句话总结
 本文首次研究手语翻译（SLT）中的幻觉问题，提出一个 token 级"可靠性"分数，用特征敏感度 + 反事实扰动量化解码器到底是"看视频接地"还是"靠语言先验猜测"，从而无需参考译文即可预测幻觉风险，并揭示 gloss-free 模型为何更容易幻觉。

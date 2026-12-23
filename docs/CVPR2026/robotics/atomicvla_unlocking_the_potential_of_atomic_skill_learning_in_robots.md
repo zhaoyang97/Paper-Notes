@@ -14,13 +14,17 @@ tags:
   - "技能路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.07648](https://arxiv.org/abs/2603.07648)  
 **机构**: 中山大学、鹏城实验室、银旺智能
 **领域**: 机器人操作 / 视觉-语言-动作模型  
-**关键词**: VLA, 原子技能, Mixture-of-Experts, 持续学习, 任务规划, 技能路由
+**关键词**: VLA, 原子技能, Mixture-of-Experts, 持续学习, 任务规划, 技能路由  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/](https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/)  
 
 ## 一句话总结
 

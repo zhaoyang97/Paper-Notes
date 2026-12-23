@@ -13,13 +13,17 @@ tags:
   - "渐近 Scaling Law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training under Infinite Compute
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ck0aZTAnwK](https://openreview.net/forum?id=ck0aZTAnwK)  
 **代码**: 开源在 GitHub + WandB（论文未在正文给出确切链接，⚠️ 以原文为准）  
 **领域**: LLM 预训练 / 数据高效 / Scaling Law  
-**关键词**: 数据受限预训练, 正则化, 集成, 蒸馏, 渐近 Scaling Law
+**关键词**: 数据受限预训练, 正则化, 集成, 蒸馏, 渐近 Scaling Law  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/)  
 
 ## 一句话总结
 当算力远超网页数据时，作者用「重正则化 + 模型集成 + 联合参数/集成缩放 + 蒸馏」把固定 200M token 的预训练损失压到渐近值 3.17，相比标准配方节省 5.17× 数据，并把集成蒸馏进 8× 更小的学生模型仍保留 83% 收益。

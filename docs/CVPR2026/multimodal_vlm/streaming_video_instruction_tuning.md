@@ -13,13 +13,17 @@ tags:
   - "Focal Loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Video Instruction Tuning (Streamo)
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_Streaming_Video_Instruction_Tuning_CVPR_2026_paper.html)  
 **代码**: 无（论文称将公开 code/model/dataset）  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 流式视频理解, 视频大模型, 指令微调, 响应时机决策, Focal Loss
+**关键词**: 流式视频理解, 视频大模型, 指令微调, 响应时机决策, Focal Loss  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/](https://papernotes.org/CVPR2026/multimodal_vlm/streaming_video_instruction_tuning/)  
 
 ## 一句话总结
 Streamo 把"何时该开口说话"这件事直接做进视频大模型的 next-token 预测里——用三个状态 token（Silence/Standby/Response）让模型逐帧自己判断响应时机，再配一份 46.5 万条多任务流式指令数据集端到端训练，把离线视频模型一键改造成能实时旁白、定位、问答的在线助手，OVO-Bench 上比此前 SOTA Dispider 高 13.83%。

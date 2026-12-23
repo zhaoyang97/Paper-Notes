@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamSwapV: Mask-guided Subject Swapping for Any Customized Video Editing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xH0pSRWbFi](https://openreview.net/forum?id=xH0pSRWbFi)  
 **代码**: 待确认  
 **领域**: 视频生成 / 视频编辑  
-**关键词**: 视频主体替换, 掩码引导, 视频修复, 条件融合, Diffusion Transformer
+**关键词**: 视频主体替换, 掩码引导, 视频修复, 条件融合, Diffusion Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/](https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/)  
 
 ## 一句话总结
 DreamSwapV 把"视频主体替换"重新定义成一个**掩码引导的视频修复（inpainting）**任务：给定源视频、一张标定要换对象的掩码、以及目标主体的参考图，模型就能端到端地把视频里任意主体换成任意新主体，靠一个条件融合模块和一套自适应掩码策略实现细粒度控制与自然的主体—环境交互，在自建的 DreamSwapV-Benchmark 上全面超过 VACE、HunyuanCustom 乃至商业模型 Kling 1.6。

@@ -13,13 +13,17 @@ tags:
   - "动态场景重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GP-4DGS: Probabilistic 4D Gaussian Splatting from Monocular Video via Variational Gaussian Processes
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02915](https://arxiv.org/abs/2604.02915)  
 **代码**: 无  
 **领域**: 重建与渲染  
-**关键词**: 4D高斯溅射、高斯过程、不确定性量化、运动外推、动态场景重建
+**关键词**: 4D高斯溅射、高斯过程、不确定性量化、运动外推、动态场景重建  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/](https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/)  
 
 ## 一句话总结
 提出 GP-4DGS，将变分高斯过程（GP）整合到 4D 高斯溅射中，通过时空组合核和变分推断实现概率化运动建模，同时赋予 4DGS 不确定性量化、运动外推和自适应运动先验三大新能力。

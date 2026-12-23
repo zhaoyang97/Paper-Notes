@@ -13,13 +13,17 @@ tags:
   - "黎曼几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability Density Geodesics in Image Diffusion Latent Space
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.06675](https://arxiv.org/abs/2504.06675)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 概率密度测地线, 扩散模型, 潜在空间, 图像插值, 黎曼几何
+**关键词**: 概率密度测地线, 扩散模型, 潜在空间, 图像插值, 黎曼几何  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/](https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/)  
 
 ## 一句话总结
 本文证明了在扩散模型的潜在空间中可以计算基于概率密度的测地线，其中通过高概率密度区域的路径比低密度区域更"短"，并展示了该技术在视频近似性分析、无训练图像序列插值和外推中的应用。

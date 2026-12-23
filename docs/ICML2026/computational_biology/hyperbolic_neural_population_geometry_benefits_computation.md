@@ -13,13 +13,17 @@ tags:
   - "记忆容量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Neural Population Geometry Benefits Computation
 
 **会议**: ICML2026  
 **arXiv**: [2606.10238](https://arxiv.org/abs/2606.10238)  
 **代码**: 有（论文称源码在 GitHub）  
 **领域**: 计算神经科学 / 联想记忆 / 双曲几何  
-**关键词**: 神经群体几何, 海马位置细胞, 现代Hopfield网络, MMSE解码, 记忆容量
+**关键词**: 神经群体几何, 海马位置细胞, 现代Hopfield网络, MMSE解码, 记忆容量  
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/](https://papernotes.org/ICML2026/computational_biology/hyperbolic_neural_population_geometry_benefits_computation/)  
 
 ## 一句话总结
 为"海马群体活动呈双曲结构"这一实验现象建一套理论：先证明感受野宽度服从指数分布的位置细胞会**统计意义上诱导出树状/双曲的刺激几何**，再揭示现代 Hopfield 网络的更新规则其实在算 MMSE 最优解码器，最后据此提出一个**定义在双曲空间的联想记忆模型（Karcher-flow 模型）**，其容量随维度指数、随最大范数双指数增长，远超现有模型。

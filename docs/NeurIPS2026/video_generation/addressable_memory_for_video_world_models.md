@@ -13,6 +13,9 @@ tags:
   - "情节性召回"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressable Memory for Video World Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2608.07408](https://arxiv.org/abs/2608.07408)  
 **代码**: [https://research.nvidia.com/labs/sil/projects/WorldTrace/](https://research.nvidia.com/labs/sil/projects/WorldTrace/)  
 **领域**: 视频生成  
-**关键词**: 视频世界模型, 键值缓存压缩, 旋转位置编码, 视觉持久性, 情节性召回
+**关键词**: 视频世界模型, 键值缓存压缩, 旋转位置编码, 视觉持久性, 情节性召回  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/](https://papernotes.org/NeurIPS2026/video_generation/addressable_memory_for_video_world_models/)  
 
 ## 一句话总结
 针对自回归视频世界模型长程生成中时序 RoPE 越界导致历史不可寻址以及旋转空间压缩相位抵消的问题，提出免训练记忆框架 WorldTrace，通过虚拟位置分配与规范空间键写入，在恒定显存下大幅提升时序连贯性与长程场景回访召回率。

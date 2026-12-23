@@ -13,13 +13,17 @@ tags:
   - "TabDiff"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Tabular Diffusion
 
 **会议**: ICML 2026  
 **arXiv**: [2606.02607](https://arxiv.org/abs/2606.02607)  
 **代码**: 待确认  
 **领域**: 表格数据生成 / 扩散模型 / 几何深度学习  
-**关键词**: 表格扩散、列间几何特征、辅助监督、可移植归纳偏置、TabDiff
+**关键词**: 表格扩散、列间几何特征、辅助监督、可移植归纳偏置、TabDiff  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/](https://papernotes.org/ICML2026/image_generation/geometry-aware_tabular_diffusion/)  
 
 ## 一句话总结
 作者提出 GATD（Geometry-Aware Tabular Diffusion），在表格扩散去噪器输入和损失里显式加入"列对之间的角度和长度"几何特征作为辅助监督信号，用一个参数量仅 TabDiff 1/3.5（分类任务甚至 1/25）的小 MLP 就在 10 个数据集上拿下 8/10 Shape、7/10 Trend、9/10 下游效用胜场，并且同一套默认超参可直接迁移到 GNN 和 Transformer 去噪器（27/30 Shape、25/30 Trend 涨点）。

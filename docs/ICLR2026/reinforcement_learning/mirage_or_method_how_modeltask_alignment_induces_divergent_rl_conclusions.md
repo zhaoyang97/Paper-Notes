@@ -15,6 +15,9 @@ tags:
   - "测试时强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirage or Method? How Model–Task Alignment Induces Divergent RL Conclusions
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/hkust-nlp/model-task-align-rl](https://github.com/hkust-nlp/model-task-align-rl)  
 **领域**: 强化学习 / LLM 推理 / RLVR  
 **关键词**: RLVR, 模型-任务对齐, pass@k, 虚假奖励, one-shot RL, 负样本训练, 测试时强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/](https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/)  
 
 ## 一句话总结
 本文指出近期一系列"反直觉"的 LLM 强化学习结论（虚假奖励有效、单样本顶满数据集、纯负样本训练够用）其实并非 RL 的普适规律，而只在**模型本身已经擅长该任务（强 model-task alignment，用 pass@k 度量）**时成立；一旦任务超出模型能力范围，这些技巧统统失效，只有标准带正确奖励的 RL 仍然稳健。

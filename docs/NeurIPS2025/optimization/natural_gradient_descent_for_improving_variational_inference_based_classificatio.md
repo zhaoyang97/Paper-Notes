@@ -13,13 +13,17 @@ tags:
   - "射电星系分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Gradient Descent for Improving Variational Inference Based Classification of Radio Galaxies
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13224](https://arxiv.org/abs/2511.13224)  
 **代码**: [有](https://github.com/devinamhn/RadioGalaxies-BNNs)  
 **领域**: 贝叶斯深度学习 / 射电天文  
-**关键词**: 自然梯度下降, 变分推断, 贝叶斯神经网络, 不确定性校准, 射电星系分类
+**关键词**: 自然梯度下降, 变分推断, 贝叶斯神经网络, 不确定性校准, 射电星系分类  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/)  
 
 ## 一句话总结
 

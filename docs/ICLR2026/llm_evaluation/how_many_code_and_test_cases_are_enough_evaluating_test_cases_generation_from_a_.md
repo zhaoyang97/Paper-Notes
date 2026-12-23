@@ -14,6 +14,9 @@ tags:
   - "竞赛编程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Many Code and Test Cases Are Enough? Evaluating Test Cases Generation from a Binary-Matrix Perspective
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **数据集**: [https://huggingface.co/datasets/Luoberta/TC-Bench](https://huggingface.co/datasets/Luoberta/TC-Bench)  
 **领域**: LLM 评测 / 测试用例生成 / 代码评估基准  
 **关键词**: 测试用例生成, 二值矩阵, 矩阵秩, 诊断基, 评测分数膨胀, 竞赛编程  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/](https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/)  
 
 ## 一句话总结
 把"评测测试用例生成方法"形式化为在「错误代码 × 测试用例」二值矩阵里找一组秩等于矩阵秩、内部多样性最大的"诊断基"，据此构造出紧凑、抗分数膨胀的 TC-Bench，揭示即便最强方法 HackRate 也只有约 60%。

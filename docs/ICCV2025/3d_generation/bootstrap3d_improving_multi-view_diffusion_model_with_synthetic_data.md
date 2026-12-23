@@ -13,13 +13,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap3D: Improving Multi-view Diffusion Model with Synthetic Data
 
 **会议**: ICCV 2025  
 **arXiv**: [2406.00093](https://arxiv.org/abs/2406.00093)  
 **代码**: [SunzeY.github.io/Bootstrap3D](https://SunzeY.github.io/Bootstrap3D/)  
 **领域**: 3D生成与编辑  
-**关键词**: 多视角扩散模型, 合成数据, 3D生成, 训练时间步重调度, 多模态大语言模型
+**关键词**: 多视角扩散模型, 合成数据, 3D生成, 训练时间步重调度, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/](https://papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "retrieval-augmented reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval is Not Enough: Enhancing RAG Reasoning through Test-Time Critique and Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14858](https://arxiv.org/abs/2504.14858)  
 **代码**: [GitHub](https://github.com/AlignRAG/AlignRAG)  
 **领域**: 信息检索  
-**关键词**: RAG, reasoning misalignment, critique-driven alignment, test-time refinement, retrieval-augmented reasoning
+**关键词**: RAG, reasoning misalignment, critique-driven alignment, test-time refinement, retrieval-augmented reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/)  
 
 ## 一句话总结
 

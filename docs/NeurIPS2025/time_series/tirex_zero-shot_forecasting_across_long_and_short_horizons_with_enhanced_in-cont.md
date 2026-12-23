@@ -14,6 +14,9 @@ tags:
   - "预训练模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 视频理解  
 **关键词**: 时间序列预测, 零样本预测, xLSTM, 上下文学习, 数据增强, 预训练模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/](https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/)  
 
 ## 一句话总结
 

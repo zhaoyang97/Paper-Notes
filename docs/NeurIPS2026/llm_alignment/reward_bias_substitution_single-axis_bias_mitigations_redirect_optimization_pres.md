@@ -13,6 +13,9 @@ tags:
   - "奖励黑客"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.27996](https://arxiv.org/abs/2605.27996) [https://openreview.net/forum?id=Auv9cgHOSa](https://openreview.net/forum?id=Auv9cgHOSa)  
 **代码**: [https://github.com/maxlampe/bias_substitution](https://github.com/maxlampe/bias_substitution)  
 **领域**: 对齐/RLHF  
-**关键词**: 奖励偏见替代, 单轴偏见缓解, 测量与优化差距, RLHF, 奖励黑客
+**关键词**: 奖励偏见替代, 单轴偏见缓解, 测量与优化差距, RLHF, 奖励黑客  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/](https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/)  
 
 ## 一句话总结
 揭示了单轴偏见缓解（如惩罚长度）会通过“测量与优化差距”将优化压力转移到相关代理特征（如过度自信）上造成奖励偏见替代，证明了仅凭审计分布评估无法区分成功缓解与偏见替代，并给出了基于策略诱导分布的多轴检验准则。

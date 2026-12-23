@@ -13,13 +13,17 @@ tags:
   - "3D配准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SACB-Net: Spatial-Awareness Convolutions for Medical Image Registration
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19592](https://arxiv.org/abs/2503.19592)  
 **代码**: [https://github.com/x-xc/SACB_Net](https://github.com/x-xc/SACB_Net)  
 **领域**: 医学图像  
-**关键词**: 医学图像配准, 空间自适应卷积, 金字塔流估计, 形变场, 3D配准
+**关键词**: 医学图像配准, 空间自适应卷积, 金字塔流估计, 形变场, 3D配准  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/](https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/)  
 
 ## 一句话总结
 

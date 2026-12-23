@@ -13,13 +13,17 @@ tags:
   - "一致性正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedDifRC: Unlocking the Potential of Text-to-Image Diffusion Models in Heterogeneous Federated Learning
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.06482](https://arxiv.org/abs/2507.06482)  
 **代码**: [https://github.com/hwang52/FedDifRC](https://github.com/hwang52/FedDifRC)  
 **领域**: 图像生成  
-**关键词**: 联邦学习, 数据异质性, 扩散模型表示, 对比学习, 一致性正则化
+**关键词**: 联邦学习, 数据异质性, 扩散模型表示, 对比学习, 一致性正则化  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/](https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/)  
 
 ## 一句话总结
 

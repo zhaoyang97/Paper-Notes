@@ -13,13 +13,17 @@ tags:
   - "定理搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Hilbert-Geo_Solving_Solid_Geometric_Problems_by_Neural-Symbolic_Reasoning_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将公开）  
 **领域**: LLM推理 / 神经符号推理 / 多模态几何  
-**关键词**: 立体几何, 神经符号推理, 形式化语言, 多模态大模型, 定理搜索
+**关键词**: 立体几何, 神经符号推理, 形式化语言, 多模态大模型, 定理搜索  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/](https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/)  
 
 ## 一句话总结
 Hilbert-Geo 是首个面向**立体几何**的统一形式化语言框架（含谓词库 + 定理库），用"先解析后推理"的 Parse2Reason 方法——先让多模态大模型把文字题面和 3D 图示翻译成形式化的条件描述语言（CDL），再用专门的符号推理引擎做严格的定理搜索，从而把 MLLM 在立体几何上 50% 出头的准确率提到 77.3%，逼近人类水平。

@@ -12,13 +12,17 @@ tags:
   - "困难样本挖掘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Generation for Image Classification
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.06517](https://arxiv.org/abs/2403.06517)  
 **代码**: [https://github.com/hunto/ActGen](https://github.com/hunto/ActGen)  
 **领域**: 数据增强 / 图像分类  
-**关键词**: 主动学习, 扩散模型, 数据增强, 图像生成, 困难样本挖掘
+**关键词**: 主动学习, 扩散模型, 数据增强, 图像生成, 困难样本挖掘  
+**网页版**: [https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/)  
 
 ## 一句话总结
 本文提出ActGen，将主动学习思想融入扩散模型的图像生成过程，通过识别模型误分类的验证样本作为引导图像、结合注意力引导和基于梯度的生成控制，仅用10%的合成图像即可在ImageNet上实现+2.26%的准确率提升，超过了使用94%合成数据的先前方法。

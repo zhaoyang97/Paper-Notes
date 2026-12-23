@@ -13,13 +13,17 @@ tags:
   - "自举"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 基于跨模型局部等距一致性的向量链接
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31100](https://arxiv.org/abs/2605.31100)  
 **代码**: https://github.com/DBgroup-Edinburgh/VecLinking  
 **领域**: 信息检索 / 向量数据库 / 嵌入对齐  
-**关键词**: 向量链接, 局部几何一致性, 嵌入对齐, 多视图哈希, 自举
+**关键词**: 向量链接, 局部几何一致性, 嵌入对齐, 多视图哈希, 自举  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/](https://papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/)  
 
 ## 一句话总结
 论文提出向量链接问题——在黑盒约束下通过发现两个不同编码器产生的嵌入云之间的对象对应关系。核心观察是独立训练的对比学习编码器在短距离内保持局部等距一致（相似度保留 up to 缩放因子），基于此提出多视图几何哈希自举框架，只需 15-30 个种子对即可恢复 79-90% 的重叠对象。

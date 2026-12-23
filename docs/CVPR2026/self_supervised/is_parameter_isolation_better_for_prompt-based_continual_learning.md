@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Parameter Isolation Better for Prompt-Based Continual Learning?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Is_Parameter_Isolation_Better_for_Prompt-Based_Continual_Learning_CVPR_2026_paper.html)  
 **代码**: 待确认（作者声明将开源）  
 **领域**: 持续学习 / 表示学习  
-**关键词**: 持续学习, 提示学习, Mixture-of-Experts, 类增量学习, 灾难性遗忘
+**关键词**: 持续学习, 提示学习, Mixture-of-Experts, 类增量学习, 灾难性遗忘  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/](https://papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/)  
 
 ## 一句话总结
 针对主流"每个任务独占一组提示"的提示式持续学习范式，本文提出共享提示池 + 任务感知稀疏门控路由的 Hash 框架，再用一个基于历史激活统计的调制器同时压制被滥用的提示并保护重要提示，在 4 个类增量基准上一致超过静态分配方法且参数量更省。

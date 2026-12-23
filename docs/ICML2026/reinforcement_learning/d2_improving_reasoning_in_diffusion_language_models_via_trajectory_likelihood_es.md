@@ -13,13 +13,17 @@ tags:
   - "推理后训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # d2: Improving Reasoning in Diffusion Language Models via Trajectory Likelihood Estimation
 
 **会议**: ICML 2026  
 **arXiv**: [2509.21474](https://arxiv.org/abs/2509.21474)  
 **代码**: https://guanghanwang.com/d2  
 **领域**: LLM推理 / 扩散语言模型 / 强化学习  
-**关键词**: 掩码扩散语言模型, GRPO, 轨迹似然估计, any-order 解码, 推理后训练
+**关键词**: 掩码扩散语言模型, GRPO, 轨迹似然估计, any-order 解码, 推理后训练  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/](https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/)  
 
 ## 一句话总结
 本文为掩码扩散语言模型（masked DLM）提出 d2 强化学习框架，核心是用两种"轨迹似然估计器"（d2-AnyOrder 对支持 any-order 解码的模型给出单次前向的精确估计，d2-StepMerge 对标准 MDM 给出可调精度的近似估计）来正确实现 GRPO，使 LLaDA-8B-Instruct 在 Sudoku/Countdown/GSM8K/MATH500 上分别达到 91.9% / 56.6% / 85.0% / 41.6%，全面超越 d1、wd1 等扩散 RL 基线。

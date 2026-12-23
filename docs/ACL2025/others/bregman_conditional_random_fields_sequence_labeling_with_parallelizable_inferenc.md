@@ -12,13 +12,17 @@ tags:
   - "structured prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bregman Conditional Random Fields: Sequence Labeling with Parallelizable Inference
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00732](https://arxiv.org/abs/2506.00732)  
 **代码**: [GitHub](https://github.com/FilippoC/lightspeed-crf)  
 **领域**: 其他  
-**关键词**: CRF, sequence labeling, Bregman projection, parallel inference, structured prediction
+**关键词**: CRF, sequence labeling, Bregman projection, parallel inference, structured prediction  
+**网页版**: [https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/](https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/)  
 
 ## 一句话总结
 提出 Bregman CRF (Bcrf)，一种基于均值正则化（mean regularization）的新型序列标注判别模型，使用迭代 Bregman 投影实现可并行化的推理算法，替代传统 CRF 中固有顺序的 Viterbi/Forward 算法，在 POS/NER/分词任务上性能与标准 CRF 持平但更快，且在有禁止标签转移约束的场景下优于 Mean Field 方法。

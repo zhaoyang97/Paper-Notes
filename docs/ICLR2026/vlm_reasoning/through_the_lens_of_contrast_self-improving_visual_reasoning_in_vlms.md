@@ -13,13 +13,17 @@ tags:
   - "contrastive VQA pairs"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.02556](https://arxiv.org/abs/2603.02556)  
 **代码**: [https://github.com/zhiyupan42/VC-STaR](https://github.com/zhiyupan42/VC-STaR)  
 **领域**: 多模态VLM / 视觉推理  
-**关键词**: visual reasoning, self-improving, visual contrast, hallucination mitigation, contrastive VQA pairs
+**关键词**: visual reasoning, self-improving, visual contrast, hallucination mitigation, contrastive VQA pairs  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/](https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/)  
 
 ## 一句话总结
 提出 VC-STaR（Visual Contrastive Self-Taught Reasoner），基于"VLM 在对比两张相似图像时看得更准"的观察，设计了一套对比式自改进框架：通过构造对比 VQA 对让模型在对比中生成更忠实的视觉分析，再由 LLM 将对比分析融入推理路径，产出高质量视觉推理数据集 VisCoR-55K，微调后在 MMVP 上提升 5.7%、Hallusion 上提升 3.2%。

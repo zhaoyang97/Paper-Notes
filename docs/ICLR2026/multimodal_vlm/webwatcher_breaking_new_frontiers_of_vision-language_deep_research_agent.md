@@ -13,13 +13,17 @@ tags:
   - "多模态VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebWatcher: Breaking New Frontiers of Vision-Language Deep Research Agent
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8jsaazdAb3](https://openreview.net/forum?id=8jsaazdAb3)  
 **代码**: https://github.com/Alibaba-NLP/DeepResearch/tree/main/WebAgent/WebWatcher  
 **领域**: 多模态VLM / Agent  
-**关键词**: 视觉语言Agent, 深度研究, 工具调用, GRPO, 多模态VQA
+**关键词**: 视觉语言Agent, 深度研究, 工具调用, GRPO, 多模态VQA  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/](https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/)  
 
 ## 一句话总结
 WebWatcher 是一个能在文本与图像两种模态上联合推理的"深度研究"网页 Agent：它用自动合成的高质量工具调用轨迹做 SFT 冷启动、再用 GRPO 强化学习打磨决策，并配套提出了需要跨模态检索的 BrowseComp-VL 基准，在 HLE、LiveVQA、MMSearch 等多个高难度榜单上超过提示词工作流和现有开源多模态 Agent。

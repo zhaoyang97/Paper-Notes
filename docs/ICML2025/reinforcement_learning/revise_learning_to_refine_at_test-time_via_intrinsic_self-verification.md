@@ -13,6 +13,9 @@ tags:
   - "self-verification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVISE: Learning to Refine at Test-Time via Intrinsic Self-Verification
 
 **会议**: ICML2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [github.com/seunghyukoh/revise](https://github.com/seunghyukoh/revise)  
 **作者**: Hyunseok Lee, Seunghyuk Oh, Jaehyung Kim, Jinwoo Shin, Jihoon Tack (KAIST)
 **领域**: 强化学习  
-**关键词**: LLM self-correction, 测试时缩放, 偏好学习, 课程学习, self-verification
+**关键词**: LLM self-correction, 测试时缩放, 偏好学习, 课程学习, self-verification  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/](https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/)  
 
 ## 一句话总结
 

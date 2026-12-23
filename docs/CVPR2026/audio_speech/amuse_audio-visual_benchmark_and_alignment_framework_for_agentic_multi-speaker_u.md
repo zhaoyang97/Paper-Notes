@@ -13,13 +13,17 @@ tags:
   - "数据高效对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chowdhury_AMusE_Audio-Visual_Benchmark_and_Alignment_Framework_for_Agentic_Multi-Speaker_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  
 **领域**: 音视频多模态 / Benchmark / Agent / 对齐RLHF  
-**关键词**: 多说话人理解, 音视频Benchmark, Agentic评测, 反思式奖励, 数据高效对齐
+**关键词**: 多说话人理解, 音视频Benchmark, Agentic评测, 反思式奖励, 数据高效对齐  
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/](https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/)  
 
 ## 一句话总结
 本文提出 AMUSE——一个面向「多说话人、对话密集」场景的音视频 Benchmark（6 个 agentic 任务 × 零样本/引导/agentic 三种评测模式），揭示了 GPT-4o、Qwen3-Omni 等主流 MLLM 在「谁在说、何时说、跨场景因果」上的系统性短板；并配套提出 RAFT 对齐框架（反思式奖励 + 选择性参数适配），用极少标注就把开源模型在该 Benchmark 上的准确率最高提升 39.52%（相对）。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Perception-Time Scaling to Multimodal Reasoning Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WGIcXH9rk9](https://openreview.net/forum?id=WGIcXH9rk9)  
 **代码**: https://github.com/RUCAIBox/PTS  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 感知时间扩展, 视觉估计, RLVR, 符号化token, GRPO
+**关键词**: 感知时间扩展, 视觉估计, RLVR, 符号化token, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/](https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/)  
 
 ## 一句话总结
 针对"推理时间扩展（inference-time scaling）只让 LVLM 想得更长、却没让它看得更准"这一现象，本文提出 **Perception-Time Scaling（PTS）**：把感知本身改写成一段 token 密集、可分解的显式过程（符号化距离 + 逐段累加），再用 SFT 冷启动 + GRPO 强化，把模型在自建感知基准 DisTANCE 上的高精度准确率从 8.0% 拉到 64.7%，并能泛化到域外几何与真实多模态任务。

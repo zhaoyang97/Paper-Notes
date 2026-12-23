@@ -13,13 +13,17 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Is Diversity Rewarded in Cooperative Multi-Agent Learning?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uJCGMBO6Qx](https://openreview.net/forum?id=uJCGMBO6Qx)  
 **代码**: https://sites.google.com/view/hetgps  
 **领域**: 强化学习 / 多智能体  
-**关键词**: 多智能体强化学习, 行为异质性, 任务分配, Schur 凸性, 奖励设计
+**关键词**: 多智能体强化学习, 行为异质性, 任务分配, Schur 凸性, 奖励设计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/)  
 
 ## 一句话总结
 这篇论文把"多智能体团队什么时候需要分工"这个老问题，归结成奖励函数的曲率判据——把团队奖励拆成"内层算子聚合各智能体在单个任务上的努力、外层算子聚合各任务得分"两步，并证明只要内层算子 Schur-凸（或外层 Schur-凹），异质团队就严格优于最优同质团队；进一步用一个基于可微仿真器的梯度搜索算法 HetGPS 在嵌入式 MARL 环境里自动找出"最需要异质性"的奖励结构，结果和理论预测完全吻合。

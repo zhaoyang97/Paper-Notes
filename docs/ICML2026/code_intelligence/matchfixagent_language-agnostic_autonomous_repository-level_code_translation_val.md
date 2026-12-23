@@ -13,13 +13,17 @@ tags:
   - "程序修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatchFixAgent: Language-Agnostic Autonomous Repository-Level Code Translation Validation and Repair
 
 **会议**: ICML 2026  
 **arXiv**: [2509.16187](https://arxiv.org/abs/2509.16187)  
 **代码**: https://github.com/Intelligent-CAT-Lab (artifacts repository)  
 **领域**: 代码智能 / LLM Agent / 程序分析  
-**关键词**: 代码翻译, 等价性验证, 多智能体, 语言无关, 程序修复
+**关键词**: 代码翻译, 等价性验证, 多智能体, 语言无关, 程序修复  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/](https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/)  
 
 ## 一句话总结
 MatchFixAgent 把仓库级代码翻译的"等价性验证 + 修复"全面 LLM 化：用 6 个并行语义子分析器（控制流 / 数据流 / IO / 库 API / 异常 / 规约）替代昂贵的跨语言互操作工程，再叠加一个测试生成 & 修复 Agent 和一个仲裁 Agent，仅 1650 行代码就把验证覆盖率从 71.6% 抬到 99.2%，可修复缺陷比例从 18.5% 抬到 50.6%。

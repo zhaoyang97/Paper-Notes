@@ -14,13 +14,17 @@ tags:
   - "OOD检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Credal Ensembles via Distributionally Robust Optimization
 
 **会议**: ICML2026  
 **arXiv**: [2602.08470](https://arxiv.org/abs/2602.08470)  
 **代码**: https://github.com/Kaizheng-WANG/Learning-Credal-Ensembles-via-Distributionally-Robust-Optimization  
 **领域**: 学习理论 / 不确定性量化  
-**关键词**: 认知不确定性, credal集, 分布鲁棒优化, 深度集成, OOD检测
+**关键词**: 认知不确定性, credal集, 分布鲁棒优化, 深度集成, OOD检测  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/](https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/)  
 
 ## 一句话总结
 CreDRO 把「认知不确定性」重新定义为**不同训练-测试分布偏移假设下模型之间的分歧**，用分布鲁棒优化（DRO）给集成中每个成员分配不同的偏移强度来训练，再把它们的 softmax 转成类别概率区间、构成一个箱式 credal 集来量化不确定性，从而在 OOD 检测和医疗选择性分类上稳定超过现有 credal 方法。

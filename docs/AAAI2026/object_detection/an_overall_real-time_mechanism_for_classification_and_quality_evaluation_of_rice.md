@@ -14,13 +14,17 @@ tags:
   - "ECA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Overall Real-Time Mechanism for Classification and Quality Evaluation of Rice
 
 **会议**: AAAI2026  
 **arXiv**: [2502.13764](https://arxiv.org/abs/2502.13764)  
 **代码**: [数据集](https://huggingface.co/datasets/xwk25/RiceCC)  
 **领域**: 目标检测  
-**关键词**: rice quality evaluation, object detection, YOLO-v5, ConvNeXt-Tiny, K-means, SimAM, ECA
+**关键词**: rice quality evaluation, object detection, YOLO-v5, ConvNeXt-Tiny, K-means, SimAM, ECA  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/](https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/)  
 
 ## 一句话总结
 

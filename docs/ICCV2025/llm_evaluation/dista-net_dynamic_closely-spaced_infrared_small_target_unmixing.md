@@ -13,13 +13,17 @@ tags:
   - "亚像素定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISTA-Net: Dynamic Closely-Spaced Infrared Small Target Unmixing
 
 **会议**: ICCV 2025  
 **arXiv**: [2505.19148](https://arxiv.org/abs/2505.19148)  
 **代码**: [https://github.com/GrokCV/GrokCSO](https://github.com/GrokCV/GrokCSO)  
 **领域**: LLM评测  
-**关键词**: 红外小目标, 密集目标解混, 深度展开网络, 稀疏重建, 亚像素定位
+**关键词**: 红外小目标, 密集目标解混, 深度展开网络, 稀疏重建, 亚像素定位  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/](https://papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/)  
 
 ## 一句话总结
 DISTA-Net提出动态深度展开网络，将ISTA稀疏重建中的非线性变换和阈值参数从静态改为根据输入自适应生成，实现密集红外小目标的首个深度学习解混方法，并建立了包含数据集、评估指标和工具包的首个开源生态。

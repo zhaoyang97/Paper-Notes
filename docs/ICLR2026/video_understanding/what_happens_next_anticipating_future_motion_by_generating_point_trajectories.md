@@ -13,13 +13,17 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Happens Next? Anticipating Future Motion by Generating Point Trajectories
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 未在正文给出  
 **领域**: 视频理解 / 运动预测 / 生成模型  
-**关键词**: 运动预测, 点轨迹生成, 流匹配, 轨迹VAE, 世界模型
+**关键词**: 运动预测, 点轨迹生成, 流匹配, 轨迹VAE, 世界模型  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/](https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/)  
 
 ## 一句话总结
 本文把"从单张图像预测未来运动"这件天然有歧义的事，重铸成对一张**稠密网格点轨迹**的条件生成任务：用一个轨迹 VAE 把整张图的点轨迹压进潜空间，再用整流流匹配（rectified flow）在潜空间里采样多种可能未来，效果在多个仿真/真实场景上既比回归式轨迹预测器更准、又比"先生成 RGB 视频再追踪"的视频大模型更物理可信。

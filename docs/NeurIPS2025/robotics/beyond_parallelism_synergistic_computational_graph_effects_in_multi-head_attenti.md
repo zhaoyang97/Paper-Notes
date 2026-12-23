@@ -14,6 +14,9 @@ tags:
   - "协同效应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Parallelism: Synergistic Computational Graph Effects in Multi-Head Attention
 
 **会议**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/haitzsaezdeocariz/beyondparallelism](https://github.com/haitzsaezdeocariz/beyondparallelism)  
 **领域**: 机器人  
 **关键词**: 多头注意力, 计算图, DAG, 混合时间, minimax 保真度, 协同效应  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/](https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/)  
 
 ## 一句话总结
 将多头注意力重新建模为共享汇节点的多个前馈 DAG 系统，理论证明多头可通过跨头路径实现协同效应——降低混合时间(mixing time)并放大 minimax 保真度(fidelity)，在序列操作任务上实验验证了该效应。

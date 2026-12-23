@@ -13,13 +13,17 @@ tags:
   - "压缩感知重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proximal Algorithm Unrolling: Flexible and Efficient Reconstruction Networks for Single-Pixel Imaging
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.23180](https://arxiv.org/abs/2505.23180)  
 **代码**: [https://github.com/pwangcs/ProxUnroll](https://github.com/pwangcs/ProxUnroll)  
 **领域**: 图像复原 / 压缩感知  
-**关键词**: 单像素成像, 算法展开, 近端算子, Plug-and-Play, 压缩感知重建
+**关键词**: 单像素成像, 算法展开, 近端算子, Plug-and-Play, 压缩感知重建  
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/](https://papernotes.org/CVPR2025/image_restoration/proximal_algorithm_unrolling_flexible_and_efficient_reconstruction_networks_for_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Chatbot Arena"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search Arena: Analyzing Search-Augmented LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.05334](https://arxiv.org/abs/2506.05334)  
 **代码**: [项目页](https://github.com/) (开源数据集)  
 **领域**: 推荐系统  
-**关键词**: search-augmented LLM, benchmark, human preference, citation analysis, Chatbot Arena
+**关键词**: search-augmented LLM, benchmark, human preference, citation analysis, Chatbot Arena  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/](https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/)  
 
 ## 一句话总结
 构建 Search Arena——首个大规模搜索增强 LLM 人类偏好数据集（24069 对话 + 12652 偏好投票，71 种语言），发现用户偏好受引用数量影响（即使引用不支持声明），社区驱动平台比 Wikipedia 更受偏好，搜索增强不降低通用聊天性能但通用 LLM 在搜索场景显著退化。

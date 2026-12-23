@@ -13,13 +13,17 @@ tags:
   - "长上下文"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated KalmaNet: A Fading Memory Layer Through Test-Time Ridge Regression
 
 **会议**: CVPR2026  
 **arXiv**: [2511.21016](https://arxiv.org/abs/2511.21016)  
 **代码**: https://github.com/awslabs/hybrid-model-factory (有)  
 **领域**: LLM效率 / 序列建模 / 状态空间模型  
-**关键词**: 线性SSM, 卡尔曼滤波, 测试时岭回归, Chebyshev迭代, 长上下文
+**关键词**: 线性SSM, 卡尔曼滤波, 测试时岭回归, Chebyshev迭代, 长上下文  
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/](https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/)  
 
 ## 一句话总结
 把线性状态空间模型（SSM）的状态更新重新解释成"对全部历史做一次测试时岭回归"，用卡尔曼滤波的精确增益替代现有 SSM 的一步梯度近似，并通过自适应正则 + Chebyshev 迭代解决低精度数值不稳与并行训练两大障碍，在短/长上下文及 ImageNet 上都超过 Mamba2、Gated DeltaNet 等线性 SSM。

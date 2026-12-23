@@ -13,6 +13,9 @@ tags:
   - "闭环控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Primary-Fine Decoupling for Action Generation in Robotic Imitation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://xiaohanlei.github.io/projects/PF-DAG](https://xiaohanlei.github.io/projects/PF-DAG)  
 **代码**: 无  
 **领域**: 机器人 / 模仿学习 / 生成式策略  
-**关键词**: 模仿学习, 多模态动作, 向量量化, MeanFlow, 闭环控制
+**关键词**: 模仿学习, 多模态动作, 向量量化, MeanFlow, 闭环控制  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/](https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/)  
 
 ## 一句话总结
 PF-DAG 把机器人模仿学习的动作生成拆成「先用一个轻量分类器从离散原型里选一个粗模态、再用单步 MeanFlow 生成器补上模态内的连续细节」两阶段，既避免了离散化丢失精度、又消除了单阶段生成式策略在相邻时间步乱跳模态（mode bouncing）的问题，在 Adroit/DexArt/MetaWorld 共 56 个任务和真实带触觉的灵巧手任务上都超过扩散/流式基线。

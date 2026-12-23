@@ -13,6 +13,9 @@ tags:
   - "自监督预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XDecomposer: Learning Prior-Free Set Decomposition for Multiphase X-ray Diffraction
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2Q4B95mpTf](https://openreview.net/forum?id=2Q4B95mpTf)  
 **代码**: [https://github.com/Licht0812/XDecomposer](https://github.com/Licht0812/XDecomposer)  
 **领域**: 医学图像  
-**关键词**: 粉末X射线衍射、多相分离、盲源分离、集合预测、自监督预训练
+**关键词**: 粉末X射线衍射、多相分离、盲源分离、集合预测、自监督预训练  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/](https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/)  
 
 ## 一句话总结
 针对真实材料合成中多相粉末X射线衍射（PXRD）严重峰重叠与未知组分难题，XDecomposer将多相分析建模为集合预测盲源分离任务，通过自监督全局预训练、相位查询引导调制与物理一致性连续掩码重构，无需任何候选相先验即可一阶段解耦单相信号与组分比例。

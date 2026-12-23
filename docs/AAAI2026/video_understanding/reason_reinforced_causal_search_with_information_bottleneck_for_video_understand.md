@@ -13,13 +13,17 @@ tags:
   - "视频问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReaSon: Reinforced Causal Search with Information Bottleneck for Video Understanding
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12530](https://arxiv.org/abs/2511.12530)  
 **代码**: [github.com/robin-hlt/AAAI26-ReaSon](https://github.com/robin-hlt/AAAI26-ReaSon)  
 **领域**: 视频理解  
-**关键词**: 关键帧选择, 因果信息瓶颈, 强化学习, 反事实推理, 视频问答
+**关键词**: 关键帧选择, 因果信息瓶颈, 强化学习, 反事实推理, 视频问答  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/](https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/)  
 
 ## 一句话总结
 

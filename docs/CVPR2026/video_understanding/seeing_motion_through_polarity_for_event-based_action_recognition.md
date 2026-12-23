@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Motion Through Polarity for Event-based Action Recognition
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Seeing_Motion_Through_Polarity_for_Event-based_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: 事件相机, 动作识别, 极性运动, 跨模态对齐, 多模态大模型
+**关键词**: 事件相机, 动作识别, 极性运动, 跨模态对齐, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/)  
 
 ## 一句话总结
 针对现有事件-文本跨模态动作识别把正负极性堆叠在一帧里、丢掉运动方向线索的问题，POKER 用一个极性运动捕获器（PMC）显式解耦正负极性并提取时空运动 primitive、再用一个极性运动推理器（PMR）让多模态大模型逐步推理出带极性意识的运动文本描述，最后用极性对齐损失把两路特征拉到类中心，在三个 EAR 基准上把 EventBind 基线稳定提升 1.3~2.6 个点。

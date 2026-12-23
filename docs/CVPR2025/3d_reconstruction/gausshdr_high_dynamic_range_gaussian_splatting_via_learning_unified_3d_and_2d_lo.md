@@ -13,13 +13,17 @@ tags:
   - "局部色调映射"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussHDR: High Dynamic Range Gaussian Splatting via Learning Unified 3D and 2D Local Tone Mapping
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.10143](https://arxiv.org/abs/2503.10143)  
 **代码**: [https://liujf1226.github.io/GaussHDR](https://liujf1226.github.io/GaussHDR) (项目页)  
 **领域**: 重建与渲染  
-**关键词**: HDR新视角合成, 高斯溅射, 色调映射, 不确定性学习, 局部色调映射
+**关键词**: HDR新视角合成, 高斯溅射, 色调映射, 不确定性学习, 局部色调映射  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/](https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/)  
 
 ## 一句话总结
 提出 GaussHDR，通过统一 3D 和 2D 局部色调映射来改进 HDR 高斯溅射，设计残差局部色调映射器和不确定性自适应调制机制，同时提升 HDR 重建稳定性和 LDR 拟合质量，在合成和真实场景上大幅超越现有方法。

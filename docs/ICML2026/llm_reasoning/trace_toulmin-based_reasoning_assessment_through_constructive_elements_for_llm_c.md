@@ -13,13 +13,17 @@ tags:
   - "RL reward"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: 用 Toulmin 论证模型评 LLM CoT 推理过程质量
 
 **会议**: ICML 2026  
 **arXiv**: [2605.29656](https://arxiv.org/abs/2605.29656)  
 **代码**: https://github.com/hyyangkisti/trace  
 **领域**: LLM 评估 / 推理分析 / 论证挖掘  
-**关键词**: CoT 评估, Toulmin 论证, 元认知, 参考无关指标, RL reward
+**关键词**: CoT 评估, Toulmin 论证, 元认知, 参考无关指标, RL reward  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/](https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/)  
 
 ## 一句话总结
 TRACE 是个参考无关的 CoT 质量评估指标，把 Toulmin 论证模型（Claim/Data/Warrant/Backing/Qualifier/Rebuttal）+ Flavell 元认知（Monitoring/Evaluation）合成 8 个构成要素，用 DeBERTa 多标签识别每句推理的要素，再算"State Validity + Transition Coherence"加权和；在 26.3K QA × 7 模型上与 benchmark accuracy 相关 $r=0.741$，且能当 RL reward 让 GSM8K 提升 +9.9%。

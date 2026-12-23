@@ -13,13 +13,17 @@ tags:
   - "fine-grained concepts"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bongard-RWR+: Real-World Representations of Fine-Grained Concepts in Bongard Problems
 
 **会议**: ICLR 2026  
 **arXiv**: [2508.12026](https://arxiv.org/abs/2508.12026)  
 **代码**: 有  
 **领域**: 多模态VLM  
-**关键词**: Bongard problems, abstract visual reasoning, few-shot learning, VLM benchmark, fine-grained concepts
+**关键词**: Bongard problems, abstract visual reasoning, few-shot learning, VLM benchmark, fine-grained concepts  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/](https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/)  
 
 ## 一句话总结
 构建 Bongard-RWR+，一个包含 5400 个 Bongard 问题的 benchmark，使用 VLM 流水线（Pixtral-12B + Flux.1-dev）自动生成真实感图像来表示抽象概念，系统评估揭示 SOTA VLM 在辨别细粒度视觉概念（如轮廓、旋转、角度）时表现挣扎，准确率低至 19%。

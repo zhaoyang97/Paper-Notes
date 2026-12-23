@@ -13,13 +13,17 @@ tags:
   - "GraphRank"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # N2N-GQA: Noise-to-Narrative for Graph-Based Table-Text Question Answering Using LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.06603](https://arxiv.org/abs/2601.06603)  
 **代码**: 无  
 **领域**: LLM推理 / RAG  
-**关键词**: 多跳问答, 图结构检索, 表格-文本混合QA, 零样本, GraphRank
+**关键词**: 多跳问答, 图结构检索, 表格-文本混合QA, 零样本, GraphRank  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/](https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/)  
 
 ## 一句话总结
 提出 N2N-GQA——首个用于开放域混合表格-文本问答的零样本框架，核心思路是将检索到的嘈杂文档构建为动态证据图（文档为节点、TF-IDF共享词为边），通过图中心性剪枝识别"桥接文档"连接多跳推理链，在 OTT-QA 上比 Vanilla RAG 提升 +39.6 EM（从 8.0 到 48.8），零样本即接近微调系统 CORE (49.0 EM)。

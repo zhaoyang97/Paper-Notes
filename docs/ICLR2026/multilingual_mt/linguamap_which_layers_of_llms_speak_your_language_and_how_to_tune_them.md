@@ -13,6 +13,9 @@ tags:
   - "层定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinguaMap: Which Layers of LLMs Speak Your Language and How to Tune Them?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多语言 / 机器翻译 · 可解释性  
 **关键词**: 多语言 LLM, 语言一致性, logit lens, 选择性微调, 层定位  
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/](https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/)  
 
 ## 一句话总结
 通过 logit lens 与隐状态相似度分析定位出 mLLM 中「负责语言控制」的最后几层，只微调这 3–5% 的参数就能把六种语言的语言一致性从 <20% 拉到 98%+，效果几乎等同全量微调。

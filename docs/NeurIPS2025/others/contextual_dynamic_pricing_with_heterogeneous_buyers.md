@@ -13,12 +13,16 @@ tags:
   - "Lipschitz Bandits"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Dynamic Pricing with Heterogeneous Buyers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.09513](https://arxiv.org/abs/2512.09513)  
 **领域**: 其他  
-**关键词**: 动态定价, 异质买家, Contextual Bandits, 后验采样, 不一致系数, Lipschitz Bandits
+**关键词**: 动态定价, 异质买家, Contextual Bandits, 后验采样, 不一致系数, Lipschitz Bandits  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/](https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/)  
 
 ## 一句话总结
 首次系统研究买家类型异质（$K_\star$ 种未知类型）的上下文动态定价问题，提出基于乐观后验采样 (OPS) 的算法实现 $\tilde{O}(K_\star\sqrt{dT})$ 遗憾界（对 $d$ 和 $T$ 最优），并在非上下文情形通过方差感知自适应离散化算法 ZoomV 实现 $\tilde{O}(\sqrt{K_\star T})$ 最优遗憾。

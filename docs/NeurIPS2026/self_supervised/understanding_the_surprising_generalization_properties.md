@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Surprising Generalization Properties of Tabular Foundation Models
 
 **会议**: NeurIPS 2026  
@@ -19,6 +22,7 @@ date: 2026-10-30
 **代码**: [https://github.com/Layer6AI-Research/TabDPT](https://github.com/Layer6AI-Research/TabDPT)  
 **领域**: 自监督/表示学习  
 **关键词**: 表格基础模型, 上下文学习, 自监督预训练, 检索与聚合, 任务多样性  
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/](https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/)  
 
 ## 一句话总结
 论文揭示了表格基础模型（TFM）仅凭单个真实数据表进行自监督预训练即可获得强劲的跨域上下文泛化能力，证明决定泛化的是特征数量所衍生的任务多样性而非样本规模，并据此构建了列级数据清洗范式与基于检索-聚合的泛化机制解释。

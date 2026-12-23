@@ -13,13 +13,17 @@ tags:
   - "文化适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.18709](https://arxiv.org/abs/2508.18709)  
 **代码**: 无  
 **领域**: NLP 生成 / 多语言创意生成  
-**关键词**: Adaptive Originality Filtering, RiddleScore, 多语言谜语生成, 拒绝采样, 文化适配
+**关键词**: Adaptive Originality Filtering, RiddleScore, 多语言谜语生成, 拒绝采样, 文化适配  
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/](https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/)  
 
 ## 一句话总结
 提出 Adaptive Originality Filtering (AOF)——一种基于语义拒绝采样的提示策略，通过 MiniLM 嵌入的余弦相似度过滤重复/模板化输出，强制 LLM 生成更新颖、多样且文化匹配的多语言谜语；同时提出 RiddleScore 复合评估指标（Novelty + Diversity + Fluency + Alignment），与人类评分相关性达 $\rho=0.83$。

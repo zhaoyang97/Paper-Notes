@@ -14,13 +14,17 @@ tags:
   - "压缩率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining and Mitigating Crosslingual Tokenizer Inequities
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21909](https://arxiv.org/abs/2510.21909)  
 **代码**: [MonTok](https://huggingface.co/datasets/catherinearnett/montok)  
 **领域**: 机器人  
-**关键词**: Token Premium, 跨语言分词, BPE, 词表大小, 预分词, 压缩率
+**关键词**: Token Premium, 跨语言分词, BPE, 词表大小, 预分词, 压缩率  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/](https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/)  
 
 ## 一句话总结
 系统训练约 7000 个单语分词器覆盖 97 种语言，首次证明即使控制训练数据量、词表大小和算法后，不同语言间仍存在显著的 token premium 差异；进一步识别出词表大小和预分词策略是关键因素，并提出"最优词表大小"和 SuperBPE 两种缓解方案。

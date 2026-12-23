@@ -13,13 +13,17 @@ tags:
   - "高效采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPRINT: Sparse-Dense Residual Fusion for Efficient Diffusion Transformers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aTVollXaaI](https://openreview.net/forum?id=aTVollXaaI)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成 / 高效训练  
-**关键词**: 稀疏训练, Diffusion Transformer, token dropping, 残差融合, 高效采样
+**关键词**: 稀疏训练, Diffusion Transformer, token dropping, 残差融合, 高效采样  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/)  
 
 ## 一句话总结
 SPRINT 把扩散 Transformer 的浅层密集局部特征和深层稀疏全局特征用残差方式融合起来，使 DiT 能在 75% token dropping 下高效预训练，并进一步用 Path-Drop Guidance 降低采样成本。

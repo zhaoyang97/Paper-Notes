@@ -13,6 +13,9 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Federated Learning via Averaging Gradient Streams
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/zhenwei-huang/RFedAGS.git  
 **领域**: 黎曼优化 / 联邦优化  
 **关键词**: 黎曼联邦学习、梯度流聚合、任意部分参与、非IID数据、收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/](https://papernotes.org/ICLR2026/optimization/riemannian_federated_learning_via_averaging_gradient_streams/)  
 
 ## 一句话总结
 

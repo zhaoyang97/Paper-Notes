@@ -14,13 +14,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neutral Residues: Revisiting Adapters for Model Extension
 
 **会议**: ICML2025  
 **arXiv**: [2410.02744](https://arxiv.org/abs/2410.02744)  
 **代码**: 未开源  
 **领域**: 模型扩展 / Model Extension  
-**关键词**: Adapter, 灾难性遗忘, 模型扩展, 门控机制, 多语言, LLM
+**关键词**: Adapter, 灾难性遗忘, 模型扩展, 门控机制, 多语言, LLM  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/](https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/)  
 
 ## 一句话总结
 

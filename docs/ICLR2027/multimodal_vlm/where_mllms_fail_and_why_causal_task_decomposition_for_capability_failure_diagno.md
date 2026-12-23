@@ -13,13 +13,17 @@ tags:
   - "诊断基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38851](https://arxiv.org/abs/2609.38851)  
 **OpenReview**: [https://openreview.net/forum?id=al2VWDI7lR](https://openreview.net/forum?id=al2VWDI7lR)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态大语言模型, 因果任务分解, 能力失效诊断, 结构因果模型, 诊断基准
+**关键词**: 多模态大语言模型, 因果任务分解, 能力失效诊断, 结构因果模型, 诊断基准  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/](https://papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/)  
 
 ## 一句话总结
 提出基于结构因果模型与三态输入干预的因果分解诊断框架及 33,000+ 题的 CADET 基准，将多模态大语言模型在组合任务中的“固有能力缺陷”与“上游级联错误”剥离，揭示认知任务 54% 的自然错误源于前置依赖且单个关键前置即可恢复 84% 的全前置收益。

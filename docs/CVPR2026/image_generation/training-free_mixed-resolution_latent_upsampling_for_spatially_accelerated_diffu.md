@@ -13,12 +13,16 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Training-free_Mixed-Resolution_Latent_Upsampling_for_Spatially_Accelerated_Diffusion_Transformers_CVPR_2026_paper.html)  
 **领域**: 扩散模型 / 图像生成加速  
-**关键词**: 扩散Transformer, 空间加速, 潜空间上采样, 混合分辨率, 免训练
+**关键词**: 扩散Transformer, 空间加速, 潜空间上采样, 混合分辨率, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/](https://papernotes.org/CVPR2026/image_generation/training-free_mixed-resolution_latent_upsampling_for_spatially_accelerated_diffu/)  
 
 ## 一句话总结
 针对扩散 Transformer（DiT）推理慢的问题，本文提出免训练的 RALU（Region-Adaptive Latent Upsampling）：先在 1/4 token 的低分辨率潜空间去噪，再只对易出走样的边缘区域提前上采样、用 NT-Matching 把上采样后偏离的噪声/时间步分布拉回原轨迹，最终在 FLUX 上拿到 7.0× 加速、与时序加速及蒸馏模型叠加可达 15.9×，且画质几乎不掉。

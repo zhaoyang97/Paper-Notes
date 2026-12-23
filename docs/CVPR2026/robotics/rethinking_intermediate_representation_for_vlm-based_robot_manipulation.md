@@ -13,13 +13,17 @@ tags:
   - "RAG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Intermediate Representation for VLM-based Robot Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Rethinking_Intermediate_Representation_for_VLM-based_Robot_Manipulation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLM 机器人操作, 中间表示, 上下文无关文法, 开放词表分割, RAG
+**关键词**: VLM 机器人操作, 中间表示, 上下文无关文法, 开放词表分割, RAG  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/](https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/)  
 
 ## 一句话总结
 针对"VLM 把人类指令翻译成可执行中间表示"这件事，本文借鉴上下文无关文法把中间表示拆成**词表 + 文法**，设计出既好让 VLM 理解、又能泛化到未见任务的 SEAM 表示，并配一套 RAG 少样本开放词表零件分割，真实机器人成功率比此前 SOTA 高约 15%。

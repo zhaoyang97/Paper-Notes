@@ -13,13 +13,17 @@ tags:
   - "通用检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GENIUS: A Generative Framework for Universal Multimodal Search
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19868](https://arxiv.org/abs/2503.19868)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 生成式检索、多模态搜索、模态解耦量化、残差量化、通用检索
+**关键词**: 生成式检索、多模态搜索、模态解耦量化、残差量化、通用检索  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/](https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/)  
 
 ## 一句话总结
 首个通用生成式多模态检索框架，通过模态解耦的语义量化将多模态数据编码为离散 ID，用自回归解码器直接从查询生成目标 ID，在 Flickr30K 文本→图像检索上超越先前生成式方法 25+ 个点，存储开销比 CLIP 降低 99%。

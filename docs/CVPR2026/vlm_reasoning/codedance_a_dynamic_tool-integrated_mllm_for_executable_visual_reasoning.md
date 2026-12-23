@@ -13,13 +13,17 @@ tags:
   - "涌现行为"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeDance: A Dynamic Tool-integrated MLLM for Executable Visual Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.17312](https://arxiv.org/abs/2512.17312)  
 **代码**: [https://CodeDance-VL.github.io](https://CodeDance-VL.github.io)  
 **领域**: 多模态VLM / 工具使用  
-**关键词**: 可执行视觉推理, 工具集成, 代码生成, 强化学习, 涌现行为
+**关键词**: 可执行视觉推理, 工具集成, 代码生成, 强化学习, 涌现行为  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/)  
 
 ## 一句话总结
 提出CodeDance，将可执行代码作为视觉推理的通用求解器——MLLM生成代码来定义、组合和执行多种工具，渲染中间视觉结果(bbox/线/图表)支持可审查的推理链，通过平衡探索与效率的工具调用奖励做RL训练，在RL中涌现出未见过的工具调用组合和跨任务迁移行为，7B模型在计数/视觉搜索/图表QA上超越GPT-4o。

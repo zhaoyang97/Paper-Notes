@@ -13,13 +13,17 @@ tags:
   - "Pass@k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quagmires in SFT-RL Post-Training: When High SFT Scores Mislead and What to Use Instead
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uLM3BfKo19](https://openreview.net/forum?id=uLM3BfKo19)  
 **代码**: https://github.com/feiyang-k/SFT-RL-ICLR  
 **领域**: 对齐RLHF / LLM推理 / 后训练分析  
-**关键词**: SFT-RL 后训练, RLVR, GRPO, 泛化损失, Pass@k
+**关键词**: SFT-RL 后训练, RLVR, GRPO, 泛化损失, Pass@k  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/](https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/)  
 
 ## 一句话总结
 这篇论文用 100 多个模型、超过 100 万 GPU 小时的实验证明：推理大模型后训练里「SFT 分数越高、RL 后效果就越好」是个广泛存在的伪命题，并提出用**验证集泛化损失**和 **Pass@大 k** 两个指标来可靠预测 RL 最终成绩，把预测精度（$R^2$、Spearman 秩相关）相对直接用 SFT 分数最高提升达 0.5（约 2 倍）。

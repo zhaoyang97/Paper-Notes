@@ -13,6 +13,9 @@ tags:
   - "梯度投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AEGIS: Adversarial Target-Guided Retention-Data-Free Robust Concept Erasure from Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Feng-peng-Li/AEGIS](https://github.com/Feng-peng-Li/AEGIS)  
 **领域**: 图像生成 / 扩散模型安全 / 概念擦除  
 **关键词**: 概念擦除, 扩散模型, 对抗提示攻击, 鲁棒性-保留权衡, 梯度投影  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/](https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/)  
 
 ## 一句话总结
 AEGIS 把概念擦除的"擦除目标"从手挑的固定安全词换成迭代优化、逼近被擦概念语义中心的对抗目标 (AET)，再用一个无需保留数据、只在梯度冲突时才投影的梯度校正 (GRP)，同时把对抗提示攻击的成功率压到最低、又几乎不损失生成质量。

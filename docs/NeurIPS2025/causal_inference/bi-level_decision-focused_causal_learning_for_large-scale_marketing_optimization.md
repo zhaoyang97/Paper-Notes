@@ -13,13 +13,17 @@ tags:
   - "uplift modeling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Level Decision-Focused Causal Learning for Large-Scale Marketing Optimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19517](https://arxiv.org/abs/2510.19517)  
 **代码**: 无（已在美团部署）  
 **领域**: 因果推理/运筹优化  
-**关键词**: decision-focused learning, causal inference, bilevel optimization, marketing, uplift modeling
+**关键词**: decision-focused learning, causal inference, bilevel optimization, marketing, uplift modeling  
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/](https://papernotes.org/NeurIPS2025/causal_inference/bi-level_decision-focused_causal_learning_for_large-scale_marketing_optimization/)  
 
 ## 一句话总结
 提出 Bi-DFCL，通过双层优化框架联合利用观测数据和 RCT 实验数据来训练营销资源分配模型：上层用 RCT 数据的无偏决策损失端到端训练 Bridge Network 来动态纠正下层在观测数据上的偏差，同时设计了基于原始问题的可微代理决策损失（PPL/PIFD）和隐式微分算法，解决了传统两阶段方法的预测-决策不一致和偏差-方差困境。已在美团大规模在线部署。

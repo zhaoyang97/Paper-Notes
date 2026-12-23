@@ -13,6 +13,9 @@ tags:
   - "有效样本量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting Prompt Dependence in LLM Benchmarks: A Bayesian Hierarchical Model with Embedding-Space Clustering
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM评测 / 贝叶斯统计  
 **关键词**: LLM 基准、提示依赖、贝叶斯层次模型、嵌入聚类、有效样本量  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/](https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/)  
 
 ## 一句话总结
 作者指出主流 LLM 基准指标依赖两个常被违反的假设——评测次数足够多（可用中心极限定理）、提示之间相互独立——并提出一个带「嵌入空间聚类」的贝叶斯层次模型 BHM-ESC：先把语义相似的提示聚成簇、簇内共享一个成功概率，再把簇数当未知量从数据里推断出来，从而在小样本下给出更可靠、且修正了提示依赖的性能估计，在对抗鲁棒性基准上把平均绝对误差降低 4–73%、预期对数后验密度提升 40–450。

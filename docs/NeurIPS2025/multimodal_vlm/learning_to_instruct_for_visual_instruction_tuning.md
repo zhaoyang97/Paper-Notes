@@ -14,13 +14,17 @@ tags:
   - "captioning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Instruct for Visual Instruction Tuning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.22215](https://arxiv.org/abs/2503.22215)  
 **代码**: [https://github.com/Feng-Hong/L2T](https://github.com/Feng-Hong/L2T)  
 **领域**: 多模态VLM  
-**关键词**: visual instruction tuning, L2T, MLLM, loss function, hallucination, captioning
+**关键词**: visual instruction tuning, L2T, MLLM, loss function, hallucination, captioning  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/)  
 
 ## 一句话总结
 提出 L2T（Learning to Instruct），仅通过将训练损失扩展到指令序列（不再只在回答上计算 loss）来改善视觉指令调优——无额外数据和几乎零计算开销，在 16 个多模态基准上获得高达 9% 的相对提升，captioning 提升 18%，同时缓解幻觉。

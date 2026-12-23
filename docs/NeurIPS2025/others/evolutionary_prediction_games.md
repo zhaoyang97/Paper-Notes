@@ -13,6 +13,9 @@ tags:
   - "公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Prediction Games
 
 **会议**: NEURIPS2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 其他  
 **关键词**: 演化博弈论, 预测算法, 用户反馈循环, 竞争排斥, 共存机制, 公平性  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/](https://papernotes.org/NeurIPS2025/others/evolutionary_prediction_games/)  
 
 ## 一句话总结
 提出"演化预测博弈"框架，用演化博弈论分析预测算法与用户群体之间的反馈循环，揭示理想学习器导致竞争排斥（强者生存），而实际学习器（有限数据/代理损失/过参数化）反而能促成群体间的稳定共存与互利共生。

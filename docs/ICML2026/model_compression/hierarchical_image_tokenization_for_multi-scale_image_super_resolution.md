@@ -13,13 +13,17 @@ tags:
   - "DPO 正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Image Tokenization for Multi-Scale Image Super Resolution
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14891](https://arxiv.org/abs/2605.14891)  
 **代码**: 无  
 **领域**: 模型压缩 / 图像超分 / 视觉自回归  
-**关键词**: VAR, 残差量化, 多尺度超分, 层次化分词, DPO 正则
+**关键词**: VAR, 残差量化, 多尺度超分, 层次化分词, DPO 正则  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/](https://papernotes.org/ICML2026/model_compression/hierarchical_image_tokenization_for_multi-scale_image_super_resolution/)  
 
 ## 一句话总结
 H-VAR 把"残差量化做多尺度生成"的 VAR 范式重新切片成层次化的图像 tokenization (HIT)，让一个 310M 的小模型只跑一次前向就能输出 128 / 256 / 512 三个有意义的中间分辨率，再配一个不需要外部奖励模型的 DPO 正则项推动输出偏向 HR，在标准 ISR 数据上对打 1B 参数的 VARSR。

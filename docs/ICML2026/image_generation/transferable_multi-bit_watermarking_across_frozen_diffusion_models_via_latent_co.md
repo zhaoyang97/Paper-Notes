@@ -13,13 +13,17 @@ tags:
   - "跨模型可迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferable Multi-Bit Watermarking Across Frozen Diffusion Models via Latent Consistency Bridges
 
 **会议**: ICML2026  
 **arXiv**: [2603.20304](https://arxiv.org/abs/2603.20304)  
 **代码**: 待确认  
 **领域**: AI 安全 / 扩散模型水印  
-**关键词**: 多比特水印, 冻结扩散模型, 潜空间扰动, LCM 可微桥, 跨模型可迁移
+**关键词**: 多比特水印, 冻结扩散模型, 潜空间扰动, LCM 可微桥, 跨模型可迁移  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/](https://papernotes.org/ICML2026/image_generation/transferable_multi-bit_watermarking_across_frozen_diffusion_models_via_latent_co/)  
 
 ## 一句话总结
 DiffMark 把一个学到的潜空间扰动 $\delta$ 在冻结扩散模型的每一步去噪中持续注入，让水印信号在终态潜变量 $z_0$ 上累积，并借助 Latent Consistency Model 作为可微训练桥绕过 50 步 DDIM 的反向传播，实现单次前向 16.4 ms 解出 64 bit、跨模型即插即用且无需重训的水印方案。

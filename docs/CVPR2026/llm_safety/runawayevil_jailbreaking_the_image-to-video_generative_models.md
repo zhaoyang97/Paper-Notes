@@ -13,13 +13,17 @@ tags:
   - "自进化智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RunawayEvil: Jailbreaking the Image-to-Video Generative Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RunawayEvil_Jailbreaking_the_Image-to-Video_Generative_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/DeepSota/RunawayEvil  
 **领域**: 安全  
-**关键词**: 越狱攻击, 图生视频, 多模态攻击, 强化学习, 自进化智能体
+**关键词**: 越狱攻击, 图生视频, 多模态攻击, 强化学习, 自进化智能体  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/](https://papernotes.org/CVPR2026/llm_safety/runawayevil_jailbreaking_the_image-to-video_generative_models/)  
 
 ## 一句话总结
 本文提出 RunawayEvil——首个针对「图生视频（I2V）」模型的多模态越狱攻击框架，用「策略-战术-行动」范式让攻击在文本与图像两个模态上协同、并通过强化学习+LLM 自我进化，在 COCO2017 上把攻击成功率比现有方法提升 58.5%–79%。

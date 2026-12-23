@@ -15,13 +15,17 @@ tags:
   - "信息增益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Regret Bounds of Thompson Sampling for Bayesian Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2603.09276](https://arxiv.org/abs/2603.09276)  
 **代码**: 无（纯理论）  
 **领域**: 学习理论 / 贝叶斯优化 / 多臂老虎机  
-**关键词**: 高斯过程, Thompson 采样, 累积遗憾, 宽容遗憾, 信息增益
+**关键词**: 高斯过程, Thompson 采样, 累积遗憾, 宽容遗憾, 信息增益  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/](https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/)  
 
 ## 一句话总结
 这篇论文系统补齐了高斯过程 Thompson 采样（GP-TS）在贝叶斯设定下的遗憾分析：先构造了一个反例证明 GP-TS 对失败概率 $\delta$ 只能做到多项式依赖（拿不到 $\log(1/\delta)$），再给出累积遗憾二阶矩上界把 $\delta$ 依赖收紧 $1/\sqrt{\delta}$ 倍、首个期望宽容遗憾的多对数上界、以及在更宽松 Matérn 条件下的 $\tilde O(\sqrt T)$ 高概率遗憾上界，让 GP-TS 在理论保证上基本追平了被研究得最透的 GP-UCB。

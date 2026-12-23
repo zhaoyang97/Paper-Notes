@@ -12,13 +12,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridge Past and Future: Overcoming Information Asymmetry in Incremental Object Detection
 
 **会议**: ECCV2024  
 **arXiv**: [2407.11499](https://arxiv.org/abs/2407.11499)  
 **代码**: [iSEE-Laboratory/BPF](https://github.com/iSEE-Laboratory/BPF)  
 **领域**: 目标检测  
-**关键词**: incremental object detection, knowledge distillation, information asymmetry, catastrophic forgetting, pseudo labeling
+**关键词**: incremental object detection, knowledge distillation, information asymmetry, catastrophic forgetting, pseudo labeling  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/](https://papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)  
 
 ## 一句话总结
 

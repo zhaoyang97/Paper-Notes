@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=22hBwIf7OC](https://openreview.net/forum?id=22hBwIf7OC)  
 **代码**: https://github.com/liaoweiduo/CompSLOT  
 **领域**: 自监督 / 持续学习 / 对象中心学习  
-**关键词**: 持续学习, 组合性, Slot Attention, 概念学习, 知识蒸馏
+**关键词**: 持续学习, 组合性, Slot Attention, 概念学习, 知识蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/](https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/)  
 
 ## 一句话总结
 CompSLOT 用 Slot Attention 从冻结 ViT 里无监督拆出图像的概念槽，再选出与类别相关的「原语」并把原语两两相似度对比蒸馏进任意持续学习器的 logits，从而以即插即用的方式给一大批基于基础模型的持续学习方法普遍涨点、缓解灾难性遗忘。

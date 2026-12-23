@@ -13,6 +13,9 @@ tags:
   - "合成 benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jiayingwu19/DeceptionDecoded  
 **领域**: 多模态VLM / 多模态虚假信息检测  
 **关键词**: 多模态虚假信息检测, 创作者意图, 视觉语言模型, 新闻可信性, 合成 benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/)  
 
 ## 一句话总结
 本文提出 DECEPTIONDECODED：一个以可信新闻上下文为锚、显式模拟误导性创作者意图的大规模多模态新闻 benchmark，用 12,000 个图文样本诊断 VLM 对“表面一致但意图误导”内容的脆弱性，并证明用这类数据微调能迁移提升通用多模态虚假信息检测。

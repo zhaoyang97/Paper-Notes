@@ -12,13 +12,17 @@ tags:
   - "工作负载调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCcluster-Opt: Benchmarking Dynamic Multi-Objective Optimization for Geo-Distributed Data Center Workloads
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00117](https://arxiv.org/abs/2511.00117)  
 **代码**: [GitHub (dc-rl)](https://github.com/HewlettPackard/dc-rl)  
 **领域**: 强化学习 / 可持续计算  
-**关键词**: 数据中心优化, 多目标优化, 强化学习, 碳排放, 工作负载调度
+**关键词**: 数据中心优化, 多目标优化, 强化学习, 碳排放, 工作负载调度  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/](https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/)  
 
 ## 一句话总结
 

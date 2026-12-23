@@ -13,13 +13,17 @@ tags:
   - "奖励塑形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground-Compose-Reinforce: Grounding Language in Agentic Behaviours using Limited Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.10741](https://arxiv.org/abs/2507.10741)  
 **代码**: [github](https://github.com/andrewli77/ground-compose-reinforce)  
 **领域**: LLM Agent / 强化学习  
-**关键词**: 语言接地, Reward Machine, 组合泛化, 神经符号, 奖励塑形
+**关键词**: 语言接地, Reward Machine, 组合泛化, 神经符号, 奖励塑形  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/](https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/)  
 
 ## 一句话总结
 提出 Ground-Compose-Reinforce (GCR)，一个端到端的神经符号框架，通过少量标注轨迹（仅350条）学习原子命题的接地语义（Ground），将其通过 Reward Machine 组合成复杂任务规范（Compose），然后用自生成的稠密奖励训练 RL 智能体（Reinforce），无需手工奖励函数即可引出分布外的复杂行为。

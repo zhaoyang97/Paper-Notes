@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Genetic Instruct: Scaling up Synthetic Generation of Coding Instructions for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2407.21077](https://arxiv.org/abs/2407.21077)  
 **代码**: [https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct](https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct)  
 **领域**: LLM/NLP  
-**关键词**: 合成数据, 代码生成, evolutionary algorithm, 指令微调, 可扩展性
+**关键词**: 合成数据, 代码生成, evolutionary algorithm, 指令微调, 可扩展性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/](https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/)  
 
 ## 一句话总结
 提出 Genetic-Instruct 算法，借鉴进化算法的交叉和变异操作，从 512 个种子指令扩展生成 750 万+高质量编码指令，使用 Instructor-LLM/Coder-LLM/Judge-LLM 三角色流水线，训练后的模型在代码生成基准上超越 Self-Instruct 和 Evol-Instruct。

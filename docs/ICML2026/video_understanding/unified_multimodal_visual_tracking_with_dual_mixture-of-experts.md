@@ -13,13 +13,17 @@ tags:
   - "模态缺失鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multimodal Visual Tracking with Dual Mixture-of-Experts
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03716](https://arxiv.org/abs/2605.03716)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态视觉跟踪 / Mixture-of-Experts  
-**关键词**: 视觉跟踪、RGB+X、Mixture-of-Experts、特征解耦、模态缺失鲁棒
+**关键词**: 视觉跟踪、RGB+X、Mixture-of-Experts、特征解耦、模态缺失鲁棒  
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/](https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/)  
 
 ## 一句话总结
 OneTrackerV2 把 RGB / RGB+D / RGB+T / RGB+E / RGB+N 五种跟踪任务统一在一个网络里端到端训练，靠 Meta Merger 做模态融合、Dual MoE 把"时空匹配"与"模态融合"两类异质特征显式拆到 T-MoE 与 M-MoE，并用 dissimilarity loss + router clustering 保证它们不塌成同一子空间。

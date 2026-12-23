@@ -13,13 +13,17 @@ tags:
   - "部署友好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegQuant: A Semantics-Aware and Generalizable Quantization Framework for Diffusion Models
 
 **会议**: CVPR2026  
 **arXiv**: [2507.14811](https://arxiv.org/abs/2507.14811)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: 扩散模型量化, 后训练量化, 语义感知分割, 极性保持, 部署友好
+**关键词**: 扩散模型量化, 后训练量化, 语义感知分割, 极性保持, 部署友好  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/](https://papernotes.org/CVPR2026/image_generation/segquant_a_semantics-aware_and_generalizable_quantization_framework_for_diffusio/)  
 
 ## 一句话总结
 

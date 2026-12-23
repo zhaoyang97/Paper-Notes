@@ -13,6 +13,9 @@ tags:
   - "SVM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignTree: Efficient Defense Against LLM Jailbreak Attacks
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Gilgo2/AlignTree](https://github.com/Gilgo2/AlignTree)  
 **领域**: LLM对齐  
 **关键词**: LLM安全, 越狱攻击防御, 随机森林分类器, Refusal Direction, SVM  
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/](https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/)  
 
 ## 一句话总结
 

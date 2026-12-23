@@ -13,13 +13,17 @@ tags:
   - "unembedding 几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Linear Interpretability Works: Invariant Subspaces as a Result of Architectural Constraints
 
 **会议**: ICML 2026  
 **arXiv**: [2602.09783](https://arxiv.org/abs/2602.09783)  
 **代码**: 暂未公开 (无)  
 **领域**: 可解释性 / 表征几何 / Transformer理论  
-**关键词**: linear probing、sparse autoencoder、invariant subspace、self-reference、unembedding 几何
+**关键词**: linear probing、sparse autoencoder、invariant subspace、self-reference、unembedding 几何  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/](https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/)  
 
 ## 一句话总结
 本文给出"为什么 transformer 的内部表征可以被简单线性方法（probe、SAE、activation steering）反复成功解码"的架构级解释：只要语义特征是通过 OV 电路或 unembedding 这类**线性接口**被读出的，它就必须落在一个跨上下文不变的线性子空间里（Invariant Subspace Necessity 定理）；并推出一个零样本应用——Self-Reference Property，即 token 本身的嵌入方向就是其概念方向，从而可以无监督地用 class token 的几何位置直接做分类。

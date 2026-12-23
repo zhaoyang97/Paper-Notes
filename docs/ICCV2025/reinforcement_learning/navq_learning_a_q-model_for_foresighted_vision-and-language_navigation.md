@@ -13,13 +13,17 @@ tags:
   - "自监督预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavQ: Learning a Q-Model for Foresighted Vision-and-Language Navigation
 
 **会议**: ICCV 2025  
 **arXiv**: [2510.16457](https://arxiv.org/abs/2510.16457)  
 **代码**: [https://github.com/woyut/NavQ_ICCV25](https://github.com/woyut/NavQ_ICCV25)  
 **领域**: Reinforcement Learning / Vision-and-Language Navigation  
-**关键词**: 视觉语言导航, Q学习, 前瞻性决策, A*搜索, 自监督预训练
+**关键词**: 视觉语言导航, Q学习, 前瞻性决策, A*搜索, 自监督预训练  
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/](https://papernotes.org/ICCV2025/reinforcement_learning/navq_learning_a_q-model_for_foresighted_vision-and-language_navigation/)  
 
 ## 一句话总结
 

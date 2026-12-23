@@ -13,6 +13,9 @@ tags:
   - "Likelihood-based Scoring"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Almieyar-Oryx-BloomBench: A Bilingual Multimodal Benchmark for Cognitively Informed Evaluation of Vision-Language Models
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/qcri/Almieyar-Oryx-BloomBench  
 **领域**: 多模态VLM / 评测基准  
 **关键词**: Bloom分类法, 多模态评测, 英阿双语, 认知诊断, Likelihood-based Scoring  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/](https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/)  
 
 ## 一句话总结
 BloomBench 用 Bloom 认知分类法重构 VLM 评测，将 7,747 个英阿双语图文问答样本组织为 6 个认知层级和 106 个任务类型，并发现当前 VLM 的高分往往掩盖了事实回忆、创造性综合和跨语言推理上的明显短板。

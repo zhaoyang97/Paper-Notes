@@ -13,6 +13,9 @@ tags:
   - "MATLAB MCP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ecmL77OzWO](https://openreview.net/forum?id=ecmL77OzWO)  
 **代码**: [https://github.com/SimuVerity/SimuVerity](https://github.com/SimuVerity/SimuVerity)  
 **领域**: LLM Agent  
-**关键词**: Simulink 模型生成, LLM 智能体评测, 原生仿真验证, 多维工程评估, MATLAB MCP
+**关键词**: Simulink 模型生成, LLM 智能体评测, 原生仿真验证, 多维工程评估, MATLAB MCP  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/](https://papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/)  
 
 ## 一句话总结
 本文提出面向工程级 Simulink 模型生成的跨领域评测基准 SimuVerity，通过 10 个工程领域的 101 个任务、四类原生仿真测试场景与“三道准入门控 + 六维工程指标”的分层评估框架，揭示了当前最强智能体综合得分仅 42.86 且高度依赖原生仿真反馈。

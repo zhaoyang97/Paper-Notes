@@ -14,13 +14,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinePPO: Refining Credit Assignment in RL Training of LLMs
 
 **会议**: ICML2025  
 **arXiv**: [2410.01679](https://arxiv.org/abs/2410.01679)  
 **代码**: [McGill-NLP/VinePPO](https://github.com/McGill-NLP/VinePPO)  
 **领域**: 强化学习  
-**关键词**: Credit Assignment, PPO, Monte Carlo, Value Estimation, RLVR, 数学推理
+**关键词**: Credit Assignment, PPO, Monte Carlo, Value Estimation, RLVR, 数学推理  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/](https://papernotes.org/ICML2025/reinforcement_learning/vineppo_refining_credit_assignment_in_rl_training_of_llms/)  
 
 ## 一句话总结
 

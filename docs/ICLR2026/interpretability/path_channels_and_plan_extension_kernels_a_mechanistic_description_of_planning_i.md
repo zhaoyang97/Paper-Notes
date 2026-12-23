@@ -13,13 +13,17 @@ tags:
   - "双向搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Channels and Plan Extension Kernels: A Mechanistic Description of Planning in a Sokoban RNN
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aAshH4kQ1v](https://openreview.net/forum?id=aAshH4kQ1v)  
 **代码**: 待确认  
 **领域**: 机制可解释性  
-**关键词**: 机制可解释性, 规划, Sokoban, ConvLSTM, 双向搜索
+**关键词**: 机制可解释性, 规划, Sokoban, ConvLSTM, 双向搜索  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/](https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/)  
 
 ## 一句话总结
 本文逆向工程了一个用无模型强化学习训练来玩推箱子（Sokoban）的卷积循环网络（DRC），发现它把「未来要往哪走」的规划直接存在隐藏状态的特定通道（path channels，路径通道）里，并通过卷积核（plan extension kernels，计划延伸核）从箱子向前、从目标向后延伸路径段，用负激活实现剪枝与回溯、用胜者通吃机制选出唯一路径，从而把一个看似黑箱的「规划行为」翻译成了一套可读懂的双向搜索算法。

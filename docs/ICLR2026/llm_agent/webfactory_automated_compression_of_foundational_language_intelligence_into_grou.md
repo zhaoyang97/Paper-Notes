@@ -13,13 +13,17 @@ tags:
   - "GRPO 强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HaIEP2PD4S](https://openreview.net/forum?id=HaIEP2PD4S)  
 **代码**: 论文称已开源全套工具链（环境 / 任务生成器 / 训练 / 评测），未在正文给出仓库地址 ⚠️ 以原文为准  
 **领域**: Agent / 强化学习 / GUI 智能体  
-**关键词**: GUI Agent, Web Agent, 离线环境合成, 知识驱动任务生成, GRPO 强化学习
+**关键词**: GUI Agent, Web Agent, 离线环境合成, 知识驱动任务生成, GRPO 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/](https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/)  
 
 ## 一句话总结
 WebFactory 把"训练 GUI 智能体"重新定义为"把 LLM 里压缩的互联网知识蒸馏成可落地动作"的问题，用一条全自动闭环流水线——LLM 合成高保真离线网站 → 知识驱动生成可验证任务 → 强 LLM 采集轨迹 → 分解奖励的 RL 训练——仅用 10 个合成网站训练出的 3B 智能体，就达到了用同等规模人工标注数据训练的智能体水平，并能迁移到 Amazon/Airbnb/Booking 等真实网站。

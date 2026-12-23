@@ -14,13 +14,17 @@ tags:
   - "指代分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hugging Visual Prompt and Segmentation Tokens: Consistency Learning for Fine-Grained Visual Understanding in MLLMs
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Hugging_Visual_Prompt_and_Segmentation_Tokens_Consistency_Learning_for_Fine-Grained_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 细粒度视觉理解 / 区域级描述 / 像素级 grounding  
-**关键词**: MLLM, 一致性学习, 视觉提示嵌入, 分割 token, 区域描述, 指代分割
+**关键词**: MLLM, 一致性学习, 视觉提示嵌入, 分割 token, 区域描述, 指代分割  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/](https://papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/)  
 
 ## 一句话总结
 提出 FCLM，发现"区域描述（captioning）里的视觉提示嵌入 `<VP>` 与 grounding 里的分割 token `[SEG]` 其实指向同一区域、只是输入/输出方向相反"，于是用自重构损失 + 隐空间余弦一致性损失把二者对齐，配合一个渐进式混合区域提取器和两阶段训练，让一个 MLLM 在 7 个细粒度视觉任务上同时刷到 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "Agent-as-a-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IWR-Bench: Can LVLMs Reconstruct Interactive Webpage from a User Interaction Video?
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待开源（论文承诺公开 benchmark 与评测代码）  
 **领域**: 多模态 / 视觉-语言模型评测（Video-to-Code）  
 **关键词**: LVLM 评测, 网页重建, 视频理解, 交互式代码生成, Agent-as-a-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/](https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/)  
 
 ## 一句话总结
 提出 IWR-Bench——首个让大型视觉-语言模型（LVLM）从「用户交互视频 + 完整静态资源」重建出**可交互**网页的基准，用 agent-as-a-judge 协议同时考核功能正确性与视觉保真度，28 个模型的实验揭示最强模型也只有 36.35 分、功能分（IFS 24.39%）远落后于视觉分（VFS 64.25%）。

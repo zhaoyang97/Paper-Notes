@@ -13,13 +13,17 @@ tags:
   - "YouTube CC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.16030](https://arxiv.org/abs/2504.16030)  
 **代码**: [https://showlab.github.io/livecc](https://showlab.github.io/livecc)  
 **领域**: 音频语音 / 视频理解  
-**关键词**: 流式视频LLM, ASR转录, 实时解说, 密集交织, YouTube CC
+**关键词**: 流式视频LLM, ASR转录, 实时解说, 密集交织, YouTube CC  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/](https://papernotes.org/CVPR2025/audio_speech/livecc_learning_video_llm_with_streaming_speech_transcription_at_scale/)  
 
 ## 一句话总结
 

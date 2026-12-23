@@ -14,6 +14,9 @@ tags:
   - "量子哈密顿量学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KANO: Kolmogorov–Arnold Neural Operator
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 应用于物理科学 / 神经算子  
 **关键词**: 神经算子, KAN, 伪微分算子, 符号可解释性, 变系数 PDE, 量子哈密顿量学习  
+**网页版**: [https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/](https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/)  
 
 ## 一句话总结
 KANO 把 KAN 子网络嵌入伪微分算子框架，在频域和空域两个基上联合参数化算子，既突破了 Fourier Neural Operator (FNO) 的纯谱瓶颈、能在变系数 PDE 上稳健泛化，又能把学到的算子读出成闭式符号公式（系数精确到小数点后第四位）。

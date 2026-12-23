@@ -15,6 +15,9 @@ tags:
   - "Slater 常数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 暂无（纯理论）  
 **领域**: 学习理论 / 强化学习理论  
 **关键词**: 约束平均奖励 MDP, 样本复杂度, 生成模型, 原始-对偶, minimax 下界, Slater 常数  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/](https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/)  
 
 ## 一句话总结
 本文给出了**约束平均奖励 MDP（CAMDP）在生成模型下学习 ε-最优策略的首个近 minimax-最优样本复杂度上下界**：松弛可行设定下 $\tilde O\big(SA(B+H)/\varepsilon^2\big)$，严格可行设定下 $\tilde O\big(SA(B+H)/(\varepsilon^2\zeta^2)\big)$，并配以匹配的下界，刻画了长期约束如何影响学习难度。

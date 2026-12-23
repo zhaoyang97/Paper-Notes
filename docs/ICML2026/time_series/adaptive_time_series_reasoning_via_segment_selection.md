@@ -13,6 +13,9 @@ tags:
   - "层级策略优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Time Series Reasoning via Segment Selection
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mims-harvard/ARTIST  
 **领域**: 时间序列  
 **关键词**: 时间序列推理, segment selection, controller-reasoner, self-play RL, 层级策略优化  
+**网页版**: [https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/](https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/)  
 
 ## 一句话总结
 这篇论文提出 ARTIST，把时间序列问答变成“边推理边选择片段”的序贯决策问题，通过 controller-reasoner 架构和层级自博弈 RL，让模型只读取与问题相关的时间片段并提升推理准确率。

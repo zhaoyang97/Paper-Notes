@@ -13,13 +13,17 @@ tags:
   - "分布外检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Epistemic Uncertainty for Generated Image Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.05897](https://arxiv.org/abs/2412.05897)  
 **代码**: [tmlr-group/WePe](https://github.com/tmlr-group/WePe)  
 **领域**: 图像生成  
-**关键词**: AI生成图像检测, 认识不确定性, 权重扰动, DINOv2, 分布外检测
+**关键词**: AI生成图像检测, 认识不确定性, 权重扰动, DINOv2, 分布外检测  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/](https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/)  
 
 ## 一句话总结
 

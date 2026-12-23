@@ -13,13 +13,17 @@ tags:
   - "ARCJ"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Troublemaker with Contagious Jailbreak Makes Chaos in Honest Towns
 
 **会议**: ACL 2025  
 **arXiv**: [2410.16155](https://arxiv.org/abs/2410.16155)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: 多智能体攻击, 传染性越狱, 记忆攻击, 毒性消散, ARCJ
+**关键词**: 多智能体攻击, 传染性越狱, 记忆攻击, 毒性消散, ARCJ  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/](https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/)  
 
 ## 一句话总结
 

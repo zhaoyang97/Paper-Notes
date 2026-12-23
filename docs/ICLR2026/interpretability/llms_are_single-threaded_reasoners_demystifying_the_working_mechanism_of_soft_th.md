@@ -13,6 +13,9 @@ tags:
   - "探针分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs are Single-threaded Reasoners: Demystifying the Working Mechanism of Soft Thinking
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 可解释性 / 连续空间推理  
 **关键词**: Soft Thinking, 连续推理, Greedy Pitfall, Gumbel-Softmax, 探针分析  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/](https://papernotes.org/ICLR2026/interpretability/llms_are_single-threaded_reasoners_demystifying_the_working_mechanism_of_soft_th/)  
 
 ## 一句话总结
 通过一套探针实验揭示「软思考(Soft Thinking)」并不能像理论宣称的那样并行探索多条推理路径——LLM 实际上是「单线程推理者」，几乎只靠软 token 中概率最高的那个分量驱动下一步，从而陷入贪心反馈回路；本文据此提出 **Stochastic Soft Thinking**，用 Gumbel-Softmax 注入可控随机性打破贪心陷阱，在 8 个推理基准上超越 vanilla 软思考甚至离散 CoT。

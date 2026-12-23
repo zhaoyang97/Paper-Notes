@@ -8,11 +8,15 @@ tags:
   - "重建与渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLATverse: A Large-scale Real-world Object Dataset with Precise Lighting Control
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_OLATverse_A_Large-scale_Real-world_Object_Dataset_with_Precise_Lighting_Control_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/](https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/)  
 
 ## 一句话总结
 OLATverse 用一个 35 相机 + 331 可控光源的光舞台（lightstage），对 765 个真实物体逐光源拍摄，构建出约 900 万张图像、带精确单光源控制（OLAT, One-Light-At-a-Time）的大规模真实数据集，并附带相机参数、物体掩码、光度法向、漫反射 albedo，第一次为逆渲染 / 新视角合成 / 法向估计提供了「规模又大、光照又精确」的真实世界基准。

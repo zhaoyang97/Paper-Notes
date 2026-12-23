@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MME-VideoOCR: Evaluating OCR-Based Capabilities of Multimodal LLMs in Video Scenarios
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21333](https://arxiv.org/abs/2505.21333)  
 **代码**: [https://mme-videoocr.github.io/](https://mme-videoocr.github.io/)  
 **领域**: 多模态VLM / 视频理解 / OCR评估  
-**关键词**: video OCR, benchmark, cross-frame understanding, language prior bias, multimodal LLM evaluation
+**关键词**: video OCR, benchmark, cross-frame understanding, language prior bias, multimodal LLM evaluation  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/)  
 
 ## 一句话总结
 提出 MME-VideoOCR，一个包含 25 个任务、44 个场景、1464 个视频和 2000 个人工标注 QA 对的视频 OCR 综合评估基准，涵盖文本识别、理解和推理三个层次。评估 18 个 SOTA MLLM 揭示最强模型（Gemini-2.5 Pro）仅达 73.7%，跨帧理解任务低至 25% 以下。

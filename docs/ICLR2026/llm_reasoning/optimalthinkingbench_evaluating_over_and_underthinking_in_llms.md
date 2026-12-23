@@ -13,13 +13,17 @@ tags:
   - "thinking-adjusted accuracy"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptimalThinkingBench: Evaluating Over and Underthinking in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N5kWa3sRJt](https://openreview.net/forum?id=N5kWa3sRJt)  
 **代码**: https://github.com/facebookresearch/RAM/tree/main/projects/otb (有)  
 **领域**: LLM推理  
-**关键词**: 过度思考, 思考不足, 推理效率评测, 统一基准, thinking-adjusted accuracy
+**关键词**: 过度思考, 思考不足, 推理效率评测, 统一基准, thinking-adjusted accuracy  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/)  
 
 ## 一句话总结
 本文提出 OptimalThinkingBench，用一个统一基准同时度量 LLM 在简单题上的「过度思考」（生成几百个思考 token 却不提升准确率）和在难题上的「思考不足」，并用 thinking-adjusted accuracy + F1 把两者合成单一分数；对 33 个模型的评测显示没有任何模型能同时做好两端，现有提效方法也几乎都是按下葫芦浮起瓢。

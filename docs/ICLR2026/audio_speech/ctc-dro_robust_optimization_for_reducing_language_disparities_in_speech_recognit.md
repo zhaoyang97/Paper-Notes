@@ -13,13 +13,17 @@ tags:
   - "平滑加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTC-DRO: Robust Optimization for Reducing Language Disparities in Speech Recognition
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yt40xuRBA9](https://openreview.net/forum?id=yt40xuRBA9)  
 **代码**: https://github.com/Bartelds/ctc-dro  
 **领域**: 语音识别 / 分布鲁棒优化 / 多语言ASR  
-**关键词**: 多语言ASR, CTC, group DRO, 最差组鲁棒性, 平滑加权
+**关键词**: 多语言ASR, CTC, group DRO, 最差组鲁棒性, 平滑加权  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/](https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/)  
 
 ## 一句话总结
 针对多语言语音识别中各语言性能差异巨大的问题，本文指出 group DRO 在 CTC 损失上失效（CTC 损失随音频长度和语言声学特性变化、组间不可比），提出 CTC-DRO——用「时长匹配批采样」抹平长度带来的损失差异、用「平滑加权更新」防止权重被某个高损失组垄断，在 ML-SUPERB 2.0 五个语言集上把最差语言错误率最多降低 47.1%、平均错误率最多降低 32.9%。

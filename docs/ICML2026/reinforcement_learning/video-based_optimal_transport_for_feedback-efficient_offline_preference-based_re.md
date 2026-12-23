@@ -13,6 +13,9 @@ tags:
   - "反馈效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/tunglm2203/votp (有)  
 **领域**: 强化学习 / 离线偏好强化学习  
 **关键词**: 偏好强化学习, 最优传输, 视频基础模型, 半监督伪标签, 反馈效率  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/](https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/)  
 
 ## 一句话总结
 针对偏好强化学习（PbRL）需要成千上万次人工比较才能学出好奖励的高标注成本问题，VOTP 把轨迹片段用视频基础模型编码进语义空间，再用最优传输在"少量已标注对"和"海量未标注对"之间求对齐、把偏好传播过去自动生成伪标签，只用 10 个标注就能学到有效奖励，在 D4RL 运动控制和 MetaWorld 操作任务上超过现有离线 PbRL 方法、几乎追平 Oracle。

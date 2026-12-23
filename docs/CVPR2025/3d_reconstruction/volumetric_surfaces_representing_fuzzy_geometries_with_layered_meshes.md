@@ -13,13 +13,17 @@ tags:
   - "移动端渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Volumetric Surfaces: Representing Fuzzy Geometries with Layered Meshes
 
 **会议**: CVPR 2025  
 **arXiv**: [2409.02482](https://arxiv.org/abs/2409.02482)  
 **代码**: [autonomousvision.github.io/volsurfs](https://autonomousvision.github.io/volsurfs)  
 **领域**: 重建与渲染  
-**关键词**: 多层网格, 体积表面, 模糊几何, 实时渲染, 移动端渲染
+**关键词**: 多层网格, 体积表面, 模糊几何, 实时渲染, 移动端渲染  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/](https://papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/)  
 
 ## 一句话总结
 

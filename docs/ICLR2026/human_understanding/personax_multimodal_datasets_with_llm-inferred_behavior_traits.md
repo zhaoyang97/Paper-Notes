@@ -14,6 +14,9 @@ tags:
   - "identifiability"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [lokali/PersonaX](https://github.com/lokali/PersonaX)  
 **领域**: 人体理解  
 **关键词**: multimodal dataset, behavior traits, Big Five, causal representation learning, LLM, identifiability  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/](https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/)  
 
 ## 一句话总结
 构建了 PersonaX 多模态数据集（含 LLM 推断的 Big Five 行为特质、面部嵌入和传记元数据），并提出两层分析框架：结构化独立性检验 + 非结构化因果表示学习（带可识别性理论保证），揭示跨模态因果结构。

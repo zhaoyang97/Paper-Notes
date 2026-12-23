@@ -13,13 +13,17 @@ tags:
   - "无COLMAP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplineGS: Robust Motion-Adaptive Spline for Real-Time Dynamic 3D Gaussians from Monocular Video
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.09982](https://arxiv.org/abs/2412.09982)  
 **代码**: [https://kaist-viclab.github.io/splinegs-site/](https://kaist-viclab.github.io/splinegs-site/)  
 **领域**: 重建与渲染  
-**关键词**: 动态场景重建, 3D高斯泼溅, 样条曲线, 单目视频, 无COLMAP
+**关键词**: 动态场景重建, 3D高斯泼溅, 样条曲线, 单目视频, 无COLMAP  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/](https://papernotes.org/CVPR2025/3d_reconstruction/splinegs_robust_motion-adaptive_spline_for_real-time_dynamic_3d_gaussians_from_m/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "文档分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarkushGrapher: Joint Visual and Textual Recognition of Markush Structures
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.16096](https://arxiv.org/abs/2503.16096)  
 **代码**: 有 (即将公开)  
 **领域**: 多模态VLM / 文档理解  
-**关键词**: Markush结构, 化学结构识别, 多模态编码, 合成数据, 文档分析
+**关键词**: Markush结构, 化学结构识别, 多模态编码, 合成数据, 文档分析  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/](https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/)  
 
 ## 一句话总结
 本文提出MarkushGrapher，一个多模态方法，通过联合编码文本、图像和布局信息来识别专利文档中的Markush结构（化学结构模板），并构建了首个真实世界Markush结构标注基准M2S，在大多数评估设定下超越了SOTA化学专用和通用视觉语言模型。

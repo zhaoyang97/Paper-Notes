@@ -14,6 +14,9 @@ tags:
   - "流水线调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient Partitioned DNN Inference on Resource-Constrained Android Crowds
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开（属 CROWDio 框架的 DNN 调度子系统）  
 **领域**: 模型压缩 / 边缘部署 / 移动众包推理  
 **关键词**: 内存高效推理, 模型分区, 边缘 ML, ONNX, Android, 流水线调度  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/](https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/)  
 
 ## 一句话总结
 本文给出 CROWDio 框架中"DNN 流水线调度子系统"的设计：在不修改模型本身（不剪枝、不量化、不蒸馏）的前提下，把一个完整 ONNX 模型按层切成多段，分发到 RAM 仅 3.3–7.4 GB 的多台 Android 手机上做流水线推理，靠 **JIT 延迟加载 + 单分区驻留约束 + 4 级亲和度调度 + zlib 压缩张量传输 + 流式 1:1 依赖** 五条机制把每台设备峰值 RSS 压到 $43\pm 2$ MB，并让批延迟比传统屏障同步快 34%。

@@ -13,13 +13,17 @@ tags:
   - "无需重训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retraining-Free Merging of Sparse MoE via Hierarchical Clustering
 
 **会议**: ICML 2025  
 **arXiv**: [2410.08589](https://arxiv.org/abs/2410.08589)  
 **代码**: [GitHub](https://github.com/wazenmai/HC-SMoE)  
 **领域**: LLM效率  
-**关键词**: Sparse Mixture-of-Experts, 专家合并, 层次聚类, 模型压缩, 无需重训练
+**关键词**: Sparse Mixture-of-Experts, 专家合并, 层次聚类, 模型压缩, 无需重训练  
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/](https://papernotes.org/ICML2025/llm_efficiency/retraining-free_merging_of_sparse_moe_via_hierarchical_clustering/)  
 
 ## 一句话总结
 

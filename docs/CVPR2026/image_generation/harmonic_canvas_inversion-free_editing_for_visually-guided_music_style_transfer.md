@@ -13,13 +13,17 @@ tags:
   - "chroma 旋律约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonic Canvas: Inversion-Free Editing for Visually-Guided Music Style Transfer
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Harmonic_Canvas_Inversion-Free_Editing_for_Visually-Guided_Music_Style_Transfer_CVPR_2026_paper.html)  
 **代码**: 仅有在线 demo，未公开仓库  
 **领域**: 跨模态生成 / 音乐风格迁移 / Flow 编辑  
-**关键词**: 音乐风格迁移, 视觉引导, 无反演 flow 编辑, 跨模态融合, chroma 旋律约束
+**关键词**: 音乐风格迁移, 视觉引导, 无反演 flow 编辑, 跨模态融合, chroma 旋律约束  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/](https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/)  
 
 ## 一句话总结
 本文把"图像氛围"当作音乐风格的第三种条件，提出一个基于无反演（inversion-free）flow 编辑的多模态音乐风格迁移框架：用 CLIP+ViT 双编码器经 cross-adapter 把视觉/文本线索注入音频 DiT 骨架，再用可微的归一化 chroma 约束在 flow 轨迹上"拉回"音高结构，从而在大幅换风格的同时保住源曲旋律，FAD/IMSM 等指标全面超过现有文本/音频条件的方法。

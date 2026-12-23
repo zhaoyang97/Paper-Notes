@@ -13,13 +13,17 @@ tags:
   - "子模最大化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verbalized Algorithms: Zero-shot Classical Algorithmic Reasoning for Correctness and Runtime Guarantees
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.08150](https://arxiv.org/abs/2509.08150)  
 **代码**: 无  
 **领域**: 优化 / LLM推理  
-**关键词**: 语言化算法, LLM推理, 经典算法, 排序, 子模最大化
+**关键词**: 语言化算法, LLM推理, 经典算法, 排序, 子模最大化  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/](https://papernotes.org/NeurIPS2025/optimization/verbalized_algorithms/)  
 
 ## 一句话总结
 本文提出"语言化算法"（Verbalized Algorithms, VAs）框架，将经典算法的控制流保持不变，仅用LLM替换其中的原子操作（如二值比较），从而在自然语言推理任务中继承经典算法的正确性和复杂度保证，在排序、求最大值、聚类和子模最大化四个案例中验证了有效性。

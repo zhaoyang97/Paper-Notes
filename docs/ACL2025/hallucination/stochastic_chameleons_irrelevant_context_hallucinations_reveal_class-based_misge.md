@@ -13,13 +13,17 @@ tags:
   - "competing circuits"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Chameleons: Irrelevant Context Hallucinations Reveal Class-Based (Mis)Generalization in LLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22630](https://arxiv.org/abs/2505.22630)  
 **代码**: [GitHub](https://github.com/ziling-cheng/Irrelevant-Context-Hallucination)  
 **领域**: 幻觉检测  
-**关键词**: hallucination, irrelevant context, class-based generalization, mechanistic interpretability, competing circuits
+**关键词**: hallucination, irrelevant context, class-based generalization, mechanistic interpretability, competing circuits  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/](https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/)  
 
 ## 一句话总结
 通过行为分析和机械可解释性实验揭示 LLM 无关上下文幻觉的内部机制：模型在底层构建抽象类别表示（如"语言"），然后两条竞争电路（query-based vs context-based）争夺特征选择权，相对激活强度决定正确泛化还是产生幻觉。

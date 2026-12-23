@@ -13,12 +13,16 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diss-l-ECT: Dissecting Graph Data with Local Euler Characteristic Transforms
 
 **会议**: ICML2025  
 **arXiv**: [2410.02622](https://arxiv.org/abs/2410.02622)  
 **领域**: 图拓扑 / 图表示学习  
-**关键词**: Euler Characteristic Transform, 局部拓扑不变量, 节点分类, 异质图, 可解释性
+**关键词**: Euler Characteristic Transform, 局部拓扑不变量, 节点分类, 异质图, 可解释性  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/](https://papernotes.org/ICML2025/graph_learning/diss-l-ect_dissecting_graph_data_with_local_euler_characteristic_transforms/)  
 
 ## 一句话总结
 

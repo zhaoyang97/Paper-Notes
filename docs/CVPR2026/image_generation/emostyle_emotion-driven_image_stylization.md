@@ -13,6 +13,9 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoStyle: Emotion-Driven Image Stylization
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://vcc.tech/research/2026/EmoStyle （未见公开仓库）  
 **领域**: 图像生成 / 风格迁移 / 情感计算  
 **关键词**: 情感驱动风格化、情感-内容推理、风格量化、VQ 风格字典、流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/](https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/)  
 
 ## 一句话总结
 EmoStyle 提出"情感驱动图像风格化（AIS）"新任务——只用一个情感词（如"恐惧""敬畏"）就把内容图渲染成既保内容、又能激起目标情绪的艺术风格图，靠一个情感-内容推理器把情感和内容融成风格查询、再用风格量化器把连续特征离散成"每种情感一本"的风格码本，最终在 Emo-A 指标上从次优的约 24% 拉到 33.36%。

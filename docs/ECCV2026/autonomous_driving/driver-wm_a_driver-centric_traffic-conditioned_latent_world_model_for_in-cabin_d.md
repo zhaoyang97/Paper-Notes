@@ -13,13 +13,17 @@ tags:
   - "因果 rollout"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Driver-WM: A Driver-Centric Traffic-Conditioned Latent World Model for In-Cabin Dynamics Rollout
 
 **会议**: ECCV 2026  
 **arXiv**: [2605.05092](https://arxiv.org/abs/2605.05092)  
 **代码**: 有项目页（原文 Project page: Driver-WM，未给出完整 URL）  
 **领域**: 自动驾驶 / 世界模型 / 驾驶员建模  
-**关键词**: 驾驶员世界模型, 潜在动力学, 交通条件注入, 骨架轨迹预测, 因果 rollout
+**关键词**: 驾驶员世界模型, 潜在动力学, 交通条件注入, 骨架轨迹预测, 因果 rollout  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/](https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/)  
 
 ## 一句话总结
 把「舱内驾驶员未来会怎么动」当成一个在潜在空间里、由舱外交通事件因果驱动的 rollout 问题来做：用冻结的 Qwen3-VL 特征当感知接口，双流分别编码交通和驾驶员，再用一个「门控因果注入」让外部环境单向调制驾驶员内部状态的自回归演化，最终解码成未来 5 步的人体骨架轨迹（外加行为/情绪语义作辅助正则），在 AIDE 上于安全攸关的高动态片段上取得稳健的长时预测。

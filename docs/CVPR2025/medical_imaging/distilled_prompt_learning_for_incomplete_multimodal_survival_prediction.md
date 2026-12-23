@@ -15,13 +15,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilled Prompt Learning for Incomplete Multimodal Survival Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.01653](https://arxiv.org/abs/2503.01653)  
 **代码**: [Innse/DisPro](https://github.com/Innse/DisPro)  
 **领域**: 医学影像  
-**关键词**: 生存预测, 缺失模态, 提示学习, LLM鲁棒性, 病理WSI, 基因组学, 知识蒸馏
+**关键词**: 生存预测, 缺失模态, 提示学习, LLM鲁棒性, 病理WSI, 基因组学, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/](https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/)  
 
 ## 一句话总结
 

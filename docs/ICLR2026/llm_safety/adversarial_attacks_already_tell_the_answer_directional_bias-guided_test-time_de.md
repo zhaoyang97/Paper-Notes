@@ -13,13 +13,17 @@ tags:
   - "特征重构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Attacks Already Tell the Answer: Directional Bias-Guided Test-time Defense for Vision-Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UqC2oFRRyc](https://openreview.net/forum?id=UqC2oFRRyc)  
 **代码**: https://github.com/liuls2002/DBD  
 **领域**: 安全  
-**关键词**: 对抗防御, CLIP, 测试时防御, 方向偏置, 特征重构
+**关键词**: 对抗防御, CLIP, 测试时防御, 方向偏置, 特征重构  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/](https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/)  
 
 ## 一句话总结
 作者发现对抗样本在 CLIP 特征空间里经过多种图像变换后会沿一个"主方向"集体偏移（而干净样本是发散的），这个方向恰好指回正确类别中心，于是提出无需训练的测试时防御 DBD：估计"防御方向"并用基于 DB-score 的双流特征重构修复表征，在 15 个数据集上不仅刷新对抗鲁棒性 SOTA，还出现"对抗准确率反超干净准确率"的反直觉现象。

@@ -13,6 +13,9 @@ tags:
   - "图像空间插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IFCSR: Inference-Free Fidelity-Realism Control for One-Step Diffusion-based Real-World Image Super-Resolution
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（原文未提供）  
 **领域**: 图像恢复 / 真实世界图像超分 / 扩散模型  
 **关键词**: 真实世界超分, 一步扩散, 保真度-真实感控制, 免推理控制, 图像空间插值  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/](https://papernotes.org/CVPR2026/image_restoration/ifcsr_inference-free_fidelity-realism_control_for_one-step_diffusion-based_real-/)  
 
 ## 一句话总结
 IFCSR 让"调保真度 vs 真实感"这件事从扩散模型的**隐空间**搬到**图像空间**——先用两个专精网络分别推一张保真图和一张真实感图，之后用户只需调一个参数 $\gamma$ 在图像空间线性混合两图，**不需要任何额外网络推理**就能在保真-真实谱上任意滑动。

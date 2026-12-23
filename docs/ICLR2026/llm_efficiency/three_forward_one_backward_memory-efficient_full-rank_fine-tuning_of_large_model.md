@@ -13,13 +13,17 @@ tags:
   - "交替优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Three Forward, One Backward: Memory-Efficient Full-Rank Fine-Tuning of Large Models via Extra Forward Passes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=373rsDQsq4](https://openreview.net/forum?id=373rsDQsq4)  
 **代码**: https://github.com/workelaina/LMAO  
 **领域**: LLM效率  
-**关键词**: 内存高效微调, 零阶优化, 低秩适配, full-rank 更新, 交替优化
+**关键词**: 内存高效微调, 零阶优化, 低秩适配, full-rank 更新, 交替优化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/](https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/)  
 
 ## 一句话总结
 针对 LoRA「只能在低秩子空间更新、表达力受限」与 MeZO「纯零阶估计方差大、收敛慢」各自的硬伤，本文提出 LMAO：在每步迭代里交替做一次 LoRA 的前向+反向（更新低秩矩阵 $A,B$）和两次扰动前向的零阶估计（更新基座权重 $W$），用「三次前向、一次反向」把一次更新拼成 **full-rank**，在 LoRA / MeZO 级别的显存下逼近全参数微调（FT）的性能。

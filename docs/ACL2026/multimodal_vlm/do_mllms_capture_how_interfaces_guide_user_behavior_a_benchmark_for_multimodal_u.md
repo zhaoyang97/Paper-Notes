@@ -13,13 +13,17 @@ tags:
   - "视觉推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do MLLMs Capture How Interfaces Guide User Behavior? A Benchmark for Multimodal UI/UX Design Understanding
 
 **会议**: ACL2026  
 **arXiv**: [2505.05026](https://arxiv.org/abs/2505.05026)  
 **代码**: 未在 cache 中报告  
 **领域**: 多模态VLM / UI理解  
-**关键词**: UI/UX, A/B测试, 多模态评测, 用户行为, 视觉推理
+**关键词**: UI/UX, A/B测试, 多模态评测, 用户行为, 视觉推理  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/](https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/)  
 
 ## 一句话总结
 这篇论文提出 WiserUI-Bench，用 300 组真实 A/B 测试验证过的 UI 图片对和 684 条专家解释评测 MLLM 是否理解界面设计如何影响用户行为，结果显示现有模型在选择赢家时接近随机、在解释原因时也明显未达专家水平。

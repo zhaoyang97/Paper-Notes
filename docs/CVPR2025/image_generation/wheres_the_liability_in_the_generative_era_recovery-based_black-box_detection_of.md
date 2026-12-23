@@ -13,13 +13,17 @@ tags:
   - "分布对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where's the Liability in the Generative Era? Recovery-Based Black-Box Detection of AI-Generated Content
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.01008](https://arxiv.org/abs/2505.01008)  
 **代码**: [https://github.com/HaoyueBaiZJU/genai-detect](https://github.com/HaoyueBaiZJU/genai-detect)  
 **领域**: 扩散模型 / AI安全  
-**关键词**: AI生成内容检测, 黑盒检测, 扩散模型, 图像修复, 分布对齐
+**关键词**: AI生成内容检测, 黑盒检测, 扩散模型, 图像修复, 分布对齐  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/](https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/)  
 
 ## 一句话总结
 

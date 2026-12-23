@@ -13,13 +13,17 @@ tags:
   - "评测方法论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring What Matters: Construct Validity in Large Language Model Benchmarks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04703](https://arxiv.org/abs/2511.04703)  
 **代码**: 无  
 **领域**: 推荐系统  
-**关键词**: LLM评测, benchmark, 构念效度, 系统综述, 评测方法论
+**关键词**: LLM评测, benchmark, 构念效度, 系统综述, 评测方法论  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/](https://papernotes.org/NeurIPS2025/recommender/measuring_what_matters_construct_validity_in_large_language_model_benchmarks/)  
 
 ## 一句话总结
 本文由29位专家对445篇LLM benchmark论文进行系统性综述，从构念效度 (construct validity) 角度审视现有LLM评测基准在现象定义、任务设计、评分指标和结论声明方面的不足，并提出8条改进建议。

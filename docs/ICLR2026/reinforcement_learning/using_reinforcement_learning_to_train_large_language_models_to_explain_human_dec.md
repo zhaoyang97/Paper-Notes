@@ -12,12 +12,16 @@ tags:
   - "风险决策"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=coJPBEZ9Te](https://openreview.net/forum?id=coJPBEZ9Te)  
 **领域**: 强化学习 / 认知建模  
-**关键词**: 强化学习, GRPO, 认知模型, 思维链, 风险决策
+**关键词**: 强化学习, GRPO, 认知模型, 思维链, 风险决策  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/](https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/)  
 
 ## 一句话总结
 用基于结果奖励的强化学习（GRPO）后训练一个 LLM，让它在预测人类风险决策比例的同时，把推理过程显式写成思维链——这些思维链就成了关于人类如何决策的「可解释认知理论」，预测精度与监督微调（SFT）相当，但额外给出了 SFT 拿不到的自然语言解释。

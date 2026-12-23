@@ -13,13 +13,17 @@ tags:
   - "医学影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Distillation for Few-Shot Anomaly Detection
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.01713](https://arxiv.org/abs/2603.01713)  
 **代码**: [https://github.com/ttttqz/D24FAD](https://github.com/ttttqz/D24FAD)  
 **领域**: 医学图像 / 异常检测 / 少样本学习  
-**关键词**: 少样本异常检测, 双蒸馏, 教师-学生, 自蒸馏, 医学影像
+**关键词**: 少样本异常检测, 双蒸馏, 教师-学生, 自蒸馏, 医学影像  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/](https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/)  
 
 ## 一句话总结
 提出双蒸馏框架 D24FAD，结合 query 图像上的教师-学生蒸馏（TSD）和 support 图像上的学生自蒸馏（SSD），辅以学习权重机制（L2W）自适应评估 support 重要性，在 APTOS 眼底数据集上仅用 2-shot 达到 100% AUROC。

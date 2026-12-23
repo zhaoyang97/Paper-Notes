@@ -13,13 +13,17 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Iterative Utility Judgment Framework Inspired by Philosophical Relevance via LLMs
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2406.11290](https://arxiv.org/abs/2406.11290)  
 **代码**: [GitHub](https://github.com/Trustworthy-Information-Access/ITEM)  
 **领域**: Information Retrieval / RAG  
-**关键词**: 效用判断, 哲学相关性理论, 迭代框架, RAG优化, LLM推理
+**关键词**: 效用判断, 哲学相关性理论, 迭代框架, RAG优化, LLM推理  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/](https://papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/)  
 
 ## 一句话总结
 

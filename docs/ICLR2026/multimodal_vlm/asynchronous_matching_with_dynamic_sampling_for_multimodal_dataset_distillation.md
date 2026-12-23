@@ -13,13 +13,17 @@ tags:
   - "跨模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Matching with Dynamic Sampling for Multimodal Dataset Distillation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7SgSMKM2KF](https://openreview.net/forum?id=7SgSMKM2KF)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 数据集蒸馏  
-**关键词**: 多模态数据集蒸馏, 轨迹匹配, 异步采样, 原型挖掘, 跨模态检索
+**关键词**: 多模态数据集蒸馏, 轨迹匹配, 异步采样, 原型挖掘, 跨模态检索  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/](https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/)  
 
 ## 一句话总结
 针对图文数据集蒸馏中"图像和文本网络优化节奏不同步"的问题，本文提出 AMD 框架：解耦图、文专家轨迹的采样起点做**异步轨迹匹配**，用 MMD 衡量收敛速度差异来**动态确定两模态各自的采样范围**，并用**语义原型挖掘**替代随机初始化，在 Flickr30k / COCO 上以几乎零额外开销显著刷新蒸馏检索性能（Flickr30k 200 对设置下 IR@1/@5/@10 提升 4.5%/9.6%/10.9%）。

@@ -13,13 +13,17 @@ tags:
   - "逆向工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bqEnnzfhBZ](https://openreview.net/forum?id=bqEnnzfhBZ)  
 **代码**: https://github.com/OPTML-Group/Unlearn-Trace  
 **领域**: AI安全 / 机器遗忘 / 模型取证  
-**关键词**: 机器遗忘, 遗忘痕迹检测, 激活指纹, 谱分析, 逆向工程
+**关键词**: 机器遗忘, 遗忘痕迹检测, 激活指纹, 谱分析, 逆向工程  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/](https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/)  
 
 ## 一句话总结
 本文揭示并形式化了一种新型漏洞——"遗忘痕迹检测"：一个被机器遗忘（unlearning）处理过的 LLM 会在输出和内部激活里留下持久"指纹"，哪怕只用与遗忘内容无关的提问，一个轻量监督分类器也能以 90%+ 的准确率判断模型是否被遗忘过，而且模型越大、痕迹越明显。

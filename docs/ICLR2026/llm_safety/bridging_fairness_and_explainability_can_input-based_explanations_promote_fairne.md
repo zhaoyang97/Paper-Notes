@@ -13,13 +13,17 @@ tags:
   - "偏差缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Fairness and Explainability: Can Input-Based Explanations Promote Fairness in Hate Speech Detection?
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.22291](https://arxiv.org/abs/2509.22291)  
 **代码**: [https://github.com/Ewanwong/fairness_x_explainability](https://github.com/Ewanwong/fairness_x_explainability)  
 **领域**: 安全  
-**关键词**: 公平性, 可解释性, hate speech detection, input attribution, 偏差缓解
+**关键词**: 公平性, 可解释性, hate speech detection, input attribution, 偏差缓解  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/](https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/)  
 
 ## 一句话总结
 首次系统性量化分析输入归因解释（input-based explanations）与公平性的关系：发现解释能有效检测有偏预测、可作为训练正则化减少偏见，但不能用于自动选择公平模型。

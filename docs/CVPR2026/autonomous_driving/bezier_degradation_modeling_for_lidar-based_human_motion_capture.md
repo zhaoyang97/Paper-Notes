@@ -13,13 +13,17 @@ tags:
   - "抗遮挡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bezier Degradation Modeling for LiDAR-based Human Motion Capture
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Bezier_Degradation_Modeling_for_LiDAR-based_Human_Motion_Capture_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 3D人体理解 / LiDAR动作捕捉  
-**关键词**: LiDAR动捕, 贝塞尔曲线, 运动表示, 粗到细重建, 抗遮挡
+**关键词**: LiDAR动捕, 贝塞尔曲线, 运动表示, 粗到细重建, 抗遮挡  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/](https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/)  
 
 ## 一句话总结
 针对 LiDAR 点云稀疏、遮挡严重导致动捕预测抖动甚至失败的问题，本文提出 BMLiCap：先用可压缩的贝塞尔曲线把人体运动表示成"粗趋势 + 细节控制点"的多层级结构，再用一个 Time-scale Motion Transformer 在单次前向里粗到细地重建各时间尺度运动曲线，在 4 个 LiDAR 动捕基准上同时刷新精度（MPJPE）和时序连续性（加速度误差）。

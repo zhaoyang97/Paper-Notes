@@ -13,13 +13,17 @@ tags:
   - "变形场预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForCenNet: Foreground-Centric Network for Document Image Rectification
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.19804](https://arxiv.org/abs/2507.19804)  
 **代码**: [https://github.com/caipeng328/ForCenNet](https://github.com/caipeng328/ForCenNet)  
 **领域**: Document Analysis / Image Rectification  
-**关键词**: 文档图像矫正, 前景引导, 曲率一致性损失, 掩码引导, 变形场预测
+**关键词**: 文档图像矫正, 前景引导, 曲率一致性损失, 掩码引导, 变形场预测  
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/](https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/)  
 
 ## 一句话总结
 

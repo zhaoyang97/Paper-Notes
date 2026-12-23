@@ -13,13 +13,17 @@ tags:
   - "相对字母表"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Tokenizer Likelihood Scoring Algorithms for Language Model Distillation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hD69qj15Os](https://openreview.net/forum?id=hD69qj15Os)  
 **代码**: https://github.com/truongbuu/cross-tokenizer-scoring  
 **领域**: 模型压缩 / 知识蒸馏  
-**关键词**: 跨分词器蒸馏, BPE, 似然评分, 词表裁剪, 相对字母表
+**关键词**: 跨分词器蒸馏, BPE, 似然评分, 词表裁剪, 相对字母表  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/](https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/)  
 
 ## 一句话总结
 本文挖掘 BPE 分词的递归 merge 结构，提出"相对字母表"框架，让教师模型能在与自己分词器不同的学生词表上算出精确的序列似然，从而把经典 KL 蒸馏直接搬到跨分词器场景，在 GSM8K 蒸馏上比 SOTA 高 2%+、在词表裁剪上省 12% 显存的同时还涨点。

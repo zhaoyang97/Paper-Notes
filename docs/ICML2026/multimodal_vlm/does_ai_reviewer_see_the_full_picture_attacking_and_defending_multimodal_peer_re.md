@@ -13,13 +13,17 @@ tags:
   - "嵌入检索防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does AI Reviewer See the Full Picture? Attacking and Defending Multimodal Peer Review
 
 **会议**: ICML 2026  
 **arXiv**: [2606.12716](https://arxiv.org/abs/2606.12716)  
 **代码**: 待确认  
 **领域**: 多模态VLM / AI安全  
-**关键词**: AI同行评审, 多模态对抗攻击, 提示注入, 分数膨胀, 嵌入检索防御
+**关键词**: AI同行评审, 多模态对抗攻击, 提示注入, 分数膨胀, 嵌入检索防御  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/](https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/)  
 
 ## 一句话总结
 随着 AAAI/ICML/NeurIPS 等会议把 AI 生成评审正式纳入初审，本文提出 PaperGuard——首个系统评测"多模态 AI 评审在对抗操纵下有多脆弱"的基准：统一了黑盒提示注入与白盒梯度攻击（文本 GCG、图像 PGD/APGD/CW），证明仅靠文本防护远远不够（图像攻击能把分数抬高 +14 分），并给出一个轻量的 chunk 级嵌入检索防御（95% 准确率、零误报）。

@@ -13,6 +13,9 @@ tags:
   - "reward fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft-Di[M]O: Improving One-Step Discrete Image Generation with Soft Embeddings
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: 图像生成 / 离散图像生成  
 **关键词**: 一步生成, 离散扩散, masked diffusion model, soft embedding, reward fine-tuning  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/](https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/)  
 
 ## 一句话总结
 Soft-Di[M]O 把一步离散图像生成器输出的 token 分布松弛成可微的期望 embedding，让 Di[M]O 蒸馏后的 Masked Diffusion Model 可以继续接入 GAN、可微软奖励微调和测试时 embedding 优化，在 ImageNet-256 上把一步 FID 推到 1.56，并在文本到图像任务上超过对应教师模型的 GenEval 与 HPS 指标。

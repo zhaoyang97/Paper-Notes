@@ -13,13 +13,17 @@ tags:
   - "多模型服务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training-Free Online Routing for High-Volume Multi-LLM Serving
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.02718](https://arxiv.org/abs/2509.02718)  
 **代码**: [https://github.com/fzwark/PORT](https://github.com/fzwark/PORT)  
 **领域**: LLM效率  
-**关键词**: LLM路由, 在线优化, 近似最近邻搜索, 对偶优化, 多模型服务
+**关键词**: LLM路由, 在线优化, 近似最近邻搜索, 对偶优化, 多模型服务  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/](https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/)  
 
 ## 一句话总结
 提出首个无需训练的在线 LLM 路由算法 PORT，通过近似最近邻搜索估计查询特征，并在少量初始查询上一次性优化对偶变量作为路由权重，在有限 token 预算下实现接近离线最优 ($1-o(1)$ 竞争比) 的路由性能，平均较基线提升 3.55× 性能、1.85× 成本效率和 4.25× 吞吐量。

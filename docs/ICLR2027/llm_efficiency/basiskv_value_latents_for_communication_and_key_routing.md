@@ -13,6 +13,9 @@ tags:
   - "Key 路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BasisKV: Value Latents for Communication and Key Routing
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=rkwjB4SHlt](https://openreview.net/forum?id=rkwjB4SHlt)  
 **代码**: [https://github.com/alexz949/BasisKV](https://github.com/alexz949/BasisKV)  
 **领域**: LLM效率  
-**关键词**: KV 缓存压缩, 张量并行通信, 低秩分解, 稀疏注意力, Key 路由
+**关键词**: KV 缓存压缩, 张量并行通信, 低秩分解, 稀疏注意力, Key 路由  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/](https://papernotes.org/ICLR2027/llm_efficiency/basiskv_value_latents_for_communication_and_key_routing/)  
 
 ## 一句话总结
 BasisKV 针对分布式长上下文 LLM 推理提出了一种通信感知的低秩 KV 缓存方法：通过面向完整注意力输出联合拟合低秩因子，使同一套压缩 Value 潜变量同时缩减 KV 缓存宽度与张量并行 AllGather 通信量，并进一步复用于稀疏 Key 页面路由，在 8 卡 L40S 张量并行推理上实现最高 $1.42\times$ 端到端加速，在 128K 上下文单卡稀疏解码上实现 $1.63\times$ 注意力块加速与 $1.25\times$ 全模型加速。

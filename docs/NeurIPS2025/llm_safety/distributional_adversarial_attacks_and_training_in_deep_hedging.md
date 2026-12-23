@@ -13,6 +13,9 @@ tags:
   - "金融衍生品"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Adversarial Attacks and Training in Deep Hedging
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/Guangyi-Mira/Distributional-Adversarial-Attacks-and-Training-in-Deep-Hedging](https://github.com/Guangyi-Mira/Distributional-Adversarial-Attacks-and-Training-in-Deep-Hedging)  
 **领域**: 安全  
 **关键词**: 对抗训练, 分布鲁棒优化, 深度对冲, Wasserstein距离, 金融衍生品  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/](https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/)  
 
 ## 一句话总结
 本文首次将分布对抗攻击引入深度对冲框架，提出基于 Wasserstein 球的可计算对抗训练方法（WPGD 和 WBPGD），显著提升了对冲策略在分布偏移和真实市场数据下的鲁棒性与样本外表现。

@@ -13,13 +13,17 @@ tags:
   - "checkpointing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARe: Stacked Parallelism with Adaptive Reordering for Fault-Tolerant LLM Pretraining Systems with 100k+ GPUs
 
 **会议**: ICML2026  
 **arXiv**: [2603.00357](https://arxiv.org/abs/2603.00357)  
 **代码**: https://github.com/padsysl/SPARe  
 **领域**: LLM 预训练 / 容错系统 / 分布式并行  
-**关键词**: 故障掩蔽, 数据并行, 冗余计算, 自适应重排, checkpointing
+**关键词**: 故障掩蔽, 数据并行, 冗余计算, 自适应重排, checkpointing  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/](https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/)  
 
 ## 一句话总结
 SPARe 在数据并行维度把同一份数据 shard 跨组 cyclically 堆叠 $r$ 层，并在节点失败后用 Hopcroft-Karp + min-cost max-flow 自适应重排"all-reduce stack 数"，使得在 600k GPU 的 restart-dominant 场景下，只需 $2\sim 3\times$ 计算开销就能达到与 $r\times$ 传统副本同等的可用性，把 time-to-train 相比 Rep+CKPT 进一步降 $40\sim 50\%$。

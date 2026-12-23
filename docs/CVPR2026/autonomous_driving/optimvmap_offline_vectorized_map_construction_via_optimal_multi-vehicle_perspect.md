@@ -13,13 +13,17 @@ tags:
   - "不确定性引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptiMVMap: Offline Vectorized Map Construction via Optimal Multi-vehicle Perspectives
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dan_OptiMVMap_Offline_Vectorized_Map_Construction_via_Optimal_Multi-vehicle_Perspectives_CVPR_2026_paper.html)  
 **代码**: https://github.com/DanZeDong/OptiMVMap  
 **领域**: 自动驾驶 / 矢量地图构建  
-**关键词**: 离线矢量地图、多车视角、车辆选择、BEV 融合、不确定性引导
+**关键词**: 离线矢量地图、多车视角、车辆选择、BEV 融合、不确定性引导  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/](https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/)  
 
 ## 一句话总结
 OptiMVMap 把离线矢量化高精地图构建从"单车轨迹"扩展到"多车协同"，并提出一个"先选车、再融合"（select-then-fuse）的即插即用框架：用不确定性引导的 OVS 模块从邻车里挑出 2~5 个最互补的帮手，再经跨车注意力对齐和语义噪声过滤后在 BEV 层融合，在 nuScenes / Argoverse2 上把 MapTRv2 分别提升 +10.5 / +9.3 mAP。

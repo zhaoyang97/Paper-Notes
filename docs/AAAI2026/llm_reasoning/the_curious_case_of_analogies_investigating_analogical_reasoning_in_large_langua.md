@@ -13,13 +13,17 @@ tags:
   - "注意力干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of Analogies: Investigating Analogical Reasoning in Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20344](https://arxiv.org/abs/2511.20344)  
 **代码**: [dmis-lab/analogical-reasoning](https://github.com/dmis-lab/analogical-reasoning)  
 **领域**: LLM效率  
-**关键词**: 类比推理, 机制可解释性, 关系信息编码, 结构对齐, 注意力干预
+**关键词**: 类比推理, 机制可解释性, 关系信息编码, 结构对齐, 注意力干预  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
 
 ## 一句话总结
 

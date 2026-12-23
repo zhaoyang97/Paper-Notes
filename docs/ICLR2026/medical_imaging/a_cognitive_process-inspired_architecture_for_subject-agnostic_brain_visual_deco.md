@@ -14,6 +14,9 @@ tags:
   - "跨被试泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/xmed-lab/VCFLOW](https://github.com/xmed-lab/VCFLOW)  
 **领域**: 脑视觉解码 / fMRI-to-video / 神经科学应用  
 **关键词**: subject-agnostic brain decoding, fMRI-to-video, ventral-dorsal stream, CLIP 层级对齐, 对比学习, 跨被试泛化  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/](https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/)  
 
 ## 一句话总结
 VCFLOW 把人脑视觉皮层的"腹侧—背侧双通路"机制搬进解码模型，将 fMRI 信号拆成早期视觉 / 腹侧 / 背侧三路并分别对齐 CLIP 不同层级特征，再用一个 redistribution 适配器分离"被试无关语义"与"被试身份"，从而首次实现**无需对新被试重训**的 fMRI-to-video 重建：相比逐人训练只掉约 7% 精度，却把单段视频生成从 12 小时训练压到 10 秒推理。

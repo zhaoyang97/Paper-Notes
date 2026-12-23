@@ -13,6 +13,9 @@ tags:
   - "模型路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation
 
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/gjz78910/COMPAS](https://github.com/gjz78910/COMPAS)  
 **领域**: 代码智能  
 **关键词**: 代码生成、难度分组、联合搜索、帕累托前沿、模型路由  
+**网页版**: [https://papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/](https://papernotes.org/AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation/)  
 
 ## 一句话总结
 

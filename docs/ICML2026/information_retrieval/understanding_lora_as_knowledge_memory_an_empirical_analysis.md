@@ -13,13 +13,17 @@ tags:
   - "RAG/ICL 对比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding LoRA as Knowledge Memory: An Empirical Analysis
 
 **会议**: ICML 2026  
 **arXiv**: [2603.01097](https://arxiv.org/abs/2603.01097)  
 **代码**: 无  
 **领域**: 信息检索 / LoRA 知识记忆 / 参数化记忆  
-**关键词**: LoRA、参数化记忆、知识容量、Multi-LoRA、RAG/ICL 对比
+**关键词**: LoRA、参数化记忆、知识容量、Multi-LoRA、RAG/ICL 对比  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/](https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/)  
 
 ## 一句话总结
 作者用 PhoneBook 与新构造的 PaperQA 基准做系统实证审计，把 LoRA 看作可独立训练 / 加载 / 组合的知识记忆单元，定量给出"秩 → 容量 → 效率 → 多模块组合 → 与 RAG/ICL 互补"全链路的设计准则。

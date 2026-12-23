@@ -13,6 +13,9 @@ tags:
   - "未知折扣因子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discounted Online Convex Optimization: Uniform Regret Across a Continuous Interval
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning_theory  
 **关键词**: 在线凸优化, 折扣遗憾, 自适应遗憾, Discounted-Normal-Predictor, 未知折扣因子  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/](https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/)  
 
 ## 一句话总结
 针对在线凸优化中折扣因子 $\lambda$ 未知的开放问题，本文证明 Smoothed OGD（SOGD）能在一个连续区间内对**所有** $\lambda$ **同时**取得 $O(\sqrt{\log T/(1-\lambda)})$ 的统一折扣遗憾界，无需事先知道真实折扣因子。

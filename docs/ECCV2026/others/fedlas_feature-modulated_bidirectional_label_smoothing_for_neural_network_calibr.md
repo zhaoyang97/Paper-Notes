@@ -12,6 +12,9 @@ tags:
   - "自适应正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedLAS: Feature-Modulated Bidirectional Label Smoothing for Neural Network Calibration  
 
 **会议**: ECCV 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/nadarasarbahavan/FEDLAS](https://github.com/nadarasarbahavan/FEDLAS)  
 **领域**: 模型校准 / 神经网络  
 **关键词**: 标签平滑, 模型校准, 特征范数, 双向校准门控, 自适应正则化  
+**网页版**: [https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/](https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/)  
 
 ## 一句话总结
 提出 FeDLaS（Feature-modulated Bidirectional Label Smoothing），利用隐藏层特征 L1 范数作为置信度代理以绕过 softmax 饱和缺陷，搭配双向校准门控实时判断每个样本的过置信/欠置信状态，逐样本动态调制标签平滑强度，在保持 Top-1 精度的前提下显著降低 ECE 和 AECE。

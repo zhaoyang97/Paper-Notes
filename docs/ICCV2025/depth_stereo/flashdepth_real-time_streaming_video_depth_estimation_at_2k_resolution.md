@@ -13,13 +13,17 @@ tags:
   - "混合模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashDepth: Real-time Streaming Video Depth Estimation at 2K Resolution
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.07093](https://arxiv.org/abs/2504.07093)  
 **代码**: [GitHub](https://github.com/Eyeline-Research/FlashDepth)  
 **领域**: 深度、法线与立体  
-**关键词**: 视频深度估计, 实时流式处理, 2K分辨率, Mamba循环网络, 混合模型
+**关键词**: 视频深度估计, 实时流式处理, 2K分辨率, Mamba循环网络, 混合模型  
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/](https://papernotes.org/ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution/)  
 
 ## 一句话总结
 

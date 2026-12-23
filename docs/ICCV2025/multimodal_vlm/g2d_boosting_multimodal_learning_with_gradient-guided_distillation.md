@@ -13,13 +13,17 @@ tags:
   - "多模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2D: Boosting Multimodal Learning with Gradient-Guided Distillation
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.21514](https://arxiv.org/abs/2506.21514)  
 **代码**: [GitHub](https://github.com/rakib062/G2D)  
 **领域**: 多模态VLM / 模态不平衡 / 知识蒸馏  
-**关键词**: modality imbalance, knowledge distillation, gradient modulation, sequential modality prioritization, multimodal fusion
+**关键词**: modality imbalance, knowledge distillation, gradient modulation, sequential modality prioritization, multimodal fusion  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/](https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/)  
 
 ## 一句话总结
 提出G2D（Gradient-Guided Distillation），通过融合单模态教师到多模态学生的特征蒸馏+logit蒸馏损失，并结合基于单模态教师置信度分数的Sequential Modality Prioritization（SMP）梯度调制策略，解决多模态学习中的模态不平衡问题，在CREMA-D上实现85.89%准确率、超越所有专注模态不平衡的SOTA方法。

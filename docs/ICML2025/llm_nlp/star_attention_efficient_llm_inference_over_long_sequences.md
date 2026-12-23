@@ -13,13 +13,17 @@ tags:
   - "KV缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Star Attention: Efficient LLM Inference over Long Sequences
 
 **会议**: ICML2025  
 **arXiv**: [2411.17116](https://arxiv.org/abs/2411.17116)  
 **代码**: [GitHub - Star-Attention](https://github.com/NVIDIA/Star-Attention)  
 **领域**: LLM/NLP  
-**关键词**: 长序列推理, 稀疏注意力, 分布式推理, Anchor Block, KV缓存
+**关键词**: 长序列推理, 稀疏注意力, 分布式推理, Anchor Block, KV缓存  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/](https://papernotes.org/ICML2025/llm_nlp/star_attention_efficient_llm_inference_over_long_sequences/)  
 
 ## 一句话总结
 提出Star Attention两阶段块稀疏注意力：第一阶段将上下文分块在多主机上局部注意力编码，第二阶段查询通过聚合全局注意力生成，无需微调即可兼容现有LLM，推理加速11倍且保持97-100%精度。

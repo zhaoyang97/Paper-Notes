@@ -7,6 +7,9 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Training from Random Initialization: Aligning Lottery Ticket Masks using Weight Symmetry
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: GitHub（公开）
 - **领域**: 其他
 - **关键词**: 彩票假说, 权重对称性, 置换匹配, 稀疏训练, 线性模式连通性
+- **网页版**: [https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/](https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/)
 
 ## 一句话总结
 从权重对称性角度解释彩票假说(LTH)掩码不能迁移到新初始化的原因，并提出通过置换匹配对齐LTH掩码与新初始化的优化盆地来实现稀疏训练。

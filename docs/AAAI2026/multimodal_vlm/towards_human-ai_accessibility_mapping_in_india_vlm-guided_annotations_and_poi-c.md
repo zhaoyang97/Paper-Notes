@@ -13,13 +13,17 @@ tags:
   - "人机协作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Human-AI Accessibility Mapping in India: VLM-Guided Annotations and POI-Centric Analysis in Chandigarh
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.09216](https://arxiv.org/abs/2602.09216)  
 **代码**: 无（基于Project Sidewalk平台的定制部署）  
 **领域**: 多模态VLM  
-**关键词**: 无障碍地图, VLM辅助标注, 人行道可达性, POI分析, 人机协作
+**关键词**: 无障碍地图, VLM辅助标注, 人行道可达性, POI分析, 人机协作  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/](https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/)  
 
 ## 一句话总结
 本文将Project Sidewalk无障碍标注平台适配到印度昌迪加尔，通过定制化界面标签、VLM驱动的任务指导（Gemini 2.5 Flash），以及以POI为中心的分析框架，在三个不同土地用途的区域中审计了约40公里人行道，识别出1,644处可改善的无障碍设施位置。

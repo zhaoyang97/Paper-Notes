@@ -13,13 +13,17 @@ tags:
   - "少步采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeanFlow Transformers with Representation Autoencoders
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MeanFlow_Transformers_with_Representation_Autoencoders_CVPR_2026_paper.html)  
 **代码**: https://github.com/sony/mf-rae  
 **领域**: 扩散模型 / 少步生成  
-**关键词**: MeanFlow, 表示自编码器, 流匹配蒸馏, 一致性中训练, 少步采样
+**关键词**: MeanFlow, 表示自编码器, 流匹配蒸馏, 一致性中训练, 少步采样  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/](https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/)  
 
 ## 一句话总结
 MeanFlow-RAE 把少步生成模型 MeanFlow 从传统 SD-VAE 潜空间搬到"表示自编码器（RAE）"的语义潜空间里训练，用一致性中训练（CMT）做轨迹感知初始化稳住梯度爆炸、用流匹配蒸馏（MFD）替代从零训练、再用有限差分省掉 JVP，最终在 ImageNet 256 上把单步生成 FID 从 vanilla MF 的 3.43 压到 2.03，同时采样 GFLOPS 降 38%、总训练成本降约 83%。

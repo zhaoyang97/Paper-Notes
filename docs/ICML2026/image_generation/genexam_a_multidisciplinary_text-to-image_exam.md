@@ -13,13 +13,17 @@ tags:
   - "GPT-Image-1.5"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenExam: A Multidisciplinary Text-to-Image Exam
 
 **会议**: ICML 2026  
 **arXiv**: [2509.14232](https://arxiv.org/abs/2509.14232)  
 **代码**: https://github.com/OpenGVLab/GenExam (有)  
 **领域**: 多模态 VLM / 评测基准 / 文本到图像生成  
-**关键词**: 多学科考试, 文本到图像评测, 评分点, MLLM-as-judge, GPT-Image-1.5
+**关键词**: 多学科考试, 文本到图像评测, 评分点, MLLM-as-judge, GPT-Image-1.5  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/](https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/)  
 
 ## 一句话总结
 GenExam 把"画图考试"作为衡量 T2I 模型推理-理解-生成综合能力的金标准，给 10 个学科、1000 道题各配上 ground-truth 图 + 细粒度评分点，结果连最强闭源模型 Nano Banana Pro 也只有 70.2% strict 分，多数开源 T2I/统一 MLLM 不到 3%。

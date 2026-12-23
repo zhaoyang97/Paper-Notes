@@ -13,6 +13,9 @@ tags:
   - "参数效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeSH: Memory-as-State-Highways for Recursive Transformers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/LivingFutureLab/MeSH](https://github.com/LivingFutureLab/MeSH)  
 **领域**: LLM 高效化 / 递归 Transformer 架构 / 参数高效预训练  
 **关键词**: 递归 Transformer、权重共享、记忆缓冲、动态路由、参数效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/](https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/)  
 
 ## 一句话总结
 本文诊断出递归 Transformer 落后于同算力非递归模型的两大病根——"无差别计算"和"信息过载"，提出 MeSH 方案：用一组显式记忆槽 + 逐步可学习读写路由器替换被过载的单一隐状态，让 1.4B 递归模型用少 33% 参数反超同规模 Vanilla Transformer。

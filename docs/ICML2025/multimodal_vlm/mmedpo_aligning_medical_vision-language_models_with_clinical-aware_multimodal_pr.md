@@ -13,13 +13,17 @@ tags:
   - "幻觉缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization
 
 **会议**: ICML 2025  
 **arXiv**: [2412.06141](https://arxiv.org/abs/2412.06141)  
 **代码**: [https://github.com/aiming-lab/MMedPO](https://github.com/aiming-lab/MMedPO)  
 **领域**: LLM对齐/RLHF  
-**关键词**: 医学VLM, 偏好优化, 临床相关性, 多模态对齐, 幻觉缓解
+**关键词**: 医学VLM, 偏好优化, 临床相关性, 多模态对齐, 幻觉缓解  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/](https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/)  
 
 ## 一句话总结
 本文提出 MMedPO，一种临床感知的多模态医学偏好优化方法，通过注入可信幻觉和局部病灶加噪构建多模态偏好数据，利用多个医学 LLM 协作评估临床相关性作为加权信号融入 DPO 训练，在 Med-VQA 和报告生成任务上分别平均提升 14.2% 和 51.7%。

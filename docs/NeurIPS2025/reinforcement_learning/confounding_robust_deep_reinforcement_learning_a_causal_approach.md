@@ -13,13 +13,17 @@ tags:
   - "Atari"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confounding Robust Deep Reinforcement Learning: A Causal Approach
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21110](https://arxiv.org/abs/2510.21110)  
 **代码**: 有（附补充材料含游戏视频）  
 **领域**: 强化学习 / 因果推理  
-**关键词**: confounded MDP, off-policy learning, partial identification, causal DQN, Atari
+**关键词**: confounded MDP, off-policy learning, partial identification, causal DQN, Atari  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/](https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/)  
 
 ## 一句话总结
 基于部分辨识（partial identification）理论扩展 DQN，提出 Causal DQN 从含有未观测混淆因子的离线数据中学习鲁棒策略——通过优化最坏情况下的价值函数下界来获得安全策略，在 12 个混淆 Atari 游戏中一致性地超越标准 DQN。

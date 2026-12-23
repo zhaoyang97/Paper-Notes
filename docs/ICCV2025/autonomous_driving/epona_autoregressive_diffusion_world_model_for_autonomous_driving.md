@@ -12,13 +12,17 @@ tags:
   - "视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Epona: Autoregressive Diffusion World Model for Autonomous Driving
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.24113](https://arxiv.org/abs/2506.24113)  
 **代码**: [https://github.com/Kevin-thu/Epona/](https://github.com/Kevin-thu/Epona/)  
 **领域**: 自动驾驶  
-**关键词**: 世界模型, autoregressive diffusion, trajectory planning, 视频生成, 自动驾驶
+**关键词**: 世界模型, autoregressive diffusion, trajectory planning, 视频生成, 自动驾驶  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/epona_autoregressive_diffusion_world_model_for_autonomous_driving/)  
 
 ## 一句话总结
 

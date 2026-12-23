@@ -13,13 +13,17 @@ tags:
   - "无真值评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriEquivBench: An Equivalence Score for Ground-Truth-Free Evaluation of Formally Verifiable Code
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tRRHVUwP2B](https://openreview.net/forum?id=tRRHVUwP2B)  
 **代码**: https://github.com/PunyGoood/VeriEquivBench  
 **领域**: 代码智能 / 形式化验证 / LLM 评测  
-**关键词**: 可验证代码生成, 形式化规约, 等价分数, Dafny, 无真值评测
+**关键词**: 可验证代码生成, 形式化规约, 等价分数, Dafny, 无真值评测  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/](https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/)  
 
 ## 一句话总结
 针对「可验证代码生成」评测被人工标注的真值规约卡住规模、还有错的问题，本文提出**等价分数（equivalence score）**——用 Dafny 验证器自动检查代码与规约的**双向蕴含**，从而无需真值就能判定规约质量；并据此构建了含 2,389 道复杂算法题的 VeriEquivBench，结果显示连 Claude-4-sonnet 在 pass@4 下都全军覆没。

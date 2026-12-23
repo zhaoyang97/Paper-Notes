@@ -13,13 +13,17 @@ tags:
   - "开源工具"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NameTag 3: A Tool and a Service for Multilingual/Multitagset NER
 
 **会议**: ACL 2025  
 **arXiv**: [2506.05949](https://arxiv.org/abs/2506.05949)  
 **代码**: [https://github.com/ufal/nametag3](https://github.com/ufal/nametag3)  
 **领域**: 多语言翻译  
-**关键词**: 命名实体识别, 多语言NER, 嵌套NER, 多标签集, 开源工具
+**关键词**: 命名实体识别, 多语言NER, 嵌套NER, 多标签集, 开源工具  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/](https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/)  
 
 ## 一句话总结
 本文介绍 NameTag 3，一个开源的多语言、多数据集、多标签集命名实体识别工具和云服务，基于微调的预训练语言模型，单个 355M 参数模型在 15 种语言的 21 个测试集上达到 SOTA，同时比 DeepSeek-R1 等 LLM 快 10,000 倍以上。

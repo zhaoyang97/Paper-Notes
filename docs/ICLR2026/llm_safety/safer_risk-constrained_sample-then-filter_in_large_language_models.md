@@ -13,6 +13,9 @@ tags:
   - "开放式问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFER: Risk-Constrained Sample-then-Filter in Large Language Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待公开  
 **领域**: LLM安全 / 可信风险控制  
 **关键词**: 风险约束生成, conformal prediction, 不确定性量化, 拒答机制, 开放式问答  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/)  
 
 ## 一句话总结
 SAFER 面向开放式 QA 中 LLM 可能采不到正确答案、候选答案又混有幻觉的问题，先用拒答感知的采样预算校准控制“候选集中没有可接受答案”的风险，再用 conformalized filtering 过滤高不确定答案，并在多个数据集和模型上验证两阶段误覆盖风险都能被用户给定阈值约束。

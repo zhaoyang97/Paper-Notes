@@ -14,13 +14,17 @@ tags:
   - "分数匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Regularisation in Diffusion Models: An Algorithm-Dependent Generalisation Analysis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lSqgESdPu](https://openreview.net/forum?id=3lSqgESdPu)  
 **代码**: 无（纯理论）  
 **领域**: 学习理论 / 扩散模型 / 泛化分析  
-**关键词**: 扩散模型, 隐式正则化, 算法稳定性, 泛化界, 分数匹配
+**关键词**: 扩散模型, 隐式正则化, 算法稳定性, 泛化界, 分数匹配  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/](https://papernotes.org/ICLR2026/learning_theory/implicit_regularisation_in_diffusion_models_an_algorithm-dependent_generalisatio/)  
 
 ## 一句话总结
 本文提出"分数稳定性"（score stability）这一**与算法相关**的泛化分析框架，把扩散模型对单个训练样本的敏感度直接转化为泛化间隙的上界，并用它在三处揭示了此前被忽视的隐式正则化来源——去噪目标本身、采样器的粗粒度离散、以及 SGD 的梯度噪声。

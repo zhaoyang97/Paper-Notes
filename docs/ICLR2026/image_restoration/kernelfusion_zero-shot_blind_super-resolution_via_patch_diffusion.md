@@ -14,6 +14,9 @@ tags:
   - "INR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KernelFusion: Zero-Shot Blind Super-Resolution via Patch Diffusion
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像恢复 / 盲超分辨率  
 **关键词**: 盲超分辨率, SR-kernel 估计, 零样本扩散, patch diffusion, 内部学习, INR  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/](https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/)  
 
 ## 一句话总结
 KernelFusion 只在单张 LR 图像上训练一个 patch-based 扩散模型，利用「跨尺度 patch 相似性最大化的核才是正确核」这一原理，在反向扩散过程中同时恢复任意（含非高斯）下采样核与对应 HR 图像，把盲超分推进到完全无训练分布假设的零样本范式。

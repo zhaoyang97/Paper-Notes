@@ -14,6 +14,9 @@ tags:
   - "AgentFL-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Helmsman: Autonomous Synthesis of Federated Learning Systems via Collaborative LLM Agents
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/haoyuan-l/Helmsman](https://github.com/haoyuan-l/Helmsman)  
 **领域**: LLM Agent / 多智能体系统 / 联邦学习自动化  
 **关键词**: 多智能体协作, 联邦学习, 自动化系统合成, 代码生成, human-in-the-loop, AgentFL-Bench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/](https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/)  
 
 ## 一句话总结
 Helmsman 用一套分工明确的多 LLM 智能体团队，把"我要在 15 台移动设备上部署一个抗数据异构的目标检测系统"这种高层自然语言需求，端到端自动合成为一份可运行、经仿真验证的完整联邦学习（FL）代码库。

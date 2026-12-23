@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 理解上下文连续学习中的泛化与遗忘
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28705](https://arxiv.org/abs/2605.28705)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 上下文学习, 连续学习, 遗忘, 任务干扰, Transformer 理论
+**关键词**: 上下文学习, 连续学习, 遗忘, 任务干扰, Transformer 理论  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/](https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/)  
 
 ## 一句话总结
 首次为上下文连续学习建立理论框架——揭示注意力机制在处理多任务序列时必然产生的系统偏差与任务干扰，导致泛化性能与任务记忆与任务顺序相关的衰减现象。

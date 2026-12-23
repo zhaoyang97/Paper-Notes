@@ -14,6 +14,9 @@ tags:
   - "单指标模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-dimensional limit theorems for SGD: Momentum and Adaptive Step-sizes
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 优化理论 / 高维随机优化  
 **关键词**: 高维标度极限, SGD 动量, 自适应步长, 梯度归一化, Spiked Tensor PCA, 单指标模型  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/](https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/)  
 
 ## 一句话总结
 本文把 Ben Arous 等人的"有效动力学"高维标度极限框架推广到带 Polyak 动量的 SGD（SGD-M）和带标量预条件的自适应步长 SGD，证明 SGD-M 在临界步长下会放大高维涨落、与在线 SGD 仅差一个时间重标定，而一个把梯度归一化为单位范数的简单预条件（SGD-U）反而能拓宽可收敛步长范围、把不动点推得更靠近总体最优。

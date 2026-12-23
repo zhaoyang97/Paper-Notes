@@ -13,13 +13,17 @@ tags:
   - "视觉信息增益"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26387](https://arxiv.org/abs/2606.26387)  
 **代码**: [https://xixiaouab.github.io/VIGIL/](https://xixiaouab.github.io/VIGIL/) (项目页)  
 **领域**: 多模态VLM / 对齐RLHF  
-**关键词**: 多模态幻觉, 视觉惰性, 反事实对齐, DPO, 视觉信息增益
+**关键词**: 多模态幻觉, 视觉惰性, 反事实对齐, DPO, 视觉信息增益  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/](https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/)  
 
 ## 一句话总结
 针对 MLLM「明明看到了正确视觉证据却被语言先验带偏」的视觉惰性问题，本文提出 VIGIL，把一个「屏蔽视觉注意力的反事实盲态」当作负锚点塞进 DPO 偏好优化，用几何约束显式拉大「看得见」与「看不见」两种状态下的对数似然差距，从而强迫模型的高置信度回答因果地锚定在像素上——仅用 25% 偏好数据就超过 SOTA，还意外涌现出空间定位能力。

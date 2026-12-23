@@ -14,6 +14,9 @@ tags:
   - "偏好对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GNN-as-Judge: Unleashing the Power of LLMs for Graph Learning with GNN Feedback
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/rux001/GNN-as-Judge](https://github.com/rux001/GNN-as-Judge)  
 **领域**: 图学习 / 文本属性图 / LLM-as-Predictor  
 **关键词**: 文本属性图、少样本半监督、伪标签、LLM 微调、GNN 反馈、偏好对齐  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/](https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/)  
 
 ## 一句话总结
 让带结构归纳偏置的 GNN 充当"裁判"，利用 LLM 与 GNN 预测的一致/不一致信号筛选可靠伪标签，再用"指令微调 + 偏好微调"的弱监督算法把伪标签知识蒸馏进 LLM，从而在标注极度稀缺的文本属性图上大幅提升节点分类性能。

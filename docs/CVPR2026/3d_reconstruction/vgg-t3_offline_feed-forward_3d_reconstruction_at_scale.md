@@ -13,6 +13,9 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGG-T3: Offline Feed-Forward 3D Reconstruction at Scale
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 重建与渲染  
 **关键词**: 3D重建, Test-Time Training, 线性复杂度, KV压缩, 视觉定位  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/](https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/)  
 
 ## 一句话总结
 

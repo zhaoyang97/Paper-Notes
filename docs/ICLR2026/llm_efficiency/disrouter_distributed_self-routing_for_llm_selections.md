@@ -13,6 +13,9 @@ tags:
   - "Cost-Performance Trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiSRouter: Distributed Self-Routing for LLM Selections
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 高效推理 / 查询路由（Query Routing）  
 **关键词**: LLM Routing, Model Selection, Self-Awareness, Distributed System, Cost-Performance Trade-off  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/](https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/)  
 
 ## 一句话总结
 DiSRouter 把传统的"中心化外部路由器"换成"让每个 LLM 自己判断要不要答"的分布式自路由范式：查询在一串按成本递增排列的 LLM agent 之间传递，每个 agent 凭自我认知决定是回答还是甩给下一个更强的模型，从而在性能与成本之间取得更优的效用（Utility）。

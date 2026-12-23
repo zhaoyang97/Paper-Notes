@@ -13,6 +13,9 @@ tags:
   - "摊销优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Optimal Transport Meets Multivariate Conformal Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（作者承诺接收后开源）  
 **领域**: 优化 / 最优传输 / 不确定性量化  
 **关键词**: 向量分位数回归, 神经最优传输, 多元共形预测, 输入凸神经网络, 摊销优化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/](https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/)  
 
 ## 一句话总结
 用**神经最优传输**学一个连续、循环单调的「向量分位数函数」（把参考分布搬运到条件分布），再把它诱导出的**多元秩**当作共形分数，构造出既有有限样本覆盖保证、又能自适应条件分布几何形状的多元预测区域。

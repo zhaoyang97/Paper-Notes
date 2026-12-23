@@ -14,13 +14,17 @@ tags:
   - "不可表达性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressiveness of State Space Models via Temporal Logics
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vg511oJScS](https://openreview.net/forum?id=Vg511oJScS)  
 **代码**: 无  
 **领域**: 学习理论 / 表达能力 / 状态空间模型  
-**关键词**: 状态空间模型, 线性时序逻辑, 表达能力下界, 算术精度, 不可表达性
+**关键词**: 状态空间模型, 线性时序逻辑, 表达能力下界, 算术精度, 不可表达性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/](https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/)  
 
 ## 一句话总结
 本文用有限迹上的纯过去线性时序逻辑（PLTLf）及其计数/模算子扩展，给不同门控机制（对角门控 S6、时不变 S4、混合门控）和不同算术精度（定宽 vs. 对数精度）的状态空间模型（SSM）刻画出一套表达能力下界层级，并证明了若干硬性不可表达结论（如定宽对角 SSM 无法识别 $(aa)^*$），同时把 SSM 与 Transformer 的已知逻辑刻画对齐起来。

@@ -13,13 +13,17 @@ tags:
   - "训练加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding a Diffusion Transformer with the Internal Dynamics of Itself
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.24176](https://arxiv.org/abs/2512.24176)  
 **代码**: [https://github.com/xy-chou/Internal-Guidance](https://github.com/xy-chou/Internal-Guidance) (项目页面)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 内部引导, 中间层监督, 扩散Transformer, 采样引导, 训练加速
+**关键词**: 内部引导, 中间层监督, 扩散Transformer, 采样引导, 训练加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/)  
 
 ## 一句话总结
 本文提出 Internal Guidance (IG)，通过在 Diffusion Transformer 的中间层添加辅助监督损失使其产生较弱的生成输出，然后在采样时外推中间层和深层输出的差异来实现类似 Autoguidance 的引导效果，无需额外采样步骤或外部模型训练，在 ImageNet 256×256 上将 LightningDiT-XL/1 的 FID 推至 1.34（无 CFG）和 1.19（+CFG），达到同期 SOTA。

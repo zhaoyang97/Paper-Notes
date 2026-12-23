@@ -12,13 +12,17 @@ tags:
   - "General-Purpose AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Incident Reporting Systems for Harms from General-Purpose AI
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.05914](https://arxiv.org/abs/2511.05914)  
 **代码**: 无  
 **领域**: AI 安全与治理  
-**关键词**: AI Incident Reporting, AI Governance, Safety-Critical Systems, Policy Design, General-Purpose AI
+**关键词**: AI Incident Reporting, AI Governance, Safety-Critical Systems, Policy Design, General-Purpose AI  
+**网页版**: [https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/](https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/)  
 
 ## 一句话总结
 通过文献综述和九个安全关键行业（核能、航空、医疗等）的案例研究，提出了 AI 事件报告系统制度设计的七维框架，为美国通用 AI 事件报告的政策设计提供系统性指导。

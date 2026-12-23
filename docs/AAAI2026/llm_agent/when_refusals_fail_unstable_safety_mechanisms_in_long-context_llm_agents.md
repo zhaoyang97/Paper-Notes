@@ -13,13 +13,17 @@ tags:
   - "AgentHarm"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Refusals Fail: Unstable Safety Mechanisms in Long-Context LLM Agents
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.02445](https://arxiv.org/abs/2512.02445)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: LLM安全, 长上下文, Agent安全, 拒绝机制, AgentHarm
+**关键词**: LLM安全, 长上下文, Agent安全, 拒绝机制, AgentHarm  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/](https://papernotes.org/AAAI2026/llm_agent/when_refusals_fail_unstable_safety_mechanisms_in_long-context_llm_agents/)  
 
 ## 一句话总结
 系统研究 LLM Agent 在长上下文填充下的安全行为变化：发现声称支持 1M-2M token 的模型在 100K token 时已出现 >50% 的性能崩溃，拒绝率以不可预测的方式波动（GPT-4.1-nano 从 5% 升至 40%，Grok 4 Fast 从 80% 降至 10%），揭示了长上下文 Agent 系统的严重安全隐患。

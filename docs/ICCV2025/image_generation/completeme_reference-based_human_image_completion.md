@@ -13,13 +13,17 @@ tags:
   - "Human Body"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompleteMe: Reference-based Human Image Completion
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.20042](https://arxiv.org/abs/2504.20042)  
 **代码**: 无  
 **领域**: Image Generation / Human Image Completion  
-**关键词**: Image Completion, Reference-based Inpainting, Dual U-Net, Attention Mechanism, Human Body
+**关键词**: Image Completion, Reference-based Inpainting, Dual U-Net, Attention Mechanism, Human Body  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/](https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/)  
 
 ## 一句话总结
 

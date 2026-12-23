@@ -13,13 +13,17 @@ tags:
   - "compressed sensing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Learning Attention with Queries
 
 **会议**: ICML 2026  
 **arXiv**: [2601.16873](https://arxiv.org/abs/2601.16873)  
 **代码**: 无  
 **领域**: 学习理论 / 模型抽取 / Transformer 可学习性  
-**关键词**: model stealing, value query, single-head attention, parameter recovery, compressed sensing
+**关键词**: model stealing, value query, single-head attention, parameter recovery, compressed sensing  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/](https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/)  
 
 ## 一句话总结
 作者证明单头 softmax attention 在 value-query 访问下可以惊人简洁地被精确恢复 —— 只需 $O(d^2)$ 次查询，比同等结构的 ReLU MLP 容易得多；当头维 $r\ll d$ 时还能借压缩感知降到 $O(rd)$，并把结论扩展到带噪 oracle、membership query 以及多头不可识别性。

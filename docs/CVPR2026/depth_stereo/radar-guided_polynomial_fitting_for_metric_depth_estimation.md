@@ -13,13 +13,17 @@ tags:
   - "单调性正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radar-Guided Polynomial Fitting for Metric Depth Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.17182](https://arxiv.org/abs/2503.17182)  
 **代码**: 无  
 **领域**: 深度、法线与立体  
-**关键词**: 雷达-相机深度估计, 度量深度, 多项式拟合, 单目深度先验, 单调性正则
+**关键词**: 雷达-相机深度估计, 度量深度, 多项式拟合, 单目深度先验, 单调性正则  
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/)  
 
 ## 一句话总结
 POLAR 把"用稀疏雷达点把无尺度的单目深度（MDE）变成度量深度"这件事重新表述成一个**多项式拟合**问题——用雷达特征预测一组多项式系数，对 MDE 深度做非均匀的逐深度修正（而非传统的全局 scale-and-shift 仿射），在三个数据集上平均把 MAE/RMSE 降了 24.9%/33.2%，同时还做到了实时（40 fps）和最低算力。

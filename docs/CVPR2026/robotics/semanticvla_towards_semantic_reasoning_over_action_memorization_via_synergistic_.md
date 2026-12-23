@@ -13,13 +13,17 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemanticVLA: Towards Semantic Reasoning over Action Memorization via Synergistic Explicit Trace and Latent Action Planning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SemanticVLA_Towards_Semantic_Reasoning_over_Action_Memorization_via_Synergistic_Explicit_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 具身智能 / VLA  
-**关键词**: 视觉-语言-动作, 显式轨迹推理, 隐式动作 token, VQ-VAE, 流匹配
+**关键词**: 视觉-语言-动作, 显式轨迹推理, 隐式动作 token, VQ-VAE, 流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/](https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/)  
 
 ## 一句话总结
 SemanticVLA 用「显式轨迹推理 + 隐式动作 token」双路设计，把 VLM 原生的空间 grounding 能力真正用起来去做机器人操作，在 LIBERO 上拿到 97.0% 成功率、SimplerEnv WidowX 上 65.1%，并且在指令改写、长程与推理密集任务上比基线稳得多。

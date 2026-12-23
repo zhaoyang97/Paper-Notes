@@ -13,6 +13,9 @@ tags:
   - "多 LLM 集成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-LLM Adaptive Conformal Inference for Reliable LLM Responses
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MLAI-Yonsei/MACI](https://github.com/MLAI-Yonsei/MACI)  
 **领域**: LLM 评估 / 事实性保证 / 共形推断（Conformal Inference）  
 **关键词**: 共形推断, 事实性过滤, 组条件覆盖, 保留率, 多 LLM 集成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/](https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/)  
 
 ## 一句话总结
 把 LLM 事实性建模成「逐 claim 分数的累积乘积」，用组条件共形校准给出分布无关的覆盖保证，再用多 LLM 集成把事实性分数估得更准，从而在严格控制错误率的同时保留尽可能多的真实信息。

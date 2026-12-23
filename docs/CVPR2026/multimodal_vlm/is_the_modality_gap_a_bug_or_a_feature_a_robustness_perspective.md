@@ -13,13 +13,17 @@ tags:
   - "后处理对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is the Modality Gap a Bug or a Feature? A Robustness Perspective
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chowers_Is_the_Modality_Gap_a_Bug_or_a_Feature_A_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 模态间隙, 对比学习, 鲁棒性, CLIP, 后处理对齐
+**关键词**: 模态间隙, 对比学习, 鲁棒性, CLIP, 后处理对齐  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/](https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/)  
 
 ## 一句话总结
 本文从理论上证明：CLIP 等多模态对比模型出现的"模态间隙"（图像与文本被全局分隔）是初始化 + 对比损失共同造成的、与下游性能正交但与鲁棒性单调负相关的现象，因此可以用一个**无需重训**的后处理算法把一个模态沿间隙向量平移到另一模态，从而在**不损失干净精度**的前提下显著提升对噪声的鲁棒性。

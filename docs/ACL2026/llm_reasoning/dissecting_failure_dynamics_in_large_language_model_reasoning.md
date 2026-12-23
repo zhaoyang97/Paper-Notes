@@ -13,13 +13,17 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting Failure Dynamics in Large Language Model Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2604.14528](https://arxiv.org/abs/2604.14528)  
 **代码**: [GitHub](https://github.com/ZHUWEI-hub/GUARD)  
 **领域**: LLM推理 / 推理时计算  
-**关键词**: 推理失败分析, 熵信号, 失败早发性, 认知螺旋, 推理时干预
+**关键词**: 推理失败分析, 熵信号, 失败早发性, 认知螺旋, 推理时干预  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/](https://papernotes.org/ACL2026/llm_reasoning/dissecting_failure_dynamics_in_large_language_model_reasoning/)  
 
 ## 一句话总结
 通过分析 LLM 推理轨迹，发现错误集中在早期的少数关键转折点，错误发生后模型进入"认知螺旋"——局部连贯但全局错误地不断延伸；基于此提出 GUARD 框架，在熵信号检测到的高风险转折点处进行短距分支修复。

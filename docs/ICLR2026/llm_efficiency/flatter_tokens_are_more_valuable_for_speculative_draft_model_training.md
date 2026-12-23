@@ -14,6 +14,9 @@ tags:
   - "EAGLE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatter Tokens are More Valuable for Speculative Draft Model Training
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/fjm9933/Flatness](https://github.com/fjm9933/Flatness)  
 **领域**: LLM 推理加速 / 投机解码 / 数据高效训练  
 **关键词**: Speculative Decoding, Draft Model, Knowledge Distillation, Data Selection, Flatness, EAGLE  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/](https://papernotes.org/ICLR2026/llm_efficiency/flatter_tokens_are_more_valuable_for_speculative_draft_model_training/)  
 
 ## 一句话总结
 本文从数据中心视角发现：训练投机解码 draft model 时，目标模型预测分布更"平坦"（接近均匀）的 token 价值更高，据此提出仅依赖目标模型、可离线计算的 flatness 指标与 SFDD 数据蒸馏方法，用 50% 数据换来 2× 以上训练加速且推理加速损失不到 4%。

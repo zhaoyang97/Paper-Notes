@@ -13,13 +13,17 @@ tags:
   - "多模态查询"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CountVid: Open-World Object Counting in Videos
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.15368](https://arxiv.org/abs/2506.15368)  
 **代码**: 有（论文公开）  
 **领域**: 医学图像  
-**关键词**: 开放世界计数, 视频计数, 追踪, 视频分割, 多模态查询
+**关键词**: 开放世界计数, 视频计数, 追踪, 视频分割, 多模态查询  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/](https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/)  
 
 ## 一句话总结
 提出 CountVid 模型和 VideoCount 数据集，首次系统研究开放世界视频物体计数任务——给定文本或图像描述指定目标物体，枚举视频中所有独特实例，通过组合图像计数模型和可提示视频分割追踪模型解决遮挡、重复出现等挑战，在包含 TAO、MOT20、企鹅群和 X 射线金属结晶等多样化场景上显著优于多种强基线。

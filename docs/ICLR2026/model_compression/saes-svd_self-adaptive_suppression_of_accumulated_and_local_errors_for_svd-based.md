@@ -13,12 +13,16 @@ tags:
   - "LLM压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAES-SVD: Self-Adaptive Suppression of Accumulated and Local Errors for SVD-based LLM Compression
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KMAYsQO8pU](https://openreview.net/forum?id=KMAYsQO8pU)  
 **领域**: 模型压缩  
-**关键词**: SVD低秩压缩, 累积误差, 闭式解, 自适应权重, LLM压缩
+**关键词**: SVD低秩压缩, 累积误差, 闭式解, 自适应权重, LLM压缩  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/](https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/)  
 
 ## 一句话总结
 SAES-SVD 在逐层 SVD 低秩压缩的目标里显式加入"对齐全精度参考输出"的累积误差补偿项，推出只依赖二阶激活统计量的闭式解，并自适应地为每层挑选最优补偿权重，让压缩后模型的逐层输出始终贴近全精度基线——在 LLaMA-7B 0.2 压缩率下把平均精度跌幅从 >0.05 压到 0.02 左右，且无需微调或混合秩分配。

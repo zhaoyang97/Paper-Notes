@@ -13,13 +13,17 @@ tags:
   - "VLN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASAR: Towards Spatio-temporal Reasoning with Latent Cognitive Map
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_LASAR_Towards_Spatio-temporal_Reasoning_with_Latent_Cognitive_Map_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 具身智能  
-**关键词**: 具身导航, 认知地图, 时空推理, 对比学习, VLN
+**关键词**: 具身导航, 认知地图, 时空推理, 对比学习, VLN  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/](https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/)  
 
 ## 一句话总结
 LASAR 给具身智能体配了一套"双记忆"系统——逐帧的情景记忆 + 一张可查询的隐式认知地图，再用对比目标 ST-CRL 把地图"雕刻"成能编码拓扑/距离/方位关系的高层空间表征，从而在导航（VLN-CE）与零样本空间推理（VSI-Bench）上同时涨点 2%–3.5%。

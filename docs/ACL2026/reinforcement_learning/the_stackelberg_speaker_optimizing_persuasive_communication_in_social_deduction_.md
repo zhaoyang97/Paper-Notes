@@ -13,13 +13,17 @@ tags:
   - "LLM智能体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Stackelberg Speaker: Optimizing Persuasive Communication in Social Deduction Games
 
 **会议**: ACL 2026  
 **arXiv**: [2510.09087](https://arxiv.org/abs/2510.09087)  
 **代码**: [https://3dagentworld.github.io/leader_follower](https://3dagentworld.github.io/leader_follower)  
 **领域**: 强化学习 / 社交推理游戏  
-**关键词**: 说服性通信, 社交推理游戏, Stackelberg博弈, GRPO, LLM智能体
+**关键词**: 说服性通信, 社交推理游戏, Stackelberg博弈, GRPO, LLM智能体  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/](https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/)  
 
 ## 一句话总结
 

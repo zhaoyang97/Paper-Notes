@@ -13,13 +13,17 @@ tags:
   - "计算图改写"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Full Efficiency of Token Filtering in Large Language Model Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eshXwEnENV](https://openreview.net/forum?id=eshXwEnENV)  
 **代码**: 待确认（论文称已封装为 `centrifuge.ops.backward_filter` 一行 API）  
 **领域**: LLM效率 / 训练系统 / 算法系统协同设计  
-**关键词**: Token Filtering, 反向稀疏, FlashAttention, 维度规约 GEMM, 计算图改写
+**关键词**: Token Filtering, 反向稀疏, FlashAttention, 维度规约 GEMM, 计算图改写  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/](https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/)  
 
 ## 一句话总结
 针对「token filtering 能提升模型效果却几乎没省训练时间」这个怪现象，本文提出 CENTRIFUGE：在注意力反向核里进一步过滤被丢弃 token 的激活，把稀疏从输出层一路传播到所有前层；再用「维度规约的稠密 GEMM」替代低效的稀疏 GEMM，让 30%~50% 这种「不上不下」的稀疏度也能真正提速——过滤 50% token 时反向加速最高 49.9%、端到端最高 34.7%，且完整保留了 token filtering 带来的精度收益（最高 +26.6%）。

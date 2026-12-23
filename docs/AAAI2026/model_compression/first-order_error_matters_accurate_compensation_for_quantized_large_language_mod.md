@@ -13,13 +13,17 @@ tags:
   - "权重量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First-Order Error Matters: Accurate Compensation for Quantized Large Language Models
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.11017](https://arxiv.org/abs/2507.11017)  
 **代码**: [https://github.com/Xingyu-Zheng/FOEM](https://github.com/Xingyu-Zheng/FOEM)  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 大语言模型, 一阶误差补偿, GPTQ, 权重量化
+**关键词**: 后训练量化, 大语言模型, 一阶误差补偿, GPTQ, 权重量化  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/](https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/)  
 
 ## 一句话总结
 

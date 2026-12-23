@@ -13,6 +13,9 @@ tags:
   - "少样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPFlow: Gaussian Prototype Probability Flow for Unsupervised Multi-Modal Anomaly Detection
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态异常检测（工业质检）  
 **关键词**: 多模态异常检测, 高斯原型, 后验均值流, 各向异性收缩, 少样本  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/](https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/)  
 
 ## 一句话总结
 GPFlow 用一组可学习的高斯原型（均值+对角协方差+混合权重）建模"正常"的连续分布，再用一个有解析解的"后验均值路径（PMP）路由器"把输入特征朝高斯混合的后验均值迭代收缩——天然实现"协方差感知的信息瓶颈"，在仅 5/10/50 张正常样本的少样本工业多模态（RGB+3D）异常检测上显著超过 FIND 等 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2V-CoT: Cross-Modal Transfer of Chain-of-Thought Reasoning via Latent Intervention
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.17910](https://arxiv.org/abs/2511.17910)  
 **代码**: 无  
 **领域**: 多模态VLM / 推理增强  
-**关键词**: CoT推理迁移, 激活工程, 频域分析, LLM到VLM, training-free
+**关键词**: CoT推理迁移, 激活工程, 频域分析, LLM到VLM, training-free  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/](https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/)  
 
 ## 一句话总结
 通过 LAT 分析发现 LLM 和 VLM 的低频 CoT 方向表示具有相似分布，提出 L2V-CoT：从 LLM 提取 CoT 方向表示 → 低通滤波 → 频域重采样匹配维度 → 注入 VLM 隐藏层，training-free 地将 LLM 的推理能力迁移到 VLM，平均提升 3.7%，最高 8.6%。

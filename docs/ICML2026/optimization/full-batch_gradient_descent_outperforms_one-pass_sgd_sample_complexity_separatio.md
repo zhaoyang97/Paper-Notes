@@ -13,13 +13,17 @@ tags:
   - "BBP 相变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-Batch Gradient Descent Outperforms One-Pass SGD: Sample Complexity Separation in Single-Index Learning
 
 **会议**: ICML2026  
 **arXiv**: [2602.02431](https://arxiv.org/abs/2602.02431)  
 **代码**: 待确认  
 **领域**: 学习理论 / 优化  
-**关键词**: 单指标模型, 样本复杂度, 全批量梯度下降, 相位恢复, BBP 相变
+**关键词**: 单指标模型, 样本复杂度, 全批量梯度下降, 相位恢复, BBP 相变  
+**网页版**: [https://papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/](https://papernotes.org/ICML2026/optimization/full-batch_gradient_descent_outperforms_one-pass_sgd_sample_complexity_separatio/)  
 
 ## 一句话总结
 本文在二次激活的高斯单指标模型里严格证明：朴素二次激活下"重复使用全部数据"的全批量梯度下降并不比一遍式 SGD 更省样本（都要 $n\gtrsim d\log d$），但只要把激活**截断**一下，全批量 GD 就能在 $n\gtrsim d$（线性样本量）下实现弱恢复甚至强恢复，从而与仍需 $d\log d$ 的一遍式 SGD 拉开一个 $\log d$ 的样本复杂度差距。

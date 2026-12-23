@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientFlow: Efficient Equivariant Flow Policy Learning for Embodied AI
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.02020](https://arxiv.org/abs/2512.02020)  
 **代码**: [GitHub](https://github.com/chang-jl/EfficientFlow)  
 **领域**: 图像生成/具身AI  
-**关键词**: Flow Matching, 等变性, 策略学习, 加速正则化, 机器人操作
+**关键词**: Flow Matching, 等变性, 策略学习, 加速正则化, 机器人操作  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/](https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/)  
 
 ## 一句话总结
 提出 EfficientFlow，将等变性引入 Flow Matching 策略学习框架，理论证明各向同性先验+等变速度网络保证动作分布等变，并提出 Flow Acceleration Upper Bound (FABO) 正则化加速采样，在 MimicGen 12 个任务上实现比 EquiDiff 快 20-56 倍的推理速度且性能更优。

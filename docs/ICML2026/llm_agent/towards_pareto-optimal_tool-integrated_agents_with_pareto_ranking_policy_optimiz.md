@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ICML2026_ParetoPO  
 **领域**: Agent / 多目标强化学习  
 **关键词**: 工具集成 Agent, 多目标 RL, Pareto 占优, 超体积, GRPO  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/](https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/)  
 
 ## 一句话总结
 ParetoPO 把"工具使用 Agent 的对齐"显式建成一个多目标 RL 问题（准确率 vs 工具调用效率），用两阶段训练——先用超体积引导的动态标量化做全局探索、再用 Pareto 占优排序算优势做局部精修——在数学推理和多跳 QA 上同时拿到更高准确率和更少工具调用。

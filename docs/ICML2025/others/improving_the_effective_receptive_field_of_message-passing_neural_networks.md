@@ -12,13 +12,17 @@ tags:
   - "Graph Coarsening"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Effective Receptive Field of Message-Passing Neural Networks
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23185](https://arxiv.org/abs/2505.23185)  
 **代码**: [https://github.com/BGU-CS-VIL/IM-MPNN](https://github.com/BGU-CS-VIL/IM-MPNN)  
 **领域**: LLM评测  
-**关键词**: MPNN, Over-squashing, Effective Receptive Field, Multiscale, Graph Coarsening
+**关键词**: MPNN, Over-squashing, Effective Receptive Field, Multiscale, Graph Coarsening  
+**网页版**: [https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/](https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/)  
 
 ## 一句话总结
 本文形式化了 MPNN 中有效感受野（ERF）的概念，证明节点贡献随距离指数衰减（二项式分布），并提出 IM-MPNN 架构通过多尺度图粗化和跨尺度信息交织来扩展 ERF，在 LRGB 等长程依赖基准上显著提升。

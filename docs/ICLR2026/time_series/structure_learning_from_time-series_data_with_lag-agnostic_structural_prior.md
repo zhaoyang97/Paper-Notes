@@ -13,13 +13,17 @@ tags:
   - "DYNOTEARS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure Learning from Time-Series Data with Lag-Agnostic Structural Prior
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdJsB0J4Ic](https://openreview.net/forum?id=kdJsB0J4Ic)  
 **代码**: 无  
 **领域**: 时间序列结构学习 / 动态因果发现  
-**关键词**: 滞后无关先验, 时间序列因果发现, 结构学习, 连续优化, DYNOTEARS
+**关键词**: 滞后无关先验, 时间序列因果发现, 结构学习, 连续优化, DYNOTEARS  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/](https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/)  
 
 ## 一句话总结
 

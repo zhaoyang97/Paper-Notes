@@ -13,13 +13,17 @@ tags:
   - "渐进语义注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferable and Stealthy Adversarial Attacks on Large Vision-Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=liQueBuFXi](https://openreview.net/forum?id=liQueBuFXi)  
 **代码**: 待发布  
 **领域**: 多模态大模型安全 / LVLM 对抗攻击  
-**关键词**: 大视觉语言模型安全, 黑盒迁移攻击, 隐蔽对抗样本, 扩散模型, 渐进语义注入
+**关键词**: 大视觉语言模型安全, 黑盒迁移攻击, 隐蔽对抗样本, 扩散模型, 渐进语义注入  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/](https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/)  
 
 ## 一句话总结
 

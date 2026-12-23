@@ -13,13 +13,17 @@ tags:
   - "无监督匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RINO: Rotation-Invariant Non-Rigid Correspondences
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RINO_Rotation-Invariant_Non-Rigid_Correspondences_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 非刚性形状对应, 旋转不变, 向量神经元, 复函数图, 无监督匹配
+**关键词**: 非刚性形状对应, 旋转不变, 向量神经元, 复函数图, 无监督匹配  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/](https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/)  
 
 ## 一句话总结
 RINO 用向量神经元（vector neuron）把 DiffusionNet 改造成端到端 SO(3)-不变的点特征提取器 RINONet，再把它和"只编码保向映射"的复函数图（CFMaps）以及一套耦合无监督损失结合，直接从原始 xyz 坐标学非刚性形状对应，无需预对齐、无需手工描述子，在任意姿态/非等距/部分/非流形/噪声等硬场景全面刷新 SOTA。

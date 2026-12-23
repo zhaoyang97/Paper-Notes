@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talking Points: Describing and Localizing Pixels
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FcGQVshxMP](https://openreview.net/forum?id=FcGQVshxMP)  
 **代码**: https://matanr.github.io/Talking Points  
 **领域**: 多模态VLM / 像素级视觉语言定位  
-**关键词**: 像素级 grounding、关键点描述、VLM、点定位、GRPO
+**关键词**: 像素级 grounding、关键点描述、VLM、点定位、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/](https://papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/)  
 
 ## 一句话总结
 这篇论文提出 TalkingPoints，用 Point Descriptor 把图像中的单个像素/关键点描述成粗到细的自然语言，再用 Point Localizer 从描述回归像素坐标，并通过定位准确率来训练和评价“一个点有没有被说清楚”。

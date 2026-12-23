@@ -13,12 +13,16 @@ tags:
   - "困惑度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Linguistic Acceptability Judgments of Autoregressive Language Models
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 语言可接受性, 自回归语言模型, 语法判断, 语言学评估, 困惑度
+**关键词**: 语言可接受性, 自回归语言模型, 语法判断, 语言学评估, 困惑度  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/](https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/)  
 
 ## 一句话总结
 本文比较了多种自回归语言模型（GPT系列、Llama系列等）在语言可接受性判断任务上的表现，通过系统实验揭示了模型规模、训练数据和架构对语法判断能力的影响，并探讨了模型的语法知识是否与人类语言直觉一致。

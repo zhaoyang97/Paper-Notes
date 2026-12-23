@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What's Wrong: A Trajectory-Guided Approach to Caption Error Detection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=73FGjnKu1P](https://openreview.net/forum?id=73FGjnKu1P)  
 **代码**: https://github.com/mazumder-lab/TRACED  
 **领域**: 多模态VLM / 数据清洗 / 图文对齐  
-**关键词**: 字幕错误检测, 图文对齐, 轨迹特征, 数据清洗, 可解释性
+**关键词**: 字幕错误检测, 图文对齐, 轨迹特征, 数据清洗, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/](https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/)  
 
 ## 一句话总结
 这篇论文提出 TRACED：不再用"一张图文对一个相似度分"判断字幕是否有误，而是反复编辑字幕去最大化图文对齐分、生成一条"字幕轨迹"，用轨迹的改进幅度与语义变化作为特征训练分类器；在 MS COCO / Flickr30k / MM-IMDb 上把多种现有检测器的准确率最高提升约 2.8%，还能定位出错的具体词、并把这些线索喂给 VLM 把纠错后字幕的对齐分再提升最高 14.5%。

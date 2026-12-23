@@ -13,13 +13,17 @@ tags:
   - "monotone transport map"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Identifiability via Dynamic Optimal Transport
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08294](https://arxiv.org/abs/2510.08294)  
 **代码**: 待确认  
 **领域**: 因果推断 / 生成模型 / 最优传输  
-**关键词**: counterfactual identification, optimal transport, flow matching, structural causal model, monotone transport map
+**关键词**: counterfactual identification, optimal transport, flow matching, structural causal model, monotone transport map  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/](https://papernotes.org/NeurIPS2025/image_generation/counterfactual_identifiability_via_dynamic_optimal_transport/)  
 
 ## 一句话总结
 利用动态最优传输 (dynamic OT) 理论，首次解决了高维多变量 Markovian SCM 中反事实的可辨识性问题——证明 OT flow 机制产生唯一的单调保序反事实传输映射，并扩展至非 Markovian 设置（IV/BC/FC 准则）。

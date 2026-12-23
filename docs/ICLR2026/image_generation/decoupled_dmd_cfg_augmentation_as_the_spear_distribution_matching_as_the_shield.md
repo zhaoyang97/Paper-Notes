@@ -13,13 +13,17 @@ tags:
   - "分布匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled DMD: CFG Augmentation as the Spear, Distribution Matching as the Shield
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jBztvOiCKE](https://openreview.net/forum?id=jBztvOiCKE)  
 **代码**: https://github.com/Tongyi-MAI/Z-Image  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: 扩散蒸馏, DMD, CFG, 少步生成, 分布匹配
+**关键词**: 扩散蒸馏, DMD, CFG, 少步生成, 分布匹配  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/](https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/)  
 
 ## 一句话总结
 作者把广泛使用的 DMD 蒸馏目标做了一次严格的梯度分解，发现真正把多步扩散模型压成少步生成器的「引擎」其实不是分布匹配，而是一个长期被忽视的 CFG Augmentation 项；分布匹配只是个稳定训练的「正则」——基于这个「矛/盾」分工，他们提出对两项使用解耦的再加噪 schedule（d-DMD），在 SDXL / Lumina / 6B 大模型上都拿到一致涨点。

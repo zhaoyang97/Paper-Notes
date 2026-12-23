@@ -13,6 +13,9 @@ tags:
   - "质心排序"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Compact Object-centric REpresentations as a New Paradigm for Token Merging in LVLMs
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jingyulei/CORE  
 **领域**: 模型压缩  
 **关键词**: 视觉token压缩, 对象中心表示, LVLM加速, token合并, 质心排序  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/](https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/)  
 
 ## 一句话总结
 CORE 把 LVLM 的视觉 token 压缩从"按特征相似度逐个合并"换成"按物体合并"——用一个内置分割头给每个物体生成掩码，再把同一物体内的 token 加权平均成一个紧凑 token，配合质心排序保留空间次序；在六个基准上拿到固定率压缩 SOTA，极端压缩下仅保留 2.2% token 仍能维持基线 97.4% 性能。

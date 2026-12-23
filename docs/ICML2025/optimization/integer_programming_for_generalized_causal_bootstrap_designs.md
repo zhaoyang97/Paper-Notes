@@ -14,13 +14,17 @@ tags:
   - "有限总体推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integer Programming for Generalized Causal Bootstrap Designs
 
 **会议**: ICML2025  
 **arXiv**: [2410.21464](https://arxiv.org/abs/2410.21464)  
 **代码**: 未公开（文中提及开源求解器）  
 **领域**: 优化 / 因果推断 / 实验设计  
-**关键词**: 因果 bootstrap, 整数规划, 设计不确定性, 方差上界, 最不利 copula, 有限总体推断
+**关键词**: 因果 bootstrap, 整数规划, 设计不确定性, 方差上界, 最不利 copula, 有限总体推断  
+**网页版**: [https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/](https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/)  
 
 ## 一句话总结
 

@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-VPT: Semantic-Guided Visual Prompt Tuning for Vision Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.23694](https://arxiv.org/abs/2505.23694)  
 **代码**: [https://github.com/Noahsark/DA-VPT](https://github.com/Noahsark/DA-VPT)  
 **领域**: 图像分割  
-**关键词**: 视觉提示微调, 参数高效微调, 度量学习, Vision Transformer, 语义分割
+**关键词**: 视觉提示微调, 参数高效微调, 度量学习, Vision Transformer, 语义分割  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/](https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/)  
 
 ## 一句话总结
 DA-VPT 提出了一种分布感知的视觉提示微调框架，通过在 ViT 深层利用度量学习构建 prompt 与视觉 token/CLS token 之间的语义度量空间，引导 prompt 作为"语义桥梁"传递图像 patch 的类特异性信息到 CLS token，在 24 个识别任务和 2 个分割任务上以极少参数显著超越标准 VPT。

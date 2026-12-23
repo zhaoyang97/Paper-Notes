@@ -13,13 +13,17 @@ tags:
   - "文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskFocus: Focusing Policy Optimization on Critical Steps for Masked Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MaskFocus_Focusing_Policy_Optimization_on_Critical_Steps_for_Masked_Image_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code is available at here"，具体仓库地址待确认 ⚠️）  
 **领域**: 图像生成 / 掩码生成模型 / 强化学习  
-**关键词**: 掩码生成模型, GRPO, 关键步选择, 动态路由采样, 文生图
+**关键词**: 掩码生成模型, GRPO, 关键步选择, 动态路由采样, 文生图  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/](https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/)  
 
 ## 一句话总结
 MaskFocus 给掩码生成模型（MGM）设计了一套强化学习后训练框架：先用「中间图嵌入与最终图嵌入的余弦相似度变化」识别出对成像最关键的少数采样步，只在这些步上做策略优化以省掉整轨迹估计的高成本；再用「基于熵的动态路由采样」分流高/低熵样本平衡探索与利用，最终把开源 MGM Meissonic 的 GenEval 从 0.54 推到 0.76，多项指标逼近 FLUX。

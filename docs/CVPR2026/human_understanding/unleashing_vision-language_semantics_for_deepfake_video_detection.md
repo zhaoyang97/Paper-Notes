@@ -13,13 +13,17 @@ tags:
   - "身份感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Vision-Language Semantics for Deepfake Video Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24454](https://arxiv.org/abs/2603.24454)  
 **代码**: [https://github.com/mala-lab/VLAForge](https://github.com/mala-lab/VLAForge)  
 **领域**: 人脸理解 / 深度伪造检测  
-**关键词**: 深度伪造检测, 视觉语言对齐, CLIP, 注意力模块, 身份感知
+**关键词**: 深度伪造检测, 视觉语言对齐, CLIP, 注意力模块, 身份感知  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/](https://papernotes.org/CVPR2026/human_understanding/unleashing_vision-language_semantics_for_deepfake_video_detection/)  
 
 ## 一句话总结
 

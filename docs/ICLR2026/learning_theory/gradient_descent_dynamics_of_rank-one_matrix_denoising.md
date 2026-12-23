@@ -15,6 +15,9 @@ tags:
   - "闭式解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent Dynamics of Rank-One Matrix Denoising
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: learning theory / high-dimensional statistics  
 **关键词**: 矩阵去噪, 梯度下降动力学, 随机矩阵理论, BBP 相变, spiked model, 闭式解  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/](https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/)  
 
 ## 一句话总结
 本文用大维随机矩阵理论给出**矩形（Wishart）rank-one 矩阵去噪问题中梯度下降学习轨迹的闭式确定性逼近**，证明了估计与真值内积过程的几乎必然收敛，并揭示其大时间极限对应一个带符号的 BBP 相变。

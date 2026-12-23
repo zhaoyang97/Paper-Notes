@@ -13,13 +13,17 @@ tags:
   - "Adapter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCA: Unified Covariate Adaptation for Time Series Foundation Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I8q4MZb4OP](https://openreview.net/forum?id=I8q4MZb4OP)  
 **代码**: https://github.com/hanlu-nju/UniCA  
 **领域**: 时间序列基础模型 / 协变量适配  
-**关键词**: [时间序列基础模型, 协变量适配, 异构协变量, 多模态预测, Adapter]
+**关键词**: [时间序列基础模型, 协变量适配, 异构协变量, 多模态预测, Adapter]  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/](https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/)  
 
 ## 一句话总结
 UniCA 把类别、图像、文本等异构协变量先映射成统一的“隐式时间序列”表示，再用前融合与后融合注意力模块接入冻结的时间序列基础模型，在不破坏预训练泛化能力的前提下提升协变量感知预测效果。

@@ -13,13 +13,17 @@ tags:
   - "API工作流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolGrad: Efficient Tool-use Dataset Generation with Textual "Gradients"
 
 **会议**: ACL2026  
 **arXiv**: [2508.04086](https://arxiv.org/abs/2508.04086)  
 **代码**: https://github.com/zhongyi-zhou/toolgrad  
 **领域**: LLM Agent / 工具使用数据生成  
-**关键词**: 工具调用, 合成数据, 文本梯度, answer-first, API工作流
+**关键词**: 工具调用, 合成数据, 文本梯度, answer-first, API工作流  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/](https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/)  
 
 ## 一句话总结
 ToolGrad 把工具使用数据生成从“先写用户问题、再用 DFS 找工具链”反过来做成“先生成可执行成功的工具链、再反推用户问题”，并用类似 textual gradients 的 API 选择循环构造 ToolGrad-500，使数据生成 pass rate 达到 99.8%，训练出的 Gemma-3 小模型还能超过多种闭源强模型的单轮工具调用表现。

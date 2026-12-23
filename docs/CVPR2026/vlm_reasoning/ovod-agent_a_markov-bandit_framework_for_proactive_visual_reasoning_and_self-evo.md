@@ -13,13 +13,17 @@ tags:
   - "自演化奖励模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVOD-Agent: A Markov-Bandit Framework for Proactive Visual Reasoning and Self-Evolving Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_OVOD-Agent_A_Markov-Bandit_Framework_for_Proactive_Visual_Reasoning_and_Self-Evolving_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 开放词表检测  
-**关键词**: 开放词表检测, 视觉链式推理, 弱马尔可夫决策过程, Bandit探索, 自演化奖励模型
+**关键词**: 开放词表检测, 视觉链式推理, 弱马尔可夫决策过程, Bandit探索, 自演化奖励模型  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/](https://papernotes.org/CVPR2026/vlm_reasoning/ovod-agent_a_markov-bandit_framework_for_proactive_visual_reasoning_and_self-evo/)  
 
 ## 一句话总结
 把开放词表目标检测（OVOD）从"文本与区域的一次性静态匹配"改造成一个**无大模型依赖**的主动视觉推理过程：用八态弱马尔可夫决策过程（w-MDP）刻画视觉状态转移，用 UCB Bandit 在不确定区域采样推理轨迹，再用 Markov 转移统计联合训练一个轻量奖励-策略模型（RM）形成自演化闭环，在 COCO / LVIS 上稳定提升稀有类检测且推理开销极小。

@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/surgcot_advancing_spatiotemporal_reasoning_in_surgical_videos_through_a_chain-of/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/surgcot_advancing_spatiotemporal_reasoning_in_surgical_videos_through_a_chain-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SurgCoT: Advancing Spatiotemporal Reasoning in Surgical Videos through a Chain-of-Thought Benchmark
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SurgCoT_Advancing_Spatiotemporal_Reasoning_in_Surgical_Videos_through_a_Chain-of-Thought_CVPR_2026_paper.html)  
 **代码**: https://github.com/CVI-SZU/SurgCoT  
 **领域**: 医学图像 / 视频理解 / 多模态VLM  
-**关键词**: 手术视频, 时空推理, 链式思维, 评测基准, 多模态大模型
+**关键词**: 手术视频, 时空推理, 链式思维, 评测基准, 多模态大模型  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/surgcot_advancing_spatiotemporal_reasoning_in_surgical_videos_through_a_chain-of/](https://papernotes.org/CVPR2026/medical_imaging/surgcot_advancing_spatiotemporal_reasoning_in_surgical_videos_through_a_chain-of/)  
 
 ## 一句话总结
 本文构建了首个跨专科的手术视频时空推理基准 SurgCoT（7 个外科专科、35 种术式、2841 段视频、19345 主问题 + 59177 子问题），用「三阶段渐进推理 + 五元组标注协议（Question→Option→Knowledge→Clue→Answer）」把手术 CoT 推理拆成「视频级→片段级→帧级」层级链，评测 10 余个主流 MLLM，发现它们在细粒度时空推理上普遍存在显著差距，而该结构化协议能稳定提升渐进推理准确率。

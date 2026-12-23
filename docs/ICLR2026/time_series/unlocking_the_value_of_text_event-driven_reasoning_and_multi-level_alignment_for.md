@@ -13,12 +13,16 @@ tags:
   - "LLM推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Value of Text: Event-Driven Reasoning and Multi-Level Alignment for Time Series Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.15452](https://arxiv.org/abs/2603.15452)  
 **领域**: 时间序列  
-**关键词**: 多模态时间序列预测, 事件驱动推理, 文本对齐, 自适应频率融合, LLM推理
+**关键词**: 多模态时间序列预测, 事件驱动推理, 文本对齐, 自适应频率融合, LLM推理  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/](https://papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/)  
 
 ## 一句话总结
 

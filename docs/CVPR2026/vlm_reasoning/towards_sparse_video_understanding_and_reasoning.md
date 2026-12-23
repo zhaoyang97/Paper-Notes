@@ -13,13 +13,17 @@ tags:
   - "强化微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sparse Video Understanding and Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.13602](https://arxiv.org/abs/2602.13602)  
 **代码**: https://sparsevideounderstanding.github.io （项目主页，无开源代码）  
 **领域**: 视频理解  
-**关键词**: 视频问答, 帧选择, 多轮推理, 摘要即状态, 强化微调
+**关键词**: 视频问答, 帧选择, 多轮推理, 摘要即状态, 强化微调  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/towards_sparse_video_understanding_and_reasoning/)  
 
 ## 一句话总结
 ReViSe 把视频问答重新建模成"问题驱动的多轮稀疏帧选择"——每轮只挑几帧、把已验证的证据压缩进一个结构化的"摘要即状态"里跨轮传递、足够确信就提前停，既能即插即用包住任何 VLM，也能用免标注奖励 EAGER 做强化微调，在多个 VQA benchmark 上用个位数帧就拿到更高准确率。

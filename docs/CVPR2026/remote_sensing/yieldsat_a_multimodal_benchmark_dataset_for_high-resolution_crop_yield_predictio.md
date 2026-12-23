@@ -13,13 +13,17 @@ tags:
   - "分布偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YieldSAT: A Multimodal Benchmark Dataset for High-Resolution Crop Yield Prediction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Miranda_YieldSAT_A_Multimodal_Benchmark_Dataset_for_High-Resolution_Crop_Yield_Prediction_CVPR_2026_paper.html)  
 **代码**: https://yieldsat.github.io/ (有)  
 **领域**: 遥感 / 地球观测 / 多模态融合  
-**关键词**: 作物产量预测, 像素回归, 多模态遥感, Sentinel-2, 分布偏移
+**关键词**: 作物产量预测, 像素回归, 多模态遥感, Sentinel-2, 分布偏移  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/](https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/)  
 
 ## 一句话总结
 YieldSAT 把作物产量预测做成「逐像素回归」任务，构建了首个覆盖 4 国 4 种作物、含 2,173 块专家校验田、1,220 万个 10 米分辨率产量标签的多模态遥感基准，配套 Sentinel-2 时序影像与气象/土壤/地形辅助数据，并系统揭示了真实场景下产量分布偏移导致的模型崩溃、用 Deep Ensemble 给出缓解方案。

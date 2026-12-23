@@ -13,13 +13,17 @@ tags:
   - "ImageNet FID"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00503](https://arxiv.org/abs/2605.00503)  
 **代码**: 无  
 **领域**: 图像生成 / 自回归视觉 Tokenizer / 表示对齐  
-**关键词**: 1D Tokenizer, 自回归图像生成, APR loss, VFM 隐式对齐, ImageNet FID
+**关键词**: 1D Tokenizer, 自回归图像生成, APR loss, VFM 隐式对齐, ImageNet FID  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/](https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/)  
 
 ## 一句话总结
 EOSTok 用单阶段端到端管线把 1D ViT tokenizer 和自回归模型一起训练，靠新提出的 APR（Autoregressive Prediction Reconstruction）loss 把「next-token 预测」的梯度真正传回 pixel space 防止码本崩塌，再用「隐式对齐」把 DINOv2 语义注入 1D 隐空间而不破坏 1D 自回归结构，最终在 ImageNet 256 上无 guidance 拿到 1.48 的 FID（SOTA）。

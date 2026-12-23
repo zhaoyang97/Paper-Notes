@@ -13,13 +13,17 @@ tags:
   - "GPU并行"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seele: A Unified Acceleration Framework for Real-Time Gaussian Splatting on Mobile Devices
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Seele_A_Unified_Acceleration_Framework_for_Real-Time_Gaussian_Splatting_on_CVPR_2026_paper.html)  
 **代码**: 项目页 http://seele-project.netlify.app（代码声明发表后开源）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 实时渲染, 移动端加速, 光栅化优化, GPU并行
+**关键词**: 3D高斯泼溅, 实时渲染, 移动端加速, 光栅化优化, GPU并行  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/](https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/)  
 
 ## 一句话总结
 SEELE 是一个面向移动端的 3DGS 渲染加速框架，用「视图相关场景表示 + 在线过滤 + 异步预取」削减参与渲染的高斯数量、用「贡献感知光栅化」把算力集中到真正影响像素的少数高斯上，在四套主流 3DGS 算法上即插即用，最高获得 6.3× 加速与 39.1% 运行时模型缩减，且渲染质量不降反升。

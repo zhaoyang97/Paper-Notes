@@ -13,13 +13,17 @@ tags:
   - "instruction mining"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WarriorCoder: Learning from Expert Battles to Augment Code Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2412.17395](https://arxiv.org/abs/2412.17395)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: code LLM, data flywheel, expert battles, Elo rating, instruction mining
+**关键词**: code LLM, data flywheel, expert battles, Elo rating, instruction mining  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/warriorcoder_learning_from_expert_battles_to_augment_code_large_language_models/)  
 
 ## 一句话总结
 提出 WarriorCoder，通过构建多个专家代码 LLM 之间的竞技场（arena），让攻击者用自身擅长的领域挑战防御者，由裁判评估后用胜者回答训练目标模型，从而无需依赖专有模型或预存数据集即可从零生成高质量、高多样性的代码训练数据，实现 SOTA 性能。

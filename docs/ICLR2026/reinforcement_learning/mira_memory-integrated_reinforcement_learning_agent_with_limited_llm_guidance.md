@@ -14,6 +14,9 @@ tags:
   - "PPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRA: Memory-Integrated Reinforcement Learning Agent with Limited LLM Guidance
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [项目主页](https://narjesno.github.io/MIRA/)  
 **领域**: 强化学习 / LLM 引导 RL  
 **关键词**: 稀疏奖励、优势塑形、记忆图、LLM 先验、样本效率、PPO  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/](https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/)  
 
 ## 一句话总结
 MIRA 把 LLM 的子目标分解与轨迹先验**摊销（amortize）**进一张持续演化的记忆图，再从图中导出 utility 信号去**软性塑形优势估计**，从而在稀疏奖励早期加速学习，且随训练衰减塑形项以保留 PPO 的收敛性——只用几十次离线/在线查询就逼近"每步都查 LLM"的方法的性能。

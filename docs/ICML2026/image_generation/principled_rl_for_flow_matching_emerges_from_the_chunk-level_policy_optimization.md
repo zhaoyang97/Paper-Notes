@@ -13,13 +13,17 @@ tags:
   - "preference alignment"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled RL for Flow Matching Emerges from the Chunk-level Policy Optimization
 
 **会议**: ICML2026  
 **arXiv**: [2510.21583](https://arxiv.org/abs/2510.21583)  
 **代码**: https://github.com/xingzhejun/GCPO  
 **领域**: 图像生成  
-**关键词**: flow matching, GRPO, chunk-level policy optimization, T2I, preference alignment
+**关键词**: flow matching, GRPO, chunk-level policy optimization, T2I, preference alignment  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/](https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/)  
 
 ## 一句话总结
 GCPO 把 GRPO 在 flow matching 后训练里"每一步都用同一个最终 reward 当 advantage"的步级优化改成"块级"——按 flow matching 自身的时间动态 $L1_{rel}(x,t)$ 自适应地把连续若干步聚成 chunk，用规范化的 chunk-level 重要性比 $r^i_j$ 做策略更新，从而平滑掉"最终好≠每步好"造成的错误梯度，在 HPSv3/ImageReward/GenEval/DPG 上相对 GRPO 取得最高 43% 的相对增益。

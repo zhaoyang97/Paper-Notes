@@ -12,13 +12,17 @@ tags:
   - "CFD 代理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSPT: Efficient Large-Scale Physical Modeling via Parallelized Multi-Scale Attention
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Curvo_MSPT_Efficient_Large-Scale_Physical_Modeling_via_Parallelized_Multi-Scale_Attention_CVPR_2026_paper.html)  
 **代码**: https://github.com/pedrocurvo/mspt （有）  
 **领域**: 大规模物理建模 / 神经 PDE 算子 / 高效注意力  
-**关键词**: 神经算子, 多尺度注意力, ball tree 分块, 超节点池化, CFD 代理模型
+**关键词**: 神经算子, 多尺度注意力, ball tree 分块, 超节点池化, CFD 代理模型  
+**网页版**: [https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/](https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/)  
 
 ## 一句话总结
 MSPT 把百万级点云切成 ball tree 分块，在每个分块内做局部自注意力、同时把每个分块池化成少量"超节点"做跨块全局通信，并把两者塞进**同一个**注意力算子里并行算出来，从而以近线性复杂度在单卡上求解工业级 PDE / 空气动力学问题，在多个基准上达到 SOTA 且显存和延迟显著更低。

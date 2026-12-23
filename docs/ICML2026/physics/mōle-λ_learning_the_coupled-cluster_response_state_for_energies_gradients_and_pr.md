@@ -14,6 +14,9 @@ tags:
   - "响应性质"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MōLe-Λ: Learning the Coupled-Cluster Response State for Energies, Gradients, and Properties
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 物理 / 量子化学 / 等变神经网络  
 **关键词**: 耦合簇理论, CCSD, Λ 振幅, 等变神经网络, 分子轨道, 响应性质  
+**网页版**: [https://papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/](https://papernotes.org/ICML2026/physics/mōle-λ_learning_the_coupled-cluster_response_state_for_energies_gradients_and_pr/)  
 
 ## 一句话总结
 MōLe-Λ 把分子轨道学习从只预测耦合簇右态 $T$ 振幅扩展到同时预测左态 $\Lambda$ 振幅，用一套等变网络从局域化 Hartree–Fock 轨道直接读出 $(T_1,T_2,\Lambda_1,\Lambda_2)$，在 QM7 上能量/受力 MAE 仅 0.10 mHa / 0.12 mHa/Bohr，同时把偶极、四极、极化率、电子密度、对密度等响应性质都从同一个学到的"响应态"里解出，相对 CCSD+$\Lambda$ 求解器加速两个数量级以上。

@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-regularization: Adaptive Model Complexity through Validation Gradients
 
 **会议**: ICML2025  
 **arXiv**: [2506.19755](https://arxiv.org/abs/2506.19755)  
 **代码**: 待确认  
 **领域**: 正则化  
-**关键词**: 正则化, 验证梯度, 超参数优化, 噪声注入, 不确定性校准, 数据增强
+**关键词**: 正则化, 验证梯度, 超参数优化, 噪声注入, 不确定性校准, 数据增强  
+**网页版**: [https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/](https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/)  
 
 ## 一句话总结
 

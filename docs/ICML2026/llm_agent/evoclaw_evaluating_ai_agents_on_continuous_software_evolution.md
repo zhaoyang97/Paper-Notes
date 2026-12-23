@@ -13,13 +13,17 @@ tags:
   - "技术债"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoClaw: Evaluating AI Agents on Continuous Software Evolution
 
 **会议**: ICML2026  
 **arXiv**: [2603.13428](https://arxiv.org/abs/2603.13428)  
 **代码**: https://github.com/EvoClaw-Bench/EvoClaw （含 DeepCommit 流水线、数据集、榜单 evo-claw.com）  
 **领域**: Agent  
-**关键词**: 编码智能体、软件演化、长程评测、里程碑 DAG、技术债
+**关键词**: 编码智能体、软件演化、长程评测、里程碑 DAG、技术债  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/](https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/)  
 
 ## 一句话总结
 EvoClaw 提出"里程碑级"的软件演化评测范式：用 DeepCommit 流水线把开源仓库的噪声 commit 历史重建成可执行、可验证的里程碑依赖 DAG，让智能体在同一个持久化代码库上连续完成一串有依赖的开发任务，结果发现 12 个前沿模型在独立任务上能拿 >80% 的分，到连续演化场景却最高只有 38%，暴露出它们在长程维护与抑制错误传播上的根本短板。

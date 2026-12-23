@@ -13,13 +13,17 @@ tags:
   - "PPAD 完备性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normal-Form Correlation in Markov Games
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.03621](https://arxiv.org/abs/2610.03621)  
 **OpenReview**: [https://openreview.net/forum?id=Vt5LnRPZlE](https://openreview.net/forum?id=Vt5LnRPZlE)  
 **领域**: 强化学习  
-**关键词**: 马尔可夫博弈, 规范式相关均衡, 常期望相关均衡, 逆向归纳, PPAD 完备性
+**关键词**: 马尔可夫博弈, 规范式相关均衡, 常期望相关均衡, 逆向归纳, PPAD 完备性  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/](https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/)  
 
 ## 一句话总结
 本文为有限时域、固定玩家数 $n$ 的马尔可夫博弈提出了首个计算 $\epsilon$-规范式相关均衡（NFCE）的全多项式时间近似方案（FPTAS），运行时间为 $S(AH/\epsilon)^{O(n)}\mathsf{poly}(L)$，并在状态间推荐独立的标准设定下证明了该问题在多玩家或指数小精度时均是 $\mathsf{PPAD}$-难的，从而完整刻画了其计算复杂度。

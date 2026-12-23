@@ -15,13 +15,17 @@ tags:
   - "分子结构生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quotient-Space Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3JPAkwSVc4](https://openreview.net/forum?id=3JPAkwSVc4)  
 **代码**: 基于 https://github.com/shenoynikhil/ETFlow 复现（论文未单列官方仓库）  
 **领域**: 扩散模型 / 几何深度学习 / 生成模型理论  
-**关键词**: 商空间, 等变扩散, SE(3) 对称, 水平提升, 分子结构生成
+**关键词**: 商空间, 等变扩散, SE(3) 对称, 水平提升, 分子结构生成  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/)  
 
 ## 一句话总结
 本文提出"商空间扩散模型"——把传统等变扩散过程投影到去掉对称冗余的商空间、再水平提升回原空间，使模型在等价类内部的输出可以任意（降低学习难度），同时用一个曲率补偿项保证采样仍恢复正确的对称目标分布；在分子构象和蛋白骨架生成上一致超过等变扩散与基于对齐的简化方法。

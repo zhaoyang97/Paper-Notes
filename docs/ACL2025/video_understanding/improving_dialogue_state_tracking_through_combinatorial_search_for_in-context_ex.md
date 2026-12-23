@@ -13,13 +13,17 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Dialogue State Tracking through Combinatorial Search for In-Context Examples
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00622](https://arxiv.org/abs/2506.00622)  
 **代码**: [GitHub](https://github.com/holi-lab/combisearch)  
 **领域**: 视频理解  
-**关键词**: 对话状态追踪, 上下文学习, 组合搜索, 检索器训练, 少样本学习
+**关键词**: 对话状态追踪, 上下文学习, 组合搜索, 检索器训练, 少样本学习  
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/](https://papernotes.org/ACL2025/video_understanding/improving_dialogue_state_tracking_through_combinatorial_search_for_in-context_ex/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "空间几何变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRFT: Consistent-Recurrent Feature Flow Transformer for Cross-Modal Image Registration
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.05689](https://arxiv.org/abs/2604.05689)  
 **代码**: [https://github.com/NEU-Liuxuecong/CRFT](https://github.com/NEU-Liuxuecong/CRFT)  
 **领域**: 医学影像 / 图像配准  
-**关键词**: 跨模态配准, 特征流学习, 粗到精, 差异引导注意力, 空间几何变换
+**关键词**: 跨模态配准, 特征流学习, 粗到精, 差异引导注意力, 空间几何变换  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/](https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/)  
 
 ## 一句话总结
 提出CRFT，统一的粗到精跨模态图像配准框架——在Transformer架构中学习模态无关的特征流表示，粗阶段1/8分辨率全局对应+精阶段1/2-1/4多尺度局部细化，配合迭代差异引导注意力和空间几何变换(SGT)递归精化流场捕捉微妙空间不一致，在光学/红外/SAR/多光谱等多种跨模态数据集上超越RAFT/GMFlow/LoFTR等SOTA。

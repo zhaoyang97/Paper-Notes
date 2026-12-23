@@ -13,13 +13,17 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Pose-Agnostic Change Localization with Zero Labels
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.03911](https://arxiv.org/abs/2412.03911)  
 **代码**: [https://MV-3DCD.github.io](https://MV-3DCD.github.io)  
 **领域**: 3D表示与场景理解  
-**关键词**: 多视角变化检测, 3D高斯泼溅, 无标签, 姿态无关, DINOv2
+**关键词**: 多视角变化检测, 3D高斯泼溅, 无标签, 姿态无关, DINOv2  
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/](https://papernotes.org/CVPR2025/3d_understanding/mv_3dcd_multiview_change_detection/)  
 
 ## 一句话总结
 

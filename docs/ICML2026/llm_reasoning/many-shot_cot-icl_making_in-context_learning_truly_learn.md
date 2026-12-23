@@ -13,13 +13,17 @@ tags:
   - "曲率正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many-Shot CoT-ICL: Making In-Context Learning Truly Learn
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13511](https://arxiv.org/abs/2605.13511)  
 **代码**: 无  
 **领域**: 大模型推理 / 上下文学习 / Chain-of-Thought  
-**关键词**: many-shot ICL, chain-of-thought, in-context test-time learning, demonstration ordering, 曲率正则
+**关键词**: many-shot ICL, chain-of-thought, in-context test-time learning, demonstration ordering, 曲率正则  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/](https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/)  
 
 ## 一句话总结
 本文系统揭示了非推理任务的 many-shot ICL “经验法则”在 CoT 推理任务上**全部失效**——相似度检索反而有害、顺序敏感性随 shot 数增长——并把成功的 many-shot CoT 重新解读为“in-context 测试时学习”，由此提出按 embedding 轨迹曲率排序 demonstration 的 CDS 方法，在 64-shot 几何题上提升 5.42 pp。

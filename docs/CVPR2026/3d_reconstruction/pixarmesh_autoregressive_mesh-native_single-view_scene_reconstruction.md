@@ -13,13 +13,17 @@ tags:
   - "组合式3D"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixARMesh: Autoregressive Mesh-Native Single-View Scene Reconstruction
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.05888](https://arxiv.org/abs/2603.05888)  
 **代码**: [项目主页](https://mlpc-ucsd.github.io/PixARMesh)  
 **领域**: 重建与渲染  
-**关键词**: 单视图场景重建, 自回归mesh生成, 原生mesh, artist-ready, 组合式3D
+**关键词**: 单视图场景重建, 自回归mesh生成, 原生mesh, artist-ready, 组合式3D  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/pixarmesh_autoregressive_mesh-native_single-view_scene_reconstruction/)  
 
 ## 一句话总结
 提出 PixARMesh，首个在原生 mesh 空间（而非 SDF）中进行单视图场景重建的自回归框架，通过像素对齐图像特征和全局场景上下文增强点云编码器，在统一的 token 序列中同时预测物体位姿和mesh，在 3D-FRONT 上达到场景级 SOTA 且输出紧凑、可编辑的 artist-ready mesh。

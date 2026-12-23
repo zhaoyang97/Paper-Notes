@@ -13,6 +13,9 @@ tags:
   - "Reward Model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [OS-Genesis Homepage](https://os-genesis.github.io/)  
 **领域**: GUI Agent / 数据合成  
 **关键词**: GUI Agent, Trajectory Synthesis, Reverse Task Synthesis, VLM, Reward Model  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/](https://papernotes.org/ACL2025/llm_agent/os_genesis_gui_agent_trajectory/)  
 
 ## 一句话总结
 

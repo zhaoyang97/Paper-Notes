@@ -13,13 +13,17 @@ tags:
   - "MaxEnt模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UKP_Psycontrol at SemEval-2026 Task 2: Modeling Valence and Arousal Dynamics from Text
 
 **会议**: ACL 2026  
 **arXiv**: [2604.21534](https://arxiv.org/abs/2604.21534)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: 情感计算 / 纵向情感建模  
-**关键词**: 情感评估, 纵向分析, 效价-唤醒度, LLM提示, MaxEnt模型
+**关键词**: 情感评估, 纵向分析, 效价-唤醒度, LLM提示, MaxEnt模型  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/](https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "adversarial training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning of Population Dynamics: Inverse Optimization Meets JKO Scheme
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MuXauJl11110/iJKOnet](https://github.com/MuXauJl11110/iJKOnet)  
 **领域**: optimization / Wasserstein gradient flows / generative modeling  
 **关键词**: JKO scheme, inverse optimization, Wasserstein gradient flow, population dynamics, adversarial training  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/](https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/)  
 
 ## 一句话总结
 本文提出 iJKOnet，把"从离散时刻的种群快照反推能量泛函"这件事重写成一个**逆优化（inverse optimization）问题**——通过最大化 JKO 步的最优值与真实测度处取值之间的间隙，得到一个 min-max 目标，用常规对抗式端到端训练即可学到驱动 Wasserstein 梯度流的能量泛函，无需输入凸神经网络、也无需预先计算最优传输耦合。

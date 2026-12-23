@@ -13,13 +13,17 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysVLM-AVR: Active Visual Reasoning for Multimodal Large Language Models in Physical Environments
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21111](https://arxiv.org/abs/2510.21111)  
 **代码**: [GitHub](https://anonymous.4open.science/r/anonymous-je99tt)  
 **领域**: 多模态VLM  
-**关键词**: 主动视觉推理, 部分可观测环境, 多步交互, Chain-of-Thought, 具身智能
+**关键词**: 主动视觉推理, 部分可观测环境, 多步交互, Chain-of-Thought, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/](https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/)  
 
 ## 一句话总结
 本文提出主动视觉推理（AVR）任务范式，构建了CLEVR-AVR仿真基准和AVR-152k数据集（含丰富CoT标注），训练PhysVLM-AVR模型在部分可观测交互环境中通过感知-推理-动作闭环迭代获取信息并正确回答问题，显著优于现有MLLM。

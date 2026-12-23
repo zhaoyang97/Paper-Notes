@@ -15,6 +15,9 @@ tags:
   - "无偏估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoBridge: Mutual Information Estimation via Bridge Matching
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/SKholkin/infobridge](https://github.com/SKholkin/infobridge)  
 **领域**: 学习理论 / 信息论 / 生成模型  
 **关键词**: 互信息估计, 扩散桥匹配, 互易过程, Girsanov 定理, 无偏估计  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/](https://papernotes.org/ICLR2026/learning_theory/infobridge_mutual_information_estimation_via_bridge_matching/)  
 
 ## 一句话总结
 把两个随机变量之间的互信息（MI）估计**重新表述成一个"域迁移"问题**：用一对扩散桥（一个连接联合分布、一个连接独立分布）的漂移项之差来表达 MI，从而得到一个理论上无偏、且在高维/高 MI 场景下显著优于现有方法的估计器 InfoBridge。

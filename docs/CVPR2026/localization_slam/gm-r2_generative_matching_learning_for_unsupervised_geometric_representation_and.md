@@ -13,6 +13,9 @@ tags:
   - "跨视图生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GM-R²: Generative Matching Learning for Unsupervised Geometric Representation and Registration
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 几何匹配与定位  
 **关键词**: 点云配准, 无监督几何描述子, 生成式监督, ControlNet, 跨视图生成  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/](https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/)  
 
 ## 一句话总结
 把"学几何描述子"重新表述成"用几何条件生成跨视图图像"这个代理任务——只有当两片点云的几何特征是对应一致的，被它们条件化的生成器才能合成出一致的跨视图图像；GM-R² 用这个生成一致性当隐式监督训练 ControlNet 编码器，在 3DMatch / ScanNet 上做到无监督配准 SOTA，甚至超过部分全监督方法。

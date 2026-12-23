@@ -13,6 +13,9 @@ tags:
   - "human-AI co-creation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition
 
 **会议**: NeurIPS 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Fan Liu, Jindong Han, Tengfei Lyu, Weijia Zhang, Zhe-Rui Yang, Lu Dai, Cancheng Liu, Hao Liu (HKUST(GZ) & HKUST)
 **代码**: [GitHub](https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery)  
 **领域**: 自监督学习 / 基础模型 / AI for Science  
-**关键词**: foundation models, scientific discovery, paradigm shift, autonomous discovery, human-AI co-creation
+**关键词**: foundation models, scientific discovery, paradigm shift, autonomous discovery, human-AI co-creation  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/](https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/)  
 
 ## 一句话总结
 

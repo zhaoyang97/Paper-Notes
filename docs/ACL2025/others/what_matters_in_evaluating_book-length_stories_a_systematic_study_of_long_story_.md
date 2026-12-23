@@ -12,13 +12,17 @@ tags:
   - "LLM评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters in Evaluating Book-Length Stories? A Systematic Study of Long Story Evaluation
 
 **会议**: ACL 2025  
 **arXiv**: [2512.12839](https://arxiv.org/abs/2512.12839)  
 **代码**: [github](https://github.com/DingyiYang/LongStoryEval)  
 **领域**: 其他  
-**关键词**: 长文本评估, 小说评价, 故事评估, 评价标准, LLM评估
+**关键词**: 长文本评估, 小说评价, 故事评估, 评价标准, LLM评估  
+**网页版**: [https://papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/](https://papernotes.org/ACL2025/others/what_matters_in_evaluating_book-length_stories_a_systematic_study_of_long_story_/)  
 
 ## 一句话总结
 

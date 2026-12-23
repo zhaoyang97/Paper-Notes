@@ -13,13 +13,17 @@ tags:
   - "开放词汇"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneAssistant: A Visual Feedback Agent for Open-Vocabulary 3D Scene Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12238](https://arxiv.org/abs/2603.12238)  
 **代码**: [https://github.com/ROUJINN/SceneAssistant](https://github.com/ROUJINN/SceneAssistant)  
 **领域**: LLM Agent  
-**关键词**: 3D场景生成, VLM Agent, 视觉反馈, Action API, 开放词汇
+**关键词**: 3D场景生成, VLM Agent, 视觉反馈, Action API, 开放词汇  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/](https://papernotes.org/CVPR2025/llm_agent/sceneassistant_a_visual_feedback_agent_for_open-vocabulary_3d_scene_generation/)  
 
 ## 一句话总结
 提出 SceneAssistant，一个基于视觉反馈的闭环 agentic 框架，通过为 VLM 设计一套功能完备的 Action API（13个原子操作覆盖物体增删、6DoF空间操作、相机控制），让 VLM 以 ReAct 范式迭代生成开放词汇的 3D 场景，在室内（偏好率61.25%）和开放域（偏好率65.00%）场景中均大幅优于 Holodeck 和 SceneWeaver。

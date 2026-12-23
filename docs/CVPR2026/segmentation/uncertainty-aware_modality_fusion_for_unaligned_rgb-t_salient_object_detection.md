@@ -13,12 +13,16 @@ tags:
   - "置信度引导融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/uncertainty-aware_modality_fusion_for_unaligned_rgb-t_salient_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/uncertainty-aware_modality_fusion_for_unaligned_rgb-t_salient_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Uncertainty-Aware_Modality_Fusion_for_Unaligned_RGB-T_Salient_Object_Detection_CVPR_2026_paper.html)  
 **领域**: 显著目标检测 / 多模态融合  
-**关键词**: RGB-T 显著目标检测, 跨模态对齐, 不确定性建模, 概率特征空间, 置信度引导融合
+**关键词**: RGB-T 显著目标检测, 跨模态对齐, 不确定性建模, 概率特征空间, 置信度引导融合  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/uncertainty-aware_modality_fusion_for_unaligned_rgb-t_salient_object_detection/](https://papernotes.org/CVPR2026/segmentation/uncertainty-aware_modality_fusion_for_unaligned_rgb-t_salient_object_detection/)  
 
 ## 一句话总结
 针对 RGB 与热红外图像空间未对齐的显著目标检测，UMFNet 把"对齐"从显式几何配准改写成特征空间里的**不确定性表示学习**——用逐像素高斯分布隐式找跨模态一致区域、再用不确定性导出的置信图门控融合，在 5 个未对齐 + 3 个对齐基准上全面 SOTA，且比配准式方法更快更省。

@@ -13,6 +13,9 @@ tags:
   - "空间感知标签平滑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajTok: What makes for a good trajectory tokenizer in behavior generation?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/Thinklab-SJTU/TrajTok  
 **领域**: 自动驾驶 / 行为生成  
 **关键词**: 轨迹 tokenizer、行为生成、next-token prediction、Waymo Open Sim Agents、空间感知标签平滑  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/](https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/)  
 
 ## 一句话总结
 TrajTok 系统分析了自动驾驶行为生成中轨迹 tokenizer 的覆盖率、利用率、对称性和鲁棒性，并用“规则候选 + 数据驱动筛选扩展 + 空间感知标签平滑”构造更适合 next-token prediction 的轨迹词表，在 Waymo Open Sim Agents Challenge 2025 中取得第一名。

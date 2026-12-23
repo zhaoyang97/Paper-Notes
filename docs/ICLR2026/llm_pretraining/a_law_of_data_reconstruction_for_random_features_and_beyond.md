@@ -13,6 +13,9 @@ tags:
   - "隐私"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Law of Data Reconstruction for Random Features (and Beyond)
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/iurada/data-reconstruction-law](https://github.com/iurada/data-reconstruction-law)  
 **领域**: 机器学习理论 / 隐私  
 **关键词**: 数据重构, 过参数化, 随机特征, 记忆化, 隐私  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/](https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/)  
 
 ## 一句话总结
 从信息论和代数角度证明随机特征模型中存在数据重构定律：当参数量 $p \gg dn$（$d$ 为数据维度，$n$ 为样本数）时，训练数据可被完整重构，并通过投影损失优化方法在 RF、两层网络和 ResNet 上验证了该阈值的普适性。

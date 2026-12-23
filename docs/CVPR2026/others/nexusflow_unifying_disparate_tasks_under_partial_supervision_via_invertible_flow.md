@@ -12,13 +12,17 @@ tags:
   - "自动驾驶感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NexusFlow: Unifying Disparate Tasks under Partial Supervision via Invertible Flow Networks
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_NexusFlow_Unifying_Disparate_Tasks_under_Partial_Supervision_via_Invertible_Flow_CVPR_2026_paper.html)  
 **代码**: https://github.com/ark1234/NexusFlow  
 **领域**: 多任务学习 / 部分监督  
-**关键词**: 部分监督多任务学习, 可逆流网络, 仿射耦合层, 潜空间对齐, 自动驾驶感知
+**关键词**: 部分监督多任务学习, 可逆流网络, 仿射耦合层, 潜空间对齐, 自动驾驶感知  
+**网页版**: [https://papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/](https://papernotes.org/CVPR2026/others/nexusflow_unifying_disparate_tasks_under_partial_supervision_via_invertible_flow/)  
 
 ## 一句话总结
 NexusFlow 用一组带可逆仿射耦合层的"代理网络"把结构上完全不同的任务（如稀疏目标跟踪 vs. 稠密地图重建）的中间特征映射到同一个标准潜空间并对齐其分布，在标注被按地理域切开、各任务只在不同城市有标签的极端部分监督场景下，做到几乎逼近全监督的性能，且是即插即用、不改原模型结构。

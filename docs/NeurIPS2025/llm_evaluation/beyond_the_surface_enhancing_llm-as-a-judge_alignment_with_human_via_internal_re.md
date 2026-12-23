@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Surface: Enhancing LLM-as-a-Judge Alignment with Human via Internal Representations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.03550](https://arxiv.org/abs/2508.03550)  
 **代码**: [https://github.com/sustech-nlp/LAGER](https://github.com/sustech-nlp/LAGER)  
 **领域**: LLM评测  
-**关键词**: LLM-as-a-Judge, 隐层表征, 跨层聚合, 评估对齐, 即插即用
+**关键词**: LLM-as-a-Judge, 隐层表征, 跨层聚合, 评估对齐, 即插即用  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/)  
 
 ## 一句话总结
 提出LAGER框架，通过聚合LLM中间层到最终层的score token logits并计算期望分数，无需微调模型即可将LLM评判与人类评分的对齐度提升最高7.5%，且不需要思维链推理步骤就能匹配或超过推理类方法。

@@ -13,13 +13,17 @@ tags:
   - "数据不平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MExD: An Expert-Infused Diffusion Model for Whole-Slide Image Classification
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12401](https://arxiv.org/abs/2503.12401)  
 **代码**: [https://github.com/JWZhao-uestc/MExD](https://github.com/JWZhao-uestc/MExD)  
 **领域**: 图像生成  
-**关键词**: 病理全切片图像, 多实例学习, 扩散模型分类, 混合专家, 数据不平衡
+**关键词**: 病理全切片图像, 多实例学习, 扩散模型分类, 混合专家, 数据不平衡  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/](https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/)  
 
 ## 一句话总结
 MExD 首次将生成式扩散模型应用于全切片图像（WSI）分类，通过动态混合专家（Dyn-MoE）聚合器筛选关键实例并提供条件信息，结合扩散分类器（Diff-C）从噪声中迭代还原类别标签，在Camelyon16、TCGA-NSCLC和BRACS三个基准上达到SOTA。

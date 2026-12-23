@@ -13,6 +13,9 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Large Reasoning Models Interruptible?
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 作者公开代码与数据，见论文项目页  
 **领域**: LLM推理  
 **关键词**: 可中断推理, 动态上下文, 长推理模型, 推理鲁棒性, 评测基准  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/](https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/)  
 
 ## 一句话总结
 这篇论文把大推理模型从静态题目评测拉到会被用户打断、会收到中途更新的动态环境中，构建数学与编程评测协议，并发现强模型会出现推理泄漏、恐慌作答和自我怀疑三类稳定失效模式。

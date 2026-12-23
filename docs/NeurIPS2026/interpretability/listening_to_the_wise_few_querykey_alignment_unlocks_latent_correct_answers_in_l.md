@@ -13,13 +13,17 @@ tags:
   - "查询-键对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listening to the Wise Few: Query–Key Alignment Unlocks Latent Correct Answers in Large Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2410.02343](https://arxiv.org/abs/2410.02343)  
 **代码**: [https://github.com/applied-ai-institute/wise-few](https://github.com/applied-ai-institute/wise-few)  
 **领域**: 可解释性  
-**关键词**: 大语言模型, 机制可解释性, 注意力头, 多项选择问答, 查询-键对齐
+**关键词**: 大语言模型, 机制可解释性, 注意力头, 多项选择问答, 查询-键对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/)  
 
 ## 一句话总结
 揭示大语言模型中间层存在具有普适选择能力的“选择-复制头”，提出剥离旋转位置编码的 Query-Key (QK) 评分机制，直接从注意力交互中无痛提取出被解码层覆盖的潜在正确答案。

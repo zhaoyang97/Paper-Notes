@@ -13,13 +13,17 @@ tags:
   - "偏见缓解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Group Proportional Representation for Text-to-Image Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2505.24023](https://arxiv.org/abs/2505.24023)  
 **代码**: 无  
 **领域**: 扩散模型 / AI安全  
-**关键词**: 文本到图像, 公平性, 比例代表性, 交叉群体, 偏见缓解
+**关键词**: 文本到图像, 公平性, 比例代表性, 交叉群体, 偏见缓解  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/](https://papernotes.org/CVPR2025/image_generation/multi-group_proportional_representations_for_text-to-image_models/)  
 
 ## 一句话总结
 本文提出Multi-Group Proportional Representation (MPR)指标，用于系统化度量文本到图像模型中交叉人口群体的代表性偏差，并开发了基于该指标的优化算法，在保持生成质量的前提下引导T2I模型向更均衡的群体代表性方向调整。

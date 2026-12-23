@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona-Pruner: Sculpting Lightweight Models for Role-Playing
 
 **会议**: ICML 2026  
 **arXiv**: [2606.14695](https://arxiv.org/abs/2606.14695)  
 **代码**: https://github.com/jsu-kim/Persona-Pruner  
 **领域**: 模型压缩 / 角色扮演 LLM  
-**关键词**: 结构化剪枝, 角色扮演, FFN 子网络, 可微掩码, 数据合成
+**关键词**: 结构化剪枝, 角色扮演, FFN 子网络, 可微掩码, 数据合成  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/](https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/)  
 
 ## 一句话总结
 不给每个角色都配一个完整通用大模型，而是只用一段文字 persona 描述，先合成 persona 专属校准数据、再在 FFN 中间维度上学一个二值掩码，把"承载这个角色身份"的子网络从大模型里"雕刻"出来——50% 稀疏下角色扮演评分相比最强剪枝基线最多回收 93.8% 的性能损失，同时不伤通用能力。

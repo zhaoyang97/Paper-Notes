@@ -13,13 +13,17 @@ tags:
   - "视觉细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-guided Frequency Modulation for Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Language-guided_Frequency_Modulation_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 大视觉语言模型, 频域调制, 语言引导, 傅里叶变换, 视觉细化
+**关键词**: 大视觉语言模型, 频域调制, 语言引导, 傅里叶变换, 视觉细化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/language-guided_frequency_modulation_for_large_vision-language_models/)  
 
 ## 一句话总结
 本文提出即插即用的 LFM：把 LVLM 喂给 LLM 之前的视觉细化从空间域搬到**频域**，用文本特征算出「强调图」选择性增强关键频带（高频对应局部细节、低频对应全局语境），不引入任何额外训练参数（只留一个轻量 MLP 投影器），在 GQA/MMB/MathVista 等多基准上稳定提升各种 LVLM。

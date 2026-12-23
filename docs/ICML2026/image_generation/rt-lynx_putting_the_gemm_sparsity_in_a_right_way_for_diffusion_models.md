@@ -13,13 +13,17 @@ tags:
   - "Sparse Tensor Core"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RT-Lynx: Putting the GEMM Sparsity In a Right Way for Diffusion Models
 
 **会议**: ICML 2026  
 **arXiv**: [2605.26632](https://arxiv.org/abs/2605.26632)  
 **代码**: 待确认  
 **领域**: 模型压缩 / 扩散模型加速 / N:M 稀疏 / CUDA Kernel  
-**关键词**: 激活稀疏、2:4 半结构化稀疏、DiT 推理加速、LoRA 误差补偿、Sparse Tensor Core
+**关键词**: 激活稀疏、2:4 半结构化稀疏、DiT 推理加速、LoRA 误差补偿、Sparse Tensor Core  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/](https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/)  
 
 ## 一句话总结
 作者发现 DiT 的**激活**比**权重**更天然稀疏（每个 token 只激活 5–10% 通道），于是把 2:4 半结构化稀疏从权重侧搬到激活侧，再用 norm 缩放 + LoRA 残差补偿 + 选择性跳层把质量损失补回来，并写了一套把"在线 Top-K 选择 + Sparse GEMM"融合到单 kernel 的 CUDA 流水，在 Qwen-Image / FLUX / Z-Image 上做到线性层平均 1.55× 加速且 FID/IR 不退化。

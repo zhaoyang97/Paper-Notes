@@ -12,13 +12,17 @@ tags:
   - "加权损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loss Functions for Predictor-based Neural Architecture Search
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.05869](https://arxiv.org/abs/2506.05869)  
 **代码**: 无  
 **领域**: 神经架构搜索  
-**关键词**: 神经架构搜索, 性能预测器, 损失函数, 排序学习, 加权损失
+**关键词**: 神经架构搜索, 性能预测器, 损失函数, 排序学习, 加权损失  
+**网页版**: [https://papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/](https://papernotes.org/ICCV2025/others/loss_functions_for_predictor-based_neural_architecture_search/)  
 
 ## 一句话总结
 

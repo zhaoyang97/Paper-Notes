@@ -9,13 +9,17 @@ tags:
   - "具身智能 / 机器人微调 / 叙事动作接口 / 语义保留 / 视觉语言动作模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.03895](https://arxiv.org/abs/2510.03895)  
 **代码**: [https://github.com/ZJU-Semantic-Robot/NoTVLA](https://github.com/ZJU-Semantic-Robot/NoTVLA)  
 **领域**: 机器人  
-**关键词**: 具身智能 / 机器人微调 / 叙事动作接口 / 语义保留 / 视觉语言动作模型
+**关键词**: 具身智能 / 机器人微调 / 叙事动作接口 / 语义保留 / 视觉语言动作模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/](https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/)  
 
 ## 一句话总结
 NoTVLA 提出了一种语义保留的机器人微调接口，通过将高频密集控制替换为稀疏语义航路点、2D锚点引导的深度解耦表征以及确定性B样条反标记化，在阻断灾难性遗忘的同时显著提升了语义分布外泛化与跨视角鲁棒性。

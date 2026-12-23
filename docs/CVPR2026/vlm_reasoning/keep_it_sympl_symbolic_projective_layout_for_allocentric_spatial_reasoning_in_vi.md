@@ -13,13 +13,17 @@ tags:
   - "VLM 提示重构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Keep it SymPL: Symbolic Projective Layout for Allocentric Spatial Reasoning in Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_Keep_it_SymPL_Symbolic_Projective_Layout_for_Allocentric_Spatial_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://airlabkhu.github.io/SymPL/ (项目页)  
 **领域**: 多模态VLM / 空间推理  
-**关键词**: 他者中心空间推理、视角变换、符号化布局、免训练、VLM 提示重构
+**关键词**: 他者中心空间推理、视角变换、符号化布局、免训练、VLM 提示重构  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/](https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/)  
 
 ## 一句话总结
 SymPL 发现 VLM 做"从场景里某个物体的视角"出发的他者中心（allocentric）空间推理很差，于是免训练地把这类问题先抽取 3D 信息、再用投影/抽象/二分/定位四个因子改写成一张"哪个彩色圆点落在黄色区域"的符号化布局问题，把 VLM 不擅长的视角变换转成它天生擅长的"颜色区域定位"，在他者中心与自我中心任务上都大幅涨点。

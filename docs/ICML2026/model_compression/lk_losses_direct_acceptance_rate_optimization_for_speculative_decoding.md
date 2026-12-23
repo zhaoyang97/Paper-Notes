@@ -13,13 +13,17 @@ tags:
   - "EAGLE/MEDUSA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LK Losses: Direct Acceptance Rate Optimization for Speculative Decoding
 
 **会议**: ICML 2026  
 **arXiv**: [2602.23881](https://arxiv.org/abs/2602.23881)  
 **代码**: https://huggingface.co/nebius/lk-speculators  
 **领域**: 模型压缩 / 推测解码 / LLM 推理加速  
-**关键词**: 推测解码, 接受率优化, KL vs TV 散度, 草稿模型训练, EAGLE/MEDUSA
+**关键词**: 推测解码, 接受率优化, KL vs TV 散度, 草稿模型训练, EAGLE/MEDUSA  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/](https://papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/)  
 
 ## 一句话总结
 本文指出推测解码训练时长期用 KL 散度作为接受率的 proxy 是次优的——小容量 draft 模型在有限容量下 KL 最小化不蕴含接受率最大化；提出 LK losses（直接最大化负 log 接受率 + 与 KL 的 trust-region 混合）作为 plug-in 替代，4 个 draft 架构 × 6 个 target 模型（8B-685B）一致提升 8-10% 平均接受长度。

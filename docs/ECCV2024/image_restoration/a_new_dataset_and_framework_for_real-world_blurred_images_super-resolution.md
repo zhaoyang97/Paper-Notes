@@ -13,6 +13,9 @@ tags:
   - "权重插值融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Dataset and Framework for Real-World Blurred Images Super-Resolution
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Imalne/PBaSR](https://github.com/Imalne/PBaSR)  
 **领域**: 图像恢复 / 超分辨率  
 **关键词**: 盲超分辨率, 模糊图像, 数据集, 双分支解耦, 权重插值融合  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/](https://papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)  
 
 ## 一句话总结
 

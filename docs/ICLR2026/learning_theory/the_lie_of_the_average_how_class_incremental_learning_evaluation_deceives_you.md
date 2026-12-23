@@ -14,6 +14,9 @@ tags:
   - "性能分布估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://github.com/AIGNLAI/EDGE  
 **领域**: 学习理论 / 持续学习评测  
 **关键词**: 类增量学习, 评测协议, 极端序列, 任务间相似度, 性能分布估计  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/](https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/)  
 
 ## 一句话总结
 这篇论文指出类增量学习（CIL）通行的"随机采 3-5 条类序列、报均值方差"评测方式会系统性高估均值、严重低估方差，从根本上漏掉极端序列；作者从理论上证明随机采样不可行，并提出 EDGE 协议——用 CLIP 文本编码器算类间语义相似度、构造"最难/最易/中位"三条极端序列来逼近真实性能分布，从而给出更可靠的模型选择与鲁棒性判断。

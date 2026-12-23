@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iFinder: Structured Zero-Shot VLM Grounding for Dash-Cam Video Reasoning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19552](https://arxiv.org/abs/2509.19552)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 行车记录仪视频分析, LLM接地, 结构化推理, 零样本, 视觉语言模型
+**关键词**: 行车记录仪视频分析, LLM接地, 结构化推理, 零样本, 视觉语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/](https://papernotes.org/NeurIPS2025/vlm_reasoning/ifinder_structured_zero-shot_vision-based_llm_grounding_for_dash-cam_video_reaso/)  
 
 ## 一句话总结
 

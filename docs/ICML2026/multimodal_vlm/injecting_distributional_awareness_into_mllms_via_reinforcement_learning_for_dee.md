@@ -13,13 +13,17 @@ tags:
   - "批次级奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Injecting Distributional Awareness into MLLMs via Reinforcement Learning for Deep Imbalanced Regression
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01402](https://arxiv.org/abs/2605.01402)  
 **代码**: 论文称会接收后释放（暂无）  
 **领域**: 多模态VLM / 强化学习 / 深度不平衡回归  
-**关键词**: MLLM 回归, 长尾分布, GRPO, 一致相关系数, 批次级奖励
+**关键词**: MLLM 回归, 长尾分布, GRPO, 一致相关系数, 批次级奖励  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/](https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/)  
 
 ## 一句话总结
 本文把 MLLM 的连续值回归在长尾分布下的"回归到均值"问题转化为分布感知的 RL 问题，在 GRPO 框架内用 Concordance Correlation Coefficient (CCC) 作为批次级奖励——既看相关性、又看方差、又看均值——从而显式惩罚预测分布塌缩；在 4 个长尾回归任务、Qwen2.5-VL-3B/7B 上稳压 SFT、SoftLabel、各种 point-wise RL，特别是 medium/few-shot 区域 MAE 大幅下降。

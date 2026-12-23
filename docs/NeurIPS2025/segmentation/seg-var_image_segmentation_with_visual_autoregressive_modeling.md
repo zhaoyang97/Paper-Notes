@@ -13,13 +13,17 @@ tags:
   - "生成式分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seg-VAR: Image Segmentation with Visual Autoregressive Modeling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12594](https://arxiv.org/abs/2511.12594)  
 **代码**: [GitHub](https://github.com/rkzheng99/Seg-VAR)  
 **领域**: 图像分割  
-**关键词**: 视觉自回归建模, 通用图像分割, Seglat, 空间感知颜色映射, 生成式分割
+**关键词**: 视觉自回归建模, 通用图像分割, Seglat, 空间感知颜色映射, 生成式分割  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/](https://papernotes.org/NeurIPS2025/segmentation/seg-var_image_segmentation_with_visual_autoregressive_modeling/)  
 
 ## 一句话总结
 

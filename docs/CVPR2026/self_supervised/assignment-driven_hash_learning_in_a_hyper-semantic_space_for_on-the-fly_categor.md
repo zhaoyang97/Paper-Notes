@@ -13,6 +13,9 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assignment-Driven Hash Learning in a Hyper-Semantic Space for On-the-Fly Category Discovery
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文声明开源（CVF 页标注 Code，未给出明确仓库链接，⚠️ 以原文为准）  
 **领域**: 自监督 / 表示学习（On-the-fly 类别发现 + 哈希学习）  
 **关键词**: On-the-fly 类别发现, 哈希学习, 原型软分配, 超语义空间, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/](https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/)  
 
 ## 一句话总结
 针对在线类别发现（OCD）中"特征到哈希码级联退化"和"已知类垄断表示空间"两大顽疾，本文先构造一个含「派生子空间 + 校准子空间」的超语义空间来同时刻画类内多样性并为新类预留空间，再在该空间里做"软原型分配 + 二值哈希正则"的赋值驱动哈希学习；作为即插即用模块挂到 SMILE / PHE 上，在六个细粒度数据集上 All 准确率平均提升约 12.78%（SMILE 基础上）。

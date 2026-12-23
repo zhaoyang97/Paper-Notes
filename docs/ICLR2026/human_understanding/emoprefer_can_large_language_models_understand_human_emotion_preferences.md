@@ -13,13 +13,17 @@ tags:
   - "基准测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoPrefer: Can Large Language Models Understand Human Emotion Preferences?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EhA4znYsuG](https://openreview.net/forum?id=EhA4znYsuG)  
 **代码**: [zeroQiaoba/AffectGPT/EmoPrefer](https://github.com/zeroQiaoba/AffectGPT/tree/master/EmoPrefer)  
 **领域**: 情感计算 / 人体情感理解  
-**关键词**: 描述性情感识别、情感偏好学习、多模态大模型评判、偏好数据集、基准测试
+**关键词**: 描述性情感识别、情感偏好学习、多模态大模型评判、偏好数据集、基准测试  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/](https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/)  
 
 ## 一句话总结
 针对描述性多模态情感识别（DMER）评估代价高的痛点，提出 EmoPrefer——首个情感偏好数据集与基准，系统探索 MLLM 是否能替代人工标注者完成情感偏好判断，最佳方案（Qwen2.5-Omni）达到 67.21% 两类 WAF，仍留有提升空间。

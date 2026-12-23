@@ -13,13 +13,17 @@ tags:
   - "数据引擎"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3Grounder: Mask-Based Multi-Span and Multi-Granular Grounding for Document QA
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Venna_M3Grounder_Mask-Based_Multi-Span_and_Multi-Granular_Grounding_for_Document_QA_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源代码 / 数据 / 模型）  
 **领域**: 多模态VLM  
-**关键词**: 文档问答, 像素级 grounding, 分割, 多粒度, 数据引擎
+**关键词**: 文档问答, 像素级 grounding, 分割, 多粒度, 数据引擎  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/](https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/)  
 
 ## 一句话总结
 M3Grounder 把文档问答的"答案定位"从粗糙的边界框改造成像素级分割：VLM 一边生成答案、一边吐出 `[GROUND]` token，每个 token 经短语 / 行 / 块三个 MLP 头驱动一个可提示分割模块，产出嵌套的多粒度证据掩码，并在四个基准上刷到 SOTA。

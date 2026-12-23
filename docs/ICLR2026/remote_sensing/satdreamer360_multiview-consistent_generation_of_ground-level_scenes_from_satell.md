@@ -13,6 +13,9 @@ tags:
   - "极线约束注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待发布  
 **领域**: 遥感跨视角生成 / 卫星到地面场景生成  
 **关键词**: 卫星到地面生成、多视角一致性、全景图生成、三平面表示、极线约束注意力  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/](https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/)  
 
 ## 一句话总结
 SatDreamer360 从单张卫星图像和预设地面相机轨迹出发，用三平面场景表示、逐像素射线注意力和全景极线约束时序注意力，在扩散模型中生成几何对齐且跨帧一致的 360° 地面全景序列，并在新构建的 VIGOR++ 基准上优于 Sat2Density、ControlS2S 和 EscherNet。

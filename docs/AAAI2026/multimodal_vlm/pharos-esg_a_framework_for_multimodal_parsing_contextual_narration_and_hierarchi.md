@@ -13,13 +13,17 @@ tags:
   - "多级标签预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pharos-ESG: A Framework for Multimodal Parsing, Contextual Narration, and Hierarchical Labeling of ESG Reports
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.16417](https://arxiv.org/abs/2511.16417)  
 **代码**: [https://github.com/liucun-zy/Pharos-ESG](https://github.com/liucun-zy/Pharos-ESG)  
 **领域**: 多模态VLM  
-**关键词**: ESG报告解析, 文档理解, 阅读顺序建模, 层次结构重建, 多级标签预测
+**关键词**: ESG报告解析, 文档理解, 阅读顺序建模, 层次结构重建, 多级标签预测  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/](https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/)  
 
 ## 一句话总结
 本文提出Pharos-ESG框架，通过基于版面流的阅读顺序建模、目录锚点引导的层次结构重建、上下文感知的多模态图像描述转换、以及多级金融标签预测四个核心模块，实现对ESG报告的结构化解析，在全面评估中F1达93.59、ROKT达0.92、TBTA达92.46%，显著超越MinerU、GPT-4o、Gemini 2.5 Pro等基线，并发布了首个大规模公开ESG报告数据集Aurora-ESG（24K+报告）。

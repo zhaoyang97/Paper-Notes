@@ -13,6 +13,9 @@ tags:
   - "自监督预见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaD: Planning with Grounded Foresight via Cross-Modal Latent Dynamics
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://andrewwwj.github.io/clad （项目主页）  
 **领域**: 机器人 / 具身智能  
 **关键词**: 机器人操作, 潜在规划, 跨模态动力学, 扩散策略, 自监督预见  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/](https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/)  
 
 ## 一句话总结
 CLaD 让机器人在一个紧凑的潜在空间里规划：它用「本体感受变化去查询语义变化」的非对称交叉注意力建模两种模态如何随动作共同演化，预测出被 EMA 目标和重建损失双重「接地」的潜在预见，再用它调制一个扩散策略生成动作；在 LIBERO-LONG 上仅用 0.66B 参数就拿到 94.7% 成功率，超过了 7B 的 OpenVLA。

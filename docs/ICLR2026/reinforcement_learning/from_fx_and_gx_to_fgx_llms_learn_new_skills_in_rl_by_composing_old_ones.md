@@ -14,6 +14,9 @@ tags:
   - "跨任务迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From f(x) and g(x) to f(g(x)): LLMs Learn New Skills in RL by Composing Old Ones
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / LLM 后训练 / 组合泛化  
 **关键词**: RLVR, 技能习得, 组合泛化, GRPO, easy-to-hard 泛化, 跨任务迁移  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/](https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/)  
 
 ## 一句话总结
 论文用一个去污染的字符串变换合成任务证明：当 LLM 已通过预训练掌握"原子技能"后，**只要 RL 训练显式激励"组合"**，它就能真正学到原子技能无法解释的全新组合技能，并泛化到更深的嵌套层级乃至完全不同的任务——直接反驳了"RL 只是重排基座模型已有能力"的悲观观点。

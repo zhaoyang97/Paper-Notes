@@ -13,12 +13,16 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Transformers Meet Mamba: A Hybrid Transformer-Mamba Network for Video Object Detection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_When_Transformers_Meet_Mamba_A_Hybrid_Transformer-Mamba_Network_for_Video_CVPR_2026_paper.html)  
 **领域**: 视频目标检测  
-**关键词**: 视频目标检测, Transformer-Mamba 混合, 状态空间模型, 可变形注意力, 时序建模
+**关键词**: 视频目标检测, Transformer-Mamba 混合, 状态空间模型, 可变形注意力, 时序建模  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/](https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/)  
 
 ## 一句话总结
 TMambaDet 把 Transformer 和 Mamba 在视频目标检测里做了一次明确分工——帧内空间用自适应可变形 Transformer 建模、帧间时序用线性复杂度的双向 Mamba 建模、解码器把两者交织起来对齐 query 与时空特征，在 ImageNet VID 上以 ResNet-101 拿到 87.9% mAP 且单帧只要 20.6 ms。

@@ -13,13 +13,17 @@ tags:
   - "强化学习阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Motion-Focused Tokenization for Effective and Efficient Video Unsupervised Domain Adaptation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learnable_Motion-Focused_Tokenization_for_Effective_and_Efficient_Video_Unsupervised_Domain_CVPR_2026_paper.html)  
 **代码**: 论文未给出（⚠️ 以原文为准）  
 **领域**: 视频理解 / 动作识别 / 无监督域适应  
-**关键词**: 视频域适应、动作识别、token 剪枝、运动聚焦、强化学习阈值
+**关键词**: 视频域适应、动作识别、token 剪枝、运动聚焦、强化学习阈值  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/](https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/)  
 
 ## 一句话总结
 LMFT 在视频域适应里用「相邻帧 token 的 L1 运动差」量化每个 patch 的运动强度，再用强化学习学一个可微调的运动阈值丢掉低运动（背景）token，只把动作相关 token 送进 ViT，从而同时缓解背景引起的域偏移、把训练时间砍掉 10–20 倍。

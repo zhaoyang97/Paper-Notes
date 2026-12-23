@@ -13,13 +13,17 @@ tags:
   - "open-world"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartSAM: A Scalable Promptable Part Segmentation Model Trained on Native 3D Data
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.21965](https://arxiv.org/abs/2509.21965)  
 **代码**: [https://czvvd.github.io/PartSAMPage/](https://czvvd.github.io/PartSAMPage/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D part segmentation, SAM, prompt-based, native 3D data, open-world
+**关键词**: 3D part segmentation, SAM, prompt-based, native 3D data, open-world  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/](https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/)  
 
 ## 一句话总结
 提出首个在大规模原生 3D 数据上训练的可提示部件分割模型 PartSAM，采用 triplane 双分支编码器（冻结 SAM 先验 + 可学习 3D 分支）和 SAM 风格解码器，通过模型在环标注流程构建 500 万+形状-部件对，在开放世界设置下单次点击即超越 Point-SAM 90%+。

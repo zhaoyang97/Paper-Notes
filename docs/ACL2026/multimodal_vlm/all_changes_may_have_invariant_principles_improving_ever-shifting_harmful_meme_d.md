@@ -13,13 +13,17 @@ tags:
   - "类型漂移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Changes May Have Invariant Principles: Improving Ever-Shifting Harmful Meme Detection via Design Concept Reproduction
 
 **会议**: ACL 2026  
 **arXiv**: [2601.04567](https://arxiv.org/abs/2601.04567)  
 **代码**: [GitHub](https://github.com/jzySaber1996/RepMD)  
 **领域**: Multimodal Safety / Meme Detection  
-**关键词**: 有害梗图检测, 设计概念图, 攻击树, MLLM推理引导, 类型漂移
+**关键词**: 有害梗图检测, 设计概念图, 攻击树, MLLM推理引导, 类型漂移  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/](https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/)  
 
 ## 一句话总结
 

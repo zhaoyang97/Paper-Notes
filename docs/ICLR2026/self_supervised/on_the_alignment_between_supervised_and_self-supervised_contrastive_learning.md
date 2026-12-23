@@ -13,13 +13,17 @@ tags:
   - "CKA/RSA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Alignment Between Supervised and Self-Supervised Contrastive Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JkitQScjuL](https://openreview.net/forum?id=JkitQScjuL)  
 **代码**: https://dlfundamentals.github.io/cl-nscl-representation-alignment  
 **领域**: 自监督 / 表示学习 / 对比学习理论  
-**关键词**: 对比学习, 自监督, NSCL, 表示对齐, CKA/RSA
+**关键词**: 对比学习, 自监督, NSCL, 表示对齐, CKA/RSA  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/](https://papernotes.org/ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning/)  
 
 ## 一句话总结
 本文从理论上证明：在共享随机性下，自监督对比学习（CL）与一种监督替身——"仅负样本监督对比"（NSCL）——在**表示相似度空间**会全程保持高度对齐（CKA/RSA 有高概率下界），而它们的**参数**却可能指数级发散，从而把 NSCL 确立为连接自监督与监督学习的一座有原则的桥梁。

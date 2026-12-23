@@ -13,13 +13,17 @@ tags:
   - "指令跟随"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AURA: Multi-modal Shared Autonomy for Urban Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vail-ucla.github.io/aura/ （未见独立代码仓）  
 **领域**: 具身智能 / 机器人导航  
-**关键词**: 共享自治, 视觉-语言-动作 (VLA), 城市人行道导航, 扩散策略, 指令跟随
+**关键词**: 共享自治, 视觉-语言-动作 (VLA), 城市人行道导航, 扩散策略, 指令跟随  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/](https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/)  
 
 ## 一句话总结
 AURA 把城市人行道导航拆成「人给高层指令、AI 做低层控制」的分层共享自治，用一个 SIE 把文字/画线/箭头三类人类指令对齐到场景的语义与几何，再用锚点扩散策略生成轨迹，在仿真和真实世界把接管频率降了 44%、人类操作成本降了 70%+。

@@ -13,13 +13,17 @@ tags:
   - "meta-learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lego Sketch: A Scalable Memory-augmented Neural Network for Sketching Data Streams
 
 **会议**: ICML2025  
 **arXiv**: [2505.19561](https://arxiv.org/abs/2505.19561)  
 **代码**: [FFY0/LegoSketch_ICML](https://github.com/FFY0/LegoSketch_ICML)  
 **领域**: 模型压缩  
-**关键词**: data stream sketch, frequency estimation, memory-augmented neural network, scalability, meta-learning
+**关键词**: data stream sketch, frequency estimation, memory-augmented neural network, scalability, meta-learning  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/](https://papernotes.org/ICML2025/model_compression/lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream/)  
 
 ## 一句话总结
 

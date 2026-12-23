@@ -12,6 +12,9 @@ tags:
   - "长尾头尾分裂"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HASTE: Hardware-Aware Dynamic Sparse Training for Large Output Spaces
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/xmc-aalto/haste  
 **领域**: 模型压缩 / 极端多标签分类 / 硬件感知稀疏训练  
 **关键词**: 极端多标签分类、固定 fan-in 稀疏、组共享、Tensor Core、长尾头尾分裂  
+**网页版**: [https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/](https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/)  
 
 ## 一句话总结
 针对百万级标签的极端多标签分类，HASTE 把"每个标签独立采样 fan-in"改成"按语义分组共享 fan-in"，再配合一个吃掉高频标签的小 dense head，使得稀疏训练在 GPU 上真正跑出对应 FLOPs 的墙钟收益，前向最多 $4.4\times$、反向最多 $25\times$ 于现有稀疏基线，同时把与 dense 的精度差距收窄到几乎打平。

@@ -13,13 +13,17 @@ tags:
   - "去噪条件方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Improving Diffusion Models by Estimating the Optimal Loss Value
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X7JfjLKKLQ](https://openreview.net/forum?id=X7JfjLKKLQ)  
 **代码**: 论文承诺接收后开源（暂未公开）  
 **领域**: 扩散模型  
-**关键词**: 扩散模型, 最优损失, 训练调度, 标度律, 去噪条件方差
+**关键词**: 扩散模型, 最优损失, 训练调度, 标度律, 去噪条件方差  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/](https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/)  
 
 ## 一句话总结
 本文指出扩散模型的损失最优值并非 0 而是一个未知的正数，导致「损失大」无法区分是「数据本身难拟合」还是「模型容量不足」；作者推导出该最优损失的闭式解、设计出可扩展到大数据集的估计器（cDOL），并用它来诊断扩散训练、设计出更优的训练调度（CIFAR-10/ImageNet 上 FID 改善 2%–25%），以及让扩散模型的标度律更符合幂律。

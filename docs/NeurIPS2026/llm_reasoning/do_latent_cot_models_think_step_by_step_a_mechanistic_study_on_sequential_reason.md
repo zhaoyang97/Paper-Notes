@@ -13,13 +13,17 @@ tags:
   - "瓶颈表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00449](https://arxiv.org/abs/2602.00449)  
 **OpenReview**: [https://openreview.net/forum?id=LAS8pm4WJ6](https://openreview.net/forum?id=LAS8pm4WJ6)  
 **领域**: Reasoning  
-**关键词**: 隐式思维链, 机械可解释性, 序列推理, 任务可压缩性, 瓶颈表征
+**关键词**: 隐式思维链, 机械可解释性, 序列推理, 任务可压缩性, 瓶颈表征  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/](https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/)  
 
 ## 一句话总结
 通过对基于蒸馏的连续隐式思维链模型（CODI）在多跳多项式迭代任务上的机械可解释性剖析，发现模型在短视野下形成真实的中间桥接状态并结合直连输入做晚期融合，而在长视野下退化为仅表征末期中间状态的晚期瓶颈策略，并在不可压缩的素数模代数结构下完全崩溃。

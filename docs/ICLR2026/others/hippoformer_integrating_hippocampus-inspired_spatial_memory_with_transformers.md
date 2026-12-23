@@ -14,6 +14,9 @@ tags:
   - "测试时记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hippoformer: Integrating Hippocampus-inspired Spatial Memory with Transformers
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 类脑架构 / 序列建模 / 空间记忆  
 **关键词**: 海马体, 内嗅皮层, TEM, 网格细胞, 空间推理, Transformer, 测试时记忆  
+**网页版**: [https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/](https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/)  
 
 ## 一句话总结
 本文用一个「元 MLP 快权重」关系记忆替换 TEM 里昂贵的张量积 Hebbian 记忆，得到训练高效、自发涌现网格细胞、能泛化到长序列的结构化空间记忆 mm-TEM，再把它与单层 Transformer 并联组成 Hippoformer，用结构化长程记忆补 Transformer 的精确短程记忆，在 2D/3D 预测任务上获得更强的长程泛化。

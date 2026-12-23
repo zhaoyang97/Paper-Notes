@@ -13,13 +13,17 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Preference-based Value Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9cUdn8GKId](https://openreview.net/forum?id=9cUdn8GKId)  
 **代码**: 见补充材料（supplementary material）  
 **领域**: 强化学习 / 离线偏好强化学习  
-**关键词**: 离线 PbRL, 偏好学习, 价值对齐损失, 诱导奖励函数, 样本复杂度
+**关键词**: 离线 PbRL, 偏好学习, 价值对齐损失, 诱导奖励函数, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/offline_preference-based_value_optimization/)  
 
 ## 一句话总结
 本文提出 PVO（Preference-based Value Optimization），用一个全新的「价值对齐损失」直接优化价值函数，使其与偏好反馈一致，在拿到 $O(\varepsilon^{-2})$ 速率最优样本复杂度保证的同时，无需额外偏好学习超参就在连续控制基准上稳定地超越了一众强基线。

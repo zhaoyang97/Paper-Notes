@@ -13,13 +13,17 @@ tags:
   - "Hamiltonian Monte Carlo"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/tilted_sharpness-aware_minimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/tilted_sharpness-aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tilted Sharpness-Aware Minimization
 
 **会议**: ICML2025  
 **arXiv**: [2410.22656](https://arxiv.org/abs/2410.22656)  
 **代码**: [github.com/litian96/TSAM](https://github.com/litian96/TSAM)  
 **领域**: 优化 / Sharpness-Aware Minimization  
-**关键词**: SAM, 指数倾斜, 平坦极小值, 泛化, Hamiltonian Monte Carlo
+**关键词**: SAM, 指数倾斜, 平坦极小值, 泛化, Hamiltonian Monte Carlo  
+**网页版**: [https://papernotes.org/ICML2025/optimization/tilted_sharpness-aware_minimization/](https://papernotes.org/ICML2025/optimization/tilted_sharpness-aware_minimization/)  
 
 ## 一句话总结
 

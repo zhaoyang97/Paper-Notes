@@ -13,13 +13,17 @@ tags:
   - "puzzlehunt"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PuzzleWorld: A Benchmark for Multimodal, Open-Ended Reasoning in Puzzlehunts
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5sAsjb2jCb](https://openreview.net/forum?id=5sAsjb2jCb)  
 **代码**: https://github.com/MIT-MI/PuzzleWorld  
 **领域**: 多模态VLM / 推理评测  
-**关键词**: 开放式推理, 多模态谜题, 推理评测基准, 步骤级评分, puzzlehunt
+**关键词**: 开放式推理, 多模态谜题, 推理评测基准, 步骤级评分, puzzlehunt  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/](https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/)  
 
 ## 一句话总结
 PuzzleWorld 收集了 667 道「解谜马拉松」(puzzlehunt) 风格、没有明确题目定义的多模态谜题，给每道题标注了最终答案、逐步推理轨迹和认知技能标签，结果发现当前最强模型最终答案准确率只有 1–18%，远落后于解谜爱好者，并通过逐步评分和微调实验揭示出模型「短视推理、过度依赖语言、缺乏视觉草稿能力」三大短板。

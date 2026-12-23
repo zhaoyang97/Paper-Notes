@@ -13,13 +13,17 @@ tags:
   - "过分割/欠分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOPS: Hierarchical Open-vocabulary Part Segmentation with Attention-Aware Filtering and Affinity-Guided Enhancement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HOPS_Hierarchical_Open-vocabulary_Part_Segmentation_with_Attention-Aware_Filtering_and_Affinity-Guided_CVPR_2026_paper.html)  
 **代码**: https://github.com/TJU-IDVLab/HOPS  
 **领域**: 开放词汇分割 / 部件分割  
-**关键词**: 开放词汇部件分割, CLIP-DINO 融合, 注意力过滤, 亲和力传播, 过分割/欠分割
+**关键词**: 开放词汇部件分割, CLIP-DINO 融合, 注意力过滤, 亲和力传播, 过分割/欠分割  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/](https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/)  
 
 ## 一句话总结
 HOPS 用一套「CLIP 语义 ⊗ DINO 结构」的双向注意力融合，分两阶段把开放词汇部件分割（OVPS）做对：第一阶段用 AFM 过滤掉物体级的过分割，第二阶段用 AEM 把弱激活的小部件迭代「长」满，在 Pascal-Part-116 / ADE20K-Part-234 / PartImageNet 上全面刷新 SOTA。

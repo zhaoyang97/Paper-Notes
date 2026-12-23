@@ -14,6 +14,9 @@ tags:
   - "NSD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moving Beyond Diffusion: Hierarchy-to-Hierarchy Autoregression for fMRI-to-Image Reconstruction
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/XuZhang2/MindHier](https://github.com/XuZhang2/MindHier)  
 **领域**: 脑信号解码 / fMRI-to-Image 重建 / 视觉自回归生成  
 **关键词**: fMRI-to-Image、尺度自回归(VAR)、层级对齐、由粗到细、CLIP、NSD  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/](https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/)  
 
 ## 一句话总结
 MindHier 把 fMRI-to-image 重建从"扩散模型 + 单一静态引导"换成"尺度自回归(next-scale prediction) + 层级化神经引导"，让大脑信号按"先森林后树木"的层级逐尺度注入生成过程，在 NSD 上拿到 SOTA 语义指标的同时推理快 4.67×、结果还更确定性。

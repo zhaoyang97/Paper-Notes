@@ -12,6 +12,9 @@ tags:
   - "重建误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoBE: Mixture-of-Basis-Experts for Compressing MoE-based LLMs
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / MoE 压缩  
 **关键词**: Mixture-of-Experts, 模型压缩, 矩阵分解, 基矩阵, 重建误差  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/](https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/)  
 
 ## 一句话总结
 MoBE 把 MoE 专家的 up/gate 矩阵做秩分解 $W=AB$，再把较大的 $B$ 表示成一层内所有专家**共享的少量基矩阵**的线性组合，仅靠最小化重建误差即可把 DeepSeek-V3、Kimi-K2 等万亿级 MoE 压缩 24%–30%，精度只掉 1%–2%。

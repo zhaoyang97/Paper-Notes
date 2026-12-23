@@ -13,13 +13,17 @@ tags:
   - "多语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing the Cracks: Vulnerabilities of Retrieval-Augmented LLM-Based Machine Translation
 
 **会议**: AAAI 2026  
 **arXiv**: [2510.00829](https://arxiv.org/abs/2510.00829)  
 **代码**: [GitHub](https://github.com/ymsunny/REAL-MT-Vuln)  
 **领域**: 信息检索  
-**关键词**: 检索增强翻译, 噪声鲁棒性, 上下文过度依赖, 校准, 多语言
+**关键词**: 检索增强翻译, 噪声鲁棒性, 上下文过度依赖, 校准, 多语言  
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/](https://papernotes.org/AAAI2026/information_retrieval/exposing_the_cracks_vulnerabilities_of_retrieval-augmented_llm-based_machine_tra/)  
 
 ## 一句话总结
 开发受控噪声注入框架系统评估检索增强翻译（REAL-MT），引入Fidelity和CAR两个新指标，在10语言对×4种噪声类型上揭示模型即使面对矛盾上下文仍盲目采纳（CAR保持65-78%），大推理模型（LRM）反而更脆弱（会"合理化"错误上下文），且噪声鲁棒性与干净上下文利用率存在根本性trade-off。

@@ -13,13 +13,17 @@ tags:
   - "LLaDA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongLLaDA: Unlocking Long Context Capabilities in Diffusion LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.14429](https://arxiv.org/abs/2506.14429)  
 **代码**: [https://github.com/OpenMOSS/LongLLaDA](https://github.com/OpenMOSS/LongLLaDA)  
 **领域**: 图像生成  
-**关键词**: 扩散语言模型, 长上下文扩展, RoPE, NTK外推, LLaDA
+**关键词**: 扩散语言模型, 长上下文扩展, RoPE, NTK外推, LLaDA  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/](https://papernotes.org/AAAI2026/image_generation/longllada_unlocking_long_context_capabilities_in_diffusion_llms/)  
 
 ## 一句话总结
 

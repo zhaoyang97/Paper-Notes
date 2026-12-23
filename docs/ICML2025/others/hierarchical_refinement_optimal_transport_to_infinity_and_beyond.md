@@ -12,13 +12,17 @@ tags:
   - "大规模对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Refinement: Optimal Transport to Infinity and Beyond
 
 **会议**: ICML 2025 Oral  
 **arXiv**: [2503.03025](https://arxiv.org/abs/2503.03025)  
 **代码**: 无  
 **领域**: 最优传输 / 算法优化  
-**关键词**: 最优传输, 低秩分解, 层次细化, Monge映射, 大规模对齐
+**关键词**: 最优传输, 低秩分解, 层次细化, Monge映射, 大规模对齐  
+**网页版**: [https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/](https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/)  
 
 ## 一句话总结
 提出 Hierarchical Refinement (HiRef) 算法，通过递归求解低秩最优传输子问题来动态构建多尺度数据分区，以对数线性时间和线性空间复杂度获得完整的双射 Monge 映射，将最优传输扩展到百万级数据集。

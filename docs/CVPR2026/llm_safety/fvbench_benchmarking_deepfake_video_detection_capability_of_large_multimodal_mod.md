@@ -13,6 +13,9 @@ tags:
   - "零样本检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/IntMeGroup/FVBench  
 **领域**: 安全  
 **关键词**: 深度伪造视频检测, 大多模态模型, 跨生成器泛化, 评测基准, 零样本检测  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/](https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/)  
 
 ## 一句话总结
 FVBench 构建了目前最大的深度伪造视频检测基准（12 万+视频、42 个 SOTA 生成/编辑模型、真实/AI编辑/全AI生成三类内容），并第一次系统评测大多模态模型（LMM）的辨伪能力，得出核心结论：检测的真正难点不是在已知伪造上做监督训练，而是对**未见生成器**的零样本/跨生成器泛化。

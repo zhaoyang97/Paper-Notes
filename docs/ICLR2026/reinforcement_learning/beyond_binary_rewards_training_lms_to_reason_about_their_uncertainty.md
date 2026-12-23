@@ -13,13 +13,17 @@ tags:
   - "置信度推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ASQ649zdHm](https://openreview.net/forum?id=ASQ649zdHm)  
 **代码**: 待确认  
 **领域**: LLM推理 / 强化学习 / 不确定性校准  
-**关键词**: RLVR、校准奖励、Brier 分数、恰当评分规则、置信度推理
+**关键词**: RLVR、校准奖励、Brier 分数、恰当评分规则、置信度推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/)  
 
 ## 一句话总结
 这篇论文提出 RLCR（Reinforcement Learning with Calibration Rewards），在标准的"二元正确性奖励"上叠加一个 Brier 分数项，让推理模型在给出答案的同时输出一个**校准过的置信度**，在几乎不损失准确率的前提下把期望校准误差从 0.37 降到 0.03（HotpotQA），并在分布外任务上反转了普通 RL"越训越自信、越训越乱"的退化趋势。

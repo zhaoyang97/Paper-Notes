@@ -13,13 +13,17 @@ tags:
   - "Textual Inversion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AID-AppEAL: Automatic Image Dataset and Algorithm for Content Appeal Enhancement and Assessment Labeling
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.05546](https://arxiv.org/abs/2407.05546)  
 **代码**: [https://github.com/SherryXTChen/AID-Appeal](https://github.com/SherryXTChen/AID-Appeal)  
 **领域**: 图像质量评估 / 推荐系统  
-**关键词**: Image Content Appeal, Aesthetics Assessment, Dataset Creation, Stable Diffusion, Textual Inversion
+**关键词**: Image Content Appeal, Aesthetics Assessment, Dataset Creation, Stable Diffusion, Textual Inversion  
+**网页版**: [https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)  
 
 ## 一句话总结
 首次提出图像内容吸引力评估（ICAA）任务，区别于传统美学评估（IAA），设计了一套自动化数据集生成 + 吸引力估计 + 吸引力增强的完整 pipeline，用 Stable Diffusion + Textual Inversion 实现零人工标注的大规模数据集构建。

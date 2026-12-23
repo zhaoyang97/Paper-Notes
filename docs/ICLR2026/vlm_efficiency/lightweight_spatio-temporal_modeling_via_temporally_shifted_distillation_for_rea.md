@@ -14,6 +14,9 @@ tags:
   - "MobileCLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Spatio-Temporal Modeling via Temporally Shifted Distillation for Real-Time Accident Anticipation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 高效多模态 / 视频理解 / 交通事故预测  
 **关键词**: 事故预测, 知识蒸馏, RWKV, 时空建模, 边缘部署, MobileCLIP  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/](https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/)  
 
 ## 一句话总结
 用一个**冻结的纯图像 CLIP 教师 + 时间偏移蒸馏**，让轻量 RepMixer+RWKV 学生在不做大规模视频预训练的前提下学到"预测未来帧"的时序能力，在 DAD/CCD 事故预测基准上达到 SOTA，且模型比对手小 3–7×、能在 Jetson Orin Nano 上 80 FPS 实时跑。

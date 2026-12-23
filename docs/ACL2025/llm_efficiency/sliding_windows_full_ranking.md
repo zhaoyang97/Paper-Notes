@@ -13,6 +13,9 @@ tags:
   - "Importance-Aware Loss"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sliding Windows Are Not the End: Exploring Full Ranking with Long-Context Large Language Models
 
 **会议**: ACL 2025 (Long Paper)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/8421BCD/fullrank](https://github.com/8421BCD/fullrank)  
 **领域**: LLM效率  
 **关键词**: LLM Reranking, Passage Ranking, Long-Context LLM, Listwise Ranking, Importance-Aware Loss  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/](https://papernotes.org/ACL2025/llm_efficiency/sliding_windows_full_ranking/)  
 
 ## 一句话总结
 本文系统研究了长上下文LLM在段落排序中的应用，提出用 full ranking（一次性排序所有段落）替代传统滑动窗口策略，并设计了多轮滑动窗口标签构造方法和重要性感知损失函数来微调 full ranking 模型，在效率提升约30-65%的同时实现了排序效果的全面超越。

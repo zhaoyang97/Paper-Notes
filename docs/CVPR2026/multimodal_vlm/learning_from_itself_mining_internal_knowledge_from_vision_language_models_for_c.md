@@ -13,13 +13,17 @@ tags:
   - "内部知识挖掘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Itself: Mining Internal Knowledge from Vision Language Models for Continual Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Learning_from_Itself_Mining_Internal_Knowledge_from_Vision_Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/jordangong/continual-learning ⚠️ 以原文为准  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: CLIP持续学习, 伪标题, 自蒸馏, 自适应互蒸馏, 内部知识挖掘
+**关键词**: CLIP持续学习, 伪标题, 自蒸馏, 自适应互蒸馏, 内部知识挖掘  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/)  
 
 ## 一句话总结
 针对 CLIP 做持续学习时存在的「文本分布鸿沟」和「视觉/双编码器性能错配」两大病灶，本文提出 Learning from Itself（LfI）：让冻结的 CLIP 给每张图优化生成自己的「伪标题」token 来补回预训练式的训练信号，再用一个临时视觉原型分类器与 CLIP 头互相自适应蒸馏，使强者多教、弱者多学，推理时只保留原始 CLIP——在多个持续学习基准上刷到 SOTA，且全程不依赖任何外部大模型。

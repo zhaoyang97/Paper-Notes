@@ -14,6 +14,9 @@ tags:
   - "推理验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundational Automatic Evaluators: Scaling Multi-Task Generative Evaluator Training for Reasoning-Centric Domains
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评估 / 生成式评估器 / 奖励模型  
 **关键词**: 自动评估器, LLM-as-Judge, 生成式奖励模型, 多任务训练, 拒绝采样 SFT, 推理验证  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/](https://papernotes.org/ICLR2026/llm_evaluation/foundational_automatic_evaluators_scaling_multi-task_generative_evaluator_traini/)  
 
 ## 一句话总结
 本文反其道而行——不追逐 RL 等新方法，而是把"数据规模化"做到极致：精心策划 250 万条覆盖 5 类评估任务、多个推理域的训练样本，用简单稳定的迭代拒绝采样 SFT 训出 FARE 系列评估器（8B 与 20B），其中 8B 挑战更大的 RL 专用评估器，20B 超越 70B+ 开源评估器，并在重排序、RL 验证、领域续训等真实下游场景中显著见效。

@@ -12,13 +12,17 @@ tags:
   - "初始化剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sign-In to the Lottery: Reparameterized Sparse Training from Scratch
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.12801](https://arxiv.org/abs/2504.12801)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 稀疏训练, 彩票假说, 符号翻转, 重参数化, 初始化剪枝
+**关键词**: 稀疏训练, 彩票假说, 符号翻转, 重参数化, 初始化剪枝  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/](https://papernotes.org/NeurIPS2025/others/sign-in_to_the_lottery_reparameterizing_sparse_training_from_scratch/)  
 
 ## 一句话总结
 本文发现稀疏网络从头训练(PaI)性能差的根本原因是无法像dense-to-sparse方法那样学习正确的参数符号，为此提出Sign-In重参数化方法（θ=m⊙w），通过引入内部自由度来促进符号翻转，理论证明其能解决一种互补于过参数化的符号翻转情况，实验中显著提升了稀疏从头训练的性能。

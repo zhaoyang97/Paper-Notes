@@ -13,13 +13,17 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlcheMinT: Fine-grained Temporal Control for Multi-Reference Consistent Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Girish_AlcheMinT_Fine-grained_Temporal_Control_for_Multi-Reference_Consistent_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://snap-research.github.io/Video-AlcheMinT）  
 **领域**: 视频生成 / 主体驱动个性化  
-**关键词**: 主体到视频生成, 时间戳控制, RoPE, 多参考一致性, DiT
+**关键词**: 主体到视频生成, 时间戳控制, RoPE, 多参考一致性, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/](https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/)  
 
 ## 一句话总结
 AlcheMinT 给主体驱动的视频生成补上了「时间维度」的控制：用同一个 VAE 把参考图直接编码成 token 拼进视频 token 流（不加任何 cross-attention），再用一种加权混合 RoPE 频率的位置编码（WeRoPE）让每个参考主体只在用户指定的时间区间里被视频 token 强烈关注，从而精确控制多个主体在视频中何时出现、何时消失，且视频质量与现有 SOTA 个性化方法持平。

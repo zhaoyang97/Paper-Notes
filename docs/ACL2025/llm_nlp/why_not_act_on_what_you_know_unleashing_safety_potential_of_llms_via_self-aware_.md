@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Not Act on What You Know? Unleashing Safety Potential of LLMs via Self-Aware Guard Enhancement
 
 **会议**: ACL2025  
 **arXiv**: [2505.12060](https://arxiv.org/abs/2505.12060)  
 **代码**: [NJUNLP/SAGE](https://github.com/NJUNLP/SAGE)  
 **领域**: LLM/NLP  
-**关键词**: 越狱防御, 安全对齐, 判别-生成差距, 免训练, 可解释性
+**关键词**: 越狱防御, 安全对齐, 判别-生成差距, 免训练, 可解释性  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/](https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/)  
 
 ## 一句话总结
 

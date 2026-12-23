@@ -13,13 +13,17 @@ tags:
   - "ALFWorld"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflexGrad: Within-Episode Failure Recovery in LLM Agents via Progress-Gated Dual-Process Routing
 
 **会议**: ICML 2026 Workshop (FoGen)  
 **arXiv**: [2511.14584](https://arxiv.org/abs/2511.14584)  
 **代码**: https://github.com/qpiai/reflexgrad (有)  
 **领域**: LLM Agent / 失败恢复 / 推理时学习  
-**关键词**: 双过程架构、进度门控路由、TextGrad、Reflexion、ALFWorld
+**关键词**: 双过程架构、进度门控路由、TextGrad、Reflexion、ALFWorld  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/](https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/)  
 
 ## 一句话总结
 ReflexGrad 把 TextGrad 的"每 3 步局部梯度精调"作为快过程、把 Reflexion 风格的"连续低分触发的因果重规划"作为慢过程，用一条进度门控路由规则在**同一个 episode 内**无示范地切换两者，在 ALFWorld 134 任务上把 Qwen-3-8B 从 35.1% 拉到 75.4%（+40.3pp），并在算力对等条件下击败 1-shot 的 LATS / ToT / Self-Refine。

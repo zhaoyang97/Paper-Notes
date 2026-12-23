@@ -13,13 +13,17 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene Understanding
 
 **会议**: ICML 2026  
 **arXiv**: [2603.04976](https://arxiv.org/abs/2603.04976)  
 **代码**: 见项目主页（论文称 Code is available on project page）  
 **领域**: 多模态VLM / 3D视觉 / 强化学习  
-**关键词**: RLVR, GRPO, 可验证奖励, 视频3D感知, 空间推理
+**关键词**: RLVR, GRPO, 可验证奖励, 视频3D感知, 空间推理  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/](https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/)  
 
 ## 一句话总结
 把面向 LLM 的「可验证奖励强化学习（RLVR）」搬到视频驱动的 3D 场景理解上：用 GRPO 直接以 3D IoU、F1、准确率等评测指标当奖励来微调一个 4B 的 3D-aware VLM，让训练目标和评测口径对齐，最终在 3D 视频检测、3D 视觉定位、空间推理三类任务上以 4B 参数反超 8B 基线。

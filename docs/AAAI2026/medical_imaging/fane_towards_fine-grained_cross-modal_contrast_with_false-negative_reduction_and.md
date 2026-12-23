@@ -7,6 +7,9 @@ tags:
   - "医学图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaNe: Towards Fine-Grained Cross-Modal Contrast with False-Negative Reduction and Text-Conditioned Sparse Attention
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: [https://github.com/Aventador8/FaNe](https://github.com/Aventador8/FaNe)
 - **领域**: 医学图像
 - **关键词**: 视觉-语言预训练, 假阴性消除, 稀疏注意力, 细粒度对齐, 对比学习, 医学影像
+- **网页版**: [https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/](https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/)
 
 ## 一句话总结
 

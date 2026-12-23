@@ -13,13 +13,17 @@ tags:
   - "评分模板"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align to Misalign: Automatic LLM Jailbreak with Meta-Optimized LLM Judges
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gGjwMNAYAr](https://openreview.net/forum?id=gGjwMNAYAr)  
 **代码**: https://github.com/hamin2065/AMIS  
 **领域**: LLM安全 / 越狱攻击 / 红队测试  
-**关键词**: 越狱攻击, 元优化, LLM评判, 双层优化, 评分模板
+**关键词**: 越狱攻击, 元优化, LLM评判, 双层优化, 评分模板  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/](https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/)  
 
 ## 一句话总结
 AMIS 把"自动越狱"从"只优化攻击提示"升级为"同时进化攻击提示和评分模板"的双层元优化框架——内层用细粒度连续评分指导提示迭代，外层用一个新提出的"ASR 对齐分数"反过来优化评分模板，让评分越来越贴近真实攻击成败，最终在 Claude-4-Sonnet 上打到 100% ASR，平均超出基线 70 多个百分点。

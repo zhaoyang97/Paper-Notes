@@ -13,13 +13,17 @@ tags:
   - "AnimateDiff+ControlNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-Stylist: Video Stylization via Collaboration and Reflection of MLLM Agents
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12077](https://arxiv.org/abs/2503.12077)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 视频风格化, 多Agent协作, MLLM自反思, 风格树搜索, AnimateDiff+ControlNet
+**关键词**: 视频风格化, 多Agent协作, MLLM自反思, 风格树搜索, AnimateDiff+ControlNet  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/](https://papernotes.org/CVPR2025/multimodal_vlm/v-stylist_video_stylization_via_collaboration_and_reflection_of_mllm_agents/)  
 
 ## 一句话总结
 提出 V-Stylist，一个基于 MLLM 多 agent 协作和反思的视频风格化系统，通过 Video Parser（视频分镜）、Style Parser（风格树搜索）和 Style Artist（多轮自反思渲染）三个角色协作，在复杂转场视频和开放风格描述上实现 SOTA，整体指标超越 FRESCO 6.05%。

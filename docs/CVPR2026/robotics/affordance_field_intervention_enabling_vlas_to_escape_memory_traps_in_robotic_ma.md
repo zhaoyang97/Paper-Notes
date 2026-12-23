@@ -13,13 +13,17 @@ tags:
   - "即插即用干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affordance Field Intervention: Enabling VLAs to Escape Memory Traps in Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Affordance_Field_Intervention_Enabling_VLAs_to_Escape_Memory_Traps_in_CVPR_2026_paper.html)  
 **代码**: https://vla-afi.github.io/ (项目页)  
 **领域**: 具身智能 / VLA 机器人操作  
-**关键词**: VLA, 空间可供性场, 记忆陷阱, 分布偏移, 即插即用干预
+**关键词**: VLA, 空间可供性场, 记忆陷阱, 分布偏移, 即插即用干预  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/](https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/)  
 
 ## 一句话总结
 针对 VLA 模型在场景扰动下"照搬训练轨迹、把机械臂开向旧位置"的记忆陷阱问题，本文用一个无需训练的 3D 空间可供性场（SAF）作为即插即用插件：靠本体感受检测陷阱、回滚到安全历史位姿、再用 SAF 采样路点并对 VLA 候选轨迹按累积可供性打分重排，在真实平台 OOD 场景上平均提升 23.5%。

@@ -13,13 +13,17 @@ tags:
   - "安全基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolving Contextual Safety in Multi-Modal Large Language Models via Inference-Time Self-Reflective Memory
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.15800](https://arxiv.org/abs/2603.15800)  
 **代码**: [https://EchoSafe-mllm.github.io](https://EchoSafe-mllm.github.io)  
 **领域**: 多模态VLM  
-**关键词**: MLLM安全, 上下文安全, 自反思记忆, 推理时防御, 安全基准
+**关键词**: MLLM安全, 上下文安全, 自反思记忆, 推理时防御, 安全基准  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/](https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/)  
 
 ## 一句话总结
 提出 MM-SafetyBench++ 基准和 EchoSafe 框架，通过推理时维护自反思记忆库来累积安全洞察，使 MLLM 能够根据上下文区分看起来相似但安全意图不同的场景，无需训练即可提升上下文安全性。

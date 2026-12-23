@@ -13,6 +13,9 @@ tags:
   - "覆盖率驱动生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverting the Shield: Systematically Generating Safety Tests from Policy Specifications
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/huac-lxy/POLARIS  
 **领域**: LLM安全评测 / 规约驱动测试  
 **关键词**: 安全策略规约, 形式化测试, 红队评测, 一阶逻辑, 覆盖率驱动生成  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/](https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/)  
 
 ## 一句话总结
 POLARIS把自然语言安全策略先编译成一阶逻辑规约，再构造语义策略图并系统遍历生成测试查询，从而让LLM安全评测从启发式红队转向可追踪、可覆盖、可复现的规约驱动测试。

@@ -13,13 +13,17 @@ tags:
   - "有界个性化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07629](https://arxiv.org/abs/2606.07629)  
 **代码**: 无（position paper）  
 **领域**: 对齐RLHF / LLM个性化  
-**关键词**: 偏好聚合, 个性化对齐, RLHF, 社会选择理论, 有界个性化
+**关键词**: 偏好聚合, 个性化对齐, RLHF, 社会选择理论, 有界个性化  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/](https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/)  
 
 ## 一句话总结
 这是一篇立场论文，主张当前 RLHF 把多元人类偏好聚合成单一奖励信号、本质上是在优化一个"谁都不是"的平均用户，作者从社会选择理论与跨人群实证两路论证个性化对齐的必要性，并提出一套"保留普适安全约束、只在合法维度上做个性化"的有界个性化框架与研究议程。

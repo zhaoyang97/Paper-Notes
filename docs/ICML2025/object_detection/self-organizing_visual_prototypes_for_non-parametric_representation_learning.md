@@ -14,12 +14,16 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Organizing Visual Prototypes for Non-Parametric Representation Learning
 
 **会议**: ICML 2025  
 **arXiv**: [2505.21533](https://arxiv.org/abs/2505.21533)  
 **领域**: 目标检测  
-**关键词**: 自监督学习, 非参数化原型, 支持嵌入, 表征学习, 掩码图像建模, Vision Transformer
+**关键词**: 自监督学习, 非参数化原型, 支持嵌入, 表征学习, 掩码图像建模, Vision Transformer  
+**网页版**: [https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/](https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/)  
 
 ## 一句话总结
 

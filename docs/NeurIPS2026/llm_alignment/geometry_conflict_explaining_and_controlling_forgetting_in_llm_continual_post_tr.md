@@ -13,6 +13,9 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wyy-code/GCWM](https://github.com/wyy-code/GCWM)  
 **领域**: LLM对齐  
 **关键词**: 持续后训练、灾难性遗忘、任务几何、几何冲突、模型融合、Wasserstein重心  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/](https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDA: Agentic Systems for Collaborative Data Visualization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **项目页**: [https://coda-agent.github.io/CoDA/](https://coda-agent.github.io/CoDA/)  
 **领域**: Agent / LLM 代码生成 / 数据可视化  
 **关键词**: 多智能体系统, 自然语言转可视化, 元数据预处理, 自反思, 代码生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/](https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/)  
 
 ## 一句话总结
 CoDA 把"自然语言生成数据可视化"重新建模成一个多智能体协作问题，用 8 个各司其职的 LLM 智能体分阶段完成理解、规划、生成与自反思，靠"只读元数据不读原始数据"绕开 token 上限、靠"质量驱动的反思回环"反复打磨图表，在 MatplotBench / Qwen / DA-Code 上把整体得分较强基线最高提升 41.5%。

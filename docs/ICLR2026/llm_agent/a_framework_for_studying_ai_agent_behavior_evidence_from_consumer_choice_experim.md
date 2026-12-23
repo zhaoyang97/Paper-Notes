@@ -14,6 +14,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: abxlab.media.mit.edu（开源 benchmark）  
 **领域**: LLM Agent / 行为科学 / AI 安全  
 **关键词**: 智能体决策、消费者选择、行为偏差、nudge、中间人框架、benchmark  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/](https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/)  
 
 ## 一句话总结
 作者提出 **ABXLAB**——一个实时拦截并改写网页内容的"中间人"框架，把任意购物网站变成可控的行为实验场，系统性地测量 17 个主流 LLM 智能体在价格、评分、展示顺序、心理 nudge 等线索下的选择偏差，发现智能体比人类更容易被操纵，偏差幅度可达人类的 3–10 倍。

@@ -13,13 +13,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Code-Induced Reasoning in LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LIv0bfJZIi](https://openreview.net/forum?id=LIv0bfJZIi)  
 **代码**: 待确认（论文提供 Code / Data 链接）  
 **领域**: LLM推理  
-**关键词**: 代码训练数据, 推理能力, 受控扰动, 数据中心分析, 监督微调
+**关键词**: 代码训练数据, 推理能力, 受控扰动, 数据中心分析, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/on_code-induced_reasoning_in_llms/)  
 
 ## 一句话总结
 这篇论文用一套数据中心的受控实验框架（10 种编程语言的平行指令数据 + 十余种结构/语义扰动 + 5 个模型家族 8 个规模、共 3,331 次实验），系统拆解"代码数据到底是哪一部分在帮助 LLM 推理"，得出结论：真正关键的是代码的**结构性骨架**而非冗长的表层细节，伪代码/流程图等抽象能等价替代代码，甚至被破坏的代码只要保留表层规律性仍然有效。

@@ -13,13 +13,17 @@ tags:
   - "KDE-NLL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parametric Prior Mapping Framework for Non-stationary Probabilistic Time Series Forecasting
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23402](https://arxiv.org/abs/2605.23402)  
 **代码**: https://github.com/ljl8336/PPM (有)  
 **领域**: 时间序列  
-**关键词**: 概率时序预测、非平稳性、参数化先验、push-forward 映射、KDE-NLL
+**关键词**: 概率时序预测、非平稳性、参数化先验、push-forward 映射、KDE-NLL  
+**网页版**: [https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/](https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/)  
 
 ## 一句话总结
 PPM 用一个轻量编码器从历史序列里推断出 context-aware 高斯先验，再用一个两层 MLP 把这个先验"推前"成完整的预测分布，用 KDE-NLL + 均值 MSE 联合训练，在七个时序基准上同时打过 DeepAR 和 NsDiff 等扩散模型，推理还快 2× 到 100×。

@@ -13,13 +13,17 @@ tags:
   - "随机效用理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturbed Dynamic Time Warping: A Probabilistic Framework and Generalized Variants
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gxCOTacltM](https://openreview.net/forum?id=gxCOTacltM)  
 **代码**: 随补充材料提供（UCR 数据集公开）  
 **领域**: 时间序列 / 可微动态规划  
-**关键词**: 动态时间规整, soft-DTW, 扰动优化, 广义极值分布, 随机效用理论
+**关键词**: 动态时间规整, soft-DTW, 扰动优化, 广义极值分布, 随机效用理论  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/](https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/)  
 
 ## 一句话总结
 本文用"给对齐代价加随机噪声再取期望最小"的扰动优化视角重新解释了 soft-DTW（证明它恰好是 Gumbel 噪声下的特例），并把噪声推广到广义极值（GEV）分布，得到带可调偏斜度的 nested-soft-DTW（ns-DTW），在时间序列重心计算、聚类和分类上稳定优于 soft-DTW。

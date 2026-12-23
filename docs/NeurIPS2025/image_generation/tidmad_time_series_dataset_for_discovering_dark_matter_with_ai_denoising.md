@@ -13,13 +13,17 @@ tags:
   - "信号恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIDMAD: Time Series Dataset for Discovering Dark Matter with AI Denoising
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2406.04378](https://arxiv.org/abs/2406.04378)  
 **代码**: [GitHub](https://github.com/jessicafry/TIDMAD)  
 **领域**: 数据集 / 时间序列去噪  
-**关键词**: 暗物质探测, 时间序列去噪, ABRACADABRA, 基准数据集, 信号恢复
+**关键词**: 暗物质探测, 时间序列去噪, ABRACADABRA, 基准数据集, 信号恢复  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/](https://papernotes.org/NeurIPS2025/image_generation/tidmad_time_series_dataset_for_discovering_dark_matter_with_ai_denoising/)  
 
 ## 一句话总结
 

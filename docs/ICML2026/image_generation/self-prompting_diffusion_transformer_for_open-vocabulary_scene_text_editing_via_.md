@@ -13,13 +13,17 @@ tags:
   - "开放词表"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Prompting Diffusion Transformer for Open-Vocabulary Scene Text Editing via In-Context Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.15523](https://arxiv.org/abs/2605.15523)  
 **代码**: https://hongxiii.github.io/mstedit (项目页)  
 **领域**: 扩散模型 / 图像编辑 / 场景文字编辑  
-**关键词**: 场景文字编辑, MM-DiT, 自提示, 上下文学习, 开放词表
+**关键词**: 场景文字编辑, MM-DiT, 自提示, 上下文学习, 开放词表  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/](https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/)  
 
 ## 一句话总结
 本文提出一种基于 FLUX-Fill (MM-DiT) 的自提示场景文字编辑方法：直接从原图裁出风格 prompt、用 Pillow 渲染出 glyph prompt，两者与 masked image 沿通道拼接后送入扩散 backbone，再用 4000 张 Nano Banana Pro 生成的高质量配对图做 cooldown 训练，从而在 13 种语言上同时实现开放词表与原始风格一致的文字替换。

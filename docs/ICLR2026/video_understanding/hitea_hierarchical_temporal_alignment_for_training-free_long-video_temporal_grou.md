@@ -13,6 +13,9 @@ tags:
   - "候选片段精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiTeA: Hierarchical Temporal Alignment for Training-Free Long-Video Temporal Grounding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/camellia517/HiTea  
 **领域**: 视频理解  
 **关键词**: 长视频时序定位, 训练-free, 层级时间分解, 视频语言模型, 候选片段精炼  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/](https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/)  
 
 ## 一句话总结
 HiTeA 用事件-场景-动作的层级时间分解为长视频生成多粒度候选片段，再用冻结的 VideoCLIP 与 Qwen2.5-VL 做查询条件匹配和候选精炼，在不做任何任务训练的前提下显著提升长视频 temporal grounding。

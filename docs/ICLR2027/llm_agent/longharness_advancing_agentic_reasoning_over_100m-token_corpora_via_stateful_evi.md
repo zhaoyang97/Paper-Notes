@@ -13,13 +13,17 @@ tags:
   - "语料级问答"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongHarness: Advancing Agentic Reasoning over 100M-Token Corpora via Stateful Evidence Management
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.13075](https://arxiv.org/abs/2610.13075)  
 **OpenReview**: [https://openreview.net/forum?id=6BgHc3SjtG](https://openreview.net/forum?id=6BgHc3SjtG)  
 **领域**: LLM Agent  
-**关键词**: 长上下文推理, 智能体运行框架, 证据生命周期管理, 状态化推理, 语料级问答
+**关键词**: 长上下文推理, 智能体运行框架, 证据生命周期管理, 状态化推理, 语料级问答  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/](https://papernotes.org/ICLR2027/llm_agent/longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi/)  
 
 ## 一句话总结
 本文提出免训练、模型无关的智能体运行框架 LongHarness，通过将可溯源的持久证据库与动态演化的结论状态显式解耦并双向耦合，在 100M 词元级超长语料推理任务 OfficeQA Pro V1/V2 上分别领先最强竞品框架 Claude Code 12.0 个百分点和 Codex 18.9 个百分点。

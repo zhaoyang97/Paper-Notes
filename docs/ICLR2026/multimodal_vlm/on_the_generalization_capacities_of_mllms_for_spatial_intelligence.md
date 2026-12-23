@@ -13,13 +13,17 @@ tags:
   - "几何先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization Capacities of MLLMs for Spatial Intelligence
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.06704](https://arxiv.org/abs/2603.06704)  
 **代码**: [github.com/Vegetebird/CA-MLLM](https://github.com/Vegetebird/CA-MLLM)  
 **领域**: 3D空间理解 / MLLM  
-**关键词**: 相机感知, 空间智能, 跨相机泛化, 3D定位, 几何先验
+**关键词**: 相机感知, 空间智能, 跨相机泛化, 3D定位, 几何先验  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/](https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/)  
 
 ## 一句话总结
 

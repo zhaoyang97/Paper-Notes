@@ -14,6 +14,9 @@ tags:
   - "clinical reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMedAgent-RL: Optimizing Multi-Agent Collaboration for Multimodal Medical Reasoning
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未开源  
 **领域**: LLM Agent  
 **关键词**: multi-agent collaboration, reinforcement learning, medical VQA, curriculum learning, GRPO, clinical reasoning  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/](https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/)  
 
 ## 一句话总结
 提出 MMedAgent-RL，通过 RL 优化模拟临床会诊流程（分诊→专科→主治）的多智能体系统，核心创新是课程学习引导的熵感知 RL（C-MARL），让主治医师智能体在面对正确/冲突/错误的专科意见时分别采取不同的探索-利用策略，在域内外共 5 个医学 VQA 基准上实现 SOTA。

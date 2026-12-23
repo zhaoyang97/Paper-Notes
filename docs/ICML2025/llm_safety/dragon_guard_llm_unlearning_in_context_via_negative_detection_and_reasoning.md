@@ -14,13 +14,17 @@ tags:
   - "有害知识移除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
 **会议**: ICML2025  
 **arXiv**: [2511.05784](https://arxiv.org/abs/2511.05784)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: LLM 遗忘, 上下文学习, chain-of-thought, training-free, 隐私保护, 有害知识移除
+**关键词**: LLM 遗忘, 上下文学习, chain-of-thought, training-free, 隐私保护, 有害知识移除  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 
 ## 一句话总结
 提出 DRAGON，一种无需微调的 LLM 遗忘框架，通过双层检测模块识别需遗忘的 prompt，再由 CoT guard 模型生成推理指令做上下文干预，在不修改模型参数的前提下实现高效遗忘。

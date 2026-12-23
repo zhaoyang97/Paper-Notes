@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQGAN: Product-Quantised Image Representation for High-Quality Image Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D8oqcochgq](https://openreview.net/forum?id=D8oqcochgq)  
 **代码**: 待确认  
 **领域**: 图像生成 / 离散表示 / 扩散模型  
-**关键词**: 乘积量化, 图像 tokenizer, VQGAN, 潜空间表示, Stable Diffusion
+**关键词**: 乘积量化, 图像 tokenizer, VQGAN, 潜空间表示, Stable Diffusion  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/](https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/)  
 
 ## 一句话总结
 PQGAN 把经典的乘积量化（Product Quantisation, PQ）塞进 VQGAN 的量化模块，把每个潜向量切成 $S$ 个子空间各自量化，从而用很小的子码本组合出指数级大的"虚拟码本"，在 ImageNet 重建上把 PSNR 从 27 dB 拉到 37.4 dB、FID 低至 0.036，甚至超过连续 VAE，并且能直接塞进预训练扩散模型实现翻倍分辨率或数倍提速。

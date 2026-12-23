@@ -13,13 +13,17 @@ tags:
   - "AI imagery"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/jutters/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/jutters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Jutters"
 
 **会议**: NeurIPS 2025 (Creative AI Track)  
 **arXiv**: [2601.11532](https://arxiv.org/abs/2601.11532)  
 **代码**: 无（艺术装置项目）  
 **领域**: AIGC检测  
-**关键词**: AI-generated content, art installation, human-AI interaction, digital curation, AI imagery
+**关键词**: AI-generated content, art installation, human-AI interaction, digital curation, AI imagery  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/jutters/](https://papernotes.org/NeurIPS2025/aigc_detection/jutters/)  
 
 ## 一句话总结
 通过荷兰传统"jutters"（海岸拾荒者）的隐喻，构建了一个融合真实海滩碎片与AI生成图像/视频的沉浸式装置艺术，引导参观者以拾荒者心态反思如何对待AI生成内容。

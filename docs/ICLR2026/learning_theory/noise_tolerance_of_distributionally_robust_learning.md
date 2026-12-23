@@ -15,6 +15,9 @@ tags:
   - "噪声尺度分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise Tolerance of Distributionally Robust Learning
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 论文称已开源（正文 "Code available"，未给出具体链接）  
 **领域**: 学习理论 / 分布鲁棒优化 / 噪声鲁棒回归  
 **关键词**: Wasserstein 距离, 分布鲁棒学习 (WDRL), 加性噪声鲁棒性, 算子学习, 噪声尺度分析  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/](https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/)  
 
 ## 一句话总结
 本文揭示主流的 Wasserstein 分布鲁棒学习 (WDRL) 在回归函数非凸、非 Lipschitz 时对全局加性噪声并无鲁棒增益，进而提出与模型结构无关的 Wasserstein Batch Matching (WBM)：在 batch 内对预测分布与响应分布做最优传输匹配，理论上把损失对噪声的线性敏感项压成立方衰减，实验在 PDE 算子学习与电网时序预测上以约 10 倍更低的计算成本超过 MSE 与各类 DRO。

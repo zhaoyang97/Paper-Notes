@@ -13,13 +13,17 @@ tags:
   - "高分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catching the Details: Self-Distilled RoI Predictors for Fine-Grained MLLM Perception
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cox6AaRyan](https://openreview.net/forum?id=Cox6AaRyan)  
 **代码**: https://github.com/YuHengsss/SD-RPN  
 **领域**: 多模态VLM  
-**关键词**: 细粒度感知, RoI 定位, 自蒸馏, 注意力去噪, 高分辨率
+**关键词**: 细粒度感知, RoI 定位, 自蒸馏, 注意力去噪, 高分辨率  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/](https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/)  
 
 ## 一句话总结
 本文提出 SD-RPN（Self-Distilled Region Proposal Network），把 MLLM 中间层那张又脏又糊的注意力图，经过去噪和选择性打标做成高质量伪标签，再用它训练一个挂在冻结主干上的小型 RPN，让模型在单次部分前向中就预测出感兴趣区域（RoI）；仅用 10K 问答对训练，就在 TextVQA / DocVQA / V-Star 等未见基准上拿到 10%+ 的绝对准确率提升。

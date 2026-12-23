@@ -13,13 +13,17 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAPO：用半监督强化学习增强 LLM 推理
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3K1y4KbWAx](https://openreview.net/forum?id=3K1y4KbWAx)  
 **代码**: https://github.com/ShenzhiYang2000/TRAPO  
 **领域**: LLM推理  
-**关键词**: RLVR, 半监督学习, 通过率轨迹, 伪标签, 数据效率
+**关键词**: RLVR, 半监督学习, 通过率轨迹, 伪标签, 数据效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/](https://papernotes.org/ICLR2026/llm_reasoning/trapo_a_semi-supervised_reinforcement_learning_framework_for_boosting_llm_reason/)  
 
 ## 一句话总结
 TRAPO 提出半监督 RLVR 范式，用一小撮带标注样本「锚定」无标注样本的一致性奖励，并通过比对有/无标注样本的「通过率轨迹」相似度来挑选可靠的无标注样本，仅用 1K 标注 + 3K 无标注就以 42.6% 平均准确率超过用 45K 无标注训练的最强无监督方法（38.3%），用 10% 标注量即可追平全监督。

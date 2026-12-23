@@ -13,13 +13,17 @@ tags:
   - "两阶段强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asking like Socrates: Socrates helps VLMs understand remote sensing images
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.22396](https://arxiv.org/abs/2511.22396)  
 **代码**: [https://geox-lab.github.io/Asking_like_Socrates](https://geox-lab.github.io/Asking_like_Socrates)  
 **领域**: 遥感 / 多模态推理  
-**关键词**: 遥感图像理解, 证据链推理, 伪推理问题, Socratic方法, 两阶段强化学习
+**关键词**: 遥感图像理解, 证据链推理, 伪推理问题, Socratic方法, 两阶段强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/](https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/)  
 
 ## 一句话总结
 揭示遥感VLM中的"伪推理"现象（显式推理链反而导致性能下降），归因于"一瞥效应"（单次粗浅感知不足），提出RS-EoT(Evidence-of-Thought)迭代证据搜索范式，通过SocraticAgent自博弈合成推理轨迹做SFT冷启动，再用两阶段渐进RL（grounding→VQA）增强和泛化，RS-EoT-7B在多个遥感VQA和grounding基准上达SOTA。

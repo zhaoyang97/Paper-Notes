@@ -13,13 +13,17 @@ tags:
   - "采样保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Diffusion Models for Symmetric Manifolds
 
 **会议**: ICML 2025  
 **arXiv**: [2505.21640](https://arxiv.org/abs/2505.21640)  
 **代码**: 无  
 **领域**: 扩散模型 / 流形生成模型  
-**关键词**: 对称流形, 黎曼扩散模型, 热核绕过, Itô引理, 采样保证
+**关键词**: 对称流形, 黎曼扩散模型, 热核绕过, Itô引理, 采样保证  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/](https://papernotes.org/ICML2025/image_generation/efficient_diffusion_models_for_symmetric_manifolds/)  
 
 ## 一句话总结
 

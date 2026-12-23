@@ -13,6 +13,9 @@ tags:
   - "RVQ-VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open the Motion Door: Atomic Motion Decomposition and Recomposition for Open-Vocabulary Motion Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页 https://vankouf.github.io/OpenTheMotionDoor/  
 **领域**: 人体理解 / 文本驱动动作生成  
 **关键词**: 文本到动作, 开放词表, 原子动作, 分解-重组, RVQ-VAE  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/](https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/)  
 
 ## 一句话总结
 针对文本到动作（T2M）模型在训练集外文本上泛化差的问题，本文提出"原子动作分解-重组"框架：先把任意原始文本拆成各身体部位、各时间段的低层"原子动作"描述，再学习把这些原子动作重新组合成完整动作，仅用 HumanML3D 训练就能在两个域外数据集（IDEA400、Mixamo）上大幅超越 SOTA。

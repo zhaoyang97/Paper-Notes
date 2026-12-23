@@ -13,13 +13,17 @@ tags:
   - "隐式场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZipMap: Linear-Time Stateful 3D Reconstruction via Test-Time Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://haian-jin.github.io/ZipMap)  
 **领域**: 几何匹配与定位  
-**关键词**: 前馈3D重建、Test-Time Training、线性复杂度、有状态表示、隐式场景
+**关键词**: 前馈3D重建、Test-Time Training、线性复杂度、有状态表示、隐式场景  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/](https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/)  
 
 ## 一句话总结
 ZipMap 把整段图像集合用 Test-Time Training（TTT）层"压缩"进一个固定大小的快权重 MLP，从而用**线性时间**完成双向前馈 3D 重建（相机位姿 + 深度 + 点云），在精度上追平甚至超过 VGGT/π³ 这类二次复杂度方法，700+ 帧 10 秒内重建（比 VGGT 快 20×），而且这个隐式场景状态还能被实时查询出新视角的几何与外观。

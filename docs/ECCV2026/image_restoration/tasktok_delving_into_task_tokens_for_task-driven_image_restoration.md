@@ -13,13 +13,17 @@ tags:
   - "下游视觉任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaskTok: Delving into Task Tokens for Task-driven Image Restoration
 
 **会议**: ECCV2026  
 **arXiv**: [2606.26615](https://arxiv.org/abs/2606.26615)  
 **代码**: [https://github.com/jimmy9704/TaskTok](https://github.com/jimmy9704/TaskTok)  
 **领域**: 图像恢复  
-**关键词**: 任务驱动图像恢复, 1D Token, Token选择, 选择性恢复, 下游视觉任务
+**关键词**: 任务驱动图像恢复, 1D Token, Token选择, 选择性恢复, 下游视觉任务  
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/](https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/)  
 
 ## 一句话总结
 TaskTok 提出了任务驱动图像恢复 (TDIR) 框架，利用 1D tokenizer 中 token 按索引位置专业化编码不同视觉属性的特性，通过可学习 token 开关和轻量级 token 精炼模块，选择性地只恢复与下游任务（分类/分割/检测）最相关的 token 子集，在显著提升下游任务性能的同时大幅降低计算开销。

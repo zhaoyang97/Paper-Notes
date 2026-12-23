@@ -13,13 +13,17 @@ tags:
   - "人场景交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Endowing GPT-4 with a Humanoid Body: Building the Bridge Between Off-the-Shelf VLMs and the Physical World
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aQWSEjcN9V](https://openreview.net/forum?id=aQWSEjcN9V)  
 **代码**: [Shadow-Dream/BiBo](https://github.com/Shadow-Dream/BiBo)  
 **领域**: multimodal_vlm  
-**关键词**: 具身智能、人形体代理、视觉语言模型、运动扩散、人场景交互
+**关键词**: 具身智能、人形体代理、视觉语言模型、运动扩散、人场景交互  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/](https://papernotes.org/ICLR2026/multimodal_vlm/endowing_gpt-4_with_a_humanoid_body_building_the_bridge_between_off-the-shelf_vl/)  
 
 ## 一句话总结
 

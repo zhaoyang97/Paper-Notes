@@ -13,13 +13,17 @@ tags:
   - "通信拓扑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.13213](https://arxiv.org/abs/2605.13213)  
 **代码**: 论文称将公开 benchmark（系统基于开源框架 OxyGent），暂无确认仓库  
 **领域**: 多模态VLM / Agent / AI 安全 / 对抗攻击  
-**关键词**: 多模态多智能体, 对抗攻击, 分层攻击, 推理链注入, 通信拓扑
+**关键词**: 多模态多智能体, 对抗攻击, 分层攻击, 推理链注入, 通信拓扑  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/](https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/)  
 
 ## 一句话总结
 本文提出 HAM³，把对「多模态多智能体系统（MM-MAS）」的对抗攻击拆成感知层、通信层、推理层三个相互衔接的层次，系统性地刻画扰动如何从单点输入级联到集体决策，在 GQA 上对 ReAct/Plan-and-Solve/Reflexion 三种范式做实验，最高攻击成功率（ASR）达 78.3%，并发现推理层攻击最强、最隐蔽、最难纠正。

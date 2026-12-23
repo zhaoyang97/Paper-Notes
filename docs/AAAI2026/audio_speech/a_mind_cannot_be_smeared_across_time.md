@@ -13,13 +13,17 @@ tags:
   - "意识统一"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Mind Cannot Be Smeared Across Time
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.11620](https://arxiv.org/abs/2601.11620)  
 **代码**: 无  
 **领域**: 音频语音  
-**关键词**: 机器意识, 时间约束, Stack Theory, 并发性, 意识统一
+**关键词**: 机器意识, 时间约束, Stack Theory, 并发性, 意识统一  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/](https://papernotes.org/AAAI2026/audio_speech/a_mind_cannot_be_smeared_across_time/)  
 
 ## 一句话总结
 本文从形式化角度证明，机器是否具有意识不仅取决于计算什么，还取决于何时计算——严格顺序执行的系统不满足意识统一性所需的时间共现（co-instantiation）条件，因此纯软件意识在严格顺序硬件上是不可能的。

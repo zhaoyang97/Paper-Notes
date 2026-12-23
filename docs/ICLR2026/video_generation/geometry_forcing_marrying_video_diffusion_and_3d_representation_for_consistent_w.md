@@ -14,6 +14,9 @@ tags:
   - "几何一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://GeometryForcing.github.io](https://GeometryForcing.github.io)  
 **领域**: 视频生成 / 世界模型 / 3D 表示对齐  
 **关键词**: 视频扩散, 表示对齐, 3D 基础模型, VGGT, 世界模型, 几何一致性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/](https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/)  
 
 ## 一句话总结
 通过把视频扩散模型的中间特征对齐到 3D 基础模型 VGGT 的几何表示（角度对齐 + 尺度对齐两个解耦目标），让纯视频数据训练的扩散模型"内化"3D 结构，从而显著提升长时视频生成的几何与时序一致性，并能在推理时反推出显式 3D 几何。

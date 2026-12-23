@@ -13,13 +13,17 @@ tags:
   - "监督微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Imitation Game: Turing Machine Imitator is Length Generalizable Reasoner
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i2IQRtYchF](https://openreview.net/forum?id=i2IQRtYchF)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 长度泛化, 图灵机模仿, 思维链合成, 可计算问题, 监督微调
+**关键词**: 长度泛化, 图灵机模仿, 思维链合成, 可计算问题, 监督微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/](https://papernotes.org/ICLR2026/llm_reasoning/the_imitation_game_turing_machine_imitator_is_length_generalizable_reasoner/)  
 
 ## 一句话总结
 本文提出 TAIL（Turing mAchine Imitation Learning），用 Python 程序自动合成模仿图灵机执行过程的思维链（CoT）数据，把推理拆成"线性展开 + 原子状态 + 显式取数"三种结构，仅用合成数据微调 Qwen2.5-7B，就在 18 个算法任务上实现了对训练时未见过的更长序列的稳定泛化，并且超过了 DeepSeek-R1（671B）。

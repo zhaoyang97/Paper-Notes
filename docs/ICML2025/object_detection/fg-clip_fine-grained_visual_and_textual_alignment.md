@@ -14,13 +14,17 @@ tags:
   - "开放词汇检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FG-CLIP: Fine-Grained Visual and Textual Alignment
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05071](https://arxiv.org/abs/2505.05071)  
 **代码**: [https://github.com/360CVGroup/FG-CLIP](https://github.com/360CVGroup/FG-CLIP)  
 **领域**: 目标检测  
-**关键词**: CLIP, 细粒度理解, 长描述, 区域对齐, 硬负样本, 开放词汇检测
+**关键词**: CLIP, 细粒度理解, 长描述, 区域对齐, 硬负样本, 开放词汇检测  
+**网页版**: [https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/](https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/)  
 
 ## 一句话总结
 

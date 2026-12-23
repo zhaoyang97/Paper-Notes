@@ -13,13 +13,17 @@ tags:
   - "对抗微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCRT: Boosting Foundation Models in the Open World with Object-Concept-Relation Triad
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18695](https://arxiv.org/abs/2503.18695)  
 **代码**: 见论文 (Github)  
 **领域**: 基础模型 / 泛化鲁棒 / 概念学习  
-**关键词**: SAM、CLIP、Slot Attention、概念图、对抗微调
+**关键词**: SAM、CLIP、Slot Attention、概念图、对抗微调  
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/](https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/)  
 
 ## 一句话总结
 OCRT 提出一个即插即用的三阶段管道——Object (Slot Attention 解耦)、Concept (重要性筛选)、Relation (概念图推理)——在不改 FM 主干的前提下显著提升 SAM 在弱监督医学/伪装分割上的精度，以及 CLIP 在对抗攻击下的鲁棒性。

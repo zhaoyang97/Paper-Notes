@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRO-VPT: Distribution-Adaptive Visual Prompt Tuning via Prompt Relocation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.06901](https://arxiv.org/abs/2503.06901)  
 **代码**: [https://github.com/ckshang/PRO-VPT](https://github.com/ckshang/PRO-VPT)  
 **领域**: 多模态VLM  
-**关键词**: 视觉提示调优, 参数高效微调, 自适应分布优化, 提示重定位, 强化学习
+**关键词**: 视觉提示调优, 参数高效微调, 自适应分布优化, 提示重定位, 强化学习  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/](https://papernotes.org/ICCV2025/multimodal_vlm/pro-vpt_distribution-adaptive_visual_prompt_tuning_via_prompt_relocation/)  
 
 ## 一句话总结
 

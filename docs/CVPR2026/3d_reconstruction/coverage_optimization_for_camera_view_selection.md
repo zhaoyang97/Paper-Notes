@@ -13,13 +13,17 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coverage Optimization for Camera View Selection
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Coverage_Optimization_for_Camera_View_Selection_CVPR_2026_paper.html)  
 **代码**: 有（Nerfstudio 包，见项目主页；⚠️ 论文未给 GitHub 直链）  
 **领域**: 重建与渲染  
-**关键词**: 主动视角选择, 辐射场重建, Fisher 信息增益, 几何覆盖, 3D Gaussian Splatting
+**关键词**: 主动视角选择, 辐射场重建, Fisher 信息增益, 几何覆盖, 3D Gaussian Splatting  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/](https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/)  
 
 ## 一句话总结
 本文从 Fisher 信息增益出发做一系列可解析的近似，证明"选最有信息量的下一视角"在数学上等价于"挑一个看到了被已有相机覆盖最差的几何的视角"，由此得到一个轻量、可视化、无需自定义 CUDA 核的覆盖度量 CONVERGE，在 15 个真实场景上重建质量稳定超过 FisherRF 与随机基线，且单次扫描比 FisherRF 快约 7 倍。

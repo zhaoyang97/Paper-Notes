@@ -13,6 +13,9 @@ tags:
   - "MAR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastHybrid: Accelerating Hybrid Autoregressive Image Generation with Lookahead and Guided Decoding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自回归图像生成 / 扩散模型 / 推理加速  
 **关键词**: 混合自回归生成, 前瞻解码, 引导扩散采样, 推理加速, MAR  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/](https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/)  
 
 ## 一句话总结
 针对「自回归 + 扩散头」混合图像生成里扩散去噪太慢的瓶颈，FastHybrid 用一个**前瞻分支并行预解码未来若干 token** + 一个**自回归分支按余弦相似度校验纠偏**，再用**引导扩散采样**把校验后 token 的去噪步数从 100 步压到 10 步，免训练地把 MAR 推理最高加速 1.97×，FID 仅退化约 0.11。

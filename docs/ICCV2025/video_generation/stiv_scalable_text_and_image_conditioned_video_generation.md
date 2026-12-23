@@ -12,13 +12,17 @@ tags:
   - "可扩展训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STiV: Scalable Text and Image Conditioned Video Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.07730](https://arxiv.org/abs/2412.07730)  
 **代码**: 无  
 **领域**: 视频生成  
-**关键词**: 视频生成, 扩散 Transformer, 图像条件, 文本到视频, 可扩展训练
+**关键词**: 视频生成, 扩散 Transformer, 图像条件, 文本到视频, 可扩展训练  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/](https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/)  
 
 ## 一句话总结
 本文提出 STIV，一个基于 Diffusion Transformer 的统一文本-图像条件视频生成框架，通过帧替换策略整合图像条件并引入联合图像-文本 classifier-free guidance，在单一模型中同时实现 T2V 和 TI2V 生成，8.7B 参数模型在 VBench T2V 和 I2V 上分别达到 83.1 和 90.1 的 SOTA 成绩。

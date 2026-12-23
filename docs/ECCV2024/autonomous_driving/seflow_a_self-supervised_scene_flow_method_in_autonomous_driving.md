@@ -12,13 +12,17 @@ tags:
   - "动态感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeFlow: A Self-Supervised Scene Flow Method in Autonomous Driving
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.01702](https://arxiv.org/abs/2407.01702)  
 **代码**: [https://github.com/KTH-RPL/SeFlow](https://github.com/KTH-RPL/SeFlow)  
 **领域**: 自动驾驶  
-**关键词**: Scene Flow, 自监督学习, 点云, 动态感知, 自动驾驶
+**关键词**: Scene Flow, 自监督学习, 点云, 动态感知, 自动驾驶  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)  
 
 ## 一句话总结
 SeFlow 提出将传统的基于 ray-casting 的动态点分类融入自监督场景流学习管线，通过专门的动态/静态损失函数和基于聚类的物体级运动一致性约束，在 Argoverse 2 和 Waymo 上以实时速度（48ms/帧）取得自监督场景流 SOTA 性能，甚至超越部分有监督方法。

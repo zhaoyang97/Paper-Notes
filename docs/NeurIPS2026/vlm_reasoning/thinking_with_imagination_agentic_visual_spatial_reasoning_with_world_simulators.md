@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Imagination: Agentic Visual-Spatial Reasoning with World Simulators
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ date: 2026-10-30
 **论文**: [https://arxiv.org/abs/2606.06476](https://arxiv.org/abs/2606.06476)  
 **领域**: VLM 推理  
 **关键词**: 空间推理、世界模拟器、主动视觉想象、强化学习、视角一致性  
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/](https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/)  
 
 ## 一句话总结
 提出 Astra 框架，将动作条件化世界模拟器（Astra-WM）与基于两阶段强化学习训练的 VLM 智能体策略（Astra-VL）协同解耦，使多模态模型能够在多视角空间推理过程中按需主动“想象”并获取新视点观测证据。

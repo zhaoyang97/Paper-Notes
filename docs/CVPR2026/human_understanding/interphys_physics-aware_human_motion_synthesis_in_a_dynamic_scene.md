@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterPhys: Physics-aware Human Motion Synthesis in a Dynamic Scene
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_InterPhys_Physics-aware_Human_Motion_Synthesis_in_a_Dynamic_Scene_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 人体运动生成  
-**关键词**: 人体运动合成, 人-物交互, 可微接触力建模, 物理一致性, 扩散模型
+**关键词**: 人体运动合成, 人-物交互, 可微接触力建模, 物理一致性, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/](https://papernotes.org/CVPR2026/human_understanding/interphys_physics-aware_human_motion_synthesis_in_a_dynamic_scene/)  
 
 ## 一句话总结
 InterPhys 提出一种可微的连续接触力模型，把人-物、人-场景与体内动力学统一进欧拉-拉格朗日方程，并用两阶段扩散管线先预测物理参数、再生成人体运动，在动态场景（含运动物体）下显著提升了人体运动的物理合理性。

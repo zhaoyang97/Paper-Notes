@@ -13,13 +13,17 @@ tags:
   - "忠实度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaST-Bench: Benchmarking Causal Chain-Grounded Spatio-Temporal Reasoning for Video Question Answering
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.23216](https://arxiv.org/abs/2605.23216)  
 **代码**: 无  
 **领域**: 视频理解 / 多模态VLM / 视频问答 / 因果推理 / Benchmark  
-**关键词**: 因果链、时空 grounding、视频问答、VLM 评测、忠实度
+**关键词**: 因果链、时空 grounding、视频问答、VLM 评测、忠实度  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/](https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/)  
 
 ## 一句话总结
 CaST-Bench 提出"因果链时空 grounding 视频问答"这一新任务——模型不仅要答对，还要把答案落到一条由时间段 + bounding box 标注的因果证据链上；通过人机协作流水线构建了 1,015 段视频、2,066 道题的高质量数据集，并设计了同时评估答案正确性与证据 grounding 的指标，实测 15 个主流 VLM 表现远低于人类（最佳 50.34% vs 人类 91.89%）。

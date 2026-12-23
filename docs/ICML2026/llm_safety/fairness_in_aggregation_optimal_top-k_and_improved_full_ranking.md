@@ -13,13 +13,17 @@ tags:
   - "LP 松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness in Aggregation: Optimal Top-$k$ and Improved Full Ranking
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23265](https://arxiv.org/abs/2605.23265)  
 **代码**: https://github.com/Aussiroth/Spearman-FRA  
 **领域**: 安全  
-**关键词**: 公平排名聚合, Spearman footrule, Top-k, 全单模矩阵, LP 松弛
+**关键词**: 公平排名聚合, Spearman footrule, Top-k, 全单模矩阵, LP 松弛  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/](https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/)  
 
 ## 一句话总结
 在 Spearman footrule 距离下，把 ILP 的约束矩阵证成全单模，从而给出 fair top-$k$ 排名聚合的首个多项式时间最优算法；并以"先解 fair top-$k$，再用最小代价完美匹配补齐成全排列"的两步策略，把 fair (full) rank aggregation 的近似比从 3 改进到 2。

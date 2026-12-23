@@ -13,13 +13,17 @@ tags:
   - "VAE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/image_generation/mimflow_integrating_masked_image_modeling_with_normalizing_flows_for_end-to-end_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mimflow_integrating_masked_image_modeling_with_normalizing_flows_for_end-to-end_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMFlow: Integrating Masked Image Modeling with Normalizing Flows for End-to-End Image Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.26016](https://arxiv.org/abs/2606.26016)  
 **代码**: [https://github.com/MCG-NJU/MIMFlow](https://github.com/MCG-NJU/MIMFlow)  
 **领域**: 图像生成  
-**关键词**: 归一化流, 掩码图像建模, 端到端生成, 潜在空间解耦, VAE
+**关键词**: 归一化流, 掩码图像建模, 端到端生成, 潜在空间解耦, VAE  
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mimflow_integrating_masked_image_modeling_with_normalizing_flows_for_end-to-end_/](https://papernotes.org/ECCV2026/image_generation/mimflow_integrating_masked_image_modeling_with_normalizing_flows_for_end-to-end_/)  
 
 ## 一句话总结
 MIMFlow 提出一种端到端框架，通过在 VAE 编码器中对掩码图像使用可学习 Token 瓶颈提取语义潜在表示，让归一化流专注于低频语义流形建模、解码器负责高频纹理合成，在 ImageNet 256x256 上用仅 128 个 token（比标准模型少 50%）达到 FID 2.50 和 71.3% 线性探测准确率。

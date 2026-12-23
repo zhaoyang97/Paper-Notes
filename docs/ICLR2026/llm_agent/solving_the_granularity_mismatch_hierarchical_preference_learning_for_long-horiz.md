@@ -13,13 +13,17 @@ tags:
   - "action group"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving the Granularity Mismatch: Hierarchical Preference Learning for Long-Horizon LLM Agents
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.03253](https://arxiv.org/abs/2510.03253)  
 **代码**: 待确认  
 **领域**: Agent / 对齐  
-**关键词**: hierarchical DPO, preference learning, long-horizon agent, curriculum learning, action group
+**关键词**: hierarchical DPO, preference learning, long-horizon agent, curriculum learning, action group  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/](https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/)  
 
 ## 一句话总结
 提出 HPL 框架解决长时序 LLM Agent 中偏好学习的粒度不匹配问题，通过三级 DPO（轨迹级+步骤级+动作组级）和双层课程学习（子任务复杂度×样本难度），在 ALFWorld/WebShop/InterCode-SQL 上显著超越 ETO 和 IPR 等基线（平均 59.44 vs 55.43/55.49）。

@@ -13,13 +13,17 @@ tags:
   - "2DGS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SunFaded: Illumination-Aware Gaussian Splatting for Dark Scenes with Camera-Mounted Active Lighting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_SunFaded_Illumination-Aware_Gaussian_Splatting_for_Dark_Scenes_with_Camera-Mounted_Active_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 暗场景重建, 主动照明, 光照解耦, 2DGS
+**关键词**: 高斯泼溅, 暗场景重建, 主动照明, 光照解耦, 2DGS  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/](https://papernotes.org/CVPR2026/3d_reconstruction/sunfaded_illumination-aware_gaussian_splatting_for_dark_scenes_with_camera-mount/)  
 
 ## 一句话总结
 针对"相机带着光源一起移动"的暗场景，本文用 2DGS + 反照率属性把光照从内在外观里剥出来，靠"光照加权损失 → 图像空间分块着色 → 反照率几何先验精修"的三阶段训练，在 PSNR/SSIM/LPIPS 全面超过 DarkGS 等方法，且训练更快、渲染更快。

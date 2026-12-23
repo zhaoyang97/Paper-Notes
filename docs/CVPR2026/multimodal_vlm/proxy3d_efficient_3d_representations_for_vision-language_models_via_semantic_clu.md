@@ -13,13 +13,17 @@ tags:
   - "多阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.08064](https://arxiv.org/abs/2605.08064)  
 **代码**: https://wzzheng.net/Proxy3D (项目页)  
 **领域**: 多模态VLM / 3D视觉  
-**关键词**: 3D空间智能、视觉token压缩、语义聚类、表示对齐、多阶段训练
+**关键词**: 3D空间智能、视觉token压缩、语义聚类、表示对齐、多阶段训练  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/](https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/)  
 
 ## 一句话总结
 Proxy3D 把视频帧的语义特征 + 几何点云按"语义组"聚类成一组紧凑的 3D 代理（proxy）token，再用 SpaceSpan 数据集做多阶段对齐训练，让 VLM 仅用 700 个视觉 token（不到对手 1/10）就在 3D 问答、视觉定位、空间推理上做到与 SOTA 相当甚至更好的水平。

@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Implicit Advantage Symmetry: Why GRPO Struggles with Exploration and Difficulty Adaptation
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=L7H48b3yB6](https://openreview.net/forum?id=L7H48b3yB6)  
 **代码**: [https://github.com/HKU-HealthAI/A-GRAE](https://github.com/HKU-HealthAI/A-GRAE)  
 **领域**: 对齐/RLHF  
-**关键词**: GRPO, 隐式优势对称性, 强化学习, 探索瓶颈, 难度自适应
+**关键词**: GRPO, 隐式优势对称性, 强化学习, 探索瓶颈, 难度自适应  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/](https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/)  
 
 ## 一句话总结
 揭示了 GRPO 中组相对优势估计（GRAE）在组级与样本级存在的隐式优势对称性，指出其阻碍未采样正确路径探索及导致难度分配僵化的问题，并提出动态解耦对称性的非对称优势估计（A-GRAE），在数学与多模态推理任务上全面提升精度与 Pass@k。

@@ -13,13 +13,17 @@ tags:
   - "整流流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured 3D Latents for Scalable and Versatile 3D Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01506](https://arxiv.org/abs/2412.01506)  
 **代码**: [GitHub (TRELLIS)](https://github.com/Microsoft/TRELLIS)  
 **领域**: 3D生成与编辑  
-**关键词**: 3D生成, 结构化隐空间, 稀疏体素, 多格式解码, 整流流
+**关键词**: 3D生成, 结构化隐空间, 稀疏体素, 多格式解码, 整流流  
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/structured_3d_latents_for_scalable_and_versatile_3d_generation/)  
 
 ## 一句话总结
 

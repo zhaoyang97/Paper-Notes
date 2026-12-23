@@ -13,13 +13,17 @@ tags:
   - "跨平台泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Cultural Transfer of Emoji Semantics and Sentiment in Financial Social Media
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.09414](https://arxiv.org/abs/2605.09414)  
 **代码**: 无  
 **领域**: NLP / 多语言 / 金融情感分析  
-**关键词**: emoji 语义, 跨语言迁移, 金融社交媒体, 零样本情感分析, 跨平台泛化
+**关键词**: emoji 语义, 跨语言迁移, 金融社交媒体, 零样本情感分析, 跨平台泛化  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/](https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/)  
 
 ## 一句话总结
 在 4 语种 / 2 平台 / 2 资产类的 1 亿条金融微博上系统比较 emoji 的频率、语义和情感极性，发现 emoji 频率因语言/平台差异大但语义和极性高度稳定，并据此在零样本情感迁移上验证：把 emoji 加入文本能稳定地把 cross-platform transfer gap 从最高 21% 降到接近 0%。

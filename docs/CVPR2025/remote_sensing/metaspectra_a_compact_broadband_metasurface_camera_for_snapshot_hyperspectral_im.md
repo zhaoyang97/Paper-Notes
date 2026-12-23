@@ -14,13 +14,17 @@ tags:
   - "计算光学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging
 
 **会议**: CVPR2025  
 **arXiv**: [2603.09116](https://arxiv.org/abs/2603.09116)  
 **代码**: [meta-imaging.qiguo.org](https://meta-imaging.qiguo.org)  
 **领域**: 遥感  
-**关键词**: 超表面, 高光谱成像, 快照成像, HDR, 偏振成像, 计算光学
+**关键词**: 超表面, 高光谱成像, 快照成像, HDR, 偏振成像, 计算光学  
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/](https://papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/)  
 
 ## 一句话总结
 

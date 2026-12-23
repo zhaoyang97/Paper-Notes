@@ -14,13 +14,17 @@ tags:
   - "binary metrics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Evaluation of Large Language Model Behavior
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10661](https://arxiv.org/abs/2511.10661)  
 **代码**: 待确认  
 **领域**: LLM评测  
-**关键词**: Bayesian inference, LLM evaluation, uncertainty quantification, sequential sampling, Thompson sampling, binary metrics
+**关键词**: Bayesian inference, LLM evaluation, uncertainty quantification, sequential sampling, Thompson sampling, binary metrics  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/](https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/)  
 
 ## 一句话总结
 提出基于 Beta-Binomial 贝叶斯模型的 LLM 行为评估框架，通过对每个 prompt 的随机生成结果建模 $\theta_m$ 后验分布，量化评估指标的统计不确定性，并引入 Thompson sampling 等序贯采样策略以更少的 API 调用获得更窄的置信区间。

@@ -13,13 +13,17 @@ tags:
   - "video representation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Your Own Views: Masked Ego-Exo Modeling for Fine-Grained View-Invariant Video Representations
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19706](https://arxiv.org/abs/2503.19706)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: ego-exo, view-invariant, masked modeling, self-supervised, video representation
+**关键词**: ego-exo, view-invariant, masked modeling, self-supervised, video representation  
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/](https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/)  
 
 ## 一句话总结
 通过掩码建模在自我中心和外部视角之间学习细粒度视图不变表示，无需配对标注即可从两种视角的关联中自监督学习

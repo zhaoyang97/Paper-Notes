@@ -13,13 +13,17 @@ tags:
   - "可微 MPM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionLaw: Inferring Interpretable Intrinsic Dynamics from Visual Observations via Bilevel Optimization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eWoUcwEtLt](https://openreview.net/forum?id=eWoUcwEtLt)  
 **代码**: https://github.com/JiajingLin/VisionLaw  
 **领域**: 物理仿真 / 3D视觉 / 本构律推断  
-**关键词**: 内禀动力学, 本构律, 双层优化, LLM 进化, 可微 MPM
+**关键词**: 内禀动力学, 本构律, 双层优化, LLM 进化, 可微 MPM  
+**网页版**: [https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/](https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/)  
 
 ## 一句话总结
 VisionLaw 把"从视频里看出物体物理性质"建模成一个双层优化问题——上层让 LLM 当物理专家，进化出**符号形式（Python 代码）的本构律**；下层用可微 MPM 仿真器在视觉监督下优化连续材料参数并回传 fitness 与反馈，最终从单视角视频里推断出既可解释又能泛化的内禀动力学，合成数据上 Chamfer 距离从 NeuMA 的 2.86 降到 1.65。

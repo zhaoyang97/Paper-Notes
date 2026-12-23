@@ -13,13 +13,17 @@ tags:
   - "数据-模型协同设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.html)  
 **代码**: 项目页 https://w2genai-lab.github.io/UltraFlux/ （承诺开源数据/权重/训练与推理代码）  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 原生4K生成, 多宽高比, 扩散Transformer, 2D RoPE外推, 数据-模型协同设计
+**关键词**: 原生4K生成, 多宽高比, 扩散Transformer, 2D RoPE外推, 数据-模型协同设计  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/](https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/)  
 
 ## 一句话总结
 UltraFlux 从"数据-模型协同设计"角度把 Flux DiT 原生训到 4K：先造一个百万级、覆盖多宽高比、带 VLM/IQA 元数据的 4K 数据集 MultiAspect-4K-1M，再在模型侧同时改造位置编码（Resonance 2D RoPE + YaRN）、VAE（非对抗后训练）、训练目标（SNR-Aware Huber 小波损失）和训练课程（分阶段美学课程学习），从而在 Aesthetic-Eval@4096 等基准上稳定超过开源 4K 基线，配上 LLM 提示词改写器后逼近甚至部分超过闭源 Seedream 4.0。

@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2407.15731](https://arxiv.org/abs/2407.15731)  
 **代码**: [GitHub](https://github.com/mit-ll/IIMM)  
 **领域**: 多模态VLM  
-**关键词**: 迁移性估计, 微调预测, 模态间隙, 对比学习, 灾难性遗忘
+**关键词**: 迁移性估计, 微调预测, 模态间隙, 对比学习, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/](https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/)  
 
 ## 一句话总结
 

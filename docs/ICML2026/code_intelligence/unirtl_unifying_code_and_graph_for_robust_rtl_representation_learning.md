@@ -13,13 +13,17 @@ tags:
   - "代码检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRTL: 统一代码与图实现鲁棒 RTL 表示学习
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31040](https://arxiv.org/abs/2605.31040)  
 **代码**: https://github.com/cure-lab/UniRTL  
 **领域**: 代码智能 / 硬件设计  
-**关键词**: RTL 表示学习, 多模态预训练, CDFG, 性能预测, 代码检索
+**关键词**: RTL 表示学习, 多模态预训练, CDFG, 性能预测, 代码检索  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/](https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/)  
 
 ## 一句话总结
 本文提出 UniRTL——通过联合学习 RTL 代码和控制数据流图（CDFG）的多模态统一表示，采用图感知分词器和分层训练策略，在硬件性能预测和代码检索任务上显著超越现有方法。

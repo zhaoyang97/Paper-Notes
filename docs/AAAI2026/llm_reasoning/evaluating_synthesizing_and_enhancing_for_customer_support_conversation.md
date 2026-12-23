@@ -13,13 +13,17 @@ tags:
   - "策略对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating, Synthesizing, and Enhancing for Customer Support Conversation
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.04423](https://arxiv.org/abs/2508.04423)  
 **代码**: [https://github.com/aliyun/qwen-dianjin](https://github.com/aliyun/qwen-dianjin)  
 **领域**: LLM推理 / 对话系统  
-**关键词**: 客服对话, COPC标准, 角色扮演, 数据合成, 策略对齐
+**关键词**: 客服对话, COPC标准, 角色扮演, 数据合成, 策略对齐  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/](https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/)  
 
 ## 一句话总结
 基于COPC行业标准定义客服对话的5个阶段和12种策略，通过5个LLM Agent角色扮演生成11232条策略丰富的合成对话（RoleCS），并构建1855条真实对话改写的评估集（CSConv），微调后显著提升策略对齐的回复质量和问题解决率。

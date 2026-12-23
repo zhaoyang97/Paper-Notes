@@ -13,13 +13,17 @@ tags:
   - "最弱环节安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_EcoAlign_An_Economically_Rational_Framework_for_Efficient_LVLM_Alignment_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 对齐RLHF  
-**关键词**: LVLM对齐, 推理时安全, 思维图搜索, 经济理性, 最弱环节安全
+**关键词**: LVLM对齐, 推理时安全, 思维图搜索, 经济理性, 最弱环节安全  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/](https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/)  
 
 ## 一句话总结
 EcoAlign 把视觉语言大模型（LVLM）的推理时对齐重新框定为"有限算力预算下的最优路径搜索"问题：在动态构建的思维图上用一个类似净现值（NPV）的前瞻函数给每个候选动作打分，权衡安全、效用与成本，并用"最弱环节"原则定义路径安全，从而在更低算力下达到甚至超过现有方法的安全与效用。

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIND: An Evidence-State Decision Interface for Criteria-Grounded Psychiatric Inquiry and Diagnosis
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1417/)  
 **代码**: [https://github.com/Lingxi-mental-health/MIND](https://github.com/Lingxi-mental-health/MIND)  
 **领域**: LLM Reasoning  
-**关键词**: 精神科问诊, 证据状态决策接口, 准则对齐, 过程监督, 强化学习
+**关键词**: 精神科问诊, 证据状态决策接口, 准则对齐, 过程监督, 强化学习  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/](https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/)  
 
 ## 一句话总结
 针对精神科多轮问诊中未结构化上下文导致的目标漂移与缺乏依据断言难题，本文提出了证据状态决策接口 MIND，通过显式构建包含观察证据、未决准则排查、活跃鉴别假说及可靠性门控准则支撑的有类型状态 $E_t$，并跨动作选择、过程奖励、信息增益与轨迹纠偏统一定义决策操作，在真实电子病历模拟器下实现了比现有 SFT/RAG/RL 基线高达 8.8 点的诊断准确率提升。

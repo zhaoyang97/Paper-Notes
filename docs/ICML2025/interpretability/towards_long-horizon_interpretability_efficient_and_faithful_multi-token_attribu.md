@@ -8,11 +8,15 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2602.01914](https://arxiv.org/abs/2602.01914)  
 **领域**: 可解释性  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/](https://papernotes.org/ICML2025/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
 
 ## 一句话总结
 

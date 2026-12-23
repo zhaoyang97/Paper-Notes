@@ -13,13 +13,17 @@ tags:
   - "自适应轨迹重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeanFuser: Fast One-Step Multi-Modal Trajectory Generation and Adaptive Reconstruction via MeanFlow for End-to-End Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20060](https://arxiv.org/abs/2602.20060)  
 **代码**: [https://github.com/wjl2244/MeanFuser](https://github.com/wjl2244/MeanFuser)  
 **领域**: 自动驾驶  
-**关键词**: 端到端规划, MeanFlow, 高斯混合噪声, 一步采样, 自适应轨迹重建
+**关键词**: 端到端规划, MeanFlow, 高斯混合噪声, 一步采样, 自适应轨迹重建  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/](https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/)  
 
 ## 一句话总结
 提出MeanFuser端到端自动驾驶框架，用高斯混合噪声替代离散轨迹词汇表实现连续多模态轨迹建模，通过MeanFlow Identity实现一步采样消除ODE数值误差，并设计ARM模块隐式判断是选择现有proposal还是重构新轨迹，在NAVSIM上以仅RGB输入+ResNet-34骨干达到89.0 PDMS且59 FPS。

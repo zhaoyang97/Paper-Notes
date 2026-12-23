@@ -13,6 +13,9 @@ tags:
   - "编辑距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixel to Precision: Enhancing Handwritten Mathematical Expression Recognition with Image-Level Reward
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视觉文档识别 / 强化学习  
 **关键词**: 手写公式识别, 图像级奖励, GRPO, 视觉保真度, 编辑距离  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/](https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/)  
 
 ## 一句话总结
 针对手写数学公式识别中"LaTeX 文本相似 ≠ 渲染图像相似"的根本错位，本文提出图像匹配分数 IMS（基于列投影编码 + Levenshtein 距离的轻量图像级奖励），并用它驱动一个去掉 value 网络的 GRPO 强化学习框架 IMPO，在 CROHME / HME100K / M2E 三套基准上把 ExpRate 平均提升约 1.1%、最高 1.37%，刷新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "线性复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShreddingNet: Coarse-to-Fine Restoration for Multi-Source Shredded Manuscripts
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_ShreddingNet_Coarse-to-Fine_Restoration_for_Multi-Source_Shredded_Manuscripts_CVPR_2026_paper.html)  
 **代码**: https://github.com/tqychy/shreddingnet  
 **领域**: 图像恢复 / 碎片拼接  
-**关键词**: 文物修复, 碎片拼接, 多来源, 粗到细匹配, 线性复杂度
+**关键词**: 文物修复, 碎片拼接, 多来源, 粗到细匹配, 线性复杂度  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/](https://papernotes.org/CVPR2026/image_restoration/shreddingnet_coarse-to-fine_restoration_for_multi-source_shredded_manuscripts/)  
 
 ## 一句话总结
 ShreddingNet 用「粗匹配先按来源聚类、再细粒度逐对评分」的两阶段流程，解决多张书画作品碎片混在一起的修复问题，把模型调用次数从 $O(n^2)$ 降到 $O(n)$，在两个数据集上全局拼装 F1 达 98.37%，比此前 SOTA 高 5.72%。

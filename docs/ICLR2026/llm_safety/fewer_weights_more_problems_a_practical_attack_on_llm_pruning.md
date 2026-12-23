@@ -13,13 +13,17 @@ tags:
   - "模型分享平台"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fewer Weights, More Problems: A Practical Attack on LLM Pruning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YRwe9fP7j5](https://openreview.net/forum?id=YRwe9fP7j5)  
 **代码**: https://github.com/eth-sri/llm-pruning-attack  
 **领域**: LLM安全  
-**关键词**: 剪枝攻击, 后处理触发, 越狱, 部署期安全, 模型分享平台
+**关键词**: 剪枝攻击, 后处理触发, 越狱, 部署期安全, 模型分享平台  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/](https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/)  
 
 ## 一句话总结
 本文首次证明 LLM 剪枝可被恶意利用：攻击者把恶意行为注入"不会被剪掉的参数"、再用"会被剪掉的参数"做修复来掩盖，从而构造出一个上传时人畜无害、但用户一旦用 vLLM 的任意剪枝算法压缩就会被激活恶意行为的模型，在越狱/过度拒答/内容注入三类场景上剪枝后攻击成功率最高达 95.7%/98.7%/99.5%。

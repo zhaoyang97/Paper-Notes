@@ -13,13 +13,17 @@ tags:
   - "随机矩阵"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact and Linear Convergence for Federated Learning under Arbitrary Client Participation is Attainable
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.20117](https://arxiv.org/abs/2503.20117)  
 **代码**: [github.com/BichengYing/FedASL](https://github.com/BichengYing/FedASL)  
 **领域**: 优化 / 联邦学习  
-**关键词**: 联邦学习, 任意客户端参与, 精确收敛, push-pull策略, 随机矩阵
+**关键词**: 联邦学习, 任意客户端参与, 精确收敛, push-pull策略, 随机矩阵  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/](https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/)  
 
 ## 一句话总结
 本文引入随机矩阵和时变图作为建模工具，将联邦学习的客户端参与和本地更新过程统一为矩阵乘法形式，并提出 FOCUS 算法（基于 push-pull 策略），在**任意客户端参与**和数据异构下首次实现精确收敛与线性收敛速率。

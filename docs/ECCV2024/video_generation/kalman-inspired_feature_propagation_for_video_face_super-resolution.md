@@ -13,13 +13,17 @@ tags:
   - "特征传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kalman-Inspired Feature Propagation for Video Face Super-Resolution
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.05205](https://arxiv.org/abs/2408.05205)  
 **代码**: [https://github.com/jnjaby/KEEP](https://github.com/jnjaby/KEEP)  
 **领域**: 视频生成  
-**关键词**: 视频人脸超分辨率, 卡尔曼滤波, 时序一致性, CodeFormer, 特征传播
+**关键词**: 视频人脸超分辨率, 卡尔曼滤波, 时序一致性, CodeFormer, 特征传播  
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)  
 
 ## 一句话总结
 本文提出 KEEP 框架，借鉴卡尔曼滤波原理在隐空间中递归融合前帧先验与当前帧观测，实现视频人脸超分辨率中面部细节的高保真恢复与时序一致性，在 VFHQ 数据集上 PSNR 超过此前最优方法 0.8 dB。

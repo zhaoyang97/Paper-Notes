@@ -13,13 +13,17 @@ tags:
   - "证据学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-based Schrödinger Bridges for Trustworthy Multimodal Fusion
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31193](https://arxiv.org/abs/2605.31193)  
 **代码**: 暂无  
 **领域**: 多模态VLM / 可信融合 / 生成式几何  
-**关键词**: 可信多模态融合, Schrödinger 桥, Rectified Flow, 传输能量, 证据学习
+**关键词**: 可信多模态融合, Schrödinger 桥, Rectified Flow, 传输能量, 证据学习  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/](https://papernotes.org/ICML2026/image_generation/geometry-based_schrödinger_bridges_for_trustworthy_multimodal_fusion/)  
 
 ## 一句话总结
 本文提出 GMF：用 Diffusion Schrödinger Bridge + Rectified Flow 在潜空间估计每个模态的"传输修正成本"（初始速度平方 $\|v_\theta(z,0)\|^2$），作为一个**与分类器置信度解耦**的几何可靠性信号来动态加权多模态融合，从而打破"模型自己评判自己"的循环依赖，在传感器噪声和语义冲突下显著优于基于置信度的可信融合基线。

@@ -13,13 +13,17 @@ tags:
   - "Xmax重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Network for Simulating Radio Emission from Extensive Air Showers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.21407](https://arxiv.org/abs/2512.21407)  
 **代码**: [有](https://anonymous.4open.science/r/radio_nn-21BF/)  
 **领域**: 科学AI / 天体粒子物理  
-**关键词**: 宇宙线, 广延大气簇射, 射电发射模拟, 神经网络代理模型, Xmax重建
+**关键词**: 宇宙线, 广延大气簇射, 射电发射模拟, 神经网络代理模型, Xmax重建  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/](https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/)  
 
 ## 一句话总结
 

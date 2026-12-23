@@ -13,13 +13,17 @@ tags:
   - "可解释推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.14674](https://arxiv.org/abs/2506.14674)  
 **代码**: [GitHub](https://github.com/lingli1996/GLOBE)  
 **领域**: 多模态VLM  
-**关键词**: 图像地理定位, 视觉推理, GRPO强化学习, 数据蒸馏, 可解释推理
+**关键词**: 图像地理定位, 视觉推理, GRPO强化学习, 数据蒸馏, 可解释推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/](https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/)  
 
 ## 一句话总结
 本文提出GLOBE——一个基于GRPO强化学习训练的LVLM图像地理定位系统，通过构建推理导向数据集MP16-Reason（含定位可行性评估、视觉线索推理链和地理准确性标注），仅用33K样本就在多个基准上超越基于数百万样本训练的SOTA方法和大规模开源VLM。

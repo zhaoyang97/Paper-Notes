@@ -13,13 +13,17 @@ tags:
   - "前沿大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssayBench: An Assay-Level Virtual Cell Benchmark for LLMs and Agents
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10876](https://arxiv.org/abs/2605.10876)  
 **代码**: [https://github.com/Genentech/AssayBench](https://github.com/Genentech/AssayBench)  
 **领域**: LLM评测  
-**关键词**: 虚拟细胞、表型筛选预测、CRISPR 筛选、连续排序评测、前沿大语言模型
+**关键词**: 虚拟细胞、表型筛选预测、CRISPR 筛选、连续排序评测、前沿大语言模型  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/](https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/)  
 
 ## 一句话总结
 

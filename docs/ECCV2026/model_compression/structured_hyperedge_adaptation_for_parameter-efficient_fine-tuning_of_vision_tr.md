@@ -13,13 +13,17 @@ tags:
   - "结构化归纳偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/model_compression/structured_hyperedge_adaptation_for_parameter-efficient_fine-tuning_of_vision_tr/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/structured_hyperedge_adaptation_for_parameter-efficient_fine-tuning_of_vision_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Hyperedge Adaptation for Parameter-Efficient Fine-Tuning of Vision Transformers
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.22383](https://arxiv.org/abs/2606.22383)  
 **代码**: 未提供  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: PEFT、Adapter、超图、超边空间、结构化归纳偏置
+**关键词**: PEFT、Adapter、超图、超边空间、结构化归纳偏置  
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/structured_hyperedge_adaptation_for_parameter-efficient_fine-tuning_of_vision_tr/](https://papernotes.org/ECCV2026/model_compression/structured_hyperedge_adaptation_for_parameter-efficient_fine-tuning_of_vision_tr/)  
 
 ## 一句话总结
 把 ViT 的 adapter 微调从「每个 token 各自单独更新」搬到「超边空间」——先用可学习原型把 patch token 软路由成若干组（超边），在超边上做低秩瓶颈适配，再把更新扩散回 token，用极小的参数量（<0.5% backbone）在 VTAB-1K 上把结构化推理任务的准确率显著拉高。

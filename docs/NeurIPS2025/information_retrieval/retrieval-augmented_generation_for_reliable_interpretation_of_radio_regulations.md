@@ -13,13 +13,17 @@ tags:
   - "ITU"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-Augmented Generation for Reliable Interpretation of Radio Regulations
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.09651](https://arxiv.org/abs/2509.09651)  
 **代码**: [GitHub](https://github.com/Zakaria010/Radio-RAG)  
 **领域**: NLP理解 / RAG / 领域问答  
-**关键词**: RAG, 无线电法规, 领域问答, 检索增强生成, ITU
+**关键词**: RAG, 无线电法规, 领域问答, 检索增强生成, ITU  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/)  
 
 ## 一句话总结
 针对无线电法规这一法律敏感的高风险领域，设计了专用 RAG 管道并构建了首个 ITU 无线电法规多选题评估集，检索准确率达 97%，在 GPT-4o 上实现 +11.9% 的问答准确率提升，远超直接将文档塞入 prompt 的方式。

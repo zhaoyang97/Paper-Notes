@@ -13,13 +13,17 @@ tags:
   - "reward-tilted 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Approximation and Derivative Free Inference-Time Scaling for Diffusion Models via Sequential Monte Carlo on Path Measures
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17850](https://arxiv.org/abs/2605.17850)  
 **代码**: 未公布  
 **领域**: 扩散模型 / 推理时引导 / Sequential Monte Carlo  
-**关键词**: 推理时缩放、Girsanov 定理、路径空间 SMC、无导数引导、reward-tilted 采样
+**关键词**: 推理时缩放、Girsanov 定理、路径空间 SMC、无导数引导、reward-tilted 采样  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/](https://papernotes.org/ICML2026/image_generation/simple_approximation_and_derivative_free_inference-time_scaling_for_diffusion_mo/)  
 
 ## 一句话总结
 作者把扩散模型的推理时 reward 引导从"粒子空间 SMC + 高阶导数"升级为"路径空间 SMC + Girsanov 似然比"，得到 URGE 算法：每条轨迹只需对 guidance $G$ 做一阶梯度并累加一个简单的 Itô 项当权重，完全不需要 reward $r$ 的导数 / Hessian / score 估计，在 GMM、逆问题和文生图三类任务上都打平或优于 FK-Corrector / AFDPS / FK-Steering。

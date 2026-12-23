@@ -13,13 +13,17 @@ tags:
   - "AdamAR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Regularization for Large-Scale Sparse Feature Embedding Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QFH5mwP9oH](https://openreview.net/forum?id=QFH5mwP9oH)  
 **代码**: https://github.com/alibaba-aidc/adaptive-regularization.git  
 **领域**: 推荐 / CTR 预估 / 稀疏特征嵌入  
-**关键词**: one-epoch 过拟合, Rademacher 复杂度, 自适应正则, embedding 范数预算, AdamAR
+**关键词**: one-epoch 过拟合, Rademacher 复杂度, 自适应正则, embedding 范数预算, AdamAR  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/](https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/)  
 
 ## 一句话总结
 本文用 Rademacher 复杂度从理论上解释了 CTR/CVR 模型「训练超过一个 epoch 就严重过拟合」的根因——embedding 层范数无约束增长撑大了泛化界，并据此提出按特征出现频率自适应分配范数预算的正则方法 AdamAR：高频特征轻正则、低频特征重正则，既消除多 epoch 过拟合又能提升单 epoch 性能，已在阿里搜索广告线上部署。

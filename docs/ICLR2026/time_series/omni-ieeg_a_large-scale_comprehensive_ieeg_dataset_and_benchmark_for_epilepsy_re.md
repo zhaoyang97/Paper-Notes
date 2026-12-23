@@ -13,13 +13,17 @@ tags:
   - "dataset"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.16072](https://arxiv.org/abs/2602.16072)  
 **代码**: [omni-ieeg.github.io/omni-ieeg](https://omni-ieeg.github.io/omni-ieeg/)  
 **领域**: 时间序列 / 神经科学  
-**关键词**: intracranial EEG, epilepsy, high-frequency oscillations, benchmark, dataset
+**关键词**: intracranial EEG, epilepsy, high-frequency oscillations, benchmark, dataset  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/](https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/)  
 
 ## 一句话总结
 

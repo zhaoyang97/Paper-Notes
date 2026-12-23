@@ -13,13 +13,17 @@ tags:
   - "token压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Inference for Large Vision-Language Models: Bottlenecks, Techniques, and Prospects
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05546](https://arxiv.org/abs/2604.05546)  
 **代码**: [https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference](https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference)  
 **领域**: 多模态VLM / LLM效率  
-**关键词**: 视觉语言模型、推理效率、视觉token主导、KV缓存、token压缩
+**关键词**: 视觉语言模型、推理效率、视觉token主导、KV缓存、token压缩  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/](https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/)  
 
 ## 一句话总结
 本文提出一个系统性的LVLM推理效率分类体系，围绕编码-预填充-解码三阶段推理流水线分析瓶颈，揭示了"视觉token主导"导致的系统性效率屏障，并梳理了从信息密度塑形、长上下文注意力管理到内存带宽突破的完整优化技术图谱。

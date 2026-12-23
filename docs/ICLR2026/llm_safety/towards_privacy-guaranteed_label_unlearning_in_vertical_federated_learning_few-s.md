@@ -13,13 +13,17 @@ tags:
   - "梯度上升"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Privacy-Guaranteed Label Unlearning in Vertical Federated Learning: Few-Shot Forgetting without Disclosure
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G1JdmhkicJ](https://openreview.net/forum?id=G1JdmhkicJ)  
 **代码**: https://github.com/bryanhx/Towards-Privacy-Guaranteed-Label-Unlearning-in-Vertical-Federated-Learning  
 **领域**: 安全  
-**关键词**: 纵向联邦学习, 标签遗忘, few-shot, manifold mixup, 梯度上升
+**关键词**: 纵向联邦学习, 标签遗忘, few-shot, manifold mixup, 梯度上升  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/](https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/)  
 
 ## 一句话总结
 针对纵向联邦学习（VFL）中"标签既是输入又是隐私"的特殊困境，本文提出首个 VFL 标签遗忘方法：用一小撮公共数据做 manifold mixup 合成嵌入，再对主动方/被动方做梯度上升抹除目标标签、梯度下降恢复保留标签，整个遗忘过程几秒完成，比基线快 16–1200 倍且几乎不掉保留集精度。

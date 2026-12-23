@@ -13,13 +13,17 @@ tags:
   - "CARAML"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Neglecting the Sustainability of AI is Fuelling a Global AI Arms Race
 
 **会议**: ICML 2026  
 **arXiv**: [2502.20016](https://arxiv.org/abs/2502.20016)  
 **代码**: 无  
 **领域**: AI 安全 / 可持续 AI / AI 治理  
-**关键词**: 可持续 AI, 气候意识, 资源意识, AI arms race, CARAML
+**关键词**: 可持续 AI, 气候意识, 资源意识, AI arms race, CARAML  
+**网页版**: [https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/](https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/)  
 
 ## 一句话总结
 这篇 position paper 借 Karl Marx 的"基础-上层建筑"框架，主张当下"sustainable AI"的讨论被环境维度独占而忽略了经济与社会维度，呼吁同时拉高**气候意识**与**资源意识**两条轴，并提出 CARAML 五层行动框架（个人 / 社区 / 工业 / 政府 / 全球）以抑制正在升级的"全球 AI 军备竞赛"。

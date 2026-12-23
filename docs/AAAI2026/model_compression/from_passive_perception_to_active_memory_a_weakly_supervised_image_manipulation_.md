@@ -13,13 +13,17 @@ tags:
   - "SAM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Passive Perception to Active Memory: A Weakly Supervised Image Manipulation Localization Framework Driven by Coarse-Grained Annotations
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20359](https://arxiv.org/abs/2511.20359)  
 **代码**: [https://github.com/vpsg-research/BoxPromtIML](https://github.com/vpsg-research/BoxPromtIML)  
 **领域**: 机器人  
-**关键词**: 图像篡改定位, 弱监督, 知识蒸馏, 记忆引导, SAM
+**关键词**: 图像篡改定位, 弱监督, 知识蒸馏, 记忆引导, SAM  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/](https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/)  
 
 ## 一句话总结
 提出 BoxPromptIML，一种基于粗粒度框标注的弱监督图像篡改定位（IML）框架，通过冻结的 SAM 教师模型将粗糙边界框转化为高质量伪掩码，结合记忆引导门控融合模块（MGFM）训练轻量级学生模型，仅需 7 秒/张的标注成本即可媲美甚至超越全监督方法。

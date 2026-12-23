@@ -13,13 +13,17 @@ tags:
   - "视频表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Procedural-aware Video Representations through State-Grounded Hierarchy Unfolding
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.20073](https://arxiv.org/abs/2511.20073)  
 **代码**: [https://github.com/zhao-jinghan/TSS-unfolding](https://github.com/zhao-jinghan/TSS-unfolding)  
 **领域**: LLM预训练  
-**关键词**: 过程化视频理解, 状态锚定, 层次化学习, 渐进式预训练, 视频表征
+**关键词**: 过程化视频理解, 状态锚定, 层次化学习, 渐进式预训练, 视频表征  
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/](https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/)  
 
 ## 一句话总结
 提出 Task-Step-State（TSS）三层语义框架，在传统的任务-步骤层次中引入"状态"作为视觉锚定层，并设计渐进式预训练策略（Task→Step→State→Step→Task）逐步展开 TSS 层次，在 COIN 和 CrossTask 数据集上的任务识别、步骤识别和步骤预测任务上全面超越 SOTA。

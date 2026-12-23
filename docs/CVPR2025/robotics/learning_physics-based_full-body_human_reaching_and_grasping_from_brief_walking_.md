@@ -13,13 +13,17 @@ tags:
   - "浅层特征对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Physics-Based Full-Body Human Reaching and Grasping from Brief Walking References
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.07481](https://arxiv.org/abs/2503.07481)  
 **代码**: [https://liyitang22.github.io/phys-reach-grasp/](https://liyitang22.github.io/phys-reach-grasp/)  
 **领域**: 机器人  
-**关键词**: 物理仿真, 全身抓取, 行走迁移, 主动数据增强, 浅层特征对齐
+**关键词**: 物理仿真, 全身抓取, 行走迁移, 主动数据增强, 浅层特征对齐  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/](https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/)  
 
 ## 一句话总结
 仅使用约 30 秒的行走 MoCap 数据，通过将行走动作中的可迁移运动模式（浅层网络特征对齐）与运动学方法生成的抓取姿态（主动数据扩充策略）相结合，实现了物理可行、自然流畅的全身人体接近-抓取运动生成，在简单场景下抓取成功率达 99.8%。

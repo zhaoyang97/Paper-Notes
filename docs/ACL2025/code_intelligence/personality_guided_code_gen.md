@@ -13,13 +13,17 @@ tags:
   - "role-playing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personality-Guided Code Generation Using Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2411.00006](https://arxiv.org/abs/2411.00006)  
 **代码**: [GitHub](https://github.com/IanWalls/Persona-Code)  
 **领域**: Code Intelligence  
-**关键词**: code generation, personality, MBTI, prompt engineering, role-playing
+**关键词**: code generation, personality, MBTI, prompt engineering, role-playing  
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/](https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/)  
 
 ## 一句话总结
 

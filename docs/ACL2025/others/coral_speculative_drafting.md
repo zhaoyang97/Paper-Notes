@@ -12,13 +12,17 @@ tags:
   - "vocabulary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/coral_speculative_drafting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/coral_speculative_drafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORAL: Learning Consistent Representations across Multi-step Training with Lighter Speculative Drafter
 
 **会议**: ACL 2025  
 **arXiv**: [2502.16880](https://arxiv.org/abs/2502.16880)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: 推测解码, 草稿模型, 表示对齐, LM head compression, vocabulary
+**关键词**: 推测解码, 草稿模型, 表示对齐, LM head compression, vocabulary  
+**网页版**: [https://papernotes.org/ACL2025/others/coral_speculative_drafting/](https://papernotes.org/ACL2025/others/coral_speculative_drafting/)  
 
 ## 一句话总结
 CORAL 通过跨步表示对齐（CSRA）改进多步训练中 draft 模型的特征一致性，并用权重分组机制压缩大词表 LM head 的推理延迟，在 LLaMA3/Qwen2.5 上实现 2.50-4.07× 加速，超越 EAGLE-2 和 HASS。

@@ -13,13 +13,17 @@ tags:
   - "分子几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Piloting Structure-Based Drug Design via Modality-Specific Optimal Schedule
 
 **会议**: ICML 2025  
 **arXiv**: [2505.07286](https://arxiv.org/abs/2505.07286)  
 **代码**: [https://github.com/AlgoMole/MolCRAFT](https://github.com/AlgoMole/MolCRAFT)  
 **领域**: 扩散模型 / 分子生成  
-**关键词**: 基于结构的药物设计, Bayesian Flow Network, 多模态噪声调度, VLB优化, 分子几何
+**关键词**: 基于结构的药物设计, Bayesian Flow Network, 多模态噪声调度, VLB优化, 分子几何  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/](https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/)  
 
 ## 一句话总结
 提出 VLB-Optimal Scheduling (VOS) 策略，通过理论分析多模态（连续3D位置+离散2D拓扑）联合噪声调度的路径依赖VLB特性，用动态规划搜索最优噪声调度路径，在 CrossDock 上以 95.9% PoseBusters 通过率达到 SBDD SOTA。

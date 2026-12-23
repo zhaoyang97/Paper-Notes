@@ -13,13 +13,17 @@ tags:
   - "双提示机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARROW: Learning Spatial Precision and Temporal Referential Consistency in Pixel-Grounded Video MLLMs
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12382](https://arxiv.org/abs/2603.12382)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 视频分割, 视频MLLM, 时序一致性, 像素级grounding, 双提示机制
+**关键词**: 视频分割, 视频MLLM, 时序一致性, 像素级grounding, 双提示机制  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/](https://papernotes.org/CVPR2025/multimodal_vlm/sparrow_learning_spatial_precision_and_temporal_referential_consistency_in_pixel/)  
 
 ## 一句话总结
 提出SPARROW框架，通过目标特定跟踪特征(TSF)和双提示(BOX+SEG)机制，解决视频MLLM中时序引用一致性差和首帧初始化不稳定的问题，在6个基准上对3个主流视频MLLM均取得一致提升。

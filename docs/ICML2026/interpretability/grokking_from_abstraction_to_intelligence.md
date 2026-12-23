@@ -13,13 +13,17 @@ tags:
   - "模ular 算术"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grokking: From Abstraction to Intelligence
 
 **会议**: ICML 2026  
 **arXiv**: [2603.29262](https://arxiv.org/abs/2603.29262)  
 **代码**: 无  
 **领域**: 可解释性 / 涌现机制  
-**关键词**: grokking, 奥卡姆剃刀, 奇异学习理论, Kolmogorov 复杂度, 模ular 算术
+**关键词**: grokking, 奥卡姆剃刀, 奇异学习理论, Kolmogorov 复杂度, 模ular 算术  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/](https://papernotes.org/ICML2026/interpretability/grokking_from_abstraction_to_intelligence/)  
 
 ## 一句话总结
 本文从结构简化（奥卡姆剃刀）的视角统一解释 grokking 现象：训练过程中模型经历因果中介度退化、流形坍缩到 $\mathbb{Z}_{97}$ 圆环、谱能量向稀疏 Fourier 模集中、BDM 算法复杂度急剧下降这四种同步发生的"内部凝聚"，并用一个可解析的奇异特征机（SFM）证明这等价于自由能驱动的相变。

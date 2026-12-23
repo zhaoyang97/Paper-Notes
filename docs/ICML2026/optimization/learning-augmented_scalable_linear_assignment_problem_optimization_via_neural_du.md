@@ -13,13 +13,17 @@ tags:
   - "行独立网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Scalable Linear Assignment Problem Optimization via Neural Dual Warm-Starts
 
 **会议**: ICML 2026  
 **arXiv**: [2605.09382](https://arxiv.org/abs/2605.09382)  
 **代码**: 无  
 **领域**: 组合优化 / 学习增强算法 / 多目标跟踪  
-**关键词**: 线性指派, 对偶变量, 暖启动, LAPJV, 行独立网络
+**关键词**: 线性指派, 对偶变量, 暖启动, LAPJV, 行独立网络  
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/](https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/)  
 
 ## 一句话总结
 训练一个轻量网络预测线性指派问题 (LAP) 的对偶变量 $\hat{u}$，用 Min-Trick 构造可行对偶 $\hat{v}$，将其作为 LAPJV 精确求解器的暖启动，从而在保持最优性的同时把 $N=16{,}384$ 规模实例端到端加速 $2\times$ 以上。

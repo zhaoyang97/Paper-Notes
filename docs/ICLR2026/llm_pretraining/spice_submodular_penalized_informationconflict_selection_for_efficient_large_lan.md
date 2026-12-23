@@ -13,13 +13,17 @@ tags:
   - "指令微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPICE: Submodular Penalized Information–Conflict Selection for Efficient Large Language Model Training
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9rCRy58TPF](https://openreview.net/forum?id=9rCRy58TPF)  
 **代码**: 有（论文标注 code，链接占位待补）  
 **领域**: LLM 训练数据选择 / 指令微调 / 子模优化  
-**关键词**: 数据选择, Fisher 信息, 子模性, 梯度冲突, 指令微调
+**关键词**: 数据选择, Fisher 信息, 子模性, 梯度冲突, 指令微调  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/](https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/)  
 
 ## 一句话总结
 SPICE 指出"基于 Fisher 信息的贪心数据选择"在实践中崩得比理论快的元凶是**样本间梯度冲突**，用一个 ε-分解把"偏离理想子模性的程度"量化成冲突统计量，进而提出一个"信息增益 − 冲突惩罚"的冲突感知贪心选择器：在 LLaMA2-7B / Qwen2-7B 上只用 10% 数据、20 GPU-hours，就在 8 个 benchmark 上追平甚至超过全量微调与 6 个基线。

@@ -14,6 +14,9 @@ tags:
   - "rate-distortion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Meta-Tokens for Language Modeling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 预训练 / 长上下文 / 机制可解释性  
 **关键词**: meta-token, meta-attention, length generalization, positional encoding sharpening, context compression, rate-distortion  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/](https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/)  
 
 ## 一句话总结
 在预训练时向序列里随机注入一批可学习的 **meta-token**，并配一个只在 meta-token 之间流动的稀疏 **meta-attention**，让这些 token 把前文压缩"缓存"成内容锚点，从而用 <100B token 的小模型就实现到 2× 上下文窗口的长度泛化，并给出"meta-token 锐化位置编码"的信息论解释。

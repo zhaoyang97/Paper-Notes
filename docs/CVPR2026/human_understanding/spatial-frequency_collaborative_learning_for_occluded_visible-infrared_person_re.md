@@ -13,13 +13,17 @@ tags:
   - "最优传输"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/spatial-frequency_collaborative_learning_for_occluded_visible-infrared_person_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/spatial-frequency_collaborative_learning_for_occluded_visible-infrared_person_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Frequency Collaborative Learning for Occluded Visible-Infrared Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Spatial-Frequency_Collaborative_Learning_for_Occluded_Visible-Infrared_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体理解 / 跨模态行人重识别  
-**关键词**: 可见光-红外ReID, 遮挡, 频域学习, 幅度-相位分解, 最优传输
+**关键词**: 可见光-红外ReID, 遮挡, 频域学习, 幅度-相位分解, 最优传输  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/spatial-frequency_collaborative_learning_for_occluded_visible-infrared_person_re/](https://papernotes.org/CVPR2026/human_understanding/spatial-frequency_collaborative_learning_for_occluded_visible-infrared_person_re/)  
 
 ## 一句话总结
 针对带遮挡的可见光-红外行人重识别（Occluded VI-ReID），本文提出 SFCL 框架：用 FFT 把特征拆成幅度（编码模态外观）和相位（保留身份结构），在频域用最优传输对齐两模态、再把频域结构线索注回空间特征，并配一个频域对比 + 语义一致的 FAD 损失，在自建的两个遮挡数据集上超过此前 SOTA（Occ-SYSU-MM01 全搜索 Rank-1 65.97%，+4.31%）。

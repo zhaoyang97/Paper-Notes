@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSeeker: Incentivizing Instance-level Video Understanding via Native Agentic Tool Invocation
 
 **会议**: ICLR 2027  
@@ -21,6 +24,7 @@ tags:
 **论文**: [Project Page](https://gaotiexinqu.github.io/VideoSeeker/)  
 **领域**: 视频理解  
 **关键词**: 实例级视频理解, 视觉提示, 原生工具调用, 智能体强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/](https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/)  
 
 ## 一句话总结
 VideoSeeker 提出面向视觉提示实例级视频理解的原生智能体工具调用范式，结合四阶段全自动数据合成流水线与 SFT+GRPO 两阶段训练，在 V2P-Bench 上使 8B 模型相对基线提升 +13.7% 并超越 GPT-4o 与 Gemini-2.5-Pro，同时有效迁移至通用长视频基准。

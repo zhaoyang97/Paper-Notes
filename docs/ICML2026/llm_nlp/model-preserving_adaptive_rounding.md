@@ -13,13 +13,17 @@ tags:
   - "Kronecker 分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YAQA: 端到端 KL 最小化的 LLM 自适应权重量化
 
 **会议**: ICML 2026  
 **arXiv**: [2505.22988](https://arxiv.org/abs/2505.22988)  
 **代码**: 暂未公布  
 **领域**: 模型压缩 / LLM 量化  
-**关键词**: 量化, 自适应舍入, 端到端 KL, Hessian 草图, Kronecker 分解
+**关键词**: 量化, 自适应舍入, 端到端 KL, Hessian 草图, Kronecker 分解  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/](https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/)  
 
 ## 一句话总结
 YAQA 把 LLM 权重量化的代理目标从「逐层激活误差」换成「端到端模型输出 KL 散度」，用 Kronecker 分解的 Hessian 草图给出第一个端到端误差界，相对 GPTQ/LDLQ 把 KL 再降约 30%，甚至比量化感知训练（QAT）更准，且推理速度不变。

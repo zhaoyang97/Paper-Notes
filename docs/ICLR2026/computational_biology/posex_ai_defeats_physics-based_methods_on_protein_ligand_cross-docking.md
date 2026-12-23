@@ -13,13 +13,17 @@ tags:
   - "AI co-folding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseX: AI Defeats Physics-based Methods on Protein Ligand Cross-Docking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qqzxKudD4T](https://openreview.net/forum?id=qqzxKudD4T)  
 **代码**: https://github.com/CataAI/PoseX （含数据集 https://huggingface.co/datasets/CataAI/PoseX）  
 **领域**: 计算生物学 / 分子对接 Benchmark  
-**关键词**: 蛋白-配体对接, cross-docking, benchmark, 能量松弛, AI co-folding
+**关键词**: 蛋白-配体对接, cross-docking, benchmark, 能量松弛, AI co-folding  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/](https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/)  
 
 ## 一句话总结
 PoseX 构建了一个同时覆盖 self-docking 和更贴近真实场景的 cross-docking 的开源对接基准，用 718 + 1312 条无训练泄漏的新晶体结构、23 个跨三大类的对接方法、一套精心设计的能量松弛后处理和一个实时榜单，系统证明了在 cross-docking 这个更难的现实任务上 AI 方法已经全面碾压传统物理对接软件。

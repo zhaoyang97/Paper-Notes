@@ -12,13 +12,17 @@ tags:
   - "Dirichlet 分裂"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Epistemic Uncertainty of Overparametrized Neural Networks
 
 **会议**: ICML 2026  
 **arXiv**: [2605.25234](https://arxiv.org/abs/2605.25234)  
 **代码**: 无  
 **领域**: 贝叶斯神经网络 / 不确定性量化 / 学习理论  
-**关键词**: 认知不确定性、过参数化、不可识别性、ReLU 网络后验、Dirichlet 分裂
+**关键词**: 认知不确定性、过参数化、不可识别性、ReLU 网络后验、Dirichlet 分裂  
+**网页版**: [https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/](https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/)  
 
 ## 一句话总结
 本文指出过参数化神经网络的"认知不确定性"不会随数据增大而消失：因为参数不可识别（permutation + 神经元分裂），即便函数完全识别，参数空间后验仍然在分裂流形上保留连续不确定度，作者以单隐层 ReLU 网为例给出精确后验描述（Dirichlet on simplex）并实证验证。

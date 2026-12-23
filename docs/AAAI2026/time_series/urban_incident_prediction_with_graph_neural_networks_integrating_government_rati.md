@@ -13,13 +13,17 @@ tags:
   - "潜在状态估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Urban Incident Prediction with Graph Neural Networks: Integrating Government Ratings and Crowdsourced Reports
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.08740](https://arxiv.org/abs/2506.08740)  
 **代码**: [GitHub](https://github.com/sidhikabalachandar/nyc_urban_incident_model)  
 **领域**: 时间序列 / 图神经网络  
-**关键词**: 城市事件预测, GNN, 众包数据偏差, 多视图学习, 潜在状态估计
+**关键词**: 城市事件预测, GNN, 众包数据偏差, 多视图学习, 潜在状态估计  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/](https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/)  
 
 ## 一句话总结
 提出 URBAN（多视图多输出GNN模型），联合利用稀疏但无偏的政府检查评级数据和密集但有偏的众包报告数据来预测城市事件的真实潜在状态，在纽约市960万+报告和100万+检查数据上验证，预测相关性比仅用报告数据高5.3倍。

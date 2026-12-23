@@ -13,13 +13,17 @@ tags:
   - "硬负样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31312](https://arxiv.org/abs/2605.31312)  
 **代码**: https://github.com/OPPO-Mente-Lab/IC-VCO (有)  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉, 偏好优化, 视觉对比, DPO, 硬负样本
+**关键词**: 多模态幻觉, 偏好优化, 视觉对比, DPO, 硬负样本  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/](https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/)  
 
 ## 一句话总结
 将原图与对比负图拼成共享多图上下文，再用锚定指令告诉模型该看哪张，从而让视觉偏好 DPO 的配分函数自动对齐、跑出理论一致的对比目标，并配合精细编辑生成的硬负样本显著降低 VLM 的多模态幻觉。

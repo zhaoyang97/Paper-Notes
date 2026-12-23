@@ -14,13 +14,17 @@ tags:
   - "D4RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSCP: Flow-Based Single-Step Completion for Efficient and Expressive Policy Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.21427](https://arxiv.org/abs/2506.21427)  
 **代码**: [GitHub](https://github.com/PrajwalKoirala/SSCP-Single-Step-Completion-Policy)  
 **领域**: 图像生成  
-**关键词**: offline RL, flow matching, single-step generation, completion vector, policy learning, D4RL
+**关键词**: offline RL, flow matching, single-step generation, completion vector, policy learning, D4RL  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/](https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/)  
 
 ## 一句话总结
 提出 Single-Step Completion Policy (SSCP)，通过在流匹配框架中预测"完成向量"（从任意中间状态到目标动作的归一化方向），将多步生成策略压缩为单步推理，在 D4RL 上与多步扩散/流策略持平但训练快 64×、推理快 4.7×，并扩展到 GCRL 中将层级策略扁平化。

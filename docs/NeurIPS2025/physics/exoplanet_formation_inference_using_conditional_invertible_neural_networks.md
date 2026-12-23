@@ -13,13 +13,17 @@ tags:
   - "代理模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exoplanet Formation Inference Using Conditional Invertible Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05751](https://arxiv.org/abs/2512.05751)  
 **代码**: 无  
 **领域**: 物理 / 行星科学  
-**关键词**: 系外行星, 条件可逆神经网络, 贝叶斯推断, 行星形成, 代理模型
+**关键词**: 系外行星, 条件可逆神经网络, 贝叶斯推断, 行星形成, 代理模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/](https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/)  
 
 ## 一句话总结
 用条件可逆神经网络（cINN）训练于15,777颗合成行星数据，从观测量（行星质量、轨道距离）快速推断行星形成参数（盘质量、湍流α、尘气比），实现比物理模型快~10⁶倍的概率性参数回溯，并证明多行星系统数据比单行星数据更鲁棒。

@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Autonomous LLM Agents for Explainable Power Electronics Modulation Design
 
 **会议**: AAAI 2026  
 **arXiv**: [2411.14214](https://arxiv.org/abs/2411.14214)  
 **代码**: 无  
 **领域**: LLM Agent / 工业应用  
-**关键词**: 物理信息agent, 电力电子, 调制设计, PINN, 可解释性
+**关键词**: 物理信息agent, 电力电子, 调制设计, PINN, 可解释性  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/](https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/)  
 
 ## 一句话总结
 提出PHIA系统：LLM规划器通过聊天接口收集设计需求，协调物理信息神经网络代理模型（层次化PINN）和优化算法自主迭代生成电力转换器调制设计方案，MAE降低63.2%、设计速度提升33倍、20位专家验证可用性。

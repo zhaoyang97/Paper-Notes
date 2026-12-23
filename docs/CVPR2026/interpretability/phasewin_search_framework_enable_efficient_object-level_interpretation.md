@@ -13,13 +13,17 @@ tags:
   - "多模态基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaseWin: 让目标级归因从二次复杂度降到近线性的相位窗口搜索
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_PhaseWin_Search_Framework_Enable_Efficient_Object-Level_Interpretation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Qihuai27/phasewin-search  
 **领域**: 可解释性 / 归因解释  
-**关键词**: 目标级归因, 子模优化, 贪心加速, 相位窗口搜索, 多模态基础模型
+**关键词**: 目标级归因, 子模优化, 贪心加速, 相位窗口搜索, 多模态基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/](https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/)  
 
 ## 一句话总结
 PhaseWin 把目标级归因里贪心子区域选择的二次次数（每步都要重新打分所有剩余区域）改造成"相位剪枝 + 窗口精选 + 动态监督"的由粗到精搜索，在保留贪心近似保证的前提下，用约 20% 的前向预算实现 95%+ 的贪心归因忠实度。

@@ -12,6 +12,9 @@ tags:
   - "GAN"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Human Anti-collusion Mechanisms to Multi-agent AI Systems
 
 **会议**: ICML 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: AI 安全 / 多智能体  
 **关键词**: 多智能体合谋, 反合谋机制, AI 安全, 治理, steganography  
+**网页版**: [https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/](https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/)  
 
 ## 一句话总结
 这是一篇 position / taxonomy 论文：把人类社会几百年积累的反合谋经验（制裁、宽大与举报、监控审计、市场设计、治理）按生命周期分成五类，再逐条映射到多智能体 AI 系统的可实现干预（reward penalty、whistleblower agent、telemetry-first overseer、interaction protocol 设计、shutdown 机制等），同时指出 AI 场景独有的归因、身份流动、合作-合谋边界、对抗适应等开放挑战。

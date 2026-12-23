@@ -13,6 +13,9 @@ tags:
   - "SGD vs Adam"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient LLM Pretraining via Minimalist Optimizer Design
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文末尾"Code is available at this link"）  
 **领域**: LLM 优化器 / 内存高效预训练 / Adam 替代  
 **关键词**: 列归一化、最后一层动量、SCALE、内存高效、SGD vs Adam  
+**网页版**: [https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/](https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/)  
 
 ## 一句话总结
 本文用"自底向上拆解 Adam"的方式找出真正必须的两个组件——逐列梯度归一化 + 只在最后一层加一阶动量——把它们组合成 SCALE 优化器，用接近 SGD 的内存 (LLaMA 7B 上 13.74 GB) 达到了 Adam 级甚至超越 Muon/APOLLO 的预训练困惑度。

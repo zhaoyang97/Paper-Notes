@@ -13,13 +13,17 @@ tags:
   - "推理时防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0fuYOuJyzl](https://openreview.net/forum?id=0fuYOuJyzl)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 对齐 / 推理时防御  
-**关键词**: 浅层对齐、prefill 攻击、Safety Token、线性探针、推理时防御
+**关键词**: 浅层对齐、prefill 攻击、Safety Token、线性探针、推理时防御  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/](https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/)  
 
 ## 一句话总结
 针对 LLM「浅层对齐」一旦进入有害续写就守不住的痛点，本文发现安全信号其实牢牢锚定在 assistant header 这类「安全 token」上、且在任意生成深度都可被重新激活，于是提出 Any-Depth Alignment（ADA）——推理时把 header 重新插回生成流中重新唤起模型自带的拒答（ADA-RK），或直接对 header 隐藏态跑一个线性探针判别有害性（ADA-LP），无需改动模型权重就把上千 token 深度 prefill 攻击的拒答率拉回近 100%、把 GCG/AutoDAN/PAIR/TAP 等攻击成功率压到 3% 以下。

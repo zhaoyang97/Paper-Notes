@@ -13,13 +13,17 @@ tags:
   - "越狱攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Mirage: How Spurious Correlations Undermine VLM Safety Fine-Tuning and Can Be Mitigated by Machine Unlearning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qi1rZa4zzl](https://openreview.net/forum?id=Qi1rZa4zzl)  
 **代码**: https://github.com/OPTML-Group/VLM-Safety-Unlearn  
 **领域**: 多模态VLM / AI安全 / 对齐  
-**关键词**: VLM安全, 安全微调, 虚假相关, 机器遗忘, 越狱攻击
+**关键词**: VLM安全, 安全微调, 虚假相关, 机器遗忘, 越狱攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/](https://papernotes.org/ICLR2026/llm_safety/safety_mirage_how_spurious_correlations_undermine_vlm_safety_fine-tuning_and_can/)  
 
 ## 一句话总结
 本文揭示当前 VLM 安全微调（SFT）的"安全"其实是一种**安全幻觉**——模型学到的是「特定起始词↔拒绝标签」的虚假相关而非真正的有害知识抑制，因此只需把查询里一个词（如 "Share"→"What"）替换掉就能越狱或反过来诱发过度拒绝；作者改用**机器遗忘（RMU / NPO）**做标签无关的安全对齐，把攻击成功率最多降低 60.27%、不必要拒绝减少 84.20% 以上。

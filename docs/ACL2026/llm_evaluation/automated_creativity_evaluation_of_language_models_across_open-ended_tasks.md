@@ -13,13 +13,17 @@ tags:
   - "收敛思维"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Creativity Evaluation of Language Models Across Open-Ended Tasks
 
 **会议**: ACL 2026  
 **arXiv**: [2606.11762](https://arxiv.org/abs/2606.11762)  
 **代码**: https://github.com/tanminsen/creativity-eval  
 **领域**: LLM 评测 / 创造力评估  
-**关键词**: 创造力评测, 语义熵, 多智能体评判, 发散思维, 收敛思维
+**关键词**: 创造力评测, 语义熵, 多智能体评判, 发散思维, 收敛思维  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/](https://papernotes.org/ACL2026/llm_evaluation/automated_creativity_evaluation_of_language_models_across_open-ended_tasks/)  
 
 ## 一句话总结
 这篇论文提出一套**与任务解耦、无需参考答案**的自动化框架来量化 LLM 的创造力：用「语义熵」衡量发散创造力（想法的新颖与多样），用「基于检索的多智能体评判」衡量收敛创造力（解答是否真正解决问题），并在解题、科研构思、创意写作三个领域上系统刷出了模型规模、温度、推理能力对创造力的影响规律。

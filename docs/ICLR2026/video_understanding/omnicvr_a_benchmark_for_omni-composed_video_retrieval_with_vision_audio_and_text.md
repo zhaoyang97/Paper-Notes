@@ -13,13 +13,17 @@ tags:
   - "对比检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KxxR7emO5K](https://openreview.net/forum?id=KxxR7emO5K)  
 **数据**: https://huggingface.co/datasets/Jun-Yang/OmniCVR  
 **领域**: 视频理解 / 多模态检索 / Benchmark  
-**关键词**: 组合视频检索, 音视频多模态, 基准构建, 音频语义, 对比检索
+**关键词**: 组合视频检索, 音视频多模态, 基准构建, 音频语义, 对比检索  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/](https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/)  
 
 ## 一句话总结
 针对现有"组合视频检索"基准只管视觉、丢掉音频的问题，本文构建了 OmniCVR——首个把视觉、音频、文本都当作一等模态的大规模组合视频检索基准（50K 三元组 / 5K 金标准测试集），并提出 AudioVLM2Vec，把音频转成文字描述喂进 VLM 嵌入模型，在音频中心查询上把 R@1 从 12.4 拉到 77.2。

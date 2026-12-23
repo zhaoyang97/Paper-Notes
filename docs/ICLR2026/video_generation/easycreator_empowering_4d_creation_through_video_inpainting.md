@@ -13,13 +13,17 @@ tags:
   - "多视角一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyCreator: Empowering 4D Creation through Video Inpainting
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mU8Ubd8aNK](https://openreview.net/forum?id=mU8Ubd8aNK)  
 **代码**: 待确认  
 **领域**: 视频生成  
-**关键词**: 4D视频生成, 视频修复, 动态点云, 相机轨迹控制, 多视角一致性
+**关键词**: 4D视频生成, 视频修复, 动态点云, 相机轨迹控制, 多视角一致性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/](https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/)  
 
 ## 一句话总结
 EasyCreator 把"从单目视频生成可换相机轨迹、可编辑内容的 4D 视频"这件事，重新表述成一个**视频修复（inpainting）任务**——用动态点云渲染出"换视角后看不到的空洞掩码"，再用一个强视频修复基座（Wan2.1）把空洞补全；配合复合掩码、自迭代调优和时序打包推理，在几乎不额外大规模训练的情况下，超过了一众相机重定向 SOTA。

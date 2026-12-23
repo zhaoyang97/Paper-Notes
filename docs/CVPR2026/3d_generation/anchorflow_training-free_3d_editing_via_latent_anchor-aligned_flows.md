@@ -13,13 +13,17 @@ tags:
   - "免掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorFlow: Training-Free 3D Editing via Latent Anchor-Aligned Flows
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_AnchorFlow_Training-Free_3D_Editing_via_Latent_Anchor-Aligned_Flows_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 <https://zhenglinzhou.github.io/AnchorFlow/>）  
 **领域**: 3D生成与编辑  
-**关键词**: 3D编辑, 免训练, 流匹配, 潜在锚点, 免掩码
+**关键词**: 3D编辑, 免训练, 流匹配, 潜在锚点, 免掩码  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/](https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/)  
 
 ## 一句话总结
 AnchorFlow 把"免反演 3D 编辑"失败的根因归结为每个时间步都重采高斯噪声、导致潜在锚点(latent anchor)漂移，于是引入一个被源轨迹和目标轨迹共享的**全局潜在锚点**，用一条松弛的锚点对齐损失把两条轨迹钉在同一参考上，从而在不微调、不用掩码的前提下实现既改得动、又不破坏几何的 3D 形状编辑。

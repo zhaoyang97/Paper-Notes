@@ -13,13 +13,17 @@ tags:
   - "Waymo/Argoverse"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceiving the Near, Reasoning the Distant: Coherent Long-Horizon Trajectory Prediction for Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.html)  
 **代码**: https://github.com/HuaHu-yizhou/NDPNet.git  
 **领域**: 自动驾驶 / 轨迹预测  
-**关键词**: 长时轨迹预测, 双阶段解码, 运动学一致性, 多模态预测, Waymo/Argoverse
+**关键词**: 长时轨迹预测, 双阶段解码, 运动学一致性, 多模态预测, Waymo/Argoverse  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/](https://papernotes.org/CVPR2026/autonomous_driving/perceiving_the_near_reasoning_the_distant_coherent_long-horizon_trajectory_predi/)  
 
 ## 一句话总结
 NDPNet 把长时轨迹预测拆成"近处靠惯性、远处靠语义"两条专门的解码通路，用一个时序桥接模块把两段平滑接上，再叠加一个把运动学先验写进训练目标的一致性损失，在 Argoverse 2 与 WOMD 上拿到 SOTA，并首次在 8 秒预测把 minFDE6 压进 1.75 以下。

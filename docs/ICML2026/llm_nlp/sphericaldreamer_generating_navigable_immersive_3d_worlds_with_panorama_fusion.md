@@ -13,13 +13,17 @@ tags:
   - "可导航沉浸式场景"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SphericalDreamer: Generating Navigable Immersive 3D Worlds with Panorama Fusion
 
 **会议**: ICML 2026  
 **arXiv**: [2605.19974](https://arxiv.org/abs/2605.19974)  
 **代码**: https://sphericaldreamer.github.io/ (有，项目页含开源代码)  
 **领域**: 3D视觉 / 3D 世界生成 / 全景图像  
-**关键词**: 3D 世界生成、全景图、分层深度全景、谐波融合、可导航沉浸式场景
+**关键词**: 3D 世界生成、全景图、分层深度全景、谐波融合、可导航沉浸式场景  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/](https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/)  
 
 ## 一句话总结
 SphericalDreamer 通过把多张文本生成的分层深度全景图各自抬升为 3D"球体"建筑块、再用谐波融合把相邻球体之间缺失的过渡区域生成并拼接起来，得到首个同时具备 360°×180° 全方向沉浸感和长距离可导航能力的户外 3D 世界。

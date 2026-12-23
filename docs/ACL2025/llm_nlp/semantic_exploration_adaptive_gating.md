@@ -13,13 +13,17 @@ tags:
   - "reasoning efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Exploration with Adaptive Gating for Efficient Problem Solving with Language Models
 
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2501.05752](https://arxiv.org/abs/2501.05752)  
 **代码**: [https://github.com/ml-postech/SEAG-semantic-exploration-with-adaptive-gating](https://github.com/ml-postech/SEAG-semantic-exploration-with-adaptive-gating)  
 **领域**: LLM/NLP  
-**关键词**: tree search, MCTS, semantic clustering, adaptive gating, reasoning efficiency
+**关键词**: tree search, MCTS, semantic clustering, adaptive gating, reasoning efficiency  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/](https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/)  
 
 ## 一句话总结
 针对 LLM 树搜索推理中"简单题也做复杂搜索"和"语义重复路径反复扩展"两大浪费问题，提出 SEAG 框架：先用 entropy 门控决定是否启动树搜索，再用语义聚类合并等价推理步骤，最终在准确率平均提升 4.3% 的同时仅需 RAP 31% 的推理开销。

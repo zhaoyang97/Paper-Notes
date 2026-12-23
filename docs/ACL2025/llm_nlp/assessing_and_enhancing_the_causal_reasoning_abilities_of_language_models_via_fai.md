@@ -13,12 +13,16 @@ tags:
   - "反事实推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assessing and Enhancing the Causal Reasoning Abilities of Language Models via Faithful Textual Interpretation
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 因果推理, 语言模型, 忠实文本解释, 因果图, 反事实推理
+**关键词**: 因果推理, 语言模型, 忠实文本解释, 因果图, 反事实推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/](https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/)  
 
 ## 一句话总结
 本文提出了一个基于忠实文本解释（Faithful Textual Interpretation, FTI）的框架，通过将因果推理任务中的变量关系忠实地转化为自然语言描述，评估并增强LLM的因果推理能力，在多个因果推理基准上取得了显著提升。

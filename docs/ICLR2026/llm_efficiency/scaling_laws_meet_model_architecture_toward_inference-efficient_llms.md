@@ -13,13 +13,17 @@ tags:
   - "GQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws Meet Model Architecture: Toward Inference-Efficient LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0TmVqOpBbK](https://openreview.net/forum?id=0TmVqOpBbK)  
 **代码**: 无  
 **领域**: LLM效率  
-**关键词**: 缩放定律, 推理效率, 模型架构, MLP-注意力配比, GQA
+**关键词**: 缩放定律, 推理效率, 模型架构, MLP-注意力配比, GQA  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/)  
 
 ## 一句话总结
 本文把 Chinchilla 缩放定律扩展成"条件式"版本，显式把隐藏维度 $d_{model}$、MLP-注意力参数配比 $r_{mlp/attn}$、GQA 三个架构因素塞进 loss 预测，并配一套搜索框架，在固定参数/训练 token 预算下找到既准又快的架构；据此训出的 Panda / Surefire 系列模型相比 LLaMA-3.2 最高提升 2.1% 准确率、42% 推理吞吐。

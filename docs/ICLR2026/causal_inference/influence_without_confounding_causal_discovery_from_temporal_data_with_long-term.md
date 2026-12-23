@@ -14,6 +14,9 @@ tags:
   - "结构汉明距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence without Confounding: Causal Discovery from Temporal Data with Long-term Carry-over Effects
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 因果发现 / 时序因果 / 强化学习  
 **关键词**: 时序因果发现, 长程滞后效应, QR 分解, 拓扑序, Deep Q-Network, 结构汉明距离  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/](https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/)  
 
 ## 一句话总结
 针对时序数据中"远古历史值直接影响当下"导致的虚假因果（长程 carry-over 混淆），本文先用证明把"OLS 打分→QR 分解的 R 矩阵对角线"与真实拓扑序绑定，再用有限步历史回归残差消除长程混淆，最后用 DQN 以 R 矩阵为状态高效搜索最优变量序，提出 LEVER 方法。

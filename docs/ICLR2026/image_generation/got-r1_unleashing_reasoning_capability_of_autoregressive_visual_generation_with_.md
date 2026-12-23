@@ -14,6 +14,9 @@ tags:
   - "语义-空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoT-R1: Unleashing Reasoning Capability of Autoregressive Visual Generation with Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/gogoduan/GoT-R1](https://github.com/gogoduan/GoT-R1)  
 **领域**: 图像生成 / 自回归视觉生成 / 强化学习  
 **关键词**: 自回归图像生成, Generation Chain-of-Thought, GRPO, MLLM 奖励模型, 组合式生成, 语义-空间推理  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/](https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/)  
 
 ## 一句话总结
 GoT-R1 把语言模型里 GRPO 那套"靠强化学习自己摸索推理策略"的成功经验搬到自回归图像生成上，用一个 MLLM 打分的双阶段多维奖励同时监督"推理链"和"最终图像"，让模型在组合式 prompt（多物体 + 精确空间关系 + 属性绑定）上的生成保真度大幅提升。

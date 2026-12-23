@@ -13,13 +13,17 @@ tags:
   - "光学像差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Diffusion Driven Blind Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Self-Diffusion_Driven_Blind_Imaging_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像恢复 / 盲去模糊  
-**关键词**: 盲反卷积, 自扩散, PSF 估计, 零样本, 光学像差
+**关键词**: 盲反卷积, 自扩散, PSF 估计, 零样本, 光学像差  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/](https://papernotes.org/CVPR2026/image_restoration/self-diffusion_driven_blind_imaging/)  
 
 ## 一句话总结
 DeblurSDI 把"自扩散"（self-diffusion，一种无需预训练的逆问题求解器）从已知退化算子的非盲场景拓展到盲场景，用两个随机初始化、互不预训练的网络在一段从纯噪声出发的反向扩散过程里**同时**重建清晰图像和模糊核（PSF），靠噪声调度天然稳住这个本来极易崩塌的联合优化，在光学像差和运动模糊上大幅超过现有盲去模糊方法。

@@ -13,12 +13,16 @@ tags:
   - "catastrophic forgetting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-SSR: How Recursive Least Squares Works in Continual Learning of Large Language Models
 
 **会议**: ICCV 2025  
 **代码**: [GitHub](https://github.com/ZHUANGHP/Any-SSR)  
 **领域**: 持续学习 / 大语言模型  
-**关键词**: continual learning, LLM, recursive least squares, LoRA, catastrophic forgetting
+**关键词**: continual learning, LLM, recursive least squares, LoRA, catastrophic forgetting  
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/](https://papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/)  
 
 ## 一句话总结
 

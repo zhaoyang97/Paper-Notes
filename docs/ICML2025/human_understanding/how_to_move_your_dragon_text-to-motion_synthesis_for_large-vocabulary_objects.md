@@ -13,13 +13,17 @@ tags:
   - "3D animation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Move Your Dragon: Text-to-Motion Synthesis for Large-Vocabulary Objects
 
 **会议**: ICML2025  
 **arXiv**: [2503.04257](https://arxiv.org/abs/2503.04257)  
 **代码**: 计划开源（含数据 pipeline、模型代码和标注 caption）  
 **领域**: 图像生成  
-**关键词**: motion synthesis, text-to-motion, skeletal rig, diffusion model, 3D animation
+**关键词**: motion synthesis, text-to-motion, skeletal rig, diffusion model, 3D animation  
+**网页版**: [https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/](https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/)  
 
 ## 一句话总结
 

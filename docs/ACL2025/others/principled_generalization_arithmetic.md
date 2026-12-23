@@ -12,6 +12,9 @@ tags:
   - "理论分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Understanding of Generalization for Generative Transformer Models in Arithmetic Reasoning Tasks
 
 **会议**: ACL 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/xingchengxu/ArithmeticLLM](https://github.com/xingchengxu/ArithmeticLLM)  
 **领域**: 其他  
 **关键词**: Transformer泛化, 算术推理, 长度泛化, 位置编码, 理论分析  
+**网页版**: [https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/](https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/)  
 
 ## 一句话总结
 建立首个统一理论框架来理解 Transformer 在算术任务（加法/乘法/模运算）上的泛化行为——从任务性质（平移不变性）和位置编码类型（APE/RPE）的交互出发，解释了之前困扰领域的多个泛化谜题（如加法能泛化但乘法不能，模100能泛化但模101不能），实验验证了理论预测。

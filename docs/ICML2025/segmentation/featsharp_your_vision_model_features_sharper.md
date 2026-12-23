@@ -13,13 +13,17 @@ tags:
   - "瓦片融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatSharp: Your Vision Model Features, Sharper
 
 **会议**: ICML 2025  
 **arXiv**: [2502.16025](https://arxiv.org/abs/2502.16025)  
 **代码**: [https://github.com/NVlabs/FeatSharp](https://github.com/NVlabs/FeatSharp)  
 **领域**: 分割  
-**关键词**: 特征上采样, Vision Transformer, 多视图一致性, 联合双边上采样, 瓦片融合
+**关键词**: 特征上采样, Vision Transformer, 多视图一致性, 联合双边上采样, 瓦片融合  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/](https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "轨迹级评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.03255](https://arxiv.org/abs/2602.03255)  
 **代码**: [https://github.com/tychenn/LPS-Bench](https://github.com/tychenn/LPS-Bench)  
 **领域**: LLM Agent  
-**关键词**: 计算机使用智能体、长程规划安全、MCP工具调用、提示注入与环境后门、轨迹级评测
+**关键词**: 计算机使用智能体、长程规划安全、MCP工具调用、提示注入与环境后门、轨迹级评测  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/](https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/)  
 
 ## 一句话总结
 提出了评测计算机使用智能体在长程规划中安全意识的基准 LPS-Bench，基于包含 570 个测试案例的沙盒化模拟工具环境与全交互轨迹评估准则，系统揭示了主流大模型在良性歧义与对抗诱导下的严重安全隐患。

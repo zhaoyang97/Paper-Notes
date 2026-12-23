@@ -15,6 +15,9 @@ tags:
   - "物理启发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiplicative Diffusion Models: Beyond Gaussian Latents
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 生成模型 / 扩散模型  
 **关键词**: 乘性噪声, 扩散模型, 非高斯隐空间, 重尾分布, 极端事件, 滑动得分匹配, 物理启发  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/](https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/)  
 
 ## 一句话总结
 本文提出乘性得分扩散模型（MSGM），用**斜对称乘性噪声**取代经典扩散的加性高斯噪声，让前向过程在保持数据范数分布不变的前提下收敛到一个非高斯、且天然贴近数据的隐分布，从而在重尾、各向异性数据上更准确地生成罕见极端事件。

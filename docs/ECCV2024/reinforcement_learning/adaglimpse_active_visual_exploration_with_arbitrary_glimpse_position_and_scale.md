@@ -13,13 +13,17 @@ tags:
   - "reinforcement-learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.03482](https://arxiv.org/abs/2404.03482)  
 **代码**: [https://github.com/apardyl/AdaGlimpse](https://github.com/apardyl/AdaGlimpse)  
 **领域**: 主动视觉探索 / 高效视觉推理 / 强化学习  
-**关键词**: Active Visual Exploration, Soft Actor-Critic, 可变尺度glimpse, Vision Transformer, reinforcement-learning
+**关键词**: Active Visual Exploration, Soft Actor-Critic, 可变尺度glimpse, Vision Transformer, reinforcement-learning  
+**网页版**: [https://papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/](https://papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)  
 
 ## 一句话总结
 提出AdaGlimpse，利用Soft Actor-Critic强化学习从连续动作空间中选择任意位置和尺度的glimpse，结合弹性位置编码的ViT编码器实现多任务（重建/分类/分割）的主动视觉探索，以仅6%像素超越了使用18%像素的SOTA方法。

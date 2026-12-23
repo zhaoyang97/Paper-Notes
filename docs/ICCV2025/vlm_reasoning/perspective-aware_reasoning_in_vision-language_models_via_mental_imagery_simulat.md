@@ -13,13 +13,17 @@ tags:
   - "透视变换"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.17207](https://arxiv.org/abs/2504.17207)  
 **代码**: [https://github.com/KAIST-Visual-AI-Group/APC-VLM](https://github.com/KAIST-Visual-AI-Group/APC-VLM)  
 **领域**: 多模态VLM  
-**关键词**: 视角感知推理, 心理意象模拟, 视觉语言模型, 空间推理, 透视变换
+**关键词**: 视角感知推理, 心理意象模拟, 视觉语言模型, 空间推理, 透视变换  
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/](https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/)  
 
 ## 一句话总结
 

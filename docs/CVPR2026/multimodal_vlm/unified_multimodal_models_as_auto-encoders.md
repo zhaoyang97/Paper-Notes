@@ -13,13 +13,17 @@ tags:
   - "理解-生成协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multimodal Models as Auto-Encoders
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Unified_Multimodal_Models_as_Auto-Encoders_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 统一多模态模型, 自编码器视角, 重建式强化学习, GRPO, 理解-生成协同
+**关键词**: 统一多模态模型, 自编码器视角, 重建式强化学习, GRPO, 理解-生成协同  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/](https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/)  
 
 ## 一句话总结
 这篇论文把"图→文理解"(I2T) 和"文→图生成"(T2I) 重新看成一个**自编码器**：文本是中间隐表示，理解模块当编码器、生成模块当解码器，于是用"重建出来的图像和原图有多像"作为强化学习奖励 (Unified-GRPO) 去**同时**优化两端，让理解和生成互相促进——GenEval 从 0.73 提到 0.86，小目标检测从 0.05 飙到 0.45。

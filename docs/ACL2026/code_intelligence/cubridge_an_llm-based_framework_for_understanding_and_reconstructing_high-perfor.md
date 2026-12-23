@@ -13,13 +13,17 @@ tags:
   - "Lift-Transfer-Lower"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CuBridge: An LLM-Based Framework for Understanding and Reconstructing High-Performance Attention Kernels
 
 **会议**: ACL 2026  
 **arXiv**: [2605.05023](https://arxiv.org/abs/2605.05023)  
 **代码**: 暂未公开  
 **领域**: 代码智能 / HPC / GPU Kernel 自动适配  
-**关键词**: CUDA、Attention Kernel、LLM Code Generation、Intermediate Representation、Lift-Transfer-Lower
+**关键词**: CUDA、Attention Kernel、LLM Code Generation、Intermediate Representation、Lift-Transfer-Lower  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/](https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/)  
 
 ## 一句话总结
 作者把"用 LLM 直接改 FlashAttention CUDA 代码"这件不靠谱的事，重写成"lift 到可执行 IR（CuIR）→ 按 PyTorch reference transfer → 差分式 lower 回 CUDA"三段式工作流，在 A100/H100 上对 8 类 attention 变体保持 100% 正确率，相对 PyTorch 平均 16.03×、相对 FlexAttention 1.39×、相对前一代 LLM-based 方法 Qimeng-Attention 3.33× 加速。

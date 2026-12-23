@@ -13,13 +13,17 @@ tags:
   - "无障碍技术"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Movie101v2: Improved Movie Narration Benchmark
 
 **会议**: ACL 2025  
 **arXiv**: [2404.13370](https://arxiv.org/abs/2404.13370)  
 **代码**: [Movie101 Project](https://movie101-dataset.github.io)  
 **领域**: LLM评测  
-**关键词**: 电影叙事, 视频描述, 基准数据集, 视觉语言模型, 无障碍技术
+**关键词**: 电影叙事, 视频描述, 基准数据集, 视觉语言模型, 无障碍技术  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/)  
 
 ## 一句话总结
 

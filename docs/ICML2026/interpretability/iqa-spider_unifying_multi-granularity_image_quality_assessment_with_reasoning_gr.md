@@ -13,13 +13,17 @@ tags:
   - "训练自由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IQA-Spider: Unifying Multi-Granularity Image Quality Assessment with Reasoning, Grounding and Referring
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24553](https://arxiv.org/abs/2605.24553)  
 **代码**: https://github.com/Helen1p/IQA-Spider.git (有)  
 **领域**: 多模态VLM / 图像质量评估  
-**关键词**: 多粒度IQA, LMM, 像素级 grounding, text-to-point, 训练自由
+**关键词**: 多粒度IQA, LMM, 像素级 grounding, text-to-point, 训练自由  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/](https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/)  
 
 ## 一句话总结
 本文提出 IQA-Spider，一个把"全局质量描述 + 局部质量描述 + 像素级 grounding + 区域级 referring"四类任务统一到一个 LMM 框架里的多粒度图像质量评估方法，配套构建了 33K 规模的多任务数据集，并用一种 training-free 的 text-to-point 范式把语言模型的位置词 logits 直接映射成 SAM 的点 prompt，在多粒度 IQA 基准上全面超越现有 Q-Instruct / Q-Ground 等专用模型。

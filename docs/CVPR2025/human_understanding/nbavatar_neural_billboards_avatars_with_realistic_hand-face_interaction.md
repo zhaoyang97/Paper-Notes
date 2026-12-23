@@ -13,13 +13,17 @@ tags:
   - "deferred neural rendering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NBAvatar: Neural Billboards Avatars with Realistic Hand-Face Interaction
 
 **会议**: CVPR2025  
 **arXiv**: [2603.12063](https://arxiv.org/abs/2603.12063)  
 **代码**: [Project Page](https://david-svitov.github.io/NBAvatar_project_page)  
 **领域**: 人体理解  
-**关键词**: head avatar, hand-face interaction, neural rendering, billboard splatting, deferred neural rendering
+**关键词**: head avatar, hand-face interaction, neural rendering, billboard splatting, deferred neural rendering  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/](https://papernotes.org/CVPR2025/human_understanding/nbavatar_neural_billboards_avatars_with_realistic_hand-face_interaction/)  
 
 ## 一句话总结
 NBAvatar 提出 Neural Billboard 原语——将可学习平面几何原语与神经纹理延迟渲染结合，实现手脸交互场景下的照片级真实头部 avatar 渲染，在百万像素分辨率下 LPIPS 比 Gaussian 方法降低 30%。

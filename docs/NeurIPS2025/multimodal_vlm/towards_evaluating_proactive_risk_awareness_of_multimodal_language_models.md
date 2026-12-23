@@ -13,13 +13,17 @@ tags:
   - "前瞻性推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Evaluating Proactive Risk Awareness of Multimodal Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17455](https://arxiv.org/abs/2505.17455)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/Youliang/PaSBench)  
 **领域**: 多模态VLM  
-**关键词**: 主动安全, 风险检测, LLM评测, benchmark, 前瞻性推理
+**关键词**: 主动安全, 风险检测, LLM评测, benchmark, 前瞻性推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/)  
 
 ## 一句话总结
 

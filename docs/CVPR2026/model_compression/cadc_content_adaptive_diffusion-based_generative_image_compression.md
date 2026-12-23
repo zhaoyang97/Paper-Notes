@@ -13,6 +13,9 @@ tags:
   - "文本条件"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADC: Content Adaptive Diffusion-Based Generative Image Compression
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（论文未提供）  
 **领域**: 模型压缩 / 扩散模型 / 生成式图像压缩  
 **关键词**: 生成式图像压缩, 扩散编解码器, 自适应量化, 超低码率, 文本条件  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/](https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/)  
 
 ## 一句话总结
 CADC 把扩散式图像压缩的"编码端表示"和"解码端生成先验"全程做成内容自适应：用不确定性图驱动空间变化的量化、用轻量辅助解码器把语义信息逼进扩散解码器真正用到的前 4 个通道、再从辅助重建图免码率地反推出内容相关的文本条件，在超低码率（约 0.005–0.01 bpp）下取得 SOTA 的感知质量。

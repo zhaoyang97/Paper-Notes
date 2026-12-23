@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicID: Zero-Shot Multi-ID Image Personalization with Flexible Facial Editability
 
 ## 基本信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: 未公开
 - **领域**: 图像生成 (Image Generation)
 - **关键词**: 个性化图像生成, 多ID生成, 人脸编辑, 注意力机制, 扩散模型
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/](https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/)
 
 ## 一句话总结
 

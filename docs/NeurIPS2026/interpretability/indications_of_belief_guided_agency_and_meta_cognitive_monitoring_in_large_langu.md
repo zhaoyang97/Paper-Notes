@@ -13,13 +13,17 @@ tags:
   - "元认知监控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02467](https://arxiv.org/abs/2602.02467)  
 **代码**: [https://github.com/Noamste21/HOT-3](https://github.com/Noamste21/HOT-3)  
 **领域**: 可解释性  
-**关键词**: 大语言模型, 意识指标, HOT-3, 信念优势度, 元认知监控
+**关键词**: 大语言模型, 意识指标, HOT-3, 信念优势度, 元认知监控  
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/](https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/)  
 
 ## 一句话总结
 本文基于意识科学的高阶理论 HOT-3 指标，提出利用 Patchscopes 测量潜空间信念优势度的方法，实证并因果验证了大模型具备信念引导的自主行动力及自我潜状态的元认知监控能力。

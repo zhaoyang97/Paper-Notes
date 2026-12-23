@@ -13,13 +13,17 @@ tags:
   - "自适应规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Dual Bottlenecks: Evolving Unified Multimodal Models into Self-Adaptive Interleaved Visual Reasoners
 
 **会议**: ICML 2026  
 **arXiv**: [2605.14709](https://arxiv.org/abs/2605.14709)  
 **代码**: GitHub (有，论文中标注 "released at GitHub" 但未给具体 URL)  
 **领域**: 多模态VLM / 统一模型 / 强化学习  
-**关键词**: 统一多模态模型, X2I, 交错推理, GRPO, 自适应规划
+**关键词**: 统一多模态模型, X2I, 交错推理, GRPO, 自适应规划  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/](https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/)  
 
 ## 一句话总结
 针对统一多模态模型 (unified model) 在 anything-to-image (X2I) 任务上的"理解–生成 gap"（看得懂但生不出），本文提出 Self-Adaptive Interleaved Reasoner：用一个 hierarchical 数据合成 pipeline 在直接生成 / 自我反思 / 多步规划三种模式间分流 5 万条样本，再用 SFT + GRPO 训练并配上 step-wise 推理奖励和 intra-group 复杂度惩罚，让 Emu3.5 在 KRIS-Bench / OmniContext 上超越 GPT-4o、Gemini 2.5 Flash 等闭源模型。

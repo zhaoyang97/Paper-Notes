@@ -13,13 +13,17 @@ tags:
   - "相机轨迹控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_LaVR_Scene_Latent_Conditioned_Generative_Video_Trajectory_Re-Rendering_using_Large_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 lavr-4d-scene-rerender.github.io）  
 **领域**: 视频生成  
-**关键词**: 视频重渲染, 动态新视角合成, 4D重建模型, 视频扩散, 相机轨迹控制
+**关键词**: 视频重渲染, 动态新视角合成, 4D重建模型, 视频扩散, 相机轨迹控制  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/](https://papernotes.org/CVPR2026/video_generation/lavr_scene_latent_conditioned_generative_video_trajectory_re-rendering_using_lar/)  
 
 ## 一句话总结
 给定一段单目视频，LaVR 把预训练 4D 重建模型（CUT3R）的隐状态当作"软"几何条件喂给视频扩散模型，从而在沿任意新相机轨迹重渲染场景时，既保住扩散先验的视觉质量、又保住几何一致性——在一致性和位姿还原精度上同时超过显式点云条件和无条件两类基线。

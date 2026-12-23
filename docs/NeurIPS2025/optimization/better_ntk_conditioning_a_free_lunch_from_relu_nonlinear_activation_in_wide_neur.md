@@ -13,13 +13,17 @@ tags:
   - "收敛加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better NTK Conditioning: A Free Lunch from ReLU Nonlinear Activation in Wide Neural Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2305.08813](https://arxiv.org/abs/2305.08813)  
 **代码**: 有  
 **领域**: 优化理论 / 深度学习理论  
-**关键词**: NTK条件数, ReLU激活, 特征分离, 宽网络, 收敛加速
+**关键词**: NTK条件数, ReLU激活, 特征分离, 宽网络, 收敛加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/](https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/)  
 
 ## 一句话总结
 证明 ReLU 激活函数对宽神经网络有一个此前未被注意的"免费"益处：(a) 在模型梯度特征空间中产生更好的数据分离（相似输入的角度在梯度空间中被放大），(b) 由此导致 NTK 矩阵条件数严格减小（相比线性网络）。深度进一步放大此效应——在无限宽然后无限深的极限下，所有数据对在梯度空间中等角分离（~75.5°），NTK 条件数收敛到仅依赖数据量 $n$ 的固定值 $(n+4)/3$。

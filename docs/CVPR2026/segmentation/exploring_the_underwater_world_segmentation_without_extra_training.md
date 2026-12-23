@@ -13,6 +13,9 @@ tags:
   - "MLLM 推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Underwater World Segmentation without Extra Training
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/LiBingyu01/Earth2Ocean  
 **领域**: 语义分割 / 开放词汇分割  
 **关键词**: 水下分割, 开放词汇, training-free, CLIP, MLLM 推理  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/](https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/)  
 
 ## 一句话总结
 针对水下场景缺数据、缺模型的困境，本文一方面造了首个细粒度水下开放词汇分割数据集与基准（AquaOV255 / UOVSBench），另一方面提出 training-free 框架 Earth2Ocean——用几何自相似先验修正 CLIP 视觉特征、再用 MLLM 推理增强文本嵌入，无需任何水下训练就把陆地 VLM 迁到水下，平均 mIoU 提升 6+。

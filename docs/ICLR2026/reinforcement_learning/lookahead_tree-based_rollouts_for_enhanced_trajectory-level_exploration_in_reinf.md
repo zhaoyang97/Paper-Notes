@@ -15,6 +15,9 @@ tags:
   - "rollout 探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lookahead Tree-Based Rollouts for Enhanced Trajectory-Level Exploration in Reinforcement Learning with Verifiable Rewards
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/starreeze/latr](https://github.com/starreeze/latr)  
 **领域**: 强化学习 / LLM 推理 (RLVR)  
 **关键词**: RLVR, GRPO, DAPO, 轨迹多样性, 树搜索, lookahead 模拟, rollout 探索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/](https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/)  
 
 ## 一句话总结
 LATR 用"分叉—前瞻模拟—剪枝"的树状 rollout 替换 RLVR 中独立的 token 级随机采样，在固定生成预算下显式制造轨迹级多样性，让 GRPO/DAPO 学习提速 131%、最终 pass@1 提升 4.2%。

@@ -13,13 +13,17 @@ tags:
   - "农作物分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resampling Augmentation for Time Series Contrastive Learning: Application to Remote Sensing
 
 **会议**: ICML2025  
 **arXiv**: [2506.18587](https://arxiv.org/abs/2506.18587)  
 **代码**: [GitHub - ts_ssl](https://github.com/antoinesaget/ts_ssl)  
 **领域**: 遥感  
-**关键词**: 对比学习, 时间序列增强, 遥感时序, Sentinel-2, 农作物分类
+**关键词**: 对比学习, 时间序列增强, 遥感时序, Sentinel-2, 农作物分类  
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/](https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/)  
 
 ## 一句话总结
 论文提出一种面向时间序列对比学习的重采样增强（resampling augmentation），通过“上采样 + 不相交子序列抽取 + 对齐回原时间轴”构造正样本对，在多项 SITS 农业分类任务上优于常见增强策略，并在 S2-Agri100 上取得领先结果。

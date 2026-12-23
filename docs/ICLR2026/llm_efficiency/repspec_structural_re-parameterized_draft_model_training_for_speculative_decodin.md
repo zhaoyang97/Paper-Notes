@@ -13,13 +13,17 @@ tags:
   - "训练-推理解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepSpec: Structural Re-parameterized Draft Model Training for Speculative Decoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bqEi97qzzz](https://openreview.net/forum?id=bqEi97qzzz)  
 **代码**: 待确认  
 **领域**: LLM效率 / 推测解码  
-**关键词**: 推测解码, 草稿模型, 结构重参数化, EAGLE, 训练-推理解耦
+**关键词**: 推测解码, 草稿模型, 结构重参数化, EAGLE, 训练-推理解耦  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/](https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/)  
 
 ## 一句话总结
 RepSpec 借鉴 RepVGG 的结构重参数化思想，把推测解码草稿模型里的每个线性层在**训练时**拆成多分支冗余结构、**推理时**无损合并回单层，从而在不增加推理开销的前提下提升草稿模型能力；再叠加一个"LoRA 式非线性混合分支"进一步拉长接受序列，把 SOTA 的 EAGLE-3 加速 4%–10%。

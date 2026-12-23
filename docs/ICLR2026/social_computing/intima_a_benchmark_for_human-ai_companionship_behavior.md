@@ -13,13 +13,17 @@ tags:
   - "行为基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INTIMA: A Benchmark for Human-AI Companionship Behavior
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cZGh1iXdq6](https://openreview.net/forum?id=cZGh1iXdq6)  
 **代码**: https://huggingface.co/AI-companionship (数据集与评测代码全部开源)  
 **领域**: 社会计算 / 对话安全 / LLM 评测  
-**关键词**: 人机陪伴、拟社会互动、依恋理论、边界维持、行为基准
+**关键词**: 人机陪伴、拟社会互动、依恋理论、边界维持、行为基准  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/](https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/)  
 
 ## 一句话总结
 INTIMA 把心理学的拟社会互动、依恋、拟人化三套理论，加上对真实 Reddit 用户帖子的质性编码，蒸馏成一个含 31 种行为、368 条情感化 prompt 的基准，再用 LLM 自动给模型回复打上「强化陪伴 / 维持边界 / 中性」三类标签，结果发现 Gemma-3、Phi-4、o4-mini、GPT5-mini、Claude-4 全都明显偏向强化陪伴，而且越是用户脆弱的场景、模型反而越少设边界。

@@ -13,6 +13,9 @@ tags:
   - "跨模态语义一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focal–General Diffusion Model with Semantic Consistent Guidance for Sign Language Production
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 项目页见论文（未给出明确 GitHub 仓库）⚠️ 以原文为准  
 **领域**: 人体理解 / 手语生成 / 扩散模型  
 **关键词**: 手语生成, Gloss-to-Pose, 扩散模型, 自适应图卷积, 跨模态语义一致性  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/](https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/)  
 
 ## 一句话总结
 针对手语生成（SLP）中 Gloss-to-Pose 阶段「只建模全局、忽略关节级细粒度依赖」的通病，本文提出 Focal–General 扩散模型（FGDM）：用「先聚焦关节、再统筹全局」的两段式去噪结构，配上逐帧自适应的图卷积 ASGCN 和把 CTC 语义监督注入扩散训练的 SCG 机制，在 PHOENIX14T 和 USTC-CSL 上全面刷新 SOTA。

@@ -13,12 +13,16 @@ tags:
   - "选择性移交"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies
 
 **会议**: AAAI 2027（作者自报，未独立核实）  
 **arXiv**: [2612.02664](https://arxiv.org/abs/2612.02664)  
 **领域**: 机器人  
 **关键词**: 扩散策略、动作分块、失效预警、前缀条件评估、选择性移交  
+**网页版**: [https://papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/](https://papernotes.org/AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion/)  
 
 ## 一句话总结
 

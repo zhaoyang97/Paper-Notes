@@ -13,13 +13,17 @@ tags:
   - "对抗训练稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Flow-Based Gradual Domain Adaptation: A Semi-Dual Optimal Transport Perspective
 
 **会议**: ICML2026  
 **arXiv**: [2602.01179](https://arxiv.org/abs/2602.01179)  
 **代码**: 待确认  
 **领域**: 优化 / 最优传输 / 渐进域适应  
-**关键词**: 渐进域适应, 半对偶最优传输, 梯度流, 熵正则, 对抗训练稳定性
+**关键词**: 渐进域适应, 半对偶最优传输, 梯度流, 熵正则, 对抗训练稳定性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/](https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/)  
 
 ## 一句话总结
 把"用流模型造中间域"的渐进域适应（GDA）重写成熵正则化的半对偶非平衡最优传输（E-SUOT）问题，**绕开对目标域概率密度（PDF）的显式估计**，直接学一串把源域样本逐步推到目标域的传输映射，在 Portraits / MNIST-rot / Office-Home 上稳定超过现有 GDA/UDA 方法。

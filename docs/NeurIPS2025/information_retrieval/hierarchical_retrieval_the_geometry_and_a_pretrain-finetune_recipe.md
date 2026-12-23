@@ -13,13 +13,17 @@ tags:
   - "远距离检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Retrieval: The Geometry and a Pretrain-Finetune Recipe
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16411](https://arxiv.org/abs/2509.16411)  
 **代码**: 待确认  
 **领域**: 信息检索  
-**关键词**: 层次检索, 双编码器, 嵌入几何, 预训练微调, 远距离检索
+**关键词**: 层次检索, 双编码器, 嵌入几何, 预训练微调, 远距离检索  
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/](https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/)  
 
 ## 一句话总结
 研究双编码器（Dual Encoder）在层次化检索（Hierarchical Retrieval）中的可行性，理论证明嵌入维度只需与层次深度线性、文档数对数增长即可求解，并发现"远距离丢失"现象后提出预训练-微调策略，在 WordNet 上将远距离召回率从 19% 提升至 76%。

@@ -13,13 +13,17 @@ tags:
   - "可验证/不可验证奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards
 
 **会议**: ICML2026  
 **arXiv**: [2510.01167](https://arxiv.org/abs/2510.01167)  
 **代码**: https://github.com/pearls-lab/multiobj-align  
 **领域**: 对齐RLHF  
-**关键词**: 多目标对齐, Multi-Action-Head DPO, PRM-guided decoding, 过程奖励模型, 可验证/不可验证奖励
+**关键词**: 多目标对齐, Multi-Action-Head DPO, PRM-guided decoding, 过程奖励模型, 可验证/不可验证奖励  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/](https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/)  
 
 ## 一句话总结
 MAHALO 把"标准化 PRM 训练 + 多动作头 DPO + 带 KV-cache 续存的 PRM 引导解码"拼成一套统一框架，让一个 LLM 在数学（可验证）、人类价值观（不可验证）、多轮辅导（交互式）三类目标上同时被对齐，并且在推理时能通过头权重与 PRM 选择平滑地切换偏好。

@@ -12,6 +12,9 @@ tags:
   - "Inference Acceleration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 作者承诺开源（截至笔记暂未放出）  
 **领域**: VLM 推理效率 / 视觉 token 剪枝  
 **关键词**: Token Pruning, Vision-Language Model, Attention Sink, Learnable Pruning, Inference Acceleration  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/](https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/)  
 
 ## 一句话总结
 LearnPruner 通过实证拆穿了"attention 分数 = token 重要性"这一通行假设，指出视觉编码器的 [CLS] attention 被 attention sink 污染、而 LLM 中只有"文本→视觉"的中层注意力才可靠，进而用一个可学习剪枝模块替代 [CLS] attention、再叠加 LLM 中层的文本引导剪枝，仅保留约 5.5% 视觉 token 即可维持 95% 性能并取得 3.2× 加速。

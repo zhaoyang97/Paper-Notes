@@ -13,13 +13,17 @@ tags:
   - "宽松服装"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeCloth: Free-Form Generation Enhances Challenging Clothed Human Modeling
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.19942](https://arxiv.org/abs/2411.19942)  
 **代码**: [https://alvinyh.github.io/FreeCloth](https://alvinyh.github.io/FreeCloth)  
 **领域**: 人体理解  
-**关键词**: 着装人体建模, 自由形态生成, 线性混合蒙皮, 点云, 宽松服装
+**关键词**: 着装人体建模, 自由形态生成, 线性混合蒙皮, 点云, 宽松服装  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/](https://papernotes.org/CVPR2025/human_understanding/freecloth_free-form_generation_enhances_challenging_clothed_human_modeling/)  
 
 ## 一句话总结
 

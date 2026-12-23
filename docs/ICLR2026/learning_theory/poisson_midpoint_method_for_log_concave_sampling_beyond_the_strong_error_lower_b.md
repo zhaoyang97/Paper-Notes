@@ -15,13 +15,17 @@ tags:
   - "oracle 复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poisson Midpoint Method for Log-Concave Sampling: Beyond the Strong Error Lower Bounds
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j2wEu2ycTg](https://openreview.net/forum?id=j2wEu2ycTg)  
 **代码**: 待确认  
 **领域**: 学习理论 / 采样算法 / Langevin Monte Carlo  
-**关键词**: 强对数凹采样, Poisson 中点法, Langevin 动力学, Wasserstein-2, oracle 复杂度
+**关键词**: 强对数凹采样, Poisson 中点法, Langevin 动力学, Wasserstein-2, oracle 复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/](https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/)  
 
 ## 一句话总结
 本文对 Poisson 中点离散化（PLMC）的强对数凹采样做了一次锐利的 $W_2$ 收敛分析，证明它在过阻尼/欠阻尼 Langevin 动力学下都能把对精度 $\epsilon$ 的依赖从 $\tilde O(\epsilon^{-2/3})$ 进一步压到 $\tilde O(\epsilon^{-1/3})$，比此前被普遍认为最优的随机中点法快一个量级，并首次证明 $W_2$ 弱误差的复杂度可以**低于**文献里 $L^2$ 强误差的复杂度下界。

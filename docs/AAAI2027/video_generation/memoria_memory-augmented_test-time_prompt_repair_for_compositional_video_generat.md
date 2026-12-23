@@ -12,12 +12,16 @@ tags:
   - "修复记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation
 
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.01465](https://arxiv.org/abs/2612.01465)  
 **领域**: 视频生成  
 **关键词**: 组合式视频生成、测试时提示修复、时序诊断、修复记忆  
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/](https://papernotes.org/AAAI2027/video_generation/memoria_memory-augmented_test-time_prompt_repair_for_compositional_video_generat/)  
 
 ## 一句话总结
 

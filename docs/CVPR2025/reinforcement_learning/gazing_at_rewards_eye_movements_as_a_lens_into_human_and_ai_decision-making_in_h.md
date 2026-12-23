@@ -12,13 +12,17 @@ tags:
   - "混合搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gazing at Rewards: Eye Movements as a Lens into Human and AI Decision-Making in Hybrid Visual Foraging
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.09176](https://arxiv.org/abs/2411.09176)  
 **代码**: [https://github.com/ZhangLab-DeepNeuroCogLab/visual-forager](https://github.com/ZhangLab-DeepNeuroCogLab/visual-forager)  
 **领域**: 强化学习  
-**关键词**: 视觉搜索、眼动建模、强化学习、注视策略、混合搜索
+**关键词**: 视觉搜索、眼动建模、强化学习、注视策略、混合搜索  
+**网页版**: [https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/](https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/)  
 
 ## 一句话总结
 提出Visual Forager（VF）模型，通过目标特征调制、目标价值调制和ViT-based Actor-Critic决策网络模拟人类混合视觉搜索任务中的眼动策略，在归一化得分上达到72.6%（人类87.4%），扫视大小仅差0.01°（4.06° vs 人类4.05°），首次揭示目标价值和出现率如何联合影响人类搜索决策。

@@ -13,13 +13,17 @@ tags:
   - "图自适应门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deft Scheduling of Dynamic Cloud Workflows with Varying Deadlines via Mixture-of-Experts
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yVFOdLjd7V](https://openreview.net/forum?id=yVFOdLjd7V)  
 **代码**: https://github.com/yashenCS/DEFT  
 **领域**: 强化学习 / 云工作流调度  
-**关键词**: 混合专家、深度强化学习、云工作流调度、截止期感知、图自适应门控
+**关键词**: 混合专家、深度强化学习、云工作流调度、截止期感知、图自适应门控  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/](https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/)  
 
 ## 一句话总结
 DEFT 把混合专家（MoE）架构第一次引入动态云工作流调度，用一组各自专精不同"截止期松紧档"的专家替换掉传统 DRL 调度器里那个单路前馈策略头，再配一个能读懂工作流 DAG 结构与截止期紧迫度的图自适应门控网络做逐步路由，在大规模场景下把总调度成本相比 SOTA 降了近 30%。

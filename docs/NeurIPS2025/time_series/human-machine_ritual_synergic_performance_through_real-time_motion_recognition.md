@@ -13,13 +13,17 @@ tags:
   - "舞蹈-音乐协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Machine Ritual: Synergic Performance through Real-Time Motion Recognition
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02351](https://arxiv.org/abs/2511.02351)  
 **代码**: 无  
 **领域**: 人机交互 / 创意AI  
-**关键词**: IMU传感器, 运动识别, MiniRocket, 实时交互, 舞蹈-音乐协同
+**关键词**: IMU传感器, 运动识别, MiniRocket, 实时交互, 舞蹈-音乐协同  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/](https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/)  
 
 ## 一句话总结
 提出一种轻量级实时动作识别系统，利用可穿戴 IMU 传感器 + MiniRocket 时序分类器实现 <50ms 延迟的舞者特定动作识别（96.05% 准确率），通过"具身记忆映射"将舞者的个人动作-声音关联编码到系统中，构建了一种尊重人体表达深度的人机协作表演范式。

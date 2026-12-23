@@ -13,6 +13,9 @@ tags:
   - "数独求解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-Voting: Confidence-Based Test-Time Voting without Explicit Energy Functions
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM推理 / 测试时扩展  
 **关键词**: 测试时扩展, 循环模型, 投票策略, 置信度校准, 数独求解  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/](https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/)  
 
 ## 一句话总结
 针对"反复套用同一层"的循环推理模型，本文提出一种不需要显式能量函数的测试时投票策略 C-voting——从多个随机初始隐状态出发跑出多条轨迹，挑出"平均 top-1 概率最高（即模型最自信）"的那条作为答案；它在 AKOrN 上比能量投票 E-voting 在 Sudoku-hard 高 4.9%，配合一个仅 300 万参数的轻量模型 ItrSA++ 还能在 Sudoku-extreme 上把 HRM 从 55.0% 抬到 95.2%。

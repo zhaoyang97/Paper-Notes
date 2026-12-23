@@ -13,13 +13,17 @@ tags:
   - "TAP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPTR: Tracking Any Point with Transformers as Detection
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.13042](https://arxiv.org/abs/2403.13042)  
 **代码**: [https://taptr.github.io](https://taptr.github.io)  
 **领域**: 视频理解  
-**关键词**: 点跟踪, Transformer, DETR, optical flow, TAP
+**关键词**: 点跟踪, Transformer, DETR, optical flow, TAP  
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)  
 
 ## 一句话总结
 

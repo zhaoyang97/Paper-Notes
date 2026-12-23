@@ -13,13 +13,17 @@ tags:
   - "跨模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PATRA: Pattern-Aware Alignment and Balanced Reasoning for Time Series Question Answering
 
 **会议**: ICML 2026  
 **arXiv**: [2602.23161](https://arxiv.org/abs/2602.23161)  
 **代码**: [github.com/decisionintelligence/PATRA](https://github.com/decisionintelligence/PATRA)  
 **领域**: 时间序列 / 多模态 / 强化学习  
-**关键词**: 时间序列问答, 模式感知对齐, GRPO, 平衡奖励, 跨模态推理
+**关键词**: 时间序列问答, 模式感知对齐, GRPO, 平衡奖励, 跨模态推理  
+**网页版**: [https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/](https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/)  
 
 ## 一句话总结
 针对时间序列问答 (TSQA)，PATRA 在表征端把序列显式拆成 full / trend / season 三类模式，并通过三组可学习对齐 token 与文本做深度交叉对齐；在训练端用 SFT + GRPO 两阶段强化学习，把判别式与生成式任务的奖励统一映射到 $[0,2]$ 解决难度失衡，从而在四类 TSQA 任务上全面超越文本 LLM、ChatTS 等多模态时序 LLM。

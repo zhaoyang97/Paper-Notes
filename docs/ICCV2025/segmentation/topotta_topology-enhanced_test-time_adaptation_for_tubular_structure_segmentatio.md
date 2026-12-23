@@ -13,13 +13,17 @@ tags:
   - "域偏移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoTTA: Topology-Enhanced Test-Time Adaptation for Tubular Structure Segmentation
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.00442](https://arxiv.org/abs/2508.00442)  
 **代码**: 无  
 **领域**: 图像分割  
-**关键词**: 管状结构分割, 测试时适应, 拓扑连续性, 差分卷积, 域偏移
+**关键词**: 管状结构分割, 测试时适应, 拓扑连续性, 差分卷积, 域偏移  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/](https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/)  
 
 ## 一句话总结
 首个针对管状结构分割（TSS）的测试时适应（TTA）框架，通过拓扑元差分卷积（TopoMDCs）适应跨域拓扑结构差异，并通过拓扑硬样本生成（TopoHG）策略修复拓扑连续性断裂，在10个数据集上平均clDice提升31.81%。

@@ -13,6 +13,9 @@ tags:
   - "coarse-to-fine对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-GS: Image Energy-guided Pose Alignment Gaussian Splatting with redesigned pose gradient flow
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/SkylerGao/ENGS  
 **领域**: 几何匹配与定位  
 **关键词**: 3D高斯泼溅, 相机位姿联合优化, 位姿梯度稳定, 图像能量分解, coarse-to-fine对齐  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/](https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/)  
 
 ## 一句话总结
 Energy-GS 只用 RGB 图像，同时优化 3D 高斯泼溅场景和不准的相机位姿——通过"冻结高斯位置"让位姿梯度稳定下来，再用图像奇异值能量分解模拟出 NeRF 那种从粗到细的对齐过程，在合成与真实数据集上把位姿精度做到 SOTA、渲染质量与 BARF/3R-GS 持平。

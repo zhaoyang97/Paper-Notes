@@ -13,13 +13,17 @@ tags:
   - "在线贝叶斯推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/dynamics-predictive_sampling_for_active_rl_finetuning_of_large_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/dynamics-predictive_sampling_for_active_rl_finetuning_of_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics-Predictive Sampling for Active RL Finetuning of Large Reasoning Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.10887](https://arxiv.org/abs/2603.10887)  
 **代码**: [github.com/maoyixiu/DPS](https://github.com/maoyixiu/DPS)  
 **领域**: LLM Reasoning / RL Finetuning  
-**关键词**: 强化学习微调, 提示采样, 隐马尔可夫模型, 大推理模型, 在线贝叶斯推断
+**关键词**: 强化学习微调, 提示采样, 隐马尔可夫模型, 大推理模型, 在线贝叶斯推断  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/dynamics-predictive_sampling_for_active_rl_finetuning_of_large_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/dynamics-predictive_sampling_for_active_rl_finetuning_of_large_reasoning_models/)  
 
 ## 一句话总结
 

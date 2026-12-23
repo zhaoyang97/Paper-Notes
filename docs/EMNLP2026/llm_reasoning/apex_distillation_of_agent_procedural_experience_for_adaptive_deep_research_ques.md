@@ -13,13 +13,17 @@ tags:
   - "多模块闭环适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_ques/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_ques/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEx: Distillation of Agent Procedural Experience for Adaptive Deep Research Question Answering
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1105/)  
 **代码**: [https://github.com/J-Ding519/APEx](https://github.com/J-Ding519/APEx)  
 **领域**: LLM 推理  
-**关键词**: 深度研究智能体, 经验蒸馏, 程序性技能, 测试期强化学习, 多模块闭环适应
+**关键词**: 深度研究智能体, 经验蒸馏, 程序性技能, 测试期强化学习, 多模块闭环适应  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_ques/](https://papernotes.org/EMNLP2026/llm_reasoning/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_ques/)  
 
 ## 一句话总结
 APEx 提出了分层经验利用框架与执行器-蒸馏器-规划器三阶段轮换 GRPO 训练范式，将多轮工具交互轨迹蒸馏为类别级程序性技能，并在测试期通过无真实标签奖励与技能对齐正则化驱动在线强化学习自演进。

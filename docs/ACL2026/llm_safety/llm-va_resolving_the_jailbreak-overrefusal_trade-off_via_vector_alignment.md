@@ -13,13 +13,17 @@ tags:
   - "闭式权重更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-VA: Resolving the Jailbreak-Overrefusal Trade-off via Vector Alignment
 
 **会议**: ACL 2026  
 **arXiv**: [2601.19487](https://arxiv.org/abs/2601.19487)  
 **代码**: https://hotbento.github.io/LLM-VA-Web/  
 **领域**: LLM 安全 / 对齐 / 表征工程  
-**关键词**: jailbreak、over-refusal、vector steering、SVM probe、闭式权重更新
+**关键词**: jailbreak、over-refusal、vector steering、SVM probe、闭式权重更新  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/](https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/)  
 
 ## 一句话总结
 LLM-VA 发现 LLM 内部把"是否回答"（answer 向量 $v_a$）与"输入是否安全"（benign 向量 $v_b$）编码成几乎正交的两个方向，导致 jailbreak 与 over-refusal 之间的取舍永远此消彼长；它通过闭式最小范数权重更新把 $v_a$ 与 $v_b$ 对齐，让模型"愿不愿答"因果依赖于"输入安不安全"，在 12 个 LLM 上 F1 比最强 baseline 高 11.45%、效用仅掉 4.08%，且无需任何 fine-tuning 或架构改动。

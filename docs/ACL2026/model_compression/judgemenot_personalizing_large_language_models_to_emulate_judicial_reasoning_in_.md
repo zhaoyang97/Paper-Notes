@@ -13,13 +13,17 @@ tags:
   - "合成指令数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JudgeMeNot: Personalizing Large Language Models to Emulate Judicial Reasoning in Hebrew
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18041](https://arxiv.org/abs/2604.18041)  
 **代码**: [GitHub](https://github.com/Socially-Embedded-Lab/JudgeMeNot)  
 **领域**: 模型压缩  
-**关键词**: LLM个性化, 司法推理, 低资源语言, 参数高效微调, 合成指令数据
+**关键词**: LLM个性化, 司法推理, 低资源语言, 参数高效微调, 合成指令数据  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/](https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/)  
 
 ## 一句话总结
 提出了一个 synthetic-organic 监督管线，将法官的原始判决文书转化为推理指令微调数据，通过 CLM→指令微调的 Chain-of-LoRA 策略实现对个体法官推理风格的高保真模拟，在希伯来语低资源场景下生成内容与真实法官不可区分。

@@ -13,6 +13,9 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianMatch: Semi-Supervised Regression with Pseudo-Label Filtering via Multi-View Gaussian Consistency
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/pywin/GaussianMatch  
 **领域**: 自监督 / 半监督学习  
 **关键词**: 半监督回归, 伪标签过滤, 多视图一致性, 高斯相似度, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/](https://papernotes.org/CVPR2026/self_supervised/gaussianmatch_semi-supervised_regression_with_pseudo-label_filtering_via_multi-v/)  
 
 ## 一句话总结
 针对半监督回归（SSR）里"连续输出没有置信度、低质伪标签会污染训练"的难题，GaussianMatch 用同一样本多个弱增强视图预测的**高斯一致性**当作伪标签可靠性的代理，只保留所有视图都落在置信区间内的样本，并用贝叶斯方差平滑防止过度过滤，在 UTKFace 30 标签的极端稀缺下把 MAE 降低 15.36%、R² 提升 50.21%。

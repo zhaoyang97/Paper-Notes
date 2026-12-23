@@ -17,6 +17,9 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laplacian Kernelized Bandit
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 未公开  
 **领域**: 学习理论 / 在线学习 / 核化老虎机  
 **关键词**: 多用户上下文老虎机, Gang of Bandits, 图同质性, RKHS, 高斯过程, 有效维度, 遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/](https://papernotes.org/ICLR2026/learning_theory/laplacian_kernelized_bandit/)  
 
 ## 一句话总结
 本文把"图上多用户、奖励非线性"的 Gang-of-Bandits 问题，归结为在一个**统一多用户 RKHS** 里学单个"提升函数"，其再生核优雅地把图拉普拉斯与臂核融合为 $K((x,u),(x',u'))=[L_\rho^{-1}]_{u,u'}K_x(x,x')$，由此设计出有遗憾保证的 LK-GP-UCB / LK-GP-TS 算法。

@@ -13,13 +13,17 @@ tags:
   - "凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Dual Uncertainty Optimization: Boosting Monocular 3D Object Detection under Test-Time Shifts
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.20488](https://arxiv.org/abs/2508.20488)  
 **代码**: [GitHub](https://github.com/hzcar/DUO)  
 **领域**: 自动驾驶  
-**关键词**: 单目3D检测, 测试时自适应, 不确定性优化, 域偏移, 凸优化
+**关键词**: 单目3D检测, 测试时自适应, 不确定性优化, 域偏移, 凸优化  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/](https://papernotes.org/ICCV2025/autonomous_driving/adaptive_dual_uncertainty_optimization_boosting_monocular_3d_object_detection_un/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "相位转变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Use Their Depth Efficiently?
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13898](https://arxiv.org/abs/2505.13898)  
 **代码**: [https://github.com/robertcsordas/llm_effective_depth](https://github.com/robertcsordas/llm_effective_depth)  
 **领域**: LLM/NLP  
-**关键词**: 深度利用效率, 残差流, 层贡献, 因果干预, 相位转变
+**关键词**: 深度利用效率, 残差流, 层贡献, 因果干预, 相位转变  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/](https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/)  
 
 ## 一句话总结
 通过因果干预、残差流分析和跨模型线性映射，证明当前 LLM 后半部分层不参与组合式计算，仅迭代细化输出概率分布，深层模型只是把浅层模型的计算"展延"到更多层。

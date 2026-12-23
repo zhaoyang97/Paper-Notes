@@ -13,13 +13,17 @@ tags:
   - "变分推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Multinomial Logistic Regression for Neural Decoding
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=theeeNBSTG](https://openreview.net/forum?id=theeeNBSTG)  
 **代码**: 待确认  
 **领域**: 计算神经科学 / 神经解码 / 条件密度估计  
-**关键词**: 神经解码, 多项逻辑回归, 高斯过程, 条件密度估计, 变分推断
+**关键词**: 神经解码, 多项逻辑回归, 高斯过程, 条件密度估计, 变分推断  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/](https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/)  
 
 ## 一句话总结
 本文把经典的多项逻辑回归（MLR）从"有限离散类别"推广到"连续输出空间"，提出 CMLR：用一组带高斯过程先验的平滑权重函数 $w_d(y)$ 取代离散类别权重，从而把神经群体活动映射成关于连续变量（朝向、位置、速度等）的完整条件概率密度；配合 Fourier 域的随机变分推断使其能在上万神经元规模上高效训练，在小鼠/猴的视觉皮层、海马、运动皮层数据上普遍优于 DNN、XGBoost 和 FlexCode。

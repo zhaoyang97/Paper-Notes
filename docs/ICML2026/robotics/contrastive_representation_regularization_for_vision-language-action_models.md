@@ -13,13 +13,17 @@ tags:
   - "GR00T"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Representation Regularization for Vision-Language-Action Models
 
 **会议**: ICML 2026  
 **arXiv**: [2510.01711](https://arxiv.org/abs/2510.01711)  
 **代码**: 待确认  
 **领域**: 机器人 / VLA / 表征学习  
-**关键词**: 视觉语言动作模型, 本体感受对比学习, 表征正则化, view cutoff, GR00T
+**关键词**: 视觉语言动作模型, 本体感受对比学习, 表征正则化, view cutoff, GR00T  
+**网页版**: [https://papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/](https://papernotes.org/ICML2026/robotics/contrastive_representation_regularization_for_vision-language-action_models/)  
 
 ## 一句话总结
 作者发现 VLA 模型里继承自 VLM 的表征被视觉外观主导、对机器人本体状态不敏感，提出 Robot State-aware Contrastive Loss（RS-CL）把本体感受状态之间的欧氏距离当作"软对比标签"重塑表征，并配合"view cutoff"的表征级增广，把 GR00T N1.5 在 RoboCasa-Kitchen 推到 69.7% SOTA，在真实 Franka 拾放任务上把成功率从 45.0% 抬到 58.3%。

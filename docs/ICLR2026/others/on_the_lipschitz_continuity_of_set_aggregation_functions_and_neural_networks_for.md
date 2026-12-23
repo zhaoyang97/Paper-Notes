@@ -12,13 +12,17 @@ tags:
   - "泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Lipschitz Continuity of Set Aggregation Functions and Neural Networks for Sets
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.24403](https://arxiv.org/abs/2505.24403)  
 **代码**: 无  
 **领域**: 其他  
-**关键词**: Lipschitz连续性, 集合聚合函数, 多重集, 鲁棒性, 泛化
+**关键词**: Lipschitz连续性, 集合聚合函数, 多重集, 鲁棒性, 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/](https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/)  
 
 ## 一句话总结
 

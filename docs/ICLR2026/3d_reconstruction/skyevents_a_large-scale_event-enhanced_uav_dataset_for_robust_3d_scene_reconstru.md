@@ -13,13 +13,17 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyEvents: A Large-Scale Event-Enhanced UAV Dataset for Robust 3D Scene Reconstruction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dxHPqQindP](https://openreview.net/forum?id=dxHPqQindP)  
 **代码**: https://github.com/Anthony-ECPKN/SkyEvent (有)  
 **领域**: 重建与渲染  
-**关键词**: 事件相机, 无人机, 3D 场景重建, 多模态数据集, 3D Gaussian Splatting
+**关键词**: 事件相机, 无人机, 3D 场景重建, 多模态数据集, 3D Gaussian Splatting  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/](https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/)  
 
 ## 一句话总结
 本文构建了 SkyEvents——首个面向大规模无人机 3D 场景重建的「事件 + RGB + LiDAR」三模态数据集（45 段序列、>8 小时、0.72 km² 点云），并配套提出几何约束时间戳对齐（GTA）模块与区域级事件渲染（RER）损失，证明在低光、运动模糊等极端条件下引入事件模态能显著提升 3DGS 重建的纹理与几何保真度。

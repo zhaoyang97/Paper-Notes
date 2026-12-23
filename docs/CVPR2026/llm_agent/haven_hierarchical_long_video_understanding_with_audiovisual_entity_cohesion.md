@@ -13,13 +13,17 @@ tags:
   - "音视频融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAVEN: Hierarchical Long Video Understanding with Audiovisual Entity Cohesion and Agentic Search
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.13719](https://arxiv.org/abs/2601.13719)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 长视频理解, 层次索引, 实体一致性, Agent搜索, 音视频融合
+**关键词**: 长视频理解, 层次索引, 实体一致性, Agent搜索, 音视频融合  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/](https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/)  
 
 ## 一句话总结
 HAVEN 提出音视频实体凝聚 + 层次索引 + Agent搜索的统一框架，通过说话人身份作为跨模态一致性信号，构建全局-场景-片段-实体四级层次数据库，在LVBench上达到84.1%整体准确率的SOTA。

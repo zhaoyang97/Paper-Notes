@@ -13,13 +13,17 @@ tags:
   - "distribution shift"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphUniverse: Synthetic Graph Generation for Evaluating Inductive Generalization
 
 **会议**: ICLR2026  
 **arXiv**: [2509.21097](https://arxiv.org/abs/2509.21097)  
 **代码**: [GitHub](https://github.com/LouisVanLangendonck/GraphUniverse)  
 **领域**: 图学习  
-**关键词**: synthetic graph generation, inductive generalization, graph benchmarking, stochastic block model, distribution shift
+**关键词**: synthetic graph generation, inductive generalization, graph benchmarking, stochastic block model, distribution shift  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/](https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/)  
 
 ## 一句话总结
 提出 GraphUniverse 框架，通过分层生成具有持久语义社区的图族（graph families），首次实现对图学习模型归纳泛化能力的系统性评估，揭示了 transductive 性能无法可靠预测 inductive 泛化能力这一关键发现。

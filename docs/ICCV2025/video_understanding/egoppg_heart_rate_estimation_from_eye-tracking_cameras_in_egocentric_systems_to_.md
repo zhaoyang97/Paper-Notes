@@ -13,13 +13,17 @@ tags:
   - "physiological sensing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # egoPPG: Heart Rate Estimation from Eye-Tracking Cameras in Egocentric Systems to Benefit Downstream Vision Tasks
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.20879](https://arxiv.org/abs/2502.20879)  
 **代码**: [https://siplab.org/projects/egoPPG](https://siplab.org/projects/egoPPG)  
 **领域**: 视频理解  
-**关键词**: egocentric vision, heart rate estimation, rPPG, eye tracking, physiological sensing
+**关键词**: egocentric vision, heart rate estimation, rPPG, eye tracking, physiological sensing  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/](https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/)  
 
 ## 一句话总结
 提出egoPPG这一新的自中心视觉任务，通过PulseFormer方法从未修改的自中心头戴设备的眼部追踪摄像头估计心率（MAE=7.67 bpm），并证明心率估计在EgoExo4D的技能水平评估下游任务中可提升14.1%的准确率。

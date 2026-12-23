@@ -13,13 +13,17 @@ tags:
   - "虚拟世界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BookWorld: From Novels to Interactive Agent Societies for Story Creation
 
 **会议**: ACL 2025  
 **arXiv**: [2504.14538](https://arxiv.org/abs/2504.14538)  
 **代码**: [https://bookworld2025.github.io/](https://bookworld2025.github.io/)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统、小说模拟、故事生成、角色扮演、虚拟世界
+**关键词**: 多智能体系统、小说模拟、故事生成、角色扮演、虚拟世界  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/](https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/)  
 
 ## 一句话总结
 BookWorld是首个基于小说的多智能体社会模拟系统，通过从源书籍中提取角色数据和世界观信息来构建交互式虚拟世界，让小说角色在其中自主行动和互动，进而生成创意故事，在75.36%的对比中超越了之前的故事生成方法。

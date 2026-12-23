@@ -14,13 +14,17 @@ tags:
   - "LoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Robot Execution with Masked Action Chunking
 
 **会议**: ICLR 2026  
 **arXiv**: [2601.20130](https://arxiv.org/abs/2601.20130)  
 **代码**: [项目页面](https://remac-robot.github.io)  
 **领域**: 机器人学习  
-**关键词**: 实时执行, 动作分块, 异步推理, VLA, 流匹配, LoRA
+**关键词**: 实时执行, 动作分块, 异步推理, VLA, 流匹配, LoRA  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/](https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/)  
 
 ## 一句话总结
 

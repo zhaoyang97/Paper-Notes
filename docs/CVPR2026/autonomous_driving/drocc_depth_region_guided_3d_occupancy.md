@@ -14,13 +14,17 @@ tags:
   - "view transformation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr.Occ: Depth- and Region-Guided 3D Occupancy from Surround-View Cameras for Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.01007](https://arxiv.org/abs/2603.01007)  
 **代码**: 无  
 **领域**: 自动驾驶 / 3D 占用预测  
-**关键词**: occupancy prediction, depth guidance, MoGe-2, Mixture-of-Experts, region-guided, view transformation
+**关键词**: occupancy prediction, depth guidance, MoGe-2, Mixture-of-Experts, region-guided, view transformation  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/](https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/)  
 
 ## 一句话总结
 

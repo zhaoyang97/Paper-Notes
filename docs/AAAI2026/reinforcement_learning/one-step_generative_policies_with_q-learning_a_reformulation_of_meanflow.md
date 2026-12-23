@@ -13,13 +13,17 @@ tags:
   - "Q学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Generative Policies with Q-Learning: A Reformulation of MeanFlow
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13035](https://arxiv.org/abs/2511.13035)  
 **代码**: [https://github.com/HiccupRL/MeanFlowQL](https://github.com/HiccupRL/MeanFlowQL)  
 **领域**: 强化学习 / 离线RL  
-**关键词**: 离线强化学习, 生成式策略, MeanFlow, 单步采样, Q学习
+**关键词**: 离线强化学习, 生成式策略, MeanFlow, 单步采样, Q学习  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/](https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/)  
 
 ## 一句话总结
 本文将MeanFlow从视觉生成任务重新改造为离线RL的生成式策略，提出一种残差形式的直接噪声到动作映射，实现单步采样的表达性策略，可在单阶段训练中与Q函数稳定联合优化，在OGBench和D4RL的73个任务上取得了强劲性能。

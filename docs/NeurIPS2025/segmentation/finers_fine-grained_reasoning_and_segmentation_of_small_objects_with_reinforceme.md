@@ -15,13 +15,17 @@ tags:
   - "UAV"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineRS: Fine-grained Reasoning and Segmentation of Small Objects with Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21311](https://arxiv.org/abs/2510.21311)  
 **代码**: [https://iiau-zhanglu.github.io/FINERS/](https://iiau-zhanglu.github.io/FINERS/)  
 **领域**: 图像分割  
-**关键词**: small object segmentation, MLLM, reinforcement-learning, GRPO, coarse-to-fine, high-resolution, UAV
+**关键词**: small object segmentation, MLLM, reinforcement-learning, GRPO, coarse-to-fine, high-resolution, UAV  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/](https://papernotes.org/NeurIPS2025/segmentation/finers_fine-grained_reasoning_and_segmentation_of_small_objects_with_reinforceme/)  
 
 ## 一句话总结
 

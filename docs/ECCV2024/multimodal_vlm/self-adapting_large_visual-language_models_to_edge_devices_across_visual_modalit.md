@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Adapting Large Visual-Language Models to Edge Devices across Visual Modalities
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.04908](https://arxiv.org/abs/2403.04908)  
 **代码**: [GitHub](https://github.com/ramdrop/edgevl)  
 **领域**: LLM/NLP  
-**关键词**: 边缘部署, 知识蒸馏, 量化, 跨模态迁移, 对比学习
+**关键词**: 边缘部署, 知识蒸馏, 量化, 跨模态迁移, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)  
 
 ## 一句话总结
 提出EdgeVL框架，通过两阶段适配（双模态知识蒸馏+量化感知对比学习），将大规模VLM（如CLIP）适配到边缘设备上，实现无需人工标注的跨模态（RGB和非RGB）开放词汇分类，达到最高15.4%的准确率提升和93倍的模型压缩。

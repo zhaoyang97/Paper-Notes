@@ -13,13 +13,17 @@ tags:
   - "高斯分布匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Forgery-Aware Lip Representations Without Forgery Priors
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.html)  
 **代码**: 原文未提供  
 **领域**: 伪造检测 / 唇语认证 / 单类表示学习  
-**关键词**: 视觉说话人认证、TFG 伪造、无伪造先验、非对称对比学习、高斯分布匹配
+**关键词**: 视觉说话人认证、TFG 伪造、无伪造先验、非对称对比学习、高斯分布匹配  
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/](https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/)  
 
 ## 一句话总结
 针对说话人认证系统被个性化"说话人脸生成"(TFG)伪造攻破的问题，本文提出一个**只用真实视频训练、完全不依赖任何伪造样本**的检测器：靠真帧混合伪造 + 非对称对比 + 高斯正则把真实唇动特征压成一个紧致球面，把球外一切（伪造和冒名者）当离群点，在 8 种现代伪造、10 个 SOTA 对比下把错误率压低 10% 以上。

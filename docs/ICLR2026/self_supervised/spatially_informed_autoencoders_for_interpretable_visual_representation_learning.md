@@ -13,13 +13,17 @@ tags:
   - "可解释表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatially Informed Autoencoders for Interpretable Visual Representation Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=09YSBymX6O](https://openreview.net/forum?id=09YSBymX6O)  
 **代码**: https://git.mpi-cbg.de/mosaic/software/machine-learning/si-vae  
 **领域**: 自监督表示学习 / 可解释性 / 空间统计 / 生物显微成像  
-**关键词**: 变分自编码器, 空间点过程, Papangelou 条件强度, 伪似然, 可解释表示
+**关键词**: 变分自编码器, 空间点过程, Papangelou 条件强度, 伪似然, 可解释表示  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/](https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/)  
 
 ## 一句话总结
 本文提出 **SI-VAE（空间信息变分自编码器）**，用空间点过程的伪似然作为自监督目标去监督 VAE 的隐空间，让模型不再只学像素强度、而是学到"物体之间空间排布关系"的统计可解释表示，在合成数据上把点模式分类准确率从 48%（普通 VAE）拉到 80%–90%，并能从单张图像零样本条件模拟点过程、应用到人类细胞蛋白定位分析。

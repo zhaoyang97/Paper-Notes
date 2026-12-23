@@ -13,13 +13,17 @@ tags:
   - "元认知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCreative: Unifying Long-form Logic and Short-form Sparkle via Reference-Free Reinforcement Learning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05517](https://arxiv.org/abs/2604.05517)  
 **代码**: [https://github.com/weixiaolong94-hub/UniCreative](https://github.com/weixiaolong94-hub/UniCreative)  
 **领域**: 强化学习/创意写作  
-**关键词**: 创意写作, 无参考强化学习, 偏好优化, 生成式奖励模型, 元认知
+**关键词**: 创意写作, 无参考强化学习, 偏好优化, 生成式奖励模型, 元认知  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/](https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/)  
 
 ## 一句话总结
 

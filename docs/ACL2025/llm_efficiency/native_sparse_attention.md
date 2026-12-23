@@ -13,13 +13,17 @@ tags:
   - "KV缓存压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11089](https://arxiv.org/abs/2502.11089)  
 **代码**: 无 (DeepSeek内部实现)  
 **领域**: LLM效率 / 注意力机制  
-**关键词**: 稀疏注意力, 长上下文建模, 硬件对齐, 端到端训练, KV缓存压缩
+**关键词**: 稀疏注意力, 长上下文建模, 硬件对齐, 端到端训练, KV缓存压缩  
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/](https://papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/)  
 
 ## 一句话总结
 

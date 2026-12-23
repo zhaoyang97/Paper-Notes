@@ -15,12 +15,16 @@ tags:
   - "通用逼近"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hinge Regression Tree: A Newton Method for Oblique Regression Tree Splitting
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree](https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree)  
 **领域**: optimization / 可解释机器学习  
 **关键词**: 斜决策树, 回归树, Newton 法, 高斯-牛顿, hinge 函数, 分段线性, 通用逼近  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/](https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/)  
 
 ## 一句话总结
 把斜回归树每个节点的劈分重写成"两个线性预测器取 max/min 包络"的非线性最小二乘问题，并证明交替拟合恰好等价于固定划分下的**阻尼牛顿（高斯-牛顿）法**，从而用带回溯线搜索的迭代更新得到既快又稳、还带 $O(\delta^2)$ 通用逼近率的紧凑斜回归树。

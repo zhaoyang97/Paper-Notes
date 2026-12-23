@@ -13,13 +13,17 @@ tags:
   - "多场景 VQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives
 
 **会议**: ICML 2026  
 **arXiv**: [2511.18507](https://arxiv.org/abs/2511.18507)  
 **代码**: 数据集发布在 [huggingface.co/datasets/Kaij00/MSVQA](https://huggingface.co/datasets/Kaij00/MSVQA)  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 多模态持续学习, 灾难性遗忘, LoRA 多分支, 视觉一致性, 多场景 VQA
+**关键词**: 多模态持续学习, 灾难性遗忘, LoRA 多分支, 视觉一致性, 多场景 VQA  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/](https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/)  
 
 ## 一句话总结
 针对 MLLM 在跨场景 VQA 中的视觉遗忘问题，本文构建 MSVQA（高空/水下/低空/室内 4 场景）基准，并提出 Unifier 框架——在视觉 block 里加入 CSR 多分支 + 投影器（VRE）做参数隔离，再用 KL 软约束（VCC）对齐不同分支表征，单次推理即可在 20 步持续学习上把 VQA 提升 2.70-10.62%、F1 提升 3.40-7.69%。

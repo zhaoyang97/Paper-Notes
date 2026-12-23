@@ -14,6 +14,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: reinforcement learning  
 **关键词**: 生成式策略, Flow Matching, Mean Flow, 一步动作生成, Offline-to-Online RL, 机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/](https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/)  
 
 ## 一句话总结
 把"平均速度场"引入 RL 策略，用一步采样就能从高斯噪声直接生成多模态最优动作，再用一个瞬时速度约束（IVC）补上缺失的边界条件保证学习精度，从而在保留 flow 策略表达力的同时把训练/推理速度拉满。

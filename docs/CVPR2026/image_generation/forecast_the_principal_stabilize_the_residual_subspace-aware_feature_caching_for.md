@@ -13,6 +13,9 @@ tags:
   - "DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forecast the Principal, Stabilize the Residual: Subspace-Aware Feature Caching for Diffusion Transformers
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/BlackMaple1203/SVDCache  
 **领域**: 扩散模型  
 **关键词**: 特征缓存, 扩散加速, SVD低秩分解, 子空间感知, DiT  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/](https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/)  
 
 ## 一句话总结
 针对扩散 Transformer（DiT）的训练无关特征缓存做了一个关键观察——特征空间里只有低秩主子空间随时间平滑可预测、高频残差子空间则抖动难测，于是用 SVD 把特征拆成两部分、对主子空间做 EMA 外推、对残差直接复用，在 FLUX 和 HunyuanVideo 上做到近乎无损的 5.55× 加速。

@@ -13,13 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GKDT: General Keypoint Detection Transformer
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00752](https://arxiv.org/abs/2607.00752)  
 **代码**: [https://github.com/AlanLuSun/General-Keypoint-Detection](https://github.com/AlanLuSun/General-Keypoint-Detection) (有)  
 **领域**: 多模态VLM  
-**关键词**: 通用关键点检测, 多模态提示, DINOv3, Kernel Generation Transformer, 大规模数据集
+**关键词**: 通用关键点检测, 多模态提示, DINOv3, Kernel Generation Transformer, 大规模数据集  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/](https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/)  
 
 ## 一句话总结
 本文构建了包含130万实例的大规模统一关键点数据集MegaKPT，并提出基于DINOv3的通用关键点检测Transformer GKDT，通过Kernel Generation机制将视觉/文本关键点原型转化为动态卷积核，在22个测试集上以单一模型于多数类别实现90%+ PCK@0.1精度。

@@ -13,13 +13,17 @@ tags:
   - "patch语义保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Random: Automatic Inner-Loop Optimization in Dataset Distillation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04838](https://arxiv.org/abs/2510.04838)  
 **代码**: 有  
 **领域**: 数据蒸馏 / 高效训练  
-**关键词**: 数据蒸馏, BPTT截断, 自适应截断, Hessian 低秩近似, patch语义保持
+**关键词**: 数据蒸馏, BPTT截断, 自适应截断, Hessian 低秩近似, patch语义保持  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/](https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/)  
 
 ## 一句话总结
 提出 AT-BPTT（自适应截断 BPTT），将 DNN 训练分为早/中/晚三阶段并自适应调整截断策略和窗口大小，在 CIFAR-10/100/Tiny-ImageNet/ImageNet-1K 上平均提升 3-17%，同时实现 3.9× 加速和 63% 内存节省。

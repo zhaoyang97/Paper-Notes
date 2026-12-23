@@ -13,6 +13,9 @@ tags:
   - "安全生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Concept Erasure Should Occur: Concept-Layer Alignment in Text-to-Video Diffusion Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 视频生成 / 扩散模型安全  
 **关键词**: 文本到视频扩散, 概念擦除, 层选择, 稀疏自编码器, 安全生成  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/](https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/)  
 
 ## 一句话总结
 这篇论文发现文本到视频扩散模型中的目标概念只在特定深度最可分，提出 CLEAR 用 Gumbel-Softmax 学习“在哪一层擦除”、用 SAE 学习“擦除哪个概念方向”，从而在不改动扩散模型权重的情况下更精确地抑制目标概念并保留视频质量。

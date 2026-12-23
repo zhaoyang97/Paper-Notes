@@ -13,11 +13,15 @@ tags:
   - "防御机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Crafting Privacy-Preserving Adversarial Examples: A Defense Against Membership Inference
 
 **会议**: ACL 2025  
 **领域**: 安全  
-**关键词**: 隐私保护、对抗样本、成员推理攻击、差分隐私、防御机制
+**关键词**: 隐私保护、对抗样本、成员推理攻击、差分隐私、防御机制  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/](https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/)  
 
 ## 一句话总结
 本文提出一种通过构造隐私保护型对抗样本来防御成员推理攻击（MIA）的方法，在模型预测输出中注入精心设计的扰动，使攻击者无法判断某条数据是否属于训练集，同时保持模型对正常用户的服务质量。

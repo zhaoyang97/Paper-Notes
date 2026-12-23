@@ -13,13 +13,17 @@ tags:
   - "轮廓对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.19609](https://arxiv.org/abs/2603.19609)  
 **代码**: [项目主页](https://nudt-sawlab.github.io/LoD-Locv3/)  
 **领域**: 分割 / 无人机定位  
-**关键词**: 无人机定位, LoD城市模型, 实例分割, 合成数据, 轮廓对齐
+**关键词**: 无人机定位, LoD城市模型, 实例分割, 合成数据, 轮廓对齐  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/](https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/)  
 
 ## 一句话总结
 本文提出LoD-Loc v3，通过构建10万图像的大规模合成实例分割数据集InsLoD-Loc和将定位范式从语义轮廓对齐升级为实例轮廓对齐，解决了基于LoD城市模型的无人机定位中跨场景泛化差和密集城市歧义两大痛点，在Tokyo-LoDv3密集场景上比SOTA的(2m,2°)精度提升2000%。

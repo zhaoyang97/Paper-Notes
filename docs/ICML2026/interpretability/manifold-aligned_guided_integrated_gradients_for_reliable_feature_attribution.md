@@ -13,13 +13,17 @@ tags:
   - "路径方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manifold-Aligned Guided Integrated Gradients for Reliable Feature Attribution
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02167](https://arxiv.org/abs/2605.02167)  
 **代码**: https://github.com/leekwoon/ma-gig (有)  
 **领域**: 可解释性 / 特征归因 / Integrated Gradients  
-**关键词**: integrated gradients, guided IG, 数据流形, VAE, 路径方法
+**关键词**: integrated gradients, guided IG, 数据流形, VAE, 路径方法  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/](https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/)  
 
 ## 一句话总结
 本文提出 MA-GIG：把 Guided IG 的“按低梯度幅值选特征再走一步”策略从像素空间搬到预训练 VAE 的潜在空间，借助 decoder Jacobian 把潜空间内的轴对齐更新映射成数据流形切空间上的更新，从而既避开高梯度噪声区域，又让积分路径上的样本始终贴近真实数据流形，归因更可靠。

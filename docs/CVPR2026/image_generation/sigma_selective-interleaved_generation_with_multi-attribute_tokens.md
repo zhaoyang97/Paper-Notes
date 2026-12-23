@@ -13,13 +13,17 @@ tags:
   - "注意力掩码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Selective-Interleaved Generation with Multi-Attribute Tokens
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SIGMA_Selective-Interleaved_Generation_with_Multi-Attribute_Tokens_CVPR_2026_paper.html)  
 **代码**: https://github.com/auihund/SIGMA  
 **领域**: 图像生成 / 扩散模型 / 可控生成  
-**关键词**: 多条件生成、统一扩散 Transformer、属性 token、交错条件、注意力掩码
+**关键词**: 多条件生成、统一扩散 Transformer、属性 token、交错条件、注意力掩码  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/](https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/)  
 
 ## 一句话总结
 SIGMA 在统一扩散 Transformer（Bagel）上做后训练，给每张参考图打上「风格 / 主体 / 身份 / 布局」等专门的属性 token，把多张参考图和文本以「文本-图像交错」序列喂进模型，再用「组内注意力掩码」防止不同参考图之间串味，从而第一次让统一生成模型支持多条件、多参考图的组合式可控生成。

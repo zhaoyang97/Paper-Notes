@@ -13,13 +13,17 @@ tags:
   - "模型偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Divergent Representations between Text-to-Image Models
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.08940](https://arxiv.org/abs/2509.08940)  
 **代码**: [https://github.com/adobe-research/CompCon](https://github.com/adobe-research/CompCon)  
 **领域**: 扩散模型 / 模型分析  
-**关键词**: 文生图模型对比, 表征差异发现, 进化搜索, 视觉属性, 模型偏见
+**关键词**: 文生图模型对比, 表征差异发现, 进化搜索, 视觉属性, 模型偏见  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/](https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/)  
 
 ## 一句话总结
 

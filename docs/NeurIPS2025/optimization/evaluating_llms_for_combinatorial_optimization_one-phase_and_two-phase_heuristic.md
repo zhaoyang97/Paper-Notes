@@ -13,13 +13,17 @@ tags:
   - "启发式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating LLMs for Combinatorial Optimization: One-Phase and Two-Phase Heuristics for 2D Bin-Packing
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22255](https://arxiv.org/abs/2509.22255)  
 **代码**: [附录提供](https://arxiv.org/abs/2509.22255)  
 **领域**: 优化 / LLM 应用  
-**关键词**: LLM评估, 组合优化, 2D装箱问题, 进化算法, 启发式生成
+**关键词**: LLM评估, 组合优化, 2D装箱问题, 进化算法, 启发式生成  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/](https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/)  
 
 ## 一句话总结
 本文提出一个结合 LLM 与进化算法的系统性评估框架，用于评估 LLM 在 2D 装箱问题上生成和优化启发式算法的能力，GPT-4o 在 2 轮迭代内即达到最优解，将平均箱数从 16 降至 15，空间利用率从 0.76-0.78 提升至 0.83。

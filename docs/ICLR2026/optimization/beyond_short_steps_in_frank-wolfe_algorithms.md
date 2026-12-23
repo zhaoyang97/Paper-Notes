@@ -13,13 +13,17 @@ tags:
   - "收敛速率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Short Steps in Frank-Wolfe Algorithms
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HBmZlcD8Ue](https://openreview.net/forum?id=HBmZlcD8Ue)  
 **代码**: 待确认（作者承诺发表后基于 FrankWolfe.jl 公开）  
 **领域**: optimization  
-**关键词**: Frank-Wolfe、原始-对偶分析、乐观在线学习、短步长、收敛速率
+**关键词**: Frank-Wolfe、原始-对偶分析、乐观在线学习、短步长、收敛速率  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/](https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/)  
 
 ## 一句话总结
 本文把 Frank-Wolfe（FW）算法的分析从"只看原始进展的短步长"升级到"看原始-对偶间隙的统一框架"，由此提出一个借用在线学习"乐观"思想的 Optimistic FW 算法（带 $O(LD^2/t)$ 的原始-对偶收敛界与可计算停机准则），并推导出一类把短步长推广到对偶间隙、且能迁移到梯度下降的"原始-对偶短步长"，实验上乐观变体在收敛阶上显著超过 heavy-ball FW、vanilla FW 乃至自适应线搜索。

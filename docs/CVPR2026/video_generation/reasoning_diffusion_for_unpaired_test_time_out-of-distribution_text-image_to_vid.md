@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Diffusion for Unpaired Test Time Out-of-distribution Text-Image to Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Reasoning_Diffusion_for_Unpaired_Test_Time_Out-of-distribution_Text-Image_to_Video_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 扩散模型 / 多模态推理  
-**关键词**: 文本-图像到视频, 非配对条件, OOD 生成, MLLM 推理, 扩散 Transformer
+**关键词**: 文本-图像到视频, 非配对条件, OOD 生成, MLLM 推理, 扩散 Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/](https://papernotes.org/CVPR2026/video_generation/reasoning_diffusion_for_unpaired_test_time_out-of-distribution_text-image_to_vid/)  
 
 ## 一句话总结
 针对"文本和图像语义不对齐、图像也不一定是首帧"这种现实里很常见的非配对输入，本文用一个 MLLM（VisionNarrator）把两个看似无关的条件推理成一段逐帧剧本，再用 AlignFormer 把推理结果转成逐帧 latent 注入 Wan2.1 扩散模型，从而生成视觉与语义都自洽的视频。

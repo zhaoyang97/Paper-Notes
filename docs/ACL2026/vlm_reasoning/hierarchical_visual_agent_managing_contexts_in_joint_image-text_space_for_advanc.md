@@ -13,13 +13,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierVA: Hierarchical Visual Agent — Managing Contexts in Joint Image-Text Space for Advanced Chart Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2605.04304](https://arxiv.org/abs/2605.04304)  
 **代码**: 待确认  
 **领域**: 多模态VLM / Agent / 图表推理  
-**关键词**: chart QA, hierarchical agent, multimodal context, zoom-in, training-free
+**关键词**: chart QA, hierarchical agent, multimodal context, zoom-in, training-free  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/](https://papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/)  
 
 ## 一句话总结
 HierVA 用 "manager–worker" 双层多模态 agent，把图表推理过程中的图像和文本 context 都按"获取–限定–蒸馏"的纪律管理起来，零训练地在 CharXiv 等复杂图表推理 benchmark 上稳超 CoT 和 "thinking with images" 等强基线。

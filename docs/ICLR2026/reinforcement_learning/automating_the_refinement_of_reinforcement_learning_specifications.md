@@ -14,6 +14,9 @@ tags:
   - "形式化健全性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automating the Refinement of Reinforcement Learning Specifications
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://ambadkar.com/autospec](https://ambadkar.com/autospec)  
 **领域**: reinforcement learning  
 **关键词**: 规约引导强化学习, SpectRL, 逻辑规约精化, 抽象图, reach-avoid, 形式化健全性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/](https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/)  
 
 ## 一句话总结
 提出 AUTOSPEC 框架：把"粗粒度逻辑规约导致学不出策略"诊断为抽象图上特定边的失败，再用四种保证健全性的精化操作（改谓词/插路标/分裂起点/找替代路径）自动把规约改细，让现成的规约引导 RL 算法能解原本解不动的任务。

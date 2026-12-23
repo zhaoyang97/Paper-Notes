@@ -13,13 +13,17 @@ tags:
   - "隐式神经表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically-Grounded Turbulence Mitigation with Frame-Shared Degradation Parameters
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Physically-Grounded_Turbulence_Mitigation_with_Frame-Shared_Degradation_Parameters_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像复原 / 大气湍流缓解  
-**关键词**: 大气湍流复原, 无监督优化, 物理退化模型, 帧间相关随机过程, 隐式神经表示
+**关键词**: 大气湍流复原, 无监督优化, 物理退化模型, 帧间相关随机过程, 隐式神经表示  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/](https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/)  
 
 ## 一句话总结
 TMFS 是一个无监督、基于优化的多帧大气湍流复原方法：它把"tilt-then-blur"物理退化模型里每一帧的畸变场和模糊参数拆成**场景共享的相关函数 + 逐帧噪声图**，用同一场景多帧之间的湍流统计相关性来约束本就高度病态的逐帧估计，在真实湍流数据上比在合成数据上训练的监督方法泛化更好。

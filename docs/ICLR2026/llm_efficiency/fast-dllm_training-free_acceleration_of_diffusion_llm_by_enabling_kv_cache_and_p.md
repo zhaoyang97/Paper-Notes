@@ -13,13 +13,17 @@ tags:
   - "置信度阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3Z3Is6hnOT](https://openreview.net/forum?id=3Z3Is6hnOT)  
 **代码**: https://nvlabs.github.io/Fast-dLLM  
 **领域**: LLM效率 / 扩散语言模型  
-**关键词**: Diffusion LLM, KV Cache, 并行解码, 推理加速, 置信度阈值
+**关键词**: Diffusion LLM, KV Cache, 并行解码, 推理加速, 置信度阈值  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/)  
 
 ## 一句话总结
 Fast-dLLM 无需重新训练，给双向扩散语言模型补上一套块级近似 KV Cache，并用「置信度阈值」替代固定 top-K 的并行解码策略，在 LLaDA / Dream 上实现最高 27.6× 的端到端吞吐提升，且精度几乎不掉。

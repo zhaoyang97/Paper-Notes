@@ -13,13 +13,17 @@ tags:
   - "MeshGraphNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh Field Theory: Port–Hamiltonian Formulation of Mesh-Based Physics
 
 **会议**: ICML 2026  
 **arXiv**: [2605.00394](https://arxiv.org/abs/2605.00394)  
 **代码**: 无  
 **领域**: 3D 物理仿真 / 结构保持神经网络 / 网格学习  
-**关键词**: 网格物理, port-Hamiltonian, 拓扑–度量分离, 能量守恒, MeshGraphNet
+**关键词**: 网格物理, port-Hamiltonian, 拓扑–度量分离, 能量守恒, MeshGraphNet  
+**网页版**: [https://papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/](https://papernotes.org/ICML2026/physics/mesh_field_theory_port-hamiltonian_formulation_of_mesh-based_physics/)  
 
 ## 一句话总结
 从「局部性 + 置换等变 + 朝向协变 + 能量守恒/耗散不等式」四条物理原理出发，证明任何满足这些公理的网格物理动力学在雅可比层面都可以局部约化为 port-Hamiltonian 形式——其中守恒互联结构 $J$ 完全由网格拓扑（符号关联矩阵 $D_k$）固定，度量与耗散通过可学的 $G, R$ 进入；据此设计的 MeshFT-Net 在长时间 rollout 上能量漂移近零、色散与动量正确，并大幅领先 MGN / HNN。

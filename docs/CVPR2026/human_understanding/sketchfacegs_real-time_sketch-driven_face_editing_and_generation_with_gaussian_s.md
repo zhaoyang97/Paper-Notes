@@ -13,13 +13,17 @@ tags:
   - "UV特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19202](https://arxiv.org/abs/2604.19202)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 3D高斯splatting, 草图驱动, 人脸生成, 实时编辑, UV特征
+**关键词**: 3D高斯splatting, 草图驱动, 人脸生成, 实时编辑, UV特征  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/](https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/)  
 
 ## 一句话总结
 SketchFaceGS 用一个前馈、coarse-to-fine 架构，把单张手绘草图（加可选参考图）一次性映射成可实时渲染的逼真 3D 高斯人脸，并用 UV Mask Fusion + 逐层特征融合实现自由视角、免优化的局部实时编辑，在生成保真度（FID 92.65）和编辑延迟（~0.3s / 243 FPS）上都超过 SketchFaceNeRF。

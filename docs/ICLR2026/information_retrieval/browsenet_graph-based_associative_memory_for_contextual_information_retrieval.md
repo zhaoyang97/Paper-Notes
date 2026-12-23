@@ -13,13 +13,17 @@ tags:
   - "检索增强生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrowseNet: Graph-Based Associative Memory for Contextual Information Retrieval
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2q5CugVPoK](https://openreview.net/forum?id=2q5CugVPoK)  
 **代码**: https://github.com/bisect-group/BrowseNet  
 **领域**: 信息检索 / RAG / 多跳问答  
-**关键词**: 关联记忆, graph-of-chunks, 多跳问答, 子图遍历, 检索增强生成
+**关键词**: 关联记忆, graph-of-chunks, 多跳问答, 子图遍历, 检索增强生成  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/)  
 
 ## 一句话总结
 BrowseNet 把语料组织成"以命名实体为边、以文本块为节点"的 graph-of-chunks，再把多跳问题拆成有向无环的 query-subgraph，沿图做类 beam search 的子图遍历来检索证据，从而只用一次 LLM 调用就在 HotpotQA / 2WikiMQA / MuSiQue 三个多跳 QA 上取得 SOTA 的精确匹配与召回。

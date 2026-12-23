@@ -13,13 +13,17 @@ tags:
   - "无训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Online Video Step Grounding
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16989](https://arxiv.org/abs/2510.16989)  
 **代码**: [GitHub](https://lucazanella.github.io/baglm/)  
 **领域**: 多模态VLM  
-**关键词**: 视频步骤定位, 贝叶斯滤波, LMM零样本, 在线推理, 无训练
+**关键词**: 视频步骤定位, 贝叶斯滤波, LMM零样本, 在线推理, 无训练  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/](https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/)  
 
 ## 一句话总结
 

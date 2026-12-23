@@ -13,6 +13,9 @@ tags:
   - "DimeNet++"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quiver: Quantum-Informed Views for Enhanced Representations in Large ML Models
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无 (论文未公布代码仓库)  
 **领域**: 物理 / 量子-经典混合学习 / 高能物理 + 分子化学  
 **关键词**: 变分量子电路, 量子 Fisher 信息矩阵, 多模态表征, Particle Transformer, DimeNet++  
+**网页版**: [https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/](https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/)  
 
 ## 一句话总结
 Quiver 把分类输入额外送进一个变分量子电路 (VQC)，提取其量子 Fisher 信息矩阵 (QFIM) 作为「量子几何视图」，再用 cross-attention（对 Transformer）或残差门控（对 GNN）注入到经典骨干里，在 JetClass 顶夸克标记与 QM9 HOMO-LUMO 间隙回归两个完全不同的物理任务上都拿到了稳定提升。

@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniEVA: Embodied Versatile Planner via Task-Adaptive 3D-Grounded and Embodiment-aware Reasoning
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.09332](https://arxiv.org/abs/2509.09332)  
 **代码**: [项目页面](https://github.com/OmniEVA-Project)  
 **领域**: 具身智能/3D推理  
-**关键词**: MLLM, 任务自适应3D接地, 门控路由, 具身感知推理, GRPO
+**关键词**: MLLM, 任务自适应3D接地, 门控路由, 具身感知推理, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/](https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/)  
 
 ## 一句话总结
 提出OmniEVA——通过任务自适应门控路由器动态注入3D位置编码(仅在需要时启用几何推理)和具身感知推理框架(将物理约束融入规划循环),解决了空间MLLM的两大gap：几何适应性差(2D-only或硬编码3D)和具身约束缺失(理论可行但实际不可执行的计划),在8个基准中7个达到SOTA。

@@ -13,6 +13,9 @@ tags:
   - "联合评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineGRAIN: Evaluating Failure Modes of Text-to-Image Models with Vision Language Model Judges
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [finegrainbench.ai](https://finegrainbench.ai)  
 **领域**: 多模态VLM  
 **关键词**: T2I评估, VLM评估, 失败模式分类, prompt遵循, 联合评测  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/](https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/)  
 
 ## 一句话总结
 FineGRAIN 提出了一个结构化的联合评测框架，通过定义27种细粒度失败模式和利用 VLM+LLM agentic pipeline 来同时评估文本到图像模型的 prompt 遵循能力和视觉语言模型的图像理解能力，揭示了两类模型在特定任务上的系统性缺陷。

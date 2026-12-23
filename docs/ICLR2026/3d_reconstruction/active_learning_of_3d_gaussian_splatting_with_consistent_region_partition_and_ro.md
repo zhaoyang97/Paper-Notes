@@ -13,13 +13,17 @@ tags:
   - "鲁棒位姿估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning of 3D Gaussian Splatting with Consistent Region Partition and Robust Pose Estimation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yye5kN9jH7](https://openreview.net/forum?id=yye5kN9jH7)  
 **代码**: https://github.com/csrqli/al-3dgs  
 **领域**: 重建与渲染  
-**关键词**: 3D 高斯泼溅, 主动重建, 下一最佳视角, 一致区域划分, 鲁棒位姿估计
+**关键词**: 3D 高斯泼溅, 主动重建, 下一最佳视角, 一致区域划分, 鲁棒位姿估计  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/](https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/)  
 
 ## 一句话总结
 本文给 3D Gaussian Splatting 设计了一套在线主动学习算法：边训练边告诉用户"下一张该从哪个角度拍"，通过可见性特征聚类把模型切成一致区域、用语义特征方差找出最欠重建的区域、再用 von Mises-Fisher 分布直接生成下一最佳位姿，并配一套鲁棒位姿优化来吃掉手持拍摄带来的位姿噪声，在 NeRF-Synthetic 上以 10/20 张图的少视角设定超过 FisherRF 等 SOTA。

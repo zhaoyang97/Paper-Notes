@@ -13,13 +13,17 @@ tags:
   - "私有直方图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Rate-Constrained Optimization with Applications to Fair Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mex3rvs2KX](https://openreview.net/forum?id=mex3rvs2KX)  
 **代码**: https://github.com/cleverhans-lab/dp-raco  
 **领域**: 安全  
-**关键词**: 差分隐私, 速率约束, 群体公平, SGDA, 私有直方图
+**关键词**: 差分隐私, 速率约束, 群体公平, SGDA, 私有直方图  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/](https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/)  
 
 ## 一句话总结
 本文提出 RaCO-DP——一个差分隐私版的随机梯度下降-上升（SGDA）算法，通过把"群体公平"等各类速率约束统一成基于直方图的"广义速率约束"，让整套约束优化的额外隐私开销只相当于每步私有估计一个 mini-batch 直方图的代价，从而在隐私-效用-公平三角上 Pareto 超越了现有私有公平学习方法。

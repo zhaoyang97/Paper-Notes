@@ -13,12 +13,16 @@ tags:
   - "参考集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrainRef：用标签分布与极少参考样本策展数据，兼顾准确预测与可靠置信
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jSs8CDsF0A](https://openreview.net/forum?id=jSs8CDsF0A)  
 **领域**: 自监督表示学习 / 噪声标签学习  
-**关键词**: 噪声标签学习、置信度校准、数据策展、分布式标签、参考集
+**关键词**: 噪声标签学习、置信度校准、数据策展、分布式标签、参考集  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/](https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/)  
 
 ## 一句话总结
 TrainRef 用一个极小（每类一张就够）的可信参考集 $D_\text{ref}$ 作为"外部正常性"来挑干净样本，并把标签从"非此即彼的类别"改写成"类别分布"，通过 MIM 预训练 → 影响函数筛样本 → 策展-训练协同进化三阶段，在 CIFAR-100/Animal-10N/WebVision 上同时把准确率和置信度校准（ECE）做到新 SOTA。

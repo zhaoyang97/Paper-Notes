@@ -13,13 +13,17 @@ tags:
   - "跨模态生成建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling of Class Probability for Multi-Modal Representation Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17417](https://arxiv.org/abs/2503.17417)  
 **代码**: 无  
 **领域**: 多模态VLM / 视频文本检索  
-**关键词**: 多模态对齐, 类锚点概率分布, 变分自编码器, 视频文本检索, 跨模态生成建模
+**关键词**: 多模态对齐, 类锚点概率分布, 变分自编码器, 视频文本检索, 跨模态生成建模  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/](https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/)  
 
 ## 一句话总结
 CALM 提出了一种基于类锚点对齐的生成式多模态表示学习方法，通过引入独立数据集的类标签作为锚点来弥合视频和文本之间的模态鸠沟，利用跨模态概率变分自编码器建模不确定性，在四个 benchmark 上特别是在域外评估中显著超越现有方法。

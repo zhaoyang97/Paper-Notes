@@ -12,13 +12,17 @@ tags:
   - "毒性检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToxEdit: Adaptive Detoxification Safeguarding General Capabilities of LLMs through Toxicity-Aware Knowledge Editing
 
 **会议**: ACL 2025  
 **arXiv**: [2505.22298](https://arxiv.org/abs/2505.22298)  
 **代码**: 无  
 **领域**: LLM 其他  
-**关键词**: LLM去毒, 知识编辑, 过度编辑, 自适应路由, 毒性检测
+**关键词**: LLM去毒, 知识编辑, 过度编辑, 自适应路由, 毒性检测  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/](https://papernotes.org/ACL2025/llm_nlp/adaptive_detoxification_safeguarding_general_capabilities_of_llms_through_toxici/)  
 
 ## 一句话总结
 

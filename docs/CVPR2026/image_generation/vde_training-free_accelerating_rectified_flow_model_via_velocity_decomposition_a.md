@@ -13,13 +13,17 @@ tags:
   - "输入自适应估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.23381](https://arxiv.org/abs/2605.23381)  
 **代码**: https://github.com/Tan-Junwen/VDE  
 **领域**: 扩散模型 / 生成加速  
-**关键词**: 整流流模型, 训练无关加速, 速度分解, 缓存失配, 输入自适应估计
+**关键词**: 整流流模型, 训练无关加速, 速度分解, 缓存失配, 输入自适应估计  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/](https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/)  
 
 ## 一句话总结
 针对整流流（Rectified Flow）生成模型采样慢的问题，本文提出 VDE：把每步预测的速度沿当前输入分解为平行分量和正交分量，利用这两个分量"标量系数随时间近似线性、正交方向短期几乎不变"的规律，在大部分步骤上用线性外推 + 方向复用直接从当前输入估计速度、跳过模型前向，从而在 FLUX/Qwen-Image/Wan2.1 上取得 2.04–3.22× 加速且画质几乎无损（Qwen-Image 上 LPIPS 比最强基线再降 52.2%）。

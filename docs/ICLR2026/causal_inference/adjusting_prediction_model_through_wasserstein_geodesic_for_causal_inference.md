@@ -13,13 +13,17 @@ tags:
   - "反事实预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pYLoHuLV45](https://openreview.net/forum?id=pYLoHuLV45)  
 **代码**: 待确认  
 **领域**: 因果推断 / 反事实预测  
-**关键词**: 因果推断, 最优传输, Wasserstein 测地线, 渐进自训练, 反事实预测
+**关键词**: 因果推断, 最优传输, Wasserstein 测地线, 渐进自训练, 反事实预测  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/](https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/)  
 
 ## 一句话总结
 针对因果推断里"实验组和对照组分布失衡导致预测模型无法跨组泛化"的问题，本文提出 G-learner：不再像主流方法那样去对齐协变量（会丢掉预测信息、产生 over-balancing），而是沿着两组分布之间的 Wasserstein 测地线生成一串中间群，再用渐进自训练把预测模型从一组逐步搬到另一组，在 News/Twins/Jobs 和仿真数据上把 PEHE/ATE 误差压到 SOTA 或与之持平。

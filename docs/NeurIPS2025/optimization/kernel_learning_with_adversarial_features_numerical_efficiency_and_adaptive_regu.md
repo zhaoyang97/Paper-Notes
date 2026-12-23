@@ -13,13 +13,17 @@ tags:
   - "multiple kernel learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kernel Learning with Adversarial Features: Numerical Efficiency and Adaptive Regularization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20883](https://arxiv.org/abs/2510.20883)  
 **代码**: [antonior92/adversarial_training_kernel](https://github.com/antonior92/adversarial_training_kernel)  
 **领域**: 优化  
-**关键词**: adversarial training, kernel methods, RKHS, adaptive regularization, multiple kernel learning
+**关键词**: adversarial training, kernel methods, RKHS, adaptive regularization, multiple kernel learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/](https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/)  
 
 ## 一句话总结
 提出在再生核希尔伯特空间（RKHS）中将对抗扰动从输入空间转移到特征空间的新范式，使内层最大化可精确求解，并通过迭代加权核岭回归高效优化，同时自适应正则化无需调参即可匹配交叉验证性能。

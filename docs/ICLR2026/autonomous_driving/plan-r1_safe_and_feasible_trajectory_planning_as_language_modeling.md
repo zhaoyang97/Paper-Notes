@@ -12,13 +12,17 @@ tags:
   - "安全对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan-R1: Safe and Feasible Trajectory Planning as Language Modeling
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uusTA1rBhR](https://openreview.net/forum?id=uusTA1rBhR)  
 **代码**: https://github.com/XiaolongTang23/Plan-R1 (有)  
 **领域**: 自动驾驶 / 轨迹规划  
-**关键词**: 轨迹规划, 自动驾驶, 强化学习微调, GRPO, 安全对齐
+**关键词**: 轨迹规划, 自动驾驶, 强化学习微调, GRPO, 安全对齐  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/](https://papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/)  
 
 ## 一句话总结
 把自动驾驶轨迹规划当成"语言建模"来做——先用专家数据自回归预训练一个运动 token 预测器学会"像人一样开"，再用规则化奖励 + 改进版 GRPO（VD-GRPO）做强化学习微调，显式对齐安全/舒适/合规等驾驶原则，在 nuPlan 上尤其在交互式 reactive 设定下取得 SOTA。

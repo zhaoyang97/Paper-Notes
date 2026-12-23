@@ -13,6 +13,9 @@ tags:
   - "Wasserstein距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalized Bisimulation Metric of State Similarity between Markov Decision Processes: From Theoretical Propositions to Applications
 
 **会议**: NeurIPS 2025 (Poster)  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习 / MDP理论  
 **关键词**: bisimulation metric, MDP状态相似性, 策略迁移, 状态聚合, Wasserstein距离  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/)  
 
 ## 一句话总结
 将传统只能在单个MDP内度量状态相似性的bisimulation metric (BSM)推广到跨MDP场景，提出广义双模拟度量(GBSM)，严格证明了对称性、跨MDP三角不等式和同状态距离上界三个基本度量性质，并在策略迁移、状态聚合和基于采样的估计三个应用中推导出比标准BSM更紧的误差界和闭式样本复杂度。

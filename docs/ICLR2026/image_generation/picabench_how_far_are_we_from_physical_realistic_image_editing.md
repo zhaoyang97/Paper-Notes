@@ -13,6 +13,9 @@ tags:
   - "区域级评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICABench: How Far are We from Physically Realistic Image Editing?
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://pica-research.github.io](https://pica-research.github.io)  
 **代码**: 待确认  
 **领域**: 图像生成 / 图像编辑 / 评测基准  
-**关键词**: 物理真实性、指令编辑、VLM-as-a-judge、视频数据、区域级评测
+**关键词**: 物理真实性、指令编辑、VLM-as-a-judge、视频数据、区域级评测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/](https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/)  
 
 ## 一句话总结
 本文指出当前指令式图像编辑模型只追"语义对不对"而忽视"物理像不像"（删了物体却没删影子和倒影），于是构建了覆盖光学/力学/状态转换三大维度共八个子维度的 PICABench 基准、配套区域级问答评测协议 PICAEval，并用"文生图渲染场景 + 图生视频模拟物理变化"自动造出 PICA-100K 训练集，把现有编辑模型微调到物理一致性显著提升。

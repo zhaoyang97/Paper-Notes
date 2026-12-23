@@ -13,13 +13,17 @@ tags:
   - "在线建图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorDrive: Enhancing Online HD Mapping with Unified Vector Priors
 
 **会议**: AAAI 2026  
 **arXiv**: [2409.05352](https://arxiv.org/abs/2409.05352)  
 **代码**: [https://github.com/MIV-XJTU/PriorDrive](https://github.com/MIV-XJTU/PriorDrive)  
 **领域**: 自动驾驶 / HD地图构建  
-**关键词**: HD Map, 先验地图, 统一向量编码, 即插即用, 在线建图
+**关键词**: HD Map, 先验地图, 统一向量编码, 即插即用, 在线建图  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/](https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/)  
 
 ## 一句话总结
 

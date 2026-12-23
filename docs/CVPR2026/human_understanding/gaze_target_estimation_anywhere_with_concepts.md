@@ -13,6 +13,9 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaze Target Estimation Anywhere with Concepts
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/IrohXu/GazeAnywhere (有)  
 **领域**: 人体理解 / 注视目标估计  
 **关键词**: 注视目标估计, 可提示感知, 概念驱动, 端到端, 视觉基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/](https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/)  
 
 ## 一句话总结
 本文提出"可提示注视目标估计（PGE）"这一新任务——用一句自然语言或一个坐标点指定画面里的某个人，模型端到端直接吐出他注视位置的热图，并配套了 120K 概念标注数据集 Gaze-Co 和首个 PGE 模型 GazeAnywhere，在多个基准上达到 SOTA。

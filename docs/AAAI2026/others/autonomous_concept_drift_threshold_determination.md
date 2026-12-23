@@ -12,13 +12,17 @@ tags:
   - "在线学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Concept Drift Threshold Determination
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.09953](https://arxiv.org/abs/2511.09953)  
 **代码**: [有](https://github.com/AAII-DeSI/concept-drift-RocStone/tree/main/AAAI2026-DTD)  
 **领域**: 其他  
-**关键词**: 概念漂移, 动态阈值, 漂移检测, 数据流, 在线学习
+**关键词**: 概念漂移, 动态阈值, 漂移检测, 数据流, 在线学习  
+**网页版**: [https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/](https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/)  
 
 ## 一句话总结
 

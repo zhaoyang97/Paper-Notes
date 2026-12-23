@@ -13,13 +13,17 @@ tags:
   - "LLM偏见"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Common to Whom? Regional Cultural Commonsense and LLM Bias in India
 
 **会议**: ACL 2026  
 **arXiv**: [2601.15550](https://arxiv.org/abs/2601.15550)  
 **代码**: 无  
 **领域**: LLM评测  
-**关键词**: 文化常识, 区域偏见, 印度文化多样性, 基准构建, LLM偏见
+**关键词**: 文化常识, 区域偏见, 印度文化多样性, 基准构建, LLM偏见  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/](https://papernotes.org/ACL2026/llm_evaluation/common_to_whom_regional_cultural_commonsense_and_llm_bias_in_india/)  
 
 ## 一句话总结
 

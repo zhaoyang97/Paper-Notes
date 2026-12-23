@@ -13,13 +13,17 @@ tags:
   - "跨标准鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable to Expressive: A Curriculum for Rubric-Following Safety Judges
 
 **会议**: ICML 2026  
 **arXiv**: [2606.09165](https://arxiv.org/abs/2606.09165)  
 **代码**: 待确认  
 **领域**: LLM评测 / 安全审判 / 课程学习  
-**关键词**: 安全审判器, rubric-following, 动态评分标准, 课程学习, 跨标准鲁棒性
+**关键词**: 安全审判器, rubric-following, 动态评分标准, 课程学习, 跨标准鲁棒性  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/](https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/)  
 
 ## 一句话总结
 把"安全审判"重新定义为"遵循评分标准（rubric）"的问题，用「实例条件化的动态 rubric」+「先可靠后表达（reliable-to-expressive）的课程」训练一个 12B 审判器，使其在三套写法迥异的 rubric 下都保持 94%+ 准确率、跨标准波动仅 0.76，稳定性碾压参数量更大的 20B/30B 审判器。

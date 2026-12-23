@@ -13,6 +13,9 @@ tags:
   - "零样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All-in-One Slider for Attribute Manipulation in Diffusion Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ywxsuperstar/ksaedit](https://github.com/ywxsuperstar/ksaedit)  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 属性操控, 稀疏自编码器, 文本嵌入解耦, 连续控制, 零样本泛化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/](https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/)  
 
 ## 一句话总结
 提出 All-in-One Slider 框架，通过在文本嵌入空间上训练一个属性稀疏自编码器（Attribute Sparse Autoencoder），将多种人脸属性解耦为稀疏的语义方向，实现单一轻量模块对 52+ 种属性的细粒度连续控制，并支持多属性组合和未见属性的零样本操控。

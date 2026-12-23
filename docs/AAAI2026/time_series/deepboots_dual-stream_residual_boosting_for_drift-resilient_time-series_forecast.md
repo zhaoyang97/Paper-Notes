@@ -13,13 +13,17 @@ tags:
   - "偏差方差分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepBooTS: Dual-Stream Residual Boosting for Drift-Resilient Time-Series Forecasting
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06893](https://arxiv.org/abs/2511.06893)  
 **代码**: [https://github.com/Anoise/DeepBooTS](https://github.com/Anoise/DeepBooTS)  
 **领域**: 时间序列预测  
-**关键词**: 时间序列预测, 概念漂移, 集成学习, 残差boosting, 偏差方差分解
+**关键词**: 时间序列预测, 概念漂移, 集成学习, 残差boosting, 偏差方差分解  
+**网页版**: [https://papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/](https://papernotes.org/AAAI2026/time_series/deepboots_dual-stream_residual_boosting_for_drift-resilient_time-series_forecast/)  
 
 ## 一句话总结
 提出 DeepBooTS，通过偏差-方差分解理论证明加权集成可降低方差从而缓解概念漂移，设计双流残差递减 boosting 架构，每个 block 的输出修正前一个 block 的残差，在多个数据集上平均提升 15.8%。

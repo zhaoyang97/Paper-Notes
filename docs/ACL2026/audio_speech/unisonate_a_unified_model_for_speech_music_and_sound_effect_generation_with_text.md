@@ -13,13 +13,17 @@ tags:
   - "MM-DiT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions
 
 **会议**: ACL2026 Oral  
 **arXiv**: [2604.22209](https://arxiv.org/abs/2604.22209)  
 **代码**: 无公开代码；Demo: https://qiangchunyu.github.io/UniSonate/  
 **领域**: 音频语音  
-**关键词**: 统一音频生成, 文本指令控制, Flow Matching, 动态 SFX token, MM-DiT
+**关键词**: 统一音频生成, 文本指令控制, Flow Matching, 动态 SFX token, MM-DiT  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/](https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/)  
 
 ## 一句话总结
 UniSonate 用统一的 Instruction-Content 表示、动态 SFX token 注入和多阶段课程学习，把文本转语音、文本转音乐和文本转音效放进同一个 flow-matching MM-DiT 中，在 TTS 与 TTM 上达到或超过专用模型，同时在 TTA 上保持可用的音效生成能力。

@@ -13,13 +13,17 @@ tags:
   - "深度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.07429](https://arxiv.org/abs/2605.07429)  
 **代码**: 有（论文称 code and models available，链接待确认）  
 **领域**: 扩散模型 / 计算摄影 / 图像生成  
-**关键词**: 散景渲染、单步扩散、超分辨率、焦点感知注意力、深度估计
+**关键词**: 散景渲染、单步扩散、超分辨率、焦点感知注意力、深度估计  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/](https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/)  
 
 ## 一句话总结
 MagicBokeh 用一个单步扩散框架把"高倍数字变焦下的超分辨率"和"散景（虚化）渲染"统一在同一个模型里，通过交替训练策略 + 焦点感知掩码注意力解决两任务的优化冲突，再配一个退化感知深度模块从低质输入估出可靠视差图，在低分辨率真实手机照片上以 0.1s 级速度做出比"先超分再虚化"两阶段流水线更逼真的散景。

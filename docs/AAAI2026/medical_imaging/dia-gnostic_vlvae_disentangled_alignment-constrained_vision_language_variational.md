@@ -13,13 +13,17 @@ tags:
   - "MoE"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiA-gnostic VLVAE: Disentangled Alignment-Constrained Vision Language Variational AutoEncoder for Robust Radiology Reporting with Missing Modalities
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.05968](https://arxiv.org/abs/2511.05968)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 放射报告生成, 缺失模态, 解纠缠表示, VAE, MoE
+**关键词**: 放射报告生成, 缺失模态, 解纠缠表示, VAE, MoE  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/](https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/)  
 
 ## 一句话总结
 提出 DiA-gnostic VLVAE，通过视觉-语言混合专家VAE学习三因子潜空间（视觉特有/语言特有/共享），配合正交性+对比对齐的双约束实现解纠缠，使模型在临床上下文缺失时仍能生成可靠的放射学报告，在 IU X-Ray 和 MIMIC-CXR 上达到竞争性 BLEU@4。

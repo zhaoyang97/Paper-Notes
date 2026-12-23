@@ -13,13 +13,17 @@ tags:
   - "强化学习微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FusionAgent: A Multimodal Agent with Dynamic Model Selection for Human Recognition
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26908](https://arxiv.org/abs/2603.26908)  
 **代码**: [https://github.com/FusionAgent](https://github.com/FusionAgent) (项目页面)  
 **领域**: 人体理解  
-**关键词**: 模型融合, 多模态大语言模型, 动态模型选择, 生物特征识别, 强化学习微调
+**关键词**: 模型融合, 多模态大语言模型, 动态模型选择, 生物特征识别, 强化学习微调  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/](https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/)  
 
 ## 一句话总结
 本文提出 FusionAgent，一个基于多模态大语言模型（MLLM）的智能体框架，用于全身生物特征识别中的动态样本级模型选择——将每个专家模型（人脸识别/步态识别/行人重识别）封装为工具，通过强化微调（RFT）让 agent 学会根据每个测试样本的特征自适应选择最优模型组合，配合新提出的 ACT 分数融合策略，显著超越现有 SOTA 融合方法。

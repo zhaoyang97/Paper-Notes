@@ -15,6 +15,9 @@ tags:
   - "细胞聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clustering by Denoising: Latent Plug-and-Play Diffusion for Single-Cell Embeddings
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/dommeier/dice](https://github.com/dommeier/dice)  
 **领域**: 计算生物学 / 单细胞 RNA 测序 / 概率方法  
 **关键词**: 单细胞测序、去噪、即插即用扩散、后验采样、Gibbs 采样、不确定性量化、细胞聚类  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/](https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/)  
 
 ## 一句话总结
 把"即插即用扩散去噪"搬到单细胞场景，提出 DICE：在低维隐空间里跑扩散先验做去噪、却在原始高维观测空间里重注噪声来"导航"采样轨迹，从而避开 PCA 隐空间把不同细胞类型挤在一起的塌缩问题，用一份高质量参考数据去噪另一份更脏的目标数据，显著提升聚类与细胞类型可分性。

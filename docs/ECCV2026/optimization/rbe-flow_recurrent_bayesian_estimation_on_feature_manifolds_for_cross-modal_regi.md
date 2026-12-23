@@ -13,13 +13,17 @@ tags:
   - "不确定性建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RBE-Flow: Recurrent Bayesian Estimation on Feature Manifolds for Cross-Modal Registration
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30492](https://arxiv.org/abs/2606.30492)  
 **代码**: [https://github.com/NEU-Liuxuecong/RBE-Flow](https://github.com/NEU-Liuxuecong/RBE-Flow)  
 **领域**: 图像配准 / 多模态感知  
-**关键词**: 跨模态配准, 贝叶斯估计, 光流估计, 特征流形, 不确定性建模
+**关键词**: 跨模态配准, 贝叶斯估计, 光流估计, 特征流形, 不确定性建模  
+**网页版**: [https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/](https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/)  
 
 ## 一句话总结
 将跨模态密集光流估计重新建模为特征流形上的闭环递归贝叶斯状态估计问题，通过 RMO（递归流形优化）生成带不确定性的流观测、UAPU（不确定性自适应概率更新）用 Sigma 点投影进行 MMSE 最优贝叶斯融合并将后验协方差反馈调节下一次优化，在 OSdataset、WHU-OPT-SAR 和 RoadScene 三个跨模态数据集上一致达到 SOTA，AEPE 相比此前最佳方法降低 45.4%。

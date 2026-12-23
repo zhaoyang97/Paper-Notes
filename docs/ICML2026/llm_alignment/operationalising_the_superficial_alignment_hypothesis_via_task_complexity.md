@@ -13,13 +13,17 @@ tags:
   - "数据/参数/推理高效适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operationalising the Superficial Alignment Hypothesis via Task Complexity
 
 **会议**: ICML 2026  
 **arXiv**: [2602.15829](https://arxiv.org/abs/2602.15829)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / LLM适配 / 算法信息论  
-**关键词**: 表面对齐假设, 任务复杂度, 算法信息论, 后训练, 数据/参数/推理高效适配
+**关键词**: 表面对齐假设, 任务复杂度, 算法信息论, 后训练, 数据/参数/推理高效适配  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/](https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/)  
 
 ## 一句话总结
 作者用"解决某任务到目标性能所需的最短程序长度"这一算法信息论指标（task complexity）重新定义了表面对齐假设（SAH），把"数据高效/参数高效/推理控制"这三种看似各说各话的证据统一成"在同一条长度–性能 Pareto 曲线上找短程序"的不同策略，并实测发现：把预训练模型适配到数学推理、机器翻译、指令跟随等任务上，常常只需要几千字节到几兆字节的信息，而后训练的作用是把"够到强性能所需的程序长度"压缩好几个数量级。

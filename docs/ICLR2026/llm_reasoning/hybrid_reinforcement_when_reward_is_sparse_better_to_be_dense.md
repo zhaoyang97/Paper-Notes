@@ -13,6 +13,9 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Reinforcement: When Reward Is Sparse, Better to Be Dense
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 推理 / RLVR 强化学习后训练  
 **关键词**: 可验证奖励, 奖励模型, 混合奖励, GRPO, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/](https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/)  
 
 ## 一句话总结
 HERO 用规则验证器当"门"把奖励模型的连续分数分层归一化（正确组/错误组各自缩放），再用方差自适应加权放大困难 prompt，把稀疏二值验证奖励和稠密 RM 奖励融成一个既稳又细的混合奖励，在数学推理上同时打赢"只用验证器"和"只用 RM"两类基线。

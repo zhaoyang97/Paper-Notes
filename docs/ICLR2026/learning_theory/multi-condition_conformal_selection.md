@@ -15,6 +15,9 @@ tags:
   - "Multi-Condition Selection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Condition Conformal Selection
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: [https://github.com/hqy-new/mccs-iclr26](https://github.com/hqy-new/mccs-iclr26)  
 **领域**: 学习理论 / 共形预测 / 多重假设检验  
 **关键词**: Conformal Selection, FDR Control, Conformal p-value, Benjamini–Hochberg, Multi-Condition Selection  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/](https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/)  
 
 ## 一句话总结
 把只能处理单阈值 `y > c` 的共形选择（conformal selection）推广到「合取条件 `c1 < y < c2`」和「析取条件 `y < c1 或 y > c2`」等多条件场景，通过设计**区域单调**的非共形分数 + **全局 BH 过程**，在有限样本下严格控制 FDR。

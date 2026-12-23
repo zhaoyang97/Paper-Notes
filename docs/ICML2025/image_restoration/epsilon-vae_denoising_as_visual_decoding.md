@@ -14,6 +14,9 @@ tags:
   - "迭代重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ε-VAE: Denoising as Visual Decoding
 
 **会议**: ICML 2025  
@@ -22,7 +25,8 @@ tags:
 **机构**: Google DeepMind
 **代码**: 无  
 **领域**: 图像复原  
-**关键词**: 扩散模型, VAE, Image Tokenizer, Rectified Flow, 视觉解码, 迭代重建
+**关键词**: 扩散模型, VAE, Image Tokenizer, Rectified Flow, 视觉解码, 迭代重建  
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/](https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/)  
 
 ## 一句话总结
 

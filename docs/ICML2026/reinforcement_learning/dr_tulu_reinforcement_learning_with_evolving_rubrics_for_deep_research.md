@@ -13,13 +13,17 @@ tags:
   - "RLVR 扩展"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research
 
 **会议**: ICML 2026  
 **arXiv**: [2511.19399](https://arxiv.org/abs/2511.19399)  
 **代码**: 有  
 **领域**: 强化学习 / LLM Agent / 深度研究  
-**关键词**: 演化 rubric、深度研究 agent、长文回答、可验证引用、RLVR 扩展
+**关键词**: 演化 rubric、深度研究 agent、长文回答、可验证引用、RLVR 扩展  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/](https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/)  
 
 ## 一句话总结
 Dr. Tulu 提出 RLER（Reinforcement Learning with Evolving Rubrics），让评估 rubric 在训练过程中与策略共同演化，把 RLVR 从短答案 QA 推广到带引用的长文深度研究任务，最终用 Qwen3-8B 训出的 DR Tulu-8B 在四个长文 deep research 基准上平均超 Tongyi DR-30B 15.6 个点，并以 1000 倍更低成本达到 OpenAI Deep Research 同等水平。

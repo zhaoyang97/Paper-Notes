@@ -13,13 +13,17 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR-3D: 3D-Aware Region Prompted Vision Language Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GTpf2NuwtR](https://openreview.net/forum?id=GTpf2NuwtR)  
 **代码**: [项目页](https://www.anjiecheng.me/sr3d)  
 **领域**: 多模态VLM / 3D空间理解  
-**关键词**: 3D位置编码, 区域提示, 多视图, 空间推理, 视觉语言模型
+**关键词**: 3D位置编码, 区域提示, 多视图, 空间推理, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/](https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/)  
 
 ## 一句话总结
 SR-3D 通过把深度估计得到的 3D 位置编码直接注入 2D 基础 VLM 的视觉 token，并配一个动态切片区域抽取器，让同一个模型既能处理单视图图像又能处理多视图视频，支持在任意一帧上画框/涂 mask 就能跨帧做精确的 3D 空间推理，在 2D/3D 多个 benchmark 上都拿到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvPrompter: Fast Adaptive Adversarial Prompting for LLMs
 
 **会议**: ICML 2025  
 **arXiv**: [2404.16873](https://arxiv.org/abs/2404.16873)  
 **代码**: [https://github.com/facebookresearch/advprompter](https://github.com/facebookresearch/advprompter)  
 **领域**: 优化/AI安全  
-**关键词**: 对抗提示, LLM越狱, 红队测试, 自适应攻击, 对抗训练
+**关键词**: 对抗提示, LLM越狱, 红队测试, 自适应攻击, 对抗训练  
+**网页版**: [https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/](https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/)  
 
 ## 一句话总结
 提出 AdvPrompter——用一个 LLM（AdvPrompter）在秒级速度内为目标 LLM 生成人类可读的对抗提示后缀，通过交替优化算法训练，在 AdvBench 和 HarmBench 上实现高攻击成功率，且可迁移到闭源黑盒 LLM，同时展示了用生成的对抗后缀进行对抗训练以增强目标 LLM 鲁棒性的策略。

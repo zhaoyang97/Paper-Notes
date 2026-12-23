@@ -13,13 +13,17 @@ tags:
   - "解耦预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Robot Learning via Separate Forward and Inverse Dynamics Pretraining
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DdrsHWobR1](https://openreview.net/forum?id=DdrsHWobR1)  
 **代码**: 有（论文页给出 GitHub 链接，待确认具体仓库）  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: VLA、前向动力学、逆向动力学、无动作视频、解耦预训练
+**关键词**: VLA、前向动力学、逆向动力学、无动作视频、解耦预训练  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/](https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/)  
 
 ## 一句话总结
 DeFI 把机器人策略学习拆成"预测未来画面"和"反推潜在动作"两个独立模块，分别在大规模人类+机器人视频上预训练，再耦合做端到端微调，让海量无动作标签的视频也能为 VLA 所用，在 CALVIN ABC-D（平均完成长度 4.51）、SimplerEnv-Fractal（51.2%）和真机（81.3%）上都刷到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "去毒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Repeat Curse in Large Language Models from a Feature Perspective
 
 **会议**: ACL 2025  
 **arXiv**: [2504.14218](https://arxiv.org/abs/2504.14218)  
 **代码**: [https://github.com/kaustpradalab/repeat-curse-llm](https://github.com/kaustpradalab/repeat-curse-llm)  
 **领域**: LLM NLP  
-**关键词**: 重复生成, Sparse Autoencoder, 机制可解释性, 特征引导, 去毒
+**关键词**: 重复生成, Sparse Autoencoder, 机制可解释性, 特征引导, 去毒  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/](https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/)  
 
 ## 一句话总结
 从机制可解释性角度研究 LLM 重复生成问题（Repeat Curse），用 Sparse Autoencoder 提取单语义特征，定位中间层和最终层的"重复特征"，激活它们可诱导重复、关闭它们可缓解重复且不损害模型性能。

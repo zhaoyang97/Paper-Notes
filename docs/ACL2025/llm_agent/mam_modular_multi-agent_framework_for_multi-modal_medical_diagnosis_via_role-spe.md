@@ -13,13 +13,17 @@ tags:
   - "大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAM: Modular Multi-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.19835](https://arxiv.org/abs/2506.19835)  
 **代码**: [https://github.com/yczhou001/MAM](https://github.com/yczhou001/MAM)  
 **领域**: LLM Agent / 医学AI  
-**关键词**: 多智能体协作、多模态医学诊断、角色分工、知识检索、大模型
+**关键词**: 多智能体协作、多模态医学诊断、角色分工、知识检索、大模型  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/](https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/)  
 
 ## 一句话总结
 

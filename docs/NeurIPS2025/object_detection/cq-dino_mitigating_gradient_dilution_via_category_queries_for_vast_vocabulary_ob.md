@@ -13,13 +13,17 @@ tags:
   - "DINO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CQ-DINO: Mitigating Gradient Dilution via Category Queries for Vast Vocabulary Object Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.18430](https://arxiv.org/abs/2503.18430)  
 **代码**: [https://github.com/FireRedTeam/CQ-DINO](https://github.com/FireRedTeam/CQ-DINO)  
 **领域**: 目标检测  
-**关键词**: 大规模词汇检测, 类别查询, 梯度稀释, V3Det, DINO
+**关键词**: 大规模词汇检测, 类别查询, 梯度稀释, V3Det, DINO  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/](https://papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/)  
 
 ## 一句话总结
 

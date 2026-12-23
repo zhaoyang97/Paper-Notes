@@ -13,13 +13,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metric Convolutions: A Unifying Theory to Adaptive Image Convolutions
 
 **会议**: ICCV 2025  
 **arXiv**: [2406.05400](https://arxiv.org/abs/2406.05400)  
 **代码**: [GitHub](https://github.com/Tommoo/MetricConvolutions)  
 **领域**: 图像复原  
-**关键词**: 自适应卷积, 度量几何, Finsler 度量, 可变形卷积, 去噪
+**关键词**: 自适应卷积, 度量几何, Finsler 度量, 可变形卷积, 去噪  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/](https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/)  
 
 ## 一句话总结
 

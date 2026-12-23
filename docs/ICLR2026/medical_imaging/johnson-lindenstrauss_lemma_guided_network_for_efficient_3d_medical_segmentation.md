@@ -14,6 +14,9 @@ tags:
   - "PET/CT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Johnson-Lindenstrauss Lemma Guided Network for Efficient 3D Medical Segmentation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/JinPLu/VeloxSeg](https://github.com/JinPLu/VeloxSeg)  
 **领域**: 医学图像分割 / 轻量化网络 / 多模态  
 **关键词**: 3D 医学分割, 轻量化, Johnson-Lindenstrauss 引理, 窗口注意力, 知识迁移, PET/CT  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/](https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/)  
 
 ## 一句话总结
 VeloxSeg 用「配对窗口注意力 + JL 引理约束的轻量卷积 + 基于 Gram 矩阵的纹理知识蒸馏」三件套，在 3D 医学分割上同时拿到精度（Dice +26%）和效率（GPU 吞吐 11×、CPU 48×、显存省到 1/20），破解轻量模型「效率/鲁棒性」二选一的困局。

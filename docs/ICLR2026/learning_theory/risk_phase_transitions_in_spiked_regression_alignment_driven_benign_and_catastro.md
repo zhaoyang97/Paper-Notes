@@ -14,6 +14,9 @@ tags:
   - "最小范数插值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk Phase Transitions in Spiked Regression: Alignment Driven Benign and Catastrophic Overfitting
 
 **会议**: ICLR2026  
@@ -21,7 +24,8 @@ tags:
 **论文**: OpenReview conference paper  
 **代码**: anonymous GitHub repository（原文标注，链接待公开）  
 **领域**: 统计学习理论 / 过参数化泛化  
-**关键词**: 尖峰协方差, 良性过拟合, 灾难性过拟合, 目标对齐, 最小范数插值
+**关键词**: 尖峰协方差, 良性过拟合, 灾难性过拟合, 目标对齐, 最小范数插值  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/](https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/)  
 
 ## 一句话总结
 本文在 rank-one spiked covariance 线性回归中给出最小范数插值解的闭式泛化风险公式，说明 spike 强度、目标与 spike 方向的对齐、模型错设和协变量偏移会共同触发从良性过拟合到灾难性过拟合的相变。

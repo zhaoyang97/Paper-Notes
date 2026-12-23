@@ -13,6 +13,9 @@ tags:
   - "人际动态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-MC-Affect: LLM-Based Monte Carlo Modeling of Affective Trajectories and Latent Ambiguity for Interpersonal Dynamic Insight
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开链接（缓存未给出代码地址）  
 **领域**: 情感计算 / 对话分析 / 教育对话  
 **关键词**: 概率情感建模、蒙特卡洛采样、情感轨迹、潜在歧义、人际动态  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
 
 ## 一句话总结
 这篇论文提出 LLM-MC-Affect，把对话中的情感从单点标签改写成由随机 LLM 解码近似的潜在分布，再用均值、方差、互相关和斜率指标分析师生对话里的情感同步与主导关系。

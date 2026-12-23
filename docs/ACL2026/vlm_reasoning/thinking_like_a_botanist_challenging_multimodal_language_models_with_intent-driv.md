@@ -13,13 +13,17 @@ tags:
   - "多模态评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/thinking_like_a_botanist_challenging_multimodal_language_models_with_intent-driv/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/thinking_like_a_botanist_challenging_multimodal_language_models_with_intent-driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking Like a Botanist: Challenging Multimodal Language Models with Intent-Driven Chain-of-Inquiry
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20983](https://arxiv.org/abs/2604.20983)  
 **代码**: [github.com/syed-nazmus-sakib/PlantInquiryVQA](https://github.com/syed-nazmus-sakib/PlantInquiryVQA)  
 **领域**: 医学图像 / 植物病理诊断  
-**关键词**: 植物病理VQA、Chain-of-Inquiry、多步视觉推理、诊断推理、多模态评估
+**关键词**: 植物病理VQA、Chain-of-Inquiry、多步视觉推理、诊断推理、多模态评估  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/thinking_like_a_botanist_challenging_multimodal_language_models_with_intent-driv/](https://papernotes.org/ACL2026/vlm_reasoning/thinking_like_a_botanist_challenging_multimodal_language_models_with_intent-driv/)  
 
 ## 一句话总结
 本文提出PlantInquiryVQA基准和Chain-of-Inquiry（CoI）框架，包含24,950张植物图像和138,068个问答对，模拟植物学家的适应性诊断提问策略，评估18个MLLM在植物病理诊断中的多步视觉推理能力，发现结构化提问显著提升诊断准确性并减少幻觉，但即使最强模型的临床实用性得分仅0.188。

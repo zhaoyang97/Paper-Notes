@@ -7,6 +7,9 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Deep Normalization-Free Spiking Neural Networks with Lateral Inhibition
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/vwOvOwv/DeepEISNN](https://github.com/vwOvOwv/DeepEISNN)
 - **领域**: 脉冲神经网络 / 神经形态计算 / 生物启发计算
 - **关键词**: SNN, 侧向抑制, 兴奋-抑制回路, 无归一化训练, 生物合理性
+- **网页版**: [https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/](https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/)
 
 ## 一句话总结
 提出基于皮层兴奋-抑制（E-I）回路的无归一化学习框架 DeepEISNN，通过 E-I Init 和 E-I Prop 两项技术实现深度 SNN 的稳定端到端训练，兼顾性能与生物合理性。

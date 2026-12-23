@@ -12,13 +12,17 @@ tags:
   - "布局优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GardenDesigner: Encoding Aesthetic Principles into Jiangnan Garden Construction via a Chain of Agents
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.01777](https://arxiv.org/abs/2604.01777)  
 **代码**: [https://github.com/monad-cube/GardenDesigner](https://github.com/monad-cube/GardenDesigner)  
 **领域**: 场景生成 / 文化遗产  
-**关键词**: 江南园林, 链式智能体, 程序化建模, 美学约束, 布局优化
+**关键词**: 江南园林, 链式智能体, 程序化建模, 美学约束, 布局优化  
+**网页版**: [https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/](https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/)  
 
 ## 一句话总结
 提出 GardenDesigner 框架，通过链式智能体（地形分布→道路生成→资产选择→布局优化）将江南园林的美学原则编码为可计算的约束，结合专家标注的 GardenVerse 数据集，实现非专业用户通过文本输入在一分钟内自动构建符合美学规范的江南园林。

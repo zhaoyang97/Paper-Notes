@@ -13,13 +13,17 @@ tags:
   - "文档篡改"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForensicHub: A Unified Benchmark & Codebase for All-Domain Fake Image Detection and Localization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11003](https://arxiv.org/abs/2505.11003)  
 **代码**: [GitHub](https://github.com/scu-zjz/ForensicHub)  
 **领域**: 安全  
-**关键词**: 图像伪造检测, 统一基准, Deepfake, AIGC检测, 文档篡改
+**关键词**: 图像伪造检测, 统一基准, Deepfake, AIGC检测, 文档篡改  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/](https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/)  
 
 ## 一句话总结
 ForensicHub 提出首个统一所有域（Deepfake/IMDL/AIGC/文档篡改）的假图检测与定位基准平台，包含 4 个任务、23 个数据集、42 个模型、6 个骨干网络和 11 个 GPU 加速评估指标，通过模块化架构和适配器设计打破领域孤岛，并进行了 16 种跨域评估得出 8 条关键洞察。

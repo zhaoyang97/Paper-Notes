@@ -13,13 +13,17 @@ tags:
   - "模型合并"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAVE: A VLM Vision Encoder for Document Understanding and Web Agents
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kgk0NqjsoW](https://openreview.net/forum?id=kgk0NqjsoW)  
 **代码**: https://github.com/Brandon3964/DAVE  
 **领域**: 多模态VLM  
-**关键词**: 视觉编码器, 文档理解, Web Agent, 自监督预训练, 模型合并
+**关键词**: 视觉编码器, 文档理解, Web Agent, 自监督预训练, 模型合并  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/](https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/)  
 
 ## 一句话总结
 DAVE 针对文档/网页图像专门训练了一个 VLM 视觉编码器：先用改造过的像素级 MAE 在 2000 万无标注文档/网页图上做自监督，再用少量高质量数据做自回归监督预训练，并通过"多解码器权重合并 + 与 SigLIP2 集成"两招让编码器既懂结构空间又不丢通用语义，在文档识别、Web 定位和 Mind2Web Agent 任务上平均超过 SigLIP2 约 10.5% / 5%。

@@ -13,13 +13,17 @@ tags:
   - "奖励设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ID-Crafter: VLM-Grounded Online RL for Compositional Multi-Subject Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_ID-Crafter_VLM-Grounded_Online_RL_for_Compositional_Multi-Subject_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://angericky.github.io/ID-Crafter)  
 **领域**: 视频生成 / 多主体定制 / 在线强化学习  
-**关键词**: 多主体视频生成、身份保持、VLM 语义引导、Flow-GRPO、奖励设计
+**关键词**: 多主体视频生成、身份保持、VLM 语义引导、Flow-GRPO、奖励设计  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/](https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/)  
 
 ## 一句话总结
 ID-Crafter 把"分层身份保持注意力 + VLM 语义引导 + 在线 RL 后训练"拼成一个统一框架，专门解决多主体视频生成里"既要每个主体不串脸、又要画面动起来还自然"这对天生矛盾，在开源多主体 S2V benchmark 上把 FaceSim 等指标刷到新 SOTA。

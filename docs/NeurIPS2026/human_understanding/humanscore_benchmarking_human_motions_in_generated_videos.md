@@ -12,6 +12,9 @@ tags:
   - "运动学与动力学分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanScore: Benchmarking Human Motions in Generated Videos
 
 **会议**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=YGSNuUj5dh](https://openreview.net/forum?id=YGSNuUj5dh)  
 **论文**: [https://cs.stanford.edu/~xtiange/projects/humanscore/](https://cs.stanford.edu/~xtiange/projects/humanscore/)  
 **领域**: 人体理解  
-**关键词**: 人体运动评测、生物力学合理性、AI 生成视频评测、运动学与动力学分析
+**关键词**: 人体运动评测、生物力学合理性、AI 生成视频评测、运动学与动力学分析  
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/](https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/)  
 
 ## 一句话总结
 本文提出了首个面向 AI 生成视频中人体运动生物力学合理性的系统化评测基准 HumanScore，基于解剖学、运动学和动力学三层架构定义了六项可解释定量指标，在 102 个标准化动作提示上评测了 13 个主流视频生成模型，揭示了当前视频生成模型在像素级视觉逼真度与真实人体生物力学规律之间的显著差距。

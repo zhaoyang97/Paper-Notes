@@ -13,13 +13,17 @@ tags:
   - "时序分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks
 
 **会议**: ICCV 2025  
 **arXiv**: [2411.19325](https://arxiv.org/abs/2411.19325)  
 **代码**: [https://github.com/The-AI-Alliance/GEO-Bench-VLM](https://github.com/The-AI-Alliance/GEO-Bench-VLM)  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型, 地理空间, 遥感基准, 多模态评估, 时序分析
+**关键词**: 视觉语言模型, 地理空间, 遥感基准, 多模态评估, 时序分析  
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/](https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/)  
 
 ## 一句话总结
 

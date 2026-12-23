@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierEdit: Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HierEdit_Region-Aware_Hierarchical_Diffusion_for_Efficient_High-Resolution_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认（论文提供 Project Page）  
 **领域**: 扩散模型 / 图像编辑  
-**关键词**: 高分辨率编辑, 局部窗口注意力, 层级扩散, 低分辨率代理, 推理加速
+**关键词**: 高分辨率编辑, 局部窗口注意力, 层级扩散, 低分辨率代理, 推理加速  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/](https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/)  
 
 ## 一句话总结
 HierEdit 用"低分辨率先编辑、再把改动搬回高分辨率"的层级思路，只对被编辑的局部窗口做稀疏注意力，从而在 **不需要任何 4K 训练数据** 的情况下实现 4K 局部编辑，并在 1K 分辨率上比现有方法快 6 倍以上。

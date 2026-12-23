@@ -13,13 +13,17 @@ tags:
   - "Stack Theory"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time, Identity and Consciousness in Language Model Agents
 
 **会议**: AAAI 2026 Spring Symposium  
 **arXiv**: [2603.09043](https://arxiv.org/abs/2603.09043)  
 **代码**: 有  
 **领域**: LLM Agent / AI安全  
-**关键词**: 机器意识, 身份评估, 语言模型智能体, 时间一致性, Stack Theory
+**关键词**: 机器意识, 身份评估, 语言模型智能体, 时间一致性, Stack Theory  
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/](https://papernotes.org/AAAI2026/llm_agent/time_identity_and_consciousness_in_language_model_agents/)  
 
 ## 一句话总结
 本文将Stack Theory的时间间隙概念应用于LLM智能体评估，提出区分"说得像一个稳定自我"和"组织得像一个稳定自我"的保守评估工具包，通过持久性得分和身份形态空间揭示不同scaffold结构的身份trade-off。

@@ -13,13 +13,17 @@ tags:
   - "光度立体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Field-Based 3D Surface Reconstruction of Microstructures from Multi-Detector Signals in Scanning Electron Microscopy
 
 **会议**: CVPR 2026  
 **arXiv**: [2508.04728](https://arxiv.org/abs/2508.04728)  
 **代码**: [https://github.com/zju3dv/NFH-SEM](https://github.com/zju3dv/NFH-SEM)  
 **领域**: 重建与渲染  
-**关键词**: 扫描电子显微镜, 3D重建, 神经场, 微观结构, 光度立体
+**关键词**: 扫描电子显微镜, 3D重建, 神经场, 微观结构, 光度立体  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/)  
 
 ## 一句话总结
 本文提出 NFH-SEM，一个基于神经场的混合框架，通过将 SEM 电子散射物理模型嵌入神经场优化过程，从多视角多检测器 SEM 图像重建高保真的微观结构 3D 表面，实现了自标定、抗阴影的纳米级精度重建（478nm 层叠特征、782nm 花粉纹理、1.559μm 断裂台阶）。

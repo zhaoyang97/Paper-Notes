@@ -13,13 +13,17 @@ tags:
   - "游戏资产"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldGen: From Text to Traversable and Interactive 3D Worlds
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_WorldGen_From_Text_to_Traversable_and_Interactive_3D_Worlds_CVPR_2026_paper.html)  
 **代码**: 待确认（Reality Labs, Meta）  
 **领域**: 3D生成与编辑  
-**关键词**: 文本到3D世界、可导航场景、navmesh 条件生成、组合式3D重建、游戏资产
+**关键词**: 文本到3D世界、可导航场景、navmesh 条件生成、组合式3D重建、游戏资产  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/](https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/)  
 
 ## 一句话总结
 WorldGen 把"文本 → 一整个可行走、可编辑的 3D 世界"拆成「程序化布局 → navmesh 条件整体重建 → 场景分解 → 逐物体增强」四阶段流水线，用 LLM 驱动的程序化生成器先锁死可通行结构，再借图像生成器与 image-to-3D 先验补全外观与细节，约 5 分钟产出一个可直接塞进游戏引擎、角色能爬能跳的 50×50 米场景。

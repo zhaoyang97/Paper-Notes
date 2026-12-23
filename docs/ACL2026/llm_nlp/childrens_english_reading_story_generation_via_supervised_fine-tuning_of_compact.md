@@ -13,13 +13,17 @@ tags:
   - "QLoRA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Children's English Reading Story Generation via Supervised Fine-Tuning of Compact LLMs with Controllable Difficulty and Safety
 
 **会议**: ACL 2026  
 **arXiv**: [2605.13709](https://arxiv.org/abs/2605.13709)  
 **代码**: 无（数据基于 UFLI K–2 课程 + GPT-4o/Llama-3.3 生成）  
 **领域**: LLM 其他  
-**关键词**: 儿童阅读、可控难度、紧凑 LLM、Rewarded SFT、QLoRA
+**关键词**: 儿童阅读、可控难度、紧凑 LLM、Rewarded SFT、QLoRA  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/](https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/)  
 
 ## 一句话总结
 作者用 UFLI K–2 英语阅读课程对应的 2,580 篇 GPT-4o / Llama-3.3-70B 生成故事，对三个 8B 模型（Llama 3 / Granite 3.3 / Apertus）做 4 种 SFT 设计（baseline / Good Stories / Rewarded SFT / 模拟儿童读音错误），证明 **小模型 + 合适 SFT 策略** 可在 Spache 可读性、句法复杂度、毒性等 K-2 关键指标上**超过 zero-shot GPT-4o 与 Llama-3.3-70B**，其中 Rewarded SFT 最稳定、几乎无幻觉。

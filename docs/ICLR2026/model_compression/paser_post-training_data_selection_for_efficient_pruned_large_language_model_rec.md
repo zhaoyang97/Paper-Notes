@@ -13,13 +13,17 @@ tags:
   - "能力退化感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PASER: Post-Training Data Selection for Efficient Pruned Large Language Model Recovery
 
 **会议**: ICLR 2026  
 **arXiv**: [2502.12594](https://arxiv.org/abs/2502.12594)  
 **代码**: 有  
 **领域**: 模型压缩 / LLM效率  
-**关键词**: LLM剪枝, 数据选择, 后训练恢复, 流形学习, 能力退化感知
+**关键词**: LLM剪枝, 数据选择, 后训练恢复, 流形学习, 能力退化感知  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/](https://papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/)  
 
 ## 一句话总结
 提出PASER，一种针对剪枝LLM恢复的后训练数据选择方法，通过流形学习+谱聚类识别能力相关指令集，按能力退化程度自适应分配数据预算，仅用4%-20%原始数据即可显著超越全量数据恢复效果。

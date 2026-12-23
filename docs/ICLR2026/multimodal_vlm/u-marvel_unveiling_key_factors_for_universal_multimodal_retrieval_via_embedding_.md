@@ -13,13 +13,17 @@ tags:
   - "重排蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-MARVEL: Unveiling Key Factors for Universal Multimodal Retrieval via Embedding Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2507.14902](https://arxiv.org/abs/2507.14902)  
 **代码**: [GitHub](https://github.com/chaxjli/U-MARVEL)  
 **领域**: 多模态VLM  
-**关键词**: 通用多模态检索, MLLM嵌入学习, 对比学习, 渐进训练, 重排蒸馏
+**关键词**: 通用多模态检索, MLLM嵌入学习, 对比学习, 渐进训练, 重排蒸馏  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/](https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/)  
 
 ## 一句话总结
 

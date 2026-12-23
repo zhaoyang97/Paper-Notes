@@ -13,6 +13,9 @@ tags:
   - "具身智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=tWNWfy455E](https://openreview.net/forum?id=tWNWfy455E)  
 **代码**: [https://world-action-verifier.github.io](https://world-action-verifier.github.io)  
 **领域**: 机器人/具身智能  
-**关键词**: 世界模型, 逆向动力学, 自我改进, 主动探索, 具身智能
+**关键词**: 世界模型, 逆向动力学, 自我改进, 主动探索, 具身智能  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/](https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/)  
 
 ## 一句话总结
 针对世界模型在稀缺带动作数据下泛化差与动作执行幻觉问题，本文提出基于前向-逆向不对称性的世界动作验证器（WAV），通过海量无动作视频子目标生成与稀疏逆向动力学闭环，实现无需昂贵人工交互的高效自我改进。

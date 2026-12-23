@@ -13,13 +13,17 @@ tags:
   - "语义聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Performance-Guided Evaluation Data Selection for Effective Prompt Optimization
 
 **会议**: ACL 2025  
 **arXiv**: [2505.10736](https://arxiv.org/abs/2505.10736)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: 提示优化, 核心集选择, 评估数据选取, 实时模型性能, 语义聚类
+**关键词**: 提示优化, 核心集选择, 评估数据选取, 实时模型性能, 语义聚类  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/](https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/)  
 
 ## 一句话总结
 

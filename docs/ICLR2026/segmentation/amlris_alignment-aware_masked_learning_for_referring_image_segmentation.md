@@ -12,6 +12,9 @@ tags:
   - "跨模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMLRIS: Alignment-aware Masked Learning for Referring Image Segmentation
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/pipashu1/AMLRIS)  
 **领域**: 图像分割  
 **关键词**: referring image segmentation, vision-language alignment, masked learning, cross-modal similarity  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/](https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/)  
 
 ## 一句话总结
 提出对齐感知遮蔽学习(AML)策略，通过量化视觉-语言 patch 级对齐度并过滤低对齐像素，让 RIS 模型在训练时聚焦可靠区域，无需架构改动即在 RefCOCO 全部 8 个 split 上达到 SOTA。

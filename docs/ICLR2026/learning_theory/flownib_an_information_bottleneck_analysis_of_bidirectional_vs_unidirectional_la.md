@@ -16,6 +16,9 @@ tags:
   - "有效维度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: [https://github.com/Kowsher/BidiVsUniLM](https://github.com/Kowsher/BidiVsUniLM)  
 **领域**: 学习理论 / 信息瓶颈 / 语言模型表征分析  
 **关键词**: Information Bottleneck, Mutual Information, MINE, 双向 vs 单向, 表征质量, 有效维度  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/](https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/)  
 
 ## 一句话总结
 本文用信息瓶颈视角解释「为什么双向语言模型比单向模型更懂上下文」——双向层在输入和标签两侧都保留更多互信息，并提出轻量级后验框架 FlowNIB 把两条互信息估计放到同一条优化轨迹上，使逐层、跨模型的互信息可比，从而实证验证这一理论判断。

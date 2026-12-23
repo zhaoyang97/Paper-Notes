@@ -13,13 +13,17 @@ tags:
   - "光谱正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Generative Diffusion Model for Task-Oriented Infrared Imaging
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Taming_Generative_Diffusion_Model_for_Task-Oriented_Infrared_Imaging_CVPR_2026_paper.html)  
 **代码**: https://github.com/csmty/InfraredIR  
 **领域**: 扩散模型 / 红外图像恢复  
-**关键词**: 红外成像, 单步扩散, 时间步估计, 任务感知LoRA, 光谱正则
+**关键词**: 红外成像, 单步扩散, 时间步估计, 任务感知LoRA, 光谱正则  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/](https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/)  
 
 ## 一句话总结
 把红外图像恢复重写成「单步扩散」——用一个轻量预测器把退化输入对齐到扩散轨迹上的最优时间步 $\hat t$，再配上波域光谱正则保住热辐射特性、任务感知低秩适配让一套模型靠优化几百维 prompt 就能切换到检测/分割等下游任务，在恢复质量、语义保持和效率上同时超过现有方法。

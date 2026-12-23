@@ -13,13 +13,17 @@ tags:
   - "merger tree"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CosmoBench: A Multiscale, Multiview, Multitask Cosmology Benchmark for Geometric Deep Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.03707](https://arxiv.org/abs/2507.03707)  
 **代码**: [GitHub](https://github.com/TeresaHuang/CosmoBench)  
 **领域**: 物理/科学计算  
-**关键词**: geometric deep learning, cosmology benchmark, point cloud, graph neural network, merger tree
+**关键词**: geometric deep learning, cosmology benchmark, point cloud, graph neural network, merger tree  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/](https://papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/)  
 
 ## 一句话总结
 

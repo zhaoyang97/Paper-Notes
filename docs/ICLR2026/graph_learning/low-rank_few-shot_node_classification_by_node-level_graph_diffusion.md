@@ -12,6 +12,9 @@ tags:
   - "Transductive Classifier"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Few-Shot Node Classification by Node-Level Graph Diffusion
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://github.com/Statistical-Deep-Learning/LR-FGDM](https://github.com/Statistical-Deep-Learning/LR-FGDM)  
 **领域**: 图学习 / 少样本节点分类 / 图扩散生成  
 **关键词**: Few-Shot Node Classification, Graph Diffusion Model, Latent Diffusion, Low-Rank Regularization, Transductive Classifier  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/](https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/)  
 
 ## 一句话总结
 用一个节点级图扩散模型 FGDM 合成"以假乱真"的支持集节点与它们的连边来扩充 few-shot 任务，再配上一个由低频特性（LFP）启发、有泛化界保证的低秩转导分类器来抵抗扩散噪声，把少样本节点分类做到了 SOTA。

@@ -13,6 +13,9 @@ tags:
   - "选择性聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSDR: Federated Self-Distillation with Rectification
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 联邦微调 / 自蒸馏  
 **关键词**: 联邦学习, LLM 指令微调, 自蒸馏, 双流 LoRA, 选择性聚合  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/](https://papernotes.org/ICML2026/model_compression/fedsdr_federated_self-distillation_with_rectification/)  
 
 ## 一句话总结
 针对联邦 LLM 微调中客户端数据分布异质带来的"权重漂移"，本文先用模型自身把原始指令重写到"模型可理解空间"做数据级对齐（FedSD），再用 LoRA-S/LoRA-R 双流结构分别吸收风格噪声和锚定事实正确性、并只聚合 LoRA-R，把对齐与忠实解耦，从而在多种 Non-IID 设置下取得 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "长程稀疏奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RD-HRL: Generating Reliable Sub-Goals for Long-Horizon Sparse-Reward Tasks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5E5sd3TWGD](https://openreview.net/forum?id=5E5sd3TWGD)  
 **代码**: https://github.com/Looomo/RD-HRL-public  
 **领域**: 强化学习 / 分层强化学习 / 离线RL  
-**关键词**: 分层强化学习, 子目标规划, 离线目标条件RL, 价值泛化误差, 长程稀疏奖励
+**关键词**: 分层强化学习, 子目标规划, 离线目标条件RL, 价值泛化误差, 长程稀疏奖励  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/](https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/)  
 
 ## 一句话总结
 针对离线分层强化学习里"高层策略靠带泛化噪声的价值函数挑子目标、结果选错"的痛点，本文提出 RD-HRL，先从离线数据里抽出连接多条轨迹的"过渡区域"作为可靠决策空间，再让一个 TI 模块在这些区域里选出**决策级目标**交给高层策略，从而把子目标选择和跨轨迹价值估计解耦，在 antmaze、Kitchen、CALVIN 等 9 个长程稀疏奖励基准上 8 个达到 top-3%。

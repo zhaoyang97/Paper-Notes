@@ -13,13 +13,17 @@ tags:
   - "领域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IT³: Idempotent Test-Time Training
 
 **会议**: ICML 2025  
 **arXiv**: [2410.04201](https://arxiv.org/abs/2410.04201)  
 **代码**: 无  
 **领域**: 分割 / 测试时训练  
-**关键词**: 测试时训练, 幂等性, 分布外泛化, 自监督适应, 领域自适应
+**关键词**: 测试时训练, 幂等性, 分布外泛化, 自监督适应, 领域自适应  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/](https://papernotes.org/ICML2025/segmentation/it3_idempotent_test-time_training/)  
 
 ## 一句话总结
 提出 IT³，一种基于幂等性（idempotence）的通用测试时训练方法，通过最小化网络递归调用间的偏差来适应分布外样本，无需领域特定的辅助任务，适用于任意任务和架构。

@@ -13,6 +13,9 @@ tags:
   - "正确检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Hopfield Network: Rethinking Similarities in Associative Memory
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://anonymous.4open.science/r/Adaptive-Hopfield-Network-C137/  
 **领域**: 学习理论 / 关联记忆 / Hopfield 网络  
 **关键词**: 关联记忆、Hopfield 网络、自适应相似度、变体分布、正确检索  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/](https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/)  
 
 ## 一句话总结
 这篇论文把关联记忆检索从“离某个存储模式足够近”重新定义为“找到最可能生成当前查询的记忆来源”，并用可学习的 similarity footprint 构造自适应 Hopfield 网络 A-Hop，在混合噪声、遮挡、偏置和多类分类任务上显著优于固定相似度的 Hopfield 变体。

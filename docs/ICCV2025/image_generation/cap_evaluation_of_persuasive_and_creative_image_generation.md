@@ -13,13 +13,17 @@ tags:
   - "隐式消息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAP: Evaluation of Persuasive and Creative Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.10426](https://arxiv.org/abs/2412.10426)  
 **代码**: [https://aysanaghazadeh.github.io/CAP/](https://aysanaghazadeh.github.io/CAP/)  
 **领域**: Image Generation  
-**关键词**: 广告图像生成, 创意评估, 说服力评估, 文本-图像对齐, 隐式消息
+**关键词**: 广告图像生成, 创意评估, 说服力评估, 文本-图像对齐, 隐式消息  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/](https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/)  
 
 ## 一句话总结
 针对广告图像生成任务，提出三个新评估指标（创意性、对齐度、说服力），并用LLM扩展隐式消息为显式视觉描述来改善T2I模型的广告生成效果，在人类标注一致性上显著优于CLIPScore等基线指标。

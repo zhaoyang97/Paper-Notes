@@ -13,13 +13,17 @@ tags:
   - "错误分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Evaluation of Infrared Small Target Detection
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16888](https://arxiv.org/abs/2509.16888)  
 **代码**: [GitHub](https://github.com/lartpang/PyIRSTDMetrics)  
 **领域**: 红外小目标检测 / 评估方法论  
-**关键词**: 红外小目标检测, 评估指标, 跨数据集评估, 层次化IoU, 错误分析
+**关键词**: 红外小目标检测, 评估指标, 跨数据集评估, 层次化IoU, 错误分析  
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/](https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/)  
 
 ## 一句话总结
 

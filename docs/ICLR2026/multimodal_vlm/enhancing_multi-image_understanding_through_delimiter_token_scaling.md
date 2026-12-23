@@ -13,13 +13,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multi-Image Understanding through Delimiter Token Scaling
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01984](https://arxiv.org/abs/2602.01984)  
 **代码**: [GitHub](https://github.com/MYMY-young/DelimScaling)  
 **领域**: Multimodal / VLM  
-**关键词**: 多图理解, 大型视觉语言模型, 分隔符token, 跨图信息泄漏, 注意力机制
+**关键词**: 多图理解, 大型视觉语言模型, 分隔符token, 跨图信息泄漏, 注意力机制  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/)  
 
 ## 一句话总结
 通过对视觉语言模型中图像分隔符token的隐藏状态进行缩放，增强图像间的信息隔离能力，在不增加任何训练或推理成本的前提下，在多图理解（Mantis/MuirBench/MIRB/QBench2）和多文档/多表格理解（TQABench/MultiNews/WCEP-10）基准上均获得性能提升。

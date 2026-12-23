@@ -13,13 +13,17 @@ tags:
   - "几何保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RCPU: Rotation-Constrained Error Compensation for Structured Pruning of Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t6xiPRvynD](https://openreview.net/forum?id=t6xiPRvynD)  
 **代码**: https://github.com/harutaro/rcpu  
 **领域**: 模型压缩  
-**关键词**: 结构化剪枝, 误差补偿, 正交 Procrustes, 旋转约束, 几何保持
+**关键词**: 结构化剪枝, 误差补偿, 正交 Procrustes, 旋转约束, 几何保持  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/](https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/)  
 
 ## 一句话总结
 RCPU 在结构化列剪枝之后，用一个"旋转约束"的闭式参数更新（正交 Procrustes 问题）把剪枝后子空间重新对齐到原始输出，从而在只有少量校准数据时既补偿误差又不破坏预训练表示的几何结构；配合一个考虑输入方差的列重要性打分，在 Llama-7B / Llama-2-13B 上的困惑度和下游任务准确率都稳定优于 WANDA-sp、FLAP 等基线。

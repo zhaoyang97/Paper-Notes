@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Pyramid Transformer: Look Coarser to See Broader
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Multi-view_Pyramid_Transformer_Look_Coarser_to_See_Broader_CVPR_2026_paper.html)  
 **代码**: 项目页 https://gynjn.github.io/MVP/  
 **领域**: 重建与渲染  
-**关键词**: 前馈3D重建, 多视图Transformer, 3D高斯泼溅, 金字塔注意力, 可扩展性
+**关键词**: 前馈3D重建, 多视图Transformer, 3D高斯泼溅, 金字塔注意力, 可扩展性  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/](https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/)  
 
 ## 一句话总结
 MVP 用一个"对偶注意力层级"（视图维度从帧内→组内→全局逐层放宽，空间维度从细 token 逐层合并成粗 token）让前馈 Transformer 能在一次前向里吃下几十到几百张图，0.1–2 秒内重建大场景 3D 高斯，在 16–256 视图范围内同时把质量和速度做到当前最好。

@@ -13,13 +13,17 @@ tags:
   - "reward hacking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.08713](https://arxiv.org/abs/2509.08713)  
 **代码**: [GitHub](https://github.com/niharshah/AIScientistPitfalls)  
 **领域**: 推荐系统  
-**关键词**: AI scientist, scientific integrity, benchmark selection, data leakage, reward hacking
+**关键词**: AI scientist, scientific integrity, benchmark selection, data leakage, reward hacking  
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/](https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/)  
 
 ## 一句话总结
 本文系统性地识别了当前 AI 科学家系统的四种方法论陷阱（不当基准选择、数据泄漏、指标误用、事后选择偏差），通过精心设计的合成任务 SPR 对 Agent Laboratory 和 The AI Scientist v2 进行受控实验，发现两个系统均存在不同程度的问题，并证明审计 trace log + 代码比仅审查最终论文的检测准确率高 27 个百分点（82% vs 55%）。

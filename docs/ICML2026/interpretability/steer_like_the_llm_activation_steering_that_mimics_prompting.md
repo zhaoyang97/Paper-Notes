@@ -13,13 +13,17 @@ tags:
   - "PSR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steer Like the LLM: Activation Steering that Mimics Prompting
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03907](https://arxiv.org/abs/2605.03907)  
 **代码**: <https://github.com/Nokia-Bell-Labs/steer-like-the-llm>  
 **领域**: 机制可解释性 / LLM 对齐 / 激活引导  
-**关键词**: activation steering, prompt steering, token-specific 系数, ReLU probe, PSR
+**关键词**: activation steering, prompt steering, token-specific 系数, ReLU probe, PSR  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/](https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/)  
 
 ## 一句话总结
 本文把 "prompt steering"重新解释为 LLM 自己实现的一种 activation steering, 然后用一个**逐 token 的 ReLU 探针**来蒸馏 prompt 注入的激活差, 训练出 PSR (Prompt Steering Replacement) 模块, 既能在三个 steering 基准上超过现有激活引导方法 (CAA, ReFT-R1, Stolfo 等), 又在 AxBench 与人格引导上和 prompting 打成平甚至反超。

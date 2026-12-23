@@ -13,13 +13,17 @@ tags:
   - "jailbreaking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Anisotropy: Turning Massive Activations into Interpretable Control Knobs for Large Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2603.00029](https://arxiv.org/abs/2603.00029)  
 **代码**: https://github.com/nyancat0222/dimension-analyzer  
 **领域**: 解释性 / 激活 steering  
-**关键词**: anisotropy, massive activations, domain-critical dimensions, activation steering, jailbreaking
+**关键词**: anisotropy, massive activations, domain-critical dimensions, activation steering, jailbreaking  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/](https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/)  
 
 ## 一句话总结
 本文把 LLM 中常被视为异常值的 massive activations 重新解释为可解释的领域关键维度，用无需训练的激活幅值准则识别这些维度，并只在这些维度上做 activation steering，从而在领域适配和 jailbreak 场景中比全维度 steering 更有效。

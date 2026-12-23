@@ -14,6 +14,9 @@ tags:
   - "Lean 4"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mathesis: Towards Formal Theorem Proving from Natural Languages
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Huawei-AI4Math/Mathesis](https://github.com/Huawei-AI4Math/Mathesis)  
 **领域**: LLM 推理 / 自动形式化 / 形式化定理证明  
 **关键词**: autoformalization, formal theorem proving, reinforcement learning, GRPO, semantic evaluation, Lean 4  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/](https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/)  
 
 ## 一句话总结
 Mathesis 第一次系统地打通「自然语言数学题 → 形式化语句 → 机器可验证证明」整条链路，核心是用在线强化学习（GRPO + 分层偏好优化 HPO）训练出的 autoformalizer，再配上能给出连续语义分的 LeanScorer 评估框架与高难度 Gaokao-Formal 基准。

@@ -13,13 +13,17 @@ tags:
   - "声音事件定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OWL: Geometry-Aware Spatial Reasoning for Audio Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zPv46YKv3w](https://openreview.net/forum?id=zPv46YKv3w)  
 **代码**: https://github.com/BASHLab/OWL  
 **领域**: 音频语音 / 音频大模型 / 空间推理  
-**关键词**: 双耳音频, 空间推理, 几何感知编码器, 思维链, 声音事件定位
+**关键词**: 双耳音频, 空间推理, 几何感知编码器, 思维链, 声音事件定位  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/](https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/)  
 
 ## 一句话总结
 本文提出几何感知的双耳音频编码器 SAGE 和空间音频大模型 OWL：训练时借助房间脉冲响应（RIR）和全景深度图把声学特征对齐到 3D 几何，推理时只用音频，再配合"空间锚定的思维链 + 课程学习"实现钟点级方位估计与可解释的多步空间推理，在 DoA 误差和空间问答上大幅超过 BAT。

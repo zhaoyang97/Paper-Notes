@@ -13,6 +13,9 @@ tags:
   - "有限精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Many Different Outputs Can a Transformer Generate?
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/mario-michelessa/transformers_accessibility (有)  
 **领域**: LLM / NLP 理论分析  
 **关键词**: 可达序列, packing number, 嵌入空间几何, copying / cramming, 有限精度  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/](https://papernotes.org/ICML2026/llm_nlp/how_many_different_outputs_can_a_transformer_generate/)  
 
 ## 一句话总结
 本文从"有限精度 + 有界嵌入支撑"两个最基本的架构事实出发，证明任意 transformer 只能生成有限条"可达序列"，给出可达序列长度随 prompt 长度线性增长、超过阈值后比例以 $1/|V|^n$ 指数衰减的紧上界，并用 cramming 与 copying 实验在 Pythia/Qwen/Llama/Gemma 上验证理论斜率与实测仅差 5–10 倍。

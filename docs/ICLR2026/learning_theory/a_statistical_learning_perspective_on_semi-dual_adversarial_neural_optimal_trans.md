@@ -14,13 +14,17 @@ tags:
   - "半对偶"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Statistical Learning Perspective on Semi-dual Adversarial Neural Optimal Transport Solvers
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FJTdyG8jeJ](https://openreview.net/forum?id=FJTdyG8jeJ)  
 **代码**: https://github.com/milenagazdieva/StatOT (有)  
 **领域**: 学习理论 / 最优传输 / 生成模型  
-**关键词**: 最优传输, minimax 求解器, 泛化误差, Rademacher 复杂度, 半对偶
+**关键词**: 最优传输, minimax 求解器, 泛化误差, Rademacher 复杂度, 半对偶  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/](https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/)  
 
 ## 一句话总结
 这篇论文给"用神经网络对抗式 minimax 求解二次最优传输映射"的一类生成式方法补上了缺失的统计学习理论：证明学到的传输映射与真实 OT 映射之间的泛化误差，可被分解为估计误差 + 逼近误差，且估计误差只由网络函数类的 Rademacher 复杂度控制、逼近误差可通过选合适的网络任意小，从而首次给出 $O(1/\sqrt{N})$ 量级的收敛保证。

@@ -13,13 +13,17 @@ tags:
   - "格基约化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Preference Poisoning Attack on Offline RLHF
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02495](https://arxiv.org/abs/2605.02495)  
 **代码**: 无  
 **领域**: LLM安全 / 偏好投毒 / 对齐RLHF  
-**关键词**: 偏好投毒, DPO, 标签翻转, 稀疏恢复, 格基约化
+**关键词**: 偏好投毒, DPO, 标签翻转, 稀疏恢复, 格基约化  
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/](https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/)  
 
 ## 一句话总结
 针对 log-linear DPO 提出"翻一条偏好标签 = 给损失梯度加一个与策略参数无关的固定向量"的关键观察，把目标投毒攻击归约为二值稀疏近似问题，给出基于 LLL 格基约化的 BAL-A 和基于匹配追踪的 BMP-A 两种算法以及可证明的恢复 / 不可能性条件。

@@ -13,13 +13,17 @@ tags:
   - "跨语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STELA: A Linguistics-Aware LLM Watermarking via Syntactic Predictability
 
 **会议**: ACL 2026  
 **arXiv**: [2510.13829](https://arxiv.org/abs/2510.13829)  
 **代码**: https://github.com/Shinwoo-Park/stela_watermark  
 **领域**: LLM 安全 / Watermarking / 可公开验证检测  
-**关键词**: 水印, POS n-gram, 语言不确定度, 可公开验证, 跨语言
+**关键词**: 水印, POS n-gram, 语言不确定度, 可公开验证, 跨语言  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/](https://papernotes.org/ACL2026/llm_safety/a_linguistics-aware_llm_watermarking_via_syntactic_predictability/)  
 
 ## 一句话总结
 STELA 用 POS n-gram 估计的「语言学不确定度」$\lambda(c_t)$ 作为水印强度调制信号，在语法约束高的位置弱化水印（保质量）、在语法自由位置增强水印（提检测力），与 KGW 一样仅靠 POS 分析器即可公开验证，无需访问模型 logits。

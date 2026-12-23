@@ -13,6 +13,9 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://anonymous.4open.science/r/SAC-FLOW  
 **领域**: 强化学习  
 **关键词**: 流策略、Soft Actor-Critic、离策略强化学习、序列建模、机器人操作  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/](https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/)  
 
 ## 一句话总结
 SAC Flow 将 flow-based policy 的多步采样过程视作残差 RNN，并用 GRU/Transformer 式速度网络和噪声增强 rollout 让 SAC 可以端到端稳定训练高表达力的流策略，在连续控制与离线到在线操作任务上取得更高样本效率。

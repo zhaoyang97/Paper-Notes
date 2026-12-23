@@ -13,13 +13,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Multi-Agent Intelligence with Substrate-Centric Coordination
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.16120](https://arxiv.org/abs/2610.16120)  
 **OpenReview**: [https://openreview.net/forum?id=70D4hbURD3](https://openreview.net/forum?id=70D4hbURD3)  
 **领域**: LLM Agent  
-**关键词**: 多智能体系统, 基底中心协同, 引用加权检索, 异步通信, 可扩展性
+**关键词**: 多智能体系统, 基底中心协同, 引用加权检索, 异步通信, 可扩展性  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/](https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/)  
 
 ## 一句话总结
 本文提出以共享基底为中心的异步多智能体协同框架 ScaleMAS，通过带引用关系的消息存储、有界读写操作和基于同行引用的检索排序，在四个智能体基准上以更低推理算力超越主流多智能体基线，并可扩展至 128 个智能体且能容忍成员中途失效。

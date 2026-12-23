@@ -13,13 +13,17 @@ tags:
   - "预训练模型适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tunable Soft Equivariance with Guarantees
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rahman_Tunable_Soft_Equivariance_with_Guarantees_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 表示学习 / 等变性理论  
-**关键词**: 软等变性, 等变误差界, 李代数投影, Schur 分解, 预训练模型适配
+**关键词**: 软等变性, 等变误差界, 李代数投影, Schur 分解, 预训练模型适配  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/](https://papernotes.org/CVPR2026/self_supervised/tunable_soft_equivariance_with_guarantees/)  
 
 ## 一句话总结
 本文提出一个架构无关的"软等变"框架：把任意预训练模型的权重投影到一个由群的李代数表示决定的子空间里，用一个截断阈值 $b$ 连续地调节模型从「完全等变」到「完全不等变」，并给出等变误差的可证明上界；在 ImageNet/分割/轨迹预测上同时提升精度并降低等变误差。

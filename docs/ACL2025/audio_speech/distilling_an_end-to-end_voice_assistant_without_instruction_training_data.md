@@ -13,13 +13,17 @@ tags:
   - "Whisper"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling an End-to-End Voice Assistant Without Instruction Training Data
 
 **会议**: ACL 2025  
 **arXiv**: [2410.02678](https://arxiv.org/abs/2410.02678)  
 **代码**: [github](https://github.com/google-research/google-research/tree/master/DiVA)  
 **领域**: 语音/音频  
-**关键词**: 语音大语言模型, 跨模态蒸馏, 端到端语音助手, 知识迁移, Whisper
+**关键词**: 语音大语言模型, 跨模态蒸馏, 端到端语音助手, 知识迁移, Whisper  
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/](https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/)  
 
 ## 一句话总结
 

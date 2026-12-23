@@ -13,11 +13,15 @@ tags:
   - "推理路径"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Steerable Search for Knowledge Graph Question Answering
 
 **会议**: ACL 2025  
 **领域**: 图学习  
-**关键词**: 知识图谱问答、可控搜索、智能体、图搜索策略、推理路径
+**关键词**: 知识图谱问答、可控搜索、智能体、图搜索策略、推理路径  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/](https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/)  
 
 ## 一句话总结
 本文提出一种基于智能体的可控知识图谱搜索框架，让LLM Agent能够根据问题类型和推理需求动态调整图搜索策略（如搜索深度、方向、剪枝规则），实现对知识图谱问答过程的精细控制。

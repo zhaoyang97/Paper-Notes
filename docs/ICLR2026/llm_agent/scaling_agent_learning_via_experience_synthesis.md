@@ -13,12 +13,16 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Agent Learning via Experience Synthesis
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cf7qpBwttr](https://openreview.net/forum?id=cf7qpBwttr)  
 **领域**: LLM Agent / 强化学习 / 经验合成  
-**关键词**: 经验模型, 合成经验, 课程学习, RL, sim-to-real
+**关键词**: 经验模型, 合成经验, 课程学习, RL, sim-to-real  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/](https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/)  
 
 ## 一句话总结
 DreamGym 用一个"会推理的经验模型"在抽象文本状态空间里合成智能体与环境的交互（状态转移 + 奖励），配合经验回放缓冲区和基于奖励熵的课程任务生成器，让 LLM 智能体几乎不用真实环境 rollout 就能跑 RL，在非 RL-ready 的 WebArena 上比所有 baseline 高 30%+，在 RL-ready 环境用纯合成数据追平 GRPO/PPO。

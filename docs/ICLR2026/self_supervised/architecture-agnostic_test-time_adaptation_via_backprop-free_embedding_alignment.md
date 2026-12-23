@@ -13,13 +13,17 @@ tags:
   - "边缘设备"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Architecture-Agnostic Test-Time Adaptation via Backprop-Free Embedding Alignment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7kLNGaAHaw](https://openreview.net/forum?id=7kLNGaAHaw)  
 **代码**: https://github.com/TheMaXiao/PEA_TTA  
 **领域**: 测试时适应 / 域偏移 / 高效推理  
-**关键词**: 测试时适应, 无反向传播, 协方差对齐, 域偏移, 边缘设备
+**关键词**: 测试时适应, 无反向传播, 协方差对齐, 域偏移, 边缘设备  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/](https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/)  
 
 ## 一句话总结
 PEA 把"域偏移"拆解成嵌入空间里的平移（均值漂移）、缩放（方差漂移）、旋转（协方差漂移）三种几何畸变，然后用一套**无反向传播、与架构无关**的逐层协方差对齐流程，仅靠每个 batch 两次前向就把偏移的中间特征拉回源域分布，在 ImageNet-C / CIFAR-C 上达到 SOTA 精度的同时，内存只占 ~900MB、能直接跑在 Jetson Orin Nano 边缘设备上。

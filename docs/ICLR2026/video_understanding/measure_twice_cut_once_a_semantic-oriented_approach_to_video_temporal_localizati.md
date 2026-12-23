@@ -13,6 +13,9 @@ tags:
   - "query-focused captioning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/pangzss/MeCo](https://github.com/pangzss/MeCo)  
 **领域**: 视频理解 / 视频时序定位 / Video LLM  
 **关键词**: 时序定位, Video LLM, 结构化 token, 对比学习, query-focused captioning  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/](https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/)  
 
 ## 一句话总结
 MeCo 抛弃"让 Video LLM 直接吐出边界时间戳"的主流范式，改用结构化 token + query-focused 字幕 + 对比式 grounding 三个任务，把视频时序定位重新表述成"先理解语义结构、再切割片段"的语义驱动问题，在 9 个任务上稳定超过时间戳生成方法。

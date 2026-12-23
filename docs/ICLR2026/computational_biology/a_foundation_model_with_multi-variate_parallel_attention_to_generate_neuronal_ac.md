@@ -14,6 +14,9 @@ tags:
   - "生成式预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Foundation Model with Multi-Variate Parallel Attention to Generate Neuronal Activity
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/IBM/multi-variate-parallel-transformer](https://github.com/IBM/multi-variate-parallel-transformer)  
 **领域**: 计算神经科学 / 多变量时间序列基础模型  
 **关键词**: iEEG, 脑电基础模型, 多变量注意力, 通道异质性, 癫痫检测, 生成式预训练  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/](https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/)  
 
 ## 一句话总结
 本文提出多变量并行注意力（MVPA），把注意力解耦为内容、时间、通道三路并行分量，从而无视通道数量与排布的差异，并以此构建首个开源、开权重、开数据的颅内脑电（iEEG）基础模型 MVPFormer，在癫痫检测与脑活动解码上达到专家级 SOTA。

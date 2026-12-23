@@ -13,13 +13,17 @@ tags:
   - "自适应调度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smart Replay: Adaptive Scheduling of Memory Rehearsal for Computational Resource-Aware Incremental Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Smart_Replay_Adaptive_Scheduling_of_Memory_Rehearsal_for_Computational_Resource-Aware_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 持续学习 / 增量学习  
-**关键词**: 增量学习, 内存回放, 计算预算, 最优控制, 自适应调度
+**关键词**: 增量学习, 内存回放, 计算预算, 最优控制, 自适应调度  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/](https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/)  
 
 ## 一句话总结
 本文提出"计算资源感知增量学习（CRIL）"这一新设定，并设计 Smart Replay——把每个 mini-batch 里回放样本占比 $\lambda_r$ 当作可调控制量，用最优控制 + 启发式 Q 函数在固定算力预算下逐步动态调度回放比例，在相同算力下比固定回放比的基线精度更高、遗忘更低。

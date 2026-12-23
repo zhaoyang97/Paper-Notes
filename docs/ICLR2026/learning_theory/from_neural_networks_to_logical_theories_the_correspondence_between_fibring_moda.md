@@ -17,6 +17,9 @@ tags:
   - "神经符号 AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Neural Networks to Logical Theories: The Correspondence between Fibring Modal Logics and Fibring Neural Networks
 
 **会议**: ICLR 2026  
@@ -24,6 +27,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 神经符号 AI（逻辑表达力）  
 **关键词**: fibring、模态逻辑、Kripke 模型、GNN、GAT、Transformer encoder、非均匀表达力、神经符号 AI  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/](https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/)  
 
 ## 一句话总结
 本文首次在 fibring 神经网络（把一个网络的预激活喂给一个 fibring 函数去生成另一个网络的权重与输入，再把子网络输出注回母网络）与 fibring 模态逻辑之间建立**精确对应**，并据此把 GNN、GAT、Transformer encoder 统一刻画为 fibred 模态逻辑公式片段，给出三者的**非均匀逻辑表达力**结果。

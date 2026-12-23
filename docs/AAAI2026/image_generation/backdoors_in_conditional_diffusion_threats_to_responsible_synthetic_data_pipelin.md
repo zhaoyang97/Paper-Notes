@@ -14,13 +14,17 @@ tags:
   - "clean fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backdoors in Conditional Diffusion: Threats to Responsible Synthetic Data Pipelines
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.04726](https://arxiv.org/abs/2507.04726)  
 **代码**: 未公开（出于安全考虑，作者仅提供无害化复现脚本）  
 **领域**: 图像生成  
-**关键词**: backdoor attack, ControlNet, diffusion model, data poisoning, supply-chain security, clean fine-tuning
+**关键词**: backdoor attack, ControlNet, diffusion model, data poisoning, supply-chain security, clean fine-tuning  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/](https://papernotes.org/AAAI2026/image_generation/backdoors_in_conditional_diffusion_threats_to_responsible_synthetic_data_pipelin/)  
 
 ## 一句话总结
 

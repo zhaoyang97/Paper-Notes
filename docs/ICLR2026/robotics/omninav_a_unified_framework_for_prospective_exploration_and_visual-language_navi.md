@@ -13,13 +13,17 @@ tags:
   - "前沿探索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zGtTQTD1zu](https://openreview.net/forum?id=zGtTQTD1zu)  
 **代码**: 待确认  
 **领域**: 机器人导航 / 具身智能 / 多模态VLM  
-**关键词**: 具身导航, 视觉语言导航, 快慢双系统, 流匹配策略, 前沿探索
+**关键词**: 具身导航, 视觉语言导航, 快慢双系统, 流匹配策略, 前沿探索  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/](https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/)  
 
 ## 一句话总结
 OmniNav 用一个 VLM 骨干 + 流匹配（flow-matching）策略头的快慢双系统架构，把 instruct-goal、object-goal、point-goal 和前沿探索四类导航任务统一进单一模型：快系统从短时视觉上下文连续预测高精度路点支持 5 Hz 实时控制，慢系统用长时记忆与前沿做带 CoT 的子目标规划，再辅以大规模通用视觉-语言数据联合训练，在 R2R-CE / RxR-CE / HM3D-OVON 等多个 benchmark 上刷到 SOTA 并完成真机部署。

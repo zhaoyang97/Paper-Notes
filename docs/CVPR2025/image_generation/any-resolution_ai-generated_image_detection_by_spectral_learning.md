@@ -13,13 +13,17 @@ tags:
   - "任意分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAI: Any-Resolution AI-Generated Image Detection by Spectral Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.19417](https://arxiv.org/abs/2411.19417)  
 **代码**: [https://mever-team.github.io/spai](https://mever-team.github.io/spai)  
 **领域**: 图像生成  
-**关键词**: 频谱学习, 自监督, 频率重建, OOD检测, 任意分辨率
+**关键词**: 频谱学习, 自监督, 频率重建, OOD检测, 任意分辨率  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/](https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/)  
 
 ## 一句话总结
 提出 SPAI，通过掩码频谱学习（Masked Spectral Learning）建模真实图像的频率分布，引入频谱重建相似度（SRS）和频谱上下文注意力（SCA）检测 AI 生成图像作为分布外样本，在 13 种生成模型上平均 AUC 达 91.0%，比次优方法绝对提升 5.5%，且支持任意分辨率图像检测。

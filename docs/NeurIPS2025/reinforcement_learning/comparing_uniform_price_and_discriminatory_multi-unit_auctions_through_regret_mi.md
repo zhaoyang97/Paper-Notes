@@ -13,13 +13,17 @@ tags:
   - "歧视性拍卖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Uniform Price and Discriminatory Multi-Unit Auctions through Regret Minimization
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19591](https://arxiv.org/abs/2510.19591)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 多物品拍卖, 在线学习, 遗憾最小化, 统一价格拍卖, 歧视性拍卖
+**关键词**: 多物品拍卖, 在线学习, 遗憾最小化, 统一价格拍卖, 歧视性拍卖  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/](https://papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/)  
 
 ## 一句话总结
 

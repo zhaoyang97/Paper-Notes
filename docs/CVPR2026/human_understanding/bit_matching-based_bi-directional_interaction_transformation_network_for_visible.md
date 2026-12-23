@@ -13,13 +13,17 @@ tags:
   - "查询感知打分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIT: Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_BIT_Matching-based_Bi-directional_Interaction_Transformation_Network_for_Visible-Infrared_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xuan266/BIT  
 **领域**: 行人重识别 / 跨模态检索  
-**关键词**: 可见光-红外重识别, 跨模态匹配, 双向交互, 互惠patch挖掘, 查询感知打分
+**关键词**: 可见光-红外重识别, 跨模态匹配, 双向交互, 互惠patch挖掘, 查询感知打分  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/](https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/)  
 
 ## 一句话总结
 针对可见光-红外行人重识别（VI-ReID）中模态鸿沟大、红外样本稀少的问题，BIT 抛弃"把两模态特征对齐到共享空间"的老套路，改用**成对匹配（matching-based）**范式：先用双向交叉交互模块让一对可见-红外图像互相吸收互补信息，再用查询感知打分模块在 patch 级别挖掘可靠的互惠对应关系算出最终相似度，在 SYSU-MM01 / LLCM / RegDB 三个基准上刷到 SOTA。

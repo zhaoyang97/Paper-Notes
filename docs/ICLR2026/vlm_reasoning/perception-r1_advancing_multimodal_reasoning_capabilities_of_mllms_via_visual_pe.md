@@ -13,13 +13,17 @@ tags:
   - "数据高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perception-R1: Advancing Multimodal Reasoning Capabilities of MLLMs via Visual Perception Reward
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KttCXdjj4w](https://openreview.net/forum?id=KttCXdjj4w)  
 **代码**: https://github.com/tongxiao2002/Perception-R1  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 多模态推理, RLVR, 视觉感知奖励, GRPO, 数据高效
+**关键词**: 多模态推理, RLVR, 视觉感知奖励, GRPO, 数据高效  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/](https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/)  
 
 ## 一句话总结
 针对"现有可验证奖励强化学习(RLVR)只奖励答案对错、几乎不改善多模态大模型的视觉感知"这一痛点，本文提出 Perception-R1：从优质 CoT 轨迹里抽取出原子级"视觉标注"作为参考，训练时用一个裁判 LLM 判断模型回答是否如实复述了这些视觉信息，据此给出**视觉感知奖励**，仅用 1,442 条训练数据就在 8 个多模态数学/通用基准上大幅超越用 20 万条数据训练的 Vision-R1。

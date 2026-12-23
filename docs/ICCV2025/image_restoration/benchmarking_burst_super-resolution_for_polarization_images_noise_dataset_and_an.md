@@ -13,13 +13,17 @@ tags:
   - "噪声传播分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Burst Super-Resolution for Polarization Images: Noise Dataset and Analysis
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.18705](https://arxiv.org/abs/2503.18705)  
 **代码**: 无  
 **领域**: 图像复原 / 偏振成像  
-**关键词**: 偏振图像超分辨率, 突发超分辨率, 噪声建模, 偏振数据集, 噪声传播分析
+**关键词**: 偏振图像超分辨率, 突发超分辨率, 噪声建模, 偏振数据集, 噪声传播分析  
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/](https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/)  
 
 ## 一句话总结
 

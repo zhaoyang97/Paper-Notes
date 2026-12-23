@@ -12,13 +12,17 @@ tags:
   - "可扩展性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Multi-View Subspace Clustering with Tensorized Anchor Guidance
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Scalable_Multi-View_Subspace_Clustering_with_Tensorized_Anchor_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/Jiamiao2024/SMVS-TAG  
 **领域**: 多视图子空间聚类 / 大规模无监督聚类  
-**关键词**: 多视图聚类, 锚点学习, 张量 Schatten p-范数, 子空间聚类, 可扩展性
+**关键词**: 多视图聚类, 锚点学习, 张量 Schatten p-范数, 子空间聚类, 可扩展性  
+**网页版**: [https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/](https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/)  
 
 ## 一句话总结
 SMVS-TAG 把各视图学到的锚点拼成一个三阶张量、在频域上施加张量 Schatten p-范数低秩约束，从而在「锚点本身」这一层直接耦合跨视图的一致性与互补性，既提升了锚点质量、又让正则项与样本数 $n$ 无关，在七个数据集上把大规模多视图聚类的 ACC 大幅刷新（部分数据集领先次优方法 30%+）。

@@ -13,13 +13,17 @@ tags:
   - "proactive defense"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoiceCloak: A Multi-Dimensional Defense Framework against Unauthorized Diffusion-based Voice Cloning
 
 **会议**: AAAI2026  
 **arXiv**: [2505.12332](https://arxiv.org/abs/2505.12332)  
 **代码**: [Demo](https://voice-cloak.github.io/VoiceCloak/)  
 **领域**: 图像生成  
-**关键词**: voice cloning defense, adversarial perturbation, diffusion model, speaker identity, proactive defense
+**关键词**: voice cloning defense, adversarial perturbation, diffusion model, speaker identity, proactive defense  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/](https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/)  
 
 ## 一句话总结
 针对 diffusion-based voice cloning 的主动防御框架 VoiceCloak，通过四维度对抗扰动同时实现说话人身份混淆和感知质量退化，在 LibriTTS 上 DSR 达 71.4%，大幅领先所有现有防御方法。

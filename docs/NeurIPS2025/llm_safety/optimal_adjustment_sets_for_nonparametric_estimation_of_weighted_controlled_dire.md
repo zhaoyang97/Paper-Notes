@@ -13,13 +13,17 @@ tags:
   - "fairness"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Adjustment Sets for Nonparametric Estimation of Weighted Controlled Direct Effect
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09871](https://arxiv.org/abs/2506.09871)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: weighted controlled direct effect, causal inference, mediation analysis, optimal adjustment, fairness
+**关键词**: weighted controlled direct effect, causal inference, mediation analysis, optimal adjustment, fairness  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/](https://papernotes.org/NeurIPS2025/llm_safety/optimal_adjustment_sets_for_nonparametric_estimation_of_weighted_controlled_dire/)  
 
 ## 一句话总结
 针对加权控制直接效应（WCDE）建立三项基础理论：唯一可识别性的充要条件、非参数估计的影响函数推导、以及最小化渐近方差的最优协变量调整集刻画。

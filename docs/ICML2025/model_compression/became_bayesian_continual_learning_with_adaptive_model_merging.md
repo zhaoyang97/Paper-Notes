@@ -13,13 +13,17 @@ tags:
   - "稳定性-可塑性平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BECAME: BayEsian Continual Learning with Adaptive Model MErging
 
 **会议**: ICML 2025  
 **arXiv**: [2504.02666](https://arxiv.org/abs/2504.02666)  
 **代码**: [https://github.com/limei0818/BECAME](https://github.com/limei0818/BECAME)  
 **领域**: 持续学习  
-**关键词**: 持续学习, 模型融合, 贝叶斯学习, 梯度投影, 稳定性-可塑性平衡
+**关键词**: 持续学习, 模型融合, 贝叶斯学习, 梯度投影, 稳定性-可塑性平衡  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/](https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/)  
 
 ## 一句话总结
 提出 BECAME——基于贝叶斯持续学习原则重新建模模型融合机制，利用 Laplace 近似推导出最优融合系数的闭式解，结合梯度投影（稳定性）和无约束训练（可塑性）的两阶段框架，在多个持续学习基准上显著超越 SOTA。

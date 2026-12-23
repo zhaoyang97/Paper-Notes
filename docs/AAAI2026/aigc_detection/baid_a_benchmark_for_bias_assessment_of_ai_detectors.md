@@ -13,13 +13,17 @@ tags:
   - "检测器审计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAID: A Benchmark for Bias Assessment of AI Detectors
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.11505](https://arxiv.org/abs/2512.11505)  
 **代码**: 待确认  
 **领域**: AIGC检测 / 公平性  
-**关键词**: AI文本检测, 偏见评估, 公平性基准, 社会语言学, 检测器审计
+**关键词**: AI文本检测, 偏见评估, 公平性基准, 社会语言学, 检测器审计  
+**网页版**: [https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/](https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/)  
 
 ## 一句话总结
 提出 BAID 基准数据集（20.8万样本对，覆盖7类偏见维度、41个子群体），系统评估4个开源 AI 文本检测器在不同人口统计和语言学子群体上的公平性表现，揭示检测器对方言、非正式英语和少数群体文本存在显著的召回率差异。

@@ -12,13 +12,17 @@ tags:
   - "阅读行为建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Spatio-Temporal Point Process for Fine-Grained Modeling of Reading Behavior
 
 **会议**: ACL 2025  
 **arXiv**: [2506.19999](https://arxiv.org/abs/2506.19999)  
 **代码**: [GitHub](https://github.com/rycolab/spatio-temporal-reading)  
 **领域**: 计算心理语言学 / NLP理解  
-**关键词**: 眼动追踪, Hawkes过程, 时空点过程, surprisal theory, 阅读行为建模
+**关键词**: 眼动追踪, Hawkes过程, 时空点过程, surprisal theory, 阅读行为建模  
+**网页版**: [https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/](https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "顶点剥离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant-Factor Local Approximation for Bipartite Densest Subgraph
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.24114](https://arxiv.org/abs/2610.24114)  
 **OpenReview**: [https://openreview.net/forum?id=hPahHuurCE](https://openreview.net/forum?id=hPahHuurCE)  
 **领域**: 图学习  
-**关键词**: 二分图最密子图, 局部图算法, 常数因子近似, 弱-$\ell_p$范数, 顶点剥离
+**关键词**: 二分图最密子图, 局部图算法, 常数因子近似, 弱-$\ell_p$范数, 顶点剥离  
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/](https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/)  
 
 ## 一句话总结
 针对大规模二分图中的局部最密子图发现问题，本文结合非对称顶点剥离与基于弱-$\ell_p$ 范数的 Lovász–Simonovits 前缀扫描，提出了首个近似比完全独立于图最大度数 $\Delta$ 的常数因子局部近似算法，并在 $O_\epsilon(k^{4+\epsilon})$ 次邻接查询内输出 $O_\epsilon(k^{2+\epsilon})$ 规模的高密子图，同时证明输出规模的二次依赖 $k^2$ 在信息论与计算复杂度层面均基本不可避免。

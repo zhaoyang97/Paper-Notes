@@ -13,13 +13,17 @@ tags:
   - "Once-for-All"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POA: Pre-training Once for Models of All Sizes
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.01031](https://arxiv.org/abs/2408.01031)  
 **代码**: [https://github.com/Qichuzyy/POA](https://github.com/Qichuzyy/POA)  
 **领域**: LLM预训练  
-**关键词**: 自监督预训练, 弹性网络, 自蒸馏, 一次训练多尺寸模型, Once-for-All
+**关键词**: 自监督预训练, 弹性网络, 自蒸馏, 一次训练多尺寸模型, Once-for-All  
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)  
 
 ## 一句话总结
 

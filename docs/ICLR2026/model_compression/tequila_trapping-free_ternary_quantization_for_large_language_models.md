@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tequila: Trapping-free Ternary Quantization for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9CZzD5LWdy](https://openreview.net/forum?id=9CZzD5LWdy)  
 **代码**: https://github.com/Tencent/AngelSlim/tree/tequila/TernaryQuant  
 **领域**: 模型压缩  
-**关键词**: 三值量化, 死区陷阱, 动态偏置, 量化感知训练, 边缘部署
+**关键词**: 三值量化, 死区陷阱, 动态偏置, 量化感知训练, 边缘部署  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/](https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/)  
 
 ## 一句话总结
 针对三值量化（权重压到 {-1, 0, +1}）中大量权重被卡在"死区"边界、收不到有效梯度的问题，本文提出 Tequila，把这些"死权重"重新激活成可微的**动态偏置**，让它们既能在前向贡献信号、又能在反向收到直接梯度，几乎零推理开销下把 ARC 上的精度比 SOTA 三值方法提升 >4%，逼近全精度（差距 <1%）并获得 3.0× 推理加速。

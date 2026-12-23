@@ -13,6 +13,9 @@ tags:
   - "RhoFold"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeeRNA: Tertiary Structure-Based RNA Inverse Folding Using Artificial Bee Colony
 
 **会议**: AAAI2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待公开  
 **领域**: 计算生物  
 **关键词**: RNA inverse folding, Artificial Bee Colony, tertiary structure, bio-inspired optimization, RhoFold  
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/](https://papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/)  
 
 ## 一句话总结
 

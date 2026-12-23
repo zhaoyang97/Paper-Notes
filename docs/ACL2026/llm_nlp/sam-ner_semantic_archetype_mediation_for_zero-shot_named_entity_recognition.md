@@ -13,13 +13,17 @@ tags:
   - "实体发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM-NER: Semantic Archetype Mediation for Zero-Shot Named Entity Recognition
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.03706](https://arxiv.org/abs/2605.03706)  
 **代码**: https://github.com/DMIRLAB-Group/SAM-NER  
 **领域**: LLM 其他  
-**关键词**: 零样本 NER、语义原型、跨域迁移、定义校准、实体发现
+**关键词**: 零样本 NER、语义原型、跨域迁移、定义校准、实体发现  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/](https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/)  
 
 ## 一句话总结
 SAM-NER 用“实体发现 → 14 类通用语义原型 → 目标类型定义校准”的三阶段中介框架缓解零样本 NER 的 schema drift，在 CrossNER 上取得 66.3 平均 micro-F1，超过一系列强基线。

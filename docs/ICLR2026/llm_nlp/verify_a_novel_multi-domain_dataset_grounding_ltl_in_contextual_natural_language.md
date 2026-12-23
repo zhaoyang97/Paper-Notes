@@ -13,13 +13,17 @@ tags:
   - "LLM 生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERIFY: A Novel Multi-Domain Dataset Grounding LTL in Contextual Natural Language via Provable Intermediate Logic
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NChBLvOr7I](https://openreview.net/forum?id=NChBLvOr7I)  
 **代码**: https://github.com/sedislab/Verify （数据另发布于 HuggingFace / Kaggle）  
 **领域**: NLP理解 / 语义解析 / 形式化方法  
-**关键词**: 线性时序逻辑, 数据集, 中间表示, 语义解析, LLM 生成
+**关键词**: 线性时序逻辑, 数据集, 中间表示, 语义解析, LLM 生成  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/](https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/)  
 
 ## 一句话总结
 VERIFY 构建了首个大规模（20 万+三元组、13 个领域）的「LTL 公式 — 中间技术语言 ITL — 上下文自然语言」三层对齐数据集，用「枚举 + 模型检测 + 可证明完备的确定性映射 + LLM 生成 + 多级校验」的流水线保证形式正确性与语义保真度，并用 T5/Llama/CodeLlama 等基线揭示出「NL→LTL 方向极难（最佳仅 31.5% 语义等价）」这一核心挑战。

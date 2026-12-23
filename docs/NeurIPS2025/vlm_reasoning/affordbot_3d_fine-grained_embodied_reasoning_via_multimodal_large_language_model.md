@@ -13,13 +13,17 @@ tags:
   - "运动估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffordBot: 3D Fine-grained Embodied Reasoning via Multimodal Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10017](https://arxiv.org/abs/2511.10017)  
 **代码**: 待确认  
 **领域**: 3D视觉 / 具身智能 / 多模态VLM  
-**关键词**: Affordance, 3D推理, Chain-of-Thought, MLLM, 运动估计
+**关键词**: Affordance, 3D推理, Chain-of-Thought, MLLM, 运动估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/](https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/)  
 
 ## 一句话总结
 提出细粒度 3D 具身推理任务（预测可操作元素的空间位置+运动类型+运动轴），通过将 3D 点云渲染为环视图并投影 affordance 候选，结合定制的 CoT 推理范式指导 MLLM 实现 SOTA，AP25 达 23.3%。

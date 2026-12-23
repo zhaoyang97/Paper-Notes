@@ -13,13 +13,17 @@ tags:
   - "多任务统一框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.23332](https://arxiv.org/abs/2511.23332)  
 **代码**: https://github.com/MiliLab/UniGeoSeg (有)  
 **领域**: 遥感 / 指令驱动分割 / 多模态  
-**关键词**: 遥感分割, 指令驱动分割, 推理分割, 百万级数据集, 多任务统一框架
+**关键词**: 遥感分割, 指令驱动分割, 推理分割, 百万级数据集, 多任务统一框架  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/](https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/)  
 
 ## 一句话总结
 作者构建了首个百万级遥感指令分割数据集 GeoSeg-1M（590K 图、117 类、1.1M 三元组）与配套 benchmark GeoSeg-Bench，并提出统一框架 UniGeoSeg——用任务自适应文本增强（TATE）+ 潜在知识记忆（LKM）+ 渐进式任务调度（PTS）把 referring / interactive / reasoning 三类分割塞进一个模型，在 GeoSeg-Bench 与多个公开 benchmark 上全面 SOTA 且零样本泛化强。

@@ -13,13 +13,17 @@ tags:
   - "模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Centric Lessons To Improve Speech-Language Pretraining
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4amNkYCDqX](https://openreview.net/forum?id=4amNkYCDqX)  
 **代码**: 无  
 **领域**: 语音语言模型 / 多模态预训练  
-**关键词**: 语音问答, 数据工程, 语音-文本交错, 合成数据, 模态对齐
+**关键词**: 语音问答, 数据工程, 语音-文本交错, 合成数据, 模态对齐  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/](https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/)  
 
 ## 一句话总结
 这篇论文把语言/视觉领域成熟的「数据为中心」方法论系统地搬到语音-语言预训练上，通过受控消融回答「怎么切原始音频、怎么造合成数据、怎么交错采样」三个问题，并把这些结论蒸馏进一个 3.8B 的 SpeechLM（SpeLangy），用更小的体量在口语问答（SQA）上反超 3 倍大的模型 10.2%。

@@ -13,13 +13,17 @@ tags:
   - "无需训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Policy Violation Detection via Activation-Space Whitening in LLMs
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.03994](https://arxiv.org/abs/2512.03994)  
 **代码**: [GitHub](https://github.com/orgs/FujitsuResearch/repositories)  
 **领域**: 医学图像  
-**关键词**: 策略违规检测, 激活空间白化, 分布外检测, LLM 内部表示, 无需训练
+**关键词**: 策略违规检测, 激活空间白化, 分布外检测, LLM 内部表示, 无需训练  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/](https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "Neuro-Symbolic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Human Habits with Rule-Guided Active Inference
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/GongZhiren/human-action-active-inference](https://github.com/GongZhiren/human-action-active-inference)  
 **领域**: 主动推理 / 序列决策 / 神经符号 / 人类行为建模  
 **关键词**: Active Inference, Free Energy, Habit Learning, Symbolic Rules, Wake-Sleep, Neuro-Symbolic  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/)  
 
 ## 一句话总结
 把主动推理（active inference）扩展成"会养成习惯"的框架：用生物启发的 wake–sleep 算法在统一自由能目标下联合学习世界模型和符号规则，让 agent 在熟悉情境里用高置信度规则瞬时反应、在新奇情境里回退到 EFE 规划，从而更准更快地预测人类行为且产出可解释的"习惯"。

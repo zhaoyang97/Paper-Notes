@@ -13,6 +13,9 @@ tags:
   - "PAIC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Survival Distributions with Individually Calibrated Asymmetric Laplace Distribution
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/demingsheng/ICALD](https://github.com/demingsheng/ICALD)  
 **领域**: 生存分析 / 概率方法 / 不确定性校准  
 **关键词**: 生存分析, 个体校准, 非对称拉普拉斯分布, 分位数回归, pinball loss, PAIC  
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/](https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/)  
 
 ## 一句话总结
 本文提出 ICALD，把分位数回归的 pinball loss 重新解读为非对称拉普拉斯分布（ALD）的负对数似然，从而在一个参数化框架里同时吃下参数法的平滑性与非参数法的灵活性，并在理论上证明所得生存模型「大概率近似个体校准」（PAIC），在精度、一致性、尤其是细粒度校准三方面同时打过 12 个基线。

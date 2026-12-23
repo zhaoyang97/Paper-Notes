@@ -14,6 +14,9 @@ tags:
   - "FNO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://sites.google.com/view/sciml-fundemental-pde](https://sites.google.com/view/sciml-fundemental-pde)  
 **领域**: AI for Science / 神经算子 / 偏微分方程求解  
 **关键词**: 神经算子, PDE 代理模型, 多物理训练, 数据效率, OOD 泛化, FNO  
+**网页版**: [https://papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/](https://papernotes.org/ICLR2026/physics/learning_data-efficient_and_generalizable_neural_operators_via_fundamental_physi/)  
 
 ## 一句话总结
 把复杂 PDE 拆解出"基本形式"（如纯扩散、纯对流项），在训练时让神经算子同时学原始 PDE 和它的廉价基本形式，从而用更少的仿真数据换来更低误差、更稳的长程外推和更强的 OOD/仿真到真实泛化。

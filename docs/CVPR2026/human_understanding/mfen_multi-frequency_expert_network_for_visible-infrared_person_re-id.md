@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MFEN: Multi-Frequency Expert Network for Visible-Infrared Person Re-ID
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MFEN_Multi-Frequency_Expert_Network_for_Visible-Infrared_Person_Re-ID_CVPR_2026_paper.html)  
 **代码**: 未公开  
 **领域**: 人体理解 / 跨模态行人重识别  
-**关键词**: 可见光-红外 ReID, 频域学习, 混合专家, 数据增强, 跨模态对齐
+**关键词**: 可见光-红外 ReID, 频域学习, 混合专家, 数据增强, 跨模态对齐  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/](https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/)  
 
 ## 一句话总结
 针对可见光-红外行人重识别中"光照差异跨多个频带、且最优频带随样本而变"的痛点，MFEN 用多个频带专家 + 门控的混合专家结构按样本自适应融合频域线索，再配合图像级的随机频率增强（RFA）和优化级的频域辅助损失（FAO），在三个 VI-ReID 数据集上刷新或逼近 SOTA。

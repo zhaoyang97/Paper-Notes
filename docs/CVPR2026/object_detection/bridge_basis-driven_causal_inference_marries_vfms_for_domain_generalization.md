@@ -13,13 +13,17 @@ tags:
   - "视觉基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.26820](https://arxiv.org/abs/2604.26820)  
 **代码**: https://mingbohong.github.io/Bridge/ (项目主页)  
 **领域**: 目标检测 / 域泛化 / 因果推断  
-**关键词**: 域泛化目标检测、前门调整、因果推断、基学习、视觉基础模型
+**关键词**: 域泛化目标检测、前门调整、因果推断、基学习、视觉基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/](https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/)  
 
 ## 一句话总结
 针对单源域、数据稀缺下检测器容易学到"光照/共现/风格"等混杂因子导致虚假相关的问题，本文提出即插即用的 Causal Basis Block（CBB），用**可学习低秩基**把因果前门调整落地成"估计两个期望"，挂在冻结的 VFM（DINOv2/3、SAM、Stable Diffusion）上做端到端校准，在五个域泛化检测基准上一致刷新 SOTA（最高 +5.4 mAP）。

@@ -14,13 +14,17 @@ tags:
   - "NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Address Open-Target Stance Detection?
 
 **会议**: ACL 2025  
 **arXiv**: [2409.00222](https://arxiv.org/abs/2409.00222)  
 **代码**: [AbuUbaida/opentarget](https://github.com/AbuUbaida/opentarget)  
 **领域**: LLM/NLP  
-**关键词**: stance detection, open-target, zero-shot, LLM evaluation, target generation, NLP
+**关键词**: stance detection, open-target, zero-shot, LLM evaluation, target generation, NLP  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/)  
 
 ## 一句话总结
 提出开放目标立场检测（OTSD）任务——目标在训练时未见且不作为输入提供，系统评估了 GPT、Gemini、LLaMA、Mistral 四个系列共 8 个 LLM 在目标生成和立场检测两阶段的表现，发现 LLM 整体优于现有 TSE 方法，但在目标未显式出现时表现明显下降。

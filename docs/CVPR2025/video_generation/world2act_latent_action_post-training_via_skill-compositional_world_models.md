@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World2Act: Latent Action Post-Training via Skill-Compositional World Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.10422](https://arxiv.org/abs/2603.10422)  
 **代码**: [https://wm2act.github.io/](https://wm2act.github.io/)  
 **领域**: 视频生成  
-**关键词**: 世界模型, VLA后训练, 潜在空间对齐, 技能分解, 对比学习
+**关键词**: 世界模型, VLA后训练, 潜在空间对齐, 技能分解, 对比学习  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/](https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/)  
 
 ## 一句话总结
 World2Act 提出了一种基于潜在空间对齐的 VLA 后训练方法：通过对比学习将 World Model 的视频动态潜表示与 VLA 的动作表示对齐（而非在像素空间监督），并引入 LLM 驱动的技能分解流水线实现任意长度视频生成，在 RoboCasa 和 LIBERO 上以 50 条合成轨迹即达到 SOTA，真实世界提升 6.7%。

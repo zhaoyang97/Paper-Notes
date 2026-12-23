@@ -13,13 +13,17 @@ tags:
   - "KL散度评分"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity as a Key: Unlocking New Insights from Latent Structures for Out-of-Distribution Detection
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.26409](https://arxiv.org/abs/2604.26409)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 稀疏自编码器, OOD检测, ViT可解释性, 类激活轮廓, KL散度评分
+**关键词**: 稀疏自编码器, OOD检测, ViT可解释性, 类激活轮廓, KL散度评分  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/](https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/)  
 
 ## 一句话总结
 本文首次把 Top-k 稀疏自编码器（SAE）用到 ViT 的 [CLS] token 上，把纠缠的稠密特征拆成可解释的稀疏潜空间，发现同类 ID 样本会形成稳定的"类激活轮廓"（CAP），而 OOD 样本虽然能激活对的核心特征却无法复刻其能量分布形状，据此提出 EPD 评分，在多个 benchmark 上拿到最优平均 FPR95（40.96%）。

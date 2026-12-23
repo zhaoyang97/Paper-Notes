@@ -14,6 +14,9 @@ tags:
   - "Mutual Information"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Entropy Search over Descent Sequences for Bayesian Optimization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Data-Science-in-Mechanical-Engineering/local-entropy-search](https://github.com/Data-Science-in-Mechanical-Engineering/local-entropy-search)  
 **领域**: 贝叶斯优化 / 概率方法 / 信息论采集函数  
 **关键词**: Bayesian Optimization, Entropy Search, Local Optimization, Descent Sequence, Gaussian Process, Mutual Information  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/](https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/)  
 
 ## 一句话总结
 把熵搜索（entropy search）的"信息增益"目标从**全局最优点**改成**迭代优化器（如梯度下降）能从初始点走到的局部最优**，通过把 GP 后验"喂"进优化器得到一族"下降序列"分布，每步选择让该分布信息增益最大的查询点，从而在高维高复杂度黑盒优化上更省样本。

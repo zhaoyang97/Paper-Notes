@@ -13,13 +13,17 @@ tags:
   - "3D高斯"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaSynth: Scaling Up 3D Scene Reconstruction with Synthesized Data
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.14166](https://arxiv.org/abs/2412.14166)  
 **代码**: [https://hwjiang1510.github.io/MegaSynth/](https://hwjiang1510.github.io/MegaSynth/) (项目页+代码)  
 **领域**: 重建与渲染  
-**关键词**: 合成数据, 大规模重建模型, 程序化生成, 非语义数据, 3D高斯
+**关键词**: 合成数据, 大规模重建模型, 程序化生成, 非语义数据, 3D高斯  
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/](https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/)  
 
 ## 一句话总结
 MegaSynth 提出通过消除语义信息依赖来实现可扩展的 3D 场景数据合成，生成了包含 70 万个场景的数据集（比真实数据集 DL3DV 大 50 倍），用于训练大规模重建模型（LRM），在多个基准上带来 1.2-1.8dB PSNR 的显著提升。

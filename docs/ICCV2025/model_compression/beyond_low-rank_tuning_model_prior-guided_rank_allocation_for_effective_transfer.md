@@ -13,13 +13,17 @@ tags:
   - "少样本迁移学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Low-Rank Tuning: Model Prior-Guided Rank Allocation for Effective Transfer in Low-Data and Large-Gap Regimes
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.00327](https://arxiv.org/abs/2507.00327)  
 **代码**: [https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA](https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA)  
 **领域**: 模型压缩 / 参数高效微调  
-**关键词**: LoRA, 稳定秩, 参数高效微调, 秩分配, 少样本迁移学习
+**关键词**: LoRA, 稳定秩, 参数高效微调, 秩分配, 少样本迁移学习  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/](https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/)  
 
 ## 一句话总结
 提出SR-LoRA（Stable Rank-Guided LoRA），利用预训练权重矩阵的稳定秩（Stable Rank）作为自然先验为每层LoRA模块分配最优秩，无需搜索即可实现灵活的逐层秩分配，在大域差距+少样本迁移场景（如医学影像）中显著优于固定低秩LoRA和其他自适应秩方法。

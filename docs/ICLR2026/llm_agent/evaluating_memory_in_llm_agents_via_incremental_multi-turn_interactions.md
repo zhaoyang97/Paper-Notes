@@ -13,12 +13,16 @@ tags:
   - "MemoryAgentBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
 
 **会议**: ICLR 2026  
 **代码**: 开源（Datasets + Source Code，见论文首页链接）  
 **领域**: LLM Agent / Memory / Benchmark  
 **关键词**: 记忆智能体, 多轮交互, 增量记忆评测, RAG, MemoryAgentBench  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/](https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/)  
 
 ## 一句话总结
 作者基于记忆科学与认知科学，把记忆智能体应拥有的能力拆成「准确检索、测试时学习、长程理解、选择性遗忘」四项核心能力，并构建了首个把长文本切块、增量喂给智能体来模拟多轮交互的统一基准 **MemoryAgentBench**，发现现有的长上下文、RAG、商用记忆智能体没有一个能同时掌握四项能力。

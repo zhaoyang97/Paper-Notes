@@ -14,13 +14,17 @@ tags:
   - "去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.16226](https://arxiv.org/abs/2501.16226)  
 **代码**: 未公开  
 **领域**: 理论 / 学习理论  
-**关键词**: 自蒸馏, 噪声数据, 高斯混合模型, replica方法, 伪标签, 去噪
+**关键词**: 自蒸馏, 噪声数据, 高斯混合模型, replica方法, 伪标签, 去噪  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/](https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/)  
 
 ## 一句话总结
 

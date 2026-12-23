@@ -13,13 +13,17 @@ tags:
   - "解耦控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Bridging_the_2D-3D_Gap_A_Hierarchical_Semantic-Geometric_Map_for_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/TeacherTom/HSGM_public (有)  
 **领域**: 机器人 / 具身智能  
-**关键词**: 视觉语言导航, 零样本VLN-CE, 语义-几何地图, VLM高层规划, 解耦控制
+**关键词**: 视觉语言导航, 零样本VLN-CE, 语义-几何地图, VLM高层规划, 解耦控制  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/](https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/)  
 
 ## 一句话总结
 本文提出 HSGM——一个把 3D 几何信息栅格化成 VLM 看得懂的多通道 2D 俯视图的分层地图，让 VLM 只做"在地图上选下一个 waypoint"的高层语义决策、A* 算法负责底层无碰撞移动，从而在完全免训练的零样本设定下在 R2R-CE / RxR-CE 上达到 SR 47.9% / 41.8%，超过所有零样本方法并反超部分监督方法。

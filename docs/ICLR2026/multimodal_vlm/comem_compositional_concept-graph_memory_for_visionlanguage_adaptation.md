@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMem: Compositional Concept-Graph Memory for Vision-Language Adaptation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xp7wDU9JBW](https://openreview.net/forum?id=xp7wDU9JBW)  
 **代码**: 无  
 **领域**: 多模态VLM / 持续学习  
-**关键词**: 持续学习, 概念图记忆, 特征空间回放, 组合一致性, 灾难性遗忘
+**关键词**: 持续学习, 概念图记忆, 特征空间回放, 组合一致性, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/](https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/)  
 
 ## 一句话总结
 CoMem 把"组合结构"（概念 + 关系的图）当作持续学习的记忆与复述单元，不存原始图像、只在特征空间按子图条件合成回放样本，再用组合一致性约束和教师熵门控蒸馏抑制漂移，在跨域检索、结构化概念学习和持续 VQA 上同时拿到更高保持率与更低遗忘。

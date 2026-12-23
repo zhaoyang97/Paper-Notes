@@ -7,6 +7,9 @@ tags:
   - "深度、法线与立体"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diving into the Fusion of Monocular Priors for Generalized Stereo Matching
 
 ## 论文信息
@@ -16,6 +19,7 @@ tags:
 - **代码**: 未公开（基于 RAFT-Stereo 结构）
 - **领域**: 3D 视觉 / 立体匹配
 - **关键词**: stereo matching, monocular prior, vision foundation model, depth estimation, generalization
+- **网页版**: [https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/](https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/)
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLAD: Training LLMs to Discover Abstractions for Solving Reasoning Problems
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvJPjCioeR](https://openreview.net/forum?id=fvJPjCioeR)  
 **领域**: LLM推理  
-**关键词**: 推理抽象, 双玩家RL, 测试时算力分配, 探索广度, 数学推理
+**关键词**: 推理抽象, 双玩家RL, 测试时算力分配, 探索广度, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/](https://papernotes.org/ICLR2026/llm_reasoning/rlad_training_llms_to_discover_abstractions_for_solving_reasoning_problems/)  
 
 ## 一句话总结
 本文提出"推理抽象"（reasoning abstraction）——用自然语言写成的、可跨问题复用的过程性/事实性知识片段，并设计 RLAD 这套双玩家 RL 范式，联合训练一个"抽象生成器"和一个"抽象条件解答生成器"，让模型先提议抽象再据此解题，在 AIME 2025 上相比纯长链思维 RL（DAPO）平均提升 44%。

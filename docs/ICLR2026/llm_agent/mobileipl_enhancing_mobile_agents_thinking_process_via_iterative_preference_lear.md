@@ -14,6 +14,9 @@ tags:
   - "指令进化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileIPL: Enhancing Mobile Agents Thinking Process via Iterative Preference Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/数据**: [MobileIPL-dataset (HuggingFace)](https://huggingface.co/datasets/xwk123/MobileIPL-dataset)  
 **领域**: Mobile GUI Agent / 偏好学习  
 **关键词**: Mobile GUI Agent, CoaT, 迭代偏好学习, Thinking-level DPO, 规则奖励, 指令进化  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/](https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/)  
 
 ## 一句话总结
 针对移动 GUI agent 缺乏 CoaT 推理轨迹、又难以做步级标注的痛点，MobileIPL 用 MCTS 式迭代采样搭一棵 CoaT-tree，靠规则奖励给叶节点打分并回传到中间思考步，构造"思考级" DPO 对（T-DPO）来优化推理过程，从而在三个移动 GUI 基准上超越 OS-ATLAS、UI-TARS 等连续预训练大模型。

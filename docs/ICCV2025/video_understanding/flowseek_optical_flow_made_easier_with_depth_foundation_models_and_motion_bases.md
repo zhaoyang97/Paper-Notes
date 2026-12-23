@@ -13,13 +13,17 @@ tags:
   - "跨数据集泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSeek: Optical Flow Made Easier with Depth Foundation Models and Motion Bases
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.05297](https://arxiv.org/abs/2509.05297)  
 **代码**: [https://flowseek25.github.io/](https://flowseek25.github.io/)  
 **领域**: 视频理解 / 光流估计  
-**关键词**: 光流估计, 深度基础模型, 运动基, 低资源训练, 跨数据集泛化
+**关键词**: 光流估计, 深度基础模型, 运动基, 低资源训练, 跨数据集泛化  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/](https://papernotes.org/ICCV2025/video_understanding/flowseek_optical_flow_made_easier_with_depth_foundation_models_and_motion_bases/)  
 
 ## 一句话总结
 

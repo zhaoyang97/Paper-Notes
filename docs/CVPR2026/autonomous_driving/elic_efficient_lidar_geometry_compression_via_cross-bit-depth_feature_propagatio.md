@@ -13,13 +13,17 @@ tags:
   - "实时编解码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELiC: Efficient LiDAR Geometry Compression via Cross-Bit-depth Feature Propagation and Bag-of-Encoders
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.14070](https://arxiv.org/abs/2511.14070)  
 **代码**: https://github.com/moolgom/ELiCv1 (有)  
 **领域**: 自动驾驶 / 点云压缩  
-**关键词**: LiDAR 几何压缩, 八叉树, 稀疏卷积, 跨比特深度特征传播, 实时编解码
+**关键词**: LiDAR 几何压缩, 八叉树, 稀疏卷积, 跨比特深度特征传播, 实时编解码  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/](https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/)  
 
 ## 一句话总结
 ELiC 在轻量级实时 LiDAR 几何压缩器 RENO 的基础上，引入「跨比特深度特征传播 + 编码器袋(Bag-of-Encoders)选择 + Morton 序保持层级」三件套，让稀疏的高比特层复用稠密低比特层的上下文特征，在 Ford / SemanticKITTI 上以 10 FPS 实时吞吐取得超越同类的压缩率。

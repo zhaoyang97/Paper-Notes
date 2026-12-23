@@ -13,13 +13,17 @@ tags:
   - "语义捷径学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Still Between Us? Evaluating and Improving Voice Assistant Robustness to Third-Party Interruptions
 
 **会议**: ACL 2026  
 **arXiv**: [2604.17358](https://arxiv.org/abs/2604.17358)  
 **代码**: [GitHub](https://github.com/pleasedpenguin/tpi-va)  
 **领域**: 音频语音  
-**关键词**: 语音助手, 第三方打断, 说话人感知, 困难负样本挖掘, 语义捷径学习
+**关键词**: 语音助手, 第三方打断, 说话人感知, 困难负样本挖掘, 语义捷径学习  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/](https://papernotes.org/ACL2026/audio_speech/still_between_us_evaluating_and_improving_voice_assistant_robustness_to_third-pa/)  
 
 ## 一句话总结
 

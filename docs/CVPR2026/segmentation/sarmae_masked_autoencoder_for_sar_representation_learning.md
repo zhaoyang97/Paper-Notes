@@ -14,13 +14,17 @@ tags:
   - "遥感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SARMAE: Masked Autoencoder for SAR Representation Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2512.16635](https://arxiv.org/abs/2512.16635)  
 **代码**: [SARMAE](https://github.com/SARMAE/SARMAE)  
 **领域**: 语义分割 / SAR表征学习  
-**关键词**: SAR, 自监督预训练, Masked Autoencoder, 散斑噪声, 光学-SAR对齐, 遥感
+**关键词**: SAR, 自监督预训练, Masked Autoencoder, 散斑噪声, 光学-SAR对齐, 遥感  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/](https://papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/)  
 
 ## 一句话总结
 

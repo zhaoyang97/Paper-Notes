@@ -13,13 +13,17 @@ tags:
   - "MMEB"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Then Embed: Generative Context Improves Multimodal Embedding
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AKXXMK5YTI](https://openreview.net/forum?id=AKXXMK5YTI)  
 **代码**: 无  
 **领域**: 多模态VLM / 多模态检索 / 表示学习  
-**关键词**: 通用多模态嵌入, Think-Then-Embed, 链式推理, 检索, MMEB
+**关键词**: 通用多模态嵌入, Think-Then-Embed, 链式推理, 检索, MMEB  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/](https://papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/)  
 
 ## 一句话总结
 针对复杂指令下"直接把多模态大模型当编码器"会失效的问题，本文提出 Think-Then-Embed（TTE）框架：先让一个 reasoner 生成"面向嵌入的推理轨迹"（ECR），再让 embedder 在原始输入与该推理轨迹的双重条件下产出向量，从而在 MMEB-V2 上取得 SOTA（TTE$_t$-7B 71.5%），并在开源模型中以约 7% 的绝对优势领先。

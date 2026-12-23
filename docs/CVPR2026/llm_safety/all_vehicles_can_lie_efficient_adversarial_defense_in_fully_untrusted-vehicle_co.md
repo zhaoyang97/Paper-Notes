@@ -13,13 +13,17 @@ tags:
   - "V2V communication"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Vehicles Can Lie: Efficient Adversarial Defense in Fully Untrusted-Vehicle Collaborative Perception via Pseudo-Random Bayesian Inference
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.08498](https://arxiv.org/abs/2603.08498)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: collaborative perception, adversarial defense, Bayesian inference, autonomous driving, V2V communication
+**关键词**: collaborative perception, adversarial defense, Bayesian inference, autonomous driving, V2V communication  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/](https://papernotes.org/CVPR2026/llm_safety/all_vehicles_can_lie_efficient_adversarial_defense_in_fully_untrusted-vehicle_co/)  
 
 ## 一句话总结
 

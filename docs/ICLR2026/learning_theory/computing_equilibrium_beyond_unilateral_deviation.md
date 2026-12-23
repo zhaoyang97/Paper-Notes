@@ -14,13 +14,17 @@ tags:
   - "无悔学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computing Equilibrium beyond Unilateral Deviation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XXNexSaay2](https://openreview.net/forum?id=XXNexSaay2)  
 **代码**: 待确认  
 **领域**: 学习理论 / 算法博弈论  
-**关键词**: 博弈论均衡, 联盟偏离, 计算复杂度, 树宽, 无悔学习
+**关键词**: 博弈论均衡, 联盟偏离, 计算复杂度, 树宽, 无悔学习  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/](https://papernotes.org/ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation/)  
 
 ## 一句话总结
 针对 Nash/相关均衡只防"单个玩家偏离"、却防不住"多人结盟一起偏离"的盲区，本文提出一个**永远存在**的解概念 MASE（最小平均强均衡，最小化任何联盟可获得的最大平均收益），证明其计算复杂度由"效用依赖图"的**树宽**决定（NP-hard + SETH 下指数下界），并给出一个跑时正好匹配该下界的算法。

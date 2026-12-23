@@ -13,13 +13,17 @@ tags:
   - "LiDAR-Camera融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDGOcc: Semantic and Depth-Guided BEV Transformation for 3D Multimodal Occupancy Prediction
 
 **会议**: CVPR 2025  
 **arXiv**: [2507.17083](https://arxiv.org/abs/2507.17083)  
 **代码**: [https://github.com/DzpLab/SDGOCC](https://github.com/DzpLab/SDGOCC)  
 **领域**: 自动驾驶 / 3D占用预测  
-**关键词**: 3D占用预测, 多模态融合, BEV变换, 知识蒸馏, LiDAR-Camera融合
+**关键词**: 3D占用预测, 多模态融合, BEV变换, 知识蒸馏, LiDAR-Camera融合  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/](https://papernotes.org/CVPR2025/autonomous_driving/sdgocc_semantic_and_depth-guided_birds-eye_view_transformation_for_3d_multimodal/)  
 
 ## 一句话总结
 

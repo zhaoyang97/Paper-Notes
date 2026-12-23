@@ -13,13 +13,17 @@ tags:
   - "knowledge boundary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reversal of Thought: Enhancing Large Language Models with Preference-Guided Reverse Reasoning Warm-up
 
 **会议**: ACL 2025  
 **arXiv**: [2410.12323](https://arxiv.org/abs/2410.12323)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: reverse reasoning, cognitive preference, meta-cognition, prompt optimization, knowledge boundary
+**关键词**: reverse reasoning, cognitive preference, meta-cognition, prompt optimization, knowledge boundary  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/](https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/)  
 
 ## 一句话总结
 提出 Reversal of Thought (RoT)，一个即插即用的推理框架，通过偏好引导的逆向推理预热策略，让 LLM 从示例中反向生成"LLM 口味"的最优 prompt，再通过认知偏好管理器自动区分已知/未知任务，在多种推理任务上超越 CoT/ToT/GoT 等基线。

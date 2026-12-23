@@ -14,6 +14,9 @@ tags:
   - "收敛分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 大模型高效微调 / 联邦学习  
 **关键词**: 联邦微调, LoRA, Gram 矩阵, Procrustes 对齐, 通信效率, 收敛分析  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/](https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/)  
 
 ## 一句话总结
 FLoRG 把 LoRA 的两个低秩矩阵重参数化为单个低秩矩阵并只聚合其 Gram 矩阵，让服务器端聚合从「有偏的双线性运算」变成「无偏的线性运算」，再用 Procrustes 对齐解决分解非唯一带来的漂移，从而在联邦微调中同时消除聚合误差、压低通信开销（最高 2041×）并收紧收敛界。

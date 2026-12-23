@@ -13,10 +13,14 @@ tags:
   - "服装对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals
 
 **会议**: ICLR 2026  
-**arXiv**: [2505.21062](https://arxiv.org/abs/2505.21062)
+**arXiv**: [2505.21062](https://arxiv.org/abs/2505.21062)  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/](https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/)  
 
 **代码**: [项目页面](https://temu-vtoff-page.github.io/)
 

@@ -13,13 +13,17 @@ tags:
   - "不规则采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaDyT: Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.14361](https://arxiv.org/abs/2512.14361)  
 **代码**: 附录提供  
 **领域**: 因果推理 / 动力系统  
-**关键词**: 因果发现, 高斯过程, MDL原则, 动力系统, 不规则采样
+**关键词**: 因果发现, 高斯过程, MDL原则, 动力系统, 不规则采样  
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/](https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/)  
 
 ## 一句话总结
 提出 CaDyT，结合高斯过程连续时间动力学建模（Adams-Bashforth 积分器实现精确推断）和 MDL 最小描述长度原则进行结构搜索，同时解决不规则采样和因果结构识别两个挑战，在双质点弹簧/菱形图/Rössler 振荡器上大幅超越所有基线（AUPRC 0.79 vs 次优 0.39）。

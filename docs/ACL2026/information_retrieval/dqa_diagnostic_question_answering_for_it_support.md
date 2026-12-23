@@ -13,13 +13,17 @@ tags:
   - "诊断状态跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DQA: Diagnostic Question Answering for IT Support
 
 **会议**: ACL 2026  
 **arXiv**: [2604.05350](https://arxiv.org/abs/2604.05350)  
 **代码**: 无  
 **领域**: 信息检索 / 对话系统  
-**关键词**: 诊断式问答、IT支持、RAG、根因分析、诊断状态跟踪
+**关键词**: 诊断式问答、IT支持、RAG、根因分析、诊断状态跟踪  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/](https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/)  
 
 ## 一句话总结
 本文提出DQA框架，通过维护持久化的诊断状态和在根因层面聚合检索证据（而非逐文档处理），实现企业IT支持场景下的系统化故障排查，成功率从基线41.3%提升至78.7%，平均轮次从8.4降至3.9。

@@ -13,6 +13,9 @@ tags:
   - "安全-效用权衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASGuard: Activation-Scaling Guard to Mitigate Targeted Jailbreaking Attack
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/dmis-lab/ASGuard](https://github.com/dmis-lab/ASGuard)  
 **领域**: LLM 安全 / 越狱防御 / 机制可解释性  
 **关键词**: 时态越狱(tense jailbreaking), 注意力头电路分析, 激活缩放, 预防式微调, 安全-效用权衡  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/](https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/)  
 
 ## 一句话总结
 ASGuard 用电路分析定位出对"时态改写越狱"负责的少数注意力头，训练一个通道级缩放向量把这些头"按下去"，再在缩放生效的"残障状态"下做预防式微调让模型学到更鲁棒的拒答机制，最后把缩放向量卸载，从而在几乎不损失通用能力、不增加过度拒答的前提下精准修补这一特定漏洞。

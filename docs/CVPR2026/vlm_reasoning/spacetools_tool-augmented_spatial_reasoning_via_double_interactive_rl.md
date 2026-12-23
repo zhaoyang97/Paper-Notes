@@ -13,13 +13,17 @@ tags:
   - "具身操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.04069](https://arxiv.org/abs/2512.04069)  
 **代码**: 有（Project Page / Code，论文标注开源 Toolshed）  
 **领域**: 多模态VLM / Agent / 空间推理 / 工具增强 / 强化学习  
-**关键词**: 工具增强推理、空间推理、双交互式RL、GRPO、具身操作
+**关键词**: 工具增强推理、空间推理、双交互式RL、GRPO、具身操作  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/](https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/)  
 
 ## 一句话总结
 本文提出 **DIRL（双交互式强化学习）**——先用"单工具专家 IRL 教师 + 前沿模型全工具教师"混合数据做 SFT 打底，再用全工具集做第二轮交互式 RL 精修——把一个 3B 的 Qwen2.5-VL 训练成会自主调度十余种视觉/机器人工具的空间推理智能体 SpaceTools，在 RoboSpatial、BLINK、BOP-ASK 等基准上全面 SOTA，并能把真实 7-DOF 机械臂当作工具完成抓取放置（86% 成功率）。

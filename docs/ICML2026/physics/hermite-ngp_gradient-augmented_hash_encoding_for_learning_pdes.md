@@ -13,13 +13,17 @@ tags:
   - "多尺度课程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hermite-NGP: Gradient-Augmented Hash Encoding for Learning PDEs
 
 **会议**: ICML 2026  
 **arXiv**: [2605.24774](https://arxiv.org/abs/2605.24774)  
 **代码**: 待确认  
 **领域**: 科学计算 / 物理信息神经网络 / 神经场表征  
-**关键词**: PINN, 哈希编码, Hermite 插值, 解析微分, 多尺度课程
+**关键词**: PINN, 哈希编码, Hermite 插值, 解析微分, 多尺度课程  
+**网页版**: [https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/](https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/)  
 
 ## 一句话总结
 论文把 Instant-NGP 的多分辨率哈希表升级为"梯度增强"版本——在每个哈希格点同时存储函数值与所有混合偏导，再用 Hermite 插值重建出 $C^1$ 连续、内部解析可二阶可微的场，从而让 NGP 第一次能真正用于 PINN 求解 PDE，在 2D/3D 多个基准上比 SOTA 神经 PDE 求解器降误差最多 $20\times$，单 epoch 训练只要 $2$–$3.5\,\mathrm{ms}$。

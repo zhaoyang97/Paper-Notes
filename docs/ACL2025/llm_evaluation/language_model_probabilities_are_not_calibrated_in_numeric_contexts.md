@@ -13,6 +13,9 @@ tags:
   - "系统性偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Probabilities are Not Calibrated in Numeric Contexts
 
 **会议**: ACL 2025  
@@ -21,7 +24,8 @@ tags:
 **作者**: Charles J. Lovering, Michael Krumdick, Viet Dac Lai, Varshini Reddy, Seth Ebner, Nilesh Kumar, Rik Koncel-Kedziorski, Chris Tanner  
 **机构**: Kensho Technologies, Adobe, RIT, Apple  
 **领域**: LLM评测  
-**关键词**: 概率校准, 数字推理, 语言模型偏差, 模式崩塌, 系统性偏差
+**关键词**: 概率校准, 数字推理, 语言模型偏差, 模式崩塌, 系统性偏差  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/](https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/)  
 
 ## 一句话总结
 

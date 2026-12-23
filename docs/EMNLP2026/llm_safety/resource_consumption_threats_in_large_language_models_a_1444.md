@@ -13,13 +13,17 @@ tags:
   - "推理安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resource Consumption Threats in Large Language Models: A Survey
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1444/)  
 **代码**: [https://github.com/shuita2333/resource-consumption-threats-in-llms](https://github.com/shuita2333/resource-consumption-threats-in-llms)  
 **领域**: LLM安全  
-**关键词**: 资源消耗威胁, 拒绝服务攻击, 过度思考, 无界漂移, 推理安全
+**关键词**: 资源消耗威胁, 拒绝服务攻击, 过度思考, 无界漂移, 推理安全  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/](https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/)  
 
 ## 一句话总结
 本文系统梳理了针对大语言模型的资源消耗安全威胁，基于可观测生成结果提出了涵盖“过度思考（Overthinking）”与“无界漂移（Unbounded Drift）”的双范式分类框架，从触发机制、内在动力学、主动防御与三层基准测评体系全面勾勒了从效率优化跃迁至推理安全防护的研究全景。

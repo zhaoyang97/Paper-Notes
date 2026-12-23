@@ -13,13 +13,17 @@ tags:
   - "分层推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sFO9d6XSlf](https://openreview.net/forum?id=sFO9d6XSlf)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能 / 多模态VLM  
-**关键词**: VLA, 灾难性遗忘, LoRA, 动作语言化, 分层推理
+**关键词**: VLA, 灾难性遗忘, LoRA, 动作语言化, 分层推理  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/](https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/)  
 
 ## 一句话总结
 把机器人末端执行器的低层动作直接写成自然语言文本喂给 VLM，让微调数据落回预训练分布，从而只用 LoRA 就能把 Gemma-3-12B 变成机器人策略（VLA），在 800+ 次真机实验中保留 85%+ 的 VQA 能力并实现多语言指令、开放世界语义的零样本泛化。

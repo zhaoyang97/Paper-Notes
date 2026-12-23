@@ -13,13 +13,17 @@ tags:
   - "RankC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Language Models for Crosslingual Knowledge Consistency
 
 **会议**: ICML 2026  
 **arXiv**: [2603.04678](https://arxiv.org/abs/2603.04678)  
 **代码**: [github.com/Betswish/ConsistencyRL](https://github.com/Betswish/ConsistencyRL)  
 **领域**: 强化学习 / 多语言 LLM / 偏好对齐  
-**关键词**: 跨语言一致性, DCO, DPO 变体, product of experts, RankC
+**关键词**: 跨语言一致性, DCO, DPO 变体, product of experts, RankC  
+**网页版**: [https://papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/](https://papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/)  
 
 ## 一句话总结
 本文针对多语言 LLM 在不同语言间回答同一问题却给出冲突答案的问题，设计了一个**用"另一种语言下回答的对数似然"作为 reward 的 RL 目标**，证明其最优策略呈 product-of-experts 形式并在 $\gamma_1\gamma_2=\beta^2$ 时保证跨语言偏好一致；据此推导出无需 reward model、无需 online 采样的 **DCO（Direct Consistency Optimization）** 算法，在 9 个 LLM、3 个多语言 QA 基准、26 种语言上同时提升跨语言一致性（RankC）与回答准确率。

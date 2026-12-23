@@ -13,6 +13,9 @@ tags:
   - "残差适配器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/remote_sensing/any2any_unified_arbitrary_modality_translation_for_remote_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/remote_sensing/any2any_unified_arbitrary_modality_translation_for_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any2Any: Unified Arbitrary Modality Translation for Remote Sensing
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/MiliLab/Any2Any (有)  
 **领域**: 遥感 / 多模态生成  
 **关键词**: 任意模态翻译、遥感多模态、潜扩散、RST-1M、残差适配器  
+**网页版**: [https://papernotes.org/ICML2026/remote_sensing/any2any_unified_arbitrary_modality_translation_for_remote_sensing/](https://papernotes.org/ICML2026/remote_sensing/any2any_unified_arbitrary_modality_translation_for_remote_sensing/)  
 
 ## 一句话总结
 Any2Any 把遥感中的 RGB、SAR、NIR、MS、PAN 等传感器互译从一堆成对模型改成一个共享潜空间里的统一潜扩散模型，并用百万级 RST-1M 数据集和目标模态残差适配器，在 14 个已见翻译方向和多个未见模态组合上取得更好的保真度与泛化能力。

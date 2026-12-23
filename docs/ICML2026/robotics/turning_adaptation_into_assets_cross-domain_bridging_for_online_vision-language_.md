@@ -13,13 +13,17 @@ tags:
   - "凸包投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.23257](https://arxiv.org/abs/2605.23257)  
 **代码**: 无  
 **领域**: 多模态VLM / 视觉语言导航 / 测试时自适应  
-**关键词**: VLN, Test-Time Adaptation, 软提示, Fisher信息, 凸包投影
+**关键词**: VLN, Test-Time Adaptation, 软提示, Fisher信息, 凸包投影  
+**网页版**: [https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/](https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/)  
 
 ## 一句话总结
 针对在线视觉语言导航中环境分布不断漂移的问题，本文提出 IDEA 框架，把每次测试时自适应学到的 soft prompt 连同域坐标和不确定度封装为可复用"资产"，再用 Wasserstein 凸包投影把目标域映射到历史资产的组合上，得到一条免训练的跨域捷径，在 REVERIE / R2R 上平均 +2.5% SR、+1.9% SPL。

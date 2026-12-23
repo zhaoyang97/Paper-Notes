@@ -13,13 +13,17 @@ tags:
   - "病理基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoSlide: Topologically-Informed Histopathology Whole Slide Image Representation Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Abousamra_TopoSlide_Topologically-Informed_Histopathology_Whole_Slide_Image_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/plevritis-lab/TopoSlide  
 **领域**: 医学图像 / 自监督表示学习  
-**关键词**: 全切片图像, 持久同调, 拓扑数据分析, 自监督, 病理基础模型
+**关键词**: 全切片图像, 持久同调, 拓扑数据分析, 自监督, 病理基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/](https://papernotes.org/CVPR2026/medical_imaging/toposlide_topologically-informed_histopathology_whole_slide_image_representation/)  
 
 ## 一句话总结
 TopoSlide 把病理学家"先看局部组织、再看整体空间排布"的诊断逻辑写进自监督目标：先把千万级 patch 聚类成组织学簇，再用持久同调把每个簇的空间排布编码成拓扑描述子，最后让 ViT 在条件多任务目标下从切片级表征反推这些拓扑——仅用几百张切片训练，组织学模式检索的 Macro F1 比用十万级切片训练的基础模型最高高出约 15%。

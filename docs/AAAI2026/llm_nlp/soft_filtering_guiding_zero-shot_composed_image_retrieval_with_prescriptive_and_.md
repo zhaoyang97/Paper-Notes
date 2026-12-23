@@ -7,6 +7,9 @@ tags:
   - "LLM 其他"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Filtering: Guiding Zero-Shot Composed Image Retrieval with Prescriptive and Proscriptive Prompts
 
 - **会议**: AAAI 2026
@@ -14,6 +17,7 @@ tags:
 - **代码**: [https://github.com/jjungyujin/SoFT](https://github.com/jjungyujin/SoFT)
 - **领域**: 多模态视觉语言模型 / 组合图像检索
 - **关键词**: Zero-shot CIR, 软过滤, 规定性约束, 禁止性约束, CLIP, LLM 重排序
+- **网页版**: [https://papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/](https://papernotes.org/AAAI2026/llm_nlp/soft_filtering_guiding_zero-shot_composed_image_retrieval_with_prescriptive_and_/)
 
 ## 一句话总结
 

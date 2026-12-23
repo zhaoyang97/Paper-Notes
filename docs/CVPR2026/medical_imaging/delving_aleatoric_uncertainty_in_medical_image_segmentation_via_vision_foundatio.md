@@ -13,6 +13,9 @@ tags:
   - "自适应损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving Aleatoric Uncertainty in Medical Image Segmentation via Vision Foundation Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文称已开源，正文未给出链接 ⚠️  
 **领域**: 医学图像分割  
 **关键词**: 偶然不确定性, 视觉基础模型, 奇异值能量, 数据过滤, 自适应损失  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/](https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/)  
 
 ## 一句话总结
 用冻结的医学视觉基础模型（MedSAM2）提取特征、对每类特征矩阵做奇异值分解并量化其能量分布熵，得到一个免标注的「偶然不确定性值（AUV）」来刻画样本难度与噪声，再以此驱动「数据过滤」和「动态不确定性感知优化」两套即插即用策略，在 5 个 CT/MRI 数据集上稳定提升分割性能。

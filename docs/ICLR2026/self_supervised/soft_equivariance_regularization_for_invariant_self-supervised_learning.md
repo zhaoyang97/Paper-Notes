@@ -12,13 +12,17 @@ tags:
   - "正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Equivariance Regularization for Invariant Self-Supervised Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.06693](https://arxiv.org/abs/2603.06693)  
 **代码**: [https://github.com/aitrics-chris/SER](https://github.com/aitrics-chris/SER)  
 **领域**: 自监督学习  
-**关键词**: 自监督学习, 等变性, invariance, ViT, 正则化
+**关键词**: 自监督学习, 等变性, invariance, ViT, 正则化  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/)  
 
 ## 一句话总结
 提出 SER（Soft Equivariance Regularization），通过在 ViT 中间层施加软等变正则化、在最终层保持不变性目标的层解耦设计，在不引入额外模块的情况下，为不变性 SSL 方法（MoCo-v3, DINO, Barlow Twins）带来一致的分类精度和鲁棒性提升。

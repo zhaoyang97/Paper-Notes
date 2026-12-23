@@ -13,13 +13,17 @@ tags:
   - "Hamilton-Jacobi方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/deep_legendre_transform/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/deep_legendre_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Legendre Transform
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.19649](https://arxiv.org/abs/2512.19649)  
 **代码**: [GitHub](https://github.com/lexmar07/Deep-Legendre-Transform)  
 **领域**: others (数值方法 / 凸优化 / 深度学习)  
-**关键词**: 凸共轭, Legendre变换, ICNN, KAN, 后验误差估计, Hamilton-Jacobi方程
+**关键词**: 凸共轭, Legendre变换, ICNN, KAN, 后验误差估计, Hamilton-Jacobi方程  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/deep_legendre_transform/](https://papernotes.org/NeurIPS2025/others/deep_legendre_transform/)  
 
 ## 一句话总结
 DLT 利用凸共轭的隐式 Fenchel 表示 $f^*(\nabla f(x)) = \langle x, \nabla f(x) \rangle - f(x)$ 将凸共轭计算转化为标准回归问题，避免求解 max/min-max 优化，且能提供后验误差估计，结合 KAN 还可获得精确解析解。

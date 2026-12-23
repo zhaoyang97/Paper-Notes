@@ -13,13 +13,17 @@ tags:
   - "证据重放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # History Replays Itself: Unleashing Long-Context Capability in Linear Attention
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.15715](https://arxiv.org/abs/2610.15715)  
 **OpenReview**: [https://openreview.net/forum?id=Q9UhSURI9U](https://openreview.net/forum?id=Q9UhSURI9U)  
 **领域**: LLM 效率  
-**关键词**: 线性注意力, 长上下文, 稀疏情景记忆, 原生特征检索, 证据重放
+**关键词**: 线性注意力, 长上下文, 稀疏情景记忆, 原生特征检索, 证据重放  
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/](https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/)  
 
 ## 一句话总结
 本文提出免训练、即插即用的稀疏情景记忆接口 NoteBank，将线性注意力模型的长期证据保存与循环状态计算解耦，仅凭主干自身原生特征完成问题无关的片段归档、多通道寻址与原文前向重放，在 1M token 长度下将 Gated DeltaNet 的 RULER 检索准确率从 1.7% 提升至 70.3%，且额外 FLOPs 不足 0.025%、持久存储仅为同规模全注意力 KV 缓存的约 1/2,600。

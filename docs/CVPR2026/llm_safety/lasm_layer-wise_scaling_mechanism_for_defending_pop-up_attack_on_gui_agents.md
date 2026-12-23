@@ -13,13 +13,17 @@ tags:
   - "免训练防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaSM: Layer-wise Scaling Mechanism for Defending Pop-up Attack on GUI Agents
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_LaSM_Layer-wise_Scaling_Mechanism_for_Defending_Pop-up_Attack_on_GUI_CVPR_2026_paper.html)  
 **代码**: https://github.com/YANGTUOMAO/LaSM  
 **领域**: 安全  
-**关键词**: GUI Agent、弹窗注入攻击、注意力对齐、逐层缩放、免训练防御
+**关键词**: GUI Agent、弹窗注入攻击、注意力对齐、逐层缩放、免训练防御  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/](https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/)  
 
 ## 一句话总结
 通过系统分析弹窗注入攻击如何扭曲 GUI Agent 的逐层注意力，作者发现深层注意力在"答对/答错"样本间会出现分歧，进而提出 LaSM——一种免训练、即插即用的逐层缩放机制，只放大中层语义层的注意力与 MLP 权重，把弹窗攻击下 Qwen2-VL-7B 的防御成功率从约 19% 提到 66% 以上，且几乎不损害正常任务能力。

@@ -14,13 +14,17 @@ tags:
   - "人体动作识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoBind: Motion Binding for Fine-Grained IMU-Video Pose Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_MoBind_Motion_Binding_for_Fine-Grained_IMU-Video_Pose_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/bbvisual/MoBind  
 **领域**: 人体理解 / 多模态对比学习 / IMU-视频对齐  
-**关键词**: IMU、骨架运动、层级对比学习、时序同步、跨模态检索、人体动作识别
+**关键词**: IMU、骨架运动、层级对比学习、时序同步、跨模态检索、人体动作识别  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/](https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/)  
 
 ## 一句话总结
 MoBind 用层级对比学习把可穿戴 IMU 信号与视频提取的 2D 骨架运动对齐——先把 IMU 对到"骨架运动"而非原始像素以滤掉无关背景、再把全身分解成各身体部位与对应 IMU 配对、最后在 token/局部/全局三个层级做对比并配一个掩码 token 预测辅助任务——从而在跨模态检索、亚秒级时序同步、人物/部位定位、动作识别四个下游任务上全面超越强基线。

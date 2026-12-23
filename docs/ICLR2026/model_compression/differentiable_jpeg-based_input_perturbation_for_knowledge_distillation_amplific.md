@@ -14,6 +14,9 @@ tags:
   - "交替优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable JPEG-based Input Perturbation for Knowledge Distillation Amplification via Conditional Mutual Information Maximization
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩 / 知识蒸馏  
 **关键词**: 知识蒸馏, 条件互信息(CMI), 可微 JPEG, 输入扰动, 冻结教师, 交替优化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/](https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/)  
 
 ## 一句话总结
 在冻结教师前面插一层**可微 JPEG 压缩层**，只训练 128 个量化参数来扰动教师输入、直接最大化教师的条件互信息(CMI)，从而让教师输出更"软"更有信息量的监督信号——一个即插即用、不改教师权重的蒸馏增益器，学生 Top-1 最高提升 4.11%。

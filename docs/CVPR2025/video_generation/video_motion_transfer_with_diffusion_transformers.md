@@ -13,13 +13,17 @@ tags:
   - "零样本"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiTFlow: Video Motion Transfer with Diffusion Transformers
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07776](https://arxiv.org/abs/2412.07776)  
 **代码**: [ditflow.github.io](https://ditflow.github.io)  
 **领域**: 图像恢复 / 视频运动迁移  
-**关键词**: 运动迁移, 扩散Transformer, 注意力运动流, 位置嵌入优化, 零样本
+**关键词**: 运动迁移, 扩散Transformer, 注意力运动流, 位置嵌入优化, 零样本  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/](https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/)  
 
 ## 一句话总结
 

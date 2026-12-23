@@ -13,6 +13,9 @@ tags:
   - "安全基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PluriHarms: Benchmarking the Full Spectrum of Human Judgments on AI Harm
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://jl3676.github.io/PluriHarms](https://jl3676.github.io/PluriHarms)  
 **代码**: 见项目页  
 **领域**: 安全  
-**关键词**: 多元安全、危害判断、标注者异见、个性化对齐、安全基准
+**关键词**: 多元安全、危害判断、标注者异见、个性化对齐、安全基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/](https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/)  
 
 ## 一句话总结
 PluriHarms 用"过采样生成 → 可解释特征抽取 → 遗传算法筛选"的自动化流水线，造出 150 条横跨"完全无害到明确有害"光谱、且刻意聚焦边界争议的 prompt，配上 100 名标注者的 15,000 条评分与人口学/心理特质，把"标注者异见"当成信号而非噪声来研究，并据此评测安全模型——发现个性化对齐能显著提升对人类危害判断的预测，但仍有很大改进空间。

@@ -13,13 +13,17 @@ tags:
   - "无梯度权重编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unmerge: Efficient Machine Unlearning via Task Arithmetic
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.38895](https://arxiv.org/abs/2609.38895)  
 **OpenReview**: [https://openreview.net/forum?id=i7Qt8F1GO0](https://openreview.net/forum?id=i7Qt8F1GO0)  
 **领域**: LLM 安全  
-**关键词**: 机器遗忘, 任务算术, 激活子空间, 模型合并逆问题, 无梯度权重编辑
+**关键词**: 机器遗忘, 任务算术, 激活子空间, 模型合并逆问题, 无梯度权重编辑  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/](https://papernotes.org/ICLR2027/llm_safety/unmerge_efficient_machine_unlearning_via_task_arithmetic/)  
 
 ## 一句话总结
 本文将近似机器遗忘重构为模型合并的逆问题，通过前向激活构建遗忘与保留子空间基，在低秩投影空间内无梯度地求解并减去遗忘任务向量，在 ResNet-50、ViT-S/16 及 Llama-3.2-3B 上以极低耗时实现更优的遗忘-保留权衡与表征保真度。

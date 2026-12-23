@@ -13,6 +13,9 @@ tags:
   - "收敛理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Sharpness-Aware Minimization with a Polyak-type Step size: A Theory-Grounded Scheduler
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/dimitris-oik/sam_sps  
 **领域**: 优化 / Sharpness-Aware Minimization  
 **关键词**: SAM, USAM, Polyak step size, 自适应学习率, 收敛理论  
+**网页版**: [https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/](https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/)  
 
 ## 一句话总结
 这篇论文把 Polyak step size 推广到 USAM/SAM，给出不依赖手工学习率调参的 sharpness-aware scheduler，并在凸优化理论和 CIFAR 实验中验证其稳定性与性能。

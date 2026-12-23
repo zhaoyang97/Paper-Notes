@@ -13,13 +13,17 @@ tags:
   - "语言模型预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Expanded Massive Multilingual Dataset for High-Performance Language Technologies (HPLT)
 
 **会议**: ACL 2025  
 **arXiv**: [2503.10267](https://arxiv.org/abs/2503.10267)  
 **代码**: [github](https://github.com/hplt-project/HPLT-textpipes)  
 **领域**: 其他（多语言数据集/语料库构建）  
-**关键词**: 多语言语料库, 网络爬取, 数据管线, 机器翻译, 语言模型预训练
+**关键词**: 多语言语料库, 网络爬取, 数据管线, 机器翻译, 语言模型预训练  
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/](https://papernotes.org/ACL2025/multilingual_mt/an_expanded_massive_multilingual_dataset_for_high-performance_language_technolog/)  
 
 ## 一句话总结
 

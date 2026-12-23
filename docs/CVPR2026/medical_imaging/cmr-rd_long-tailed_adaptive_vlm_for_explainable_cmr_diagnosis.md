@@ -9,6 +9,9 @@ tags:
   - "CMR诊断 / 长尾VLM / 强化学习后训练 / Thompson采样 / 病灶接地"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMR-RD: Long-Tailed Adaptive VLM for Explainable CMR Diagnosis
 
 **会议**: CVPR 2026  
@@ -16,6 +19,7 @@ tags:
 **代码**: 无  
 **领域**: 医学图像  
 **关键词**: CMR诊断 / 长尾VLM / 强化学习后训练 / Thompson采样 / 病灶接地  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/)  
 
 ## 一句话总结
 CMR-RD 是首个面向心脏磁共振（CMR）可解释诊断的视觉-语言模型，通过「医学对齐+思维链冷启动」打底，再用一种带 Thompson 采样动态配额的多阶段强化学习算法 GPPO 主动补强罕见病类别，并把病灶 IoU 接地写进奖励，在六类心脏病诊断上同时拿到最高准确率和最可信的推理链。

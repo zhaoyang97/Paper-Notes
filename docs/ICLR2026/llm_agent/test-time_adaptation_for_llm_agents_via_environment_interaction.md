@@ -12,13 +12,17 @@ tags:
   - "环境世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation for LLM Agents via Environment Interaction
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OH4PE0TDo0](https://openreview.net/forum?id=OH4PE0TDo0)  
 **代码**: https://github.com/r2llab/GTTA  
 **领域**: Agent  
-**关键词**: 测试时自适应, LLM Agent, 句法对齐, 动力学接地, 环境世界模型
+**关键词**: 测试时自适应, LLM Agent, 句法对齐, 动力学接地, 环境世界模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/](https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/)  
 
 ## 一句话总结
 针对 LLM Agent 部署到陌生网站 / 新工具集时的泛化失败，本文把失败拆成「句法失配」和「语义失配」两类，分别用一个在线学习的轻量适配向量（句法对齐 SA）和一段 persona 驱动的探索来在上下文里建一个语言化世界模型（动力学接地 DG），全程无需标注轨迹与微调，在 WebArena 多站点 split 上把成功率从 2% 拉到 23%。

@@ -13,13 +13,17 @@ tags:
   - "类人机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference Grounded Skill Discovery
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IaGf8Eh5Uo](https://openreview.net/forum?id=IaGf8Eh5Uo)  
 **代码**: 待确认（项目页 seungeunrho.github.io/projects/RGSD）  
 **领域**: 强化学习 / 无监督技能发现  
-**关键词**: 技能发现, 高自由度控制, 对比学习, 模仿学习, 类人机器人
+**关键词**: 技能发现, 高自由度控制, 对比学习, 模仿学习, 类人机器人  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/](https://papernotes.org/ICLR2026/reinforcement_learning/reference_grounded_skill_discovery/)  
 
 ## 一句话总结
 RGSD 用参考动作数据先把技能隐空间「接地」到一个语义有意义的单位超球面上（对比预训练），再在这个已结构化的空间里同时做模仿和探索，从而把无监督技能发现成功扩展到 69 自由度的 SMPL 类人机器人，既能高保真复现走/跑/侧移/出拳，又能发现风格一致的新变体。

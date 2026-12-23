@@ -13,13 +13,17 @@ tags:
   - "可解释AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DermaCon-IN: A Multi-concept Annotated Dermatological Image Dataset of Indian Skin Disorders
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06099](https://arxiv.org/abs/2506.06099)  
 **代码**: [GitHub](https://github.com/) / [Harvard Dataverse](https://dataverse.harvard.edu/)  
 **领域**: 医学图像  
-**关键词**: 皮肤病数据集, 印度肤色, 概念瓶颈模型, 层次分类, 可解释AI
+**关键词**: 皮肤病数据集, 印度肤色, 概念瓶颈模型, 层次分类, 可解释AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/](https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/)  
 
 ## 一句话总结
 构建了 DermaCon-IN——首个以印度肤色为主的密集标注皮肤病图像数据集（5,450 张 / 3,002 患者 / 245 种诊断），提供三级层次诊断标签、47 个病灶描述符和 49 个解剖位置标注，并用 CNN/ViT/概念瓶颈模型进行基准评测。

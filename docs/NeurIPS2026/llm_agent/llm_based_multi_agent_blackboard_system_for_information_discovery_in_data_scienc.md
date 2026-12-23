@@ -13,12 +13,16 @@ tags:
   - "自主响应机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-based Multi-Agent Blackboard System for Information Discovery in Data Science
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.01285](https://arxiv.org/abs/2510.01285)  
 **领域**: 大模型智能体  
 **关键词**: 黑板系统, 多智能体协同, 数据发现, 数据科学, 自主响应机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/](https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/)  
 
 ## 一句话总结
 针对真实数据科学中面对海量异构数据湖时单智能体上下文溢出及主从式智能体指令分发僵化的问题，本文提出基于传统AI黑板架构的去中心化多智能体系统，主智能体广播需求、子智能体自主竞标响应，端到端解决率相比最优基线提升 13%–57%，数据发现 F1 提升达 9%。

@@ -13,13 +13,17 @@ tags:
   - "工业缺陷检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATCH: Flow Matching for Multi-View Anomaly Detection
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.24375](https://arxiv.org/abs/2606.24375)  
 **代码**: [https://github.com/m-kruse98/MATCH](https://github.com/m-kruse98/MATCH)  
 **领域**: 异常检测 / 多视图视觉  
-**关键词**: 多视图异常检测, Flow Matching, 归一化流, 密度估计, 工业缺陷检测
+**关键词**: 多视图异常检测, Flow Matching, 归一化流, 密度估计, 工业缺陷检测  
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/](https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/)  
 
 ## 一句话总结
 MATCH 是首个基于 Flow Matching 的多视图异常检测方法，用 ODE 形式的连续归一化流在预训练特征空间上做密度估计，通过省略散度项实现实时推理（18.77 FPS），在 Real-IAD 和 MANTA-Tiny 两个基准上均取得 SOTA 的检测和分割性能。

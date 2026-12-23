@@ -13,13 +13,17 @@ tags:
   - "负样本数"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Consistency and Generalization of Contrastive Representation Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.02116](https://arxiv.org/abs/2605.02116)  
 **代码**: 无  
 **领域**: 自监督 / 表示学习 / 学习理论  
-**关键词**: 对比学习, 统计一致性, 校准不等式, 泛化界, 负样本数
+**关键词**: 对比学习, 统计一致性, 校准不等式, 泛化界, 负样本数  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/](https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/)  
 
 ## 一句话总结
 本文首次为对比表示学习 (CRL) 建立了"上游对比损失最小化等价于下游 AUC 型检索性能最优"的 Fisher / 统计一致性, 并给出依赖于正样本数 $n$ 和负样本数 $m$ 的精细泛化界 $O(1/m+1/\sqrt n)$ (监督) 与 $O(1/\sqrt m+1/\sqrt n)$ (自监督), 从而首次从理论上解释了 CLIP / SimCLR 使用上万负样本能持续涨点的现象。

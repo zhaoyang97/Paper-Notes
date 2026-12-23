@@ -13,6 +13,9 @@ tags:
   - "社会测量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Proxy Presumption: From Semantic Embeddings to Valid Social Measures
 
 **会议**: ACL 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 因果推断 / 计算社会科学 / 表征测量  
 **关键词**: 构念效度、语义嵌入、因果表征、反事实中和、社会测量  
+**网页版**: [https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/](https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/)  
 
 ## 一句话总结
 这篇论文指出 NLP 中把 embedding 几何距离直接命名为“创造力、偏见、创新性”等社会构念是一种 Proxy Presumption，并提出 Construct Validity Protocol 与 Counterfactual Neutralization 来把启发式 proxy 变成可验证的测量工具。

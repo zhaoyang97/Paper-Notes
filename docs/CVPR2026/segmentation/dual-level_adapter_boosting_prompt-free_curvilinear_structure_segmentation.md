@@ -13,13 +13,17 @@ tags:
   - "小样本微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dual-level_Adapter_Boosting_Prompt-free_Curvilinear_Structure_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/kylechuuuuu/SACM  
 **领域**: 语义分割 / 参数高效微调  
-**关键词**: 曲线结构分割, SAM 适配器, 无提示分割, 跨域泛化, 小样本微调
+**关键词**: 曲线结构分割, SAM 适配器, 无提示分割, 跨域泛化, 小样本微调  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/](https://papernotes.org/CVPR2026/segmentation/dual-level_adapter_boosting_prompt-free_curvilinear_structure_segmentation/)  
 
 ## 一句话总结
 在冻结的 SAM 编码器上插入「块内 + 块外」双层适配器，再配一个聚合多层特征的无提示解码器和双阶段掩码精修，仅用 18 张标注图（每数据集 3-shot）就能把视网膜血管、道路、轮胎纹、电线等 12 个差异极大的曲线结构数据集做到 SOTA，且对训练时没见过的新类/新分布有很强的零提示泛化。

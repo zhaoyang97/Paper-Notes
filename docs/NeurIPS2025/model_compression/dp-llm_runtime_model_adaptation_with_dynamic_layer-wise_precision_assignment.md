@@ -13,13 +13,17 @@ tags:
   - "相对误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-LLM: Runtime Model Adaptation with Dynamic Layer-wise Precision Assignment
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.06041](https://arxiv.org/abs/2508.06041)  
 **代码**: [github.com/SNU-ARC/DP-LLM](https://github.com/SNU-ARC/DP-LLM)  
 **领域**: 模型压缩 / 量化  
-**关键词**: 动态混合精度, 运行时适配, 层级量化敏感度, 端侧LLM推理, 相对误差
+**关键词**: 动态混合精度, 运行时适配, 层级量化敏感度, 端侧LLM推理, 相对误差  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/](https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/)  
 
 ## 一句话总结
 DP-LLM 发现每层的量化敏感度在解码步间动态变化，提出基于 relative error 的动态逐层精度选择机制，在运行时根据输入为每层分配精度（h-bit 或 l-bit），实现了优于静态混合精度的性能-延迟权衡。

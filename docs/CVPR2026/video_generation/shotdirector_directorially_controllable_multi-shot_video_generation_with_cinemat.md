@@ -13,13 +13,17 @@ tags:
   - "影视剪辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShotDirector: Directorially Controllable Multi-Shot Video Generation with Cinematographic Transitions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ShotDirector_Directorially_Controllable_Multi-Shot_Video_Generation_with_Cinematographic_Transitions_CVPR_2026_paper.html)  
 **代码**: [项目页](https://uknowsth.github.io/ShotDirector/)  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 多镜头视频生成、镜头转场、相机控制、扩散模型、影视剪辑
+**关键词**: 多镜头视频生成、镜头转场、相机控制、扩散模型、影视剪辑  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/](https://papernotes.org/CVPR2026/video_generation/shotdirector_directorially_controllable_multi-shot_video_generation_with_cinemat/)  
 
 ## 一句话总结
 ShotDirector 把"镜头转场该怎么剪"当成可控信号，给视频扩散模型同时注入参数级相机位姿（双分支 Plücker + 外参）和分层的剪辑模式感知提示（shot-aware mask），训练出能按导演意图生成 cut-in / cut-out / shot-reverse-shot / multi-angle 等专业转场的多镜头视频。

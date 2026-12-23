@@ -13,13 +13,17 @@ tags:
   - "Wasserstein距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/revisiting_generative_infrared_and_visible_image_fusion_based_on_human_cognitive/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/revisiting_generative_infrared_and_visible_image_fusion_based_on_human_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCLFuse: Revisiting Generative Infrared and Visible Image Fusion Based on Human Cognitive Laws
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26268](https://arxiv.org/abs/2510.26268)  
 **代码**: [https://github.com/lxq-jnu/HCLFuse](https://github.com/lxq-jnu/HCLFuse)  
 **领域**: 图像融合 / 生成模型  
-**关键词**: 红外-可见光融合, 变分信息瓶颈, 最优传输, 物理引导扩散, Wasserstein距离
+**关键词**: 红外-可见光融合, 变分信息瓶颈, 最优传输, 物理引导扩散, Wasserstein距离  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/revisiting_generative_infrared_and_visible_image_fusion_based_on_human_cognitive/](https://papernotes.org/NeurIPS2025/segmentation/revisiting_generative_infrared_and_visible_image_fusion_based_on_human_cognitive/)  
 
 ## 一句话总结
 HCLFuse 基于信息瓶颈原理和最优传输理论进行模态对齐，设计变分瓶颈编码器（VBE）+ 物理引导条件扩散模型，融合热传导/结构保持/物理一致性三种约束到扩散过程中，在 MSRS 数据集上梯度指标 AG 提升 69.87%，空间频率 SF 提升 39.41%。

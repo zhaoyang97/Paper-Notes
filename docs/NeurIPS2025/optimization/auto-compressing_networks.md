@@ -13,13 +13,17 @@ tags:
   - "持续学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Compressing Networks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09714](https://arxiv.org/abs/2506.09714)  
 **代码**: 有（论文中声明）  
 **领域**: 网络架构 / 模型压缩  
-**关键词**: 自动压缩, 残差连接, 层冗余, 前向连接, 持续学习
+**关键词**: 自动压缩, 残差连接, 层冗余, 前向连接, 持续学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/](https://papernotes.org/NeurIPS2025/optimization/auto-compressing_networks/)  
 
 ## 一句话总结
 Auto-Compressing Networks（ACN）用长程前向连接（所有层输出直接汇聚到最终输出）替代短残差连接，使得梯度的 Direct Gradient 成分远强于 Forward Gradient，隐式地将信息压缩到早期层——ViT 仅需 6 层达到标准 12 层性能，BERT 节省 75% 层数，还额外获得噪声鲁棒性（+6.4%）和持续学习抗遗忘（-18%）。

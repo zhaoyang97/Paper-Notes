@@ -13,13 +13,17 @@ tags:
   - "图像编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Timestep Rescheduling in Diffusion Inversion
 
 **会议**: ICML2026  
 **arXiv**: [2606.15389](https://arxiv.org/abs/2606.15389)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 图像生成与编辑  
-**关键词**: 扩散反演, DDIM, 时间步调度, 动态规划, 图像编辑
+**关键词**: 扩散反演, DDIM, 时间步调度, 动态规划, 图像编辑  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/](https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/)  
 
 ## 一句话总结
 作者发现扩散反演（diffusion inversion）的误差强烈依赖时间步大小、且随时间步索引呈"两端高中间低"的抛物线分布，于是提出一个免训练、零额外开销的非均匀时间步调度器 TRDI——先全局拉伸时间步、再用动态规划局部重排，把算力集中到误差大的区段，作为即插即用插件稳定提升各类反演方法在重建与编辑上的精度。

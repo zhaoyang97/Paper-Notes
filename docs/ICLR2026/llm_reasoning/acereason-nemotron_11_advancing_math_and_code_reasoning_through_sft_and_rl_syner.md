@@ -13,13 +13,17 @@ tags:
   - "超长过滤"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AceReason-Nemotron 1.1: Advancing Math and Code Reasoning through SFT and RL Synergy
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IaEqjWXd1d](https://openreview.net/forum?id=IaEqjWXd1d)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: 数学代码推理, SFT-RL协同, 课程式强化学习, 采样温度, 超长过滤
+**关键词**: 数学代码推理, SFT-RL协同, 课程式强化学习, 采样温度, 超长过滤  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/](https://papernotes.org/ICLR2026/llm_reasoning/acereason-nemotron_11_advancing_math_and_code_reasoning_through_sft_and_rl_syner/)  
 
 ## 一句话总结
 NVIDIA 系统性拆解了"监督微调（SFT）+ 大规模强化学习（RL）"在打造推理模型时的协同关系——通过扩 SFT 数据、按"熵≈0.3"调 RL 采样温度、分阶段延长回答长度，把一个 7B 模型（AceReason-Nemotron-1.1）刷到了 Qwen2.5-7B 同规模数学/代码推理的新 SOTA（AIME25 64.8、LiveCodeBench v6 52.1）。

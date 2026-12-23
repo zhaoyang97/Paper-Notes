@@ -13,13 +13,17 @@ tags:
   - "G-optimal design"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical and Optimal Algorithm for Linear Contextual Bandits with Rare Parameter Updates
 
 **会议**: ICML2026  
 **arXiv**: [2606.00984](https://arxiv.org/abs/2606.00984)  
 **代码**: 待确认  
 **领域**: 强化学习 / Bandit 理论  
-**关键词**: 线性 contextual bandit, batched bandit, rare parameter updates, minimax regret, G-optimal design
+**关键词**: 线性 contextual bandit, batched bandit, rare parameter updates, minimax regret, G-optimal design  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/](https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/)  
 
 ## 一句话总结
 在线性 contextual bandit 上，作者把过去"batched"一词隐式混淆的"何时拿到 reward"和"区间内能否依赖到达的 context"两个轴显式拆开，定义出"rare parameter updates"（只限制 reward-driven 参数更新次数、允许 reward-free 的 context 自适应）这个更贴近实际部署的设定；并据此提出两个仅需 $\mathcal O(\log\log T)$ 次参数更新的算法 BLCE-G 和 BLCE，前者首次在小-$K$ 与大-$K$ 两个 regime 同时达到 minimax-optimal regret $\widetilde{\mathcal O}(\sqrt{dT\log K}\wedge d\sqrt T)$，后者更进一步彻底去掉 G-optimal design 这个主算力瓶颈、把 runtime 砍到所有 optimal 算法中最低；并把同一思想扩到广义线性 bandit，得到不依赖最坏曲率参数 $\kappa$ 的 BGLE。

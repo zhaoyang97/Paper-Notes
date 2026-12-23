@@ -13,13 +13,17 @@ tags:
   - "数据集构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartCap: Mitigating Hallucination of Dense Chart Captioning
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.03164](https://arxiv.org/abs/2508.03164)  
 **代码**: [https://junyoung-00.github.io/ChartCap/](https://junyoung-00.github.io/ChartCap/)  
 **领域**: 幻觉检测  
-**关键词**: 图表理解, 视觉语言模型, 幻觉缓解, 图表描述, 数据集构建
+**关键词**: 图表理解, 视觉语言模型, 幻觉缓解, 图表描述, 数据集构建  
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/](https://papernotes.org/ICCV2025/hallucination/chartcap_mitigating_hallucination_of_dense_chart_captioning/)  
 
 ## 一句话总结
 

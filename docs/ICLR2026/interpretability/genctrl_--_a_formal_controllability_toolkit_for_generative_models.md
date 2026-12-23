@@ -13,13 +13,17 @@ tags:
   - "黑盒生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCtrl — A Formal Controllability Toolkit for Generative Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HJTFgDYoLO](https://openreview.net/forum?id=HJTFgDYoLO)  
 **代码**: https://github.com/apple/ml-genctrl  
 **领域**: 可解释性 / 控制理论 / 生成模型分析  
-**关键词**: 可控性, 可达性, PAC 界, 控制理论, 黑盒生成模型
+**关键词**: 可控性, 可达性, PAC 界, 控制理论, 黑盒生成模型  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/](https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/)  
 
 ## 一句话总结
 这篇论文把"用户与生成模型对话"建模成一个离散时间非线性控制系统，提出蒙特卡洛算法去估计模型的**可达集**与**可控集**，并给出分布无关、只需输出有界假设的 PAC（probably-approximately-correct）误差界，从而第一次能形式化地回答"这个生成模型到底可不可控"，实验发现现代 LLM 和文生图模型的可控性出人意料地脆弱且高度依赖任务设定。

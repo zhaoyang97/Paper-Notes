@@ -13,13 +13,17 @@ tags:
   - "训练自由方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisit What You See: Revealing Visual Semantics in Vision Tokens to Guide LVLM Decoding
 
 **会议**: ACL2026 Oral  
 **arXiv**: [2506.09522](https://arxiv.org/abs/2506.09522)  
 **代码**: https://github.com/bscho333/ReVisiT  
 **领域**: 多模态VLM  
-**关键词**: 视觉语言模型、幻觉抑制、解码策略、视觉 token、训练自由方法
+**关键词**: 视觉语言模型、幻觉抑制、解码策略、视觉 token、训练自由方法  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/](https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/)  
 
 ## 一句话总结
 ReVisiT 发现 LVLM 的视觉 token 本身已经编码了可解释的对象语义，并通过上下文约束词表、视觉 token 选择与 logit 融合，在不训练、不额外前向的情况下提升视觉 grounding 并降低幻觉。

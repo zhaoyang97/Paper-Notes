@@ -14,6 +14,9 @@ tags:
   - "自适应冗余分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARTS: Distribution-Aware Active Rollout Trajectory Shaping for Accelerating LLM Reinforcement Learning
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 论文摘要标注 "Source code available at: URL"（占位，待开源后确认）  
 **领域**: 强化学习 / LLM 推理训练 / 系统优化  
 **关键词**: GRPO, rollout 加速, 长尾分布, 主动塑形, 双端采样, 自适应冗余分配  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/](https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/)  
 
 ## 一句话总结
 DARTS 把 LLM RL 训练的 rollout 长尾瓶颈从"调度绕开"重新定义成"主动塑形分布"，通过 intra-prompt 冗余采样 + 双端长度采样 + 方差驱动的冗余预算分配，把模型的 rollout 长度分布显式压短压紧，在 Qwen 系列 3B–32B 模型上相比 VeRL 取得最高 1.77 倍加速，同时不损失下游精度。

@@ -14,6 +14,9 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-UCF: Unified Task-Conditioned LoRA Generation for Continual Learning in Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 高效微调 / 持续学习  
 **关键词**: LoRA, 持续学习, 超网络, 参数高效微调, 元学习, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/](https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/)  
 
 ## 一句话总结
 用一个共享超网络把每个任务的轻量嵌入即时翻译成全层 LoRA 更新，并用元对比 + 正交目标把任务嵌入推向近正交，从而在内存恒定（只占单个 adapter 的参数量）的前提下持续学习不遗忘。

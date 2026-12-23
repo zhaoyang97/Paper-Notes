@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookingGlass: Generative Anamorphoses via Laplacian Pyramid Warping
 
 **会议**: CVPR 2025 (Oral)  
 **arXiv**: [2504.08902](https://arxiv.org/abs/2504.08902)  
 **代码**: 无  
 **领域**: 图像生成 / 视觉错觉  
-**关键词**: 变形画, 拉普拉斯金字塔, 图像扭曲, 视觉错觉, 扩散模型
+**关键词**: 变形画, 拉普拉斯金字塔, 图像扭曲, 视觉错觉, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/](https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/)  
 
 ## 一句话总结
 本文提出LookingGlass方法，通过拉普拉斯金字塔扭曲（Laplacian Pyramid Warping）技术，将Visual Anagrams框架扩展到潜空间整流流模型和更广泛的空间变换类型，生成从正常视角和特定折射/反射视角看都有意义的变形画（Anamorphosis）图像。

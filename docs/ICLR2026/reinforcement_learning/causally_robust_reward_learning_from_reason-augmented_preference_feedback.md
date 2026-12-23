@@ -14,6 +14,9 @@ tags:
   - "任务迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causally Robust Reward Learning from Reason-Augmented Preference Feedback
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/mj-hwang/ReCouPLe](https://github.com/mj-hwang/ReCouPLe)  
 **领域**: reinforcement_learning  
 **关键词**: 偏好学习, 奖励建模, 因果混淆, 自然语言理由, 正交投影, 任务迁移  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/](https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/)  
 
 ## 一句话总结
 ReCouPLe 用一句自然语言理由（如"因为它避免了碰撞"）当作嵌入空间里的投影轴，把轨迹表征拆成"理由对齐"和"理由正交"两部分、只让偏好由对齐分量解释，从而剥离与偏好虚假相关的干扰特征，在分布偏移和跨任务零样本迁移上显著超过纯二元偏好基线。

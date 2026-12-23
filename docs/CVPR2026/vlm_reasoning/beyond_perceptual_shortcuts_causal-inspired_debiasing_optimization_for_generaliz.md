@@ -13,13 +13,17 @@ tags:
   - "排斥式 KL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Perceptual Shortcuts: Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning in Lightweight MLLMs
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.01324](https://arxiv.org/abs/2605.01324)  
 **代码**: https://github.com/falonss703/VideoThinker （有）  
 **领域**: 多模态VLM / 视频推理 / 强化学习  
-**关键词**: 轻量级 MLLM、感知捷径、因果去偏、RL 微调、排斥式 KL
+**关键词**: 轻量级 MLLM、感知捷径、因果去偏、RL 微调、排斥式 KL  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/)  
 
 ## 一句话总结
 本文发现 RL（GRPO）微调会逼着轻量级（3B）视频 MLLM 走"感知捷径"而非真推理，于是先训一个专门学捷径的"偏置模型"，再用一个把 KL 散度符号反过来的排斥式目标（CDPO）把主模型从偏置模型推开，仅用 1% 数据就在 CLEVRER 上比 GRPO 提升 14.2%。

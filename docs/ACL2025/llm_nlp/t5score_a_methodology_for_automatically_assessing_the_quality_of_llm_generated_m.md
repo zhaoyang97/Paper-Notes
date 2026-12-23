@@ -13,13 +13,17 @@ tags:
   - "多文档分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T5Score: A Methodology for Automatically Assessing the Quality of LLM Generated Multi-Document Topic Sets
 
 **会议**: ACL 2025  
 **arXiv**: [2407.17390](https://arxiv.org/abs/2407.17390)  
 **代码**: [GitHub](https://github.com/itamartrainin/Tpower5Score)  
 **领域**: LLM/NLP  
-**关键词**: 主题提取评估, 自由文本主题, LLM-as-Judge, 标注者一致性, 多文档分析
+**关键词**: 主题提取评估, 自由文本主题, LLM-as-Judge, 标注者一致性, 多文档分析  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/](https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/)  
 
 ## 一句话总结
 

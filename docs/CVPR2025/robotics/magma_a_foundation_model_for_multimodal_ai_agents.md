@@ -13,13 +13,17 @@ tags:
   - "空间智能"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magma: A Foundation Model for Multimodal AI Agents
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.13130](https://arxiv.org/abs/2502.13130)  
 **代码**: [https://microsoft.github.io/Magma](https://microsoft.github.io/Magma) (开源)  
 **领域**: Agent / Robotics / 多模态VLM  
-**关键词**: 多模态代理、视觉-语言-动作模型、UI导航、机器人操控、空间智能
+**关键词**: 多模态代理、视觉-语言-动作模型、UI导航、机器人操控、空间智能  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/](https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/)  
 
 ## 一句话总结
 Magma 通过在图像上标注可交互区域（Set-of-Mark）和在视频中标注运动轨迹（Trace-of-Mark），将 UI 截图、机器人数据和人类操作视频统一到同一个预训练框架中，使单一模型同时具备多模态理解和跨域动作预测能力，在 UI 导航和机器人操控上均取得 SOTA。

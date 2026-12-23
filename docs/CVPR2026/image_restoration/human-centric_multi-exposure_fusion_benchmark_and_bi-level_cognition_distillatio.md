@@ -13,13 +13,17 @@ tags:
   - "人眼感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Centric Multi-Exposure Fusion: Benchmark and Bi-level Cognition Distillation Framework
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shang_Human-Centric_Multi-Exposure_Fusion_Benchmark_and_Bi-level_Cognition_Distillation_Framework_CVPR_2026_paper.html)  
 **代码**: https://github.com/501586528/HC-MEF  
 **领域**: 图像恢复 / 多曝光融合 / 低层视觉 / 脑电认知引导  
-**关键词**: 多曝光融合、EEG 脑电、双层优化、知识蒸馏、人眼感知
+**关键词**: 多曝光融合、EEG 脑电、双层优化、知识蒸馏、人眼感知  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/](https://papernotes.org/CVPR2026/image_restoration/human-centric_multi-exposure_fusion_benchmark_and_bi-level_cognition_distillatio/)  
 
 ## 一句话总结
 本文把人类脑电（EEG）认知信号引入多曝光融合（MEF）：先构建首个 MEF-EEG 配对数据集 Cog-Expo，再用「双层优化」把一个受脑电引导的 Teacher 的认知知识蒸馏给一个**只用图像、推理时无需脑电**的 Student，在 MEF 基准上达到 SOTA 且融合结果更贴合人眼感知。

@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transfer Learning Beyond the Standard Model
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19168](https://arxiv.org/abs/2510.19168)  
 **代码**: 无（使用Quijote模拟数据集，公开）  
 **领域**: 物理学  
-**关键词**: 迁移学习, 宇宙学推断, ΛCDM, 负迁移, 基础模型
+**关键词**: 迁移学习, 宇宙学推断, ΛCDM, 负迁移, 基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/](https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/)  
 
 ## 一句话总结
 研究从标准宇宙学模型（ΛCDM）预训练的神经网络能否迁移到超越标准模型的场景（大质量中微子、修改引力、原初非高斯性），发现dummy node架构可将模拟需求降低一个数量级，但当参数存在强物理简并（如σ₈-Mν）时会出现负迁移。

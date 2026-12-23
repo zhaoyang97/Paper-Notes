@@ -13,6 +13,9 @@ tags:
   - "注意力遮蔽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/deeplearning-wisc/vauq  
 **领域**: 多模态VLM  
 **关键词**: LVLM自评估, 不确定性量化, 幻觉检测, 视觉证据, 注意力遮蔽  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/](https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/)  
 
 ## 一句话总结
 本文提出 VAUQ，用图像信息分数和注意力驱动的核心区域遮蔽来衡量 LVLM 的回答是否真正依赖视觉证据，从而在无需训练和外部评估器的情况下更可靠地做多模态自评估与幻觉检测。

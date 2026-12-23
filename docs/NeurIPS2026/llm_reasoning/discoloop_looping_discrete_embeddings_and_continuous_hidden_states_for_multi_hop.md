@@ -13,12 +13,16 @@ tags:
   - "表示失配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.00341](https://arxiv.org/abs/2607.00341)  
 **领域**: Reasoning  
-**关键词**: 循环Transformer, 隐式多跳推理, 离散嵌入对齐, 软解码操作算子, 表示失配
+**关键词**: 循环Transformer, 隐式多跳推理, 离散嵌入对齐, 软解码操作算子, 表示失配  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/](https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/)  
 
 ## 一句话总结
 针对循环Transformer在隐式多跳推理中因中间连续隐状态与离散嵌入表征失配导致的泛化瓶颈，DiscoLoop在循环残差流中联合传递连续隐状态与经软解码重编码的离散嵌入通道，实现了低训练步数下接近100%的分布外多跳泛化并在预训练大模型上取得持续增益。

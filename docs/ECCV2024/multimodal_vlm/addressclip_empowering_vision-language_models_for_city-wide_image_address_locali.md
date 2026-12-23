@@ -13,13 +13,17 @@ tags:
   - "视觉-语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AddressCLIP: Empowering Vision-Language Models for City-wide Image Address Localization
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.08156](https://arxiv.org/abs/2407.08156)  
 **代码**: [GitHub](https://github.com/xsx1001/AddressCLIP)  
 **领域**: 多模态VLM  
-**关键词**: 图像地址定位, CLIP, 对比学习, 流形学习, 视觉-语言模型
+**关键词**: 图像地址定位, CLIP, 对比学习, 流形学习, 视觉-语言模型  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)  
 
 ## 一句话总结
 

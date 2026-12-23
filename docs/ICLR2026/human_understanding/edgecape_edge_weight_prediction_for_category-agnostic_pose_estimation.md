@@ -12,6 +12,9 @@ tags:
   - "图变换器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EdgeCAPE：边权预测用于类别无关姿态估计
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **领域**: 3D视觉 / 姿态估计 / 少样本学习  
 **关键词**: 类别无关姿态估计、图预测、边权学习、图变换器  
 **作者**: Or Hirschorn, Shai Avidan (Tel Aviv University)  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/](https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/)  
 
 ## 一句话总结
 

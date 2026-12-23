@@ -16,6 +16,9 @@ tags:
   - "吸收态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence Analysis of Tsetlin Machines under Noise-Free and Noisy Training Conditions: From 2 Bits to k Bits
 
 **会议**: ICLR 2026  
@@ -23,6 +26,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 可解释机器学习 / Tsetlin Machine 收敛性  
 **关键词**: Tsetlin Machine, 学习自动机, 收敛性证明, 命题逻辑, 标签噪声, 吸收态  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/](https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/)  
 
 ## 一句话总结
 本文把 Tsetlin Machine（TM）的收敛性理论从已有的 1-bit、2-bit XOR 一路推进到 2-bit AND/OR、含噪声训练以及一般的 k-bit 情形，证明了 TM 在无噪声/无关变量下几乎必然收敛到正确逻辑算子、在错误标签下虽不收敛但仍能高效学习，并揭示了超参 $T$ 与 OR 算子「单子句联合表示多个子模式」这一独特机制。

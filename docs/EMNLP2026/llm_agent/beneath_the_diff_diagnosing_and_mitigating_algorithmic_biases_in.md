@@ -13,13 +13,17 @@ tags:
   - "多轴多样性诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1029/)  
 **代码**: [https://github.com/bowei-he/DAPS](https://github.com/bowei-he/DAPS)  
 **领域**: LLM Agent  
-**关键词**: 代码级自主研究循环、算法模式坍塌、多样性感知提案采样、Goodhart效应、多轴多样性诊断
+**关键词**: 代码级自主研究循环、算法模式坍塌、多样性感知提案采样、Goodhart效应、多轴多样性诊断  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/](https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/)  
 
 ## 一句话总结
 本文首次系统诊断了基于代码编辑的自主研究循环（ARL）中的“算法模式坍塌”病理（表面代码差异多样但底层机制严重收敛、域内指标收益对留出评估过拟合2.0-2.6倍），并提出了包含类别覆盖重加权、持久编辑记忆和基于审计验证门的轻量缓解框架 DAPS，将语义聚类衰减降低 69.1% 并使盲测保真度相对提升 83.7%。

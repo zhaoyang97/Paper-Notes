@@ -13,13 +13,17 @@ tags:
   - "物理约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINO: Person-Interaction Noise Optimization for Long-Duration and Customizable Motion Generation of Arbitrary-Sized Groups
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.19292](https://arxiv.org/abs/2507.19292)  
 **代码**: [GitHub](https://sinc865.github.io/pino/)  
 **领域**: 运动生成/扩散模型  
-**关键词**: 多人交互生成, 噪声优化, training-free, 运动扩散模型, 物理约束
+**关键词**: 多人交互生成, 噪声优化, training-free, 运动扩散模型, 物理约束  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/](https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/)  
 
 ## 一句话总结
 

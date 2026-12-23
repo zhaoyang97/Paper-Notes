@@ -14,13 +14,17 @@ tags:
   - "收敛保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Gradient VI: Guarantees for Non-Conjugate Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19163](https://arxiv.org/abs/2510.19163)  
 **代码**: 无  
 **领域**: 优化 / 变分推断  
-**关键词**: 自然梯度, 变分推断, 非共轭模型, 镜像下降, 相对光滑性, 收敛保证
+**关键词**: 自然梯度, 变分推断, 非共轭模型, 镜像下降, 相对光滑性, 收敛保证  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/)  
 
 ## 一句话总结
 

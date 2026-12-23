@@ -13,6 +13,9 @@ tags:
   - "解码加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TyphoonMLA: A Mixed Naive-Absorb MLA Kernel For Shared Prefix
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/huawei-csl/TyphoonMLA-community  
 **领域**: LLM效率  
 **关键词**: MLA推理, shared prefix, attention kernel, KV-cache, 解码加速  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/](https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/)  
 
 ## 一句话总结
 TyphoonMLA 发现 shared prefix 场景下 MLA 解码的共享段更适合用 naive 计算、非共享段仍适合用 absorb 计算，于是把同一次 attention 拆成两路 kernel 并用 LSE 合并，在不改模型精度和不训练的前提下，把 MLA attention 吞吐最高提升到约 $3.24\times$，端到端 token 生成率最高提升 $1.48\times$。

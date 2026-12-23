@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KRAMABENCH: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fZfUdeCC5X](https://openreview.net/forum?id=fZfUdeCC5X)  
 **代码**: https://github.com/mitdbg/Kramabench (有)  
 **领域**: Agent / 数据科学 Benchmark  
-**关键词**: 数据湖、端到端数据科学、Agentic 系统、Pipeline 设计、评测基准
+**关键词**: 数据湖、端到端数据科学、Agentic 系统、Pipeline 设计、评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/](https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/)  
 
 ## 一句话总结
 KRAMABENCH 用 6 个真实领域、24 个数据源、1700+ 文件、104 个人工精校任务，构建了一个让 AI 系统从「脏数据湖」一路走到「洞察」的端到端数据科学基准，并配套「端到端自动化 / Pipeline 设计 / 子任务实现」三档评估，结果显示最强系统在全量数据湖下端到端正确率只有 55.83%，离 76.75% 的人类基线还很远。

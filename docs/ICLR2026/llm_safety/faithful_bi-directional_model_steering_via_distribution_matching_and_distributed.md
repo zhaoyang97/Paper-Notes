@@ -13,13 +13,17 @@ tags:
   - "LLM 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful Bi-Directional Model Steering via Distribution Matching and Distributed Interchange Interventions
 
 **会议**: ICLR2026  
 **arXiv**: [2602.05234](https://arxiv.org/abs/2602.05234)  
 **代码**: [colored-dye/concept_das](https://github.com/colored-dye/concept_das)  
 **领域**: AI安全  
-**关键词**: model steering, 分布匹配, interchange intervention, 机制可解释性, LLM 安全
+**关键词**: model steering, 分布匹配, interchange intervention, 机制可解释性, LLM 安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/](https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/)  
 
 ## 一句话总结
 提出 Concept DAS (CDAS)，通过 Jensen-Shannon 散度分布匹配目标和 distributed interchange intervention (DII) 实现双向模型引导，在安全场景（绕过拒绝、消除后门）中实现系统性控制且保持模型通用能力。

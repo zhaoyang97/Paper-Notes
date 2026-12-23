@@ -13,13 +13,17 @@ tags:
   - "非欧几里得 LMO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error Feedback for Muon and Friends
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rex7s82Iav](https://openreview.net/forum?id=rex7s82Iav)  
 **代码**: 待确认  
 **领域**: 优化  
-**关键词**: 分布式优化、通信压缩、Error Feedback、Muon、非欧几里得 LMO
+**关键词**: 分布式优化、通信压缩、Error Feedback、Muon、非欧几里得 LMO  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/](https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/)  
 
 ## 一句话总结
 本文提出 **EF21-Muon**——首个把 error feedback 推广到非欧几里得几何的、带严格收敛保证的通信高效分布式 LMO 优化器，关掉压缩即退化为 Muon/Scion/Gluon，在 NanoGPT 上实现最高 7× 通信节省且精度无损。

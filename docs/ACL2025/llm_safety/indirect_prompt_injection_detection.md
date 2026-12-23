@@ -15,6 +15,9 @@ tags:
   - "over-defense"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Indirect Prompt Injection Attacks Be Detected and Removed?
 
 **会议**: ACL 2025  
@@ -22,7 +25,8 @@ tags:
 **代码**: [GitHub](https://github.com/LukeChen-go/indirect-pia-detection)  
 **机构**: NUS & HKUST
 **领域**: LLM安全  
-**关键词**: indirect prompt injection, detection, removal, filtering, segmentation, extraction, over-defense
+**关键词**: indirect prompt injection, detection, removal, filtering, segmentation, extraction, over-defense  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/](https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/)  
 
 ## 一句话总结
 

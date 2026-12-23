@@ -13,13 +13,17 @@ tags:
   - "SigLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2D: Selective Spectral Decay for Quantization-Friendly Conditioning of Neural Activations
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chavan_S2D_Selective_Spectral_Decay_for_Quantization-Friendly_Conditioning_of_Neural_Activations_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 激活离群值、低比特量化、谱正则化、奇异值、SigLIP
+**关键词**: 激活离群值、低比特量化、谱正则化、奇异值、SigLIP  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/](https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/)  
 
 ## 一句话总结
 S2D 把激活离群值的根因定位到权重矩阵被"撑大"的少数主奇异值上，在微调阶段只对这几个最大奇异值做选择性谱衰减，从而在不重训练的前提下把模型调成"量化友好"的形态，W4A4 PTQ 在 ImageNet 上最多涨 7%。

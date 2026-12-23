@@ -12,13 +12,17 @@ tags:
   - "navigation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Spatial World Models from Sparse Transitional Episodic Memories
 
 **会议**: ICLR2026  
 **arXiv**: [2505.13696](https://arxiv.org/abs/2505.13696)  
 **代码**: 待确认  
 **领域**: 机器人  
-**关键词**: world model, episodic memory, spatial reasoning, cognitive map, navigation
+**关键词**: world model, episodic memory, spatial reasoning, cognitive map, navigation  
+**网页版**: [https://papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/](https://papernotes.org/ICLR2026/others/building_spatial_world_models_from_sparse_transitional_episodic_memories/)  
 
 ## 一句话总结
 提出 Episodic Spatial World Model (ESWM)，从稀疏、不连续的情景记忆（one-step transitions）中构建空间世界模型，其潜空间自发涌现出与环境拓扑对齐的认知地图，并支持零样本探索和导航。

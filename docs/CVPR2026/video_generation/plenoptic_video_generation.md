@@ -13,13 +13,17 @@ tags:
   - "Plücker raymap"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plenoptic Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_Plenoptic_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 research.nvidia.com/labs/dir/plenopticdreamer）  
 **领域**: 视频生成  
-**关键词**: 相机可控视频生成、视频重渲染、自回归、时空记忆、Plücker raymap
+**关键词**: 相机可控视频生成、视频重渲染、自回归、时空记忆、Plücker raymap  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/](https://papernotes.org/CVPR2026/video_generation/plenoptic_video_generation/)  
 
 ## 一句话总结
 PlenopticDreamer 把"沿任意相机轨迹重渲染输入视频"做成一个**自回归、多进单出**的扩散模型：每生成一个新视角时，从已生成视频构成的记忆库里按 3D 视锥可见度检索出最相关的若干段历史视频作为条件，再配合渐进式上下文扩张与自条件训练，从而让不同相机轨迹下被"脑补"出来的遮挡区域保持时空一致，在 Basic / Agibot 两个基准上的视角同步指标大幅超过 ReCamMaster 等单视图方法。

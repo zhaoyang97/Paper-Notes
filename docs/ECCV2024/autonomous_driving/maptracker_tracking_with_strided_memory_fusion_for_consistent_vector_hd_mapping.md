@@ -13,13 +13,17 @@ tags:
   - "时间一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapTracker: Tracking with Strided Memory Fusion for Consistent Vector HD Mapping
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.15951](https://arxiv.org/abs/2403.15951)  
 **代码**: 有 ([https://map-tracker.github.io](https://map-tracker.github.io))  
 **领域**: 自动驾驶 / 高精地图  
-**关键词**: 向量高精地图, 追踪范式, 记忆机制, BEV感知, 时间一致性
+**关键词**: 向量高精地图, 追踪范式, 记忆机制, BEV感知, 时间一致性  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)  
 
 ## 一句话总结
 

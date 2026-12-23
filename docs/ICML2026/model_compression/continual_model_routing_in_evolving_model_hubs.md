@@ -14,6 +14,9 @@ tags:
   - "experience replay"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Model Routing in Evolving Model Hubs
 
 **会议**: ICML 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 有（论文标注，仓库地址待补）  
 **领域**: 持续学习 / 模型路由 / 嵌入式检索  
 **关键词**: continual learning, pre-inference routing, model hub, contrastive embedding, anchoring, experience replay  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/](https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/)  
 
 ## 一句话总结
 当模型 hub 里的可用专家从几百涨到上千、还在持续新增/淘汰时，传统"训一次路由器"或"纯检索 model card"都顶不住；作者把这个问题形式化成"持续分类（label space 不断长大）"，搭出 CMRBench 这个跨 4 期、超过 2000 个候选模型的基准，并提出 CARvE——一个用对比嵌入打分、用 checkpoint anchoring 防漂移、用结构化负样本回放维持判别力的持续路由器，在 D-Acc 上比标准 LoRA 重放高 5 个点、遗忘只有它的 1/2。

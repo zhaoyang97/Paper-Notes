@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IREU: Identity-Related Encoder-Only Unlearning for Customized Portrait Generation
 
 **会议**: ECCV2026  
 **arXiv**: [2606.29880](https://arxiv.org/abs/2606.29880)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 身份遗忘, 定制人像生成, 编码器微调, Face-Swap, 隐私保护
+**关键词**: 身份遗忘, 定制人像生成, 编码器微调, Face-Swap, 隐私保护  
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/](https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "XLSR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XLSR-MamBo: Scaling the Hybrid Mamba-Attention Backbone for Audio Deepfake Detection
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02944](https://arxiv.org/abs/2601.02944)  
 **代码**: [GitHub](https://github.com/saki-ciallo/XLSR-MamBo)  
 **领域**: AI安全 / 语音伪造检测  
-**关键词**: 音频深度伪造检测, Mamba, 混合架构, 状态空间模型, XLSR
+**关键词**: 音频深度伪造检测, Mamba, 混合架构, 状态空间模型, XLSR  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/](https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/)  
 
 ## 一句话总结
 提出 XLSR-MamBo 框架，系统探索 Mamba-Attention 混合架构在音频深度伪造检测中的四种拓扑设计和多种 SSM 变体（Mamba2、Hydra、GDN），其中 MamBo-3-Hydra 利用 Hydra 的原生双向建模达到多个基准上的竞争性能，且增加骨干深度可有效缓解浅层模型的性能不稳定。

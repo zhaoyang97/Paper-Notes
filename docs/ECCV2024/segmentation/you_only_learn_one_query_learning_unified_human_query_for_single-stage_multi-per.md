@@ -13,13 +13,17 @@ tags:
   - "实例分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Only Learn One Query: Learning Unified Human Query for Single-Stage Multi-Person Multi-Task Human-Centric Perception
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.05525](https://arxiv.org/abs/2312.05525)  
 **代码**: [https://github.com/lishuhuai527/COCO-UniHuman](https://github.com/lishuhuai527/COCO-UniHuman)  
 **领域**: 图像分割  
-**关键词**: 人体感知, 统一查询, 多任务学习, DETR, 实例分割
+**关键词**: 人体感知, 统一查询, 多任务学习, DETR, 实例分割  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)  
 
 ## 一句话总结
 

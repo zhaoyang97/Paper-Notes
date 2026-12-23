@@ -13,6 +13,9 @@ tags:
   - "预算分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGV-KV: Text-Grounded KV Eviction for Vision-Language Models
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文中提供 "Code Link"，正式仓库待开源  
 **领域**: 多模态VLM  
 **关键词**: VLM 推理加速, KV cache eviction, 模态间注意力, 文本引导, 预算分配  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/)  
 
 ## 一句话总结
 TGV-KV 通过"用文本注意力来支配视觉 KV"的三件套——按 text-vision 注意力分层预算、用主导文本 token 加权重排视觉重要性、并在驱逐时优先保住文本 KV——把为纯文本 LLM 设计的 KV eviction 思路成功迁移到 VLM，在 LLaVA-NeXT/Qwen3-VL 上 5% 保留率下仍能保住接近满 KV 的精度，吞吐量提升 52.6%。

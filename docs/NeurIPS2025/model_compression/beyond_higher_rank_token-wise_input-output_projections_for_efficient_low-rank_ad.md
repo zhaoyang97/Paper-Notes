@@ -13,13 +13,17 @@ tags:
   - "PEFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Higher Rank: Token-wise Input-Output Projections for Efficient Low-Rank Adaptation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23123](https://arxiv.org/abs/2510.23123)  
 **代码**: [https://github.com/Leopold1423/toplora-neurips25](https://github.com/Leopold1423/toplora-neurips25)  
 **领域**: 参数高效微调  
-**关键词**: LoRA, 低秩适配, Token级自适应, 输入输出投影, PEFT
+**关键词**: LoRA, 低秩适配, Token级自适应, 输入输出投影, PEFT  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/](https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/)  
 
 ## 一句话总结
 TopLoRA 从输入-输出投影角度分析 LoRA 的表达能力，发现所有 token 共享同一投影矩阵是关键瓶颈，提出通过可学习的 token 级对角矩阵 $\Sigma_X$ 动态调整 LoRA 权重（$\Delta W_X = B\Sigma_X A$），在不增加秩的前提下实现细粒度适配，跨任务一致优于 LoRA 2-3%。

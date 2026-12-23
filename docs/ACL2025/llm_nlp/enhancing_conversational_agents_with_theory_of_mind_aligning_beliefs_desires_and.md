@@ -13,13 +13,17 @@ tags:
   - "LatentQA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Conversational Agents with Theory of Mind: Aligning Beliefs, Desires, and Intentions for Human-Like Interaction
 
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.14171](https://arxiv.org/abs/2502.14171)  
 **代码**: 有（论文提及代码仓库）  
 **领域**: 其他  
-**关键词**: Theory of Mind, BDI 框架, 对话对齐, LLM 可解释性, LatentQA
+**关键词**: Theory of Mind, BDI 框架, 对话对齐, LLM 可解释性, LatentQA  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/](https://papernotes.org/ACL2025/llm_nlp/enhancing_conversational_agents_with_theory_of_mind_aligning_beliefs_desires_and/)  
 
 ## 一句话总结
 

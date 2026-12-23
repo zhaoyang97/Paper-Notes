@@ -13,6 +13,9 @@ tags:
   - "CoT 可迁移性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Potential of CoT for Reasoning: A Closer Look at Trace Dynamics
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 可解释性 / CoT 推理轨迹分析  
 **关键词**: CoT, 推理轨迹, potential, 推理洞察, CoT 可迁移性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/](https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/)  
 
 ## 一句话总结
 

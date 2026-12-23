@@ -13,12 +13,16 @@ tags:
   - "熵正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTRV: Test-Time Reinforcement Learning for Vision Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Singh_TTRV_Test-Time_Reinforcement_Learning_for_Vision_Language_Models_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  
-**关键词**: 测试时强化学习, GRPO, 无监督奖励, VLM 自适应, 熵正则化
+**关键词**: 测试时强化学习, GRPO, 无监督奖励, VLM 自适应, 熵正则化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/)  
 
 ## 一句话总结
 TTRV 让现成的解码器型 VLM 在推理阶段、对着**无标签**的测试数据直接做强化学习——靠"模型自己输出的频率"和"输出分布的熵"两个自监督奖励驱动 GRPO，在 16 个数据集上物体识别平均涨 24.6%、VQA 平均涨 10.0%，甚至把 InternVL3-8B 的 ImageNet 识别推到超过 GPT-4o。

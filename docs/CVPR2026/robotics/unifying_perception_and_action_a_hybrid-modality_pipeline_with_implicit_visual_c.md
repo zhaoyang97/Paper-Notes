@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Perception and Action: A Hybrid-Modality Pipeline with Implicit Visual Chain-of-Thought for Robotic Action Generation (VITA)
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Unifying_Perception_and_Action_A_Hybrid-Modality_Pipeline_with_Implicit_Visual_CVPR_2026_paper.html)  
 **代码**: https://vita-cvpr26.github.io/ （项目页）  
 **领域**: 机器人 / 具身智能 / Vision-Language-Action  
-**关键词**: VLA、视觉链式思维、共享码本、前向/逆向动力学、机器人操作
+**关键词**: VLA、视觉链式思维、共享码本、前向/逆向动力学、机器人操作  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/](https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/)  
 
 ## 一句话总结
 VITA 提出用一个"视觉-动作共享的离散隐空间"统一感知与控制：VLM 主干自回归生成的同一串 token 被同时解码成"未来视频帧"和"机器人动作"，从而把视觉预测当作动作生成的归纳偏置（隐式视觉 CoT），既弥合视觉观测与低维动作之间的模态鸿沟、又避免"先预测图再动作"范式的训练不稳和高延迟，在 CALVIN/LIBERO/SimplerEnv 上分别提升 14.5%/9.6%/12.1%、真实世界 6 任务平均成功率 80.5%。

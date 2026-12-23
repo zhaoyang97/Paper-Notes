@@ -13,6 +13,9 @@ tags:
   - "运动解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMIC: Mask-Injected Manipulation Video Generation with Interaction Control
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频生成 / 具身操作 / 可控视频扩散  
 **关键词**: 操作视频生成, 参考视频驱动, 交互掩码, 图生视频扩散, 运动解耦  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/](https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/)  
 
 ## 一句话总结
 MIMIC 把"生成操作视频"拆成两阶段——先用交互-运动感知（IMA）注意力从参考视频里学出一串语义掩码作为运动轨迹，再用 Pair Prompt Control 把掩码渲染成画面，从而在保留接触丰富的操作语义的同时生成高保真、可控的操作视频。

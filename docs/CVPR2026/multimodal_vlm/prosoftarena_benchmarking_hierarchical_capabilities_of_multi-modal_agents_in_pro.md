@@ -13,13 +13,17 @@ tags:
   - "人机协作评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProSoftArena: Benchmarking Hierarchical Capabilities of Multi-modal Agents in Professional Software Environments
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ai_ProSoftArena_Benchmarking_Hierarchical_Capabilities_of_Multi-modal_Agents_in_Professional_Software_CVPR_2026_paper.html)  
 **代码**: https://prosoftarena.github.io （项目主页）  
 **领域**: 多模态VLM / Agent  
-**关键词**: 多模态智能体, 专业软件, 能力分级基准, 真实虚拟机环境, 人机协作评测
+**关键词**: 多模态智能体, 专业软件, 能力分级基准, 真实虚拟机环境, 人机协作评测  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/](https://papernotes.org/CVPR2026/multimodal_vlm/prosoftarena_benchmarking_hierarchical_capabilities_of_multi-modal_agents_in_pro/)  
 
 ## 一句话总结
 ProSoftArena 是首个面向**专业软件**（CAD、ChemDraw、ArcGIS、Photoshop 等 13 款）的多模态智能体基准，它把智能体能力划成 L1–L5 五级，在真实 Windows 虚拟机里用执行结果自动判分，并独创"人在回路"评测，结果显示最强智能体在软件级任务（L2）成功率仅 20.6%、跨软件工作流（L3）几乎全军覆没。

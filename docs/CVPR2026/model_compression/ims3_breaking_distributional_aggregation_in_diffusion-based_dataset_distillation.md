@@ -13,13 +13,17 @@ tags:
   - "分布覆盖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMS3: Breaking Distributional Aggregation in Diffusion-Based Dataset Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_IMS3_Breaking_Distributional_Aggregation_in_Diffusion-Based_Dataset_Distillation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Westlake-AGI-Lab/IMS3  
 **领域**: 模型压缩 / 数据集蒸馏 / 扩散模型  
-**关键词**: 数据集蒸馏, 扩散模型, DDIM 反演, 子组采样, 分布覆盖
+**关键词**: 数据集蒸馏, 扩散模型, DDIM 反演, 子组采样, 分布覆盖  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/](https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/)  
 
 ## 一句话总结
 针对扩散式数据集蒸馏「样本过度聚集在高密度区、缺乏判别性边界样本」的痛点，IMS3 用 DDIM 反演的不稳定性做微调（IM）把生成分布往低密度区拉宽，再用免训练的子组采样（S3）按类心相似度挑出既贴近真实、又彼此可分的合成子集，在 ImageWoof / ImageNette / ImageIDC 上刷新扩散式蒸馏 SOTA。

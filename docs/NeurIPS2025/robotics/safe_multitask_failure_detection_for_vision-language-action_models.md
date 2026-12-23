@@ -13,13 +13,17 @@ tags:
   - "MLP/LSTM检测器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFE: Multitask Failure Detection for Vision-Language-Action Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09937](https://arxiv.org/abs/2506.09937)  
 **代码**: [https://vla-safe.github.io/](https://vla-safe.github.io/)  
 **领域**: 机器人学习 / VLA 安全  
-**关键词**: 失败检测, VLA模型, 多任务泛化, 功能保形预测, MLP/LSTM检测器
+**关键词**: 失败检测, VLA模型, 多任务泛化, 功能保形预测, MLP/LSTM检测器  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/](https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/)  
 
 ## 一句话总结
 SAFE 发现 VLA 模型的内部特征空间存在跨任务一致的"失败区域"，据此训练轻量 MLP/LSTM 失败检测器，配合功能保形预测（FCP）做阈值校准，在未见任务上达 78% ROC-AUC，计算开销 <1%，大幅优于 token 不确定性和一致性检测方法。

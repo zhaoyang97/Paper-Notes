@@ -13,13 +13,17 @@ tags:
   - "突变景观"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # g-DPO: Scalable Preference Optimization for Protein Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19474](https://arxiv.org/abs/2510.19474)  
 **代码**: 有  
 **领域**: LLM对齐 / 蛋白质工程  
-**关键词**: DPO, 蛋白质语言模型, 偏好优化, 可扩展性, 突变景观
+**关键词**: DPO, 蛋白质语言模型, 偏好优化, 可扩展性, 突变景观  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/](https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/)  
 
 ## 一句话总结
 针对蛋白质语言模型（PLM）应用 DPO 时偏好对数量随样本数二次增长导致训练不可扩展的问题，提出 g-DPO 框架：(1) 通过序列空间 union mask 聚类剪枝冗余偏好对，保留局部邻域中信息量更大的比较；(2) 利用共享 union mask 的分组似然摊销，一次前向传播同时计算组内所有序列的 log-likelihood。在三个蛋白质工程任务上，g-DPO 保持与标准 DPO 统计上不可区分的 in silico 和 in vitro 性能，同时实现 1.7-5.4× 的训练加速。

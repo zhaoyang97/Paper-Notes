@@ -13,13 +13,17 @@ tags:
   - "金融量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Trajectory Physics-Informed Neural Networks for HJB Equations with Hard-Zero Terminal Inventory: Optimal Execution on Synthetic & SPY Data
 
 **会议**: NeurIPS 2025 (Workshop on Generative AI in Finance)  
 **arXiv**: [2512.12708](https://arxiv.org/abs/2512.12708)  
 **代码**: [GitHub](https://github.com/anthimevalin/Multi-Trajectory-PINNs-Zero-Terminal-HJB)  
 **领域**: 科学计算  
-**关键词**: Physics-Informed Neural Networks, Hamilton-Jacobi-Bellman, 最优执行, 终端库存约束, 金融量化
+**关键词**: Physics-Informed Neural Networks, Hamilton-Jacobi-Bellman, 最优执行, 终端库存约束, 金融量化  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/](https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/)  
 
 ## 一句话总结
 针对最优交易执行中 HJB 方程的硬零终端库存约束（$X_T=0$），提出 Multi-Trajectory PINN (MT-PINN)，通过基于轨迹展开的终端损失与 $\lambda$-curriculum 训练策略，在合成数据和 SPY 实盘回测中显著优于 vanilla PINN，终端库存违规率大幅降低。

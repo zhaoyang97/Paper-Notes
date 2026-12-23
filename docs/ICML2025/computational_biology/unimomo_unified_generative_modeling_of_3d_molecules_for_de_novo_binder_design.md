@@ -15,13 +15,17 @@ tags:
   - "构建块表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMoMo: Unified Generative Modeling of 3D Molecules for De Novo Binder Design
 
 **会议**: ICML2025  
 **arXiv**: [2503.19300](https://arxiv.org/abs/2503.19300)  
 **代码**: 无  
 **领域**: 生物分子设计 / 药物发现  
-**关键词**: 统一分子生成, 小分子, 肽, 抗体, 几何潜空间扩散, 自编码器, 构建块表示
+**关键词**: 统一分子生成, 小分子, 肽, 抗体, 几何潜空间扩散, 自编码器, 构建块表示  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/](https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "LoRA fusion"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiDe-LLaVA: Hierarchical Decoupling for Continual Instruction Tuning of Multimodal Large Language Model
 
 **会议**: ACL 2025  
 **arXiv**: [2503.12941](https://arxiv.org/abs/2503.12941)  
 **代码**: [https://github.com/Ghy0501/HiDe-LLaVA](https://github.com/Ghy0501/HiDe-LLaVA)  
 **领域**: LLM / NLP / 多模态  
-**关键词**: 持续学习, MLLM, 指令微调, 灾难性遗忘, hierarchical decoupling, LoRA fusion
+**关键词**: 持续学习, MLLM, 指令微调, 灾难性遗忘, hierarchical decoupling, LoRA fusion  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/](https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/)  
 
 ## 一句话总结
 通过 CKA 分析发现 MLLM 顶层学任务特异信息而其余层学通用知识，提出 HiDe-LLaVA：顶层 LoRA 做 MoE 式任务特异扩展（双模态锚点匹配）+ 其余层 LoRA 做均匀融合，在新构建的无信息泄露基准 UCIT 上比最佳基线提升 5.8%。

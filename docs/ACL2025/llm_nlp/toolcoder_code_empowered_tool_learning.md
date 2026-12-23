@@ -13,13 +13,17 @@ tags:
   - "错误反思"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolCoder: A Systematic Code-Empowered Tool Learning Framework for Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2502.11404](https://arxiv.org/abs/2502.11404)  
 **代码**: 有（论文中提到，具体链接见原文）  
 **领域**: LLM/NLP  
-**关键词**: 工具学习, 代码生成, 软件工程, 函数调用, 错误反思
+**关键词**: 工具学习, 代码生成, 软件工程, 函数调用, 错误反思  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/](https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/)  
 
 ## 一句话总结
 提出 ToolCoder 框架，将工具学习重新定义为代码生成任务，借鉴软件工程原则（需求分析→模块化设计→实现执行→错误调试→代码复用）让 LLM 通过生成和执行 Python 代码来完成多步工具调用，在 RestBench 和 API-Bank 上全面超越 ReAct、CodeAct 等基线方法。

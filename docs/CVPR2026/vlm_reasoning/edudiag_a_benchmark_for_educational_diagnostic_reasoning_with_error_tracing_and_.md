@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EduDiag: A Benchmark for Educational Diagnostic Reasoning with Error Tracing and Correction on Large Multimodal Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认（论文未公开仓库链接）  
 **领域**: 多模态VLM / Benchmark  
 **关键词**: 多模态大模型, 教育诊断推理, 错误追溯, 纠正反馈, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/](https://papernotes.org/CVPR2026/vlm_reasoning/edudiag_a_benchmark_for_educational_diagnostic_reasoning_with_error_tracing_and_/)  
 
 ## 一句话总结
 EduDiag 构建了首个评测多模态大模型（LMM）"教育诊断推理"能力的基准——给定题目、图像、参考解题过程和一个错误答案，要求模型**反向重建**导致该错误答案的错误推理链并生成纠正反馈，覆盖常识/科学/数学三域共 8345 条标注，对 24 个主流 LMM 的评测显示连 GPT-5 都做不好，错误追溯是核心瓶颈。

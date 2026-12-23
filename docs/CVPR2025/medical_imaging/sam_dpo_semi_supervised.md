@@ -13,13 +13,17 @@ tags:
   - "医学影像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-supervised Medical Image Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.04639](https://arxiv.org/abs/2503.04639)  
 **代码**: 无  
 **领域**: LLM对齐  
-**关键词**: SAM, 半监督分割, 偏好优化, 无监督提示, 医学影像
+**关键词**: SAM, 半监督分割, 偏好优化, 无监督提示, 医学影像  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/](https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/)  
 
 ## 一句话总结
 本文提出一种增强的SAM框架，通过BiomedCLIP、VQA和GPT-4生成无监督语义/位置/形状提示，并引入DPO启发的偏好对齐损失模拟人类反馈，在仅10%标注数据的半监督设置下实现了肺部、乳腺肿瘤和腹部器官分割的优异性能。

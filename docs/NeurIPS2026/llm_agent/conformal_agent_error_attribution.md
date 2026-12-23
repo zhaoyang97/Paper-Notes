@@ -13,6 +13,9 @@ tags:
   - "自动化状态回滚"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Agent Error Attribution
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=fvwWOlglCS](https://openreview.net/forum?id=fvwWOlglCS)  
 **代码**: [https://github.com/layer6ai-labs/conformal-agent-error-attribution](https://github.com/layer6ai-labs/conformal-agent-error-attribution)  
 **领域**: LLM Agent  
-**关键词**: 大语言模型智能体, 错误归因, 保形预测, 连续区间预测, 自动化状态回滚
+**关键词**: 大语言模型智能体, 错误归因, 保形预测, 连续区间预测, 自动化状态回滚  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/](https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/)  
 
 ## 一句话总结
 针对多智能体系统（MAS）执行轨迹长、失败后难以精确定位根因的难题，本文提出了首个基于保形预测（CP）的时序滤子错误归因框架，能在无分布假设与有限样本条件下提供严格的连续区间覆盖率保证，并成功指导智能体最小代价回滚自愈。

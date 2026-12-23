@@ -13,6 +13,9 @@ tags:
   - "可组合表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Expansion: A Latent Space Construction Framework for Multi-Task Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: Representation Learning / Multi-Task Learning  
 **关键词**: 多任务学习, 正交池化, 潜在空间构造, 表征崩塌, 可组合表征  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/](https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/)  
 
 ## 一句话总结
 提出 Domain Expansion 框架，通过正交池化(Orthogonal Pooling)将潜在空间重构为互相正交的子空间，从结构上防止多目标训练中的梯度冲突与表征崩塌，实现可解释、可组合的概念代数。

@@ -13,13 +13,17 @@ tags:
   - "计算最优"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pushing Test-Time Scaling Limits of Deep Search with Asymmetric Verification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hxL4Uf9tR3](https://openreview.net/forum?id=hxL4Uf9tR3)  
 **代码**: https://github.com/hkust-nlp/deepsearch-tts  
 **领域**: Agent / LLM推理  
-**关键词**: 深度搜索智能体, 测试时扩展, 非对称验证, Best-of-K, 计算最优
+**关键词**: 深度搜索智能体, 测试时扩展, 非对称验证, Best-of-K, 计算最优  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/](https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/)  
 
 ## 一句话总结
 本文系统研究了深度搜索智能体的测试时计算扩展，发现"搜索难、验证易"的非对称验证特性，提出把一部分计算从搜索分配给验证器智能体来高效筛选候选答案，把 GLM-4.5、K2、Qwen3-2507、Tongyi-DeepResearch 等开源模型升级成 "Heavy" 版，在 BrowseComp 等基准上最高提升 20+ 个百分点，达到与 OpenAI Deep Research、o3 相当的水平。

@@ -13,13 +13,17 @@ tags:
   - "UCoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Reasoning Path still be Effective as Input? Bridging Post-Reasoning to Chain-of-Thought Compression
 
 **会议**: ACL2026  
 **arXiv**: [2510.08647](https://arxiv.org/abs/2510.08647)  
 **代码**: 未在缓存中发现公开代码链接  
 **领域**: LLM推理 / CoT压缩 / 推理加速  
-**关键词**: post-reasoning、CoT压缩、soft tokens、推理延迟、UCoT
+**关键词**: post-reasoning、CoT压缩、soft tokens、推理延迟、UCoT  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/](https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/)  
 
 ## 一句话总结
 本文提出 post-reasoning 与 UCoT：先由轻量 compressor 用单次前向生成表示推理路径的 soft tokens，再让 executor 把这些 soft tokens 当作输入上下文进行短输出推理，从而在保持推理准确率的同时显著减少 CoT token 与延迟。

@@ -13,13 +13,17 @@ tags:
   - "雅可比缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2507.02227](https://arxiv.org/abs/2507.02227)  
 **代码**: [https://github.com/summerwine668/PhysicsCorrect](https://github.com/summerwine668/PhysicsCorrect)  
 **领域**: 科学计算 / PDE求解  
-**关键词**: 神经PDE求解, 误差累积, 预测-校正, 训练无关, 雅可比缓存
+**关键词**: 神经PDE求解, 误差累积, 预测-校正, 训练无关, 雅可比缓存  
+**网页版**: [https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/](https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/)  
 
 ## 一句话总结
 提出 PhysicsCorrect，一种无需训练的校正框架，通过将 PDE 残差校正建模为线性化逆问题并预计算伪逆缓存，在推理时以 <5% 计算开销实现最高 100× 误差降低，适用于 FNO/UNet/ViT 等任意预训练神经算子。

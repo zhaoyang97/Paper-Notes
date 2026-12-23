@@ -13,6 +13,9 @@ tags:
   - "decoding steering"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple Token Divergence: Measuring and Steering In-Context Computation Density
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/vincentherrmann/multiple-token-divergence](https://github.com/vincentherrmann/multiple-token-divergence)  
 **领域**: 可解释性 / 语言模型在上下文计算分析  
 **关键词**: in-context computation, multiple token prediction, KL divergence, reasoning complexity, decoding steering  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/](https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/)  
 
 ## 一句话总结
 本文提出 **Multiple Token Divergence (MTD)**——用「完整模型输出分布」与「一个浅层辅助预测头输出分布」之间的 KL 散度，免训练地度量语言模型每一步到底用了多少深层计算，并据此衍生出一种叫 **Divergence Steering** 的解码方法来调节生成文本的「计算密度」。

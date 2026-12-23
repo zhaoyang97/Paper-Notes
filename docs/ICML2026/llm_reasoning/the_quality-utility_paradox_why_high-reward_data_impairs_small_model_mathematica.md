@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Quality-Utility Paradox: Why High-Reward Data Impairs Small Model Mathematical Reasoning
 
 **会议**: ICML2026  
 **arXiv**: [2606.16152](https://arxiv.org/abs/2606.16152)  
 **代码**: https://github.com/Dracoqhl/Quality-Utility-Paradox  
 **领域**: LLM推理 / 知识蒸馏  
-**关键词**: 小模型蒸馏, 奖励模型, 分布漂移, 拒绝采样, 数学推理
+**关键词**: 小模型蒸馏, 奖励模型, 分布漂移, 拒绝采样, 数学推理  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/](https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/)  
 
 ## 一句话总结
 本文揭示了小语言模型（SLM）数学推理蒸馏中的「质量-效用悖论」：被强 Oracle 精修、奖励模型打分更高的训练数据，下游微调效果反而不如 SLM 自己采样生成的低分数据，原因是 Oracle 精修在修复逻辑的同时把推理轨迹推离了 SLM 的原生分布、抬高了学习者的适应成本；作者用「风格对齐精修」把逻辑修复和风格漂移解耦，重新拿回了下游收益。

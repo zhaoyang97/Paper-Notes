@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking UMM Visual Generation: Masked Modeling for Efficient Image-Only Pre-training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rethinking_UMM_Visual_Generation_Masked_Modeling_for_Efficient_Image-Only_Pre-training_CVPR_2026_paper.html)  
 **代码**: https://github.com/LINs-lab/IOMM  
 **领域**: 图像生成 / 统一多模态模型  
-**关键词**: 统一多模态模型, 纯图像预训练, 掩码图像建模, 自监督条件, Flow Matching
+**关键词**: 统一多模态模型, 纯图像预训练, 掩码图像建模, 自监督条件, Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/](https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/)  
 
 ## 一句话总结
 针对统一多模态模型（UMM）视觉生成部分「依赖稀缺图文对、训练又低效」两大瓶颈，本文提出两阶段框架 IOMM：先用海量无标注图像、以图像自身语义当条件做掩码重建预训练，再用少量高质量图文对混合微调，仅 ~1050 H800 GPU 小时从头训出 3.6B 模型，GenEval 达 0.89、WISE 0.55，超过 BAGEL-7B、BLIP3-o 等强基线。

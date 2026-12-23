@@ -13,13 +13,17 @@ tags:
   - "不确定性传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SolverLLM: Leveraging Test-Time Scaling for Optimization Problem via LLM-Guided Search
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16916](https://arxiv.org/abs/2510.16916)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: 测试时缩放, 蒙特卡洛树搜索, 优化问题, 动态扩展, 不确定性传播
+**关键词**: 测试时缩放, 蒙特卡洛树搜索, 优化问题, 动态扩展, 不确定性传播  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/](https://papernotes.org/NeurIPS2025/llm_reasoning/solverllm_leveraging_test-time_scaling_for_optimization_problem_via_llm-guided_s/)  
 
 ## 一句话总结
 

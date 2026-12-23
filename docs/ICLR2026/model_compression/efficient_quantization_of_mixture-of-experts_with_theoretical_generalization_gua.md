@@ -13,13 +13,17 @@ tags:
   - "训练后量化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Quantization of Mixture-of-Experts with Theoretical Generalization Guarantees
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yiMlVBAoQi](https://openreview.net/forum?id=yiMlVBAoQi)  
 **代码**: https://github.com/nowazrabbani/moe_quantization  
 **领域**: 模型压缩 / MoE 量化  
-**关键词**: Mixture-of-Experts、混合精度量化、路由器范数、泛化保证、训练后量化
+**关键词**: Mixture-of-Experts、混合精度量化、路由器范数、泛化保证、训练后量化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/](https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/)  
 
 ## 一句话总结
 本文提出一个**有理论保证的逐专家混合精度量化**方法：用「训练中路由器 $\ell_2$ 范数的变化量 $\Lambda_s$」给 MoE 的每个专家分配比特宽度——范数变化小的专家（学到低频但关键特征）给高精度、变化大的给低精度，再用「最大神经元内方差 MaxVar」做微调重排，使 Switch Transformer / Mixtral 能压到 2 比特出头仍几乎不掉点，且分配开销可忽略。

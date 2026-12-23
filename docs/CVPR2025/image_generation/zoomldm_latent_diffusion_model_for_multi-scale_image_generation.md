@@ -13,13 +13,17 @@ tags:
   - "大图像合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZoomLDM: Latent Diffusion Model for Multi-Scale Image Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.16969](https://arxiv.org/abs/2411.16969)  
 **代码**: [https://github.com/cvlab-stonybrook/ZoomLDM](https://github.com/cvlab-stonybrook/ZoomLDM)  
 **领域**: 医学图像/扩散模型  
-**关键词**: 多尺度生成, 潜在扩散模型, 病理图像, 自监督学习, 大图像合成
+**关键词**: 多尺度生成, 潜在扩散模型, 病理图像, 自监督学习, 大图像合成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/](https://papernotes.org/CVPR2025/image_generation/zoomldm_latent_diffusion_model_for_multi-scale_image_generation/)  
 
 ## 一句话总结
 

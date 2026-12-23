@@ -13,13 +13,17 @@ tags:
   - "SE(3)-等变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empower Structure-Based Molecule Optimization with Gradient Guided Bayesian Flow Networks
 
 **会议**: ICML2025  
 **arXiv**: [2411.13280](https://arxiv.org/abs/2411.13280)  
 **代码**: [AlgoMole/MolCRAFT](https://github.com/AlgoMole/MolCRAFT)  
 **领域**: 计算生物  
-**关键词**: Bayesian Flow Network, 结构感知分子优化, 梯度引导, 连续-离散联合优化, SE(3)-等变
+**关键词**: Bayesian Flow Network, 结构感知分子优化, 梯度引导, 连续-离散联合优化, SE(3)-等变  
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/](https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/)  
 
 ## 一句话总结
 

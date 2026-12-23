@@ -15,13 +15,17 @@ tags:
   - "FAMA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20006](https://arxiv.org/abs/2604.20006)  
 **代码**: [GitHub](https://github.com/geniesinc/Memora)  
 **领域**: 长期记忆 / 个性化智能体  
-**关键词**: 长期记忆基准, 记忆整合, 记忆突变, 遗忘感知评估, 个性化agent, Memora, FAMA
+**关键词**: 长期记忆基准, 记忆整合, 记忆突变, 遗忘感知评估, 个性化agent, Memora, FAMA  
+**网页版**: [https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/](https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/)  
 
 ## 一句话总结
 

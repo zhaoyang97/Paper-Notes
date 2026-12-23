@@ -13,13 +13,17 @@ tags:
   - "knowledge boundary"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinker: Training LLMs in Hierarchical Thinking for Deep Search via Multi-Turn Interaction
 
 **会议**: AAAI2026  
 **arXiv**: [2511.07943](https://arxiv.org/abs/2511.07943)  
 **代码**: [OpenSPG/KAG-Thinker](https://github.com/OpenSPG/KAG-Thinker)  
 **领域**: 强化学习  
-**关键词**: deep search, hierarchical thinking, RAG, multi-turn interaction, knowledge boundary
+**关键词**: deep search, hierarchical thinking, RAG, multi-turn interaction, knowledge boundary  
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/](https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/)  
 
 ## 一句话总结
 提出 Thinker 框架，通过分层思维（breadth decomposition + depth solving）和双重表征（自然语言 + 逻辑函数）实现结构化的深度搜索推理，配合知识边界判定减少不必要检索，以 SFT 方式训练，在多个 QA 基准上显著超越 RL-based deep search 方法。

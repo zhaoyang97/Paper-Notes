@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisuLogic：评测多模态大模型视觉推理能力的基准
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mXuzDDVXxi](https://openreview.net/forum?id=mXuzDDVXxi)  
 **代码**: https://visulogic-benchmark.github.io/VisuLogic  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉推理, 评测基准, 多模态大模型, 语言捷径, 强化学习
+**关键词**: 视觉推理, 评测基准, 多模态大模型, 语言捷径, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/](https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/)  
 
 ## 一句话总结
 VisuLogic 构造了一个 1000 题、人工核验、覆盖六大类的纯视觉逻辑推理基准，刻意堵死「把图转成文字再用语言推理」的捷径，结果显示绝大多数顶尖 MLLM 准确率不到 30%（仅略高于 25% 的随机基线、远低于人类 51.4%），并配套提供训练集与强化学习基线。

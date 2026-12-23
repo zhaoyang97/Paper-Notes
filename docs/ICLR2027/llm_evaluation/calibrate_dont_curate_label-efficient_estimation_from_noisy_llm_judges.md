@@ -13,13 +13,17 @@ tags:
   - "共形预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrate, Don't Curate: Label-Efficient Estimation from Noisy LLM Judges
 
 **会议**: ICLR 2027  
 **arXiv**: [2605.09702](https://arxiv.org/abs/2605.09702)  
 **OpenReview**: [https://openreview.net/forum?id=FLA6ijL5BE](https://openreview.net/forum?id=FLA6ijL5BE)  
 **领域**: LLM评测  
-**关键词**: LLM-as-a-Judge, 概率校准, 多评审聚合, Beta 校准, 共形预测
+**关键词**: LLM-as-a-Judge, 概率校准, 多评审聚合, Beta 校准, 共形预测  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/](https://papernotes.org/ICLR2027/llm_evaluation/calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges/)  
 
 ## 一句话总结
 本文证明在拥有标注校准集的多评审成对比较任务中，先聚合全部评审再做正则化 Beta 校准（而非按准确率筛选 Top-k 强评审）能在四个 LLM 评测与奖励模型基准上一致降低校准负对数似然（NLL），在 RewardBench 2 上将 NLL 从 Top-5 的 0.013 降至 0.006，并给出信息论单调性与校准陪审团定理的理论解释及可操作的诊断边界。

@@ -13,13 +13,17 @@ tags:
   - "稀疏正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Photometric Ambiguity for Accurate Gaussian-Splatting Surface Reconstruction
 
 **会议**: ICML 2026  
 **arXiv**: [2605.12494](https://arxiv.org/abs/2605.12494)  
 **代码**: 项目主页 https://fictionarry.github.io/AmbiSuR-Proj/  
 **领域**: 重建与渲染  
-**关键词**: 光度歧义、Gaussian 截断、射线-颜色一致性、SH 自指示、稀疏正则
+**关键词**: 光度歧义、Gaussian 截断、射线-颜色一致性、SH 自指示、稀疏正则  
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/](https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/)  
 
 ## 一句话总结
 AmbiSuR 把 Gaussian Splatting 的两类内生光度歧义（基元边缘外溢、像素混合欠约束）显式建模并用截断 + 射线-颜色一致性消歧，再借高阶球谐系数作"自指示器"找出歧义高风险基元并做无定形局部先验正则，在 DTU 上把平均 Chamfer 距离降到 0.46，超过此前最优 GeoSVR (0.47)。

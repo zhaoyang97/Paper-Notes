@@ -13,13 +13,17 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progress-Think: Semantic Progress Reasoning for Vision-Language Navigation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Progress-Think_Semantic_Progress_Reasoning_for_Vision-Language_Navigation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://horizonrobotics.github.io/robot_lab/progress-think)  
 **领域**: 视觉语言导航 / 具身智能  
-**关键词**: VLN-CE, 语义进度推理, 自监督对齐, GRPO, VLA
+**关键词**: VLN-CE, 语义进度推理, 自监督对齐, GRPO, VLA  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/](https://papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/)  
 
 ## 一句话总结
 针对视觉语言导航（VLN）中智能体"不知道自己走到指令哪一步"的问题，Progress-Think 不再预测数值完成度，而是让模型从历史观测推理出"已完成的那段指令文本"，并用一套无需标注的三阶段框架（自监督进度预训练 → 进度引导策略预训练 → 进度-策略联合 RL 微调）把进度推理和动作策略耦合起来，在 R2R-CE / RxR-CE 上仅用单目 RGB 就取得 SOTA。

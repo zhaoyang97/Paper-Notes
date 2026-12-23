@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A3: Towards Advertising Aesthetic Assessment
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24037](https://arxiv.org/abs/2603.24037)  
 **代码**: [https://github.com/euleryuan/A3-Align](https://github.com/euleryuan/A3-Align)  
 **领域**: 多模态VLM  
-**关键词**: 广告美学评估, 多模态大语言模型, AIDA模型, Chain-of-Thought, GRPO
+**关键词**: 广告美学评估, 多模态大语言模型, AIDA模型, Chain-of-Thought, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/](https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/)  
 
 ## 一句话总结
 提出A3框架，包含理论驱动的三阶段广告美学评估范式A3-Law（感知注意力→形式兴趣→欲望影响）、12万条标注数据集A3-Dataset、经SFT+GRPO对齐的模型A3-Align以及评测基准A3-Bench，在广告美学自动评估上超越现有MLLM。

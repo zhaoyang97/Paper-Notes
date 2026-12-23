@@ -13,13 +13,17 @@ tags:
   - "统一框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionReasoner: Unified Reasoning-Integrated Visual Perception via Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QoDOwjsbAq](https://openreview.net/forum?id=QoDOwjsbAq)  
 **代码**: 有（论文标注 Code，链接见 OpenReview）  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 视觉感知, 强化学习, GRPO, 多目标认知, 统一框架
+**关键词**: 视觉感知, 强化学习, GRPO, 多目标认知, 统一框架  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/](https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/)  
 
 ## 一句话总结
 VisionReasoner 把检测、分割、计数这十类视觉感知任务统一抽象成"多目标认知"问题，用一套统一奖励机制 + GRPO 强化学习训练单一 Qwen2.5-VL 模型，让它在输出结果前先生成结构化推理过程，在 COCO 检测、ReasonSeg 分割、CountBench 计数上相对基线分别提升 29.1% / 22.1% / 13.2%。

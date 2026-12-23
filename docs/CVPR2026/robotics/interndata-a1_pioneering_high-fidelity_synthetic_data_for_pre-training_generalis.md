@@ -13,13 +13,17 @@ tags:
   - "数据缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_InternData-A1_Pioneering_High-Fidelity_Synthetic_Data_for_Pre-training_Generalist_Policy_CVPR_2026_paper.html)  
 **代码**: 作者声明将开源数据集与生成管线（论文未给出具体仓库地址，⚠️ 以原文为准）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA 预训练、合成数据、仿真到真实、机器人操作、数据缩放
+**关键词**: VLA 预训练、合成数据、仿真到真实、机器人操作、数据缩放  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/](https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/)  
 
 ## 一句话总结
 InternData-A1 用一条全解耦、自主运行的仿真合成管线造出 63 万条、7433 小时的高保真机器人操作数据，首次证明「纯合成数据」单独预训练的 VLA 模型能在 49 个仿真 + 9 个真机任务上追平用闭源真机数据 π-dataset 训练的官方 π0。

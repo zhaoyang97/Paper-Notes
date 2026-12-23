@@ -13,12 +13,16 @@ tags:
   - "分层记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Online Video Understanding with Evidence-Aligned Timing and Transparent Decisions
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKB0CacHaM](https://openreview.net/forum?id=oKB0CacHaM)  
 **领域**: 视频理解 / 多模态VLM  
-**关键词**: 在线视频理解, 流式推理, 证据对齐时机, 决策透明, 分层记忆
+**关键词**: 在线视频理解, 流式推理, 证据对齐时机, 决策透明, 分层记忆  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/](https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/)  
 
 ## 一句话总结
 针对"在线流式视频里到底该在哪一帧作答"这个被离线评测忽视的问题，本文提出 Thinking-QwenVL 框架，用一个把进度 $\rho$ 和置信度 $c$ 外显出来的透明决策控制器（ATDM）让回答时机对齐到"证据首次充分"的时刻 $t^\star$，并用一套跨片段传播的可学习聚合 token（HPSI）在 token 预算内维护全局因果状态，把 StreamingBench 的 SOTA 从 67.63% 提到 71.60%。

@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10412](https://arxiv.org/abs/2506.10412)  
 **代码**: [https://github.com/blacksnail789521/Time-IMM](https://github.com/blacksnail789521/Time-IMM)  
 **领域**: 时间序列 / 多模态  
-**关键词**: 不规则时序, 多模态融合, 因果驱动不规则性, 时序预测, benchmark
+**关键词**: 不规则时序, 多模态融合, 因果驱动不规则性, 时序预测, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/](https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/)  
 
 ## 一句话总结
 构建 Time-IMM 数据集——首个按因果机制分类不规则性的多模态多变量时序 benchmark（9 种不规则类型分为触发/约束/伪影三大类，9 个数据集），配套 IMM-TSF 预测库支持异步多模态融合，实验表明显式建模多模态在不规则时序上平均降低 MSE 6.71%，最高达 38.38%。

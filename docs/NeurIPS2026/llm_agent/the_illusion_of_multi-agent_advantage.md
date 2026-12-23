@@ -13,6 +13,9 @@ tags:
   - "测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of Multi-Agent Advantage
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2TcjzzhWse](https://openreview.net/forum?id=2TcjzzhWse)  
 **代码**: [https://multi-agent-eval.github.io/](https://multi-agent-eval.github.io/)  
 **领域**: 其他  
-**关键词**: 多智能体系统, 架构膨胀, 功能性坍缩, 自动化工作流编排, 测试时计算
+**关键词**: 多智能体系统, 架构膨胀, 功能性坍缩, 自动化工作流编排, 测试时计算  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/](https://papernotes.org/NeurIPS2026/llm_agent/the_illusion_of_multi-agent_advantage/)  
 
 ## 一句话总结
 通过在传统推理与动态智能体基准上系统对比六大自动化多智能体框架与自洽思维链（CoT-SC），并构建诊断性合成基准 SMFR 与 Expert-MAS 上界，揭示当前自动化多智能体系统普遍存在高达 10 倍推断开销却缺乏增益的“架构膨胀”与“功能性坍缩”。

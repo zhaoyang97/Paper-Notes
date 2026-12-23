@@ -13,13 +13,17 @@ tags:
   - "egocentric"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Utility of 3D Hand Poses for Action Recognition
 
 **会议**: ECCV2024  
 **arXiv**: [2403.09805](https://arxiv.org/abs/2403.09805)  
 **代码**: [https://github.com/s-shamil/HandFormer](https://github.com/s-shamil/HandFormer)  
 **领域**: 视频理解  
-**关键词**: 3D hand pose, action recognition, multimodal transformer, skeleton-based, egocentric
+**关键词**: 3D hand pose, action recognition, multimodal transformer, skeleton-based, egocentric  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)  
 
 ## 一句话总结
 提出 HandFormer，一种轻量级多模态 Transformer，将密集采样的 3D 手部姿态（捕捉细粒度动作）与稀疏采样的 RGB 帧（提供场景语义）结合，通过 micro-action 时序分解和 trajectory 编码高效建模手-物交互，在 Assembly101 和 H2O 上达到 SOTA，且纯 pose 模型以 5× 更少 FLOPs 超越已有骨架方法。

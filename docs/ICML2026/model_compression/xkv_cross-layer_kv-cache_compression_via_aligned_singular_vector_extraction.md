@@ -13,6 +13,9 @@ tags:
   - "CKA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xKV: Cross-Layer KV-Cache Compression via Aligned Singular Vector Extraction
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/abdelfattah-lab/xKV  
 **领域**: 模型压缩 / LLM 推理加速  
 **关键词**: KV-cache 压缩, 长上下文推理, 跨层低秩分解, 选择性重构, CKA  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/](https://papernotes.org/ICML2026/model_compression/xkv_cross-layer_kv-cache_compression_via_aligned_singular_vector_extraction/)  
 
 ## 一句话总结
 xKV 发现 LLM 不同层的 KV-cache 虽然逐 token 余弦相似度不高，但主奇异向量高度对齐，因此用跨层共享低秩基同时压缩多层 KV-cache，并结合选择性重构在长上下文推理中取得最高 8 倍压缩和 4.23 倍端到端吞吐提升。

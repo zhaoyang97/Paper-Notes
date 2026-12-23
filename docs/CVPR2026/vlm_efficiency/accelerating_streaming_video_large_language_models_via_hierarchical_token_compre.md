@@ -13,13 +13,17 @@ tags:
   - "即插即用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Streaming Video Large Language Models via Hierarchical Token Compression
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Accelerating_Streaming_Video_Large_Language_Models_via_Hierarchical_Token_Compression_CVPR_2026_paper.html)  
 **代码**: https://github.com/lern-to-write/STC  
 **领域**: 模型压缩 / 视频理解  
-**关键词**: 流式视频理解, Token 压缩, ViT 缓存复用, KV 预填充加速, 即插即用
+**关键词**: 流式视频理解, Token 压缩, ViT 缓存复用, KV 预填充加速, 即插即用  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/](https://papernotes.org/CVPR2026/vlm_efficiency/accelerating_streaming_video_large_language_models_via_hierarchical_token_compre/)  
 
 ## 一句话总结
 针对流式视频大模型（streaming VideoLLM）实时部署慢的问题，提出即插即用的两级 token 压缩框架 STC：STC-Cacher 在 ViT 编码阶段缓存并复用相邻帧的静态特征、只重算动态 token，STC-Pruner 在进 LLM 之前用「时空双锚点」剪掉冗余 token，在 ReKV 上保留约 99% 精度的同时把 ViT 编码延迟降 24.5%、LLM 预填充延迟降 45.3%。

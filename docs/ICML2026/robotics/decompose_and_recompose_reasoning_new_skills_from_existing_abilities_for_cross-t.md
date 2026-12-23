@@ -13,13 +13,17 @@ tags:
   - "技能覆盖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decompose and Recompose: Reasoning New Skills from Existing Abilities for Cross-Task Robotic Manipulation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.01448](https://arxiv.org/abs/2605.01448)  
 **代码**: 无（论文未声明）  
 **领域**: 机器人 / 跨任务泛化 / 视觉-语言-动作模型  
-**关键词**: 原子技能, in-context learning, 跨任务零样本, 动态/静态 demonstration 双库, 技能覆盖
+**关键词**: 原子技能, in-context learning, 跨任务零样本, 动态/静态 demonstration 双库, 技能覆盖  
+**网页版**: [https://papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/](https://papernotes.org/ICML2026/robotics/decompose_and_recompose_reasoning_new_skills_from_existing_abilities_for_cross-t/)  
 
 ## 一句话总结
 针对"训练任务到全新任务"的零样本机器人操作，作者把 demo 拆成"原子技能-动作对"作为中间表示，再用 dual-library（动态库按视觉/计划相似度检索 + 静态库按 IDF 加权补全缺失技能 token）给 LLM 提供 skill-comprehensive in-context demonstrations，从而把"模仿轨迹"升级为"组合技能推理"。

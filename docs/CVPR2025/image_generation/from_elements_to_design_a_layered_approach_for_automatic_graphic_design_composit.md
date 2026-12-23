@@ -13,13 +13,17 @@ tags:
   - "布局生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Elements to Design: A Layered Approach for Automatic Graphic Design Composition
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.19712](https://arxiv.org/abs/2412.19712)  
 **代码**: 无  
 **领域**: 扩散模型  
-**关键词**: 图形设计, 设计自动化, 分层生成, 大型多模态模型, 布局生成
+**关键词**: 图形设计, 设计自动化, 分层生成, 大型多模态模型, 布局生成  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/](https://papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/)  
 
 ## 一句话总结
 LaDeCo 将平面设计的分层设计原则引入大型多模态模型（LMM），先用 GPT-4o 对多模态设计元素进行语义层规划，再按层逐步预测元素属性并渲染中间结果反馈给模型，将复杂的设计合成任务分解为可管理的子步骤，在设计合成质量上大幅超越基线方法。

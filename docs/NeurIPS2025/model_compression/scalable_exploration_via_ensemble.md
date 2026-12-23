@@ -13,13 +13,17 @@ tags:
   - "近似后验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensemble++: Scalable Exploration via Ensemble
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2407.13195](https://arxiv.org/abs/2407.13195)  
 **代码**: [https://github.com/szrlee/Ensemble_Plus_Plus](https://github.com/szrlee/Ensemble_Plus_Plus)  
 **领域**: 模型压缩  
-**关键词**: Thompson Sampling, 集成采样, 线性Bandit, 探索-利用, 近似后验
+**关键词**: Thompson Sampling, 集成采样, 线性Bandit, 探索-利用, 近似后验  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/](https://papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/)  
 
 ## 一句话总结
 提出 Ensemble++，通过共享因子矩阵的增量更新机制，仅需 $\Theta(d\log T)$ 的集成大小即可实现与精确 Thompson Sampling 相当的遗憾界，并自然扩展到非线性/神经网络场景。

@@ -13,12 +13,16 @@ tags:
   - "接受长度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs
 
 **会议**: ICLR 2026  
 **代码**: 有（论文提供链接，"Code available here"）  
 **领域**: LLM效率 / 投机解码 / 在线学习  
-**关键词**: 投机解码, 草稿模型选择, 全信息在线学习, 无悔算法, 接受长度
+**关键词**: 投机解码, 草稿模型选择, 全信息在线学习, 无悔算法, 接受长度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/](https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/)  
 
 ## 一句话总结
 针对"多个领域专家草稿模型如何为每条 query 动态选最优"的问题，本文指出投机解码里**探索是多余的**——一条被 target 验证过的轨迹就能反事实地评估所有草稿模型，于是把原本的 multi-armed bandit 问题变成全信息在线学习问题，提出 HedgeSpec，在 N 个草稿模型上做到无悔（no-regret），相比 EAGLE3 最高提速 83.7%、相比 bandit 基线最高提升 49% MAT。

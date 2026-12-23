@@ -13,13 +13,17 @@ tags:
   - "RLHF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness of Reward Models for Language Model Alignment
 
 **会议**: ICML 2025  
 **arXiv**: [2505.07271](https://arxiv.org/abs/2505.07271)  
 **代码**: [LinkedIn-XFACT/RM-Robustness](https://github.com/LinkedIn-XFACT/RM-Robustness)  
 **领域**: LLM对齐/RLHF  
-**关键词**: 奖励模型鲁棒性, 过优化, Bradley-Terry模型, 正则化, RLHF
+**关键词**: 奖励模型鲁棒性, 过优化, Bradley-Terry模型, 正则化, RLHF  
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/](https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/)  
 
 ## 一句话总结
 

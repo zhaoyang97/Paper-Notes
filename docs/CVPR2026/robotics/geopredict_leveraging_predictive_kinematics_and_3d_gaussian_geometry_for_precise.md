@@ -13,13 +13,17 @@ tags:
   - "训练期监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoPredict: Leveraging Predictive Kinematics and 3D Gaussian Geometry for Precise VLA Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://jingjingqian75.github.io/GeoPredict-Page/)（暂未见开源代码）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、机器人操作、预测式运动学、3D高斯几何、训练期监督
+**关键词**: VLA、机器人操作、预测式运动学、3D高斯几何、训练期监督  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/](https://papernotes.org/CVPR2026/robotics/geopredict_leveraging_predictive_kinematics_and_3d_gaussian_geometry_for_precise/)  
 
 ## 一句话总结
 GeoPredict 给一个连续动作的 VLA 策略（基于 π₀）加上两个「未来预测」辅助任务——预测机器人关键点的多步 3D 轨迹、预测工作空间的未来 3D 高斯几何，且这两个模块**只在训练时**作监督信号、推理时完全不跑，从而在不增加部署开销的前提下，让策略学到面向 3D 空间和长程动力学的内部表示，在 RoboCasa、LIBERO 和真机上都明显超过 π₀ 基线。

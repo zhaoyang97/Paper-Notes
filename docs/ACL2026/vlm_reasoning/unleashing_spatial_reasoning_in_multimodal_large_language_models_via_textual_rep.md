@@ -13,13 +13,17 @@ tags:
   - "提示工程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Unleashing Spatial Reasoning in Multimodal Large Language Models via Textual Representation Guided Reasoning
 
 **会议**: ACL 2026  
 **arXiv**: [2603.23404](https://arxiv.org/abs/2603.23404)  
 **代码**: [https://trace-reasoning.github.io](https://trace-reasoning.github.io)  
 **领域**: 多模态VLM / 空间推理  
-**关键词**: 空间推理, 多模态大语言模型, 文本表示, 以自我为中心视频, 提示工程
+**关键词**: 空间推理, 多模态大语言模型, 文本表示, 以自我为中心视频, 提示工程  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/](https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/)  
 
 ## 一句话总结
 

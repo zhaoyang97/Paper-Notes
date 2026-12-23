@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGA: Source Attribution of Generative AI Videos
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://rohit-kundu.github.io/SAGA ）  
 **领域**: 安全  
-**关键词**: 视频源归因, 合成视频取证, 数据高效, 对比学习, 可解释性
+**关键词**: 视频源归因, 合成视频取证, 数据高效, 对比学习, 可解释性  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/](https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/)  
 
 ## 一句话总结
 SAGA 把"这段视频是不是 AI 生成的"升级为"它出自哪个生成器"——用冻结视觉大模型特征 + 时空双层 Transformer，配合"先二分类预训练、再用 0.5% 标注做对比适配"的两阶段策略，在 19 个视频生成器上实现从真假到具体模型的五级源归因，并用时序注意力签名（T-Sig）首次可视化解释"为什么不同生成器可区分"。

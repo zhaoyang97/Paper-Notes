@@ -13,13 +13,17 @@ tags:
   - "多模态大语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAE: A Massive Multitask Audio Editing Benchmark
 
 **会议**: ICLR 2027  
 **arXiv**: [2606.07229](https://arxiv.org/abs/2606.07229)  
 **代码**: [https://github.com/ddlBoJack/MMAE](https://github.com/ddlBoJack/MMAE)  
 **领域**: 音频/语音  
-**关键词**: 音频编辑, 多任务基准, 评分细则评测, 指令遵循, 多模态大语言模型
+**关键词**: 音频编辑, 多任务基准, 评分细则评测, 指令遵循, 多模态大语言模型  
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/](https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/)  
 
 ## 一句话总结
 本文提出了首个面向通用指令式音频编辑的大规模多任务基准 MMAE，覆盖 7 类音频模态、6 级任务复杂度与 8 类编辑操作，通过 2,000 条真实样本与 17,741 条原子化评分细则系统揭示了当前主流模型在精确匹配率上普遍低于 5% 的核心瓶颈。

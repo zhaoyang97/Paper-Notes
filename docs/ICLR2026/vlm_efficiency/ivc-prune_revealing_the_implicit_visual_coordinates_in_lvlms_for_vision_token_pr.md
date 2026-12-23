@@ -13,13 +13,17 @@ tags:
   - "训练免微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.03060](https://arxiv.org/abs/2602.03060)  
 **代码**: [GitHub](https://github.com/FireRedTeam/IVC-Prune)  
 **领域**: 多模态VLM  
-**关键词**: 视觉token剪枝, RoPE位置编码, 隐式视觉坐标, 空间推理, 训练免微调
+**关键词**: 视觉token剪枝, RoPE位置编码, 隐式视觉坐标, 空间推理, 训练免微调  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/](https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/)  
 
 ## 一句话总结
 

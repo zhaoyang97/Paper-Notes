@@ -13,6 +13,9 @@ tags:
   - "单帧驱动视频生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoVDiff: Cardiac-Cycle Echocardiography Video Generation from Arbitrary Single Frame
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/JsongZhang/Echo-V-Diff  
 **领域**: 医学图像 / 扩散模型 / 视频生成  
 **关键词**: 超声心动图、心动周期、相位感知、表征扩散、单帧驱动视频生成  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/](https://papernotes.org/CVPR2026/medical_imaging/echovdiff_cardiac-cycle_echocardiography_video_generation_from_arbitrary_single_/)  
 
 ## 一句话总结
 EchoVDiff 给超声心动图视频生成显式装上一根"心动相位轴"：先用多任务学习把左心室面积变化拟合成一个连续的循环相位，再用两个相位条件扩散模型从**任意单帧**重建出生理一致的完整 ED→ES→ED 心动周期视频，在 EchoNet-Dynamic 上把 FVD 从 630 降到 535。

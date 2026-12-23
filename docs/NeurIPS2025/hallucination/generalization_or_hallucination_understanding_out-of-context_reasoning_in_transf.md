@@ -14,13 +14,17 @@ tags:
   - "matrix factorization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization or Hallucination? Understanding Out-of-Context Reasoning in Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10887](https://arxiv.org/abs/2506.10887)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: out-of-context reasoning, 幻觉, 泛化, 隐式偏差, nuclear norm, matrix factorization
+**关键词**: out-of-context reasoning, 幻觉, 泛化, 隐式偏差, nuclear norm, matrix factorization  
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/](https://papernotes.org/NeurIPS2025/hallucination/generalization_or_hallucination_understanding_out-of-context_reasoning_in_transf/)  
 
 ## 一句话总结
 本文论证 LLM 的泛化能力和幻觉产生源于同一机制——脱语境推理（OCR），并在单层注意力模型上理论证明：分解参数化 $(W_O, W_V)$ 因梯度下降的核范数隐式偏差而能执行 OCR，而合并参数化 $W_{OV}$ 因 Frobenius 范数偏差而不能，且 OCR 是样本高效的（仅需 $m_{\text{train}}>0$）。

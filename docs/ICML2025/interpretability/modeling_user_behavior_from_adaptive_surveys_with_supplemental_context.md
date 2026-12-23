@@ -14,13 +14,17 @@ tags:
   - "表格数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LANTERN: Modeling User Behavior from Adaptive Surveys with Supplemental Context
 
 **会议**: ICML 2025 Best Paper  
 **arXiv**: [2507.20919](https://arxiv.org/abs/2507.20919)  
 **代码**: 无  
 **领域**: 用户行为建模 / 推荐系统  
-**关键词**: 调查数据融合, 后期融合, 交叉注意力, 选择性门控, 多标签预测, 表格数据
+**关键词**: 调查数据融合, 后期融合, 交叉注意力, 选择性门控, 多标签预测, 表格数据  
+**网页版**: [https://papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/](https://papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "模态迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JALMBench: Benchmarking Jailbreak Vulnerabilities in Audio Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/sfofgalaxy/JALMBench](https://github.com/sfofgalaxy/JALMBench)  
 **领域**: 音频语言模型安全 / Benchmark  
 **关键词**: LALM, 越狱攻击, 音频对抗样本, 安全对齐, 模态迁移  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/](https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/)  
 
 ## 一句话总结
 JALMBench 构建了首个大规模、统一的大型音频语言模型（LALM）越狱评测基准——含 24.5 万条音频样本、1000+ 小时、12 个模型、8 种攻击、5 种防御——系统揭示了 LALM 在音频模态下的安全脆弱性及其与编码架构的关联。

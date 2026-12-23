@@ -13,13 +13,17 @@ tags:
   - "QMIX"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Guided Communication for Cooperative Multi-Agent Reinforcement Learning
 
 **会议**: ICML2026  
 **arXiv**: [2605.18077](https://arxiv.org/abs/2605.18077)  
 **代码**: https://saaangjun.github.io/LMAC/  
 **领域**: 强化学习  
-**关键词**: 多智能体RL, 协作通信, LLM协议设计, CTDE, QMIX
+**关键词**: 多智能体RL, 协作通信, LLM协议设计, CTDE, QMIX  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 LMAC——用 LLM 离线为合作型 MARL 设计可执行的通信协议代码，依据"状态可重建性"指标做两轮反馈迭代（先提高重建准确度，再降低跨智能体的不平衡），在 SMAC-Comm、LBF、GRF、SMACv2 等基准上显著超过 TarMAC/SMS/T2MAC/MASIA 等通信基线，部分场景甚至超过把全局状态喂给所有智能体的 QMIX+State 上界。

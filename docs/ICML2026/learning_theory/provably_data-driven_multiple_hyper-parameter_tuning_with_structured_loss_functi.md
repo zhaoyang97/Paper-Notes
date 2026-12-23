@@ -13,13 +13,17 @@ tags:
   - "semi-algebraic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Data-driven Multiple Hyper-parameter Tuning with Structured Loss Function
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02406](https://arxiv.org/abs/2602.02406)  
 **代码**: 无  
 **领域**: 学习理论 / 自动调参 / 数据驱动算法设计  
-**关键词**: data-driven algorithm design, pseudo-dimension, quantifier elimination, multi-dimensional hyperparameter, semi-algebraic
+**关键词**: data-driven algorithm design, pseudo-dimension, quantifier elimination, multi-dimensional hyperparameter, semi-algebraic  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/](https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/)  
 
 ## 一句话总结
 本文用「实代数几何 + 一阶谓词逻辑量词消去」给多维超参数调参第一次给出可证明的 generalization bound，把过去只能处理一维标量超参的 Balcan 2025 框架推广到任意 $p$ 维、双层验证损失、近似内层优化等多种实际场景，并配出第一条匹配上界的下界。

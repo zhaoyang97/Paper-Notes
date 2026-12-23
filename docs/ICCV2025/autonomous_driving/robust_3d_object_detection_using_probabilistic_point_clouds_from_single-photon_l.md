@@ -14,13 +14,17 @@ tags:
   - "噪声鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust 3D Object Detection using Probabilistic Point Clouds from Single-Photon LiDARs
 
 **会议**: ICCV2025  
 **arXiv**: [2508.00169](https://arxiv.org/abs/2508.00169)  
 **代码**: [项目页面](https://bhavyagoyal.github.io/ppc)  
 **领域**: 自动驾驶  
-**关键词**: 概率点云, 单光子LiDAR, 3D目标检测, SPAD, 传感器不确定性传播, 噪声鲁棒性
+**关键词**: 概率点云, 单光子LiDAR, 3D目标检测, SPAD, 传感器不确定性传播, 噪声鲁棒性  
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/](https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/)  
 
 ## 一句话总结
 提出概率点云(PPC)表示——将单光子LiDAR原始时间直方图中的测量置信度作为概率属性附加到每个3D点上，配合轻量级NPD滤波和FPPS采样方法，实现低信噪比(SBR)下鲁棒的3D目标检测，在SUN RGB-D和KITTI上大幅超越点云去噪基线，且几乎不增加计算开销。

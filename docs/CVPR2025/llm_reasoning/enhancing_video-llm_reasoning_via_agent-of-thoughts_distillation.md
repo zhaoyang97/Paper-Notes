@@ -13,13 +13,17 @@ tags:
   - "多步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Video-LLM Reasoning via Agent-of-Thoughts Distillation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.01694](https://arxiv.org/abs/2412.01694)  
 **代码**: [https://zhengrongz.github.io/AoTD/](https://zhengrongz.github.io/AoTD/)  
 **领域**: Video Understanding / Agent  
-**关键词**: Agent蒸馏、视频问答、推理链、时空定位、多步推理
+**关键词**: Agent蒸馏、视频问答、推理链、时空定位、多步推理  
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/](https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/)  
 
 ## 一句话总结
 AoTD 用 LLM agent 将复杂视频问题分解为子任务、调用专家视觉模型执行并收集中间结果作为推理链（CoT），经 LLM 质量过滤后蒸馏到 Video-LLM 中，让端到端模型同时获得准确答案和可解释的多步推理能力。

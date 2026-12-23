@@ -13,13 +13,17 @@ tags:
   - "CASA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Multimodal Safety via Conditional Decoding
 
 **会议**: ACL2026  
 **arXiv**: [2604.00310](https://arxiv.org/abs/2604.00310)  
 **代码**: 未在论文中提供公开代码  
 **领域**: 多模态安全 / 语音语言模型 / 安全对齐  
-**关键词**: 多模态越狱防御, 条件解码, 安全注意力, Qwen2.5-Omni, CASA
+**关键词**: 多模态越狱防御, 条件解码, 安全注意力, Qwen2.5-Omni, CASA  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/](https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/)  
 
 ## 一句话总结
 本文提出 CASA 条件解码框架，让多模态模型在生成回答前先预测安全 token，并用安全注意力放大恶意信号，在文本、视觉和音频越狱基准上把平均攻击成功率降低 97% 以上，同时基本保持良性输入的多模态能力。

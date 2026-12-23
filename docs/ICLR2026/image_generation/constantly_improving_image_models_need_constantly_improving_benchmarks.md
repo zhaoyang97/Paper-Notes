@@ -13,13 +13,17 @@ tags:
   - "GPT-4o Image Gen"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constantly Improving Image Models Need Constantly Improving Benchmarks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nOcy5NvNI1](https://openreview.net/forum?id=nOcy5NvNI1)  
 **代码**: [echo-bench.github.io](https://echo-bench.github.io)  
 **领域**: 图像生成评测 / Benchmark 构建  
-**关键词**: 图像生成评测, benchmark 构建, 社交媒体众包, VLM-as-judge, GPT-4o Image Gen
+**关键词**: 图像生成评测, benchmark 构建, 社交媒体众包, VLM-as-judge, GPT-4o Image Gen  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/](https://papernotes.org/ICLR2026/image_generation/constantly_improving_image_models_need_constantly_improving_benchmarks/)  
 
 ## 一句话总结
 本文提出 ECHO 框架，把社交媒体上用户对新图像模型的真实讨论（创意 prompt + 口碑反馈）自动蒸馏成结构化 benchmark，在 GPT-4o Image Gen 上抓出 31,000+ 条 in-the-wild prompt，既挖出现有 benchmark 没覆盖的新任务，又把 SOTA 与其它模型的差距拉大到 3.2 倍，还能把社区抱怨直接转成可量化的细粒度指标。

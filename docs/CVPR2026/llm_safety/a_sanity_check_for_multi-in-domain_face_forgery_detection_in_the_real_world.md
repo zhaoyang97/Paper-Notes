@@ -13,13 +13,17 @@ tags:
   - "模型无关后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Sanity Check for Multi-In-Domain Face Forgery Detection in the Real World
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 人脸伪造检测, 多域训练, 帧级判别, 字典学习, 模型无关后处理
+**关键词**: 人脸伪造检测, 多域训练, 帧级判别, 字典学习, 模型无关后处理  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/](https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/)  
 
 ## 一句话总结
 这篇论文先做了个"sanity check"：揭示现有 deepfake 检测器在多域混合数据上看似高 AUC、实则单帧 real/fake 准确率（ACC）很低，因为"域差异"在特征空间里盖过了"真假差异"；随后提出模型无关的两阶段框架 DevDet（FFDev 暴露伪造痕迹 + DAFT 自适应剂量微调），在保持原泛化能力的同时把帧级 ACC 显著拉高。

@@ -12,6 +12,9 @@ tags:
   - "视觉自反思优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Reasoning Framework for World Knowledge-Aligned Image Generation and Editing
 
 **会议**: ICLR 2027  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=IlAkJHa45w](https://openreview.net/forum?id=IlAkJHa45w)  
 **代码**: [https://github.com/AlenjandroWang/UniReason](https://github.com/AlenjandroWang/UniReason)  
 **领域**: 图像生成  
-**关键词**: 统一多模态模型, 图像生成, 图像编辑, 世界知识推理, 视觉自反思优化
+**关键词**: 统一多模态模型, 图像生成, 图像编辑, 世界知识推理, 视觉自反思优化  
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/](https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/)  
 
 ## 一句话总结
 本文提出统一推理框架 UniReason，在同一多模态架构中联合学习文生图与图像编辑，通过「生成前世界知识文本推理 + 生成后类编辑细粒度视觉反思优化」双阶段协同，在 WISE（0.78）、KrisBench（68.23）与 UniREditBench（70.06）等知识密集型基准上刷新开源模型纪录并保持优异的通用生成与编辑能力。

@@ -13,6 +13,9 @@ tags:
   - "多步推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Prophetic Decoding to Unlock Visual Search in LVLMs
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未公布  
 **领域**: 多模态VLM  
 **关键词**: 视觉搜索, LVLM, 预言式解码, 推测解码, 多步推理  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/](https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/)  
 
 ## 一句话总结
 SeProD 让经过视觉搜索后训练的 LVLM 与其未微调的预训练版本配对，把预训练模型当作"先知"在每一步生成单步草稿前缀，再由后训练模型按概率阈值选择性接受这些前缀，从而在不训练、零额外计算的前提下同时保住单步基础能力与多步推理连贯性。

@@ -14,13 +14,17 @@ tags:
   - "education-inspired"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rubrik's Cube: Testing a New Rubric for Evaluating Explanations on the CUBE Dataset
 
 **会议**: ACL 2025  
 **arXiv**: [2503.23899](https://arxiv.org/abs/2503.23899)  
 **代码**: [GitHub](https://github.com/RubriksCube/rubriks_cube)  
 **领域**: 其他  
-**关键词**: explanation evaluation, rubric, LLM explanations, CUBE dataset, quality assessment, education-inspired
+**关键词**: explanation evaluation, rubric, LLM explanations, CUBE dataset, quality assessment, education-inspired  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/](https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/)  
 
 ## 一句话总结
 提出 Rubrik——受教育评估启发的解释质量评价量规，基于三层嵌套类型体系（Commentary⊆Justification⊆Argument）+ 8 维质量维度，配套 CUBE 数据集（26K 条由人类和 6 个 LLM 生成的解释），发现 LLM 解释低质主因是缺乏简洁性而非连贯性。

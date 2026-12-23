@@ -14,13 +14,17 @@ tags:
   - "推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavior Injection: Preparing Language Models for Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18917](https://arxiv.org/abs/2505.18917)  
 **代码**: [Project](https://bridge-llm-reasoning.github.io/)  
 **领域**: LLM / 强化学习  
-**关键词**: RL微调, 行为注入, 数据增强, GRPO, per-step influence, 推理
+**关键词**: RL微调, 行为注入, 数据增强, GRPO, per-step influence, 推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/)  
 
 ## 一句话总结
 揭示 LLM 对 RL 微调响应不一致的根本原因——通过 per-step influence 分析发现 RL 效果取决于（1）rollout 准确率分布（中等最优）和（2）数据 co-influence 强度，提出 BRIDGE 在 SFT 阶段注入探索/利用行为，使后续 RL 增益从 6% 提升到 46.6%。

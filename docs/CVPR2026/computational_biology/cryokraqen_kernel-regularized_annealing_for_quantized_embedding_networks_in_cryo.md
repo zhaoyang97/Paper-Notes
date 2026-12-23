@@ -13,13 +13,17 @@ tags:
   - "三元组正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoKRAQEN: Kernel-Regularized Annealing for Quantized Embedding Networks in Cryo-EM Heterogeneous Reconstruction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_CryoKRAQEN_Kernel-Regularized_Annealing_for_Quantized_Embedding_Networks_in_Cryo-EM_Heterogeneous_CVPR_2026_paper.html)  
 **代码**: 仅项目主页（论文中以 "CryoKRAQEN" project page 形式给出，未见公开仓库）  
 **领域**: 计算生物学 / Cryo-EM 异质重建 / 神经隐式表征  
-**关键词**: Cryo-EM 异质重建, 三平面隐式表征, 量化码本, 核引导退火, 三元组正则
+**关键词**: Cryo-EM 异质重建, 三平面隐式表征, 量化码本, 核引导退火, 三元组正则  
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/](https://papernotes.org/CVPR2026/computational_biology/cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/)  
 
 ## 一句话总结
 CryoKRAQEN 用一个**无编码器（decoder-only）的三平面 Fourier 码本**来做冷冻电镜异质重建：通过 Epanechnikov 核度量粒子图与码本原型的相似度、再用温度退火把软分配逐步收紧到近硬聚类，并加三元组正则稳住码本，从而在不依赖编码器和高斯先验的情况下，把噪声 2D 投影准确归到不同 3D 构象/组分，在 CryoBench 上与 SOTA 持平、在强组分异质数据上明显更好。

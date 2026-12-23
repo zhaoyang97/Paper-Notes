@@ -13,13 +13,17 @@ tags:
   - "生成式矫正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QueryCDR: Query-based Controllable Distortion Rectification Network for Fisheye Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2412.13496](https://arxiv.org/abs/2412.13496)  
 **代码**: [https://github.com/PbGuo/QueryCDR](https://github.com/PbGuo/QueryCDR)  
 **领域**: 图像恢复  
-**关键词**: 鱼眼图像矫正, 可控畸变校正, 可学习查询, CNN-Transformer混合, 生成式矫正
+**关键词**: 鱼眼图像矫正, 可控畸变校正, 可学习查询, CNN-Transformer混合, 生成式矫正  
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/](https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)  
 
 ## 一句话总结
 

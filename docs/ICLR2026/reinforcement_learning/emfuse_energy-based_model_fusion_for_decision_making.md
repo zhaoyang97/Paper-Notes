@@ -13,13 +13,17 @@ tags:
   - "不确定性估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMFuse: Energy-based Model Fusion for Decision Making
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6wDp8XRmNI](https://openreview.net/forum?id=6wDp8XRmNI)  
 **代码**: https://github.com/LAMDA-RL/EMFuse  
 **领域**: 强化学习 / 决策智能 / 模型融合  
-**关键词**: 能量模型, 模型融合, 离线强化学习, 专家乘积, 不确定性估计
+**关键词**: 能量模型, 模型融合, 离线强化学习, 专家乘积, 不确定性估计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/](https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/)  
 
 ## 一句话总结
 EMFuse 把"直接策略融合"和"动力学模型融合"两件看似不同的事，统一到能量基模型（EBM）这一套语言下——能量相加等价于分布相乘（专家乘积 PoE），由此既能在推理时免训练地融合多个 LLM 专家，又能用一个新架构 ADETM 避开融合动力学集成时的指数级爆炸，在离散决策基准上涨 0.34%–6.63%、在 D4RL 连续控制上平均多拿 2.3–7.4 个归一化分。

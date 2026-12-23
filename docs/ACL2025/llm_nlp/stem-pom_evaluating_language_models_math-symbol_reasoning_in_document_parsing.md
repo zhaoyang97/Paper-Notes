@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEM-PoM: Evaluating Language Models Math-Symbol Reasoning in Document Parsing
 
 **会议**: ACL2025  
 **arXiv**: [2411.00387](https://arxiv.org/abs/2411.00387)  
 **代码**: [jiaruzouu/STEM-PoM](https://github.com/jiaruzouu/STEM-PoM)  
 **领域**: LLM/NLP  
-**关键词**: 数学符号分类, Part-of-Math Tagging, benchmark, 文档解析, 数学推理
+**关键词**: 数学符号分类, Part-of-Math Tagging, benchmark, 文档解析, 数学推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/](https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/)  
 
 ## 一句话总结
 提出 STEM-PoM 基准数据集（2K+ 数学符号实例），将 Part-of-Math Tagging 与文档解析结合，系统评估 LLM 对数学符号上下文多义性的分类能力，并证明符号分类能力的提升可迁移增强下游数学推理表现。

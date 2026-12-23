@@ -13,13 +13,17 @@ tags:
   - "离散扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Score Matching Enables Causal Discovery from Count Data
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.39326](https://arxiv.org/abs/2609.39326)  
 **OpenReview**: [https://openreview.net/forum?id=5zpTIz2Lly](https://openreview.net/forum?id=5zpTIz2Lly)  
 **领域**: 因果推理  
-**关键词**: 因果发现, 离散分数匹配, 计数数据, 半参数广义线性模型, 离散扩散模型
+**关键词**: 因果发现, 离散分数匹配, 计数数据, 半参数广义线性模型, 离散扩散模型  
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/](https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/)  
 
 ## 一句话总结
 本文提出条件曲率分数（CCS）与非对角曲率分数（OCS）来统一刻画并识别无需预设分布族的非线性半参数 GLM 因果图，并基于离散扩散与边际分数投影构建 DISCO 算法，在泊松、负二项、二项及混合分布计数数据上实现高精度 DAG 恢复，且单卡可扩展至 1,000 个节点（$d=1000$ 时中位 $F_1=0.769$，耗时 57.4 分钟）。

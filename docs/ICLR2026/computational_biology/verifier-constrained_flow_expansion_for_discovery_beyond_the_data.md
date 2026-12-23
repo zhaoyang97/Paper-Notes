@@ -13,13 +13,17 @@ tags:
   - "分子设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifier-Constrained Flow Expansion for Discovery Beyond the Data
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.15984](https://arxiv.org/abs/2602.15984)  
 **代码**: 无  
 **领域**: 计算生物  
-**关键词**: Flow Expansion, 验证器约束, 熵最大化, Mirror Descent, 分子设计
+**关键词**: Flow Expansion, 验证器约束, 熵最大化, Mirror Descent, 分子设计  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/](https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/)  
 
 ## 一句话总结
 提出Flow Expander (FE)，通过验证器约束的熵最大化在概率空间中扩展预训练流模型的覆盖范围，使其生成超越训练数据分布但保持有效性的设计样本，在分子构象设计中增加多样性同时保持化学有效性。

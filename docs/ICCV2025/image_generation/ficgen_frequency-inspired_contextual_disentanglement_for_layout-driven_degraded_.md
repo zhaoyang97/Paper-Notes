@@ -13,13 +13,17 @@ tags:
   - "Underwater"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FICGen: Frequency-Inspired Contextual Disentanglement for Layout-driven Degraded Image Generation
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.01107](https://arxiv.org/abs/2509.01107)  
 **代码**: 无（未提及）  
 **领域**: 图像生成 / Layout-to-Image / 退化场景合成  
-**关键词**: Layout-to-Image, Degraded Image Generation, Frequency Disentanglement, Low-light, Remote Sensing, Underwater
+**关键词**: Layout-to-Image, Degraded Image Generation, Frequency Disentanglement, Low-light, Remote Sensing, Underwater  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/](https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/)  
 
 ## 一句话总结
 提出 FICGen，首次解决退化场景（低光照/水下/遥感/恶劣天气等）Layout-to-Image 生成中的"上下文幻觉困境"，通过可学习双查询机制提取退化场景的高低频原型，经视觉-频率增强注意力注入 latent 扩散空间，并使用实例一致性图 + 空间-频率自适应聚合实现前景-背景解耦，在 5 个退化数据集上全面超越现有 L2I 方法。

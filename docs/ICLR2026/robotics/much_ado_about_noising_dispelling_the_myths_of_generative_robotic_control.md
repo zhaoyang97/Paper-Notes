@@ -14,6 +14,9 @@ tags:
   - "流形吸附"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Much Ado About Noising: Dispelling the Myths of Generative Robotic Control
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 项目主页（论文 abstract 提及，待确认链接）  
 **领域**: 机器人控制 / 行为克隆 / 生成式策略  
 **关键词**: 生成式控制策略, 行为克隆, 流模型, 多模态, 迭代计算, 流形吸附  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/](https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/)  
 
 ## 一句话总结
 本文系统性地"祛魅"生成式机器人控制策略（GCP）——通过 28 个行为克隆 benchmark 的严格消融，证明 GCP 优于回归策略的真正原因既不是多模态建模、也不是表达能力，而是「训练阶段注入噪声 + 受监督的迭代计算」这一组合，并据此设计出仅两步、无需分布拟合的极简策略 MIP，性能基本追平流模型。

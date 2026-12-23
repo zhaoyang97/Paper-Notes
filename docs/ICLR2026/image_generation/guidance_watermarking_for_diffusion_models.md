@@ -13,6 +13,9 @@ tags:
   - "PCGrad"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guidance Watermarking for Diffusion Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / AIGC 水印  
 **关键词**: 扩散模型水印, 引导式扩散, in-generation watermarking, 鲁棒性, PCGrad  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/)  
 
 ## 一句话总结
 本文提出一种"引导式水印"方法：用任意现成的后处理水印解码器（post-hoc decoder）反传梯度去引导扩散采样轨迹，从而把任何后处理水印方案零成本转化为生成内嵌（in-generation）水印，无需重训扩散模型或解码器，并能继承甚至增强解码器的鲁棒性。

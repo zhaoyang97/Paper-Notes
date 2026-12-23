@@ -13,13 +13,17 @@ tags:
   - "过程奖励 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECG-R1: Protocol-Guided and Modality-Agnostic MLLM for Reliable ECG Interpretation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04279](https://arxiv.org/abs/2602.04279)  
 **代码**: 论文声明开源 (Code is available at here)  
 **领域**: 医学图像 / 多模态VLM / 强化学习  
-**关键词**: ECG 解读、医学 MLLM、协议引导、模态丢弃、过程奖励 RL
+**关键词**: ECG 解读、医学 MLLM、协议引导、模态丢弃、过程奖励 RL  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/](https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/)  
 
 ## 一句话总结
 ECG-R1 是首个面向心电图解读的"推理型"医学多模态大模型，通过**协议引导的指令数据合成 + 信号/图像解耦编码 + 交错模态丢弃训练 + 基于诊断证据的过程奖励 RL** 四件套，把心电诊断准确率从此前 SOTA GEM 的 74.7 提升到 80.3，并在任一模态缺失时保持跨模态一致性。

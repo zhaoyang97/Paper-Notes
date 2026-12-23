@@ -13,13 +13,17 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pI9n8wAR80](https://openreview.net/forum?id=pI9n8wAR80)  
 **代码**: 待确认  
 **领域**: 半监督学习 / 长尾识别 / Logit Adjustment  
-**关键词**: 长尾半监督, Logit Adjustment, 有效秩, 元学习, 伪标签
+**关键词**: 长尾半监督, Logit Adjustment, 有效秩, 元学习, 伪标签  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/)  
 
 ## 一句话总结
 针对长尾半监督学习里 Logit Adjustment 的两块短板——「按频次计数高估头部类导致过度抑制」和「整体调整强度 $\tau$ 被当成固定超参、与类级调整脱节」——CoLA 用有效秩去重地估计无标注类分布（DDDE），再在一个镜像该分布的代理验证集上元学习出最优 $\tau$（LMC），在 4 个长尾基准上全面刷新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Functional Token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls
 
 **会议**: ICLR 2027  
 **arXiv**: [2609.09476](https://arxiv.org/abs/2609.09476)  
 **OpenReview**: [https://openreview.net/forum?id=rsy4r7SUT9](https://openreview.net/forum?id=rsy4r7SUT9)  
 **领域**: LLM Agent  
-**关键词**: 函数调用, 小语言模型, 车载智能体, Schema-in-Prompt, Functional Token
+**关键词**: 函数调用, 小语言模型, 车载智能体, Schema-in-Prompt, Functional Token  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/](https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/)  
 
 ## 一句话总结
 本文构建了基于 Android Automotive API 的 79 函数车载单轮函数调用基准（9,822 条样本），并在 270M–1.7B 小语言模型上系统对比了 Functional Token（FT）与 Schema-in-Prompt（SIP）两种函数界面表示，证明在函数集动态变化时决定泛化与拒答能力的是表示方式而非单纯模型规模——SIP 在未见函数上最高达 84.1% 准确率（FT 结构性为 0%）且可用性感知拒答率高达 98.4%，但代价是未缓存前缀时 26–98 倍的首调用延迟。

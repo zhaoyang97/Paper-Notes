@@ -13,13 +13,17 @@ tags:
   - "对抗式奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPID$^3$: Tri-Level Reinforced Acceleration Policies for Diffusion Transformer
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sQ0g6EkpF7](https://openreview.net/forum?id=sQ0g6EkpF7)  
 **代码**: https://github.com/NUS-HPC-AI-Lab/RAPID3  
 **领域**: 模型压缩 / 扩散模型加速  
-**关键词**: Diffusion Transformer, 推理加速, 强化学习, GRPO, 对抗式奖励
+**关键词**: Diffusion Transformer, 推理加速, 强化学习, GRPO, 对抗式奖励  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/](https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/)  
 
 ## 一句话总结
 给冻结的扩散 Transformer 挂三个轻量策略头（跳步 / 缓存复用 / 稀疏注意力），用 GRPO 在线训练它们逐时间步、逐图像地决定怎么加速，再用一个对抗判别器堵住 reward hacking，在 SD3 和 FLUX 上做到约 3× 提速且画质几乎不掉。

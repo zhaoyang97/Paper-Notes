@@ -13,13 +13,17 @@ tags:
   - "backdoor"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: A Practical Attack on GGUF Quantization
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23786](https://arxiv.org/abs/2505.23786)  
 **代码**: 无  
 **领域**: 代码智能  
-**关键词**: quantization attack, GGUF, llama.cpp, model security, backdoor
+**关键词**: quantization attack, GGUF, llama.cpp, model security, backdoor  
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/](https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/)  
 
 ## 一句话总结
 首次提出针对 GGUF 量化格式的攻击：利用量化误差作为"自由度"训练恶意量化模型，全精度下正常但量化后注入后门，在不安全代码生成（Δ=88.7%）、定向内容注入（Δ=85.0%）和良性拒绝（Δ=30.1%）上有效。

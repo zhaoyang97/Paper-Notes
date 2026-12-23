@@ -13,6 +13,9 @@ tags:
   - "Generative Surrogate"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarS-FM: Generative Modeling of Molecular Dynamics via Markov State Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/valence-labs/mars-fm](https://github.com/valence-labs/mars-fm)  
 **领域**: 计算生物学 / 分子动力学生成建模  
 **关键词**: Molecular Dynamics, Markov State Model, Flow Matching, Protein Conformation, Generative Surrogate  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/](https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/)  
 
 ## 一句话总结
 不再去学固定 lag time 的逐帧 MD 转移密度，而是先用马尔可夫态模型（MSM）把轨迹粗粒化成离散亚稳态，再用 Flow Matching 学"态到态"的跳转分布，从而以两个数量级的加速、更强的稀有大构象变化探索能力来替代分子动力学采样。

@@ -13,13 +13,17 @@ tags:
   - "缺失模态"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Fusion via Self-Consistent Task-Gradient Fields
 
 **会议**: ICML 2026  
 **arXiv**: [2410.15475](https://arxiv.org/abs/2410.15475)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 多模态融合 / 优化  
-**关键词**: 自洽场, 任务梯度, 多模态融合, 自编码器, 缺失模态
+**关键词**: 自洽场, 任务梯度, 多模态融合, 自编码器, 缺失模态  
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/](https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/)  
 
 ## 一句话总结
 SCFAE 把多模态融合块改写成一个"任务损失 + 重建损失"组成的自洽场（Self-Consistent Field），通过把每个模态特征拆成"共享/特有"子空间并在模态间循环替换共享分量，让任务梯度干净地反传给各个编码器，从而在不等长输入、模态冲突、模态缺失三种场景下都比强耦合或重正则化的融合方法更稳健。

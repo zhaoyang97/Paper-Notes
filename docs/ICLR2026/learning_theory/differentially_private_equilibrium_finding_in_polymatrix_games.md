@@ -15,6 +15,9 @@ tags:
   - "不可能性界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Equilibrium Finding in Polymatrix Games
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 学习理论 / 差分隐私 / 博弈论  
 **关键词**: 差分隐私, 多矩阵博弈, 纳什均衡, 粗相关均衡, 分布式优化, 不可能性界  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/](https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/)  
 
 ## 一句话总结
 本文首次证明在多矩阵博弈中**分布式找均衡同时满足高精度与低差分隐私预算**这件事的边界——在"对手监听所有信道"或"用欧氏距离衡量精度"两种情形下根本不可能，但若把精度换成可利用度（exploitability）且对手只能监听有限信道，作者给出的自适应正则化算法能让 Nash gap 与隐私预算**随玩家数增多同时趋于零**。

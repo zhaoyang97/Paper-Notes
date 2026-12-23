@@ -13,13 +13,17 @@ tags:
   - "轻量投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.26597](https://arxiv.org/abs/2603.26597)  
 **代码**: [https://github.com/yafeng19/Co-Settle](https://github.com/yafeng19/Co-Settle)  
 **领域**: 视频生成  
-**关键词**: 图像到视频迁移, 自监督学习, 时间一致性, 语义可分性, 轻量投影
+**关键词**: 图像到视频迁移, 自监督学习, 时间一致性, 语义可分性, 轻量投影  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/](https://papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/)  
 
 ## 一句话总结
 

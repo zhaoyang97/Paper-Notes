@@ -13,13 +13,17 @@ tags:
   - "鲁棒泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparkle: A Robust and Versatile Representation for Point Cloud-based Human Motion Capture
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0blfYtdJES](https://openreview.net/forum?id=0blfYtdJES)  
 **代码**: 无  
 **领域**: 3D视觉 / 人体理解 / 点云动作捕捉  
-**关键词**: 点云动作捕捉, 人体表示, 骨架-表面解耦, SMPL求解, 鲁棒泛化
+**关键词**: 点云动作捕捉, 人体表示, 骨架-表面解耦, SMPL求解, 鲁棒泛化  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/](https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/)  
 
 ## 一句话总结
 针对点云动作捕捉中"点云方法细节丰富但怕噪声、骨架方法鲁棒但丢细节"的两难，本文提出 Sparkle 表示——把 24 个骨架关节（内部运动学）和 32 个表面锚点（外部几何）显式解耦再统一，并配套 SparkleMotion 框架（点对齐骨架追踪器 + 骨架引导锚点估计器 + Sparkle-based SMPL 求解器），在 11 个数据集上跨传感器、跨遮挡噪声全面刷新 SOTA。

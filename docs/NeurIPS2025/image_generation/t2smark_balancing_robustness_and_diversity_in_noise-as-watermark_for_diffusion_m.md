@@ -13,13 +13,17 @@ tags:
   - "鲁棒性-多样性平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2SMark: Balancing Robustness and Diversity in Noise-as-Watermark for Diffusion Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22366](https://arxiv.org/abs/2510.22366)  
 **代码**: [GitHub](https://github.com/0xD009/T2SMark)  
 **领域**: 扩散模型 / 图像水印  
-**关键词**: 图像水印, 扩散模型, Noise-as-Watermark, 尾部截断采样, 鲁棒性-多样性平衡
+**关键词**: 图像水印, 扩散模型, Noise-as-Watermark, 尾部截断采样, 鲁棒性-多样性平衡  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/](https://papernotes.org/NeurIPS2025/image_generation/t2smark_balancing_robustness_and_diversity_in_noise-as-watermark_for_diffusion_m/)  
 
 ## 一句话总结
 

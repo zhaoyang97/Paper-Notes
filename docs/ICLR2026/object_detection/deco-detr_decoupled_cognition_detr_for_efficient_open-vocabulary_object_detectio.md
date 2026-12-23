@@ -13,13 +13,17 @@ tags:
   - "梯度解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCo-DETR: Decoupled Cognition DETR for efficient Open-Vocabulary Object Detection
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3UDlRUf1es](https://openreview.net/forum?id=3UDlRUf1es)  
 **代码**: 待确认  
 **领域**: 目标检测 / 开放词汇检测  
-**关键词**: 开放词汇检测, DETR, 知识蒸馏, 语义原型, 梯度解耦
+**关键词**: 开放词汇检测, DETR, 知识蒸馏, 语义原型, 梯度解耦  
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/](https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/)  
 
 ## 一句话总结
 DeCo-DETR 把开放词汇检测里"在线调用文本编码器"和"定位与对齐互相打架"这两件事解耦——用 LVLM 离线蒸馏出一个可复用的分层语义原型池替代推理时的文本编码器，再用双流梯度隔离把定位和语义对齐分开训练，在 OV-COCO novel 类上提升 3.1~5.8 个点的同时把单图推理压到 135ms。

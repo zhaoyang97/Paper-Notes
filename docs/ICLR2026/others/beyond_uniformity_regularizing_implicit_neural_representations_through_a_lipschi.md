@@ -12,6 +12,9 @@ tags:
   - "图像修复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Uniformity: Regularizing Implicit Neural Representations through a Lipschitz Lens
 
 **会议**: ICLR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [https://lipschitz-inrs.github.io](https://lipschitz-inrs.github.io)  
 **领域**: 隐式神经表示 / 谱正则化 / 逆问题  
 **关键词**: Implicit Neural Representation, Lipschitz 正则化, 谱归一化, 可变形配准, 图像修复  
+**网页版**: [https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/](https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/)  
 
 ## 一句话总结
 把 INR 的 Lipschitz 正则化从"刚性的统一 1-Lipschitz 约束"重构为"可估计、可非均匀分配的 Lipschitz 预算"框架，用任务先验导出全局预算 $K$ 并按层智能分配，从而在平滑性与表达力之间取得更好平衡。

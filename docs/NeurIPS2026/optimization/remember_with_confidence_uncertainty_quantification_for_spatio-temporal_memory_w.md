@@ -13,6 +13,9 @@ tags:
   - "概率保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remember with Confidence: Uncertainty Quantification for Spatio-temporal Memory with Probabilistic Guarantees
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=TjgsCOJn16](https://openreview.net/forum?id=TjgsCOJn16)  
 **论文**: [https://arxiv.org/abs/2606.08277](https://arxiv.org/abs/2606.08277)  
 **领域**: 优化/理论  
-**关键词**: 不确定性量化, 贝叶斯最优实验设计, 时空记忆, 3D场景图, 概率保证
+**关键词**: 不确定性量化, 贝叶斯最优实验设计, 时空记忆, 3D场景图, 概率保证  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/](https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/)  
 
 ## 一句话总结
 针对具身机器人 4D 时空记忆中视觉语言模型描述的多视角不一致与静默幻觉问题，提出基于加权语义散射矩阵对数行列式的物体级不确定性度量，并在贝叶斯最优实验设计框架下给出基于一阶随机优势的视角质量启发式不确定性下降概率保证，实现预算受限下的主动视角精炼与阶段感知描述融合。

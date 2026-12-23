@@ -13,13 +13,17 @@ tags:
   - "上下文感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cape: Context-Aware Prompt Perturbation Mechanism with Differential Privacy
 
 **会议**: ICML 2025  
 **arXiv**: [2505.05922](https://arxiv.org/abs/2505.05922)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: 差分隐私, prompt扰动, LLM推理隐私, 指数机制, 上下文感知
+**关键词**: 差分隐私, prompt扰动, LLM推理隐私, 指数机制, 上下文感知  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/](https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/)  
 
 ## 一句话总结
 提出 Cape——一种上下文感知的 prompt 扰动机制，通过混合效用函数（结合 token 嵌入距离和上下文 logit）以及分桶指数采样机制，在 local DP 保证下实现比现有方法更优的隐私-效用权衡。

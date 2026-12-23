@@ -14,13 +14,17 @@ tags:
   - "Newton-Schulz"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiMuon: Light and Fast Muon Optimizer for Large Models
 
 **会议**: ICML 2026  
 **arXiv**: [2509.14562](https://arxiv.org/abs/2509.14562)  
 **代码**: 待确认  
 **领域**: 大模型优化器 / 方差缩减 / 随机奇异值分解  
-**关键词**: Muon、STORM 方差缩减、随机 SVD、低秩动量、广义光滑、Newton-Schulz
+**关键词**: Muon、STORM 方差缩减、随机 SVD、低秩动量、广义光滑、Newton-Schulz  
+**网页版**: [https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/](https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/)  
 
 ## 一句话总结
 LiMuon 把 STORM 风格的动量方差缩减和随机 SVD（RSVD）一起塞进 Muon 优化器，把矩阵参数的动量从 $m \times n$ 压成 $(m+n)\hat{r}$、同时把求 $\epsilon$-稳态点的 SFO 复杂度从 $\mathcal{O}(\epsilon^{-4})$ 降到 $\mathcal{O}(\epsilon^{-3})$，在 Mamba-130M / Qwen2.5-0.5B / ViT 上同时取得更低 perplexity / 更高 accuracy 和更小显存。

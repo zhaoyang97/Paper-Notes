@@ -13,13 +13,17 @@ tags:
   - "Sim-to-Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2605.22671](https://arxiv.org/abs/2605.22671)  
 **代码**: [BehaviorVLA.github.io](https://BehaviorVLA.github.io)  
 **领域**: 机器人 / 具身智能 / VLA  
-**关键词**: VLA、行为表示、Mamba、流匹配、Sim-to-Real
+**关键词**: VLA、行为表示、Mamba、流匹配、Sim-to-Real  
+**网页版**: [https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/](https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/)  
 
 ## 一句话总结
 BehaviorVLA 用因果三流 Mamba 编码器 (VBE) 把长视野演示压缩成时间不变的"行为原型 $z_{\text{proto}}$"+ 时间变化的"相位状态 $z_{\text{phase}}$"，再用相位条件解码器 (PBD) 以 Predictor-Corrector 方式把行为骨架展开成相位对齐的高斯先验去引导流匹配策略，在 LIBERO/RoboTwin 2.0/CALVIN 三套基准刷新 SOTA，并且只用 50% 真机数据就追平 OpenVLA-OFT。

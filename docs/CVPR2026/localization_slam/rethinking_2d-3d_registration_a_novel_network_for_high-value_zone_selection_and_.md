@@ -13,13 +13,17 @@ tags:
   - "簇对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking 2D-3D Registration: A Novel Network for High-Value Zone Selection and Representation Consistency Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Rethinking_2D-3D_Registration_A_Novel_Network_for_High-Value_Zone_Selection_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
-**关键词**: 图像-点云配准, 跨模态匹配, 强化学习选区, 表示一致性, 簇对齐
+**关键词**: 图像-点云配准, 跨模态匹配, 强化学习选区, 表示一致性, 簇对齐  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/](https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/)  
 
 ## 一句话总结
 R23Net 用强化学习先在图像和点云上挑出"既能产生高质量匹配、又便于稠密匹配"的高价值区域（HZRS 模块），再用三组一致性约束把这些区域的跨模态表示对齐（ZRCA 模块），在 RGB-D Scenes v2 上把配准召回率（RR）从 68.4 提到 77.0，刷新 image-to-point cloud 配准的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "超分辨率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CycleULM: A Unified Label-Free Deep Learning Framework for Ultrasound Localisation Microscopy
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.09840](https://arxiv.org/abs/2603.09840)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: ultrasound localisation microscopy, CycleGAN, domain translation, microbubble, super-resolution
+**关键词**: ultrasound localisation microscopy, CycleGAN, domain translation, microbubble, super-resolution  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/](https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/)  
 
 ## 一句话总结
 提出 CycleULM，首个统一的无标签深度学习超声定位显微(ULM)框架，通过 CycleGAN 学习 CEUS 帧到简化微泡域的物理仿真双向翻译来弥合仿真-真实域差距，实现微泡定位精度提升达40% recall、46% precision，并以18.3 fps 实现实时处理。

@@ -12,6 +12,9 @@ tags:
   - "因子分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decompose, Mix, Adapt: A Unified Framework for Parameter-Efficient Neural Network Recombination and Compression
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 未公开（论文未提供仓库链接）  
 **领域**: 模型压缩 / 参数高效微调  
 **关键词**: 参数高效微调, 模型压缩, 权重重组, 基底共享, 因子分解  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/](https://papernotes.org/CVPR2026/model_compression/decompose_mix_adapt_a_unified_framework_for_parameter-efficient_neural_network_r/)  
 
 ## 一句话总结
 CRISP 把预训练权重因子分解为「跨层共享的冻结基底 B + 每层私有的可学习混合器 A」，缩小并共享 B 就实现模型压缩（MC）、冻结 B 只调 A 就实现参数高效微调（PEFT），从而用同一套因子结构统一了原本分开做的两件事，在 VTAB-1K PEFT 上以更少参数超 SOTA 1.5%、ViT 压缩超 SOTA 1.5%、PEFT+MC 组合超 1%。

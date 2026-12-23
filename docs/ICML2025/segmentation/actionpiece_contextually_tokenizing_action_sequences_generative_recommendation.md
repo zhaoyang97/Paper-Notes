@@ -13,13 +13,17 @@ tags:
   - "集合排列正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActionPiece: Contextually Tokenizing Action Sequences for Generative Recommendation
 
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2502.13581](https://arxiv.org/abs/2502.13581)  
 **代码**: [https://github.com/google-deepmind/action_piece](https://github.com/google-deepmind/action_piece)  
 **领域**: 图像分割  
-**关键词**: 生成式推荐, 动作分词, 上下文感知, BPE, 集合排列正则化
+**关键词**: 生成式推荐, 动作分词, 上下文感知, BPE, 集合排列正则化  
+**网页版**: [https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/](https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/)  
 
 ## 一句话总结
 提出 ActionPiece，首个上下文感知的动作序列分词方法，将每个动作表示为无序特征集合，通过加权共现统计在集合内和相邻集合间学习合并规则构建词表，使同一动作在不同上下文中被分词为不同token，在推荐任务中显著提升生成式推荐的准确性。

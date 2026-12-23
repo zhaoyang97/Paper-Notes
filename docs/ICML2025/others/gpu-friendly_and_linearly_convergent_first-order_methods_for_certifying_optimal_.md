@@ -14,13 +14,17 @@ tags:
   - "近端方法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPU-friendly and Linearly Convergent First-order Methods for Certifying Optimal $k$-sparse GLMs
 
 **会议**: ICML2025  
 **arXiv**: [2603.01306](https://arxiv.org/abs/2603.01306)  
 **代码**: 待确认  
 **领域**: 其他  
-**关键词**: 稀疏GLM, 透视松弛, 分支定界, 线性收敛, GPU加速, 对偶间隙重启, 近端方法
+**关键词**: 稀疏GLM, 透视松弛, 分支定界, 线性收敛, GPU加速, 对偶间隙重启, 近端方法  
+**网页版**: [https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/](https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "Rectified Flow"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hearing Hands: Generating Sounds from Physical Interactions in 3D Scenes
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.09989](https://arxiv.org/abs/2506.09989)  
 **代码**: [https://www.yimingdou.com/hearing_hands/](https://www.yimingdou.com/hearing_hands/) (项目页面)  
 **领域**: 音频/语音  
-**关键词**: 3D场景交互, 声音生成, 手部动作, Gaussian Splatting, Rectified Flow
+**关键词**: 3D场景交互, 声音生成, 手部动作, Gaussian Splatting, Rectified Flow  
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/](https://papernotes.org/CVPR2025/audio_speech/hearing_hands_generating_sounds_from_physical_interactions_in_3d_scenes/)  
 
 ## 一句话总结
 

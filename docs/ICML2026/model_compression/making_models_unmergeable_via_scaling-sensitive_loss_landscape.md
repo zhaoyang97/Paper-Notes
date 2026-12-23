@@ -13,13 +13,17 @@ tags:
   - "缩放敏感"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Models Unmergeable via Scaling-Sensitive Loss Landscape
 
 **会议**: ICML2026  
 **arXiv**: [2601.21898](https://arxiv.org/abs/2601.21898)  
 **代码**: 待确认  
 **领域**: 模型合并 / 模型保护 / 模型压缩  
-**关键词**: 不可合并性, 模型合并防护, LoRA, 损失景观, 缩放敏感
+**关键词**: 不可合并性, 模型合并防护, LoRA, 损失景观, 缩放敏感  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/](https://papernotes.org/ICML2026/model_compression/making_models_unmergeable_via_scaling-sensitive_loss_landscape/)  
 
 ## 一句话总结
 TRAP² 把「不可合并性」在微调阶段直接写进发布的权重更新里——通过对「更新缩放因子 $s$」做对抗优化，让模型在授权的 $s=1$ 处保持高可用、却在 $s\neq1$（合并管线普遍引入的离标缩放）处迅速崩坏，从而既不依赖 Transformer 的架构对称性、也不需要完整权重访问，对 LoRA 适配器和全量 checkpoint、Transformer 和非 Transformer 骨干一视同仁地防止未授权的模型合并。

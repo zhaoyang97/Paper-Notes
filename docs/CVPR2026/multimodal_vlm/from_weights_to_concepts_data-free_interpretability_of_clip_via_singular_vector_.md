@@ -13,13 +13,17 @@ tags:
   - "数据无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Weights to Concepts: Data-Free Interpretability of CLIP via Singular Vector Decomposition
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.24653](https://arxiv.org/abs/2603.24653)  
 **代码**: [https://frangente.github.io/SITH](https://frangente.github.io/SITH)  
 **领域**: 多模态VLM / 模型可解释性  
-**关键词**: CLIP可解释性, 奇异值分解, 注意力头分析, 权重空间编辑, 数据无关
+**关键词**: CLIP可解释性, 奇异值分解, 注意力头分析, 权重空间编辑, 数据无关  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/](https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/)  
 
 ## 一句话总结
 本文提出 SITH（Semantic Inspection of Transformer Heads），一个完全无需数据和训练的 CLIP 可解释性框架：直接对注意力头的 Value-Output 权重矩阵做 SVD 分解，然后用自研的 COMP 算法将每个奇异向量解释为语义一致的概念稀疏组合，实现了比现有方法更细粒度的 intra-head 级别可解释性，并支持精准的权重编辑来改善下游性能。

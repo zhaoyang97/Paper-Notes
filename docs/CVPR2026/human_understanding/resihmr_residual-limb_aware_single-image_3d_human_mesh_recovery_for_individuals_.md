@@ -13,13 +13,17 @@ tags:
   - "SMPL-X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResiHMR: Residual-Limb Aware Single-Image 3D Human Mesh Recovery for Individuals with Limb Loss
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.28025](https://arxiv.org/abs/2604.28025)  
 **代码**: 无（论文提及 project page，未给出仓库）  
 **领域**: 人体理解  
-**关键词**: 人体网格重建、残肢、截肢者、拓扑自适应优化、SMPL-X
+**关键词**: 人体网格重建、残肢、截肢者、拓扑自适应优化、SMPL-X  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/](https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/)  
 
 ## 一句话总结
 ResiHMR 是首个针对截肢人群的单图 3D 人体网格重建框架：它用「残肢锚点-因子优化」把 SMPL-X 的固定骨架裁剪到只覆盖实际存在的肢体，再用「残肢几何重建」显式切除远端网格并封出光滑残端面，把残肢 2D MPJPE 从 73.61 px 大幅降到 23.19 px（HSMR backbone）。

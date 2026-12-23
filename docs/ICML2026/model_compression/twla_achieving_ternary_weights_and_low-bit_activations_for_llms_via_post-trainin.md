@@ -13,13 +13,17 @@ tags:
   - "混合精度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TWLA: Achieving Ternary Weights and Low-Bit Activations for LLMs via Post-Training Quantization
 
 **会议**: ICML 2026  
 **arXiv**: [2606.13054](https://arxiv.org/abs/2606.13054)  
 **代码**: https://github.com/（论文标注为 TWLA，⚠️ 具体仓库地址以原文为准）  
 **领域**: 模型压缩 / 后训练量化 / 大语言模型  
-**关键词**: 三值量化, 后训练量化, 激活量化, 正交旋转, 混合精度
+**关键词**: 三值量化, 后训练量化, 激活量化, 正交旋转, 混合精度  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/](https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/)  
 
 ## 一句话总结
 TWLA 是首个能同时把权重压到 1.58-bit（三值）、激活压到 4-bit 的**后训练量化**框架——靠"欧氏→流形两阶段三值校准 + Kronecker 正交旋转把权重塑成三峰分布并顺手压激活离群值 + 层间感知的激活混合精度分配"三件套，在 W1.58A4 下仍保住高精度并真正实现端到端推理加速。

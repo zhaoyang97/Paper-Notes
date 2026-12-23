@@ -13,13 +13,17 @@ tags:
   - "类别感知注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Transferring Labels to Align Object Detection Datasets
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kennerley_Mind_the_Gap_Transferring_Labels_to_Align_Object_Detection_Datasets_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 目标检测 / 多数据集训练  
-**关键词**: 多数据集目标检测、标签对齐、伪标签、特权信息、类别感知注意力
+**关键词**: 多数据集目标检测、标签对齐、伪标签、特权信息、类别感知注意力  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/](https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/)  
 
 ## 一句话总结
 本文提出 Label-Aligned Transfer（LAT）框架，把多个标注口径各异的检测数据集的标注，**多对一**地投影进某个固定目标数据集的标签空间——通过特权候选生成器 PPG（用真值+跨库伪标签替换 RPN）与语义特征融合 SFF（类别感知注意力降噪），同时解决类别语义不一致与边框风格不一致，在多个基准上最高 +8.4 AP。

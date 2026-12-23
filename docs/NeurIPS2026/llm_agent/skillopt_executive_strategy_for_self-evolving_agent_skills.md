@@ -14,13 +14,17 @@ tags:
   - "验证门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillOpt: Executive Strategy for Self-Evolving Agent Skills
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23904](https://arxiv.org/abs/2605.23904)  
 **OpenReview**: [https://openreview.net/forum?id=bgUar0JP5t](https://openreview.net/forum?id=bgUar0JP5t)  
 **领域**: LLM Agent  
-**关键词**: 智能体技能, 文本空间优化器, 领域自适应, 轨迹反思, 验证门控
+**关键词**: 智能体技能, 文本空间优化器, 领域自适应, 轨迹反思, 验证门控  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/](https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/)  
 
 ## 一句话总结
 SkillOpt 把冻结智能体的外部技能文档当作可优化状态，用小批次反思生成限量编辑，并只采纳提高留出选择集得分的版本，在所测 52 个模型–基准–执行环境组合上均达到最优或并列最优。

@@ -13,13 +13,17 @@ tags:
   - "1024像素"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LacTokGen: Latent Consistency Tokenizer for 1024-pixel Image Generation by 256 Tokens
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_LacTokGen_Latent_Consistency_Tokenizer_for_1024-pixel_Image_Generation_by_256_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 图像分词器  
-**关键词**: 离散分词器, 潜在一致性, 自回归生成, 高分辨率, 1024像素
+**关键词**: 离散分词器, 潜在一致性, 自回归生成, 高分辨率, 1024像素  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/](https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/)  
 
 ## 一句话总结
 提出 LacTok 分词器，把离散视觉 token 对齐到预训练 LDM 的紧凑潜在空间，用一致性模型把 LDM 解码器从多步采样压成 1-2 步以做像素级监督，从而只用 256 个 token 就能重建/生成 1024×1024 图像（比 VQGAN 压缩 16×）；再接一个自回归 transformer 即得文生图模型 LacTokGen。

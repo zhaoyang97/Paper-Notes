@@ -13,13 +13,17 @@ tags:
   - "策略知识库"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MA$^2$P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.18572](https://arxiv.org/abs/2605.18572)  
 **代码**: 论文称将释放 prompt、代码与知识库，但缓存中未给出公开仓库链接  
 **领域**: LLM 其他  
-**关键词**: 复杂说服, 元认知, 多智能体, 心智状态建模, 策略知识库
+**关键词**: 复杂说服, 元认知, 多智能体, 心智状态建模, 策略知识库  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/](https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/)  
 
 ## 一句话总结
 MA$^2$P 将复杂说服对话拆成“元策略选择-任务级多智能体说服-事后知识更新”的闭环，在不训练底座 LLM 的情况下，把被说服者的信念、欲望和顾虑转成更具体的策略动作，并在 CToMPersu 上显著提升多种 LLM 的说服成功率。

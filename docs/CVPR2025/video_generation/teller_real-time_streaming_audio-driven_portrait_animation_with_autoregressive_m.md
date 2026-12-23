@@ -13,13 +13,17 @@ tags:
   - "时序精炼"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teller: Real-Time Streaming Audio-Driven Portrait Animation with Autoregressive Motion Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18429](https://arxiv.org/abs/2503.18429)  
 **代码**: [https://teller-avatar.github.io/](https://teller-avatar.github.io/)  
 **领域**: 视频生成  
-**关键词**: 说话人动画, 自回归生成, 实时流式, 动作离散化, 时序精炼
+**关键词**: 说话人动画, 自回归生成, 实时流式, 动作离散化, 时序精炼  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/](https://papernotes.org/CVPR2025/video_generation/teller_real-time_streaming_audio-driven_portrait_animation_with_autoregressive_m/)  
 
 ## 一句话总结
 提出首个基于自回归 Transformer 的实时流式音频驱动肖像动画框架 Teller，通过 RVQ 将面部运动离散化为 token，结合高效时序模块精炼身体细节，以 25 FPS 实时速度（生成 1s 视频仅需 0.92s vs Hallo 20.93s）达到与扩散模型可比的动画质量。

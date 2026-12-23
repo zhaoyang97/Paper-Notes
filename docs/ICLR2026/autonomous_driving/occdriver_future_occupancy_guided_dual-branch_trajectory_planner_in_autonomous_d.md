@@ -13,13 +13,17 @@ tags:
   - "应急规划(contingency planning)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccDriver: Future Occupancy Guided Dual-branch Trajectory Planner in Autonomous Driving
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=abJCjkIwi5](https://openreview.net/forum?id=abJCjkIwi5)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 轨迹规划  
-**关键词**: 轨迹规划, 占据预测, 世界模型, 双分支, 应急规划(contingency planning)
+**关键词**: 轨迹规划, 占据预测, 世界模型, 双分支, 应急规划(contingency planning)  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/](https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/)  
 
 ## 一句话总结
 OccDriver 用一个「向量化分支出粗轨迹 → 栅格化分支以占据流(occupancy flow)预测每条粗轨迹引发的未来场景演化 → 向量化分支据此精修轨迹」的双分支 coarse-to-fine 框架，把占据空间当成 2D 世界模型来引导规划，并配上一套跨分支损失与应急规划策略，在 nuPlan 闭环 benchmark 上取得 SOTA。

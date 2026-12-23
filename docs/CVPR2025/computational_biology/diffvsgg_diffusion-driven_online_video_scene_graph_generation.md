@@ -13,13 +13,17 @@ tags:
   - "统一嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffVsgg: Diffusion-Driven Online Video Scene Graph Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.13957](https://arxiv.org/abs/2503.13957)  
 **代码**: [https://github.com/kagawa588/DiffVsgg](https://github.com/kagawa588/DiffVsgg)  
 **领域**: 计算生物  
-**关键词**: 视频场景图生成、潜在扩散模型、在线推理、时序推理、统一嵌入
+**关键词**: 视频场景图生成、潜在扩散模型、在线推理、时序推理、统一嵌入  
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/](https://papernotes.org/CVPR2025/computational_biology/diffvsgg_diffusion-driven_online_video_scene_graph_generation/)  
 
 ## 一句话总结
 提出 DiffVsgg 将视频场景图生成（VSGG）建模为沿时间轴的迭代去噪问题——用共享特征嵌入统一目标分类、框回归和关系预测三个任务，通过潜在扩散模型做空间推理+用前帧预测作条件做时序推理，首次实现在线VSGG且在 Action Genome 三个评估协议上全面 SOTA，R@10 超越 DSG-DETR 3.3 个点。

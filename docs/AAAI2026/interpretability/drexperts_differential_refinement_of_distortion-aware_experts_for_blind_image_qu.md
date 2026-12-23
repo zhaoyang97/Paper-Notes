@@ -13,13 +13,17 @@ tags:
   - "差分注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR.Experts: Differential Refinement of Distortion-Aware Experts for Blind Image Quality Assessment
 
 **会议**: AAAI 2026  
 **arXiv**: [2602.09531](https://arxiv.org/abs/2602.09531)  
 **代码**: [https://github.com/FuBohan01/DR.Experts](https://github.com/FuBohan01/DR.Experts)  
 **领域**: 可解释性  
-**关键词**: 盲图像质量评估, 失真先验, 混合专家, DA-CLIP, 差分注意力
+**关键词**: 盲图像质量评估, 失真先验, 混合专家, DA-CLIP, 差分注意力  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/](https://papernotes.org/AAAI2026/interpretability/drexperts_differential_refinement_of_distortion-aware_experts_for_blind_image_qu/)  
 
 ## 一句话总结
 

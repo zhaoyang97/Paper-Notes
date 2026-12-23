@@ -13,13 +13,17 @@ tags:
   - "CFG"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner
 
 **会议**: ICML 2026  
 **arXiv**: [2510.03206](https://arxiv.org/abs/2510.03206)  
 **代码**: https://github.com/zhouc20/CCDD (有)  
 **领域**: 扩散语言模型 / 隐式推理 / 多模态扩散  
-**关键词**: Diffusion LM、Latent Reasoning、连续-离散联合扩散、Looped Transformer、CFG
+**关键词**: Diffusion LM、Latent Reasoning、连续-离散联合扩散、Looped Transformer、CFG  
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/](https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/)  
 
 ## 一句话总结
 本文从表达力与可训练性两个维度系统比较连续扩散、离散掩码扩散、looped transformer，证明"连续扩散"在表达力上严格强于离散扩散并能模拟 looped transformer，但实际性能受限于解码与表征空间；据此提出 **CCDD（Coevolutionary Continuous Discrete Diffusion）**——在离散 token 空间和预训练 LLM 的上下文嵌入空间上同时扩散，由单一模型联合去噪，在 LM1B/OWT 上比 MDLM 困惑度降 25-35%，并以仅 8 步采样超过 MDLM 256 步效果。

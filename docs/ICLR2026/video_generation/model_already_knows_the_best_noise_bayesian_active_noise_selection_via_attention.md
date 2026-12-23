@@ -14,6 +14,9 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Already Knows the Best Noise: Bayesian Active Noise Selection via Attention in Video Diffusion Model
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码/项目页**: [https://anse-project.github.io/anse-project/](https://anse-project.github.io/anse-project/)  
 **领域**: 视频生成 / 文本到视频扩散 / 噪声初始化  
 **关键词**: 视频扩散, 噪声选择, 贝叶斯主动学习, 注意力不确定性, BALD, 推理时缩放  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/](https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/)  
 
 ## 一句话总结
 本文提出 ANSE 框架及其核心打分函数 BANSA，把"贝叶斯主动学习(BALD)"从分类任务迁移到扩散模型的**注意力空间**，通过度量多次随机扰动下注意力图的熵分歧来量化模型对某个初始噪声种子的"确信度"，从而在**不重训、不跑完整去噪**的前提下、仅用首步的部分注意力层就挑出更好的初始噪声种子。

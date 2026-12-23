@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadarLLM: Empowering Large Language Models to Understand Human Motion from Millimeter-Wave Point Cloud Sequence
 
 **会议**: AAAI 2026  
 **arXiv**: [2504.09862](https://arxiv.org/abs/2504.09862)  
 **代码**: [inowlzy.github.io/RadarLLM](https://inowlzy.github.io/RadarLLM/)  
 **领域**: 3D视觉  
-**关键词**: 毫米波雷达, 大语言模型, 人体运动理解, 向量量化, 隐私保护
+**关键词**: 毫米波雷达, 大语言模型, 人体运动理解, 向量量化, 隐私保护  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/](https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/)  
 
 ## 一句话总结
 

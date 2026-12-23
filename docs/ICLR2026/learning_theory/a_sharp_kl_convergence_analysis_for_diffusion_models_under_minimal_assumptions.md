@@ -14,13 +14,17 @@ tags:
   - "离散化误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Sharp KL Convergence Analysis for Diffusion Models under Minimal Assumptions
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c8Ft3246KD](https://openreview.net/forum?id=c8Ft3246KD)  
 **代码**: 无  
 **领域**: 学习理论 / 扩散模型收敛分析  
-**关键词**: 扩散模型, KL 收敛, 概率流 ODE, 随机局部化, 离散化误差
+**关键词**: 扩散模型, KL 收敛, 概率流 ODE, 随机局部化, 离散化误差  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/](https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/)  
 
 ## 一句话总结
 本文为扩散模型（DDPM 采样器）在"只假设 score 估计 L2 准确、不假设任何光滑性"的最小假设下，给出 KL 散度收敛的更尖锐分析：把生成过程建模为"一步概率流 ODE + 一小步加噪"，并发展出一套处理 score 二阶空间导数（Laplacian）的新证明技术，把达到 $\varepsilon^2$-KL 所需迭代数从此前最好的 $\tilde O(d/\varepsilon^2)$ 改进到 $\tilde O(d/\varepsilon)$——在保持维度 $d$ 线性依赖的同时，把对精度 $\varepsilon$ 的依赖从二次降到一次。

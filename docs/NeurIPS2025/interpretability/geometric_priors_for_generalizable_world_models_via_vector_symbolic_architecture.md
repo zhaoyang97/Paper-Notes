@@ -14,6 +14,9 @@ tags:
   - "Neurosymbolic AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Priors for Generalizable World Models via Vector Symbolic Architecture
 
 **会议**: NeurIPS 2025  
@@ -22,6 +25,7 @@ tags:
 **代码**: 未公开  
 **领域**: 可解释性  
 **关键词**: World Models, Vector Symbolic Architecture, Hyperdimensional Computing, FHRR, Geometric Deep Learning, Neurosymbolic AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/](https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/)  
 
 ## 一句话总结
 

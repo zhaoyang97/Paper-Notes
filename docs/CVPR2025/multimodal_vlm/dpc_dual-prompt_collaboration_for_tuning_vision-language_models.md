@@ -13,13 +13,17 @@ tags:
   - "CLIP微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.13443](https://arxiv.org/abs/2503.13443)  
 **代码**: [https://github.com/JREion/DPC](https://github.com/JREion/DPC)  
 **领域**: 多模态VLM  
-**关键词**: prompt tuning、base-new trade-off、双提示协作、硬负样本、CLIP微调
+**关键词**: prompt tuning、base-new trade-off、双提示协作、硬负样本、CLIP微调  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/)  
 
 ## 一句话总结
 提出双提示协作（DPC）框架，通过冻结原始调优提示保持新类泛化、训练并行提示强化基类性能，配合加权解耦推理机制，作为即插即用模块在 4 种 prompt tuning 基线上一致提升 base-new 调和均值。

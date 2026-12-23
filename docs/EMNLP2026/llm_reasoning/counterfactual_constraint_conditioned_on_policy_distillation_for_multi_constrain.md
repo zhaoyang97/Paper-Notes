@@ -13,6 +13,9 @@ tags:
   - "约束稀释"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following
 
 **标题**: Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following  
@@ -21,7 +24,8 @@ tags:
 **论文**: https://aclanthology.org/2026.emnlp-main.1037/  
 **代码**: [https://aclanthology.org/2026.emnlp-main.1037/](https://aclanthology.org/2026.emnlp-main.1037/)  
 **领域**: Reasoning  
-**关键词**: 在策略蒸馏, 多约束指令遵循, 反事实条件化, 奖励整形, 约束稀释
+**关键词**: 在策略蒸馏, 多约束指令遵循, 反事实条件化, 奖励整形, 约束稀释  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/](https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/)  
 
 ## 一句话总结
 提出反事实约束条件化在策略蒸馏（CC-OPD），在保持学生以全约束生成的前提下，通过冻结教师在逐个剔除单约束（Leave-One-Out）上下文下的强制打分对数似然差分，提取逐 token、逐约束的信度分配塑造奖励，使 1.5B 学生模型在 MulDimIF 基准上跨越 7B 强化学习教师。

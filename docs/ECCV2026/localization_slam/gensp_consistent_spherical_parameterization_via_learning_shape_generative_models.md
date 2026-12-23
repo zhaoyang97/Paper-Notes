@@ -13,13 +13,17 @@ tags:
   - "几何处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenSP: Consistent Spherical Parameterization via Learning Shape Generative Models
 
 **会议**: ECCV 2026  
 **arXiv**: [2607.00492](https://arxiv.org/abs/2607.00492)  
 **代码**: 无  
 **领域**: 几何匹配与定位  
-**关键词**: 球面参数化, 网格生成模型, 曲面一致性, 神经变形, 几何处理
+**关键词**: 球面参数化, 网格生成模型, 曲面一致性, 神经变形, 几何处理  
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/](https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/)  
 
 ## 一句话总结
 GenSP 提出用数据驱动的方法学习一个神经生成模型，将单位球面连续变形到任意 genus-0 形状，从而通过逆映射获得跨形状**一致**且低几何畸变的球面参数化，在 ShapeNet 上比现有方法提升 14× 以上等距畸变、3.6× 以上一致性。

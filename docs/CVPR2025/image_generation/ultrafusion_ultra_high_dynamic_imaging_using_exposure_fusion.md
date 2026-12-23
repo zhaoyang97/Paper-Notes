@@ -13,13 +13,17 @@ tags:
   - "超大曝光差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraFusion: Ultra High Dynamic Imaging using Exposure Fusion
 
 **会议**: CVPR 2025  
 **arXiv**: [2501.11515](https://arxiv.org/abs/2501.11515)  
 **代码**: [项目页面](https://openimaginglab.github.io/UltraFusion)  
 **领域**: Image Generation / HDR Imaging  
-**关键词**: 高动态范围, 曝光融合, 引导修复, 扩散模型, 超大曝光差
+**关键词**: 高动态范围, 曝光融合, 引导修复, 扩散模型, 超大曝光差  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/](https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/)  
 
 ## 一句话总结
 

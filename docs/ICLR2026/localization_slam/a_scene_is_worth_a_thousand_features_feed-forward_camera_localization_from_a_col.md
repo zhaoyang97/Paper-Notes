@@ -14,6 +14,9 @@ tags:
   - "多视图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scene is Worth a Thousand Features: Feed-Forward Camera Localization from a Collection of Image Features
 
 **会议**: ICLR 2026  
@@ -22,6 +25,7 @@ tags:
 **代码**: 待确认  
 **领域**: 几何匹配与定位  
 **关键词**: 相机重定位, 前馈定位, DUSt3R, 场景坐标回归, 相对位姿回归, 多视图  
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/](https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/)  
 
 ## 一句话总结
 FastForward 把"建图"压缩成一次特征提取：用一组从带位姿建图图像中随机采样、并锚定在 3D 空间的特征当作场景地图，再用一个 DUSt3R 风格的前馈网络一次性预测查询图像的 3D 坐标并解算位姿，做到几秒建图 + 0.5 秒定位的同时，精度追平甚至超越需要几分钟到几小时建图的 SCR / 结构化方法。

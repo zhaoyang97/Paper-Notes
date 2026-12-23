@@ -13,13 +13,17 @@ tags:
   - "科学发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Investigation of Neural ODEs and Symbolic Regression for Dynamical Systems
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.20637](https://arxiv.org/abs/2601.20637)  
 **代码**: 有（基于 JAX/Diffrax + PySR）  
 **领域**: Scientific Discovery / Dynamical Systems  
-**关键词**: Neural ODE, Symbolic Regression, 动态系统, 外推能力, 科学发现
+**关键词**: Neural ODE, Symbolic Regression, 动态系统, 外推能力, 科学发现  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/](https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/)  
 
 ## 一句话总结
 

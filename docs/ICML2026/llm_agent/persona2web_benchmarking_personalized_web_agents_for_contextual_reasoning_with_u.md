@@ -13,13 +13,17 @@ tags:
   - "推理感知评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History
 
 **会议**: ICML 2026  
 **arXiv**: [2602.17003](https://arxiv.org/abs/2602.17003)  
 **代码**: 待公布（论文标注 [CODE]）  
 **领域**: LLM Agent / Web Agent / 个性化 Benchmark  
-**关键词**: 个性化 web agent, 用户历史, 模糊查询, clarify-to-personalize, 推理感知评估
+**关键词**: 个性化 web agent, 用户历史, 模糊查询, clarify-to-personalize, 推理感知评估  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/](https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/)  
 
 ## 一句话总结
 本文提出首个针对个性化 web agent 的开放网页 benchmark Persona2Web，用「隐式用户历史 + 三档模糊查询 + 推理感知评分」逼迫 agent 从浏览记录中推断用户偏好来消歧 ambiguous query；在 GPT-4.1 / o3 等 5 个主流模型上，即使提供历史，level-2 query 的成功率也只有 13%，揭示当前 web agent 缺乏真正的个性化能力。

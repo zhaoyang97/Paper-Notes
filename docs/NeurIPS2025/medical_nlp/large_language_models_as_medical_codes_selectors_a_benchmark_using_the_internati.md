@@ -13,13 +13,17 @@ tags:
   - "语义检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models as Medical Codes Selectors: A Benchmark Using the International Classification of Primary Care
 
 **会议**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2507.14681](https://arxiv.org/abs/2507.14681)  
 **代码**: 有  
 **领域**: 医学NLP / 医学编码  
-**关键词**: 医学编码, ICPC-2, LLM基准测试, 极端多标签分类, 语义检索
+**关键词**: 医学编码, ICPC-2, LLM基准测试, 极端多标签分类, 语义检索  
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/](https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/)  
 
 ## 一句话总结
 

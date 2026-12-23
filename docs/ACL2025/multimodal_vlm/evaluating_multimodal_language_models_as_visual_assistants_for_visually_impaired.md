@@ -15,6 +15,9 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Multimodal Language Models as Visual Assistants for Visually Impaired Users
 
 **会议**: ACL 2025  
@@ -23,7 +26,8 @@ tags:
 **作者**: Antonia Karamolegkou, Malvina Nikandrou, Georgios Pantazopoulos, Danae Sanchez Villegas, Phillip Rust, Ruchira Dhar, Daniel Hershcovich, Anders Søgaard  
 **机构**: University of Copenhagen, Heriot-Watt University  
 **领域**: 多模态大模型 / 无障碍辅助技术  
-**关键词**: 视觉辅助, 视障用户, MLLM评估, 盲文识别, 文化敏感性, 多语言VQA, 视频理解
+**关键词**: 视觉辅助, 视障用户, MLLM评估, 盲文识别, 文化敏感性, 多语言VQA, 视频理解  
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/)  
 
 ## 一句话总结
 

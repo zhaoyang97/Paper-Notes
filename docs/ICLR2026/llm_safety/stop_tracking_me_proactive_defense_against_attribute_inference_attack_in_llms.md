@@ -12,13 +12,17 @@ tags:
   - "优化防御"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Tracking Me! Proactive Defense Against Attribute Inference Attack in LLMs
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11528](https://arxiv.org/abs/2602.11528)  
 **代码**: [https://github.com/Jasper-Yan/TRACE-RPS](https://github.com/Jasper-Yan/TRACE-RPS)  
 **领域**: LLM 安全  
-**关键词**: 属性推断攻击, 隐私保护, LLM安全, 注意力匿名化, 优化防御
+**关键词**: 属性推断攻击, 隐私保护, LLM安全, 注意力匿名化, 优化防御  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/](https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/)  
 
 ## 一句话总结
 TRACE-RPS 提出统一防御框架应对 LLM 属性推断攻击：TRACE 通过注意力+推理链精准定位隐私泄露文本元素做细粒度匿名化，RPS 通过轻量后缀优化诱导模型拒绝推断，将属性推断准确率从约 50% 降至 5% 以下。

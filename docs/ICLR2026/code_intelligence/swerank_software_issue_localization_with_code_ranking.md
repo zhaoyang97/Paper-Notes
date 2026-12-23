@@ -13,13 +13,17 @@ tags:
   - "列表式重排"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SweRank：用代码排序做软件 Issue 定位
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OnkRqbNhe3](https://openreview.net/forum?id=OnkRqbNhe3)  
 **代码**: https://github.com/SalesforceAIResearch/SweRank  
 **领域**: 代码智能 / 信息检索  
-**关键词**: 软件 Issue 定位, 代码排序, 检索-重排, 对比学习, 列表式重排
+**关键词**: 软件 Issue 定位, 代码排序, 检索-重排, 对比学习, 列表式重排  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/](https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/)  
 
 ## 一句话总结
 SweRank 把"根据 bug 报告找到要改的函数"这件事从昂贵的 LLM agent 多步推理，重构成一次性的"检索 + 重排"排序问题：先用自建大规模数据集 SweLoc 训练一个双编码器检索器（SweRankEmbed）和一个列表式 LLM 重排器（SweRankLLM），在 SWE-Bench-Lite 和 LocBench 上以远低于 Claude-3.5 agent 的成本取得了文件/模块/函数三个粒度的 SOTA 定位准确率。

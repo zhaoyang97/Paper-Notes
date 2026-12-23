@@ -13,13 +13,17 @@ tags:
   - "受众设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Menlo: From Preferences to Proficiency – Evaluating and Modeling Native-like Quality Across 47 Languages
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.26601](https://arxiv.org/abs/2509.26601)  
 **代码**: [https://huggingface.co/datasets/facebook/menlo](https://huggingface.co/datasets/facebook/menlo)  
 **领域**: 强化学习  
-**关键词**: 多语言评估, 母语质量, LLM-as-Judge, 偏好学习, 受众设计
+**关键词**: 多语言评估, 母语质量, LLM-as-Judge, 偏好学习, 受众设计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/](https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/)  
 
 ## 一句话总结
 提出 Menlo 框架，基于受众设计理论将母语级响应质量分解为四个维度，构建了覆盖 47 种语言变体的 6423 条标注偏好对数据集，并发现配对评估+RL 训练的 LLM 裁判可达到接近人类标注员的水平。

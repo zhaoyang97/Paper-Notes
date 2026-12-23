@@ -14,12 +14,16 @@ tags:
   - "AI 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Hide Text in Other Text of the Same Length
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/noranta4/calgacus  
 **领域**: LLM 安全 / 生成式隐写  
 **关键词**: 隐写术, 生成式隐写, 等长隐藏, LLM 对齐, 否认性, AI 安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/](https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/)  
 
 ## 一句话总结
 一篇用 LLM token 排名做"等长隐写"的论文：把任意一段有意义的文本，编码进另一段风格可控、同样长度、读起来同样自然的假文本里，任何持有密钥的人都能精确还原——并由此论证"文本与作者意图的彻底解耦"，给 AI 安全敲响警钟。

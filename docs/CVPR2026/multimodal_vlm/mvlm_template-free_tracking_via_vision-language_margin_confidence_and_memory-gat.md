@@ -13,13 +13,17 @@ tags:
   - "重定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVLM: Template-Free Tracking via Vision-Language Margin Confidence and Memory-Gated Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_MVLM_Template-Free_Tracking_via_Vision-Language_Margin_Confidence_and_Memory-Gated_Tracking_CVPR_2026_paper.html)  
 **代码**: [项目页](https://mvlm-tft.github.io)  
 **领域**: 多模态VLM / 视觉跟踪  
-**关键词**: 模板无关跟踪, 语言引导, 视觉-语言相关性, 置信度门控, 重定位
+**关键词**: 模板无关跟踪, 语言引导, 视觉-语言相关性, 置信度门控, 重定位  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/)  
 
 ## 一句话总结
 MVLM 提出一种**只用自然语言、不需要任何初始框或视觉模板**的单目标跟踪范式：靠视觉-语言相关性定位目标，并设计一个融合"相关性间隔 + 分类间隔 + 时序记忆"的置信度，动态在"紧凑 ROI 局部搜索"和"全图重定位"之间切换，在 TNL2K / LaSOT / OTB99 / MGIT 四个基准上取得纯语言跟踪 SOTA。

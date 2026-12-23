@@ -13,13 +13,17 @@ tags:
   - "Token 削减"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Aware Dynamic Patchification for Efficient Video Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Content-Aware_Dynamic_Patchification_for_Efficient_Video_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://shengli99.github.io/DynaPatch/ (项目页)  
 **领域**: 视频生成 / 扩散模型效率  
-**关键词**: 动态分块, 视频扩散, DiT 加速, 路由器, Token 削减
+**关键词**: 动态分块, 视频扩散, DiT 加速, 路由器, Token 削减  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/](https://papernotes.org/CVPR2026/video_generation/content-aware_dynamic_patchification_for_efficient_video_diffusion/)  
 
 ## 一句话总结
 DynaPatch 在 3D VAE 潜空间里用一个轻量路由器为每个时空区域**自适应选 patch 大小**（细节区给小 patch、静态区给大 patch），并与扩散模型联合端到端训练，从 token 创建阶段就削减冗余计算，在 VBench 上以 30% token 削减拿到 83.42 总分、实现 1.3–1.8× 加速且画质几乎无损。

@@ -13,13 +13,17 @@ tags:
   - "1.58-bit LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient Matrix Multiplication Algorithm for Accelerating Inference in Binary and Ternary Neural Networks
 
 **会议**: ICML 2025  
 **arXiv**: [2411.06360](https://arxiv.org/abs/2411.06360)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 二值/三值网络, 矩阵乘法, 推理加速, 对数因子改进, 1.58-bit LLM
+**关键词**: 二值/三值网络, 矩阵乘法, 推理加速, 对数因子改进, 1.58-bit LLM  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/](https://papernotes.org/ICML2025/model_compression/an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/)  
 
 ## 一句话总结
 提出 RSR/RSR++ 算法——通过预处理固定的二值/三值权重矩阵构建分桶排列索引，实现 $O(n^2/\log n)$ 复杂度的向量-矩阵乘法，比标准 $O(n^2)$ 方法快最高 29× 的矩阵乘法、6× 的内存节省，并在 1.58-bit LLM 推理中实现 5.24× 加速。

@@ -13,13 +13,17 @@ tags:
   - "Tone Mapping"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gain-MLP: Improving HDR Gain Map Encoding via a Lightweight MLP
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.11883](https://arxiv.org/abs/2503.11883)  
 **代码**: 无（论文提及接收后公开）  
 **领域**: 模型压缩  
-**关键词**: HDR Gain Map, MLP, Implicit Neural Representation, Image Compression, Tone Mapping
+**关键词**: HDR Gain Map, MLP, Implicit Neural Representation, Image Compression, Tone Mapping  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/](https://papernotes.org/ICCV2025/model_compression/gain-mlp_improving_hdr_gain_map_encoding_via_a_lightweight_mlp/)  
 
 ## 一句话总结
 

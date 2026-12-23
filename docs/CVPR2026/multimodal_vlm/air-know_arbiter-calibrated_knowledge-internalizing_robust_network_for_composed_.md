@@ -13,13 +13,17 @@ tags:
   - "双流校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Air-Know: Arbiter-Calibrated Knowledge-Internalizing Robust Network for Composed Image Retrieval
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.19386](https://arxiv.org/abs/2604.19386)  
 **代码**: https://github.com/ZhihFu/Air-Know/ (有)  
 **领域**: 多模态VLM / 组合图像检索 / 噪声标注鲁棒学习  
-**关键词**: Composed Image Retrieval, 噪声三元组对应, MLLM 仲裁, 贝叶斯几何判别, 双流校正
+**关键词**: Composed Image Retrieval, 噪声三元组对应, MLLM 仲裁, 贝叶斯几何判别, 双流校正  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/](https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/)  
 
 ## 一句话总结
 针对组合图像检索（CIR）中"部分匹配"型噪声让传统 small-loss 假设失效的问题，本文用 MLLM 离线标一小撮高精度锚点集、再蒸馏出一个轻量贝叶斯判别代理来在线给出可信置信度，并据此把训练数据分成"干净对齐流"和"反馈校正流"，从而把仲裁者和学习者解耦、避免表征污染，在高噪声 CIR 设置下显著超过现有 SOTA。

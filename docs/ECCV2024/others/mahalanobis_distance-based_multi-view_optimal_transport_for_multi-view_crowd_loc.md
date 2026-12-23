@@ -12,13 +12,17 @@ tags:
   - "点监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mahalanobis Distance-Based Multi-View Optimal Transport for Multi-View Crowd Localization
 
 **会议**: ECCV 2024  
 **arXiv**: [2409.01726](https://arxiv.org/abs/2409.01726)  
 **代码**: 有 (项目页面)  
 **领域**: 其他  
-**关键词**: 多视角人群定位, 最优传输, 马氏距离, 密度图, 点监督
+**关键词**: 多视角人群定位, 最优传输, 马氏距离, 密度图, 点监督  
+**网页版**: [https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)  
 
 ## 一句话总结
 

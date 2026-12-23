@@ -13,6 +13,9 @@ tags:
   - "条件生成模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDR-learners: Orthogonal Learning of Generative Models for Potential Outcomes
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Valentyn1997/gdr-learners](https://github.com/Valentyn1997/gdr-learners)  
 **领域**: 因果推断 / 生成模型 / 潜在结果分布  
 **关键词**: 潜在结果分布(CDPO), Neyman-正交, 双重稳健, 准oracle效率, 条件生成模型  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/](https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/)  
 
 ## 一句话总结
 提出一套通用的 **Neyman-正交（双重稳健）生成式学习器 GDR-learners**，能把任意 SOTA 条件生成模型（归一化流 / GAN / VAE / 扩散）套进一个两阶段、对 nuisance 估计误差一阶不敏感的目标损失，从而以"准 oracle 效率 + 速率双重稳健"的姿态估计潜在结果的**整条条件分布**（而非仅期望）。

@@ -12,13 +12,17 @@ tags:
   - "端到端联合优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDA-Timeseries: Automated Data Augmentation for Time Series
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vTLmHAkoIW](https://openreview.net/forum?id=vTLmHAkoIW)  
 **代码**: https://github.com/NetManAIOps/AutoDA-Timeseries  
 **领域**: 时序分析 / 自动数据增强  
-**关键词**: 自动数据增强, 时间序列, 可微策略搜索, Gumbel-Softmax, 端到端联合优化
+**关键词**: 自动数据增强, 时间序列, 可微策略搜索, Gumbel-Softmax, 端到端联合优化  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/](https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/)  
 
 ## 一句话总结
 AutoDA-Timeseries 是首个面向时间序列的通用自动数据增强（AutoDA）框架：它把每条时序的统计特征喂给一个可学习的策略生成器，由堆叠的增强层逐层用 Gumbel-Softmax 可微地挑选变换类型并自适应调节其概率与强度，与下游模型一起单阶段端到端联合优化，在分类、长/短期预测、回归、异常检测五大任务上稳定超越现有强基线。

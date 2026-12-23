@@ -12,13 +12,17 @@ tags:
   - "工作流聚类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LifeMem: Enabling Lifelong Experience Reuse for LLM Agents via Memory Distillation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1024/)  
 **代码**: [https://github.com/BITHLP/LifeMem](https://github.com/BITHLP/LifeMem)  
 **领域**: LLM Agent  
-**关键词**: LLM Agent, 终身学习, 经验复用, 记忆蒸馏, 工作流聚类
+**关键词**: LLM Agent, 终身学习, 经验复用, 记忆蒸馏, 工作流聚类  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/](https://papernotes.org/EMNLP2026/llm_agent/lifemem_enabling_lifelong_experience_reuse_for_llm_agents_via_memo/)  
 
 ## 一句话总结
 LifeMem 针对跨异构环境终身学习中动作空间失配与灾难性遗忘痛点，提出基于工作流聚类与几何多样性约束的结构化技能蒸馏架构，在推理端结合环境对齐轨迹与环境不变量技能，在 10 个环境与 1.3 万个任务上显著抑制遗忘并大幅提升跨任务零样本迁移。

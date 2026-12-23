@@ -13,13 +13,17 @@ tags:
   - "气候公平"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Graph Neural Network Approach for Localized and High-Resolution Temperature Forecasting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00546](https://arxiv.org/abs/2512.00546)  
 **代码**: 无  
 **领域**: 时间序列  
-**关键词**: GNN, 温度预报, 高分辨率, 热浪预警, 气候公平
+**关键词**: GNN, 温度预报, 高分辨率, 热浪预警, 气候公平  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/](https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/)  
 
 ## 一句话总结
 提出一种 GCN-GRU 混合框架用于社区尺度（2.5km）高分辨率温度预报（1-48小时），在加拿大西南安大略三个区域上验证，最大区域平均 MAE 1.93°C、48h MAE 2.93°C，探索了 ClimateBERT 语言模型嵌入作为标准化输入的方案，为数据稀缺的全球南方地区提供可迁移的轻量级预报框架。

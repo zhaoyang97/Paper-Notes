@@ -13,13 +13,17 @@ tags:
   - "度量尺度估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon-Stream: Long-Horizon Attention for Streaming 3D Reconstruction
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23889](https://arxiv.org/abs/2605.23889)  
 **代码**: [https://3dagentworld.github.io/horizonstream/](https://3dagentworld.github.io/horizonstream/)  
 **领域**: 重建与渲染  
-**关键词**: 流式三维重建、几何注意力机制、长序列泛化、线性注意力、度量尺度估计
+**关键词**: 流式三维重建、几何注意力机制、长序列泛化、线性注意力、度量尺度估计  
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/)  
 
 ## 一句话总结
 针对流式 3D 重建中因历史信息同质化衰减引发的长序列漂移与崩溃问题，HorizonStream 将几何传播形式化为证据影响核并做时空解耦，通过可学习通道级衰减率的几何线性注意力维持有界循环状态，仅用 48 帧片段训练即稳定外推至万帧序列。

@@ -13,13 +13,17 @@ tags:
   - "潜变量表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Flow Autoencoders: Learning Structured Probabilistic Representations with Flow Matching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KYdfvF2SZN](https://openreview.net/forum?id=KYdfvF2SZN)  
 **代码**: https://github.com/edenx/StructuredFlowAutoencoder  
 **领域**: 生成模型 / 结构化表示学习  
-**关键词**: 结构化流自编码器、Flow Matching、连续归一化流、概率图模型、潜变量表示
+**关键词**: 结构化流自编码器、Flow Matching、连续归一化流、概率图模型、潜变量表示  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/](https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/)  
 
 ## 一句话总结
 这篇论文提出 Structured Flow Autoencoders，把概率图模型中的结构化潜变量接入条件连续归一化流，并用 Structured Conditional Flow Matching 同时学习高保真生成分布和可解释的后验表示，在图像、RNA-seq 和序列视频数据上比 VAE / SVAE 更好地兼顾生成质量、样本多样性与潜空间结构。

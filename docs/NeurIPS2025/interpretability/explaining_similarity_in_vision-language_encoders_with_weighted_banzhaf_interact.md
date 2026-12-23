@@ -13,6 +13,9 @@ tags:
   - "显著性图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [hbaniecki/fixlip](https://github.com/hbaniecki/fixlip)  
 **领域**: 可解释性  
 **关键词**: CLIP可解释性, Banzhaf交互, 博弈论, 跨模态交互, 显著性图  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/](https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/)  
 
 ## 一句话总结
 FIxLIP 提出基于加权 Banzhaf 交互指数的博弈论框架，统一分解视觉-语言编码器（如 CLIP、SigLIP-2）的相似度预测为一阶token归因和二阶跨模态/模态内交互，在效率和忠实度上均超越现有一阶归因方法。

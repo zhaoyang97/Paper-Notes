@@ -13,13 +13,17 @@ tags:
   - "deductive reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Language Models Efficient Reasoners? A Perspective from Logic Programming
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25626](https://arxiv.org/abs/2510.25626)  
 **代码**: [GitHub](https://github.com/rycolab/reasoning-efficiency)  
 **领域**: LLM/NLP  
-**关键词**: reasoning efficiency, logic programming, irrelevant information, proof length, deductive reasoning
+**关键词**: reasoning efficiency, logic programming, irrelevant information, proof length, deductive reasoning  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/](https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/)  
 
 ## 一句话总结
 从逻辑编程角度提出评估 LLM 推理效率（而非仅正确性）的框架——通过 verbalized logic program 将自然语言证明映射到逻辑程序证明，发现当前 LLM 在含无关公理的数学题中不仅准确率下降，且推理过程严重低效（超过一半的推理步骤是不必要的）。

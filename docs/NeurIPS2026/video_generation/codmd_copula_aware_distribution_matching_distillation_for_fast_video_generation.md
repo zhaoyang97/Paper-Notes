@@ -12,13 +12,17 @@ tags:
   - "少步数生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDMD: Copula-aware Distribution Matching Distillation for Fast Video Generation
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.21982](https://arxiv.org/abs/2606.21982)  
 **代码**: [https://andrew-zhang98.github.io/CoDMD_page](https://andrew-zhang98.github.io/CoDMD_page)  
 **领域**: 视频生成  
-**关键词**: 扩散模型蒸馏, 视频生成, 分布匹配蒸馏, Copula理论, 少步数生成
+**关键词**: 扩散模型蒸馏, 视频生成, 分布匹配蒸馏, Copula理论, 少步数生成  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/)  
 
 ## 一句话总结
 针对传统分布匹配蒸馏（DMD）在少步数视频生成下容易遭遇运动退化与模式崩溃的结构性缺陷，本文基于 Sklar 定理引入 Copula 视角，提出了复用教师与伪评分场余弦相似度矩阵的轻量级关系正则化蒸馏（CoDMD），在 4 步推理下实现约 25 倍加速与领先的视频生成质量。

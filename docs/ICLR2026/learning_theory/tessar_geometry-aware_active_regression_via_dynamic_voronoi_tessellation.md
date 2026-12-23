@@ -13,12 +13,16 @@ tags:
   - "预测方差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESSAR: Geometry-Aware Active Regression via Dynamic Voronoi Tessellation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mhfbu9von5](https://openreview.net/forum?id=mhfbu9von5)  
 **领域**: 主动学习 / 回归理论  
 **关键词**: 主动学习, 回归, Voronoi 镶嵌, 几何采样, 预测方差  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/](https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/)  
 
 ## 一句话总结
 针对回归任务的主动学习，本文提出用 Voronoi 镶嵌的几何结构来挑样本——核心是 VLDM（Voronoi-based Least Disagree Metric），它衡量一个样本在扰动已标注点后"归属哪个 Voronoi 单元"会有多容易翻转，从而定位高方差的内部区域；再叠加距离项（覆盖外围）和密度项（反映代表性），三者相乘构成 TESSAR 的采集分数，在 14 个表格回归基准上达到或超过现有 SOTA。

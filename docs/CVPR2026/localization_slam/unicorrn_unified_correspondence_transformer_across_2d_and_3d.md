@@ -13,13 +13,17 @@ tags:
   - "统一模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCorrn: Unified Correspondence Transformer Across 2D and 3D
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.04044](https://arxiv.org/abs/2605.04044)  
 **代码**: https://neu-vi.github.io/UniCorrn/ (项目主页)  
 **领域**: 几何匹配与定位  
-**关键词**: 几何对应、跨模态匹配、双流注意力、点云配准、统一模型
+**关键词**: 几何对应、跨模态匹配、双流注意力、点云配准、统一模型  
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/](https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/)  
 
 ## 一句话总结
 UniCorrn 用一套**共享权重**的 Transformer，把图像-图像（2D-2D）、图像-点云（2D-3D）、点云-点云（3D-3D）三类几何对应统一成同一个"查询关键点→回归对应坐标"的任务，靠一个**双流注意力解码器**（外观流 + 位置流共用同一张注意力矩阵）实现可堆叠的端到端匹配，在 2D-2D 上持平 SOTA，在 7Scenes（2D-3D）和 3DLoMatch（3D-3D）的配准召回率上分别超过此前最优方法 8% 和 10%。

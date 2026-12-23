@@ -14,12 +14,16 @@ tags:
   - "自监督预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Graph-and-Geometric-Learning/HEIST](https://github.com/Graph-and-Geometric-Learning/HEIST)  
 **领域**: 计算生物学 / 空间组学基础模型 / 图神经网络  
 **关键词**: 空间转录组学, 空间蛋白质组学, 层次图Transformer, 基因共表达网络, 跨层级消息传递, 自监督预训练  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/](https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/)  
 
 ## 一句话总结
 HEIST 把组织建模成「空间细胞图 + 每个细胞内部的基因共表达网络」双层层次图，通过跨层级有向注意力让基因表征受空间微环境调制、细胞表征受内部转录态影响，从而摆脱固定基因词表、零样本迁移到蛋白质组学，并在临床预测、细胞注释、基因填补等任务上刷新 SOTA。

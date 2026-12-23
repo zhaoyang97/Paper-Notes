@@ -13,13 +13,17 @@ tags:
   - "双语评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Challenging the Boundaries of Reasoning: An Olympiad-Level Math Benchmark for Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2503.21380](https://arxiv.org/abs/2503.21380)  
 **代码**: [GitHub](https://github.com/RUCAIBox/OlymMATH)  
 **领域**: LLM数学推理  
-**关键词**: 数学推理基准, 奥赛数学, 形式化验证, Lean4, 双语评估
+**关键词**: 数学推理基准, 奥赛数学, 形式化验证, Lean4, 双语评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/](https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/)  
 
 ## 一句话总结
 

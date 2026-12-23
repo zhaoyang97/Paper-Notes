@@ -13,13 +13,17 @@ tags:
   - "两阶段微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Octopus_History-Free_Gradient_Orthogonalization_for_Continual_Learning_in_Multimodal_Large_CVPR_2026_paper.html)  
 **代码**: https://fxmangd26.github.io/Octopus/ (项目页)  
 **领域**: 多模态VLM / 持续学习 / MLLM 微调  
-**关键词**: 持续学习, 多模态大模型, 梯度正交, 无历史数据, 两阶段微调
+**关键词**: 持续学习, 多模态大模型, 梯度正交, 无历史数据, 两阶段微调  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/](https://papernotes.org/CVPR2026/multimodal_vlm/octopus_history-free_gradient_orthogonalization_for_continual_learning_in_multim/)  
 
 ## 一句话总结
 针对多模态大模型持续学习中"既不想存历史数据、又要防灾难性遗忘"的难题，Octopus 证明比参数正交更该做的是梯度正交，提出只用历史权重（不用历史数据）的 History-Free 梯度正交（HiFGO），再配一个先自由适配后约束精修的两阶段微调，在 UCIT 基准上 Avg / Last 分别超过前 SOTA 2.14% / 6.82%。

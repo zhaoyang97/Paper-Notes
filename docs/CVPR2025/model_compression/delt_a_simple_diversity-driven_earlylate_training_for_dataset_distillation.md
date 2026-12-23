@@ -13,13 +13,17 @@ tags:
   - "大规模数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DELT: A Simple Diversity-driven EarlyLate Training for Dataset Distillation
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.19946](https://arxiv.org/abs/2411.19946)  
 **代码**: [https://github.com/VILA-Lab/DELT](https://github.com/VILA-Lab/DELT)  
 **领域**: 模型压缩  
-**关键词**: 数据集蒸馏、多样性、EarlyLate训练、batch-to-global匹配、大规模数据集
+**关键词**: 数据集蒸馏、多样性、EarlyLate训练、batch-to-global匹配、大规模数据集  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/](https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/)  
 
 ## 一句话总结
 提出EarlyLate训练策略，通过让不同IPC子批次从不同优化起点开始、经历不同迭代次数来生成难度各异的合成图像，在batch-to-global匹配框架下显著提升类内多样性，同时减少39.3%计算时间，在ImageNet-1K上以IPC=50达到66.1%（ResNet-101，超越RDED 4.9%）。

@@ -14,13 +14,17 @@ tags:
   - "摊还推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The Future of Bayesian Prediction Is Prior-Fitted
 
 **会议**: ICML 2025  
 **arXiv**: [2505.23947](https://arxiv.org/abs/2505.23947)  
 **代码**: 无（Position Paper）  
 **领域**: LLM预训练  
-**关键词**: Prior-Data Fitted Networks, PFN, 贝叶斯预测, 合成数据预训练, TabPFN, 摊还推断
+**关键词**: Prior-Data Fitted Networks, PFN, 贝叶斯预测, 合成数据预训练, TabPFN, 摊还推断  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/](https://papernotes.org/ICML2025/llm_pretraining/position_the_future_of_bayesian_prediction_is_prior-fitted/)  
 
 ## 一句话总结
 

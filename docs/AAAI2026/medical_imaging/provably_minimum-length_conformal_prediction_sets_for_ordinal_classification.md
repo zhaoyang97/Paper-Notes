@@ -14,13 +14,17 @@ tags:
   - "模型无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Minimum-Length Conformal Prediction Sets for Ordinal Classification
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.16845](https://arxiv.org/abs/2511.16845)  
 **代码**: [github.com/xrty/OCP](https://github.com/xrty/OCP)  
 **领域**: 医学图像 / 不确定性量化 / 序数分类  
-**关键词**: 保形预测, 序数分类, 预测集大小, 不确定性量化, 滑动窗口算法, 模型无关
+**关键词**: 保形预测, 序数分类, 预测集大小, 不确定性量化, 滑动窗口算法, 模型无关  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/](https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/)  
 
 ## 一句话总结
 提出 min-CPS 及其正则化变体 min-RCPS，一种模型无关的序数保形预测方法，通过线性时间滑动窗口算法求解每个样本的最小长度预测区间，在保证覆盖率的同时平均减少 15% 的预测集大小，且提供了实例级最优性的理论保证。

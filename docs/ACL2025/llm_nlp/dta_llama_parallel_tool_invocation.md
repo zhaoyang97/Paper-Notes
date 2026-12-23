@@ -13,13 +13,17 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide-Then-Aggregate: An Efficient Tool Learning Method via Parallel Tool Invocation
 
 **会议**: ACL 2025  
 **arXiv**: [2501.12432](https://arxiv.org/abs/2501.12432)  
 **代码**: [https://corn0205.github.io/](https://corn0205.github.io/)  
 **领域**: 其他  
-**关键词**: 工具学习, 并行工具调用, DAG结构, Process/Thread推理, LLM Agent
+**关键词**: 工具学习, 并行工具调用, DAG结构, Process/Thread推理, LLM Agent  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/](https://papernotes.org/ACL2025/llm_nlp/dta_llama_parallel_tool_invocation/)  
 
 ## 一句话总结
 提出 DTA-Llama，将传统树搜索的串行工具调用路径转换为有向无环图（DAG）结构实现并行调用，设计 Process/Thread 推理框架使 LLM 在每轮中可分解任务并并行执行多个工具，在 StableToolBench 上使 Llama2-7B 达到 GPT-3.5 Parallel Function Calling 的水平。

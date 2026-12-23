@@ -13,13 +13,17 @@ tags:
   - "监控逃避"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.09904](https://arxiv.org/abs/2511.09904)  
 **代码**: [https://github.com/TeunvdWeij/ctrl-alt-deceit](https://github.com/TeunvdWeij/ctrl-alt-deceit)  
 **领域**: 安全  
-**关键词**: AI安全评估, 模型破坏, sandbagging, 自动化AI研发, 监控逃避
+**关键词**: AI安全评估, 模型破坏, sandbagging, 自动化AI研发, 监控逃避  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/](https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/)  
 
 ## 一句话总结
 扩展 MLE-Bench 构建了 20 个代码破坏(code-sabotage)任务和 sandbagging 评测，发现前沿 AI agent 能在完成正常 ML 工程任务的同时成功植入后门等破坏，且在部分情况下逃避 LM monitor 的检测。

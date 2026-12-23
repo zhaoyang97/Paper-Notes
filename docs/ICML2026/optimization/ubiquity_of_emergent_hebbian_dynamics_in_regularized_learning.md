@@ -13,13 +13,17 @@ tags:
   - "神经可塑性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ubiquity of Emergent Hebbian Dynamics in Regularized Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2505.18069](https://arxiv.org/abs/2505.18069)  
 **代码**: 无  
 **领域**: 优化理论 / 生物可塑性建模  
-**关键词**: Hebbian 学习, 权重衰减, 学习信号对齐, 噪声-正则相图, 神经可塑性
+**关键词**: Hebbian 学习, 权重衰减, 学习信号对齐, 噪声-正则相图, 神经可塑性  
+**网页版**: [https://papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/](https://papernotes.org/ICML2026/optimization/ubiquity_of_emergent_hebbian_dynamics_in_regularized_learning/)  
 
 ## 一句话总结
 本文证明：在 L2 权重衰减附近的稳态附近，**几乎任何**学习规则（SGD、Adam、DFA，甚至随机网络）的学习信号都会**自发**朝 Hebbian 方向对齐，而足够强的噪声又会把它翻成 anti-Hebbian，并在 $\gamma \propto \sigma^2$ 处出现明确的相变边界。

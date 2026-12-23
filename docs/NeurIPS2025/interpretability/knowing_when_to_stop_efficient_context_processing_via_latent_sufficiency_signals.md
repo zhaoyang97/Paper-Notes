@@ -13,13 +13,17 @@ tags:
   - "KV缓存"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01025](https://arxiv.org/abs/2502.01025)  
 **代码**: [GitHub](https://github.com/ruoyuxie/when-to-stop)  
 **领域**: 可解释性  
-**关键词**: 动态上下文截断, 注意力头探针, 信息充分性, 推理效率, KV缓存
+**关键词**: 动态上下文截断, 注意力头探针, 信息充分性, 推理效率, KV缓存  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/](https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/)  
 
 ## 一句话总结
 本文提出 dynamic context cutoff，通过探测 Transformer 特定注意力头中编码的"信息充分性信号"，训练轻量分类器判断模型何时已获取足够上下文，实现提前终止处理，在6个QA数据集上平均提高3.4%准确率同时减少1.33×token消耗。

@@ -15,12 +15,16 @@ tags:
   - "DUSt3R"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reangle-A-Video: 4D Video Generation as Video-to-Video Translation
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.09151](https://arxiv.org/abs/2503.09151)  
 **领域**: 视频生成·4D生成  
 **关键词**: 多视角视频, 视频翻译, 视角迁移, 相机控制, 扩散模型, LoRA, DUSt3R  
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/](https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/)  
 
 ## 一句话总结
 

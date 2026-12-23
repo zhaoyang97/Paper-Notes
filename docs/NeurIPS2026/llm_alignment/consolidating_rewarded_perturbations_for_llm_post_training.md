@@ -13,13 +13,17 @@ tags:
   - "验证门控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consolidating Rewarded Perturbations for LLM Post-Training
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.31494](https://arxiv.org/abs/2605.31494)  
 **代码**: [https://github.com/oooranz/CoRP](https://github.com/oooranz/CoRP)  
 **领域**: LLM对齐  
-**关键词**: 大语言模型后训练, 无梯度优化, 权重扰动聚合, 兼容性重加权, 验证门控
+**关键词**: 大语言模型后训练, 无梯度优化, 权重扰动聚合, 兼容性重加权, 验证门控  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/](https://papernotes.org/NeurIPS2026/llm_alignment/consolidating_rewarded_perturbations_for_llm_post_training/)  
 
 ## 一句话总结
 针对权重空间后训练（如 RandOpt）在推理阶段需对测试样本执行数十次前向推理投票的高昂代价，本文提出无梯度算子 CoRP，通过发掘高奖励扰动在权重空间的低秩子空间共性并结合兼容性重加权与留出验证门控，以单次前向推理部署合并更新，在仅用十分之一采样预算下恢复超半数集成增益。

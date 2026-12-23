@@ -13,13 +13,17 @@ tags:
   - "合成数据预训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoAtlas: A Foundation Model for Zero-Shot Statistical Dependence Estimation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.00241](https://arxiv.org/abs/2606.00241)  
 **代码**: 论文提及 InfoAtlas-project 页面（项目页链接见论文）  
 **领域**: 自监督 / 基础模型 / 互信息估计  
-**关键词**: 互信息, 基础模型, 超网络, 切片互信息, 合成数据预训练
+**关键词**: 互信息, 基础模型, 超网络, 切片互信息, 合成数据预训练  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/](https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/)  
 
 ## 一句话总结
 InfoAtlas 把互信息估计从"每个数据集都要从头训一个评估网络"的优化问题，改造成一个用大规模合成数据预训练好的超网络的"一次前向推理"问题，做到与 MINE/MINDE 等神经估计器相当的精度同时 100× 提速。

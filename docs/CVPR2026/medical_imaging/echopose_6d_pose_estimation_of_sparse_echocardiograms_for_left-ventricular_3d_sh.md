@@ -13,6 +13,9 @@ tags:
   - "几何一致性损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoPOSE: 6D Pose Estimation of Sparse Echocardiograms for Left-Ventricular 3D Shape Reconstruction
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 医学图像  
 **关键词**: 超声心动图, 6D位姿估计, 左心室3D重建, Transformer, 几何一致性损失  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/](https://papernotes.org/CVPR2026/medical_imaging/echopose_6d_pose_estimation_of_sparse_echocardiograms_for_left-ventricular_3d_sh/)  
 
 ## 一句话总结
 本文用一个 Transformer 网络 EchoPOSE 从临床常规采集的 5 张稀疏 2D 超声切片自动回归出每张切片的 6D 位姿（3 平移 + 3 旋转），再把摆好位的分割掩膜喂给图谐波形变（GHD）算法重建出整个心动周期的左心室 3D 形状，在合成 MITEA 数据上做到 3.78 mm / 8.65° 的位姿误差、87.5% Dice 和 1.44% 射血分数误差，无需任何外部追踪硬件就超过了临床金标准 Simpson 双平面法。

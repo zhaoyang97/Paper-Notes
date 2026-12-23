@@ -13,13 +13,17 @@ tags:
   - "in-context learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $α$-PFN: Fast Entropy Search via In-Context Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2606.07134](https://arxiv.org/abs/2606.07134)  
 **代码**: https://github.com/automl/AlphaPFN  
 **领域**: 黑盒优化 / 贝叶斯优化 / 采集函数  
-**关键词**: 贝叶斯优化, 熵搜索, Prior-Fitted Networks, 采集函数摊销, in-context learning
+**关键词**: 贝叶斯优化, 熵搜索, Prior-Fitted Networks, 采集函数摊销, in-context learning  
+**网页版**: [https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/](https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/)  
 
 ## 一句话总结
 这篇论文用两阶段的 Prior-data Fitted Networks（PFN）把熵搜索（Entropy Search）这一类信息论采集函数"摊销"成单次前向传播——先训一个能在已知最优点信息条件下做预测的 base PFN，再训一个直接吐出信息增益分布的 $α$-PFN，从而绕过原来又慢又复杂的蒙特卡洛近似，在合成和真实 HPO 基准上性能与 SOTA 熵搜索相当，但提速最高 70 倍以上。

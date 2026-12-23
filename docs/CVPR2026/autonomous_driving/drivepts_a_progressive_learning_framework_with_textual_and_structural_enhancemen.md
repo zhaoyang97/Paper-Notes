@@ -13,6 +13,9 @@ tags:
   - "频域结构损失"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrivePTS: A Progressive Learning Framework with Textual and Structural Enhancement for Driving Scene Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自动驾驶 / 扩散模型  
 **关键词**: 驾驶场景生成, 渐进式学习, 几何条件解耦, 多视角细粒度描述, 频域结构损失  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/](https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/)  
 
 ## 一句话总结
 DrivePTS 针对自动驾驶可控场景生成中"地图与 3D 框相互绑死、文本描述太粗、前景结构模糊"三大痛点，提出先学路再学物的渐进式训练（配互信息约束解耦）、VLM 生成六维多视角描述、以及频域引导的结构损失，在 nuScenes 上 FID 降到 11.45、道路 mIoU 提到 63.95，并能生成此前方法失败的稀有路况。

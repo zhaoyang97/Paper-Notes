@@ -13,13 +13,17 @@ tags:
   - "共轭梯度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Adaptive Algorithm for Bilevel Optimization on Riemannian Manifolds
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06042](https://arxiv.org/abs/2504.06042)  
 **代码**: [https://github.com/RufengXiao/AdaRHD](https://github.com/RufengXiao/AdaRHD)  
 **领域**: 黎曼优化 / 双层优化  
-**关键词**: 黎曼流形, 双层优化, 自适应步长, 超梯度, 共轭梯度
+**关键词**: 黎曼流形, 双层优化, 自适应步长, 超梯度, 共轭梯度  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/](https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/)  
 
 ## 一句话总结
 AdaRHD 是首个无需预知问题参数（强凸常数、Lipschitz 界、流形曲率）的黎曼双层优化自适应算法——通过逆累计梯度范数策略自适应选择步长，在三阶段框架中逐步求解下层问题/线性系统/上层更新，收敛速率 $O(1/\epsilon)$ 匹配非自适应方法，对初始步长选择鲁棒性远超 RHGD。

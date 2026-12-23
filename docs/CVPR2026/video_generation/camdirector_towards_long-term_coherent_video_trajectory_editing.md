@@ -13,13 +13,17 @@ tags:
   - "长视频一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CamDirector: Towards Long-Term Coherent Video Trajectory Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_CamDirector_Towards_Long-Term_Coherent_Video_Trajectory_Editing_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频生成 / 相机轨迹编辑  
-**关键词**: 视频轨迹编辑, 混合 warping, 世界缓存, 自回归扩散, 长视频一致性
+**关键词**: 视频轨迹编辑, 混合 warping, 世界缓存, 自回归扩散, 长视频一致性  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/](https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/)  
 
 ## 一句话总结
 CamDirector 用「混合 warping + 世界缓存」把整段源视频的信息显式聚合成与源对齐的粗视频，再用「历史引导的自回归扩散模型 + 渐进式世界缓存更新」逐段生成长视频，在仅 2.0B 参数下于 iPhone / iPhone-PTZ 两个基准上做到 SOTA 的相机轨迹编辑。

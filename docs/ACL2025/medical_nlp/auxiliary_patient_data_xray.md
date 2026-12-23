@@ -13,6 +13,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Auxiliary Patient Data on Automated Chest X-Ray Report Generation and How to Incorporate It
 
 **会议**: ACL 2025 (Long Paper)  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub (匿名)](https://anonymous.4open.science/r/anon-D83E) | [HuggingFace Model](https://huggingface.co/aehrc/cxrmate)  
 **领域**: 医学NLP  
 **关键词**: 胸部X光报告生成, 多模态语言模型, 辅助患者数据, 电子健康记录, 强化学习  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/](https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/)  
 
 ## 一句话总结
 本文研究如何将急诊科患者数据（生命体征、药物、分诊信息等）整合到多模态语言模型中用于自动胸部X光报告生成，提出将异构表格数据、文本和图像转化为统一嵌入的方法，在MIMIC-CXR + MIMIC-IV-ED数据集上显著提升了报告的诊断准确性，超越了包括CXRMate-RRG24在内的多个基准模型。

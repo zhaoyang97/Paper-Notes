@@ -13,13 +13,17 @@ tags:
   - "VLA模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Chain-of-Thought World Modeling for End-to-End Autonomous Driving
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.10226](https://arxiv.org/abs/2512.10226)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 潜空间推理, 链式思考, 世界模型, 端到端驾驶, VLA模型
+**关键词**: 潜空间推理, 链式思考, 世界模型, 端到端驾驶, VLA模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/](https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/)  
 
 ## 一句话总结
 LCDrive 提出潜在链式思考（Latent CoT）框架，用动作提议token和世界模型预测token替代自然语言CoT进行推理，通过冷启动+RL后训练实现更低延迟、更好轨迹质量的端到端自动驾驶。

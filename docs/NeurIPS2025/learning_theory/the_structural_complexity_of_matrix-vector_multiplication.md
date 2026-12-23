@@ -13,13 +13,17 @@ tags:
   - "最小生成树"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Structural Complexity of Matrix-Vector Multiplication
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.21240](https://arxiv.org/abs/2502.21240)  
 **代码**: 暂无  
 **领域**: 理论计算机科学 / 算法复杂度  
-**关键词**: 矩阵-向量乘法, VC维, 结构化矩阵, 动态算法, 最小生成树
+**关键词**: 矩阵-向量乘法, VC维, 结构化矩阵, 动态算法, 最小生成树  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/](https://papernotes.org/NeurIPS2025/learning_theory/the_structural_complexity_of_matrix-vector_multiplication/)  
 
 ## 一句话总结
 

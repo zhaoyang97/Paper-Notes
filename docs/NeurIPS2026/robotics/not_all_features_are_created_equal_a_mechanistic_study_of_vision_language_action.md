@@ -13,6 +13,9 @@ tags:
   - "坐标绑定"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Features Are Created Equal: A Mechanistic Study of Vision-Language-Action Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **代码**: [https://github.com/CWRU-AISM/action-atlas](https://github.com/CWRU-AISM/action-atlas)  
 **项目页**: [https://action-atlas.com](https://action-atlas.com)  
 **领域**: 机器人  
-**关键词**: 视觉-语言-动作模型、机理可解释性、稀疏自编码器、动作程序、坐标绑定
+**关键词**: 视觉-语言-动作模型、机理可解释性、稀疏自编码器、动作程序、坐标绑定  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/](https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/)  
 
 ## 一句话总结
 本文通过闭环因果干预与稀疏自编码器（SAE）字典学习，跨 6 种 VLA 架构及物理机械臂完成 42 万余次动作展开，从机理上首次揭示微调策略脆弱性的根源：模型并非在遵循语言指令操纵物体，而是在动作专家层执行绑定于绝对工作空间坐标的运动程序，且目标选择（VLM 通路）与动作生成（专家通路）呈现清晰的通路解耦。

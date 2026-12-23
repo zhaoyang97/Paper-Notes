@@ -13,13 +13,17 @@ tags:
   - "轻量化临床模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HypEHR: Hyperbolic Modeling of Electronic Health Records for Efficient Question Answering
 
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2604.21027](https://arxiv.org/abs/2604.21027)  
 **代码**: [https://github.com/yuyuliu11037/HypEHR](https://github.com/yuyuliu11037/HypEHR)  
 **领域**: 医疗NLP  
-**关键词**: 电子病历问答, 双曲空间, Lorentz模型, ICD层级建模, 轻量化临床模型
+**关键词**: 电子病历问答, 双曲空间, Lorentz模型, ICD层级建模, 轻量化临床模型  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/](https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/)  
 
 ## 一句话总结
 本文提出 HypEHR，一个仅 22M 参数的洛伦兹双曲模型，将医学编码、就诊记录和问题嵌入双曲空间，通过层级感知正则化对齐 ICD 本体结构，在 MIMIC-IV 电子病历问答任务上接近 LLM 方法的效果。

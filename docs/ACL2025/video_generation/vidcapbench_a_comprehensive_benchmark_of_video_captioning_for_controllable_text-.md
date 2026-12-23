@@ -13,13 +13,17 @@ tags:
   - "多维度评价"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidCapBench: A Comprehensive Benchmark of Video Captioning for Controllable Text-to-Video Generation
 
 **会议**: ACL 2025  
 **arXiv**: [2502.12782](https://arxiv.org/abs/2502.12782)  
 **代码**: [https://github.com/VidCapBench/VidCapBench](https://github.com/VidCapBench/VidCapBench)  
 **领域**: 视频理解 / 视频生成  
-**关键词**: 视频描述, benchmark, 文生视频, caption评估, 多维度评价
+**关键词**: 视频描述, benchmark, 文生视频, caption评估, 多维度评价  
+**网页版**: [https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/](https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/)  
 
 ## 一句话总结
 提出 VidCapBench，首个专为可控文生视频（T2V）设计的视频描述评估 benchmark，从美学/内容/运动/物理规律四个维度评估 caption 质量，643 个视频+10,644 个 QA 对，实验证明 VidCapBench 分数与 T2V 生成质量高度正相关。

@@ -13,6 +13,9 @@ tags:
   - "数据流水线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom-Data: Towards a General Subject-Consistent Video Generation Dataset
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [https://phantom-video.github.io/Phantom-Data/](https://phantom-video.github.io/Phantom-Data/)  
 **代码**: 见项目页  
 **领域**: 视频生成 / 主体一致性 / 数据集  
-**关键词**: 主体一致视频生成, 跨配对数据, copy-paste, 身份一致性, 数据流水线
+**关键词**: 主体一致视频生成, 跨配对数据, copy-paste, 身份一致性, 数据流水线  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/](https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/)  
 
 ## 一句话总结
 针对主体到视频生成（S2V）里普遍的"copy-paste"问题，本文构造了第一个通用的跨配对（cross-pair）主体一致数据集 Phantom-Data——约 100 万对身份一致样本，通过"S2V 检测 → 上下文多样检索 → 先验引导身份核验"三段式流水线，从 5300 万视频和 30 亿图像里为每个主体找到不同场景下的参考图，从而在保持身份一致的同时大幅提升文本跟随能力和画质。

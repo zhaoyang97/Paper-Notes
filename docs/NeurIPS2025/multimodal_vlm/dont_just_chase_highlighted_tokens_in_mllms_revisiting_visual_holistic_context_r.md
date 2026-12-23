@@ -13,13 +13,17 @@ tags:
   - "MLLM效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Just Chase "Highlighted Tokens" in MLLMs: Revisiting Visual Holistic Context Retention
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02912](https://arxiv.org/abs/2510.02912)  
 **代码**: [GitHub](https://github.com/obananas/HoloV)  
 **领域**: 多模态VLM  
-**关键词**: 视觉token剪枝, 推理加速, 整体上下文, 自适应分配, MLLM效率
+**关键词**: 视觉token剪枝, 推理加速, 整体上下文, 自适应分配, MLLM效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/](https://papernotes.org/NeurIPS2025/multimodal_vlm/dont_just_chase_highlighted_tokens_in_mllms_revisiting_visual_holistic_context_r/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "机器人感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Part-Level Point Grounding for Any Open-Source MLLMs
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 多模态VLM  
 **关键词**: 部件级点定位, MLLM注意力, 冻结骨干, 查询合成, 机器人感知  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/)  
 
 ## 一句话总结
 不微调任何 MLLM 参数，仅在中间层"合成一个 grounding 感知的 query"来重塑 text-to-image 注意力、再用轻量解码器升采样成点热图，就能把开源 MLLM 的**部件级（part-level）点定位**精度大幅拉高，并能即插即用到任意带注意力机制的模型上。

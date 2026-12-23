@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SA-DVAE: Improving Zero-Shot Skeleton-Based Action Recognition by Disentangled Variational Autoencoders
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13460](https://arxiv.org/abs/2407.13460)  
 **代码**: [https://github.com/pha123661/SA-DVAE](https://github.com/pha123661/SA-DVAE)  
 **领域**: 视频理解  
-**关键词**: 骨架动作识别, 零样本学习, 特征解耦, 变分自编码器, 跨模态对齐
+**关键词**: 骨架动作识别, 零样本学习, 特征解耦, 变分自编码器, 跨模态对齐  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/](https://papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "节点分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification
 
 **会议**: ICML2025  
 **arXiv**: [2506.16110](https://arxiv.org/abs/2506.16110)  
 **代码**: [GitHub](https://github.com/Jinx-byebye/GOKU)  
 **领域**: 图学习 / 图神经网络  
-**关键词**: 过挤压, 图重连, 谱稀疏化, 有效电阻, 图分类, 节点分类
+**关键词**: 过挤压, 图重连, 谱稀疏化, 有效电阻, 图分类, 节点分类  
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/](https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/)  
 
 ## 一句话总结
 提出 GOKU（稠密化-稀疏化重连范式），通过将输入图视为未知稠密潜在图的谱稀疏器并求解逆稀疏化问题，在增强图连通性的同时显式保留拉普拉斯谱，有效缓解 GNN 的 over-squashing 问题。

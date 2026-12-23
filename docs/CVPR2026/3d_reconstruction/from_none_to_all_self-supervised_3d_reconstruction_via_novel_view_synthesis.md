@@ -13,6 +13,9 @@ tags:
   - "光度BA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From None to All: Self-Supervised 3D Reconstruction via Novel View Synthesis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://ranrhuang.github.io/nas3r/  
 **领域**: 重建与渲染  
 **关键词**: 自监督3D重建, 新视角合成, 3D高斯, 相机位姿估计, 光度BA  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/)  
 
 ## 一句话总结
 NAS3R 是一个**完全自监督**的前馈 3D 重建框架：训练时不用任何真值标注、也不用预训练先验，只靠"用自预测相机参数渲染目标视角再算光度损失"这一信号，就能从无标定、无位姿的多视图里同时学出 3D 高斯、相机内外参和深度，新视角合成质量逼近有监督方法，位姿/深度估计反超多个有监督基线。

@@ -12,6 +12,9 @@ tags:
   - "Lyapunov 方程"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference of Online Newton Methods with Nesterov's Accelerated Sketching
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 暂无公开  
 **领域**: 优化 / 在线学习 / 统计推断  
 **关键词**: 在线 Newton 法、Nesterov 加速 sketching、不确定性量化、协方差估计、Lyapunov 方程  
+**网页版**: [https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/](https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/)  
 
 ## 一句话总结
 本文给在线 Newton 法装上 Nesterov 加速的 sketch-and-project 求解器，把每步成本压到 $O(d^2)$，并第一次刻画了"数据随机 + 求解器随机"双重不确定性下末迭代的渐近正态性，再配上一个无需矩阵求逆、可流式更新的协方差估计器，让带加速 sketching 的在线 Newton 真正可用于统计推断。

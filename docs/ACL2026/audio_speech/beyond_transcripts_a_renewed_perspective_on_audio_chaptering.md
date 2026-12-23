@@ -13,13 +13,17 @@ tags:
   - "多模态大模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Transcripts: A Renewed Perspective on Audio Chaptering
 
 **会议**: ACL2026  
 **arXiv**: [2602.08979](https://arxiv.org/abs/2602.08979)  
 **代码**: 有，论文声明发布 chunkseg 评测包、AudioSeg 模型和 YTSeg 附加标注，缓存未保留具体链接  
 **领域**: 音频理解 / 语音分段  
-**关键词**: audio chaptering, AudioSeg, 时间轴评测, 声学特征, 多模态大模型
+**关键词**: audio chaptering, AudioSeg, 时间轴评测, 声学特征, 多模态大模型  
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/](https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/)  
 
 ## 一句话总结
 这篇论文系统重构长音频章节分段任务：把评测从依赖 transcript 的文本空间推进到 transcript-invariant 的时间空间，并证明直接用音频表示的 AudioSeg 在 YTSeg 上明显优于文本分段和现有 MLLM 方案。

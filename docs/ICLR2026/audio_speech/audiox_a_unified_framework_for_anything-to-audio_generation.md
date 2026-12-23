@@ -13,13 +13,17 @@ tags:
   - "数据构建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioX: A Unified Framework for Anything-to-Audio Generation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qjJWxK3yWo](https://openreview.net/forum?id=qjJWxK3yWo)  
 **代码**: https://zeyuet.github.io/AudioX/  
 **领域**: 音频生成 / 多模态扩散  
-**关键词**: 任意到音频生成, 多模态融合, 扩散 Transformer, 指令跟随, 数据构建
+**关键词**: 任意到音频生成, 多模态融合, 扩散 Transformer, 指令跟随, 数据构建  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/](https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/)  
 
 ## 一句话总结
 AudioX 用一个基于扩散 Transformer（DiT）的统一模型，配上一个轻量的「多模态自适应融合（MAF）」模块和 700 万条自建多模态数据 IF-caps，让单一权重就能从文本、视频、音频的任意组合生成高保真音效与音乐，并在细粒度指令跟随上大幅领先各路专才模型。

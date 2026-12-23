@@ -13,13 +13,17 @@ tags:
   - "SemEval"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFKI-MLT at SemEval-2026 TASK 7: Steering Multilingual Models Towards Cultural Knowledge
 
 **会议**: ACL2026  
 **arXiv**: [2605.23069](https://arxiv.org/abs/2605.23069)  
 **代码**: https://github.com/Yusser96/SemEval-2026-Track7  
 **领域**: 多语言模型 / 文化知识评测  
-**关键词**: activation steering, cultural awareness, FLORES, BLEnD, SemEval
+**关键词**: activation steering, cultural awareness, FLORES, BLEnD, SemEval  
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/](https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/)  
 
 ## 一句话总结
 这篇 SemEval 系统论文用 FLORES 平行语料提取语言方向，在推理时向多语言 LLM 的 residual stream 注入 language steering vector，最终 MCQ 官方成绩为 86.96% accuracy、17 队第 7，但后验分析显示增益高度依赖层、prompt、模型和 locale。

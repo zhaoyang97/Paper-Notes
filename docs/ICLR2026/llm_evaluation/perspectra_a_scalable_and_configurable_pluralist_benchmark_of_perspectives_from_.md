@@ -13,13 +13,17 @@ tags:
   - "Kialo+Reddit"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerSpectra: A Scalable and Configurable Pluralist Benchmark of Perspectives from Arguments
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dyooGJcKJg](https://openreview.net/forum?id=dyooGJcKJg)  
 **代码**: https://github.com/caisa-lab/ICLR-2026-Pespectra  
 **领域**: LLM 评测 / 数据集与基准 / 多元主义对齐  
-**关键词**: 多元主义、观点理解、辩论语料、基准构建、Kialo+Reddit
+**关键词**: 多元主义、观点理解、辩论语料、基准构建、Kialo+Reddit  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/](https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/)  
 
 ## 一句话总结
 PerSpectra 把 Kialo 辩论图谱的"清晰结构"和 Reddit 真实讨论的"语言多样性"用一条检索-扩写流水线缝合起来，构造出 100 个争议话题、762 个 pro/con 立场、3810 条自然化论点的可配置基准，并衍生出观点计数、观点匹配、极性判断三个任务，揭示出当前 LLM 在多视角理解上的系统性失败（高估观点数、混淆同侧细分观点、被让步从句带偏极性）。

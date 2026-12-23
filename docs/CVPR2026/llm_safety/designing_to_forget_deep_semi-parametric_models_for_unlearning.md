@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing to Forget: Deep Semi-parametric Models for Unlearning
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.22870](https://arxiv.org/abs/2603.22870)  
 **代码**: [github.com/amberyzheng/spm_unlearning](https://github.com/amberyzheng/spm_unlearning)  
 **领域**: Others (Machine Unlearning / AI Safety)  
-**关键词**: 机器遗忘, 半参数模型, 测试时删除, 数据隐私, 扩散模型
+**关键词**: 机器遗忘, 半参数模型, 测试时删除, 数据隐私, 扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/](https://papernotes.org/CVPR2026/llm_safety/designing_to_forget_deep_semi-parametric_models_for_unlearning/)  
 
 ## 一句话总结
 提出"Designing to Forget"理念，设计了一族深度半参数模型 (SPM)，在推理时通过简单删除训练样本即可实现遗忘（无需修改模型参数），在 ImageNet 分类上将与重训基线的预测差距减少 11%，遗忘速度提升 10 倍以上。

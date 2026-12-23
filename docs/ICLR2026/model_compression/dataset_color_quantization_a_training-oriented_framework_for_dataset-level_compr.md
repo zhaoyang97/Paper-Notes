@@ -13,6 +13,9 @@ tags:
   - "纹理保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Color Quantization: A Training-Oriented Framework for Dataset-Level Compression
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 模型压缩  
 **关键词**: 数据集压缩, 颜色量化, 调色板共享, 注意力引导, 纹理保持  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/](https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/)  
 
 ## 一句话总结
 提出 Dataset Color Quantization（DCQ）框架，通过色度感知聚类、注意力引导调色板分配和纹理保持优化三个机制，在数据集层面减少颜色冗余实现存储压缩，同时保持训练效果。

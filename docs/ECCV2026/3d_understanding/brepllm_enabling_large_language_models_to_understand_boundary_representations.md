@@ -12,6 +12,9 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrepLLM: Enabling Large Language Models to Understand Boundary Representations
 
 **会议**: ECCV 2026  
@@ -19,7 +22,8 @@ tags:
 **项目页**: [https://user-deng.github.io/BrepLLM/](https://user-deng.github.io/BrepLLM/)  
 **代码**: 无  
 **领域**: 3D表示与场景理解  
-**关键词**: B-rep, CAD理解, 大语言模型, 跨模态对齐, 3D视觉
+**关键词**: B-rep, CAD理解, 大语言模型, 跨模态对齐, 3D视觉  
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/](https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/)  
 
 ## 一句话总结
 BrepLLM 是首个让大语言模型直接解析和推理原生 B-rep（边界表示）CAD 模型的框架：通过自适应 UV 采样将 B-rep 转为面-边拓扑图，用层级化 BrepEncoder 提取面/边/拓扑三支解耦特征，再经 CLIP 对比预训练和两阶段渐进式 LLM 微调，最终在 3D 物体描述和分类任务上全面超越基于点云和图像的基线模型。

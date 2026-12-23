@@ -7,6 +7,9 @@ tags:
   - "LLM安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Faceted Attack: Exposing Cross-Model Vulnerabilities in Defense-Equipped Vision-Language Models
 
 - **会议**: AAAI 2026
@@ -14,6 +17,7 @@ tags:
 - **代码**: [cure-lab/MultiFacetedAttack](https://github.com/cure-lab/MultiFacetedAttack)
 - **领域**: 多模态VLM
 - **关键词**: VLM安全, 对抗攻击, 越狱攻击, 跨模型迁移, 内容审核绕过, 奖励黑客
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/](https://papernotes.org/AAAI2026/llm_safety/multi-faceted_attack_exposing_cross-model_vulnerabilities_in_defense-equipped_vi/)
 
 ## 一句话总结
 

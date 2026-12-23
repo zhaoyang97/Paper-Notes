@@ -13,13 +13,17 @@ tags:
   - "自博弈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisPlay: Self-Evolving Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VisPlay_Self-Evolving_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/bruno686/VisPlay (有)  
 **领域**: 多模态VLM  
-**关键词**: 自进化, 视觉语言模型, 强化学习, GRPO, 自博弈
+**关键词**: 自进化, 视觉语言模型, 强化学习, GRPO, 自博弈  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/)  
 
 ## 一句话总结
 VisPlay 让一个基座 VLM 同时扮演「出题者」和「答题者」两个角色，仅用无标注图片、靠答题者的回答不确定性自动给出题者的题目打分、靠多数投票给答题者造伪标签，两者用 GRPO 交替自博弈进化，在 8 个视觉推理基准上稳定涨点且几乎追平用人工标注训练的 GRPO。

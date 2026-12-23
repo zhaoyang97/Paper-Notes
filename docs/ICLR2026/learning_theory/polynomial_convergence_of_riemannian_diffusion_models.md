@@ -14,13 +14,17 @@ tags:
   - "离散化误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial Convergence of Riemannian Diffusion Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lL0FR3UPhZ](https://openreview.net/forum?id=lL0FR3UPhZ)  
 **代码**: 无（纯理论分析）  
 **领域**: 学习理论 / 扩散模型收敛性  
-**关键词**: 黎曼扩散模型, 收敛性分析, 总变差距离, 热核, 离散化误差
+**关键词**: 黎曼扩散模型, 收敛性分析, 总变差距离, 热核, 离散化误差  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/)  
 
 ## 一句话总结
 本文证明了流形上的黎曼分数生成模型（RSGM）只需**多项式量级**的步长，就能在**总变差距离**下做到精确采样，把 De Bortoli et al. (2022) 此前需要"指数小步长 + L∞ 精度分数 + 光滑严格正数据分布"的苛刻保证，一举放松到"多项式步长 + L2 精度分数 + 任意数据分布"。

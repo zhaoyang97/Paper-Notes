@@ -13,13 +13,17 @@ tags:
   - "稀疏优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseOIT: Improving Order-Independent Transparency 3DGS via Active Set Method
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SparseOIT_Improving_Order-Independent_Transparency_3DGS_via_Active_Set_Method_CVPR_2026_paper.html)  
 **代码**: https://wentaoyang19.github.io/SparseOIT.github.io/ （项目主页）  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯泼溅, 顺序无关透明, 主动集方法, 训练加速, 稀疏优化
+**关键词**: 3D高斯泼溅, 顺序无关透明, 主动集方法, 训练加速, 稀疏优化  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/](https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/)  
 
 ## 一句话总结
 本文发现 Order-Independent Transparency（OIT）渲染方程去掉深度排序后，高斯泼溅之间的依赖大幅解耦、变得高度稀疏，于是用「主动集（active set）方法」只优化少量真正在更新的高斯，配合一套 CUDA 反向传播改造，把 OIT 类方法的训练速度提升 4–6×，质量逼近 3DGS / Taming-3DGS。

@@ -13,13 +13,17 @@ tags:
   - "跨模态奖励归因"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1525/)  
 **代码**: [https://github.com/Mia11939/DuraS2ST](https://github.com/Mia11939/DuraS2ST)  
 **领域**: LLM 推理  
-**关键词**: 语音到语音翻译, 等时性对齐, 思维链推理, 强化学习, 跨模态奖励归因
+**关键词**: 语音到语音翻译, 等时性对齐, 思维链推理, 强化学习, 跨模态奖励归因  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/](https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/)  
 
 ## 一句话总结
 针对语音到语音翻译中目标音频与源音频时长失配的难题，DuraS2ST 将时长对齐重构为前向规划问题，通过生成显式思维链规划词汇密度与音素长度，并结合边界奖励软约束与跨模态感知强化学习进行多目标联合优化，在显著提高时长一致性的同时保持了优异的翻译质量与音色表现。

@@ -13,13 +13,17 @@ tags:
   - "utility-fairness trade-off"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness via Independence: A General Regularization Framework for Machine Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sbEb0Ld6MK](https://openreview.net/forum?id=sbEb0Ld6MK)  
 **代码**: 待确认  
 **领域**: 安全  
-**关键词**: 群体公平, Cauchy-Schwarz 散度, 独立性正则, 去偏, utility-fairness trade-off
+**关键词**: 群体公平, Cauchy-Schwarz 散度, 独立性正则, 去偏, utility-fairness trade-off  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/](https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/)  
 
 ## 一句话总结
 本文提出用 Cauchy-Schwarz（CS）散度作为公平性正则项，去最小化"模型预测"与"敏感属性"之间的统计依赖，用一个与模型无关、与具体公平定义无关的统一框架，在保持精度的同时同时改善 △DP 和 △EO，且对超参变化更鲁棒。

@@ -13,13 +13,17 @@ tags:
   - "CLIP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Multi-Prompt Adaptation for Open-Vocabulary Remote Sensing Image Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Test-Time_Multi-Prompt_Adaptation_for_Open-Vocabulary_Remote_Sensing_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/TiY68/TMPA  
 **领域**: 语义分割 / 开放词汇 / 遥感  
-**关键词**: 开放词汇分割, 遥感, 测试时自适应, 文本歧义, CLIP
+**关键词**: 开放词汇分割, 遥感, 测试时自适应, 文本歧义, CLIP  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/](https://papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/)  
 
 ## 一句话总结
 针对开放词汇遥感图像分割（OVRSIS）里被忽视的"文本歧义"问题，提出即插即用的 TMPA：先用 LLM 把朴素类名扩写成多条上下文感知描述，再在推理阶段用高置信视觉特征引导地校准文本嵌入，在 17 个遥感数据集上把 SegEarth-OV 平均涨 4.6%。

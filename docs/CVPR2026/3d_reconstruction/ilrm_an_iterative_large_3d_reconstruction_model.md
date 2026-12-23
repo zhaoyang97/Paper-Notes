@@ -13,13 +13,17 @@ tags:
   - "视点嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iLRM: An Iterative Large 3D Reconstruction Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_iLRM_An_Iterative_Large_3D_Reconstruction_Model_CVPR_2026_paper.html)  
 **代码**: https://gynjn.github.io/iLRM/ （项目页）  
 **领域**: 重建与渲染  
-**关键词**: 前馈式三维重建、3D 高斯泼溅、迭代精修、可扩展注意力、视点嵌入
+**关键词**: 前馈式三维重建、3D 高斯泼溅、迭代精修、可扩展注意力、视点嵌入  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/](https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/)  
 
 ## 一句话总结
 iLRM 把前馈式 3D 高斯重建从"一次性把所有图像 token 映射成像素对齐高斯"改写成"用低分辨率视点嵌入做载体、逐层用多视图图像做反馈迭代精修"，靠表示解耦 + 两阶段注意力把算力压下来，在 RE10K / DL3DV 上同时刷高画质和速度（32 视图 540×960 推理仅 0.5 秒，对标优化法的 8 分钟）。

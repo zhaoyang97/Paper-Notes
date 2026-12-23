@@ -15,13 +15,17 @@ tags:
   - "Mechanistic Intervention"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUB: Benchmarking Context Utilisation Techniques for Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2505.16518](https://arxiv.org/abs/2505.16518)  
 **代码**: <https://github.com/copenlu/cmt-benchmark>  
 **领域**: LLM 评测 / RAG / 上下文利用  
-**关键词**: 上下文利用、RAG、CMT、Fine-tuning、Prompting、Contrastive Decoding、Mechanistic Intervention
+**关键词**: 上下文利用、RAG、CMT、Fine-tuning、Prompting、Contrastive Decoding、Mechanistic Intervention  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/](https://papernotes.org/ACL2026/llm_evaluation/cub_benchmarking_context_utilisation_techniques_for_language_models/)  
 
 ## 一句话总结
 作者把 7 类主流"上下文利用调控技术"（CMTs）放到统一基准 CUB 上，覆盖 3 个数据集（CounterFact / NQ / DRUID）× 3 类上下文（gold / conflicting / irrelevant）× 11 个 LLM 共 ~800 个实验点，证明所有现有 CMT 都存在"对相关上下文敏感 vs 对无关上下文鲁棒"的根本权衡，且在合成数据上效果普遍被高估。

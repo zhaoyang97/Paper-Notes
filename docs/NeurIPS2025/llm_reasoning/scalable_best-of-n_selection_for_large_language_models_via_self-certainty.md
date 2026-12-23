@@ -13,13 +13,17 @@ tags:
   - "推理加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Best-of-N Selection for Large Language Models via Self-Certainty
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.18581](https://arxiv.org/abs/2502.18581)  
 **代码**: [GitHub](https://github.com/backprop07/Self-Certainty)  
 **领域**: LLM推理与选择策略  
-**关键词**: Best-of-N, 自信度, 分布量化, 无奖励模型, 推理加速
+**关键词**: Best-of-N, 自信度, 分布量化, 无奖励模型, 推理加速  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/](https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/)  
 
 ## 一句话总结
 提出Self-Certainty度量，利用LLM输出的token概率分布量化模型信心，在无需额外奖励模型的情况下实现可扩展的Best-of-N选择，性能媲美或超越基于奖励模型的方法。

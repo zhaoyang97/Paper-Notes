@@ -7,6 +7,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://anonymous.4open.science/r/ZeroTuning](https://anonymous.4open.science/r/ZeroTuning)
 - **领域**: 可解释性
 - **关键词**: 注意力调优, 初始 token, attention sink, 零训练增强, 头部特异性
+- **网页版**: [https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/](https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/)
 
 ## 一句话总结
 提出 ZeroTuning，仅需对初始 token（如 `<BOS>`）的注意力分数进行头部特异性缩放，即可在无训练情况下提升 LLM 在 15 个数据集上的表现，仅需修改 4 行代码。

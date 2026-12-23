@@ -12,12 +12,16 @@ tags:
   - "高质量数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Learning Rate Decay Wastes Your Best Data in Curriculum-Based LLM Pretraining
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T5wkZJqzkz](https://openreview.net/forum?id=T5wkZJqzkz)  
 **领域**: LLM 预训练 / 课程学习 / 优化  
-**关键词**: 数据课程, 学习率衰减, 模型平均, 预训练, 高质量数据
+**关键词**: 数据课程, 学习率衰减, 模型平均, 预训练, 高质量数据  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/](https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/)  
 
 ## 一句话总结
 作者指出"按质量升序排数据的课程学习"与"学习率衰减"天然冲突——高质量数据被故意放在末尾，却正好撞上学习率衰减到最低、更新步长最小的阶段，于是好数据被白白浪费；通过"温和衰减 + 用模型平均替代衰减"两招，在 1.5B 模型 / 30B token 上仅靠重排数据就把标准 benchmark 平均分相对随机打乱提升了 1.64%。

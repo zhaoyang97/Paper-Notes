@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=T9PNKPmjGc](https://openreview.net/forum?id=T9PNKPmjGc)  
 **代码**: 待确认（作者承诺在补充材料中开源）  
 **领域**: 因果推断 / 实验设计 / A/B 测试 / 强化学习 / 时序实验  
-**关键词**: A/B 测试, 实验设计, 平均处理效应, 残留效应, Transformer 强化学习
+**关键词**: A/B 测试, 实验设计, 平均处理效应, 残留效应, Transformer 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/](https://papernotes.org/ICLR2026/causal_inference/designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/)  
 
 ## 一句话总结
 针对"在时序实验里如何分配处理（新策略 vs 旧策略）才能让 ATE 估计的 MSE 最小"这个 A/B 测试设计问题，本文先用一个不可能性定理证明"不看全历史的分配策略必然次优"，再用 Transformer 把全历史编码成状态、用 double deep Q-network 直接以 MSE 作为（负）奖励来学最优分配策略，在合成数据、派单模拟器和真实网约车数据上 MSE 一致低于各类 switchback / MDP 设计。

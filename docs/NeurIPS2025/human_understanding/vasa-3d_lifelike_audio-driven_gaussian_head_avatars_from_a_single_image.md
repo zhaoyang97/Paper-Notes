@@ -13,13 +13,17 @@ tags:
   - "单图重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VASA-3D: Lifelike Audio-Driven Gaussian Head Avatars from a Single Image
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.14677](https://arxiv.org/abs/2512.14677)  
 **代码**: [项目页面](https://www.microsoft.com/en-us/research/project/vasa-3d/)  
 **领域**: 人体理解  
-**关键词**: 3D头部化身, 音频驱动, 高斯溅射, VASA运动隐空间, 单图重建
+**关键词**: 3D头部化身, 音频驱动, 高斯溅射, VASA运动隐空间, 单图重建  
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/](https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/)  
 
 ## 一句话总结
 

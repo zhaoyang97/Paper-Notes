@@ -13,13 +13,17 @@ tags:
   - "Hadamard 旋转"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zCBGe9AqJZ](https://openreview.net/forum?id=zCBGe9AqJZ)  
 **代码**: QuTLASS v1.0（论文随附开源库，基于 NVIDIA CUTLASS）  
 **领域**: 模型压缩 / 后训练量化  
-**关键词**: FP4 量化, MXFP4, NVFP4, GPTQ, Hadamard 旋转
+**关键词**: FP4 量化, MXFP4, NVFP4, GPTQ, Hadamard 旋转  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/](https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/)  
 
 ## 一句话总结
 这篇论文第一次系统地拆穿了硬件原生 4-bit 浮点格式 MXFP4/NVFP4 "免费提速又保精度" 的承诺，从量化误差理论证明了为什么现有量化技巧在这两种格式上失灵，并提出针对 FP4 特性定制的 MR-GPTQ 算法 + QuTLASS GPU 内核，在 B200/RTX5090 上拿到 2.2x~4x 端到端加速的同时把 MXFP4 精度从掉 10% 拉回到接近 NVFP4 的水平。

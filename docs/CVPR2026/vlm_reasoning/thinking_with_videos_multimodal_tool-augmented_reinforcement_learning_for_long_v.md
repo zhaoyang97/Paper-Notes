@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Thinking_With_Videos_Multimodal_Tool-Augmented_Reinforcement_Learning_for_Long_Video_CVPR_2026_paper.html)  
 **代码**: 项目页（论文称 "Code is available at the project page"，未给出具体 URL ⚠️）  
 **领域**: 多模态VLM / 视频理解  
-**关键词**: 长视频推理, 多模态 CoT, 工具增强, 时序定位, GRPO
+**关键词**: 长视频推理, 多模态 CoT, 工具增强, 时序定位, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/)  
 
 ## 一句话总结
 VITAL 给多模态大模型（MLLM）配一个「视频裁剪」工具，让它在推理链中按需把可疑时间段稠密重采样成新帧、形成「多模态思维链」，再用难度感知的 DGRPO 强化学习把多任务训练稳住，从而在长视频问答和时序定位上做到 7B 级别的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "方差收缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overshoot and Shrinkage in Classifier-Free Guidance: From Theory to Practice
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cNsoOr1hTH](https://openreview.net/forum?id=cNsoOr1hTH)  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Classifier-Free Guidance, 扩散模型, 高维统计物理, 均值过冲, 方差收缩
+**关键词**: Classifier-Free Guidance, 扩散模型, 高维统计物理, 均值过冲, 方差收缩  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/](https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/)  
 
 ## 一句话总结
 本文用统计物理的"动力学相变"框架重新分析 Classifier-Free Guidance（CFG），证明在足够高的维度下 CFG 其实能精确还原目标分布（"维度的祝福"），并精确刻画了低维下出现的均值过冲与方差收缩，进而提出把分数差做非线性幂律放大的 Power-Law CFG，在理论上同时缓解这两种伪影、在 DiT/EDM2/文生图等 SOTA 模型上一致提升画质与多样性。

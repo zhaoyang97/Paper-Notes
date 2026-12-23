@@ -13,6 +13,9 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Normalizing Flow: From Data to Noise and Back
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未给出链接（MIT / Kaiming He 团队，⚠️ 以官方发布为准）  
 **领域**: 图像生成 / Normalizing Flow 生成模型  
 **关键词**: Normalizing Flow, 学习逆映射, 隐状态对齐, 1-NFE 生成, ImageNet  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/](https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/)  
 
 ## 一句话总结
 BiFlow 把标准 Normalizing Flow 里"反向过程必须是正向过程精确解析逆"的硬约束拆掉，改成单独训练一个反向模型去**近似**逆映射（用隐状态对齐做监督），从而让反向模型可以是双向注意力 Transformer，一次前向（1-NFE）就生成图像，在 ImageNet 256×256 上以 133M 的小模型拿到 FID 2.39，比同源的自回归 TARFlow 既更好又快上两个数量级。

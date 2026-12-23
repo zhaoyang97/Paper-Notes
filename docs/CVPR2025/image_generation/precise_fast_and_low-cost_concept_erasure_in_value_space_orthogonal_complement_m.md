@@ -13,13 +13,17 @@ tags:
   - "先验保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise, Fast, and Low-cost Concept Erasure in Value Space: Orthogonal Complement Matters
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.06143](https://arxiv.org/abs/2412.06143)  
 **代码**: [GitHub](https://github.com/WYuan1001/AdaVD)  
 **领域**: 图像生成  
-**关键词**: 概念擦除, 扩散模型安全, 正交补空间, 免训练方法, 先验保持
+**关键词**: 概念擦除, 扩散模型安全, 正交补空间, 免训练方法, 先验保持  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/](https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "证据图错误分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MINERVA-Cultural: A Benchmark for Cultural and Multilingual Long Video Reasoning
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.10649](https://arxiv.org/abs/2601.10649)  
 **代码**: 即将公开  
 **领域**: 视频理解 / 多文化基准  
-**关键词**: 视频问答, 多文化理解, 多语言推理, 长视频, 证据图错误分析
+**关键词**: 视频问答, 多文化理解, 多语言推理, 长视频, 证据图错误分析  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/)  
 
 ## 一句话总结
 

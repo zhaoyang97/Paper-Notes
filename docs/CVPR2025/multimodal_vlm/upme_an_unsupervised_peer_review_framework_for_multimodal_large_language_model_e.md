@@ -13,13 +13,17 @@ tags:
   - "动态权重优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UPME: An Unsupervised Peer Review Framework for Multimodal Large Language Model Evaluation
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.14941](https://arxiv.org/abs/2503.14941)  
 **代码**: 未公开  
 **领域**: 多模态VLM  
-**关键词**: MLLM评估, 无监督评估, 同行评审, 视觉语言评分, 动态权重优化
+**关键词**: MLLM评估, 无监督评估, 同行评审, 视觉语言评分, 动态权重优化  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/](https://papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/)  
 
 ## 一句话总结
 提出UPME框架，通过**无监督同行评审机制**、**视觉-语言评分系统**和**动态权重优化**，仅使用图像数据就能让多个MLLM互相出题评审，在MMStar上与人工评估的Pearson相关性达0.944，有效缓解了MLLM评估对人工标注的依赖和评审偏差问题。

@@ -13,6 +13,9 @@ tags:
   - "训练动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Zemdalk/GLU-NTK (有)  
 **领域**: 优化理论 / 神经正切核 / 大模型架构  
 **关键词**: GLU, SwiGLU, 神经正切核, 条件数, 训练动力学  
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/](https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/)  
 
 ## 一句话总结
 在 NTK 视角下证明 GLU 把两层网络的核矩阵改写成"原 NTK 与数据 Gram 阵的 Hadamard 积"，从而显著压缩条件数、加速收敛，同时实证显示 GLU 并不改善泛化间隔，其全部红利都来自更好的优化。

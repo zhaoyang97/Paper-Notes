@@ -13,13 +13,17 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Squeezes, SFT Expands: A Comparative Study of Reasoning LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N2lMNqJsBw](https://openreview.net/forum?id=N2lMNqJsBw)  
 **代码**: https://github.com/kohseim/rl_squeezes_sft_expands (有)  
 **领域**: 强化学习 / LLM推理  
-**关键词**: RLVR, SFT蒸馏, 推理路径, 推理图, 两阶段训练
+**关键词**: RLVR, SFT蒸馏, 推理路径, 推理图, 两阶段训练  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/rl_squeezes_sft_expands_a_comparative_study_of_reasoning_llms/)  
 
 ## 一句话总结
 这篇论文超越"只看准确率"的视角，提出一套从**轨迹级**和**步骤级（推理图）**两种粒度量化推理过程的分析框架，系统对比 RL 与 SFT 对推理 LLM 的不同塑形作用，得出核心结论——RL 在"压缩"（squeeze）、SFT 在"扩张"（expand）推理空间，从而解释了为何"先 SFT 后 RL"的两阶段训练范式有效。

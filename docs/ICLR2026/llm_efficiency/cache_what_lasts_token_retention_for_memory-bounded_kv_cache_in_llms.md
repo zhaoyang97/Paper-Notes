@@ -13,13 +13,17 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qCaq3jGb0S](https://openreview.net/forum?id=qCaq3jGb0S)  
 **代码**: https://github.com/ngocbh/trimkv  
 **领域**: LLM效率 / KV缓存压缩  
-**关键词**: KV缓存驱逐, 保留门控注意力, 长上下文推理, 蒸馏微调, 可解释性
+**关键词**: KV缓存驱逐, 保留门控注意力, 长上下文推理, 蒸馏微调, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/](https://papernotes.org/ICLR2026/llm_efficiency/cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/)  
 
 ## 一句话总结
 TRIM-KV 给预训练 LLM 的每个注意力头插入一个轻量"保留门"，在 token 生成时就预测它的内在长期重要性（一个会随时间指数衰减的标量分数），内存超预算时直接驱逐分数最低的 token；只需冻结主干、用蒸馏 + 容量损失微调这些门，推理几乎零额外开销，却在数学推理、长程生成和长上下文记忆等多个 benchmark 上稳定超越启发式驱逐和可学习检索基线，低显存场景下甚至反超全量缓存。

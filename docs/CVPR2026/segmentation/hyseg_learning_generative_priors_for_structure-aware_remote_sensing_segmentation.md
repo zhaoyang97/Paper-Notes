@@ -13,13 +13,17 @@ tags:
   - "拓扑一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HySeg: Learning Generative Priors for Structure-Aware Remote Sensing Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_HySeg_Learning_Generative_Priors_for_Structure-Aware_Remote_Sensing_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/HeryJie/HySeg  
 **领域**: 遥感语义分割 / 生成式先验  
-**关键词**: 遥感分割、生成式先验、MeanFlow、亲和度传播、拓扑一致性
+**关键词**: 遥感分割、生成式先验、MeanFlow、亲和度传播、拓扑一致性  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/](https://papernotes.org/CVPR2026/segmentation/hyseg_learning_generative_priors_for_structure-aware_remote_sensing_segmentation/)  
 
 ## 一句话总结
 HySeg 把遥感语义分割重新表述为"受生成式结构先验约束的后验推断"：先用基于 MeanFlow 的 MeanStruct 模块在标签空间学一个编码拓扑连续性与区域邻接的结构先验，再用 P2A 把这个抽象先验投影成拓扑感知的逐像素亲和度，最后由 DAS 头按这些亲和度做受约束的消息传递，在四个遥感分割基准上即插即用地提升结构一致性与跨数据集泛化。

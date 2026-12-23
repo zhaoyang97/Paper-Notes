@@ -13,6 +13,9 @@ tags:
   - "多视角特征聚合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoMP: Predicting Volumetric Mechanical Property Fields
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [NVIDIA Project Page](https://research.nvidia.com/labs/sil/projects/vomp)  
 **代码**: 暂未公开（项目页：research.nvidia.com/labs/sil/projects/vomp）  
 **领域**: 物理/科学计算  
-**关键词**: 体积材料预测, 杨氏模量, 前馈推理, 材料潜空间, 多视角特征聚合
+**关键词**: 体积材料预测, 杨氏模量, 前馈推理, 材料潜空间, 多视角特征聚合  
+**网页版**: [https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/](https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/)  
 
 ## 一句话总结
 VoMP 是首个前馈式预测 3D 物体**体内**力学材料场（杨氏模量 $E$、泊松比 $\nu$、密度 $\rho$）的方法：把任意可体素化、可渲染的 3D 表示（网格 / 高斯泼溅 / NeRF / SDF）逐体素聚合多视角 DINOv2 特征，经 Geometry Transformer 预测每体素材料隐码，再由约束在"物理可行材料流形"上的 MatVAE 解码出真实材料三元组，几秒内即可给出可直接用于精确仿真的材料，精度与速度都大幅超越此前方法。

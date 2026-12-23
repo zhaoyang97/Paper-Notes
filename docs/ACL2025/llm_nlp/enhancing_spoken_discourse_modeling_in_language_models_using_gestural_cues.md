@@ -13,13 +13,17 @@ tags:
   - "discourse markers"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Spoken Discourse Modeling in Language Models Using Gestural Cues
 
 **会议**: ACL 2025  
 **arXiv**: [2503.03474](https://arxiv.org/abs/2503.03474)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: gesture modeling, spoken discourse, VQ-VAE tokenization, multimodal language model, discourse markers
+**关键词**: gesture modeling, spoken discourse, VQ-VAE tokenization, multimodal language model, discourse markers  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/](https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/)  
 
 ## 一句话总结
 提出将手势动作序列（3D 人体运动数据）通过 VQ-VAE 编码为离散 gesture token，再经特征对齐映射到语言模型输入空间，用于增强口语篇章建模；在三类篇章标记（话语连接词、量词、立场标记）的文本填充任务上验证了手势信息对口语篇章理解的互补价值。

@@ -13,13 +13,17 @@ tags:
   - "LRM效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merlin's Whisper: Enabling Efficient Reasoning in Large Language Models via Black-box Persuasive Prompting
 
 **会议**: ACL2026  
 **arXiv**: [2510.10528](https://arxiv.org/abs/2510.10528)  
 **代码**: https://github.com/hemingkx/Whisper  
 **领域**: LLM推理效率 / Prompt Optimization  
-**关键词**: 推理压缩、黑盒提示、persuasive prompting、overthinking、LRM效率
+**关键词**: 推理压缩、黑盒提示、persuasive prompting、overthinking、LRM效率  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/](https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/)  
 
 ## 一句话总结
 Whisper 把大推理模型的“少想但不降准确率”问题建模为黑盒 persuasive prompting，通过多视角自动生成和迭代筛选提示后缀，在 Qwen3、DeepSeek-R1-Distill 以及 Claude/Gemini API 上显著减少输出 token，同时基本保持推理准确率。

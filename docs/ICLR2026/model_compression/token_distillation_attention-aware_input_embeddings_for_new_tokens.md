@@ -13,13 +13,17 @@ tags:
   - "语言适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Distillation: Attention-Aware Input Embeddings for New Tokens
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.20133](https://arxiv.org/abs/2505.20133)  
 **代码**: [https://github.com/konstantinjdobler/token-distillation](https://github.com/konstantinjdobler/token-distillation)  
 **领域**: 模型压缩  
-**关键词**: 词表扩展, Token 嵌入初始化, 知识蒸馏, 领域适应, 语言适应
+**关键词**: 词表扩展, Token 嵌入初始化, 知识蒸馏, 领域适应, 语言适应  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/](https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/)  
 
 ## 一句话总结
 

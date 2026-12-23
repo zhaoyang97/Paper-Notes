@@ -12,13 +12,17 @@ tags:
   - "约束优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Knowledge-augmented Bayesian Deep Learning For Computer Vision
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Towards_Knowledge-augmented_Bayesian_Deep_Learning_For_Computer_Vision_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 贝叶斯深度学习 / 不确定性估计  
-**关键词**: 贝叶斯深度学习, 知识增强, 信息先验, 自适应似然, 约束优化
+**关键词**: 贝叶斯深度学习, 知识增强, 信息先验, 自适应似然, 约束优化  
+**网页版**: [https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/](https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/)  
 
 ## 一句话总结
 把领域知识同时塞进贝叶斯推断的「先验」和「似然」两端——先用知识约束预训练出一个信息先验 $p(\theta\mid K)$，再在主训练阶段用一个会自适应加码的「知识似然」$p(K\mid\theta,D)$ 持续把约束摁住——在图像分类和单目 3D 手部重建上同时拿到更高精度、更稳的约束满足和更好的不确定性估计。

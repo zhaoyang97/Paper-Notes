@@ -13,6 +13,9 @@ tags:
   - "时间门控机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IPIBench: Evaluating Interactive Proactive Intelligence of MLLMs under Continuous Streams
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.27074](https://arxiv.org/abs/2605.27074)  
 **代码**: [https://lijinzhao30.github.io/IPIBench/](https://lijinzhao30.github.io/IPIBench/)  
 **领域**: 多模态VLM  
-**关键词**: 连续视频流, 主动式智能, 交互式多轮评测, 交互控制策略, 时间门控机制
+**关键词**: 连续视频流, 主动式智能, 交互式多轮评测, 交互控制策略, 时间门控机制  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/](https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/)  
 
 ## 一句话总结
 本文提出了首个面向连续视频流下多模态大语言模型（MLLMs）交互式主动智能的评测基准 IPIBench，并构建了包含交互控制策略与时间门控机制的免微调框架 IPI-Agent，显著提升了模型在流式环境下的触发稳定性与多轮协调能力。

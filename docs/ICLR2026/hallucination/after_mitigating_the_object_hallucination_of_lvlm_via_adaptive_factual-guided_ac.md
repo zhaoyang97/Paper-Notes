@@ -13,6 +13,9 @@ tags:
   - "推理时干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFTER: 用自适应事实引导的激活编辑缓解 LVLM 的物体幻觉
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/wytbwytb/AFTER](https://github.com/wytbwytb/AFTER)  
 **领域**: 多模态 / LVLM 幻觉缓解  
 **关键词**: 物体幻觉, 激活编辑, 语言偏见, 视觉-文本引导, 推理时干预  
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/](https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/)  
 
 ## 一句话总结
 AFTER 把图像的真值标注「文本化」成类别/属性/关系三类事实，用事实描述与原始图像的激活差构造正向的视觉-文本编辑方向，再训练一个轻量估计器为每个 query 估计偏移量，从而自适应地把 LVLM 的幻觉激活推向事实语义，在 AMBER 上最多降低 16.3% 的幻觉。

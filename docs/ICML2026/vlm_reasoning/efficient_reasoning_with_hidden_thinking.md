@@ -13,13 +13,17 @@ tags:
   - "interpreter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reasoning with Hidden Thinking
 
 **会议**: ICML 2026  
 **arXiv**: [2501.19201](https://arxiv.org/abs/2501.19201)  
 **代码**: https://github.com/shawnricecake/Heima  
 **领域**: 多模态 VLM / 高效推理 / 隐空间推理 / CoT 压缩  
-**关键词**: Heima、thinking tokens、progressive distillation、information-theoretic bound、interpreter
+**关键词**: Heima、thinking tokens、progressive distillation、information-theoretic bound、interpreter  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/](https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/)  
 
 ## 一句话总结
 Heima 把多模态 LLM 的冗长 CoT 每个阶段（summary / caption / reasoning）蒸馏成**一个特殊 thinking token**，让模型在隐空间里"想"，token 数从 100-200 量级降到 13-16 个的同时 zero-shot 准确率反而比 LLaVA-CoT 更稳；配套训练一个 LLM "interpreter"用 thinking token 的 hidden state 重建出文字推理链，从而验证压缩损失的信息论上界。

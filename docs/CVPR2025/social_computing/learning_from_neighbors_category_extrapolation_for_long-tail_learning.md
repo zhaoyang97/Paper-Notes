@@ -13,13 +13,17 @@ tags:
   - "分类器掩蔽"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Neighbors: Category Extrapolation for Long-Tail Learning
 
 **会议**: CVPR 2025  
 **arXiv**: [2410.15980](https://arxiv.org/abs/2410.15980)  
 **代码**: 待公开  
 **领域**: 社会计算  
-**关键词**: 长尾学习、类别外推、LLM数据增强、邻近类发现、分类器掩蔽
+**关键词**: 长尾学习、类别外推、LLM数据增强、邻近类发现、分类器掩蔽  
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/](https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/)  
 
 ## 一句话总结
 发现更细粒度的类别划分天然减轻长尾不平衡的影响，提出用 LLM 发现与现有类别相关的细粒度辅助类 + 网络爬虫收集图像 + 邻近静默损失防止辅助类喧宾夺主，在 ImageNet-LT 上 Few 类提升 16 个百分点（41.4→57.4）。

@@ -13,13 +13,17 @@ tags:
   - "级联架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LuVe: Latent-Cascaded Ultra-High-Resolution Video Generation with Dual Frequency Experts
 
 **会议**: ICML 2026  
 **arXiv**: [2602.11564](https://arxiv.org/abs/2602.11564)  
 **代码**: 待确认  
 **领域**: 视频生成 / 超高分辨率  
-**关键词**: 超高分辨率视频生成, 扩散模型, 双频率专家, 潜空间上采样, 级联架构
+**关键词**: 超高分辨率视频生成, 扩散模型, 双频率专家, 潜空间上采样, 级联架构  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/](https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/)  
 
 ## 一句话总结
 LuVe 把 UHR 视频生成从"被动细节增强"重新定义为"主动内容补全"——通过三阶段级联（低分辨率运动 → 潜空间上采 → 高分辨率细化）+ 频域分析驱动的双频率专家（低频专家增强全局语义一致性、高频专家细化纹理），在 VBench 4K 上达 84.03 总分超过 UltraWan-4K 的 83.75。

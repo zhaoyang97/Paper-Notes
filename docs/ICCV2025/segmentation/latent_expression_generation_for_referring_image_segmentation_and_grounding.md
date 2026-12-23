@@ -13,13 +13,17 @@ tags:
   - "多模态融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Expression Generation for Referring Image Segmentation and Grounding
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.05123](https://arxiv.org/abs/2508.05123)  
 **代码**: 无  
 **领域**: 图像分割  
-**关键词**: 指代图像分割, 视觉定位, 潜在表达式生成, 对比学习, 多模态融合
+**关键词**: 指代图像分割, 视觉定位, 潜在表达式生成, 对比学习, 多模态融合  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/](https://papernotes.org/ICCV2025/segmentation/latent_expression_generation_for_referring_image_segmentation_and_grounding/)  
 
 ## 一句话总结
 

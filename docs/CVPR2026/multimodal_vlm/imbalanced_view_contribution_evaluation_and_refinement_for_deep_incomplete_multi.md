@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imbalanced View Contribution Evaluation and Refinement for Deep Incomplete Multi-View Clustering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Imbalanced_View_Contribution_Evaluation_and_Refinement_for_Deep_Incomplete_Multi-View_CVPR_2026_paper.html)  
 **代码**: https://github.com/Evelyn-zhou24/ICER （有）  
 **领域**: 多视图聚类 / 不完整多视图 / 表示学习  
-**关键词**: 不完整多视图聚类, 视图贡献不平衡, Shapley值, 不平衡最优传输, 课程学习
+**关键词**: 不完整多视图聚类, 视图贡献不平衡, Shapley值, 不平衡最优传输, 课程学习  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/](https://papernotes.org/CVPR2026/multimodal_vlm/imbalanced_view_contribution_evaluation_and_refinement_for_deep_incomplete_multi/)  
 
 ## 一句话总结
 ICER 指出"视图缺失不只是数据不全、更会引发视图贡献不平衡"这一被忽视的问题：用 Shapley 值量化每个视图的边际贡献、用不平衡最优传输（UOT）刻画分布偏差，构造视图贡献不平衡指标 $I_\psi$，再用视图自适应课程学习（VACL）动态强化弱视图、抑制强视图主导，在五个不完整多视图基准上稳定超过现有方法。

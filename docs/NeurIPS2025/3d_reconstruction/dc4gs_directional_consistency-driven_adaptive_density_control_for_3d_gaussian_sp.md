@@ -13,13 +13,17 @@ tags:
   - "场景重建"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DC4GS: Directional Consistency-Driven Adaptive Density Control for 3D Gaussian Splatting
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26921](https://arxiv.org/abs/2510.26921)  
 **代码**: 有（Project Page）  
 **领域**: 重建与渲染  
-**关键词**: 3D Gaussian Splatting, 自适应密度控制, 方向一致性, 原语分裂, 场景重建
+**关键词**: 3D Gaussian Splatting, 自适应密度控制, 方向一致性, 原语分裂, 场景重建  
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/](https://papernotes.org/NeurIPS2025/3d_reconstruction/dc4gs_directional_consistency-driven_adaptive_density_control_for_3d_gaussian_sp/)  
 
 ## 一句话总结
 

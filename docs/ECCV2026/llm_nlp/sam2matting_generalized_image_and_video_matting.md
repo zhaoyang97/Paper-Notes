@@ -13,6 +13,9 @@ tags:
   - "ROI检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/llm_nlp/sam2matting_generalized_image_and_video_matting/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_nlp/sam2matting_generalized_image_and_video_matting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM2Matting: Generalized Image and Video Matting
 
 **会议**: ECCV 2026  
@@ -20,7 +23,8 @@ tags:
 **项目**: [https://henghuiding.com/SAM2Matting](https://henghuiding.com/SAM2Matting)  
 **代码**: [https://github.com/FudanCVL/SAM2Matting](https://github.com/FudanCVL/SAM2Matting)  
 **领域**: 图像分割 / 视频理解  
-**关键词**: 视频抠图, 图像抠图, SAM2, 解耦架构, ROI检测
+**关键词**: 视频抠图, 图像抠图, SAM2, 解耦架构, ROI检测  
+**网页版**: [https://papernotes.org/ECCV2026/llm_nlp/sam2matting_generalized_image_and_video_matting/](https://papernotes.org/ECCV2026/llm_nlp/sam2matting_generalized_image_and_video_matting/)  
 
 ## 一句话总结
 SAM2Matting 提出一种解耦的"跟踪器到抠图"框架，将视频抠图拆分为高层跟踪（冻结的 VOS 跟踪器如 SAM2/SAM3 负责时序一致性）和低层抠图（可训练的 ROI 检测器 + 渐进式 Alpha 预测器负责细粒度透明度估计），仅用图像抠图数据训练就在视频抠图基准上以 zero-shot 方式达到 SOTA，同时支持多种 prompt 类型、维持强时序一致性、在人类和开放场景下均泛化良好。

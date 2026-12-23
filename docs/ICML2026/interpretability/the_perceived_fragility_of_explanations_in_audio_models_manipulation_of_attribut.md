@@ -13,13 +13,17 @@ tags:
   - "可解释性脆弱性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Perceived Fragility of Explanations in Audio Models: Manipulation of Attribution with Unchanged Predictions
 
 **会议**: ICML2026  
 **arXiv**: [2606.14466](https://arxiv.org/abs/2606.14466)  
 **代码**: https://github.com/cncPomper/Audio-XAI  
 **领域**: 可解释性 / XAI 安全 / 音频深伪检测  
-**关键词**: 归因图操纵, 心理声学掩蔽, 对抗扰动, 音频深伪, 可解释性脆弱性
+**关键词**: 归因图操纵, 心理声学掩蔽, 对抗扰动, 音频深伪, 可解释性脆弱性  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/](https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/)  
 
 ## 一句话总结
 作者把"解释操纵攻击"从视觉迁移到音频深伪检测，提出一个**用心理声学掩蔽阈值约束的优化框架**，能在**完全听不见、且不改变模型最终判定**的前提下系统性地篡改 Grad-CAM / LRP 的归因热力图，证明音频模型的"解释"在安全意义上是脆弱的。

@@ -13,13 +13,17 @@ tags:
   - "SAEBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Whitening Improves Sparse Autoencoder Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13981](https://arxiv.org/abs/2511.13981)  
 **代码**: 无  
 **领域**: Model Compression / Mechanistic Interpretability  
-**关键词**: Sparse Autoencoder, PCA Whitening, mechanistic interpretability, Feature Disentanglement, SAEBench
+**关键词**: Sparse Autoencoder, PCA Whitening, mechanistic interpretability, Feature Disentanglement, SAEBench  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/](https://papernotes.org/AAAI2026/interpretability/data_whitening_improves_sparse_autoencoder_learning/)  
 
 ## 一句话总结
 本文将经典稀疏编码中的 PCA 白化（whitening）引入现代稀疏自编码器（SAE）训练，通过理论分析和仿真证明白化能使优化景观更凸更各向同性，在 SAEBench 上的实验表明白化显著提升可解释性指标（Sparse Probing +7.3%、SCR +54%、TPP +372%），尽管重构质量略有下降。

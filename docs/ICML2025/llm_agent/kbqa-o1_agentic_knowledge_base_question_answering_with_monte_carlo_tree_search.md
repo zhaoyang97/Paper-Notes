@@ -15,13 +15,17 @@ tags:
   - "逻辑形式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search
 
 **会议**: ICML2025  
 **arXiv**: [2501.18922](https://arxiv.org/abs/2501.18922)  
 **代码**: [LHRLAB/KBQA-o1](https://github.com/LHRLAB/KBQA-o1)  
 **领域**: LLM Agent  
-**关键词**: 知识库问答, KBQA, 蒙特卡洛树搜索, MCTS, ReAct Agent, 低资源, 逻辑形式生成
+**关键词**: 知识库问答, KBQA, 蒙特卡洛树搜索, MCTS, ReAct Agent, 低资源, 逻辑形式生成  
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/](https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/)  
 
 ## 一句话总结
 提出 KBQA-o1，将 ReAct Agent 与蒙特卡洛树搜索（MCTS）结合，通过策略模型和奖励模型驱动的启发式搜索实现知识库问答，在低资源设置下以 Llama-3.1-8B 将 GrailQA F1 从 48.5%（GPT-3.5-turbo SOTA）提升至 78.5%。

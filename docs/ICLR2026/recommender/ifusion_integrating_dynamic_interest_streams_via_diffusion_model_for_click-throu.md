@@ -13,6 +13,9 @@ tags:
   - "自回归去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iFusion: Integrating Dynamic Interest Streams via Diffusion Model for Click-Through Rate Prediction
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 推荐系统 / CTR 预测 / 生成式用户兴趣建模  
 **关键词**: CTR 预测、长短期兴趣融合、扩散模型、分类器无关引导、自回归去噪  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/](https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/)  
 
 ## 一句话总结
 iFusion 把"长短期用户兴趣融合"重新表述为一个条件生成问题——以短期兴趣为引导，对长期兴趣表示做扩散去噪，从而摆脱传统线性融合（拼接/注意力/门控）的假设，在公开数据集、工业数据集和线上 A/B 上都拿到 CTR 提升。

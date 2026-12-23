@@ -13,6 +13,9 @@ tags:
   - "损失景观"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming the Loss Landscape of PINNs with Noisy Feynman-Kac Supervision: Operator Preconditioning and Non-Asymptotic Error Bounds
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 优化理论 / 物理信息神经网络 / 损失景观  
 **关键词**: PINN, Feynman-Kac, 算子预条件, 条件数, 损失景观  
+**网页版**: [https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/](https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/)  
 
 ## 一句话总结
 在 PINN 损失里加入由 Feynman–Kac 公式蒙特卡洛模拟得到的少量内点伪标签，本质上就是给 PDE 算子做了一次预条件——本文同时给出"条件数在 collocation 数 $N$ 上保持有界"的算子级证明和带 $\tanh$ 激活的非渐近 $L^2$ 误差界，且在 Schrödinger、Poisson、committor 等问题上让本来彻底失败的 PINN 重新可解。

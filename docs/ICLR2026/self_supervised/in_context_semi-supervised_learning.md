@@ -13,6 +13,9 @@ tags:
   - "谱表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Context Semi-Supervised Learning
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Jason-fan20/ICL_Semi  
 **领域**: 半监督学习 / 上下文学习 / 表示学习  
 **关键词**: 半监督学习, in-context learning, Transformer, Laplacian Eigenmaps, 谱表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/)  
 
 ## 一句话总结
 本文提出 in-context semi-supervised learning（IC-SSL）问题，并构造一个两阶段 Transformer：先从同一个上下文里的大量无标签样本中学习几何谱表示，再用少量标签在前向传播里执行类别 ICL，从而在低标签场景下明显提升分类准确率和跨几何泛化能力。

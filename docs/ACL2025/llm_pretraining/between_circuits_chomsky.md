@@ -13,13 +13,17 @@ tags:
   - "归纳偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Between Circuits and Chomsky: Pre-pretraining on Formal Languages Imparts Linguistic Biases
 
 **会议**: ACL 2025  
 **arXiv**: [2502.19249](https://arxiv.org/abs/2502.19249)  
 **代码**: [GitHub](https://github.com/michahu/pre-pretraining)  
 **领域**: LLM预训练  
-**关键词**: pre-pretraining, 形式语言, Chomsky层级, 电路复杂度, 归纳偏置
+**关键词**: pre-pretraining, 形式语言, Chomsky层级, 电路复杂度, 归纳偏置  
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/](https://papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/)  
 
 ## 一句话总结
 

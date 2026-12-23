@@ -12,6 +12,9 @@ tags:
   - "token预算控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extra-CoT：极端压缩比下的思维链压缩框架
 
 **会议**: ICML2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/Mwie1024/Extra-CoT  
 **领域**: LLM推理  
 **关键词**: 思维链压缩, CoT效率, 强化学习, 推理加速, token预算控制  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/](https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/)  
 
 ## 一句话总结
 Extra-CoT 提出一个三阶段框架（语义保持压缩器 → 混合比率SFT → 层次化奖励RL），在极端压缩比（保留仅20%的token）下仍能维持推理精度，在MATH-500上实现73%的token缩减同时精度提升0.6%。

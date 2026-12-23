@@ -13,6 +13,9 @@ tags:
   - "双线性转导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Transduction with Latent Analogies for Offline Goal-Conditioned Reinforcement Learning
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://rllab-snu.github.io/projects/CTA/  
 **领域**: 机器人  
 **关键词**: 离线目标条件强化学习, 组合泛化, 类比转导, 时间距离差分场, 双线性转导  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/](https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/)  
 
 ## 一句话总结
 

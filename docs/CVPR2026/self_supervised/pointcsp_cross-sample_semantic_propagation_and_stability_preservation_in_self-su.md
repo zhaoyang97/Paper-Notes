@@ -13,13 +13,17 @@ tags:
   - "语义一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointCSP: Cross-Sample Semantic Propagation and Stability Preservation in Self-Supervised Point Cloud Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_PointCSP_Cross-Sample_Semantic_Propagation_and_Stability_Preservation_in_Self-Supervised_Point_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自监督学习  
-**关键词**: 点云自监督, 状态空间模型, 跨样本传播, 自蒸馏, 语义一致性
+**关键词**: 点云自监督, 状态空间模型, 跨样本传播, 自蒸馏, 语义一致性  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/](https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/)  
 
 ## 一句话总结
 PointCSP 针对场景级点云自监督"逐样本独立建模导致跨场景语义不一致"的问题，用状态空间模型把一个 batch 内的样本串成长序列做**跨样本语义传播（CSP）**建立全局一致语义空间，再用非对称师生**语义保持蒸馏（SPD）**消除单场景测试时的批依赖偏移，在 S3DIS、3DSES、ScanObjectNN、ModelNet40、ShapeNetPart 上全面刷新 SOTA。

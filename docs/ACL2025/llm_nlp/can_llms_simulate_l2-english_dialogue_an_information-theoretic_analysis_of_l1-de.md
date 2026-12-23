@@ -13,13 +13,17 @@ tags:
   - "语言教育"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Simulate L2-English Dialogue? An Information-Theoretic Analysis of L1-Dependent Biases
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14507](https://arxiv.org/abs/2502.14507)  
 **代码**: 无  
 **领域**: LLM分析 / 计算语言学 / 二语习得  
-**关键词**: 二语模拟, 母语干扰, 信息论分析, L1迁移, 语言教育
+**关键词**: 二语模拟, 母语干扰, 信息论分析, L1迁移, 语言教育  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/](https://papernotes.org/ACL2025/llm_nlp/can_llms_simulate_l2-english_dialogue_an_information-theoretic_analysis_of_l1-de/)  
 
 ## 一句话总结
 

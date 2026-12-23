@@ -13,13 +13,17 @@ tags:
   - "推理期自校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Shape of Addition: Geometric Structures of Arithmetic in Large Language Models
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03645](https://arxiv.org/abs/2606.03645)  
 **代码**: https://github.com/RL-MIND/Shape-of-Addition  
 **领域**: 可解释性 / 机理分析 / LLM 算术  
-**关键词**: 残差流几何, 等原始和轨迹, 噪声量化模型, 进位势, 推理期自校正
+**关键词**: 残差流几何, 等原始和轨迹, 噪声量化模型, 进位势, 推理期自校正  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/](https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/)  
 
 ## 一句话总结
 作者在 Qwen3-4B 的最后一层残差流里发现 LLM 做多操作数加法时，激活被组织成「数字盆 × 进位纤维」的分层流形，并把"算错一位"重新解释成沿着等原始和轨迹（IRST）滑过一个连续进位势的量化阈值，由此提出双流一致性检查，在推理期把"内部还知道但输出选错"的 off-by-one 错误纠回来。

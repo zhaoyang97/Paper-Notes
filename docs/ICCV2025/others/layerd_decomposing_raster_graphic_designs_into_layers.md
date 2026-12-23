@@ -12,13 +12,17 @@ tags:
   - "评估协议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerD: Decomposing Raster Graphic Designs into Layers
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.25134](https://arxiv.org/abs/2509.25134)  
 **代码**: [https://cyberagentailab.github.io/LayerD/](https://cyberagentailab.github.io/LayerD/)  
 **领域**: 其他（图形设计 / 图像分解）  
-**关键词**: 图层分解, 图形设计, 迭代抠图, 调色板优化, 评估协议
+**关键词**: 图层分解, 图形设计, 迭代抠图, 调色板优化, 评估协议  
+**网页版**: [https://papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/](https://papernotes.org/ICCV2025/others/layerd_decomposing_raster_graphic_designs_into_layers/)  
 
 ## 一句话总结
 

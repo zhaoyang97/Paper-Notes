@@ -13,13 +13,17 @@ tags:
   - "专家乘积"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning with Foundation Model Priors: Efficient Learning under Class Imbalance
 
 **会议**: ICML2026  
 **arXiv**: [2606.07630](https://arxiv.org/abs/2606.07630)  
 **代码**: 待确认  
 **领域**: 主动学习 / 标签高效学习  
-**关键词**: 主动学习, 类别不平衡, 标签噪声, 基础模型先验, 专家乘积
+**关键词**: 主动学习, 类别不平衡, 标签噪声, 基础模型先验, 专家乘积  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/](https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/)  
 
 ## 一句话总结
 这篇论文提出 PriorAL：用基础模型（大模型）的预测作为先验，与小模型做「专家乘积」联合决策，再用一个不平衡感知的熵过滤把无标注池切成「干净集（免费打伪标签）+ 噪声集（花预算请人标）」，从而在类别不平衡叠加标签噪声的图像/文本任务上，比最强主动学习基线省下 50%+ 的标注成本。

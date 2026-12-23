@@ -13,13 +13,17 @@ tags:
   - "两阶段训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Machine_Mental_Imagery_Empower_Multimodal_Reasoning_with_Latent_Visual_Tokens_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / 多模态推理  
-**关键词**: 隐式视觉 token、交错推理、心理表象、空间推理、两阶段训练
+**关键词**: 隐式视觉 token、交错推理、心理表象、空间推理、两阶段训练  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/](https://papernotes.org/CVPR2026/vlm_reasoning/machine_mental_imagery_empower_multimodal_reasoning_with_latent_visual_tokens/)  
 
 ## 一句话总结
 本文提出 **Mirage** 框架，让 VLM 在解码时把自己的隐藏状态当作「隐式视觉 token」直接续写进文本序列，从而在不生成任何真实像素图像的前提下进行图文交错的多模态推理；配合「先视觉锚定、再文本放松」的两阶段微调加 RL，在空间规划、拼图、空间关系等多个基准上稳定超越纯文本解码与显式生图的基线。

@@ -13,13 +13,17 @@ tags:
   - "BEV感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIn3D: Revisiting Configuration-Invariant Multi-Camera 3D Object Detection
 
 **会议**: CVPR2026  
 **arXiv**: [2603.05042](https://arxiv.org/abs/2603.05042)  
 **代码**: [GitHub](https://github.com/) (作者声明已开源，链接待确认)  
 **领域**: 自动驾驶  
-**关键词**: 多相机3D目标检测, 跨配置泛化, 空间先验调制, 3D高斯数据增强, BEV感知
+**关键词**: 多相机3D目标检测, 跨配置泛化, 空间先验调制, 3D高斯数据增强, BEV感知  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "成对比较"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-ranking Using Large Language Models for Mitigating Exposure to Harmful Content on Social Media Platforms
 
 **会议**: ACL 2025  
 **arXiv**: [2501.13977](https://arxiv.org/abs/2501.13977)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 内容审核, LLM re-ranking, harmful content, 社交媒体, 成对比较
+**关键词**: 内容审核, LLM re-ranking, harmful content, 社交媒体, 成对比较  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/](https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/)  
 
 ## 一句话总结
 提出基于 LLM 的成对偏好重排序方法，在零样本和少样本设置下对社交媒体推荐序列中的有害内容进行降级排序，显著优于 Perspective API 和 OpenAI Moderation API 等工业级分类器，同时引入 PP-k 和 EWN 两个新评估指标。

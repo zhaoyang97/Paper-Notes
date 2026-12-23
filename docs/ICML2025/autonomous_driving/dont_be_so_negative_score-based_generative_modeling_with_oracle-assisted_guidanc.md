@@ -14,13 +14,17 @@ tags:
   - "negative examples"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't be so Negative! Score-based Generative Modeling with Oracle-assisted Guidance
 
 **会议**: ICML 2025  
 **arXiv**: [2307.16463](https://arxiv.org/abs/2307.16463)  
 **代码**: [GitHub](https://github.com/plai-group/gen-neg)  
 **领域**: 自动驾驶  
-**关键词**: diffusion model, classifier guidance, constrained generation, oracle, collision avoidance, negative examples
+**关键词**: diffusion model, classifier guidance, constrained generation, oracle, collision avoidance, negative examples  
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/](https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/)  
 
 ## 一句话总结
 

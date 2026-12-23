@@ -13,6 +13,9 @@ tags:
   - "具身规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mstar: Every Task Deserves Its Own Memory Harness
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5rRtvbWTuR](https://openreview.net/forum?id=5rRtvbWTuR)  
 **代码**: [https://github.com/wbopan/mstar](https://github.com/wbopan/mstar)  
 **领域**: LLM Agent  
-**关键词**: 智能体记忆系统、程序搜索、反思式代码进化、长期记忆、具身规划
+**关键词**: 智能体记忆系统、程序搜索、反思式代码进化、长期记忆、具身规划  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/](https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/)  
 
 ## 一句话总结
 针对传统通用固定记忆架构跨任务泛化能力差的问题，Mstar 将智能体记忆外壳形式化为由 Schema、Logic 与 Instruction 组成的 Python 可执行程序，通过反思式代码进化与种群搜索自动发现任务专用的最优记忆架构。

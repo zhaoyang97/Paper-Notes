@@ -13,13 +13,17 @@ tags:
   - "ReAct 替代"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End RL
 
 **会议**: ACL 2026  
 **arXiv**: [2511.02805](https://arxiv.org/abs/2511.02805)  
 **代码**: https://github.com/icip-cas/MemSearcher (有)  
 **领域**: LLM Agent / RL / Search Agent  
-**关键词**: 搜索 Agent, 内存管理, GRPO, Multi-Context RL, ReAct 替代
+**关键词**: 搜索 Agent, 内存管理, GRPO, Multi-Context RL, ReAct 替代  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/](https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/)  
 
 ## 一句话总结
 MemSearcher 把搜索 agent 的"历史拼接"换成"LLM 自管理的紧凑内存"——每轮只看 `(question, memory)` 而不是 `(question, t₁, a₁, o₁, …)`，并用 multi-context GRPO 把整条 trajectory 的 advantage 传播到每一轮独立优化，在 7 个 QA benchmark 上 3B/7B/14B 全面超过同尺寸 ReAct baseline（7B 甚至超 32B ReSearch），context 长度恒定 <4K token。

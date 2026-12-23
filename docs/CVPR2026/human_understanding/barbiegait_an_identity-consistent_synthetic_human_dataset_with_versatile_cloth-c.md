@@ -13,13 +13,17 @@ tags:
   - "衣物不变特征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BarbieGait: An Identity-Consistent Synthetic Human Dataset with Versatile Cloth-Changing for Gait Recognition
 
 **会议**: CVPR2026  
 **arXiv**: [2604.12221](https://arxiv.org/abs/2604.12221)  
 **代码**: https://github.com/BarbieGait/BarbieGait  
 **领域**: 人体理解 / 步态识别 / 合成数据集  
-**关键词**: 步态识别, 跨衣换装, 合成数据集, 身份一致性, 衣物不变特征
+**关键词**: 步态识别, 跨衣换装, 合成数据集, 身份一致性, 衣物不变特征  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/](https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/)  
 
 ## 一句话总结
 针对真实世界几乎不可能采集"同一人穿上百种衣服"的步态数据这一痛点，本文把 521 个真实受试者一一映射进虚拟引擎、为每人随机生成 100 套换装，构建出身份一致的合成步态数据集 BarbieGait，并配套提出衣物不变特征基线 GaitCLIF，在 BarbieGait 及 CCPG / SUSTech1K / Gait3D / GREW 上均拿到 SOTA。

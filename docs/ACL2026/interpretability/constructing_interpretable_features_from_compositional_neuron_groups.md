@@ -13,13 +13,17 @@ tags:
   - "概念层级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constructing Interpretable Features from Compositional Neuron Groups
 
 **会议**: ACL 2026  
 **arXiv**: [2506.10920](https://arxiv.org/abs/2506.10920)  
 **代码**: <https://github.com/ordavid-s/snmf-mlp-decomposition>  
 **领域**: 可解释性 / 机械可解释性 / LLM 内部表示  
-**关键词**: SNMF、MLP 分解、特征引导、稀疏自编码器、概念层级
+**关键词**: SNMF、MLP 分解、特征引导、稀疏自编码器、概念层级  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/](https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/)  
 
 ## 一句话总结
 作者用半非负矩阵分解（SNMF）直接把 MLP 激活拆成"稀疏神经元组 × 非负系数"，得到既能映射回激活上下文又能跨层组合的可解释特征，在 Llama-3.1-8B / Gemma-2-2B / GPT-2 上的因果引导（concept steering）评估全面超过最新 SAE（Llamascope / Gemmascope）和强监督基线 DiffMeans。

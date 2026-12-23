@@ -14,6 +14,9 @@ tags:
   - "Triton"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexLinearAttention: Compiling a Unified Abstraction into Scalable Kernels for Linear Attention
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 效率 / 算子编译 / 线性注意力  
 **关键词**: 线性注意力, 领域专用编译器, Chunk-wise 并行, 计算通信融合, 序列并行, Triton  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/](https://papernotes.org/ICLR2026/llm_efficiency/flexlinearattention_compiling_a_unified_abstraction_into_scalable_kernels_for_li/)  
 
 ## 一句话总结
 FlexLA 把五花八门的线性注意力变体统一抽象成「intra-chunk 计算 / inter-chunk 状态传播 / 输出合并」三个阶段，让用户用几十行 PyTorch 就能描述算法，再由领域专用编译器自动生成融合了计算与通信的高性能 Triton 内核，单卡上达到甚至超越专家手写库 FLA（1.01×–4.9×），分布式上对 LASP2 最高 7.2× 加速并近线性扩展到 128 卡、1600 万 token。

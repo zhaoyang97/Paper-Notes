@@ -13,13 +13,17 @@ tags:
   - "超参数优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Optimizers for Large Language Model Pretraining
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.01440](https://arxiv.org/abs/2509.01440)  
 **代码**: [https://github.com/epfml/llm-optimizer-benchmark](https://github.com/epfml/llm-optimizer-benchmark)  
 **领域**: 优化算法  
-**关键词**: 大语言模型预训练、优化器基准测试、AdEMAMix、D-Muon、超参数优化
+**关键词**: 大语言模型预训练、优化器基准测试、AdEMAMix、D-Muon、超参数优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/](https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/)  
 
 ## 一句话总结
 通过在统一设置下对 11 种前沿优化器进行涵盖 4 种稠密模型规模、MoE 架构、多种批大小及不同训练时长的系统性评估（耗费约 30,000 GPU 时，训练 2,900 个模型），全面厘清了大模型预训练中新型优化器的真实性能边界与关键超参数实践准则。

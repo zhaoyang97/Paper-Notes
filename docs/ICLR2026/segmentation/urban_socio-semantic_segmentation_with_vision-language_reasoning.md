@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Urban Socio-Semantic Segmentation with Vision-Language Reasoning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sVN9K0BLQj](https://openreview.net/forum?id=sVN9K0BLQj)  
 **代码**: https://github.com/AMAP-ML/SocioReasoner  
 **领域**: 语义分割 / 多模态VLM / 遥感 / 强化学习  
-**关键词**: 社会语义分割, 遥感影像, 视觉-语言推理, SAM, GRPO
+**关键词**: 社会语义分割, 遥感影像, 视觉-语言推理, SAM, GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/](https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/)  
 
 ## 一句话总结
 本文定义了"城市社会语义分割"这一新任务（从卫星影像中分割学校、公园等由社会属性而非视觉外观定义的实体），构建了 SocioSeg 数据集（把异构地理空间数据统一渲染成一张数字地图层）并提出 SocioReasoner 框架——用 VLM 模仿人类标注员的"先定位、再渲染反馈、后精修"两阶段推理流程，再用 GRPO 强化学习端到端优化这条不可微的提示生成管线，在三级层次任务上全面超越 SOTA 并展现出强零样本泛化。

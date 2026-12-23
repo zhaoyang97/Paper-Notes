@@ -13,13 +13,17 @@ tags:
   - "印度语言"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.12389](https://arxiv.org/abs/2601.12389)  
 **代码**: 无  
 **领域**: 自然语言处理 / 多语言音译  
-**关键词**: 非自回归模型, 差分注意力机制, 混合专家, 音译, 印度语言
+**关键词**: 非自回归模型, 差分注意力机制, 混合专家, 音译, 印度语言  
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/](https://papernotes.org/AAAI2026/multilingual_mt/nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/)  
 
 ## 一句话总结
 

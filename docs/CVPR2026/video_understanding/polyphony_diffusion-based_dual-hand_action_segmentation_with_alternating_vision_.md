@@ -13,13 +13,17 @@ tags:
   - "语义条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polyphony: Diffusion-based Dual-Hand Action Segmentation with Alternating Vision Transformer and Semantic Conditioning
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.31115](https://arxiv.org/abs/2605.31115)  
 **代码**: https://github.com/x-labs-xyz/Polyphony-Dual-hand-Action-Segmentation （有）  
 **领域**: 视频理解 / 时序动作分割  
-**关键词**: 双手动作分割、时序动作分割、扩散模型、交替训练、语义条件化
+**关键词**: 双手动作分割、时序动作分割、扩散模型、交替训练、语义条件化  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/](https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/)  
 
 ## 一句话总结
 针对"从未剪辑视频里同时给左右手逐帧打动作标签"这一双手动作分割任务，本文提出三阶段方法 Polyphony——用交替训练的共享 ViT 解决主导手抢梯度、用结构化语义条件化消除细粒度动作歧义、用带跨手特征融合的扩散分割器建模双手协调，在 HA-ViD/ATTACH 双手数据集上最高提升 16.8 个点，并以 12× 更小的骨干网在单流 Breakfast 上反超 SOTA。

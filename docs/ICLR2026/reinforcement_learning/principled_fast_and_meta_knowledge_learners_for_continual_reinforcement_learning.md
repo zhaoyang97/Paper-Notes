@@ -13,13 +13,17 @@ tags:
   - "meta learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00903](https://arxiv.org/abs/2603.00903)  
 **代码**: [GitHub](https://github.com/datake/FAME)  
 **领域**: 强化学习  
-**关键词**: continual RL, catastrophic forgetting, knowledge transfer, dual-learner, meta learning
+**关键词**: continual RL, catastrophic forgetting, knowledge transfer, dual-learner, meta learning  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "机制神经网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Explicit Single-Cell Dynamics Using ODE Representations
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [github.com/czi-ai/cell-mnn](https://github.com/czi-ai/cell-mnn)  
 **领域**: 计算生物学 / 单细胞动力学  
 **关键词**: 单细胞轨迹推断, 细胞分化, ODE 表示, 局部线性化, 基因调控网络, 机制神经网络  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/](https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/)  
 
 ## 一句话总结
 本文提出 Cell-MNN——一个编码器-解码器架构，把单细胞分化动力学表示为「随状态条件化的局部线性 ODE」，从而**抛弃昂贵的最优传输（OT）预处理与多阶段训练**，端到端单阶段就能在单细胞插值基准上拿到 SOTA 平均成绩，并顺带产出可对照 TRRUST 数据库验证的可解释基因调控相互作用。

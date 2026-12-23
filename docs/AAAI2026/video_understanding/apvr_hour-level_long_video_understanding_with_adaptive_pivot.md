@@ -13,6 +13,9 @@ tags:
   - "双粒度检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APVR: Hour-Level Long Video Understanding with Adaptive Pivot Visual Information Retrieval
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无公开链接  
 **领域**: 视频理解 / 多模态LLM  
 **关键词**: 长视频理解, 训练免费, 关键帧检索, token压缩, 双粒度检索  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/](https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/)  
 
 ## 一句话总结
 提出APVR，一个训练免费的双粒度视觉信息检索框架：帧级别通过查询扩展+时空语义置信度打分迭代检索关键帧（最多1024帧），token级别通过查询感知的注意力驱动选择压缩视觉token，突破内存墙限制处理小时级长视频，在LongVideoBench/VideoMME/MLVU上分别提升最高9.5%/4.6%/9.7%。

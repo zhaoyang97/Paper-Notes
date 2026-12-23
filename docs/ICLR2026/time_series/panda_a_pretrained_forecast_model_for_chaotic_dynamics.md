@@ -13,13 +13,17 @@ tags:
   - "涌现能力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panda: A Pretrained Forecast Model for Chaotic Dynamics
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DgnsohAUMn](https://openreview.net/forum?id=DgnsohAUMn)  
 **代码**: https://github.com/abao1999/panda  
 **领域**: 时间序列 / 科学机器学习 / 混沌动力学  
-**关键词**: 混沌系统预测, 预训练基座模型, 通道注意力, 合成数据, 涌现能力
+**关键词**: 混沌系统预测, 预训练基座模型, 通道注意力, 合成数据, 涌现能力  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/](https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/)  
 
 ## 一句话总结
 本文用进化算法"造"出 2 万个全新的混沌常微分方程作为合成训练集，配合一个带通道注意力和动力学嵌入的 patch Transformer（Panda），仅在低维 ODE 上预训练就能零样本预测未见过的混沌系统乃至高维 PDE，并展现出动力系统专属的神经缩放律。

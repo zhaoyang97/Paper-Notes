@@ -13,13 +13,17 @@ tags:
   - "turn-level 动态重采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning
 
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.02178](https://arxiv.org/abs/2605.02178)  
 **代码**: https://github.com/WillDreamer/T2PO (有)  
 **领域**: LLM 推理 / Agentic RL / 多轮强化学习  
-**关键词**: 多轮 RL、训练崩溃、自校准不确定性、token-level 思考干预、turn-level 动态重采样
+**关键词**: 多轮 RL、训练崩溃、自校准不确定性、token-level 思考干预、turn-level 动态重采样  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/](https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/)  
 
 ## 一句话总结
 T$^2$PO 把多轮 agentic RL 的训练崩溃归因为"hesitation（犹豫）"——token 层过思考、turn 层重复无效——并用一个融合 entropy+confidence 的自校准不确定性信号 $M_t$ 同时驱动 token-level Thinking Intervention（动态截断 think 段）和 turn-level Dynamical Sampling（重采样无效 turn），在 WebShop / ALFWorld / Search QA 上稳定超越 PPO/GRPO/GiGPO。

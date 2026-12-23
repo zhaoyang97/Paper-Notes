@@ -13,13 +13,17 @@ tags:
   - "有效Pareto前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thompson Sampling for Multi-Objective Linear Contextual Bandit
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00930](https://arxiv.org/abs/2512.00930)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: Thompson采样, 多目标优化, 上下文Bandit, Pareto最优, 有效Pareto前沿
+**关键词**: Thompson采样, 多目标优化, 上下文Bandit, Pareto最优, 有效Pareto前沿  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/)  
 
 ## 一句话总结
 提出MOL-TS——首个具有worst-case Pareto regret理论保证的多目标线性上下文Bandit Thompson Sampling算法，通过定义"有效Pareto最优臂"概念和乐观采样策略，实现$\widetilde{O}(d^{3/2}\sqrt{T})$的regret上界，目标数$L$仅增加$O(\log L)$因子。

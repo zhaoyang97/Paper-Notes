@@ -13,13 +13,17 @@ tags:
   - "first-order method"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleBiO: Scalable Bilevel Optimization for LLM Data Reweighting
 
 **会议**: ACL 2025  
 **arXiv**: [2406.19976](https://arxiv.org/abs/2406.19976)  
 **代码**: 无  
 **领域**: 优化  
-**关键词**: bilevel optimization, data reweighting, LLM training, scalability, first-order method
+**关键词**: bilevel optimization, data reweighting, LLM training, scalability, first-order method  
+**网页版**: [https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/](https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/)  
 
 ## 一句话总结
 ScaleBiO 提出基于罚函数重构的全一阶双层优化算法，首次将双层优化应用于 30B+ 参数 LLM 的数据源重加权，在 Qwen-2.5-32B 上实现 GSM8K +9%、MATH +5.8% 的提升。

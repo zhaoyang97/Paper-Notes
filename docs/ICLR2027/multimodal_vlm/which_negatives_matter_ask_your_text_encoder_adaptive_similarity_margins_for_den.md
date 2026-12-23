@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval
 
 **会议**: ICLR 2027  
 **arXiv**: [2608.18521](https://arxiv.org/abs/2608.18521)  
 **OpenReview**: [https://openreview.net/forum?id=l6yQeN0R8j](https://openreview.net/forum?id=l6yQeN0R8j)  
 **领域**: 多模态VLM  
-**关键词**: 稠密字幕检索, 视觉语言模型, 自适应间隔, 难负样本, 对比学习
+**关键词**: 稠密字幕检索, 视觉语言模型, 自适应间隔, 难负样本, 对比学习  
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/](https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/)  
 
 ## 一句话总结
 本文提出 HN-CLIP，利用双编码器自身文本编码器的文本间余弦相似度构造截断梯度的逐负样本自适应间隔，无需额外模块、难负样本挖掘或推理开销，在四大稠密字幕检索基准上超越最强基线 +2.5 至 +4.0 R@1 且训练提速 2.4–5.4 倍。

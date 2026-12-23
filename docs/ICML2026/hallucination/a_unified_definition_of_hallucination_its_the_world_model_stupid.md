@@ -13,13 +13,17 @@ tags:
   - "position paper"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Definition of Hallucination: It's The World Model, Stupid!
 
 **会议**: ICML2026  
 **arXiv**: [2512.21577](https://arxiv.org/abs/2512.21577)  
 **代码**: 待确认（配套 benchmark 为 HalluWorld，Liu et al. 2026）  
 **领域**: 幻觉 / LLM 评测理论  
-**关键词**: 幻觉定义, 参考世界模型, 冲突策略, 评测基准, position paper
+**关键词**: 幻觉定义, 参考世界模型, 冲突策略, 评测基准, position paper  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/](https://papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/)  
 
 ## 一句话总结
 这是一篇 position paper，主张把翻译、摘要、开放问答、RAG、多模态、智能体等各路"幻觉"统一成同一件事——**对一个"参考世界模型"的、用户可见的、不准确的世界建模**：每个场景只是对"参考世界 $W$、视图函数 $V$、冲突策略 $P$"三件套做了不同选择，从而把碎片化的定义收敛成一个可比较、可生成大规模基准的通用模板。

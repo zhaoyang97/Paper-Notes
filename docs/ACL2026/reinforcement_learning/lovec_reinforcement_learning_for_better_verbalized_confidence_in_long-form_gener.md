@@ -13,13 +13,17 @@ tags:
   - "事实性校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoVeC: Reinforcement Learning for Better Verbalized Confidence in Long-Form Generations
 
 **会议**: ACL 2026  
 **arXiv**: [2505.23912](https://arxiv.org/abs/2505.23912)  
 **代码**: https://github.com/caiqizh/LoVeC (有)  
 **领域**: LLM 校准 / RLHF / 幻觉检测  
-**关键词**: 长文本生成、语言化置信度、GRPO、DPO、事实性校准
+**关键词**: 长文本生成、语言化置信度、GRPO、DPO、事实性校准  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/](https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/)  
 
 ## 一句话总结
 LoVeC 教 LLM 在长文本生成过程中每写完一句就追加一个 0–10 的 `<confidence>` 数字标签，用 GRPO（在线，需 oracle fact-checker）或 DPO（离线偏好对）训练让该标签与 GPT-4o 判定的事实性对齐，单次解码即可输出可校准、可机器解析的置信度，比 SOTA LUQ 在 Brier/ECE/Spearman 上全面更好且推理速度快 20 倍。

@@ -13,13 +13,17 @@ tags:
   - "参数高效适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffA: Large Language Diffusion Models Can Listen and Understand
 
 **会议**: AAAI 2026  
 **arXiv**: [2507.18452](https://arxiv.org/abs/2507.18452)  
 **代码**: [GitHub](https://github.com/NKU-HLT/DIFFA)  
 **领域**: 图像生成  
-**关键词**: 扩散语言模型, 音频理解, 大型音频-语言模型, LLaDA, 参数高效适配
+**关键词**: 扩散语言模型, 音频理解, 大型音频-语言模型, LLaDA, 参数高效适配  
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/](https://papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/)  
 
 ## 一句话总结
 

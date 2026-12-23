@@ -13,13 +13,17 @@ tags:
   - "视觉定位"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-3D: A Simple yet Effective Pathway to Empowering LMMs with 3D Capabilities
 
 **会议**: ICCV 2025  
 **arXiv**: [2409.18125](https://arxiv.org/abs/2409.18125)  
 **代码**: [https://zcmax.github.io/projects/LLaVA-3D](https://zcmax.github.io/projects/LLaVA-3D)  
 **领域**: 3D表示与场景理解  
-**关键词**: 3D场景理解, 大型多模态模型, 3D Patch, 位置编码, 视觉定位
+**关键词**: 3D场景理解, 大型多模态模型, 3D Patch, 位置编码, 视觉定位  
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/](https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/)  
 
 ## 一句话总结
 

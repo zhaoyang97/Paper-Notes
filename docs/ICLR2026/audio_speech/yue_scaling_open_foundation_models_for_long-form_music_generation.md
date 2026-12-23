@@ -13,6 +13,9 @@ tags:
   - "X-Codec"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YuE: Scaling Open Foundation Models for Long-Form Music Generation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **项目页**: [map-yue.github.io](https://map-yue.github.io/)  
 **代码**: https://github.com/multimodal-art-projection/YuE （⚠️ 以原文/项目页为准）  
 **领域**: 音频生成 / 音乐生成 / 自回归语言模型  
-**关键词**: 长篇音乐生成、歌词到歌曲、轨道解耦、上下文学习、X-Codec
+**关键词**: 长篇音乐生成、歌词到歌曲、轨道解耦、上下文学习、X-Codec  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/](https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/)  
 
 ## 一句话总结
 YuE 把 LLaMA2 架构扩到万亿 token、训练出首个开源「歌词→整首歌」基础模型，靠**双 token 轨道解耦**（人声/伴奏分开预测）、**结构化渐进式条件**（歌词与音频按段落交错）和**为音乐重设计的上下文学习**三招，生成长达 5 分钟、歌词对齐且人声生动的歌曲，音乐性上追平甚至超过部分商用系统（如 Udio、Tiangong）。

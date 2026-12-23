@@ -13,6 +13,9 @@ tags:
   - "DA-GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://AgentHijack.github.io  
 **领域**: LLM Agent / 多模态鲁棒性  
 **关键词**: computer-use agent, GUI Agent, 环境破坏, 鲁棒性评测, DA-GRPO  
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/](https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/)  
 
 ## 一句话总结
 本文提出 AgentHijack，用 9 类可配置的日常环境破坏评测 computer-use Agent 鲁棒性，并进一步用 DA-GRPO 强化 grounding、引入 onlooker 进行行为总结与环境检查，使 UI-TARS-1.5-7B 在平均成功率上从 18.74% 提升到 22.89%。

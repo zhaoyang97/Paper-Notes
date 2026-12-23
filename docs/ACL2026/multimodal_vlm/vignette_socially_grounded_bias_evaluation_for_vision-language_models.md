@@ -13,13 +13,17 @@ tags:
   - "多模态公平性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIGNETTE: Socially Grounded Bias Evaluation for Vision-Language Models
 
 **会议**: ACL2026  
 **arXiv**: [2505.22897](https://arxiv.org/abs/2505.22897)  
 **代码**: https://github.com/chahatraj/Vignette  
 **领域**: 多模态VLM  
-**关键词**: VLM偏见评估, 社会刻板印象, VQA基准, 合成图像, 多模态公平性
+**关键词**: VLM偏见评估, 社会刻板印象, VQA基准, 合成图像, 多模态公平性  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/](https://papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/)  
 
 ## 一句话总结
 VIGNETTE 构建了一个 30M+ 合成配对图像的 VQA 偏见评估基准，用事实性、感知、刻板印象和决策四类问题揭示 VLM 会把身份线索、活动语境和社会等级联系起来，产生细粒度且有时相互矛盾的偏见。

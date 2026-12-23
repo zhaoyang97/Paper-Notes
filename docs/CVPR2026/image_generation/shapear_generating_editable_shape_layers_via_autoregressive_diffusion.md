@@ -13,13 +13,17 @@ tags:
   - "RGBA 图层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeAR: Generating Editable Shape Layers via Autoregressive Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chakraborty_ShapeAR_Generating_Editable_Shape_Layers_via_Autoregressive_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 矢量图形生成  
-**关键词**: 矢量化, 图层分解, 自回归扩散, Flow Matching, RGBA 图层
+**关键词**: 矢量化, 图层分解, 自回归扩散, Flow Matching, RGBA 图层  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/](https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/)  
 
 ## 一句话总结
 ShapeAR 把"栅格图 → 可编辑矢量图"重新表述为一个生成式的分层堆叠任务：用潜空间的 flow-matching 扩散，在原图（全局上下文）和已生成图层的部分合成图（局部上下文）双重条件下，自回归地一次生成一组互不重叠的 RGBA 形状图层，从而恢复出"艺术家手画风格"的、完整且可重排的闭合形状，在多个矢量化指标上超过此前 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "宇宙学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Diffusion Priors for 3D Mapping of the Dark Universe
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.00803](https://arxiv.org/abs/2606.00803)  
 **代码**: 论文承诺公开数据与代码（暂未给出仓库地址）  
 **领域**: 物理/科学计算  
-**关键词**: 暗物质质量映射, 弱引力透镜, 扩散先验, 后验采样, 宇宙学
+**关键词**: 暗物质质量映射, 弱引力透镜, 扩散先验, 后验采样, 宇宙学  
+**网页版**: [https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/](https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/)  
 
 ## 一句话总结
 本文把"从弱引力透镜观测重建暗物质三维分布"这一高度病态的宇宙学反问题，转化为扩散模型后验采样：先用 N-body 模拟构建 Conicus3D 光锥数据集、训练一个按红移条件化的 2D 扩散先验，再用改造过的 DAPS 算法把这个数据驱动先验和可微的弱透镜物理前向模型耦合起来，在模拟 JWST COSMOS-Web 巡天上把 3D/2D 重建相关性和功率谱保真度都显著推高于 Wiener 滤波与 Neural Ensemble 基线。

@@ -13,13 +13,17 @@ tags:
   - "训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smarter Not Harder: Generative Process Evaluation with Intrinsic-Signal Driving and Ability-Adaptive Reward Shaping
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LZZENDlZt9](https://openreview.net/forum?id=LZZENDlZt9)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 过程奖励, GenPRM, 强化学习, 数学推理, 训练效率
+**关键词**: 过程奖励, GenPRM, 强化学习, 数学推理, 训练效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/](https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/)  
 
 ## 一句话总结
 针对生成式过程奖励模型（GenPRM）做 RL 时三大隐患——判分依赖推理能力、密集步奖励触发 reward hacking、静态奖励压制探索——本文提出"用解题轨迹里的内在语义信号（反思/匹配）来判对错"+"把连续同对错的步合并成 thought 再发奖"+"按当前难度自适应缩放奖励"，整合进过程监督 GRPO 得到 TP-GRPO，在 1.5B/7B 模型上用 5× 更少的样本超过 outcome-only GRPO。

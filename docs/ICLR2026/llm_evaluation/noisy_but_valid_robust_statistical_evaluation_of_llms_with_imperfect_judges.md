@@ -14,6 +14,9 @@ tags:
   - "Prediction-Powered Inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM 评测 / 统计认证  
 **关键词**: LLM-as-a-Judge, 假设检验, 模型认证, Type-I 误差控制, 校准, Prediction-Powered Inference  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/](https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/)  
 
 ## 一句话总结
 用一小撮人工标注估出 LLM 裁判的真/假阳性率（TPR/FPR），构造一个"方差修正"的临界阈值再去吃海量裁判标注，从而在裁判本身不可靠的情况下，依然能给出有限样本下 Type-I 误差受控（不会把不安全模型误判为安全）的 LLM 认证检验。

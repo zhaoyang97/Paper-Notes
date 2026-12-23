@@ -13,13 +13,17 @@ tags:
   - "表示流形"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On The Geometry and Topology of Representations: the Manifolds of Modular Addition
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2olkCiSELH](https://openreview.net/forum?id=2olkCiSELH)  
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性 / 表示几何  
-**关键词**: 模块加法、机制可解释性、普适性假设、拓扑数据分析、表示流形
+**关键词**: 模块加法、机制可解释性、普适性假设、拓扑数据分析、表示流形  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/](https://papernotes.org/ICLR2026/interpretability/on_the_geometry_and_topology_of_representations_the_manifolds_of_modular_additio/)  
 
 ## 一句话总结
 本文用「把同频率的一整簇神经元当成一个流形来看」的视角，证明了此前被认为「学到完全不同电路（Clock vs Pizza）」的多种网络，其实在第一层都学到**同一类环面/向量加法圆盘流形**，并用闭式公式 + 拓扑数据分析在数百个网络上统计验证，从而修复了被 Zhong et al. (2023) 当作反例的「普适性假设」。

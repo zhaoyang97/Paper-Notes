@@ -13,6 +13,9 @@ tags:
   - "高频信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Splatting-based Low-Rank Tensor Representation for Multi-Dimensional Image Recovery
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（论文未提供）  
 **领域**: 图像恢复 / 低秩张量表示  
 **关键词**: 高斯泼溅, 低秩张量, t-SVD, 多维图像恢复, 高频信息  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/](https://papernotes.org/CVPR2026/image_restoration/gaussian_splatting-based_low-rank_tensor_representation_for_multi-dimensional_im/)  
 
 ## 一句话总结
 把 3D 重建里的高斯泼溅搬进 t-SVD：用 2D 高斯泼溅生成隐张量、1D 高斯泼溅生成变换矩阵，得到一种连续、紧凑、擅长刻画局部高频细节的低秩张量表示 GSLR，并据此搭一个无监督的多维图像恢复模型，在随机/管状/切片三种缺失下的 PSNR/SSIM 全面超过 SOTA。

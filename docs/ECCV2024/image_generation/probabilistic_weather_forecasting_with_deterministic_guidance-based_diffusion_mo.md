@@ -13,13 +13,17 @@ tags:
   - "截断扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Weather Forecasting with Deterministic Guidance-Based Diffusion Model
 
 **会议**: ECCV 2024  
 **arXiv**: [2312.02819](https://arxiv.org/abs/2312.02819)  
 **代码**: [https://github.com/DongGeun-Yoon/DGDM](https://github.com/DongGeun-Yoon/DGDM)  
 **领域**: 扩散模型 / 气象预测  
-**关键词**: 概率气象预报, 确定性引导, 扩散模型, 布朗桥, 截断扩散
+**关键词**: 概率气象预报, 确定性引导, 扩散模型, 布朗桥, 截断扩散  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)  
 
 ## 一句话总结
 本文提出DGDM(Deterministic Guidance Diffusion Model)，通过将确定性预测分支与基于布朗桥的概率扩散分支联合训练，利用确定性预测结果截断扩散反向过程来控制不确定性范围，同时实现精确和概率性的气象预报，并在全球和区域预报任务中达到SOTA。

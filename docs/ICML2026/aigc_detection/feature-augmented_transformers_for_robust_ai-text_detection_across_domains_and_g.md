@@ -13,13 +13,17 @@ tags:
   - "固定阈值协议"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature-Augmented Transformers for Robust AI-Text Detection Across Domains and Generators
 
 **会议**: ICML 2026  
 **arXiv**: [2605.03969](https://arxiv.org/abs/2605.03969)  
 **代码**: 无公开链接  
 **领域**: AI 生成内容检测 / NLP / 鲁棒性评估  
-**关键词**: AI 文本检测, DeBERTa-v3, 特征注意力, 分布偏移, 固定阈值协议
+**关键词**: AI 文本检测, DeBERTa-v3, 特征注意力, 分布偏移, 固定阈值协议  
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/](https://papernotes.org/ICML2026/aigc_detection/feature-augmented_transformers_for_robust_ai-text_detection_across_domains_and_g/)  
 
 ## 一句话总结
 本文在「单阈值固定协议」下系统暴露 AI 文本检测器在跨数据集/跨生成器 shift 下的脆弱性，并提出把可学注意力加权的手工语言特征与 transformer [CLS] 表征融合，配合 DeBERTa-v3 backbone，在 M4 多域多生成器基准上达到 85.9% balanced accuracy，比强 zero-shot 基线（Fast-DetectGPT、RADAR、Log-Rank）高最多 +7.22。

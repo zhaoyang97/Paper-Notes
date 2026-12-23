@@ -13,13 +13,17 @@ tags:
   - "原型学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport-Guided Source-Free Adaptation for Face Anti-Spoofing
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.22984](https://arxiv.org/abs/2503.22984)  
 **代码**: 无  
 **领域**: AI安全  
-**关键词**: 人脸活体检测, 最优传输, 无源域适应, 少样本适应, 原型学习
+**关键词**: 人脸活体检测, 最优传输, 无源域适应, 少样本适应, 原型学习  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/](https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/)  
 
 ## 一句话总结
 

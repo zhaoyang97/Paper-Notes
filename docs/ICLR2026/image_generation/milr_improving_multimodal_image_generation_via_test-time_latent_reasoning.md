@@ -13,12 +13,16 @@ tags:
   - "统一理解与生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MILR: Improving Multimodal Image Generation via Test-Time Latent Reasoning
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/spatigen/milr](https://github.com/spatigen/milr)  
 **领域**: 图像生成 / 多模态推理  
 **关键词**: 多模态图像生成, 测试时推理, 潜在空间推理, 策略梯度, 统一理解与生成  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/](https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/)  
 
 ## 一句话总结
 MILR 把"推理增强图像生成"搬进文本与图像**共享的统一潜在向量空间**，在测试时用策略梯度（REINFORCE）+ 图像质量 critic 联合优化文/图 token 的中间表征，不动任何模型参数就在 GenEval/T2I-CompBench/WISE 上全部刷到 SOTA，尤其在知识密集的 WISE 上把基座提升 80%。

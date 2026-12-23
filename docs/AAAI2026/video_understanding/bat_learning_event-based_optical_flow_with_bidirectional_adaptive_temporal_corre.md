@@ -13,13 +13,17 @@ tags:
   - "event-based vision"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAT: Learning Event-based Optical Flow with Bidirectional Adaptive Temporal Correlation
 
 **会议**: AAAI2026  
 **arXiv**: [2503.03256](https://arxiv.org/abs/2503.03256)  
 **代码**: [gangweix/BAT](https://github.com/gangweix/BAT)  
 **领域**: 视频理解  
-**关键词**: event camera, optical flow, bidirectional temporal correlation, deformable attention, event-based vision
+**关键词**: event camera, optical flow, bidirectional temporal correlation, deformable attention, event-based vision  
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/](https://papernotes.org/AAAI2026/video_understanding/bat_learning_event-based_optical_flow_with_bidirectional_adaptive_temporal_corre/)  
 
 ## 一句话总结
 

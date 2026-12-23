@@ -13,13 +13,17 @@ tags:
   - "检索增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIND: A Multi-agent Framework for Zero-shot Harmful Meme Detection
 
 **会议**: ACL 2025  
 **arXiv**: [2507.06908](https://arxiv.org/abs/2507.06908)  
 **代码**: [https://github.com/destroy-lonely/MIND](https://github.com/destroy-lonely/MIND)  
 **领域**: Agent / AI安全 / 多模态内容审核  
-**关键词**: 有害梗图检测、零样本、多智能体辩论、双向洞察推导、检索增强
+**关键词**: 有害梗图检测、零样本、多智能体辩论、双向洞察推导、检索增强  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/](https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/)  
 
 ## 一句话总结
 

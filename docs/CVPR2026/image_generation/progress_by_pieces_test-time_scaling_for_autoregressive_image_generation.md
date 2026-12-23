@@ -13,13 +13,17 @@ tags:
   - "组合式文生图"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progress by Pieces: Test-Time Scaling for Autoregressive Image Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Progress_by_Pieces_Test-Time_Scaling_for_Autoregressive_Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://grid-ar.github.io （项目页）  
 **领域**: 图像生成 / 自回归生成 / 测试时计算扩展  
-**关键词**: 视觉自回归, 测试时扩展, 网格渐进生成, prompt 重构, 组合式文生图
+**关键词**: 视觉自回归, 测试时扩展, 网格渐进生成, prompt 重构, 组合式文生图  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/](https://papernotes.org/CVPR2026/image_generation/progress_by_pieces_test-time_scaling_for_autoregressive_image_generation/)  
 
 ## 一句话总结
 GridAR 提出一套面向视觉自回归（AR）模型的**免训练测试时扩展**框架：把画布按行分块、并行生成多个部分候选并尽早剪枝错误轨迹，再用"布局指定 prompt 重构"给后续解码补上一张全局蓝图，在 T2I-CompBench++ 上用 N=4 就反超 Best-of-N（N=8）14.4% 且省 25.6% 算力。

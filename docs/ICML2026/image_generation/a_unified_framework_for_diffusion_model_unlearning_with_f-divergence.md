@@ -13,6 +13,9 @@ tags:
   - "Hellinger距离"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Diffusion Model Unlearning with f-Divergence
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/tonellolab/f-DMU  
 **领域**: 图像生成 / 扩散模型遗忘  
 **关键词**: 扩散模型、概念擦除、模型遗忘、f-divergence、Hellinger距离  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/](https://papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/)  
 
 ## 一句话总结
 这篇论文把扩散模型概念遗忘中的 MSE/KL 对齐推广到任意 $f$-divergence，提出 f-DMU 框架，并发现 closed-form Hellinger loss 往往比 MSE 更稳、更能保留非目标概念。

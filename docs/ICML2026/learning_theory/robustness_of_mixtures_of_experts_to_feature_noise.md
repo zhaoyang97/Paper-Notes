@@ -15,13 +15,17 @@ tags:
   - "等参数对比"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness of Mixtures of Experts to Feature Noise
 
 **会议**: ICML 2026  
 **arXiv**: [2601.14792](https://arxiv.org/abs/2601.14792)  
 **代码**: 待确认  
 **领域**: 学习理论 / MoE / 鲁棒性  
-**关键词**: Mixture-of-Experts, 特征噪声, 稀疏激活, 泛化误差, 等参数对比
+**关键词**: Mixture-of-Experts, 特征噪声, 稀疏激活, 泛化误差, 等参数对比  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/](https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/)  
 
 ## 一句话总结
 在「总参数量对齐」的公平设定下，本文用一个分块对角的带噪线性回归模型证明：MoE 的稀疏专家激活相当于一个噪声滤波器，使它在特征噪声下比同等大小的稠密模型有更低的泛化误差、更强的扰动鲁棒性和更快的收敛速度。

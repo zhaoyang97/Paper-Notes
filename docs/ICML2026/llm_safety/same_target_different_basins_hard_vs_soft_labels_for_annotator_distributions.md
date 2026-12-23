@@ -13,13 +13,17 @@ tags:
   - "校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Target, Different Basins: Hard vs. Soft Labels for Annotator Distributions
 
 **会议**: ICML 2026 (EIML Workshop)  
 **arXiv**: [2605.20642](https://arxiv.org/abs/2605.20642)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 标注者分布, 软硬标签, 损失景观, OOD 检测, 校准
+**关键词**: 标注者分布, 软硬标签, 损失景观, OOD 检测, 校准  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/](https://papernotes.org/ICML2026/llm_safety/same_target_different_basins_hard_vs_soft_labels_for_annotator_distributions/)  
 
 ## 一句话总结
 在 CIFAR-10H 上把"标注者分布"以硬标签方式投喂给模型（multipass 按票循环 / SLS 每个 epoch 重采样），证明它和软标签交叉熵期望目标等价，但收敛到更平坦的 basin、在稀疏标注下更优、且 OOD 检测略胜。

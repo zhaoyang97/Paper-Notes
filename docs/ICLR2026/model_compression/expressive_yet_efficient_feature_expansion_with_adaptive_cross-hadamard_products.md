@@ -14,6 +14,9 @@ tags:
   - "轻量化网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive yet Efficient Feature Expansion with Adaptive Cross-Hadamard Products
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/acelych/hadaptivenet](https://github.com/acelych/hadaptivenet)  
 **领域**: 高效模型设计 / 轻量化视觉网络  
 **关键词**: Hadamard 乘积, 特征复用, 可微分离散采样, 通道扩展, 神经架构搜索, 轻量化网络  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/](https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/)  
 
 ## 一句话总结
 本文把"逐元素相乘（Hadamard product）"打造成一个可学习的高效特征扩展算子 ACH，通过可微分离散采样自动挑选参与交叉相乘的通道、用动态 softsign 归一化稳住梯度，从而几乎零卷积参数地把通道维度扩张开，并经 NAS 集成进 Hadaptive-Net，在 ImageNet/CIFAR-100 上取得更优的精度/速度折中。

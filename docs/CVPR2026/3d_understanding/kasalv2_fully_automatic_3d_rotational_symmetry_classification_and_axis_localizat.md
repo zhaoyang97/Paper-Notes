@@ -13,13 +13,17 @@ tags:
   - "无参考分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KASALv2: Fully Automatic 3D Rotational Symmetry Classification and Axis Localization
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_KASALv2_Fully_Automatic_3D_Rotational_Symmetry_Classification_and_Axis_Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/WangYuLin-SEU/KASAL  
 **领域**: 3D表示与场景理解  
-**关键词**: 旋转对称, 6D位姿估计, 轴定位, 几何先验, 无参考分析
+**关键词**: 旋转对称, 6D位姿估计, 轴定位, 几何先验, 无参考分析  
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/](https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/)  
 
 ## 一句话总结
 KASALv2 提出一个完全自动、无需任何参考几何的框架，对 3D 物体的旋转对称类型、旋转阶数和全部规范轴一次性完成识别，覆盖全部 8 种规范旋转对称类型，在 GSO 的 438 个对称物体上达到 94.75% 准确率，并把估计出的对称先验喂给 FoundationPose 训练，使 5 个 BOP 数据集上的位姿精度最高提升 0.9%。

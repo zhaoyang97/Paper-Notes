@@ -13,13 +13,17 @@ tags:
   - "计算非对称采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-SR: Pseudo-Single-Step Video Super-Resolution via Speculative Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PS-SR_Pseudo-Single-Step_Video_Super-Resolution_via_Speculative_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://waq2001.github.io/PS-SR-page/）  
 **领域**: 视频超分 / 扩散模型 / 图像恢复  
-**关键词**: 视频超分辨率, 推测式扩散, 单步扩散, 频域约束, 计算非对称采样
+**关键词**: 视频超分辨率, 推测式扩散, 单步扩散, 频域约束, 计算非对称采样  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/](https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/)  
 
 ## 一句话总结
 PS-SR 把一个昂贵的多步扩散超分拆成「强 base 模型走 1 步 + 轻量 draft 模型推测式走 T−1 步」的非对称采样，再用频域更新规则强制后续步只注入高频细节、不动低频结构，从而在接近单步模型的速度下拿到多步扩散的画质与细节。

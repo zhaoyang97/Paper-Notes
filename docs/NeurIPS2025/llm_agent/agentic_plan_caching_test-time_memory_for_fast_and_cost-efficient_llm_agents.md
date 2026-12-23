@@ -13,6 +13,9 @@ tags:
   - "Plan-Act范式"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Plan Caching: Test-Time Memory for Fast and Cost-Efficient LLM Agents
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM Agent / LLM效率  
 **关键词**: Agent缓存, 计划模板, 测试时记忆, 推理成本优化, Plan-Act范式  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/](https://papernotes.org/NeurIPS2025/llm_agent/agentic_plan_caching_test-time_memory_for_fast_and_cost-efficient_llm_agents/)  
 
 ## 一句话总结
 提出 Agentic Plan Caching (APC)——从 agent 执行日志中提取结构化计划模板，通过关键词匹配缓存命中后用小模型适配复用，平均降低 50.31% 成本和 27.28% 延迟，同时保持 96.61% 的最优准确率。

@@ -13,6 +13,9 @@ tags:
   - "时空理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INST-IT: Boosting Instance Understanding via Explicit Visual Prompt Instruction Tuning
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/inst-it/inst-it) | [HuggingFace](https://huggingface.co/Inst-IT)  
 **领域**: 视频理解/多模态学习  
 **关键词**: 实例级理解, 视觉提示, 指令微调, 多模态大模型, 时空理解  
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/](https://papernotes.org/NeurIPS2025/video_understanding/inst-it_boosting_instance_understanding_via_explicit_visual_prompt_instruction_t/)  
 
 ## 一句话总结
 

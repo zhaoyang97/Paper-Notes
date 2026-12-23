@@ -13,6 +13,9 @@ tags:
   - "二阶感知机"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Projection-Free Algorithm for Contextual Recommendation with Logarithmic Regret and Robustness
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=uGztbZRzrg](https://openreview.net/forum?id=uGztbZRzrg)  
 **论文**: [https://arxiv.org/abs/2603.20826](https://arxiv.org/abs/2603.20826)  
 **领域**: 推荐系统  
-**关键词**: 上下文推荐, 在线逆线性优化, 无投影算法, 对数遗憾界, 二阶感知机
+**关键词**: 上下文推荐, 在线逆线性优化, 无投影算法, 对数遗憾界, 二阶感知机  
+**网页版**: [https://papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/](https://papernotes.org/NeurIPS2026/recommender/simple_projection-free_algorithm_for_contextual_recommendation_with_logarithmic_/)  
 
 ## 一句话总结
 针对隐式反馈下的上下文推荐（在线逆线性优化）问题，本文提出利用推荐决策的正缩放不变性（非良规性）消除传统在线牛顿步必须的马氏距离投影，构造出每轮仅需 $O(d^2)$ 时间、具备 $O(d \log T)$ 对数遗憾界且天然抵抗次优动作反馈的无投影二阶算法 CoRectron。

@@ -13,13 +13,17 @@ tags:
   - "URDF条件引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.12122](https://arxiv.org/abs/2608.12122)  
 **OpenReview**: [https://openreview.net/forum?id=rd5iXeQ5SH](https://openreview.net/forum?id=rd5iXeQ5SH)  
 **领域**: 图像生成  
-**关键词**: 图像编辑, 灵巧手操作, 具身智能, 基准评测, URDF条件引导
+**关键词**: 图像编辑, 灵巧手操作, 具身智能, 基准评测, URDF条件引导  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/](https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/)  
 
 ## 一句话总结
 针对第一人称人手操作向灵巧手机器人视觉迁移中存在的具身表征鸿沟与物理交互破损问题，本文构建了首个支持 26 种 URDF 机器人配置、包含 2 亿编辑实例的大规模具身感知图像编辑基准 HandEdit，并提出了融合多维度具身保真度与几何接触一致性的评测体系。

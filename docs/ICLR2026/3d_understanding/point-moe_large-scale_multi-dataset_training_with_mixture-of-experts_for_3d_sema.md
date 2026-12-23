@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-MoE: Large-Scale Multi-Dataset Training with Mixture-of-Experts for 3D Semantic Segmentation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=35HahPHrFG](https://openreview.net/forum?id=35HahPHrFG)  
 **项目页**: [https://point-moe.cs.virginia.edu/](https://point-moe.cs.virginia.edu/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 点云语义分割, 混合专家, 多数据集联合训练, 零样本泛化, Point Transformer
+**关键词**: 点云语义分割, 混合专家, 多数据集联合训练, 零样本泛化, Point Transformer  
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/](https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/)  
 
 ## 一句话总结
 把稀疏激活的 Mixture-of-Experts（MoE）模块嵌进 Point Transformer V3（PTv3）的注意力输出投影层，让一个统一模型在不依赖任何「数据集标签」的情况下联合训练室内外多种异构点云数据集，靠路由器自发地让 token 选择专家，在 7 个数据集（含零样本）上的语义分割 mIoU 超过需要数据集标签的 PPT，同时推理 FLOPs 反而省 30.9%。

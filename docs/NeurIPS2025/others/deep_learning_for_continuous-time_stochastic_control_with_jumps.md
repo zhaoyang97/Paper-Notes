@@ -12,13 +12,17 @@ tags:
   - "Actor-Critic"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning for Continuous-Time Stochastic Control with Jumps
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15602](https://arxiv.org/abs/2505.15602)  
 **代码**: [GitHub](https://github.com/jdupret97/Deep-Learning-for-CT-Stochastic-Control-with-Jumps)  
 **领域**: 其他  
-**关键词**: 随机控制, 跳跃扩散, HJB方程, 深度学习, Actor-Critic
+**关键词**: 随机控制, 跳跃扩散, HJB方程, 深度学习, Actor-Critic  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/](https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/)  
 
 ## 一句话总结
 

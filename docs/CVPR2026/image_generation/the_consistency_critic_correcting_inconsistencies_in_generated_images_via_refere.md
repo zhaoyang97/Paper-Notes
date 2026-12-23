@@ -13,13 +13,17 @@ tags:
   - "Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Consistency Critic: Correcting Inconsistencies in Generated Images via Reference-Guided Attentive Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_The_Consistency_Critic_Correcting_Inconsistencies_in_Generated_Images_via_Reference-Guided_CVPR_2026_paper.html)  
 **代码**: https://ouyangziheng.github.io/ImageCritic-Page/  
 **领域**: 图像生成 / 扩散模型  
-**关键词**: 参考引导编辑, 一致性修正, 注意力对齐, 细节编码器, Agent
+**关键词**: 参考引导编辑, 一致性修正, 注意力对齐, 细节编码器, Agent  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/](https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/)  
 
 ## 一句话总结
 ImageCritic 把"修复定制化生成图里的细节不一致"做成一个参考引导的后编辑任务：先用 VLM 筛选 + Flux-Fill 主动退化构造出 10k 参考-退化-目标三元组数据，再在 Flux Kontext 上引入注意力对齐损失和细节编码器，让模型精准定位并对齐文字、logo 等小细节，并用一套 Agent 链实现一键自动化多轮修正。

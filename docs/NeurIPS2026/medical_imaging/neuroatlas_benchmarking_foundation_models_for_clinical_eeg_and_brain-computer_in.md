@@ -13,12 +13,16 @@ tags:
   - "脑机接口"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14698](https://arxiv.org/abs/2605.14698)  
 **领域**: 医学图像  
-**关键词**: 脑电大模型、基准评测、癫痫检测、睡眠分期、脑机接口
+**关键词**: 脑电大模型、基准评测、癫痫检测、睡眠分期、脑机接口  
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/](https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/)  
 
 ## 一句话总结
 NeuroAtlas 构建了涵盖 42 个数据集与约 26 万小时脑电记录的临床 EEG 与脑机接口综合基准，在统一冻结特征线性探测框架下评测 20 种代表性模型，揭示出脑电专用大模型相较通用时序大模型优势微弱、受非神经伪影严重干扰以及常规机器学习指标与临床真实效用脱节等核心瓶颈。

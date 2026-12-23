@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEMPLE: Incentivizing Temporal Understanding of Video LLMs via Progressive Pre-SFT Alignment
 
 **会议**: AAAI 2026  
 **arXiv**: [2503.16929](https://arxiv.org/abs/2503.16929)  
 **代码**: [GitHub](https://github.com/lscpku/TEMPLE)  
 **领域**: LLM/NLP  
-**关键词**: Video LLM, 时间理解, DPO, 偏好学习, 课程学习
+**关键词**: Video LLM, 时间理解, DPO, 偏好学习, 课程学习  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/](https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/)  
 
 ## 一句话总结
 提出 TEMPLE，通过自动化的视频时间偏好数据生成管线（视频筛选→时间扰动→对比响应）和创新的 Progressive Pre-SFT Alignment 策略（课程学习 + DPO 先于 SFT），用少量自生成 DPO 数据显著提升 Video LLM 的时间推理能力，在 VideoMME、MLVU、Vinoground 等多个基准上一致改进。

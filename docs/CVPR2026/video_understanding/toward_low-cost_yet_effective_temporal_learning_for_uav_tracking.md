@@ -13,13 +13,17 @@ tags:
   - "PPF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Low-Cost yet Effective Temporal Learning for UAV Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Toward_Low-Cost_yet_Effective_Temporal_Learning_for_UAV_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/GXNU-ZhongLab/LETrack （有）  
 **领域**: 视频理解 / 单目标跟踪  
-**关键词**: 无人机跟踪、时序建模、token 传播、效率评价、PPF
+**关键词**: 无人机跟踪、时序建模、token 传播、效率评价、PPF  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/](https://papernotes.org/CVPR2026/video_understanding/toward_low-cost_yet_effective_temporal_learning_for_uav_tracking/)  
 
 ## 一句话总结
 针对无人机（UAV）单目标跟踪，本文先提出一个把「精度提升」和「算力开销」绑在一起看的评价指标 PPF（每 FLOP 精度增益），用它揭示现有时序模块"性价比"普遍很低，再据此设计了一个只靠传播/合并少量代表性外观 token 的轻量时序模块 LETL，把它塞进单流框架做出 LETrack，在六个航拍数据集上拿到 SOTA 的同时几乎不增加算力。

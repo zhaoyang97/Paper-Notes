@@ -13,13 +13,17 @@ tags:
   - "专家可调控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.23159](https://arxiv.org/abs/2509.23159)  
 **代码**: [有](https://github.com/SKURA502/ProtoTS)  
 **领域**: 图像复原  
-**关键词**: 可解释预测, 层级原型, 外生变量, 多通道嵌入, 专家可调控
+**关键词**: 可解释预测, 层级原型, 外生变量, 多通道嵌入, 专家可调控  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/](https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "指令层级"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Injection as Role Confusion
 
 **会议**: ICML 2026  
 **arXiv**: [2603.12277](https://arxiv.org/abs/2603.12277)  
 **代码**: https://role-confusion.github.io  
 **领域**: LLM安全 / 机制可解释性  
-**关键词**: 提示注入, 角色感知, CoT 伪造, 线性探针, 指令层级
+**关键词**: 提示注入, 角色感知, CoT 伪造, 线性探针, 指令层级  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/](https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/)  
 
 ## 一句话总结
 本文把"提示注入"的根因归结为 LLM 在潜空间里**用风格而非标签来识别"谁在说话"**的角色混淆现象，提出"角色探针"来量化这种混淆，并设计 CoT Forgery（思维链伪造）攻击，在六个前沿模型上将原本接近 0% 的攻击成功率拉到 60% 以上，同时证明探针测得的"角色混淆度"在模型生成第一个 token 之前就能预测攻击是否会成功。

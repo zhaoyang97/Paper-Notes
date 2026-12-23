@@ -13,13 +13,17 @@ tags:
   - "用户画像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/recommender/reclm_recommendation_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/reclm_recommendation_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecLM: Recommendation Instruction Tuning
 
 **会议**: ACL 2025  
 **arXiv**: [2412.19302](https://arxiv.org/abs/2412.19302)  
 **代码**: [https://github.com/HKUDS/RecLM](https://github.com/HKUDS/RecLM)  
 **领域**: 推荐系统 / LLM  
-**关键词**: 推荐系统, 指令微调, 协同过滤, 冷启动, 强化学习, 用户画像
+**关键词**: 推荐系统, 指令微调, 协同过滤, 冷启动, 强化学习, 用户画像  
+**网页版**: [https://papernotes.org/ACL2025/recommender/reclm_recommendation_instruction_tuning/](https://papernotes.org/ACL2025/recommender/reclm_recommendation_instruction_tuning/)  
 
 ## 一句话总结
 提出 RecLM，一个模型无关的推荐指令微调框架，通过两轮对话式指令微调将协同过滤信号注入 LLM 生成的用户/商品画像，再用 RLHF（PPO）精炼画像质量，在 MIND/Netflix/工业数据集上作为即插即用组件为 BiasMF/NCF/LightGCN/SGL/SimGCL 一致带来提升，尤其在冷启动场景效果显著。

@@ -12,11 +12,15 @@ tags:
   - "ISP流水线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot Detection of AI-Generated Image via RAW-RGB Alignment
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.html)  
-**关键词**: AI生成图像检测, 图像取证, 零样本, RAW信号, ISP流水线
+**关键词**: AI生成图像检测, 图像取证, 零样本, RAW信号, ISP流水线  
+**网页版**: [https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/](https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/)  
 
 ## 一句话总结
 作者重新定义「合成图像」为没有物理世界来源、直接在数字空间生成的图像，并提出只用真实 RAW–RGB 数据对自监督学习一种叫 alignment trace 的取证特征——它刻画「这张 RGB 能不能反推出一个合法 RAW 来源」，从而在不接触任何生成模型先验的情况下达到零样本 SOTA（聚类 NMI 0.964、相似度 AUC 0.925）。

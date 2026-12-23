@@ -14,6 +14,9 @@ tags:
   - "K-FAC"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDEAL: Data Equilibrium Adaptation for Multi-Capability Language Model Alignment
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ming-bot/IDEAL](https://github.com/ming-bot/IDEAL)  
 **领域**: LLM 对齐 / SFT 数据配比  
 **关键词**: 数据混合, 监督微调, 多能力对齐, 影响函数, 双层优化, K-FAC  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/](https://papernotes.org/ICLR2026/llm_alignment/ideal_data_equilibrium_adaptation_for_multi-capability_language_model_alignment/)  
 
 ## 一句话总结
 IDEAL 把"SFT 各领域数据该配多少量"建模成一个双层优化问题，用二阶（Hessian）梯度信息算出每个领域数据应该上采样还是下采样，迭代两轮就能让数学/代码/推理/指令跟随四项能力整体均衡提升约 7%。

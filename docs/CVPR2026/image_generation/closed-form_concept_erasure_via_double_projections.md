@@ -13,6 +13,9 @@ tags:
   - "模型编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-Form Concept Erasure via Double Projections
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（论文摘要给出链接）  
 **领域**: 图像生成 / 扩散模型 / AI安全  
 **关键词**: 概念擦除, 扩散模型, 闭式解, 零空间投影, 模型编辑  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/](https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/)  
 
 ## 一句话总结
 本文提出 Double Projections（DP），把扩散/流匹配模型的「概念擦除」改写成两步闭式投影——先把目标概念投影到「安全子空间」得到代理向量，再把权重更新约束在保留概念的左零空间里——从而在秒级、免训练的前提下既擦干净目标概念，又几乎不损伤无关概念。

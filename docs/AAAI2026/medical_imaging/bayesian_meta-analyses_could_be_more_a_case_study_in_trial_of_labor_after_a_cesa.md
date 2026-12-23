@@ -14,6 +14,9 @@ tags:
   - "hierarchical Bayesian model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Meta-Analyses Could Be More: A Case Study in Trial of Labor After a Cesarean-section Outcomes and Complications
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未开源  
 **领域**: 医学图像  
 **关键词**: Bayesian meta-analysis, hidden confounders, probabilistic programming, TOLAC, Bishop score, hierarchical Bayesian model  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/](https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/)  
 
 ## 一句话总结
 

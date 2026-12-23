@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06072](https://arxiv.org/abs/2506.06072)  
 **代码**: [https://intuitive-robots.github.io/beast_website/](https://intuitive-robots.github.io/beast_website/)  
 **领域**: 模仿学习 / 机器人  
-**关键词**: 动作Tokenizer, B样条, 并行解码, 平滑轨迹, 高效推理
+**关键词**: 动作Tokenizer, B样条, 并行解码, 平滑轨迹, 高效推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/](https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/)  
 
 ## 一句话总结
 BEAST 用 B 样条曲线参数化动作序列——通过岭回归估计控制点并均匀量化为固定长度 token，实现 20× token 压缩（100 步→5 token）、数学保证的动作块间 $C^0$ 连续过渡，在 LIBERO-Long 上成功率排名第 1（86.4%），推理吞吐量 617 Hz（比 π₀ 快 2.14×、比 OpenVLA 快 101×）。

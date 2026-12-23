@@ -13,6 +13,9 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education
 
 **会议**: ICML 2026 Spotlight  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Zhitao-He/ClinTutor-R1  
 **领域**: 医疗NLP  
 **关键词**: 临床教育, 一对多对齐, 苏格拉底式教学, 多智能体模拟, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/](https://papernotes.org/ICML2026/medical_nlp/clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/)  
 
 ## 一句话总结
 

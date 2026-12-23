@@ -13,13 +13,17 @@ tags:
   - "有效秩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Connections Harm Generative Representation Learning
 
 **会议**: CVPR2026  
 **arXiv**: [2404.10947](https://arxiv.org/abs/2404.10947)  
 **代码**: https://github.com/xiao7199/decayed_Identity_shortcuts  
 **领域**: 自监督 / 表示学习 / 扩散模型  
-**关键词**: 残差连接, 衰减恒等捷径, 掩码自编码器, 特征抽象, 有效秩
+**关键词**: 残差连接, 衰减恒等捷径, 掩码自编码器, 特征抽象, 有效秩  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/](https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/)  
 
 ## 一句话总结
 作者发现残差连接里那条"恒等捷径"会把浅层的高频细节直接灌进深层、压制语义抽象，于是提出**随层深单调衰减恒等捷径权重**这一行架构改动（只多一个超参 $\alpha_{\min}$、零额外参数），把 MAE 在 ImageNet-1K 上的 KNN 精度从 27.4% 拉到 63.9%、线性探测从 67.8% 提到 72.7%，同时改善扩散模型的生成质量。

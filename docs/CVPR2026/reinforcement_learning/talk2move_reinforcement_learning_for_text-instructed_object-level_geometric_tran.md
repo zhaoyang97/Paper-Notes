@@ -13,13 +13,17 @@ tags:
   - "早退采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/talk2move_reinforcement_learning_for_text-instructed_object-level_geometric_tran/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/talk2move_reinforcement_learning_for_text-instructed_object-level_geometric_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talk2Move: Reinforcement Learning for Text-Instructed Object-Level Geometric Transformation in Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Talk2Move_Reinforcement_Learning_for_Text-Instructed_Object-Level_Geometric_Transformation_in_Scenes_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 强化学习 / 扩散模型 / 图像编辑  
-**关键词**: 文本引导编辑、几何变换、Flow-GRPO、空间奖励、早退采样
+**关键词**: 文本引导编辑、几何变换、Flow-GRPO、空间奖励、早退采样  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/talk2move_reinforcement_learning_for_text-instructed_object-level_geometric_tran/](https://papernotes.org/CVPR2026/reinforcement_learning/talk2move_reinforcement_learning_for_text-instructed_object-level_geometric_tran/)  
 
 ## 一句话总结
 Talk2Move 把"按文字指令平移/旋转/缩放场景中某个物体"建模成一个 RL 问题，用 Flow-GRPO 在扩散轨迹上做带空间奖励的探索，免去成对监督数据，并通过早退步采样把训练加速 2×，在空间精度和场景一致性上显著超过 GPT-Image-1、Flux-Kontext、QwenImageEdit 等编辑模型。

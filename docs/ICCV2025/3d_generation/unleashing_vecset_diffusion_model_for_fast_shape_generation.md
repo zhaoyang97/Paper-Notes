@@ -7,6 +7,9 @@ tags:
   - "3D生成与编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Vecset Diffusion Model for Fast Shape Generation (FlashVDM)
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [GitHub](https://github.com/Tencent/FlashVDM)
 - **领域**: 3D视觉
 - **关键词**: 3D形状生成, VDM加速, 一致性蒸馏, VAE解码器加速, 层次体素解码, Hunyuan3D
+- **网页版**: [https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/](https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/)
 
 ## 一句话总结
 FlashVDM 提出系统性框架加速 Vecset Diffusion Model（VDM）的 DiT 采样和 VAE 解码：通过渐进式流蒸馏将扩散步骤降至 5 步，通过自适应 KV 选择 + 层次体素解码 + 高效解码器将 VAE 解码加速 45×，整体实现 32× 加速至 1 秒内生成高质量 3D 形状。

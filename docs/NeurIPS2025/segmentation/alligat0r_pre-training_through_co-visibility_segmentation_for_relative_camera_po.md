@@ -13,13 +13,17 @@ tags:
   - "ViT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alligat0R: Pre-Training through Covisibility Segmentation for Relative Camera Pose Regression
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.07561](https://arxiv.org/abs/2503.07561)  
 **代码**: [https://github.com/thibautloiseau/alligat0r](https://github.com/thibautloiseau/alligat0r)  
 **领域**: 图像分割  
-**关键词**: 共视性分割, 预训练, 相对位姿回归, CroCo, ViT
+**关键词**: 共视性分割, 预训练, 相对位姿回归, CroCo, ViT  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/](https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/)  
 
 ## 一句话总结
 用共视性分割（covisibility segmentation）替代 CroCo 的跨视图补全作为双目视觉预训练任务，对每个像素预测"共视/遮挡/视野外"三类标签，在低重叠场景下显著超越 CroCo，RUBIK 基准总体成功率 60.3% 排第一。

@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Discriminative Joint Encoders for Large Scale Vision-Language Re-ranking
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.06820](https://arxiv.org/abs/2510.06820)  
 **代码**: [GitHub](https://github.com/gitanony04-lab/Simple-Efficient-Fusion)  
 **领域**: 信息检索  
-**关键词**: 视觉语言检索, 联合编码器, 重排序, Token压缩, 高效推理
+**关键词**: 视觉语言检索, 联合编码器, 重排序, Token压缩, 高效推理  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/](https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/)  
 
 ## 一句话总结
 提出EDJE（高效判别式联合编码器），通过将视觉特征提取离线化并用轻量级注意力适配器压缩视觉Token，实现50k图文对/秒的高吞吐推理，同时在Flickr（零样本）和COCO（微调）检索上匹配现有联合编码器的性能，每张图仅需49kB存储。

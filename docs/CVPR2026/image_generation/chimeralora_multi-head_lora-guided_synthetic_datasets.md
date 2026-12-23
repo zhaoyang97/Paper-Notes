@@ -13,6 +13,9 @@ tags:
   - "长尾分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChimeraLoRA: Multi-Head LoRA-Guided Synthetic Datasets
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://cskhy16.github.io/chimeralora （项目页）  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 合成数据集, 多头LoRA, 扩散模型微调, 少样本, 长尾分类  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/](https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/)  
 
 ## 一句话总结
 针对少样本/长尾场景缺数据的问题，ChimeraLoRA 把扩散模型的 LoRA 拆成「类共享的 A 编码类先验 + 每张图独占的 B 头编码实例细节」，再用 Dirichlet 权重把多个 B 头混合生成图像，同时用 Grounded-SAM 框约束裁剪保住目标物体，合成出的训练集既多样又细节丰富，9 个数据集下游分类平均比 SOTA 高 2.1 个点。

@@ -13,13 +13,17 @@ tags:
   - "SAM适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegAnyPET: Universal Promptable Segmentation from Positron Emission Tomography Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2502.14351](https://arxiv.org/abs/2502.14351)  
 **代码**: [https://github.com/](https://github.com/) (项目页面将公开)  
 **领域**: 医学图像  
-**关键词**: PET分割, 基础模型, 3D分割, 噪声标注学习, SAM适配
+**关键词**: PET分割, 基础模型, 3D分割, 噪声标注学习, SAM适配  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/](https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/)  
 
 ## 一句话总结
 本文构建了迄今最大的PET分割数据集PETS-5k（5731例3D全身PET图像，超130万张2D切片），并提出SegAnyPET——首个针对PET影像的3D可提示分割基础模型，通过跨提示置信学习（CPCL）策略处理标注质量不一致问题，在已见和未见目标上均大幅超越现有基础模型和任务专用模型。

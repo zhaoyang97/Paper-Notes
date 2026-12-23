@@ -13,12 +13,16 @@ tags:
   - "维度依赖下界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Convergence Analysis of DDPM for General Distributions
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.27562](https://arxiv.org/abs/2510.27562)  
 **领域**: 图像生成  
-**关键词**: 扩散模型, DDPM, 采样收敛速度, 非均匀Lipschitz条件, 维度依赖下界
+**关键词**: 扩散模型, DDPM, 采样收敛速度, 非均匀Lipschitz条件, 维度依赖下界  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/](https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/)  
 
 ## 一句话总结
 本文针对一般数据分布建立了DDPM采样器的细粒度收敛性理论，在松弛的非均匀Lipschitz光滑性条件下证明了TV距离收敛速度为 $\widetilde{O}(\frac{\sqrt{d}\min\{L,\sqrt{d}\}}{T})$（当 $L \le \mathrm{poly}(\log(dT))$ 时达到最优的 $\widetilde{O}(\frac{\sqrt{d}}{T})$），首次在理论上证明DDPM享有与确定性DDIM相同的 $\sqrt{d}$ 维度依赖，并建立了紧匹配的理论下界。

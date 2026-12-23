@@ -13,13 +13,17 @@ tags:
   - "空间 token"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formalizing the Binding Problem
 
 **会议**: ICML 2026  
 **arXiv**: [2606.03976](https://arxiv.org/abs/2606.03976)  
 **代码**: https://github.com/KordingLab/formalizing-the-binding-problem  
 **领域**: 可解释性 / 表示分析 / 视觉Transformer  
-**关键词**: 绑定问题、信息论探针、ViT表示、[CLS] token、空间 token
+**关键词**: 绑定问题、信息论探针、ViT表示、[CLS] token、空间 token  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/](https://papernotes.org/ICML2026/interpretability/formalizing_the_binding_problem/)  
 
 ## 一句话总结
 本文把"神经网络的绑定问题"形式化为表示 $Z$ 中关于对象码 $O$ 的互信息 $I(O;Z)$，并设计自回归概率探针在 DINOv2 / CLIP 等 ViT 上度量绑定信息，发现 `[CLS]` 只编码 <50% 的绑定信息且结构近似二次型，而对全套空间 token 加注意力探针能恢复 ~92% 的绑定信息。

@@ -12,13 +12,17 @@ tags:
   - "manosphere"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inducing Lexicons of In-Group Language with Socio-Temporal Context
 
 **会议**: ACL 2025  
 **arXiv**: [2409.19257](https://arxiv.org/abs/2409.19257)  
 **代码**: [GitHub](https://github.com/unimelb-nlp/listn)  
 **领域**: 其他  
-**关键词**: 词汇归纳, 群体内语言, 动态嵌入, 社会时序建模, manosphere
+**关键词**: 词汇归纳, 群体内语言, 动态嵌入, 社会时序建模, manosphere  
+**网页版**: [https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/](https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "自适应计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proof-of-Perception: Certified Tool-Using Multimodal Reasoning with Compositional Conformal Guarantees
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.00324](https://arxiv.org/abs/2603.00324)  
 **代码**: [https://github.com/AryaFayyazi/PoP](https://github.com/AryaFayyazi/PoP)  
 **领域**: 多模态推理 / 可靠AI  
-**关键词**: 保形预测, 工具使用, 多模态推理, 不确定性量化, 自适应计算
+**关键词**: 保形预测, 工具使用, 多模态推理, 不确定性量化, 自适应计算  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/)  
 
 ## 一句话总结
 提出 Proof-of-Perception (PoP)，将多模态推理建模为可执行的有向无环图(DAG)，每个感知/逻辑节点输出带有保形预测证书的集合值（提供逐步可靠性保证），并用轻量控制器基于这些证书在计算预算内自适应分配算力，在文档、图表和多图QA基准上超越CoT、ReAct和PoT基线。

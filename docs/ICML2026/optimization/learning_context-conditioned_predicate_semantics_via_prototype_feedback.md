@@ -13,6 +13,9 @@ tags:
   - "谓词消歧"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Context-Conditioned Predicate Semantics via Prototype Feedback
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Namgyu97/AlignG-SGG.pytorch  
 **领域**: 多模态VLM / 场景图生成  
 **关键词**: 场景图生成、关系推理、原型学习、上下文条件化、谓词消歧  
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/](https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/)  
 
 ## 一句话总结
 AlignG 把 PE-Net 的静态谓词原型改造成"图像条件化"的动态原型：先用关系候选给原型做 GRU 增量更新拿到 image-specific prototype，再反向用它去 recalibrate 关系特征，并把对齐损失锚定在静态全局原型上以防漂移，在 VG-150 / GQA-200 的 SGDet 设置上 F@100 分别涨 1.4 / 2.7。

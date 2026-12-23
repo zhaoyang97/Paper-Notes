@@ -14,12 +14,16 @@ tags:
   - "多轮对话推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration
 
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1338/)  
 **领域**: LLM 推理  
-**关键词**: 交互式推理, 专家在环修正, 上下文污染, 局部编辑, 多轮对话推理
+**关键词**: 交互式推理, 专家在环修正, 上下文污染, 局部编辑, 多轮对话推理  
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/](https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/)  
 
 ## 一句话总结
 针对传统多轮对话反馈中错误历史累积导致模型无法稳定吸收修正的问题，本文提出 In-Place Feedback 交互范式，让专家直接就地编辑模型上一轮输出的错误跨度并修剪下游依赖推理，驱动模型从纠正后的干净状态继续生成，在显著减少输入与生成 token 的同时大幅提升复杂推理修正率与专家满意度。

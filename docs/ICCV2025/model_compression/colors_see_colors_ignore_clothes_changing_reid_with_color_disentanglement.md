@@ -13,13 +13,17 @@ tags:
   - "外观偏差消除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Colors See Colors Ignore: Clothes Changing ReID with Color Disentanglement
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.07230](https://arxiv.org/abs/2507.07230)  
 **代码**: [https://github.com/ppriyank/ICCV-CSCI-Person-ReID](https://github.com/ppriyank/ICCV-CSCI-Person-ReID)  
 **领域**: 行人重识别 / 模型压缩  
-**关键词**: Clothes-Changing ReID, 颜色解耦, 自注意力机制, Vision Transformer, 外观偏差消除
+**关键词**: Clothes-Changing ReID, 颜色解耦, 自注意力机制, Vision Transformer, 外观偏差消除  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/](https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/)  
 
 ## 一句话总结
 

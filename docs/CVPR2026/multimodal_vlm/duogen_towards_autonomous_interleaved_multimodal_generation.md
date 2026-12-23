@@ -13,13 +13,17 @@ tags:
   - "指令微调数据"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoGen: Towards Autonomous Interleaved Multimodal Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_DuoGen_Towards_Autonomous_Interleaved_Multimodal_Generation_CVPR_2026_paper.html)  
 **代码**: https://research.nvidia.com/labs/dir/duogen （项目页，论文称 data & code released）  
 **领域**: 多模态VLM  
-**关键词**: 图文交错生成, 统一多模态模型, 解耦训练, 视频DiT, 指令微调数据
+**关键词**: 图文交错生成, 统一多模态模型, 解耦训练, 视频DiT, 指令微调数据  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/](https://papernotes.org/CVPR2026/multimodal_vlm/duogen_towards_autonomous_interleaved_multimodal_generation/)  
 
 ## 一句话总结
 DuoGen 把一个预训练 MLLM 和一个在视频生成上预训练的 DiT 拼起来，用 `<BOV>` 特殊 token 让 MLLM 自主决定何时画图、用前文所有图像当条件帧让 DiT 续画，配上一套从网页清洗 + 合成造出来的 298k 高质量交错指令数据和两阶段解耦训练，在交错图文生成、文生图、图像编辑三类任务上全面超过开源统一模型。

@@ -13,13 +13,17 @@ tags:
   - "Q-Former"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Former: Unifying Contrastive and Reconstruction Learning for MLLMs
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13851](https://arxiv.org/abs/2407.13851)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 多模态大语言模型, 对比学习, 掩码图像建模, 视觉表征, Q-Former
+**关键词**: 多模态大语言模型, 对比学习, 掩码图像建模, 视觉表征, Q-Former  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/](https://papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)  
 
 ## 一句话总结
 

@@ -13,11 +13,15 @@ tags:
   - "事实验证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Core: Robust Factual Precision with Informative Sub-Claim Identification
 
 **会议**: ACL 2025  
 **领域**: LLM安全  
-**关键词**: 事实精度评估、子声明分解、鲁棒评估、信息性过滤、事实验证
+**关键词**: 事实精度评估、子声明分解、鲁棒评估、信息性过滤、事实验证  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/](https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/)  
 
 ## 一句话总结
 本文提出 Core 框架，通过识别和过滤信息性子声明（informative sub-claims）来实现鲁棒的事实精度（factual precision）评估，解决了现有方法因无信息声明的稀释效应而导致评估不准确的问题。

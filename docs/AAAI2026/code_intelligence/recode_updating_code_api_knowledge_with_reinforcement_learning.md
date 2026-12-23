@@ -13,13 +13,17 @@ tags:
   - "版本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCode: Updating Code API Knowledge with Reinforcement Learning
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.20495](https://arxiv.org/abs/2506.20495)  
 **代码**: [https://github.com/zjunlp/ReCode](https://github.com/zjunlp/ReCode)  
 **领域**: 代码智能  
-**关键词**: 代码生成, API更新, 强化学习, GRPO, 版本迁移
+**关键词**: 代码生成, API更新, 强化学习, GRPO, 版本迁移  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/](https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/)  
 
 ## 一句话总结
 

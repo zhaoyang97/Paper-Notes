@@ -13,13 +13,17 @@ tags:
   - "评估器无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModeX: Evaluator-Free Best-of-N Selection for Open-Ended Generation
 
 **会议**: ACL 2026  
 **arXiv**: [2601.02535](https://arxiv.org/abs/2601.02535)  
 **代码**: https://github.com/deeplearning-wisc/ModeX  
 **领域**: LLM 推理 / 测试时计算 / Best-of-N 选样  
-**关键词**: Best-of-N, Self-consistency, 谱聚类, 模式提取, 评估器无关
+**关键词**: Best-of-N, Self-consistency, 谱聚类, 模式提取, 评估器无关  
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/](https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/)  
 
 ## 一句话总结
 把开放式文本生成的 Best-of-N 选样建模为「在生成文本的相似度图上找模态簇」的问题——用 n-gram Jaccard 构图 + 递归 Fiedler 向量谱聚类 + 中心度选 centroid，不需要任何 reward model / LLM-judge 就把 self-consistency 推广到摘要 / 代码 / 数学等无标准答案的任务。

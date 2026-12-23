@@ -13,6 +13,9 @@ tags:
   - "文本到材质"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FabricGen: Microstructure-Aware Woven Fabric Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未开源  
 **领域**: 扩散模型 / 材质生成  
 **关键词**: 织物材质生成, 微结构, 程序化几何, WeavingLLM, 文本到材质  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/](https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/)  
 
 ## 一句话总结
 FabricGen 把织物材质的生成拆成「宏观纹理」和「微观织造结构」两路——前者用微结构-free 数据微调的扩散模型生成无微结构的 albedo 图，后者用一个 LLM（WeavingLLM）从文本直接设计织造草图与纱线参数、再驱动增强版程序化几何模型合成纱线级微结构，最终融合渲染出比以往方法细节远更丰富、且符合织造规则的逼真织物。

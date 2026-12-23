@@ -13,13 +13,17 @@ tags:
   - "量化感知训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriQDef：扰乱语义与梯度对齐，阻断量化网络中的对抗补丁迁移
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=acQP99PU8y](https://openreview.net/forum?id=acQP99PU8y)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 对抗补丁、量化神经网络、迁移攻击、感知对齐、量化感知训练
+**关键词**: 对抗补丁、量化神经网络、迁移攻击、感知对齐、量化感知训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/](https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/)  
 
 ## 一句话总结
 本文发现对抗补丁能在不同比特宽度的量化网络之间高度迁移，根因是各比特模型在**中间特征**和**输入梯度**上仍保持很强的「感知对齐」；TriQDef 用两个感知失配正则（FDP + GPDP）外加一套比特位课程训练，在训练时主动打散这种跨比特对齐，使未见补丁/未见比特组合下的攻击成功率（ASR）下降 40% 以上，同时几乎不损失干净精度、推理零额外开销。

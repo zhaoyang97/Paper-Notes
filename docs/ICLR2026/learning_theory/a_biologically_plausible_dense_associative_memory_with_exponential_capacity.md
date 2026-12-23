@@ -15,13 +15,17 @@ tags:
   - "生物可信性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Biologically Plausible Dense Associative Memory with Exponential Capacity
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRZOayQL1i](https://openreview.net/forum?id=mRZOayQL1i)  
 **代码**: 待确认  
 **领域**: 学习理论 / 联想记忆 / 计算神经科学  
-**关键词**: 稠密联想记忆, 现代 Hopfield 网络, 指数级容量, 分布式表征, 生物可信性
+**关键词**: 稠密联想记忆, 现代 Hopfield 网络, 指数级容量, 分布式表征, 生物可信性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/](https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/)  
 
 ## 一句话总结
 通过把双层联想记忆里隐层的"赢者通吃"激活换成一个带阈值的阶跃激活，让隐层神经元能同时参与多个记忆（分布式表征），从而把存储容量从"隐层神经元数的线性"提升到"隐层神经元数的指数级"（$2^{N_h}$），并用 MNIST/CIFAR-10 验证了它能存下数万张高度相关的图像、同时保持生物可信性。

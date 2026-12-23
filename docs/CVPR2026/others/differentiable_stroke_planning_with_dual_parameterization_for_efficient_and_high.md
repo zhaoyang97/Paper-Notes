@@ -12,6 +12,9 @@ tags:
   - "非真实感渲染"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Stroke Planning with Dual Parameterization for Efficient and High-Fidelity Painting Creation
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 无  
 **领域**: 图像矢量化 / 笔触绘画渲染  
 **关键词**: 笔触渲染, 双重参数化, 可微渲染, 高斯泼溅初始化, 非真实感渲染  
+**网页版**: [https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/](https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/)  
 
 ## 一句话总结
 把一根笔触同时表示成「离散折线」和「连续贝塞尔曲线」并让二者可微互转，用残差引导的离散搜索负责全局结构、用梯度优化负责像素级精修，再配一个高斯泼溅式的可微折线渲染器并行优化上千笔，从而在比现有方法少 30–50% 笔触、快 30–40% 的前提下把复杂纹理的 PSNR 抬高 4–5 dB。

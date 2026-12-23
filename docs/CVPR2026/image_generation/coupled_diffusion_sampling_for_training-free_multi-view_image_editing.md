@@ -13,13 +13,17 @@ tags:
   - "三维一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Diffusion Sampling for Training-Free Multi-View Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alzayer_Coupled_Diffusion_Sampling_for_Training-Free_Multi-View_Image_Editing_CVPR_2026_paper.html)  
 **代码**: [项目页 coupled-diffusion.github.io](https://coupled-diffusion.github.io)  
 **领域**: 扩散模型 / 图像生成与编辑  
-**关键词**: 多视角编辑, 免训练, 扩散采样, 耦合制导, 三维一致性
+**关键词**: 多视角编辑, 免训练, 扩散采样, 耦合制导, 三维一致性  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/](https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/)  
 
 ## 一句话总结
 针对「2D 编辑模型逐张改图会跨视角不一致、而走 NeRF/3DGS 显式三维又慢又糊」的痛点，本文提出**耦合扩散采样（coupled diffusion sampling）**：让一个现成 2D 编辑模型和一个多视角生成模型在去噪过程中并行各跑一条采样轨迹，再用一个耦合能量项把两条轨迹互相拉近，从而**不训练任何新模型**就得到既满足编辑目标、又跨视角一致的结果，在空间编辑、风格化、重光照三个任务上用户偏好率（80%/47%/46%）大幅领先。

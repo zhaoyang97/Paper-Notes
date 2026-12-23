@@ -13,13 +13,17 @@ tags:
   - "医学图像分割"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangDAug: Langevin Data Augmentation for Multi-Source Domain Generalization in Medical Image Segmentation
 
 **会议**: ICML 2025  
 **arXiv**: [2505.19659](https://arxiv.org/abs/2505.19659)  
 **代码**: [https://github.com/backpropagator/LangDAug](https://github.com/backpropagator/LangDAug)  
 **领域**: Medical Imaging  
-**关键词**: 数据增强, 域泛化, Langevin 动力学, 能量模型, 医学图像分割
+**关键词**: 数据增强, 域泛化, Langevin 动力学, 能量模型, 医学图像分割  
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/](https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/)  
 
 ## 一句话总结
 LangDAug 利用基于对比散度训练的能量模型(EBM)，通过 Langevin 动力学在源域之间遍历生成中间样本，实现医学图像分割的多源域泛化，理论证明其诱导正则化效果并上界 Rademacher 复杂度。

@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Role of Feedback Alignment in Self-Distillation
 
 **会议**: ICML2026  
 **arXiv**: [2606.11173](https://arxiv.org/abs/2606.11173)  
 **代码**: 待确认  
 **领域**: LLM推理 / 自蒸馏  
-**关键词**: 自蒸馏, 反馈对齐, 过程监督, GRPO, 数学推理
+**关键词**: 自蒸馏, 反馈对齐, 过程监督, GRPO, 数学推理  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/](https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/)  
 
 ## 一句话总结
 本文系统研究了「自蒸馏」中上下文（context）的设计问题：在 solver–critic 框架下对比三种反馈形式后发现，与 solver 自身推理轨迹**逐步对齐**的批改式反馈（StepAlignFB）远胜二元奖励（GRPO，+16.11 分）和参考解（RefSol，+5.27 分 Avg@12），因为它只把蒸馏信号集中在 solver 真正出错的 token 上、放过已经正确的步骤，从而隐式实现了过程级监督（PRM 式信号）而无需训练奖励模型。

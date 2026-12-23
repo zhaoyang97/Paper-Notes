@@ -14,6 +14,9 @@ tags:
   - "dLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bringing Stability to Diffusion: Decomposing and Reducing Variance of Training Masked Diffusion Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/Qwen-Applications/StableDLLM](https://github.com/Qwen-Applications/StableDLLM)  
 **领域**: 掩码扩散模型 / 扩散语言模型 / 训练稳定性  
 **关键词**: 掩码扩散模型, 方差分解, 重要性采样, 反相采样, 训练稳定性, dLLM  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/](https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/)  
 
 ## 一句话总结
 本文首次把掩码扩散模型（MDM）的训练方差**系统分解**为「掩码图案噪声 + 掩码率噪声 + 数据噪声」三项，并据此设计了以 P-POTS（帕累托最优 $t$ 采样器）和 MIRROR（互补掩码反相采样）为核心的六种方差缩减方法，把 MDM 的复杂推理准确率提升 7–8%、把多次运行间的波动压到接近自回归模型（ARM）的水平。

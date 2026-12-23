@@ -13,13 +13,17 @@ tags:
   - "红外可见光融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/degradation-robust_fusion_an_efficient_degradation-aware_diffusion_framework_for/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/degradation-robust_fusion_an_efficient_degradation-aware_diffusion_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Robust Fusion: An Efficient Degradation-Aware Diffusion Framework for Multimodal Image Fusion in Arbitrary Degradation Scenarios
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Degradation-Robust_Fusion_An_Efficient_Degradation-Aware_Diffusion_Framework_for_Multimodal_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/YShi-cool/DRFusion  
 **领域**: 图像恢复 / 扩散模型 / 多模态图像融合  
-**关键词**: 退化感知扩散、图像融合、联合观测约束、隐式去噪、红外可见光融合
+**关键词**: 退化感知扩散、图像融合、联合观测约束、隐式去噪、红外可见光融合  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/degradation-robust_fusion_an_efficient_degradation-aware_diffusion_framework_for/](https://papernotes.org/CVPR2026/image_restoration/degradation-robust_fusion_an_efficient_degradation-aware_diffusion_framework_for/)  
 
 ## 一句话总结
 针对真实场景里源图普遍带噪声/模糊/低分辨率的多模态图像融合，本文把扩散模型从"显式预测噪声"改成"直接回归融合图"，并在 DDIM 采样里插入一个把两路退化约束和融合约束写进同一块矩阵的"联合观测校正"步骤，从而在少数几步采样内同时完成复原与融合，在 M3FD 和 Harvard 数据集的多种退化场景下显著超过"先复原再融合"的级联方案。

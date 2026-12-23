@@ -13,13 +13,17 @@ tags:
   - "3D 高斯泼溅"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LuxRemix: Lighting Decomposition and Remixing for Indoor Scenes
 
 **会议**: CVPR 2026  
 **arXiv**: [2601.15283](https://arxiv.org/abs/2601.15283)  
 **代码**: https://luxremix.github.io （项目页，含视频/交互 demo）  
 **领域**: 重建与渲染  
-**关键词**: 室内场景重光照、光照分解、OLAT、多视角一致性、3D 高斯泼溅
+**关键词**: 室内场景重光照、光照分解、OLAT、多视角一致性、3D 高斯泼溅  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/)  
 
 ## 一句话总结
 LuxRemix 用一个生成式单图光照分解模型把室内场景的复杂光照拆成"一次只点一盏灯"（OLAT）的单光源分量，再通过多视角光照协调把分解结果一致地传播到所有视角，最后编码进可重光照的 3D 高斯泼溅表示，让用户能从任意视角实时、独立地开关/调色/调亮每一盏灯。

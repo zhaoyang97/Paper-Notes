@@ -13,13 +13,17 @@ tags:
   - "多样性保持强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mimic Human Cognition, Master Multi-Image Reasoning: A Meta-Action Framework for Enhanced Visual Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Mimic_Human_Cognition_Master_Multi-Image_Reasoning_A_Meta-Action_Framework_for_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 多图推理 / 强化学习  
-**关键词**: 多图推理, 元动作, 认知框架, 树采样冷启动, 多样性保持强化学习
+**关键词**: 多图推理, 元动作, 认知框架, 树采样冷启动, 多样性保持强化学习  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/](https://papernotes.org/CVPR2026/vlm_reasoning/mimic_human_cognition_master_multi-image_reasoning_a_meta-action_framework_for_e/)  
 
 ## 一句话总结
 针对多模态大模型（MLLM）在多图推理上明显掉点的问题，本文模仿人类认知，把多图推理拆成 Global / Focus / Hint / Think / Answer 五个结构化"元动作"（CINEMA 框架），用"检索式树采样"造两条高质量轨迹做冷启动、再用"多样性保持 + 退火 DAPO"两阶段强化学习防熵塌缩，让 7B 模型在 MUIR、MV-Math 等多图基准上反超 GPT-4o，并在视频与单图任务上同样涨点。

@@ -13,13 +13,17 @@ tags:
   - "少样本学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProAPO: Progressively Automatic Prompt Optimization for Visual Classification
 
 **会议**: CVPR 2025  
 **arXiv**: [2502.19844](https://arxiv.org/abs/2502.19844)  
 **代码**: 有  
 **领域**: AIGC检测  
-**关键词**: 视觉语言模型, 提示优化, 进化算法, 细粒度分类, 少样本学习
+**关键词**: 视觉语言模型, 提示优化, 进化算法, 细粒度分类, 少样本学习  
+**网页版**: [https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/](https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/)  
 
 ## 一句话总结
 提出 ProAPO，一种基于进化算法的渐进式自动提示优化方法，在仅需 one-shot 监督且无需人工参与的条件下，从任务级模板逐步优化到类别级描述，解决 LLM 生成描述中的幻觉和缺乏区分度问题，在 13 个数据集上超越现有文本提示方法。

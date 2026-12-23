@@ -13,13 +13,17 @@ tags:
   - "Manipulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchically Structured Neural Bones for Reconstructing Animatable Objects from Casual Videos
 
 **会议**: ECCV2024  
 **arXiv**: [2408.00351](https://arxiv.org/abs/2408.00351)  
 **代码**: [subin6/HSNB](https://github.com/subin6/HSNB)  
 **领域**: 机器人  
-**关键词**: Animatable 3D Reconstruction, Neural Bones, Hierarchical Deformation, NeRF, Manipulation
+**关键词**: Animatable 3D Reconstruction, Neural Bones, Hierarchical Deformation, NeRF, Manipulation  
+**网页版**: [https://papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/](https://papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)  
 
 ## 一句话总结
 

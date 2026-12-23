@@ -13,6 +13,9 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsID-Gen: View-Consistent and Identity-Preserving Image-to-Video Generation
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://myangwu.github.io/ConsID-Gen （项目页）  
 **领域**: 图像到视频生成 / 扩散模型  
 **关键词**: 图像到视频生成, 身份保持, 多视图一致性, 几何编码, 扩散Transformer  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/)  
 
 ## 一句话总结
 针对图像到视频（I2V）生成中刚性物体在视角变化下出现的外观漂移与几何畸变，ConsID-Gen 从数据与模型两端入手：构建大规模物体中心数据集 ConsIDVid 与多视图一致性评测 ConsIDVid-Bench，并提出一个"视图辅助"框架——给首帧补两张未标定辅助视图、用 2D 语义 + VGGT 几何双流编码、在扩散前把视觉与文本预对齐，从而在身份保真度和几何稳定性上超过 Wan2.1/Wan2.2/HunyuanVideo。

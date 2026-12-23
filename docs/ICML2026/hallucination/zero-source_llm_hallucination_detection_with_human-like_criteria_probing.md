@@ -12,13 +12,17 @@ tags:
   - "弱监督对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-source LLM Hallucination Detection with Human-like Criteria Probing
 
 **会议**: ICML2026  
 **arXiv**: [2606.12900](https://arxiv.org/abs/2606.12900)  
 **代码**: https://github.com/TRISKEL10N/HCPD  
 **领域**: 幻觉检测 / LLM安全  
-**关键词**: 幻觉检测, 零源约束, 多准则探针, GRPO, 弱监督对齐
+**关键词**: 幻觉检测, 零源约束, 多准则探针, GRPO, 弱监督对齐  
+**网页版**: [https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/](https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/)  
 
 ## 一句话总结
 HCPD 把"零源（zero-source，只看问答文本对、拿不到模型内部状态也没外部知识库）幻觉检测"做成"模仿人类评审"的多准则探针——让一个 LLM agent 针对每个问答对自适应生成一组可解释评判准则、赋权、逐准则打分再加权汇总成可信度分；用语义一致性的弱监督 + GRPO 训练这个 agent，推理时多次采样取平均，在 4 个 QA 数据集、多个目标模型上 AUROC 大幅超过现有方法。

@@ -13,6 +13,9 @@ tags:
   - "群体动力学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performative Privacy: When Differential Privacy Maximizes Utility
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=OBaXUJDxsu](https://openreview.net/forum?id=OBaXUJDxsu)  
 **代码**: [https://anonymous.4open.science/r/performative-privacy-70F1/](https://anonymous.4open.science/r/performative-privacy-70F1/)  
 **领域**: 优化/理论  
-**关键词**: 表演性隐私, 差分隐私, 成员推理攻击, 长期效用优化, 群体动力学
+**关键词**: 表演性隐私, 差分隐私, 成员推理攻击, 长期效用优化, 群体动力学  
+**网页版**: [https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/](https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/)  
 
 ## 一句话总结
 本文提出「表演性隐私」框架，将数据泄露引发的用户流失与新用户招募建模为重复部署中的动态反馈回路，并在伯努利均值估计、高维高斯均值估计与差分隐私岭回归三类任务中证明：当隐私反馈足够强时，有限的差分隐私预算反而能最大化长期统计效用。

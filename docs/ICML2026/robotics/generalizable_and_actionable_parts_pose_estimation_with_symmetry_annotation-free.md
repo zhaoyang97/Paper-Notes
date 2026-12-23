@@ -13,13 +13,17 @@ tags:
   - "机器人操控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFAG: 无对称性标注的可泛化可操作部件位姿估计
 
 **会议**: ICML 2026  
 **arXiv**: [2605.17033](https://arxiv.org/abs/2605.17033)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 / 6D位姿估计  
-**关键词**: GAParts, 6D 位姿, 对称性自监督, 四元数细化, 机器人操控
+**关键词**: GAParts, 6D 位姿, 对称性自监督, 四元数细化, 机器人操控  
+**网页版**: [https://papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/](https://papernotes.org/ICML2026/robotics/generalizable_and_actionable_parts_pose_estimation_with_symmetry_annotation-free/)  
 
 ## 一句话总结
 SAFAG 把 GAPart 6D 位姿估计拆成"候选四元数生成 + 切空间精修"的两阶段框架，并用自适应概率分布在 $x,y,z$ 三轴上隐式学习对称轴/面，从而在完全没有对称性标注的情况下，把跨类别可操作部件的旋转误差从 5.51° 压到 3.23°。

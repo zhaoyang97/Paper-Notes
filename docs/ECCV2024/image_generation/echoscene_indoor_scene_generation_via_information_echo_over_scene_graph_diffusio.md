@@ -13,13 +13,17 @@ tags:
   - "可控生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoScene: Indoor Scene Generation via Information Echo over Scene Graph Diffusion
 
 **会议**: ECCV 2024  
 **arXiv**: [2405.00915](https://arxiv.org/abs/2405.00915)  
 **代码**: [GitHub](https://github.com/ymxlzgy/echoscene)  
 **领域**: 图像生成  
-**关键词**: 3D 室内场景生成, 场景图扩散, 信息回声, 双分支扩散模型, 可控生成
+**关键词**: 3D 室内场景生成, 场景图扩散, 信息回声, 双分支扩散模型, 可控生成  
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)  
 
 ## 一句话总结
 

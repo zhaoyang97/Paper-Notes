@@ -13,6 +13,9 @@ tags:
   - "逆图形学奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: https://huggingface.co/collections/nllg/tikzilla  
 **领域**: 代码生成 / 科学图形生成  
 **关键词**: Text-to-TikZ, 代码生成, 科学图形, 强化学习, 逆图形学奖励  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/](https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/)  
 
 ## 一句话总结
 TikZilla 通过构建 200 万级高质量 TikZ 数据集 DaTikZ-V4，并在 SFT 后用基于逆图形学图像编码器的 GRPO 奖励继续训练小型 Qwen 模型，使 3B/8B 开源模型在 Text-to-TikZ 科学图形生成上超过 GPT-4o、自动指标上超过 GPT-5，并显著提高编译率与图形语义对齐。

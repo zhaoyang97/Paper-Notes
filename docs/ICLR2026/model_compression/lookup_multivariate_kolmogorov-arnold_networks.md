@@ -13,12 +13,16 @@ tags:
   - "CUDA kernel"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lookup multivariate Kolmogorov-Arnold Networks
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/schwallergroup/lmkan](https://github.com/schwallergroup/lmkan)  
 **领域**: 模型压缩 / 高效推理  
 **关键词**: Kolmogorov-Arnold Networks, 样条查找表, 高效推理, 线性层替代, CUDA kernel  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/](https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/)  
 
 ## 一句话总结
 把 KAN 的可训练函数从一维换成二维、并用 B-样条查找表实现 O(1) 求值，得到一个能直接替换线性层的 lmKAN 模块——在同等精度下把推理 FLOPs 砍掉 1.6–78×，并配套 CUDA kernel 实现 H100 上 1 个数量级的实测加速。

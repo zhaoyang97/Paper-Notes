@@ -13,13 +13,17 @@ tags:
   - "仓库级代码生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SecureVibeBench: Evaluating Secure Coding Capabilities of Code Agents with Realistic Vulnerability Scenarios
 
 **会议**: ACL 2026  
 **arXiv**: [2509.22097](https://arxiv.org/abs/2509.22097)  
 **代码**: [GitHub](https://github.com/iCSawyer/SecureVibeBench)  
 **领域**: LLM Agent  
-**关键词**: 安全编码, 代码智能体, 漏洞引入, 基准测试, 仓库级代码生成
+**关键词**: 安全编码, 代码智能体, 漏洞引入, 基准测试, 仓库级代码生成  
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/](https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/)  
 
 ## 一句话总结
 

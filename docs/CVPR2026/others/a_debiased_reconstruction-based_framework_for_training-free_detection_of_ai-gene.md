@@ -12,13 +12,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Debiased Reconstruction-based Framework for Training-Free Detection of AI-Generated Images
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_A_Debiased_Reconstruction-based_Framework_for_Training-Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: AI生成图像检测  
-**关键词**: 训练无关检测, AIGI取证, 重建误差去偏, 隐空间扩散, 数据增强
+**关键词**: 训练无关检测, AIGI取证, 重建误差去偏, 隐空间扩散, 数据增强  
+**网页版**: [https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/](https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/)  
 
 ## 一句话总结
 针对"基于重建误差的免训练 AI 生成图检测"会被简单背景/大范数隐变量带偏的问题，本文用**旋转 + 低通滤波**这类"保留偏置因子、破坏取证信息"的增强对重建误差做归一化去偏，在图像级和隐空间级各得到一个去偏分数，相乘融合成统一分数 RDD，在 GenImage、LSUN-Bedroom 等 18 个子基准上取得免训练 SOTA（平均 AUROC 0.981 / 0.940）。

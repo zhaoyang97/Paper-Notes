@@ -12,6 +12,9 @@ tags:
   - "收敛保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSNet: Feasibility-Seeking Neural Network for Constrained Optimization with Guarantees
 
 **会议**: NeurIPS 2025  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/MOSSLab-MIT/FSNet)  
 **领域**: 其他  
 **关键词**: 约束优化, 可行性求解, 神经网络代理, 端到端训练, 收敛保证  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/](https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/)  
 
 ## 一句话总结
 

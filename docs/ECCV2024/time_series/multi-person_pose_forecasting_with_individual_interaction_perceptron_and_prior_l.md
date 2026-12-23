@@ -13,13 +13,17 @@ tags:
   - "事件角色建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning
 
 **会议**: ECCV 2024  
 **作者**: Peng Xiao, Yi Xie, Xuemiao Xu, Weihong Chen, Huaidong Zhang
 **代码**: [https://github.com/ArcticPole/IAFormer](https://github.com/ArcticPole/IAFormer)  
 **领域**: 人体姿态预测 / 时序预测  
-**关键词**: 多人姿态预测, 交互感知, Transformer, 先验学习, 事件角色建模
+**关键词**: 多人姿态预测, 交互感知, Transformer, 先验学习, 事件角色建模  
+**网页版**: [https://papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/](https://papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)  
 
 ## 一句话总结
 

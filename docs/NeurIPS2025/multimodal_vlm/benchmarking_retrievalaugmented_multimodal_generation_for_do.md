@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Retrieval-Augmented Multimodal Generation for Document Question Answering
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16470](https://arxiv.org/abs/2505.16470)  
 **代码**: [https://github.com/MMDocRAG/MMDocRAG](https://github.com/MMDocRAG/MMDocRAG)  
 **领域**: 多模态VLM / 文档问答 / 检索增强生成  
-**关键词**: DocRAG, 多模态问答, Quote Selection, 交错图文生成, benchmark
+**关键词**: DocRAG, 多模态问答, Quote Selection, 交错图文生成, benchmark  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/](https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/)  
 
 ## 一句话总结
 提出 MMDocRAG 基准（4055 个专家标注的 QA 对），系统评估了 60 个 VLM/LLM 和 14 个检索器在多模态文档检索增强生成中的引用选择和交错图文回答能力，揭示当前最强模型 GPT-4.1 的 Quote Selection F1 仅 70.2%，微调可显著提升性能。

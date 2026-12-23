@@ -13,13 +13,17 @@ tags:
   - "概率上下文无关文法"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23267](https://arxiv.org/abs/2604.23267)  
 **代码**: https://github.com/bishwamittra/formallm  
 **领域**: LLM 评测 / ICL vs SFT / 归纳偏置  
-**关键词**: 形式语言, 微调, 上下文学习, 判别式评测, 概率上下文无关文法
+**关键词**: 形式语言, 微调, 上下文学习, 判别式评测, 概率上下文无关文法  
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/](https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/)  
 
 ## 一句话总结
 作者用概率层级化上下文无关文法 (HPCFG) 构造一组"无污染、有边界、可精确采样"的形式语言作为受控测试床，并提出"判别式 AUC 测试"作为统一指标，在 18 个 LLM、6 个家族、6 种语言上系统比较 FT 与 ICL：FT 在 in-distribution 上稳定胜出，但在 out-of-distribution 上两者打平，ICL 的归纳偏置与 FT 相近但对 token 敏感得多。

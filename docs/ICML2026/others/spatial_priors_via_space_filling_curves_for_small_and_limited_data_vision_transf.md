@@ -12,13 +12,17 @@ tags:
   - "归纳偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Priors via Space Filling Curves for Small and Limited Data Vision Transformers
 
 **会议**: ICML2026  
 **arXiv**: [2606.14757](https://arxiv.org/abs/2606.14757)  
 **代码**: 有（论文标注 "Violin Code"，仓库以原文为准）  
 **领域**: 视觉骨干 / ViT 注意力 / 空间先验  
-**关键词**: Vision Transformer, 空间填充曲线, 衰减掩码, 小数据, 归纳偏置
+**关键词**: Vision Transformer, 空间填充曲线, 衰减掩码, 小数据, 归纳偏置  
+**网页版**: [https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/](https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/)  
 
 ## 一句话总结
 针对 ViT 因注意力排列等变而缺乏空间先验、在小模型与小数据场景下吃亏的问题，本文用空间填充曲线（Snake/Zig-zag/Peano/Hilbert 等）构造一组衰减掩码并平均后乘进注意力矩阵，仅增加不到 0.0015% 参数、约 0.64% FLOPs，就在 VTAB-1K 微调上把空间敏感任务最高提升 8.7%。

@@ -12,6 +12,9 @@ tags:
   - "planning-before-perception"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVA: Efficient Reinforcement Learning for End-to-End Video Agent
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: 有（论文首页 "Our Code and model are at this link"，SenseTime Research）  
 **领域**: 强化学习 / 视频理解 / 多模态VLM  
 **关键词**: 视频智能体, 强化学习, GRPO, KTO, planning-before-perception  
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/](https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/)  
 
 ## 一句话总结
 EVA 把长视频理解建模成一个"先规划、后感知"的马尔可夫决策过程，让 MLLM 智能体仅凭文本问题就决定"看哪段、看几帧、看多清"，再用 SFT 冷启动 → KTO 离线纠偏 → 数据增强 GRPO 的三段式训练把它从"格式模仿者"练成"会主动探索的看视频高手"，在 6 个视频基准上以约 1/10 的视觉 token 取得比通用 MLLM 高 6–12%、比已有自适应智能体高 1–3% 的精度。

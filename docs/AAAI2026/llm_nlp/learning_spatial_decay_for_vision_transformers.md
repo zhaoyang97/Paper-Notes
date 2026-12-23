@@ -13,13 +13,17 @@ tags:
   - "图像分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Spatial Decay for Vision Transformers
 
 **会议**: AAAI 2026  
 **arXiv**: [2508.09525](https://arxiv.org/abs/2508.09525)  
 **代码**: 无  
 **领域**: LLM NLP  
-**关键词**: Vision Transformer, 空间衰减, 注意力机制, 内容感知门控, 图像分类
+**关键词**: Vision Transformer, 空间衰减, 注意力机制, 内容感知门控, 图像分类  
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/](https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/)  
 
 ## 一句话总结
 提出 Spatial Decay Transformer（SDT），首次将数据依赖的空间衰减机制从 1D 序列建模适配到 2D 视觉 Transformer，通过 Context-Aware Gating（CAG）生成动态的、内容相关的 patch 交互衰减强度，在 ImageNet-1K 分类和生成任务上一致超越 RMT 等强基线。

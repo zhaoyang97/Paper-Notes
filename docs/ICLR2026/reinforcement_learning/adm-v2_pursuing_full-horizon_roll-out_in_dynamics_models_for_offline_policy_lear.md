@@ -13,13 +13,17 @@ tags:
   - "不确定性估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADM-v2: Pursuing Full-Horizon Roll-out in Dynamics Models for Offline Policy Learning and Evaluation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ICbXEwqpga](https://openreview.net/forum?id=ICbXEwqpga)  
 **代码**: https://github.com/LAMDA-RL/adm2  
 **领域**: reinforcement learning  
-**关键词**: 离线强化学习, 基于模型的 RL, 动力学模型, 全程 roll-out, 不确定性估计
+**关键词**: 离线强化学习, 基于模型的 RL, 动力学模型, 全程 roll-out, 不确定性估计  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/](https://papernotes.org/ICLR2026/reinforcement_learning/adm-v2_pursuing_full-horizon_roll-out_in_dynamics_models_for_offline_policy_lear/)  
 
 ## 一句话总结
 ADM-v2 把"任意步动力学模型"的起始状态从 GRU 循环中结构性解耦，配合并行任意步 roll-out 算法 PARoll，让动力学模型能可靠地跑完整条轨迹（full-horizon roll-out），从而在离线策略评估和离线策略优化上同时刷到 D4RL / NeoRL 的 SOTA。

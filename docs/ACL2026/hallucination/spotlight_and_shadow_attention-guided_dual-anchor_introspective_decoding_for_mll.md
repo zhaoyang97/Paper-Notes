@@ -13,13 +13,17 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spotlight and Shadow: Attention-Guided Dual-Anchor Introspective Decoding for MLLM Hallucination Mitigation
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10071](https://arxiv.org/abs/2604.10071)  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 多模态幻觉, 对比解码, 层级分析, 视觉注意力, 训练无关
+**关键词**: 多模态幻觉, 对比解码, 层级分析, 视觉注意力, 训练无关  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/](https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "多智能体投票"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSEarth: A Multimodal Benchmark for Earth Science Phenomenon Discovery with MLLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2505.20740](https://arxiv.org/abs/2505.20740)  
 **代码**: https://github.com/xiangyu-mm/MSEarth  
 **领域**: 多模态 VLM / 科学 Benchmark / 地球科学  
-**关键词**: 地球科学 Benchmark, MLLM 评估, Refined Caption, 研究生级 VQA, 多智能体投票
+**关键词**: 地球科学 Benchmark, MLLM 评估, Refined Caption, 研究生级 VQA, 多智能体投票  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/](https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/)  
 
 ## 一句话总结
 从 64,560 篇 CC-BY 开源地球科学论文里抽出 289K 张图，用「raw caption + 正文上下文」合成 refined caption，再用 5 模型多智能体投票 + 三阶段 PhD 专家校验生成 7,195 题 graduate-level 测试集（含 captioning / MCQ / open-ended），系统揭示了 SOTA MLLM 在 Earth-science 多图推理上"感知 >> 推理"的 20+ 分鸿沟，并给出 441K 训练集让开源 7B 模型 GRPO 后媲美 GPT-4o。

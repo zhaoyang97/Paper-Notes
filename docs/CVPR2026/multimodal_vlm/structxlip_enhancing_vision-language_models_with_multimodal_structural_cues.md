@@ -13,13 +13,17 @@ tags:
   - "互信息最大化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructXLIP: Enhancing Vision-Language Models with Multimodal Structural Cues
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.20089](https://arxiv.org/abs/2602.20089)  
 **代码**: [https://github.com/intelligolabs/StructXLIP](https://github.com/intelligolabs/StructXLIP)  
 **领域**: 多模态VLM / 跨模态检索  
-**关键词**: CLIP, 边缘图, 结构对齐, 跨模态检索, 互信息最大化
+**关键词**: CLIP, 边缘图, 结构对齐, 跨模态检索, 互信息最大化  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/](https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/)  
 
 ## 一句话总结
 StructXLIP 将边缘图（edge map）作为视觉结构的代理表示，在 CLIP 微调中引入三种结构中心损失（边缘-结构文本对齐 + 局部区域-文本块匹配 + 边缘-彩色图连接），通过最大化多模态结构表示的互信息引导模型走向更鲁棒的语义稳定最优解，在跨模态检索任务上超越现有竞争者。

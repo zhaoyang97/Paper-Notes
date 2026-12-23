@@ -13,13 +13,17 @@ tags:
   - "静态路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPR$^2$Q: Static Priority-based Rectifier Routing Quantization for Image Super-Resolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8tDIzHFOx6](https://openreview.net/forum?id=8tDIzHFOx6)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 后训练量化, 超分辨率, Mamba量化, 低秩校正器, 静态路由
+**关键词**: 后训练量化, 超分辨率, Mamba量化, 低秩校正器, 静态路由  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/](https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/)  
 
 ## 一句话总结
 SPR$^2$Q 面向图像超分辨率模型的极低比特后训练量化，在量化前用一组低秩 rectifier 学习补偿权重增量，再通过离线静态优先级路由把最合适的增量融合进各层权重，从而在 4-bit、2-bit 甚至 1-bit 下显著缓解 MambaIRv2-light 的细节恢复损失且不增加推理开销。

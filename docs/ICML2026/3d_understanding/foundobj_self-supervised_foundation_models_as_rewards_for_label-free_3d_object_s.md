@@ -13,13 +13,17 @@ tags:
   - "TRELLIS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundObj: Self-supervised Foundation Models as Rewards for Label-free 3D Object Segmentation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.27178](https://arxiv.org/abs/2605.27178)  
 **代码**: https://github.com/vLAR-group/FoundObj  
 **领域**: 3D表示与场景理解  
-**关键词**: 标签无关3D分割, 超点合并, RL奖励, DINOv2, TRELLIS
+**关键词**: 标签无关3D分割, 超点合并, RL奖励, DINOv2, TRELLIS  
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/](https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/)  
 
 ## 一句话总结
 本文提出 FoundObj，把 2D/3D 自监督基础模型（DINOv2 + TRELLIS）当作奖励器，用一个"超点合并 + PPO"的 RL 代理在无任何场景级人工标注下完成复杂室内场景的多类 3D 物体分割，在 ScanNet/S3DIS/ScanNet200 上将无监督 SOTA 的 AP 从 19.6 提到 24.2。

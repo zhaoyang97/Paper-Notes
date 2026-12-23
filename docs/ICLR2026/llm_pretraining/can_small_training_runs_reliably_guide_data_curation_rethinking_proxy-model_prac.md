@@ -13,13 +13,17 @@ tags:
   - "可迁移性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Small Training Runs Reliably Guide Data Curation? Rethinking Proxy-Model Practice
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2FZC0c06jP](https://openreview.net/forum?id=2FZC0c06jP)  
 **代码**: 待确认  
 **领域**: LLM预训练 / 数据筛选  
-**关键词**: 代理模型、数据配方消融、学习率、超参敏感性、可迁移性
+**关键词**: 代理模型、数据配方消融、学习率、超参敏感性、可迁移性  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/](https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/)  
 
 ## 一句话总结
 这篇论文指出前沿团队普遍依赖的"用小代理模型、固定超参比较数据配方"的做法存在致命缺陷——数据集排名会被学习率的微小变化翻转，作者提出用极小学习率（$10^{-5}\sim10^{-6}$）训练代理模型作为简单补丁，并在 23 个数据配方上把代理（GPT2-125M）到目标模型（Pythia-1B）的排名 Spearman 相关性从 $<0.75$ 提升到 $>0.95$。

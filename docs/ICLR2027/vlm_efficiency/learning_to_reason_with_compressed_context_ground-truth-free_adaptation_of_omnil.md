@@ -13,6 +13,9 @@ tags:
   - "压缩上下文推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=KcSYdf3gss](https://openreview.net/forum?id=KcSYdf3gss)  
 **代码**: [https://github.com/Bamboos2003/CAFD](https://github.com/Bamboos2003/CAFD)  
 **领域**: VLM Efficiency  
-**关键词**: 全模态大语言模型, Token 压缩, 在线自蒸馏, 无真值适配, 压缩上下文推理
+**关键词**: 全模态大语言模型, Token 压缩, 在线自蒸馏, 无真值适配, 压缩上下文推理  
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/](https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/)  
 
 ## 一句话总结
 本文提出无真值在线自蒸馏框架 CAFD，将同一全模态大模型（OmniLLM）的完整 Token 视图作为特权全上下文自教师，沿压缩上下文学生的自采样轨迹做逐词元截断 JSD 蒸馏，在不改动压缩器与推理架构且无需参考答案或推理链的条件下，在 Qwen2.5-Omni-7B 的 125 组评测条件中提升 120 组，平均准确率提高 1.44 个百分点并挽回 26.9% 的压缩掉点。

@@ -13,13 +13,17 @@ tags:
   - "人形机器人"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12193](https://arxiv.org/abs/2603.12193)  
 **代码**: [https://lmzpai.github.io/SaPaVe](https://lmzpai.github.io/SaPaVe)  
 **领域**: 机器人  
-**关键词**: VLA, 主动感知, 主动操作, 相机控制, 人形机器人
+**关键词**: VLA, 主动感知, 主动操作, 相机控制, 人形机器人  
+**网页版**: [https://papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/](https://papernotes.org/CVPR2025/robotics/sapave_towards_active_perception_and_manipulation_in_vision-language-action_mode/)  
 
 ## 一句话总结
 SaPaVe 提出了一种端到端的主动操作框架，通过解耦相机运动和操作动作的 action space，采用自底向上的两阶段训练策略（先学语义相机控制，再联合优化），在 200K 语义相机运动数据集上训练主动感知先验，配合 3D 几何感知模块增强视角变化下的执行鲁棒性，在真实世界任务中比 GR00T N1 和 $\pi_0$ 分别高 31.25% 和 40% 成功率。

@@ -13,13 +13,17 @@ tags:
   - "Next-Scale Prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneCAT: Decoder-Only Auto-Regressive Model for Unified Understanding and Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_OneCAT_Decoder-Only_Auto-Regressive_Model_for_Unified_Understanding_and_Generation_CVPR_2026_paper.html)  
 **代码**: https://onecat-ai.github.io/ （项目页）  
 **领域**: 多模态VLM / 统一理解与生成  
-**关键词**: 统一多模态、Decoder-only、自回归生成、Modality-MoE、Next-Scale Prediction
+**关键词**: 统一多模态、Decoder-only、自回归生成、Modality-MoE、Next-Scale Prediction  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/](https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/)  
 
 ## 一句话总结
 OneCAT 把"理解 + 生成 + 编辑"塞进**同一个 decoder-only Transformer**，靠一个按模态硬路由的 MoE（文本/理解/生成三类专家）实现 encoder-free 推理，并首次把**多尺度自回归生成**搬进 LLM（配 Scale-Aware Adapter），在统一模型里同时拿到 SOTA 性能和约 10× 于扩散模型的生成速度。

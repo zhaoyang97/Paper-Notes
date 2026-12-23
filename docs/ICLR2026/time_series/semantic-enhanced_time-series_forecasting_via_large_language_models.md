@@ -13,13 +13,17 @@ tags:
   - "适配器微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Enhanced Time-Series Forecasting via Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GZ9uSxY3Yn](https://openreview.net/forum?id=GZ9uSxY3Yn)  
 **代码**: https://github.com/LH325/SE-LLM  
 **领域**: 时间序列预测 / LLM4TS  
-**关键词**: 时间序列预测, 大语言模型, 语义增强, 异常建模, 适配器微调
+**关键词**: 时间序列预测, 大语言模型, 语义增强, 异常建模, 适配器微调  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/](https://papernotes.org/ICLR2026/time_series/semantic-enhanced_time-series_forecasting_via_large_language_models/)  
 
 ## 一句话总结
 SE-LLM 把时间序列的周期与异常特性注入预训练 LLM 的语义空间来增强 token 表示（TSCC 模块），再用一个内嵌 LSTM 的适配器（Time-Adapter）补齐 LLM 对长短期时序依赖的建模能力，在冻结 LLM、压缩序列长度的前提下做到长/短期与零样本预测全面 SOTA。

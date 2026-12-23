@@ -12,13 +12,17 @@ tags:
   - "过度自信"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaxSup: Overcoming Representation Collapse in Label Smoothing
 
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2502.15798](https://arxiv.org/abs/2502.15798)  
 **代码**: [GitHub](https://github.com/ZhouYuxuanYX/Maximum-Suppression-Regularization)  
 **领域**: 深度学习正则化 / 图像分类  
-**关键词**: Label Smoothing, 正则化, 表示坍缩, logit惩罚, 过度自信
+**关键词**: Label Smoothing, 正则化, 表示坍缩, logit惩罚, 过度自信  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/](https://papernotes.org/NeurIPS2025/others/maxsup_overcoming_representation_collapse_in_label_smoothing/)  
 
 ## 一句话总结
 

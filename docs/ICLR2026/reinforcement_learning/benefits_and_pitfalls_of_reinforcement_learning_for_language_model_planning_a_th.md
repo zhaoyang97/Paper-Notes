@@ -13,6 +13,9 @@ tags:
   - "多样性塌缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benefits and Pitfalls of Reinforcement Learning for Language Model Planning: A Theoretical Perspective
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 有（随 supplementary materials 提供）  
 **领域**: 强化学习 / 语言模型规划理论  
 **关键词**: 强化学习后训练, 语言模型规划, 策略梯度, Q-learning, 多样性塌缩  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/](https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/)  
 
 ## 一句话总结
 本文用图上路径规划作为可分析的语言模型规划抽象，理论说明 SFT 容易学成共现记忆，策略梯度的优势主要来自探索但会牺牲输出多样性，而带过程奖励的 Q-learning 有望同时保留正确性、多样性与 off-policy 训练能力。

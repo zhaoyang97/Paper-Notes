@@ -14,6 +14,9 @@ tags:
   - "自我评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/beyond_speedup_-_utilizing_kv_cache_for_sampling_and_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_speedup_-_utilizing_kv_cache_for_sampling_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Speedup - Utilizing KV Cache for Sampling and Reasoning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/cmd2001/ICLR2026_KV-Embedding](https://github.com/cmd2001/ICLR2026_KV-Embedding)  
 **领域**: LLM 推理 / 高效推理 / 表示复用  
 **关键词**: KV Cache, KV-Embedding, Chain-of-Embedding, 自适应推理, Fast/Slow Thinking, 自我评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_speedup_-_utilizing_kv_cache_for_sampling_and_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_speedup_-_utilizing_kv_cache_for_sampling_and_reasoning/)  
 
 ## 一句话总结
 把推理时本就存在、却只被用来加速解码的 KV cache 当作"免费的轻量表示"复用，无需额外存储隐藏状态，就能驱动推理路径的自我评估（KV-CoE）和难度自适应的快/慢思考切换（KVClassifier），在几乎零开销下把推理 token 量最多压到原来的 1/5.7。

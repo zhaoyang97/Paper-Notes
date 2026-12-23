@@ -13,6 +13,9 @@ tags:
   - "块坐标下降"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring the Invisible: Neuro-Symbolic Rule Discovery for Missing Value Imputation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/conniemessi/infer_missing](https://github.com/conniemessi/infer_missing)  
 **领域**: 可解释性 / 神经符号推理（Neuro-Symbolic ILP）  
 **关键词**: 缺失值填补, 神经符号推理, 逻辑规则归纳, 前向链推理, 块坐标下降, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/](https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/)  
 
 ## 一句话总结
 把"缺失的表格条目"当成待推断的隐谓词，用一个可微的前向链推理引擎让**规则归纳**和**缺失值填补**互为证据、彼此强化，从而在补全数据的同时学出人类可读的逻辑规则。

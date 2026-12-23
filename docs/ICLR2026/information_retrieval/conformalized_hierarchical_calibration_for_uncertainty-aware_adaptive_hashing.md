@@ -13,13 +13,17 @@ tags:
   - "近似最近邻检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformalized Hierarchical Calibration for Uncertainty-Aware Adaptive Hashing
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fBmRLVAw4T](https://openreview.net/forum?id=fBmRLVAw4T)  
 **代码**: 待确认  
 **领域**: 信息检索 / 跨域哈希  
-**关键词**: 深度哈希, 无监督域自适应, 保形预测, 不确定性量化, 近似最近邻检索
+**关键词**: 深度哈希, 无监督域自适应, 保形预测, 不确定性量化, 近似最近邻检索  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/](https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/)  
 
 ## 一句话总结
 针对无监督域自适应哈希（UDAH）里伪标签噪声和盲目域对齐两大顽疾，COLA 用一套"分层保形校准"框架——语义层用保形预测集的大小量化样本可靠度、表示层预测每个哈希比特的稳定性——把不确定性从启发式阈值升级成带统计保证的连续权重，并用一个自调节闭环让这些权重反过来动态调度多目标损失，在 Office-Home / Office-31 / Digits 上把跨域检索 mAP 平均刷到新 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "混合真实-合成数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mosco_Learning_to_Identify_Out-of-Distribution_Objects_for_3D_LiDAR_Anomaly_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://simom0.github.io/lido-page/  
 **领域**: 自动驾驶 / 3D视觉 / 自监督表示学习  
-**关键词**: LiDAR 异常分割, 分布外检测, 特征空间建模, 类原型, 混合真实-合成数据集
+**关键词**: LiDAR 异常分割, 分布外检测, 特征空间建模, 类原型, 混合真实-合成数据集  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/)  
 
 ## 一句话总结
 LIDO 直接在特征空间里建模 inlier 类别的分布——用一个语义头维护「置信度类原型」、一个对比头把 inlier 特征推离超球心，推理时融合余弦距离、熵和特征范数三种信号给每个点打异常分，无需任何异常样本即可在 3D LiDAR 异常分割上取得 SOTA；同时作者还造了一套混合真实-合成的 OoD 数据集补齐该领域的评测短板。

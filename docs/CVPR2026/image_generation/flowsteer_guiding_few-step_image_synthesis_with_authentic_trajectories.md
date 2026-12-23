@@ -13,6 +13,9 @@ tags:
   - "流匹配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSteer: Guiding Few-Step Image Synthesis with Authentic Trajectories
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  
 **关键词**: Few-step 蒸馏, Rectified Flow, 轨迹对齐, 对抗蒸馏, 流匹配  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/](https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/)  
 
 ## 一句话总结
 FlowSteer 通过让学生模型沿教师**真实生成轨迹**（而非线性插值）学习，给 ReFlow/PeRFlow 这条被忽视的少步蒸馏路线补上在线轨迹对齐（OTA）+ 轨迹级对抗蒸馏 + 修正调度器三块短板，在 SD3 上 4 步生成质量超过 PCM、Hyper-SD、Flash Diffusion 等主流蒸馏方法。

@@ -14,13 +14,17 @@ tags:
   - "无需恢复剪枝"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.31382](https://arxiv.org/abs/2606.31382)  
 **代码**: [https://github.com/Niannnnnn/VLA_Parameter_Redundancy_VLM2VLA](https://github.com/Niannnnnn/VLA_Parameter_Redundancy_VLM2VLA)  
 **领域**: 机器人/具身智能 / 模型压缩  
-**关键词**: VLA模型, 参数冗余, 剪枝, VLM-to-VLA adaption, 模块异质性, 无需恢复剪枝
+**关键词**: VLA模型, 参数冗余, 剪枝, VLM-to-VLA adaption, 模块异质性, 无需恢复剪枝  
+**网页版**: [https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/](https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/)  
 
 ## 一句话总结
 本文重新审视VLA模型的参数冗余问题，发现现有"剪枝后微调恢复"的范式掩盖了对关键参数的误删；作者提出以VLM到VLA adaption过程中的参数变化量(ΔW)作为冗余判据，通过受控剪枝诊断实验揭示不同模块的ΔW信号具有强烈异质性，据此设计多模块联合剪枝方案，在OpenVLA和π0.5上实现12%-30%参数量缩减且无需任何后剪枝恢复即保持约90%原始性能。

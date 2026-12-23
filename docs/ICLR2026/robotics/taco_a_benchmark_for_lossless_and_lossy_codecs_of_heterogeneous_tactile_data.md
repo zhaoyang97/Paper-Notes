@@ -13,13 +13,17 @@ tags:
   - "神经编解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaCo: A Benchmark for Lossless and Lossy Codecs of Heterogeneous Tactile Data
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1PYXFkS6Hy](https://openreview.net/forum?id=1PYXFkS6Hy)  
 **代码**: https://github.com/sjtu-medialab/RwkvCompress （TaCo-L 基于 LALIC，复用该仓库设置）  
 **领域**: 机器人 / 具身智能 / 触觉感知 / 数据压缩 / Benchmark  
-**关键词**: 触觉数据压缩, 无损/有损编解码, 异构触觉传感器, 灵巧抓取, 神经编解码器
+**关键词**: 触觉数据压缩, 无损/有损编解码, 异构触觉传感器, 灵巧抓取, 神经编解码器  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/](https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/)  
 
 ## 一句话总结
 本文提出 TaCo——首个面向触觉数据编解码器的综合 benchmark，在 5 个异构触觉数据集、30 个编解码器、4 类下游任务上系统评测无损与有损压缩，并训练出首批纯触觉数据驱动的无损编解码器 TaCo-LL 与有损编解码器 TaCo-L，在全部任务上刷新 SOTA。

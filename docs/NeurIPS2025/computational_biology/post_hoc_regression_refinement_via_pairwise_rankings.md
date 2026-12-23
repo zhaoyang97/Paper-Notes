@@ -13,13 +13,17 @@ tags:
   - "few-shot learning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post Hoc Regression Refinement via Pairwise Rankings
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.16495](https://arxiv.org/abs/2508.16495)  
 **代码**: [ktirta/regref](https://github.com/ktirta/regref)  
 **领域**: 计算生物  
-**关键词**: regression refinement, pairwise ranking, inverse-variance weighting, LLM ranker, few-shot learning
+**关键词**: regression refinement, pairwise ranking, inverse-variance weighting, LLM ranker, few-shot learning  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/](https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "线性复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training Done Right
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tb9qAxT3xv](https://openreview.net/forum?id=Tb9qAxT3xv)  
 **代码**: 已开源（项目页 https://tianyuanzhang.com/projects/ttt-done-right/ ）  
 **领域**: LLM效率 / 长上下文建模 / 测试时训练  
-**关键词**: Test-Time Training, 大块更新, 快权重, 长上下文, 线性复杂度
+**关键词**: Test-Time Training, 大块更新, 快权重, 长上下文, 线性复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/](https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/)  
 
 ## 一句话总结
 本文指出现有 Test-Time Training（TTT）之所以在长序列上跑不动，是因为它们坚持用极小的在线 mini-batch（每 16~64 个 token 更新一次快权重），导致现代 GPU 利用率常年低于 5%；作者反其道而行，提出 **LaCT（Large-Chunk Test-Time Training）**，把更新粒度放大到 2K~1M token 的超大块，配合窗口注意力补足块内局部性，用几十行纯 PyTorch 就把 GPU 利用率拉到 70%，并在新视角合成、语言建模、自回归视频扩散三类模态上验证了可扩展到 14B 参数、56K~1M token 上下文。

@@ -13,13 +13,17 @@ tags:
   - "测试时调控"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fuel Gauge: Estimating Chain-of-Thought Length Ahead of Time in Large Multimodal Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Fuel_Gauge_Estimating_Chain-of-Thought_Length_Ahead_of_Time_in_Large_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: CoT长度预测, 大多模态模型, 推理效率, KV缓存分配, 测试时调控
+**关键词**: CoT长度预测, 大多模态模型, 推理效率, KV缓存分配, 测试时调控  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/](https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/)  
 
 ## 一句话总结
 作者发现推理型多模态大模型内部存在一个随 CoT 推理逐步耗尽的"燃料"信号，用一个仅 8.2 万参数的小网络把它抽出来、再线性外推到"燃料归零"那一步，就能在推理还没结束（甚至刚开始）时提前预测整段 CoT 的长度，并用它做预测式 KV cache 分配（分配次数最多降 13×）和 CoT 长度调控（线性控制准确率）。

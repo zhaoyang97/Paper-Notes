@@ -13,6 +13,9 @@ tags:
   - "Minecraft"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIG: Synergizing Reasoning and Imagination in End-to-End Generalist Policy
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开（论文称补充材料包含训练/推理代码与 checkpoint）  
 **领域**: VLM推理 / 具身智能 / 通用策略  
 **关键词**: 具身智能, 世界模型, 多模态推理, lookahead, Minecraft  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/](https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/)  
 
 ## 一句话总结
 RIG 把文本推理、低层动作预测和未来画面生成放进同一个自回归 Transformer，并通过逐步构造的 Minecraft 轨迹数据让策略先“想一想、试着想象结果、再修正动作”，在少得多的环境交互数据下同时提升控制、生成和推理表现。

@@ -13,13 +13,17 @@ tags:
   - "数据策划管线"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriVi: Towards a General-Purpose Video Model for Primate Behavior in the Wild
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.09675](https://arxiv.org/abs/2511.09675)  
 **代码**: [https://privi.eckerlab.org](https://privi.eckerlab.org) (数据+模型+代码)  
 **领域**: 模型压缩  
-**关键词**: 灵长类行为识别, 自监督预训练, V-JEPA, 领域级预训练, 数据策划管线
+**关键词**: 灵长类行为识别, 自监督预训练, V-JEPA, 领域级预训练, 数据策划管线  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/](https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/)  
 
 ## 一句话总结
 PriVi 构建了 424 小时的大规模灵长类视频预训练数据集，并通过在 V-JEPA 上进行**领域级预训练**（非目标数据集级别），首次证明了视频模型的领域级预训练可以跨数据集泛化，在四个灵长类行为识别基准上用仅 220K 参数的冻结分类器超越了全量微调的专用模型。

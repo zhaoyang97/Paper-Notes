@@ -13,13 +13,17 @@ tags:
   - "隐私保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Parameter-Efficient Tuning of Embeddings for Federated Recommendation
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.13734](https://arxiv.org/abs/2512.13734)  
 **代码**: [https://github.com/young1010/FedPEFT](https://github.com/young1010/FedPEFT)  
 **领域**: 安全  
-**关键词**: 联邦推荐, 参数高效微调, 嵌入压缩, 通信效率, 隐私保护
+**关键词**: 联邦推荐, 参数高效微调, 嵌入压缩, 通信效率, 隐私保护  
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/](https://papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/)  
 
 ## 一句话总结
 

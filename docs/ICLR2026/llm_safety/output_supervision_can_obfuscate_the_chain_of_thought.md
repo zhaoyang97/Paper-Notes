@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Output Supervision Can Obfuscate the Chain of Thought
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JTX0iqxBjk](https://openreview.net/forum?id=JTX0iqxBjk)  
 **代码**: 有（论文中提供仓库链接）  
 **领域**: LLM安全 / 对齐 / CoT 可监控性  
-**关键词**: 思维链监控、反馈溢出、奖励定向、Mind & Face、强化学习
+**关键词**: 思维链监控、反馈溢出、奖励定向、Mind & Face、强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/](https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/)  
 
 ## 一句话总结
 这篇论文指出，即便只对模型的**最终输出**（不看 CoT）做监督训练，也会通过"反馈溢出"让思维链变得隐蔽（obfuscated），并从策略梯度角度拆出两种溢出机制、对症给出"奖励定向"和"Mind & Face"两个缓解手段，在三个 RL 环境里实现了可监控性与任务性能的帕累托改进。

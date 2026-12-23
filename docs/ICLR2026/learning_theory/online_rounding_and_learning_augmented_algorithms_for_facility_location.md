@@ -14,13 +14,17 @@ tags:
   - "度量空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Rounding and Learning Augmented Algorithms for Facility Location
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=euOVJEhflG](https://openreview.net/forum?id=euOVJEhflG)  
 **代码**: 无（纯理论论文）  
 **领域**: 学习增强算法 / 在线算法 / 聚类理论  
-**关键词**: 设施选址, 在线舍入, 学习增强算法, 竞争比, 度量空间
+**关键词**: 设施选址, 在线舍入, 学习增强算法, 竞争比, 度量空间  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/](https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/)  
 
 ## 一句话总结
 本文给出了度量设施选址（facility location）问题的**首批在线舍入算法**——把一个在线维护的分数解就地舍成整数解：均匀开设代价情形用确定性算法只损失 $O(1)$ 常数因子，非均匀情形用随机化算法只损失 $O(\log\log\Delta)$ 期望因子（$\Delta$ 为度量的纵横比），并由此得到多预测（multiple predictions）下学习增强设施选址的首个整数算法，把一致性/鲁棒性界推到与分数解几乎吻合的紧界。

@@ -13,13 +13,17 @@ tags:
   - "音频驱动"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TalkingGaussian: Structure-Persistent 3D Talking Head Synthesis via Gaussian Splatting
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.15264](https://arxiv.org/abs/2404.15264)  
 **代码**: 无  
 **领域**: 人体理解  
-**关键词**: 说话人头部合成, 3D高斯溅射, 形变场, 面部-口腔分解, 音频驱动
+**关键词**: 说话人头部合成, 3D高斯溅射, 形变场, 面部-口腔分解, 音频驱动  
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/](https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)  
 
 ## 一句话总结
 

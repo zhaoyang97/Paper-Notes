@@ -13,13 +13,17 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images
 
 **会议**: AAAI2026  
 **arXiv**: [2502.05066](https://arxiv.org/abs/2502.05066)  
 **代码**: [sprintml/ToxicBench](https://github.com/sprintml/ToxicBench) / [sprintml/SafeTextGen](https://github.com/sprintml/SafeTextGen)  
 **领域**: 图像生成  
-**关键词**: Diffusion Models, NSFW Safety, Text-in-Image, Safety Fine-tuning, benchmark
+**关键词**: Diffusion Models, NSFW Safety, Text-in-Image, Safety Fine-tuning, benchmark  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/](https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/)  
 
 ## 一句话总结
 揭示扩散模型在生成图像中嵌入 NSFW 文字的新威胁，提出基于文本生成层定向 LoRA 微调的 NSFW-Intervention 方法，并发布 ToxicBench 基准。

@@ -13,13 +13,17 @@ tags:
   - "强化学习对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-CoT: Enhancing Granularity and Generalization in Image Editing
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Meta-CoT_Enhancing_Granularity_and_Generalization_in_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 已开源（论文称 code/benchmark/model 已 release，具体地址待确认）  
 **领域**: 图像生成 / 图像编辑 / 多模态推理  
-**关键词**: 指令图像编辑、Chain-of-Thought、任务分解、元任务、强化学习对齐
+**关键词**: 指令图像编辑、Chain-of-Thought、任务分解、元任务、强化学习对齐  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/](https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/)  
 
 ## 一句话总结
 针对统一多模态模型做指令图像编辑时「CoT 要么太泛、要么太专」的困境，Meta-CoT 把任意单图编辑显式拆成「(任务, 目标, 所需理解能力)」三元组、再把任务进一步拆成 5 个可组合的「元任务」基，并用一个「CoT-编辑一致性奖励」做 RL 对齐，在 21 类编辑基准上比同数据同参数的无-CoT 基线整体提升 15.8%，且只训练 5 个元任务就能泛化到大量未见编辑任务。

@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDER: IDempotent Experience Replay for Reliable Continual Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2603.00624](https://arxiv.org/abs/2603.00624)  
 **代码**: [GitHub](https://github.com/YutingLi0606/Idempotent-Continual-Learning)  
 **领域**: 模型压缩  
-**关键词**: 持续学习, 幂等性, 经验回放, 校准误差, 灾难性遗忘
+**关键词**: 持续学习, 幂等性, 经验回放, 校准误差, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/](https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/)  
 
 ## 一句话总结
 将幂等性（idempotence）引入持续学习，通过标准幂等模块和幂等蒸馏模块两个组件强制模型在学习新任务时保持输出自一致性，在提升预测可靠性（降低校准误差）的同时显著减少灾难性遗忘。

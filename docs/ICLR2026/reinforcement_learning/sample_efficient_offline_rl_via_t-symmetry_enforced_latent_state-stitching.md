@@ -13,12 +13,16 @@ tags:
   - "表示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Efficient Offline RL via T-Symmetry Enforced Latent State-Stitching
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FVLiw2g0n3](https://openreview.net/forum?id=FVLiw2g0n3)  
 **领域**: 强化学习 / 离线 RL  
-**关键词**: 离线强化学习、样本效率、时间反演对称、状态拼接、表示学习
+**关键词**: 离线强化学习、样本效率、时间反演对称、状态拼接、表示学习  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/](https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/)  
 
 ## 一句话总结
 TELS 把离线 RL 的策略优化整体搬进一个被「时间反演对称（T-symmetry）」约束的紧凑潜空间里做状态拼接，靠一个 T 对称强制的逆动力学模型（TS-IDM）学出对分布外（OOD）友好的潜状态表示，从而完全绕开传统离线 RL 的动作级保守约束，在 0.5%~10% 的小样本 D4RL 任务和真实工业控制环境上大幅超过 TSRL、POR、IQL 等方法。

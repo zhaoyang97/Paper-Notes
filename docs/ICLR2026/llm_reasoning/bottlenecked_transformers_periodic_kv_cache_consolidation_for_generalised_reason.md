@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bottlenecked Transformers: Periodic KV Cache Consolidation for Generalised Reasoning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fWgKnl4itC](https://openreview.net/forum?id=fWgKnl4itC)  
 **代码**: 待确认  
 **领域**: LLM推理  
-**关键词**: KV 缓存重写, 信息瓶颈, 记忆巩固, 隐空间计算, 数学推理
+**关键词**: KV 缓存重写, 信息瓶颈, 记忆巩固, 隐空间计算, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/](https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/)  
 
 ## 一句话总结
 给冻结的主干 LLM 外挂一个小型 Cache Processor，在每个推理步结束（换行符）时**原地重写** KV 缓存——既"巩固"刚写入的近期条目，又"再巩固"按注意力召回的少量历史条目——用信息瓶颈理论解释为什么这样能提升泛化，在七个数学推理基准上最高 +6.6pp。

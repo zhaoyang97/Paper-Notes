@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Long-Tailed Online Anomaly Detection through Class-Agnostic Concepts
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.16946](https://arxiv.org/abs/2507.16946)  
 **代码**: [https://doi.org/10.5281/zenodo.16283852](https://doi.org/10.5281/zenodo.16283852) (benchmark)  
 **领域**: 医学图像 / 异常检测  
-**关键词**: 长尾异常检测, 在线学习, 类无关概念, VQ-VAE, prompt learning
+**关键词**: 长尾异常检测, 在线学习, 类无关概念, VQ-VAE, prompt learning  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/](https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/)  
 
 ## 一句话总结
 本文提出长尾在线异常检测（LTOAD）新任务和benchmark，核心创新是用可学习的"类无关概念集"替代传统的类标签依赖，结合Concept VQ-VAE和综合prompt学习框架，在不需要类标签的情况下于offline和online场景下均达到SOTA。

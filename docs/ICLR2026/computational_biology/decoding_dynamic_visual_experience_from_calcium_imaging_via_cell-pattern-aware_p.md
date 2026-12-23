@@ -13,13 +13,17 @@ tags:
   - "课程学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Dynamic Visual Experience from Calcium Imaging via Cell-Pattern-Aware Pretraining
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=z9kAjjRejs](https://openreview.net/forum?id=z9kAjjRejs)  
 **代码**: 待确认  
 **领域**: 计算生物 / 神经解码 / 自监督学习  
-**关键词**: 钙成像, 神经解码, 细胞类型, 自监督预训练, 课程学习
+**关键词**: 钙成像, 神经解码, 细胞类型, 自监督预训练, 课程学习  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/](https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/)  
 
 ## 一句话总结
 POYO-CAP 把"统计规律性"（用偏度和峰度衡量）当成显式的数据筛选准则，先在最"可预测"的一批神经元（抑制性中间神经元等）上做掩码重建预训练，再迁移到嘈杂神经元做下游解码，从而把钙成像里的神经元异质性从拦路虎变成可扩展的学习优势——电影帧重建 SSIM 达 0.593、数据效率提升 1.98×，且模型越大性能越稳地上升。

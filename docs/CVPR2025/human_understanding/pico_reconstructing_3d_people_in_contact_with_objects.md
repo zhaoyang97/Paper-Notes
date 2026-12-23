@@ -13,13 +13,17 @@ tags:
   - "优化拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICO: Reconstructing 3D People In Contact with Objects
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.17695](https://arxiv.org/abs/2504.17695)  
 **代码**: [https://pico.is.tue.mpg.de](https://pico.is.tue.mpg.de)  
 **领域**: 人体理解  
-**关键词**: 人物交互重建, 接触估计, 3D物体检索, 人体姿态, 优化拟合
+**关键词**: 人物交互重建, 接触估计, 3D物体检索, 人体姿态, 优化拟合  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/](https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/)  
 
 ## 一句话总结
 

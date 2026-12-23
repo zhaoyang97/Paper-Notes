@@ -13,13 +13,17 @@ tags:
   - "推理可读性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Weak-to-Strong Legibility of Reasoning Models
 
 **会议**: ICML 2026  
 **arXiv**: [2603.20508](https://arxiv.org/abs/2603.20508)  
 **代码**: 论文未公开 (作者承诺 code release)  
 **领域**: LLM推理 / 可扩展监督 / 多智能体协作  
-**关键词**: weak-to-strong legibility, transfer utility, reasoning trace, 弱监督, 推理可读性
+**关键词**: weak-to-strong legibility, transfer utility, reasoning trace, 弱监督, 推理可读性  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/](https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/)  
 
 ## 一句话总结
 本文提出 **Transfer Utility (TU)** ——把强推理模型 (RLM) 写出的中间推理 trace 按百分位前缀喂给一个弱学生模型，用弱学生续写出正确答案的能力来度量 trace 的"弱到强可读性"；在 12 个开源 RLM × 3 个数据集 × 85k 条 trace 上发现：**当前最准、最简洁的 RLM (如 GPT-OSS-120B) 的 trace 在 TU 排名中反而垫底**，说明 RLVR 训练把推理 trace 变成了"只对强模型有用"的工件。

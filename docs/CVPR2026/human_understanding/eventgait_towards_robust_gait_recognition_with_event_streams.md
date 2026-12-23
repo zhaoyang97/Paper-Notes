@@ -13,6 +13,9 @@ tags:
   - "双流网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventGait: Towards Robust Gait Recognition with Event Streams
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/QUEAHREN/EventGait  
 **领域**: 人体理解 / 步态识别  
 **关键词**: 步态识别, 事件相机, 脉冲神经网络, 跨模态结构对齐, 双流网络  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/](https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/)  
 
 ## 一句话总结
 EventGait 用事件相机做步态识别，提出"短时片段走动态流、长时片段走静态流"的双流框架：动态流用混合脉冲专家（MoSE）以不同膜时间常数的脉冲神经元自适应捕捉多时间尺度运动，静态流用 DINOv2 当老师做跨模态结构对齐（CroSA）把稠密形状先验蒸馏进稀疏事件，在合成与真实事件步态基准上既追平相机方法、又在弱光下大幅超越（夜晚 +37.3%）。

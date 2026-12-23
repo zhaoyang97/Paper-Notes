@@ -13,13 +13,17 @@ tags:
   - "用户偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization
 
 **会议**: ACL2026  
 **arXiv**: [2604.22345](https://arxiv.org/abs/2604.22345)  
 **代码**: https://github.com/weixuzhang/DPS  
 **领域**: 可解释性 / 个性化生成 / LLM  
-**关键词**: 机制可解释性, 注意力头, 个性化生成, 对比解码, 用户偏好
+**关键词**: 机制可解释性, 注意力头, 个性化生成, 对比解码, 用户偏好  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/](https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/)  
 
 ## 一句话总结
 这篇论文提出 Preference Heads 与 Differential Preference Steering，用因果消融找出少量承载用户偏好的注意力头，再在解码时放大这些头带来的偏好信号，从而在不改模型参数的情况下提升个性化生成与预测效果。

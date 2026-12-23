@@ -13,13 +13,17 @@ tags:
   - "文本到视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoDPO: Omni-Preference Alignment for Video Diffusion Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.14167](https://arxiv.org/abs/2412.14167)  
 **代码**: [https://videodpo.github.io/](https://videodpo.github.io/)  
 **领域**: 扩散模型 / 视频生成  
-**关键词**: 视频扩散模型, DPO偏好对齐, 视频质量评估, 数据重加权, 文本到视频
+**关键词**: 视频扩散模型, DPO偏好对齐, 视频质量评估, 数据重加权, 文本到视频  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/](https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/)  
 
 ## 一句话总结
 

@@ -13,12 +13,16 @@ tags:
   - "Sim-to-Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HVG-3D: Bridging Real and Simulation Domains for 3D-Conditional Hand-Object Interaction Video Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_HVG-3D_Bridging_Real_and_Simulation_Domains_for_3D-Conditional_Hand-Object_Interaction_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 扩散模型 / 手物交互  
-**关键词**: 手物交互视频生成、3D ControlNet、点云条件、CogVideoX、Sim-to-Real
+**关键词**: 手物交互视频生成、3D ControlNet、点云条件、CogVideoX、Sim-to-Real  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/](https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/)  
 
 ## 一句话总结
 HVG-3D 给图生视频扩散模型（CogVideoX-5B-I2V）接上一个吃 3D 点云序列与 3D 跟踪信号的 ControlNet，再配一条能同时从真实视频和仿真器构造条件的混合数据管线，让模型只用一张真实图 + 一段 3D 条件就能生成几何正确、时序连贯、可被仿真数据驱动的手物交互视频，在 TASTE-Rob 上取得 SOTA。

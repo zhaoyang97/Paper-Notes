@@ -13,13 +13,17 @@ tags:
   - "反事实解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriC-Motion: 三域因果建模驱动的文本到动作生成
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ROh4oDPVpD](https://openreview.net/forum?id=ROh4oDPVpD)  
 **代码**: https://caoyiyang1105.github.io/TriC-Motion/ (有)  
 **领域**: 扩散模型 / 文本到动作生成 / 人体理解  
-**关键词**: 文本到动作、扩散模型、时-空-频联合建模、因果干预、反事实解耦
+**关键词**: 文本到动作、扩散模型、时-空-频联合建模、因果干预、反事实解耦  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/](https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/)  
 
 ## 一句话总结
 TriC-Motion 在扩散去噪框架里把人体动作同时放到**时域、空域、频域**三条支路并行建模，再用一个打分门控融合三域信息，并首次引入**因果反事实干预**剥离与动作无关的噪声线索，最终在 HumanML3D 上把 R@1 推到 0.612 的新 SOTA。

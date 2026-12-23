@@ -13,13 +13,17 @@ tags:
   - "语义保持编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Precise Keyframes and Semantic Control via Multi-level Diffusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unifying_Precise_Keyframes_and_Semantic_Control_via_Multi-level_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 人体动作生成 / 扩散模型  
-**关键词**: 文本驱动动作补全, 关键帧约束, 多层级扩散引导, 轨迹精修, 语义保持编辑
+**关键词**: 文本驱动动作补全, 关键帧约束, 多层级扩散引导, 轨迹精修, 语义保持编辑  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/](https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/)  
 
 ## 一句话总结
 针对"文本只能给高层语义、关键帧能给精确时空约束但二者难以协调"的痛点，本文提出一个多层级扩散框架：局部引导用单个关键帧细化其周围的局部过渡，全局引导把文本与整段关键帧序列的隐式时序线索融成统一表示来调控整体动态；推理时再用一套保速度比例的轨迹精修 + 扩散插补的姿态精修，把关键帧硬约束从"软逼近"变成"零误差严格满足"，并顺带支持免训练的语义保持动作编辑，在 HumanML3D 上把 Keyframe Error 压到 0 cm。

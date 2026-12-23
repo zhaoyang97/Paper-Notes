@@ -13,13 +13,17 @@ tags:
   - "误分类分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FG-VCE: Towards Fine-Grained Interpretability — Counterfactual Explanations for Misclassification with Saliency Partition
 
 **会议**: CVPR 2025  
 **arXiv**: [2511.07974](https://arxiv.org/abs/2511.07974)  
 **代码**: 无  
 **领域**: 因果推理 / 可解释性  
-**关键词**: 反事实解释, 细粒度分类, Shapley值, 显著性分区, 误分类分析
+**关键词**: 反事实解释, 细粒度分类, Shapley值, 显著性分区, 误分类分析  
+**网页版**: [https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/](https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/)  
 
 ## 一句话总结
 提出 FG-VCE（Fine-Grained Visual Contrastive Explanation）框架，通过 Shapley 值计算特征点贡献度、显著性分区模块隔离局部特征、以及迭代反事实生成策略，首次实现了对象级和部件级的细粒度反事实解释，揭示模型误分类的具体原因——"哪些细粒度特征导致了错误"以及"哪些局部区域主导了预测改变"。

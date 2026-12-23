@@ -13,13 +13,17 @@ tags:
   - "视觉自校验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartAgent: A Multimodal Agent for Visually Grounded Reasoning in Complex Chart Question Answering
 
 **会议**: ACL2026  
 **arXiv**: [2510.04514](https://arxiv.org/abs/2510.04514)  
 **代码**: 待确认  
 **领域**: Agent / 多模态VLM  
-**关键词**: 图表问答, 视觉接地推理, 工具增强Agent, ReAct, 视觉自校验
+**关键词**: 图表问答, 视觉接地推理, 工具增强Agent, ReAct, 视觉自校验  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/](https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/)  
 
 ## 一句话总结
 ChartAgent 把图表问答从"文字链式推理"改成"在图像本身上动手"——用一套图表专用视觉工具（分割饼块、抠条形、定位坐标轴）在 ReAct 循环里逐步操作图表、并对中间可视化做自我校验，在 ChartBench / ChartX 上对无标注、重数值的难题整体提升最高 16.07%、无标注子集提升 17.31%。

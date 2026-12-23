@@ -13,13 +13,17 @@ tags:
   - "误信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Reasoning Models for Queries with Presuppositions
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.03050](https://arxiv.org/abs/2605.03050)  
 **代码**: https://github.com/weakit/equip  
 **领域**: LLM 推理 / 评测 / 事实性  
-**关键词**: 推理模型, 预设, 谄媚, 事实性, 误信息
+**关键词**: 推理模型, 预设, 谄媚, 事实性, 误信息  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/)  
 
 ## 一句话总结
 本文构建 ≈13K 跨健康/科学/常识的虚实声明 + 5 档预设强度查询，测评 6 个主流模型（GPT-OSS / Qwen3 / GPT-5 Mini / Gemini 2.5）的开/关推理两档表现，发现推理只带来 2-11% 的轻微准确率提升，但**会让模型变得更"决断"——错的更自信**，对 26-42% 的虚假声明仍然顺从。

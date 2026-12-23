@@ -13,13 +13,17 @@ tags:
   - "可学习提示词"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Conditions for Diffusion Models in Robotic Control
 
 **会议**: CVPR 2026  
 **arXiv**: [2510.15510](https://arxiv.org/abs/2510.15510)  
 **代码**: [https://orca-rc.github.io/](https://orca-rc.github.io/)  
 **领域**: 扩散模型 / 机器人控制  
-**关键词**: 扩散模型, 机器人控制, 视觉表示, 任务自适应, 可学习提示词
+**关键词**: 扩散模型, 机器人控制, 视觉表示, 任务自适应, 可学习提示词  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/](https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/)  
 
 ## 一句话总结
 本文探索了如何用预训练文本到图像扩散模型的条件机制为机器人控制生成任务自适应的视觉表示，发现文本条件在控制环境中因域差距而无效，提出 ORCA 框架通过可学习的任务提示词(task prompts)和逐帧视觉提示词(visual prompts)作为条件机制，在 DMC/MetaWorld/Adroit 三个基准的 12 个任务上达到 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "知识解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2S: A General-to-Specific Learning Framework for Temporal Knowledge Graph Forecasting with Large Language Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.00445](https://arxiv.org/abs/2506.00445)  
 **代码**: 无  
 **领域**: 时间序列 / 知识图谱  
-**关键词**: 时序知识图谱, LLM微调, 泛化能力, 匿名化时序结构, 知识解耦
+**关键词**: 时序知识图谱, LLM微调, 泛化能力, 匿名化时序结构, 知识解耦  
+**网页版**: [https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/](https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/)  
 
 ## 一句话总结
 提出 G2S 框架，将时序知识图谱（TKG）预测中的通用模式（时序结构规律）与场景信息（具体实体/关系）解耦，先在匿名化时序结构上学习通用模式，再注入场景信息，有效提升 LLM 在 TKG 预测中的泛化能力。

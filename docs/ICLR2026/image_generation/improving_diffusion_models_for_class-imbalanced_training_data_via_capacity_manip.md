@@ -13,12 +13,16 @@ tags:
   - "少数类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Diffusion Models for Class-imbalanced Training Data via Capacity Manipulation
 
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Feng-Hong/ImbDiff-CM](https://github.com/Feng-Hong/ImbDiff-CM)  
 **领域**: 图像生成 / 扩散模型 / 长尾不均衡学习  
 **关键词**: 扩散模型, 类别不均衡, 模型容量分配, 低秩分解, 少数类  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/](https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/)  
 
 ## 一句话总结
 本文指出扩散模型在长尾数据上少数类崩坏的根因是「模型容量被多数类垄断」，提出 Capacity Manipulation (CM)：用类 LoRA 的低秩分解把参数显式拆成"通用/多数"和"少数专家"两块，再用一致性+多样性损失把少数类知识强行塞进预留容量，无额外推理开销且与现有方法正交可叠加。

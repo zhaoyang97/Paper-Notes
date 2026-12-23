@@ -13,13 +13,17 @@ tags:
   - "NeRF/3DGS交互"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Haptic Neural Fields: Bringing Tactile Interactions to 3D Rendered Scenes
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stefani_Haptic_Neural_Fields_Bringing_Tactile_Interactions_to_3D_Rendered_Scenes_CVPR_2026_paper.html)  
 **代码**: 项目页（论文提及，未给明确 GitHub 链接，⚠️ 以原文为准）  
 **领域**: 其他  
-**关键词**: 触觉神经场, 振动触觉合成, 时域体渲染, 跨传感器对比, NeRF/3DGS交互
+**关键词**: 触觉神经场, 振动触觉合成, 时域体渲染, 跨传感器对比, NeRF/3DGS交互  
+**网页版**: [https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/](https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/)  
 
 ## 一句话总结
 这篇论文提出 Haptic Neural Fields (HNF)，把 NeRF/3DGS 重建出的 3D 场景从"只能看"升级成"能摸"：给定接触轨迹与法向力，模型借鉴 NeRF 体渲染、但把累积从空间搬到时间，合成出指尖加速度计会真实测到的振动触觉信号，并用跨传感器对比空间桥接 GelSight 与 DIGIT 两类触觉传感器。

@@ -13,13 +13,17 @@ tags:
   - "等变网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiScoFormer: Plug-In Density and Score Estimation with Transformers
 
 **会议**: ICML 2026 Oral  
 **arXiv**: [2511.05924](https://arxiv.org/abs/2511.05924)  
 **代码**: 待确认  
 **领域**: 科学计算 / 非参数统计 / 密度与 score 估计  
-**关键词**: 密度估计, score 估计, Transformer, 核密度估计, 等变网络
+**关键词**: 密度估计, score 估计, Transformer, 核密度估计, 等变网络  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/](https://papernotes.org/ICML2026/image_generation/discoformer_plug-in_density_and_score_estimation_with_transformers/)  
 
 ## 一句话总结
 本文提出 DiScoFormer，一种对样本顺序置换等变、对坐标仿射等变的 Transformer，用一次前向把任意 i.i.d. 样本集映射到对应密度 $f$ 与 score $\nabla\log f$，并从理论上证明 self-attention 在适当参数化下可精确复现归一化高斯 KDE，实验上在 GMM、Laplace、Student-$t$ 等多种分布、宽样本量与维度范围内全面优于经典 KDE，并可作为即插即用 score oracle 用于 Fisher 信息、熵估计与 Fokker–Planck 类 PDE 求解。

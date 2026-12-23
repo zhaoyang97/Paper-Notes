@@ -13,6 +13,9 @@ tags:
   - "图连通性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Me Think! A Long Chain-of-Thought Can Be Worth Exponentially Many Short Ones
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/seyedparsa/let-me-think](https://github.com/seyedparsa/let-me-think)  
 **领域**: LLM推理  
 **关键词**: 推理时缩放, 顺序缩放 vs 并行缩放, 链式思维, 复杂度理论, 图连通性  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/](https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/)  
 
 ## 一句话总结
 本文从理论和实验两方面证明：存在推理任务（图连通性问题），其中一条长 CoT（顺序缩放）的能力等价于指数多条短 CoT（并行缩放）——即将 CoT 长度减少一点点，就需要指数级增加并行采样数才能达到同等准确率。

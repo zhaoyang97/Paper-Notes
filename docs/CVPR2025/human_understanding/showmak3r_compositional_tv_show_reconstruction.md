@@ -13,13 +13,17 @@ tags:
   - "人脸拟合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowMak3r++: Compositional Entertainment Video Reconstruction
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.19584](https://arxiv.org/abs/2504.19584)  
 **代码**: [https://nstar1125.github.io/showmak3r/](https://nstar1125.github.io/showmak3r/) (项目页)  
 **领域**: 人体理解  
-**关键词**: 动态辐射场, 3D高斯, 电视节目重建, 人体定位, 人脸拟合
+**关键词**: 动态辐射场, 3D高斯, 电视节目重建, 人体定位, 人脸拟合  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/](https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/)  
 
 ## 一句话总结
 本文提出 ShowMak3r++，一个从电视节目和网络视频重建动态辐射场的组合式管线，核心创新包括基于深度先验的时空定位模块、跨镜头演员关联的 ShotMatcher，以及隐式人脸拟合网络，支持演员重定位、插入、删除等后制编辑应用。

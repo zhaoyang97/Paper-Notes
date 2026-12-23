@@ -13,13 +13,17 @@ tags:
   - "哈希网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SASNet: Spatially-Adaptive Sinusoidal Networks for INRs
 
 **会议**: CVPR 2026  
 **arXiv**: [2503.09750](https://arxiv.org/abs/2503.09750)  
 **代码**: [https://github.com/Fengyee/SASNet_inr](https://github.com/Fengyee/SASNet_inr)  
 **领域**: 重建与渲染  
-**关键词**: 隐式神经表示, SIREN, 空间自适应, 频率泄漏, 哈希网格
+**关键词**: 隐式神经表示, SIREN, 空间自适应, 频率泄漏, 哈希网格  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/](https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/)  
 
 ## 一句话总结
 

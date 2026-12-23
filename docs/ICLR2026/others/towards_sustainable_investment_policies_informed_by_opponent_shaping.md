@@ -7,6 +7,9 @@ tags:
 
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sustainable Investment Policies Informed by Opponent Shaping
 
 ## 论文信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 将公开
 - **领域**: 其他
 - **关键词**: Opponent Shaping, Advantage Alignment, 社会困境, ESG, 气候风险, InvestESG
+- **网页版**: [https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/](https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/)
 
 ## 一句话总结
 形式化证明 InvestESG 模拟环境在何种条件下构成社会困境，并应用 Advantage Alignment 对抗塑形算法引导经济智能体走向可持续投资均衡。

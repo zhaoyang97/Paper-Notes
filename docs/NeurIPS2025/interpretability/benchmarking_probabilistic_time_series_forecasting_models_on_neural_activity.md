@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18037](https://arxiv.org/abs/2510.18037)  
 **代码**: 待确认  
 **领域**: 神经科学 / 时间序列预测  
-**关键词**: 神经活动预测, 概率预测, 钙成像, 基准评测, 基础模型
+**关键词**: 神经活动预测, 概率预测, 钙成像, 基准评测, 基础模型  
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/](https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/)  
 
 ## 一句话总结
 首次系统评测 12 个概率时间序列预测模型在小鼠皮层钙成像数据上的表现，发现 PatchTST 一致最优（信息性预测窗口达 1.5 秒），零样本基础模型（Chronos）完全失败但微调后竞争力强，揭示神经活动的内在可预测性上限约 1.5 秒。

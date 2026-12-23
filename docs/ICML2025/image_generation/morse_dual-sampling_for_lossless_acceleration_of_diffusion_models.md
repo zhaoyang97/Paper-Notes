@@ -13,6 +13,9 @@ tags:
   - "无损加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Morse: Dual-Sampling for Lossless Acceleration of Diffusion Models
 
 **会议**: ICML2025  
@@ -20,7 +23,8 @@ tags:
 **代码**: [deep-optimization/Morse](https://github.com/deep-optimization/Morse)  
 **作者**: Chao Li, Jiawei Fan, Anbang Yao
 **领域**: 图像生成  
-**关键词**: 扩散模型加速, 双采样框架, 残差反馈, 跳步采样, 无损加速
+**关键词**: 扩散模型加速, 双采样框架, 残差反馈, 跳步采样, 无损加速  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/](https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/)  
 
 ## 一句话总结
 

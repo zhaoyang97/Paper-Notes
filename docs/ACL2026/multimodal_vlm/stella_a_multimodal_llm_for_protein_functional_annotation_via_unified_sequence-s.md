@@ -13,13 +13,17 @@ tags:
   - "OPI-Struc"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STELLA: A Multimodal LLM for Protein Functional Annotation via Unified Sequence-Structure Encoding
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2506.03800](https://arxiv.org/abs/2506.03800)  
 **代码**: https://github.com/ocx-lab/STELLA  
 **领域**: 多模态VLM / 蛋白功能注释  
-**关键词**: 蛋白功能注释、多模态LLM、ESM3、结构-序列编码、OPI-Struc
+**关键词**: 蛋白功能注释、多模态LLM、ESM3、结构-序列编码、OPI-Struc  
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/](https://papernotes.org/ACL2026/multimodal_vlm/stella_a_multimodal_llm_for_protein_functional_annotation_via_unified_sequence-s/)  
 
 ## 一句话总结
 STELLA 将 ESM3 的统一序列-结构蛋白表示接入 Llama-3.1-8B-Instruct，通过两阶段多模态指令调优完成蛋白功能描述和酶催化反应预测，并在 OPI-Struc 系列基准上刷新多项功能注释指标。

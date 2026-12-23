@@ -13,13 +13,17 @@ tags:
   - "LLM-teacher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Video-Text Understanding: Retrieval from Counterfactually Augmented Data
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.13094](https://arxiv.org/abs/2407.13094)  
 **代码**: 有（项目页面）  
 **领域**: 视频理解 / 视觉-语言  
-**关键词**: video-text understanding, counterfactual augmentation, action semantics, contrastive learning, LLM-teacher
+**关键词**: video-text understanding, counterfactual augmentation, action semantics, contrastive learning, LLM-teacher  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/](https://papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)  
 
 ## 一句话总结
 提出反事实增强数据检索（RCAD）任务和 Feint6K 数据集，揭示 SOTA 视频文本模型在动作语义理解上远落后于人类（InternVideo 58.2% vs 人类 95.2%），并提出 LLM-teacher 通过 LLM 知识蒸馏改善动作嵌入学习。

@@ -13,13 +13,17 @@ tags:
   - "服装纹理保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTON 360: High-Fidelity Virtual Try-On from Any Viewing Direction
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.12165](https://arxiv.org/abs/2503.12165)  
 **代码**: [项目页面](https://scnuhealthy.github.io/VTON360)  
 **领域**: 人体理解  
-**关键词**: 3D虚拟试穿, 多视角一致性, 高斯溅射, 扩散模型, 服装纹理保持
+**关键词**: 3D虚拟试穿, 多视角一致性, 高斯溅射, 扩散模型, 服装纹理保持  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/](https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/)  
 
 ## 一句话总结
 

@@ -13,6 +13,9 @@ tags:
   - "伪标签"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActionVOS: Actions as Prompts for Video Object Segmentation
 
 **会议**: ECCV 2024  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/ut-vision/ActionVOS](https://github.com/ut-vision/ActionVOS)  
 **领域**: 视频理解 / 视频物体分割  
 **关键词**: Referring Video Object Segmentation, 动作提示, 主动物体分割, 第一人称视觉, 伪标签  
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)  
 
 ## 一句话总结
 提出ActionVOS——一种以人类动作叙述作为额外语言提示的Referring Video Object Segmentation新设定，通过无参数的动作感知标注模块生成伪标签，并设计动作引导的focal loss来抑制假阳性，在VISOR上将非活跃物体的误分割降低35.6% mIoU，同时在VOST/VSCOS上对状态变化物体的分割提升3.0% mIoU。

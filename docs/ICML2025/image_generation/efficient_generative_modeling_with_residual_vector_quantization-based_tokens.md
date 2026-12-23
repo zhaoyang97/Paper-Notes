@@ -13,13 +13,17 @@ tags:
   - "高效生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Generative Modeling with Residual Vector Quantization-Based Tokens
 
 **会议**: ICML2025  
 **arXiv**: [2412.10208](https://arxiv.org/abs/2412.10208)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: ResGen, 残差向量量化, 掩码预测, 离散扩散, 高效生成
+**关键词**: ResGen, 残差向量量化, 掩码预测, 离散扩散, 高效生成  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/](https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/)  
 
 ## 一句话总结
 ResGen 通过直接预测累积RVQ嵌入而非单个令牌，解耦了生成迭代次数与序列长度和量化深度的关系，实现了高保真、快速采样的高效生成模型。

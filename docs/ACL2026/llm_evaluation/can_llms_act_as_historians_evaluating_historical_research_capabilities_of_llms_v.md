@@ -13,13 +13,17 @@ tags:
   - "历史推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Act as Historians? Evaluating Historical Research Capabilities of LLMs via the Chinese Imperial Examination
 
 **会议**: ACL 2026  
 **arXiv**: [2604.24690](https://arxiv.org/abs/2604.24690)  
 **代码**: https://github.com/inclusionAI/ABench/tree/main/ProHist-Bench  
 **领域**: LLM 评测 / 历史研究  
-**关键词**: ProHist-Bench, 科举, rubric 评测, LLM-as-judge, 历史推理
+**关键词**: ProHist-Bench, 科举, rubric 评测, LLM-as-judge, 历史推理  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/](https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/)  
 
 ## 一句话总结
 本文构建 ProHist-Bench：以中国 1300 年科举史为锚点、由历史学家手写 400 道专家级题目和 10,891 条细粒度 rubric，评测 18 个 SOTA LLM 的专业历史研究能力——结果最强的 Gemini-3-Pro 和 Qwen3-235B 的 Rubric Score 也仅约 28，远低于开卷历史学家。

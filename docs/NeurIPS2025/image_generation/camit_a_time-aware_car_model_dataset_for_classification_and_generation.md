@@ -13,13 +13,17 @@ tags:
   - "汽车模型识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaMiT: A Time-Aware Car Model Dataset for Classification and Generation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17626](https://arxiv.org/abs/2510.17626)  
 **代码**: [GitHub](https://github.com/lin-frederic/CaMiT)  
 **领域**: 图像生成  
-**关键词**: 时序数据集, 细粒度分类, 持续学习, 时间感知生成, 汽车模型识别
+**关键词**: 时序数据集, 细粒度分类, 持续学习, 时间感知生成, 汽车模型识别  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/](https://papernotes.org/NeurIPS2025/image_generation/camit_a_time-aware_car_model_dataset_for_classification_and_generation/)  
 
 ## 一句话总结
 

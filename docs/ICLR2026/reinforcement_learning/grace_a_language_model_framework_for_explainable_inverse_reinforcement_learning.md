@@ -13,6 +13,9 @@ tags:
   - "可解释性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRACE: A Language Model Framework for Explainable Inverse Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 强化学习 / 逆强化学习  
 **关键词**: 逆强化学习, 奖励即代码, 大语言模型, 进化搜索, 可解释性  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/)  
 
 ## 一句话总结
 GRACE 把逆强化学习的奖励模型从黑箱神经网络换成"可执行 Python 代码"，用代码 LLM 在进化搜索里仅凭专家轨迹（无任务描述、无真值奖励）反推出一个可读、可验证的奖励函数。

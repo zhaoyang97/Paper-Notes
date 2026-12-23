@@ -13,13 +13,17 @@ tags:
   - "DPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyID: Ultra-Fidelity Universal Identity-Preserving Video Generation from Any Visual References
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_AnyID_Ultra-Fidelity_Universal_Identity-Preserving_Video_Generation_from_Any_Visual_References_CVPR_2026_paper.html)  
 **代码**: 项目页 https://johnneywang.github.io/AnyID-webpage（代码待确认）  
 **领域**: 视频生成 / 扩散模型  
-**关键词**: 身份保持视频生成、多参考、差分提示词、扩散 Transformer、DPO
+**关键词**: 身份保持视频生成、多参考、差分提示词、扩散 Transformer、DPO  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/](https://papernotes.org/CVPR2026/video_generation/anyid_ultra-fidelity_universal_identity-preserving_video_generation_from_any_vis/)  
 
 ## 一句话总结
 AnyID 把"身份保持视频生成"从"只能用一张脸"扩展成"可以喂任意多张人脸/半身像/视频片段"，用一个预训练 VAE 把这些异构参考统一编码进 DiT，再指定一张主参考当锚点、配上只描述"变化"的差分提示词来做精确属性控制，最后用人类偏好 DPO 微调，在身份保真和提示可控性两个维度大幅领先现有单参考方法。

@@ -12,13 +12,17 @@ tags:
   - "开放集识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drainage: A Unifying Framework for Addressing Class Uncertainty
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Taha_Drainage_A_Unifying_Framework_for_Addressing_Class_Uncertainty_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZKI-PH-ImageAnalysis/Drainage  
 **领域**: 噪声标签学习 / 鲁棒损失 / 开放集识别  
-**关键词**: 标签噪声, 类别不确定性, 排水节点, 鲁棒损失, 开放集识别
+**关键词**: 标签噪声, 类别不确定性, 排水节点, 鲁棒损失, 开放集识别  
+**网页版**: [https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/](https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/)  
 
 ## 一句话总结
 在分类网络的输出层额外加一个"排水节点"(drainage node)并配一个从交叉熵推广出来的"排水损失",让歧义、异常或被错标的样本把概率质量倒进这个节点而不是被强行塞进某个错误类别,从而在高噪声场景下比一众鲁棒损失高出最多 10% 准确率,并能直接复用为开放集识别的拒识器。

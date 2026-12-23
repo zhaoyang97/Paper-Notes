@@ -12,13 +12,17 @@ tags:
   - "EM框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noisy-Pair Robust Representation Alignment for Positive-Unlabeled Learning
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.01278](https://arxiv.org/abs/2510.01278)  
 **代码**: [https://github.com/Hengwei-Zhao96/NcPU](https://github.com/Hengwei-Zhao96/NcPU)  
 **领域**: 其他 / 弱监督学习  
-**关键词**: PU学习, 非对比表示学习, 噪声对鲁棒, 伪标签消歧, EM框架
+**关键词**: PU学习, 非对比表示学习, 噪声对鲁棒, 伪标签消歧, EM框架  
+**网页版**: [https://papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/](https://papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/)  
 
 ## 一句话总结
 

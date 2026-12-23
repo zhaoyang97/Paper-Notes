@@ -13,13 +13,17 @@ tags:
   - "世界模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dyna-Mind: Learning to Simulate from Experience for Better AI Agents
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=F848aPzCJy](https://openreview.net/forum?id=F848aPzCJy)  
 **代码**: https://github.com/jasonyux/Dyna-Mind  
 **领域**: LLM Agent / 强化学习 / 世界模型  
-**关键词**: 智能体, 心理模拟, 长程任务, GRPO, 世界模型
+**关键词**: 智能体, 心理模拟, 长程任务, GRPO, 世界模型  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/](https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/)  
 
 ## 一句话总结
 Dyna-Mind 用"先把真实环境交互搭成搜索树、再蒸馏成一段含模拟的推理"（RESIM）教会 (V)LM 智能体在动手前先在脑子里推演几步未来，再用一种把"真实未来状态"灌进 RL 的 Dyna-GRPO 在线强化这种模拟能力，从而在 Sokoban、ALFWorld、AndroidWorld 三个长程交互任务上显著超过 GRPO/RLOO 和 Dyna-Think。

@@ -15,13 +15,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StolenLoRA: Exploring LoRA Extraction Attacks via Synthetic Data
 
 **会议**: ICCV 2025  
 **arXiv**: [2509.23594](https://arxiv.org/abs/2509.23594)  
 **代码**: 待确认  
 **领域**: 模型安全 / 模型提取攻击 / LoRA / 参数高效微调  
-**关键词**: LoRA extraction, model extraction attack, PEFT, synthetic data, Stable Diffusion, disagreement-based semi-supervised learning, LLM-driven prompting
+**关键词**: LoRA extraction, model extraction attack, PEFT, synthetic data, Stable Diffusion, disagreement-based semi-supervised learning, LLM-driven prompting  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/](https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/)  
 
 ## 一句话总结
 StolenLoRA 首次提出针对 LoRA 自适应模型的模型提取攻击方向，利用 LLM 驱动的 Stable Diffusion 生成高质量合成数据替代真实数据集搜索，并设计基于分歧的半监督学习（DSL）策略通过选择性查询最大化信息增益，仅需 10k 次查询即可达到高达 96.60% 的攻击成功率，揭示了 LoRA 适配模型的严重安全漏洞。

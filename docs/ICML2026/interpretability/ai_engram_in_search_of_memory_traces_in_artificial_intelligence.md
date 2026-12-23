@@ -13,6 +13,9 @@ tags:
   - "组合式遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Engram: In Search of Memory Traces in Artificial Intelligence
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/jeakwon/ai-engram  
 **领域**: 可解释性 / 知识编辑 / 机器遗忘  
 **关键词**: 记忆痕迹, 神经科学约束, 闭式解, Fisher 信息几何, 组合式遗忘  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/](https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/)  
 
 ## 一句话总结
 把神经科学里"engram（记忆痕迹）"的四条经典判据（特异性、再激活、充分性、必要性）翻译成参数空间上的代数约束，从而推出一个**只需输入统计量、一次前向就能算出**的闭式估计器，把某个概念在网络权重里对应的因果子成分单独"抠"出来，使得任意知识可以通过简单的线性加减被注入或抹除——并证明这个生物学动机的解恰好等价于 Fisher 度量下的自然梯度投影。

@@ -12,6 +12,9 @@ tags:
   - "信息几何"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Euclidean Gossip: KL-Barycentric Consensus on Heterogeneous and Imbalanced Images
 
 **会议**: CVPR 2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: https://github.com/x-lu/Beyond-euclidean-gossip  
 **领域**: 分布式优化 / 去中心化学习  
 **关键词**: 去中心化学习, 变分推断, 自然梯度, KL重心, 信息几何  
+**网页版**: [https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/](https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/)  
 
 ## 一句话总结
 针对完全去中心化训练在 non-i.i.d. 数据和客户端规模不均衡下崩坏的问题，本文把"邻居间平均模型参数"这个 Euclidean gossip 操作，换成在指数族期望参数空间里做线性混合——它恰好等价于一次曲率感知的 KL 重心共识（自然梯度步），无需构造或求逆 Fisher 矩阵就把单轮复杂度从 $O(d^3)$ 降到 $O(d)$，并给出一个开销与 Adam 几乎相同的实现 KL-consensus Adam，在 CIFAR-100 上比 Euclidean 共识基线高出约 20% 准确率。

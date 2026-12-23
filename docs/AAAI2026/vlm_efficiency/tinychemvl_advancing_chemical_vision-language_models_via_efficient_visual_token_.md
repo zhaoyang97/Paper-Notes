@@ -13,13 +13,17 @@ tags:
   - "小模型高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TinyChemVL: Advancing Chemical Vision-Language Models via Efficient Visual Token Reduction and Complex Reaction Tasks
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.06283](https://arxiv.org/abs/2511.06283)  
 **代码**: [https://github.com/xxlllz/TinyChemVL](https://github.com/xxlllz/TinyChemVL)  
 **领域**: 多模态VLM  
-**关键词**: 化学VLM, 视觉token压缩, 分子识别, 反应预测, 小模型高效推理
+**关键词**: 化学VLM, 视觉token压缩, 分子识别, 反应预测, 小模型高效推理  
+**网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/](https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/)  
 
 ## 一句话总结
 TinyChemVL 是一个仅4B参数的化学领域VLM，通过自适应token合并与剪枝策略将视觉token压缩至原来的1/16，并引入反应级别任务和基准ChemRxn-V，在分子和反应级别的视觉化学任务上达到SOTA性能，同时显著提升推理和训练速度。

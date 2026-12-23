@@ -13,13 +13,17 @@ tags:
   - "训练-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Caching to Accelerate Your Off-the-Shelf Diffusion Model
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.15682](https://arxiv.org/abs/2506.15682)  
 **代码**: 有 ([项目页面](https://research.aniaggarwal.com/ecad))  
 **领域**: 图像生成  
-**关键词**: 扩散模型加速, 缓存调度, 遗传算法, Pareto优化, 训练-free
+**关键词**: 扩散模型加速, 缓存调度, 遗传算法, Pareto优化, 训练-free  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/)  
 
 ## 一句话总结
 

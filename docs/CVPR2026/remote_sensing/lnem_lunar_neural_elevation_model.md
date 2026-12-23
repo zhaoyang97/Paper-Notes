@@ -13,13 +13,17 @@ tags:
   - "阴影建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LNEM: Lunar Neural Elevation Model
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_LNEM_Lunar_Neural_Elevation_Model_CVPR_2026_paper.html)  
 **代码**: https://viewlab-group.github.io/LNEM/ (项目页)  
 **领域**: 遥感 / 行星测绘 / 神经体渲染  
-**关键词**: 月面DEM, 推扫式相机, 严格传感器模型, 神经体渲染, 阴影建模
+**关键词**: 月面DEM, 推扫式相机, 严格传感器模型, 神经体渲染, 阴影建模  
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/](https://papernotes.org/CVPR2026/remote_sensing/lnem_lunar_neural_elevation_model/)  
 
 ## 一句话总结
 首个把推扫式相机的严格传感器模型（RSM）显式嵌进神经体渲染的月面 DEM 重建框架，配套一套从原始轨道影像生成几何一致输入的 Lunar Studio 数据管线，在多传感器、多光照条件下重建出几何一致的高保真月面高程模型。

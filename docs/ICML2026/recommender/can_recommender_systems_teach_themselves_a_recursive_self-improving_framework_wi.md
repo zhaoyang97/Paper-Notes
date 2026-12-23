@@ -13,13 +13,17 @@ tags:
   - "隐式正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control
 
 **会议**: ICML 2026  
 **arXiv**: [2602.15659](https://arxiv.org/abs/2602.15659)  
 **代码**: https://github.com/USTC-StarTeam/RSIR  
 **领域**: 推荐系统 / 数据增强 / 自训练  
-**关键词**: 序列推荐、自训练、数据稀疏、保真度控制、隐式正则化
+**关键词**: 序列推荐、自训练、数据稀疏、保真度控制、隐式正则化  
+**网页版**: [https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/](https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/)  
 
 ## 一句话总结
 RSIR 让序列推荐模型用自身预测能力生成新的合成用户交互序列、再训练一个新模型，并用基于排名的"保真度检查"过滤掉偏离用户偏好流形的样本，防止 self-consuming model collapse；在 4 个数据集 × 3 个主流 backbone 上稳定提升 NDCG/Recall 4–11%，并理论上证明该过程等价于沿用户偏好流形切空间的隐式正则化。

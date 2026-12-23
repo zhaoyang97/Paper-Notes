@@ -13,6 +13,9 @@ tags:
   - "训练-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deeper Thought, Weaker Aim: Understanding and Mitigating Perceptual Impairment during Reasoning in Multimodal Large Language Models
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Ivine11/VRGA  
 **领域**: 多模态VLM  
 **关键词**: MLLM推理, 注意力分散, 视觉接地, 注意力头选择, 训练-free  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/](https://papernotes.org/CVPR2026/vlm_reasoning/deeper_thought_weaker_aim_understanding_and_mitigating_perceptual_impairment_dur/)  
 
 ## 一句话总结
 本文发现多模态大模型在「想得越多」的 CoT 推理模式下视觉注意力会**空间发散**、漂离问题相关区域（看得越久、瞄得越偏），并据此提出免训练的 VRGA 框架：用「熵-聚焦」准则自动挑出真正处理视觉的注意力头、定位问题相关区域、再在生成阶段对这些区域加权，从而在不重训模型的前提下恢复视觉接地、降低跑题、提升 VQA 综合得分（跨模型规模 1–6 分）。

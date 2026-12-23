@@ -13,13 +13,17 @@ tags:
   - "能力诊断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can MLLMs Reason Beyond Language? VisReason: A Comprehensive Benchmark for Vision-Centric Reasoning
 
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.25364](https://arxiv.org/abs/2605.25364)  
 **代码**: https://github.com/CASIA-IVA-Lab/VisReason  
 **领域**: 多模态VLM / 视觉推理 / Benchmark  
-**关键词**: 视觉中心推理、多模态评测、视觉 grounding、CoT、能力诊断
+**关键词**: 视觉中心推理、多模态评测、视觉 grounding、CoT、能力诊断  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/](https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/)  
 
 ## 一句话总结
 VisReason 构建了一个包含 1,505 道日常视觉推理题的多模态 benchmark，专门测试模型是否能直接基于视觉证据推理，结果显示最强模型平均准确率也只有 47.5%，显著低于人类 71.4%，且 CoT 与更大推理预算只能带来有限提升。

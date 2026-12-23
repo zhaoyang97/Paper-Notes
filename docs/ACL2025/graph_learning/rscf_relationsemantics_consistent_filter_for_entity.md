@@ -13,13 +13,17 @@ tags:
   - "plug-in"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSCF: Relation-Semantics Consistent Filter for Entity Embedding of Knowledge Graph
 
 **会议**: ACL 2025  
 **arXiv**: [2505.20813](https://arxiv.org/abs/2505.20813)  
 **代码**: 有  
 **领域**: 图学习  
-**关键词**: KGE, entity transformation, relation semantics, consistency, plug-in
+**关键词**: KGE, entity transformation, relation semantics, consistency, plug-in  
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/](https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/)  
 
 ## 一句话总结
 提出 RSCF 插件式 KGE 方法，通过共享仿射变换 + 根植实体变换 + 归一化三特征确保"语义相似的关系产生相似的实体变换"（关系语义一致性），在距离模型和张量分解模型上均显著超越 SOTA，并从理论和实验上验证了一致性保持率。

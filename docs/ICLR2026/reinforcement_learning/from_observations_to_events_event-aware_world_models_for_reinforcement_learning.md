@@ -13,6 +13,9 @@ tags:
   - "视觉泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/from_observations_to_events_event-aware_world_models_for_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/from_observations_to_events_event-aware_world_models_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Observations to Events: Event-Aware World Models for Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/MarquisDarwin/EAWM](https://github.com/MarquisDarwin/EAWM)  
 **领域**: reinforcement learning  
 **关键词**: 模型基强化学习, 世界模型, 事件感知表征, 样本效率, 视觉泛化  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/from_observations_to_events_event-aware_world_models_for_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/from_observations_to_events_event-aware_world_models_for_reinforcement_learning/)  
 
 ## 一句话总结
 受认知科学"人类把连续感知流切分成离散事件"启发，本文提出通用框架 EAWM，让世界模型在预测未来观测之外**额外预测"事件"**（亮度/数值/类别的显著变化），从而学到紧凑的运动学表征，把 DreamerV3、Simulus 等强基线在 Atari/Craftax/DMC 等 benchmark 上提升 10%–45%。

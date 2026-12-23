@@ -13,13 +13,17 @@ tags:
   - "LLM internals"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Trilemma of Truth in Large Language Models
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23921](https://arxiv.org/abs/2506.23921)  
 **代码**: [GitHub](https://github.com/carlomarxdk/trilemma-of-truth)  
 **领域**: LLM NLP / 可解释性 / 真实性探测  
-**关键词**: veracity probing, multiple-instance learning, conformal prediction, truth direction, LLM internals
+**关键词**: veracity probing, multiple-instance learning, conformal prediction, truth direction, LLM internals  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/)  
 
 ## 一句话总结
 提出 sAwMIL（稀疏感知多实例学习）三类探测框架，结合 MIL 和保形预测，将 LLM 内部激活分类为 true/false/neither，揭示真假信号并非简单的双向对称编码，而是跨越多维子空间的分布式表征。

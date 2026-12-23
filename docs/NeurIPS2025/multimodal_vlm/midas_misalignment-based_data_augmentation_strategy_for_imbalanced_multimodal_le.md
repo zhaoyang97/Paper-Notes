@@ -13,13 +13,17 @@ tags:
   - "hard-sample weighting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIDAS: Misalignment-based Data Augmentation Strategy for Imbalanced Multimodal Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25831](https://arxiv.org/abs/2509.25831)  
 **代码**: 待确认  
 **领域**: 多模态VLM / 多模态学习 / 数据增强  
-**关键词**: modality imbalance, data augmentation, misaligned samples, weak-modality weighting, hard-sample weighting
+**关键词**: modality imbalance, data augmentation, misaligned samples, weak-modality weighting, hard-sample weighting  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/](https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/)  
 
 ## 一句话总结
 首次提出将跨模态不对齐样本作为有监督训练信号（而非噪声/干扰）来缓解多模态学习中的模态不平衡问题，设计 MIDAS 数据增强框架：通过置信度标注不对齐样本 + 弱模态加权 + 难样本加权三重机制，在四个多模态分类基准上显著超越现有方法。

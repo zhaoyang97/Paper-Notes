@@ -13,13 +13,17 @@ tags:
   - "评估可靠性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study
 
 **会议**: ACL 2026  
 **arXiv**: [2602.00758](https://arxiv.org/abs/2602.00758)  
 **代码**: [GitHub](https://github.com/theolivecode/WebDataLeakageAudit)  
 **领域**: 时间序列  
-**关键词**: 时间泄漏, 日期过滤, 回顾性预测, 搜索引擎审计, 评估可靠性
+**关键词**: 时间泄漏, 日期过滤, 回顾性预测, 搜索引擎审计, 评估可靠性  
+**网页版**: [https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/](https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/)  
 
 ## 一句话总结
 

@@ -14,13 +14,17 @@ tags:
   - "test-time composition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trinity: An Evolved LLM Coordinator
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.04695](https://arxiv.org/abs/2512.04695)  
 **代码**: 无（Sakana AI）  
 **领域**: 强化学习 / LLM协作  
-**关键词**: LLM协调, 模型组合, 进化策略, CMA-ES, 多角色协作, test-time composition
+**关键词**: LLM协调, 模型组合, 进化策略, CMA-ES, 多角色协作, test-time composition  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/](https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/)  
 
 ## 一句话总结
 Trinity设计了一个轻量级coordinator（0.6B SLM + ~10K可训练参数的head），通过sep-CMA-ES优化，在多轮对话中将查询分配给不同LLM并指定Thinker/Worker/Verifier三种角色，在LiveCodeBench上达到86.2% pass@1的SOTA，在4个分布内和4个分布外任务上一致超越所有单模型和多agent基线。

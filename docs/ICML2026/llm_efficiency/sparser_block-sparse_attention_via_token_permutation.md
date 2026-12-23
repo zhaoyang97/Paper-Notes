@@ -13,13 +13,17 @@ tags:
   - "Heavy Hitter"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparser Block-Sparse Attention via Token Permutation
 
 **会议**: ICML 2026  
 **arXiv**: [2510.21270](https://arxiv.org/abs/2510.21270)  
 **代码**: https://github.com/xinghaow99/pbs-attn (有)  
 **领域**: LLM效率 / 长上下文 / 稀疏注意力  
-**关键词**: 块稀疏注意力, Token Permutation, 长上下文 Prefilling, FlashAttention, Heavy Hitter
+**关键词**: 块稀疏注意力, Token Permutation, 长上下文 Prefilling, FlashAttention, Heavy Hitter  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/](https://papernotes.org/ICML2026/llm_efficiency/sparser_block-sparse_attention_via_token_permutation/)  
 
 ## 一句话总结
 本文提出 PBS-Attn，利用注意力的置换不变性，先按"全局重要性"对 key 在段内重排，把散落各处的 heavy hitter 聚拢成连续高密度块，再做块稀疏计算，从而在保持精度近乎追平 full attention 的同时，把长上下文 prefilling 端到端加速最高 2.75 倍。

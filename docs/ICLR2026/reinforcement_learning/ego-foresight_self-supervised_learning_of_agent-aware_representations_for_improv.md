@@ -13,6 +13,9 @@ tags:
   - "具身适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego-Foresight: Self-supervised Learning of Agent-Aware Representations for Improved RL
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://mserranunes.github.io/ego-foresight](https://mserranunes.github.io/ego-foresight)  
 **领域**: 强化学习 / 自监督表示学习 / 视觉控制  
 **关键词**: 智能体-环境解耦, 运动预测, 自监督辅助任务, 样本效率, 具身适应  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/](https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/)  
 
 ## 一句话总结
 受人类"运动预测"启发，Ego-Foresight 用"智能体动起来时其身体配置可被未来动作预测"这一线索，**无需任何监督掩码**就把智能体特征从场景特征中解耦出来，作为辅助任务接到 DrQ-v2 和 TD-MPC2 上，显著提升视觉 RL 的样本效率与性能。

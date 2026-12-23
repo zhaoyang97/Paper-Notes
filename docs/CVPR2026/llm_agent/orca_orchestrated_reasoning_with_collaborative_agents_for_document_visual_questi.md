@@ -13,13 +13,17 @@ tags:
   - "条件激活"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lassoued_ORCA_Orchestrated_Reasoning_with_Collaborative_Agents_for_Document_Visual_Question_CVPR_2026_paper.html)  
 **代码**: https://github.com/AymenLass/ORCA  
 **领域**: Agent / 多模态文档理解  
-**关键词**: DocVQA、多智能体、推理引导路由、对抗式验证、条件激活
+**关键词**: DocVQA、多智能体、推理引导路由、对抗式验证、条件激活  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/](https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/)  
 
 ## 一句话总结
 ORCA 把单页文档问答（DocVQA）做成一条五阶段多智能体流水线——先用思考 agent 把问题拆成推理路径，再按内容类型路由并编排九个专精 agent 作答，仅在专家答案与思考答案不一致时才触发压力测试与正反方辩论验证，最后做格式校正——在三个文档理解基准上几乎全面超越单模型 SOTA，且辩论只在 8.3% 的样本上激活、把算力集中在真正存疑的难例上。

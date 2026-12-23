@@ -13,6 +13,9 @@ tags:
   - "工业缺陷检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnoStyler: Text-Driven Localized Anomaly Generation via Lightweight Style Transfer
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/yulimso/AnoStyler](https://github.com/yulimso/AnoStyler)  
 **领域**: 图像生成  
 **关键词**: 异常生成, 零样本, 风格迁移, CLIP, 工业缺陷检测  
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/](https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/)  
 
 ## 一句话总结
 将零样本异常生成建模为文本引导的局部风格迁移问题，通过轻量级U-Net + CLIP损失将正常图像的掩码区域风格化为语义对齐的异常图像，在MVTec-AD和VisA上以263M参数（仅0.61M可训练）超越扩散模型基线，同时显著提升下游异常检测性能。

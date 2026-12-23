@@ -13,13 +13,17 @@ tags:
   - "样本级自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Theoretic Decomposition for Multimodal Interaction Learning
 
 **会议**: CVPR 2026  
 **arXiv**: [2606.11614](https://arxiv.org/abs/2606.11614)  
 **代码**: https://github.com/GeWu-Lab/DMIL (有)  
 **领域**: 多模态VLM  
-**关键词**: 多模态交互, 信息分解, 冗余/独有/协同, 变分推断, 样本级自适应
+**关键词**: 多模态交互, 信息分解, 冗余/独有/协同, 变分推断, 样本级自适应  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/)  
 
 ## 一句话总结
 本文从信息论视角指出"多模态交互（冗余 R / 独有 U / 协同 S）是逐样本动态变化的"，证明常规联合学习与模态集成各自只擅长其中一类交互，并提出 DMIL——用变分分解把表示显式拆成 R/U/S 三类成分、再用三阶段微调有针对性地强化它们，从而在不同交互构成的样本上都能拿到最优表现。

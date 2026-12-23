@@ -13,13 +13,17 @@ tags:
   - "因果掩码松弛"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14337](https://arxiv.org/abs/2603.14337)  
 **代码**: [https://github.com/kaistmm/Outro](https://github.com/kaistmm/Outro)  
 **领域**: LLM 与 NLP  
-**关键词**: Attention Sink, Omni-LLM, 全模态解码, 无训练推理调制, 因果掩码松弛
+**关键词**: Attention Sink, Omni-LLM, 全模态解码, 无训练推理调制, 因果掩码松弛  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni-llms/)  
 
 ## 一句话总结
 本文系统揭示了全模态大语言模型（Omni-LLMs）中注意力汇聚（Attention Sink）的全局偏置本质，推翻了汇聚头完全冗余的旧假设，并提出无需重训且仅增加 1.11 倍解码延迟的 OutRo 策略，通过自适应门控旋转与因果掩码单次松弛显著提升多模态推理能力。

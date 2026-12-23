@@ -13,13 +13,17 @@ tags:
   - "物理合理性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/geodexgrasp_geometry-aware_generation_for_data-efficient_and_physics-plausible_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/geodexgrasp_geometry-aware_generation_for_data-efficient_and_physics-plausible_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDexGrasp: Geometry-aware Generation for Data-efficient and Physics-plausible Dexterous Grasping
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_GeoDexGrasp_Geometry-aware_Generation_for_Data-efficient_and_Physics-plausible_Dexterous_Grasping_CVPR_2026_paper.html)  
 **代码**: https://xjtbinghan.github.io/GDG.github.io （项目页）  
 **领域**: 机器人 / 灵巧抓取  
-**关键词**: 灵巧抓取, SIM(3)等变, 几何表征, 扩散模型, 物理合理性
+**关键词**: 灵巧抓取, SIM(3)等变, 几何表征, 扩散模型, 物理合理性  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/geodexgrasp_geometry-aware_generation_for_data-efficient_and_physics-plausible_d/](https://papernotes.org/CVPR2026/robotics/geodexgrasp_geometry-aware_generation_for_data-efficient_and_physics-plausible_d/)  
 
 ## 一句话总结
 GeoDexGrasp 用一个 SIM(3) 等变网络配合自监督解耦预训练，从点云里抽出可解释、可迁移的形状/尺寸/位姿/交互方向四类几何表征，再把灵巧抓取拆成「SO(3) 流形上的根旋转生成 + 欧氏空间里的手指关节扩散生成」两段解耦流程，用不到 SOTA 五分之一的参数量做到了相当的成功率，并把穿透深度降了约 40%。

@@ -13,13 +13,17 @@ tags:
   - "基础模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatPedia: A Universal Generative Foundation for High-Fidelity Material Synthesis
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_MatPedia_A_Universal_Generative_Foundation_for_High-Fidelity_Material_Synthesis_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型 / PBR 材质合成  
-**关键词**: PBR 材质, 联合表征, 视频扩散, 内在分解, 基础模型
+**关键词**: PBR 材质, 联合表征, 视频扩散, 内在分解, 基础模型  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/](https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/)  
 
 ## 一句话总结
 MatPedia 把"贴图 RGB + 四张 PBR 贴图"编码成一段 5 帧序列、套用视频扩散架构来联合建模，从而用单一模型统一文本生材质、图像生材质、内在分解三类任务，并能借助海量纯 RGB 图片训练，在原生 1024×1024 分辨率上超越此前专用方法。

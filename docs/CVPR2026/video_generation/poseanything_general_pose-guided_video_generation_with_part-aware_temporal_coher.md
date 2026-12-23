@@ -13,13 +13,17 @@ tags:
   - "相机运动控制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseAnything: General Pose-guided Video Generation with Part-aware Temporal Coherence
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PoseAnything_General_Pose-guided_Video_Generation_with_Part-aware_Temporal_Coherence_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://ryan-w2024.github.io/project/PoseAnything/）  
 **领域**: 视频生成 / 可控生成  
-**关键词**: 姿态引导视频生成、通用骨架、部件级一致性、解耦 CFG、相机运动控制
+**关键词**: 姿态引导视频生成、通用骨架、部件级一致性、解耦 CFG、相机运动控制  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/](https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/)  
 
 ## 一句话总结
 PoseAnything 让姿态引导的视频生成第一次摆脱"只能驱动人体"的限制，给定首帧 + 任意主体的骨架序列就能生成对应运动的视频；它靠"部件感知时序一致性模块"把外观一致性细化到身体局部，靠"主体-相机运动解耦 CFG"首次实现相机运动的独立可控，并放出 5 万对非人姿态-视频数据集 XPose，在 TikTok（人体）和自建非人 benchmark 上全面超过 SOTA。

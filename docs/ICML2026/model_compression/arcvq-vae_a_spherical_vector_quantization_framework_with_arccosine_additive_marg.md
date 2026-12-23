@@ -13,13 +13,17 @@ tags:
   - "码本利用率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArcVQ-VAE: A Spherical Vector Quantization Framework with ArcCosine Additive Margin
 
 **会议**: ICML 2026  
 **arXiv**: [2605.13517](https://arxiv.org/abs/2605.13517)  
 **代码**: https://github.com/goals4292/ArcVQ-VAE  
 **领域**: VQ-VAE / 图像生成 / 离散表示  
-**关键词**: 码本坍塌, 角度 margin, 球面学习, 范数正则, 码本利用率
+**关键词**: 码本坍塌, 角度 margin, 球面学习, 范数正则, 码本利用率  
+**网页版**: [https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/](https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/)  
 
 ## 一句话总结
 作者诊断出 VQ-VAE 的码本坍塌根源是"码本向量 ℓ2 范数失衡 + 几何聚集"，于是提出 SAMP：Ball-Bounded Norm Regularization 把所有码本向量约束在时变 Euclidean 球内、ArcCosine Additive Margin Loss 借鉴 ArcFace 在球面上推开 latent 向量，从而让码本均匀分散、利用率大幅上升，在 ImageNet 重建和生成 FID 上都击败主流 VQ-VAE 变体。

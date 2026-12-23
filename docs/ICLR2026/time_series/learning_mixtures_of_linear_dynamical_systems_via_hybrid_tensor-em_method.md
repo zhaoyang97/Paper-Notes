@@ -13,6 +13,9 @@ tags:
   - "神经数据建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Mixtures of Linear Dynamical Systems via Hybrid Tensor-EM Method
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列 / 动态系统辨识  
 **关键词**: 线性动态系统混合 (MoLDS)、张量矩方法、同时矩阵对角化 (SMD)、Kalman EM、神经数据建模  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/](https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/)  
 
 ## 一句话总结
 本文提出一种混合 Tensor-EM 框架学习"线性动态系统混合 (MoLDS)":先用基于同时矩阵对角化 (SMD) 的张量矩方法做全局一致初始化,再用完整的 Kalman 滤波-平滑 EM 做局部精修,兼顾全局可辨识性与统计最优性,并首次把 MoLDS 成功用到非人灵长类的真实神经数据上。

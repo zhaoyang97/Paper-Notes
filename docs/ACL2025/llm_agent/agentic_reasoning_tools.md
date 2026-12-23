@@ -14,13 +14,17 @@ tags:
   - "DeepSeek-R1"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reasoning: A Streamlined Framework for Enhancing LLM Reasoning with Agentic Tools
 
 **会议**: ACL 2025  
 **arXiv**: [2502.04644](https://arxiv.org/abs/2502.04644)  
 **代码**: [https://github.com/theworldofagents/Agentic-Reasoning](https://github.com/theworldofagents/Agentic-Reasoning)  
 **领域**: LLM Agent / LLM推理  
-**关键词**: agentic reasoning, tool-use, mind-map, knowledge graph, web search, DeepSeek-R1
+**关键词**: agentic reasoning, tool-use, mind-map, knowledge graph, web search, DeepSeek-R1  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/](https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/)  
 
 ## 一句话总结
 Agentic Reasoning 提出了一个将 Web 搜索、代码执行和知识图谱记忆（Mind-Map）三种 Agent 工具集成到 LLM 推理过程中的框架，在 DeepSeek-R1 上将 Humanity's Last Exam 准确率从 9.4% 提升到 23.8%（+14.4%），GPQA 从 71.5% 到 81.2%，接近 OpenAI Deep Research 水平。

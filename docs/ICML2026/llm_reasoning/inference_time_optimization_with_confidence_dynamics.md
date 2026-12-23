@@ -13,13 +13,17 @@ tags:
   - "推理时缩放"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference Time Optimization with Confidence Dynamics
 
 **会议**: ICML2026  
 **arXiv**: [2605.25244](https://arxiv.org/abs/2605.25244)  
 **代码**: https://github.com/Accenture/CDG.git  
 **领域**: LLM推理  
-**关键词**: 置信度动态、Best-of-N、投票聚合、GRPO、推理时缩放
+**关键词**: 置信度动态、Best-of-N、投票聚合、GRPO、推理时缩放  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/](https://papernotes.org/ICML2026/llm_reasoning/inference_time_optimization_with_confidence_dynamics/)  
 
 ## 一句话总结
 作者发现在 LLM 多次采样推理中，正确轨迹的置信度沿 reasoning chain 系统性上升而错误轨迹衰减或下降，据此提出 CDG（Confidence Dynamic Gain）投票——把"尾段置信度 − 头段置信度"作为额外判别信号嵌入 Best-of-N 加权投票，在四个开源推理模型 × 四个数学奥赛 benchmark 上平均较 majority voting 提升 5.4%、较 DeepConf 提升 1.7~4.8%。

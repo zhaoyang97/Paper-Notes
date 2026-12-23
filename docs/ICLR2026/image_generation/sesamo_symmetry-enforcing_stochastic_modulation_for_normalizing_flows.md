@@ -13,13 +13,17 @@ tags:
   - "格点场论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SESaMo: Symmetry-Enforcing Stochastic Modulation for Normalizing Flows
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rHZCmYdNp](https://openreview.net/forum?id=5rHZCmYdNp)  
 **代码**: https://github.com/fifi-research/sesamo  
 **领域**: 生成模型 / 归一化流 / 科学计算  
-**关键词**: 归一化流, 对称性, 玻尔兹曼采样, 模式坍缩, 格点场论
+**关键词**: 归一化流, 对称性, 玻尔兹曼采样, 模式坍缩, 格点场论  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/](https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/)  
 
 ## 一句话总结
 SESaMo 提出"随机调制"机制，让归一化流先把先验分布搬进目标分布的某一个模式，再用一个由随机变量控制的对称变换把概率质量按学习到的权重铺到所有等价模式上，从而在无数据的变分推断里精确施加对称性、还能首次学到"破缺对称性"，在 8-高斯混合、复 $\phi^4$ 场论和 Hubbard 模型上把有效样本量做到接近 1。

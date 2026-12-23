@@ -13,13 +13,17 @@ tags:
   - "目标化保护"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Data Protection for Diffusion Model by Matching Training Trajectory
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.10433](https://arxiv.org/abs/2512.10433)  
 **代码**: 无  
 **领域**: 图像生成 / AI安全  
-**关键词**: 扩散模型数据保护, 训练轨迹匹配, 对抗扰动, 数据集蒸馏, 目标化保护
+**关键词**: 扩散模型数据保护, 训练轨迹匹配, 对抗扰动, 数据集蒸馏, 目标化保护  
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/](https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/)  
 
 ## 一句话总结
 TAFAP首次成功实现扩散模型目标化数据保护（TDP），通过训练轨迹匹配生成对抗扰动，使未授权微调将输出重定向至用户指定目标概念，同时保持高图像质量。

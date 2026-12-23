@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Parameter-Robust Avoid Problems with Unknown Feasibility using Reinforcement Learning
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://oswinso.xyz/fge](https://oswinso.xyz/fge)
 - **领域**: 强化学习
 - **关键词**: safe RL, Hamilton-Jacobi, robust optimization, feasibility, curriculum learning, MuJoCo
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/](https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/)
 
 ## 一句话总结
 提出 Feasibility-Guided Exploration (FGE)，同时识别可行参数子集并学习在该子集上安全的策略，解决可行性未知的参数鲁棒避障问题，在 MuJoCo 任务中比最佳现有方法多覆盖 50% 以上。

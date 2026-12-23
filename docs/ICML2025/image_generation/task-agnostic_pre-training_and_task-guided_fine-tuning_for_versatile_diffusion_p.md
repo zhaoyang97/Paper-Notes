@@ -14,13 +14,17 @@ tags:
   - "行为克隆正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Agnostic Pre-training and Task-Guided Fine-tuning for Versatile Diffusion Planner
 
 **会议**: ICML2025  
 **arXiv**: [2409.19949](https://arxiv.org/abs/2409.19949)  
 **代码**: 待确认  
 **领域**: 扩散模型 / 强化学习 / 多任务规划  
-**关键词**: 扩散模型, 多任务RL, 预训练-微调, 次优数据, 策略梯度, 行为克隆正则化
+**关键词**: 扩散模型, 多任务RL, 预训练-微调, 次优数据, 策略梯度, 行为克隆正则化  
+**网页版**: [https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/](https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/)  
 
 ## 一句话总结
 提出 SODP 框架：先用大量无奖励标签的次优多任务轨迹预训练扩散规划器，再用基于策略梯度的 RL 微调快速适配下游任务，并引入 BC 正则化防止性能崩溃，在 Meta-World 50 任务上达到 60.56% 成功率（SOTA）。

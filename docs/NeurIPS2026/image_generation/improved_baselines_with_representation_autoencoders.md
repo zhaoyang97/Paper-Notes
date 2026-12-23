@@ -13,12 +13,16 @@ tags:
   - "内置自导引"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Baselines with Representation Autoencoders
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18324](https://arxiv.org/abs/2605.18324)  
 **领域**: 图像生成  
 **关键词**: 表征自编码器, 扩散Transformer, 多层特征聚合, 表征对齐, 内置自导引  
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/](https://papernotes.org/NeurIPS2026/image_generation/improved_baselines_with_representation_autoencoders/)  
 
 ## 一句话总结
 RAEv2 针对表征自编码器（RAE）重建质量受限、不兼容 CFG 需额外模型导引以及与 REPA 关系不明等瓶颈，提出无参数多层求和特征聚合、揭示 RAE 与 REPA 的互补正则机制，并将 REPA 头重参数化为零开销的潜空间自导引，在 ImageNet-256 上仅用 80 轮训练便达到 1.06 gFID 与 2.17 $\text{FD}_r^6$，收敛速度提升逾 10 倍。

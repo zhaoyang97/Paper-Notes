@@ -13,13 +13,17 @@ tags:
   - "免训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Guideline-Driven Image Clustering via a Hybrid LLM Agent
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Universal_Guideline-Driven_Image_Clustering_via_a_Hybrid_LLM_Agent_CVPR_2026_paper.html)  
 **代码**: https://clustering-agent.github.io/ (项目页)  
 **领域**: LLM Agent / 图像聚类  
-**关键词**: 文本引导聚类, 概念代理, 指令感知嵌入, 最小生成树, 免训练
+**关键词**: 文本引导聚类, 概念代理, 指令感知嵌入, 最小生成树, 免训练  
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/](https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/)  
 
 ## 一句话总结
 本文提出首个用「文本指南」统一各类图像聚类场景（通用 / 细粒度 / 多视角 / 长尾）的免训练混合 LLM 智能体：先用 MLLM 把图像写成「概念代理 caption」再交给指令感知嵌入模型，得到对齐指南的嵌入直接喂给传统聚类算法；当簇数未知时再用一套基于最小生成树（MST）的 LLM 遍历选择性合并小簇，把昂贵的 LLM 调用从 $O(M^2)$ 降到 $O(M\log M)$，在四类任务上全面超越需要专门训练的方法。

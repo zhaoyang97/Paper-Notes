@@ -13,6 +13,9 @@ tags:
   - "收敛加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMoFi: Step-wise Momentum Fusion for Split Federated Learning on Heterogeneous Data
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 联邦学习 / 分布式优化  
 **关键词**: Split Federated Learning, 数据异构, 动量对齐, 非IID, 收敛加速  
+**网页版**: [https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/](https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/)  
 
 ## 一句话总结
 提出 SMoFi 框架，通过在 Split FL 的 server 端每步同步各 surrogate 模型的 momentum buffer，有效缓解 non-IID 数据导致的梯度分歧，在精度最高提升 7.1%、收敛速度最高加速 10.25 倍。

@@ -13,13 +13,17 @@ tags:
   - "零样本/少样本提示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs
 
 **会议**: ACL 2025  
 **arXiv**: [2504.04745](https://arxiv.org/abs/2504.04745)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: AMR, 结构化语义表示, LLM, 长上下文理解, 零样本/少样本提示
+**关键词**: AMR, 结构化语义表示, LLM, 长上下文理解, 零样本/少样本提示  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/)  
 
 ## 一句话总结
 系统评估LLM解释和利用抽象语义表示(AMR)的能力，发现AMR增强提示在长上下文任务（如对话摘要）中可显著提升性能（Llama3.1零样本余弦相似度从66%提升至76%），但在短上下文任务中通常会降低表现。

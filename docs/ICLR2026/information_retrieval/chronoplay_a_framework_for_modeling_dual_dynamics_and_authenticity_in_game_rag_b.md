@@ -13,13 +13,17 @@ tags:
   - "自动合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoPlay: A Framework for Modeling Dual Dynamics and Authenticity in Game RAG Benchmarks
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NLFxQedK9y](https://openreview.net/forum?id=NLFxQedK9y)
 **代码**: https://github.com/hly1998/ChronoPlay  
 **领域**: RAG评测 / 动态基准 / 游戏  
-**关键词**: 游戏RAG、动态基准、知识演化、兴趣漂移、自动合成
+**关键词**: 游戏RAG、动态基准、知识演化、兴趣漂移、自动合成  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/](https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/)  
 
 ## 一句话总结
 ChronoPlay 是首个面向游戏领域的 RAG 评测基准生成框架：它用"双源合成引擎"（官方知识保证事实正确 + 玩家社区模板保证问题真实）自动造题，再用"双动态更新机制"（按版本更新刷新知识、按 JS 散度检测兴趣漂移重采样题目分布），让基准能随游戏版本和玩家关注点持续演化，从而暴露出静态基准测不出来的 RAG 系统性能波动。

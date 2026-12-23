@@ -14,13 +14,17 @@ tags:
   - "channel importance"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.24059](https://arxiv.org/abs/2602.24059)  
 **代码**: 无  
 **领域**: 模型压缩 / VLM 量化  
-**关键词**: post-training quantization, VLM, MoE, token-aware, low-rank adapter, channel importance
+**关键词**: post-training quantization, VLM, MoE, token-aware, low-rank adapter, channel importance  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/](https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/)  
 
 ## 一句话总结
 

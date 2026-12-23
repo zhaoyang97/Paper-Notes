@@ -13,6 +13,9 @@ tags:
   - "无穷内存优化器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Corner Gradient Descent
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文随补充材料附 Jupyter notebook（无独立仓库）  
 **领域**: optimization  
 **关键词**: 随机梯度下降, 收敛加速, 幂律谱, 复平面围道, 无穷内存优化器  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/](https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/)  
 
 ## 一句话总结
 本文提出"围道视角"，把带任意线性内存的广义 (S)GD 等价于复平面上的一条围道（响应映射 $\Psi=P/Q$），证明只要让围道在原点处形成一个外角为 $\theta\pi$（$1<\theta<2$）的"尖角"，就能把幂律二次问题上 SGD 的损失收敛率从 $O(t^{-\zeta})$ 加速到 $O(t^{-\theta\zeta})$，并给出了最优加速因子 $\theta_{\max}=\min(2,\nu,\frac{2}{\zeta+1/\nu})$ 的精确相图，最后用有理逼近把理想的无穷内存"尖角算法"压成可落地的有限内存算法，在合成问题和 MNIST 上验证了加速。

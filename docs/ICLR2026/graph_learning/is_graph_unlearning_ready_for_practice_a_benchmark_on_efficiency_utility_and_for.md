@@ -14,6 +14,9 @@ tags:
   - "节点删除"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/idea-iitd/Unlearning_Benchmark](https://github.com/idea-iitd/Unlearning_Benchmark)  
 **领域**: 图机器学习 / 机器遗忘（Graph Unlearning）/ Benchmark  
 **关键词**: 图神经网络, 机器遗忘, GDPR, 隐私攻击, 基准测试, 节点删除  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/](https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/)  
 
 ## 一句话总结
 本文构建了首个面向 GNN 遗忘（graph unlearning）的系统性基准，用"效率、效用、遗忘质量"三大维度横扫 10 类主流方法 × 7 个数据集，得出一个相当扫兴但务实的结论：在大规模图上，绝大多数遗忘方法既不比从头重训快、也没真正忘干净，**重训目前仍是最靠谱的选择**。

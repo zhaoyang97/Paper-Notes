@@ -12,13 +12,17 @@ tags:
   - "ImageNet"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consensus vs. Controversy: Mapping the Decision Space Where Architectures Diverge
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Consensus_vs._Controversy_Mapping_the_Decision_Space_Where_Architectures_Diverge_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型分析 / 架构归纳偏置  
-**关键词**: 架构差异分析, 争议空间, 集成构建, 归纳偏置, ImageNet
+**关键词**: 架构差异分析, 争议空间, 集成构建, 归纳偏置, ImageNet  
+**网页版**: [https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/](https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/)  
 
 ## 一句话总结
 作者用 12 个预训练模型（CNN / ViT / MLP-Mixer 三大家族）在 ImageNet 上做"分歧取证"：发现尽管它们的整体准确率几乎一样（均值 79.9%），架构差异其实集中在最有争议的那 10% 图像上——这一小撮"争议图像"的分歧度是"共识图像"的约 4.5 倍，且同家族内部一致性显著高于跨家族，从而为模型选型和集成构建给出可操作的指导。

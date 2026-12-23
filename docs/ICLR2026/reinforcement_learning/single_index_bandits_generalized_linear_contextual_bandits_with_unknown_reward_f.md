@@ -13,6 +13,9 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single Index Bandits: Generalized Linear Contextual Bandits with Unknown Reward Functions
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 强化学习/在线学习  
 **关键词**: 上下文多臂赌博机, 广义线性模型, 单指标模型, Stein方法, 遗憾界  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/](https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "闪光灯记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration
 
 **会议**: ICML 2025 Oral  
 **arXiv**: [2601.11953](https://arxiv.org/abs/2601.11953)  
 **代码**: [https://github.com/ShiqingGao/MICE](https://github.com/ShiqingGao/MICE)  
 **领域**: 强化学习  
-**关键词**: 约束强化学习, 安全探索, 低估偏差, 内在代价, 闪光灯记忆
+**关键词**: 约束强化学习, 安全探索, 低估偏差, 内在代价, 闪光灯记忆  
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/](https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/)  
 
 ## 一句话总结
 提出 MICE（Memory-driven Intrinsic Cost Estimation）——通过闪光灯记忆机制存储历史高代价状态，构建内在代价信号来纠正代价值函数的低估偏差，在约束 RL 的训练过程中显著减少约束违反次数。

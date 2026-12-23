@@ -13,13 +13,17 @@ tags:
   - "LMM probing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MINED: Probing and Updating with Multimodal Time-Sensitive Knowledge for Large Multimodal Models
 
 **会议**: ACL 2026  
 **arXiv**: [2510.19457](https://arxiv.org/abs/2510.19457)  
 **代码**: 待确认 (论文中未给出)  
 **领域**: 多模态 LMM / 知识评测 / 知识编辑 / 时间敏感知识  
-**关键词**: time-sensitive knowledge、temporal awareness、benchmark、knowledge editing、LMM probing
+**关键词**: time-sensitive knowledge、temporal awareness、benchmark、knowledge editing、LMM probing  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/](https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/)  
 
 ## 一句话总结
 作者提出 MINED——首个**多模态时间敏感知识**评测基准，包含 2104 条 (subject, hypernym, property, attribute-list) 四元组、6 个维度（Cognition / Awareness / Trustworthiness / Understanding / Reasoning / Robustness）共 11 个子任务，4208 道题，在 15 个 LMM 上跑下来 Gemini-2.5-Pro 拿到最高平均 CEM=63.07 但仍漏掉 ~15% 知识；进一步用 FT-LLM / IKE 等知识编辑方法在 single editing 下能把 LLaVA-v1.5 和 Qwen-VL 的过时知识有效更新，但 lifelong editing 下大幅退化（FT-LLM 平均掉 43.2%）。

@@ -13,13 +13,17 @@ tags:
   - "糖尿病视网膜病变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WDT-MD: Wavelet Diffusion Transformers for Microaneurysm Detection in Fundus Images
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.08987](https://arxiv.org/abs/2511.08987)  
 **代码**: [GitHub](https://github.com/diaoquesang/WDT-MD)  
 **领域**: 医学影像 (Medical Imaging)  
-**关键词**: 微动脉瘤检测, 扩散模型, 小波变换, 异常检测, 糖尿病视网膜病变
+**关键词**: 微动脉瘤检测, 扩散模型, 小波变换, 异常检测, 糖尿病视网膜病变  
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/](https://papernotes.org/AAAI2026/medical_imaging/wdt-md_wavelet_diffusion_transformers_for_microaneurysm_detection_in_fundus_imag/)  
 
 ## 一句话总结
 

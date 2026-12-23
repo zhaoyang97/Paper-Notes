@@ -13,13 +13,17 @@ tags:
   - "CoT 旁路"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far Ahead Do LLMs Plan? Uncovering the Latent Horizon in Chain-of-Thought Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.02103](https://arxiv.org/abs/2602.02103)  
 **代码**: https://github.com/lxucs/tele-lens (有)  
 **领域**: LLM 推理 / CoT 可解释性  
-**关键词**: Chain-of-Thought、隐状态探针、规划视野、不确定性估计、CoT 旁路
+**关键词**: Chain-of-Thought、隐状态探针、规划视野、不确定性估计、CoT 旁路  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/](https://papernotes.org/ICML2026/llm_reasoning/how_far_ahead_do_llms_plan_uncovering_the_latent_horizon_in_chain-of-thought_rea/)  
 
 ## 一句话总结
 本文用一个叫 Tele-Lens 的低秩 adapter 探针在 12 个跨域任务上系统度量 LLM 隐状态对"未来推理"的预测能力，发现 LLM 的内部规划是**近视**（myopic）的——只在 CoT 末端才精确锁定答案，并据此提出"木桶原理"用稀疏 pivot 位置的不确定性代表整条 CoT，可显著改善不确定性校准并实现 16% 的 CoT 旁路。

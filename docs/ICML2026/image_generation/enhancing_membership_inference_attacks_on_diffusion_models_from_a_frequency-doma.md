@@ -13,13 +13,17 @@ tags:
   - "即插即用滤波器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Membership Inference Attacks on Diffusion Models from a Frequency-Domain Perspective
 
 **会议**: ICML 2026  
 **arXiv**: [2505.20955](https://arxiv.org/abs/2505.20955)  
 **代码**: https://github.com/poetic2/FreMIA  
 **领域**: AI安全 / 隐私攻击（成员推断 / 扩散模型）  
-**关键词**: 成员推断攻击, 扩散模型, 频域分析, 高频缺陷, 即插即用滤波器
+**关键词**: 成员推断攻击, 扩散模型, 频域分析, 高频缺陷, 即插即用滤波器  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/](https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/)  
 
 ## 一句话总结
 本文从频域视角分析了扩散模型成员推断攻击（MIA）的失败模式，指出高频内容会同时放大 member 和 hold-out 样本得分的标准差从而稀释成员优势，提出一个无需训练、零额外推理代价的"高频滤波器"模块，只需在计算重建误差前对预测图与目标图做相同的 FFT 低通处理，就能把 Naive/SecMI/PIA 等主流 MIA 在 DDIM、Stable Diffusion 上的 ASR/AUC/TPR@1%FPR 普遍拉高 4–11 个百分点（个别场景 TPR@1%FPR 直接从 6% 跃到 41%）。

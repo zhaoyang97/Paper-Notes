@@ -13,6 +13,9 @@ tags:
   - "sampling efficiency"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/HieuNT91/VIP](https://github.com/HieuNT91/VIP)  
 **领域**: 优化  
 **关键词**: GRPO, rollout allocation, gradient variance, Gaussian process, sampling efficiency  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/](https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/)  
 
 ## 一句话总结
 提出 VIP（Variance-Informed Predictive allocation），通过高斯过程预测每个 prompt 的成功概率，据此用凸优化在计算预算约束下分配 rollout 数量以最小化梯度方差，在数学推理任务上一致提升 GRPO/RLOO 的采样效率，AIME24/25 上 Pass@32 最高提升 12.3 个点。

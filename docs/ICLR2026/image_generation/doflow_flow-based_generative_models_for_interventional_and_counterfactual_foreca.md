@@ -13,13 +13,17 @@ tags:
   - "异常检测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DoFlow: Flow-based Generative Models for Interventional and Counterfactual Forecasting
 
 **会议**: ICLR 2026  
 **arXiv**: [2511.02137](https://arxiv.org/abs/2511.02137)  
 **代码**: [有](https://github.com/StatFusion/DoFlow_Causal_Time_Series)  
 **领域**: 图像生成  
-**关键词**: 因果推断, 连续正则化流, 时间序列预测, 反事实推理, 异常检测
+**关键词**: 因果推断, 连续正则化流, 时间序列预测, 反事实推理, 异常检测  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/](https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/)  
 
 ## 一句话总结
 

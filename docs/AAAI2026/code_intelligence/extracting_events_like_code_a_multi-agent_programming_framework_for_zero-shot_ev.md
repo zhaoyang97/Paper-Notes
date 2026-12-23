@@ -13,13 +13,17 @@ tags:
   - "双循环细化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13118](https://arxiv.org/abs/2511.13118)  
 **代码**: [https://github.com/UESTC-GQJ/Agent-Event-Coder](https://github.com/UESTC-GQJ/Agent-Event-Coder)  
 **领域**: 代码智能  
-**关键词**: 零样本事件抽取, 多智能体, 程序化框架, Python类模板, 双循环细化
+**关键词**: 零样本事件抽取, 多智能体, 程序化框架, Python类模板, 双循环细化  
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/](https://papernotes.org/AAAI2026/code_intelligence/extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/)  
 
 ## 一句话总结
 

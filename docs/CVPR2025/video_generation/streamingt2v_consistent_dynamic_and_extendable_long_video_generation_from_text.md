@@ -13,13 +13,17 @@ tags:
   - "文本到视频"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text
 
 **会议**: CVPR 2025  
 **arXiv**: [2403.14773](https://arxiv.org/abs/2403.14773)  
 **代码**: [GitHub](https://github.com/Picsart-AI-Research/StreamingT2V)  
 **领域**: 视频生成 (Video Generation)  
-**关键词**: 长视频生成, 自回归视频合成, 时序一致性, 扩散模型, 文本到视频
+**关键词**: 长视频生成, 自回归视频合成, 时序一致性, 扩散模型, 文本到视频  
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/](https://papernotes.org/CVPR2025/video_generation/streamingt2v_consistent_dynamic_and_extendable_long_video_generation_from_text/)  
 
 ## 一句话总结
 

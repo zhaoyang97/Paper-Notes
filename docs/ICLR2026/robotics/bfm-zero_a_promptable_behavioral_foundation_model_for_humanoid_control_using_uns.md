@@ -13,13 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jkhl2oI0g5](https://openreview.net/forum?id=jkhl2oI0g5)  
 **代码**: 项目页 https://lecar-lab.github.io/BFM-Zero/  
 **领域**: 机器人 / 人形控制 / 无监督强化学习  
-**关键词**: 行为基础模型, 人形机器人, 前向-后向表征, 无监督RL, sim-to-real
+**关键词**: 行为基础模型, 人形机器人, 前向-后向表征, 无监督RL, sim-to-real  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/](https://papernotes.org/ICLR2026/robotics/bfm-zero_a_promptable_behavioral_foundation_model_for_humanoid_control_using_uns/)  
 
 ## 一句话总结
 BFM-Zero 用在线 off-policy 无监督 RL（前向-后向表征 FB-CPR）把动作、目标、奖励统统编码进一个共享潜空间，训出一个可"提示"的人形全身控制通才策略，并首次在真实 Unitree G1 上实现免重训的零样本动作跟踪 / 目标到达 / 奖励优化，还能少样本快速适配。

@@ -13,13 +13,17 @@ tags:
   - "拒绝 / 谄媚 / 幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Old Habits Die Hard: How Conversational History Geometrically Traps LLMs
 
 **会议**: ICML 2026  
 **arXiv**: [2603.03308](https://arxiv.org/abs/2603.03308)  
 **代码**: https://github.com/technion-cs-nlp/OldHabitsDieHard  
 **领域**: 安全  
-**关键词**: 对话历史, 行为持续性, 马尔可夫链, 几何陷阱, 拒绝 / 谄媚 / 幻觉
+**关键词**: 对话历史, 行为持续性, 马尔可夫链, 几何陷阱, 拒绝 / 谄媚 / 幻觉  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/](https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/)  
 
 ## 一句话总结
 History-Echoes 框架用"马尔可夫链状态一致性"和"潜空间几何角度"两套视角分析 LLM 对话历史的 carryover 效应，发现两者 Spearman 相关 0.78——一旦某种行为（幻觉/谄媚/拒绝）出现，模型就被困在潜空间该状态对应区域里，难以跳出；其中"拒绝"陷阱最强，"幻觉"最弱，且话题不连贯时陷阱会消解。

@@ -13,13 +13,17 @@ tags:
   - "vLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding
 
 **会议**: ICML 2026  
 **arXiv**: [2606.04302](https://arxiv.org/abs/2606.04302)  
 **代码**: https://github.com/illinoisdata/lazy-attention  
 **领域**: LLM 推理效率 / RAG / KV Cache  
-**关键词**: KV 缓存复用, RoPE 解耦, 融合 attention kernel, 位置无关缓存, vLLM
+**关键词**: KV 缓存复用, RoPE 解耦, 融合 attention kernel, 位置无关缓存, vLLM  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/](https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/)  
 
 ## 一句话总结
 LazyAttention 把 RoPE 位置编码从 KV 缓存写入阶段推迟到 attention kernel 内部 on-the-fly 完成，让同一份物理 KV 副本可以被任意 logical 位置复用，在 skewed RAG 工作负载上比 SOTA Block-Attention 减少 1.37× TTFT、提升 1.40× 吞吐，且生成质量基本无损。

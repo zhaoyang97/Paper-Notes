@@ -7,6 +7,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: [https://github.com/spiral-rl/spiral](https://github.com/spiral-rl/spiral)
 - **领域**: 强化学习
 - **关键词**: self-play, zero-sum games, multi-agent RL, reasoning, LLM, transfer learning
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/](https://papernotes.org/ICLR2026/reinforcement_learning/spiral_self-play_on_zero-sum_games_incentivizes_reasoning_via_multi-agent_multi-/)
 
 ## 一句话总结
 提出 SPIRAL 框架，让 LLM 在多轮零和游戏中进行自我博弈训练，通过角色条件优势估计（RAE）稳定训练，在无领域特定数据的情况下将推理能力提升最高 10%，并发现不同游戏发展出互补的认知能力。

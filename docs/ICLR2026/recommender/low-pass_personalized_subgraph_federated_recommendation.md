@@ -14,6 +14,9 @@ tags:
   - "个性化联邦学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-pass Personalized Subgraph Federated Recommendation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 联邦推荐 / 图学习  
 **关键词**: 联邦推荐系统, 子图结构不平衡, 图傅里叶变换, 低通谱滤波, 流行度偏置, 个性化联邦学习  
+**网页版**: [https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/](https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/)  
 
 ## 一句话总结
 针对联邦推荐里各客户端"子图大小/连通度差异巨大"导致的表示错位与流行度偏置问题，LPSFed 用低通谱滤波抽取跨子图稳定的低频结构信号来度量客户端与中性锚图的相似度、据此个性化聚合参数，并叠加一个感知局部流行度的自适应 margin 校正长尾，五个数据集上 NDCG 最高涨 24%。

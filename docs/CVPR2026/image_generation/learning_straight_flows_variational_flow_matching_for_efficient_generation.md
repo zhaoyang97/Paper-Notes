@@ -13,13 +13,17 @@ tags:
   - "ODE 采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Straight Flows: Variational Flow Matching for Efficient Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learning_Straight_Flows_Variational_Flow_Matching_for_Efficient_Generation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 图像生成 / 扩散与流匹配  
-**关键词**: Flow Matching、直线轨迹、变分隐码、少步生成、ODE 采样
+**关键词**: Flow Matching、直线轨迹、变分隐码、少步生成、ODE 采样  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/](https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/)  
 
 ## 一句话总结
 针对 Flow Matching 因独立耦合导致插值线交叉、学到的生成轨迹弯曲、需要多步 ODE 积分的问题，本文提出 **Straight Variational Flow Matching (S-VFM)**：给速度场注入一个 VAE 编码的变分隐码 $z$（"生成全局观"）来消解交叉处的方向歧义，再用一个"直化目标"惩罚速度场沿轨迹的时间导数，从而端到端学出近似直线的轨迹，在 CIFAR-10 / ImageNet 256 上以更少 NFE 拿到有竞争力甚至更优的 FID。

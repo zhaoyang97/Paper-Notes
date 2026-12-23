@@ -13,13 +13,17 @@ tags:
   - "涂鸦监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Self-Labeling and Potts Relaxations for Weakly-Supervised Segmentation
 
 **会议**: CVPR 2025  
 **arXiv**: [2507.01721](https://arxiv.org/abs/2507.01721)  
 **代码**: [https://vision.cs.uwaterloo.ca/code](https://vision.cs.uwaterloo.ca/code)  
 **领域**: 图像分割 / 弱监督学习  
-**关键词**: 弱监督语义分割, 软伪标签, Potts 松弛, 碰撞交叉熵, 涂鸦监督
+**关键词**: 弱监督语义分割, 软伪标签, Potts 松弛, 碰撞交叉熵, 涂鸦监督  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/](https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/)  
 
 ## 一句话总结
 

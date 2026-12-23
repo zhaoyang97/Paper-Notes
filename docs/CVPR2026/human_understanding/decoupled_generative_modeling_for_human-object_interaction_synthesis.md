@@ -13,6 +13,9 @@ tags:
   - "轨迹规划"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Generative Modeling for Human-Object Interaction Synthesis
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未公开  
 **领域**: 人体理解 / 运动生成 / 扩散模型  
 **关键词**: 人物交互合成, 运动生成, 扩散模型, 对抗训练, 轨迹规划  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/](https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/)  
 
 ## 一句话总结
 DecHOI 把"人-物交互合成"拆成两个轻量扩散专家——轨迹生成器先无需人工路标地规划人和物体的全局路径，动作生成器再在路径条件下补全细粒度全身动作，并用一个只盯手脚末端关节的对抗判别器拉近接触真实度，在 FullBodyManipulation 和 3D-FUTURE 上多数指标超过 CHOIS/HOIFHLI，且支持遇到移动障碍时实时重规划。

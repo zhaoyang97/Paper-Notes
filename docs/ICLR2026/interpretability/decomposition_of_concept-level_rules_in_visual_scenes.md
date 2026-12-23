@@ -13,13 +13,17 @@ tags:
   - "可解释推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposition of Concept-Level Rules in Visual Scenes
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=huEYU44Ax4](https://openreview.net/forum?id=huEYU44Ax4)  
 **代码**: 待确认  
 **领域**: 可解释性 / 多模态VLM / 抽象视觉推理  
-**关键词**: 概念-规则分解, 大型视觉语言模型, 高斯过程, Metropolis-Hastings 采样, 可解释推理
+**关键词**: 概念-规则分解, 大型视觉语言模型, 高斯过程, Metropolis-Hastings 采样, 可解释推理  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/](https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/)  
 
 ## 一句话总结
 本文提出 CRD（Concept-Rule Decomposition）框架，用预训练大型视觉语言模型（LVLM）当数据驱动先验，自动从图像里提取一组「概念」（如颜色、物体类别）以及刻画这些概念如何随空间变化的「规则」，再通过一个带 LVLM 提议分布的 Metropolis-Hastings 采样过程，迭代挑出最能解释输入的精简概念集合，从而在元属性抽取、抽象视觉推理（RAVEN/I-RAVEN）和空间推理（SpatialEval）三类任务上既提升了准确率又给出了可解释的概念-规则分解。

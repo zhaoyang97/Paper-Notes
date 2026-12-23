@@ -13,13 +13,17 @@ tags:
   - "黑盒红队"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs
 
 **会议**: ACL 2026  
 **arXiv**: [2511.02356](https://arxiv.org/abs/2511.02356)  
 **代码**: 无  
 **领域**: AI 安全 / 自动化越狱  
-**关键词**: 越狱攻击, 策略库, 闭环学习, RAG 检索, 黑盒红队
+**关键词**: 越狱攻击, 策略库, 闭环学习, RAG 检索, 黑盒红队  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/](https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/)  
 
 ## 一句话总结
 ASTRA 把每次越狱尝试都视为学习机会，按 1-10 连续打分把策略蒸馏到「Effective / Promising / Ineffective」三层向量库中，下一次攻击通过相似度检索复用经验，平均仅 2.4 次查询就在 8 个主流 LLM 上取得 80.6% 攻击成功率。

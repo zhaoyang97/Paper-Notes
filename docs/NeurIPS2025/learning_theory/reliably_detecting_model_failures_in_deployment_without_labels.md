@@ -13,13 +13,17 @@ tags:
   - "临床AI"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliably Detecting Model Failures in Deployment Without Labels
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05047](https://arxiv.org/abs/2506.05047)  
 **代码**: [GitHub](https://github.com/teivng/d3m)  
 **领域**: 模型监控 / 分布偏移检测 / 可信AI  
-**关键词**: 部署后退化监控, 模型分歧, 变分贝叶斯, 无标签检测, 临床AI
+**关键词**: 部署后退化监控, 模型分歧, 变分贝叶斯, 无标签检测, 临床AI  
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/](https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/)  
 
 ## 一句话总结
 

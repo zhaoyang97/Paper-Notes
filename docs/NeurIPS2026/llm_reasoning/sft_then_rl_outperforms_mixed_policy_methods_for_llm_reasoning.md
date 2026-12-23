@@ -13,6 +13,9 @@ tags:
   - "基准缺陷纠偏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFT-then-RL Outperforms Mixed-Policy Methods for LLM Reasoning
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=pWkCETOQnA](https://openreview.net/forum?id=pWkCETOQnA)  
 **代码**: [https://github.com/alek6kun/sft_then_rl](https://github.com/alek6kun/sft_then_rl)  
 **领域**: LLM 推理  
-**关键词**: 强化学习, 监督微调, 数学推理, 混合策略优化, 基准缺陷纠偏
+**关键词**: 强化学习, 监督微调, 数学推理, 混合策略优化, 基准缺陷纠偏  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/](https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/)  
 
 ## 一句话总结
 揭示了近年多篇 LLM 推理混合策略优化论文因底层分布式训练框架（DeepSpeed 优化器 CPU 卸载与 OpenRLHF 损失聚合）的隐式 Bug 导致 SFT 基线大幅虚低，证明经正确修复后的经典两阶段 SFT-then-RL 在数学推理任务上全面碾压所有现有混合策略方法，且仅需 50 步 RL 即可实现更高性能与更少算力消耗。

@@ -13,13 +13,17 @@ tags:
   - "Hyperspectral Imaging"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3SR: Multi-Scale Multi-Perceptual Mamba for Efficient Spectral Reconstruction
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.08293](https://arxiv.org/abs/2601.08293)  
 **代码**: [https://github.com/zhangyuzecn/M3SR](https://github.com/zhangyuzecn/M3SR)  
 **领域**: 遥感/高光谱图像重建  
-**关键词**: Spectral Reconstruction, Mamba, State Space Model, Multi-Scale, Hyperspectral Imaging
+**关键词**: Spectral Reconstruction, Mamba, State Space Model, Multi-Scale, Hyperspectral Imaging  
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/](https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/)  
 
 ## 一句话总结
 提出 M3SR，一种基于 Mamba 的多尺度多感知架构，通过空间-频率-光谱三分支并行融合结合 U-Net 多尺度结构，以 2.17M 参数和 100.9G FLOPs 的低计算代价在四个光谱重建基准上超越现有 SOTA 方法。

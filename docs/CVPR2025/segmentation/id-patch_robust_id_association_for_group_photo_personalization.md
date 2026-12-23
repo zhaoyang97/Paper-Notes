@@ -13,13 +13,17 @@ tags:
   - "个性化生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ID-Patch: Robust ID Association for Group Photo Personalization
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.13632](https://arxiv.org/abs/2411.13632)  
 **代码**: [https://github.com/bytedance/ID-Patch](https://github.com/bytedance/ID-Patch)  
 **领域**: 图像分割  
-**关键词**: 身份关联, 多人照片生成, ID泄漏, 扩散模型, 个性化生成
+**关键词**: 身份关联, 多人照片生成, ID泄漏, 扩散模型, 个性化生成  
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/](https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/)  
 
 ## 一句话总结
 ID-Patch 通过将同一人脸特征同时生成 ID patch（用于空间控制）和 ID embedding（用于身份相似度保持），解决了多身份图像生成中的 ID 泄漏问题，在面部相似度、ID-位置关联精度和生成效率上全面超越 baseline。

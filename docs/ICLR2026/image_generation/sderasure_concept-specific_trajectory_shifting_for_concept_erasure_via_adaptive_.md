@@ -13,12 +13,16 @@ tags:
   - "时间步选择"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDErasure: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EWM9JQ6gX7](https://openreview.net/forum?id=EWM9JQ6gX7)  
 **领域**: 扩散模型 / 概念擦除  
-**关键词**: 概念擦除, 文生图扩散, 去噪轨迹, 扩散分类器, 时间步选择
+**关键词**: 概念擦除, 文生图扩散, 去噪轨迹, 扩散分类器, 时间步选择  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/](https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/)  
 
 ## 一句话总结
 SDErasure 发现「每个概念的生成只依赖一小段关键去噪时间步」，于是用扩散分类器自适应地为每个待擦除概念挑出这些关键步，只在这些步上做轨迹偏移微调，再配上两路质量保护损失，在彻底擦除目标概念的同时把 MSCOCO FID 从 9.51 压到 6.74。

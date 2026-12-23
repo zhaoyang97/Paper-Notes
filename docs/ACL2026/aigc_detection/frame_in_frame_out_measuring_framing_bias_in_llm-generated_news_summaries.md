@@ -13,6 +13,9 @@ tags:
   - "专家校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/vpastorino/FIFO  
 **领域**: AIGC检测 / 摘要评测 / 媒体偏见  
 **关键词**: 框架偏见, 新闻摘要, LLM评测, XSum, 专家校准  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/](https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/)  
 
 ## 一句话总结
 本文提出 FIFO，用 LLM jury 加专家校准的方式在 XSum 上大规模测量 LLM 新闻摘要是否引入 framing bias，并发现若干高容量模型的框架化表达比例高于人工摘要基线。

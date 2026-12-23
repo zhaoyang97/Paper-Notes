@@ -13,13 +13,17 @@ tags:
   - "Coarse-to-Fine Refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccGen: Generative Multi-modal 3D Occupancy Prediction for Autonomous Driving
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.15014](https://arxiv.org/abs/2404.15014)  
 **代码**: [https://occgen-ad.github.io/](https://occgen-ad.github.io/)  
 **领域**: 自动驾驶  
-**关键词**: 3D Occupancy Prediction, diffusion model, Multi-modal Fusion, Generative Perception, Coarse-to-Fine Refinement
+**关键词**: 3D Occupancy Prediction, diffusion model, Multi-modal Fusion, Generative Perception, Coarse-to-Fine Refinement  
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)  
 
 ## 一句话总结
 

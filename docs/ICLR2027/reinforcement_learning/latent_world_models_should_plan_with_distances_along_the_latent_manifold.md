@@ -13,6 +13,9 @@ tags:
   - "CEM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent World Models Should Plan with Distances Along the Latent Manifold
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=7Hj6NN2ymu](https://openreview.net/forum?id=7Hj6NN2ymu)  
 **代码**: [https://github.com/youzunzhi/ngc-latent-manifold](https://github.com/youzunzhi/ngc-latent-manifold)  
 **领域**: 强化学习  
-**关键词**: 潜空间世界模型, 潜流形, 邻域图代价, 目标条件规划, CEM
+**关键词**: 潜空间世界模型, 潜流形, 邻域图代价, 目标条件规划, CEM  
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/](https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/)  
 
 ## 一句话总结
 针对潜空间世界模型用欧氏距离规划易陷入虚假低代价盆地的问题，本文提出免重训的邻域图代价（NGC），用训练潜向量互近邻图上的最短路径估计流形测地距离，在 LeWM 四个基准上全面提升成功率，将长程 TwoRoom 和 Reacher 成功率从 27.3%/80.6% 提升至 94.6%/100.0%。

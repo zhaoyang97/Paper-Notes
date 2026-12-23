@@ -13,13 +13,17 @@ tags:
   - "指令遵循"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Inference of Vision Instruction-Following Models with Elastic Cache
 
 **会议**: ECCV 2024  
 **arXiv**: [2407.18121](https://arxiv.org/abs/2407.18121)  
 **代码**: [GitHub](https://github.com/liuzuyan/ElasticCache)  
 **领域**: 多模态VLM  
-**关键词**: KV Cache 管理, 多模态大模型, 推理加速, Cache 合并, 指令遵循
+**关键词**: KV Cache 管理, 多模态大模型, 推理加速, Cache 合并, 指令遵循  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/](https://papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)  
 
 ## 一句话总结
 

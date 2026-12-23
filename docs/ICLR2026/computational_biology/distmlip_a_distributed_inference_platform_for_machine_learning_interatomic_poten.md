@@ -13,13 +13,17 @@ tags:
   - "GPU parallelization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials
 
 **会议**: ICLR 2026  
 **arXiv**: [2506.02023](https://arxiv.org/abs/2506.02023)  
 **代码**: 无（平台项目，支持多种 MLIP）  
 **领域**: 计算生物  
-**关键词**: MLIP, distributed inference, graph neural networks, molecular dynamics, GPU parallelization
+**关键词**: MLIP, distributed inference, graph neural networks, molecular dynamics, GPU parallelization  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/](https://papernotes.org/ICLR2026/computational_biology/distmlip_a_distributed_inference_platform_for_machine_learning_interatomic_poten/)  
 
 ## 一句话总结
 

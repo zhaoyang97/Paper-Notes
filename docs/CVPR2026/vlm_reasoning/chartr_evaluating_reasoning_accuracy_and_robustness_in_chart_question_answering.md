@@ -13,6 +13,9 @@ tags:
   - "benchmark"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartR: Evaluating Reasoning Accuracy and Robustness in Chart Question Answering
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（未公开）  
 **领域**: 多模态VLM  
 **关键词**: 图表问答, 推理链评测, 视觉鲁棒性, MLLM, benchmark  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/](https://papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/)  
 
 ## 一句话总结
 ChartR 把每道图表问答题拆成 4–10 个有依赖关系的子问题、再给每张图配 4 种视觉扰动变体，用 8 个指标同时考"每一步推理对不对"和"扰动下稳不稳"，在 12 个 MLLM 上揭示出：整链全对率普遍低于 10%、数值读取是最大瓶颈、且模型严重依赖图中文字标注而非真正的视觉理解。

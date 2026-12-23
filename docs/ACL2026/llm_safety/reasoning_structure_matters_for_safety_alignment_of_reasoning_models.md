@@ -13,13 +13,17 @@ tags:
   - "SFT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Structure Matters for Safety Alignment of Reasoning Models
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18946](https://arxiv.org/abs/2604.18946)  
 **代码**: https://github.com/yeonjun-in/R1-Alt  
 **领域**: LLM推理 / LLM安全对齐 / 后训练  
-**关键词**: 大型推理模型、安全对齐、推理结构、AltTrain、SFT
+**关键词**: 大型推理模型、安全对齐、推理结构、AltTrain、SFT  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/](https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/)  
 
 ## 一句话总结
 论文指出大型推理模型的安全问题根源在“先理解问题、再全力求解”的推理结构，并提出 AltTrain 用 1K 条 SFT 数据把推理结构改成“问题理解 → 有害性评估 → 条件推理”，显著降低有害响应同时基本保留推理能力。

@@ -13,13 +13,17 @@ tags:
   - "density-coverage"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Pretty Isn't Useful: Investigating Why Modern Text-to-Image Models Fail as Reliable Training Data Generators
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Adamkiewicz_When_Pretty_Isnt_Useful_Investigating_Why_Modern_Text-to-Image_Models_Fail_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 图像生成 / 合成数据  
-**关键词**: 文生图, 合成训练数据, 分布坍缩, 频谱分析, density-coverage
+**关键词**: 文生图, 合成训练数据, 分布坍缩, 频谱分析, density-coverage  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/](https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/)  
 
 ## 一句话总结
 作者把 2022–2025 年间发布的十多个开源 T2I 扩散模型当成"合成训练数据发生器"，用它们造图训练分类器、再到真实测试集上评估，发现一个反直觉的规律：模型越新、画面越漂亮、prompt 跟随越好，造出来的数据反而越没用——Synth→Real 准确率随时间持续下滑，根因是新模型把分布坍缩到一个狭窄的"审美中心"流形，丢掉了纹理与高频细节、牺牲了多样性。

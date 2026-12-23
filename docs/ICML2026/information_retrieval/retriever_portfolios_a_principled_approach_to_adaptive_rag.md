@@ -13,13 +13,17 @@ tags:
   - "best-of-k"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retriever Portfolios: A Principled Approach to Adaptive RAG
 
 **会议**: ICML 2026  
 **arXiv**: [2605.31176](https://arxiv.org/abs/2605.31176)  
 **代码**: 无  
 **领域**: 信息检索 / 自适应 RAG  
-**关键词**: 检索增强生成, 检索器组合, 子模优化, 查询路由, best-of-k
+**关键词**: 检索增强生成, 检索器组合, 子模优化, 查询路由, best-of-k  
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/](https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/)  
 
 ## 一句话总结
 本文把 RAG 中"选哪个 retriever"重新表述为一个 best-of-$k$ 组合优化问题，从 360 个候选 retriever 里离线贪心挑出一个互补的 size-$k$ 组合（portfolio），并训练一个轻量对比学习路由器在线把每个 query 分发给组合里的 top-$\ell$ 个成员，在 4 个 QA 基准上同时打过单 retriever 和 Vendi-RAG 类推理时调参方法，并显著降低 token 和延迟成本。

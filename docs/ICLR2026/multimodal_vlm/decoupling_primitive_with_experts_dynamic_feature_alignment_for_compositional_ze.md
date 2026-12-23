@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Primitive with Experts: Dynamic Feature Alignment for Compositional Zero-Shot Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hUtTGobe1r](https://openreview.net/forum?id=hUtTGobe1r)
 **代码**: 待确认  
 **领域**: 多模态VLM / 组合零样本学习  
-**关键词**: 组合零样本学习, 混合专家, CLIP, 基元解耦, 跨模态对齐
+**关键词**: 组合零样本学习, 混合专家, CLIP, 基元解耦, 跨模态对齐  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/](https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/)  
 
 ## 一句话总结
 针对组合零样本学习（CZSL）中"同一个基元在不同组合里语义会变"的痛点，提出 EVA——用混合专家（MoE）适配器把基元拆成多个语义变体来学，再用语义变体对齐挑出与图像最匹配的那个变体做细粒度跨模态匹配，在三个基准的闭世界/开世界设定上都刷到 SOTA。

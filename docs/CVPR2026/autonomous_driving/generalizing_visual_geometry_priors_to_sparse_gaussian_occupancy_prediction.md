@@ -13,13 +13,17 @@ tags:
   - "流式更新"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Visual Geometry Priors to Sparse Gaussian Occupancy Prediction
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.21552](https://arxiv.org/abs/2602.21552)  
 **代码**: [https://github.com/JuIvyy/GPOcc](https://github.com/JuIvyy/GPOcc)  
 **领域**: 自动驾驶  
-**关键词**: 占据预测, 视觉几何先验, 高斯表示, 射线采样, 流式更新
+**关键词**: 占据预测, 视觉几何先验, 高斯表示, 射线采样, 流式更新  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/](https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/)  
 
 ## 一句话总结
 GPOcc 提出利用可泛化的视觉几何先验（如 VGGT、DepthAnything）进行单目 3D 占据预测，通过沿相机射线向内延伸表面点生成体积采样，以稀疏高斯基元进行概率占据推断，并设计免训练增量更新策略处理流式输入，在 Occ-ScanNet 上单目 mIoU 提升 +9.99、流式提升 +11.79 超越前 SOTA，同时在相同深度先验下速度快 2.65 倍。

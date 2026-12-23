@@ -13,13 +13,17 @@ tags:
   - "文本段对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cool-Fusion: Fuse Large Language Models without Training
 
 **会议**: ACL 2025  
 **arXiv**: [2407.19807](https://arxiv.org/abs/2407.19807)  
 **代码**: 无  
 **领域**: LLM/NLP  
-**关键词**: LLM融合, 无训练集成, 困惑度重排序, 异构模型, 文本段对齐
+**关键词**: LLM融合, 无训练集成, 困惑度重排序, 异构模型, 文本段对齐  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/](https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/)  
 
 ## 一句话总结
 

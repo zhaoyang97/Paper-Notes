@@ -13,13 +13,17 @@ tags:
   - "即插即用记忆"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory
 
 **会议**: ICML2026  
 **arXiv**: [2606.08656](https://arxiv.org/abs/2606.08656)  
 **代码**: 公开（论文声明 publicly available）  
 **领域**: LLM Agent / 测试时学习 / 多轮强化学习  
-**关键词**: 测试时学习, 记忆更新, multi-turn GRPO, 信用分配, 即插即用记忆
+**关键词**: 测试时学习, 记忆更新, multi-turn GRPO, 信用分配, 即插即用记忆  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/](https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/)  
 
 ## 一句话总结
 MemoPilot 是一个即插即用的「记忆副驾」——它不动玩家 LLM（冻结），而是单独训练一个记忆模型，用 multi-turn GRPO 把「每局交互后怎么更新记忆」当成一个端到端可优化的多轮决策问题，配上逐轮奖励和按轮归一化的优势估计，让一个冻结玩家在重复对局中真正「越打越强」，在石头剪刀布和限注德州扑克两个测试床上 Elo 双双第一，超过包括 DeepSeek-V3.2 在内的所有记忆基线和专有模型。

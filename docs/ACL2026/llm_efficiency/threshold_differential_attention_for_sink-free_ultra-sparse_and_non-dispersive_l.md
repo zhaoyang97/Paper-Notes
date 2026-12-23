@@ -13,13 +13,17 @@ tags:
   - "极值理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 阈值差分注意力：无 Sink、超稀疏且非分散的长上下文注意力
 
 **会议**: ACL 2026  
 **arXiv**: [2601.12145](https://arxiv.org/abs/2601.12145)  
 **代码**: https://github.com/snap-research/TDA  
 **领域**: LLM 效率  
-**关键词**: 注意力机制, 长上下文, 稀疏注意力, 差分注意力, 极值理论
+**关键词**: 注意力机制, 长上下文, 稀疏注意力, 差分注意力, 极值理论  
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/](https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/)  
 
 ## 一句话总结
 TDA 通过结合长度自适应阈值和差分抑制视图，实现无注意力 Sink、99% 精确稀疏、且性能竞争力的长上下文 Transformer 注意力。

@@ -13,6 +13,9 @@ tags:
   - "all-in-one restoration"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Degradation Discrimination and Generation for Universal Image Restoration
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 图像生成  
 **关键词**: 通用图像修复, GLCM退化表征, 扩散模型, 三阶段训练, all-in-one restoration  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/](https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/)  
 
 ## 一句话总结
 BDG 通过多角度多尺度灰度共生矩阵（MAS-GLCM）进行细粒度退化判别，并设计三阶段扩散训练（生成→桥接→修复）将退化判别能力与生成先验无缝融合，在 all-in-one 修复和真实世界超分辨率任务上取得显著的保真度提升。

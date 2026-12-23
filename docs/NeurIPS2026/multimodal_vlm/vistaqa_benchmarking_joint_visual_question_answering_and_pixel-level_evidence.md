@@ -13,6 +13,9 @@ tags:
   - "视觉幻觉"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VistaQA: Benchmarking Joint Visual Question Answering and Pixel-Level Evidence
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=26ADcnvSjf](https://openreview.net/forum?id=26ADcnvSjf)  
 **代码**: [https://vistaqa.github.io](https://vistaqa.github.io)  
 **领域**: 多模态 VLM  
-**关键词**: 多模态大模型, 视觉问答, 细粒度定位, 联合评测, 视觉幻觉
+**关键词**: 多模态大模型, 视觉问答, 细粒度定位, 联合评测, 视觉幻觉  
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/](https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/)  
 
 ## 一句话总结
 提出了联合评测自由格式文本答案正确性与像素级支撑证据分割掩码的基准 VistaQA，并设计非补偿性几何平均联合指标 Grove，揭示了前沿多模态大模型在推理与视觉证据对齐上的显著鸿沟。

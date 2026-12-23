@@ -14,12 +14,16 @@ tags:
   - "激活修补"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Synthetic Context Extension via Retrieval Heads
 
 **会议**: ICML 2025  
 **arXiv**: [2410.22316](https://arxiv.org/abs/2410.22316)  
 **领域**: 信息检索  
-**关键词**: 长上下文扩展, 合成数据, 检索头, 注意力机制, 机制可解释性, 激活修补
+**关键词**: 长上下文扩展, 合成数据, 检索头, 注意力机制, 机制可解释性, 激活修补  
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/](https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/)  
 
 ## 一句话总结
 本文通过系统实验揭示了合成上下文扩展（synthetic context extension）为何有效的机制：合成数据训练出的"检索头"（retrieval heads）与真实数据训练出的检索头高度重叠，检索头的召回率可以预测下游长上下文任务的性能，并通过注意力剔除（attention knockout）和激活修补（activation patching）从机制层面证明了检索头的必要性。

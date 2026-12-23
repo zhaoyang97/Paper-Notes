@@ -13,13 +13,17 @@ tags:
   - "ODE采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neighbor GRPO: Contrastive ODE Policy Optimization Aligns Flow Models
 
 **会议**: CVPR 2026  
 **arXiv**: [2511.16955](https://arxiv.org/abs/2511.16955)  
 **代码**: 无  
 **领域**: 图像生成  
-**关键词**: GRPO, Flow Matching, 人类偏好对齐, 对比学习, ODE采样
+**关键词**: GRPO, Flow Matching, 人类偏好对齐, 对比学习, ODE采样  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/](https://papernotes.org/CVPR2026/image_generation/neighbor_grpo_contrastive_ode_policy_optimization_aligns_flow_models/)  
 
 ## 一句话总结
 重新解释 SDE-based GRPO 为距离优化/对比学习，提出 Neighbor GRPO——完全绕过 SDE 转换，通过扰动 ODE 初始噪声构建邻域候选轨迹 + softmax 距离代理策略实现策略梯度优化，保留确定性 ODE 采样的所有优势。

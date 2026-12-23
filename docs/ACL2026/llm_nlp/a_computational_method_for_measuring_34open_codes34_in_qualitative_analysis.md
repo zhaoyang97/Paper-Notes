@@ -13,13 +13,17 @@ tags:
   - "团队协作评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Computational Method for Measuring "Open Codes" in Qualitative Analysis
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2411.12142](https://arxiv.org/abs/2411.12142)  
 **代码**: [GitHub](https://github.com/) (开源软件包)  
 **领域**: LLM 其他  
-**关键词**: 归纳编码, 定性分析, LLM辅助评估, 代码空间聚合, 团队协作评估
+**关键词**: 归纳编码, 定性分析, LLM辅助评估, 代码空间聚合, 团队协作评估  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/](https://papernotes.org/ACL2026/llm_nlp/a_computational_method_for_measuring_34open_codes34_in_qualitative_analysis/)  
 
 ## 一句话总结
 

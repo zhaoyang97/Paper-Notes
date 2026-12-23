@@ -13,6 +13,9 @@ tags:
   - "LVLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Reasoning-Driven Pedagogical Visualization
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [github.com/aiming-lab/EduVisBench](https://github.com/aiming-lab/EduVisBench) / [github.com/aiming-lab/EduVisAgent](https://github.com/aiming-lab/EduVisAgent)  
 **领域**: LLM Agent  
 **关键词**: 教育可视化, 多智能体框架, 视觉推理评测, STEM 教学, LVLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/](https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/)  
 
 ## 一句话总结
 本文提出 EduVisBench 评测基准（1,154 道 STEM 题 + 五维教学评分细则）系统揭示基础模型"会算对、却画不出有效教学图"的短板，并设计五专家协作的 EduVisAgent 多智能体框架，把抽象推理拆成对齐人类认知的可视化网页，相对最强 baseline 提升 40.2%。

@@ -13,13 +13,17 @@ tags:
   - "FPV无人机数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Captain Safari: A World Engine with Pose-Aligned 3D Memory
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chou_Captain_Safari_A_World_Engine_with_Pose-Aligned_3D_Memory_CVPR_2026_paper.html)  
 **代码**: https://johnson111788.github.io/open-safari/ （项目页）  
 **领域**: 视频生成 / 世界模型  
-**关键词**: 世界引擎, 相机控制视频生成, 姿态对齐记忆, 长时程3D一致性, FPV无人机数据集
+**关键词**: 世界引擎, 相机控制视频生成, 姿态对齐记忆, 长时程3D一致性, FPV无人机数据集  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/](https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/)  
 
 ## 一句话总结
 Captain Safari 是一个"世界引擎"：维护一份隐式的世界几何记忆，给定任意相机轨迹时按姿态检索出与目标视角对齐的世界 token，再用它去 condition DiT 视频生成，从而在剧烈 6-DoF 运动下既精确跟随轨迹又保持长时程 3D 一致性，并配套发布了野外 FPV 无人机数据集 OpenSafari。

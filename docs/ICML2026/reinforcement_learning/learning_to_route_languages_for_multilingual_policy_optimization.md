@@ -13,6 +13,9 @@ tags:
   - "跨语言奖励校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Route Languages for Multilingual Policy Optimization
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/Guochry/LRPO (有)  
 **领域**: 对齐RLHF / 多语言LLM / 在线策略优化  
 **关键词**: 多语言 RL, GRPO, 语言路由器, 多臂老虎机, 跨语言奖励校准  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/)  
 
 ## 一句话总结
 本文提出 LRPO（Language-Routed Policy Optimization），把"用哪个语言生成 rollout"当作可学习变量，用一个上下文 bandit 形式的语言路由器为每条训练样本在固定 rollout 预算下挑选最有信息量的语言组合，并通过离线估计 + 在线校准的跨语言相似度奖励把多语言 rollout 拉到同一个尺度上做 GRPO，在 Qwen/Llama/Gemma 三族骨干、五个多语言基准上稳定优于 GRPO 与各种 dominant-language 基线。

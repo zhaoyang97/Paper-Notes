@@ -13,13 +13,17 @@ tags:
   - "射线约束测量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.28351](https://arxiv.org/abs/2610.28351)  
 **OpenReview**: [https://openreview.net/forum?id=4GHQGXqnsa](https://openreview.net/forum?id=4GHQGXqnsa)  
 **领域**: 重建与渲染  
-**关键词**: 4D 动态重建, 3D 高斯泼溅, 连续时间状态估计, WNOA 先验, 射线约束测量
+**关键词**: 4D 动态重建, 3D 高斯泼溅, 连续时间状态估计, WNOA 先验, 射线约束测量  
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/](https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/)  
 
 ## 一句话总结
 RayCo4D 将 2D 长程轨迹视为射线约束的视觉观测量而非运动状态本身，通过多对多局部关联约束带 WNOA 过程先验的稀疏连续时间 $\mathrm{SE}(3)$ 位姿-速度节点，并辅以参考帧锚定的逐高斯局部残差，在 DyCheck 与 NVIDIA 上刷新单目 4D 重建的新视角合成、运动对应与中间时刻插值效果。

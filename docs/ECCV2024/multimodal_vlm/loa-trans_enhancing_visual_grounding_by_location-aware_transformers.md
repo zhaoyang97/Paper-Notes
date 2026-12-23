@@ -14,13 +14,17 @@ tags:
   - "多任务协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoA-Trans: Enhancing Visual Grounding by Location-Aware Transformers
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **DOI**: [10.1007/978-3-031-72667-5_23](https://doi.org/10.1007/978-3-031-72667-5_23)  
 **领域**: 多模态VLM  
-**关键词**: 视觉定位, 位置感知查询, Transformer, REC, RES, 多任务协同
+**关键词**: 视觉定位, 位置感知查询, Transformer, REC, RES, 多任务协同  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/](https://papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)  
 
 ## 一句话总结
 

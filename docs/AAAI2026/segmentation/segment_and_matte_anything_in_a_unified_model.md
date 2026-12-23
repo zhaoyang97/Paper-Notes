@@ -14,6 +14,9 @@ tags:
   - "Alpha Matting"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment and Matte Anything in a Unified Model (SAMA)
 
 **会议**: AAAI 2026  
@@ -21,6 +24,7 @@ tags:
 **作者**: Zezhong Fan, Xiaohan Li, Topojoy Biswas, Kaushiki Nag, Kannan Achan  
 **领域**: 图像分割 / 图像抠图  
 **关键词**: SAM扩展, 统一分割与抠图, 多视图局部编码器, 局部化适配器, 交互式分割, Alpha Matting  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/](https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/)  
 
 ## 一句话总结
 提出SAMA——一种SAM的轻量级扩展框架，通过多视图局部编码器(MVLE)捕获细粒度局部特征、局部化适配器(Local-Adapter)将局部细节注入解码过程，以及双任务预测头，仅增加1.8%参数即可在统一模型中同时实现高质量交互式分割和Alpha Matting，在DIS-5K和多个Matting基准上达到SOTA。

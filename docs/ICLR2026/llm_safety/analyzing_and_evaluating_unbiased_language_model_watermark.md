@@ -13,13 +13,17 @@ tags:
   - "评测基准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing and Evaluating Unbiased Language Model Watermark
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6T4LR1oRwA](https://openreview.net/forum?id=6T4LR1oRwA)  
 **代码**: https://github.com/cavosamir/UWBench.git  
 **领域**: LLM 安全 / 文本水印  
-**关键词**: 无偏水印、分布漂移、不可能性定理、鲁棒性认证、评测基准
+**关键词**: 无偏水印、分布漂移、不可能性定理、鲁棒性认证、评测基准  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/](https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/)  
 
 ## 一句话总结
 本文提出 UWBENCH——首个专门评测「无偏（distortion-free）语言模型水印」的开源基准：在理论上证明了「任何可检测的无偏水印在同一 prompt 反复查询下都无法保持原分布」的不可能性定理、给出量化多次生成分布漂移的 SPMG 指标和针对 token 级编辑攻击的认证鲁棒性边界，在实证上确立「无偏性 / 可检测性 / 鲁棒性」三轴评测协议，并指出 token 替换攻击比改写攻击更能给出稳定可复现的鲁棒性结论。

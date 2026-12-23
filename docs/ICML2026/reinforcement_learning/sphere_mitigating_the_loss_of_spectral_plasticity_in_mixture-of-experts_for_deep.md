@@ -13,13 +13,17 @@ tags:
   - "Parseval 正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHERE: Mitigating the Loss of Spectral Plasticity in Mixture-of-Experts for Deep Reinforcement Learning
 
 **会议**: ICML 2026  
 **arXiv**: [2605.04712](https://arxiv.org/abs/2605.04712)  
 **代码**: 论文未公开  
 **领域**: 强化学习 / Mixture-of-Experts / 持续学习  
-**关键词**: 可塑性丢失, MoE 策略, NTK 谱, 有效秩, Parseval 正则
+**关键词**: 可塑性丢失, MoE 策略, NTK 谱, 有效秩, Parseval 正则  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/](https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/)  
 
 ## 一句话总结
 本文把 MoE 策略在持续强化学习中的可塑性丢失形式化为 empirical NTK 矩阵谱熵有效秩的下降，再用 Gauss-Newton 与 Kronecker 分解把它降维到一个只依赖"专家特征 Gram 矩阵"的可计算 proxy，最后用一个一行的 Parseval 罚（SPHERE）拉高这个 proxy，在 MetaWorld 和 HumanoidBench 持续 RL 设置下把任务成功率分别提升 133% 和 50%。

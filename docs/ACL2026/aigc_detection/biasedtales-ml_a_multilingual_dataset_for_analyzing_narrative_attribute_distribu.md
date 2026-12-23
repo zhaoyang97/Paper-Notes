@@ -13,13 +13,17 @@ tags:
   - "儿童故事"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIASEDTALES-ML: A Multilingual Dataset for Analyzing Narrative Attribute Distributions in LLM-Generated Stories
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17008](https://arxiv.org/abs/2604.17008)  
 **代码**: [https://huggingface.co/spaces/Linyuana/BIASEDTALES-ML](https://huggingface.co/spaces/Linyuana/BIASEDTALES-ML)  
 **领域**: AIGC检测  
-**关键词**: 多语言偏见、叙事生成、社会属性分布、跨语言一致性、儿童故事
+**关键词**: 多语言偏见、叙事生成、社会属性分布、跨语言一致性、儿童故事  
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/](https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/)  
 
 ## 一句话总结
 BiasedTales-ML 构建了约 35 万篇覆盖 8 种语言的 LLM 生成儿童故事语料库，通过全排列提示设计和分布分析框架，揭示了**叙事中社会属性分布在不同语言间存在显著差异**，英语中心的评估无法反映多语言场景下的偏见模式。

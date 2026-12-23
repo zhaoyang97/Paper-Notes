@@ -13,13 +13,17 @@ tags:
   - "质量感知对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Detection to Association: Learning Discriminative Object Embeddings for Multi-Object Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_From_Detection_to_Association_Learning_Discriminative_Object_Embeddings_for_Multi-Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/Spongebobbbbbbbb/FDTA  
 **领域**: 目标检测 / 多目标跟踪  
-**关键词**: 端到端多目标跟踪, DETR 物体嵌入, 深度蒸馏, 时序轨迹建模, 质量感知对比学习
+**关键词**: 端到端多目标跟踪, DETR 物体嵌入, 深度蒸馏, 时序轨迹建模, 质量感知对比学习  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/](https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/)  
 
 ## 一句话总结
 FDTA 指出端到端 MOT 里 DETR 产生的物体嵌入"类间相似度过高"是关联精度差的根因，于是在共享 DETR 之外挂三个轻量 adapter——空间(深度)、时序(轨迹)、身份(对比学习)——分别从空间连续性、时序依赖、实例可分性三个角度显式精炼嵌入，在 DanceTrack/SportsMOT/BFT 上把 HOTA、IDF1、AssA 全面刷到 SOTA。

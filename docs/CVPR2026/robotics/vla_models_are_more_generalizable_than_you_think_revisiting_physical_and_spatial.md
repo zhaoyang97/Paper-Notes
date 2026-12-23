@@ -13,13 +13,17 @@ tags:
   - "one-shot 适配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA Models Are More Generalizable Than You Think: Revisiting Physical and Spatial Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_VLA_Models_Are_More_Generalizable_Than_You_Think_Revisiting_Physical_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 机器人 / 具身智能（VLA 鲁棒性分析）  
-**关键词**: VLA、视角鲁棒性、参数高效适配、空间建模、one-shot 适配
+**关键词**: VLA、视角鲁棒性、参数高效适配、空间建模、one-shot 适配  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/](https://papernotes.org/CVPR2026/robotics/vla_models_are_more_generalizable_than_you_think_revisiting_physical_and_spatial/)  
 
 ## 一句话总结
 本文把预训练 VLA 拆成「空间建模（视觉编码器）」与「物理建模（VLM + 动作专家）」两块，论证 VLA 在新视角/视觉扰动下崩盘的元凶是空间建模的表征漂移而非物理建模失能，并用两个极轻量的一次性适配（4K 参数的特征 token 仿射调制 FTM、4.7M 参数的 ViT 低秩适配 FLA）把 LIBERO 新视角成功率从 48.5% 拉到 90.8%，以 1% 的参数追平甚至超过 LoRA 全量微调。

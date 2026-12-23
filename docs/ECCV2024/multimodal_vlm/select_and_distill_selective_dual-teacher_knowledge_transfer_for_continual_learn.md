@@ -13,13 +13,17 @@ tags:
   - "零样本迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models
 
 **会议**: ECCV 2024  
 **arXiv**: [2403.09296](https://arxiv.org/abs/2403.09296)  
 **代码**: [项目页面](https://chuyu.org/research/snd)  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, 知识蒸馏, 视觉语言模型, 灾难性遗忘, 零样本迁移
+**关键词**: 持续学习, 知识蒸馏, 视觉语言模型, 灾难性遗忘, 零样本迁移  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)  
 
 ## 一句话总结
 提出选择性双教师知识迁移框架（SND），通过衡量预训练VLM和最近微调VLM之间的特征差异，在无标签参考数据集上自适应选择合适的教师进行知识蒸馏，同时缓解灾难性遗忘并保持零样本分类能力。

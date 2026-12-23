@@ -13,13 +13,17 @@ tags:
   - "Test-time scaling"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-aligned Latent Reasoning for Multi-modal Large Language Model
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04476](https://arxiv.org/abs/2602.04476)  
 **代码**: 项目页有（论文末尾提供）  
 **领域**: 多模态VLM / 视觉推理 / 测试时扩展  
-**关键词**: 潜空间推理, 视觉对齐, REPA, MLLM, Test-time scaling
+**关键词**: 潜空间推理, 视觉对齐, REPA, MLLM, Test-time scaling  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/](https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/)  
 
 ## 一句话总结
 本文提出 VaLR：在 MLLM 的 CoT 推理每一步之前插入若干"潜在 token"，并用 DINOv3/SigLIP/π³ 等视觉编码器的 patch 特征对这些 token 做表征对齐（REPA），从而在长链推理中持续把视觉信息"喂回"模型，把 Qwen2.5-VL 在 VSI-Bench 上的准确率从 33.0% 拉到 52.9%，并首次让 MLLM 表现出"推理越长越准"的 test-time scaling 行为。

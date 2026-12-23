@@ -15,13 +15,17 @@ tags:
   - "teacher-student"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UMDATrack: Unified Multi-Domain Adaptive Tracking Under Adverse Weather Conditions
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.00648](https://arxiv.org/abs/2507.00648)  
 **代码**: [https://github.com/Z-Z188/UMDATrack](https://github.com/Z-Z188/UMDATrack)  
 **领域**: 目标跟踪 / 域自适应 / 恶劣天气  
-**关键词**: visual object tracking, multi-domain adaptation, adverse weather, domain-customized adapter, optimal transport, text-to-image diffusion, teacher-student
+**关键词**: visual object tracking, multi-domain adaptation, adverse weather, domain-customized adapter, optimal transport, text-to-image diffusion, teacher-student  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/](https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/)  
 
 ## 一句话总结
 UMDATrack 提出了首个统一多域自适应跟踪框架，利用文本引导扩散模型合成少量（<2% 帧）多天气条件无标注视频，通过域定制适配器（DCA）高效迁移目标表征到不同天气域，并引入基于最优传输的目标感知置信度对齐（TCA）增强跨域定位一致性，在夜间/雾天/雨天等场景中大幅超越现有 SOTA 跟踪器。

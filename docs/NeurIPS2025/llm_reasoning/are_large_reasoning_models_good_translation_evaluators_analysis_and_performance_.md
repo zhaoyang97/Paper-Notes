@@ -13,13 +13,17 @@ tags:
   - "ThinMQM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Large Reasoning Models Good Translation Evaluators? Analysis and Performance Boost
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20780](https://arxiv.org/abs/2510.20780)  
 **代码**: [https://github.com/ThinMQM](https://github.com/ThinMQM)  
 **领域**: LLM推理  
-**关键词**: LRM-as-a-judge, 机器翻译评估, MQM, 思维预算校准, ThinMQM
+**关键词**: LRM-as-a-judge, 机器翻译评估, MQM, 思维预算校准, ThinMQM  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/](https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/)  
 
 ## 一句话总结
 首次系统分析了大推理模型（LRM）在机器翻译MQM评估中的行为，发现LRM存在"过度思考"、评分高估和材料选择依赖模型规模等问题，并提出ThinMQM方法通过训练合成人类评分轨迹来校准LRM思维过程，将思维预算减少约35倍同时提升评估性能（7B模型提升+8.7相关性分数）。

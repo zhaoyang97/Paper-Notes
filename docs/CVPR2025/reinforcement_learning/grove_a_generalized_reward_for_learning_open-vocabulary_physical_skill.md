@@ -12,13 +12,17 @@ tags:
   - "VLM动作评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.04191](https://arxiv.org/abs/2504.04191)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 开放词汇物理技能, 广义奖励函数, LLM约束生成, VLM动作评估, 强化学习
+**关键词**: 开放词汇物理技能, 广义奖励函数, LLM约束生成, VLM动作评估, 强化学习  
+**网页版**: [https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/](https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/)  
 
 ## 一句话总结
 本文提出GROVE框架，利用LLM生成物理约束+VLM评估动作语义的互补方式构建广义奖励函数，并通过Pose2CLIP轻量映射器跳过渲染直接将姿态投影到语义空间，实现了开放词汇物理技能学习，比现有方法训练速度快8.4倍同时动作自然度提升22.2%。

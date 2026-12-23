@@ -13,6 +13,9 @@ tags:
   - "MCP 安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Securing Computer-Use Agents Against Branch Steering Attacks
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=BReqQMFlJb](https://openreview.net/forum?id=BReqQMFlJb)  
 **代码**: [https://github.com/giuliozing/securing-cuas-against-branch-steering](https://github.com/giuliozing/securing-cuas-against-branch-steering)  
 **领域**: LLM 安全  
-**关键词**: 计算机使用智能体, 分支引导攻击, 数据流完整性, 双 LLM 架构, MCP 安全
+**关键词**: 计算机使用智能体, 分支引导攻击, 数据流完整性, 双 LLM 架构, MCP 安全  
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/](https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/)  
 
 ## 一句话总结
 本文系统刻画了面向计算机使用智能体（CUA）的分支引导攻击并构建了 STEER-Bench 基准，同时提出将前置分支规划与分支级能力约束相结合的系统级防御架构 COBRA，在 STEER-Bench 上将攻击成功率降至 0% 且保留 97% 的正常任务效用。

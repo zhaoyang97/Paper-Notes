@@ -13,6 +13,9 @@ tags:
   - "贝叶斯后验采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Inference-Time Steering of Protein Diffusion Models via Embedding Optimization
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=DUpxIDDWMK](https://openreview.net/forum?id=DUpxIDDWMK)  
 **代码**: [https://github.com/rs-station/embedopt](https://github.com/rs-station/embedopt)  
 **领域**: 计算生物  
-**关键词**: 蛋白质扩散模型、推理时引导、条件嵌入优化、冷冻电镜密度拟合、贝叶斯后验采样
+**关键词**: 蛋白质扩散模型、推理时引导、条件嵌入优化、冷冻电镜密度拟合、贝叶斯后验采样  
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/](https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/)  
 
 ## 一句话总结
 针对传统扩散后验采样在先验低密度区易失稳和破坏几何结构的难题，EmbedOpt 提出在推理过程中直接优化多序列比对条件嵌入以动态调整结构先验，实现了超两个数量级学习率的鲁棒性以及 4 倍采样步数压缩。

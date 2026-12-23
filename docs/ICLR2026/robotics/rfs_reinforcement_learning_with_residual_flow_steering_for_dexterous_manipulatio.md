@@ -13,6 +13,9 @@ tags:
   - "Sim-to-Real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RFS: Reinforcement Learning with Residual Flow Steering for Dexterous Manipulation
 
 **会议**: ICLR 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [Project Website](https://weirdlabuw.github.io/rfs/)  
 **代码**: 见项目主页  
 **领域**: 机器人 / 灵巧操作 / 强化学习  
-**关键词**: 残差强化学习, 流匹配策略, 噪声引导, 灵巧抓取, Sim-to-Real
+**关键词**: 残差强化学习, 流匹配策略, 噪声引导, 灵巧抓取, Sim-to-Real  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/](https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/)  
 
 ## 一句话总结
 RFS 把"残差强化学习"和"扩散/流引导"统一进同一个策略调制框架——对一个预训练的流匹配策略，同时学习一个隐空间噪声分布（做全局探索）和一个残差动作修正（做局部精修），不动基策略参数就能高效微调，在仿真与真机灵巧操作上把平均成功率从基策略的 0.25 提到 0.87。

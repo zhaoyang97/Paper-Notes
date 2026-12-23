@@ -13,6 +13,9 @@ tags:
   - "连续点表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To View Transform or Not to View Transform: NeRF-based Pre-training Perspective
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂无公开代码  
 **领域**: 自动驾驶 / 3D感知 / NeRF预训练  
 **关键词**: NeRF预训练, 视角变换, 3D目标检测, 占用预测, 连续点表示  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/](https://papernotes.org/ICLR2026/autonomous_driving/to_view_transform_or_not_to_view_transform_nerf-based_pre-training_perspective/)  
 
 ## 一句话总结
 NeRP3D 认为把 NeRF 预训练硬接到离散 BEV/voxel 视角变换骨干上会破坏连续辐射场的优势，因此直接用 NeRF-like 的连续点查询来统一重建预训练和自动驾驶 3D感知，在 nuScenes 的重建、检测、占用预测和 HD 地图任务上都超过已有 NeRF 预训练方法。

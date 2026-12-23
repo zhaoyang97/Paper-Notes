@@ -13,13 +13,17 @@ tags:
   - "Trajectory Prediction"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHINX: Structural Prediction using Hypergraph Inference Network
 
 **会议**: ICML2025  
 **arXiv**: [2410.03208](https://arxiv.org/abs/2410.03208)  
 **代码**: 待确认  
 **领域**: 结构学习 / 超图推断  
-**关键词**: Hypergraph Inference, Higher-Order Relations, k-subset Sampling, Slot Attention, Trajectory Prediction
+**关键词**: Hypergraph Inference, Higher-Order Relations, k-subset Sampling, Slot Attention, Trajectory Prediction  
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/](https://papernotes.org/ICML2025/autonomous_driving/sphinx_structural_prediction_using_hypergraph_inference_network/)  
 
 ## 一句话总结
 提出SPHINX无监督超图推断模型——将超边发现建模为序列化软聚类问题，用k-subset可微采样产生离散稀疏超图结构，可插入任意超图神经网络，在合成数据上超图重建达90%重叠率、在NBA轨迹预测和3D物体分类上超越现有方法。

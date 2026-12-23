@@ -13,12 +13,16 @@ tags:
   - "科学发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.07437](https://arxiv.org/abs/2608.07437)  
 **领域**: 大模型智能体  
-**关键词**: LLM Agent, 假设检验, 统计推断, 强化学习, 科学发现
+**关键词**: LLM Agent, 假设检验, 统计推断, 强化学习, 科学发现  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/](https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 
 ## 一句话总结
 本文用真实数据基准 P-Bench 检查代码智能体的假设检验结果，并用合成任务和 z 空间结果奖励训练开放权重的 Fisher-R1；14B 版本在困难集 Strict 单次评测中取得 33.0%，但并非在所有指标上都领先。

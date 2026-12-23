@@ -13,13 +13,17 @@ tags:
   - "语音到语音"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoxRAG: A Step Toward Transcription-Free RAG Systems in Spoken Question Answering
 
 **会议**: ACL 2025  
 **arXiv**: [2505.17326](https://arxiv.org/abs/2505.17326)  
 **代码**: 无  
 **领域**: 语音问答 / 检索增强生成  
-**关键词**: 语音检索, 无转录RAG, CLAP嵌入, 播客问答, 语音到语音
+**关键词**: 语音检索, 无转录RAG, CLAP嵌入, 播客问答, 语音到语音  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/](https://papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/)  
 
 ## 一句话总结
 

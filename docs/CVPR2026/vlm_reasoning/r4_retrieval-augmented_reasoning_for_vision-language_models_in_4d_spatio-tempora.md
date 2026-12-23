@@ -13,13 +13,17 @@ tags:
   - "多智能体协同"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4: Retrieval-Augmented Reasoning for Vision-Language Models in 4D Spatio-Temporal Space
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sohn_R4_Retrieval-Augmented_Reasoning_for_Vision-Language_Models_in_4D_Spatio-Temporal_Space_CVPR_2026_paper.html)  
 **代码**: 待开源（作者声明 upon publication 开源）  
 **领域**: 多模态VLM / 具身推理  
-**关键词**: 检索增强推理、4D 时空记忆、具身问答、免训练、多智能体协同
+**关键词**: 检索增强推理、4D 时空记忆、具身问答、免训练、多智能体协同  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/](https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/)  
 
 ## 一句话总结
 R4 给冻结的视觉-语言模型外挂一个随时间持续生长的"4D 时空知识库"（语义+三维空间+时间），推理时把自然语言查询拆成语义/空间/时间三把钥匙去检索这块记忆并迭代注入 VLM，从而在不训练任何参数的情况下，让 VLM 能回忆几分钟前看过的物体、推断被遮挡/已消失的实体、并跨智能体协同，在具身问答与导航基准上大幅超越 GPT-5、o3 等强基线。

@@ -13,13 +13,17 @@ tags:
   - "robotic manipulation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.21046](https://arxiv.org/abs/2508.21046)  
 **代码**: [https://jiutian-vl.github.io/CogVLA-page](https://jiutian-vl.github.io/CogVLA-page)  
 **领域**: 机器人 / 多模态VLM  
-**关键词**: VLA, token routing, sparsification, instruction-driven, robotic manipulation
+**关键词**: VLA, token routing, sparsification, instruction-driven, robotic manipulation  
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/](https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/)  
 
 ## 一句话总结
 CogVLA 提出模仿人类多模态认知的三阶段VLA架构（EFA-Routing视觉聚合压缩至25% + LFP-Routing LLM内指令感知剪枝50% + V-L-A耦合注意力），在LIBERO上以97.4%成功率和2.5×训练/2.8×推理加速超越OpenVLA-OFT等SOTA方法，真实机器人任务达70.0%成功率。

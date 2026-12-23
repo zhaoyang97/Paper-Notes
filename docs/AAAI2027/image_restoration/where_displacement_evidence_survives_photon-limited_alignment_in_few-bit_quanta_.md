@@ -13,6 +13,9 @@ tags:
   - "异构感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration
 
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/samuelthen/DualQuanta](https://github.com/samuelthen/DualQuanta)  
 **领域**: 图像恢复  
 **关键词**: 低光视频恢复、光子计数、对齐可探测性、可变形对齐、异构感知  
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/](https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/)  
 
 ## 一句话总结
 

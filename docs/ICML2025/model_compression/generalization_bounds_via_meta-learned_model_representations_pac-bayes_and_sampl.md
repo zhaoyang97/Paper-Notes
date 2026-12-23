@@ -13,13 +13,17 @@ tags:
   - "Hypernetwork"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Bounds via Meta-Learned Model Representations: PAC-Bayes and Sample Compression Hypernetworks
 
 **会议**: ICML 2025  
 **arXiv**: [2410.13577](https://arxiv.org/abs/2410.13577)  
 **代码**: [GRAAL-Research/DeepRM](https://github.com/GRAAL-Research/DeepRM)  
 **领域**: 模型压缩  
-**关键词**: 泛化界, PAC-Bayes, 样本压缩, Meta-Learning, Hypernetwork
+**关键词**: 泛化界, PAC-Bayes, 样本压缩, Meta-Learning, Hypernetwork  
+**网页版**: [https://papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/](https://papernotes.org/ICML2025/model_compression/generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/)  
 
 ## 一句话总结
 

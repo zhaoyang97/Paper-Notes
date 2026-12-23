@@ -12,13 +12,17 @@ tags:
   - "流式推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashVSR: Towards Real-time Diffusion-Based Streaming Video Super Resolution
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_FlashVSR_Towards_Real-time_Diffusion-Based_Streaming_Video_Super_Resolution_CVPR_2026_paper.html)  
 **代码**: https://zhuang2002.github.io/FlashVSR/ （项目页，承诺开源代码/模型/数据集）  
 **领域**: 视频超分 / 图像视频复原  
-**关键词**: 视频超分辨率, 扩散模型, 一步蒸馏, 稀疏注意力, 流式推理
+**关键词**: 视频超分辨率, 扩散模型, 一步蒸馏, 稀疏注意力, 流式推理  
+**网页版**: [https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/](https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/)  
 
 ## 一句话总结
 FlashVSR 把基于扩散的视频超分（VSR）做成第一个「一步 + 流式」框架：用三阶段蒸馏把全注意力教师压成单步块稀疏因果学生、用局部约束稀疏注意力消除训练/推理分辨率鸿沟、再加一个吃 LR 帧做条件的微型解码器替掉占 70% 耗时的 VAE 解码，在单张 A100 上做到 768×1408 视频约 17 FPS、比最快的一步扩散 VSR 还快 11.8×，且能稳定泛化到 1440p。

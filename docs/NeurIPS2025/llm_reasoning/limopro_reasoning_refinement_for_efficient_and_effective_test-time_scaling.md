@@ -14,13 +14,17 @@ tags:
   - "PIR"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIMOPro: Reasoning Refinement for Efficient and Effective Test-time Scaling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19187](https://arxiv.org/abs/2505.19187)  
 **代码**: [LIMOPro](https://github.com/) (论文中提及)  
 **领域**: LLM推理 / 高效推理  
-**关键词**: reasoning refinement, chain-of-thought, perplexity-based pruning, test-time scaling, efficient reasoning, PIR
+**关键词**: reasoning refinement, chain-of-thought, perplexity-based pruning, test-time scaling, efficient reasoning, PIR  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/](https://papernotes.org/NeurIPS2025/llm_reasoning/limopro_reasoning_refinement_for_efficient_and_effective_test-time_scaling/)  
 
 ## 一句话总结
 提出PIR（基于困惑度的重要性精炼）框架，将LRM蒸馏的推理链分为"渐进推理"和"功能性步骤"（验证/多方法验证/纠错）两类，仅裁剪低PIR值的功能性步骤而完整保留渐进推理骨架，使微调后的模型在AIME/AMC/GPQA上准确率提升0.9%-6.6%同时token减少3%-41%，效率最高提升71%。

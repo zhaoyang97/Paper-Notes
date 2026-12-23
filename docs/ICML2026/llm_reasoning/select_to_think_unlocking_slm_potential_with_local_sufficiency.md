@@ -13,13 +13,17 @@ tags:
   - "蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select to Think: Unlocking SLM Potential with Local Sufficiency
 
 **会议**: ICML 2026  
 **arXiv**: [2604.26940](https://arxiv.org/abs/2604.26940)  
 **代码**: https://github.com/YeRona/Select-to-Think  
 **领域**: LLM 推理 / 小模型推理增强  
-**关键词**: 小语言模型, 协作推理, 局部充分性, 候选重排, 蒸馏
+**关键词**: 小语言模型, 协作推理, 局部充分性, 候选重排, 蒸馏  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/](https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/)  
 
 ## 一句话总结
 这篇论文发现小模型（SLM）在推理"分歧点"上其实**已经把大模型偏好的那个 token 装进了自己的 top-K 候选集里**（1.5B 的 top-8 命中 32B 教师选择达 95%），只是被贪婪解码漏掉了；于是把大模型的角色从"开放式生成"改写成"在 SLM 候选里做选择"，再把这套选择逻辑蒸馏进 SLM 自身，让 1.5B 单轨解码就把 Math 平均分相对提升 24.1%，逼平 8 路自一致性而只花 1/8 的算力。

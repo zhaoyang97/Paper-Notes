@@ -13,6 +13,9 @@ tags:
   - "自回归生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Autoencoders are Effective Protein Tokenizers
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 开源软件包（独立仓库，论文中提供）  
 **领域**: 计算生物学 / 蛋白质结构生成  
 **关键词**: 蛋白质结构 tokenizer, 流匹配, 自编码器, FSQ 量化, 自回归生成  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/](https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/)  
 
 ## 一句话总结
 本文提出 Kanzi——一个用流匹配损失训练的非等变蛋白质结构 tokenizer，用一个扩散解码器加一个 FSQ 量化瓶颈，替换掉传统 tokenizer 里那套 SE(3)-不变模块和繁杂损失，以 1/20 参数量、1/400 训练数据就拿下重建 SOTA。

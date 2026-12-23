@@ -13,6 +13,9 @@ tags:
   - "目标投影"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listwise Policy Optimization: Group-based RLVR as Target-Projection on the LLM Response Simplex
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [https://arxiv.org/abs/2605.06139](https://arxiv.org/abs/2605.06139)  
 **代码**: [https://github.com/CheemsWang/LPO](https://github.com/CheemsWang/LPO)  
 **领域**: Reasoning  
-**关键词**: 强化学习, 验证性奖励, 组相对策略优化, 列表分布, 目标投影
+**关键词**: 强化学习, 验证性奖励, 组相对策略优化, 列表分布, 目标投影  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/](https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/)  
 
 ## 一句话总结
 揭示主流基于组采样的 RLVR 算法本质上是在响应单纯形上隐式构建奖励加权目标分布并通过一阶逆向 KL 近似进行投影，提出列表策略优化（LPO）显式解耦目标构建与单调改进的发散度精确投影，在逻辑、数学、代码和多模态推理上显著提升训练稳定性和多样性。

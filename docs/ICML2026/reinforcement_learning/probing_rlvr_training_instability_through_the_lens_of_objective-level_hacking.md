@@ -13,13 +13,17 @@ tags:
   - "客观级 hacking"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing RLVR Training Instability through the Lens of Objective-Level Hacking
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01103](https://arxiv.org/abs/2602.01103)  
 **代码**: 无  
 **领域**: LLM 对齐 / RLHF / 强化学习训练稳定性 / MoE  
-**关键词**: RLVR, GRPO, MoE, 训练-推理失配, 客观级 hacking
+**关键词**: RLVR, GRPO, MoE, 训练-推理失配, 客观级 hacking  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/](https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/)  
 
 ## 一句话总结
 作者提出"objective-level hacking"框架,把 MoE 大模型在 RLVR 中训练-推理差异越训越大的现象归因为 token 级权重失真在优化目标里引入的有偏伪信号,并在 30B MoE 上通过四组实验验证"偏差(不是方差)才是元凶"。

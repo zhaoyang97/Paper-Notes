@@ -7,6 +7,9 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Temporal Understanding in Video-LLMs through Stacked Temporal Attention in Vision Encoders
 
 ## 基本信息
@@ -15,6 +18,7 @@ tags:
 - **作者**: Ali Rasekh, Erfan Bagheri Soula, Omid Daliran, Simon Gottschalk, Mohsen Fayyaz
 - **机构**: Leibniz University Hannover / L3S Research Center, Microsoft
 - **代码**: https://alirasekh.github.io/STAVEQ2/
+- **网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/](https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/)
 
 ## 一句话总结
 提出 STAVEQ2，在 Vision Encoder 中堆叠参数高效的时序注意力模块（STA），解决现有 Video-LLM 在细粒度时序理解（如区分"从左到右拉"和"从右到左拉"）上的根本性架构缺陷，在 VITATECS/MVBench/Video-MME 上提升最高 5.5%。

@@ -13,13 +13,17 @@ tags:
   - "轨迹一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaFlow: Understanding and Improving MeanFlow Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=adacb4JTIv](https://openreview.net/forum?id=adacb4JTIv)  
 **代码**: https://github.com/snap-research/alphaflow  
 **领域**: 扩散模型 / 少步生成  
-**关键词**: MeanFlow, 流匹配, 少步生成, 课程学习, 轨迹一致性
+**关键词**: MeanFlow, 流匹配, 少步生成, 课程学习, 轨迹一致性  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/](https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/)  
 
 ## 一句话总结
 本文把 MeanFlow 的训练目标拆解成"轨迹流匹配 + 轨迹一致性"两项、发现二者梯度强负相关导致优化打架，进而提出统一了流匹配 / Shortcut / MeanFlow 的 α-Flow 目标族，用一个把 α 从 1 退火到 0 的课程策略平滑过渡，在 ImageNet-256 上用纯 DiT 从头训练把 1-NFE FID 刷到 2.58、2-NFE 刷到 2.15。

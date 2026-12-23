@@ -13,13 +13,17 @@ tags:
   - "LLM-as-Teacher"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework
 
 **会议**: ACL 2025  
 **arXiv**: [2504.14928](https://arxiv.org/abs/2504.14928)  
 **代码**: [github](https://github.com/SunriserFuture/EducationQ)  
 **领域**: LLM评测  
-**关键词**: 教学能力评估, 多智能体, 形成性评估, 教育AI, LLM-as-Teacher
+**关键词**: 教学能力评估, 多智能体, 形成性评估, 教育AI, LLM-as-Teacher  
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/](https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/)  
 
 ## 一句话总结
 

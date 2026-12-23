@@ -13,6 +13,9 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn More with Less: Uncertainty Consistency Guided Query Selection for RLVR
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/yihao-123/uncertainty-consistency  
 **领域**: 强化学习 / RLVR / LLM训练数据选择  
 **关键词**: RLVR, 主客观不确定性一致性, 主动学习, 查询选择, 数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/](https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/)  
 
 ## 一句话总结
 这篇论文把主动学习引入 RLVR 数学推理训练，发现“模型觉得难”和“客观答错概率高”必须一致才真正有价值，并用离线 $r_{pb}$ 与在线 $r^{online}_{pb}$ 指标在只用 30% query 的情况下接近甚至超过全量 RLVR 训练效果。

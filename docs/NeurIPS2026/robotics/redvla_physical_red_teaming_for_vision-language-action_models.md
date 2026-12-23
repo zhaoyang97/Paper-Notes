@@ -13,6 +13,9 @@ tags:
   - "零阶轨迹优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedVLA: Physical Red Teaming for Vision-Language-Action Models
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=2Hz2AoQMFP](https://openreview.net/forum?id=2Hz2AoQMFP)  
 **代码**: [https://redvla.github.io](https://redvla.github.io)  
 **领域**: 机器人/具身智能  
-**关键词**: 具身智能, VLA模型, 物理红队测试, 具身安全防护, 零阶轨迹优化
+**关键词**: 具身智能, VLA模型, 物理红队测试, 具身安全防护, 零阶轨迹优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/](https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/)  
 
 ## 一句话总结
 针对视觉-语言-动作（VLA）模型在物理交互部署中潜在的安全风险，本文提出了首个面向物理安全的红队测试框架 RedVLA，通过两阶段关键交互区域风险注入与轨迹驱动零阶优化，在保持任务可行性与语义不变的前提下高效诱导物理危险行为，并基于内部表征构建了轻量防护模型 SimpleVLA-Guard。

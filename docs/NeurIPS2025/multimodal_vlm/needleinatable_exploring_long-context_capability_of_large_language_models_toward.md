@@ -13,13 +13,17 @@ tags:
   - "数据合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeedleInATable: Exploring Long-Context Capability of Large Language Models towards Long-Structured Tables
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06560](https://arxiv.org/abs/2504.06560)  
 **代码**: [GitHub](https://github.com/wlr737/NeedleInATable)  
 **领域**: Multimodal / VLM / 表格理解  
-**关键词**: 长上下文理解, 结构化表格, LLM评估基准, 表格感知, 数据合成
+**关键词**: 长上下文理解, 结构化表格, LLM评估基准, 表格感知, 数据合成  
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/](https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/)  
 
 ## 一句话总结
 

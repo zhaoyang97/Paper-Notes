@@ -13,6 +13,9 @@ tags:
   - "驾驶策略鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VILTA: A VLM-in-the-Loop Adversary for Enhancing Driving Policy Robustness
 
 **会议**: AAAI 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 自动驾驶 / VLM应用  
 **关键词**: VLM-in-the-Loop, 对抗轨迹生成, 闭环训练, 长尾场景, 驾驶策略鲁棒性  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/](https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/)  
 
 ## 一句话总结
 VILTA 将 VLM（Gemini-2.5-Flash）直接嵌入自动驾驶 RL 训练循环中，通过"Vision-Language-Editing"（VLE）范式让 VLM 编辑周围车辆的未来轨迹来生成具有挑战性的危险场景，训练出的驾驶策略在 CARLA 挑战场景中路线完成率提升 13.3%、碰撞率降低 28.5%。

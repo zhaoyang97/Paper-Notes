@@ -12,13 +12,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel-R1: Towards Parallel Thinking via Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wOmjeBN6hP](https://openreview.net/forum?id=wOmjeBN6hP)  
 **代码**: 待开源（作者承诺整理后放出）  
 **领域**: LLM推理 / 强化学习  
-**关键词**: 并行思考、强化学习、课程训练、奖励设计、数学推理
+**关键词**: 并行思考、强化学习、课程训练、奖励设计、数学推理  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/)  
 
 ## 一句话总结
 Parallel-R1 提出第一个用强化学习（而非纯 SFT）在真实数学推理任务上注入「并行思考」能力的框架：用「简单题 prompt 生成冷启动数据 → SFT 学格式 → 易题 RL 稳格式 → 难题 RL 提性能」的渐进课程绕过冷启动难题，配合交替奖励，在 AIME/AMC/MATH 上比直接 RL 的顺序基线平均高 8.4%，并发现并行思考可作为「中期训练探索脚手架」带来高达 42.9% 的提升。

@@ -13,13 +13,17 @@ tags:
   - "可迁移表示"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Dynamical System Representations for Physiological Time-Series
 
 **会议**: ICML2026  
 **arXiv**: [2512.00239](https://arxiv.org/abs/2512.00239)  
 **代码**: [github.com/yenhochen/PULSE](https://github.com/yenhochen/PULSE)  
 **领域**: 时间序列 / 自监督表示学习 / 生理信号  
-**关键词**: 生理时间序列、自监督学习、动力系统、交叉重建、可迁移表示
+**关键词**: 生理时间序列、自监督学习、动力系统、交叉重建、可迁移表示  
+**网页版**: [https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/](https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/)  
 
 ## 一句话总结
 PULSE 把生理时间序列看成由「可迁移的系统参数 + 不可迁移的样本特异噪声」共同生成，提出用一个交叉重建目标——让从一段窗口推断出的系统表示去重建同系统的另一段独立样本——逼着编码器只保留共享的动力学、丢掉初始条件和噪声，从而学到对临床语义更可迁移的表示。

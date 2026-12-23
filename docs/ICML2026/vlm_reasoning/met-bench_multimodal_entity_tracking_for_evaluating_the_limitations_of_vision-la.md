@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MET-Bench: Multimodal Entity Tracking for Evaluating the Limitations of Vision-Language and Reasoning Models
 
 **会议**: ICML2026  
 **arXiv**: [2502.10886](https://arxiv.org/abs/2502.10886)  
 **代码**: 待确认  
 **领域**: LLM推理 / 多模态VLM  
-**关键词**: 实体状态追踪, 视觉语言模型, 多模态推理, 强化学习, GRPO
+**关键词**: 实体状态追踪, 视觉语言模型, 多模态推理, 强化学习, GRPO  
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/](https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/)  
 
 ## 一句话总结
 提出多模态实体追踪基准 MET-Bench（国际象棋 / 三杯赌 / Minecraft 三个域），让视觉语言模型从文本或图像形式的动作序列里追踪实体状态变化，发现「图像动作」远难于「文本动作」、且差距来自视觉推理而非感知；用 GRPO 强化学习能在单模态内大涨，却几乎无法跨模态迁移。

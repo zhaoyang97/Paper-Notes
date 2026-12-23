@@ -13,13 +13,17 @@ tags:
   - "参数高效"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFrGeNet: Continued Fraction Architectures for Language Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2601.21766](https://arxiv.org/abs/2601.21766)  
 **代码**: 论文未公开（IBM Research）  
 **领域**: LLM 高效架构 / 语言生成 / Transformer 替代  
-**关键词**: 连续分数、CoFrNet、注意力替代、FFN 替代、参数高效
+**关键词**: 连续分数、CoFrNet、注意力替代、FFN 替代、参数高效  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/](https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/)  
 
 ## 一句话总结
 本文把"连续分数（continued fraction）"这种具备最优有理逼近性质的函数类引入到语言生成 Transformer 中，分别为多头注意力和 FFN 设计 CoFrNet 替代模块（CAttnU/CAttnM/Cffn），通过"continuants"封闭形式把 $d$ 次除法降为 1 次，在 GPT2-xl 和 Llama-3.2B 上用 $\frac{2}{3}\sim\frac{1}{2}$ 的参数实现持平甚至更优的下游性能。

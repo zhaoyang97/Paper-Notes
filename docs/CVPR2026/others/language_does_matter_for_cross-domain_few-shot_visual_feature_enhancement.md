@@ -12,13 +12,17 @@ tags:
   - "特征增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Does Matter for Cross-Domain Few-Shot Visual Feature Enhancement
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Language_Does_Matter_for_Cross-Domain_Few-Shot_Visual_Feature_Enhancement_CVPR_2026_paper.html)  
 **代码**: https://github.com/SivanXT/LDM-CDFSL  
 **领域**: 跨域小样本 / 视觉-语言  
-**关键词**: 跨域小样本、语言属性、残差交叉注意力、CLIP、特征增强
+**关键词**: 跨域小样本、语言属性、残差交叉注意力、CLIP、特征增强  
+**网页版**: [https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/](https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/)  
 
 ## 一句话总结
 针对跨域小样本任务里"纯视觉特征容易学到不可迁移的捷径模式"这一痛点，本文用图像描述模型 + 大语言模型为每张图生成「图像级 + 域级」语言属性，再用一个轻量残差交叉注意力把语言语义嵌进视觉特征，做成即插即用模块挂到分类/分割/检测基线上，在多个 CD-FSL 基准上稳定涨点。

@@ -13,13 +13,17 @@ tags:
   - "AVSS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Optical Flow and Textual Prompts Collaborate to Assist in Audio-Visual Semantic Segmentation?
 
 **会议**: ICCV 2025  
 **arXiv**: [2601.08133](https://arxiv.org/abs/2601.08133)  
 **代码**: 无  
 **领域**: 音视频分割 / Audio-Visual Segmentation  
-**关键词**: 音视频语义分割, 光流, 文本提示, 跨模态对齐, AVSS
+**关键词**: 音视频语义分割, 光流, 文本提示, 跨模态对齐, AVSS  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/](https://papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/)  
 
 ## 一句话总结
 

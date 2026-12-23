@@ -13,13 +13,17 @@ tags:
   - "分布鲁棒优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performative Learning Theory
 
 **会议**: ICML 2026  
 **arXiv**: [2602.04402](https://arxiv.org/abs/2602.04402)  
 **代码**: https://github.com/rodemann/plt-jobseekers (案例研究复现)  
 **领域**: 学习理论 / 泛化界 / Performative Prediction  
-**关键词**: performative prediction, 泛化界, Wasserstein 距离, 自我实现/自我否定预测, 分布鲁棒优化
+**关键词**: performative prediction, 泛化界, Wasserstein 距离, 自我实现/自我否定预测, 分布鲁棒优化  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/](https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/)  
 
 ## 一句话总结
 本文把"预测会改变它想预测的结果"这一 performative prediction 现象首次嵌入统计学习理论，在样本、总体、以及二者都被预测扰动的三种情形下证明了泛化误差/泛化间隙/超额风险的上界，揭示出"改变世界"与"从世界学习"之间的根本权衡，以及最坏情况下"总体自我否定、样本自我实现"形成的经验回声室。

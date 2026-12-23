@@ -13,13 +13,17 @@ tags:
   - "趋势-残差解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PMDformer: Patch-Mean Decoupling Information Transformer for Long-term Forecasting
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rfJ41gK9Ct](https://openreview.net/forum?id=rfJ41gK9Ct)  
 **代码**: https://github.com/aohu1105/PMDformer  
 **领域**: 时间序列预测 / Transformer  
-**关键词**: 长期时序预测, patch 注意力, 形状相似度, 跨变量建模, 趋势-残差解耦
+**关键词**: 长期时序预测, patch 注意力, 形状相似度, 跨变量建模, 趋势-残差解耦  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/](https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/)  
 
 ## 一句话总结
 PMDformer 指出 patch 之间真正的"形状相似度"会被各 patch 不同的数值尺度（均值）淹没，于是用"减去每个 patch 均值"把趋势和残差形状显式拆开，再用近端变量注意力（只在最近一个 patch 上做跨变量交互）和趋势复原注意力（把均值注回 Value 通道）把局部形状与全局趋势重新缝合，在 8 个 LTSF 基准上以更稳更准的成绩刷过一众 SOTA。

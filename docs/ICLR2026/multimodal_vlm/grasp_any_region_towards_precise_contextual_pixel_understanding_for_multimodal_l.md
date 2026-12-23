@@ -12,6 +12,9 @@ tags:
   - "Visual Grounding"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grasp Any Region: Towards Precise, Contextual Pixel Understanding for Multimodal LLMs
 
 **会议**: ICLR2026  
@@ -19,6 +22,7 @@ tags:
 **代码**: [GitHub](https://github.com/Haochen-Wang409/Grasp-Any-Region)  
 **领域**: 多模态VLM  
 **关键词**: Region-Level MLLM, RoI-Aligned Feature Replay, Multi-Prompt Reasoning, Visual Grounding  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/](https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/)  
 
 ## 一句话总结
 提出 GAR（Grasp Any Region），通过 RoI-aligned feature replay 在保持全局上下文的同时提取高保真局部特征，实现精准的单区域描述、多区域交互建模和复合推理，1B 模型即超越 InternVL3-78B。

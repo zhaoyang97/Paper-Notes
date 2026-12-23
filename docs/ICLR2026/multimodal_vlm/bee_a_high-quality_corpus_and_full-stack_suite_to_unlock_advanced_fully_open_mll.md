@@ -13,13 +13,17 @@ tags:
   - "数据质量"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bee: A High-Quality Corpus and Full-Stack Suite to Unlock Advanced Fully Open MLLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVluwK8q9q](https://openreview.net/forum?id=IVluwK8q9q)  
 **代码**: https://open-bee.github.io (有)  
 **领域**: 多模态VLM  
-**关键词**: 全开源MLLM, SFT数据, Chain-of-Thought, 数据清洗管线, 数据质量
+**关键词**: 全开源MLLM, SFT数据, Chain-of-Thought, 数据清洗管线, 数据质量  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/](https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/)  
 
 ## 一句话总结
 针对全开源多模态大模型卡在「SFT 数据质量差、缺复杂推理数据」的痛点，本文用一条自动化数据策展管线（HoneyPipe）把约 2400 万原始图文对清洗、富化成 1500 万条带双层 CoT 的高质量数据集 Honey-Data-15M，并在其上训出 8B 模型 Bee-8B，刷新全开源 MLLM 的 SOTA，多项推理基准上追平甚至反超半开源的 InternVL3.5-8B。

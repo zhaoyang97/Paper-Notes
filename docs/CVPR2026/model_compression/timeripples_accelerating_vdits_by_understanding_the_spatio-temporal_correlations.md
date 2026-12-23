@@ -13,13 +13,17 @@ tags:
   - "自适应阈值"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeRipples: Accelerating vDiTs by Understanding the Spatio-Temporal Correlations in Latent Space
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_TimeRipples_Accelerating_vDiTs_by_Understanding_the_Spatio-Temporal_Correlations_in_Latent_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 模型压缩 / 扩散模型加速  
-**关键词**: 视频扩散Transformer, 自注意力加速, 时空相关性, 通道级复用, 自适应阈值
+**关键词**: 视频扩散Transformer, 自注意力加速, 时空相关性, 通道级复用, 自适应阈值  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/](https://papernotes.org/CVPR2026/model_compression/timeripples_accelerating_vdits_by_understanding_the_spatio-temporal_correlations/)  
 
 ## 一句话总结
 本文从潜在空间的时空相关性出发解释了视频 DiT（vDiT）注意力图为何会呈现各种模式，发现这些模式其实是 token 在 RoPE 划分的「时间 / x / y」通道组上的时空相关性叠加而成，据此提出一种沿通道复用相似 token 部分注意力分数的轻量方法，并用一个把复用比例和误差挂钩的解析模型自适应选阈值，在 4 个 vDiT 上节省约 85% 的注意力计算、端到端最高 2.7× 加速，而 VBench 几乎无损（<0.06%）。

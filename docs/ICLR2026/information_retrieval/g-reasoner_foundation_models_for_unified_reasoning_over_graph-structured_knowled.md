@@ -13,13 +13,17 @@ tags:
   - "LLM reasoning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge
 
 **会议**: ICLR 2026  
 **arXiv**: [2509.24276](https://arxiv.org/abs/2509.24276)  
 **代码**: [项目页面](https://rmanluo.github.io/gfm-rag/)  
 **领域**: 自监督学习 / 图基础模型 / RAG  
-**关键词**: graph foundation model, RAG, knowledge graph, GNN, LLM reasoning
+**关键词**: graph foundation model, RAG, knowledge graph, GNN, LLM reasoning  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/](https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/)  
 
 ## 一句话总结
 提出 G-reasoner，通过 QuadGraph 四层统一图接口将异构知识源标准化，训练 34M 参数的 GNN 图基础模型联合推理图拓扑和文本语义，配合 LLM 在 6 个基准上全面超越 SOTA GraphRAG 方法。

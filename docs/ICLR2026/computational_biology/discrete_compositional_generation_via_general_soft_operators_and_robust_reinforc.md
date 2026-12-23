@@ -14,13 +14,17 @@ tags:
   - "科学发现"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Compositional Generation via General Soft Operators and Robust Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MGWk2tEgLW](https://openreview.net/forum?id=MGWk2tEgLW)  
 **代码**: https://github.com/marcojira/tgm  
 **领域**: 强化学习 / 生成流网络  
-**关键词**: GFlowNet, 离散组合生成, 正则化强化学习, 鲁棒 RL, mellowmax 算子, 科学发现
+**关键词**: GFlowNet, 离散组合生成, 正则化强化学习, 鲁棒 RL, mellowmax 算子, 科学发现  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/](https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/)  
 
 ## 一句话总结
 针对 GFlowNet 在指数级搜索空间里"按奖励正比采样"会被海量次优物体淹没掉极少数高奖励物体的问题，本文提出一个把软 Bellman、mellowmax、soft mellowmax 三类软 RL 算子统一起来的 general mellowmax 算子（用一个参数 $q$ 在"累积"和"稀释"两种偏差之间插值），并据此导出一个简单易用的轨迹级算法 TGM，在 DNA/蛋白质等真实生物序列设计任务上比 GFN/PPO/SAC 找到奖励更高且仍然多样的候选。

@@ -13,13 +13,17 @@ tags:
   - "多模态推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2601.03331](https://arxiv.org/abs/2601.03331)  
 **代码**: [https://mmerror-benchmark.github.io](https://mmerror-benchmark.github.io)  
 **领域**: 多模态VLM  
-**关键词**: 错误推理诊断, 视觉语言模型评测, 过程级评估, 错误分类, 多模态推理
+**关键词**: 错误推理诊断, 视觉语言模型评测, 过程级评估, 错误分类, 多模态推理  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/](https://papernotes.org/ACL2026/vlm_reasoning/mmerror_a_benchmark_for_erroneous_reasoning_in_vision-language_models/)  
 
 ## 一句话总结
 

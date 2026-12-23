@@ -13,13 +13,17 @@ tags:
   - "gradient projection"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating the Safety Alignment Tax with Null-Space Constrained Policy Optimization
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.11391](https://arxiv.org/abs/2512.11391)  
 **代码**: [https://github.com/ivanniu/NSPO](https://github.com/ivanniu/NSPO)  
 **领域**: 对齐RLHF  
-**关键词**: Safety Alignment, Null Space, 策略优化, Alignment Tax, gradient projection
+**关键词**: Safety Alignment, Null Space, 策略优化, Alignment Tax, gradient projection  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/](https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/)  
 
 ## 一句话总结
 提出 NSPO，将安全对齐的策略梯度投影到通用任务表征的零空间中，从几何层面保证安全优化不损害通用能力，仅用 40% 安全数据即在 7 个安全 benchmark 上达到 SOTA，同时在数学/代码/指令遵循上几乎无性能损失。

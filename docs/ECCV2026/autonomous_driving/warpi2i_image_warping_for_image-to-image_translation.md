@@ -13,13 +13,17 @@ tags:
   - "显著性引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WarpI2I: Image Warping for Image-to-Image Translation
 
 **会议**: ECCV2026  
 **arXiv**: [2606.31018](https://arxiv.org/abs/2606.31018)  
 **代码**: [https://shenzheng2000.github.io/WarpI2I.github.io/](https://shenzheng2000.github.io/WarpI2I.github.io/) (项目页，代码待确认)  
 **领域**: 图像生成 / 图像翻译  
-**关键词**: 图像变形, 隐扩散模型, 图像翻译, 重打光, 显著性引导
+**关键词**: 图像变形, 隐扩散模型, 图像翻译, 重打光, 显著性引导  
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/](https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/)  
 
 ## 一句话总结
 

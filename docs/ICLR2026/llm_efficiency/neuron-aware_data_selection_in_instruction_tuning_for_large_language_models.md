@@ -13,13 +13,17 @@ tags:
   - "能力可迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuron-Aware Data Selection in Instruction Tuning for Large Language Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uq6UWRgzMr](https://openreview.net/forum?id=uq6UWRgzMr)  
 **代码**: 开源跨任务神经元特征库 + Alpaca-NAIT 数据集（论文承诺开源，链接待确认）  
 **领域**: LLM 效率 / 指令微调数据选择  
-**关键词**: 指令微调、数据选择、神经元激活、PCA 方向向量、能力可迁移
+**关键词**: 指令微调、数据选择、神经元激活、PCA 方向向量、能力可迁移  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/)  
 
 ## 一句话总结
 NAIT 提出用"神经元激活模式"来挑选指令微调数据：先用少量 in-domain 样本提取出某项能力对应的神经元激活方向向量，再按候选样本激活与该方向的对齐分数排序选 top-k，在 LLaMA-2-7b 上只用 10% 的 Alpaca-GPT4 数据就比全量微调平均提升 3.24%，而且不依赖外部大模型、成本只有 AlpaGasus 的 1/19。

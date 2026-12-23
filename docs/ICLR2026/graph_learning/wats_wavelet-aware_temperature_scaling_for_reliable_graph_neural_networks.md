@@ -13,13 +13,17 @@ tags:
   - "后处理校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WATS: Wavelet-Aware Temperature Scaling for Reliable Graph Neural Networks
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZrrVEMyQeU](https://openreview.net/forum?id=ZrrVEMyQeU)  
 **代码**: https://github.com/lxy1134/WATS  
 **领域**: 图学习 / GNN 置信度校准  
-**关键词**: 图神经网络, 置信度校准, 温度缩放, 图小波, 后处理校准
+**关键词**: 图神经网络, 置信度校准, 温度缩放, 图小波, 后处理校准  
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/)  
 
 ## 一句话总结
 WATS 是一个针对节点分类的后处理（post-hoc）校准框架，用可调尺度的热核图小波特征为每个节点预测一个专属温度去缩放 logits，从而在不重训模型、不依赖邻居 logits 的前提下让 GNN 的置信度对齐真实准确率，在 9 个数据集上把 ECE 最多降低 41.2%。

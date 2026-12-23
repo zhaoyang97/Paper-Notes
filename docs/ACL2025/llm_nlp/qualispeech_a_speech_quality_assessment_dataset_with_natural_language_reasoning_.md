@@ -13,6 +13,9 @@ tags:
   - "推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning
 
 **会议**: ACL2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [HuggingFace: tsinghua-ee/QualiSpeech](https://huggingface.co/datasets/tsinghua-ee/QualiSpeech)  
 **领域**: others (语音质量评估)  
 **关键词**: 语音质量评估, 自然语言描述, 听觉大语言模型, 低级语音感知, 推理  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/](https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/)  
 
 ## 一句话总结
 

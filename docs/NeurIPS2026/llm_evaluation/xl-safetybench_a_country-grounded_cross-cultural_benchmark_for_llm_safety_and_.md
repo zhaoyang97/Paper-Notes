@@ -13,13 +13,17 @@ tags:
   - "机器对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05662](https://arxiv.org/abs/2605.05662)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  
 **领域**: LLM评测  
-**关键词**: 大模型安全评测, 跨文化敏感度, 越狱对抗鲁棒性, 本地化危害, 机器对齐
+**关键词**: 大模型安全评测, 跨文化敏感度, 越狱对抗鲁棒性, 本地化危害, 机器对齐  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/)  
 
 ## 一句话总结
 提出了覆盖 10 个国家-语言对、包含 5,500 个用例的跨文化大模型安全基准 XL-SafetyBench，通过越狱攻击评测与内嵌文化敏感度评测双轨机制，揭示了越狱防御与文化敏感度的解耦现象，以及本土模型普遍存在的理解失败掩盖安全问题。

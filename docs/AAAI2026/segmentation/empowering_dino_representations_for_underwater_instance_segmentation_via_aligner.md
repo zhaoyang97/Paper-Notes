@@ -13,13 +13,17 @@ tags:
   - "foundation model fine-tuning"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering DINO Representations for Underwater Instance Segmentation via Aligner and Prompter
 
 **会议**: AAAI2026  
 **arXiv**: [2511.08334](https://arxiv.org/abs/2511.08334)  
 **代码**: [ettof/Diveseg](https://github.com/ettof/Diveseg)  
 **领域**: 图像分割  
-**关键词**: underwater instance segmentation, DINOv2, domain adaptation, Fourier style transfer, foundation model fine-tuning
+**关键词**: underwater instance segmentation, DINOv2, domain adaptation, Fourier style transfer, foundation model fine-tuning  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/](https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/)  
 
 ## 一句话总结
 

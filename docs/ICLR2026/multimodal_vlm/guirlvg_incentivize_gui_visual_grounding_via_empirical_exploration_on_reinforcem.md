@@ -13,6 +13,9 @@ tags:
   - "数据效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuirlVG: Incentivize GUI Visual Grounding via Empirical Exploration on Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 多模态 / GUI 视觉定位 / 强化微调  
 **关键词**: GUI Visual Grounding, GRPO, Reinforcement Fine-Tuning, MLLM, 数据效率  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/](https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/)  
 
 ## 一句话总结
 把规则化强化微调（RFT/GRPO）拆成「奖励函数、预测格式、KL 惩罚、训练配置」逐项做受控消融，再补上一个能自适应抑制奖励过优化的 **Adversarial KL Factor**，最终只用 5.2K 样本就在 ScreenSpot 系列基准上超过用上千万样本 SFT 的方法。

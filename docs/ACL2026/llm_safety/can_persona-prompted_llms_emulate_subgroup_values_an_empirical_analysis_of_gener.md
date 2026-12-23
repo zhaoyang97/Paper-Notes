@@ -13,13 +13,17 @@ tags:
   - "WVS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12851](https://arxiv.org/abs/2604.12851)  
 **代码**: 待确认  
 **领域**: LLM 安全 / 价值观  
-**关键词**: 文化对齐, 子群体, persona 模拟, 公平性, WVS
+**关键词**: 文化对齐, 子群体, persona 模拟, 公平性, WVS  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/](https://papernotes.org/ACL2026/llm_safety/can_persona-prompted_llms_emulate_subgroup_values_an_empirical_analysis_of_gener/)  
 
 ## 一句话总结
 本文用新加坡的 World Values Survey 子集为案例，构造 20,877 个 (问题, 子群体) 样本，验证 LLM 是否能模拟细粒度人口子群的价值偏好——结果 GPT-4.1 zero-shot 仅 57.4% 准确率，简单 SFT 在 OOD 子群上平均涨 17.4%，但 NMAE 视角下子群差距反而扩大，模型对年轻/男性/华人/基督徒持续偏好。

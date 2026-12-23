@@ -13,13 +13,17 @@ tags:
   - "组合性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PowerCLIP: Powerset Alignment for Contrastive Pre-Training
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kawamura_PowerCLIP_Powerset_Alignment_for_Contrastive_Pre-Training_CVPR_2026_paper.html)  
 **代码**: 作者声明将开源（论文未给出仓库链接）  
 **领域**: 多模态VLM  
-**关键词**: 对比预训练, 局部到全局对齐, 幂集, 句法树, 组合性
+**关键词**: 对比预训练, 局部到全局对齐, 幂集, 句法树, 组合性  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/](https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/)  
 
 ## 一句话总结
 PowerCLIP 把"图像区域子集的幂集"和"文本句法树短语"做穷举的局部到全局对齐，再用线性复杂度的非线性聚合器（NLA）把幂集对齐的指数级开销降到 $O(M)$，在 28 个零样本基准上 22 个超过现有 CLIP 类方法，尤其在组合性与鲁棒性上提升明显。

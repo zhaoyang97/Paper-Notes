@@ -13,13 +13,17 @@ tags:
   - "遥感图像"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Angle-Aware Autoencoder for Remote Sensing Images
 
 **会议**: ECCV 2024  
 **arXiv**: [2408.01946](https://arxiv.org/abs/2408.01946)  
 **代码**: [GitHub](https://github.com/benesakitam/MA3E)  
 **领域**: 遥感  
-**关键词**: 自监督学习, 掩码图像建模, 旋转不变性, 最优传输, 遥感图像
+**关键词**: 自监督学习, 掩码图像建模, 旋转不变性, 最优传输, 遥感图像  
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)  
 
 ## 一句话总结
 

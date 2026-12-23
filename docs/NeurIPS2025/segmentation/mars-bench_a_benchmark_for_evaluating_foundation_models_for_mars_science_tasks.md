@@ -13,13 +13,17 @@ tags:
   - "行星科学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24010](https://arxiv.org/abs/2510.24010)  
 **代码**: [有 (GitHub)](https://github.com/kerner-lab/Mars-Bench)  
 **领域**: 图像分割  
-**关键词**: 火星科学、基准测试、Foundation Model、遥感分割、行星科学
+**关键词**: 火星科学、基准测试、Foundation Model、遥感分割、行星科学  
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/](https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/)  
 
 ## 一句话总结
 本文提出 Mars-Bench——首个面向火星科学任务的综合基准，涵盖20个数据集（分类/分割/目标检测三大任务类型），系统评估了 ImageNet 预训练模型、地球观测基础模型和视觉语言模型在火星数据上的表现，发现当前通用模型在火星领域仍有明显不足，呼吁开发火星专用基础模型。

@@ -14,13 +14,17 @@ tags:
   - "谱正则化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation
 
 **会议**: ICML 2026  
 **arXiv**: [2606.18024](https://arxiv.org/abs/2606.18024)  
 **代码**: 待确认  
 **领域**: 学习理论 / 持续学习 / 灾难性遗忘 / NTK  
-**关键词**: 灾难性遗忘, 神经正切核, 函数空间, 持续学习, 谱正则化
+**关键词**: 灾难性遗忘, 神经正切核, 函数空间, 持续学习, 谱正则化  
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/](https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/)  
 
 ## 一句话总结
 不再把灾难性遗忘当成"参数漂移"，而是在 NTK 体系下给出函数空间的闭式刻画：新任务训练通过跨任务核 $K_{AB}$ 把旧任务预测拽偏，且这个"遗忘向量"在训练前就能精确预测，并集中在旧任务核 $K_{AA}$ 的极少数特征模态上（1–6 个模态承载 50–90% 的遗忘能量），由此解释了为何参数空间正则器在共享头基准上会失效，并导出一个只保护脆弱子空间的谱正则化方法。

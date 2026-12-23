@@ -13,13 +13,17 @@ tags:
   - "少样本泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Interactive 3D Segmentation with Hierarchical Neural Processes
 
 **会议**: ICML 2025  
 **arXiv**: [2505.01726](https://arxiv.org/abs/2505.01726)  
 **代码**: [https://jliu4ai.github.io/NPISeg3D_projectpage/](https://jliu4ai.github.io/NPISeg3D_projectpage/)  
 **领域**: 3D表示与场景理解  
-**关键词**: 交互式3D分割, 神经过程, 层次化潜变量, 不确定性估计, 少样本泛化
+**关键词**: 交互式3D分割, 神经过程, 层次化潜变量, 不确定性估计, 少样本泛化  
+**网页版**: [https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/](https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/)  
 
 ## 一句话总结
 NPISeg3D提出了首个基于层次化神经过程（Hierarchical Neural Processes）的概率交互式3D分割框架，通过场景级和物体级双层潜变量结构以及概率原型调制器，在少量点击下实现了优于AGILE3D的分割精度，同时提供可靠的不确定性估计。

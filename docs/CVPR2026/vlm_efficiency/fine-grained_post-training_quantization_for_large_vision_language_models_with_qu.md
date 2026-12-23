@@ -13,13 +13,17 @@ tags:
   - "模型加速"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.17809](https://arxiv.org/abs/2603.17809)  
 **代码**: [https://github.com/ucas-xiang/QIG](https://github.com/ucas-xiang/QIG)  
 **领域**: 多模态VLM  
-**关键词**: 后训练量化, LVLM压缩, token级敏感度, 积分梯度, 模型加速
+**关键词**: 后训练量化, LVLM压缩, token级敏感度, 积分梯度, 模型加速  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/](https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/)  
 
 ## 一句话总结
 提出量化感知积分梯度（QIG），将 LVLM 量化的灵敏度分析从模态级推进到 token 级，利用公理化归因原理精确量化每个 token 对量化误差的贡献，在 W4A8 和 W3A16 设置下显著提升量化模型精度，且几乎无额外计算开销。

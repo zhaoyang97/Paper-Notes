@@ -13,13 +13,17 @@ tags:
   - "轨迹拉直"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignFlow: Improving Flow-based Generative Models with Semi-Discrete Optimal Transport
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nTCF3QNsIN](https://openreview.net/forum?id=nTCF3QNsIN)  
 **代码**: https://github.com/konglk1203/AlignFlow  
 **领域**: 扩散模型 / 流生成模型  
-**关键词**: 流生成模型, 最优传输, 半离散最优传输, 噪声-数据对齐, 轨迹拉直
+**关键词**: 流生成模型, 最优传输, 半离散最优传输, 噪声-数据对齐, 轨迹拉直  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/](https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/)  
 
 ## 一句话总结
 AlignFlow 用半离散最优传输（SDOT）在训练前一次性算出"噪声分布 → 全体数据点"的确定性对齐映射，把它当作即插即用的耦合喂给各种流生成模型，以不到 1% 的额外开销让轨迹更直、收敛更快、FID 全面下降。

@@ -13,6 +13,9 @@ tags:
   - "轨迹一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iReasoner: Trajectory-Aware Intrinsic Reasoning Supervision for Self-Evolving Large Multimodal Models
 
 **会议**: ACL2026 Findings  
@@ -20,6 +23,7 @@ tags:
 **代码**: 缓存文本仅写“Our code is available here”，未给出明确URL  
 **领域**: 多模态VLM / 自监督推理训练  
 **关键词**: 多模态推理, 自演化训练, Chain-of-Thought, 内在奖励, 轨迹一致性  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/](https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/)  
 
 ## 一句话总结
 iReasoner在无标注图像上让LMM自问自答，并把最终答案一致性扩展为中间CoT步骤的一致性奖励，从而在Qwen2.5-VL-7B上带来最高约+2.13点的多模态推理提升。

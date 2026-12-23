@@ -12,13 +12,17 @@ tags:
   - "查询令牌"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuITE: Query-based Irregular Time Series Embedding
 
 **会议**: ICML 2026  
 **arXiv**: [2605.28166](https://arxiv.org/abs/2605.28166)  
 **代码**: 待确认  
 **领域**: 时间序列 / 不规则采样  
-**关键词**: 不规则时间序列, 嵌入, 多变量预测, 查询令牌
+**关键词**: 不规则时间序列, 嵌入, 多变量预测, 查询令牌  
+**网页版**: [https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/](https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/)  
 
 ## 一句话总结
 QuITE 是一个**即插即用的嵌入模块**——使用可学习的查询令牌通过自注意力直接聚合不规则观测，将任意 MTS 模型适配到不规则多变量时间序列（IMTS），无需改动架构或生成人工值；在 iTransformer + QuITE 上预测平均相对提升 54.7%。

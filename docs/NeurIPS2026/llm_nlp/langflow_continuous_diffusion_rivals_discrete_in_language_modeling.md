@@ -13,6 +13,9 @@ tags:
   - "自条件化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=fUzRdnKBK4](https://openreview.net/forum?id=fUzRdnKBK4)  
 **代码**: [https://github.com/nealchen2003/LangFlow](https://github.com/nealchen2003/LangFlow)  
 **领域**: LLM 其他  
-**关键词**: 连续扩散模型、Flow Matching、语言建模、噪声调度、自条件化
+**关键词**: 连续扩散模型、Flow Matching、语言建模、噪声调度、自条件化  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/](https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/)  
 
 ## 一句话总结
 LangFlow 通过将词嵌入空间连续扩散与 Bregman 散度流匹配建立理论关联，并结合基于对数信噪比的 Gumbel 噪声调度与自条件化机制，使连续扩散语言模型在困惑度与生成质量上首次全面比肩甚至超越离散扩散模型。

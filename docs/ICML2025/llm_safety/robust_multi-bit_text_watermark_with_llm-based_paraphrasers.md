@@ -13,13 +13,17 @@ tags:
   - "co-training"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Multi-bit Text Watermark with LLM-based Paraphrasers
 
 **会议**: ICML 2025  
 **arXiv**: [2412.03123](https://arxiv.org/abs/2412.03123)  
 **代码**: [github.com/xiaojunxu/multi-bit-text-watermark](https://github.com/xiaojunxu/multi-bit-text-watermark)  
 **领域**: AI安全 / 文本水印  
-**关键词**: text watermark, multi-bit, paraphrasing, PPO, co-training
+**关键词**: text watermark, multi-bit, paraphrasing, PPO, co-training  
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/](https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/)  
 
 ## 一句话总结
 

@@ -14,6 +14,9 @@ tags:
   - "稀疏网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVEN: A Mesh-Aware Volumetric Encoding Network for Simulating 3D Flexible Deformation
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/zhe-feng27/MAVEN](https://github.com/zhe-feng27/MAVEN)  
 **领域**: 物理/科学计算  
 **关键词**: 网格仿真, 图神经网络, 3D 柔性形变, 体元素编码, 接触建模, 稀疏网格  
+**网页版**: [https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/](https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/)  
 
 ## 一句话总结
 MAVEN 把网格里的 2D 面（facet）和 3D 体元（cell）也当成显式节点参与消息传递，用"几何感知的体素编码"在稀疏网格上更准确地模拟 3D 固体的柔性形变与接触。

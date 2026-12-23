@@ -13,13 +13,17 @@ tags:
   - "成本效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tina: Tiny Reasoning Models via LoRA
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2OXYO3bEe](https://openreview.net/forum?id=P2OXYO3bEe)  
 **代码**: https://github.com/shangshang-wang/Tina  
 **领域**: LLM推理  
-**关键词**: LoRA, 强化学习, GRPO, 小模型推理, 成本效率
+**关键词**: LoRA, 强化学习, GRPO, 小模型推理, 成本效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/](https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/)  
 
 ## 一句话总结
 在一个仅 1.5B 的小模型上，用 LoRA 做 RL（GRPO）后训练，只花 9 美元就把数学推理能力训到与同基座的全参数 SOTA 相当甚至更好，并提出"快速推理格式适配"假说来解释这种低成本为何奏效。

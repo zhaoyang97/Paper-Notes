@@ -13,13 +13,17 @@ tags:
   - "树结构推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Thought Space Exploration Through Strategic Intervention
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.10038](https://arxiv.org/abs/2511.10038)  
 **代码**: 无  
 **领域**: LLM推理  
-**关键词**: 推理效率, 大小模型协作, 思维空间探索, 分布不一致性, 树结构推理
+**关键词**: 推理效率, 大小模型协作, 思维空间探索, 分布不一致性, 树结构推理  
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/](https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/)  
 
 ## 一句话总结
 提出 Hint-Practice Reasoning（HPR）框架，通过大模型（hinter）在稀疏关键 token 处提供短提示、小模型（practitioner）完成主要推理的协作模式，仅需1/5的 token 即可达到 self-consistency 基线的性能，同时在相同 FLOPs 下精度最高提升5.1%。

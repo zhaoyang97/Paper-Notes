@@ -13,13 +13,17 @@ tags:
   - "角色扮演"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoliticsBench: Benchmarking Political Values in Large Language Models with Multi-Stage Roleplay
 
 **会议**: ICML 2026  
 **arXiv**: [2603.23841](https://arxiv.org/abs/2603.23841)  
 **代码**: 待确认  
 **领域**: 社会计算 / LLM 价值对齐 / 偏见评测  
-**关键词**: 政治偏见, LLM 评测, 价值观, 多轮对话, 角色扮演
+**关键词**: 政治偏见, LLM 评测, 价值观, 多轮对话, 角色扮演  
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/](https://papernotes.org/ICML2026/llm_evaluation/politicsbench_benchmarking_political_values_in_large_language_models_with_multi-/)  
 
 ## 一句话总结
 PoliticsBench 是基于**多阶段角色扮演**的新型基准——通过 20 个政治情景和 4 阶段交互评测 LLM 的政治价值观表达，发现 7 个主流 LLM 都呈左倾（19-39 分），唯有 Grok 右倾（-22.7）但波动性最大；**情景提示比直接提问更能激发模型的价值观维度**（特征激活 +0.48、承诺度 +1.39）。

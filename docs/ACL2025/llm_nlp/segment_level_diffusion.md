@@ -13,6 +13,9 @@ tags:
   - "对抗训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Level Diffusion: A Framework for Controllable Long-Form Generation with Diffusion Language Models
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/SpaceHunterInf/Segment_Level_Diffusion](https://github.com/SpaceHunterInf/Segment_Level_Diffusion)  
 **领域**: LLM/NLP  
 **关键词**: 扩散模型, 长文本生成, 段落级扩散, 对比学习, 对抗训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/](https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/)  
 
 ## 一句话总结
 提出段落级扩散（Segment-Level Diffusion, SLD），将长文本输出切分为多个段落（如句子/对话轮次），对每个段落的潜在表示进行扩散建模，结合对比学习和对抗训练增强表示鲁棒性，在摘要、故事生成、对话生成等任务上实现了比现有扩散模型更好的长文本生成质量。

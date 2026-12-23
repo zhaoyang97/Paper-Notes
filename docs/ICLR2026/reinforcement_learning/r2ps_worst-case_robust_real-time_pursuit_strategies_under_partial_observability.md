@@ -13,13 +13,17 @@ tags:
   - "最坏情况鲁棒"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2PS: Worst-Case Robust Real-Time Pursuit Strategies under Partial Observability
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zqA7Q9Q21L](https://openreview.net/forum?id=zqA7Q9Q21L)  
 **代码**: https://github.com/Cahemgco/EPG_code  
 **领域**: 强化学习 / 博弈论 / 追逃博弈  
-**关键词**: 追逃博弈, 部分可观测, 信念保持, 跨图泛化, 最坏情况鲁棒
+**关键词**: 追逃博弈, 部分可观测, 信念保持, 跨图泛化, 最坏情况鲁棒  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/](https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/)  
 
 ## 一句话总结
 本文针对图上的追逃博弈（PEG），把一套动态规划求出的最优追捕策略扩展到「逃跑者会预判追捕者动作（异步移动）+ 追捕者只能局部观测」这一最难场景，再用信念保持机制 + 跨图对抗强化学习训出一个 GNN 追捕策略，做到对未见过的真实城市地图实时（亚秒级）零样本泛化，且最坏情况下成功率显著超过直接在测试图上训练的 PSRO 基线。

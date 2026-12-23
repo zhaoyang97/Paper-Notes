@@ -13,13 +13,17 @@ tags:
   - "sim-to-real"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoFly: Vision-Language-Action Model for UAV Autonomous Navigation in the Wild
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.09657](https://arxiv.org/abs/2602.09657)  
 **代码**: [https://xiaolousun.github.io/AutoFly](https://xiaolousun.github.io/AutoFly)  
 **领域**: 遥感  
-**关键词**: VLA, UAV navigation, pseudo-depth, autonomous navigation, sim-to-real
+**关键词**: VLA, UAV navigation, pseudo-depth, autonomous navigation, sim-to-real  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/](https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/)  
 
 ## 一句话总结
 提出 AutoFly，一个面向无人机野外自主导航的端到端 VLA 模型，通过伪深度编码器从 RGB 输入推断空间信息，配合新构建的自主导航数据集（13K+ 轨迹含 1K 真实飞行），在模拟和真实环境中比 OpenVLA 成功率高 3.9%，碰撞率低 2.6%。

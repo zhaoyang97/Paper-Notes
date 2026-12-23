@@ -13,13 +13,17 @@ tags:
   - "整流流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text–Image Conditioned 3D Generation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21295](https://arxiv.org/abs/2603.21295)  
 **代码**: [https://jumpat.github.io/tigon-page](https://jumpat.github.io/tigon-page)  
 **领域**: 3D生成与编辑  
-**关键词**: 文本-图像联合条件, 3D生成, 双分支DiT, 跨模态融合, 整流流
+**关键词**: 文本-图像联合条件, 3D生成, 双分支DiT, 跨模态融合, 整流流  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/](https://papernotes.org/CVPR2026/3d_generation/text-image_conditioned_3d_generation/)  
 
 ## 一句话总结
 本文发现图像条件和文本条件在3D生成中提供互补信息——图像给出精确外观但受视角限制，文本提供全局语义但缺乏视觉细节——并提出TIGON，一个最小化双分支DiT基线，通过零初始化跨模态桥(early fusion)和步级预测平均(late fusion)实现联合文本-图像条件的原生3D生成。

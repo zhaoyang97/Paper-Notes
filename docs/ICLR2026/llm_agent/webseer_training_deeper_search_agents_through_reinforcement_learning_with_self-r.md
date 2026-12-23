@@ -13,13 +13,17 @@ tags:
   - "拒绝采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebSeer: Training Deeper Search Agents through Reinforcement Learning with Self-Reflection
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YCXWIfVakj](https://openreview.net/forum?id=YCXWIfVakj)  
 **代码**: https://github.com/（论文称 Github/WebSeer，具体链接以原文为准）  
 **领域**: Agent / 工具使用 / 强化学习  
-**关键词**: 搜索 agent, 自反思, 多轮检索, RL, 拒绝采样
+**关键词**: 搜索 agent, 自反思, 多轮检索, RL, 拒绝采样  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/](https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/)  
 
 ## 一句话总结
 WebSeer 用「拒绝采样造带反思轨迹的冷启动数据 + 允许单轮内多次提交答案的自反思强化学习（SRRL）」两阶段训练一个 14B 搜索 agent，让模型学会主动延长工具调用链、在不确定时回溯改写查询，在 HotpotQA / SimpleQA 上分别打到 72.3% / 90.0% 的 SOTA。

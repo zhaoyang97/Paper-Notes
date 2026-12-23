@@ -13,12 +13,16 @@ tags:
   - "文本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilingual Zero-Shot Stance Detection
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: NLP理解  
-**关键词**: 立场检测、零样本、双语、跨语言迁移、文本分类
+**关键词**: 立场检测、零样本、双语、跨语言迁移、文本分类  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/](https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/)  
 
 ## 一句话总结
 本文针对零样本立场检测任务的跨语言挑战，提出一种双语联合框架，通过共享语义空间的构建和跨语言知识迁移，实现在目标语言上未见过标注数据的情况下准确判断文本对特定话题的立场（支持/反对/中立）。

@@ -13,13 +13,17 @@ tags:
   - "结构先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus on Background: Exploring SAM's Potential in Few-shot Medical Image Segmentation with Background-centric Prompting
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_Focus_on_Background_Exploring_SAMs_Potential_in_Few-shot_Medical_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/primebo1/FoB_SAM  
 **领域**: 医学图像  
-**关键词**: SAM, 少样本医学分割, 背景提示, 提示定位, 结构先验
+**关键词**: SAM, 少样本医学分割, 背景提示, 提示定位, 结构先验  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/](https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/)  
 
 ## 一句话总结
 把"用 SAM 做少样本医学分割"重新定义为**背景点提示的定位问题**，提出即插即用的提示生成器 FoB——通过背景原型构建、背景中心的上下文建模和结构引导的迭代细化，在前景边界外圈生成准确的背景提示点来约束 SAM 的过分割，在三个医学数据集上大幅刷新 FSMIS 的 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Generic Event Boundary Detection
 
 **会议**: ICCV2025  
 **arXiv**: [2510.06855](https://arxiv.org/abs/2510.06855)  
 **代码**: 待确认  
 **领域**: 视频理解 / 事件分割  
-**关键词**: 在线事件边界检测, 事件分割理论, 流式视频, 动态阈值, Transformer解码器
+**关键词**: 在线事件边界检测, 事件分割理论, 流式视频, 动态阈值, Transformer解码器  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/](https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/)  
 
 ## 一句话总结
 本文提出在线通用事件边界检测（On-GEBD）这一新任务——在流式视频中实时检测事件边界，并设计了基于认知科学事件分割理论（EST）的 ESTimator 框架，通过一致事件预测器（CEA）和在线边界判别器（OBD）的协同，在 Kinetics-GEBD 上 Avg F1 达到 0.748，超越所有在线基线且接近离线方法的性能。

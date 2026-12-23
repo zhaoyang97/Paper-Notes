@@ -13,13 +13,17 @@ tags:
   - "涌现角色"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoSpark: Endogenous Interactive Agent Societies for Unified Long-Horizon Narrative Evolution
 
 **会议**: ACL 2026  
 **arXiv**: [2604.12776](https://arxiv.org/abs/2604.12776)  
 **代码**: 无  
 **领域**: LLM Agent  
-**关键词**: 多智能体叙事, 长程故事演化, 社会记忆代谢, 空间对齐, 涌现角色
+**关键词**: 多智能体叙事, 长程故事演化, 社会记忆代谢, 空间对齐, 涌现角色  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/](https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/)  
 
 ## 一句话总结
 EvoSpark 提出一个支持长程叙事演化的多智能体框架，通过分层递归记忆（RSB 做社会认知代谢）、生成式场面调度（GMS 做角色-地点-情节对齐）和涌现角色锚定协议（ECGP 将 LLM 幻觉转化为持久角色）三重设计解决社会记忆堆叠和叙事-空间失谐问题。

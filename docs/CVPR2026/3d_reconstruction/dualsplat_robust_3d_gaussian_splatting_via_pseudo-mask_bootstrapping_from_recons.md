@@ -13,6 +13,9 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualSplat: Robust 3D Gaussian Splatting via Pseudo-Mask Bootstrapping from Reconstruction Failures
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://lans1ot.github.io/DualSplat/ （项目页）  
 **领域**: 重建与渲染  
 **关键词**: 3D高斯泼溅, 鲁棒重建, 瞬态物体抑制, 伪掩码, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/](https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/)  
 
 ## 一句话总结
 DualSplat 把"第一遍 3DGS 重建的失败碎片"当成定位瞬态物体的线索，先粗重建暴露失败、再把失败固化成物体级伪掩码作为外部先验、最后用伪掩码引导第二遍干净重建并在线微调，从而打破"瞬态检测 ↔ 干净重建"互为前提的循环依赖，在 RobustNeRF 与 NeRF On-the-go 上的瞬态密集场景里取得最优鲁棒性。

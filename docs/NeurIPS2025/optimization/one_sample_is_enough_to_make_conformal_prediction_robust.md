@@ -13,13 +13,17 @@ tags:
   - "conformal risk control"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Sample is Enough to Make Conformal Prediction Robust
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.16553](https://arxiv.org/abs/2506.16553)  
 **代码**: 无  
 **领域**: 机器学习 / 不确定性量化  
-**关键词**: conformal prediction, robustness, randomized smoothing, prediction sets, conformal risk control
+**关键词**: conformal prediction, robustness, randomized smoothing, prediction sets, conformal risk control  
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/](https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/)  
 
 ## 一句话总结
 提出 RCP1（单样本鲁棒共形预测），通过认证共形过程本身而非单个 conformity score，仅需一次随机扰动前向传播即可获得比需要 100 次前向传播的 SOTA 方法更小的鲁棒预测集。

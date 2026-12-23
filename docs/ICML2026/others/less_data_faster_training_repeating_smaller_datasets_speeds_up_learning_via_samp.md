@@ -12,13 +12,17 @@ tags:
   - "多轮重复训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Data, Faster Training: Repeating Smaller Datasets Speeds Up Learning via Sampling Biases
 
 **会议**: ICML 2026  
 **arXiv**: [2605.20314](https://arxiv.org/abs/2605.20314)  
 **代码**: 待确认  
 **领域**: 优化 / 特征学习 / 训练动力学  
-**关键词**: small-vs-large gap, 采样偏差, 层间范数, 特征学习, 多轮重复训练
+**关键词**: small-vs-large gap, 采样偏差, 层间范数, 特征学习, 多轮重复训练  
+**网页版**: [https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/](https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/)  
 
 ## 一句话总结
 本文系统刻画并解释了"小数据多重复反而比大数据更快收敛"的 small-vs-large gap 现象：作者证明该加速既不能由 CSQ-SQ 差距、梯度方差减少、输入分布偏置三种已有理论解释，又通过 2-sparse parity 上的 2-layer 二次激活 MLP 给出闭式步数界 $T = O((Nd)^{1/4} \log(d/\varepsilon))$，并通过随机标签、初始化缩放、层间学习率等一系列干预实验验证：真正驱动加速的是"小数据集天然存在的 $O(N^{-1/2})$ 采样偏差通过加快第二层范数增长来加速第一层特征学习"。

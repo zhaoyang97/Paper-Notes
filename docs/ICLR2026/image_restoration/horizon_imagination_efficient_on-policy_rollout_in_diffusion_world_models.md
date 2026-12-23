@@ -13,13 +13,17 @@ tags:
   - "Atari"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.08032](https://arxiv.org/abs/2602.08032)  
 **代码**: [https://github.com/leor-c/horizon-imagination](https://github.com/leor-c/horizon-imagination)  
 **领域**: 图像复原  
-**关键词**: 扩散世界模型, on-policy rollout, 强化学习, 样本效率, Atari
+**关键词**: 扩散世界模型, on-policy rollout, 强化学习, 样本效率, Atari  
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/](https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/)  
 
 ## 一句话总结
 提出 Horizon Imagination (HI)：让扩散世界模型在单次前向里**并行去噪**多帧未来观测，配合**稳定动作采样**抑制带噪帧上动作的无谓翻转、**Horizon 时间表**把去噪节奏与总预算解耦，从而在每帧不足一步去噪（sub-frame 预算）、算力减半下仍保持 on-policy 想象的控制性能。

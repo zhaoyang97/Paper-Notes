@@ -13,13 +13,17 @@ tags:
   - "sequence classification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptDel: Adaptable Deletion Rate Randomized Smoothing for Certified Robustness
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09316](https://arxiv.org/abs/2511.09316)  
 **代码**: 无  
 **领域**: 音频语音  
-**关键词**: certified robustness, randomized smoothing, edit distance, adaptable deletion rate, sequence classification
+**关键词**: certified robustness, randomized smoothing, edit distance, adaptable deletion rate, sequence classification  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/](https://papernotes.org/NeurIPS2025/llm_nlp/adaptdel_adaptable_deletion_rate_randomized_smoothing_for_ce/)  
 
 ## 一句话总结
 提出 AdaptDel 方法，将随机平滑中用于离散序列的固定删除率扩展为根据输入长度等属性自适应调整的可变删除率，在理论上证明了可变率下认证的 soundness，实验在 NLP 序列分类任务上实现认证区域基数最高 30 个数量级的提升。

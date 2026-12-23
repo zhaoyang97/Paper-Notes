@@ -14,13 +14,17 @@ tags:
   - "交通网络"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimum-Cost Network Flow with Dual Predictions
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.20203](https://arxiv.org/abs/2601.20203)  
 **代码**: 暂无  
 **领域**: 自动驾驶 / 组合优化 / 学习增强算法  
-**关键词**: 最小费用流, 对偶预测, ε-relaxation, 学习增强算法, 芯片布线, 交通网络
+**关键词**: 最小费用流, 对偶预测, ε-relaxation, 学习增强算法, 芯片布线, 交通网络  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/](https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/)  
 
 ## 一句话总结
 首次提出基于对偶预测的最小费用网络流算法，在经典ε-relaxation上通过机器学习的对偶初始解实现warm-start，理论上将时间复杂度与预测误差的∞范数挂钩（一致且鲁棒），在交通网络和芯片逃逸布线上分别实现12.74×和1.64×的平均加速。

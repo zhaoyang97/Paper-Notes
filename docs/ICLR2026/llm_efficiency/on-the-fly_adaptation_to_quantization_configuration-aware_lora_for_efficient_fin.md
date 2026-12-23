@@ -13,13 +13,17 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-the-Fly Adaptation to Quantization: Configuration-Aware LoRA for Efficient Fine-Tuning of Quantized LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9OUg0nJE72](https://openreview.net/forum?id=9OUg0nJE72)  
 **代码**: https://github.com/rG223/CoA-LoRA  
 **领域**: LLM效率 / 模型压缩  
-**关键词**: 量化, LoRA, 配置感知, 帕累托搜索, 边缘部署
+**关键词**: 量化, LoRA, 配置感知, 帕累托搜索, 边缘部署  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/](https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/)  
 
 ## 一句话总结
 CoA-LoRA 训练一个"配置感知模型"，把任意逐层量化配置直接映射成轻量的低秩调整量，让单个 LoRA 适配器无需逐配置重新微调就能适配各种比特宽度组合；再配合一个基于帕累托的高斯过程配置搜索来挑选高质量的训练配置集，最终在四个 GLUE 任务上相对 SOTA 取得 1.74%–8.89% 的准确率提升，而总微调时间几乎不随配置数增长。

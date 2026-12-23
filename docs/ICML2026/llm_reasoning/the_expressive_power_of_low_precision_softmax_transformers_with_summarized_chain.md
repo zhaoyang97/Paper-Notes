@@ -13,13 +13,17 @@ tags:
   - "Summarized CoT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Expressive Power of Low Precision Softmax Transformers with (Summarized) Chain-of-Thought
 
 **会议**: ICML 2026  
 **arXiv**: [2605.18079](https://arxiv.org/abs/2605.18079)  
 **代码**: https://github.com/moritzbroe/transformer-expressivity (有)  
 **领域**: LLM 推理 / Transformer 表达力理论  
-**关键词**: 低精度 softmax、Chain-of-Thought、图灵机模拟、三值激活、Summarized CoT
+**关键词**: 低精度 softmax、Chain-of-Thought、图灵机模拟、三值激活、Summarized CoT  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/](https://papernotes.org/ICML2026/llm_reasoning/the_expressive_power_of_low_precision_softmax_transformers_with_summarized_chain/)  
 
 ## 一句话总结
 本文首次证明：使用 softmax 注意力 + bfloat16 量级精度（激活与注意力权重都四舍五入）的标准 Transformer 解码器，只要深度、宽度对数地随上下文增长，就能借助 CoT 模拟任意图灵机；并进一步证明 Summarized CoT 把规模从时间界 $\hat{t}$ 降到空间界 $\hat{s}$，且在 Sudoku 任务上实测发现"加深度而不是加精度"才是 CoT 长上下文失败的真正解药。

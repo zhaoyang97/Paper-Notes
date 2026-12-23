@@ -13,13 +13,17 @@ tags:
   - "OOD 泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tools Are Under-Documented: Simple Document Expansion Boosts Tool Retrieval
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g9D9MgG7iW](https://openreview.net/forum?id=g9D9MgG7iW)  
 **代码**: https://github.com/EIT-NLP/Tool-REX  
 **领域**: 信息检索 / 工具检索 / LLM Agent  
-**关键词**: 工具检索, 文档扩展, 稠密检索, 重排器, OOD 泛化
+**关键词**: 工具检索, 文档扩展, 稠密检索, 重排器, OOD 泛化  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/)  
 
 ## 一句话总结
 本文指出工具检索的真正瓶颈不在检索模型而在「工具文档本身写得太烂」，于是用一条低成本 LLM 流水线把原始工具文档系统性地补全为带结构化字段（功能描述、何时使用、限制、标签）的扩展文档，构建出 TOOL-REX 基准与大规模训练语料，并训练出 Tool-Embed（稠密检索器）和 Tool-Rank（重排器），在 ToolRet 与 TOOL-REX 上把 N@10 推到 52.23/56.44 的新 SOTA。

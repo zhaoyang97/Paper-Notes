@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiPreManip: Learning Affordance-Based Bimanual Preparatory Manipulation through Anticipatory Collaboration
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21679](https://arxiv.org/abs/2603.21679)  
 **代码**: [项目页面](https://sites.google.com/view/bipremanip)  
 **领域**: 机器人操作 / 人体理解  
-**关键词**: 双臂协作操作, 视觉可供性, 预备操作, 预期推理, 点云
+**关键词**: 双臂协作操作, 视觉可供性, 预备操作, 预期推理, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/](https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/)  
 
 ## 一句话总结
 提出 BiPreManip 框架，基于视觉可供性表示实现双臂预备操作：先预想主手的目标交互区域，再引导辅助手进行预备动作（如翻转瓶子使瓶盖朝向主手），在仿真和真实环境中大幅优于基线。

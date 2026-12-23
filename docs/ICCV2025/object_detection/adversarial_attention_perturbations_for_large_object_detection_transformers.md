@@ -12,13 +12,17 @@ tags:
   - "对抗鲁棒性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Attention Perturbations for Large Object Detection Transformers
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.02987](https://arxiv.org/abs/2508.02987)  
 **代码**: 有（论文注明 "Code is available at: Link"）  
 **领域**: 目标检测/对抗安全  
-**关键词**: 对抗攻击, 检测Transformer, 可学习注意力, 目标检测, 对抗鲁棒性
+**关键词**: 对抗攻击, 检测Transformer, 可学习注意力, 目标检测, 对抗鲁棒性  
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/](https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/)  
 
 ## 一句话总结
 本文提出 AFOG（Attention-Focused Offensive Gradient），一种架构无关的对抗攻击方法，通过可学习注意力机制聚焦扰动到图像脆弱区域，仅需 10 次迭代即可在视觉不可察觉的扰动下将 12 种检测 Transformer 的 mAP 最高降低 37.8 倍，同时在 CNN 检测器上也优于现有方法。

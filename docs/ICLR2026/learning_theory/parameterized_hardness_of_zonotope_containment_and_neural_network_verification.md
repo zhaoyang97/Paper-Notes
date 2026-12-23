@@ -16,13 +16,17 @@ tags:
   - "指数时间假设"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameterized Hardness of Zonotope Containment and Neural Network Verification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y8N45EEW05](https://openreview.net/forum?id=y8N45EEW05)  
 **代码**: 无（纯理论论文）  
 **领域**: 学习理论 / 计算复杂性 / 神经网络验证  
-**关键词**: 参数化复杂性, W[1]-hard, ReLU 网络验证, zonotope 包含, Lipschitz 常数, 指数时间假设
+**关键词**: 参数化复杂性, W[1]-hard, ReLU 网络验证, zonotope 包含, Lipschitz 常数, 指数时间假设  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/](https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/)  
 
 ## 一句话总结
 本文证明了 2 层 ReLU 网络的正性/满射性判定、zonotope 非包含、以及 Lipschitz 常数计算等一系列验证相关问题在以输入维度 $d$ 为参数时都是 W[1]-hard 的，从而在指数时间假设（ETH）下排除了固定参数可解性，并说明朴素的「枚举线性区域」暴力算法在对 $d$ 的依赖上已基本最优。

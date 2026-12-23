@@ -13,13 +13,17 @@ tags:
   - "distribution mapping"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.19140](https://arxiv.org/abs/2602.19140)  
 **代码**: 待确认  
 **领域**: 图像生成  
-**关键词**: rectified flow, modality gap, multimodal fusion, affective computing, distribution mapping
+**关键词**: rectified flow, modality gap, multimodal fusion, affective computing, distribution mapping  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/](https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/)  
 
 ## 一句话总结
 提出 CaReFlow，首次将 rectified flow 用于多模态分布映射以缩小模态间隙：通过 one-to-many mapping 让源模态数据点观测目标模态全局分布，adaptive relaxed alignment 对不同关联度的模态对施加不同对齐强度，cyclic rectified flow 保证映射后信息不丢失，即使用简单拼接融合也能在多个多模态情感计算 benchmark 上达到 SOTA。

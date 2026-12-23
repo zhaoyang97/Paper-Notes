@@ -13,12 +13,16 @@ tags:
   - "理论下界与算法设计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The risk of KV cache compression
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01520](https://arxiv.org/abs/2607.01520)  
 **领域**: 模型压缩  
-**关键词**: KV Cache 压缩, 极小化极大风险, 稀疏测度逼近, 因果前缀压缩, 理论下界与算法设计
+**关键词**: KV Cache 压缩, 极小化极大风险, 稀疏测度逼近, 因果前缀压缩, 理论下界与算法设计  
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/](https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/)  
 
 ## 一句话总结
 本文将大模型推理中的 KV Cache 压缩形式化为希尔伯特空间中概率测度的稀疏平衡问题，推导出紧致的极小化极大风险上下界，揭示了查询感知与查询不可知压缩的根本鸿沟，并提出了兼顾 Prefill 与自回归解码因果掩码的近最优压缩算法。

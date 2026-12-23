@@ -13,13 +13,17 @@ tags:
   - "区域自适应引导"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniEdit-Flow: Unleashing Inversion and Editing in the Era of Flow Models
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ArU2CeB7Tm](https://openreview.net/forum?id=ArU2CeB7Tm)  
 **代码**: 有（项目页，见论文 Project page）  
 **领域**: 扩散模型 / 图像编辑 / 流匹配  
-**关键词**: 流匹配, 图像反演, 图像编辑, 预测-校正, 区域自适应引导
+**关键词**: 流匹配, 图像反演, 图像编辑, 预测-校正, 区域自适应引导  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/](https://papernotes.org/ICLR2026/image_generation/uniedit-flow_unleashing_inversion_and_editing_in_the_era_of_flow_models/)  
 
 ## 一句话总结
 针对流匹配模型（SD3、FLUX）"直线、不相交轨迹"带来的反演崩塌与延迟注入失效问题，本文提出一套无需训练、模型无关的预测-校正框架：用 Uni-Inv 通过复用上一步速度构造隐式欧拉闭式解实现高保真反演，再用 Uni-Edit 在编辑阶段加入校正步 + 区域自适应引导 + 速度融合，从而在 15 步以内同时做到强编辑和强背景保持，在重建和 PIE-Bench 编辑两项任务上全面 SOTA。

@@ -13,13 +13,17 @@ tags:
   - "采样效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pyramidal Patchification Flow for Visual Generation
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hRfJjmsibX](https://openreview.net/forum?id=hRfJjmsibX)  
 **代码**: https://github.com/fudan-generative-vision/PPFlow  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: Diffusion Transformer, Flow Matching, 分块加速, 金字塔, 采样效率
+**关键词**: Diffusion Transformer, Flow Matching, 分块加速, 金字塔, 采样效率  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/](https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/)  
 
 ## 一句话总结
 让 Diffusion Transformer 在高噪声时间步用更大的分块（更少 token）、低噪声时间步用更小的分块（更多 token），共享同一套 DiT 主干、只为不同分块尺寸学各自的线性投影，从而在画质几乎不掉的前提下把去噪推理加速约 1.6×~2.0×。

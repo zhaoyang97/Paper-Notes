@@ -13,13 +13,17 @@ tags:
   - "跨模态对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elevating All Zero-Shot Sketch-Based Image Retrieval Through Multimodal Prompt Learning
 
 **会议**: ECCV2024  
 **arXiv**: [2407.04207](https://arxiv.org/abs/2407.04207)  
 **代码**: [Project Page](https://mainaksingha01.github.io/SpLIP/)  
 **领域**: 多模态VLM  
-**关键词**: CLIP, 草图检索(SBIR), 多模态提示学习, 零样本学习, 跨模态对齐
+**关键词**: CLIP, 草图检索(SBIR), 多模态提示学习, 零样本学习, 跨模态对齐  
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)  
 
 ## 一句话总结
 

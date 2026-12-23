@@ -14,6 +14,9 @@ tags:
   - "ESTP-Bench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video
 
 **会议**: NeurIPS 2025  
@@ -21,7 +24,8 @@ tags:
 **代码**: [https://zhangyl4.github.io/publications/eyes-wide-open/](https://zhangyl4.github.io/publications/eyes-wide-open/)  
 **领域**: 模型压缩  
 **关键词**: streaming video, proactive response, ego-centric, just-in-time, dynamic compression, ESTP-Bench  
-**作者**: Yulin Zhang (ShanghaiTech), Cheng Shi (HKU), Yang Wang (ShanghaiTech), Sibei Yang† (SYSU)
+**作者**: Yulin Zhang (ShanghaiTech), Cheng Shi (HKU), Yang Wang (ShanghaiTech), Sibei Yang† (SYSU)  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/](https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/)  
 
 ## 一句话总结
 定义"第一视角流式视频主动理解"新任务——给定ego-streaming视频，AI助手在恰当时机主动回答多样化、随事件演变的问题，同时保持感知与推理的同步。提出ESTP-Bench评估框架、ESTP-F1指标，以及含数据引擎、多阶段训练和主动动态压缩的完整技术pipeline（VideoLLM-EyeWO），在ESTP-Bench上比最强baseline MiniCPM-V高11.8%。

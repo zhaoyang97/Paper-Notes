@@ -13,13 +13,17 @@ tags:
   - "自训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mutual-Taught for Co-adapting Policy and Reward Models
 
 **会议**: ACL 2025  
 **arXiv**: [2506.06292](https://arxiv.org/abs/2506.06292)  
 **代码**: [https://github.com/Stycoo/Mutual-Taught](https://github.com/Stycoo/Mutual-Taught)  
 **领域**: 对齐RLHF  
-**关键词**: 奖励篡改, 分布偏移, EM algorithm, iterative DPO, 自训练
+**关键词**: 奖励篡改, 分布偏移, EM algorithm, iterative DPO, 自训练  
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/](https://papernotes.org/ACL2025/llm_alignment/mutual_taught_policy_reward/)  
 
 ## 一句话总结
 Mutual-Taught 提出了一种基于 EM 算法的自训练框架，在偏好优化过程中同时迭代更新 policy model 和 reward model：E-step 用当前 RM 优化 PM，M-step 用 PM 更新前后的输出差异构建伪偏好对来更新 RM，解决了分布偏移导致的 reward hacking 问题，8B 模型在 AlpacaEval-2 达到 54.1% LC win rate。

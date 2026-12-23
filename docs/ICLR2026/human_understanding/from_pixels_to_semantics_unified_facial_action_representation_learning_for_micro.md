@@ -14,6 +14,9 @@ tags:
   - "稀疏注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Semantics: Unified Facial Action Representation Learning for Micro-Expression Analysis
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 已开源（GitHub，论文未给出具体链接）  
 **领域**: 微表情识别 / 面部动作表示学习 / 情感计算  
 **关键词**: 微表情识别(MER)、离散面部动作编码、VQ-VAE、动作 token、CLIP 对齐、稀疏注意力  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/](https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/)  
 
 ## 一句话总结
 本文提出 D-FACE，用在大规模人脸视频上预训练的条件 VQ-VAE 把两帧之间的面部肌肉运动离散成「身份与域无关」的语义级动作 token，再用带稀疏注意力池化的 Transformer + 情感描述引导的 CLIP 对齐做微表情识别，首次把 MER 从依赖像素级运动描述子（光流/帧差）转向语义级 token，并顺带实现了跨身份/跨域的微表情生成。

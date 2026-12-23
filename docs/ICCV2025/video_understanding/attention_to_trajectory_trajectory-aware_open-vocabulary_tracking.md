@@ -13,13 +13,17 @@ tags:
   - "Classification"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention to Trajectory: Trajectory-Aware Open-Vocabulary Tracking
 
 **会议**: ICCV 2025  
 **arXiv**: [2503.08145](https://arxiv.org/abs/2503.08145)  
 **代码**: 无（论文中提到code will be released）  
 **领域**: 视频理解 / 多目标跟踪  
-**关键词**: Open-Vocabulary MOT, Trajectory Information, CLIP, Association, Classification
+**关键词**: Open-Vocabulary MOT, Trajectory Information, CLIP, Association, Classification  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/](https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/)  
 
 ## 一句话总结
 本文提出TRACT，一种利用轨迹级信息增强开放词汇多目标跟踪（OV-MOT）的方法，通过轨迹一致性强化（TCR）改善关联、通过轨迹特征聚合（TFA）和轨迹语义丰富（TSE）改善分类，在OV-TAO基准上显著提升了跟踪性能，尤其是分类准确率。

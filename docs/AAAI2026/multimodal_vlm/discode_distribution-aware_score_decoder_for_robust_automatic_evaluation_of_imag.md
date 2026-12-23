@@ -13,13 +13,17 @@ tags:
   - "分布先验"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCode: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning
 
 **会议**: AAAI 2026  
 **arXiv**: [2512.14420](https://arxiv.org/abs/2512.14420)  
 **代码**: 未公开  
 **领域**: 多模态VLM  
-**关键词**: 图像描述评估, 大型视觉语言模型, 测试时自适应, 评分鲁棒性, 分布先验
+**关键词**: 图像描述评估, 大型视觉语言模型, 测试时自适应, 评分鲁棒性, 分布先验  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/](https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/)  
 
 ## 一句话总结
 

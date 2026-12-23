@@ -13,13 +13,17 @@ tags:
   - "可扩展评测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SILO-BENCH: A Scalable Environment for Evaluating Distributed Coordination in Multi-Agent LLM Systems
 
 **会议**: ACL 2026  
 **arXiv**: [2603.01045](https://arxiv.org/abs/2603.01045)  
 **代码**: [https://github.com/jwyjohn/acl26-silo-bench](https://github.com/jwyjohn/acl26-silo-bench)  
 **领域**: LLM Agent  
-**关键词**: 多智能体协作, 信息孤岛, 分布式协调, 通信推理鸿沟, 可扩展评测
+**关键词**: 多智能体协作, 信息孤岛, 分布式协调, 通信推理鸿沟, 可扩展评测  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/](https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/)  
 
 ## 一句话总结
 

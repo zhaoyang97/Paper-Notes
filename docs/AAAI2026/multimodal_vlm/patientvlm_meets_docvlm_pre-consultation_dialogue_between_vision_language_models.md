@@ -13,13 +13,17 @@ tags:
   - "数据增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatientVLM Meets DocVLM: Pre-Consultation Dialogue Between Vision-Language Models for Efficient Diagnosis
 
 **会议**: AAAI 2026  
 **arXiv**: [2601.10945](https://arxiv.org/abs/2601.10945)  
 **代码**: [https://vl2g.github.io/projects/pcdf](https://vl2g.github.io/projects/pcdf)  
 **领域**: 多模态VLM  
-**关键词**: 医学诊断, 视觉语言模型, 医患对话模拟, 多轮对话, 数据增强
+**关键词**: 医学诊断, 视觉语言模型, 医患对话模拟, 多轮对话, 数据增强  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/](https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/)  
 
 ## 一句话总结
 本文提出PCDF（Pre-Consultation Dialogue Framework），通过两个VLM角色扮演——DocVLM提问、PatientVLM回答——模拟真实医患对话，生成image-dialogue-diagnosis三元组用于微调DocVLM，在四个医学影像基准上平均F1提升11.48个百分点，且不依赖真实临床对话数据。

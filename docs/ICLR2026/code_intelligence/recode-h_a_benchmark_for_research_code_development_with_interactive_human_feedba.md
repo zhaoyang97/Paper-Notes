@@ -13,6 +13,9 @@ tags:
   - "LLM Agent"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文承诺开源（文中标注将公开 benchmark 与代码，暂未给出固定地址）  
 **领域**: 代码智能 / Benchmark  
 **关键词**: 研究代码生成、交互式人类反馈、多轮代码精炼、差分测试、LLM Agent  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/](https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/)  
 
 ## 一句话总结
 RECODE-H 把"研究代码生成"从一次性出题改成多轮人机协作：102 个来自真实顶会论文+官方仓库的仓库级任务，配上单元测试和一套五级反馈层级，再用 ReCodeAgent（ReAct 多轮 + 记忆压缩）做强基线，系统量化"反馈越细、LLM 改得越对"——GPT-5 的 Recall 从无反馈 29.4% 一路升到最强反馈 71.6%。

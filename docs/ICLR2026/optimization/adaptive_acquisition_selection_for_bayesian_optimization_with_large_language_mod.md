@@ -13,13 +13,17 @@ tags:
   - "状态序列化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Acquisition Selection for Bayesian Optimization with Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EPKmSgXvRe](https://openreview.net/forum?id=EPKmSgXvRe)  
 **代码**: 待确认  
 **领域**: optimization  
-**关键词**: 贝叶斯优化, 采集函数选择, 大语言模型, 零样本决策, 状态序列化
+**关键词**: 贝叶斯优化, 采集函数选择, 大语言模型, 零样本决策, 状态序列化  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/](https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/)  
 
 ## 一句话总结
 本文提出 LMABO，把预训练大语言模型当作贝叶斯优化（BO）过程的"零样本在线策略师"——每一轮把优化状态序列化成结构化文本提示，让 LLM 从一个采集函数（AF）组合中挑出当下最合适的那个；在 50 个基准上稳定超过静态、自适应组合与其它 LLM-based 基线。

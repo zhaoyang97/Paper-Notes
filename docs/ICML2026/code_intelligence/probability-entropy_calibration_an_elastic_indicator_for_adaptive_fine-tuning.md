@@ -13,13 +13,17 @@ tags:
   - "数学推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability-Entropy Calibration: An Elastic Indicator for Adaptive Fine-tuning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.01745](https://arxiv.org/abs/2602.01745)  
 **代码**: https://github.com/LvAoAo/Ranktuner_VERL  
 **领域**: LLM效率 / 监督微调 / Token 重加权  
-**关键词**: SFT, token reweighting, 概率-熵校准, 相对排名, 数学推理
+**关键词**: SFT, token reweighting, 概率-熵校准, 相对排名, 数学推理  
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/](https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/)  
 
 ## 一句话总结
 RankTuner 提出 Relative Rank Indicator $I_t$，用「真值 token 的实际排名 $R_t$」对比「模型分布下的期望排名 $\mathbb{E}[R_t]$」作为单一标量信号，把概率 $p_t$（任务对齐）和熵 $H_t$（内禀不确定性）拧成一个 token 级权重，在数学推理 SFT 上 Pass@1 普遍超过纯概率/纯熵的重加权 baseline。

@@ -13,13 +13,17 @@ tags:
   - "用户选择策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Start Over: A Cost-Effective Framework for Migrating Personalized Prompts Between LLMs
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.12034](https://arxiv.org/abs/2601.12034)  
 **代码**: [github](https://github.com/Kimagure7/Dont-Start-Over)  
 **领域**: 模型压缩  
-**关键词**: 软提示迁移, 个性化, LLM, 参数高效适配器, 用户选择策略
+**关键词**: 软提示迁移, 个性化, LLM, 参数高效适配器, 用户选择策略  
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/](https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/)  
 
 ## 一句话总结
 提出PUMA框架，通过轻量级适配器和分组用户选择策略，高效地将个性化软提示从源LLM迁移到不同架构的目标LLM，在三个大规模数据集上匹配甚至超越从头训练的性能，同时减少计算成本高达98%。

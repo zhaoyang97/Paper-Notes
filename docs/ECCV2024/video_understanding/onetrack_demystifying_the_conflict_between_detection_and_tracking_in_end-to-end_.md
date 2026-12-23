@@ -13,12 +13,16 @@ tags:
   - "nuScenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneTrack: Demystifying the Conflict Between Detection and Tracking in End-to-End 3D Trackers
 
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 3D目标跟踪  
-**关键词**: 3D多目标跟踪, 检测-跟踪冲突, 梯度协调, 端到端跟踪, nuScenes
+**关键词**: 3D多目标跟踪, 检测-跟踪冲突, 梯度协调, 端到端跟踪, nuScenes  
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)  
 
 ## 一句话总结
 本文深入分析了端到端3D跟踪器中检测与跟踪任务之间性能冲突的根本原因——二者在正样本分配上的微妙差异导致了分类梯度的矛盾，并提出OneTrack通过梯度协调、查询分组和注意力掩码等策略，首次实现了检测和跟踪在统一特征表示下的无冲突联合优化，在nuScenes上取得了SOTA性能。

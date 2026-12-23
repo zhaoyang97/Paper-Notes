@@ -13,6 +13,9 @@ tags:
   - "开源 VLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaCaptioner: Towards Generalist Visual Captioning with Open-source Suites
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/OpenGVLab/MetaCaptioner  
 **领域**: 多模态VLM  
 **关键词**: 通用视觉描述, 多智能体标注, Caption 数据合成, 多模态大模型, 开源 VLM  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/](https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/)  
 
 ## 一句话总结
 MetaCaptioner 提出用开源模型组成的多智能体 CapFlow 流程生成跨图像与视频领域的高质量长 caption，再经严格拒绝采样得到 4.1M 训练数据，把一个 8B 多模态模型微调成接近商业模型描述质量、同时保持强下游能力的通用视觉描述器。

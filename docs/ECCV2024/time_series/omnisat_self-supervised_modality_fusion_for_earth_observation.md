@@ -13,13 +13,17 @@ tags:
   - "PASTIS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSat: Self-Supervised Modality Fusion for Earth Observation
 
 **会议**: ECCV 2024  
 **arXiv**: [2404.08351](https://arxiv.org/abs/2404.08351)  
 **代码**: [GitHub](https://github.com/gastruc/OmniSat)  
 **领域**: 自监督  
-**关键词**: multi-modal fusion, earth observation, self-supervised, Sentinel, PASTIS
+**关键词**: multi-modal fusion, earth observation, self-supervised, Sentinel, PASTIS  
+**网页版**: [https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)  
 
 ## 一句话总结
 提出OmniSat统一框架，通过模态特异编码器+跨模态对比自监督预训练，将多光谱时序（S2）、SAR时序（S1）、高分辨率单时相（SPOT/Aerial）等异构遥感数据融合为统一表示，在语义分割和作物分类上超越所有单模态和多模态基线。

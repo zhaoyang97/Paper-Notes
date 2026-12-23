@@ -13,6 +13,9 @@ tags:
   - "分类任务"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Distillation as Decontamination? Revisiting the "Data Laundering" Concern in Classification Tasks
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/hengyu-luo/kd-revisiting-data-laundering-concern  
 **领域**: 模型压缩  
 **关键词**: 知识蒸馏, 数据污染, 数据洗钱, 评测完整性, 分类任务  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/)  
 
 ## 一句话总结
 作者在 8 个分类基准上系统检验"数据洗钱"（污染过的教师通过蒸馏把测试集知识偷渡给干净学生）这一担忧的严重程度，发现洗钱带来的精度虚高远小于直接污染、且多数情况下统计不显著，并进一步证明洗钱与直接污染是机制不同的两种现象、主要在训练-测试分布间隙大的基准上才显现——结论是知识蒸馏总体上更像一道"净化"过滤器，而非泄漏放大器。

@@ -13,13 +13,17 @@ tags:
   - "条件编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Guided Transformer Entropy Modeling for Video Compression
 
 **会议**: ICCV 2025  
 **arXiv**: [2508.01852](https://arxiv.org/abs/2508.01852)  
 **代码**: [https://github.com/EIT-NLP/CGT](https://github.com/EIT-NLP/CGT)  
 **领域**: 模型压缩 / 视频压缩  
-**关键词**: 视频压缩, 熵模型, Transformer, 时空上下文, 条件编码
+**关键词**: 视频压缩, 熵模型, Transformer, 时空上下文, 条件编码  
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/](https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/)  
 
 ## 一句话总结
 提出Context Guided Transformer (CGT) 条件熵模型，通过时间上下文重采样器降低计算开销、依赖加权空间上下文分配器显式建模空间依赖关系，在视频压缩中将熵建模时间减少约65%，同时实现11% BD-Rate改进。

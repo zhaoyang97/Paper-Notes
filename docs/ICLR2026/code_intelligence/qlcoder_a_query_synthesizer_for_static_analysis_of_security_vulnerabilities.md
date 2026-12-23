@@ -14,13 +14,17 @@ tags:
   - "执行反馈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QLCoder: A Query Synthesizer For Static Analysis of Security Vulnerabilities
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J91IKwJrqv](https://openreview.net/forum?id=J91IKwJrqv)  
 **代码**: https://github.com/neuralprogram/qlcoder  
 **领域**: 代码智能 / Agent / 程序静态分析  
-**关键词**: CodeQL、漏洞检测、查询合成、Agentic、MCP、执行反馈
+**关键词**: CodeQL、漏洞检测、查询合成、Agentic、MCP、执行反馈  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/](https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/)  
 
 ## 一句话总结
 QLCoder 把一个 LLM-Agent 嵌进「生成候选查询 → CodeQL 执行打分 → 按反馈修补」的迭代回路里，并用自定义 MCP 工具箱（CodeQL 语言服务器保语法 + RAG 向量库保语义）约束它的推理，从 CVE 元数据自动合成出能"在漏洞版本报警、在修复版本静默"的 CodeQL 查询；在 176 个真实 Java CVE 上成功率 53.4%，F1 0.70，远超直接用 Claude Code（10%）和 IRIS/CodeQL 现成查询套件（F1 0.048 / 0.073）。

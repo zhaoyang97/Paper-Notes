@@ -13,13 +13,17 @@ tags:
   - "DINOv2"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Implicit Aggregation: Robust Image Representation for Place Recognition in the Transformer Era
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06024](https://arxiv.org/abs/2511.06024)  
 **代码**: [GitHub](https://github.com/lu-feng/image)  
 **领域**: LLM评测  
-**关键词**: 视觉位置识别, 隐式聚合, ViT, 聚合Token, DINOv2
+**关键词**: 视觉位置识别, 隐式聚合, ViT, 聚合Token, DINOv2  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/](https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/)  
 
 ## 一句话总结
 

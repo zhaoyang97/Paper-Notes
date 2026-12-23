@@ -7,6 +7,9 @@ tags:
   - "图像生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MamTiff-CAD: Multi-Scale Latent Diffusion with Mamba+ for Complex Parametric Sequence
 
 ## 元信息
@@ -15,6 +18,7 @@ tags:
 - **代码**: 未公开
 - **领域**: 扩散模型 · CAD生成
 - **关键词**: 参数化CAD, Mamba, 长序列建模, 多尺度Transformer, 扩散模型
+- **网页版**: [https://papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/](https://papernotes.org/ICCV2025/image_generation/mamtiff-cad_multi-scale_latent_diffusion_with_mamba_for_complex_parametric_seque/)
 
 ## 一句话总结
 提出MamTiff-CAD框架，结合Mamba+编码器与Transformer解码器的自编码器学习CAD命令序列的潜表示，再用多尺度Transformer扩散模型生成，首次实现60-256命令长度的复杂CAD模型生成。

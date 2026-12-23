@@ -13,13 +13,17 @@ tags:
   - "推理增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chart-based Reasoning: Transferring Capabilities from LLMs to VLMs
 
 **会议**: ACL 2025  
 **arXiv**: [2403.12596](https://arxiv.org/abs/2403.12596)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 图表问答, VLM推理, 知识蒸馏, ChartQA, 推理增强
+**关键词**: 图表问答, VLM推理, 知识蒸馏, ChartQA, 推理增强  
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/](https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/)  
 
 ## 一句话总结
 本文提出一种将LLM的推理能力迁移到VLM的方法，通过改进图表表示预训练、构造大规模合成推理数据集和多任务微调，使5B参数的PaLI-3在ChartQA上超越10倍大的模型。

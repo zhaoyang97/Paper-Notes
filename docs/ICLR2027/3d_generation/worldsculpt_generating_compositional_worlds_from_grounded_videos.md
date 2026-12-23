@@ -13,6 +13,9 @@ tags:
   - "3DGS 转网格"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldSculpt: Generating Compositional Worlds from Grounded Videos
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=OU5l8NvsOq](https://openreview.net/forum?id=OU5l8NvsOq)  
 **代码**: [https://github.com/AlayaLab/WorldSculpt](https://github.com/AlayaLab/WorldSculpt)  
 **领域**: 3D生成与编辑  
-**关键词**: 组合式 3D 场景生成, 多视角条件生成, 单物体 3D 生成先验, 遮挡补全, 3DGS 转网格
+**关键词**: 组合式 3D 场景生成, 多视角条件生成, 单物体 3D 生成先验, 遮挡补全, 3DGS 转网格  
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/](https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/)  
 
 ## 一句话总结
 WorldSculpt 将单图单物体的原生 3D 生成先验 Pixal3D 扩展出多视角条件通路，仅在规范空间的单物体数据上微调即可零样本泛化到含数百个重度遮挡物体的复杂场景，生成独立可编辑的世界坐标系物体网格，并在 UE-MeshyScene 上将 F-Score 从 ShapeR 的 0.813 提升至 0.951。

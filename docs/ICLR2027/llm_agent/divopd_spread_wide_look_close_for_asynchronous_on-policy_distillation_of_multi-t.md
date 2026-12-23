@@ -13,6 +13,9 @@ tags:
   - "教师介入恢复"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=UVPZsieErl](https://openreview.net/forum?id=UVPZsieErl)  
 **代码**: [https://github.com/HanyangWang0418-oss/DivOPD](https://github.com/HanyangWang0418-oss/DivOPD)  
 **领域**: LLM Agent  
-**关键词**: 在策略蒸馏, 异步多轮智能体, 批次构建, 轨迹覆盖, 教师介入恢复
+**关键词**: 在策略蒸馏, 异步多轮智能体, 批次构建, 轨迹覆盖, 教师介入恢复  
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/](https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/)  
 
 ## 一句话总结
 针对异步多轮智能体在策略蒸馏中“按到达顺序组批导致少数长轨迹垄断训练槽位、大量有效轨迹过期浪费”的问题，本文提出训练端批次构建方法 DivOPD，在不改动单轮损失与优化器的前提下过滤无效轮次、按轨迹先铺开覆盖再聚焦高分歧轮次，在三个基准六个设置上将平均峰值成功率从 77.4% 提升至 84.4%，并带来 1.84× 训练 token 加速与 1.87× 训练端 GPU 加速（加入有界教师恢复后末五轮平均成功率进一步升至 82.4%）。

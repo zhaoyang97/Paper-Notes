@@ -14,13 +14,17 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM2Long: Enhancing SAM 2 for Long Video Segmentation with a Training-Free Memory Tree
 
 **会议**: ICCV 2025  
 **arXiv**: [2410.16268](https://arxiv.org/abs/2410.16268)  
 **代码**: [https://github.com/Mark12Ding/SAM2Long](https://github.com/Mark12Ding/SAM2Long)  
 **领域**: 分割 / 视频目标分割  
-**关键词**: SAM 2, 长视频分割, 记忆树, 错误累积, 遮挡恢复, training-free
+**关键词**: SAM 2, 长视频分割, 记忆树, 错误累积, 遮挡恢复, training-free  
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/](https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/)  
 
 ## 一句话总结
 针对SAM 2在长视频中因贪心选择策略导致的错误累积问题，提出一种training-free的约束树搜索记忆策略，维护多条分割路径并在视频级别选择最优结果，在9个VOS和3个VOT benchmark上平均提升3.7 J&F，长视频场景最高提升5.3。

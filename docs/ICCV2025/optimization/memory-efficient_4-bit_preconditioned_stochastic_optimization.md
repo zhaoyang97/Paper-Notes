@@ -14,13 +14,17 @@ tags:
   - "内存高效训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient 4-bit Preconditioned Stochastic Optimization
 
 **会议**: ICCV 2025  
 **arXiv**: [2412.10663](https://arxiv.org/abs/2412.10663)  
 **代码**: 待确认  
 **领域**: 优化 / 预条件随机优化  
-**关键词**: Shampoo, 量化, Cholesky 分解, 误差反馈, 低精度优化器, 内存高效训练
+**关键词**: Shampoo, 量化, Cholesky 分解, 误差反馈, 低精度优化器, 内存高效训练  
+**网页版**: [https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/](https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/)  
 
 ## 一句话总结
 

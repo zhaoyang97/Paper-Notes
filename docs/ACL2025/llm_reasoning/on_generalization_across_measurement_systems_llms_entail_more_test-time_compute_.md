@@ -13,13 +13,17 @@ tags:
   - "跨文化NLP"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Generalization across Measurement Systems: LLMs Entail More Test-Time Compute for Underrepresented Cultures
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02591](https://arxiv.org/abs/2506.02591)  
 **代码**: [GitHub](https://github.com/MinhDucBui/MeasurementSystemBias)  
 **领域**: LLM推理  
-**关键词**: 度量系统泛化, 文化偏见, 测试时计算, 推理成本不公平, 跨文化NLP
+**关键词**: 度量系统泛化, 文化偏见, 测试时计算, 推理成本不公平, 跨文化NLP  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/](https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/)  
 
 ## 一句话总结
 系统研究 LLM 跨度量系统（货币、长度、重量）的泛化能力，发现模型默认使用训练数据中的主导度量（如美元、公制），对非主导度量查询准确率显著下降；CoT 推理可弥补但推理成本增加高达 300%，对欠代表文化用户构成系统性不公平。

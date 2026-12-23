@@ -13,13 +13,17 @@ tags:
   - "视图一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Regressively Generating Multi-View Consistent Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2506.18527](https://arxiv.org/abs/2506.18527)  
 **代码**: 有（论文中提及 released）  
 **领域**: 图像生成  
-**关键词**: 多视图生成, 自回归模型, 3D内容创建, 多模态条件, 视图一致性
+**关键词**: 多视图生成, 自回归模型, 3D内容创建, 多模态条件, 视图一致性  
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/](https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/)  
 
 ## 一句话总结
 提出 MV-AR，首次将自回归模型引入多视图图像生成，利用所有先前视图作为条件逐步生成后续视图，配合统一的多模态条件注入模块和 Shuffle View 数据增强，在文本/图像/形状条件下均达到与扩散模型可比的一致性。

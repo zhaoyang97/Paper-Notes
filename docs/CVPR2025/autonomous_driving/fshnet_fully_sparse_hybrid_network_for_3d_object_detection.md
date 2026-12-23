@@ -13,13 +13,17 @@ tags:
   - "稀疏上采样"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSHNet: Fully Sparse Hybrid Network for 3D Object Detection
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.03714](https://arxiv.org/abs/2506.03714)  
 **代码**: [https://github.com/Say2L/FSHNet](https://github.com/Say2L/FSHNet)  
 **领域**: 自动驾驶  
-**关键词**: 3D目标检测, 稀疏检测器, 线性注意力, 动态标签分配, 稀疏上采样
+**关键词**: 3D目标检测, 稀疏检测器, 线性注意力, 动态标签分配, 稀疏上采样  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/](https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/)  
 
 ## 一句话总结
 FSHNet 提出全稀疏混合网络，通过 SlotFormer（槽分区+线性注意力）建立全局范围的稀疏体素交互，配合动态稀疏标签分配和稀疏上采样模块，在 Waymo、nuScenes、Argoverse2 三大基准上超越现有稀疏和密集检测器。

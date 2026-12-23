@@ -13,13 +13,17 @@ tags:
   - "末层重训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Pareto Frontier: On the Optimal Trade-offs in Fair Classification
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L8pyycR4wW](https://openreview.net/forum?id=L8pyycR4wW)  
 **代码**: https://github.com/cjy24/Pareto-frontier  
 **领域**: 安全  
-**关键词**: 公平分类, Pareto 前沿, 公平-精度权衡, 凸优化, 末层重训练
+**关键词**: 公平分类, Pareto 前沿, 公平-精度权衡, 凸优化, 末层重训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/](https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/)  
 
 ## 一句话总结
 本文把"给定模型结构下能达到的最优公平-精度权衡（model-specific Pareto 前沿）"重写成关于混淆向量的凸优化问题，证明了已有后处理前沿其实是次优的，进而提出带组相关偏置的末层重训练框架，并从理论上证明它严格优于随机翻转类后处理基线。

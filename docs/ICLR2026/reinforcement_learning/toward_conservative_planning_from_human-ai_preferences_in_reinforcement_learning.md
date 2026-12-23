@@ -13,13 +13,17 @@ tags:
   - "样本复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Conservative Planning from Human-AI Preferences in Reinforcement Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yzHwT3gfaE](https://openreview.net/forum?id=yzHwT3gfaE)  
 **代码**: https://github.com/Rshias/MCP (有)  
 **领域**: 强化学习 / 偏好强化学习 / 离线RL  
-**关键词**: 偏好强化学习, 离线RL, 保守规划, 部分覆盖, 样本复杂度
+**关键词**: 偏好强化学习, 离线RL, 保守规划, 部分覆盖, 样本复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/)  
 
 ## 一句话总结
 本文提出 MCP（Model-based Conservative Planning），一个基于模型规划的离线偏好强化学习算法：它用「相对参考策略的性能差」做目标、用「与最大似然模型的偏差正则」隐式编码保守性，从而在**部分数据覆盖**且**不知道真实转移动态**的条件下，第一次同时做到「可证明样本高效」和「计算可解」，在 Meta-World 真实人类反馈基准上与 SOTA 相当甚至更好。

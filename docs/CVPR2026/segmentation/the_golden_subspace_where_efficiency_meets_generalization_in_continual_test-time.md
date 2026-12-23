@@ -13,13 +13,17 @@ tags:
   - "分类器行空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Golden Subspace: Where Efficiency Meets Generalization in Continual Test-Time Adaptation
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.21928](https://arxiv.org/abs/2603.21928)  
 **代码**: [https://github.com/AIGNLAI/GOLD](https://github.com/AIGNLAI/GOLD)  
 **领域**: 持续测试时适应 / 域适应  
-**关键词**: 持续测试时适应, 黄金子空间, AGOP, 低秩适应, 分类器行空间
+**关键词**: 持续测试时适应, 黄金子空间, AGOP, 低秩适应, 分类器行空间  
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/](https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/)  
 
 ## 一句话总结
 

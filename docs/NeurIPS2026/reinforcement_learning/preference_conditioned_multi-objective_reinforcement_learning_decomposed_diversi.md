@@ -13,6 +13,9 @@ tags:
   - "帕累托前沿"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=ntjuLx6iMB](https://openreview.net/forum?id=ntjuLx6iMB)  
 **论文**: [https://ambadkar.com/d3po](https://ambadkar.com/d3po)  
 **领域**: 强化学习  
-**关键词**: 多目标强化学习, 偏好条件化策略, 晚期加权, 多样性正则化, 帕累托前沿
+**关键词**: 多目标强化学习, 偏好条件化策略, 晚期加权, 多样性正则化, 帕累托前沿  
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/](https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/)  
 
 ## 一句话总结
 D3PO 针对偏好条件化多目标强化学习中早期标量化导致的破坏性优势抵消与表征模式坍塌两大顽疾，提出先对各目标优势独立进行 PPO 截断再应用偏好权重的晚期加权机制，并引入与偏好距离成比例的尺度化多样性正则项，以单一网络在多项高维连续控制任务上大幅刷新超体积与期望效用指标。

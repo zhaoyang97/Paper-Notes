@@ -13,13 +13,17 @@ tags:
   - "实时动画"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GASP: Gaussian Avatars with Synthetic Priors
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.07739](https://arxiv.org/abs/2412.07739)  
 **代码**: [https://microsoft.github.io/GASP/](https://microsoft.github.io/GASP/) (项目页)  
 **领域**: 人体理解  
-**关键词**: 高斯头像, 合成数据先验, 单目重建, 360度渲染, 实时动画
+**关键词**: 高斯头像, 合成数据先验, 单目重建, 360度渲染, 实时动画  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/](https://papernotes.org/CVPR2025/human_understanding/gasp_gaussian_avatars_with_synthetic_priors/)  
 
 ## 一句话总结
 提出 GASP，利用合成数据训练 Gaussian Avatar 的生成式先验模型（auto-decoder），通过三阶段拟合过程和学到的 per-Gaussian 语义特征关联来跨越合成-真实域差距，仅从单张图片或短视频即可创建支持 360° 渲染的高质量实时可动画头像（70fps）。

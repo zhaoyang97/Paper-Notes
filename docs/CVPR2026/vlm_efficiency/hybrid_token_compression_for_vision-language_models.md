@@ -13,13 +13,17 @@ tags:
   - "单token瓶颈"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Token Compression for Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Hybrid_Token_Compression_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/jushengzhang/HybridToken-VLM  
 **领域**: 模型压缩 / 多模态VLM  
-**关键词**: 视觉token压缩, VLM, 离散量化, 语义-外观解耦, 单token瓶颈
+**关键词**: 视觉token压缩, VLM, 离散量化, 语义-外观解耦, 单token瓶颈  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/)  
 
 ## 一句话总结
 针对"把视觉 token 压到 1 个时，连续压缩丢语义、离散量化丢细节"的两难，HTC-VLM 用连续通道（ViT patch 保细节）+ 离散通道（MGVQ 量化出 4 个语义锚点）双路解耦，再经解耦注意力掩码与 `<voco>` 瓶颈把 580 个 token 压成 1 个，在 7 个基准上把性能保持率从 81.0% 提到 87.2%。

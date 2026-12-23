@@ -13,6 +13,9 @@ tags:
   - "帧级条件注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego-InBetween: Generating Object State Transitions in Ego-Centric Videos
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 视频生成  
 **关键词**: 第一人称视频, 物体状态转换, 视频插帧, 视觉语言模型, 帧级条件注入  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/](https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/)  
 
 ## 一句话总结
 针对"给定初始帧、目标帧和一句动作指令，生成中间帧把物体从初态平滑变到末态"的新任务（EIVST），EgoIn 先用微调后的 TransitionVLM 推理出分几步、每步发生在哪个时间段，再把这些条件逐帧注入扩散插帧模型，并用物体定位辅助监督保住物体外观一致性，在四个第一人称/机器人操作数据集上 FVD 等指标全面领先。

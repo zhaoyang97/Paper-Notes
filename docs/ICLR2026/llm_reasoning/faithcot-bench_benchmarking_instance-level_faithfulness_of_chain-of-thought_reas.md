@@ -13,6 +13,9 @@ tags:
   - "LLM-as-Judge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/se7esx/FaithCoT-BENCH](https://github.com/se7esx/FaithCoT-BENCH)  
 **领域**: LLM 推理 / 可解释性 / Benchmark  
 **关键词**: Chain-of-Thought, CoT 忠实性 (faithfulness), 实例级检测, 专家标注数据集, LLM-as-Judge  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/](https://papernotes.org/ICLR2026/llm_reasoning/faithcot-bench_benchmarking_instance-level_faithfulness_of_chain-of-thought_reas/)  
 
 ## 一句话总结
 本文提出 FaithCoT-Bench——首个面向**实例级 CoT 不忠实性检测**的统一基准，把"这条具体推理链是否真实反映模型内部决策"形式化为二分类判别问题，配套 1000+ 条专家标注轨迹的 FINE-CoT 数据集，并系统评测了 11 种检测方法。

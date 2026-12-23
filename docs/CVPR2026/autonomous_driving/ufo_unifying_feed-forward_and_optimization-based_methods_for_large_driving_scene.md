@@ -13,13 +13,17 @@ tags:
   - "长序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UFO: Unifying Feed-Forward and Optimization-based Methods for Large Driving Scene Modeling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UFO_Unifying_Feed-Forward_and_Optimization-based_Methods_for_Large_Driving_Scene_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 自动驾驶 / 3D视觉 / 新视角合成  
-**关键词**: 4D场景重建, 驾驶场景, 循环更新, 前馈高斯, 长序列建模
+**关键词**: 4D场景重建, 驾驶场景, 循环更新, 前馈高斯, 长序列建模  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/](https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/)  
 
 ## 一句话总结
 UFO 把"逐场景优化"的 render-compare-update 迭代精炼过程抽象进一个前馈 Transformer，维护一组随新帧到来不断被精炼的"场景 token"，配合可见性过滤把复杂度从二次降到近线性，并用 3D 框引导的软分配 + 高斯生命期建模动态物体，在 Waymo 上的 2s/8s/16s（含 16s zero-shot）长序列驾驶场景重建上全面超过逐场景优化和前馈两类基线。

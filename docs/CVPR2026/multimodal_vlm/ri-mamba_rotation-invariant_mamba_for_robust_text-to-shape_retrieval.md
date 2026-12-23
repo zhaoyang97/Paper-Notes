@@ -13,13 +13,17 @@ tags:
   - "点云"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RI-Mamba: Rotation-Invariant Mamba for Robust Text-to-Shape Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_RI-Mamba_Rotation-Invariant_Mamba_for_Robust_Text-to-Shape_Retrieval_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 ndkhanh360.github.io/project-rimamba）  
 **领域**: 多模态VLM  
-**关键词**: 文本到形状检索, 旋转不变, 状态空间模型, Mamba, 点云
+**关键词**: 文本到形状检索, 旋转不变, 状态空间模型, Mamba, 点云  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/)  
 
 ## 一句话总结
 针对真实场景里 3D 物体任意朝向、类别多样的检索难题，提出首个纯 Mamba 的旋转不变点云模型 RI-Mamba——用局部/全局参考系解耦位姿、Hilbert 曲线构造旋转不变 token 序列、线性时间的朝向嵌入找回被丢掉的位姿信息，配合自动三元组生成的跨模态对比学习，在 OmniObject3D 的 200+ 类别任意朝向检索上取得 SOTA。

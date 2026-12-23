@@ -13,13 +13,17 @@ tags:
   - "LIBERO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does Language Matter? Multilingual Instructions Reveal Step-wise Language Sensitivity in Vision-Language-Action Models
 
 **会议**: ACL2026  
 **arXiv**: [2606.11906](https://arxiv.org/abs/2606.11906)  
 **代码**: 待确认  
 **领域**: 机器人 / 具身智能 / VLA 多语言鲁棒性  
-**关键词**: VLA、多语言指令、步级语言敏感度、推理时对齐、LIBERO
+**关键词**: VLA、多语言指令、步级语言敏感度、推理时对齐、LIBERO  
+**网页版**: [https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/](https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/)  
 
 ## 一句话总结
 本文把 LIBERO 机器人操作基准翻成十种语言，首次系统揭示 VLA 模型在非英语指令下成功率暴跌 30–50%，并发现"语言影响在执行步上高度不均匀"——只有少数关键步对语言敏感却主导失败，据此提出一种只在这些步上做推理时表征对齐的方法，把多语言成功率大幅拉回。

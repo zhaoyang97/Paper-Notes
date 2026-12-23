@@ -13,13 +13,17 @@ tags:
   - "前馈几何模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trace Anything: Representing Any Video in 4D via Trajectory Fields
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BqaChqppVh](https://openreview.net/forum?id=BqaChqppVh)  
 **代码**: 将发布（论文称会释放代码与模型权重）  
 **领域**: 重建与渲染  
-**关键词**: 4D视频表示、轨迹场、动态场景重建、3D点跟踪、前馈几何模型
+**关键词**: 4D视频表示、轨迹场、动态场景重建、3D点跟踪、前馈几何模型  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/](https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/)  
 
 ## 一句话总结
 Trace Anything 把视频里的每个像素表示成一条连续 3D 轨迹，并用一次前馈推理直接预测整段视频的轨迹场，从而在无需深度、光流、2D跟踪器或逐场景优化的情况下完成高效的 4D 动态场景表示。

@@ -14,13 +14,17 @@ tags:
   - "近端发展区"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearnAlign: Data Selection for LLM Reinforcement Learning with Improved Gradient Alignment
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.11480](https://arxiv.org/abs/2506.11480)  
 **代码**: 待确认  
 **领域**: 强化学习 / 数据选择 / LLM 推理  
-**关键词**: RLVR, GRPO, 数据选择, 梯度对齐, 数据可学习性, 近端发展区
+**关键词**: RLVR, GRPO, 数据选择, 梯度对齐, 数据可学习性, 近端发展区  
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/](https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/)  
 
 ## 一句话总结
 针对 RLVR 后训练的数据选择问题，提出 LearnAlign——把"梯度对齐"作为代表性指标，再用"成功率 $V(\xi)=p(1-p)$"作为可学习性权重消除响应长度偏置，仅用 1000 条数据（约 6%）就在 5 个推理 benchmark 上做到接近全量训练（42.4% vs 44.9%），且 GSM8K 上以 13.4% 数据 (77.5%) 超过全量 (77.0%)。

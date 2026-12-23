@@ -12,13 +12,17 @@ tags:
   - "双通道解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXOTIC: External Vision-driven Incomplete Multi-view Classification
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EXOTIC_External_Vision-driven_Incomplete_Multi-view_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/sstaree/EXOTIC  
 **领域**: 多视图学习 / 不完整多视图分类  
-**关键词**: 不完整多视图分类, 外部视觉知识, 缺失视图补全, 知识纯化, 双通道解耦
+**关键词**: 不完整多视图分类, 外部视觉知识, 缺失视图补全, 知识纯化, 双通道解耦  
+**网页版**: [https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/](https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/)  
 
 ## 一句话总结
 EXOTIC 首次把"外部视觉知识库"引入不完整多视图分类（IMVC），用预训练视觉语言模型把一堆无标注图片转成语义先验，经过滤、纯化后去补全缺失视图，从而打破现有方法只靠"内部监督"的性能天花板——在高缺失率下相比 SOTA 提升尤其明显（LandUse21 在 MR=0.1 时 80.0% vs 次优 72.1%）。

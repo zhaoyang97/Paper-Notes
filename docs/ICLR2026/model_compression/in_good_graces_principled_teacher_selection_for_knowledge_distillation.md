@@ -13,6 +13,9 @@ tags:
   - "条件互信息"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Good GRACES: Principled Teacher Selection for Knowledge Distillation
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/abhishekpanigrahi1996/GRACE](https://github.com/abhishekpanigrahi1996/GRACE)  
 **领域**: 知识蒸馏 / 模型压缩 / 数据选择  
 **关键词**: 知识蒸馏, 教师选择, 梯度交叉验证, 数据多样性, 条件互信息  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/](https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/)  
 
 ## 一句话总结
 提出轻量打分 **GRACE**——只用学生在教师生成数据上的梯度分布，无需 verifier、教师 logits、教师内部状态或测试数据，就能在蒸馏前预测哪个教师最适配某个学生与任务，在 GSM8K/MATH 上与蒸馏后性能达到高达 86% 的 Spearman 相关。

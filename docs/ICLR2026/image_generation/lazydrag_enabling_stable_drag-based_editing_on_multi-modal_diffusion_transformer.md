@@ -14,6 +14,9 @@ tags:
   - "training-free"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyDrag: Enabling Stable Drag-Based Editing on Multi-Modal Diffusion Transformers via Explicit Correspondence
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 见项目主页（论文中给出 project website）  
 **领域**: 图像生成 / 拖拽式编辑（Drag-based Editing）  
 **关键词**: drag-based editing, MM-DiT, explicit correspondence, attention control, full-strength inversion, training-free  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/](https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/)  
 
 ## 一句话总结
 LazyDrag 用从拖拽指令直接构造的「显式对应图」替换掉以往拖拽编辑里靠注意力隐式匹配点的脆弱机制，让 MM-DiT 第一次能在**全强度反演**下稳定编辑、彻底摆脱逐图微调（TTO），同时解锁了高保真补全和文本引导生成。

@@ -13,6 +13,9 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频理解 / 在线流式视频 / 多模态大模型  
 **关键词**: 流式视频, 主动交互, 动态记忆, 长时记忆, 视觉语言模型  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/](https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/)  
 
 ## 一句话总结
 Memento 用"动态记忆 + 查询相关记忆选择 + 步感知记忆注意力"把在线视频 LLM 从"token 越积越多、几十分钟就 OOM"的困境里解放出来，做到了在长达 7 小时的超长视频流上有界显存、主动提醒用户的全天候助手能力。

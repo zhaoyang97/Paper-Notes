@@ -15,6 +15,9 @@ tags:
   - "score vector"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Variational Manifold Embedding Framework for Nonlinear Dimensionality Reduction
 
 **会议**: NeurIPS 2025  
@@ -23,6 +26,7 @@ tags:
 **作者**: John J. Vastola, Samuel J. Gershman, Kanaka Rajan (Harvard University)  
 **领域**: 医学图像  
 **关键词**: 降维, 流形嵌入, 变分框架, PCA, Euler-Lagrange, Noether定理, score vector  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/](https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/)  
 
 ## 一句话总结
 

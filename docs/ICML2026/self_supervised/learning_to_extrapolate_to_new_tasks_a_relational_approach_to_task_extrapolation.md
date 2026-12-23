@@ -13,13 +13,17 @@ tags:
   - "关系算子"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Extrapolate to New Tasks: A Relational Approach to Task Extrapolation
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30132](https://arxiv.org/abs/2605.30132)  
 **代码**: 论文提及 GitHub repository（具体链接未在正文给出）  
 **领域**: 元学习 / 任务外推 / 自监督表示  
-**关键词**: 任务外推, 转导学习, 锚点-变换分解, Task2Vec, 关系算子
+**关键词**: 任务外推, 转导学习, 锚点-变换分解, Task2Vec, 关系算子  
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/](https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/)  
 
 ## 一句话总结
 本文提出 Relational Task Extrapolator (RTE)，把"训练支撑集之外的新任务"重新解释为"已知锚点任务 + 已见过的任务间变换"的组合问题，并训练一个关系算子 $\Psi$ 在测试时拼装这对锚点-变换以预测未知任务的输出。

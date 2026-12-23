@@ -13,13 +13,17 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorSplat: Feed-Forward 3D Gaussian Splatting with 3D Geometric Priors
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.07053](https://arxiv.org/abs/2604.07053)  
 **代码**: 即将开源  
 **领域**: 重建与渲染  
-**关键词**: 3D高斯喷射, 前馈重建, 锚点对齐, 几何先验, 新视角合成
+**关键词**: 3D高斯喷射, 前馈重建, 锚点对齐, 几何先验, 新视角合成  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/](https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/)  
 
 ## 一句话总结
 AnchorSplat 提出了一种锚点对齐的前馈 3DGS 框架，以 3D 几何先验（稀疏点云）为锚点直接在 3D 空间预测高斯，用约 20 倍更少的高斯数量和一半的重建时间在 ScanNet++ v2 上达到 SOTA 性能（PSNR 21.48），同时具备更好的深度估计精度。

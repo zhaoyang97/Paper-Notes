@@ -14,13 +14,17 @@ tags:
   - "红队测试"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FORCE: Transferable Visual Jailbreaking Attacks via Feature Over-Reliance CorrEction
 
 **会议**: CVPR2026  
 **arXiv**: [2509.21029](https://arxiv.org/abs/2509.21029)  
 **代码**: [tmllab/2026_CVPR_FORCE](https://github.com/tmllab/2026_CVPR_FORCE)  
 **领域**: 机器人  
-**关键词**: visual jailbreaking, 对抗攻击, 可迁移性, loss landscape, MLLM safety, 红队测试
+**关键词**: visual jailbreaking, 对抗攻击, 可迁移性, loss landscape, MLLM safety, 红队测试  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/](https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/)  
 
 ## 一句话总结
 

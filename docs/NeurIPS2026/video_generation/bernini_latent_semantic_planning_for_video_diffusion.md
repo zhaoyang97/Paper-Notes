@@ -13,6 +13,9 @@ tags:
   - "分段感知3D旋转位置编码"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bernini: Latent Semantic Planning for Video Diffusion
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=GDdIbzbPVF](https://openreview.net/forum?id=GDdIbzbPVF)  
 **代码**: [https://bernini-ai.github.io](https://bernini-ai.github.io)  
 **领域**: 视频生成  
-**关键词**: 视频生成与编辑, 多模态大模型规划, 扩散Transformer, ViT隐空间, 分段感知3D旋转位置编码
+**关键词**: 视频生成与编辑, 多模态大模型规划, 扩散Transformer, ViT隐空间, 分段感知3D旋转位置编码  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/](https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/)  
 
 ## 一句话总结
 Bernini 提出以 MLLM 原生 ViT 嵌入空间为语义桥梁的“语义规划-像素渲染”解耦框架，配合分段感知 3D RoPE 与思维链规划，统一了文本生视频、参考图生视频及指令视频编辑。

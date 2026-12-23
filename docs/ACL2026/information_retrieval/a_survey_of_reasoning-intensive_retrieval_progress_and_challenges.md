@@ -13,13 +13,17 @@ tags:
   - "LLM 嵌入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Reasoning-Intensive Retrieval: Progress and Challenges
 
 **会议**: ACL 2026  
 **arXiv**: [2605.00063](https://arxiv.org/abs/2605.00063)  
 **代码**: 无  
 **领域**: 信息检索 (综述)  
-**关键词**: 推理密集型检索, RIR, 重排, 迭代检索, LLM 嵌入
+**关键词**: 推理密集型检索, RIR, 重排, 迭代检索, LLM 嵌入  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/](https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/)  
 
 ## 一句话总结
 本文系统梳理了"推理密集型检索 (Reasoning-Intensive Retrieval, RIR)"这一新方向，按 query/index/retriever/reranker/迭代 这条流水线给出了第一份完整的 benchmark-方法-挑战 三段式综述，并指出现有评测过度依赖 nDCG 等传统 IR 指标。

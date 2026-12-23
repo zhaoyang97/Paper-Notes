@@ -13,13 +13,17 @@ tags:
   - "跨目标训练"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seq vs Seq: An Open Suite of Paired Encoders and Decoders
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z5Mn8Rxi3l](https://openreview.net/forum?id=z5Mn8Rxi3l)  
 **代码**: https://github.com/JHU-CLSP/ettin-encoder-vs-decoder (有)  
 **领域**: LLM 预训练 / 表示学习  
-**关键词**: encoder-only、decoder-only、配对模型、MLM vs CLM、跨目标训练
+**关键词**: encoder-only、decoder-only、配对模型、MLM vs CLM、跨目标训练  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/](https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/)  
 
 ## 一句话总结
 作者训练了一套从 17M 到 1B、配对的 encoder-only 与 decoder-only 模型（ETTIN suite），二者用**完全相同**的数据、架构和训练配方，只差「目标函数 + 注意力方向」；在公平对比下既各自刷到同尺寸开放数据 SOTA，又证明：分类/检索任务上 encoder 碾压 decoder，生成任务反之，而且**靠继续训练把一种模型改造成另一种（cross-objective）始终补不平这个差距**。

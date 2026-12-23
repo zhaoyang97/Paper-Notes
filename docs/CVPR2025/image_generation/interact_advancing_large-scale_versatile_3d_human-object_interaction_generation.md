@@ -13,13 +13,17 @@ tags:
   - "多任务学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterAct: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2509.09555](https://arxiv.org/abs/2509.09555)  
 **代码**: [https://github.com/wzyabcas/InterAct](https://github.com/wzyabcas/InterAct)  
 **领域**: 图像生成  
-**关键词**: 人物-物体交互, 动作生成, 数据集, 交互校正增强, 多任务学习
+**关键词**: 人物-物体交互, 动作生成, 数据集, 交互校正增强, 多任务学习  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/](https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/)  
 
 ## 一句话总结
 本文提出 InterAct 基准，整合并标准化了 21.81 小时的 3D 人物-物体交互数据（扩展到 30.70 小时），通过统一优化框架校正运动捕捉伪影并增强数据，定义六项生成任务和统一建模方法，在多个 HOI 生成任务上取得 SOTA 表现。

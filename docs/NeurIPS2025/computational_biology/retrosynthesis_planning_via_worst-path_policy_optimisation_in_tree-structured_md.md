@@ -13,13 +13,17 @@ tags:
   - "无搜索推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrosynthesis Planning via Worst-path Policy Optimisation in Tree-structured MDPs
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.10504](https://arxiv.org/abs/2509.10504)  
 **代码**: [GitHub](https://github.com/MianchuWang/InterRetro)  
 **领域**: 强化学习 / 逆合成规划  
-**关键词**: 逆合成规划, 树结构MDP, 最差路径优化, 自模仿学习, 无搜索推理
+**关键词**: 逆合成规划, 树结构MDP, 最差路径优化, 自模仿学习, 无搜索推理  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/](https://papernotes.org/NeurIPS2025/computational_biology/retrosynthesis_planning_via_worst-path_policy_optimisation_in_tree-structured_md/)  
 
 ## 一句话总结
 

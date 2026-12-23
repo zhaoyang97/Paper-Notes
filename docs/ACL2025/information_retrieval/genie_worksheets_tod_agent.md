@@ -13,6 +13,9 @@ tags:
   - "对话状态管理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable and Reliable Knowledge-Intensive Task-Oriented Conversational Agents with Declarative Genie Worksheets
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/stanford-oval/genie-worksheets](https://github.com/stanford-oval/genie-worksheets)  
 **领域**: 信息检索  
 **关键词**: 任务导向对话, 声明式规范, 可控Agent, 知识密集对话, 对话状态管理  
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/](https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/)  
 
 ## 一句话总结
 Genie 提出了一个可编程的知识密集型任务导向对话框架，通过声明式 Worksheet 规范定义 Agent 策略，将 LLM 限制在语义解析和回复生成两个角色，由算法化运行时系统强制执行策略，实现从 21.8% 到 82.8% 的真实任务完成率提升。

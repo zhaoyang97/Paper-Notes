@@ -13,13 +13,17 @@ tags:
   - "可迁移攻击"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Universal and Transferable Jailbreak Attacks on Vision-Language Models (UltraBreak)
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.01025](https://arxiv.org/abs/2602.01025)  
 **代码**: 有（GitHub）  
 **领域**: LLM对齐  
-**关键词**: VLM越狱, 对抗攻击, 通用对抗图像, 语义损失, 可迁移攻击
+**关键词**: VLM越狱, 对抗攻击, 通用对抗图像, 语义损失, 可迁移攻击  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/](https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/)  
 
 ## 一句话总结
 提出 UltraBreak，通过语义对抗目标（用cosine相似度替代交叉熵优化出平滑loss景观）+ 输入空间约束（随机变换+TV正则化产生变换不变特征），训练单张通用对抗图像即可跨6+个VLM架构和商业模型实现越狱，黑盒平均ASR达71%（SafeBench），远超此前方法。

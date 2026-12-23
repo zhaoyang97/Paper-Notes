@@ -12,13 +12,17 @@ tags:
   - "相机姿态估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrackingWorld: World-centric Monocular 3D Tracking of Almost All Pixels
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.08358](https://arxiv.org/abs/2512.08358)  
 **代码**: [项目页](https://igl-hkust.github.io/TrackingWorld.github.io/)  
 **领域**: 视频理解  
-**关键词**: 3D跟踪, 单目视频, 世界坐标系, 稠密跟踪, 相机姿态估计
+**关键词**: 3D跟踪, 单目视频, 世界坐标系, 稠密跟踪, 相机姿态估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/](https://papernotes.org/NeurIPS2025/others/trackingworld_world-centric_monocular_3d_tracking_of_almost_all_pixels/)  
 
 ## 一句话总结
 

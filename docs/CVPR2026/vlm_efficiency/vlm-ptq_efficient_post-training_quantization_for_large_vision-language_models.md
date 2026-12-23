@@ -13,13 +13,17 @@ tags:
   - "模态感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-PTQ: Efficient Post-Training Quantization for Large Vision-Language Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 模型压缩  
-**关键词**: 训练后量化, 视觉-语言模型, 权重补偿, 非对称校准, 模态感知
+**关键词**: 训练后量化, 视觉-语言模型, 权重补偿, 非对称校准, 模态感知  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-ptq_efficient_post-training_quantization_for_large_vision-language_models/)  
 
 ## 一句话总结
 VLM-PTQ 把 GPTQ/GPTAQ 这类权重补偿量化方法迁移到视觉-语言模型时，发现它们有两个被忽略的毛病——非对称目标下"舍入到最近"并不是最优、以及视觉与文本通道被一视同仁地处理；论文用一个闭式修正项把量化目标挪到真正的最优点，再用模态感知的重要性向量重新分配通道权重，在 1B~72B 的 VLM 上把 3bit/2bit 量化精度显著拉高，且额外开销几乎可忽略。

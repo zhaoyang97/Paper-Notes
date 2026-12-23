@@ -13,13 +13,17 @@ tags:
   - "信息流"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Chain-of-Thought: A Reflection on Effectiveness and Faithfulness
 
 **会议**: ACL 2025  
 **arXiv**: [2405.18915](https://arxiv.org/abs/2405.18915)  
 **代码**: [有](https://github.com/BugMakerzzz/better_cot)  
 **领域**: LLM推理  
-**关键词**: 链式思维, 推理有效性, 推理忠实性, 信息增益, 信息流
+**关键词**: 链式思维, 推理有效性, 推理忠实性, 信息增益, 信息流  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/](https://papernotes.org/ACL2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
 
 ## 一句话总结
 

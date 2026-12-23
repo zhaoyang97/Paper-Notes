@@ -13,13 +13,17 @@ tags:
   - "强化学习奖励"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadSceneBench: A Lightweight Benchmark for Mid-Level Road Scene Understanding
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RoadSceneBench_A_Lightweight_Benchmark_for_Mid-Level_Road_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/XiyanLiu/RoadSceneBench  
 **领域**: 自动驾驶 / 多模态VLM  
-**关键词**: 道路场景理解, 中层语义, VLM, 时序一致性, 强化学习奖励
+**关键词**: 道路场景理解, 中层语义, VLM, 时序一致性, 强化学习奖励  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/](https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/)  
 
 ## 一句话总结
 针对自动驾驶里夹在"像素感知"与"高层规划"之间、长期被忽视的**中层道路语义**（车道数、自车所在车道、变道可行性、匝道、拥堵等），本文造了一个轻量但标注密集的 benchmark **RoadSceneBench**（11,705 张图 / 2,341 段 5 帧短视频 / 16 万标注），并提出 **MapVLM**：在 Qwen2.5-VL-7B 上先 SFT、再用带时序一致性的分层关系奖励 **HRRP-T**（帧级三层奖励 + 时序平滑/合理性奖励，用 GRPO 训）做强化，把整体 P/R 从最强基线 Gemini-2.5-Pro 的 60.6/52.7% 提到 75.8/72.2%。

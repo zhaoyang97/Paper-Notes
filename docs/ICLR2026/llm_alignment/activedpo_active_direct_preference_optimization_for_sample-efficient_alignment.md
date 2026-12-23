@@ -13,13 +13,17 @@ tags:
   - "样本高效对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveDPO: Active Direct Preference Optimization for Sample-Efficient Alignment
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RD4XgyVyGh](https://openreview.net/forum?id=RD4XgyVyGh)  
 **代码**: 待确认  
 **领域**: 对齐RLHF / 主动学习 / DPO  
-**关键词**: 主动偏好选择、DPO、隐式奖励、梯度不确定性、样本高效对齐
+**关键词**: 主动偏好选择、DPO、隐式奖励、梯度不确定性、样本高效对齐  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/](https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/)  
 
 ## 一句话总结
 ActiveDPO 用「被对齐的 LLM 自身」当奖励模型，基于其隐式奖励的梯度推导出一套有理论保证的不确定性准则，主动挑选最值得标注的偏好三元组，从而在固定标注预算下用更少的人工偏好标签把 LLM 对齐到更高水平。

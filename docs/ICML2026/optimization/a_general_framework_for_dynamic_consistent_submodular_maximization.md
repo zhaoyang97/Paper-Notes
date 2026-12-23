@@ -13,6 +13,9 @@ tags:
   - "Matroid 约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Framework for Dynamic Consistent Submodular Maximization
 
 **会议**: ICML2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 论文未提供代码  
 **领域**: 优化 / 子模最大化 / 动态算法  
 **关键词**: 子模最大化、动态算法、一致性、删除鲁棒、Matroid 约束  
+**网页版**: [https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/](https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/)  
 
 ## 一句话总结
 这篇论文给出了 fully dynamic 子模最大化的一般一致性框架，在允许插入和删除的流式环境中，首次为 cardinality 与 matroid 约束同时实现常数近似和次线性级别的 worst-case 每步解变动。

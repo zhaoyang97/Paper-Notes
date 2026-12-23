@@ -13,13 +13,17 @@ tags:
   - "非焦点语言近似"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Isolated Causal Effects of Natural Language
 
 **会议**: ICML2025  
 **arXiv**: [2410.14812](https://arxiv.org/abs/2410.14812)  
 **代码**: [GitHub](https://github.com/torylin/isolated-text-effects)  
 **领域**: 因果推断 / 自然语言处理  
-**关键词**: 孤立因果效应, 遗漏变量偏差, 双重稳健估计, 文本因果推断, 非焦点语言近似
+**关键词**: 孤立因果效应, 遗漏变量偏差, 双重稳健估计, 文本因果推断, 非焦点语言近似  
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/](https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/)  
 
 ## 一句话总结
 

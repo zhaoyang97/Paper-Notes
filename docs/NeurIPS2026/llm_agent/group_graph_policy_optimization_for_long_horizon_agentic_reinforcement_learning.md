@@ -13,6 +13,9 @@ tags:
   - "时间差分误差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group-Graph Policy Optimization for Long-Horizon Agentic Reinforcement Learning
 
 **会议**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/Nala-YN/G2PO](https://github.com/Nala-YN/G2PO)  
 **领域**: LLM Agent  
 **关键词**: 强化学习, 大语言模型智能体, 信用分配, 状态转移图, 时间差分误差  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/](https://papernotes.org/NeurIPS2026/llm_agent/group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning/)  
 
 ## 一句话总结
 针对长程智能体强化学习中奖励稀疏与状态转移忽略图结构导致的价值估计高方差和局部信用分配短视问题，本文提出了群图策略优化算法（G2PO），通过将多轨迹观测聚合为状态转移图，引入群聚合状态价值估计并全局标准化时间差分误差实现边中心优势计算，在WebShop和ALFWorld上相比GRPO取得高达14.4%和22.2%的成功率提升。

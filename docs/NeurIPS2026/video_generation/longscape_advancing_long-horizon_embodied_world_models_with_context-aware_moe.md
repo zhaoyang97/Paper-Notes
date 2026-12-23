@@ -9,6 +9,9 @@ tags:
   - "具身世界模型 / 长时序视频生成 / 混合自回归扩散 / 动作引导分块 / 上下文感知混合专家 (CMoE)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongScape: Advancing Long-Horizon Embodied World Models with Context-Aware MoE
 
 **会议**: NeurIPS 2026  
@@ -16,6 +19,7 @@ tags:
 **代码**: [https://github.com/tsinghua-fib-lab/Longscape](https://github.com/tsinghua-fib-lab/Longscape)  
 **领域**: 视频生成  
 **关键词**: 具身世界模型 / 长时序视频生成 / 混合自回归扩散 / 动作引导分块 / 上下文感知混合专家 (CMoE)  
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/](https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/)  
 
 ## 一句话总结
 LongScape 提出了一种结合块内扩散去噪与块间因果自回归生成的具身世界模型，通过机器人动作先验驱动的变长分块机制与上下文感知混合专家架构（CMoE），有效消除了传统固定块切分的时序伪影与累积漂移，实现了长达 15 次自回归展开的稳定长时序物理交互视频生成。

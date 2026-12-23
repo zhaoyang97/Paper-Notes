@@ -14,6 +14,9 @@ tags:
   - "logit lens"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/RiiShin/pid-lvlm-analysis](https://github.com/RiiShin/pid-lvlm-analysis)  
 **领域**: 可解释性 / 多模态大模型分析  
 **关键词**: 偏信息分解(PID), 大视觉语言模型(LVLM), 协同(Synergy), 多模态融合, 信息论, logit lens  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/](https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/)  
 
 ## 一句话总结
 本文首次用偏信息分解(Partial Information Decomposition, PID)把 LVLM 的"决策相关信息"拆成冗余/视觉独有/语言独有/协同四个非负原子，构建模型无关的估计流水线，在 26 个模型 × 4 个数据集上从"广度-深度-时间"三个维度量化刻画 LVLM 究竟是靠真正的跨模态融合还是靠语言先验做出预测。

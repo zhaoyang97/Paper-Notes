@@ -13,13 +13,17 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Human Evaluation to Infrared and Visible Image Fusion
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Bridging_Human_Evaluation_to_Infrared_and_Visible_Image_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/ALKA-Wind/EVAFusion  
 **领域**: 图像融合 / 图像复原  
-**关键词**: 红外可见光融合, RLHF, 人类偏好, 奖励模型, GRPO
+**关键词**: 红外可见光融合, RLHF, 人类偏好, 奖励模型, GRPO  
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/](https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/)  
 
 ## 一句话总结
 针对红外-可见光图像融合（IVIF）长期只优化手工指标、与人眼审美脱节的问题，本文构建了首个大规模 IVIF 人类反馈数据集，训练了一个"融合导向奖励模型"来量化感知质量，再用 SAM 辅助的 GRPO 把融合网络对齐到人类偏好，在主流基准上取得 SOTA 且融合结果更"好看"。

@@ -13,6 +13,9 @@ tags:
   - "长文本事实性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Answer Only as Precisely as Justified: Calibrated Claim-Level Specificity Control for Agentic Systems
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 未在缓存正文中提供  
 **领域**: LLM Agent / 不确定性校准  
 **关键词**: claim 级事实校验、特异性控制、校准选择、过度承诺、长文本事实性  
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/](https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/)  
 
 ## 一句话总结
 这篇论文把 agentic 系统里的“说得过细但证据不够”建模为 claim 级过度承诺问题，并提出 calibrated CSS：对每个原子 claim 在精确表述、粗粒度回退和省略之间做校准选择，在 LongFact 全量实验中将 OAU 从无后处理的 0.8460 提升到 0.9130，同时保留 0.9381 的特异性。

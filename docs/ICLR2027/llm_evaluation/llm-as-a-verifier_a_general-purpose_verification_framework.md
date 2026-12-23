@@ -13,13 +13,17 @@ tags:
   - "密集奖励信号"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-as-a-Verifier: A General-Purpose Verification Framework
 
 **会议**: ICLR 2027  
 **arXiv**: [2607.05391](https://arxiv.org/abs/2607.05391)  
 **OpenReview**: [https://openreview.net/forum?id=XkPHo8tXiS](https://openreview.net/forum?id=XkPHo8tXiS)  
 **领域**: LLM评测  
-**关键词**: 大语言模型验证、评分词元概率期望、验证扩展轴、概率枢轴锦标赛、密集奖励信号
+**关键词**: 大语言模型验证、评分词元概率期望、验证扩展轴、概率枢轴锦标赛、密集奖励信号  
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/](https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/)  
 
 ## 一句话总结
 本文提出免训练的通用验证框架 **LLM-as-a-Verifier**，通过计算评分词元完整 logits 分布的期望值得到连续奖励，沿评分粒度、重复评估与准则分解三个维度扩展验证能力，并结合概率枢轴锦标赛（PPT）将多候选排序复杂度从 $\mathcal{O}(N^2)$ 降至 $\mathcal{O}(Nk)$，在 Terminal-Bench V2（86.5%）、SWE-Bench Verified（78.2%）、RoboRewardBench（87.4%）和 MedAgentBench（73.3%）上均取得 SOTA。

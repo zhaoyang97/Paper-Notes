@@ -13,6 +13,9 @@ tags:
   - "扩散函数估计"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Learning of Stochastic Differential Equations with Foundation Inference Models
 
 **会议**: NeurIPS 2025  
@@ -20,7 +23,8 @@ tags:
 **作者**: Patrick Seifner, Kostadin Cvejoski, David Berghaus, Cesar Ojeda, Ramses J. Sanchez
 **代码**: 有  
 **领域**: 时间序列 / 随机微分方程  
-**关键词**: 随机微分方程, 上下文学习, 基础推断模型, 漂移函数估计, 扩散函数估计
+**关键词**: 随机微分方程, 上下文学习, 基础推断模型, 漂移函数估计, 扩散函数估计  
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/](https://papernotes.org/NeurIPS2025/time_series/in-context_learning_of_stochastic_differential_equations_with_foundation_inferen/)  
 
 ## 一句话总结
 

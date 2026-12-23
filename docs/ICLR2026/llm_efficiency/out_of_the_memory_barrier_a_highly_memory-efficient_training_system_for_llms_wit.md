@@ -13,13 +13,17 @@ tags:
   - "CPU Offload"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of the Memory Barrier: A Highly Memory-Efficient Training System for LLMs with Million-Token Contexts
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dSa3ImCQr7](https://openreview.net/forum?id=dSa3ImCQr7)  
 **代码**: https://github.com/wenhaoli-xmu/OOMB  
 **领域**: LLM效率  
-**关键词**: 长上下文训练、显存优化、KV Cache、稀疏注意力、CPU Offload
+**关键词**: 长上下文训练、显存优化、KV Cache、稀疏注意力、CPU Offload  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/](https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/)  
 
 ## 一句话总结
 OOMB 把百万级上下文 LLM 训练改造成按 chunk 串行推进、激活即时丢弃并反向重算的系统，再用分页 KV cache、异步 CPU offload 和页级稀疏注意力管理真正随长度增长的状态，使 Qwen2.5-7B 能在单张 H200 上训练 4M token 上下文。

@@ -13,13 +13,17 @@ tags:
   - "双解码器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Meet Extreme Multi-label Classification: Scaling and Multi-modal Framework
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.13189](https://arxiv.org/abs/2511.13189)  
 **代码**: [https://github.com/DiegoOrtego/vixml](https://github.com/DiegoOrtego/vixml)  
 **领域**: 图像复原  
-**关键词**: 极端多标签分类, 大语言模型, 视觉元数据, Siamese学习, 双解码器
+**关键词**: 极端多标签分类, 大语言模型, 视觉元数据, Siamese学习, 双解码器  
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/](https://papernotes.org/AAAI2026/multimodal_vlm/large_language_models_meet_extreme_multi-label_classification_scaling_and_multi-/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "案例推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIC: Similarity-Based Interpretable Image Classification with Neural Networks
 
 **会议**: ICCV 2025  
 **arXiv**: [2501.17328](https://arxiv.org/abs/2501.17328)  
 **代码**: [github.com/ai-med/SIC](https://github.com/ai-med/SIC)  
 **领域**: 医学图像  
-**关键词**: 可解释性, 基于相似度的分类, B-cos网络, 支持向量, 案例推理
+**关键词**: 可解释性, 基于相似度的分类, B-cos网络, 支持向量, 案例推理  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/](https://papernotes.org/ICCV2025/medical_imaging/sic_similarity-based_interpretable_image_classification_with_neural_networks/)  
 
 ## 一句话总结
 

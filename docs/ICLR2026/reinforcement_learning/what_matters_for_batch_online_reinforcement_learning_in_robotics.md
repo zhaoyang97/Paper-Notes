@@ -13,13 +13,17 @@ tags:
   - "扩散策略"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters for Batch Online Reinforcement Learning in Robotics?
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=usw1NVkczu](https://openreview.net/forum?id=usw1NVkczu)  
 **代码**: https://pd-perry.github.io/batch-online-rl/ (项目页，承诺开源)  
 **领域**: 强化学习  
-**关键词**: 批量在线RL, 机器人自改进, 价值函数引导, 隐式策略抽取, 扩散策略
+**关键词**: 批量在线RL, 机器人自改进, 价值函数引导, 隐式策略抽取, 扩散策略  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/](https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/)  
 
 ## 一句话总结
 这是一篇系统性实证研究：作者把"机器人用自己采集的大批数据迭代自改进"（batch online RL）拆成算法类别、策略抽取方式、策略表达力三个轴做控制变量实验，得出一套配方——用价值函数（IQL）引导 + 隐式策略抽取（采样多个动作选 Q 值最高的）+ 表达力强的扩散策略，再叠加一点时序相关噪声，在 6 个仿真操作任务上比模仿学习类方法最高提升 2×，真机挂胶带任务 3 轮迭代成功率提升 30%。

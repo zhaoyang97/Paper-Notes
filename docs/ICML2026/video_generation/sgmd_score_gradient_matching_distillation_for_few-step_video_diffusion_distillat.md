@@ -12,13 +12,17 @@ tags:
   - "运动保持"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGMD: Score Gradient Matching Distillation for Few-Step Video Diffusion
 
 **会议**: ICML 2026  
 **arXiv**: [2605.30116](https://arxiv.org/abs/2605.30116)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型蒸馏  
-**关键词**: 扩散模型蒸馏, 分数匹配, few-step 生成, 运动保持
+**关键词**: 扩散模型蒸馏, 分数匹配, few-step 生成, 运动保持  
+**网页版**: [https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/](https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/)  
 
 ## 一句话总结
 SGMD 通过引入**稳定的 teacher stop-gradient Fisher 目标**和**双重势（NR/RC）机制**——解决 few-step 视频扩散蒸馏中 fake score 追踪代价高（DMD2 每轮 5 次更新）和运动抑制问题，4 步蒸馏下实现 ~3× 训练加速同时运动质量从 0.65 提升到 0.78（VideoAlign）。

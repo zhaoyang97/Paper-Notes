@@ -13,13 +13,17 @@ tags:
   - "成组偏好学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyGDPO: Physics-Aware Groupwise Direct Preference Optimization for Physically Consistent Text-to-Video Generation
 
 **会议**: ECCV 2026  
 **arXiv**: [2512.24551](https://arxiv.org/abs/2512.24551)  
 **代码**: [https://github.com/caiyuanhao1998/Open-PhyGDPO](https://github.com/caiyuanhao1998/Open-PhyGDPO)  
 **领域**: 视频生成  
-**关键词**: 文本到视频生成, 物理一致性, 直接偏好优化, Plackett-Luce模型, 成组偏好学习
+**关键词**: 文本到视频生成, 物理一致性, 直接偏好优化, Plackett-Luce模型, 成组偏好学习  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/](https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/)  
 
 ## 一句话总结
 PhyGDPO 提出了一种面向物理合理视频生成的成组直接偏好优化框架，用真实视频作为必胜样本、Plackett-Luce 成组概率模型替代两两对比以捕捉全局偏好，配合 VLM 引导的物理奖励重加权和 LoRA 切换参考机制，在 14B 参数量级下高效实现了优于 Sora2 和 Veo3.1 的物理一致性。

@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards In-the-Wild 3D Plane Reconstruction from a Single Image
 
 **会议**: CVPR 2025  
 **arXiv**: [2506.02493](https://arxiv.org/abs/2506.02493)  
 **代码**: [https://github.com/jcliu0428/ZeroPlane](https://github.com/jcliu0428/ZeroPlane)  
 **领域**: LLM评测  
-**关键词**: 平面重建, 零样本泛化, 单图3D重建, 跨域学习, Transformer
+**关键词**: 平面重建, 零样本泛化, 单图3D重建, 跨域学习, Transformer  
+**网页版**: [https://papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/](https://papernotes.org/CVPR2025/others/towards_in-the-wild_3d_plane_reconstruction_from_a_single_image/)  
 
 ## 一句话总结
 

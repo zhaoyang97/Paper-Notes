@@ -14,6 +14,9 @@ tags:
   - "multi-turn dialogue"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRAGE: A Benchmark for Multimodal Information-Seeking and Reasoning in Agriculture
 
 **会议**: NeurIPS 2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无  
 **领域**: 多模态VLM  
 **关键词**: benchmark, multimodal, VLM, agriculture, visual grounding, multi-turn dialogue  
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/](https://papernotes.org/NeurIPS2025/vlm_reasoning/mirage_a_benchmark_for_multimodal_information-seeking_and_reasoning_in_agricultu/)  
 
 ## 一句话总结
 MIRAGE 是首个基于真实农业专家咨询对话（35,000+条）构建的多模态基准，评估视觉语言模型在领域级实体识别、因果推理和"澄清还是回答"决策方面的能力，揭示了即使 GPT-4.1 识别准确率也仅 43.9% 的严峻挑战。

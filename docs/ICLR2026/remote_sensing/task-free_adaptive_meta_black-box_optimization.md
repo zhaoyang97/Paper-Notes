@@ -13,6 +13,9 @@ tags:
   - "零样本优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-free Adaptive Meta Black-box Optimization
 
 **会议**: ICLR 2026 Oral  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: 遥感  
 **关键词**: 黑盒优化, 元学习, 进化算法, 自适应参数学习, 零样本优化  
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/](https://papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/)  
 
 ## 一句话总结
 提出 ABOM——一种无需预定义训练任务的自适应元黑盒优化器，通过将进化算子（选择、交叉、变异）参数化为可微注意力模块，在优化过程中利用自生成数据在线更新参数，在合成基准和无人机路径规划上实现零样本竞争性能。

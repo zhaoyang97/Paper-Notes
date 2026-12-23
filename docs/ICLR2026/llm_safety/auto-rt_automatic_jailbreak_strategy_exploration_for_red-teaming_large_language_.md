@@ -13,13 +13,17 @@ tags:
   - "安全评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-RT: Automatic Jailbreak Strategy Exploration for Red-Teaming Large Language Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Pa6ak2B9jJ](https://openreview.net/forum?id=Pa6ak2B9jJ)  
 **代码**: https://github.com/icip-cas/Auto-RT  
 **领域**: LLM 安全 / 红队测试 / 强化学习  
-**关键词**: 自动红队、越狱、强化学习、奖励塑形、安全评估
+**关键词**: 自动红队、越狱、强化学习、奖励塑形、安全评估  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/](https://papernotes.org/ICLR2026/llm_safety/auto-rt_automatic_jailbreak_strategy_exploration_for_red-teaming_large_language_/)  
 
 ## 一句话总结
 Auto-RT 把"给大模型找越狱漏洞"建模成一个序列决策问题，用强化学习自动探索**攻击策略**（而非固定模板），靠动态策略剪枝砍掉冗余探索、靠渐进奖励追踪缓解奖励稀疏，最终在 18 个模型上把攻击成功率最高拉高 16.63%。

@@ -13,13 +13,17 @@ tags:
   - "注意力注入"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables
 
 **会议**: ICML 2026  
 **arXiv**: [2509.14933](https://arxiv.org/abs/2509.14933)  
 **代码**: https://github.com/decisionintelligence/DAG  
 **领域**: 时间序列预测 / 外生变量建模 / 注意力机制  
-**关键词**: 协变量预测, 未来外生变量, 时间相关, 通道相关, 注意力注入
+**关键词**: 协变量预测, 未来外生变量, 时间相关, 通道相关, 注意力注入  
+**网页版**: [https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/](https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/)  
 
 ## 一句话总结
 针对"未来协变量已知"的时间序列预测 (TSF-X), DAG 设计了一个双通路网络: 一条沿时间维捕获"历史外生→未来外生"的注意力模式并注入到"历史内生→未来内生"的预测里, 另一条沿通道维捕获"历史外生→历史内生"的模式并注入到"未来外生→未来内生"的预测里, 在 12 个公开/新发布 TSF-X 数据集上 10/10 拿下 MSE 最佳, 显著超过 TimeXer、TFT、TiDE、CrossLinear、PatchTST 等。

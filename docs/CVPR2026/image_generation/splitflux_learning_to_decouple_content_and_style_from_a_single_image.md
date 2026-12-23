@@ -13,13 +13,17 @@ tags:
   - "重上下文化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplitFlux: Learning to Decouple Content and Style from a Single Image
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SplitFlux_Learning_to_Decouple_Content_and_Style_from_a_Single_CVPR_2026_paper.html)  
 **代码**: https://github.com/yangyt46/SplitFlux  
 **领域**: 图像生成 / 扩散模型 / 内容风格解耦  
-**关键词**: 内容风格解耦, FLUX, LoRA, 个性化生成, 重上下文化
+**关键词**: 内容风格解耦, FLUX, LoRA, 个性化生成, 重上下文化  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/](https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/)  
 
 ## 一句话总结
 本文系统剖析了 FLUX 模型中各 block 的功能分工，发现 single stream block 才是图像生成的关键、且前段控内容后段控风格，据此用 LoRA 只微调这些 block 实现单图内容/风格解耦，并配合 Rank-Constrained Adaptation 保身份、Visual-Gated LoRA 让解耦内容能重新嵌入新场景，在内容保真度上大幅超过 SDXL/FLUX 基线方法。

@@ -13,13 +13,17 @@ tags:
   - "误用风险"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Large Language Models Know What They Are Capable Of?
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EO6WtJ0q6G](https://openreview.net/forum?id=EO6WtJ0q6G)  
 **代码**: https://github.com/cbarkan1/do-llms-know-what-theyre-capable-of  
 **领域**: LLM 评测 / 置信度校准 / Agent 决策  
-**关键词**: 事前置信度, 过度自信, 判别力, 风险规避, 误用风险
+**关键词**: 事前置信度, 过度自信, 判别力, 风险规避, 误用风险  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/](https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/)  
 
 ## 一句话总结
 作者用三个实验系统测量了 LLM "在动手前预测自己能否完成任务" 的能力，发现所有模型都系统性地过度自信，但大多有优于随机的判别力，且这种自我认知并不随模型变强而稳定提升——当前 LLM agent 受限于对自身能力的认识不足。

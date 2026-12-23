@@ -14,6 +14,9 @@ tags:
   - "DCT"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUMOF: Human Motion Forecasting in Interactive Social Scenes
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/scy639/HUMOF](https://github.com/scy639/HUMOF)  
 **领域**: 人体理解 / 人体运动预测  
 **关键词**: 人体运动预测, 人-人交互, 人-场景交互, 层级表征, 由粗到细, DCT  
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/](https://papernotes.org/ICLR2026/human_understanding/humof_human_motion_forecasting_in_interactive_social_scenes/)  
 
 ## 一句话总结
 HUMOF 把动态社交场景里的"人-人交互"和"人-场景交互"统一编码成层级特征（高层语义+低层几何），再用一个由粗到细的 Transformer 推理模块逐层注入这些特征，在四个公开数据集上把人体运动预测刷到 SOTA。

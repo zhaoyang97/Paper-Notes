@@ -14,13 +14,17 @@ tags:
   - "Pythia"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Perplexity LLM-Generated Sequences and Where To Find Them
 
 **会议**: ACL 2025  
 **arXiv**: [2507.01844](https://arxiv.org/abs/2507.01844)  
 **代码**: [GitHub](https://github.com/Reliable-Information-Lab-HEVS/HAIDI-Graphs)  
 **领域**: AIGC Detection  
-**关键词**: 低困惑度序列, 训练数据溯源, 记忆化, 逐字复现, Infinigram, Pythia
+**关键词**: 低困惑度序列, 训练数据溯源, 记忆化, 逐字复现, Infinigram, Pythia  
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/](https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/)  
 
 ## 一句话总结
 

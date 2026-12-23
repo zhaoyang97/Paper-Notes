@@ -13,13 +13,17 @@ tags:
   - "排名偏差"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Misattribution Unfairness in Authorship Attribution
 
 **会议**: ACL 2025  
 **arXiv**: [2506.02321](https://arxiv.org/abs/2506.02321)  
 **代码**: 无  
 **领域**: 安全  
-**关键词**: 作者归因、公平性、错误归因、嵌入分布、排名偏差
+**关键词**: 作者归因、公平性、错误归因、嵌入分布、排名偏差  
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/](https://papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/)  
 
 ## 一句话总结
 本文提出MAUI_k指标量化作者归因系统中"错误归因不公平性"——某些作者系统性地更容易被误判为可疑作者，并发现这种不公平与作者嵌入在向量空间中距质心的距离高度相关。

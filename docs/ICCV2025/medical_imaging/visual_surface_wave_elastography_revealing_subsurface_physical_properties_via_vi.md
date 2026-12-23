@@ -13,13 +13,17 @@ tags:
   - "视频分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Surface Wave Elastography: Revealing Subsurface Physical Properties via Visible Surface Waves
 
 **会议**: ICCV 2025  
 **arXiv**: [2507.09207](https://arxiv.org/abs/2507.09207)  
 **代码**: 即将公开  
 **领域**: 医学图像 / 材料表征  
-**关键词**: 弹性成像, 表面波, 色散关系, 有限元, 视频分析
+**关键词**: 弹性成像, 表面波, 色散关系, 有限元, 视频分析  
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/](https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/)  
 
 ## 一句话总结
 本文提出 VSWE（Visual Surface Wave Elastography），仅通过一段表面波传播的视频，提取色散关系并结合基于物理的有限元优化，推断介质的亚表面厚度和刚度参数，在模拟和真实明胶实验中均实现了高精度的参数恢复，为居家健康监测提供了概念验证。

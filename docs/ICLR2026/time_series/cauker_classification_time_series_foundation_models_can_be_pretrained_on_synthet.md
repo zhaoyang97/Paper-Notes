@@ -13,13 +13,17 @@ tags:
   - "缩放定律"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xBW2FIfswU](https://openreview.net/forum?id=xBW2FIfswU)  
 **代码**: https://github.com/ShifengXIE/CauKer  
 **领域**: 时序基础模型 / 合成数据预训练  
-**关键词**: 时序基础模型, 合成数据, 高斯过程核, 结构因果模型, 缩放定律
+**关键词**: 时序基础模型, 合成数据, 高斯过程核, 结构因果模型, 缩放定律  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/](https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/)  
 
 ## 一句话总结
 CauKer 把高斯过程的核组合与结构因果模型（SCM）拼到一起，造出既有真实时序结构、又自带类别簇结构的纯合成时序，仅用这些数据预训练分类型时序基础模型（TSFM），就能在 128 个 UCR 数据集上几乎追平用大几十倍真实语料训练的原版模型，并首次展现出干净的数据/模型缩放定律。

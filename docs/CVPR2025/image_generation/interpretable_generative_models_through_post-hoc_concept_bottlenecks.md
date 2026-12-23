@@ -13,13 +13,17 @@ tags:
   - "概念干预"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Generative Models through Post-hoc Concept Bottlenecks
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.19377](https://arxiv.org/abs/2503.19377)  
 **代码**: [https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm](https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm)  
 **领域**: 扩散模型  
-**关键词**: 概念瓶颈模型, 可解释生成模型, 后置训练, 生成控制, 概念干预
+**关键词**: 概念瓶颈模型, 可解释生成模型, 后置训练, 生成控制, 概念干预  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/](https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/)  
 
 ## 一句话总结
 本文提出两种低成本的后置方法——概念瓶颈自编码器(CB-AE)和概念控制器(CC)——将预训练生成模型转化为可解释且可操控的模型，无需从头训练或真实标注数据，在 CelebA/CelebA-HQ/CUB 上的可操控性(steerability)平均超过先前 CBGM 方法约25%，训练速度快4-15倍。

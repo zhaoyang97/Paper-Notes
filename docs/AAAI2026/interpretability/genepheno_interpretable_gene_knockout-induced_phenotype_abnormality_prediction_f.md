@@ -13,13 +13,17 @@ tags:
   - "基因本体瓶颈层"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenePheno: Interpretable Gene Knockout-Induced Phenotype Abnormality Prediction Framework
 
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09512](https://arxiv.org/abs/2511.09512)  
 **代码**: 无  
 **领域**: 生物信息学 / 多标签分类  
-**关键词**: 基因序列, 表型异常预测, 对比学习, 互斥正则化, 基因本体瓶颈层
+**关键词**: 基因序列, 表型异常预测, 对比学习, 互斥正则化, 基因本体瓶颈层  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/](https://papernotes.org/AAAI2026/interpretability/genepheno_interpretable_gene_knockout-induced_phenotype_abnormality_prediction_f/)  
 
 ## 一句话总结
 

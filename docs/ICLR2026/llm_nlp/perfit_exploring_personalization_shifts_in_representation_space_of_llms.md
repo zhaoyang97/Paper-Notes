@@ -13,13 +13,17 @@ tags:
   - "用户偏好"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerFit: Exploring Personalization Shifts in Representation Space of LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lwn67fk9e1](https://openreview.net/forum?id=Lwn67fk9e1)  
 **代码**: 论文称已提供项目主页代码，缓存中未给出具体 URL  
 **领域**: LLM / NLP  
-**关键词**: 个性化大语言模型、表征微调、activation steering、低秩子空间、用户偏好
+**关键词**: 个性化大语言模型、表征微调、activation steering、低秩子空间、用户偏好  
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/](https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/)  
 
 ## 一句话总结
 PerFit 发现 LLM 中的个性化信息可以被低秩表征偏移刻画，并用“群体共享偏移 + 用户专属偏移”的两阶段表征空间干预，在 LaMP 六个个性化任务上接近或超过 LoRA/OPPU，同时相对 OPPU 平均减少约 92.3% 可训练参数。

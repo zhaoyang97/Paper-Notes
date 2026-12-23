@@ -13,13 +13,17 @@ tags:
   - "高斯过程回归"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Sensor Scheduling and Selection for Continuous-Discrete Kalman Filtering with Auxiliary Dynamics
 
 **会议**: ICML2025  
 **arXiv**: [2507.11240](https://arxiv.org/abs/2507.11240)  
 **代码**: [GitHub](https://github.com/MOHAMMADZAHD93/When2measureKF)  
 **领域**: 控制/滤波 (Control & Filtering)  
-**关键词**: 传感器调度, 卡尔曼滤波, 连续-离散系统, Poisson过程, 最优控制, 高斯过程回归
+**关键词**: 传感器调度, 卡尔曼滤波, 连续-离散系统, Poisson过程, 最优控制, 高斯过程回归  
+**网页版**: [https://papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/](https://papernotes.org/ICML2025/others/optimal_sensor_scheduling_and_selection_for_continuous-discrete_kalman_filtering/)  
 
 ## 一句话总结
 

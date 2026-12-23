@@ -13,6 +13,9 @@ tags:
   - "仿真器在环"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 记忆增强 / AI for Physics  
 **关键词**: 记忆策略, 技能库, PPO, 光子晶体光纤, 仿真器在环  
+**网页版**: [https://papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/](https://papernotes.org/ICML2026/recommender/learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/)  
 
 ## 一句话总结
 SkillPCF 把光子晶体光纤（PCF）的反向设计重塑为"记忆策略学习"问题：用 PPO 训练的控制器在每个轨迹片段从可演化技能库里挑 Top-K 个 memory 操作，执行器把它们落到轨迹记忆里，再用 MEEP 电磁仿真奖励同时优化控制器与技能库本身，在多 LLM 后端和经典优化基线上都拿到更好的设计成功率与仿真预算权衡。

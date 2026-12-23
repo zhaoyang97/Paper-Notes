@@ -13,12 +13,16 @@ tags:
   - "非凸优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Expectation Convergence of Stochastic Gradient Methods under Heavy-Tailed Noise
 
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.00520](https://arxiv.org/abs/2606.00520)  
 **领域**: 学习理论  
-**关键词**: 重尾噪声, 随机梯度下降, 随机镜像下降, 期望收敛率, 非凸优化
+**关键词**: 重尾噪声, 随机梯度下降, 随机镜像下降, 期望收敛率, 非凸优化  
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/](https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/)  
 
 ## 一句话总结
 针对重尾噪声（仅存在 $p \in (1,2]$ 阶矩）下经典随机梯度方法传统上被认为发散的理论困境，本文提出了全新的分析框架，首次在无界可行域与无梯度截断/归一化的原始算法下，严格证明了 SMD、ASMD、SGD 与 SGDM 在凸与非凸优化中的期望收敛保证。

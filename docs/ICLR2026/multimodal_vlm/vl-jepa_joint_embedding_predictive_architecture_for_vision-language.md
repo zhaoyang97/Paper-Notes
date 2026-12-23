@@ -13,6 +13,9 @@ tags:
   - "视频理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-JEPA: Joint Embedding Predictive Architecture for Vision-language
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 暂未确认  
 **领域**: 多模态VLM / 视觉语言表征学习  
 **关键词**: JEPA, 视觉语言模型, 连续表征预测, 选择性解码, 视频理解  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/](https://papernotes.org/ICLR2026/multimodal_vlm/vl-jepa_joint_embedding_predictive_architecture_for_vision-language/)  
 
 ## 一句话总结
 VL-JEPA 把传统 VLM 的自回归 token 生成改成目标文本语义 embedding 的非自回归预测，在同等训练设置下比 token-space VLM 更省参数、更快收敛，并天然支持分类、检索、VQA 与在线视频场景下的选择性解码。

@@ -13,13 +13,17 @@ tags:
   - "人脸识别"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDperturb: Enhancing Variation in Synthetic Face Generation via Angular Perturbations
 
 **会议**: CVPR 2026  
 **arXiv**: [2602.18831](https://arxiv.org/abs/2602.18831)  
 **代码**: [GitHub](https://github.com/fdbtrs/IDiff-Face)（基于 IDiff-Face）  
 **领域**: 图像生成 / 人脸识别  
-**关键词**: 合成人脸, 身份扰动, 角度采样, 扩散模型, 人脸识别
+**关键词**: 合成人脸, 身份扰动, 角度采样, 扩散模型, 人脸识别  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/](https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/)  
 
 ## 一句话总结
 

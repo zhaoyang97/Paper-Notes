@@ -13,6 +13,9 @@ tags:
   - "DIYSink"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Sink or Not to Sink: Visual Information Pathways in Large Vision-Language Models
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: DIYSink 项目页待开源  
 **领域**: 多模态可解释性 / VLM内部机制  
 **关键词**: ViT attention sink, LVLM信息流, 视觉token解释, 动态token选择, DIYSink  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/](https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/)  
 
 ## 一句话总结
 本文发现大视觉语言模型中的 ViT sink token 不是单纯噪声，而是会传播进 LLM、携带粗粒度高层视觉语义，并提出无需训练的 sink-to-the-front 与训练式 DIYSink 框架，让模型按任务需求更好地使用 sink 与 non-sink 视觉信息。

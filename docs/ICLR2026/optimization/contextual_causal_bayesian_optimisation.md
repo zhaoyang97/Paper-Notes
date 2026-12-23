@@ -14,13 +14,17 @@ tags:
   - "后悔界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Causal Bayesian Optimisation
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QW0PchhVaD](https://openreview.net/forum?id=QW0PchhVaD)  
 **代码**: 有（Pyro 实现，论文承诺公开）  
 **领域**: optimization  
-**关键词**: 贝叶斯优化, 因果推断, 上下文优化, 混合策略作用域, 多臂老虎机, 后悔界
+**关键词**: 贝叶斯优化, 因果推断, 上下文优化, 混合策略作用域, 多臂老虎机, 后悔界  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/](https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/)  
 
 ## 一句话总结
 本文提出 CoCa-BO，把"在哪些变量上做干预"（因果作用域选择）和"干预到什么值"（上下文贝叶斯优化）统一进同一个搜索过程，用多臂老虎机在所有"可能最优混合策略作用域"（POMPS）之间挑作用域、用高斯过程在每个作用域内部挑干预值，并给出了首个同时覆盖因果 BO 与上下文 BO 的亚线性后悔界。

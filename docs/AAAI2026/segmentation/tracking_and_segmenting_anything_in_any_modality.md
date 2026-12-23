@@ -13,13 +13,17 @@ tags:
   - "通用模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking and Segmenting Anything in Any Modality
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.19475](https://arxiv.org/abs/2511.19475)  
 **代码**: 有  
 **领域**: 分割 / 视频理解  
-**关键词**: 统一跟踪分割, 任意模态, 混合专家, 多任务学习, 通用模型
+**关键词**: 统一跟踪分割, 任意模态, 混合专家, 多任务学习, 通用模型  
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/](https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/)  
 
 ## 一句话总结
 SATA提出了一个统一的跟踪与分割框架，通过解耦混合专家（DeMoE）机制建模跨模态共享知识和特有信息，并引入任务感知多目标跟踪（TaMOT）管线统一所有任务输出，在18个跟踪和分割benchmark上展现了优越性能。

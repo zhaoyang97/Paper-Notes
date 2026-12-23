@@ -13,6 +13,9 @@ tags:
   - "频域融合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightCtrl: Training-free Controllable Video Relighting
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/GVCLab/LightCtrl](https://github.com/GVCLab/LightCtrl)  
 **领域**: 视频生成 / 可控视频重打光  
 **关键词**: 视频重打光, 光照轨迹控制, 训练无关, 扩散先验, 频域融合  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/](https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/)  
 
 ## 一句话总结
 LightCtrl 把"图像重打光模型逐帧打光 + 视频扩散先验保时序一致"的训练无关范式，扩展成第一个支持**用户自定义光照轨迹**的可控视频重打光方法——靠光图注入（Light Map Injection）和几何感知重打光（Geometry-Aware Relighting）两个模块，让生成视频的光照沿着用户画的轨迹动起来，同时压住源视频原有光照的干扰。

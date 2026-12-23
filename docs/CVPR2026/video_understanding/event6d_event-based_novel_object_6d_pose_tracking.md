@@ -13,13 +13,17 @@ tags:
   - "合成到真实迁移"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event6D: Event-based Novel Object 6D Pose Tracking
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.28045](https://arxiv.org/abs/2603.28045)  
 **代码**: [https://chohoonhee.github.io/Event6D](https://chohoonhee.github.io/Event6D)  
 **领域**: 视频理解  
-**关键词**: 事件相机, 6D位姿追踪, 新目标泛化, 双模态重建, 合成到真实迁移
+**关键词**: 事件相机, 6D位姿追踪, 新目标泛化, 双模态重建, 合成到真实迁移  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/](https://papernotes.org/CVPR2026/video_understanding/event6d_event-based_novel_object_6d_pose_tracking/)  
 
 ## 一句话总结
 

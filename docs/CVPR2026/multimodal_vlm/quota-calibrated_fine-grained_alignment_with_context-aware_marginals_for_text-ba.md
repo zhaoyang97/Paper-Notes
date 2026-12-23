@@ -13,13 +13,17 @@ tags:
   - "即插即用正则"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quota-Calibrated Fine-Grained Alignment with Context-Aware Marginals for Text-based Person Retrieval
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Quota-Calibrated_Fine-Grained_Alignment_with_Context-Aware_Marginals_for_Text-based_Person_Retrieval_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 多模态VLM  
-**关键词**: 文本-行人检索, 细粒度对齐, 最优传输, 边际约束, 即插即用正则
+**关键词**: 文本-行人检索, 细粒度对齐, 最优传输, 边际约束, 即插即用正则  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/](https://papernotes.org/CVPR2026/multimodal_vlm/quota-calibrated_fine-grained_alignment_with_context-aware_marginals_for_text-ba/)  
 
 ## 一句话总结
 针对"文本-行人检索"里词与图像区域的细粒度对齐问题，本文提出无参数、即插即用的训练正则 QC-Align：用一个无参数的上下文感知边际估计器（CAME）给每个词/区域动态分配"匹配配额"，再用配额校准的熵正则最优传输（QCT，配 Sinkhorn 散度防塌缩）在配额约束下求解多对多对应，从而抑制注意力过度集中和误分配；它不需要细粒度标注、不增加推理开销，在三个主流基准上稳定涨点，尤其在小数据与跨域场景下提升更明显。

@@ -13,13 +13,17 @@ tags:
   - "Bellman误差传播"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/partially_equivariant_reinforcement_learning_in_symmetry-breaking_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/partially_equivariant_reinforcement_learning_in_symmetry-breaking_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partially Equivariant Reinforcement Learning in Symmetry-Breaking Environments
 
 **会议**: ICLR 2026  
 **arXiv**: [2512.00915](https://arxiv.org/abs/2512.00915)  
 **代码**: [项目页面](https://pranaboy72.github.io/perl_page/)  
 **领域**: 强化学习/等变性  
-**关键词**: 部分等变性, 对称性破缺, 群不变MDP, 门控策略, Bellman误差传播
+**关键词**: 部分等变性, 对称性破缺, 群不变MDP, 门控策略, Bellman误差传播  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/partially_equivariant_reinforcement_learning_in_symmetry-breaking_environments/](https://papernotes.org/ICLR2026/robotics/partially_equivariant_reinforcement_learning_in_symmetry-breaking_environments/)  
 
 ## 一句话总结
 

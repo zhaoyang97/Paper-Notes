@@ -13,13 +13,17 @@ tags:
   - "层稀疏分配"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerIF: Estimating Layer Quality for Large Language Models using Influence Functions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23811](https://arxiv.org/abs/2505.23811)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 影响函数, 层质量估计, LoRA-MoE, 模型剪枝, 层稀疏分配
+**关键词**: 影响函数, 层质量估计, LoRA-MoE, 模型剪枝, 层稀疏分配  
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/](https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/)  
 
 ## 一句话总结
 LayerIF 提出用影响函数（Influence Functions）逐层量化 LLM 的训练质量，通过聚合各层的正向影响分数得到数据驱动的层重要性估计，并将其应用于 LoRA-MoE 专家分配和层级稀疏剪枝两个下游任务，在 Mistral-7B 和 Gemma-7B 上分别获得 1.61% 和 0.90% 的准确率提升。

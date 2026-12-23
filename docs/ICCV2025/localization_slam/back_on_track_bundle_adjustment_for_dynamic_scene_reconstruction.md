@@ -13,13 +13,17 @@ tags:
   - "Depth Refinement"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back on Track: Bundle Adjustment for Dynamic Scene Reconstruction
 
 **会议**: ICCV 2025  
 **arXiv**: [2504.14516](https://arxiv.org/abs/2504.14516)  
 **代码**: [https://wrchen530.github.io/projects/batrack](https://wrchen530.github.io/projects/batrack)  
 **领域**: 几何匹配与定位  
-**关键词**: Bundle Adjustment, Dynamic Scene, Motion Decoupling, 3D Tracking, Depth Refinement
+**关键词**: Bundle Adjustment, Dynamic Scene, Motion Decoupling, 3D Tracking, Depth Refinement  
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/](https://papernotes.org/ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction/)  
 
 ## 一句话总结
 

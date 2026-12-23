@@ -13,13 +13,17 @@ tags:
   - "协方差白化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streamlined Knowledge Distillation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Streamlined_Knowledge_Distillation_CVPR_2026_paper.html)  
 **代码**: https://github.com/HyunJunSik/StreamLined  
 **领域**: 模型压缩 / 知识蒸馏  
-**关键词**: logit 蒸馏, 方向关系, Gram 矩阵, 马氏距离, 协方差白化
+**关键词**: logit 蒸馏, 方向关系, Gram 矩阵, 马氏距离, 协方差白化  
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/](https://papernotes.org/CVPR2026/model_compression/streamlined_knowledge_distillation/)  
 
 ## 一句话总结
 本文指出近年 logit 蒸馏越堆越复杂（多知识对齐 + 关系建模）反而带来冗余目标和不当损失，提出极简的 SKD——只传两类知识：用 KL 散度传「实例级」语义、用归一化 logit 的 Gram 矩阵传「方向级」关系，并为后者设计一个经 Tikhonov 正则 + Cholesky 分解稳定化的马氏距离损失（可证等价于协方差白化空间里的 L2 范数），在 CIFAR-100/ImageNet/COCO 上不仅超过所有 logit 蒸馏、甚至超过特征蒸馏，训练还最快。

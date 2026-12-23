@@ -14,12 +14,16 @@ tags:
   - "损失分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 理解快速超参迁移的机制
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q7mLKxQ8qk](https://openreview.net/forum?id=Q7mLKxQ8qk)  
 **领域**: 深度学习理论 / 优化动力学  
-**关键词**: 超参迁移, µP, 宽度缩放, 优化轨迹, 损失分解
+**关键词**: 超参迁移, µP, 宽度缩放, 优化轨迹, 损失分解  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/](https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/)  
 
 ## 一句话总结
 本文为「µP 下超参（尤其学习率）能从小模型快速迁移到大模型」这一经验现象建立了一套概念框架：先用收敛速率把「弱迁移 / 快迁移 / 有用迁移」严格区分开，再提出一种沿 EMA 轨迹做线性化的 top-k 损失分解，把最终损失拆成「决定最优超参、随宽度快速稳定的 top-k 分量」和「随宽度持续降低损失、却几乎不影响超参选择的残差分量」，并在合成例子与 LLM 预训练中验证了这一机制。

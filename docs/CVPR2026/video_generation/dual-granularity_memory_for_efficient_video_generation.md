@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Granularity Memory for Efficient Video Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Dual-Granularity_Memory_for_Efficient_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  
 **领域**: 视频生成 / 扩散模型 / 高效架构  
-**关键词**: 线性循环架构, 分块隔离, 注意力 sink, 潜空间记忆, 知识蒸馏
+**关键词**: 线性循环架构, 分块隔离, 注意力 sink, 潜空间记忆, 知识蒸馏  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/](https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/)  
 
 ## 一句话总结
 针对线性循环视频生成器因分块并行导致的"分块隔离"问题，本文在 GSTPN 主干上叠加两套互补记忆——块内的 Context Memory（sink columns + 边界缓冲，仅 +150K 参数）和跨段的 LCaM（潜空间记忆库 + 内容检索 + 交叉注意力），在保持与全注意力相当画质的同时把推理提速 1.54×。

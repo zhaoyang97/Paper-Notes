@@ -13,13 +13,17 @@ tags:
   - "收敛与泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e77QyyRQPz](https://openreview.net/forum?id=e77QyyRQPz)  
 **代码**: https://github.com/shengze-xu/OrderDP  
 **领域**: 模型压缩 / 数据剪枝 / 高效训练  
-**关键词**: 动态数据剪枝, 无偏梯度, 代理损失, 序统计量, 收敛与泛化
+**关键词**: 动态数据剪枝, 无偏梯度, 代理损失, 序统计量, 收敛与泛化  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/](https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/)  
 
 ## 一句话总结
 OrderDP 把动态数据剪枝重写成"每轮先均匀采一个候选池、再取损失最高的 Top-q 样本训练"的简单两阶段流程，并证明它其实是在无偏地最小化一个由序统计量加权构成的代理损失，从而首次给动态剪枝配上收敛与泛化的理论保证，在 CIFAR/ImageNet 上以 40%+ 的训练成本节省做到近乎无损。

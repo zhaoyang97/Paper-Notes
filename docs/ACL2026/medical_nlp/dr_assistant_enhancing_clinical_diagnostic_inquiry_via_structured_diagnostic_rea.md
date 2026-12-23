@@ -13,13 +13,17 @@ tags:
   - "CDSS"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. Assistant: Enhancing Clinical Diagnostic Inquiry via Structured Diagnostic Reasoning Data and Reinforcement Learning
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.13690](https://arxiv.org/abs/2601.13690)  
 **代码**: [GitHub](https://github.com/YGswu/Dr.-Assistant)  
 **领域**: 医学NLP  
-**关键词**: 临床诊断推理, 强化学习, 结构化数据, 问诊引导, CDSS
+**关键词**: 临床诊断推理, 强化学习, 结构化数据, 问诊引导, CDSS  
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/](https://papernotes.org/ACL2026/medical_nlp/dr_assistant_enhancing_clinical_diagnostic_inquiry_via_structured_diagnostic_rea/)  
 
 ## 一句话总结
 

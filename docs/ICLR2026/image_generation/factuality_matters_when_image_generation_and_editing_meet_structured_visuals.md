@@ -12,13 +12,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factuality Matters: When Image Generation and Editing Meet Structured Visuals
 
 **会议**: ICLR2026  
 **arXiv**: [2510.05091](https://arxiv.org/abs/2510.05091)  
 **代码**: [structvisuals.github.io](https://structvisuals.github.io)  
 **领域**: 图像生成  
-**关键词**: structured image generation, image editing, chain-of-thought reasoning, benchmark, diffusion transformer
+**关键词**: structured image generation, image editing, chain-of-thought reasoning, benchmark, diffusion transformer  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/](https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/)  
 
 ## 一句话总结
 首个系统性研究结构化图像（图表、数学公式、示意图等）生成与编辑的工作，构建了130万对代码对齐的训练数据集（含 CoT 推理标注）、统一的 VLM+扩散模型架构以及包含1700+样本的 StructBench 基准评测，揭示了推理能力是当前模型处理结构化视觉内容的关键瓶颈。

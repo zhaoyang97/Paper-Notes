@@ -13,6 +13,9 @@ tags:
   - "评测可复现性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Adversarial ML for LLMs Is Not Making Any Progress
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无（立场论文）  
 **领域**: LLM 安全 / 对抗机器学习 / 评测方法论  
 **关键词**: 对抗ML, LLM安全, 越狱, 提示注入, 评测可复现性  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/](https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/)  
 
 ## 一句话总结
 这是一篇立场论文，作者认为对抗机器学习在 LLM 时代研究的问题相比传统分类器场景"更难定义、更难求解、更难评测"，过去十年在 $\ell_p$ 鲁棒等"玩具问题"上就进展缓慢，如今全面转向 LLM 后很可能再耗一个十年仍无法产出可度量、可复现的安全保证。

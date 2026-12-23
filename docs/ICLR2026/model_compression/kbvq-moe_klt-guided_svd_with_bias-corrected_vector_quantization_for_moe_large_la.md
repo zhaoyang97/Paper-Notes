@@ -13,13 +13,17 @@ tags:
   - "偏差校正"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KBVQ-MoE: KLT-guided SVD with Bias-Corrected Vector Quantization for MoE Large Language Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11184](https://arxiv.org/abs/2602.11184)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: MoE量化, 向量量化, KLT变换, SVD冗余消除, 偏差校正
+**关键词**: MoE量化, 向量量化, KLT变换, SVD冗余消除, 偏差校正  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/](https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/)  
 
 ## 一句话总结
 提出 KBVQ-MoE，首个专为MoE架构设计的向量量化框架，通过KLT引导的SVD消除专家间冗余共享（IDRE），以及偏差校正的输出稳定化（BCOS），在2-bit量化下比现有方法提升10%+准确率。

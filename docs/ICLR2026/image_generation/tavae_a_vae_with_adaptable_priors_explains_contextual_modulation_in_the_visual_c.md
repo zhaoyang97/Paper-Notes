@@ -13,13 +13,17 @@ tags:
   - "概率推断"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAVAE: A VAE with Adaptable Priors Explains Contextual Modulation in the Visual Cortex
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.11956](https://arxiv.org/abs/2602.11956)  
 **代码**: [https://github.com/CSNLWigner/mouse-V1-task-priors](https://github.com/CSNLWigner/mouse-V1-task-priors)  
 **领域**: 计算神经科学 / 视觉皮层建模  
-**关键词**: 变分自编码器, 任务先验, V1, 上下文调制, 概率推断
+**关键词**: 变分自编码器, 任务先验, V1, 上下文调制, 概率推断  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/](https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/)  
 
 ## 一句话总结
 扩展 VAE 形式主义提出 Task-Amortized VAE (TAVAE)，通过在已学表示上灵活学习任务特异性先验来解释视觉皮层 V1 中的上下文调制现象，包括方向辨别任务中训练刺激与测试刺激不匹配时出现的双模态群体响应。

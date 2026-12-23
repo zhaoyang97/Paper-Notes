@@ -13,13 +13,17 @@ tags:
   - "高效推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientViM: Efficient Vision Mamba with Hidden State Mixer based State Space Duality
 
 **会议**: CVPR 2025  
 **arXiv**: [2411.15241](https://arxiv.org/abs/2411.15241)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: Vision Mamba、SSM、轻量模型、隐藏状态混合、高效推理
+**关键词**: Vision Mamba、SSM、轻量模型、隐藏状态混合、高效推理  
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/](https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/)  
 
 ## 一句话总结
 提出EfficientViM，通过将SSD层中的通道混合操作从token空间（$O(LD^2)$）迁移到压缩的隐藏状态空间（$O(ND^2)$，$N \ll L$），实现了比现有Vision Mamba模型快2-4倍的推理速度，同时保持竞争性精度（ImageNet-1K上M3模型77.9%/11952 img/s）。

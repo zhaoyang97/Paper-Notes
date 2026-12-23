@@ -13,13 +13,17 @@ tags:
   - "裁剪代理目标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Group Relative Policy Optimization: Insights into On-Policy and Off-Policy Training
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XXfOf22o3K](https://openreview.net/forum?id=XXfOf22o3K)  
 **代码**: 待确认（基于 TRL 的 GRPO 实现修改）  
 **领域**: 强化学习 / 可验证奖励 RL / LLM 后训练  
-**关键词**: GRPO, 离策略, 可验证奖励, 策略提升下界, 裁剪代理目标
+**关键词**: GRPO, 离策略, 可验证奖励, 策略提升下界, 裁剪代理目标  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/](https://papernotes.org/ICLR2026/reinforcement_learning/revisiting_group_relative_policy_optimization_insights_into_on-policy_and_off-po/)  
 
 ## 一句话总结
 本文把 DeepSeek 的 GRPO 从在策略推广到离策略：用一个旧策略 $\alpha=\pi_{k-v}$ 来白化奖励、估计优势，并证明在策略与离策略目标都给出期望奖励提升的下界，由此导出与离策略 PPO 一致的裁剪代理目标；实验表明离策略 GRPO（每 $v$ 步才更新一次推理服务器）在数学推理任务上与在策略持平甚至更优，同时把 7B 模型的训练吞吐提升约 1.35×。

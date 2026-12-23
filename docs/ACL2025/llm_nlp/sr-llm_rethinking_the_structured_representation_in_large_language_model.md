@@ -13,13 +13,17 @@ tags:
   - "微调"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR-LLM: Rethinking the Structured Representation in Large Language Model
 
 **会议**: ACL 2025  
 **arXiv**: [2502.14352](https://arxiv.org/abs/2502.14352)  
 **代码**: 无  
 **领域**: NLP / 结构化表示  
-**关键词**: 抽象语义表示, 结构化信息, LLM增强, 自然语言描述, 微调
+**关键词**: 抽象语义表示, 结构化信息, LLM增强, 自然语言描述, 微调  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/](https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/)  
 
 ## 一句话总结
 

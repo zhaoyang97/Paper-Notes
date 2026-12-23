@@ -13,13 +13,17 @@ tags:
   - "稀疏路由"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Routing: 校准 MoE Transformer 的可扩展贝叶斯框架
 
 **会议**: ICML 2026  
 **arXiv**: [2603.09453](https://arxiv.org/abs/2603.09453)  
 **代码**: 待确认  
 **领域**: 模型压缩 / LLM 效率 / AI 安全  
-**关键词**: 混合专家网络, 贝叶斯推断, 校准, 不确定性量化, 稀疏路由
+**关键词**: 混合专家网络, 贝叶斯推断, 校准, 不确定性量化, 稀疏路由  
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/](https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/)  
 
 ## 一句话总结
 提出变分路由框架 VMoER——通过对 MoE 层的路由决策进行变分推断而非权重推断，实现高效贝叶斯不确定性建模，在保持 <1% FLOPs 额外开销的同时将校准误差降低 94%、路由稳定性提升 38%。

@@ -13,13 +13,17 @@ tags:
   - "动态架构"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning
 
 **会议**: ICML 2025  
 **arXiv**: [2506.11672](https://arxiv.org/abs/2506.11672)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 持续学习, LoRA专家混合, 课程学习, 多模态指令调优, 动态架构
+**关键词**: 持续学习, LoRA专家混合, 课程学习, 多模态指令调优, 动态架构  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/](https://papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/)  
 
 ## 一句话总结
 本文提出 D-MoLE 方法，通过动态层级 LoRA 专家分配器和基于梯度的跨模态持续课程策略，在参数预算约束下自动演化 MLLM 架构以持续适配新任务，相比最优基线平均提升 15%。

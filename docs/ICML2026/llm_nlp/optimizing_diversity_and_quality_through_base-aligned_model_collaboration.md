@@ -13,13 +13,17 @@ tags:
   - "开放式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Diversity and Quality through Base-Aligned Model Collaboration
 
 **会议**: ICML 2026  
 **arXiv**: [2511.05650](https://arxiv.org/abs/2511.05650)  
 **代码**: 有 (项目主页 + 仓库已开源)  
 **领域**: LLM / NLP  
-**关键词**: 多样性-质量权衡, 推理时协同, token级路由, 对齐, 开放式生成
+**关键词**: 多样性-质量权衡, 推理时协同, token级路由, 对齐, 开放式生成  
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/](https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/)  
 
 ## 一句话总结
 作者提出 BACO，一种推理时 token 级路由框架：让"未对齐的 base 模型"和"对齐后的 instruct 模型"在同一次解码里逐 token 切换，用 logit 不确定度与内容词信号决定该信谁，从而在不再训练、不多次采样的前提下同时拿到 base 的多样性与 aligned 的质量，best router 相对最强 baseline 取得 21.3% 的多样性-质量联合提升。

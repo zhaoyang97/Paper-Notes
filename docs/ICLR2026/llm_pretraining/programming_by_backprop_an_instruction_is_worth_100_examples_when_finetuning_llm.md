@@ -13,13 +13,17 @@ tags:
   - "数据安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Programming by Backprop: An Instruction is Worth 100 Examples when Finetuning LLMs
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1OWj26FCo](https://openreview.net/forum?id=y1OWj26FCo)  
 **代码**: https://github.com/jonathan-cook235/Programming-by-Backprop  
 **领域**: LLM训练 / 持续预训练 / 隐式学习  
-**关键词**: 声明式知识, 过程式知识, 训练课程, 样本效率, 数据安全
+**关键词**: 声明式知识, 过程式知识, 训练课程, 样本效率, 数据安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/](https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/)  
 
 ## 一句话总结
 论文提出 Programming by Backprop（PBB）——一套两阶段训练课程，让 LLM 仅凭训练数据里的"声明式指令"（如一段 Python 源码或一组语法规则）就把对应的可执行行为"编译"进权重，无需提供执行示例；实验证明一条指令最多能顶 100 条执行样例，且这一现象对数据治理与安全有直接含义。

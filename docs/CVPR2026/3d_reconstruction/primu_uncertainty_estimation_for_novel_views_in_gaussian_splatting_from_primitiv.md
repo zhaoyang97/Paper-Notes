@@ -13,13 +13,17 @@ tags:
   - "后处理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRIMU: Uncertainty Estimation for Novel Views in Gaussian Splatting from Primitive-Based Representations of Error and Coverage
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gottwald_PRIMU_Uncertainty_Estimation_for_Novel_Views_in_Gaussian_Splatting_from_CVPR_2026_paper.html)  
 **代码**: https://osvia.org/PRIMU  
 **领域**: 重建与渲染  
-**关键词**: 高斯泼溅, 不确定性估计, 新视角合成, 主动视角选择, 后处理
+**关键词**: 高斯泼溅, 不确定性估计, 新视角合成, 主动视角选择, 后处理  
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/](https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/)  
 
 ## 一句话总结
 PRIMU 是一套针对高斯泼溅（Gaussian Splatting, GS）的**后处理**不确定性估计框架：它把训练视角下的渲染误差、覆盖度、视场统计反投影到每个高斯基元上，构造一组可被任意新视角渲染出来的"不确定性特征图"，再用单张留出视角训练的梯度提升回归直接预测逐像素误差，在 RGB 和深度不确定性估计上都刷新 SOTA，并能直接拿覆盖度特征图去做主动视角选择。

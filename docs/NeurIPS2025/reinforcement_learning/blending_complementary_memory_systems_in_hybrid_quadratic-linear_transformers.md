@@ -14,13 +14,17 @@ tags:
   - "complementary learning systems"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blending Complementary Memory Systems in Hybrid Quadratic-Linear Transformers
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00744](https://arxiv.org/abs/2506.00744)  
 **代码**: [https://github.com/kazuki-irie/hybrid-memory](https://github.com/kazuki-irie/hybrid-memory)  
 **领域**: Transformer 架构 / 混合模型 / 序列建模  
-**关键词**: hybrid memory, softmax attention, fast weight programming, DeltaNet, linear transformer, complementary learning systems
+**关键词**: hybrid memory, softmax attention, fast weight programming, DeltaNet, linear transformer, complementary learning systems  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/](https://papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/)  
 
 ## 一句话总结
 提出混合二次-线性 Transformer（HQLT），将 KV-memory（softmax attention，精确检索但二次复杂度）与 FW-memory（DeltaNet/线性 attention，线性复杂度但检索粗糙）融合为互补记忆系统，比较三种混合策略（延迟流式/延迟分块/同步），在 340M 和 1.3B 参数规模的语言建模、检索、算法推理和 RL 任务上验证同步混合最优。

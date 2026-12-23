@@ -13,13 +13,17 @@ tags:
   - "无标签推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESTRAIN: From Spurious Votes to Signals — Self-Training RL with Self-Penalization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=87ySF7viys](https://openreview.net/forum?id=87ySF7viys)  
 **代码**: 待确认  
 **领域**: LLM推理 / 无监督强化学习  
-**关键词**: 自驱动RL, 自惩罚, 伪标签加权, GRPO, 无标签推理
+**关键词**: 自驱动RL, 自惩罚, 伪标签加权, GRPO, 无标签推理  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/](https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/)  
 
 ## 一句话总结
 RESTRAIN 把"没有金标签"这件坏事变成训练信号：在 GRPO 上叠加伪标签加权、负 rollout 惩罚、prompt 级加权三层自惩罚机制，让模型不再盲信多数投票，从而在无标签数据上把 Qwen3-4B 的平均 Pass@1 推到 51.0%，几乎追平用金标签训练的 GRPO 上界（51.4%）。

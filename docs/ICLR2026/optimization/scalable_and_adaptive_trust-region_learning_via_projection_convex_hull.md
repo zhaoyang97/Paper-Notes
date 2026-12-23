@@ -13,13 +13,17 @@ tags:
   - "约束学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable and Adaptive Trust-Region Learning via Projection Convex Hull
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Kjcs0xJxdg](https://openreview.net/forum?id=Kjcs0xJxdg)  
 **代码**: 有（论文称已开源）  
 **领域**: 优化 / 可信区域学习  
-**关键词**: 凸包学习、信赖域、混合整数优化、超平面预算、约束学习
+**关键词**: 凸包学习、信赖域、混合整数优化、超平面预算、约束学习  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/](https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/)  
 
 ## 一句话总结
 这篇论文提出 Projection Convex Hull（PCH），把难解的凸包信赖域学习 MINLP 转成带权重投影的可微代理优化，迭代学习少量支撑超平面，从而在高维数据中得到既紧、又可解释、还能直接嵌入下游优化模型的多面体信赖域。

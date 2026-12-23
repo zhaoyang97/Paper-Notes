@@ -12,13 +12,17 @@ tags:
   - "KKT 分析"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Cap-and-Trade: Efficiency Incentives for Accessibility and Sustainability
 
 **会议**: ICML 2026  
 **arXiv**: [2601.19886](https://arxiv.org/abs/2601.19886)  
 **代码**: 无（立场+理论分析论文）  
 **领域**: AI 治理 / 经济学 / 可持续性  
-**关键词**: 排放交易, FLOP 配额, AI 可及性, 能耗激励, KKT 分析
+**关键词**: 排放交易, FLOP 配额, AI 可及性, 能耗激励, KKT 分析  
+**网页版**: [https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/](https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/)  
 
 ## 一句话总结
 作者借鉴碳排放 cap-and-trade，提出针对 AI 推理 FLOP 的配额-交易市场（AI Allowance），用 KKT 条件证明其能在合理参数下严格减少各公司 FLOP 使用，从而同时缓解大模型时代的能耗与小公司被挤出市场两大问题。

@@ -14,6 +14,9 @@ tags:
   - "Offline RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goal Reaching with Eikonal-Constrained Hierarchical Quasimetric Reinforcement Learning
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认（camera-ready 承诺开源）  
 **领域**: 强化学习 / 目标条件 RL  
 **关键词**: Goal-Conditioned RL, Quasimetric RL, Eikonal PDE, PINN, Hierarchical RL, Offline RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/](https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/)  
 
 ## 一句话总结
 把 Quasimetric RL 的离散逐转移局部约束改写成连续时间的 Eikonal 偏微分方程约束（梯度范数为 1），让价值学习变得"无需轨迹、只需采样状态和目标"，再套一层分层结构缓解复杂动力学下的失效，在 OGbench 导航任务上拿到 SOTA。

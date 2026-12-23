@@ -13,6 +13,9 @@ tags:
   - "几何-强度联合压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Latency Neural LiDAR Compression with 2D Context Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/rrui-song/RangeCM](https://github.com/rrui-song/RangeCM)  
 **领域**: 自动驾驶 / LiDAR 点云压缩  
 **关键词**: LiDAR 点云压缩, 2D 上下文模型, range image, 时序-跨模态上下文, 几何-强度联合压缩  
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/](https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/)  
 
 ## 一句话总结
 RangeCM 把 LiDAR 点云压缩从昂贵的 3D 上下文（voxel/octree）整体搬到 2D range image 域，用 CNN 在 2D 上同时聚合空间、时序、相机三种上下文，并用一个混合上下文统一预测几何与强度，在 BD-Rate 比 SOTA 还好的同时把编解码延迟压到约 0.1 秒、强度压缩比基线快 100 倍以上。

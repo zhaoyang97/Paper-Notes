@@ -13,13 +13,17 @@ tags:
   - "low-power inference"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking SNN Online Training and Deployment: Gradient-Coherent Learning via Hybrid-Driven LIF Model
 
 **会议**: CVPR 2026  
 **arXiv**: [2410.07547](https://arxiv.org/abs/2410.07547)  
 **代码**: [GitHub](https://github.com/hzc1208/HD_LIF)  
 **领域**: 脉冲神经网络 / 模型压缩  
-**关键词**: SNN, online training, LIF model, gradient separability, low-power inference
+**关键词**: SNN, online training, LIF model, gradient separability, low-power inference  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/](https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/)  
 
 ## 一句话总结
 

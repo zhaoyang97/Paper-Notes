@@ -14,13 +14,17 @@ tags:
   - "多角色框架"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Wings of Imagination: Conflicting Script-based Multi-role Framework for Humor Caption Generation
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06423](https://arxiv.org/abs/2602.06423)  
 **代码**: 无  
 **领域**: 信息检索  
-**关键词**: 幽默生成, GTVH理论, 脚本对立, 想象树, LLM协作, 多角色框架
+**关键词**: 幽默生成, GTVH理论, 脚本对立, 想象树, LLM协作, 多角色框架  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/](https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/)  
 
 ## 一句话总结
 

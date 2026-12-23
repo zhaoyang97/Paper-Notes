@@ -13,13 +13,17 @@ tags:
   - "对抗平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Static-World: Lifelong Learning for All-in-One Medical Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_Beyond_the_Static-World_Lifelong_Learning_for_All-in-One_Medical_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 医学图像  
-**关键词**: 全能医学图像复原, 终身学习, 灾难性遗忘, 模态解耦, 对抗平衡
+**关键词**: 全能医学图像复原, 终身学习, 灾难性遗忘, 模态解耦, 对抗平衡  
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/](https://papernotes.org/CVPR2026/medical_imaging/beyond_the_static-world_lifelong_learning_for_all-in-one_medical_image_restorati/)  
 
 ## 一句话总结
 针对全能医学图像复原（MRI 超分 / CT 去噪 / PET 合成共享一个模型）在真实临床数据流里同时遭遇的"模态冲突"和"灾难性遗忘"，本文提出 ROME 框架，先用对抗平衡把不同模态映射到统一的模态无关流形（MIDAB），再在这个流形上做自适应特征级插值来巩固旧知识（AFC），把序列训练后的平均退化压低 10% 以上。

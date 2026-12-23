@@ -13,13 +13,17 @@ tags:
   - "时序建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMap: Distilling Future Priors for Ahead-Aware Online HD Map Construction
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AMap_Distilling_Future_Priors_for_Ahead-Aware_Online_HD_Map_Construction_CVPR_2026_paper.html)  
 **代码**: [项目页](https://buaa-rickyli.github.io/AMap/)  
 **领域**: 自动驾驶 / 在线高精地图 / 知识蒸馏  
-**关键词**: 在线高精地图, 前向感知, 未来先验蒸馏, BEV 蒸馏, 时序建模
+**关键词**: 在线高精地图, 前向感知, 未来先验蒸馏, BEV 蒸馏, 时序建模  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/](https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/)  
 
 ## 一句话总结
 AMap 指出现有时序高精地图方法「只增强已驶过的后方、对关键的前方道路几乎无改善」这一安全隐患，提出「从未来蒸馏」范式——用能看到未来帧的教师隐式地把前向先验灌进只看当前帧的轻量学生，在零推理开销下显著提升前向（A-mAP）建图精度。

@@ -14,6 +14,9 @@ tags:
   - "单连通"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guaranteed Simply Connected Mesh Reconstruction from an Unorganized Point Cloud
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 重建与渲染  
 **关键词**: 表面重建, 点云, 缠绕数场, Helmholtz-Hodge 分解, 拓扑控制, 单连通  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/](https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/)  
 
 ## 一句话总结
 从带噪点云重建闭合三角网格，并通过 Helmholtz-Hodge 分解从代数上**保证**重建曲面单连通（同胚于二维球面），填补了既有方法无法做拓扑控制的空白。

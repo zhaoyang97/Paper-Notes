@@ -13,6 +13,9 @@ tags:
   - "GRPO"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code Aesthetics with Agentic Reward Feedback
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 代码智能  
 **关键词**: 代码审美、网页生成、可视化代码、智能体奖励、GRPO  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/](https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/)  
 
 ## 一句话总结
 本文把网页设计和图表生成这类“结果好不好看也很重要”的编程任务定义为代码审美问题，构建 AesCode-358K 数据集、OpenDesign 评测集和由执行/静态审美/交互审美三类智能体组成的奖励反馈，再用 GRPO-AR 训练出小规模 AesCoder，使 4B 模型在 OpenDesign 上超过 GPT-4o、GPT-4.1 以及多种大规模开源代码模型。

@@ -13,13 +13,17 @@ tags:
   - "潜空间编辑"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-LATTE: Latent Space 3D Editing from Textual Instructions
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Parelli_3D-LATTE_Latent_Space_3D_Editing_from_Textual_Instructions_CVPR_2026_paper.html)  
 **代码**: 项目页 https://mparelli.github.io/3d-latte （未确认开源代码）  
 **领域**: 3D生成与编辑  
-**关键词**: 指令式3D编辑、3D扩散模型、注意力注入、3D高斯泼溅、潜空间编辑
+**关键词**: 指令式3D编辑、3D扩散模型、注意力注入、3D高斯泼溅、潜空间编辑  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/](https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/)  
 
 ## 一句话总结
 3D-LATTE 把指令式 3D 编辑直接搬进一个**原生 3D 扩散模型（DiffSplat）的潜空间**里做：通过反演源物体得到噪声、再用编辑提示去噪，过程中**注入源物体的 3D 自/交叉注意力图**来锁住几何与结构，配合几何正则、频率退火和迭代细化，在保持多视角一致的前提下实现了大幅度且精准的几何+外观编辑，定量、GPTEval3D 和用户研究全面超过此前 SOTA。

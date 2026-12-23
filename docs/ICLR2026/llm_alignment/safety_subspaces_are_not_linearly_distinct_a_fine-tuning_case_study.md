@@ -13,13 +13,17 @@ tags:
   - "权重空间"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.14185](https://arxiv.org/abs/2505.14185)  
 **代码**: [GitHub](https://github.com/CERT-Lab/safety-subspaces)  
 **领域**: LLM安全 / 对齐  
-**关键词**: 安全对齐, 子空间, 微调攻击, 线性可分性, 权重空间
+**关键词**: 安全对齐, 子空间, 微调攻击, 线性可分性, 权重空间  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/](https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/)  
 
 ## 一句话总结
 

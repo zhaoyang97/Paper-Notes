@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Joint Learning Approach to Hardware Caching and Prefetching
 
 **会议**: NeurIPS 2025 (ML for Systems Workshop)  
 **arXiv**: [2510.10862](https://arxiv.org/abs/2510.10862)  
 **代码**: 无  
 **领域**: 系统学习 / 硬件缓存  
-**关键词**: 缓存替换, 预取, 联合学习, 共享表征, 对比学习
+**关键词**: 缓存替换, 预取, 联合学习, 共享表征, 对比学习  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/](https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/)  
 
 ## 一句话总结
 

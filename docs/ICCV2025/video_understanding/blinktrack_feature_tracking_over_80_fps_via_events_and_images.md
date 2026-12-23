@@ -13,13 +13,17 @@ tags:
   - "高帧率跟踪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/)  
+📖 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlinkTrack: Feature Tracking over 80 FPS via Events and Images
 
 **会议**: ICCV 2025  
 **arXiv**: [2409.17981](https://arxiv.org/abs/2409.17981)  
 **代码**: [GitHub](https://github.com/ColieShen/BlinkTrack)  
 **领域**: 视频理解  
-**关键词**: 事件相机, 特征跟踪, 卡尔曼滤波, 多模态融合, 高帧率跟踪
+**关键词**: 事件相机, 特征跟踪, 卡尔曼滤波, 多模态融合, 高帧率跟踪  
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/](https://papernotes.org/ICCV2025/video_understanding/blinktrack_feature_tracking_over_80_fps_via_events_and_images/)  
 
 ## 一句话总结
 

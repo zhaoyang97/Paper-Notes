@@ -13,13 +13,17 @@ tags:
   - "Goldilocks 效应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function Words as Statistical Cues for Language Learning
 
 **会议**: ACL 2026  
 **arXiv**: [2601.21191](https://arxiv.org/abs/2601.21191)  
 **代码**: <https://github.com/picol-georgetown/function_word>  
 **领域**: 语言学 / 认知 / 计算语言习得  
-**关键词**: 功能词、统计学习、反事实语言、BLiMP、Goldilocks 效应
+**关键词**: 功能词、统计学习、反事实语言、BLiMP、Goldilocks 效应  
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/](https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/)  
 
 ## 一句话总结
 作者一边用 186 种语言的 Universal Dependencies 语料证明"功能词高频 + 句法可预测 + 短语边界对齐"这三条分布性质是跨语种普适的，另一边在英语上构造 7 个反事实变体训练 GPT-2 small，证明 transformer 学习者只有在三条性质同时满足时学得最好，并发现一个 Goldilocks 效应——功能词必须既够高频又够多样才能既可靠又有区分度。

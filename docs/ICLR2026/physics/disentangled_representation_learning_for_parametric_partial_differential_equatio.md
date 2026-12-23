@@ -13,13 +13,17 @@ tags:
   - "逆问题"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Representation Learning for Parametric Partial Differential Equations
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xaTJAxZTvV](https://openreview.net/forum?id=xaTJAxZTvV)  
 **代码**: https://github.com/ningliu-iga/DisentangO  
 **领域**: 科学机器学习 / 神经算子 / 偏微分方程  
-**关键词**: 神经算子, 解耦表示, 超网络, 变分自编码器, 逆问题
+**关键词**: 神经算子, 解耦表示, 超网络, 变分自编码器, 逆问题  
+**网页版**: [https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/](https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/)  
 
 ## 一句话总结
 DisentangO 提出一种"变分超神经算子"架构，把多个物理系统的神经算子参数当作信号，用 VAE 从这些黑盒参数里解耦出可辨识的潜在物理因子，从而在同一个模型里**同时**完成前向 PDE 求解（预测解场）和逆向物理发现（还原驱动系统的隐藏参数），并给出了组件级可辨识性的理论保证。

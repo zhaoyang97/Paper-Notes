@@ -13,6 +13,9 @@ tags:
   - "阈值校准"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?
 
 **会议**: ACL2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [项目主页 bad-scientist.github.io](https://bad-scientist.github.io)  
 **领域**: LLM 评估 / AI 安全  
 **关键词**: LLM 评审、论文造假、科研诚信、agent 对抗、阈值校准  
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/](https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/)  
 
 ## 一句话总结
 作者搭了一个"坏科学家" pipeline：让一个不做任何真实验的生成 agent 用五种"表演式造假"策略写出看似严谨实则站不住的论文，再喂给由 o3 / o4-mini / GPT-4.1 组成的多模型评审 agent，结果造假论文的接收率最高冲到 **82%**，而且评审常常一边在评语里点出诚信问题、一边照样打出接收分（concern-acceptance conflict），现有缓解手段几乎只比随机猜强一点。

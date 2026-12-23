@@ -13,13 +13,17 @@ tags:
   - "Z3求解器"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FregeLogic at SemEval 2026 Task 11: A Hybrid Neuro-Symbolic Architecture for Content-Robust Syllogistic Validity Prediction
 
 **会议**: ACL 2026  
 **arXiv**: [2604.18328](https://arxiv.org/abs/2604.18328)  
 **代码**: 无  
 **领域**: LLM Agent / 神经符号推理  
-**关键词**: 三段论推理, 内容效应, 神经符号, LLM集成, Z3求解器
+**关键词**: 三段论推理, 内容效应, 神经符号, LLM集成, Z3求解器  
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/](https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/)  
 
 ## 一句话总结
 

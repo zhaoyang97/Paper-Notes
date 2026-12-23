@@ -13,13 +13,17 @@ tags:
   - "训练数据偏置"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Matthew Effect of AI Programming Assistants: A Hidden Bias in Software Evolution
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QjkJdcbSDe](https://openreview.net/forum?id=QjkJdcbSDe)  
 **代码**: 无  
 **领域**: 代码智能 / 实证研究 / AI 编程助手  
-**关键词**: 马太效应, AI 编程助手, 语言流行度, 框架选择, 训练数据偏置
+**关键词**: 马太效应, AI 编程助手, 语言流行度, 框架选择, 训练数据偏置  
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/](https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/)  
 
 ## 一句话总结
 这篇论文用 13 万+ 次代码生成请求 + 数百个全栈框架任务做了一次大规模实证检验，量化出 AI 编程助手对主流语言/框架的成功率显著高于小众技术，揭示了一个与「马太效应」一致的反馈循环——数据丰富的生态获得更好的 AI 支持，从而进一步强化其统治地位。

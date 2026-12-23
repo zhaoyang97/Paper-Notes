@@ -13,13 +13,17 @@ tags:
   - "区域自适应"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-guided Perturbation for Image Super-Resolution Diffusion Model
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.18512](https://arxiv.org/abs/2503.18512)  
 **代码**: [https://github.com/LabShuHangGU/UPSR](https://github.com/LabShuHangGU/UPSR)  
 **领域**: 图像生成  
-**关键词**: 图像超分辨率, 扩散模型, 不确定性估计, 各向异性噪声, 区域自适应
+**关键词**: 图像超分辨率, 扩散模型, 不确定性估计, 各向异性噪声, 区域自适应  
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/)  
 
 ## 一句话总结
 发现 LR 图像不同区域（平坦区域 vs 边缘纹理区域）对应扩散过程的不同时间步，提出不确定性引导的噪声加权（UNW）策略，对平坦区域施加更少噪声以保留更多 LR 信息，在更小模型和更少训练开销下达到超分 SOTA。

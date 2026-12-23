@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs
 
 **会议**: ICML2026  
 **arXiv**: [2602.09574](https://arxiv.org/abs/2602.09574)  
 **代码**: https://github.com/Sora-Miyamoto/bg-mcts  
 **领域**: LLM推理 / 测试时扩展 / 树搜索解码  
-**关键词**: 测试时扩展, 树搜索, MCTS, 固定 token 预算, 推理效率
+**关键词**: 测试时扩展, 树搜索, MCTS, 固定 token 预算, 推理效率  
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/](https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/)  
 
 ## 一句话总结
 针对部署时"每条 query 给定固定 token 预算"的现实约束，本文提出 Budget-Guided MCTS（BG-MCTS），用"预算充足比 ρ"作为统一调度信号，让树搜索从早期广撒网、随预算耗尽逐渐转向深挖与补全答案，在数学/物理推理基准上稳定超过对预算"无感知"的树搜索基线。

@@ -14,13 +14,17 @@ tags:
   - "偏见放大"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wring Out the Bias: A Rotation-Based Alternative to Projection Debiasing
 
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 无（缓存未提供）  
 **领域**: 安全  
-**关键词**: VLM 去偏, CLIP, 投影去偏, 旋转去偏, whac-a-mole, 偏见放大
+**关键词**: VLM 去偏, CLIP, 投影去偏, 旋转去偏, whac-a-mole, 偏见放大  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/](https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/)  
 
 ## 一句话总结
 针对 CLIP 等视觉语言模型常用的"投影去偏"会把偏见从一个概念偷偷搬到另一个未考虑概念上（whac-a-mole 困境），本文从线性代数上证明投影**必然**放大正交子空间的偏见，并提出用"在相关子空间内旋转嵌入"替代"删除子空间"的 WRING 方法，在消除目标概念偏见的同时几乎不放大未考虑概念的偏见。

@@ -13,13 +13,17 @@ tags:
   - "卡方零分布"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Scalable and Valid Conditional Independence Testing with Spectral Representations
 
 **会议**: ICML2026  
 **arXiv**: [2512.19510](https://arxiv.org/abs/2512.19510)  
 **代码**: [github.com/alekfrohlich/SCIT](https://github.com/alekfrohlich/SCIT)  
 **领域**: 因果推断 / 条件独立检验 / 表示学习  
-**关键词**: 条件独立检验, 偏协方差算子, 谱表示学习, 对比学习, 卡方零分布
+**关键词**: 条件独立检验, 偏协方差算子, 谱表示学习, 对比学习, 卡方零分布  
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/](https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/)  
 
 ## 一句话总结
 SpectralCIT 把核方法里刻画条件独立的「偏协方差算子」用神经网络学到的低维谱特征来近似，再用一个形如 HSIC 的简单统计量做条件独立检验——它用一个双层对比算法学出算子的领先奇异特征，证明零假设下统计量渐近服从卡方分布、备择假设下有功效保证，从而把核方法的理论扎实性和现代表示学习的可扩展性接上。

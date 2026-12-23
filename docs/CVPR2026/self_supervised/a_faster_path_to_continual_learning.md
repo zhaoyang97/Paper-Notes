@@ -13,12 +13,16 @@ tags:
   - "自适应触发"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Faster Path to Continual Learning
 
 **会议**: CVPR 2026  
 **代码**: 暂未公开（基于 PILOT / C-Flat 仓库实现）  
 **领域**: 持续学习 / 优化器 / 平坦极小值  
-**关键词**: 持续学习, C-Flat, Sharpness-Aware Minimization, 方向不变梯度, 自适应触发
+**关键词**: 持续学习, C-Flat, Sharpness-Aware Minimization, 方向不变梯度, 自适应触发  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/](https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/)  
 
 ## 一句话总结
 针对持续学习优化器 C-Flat 每步要多算三次梯度、训练太慢的问题，本文发现一阶平坦度梯度里存在「方向不变」的分量，于是把它缓存下来在后续若干步里复用、跳过冗余的扰动梯度计算，再配上一个随任务推进逐渐放大跳步间隔的线性调度器和一个基于梯度统计量的自适应触发开关，让 C-Flat Turbo 在精度持平甚至略升的同时比 C-Flat 快 1.0×~1.25×（吞吐从约 27% 拉回到约 60%）。

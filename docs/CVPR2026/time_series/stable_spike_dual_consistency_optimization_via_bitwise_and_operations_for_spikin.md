@@ -15,13 +15,17 @@ tags:
   - "低延迟推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Spike: Dual Consistency Optimization via Bitwise AND Operations for Spiking Neural Networks
 
 **会议**: CVPR2026  
 **arXiv**: [2603.11676](https://arxiv.org/abs/2603.11676)  
 **代码**: 待确认  
 **领域**: 时间序列  
-**关键词**: 脉冲神经网络, 时间步一致性, 位运算AND, 稳定脉冲骨架, 振幅感知噪声, 神经形态识别, 低延迟推理
+**关键词**: 脉冲神经网络, 时间步一致性, 位运算AND, 稳定脉冲骨架, 振幅感知噪声, 神经形态识别, 低延迟推理  
+**网页版**: [https://papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/](https://papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "S2ST 数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSS: Unified Expressive Speech-to-Speech Translation with Your Voice
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5o0ZvYzh6B](https://openreview.net/forum?id=5o0ZvYzh6B)  
 **代码**: 无（仅有 Demo 页 https://cmots.github.io/uniss-demo/）  
 **领域**: 语音翻译 / 语音生成  
-**关键词**: 语音到语音翻译, 表现力保留, 跨模态思维链, 统一语言模型, S2ST 数据集
+**关键词**: 语音到语音翻译, 表现力保留, 跨模态思维链, 统一语言模型, S2ST 数据集  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/](https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/)  
 
 ## 一句话总结
 UniSS 把语音离散成「说话人 / 语言内容 / 语义」三类 token 直接塞进预训练文本 LLM（Qwen2.5-1.5B），用一个单阶段自回归模型、加上「听-译-说」跨模态思维链提示，把 LLM 现成的文本翻译能力迁移到语音上，做到既翻得准、又保住原说话人的音色、情感和时长——并顺手放出了 44.8k 小时的中英表现力 S2ST 数据集 UniST。

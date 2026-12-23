@@ -13,13 +13,17 @@ tags:
   - "训练感知"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language models recognize dropout and Gaussian noise applied to their activations
 
 **会议**: ICLR 2027  
 **arXiv**: [2604.17465](https://arxiv.org/abs/2604.17465)  
 **OpenReview**: [https://openreview.net/forum?id=uiDb5HXVfi](https://openreview.net/forum?id=uiDb5HXVfi)  
 **领域**: 可解释性  
-**关键词**: 内省感知, 激活扰动, Dropout, 高斯噪声, 训练感知
+**关键词**: 内省感知, 激活扰动, Dropout, 高斯噪声, 训练感知  
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/](https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/)  
 
 ## 一句话总结
 本文通过无语义的激活扰动（Dropout 与加性高斯噪声）与四级二选一探测范式，证明 8B–36B 开源大语言模型不仅能高准确率定位和检测激活扰动，部分模型（Qwen3-32B、Qwen3.8-27B）还能零样本区分两种扰动，且多数模型可通过少样本上下文学习学会区分，从而揭示出一种不依赖提示文本的潜在「训练感知」信号。

@@ -13,13 +13,17 @@ tags:
   - "长上下文效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Technical Debt in In-Context Learning: Diminishing Efficiency in Long Context
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04580](https://arxiv.org/abs/2502.04580)  
 **代码**: [GitHub](https://github.com/tjoo512/technical-debt-in-icl)  
 **领域**: ICL理论 / 学习理论  
-**关键词**: 上下文学习, 样本复杂度, 贝叶斯最优, 技术债务, 长上下文效率
+**关键词**: 上下文学习, 样本复杂度, 贝叶斯最优, 技术债务, 长上下文效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/](https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/)  
 
 ## 一句话总结
 借鉴优化软件基准方法论，用性能比率精确量化ICL相对贝叶斯最优估计器的样本效率，发现存在"二分法"——少射下(≤15个演示)效率接近最优(仅多10%)而多射下(>40个演示)急剧恶化(多45%)，信息论分析证明这源于不可消除的非递减过剩风险，是ICL机制的内在限制。

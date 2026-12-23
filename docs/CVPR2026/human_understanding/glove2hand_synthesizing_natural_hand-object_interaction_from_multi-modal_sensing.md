@@ -13,13 +13,17 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glove2Hand: Synthesizing Natural Hand-Object Interaction from Multi-Modal Sensing Gloves
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.20850](https://arxiv.org/abs/2603.20850)  
 **代码**: [https://mlzxy.github.io/glove2hand](https://mlzxy.github.io/glove2hand)  
 **领域**: 人体理解  
-**关键词**: 手物交互、传感手套、视频翻译、3D高斯手模型、扩散模型
+**关键词**: 手物交互、传感手套、视频翻译、3D高斯手模型、扩散模型  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/](https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/)  
 
 ## 一句话总结
 提出 Glove2Hand 框架，将佩戴传感手套的第一人称视频翻译为逼真的裸手视频，同时保留触觉和 IMU 信号，并构建了首个多模态手物交互数据集 HandSense，显著提升下游裸手接触估计和遮挡手部追踪性能。

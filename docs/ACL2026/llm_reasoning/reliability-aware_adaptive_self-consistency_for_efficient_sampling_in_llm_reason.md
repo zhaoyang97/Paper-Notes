@@ -13,13 +13,17 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliability-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning
 
 **会议**: ACL2026  
 **arXiv**: [2601.02970](https://arxiv.org/abs/2601.02970)  
 **代码**: 未公开  
 **领域**: LLM推理  
-**关键词**: 自一致性、推理采样、置信度估计、自适应停止、推理效率
+**关键词**: 自一致性、推理采样、置信度估计、自适应停止、推理效率  
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/](https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/)  
 
 ## 一句话总结
 ReASC 将 adaptive self-consistency 从“数答案票数”改成“判断可靠证据是否足够”，用响应置信度加权 Beta 累积，在 GSM8K、MATH500、Omni-Math 和 GPQA-Diamond 上以接近原准确率显著降低多样本推理成本。

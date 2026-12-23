@@ -12,13 +12,17 @@ tags:
   - "注意力机制"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models
 
 **会议**: ICLR 2026  
 **arXiv**: [2510.17196](https://arxiv.org/abs/2510.17196)  
 **代码**: [https://github.com/jacky-leng/length-generalizable-sparse-attention](https://github.com/jacky-leng/length-generalizable-sparse-attention)  
 **领域**: LLM效率  
-**关键词**: 长上下文, 稀疏注意力, 长度泛化, Chunk-based Attention, Hierarchical Sparse Attention
+**关键词**: 长上下文, 稀疏注意力, 长度泛化, Chunk-based Attention, Hierarchical Sparse Attention  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/](https://papernotes.org/ICLR2026/llm_efficiency/understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/)  
 
 ## 一句话总结
 系统解剖基于 chunk 的稀疏注意力架构，识别出三个关键设计原则（非线性 Chunk Encoder + CLS token、Bypassing Residual Path、训练时强制选择稀疏性），将 4K 上下文训练的模型成功外推到 3200 万 token。

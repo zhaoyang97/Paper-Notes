@@ -13,13 +13,17 @@ tags:
   - "W4A4"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nFjj8NEBqv](https://openreview.net/forum?id=nFjj8NEBqv)  
 **代码**: https://github.com/acalabys/SERQ  
 **领域**: 模型压缩  
-**关键词**: LLM 量化, 后训练量化, 低秩误差重建, 显著性, W4A4
+**关键词**: LLM 量化, 后训练量化, 低秩误差重建, 显著性, W4A4  
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/](https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/)  
 
 ## 一句话总结
 SERQ 把激活离群值和权重显著性统一进**一个**低秩补偿矩阵，靠静态激活平整 + 显著行误差重建 + 离线权重置换三步，让线性层在 W4A4 下走纯 4-bit 端到端计算路径，精度超过此前 LoRA 式误差重建方法和旋转类方法，同时几乎不增加推理延迟。

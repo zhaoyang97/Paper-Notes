@@ -13,13 +13,17 @@ tags:
   - "数据集"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17978](https://arxiv.org/abs/2505.17978)  
 **代码**: [https://github.com/abril4416/AVerImaTeC](https://github.com/abril4416/AVerImaTeC)  
 **领域**: 事实核查 / 多模态  
-**关键词**: 图文核查, 证据检索, QA推理, 多模态验证, 数据集
+**关键词**: 图文核查, 证据检索, QA推理, 多模态验证, 数据集  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/](https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/)  
 
 ## 一句话总结
 AVerImaTeC 构建了首个带完整证据标注的图文事实核查数据集——1297 条真实图文声明 + 5 阶段标注流水线（提取→QA 推理→充分性检查→迭代精炼→二次检查）+ 时间约束证据（防止时间泄露），基线系统在有 ground truth 证据时准确率 82%，但自动检索证据后降至 15-25%，揭示了图文核查的巨大挑战。

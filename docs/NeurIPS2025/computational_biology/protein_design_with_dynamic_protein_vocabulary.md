@@ -13,13 +13,17 @@ tags:
   - "功能对齐"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Design with Dynamic Protein Vocabulary
 
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18966](https://arxiv.org/abs/2505.18966)  
 **代码**: [GitHub](https://github.com/sornkL/ProDVa)  
 **领域**: 计算生物  
-**关键词**: 蛋白质设计, 动态词汇表, 片段检索, 可折叠性, 功能对齐
+**关键词**: 蛋白质设计, 动态词汇表, 片段检索, 可折叠性, 功能对齐  
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/](https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/)  
 
 ## 一句话总结
 

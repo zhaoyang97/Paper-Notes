@@ -14,6 +14,9 @@ tags:
   - "Wasserstein 收敛率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Flow Matching with Heavy-Tailed Priors for Generative Modeling on Convex Domains
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 补充材料提供  
 **领域**: 受约束生成建模 / Flow Matching 理论  
 **关键词**: Flow Matching, 镜像映射, 重尾分布, Student-t 先验, 凸约束生成, Wasserstein 收敛率  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/](https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/)  
 
 ## 一句话总结
 针对凸域上的受约束生成建模，本文指出"对数障碍镜像映射会诱导重尾对偶分布 + 高斯先验匹配重尾目标失效"两大病灶，提出**正则化镜像映射 + Student-t 先验**的 Mirror Flow Matching，既保证对偶分布有限矩、又给出速度场时空 Lipschitz 性与 Wasserstein 收敛率的首个多项式尾界理论保证。

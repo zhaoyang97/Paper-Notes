@@ -13,13 +13,17 @@ tags:
   - "损失分解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supervised Fine-Tuning or Contrastive Learning? Towards Better Multimodal LLM Reranking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Mh2q7L0eY](https://openreview.net/forum?id=1Mh2q7L0eY)  
 **代码**: https://hf.co/vec-ai/lychee-rerank-mm (模型已开源)  
 **领域**: 信息检索 / 多模态重排  
-**关键词**: 重排序, 对比学习, 监督微调, 多模态检索, 损失分解
+**关键词**: 重排序, 对比学习, 监督微调, 多模态检索, 损失分解  
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/](https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/)  
 
 ## 一句话总结
 这篇论文系统比较了训练 LLM 重排器的两条主流路线——对比学习（CL）和监督微调（SFT），把两者的梯度拆成"权重 × 方向"两个分量，证明 SFT 之所以更强主要赢在**权重**项（给难样本更大的更新步长），并据此用纯 SFT 训出 GMR-3B / GMR-7B，在自建的 40 数据集 MRB 基准上刷到通用多模态重排 SOTA。

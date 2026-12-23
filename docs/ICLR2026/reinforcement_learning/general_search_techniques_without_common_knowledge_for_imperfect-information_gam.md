@@ -13,6 +13,9 @@ tags:
   - "博弈搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General search techniques without common knowledge for imperfect-information games, and application to superhuman Fog of War chess
 
 **会议**: ICLR2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 无公开代码  
 **领域**: 强化学习 / 不完美信息博弈搜索  
 **关键词**: 不完美信息博弈, 子博弈求解, Fog of War chess, CFR, 博弈搜索  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/](https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/)  
 
 ## 一句话总结
 本文提出 Obscuro，通过不枚举共同知识集合的知识受限子博弈搜索、单边 GT-CFR 扩展和策略净化，把实时不完美信息搜索扩展到 Fog of War chess，并首次在该游戏中达到超人水平。

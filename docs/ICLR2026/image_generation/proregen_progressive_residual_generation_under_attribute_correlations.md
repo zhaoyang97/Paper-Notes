@@ -13,6 +13,9 @@ tags:
   - "扩散模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProReGen: Progressive Residual Generation under Attribute Correlations
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/ruby-stha/ProReGen_ICLR2026  
 **领域**: 图像生成  
 **关键词**: 属性相关性, 条件生成, 残差生成, 反事实图像, 扩散模型  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/](https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/)  
 
 ## 一句话总结
 ProReGen 把相关属性条件 $x_1,x_2$ 改写为正交的 $x_1,\gamma$，先用大量多数样本学习主干生成器，再用少量少数样本学习残差生成层，从而提升条件 VAE、GAN 和扩散模型在少数属性组合上的生成正确性。

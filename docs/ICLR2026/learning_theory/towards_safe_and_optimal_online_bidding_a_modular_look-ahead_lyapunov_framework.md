@@ -15,12 +15,16 @@ tags:
   - "Lyapunov 稳定性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Safe and Optimal Online Bidding: A Modular Look-Ahead Lyapunov Framework
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AtbRCnvcrZ](https://openreview.net/forum?id=AtbRCnvcrZ)  
 **领域**: 学习理论 / 在线学习 / 约束优化  
-**关键词**: 在线竞价, 预算约束, ROI 约束, 虚拟队列, Lyapunov 稳定性
+**关键词**: 在线竞价, 预算约束, ROI 约束, 虚拟队列, Lyapunov 稳定性  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/](https://papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/)  
 
 ## 一句话总结
 本文提出 L2FOB——一个面向「同时受预算与 ROI 约束」的在线竞价的模块化框架：用乐观奖励 / 悲观成本估计 + **前瞻虚拟队列** + 凸势函数塑形的乘子，在**不依赖 Slater 条件**的前提下给出自适应的 regret 与「任意时刻 ROI 违反」上界，并在多种拍卖 / 反馈设定下达到或超过已有最优结果。

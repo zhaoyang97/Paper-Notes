@@ -13,6 +13,9 @@ tags:
   - "双阶段压缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iLLaVA: An Image is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/hulianyuyy/iLLaVA](https://github.com/hulianyuyy/iLLaVA)  
 **领域**: 多模态大模型加速 / 视觉 token 压缩  
 **关键词**: LVLM 加速, token merging, 图像编码器, 训练-free, 双阶段压缩  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/](https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/)  
 
 ## 一句话总结
 iLLaVA 跳出"只在 LLM 阶段压缩 token"的惯性，把 token 合并同时插进**图像编码器**和 **LLM** 两个阶段，并用"信息 token + 回收 token"的合并策略把被丢弃 token 的有用信息收回来，训练-free 实现端到端 2× 吞吐、4× prefilling 加速且保持 >95% 性能。

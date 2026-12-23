@@ -13,13 +13,17 @@ tags:
   - "域泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/physics/neural_greens_functions/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neural_greens_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Green's Functions
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01924](https://arxiv.org/abs/2511.01924)  
 **代码**: 无  
 **领域**: 3D视觉  
-**关键词**: Green函数, 神经算子, PDE求解, 特征分解, 域泛化
+**关键词**: Green函数, 神经算子, PDE求解, 特征分解, 域泛化  
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neural_greens_functions/](https://papernotes.org/NeurIPS2025/physics/neural_greens_functions/)  
 
 ## 一句话总结
 提出 Neural Green's Function，一种基于特征分解的可学习线性 PDE 解算子：从域几何中提取逐点特征来预测 Green 函数的特征分解，一次训练即可对任意源函数和边界条件通过数值积分求解，在机械零件热分析上比 SOTA 神经算子误差降低 13.9% 且比数值求解器快 350 倍。

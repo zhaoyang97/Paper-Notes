@@ -13,13 +13,17 @@ tags:
   - "自动驾驶仿真"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDAR-GS++: Improving LiDAR Gaussian Reconstruction via Diffusion Priors
 
 **会议**: AAAI 2026  
 **arXiv**: [2511.12304](https://arxiv.org/abs/2511.12304)  
 **代码**: [github](https://github.com/CN-ADLab/LiDAR_GS_plus)  
 **领域**: 自动驾驶  
-**关键词**: LiDAR重建, 高斯泼溅, 扩散先验, 新视角合成, 自动驾驶仿真
+**关键词**: LiDAR重建, 高斯泼溅, 扩散先验, 新视角合成, 自动驾驶仿真  
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/](https://papernotes.org/AAAI2026/autonomous_driving/lidar-gsimproving_lidar_gaussian_reconstruction_via_diffusion_priors/)  
 
 ## 一句话总结
 

@@ -13,13 +13,17 @@ tags:
   - "线性探针"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verification of the Implicit World Model in a Generative Model via Adversarial Sequences
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.05903](https://arxiv.org/abs/2602.05903)  
 **代码**: [https://github.com/szegedai/world-model-verification](https://github.com/szegedai/world-model-verification)  
 **领域**: 世界模型/可解释AI  
-**关键词**: 隐式世界模型, 对抗序列生成, 国际象棋, 健全性验证, 线性探针
+**关键词**: 隐式世界模型, 对抗序列生成, 国际象棋, 健全性验证, 线性探针  
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/](https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/)  
 
 ## 一句话总结
 提出对抗序列生成方法验证生成式序列模型的隐式世界模型健全性，在国际象棋领域通过多种对抗策略（IMO/BSO/AD）系统评估，发现所有模型均不健全，但训练方法和数据集选择对健全性有显著影响，且线性棋盘状态探针在大多数模型中无因果作用。

@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GtqmPJf00A](https://openreview.net/forum?id=GtqmPJf00A)  
 **代码**: 项目页 AD-Loop.io  
 **领域**: 多模态VLM / LLM推理  
-**关键词**: 统一视觉语言模型, 理解与生成协同, 交错思考, 潜在视觉思维, 强化学习
+**关键词**: 统一视觉语言模型, 理解与生成协同, 交错思考, 潜在视觉思维, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/](https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/)  
 
 ## 一句话总结
 针对统一视觉语言模型（UVLM）把"理解"和"生成"当成两个并行技能、解题时彼此不互动的问题，本文提出 **AD-Loop**——让模型在思考过程中交错产出"文本思维（分析）"和"潜在视觉思维（起草）"，并用 SFT + 自适应 RL 两阶段训练，使模型学会按需在两种能力间来回切换，理解平均 +2.3%、GenEval 总分达 86%。

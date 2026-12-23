@@ -13,13 +13,17 @@ tags:
   - "几何不变"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Audio-Geometry-Grid Representation Learning for Universal Sound Source Localization
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bWXpJFesLS](https://openreview.net/forum?id=bWXpJFesLS)  
 **代码**: 待确认  
 **领域**: 音频表示学习 / 声源定位  
-**关键词**: 声源定位, 表示学习, 物理先验, 麦克风阵列, 几何不变
+**关键词**: 声源定位, 表示学习, 物理先验, 麦克风阵列, 几何不变  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/](https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/)  
 
 ## 一句话总结
 本文提出 AGG-RL，把"音频-几何表示"和"网格表示"投影到共享隐空间、用内积相似度生成空间谱，再配上两个物理先验组件（可学习非均匀 DFT 与相对麦克风位置编码），实现了**跨任意阵列几何、任意 DOA 网格都不用重训**的通用声源定位，在未见过的阵列上显著超过现有方法。

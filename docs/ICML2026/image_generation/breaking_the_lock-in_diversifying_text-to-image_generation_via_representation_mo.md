@@ -13,6 +13,9 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 图像生成 / 扩散模型  
 **关键词**: 文生图多样性, 表征调制, DC 分量, flow matching, 训练无关  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/](https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/)  
 
 ## 一句话总结
 作者发现 Transformer 文生图模型在去噪早期会让"零频空间均值（DC 分量）"在不同随机种子间迅速对齐，把全局布局过早锁死，于是提出 DAVE——在早期生成阶段对中间表征里的 DC 分量做一次轻量衰减，几乎零开销地解锁了同一 prompt 下的样本多样性，同时保持画质与文图对齐。

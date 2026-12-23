@@ -14,13 +14,17 @@ tags:
   - "路径歧义"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing Pattern Matching and Its Limits on Compositional Task Structures
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VCjlm003WL](https://openreview.net/forum?id=VCjlm003WL)  
 **代码**: https://github.com/kaistAI/coverage-principle  
 **领域**: 学习理论 / 组合泛化  
-**关键词**: 模式匹配, 功能等价, 覆盖边界, 样本复杂度, 路径歧义
+**关键词**: 模式匹配, 功能等价, 覆盖边界, 样本复杂度, 路径歧义  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/](https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/)  
 
 ## 一句话总结
 本文把 LLM 常被诟病的"模式匹配"严格形式化为**功能等价（functional equivalence）**——只有当两段输入片段在相同上下文里被反复观测到产生相同输出时，模型才能在它们之间安全替换——并据此定义出一条可判定、可证伪的**覆盖边界（coverage）**，进而证明了组合任务的数据缩放律、揭示了"路径歧义"这一结构性失败模式，给模式匹配能做到什么、做不到什么画出了一条精确的界线。

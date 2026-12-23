@@ -13,6 +13,9 @@ tags:
   - "零样本分类"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrating Uncertainty for Zero-Shot Adversarial CLIP
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/VivienLu/UCAT  
 **领域**: 安全  
 **关键词**: 对抗鲁棒性, 不确定性校准, CLIP, Dirichlet分布, 零样本分类  
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/](https://papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/)  
 
 ## 一句话总结
 

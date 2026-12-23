@@ -14,6 +14,9 @@ tags:
   - "AudioMCQ"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Audio's Impact on Correctness: Audio-Contribution-Aware Post-Training of Large Audio Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 音频语言模型 / 后训练  
 **关键词**: Large Audio Language Models, Post-Training, Audio-Contribution, GRPO, SFT-to-RL, AudioMCQ  
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/](https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/)  
 
 ## 一句话总结
 本文揭示音频语言模型（LALM）普遍存在"零音频贡献"现象——把音频换成静音也能答对题，进而提出按"音频贡献度"切分数据的过滤方法与 Weak-to-Strong / Mixed-to-Strong 两段式后训练范式，配合 57 万条 AudioMCQ 数据集，在四大音频理解基准上刷到 SOTA。

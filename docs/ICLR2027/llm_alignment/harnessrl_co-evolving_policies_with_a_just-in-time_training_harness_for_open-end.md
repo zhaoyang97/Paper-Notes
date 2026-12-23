@@ -13,6 +13,9 @@ tags:
   - "开放式生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=8d1C6Gf5cl](https://openreview.net/forum?id=8d1C6Gf5cl)  
 **代码**: [https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/HarnessRL](https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/HarnessRL)  
 **领域**: LLM对齐  
-**关键词**: 评分标准强化学习, 训练时 Harness, 奖励失效归因, 即时批评家, 开放式生成
+**关键词**: 评分标准强化学习, 训练时 Harness, 奖励失效归因, 即时批评家, 开放式生成  
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/](https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/)  
 
 ## 一句话总结
 HarnessRL 将任务采样、采样引导和评分标准统一为一个与策略协同演化的训练时 harness，借助训练记忆做失效归因，并由即时批评家在冻结策略上实测更新效果后再接收，在自建五领域套件 Rubric-Mix-10k 上超越最强基线 2.8-3.1 分且将达到最佳 OOD 检查点的步数近乎减半。

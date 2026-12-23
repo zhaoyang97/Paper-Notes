@@ -13,13 +13,17 @@ tags:
   - "半范数收缩"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Sample Analysis of Policy Evaluation for Robust Average Reward Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16816](https://arxiv.org/abs/2502.16816)  
 **代码**: 无  
 **领域**: 强化学习  
-**关键词**: 鲁棒强化学习, 平均奖励MDP, 策略评估, 有限样本分析, 半范数收缩
+**关键词**: 鲁棒强化学习, 平均奖励MDP, 策略评估, 有限样本分析, 半范数收缩  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/](https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/)  
 
 ## 一句话总结
 首次给出鲁棒平均奖励 MDP 策略评估的有限样本复杂度分析：通过构造精巧的半范数证明鲁棒 Bellman 算子具有收缩性质，结合截断 Multi-Level Monte Carlo 估计器实现有限期望样本复杂度，最终达到阶最优的 $\tilde{\mathcal{O}}(\epsilon^{-2})$ 样本复杂度。

@@ -13,6 +13,9 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Visual Illusion Depth Estimation
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/YaoChengTang/3D-Visual-Illusion-Depth-Estimation)  
 **领域**: 深度、法线与立体  
 **关键词**: 3D视觉错觉, 深度估计, 单目-双目融合, 视觉语言模型, Flow Matching  
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/](https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/)  
 
 ## 一句话总结
 揭示了3D视觉错觉（如墙面彩绘、屏幕重播、镜面反射等）会严重欺骗现有SOTA单目和双目深度估计方法，构建了包含约3k场景/200k图像的大规模数据集，并提出基于VLM常识推理的单目-双目自适应融合框架，在各类错觉场景下达到SOTA。

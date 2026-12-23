@@ -13,13 +13,17 @@ tags:
   - "价值高估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_penalization_diffusion-based_out-of-distribution_detection_and_selective_/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_penalization_diffusion-based_out-of-distribution_detection_and_selective_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Penalization: Diffusion-based Out-of-Distribution Detection and Selective Regularization in Offline Reinforcement Learning
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a4DbIONcpb](https://openreview.net/forum?id=a4DbIONcpb)  
 **代码**: https://github.com/7ingw24/DOSER  
 **领域**: 强化学习 / 离线RL  
-**关键词**: 离线强化学习, 分布外检测, 扩散模型, 选择性正则化, 价值高估
+**关键词**: 离线强化学习, 分布外检测, 扩散模型, 选择性正则化, 价值高估  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_penalization_diffusion-based_out-of-distribution_detection_and_selective_/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_penalization_diffusion-based_out-of-distribution_detection_and_selective_/)  
 
 ## 一句话总结
 DOSER 用两个扩散模型分别建模行为策略与状态分布，以单步去噪重建误差作为可靠的 OOD（分布外）指标，再借动力学模型把 OOD 动作细分为"有益"与"有害"两类，对前者给奖励、对后者才惩罚，从而在离线 RL 中既压住价值高估又不扼杀有潜力的探索，在 D4RL 上尤其在次优数据集上刷出领先成绩。

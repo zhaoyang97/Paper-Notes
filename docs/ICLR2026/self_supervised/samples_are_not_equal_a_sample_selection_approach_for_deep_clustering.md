@@ -13,6 +13,9 @@ tags:
   - "训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Samples Are Not Equal: A Sample Selection Approach for Deep Clustering
 
 **会议**: ICLR2026  
@@ -20,7 +23,8 @@ tags:
 **论文**: [OpenReview](https://openreview.net/forum?id=SpsmpVo349)  
 **代码**: https://github.com/notoaudrey/Samples-Are-Not-Equal  
 **领域**: 自监督学习 / 深度聚类  
-**关键词**: 深度聚类、样本选择、密度感知初始化、伪标签稳定性、训练效率
+**关键词**: 深度聚类、样本选择、密度感知初始化、伪标签稳定性、训练效率  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/](https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/)  
 
 ## 一句话总结
 

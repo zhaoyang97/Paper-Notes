@@ -13,13 +13,17 @@ tags:
   - "模态价值评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICYM2I: The Illusion of Multimodal Informativeness under Missingness
 
 **会议**: ICLR 2026  
 **arXiv**: [2505.16953](https://arxiv.org/abs/2505.16953)  
 **代码**: [https://github.com/reAIM-Lab/ICYM2I](https://github.com/reAIM-Lab/ICYM2I)  
 **领域**: 多模态VLM / 机器学习理论  
-**关键词**: 多模态缺失, 分布偏移, 逆概率加权, 信息分解, 模态价值评估
+**关键词**: 多模态缺失, 分布偏移, 逆概率加权, 信息分解, 模态价值评估  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/](https://papernotes.org/ICLR2026/multimodal_vlm/icym2i_the_illusion_of_multimodal_informativeness_under_missingness/)  
 
 ## 一句话总结
 

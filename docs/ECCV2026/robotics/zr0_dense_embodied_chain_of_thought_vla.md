@@ -13,13 +13,17 @@ tags:
   - "Transformer"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZR-0: Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.30552](https://arxiv.org/abs/2606.30552)  
 **代码**: [https://github.com/RUCKBReasoning/ZR-0](https://github.com/RUCKBReasoning/ZR-0) (有)  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA, Embodied Chain-of-Thought, 跨本体迁移, Flow Matching, 扩散 Transformer
+**关键词**: VLA, Embodied Chain-of-Thought, 跨本体迁移, Flow Matching, 扩散 Transformer  
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 
 ## 一句话总结
 

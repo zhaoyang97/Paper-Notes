@@ -14,6 +14,9 @@ tags:
   - "CAMEx"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Merging in Sparse Mixture of Experts with Nash Bargaining
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/anh147/NAMEx](https://github.com/anh147/NAMEx)  
 **领域**: LLM 高效化 / Sparse MoE / 专家合并  
 **关键词**: Sparse MoE, Expert Merging, Nash Bargaining, 博弈论, Complex Momentum, CAMEx  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/](https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/)  
 
 ## 一句话总结
 把稀疏 MoE 的"专家合并"重新解释为专家之间的合作—竞争博弈，用纳什议价解（Nash Bargaining Solution）从第一性原理推出每个专家的合并系数，并配上复数动量加速跨层传播，做出了 NAMEx 这套统一替换 CAMEx 启发式加权的合并框架。

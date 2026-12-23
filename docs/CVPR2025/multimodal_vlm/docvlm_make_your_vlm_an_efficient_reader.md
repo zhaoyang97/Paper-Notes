@@ -13,13 +13,17 @@ tags:
   - "多页文档"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocVLM: Make Your VLM an Efficient Reader
 
 **会议**: CVPR 2025  
 **arXiv**: [2412.08746](https://arxiv.org/abs/2412.08746)  
 **代码**: 无  
 **领域**: 多模态VLM  
-**关键词**: 文档理解、OCR编码器、token压缩、模型无关、多页文档
+**关键词**: 文档理解、OCR编码器、token压缩、模型无关、多页文档  
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/](https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/)  
 
 ## 一句话总结
 提出一种模型无关的 OCR 编码模块，将 OCR 提取的文本和布局信息压缩为 64 个 learned query token 并注入冻结的 VLM，在极低视觉 token 数量下大幅提升文档理解能力（DocVQA 最高 +30.6 分），并零样本泛化到多页文档。

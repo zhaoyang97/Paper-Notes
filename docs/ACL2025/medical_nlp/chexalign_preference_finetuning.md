@@ -13,6 +13,9 @@ tags:
   - "长度利用"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CheXalign: Preference Fine-tuning in Chest X-ray Interpretation Models without Human Feedback
 
 **会议**: ACL 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/StanfordMIMI/CheXalign](https://github.com/StanfordMIMI/CheXalign)  
 **领域**: 医学NLP  
 **关键词**: 偏好对齐, 放射报告生成, DPO, 胸部X光, 长度利用  
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/](https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/)  
 
 ## 一句话总结
 CheXalign 提出了一种无需放射科医生反馈的自动化偏好数据生成管线，利用公开数据集中的参考报告和基于参考的评估指标（如 GREEN、BERTScore）构造偏好对，通过 DPO 等直接对齐算法对胸部X光报告生成模型进行偏好微调，在 MIMIC-CXR 上取得 SOTA CheXbert 分数。

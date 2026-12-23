@@ -13,13 +13,17 @@ tags:
   - "重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DSOTgzeH3w](https://openreview.net/forum?id=DSOTgzeH3w)  
 **代码**: 待确认  
 **领域**: 可解释性 / 机制可解释性  
-**关键词**: 稀疏自编码器, 叠加假设, 特征可识别性, 单义性, 重加权
+**关键词**: 稀疏自编码器, 叠加假设, 特征可识别性, 单义性, 重加权  
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/](https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/)  
 
 ## 一句话总结
 这篇论文第一次给稀疏自编码器（SAE）写出闭式最优解，理论上证明 SAE 在一般情况下无法把真实单义特征从叠加的多义特征中完整恢复出来（会出现特征收缩与特征消失），只有当真实特征极度稀疏时才能精确恢复；针对一般稀疏度，作者提出按维度多义程度自适应重加权的 WSAE，并给出权重选择原理，实验在合成数据与真实语言/视觉模型上都验证了单义性与可解释性的提升。

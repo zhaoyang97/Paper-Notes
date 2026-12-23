@@ -14,13 +14,17 @@ tags:
   - "ethics washing"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Big AI is Accelerating the Metacrisis: What Can We Do?
 
 **会议**: ACL 2026  
 **arXiv**: [2512.24863](https://arxiv.org/abs/2512.24863)  
 **代码**: 无（policy 立场论文）  
 **领域**: AI 伦理 / 立场论文 / NLP 治理  
-**关键词**: metacrisis, Big AI, ACL Code of Ethics, 生态危机, 语言多样性, ethics washing
+**关键词**: metacrisis, Big AI, ACL Code of Ethics, 生态危机, 语言多样性, ethics washing  
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/](https://papernotes.org/ACL2026/llm_nlp/big_ai_is_accelerating_the_metacrisis_what_can_we_do/)  
 
 ## 一句话总结
 Steven Bird 在这篇 ACL 2026 立场论文里论证："Big AI"（少数巨头驱动的工业化 LLM 工程）正在同时加速 3 大相互纠缠的危机——**生态危机 / 意义危机 / 语言危机**——而 ACL 作为最大 LLM 研究发表方，必须从"个人合规"转向"职业共同体集体行动"，并提出 7 项面向 ACL 的具体改革建议（重申公共利益优先、抵御 corporate capture、保护批判性 NLP、设立 NLP policy track 等）。

@@ -13,13 +13,17 @@ tags:
   - "Bloom分类学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain-Specific Data Generation Framework for RAG Adaptation
 
 **会议**: ACL 2026  
 **arXiv**: [2510.11217](https://arxiv.org/abs/2510.11217)  
 **代码**: 无  
 **领域**: 信息检索 / RAG  
-**关键词**: RAG适配, 数据生成, 领域特定, 嵌入微调, Bloom分类学
+**关键词**: RAG适配, 数据生成, 领域特定, 嵌入微调, Bloom分类学  
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/](https://papernotes.org/ACL2026/information_retrieval/domain-specific_data_generation_framework_for_rag_adaptation/)  
 
 ## 一句话总结
 

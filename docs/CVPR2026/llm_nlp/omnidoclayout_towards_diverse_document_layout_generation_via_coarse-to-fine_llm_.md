@@ -13,13 +13,17 @@ tags:
   - "序列建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniDocLayout: Towards Diverse Document Layout Generation via Coarse-to-Fine LLM Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_OmniDocLayout_Towards_Diverse_Document_Layout_Generation_via_Coarse-to-Fine_LLM_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/opendatalab/OmniDocLayout  
 **领域**: NLP / LLM 应用（文档版面生成）  
-**关键词**: 文档版面生成、由粗到精学习、百万级版面数据集、轻量 LLM、序列建模
+**关键词**: 文档版面生成、由粗到精学习、百万级版面数据集、轻量 LLM、序列建模  
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/](https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/)  
 
 ## 一句话总结
 针对现有文档版面生成数据「只有学术论文、样式单一」的痛点，作者先造了首个百万级、覆盖六类文档的多样化版面数据集 OmniDocLayout-1M，再用一个 0.5B 的小 LLM 通过「先在多域粗标签上学版面通则、再用少量细标签适配具体领域」的由粗到精范式，在 M6Doc 上同时超过专用版面生成模型和 GPT-4o/Gemini/Claude 等通用大模型。

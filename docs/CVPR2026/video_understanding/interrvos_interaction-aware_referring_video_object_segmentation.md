@@ -13,12 +13,16 @@ tags:
   - "注意力监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterRVOS: Interaction-Aware Referring Video Object Segmentation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_InterRVOS_Interaction-Aware_Referring_Video_Object_Segmentation_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 指代分割  
-**关键词**: 指代视频对象分割, 交互建模, actor-target, 多模态大模型, 注意力监督
+**关键词**: 指代视频对象分割, 交互建模, actor-target, 多模态大模型, 注意力监督  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/](https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/)  
 
 ## 一句话总结
 本文把"指代视频对象分割"（RVOS）从只分割被指代主体（actor）扩展成同时分出 actor 和 target 两个交互角色的新任务 InterRVOS，配套构建了 12.7 万条带 actor-target 双掩码标注的数据集 InterRVOS-127K，并提出 MLLM 架构 ReVIOSa，用两个角色专属 `[SEG_ACT]`/`[SEG_TAR]` token 加注意力掩码损失（AML）显式建模交互方向，在新基准上全面超过现有方法。

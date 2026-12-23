@@ -14,6 +14,9 @@ tags:
   - "动态测试时计算"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MesaNet: Sequence Modeling by Locally Optimal Test-Time Training
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: 高效序列建模 / 线性注意力 / 测试时训练  
 **关键词**: Mesa layer, 线性 RNN, 测试时训练, 共轭梯度, 分块并行, 动态测试时计算  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/](https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/)  
 
 ## 一句话总结
 MesaNet 把"测试时训练"做到最优：它不像 DeltaNet 那样每步只走一步梯度，而是在每个时间步把"用上下文拟合一个线性模型"的累积正则平方误差**解到最优**，并通过共轭梯度求解器 + 分块并行，让原本只能串行、数值不稳的 Mesa 层第一次能在 GPU/TPU 上规模化训练到十亿参数。

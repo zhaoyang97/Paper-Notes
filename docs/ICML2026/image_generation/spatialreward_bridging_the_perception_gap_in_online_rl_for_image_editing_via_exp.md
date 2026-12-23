@@ -13,13 +13,17 @@ tags:
   - "空间推理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialReward: Bridging the Perception Gap in Online RL for Image Editing via Explicit Spatial Reasoning
 
 **会议**: ICML 2026  
 **arXiv**: [2602.07458](https://arxiv.org/abs/2602.07458)  
 **代码**: 项目页 https://lorangan-ddup.github.io/SpatialReward/ (有)  
 **领域**: 图像生成 / 图像编辑 / RLHF / 奖励模型 / 多模态评估  
-**关键词**: Reward Model, 图像编辑, 在线 RL, Think-with-Boxes, 空间推理
+**关键词**: Reward Model, 图像编辑, 在线 RL, Think-with-Boxes, 空间推理  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/](https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/)  
 
 ## 一句话总结
 作者指出 MLLM 类编辑奖励模型存在"注意力坍缩"问题——评分时不去比较原图与编辑后图、而是塌缩到 sink token 上做盲判，进而提出 SpatialReward：先让 8B 模型预测编辑区域的边界框、再以这些 box token 为锚做交错式跨图推理；配上一个 260K 样本的空间感知数据集和 GRPO 两阶段训练后，在三个 reward benchmark 上 SOTA，并把 OmniGen2 的 GEdit-Bench 分数拉升 +0.90（是 GPT-4.1 提升的两倍）。

@@ -13,6 +13,9 @@ tags:
   - "Rationale生成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Rationale-Answer Alignment of LVLMs via Self-Rationale Calibration
 
 **会议**: ICML2025  
@@ -21,6 +24,7 @@ tags:
 **代码**: 未公开  
 **领域**: 多模态VLM  
 **关键词**: 大型视觉语言模型, 推理对齐, 偏好优化, 自校准, Rationale生成  
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/](https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/)  
 
 ## 一句话总结
 

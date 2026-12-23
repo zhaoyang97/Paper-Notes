@@ -13,13 +13,17 @@ tags:
   - "灾难性遗忘"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCLR: Progressively Compressed LoRA for Multimodal Continual Instruction Tuning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WdP1NVSzsz](https://openreview.net/forum?id=WdP1NVSzsz)  
 **代码**: https://github.com/SII-HITclearlove777/PCLR  
 **领域**: 多模态VLM / 持续学习 / LoRA  
-**关键词**: 多模态持续指令微调, LoRA, 秩级专家, 压缩-整合-学习, 灾难性遗忘
+**关键词**: 多模态持续指令微调, LoRA, 秩级专家, 压缩-整合-学习, 灾难性遗忘  
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/](https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/)  
 
 ## 一句话总结
 把一个 LoRA 适配器拆成"秩级原子专家"组成一个极细粒度 MoE（LRP），再借鉴人类睡眠期记忆巩固，设计"压缩—整合—学习"（CIL）流水线：压缩剪掉冗余秩专家腾出容量、整合用蒸馏把被剪知识吸收回来、学习用腾出的容量装新任务，配合渐进式压缩调度，让模型既能持续学新任务又把内存增长压到接近"不扩展"方法的水平，在 CoIN 上把遗忘从 LoRA 的 37.29 降到 3.39。

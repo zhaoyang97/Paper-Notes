@@ -13,13 +13,17 @@ tags:
   - "节点级监督"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPruner: Conceptual-Adjacent Scene Graph Pruner for Enhancing 3D Spatial Reasoning of Large Language Models
 
 **会议**: ACL 2026  
 **arXiv**: [2606.07529](https://arxiv.org/abs/2606.07529)  
 **代码**: https://github.com/fz-zsl/CAPruner  
 **领域**: 3D 视觉语言 / LLM 空间推理 / 场景图剪枝  
-**关键词**: 场景图剪枝, 3D-VL, 空间推理, 模糊语义匹配, 节点级监督
+**关键词**: 场景图剪枝, 3D-VL, 空间推理, 模糊语义匹配, 节点级监督  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/](https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/)  
 
 ## 一句话总结
 本文针对"把完整 3D 场景图喂给 LLM 会爆 token、而现有基于距离的 KNN 剪枝又常常剪掉任务关键关系"的矛盾，提出 CAPruner——把"查询语义相关性"和"空间邻近性"融进一个仅 1219 参数的小 MLP 来给场景图的每条边打重要性分，并用只标注了目标物体的数据通过"边权聚合成节点权"的方式做弱监督训练，从而在固定边预算下保留对具体 3D-VL 任务真正有用的关系，显著提升下游 LLM 的空间推理准确率。

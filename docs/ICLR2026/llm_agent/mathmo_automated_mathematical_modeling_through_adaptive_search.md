@@ -14,6 +14,9 @@ tags:
   - "主观偏好建模"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATHMO: Automated Mathematical Modeling Through Adaptive Search
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: LLM Agent / 自动数学建模 / 多目标搜索  
 **关键词**: 数学建模自动化, 双层自适应搜索, LLM 搜索算子, Pareto 前沿, 代理模型评估, 主观偏好建模  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/](https://papernotes.org/ICLR2026/llm_agent/mathmo_automated_mathematical_modeling_through_adaptive_search/)  
 
 ## 一句话总结
 把"数学建模"形式化成一个不确定性下的序贯决策问题，用 LLM 当生成算子+代理评估器，配合一个"上层选框架、下层调模型"的双层自适应搜索，自动产出一组在多个（含主观）目标上构成 Pareto 前沿的数学模型。

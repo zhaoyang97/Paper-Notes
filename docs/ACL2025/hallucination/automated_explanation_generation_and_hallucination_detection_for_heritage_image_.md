@@ -12,12 +12,16 @@ tags:
   - "跨模态检索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Explanation Generation and Hallucination Detection for Heritage Image Retrieval
 
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 幻觉检测  
-**关键词**: 文化遗产图像检索, 自动解释生成, 幻觉检测, 视觉语言模型, 跨模态检索
+**关键词**: 文化遗产图像检索, 自动解释生成, 幻觉检测, 视觉语言模型, 跨模态检索  
+**网页版**: [https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/](https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/)  
 
 ## 一句话总结
 本文针对文化遗产图像检索任务，提出了一个结合自动解释生成和幻觉检测的框架，利用视觉语言模型为检索结果生成可解释的文本描述，同时通过领域知识约束的幻觉检测机制确保描述的事实准确性，在多个文化遗产数据集上验证了方法的有效性。

@@ -14,6 +14,9 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason over Continuous Tokens with Reinforcement Learning (HyRea)
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/zhaoyiran924/HyRea](https://github.com/zhaoyiran924/HyRea)  
 **领域**: LLM 推理 / 高效推理 / 隐空间推理  
 **关键词**: Hybrid Reasoning, Latent Reasoning, Continuous Token, Chain-of-Thought, GRPO, 强化学习  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/)  
 
 ## 一句话总结
 HyRea 让 LLM 在推理时**自主在「显式 token 推理」与「隐式 embedding 推理」之间动态切换**：通过熵引导的冷启动 SFT 把低熵 CoT 步骤替换成连续 embedding，再用 GRPO 强化学习训练模型学会何时该切到隐空间，从而在数学推理上把输出 token 砍掉约一半而几乎不掉精度。

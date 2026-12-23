@@ -14,6 +14,9 @@ tags:
   - "轻量模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Transformer for EEG Classification via Balanced Signed Graph Algorithm Unrolling
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 待确认  
 **领域**: medical_imaging (EEG / 图信号处理)  
 **关键词**: EEG 分类, 算法展开, 平衡符号图, 图信号去噪, 白盒 Transformer, 轻量模型  
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/](https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/)  
 
 ## 一句话总结
 把"平衡符号图上的谱去噪算法"逐迭代展开成一个可解释的类 Transformer 网络，用两个类别专属去噪器的重建误差做癫痫 EEG 二分类，在不到对照 Transformer 1% 参数量的情况下把准确率从 85% 拉到 97.6%。

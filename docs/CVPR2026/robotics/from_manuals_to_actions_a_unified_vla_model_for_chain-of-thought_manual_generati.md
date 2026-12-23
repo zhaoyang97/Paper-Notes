@@ -13,13 +13,17 @@ tags:
   - "3DGS数字孪生"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Manuals to Actions: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_From_Manuals_to_Actions_A_Unified_VLA_Model_for_Chain-of-Thought_CVPR_2026_paper.html)  
 **代码**: [项目页](https://sites.google.com/view/maunalvla)（暂未见开源代码）  
 **领域**: 机器人 / 具身智能  
-**关键词**: VLA、Manual CoT、Mixture-of-Transformers、长程操作、3DGS数字孪生
+**关键词**: VLA、Manual CoT、Mixture-of-Transformers、长程操作、3DGS数字孪生  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/](https://papernotes.org/CVPR2026/robotics/from_manuals_to_actions_a_unified_vla_model_for_chain-of-thought_manual_generati/)  
 
 ## 一句话总结
 ManualVLA 用一个 Mixture-of-Transformers 统一框架，让 VLA 模型先从"目标态"想象出图文并茂的中间手册（子目标图+像素坐标+文本指令），再通过显式/隐式两条 Manual Chain-of-Thought 把手册落成精确动作，在乐高拼装、物体重排等长程任务上平均成功率比此前分层 SOTA 高 32%。

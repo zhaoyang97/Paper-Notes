@@ -12,13 +12,17 @@ tags:
   - "跨注意力"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/video_understanding/unifying_specialized_visual_encoders_for_video_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/video_understanding/unifying_specialized_visual_encoders_for_video_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Specialized Visual Encoders for Video Language Models
 
 **会议**: ICML 2025  
 **arXiv**: [2501.01426](https://arxiv.org/abs/2501.01426)  
 **代码**: [有](https://github.com/princetonvisualai/merv)  
 **领域**: Video Understanding / Video Language Models  
-**关键词**: 多编码器融合, VideoLLM, 视觉表示, 跨注意力, 视频理解
+**关键词**: 多编码器融合, VideoLLM, 视觉表示, 跨注意力, 视频理解  
+**网页版**: [https://papernotes.org/ICML2025/video_understanding/unifying_specialized_visual_encoders_for_video_language_models/](https://papernotes.org/ICML2025/video_understanding/unifying_specialized_visual_encoders_for_video_language_models/)  
 
 ## 一句话总结
 

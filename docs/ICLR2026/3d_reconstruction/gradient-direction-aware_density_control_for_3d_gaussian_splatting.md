@@ -14,12 +14,16 @@ tags:
   - "新视角合成"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Direction-Aware Density Control for 3D Gaussian Splatting
 
 **会议**: ICLR 2026  
 **代码**: https://github.com/zzcqz/GDAGS  
 **领域**: 重建与渲染  
 **关键词**: 3D Gaussian Splatting, 自适应密度控制, 梯度方向, 过重建, 过密化, 新视角合成  
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/)  
 
 ## 一句话总结
 GDAGS 指出 3DGS 密度控制只看视空间梯度的"模长"而忽略了"方向"，提出梯度一致性比 GCR 与一条非线性动态加权规则，在分裂时优先处理方向冲突的大高斯、在克隆时优先处理方向一致的小高斯，从而同时缓解过重建与过密化，在更省显存的前提下拿到相当或更好的渲染质量。

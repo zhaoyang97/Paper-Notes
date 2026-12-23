@@ -13,13 +13,17 @@ tags:
   - "golden noise"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatSearch: Latent Reward-Guided Search for Faster Inference-Time Scaling in Video Diffusion
 
 **会议**: ECCV 2026  
 **arXiv**: [2603.14526](https://arxiv.org/abs/2603.14526)    
 **代码**: [https://zengqunzhao.github.io/LatSearch](https://zengqunzhao.github.io/LatSearch) (项目页)  
 **领域**: 视频生成 / 扩散模型 / 推理时扩展  
-**关键词**: 视频扩散、推理时扩展、潜在奖励模型、奖励引导搜索、golden noise
+**关键词**: 视频扩散、推理时扩展、潜在奖励模型、奖励引导搜索、golden noise  
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/](https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/)  
 
 ## 一句话总结
 LatSearch 训练了一个能对**去噪轨迹中间态潜在向量**（而非解码后视频）直接打分的潜在奖励模型，并用它驱动「奖励引导重采样 + 剪枝（RGRP）」在潜在空间做推理时搜索，从而在视频扩散上做到与 SOTA 相当甚至更好的质量，同时把运行时间最多减少 79%。

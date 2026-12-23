@@ -13,13 +13,17 @@ tags:
   - "迭代复杂度"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Potential of Second-Order Optimization for LLMs: A Study with Full Gauss-Newton
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yxEop1S5le](https://openreview.net/forum?id=yxEop1S5le)  
 **代码**: https://github.com/natalieabreu/full-gauss-newton  
 **领域**: LLM效率 / 优化器  
-**关键词**: 二阶优化, Gauss-Newton, 预条件, 临界 batch size, 迭代复杂度
+**关键词**: 二阶优化, Gauss-Newton, 预条件, 临界 batch size, 迭代复杂度  
+**网页版**: [https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/](https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/)  
 
 ## 一句话总结
 这篇论文不设计新优化器，而是用 Jacobian-vector product 在 45M/150M 的 LLaMA 上**真刀真枝地跑完整的 full Gauss-Newton（GN）预条件**，把它当成二阶优化的「性能上界」来回答一个问题：现有 SOAP/Muon/Shampoo 这些用近似 Hessian 的二阶方法到底还差多少——结果发现 full GN 在大 batch 下把达到目标 loss 的迭代步数比 SOAP 砍掉 5.4×、比 Muon 砍掉 16×，而且只用逐层（layerwise）曲率、完全忽略跨层信息，就能几乎追平 full GN。

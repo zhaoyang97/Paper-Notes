@@ -13,6 +13,9 @@ tags:
   - "推理效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity
 
 **会议**: ICLR2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [NX-AI/xlstm_scaling_laws](https://github.com/NX-AI/xlstm_scaling_laws)  
 **领域**: LLM效率  
 **关键词**: scaling laws, xLSTM, 线性复杂度, Transformer对比, 推理效率  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/](https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/)  
 
 ## 一句话总结
 系统对比 xLSTM 与 Transformer 的 scaling law，证明 xLSTM 在训练损失-算力 Pareto 前沿、过训练 regime 和推理速度上全面优于同规模 Transformer，且优势随上下文长度增大而增长。

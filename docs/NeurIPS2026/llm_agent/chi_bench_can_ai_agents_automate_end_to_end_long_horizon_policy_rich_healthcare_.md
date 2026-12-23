@@ -13,6 +13,9 @@ tags:
   - "事前授权与利用度管理"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\chi$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?
 
 **会议**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=UgC5P05iuV](https://openreview.net/forum?id=UgC5P05iuV)  
 **代码**: [https://github.com/actava-ai/chi-bench](https://github.com/actava-ai/chi-bench)  
 **领域**: LLM Agent  
-**关键词**: 医疗智能体评测、长程工作流自动化、MCP工具调用、策略密集型决策、事前授权与利用度管理
+**关键词**: 医疗智能体评测、长程工作流自动化、MCP工具调用、策略密集型决策、事前授权与利用度管理  
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/](https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/)  
 
 ## 一句话总结
 针对真实医疗管理中长流程、多角色交接与严格政策约束的自动化需求，本文构建了包含 20 个医疗系统应用模拟器、87 个 MCP 工具与 1,279 篇管理式医疗手册的在位评测基准 $\chi$-Bench，揭示出现有前沿 Agent 在长程端到端医疗工作流中成功率不足 28%、在跨会话与对抗博弈场景全面溃败的严峻可靠性瓶颈。

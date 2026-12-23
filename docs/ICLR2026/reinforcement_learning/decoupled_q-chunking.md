@@ -13,13 +13,17 @@ tags:
   - "目标条件 RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Q-Chunking
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aqGNdZQL9l](https://openreview.net/forum?id=aqGNdZQL9l)  
 **代码**: https://github.com/ColinQiyangLi/dqc  
 **领域**: 强化学习  
-**关键词**: 离线强化学习、动作分块、时序差分、价值回填偏差、目标条件 RL
+**关键词**: 离线强化学习、动作分块、时序差分、价值回填偏差、目标条件 RL  
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/](https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/)  
 
 ## 一句话总结
 针对"分块 critic 能加速价值传播、但要求策略一次开环吐出整段动作块、难学又不灵活"的矛盾，本文提出 Decoupled Q-Chunking（DQC）：把 critic 的动作块长度 $h$ 和策略的动作块长度 $h_a$ 解耦（$h_a \ll h$），让策略只预测一小段动作块，并用一个从大 critic 乐观蒸馏出来的"部分 critic"来引导策略，从而既保留分块 critic 的多步价值传播优势、又绕开长动作块策略难学的问题，在 OGBench 最难的长程目标条件任务上稳定超过此前 SOTA。

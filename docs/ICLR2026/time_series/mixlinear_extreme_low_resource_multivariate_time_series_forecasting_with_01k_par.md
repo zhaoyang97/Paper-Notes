@@ -13,6 +13,9 @@ tags:
   - "边缘部署"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixLinear: Extreme Low Resource Multivariate Time Series Forecasting with 0.1K Parameters
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 时间序列预测 / 轻量化模型  
 **关键词**: 长期时序预测, 参数高效, 频域滤波, 低秩分解, 边缘部署  
+**网页版**: [https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/](https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/)  
 
 ## 一句话总结
 MixLinear 用「时域分段提取局部趋势 + 频域自适应低秩滤波提取全局趋势」的双通道线性架构，把长期时序预测模型压到仅 **0.1K（45–176）个参数**，在 8 个基准上做到与主流轻量模型相当甚至更好的精度。

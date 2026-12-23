@@ -13,13 +13,17 @@ tags:
   - "表征鸿沟"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SL-HOI：精简化的开放词表人-物交互检测
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Streamlined_Open-Vocabulary_Human-Object_Interaction_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/MPI-Lab/SL-HOI  
 **领域**: 目标检测 / 人-物交互检测  
-**关键词**: 开放词表HOI, DINOv3, 单VLM检测, 语义自举, 表征鸿沟
+**关键词**: 开放词表HOI, DINOv3, 单VLM检测, 语义自举, 表征鸿沟  
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/](https://papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/)  
 
 ## 一句话总结
 SL-HOI 只用一个冻结的 DINOv3（dino.txt 变体）做开放词表 HOI 检测——用 backbone 做精细定位、用文本对齐的 vision head 做开放词表交互分类，并通过"把交互查询和图像 token 一起塞进冻结 vision head"来弥合两者的表征鸿沟，仅训练少量参数就在 SWiG-HOI 和 HICO-DET 上刷到 SOTA。

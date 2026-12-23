@@ -13,13 +13,17 @@ tags:
   - "序列模型理论"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Parallel Duality in Prefix Scannable Models
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tuLF84azND](https://openreview.net/forum?id=tuLF84azND)  
 **代码**: 暂未公开（作者承诺接收后公开）  
 **领域**: LLM效率 / 高效序列建模  
-**关键词**: 前缀扫描, 高效推理, 状态空间模型, 线性注意力, 序列模型理论
+**关键词**: 前缀扫描, 高效推理, 状态空间模型, 线性注意力, 序列模型理论  
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/](https://papernotes.org/ICLR2026/llm_efficiency/sequential_parallel_duality_in_prefix_scannable_models/)  
 
 ## 一句话总结
 这篇论文用并行前缀扫描统一刻画了“训练可并行、推理可流式”的高效序列模型，并把这一类模型推广到允许非结合聚合算子的 Prefix-Scannable Models，使 Transformer 风格的 softmax 聚合也能在固定 chunk 下获得近似线性训练和 $O(\log n)$ 记忆的流式推理。

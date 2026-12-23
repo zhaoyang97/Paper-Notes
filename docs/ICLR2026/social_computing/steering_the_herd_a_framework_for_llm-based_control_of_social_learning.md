@@ -13,12 +13,16 @@ tags:
   - "贝叶斯说服"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering the Herd: A Framework for LLM-Based Control of Social Learning
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RtS4UqSmNt](https://openreview.net/forum?id=RtS4UqSmNt)  
 **领域**: LLM 社会计算 / 信息设计 / 社会学习  
-**关键词**: 社会学习, 信息中介, LLM 规划者, 信息级联, 贝叶斯说服
+**关键词**: 社会学习, 信息中介, LLM 规划者, 信息级联, 贝叶斯说服  
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/](https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/)  
 
 ## 一句话总结
 本文把"LLM 作为信息中介"形式化为一个**受控序列社会学习**模型——规划者只能调节每个个体私有信号的精度（不能造假、不能偏选），而个体在私有信号之外还会观察前人的行动来更新公共信念；作者证明了利他规划者价值函数的凸性、刻画了利他与有偏两类规划者的最优策略（有偏者甚至会主动"模糊"信息），并用 LLM 同时扮演规划者和个体跑仿真，发现 LLM 规划者涌现出的策略与理论最优高度吻合。

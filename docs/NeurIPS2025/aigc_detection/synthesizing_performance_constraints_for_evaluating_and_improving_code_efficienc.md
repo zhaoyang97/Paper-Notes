@@ -13,6 +13,9 @@ tags:
   - "PerfForge"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Performance Constraints for Evaluating and Improving Code Efficiency
 
 **会议**: NeurIPS 2025  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/UChiSeclab/perfforge](https://github.com/UChiSeclab/perfforge)  
 **领域**: AIGC检测  
 **关键词**: 性能约束合成, 代码效率评估, Fuzzing, LLM代码优化, PerfForge  
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/](https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/)  
 
 ## 一句话总结
 提出Wedge框架——通过LLM合成性能刻画约束（performance-characterizing constraints）指导约束感知模糊测试，生成能暴露代码性能瓶颈的压力测试输入，构建PerfForge基准，使LLM代码优化器（如Effi-Learner）多减24% CPU指令。

@@ -13,13 +13,17 @@ tags:
   - "优势重加权"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization
 
 **会议**: ICML 2026  
 **arXiv**: [2602.10635](https://arxiv.org/abs/2602.10635)  
 **代码**: https://github.com/MIT-MI/human_behavior_atlas  
 **领域**: 人体理解 / 社会行为分析 / 多模态基础模型 / 推理式强化学习  
-**关键词**: 社会智能, 行为基础模型, 异构 RL, GRPO 改进, 优势重加权
+**关键词**: 社会智能, 行为基础模型, 异构 RL, GRPO 改进, 优势重加权  
+**网页版**: [https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/](https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/)  
 
 ## 一句话总结
 针对社会行为数据天然异构（10 个任务跨情感/认知/病理/社交，模态横跨语音/视觉/文本）导致 GRPO 类推理 RL 学习信号被少数任务主导的问题，本文提出 HARPO，通过用优势幅值近似各 sample 与各 task 对策略更新的贡献，再以"几何均值参照 + 倒数比"得到结构化调制因子并加上惯性平滑，在 Qwen 2.5-Omni-7B 上训出 OmniSapiens-7B 2.0，多任务平均排名第 1，零样本 5 任务全胜，推理一致性从 66.5% 提到 87.7%，token 数压到 19.86。

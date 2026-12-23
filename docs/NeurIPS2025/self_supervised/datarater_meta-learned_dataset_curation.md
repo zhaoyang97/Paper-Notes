@@ -13,13 +13,17 @@ tags:
   - "预训练效率"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataRater: Meta-Learned Dataset Curation
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17895](https://arxiv.org/abs/2505.17895)  
 **代码**: 无  
 **领域**: 数据筛选 / 元学习 / 大语言模型预训练  
-**关键词**: 数据筛选, 元学习, 元梯度, 数据质量评估, 预训练效率
+**关键词**: 数据筛选, 元学习, 元梯度, 数据质量评估, 预训练效率  
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/](https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/)  
 
 ## 一句话总结
 提出 DataRater，一个基于元梯度（meta-gradient）的数据价值评估框架，通过元学习自动为每个训练数据点打分并过滤低质量数据，在多个预训练数据集上实现最高 46.6% 的净计算量节省，且在 400M 内部模型上训练的 DataRater 可直接泛化到 50M–1B 规模的 LLM 训练中。

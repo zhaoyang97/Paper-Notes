@@ -13,13 +13,17 @@ tags:
   - "nuScenes"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/hybriddrivevla_vision-language-action_model_with_visual_cot_reasoning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/hybriddrivevla_vision-language-action_model_with_visual_cot_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridDriveVLA: Vision-Language-Action Model with Visual CoT reasoning and ToT Evaluation for Autonomous Driving
 
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 自动驾驶 / VLA / 多模态VLM  
-**关键词**: 视觉链式思维, 树式思维评估, 端到端驾驶, 轨迹规划, nuScenes
+**关键词**: 视觉链式思维, 树式思维评估, 端到端驾驶, 轨迹规划, nuScenes  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/hybriddrivevla_vision-language-action_model_with_visual_cot_reasoning/](https://papernotes.org/CVPR2026/autonomous_driving/hybriddrivevla_vision-language-action_model_with_visual_cot_reasoning/)  
 
 ## 一句话总结
 HybridDriveVLA 把传统驾驶 VLA 里"图像转文本再做 CoT 推理"换成在视觉域里直接预测未来场景（V-CoT），并用一套树式思维的多轨迹评估（ToT-Evaluation）按安全/进度/舒适三个维度逐点打分、选最优航点序列，在 nuScenes 上把自回归 VLA 的平均碰撞率压到 0.17%。

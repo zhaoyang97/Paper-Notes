@@ -13,13 +13,17 @@ tags:
   - "render text-as-image"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Content, Different Answers: Cross-Modal Inconsistency in MLLMs
 
 **会议**: CVPR2026  
 **arXiv**: [2512.08923](https://arxiv.org/abs/2512.08923)  
 **代码**: https://github.com/angelavansprang/Same-Content-Different-Answers  
 **领域**: 多模态VLM  
-**关键词**: 跨模态一致性、模态鸿沟、benchmark、OCR、render text-as-image
+**关键词**: 跨模态一致性、模态鸿沟、benchmark、OCR、render text-as-image  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/)  
 
 ## 一句话总结
 作者提出 REST / REST+ 两个 benchmark，把同一道题分别以「纯文本 / 纯图像（渲染成图）/ 图文混合」三种形态喂给 MLLM，并在严格控制 OCR 正确的前提下度量「同样的内容、不同的答案」这一跨模态不一致现象——评测 15 个前沿 MLLM 发现没有一个能在三种模态上稳定一致（不一致率至少 ~10%，最差超 80%），且模型普遍更偏好文本模态，而这种不一致与模型内部图文表征的余弦相似度（模态鸿沟）显著相关。

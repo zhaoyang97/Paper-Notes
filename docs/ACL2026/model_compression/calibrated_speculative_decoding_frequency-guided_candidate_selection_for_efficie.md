@@ -13,13 +13,17 @@ tags:
   - "训练免"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrated Speculative Decoding: Frequency-Guided Candidate Selection for Efficient Inference
 
 **会议**: ACL 2026  
 **arXiv**: [2604.13634](https://arxiv.org/abs/2604.13634)  
 **代码**: 无  
 **领域**: 模型压缩  
-**关键词**: 推测解码, 虚假拒绝, 在线校正记忆, 语义一致性门控, 训练免
+**关键词**: 推测解码, 虚假拒绝, 在线校正记忆, 语义一致性门控, 训练免  
+**网页版**: [https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/](https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/)  
 
 ## 一句话总结
 CSD 提出一种训练免的推测解码增强框架，通过在线校正记忆（OCM）记录高频拒绝模式提供救援候选，再用语义一致性门控（SCG）基于概率比验证候选可靠性，将推测解码的吞吐量提升至最高 2.33×，同时在 HumanEval 和 MATH500 上甚至提升了准确率。

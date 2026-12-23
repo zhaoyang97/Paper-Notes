@@ -13,13 +13,17 @@ tags:
   - "LLM安全"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMA: Simple yet Effective Learning for Multi-Turn Jailbreak Attacks
 
 **会议**: ICLR 2026  
 **arXiv**: [2602.06854](https://arxiv.org/abs/2602.06854)  
 **代码**: [https://github.com/fmmarkmq/SEMA](https://github.com/fmmarkmq/SEMA)  
 **领域**: 对齐RLHF  
-**关键词**: 多轮越狱攻击, 强化学习红队, 意图漂移, 开环攻击, LLM安全
+**关键词**: 多轮越狱攻击, 强化学习红队, 意图漂移, 开环攻击, LLM安全  
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/](https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/)  
 
 ## 一句话总结
 提出 SEMA 框架，通过预填充自调优和带意图漂移感知奖励的 RL 两阶段训练，在无需任何现有攻击策略或外部数据的条件下，训练出能自动生成多轮越狱攻击的 attacker，在 AdvBench 上跨三个受害模型平均 ASR@1 达 80.1%，超越 SOTA 33.9%。

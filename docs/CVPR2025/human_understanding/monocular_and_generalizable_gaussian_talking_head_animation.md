@@ -14,13 +14,17 @@ tags:
   - "可泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGGTalk: Monocular and Generalizable Gaussian Talking Head Animation
 
 **会议**: CVPR 2025  
 **arXiv**: [2504.00665](https://arxiv.org/abs/2504.00665)  
 **代码**: [项目主页](https://scut-mmpr.github.io/MGGTalk-Homepage/)  
 **领域**: 人体理解  
-**关键词**: 说话头生成, 3D高斯溅射, 单目训练, 面部对称先验, 深度估计, 可泛化
+**关键词**: 说话头生成, 3D高斯溅射, 单目训练, 面部对称先验, 深度估计, 可泛化  
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/](https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/)  
 
 ## 一句话总结
 

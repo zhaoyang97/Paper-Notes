@@ -13,13 +13,17 @@ tags:
   - "强化学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexGuard: Continuous Risk Scoring for Strictness-Adaptive LLM Content Moderation
 
 **会议**: ACL 2026  
 **arXiv**: [2602.23636](https://arxiv.org/abs/2602.23636)  
 **代码**: [GitHub](https://github.com/)  
 **领域**: AI 安全 / 内容审核  
-**关键词**: 内容审核, 连续风险评分, 严格度自适应, LLM 安全, 强化学习
+**关键词**: 内容审核, 连续风险评分, 严格度自适应, LLM 安全, 强化学习  
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/](https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/)  
 
 ## 一句话总结
 

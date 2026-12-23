@@ -13,13 +13,17 @@ tags:
   - "提示学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GASS: Geometry-Aware Spherical Sampling for Disentangled Diversity Enhancement in Text-to-Image Generation
 
 **会议**: ICML 2026  
 **arXiv**: [2602.17200](https://arxiv.org/abs/2602.17200)  
 **代码**: https://github.com/L-YeZhu/GASS_T2I (有)  
 **领域**: 扩散模型 / 图像生成  
-**关键词**: T2I 多样性、CLIP 球面几何、正交分解、推理时引导、prompt 无关变化
+**关键词**: T2I 多样性、CLIP 球面几何、正交分解、推理时引导、prompt 无关变化  
+**网页版**: [https://papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/](https://papernotes.org/ICML2026/image_generation/gass_geometry-aware_spherical_sampling_for_disentangled_diversity_enhancement_in/)  
 
 ## 一句话总结
 作者把 T2I 同 prompt 下的样本多样性投到 CLIP 单位超球面上，沿"文本方向 $\mathbf{e}_t$"与"正交主残差方向 $\mathbf{u}_{\text{ind}}$"分别拉开投影展度，并通过对预测干净图 $\hat{x}_{0|t}$ 做梯度优化把这种几何展开搬回扩散/流采样轨迹，在 SD2.1 与 SD3-M 上同时提升 prompt 相关（姿态、构图）与 prompt 无关（背景、风格）的多样性，几乎不损质量与对齐。

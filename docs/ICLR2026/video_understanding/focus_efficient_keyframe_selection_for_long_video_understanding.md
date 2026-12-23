@@ -13,6 +13,9 @@ tags:
   - "训练无关"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCUS: Efficient Keyframe Selection for Long Video Understanding
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 视频理解 / 多模态大模型  
 **关键词**: 关键帧选择, 长视频理解, 多臂老虎机, 纯探索, 训练无关  
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/](https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/)  
 
 ## 一句话总结
 FOCUS 把"在严格 token 预算下挑出与问题最相关的视频帧"重新表述为多臂老虎机里的组合纯探索（CPE）问题——把短时片段当成臂、用经验均值加 Bernstein 置信半径自适应分配打分预算，从而在只看不到 2% 帧的情况下显著提升长视频问答精度。

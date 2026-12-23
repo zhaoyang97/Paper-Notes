@@ -14,13 +14,17 @@ tags:
   - "遗憾界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Thompson Sampling via Generation of Missing Data
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07064](https://arxiv.org/abs/2502.07064)  
 **代码**: 待确认  
 **领域**: 生成模型 / 决策系统 / 上下文老虎机  
-**关键词**: Thompson sampling, contextual bandit, 生成模型, missing data imputation, 元学习, 遗憾界
+**关键词**: Thompson sampling, contextual bandit, 生成模型, missing data imputation, 元学习, 遗憾界  
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/](https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/)  
 
 ## 一句话总结
 提出 Generative Thompson Sampling (TS-Gen)，将上下文老虎机中的不确定性建模为缺失数据而非未知参数，通过生成模型对缺失结果做自回归填充来实现 Thompson 采样，建立了与离线预测损失直接挂钩的遗憾界。

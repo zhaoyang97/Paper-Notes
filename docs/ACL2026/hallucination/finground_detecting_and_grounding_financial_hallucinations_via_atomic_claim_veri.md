@@ -13,13 +13,17 @@ tags:
   - "知识蒸馏"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinGround: Detecting and Grounding Financial Hallucinations via Atomic Claim Verification
 
 **会议**: ACL 2026  
 **arXiv**: [2604.23588](https://arxiv.org/abs/2604.23588)  
 **代码**: 未公开  
 **领域**: 幻觉检测  
-**关键词**: 金融问答, 原子断言验证, 公式重构, 表格 attribution, 知识蒸馏
+**关键词**: 金融问答, 原子断言验证, 公式重构, 表格 attribution, 知识蒸馏  
+**网页版**: [https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/](https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/)  
 
 ## 一句话总结
 FinGround 是一个面向金融文档问答的三阶段 "verify-then-ground" pipeline：(1) finance-aware 混合检索；(2) 把答案拆成原子 claim 并按"数值/时间/实体属性/比较/监管/计算"六类 taxonomy 用 type-routed 策略验证 (其中 computational claim 用公式重构 + 算术再校验)；(3) 对未支持的 claim 进行 grounded 重写并加段/单元格级引用——把 GPT-4o 蒸馏到 8B 检测器实现 91.4% F1、18× 加速，端到端将 hallucination rate 相比 GPT-4o+CoT 降 78%。

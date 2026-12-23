@@ -13,13 +13,17 @@ tags:
   - "6-DoF"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESPIRE: A Diagnostic Benchmark for Embodied Spatial Reasoning of Vision-Language Models
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.13033](https://arxiv.org/abs/2603.13033)  
 **代码**: [github.com/spatigen/espire](https://github.com/spatigen/espire)  
 **领域**: 多模态VLM  
-**关键词**: 空间推理, 具身智能, VLM 基准, 机器人操作, 6-DoF
+**关键词**: 空间推理, 具身智能, VLM 基准, 机器人操作, 6-DoF  
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/](https://papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/)  
 
 ## 一句话总结
 

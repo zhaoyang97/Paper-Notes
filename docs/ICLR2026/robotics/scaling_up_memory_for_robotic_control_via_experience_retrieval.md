@@ -13,6 +13,9 @@ tags:
   - "VLA"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling up Memory for Robotic Control via Experience Retrieval
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: 见项目页  
 **领域**: 机器人控制 / 记忆检索  
 **关键词**: 长程机器人操控、视觉记忆、关键帧检索、层级策略、VLA  
+**网页版**: [https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/](https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/)  
 
 ## 一句话总结
 MemER 把长程机器人任务里的“记住过去”拆给一个高层 VLM 来做：它从最近观测中提名任务相关关键帧、用轻量时间聚类压成稳定视觉记忆，再把当前子任务交给低层 VLA 执行，从而在三类真实长程操控任务上接近人类高层策略表现。

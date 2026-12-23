@@ -13,13 +13,17 @@ tags:
   - "MLLM evaluation"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World
 
 **会议**: CVPR 2026  
 **arXiv**: [2603.12746](https://arxiv.org/abs/2603.12746)  
 **代码**: [https://dyn-bench.github.io/](https://dyn-bench.github.io/)  
 **领域**: 多模态VLM / 视频时空推理  
-**关键词**: 4D dynamics, Dyn-Bench benchmark, spatio-temporal reasoning, dynamic grounding, MLLM evaluation
+**关键词**: 4D dynamics, Dyn-Bench benchmark, spatio-temporal reasoning, dynamic grounding, MLLM evaluation  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
 
 ## 一句话总结
 提出 Dyn-Bench——一个面向 4D 物理世界动态理解的大规模基准（1k 视频、7k VQA 对、3k 动态 grounding 对），系统评估了通用/空间/区域级 MLLM 的时空推理能力，发现现有模型无法同时维持推理和 grounding 的一致性，并提出 Mask-Guided Fusion 和 ST-TCM 两种结构化集成方法显著提升动态感知。

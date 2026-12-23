@@ -13,13 +13,17 @@ tags:
   - "bilevel optimization"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models are Demonstration Pre-Selectors for Themselves
 
 **会议**: ICML 2025  
 **arXiv**: [2506.06033](https://arxiv.org/abs/2506.06033)  
 **代码**: 无  
 **领域**: LLM预训练  
-**关键词**: in-context learning, demonstration selection, data pre-selection, sufficiency & necessity, bilevel optimization
+**关键词**: in-context learning, demonstration selection, data pre-selection, sufficiency & necessity, bilevel optimization  
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/](https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/)  
 
 ## 一句话总结
 

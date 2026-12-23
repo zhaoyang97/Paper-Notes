@@ -13,6 +13,9 @@ tags:
   - "多实体增强"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Resolving Pitfalls of Knowledge-Based VQA Benchmarks: Auditing, Repairing, and Augmenting
 
 **会议**: ECCV 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [GitHub](https://github.com/VAN-QIAN/ECCV26-ARA)  
 **领域**: 多模态VLM  
 **关键词**: KB-VQA, 基准测试审计, 答案-证据对齐, 接地消歧, 多实体增强  
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/](https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/)  
 
 ## 一句话总结
 对知识驱动视觉问答（KB-VQA）基准 InfoSeek 和 E-VQA 进行系统性审计，揭示答案-证据错位、问题欠指定和单实体视觉捷径三类普遍缺陷，提出四阶段修复协议和受控多实体增强协议，实验表明修复后模型排名反转、增强后检索召回和 QA 精度大幅下降，说明当前 KB-VQA 评估对知识接地推理能力的衡量严重失真。

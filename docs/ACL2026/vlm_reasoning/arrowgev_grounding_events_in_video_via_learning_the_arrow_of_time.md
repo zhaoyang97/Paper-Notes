@@ -13,13 +13,17 @@ tags:
   - "时序理解"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArrowGEV: Grounding Events in Video via Learning the Arrow of Time
 
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.06559](https://arxiv.org/abs/2601.06559)  
 **代码**: [有](https://arxiv.org/abs/2601.06559)（Code / Model / Data 均公开）  
 **领域**: Video Understanding  
-**关键词**: 视频事件定位, 时间方向性, 强化学习, 视觉语言模型, 时序理解
+**关键词**: 视频事件定位, 时间方向性, 强化学习, 视觉语言模型, 时序理解  
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/](https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/)  
 
 ## 一句话总结
 

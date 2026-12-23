@@ -13,6 +13,9 @@ tags:
   - "触觉表征"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework
 
 **会议**: ICLR 2027  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=CewABh0Frn](https://openreview.net/forum?id=CewABh0Frn)  
 **论文**: [Project Page](https://fvl-repo.github.io/OpenViTac/)  
 **领域**: 机器人/具身智能  
-**关键词**: 视触觉操作, 具身智能基准, VTLA, 仿真真机联合训练, 触觉表征
+**关键词**: 视触觉操作, 具身智能基准, VTLA, 仿真真机联合训练, 触觉表征  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/](https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/)  
 
 ## 一句话总结
 本文提出面向仿真与真机对齐的统一视触觉操作基准 OpenViTac（覆盖 4 大触觉能力、11 个仿真任务与 8 个配对真机任务），并基于对预训练 VLA 触觉适配设计空间的系统研究构建出 OpenVTLA，在仿真和真机上分别取得 68.7% 和 54.6% 的平均成功率，同时验证了仿真-真机联合训练对真机泛化与光照鲁棒性的显著增益。

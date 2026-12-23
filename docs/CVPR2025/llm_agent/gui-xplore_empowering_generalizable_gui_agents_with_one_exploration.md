@@ -13,13 +13,17 @@ tags:
   - "多任务评估"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-Xplore: Empowering Generalizable GUI Agents with One Exploration
 
 **会议**: CVPR 2025  
 **arXiv**: [2503.17709](https://arxiv.org/abs/2503.17709)  
 **代码**: 待确认  
 **领域**: LLM Agent  
-**关键词**: GUI Agent, 跨应用泛化, 探索视频, 图引导推理, 多任务评估
+**关键词**: GUI Agent, 跨应用泛化, 探索视频, 图引导推理, 多任务评估  
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/](https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/)  
 
 ## 一句话总结
 提出 GUI-Xplore 数据集（312 个应用、32K+ QA 对、五层级任务）和 Xplore-Agent 框架（Action-aware GUI 建模 + GUI Transition Graph 推理），通过模拟"先探索再推理"的人类策略，在陌生应用上比 SOTA GUI Agent 提升约 10% StepSR。

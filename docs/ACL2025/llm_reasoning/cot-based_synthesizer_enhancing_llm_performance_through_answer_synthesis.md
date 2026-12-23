@@ -13,13 +13,17 @@ tags:
   - "reward model"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-based Synthesizer: Enhancing LLM Performance through Answer Synthesis
 
 **会议**: ACL 2025  
 **arXiv**: [2501.01668](https://arxiv.org/abs/2501.01668)  
 **代码**: [https://github.com/RUCKBReasoning/CoT-based-Synthesizer](https://github.com/RUCKBReasoning/CoT-based-Synthesizer)  
 **领域**: LLM推理  
-**关键词**: inference scaling, answer synthesis, chain-of-thought, self-consistency, reward model
+**关键词**: inference scaling, answer synthesis, chain-of-thought, self-consistency, reward model  
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/](https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/)  
 
 ## 一句话总结
 提出 CoT-based Synthesizer——一种新的推理扩展策略，通过利用 CoT 推理分析多个候选回答的互补信息来合成更优的最终答案，即便所有候选回答都是错误的也能综合出正确答案，在 MATH500 上对 Llama3-8B 提升 11.8%、对 GPT-4o 提升 10.3%。

@@ -13,13 +13,17 @@ tags:
   - "参数冲突"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds
 
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oJAIjUDxkZ](https://openreview.net/forum?id=oJAIjUDxkZ)  
 **代码**: 无  
 **领域**: Agent / 多模态VLM  
-**关键词**: 通用智能体, GUI Agent, 具身智能, MoE, 参数冲突
+**关键词**: 通用智能体, GUI Agent, 具身智能, MoE, 参数冲突  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/](https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/)  
 
 ## 一句话总结
 针对「把 GUI 操作数据和具身机器人数据混在一起训练反而互相拖后腿」的现象，本文发现两类数据在浅层协同、深层冲突（类比人脑「大脑—小脑」分工），提出 Layer-heterogeneity MoE——浅层共享参数吃协同、深层分离参数避冲突，再统一两类任务的动作空间收集大规模数据，训出一个在 GUI 和具身任务上都超过各自专用 SOTA 的通用智能体 OmniActor。

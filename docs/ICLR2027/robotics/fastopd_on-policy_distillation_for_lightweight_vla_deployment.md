@@ -13,13 +13,17 @@ tags:
   - "机器人操作"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastOPD: On-Policy Distillation for Lightweight VLA Deployment
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.02832](https://arxiv.org/abs/2610.02832)  
 **OpenReview**: [https://openreview.net/forum?id=ccYdNI4WnD](https://openreview.net/forum?id=ccYdNI4WnD)  
 **领域**: 机器人  
-**关键词**: 视觉-语言-动作模型、在线策略蒸馏、流映射、少步生成、机器人操作
+**关键词**: 视觉-语言-动作模型、在线策略蒸馏、流映射、少步生成、机器人操作  
+**网页版**: [https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/](https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/)  
 
 ## 一句话总结
 FastOPD 将单状态在线策略速度场蒸馏与任意区间自一致性约束结合，把 3B–6B 参数的大型 VLA/WAM 教师高效蒸馏到 451M 参数的少步流映射学生模型中，在 LIBERO 上仅用 2 步推理即可保留 $\pi_{0.5}$ 84% 的成功率并降低 78.1% 延迟，同时训练速度较常规在线策略蒸馏提升 5.7 倍。

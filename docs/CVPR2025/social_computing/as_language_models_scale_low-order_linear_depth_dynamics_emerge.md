@@ -13,13 +13,17 @@ tags:
   - "Scaling Law"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # As Language Models Scale, Low-order Linear Depth Dynamics Emerge
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12541](https://arxiv.org/abs/2603.12541)  
 **代码**: 待确认  
 **领域**: 社会计算  
-**关键词**: Transformer动力学, 线性代理模型, Activation Steering, 系统辨识, Scaling Law
+**关键词**: Transformer动力学, 线性代理模型, Activation Steering, 系统辨识, Scaling Law  
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/](https://papernotes.org/CVPR2025/social_computing/as_language_models_scale_low-order_linear_depth_dynamics_emerge/)  
 
 ## 一句话总结
 将 Transformer 的深度方向视为离散时间动力系统，发现在给定上下文内可以用仅 32 维的线性状态空间代理模型高精度预测层间灵敏度曲线（Spearman 达 0.99），而且令人惊讶的是：**模型越大，低阶线性代理越准确**——这是一条新的 scaling law。

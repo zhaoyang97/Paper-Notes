@@ -13,13 +13,17 @@ tags:
   - "多视角"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General Process Reward Modeling for Robotic Reinforcement Learning
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_General_Process_Reward_Modeling_for_Robotic_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://robo-dopamine.github.io （项目页）  
 **领域**: 机器人 / 强化学习 / 奖励建模  
-**关键词**: 过程奖励模型, 机器人操作, 强化学习, 奖励塑形, 多视角
+**关键词**: 过程奖励模型, 机器人操作, 强化学习, 奖励塑形, 多视角  
+**网页版**: [https://papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/](https://papernotes.org/CVPR2026/robotics/general_process_reward_modeling_for_robotic_reinforcement_learning/)  
 
 ## 一句话总结
 提出 Robo-Dopamine：先用 3,400 小时多视角视频训练一个"步进式、跨任务"的通用进度奖励模型 GRM，再配一套有理论保证的"策略不变奖励塑形"把稠密信号喂给 RL，让真机策略在单条示范 + 约 150 次在线 rollout（约 1 小时）内从近乎 0 涨到 95% 成功率。

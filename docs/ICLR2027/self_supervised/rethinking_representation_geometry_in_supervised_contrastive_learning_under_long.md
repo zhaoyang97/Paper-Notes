@@ -13,13 +13,17 @@ tags:
   - "结构平衡"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data
 
 **会议**: ICLR 2027  
 **arXiv**: [2610.32039](https://arxiv.org/abs/2610.32039)  
 **OpenReview**: [https://openreview.net/forum?id=1gOKz5MrW4](https://openreview.net/forum?id=1gOKz5MrW4)  
 **领域**: 自监督/表示学习  
-**关键词**: 监督对比学习, 长尾识别, 表征几何, 正单纯形, 结构平衡
+**关键词**: 监督对比学习, 长尾识别, 表征几何, 正单纯形, 结构平衡  
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/](https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/)  
 
 ## 一句话总结
 本文建立了长尾分布下监督对比学习表征几何的理论分析框架，证明 SCL 和 BCL 在全局最优处均无法形成正单纯形，并提出结构平衡与完全平衡对比学习（FBCL），在理论上保证正单纯形为全局最优解，并在 ImageNet-LT、iNaturalist 及 11 个下游迁移任务上取得一致提升。

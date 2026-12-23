@@ -13,13 +13,17 @@ tags:
   - "Flow Matching"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompoSIA: Composing Driving Worlds through Disentangled Control for Adversarial Scenario Generation
 
 **会议**: CVPR 2025  
 **arXiv**: [2603.12864](https://arxiv.org/abs/2603.12864)  
 **代码**: [GitHub](https://github.com/Yifever20002/CompoSIA)  
 **领域**: 自动驾驶 / 视频生成 / 场景仿真  
-**关键词**: 驾驶世界模型, 解耦控制, 对抗场景生成, 身份注入, Flow Matching
+**关键词**: 驾驶世界模型, 解耦控制, 对抗场景生成, 身份注入, Flow Matching  
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/](https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/)  
 
 ## 一句话总结
 CompoSIA 提出一种基于 Flow Matching DiT 的组合式驾驶视频生成框架，通过解耦结构（3D bbox）、身份（单参考图像）和自车动作（相机轨迹）三类控制信号的注入方式，实现精细独立控制和组合编辑，用于系统化合成对抗性驾驶场景，FVD 提升 17%，碰撞率增加 173%。

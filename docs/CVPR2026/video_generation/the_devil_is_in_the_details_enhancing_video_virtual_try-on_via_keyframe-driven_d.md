@@ -13,13 +13,17 @@ tags:
   - "background integrity"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in the Details: Enhancing Video Virtual Try-On via Keyframe-Driven Details Injection
 
 **会议**: CVPR2026  
 **arXiv**: [2512.20340](https://arxiv.org/abs/2512.20340)  
 **代码**: [ViT-HD Dataset](https://huggingface.co/datasets/zijiyingcai/ViT-HD)  
 **领域**: 视频生成  
-**关键词**: video virtual try-on, diffusion transformer, keyframe injection, garment fidelity, background integrity
+**关键词**: video virtual try-on, diffusion transformer, keyframe injection, garment fidelity, background integrity  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/](https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/)  
 
 ## 一句话总结
 

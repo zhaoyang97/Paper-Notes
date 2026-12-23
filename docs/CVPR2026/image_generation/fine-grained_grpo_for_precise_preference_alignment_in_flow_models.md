@@ -13,13 +13,17 @@ tags:
   - "多粒度去噪"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained GRPO for Precise Preference Alignment in Flow Models
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Fine-Grained_GRPO_for_Precise_Preference_Alignment_in_Flow_Models_CVPR_2026_paper.html)  
 **代码**: https://bujiazi.github.io/g2rpo.github.io/ (项目页)  
 **领域**: 扩散模型 / 对齐RLHF  
-**关键词**: GRPO, 流模型对齐, 稀疏奖励, 信用分配, 多粒度去噪
+**关键词**: GRPO, 流模型对齐, 稀疏奖励, 信用分配, 多粒度去噪  
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/](https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/)  
 
 ## 一句话总结
 G²RPO（Granular-GRPO）把 flow 模型 GRPO 训练里"每步都注入 SDE 噪声、再把终点奖励均摊回每步"的稀疏奖励范式，改成"只在单步注入随机、其余步骤走确定性 ODE"，并对同一去噪方向用多种去噪粒度算优势再融合，从而给每个采样方向打出更准、更全面的奖励信号，在 Flux.1-dev 上把 HPS、ImageReward、Unified Reward 等多个 in-/out-domain 指标都刷过了 DanceGRPO 和 MixGRPO。

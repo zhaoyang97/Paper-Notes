@@ -13,13 +13,17 @@ tags:
   - "时序一致性"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-to-Bokeh: Arbitrary-Subject Video Refocusing with Video Diffusion Model
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h05AulYT7g](https://openreview.net/forum?id=h05AulYT7g)  
 **代码**: 待确认（论文提供 project page）  
 **领域**: 视频生成 / 扩散模型 / 计算摄影  
-**关键词**: 视频虚化, 多平面图像(MPI), 单步扩散, 焦平面控制, 时序一致性
+**关键词**: 视频虚化, 多平面图像(MPI), 单步扩散, 焦平面控制, 时序一致性  
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/](https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/)  
 
 ## 一句话总结
 Any-to-Bokeh 把"视频重对焦/散景渲染"建模成一个由焦平面自适应 MPI 几何先验引导的**单步**视频扩散过程，让用户对任意输入视频自由指定焦平面和虚化强度，并通过三阶段渐进训练 + 加权重叠推理解决时序闪烁问题，在合成与真实数据上全面超越此前的图像/MPI 散景方法。

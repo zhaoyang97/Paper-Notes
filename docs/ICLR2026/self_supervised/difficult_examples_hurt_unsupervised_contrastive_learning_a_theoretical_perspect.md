@@ -13,13 +13,17 @@ tags:
   - "理论界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective
 
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2501.01317](https://arxiv.org/abs/2501.01317)  
 **代码**: 未公开  
 **领域**: 自监督学习 / 对比学习 / 理论分析  
-**关键词**: 对比学习, 困难样本, 相似度图模型, 温度缩放, 理论界
+**关键词**: 对比学习, 困难样本, 相似度图模型, 温度缩放, 理论界  
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/](https://papernotes.org/ICLR2026/self_supervised/difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/)  
 
 ## 一句话总结
 通过相似度图模型理论分析严格证明"困难样本"（跨类高相似度样本对）会损害无监督对比学习性能——困难样本使泛化误差界严格恶化，提出删除困难样本、调节 margin 和温度缩放三种理论指导的缓解策略，在 TinyImageNet 上带来高达 10.42% 的线性探测准确率提升。这一发现是反直觉的：深度学习中通常"更多数据更好"，但对比学习中精心移除困难样本反而有益。

@@ -13,6 +13,9 @@ tags:
   - "离线目标条件RL"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laplacian Representations for Decision-Time Planning
 
 **会议**: ICML 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: https://github.com/machado-research/ALPS  
 **领域**: 强化学习 / 表示学习 / 基于模型的RL  
 **关键词**: Laplacian表示、分层规划、决策时规划、CEM、离线目标条件RL  
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/](https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/)  
 
 ## 一句话总结
 本文提出 ALPS，将图 Laplacian 的特征向量空间（缩放后近似 commute-time distance）作为分层决策时规划的潜空间，先用 k-means 在该空间发现子目标并跑 Dijkstra 生成高层路径，再用带行为先验的 CEM 在原始状态空间做短程低层规划，在 OGBench 的离线目标条件 RL 上首次让基于模型的规划方法系统性击败 model-free SOTA。

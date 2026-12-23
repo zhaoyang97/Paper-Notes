@@ -13,13 +13,17 @@ tags:
   - "Newtonian mechanics"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Has a Foundation Model Found? Using Inductive Bias to Probe for World Models
 
 **会议**: ICML 2025  
 **arXiv**: [2507.06952](https://arxiv.org/abs/2507.06952)  
 **代码**: [https://github.com/keyonvafa/inductive-bias-probes](https://github.com/keyonvafa/inductive-bias-probes)  
 **领域**: 自监督学习  
-**关键词**: world model, foundation model, inductive bias, sequence prediction, Newtonian mechanics
+**关键词**: world model, foundation model, inductive bias, sequence prediction, Newtonian mechanics  
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/](https://papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/)  
 
 ## 一句话总结
 

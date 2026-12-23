@@ -13,13 +13,17 @@ tags:
   - "时序解耦"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Concepts from Images and Videos via Concept-prompt Binding
 
 **会议**: CVPR 2026  
 **arXiv**: [2512.09824](https://arxiv.org/abs/2512.09824)  
 **代码**: [项目页面](https://refkxh.github.io/BiCo_Webpage)  
 **领域**: 视频生成  
-**关键词**: 视觉概念组合, 扩散 Transformer, 视频个性化, 概念绑定, 时序解耦
+**关键词**: 视觉概念组合, 扩散 Transformer, 视频个性化, 概念绑定, 时序解耦  
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/](https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/)  
 
 ## 一句话总结
 提出 Bind & Compose (BiCo)，一种one-shot方法，通过层次化binder结构将视觉概念绑定到prompt token，并通过token组合实现图像-视频概念的灵活组合，在概念一致性、prompt保真度和运动质量上全面超越前作。

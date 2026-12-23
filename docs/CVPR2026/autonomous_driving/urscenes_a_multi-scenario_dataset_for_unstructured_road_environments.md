@@ -13,13 +13,17 @@ tags:
   - "占用预测"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URScenes: A Multi-scenario Dataset for Unstructured Road Environments
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_URScenes_A_Multi-scenario_Dataset_for_Unstructured_Road_Environments_CVPR_2026_paper.html)  
 **代码**: http://www.sav-lab.com （数据与工具包，⚠️ 以原文为准）  
 **领域**: 自动驾驶 / 感知数据集  
-**关键词**: 非结构化道路, 露天矿场, 多模态感知, 3D目标检测, 占用预测
+**关键词**: 非结构化道路, 露天矿场, 多模态感知, 3D目标检测, 占用预测  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/](https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/)  
 
 ## 一句话总结
 URScenes 是首个面向非结构化道路环境（以露天矿场为代表）的多场景开源多模态感知数据集，用矿卡和宽体车两类平台采集了覆盖晴/阴/雨/雪/雾/扬尘/强光/夜间八种天气光照条件的 472 个场景，统一支持 3D 目标检测、多目标跟踪和 3D 占用预测三大任务，并提供针对矿区物体尺寸特点重新设计的评测指标和到 nuScenes/KITTI/Waymo 的格式转换工具。

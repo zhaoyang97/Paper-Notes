@@ -13,13 +13,17 @@ tags:
   - "熵风险值(EVaR)"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Averse Total-Reward Reinforcement Learning
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21683](https://arxiv.org/abs/2506.21683)  
 **代码**: [有](https://github.com/suxh2019/ERM_EVaR_Q)  
 **领域**: 强化学习 / 风险规避  
-**关键词**: 风险规避RL, 总奖励准则, Q-learning, 熵风险度量(ERM), 熵风险值(EVaR)
+**关键词**: 风险规避RL, 总奖励准则, Q-learning, 熵风险度量(ERM), 熵风险值(EVaR)  
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/)  
 
 ## 一句话总结
 

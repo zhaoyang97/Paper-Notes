@@ -13,13 +13,17 @@ tags:
   - "LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Understand the Cognitive Tasks Given to Them? Investigations with the N-Back Paradigm
 
 **会议**: ACL 2025  
 **arXiv**: [2412.18120](https://arxiv.org/abs/2412.18120)  
 **代码**: [https://github.com/hxiaoyang/lm-nback](https://github.com/hxiaoyang/lm-nback)  
 **领域**: LLM/NLP - 认知评估  
-**关键词**: cognitive evaluation, N-back, working memory, task comprehension, LLM
+**关键词**: cognitive evaluation, N-back, working memory, task comprehension, LLM  
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/)  
 
 ## 一句话总结
 通过 N-back 范式系统分析多个 LLM 的认知任务表现，发现性能低下的主因是任务理解不足和任务集维持失败，而非工作记忆容量限制，最佳模型（Llama 3.1 70b）在课程学习辅助下甚至能完成 10-back 任务（准确率 84.75%）。

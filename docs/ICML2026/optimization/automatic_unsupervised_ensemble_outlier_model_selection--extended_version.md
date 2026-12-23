@@ -13,13 +13,17 @@ tags:
   - "自适应停止"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Unsupervised Ensemble Outlier Model Selection–Extended Version
 
 **会议**: ICML2026  
 **arXiv**: [2605.16567](https://arxiv.org/abs/2605.16567)  
 **代码**: 待确认  
 **领域**: 异常检测  
-**关键词**: 无监督异常检测, 集成模型选择, 元学习, 次模优化, 自适应停止
+**关键词**: 无监督异常检测, 集成模型选择, 元学习, 次模优化, 自适应停止  
+**网页版**: [https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/](https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/)  
 
 ## 一句话总结
 提出 MetaEns 框架，通过元学习预测候选检测器的边际集成增益，结合多样性折扣和算法族风险正则化的代理目标函数，在无标签条件下自适应地贪心构建紧凑高质量的异常检测集成模型。

@@ -13,13 +13,17 @@ tags:
   - "对比学习"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ECCV2026/remote_sensing/tessellating_the_earth/)  
+📖 在 [papernotes.org](https://papernotes.org/ECCV2026/remote_sensing/tessellating_the_earth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tessellating The Earth
 
 **会议**: ECCV 2026  
 **arXiv**: [2606.27514](https://arxiv.org/abs/2606.27514)  
 **代码**: [https://github.com/mvrl/TTE](https://github.com/mvrl/TTE)  
 **领域**: 遥感  
-**关键词**: 地理位置编码, 球面Voronoi划分, 可学习空间分解, 全局语义Token, 对比学习
+**关键词**: 地理位置编码, 球面Voronoi划分, 可学习空间分解, 全局语义Token, 对比学习  
+**网页版**: [https://papernotes.org/ECCV2026/remote_sensing/tessellating_the_earth/](https://papernotes.org/ECCV2026/remote_sensing/tessellating_the_earth/)  
 
 ## 一句话总结
 

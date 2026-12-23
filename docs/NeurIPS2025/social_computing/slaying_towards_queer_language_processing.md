@@ -13,13 +13,17 @@ tags:
   - "社会语言学"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAyiNG: Towards Queer Language Processing
 
 **会议**: NeurIPS 2025 (Queer in AI Workshop)  
 **arXiv**: [2509.17449](https://arxiv.org/abs/2509.17449)  
 **代码**: 无  
 **领域**: 社会计算  
-**关键词**: queer slang, 数据集标注, sense disambiguation, LLM评估, 社会语言学
+**关键词**: queer slang, 数据集标注, sense disambiguation, LLM评估, 社会语言学  
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/](https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/)  
 
 ## 一句话总结
 构建了首个显式标注的酷儿俚语（queer slang）数据集 SLAyiNG，包含 695 个术语和近 20 万条使用实例，并通过人机标注一致性实验（Krippendorff's α=0.746）表明推理模型可用于预筛选但仍需社区驱动的专家标注。

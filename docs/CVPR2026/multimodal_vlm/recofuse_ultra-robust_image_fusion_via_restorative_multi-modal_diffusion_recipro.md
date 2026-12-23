@@ -13,13 +13,17 @@ tags:
   - "互惠耦合"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/recofuse_ultra-robust_image_fusion_via_restorative_multi-modal_diffusion_recipro/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/recofuse_ultra-robust_image_fusion_via_restorative_multi-modal_diffusion_recipro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCoFuse: Ultra-Robust Image Fusion via Restorative Multi-Modal Diffusion Reciprocal Coupling
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ReCoFuse_Ultra-Robust_Image_Fusion_via_Restorative_Multi-Modal_Diffusion_Reciprocal_Coupling_CVPR_2026_paper.html)  
 **代码**: https://github.com/HaoZhang1018/ReCoFuse  
 **领域**: 图像融合 / 图像恢复 / 扩散模型  
-**关键词**: 红外可见光融合, 鲁棒图像融合, 扩散模型, 跨模态恢复, 互惠耦合
+**关键词**: 红外可见光融合, 鲁棒图像融合, 扩散模型, 跨模态恢复, 互惠耦合  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/recofuse_ultra-robust_image_fusion_via_restorative_multi-modal_diffusion_recipro/](https://papernotes.org/CVPR2026/multimodal_vlm/recofuse_ultra-robust_image_fusion_via_restorative_multi-modal_diffusion_recipro/)  
 
 ## 一句话总结
 ReCoFuse 把红外-可见光图像融合中的"信息恢复"和"信息融合"重新定义为互相增强的关系，用扩散模块（DiM）做双分支恢复、用时间感知跨模态融合模块（TIM）在每个采样步桥接两条分支并聚合出融合表征，使得低光/雾/噪声/条纹等复杂退化下也能产出干净高保真的融合图。

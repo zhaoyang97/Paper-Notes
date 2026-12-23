@@ -13,13 +13,17 @@ tags:
   - "SpookyBench"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Blindness: Why Video-Language Models Can't See What Humans Can?
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Upadhyay_Time_Blindness_Why_Video-Language_Models_Cant_See_What_Humans_Can_CVPR_2026_paper.html)  
 **代码**: https://timeblindness.github.io/ (项目页含数据集与生成器)  
 **领域**: 视频理解  
-**关键词**: 时序推理, 视频语言模型, 诊断基准, 运动感知, SpookyBench
+**关键词**: 时序推理, 视频语言模型, 诊断基准, 运动感知, SpookyBench  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/](https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/)  
 
 ## 一句话总结
 作者构造了一个"信息只存在于帧间时序、单帧全是噪声"的合成基准 SpookyBench：人类靠运动分组能以 98% 准确率读出其中的文字/物体，而 15 个最强 Video-VLM（含 GPT-4o、Gemini 2.5 Pro、Qwen2.5-VL-72B）全部 0% 准确率，从而干净地暴露出当前视频模型"时间盲"——只会读单帧空间特征、根本没有纯时序信息的处理机制。

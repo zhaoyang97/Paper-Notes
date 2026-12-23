@@ -14,13 +14,17 @@ tags:
   - "条件覆盖"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEAR: Calibrated Learning for Epistemic and Aleatoric Risk
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RY4IHaDLik](https://openreview.net/forum?id=RY4IHaDLik)  
 **代码**: https://github.com/Unco3892/clear  
 **领域**: 学习理论 / 不确定性校准  
-**关键词**: [校准学习, 预测区间, 认知不确定性, 偶然不确定性, 条件覆盖]
+**关键词**: [校准学习, 预测区间, 认知不确定性, 偶然不确定性, 条件覆盖]  
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/](https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/)  
 
 ## 一句话总结
 CLEAR 提出一个双参数校准框架，把回归预测区间里的偶然不确定性和认知不确定性按数据自适应比例合并，在保持名义覆盖率的同时显著缩窄区间并改善条件覆盖。

@@ -13,13 +13,17 @@ tags:
   - "体积量化指标"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVIVE 3D: Refinement via Encoded Voluminous Inflated prior for Volume Enhancement
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.27504](https://arxiv.org/abs/2604.27504)  
 **代码**: https://guts4.github.io/REVIVE3D/ (项目主页)  
 **领域**: 3D生成与编辑  
-**关键词**: 单图生成3D、扁平图像、膨胀先验、3D隐空间精修、体积量化指标
+**关键词**: 单图生成3D、扁平图像、膨胀先验、3D隐空间精修、体积量化指标  
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/](https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/)  
 
 ## 一句话总结
 REVIVE 3D 用一个"两阶段、即插即用"的管线，把缺乏 3D 线索的扁平图像（卡通、线稿、平涂插画）先膨胀成一个有体积的"膨胀先验"网格、再在预训练 3D 隐扩散骨干的隐空间里注噪去噪精修，从而生成既有体积感又有局部细节的 3D 网格，并配套提出 Compactness 与 Normal Anisotropy 两个无参考指标来量化"体积"和"表面扁平度"。

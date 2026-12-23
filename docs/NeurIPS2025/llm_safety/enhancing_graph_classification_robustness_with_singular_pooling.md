@@ -13,13 +13,17 @@ tags:
   - "singular value decomposition"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/)  
+📖 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Graph Classification Robustness with Singular Pooling
 
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22643](https://arxiv.org/abs/2510.22643)  
 **代码**: [GitHub](https://github.com/king/rs-pool)  
 **领域**: 安全  
-**关键词**: GNN robustness, graph classification, pooling, adversarial attacks, singular value decomposition
+**关键词**: GNN robustness, graph classification, pooling, adversarial attacks, singular value decomposition  
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/)  
 
 ## 一句话总结
 首次系统分析 flat pooling（Sum/Avg/Max）对图分类对抗鲁棒性的影响，推导各自的对抗风险上界，并提出 RS-Pool——利用节点嵌入矩阵的主奇异向量构建图级表示，在不牺牲 clean accuracy 的前提下显著提升对抗鲁棒性。

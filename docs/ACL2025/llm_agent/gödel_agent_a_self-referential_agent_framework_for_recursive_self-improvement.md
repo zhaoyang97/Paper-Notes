@@ -13,13 +13,17 @@ tags:
   - "Agent设计空间搜索"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement
 
 **会议**: ACL 2025  
 **arXiv**: [2410.04444](https://arxiv.org/abs/2410.04444)  
 **代码**: [https://github.com/Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent)  
 **领域**: LLM Agent  
-**关键词**: 自引用Agent, 递归自改进, Monkey Patching, 元学习, Agent设计空间搜索
+**关键词**: 自引用Agent, 递归自改进, Monkey Patching, 元学习, Agent设计空间搜索  
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/](https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/)  
 
 ## 一句话总结
 提出 Gödel Agent，一种受 Gödel Machine 启发的自引用 Agent 框架，能通过 Python monkey patching 在运行时读取和修改自身代码（包括修改自身的修改逻辑），实现递归自改进，在 DROP/MGSM/MMLU/GPQA 上超越手工设计和元学习优化的 Agent。

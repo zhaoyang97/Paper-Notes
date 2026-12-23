@@ -13,13 +13,17 @@ tags:
   - "贝叶斯优化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/)  
+📖 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modelling the Effects of Hearing Loss on Neural Coding in the Auditory Midbrain with Variational Conditioning
 
 **会议**: AAAI 2026  
 **arXiv**: [2506.03088](https://arxiv.org/abs/2506.03088)  
 **代码**: 无  
 **领域**: 音频语音  
-**关键词**: 听觉中脑建模, 听力损失, 变分条件模型, 神经编码, 贝叶斯优化
+**关键词**: 听觉中脑建模, 听力损失, 变分条件模型, 神经编码, 贝叶斯优化  
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/](https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/)  
 
 ## 一句话总结
 

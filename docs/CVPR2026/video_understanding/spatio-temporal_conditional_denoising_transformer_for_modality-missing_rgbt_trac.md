@@ -13,13 +13,17 @@ tags:
   - "扩散"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Conditional Denoising Transformer for Modality-Missing RGBT Tracking
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Spatio-Temporal_Conditional_Denoising_Transformer_for_Modality-Missing_RGBT_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  
 **领域**: 视频理解  
-**关键词**: RGBT 跟踪, 模态缺失, 条件去噪, 时空建模, 扩散
+**关键词**: RGBT 跟踪, 模态缺失, 条件去噪, 时空建模, 扩散  
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/](https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/)  
 
 ## 一句话总结
 把 RGB-热红外（RGBT）跟踪里的"模态缺失补全"和"完整模态增强"统一成一个**时空条件去噪**过程：用历史帧的短期/长期时序线索做条件，引导去噪器在强噪声下重建缺失模态、在弱噪声下增强完整模态，单一架构和参数即可应对两种场景，在三个 RGBT 基准的完整与缺失设定上都拿到 SOTA 或接近 SOTA。

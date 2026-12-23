@@ -13,13 +13,17 @@ tags:
   - "序数约束"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VT-Intrinsic: Physics-Based Decomposition of Reflectance and Shading using a Single Visible-Thermal Image Pair
 
 **会议**: CVPR 2026  
 **arXiv**: [2509.10388](https://arxiv.org/abs/2509.10388)  
 **代码**: [https://vt-intrinsic.github.io](https://vt-intrinsic.github.io)  
 **领域**: 自监督  
-**关键词**: 内在图像分解, 可见光-热成像, 反射率估计, 光照分解, 序数约束
+**关键词**: 内在图像分解, 可见光-热成像, 反射率估计, 光照分解, 序数约束  
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/](https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/)  
 
 ## 一句话总结
 VT-Intrinsic 利用可见光和热红外图像之间的物理互补关系（未反射的光被吸收变为热量），推导出可见光-热成像强度的序数关系（ordinality）直接对应反射率和光照的序数关系，以此为自监督信号驱动神经网络优化，实现了无需预训练数据的高质量内在图像分解。

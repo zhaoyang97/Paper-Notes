@@ -13,13 +13,17 @@ tags:
   - "非均匀曝光"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Exposure Burst Image Restoration
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dynamic_Exposure_Burst_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: 无（仅复用 [Burstormer](https://github.com/akshaydudhane16/Burstormer) 作为复原骨干）  
 **领域**: 图像复原 / 计算摄影  
-**关键词**: Burst 图像复原, 自动曝光, 可微分仿真, 低光成像, 非均匀曝光
+**关键词**: Burst 图像复原, 自动曝光, 可微分仿真, 低光成像, 非均匀曝光  
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/)  
 
 ## 一句话总结
 DEBIR 第一次把"为每张连拍帧预测最优曝光时间"作为一个可学习模块塞进 burst 复原流程：用 BAENet 根据预览图、增益和运动幅度预测每帧曝光时间，再用一个对曝光时间可微的 burst 仿真器把它和复原网络端到端连起来训练，在低光场景下复原 PSNR 比固定曝光档位高 0.28 dB，并在真实双相机系统上验证有效。

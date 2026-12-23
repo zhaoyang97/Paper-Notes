@@ -13,6 +13,9 @@ tags:
   - "architectural safety"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASIDE: Architectural Separation of Instructions and Data in Language Models
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 无  
 **领域**: LLM评测  
 **关键词**: instruction-data separation, prompt injection, orthogonal rotation, token embedding, architectural safety  
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/)  
 
 ## 一句话总结
 提出 ASIDE，一种在 token embedding 层面通过正交旋转区分指令和数据的架构级改造，仅需修改前向传播并在标准指令微调数据上训练，即可显著提升指令-数据分离度和 prompt injection 鲁棒性，无需任何安全专项训练。

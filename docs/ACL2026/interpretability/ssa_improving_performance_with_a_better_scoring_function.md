@@ -13,13 +13,17 @@ tags:
   - "ICL泛化"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/)  
+📖 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSA: Improving Performance With a Better Scoring Function
 
 **会议**: ACL 2026  
 **arXiv**: [2508.14685](https://arxiv.org/abs/2508.14685)  
 **代码**: https://github.com/omyokun/SSA/  
 **领域**: 可解释性 / 注意力机制 / In-Context Learning  
-**关键词**: Softmax饱和、注意力评分函数、SSA、分布偏移、ICL泛化
+**关键词**: Softmax饱和、注意力评分函数、SSA、分布偏移、ICL泛化  
+**网页版**: [https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/](https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/)  
 
 ## 一句话总结
 这篇论文指出 Softmax attention 在分布偏移下会因大幅值 token 产生近似 hardmax 的注意力塌缩，并提出 Scaled Signed Averaging 作为可训练的替代评分函数，在合成 ICL 任务、114M decoder-only 语言模型和 BabyBERTa encoder 探针上都比 Softmax 有更好的泛化表现。

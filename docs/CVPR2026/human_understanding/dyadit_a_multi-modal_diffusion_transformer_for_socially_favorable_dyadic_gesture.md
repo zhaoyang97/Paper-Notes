@@ -13,13 +13,17 @@ tags:
   - "运动字典"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyaDiT: A Multi-Modal Diffusion Transformer for Socially Favorable Dyadic Gesture Generation
 
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_DyaDiT_A_Multi-Modal_Diffusion_Transformer_for_Socially_Favorable_Dyadic_Gesture_CVPR_2026_paper.html)  
 **代码**: https://puckikk1202.github.io/dyadit_hp/ (项目页)  
 **领域**: 人体理解 / 手势生成 / 扩散模型  
-**关键词**: 双人手势生成, 扩散 Transformer, 社交语境, 音频正交化, 运动字典
+**关键词**: 双人手势生成, 扩散 Transformer, 社交语境, 音频正交化, 运动字典  
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/](https://papernotes.org/CVPR2026/human_understanding/dyadit_a_multi-modal_diffusion_transformer_for_socially_favorable_dyadic_gesture/)  
 
 ## 一句话总结
 DyaDiT 是一个面向双人对话场景的多模态扩散 Transformer，用一个正交化交叉注意力模块把两路重叠音频解纠缠、再叠加关系/人格等社交条件和运动字典先验，生成既贴合对话动态又符合社交语境的上半身手势，客观指标和用户偏好都超过现有双人手势方法。

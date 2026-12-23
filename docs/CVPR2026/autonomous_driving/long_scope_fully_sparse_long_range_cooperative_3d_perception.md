@@ -13,13 +13,17 @@ tags:
   - "V2X"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-SCOPE: Fully Sparse Long-Range Cooperative 3D Perception
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.09206](https://arxiv.org/abs/2604.09206)  
 **代码**: 无  
 **领域**: 自动驾驶  
-**关键词**: 协同感知, 稀疏架构, 长距离3D检测, 查询关联, V2X
+**关键词**: 协同感知, 稀疏架构, 长距离3D检测, 查询关联, V2X  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/](https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/)  
 
 ## 一句话总结
 

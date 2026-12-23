@@ -15,13 +15,17 @@ tags:
   - "dose-response"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SALIENT: Frequency-Aware Paired Diffusion for Controllable Long-Tail CT Detection
 
 **会议**: CVPR2025  
 **arXiv**: [2602.23447](https://arxiv.org/abs/2602.23447)  
 **代码**: 计划公开（非商业学术研究许可）  
 **领域**: 医学图像  
-**关键词**: 扩散模型, wavelet domain, long-tail detection, CT augmentation, 合成数据, 类别不平衡, dose-response
+**关键词**: 扩散模型, wavelet domain, long-tail detection, CT augmentation, 合成数据, 类别不平衡, dose-response  
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/](https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/)  
 
 ## 一句话总结
 

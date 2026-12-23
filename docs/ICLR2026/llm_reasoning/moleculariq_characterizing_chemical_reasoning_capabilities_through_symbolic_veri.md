@@ -14,6 +14,9 @@ tags:
   - "化学 LLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolecularIQ: Characterizing Chemical Reasoning Capabilities Through Symbolic Verification on Molecular Graphs
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ml-jku/moleculariq](https://github.com/ml-jku/moleculariq)（含 leaderboard、symbolic solver、数据集）  
 **领域**: LLM 推理评测 / 化学结构推理 / Benchmark  
 **关键词**: 分子图推理, 符号可验证, SMILES, RDKit, 可验证奖励, 化学 LLM  
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/](https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/)  
 
 ## 一句话总结
 MolecularIQ 是首个**完全符号可验证**的分子结构推理基准：所有答案都能用 RDKit 从分子图上精确算出，从而把"真正读懂结构"和"记住分子-属性配对"彻底解耦，并沿任务类型、分子复杂度、表示形式三个轴细粒度定位 38 个 LLM 在哪些任务、哪类结构上失败。

@@ -13,13 +13,17 @@ tags:
   - "分段线性界"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lipschitz Optimization for Formal Verification of Homographies
 
 **会议**: CVPR 2026  
 **arXiv**: [2605.23203](https://arxiv.org/abs/2605.23203)  
 **代码**: https://github.com/jeangud/homography-verification (有)  
 **领域**: 自动驾驶 / 神经网络形式化验证  
-**关键词**: 形式化验证、单应变换、Lipschitz 优化、相机位姿鲁棒性、分段线性界
+**关键词**: 形式化验证、单应变换、Lipschitz 优化、相机位姿鲁棒性、分段线性界  
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/](https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/)  
 
 ## 一句话总结
 把"相机 6 自由度位姿扰动 → 像素值"写成闭式单应变换，再把 Batten 等人的分段线性 + Lipschitz 优化界从仿射变换推广到非仿射的投影变换，从而**首次**对神经网络做"相机运动鲁棒性"的形式化验证，相比前作最高加速 89%、界紧 7%，并在 VNN-COMP 网络与跑道可见性分类器上揭示了对 3D 视角扰动的系统性脆弱。

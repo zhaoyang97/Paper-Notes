@@ -13,6 +13,9 @@ tags:
   - "Reward Shaping"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference
 
 **会议**: ICLR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: [https://github.com/TsinghuaC3I/MARTI](https://github.com/TsinghuaC3I/MARTI)  
 **领域**: LLM Agent  
 **关键词**: Multi-Agent System, Reinforcement Learning, LLM Reasoning, Credit Assignment, Reward Shaping  
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/](https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/)  
 
 ## 一句话总结
 MARTI 把"多智能体推理"和"分布式 RL 训练"统一进一个开源框架——用集中式的环境交互 + 奖励分配，再把每个 agent 的轨迹和奖励分发回各自的策略训练器，从而让多个 LLM agent 在协作中被一起 RL 训练，在相同推理预算下取得比单 agent 更高的数学推理上限。

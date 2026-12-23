@@ -13,6 +13,9 @@ tags:
   - "视觉语言模型"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention-aware Inference Optimizations for Large Vision-Language Models with Memory-efficient Decoding
 
 **会议**: CVPR 2026  
@@ -20,6 +23,7 @@ tags:
 **代码**: 待确认  
 **领域**: 模型压缩  
 **关键词**: KV cache 压缩, 低秩分解, 视觉 token, 推理加速, 视觉语言模型  
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/](https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/)  
 
 ## 一句话总结
 AttentionPack 利用 LVLM 的 KV cache（尤其是视觉 token）天然低秩这一观察，先用 SVD 在「合并多头 + 区分视觉/文本」的方式下把 cache 沿隐藏维压缩，再用一套基于累积注意力分数的「注意力感知部分解压」按需选秩，在几乎不掉点的前提下把显存降到原来的 1/5～1/8，从而支持更大 batch / 更长上下文、解码吞吐提升最高 74%。

@@ -14,6 +14,9 @@ tags:
   - "隐私合规"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Externalization: Reversible Unlearning and Modular Retrieval in Multimodal Large Language Models
 
 **会议**: ICLR 2026  
@@ -21,6 +24,7 @@ tags:
 **代码**: [https://github.com/ZihanYou/Knowledge_Externalization](https://github.com/ZihanYou/Knowledge_Externalization)  
 **领域**: AI 安全 / 隐私 / 机器遗忘 (Machine Unlearning) / 多模态大模型  
 **关键词**: 可逆遗忘, 知识外化, 记忆 token, 多模态大模型, 知识编辑, 隐私合规  
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/](https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/)  
 
 ## 一句话总结
 本文提出 **Knowledge Externalization（知识外化）**——把敏感知识从 MLLM 内部参数"搬运"到外部记忆 token，使遗忘从"永久销毁"变成"可逆、可审计、可组合"的模块化操作：基础模型忘掉概念，但凭对应的记忆 token 即可高保真复原，还能对 token 单独编辑、把多个 token 自由拼接同时复原多概念。

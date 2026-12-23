@@ -13,13 +13,17 @@ tags:
   - "近似保证"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/)  
+📖 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Social Choice: The Next Generation
 
 **会议**: ICML2025  
 **arXiv**: [2505.22939](https://arxiv.org/abs/2505.22939)  
 **代码**: [github.com/sara-fish/gen-soc-choice-next-gen](https://github.com/sara-fish/gen-soc-choice-next-gen)  
 **领域**: 社会选择 / AI与民主  
-**关键词**: 生成式社会选择, 比例代表性, 参与式预算, LLM查询, 近似保证
+**关键词**: 生成式社会选择, 比例代表性, 参与式预算, LLM查询, 近似保证  
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/](https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/)  
 
 ## 一句话总结
 将生成式社会选择框架扩展至带成本/预算约束和近似查询的场景，提出 DemocraticProcess 算法并给出近乎最优的近似比例代表性理论保证，实现了实用系统 PROSE（基于 GPT-4o）在药物评论和城市治理数据集上验证有效性。

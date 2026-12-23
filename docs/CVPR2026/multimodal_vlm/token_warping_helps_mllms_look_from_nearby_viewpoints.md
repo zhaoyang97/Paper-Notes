@@ -13,13 +13,17 @@ tags:
   - "MLLM"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/)  
+📖 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Warping Helps MLLMs Look from Nearby Viewpoints
 
 **会议**: CVPR 2026  
 **arXiv**: [2604.02870](https://arxiv.org/abs/2604.02870)  
 **代码**: [https://token-warping-mllm.github.io/](https://token-warping-mllm.github.io/) (项目页)  
 **领域**: 多模态VLM  
-**关键词**: 视角变换, token warping, 空间推理, 心理意象, MLLM
+**关键词**: 视角变换, token warping, 空间推理, 心理意象, MLLM  
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/](https://papernotes.org/CVPR2026/multimodal_vlm/token_warping_helps_mllms_look_from_nearby_viewpoints/)  
 
 ## 一句话总结
 提出对 MLLM 的 ViT image token 做空间 warping（而非传统的像素级 warping）来模拟视角变换，发现 backward token warping 在保持语义一致性同时对深度估计噪声鲁棒，在自建的 ViewBench 上大幅超越像素级 warping、专用空间推理 MLLM 和生成式 warping 方法。

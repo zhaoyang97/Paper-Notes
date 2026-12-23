@@ -13,13 +13,17 @@ tags:
   - "FBDD"
 ---
 
+[![在线阅读](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/)  
+📖 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drugging the Undruggable: Benchmarking and Modeling Fragment-Based Screening
 
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MMLAvR1juf](https://openreview.net/forum?id=MMLAvR1juf)  
 **代码**: 待确认  
 **领域**: 计算生物学 / 药物发现 / 对比学习  
-**关键词**: 不可成药靶点, 片段筛选, 三模态对比学习, 虚拟筛选, FBDD
+**关键词**: 不可成药靶点, 片段筛选, 三模态对比学习, 虚拟筛选, FBDD  
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/](https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/)  
 
 ## 一句话总结
 针对"不可成药"蛋白（口袋浅、瞬态、隐蔽）上传统分子筛选失效的问题，本文构建了首个片段级虚拟筛选基准 FragBench（54 个挑战性靶点，多智能体 LLM+人工协同标注），并提出三模态对比学习框架 FragCLIP（联合编码口袋、整分子、片段），在片段检索上大幅超越对接软件和已有 ML 方法（FragBench 上 EF@0.5% 从 Glide 的 1.86 提到 6.85），且检索出的片段能被扩展/连接成高亲和力先导化合物。
